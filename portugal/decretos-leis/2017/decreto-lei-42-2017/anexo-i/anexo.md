@@ -28,4 +28,4 @@ Carateres no que diz respeito ao exame do valor agronómico e de utilização
 
 5 - Parâmetros de qualidade (valor de utilização).
 
-> Nota: [Artigo 30.º, Decreto-Lei n.º 78/2020 - Diário da República n.º 190/2020, Série I de 2020-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2020-144010960) As alterações introduzidas pelo presente decreto-lei aos anexos I e II do Decreto-Lei n.º 42/2017, de 6 de abril, apenas são aplicáveis aos exames de variedades de espécies agrícolas e hortícolas iniciados a partir de 1 de junho de 2020.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2017 - Diário da República n.º 175/2017, Série I de 2017-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2017-108125021), em vigor a partir de 2017-09-12

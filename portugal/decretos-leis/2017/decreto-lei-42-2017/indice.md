@@ -148,6 +148,8 @@
 
 [Artigo 61.º — Entrada em vigor](artigo-0061.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se referem os n.os 1 e 2 do artigo 4.º e os n.os 2 e 3 do artigo 8.º)](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

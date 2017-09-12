@@ -50,6 +50,8 @@ Seja feita a exploração para a obtenção da forragem antes da colheita de sem
 
 Seja, nas espécies Lolium multiflorum e Lolium x boucheanum, realizada uma segunda colheita de semente da mesma campanha agrícola, sendo a segunda colheita de semente da categoria Certificada, quando efetuada em campos de produção de semente base.
 
+Seja, nas espécies Lolium multiflorum e Lolium x hybridum, realizada uma segunda colheita de semente da mesma campanha agrícola, sendo a segunda colheita de semente da categoria Certificada, quando efetuada em campos de produção de semente base.
+
 4 - Antecedente cultural:
 
 Não é permitido que as parcelas de terreno admitidas à produção tenham sido cultivadas, quer em cultura extreme quer consociada, com variedades de espécies cujas sementes sejam difíceis de eliminar na semente a produzir, para gramíneas nos dois últimos anos e para leguminosas nos 3 últimos anos, de acordo com o disposto no quadro seguinte:
@@ -180,7 +182,7 @@ Para que sejam emitidos certificados relativos à semente certificada das catego
 
 QUADRO I
 
-Normas e tolerâncias para as categorias de semente certificada
+Normas e tolerâncias para as categorias de semente Certificada
 
 (ver documento original)
 
@@ -188,7 +190,7 @@ QUADRO II
 
 Normas e tolerâncias para as sementes Pré-base e Base
 
-(sem prejuízo das normas e tolerâncias indicadas no presente quadro, aplicam-se as normas e tolerâncias do quadro I)
+(Sem prejuízo das normas e tolerâncias indicadas no presente quadro, aplicam-se as normas e tolerâncias do quadro I)
 
 (ver documento original)
 
@@ -267,3 +269,5 @@ Em «pequena embalagem UE A», ou seja, quando a embalagem contém uma mistura d
 Em «pequena embalagem UE B», ou seja, quando a embalagem contém sementes de espécies forrageiras da categoria base, certificada, comercial ou, desde que não se trate de pequenas embalagens de sementes UE A, uma mistura de sementes com peso líquido máximo de 10 kg, excluindo o peso de produtos fitofarmacêuticos granulados, substâncias de perolização ou outros aditivos sólidos.
 
 2 - As etiquetas ou inscrições nas pequenas embalagens UE devem cumprir o disposto do anexo VIII ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2017 - Diário da República n.º 175/2017, Série I de 2017-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2017-108125021), em vigor a partir de 2017-09-12
