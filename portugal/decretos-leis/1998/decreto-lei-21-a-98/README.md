@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-02-06 | Decreto-Lei n.º 21-A/98 |
 | 2006-11-29 | Decreto-Lei n.º 230/2006 |
 | 2014-06-02 | Decreto-Lei n.º 86/2014 |
+| 2017-09-13 | Decreto-Lei n.º 118/2017 |
