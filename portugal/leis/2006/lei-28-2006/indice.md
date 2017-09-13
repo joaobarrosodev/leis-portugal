@@ -26,7 +26,11 @@
 
 [Artigo 9.º — Pagamento voluntário da coima](artigo-0009.md)
 
+[Artigo 9.º-A — Pagamento voluntário da coima](artigo-0009-a.md)
+
 [Artigo 10.º — Competência para o processo](artigo-0010.md)
+
+[Artigo 10.º-A — Prescrição do procedimento e limitações à cobrança](artigo-0010-a.md)
 
 [Artigo 11.º — Distribuição do produto das coimas](artigo-0011.md)
 

@@ -1,39 +1,49 @@
 ###### Artigo 7.º — Falta de título de transporte válido
 
-1 - A falta de título de transporte válido, a exibição de título de transporte inválido ou a recusa da sua exibição na utilização do sistema de transporte coletivo de passageiros, em comboios, autocarros, troleicarros, carros elétricos, transportes fluviais, ferroviários, metropolitano, metro ligeiro e transporte por cabo, perante agentes ou no sistema de bilhética sem contacto, é punida com coima de valor mínimo correspondente a 100 vezes o montante em vigor para o bilhete de menor valor e de valor máximo correspondente a 150 vezes o referido montante, com o respeito pelos limites máximos previstos no Regime Geral das Infrações Tributárias.
+1 - É considerada contraordenação grave:
 
-2 - Considera-se bilhete de menor valor, para efeitos do disposto no número anterior, o bilhete de bordo ou, nos casos em que este não exista, o bilhete simples vigente para o percurso e modo de transporte em causa.
+a) A falta de título de transporte;
 
-3 - No transporte por modo ferroviário, para percursos regionais e inter-regionais até 50 km, bem como para percursos urbanos e suburbanos, aplica-se o regime previsto no n.º 1 do presente artigo, aplicando-se, para os restantes percursos no modo ferroviário, uma coima que não poderá exceder um quarto do montante mínimo previsto no n.º 1.
+b) A recusa de exibição de título de transporte;
 
-4 - É considerado título de transporte inválido:
+c) A utilização de título de transporte inválido para a carreira, percurso, zona, linha, comboio ou classe em que o passageiro se encontre a viajar;
 
-a) O título de transporte com direito a redução do preço, sem fazer prova do direito a essa redução;
+d) A utilização de título de transporte sem validação de entrada no sistema de transportes, nos casos em que esta é exigida, com exceção do disposto na alínea a) do n.º 2;
 
-b) O título de transporte cujo prazo de validade tenha expirado;
+e) A utilização de título de transporte cujo prazo de validade tenha expirado;
 
-c) O título de transporte não válido para a carreira, percurso, zona, linha, comboio ou classe em que o utente se encontre a viajar;
+f) A utilização de título de transporte com direito a redução do preço, sem fazer prova do direito a essa redução;
 
-d) O título de transporte viciado, como tal se entendendo todo aquele que se encontra alterado nas suas características, designadamente por rasuras;
+g) A utilização de título de transporte nominativo que não pertença ao passageiro;
 
-e) O título de transporte nominativo que não pertença ao utente;
+h) A utilização de título de transporte nominativo que não contenha um dos seus elementos constitutivos, ou com elementos que não apresentem correspondência entre si;
 
-f) O título de transporte nominativo sem um dos seus elementos constitutivos;
+i) O caso em que o título de transporte ou o respetivo registo eletrónico se encontre adulterado ou viciado, como tal se entendendo todo aquele que se encontra alterado nas suas características;
 
-g) O título de transporte nominativo cujos elementos constitutivos não apresentem correspondência entre si;
+j) A utilização de título de transporte nominativo cujo número de assinante esteja omisso no selo de transporte, ou quando a sua inscrição não corresponda ao número do cartão.
 
-h) O título de transporte nominativo cujo registo electrónico se encontre adulterado ou danificado;
+2 - É considerada contraordenação simples:
 
-i) O título de transporte nominativo cujo número de assinante esteja omisso no selo de transporte ou quando a sua inscrição não corresponda ao número do cartão;
+a) A utilização de título de transporte sem validação de entrada no sistema de transportes, nos casos em que esta é exigida, relativamente a assinaturas ou passes mensais, passes a 30 dias ou títulos de transporte ocasionais não validados a partir do segundo embarque de uma mesma viagem;
 
-j) O título de transporte nominativo no qual esteja colada reprodução do selo de transporte comercializado pelas empresas de transporte colectivo de passageiros;
+b) A utilização de título de transporte nominativo danificado, que em função do seu estado de conservação não permita a verificação da respetiva identificação ou validade.
 
-l) O título de transporte em estado de conservação que não permita a verificação da sua identificação ou validade;
+3 - As contraordenações praticadas nos sistemas de transporte coletivo de passageiros em autocarros, troleicarros, carros elétricos, transportes fluviais, metropolitano, metro ligeiro e transporte por cabo, bem como em transportes ferroviários em percursos urbanos e regionais até 50 km, são punidas com coima de valor mínimo correspondente a (euro) 120 e valor máximo de (euro) 350.
 
-m) O título de transporte sem validação, nos casos em que esta é exigida.
+4 - As contraordenações praticadas em comboios inter-regionais e de longo curso são punidas com coima de valor mínimo de (euro) 250 e valor máximo de (euro) 700.
 
-5 - A verificação do disposto nas alíneas e) a m) do número anterior determina a imediata apreensão do título de transporte pelos agentes de fiscalização.
+5 - Caso a contraordenação seja considerada simples, os valores mínimos e máximos previstos nos n.os 3 e 4 são reduzidos em:
 
-6 - A negligência é punível, sendo reduzidos de um terço os limites mínimos e máximos das coimas aplicáveis nos termos do presente artigo.
+a) 75 %, caso seja a primeira contraordenação praticada pelo agente;
+
+b) 40 %, em caso de reincidência.
+
+6 - A verificação do disposto nas alíneas f) a j) do n.º 1 e na alínea b) do n.º 2 determina a imediata apreensão do título de transporte pelos agentes de fiscalização.
+
+7 - A qualificação das contraordenações previstas neste artigo como simples e graves não obsta à possibilidade do pagamento antecipado da coima, nos termos do artigo 75.º do Regime Geral das Infrações Tributárias, aprovado pela Lei n.º 15/2001, de 5 de junho.
+
+8 - O pagamento do valor da coima isenta a necessidade de pagamento do valor do bilhete em dívida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 117/2017 - Diário da República n.º 176/2017, Série I de 2017-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/117-2017-108132048), em vigor a partir de 2017-09-13
 
 > Alterado pelo/a Artigo 168.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
