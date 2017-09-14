@@ -64,4 +64,6 @@ UAE corresponde a unidades de apoio especializado - dois auxiliares se a escola 
 
 5 - A fórmula de cálculo para pessoal não docente por agrupamento é igual ao somatório do resultado das fórmulas de cálculo do pessoal não docente para cada escola e jardim-de-infância que o integra.
 
+> Revogado pelo/a Artigo 11.º do/a [Portaria n.º 272-A/2017 - Diário da República n.º 177/2017, 1º Suplemento, Série I de 2017-09-13](https://diariodarepublica.pt/dr/detalhe/portaria/272-a-2017-108141749), em vigor a partir de 2017-09-14
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 29/2015 - Diário da República n.º 30/2015, Série I de 2015-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/29-2015-66487457), em vigor a partir de 2015-02-17
