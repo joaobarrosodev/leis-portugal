@@ -1,4 +1,4 @@
-###### Artigo 7º — Estágios
+###### Artigo 7.º — Estágios
 
 1 - A frequência dos estágios é feita na modalidade de nomeação nos termos da alínea f) do artigo 10º da Lei nº 12-A/2008, de 27 de fevereiro, no caso de indivíduos não vinculados à função pública e na modalidade de nomeação em regime de comissão de serviço, nos termos da alínea b) do nº 4 do artigo 9º da Lei nº 12-A/2008, de 27 de fevereiro, se o estagiário já estiver uma relação jurídica de emprego público por tempo indeterminado já constituída.
 
@@ -12,4 +12,6 @@
 
 6 - O tempo de serviço legalmente considerado como estágio para ingresso nas carreiras de inspetor superior, inspetor técnico e inspetor-adjunto conta para efeitos de progressão e promoção na categoria de ingresso da respetiva carreira.
 
-7 - Os regulamentos dos estágios são aprovados por despacho conjunto do Vice-Presidente do Governo Regional e do Secretário Regional dos Assuntos Sociais.
+7 - Os regulamentos de estágio são aprovados por despacho conjunto dos membros do Governo Regional responsáveis pelos departamentos governamentais com atribuições em matéria de, respetivamente, Inspeção das Atividades Económicas e Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 31/2017/M](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/31-2017-108139586), publicado em 2017-09-13.
