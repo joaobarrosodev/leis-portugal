@@ -15,3 +15,5 @@ c) As pessoas singulares que sejam membros dos órgãos sociais das entidades re
 4 - Não obsta à responsabilidade individual dos agentes a circunstância de o tipo legal da infracção exigir determinados elementos pessoais e estes só se verificarem na pessoa colectiva, ou exigir que o agente pratique o facto no seu interesse, tendo aquele actuado no interesse de outrem.
 
 5 - A invalidade e a ineficácia jurídicas dos actos em que se funde a relação entre o agente individual e a pessoa colectiva não obstam a que seja aplicado o disposto nos números anteriores.
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

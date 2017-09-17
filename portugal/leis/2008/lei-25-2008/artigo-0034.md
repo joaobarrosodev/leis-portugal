@@ -19,3 +19,5 @@ v) Identificação do imóvel.
 2 - As pessoas singulares ou colectivas que já tenham iniciado as actividades referidas no número anterior devem efectuar a comunicação prevista na alínea a) desse número no prazo de 90 dias a contar da data de entrada em vigor da presente lei.
 
 3 - A comunicação referida na alínea a) do n.º 1 deve ser acompanhada de certidão do registo comercial, caso a entidade não possua a certidão permanente referida nessa alínea.
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

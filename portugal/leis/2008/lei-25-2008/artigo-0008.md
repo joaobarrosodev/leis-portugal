@@ -7,3 +7,5 @@
 3 - No caso de abertura de contas de depósito bancário, as instituições de crédito não podem permitir a realização de quaisquer movimentos a débito ou a crédito na conta subsequentes ao depósito inicial, disponibilizar quaisquer instrumentos de pagamento sobre a conta ou efectuar quaisquer alterações na sua titularidade, enquanto não se mostrar verificada a identidade do cliente, de acordo com as disposições legais ou regulamentares aplicáveis.
 
 4 - No caso dos contratos de seguro «Vida», a verificação da identidade do beneficiário da apólice pode ocorrer depois de estabelecida a relação de negócio, mas sempre antes ou aquando do pagamento de qualquer benefício ou antes ou aquando da data em que o beneficiário tenciona exercer os direitos conferidos pela apólice.
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

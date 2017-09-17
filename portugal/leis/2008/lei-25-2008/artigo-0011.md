@@ -15,3 +15,5 @@ e) Quando o cliente seja a entidade que presta serviços postais ou o Instituto 
 2 - O disposto no número anterior é igualmente aplicável aos beneficiários efectivos de contas-clientes abertas em instituições de crédito, tituladas por advogados ou solicitadores estabelecidos em Portugal, desde que se encontre assegurado, mediante declaração prestada perante a instituição onde a conta se encontra aberta e no momento da abertura, a disponibilização imediata da identidade do beneficiário efectivo, quando solicitada pela instituição de crédito.
 
 3 - Nos casos previstos nos números anteriores, as entidades sujeitas devem, em qualquer caso, recolher informação suficiente para verificar se o cliente se enquadra numa das categorias ou profissões referidas, bem como acompanhar a relação negocial por forma a poder detectar transacções complexas ou de valor anormalmente elevado que não aparentem ter objectivo económico ou fim lícito.
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

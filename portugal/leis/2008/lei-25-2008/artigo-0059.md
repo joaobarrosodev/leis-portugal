@@ -13,3 +13,5 @@ c) Suspensão por mais de 2 e até 10 anos;
 d) Expulsão.
 
 3 - Na aplicação das penas e na respectiva medida e graduação deve atender-se à gravidade da violação dos deveres que cabem aos solicitadores nos termos da presente lei, tomando como referência os critérios enunciados no artigo 145.º do Estatuto da Câmara dos Solicitadores.
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

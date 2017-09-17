@@ -12,6 +12,8 @@ d) Nos regimes de pensão, planos complementares de pensão ou regimes semelhant
 
 2 - As entidades financeiras ficam igualmente dispensadas do cumprimento do dever enunciado no artigo 7.º nos contratos de seguro, operações do ramo «Vida» e planos de pensões, desde que o pagamento do prémio ou contribuição seja efectuado por débito de, ou cheque sacado sobre, uma conta aberta em nome do segurado, numa instituição de crédito sujeita aos deveres previstos no artigo 6.º
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 > Retificado pelo/a [Declaração de Rectificação n.º 41/2008 - Diário da República n.º 149/2008, Série I de 2008-08-04](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/41-2008-454533), produz efeitos a partir de 2008-06-10

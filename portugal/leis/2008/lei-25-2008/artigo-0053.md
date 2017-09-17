@@ -61,3 +61,5 @@ ae) O incumprimento das obrigações de comunicação impostas às entidades com
 af) O incumprimento da injunção emitida nos termos do n.º 2 do artigo 48.º;
 
 ag) A violação de normas constantes dos diplomas regulamentares sectoriais emitidos em aplicação da presente lei, no exercício da competência prevista na alínea a) do n.º 1 do artigo 39.º
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

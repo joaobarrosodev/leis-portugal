@@ -4,13 +4,19 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 #### Secção I — Objecto e conceitos
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Conceitos](artigo-0002.md)
 
 #### Secção II — Âmbito de aplicação
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
 
 [Artigo 3.º — Entidades financeiras](artigo-0003.md)
 
@@ -20,7 +26,11 @@
 
 ### Capítulo II — Deveres das entidades sujeitas
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 #### Secção I — Deveres gerais
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
 
 [Artigo 6.º — Deveres](artigo-0006.md)
 
@@ -58,6 +68,8 @@
 
 #### Secção II — Deveres específicos das entidades financeiras
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 [Artigo 23.º — Deveres das entidades financeiras](artigo-0023.md)
 
 [Artigo 24.º — Execução de deveres por terceiros](artigo-0024.md)
@@ -76,6 +88,8 @@
 
 #### Secção III — Deveres específicos das entidades não financeiras
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 [Artigo 31.º — Deveres das entidades não financeiras](artigo-0031.md)
 
 [Artigo 32.º — Concessionários de exploração de jogo em casinos](artigo-0032.md)
@@ -92,6 +106,8 @@
 
 ### Capítulo III — Supervisão e fiscalização
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 [Artigo 38.º — Autoridades](artigo-0038.md)
 
 [Artigo 39.º — Competências](artigo-0039.md)
@@ -101,6 +117,8 @@
 [Artigo 40.º-A — Cooperação com as Autoridades Europeias de Supervisão](artigo-0040-a.md)
 
 ### Capítulo IV — Informação e estatística
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
 
 [Artigo 41.º — Acesso à informação](artigo-0041.md)
 
@@ -112,7 +130,11 @@
 
 ### Capítulo V — Regime contra-ordenacional
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
 
 [Artigo 45.º — Aplicação no espaço](artigo-0045.md)
 
@@ -132,6 +154,8 @@
 
 #### Secção II — Ilícitos de mera ordenação social
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 [Artigo 53.º — Contra-ordenações](artigo-0053.md)
 
 [Artigo 54.º — Coimas](artigo-0054.md)
@@ -146,6 +170,8 @@
 
 #### Secção III — Disposições processuais
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 [Artigo 56.º — Competência das autoridades administrativas](artigo-0056.md)
 
 [Artigo 57.º — Competência judicial](artigo-0057.md)
@@ -154,11 +180,15 @@
 
 ### Capítulo VI — Infracções disciplinares
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 [Artigo 58.º — Infracções praticadas por advogados](artigo-0058.md)
 
 [Artigo 59.º — Infracções praticadas por solicitadores](artigo-0059.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
 
 [Artigo 60.º — Defesa de direitos de terceiros de boa fé](artigo-0060.md)
 

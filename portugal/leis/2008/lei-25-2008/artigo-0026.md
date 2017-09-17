@@ -7,3 +7,5 @@
 3 - A relação de correspondência deve ser autorizada a nível da hierarquia imediata e as respectivas responsabilidades devem ser reduzidas a escrito.
 
 4 - No caso de a relação de correspondência envolver contas correspondentes de transferência, a instituição de crédito deve confirmar que foi verificada a identidade do cliente que dispõe de acesso directo à conta e que é observado o dever de diligência por parte da instituição respondente, assegurando-se ainda que aqueles elementos lhe podem ser fornecidos a sua solicitação.
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

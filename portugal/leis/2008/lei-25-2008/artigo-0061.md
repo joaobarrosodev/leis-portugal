@@ -37,3 +37,5 @@ a) ...
 b) Quando constituírem os crimes previstos nos artigos 3.º, 5.º e 5.º-A, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em execução de mandado de detenção europeu.
 
 2 - ...»
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

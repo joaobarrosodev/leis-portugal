@@ -13,3 +13,5 @@ c) Emitir, nas salas de jogos e de máquinas automáticas, cheques seus para pag
 3 - Os cheques referidos nas alíneas b) e c) do n.º 1 são obrigatoriamente nominativos e cruzados, com indicação de cláusula proibitiva de endosso.
 
 4 - As comunicações a fazer nos termos da presente lei devem ser efectuadas pela administração da empresa concessionária.
+
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17

@@ -20,4 +20,6 @@ b) No caso de pessoas colectivas, através do cartão de identificação de pess
 
 4 - Quando o cliente for uma pessoa colectiva ou um centro de interesses colectivos sem personalidade jurídica ou, em qualquer caso, sempre que haja conhecimento ou fundada suspeita de que um cliente não actua por conta própria, devem as entidades sujeitas obter do cliente informação que permita conhecer a identidade do beneficiário efectivo, devendo ser tomadas as adequadas medidas de verificação da mesma, em função do risco de branqueamento ou de financiamento do terrorismo.
 
+> Revogado pelo/a Artigo 190.º do/a [Lei n.º 83/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/83-2017-108021178), em vigor a partir de 2017-09-17
+
 > Alterado pelo/a Artigo Único do/a [Lei n.º 62/2015 - Diário da República n.º 121/2015, Série I de 2015-06-24](https://diariodarepublica.pt/dr/detalhe/lei/62-2015-67579529), em vigor a partir de 2015-06-29
