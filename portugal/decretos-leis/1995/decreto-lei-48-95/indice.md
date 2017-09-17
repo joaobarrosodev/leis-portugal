@@ -138,19 +138,21 @@
 
 ### Capítulo II — Penas
 
-#### Secção I — Penas de prisão e de multa
+#### Secção I — Penas de prisão, de multa e de proibição do exercício de profissão, função ou atividade
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373)
 
 [Artigo 41.º — Duração e contagem dos prazos da pena de prisão](codigo-penal/artigo-0041.md)
 
 [Artigo 42.º — Execução da pena de prisão](codigo-penal/artigo-0042.md)
 
-[Artigo 43.º — Substituição da pena de prisão](codigo-penal/artigo-0043.md)
+[Artigo 43.º — Regime de permanência na habitação](codigo-penal/artigo-0043.md)
 
-[Artigo 44.º — Regime de permanência na habitação](codigo-penal/artigo-0044.md)
+[Artigo 44.º — Modificação das condições e revogação do regime de permanência na habitação](codigo-penal/artigo-0044.md)
 
-[Artigo 45.º — Prisão por dias livres](codigo-penal/artigo-0045.md)
+[Artigo 45.º — Substituição da prisão por multa](codigo-penal/artigo-0045.md)
 
-[Artigo 46.º — Regime de semidetenção](codigo-penal/artigo-0046.md)
+[Artigo 46.º — Proibição do exercício de profissão, função ou atividade](codigo-penal/artigo-0046.md)
 
 [Artigo 47.º — Pena de multa](codigo-penal/artigo-0047.md)
 
@@ -684,7 +686,7 @@
 
 [Artigo 239.º — Genocídio](codigo-penal/artigo-0239.md)
 
-[Artigo 240.º — Discriminação racial, religiosa ou sexual](codigo-penal/artigo-0240.md)
+[Artigo 240.º — Discriminação e incitamento ao ódio e à violência](codigo-penal/artigo-0240.md)
 
 [Artigo 241.º — Crimes de guerra contra civis](codigo-penal/artigo-0241.md)
 
@@ -778,6 +780,8 @@
 
 [Artigo 274.º — Incêndio florestal](codigo-penal/artigo-0274.md)
 
+[Artigo 274.º-A — Regime sancionatório](codigo-penal/artigo-0274-a.md)
+
 [Artigo 275.º — Actos preparatórios](codigo-penal/artigo-0275.md)
 
 [Artigo 276.º — Instrumentos de escuta telefónica](codigo-penal/artigo-0276.md)
@@ -792,9 +796,9 @@
 
 [Artigo 279.º — Poluição](codigo-penal/artigo-0279.md)
 
-[Artigo 280.º — Poluição com perigo comum](codigo-penal/artigo-0280.md)
-
 [Artigo 279.º-A — Actividades perigosas para o ambiente](codigo-penal/artigo-0279-a.md)
+
+[Artigo 280.º — Poluição com perigo comum](codigo-penal/artigo-0280.md)
 
 [Artigo 281.º — Perigo relativo a animais ou vegetais](codigo-penal/artigo-0281.md)
 

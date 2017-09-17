@@ -24,7 +24,9 @@ c) Actuar com intenção de obter benefício económico;
 
 8 - Não é abrangida pelo disposto nos n.os 1 a 5 a realização de trabalhos e outras operações que, segundo os conhecimentos e a experiência da técnica florestal, se mostrarem indicados e forem levados a cabo, de acordo com as regras aplicáveis, por pessoa qualificada ou devidamente autorizada, para combater incêndios, prevenir, debelar ou minorar a deterioração do património florestal ou garantir a sua defesa ou conservação.
 
-9 - Quando qualquer dos crimes previstos nos números anteriores for cometido por inimputável, é aplicável a medida de segurança prevista no artigo 91.º, sob a forma de internamento intermitente e coincidente com os meses de maior risco de ocorrência de fogos.
+9 - (Revogado).
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 56/2011 - Diário da República n.º 219/2011, Série I de 2011-11-15](https://diariodarepublica.pt/dr/detalhe/lei/56-2011-146506), em vigor a partir de 2011-12-15
 

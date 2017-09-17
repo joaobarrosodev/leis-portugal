@@ -18,8 +18,10 @@ c) Cometer crime pelo qual venha a ser condenado, e revelar que as finalidades d
 
 6 - Se o agente não puder prestar o trabalho a que foi condenado por causa que lhe não seja imputável, o tribunal, conforme o que se revelar mais adequado à realização das finalidades da punição:
 
-a) Substitui a pena de prisão fixada na sentença por multa até 240 dias, aplicando-se correspondentemente o disposto no n.º 2 do artigo 43.º; ou
+a) Substitui a pena de prisão fixada na sentença por multa até 240 dias, aplicando-se correspondentemente o disposto no n.º 2 do artigo 45.º; ou
 
 b) Suspende a execução da pena de prisão determinada na sentença, por um período que fixa entre um e três anos, subordinando-a, nos termos dos artigos 51.º e 52.º, ao cumprimento de deveres ou regras de conduta adequados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

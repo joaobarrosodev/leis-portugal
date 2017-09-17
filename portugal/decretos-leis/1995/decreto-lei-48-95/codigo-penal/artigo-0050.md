@@ -8,6 +8,8 @@
 
 4 - A decisão condenatória especifica sempre os fundamentos da suspensão e das suas condições.
 
-5 - O período de suspensão tem duração igual à da pena de prisão determinada na sentença, mas nunca inferior a um ano, a contar do trânsito em julgado da decisão.
+5 - O período de suspensão é fixado entre um e cinco anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15

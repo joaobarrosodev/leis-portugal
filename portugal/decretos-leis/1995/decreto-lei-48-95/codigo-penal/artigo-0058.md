@@ -1,6 +1,6 @@
 ###### Artigo 58.º — Prestação de trabalho a favor da comunidade
 
-1 - Se ao agente dever ser aplicada pena de prisão não superior a dois anos, o tribunal substitui-a por prestação de trabalho a favor da comunidade sempre que concluir que por este meio se realizam de forma adequada e suficiente as finalidades da punição.
+1 - Se ao agente dever ser aplicada pena de prisão não superior a dois anos, o tribunal substitui-a por prestação de trabalho a favor da comunidade sempre que concluir, nomeadamente em razão da idade do condenado, que se realizam, por este meio, de forma adequada e suficiente, as finalidades da punição.
 
 2 - A prestação de trabalho a favor da comunidade consiste na prestação de serviços gratuitos ao Estado, a outras pessoas colectivas de direito público ou a entidades privadas cujos fins o tribunal considere de interesse para a comunidade.
 
@@ -11,5 +11,7 @@
 5 - A pena de prestação de trabalho a favor da comunidade só pode ser aplicada com aceitação do condenado.
 
 6 - O tribunal pode ainda aplicar ao condenado as regras de conduta previstas nos n.os 1 a 3 do artigo 52.º, sempre que o considerar adequado a promover a respectiva reintegração na sociedade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
