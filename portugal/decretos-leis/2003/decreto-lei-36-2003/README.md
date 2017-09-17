@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-04-06 | Lei n.º 16/2008 |
 | 2008-07-26 | Decreto-Lei n.º 143/2008 |
 | 2008-10-01 | Decreto-Lei n.º 143/2008 |
+| 2017-09-17 | Lei n.º 83/2017 |
