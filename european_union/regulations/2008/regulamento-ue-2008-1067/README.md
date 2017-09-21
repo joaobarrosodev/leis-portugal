@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-10-31 | Regulamento (CE) n. o 1067/2008 da Comissão, de 30 de Outubro de 2008 |
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1253/2011 |
+| 2017-09-21 | REGULAMENTO DE EXECUÇÃO (UE) 2017/1586 |

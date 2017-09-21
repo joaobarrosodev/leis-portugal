@@ -4,13 +4,13 @@
 
 Os pedidos de certificados de importação são apresentados às autoridades competentes dos Estados-Membros semanalmente, até às 13 horas (hora de Bruxelas) de sexta-feira.
 
-2. Cada pedido de certificado indicará uma quantidade expressa em quilogramas, sem casas decimais, que não pode exceder:
+2. Cada pedido de certificado deve indicar uma quantidade expressa em quilogramas, sem casas decimais, que não pode exceder:
 
-— para os subcontingentes I, II e IV, a quantidade total aberta para o ano para o subcontingente em causa,
+— a quantidade total aberta para o subperíodo em causa para o subcontingente II a que se refere o artigo 3.º, n.º 1;
 
-— para o subcontingente III, a quantidade total aberta para o subperíodo em causa.
+— as quantidades totais anuais abertas para o contingente a que se refere o artigo 2.º, n.º 2, e para os subcontingentes I e III a que se refere o artigo 3.º, n.º 1.
 
-O pedido de certificado de importação e o certificado de importação mencionarão um único país de origem.
+O pedido de certificado de importação e o certificado de importação devem mencionar um único país de origem.
 
 3. O mais tardar na segunda-feira seguinte à semana da apresentação dos pedidos de certificados, as autoridades competentes enviarão, por via electrónica, à Comissão, até às 18h00 (hora de Bruxelas), uma notificação de cada pedido, por número de ordem, com indicação da origem do produto e da quantidade solicitada, ou da inexistência de pedidos.
 

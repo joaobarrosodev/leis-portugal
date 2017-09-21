@@ -28,24 +28,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 642/2010 da Comissão, de 20 de julho de 2010, que estabelece as normas de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita aos direitos de importação no setor dos cereais (JO L 187 de 21.7.2010, p. 5).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0002)) JO L 124 de 11.5.2006, p. 13.
+> ([^2^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0002)) JO L 114 de 26.4.2008, p. 3.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0003)) JO L 169 de 29.6.2007, p. 53.
+> ([^3^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0003)) JO L 253 de 11.10.1993, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0004)) JO L 358 de 31.12.2002, p. 88.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0005)) Ver anexo I.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0006)) JO L 161 de 29.6.1996, p. 125.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0007)) JO L 238 de 1.9.2006, p. 13.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0008)) JO L 189 de 29.7.2003, p. 12.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0009)) JO L 187 de 21.7.2010, p. 5.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0010)) JO L 114 de 26.4.2008, p. 3.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/ba88f1b8-f0e5-49b3-9c39-5f92f3dfb3f7.0019.03/DOC_1#src.E0011)) JO L 253 de 11.10.1993, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0004)) JO L 11 de 14.1.2017, p. 23.
