@@ -82,7 +82,9 @@ e) Em caso de dádivas directas, deve ser identificado o receptor;
 
 f) Quando se souber que os tecidos ou células são positivos para um marcador de uma doença infecciosa relevante, deve ser incluída a menção: «Perigo biológico»;
 
-g) Caso não seja possível incluir no rótulo do contentor primário as informações mencionadas nas alíneas d) e e), estas devem ser fornecidas num documento separado, que acompanhará o contentor primário. Este documento deverá ser embalado juntamente com o contentor primário por forma a assegurar-se que permanecem juntos.
+g) O Código Único Europeu aplicável aos tecidos e células distribuídos para aplicação em seres humanos ou a sequência de identificação da dádiva aplicável aos tecidos e células colocados em circulação para fins relacionados com processos de preparação prévios à sua distribuição;
+
+h) Caso não seja possível incluir no rótulo do contentor primário as informações mencionadas nas alíneas d), e) e g), estas devem ser fornecidas em documentação própria, que acompanhará o referido contentor.
 
 2 - Os dados a seguir indicados têm de constar ou do rótulo, ou da documentação que o acompanha:
 
@@ -104,6 +106,8 @@ h) Instruções para a notificação de reacções e incidentes adversos graves,
 
 i) Presença de resíduos potencialmente perigosos (antibióticos, óxido de etileno, etc.).
 
+j) No caso de tecidos e células importados, o país de colheita e o país de exportação caso sejam diferentes.
+
 F - Rotulagem exterior do contentor de transporte
 
 Para o transporte, o contentor primário tem de ser colocado num contentor de transporte cujo rótulo contenha, pelo menos, a seguinte informação:
@@ -119,3 +123,5 @@ d) Sempre que forem necessárias células vivas para funções do transplante, t
 e) Condições de transporte recomendadas (posição, temperatura, etc.);
 
 f) Instruções de segurança ou método de refrigeração, sempre que aplicável.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

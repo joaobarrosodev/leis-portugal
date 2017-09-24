@@ -20,6 +20,8 @@ d) Examinar quaisquer documentos ou outros registos relacionados com o objecto d
 
 6 - A ASST deve, igualmente, proceder a inspecções ou outras medidas de controlo a pedido das autoridades competentes de outro Estado membro, desde que justificado, em qualquer caso de incidente ou reacção adversa grave.
 
-7 - No que respeita às células reprodutivas e às células estaminais embrionárias e quando tais actos sejam realizados no âmbito da aplicação de técnicas de procriação medicamente assistida, compete ao CNPMA, em articulação com a Inspecção-Geral das Actividades em Saúde, abreviadamente designada por IGAS, exercer as competências referidas n.os 1, 2, 3, 4, 5 e 6.
+7 - No que respeita às células reprodutivas e às células estaminais embrionárias e quando tais atos sejam realizados no âmbito da aplicação de técnicas de procriação medicamente assistida ou da preservação de gâmetas, compete ao CNPMA, em articulação com a Inspeção-Geral das Atividades em Saúde, abreviadamente designada por IGAS, exercer as competências referidas nos n.os 1 a 6.
 
 8 - Sempre que solicitados por outro Estado membro ou pela Comissão Europeia, a ASST e o CNPMA devem prestar informações sobre os resultados das inspecções e medidas de controlo relacionadas com os requisitos previstos na presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

@@ -24,6 +24,14 @@
 
 [Artigo 8.º — Rastreabilidade](artigo-0008.md)
 
+[Artigo 8.º-A — Sistema de Codificação Europeu](artigo-0008-a.md)
+
+[Artigo 8.º-B — Formato do Código Único Europeu](artigo-0008-b.md)
+
+[Artigo 8.º-C — Requisitos relacionados com a aplicação do Código Único Europeu](artigo-0008-c.md)
+
+[Artigo 8.º-D — Validação e atualização do Compêndio dos Bancos de Tecidos e Células da UE](artigo-0008-d.md)
+
 [Artigo 9.º — Importação e exportação de tecidos e células de origem humana](artigo-0009.md)
 
 [Artigo 10.º — Conservação de registos](artigo-0010.md)
@@ -112,6 +120,8 @@
 
 [Anexo IX — Sistema de biovigilância](anexo-ix/anexo.md)
 
-[Anexo X](anexo-x/anexo.md)
+[Anexo X — Dados mínimos a conservar em conformidade com o artigo 8.º](anexo-x/anexo.md)
 
-[Anexo XI — Informação contida no sistema de codificação europeia](anexo-xi/anexo.md)
+[Anexo XI — Informação contida no Código Único Europeu](anexo-xi/anexo.md)
+
+[Anexo XII — Dados a registar no Compêndio dos Bancos de Tecidos e Células da UE](anexo-xii/anexo.md)

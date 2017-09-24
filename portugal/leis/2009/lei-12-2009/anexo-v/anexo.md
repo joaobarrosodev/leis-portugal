@@ -38,7 +38,7 @@ b) Ao tratamento com agentes imunossupressores;
 
 1.1.10 - Presença, no corpo do dador, de sinais físicos que sugiram risco de doenças transmissíveis;
 
-1.1.11 - Ingestão de substâncias ou exposição a substâncias, tais como cianeto, chumbo, mercúrio, ouro, que possam ser transmitidas aos receptores em doses susceptíveis de pôr em risco a sua saúde;
+1.1.11 - Ingestão de substâncias ou exposição a substâncias, tais como organofosforados, cianeto, chumbo, mercúrio ou ouro, que possam ser transmitidas aos recetores em doses suscetíveis de pôr em risco a sua saúde;
 
 1.1.12 - Antecedentes recentes de vacinação com vírus vivos atenuados, quando se considere que há risco de transmissão;
 
@@ -77,3 +77,5 @@ a) Gravidez, excepto para dadores de células do sangue do cordão umbilical, da
 b) Amamentação;
 
 c) No caso de células progenitoras hematopoiéticas, as potencialidades de transmissão de afecções herdadas.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

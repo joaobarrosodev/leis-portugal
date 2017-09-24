@@ -16,4 +16,8 @@ d) Assegurar que as actividades médicas, nomeadamente a selecção de dadores, 
 
 4 - As funções referidas no número anterior podem ser objecto de delegação desde que o delegado possua as qualificações referidas no n.º 1.
 
-5 - As unidades de colheita, bancos de tecidos e células e os serviços responsáveis pela sua aplicação devem comunicar, no âmbito da sua respectiva área de competência, à ASST ou ao CNPMA o nome da pessoa responsável, bem como do seu substituto em caso de ausência temporária ou definitiva.
+5 - No que respeita às células reprodutivas e às células estaminais embrionárias e quando tais atos sejam realizados no âmbito da aplicação de técnicas de procriação medicamente assistida ou da preservação de gâmetas, as qualificações e experiência da pessoa responsável são reguladas por diploma próprio.
+
+6 - As unidades de colheita, bancos de tecidos e células e os serviços responsáveis pela sua aplicação devem comunicar, no âmbito da sua respectiva área de competência, à ASST ou ao CNPMA o nome da pessoa responsável, bem como do seu substituto em caso de ausência temporária ou definitiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

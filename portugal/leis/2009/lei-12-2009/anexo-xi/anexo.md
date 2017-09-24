@@ -1,15 +1,21 @@
-## Anexo XI — Informação contida no sistema de codificação europeia
+## Anexo XI — Informação contida no Código Único Europeu
 
-a) Identificação das dádivas:
+a) Sequência de identificação da dádiva:
 
-Número único de identificação;
+i) Código do banco de tecidos e células;
 
-Identificação do banco de tecidos e células.
+ii) Número único da dádiva;
 
-b) Identificação do produto:
+b) Sequência de identificação do produto:
 
-Código do produto (nomenclatura básica);
+i) Código do produto;
 
-Número do fraccionamento (se aplicável);
+ii) Número do fracionamento;
 
-Data de validade.
+iii) Data de validade.
+
+Estrutura do Código Único Europeu
+
+(ver documento original)
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

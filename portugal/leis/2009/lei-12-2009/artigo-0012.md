@@ -26,12 +26,14 @@ d) Avaliação das análises laboratoriais exigidas aos dadores, tal como previs
 
 9 - Para efeitos do disposto no número anterior, os bancos de células e tecidos e as unidades de colheita devem disponibilizar o pessoal e o equipamento necessários à reconstituição do corpo do dador morto.
 
-10 - Ao dador e aos tecidos e células doados deve ser atribuído um código de identificação único durante a colheita ou no banco de tecidos e células de tecidos que assegure a identificação correcta do dador e a rastreabilidade de todo o material doado.
+10 - Ao dador e aos tecidos e células doados deve ser atribuído um número único de dádiva após a colheita que assegure a identificação correta do dador e a rastreabilidade de todo o material doado, tal como previsto nos n.os 2 e 3 do artigo 8.º
 
-11 - Para efeitos do disposto no número anterior, é criado a nível nacional um sistema de identificação de dadores que atribui um código único a cada dádiva e a cada produto a ela associado, de acordo com o anexo ii da presente lei, da qual faz parte integrante, sem prejuízo do sistema único de codificação europeia que venha a ser aprovado.
+11 - (Revogado.)
 
-12 - Os dados codificados devem ser introduzidos num registo nacional da responsabilidade da ASST ou do CNPMA, de acordo com a respectiva área de competência.
+12 - (Revogado.)
 
 13 - A documentação relativa ao dador deve ser conservada em conformidade com o estabelecido no n.º 1.4 do anexo viii da presente lei, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2015 - Diário da República n.º 5/2015, Série I de 2015-01-08](https://diariodarepublica.pt/dr/detalhe/lei/1-2015-66108232), em vigor a partir de 2015-01-13

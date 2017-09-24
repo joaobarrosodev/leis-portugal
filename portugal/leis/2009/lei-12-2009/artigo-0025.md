@@ -14,8 +14,10 @@
 
 7 - Os resultados dos procedimentos de avaliação e análise do dador devem ser documentados e toda e qualquer anomalia relevante detectada deve ser notificada de acordo com o anexo v da presente lei, da qual faz parte integrante.
 
-8 - As análises necessárias aos dadores devem ser realizadas por um laboratório certificado ou acreditado e autorizado pela ASST, para esse fim, com relação contratual ao banco de tecidos e células.
+8 - As análises necessárias aos dadores devem ser realizadas por um laboratório autorizado pela DGS para esse fim, com relação contratual com o banco de tecidos e células e, preferencialmente, acreditado para essas análises pelo Instituto Português de Acreditação, I. P.
 
 9 - Os procedimentos de dádiva e colheita de tecidos e células, bem como a sua recepção no banco de células e tecidos, devem cumprir os requisitos estabelecidos no anexo viii da presente lei, da qual faz parte integrante.
 
 10 - O disposto no n.º 8 não é aplicável às células reprodutivas, células estaminais embrionárias e outras células ou tecidos recolhidos no âmbito da aplicação de técnicas de procriação medicamente assistida.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

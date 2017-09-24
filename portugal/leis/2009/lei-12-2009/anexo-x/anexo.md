@@ -1,4 +1,4 @@
-## Anexo X
+## Anexo X — Dados mínimos a conservar em conformidade com o artigo 8.º
 
 Informação sobre os dados mínimos acerca do dador/receptor a serem mantidos, tal como exigido no artigo 8.º
 
@@ -8,7 +8,7 @@ Identificação do dador;
 
 Identificação da dádiva que incluirá, pelo menos:
 
-Identificação do organismo de colheita ou do banco de tecidos e células;
+Identificação do organismo de colheita (incluindo os contactos) ou do banco de tecidos e células;
 
 Número único de identificação das dádivas;
 
@@ -28,13 +28,13 @@ Número da pool (se aplicável);
 
 Número do fraccionamento (se aplicável);
 
-Data de validade;
+Data de validade (se aplicável);
 
 Estatuto dos tecidos ou células (por exemplo, em quarentena, adequadas para utilização, etc.);
 
 Descrição e origem dos produtos, etapas de processamento aplicadas, materiais e aditivos que entraram em contacto com os tecidos e células e que influenciam a sua qualidade e ou segurança;
 
-Identificação da instalação que emite o rótulo final;
+Código Único Europeu (se aplicável);
 
 Identificação da aplicação em seres humanos que incluirá, pelo menos:
 
@@ -55,3 +55,7 @@ d) Identificação do produto;
 e) Identificação do receptor;
 
 f) Data da aplicação.
+
+g) Código Único Europeu (se aplicável).
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

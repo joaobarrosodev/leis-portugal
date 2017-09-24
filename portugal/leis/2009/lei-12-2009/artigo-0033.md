@@ -13,3 +13,5 @@ d) Processamento, armazenamento e distribuição de tecidos e células;
 e) Requisitos para a distribuição directa ao receptor de tecidos e células específicos;
 
 f) Biovigilância.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

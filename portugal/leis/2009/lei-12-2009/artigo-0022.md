@@ -4,14 +4,18 @@
 
 2 - O sangue do cordão umbilical armazenado em bancos públicos estará à disposição de todos os doentes com indicação terapêutica para a sua utilização, incluindo o próprio dador.
 
-3 - Sem prejuízo do disposto no n.º 1, os dadores vivos podem receber uma compensação estritamente limitada ao reembolso das despesas efectuadas ou dos prejuízos imediatamente resultantes da dádiva, nos termos do artigo 9.º do anexo à Lei n.º 22/2007, de 29 de Junho.
+3 - O sangue do cordão umbilical armazenado em bancos privados só pode ser usado para familiares quando tiverem sido obedecidas as regras dos bancos públicos, nomeadamente no que respeita à seleção das dadoras e a exames complementares de diagnóstico, não podendo aqueles bancos publicitar aos seus clientes a utilização familiar como uma mais-valia da criopreservação que efetuam quando tal não se verifique.
 
-4 - As condições de que depende a atribuição da compensação prevista no número anterior são definidas por despacho do Ministro da Saúde.
+4 - Sem prejuízo do disposto no n.º 1, os dadores vivos podem receber uma compensação estritamente limitada ao reembolso das despesas efectuadas ou dos prejuízos imediatamente resultantes da dádiva, nos termos do artigo 9.º do anexo à Lei n.º 22/2007, de 29 de Junho.
 
-5 - Aos receptores não pode ser exigido qualquer pagamento pelos tecidos ou células recebidos.
+5 - As condições de que depende a atribuição da compensação prevista no número anterior são definidas por despacho do Ministro da Saúde.
 
-6 - A prestação de serviços no âmbito da recolha, colheita, análise, processamento, preservação, armazenamento, distribuição e aplicação de tecidos e células de origem humana obedece às condições de autorização, segurança, qualidade e publicidade previstas na presente lei.
+6 - Aos receptores não pode ser exigido qualquer pagamento pelos tecidos ou células recebidos.
 
-7 - A promoção e publicidade da dádiva devem realizar-se sempre em termos genéricos, obedecendo aos princípios da transparência, rigor científico, fidedignidade e inteligibilidade da informação, sem procurar benefícios para pessoas concretas, e evidenciando o seu carácter voluntário, altruísta e desinteressado.
+7 - A prestação de serviços no âmbito da recolha, colheita, análise, processamento, preservação, armazenamento, distribuição e aplicação de tecidos e células de origem humana obedece às condições de autorização, segurança, qualidade e publicidade previstas na presente lei.
 
-8 - Considera-se publicidade enganosa a que induz em erro acerca da utilidade real da obtenção, processamento, preservação e armazenamento de células e tecidos humanos, quando esta não esteja cientificamente suportada, de acordo com os critérios científicos definidos ou aceites pela ASST ou pelo CNPMA.
+8 - A promoção e publicidade da dádiva devem realizar-se sempre em termos genéricos, obedecendo aos princípios da transparência, rigor científico, fidedignidade e inteligibilidade da informação, sem procurar benefícios para pessoas concretas, e evidenciando o seu carácter voluntário, altruísta e desinteressado.
+
+9 - Considera-se publicidade enganosa a que induz em erro acerca da utilidade real da obtenção, processamento, preservação e armazenamento de células e tecidos humanos, quando esta não esteja cientificamente suportada, de acordo com os critérios científicos definidos ou aceites pela ASST ou pelo CNPMA.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24

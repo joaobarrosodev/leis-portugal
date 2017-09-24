@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Autorização
 
-1 - As actividades referidas nos n.os 2 e 3 do artigo anterior só podem ser realizadas por serviços que tenham sido autorizados, respectivamente, pela ASST e nos termos do n.º 1 do artigo 5.º da Lei n.º 32/2006, de 26 de Julho.
+1 - As atividades referidas nos n.os 2 e 4 do artigo anterior só podem ser realizadas por serviços que tenham sido autorizados, respetivamente, pela DGS e pelo IPST, I. P., e as referidas no n.º 3 só podem ser realizadas nos termos do n.º 1 do artigo 5.º da Lei n.º 32/2006, de 26 de julho.
 
 2 - Nenhuma actividade referente à colheita de células reprodutivas humanas e de células estaminais embrionárias ou outras células e tecidos colhidos no âmbito da aplicação de técnicas de procriação medicamente assistida pode ser realizada fora dos centros autorizados de acordo com as condições estabelecidas pelo CNPMA ao abrigo do disposto no artigo 5.º e na alínea b) do n.º 2 do artigo 30.º da Lei n.º 32/2006, de 26 de Julho.
 
@@ -38,14 +38,18 @@ e) Plano anual de actividades;
 
 f) Memória descritiva donde constem a natureza da aplicação, os meios de que dispõe o serviço para a realização da actividade solicitada e o tipo de tecido ou células para que é solicitada a referida autorização.
 
+g) Parecer favorável do IPST, I. P., no âmbito das suas competências em matéria de planeamento estratégico.
+
 10 - A ASST, depois de confirmar que o serviço reúne os requisitos constantes da presente lei, procede à emissão da autorização, indicando quais as actividades e processos de preparação de tecidos e células autorizados e em que condições, tudo especificado em certificado emitido para o efeito.
 
 11 - Os serviços não podem proceder a qualquer alteração substancial das suas actividades e processos de preparação de tecidos e células sem a aprovação prévia, por escrito, da ASST.
 
 12 - A autorização concedida nos termos do n.º 10 pode ser suspensa ou revogada pela ASST caso as inspecções ou medidas de controlo efectuadas nos termos do artigo seguinte comprovem que o serviço não cumpre os requisitos constantes da presente lei.
 
-13 - No que respeita às células reprodutivas e às células estaminais embrionárias e quando tais actos sejam realizados no âmbito da aplicação de técnicas de procriação medicamente assistida, cabe ao CNPMA exercer as competências referidas nos n.os 6, 7, 8 e 11.
+13 - No que respeita às células reprodutivas e às células estaminais embrionárias e quando tais atos sejam realizados no âmbito da aplicação de técnicas de procriação medicamente assistida ou da preservação de gâmetas, cabe ao CNPMA exercer as competências referidas nos n.os 6, 7, 8 e 11.
 
 14 - Para efeitos de adoptar as medidas referidas no n.º 12, a ASST deve proceder, sempre que possível, à audiência do interessado, nos termos dos artigos 100.º e seguintes do Código do Procedimento Administrativo.
 
 15 - As situações em que pode ser suspensa ou revogada a autorização de funcionamento dos centros em que são ministradas as técnicas de procriação medicamente assistida são definidas em diploma próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 99/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/lei/99-2017-108052021), em vigor a partir de 2017-09-24
