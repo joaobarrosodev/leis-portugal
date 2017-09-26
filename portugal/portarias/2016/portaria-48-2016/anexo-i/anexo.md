@@ -22,4 +22,8 @@ i) Ustecinumab.
 
 j) Secucinumab.
 
+k) Ixecizumab.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 282/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/portaria/282-2017-108205179), em vigor a partir de 2017-09-26
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 198/2016 - Diário da República n.º 138/2016, Série I de 2016-07-20](https://diariodarepublica.pt/dr/detalhe/portaria/198-2016-74985439), em vigor a partir de 2016-07-21

@@ -2,7 +2,7 @@
 
 Registo mínimo
 
-O registo mínimo é feito através dos Serviços Farmacêuticos dos Hospitais do Serviço Nacional de Saúde, devendo incluir os dados seguintes:
+O registo mínimo é feito através dos Serviços Farmacêuticos dos Hospitais (SFH) do SNS, devendo incluir os seguintes dados:
 
 a) Data de dispensa;
 
@@ -32,4 +32,6 @@ m) Data de notificação;
 
 n) Data do fim da terapêutica.
 
-Estes elementos devem ser reportados mensalmente através do formulário acessível na página eletrónica do INFARMED, I. P., incluindo dados relativos a todos os doentes e ser enviado para o endereço de e-mail comparticipa.medicamentos@infarmed.pt.
+Estes elementos devem ser reportados mensalmente através da página eletrónica do INFARMED, I. P., incluindo os dados relativos a todos os doentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 282/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/portaria/282-2017-108205179), em vigor a partir de 2017-09-26
