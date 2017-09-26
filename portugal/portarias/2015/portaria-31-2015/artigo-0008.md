@@ -32,9 +32,9 @@ c) Formação agrícola de outras tipologias financiadas no âmbito do desenvolv
 
 3 - A formação prevista na alínea e) do n.º 1 é, sucessivamente, a seguinte:
 
-a) Formação com base nas unidades de formação de curta duração do referencial de formação 621312, «Técnico/a de Produção Agropecuária», de nível 4, do Catálogo Nacional de Qualificações, constituída pelo código 7580, de 50 horas de duração, no prazo máximo de 12 meses a contar da data de aceitação da concessão do apoio;
+a) Formação com base nas unidades de formação de curta duração do referencial de formação 621312, «Técnico/a de Produção Agropecuária», de nível 4, do Catálogo Nacional de Qualificações, constituída pelo código 7580, de 50 horas de duração;
 
-b) Formação complementar, nomeadamente na tipologia «formação-ação» ou formação modular do Catálogo Nacional de Qualificações, no prazo máximo de 24 meses a contar da data de aceitação da concessão do apoio, com uma duração mínima de 150 horas, numa ou em ambas as áreas abaixo indicadas:
+b) Formação complementar nomeadamente na tipologia «formação-ação» ou formação modular do Catálogo Nacional de Qualificações, com uma duração mínima de 150 horas numa ou em ambas as áreas abaixo indicadas:
 
 i) Área da produção agrícola ou animal diretamente relacionada com o setor do investimento;
 
@@ -42,7 +42,11 @@ ii) Área de gestão.
 
 c) Formação complementar por recurso aos serviços de aconselhamento agrícola nos termos do sistema de aconselhamento agrícola e florestal criado pela Portaria n.º 151/2016, de 26 de maio.
 
-4 - Para efeitos de atribuição da majoração relativa à instalação em regime de exclusividade, os beneficiários devem assegurar o cumprimento desta condição no prazo de doze meses a contar da data de aceitação da concessão do apoio e manter a respetiva condição durante todo o período de duração do plano empresarial.
+4 - A realização da formação prevista no número anterior é verificada em sede de último pedido de pagamento.
+
+5 - Para efeitos de atribuição da majoração relativa à instalação em regime de exclusividade, os beneficiários devem assegurar o cumprimento desta condição no prazo de doze meses a contar da data de aceitação da concessão do apoio e manter a respetiva condição durante todo o período de duração do plano empresarial.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 283/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/portaria/283-2017-108205180), em vigor a partir de 2017-09-26, produz efeitos a partir de 2015-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 85-A/2017 - Diário da República n.º 40/2017, 1º Suplemento, Série I de 2017-02-24](https://diariodarepublica.pt/dr/detalhe/portaria/85-a-2017-106522755), em vigor a partir de 2017-02-25, produz efeitos a partir de 2016-03-30
 

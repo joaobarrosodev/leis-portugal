@@ -4,6 +4,8 @@
 
 2 - O último pedido de pagamento deve ser acompanhado dos comprovativos das despesas de investimento efetivamente realizadas e pagas, devendo os respetivos comprovativos e demais documentos que o integram ser submetidos eletronicamente de acordo com os procedimentos aprovados pela IFAP, I. P., e divulgados no respetivo portal em www.ifap.pt.
 
-3 - O IFAP, I. P., ou as entidades a quem este delegar poderes para o efeito, analisam os pedidos de pagamento referidos nos números anteriores e emitem parecer do qual resulta o montante a pagar ao beneficiário.
+3 - O último pedido de pagamento deve ser acompanhado dos comprovativos das despesas de investimento efetivamente realizadas e pagas, bem como da realização da formação prevista no n.º 3 do artigo 8.º, devendo os respetivos comprovativos e demais documentos que o integram ser submetidos eletronicamente de acordo com os procedimentos aprovados pela IFAP, I. P., e divulgados no respetivo portal em www.ifap.pt.
 
 4 - Para efeitos do disposto no número anterior, podem ser solicitados aos beneficiários elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta fundamento para a não aprovação do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 283/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/portaria/283-2017-108205180), em vigor a partir de 2017-09-26, produz efeitos a partir de 2015-02-13
