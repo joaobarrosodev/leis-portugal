@@ -4,9 +4,15 @@
 
 2 - O relatório e contas anual dos organismos de investimento coletivo contém ainda:
 
-a) O montante total das remunerações do exercício económico, subdividido em remunerações fixas e variáveis, pagas pela entidade responsável pela gestão aos seus colaboradores, o número de beneficiários e, se aplicável, as comissões de desempenho pagas pelo organismo de investimento coletivo;
+a) O montante total das remunerações do exercício económico, subdividido em remunerações fixas e variáveis, pagas pela entidade responsável pela gestão aos seus colaboradores, o número de beneficiários e, se aplicável, os montantes pagos diretamente pelo próprio organismo de investimento coletivo, incluindo as comissões de desempenho pagas pelo organismo de investimento coletivo;
 
-b) O montante agregado da remuneração repartido pelos membros executivos dos órgãos sociais e pelos restantes colaboradores da entidade responsável pela gestão cujas atividades tenham um impacto significativo no perfil de risco do organismo de investimento coletivo.
+b) O montante agregado da remuneração discriminado por categorias de colaboradores, incluindo os indicados na alínea b) do n.º 2 do artigo 78.º;
+
+c) A descrição do modo como a remuneração e os benefícios foram calculados;
+
+d) Os resultados da verificação do cumprimento da política e procedimentos de remuneração, a que se referem as alíneas b) e c) do n.º 1 do anexo i, incluindo as irregularidades ocorridas;
+
+e) As alterações significativas da política de remuneração adotada.
 
 3 - Caso o organismo de investimento coletivo distribua um rendimento intercalar, o relatório e contas semestral deve indicar o resultado deduzido de impostos para o semestre respetivo e montante de rendimento pago ou a pagar.
 
@@ -35,3 +41,5 @@ f) O controlo dos movimentos de subscrição e de resgate das unidades de partic
 g) O cumprimento dos deveres de registo relativos aos ativos não financeiros, quando aplicável.
 
 9 - O conteúdo e o formato do relatório e contas anual de organismo de investimento alternativo obedecem ao disposto no Regulamento Delegado (UE) n.º 231/2013 da Comissão Europeia, de 19 de dezembro de 2012.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

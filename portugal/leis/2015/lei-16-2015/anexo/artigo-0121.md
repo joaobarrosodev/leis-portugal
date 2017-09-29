@@ -4,7 +4,7 @@
 
 a) Cumprir a lei, os regulamentos, os documentos constitutivos dos organismos de investimento coletivo e o contrato celebrado com a entidade responsável pela gestão, designadamente no que se refere à aquisição, alienação, subscrição, resgate, reembolso e à extinção de unidades de participação do organismo de investimento coletivo;
 
-b) Guardar os ativos, com exceção de numerário, do organismo de investimento coletivo, nos seguintes termos:
+b) Guardar os ativos do organismo de investimento coletivo, nos seguintes termos:
 
 i) No que respeita a instrumentos financeiros que podem ser recebidos em depósito ou inscritos em registo:
 
@@ -47,3 +47,5 @@ j) Informar imediatamente a entidade responsável pela gestão da alteração do
 a) Da receção de todos os pagamentos efetuados pelos participantes ou em nome destes no momento da subscrição de unidades de participação;
 
 b) Do correto registo de qualquer numerário do organismo de investimento coletivo em contas abertas em nome do organismo de investimento coletivo ou da entidade responsável pela gestão que age em nome deste, num banco central, numa instituição de crédito da União Europeia ou num banco autorizado num país terceiro ou noutra entidade da mesma natureza no mercado relevante onde são exigidas contas em numerário, desde que essa entidade esteja sujeita a regulamentação e supervisão prudenciais eficazes que tenham o mesmo efeito que a legislação da União e sejam efetivamente aplicadas, nos termos dos n.os 5 a 7 do artigo 306.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

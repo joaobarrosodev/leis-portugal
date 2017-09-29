@@ -14,9 +14,9 @@ e) Procedimentos que permitam inquirir acerca do comportamento da entidade respo
 
 f) Procedimentos que permitam à entidade responsável pela gestão analisar o desempenho do depositário relativamente às suas obrigações contratuais.
 
-2 - Quando a entidade responsável pela gestão do organismo de investimento coletivo não tiver sede ou sucursal em Portugal, o contrato com o depositário deve regular especificamente o fluxo de informações necessário para permitir a este exercer as respetivas funções em conformidade com a legislação aplicável e os documentos constitutivos do organismo de investimento coletivo.
+2 - (Revogado).
 
-3 - No caso referido no número anterior, as partes podem incluir os elementos respeitantes aos meios e procedimentos referidos nas alíneas c) e d) do n.º 1 num contrato autónomo.
+3 - (Revogado).
 
 4 - O contrato com o depositário deve igualmente incluir os seguintes elementos relativos à troca de informações e deveres em matéria de confidencialidade e de branqueamento de capitais:
 
@@ -45,3 +45,5 @@ b) As condições em que o contrato pode ser alterado ou cessado;
 c) Em caso de substituição de depositário, o procedimento pelo qual o anterior depositário transmite ao novo depositário as informações relevantes;
 
 d) Nos casos em que as partes aceitam utilizar meios eletrónicos para a transmissão de parte ou da totalidade das informações que trocam entre si, a forma como é mantido o registo dessas informações.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29

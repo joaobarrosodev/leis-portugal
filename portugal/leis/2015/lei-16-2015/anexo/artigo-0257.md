@@ -21,3 +21,7 @@ h) O incumprimento de deveres relativos ao exercício da função de depositári
 i) A realização de ações publicitárias sem a observância dos requisitos exigidos;
 
 j) Incumprimento de deveres relativos a entidades e atividades relacionadas com organismos de investimento coletivo e fundos de pensões abertos de adesão individual, previstos em legislação nacional ou da União Europeia ou na respetiva regulamentação, não punidos como contraordenação muito grave.
+
+k) O incumprimento de ordens ou mandados legítimos da CMVM ou de determinações emitidas pelo Banco de Portugal, transmitidas por escrito aos seus destinatários.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

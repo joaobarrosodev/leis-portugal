@@ -50,10 +50,16 @@ w) A inobservância das regras relativas à transmissão, agregação e afetaç�
 
 x) O incumprimento das regras relativas à guarda de ativos;
 
-y) A subcontratação de funções de depositário fora dos casos admitidos;
+y) A subcontratação de funções de entidade gestora ou depositário fora dos casos admitidos;
 
 z) O incumprimento das regras relativas à reutilização de ativos;
 
 aa) A cobrança indevida de custos ao organismo de investimento coletivo ou aos participantes;
 
 bb) A omissão de elaboração, a elaboração defeituosa ou a omissão de comunicação do relatório e contas dos organismos de investimento coletivo sob gestão.
+
+cc) A obtenção de autorizações com base em falsas declarações ou por outro meio irregular;
+
+dd) O incumprimento de ordens ou mandados legítimos da CMVM ou de determinações emitidas pelo Banco de Portugal, transmitidas por escrito aos seus destinatários, se, após notificação da CMVM ou do Banco de Portugal para o cumprimento de ordem, mandado ou determinação anteriormente emitida, com a indicação expressa que o incumprimento constitui contraordenação muito grave, o destinatário não cumprir a ordem, mandado ou determinação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

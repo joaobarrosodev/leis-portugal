@@ -6,15 +6,17 @@ a) Pela perda, por si ou por terceiro subcontratado, de instrumentos financeiros
 
 b) Por qualquer prejuízo sofrido pelos participantes em resultado do incumprimento doloso ou por negligência das suas obrigações.
 
-2 - Em caso de perda de um instrumento financeiro confiado à sua guarda, o depositário deve em tempo útil devolver à entidade responsável pela gestão um instrumento financeiro do mesmo tipo ou o montante correspondente.
+2 - Em caso de perda de um instrumento financeiro confiado à sua guarda, o depositário de organismo de investimento coletivo deve em tempo útil devolver à entidade responsável pela gestão um instrumento financeiro do mesmo tipo ou o montante correspondente.
 
-3 - O depositário não é responsável pela perda se provar que a mesma ocorreu devido a acontecimentos externos que estejam fora do seu controlo razoável e cujas consequências não poderiam ter sido evitadas apesar de todos os esforços razoáveis.
+3 - O depositário de organismo de investimento coletivo não é responsável pela perda se provar que a mesma ocorreu devido a acontecimentos externos que estejam fora do seu controlo razoável e cujas consequências não poderiam ter sido evitadas apesar de todos os esforços razoáveis.
 
-4 - O depositário é responsável perante os participantes, de forma direta ou indireta, através da entidade responsável pela gestão, consoante a natureza jurídica da relação entre o depositário, a entidade responsável pela gestão e os participantes.
+4 - O depositário de organismo de investimento coletivo é responsável perante os participantes, podendo estes invocar essa responsabilidade de forma direta ou indireta, através da entidade responsável pela gestão, consoante a natureza jurídica da relação entre o depositário, a entidade responsável pela gestão e os participantes, desde que tal não conduza à duplicação de recursos nem ao tratamento não equitativo dos participantes.
 
-5 - Sem prejuízo do disposto no número seguinte, o depositário é responsável independentemente de, por acordo da entidade responsável pela gestão e mediante contrato escrito, subcontratar a um terceiro a guarda de parte ou da totalidade dos instrumentos financeiros.
+5 - Sem prejuízo do disposto no número seguinte, o depositário de organismo de investimento coletivo é responsável independentemente de, por acordo da entidade responsável pela gestão e mediante contrato escrito, subcontratar a um terceiro a guarda de parte ou da totalidade dos instrumentos financeiros.
 
-6 - Em caso de perda de instrumentos financeiros confiados à guarda de um terceiro nos termos do artigo 124.º, o depositário pode exonerar-se da sua responsabilidade civil se provar que:
+6 - A responsabilidade civil do depositário de organismos de investimento coletivo não pode ser exonerada nem limitada por via contratual, sob pena de nulidade do contrato, salvo nos casos referidos nos números seguintes.
+
+7 - Em caso de perda de instrumentos financeiros confiados à guarda de um terceiro nos termos do artigo 124.º, o depositário de OIA de subscrição particular ou dirigido exclusivamente a investidores profissionais pode exonerar-se da sua responsabilidade civil se provar que:
 
 a) Foram cumpridos todos os requisitos de subcontratação de funções de guarda estabelecidos no n.º 2 do artigo 124.º;
 
@@ -22,7 +24,7 @@ b) Foi celebrado um contrato escrito entre o depositário e o terceiro que trans
 
 c) Foi celebrado um contrato escrito entre o depositário e a entidade responsável pela gestão que prevê expressamente a possibilidade de o depositário se exonerar da sua responsabilidade e estipula a razão objetiva da contratação de tal exoneração.
 
-7 - Caso a legislação de um país terceiro exija que certos instrumentos financeiros sejam confiados à guarda de uma entidade local e não existam entidades locais que cumpram os requisitos de subcontratação estabelecidos na subalínea ii) da alínea d) do n.º 2 do artigo 124.º, o depositário pode exonerar-se da sua responsabilidade nas seguintes condições:
+8 - Caso a legislação de um país terceiro exija que certos instrumentos financeiros sejam confiados à guarda de uma entidade local e não existam entidades locais que cumpram os requisitos de subcontratação estabelecidos na subalínea ii) da alínea d) do n.º 2 do artigo 124.º, o depositário de OIA de subscrição particular ou dirigido exclusivamente a investidores profissionais pode exonerar-se da sua responsabilidade civil nas seguintes condições:
 
 a) Os documentos constitutivos do organismo de investimento coletivo em causa permitam expressamente essa exoneração nas condições estabelecidas no presente número;
 
@@ -33,3 +35,5 @@ c) A entidade responsável pela gestão tenha cometido o depositário de subcont
 d) Tenha sido celebrado um contrato escrito entre o depositário e a entidade responsável pela gestão que permita expressamente a exoneração; e
 
 e) Tenha sido celebrado um contrato escrito entre o depositário e o terceiro que transfira expressamente a responsabilidade do depositário para a entidade local em causa e permita à entidade responsável pela gestão ou ao depositário em nome desta responsabilizar de forma idêntica a entidade local relativamente à perda dos instrumentos financeiros.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

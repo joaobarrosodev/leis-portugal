@@ -1,7 +1,11 @@
-###### Artigo 260.º — Cumprimento do dever violado
+###### Artigo 260.º — Injunções e cumprimento do dever violado
 
-1 - Sempre que o ilícito de mera ordenação social resulte da omissão de um dever, o pagamento da coima ou o cumprimento da sanção acessória não dispensam o infrator do cumprimento do dever, se este ainda for possível.
+1 - Sempre que o ilícito de mera ordenação social resulte da violação de um dever, o pagamento da coima ou o cumprimento da sanção acessória não dispensam o infrator do cumprimento do dever se tal ainda for possível.
 
 2 - O infrator pode ser sujeito pela autoridade competente para o processo de contraordenação à injunção de cumprir o dever em causa.
 
-3 - Se a injunção não for cumprida no prazo fixado, o agente incorre na sanção prevista para as contraordenações muito graves.
+3 - A CMVM, o Banco de Portugal ou o tribunal podem determinar a adoção de condutas ou providências concretas, designadamente as que forem necessárias para cessar a conduta ilícita ou evitar as suas consequências.
+
+4 - Se as injunções referidas nos números anteriores não forem cumpridas no prazo fixado pela CMVM, pelo Banco de Portugal ou pelo tribunal, o agente incorre na sanção prevista para as contraordenações muito graves.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

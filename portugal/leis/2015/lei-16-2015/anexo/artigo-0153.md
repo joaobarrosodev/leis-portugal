@@ -8,7 +8,7 @@
 
 4 - O documento com informações fundamentais destinadas aos investidores contém, em relação ao organismo de investimento coletivo em causa, os seguintes elementos essenciais:
 
-a) A sua identificação;
+a) A identificação do organismo de investimento coletivo e da CMVM na qualidade de autoridade competente;
 
 b) Breve descrição dos objetivos de investimento e da sua política de investimentos;
 
@@ -30,4 +30,8 @@ b) Redigido de modo sucinto e em linguagem não técnica, não induzindo em erro
 
 c) Usado sem alteração ou aditamentos, com exceção da tradução, em todos os Estados membros em que o organismo de investimento coletivo em valores mobiliários tenha notificado a comercialização das suas unidades de participação.
 
-8 - O disposto no n.º 1 não é aplicável aos organismos de investimento alternativo de subscrição particular ou dirigidos exclusivamente a investidores qualificados.
+8 - O documento com informações fundamentais destinadas aos investidores inclui ainda a indicação de que os detalhes da política de remuneração atualizada, designadamente a descrição do modo como a remuneração e os benefícios são calculados, a identidade das pessoas responsáveis pela atribuição da remuneração e dos benefícios e a composição da comissão de remunerações, caso exista, estão disponíveis num sítio da internet devidamente referenciado e de que será facultada gratuitamente uma cópia em papel, mediante pedido.
+
+9 - O disposto no n.º 1 não é aplicável aos organismos de investimento alternativo de subscrição particular ou dirigidos exclusivamente a investidores qualificados.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

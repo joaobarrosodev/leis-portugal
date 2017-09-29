@@ -2,7 +2,7 @@
 
 1 - O depositário não pode subcontratar em terceiros as suas funções, com exceção da função de guarda de ativos.
 
-2 - A subcontratação pelo depositário da função de guarda de ativos depende do cumprimento das seguintes condições:
+2 - A subcontratação pelo depositário da função de guarda de ativos depende da celebração de contrato escrito, bem como do cumprimento das seguintes condições:
 
 a) As funções não sejam subcontratadas com o intuito de evitar o cumprimento dos requisitos do presente Regime Geral;
 
@@ -26,7 +26,7 @@ iv) Apenas reutilize os ativos no caso de organismos de investimento alternativo
 
 3.º) Essa possibilidade se encontre prevista nos documentos constitutivos.
 
-v) Cumpra as obrigações gerais e as proibições previstas na alínea b) do n.º 1 do artigo 121.º e nos n.os 2 e 3 do artigo anterior.
+v) Cumpra as obrigações gerais e as proibições previstas na alínea b) do n.º 1 do artigo 121.º, no artigo 121.º-A, na alínea a) do n.º 1 e nos n.os 2 e 3 do artigo anterior, e na alínea d) do n.º 1 do artigo 128.º
 
 e) A possibilidade de subcontratação esteja expressamente prevista no contrato com o depositário nos termos do n.º 6 do artigo 128.º
 
@@ -36,6 +36,8 @@ a) Os participantes do organismo de investimento coletivo em causa tenham sido d
 
 b) A entidade responsável pela gestão tenha encarregado o depositário de subcontratar a guarda dos instrumentos financeiros à entidade local em causa.
 
-4 - O terceiro subcontratado pode, por sua vez, subcontratar as funções subcontratadas pelo depositário, nas mesmas condições, aplicando-se, nesse caso, às partes relevantes, com as necessárias adaptações, o disposto nos n.os 5 e 6 do artigo 122.º
+4 - O terceiro subcontratado pode, por sua vez, subcontratar as funções subcontratadas pelo depositário, nas mesmas condições, aplicando-se, nesse caso, às partes relevantes, com as necessárias adaptações, o disposto no n.º 5 do artigo 122.º
 
 5 - Para efeitos do presente artigo, não é considerada subcontratação de funções de guarda a prestação de serviços de liquidação por sistemas de liquidação de valores mobiliários ou de serviços equiparados no caso de prestação por entidades de países terceiros.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

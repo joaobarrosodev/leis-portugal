@@ -60,6 +60,8 @@
 
 [Artigo 18.º — Subscrição e resgate](anexo/artigo-0018.md)
 
+[Artigo 18.º-A — Instrução de pedidos e comunicações](anexo/artigo-0018-a.md)
+
 ### Capítulo II — Condições de acesso e de exercício da atividade
 
 [Artigo 19.º — Autorização e constituição](anexo/artigo-0019.md)
@@ -228,6 +230,8 @@
 
 [Artigo 87.º — Pedidos de informação do público e das autoridades competentes](anexo/artigo-0087.md)
 
+[Artigo 87.º-A — Comunicação interna de factos, provas e informações](anexo/artigo-0087-a.md)
+
 [Artigo 88.º — Prazo de conservação](anexo/artigo-0088.md)
 
 ##### Subsecção III — Conflitos de interesses e operações proibidas
@@ -311,6 +315,12 @@
 [Artigo 120.º — Depositário](anexo/artigo-0120.md)
 
 [Artigo 121.º — Deveres do depositário](anexo/artigo-0121.md)
+
+[Artigo 121.º-A — Reutilização de ativos sob guarda](anexo/artigo-0121-a.md)
+
+[Artigo 121.º-B — Regime dos ativos em caso de insolvência do depositário](anexo/artigo-0121-b.md)
+
+[Artigo 121.º-C — Regime de comunicação interna de factos, provas e informações](anexo/artigo-0121-c.md)
 
 [Artigo 122.º — Responsabilidade do depositário](anexo/artigo-0122.md)
 
@@ -660,6 +670,8 @@
 
 [Artigo 250.º — Cooperação na supervisão de entidades gestoras de organismos de investimento alternativo de países terceiros](anexo/artigo-0250.md)
 
+[Artigo 250.º-A — Informações, provas e denúncias relativas a infrações](anexo/artigo-0250-a.md)
+
 [Artigo 251.º — Comunicação de irregularidades](anexo/artigo-0251.md)
 
 [Artigo 252.º — Cooperação e troca de informação](anexo/artigo-0252.md)
@@ -684,7 +696,7 @@
 
 [Artigo 259.º — Formas da infração](anexo/artigo-0259.md)
 
-[Artigo 260.º — Cumprimento do dever violado](anexo/artigo-0260.md)
+[Artigo 260.º — Injunções e cumprimento do dever violado](anexo/artigo-0260.md)
 
 [Artigo 261.º — Sanções acessórias](anexo/artigo-0261.md)
 
@@ -724,6 +736,10 @@
 
 [Artigo 278.º — Divulgação de decisões](anexo/artigo-0278.md)
 
+[Artigo 279.º-A — Comunicação de decisões e informação](anexo/artigo-0279-a.md)
+
 [Anexo I — Política de Remuneração](anexo-i/anexo.md)
 
 ## Anexo II
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29

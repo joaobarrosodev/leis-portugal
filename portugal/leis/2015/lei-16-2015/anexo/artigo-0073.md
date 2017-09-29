@@ -6,10 +6,14 @@
 
 3 - Sempre que uma entidade gestora administre mais do que um organismo de investimento coletivo deve considerar cada um deles como um cliente, tendo em vista a prevenção de conflito de interesses e, quando inevitáveis, a sua resolução de acordo com princípios de equidade e não discriminação.
 
-4 - A entidade gestora deve adotar políticas e procedimentos apropriados para evitar práticas de má administração relativamente às quais se possa prever, de forma razoável, que afetem a estabilidade e a integridade do mercado.
+4 - A entidade gestora, no exercício das respetivas funções, atua com honestidade, equidade e profissionalismo.
 
-5 - Dando cumprimento ao dever de atuação no interesse dos participantes, a entidade gestora:
+5 - A entidade gestora deve adotar políticas e procedimentos apropriados para evitar práticas de má administração relativamente às quais se possa prever, de forma razoável, que afetem a estabilidade e a integridade do mercado.
+
+6 - Dando cumprimento ao dever de atuação no interesse dos participantes, a entidade gestora:
 
 a) Não cobra ou imputa ao organismo de investimento coletivo, ou aos seus participantes, custos que não se encontrem previstos nos respetivos documentos constitutivos;
 
 b) Assegura-se da formação adequada das entidades encarregadas da comercialização, fornecendo, de modo e em tempo adequados, informação relevante sobre o organismo de investimento coletivo e as unidades de participação às entidades comercializadoras.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29
