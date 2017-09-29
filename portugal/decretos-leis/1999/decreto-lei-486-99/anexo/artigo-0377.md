@@ -4,7 +4,11 @@
 
 2 - A pedido da instituição congénere, a CMVM comunica imediatamente qualquer informação solicitada para efeito do disposto no número anterior e, caso tal não seja possível, comunica os motivos desse facto, adoptando, se necessário, as medidas adequadas para recolher as informações solicitadas.
 
-3 - A CMVM pode recusar dar seguimento a um pedido de informações se a comunicação dessas informações for susceptível de prejudicar a soberania, a segurança ou a ordem pública nacionais ou se estiver em curso um processo judicial ou existir sentença transitada em julgado relativamente aos mesmos factos e às mesmas pessoas perante os tribunais portugueses.
+3 - A CMVM pode recusar dar seguimento a um pedido de informações:
+
+a) Se a comunicação dessas informações for suscetível de prejudicar a soberania, a segurança ou a ordem pública nacionais ou de prejudicar a sua própria investigação, as suas atividades de fiscalização ou uma investigação penal; ou
+
+b) Se estiver em curso um processo judicial ou existir sentença transitada em julgado relativamente aos mesmos factos e às mesmas pessoas perante os tribunais portugueses.
 
 4 - No caso da recusa prevista no número anterior, a CMVM notifica a instituição requerente e a Autoridade Europeia dos Valores Mobiliários e dos Mercados, fornecendo-lhes informações tão pormenorizadas quanto possível sobre os referidos processos ou sentenças.
 
@@ -21,6 +25,8 @@
 10 - A CMVM pode comunicar à Autoridade Europeia dos Valores Mobiliários e dos Mercados as situações em que um pedido de informação, de realização de uma diligência ou de acompanhamento de representantes da CMVM a uma diligência, apresentado a uma instituição congénere, seja rejeitado ou não seja atendido num prazo razoável.
 
 11 - A CMVM estabelece com as entidades congéneres os mecanismos de consulta e de articulação necessários ao cumprimento do disposto na alínea i) do n.º 1 e no n.º 3 do artigo 360.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07, produz efeitos a partir de 2013-02-07
 
