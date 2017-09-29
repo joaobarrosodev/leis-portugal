@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-01-05 | Portaria n.º 2-A/2004 |
+| 2017-09-29 | Portaria n.º 874/2008 e mais 1 ato |
