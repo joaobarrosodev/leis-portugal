@@ -1,5 +1,0 @@
-###### Artigo 146.º — Depósito do pedido internacional
-
-1. Os pedidos internacionais nos termos do artigo 3.º do Protocolo de Madrid que se baseiem num pedido de [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄** ou numa [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄** devem ser depositados no Instituto.
-
-2. No caso de um pedido internacional ser depositado antes de a marca em que se irá basear o registo internacional estar registada como [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄**, o requerente do registo internacional deve indicar se este se deverá basear num pedido ou num registo de [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄**. Caso o registo internacional se deva basear numa [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄** depois de registada, considerar-se-á que o pedido internacional foi recebido no Instituto na data de registo da [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄**.

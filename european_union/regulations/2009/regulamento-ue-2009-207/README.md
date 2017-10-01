@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-03-24 | Regulamento (CE) n. o 207/2009 do Conselho, de 26 de Fevereiro de 2009 |
 | 2013-07-01 | ►A1 |
 | 2016-03-23 | REGULAMENTO (UE) 2015/2424 |
+| 2017-10-01 | leis-portugal (ato por identificar) |

@@ -1,9 +1,0 @@
-###### Artigo 34.º — Reivindicação da antiguidade da marca nacional
-
-1. O titular de uma marca anterior registada num Estado-Membro, incluindo as marcas registadas no território do Benelux, ou de uma marca anterior objecto de um registo internacional com efeitos num Estado-Membro, que deposite um pedido de marca idêntica para registo como [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄** para produtos ou serviços idênticos àqueles para os quais a marca anterior foi registada, ou que estejam incluídos nesses produtos ou serviços, pode prevalecer-se, em relação à [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄** da antiguidade da marca anterior no que diz respeito ao Estado-Membro no qual ou para o qual a marca foi registada.
-
-2. O único efeito da antiguidade, nos termos do presente regulamento, é o de, no caso do titular da [**►M1**](http://publications.europa.eu/resource/celex/32015R2424) marca da UE**◄** renunciar à marca anterior ou a deixar caducar, ser considerado como se continuasse a beneficiar dos mesmos direitos que teria se a marca anterior continuasse registada.
-
-3. A antiguidade reivindicada para a marca da UE caduca se a marca anterior cuja antiguidade foi reivindicada for declarada nula ou extinta. No caso de a marca anterior ser extinta, a antiguidade caduca, sob reserva de a extinção começar a produzir efeitos antes da data de depósito ou da data de prioridade da marca da UE.
-
-5. A Comissão adota atos de execução que especifiquem o tipo de documentação a apresentar para a reivindicação de antiguidade de uma marca nacional ou de uma marca registada ao abrigo de acordos internacionais com efeitos num Estado-Membro nos termos do n.º 1-A do presente artigo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 163.º, n.º 2.

@@ -1,5 +1,0 @@
-###### Artigo 136.º-A — Praesidium das Câmaras de Recurso e da Grande Câmara
-
-1. O *Praesidium* é composto pelo presidente das Câmaras de Recurso, que também preside ao mesmo, pelo presidente de cada câmara e pelos membros eleitos para cada ano civil por todos os membros das câmaras e entre si, excluindo o presidente das Câmaras de Recurso e o presidente de cada câmara. O número de membros das câmaras eleitos desta forma corresponde a um quarto do número dos membros que compõem as câmaras, excluindo o presidente das Câmaras de Recurso e os presidentes de cada câmara, arredondado, se necessário.
-
-2. A Grande Câmara a que se refere o artigo 135.º, n.º 2, é constituída por nove membros, entre os quais o presidente das Câmaras de Recurso, os presidentes de cada câmara, o relator nomeado antes de o processo ser remetido para a Grande Câmara, se for caso disso, e os membros escolhidos de forma rotativa a partir de uma lista composta pelos nomes de todos os membros das Câmaras de Recurso, excluindo o presidente das Câmaras de Recurso e os presidentes de cada câmara.
