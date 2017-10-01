@@ -14,7 +14,7 @@ d) Em geral, exercer, ter exercido, pretender exercer ou invocar os seus direito
 
 a) Até seis meses após qualquer dos factos mencionados no número anterior;
 
-b) Até um ano após reclamação ou outra forma de exercício de direitos relativos a igualdade e não discriminação.
+b) Até um ano após a denúncia ou outra forma de exercício de direitos relativos a igualdade, não discriminação e assédio.
 
 3 - O empregador que aplicar sanção abusiva deve indemnizar o trabalhador nos termos gerais, com as alterações constantes dos números seguintes.
 
@@ -29,3 +29,5 @@ a) Os mínimos a que se refere o número anterior são elevados para o dobro;
 b) Em caso de despedimento, a indemnização não deve ser inferior ao valor da retribuição base e diuturnidades correspondentes a 12 meses.
 
 7 - Constitui contra-ordenação grave a aplicação de sanção abusiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01

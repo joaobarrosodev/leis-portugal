@@ -14,7 +14,7 @@ d) Falta culposa de condições de segurança e saúde no trabalho;
 
 e) Lesão culposa de interesses patrimoniais sérios do trabalhador;
 
-f) Ofensa à integridade física ou moral, liberdade, honra ou dignidade do trabalhador, punível por lei, praticada pelo empregador ou seu representante.
+f) Ofensa à integridade física ou moral, liberdade, honra ou dignidade do trabalhador, punível por lei, incluindo a prática de assédio denunciada ao serviço com competência inspetiva na área laboral, praticada pelo empregador ou seu representante.
 
 3 - Constituem ainda justa causa de resolução do contrato pelo trabalhador:
 
@@ -27,3 +27,5 @@ c) Falta não culposa de pagamento pontual da retribuição.
 4 - A justa causa é apreciada nos termos do n.º 3 do artigo 351.º, com as necessárias adaptações.
 
 5 - Considera-se culposa a falta de pagamento pontual da retribuição que se prolongue por período de 60 dias, ou quando o empregador, a pedido do trabalhador, declare por escrito a previsão de não pagamento da retribuição em falta, até ao termo daquele prazo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01

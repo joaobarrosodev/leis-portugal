@@ -22,6 +22,10 @@ i) Fornecer ao trabalhador a informação e a formação adequadas à prevençã
 
 j) Manter actualizado, em cada estabelecimento, o registo dos trabalhadores com indicação de nome, datas de nascimento e admissão, modalidade de contrato, categoria, promoções, retribuições, datas de início e termo das férias e faltas que impliquem perda da retribuição ou diminuição de dias de férias.
 
+k) Adotar códigos de boa conduta para a prevenção e combate ao assédio no trabalho, sempre que a empresa tenha sete ou mais trabalhadores;
+
+l) Instaurar procedimento disciplinar sempre que tiver conhecimento de alegadas situações de assédio no trabalho.
+
 2 - Na organização da actividade, o empregador deve observar o princípio geral da adaptação do trabalho à pessoa, com vista nomeadamente a atenuar o trabalho monótono ou cadenciado em função do tipo de actividade, e as exigências em matéria de segurança e saúde, designadamente no que se refere a pausas durante o tempo de trabalho.
 
 3 - O empregador deve proporcionar ao trabalhador condições de trabalho que favoreçam a conciliação da actividade profissional com a vida familiar e pessoal.
@@ -32,7 +36,9 @@ j) Manter actualizado, em cada estabelecimento, o registo dos trabalhadores com 
 
 6 - O empregador deve comunicar ao serviço com competência inspetiva do ministério responsável pela área laboral a adesão ao fundo de compensação do trabalho ou a mecanismo equivalente, previstos em legislação específica.
 
-7 - A alteração do elemento referido no número anterior deve ser comunicada no prazo de 30 dias.
+7 - Constitui contraordenação grave a violação do disposto nas alíneas k) e l) do n.º 1 e contraordenação leve a violação do disposto na alínea j) do n.º 1 e nos n.os 5 e 6.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 120/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/lei/120-2015-70152047), em vigor a partir de 2015-09-06
 
