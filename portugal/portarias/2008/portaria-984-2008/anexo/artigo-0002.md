@@ -5,3 +5,5 @@
 (ver documento original)
 
 2 - As taxas são cobradas aos requerentes pela DGADR nos termos dos procedimentos previstos na Portaria n.º 940/90, de 4 de Outubro.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 263/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/263-2017-108086612), em vigor a partir de 2017-10-01

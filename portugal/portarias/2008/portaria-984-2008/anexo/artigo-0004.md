@@ -36,6 +36,8 @@ b) 75 % para a DGADR e 25 % para a DRAP respectivas, dos montantes cobrados ao a
 
 7 - As taxas fixadas nas tabelas ii e iii incluem os custos decorrentes de actos de inspecção fitossanitária ou de emissão de passaporte fitossanitário, quando a eles haja lugar.
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 263/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/263-2017-108086612), em vigor a partir de 2017-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 8/2010 - Diário da República n.º 3/2010, Série I de 2010-01-06](https://diariodarepublica.pt/dr/detalhe/portaria/8-2010-460175), em vigor a partir de 2010-01-07
 
 > Alterado pelo/a [Portaria n.º 622/2009 - Diário da República n.º 110/2009, Série I de 2009-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/622-2009-494501), em vigor a partir de 2009-06-09

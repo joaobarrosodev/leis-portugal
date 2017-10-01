@@ -7,3 +7,5 @@
 2 - A desistência do pedido de inscrição de uma variedade no CNV após a sua aceitação pela DGADR não dispensa a entidade proponente do pagamento da taxa estipulada na tabela.
 
 3 - O pedido de anulação da inscrição no CNV não dispensa a entidade proponente do pagamento da taxa definida na tabela, relativo à manutenção referente ao último ano em que a referida variedade integrou a edição do CNV.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 263/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/263-2017-108086612), em vigor a partir de 2017-10-01
