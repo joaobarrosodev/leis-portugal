@@ -4,10 +4,12 @@
 
 2 - Para efeitos do número anterior, consideram-se meios de autenticação segura:
 
-a) O uso de nome de utilizador e palavra-chave;
+a) (Revogada);
 
 b) O uso de certificado digital, designadamente o constante do cartão de cidadão;
 
 c) A utilização da CMD.
 
 3 - A presunção referida no n.º 1 é ilidível nos termos gerais de direito.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 32/2017 - Diário da República n.º 106/2017, Série I de 2017-06-01](https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304), em vigor a partir de 2017-10-01

@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Chave Móvel Digital
 
-1 - A todo o cidadão é permitida a associação do seu número de identificação civil a um único número de telemóvel e ou a um único endereço de correio eletrónico.
+1 - A todo o cidadão, com idade igual ou superior a 16 anos, que não se encontre interdito ou inabilitado, é permitida a associação do seu número de identificação civil a um único número de telemóvel e ou a um único endereço de correio eletrónico.
 
 2 - No caso de cidadão estrangeiro, também pode ser feita a associação referida no número anterior com o respetivo número de passaporte.
 
@@ -12,20 +12,32 @@
 
 6 - Para obter a CMD, o utente pode:
 
-a) Solicitar online a associação acima prevista e escolher a sua palavra-chave permanente, mediante prévia confirmação de identidade por autenticação eletrónica através do certificado digital constante do seu cartão de cidadão ou de outro meio de identificação eletrónica validamente reconhecido em Estados membros da União Europeia; ou
+a) Solicitar o seu registo após a entrega do cartão do cidadão;
 
-b) Dirigir-se a uma Loja do Cidadão, a uma conservatória do registo civil, a outros serviços da Administração Pública que celebrem um protocolo com a Agência para a Modernização Administrativa, I. P. (AMA, I. P.), para este efeito, ou a outras entidades que hajam celebrado um protocolo com o Instituto dos Registos e do Notariado, I. P., para a receção dos pedidos de emissão, substituição e cancelamento do cartão de cidadão, e aí, após confirmação de identidade por conferência com o documento de identificação civil ou passaporte de que for titular, obter a associação acima prevista e escolher a sua palavra-chave permanente.
+b) Solicitar, por via eletrónica, a associação acima prevista e escolher a sua palavra-chave permanente, mediante autenticação eletrónica, através do certificado digital constante do seu cartão de cidadão ou de outro meio de identificação eletrónica validamente reconhecido em Estados membros da União Europeia;
 
-7 - Todo o cidadão, nacional ou estrangeiro, que pretenda obter uma CMD e não esteja presente em território nacional pode apresentar-se junto dos serviços consulares portugueses para os efeitos previstos na alínea b) do número anterior, nos termos de protocolo a celebrar com a AMA, I. P.
+c) Solicitar, por via eletrónica, a associação acima prevista e escolher a sua palavra-chave permanente, mediante prévia confirmação de identidade, através do envio de carta para a morada do titular do cartão de cidadão;
+
+d) Dirigir-se a uma Loja do Cidadão, a uma conservatória do registo civil, a outros serviços da Administração Pública que celebrem um protocolo com a Agência para a Modernização Administrativa, I. P. (AMA, I. P.), para este efeito, ou a outras entidades que hajam celebrado um protocolo com o Instituto dos Registos e do Notariado, I. P., para a receção dos pedidos de emissão, substituição e cancelamento do cartão de cidadão, e aí, após confirmação de identidade por conferência com o documento de identificação civil ou passaporte de que for titular, obter a associação acima prevista e escolher a sua palavra-chave permanente.
+
+7 - Todo o cidadão, nacional ou estrangeiro, que pretenda obter uma CMD e não esteja presente em território nacional pode apresentar-se junto dos serviços consulares portugueses para os efeitos previstos na alínea d) do número anterior, nos termos de protocolo a celebrar com a AMA, I. P.
 
 8 - A AMA, I. P., é a entidade responsável pela gestão e segurança da infraestrutura tecnológica que suporta a CMD, nomeadamente o sistema de geração e envio dos códigos numéricos de utilização única e temporária.
 
 9 - Aplicam-se à CMD todas as garantias em matéria de proteção de dados pessoais previstas quer na Lei n.º 67/98, de 26 de outubro, quer na Lei n.º 7/2007, de 5 de fevereiro, não sendo permitido o rastreamento e o registo permanente das interações entre os cidadãos e a administração pública processadas através da CMD.
 
-10 - Os sistemas de autenticação existentes em sítios na Internet da Administração Pública que utilizam apenas nome de utilizador e palavra-chave podem ser associados à CMD mediante portaria dos membros do Governo responsáveis pelas áreas do respetivo serviço e da modernização administrativa.
+10 - Os sistemas de autenticação existentes em sítios na Internet da Administração Pública que utilizam apenas nome de utilizador e palavra-chave e ou cartão de cidadão podem ser associados à CMD e a CMD pode ser utilizada como meio de autenticação segura em sítios na Internet que não dispõem, ainda, de sistema de autenticação, mediante acordo celebrado com a AMA, I. P., com homologação dos membros do Governo responsáveis pela área da modernização administrativa e pela área do sítio da Internet em causa.
 
-11 - A CMD pode ser utilizada como meio de autenticação segura noutros sítios na Internet, mediante acordo celebrado com a AMA, I. P., com homologação do membro do Governo responsável pela área da modernização administrativa.
+11 - A CMD pode ser utilizada como meio de autenticação segura em sítios na Internet, mediante acordo celebrado com a AMA, I. P., com homologação do membro do Governo responsável pela área da modernização administrativa.
 
-12 - Por portaria do membro do Governo responsável pela área da modernização administrativa procede-se à regulamentação necessária para o desenvolvimento da CMD.
+12 - A autenticação através de CMD nos sítios na Internet da Administração Pública, conforme previsto no n.º 10, é feita mediante autorização expressa do cidadão, nos termos previstos no n.º 3 do artigo 13.º e no n.º 4 do artigo 24.º da Lei n.º 7/2007, de 5 de fevereiro, na sua redação atual.
 
-13 - A portaria referida no número anterior define, ainda, o modelo de sustentabilidade da CMD, designadamente em relação aos custos com o envio dos SMS.
+13 - Com a CMD é emitido um certificado qualificado para assinatura eletrónica qualificada de ativação facultativa, por cidadãos de idade igual ou superior a 16 anos, que não se encontrem interditos ou inabilitados.
+
+14 - Por portaria do membro do Governo responsável pela área da modernização administrativa procede-se à regulamentação necessária para o desenvolvimento da CMD.
+
+15 - A portaria referida no número anterior define, ainda, o modelo de sustentabilidade da CMD, designadamente em relação aos custos com o envio dos SMS.
+
+16 - Podem ser estabelecidas outras formas de obtenção da CMD, mediante acordo celebrado com a AMA, I. P., com homologação do membro do Governo responsável pela área da modernização administrativa.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 32/2017 - Diário da República n.º 106/2017, Série I de 2017-06-01](https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304), em vigor a partir de 2017-10-01
