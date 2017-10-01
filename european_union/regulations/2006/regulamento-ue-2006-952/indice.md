@@ -36,21 +36,11 @@
 
 [Artigo 11.º — Sanções](artigo-0011.md)
 
-[Artigo 12.º — Comunicações à Comissão](artigo-0012.md)
-
 ## CAPÍTULO IV
 
 ### PREÇOS
 
-[Artigo 13.º — Estabelecimento dos preços médios](artigo-0013.md)
-
-[Artigo 14.º — Informação sobre os preços](artigo-0014.md)
-
-[Artigo 14.º-A — Informações adicionais](artigo-0014-a.md)
-
 [Artigo 15.º — Disposições transitórias para a transmissão dos dados de preços](artigo-0015.md)
-
-[Artigo 15.º-A — Disposições finais para a transmissão dos dados de preços](artigo-0015-a.md)
 
 [Artigo 16.º — Contrato de entrega](artigo-0016.md)
 
@@ -66,13 +56,7 @@
 
 [Artigo 19.º — Quotas suplementares de isoglicose](artigo-0019.md)
 
-[Artigo 20.º — Imputação das colheitas de beterraba](artigo-0020.md)
-
 [Artigo 20.º-A — Encargo de produção](artigo-0020-a.md)
-
-[Artigo 21.º — Comunicações relativas à produção e às existências](artigo-0021.md)
-
-[Artigo 22.º — Balanços de abastecimento](artigo-0022.md)
 
 ## CAPÍTULO VI
 
@@ -212,16 +196,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#src.E0001)) JO L 89 de 28.3.2006, p. 11.
+> ([^1^](http://publications.europa.eu/resource/cellar/519338d5-3a94-4ab9-bfd2-e37f934fccf3.0015.03/DOC_1#src.E0001)) JO L 89 de 28.3.2006, p. 11.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#src.E0002)) JO L 78 de 17.3.2007, p. 20.
+> ([^2^](http://publications.europa.eu/resource/cellar/519338d5-3a94-4ab9-bfd2-e37f934fccf3.0015.03/DOC_1#src.E0002)) JO L 78 de 17.3.2007, p. 20.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#src.E0003)) JO L 348 de 31.12.2007, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/519338d5-3a94-4ab9-bfd2-e37f934fccf3.0015.03/DOC_1#src.E0006)) JO L 288 de 9.11.1996, p. 6.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#src.E0004)) JO L 169 de 30.6.2005, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#src.E0005)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#src.E0006)) JO L 288 de 9.11.1996, p. 6.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#src.E0009)) JO L 228 de 1.9.2009, p. 3.
+> ([^4^](http://publications.europa.eu/resource/cellar/519338d5-3a94-4ab9-bfd2-e37f934fccf3.0015.03/DOC_1#src.E0009)) JO L 228 de 1.9.2009, p. 3.

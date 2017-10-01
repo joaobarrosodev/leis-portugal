@@ -14,9 +14,9 @@ a) A produção total de açúcar do transformador é inferior à sua quota;
 
 b) A produção total de açúcar do transformador e do comitente é superior à soma das suas quotas ou:
 
-i) relativamente à campanha de comercialização de 2006/2007, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 493/2006 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#E0001)),
+i) relativamente à campanha de comercialização de 2006/2007, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 3.º do Regulamento (CE) n.º 493/2006 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/519338d5-3a94-4ab9-bfd2-e37f934fccf3.0015.03/DOC_1#E0001)),
 
-ii) relativamente à campanha de comercialização de 2007/2008, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 1.º do Regulamento (CE) n.º 290/2007 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4e6a95f2-9128-4e8d-8468-572b1ac733fa.0015.02/DOC_1#E0002)),
+ii) relativamente à campanha de comercialização de 2007/2008, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 1.º do Regulamento (CE) n.º 290/2007 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/519338d5-3a94-4ab9-bfd2-e37f934fccf3.0015.03/DOC_1#E0002)),
 
 iii) relativamente à campanha de comercialização de 2008/2009, à soma dos limiares para eles fixados em conformidade com o n.º 2 do artigo 19.º do Regulamento (CE) n.º 318/2006 ou, se for caso disso, com o n.º 1 do artigo 19.º-A do mesmo regulamento.
 
