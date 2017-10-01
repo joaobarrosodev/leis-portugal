@@ -22,7 +22,7 @@
 
 [Artigo 7.º — Elementos visíveis](artigo-0007.md)
 
-[Artigo 8.º — Informação contida no circuito integrado](artigo-0008.md)
+[Artigo 8.º — Informação contida em circuito integrado](artigo-0008.md)
 
 [Artigo 9.º — Apelidos e nome(s) próprio(s)](artigo-0009.md)
 
@@ -43,6 +43,8 @@
 [Artigo 17.º — Número de documento e número de versão do cartão de cidadão](artigo-0017.md)
 
 [Artigo 18.º — Certificados digitais](artigo-0018.md)
+
+[Artigo 18.º-A — Atributos profissionais](artigo-0018-a.md)
 
 [Artigo 19.º — Prazo de validade](artigo-0019.md)
 
@@ -76,7 +78,7 @@
 
 [Artigo 31.º — Entrega](artigo-0031.md)
 
-[Artigo 32.º — Reclamações](artigo-0032.md)
+[Artigo 32.º — Correção de dados e deficiências](artigo-0032.md)
 
 [Artigo 33.º — Cancelamento](artigo-0033.md)
 
@@ -149,6 +151,8 @@
 [Artigo 60.º — Erro ortográfico no assento de nascimento](artigo-0060.md)
 
 [Artigo 61.º — Dúvidas sobre a nacionalidade](artigo-0061.md)
+
+[Artigo 61.º-A — Cartões provisórios](artigo-0061-a.md)
 
 [Artigo 62.º — Cartões substituídos](artigo-0062.md)
 
