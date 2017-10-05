@@ -4,15 +4,15 @@
 
 2. O número de cidades detentoras do título em cada ano («ano do título») não pode exceder três.
 
-O título deve ser atribuído anualmente a uma cidade, no máximo, de cada um dos dois Estados-Membros constantes do calendário estabelecido no Anexo («calendário») e, nos anos previstos, a uma cidade de um país candidato ou de um potencial candidato ou a uma cidade de um país que adira à União nas circunstâncias descritas no n.º 5.
+O título é atribuído anualmente a uma cidade, no máximo, de cada um dos dois Estados-Membros constantes do calendário constante do anexo («calendário») e, nos anos previstos, a uma cidade de um país pertencente à Associação Europeia de Comércio Livre e que seja Parte no Acordo sobre o Espaço Económico Europeu («país EFTA/EEE»), de um país candidato ou potencial candidato, ou ainda a uma cidade de um país que adira à União nas circunstâncias previstas no n.º 5.
 
 3. As cidades dos Estados-Membros têm direito a ser deter o título, por um ano, em conformidade com a ordem dos Estados-Membros que figuram no calendário.
 
-4. As cidades situadas em países candidatos e em potenciais candidatos que participem no programa Europa Criativa ou em programas subsequentes da União de apoio à cultura na data de publicação do convite à apresentação de candidaturas referido no artigo 10.º, n.º 2, podem concorrer ao título por um ano, no âmbito de um concurso aberto organizado de três em três anos, em conformidade com o calendário.
+4. As cidades situadas em países EFTA/EEE, em países candidatos e em países potenciais candidatos que participem no programa Europa Criativa ou em programas subsequentes da União de apoio à cultura à data de publicação do convite à apresentação de candidaturas referido no artigo 10.º, n.º 2, podem concorrer ao título por um ano, no âmbito de um concurso aberto organizado em conformidade com o calendário constante do anexo.
 
-As cidades situadas em países candidatos e em potenciais candidatos podem participar em apenas um concurso durante o período de 2020 a 2033.
+As cidades situadas em países EFTA/EEE, em países candidatos e em países potenciais candidatos só podem participar num concurso durante o período de 2020 a 2033.
 
-Cada país candidato ou cada potencial candidato pode acolher o título apenas uma vez durante o período de 2020 a 2033.
+Cada país EFTA/EEE e cada país candidato ou potencial candidato pode acolher o título apenas uma vez durante o período de 2020 a 2033.
 
 5. Caso um país adira à União após 4 de maio de 2014, mas antes de 1 de janeiro de 2027, tem direito a acolher o título sete anos após a sua adesão, de acordo com as regras e os procedimentos aplicáveis aos Estados-Membros. O calendário é atualizado em conformidade. Caso um país adira à União em ou após 1 de janeiro de 2027 não tem direito a participar na ação como Estado-Membro.
 

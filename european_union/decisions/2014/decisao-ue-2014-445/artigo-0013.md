@@ -10,7 +10,7 @@ b) 18 meses antes do ano do título;
 
 c) Dois meses antes do ano do título.
 
-O Estado-Membro ou o país candidato ou o potencial candidato em causa podem nomear um observador para estar presente nessas reuniões.
+O Estado-Membro, o país EFTA/EEE, o país candidato ou o país potencial candidato em causa pode nomear um observador para estar presente nessas reuniões.
 
 As cidades designadas devem apresentar relatórios intercalares à Comissão seis semanas antes de cada reunião de acompanhamento.
 
@@ -18,6 +18,6 @@ Durante as reuniões de acompanhamento, o júri deve fazer o balanço dos prepar
 
 3. Após cada reunião de acompanhamento, o júri elabora um relatório de acompanhamento sobre a evolução dos preparativos e as eventuais medidas a tomar.
 
-O júri transmite os seus relatórios de acompanhamento à Comissão, bem como às cidades designadas e ao Estado-Membro ou país candidato ou potencial candidato em causa.
+O júri transmite os seus relatórios de acompanhamento à Comissão, às cidades designadas e aos respetivos Estados-Membros, bem como às cidades designadas e ao país EFTA/EEE, ao país candidato ou ao país potencial candidato em causa.
 
 4. Para além das reuniões de acompanhamento, a Comissão pode organizar visitas do júri às cidades designadas, sempre que necessário.

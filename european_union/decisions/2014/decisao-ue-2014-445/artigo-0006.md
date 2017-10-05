@@ -20,7 +20,7 @@ a) Ter a cidadania da União;
 
 b) Ser independentes;
 
-c) Ter conhecimentos e experiência substanciais; i) no setor cultural, ii) no desenvolvimento cultural das cidades, iii) na organização de um evento de uma Capital Europeia da Cultura ou de um evento cultural internacional de âmbito e dimensão semelhantes;
+c) Ter conhecimentos e experiência substanciais;
 
 i) no setor cultural,
 
