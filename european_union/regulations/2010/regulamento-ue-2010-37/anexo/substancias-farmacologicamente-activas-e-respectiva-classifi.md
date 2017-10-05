@@ -62,6 +62,9 @@
 | *Ailanthus altissima* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
 | Alanina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Alantoína | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
+| [▼M72](http://publications.europa.eu/resource/celex/32017R1559) |  |  |  |  |  |  |
+| Alarelin | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | Agentes que atuam sobre o sistema reprodutor |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Albendazole | Soma de sulfóxido de albendazole, albendazole-sulfona e albendazole-2-amino-sulfona, expressos como albendazole | Todos os ruminantes | 100 μg/kg 100 μg/kg 1 000 μg/kg 500 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os endoparasitas |
 | Álcoois de lã | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Álcool benzílico | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | A utilizar como excipiente | NENHUMA ENTRADA |
@@ -132,6 +135,9 @@
 | *Boldo folium* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Boroformiato de sódio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Borogluconato de cálcio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M71](http://publications.europa.eu/resource/celex/32017R1558) |  |  |  |  |  |  |
+| Bromelaína | NÃO SE APLICA | Suínos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | Agentes antidiarreicos |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Brometo de butilescopolamina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Brometo, sal de potássio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Brometo, sal de sódio | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico. | NENHUMA ENTRADA |
