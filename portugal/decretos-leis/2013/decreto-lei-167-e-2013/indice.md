@@ -30,4 +30,6 @@
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 6.º)](anexo/anexo.md)
