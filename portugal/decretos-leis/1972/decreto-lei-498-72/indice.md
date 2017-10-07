@@ -14,7 +14,7 @@
 
 [Artigo 3.º — (Modo de inscrição)](estatuto-da-aposentacao/artigo-0003.md)
 
-[Artigo 4.º — (Idade máxima)](estatuto-da-aposentacao/artigo-0004.md)
+[Artigo 4.º — Idade máxima e totalização de períodos contributivos](estatuto-da-aposentacao/artigo-0004.md)
 
 [Artigo 5.º — (Quota para a aposentação)](estatuto-da-aposentacao/artigo-0005.md)
 
@@ -91,6 +91,8 @@
 [Artigo 37.º — Condições de aposentação](estatuto-da-aposentacao/artigo-0037.md)
 
 [Artigo 37.º-A — Aposentação antecipada](estatuto-da-aposentacao/artigo-0037-a.md)
+
+[Artigo 37.º-B — Aposentação por carreira longa](estatuto-da-aposentacao/artigo-0037-b.md)
 
 [Artigo 38.º — (Aposentação extraordinária)](estatuto-da-aposentacao/artigo-0038.md)
 
