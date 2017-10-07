@@ -8,7 +8,7 @@ b) A verificação e revisão de situações de incapacidade permanente determin
 
 c) A verificação das situações de dependência determinantes do direito ao subsídio por assistência de terceira pessoa;
 
-d) A verificação das situações de deficiência determinantes do direito ao subsídio mensal vitalício;
+d) (Revogado);
 
 e) A verificação da aptidão para o trabalho exigida para o enquadramento no regime de seguro social voluntário;
 
@@ -17,3 +17,5 @@ f) A confirmação das situações de incapacidade temporária dos beneficiário
 2 - Podem constituir objecto do sistema regulado neste diploma a verificação de outras situações de incapacidade ou deficiência de pessoas abrangidas pelos regimes de segurança social, quando tal for especialmente previsto em diploma próprio.
 
 3 - O disposto no n.º 1 não prejudica a competência atribuída, em termos gerais, aos serviços de saúde, pelo regime jurídico de protecção na doença, para a comprovação da situação de incapacidade temporária para o trabalho dos beneficiários do regime geral de segurança social, nem a atribuída aos serviços e entidades competentes para a verificação das situações causadas por riscos profissionais.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01

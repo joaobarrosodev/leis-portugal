@@ -21,3 +21,7 @@ g) Dar parecer sobre a justificação da falta do beneficiário a exame médico,
 h) Promover a realização de reuniões periódicas, tendo em vista a troca de experiências de caracter técnico-científico e a avaliação do trabalho desenvolvido no âmbito do sistema de verificação de incapacidades;
 
 i) Dar parecer, quando solicitado, relativamente ao recrutamento do pessoal médico referido no artigo 6.º e à sua designação para fazer parte das comissões de verificação, de reavaliação e de recurso previstas no artigo 4.º
+
+j) Dar parecer prévio, devidamente fundamentado, no âmbito da decisão de revisão da incapacidade prevista no artigo 66.º do Decreto-Lei n.º 187/2007, de 10 de Maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 377/2007 - Diário da República n.º 216/2007, Série I de 2007-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-2007-629383)

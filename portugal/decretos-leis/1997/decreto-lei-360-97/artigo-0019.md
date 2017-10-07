@@ -1,5 +1,7 @@
 ###### Artigo 19.º — Designação dos membros das comissões
 
-1 - Os peritos médicos das comissões de verificação de incapacidade permanente são designados pelo centro regional, cabendo ao Instituto do Emprego e Formação Profissional, adiante designado por IEFP, assegurar a indicação do assessor técnico de emprego, de preferência médico.
+1 - Os peritos médicos das comissões de verificação de incapacidade permanente são designados pelo Instituto da Segurança Social, I. P.
 
-2 - Sempre que o IEFP não possa designar assessores técnicos de emprego para integrar comissões de verificação, podem os centros regionais recrutar para o efeito quaisquer técnicos do sector público ou privado que possuam qualificação adequada àquela função.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 377/2007 - Diário da República n.º 216/2007, Série I de 2007-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/377-2007-629383)
