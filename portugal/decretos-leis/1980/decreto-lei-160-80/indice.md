@@ -20,13 +20,13 @@
 
 [Artigo 7.º — Determinação do montante do subsídio familiar a crianças e jovens](artigo-0007.md)
 
-[Artigo 8.º — Protecção às crianças e jovens portadores de deficiência](artigo-0008.md)
+[Artigo 8.º — Proteção às crianças e jovens portadores de deficiência](artigo-0008.md)
 
 [Artigo 9.º — (Pensão de orfandade)](artigo-0009.md)
 
 [Artigo 10.º — (Pensão social)](artigo-0010.md)
 
-[Artigo 11.º — Subsídio por assistência de terceira pessoa](artigo-0011.md)
+[Artigo 11 — Subsídio por assistência de terceira pessoa](artigo-0011.md)
 
 [Artigo 12 — (Prestações de apoio social)](artigo-0012.md)
 
