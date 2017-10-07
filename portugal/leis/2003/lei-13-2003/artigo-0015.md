@@ -32,6 +32,10 @@ b) Rendimentos empresariais e profissionais, o rendimento a que se refere o arti
 
 14 - Os montantes das remunerações auferidas no mês anterior ao da apresentação do requerimento que se reportem a atividades exercidas em período anterior não são considerados no cálculo da prestação.
 
+15 - Para efeitos de determinação dos rendimentos e consequente cálculo do montante da prestação de rendimento social de inserção, é ainda considerado o valor do complemento da prestação social para a inclusão.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
