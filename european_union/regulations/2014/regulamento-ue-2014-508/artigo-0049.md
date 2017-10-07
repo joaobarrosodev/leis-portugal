@@ -10,7 +10,7 @@ b) A aquisição de serviços de aconselhamento às explorações de caráter t�
 
 a) As necessidades de gestão que permitam às empresas de aquicultura cumprir a legislação ambiental nacional e da União, bem como as exigências em matéria de ordenamento do espaço marítimo;
 
-b) A avaliação de impacto ambiental referida na Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/bb8d944c-cc80-40f5-8f30-0a505538682d.0017.02/DOC_1#E0013)) e na Diretiva 92/43/CEE;
+b) A avaliação de impacto ambiental referida na Diretiva 2011/92/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0013)) e na Diretiva 92/43/CEE;
 
 c) As necessidades de gestão que permitam às empresas de aquicultura cumprir a legislação nacional e da União relativa à saúde e ao bem-estar dos animais aquáticos ou à saúde pública;
 

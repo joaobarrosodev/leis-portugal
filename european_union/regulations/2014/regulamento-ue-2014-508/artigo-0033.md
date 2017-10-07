@@ -6,7 +6,7 @@ a) Aplicação de medidas da Comissão ou de medidas de emergência dos Estados-
 
 b) Não renovação de acordos de parceria de pescas sustentáveis ou de protocolos aos mesmos;
 
-c) Se a cessação temporária estiver prevista num plano de gestão adotado em conformidade com o Regulamento (CE) n.º 1967/2006 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/bb8d944c-cc80-40f5-8f30-0a505538682d.0017.02/DOC_1#E0009)) ou num plano plurianual adotado ao abrigo dos artigos 9.º e 10.º do Regulamento (UE) n.º 1380/2013, caso, segundo os pareceres científicos, seja necessária uma redução do esforço de pesca para alcançar os objetivos referidos no artigo 2.º, n.º 2 e n.º 5, alínea a), Regulamento (UE) n.º 1380/2013.
+c) Se a cessação temporária estiver prevista num plano de gestão adotado em conformidade com o Regulamento (CE) n.º 1967/2006 do Conselho ([^9^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0009)) ou num plano plurianual adotado ao abrigo dos artigos 9.º e 10.º do Regulamento (UE) n.º 1380/2013, caso, segundo os pareceres científicos, seja necessária uma redução do esforço de pesca para alcançar os objetivos referidos no artigo 2.º, n.º 2 e n.º 5, alínea a), Regulamento (UE) n.º 1380/2013.
 
 2. O apoio referido no n.º 1 pode ser concedido durante um prazo máximo de seis meses por navio no período compreendido entre 2014 e 2020.
 

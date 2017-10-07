@@ -2,9 +2,9 @@
 
 1. A fim de promover o desenvolvimento de uma aquicultura biológica ou eficiente em termos energéticos, o FEAMP pode apoiar:
 
-a) A conversão dos métodos de produção aquícola convencionais para a aquicultura biológica, na aceção do Regulamento (CE) n.º 834/2007 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/bb8d944c-cc80-40f5-8f30-0a505538682d.0017.02/DOC_1#E0015)) e nos termos do Regulamento (CE) n.º 710/2009 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/bb8d944c-cc80-40f5-8f30-0a505538682d.0017.02/DOC_1#E0016));
+a) A conversão dos métodos de produção aquícola convencionais para a aquicultura biológica, na aceção do Regulamento (CE) n.º 834/2007 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0015)) e nos termos do Regulamento (CE) n.º 710/2009 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0016));
 
-b) A participação nos sistemas de ecogestão e auditoria da União (EMAS) criados pelo Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/bb8d944c-cc80-40f5-8f30-0a505538682d.0017.02/DOC_1#E0017)).
+b) A participação nos sistemas de ecogestão e auditoria da União (EMAS) criados pelo Regulamento (CE) n.º 761/2001 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0017)).
 
 2. O apoio só é concedido a beneficiários que se comprometam a participar no EMAS durante um período mínimo de três anos ou a cumprir as exigências da produção biológica durante um período mínimo de cinco anos.
 

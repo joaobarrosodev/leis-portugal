@@ -28,7 +28,7 @@ b) As referências feitas no artigo 38.º ao meio marinho devem entender-se como
 
 6. A fim de proteger e desenvolver a fauna e a flora aquáticas, o FEAMP pode apoiar:
 
-a) A gestão, restauração e acompanhamento de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/bb8d944c-cc80-40f5-8f30-0a505538682d.0017.02/DOC_1#E0012)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 40.º, n.º 1, alínea e), do presente regulamento, e, quando pertinente, com a participação dos pescadores de águas interiores;
+a) A gestão, restauração e acompanhamento de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0012)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 40.º, n.º 1, alínea e), do presente regulamento, e, quando pertinente, com a participação dos pescadores de águas interiores;
 
 b) A construção, modernização ou instalação de dispositivos fixos ou móveis destinados a proteger e revitalizar a fauna e a flora aquáticas, incluindo a sua preparação científica, acompanhamento e avaliação.
 
