@@ -12,8 +12,10 @@
 
 [Artigo 5.º — Início da concessão](artigo-0005.md)
 
-[Artigo 6.º — Valores indexados às pensões sociais de invalidez e de velhice](artigo-0006.md)
+[Artigo 6.º — Valores indexados à pensão social de velhice](artigo-0006.md)
 
 [Artigo 7.º — Financiamento](artigo-0007.md)
 
 [Artigo 8.º — Produção de efeitos](artigo-0008.md)
+
+[Assinatura](assinatura.md)
