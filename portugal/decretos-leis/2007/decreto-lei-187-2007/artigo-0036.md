@@ -14,7 +14,11 @@
 
 7 - Nos casos previstos nas alíneas b), c) e d) do n.º 1 do artigo 20.º, o montante da pensão antecipada é calculado nos termos gerais, com as particularidades previstas em lei especial que se lhes aplique.
 
+8 - Estão excluídas do âmbito de aplicação do presente artigo as pensões estatutárias dos beneficiários referidos no n.º 6 do artigo anterior.
+
 > Nota: [Artigo 1.º, Decreto-Lei n.º 85-A/2012 - Diário da República n.º 69/2012, 1º Suplemento, Série I de 2012-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-a-2012-204462) Determinada a suspensão, nos termos do artigo 1.º do Decreto-Lei 85-A/2012, de 05 de abril, da vigência das normas constantes dos n.ºs 1,2,3,4 e 5 do presente artigo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 126-B/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-b-2017-108269606), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 8/2015 - Diário da República n.º 9/2015, Série I de 2015-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2015-66147743), em vigor a partir de 2015-01-19, produz efeitos a partir de 2015-01-01
 
