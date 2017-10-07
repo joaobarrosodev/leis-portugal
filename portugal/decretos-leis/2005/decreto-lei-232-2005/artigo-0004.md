@@ -2,13 +2,15 @@
 
 1 - O reconhecimento do direito ao complemento solidário para idosos depende de o requerente satisfazer, cumulativamente, as seguintes condições:
 
-a) Ter idade igual ou superior à idade normal de acesso à pensão de velhice do regime geral de segurança social;
+a) Ser pensionista de velhice ou de sobrevivência e ter idade igual ou superior à idade normal de acesso à pensão do regime geral de segurança social, sem prejuízo do disposto na alínea seguinte;
 
-b) Residir em território nacional, pelo menos, nos últimos seis anos imediatamente anteriores à data da apresentação do requerimento da prestação;
+b) Ser pensionista de invalidez e não ser titular da prestação social para a inclusão;
 
-c) Possuir recursos de montante inferior ao valor de referência do complemento fixado no artigo 9.º
+c) Residir em território nacional, pelo menos, nos últimos seis anos imediatamente anteriores à data da apresentação do requerimento da prestação;
 
-2 - A condição prevista na alínea b) do número anterior não é aplicável aos cidadãos nacionais que tenham exercido a sua última actividade profissional no estrangeiro, desde que preencham, cumulativamente, as seguintes condições:
+d) Possuir recursos de montante inferior ao valor de referência do complemento fixado no artigo 9.º
+
+2 - A condição prevista na alínea c) do número anterior não é aplicável aos cidadãos nacionais que tenham exercido a sua última atividade profissional no estrangeiro, desde que preencham, cumulativamente, as seguintes condições:
 
 a) À data da entrega do requerimento da prestação residam em território nacional;
 
@@ -27,5 +29,7 @@ b) Declarar a disponibilidade para exercer o direito a outras prestações de se
 c) Declarar a disponibilidade para exercer o direito de crédito que tenha ou venha a ter sobre terceiros.
 
 5 - As condições previstas no número anterior são extensíveis ao cônjuge ou pessoa que com o requerente viva em união de facto, nos termos previstos no artigo seguinte.
+
+> Alterado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 167-E/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-e-2013-164427), em vigor a partir de 2014-01-01
