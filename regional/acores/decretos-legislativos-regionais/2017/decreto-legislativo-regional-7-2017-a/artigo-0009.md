@@ -1,0 +1,9 @@
+###### Artigo 9.º — Apoio
+
+1 - O apoio aos projetos referidos no artigo anterior consiste na comparticipação, a fundo perdido, de um montante correspondente a até 40 %, e limitado à dotação disponível, do custo total executado do projeto aprovado, com um montante máximo de apoio de (euro) 35.000,00 (trinta e cinco mil euros) por projeto.
+
+2 - Quando o órgão de comunicação social esteja sediado e exerça a sua atividade efetiva nas ilhas de Santa Maria, Graciosa, São Jorge, Pico, Faial, Flores ou Corvo, a percentagem referida no número anterior é de até 50 %, e limitado ao montante da dotação disponível, para um montante máximo de (euro) 50.000,00 (cinquenta mil euros) por projeto.
+
+3 - A percentagem referida nos n.os 1 e 2 é acrescida de uma majoração de até 10 %, limitada ao montante da dotação disponível, quando as entidades beneficiárias contratem trabalhadores associados a categorias profissionais de comunicação social para o respetivo quadro de pessoal.
+
+> Nota: [Artigo 3.º, Decreto Legislativo Regional n.º 16/2020/A - Diário da República n.º 129/2020, Série I de 2020-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2020-137261495) A alteração introduzida pelo presente decreto legislativo regional aplica-se às candidaturas, na medida de apoio ao desenvolvimento digital, cujo prazo decorreu de 1 a 30 de novembro de 2019.
