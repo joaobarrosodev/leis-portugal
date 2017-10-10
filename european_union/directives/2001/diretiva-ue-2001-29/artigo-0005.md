@@ -24,7 +24,7 @@ e) Em relação às reproduções de transmissões radiofónicas, por instituiç
 
 a) Utilização unicamente com fins de ilustração para efeitos de ensino ou investigação científica, desde que seja indicada, excepto quando tal se revele impossível, a fonte, incluindo o nome do autor e, na medida justificada pelo objectivo não comercial que se pretende atingir;
 
-b) Utilização a favor de pessoas portadoras de deficiências, que esteja directamente relacionada com essas deficiências e que apresente carácter não comercial, na medida exigida por cada deficiência específica;
+b) Utilização a favor de pessoas portadoras de deficiências que esteja diretamente relacionada com essas deficiências e que apresente caráter não comercial, na medida exigida por cada deficiência específica, sem prejuízo das obrigações dos Estados-Membros decorrentes da Diretiva (UE) 2017/1564 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b01e43a8-4d9e-48e6-be73-8564f0fe5a2f.0015.02/DOC_1#E0001));
 
 c) Reprodução pela imprensa, comunicação ao público ou colocação à disposição de artigos publicados sobre temas de actualidade económica, política ou religiosa ou de obras radiodifundidas ou outros materiais da mesma natureza, caso tal utilização não seja expressamente reservada e desde que se indique a fonte, incluindo o nome do autor, ou utilização de obras ou outros materiais no âmbito de relatos de acontecimentos de actualidade, na medida justificada pelas necessidades de informação desde que seja indicada a fonte, incluindo o nome do autor, excepto quando tal se revele impossível;
 
