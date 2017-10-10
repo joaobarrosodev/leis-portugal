@@ -5,3 +5,5 @@ Para efeitos do presente diploma, considera-se pessoa com deficiência motora to
 a) A locomoção na via pública sem auxílio de outrem ou sem recurso a meios de compensação, nomeadamente próteses e ortóteses, cadeiras de rodas, muletas e bengalas, no caso de deficiência motora ao nível dos membros inferiores;
 
 b) O acesso ou utilização dos transportes públicos colectivos convencionais, no caso de deficiência motora ao nível dos membros superiores.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2017-108265123), em vigor a partir de 2017-10-10
