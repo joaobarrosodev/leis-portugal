@@ -22,6 +22,10 @@
 
 [Artigo 10.º — Permuta](artigo-0010.md)
 
+[Artigo 10.º-A — Informação à Assembleia Legislativa da Região Autónoma dos Açores](artigo-0010-a.md)
+
 [Artigo 11.º — Processos pendentes](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)

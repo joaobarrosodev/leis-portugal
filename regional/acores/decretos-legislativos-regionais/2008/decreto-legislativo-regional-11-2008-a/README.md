@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-05-19 | Decreto Legislativo Regional n.º 11/2008/A |
+| 2017-10-11 | Decreto Legislativo Regional n.º 8/2017/A |
