@@ -7,3 +7,5 @@
 3 - Quando, a partir de uma aproximação em linha recta, o veículo referido no número anterior entra na área circular descrita no n.º 1, nenhum dos seus elementos pode ultrapassar o plano vertical em mais de 0,6 m.
 
 4 - O raio interior previsto no n.º 1 deve ser de 2 m no caso dos conjuntos a que se refere o n.º 9 do artigo anterior.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12

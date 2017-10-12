@@ -30,12 +30,6 @@ b) Veículos de transporte condicionado - 2,6 m;
 
 c) Máquinas com motor de propulsão ou rebocáveis - 3 m.
 
-d) Veículos a motor e seus reboques - 4 m;
-
-e) Automóveis pesados de passageiros da classe i - 4,15 m;
-
-f) Máquinas com motor ou rebocáveis - 3 m.
-
 4 - Estabelece-se como altura máxima dos veículos:
 
 a) Veículos a motor e seus reboques - 4 m;
@@ -69,3 +63,7 @@ b) As dimensões máximas do veículo a motor e do semi-reboque considerados ind
 10 - Os conjuntos a que se refere o número anterior devem obrigatoriamente dispor de sistemas de travagem ABS, conforme o disposto no Regulamento da Homologação do Sistema de Travagem dos Automóveis e Seus Reboques, aprovado pelo Decreto-Lei n.º 195/2000, de 22 de Agosto, alterado pelo Decreto-Lei n.º 72-E/2003, de 14 de Abril.
 
 11 - Por portaria conjunta dos membros do Governo responsáveis pelas áreas da administração interna e dos transportes pode ser restringida a circulação dos conjuntos a que se refere o número anterior nas vias em que devido ao seu traçado a circulação destes conjuntos não se mostre adequada, bem como nos períodos de maior intensidade de trânsito.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12
+
+> Retificado pelo/a [Declaração de Rectificação n.º 5/2011 - Diário da República n.º 35/2011, Série I de 2011-02-18](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/5-2011-279871), produz efeitos a partir de 2010-12-23

@@ -19,3 +19,5 @@ b) Nos automóveis ligeiros, basta que a linha referida na alínea anterior não
 7 - Todos os acessórios móveis devem ser fixados de forma a evitar que, em caso de oscilação, passem além do contorno envolvente dos veículos.
 
 8 - Os cubos das rodas e as lanternas dos veículos de tracção animal podem sobressair até ao limite de 200 mm sobre cada uma das faces laterais.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12
