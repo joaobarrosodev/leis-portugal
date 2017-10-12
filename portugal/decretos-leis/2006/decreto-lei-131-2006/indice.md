@@ -9,3 +9,5 @@
 [Artigo 3.º — Aditamento ao Regulamento Que Fixa os Pesos e as Dimensões Máximos Autorizados para os Veículos em Circulação](artigo-0003.md)
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
+
+[Assinatura](assinatura.md)
