@@ -64,6 +64,8 @@ b) As dimensões máximas do veículo a motor e do semi-reboque considerados ind
 
 11 - Por portaria dos membros do Governo responsáveis pelas áreas da administração interna e dos transportes pode ser restringida a circulação dos conjuntos a que se refere o número anterior nas vias em que devido ao seu traçado a circulação destes conjuntos não se mostre adequada, bem como nos períodos de maior intensidade de trânsito.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 133/2010 - Diário da República n.º 246/2010, Série I de 2010-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2010-306463), em vigor a partir de 2010-12-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 203/2007 - Diário da República n.º 102/2007, Série I de 2007-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/203-2007-638513), em vigor a partir de 2007-05-29

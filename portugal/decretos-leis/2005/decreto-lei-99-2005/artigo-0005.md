@@ -25,3 +25,5 @@ b) No que respeita às dimensões, apenas a controlos em caso de suspeita de nã
 7 - A coluna central da prova de conformidade relativa ao peso deve indicar, se for caso disso, os valores comunitários dos pesos aplicáveis ao veículo em questão.
 
 8 - Os pesos máximos autorizados pela legislação nacional são indicados na prova de conformidade a que se refere o n.º 1 na coluna da esquerda e os pesos tecnicamente admissíveis na coluna da direita.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12

@@ -11,3 +11,5 @@
 5 - Considera-se que as operações de transporte não afectam significativamente a concorrência internacional no sector dos transportes quando sejam efectuadas por veículos ou conjuntos de veículos especializados, em circunstâncias em que não são habitualmente efectuadas por veículos provenientes de outros Estados membros, nomeadamente as operações ligadas à exploração das florestas e à indústria florestal.
 
 6 - A Direcção-Geral de Viação pode autorizar os veículos e conjuntos de veículos que utilizem novas tecnologias ou novos conceitos que não permitam satisfazer uma ou várias das exigências constantes do Regulamento a circular em operações de transporte local durante um período de ensaio.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12

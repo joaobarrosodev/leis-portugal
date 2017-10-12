@@ -45,3 +45,5 @@ b) Dois eixos: 18 t;
 c) Três ou mais eixos: 24 t.
 
 7 - Com excepção dos reboques agrícolas, o peso bruto do reboque não pode ser superior a uma vez e meia o peso bruto do veículo tractor.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12

@@ -21,3 +21,5 @@ A distância (b) entre o centro do dispositivo de engate do reboque (olhal) ou d
 O comprimento de um conjunto de veículos é o comprimento medido com o veículo a motor e o reboque ou semi-reboque alinhados um atrás do outro.
 
 II - Os valores inscritos na prova de conformidade devem corresponder exactamente às medições efectuadas directamente no veículo.
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 132/2017 - Diário da República n.º 196/2017, Série I de 2017-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2017-108284890), em vigor a partir de 2017-10-12
