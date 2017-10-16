@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-12-16 | Resolução do Conselho de Ministros n.º 73-A/2014 |
+| 2017-10-16 | Resolução do Conselho de Ministros n.º 157/2017 |
