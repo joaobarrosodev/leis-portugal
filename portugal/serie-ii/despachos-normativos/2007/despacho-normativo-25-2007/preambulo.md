@@ -22,13 +22,17 @@ Nos termos do n.º 1 do artigo 25.º [Decreto-Lei n.º 135/99](https://diariodar
 
 3 - Os documentos sujeitos a publicação no Boletim do Trabalho e Emprego são remetidos aos serviços competentes do Ministério do Trabalho e da Solidariedade Social em ficheiro electrónico, em formato Word não editável, protegido por senha apenas conhecida do remetente, por correio electrónico, ou em CDR ou em DVDR (não regraváveis) e para todos os efeitos legais mantém-se o envio dos documentos sujeitos a publicação no Boletim do Trabalho e Emprego em suporte papel.
 
-4 - São objecto de publicação no Boletim do Trabalho e Emprego:
+4 - São objeto de publicação no Boletim do Trabalho e Emprego:
+
+> Alterado pelo/a [Despacho Normativo n.º 17/2017](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2017-108322281), publicado em 2017-10-18.
 
 a) Listas de árbitros (Conselho Económico e Social);
 
-b) Portarias que aprovam os regulamentos de condições mínimas, despachos de constituição de comissões técnicas para a elaboração dos estudos preparatórios e respectivos avisos;
+b) Portarias de condições de trabalho, despachos de constituição de comissões técnicas para a elaboração dos estudos preparatórios;
 
-c) Portarias que aprovam os regulamentos de extensão e respectivos avisos;
+c) Portarias de extensão;
+
+> Alterado pelo/a [Despacho Normativo n.º 17/2017](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2017-108322281), publicado em 2017-10-18.
 
 d) Convenções colectivas de trabalho e acordos de adesão;
 
@@ -50,7 +54,13 @@ m) Estatutos das comissões de trabalhadores e das comissões coordenadoras e su
 
 n) Comunicações de actos eleitorais de representantes dos trabalhadores para a segurança, higiene e saúde no trabalho e identificação dos representantes eleitos.
 
-6 - Os projectos de diplomas relativos a legislação do trabalho, igualmente transmitidos em ficheiro electrónico em formato Word não editável, são publicados para apreciação pública na separata do Boletim do Trabalho e Emprego.
+6 - São publicados, para apreciação pública, em separata do Boletim do Trabalho e Emprego:
+
+a) Os projetos de diplomas relativos a legislação do trabalho a aprovar pelo Governo da República, transmitidos em ficheiro eletrónico em formato Word não editável;
+
+b) Os avisos de projetos de portarias de condições de trabalho e de extensão.
+
+> Alterado pelo/a [Despacho Normativo n.º 17/2017](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/17-2017-108322281), publicado em 2017-10-18.
 
 7 - É extinta a 2.ª série Boletim do Trabalho e Emprego.
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-07-03 | Despacho Normativo n.º 25/2007 |
+| 2017-10-18 | Despacho Normativo n.º 17/2017 |
