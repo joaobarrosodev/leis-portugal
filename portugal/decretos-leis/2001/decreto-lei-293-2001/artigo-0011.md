@@ -24,4 +24,8 @@
 
 12 - As taxas a cobrar pelos serviços prestados pela DGRM são estabelecidas em diploma próprio.
 
+13 - Do valor das taxas cobradas em virtude da aplicação do presente decreto-lei, 10 % reverte para o Fundo Azul, criado pelo Decreto-Lei n.º 16/2016, de 9 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2017 - Diário da República n.º 202/2017, Série I de 2017-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2017-108323926), em vigor a partir de 2017-10-20
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 93/2012 - Diário da República n.º 78/2012, Série I de 2012-04-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2012-552809), em vigor a partir de 2012-04-24
