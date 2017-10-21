@@ -32,10 +32,12 @@
 
 [Artigo 15.º — Informação ao público](artigo-0015.md)
 
-[Artigo 16.º — Apresentação de relatórios](artigo-0016.md)
+[Artigo 16.º — Relatórios e avaliações periódicas](artigo-0016.md)
 
 [Artigo 17.º — Norma transitória](artigo-0017.md)
 
 [Artigo 18.º — Norma final](artigo-0018.md)
 
 [Artigo 19.º — Norma revogatória](artigo-0019.md)
+
+[Assinatura](assinatura.md)

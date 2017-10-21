@@ -1,9 +1,15 @@
-###### Artigo 16.º — Apresentação de relatórios
+###### Artigo 16.º — Relatórios e avaliações periódicas
 
-Para efeitos do disposto na alínea g) do artigo 8.º, incumbe à COMRSIN:
+1 - Compete à COMRSIN:
 
-a) Elaborar o relatório a enviar à Comissão Europeia, sobre a aplicação da Diretiva n.º <a href="eurlex.asp?ano=2009&id=309L0071" title="Link para Directiva da Comunidade Europeia">2009/71/EURATOM</a>, de três em três anos, a partir da data de publicação do presente diploma;
+a) Elaborar o relatório periódico a enviar à Comissão Europeia sobre a aplicação da Diretiva n.º 2009/71/EURATOM, nos termos da mesma;
 
-b) Proceder a autoavaliações periódicas, no máximo de 10 em 10 anos, do quadro nacional e da estrutura reguladora existente;
+b) Convidar à realização de avaliações internacionais pelos pares dos segmentos pertinentes do quadro nacional e da estrutura reguladora, no máximo de 10 em 10 anos, no intuito de melhorar constantemente a segurança nuclear, sendo os seus resultados comunicados aos restantes Estados-Membros da Comunidade Europeia de Energia Atómica e à Comissão Europeia, logo que forem conhecidos.
 
-c) Convidar à realização de avaliações internacionais pelos pares, no máximo de 10 em 10 anos, no intuito de melhorar constantemente a segurança nuclear, sendo os seus resultados comunicados aos restantes Estados-Membros e à Comissão Europeia, quando disponíveis.
+2 - Compete ainda à COMRSIN a realização de uma avaliação nacional, pelo menos de seis em seis anos, baseada num tema específico relacionado com a segurança nuclear das instalações nucleares no território nacional, de forma coordenada com os restantes Estados-Membros, convidando-os, e à Comissão Europeia, a participarem enquanto observadores e a procederem à revisão desta avaliação enquanto pares.
+
+3 - Em caso de acidente que ocasione situações que exijam medidas de emergência no exterior da instalação ou medidas de proteção da população em território nacional, a COMRSIN convoca sem demora a realização de uma avaliação internacional pelos pares.
+
+4 - A COMRSIN deverá adotar ou promover a adoção das medidas adequadas a dar seguimento às conclusões pertinentes retiradas das avaliações nacionais e internacionais referidas nos números anteriores, elaborando e publicando relatórios pertinentes sobre estes processos de avaliação e suas principais conclusões, quando os resultados forem conhecidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 135/2017 - Diário da República n.º 203/2017, Série I de 2017-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2017-108355494), em vigor a partir de 2017-10-21
