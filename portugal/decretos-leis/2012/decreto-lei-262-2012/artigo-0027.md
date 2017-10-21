@@ -10,4 +10,6 @@
 
 5 - A operação da instalação é interrompida e a situação é revista pelo operador e notificada à autoridade reguladora, sempre que a avaria de um sistema de segurança provoque a violação de um limite de segurança.
 
-6 - Caso os limites relativos às doses de radiação e aos efluentes radioativos mencionados no artigo 26.º sejam excedidos, o operador notifica de imediato a autoridade reguladora, bem como a Autoridade Nacional de Proteção Civil ou os serviços regionais de proteção civil das regiões autónomas dos Açores ou da Madeira, nos termos do artigo 50.º da Lei n.º 27/2006, de 3 de julho, alterada pela Lei Orgânica n.º 1/2011, de 30 de novembro.
+6 - Caso os limites relativos às doses de radiação e aos efluentes radioativos mencionados no artigo 26.º sejam excedidos, o operador notifica de imediato a COMRSIN, bem como a entidade responsável pelo plano de emergência externo e a Autoridade Nacional de Proteção Civil ou as entidades territorialmente competentes do sistema de proteção civil.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 135/2017 - Diário da República n.º 203/2017, Série I de 2017-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2017-108355494), em vigor a partir de 2017-10-21

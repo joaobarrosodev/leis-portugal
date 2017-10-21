@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Ilícitos de mera ordenação social
 
-1 - Para efeitos do disposto no presente diploma, constitui contraordenação muito grave, punível com uma coima que pode variar entre dois terços do montante máximo da coima aplicável e o montante máximo previsto no regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, alterado pela Lei n.º 109/2001, de 24 de dezembro e pelos Decretos-Leis n.os 356/89, de 17 de outubro, 244/95, de 14 de setembro, e 323/2001, de 17 de dezembro (regime geral do ilícito de mera ordenação social):
+1 - Para efeitos do disposto no presente diploma, constitui contraordenação muito grave, punível com coima que pode variar entre dois terços do montante máximo da coima aplicável e o montante máximo previsto no regime geral do ilícito de mera ordenação social, constante do Decreto-Lei n.º 433/82, de 27 de outubro, na sua redação atual:
 
 a) A operação da instalação sem licença de exploração ou com a licença caducada;
 
@@ -9,6 +9,10 @@ b) A operação da instalação sem cumprimento de uma medida administrativa imp
 c) A operação da instalação para além dos limites e dos níveis de segurança previstos na licença;
 
 d) O incumprimento dos deveres de notificação, em situações de emergência, à autoridade reguladora e entidades externas competentes.
+
+e) O incumprimento das disposições relativas à elaboração, implementação e teste do plano de emergência interno;
+
+f) O incumprimento das disposições relativas ao fornecimento da informação necessária à elaboração do plano de emergência externo.
 
 2 - Para efeitos do disposto no presente diploma, constitui contraordenação grave, punível com uma coima que pode variar entre metade do montante máximo da coima aplicável e dois terços do referido montante máximo previsto no regime geral do ilícito de mera ordenação social:
 
@@ -24,9 +28,9 @@ e) O incumprimento das disposições relativas à política de segurança e ao s
 
 f) A não previsão de medidas para o desmantelamento da instalação nuclear e registos complementares no relatório de análise de segurança;
 
-g) O incumprimento das disposições relativas à elaboração, implementação e teste do plano de emergência interno;
+g) [Revogada.]
 
-h) O incumprimento das disposições relativas à elaboração do plano de emergência externo;
+h) [Revogada.]
 
 i) O incumprimento das disposições relativas aos planos de manutenção e revisões periódicas;
 
@@ -49,3 +53,5 @@ b) O incumprimento das disposições relativas ao registo e arquivo de documento
 5 - A tentativa é punível com coima aplicável à contraordenação consumada, especialmente atenuada.
 
 6 - Quando a infração constitua a omissão de um dever, a aplicação das sanções correspondentes não isenta o titular da licença de cumprir esse mesmo dever no prazo indicado pela autoridade reguladora.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 135/2017 - Diário da República n.º 203/2017, Série I de 2017-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2017-108355494), em vigor a partir de 2017-10-21

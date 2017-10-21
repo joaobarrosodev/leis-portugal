@@ -32,6 +32,10 @@
 
 [Artigo 12.º — Defesa em profundidade](artigo-0012.md)
 
+[Artigo 13.º — Classificação das estruturas, sistemas e componentes](artigo-0013.md)
+
+[Artigo 14.º — Desmantelamento](artigo-0014.md)
+
 #### Secção II — Gestão de segurança nuclear
 
 [Artigo 15.º — Política de segurança](artigo-0015.md)
@@ -97,3 +101,5 @@
 [Artigo 41.º — Norma revogatória](artigo-0041.md)
 
 [Artigo 42.º — Entrada em vigor e produção de efeitos](artigo-0042.md)
+
+[Assinatura](assinatura.md)

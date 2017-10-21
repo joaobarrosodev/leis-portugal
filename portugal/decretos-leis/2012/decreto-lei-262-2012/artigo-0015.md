@@ -10,4 +10,6 @@
 
 5 - A política de segurança é comunicada a todo o pessoal que exerce atividade numa base regular ou pontual na instalação nuclear.
 
-6 - A política de segurança e respetiva implementação são avaliadas e revistas pelo operador, sempre que tal se justifique, ou por recomendação da autoridade reguladora.
+6 - A política de segurança e respetiva implementação são avaliadas e revistas de forma sistemática e regular pelo operador, pelo menos de 10 em 10 anos e sempre que tal se justifique, ou por indicação da autoridade reguladora, visando garantir o respeito pela atual base de referência e apontando os novos melhoramentos a realizar em matéria de segurança, tendo em conta os problemas ligados ao envelhecimento, a experiência de exploração, os mais recentes resultados da investigação e a evolução das normas internacionais, tomando por referência o objetivo fixado no artigo 4.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 135/2017 - Diário da República n.º 203/2017, Série I de 2017-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2017-108355494), em vigor a partir de 2017-10-21

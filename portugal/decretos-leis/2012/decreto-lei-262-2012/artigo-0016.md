@@ -12,10 +12,12 @@
 
 6 - O operador é responsável pela criação e pelo fornecimento de todos os meios e condições de trabalho necessários à execução das tarefas de forma segura.
 
-7 - O operador estabelece um sistema de monitorização adequado para garantir o cumprimento das regras de segurança em vigor e melhorar continuamente a segurança nuclear.
+7 - O operador estabelece um sistema de monitorização adequado para garantir o cumprimento das regras de segurança em vigor, para avaliar e verificar regularmente e para melhorar continuamente, na medida do razoavelmente exequível, a segurança nuclear das suas instalações nucleares, de forma sistemática e verificável, incluindo a verificação das medidas existentes para a prevenção de acidentes e a minimização das suas consequências e da aplicação das disposições de defesa em profundidade.
 
 8 - O operador estabelece, em particular, programas destinados a recolher e a analisar os dados relativos à experiência de funcionamento das instalações nucleares, a nível nacional e internacional, com vista a sistematizar os resultados obtidos e a retirar proveito da experiência adquirida.
 
 9 - O operador estabelece programas de investigação e desenvolvimento e de cooperação e partilha com organismos operacionais e reguladores, nacionais e internacionais, com o objectivo da melhoria contínua da segurança nuclear.
 
 10 - O operador toma em consideração as recomendações da Agência Internacional de Energia Atómica para a operação segura da instalação nuclear.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 135/2017 - Diário da República n.º 203/2017, Série I de 2017-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2017-108355494), em vigor a partir de 2017-10-21
