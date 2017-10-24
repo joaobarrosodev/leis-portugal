@@ -5,3 +5,5 @@
 2 - As atribuições, orgânica e funcionamento da DRS constarão de diploma próprio.
 
 3 - A DRS é dirigida por um Diretor Regional, cargo de direção superior de 1.º Grau.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 12/2017/M - Diário da República n.º 204/2017, Série I de 2017-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2017-114074573), em vigor a partir de 2017-10-24

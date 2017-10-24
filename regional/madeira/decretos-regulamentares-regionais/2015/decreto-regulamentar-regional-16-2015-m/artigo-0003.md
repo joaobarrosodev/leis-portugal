@@ -4,7 +4,7 @@
 
 2 - São, em particular, competências do Secretário Regional:
 
-a) Definir e orientar a política do Governo Regional no setor de atividade referido no artigo anterior e aprovar os respetivos planos de desenvolvimento;
+a) Definir e orientar a política do Governo Regional nos setores de atividade referidos no artigo anterior e aprovar os respetivos planos de desenvolvimento;
 
 b) Dirigir e coordenar a ação dos serviços da administração direta, no domínio da SRS;
 
@@ -25,3 +25,5 @@ i) Aprovar portarias e despachos, nas matérias da sua competência;
 j) Exercer as competências que lhe sejam conferidas por lei.
 
 3 - O Secretário Regional pode delegar as suas competências no Chefe do Gabinete ou nos responsáveis pelos serviços da administração direta e indireta, no domínio da SRS.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 12/2017/M - Diário da República n.º 204/2017, Série I de 2017-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2017-114074573), em vigor a partir de 2017-10-24

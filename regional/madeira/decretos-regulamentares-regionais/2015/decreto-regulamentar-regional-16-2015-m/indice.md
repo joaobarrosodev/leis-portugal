@@ -32,6 +32,8 @@
 
 ##### Subsecção II — Missão do serviço executivo
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto Regulamentar Regional n.º 12/2017/M - Diário da República n.º 204/2017, Série I de 2017-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2017-114074573), em vigor a partir de 2017-10-24
+
 [Artigo 10.º — Direção Regional de Saúde](artigo-0010.md)
 
 ##### Subsecção III — Missão do órgão Consultivo
@@ -40,7 +42,9 @@
 
 #### Secção II — Missão do serviço da administração indireta
 
-[Artigo 12.º — Administração Regional do Sistema de Saúde, IP-RAM](artigo-0012.md)
+[Artigo 12.º — Instituto de Administração da Saúde, IP-RAM](artigo-0012.md)
+
+[Artigo 12.º-A — Serviço Regional de Proteção Civil, IP-RAM](artigo-0012-a.md)
 
 ### Capítulo IV — Pessoal
 
@@ -54,7 +58,7 @@
 
 [Artigo 16.º — Dotação de cargos de direção](artigo-0016.md)
 
-[Artigo 17.º — Criação e Extinção de serviços](artigo-0017.md)
+[Artigo 17.º — Criação e reestruturação de serviços](artigo-0017.md)
 
 [Artigo 18.º — Produção de efeitos](artigo-0018.md)
 
@@ -65,6 +69,8 @@
 [Artigo 21.º — Revogação](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Cargos de direção superior da administração direta](anexo-i/anexo.md)
 
