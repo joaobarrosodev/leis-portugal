@@ -8,10 +8,12 @@ b) Apresentar auditoria energética que demonstre a adequação do investimento;
 
 c) Evidenciar que foram considerados como requisitos mínimos obrigatórios os estabelecidos na Diretiva relativa ao Desempenho Energético nos Edifícios e na Diretiva relativa à Promoção de Energia proveniente de fontes de renováveis;
 
-d) Evidenciar que as intervenções resultam em melhoramentos significativos em termos de eficiência energética, correspondendo a um aumento em, pelo menos, dois níveis no certificado de desempenho energético face à categoria de desempenho energético anterior à realização do investimento;
+d) Evidenciar que as intervenções resultam em melhoramentos significativos em termos de eficiência energética, garantindo um mínimo de redução em 30 % no consumo de energia primária no investimento candidato face ao consumo anterior à realização do investimento;
 
-e) Demonstrar que geram benefícios financeiros líquidos positivos, devendo o valor atualizado das poupanças líquidas geradas exceder sempre o valor atualizado do custo de investimento, operação, manutenção e reinvestimento por substituição, se aplicável;
+e) (Revogada.)
 
 f) Incidir apenas sobre infraestruturas já existentes de propriedade e de utilização da Administração Pública, não sendo financiadas despesas de funcionamento e de manutenção;
 
 g) No caso das operações que sejam implementadas ao abrigo de um contrato de gestão de eficiência energética, promovido por uma entidade da Administração Pública, evidenciar que têm condições de apresentar um contrato de gestão de eficiência energética nos termos do Decreto-Lei n.º 29/2011, de 28 de fevereiro, para efeitos de assinatura do termo de aceitação, em termos a definir nos Avisos de Abertura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2017 - Diário da República n.º 208/2017, Série I de 2017-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/325-2017-114109938), em vigor a partir de 2017-10-28

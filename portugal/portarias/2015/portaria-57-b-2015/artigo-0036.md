@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Tipologias das operações
 
-As tipologias das operações abrangidas são as que se revelem indispensáveis para a prossecução da Prioridade de Investimento «Apoio à eficiência energética, à gestão inteligente da energia e à utilização das energias renováveis nas infraestruturas públicas, nomeadamente nos edifícios públicos e no sector da habitação» e para a realização das ações definidas na auditoria ou diagnóstico energético que demonstre os ganhos financeiros líquidos resultantes das respetivas operações, sendo nomeadamente as seguintes:
+As tipologias das operações abrangidas são as que se revelem indispensáveis para a prossecução da Prioridade de Investimento 'Apoio à eficiência energética, à gestão inteligente da energia e à utilização das energias renováveis nas infraestruturas públicas, nomeadamente nos edifícios públicos e no sector da habitação' e para a realização das ações definidas na auditoria ou diagnóstico energético, sendo nomeadamente as seguintes:
 
 a) Intervenções ao nível do aumento da eficiência energética dos edifícios e equipamentos públicos da administração local, nos quais se inclui:
 
@@ -21,5 +21,7 @@ ii) Instalação de sistemas de produção de energia para autoconsumo a partir 
 c) Intervenções nos sistemas de iluminação pública, sistemas semafóricos e sistemas de iluminação decorativa, tais como monumentos, jardins, entre outros, com o objetivo de reduzir os consumos de energia, através da instalação de sistemas e tecnologias mais eficientes, assim como pela introdução de sistemas de gestão capazes de potenciar reduções do consumo de energia elétrica associado a estes sistemas;
 
 d) Auditorias, diagnósticos e outros trabalhos necessários à realização de investimentos, bem como a avaliação «ex-post» independente que permita a avaliação e o acompanhamento do desempenho e da eficiência energética do investimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2017 - Diário da República n.º 208/2017, Série I de 2017-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/325-2017-114109938), em vigor a partir de 2017-10-28
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01
