@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria cria uma linha de crédito garantida destinada a apoiar necessidades de tesouraria, dirigida aos operadores de produção animal, que exerçam as atividades de bovinicultura, caprinicultura, ovinicultura, equinicultura, assinicultura, suinicultura em regime extensivo e apicultura, com vista a compensar o aumento dos custos de produção resultantes da seca, nomeadamente os custos relativos à alimentação animal devido à escassez de pastagens e forragens e de algumas espécies vegetais, denominada «Linha de crédito garantida para minimização dos efeitos da seca 2017 - Alimentação Animal».
