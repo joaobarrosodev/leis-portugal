@@ -1,0 +1,7 @@
+###### Artigo 105.º — Relações com os Estados-Membros da União Europeia que não participam na cooperação reforçada para a instituição da Procuradoria Europeia e que não estão vinculados pelo presente regulamento
+
+1. Os acordos de cooperação a que se refere o artigo 99.º, n.º 3, celebrados com autoridades de Estados-Membros que não participem na cooperação reforçada para a instituição da Procuradoria Europeia podem nomeadamente incidir sobre o intercâmbio de informações estratégicas e o destacamento de agentes de ligação para a Procuradoria Europeia.
+
+2. A Procuradoria Europeia pode designar, de comum acordo com as autoridades competentes em causa, pontos de contacto nos Estados-Membros que não participam na cooperação reforçada para a instituição da Procuradoria Europeia, a fim de facilitar a cooperação em função das necessidades da Procuradoria Europeia.
+
+3. Na falta de um instrumento jurídico relativo à cooperação em matéria penal e de entrega entre a Procuradoria Europeia e as autoridades competentes dos Estados-Membros que não participam na cooperação reforçada para a instituição da Procuradoria Europeia, os Estados-Membros notificam a Procuradoria Europeia enquanto autoridade competente para efeitos de execução dos atos da União aplicáveis sobre cooperação judiciária em matéria penal nas suas relações com os Estados-Membros da União Europeia que não participam na cooperação reforçada para a instituição da Procuradoria Europeia.

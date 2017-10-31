@@ -1,0 +1,11 @@
+###### Artigo 13.º — Procuradores Europeus Delegados
+
+1. Os Procuradores Europeus Delegados agem em nome da Procuradoria Europeia nos respetivos Estados-Membros e têm as mesmas competências que os procuradores nacionais no que respeita a investigar, instaurar a ação penal e deduzir acusação e sustentá-la na instrução e no julgamento, além das competências específicas e do estatuto que o presente regulamento lhes confere, nas condições nele estabelecidas.
+
+Os Procuradores Europeus Delegados são responsáveis pelas investigações e ações penais que lançaram, que lhes foram atribuídas ou que tomaram a cargo exercendo o direito de avocação. Os Procuradores Europeus Delegados também seguem a orientação e as instruções da Câmara Permanente encarregada do processo, bem como as instruções do Procurador Europeu supervisor.
+
+Os Procuradores Europeus Delegados são também responsáveis por deduzir acusação e sustentá-la na instrução e no julgamento, tendo, em especial, o poder de apresentar alegações, participar na recolha de meios de prova e interpor os recursos disponíveis segundo a lei nacional.
+
+2. Em cada Estado-Membro há dois ou mais Procuradores Europeus Delegados. O Procurador-Geral Europeu aprova, após consulta e acordo com as autoridades pertinentes dos Estados-Membros, o número de Procuradores Europeus Delegados e a divisão funcional e territorial de competências entre os Procuradores Europeus Delegados de cada Estado-Membro.
+
+3. Os Procuradores Europeus Delegados podem também exercer funções de procuradores nacionais, desde que tal não os impeça de cumprir as obrigações que lhes incumbem por força do presente regulamento. Informam o Procurador Europeu supervisor de que lhes foram atribuídas essas funções. Se, a dado momento, um Procurador Europeu Delegado estiver impedido de exercer as suas funções de Procurador Europeu Delegado pelo facto de estar a exercer funções de procurador nacional, dá disso conhecimento ao Procurador Europeu supervisor, que consulta os ministérios públicos nacionais competentes a fim de determinar se deve ser dada prioridade às funções previstas no presente regulamento. O Procurador Europeu pode propor à Câmara Permanente que redistribua o processo a outro Procurador Europeu Delegado no mesmo Estado-Membro ou que conduza ele próprio as investigações nos termos do artigo 28.º, n.^os^ 3 e 4.

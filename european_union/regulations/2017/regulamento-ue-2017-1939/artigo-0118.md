@@ -1,0 +1,3 @@
+###### Artigo 118.º — Revisão das normas relativas à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pela Procuradoria Europeia
+
+No contexto da adaptação do Regulamento (CE) n.º 45/2001 nos termos do artigo 2.º, n.º 3, e do artigo 98.º do Regulamento (UE) 2016/679, a Comissão revê as disposições relativas à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pela Procuradoria Europeia previstas no presente regulamento. Se for caso disso, a Comissão apresenta uma proposta legislativa com vista a alterar ou revogar essas disposições.

@@ -1,0 +1,5 @@
+###### Artigo 71.º — Avaliação de impacto sobre a proteção de dados
+
+1. Caso um tipo de tratamento, em particular que utilize novas tecnologias, e tendo em conta a sua natureza, âmbito, contexto e finalidades, seja suscetível de implicar um elevado risco para os direitos e liberdades das pessoas singulares, a Procuradoria Europeia efetua, antes de iniciar o tratamento, uma avaliação do impacto das operações de tratamento previstas sobre a proteção dos dados pessoais operacionais.
+
+2. A avaliação a que se refere o n.º 1 compreende pelo menos uma descrição geral das operações de tratamento de dados previstas, uma avaliação dos riscos para os direitos e liberdades dos titulares dos dados, as medidas previstas para fazer face a esses riscos, as garantias, medidas de segurança e mecanismos para assegurar a proteção dos dados pessoais operacionais e demonstrar a conformidade com o presente regulamento, tendo em conta os direitos e os legítimos interesses dos titulares dos dados e de outras pessoas em causa.

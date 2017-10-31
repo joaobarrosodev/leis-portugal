@@ -1,0 +1,5 @@
+###### Artigo 29.º — Levantamento de privilégios ou imunidades
+
+1. Sempre que as investigações da Procuradoria Europeia envolvam pessoas protegidas por um privilégio ou imunidade por força do direito nacional e esse privilégio ou imunidade constitua um entrave à realização de uma investigação específica, o Procurador-Geral Europeu formula por escrito um pedido fundamentado para que esse privilégio ou imunidade seja levantado, em conformidade com os procedimentos estabelecidos pelo direito nacional.
+
+2. Sempre que as investigações da Procuradoria Europeia envolvam pessoas protegidas por privilégios ou imunidades por força da legislação da União, nomeadamente o Protocolo relativo aos Privilégios e Imunidades da União Europeia, e esses privilégios ou imunidades constituam um entrave à realização de uma investigação específica, o Procurador-Geral Europeu formula por escrito um pedido fundamentado para que estes sejam levantados, em conformidade com os procedimentos estabelecidos pelo direito da União.

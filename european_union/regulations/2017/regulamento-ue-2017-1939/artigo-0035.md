@@ -1,0 +1,7 @@
+###### Artigo 35.º — Encerramento da investigação
+
+1. Quando o Procurador Europeu Delegado competente der por concluída a investigação, apresenta ao Procurador Europeu supervisor um relatório que inclui um resumo do processo e um projeto de decisão relativa à eventual instauração de uma ação penal perante um tribunal nacional, ao eventual reenvio, arquivamento do processo ou ao procedimento penal simplificado nos termos do artigo 34.º, 39.º ou 40.º. O Procurador Europeu supervisor envia esses documentos, acompanhados da sua própria apreciação se assim o entender, à Câmara Permanente competente. Quando a Câmara Permanente, nos termos do artigo 10.º, n.º 3, tomar a decisão proposta pelo Procurador Europeu Delegado, este último atua em conformidade.
+
+2. Se, com base nos relatórios que recebeu, a Câmara Permanente considerar que não tomará a decisão proposta pelo Procurador Europeu Delegado, procede, se necessário, à sua própria análise do processo antes de tomar uma decisão definitiva ou de dar instruções adicionais ao Procurador Europeu Delegado.
+
+3. Se for caso disso, o relatório do Procurador Europeu Delegado apresenta também fundamentação suficiente para deduzir acusação, quer perante um órgão jurisdicional do Estado-Membro onde está localizado esse Procurador quer, nos termos do artigo 26.º, n.º 4, perante um órgão jurisdicional de outro Estado-Membro com competência para apreciar o caso.

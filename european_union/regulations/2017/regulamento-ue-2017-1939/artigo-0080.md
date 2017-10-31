@@ -1,0 +1,19 @@
+###### Artigo 80.º — Princípios gerais das transferências de dados pessoais operacionais
+
+1. Sob reserva do cumprimento das outras disposições do presente regulamento, em especial o artigo 53.º, a Procuradoria Europeia só pode transferir dados pessoais operacionais para um país terceiro ou uma organização internacional se estiverem cumpridas as condições estabelecidas nos artigos 80.º a 83.º, a saber:
+
+a) A transferência ser necessária para o exercício das funções da Procuradoria Europeia;
+
+b) Os dados pessoais operacionais serem transferidos para um responsável pelo tratamento num país terceiro ou numa organização internacional que seja uma autoridade competente para os efeitos do artigo 104.º;
+
+c) Nos casos em que os dados pessoais operacionais a transferir nos termos do presente artigo tenham sido transmitidos ou disponibilizados por um Estado-Membro da União Europeia à Procuradoria Europeia, esta obter uma autorização prévia para a transferência, concedida pela autoridade competente desse Estado-Membro da União Europeia nos termos do seu direito nacional, a menos que o referido Estado-Membro da União Europeia tenha concedido tal autorização em termos gerais ou sob reserva de condições específicas;
+
+d) A Comissão ter determinado, nos termos do artigo 81.º, que o país terceiro ou organização internacional em questão assegura um nível de proteção adequado ou, na falta de tal decisão de adequação, se forem aduzidas ou existirem garantias adequadas nos termos do artigo 82.º, ou, na falta de decisão de adequação e de tais garantias adequadas, se forem aplicáveis derrogações a situações específicas nos termos do artigo 83.º; e
+
+e) No caso de uma transferência posterior de um país terceiro ou organização internacional para outro país terceiro ou organização internacional, a Procuradoria Europeia exigir ao país terceiro ou à organização internacional que solicite a sua autorização prévia para essa transferência posterior, que pode ser concedida pela Procuradoria Europeia apenas após ter tido em conta todos os fatores pertinentes, incluindo a gravidade da infração penal, a finalidade para a qual os dados pessoais operacionais foram transferidos inicialmente e o nível de proteção dos dados pessoais no país terceiro ou na organização internacional para os quais os dados pessoais operacionais são posteriormente transferidos.
+
+2. A Procuradoria Europeia só pode transferir dados pessoais operacionais sem uma autorização prévia de um Estado-Membro da União Europeia nos termos do n.º 1, alínea c), se a transferência de dados pessoais operacionais for necessária para prevenir uma ameaça imediata e grave à segurança pública de um Estado-Membro da União Europeia ou de um país terceiro ou aos interesses essenciais de um Estado-Membro da União Europeia e o consentimento prévio não puder ser obtido em tempo útil. A autoridade responsável por dar a autorização prévia é informada sem demora.
+
+3. É proibida a transferência de dados pessoais operacionais recebidos da Procuradoria Europeia para um país terceiro ou para uma organização internacional, pelos Estados-Membros da União Europeia ou por instituições, órgãos e organismos da União. Esta disposição não é aplicável nos casos em que a Procuradoria Europeia tenha autorizado essa transferência, após ter tido em conta todos os fatores pertinentes, incluindo a gravidade da infração penal, a finalidade para que os dados pessoais operacionais foram transferidos inicialmente e o nível de proteção dos dados pessoais no país terceiro ou na organização internacional para os quais os dados pessoais operacionais são transferidos. A referida obrigação de obter a autorização prévia da Procuradoria Europeia não é aplicável aos casos submetidos às autoridades nacionais competentes nos termos do artigo 34.º.
+
+4. Os artigos 80.º a 83.º são aplicados de forma a não comprometer o nível de proteção das pessoas singulares garantido pelo presente regulamento e pelo direito da União.

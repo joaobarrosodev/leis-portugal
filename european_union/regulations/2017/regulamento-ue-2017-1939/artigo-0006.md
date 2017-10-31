@@ -1,0 +1,5 @@
+###### Artigo 6.º — Independência e responsabilidade
+
+1. A Procuradoria Europeia é independente. O Procurador-Geral Europeu, os Procuradores-Gerais Europeus Adjuntos, os Procuradores Europeus, os Procuradores Europeus Delegados, o Diretor Administrativo e os membros do pessoal da Procuradoria Europeia atuam no interesse da União no seu conjunto, tal como definido pela lei, não devendo, no desempenho das funções que lhes são cometidas por força do presente regulamento, nem pedir nem receber instruções de qualquer pessoa estranha à Procuradoria Europeia, qualquer Estado-Membro da União Europeia ou qualquer instituição, órgão ou organismo da União. Os Estados-Membros da União Europeia e as instituições, órgãos e organismos da União respeitam a independência da Procuradoria Europeia e não tentam influenciá-la no exercício das suas funções.
+
+2. A Procuradoria Europeia responde perante o Parlamento Europeu, o Conselho e a Comissão pelas suas atividades gerais, apresentando relatórios anuais em conformidade com o artigo 7.º.
