@@ -1,21 +1,41 @@
 ###### Artigo 107.º — Taxas
 
-1 - São devidas taxas, a fixar por portaria do membro do Governo responsável pela área das finanças:
+1 - Sem prejuízo dos preços devidos pela prestação de outros serviços, aprovados pelo conselho de administração e publicitados no sítio na Internet da INCM nos termos do artigo 6.º, são fixadas por portaria dos membros do Governo responsáveis pela área das finanças e da economia, constituindo receita própria da INCM, as taxas devidas pela prática dos seguintes atos:
 
-a) Pela aprovação do punção de responsabilidade e pela sua renovação nos termos do artigo 28.º e do n.º 1 do artigo 31.º;
+a) Serviços de identificação e informação de marcas, nos termos da alínea a) do n.º 2 do artigo 5.º;
 
-b) Pelas licenças de atividade concedidas nos termos dos artigos 41.º e 42.º;
+b) Verificação de marcas de controlo, nos termos da alínea a) do n.º 2 do artigo 5.º;
 
-c) Pela emissão do título profissional de responsável técnico de ensaiador-fundidor e de avaliador de artigos com metais preciosos e de materiais gemológicos, referidos no artigo 45.º, bem como pela realização dos exames e provas de reavaliação referidos no artigo 49.º;
+c) Serviços de ensaio e marcação, nos termos da alínea b) do n.º 2 do artigo 5.º;
 
-d) Pelos serviços de ensaio e marcação de artigos com metais preciosos;
+d) Emissão de relatório técnico, nos termos da alínea g) do n.º 2 do artigo 5.º;
 
-e) Pelo serviço de verificação de marcas de controlo e de identificação e informação de marcas.
+e) Depósito e registo de marca de responsabilidade estrangeira, nos termos do n.º 3 do artigo 8.º e do artigo 12.º;
 
-2 - O retalhista de compra e venda de artigos com metal precioso usado é equiparado ao retalhista de ourivesaria com estabelecimento, para efeitos de pagamento das taxas.
+f) Aprovação e renovação da marca de responsabilidade, nos termos dos artigos 28.º e 31.º;
 
-3 - O artista de joalharia é equiparado a industrial de ourivesaria, para os efeitos referidos no número anterior.
+g) Aprovação e registo do suporte de aplicação da marca de responsabilidade, nos termos do artigo 28.º;
 
-4 - A urgência para o ensaio e marcação dos artigos com metais preciosos nas Contrastarias confere precedência sobre o ensaio e marcação de outros artigos, mediante o pagamento das respetivas taxas de urgência.
+h) Comunicação prévia para o exercício das atividades previstas no artigo 41.º;
 
-5 - As taxas constituem receita própria da INCM e são atualizadas anualmente com base no índice harmonizado de preços no consumidor definido pelo INE, I. P., para o ano anterior, mediante comunicação do Conselho de Administração da INCM, a publicar no respetivo sítio na Internet, até ao final do mês de fevereiro de cada ano.
+i) Averbamento das alterações previstas nos artigos 28.º, 32.º, 34.º e 43.º;
+
+j) Inscrição, consulta e reapreciação do exame previsto no artigo 45.º;
+
+k) Emissão de título profissional previsto no artigo 45.º;
+
+l) Reconhecimento de qualificações, nos termos do artigo 52.º;
+
+m) Ensaio e marcação de artigos destinados a exportação, nos termos do n.º 3 do artigo 75.º;
+
+n) Exame de artigos para reexportação, após aperfeiçoamento ativo, nos termos do artigo 76.º
+
+2 - (Revogado.)
+
+3 - (Revogado.)
+
+4 - (Revogado.)
+
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

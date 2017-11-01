@@ -1,9 +1,17 @@
-###### Artigo 32.º — Cessação voluntária de atividade
+###### Artigo 32.º — Vicissitudes da marca
 
-1 - No caso de cessação voluntária da atividade junto da Contrastaria, o titular de um punção de responsabilidade pode solicitar à Contrastaria a manutenção do registo do punção aprovado, pelo prazo máximo de cinco anos, desde que prove não ter qualquer dívida para com o Estado, de qualquer natureza.
+1 - No caso de o titular da marca de responsabilidade pretender exercer outra atividade que exija também uma marca de responsabilidade nos termos do artigo 26.º, pode requerer ao chefe da Contrastaria a manutenção de uma única marca para o exercício de ambas as atividades.
 
-2 - A faculdade a que se refere o número anterior apenas pode ser exercida se o titular interessado efetuar o depósito do punção e da correspondente matriz na Contrastaria, conjuntamente com a comunicação da cessação voluntária da atividade.
+2 - Se o titular da marca de responsabilidade alterar a sua denominação social aplica-se o disposto no n.º 9 do artigo 28.º, sendo efetuado o respetivo averbamento.
 
-3 - Se, no decurso do período indicado no n.º 1, o titular do punção retomar a atividade, pode efetuar a renovação da autorização de utilização do punção junto da Contrastaria nos termos do RJOC, sendo-lhe restituídos o punção e a matriz.
+3 - No caso de cessação voluntária da atividade junto da Contrastaria, o titular de uma marca de responsabilidade pode solicitar à Contrastaria a manutenção do registo da marca aprovada, pelo prazo máximo de cinco anos, desde que prove não ter qualquer dívida para com o Estado, de qualquer natureza, sendo efetuado o respetivo averbamento em caso de deferimento.
 
-4 - Findo o prazo indicado no n.º 1 sem que o titular do punção retome a atividade, o punção e a matriz são inutilizados pela Contrastaria nos termos do artigo 37.º, com a presença facultativa do titular.
+4 - (Revogado.)
+
+5 - Se, no decurso do período indicado no n.º 3, o titular da marca de responsabilidade retomar a atividade, pode requerer a renovação da autorização de utilização da marca.
+
+6 - Os factos indicados nos números anteriores são averbados no registo de atividade.
+
+7 - Constitui contraordenação muito grave a violação do disposto nos n.os 1 ou 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

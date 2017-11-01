@@ -9,3 +9,5 @@
 4 - Quando forem apresentados para ensaio e marcação artigos com metal precioso em violação do disposto no n.º 2, a Contrastaria tem direito de retenção sobre os mesmos.
 
 5 - No caso referido no número anterior a Contrastaria notifica e entrega os artigos à ASAE, para efeitos de instauração do respetivo procedimento contraordenacional.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

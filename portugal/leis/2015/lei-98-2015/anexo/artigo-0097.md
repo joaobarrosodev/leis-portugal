@@ -14,22 +14,24 @@ e) Privação dos direitos a subsídios ou benefícios outorgados por entidades 
 
 f) Inutilização, ou amassamento, pela Contrastaria dos objetos apreendidos.
 
-2 - No caso referido no n.º 5 do artigo 62.º é sempre aplicável a sanção acessória prevista na alínea a) do número anterior.
+2 - (Revogado.)
 
-3 - Para efeitos do disposto na alínea d) do n.º 1, a ASAE pode suspender a licença de avaliador de artigos com metais preciosos e de materiais gemológicos, ou do ensaiador-fundidor de metais preciosos quando:
+3 - Para efeitos do disposto na alínea d) do n.º 1, a ASAE e a INCM podem suspender a licença de avaliador de artigos com metais preciosos e de materiais gemológicos, ou do ensaiador-fundidor de metais preciosos quando:
 
 a) O titular tenha sido condenado por crime relacionado com a atividade exercida por sentença transitada em julgado;
 
-b) O titular exerça, comprovadamente, a sua atividade em violação reiterada e grave do disposto no presente regime;
+b) O titular exerça, comprovadamente, a sua atividade em violação reiterada e grave do disposto no presente regime.
 
-c) O titular não exerça, comprovadamente, a atividade durante dois anos consecutivos.
+c) (Revogada.)
 
 4 - O título profissional de avaliador de artigos com metais preciosos e de materiais gemológicos pode ainda ser suspenso pela ASAE, ouvida a INCM, no caso de erro comprovado sobre os valores das avaliações por este efetuadas, ainda que por negligência, por mais de duas vezes.
 
-5 - A ASAE pode impor a publicação de extrato da decisão condenatória em jornal de difusão nacional, regional ou local, consoante as circunstâncias da infração, e quando o agente seja titular de estabelecimento aberto ao público, a afixação daquele extrato no estabelecimento, pelo período de 30 dias, em lugar e por forma bem visível.
+5 - A ASAE e a INCM podem impor a publicação de extrato da decisão condenatória em jornal de difusão nacional, regional ou local, consoante as circunstâncias da infração, e quando o agente seja titular de estabelecimento aberto ao público, a afixação daquele extrato no estabelecimento, pelo período de 30 dias, em lugar e por forma bem visível.
 
 6 - As sanções acessórias previstas nas alíneas b) a d) do n.º 1 são publicitadas pela autoridade que aplicou a coima, a expensas do infrator.
 
 7 - O reinício de atividade no estabelecimento ou armazém encerrado nos termos da alínea c) do n.º 1 está sujeito aos requisitos aplicáveis.
 
 8 - As sanções acessórias são comunicadas à INCM pela autoridade que aplicou a coima.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

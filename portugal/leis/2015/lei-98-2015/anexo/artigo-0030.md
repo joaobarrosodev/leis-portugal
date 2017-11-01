@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Idoneidade
 
-1 - As atividades identificadas no n.º 1 do artigo 41.º, bem como a profissão de responsável técnico de ensaiador-fundidor e a de avaliador de artigos com metais preciosos e de materiais gemológicos só podem ser exercidas por operadores económicos considerados idóneos.
+1 - As atividades identificadas no artigo 41.º, a profissão de responsável técnico de ensaiador-fundidor e a de avaliador de artigos com metais preciosos e de materiais gemológicos só podem ser exercidas por operadores económicos considerados idóneos.
 
 2 - Para efeitos do disposto no número anterior, entende-se que determina a inidoneidade do operador económico a verificação de alguma das seguintes circunstâncias:
 
@@ -28,7 +28,7 @@ ix) Crimes tributários ou aduaneiros previstos no Regime Geral das Infrações 
 
 x) Burla;
 
-xi) Fraude na obtenção de punção de contrastaria ou punção de responsabilidade;
+xi) Fraude na obtenção de marca de contrastaria, de marca de responsabilidade ou dos respetivos suportes;
 
 xii) Contrafação ou imitação e uso ilegal de marca de contrastaria.
 
@@ -36,4 +36,6 @@ xii) Contrafação ou imitação e uso ilegal de marca de contrastaria.
 
 4 - As condenações a que se refere a alínea b) do n.º 2 deixam de ser relevantes para os efeitos previstos nesse número e no n.º 3 a partir da data do cancelamento definitivo da sua inscrição no registo criminal.
 
-5 - A falta superveniente do requisito de idoneidade determina a caducidade da licença do operador para o exercício da atividade reportada à data da verificação da circunstância que determina a inidoneidade.
+5 - A falta superveniente do requisito de idoneidade determina a caducidade do título do operador para o exercício da atividade reportada à data da verificação da circunstância que determina a inidoneidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

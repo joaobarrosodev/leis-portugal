@@ -1,49 +1,67 @@
-###### Artigo 41.º — Licença de atividade
+###### Artigo 41.º — Início e exercício da atividade
 
-1 - A licença de atividade dos operadores económicos do setor da ourivesaria confere ao titular a faculdade de exercício da respetiva atividade, a saber:
+1 - Apresentam ao chefe da Contrastaria a mera comunicação prévia para o início e exercício da sua atividade por cada estabelecimento, ou modalidade de venda sem estabelecimento, os seguintes operadores económicos do setor da ourivesaria:
 
-a) «Armazenista de ourivesaria»: adquire artigos com metal precioso a industriais, armazenistas ou corretores de ourivesaria, no mercado comunitário para os fornecer a outros operadores e exporta e vende a outros operadores económicos;
+a) 'Armazenista de ourivesaria': adquire artigos com metal precioso para exportação e venda a outros operadores económicos;
 
-b) «Artista de joalharia»: desenha e produz artigos com metal precioso, em oficina adequada, utilizando meios artesanais, e exporta ou vende esses artigos, incluindo a joalharia de autor, que se traduz na produção de peças de edição limitada ou única, constituídas por materiais não metálicos e metais preciosos e ou comuns;
+b) (Revogada.)
 
-c) «Casa de penhores»: expõe e vende diretamente ao público artigos com metal precioso e moedas de metais preciosos provenientes dos penhores;
+c) 'Prestamista': expõe e vende diretamente ao público artigos com metal precioso e moedas de metais preciosos provenientes dos penhores, em complemento da atividade de mútuo garantido por penhor, para efeitos do RJOC;
 
-d) «Corretor de ourivesaria»: adquire artigos com metal precioso, a industriais ou armazenistas de ourivesaria para os vender ou promover a respetiva venda a firmas registadas no RJOC;
+d) (Revogada.)
 
-e) «Ensaiador-fundidor»: afina, funde e ensaia barras ou lâminas de metais preciosos, em oficina e laboratórios autorizados nos termos legais;
+e) (Revogada.)
 
-f) «Importador de artigos com metais preciosos»: importa artigos com metais preciosos de países terceiros para os fornecer a outros operadores económicos;
+f) (Revogada.)
 
-g) «Industrial de ourivesaria»: produz artigos com metal precioso em fábrica ou oficina própria, instalada e equipada nos termos legais, e vende ou exporta esses artigos;
+g) (Revogada.)
 
-h) «Retalhista de ourivesaria com estabelecimento»:
+h) 'Retalhista de ourivesaria': vende diretamente ao público artigos com metais preciosos, artigos de interesse especial e artigos usados, em estabelecimento, ou através de outros métodos de forma regular, designadamente em feiras, de modo ambulante ou através de meios de comunicação à distância;
 
-i) Importa ou adquire para exposição e venda ao público no seu estabelecimento artigos com metal precioso, relógios e moedas de metal precioso;
+i) (Revogada.)
 
-ii) Vende artefactos revestidos ou chapeados, bem como cristais, acessórios de moda, artigos militares, papelaria, artesanato, entre outros;
+j) 'Retalhista de compra e venda de artigos com metal precioso usado': exerce, a título principal ou secundário, a atividade de compra e venda, diretamente ao público, de artigos com metal precioso usado, bem como a venda dos subprodutos resultantes da fundição dos artigos com metais preciosos, em estabelecimento aberto ao público.
 
-iii) Vende artefactos de ourivesaria de interesse especial;
+2 - Os prestamistas que expõem e vendem ao público artigos com metal precioso usado, adquiridos em leilão para venda das coisas dadas em penhor, devem indicar esse facto:
 
-iv) Vende artefactos de filigrana, ou artefactos reconhecidos e certificados como de ourivesaria tradicional;
+a) No pedido de autorização relativo ao estabelecimento principal para início do exercício da atividade;
 
-i) «Retalhista de ourivesaria sem estabelecimento»: exerce o comércio dos artigos referidos na alínea anterior à distância, ao domicílio, em feiras e mercados ou em locais fora dos estabelecimentos comerciais;
+b) Nas meras comunicações prévias relativas à abertura de novos estabelecimentos, a que se referem os artigos 4.º e 8.º do Decreto-Lei n.º 160/2015, de 11 de agosto.
 
-j) «Retalhista de compra e venda de artigos com metal precioso usado»: exerce a título principal ou secundário a atividade de compra e venda, diretamente a particulares, de artigos com metal precioso usado, bem como a venda dos subprodutos resultantes da fundição dos artigos com metais preciosos, em estabelecimento aberto ao público.
+3 - Para efeitos do disposto no RJOC, são igualmente remetidas ao chefe da contrastaria:
 
-2 - A cada uma das atividades indicadas no número anterior corresponde uma licença, bem como para cada estabelecimento ou equivalente onde seja exercida a atividade.
+a) Autorizações e meras comunicações prévias referidas no número anterior;
 
-3 - A licença de ensaiador-fundidor de metais preciosos a que se refere a alínea e) do n.º 1 pode ser obtida por pessoas individuais ou coletivas e depende ainda da prévia verificação cumulativa dos seguintes requisitos:
+b) Comunicações de alteração referidas nas alíneas b) e c) do n.º 4 do artigo 5.º do Decreto-Lei n.º 160/2015, de 11 de agosto;
+
+c) Comunicações de encerramento de estabelecimentos, previstas no n.º 3 do artigo 8.º do decreto-lei referido na alínea anterior.
+
+4 - Ficam sujeitos ao regime constante do SIR, enquadrados nas respetivas classificações de atividades económicas daquele regime, os seguintes operadores económicos:
+
+a) 'Artista': desenha e produz artefactos com metal precioso de edição única ou limitada, que contenham no máximo 10 % de metal precioso, com o limite de produção de 15 artigos por ano, desde que não sejam para ornamentação pessoal, destinado à venda;
+
+b) 'Ensaiador-fundidor': afina, funde e ensaia barras ou lâminas de metais preciosos, em oficina e laboratórios autorizados nos termos legais, destinados ao fornecimento a outros operadores económicos;
+
+c) 'Industrial de ourivesaria': produz artigos com metal precioso em fábrica ou oficina para venda.
+
+5 - Os operadores económicos devem declarar na mera comunicação prévia a atividade principal exercida no estabelecimento e as respetivas secções acessórias, as quais correspondem ao exercício de qualquer outra atividade a que se referem os n.os 1 e 4.
+
+6 - A mera comunicação prévia de ensaiador-fundidor pode ser obtida por pessoas singulares ou coletivas e depende da prévia verificação dos seguintes requisitos:
 
 a) Assegurar o responsável técnico, nos termos do artigo 45.º;
 
-b) Ser titular de um punção de responsabilidade, nos termos do artigo 26.º;
+b) Ser titular de uma marca de responsabilidade, nos termos do artigo 26.º;
 
-c) Possuir instalações adequadas e equipadas com a aparelhagem indispensável à afinação, fundição e execução dos ensaios, bem como os punções indicativos das espécies de metais preciosos e punções para marcar os toques das barras ou lâminas que ensaiar, em algarismos árabes.
+c) Possuir os punções indicativos das espécies de metais preciosos e os punções para marcar os toques das barras ou lâminas que ensaiar, em algarismos árabes, bem como outros métodos adequados de identificação do toque.
 
-4 - A licença de retalhista de compra e venda de artigos com metal precioso usado e a licença de casa de penhores dependem ainda da declaração do operador económico, sob compromisso de honra, de que está assegurado o acompanhamento diário da atividade de compra e venda de artigos de metais preciosos usados por um avaliador de artigos com metais preciosos e de materiais gemológicos, qualificado nos termos do artigo 45.º, sem necessidade de permanência no local de venda.
+7 - Os operadores económicos titulados para o exercício das atividades previstas no RJOC devem comunicar à INCM e à Autoridade de Segurança Alimentar e Económica (ASAE), através do Balcão do Empreendedor, com a antecedência de 15 dias, a sua participação em exposições ou feiras nacionais de forma ocasional e esporádica, por período igual ou inferior a 30 dias por ano.
 
-5 - O operador económico proveniente de outro Estado membro da União Europeia ou do Espaço Económico Europeu que pretenda comercializar artigos de metal precioso em território nacional de forma ocasional e esporádica, em regime de livre prestação de serviços, está isento de licença, desde que comprove estar legalmente estabelecido nesse Estado membro, devendo para o efeito ser portador do documento comprovativo desta situação.
+8 - Ficam igualmente sujeitos ao regime previsto no número anterior, os operadores económicos provenientes de outro Estado membro da União Europeia ou do Espaço Económico Europeu que:
 
-6 - É proibido o exercício das atividades indicadas no n.º 1 sem a correspondente licença.
+a) Pretendam comercializar artigos de metal precioso em território nacional de forma ocasional e esporádica, em regime de livre prestação de serviços; e
 
-7 - Constitui contraordenação muito grave a violação do disposto no n.º 2, nas alíneas a), b) ou c) do n.º 3 e nos n.os 4, 5 ou 6.
+b) Comprovem estar legalmente estabelecidos nesse Estado membro, sendo portadores do documento comprovativo desta situação.
+
+9 - Constitui contraordenação muito grave a violação do disposto nos n.os 1, 2, 3, 5, 6, 7 ou 8.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -50,7 +52,7 @@
 
 [Artigo 12.º — Depósito de marcas de responsabilidade](anexo/artigo-0012.md)
 
-[Artigo 13.º — Princípio da reciprocidade](anexo/artigo-0013.md)
+[Artigo 13.º — Reconhecimento de marcas de contrastaria](anexo/artigo-0013.md)
 
 ### Capítulo III — Toques legais dos metais preciosos e marcas de contrastaria
 
@@ -60,9 +62,13 @@
 
 [Artigo 15.º — Toques legais de artefactos de ourivesaria de interesse especial](anexo/artigo-0015.md)
 
-#### Secção II — Punções de contrastaria
+[Artigo 15.º-A — Toques legais dos artigos com metal precioso usados](anexo/artigo-0015-a.md)
 
-[Artigo 16.º — Punções de contrastaria utilizados no território nacional](anexo/artigo-0016.md)
+#### Secção II — Marcas de contrastaria
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
+
+[Artigo 16.º — Marcas de contrastaria utilizados no território nacional](anexo/artigo-0016.md)
 
 [Artigo 17.º — Símbolos das marcas de contrastaria](anexo/artigo-0017.md)
 
@@ -70,7 +76,7 @@
 
 [Artigo 19.º — Marcas comuns de controlo da Convenção sobre Controle e Marcação de Artigos de Metais Preciosos](anexo/artigo-0019.md)
 
-[Artigo 20.º — Gravação de marcas por laser](anexo/artigo-0020.md)
+[Artigo 20.º — Métodos de marcação](anexo/artigo-0020.md)
 
 [Artigo 21.º — Autocolante de toque](anexo/artigo-0021.md)
 
@@ -78,37 +84,45 @@
 
 [Artigo 23.º — Alteração de marca de contrastaria e elementos de segurança adicionais](anexo/artigo-0023.md)
 
-[Artigo 24.º — Publicidade das marcas](anexo/artigo-0024.md)
+[Artigo 24.º — Publicidade das marcas de contrastaria](anexo/artigo-0024.md)
 
-#### Secção III — Punção de responsabilidade
+#### Secção III — Marcas de responsabilidade
 
-##### Subsecção I — Regras do punção de responsabilidade
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
+
+##### Subsecção I — Regras da marca de responsabilidade
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
 
 [Artigo 25.º — Símbolos da marca de responsabilidade](anexo/artigo-0025.md)
 
-[Artigo 26.º — Titulares do punção de responsabilidade](anexo/artigo-0026.md)
+[Artigo 26.º — Titulares da marca de responsabilidade](anexo/artigo-0026.md)
 
-[Artigo 27.º — Função do punção de responsabilidade](anexo/artigo-0027.md)
+[Artigo 27.º — Função da marca de responsabilidade](anexo/artigo-0027.md)
 
-[Artigo 28.º — Procedimento de aprovação do punção de responsabilidade](anexo/artigo-0028.md)
+[Artigo 28.º — Procedimento de aprovação do desenho da marca de responsabilidade](anexo/artigo-0028.md)
 
 [Artigo 29.º — Integração no procedimento aplicável ao exercício da atividade](anexo/artigo-0029.md)
 
 [Artigo 30.º — Idoneidade](anexo/artigo-0030.md)
 
-[Artigo 31.º — Renovação do punção de responsabilidade](anexo/artigo-0031.md)
+[Artigo 31.º — Direito ao uso da marca de responsabilidade](anexo/artigo-0031.md)
 
-##### Subsecção II — Vicissitudes do punção de responsabilidade
+##### Subsecção II — Vicissitudes da marca de responsabilidade
 
-[Artigo 32.º — Cessação voluntária de atividade](anexo/artigo-0032.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
+
+[Artigo 32.º — Vicissitudes da marca](anexo/artigo-0032.md)
 
 [Artigo 33.º — Morte ou dissolução do titular do punção](anexo/artigo-0033.md)
 
-[Artigo 34.º — Transferência do punção aos herdeiros](anexo/artigo-0034.md)
+[Artigo 34.º — Transferência da marca de responsabilidade](anexo/artigo-0034.md)
 
-[Artigo 35.º — Cancelamento do direito de utilização do punção de responsabilidade](anexo/artigo-0035.md)
+[Artigo 35.º — Cancelamento do direito de utilização da marca de responsabilidade](anexo/artigo-0035.md)
 
 [Artigo 36.º — Fabrico e reforma do punção de responsabilidade](anexo/artigo-0036.md)
+
+[Artigo 36.º-A — Criação de marca de responsabilidade por outro método](anexo/artigo-0036-a.md)
 
 [Artigo 37.º — Inutilização do punção e da matriz](anexo/artigo-0037.md)
 
@@ -124,13 +138,13 @@
 
 #### Secção I — Obrigações dos operadores económicos
 
-[Artigo 41.º — Licença de atividade](anexo/artigo-0041.md)
+[Artigo 41.º — Início e exercício da atividade](anexo/artigo-0041.md)
 
-[Artigo 42.º — Procedimento de obtenção da licença de atividade](anexo/artigo-0042.md)
+[Artigo 42.º — Procedimento para início e exercício da atividade](anexo/artigo-0042.md)
 
-[Artigo 43.º — Alterações e cancelamento da licença de atividade](anexo/artigo-0043.md)
+[Artigo 43.º — Alterações e cancelamento do título](anexo/artigo-0043.md)
 
-[Secção II](anexo/seccao-ii.md)
+[Secção II — Requisitos de acesso e exercício das atividades de responsável técnico de ensaiador-fundidor de artigos com metais preciosos e de avaliador de artigos com metais preciosos e de materiais gemológicos](anexo/seccao-ii.md)
 
 [Artigo 44.º — Deveres do ensaiador-fundidor](anexo/artigo-0044.md)
 
@@ -152,7 +166,7 @@
 
 [Artigo 53.º — Suspensão do título profissional](anexo/artigo-0053.md)
 
-[Artigo 54.º — Seguro de responsabilidade civil de responsável técnico de ensaiador-fundidor](anexo/artigo-0054.md)
+[Artigo 54.º — Seguro de responsabilidade civil](anexo/artigo-0054.md)
 
 [Artigo 55.º](anexo/artigo-0055.md)
 
@@ -210,11 +224,13 @@
 
 [Artigo 75.º — Marcação dos artigos para exportação](anexo/artigo-0075.md)
 
-[Artigo 76.º — Exame de artigos para exportação após aperfeiçoamento ativo](anexo/artigo-0076.md)
+[Artigo 76.º — Exame de artigos para reexportação após aperfeiçoamento ativo](anexo/artigo-0076.md)
 
 ### Capítulo VIII — Ensaio e marcação de artigos com metais preciosos
 
 #### Secção I — Regras gerais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
 
 [Artigo 77.º — Dever de ensaio e de marcação de artigos com metais preciosos](anexo/artigo-0077.md)
 
@@ -225,6 +241,8 @@
 [Artigo 80.º — Métodos de análise e tomas de ensaio](anexo/artigo-0080.md)
 
 #### Secção II — Situações especiais
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
 
 [Artigo 81.º — Lotes homogéneos de artigos com toque inferior](anexo/artigo-0081.md)
 
@@ -256,7 +274,7 @@
 
 [Artigo 94.º — Depósito para fins de peritagem](anexo/artigo-0094.md)
 
-[Artigo 95.º — Fiscalização, instrução e decisão dos processos contraordenacionais](anexo/artigo-0095.md)
+[Artigo 95.º — Fiscalização e instrução dos processos contraordenacionais](anexo/artigo-0095.md)
 
 [Artigo 96.º — Coimas](anexo/artigo-0096.md)
 
@@ -290,8 +308,10 @@
 
 [Artigo 110.º — Regiões autónomas](anexo/artigo-0110.md)
 
-[Artigo 111.º — Artefactos marcados ao abrigo do Decreto-Lei n.º 391/79, de 20 de setembro](anexo/artigo-0111.md)
+[Artigo 111.º — Artefactos com marcas anteriormente vigentes](anexo/artigo-0111.md)
 
 [Artigo 112.º — Averbamento oficioso de novas licenças](anexo/artigo-0112.md)
 
 [Artigo 113.º — Reconhecimentos efetuados pelo Instituto Português da Qualidade, I. P.](anexo/artigo-0113.md)
+
+[Artigo 114.º — Conselho Consultivo de Ourivesaria](anexo/artigo-0114.md)

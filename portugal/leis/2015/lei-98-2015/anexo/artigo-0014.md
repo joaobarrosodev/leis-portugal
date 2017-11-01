@@ -10,10 +10,12 @@ c) Paládio: 999(por mil), 950(por mil), 500(por mil);
 
 d) Prata: 999(por mil), 925(por mil), 835(por mil), 830(por mil), 800(por mil).
 
-2 - Só são admitidos para colocação no mercado e comercialização em território nacional artigos com metal precioso com toques iguais ou superiores aos indicados no número anterior desde que tais artigos sejam marcados pelo organismo de ensaio e marcação independente de um Estado membro da União Europeia ou do Espaço Económico Europeu, reconhecido nos termos do artigo 11.º
+2 - Só são admitidos para colocação no mercado e comercialização em território nacional artigos com metal precioso com toques iguais ou superiores aos indicados no número anterior e nos artigos 15.º e 15.º-A, desde que tais artigos sejam marcados pelo organismo de ensaio e marcação independente de um Estado membro da União Europeia ou do Espaço Económico Europeu, reconhecido nos termos do artigo 11.º
 
 3 - Não são admitidas tolerâncias para menos em qualquer um dos toques previstos no n.º 1.
 
 4 - As barras de metal precioso são marcadas com o toque determinado pelo correspondente ensaio.
 
 5 - Constitui contraordenação muito grave a exposição e ou a venda ao público de artigos com metal precioso em violação do disposto em qualquer uma das alíneas do n.º 1, bem como nos n.os 2, 3 ou 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

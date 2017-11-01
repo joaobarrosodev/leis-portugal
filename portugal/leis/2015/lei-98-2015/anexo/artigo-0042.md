@@ -1,37 +1,25 @@
-###### Artigo 42.º — Procedimento de obtenção da licença de atividade
+###### Artigo 42.º — Procedimento para início e exercício da atividade
 
-1 - O pedido de licença de atividade é apresentado no Balcão do Empreendedor, dirigido ao chefe da Contrastaria, acompanhado dos seguintes elementos, quando os mesmos não tenham já sido presentes para efeitos de aprovação do punção de responsabilidade, nos termos do artigo 28.º:
+1 - A mera comunicação prévia é apresentada no Balcão do Empreendedor, sendo dirigida ao chefe da Contrastaria e acompanhada dos elementos instrutórios referidos na portaria dos membros do Governo responsáveis pelas áreas das finanças, da economia e do emprego e formação profissional, quando os mesmos não tenham já sido apresentados para efeitos de aprovação da marca de responsabilidade, nos termos do artigo 28.º
 
-a) O nome ou firma do titular;
+2 - O comprovativo eletrónico de entrega no Balcão do Empreendedor da mera comunicação prévia, acompanhado do comprovativo do pagamento das taxas devidas, constitui título para o início e exercício da atividade.
 
-b) O respetivo número de identificação fiscal (NIF) e domicílio fiscal;
+3 - (Revogado.)
 
-c) O endereço de todos os estabelecimentos ou locais onde seja exercida a atividade, bem como dos armazéns;
+4 - (Revogado.)
 
-d) A modalidade de atividade a exercer e a Classificação das Atividades Económicas Portuguesas (CAE) respetiva;
+5 - (Revogado.)
 
-e) A data de início de atividade ou de abertura ao público de cada estabelecimento;
+6 - Nos procedimentos de início e exercício da atividade previstos no RJOC a que se aplica o disposto no SIR, a INCM é:
 
-f) A área ou a superfície de venda do espaço, local ou estabelecimento comercial;
+a) Para os estabelecimentos de indústria tipo 3, a entidade coordenadora;
 
-g) Certidão do ato ou contrato que confirma a posse ou legítima ocupação do local onde se prevê o exercício da atividade;
+b) Para os estabelecimentos de indústria tipo 1 e 2, uma das entidades públicas consultadas.
 
-h) Comprovativo da aprovação do punção de responsabilidade, quando aplicável;
+7 - Nos casos referidos no número anterior, os elementos instrutórios são os constantes das portarias que regulamentam o SIR, aos quais acrescem os constantes da portaria referida no n.º 1.
 
-i) Termo de responsabilidade do avaliador de artigos com metais preciosos e de materiais gemológicos que garante acompanhamento do estabelecimento, no caso previsto no n.º 4 do artigo 41.º
+8 - No caso dos prestamistas, os elementos instrutórios são os referidos no Decreto-Lei n.º 160/2015, de 11 de agosto, aos quais acrescem os constantes da portaria referida no n.º 1.
 
-2 - A decisão é notificada ao interessado no prazo de 30 dias, dispensando-se a audiência prévia no caso de deferimento do pedido.
+9 - As taxas devidas nos casos referidos no n.os 6 a 8 são as constantes de portarias dos membros do Governo responsáveis pelas áreas das finanças e da economia.
 
-3 - A concessão da licença de atividade depende do pagamento da correspondente taxa, a fixar por portaria do membro do Governo responsável pela área das finanças.
-
-4 - A Contrastaria procede ao envio ao interessado, através do Balcão do Empreendedor, do Documento de Identificação de Licença de Atividade, ou pode o titular proceder ao seu levantamento na Contrastaria após o pagamento da taxa a que se refere o número anterior.
-
-5 - No caso de «Licença na hora» a respetiva taxa deve ser liquidada de imediato, sendo o seu montante fixado na portaria referida no n.º 3.
-
-6 - O procedimento de obtenção da licença de atividade previsto no presente artigo decorre previamente ao procedimento aplicável ao exercício da atividade industrial ao abrigo do Sistema de Indústria Responsável, aprovado pelo Decreto-Lei n.º 169/2012, de 1 de agosto, alterado pelos Decretos-Leis n.os 165/2014, de 5 de novembro, e 73/2015, de 11 de maio, sem prejuízo do disposto no número seguinte.
-
-7 - Tratando-se de estabelecimento industrial de tipo 2 ou 1, o industrial pode optar pela obtenção de licença da atividade a que se refere o presente artigo no quadro dos procedimentos previstos no Sistema de Indústria Responsável, aprovado pelo Decreto-Lei n.º 169/2012, de 1 de agosto, sendo, para o efeito, a Contrastaria territorialmente competente considerada uma das entidades públicas consultadas nos termos e para os efeitos previstos no mesmo sistema.
-
-8 - A licença de atividade concedida é válida pelo período de cinco anos, devendo ser renovada findo esse período, sob pena de caducidade.
-
-9 - A renovação da licença de atividade depende da verificação dos requisitos referidos no n.º 1.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

@@ -4,18 +4,22 @@
 
 2 - O sítio na Internet ou o catálogo deve obedecer aos seguintes requisitos:
 
-a) Os artigos com metal precioso devem ser apresentados em zona autónoma relativamente a outros artigos não abrangidos pelo RJOC e conter indicação expressa de que se encontram devidamente marcados;
+a) Conter a indicação expressa que os artigos se encontram legalmente marcados, quando aplicável;
 
 b) Conter informação expressa do metal ou metais que constituem os artigos com metal precioso, os toques respetivos, o seu peso, bem como, eventualmente, o tipo de materiais gemológicos que os adornam;
 
-c) Disponibilizar de forma visível um exemplar do quadro das marcas das Contrastarias;
+c) Disponibilizar de forma visível o quadro das marcas, em suporte de papel ou digital, das Contrastarias, podendo, no caso de disponibilização eletrónica, ser criada ligação para o sítio na Internet da INCM;
 
 d) Conter a indicação expressa de que o comprador pode, em caso de dúvida sobre a autenticidade das marcas, recorrer, para efeitos de verificação, aos serviços das Contrastarias;
 
-e) Indicar o local onde as peças podem ser visualizadas fisicamente e fiscalizadas pelas autoridades competentes para o efeito;
+e) Disponibilizar a indicação do nome do operador económico, o número de identificação fiscal ou número de identificação de pessoa coletiva e o número do título de atividade;
 
-f) Disponibilizar o link direto para um sítio na Internet que disponha da informação com a cotação diária do ouro, da prata, da platina e do paládio, nos termos do disposto na alínea a) do n.º 1 e no n.º 2 do artigo anterior.
+f) Disponibilizar ou indicar, consoante o caso, a ligação para o sítio na Internet do Banco de Portugal através da qual pode aceder-se à informação sobre a cotação diária do ouro, da prata, da platina e do paládio, nos termos do disposto na alínea a) do n.º 1 e no n.º 2 do artigo anterior;
+
+g) Disponibilizar lista de avaliadores inscritos para consulta, gerida e organizada pela INCM, sempre que se proceda à venda de artigos de metal precioso usado.
 
 3 - O disposto no número anterior não prejudica a aplicação do regime legal aplicável aos contratos celebrados à distância e aos contratos celebrados fora do estabelecimento, constante do Decreto-Lei n.º 24/2014, de 14 de fevereiro, alterado pela Lei n.º 47/2014, de 28 de julho.
 
 4 - Constitui contraordenação grave a violação do disposto nos n.os 1 ou 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

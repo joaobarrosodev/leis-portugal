@@ -1,21 +1,35 @@
 ###### Artigo 5.º — Missão e competências
 
-1 - As Contrastarias têm por missão assegurar o serviço público de garantir a espécie e o toque dos metais preciosos, certificar os profissionais para o exercício das atividades de responsável técnico de ensaiador-fundidor de metais preciosos e de avaliador de artigos com metais preciosos e de materiais gemológicos, com vista a assegurar a defesa dos consumidores e o cumprimento das disposições do RJOC.
+1 - As Contrastarias exercem as faculdades inerentes à qualidade de organismo de ensaio e marcação independente, tendo por missão:
+
+a) Assegurar o serviço público de garantir a espécie e o toque dos artigos com metais preciosos;
+
+b) Certificar os profissionais para o exercício das atividades de responsável técnico de ensaiador-fundidor de metais preciosos e de avaliador de artigos com metais preciosos e de materiais gemológicos;
+
+c) Promover a lealdade das transações comerciais entre os operadores económicos, assegurando a defesa dos consumidores;
+
+d) Assegurar o cumprimento das disposições do RJOC.
 
 2 - Sem prejuízo de outras competências que lhes sejam atribuídas por lei, as Contrastarias detêm as seguintes competências exclusivas:
 
 a) Confirmar a marca comum de controlo ou as marcas de garantia de toque reconhecidas, quando solicitado ou quando necessário nos termos legais;
 
-b) Ensaiar e marcar, pela aposição da marca de contrastaria e a marca de toque, quando aquela não inclua o toque, os artigos com metal precioso, de forma a garantir a espécie e o toque dos respetivos metais preciosos;
+b) Ensaiar e marcar os artigos com metais preciosos por aposição de marcas de contrastaria que garantam a espécie e o toque dos respetivos metais preciosos e a conformidade dos artigos com os requisitos técnicos legalmente aplicáveis nos termos do RJOC para a sua introdução no mercado ou para assinalar situações especificas legalmente previstas;
 
-c) Aprovar os punções de responsabilidade nos termos previstos no RJOC;
+c) Aprovar as marcas de responsabilidade;
 
-d) Conceder licença para o exercício da atividade aos operadores económicos do setor de ourivesaria nos termos previstos no RJOC e organizar e manter atualizado o registo informático desses operadores e dos respetivos punções de responsabilidade aprovados;
+d) Aprovar o suporte de marcação da marca de responsabilidade nos termos previstos no RJOC;
 
-e) Prestar serviços de peritagens de artigos com metais preciosos nos termos previstos no RJOC;
+e) Organizar e manter atualizado o registo eletrónico dos títulos para o exercício da atividade dos operadores económicos do setor de ourivesaria nos termos previstos no RJOC, das respetivas marcas de responsabilidade e suporte de marcação das mesmas devidamente aprovados;
 
-f) Prestar informação técnica sobre a legalização de artigos com metal precioso;
+f) Prestar serviços de peritagens de artigos com metais preciosos nos termos previstos no RJOC;
 
-g) Integrar a composição de comissões técnicas e jurídicas representativas de Portugal junto de organizações e instâncias internacionais referentes à atividade das Contrastarias, mediante indicação do Governo, em termos a definir por despacho do membro do Governo responsável pela área das finanças.
+g) Prestar informação técnica sobre a possibilidade de legalização de artigos com metal precioso;
 
-3 - Compete às Contrastarias de Lisboa e do Porto exercer as faculdades inerentes à qualidade de organismo de ensaio e marcação independente nos termos e para os efeitos das disposições do RJOC.
+h) Integrar a composição de comissões técnicas e jurídicas que representam Portugal junto de organizações e instâncias internacionais referentes à atividade das contrastarias, mediante indicação do Governo;
+
+i) Fiscalizar, instruir e decidir os processos contraordenacionais relativo ao ensaio, marcação e títulos de acesso às atividades reguladas pelo RJOC e aplicação das respetivas coimas e sanções acessórias.
+
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

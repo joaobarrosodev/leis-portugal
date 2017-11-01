@@ -1,21 +1,9 @@
 ###### Artigo 6.º — Serviços adicionais
 
-1 - Qualquer pessoa singular ou coletiva pode solicitar às Contrastarias a prestação de outros serviços não previstos no RJOC desde que respeitem à atividade destas e dos serviços técnicos da INCM, nomeadamente os seguintes:
+1 - Qualquer pessoa singular ou coletiva pode solicitar às contrastarias a prestação de outros serviços não previstos no RJOC desde que respeitem à atividade destas, dos serviços técnicos da INCM os quais são aprovados, bem como os respetivos preços, pelo conselho de administração e publicitados no sítio na Internet da INCM.
 
-a) Informações e exames aos metais e marcas das peças apresentadas;
+2 - (Revogado.)
 
-b) Ensaios químicos sobre os artigos apresentados;
+3 - (Revogado.)
 
-c) Marcação a laser;
-
-d) Serviços de ensaio e marcação fora das instalações das Contrastarias;
-
-e) Análises de metais preciosos ou de outros materiais para quaisquer entidades;
-
-f) Punções de responsabilidade solicitados pelos operadores económicos habilitados para o efeito nos termos do RJOC;
-
-g) Serviços de assistência técnica aos operadores económicos.
-
-2 - As Contrastarias asseguram o exercício de todas as demais atividades que a INCM delibere cometer-lhes na esfera das suas competências técnicas.
-
-3 - Os preços dos serviços mencionados nos números anteriores são aprovados pelo conselho de administração da INCM e publicitados no respetivo Portal.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

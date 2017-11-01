@@ -17,3 +17,5 @@ f) Uma cabeça de águia, voltada para a esquerda, tendo na base um dos números
 g) Uma cabeça de águia, voltada para a direita, tendo na base um dos números, em árabe, 835, 830 ou 800, para aplicar em artigos com prata dos respetivos toques.
 
 2 - Constitui contraordenação muito grave, quando tal não constitua crime, a exposição e venda ao público de artigos com metal precioso em violação de qualquer uma das alíneas do número anterior.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

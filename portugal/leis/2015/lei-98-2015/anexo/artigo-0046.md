@@ -6,8 +6,10 @@ a) Ensaiar os metais preciosos de acordo com os métodos de ensaio definidos no 
 
 b) Assinar o boletim de ensaio emitido por cada barra ou lâmina que seja fundida e ensaiada;
 
-c) Assegurar a correta marcação das barras ou lâminas com o punção de responsabilidade e com os punções indicativos da espécie de metal ou metais preciosos presentes e dos respetivos toques;
+c) Assegurar a correta marcação das barras ou lâminas com a marca de responsabilidade e com os punções indicativos da espécie de metal ou metais preciosos presentes e dos respetivos toques;
 
 d) Fundir os metais preciosos de modo a garantir a homogeneidade;
 
 e) Proceder à afinação de metais preciosos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

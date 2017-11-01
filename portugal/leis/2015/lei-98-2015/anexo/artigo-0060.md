@@ -21,3 +21,5 @@ d) A prata pode ser revestida de ródio, ruténio, platina, ouro, paládio e pra
 6 - São permitidos tratamentos químicos ou térmicos de superfície, que alteram a cor da liga, desde que o toque do artefacto não seja alterado pelo revestimento.
 
 7 - Constitui contraordenação muito grave a violação dos disposto no n.º 1, nas alíneas a) a d) do n.º 2, bem como nos n.os 3 ou 4.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

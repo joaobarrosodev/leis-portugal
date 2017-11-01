@@ -6,12 +6,18 @@
 
 3 - As Contrastarias encontram-se distribuídas pelo território nacional do seguinte modo:
 
-a) A Contrastaria de Lisboa, que abrange os distritos de Beja, Évora, Faro, Leiria, Lisboa, Portalegre, Santarém e Setúbal e as regiões autónomas;
+a) A Contrastaria de Lisboa;
 
-b) A Contrastaria do Porto, que inclui a delegação de Gondomar, e abrange os distritos de Aveiro, Braga, Bragança, Castelo Branco, Coimbra, Guarda, Porto, Viana do Castelo, Vila Real e Viseu.
+b) A Contrastaria do Porto, que inclui a delegação de Gondomar.
 
 4 - Cada Contrastaria é dirigida por um chefe de Contrastaria, o qual reporta ao diretor das Contrastarias, nomeado pelo conselho de administração da INCM.
 
-5 - Os particulares e os operadores económicos podem recorrer aos serviços de qualquer Contrastaria, independentemente da sua situação geográfica.
+5 - Os interessados podem recorrer aos serviços de qualquer Contrastaria, independentemente da sua situação geográfica.
 
-6 - Por despacho do membro do Governo responsável da área das finanças podem ser criadas outras Contrastarias em qualquer parte do território nacional, ou fora dele, desde que a expansão e o desenvolvimento da indústria ou do comércio de ourivesaria o justifiquem.
+6 - Por despacho do membro do Governo responsável da área das finanças, podem ser criadas outras contrastarias em qualquer parte do território nacional, ou fora dele, desde que:
+
+a) A expansão e o desenvolvimento da indústria ou do comércio de ourivesaria o justifiquem;
+
+b) Seja assegurado o exercício da respetiva atividade de forma independente, bem como o ensaio e a marcação, nos termos e para os efeitos previstos no RJOC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

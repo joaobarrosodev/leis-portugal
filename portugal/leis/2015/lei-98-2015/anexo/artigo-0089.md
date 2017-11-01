@@ -9,3 +9,5 @@
 4 - No caso de a conclusão do ensaio de contestação ser improcedente o apresentante deve suportar o pagamento da respetiva taxa, correspondente ao dobro da taxa devida como se os artigos tivessem sido marcados, acrescido das despesas de porte a que haja lugar.
 
 5 - No caso de a conclusão do ensaio de contestação ser procedente, o apresentante deve ser indemnizado pela primeira Contrastaria quanto às despesas ocasionadas pelo ensaio de contestação.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

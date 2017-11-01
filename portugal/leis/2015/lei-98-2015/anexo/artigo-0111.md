@@ -1,3 +1,7 @@
-###### Artigo 111.º — Artefactos marcados ao abrigo do Decreto-Lei n.º 391/79, de 20 de setembro
+###### Artigo 111.º — Artefactos com marcas anteriormente vigentes
 
-Os artefactos de ourivesaria, as barras e medalhas comemorativas, marcados de harmonia com o Regulamento das Contrastarias, aprovado pelo Decreto-Lei n.º 391/79, de 20 de setembro, alterado pelos Decretos-Leis n.os 384/89, de 8 de novembro, 57/98, de 16 de março, 171/99, de 19 de maio, 365/99, de 17 de setembro, e 75/2004, de 27 de março, e demais disposições legais vigentes à data da publicação do RJOC, ou marcados de harmonia com disposições legais anteriores, consideram-se, para efeito da sua exposição e venda ao público, legalmente marcados.
+1 - Os artefactos de ourivesaria, as barras e medalhas comemorativas, marcados de harmonia com o Regulamento das Contrastarias, aprovado pelo Decreto-Lei n.º 391/79, de 20 de setembro, alterado pelos Decretos-Leis n.os 384/89, de 8 de novembro, 57/98, de 16 de março, 171/99, de 19 de maio, 365/99, de 17 de setembro, e 75/2004, de 27 de março, e demais disposições legais vigentes à data da publicação do RJOC, ou marcados de harmonia com disposições legais anteriores, consideram-se, para efeito da sua exposição e venda ao público, legalmente marcados.
+
+2 - Os artigos com metais preciosos que apresentem marcas extintas de contrastarias estrangeiras consideram-se, para efeitos da sua venda ao público, legalmente marcados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

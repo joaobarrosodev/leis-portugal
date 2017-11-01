@@ -1,15 +1,17 @@
-###### Artigo 54.º — Seguro de responsabilidade civil de responsável técnico de ensaiador-fundidor
+###### Artigo 54.º — Seguro de responsabilidade civil
 
-1 - O responsável técnico de ensaiador-fundidor de artigos com metais preciosos deve dispor de um seguro de responsabilidade civil, garantia financeira ou instrumento equivalente para cobrir eventuais danos decorrentes da sua atividade causados a terceiros, por ações ou omissões suas e pelas quais possa ser civilmente responsável.
+1 - São aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, da economia e do emprego e formação profissional o montante mínimo e as condições do seguro de responsabilidade civil de que o responsável técnico de ensaiador-fundidor de artigos com metais preciosos e o avaliador de artigos com metais preciosos e de materiais gemológicos devem dispor.
 
-2 - O capital seguro, garantia financeira ou instrumento equivalente mencionados no número anterior devem ser de valor mínimo obrigatório de (euro) 100 000, sendo este valor atualizado em cada ano civil pelo Índice de Preços no Consumidor, quando positivo, referente ao ano civil anterior, publicado pelo Instituto Nacional de Estatística, I. P. (INE, I. P.).
+2 - (Revogado.)
 
-3 - Os seguros, garantias financeiras ou instrumentos equivalentes celebrados noutro Estado membro da União Europeia ou do Espaço Económico Europeu são reconhecidos nos termos do artigo 13.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+3 - (Revogado.)
 
-4 - As condições mínimas do seguro de responsabilidade civil, e às condições mínimas das garantias financeiras ou dos instrumentos equivalentes para as referidas atividades são fixadas por portaria do membro do Governo responsável pela área das finanças.
+4 - (Revogado.)
 
-5 - Os documentos comprovativos do seguro, da garantia financeira ou do instrumento equivalente devem ser exibidos às autoridades policiais ou à ASAE sempre que sejam solicitados por estas.
+5 - (Revogado.)
 
-6 - Constitui contraordenação muito grave a violação do disposto nos n.os 1 e 2.
+6 - Constitui contraordenação muito grave o exercício das atividades previstas no n.º 1 sem seguro de responsabilidade civil.
 
-7 - Constitui contraordenação grave a violação do disposto no n.º 5.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

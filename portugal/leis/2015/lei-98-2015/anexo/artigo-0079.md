@@ -15,3 +15,5 @@ e) As partes de metal precioso dos artefactos compostos devem ser marcadas com a
 f) Sempre que possível as partes de metal comum são marcadas com a palavra «METAL» ou «M» ou a designação do metal.
 
 2 - Os artigos isentos de marcação da contrastaria nos termos do n.º 4 artigo 9.º devem ter aposta a marca de responsabilidade do respetivo titular do punção e podem ser voluntariamente apresentados para aposição da marca de contrastaria.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

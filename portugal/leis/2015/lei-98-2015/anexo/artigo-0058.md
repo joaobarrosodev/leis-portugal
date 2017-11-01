@@ -17,3 +17,5 @@ b) Quando a cor de um dos metais constituintes tiver sido modificada por um trat
 6 - Nos artefactos mistos é autorizado o uso de componentes de diferente metal precioso não distinguível pela cor, desde que se reconheça não poderem ser fabricados no mesmo metal precioso, por razões de ordem técnica ou por serem prejudiciais ao uso a que se destina o artefacto.
 
 7 - Constitui contraordenação grave a violação do disposto nos números anteriores.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

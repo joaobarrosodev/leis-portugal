@@ -1,43 +1,31 @@
-###### Artigo 28.º — Procedimento de aprovação do punção de responsabilidade
+###### Artigo 28.º — Procedimento de aprovação do desenho da marca de responsabilidade
 
-1 - O procedimento para aprovação do punção de responsabilidade inicia-se com a apresentação no Balcão do Empreendedor do desenho privativo do requerente, em formato eletrónico, de acordo com os requisitos previstos no artigo 25.º
+1 - O procedimento para aprovação da marca de responsabilidade inicia-se com a apresentação no Balcão do Empreendedor do desenho privativo do requerente, em formato eletrónico, de acordo com os requisitos previstos no artigo 25.º
 
-2 - Com a apresentação do desenho privativo o requerente procede à entrega no Balcão do Empreendedor dos seguintes elementos:
+2 - Com a apresentação do desenho privativo o requerente procede à entrega no Balcão do Empreendedor dos elementos instrutórios indicados na portaria dos membros do Governo responsáveis pelas áreas das finanças, da economia e do emprego e formação profissional.
 
-a) Identificação do requerente com menção do nome ou firma e da nacionalidade ou estatuto de residência;
+3 - (Revogado.)
 
-b) Endereço da sede ou do domicílio fiscal, consoante se trate de pessoa coletiva ou de empresário em nome individual;
+4 - A Contrastaria dispõe do prazo de 15 dias para aprovar o desenho, podendo solicitar esclarecimentos adicionais ou um novo desenho, interrompendo-se o prazo até à receção dos esclarecimentos ou do novo desenho.
 
-c) Código da certidão permanente ou declaração de início de atividade, consoante se trate de pessoa coletiva ou de empresário em nome individual;
+5 - Aprovado o desenho privativo da marca de responsabilidade, o requerente é notificado do registo da mesma e para apresentar à Contrastaria o punção, o suporte com a marca para gravação a laser ou carimbo para etiqueta, ou outro aprovado nos termos do artigo 20.º, para verificação da conformidade do desenho aprovado nos termos do n.º 4 e representado de forma legível.
 
-d) Certificado de registo criminal do requerente ou, tratando-se de pessoa coletiva, dos respetivos administradores, diretores ou gerentes;
+6 - A Contrastaria dispõe do prazo de 10 dias para confirmar se o suporte da marca de responsabilidade é a reprodução fiel e nítida do desenho aprovado nos termos dos números anteriores, notificando o requerente do registo do suporte.
 
-e) Declaração escrita, sob compromisso de honra, atestando que em relação ao requerente ou, tratando-se de pessoa coletiva, aos respetivos administradores, diretores ou gerentes não se verifica qualquer uma das circunstâncias que determinam a inidoneidade do operador económico;
+7 - (Revogado.)
 
-f) Indicação do local de exercício da atividade no território nacional;
+8 - (Revogado.)
 
-g) Dados de identificação civil, fiscal e criminal do responsável técnico de ensaiador-fundidor qualificado nos termos do artigo 45.º, no caso de ser submetido a aprovação o desenho de um punção de responsabilidade de um ensaiador-fundidor.
+9 - Se o titular da marca de responsabilidade proceder à alteração dos dados declarados no pedido de aprovação da marca de responsabilidade, deve comunicar tais factos à Contrastaria, para efeitos de averbamento, nos 30 dias subsequentes à verificação dessa alteração.
 
-3 - O requerente pode ser dispensado da apresentação dos elementos indicados nas alíneas referidas no número anterior caso preste o seu consentimento para que a entidade responsável pelo procedimento possa, através da Plataforma de Interoperabilidade da Administração Pública, proceder à sua obtenção.
+10 - (Revogado.)
 
-4 - A Contrastaria dispõe do prazo de 15 dias para aprovar o desenho, podendo solicitar esclarecimentos adicionais ou um novo desenho, suspendendo-se o prazo até à receção dos esclarecimentos ou do novo desenho.
+11 - A aprovação da marca de responsabilidade confere ao seu titular o direito à correspondente utilização nos termos do RJOC.
 
-5 - Aprovado o desenho privativo, o requerente apresenta na Contrastaria um punção em conformidade com o desenho aprovado nos termos do número anterior, e representado de forma legível, para efeito de registo do punção e de arquivo do respetivo símbolo.
+12 - A Contrastaria deve organizar e manter atualizado o arquivo dos desenhos das marcas de responsabilidade e dos respetivos suportes.
 
-6 - A Contrastaria dispõe do prazo de 10 dias para confirmar se o punção de responsabilidade é a reprodução fiel e nítida do desenho aprovado nos termos dos números anteriores.
+13 - Constitui contraordenação muito grave a utilização de marca de responsabilidade que não se encontre aprovada, bem como de suporte que não se encontre registado.
 
-7 - Aprovado o punção pela Contrastaria, o titular é notificado para tomar posse do punção e assinar o correspondente termo de responsabilidade pelo seu uso.
+14 - Constitui contraordenação grave a violação do disposto no n.º 9.
 
-8 - No caso de o titular do punção de responsabilidade pretender exercer outra atividade que exija também um punção de responsabilidade nos termos do artigo 26.º, pode requerer à Contrastaria a manutenção de um único punção para o exercício de ambas as atividades, desde que entregue uma cópia certificada passada pela Autoridade Tributária e Aduaneira (AT) do respetivo averbamento.
-
-9 - Se o titular do punção de responsabilidade alterar a sua denominação social pode requerer à Contrastaria a manutenção do mesmo punção de responsabilidade, desde que o faça nos cinco dias seguintes, mediante entrega de cópia certificada da alteração da sua denominação social.
-
-10 - Os factos indicados nos números anteriores são averbados no registo de atividade.
-
-11 - A aprovação do punção de responsabilidade confere ao seu titular o direito à correspondente utilização nos termos do RJOC.
-
-12 - A Contrastaria deve organizar e manter atualizado o arquivo dos símbolos das marcas dos punções de responsabilidade.
-
-13 - Constitui contraordenação muito grave a utilização de punção de responsabilidade que não se encontre aprovado nos termos do disposto no presente artigo.
-
-14 - Constitui contraordenação muito grave a violação do disposto nos n.os 8 ou 9.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

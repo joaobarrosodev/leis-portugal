@@ -4,7 +4,7 @@
 
 a) Avaliar artigos com metais preciosos;
 
-b) Avaliar materiais gemológicos;
+b) (Revogada.)
 
 c) Conferir os artigos com metais preciosos, para efeito de isenção de direitos, que se encontrem em regime de reimportação ou importação e exportação temporárias.
 
@@ -30,6 +30,8 @@ b) 10 %, para os artefactos desprovidos de materiais gemológicos;
 
 c) 20 %, para os materiais gemológicos ou para o conjunto dos artefactos que os contenham incrustados.
 
-6 - Constitui contraordenação leve a violação do disposto nas alíneas a), b) ou d) do n.º 1.
+6 - Constitui contraordenação leve a violação do disposto nas alíneas a) ou d) do n.º 2.
 
-7 - Constitui contraordenação grave a violação do disposto na alínea c) do n.º 1.
+7 - Constitui contraordenação grave a violação do disposto na alínea c) do n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

@@ -1,8 +1,8 @@
-###### Artigo 43.º — Alterações e cancelamento da licença de atividade
+###### Artigo 43.º — Alterações e cancelamento do título
 
-1 - O titular da licença de atividade deve comunicar à Contrastaria, através do Balcão do Empreendedor, qualquer alteração dos elementos constantes da mesma no prazo máximo de 30 dias após a sua ocorrência.
+1 - O operador económico deve comunicar à Contrastaria, através do Balcão do Empreendedor, qualquer alteração dos elementos constantes do título de exercício da atividade, no prazo máximo de 30 dias após a sua ocorrência, para efeitos de averbamento.
 
-2 - A licença de atividade é oficiosamente cancelada pela Contrastaria nas seguintes situações:
+2 - A Contrastaria procede ao cancelamento oficioso da atividade do operador económico nas seguintes situações:
 
 a) Cessação da atividade para efeitos fiscais;
 
@@ -10,12 +10,14 @@ b) Condenação por crime relacionado com a atividade exercida, por decisão tra
 
 c) Verificação de qualquer uma das situações que determinam a inidoneidade do operador económico nos termos do artigo 30.º;
 
-d) Caducidade da licença.
+d) Verificação do incumprimento, ainda que superveniente, de qualquer um dos requisitos legalmente exigidos para o exercício da atividade.
 
-3 - Para efeito do disposto na alínea a) do número anterior, a AT comunica oficiosamente às Contrastarias a cessação de atividade dos operadores referidos no n.º 1 do artigo 41.º
+3 - Para efeitos do disposto na alínea a) do número anterior, a AT comunica oficiosamente às contrastarias a cessação de atividade dos operadores referidos no artigo 41.º
 
-4 - Nas situações previstas no n.º 2, o operador económico fica obrigado a entregar na Contrastaria o punção de responsabilidade e a matriz no prazo máximo de 10 dias, a contar da data de cessação de atividade para efeitos fiscais, da decisão condenatória ou da notificação efetuada para o efeito.
+4 - (Revogado.)
 
 5 - Constitui contraordenação leve a violação do disposto no n.º 1.
 
-6 - Constitui contraordenação muito grave a falta de devolução do punção de responsabilidade, e ou a falta de devolução da matriz, em violação do disposto no n.º 4, sem prejuízo da aplicação do n.º 3 do artigo 35.º
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

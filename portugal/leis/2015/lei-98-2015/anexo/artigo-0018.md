@@ -13,3 +13,5 @@ d) Uma cabeça de velho, coroada com um laurel, mais pequena do que a referida n
 e) Uma pomba, que se deve aplicar em artigos com metal precioso apresentados individualmente, significando que a garantia de toque se cinge a metal limpo, e que recebe a designação de punção especial de contrastaria;
 
 f) Uma cabeça de pelicano, que se deve aplicar nos artigos com metal precioso importados por entidades não registadas, e quando for desconhecido o responsável pelo seu fabrico, nomeadamente os artigos destinados a venda em leilões públicos e os artigos apreendidos com fundamento na falta de marca.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

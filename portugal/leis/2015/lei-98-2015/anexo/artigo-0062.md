@@ -2,27 +2,23 @@
 
 1 - Os artigos com metal precioso só podem ser expostos para venda ao público desde que se encontrem legalmente marcados, nos termos do presente RJOC.
 
-2 - É permitida ao retalhista de compra e venda de artigos com metal precioso, a venda ao público de artigos com metal precioso colocados pela primeira vez no mercado do território nacional, a par da venda de artigos com metal precioso usados, no mesmo estabelecimento ou ponto de venda, desde que:
-
-a) Cada tipologia de artigos esteja exposta separadamente, em suportes físicos distintos e autónomos;
-
-b) Os artigos com metal precioso usado se encontrem etiquetados com essa menção visível e expressa.
+2 - É permitida a venda ao público de artigos com metal precioso colocados pela primeira vez no mercado do território nacional, a par da venda de artigos com metal precioso usados, no mesmo estabelecimento ou ponto de venda, desde que cada tipologia de artigos esteja exposta separadamente.
 
 3 - Os artigos com metal precioso consideram-se expostos para venda ao público:
 
-a) Desde que se encontrem dentro do estabelecimento de venda, ou em qualquer local próprio de venda autorizado, qualquer que seja o lugar exato onde se encontrem, incluindo dentro de gavetas, caixas ou outros móveis que impeçam a sua direta visualização pelo consumidor; ou
+a) Desde que se encontrem em locais acessíveis ao consumidor, dentro do estabelecimento de venda, ou em qualquer local próprio de venda autorizado;
 
-b) Quando se encontrem em trânsito e logicamente se possa concluir que se destinam a venda.
+b) Quando se encontrem em trânsito e a entidade fiscalizadora possa concluir que se destinam a venda.
 
-4 - Quaisquer artigos com metal precioso expostos para venda ao público devem observar os seguintes requisitos:
+4 - Quaisquer artigos com metal precioso expostos para venda ao público devem observar os seguintes requisitos, a disponibilizar imediatamente ao consumidor, em suporte de papel ou eletrónico, independentemente de solicitação:
 
-a) Conter etiquetas com a identificação dos respetivos metais preciosos e toques, bem como o peso do metal ou metais preciosos e tipo de materiais gemológicos presentes;
+a) Conter a identificação dos respetivos metais preciosos e toques, o peso do metal ou metais preciosos e o tipo de materiais gemológicos presentes;
 
-b) Identificar o país que rege os toques de cada artigo à venda;
+b) Identificar o país que rege os toques de cada artigo à venda, se conhecido;
 
 c) Os artefactos compostos devem conter a indicação «composto por metal precioso e metal comum»;
 
-d) Os artefactos de prata totalmente dourada devem conter a indicação «prata dourada»;
+d) (Revogada.)
 
 e) Os artefactos revestidos ou chapeados sobre metal comum devem conter a indicação «revestido/chapeado sobre metal comum»;
 
@@ -30,12 +26,16 @@ f) As pulseiras e cadeias de metal comum para relógios devem conter a indicaç�
 
 g) Os artigos com metal precioso usados devem conter a indicação «usados».
 
-5 - Na exposição para venda ao público, os artefactos referidos nas alíneas c) a g) do número anterior devem encontrar-se devidamente separados dos demais artigos com metal precioso.
+5 - (Revogado.)
 
-6 - Os estabelecimentos, ou pontos de venda, de artigos com metais preciosos ao público estão obrigados a possuir uma lupa e uma balança.
+6 - Os estabelecimentos, ou pontos de venda, de artigos com metais preciosos ao público estão obrigados a possuir uma lupa e uma balança, sujeita a controlo metrológico, nos termos do disposto na legislação aplicável.
 
-7 - Os artigos com metal precioso destinados a «conserto» e «cascalho» não se consideram expostos para venda apenas se estiverem encerrados em condições inacessíveis ao público e providas de letreiros, bem visíveis, com as palavras «consertos» ou «cascalho», conforme os casos.
+7 - Não estão abrangidos pelo número anterior os artistas e os retalhistas de ourivesaria que vendam, em exclusivo, artigos de interesse especial e usados com comprovadamente mais de 50 anos.
 
-8 - Constitui contraordenação muito grave a violação do disposto nos n.os 1, 4, 5 ou 6.
+8 - Constitui contraordenação muito grave a violação do disposto nos n.os 1 ou 4.
 
-9 - Constitui contraordenação grave a violação do disposto nos n.os 2 ou 7.
+9 - Constitui contraordenação grave a violação do disposto no n.º 6.
+
+10 - Constitui contraordenação leve a violação do disposto no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

@@ -1,7 +1,9 @@
-###### Artigo 31.º — Renovação do punção de responsabilidade
+###### Artigo 31.º — Direito ao uso da marca de responsabilidade
 
-1 - O titular de um punção de responsabilidade aprovado nos termos do artigo 28.º mantém o direito de uso durante 10 anos, findos os quais deve renovar o punção.
+1 - O titular de uma marca de responsabilidade aprovado nos termos do artigo 28.º mantém o direito de uso durante 10 anos, findos os quais deve renovar a marca, através do Balcão do Empreendedor.
 
-2 - O pedido de renovação do punção é instruído mediante a apresentação de uma declaração escrita, confirmando que se mantêm todos os requisitos e condições que, nos termos do artigo 28.º, permitiram a aprovação do punção, a que se deve juntar a declaração empresarial simplificada, quando a mesma seja exigida, modelo 22 ou modelo 3 da AT, consoante a natureza jurídica do operador económico, relativos ao ano anterior ou certidão da AT comprovativa do exercício da atividade.
+2 - O pedido de renovação da marca é instruído mediante a apresentação de uma declaração escrita, sob compromisso de honra, confirmando que se mantêm todos os requisitos e condições que, nos termos do artigo 28.º, permitiram a aprovação da marca de responsabilidade.
 
 3 - Constitui contraordenação muito grave a violação do disposto no n.º 1, sem prejuízo da aplicação do artigo 35.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
