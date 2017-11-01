@@ -18,12 +18,10 @@
 
 3. Os contratos de derivados em vigor em 16 de agosto de 2012 e que ainda vigorem à data de início da comunicação devem ser comunicados a um repositório de transações no prazo de 90 dias a contar da data de início da obrigação de comunicação para essa determinada classe de derivados.
 
-4. Os contratos de derivados celebrados:
+4. Os seguintes contratos de derivados que não estejam em vigor à data de início da comunicação de informações para uma determinada classe de derivados devem ser comunicados a um repositório de transações no prazo de cinco anos a contar dessa data:
 
-a) Antes de 16 de agosto de 2012 e ainda vigentes em 16 de agosto de 2012, ou
+a) Contratos de derivados celebrados antes de 16 de agosto de 2012 e que ainda se encontravam em aberto em 16 de agosto de 2012;
 
-b) Em 16 de agosto de 2012 ou posteriormente,
-
-e que não vigorem na data de início da obrigação de comunicação nem posteriormente, devem ser comunicados a um repositório de transações no prazo de 3 anos a contar da data de início da obrigação de comunicação para essa determinada classe de derivados.
+b) Contratos de derivados celebrados em ou após 16 de agosto de 2012.
 
 5. A data de início da obrigação de comunicação será prolongada de 180 dias no que se refere à comunicação das informações referidas no artigo 3.º do ato delegado relativo às normas técnicas de regulamentação que especificam os dados mínimos a transmitir aos repositórios de transações nos termos do artigo 9.º, n.º 5, do Regulamento (UE) n.º 648/2012.
