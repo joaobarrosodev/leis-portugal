@@ -14,10 +14,12 @@ e) Código da Classificação Portuguesa de Atividades Económicas (CAE) corresp
 
 f) Endereço do(s) estabelecimento(s) onde pretende exercer a atividade;
 
-g) Identificação, relativamente a cada estabelecimento, do avaliador de artigos com metais preciosos e de materiais gemológicos e apresentação do respetivo certificado de qualificação profissional, nos termos do disposto no regime jurídico da ourivesaria e das contrastarias;
+g) ( Revogada);
 
 h) Declaração escrita, sob compromisso de honra, atestando que em relação ao requerente ou, tratando-se de pessoa coletiva, aos respetivos administradores, diretores ou gerentes não se verifica qualquer uma das circunstâncias que determinam a inidoneidade.
 
 2 - A DGAE verifica a conformidade do pedido de autorização no prazo de cinco dias e, caso o mesmo não se encontre instruído com todos os elementos devidos, emite despacho de convite ao aperfeiçoamento do requerimento, via «Balcão do empreendedor», dispondo o requerente de um prazo máximo de 10 dias para corrigir ou completar o pedido, sob pena de indeferimento liminar.
 
 3 - O disposto nos números anteriores não se aplica às instituições de crédito.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01

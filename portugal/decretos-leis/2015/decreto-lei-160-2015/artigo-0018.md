@@ -12,4 +12,6 @@ c) O toque do metal precioso de acordo com o regime jurídico da ourivesaria e d
 
 3 - A pesagem das peças prevista na alínea b) do número anterior é obrigatoriamente efetuada na presença do mutuário.
 
-4 - A avaliação de artigos com metal precioso usado é obrigatoriamente efetuada por avaliador de artigos com metais preciosos e de materiais gemológicos.
+4 - O mutuário pode solicitar a avaliação de artigos com metal precioso usado, por um avaliador constante da lista a que se refere a alínea g) do artigo 13.º, antes da celebração do contrato de mútuo.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 120/2017 - Diário da República n.º 179/2017, Série I de 2017-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2017-108155297), em vigor a partir de 2017-11-01
