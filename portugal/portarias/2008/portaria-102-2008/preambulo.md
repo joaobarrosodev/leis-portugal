@@ -20,7 +20,9 @@ a) Centro Educativo de Santa Clara, em Vila do Conde;
 
 b) Centro Educativo de Santo António, no Porto;
 
-c) Centro Educativo do Mondego, em Cavadoude, Guarda;
+c) (Revogada.)
+
+> Alterado pelo/a [Portaria n.º 294/2017](https://diariodarepublica.pt/dr/detalhe/portaria/294-2017-108238713), publicado em 2017-10-02.
 
 d) Centro Educativo dos Olivais, em Coimbra;
 
