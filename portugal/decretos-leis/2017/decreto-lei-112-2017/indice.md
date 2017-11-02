@@ -100,7 +100,7 @@
 
 [Artigo 41.º — Início da atividade](artigo-0041.md)
 
-[Artigo 42.º — Transferência de zonas de pesca lúdica concessionada](artigo-0042.md)
+[Artigo 42.º — Transferência de zona de pesca lúdica concessionada](artigo-0042.md)
 
 [Artigo 43.º — Renovação de concessão de zonas de pesca lúdica](artigo-0043.md)
 

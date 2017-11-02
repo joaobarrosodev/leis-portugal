@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-09-06 | Decreto-Lei n.º 112/2017 |
+| 2017-11-02 | Declaração de Retificação n.º 37/2017 |

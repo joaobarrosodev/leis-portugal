@@ -18,7 +18,7 @@ b) 30 dias, nos casos referidos na alínea b) do n.º 2;
 
 c) 15 dias, nos casos referidos na alínea c) do n.º 2.
 
-4 - Para os casos referidos na alínea c) do n.º 2 considera-se a pretensão deferida se não houver resposta do ICNF, I. P., no prazo ali indicado.
+4 - Para os casos referidos na alínea c) do n.º 2 considera-se a pretensão deferida se não houver resposta do ICNF, I. P., no prazo indicado na alínea c) do número anterior.
 
 5 - Nos casos de esvaziamento de emergência em que não seja possível a comunicação nos prazos indicados no n.º 2, ela deve ocorrer logo que seja possível, com justificação escrita da razão do esvaziamento e indicação das medidas de minimização adotadas pelo utilizador.
 
@@ -27,3 +27,5 @@ c) 15 dias, nos casos referidos na alínea c) do n.º 2.
 7 - A proposta de medidas a que se refere o n.º 2, assim como o relatório a que se refere o n.º 6 são efetuados segundo modelos próprios do ICNF, I. P., disponibilizados no seu sítio na Internet, sendo submetidos preferencialmente por via eletrónica.
 
 8 - As medidas excecionais previstas no n.º 3 do artigo 10.º da Lei n.º 7/2008, de 15 de fevereiro, alterada e republicada pelo Decreto-Lei n.º 221/2015, de 8 de outubro, são estabelecidas por deliberação do conselho diretivo do ICNF, I. P., e publicadas no seu sítio na Internet.
+
+> Alterado pelo/a [Declaração de Retificação n.º 37/2017](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-2017-114133924), publicado em 2017-11-02.

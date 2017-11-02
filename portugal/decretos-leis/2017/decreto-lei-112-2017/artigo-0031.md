@@ -12,6 +12,8 @@ d) Utilizar na pesca fontes luminosas para efeito de chamariz de peixe, assim co
 
 e) Transportar em embarcações ou deter nas margens das águas interiores ou em veículos nelas estacionados substâncias suscetíveis de causar a morte ou atordoamento das espécies da fauna aquícola, sem prejuízo do disposto nos artigos 17.º e 19.º e em demais legislação aplicável;
 
-f) Lançar à água substâncias suscetíveis de causar a morte ou atordoamento das espécies da fauna aquícola, com exceção das autorizadas ao abrigo dos artigos 17.º e 19.º, ou a destruição dos seus habitats, mediante parecer vinculativo da APA, I. P.;
+f) Lançar à água substâncias suscetíveis de causar a morte ou atordoamento das espécies da fauna aquícola, com exceção das autorizadas ao abrigo dos artigos 17.º, 19.º e 20.º, ou a destruição dos seus habitats, mediante parecer vinculativo da APA, I. P.;
 
 g) Lançar à água ou deixar nas margens qualquer tipo de materiais, como restos de iscos ou engodos, que possam contribuir para a degradação das massas de água e das galerias ripícolas.
+
+> Alterado pelo/a [Declaração de Retificação n.º 37/2017](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-2017-114133924), publicado em 2017-11-02.

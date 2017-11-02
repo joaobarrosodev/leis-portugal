@@ -4,7 +4,7 @@
 
 a) A pedido da entidade gestora;
 
-b) Por incumprimento das obrigações previstas no artigo 40.º ou no n.º 2 do artigo 41.º;
+b) Por incumprimento das obrigações previstas no artigo 40.º ou no n.º 3 do artigo 41.º;
 
 c) Por caducidade, se, terminado o prazo de concessão, esta não for renovada;
 
@@ -19,3 +19,5 @@ e) Por motivos de interesse público.
 4 - No caso de incumprimento do estabelecido na alínea g) do artigo 40.º, o ICNF, I. P., procede à remoção da sinalização, sendo os encargos imputados à entidade concessionária e as placas de sinalização perdidas a favor do ICNF, I. P.
 
 5 - Excetuam-se do referido no número anterior as ZPL extintas por motivos de interesse público em que a remoção das tabuletas de sinalização é um encargo do ICNF, I. P.
+
+> Alterado pelo/a [Declaração de Retificação n.º 37/2017](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/37-2017-114133924), publicado em 2017-11-02.
