@@ -86,9 +86,9 @@ As indústrias a instalar na Zona Industrial deverão respeitar a legislação e
 
 3.2 - Faseamento. - O Plano de Pormenor da Zona Industrial de Estremoz será implementado numa única fase; no entanto, a ocupação em cada zona estará condicionada pela possibilidade de ser servida pelas infra-estruturas entretanto instaladas.
 
-3.3 - Zona de protecção verde. - É constituída por uma faixa que envolve os limites norte, nascente e sul da área de intervenção.
+3.3 - (Revogado.)
 
-A zona de protecção verde será ligada à zona rural de protecção tal como esta se encontra definida no anteplano de urbanização em vigor. Esta faixa será constituída por extracto arbóreo, devendo ter uma largura mínima de 50 m.
+> Alterado pelo/a [Aviso n.º 13207/2017](https://diariodarepublica.pt/dr/detalhe/aviso/13207-2017-114145166), publicado em 2017-11-03.
 
 3.3.1 - Nas áreas já consolidadas onde a Zona Industrial eventualmente confine com áreas residenciais será igualmente criada uma estrutura verde de protecção.
 
