@@ -1,0 +1,41 @@
+### SECÇÃO 1. INFRAESTRUTURAS DE SERVIÇOS DIGITAIS
+
+De um modo geral, as intervenções no domínio das infraestruturas de serviços digitais adotam uma abordagem cuja arquitetura comporta duas vertentes: as plataformas de serviços de base e os serviços genéricos. As plataformas de serviços de base são indispensáveis à implantação de qualquer infraestrutura de serviços digitais.
+
+As plataformas de serviços de base respondem às necessidades de interoperabilidade e segurança dos projetos de interesse comum. Destinam-se a permitir a interação digital entre as autoridades públicas e os cidadãos, entre as autoridades públicas e as empresas e organizações, ou entre as autoridades públicas de diferentes Estados-Membros através de plataformas de interação normalizadas, transfronteiras e conviviais.
+
+Os módulos das infraestruturas de serviços digitais têm prioridade em relação a quaisquer outras infraestruturas de serviços digitais, na medida em que são indispensáveis às mesmas. Os serviços genéricos asseguram a ligação às plataformas de serviços de base e permitem que os serviços nacionais de valor acrescentado utilizem as plataformas de serviços de base. Ao estabelecer a ligação entre os serviços nacionais e as plataformas de serviços de base, os serviços genéricos permitem que as autoridades públicas, as organizações, as empresas e/ou os cidadãos nacionais tenham acesso às plataformas de serviços de base para realizar as suas operações transfronteiras. É necessário garantir a qualidade dos serviços e apoio às partes envolvidas em operações transnacionais. São estes que apoiam e fomentam a aceitação das plataformas de serviços de base.
+
+A atenção não precisa de se concentrar exclusivamente na criação de infraestruturas de serviços digitais e de serviços conexos, mas também na governação relacionada com a exploração desse tipo de plataformas.
+
+As novas plataformas de serviços de base baseiam-se, essencialmente, em plataformas existentes e nos respetivos módulos e/ou, sempre que possível, adicionam novos módulos.
+
+1. Os módulos identificados para inclusão nos programas de trabalho, sob reserva do disposto no artigo 6.º, n.ºs 1 e 3, são os seguintes:
+
+a) Identificação e autenticação eletrónicas: trata-se de serviços que visam possibilitar o reconhecimento e a validação transfronteiriços da identificação e da assinatura eletrónicas;
+
+b) Transmissão eletrónica de documentos: trata-se de serviços que visam assegurar a transmissão transfronteiriça segura e rastreável de documentos eletrónicos;
+
+c) Tradução automática: trata-se de um sistema de tradução por máquina e de recursos linguísticos especializados, incluindo as ferramentas e as interfaces de programação necessárias para explorar os serviços digitais pan-europeus num ambiente multilingue;
+
+d) Apoio a infraestruturas digitais críticas: trata-se de canais e plataformas de informação destinados a melhorar, em toda a União, a capacidade de preparação, a partilha de informações, a coordenação e a resposta a ameaças que ponham em causa a cibersegurança;
+
+e) Faturação eletrónica: trata-se de serviços que possibilitam o intercâmbio eletrónico seguro de faturas.
+
+2. Infraestruturas de serviços digitais bem estabelecidas particularmente identificadas como elegíveis para financiamento que contribuem para um serviço ininterrupto, sob reserva do artigo 6.º, n.º 1:
+
+a) Acesso aos recursos digitais do património europeu. Trata-se da plataforma de serviços de base alicerçada no atual portal Europeana. A plataforma oferece o ponto de acesso a objetos do património cultural da Europeana, um conjunto de especificações de interface para a interação com a infraestrutura (pesquisa de dados, telecarregamento de dados), apoio à adaptação dos metadados e à incorporação de novos conteúdos, bem como informações sobre as condições de reutilização dos conteúdos acessíveis através da infraestrutura;
+
+b) Infraestruturas de serviços para uma Internet mais segura. Trata-se da plataforma de base de serviços que permitirá adquirir, explorar e manter meios de computação, bases de dados e ferramentas de software partilhados, assim como o intercâmbio de melhores práticas destinados aos centros para uma Internet mais segura situados nos Estados-Membros. Estão também incluídos os serviços de apoio logístico que efetuam o tratamento das denúncias de conteúdos respeitantes a abusos sexuais de crianças na Internet, bem como a ligação com as autoridades policiais, nomeadamente organizações internacionais, como a Interpol, e, quando adequado, a supervisão da supressão desses conteúdos pelos sítios *Web* em causa. Estas ações são apoiadas por bases de dados comuns e por sistemas informáticos comuns. Os centros para uma Internet mais segura e as atividades que desenvolvem, como as linhas de apoio, as linhas diretas para a denúncia de abusos e outras ações de sensibilização constituem um elemento central da Infraestrutura para uma Internet mais segura.
+
+3. Outras infraestruturas de serviços digitais identificadas como elegíveis para financiamento, sob reserva do artigo 6.º, n.º 1:
+
+a) Serviços de contratação pública eletrónica interoperáveis e transfronteiras. Trata-se de um conjunto de serviços, que pode ser utilizado por prestadores de serviços de contratação pública eletrónica tanto do setor público como do privado, destinado a criar plataformas transfronteiriças para contratação pública eletrónica. Esta infraestrutura permitirá que qualquer empresa na União responda a concursos públicos europeus de qualquer autoridade ou entidade adjudicante de qualquer Estado-Membro e abrangerá as atividades de contratação pública eletrónica pré e pós-adjudicação, incluindo funcionalidades como a apresentação eletrónica de propostas, o dossier virtual da empresa e catálogos, encomendas e faturas eletrónicos;
+
+b) Serviços de saúde em linha interoperáveis e transfronteiriços. Trata-se de uma plataforma que possibilitará a interação cidadãos/doentes e prestadores de cuidados de saúde, a transmissão de dados entre instituições e entre organizações, a comunicação posto-a-posto entre cidadãos/doentes e/ou profissionais e instituições de saúde. Nestes serviços inclui-se o acesso transfronteiriço aos registos de saúde eletrónicos e serviços de receitas eletrónicas, bem como telesserviços de saúde e assistência à autonomia, etc.;
+
+c) Plataforma europeia para a interligação dos registos de sociedades europeus. Trata-se de uma plataforma que proporcionará um conjunto de ferramentas e serviços centrais que oferecerão aos registos de sociedades de todos os Estados-Membros a possibilidade de trocar informações sobre as empresas registadas e as suas filiais, fusões e dissoluções. Oferecerá também aos utilizadores um serviço de pesquisas multilingues e plurinacionais graças a um ponto de acesso central disponível no portal da justiça em linha;
+
+d) Acesso às informações reutilizáveis do setor público. Trata-se de uma plataforma para um ponto de acesso único a conjuntos de dados multilingues (línguas oficiais das instituições da União) na posse de organismos públicos da União, a nível europeu, nacional, regional e local, ferramentas de interrogação e visualização dos conjuntos de dados, a garantia de que os conjuntos de dados disponíveis são devidamente anonimizados, licenciados e, se for caso disso, tarifados para publicação, redistribuição e reutilização, nomeadamente com base numa pista de auditoria sobre a proveniência dos dados.
+
+e) Serviços de saúde em linha interoperáveis e transfronteiriços: trata-se de plataformas que facilitarão a interoperabilidade e a cooperação entre Estados-Membros em domínios de interesse comum, nomeadamente com vista a melhorar o funcionamento do mercado interno, como a justiça em linha, que oferecerá aos cidadãos, empresas, organizações e profissionais da justiça o acesso em linha e transfronteiriço a meios e documentos jurídicos e a processos judiciais, a resolução de litígios em linha (ODR), que possibilitará a resolução em linha de litígios transfronteiras entre consumidores e comerciantes, e o intercâmbio eletrónico de informações sobre segurança social (EESSI), que permitirá que os organismos de segurança social de toda a União troquem informações com maior celeridade e segurança.

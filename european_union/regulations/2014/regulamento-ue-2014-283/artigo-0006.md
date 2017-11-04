@@ -38,6 +38,8 @@ g) possuir um elevado potencial de replicação e/ou serem baseadas em modelos d
 
 8. Os critérios referidos no n.º 7, alínea g) do presente artigo não são obrigatórios para projetos financiados a partir de contribuições específicas adicionais prestadas para o efeito nos termos do artigo 15.º, n.º 2, do Regulamento (UE) n.º 1316/2013.
 
+8-A. As ações que contribuam para projetos de interesse comum no domínio da disponibilização de conectividade local sem fio de elevada qualidade, gratuita e isenta de condições discriminatórias, em comunidades locais cumprem as condições constantes da secção 4 do anexo a fim de serem elegíveis para financiamento.
+
 9. Para serem elegíveis para financiamento, as ações horizontais devem satisfazer um dos seguintes critérios:
 
 a) Preparar ou apoiar ações de implementação na sua implantação e governação, e solucionar problemas de aplicação novos ou existentes; ou

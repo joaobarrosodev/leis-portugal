@@ -34,4 +34,6 @@ a) Na disponibilidade de infraestruturas de serviços digitais, aferida pelo nú
 
 b) Na percentagem de cidadãos e empresas que utilizam infraestruturas de serviços digitais e pela disponibilidade transfronteiras desses serviços;
 
-c) No volume de investimento atraído no domínio da banda larga e pelo efeito de alavanca, no caso dos projetos financiados através de contribuições de fontes públicas referidas no artigo 5.º, n.º 5, alínea b).
+c) No volume de investimento atraído no domínio da banda larga e pelo efeito de alavanca, no caso dos projetos financiados através de contribuições de fontes públicas referidas no artigo 5.º, n.º 5, alínea b);
+
+d) No número de ligações a pontos locais de acesso sem fio estabelecidos a título de ações que executam a secção 4 do anexo.

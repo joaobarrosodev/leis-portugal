@@ -18,6 +18,12 @@ a) Pelos instrumentos financeiros definidos no Regulamento (UE) n.º 1316/2013, 
 
 b) Por uma combinação de instrumentos financeiros e subvenções de fontes públicas, com exceção do CEF, tanto da UE como nacionais.
 
+5-A. As ações que contribuam para projetos de interesse comum no domínio da disponibilização de conectividade local sem fio gratuita e isenta de condições discriminatórias em comunidades locais são apoiadas por:
+
+a) Subvenções; e/ou
+
+b) Outras formas de assistência financeira, excluindo instrumentos financeiros.
+
 6. As ações horizontais são apoiadas por:
 
 a) Contratos públicos; e/ou
@@ -26,7 +32,7 @@ b) Subvenções.
 
 7. A dotação orçamental global para as redes de banda larga não ultrapassará o montante mínimo necessário para estabelecer intervenções eficientes sob o ponto de vista dos custos, que será determinado com base em avaliações *ex-ante* referidas no artigo 14.º, n.º 1, do Regulamento (UE) n.º 1316/2013.
 
-Esse montante corresponde a 15 % do montante financeiro de referência para o setor das telecomunicações mencionado no artigo 5.º, n.º 1, alínea b), do Regulamento (UE) n.º 1316/2013.
+Esse montante pode ascender a 15 % do montante financeiro de referência para o setor das telecomunicações referido no artigo 5.º, n.º 1, alínea b), do Regulamento (UE) n.º 1316/2013.
 
 8. Pelo menos um terço dos projetos de banda larga que recebem assistência financeira ao abrigo do presente regulamento têm o objetivo de alcançar débitos de banda larga superiores a 100 Mbps.
 
