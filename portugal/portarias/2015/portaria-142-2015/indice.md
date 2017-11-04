@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Períodos e limites diários](artigo-0003.md)
 
-[Artigo 3.º-A — Norma Transitória](artigo-0003-a.md)
+[Artigo 3.º-A — Norma transitória](artigo-0003-a.md)
 
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
