@@ -34,6 +34,8 @@
 
 [Artigo 13.º — Participação de estruturas de representação coletiva dos trabalhadores](artigo-0013.md)
 
+[Artigo 13.º-A — Comunicações complementares](artigo-0013-a.md)
+
 [Artigo 14.º — Processo de avaliação](artigo-0014.md)
 
 [Artigo 15.º — Homologação](artigo-0015.md)
@@ -42,10 +44,14 @@
 
 [Artigo 16.º — Nomeação de representantes](artigo-0016.md)
 
+[Artigo 16.º-A — Admissão de requerimentos](artigo-0016-a.md)
+
 [Artigo 17.º — Administração Local](artigo-0017.md)
 
 [Artigo 18.º — Regime subsidiário](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Requerimento](anexo/anexo.md)

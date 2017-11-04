@@ -24,6 +24,10 @@ b) Não integra um representante do dirigente máximo da entidade em causa, send
 
 3 - Sem prejuízo do disposto nos números anteriores, pode, porém, uma CAB abranger o âmbito de competências de mais de um ministro, caso em que será designado um representante de cada ministro, o qual participa nas reuniões em que estejam em causa situações respeitantes à correspondente área de governação.
 
-4 - No ato de designação de cada um dos representantes referidos no número anterior são igualmente designados membros suplentes.
+4 - Tendo em consideração o elevado número de situações em apreciação, podem ser constituídas numa área governativa duas ou mais CAB por despacho dos membros do Governo responsáveis pelas áreas das Finanças, do Trabalho da Solidariedade e Segurança Social e da área governativa em causa, o qual deve indicar os critérios de distribuição dos processos pelas CAB.
 
-5 - Em caso de necessidade, os membros efetivos e suplentes podem ser substituídos por outros mediante comunicação ao presidente da CAB.
+5 - No ato de designação de cada um dos representantes referidos no número anterior são igualmente designados membros suplentes.
+
+6 - Em caso de necessidade, os membros efetivos e suplentes podem ser substituídos por outros mediante comunicação ao presidente da CAB.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 331/2017 - Diário da República n.º 212/2017, Série I de 2017-11-03](https://diariodarepublica.pt/dr/detalhe/portaria/331-2017-114145425), em vigor a partir de 2017-11-04
