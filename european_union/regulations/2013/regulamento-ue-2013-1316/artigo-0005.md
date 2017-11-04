@@ -4,11 +4,11 @@
 
 a) Setor dos transportes: 24 050 582 000 EUR, dos quais 11 305 500 000 EUR são transferidos do Fundo de Coesão para serem aplicados, nos termos do presente regulamento, exclusivamente nos Estados-Membros elegíveis para financiamento pelo Fundo de Coesão;
 
-b) Setor das telecomunicações: 1 041 602 000 EUR;
+b) Setor das telecomunicações: 1 066 602 000 EUR;
 
 c) Setor da energia: 5 350 075 000 EUR.
 
-Estes montantes não prejudicam a aplicação do mecanismo de flexibilidade previsto no Regulamento (UE, Euratom) n.º 1311/2013 do Conselho ([^20^](http://publications.europa.eu/resource/cellar/cf51218a-55a8-483a-85db-86b720f8c1d8.0015.02/DOC_1#E0020)).
+Estes montantes não prejudicam a aplicação do mecanismo de flexibilidade previsto no Regulamento (UE, Euratom) n.º 1311/2013 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/3981ad42-0d87-49f7-b28a-49dd826dcc14.0015.02/DOC_1#E0002)).
 
 2. O enquadramento financeiro para a execução do MIE abrange despesas referentes a:
 

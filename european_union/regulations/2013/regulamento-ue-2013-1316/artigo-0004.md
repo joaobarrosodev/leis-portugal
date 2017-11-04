@@ -82,4 +82,4 @@ Os indicadores referidos no presente número que servem de base para a aferiçã
 
 As condições de elegibilidade dos projetos de interesse comum para assistência financeira da União são enumeradas no artigo 14.º do Regulamento (UE) n.º 347/2013, enquanto os critérios de seleção para os projetos de interesse comum se encontram enumerados no artigo 4.º desse regulamento.
 
-4. No setor das telecomunicações, o MIE apoia ações que visem os objetivos especificados num regulamento relativo às orientações para as redes transeuropeias na área das infraestruturas de telecomunicações.
+4. No setor das telecomunicações, o MIE apoia ações que visem os objetivos especificados no Regulamento (UE) n.º 283/2014.

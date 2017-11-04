@@ -46,6 +46,8 @@ b) No que respeita às ações horizontais, incluindo a cartografia das infraest
 
 As plataformas de serviços centrais serão tipicamente financiadas no quadro de contratos públicos. Em casos excecionais, podem ser financiadas por uma subvenção que cubra até 100 % dos custos elegíveis, sem prejuízo do princípio do cofinanciamento.
 
+As ações no domínio da disponibilização de conectividade local sem fio gratuita e isenta de condições discriminatórias em comunidades locais são financiadas por meio da assistência financeira da União até 100 % dos custos elegíveis, sem prejuízo do princípio de cofinanciamento.
+
 5. As taxas de financiamento podem ser aumentadas em 10 pontos percentuais, no máximo, em relação às percentagens previstas nos n.^os^ 2, 3 e 4 para as ações que apresentem sinergias entre pelo menos dois dos setores abrangidos pelo MIE. Este aumento não se aplica às taxas de financiamento referidas no artigo 11.º.
 
 6. O montante da assistência financeira a conceder às ações selecionadas é modulado com base na análise custo-benefício de cada projeto, na disponibilidade de recursos orçamentais da União e na necessidade de maximizar o efeito de alavanca do financiamento da União.

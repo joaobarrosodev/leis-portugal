@@ -12,7 +12,7 @@ Os projetos enumerados no Anexo I, Parte I, não são vinculativos para os Estad
 
 4. A Comissão adota os programas de trabalho anuais para os setores dos transportes, telecomunicações e energia, para projetos de interesse comum não incluídos nos programas de trabalho plurianuais.
 
-5. Ao adotar os programas de trabalho plurianuais e os programas de trabalho setoriais anuais, a Comissão define os critérios de seleção e de adjudicação de acordo com os objetivos e prioridades enunciados nos artigos 3.º e 4.º do presente regulamento e no Regulamento (UE) n.º 1315/2013, no Regulamento (UE) n.º 347/2013, ou num regulamento relativo às orientações para as redes transeuropeias na área das infraestruturas de telecomunicações. Ao definir os critérios de adjudicação, a Comissão tem em conta as orientações gerais enunciadas no Anexo I, Parte V, do presente regulamento.
+5. Ao adotar os programas de trabalho plurianuais e os programas de trabalho setoriais anuais, a Comissão define os critérios de seleção e de adjudicação de acordo com os objetivos e as prioridades estabelecidos nos artigos 3.º e 4.º do presente regulamento e nos Regulamentos (UE) n.º 1315/2013, (UE) n.º 347/2013 e (UE) n.º 283/2014. Ao definir os critérios de adjudicação, a Comissão tem em conta as orientações gerais estabelecidas no anexo I, parte V, do presente regulamento.
 
 6. No setor da energia, nos dois primeiros programas de trabalho anuais deve dar-se prioridade a projetos de interesse comum e ações conexas que visem pôr termo ao isolamento energético e eliminar os estrangulamentos da infraestrutura energética, bem como realizar o mercado interno da energia.
 
