@@ -62,7 +62,13 @@ b) campos magnéticos situados até 1 m de distância das superfícies externas 
 
 30. Crómio hexavalente em geradores de metais alcalinos utilizados para criar fotocátodos em intensificadores de imagens de raios X, até 31 de dezembro de 2019, e em peças sobresselentes de sistemas de raios X colocados no mercado da UE antes de 1 de janeiro de 2020
 
-31. Chumbo, cádmio e crómio hexavalente em peças sobresselentes reutilizadas, recuperadas de dispositivos médicos colocados no mercado antes de 22 de julho de 2014 e utilizadas em equipamentos da categoria 8 colocados no mercado antes de 22 de julho de 2021, desde que a reutilização tenha lugar no âmbito de sistemas fechados de retorno interempresas, passíveis de controlo, e que o consumidor seja informado da reutilização de peças. Caduca em 21 de julho de 2021
+31-A. Chumbo, cádmio, crómio hexavalente e éteres difenílicos polibromados (PBDE) em peças sobresselentes recuperadas de dispositivos médicos, incluindo dispositivos médicos de diagnóstico *in vitro*, ou de microscópios eletrónicos e de acessórios destes e utilizadas na reparação ou na renovação desses equipamentos, desde que a reutilização tenha lugar no âmbito de sistemas fechados de retorno interempresas, passíveis de controlo, e que o cliente seja informado de cada reutilização de peças.
+
+a) Utilização em dispositivos médicos não destinados a diagnóstico *in vitro*: 21 de julho de 2021;
+
+b) Utilização em dispositivos médicos destinados a diagnóstico *in vitro*: 21 de julho de 2023;
+
+c) Utilização em microscópios eletrónicos e acessórios destes: 21 de julho de 2024.
 
 32. Chumbo em soldas sobre placas de circuito impresso de detetores e unidades de aquisição de dados para tomógrafos por emissão de positrões que estão integrados em equipamento de imagiologia por ressonância magnética. Caduca em 31 de dezembro de 2019
 

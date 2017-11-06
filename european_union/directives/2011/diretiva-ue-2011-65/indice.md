@@ -94,8 +94,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ddd38fa1-1cdf-4125-8ff6-707700100ff7.0015.03/DOC_3#src.E0001)) JO L 204 de 21.7.1998, p. 37.
+> ([^1^](http://publications.europa.eu/resource/cellar/374c79c2-24a8-424f-ab97-8d860d65721c.0015.03/DOC_1#src.E0001)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ddd38fa1-1cdf-4125-8ff6-707700100ff7.0015.03/DOC_3#src.E0002)) JO L 189 de 20.7.1990, p. 17.
+> ([^2^](http://publications.europa.eu/resource/cellar/374c79c2-24a8-424f-ab97-8d860d65721c.0015.03/DOC_1#src.E0002)) JO L 189 de 20.7.1990, p. 17.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ddd38fa1-1cdf-4125-8ff6-707700100ff7.0015.03/DOC_3#src.E0005)) JO L 174 de 1.7.2011, p. 88.
+> ([^*1^](http://publications.europa.eu/resource/cellar/374c79c2-24a8-424f-ab97-8d860d65721c.0015.03/DOC_1#src.E0005)) JO L 174 de 1.7.2011, p. 88.

@@ -8,7 +8,7 @@
 
 4. Objecto da declaração (identificação do EEE, que permita rastreá-lo. Pode incluir uma fotografia, se for caso disso):
 
-5. O objecto da declaração acima mencionada está em conformidade com a Directiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos eléctricos e electrónicos ([^*1^](http://publications.europa.eu/resource/cellar/ddd38fa1-1cdf-4125-8ff6-707700100ff7.0015.03/DOC_3#E0005)).
+5. O objecto da declaração acima mencionada está em conformidade com a Directiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de Junho de 2011, relativa à restrição do uso de determinadas substâncias perigosas em equipamentos eléctricos e electrónicos ([^*1^](http://publications.europa.eu/resource/cellar/374c79c2-24a8-424f-ab97-8d860d65721c.0015.03/DOC_1#E0005)).
 
 6. Se for esse o caso, referências às normas harmonizadas aplicáveis utilizadas ou às especificações técnicas em relação às quais é declarada a conformidade:
 
