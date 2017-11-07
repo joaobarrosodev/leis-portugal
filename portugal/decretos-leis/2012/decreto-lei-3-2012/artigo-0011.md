@@ -10,10 +10,12 @@ b) As quantias que resultem da exploração ou da titularidade de direitos de pr
 
 c) Os subsídios, subvenções e comparticipações de entidades públicas e privadas;
 
-d) O produto de taxas que por lei lhe sejam consignadas, nomeadamente as decorrentes das funções exercidas no quadro do SCEE;
+d) (revogada.)
 
 e) As doações, heranças ou legados de que for beneficiário;
 
 f) Quaisquer receitas que por lei, contrato ou outro título lhe sejam atribuídas.
 
 3 - O valor das taxas cobradas pelo GNS é fixado por portaria dos membros do Governo responsáveis pelo GNS e pela área das finanças.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 136/2017 - Diário da República n.º 213/2017, Série I de 2017-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2017-114152775), em vigor a partir de 2017-11-07

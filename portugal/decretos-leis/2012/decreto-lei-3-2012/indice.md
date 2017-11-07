@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Missão e atribuições](artigo-0002.md)
 
-[Artigo 2.º-A — Competências do Centro Nacional de Cibergurança](artigo-0002-a.md)
+[Artigo 2.º-A — Competências do Centro Nacional de Cibersegurança](artigo-0002-a.md)
 
 [Artigo 3.º — Órgãos](artigo-0003.md)
 
