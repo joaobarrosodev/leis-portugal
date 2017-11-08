@@ -4,9 +4,13 @@
 
 ### Capítulo I — Do Governo Regional da Madeira
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 13/2017/M - Diário da República n.º 214/2017, Série I de 2017-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368), em vigor a partir de 2017-11-08, produz efeitos a partir de 2017-10-20
+
 [Artigo 1.º — Estrutura do Governo Regional da Madeira](artigo-0001.md)
 
 ### Capítulo II — Da Presidência e Secretarias Regionais
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 13/2017/M - Diário da República n.º 214/2017, Série I de 2017-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368), em vigor a partir de 2017-11-08, produz efeitos a partir de 2017-10-20
 
 [Artigo 2.º — Presidência do Governo](artigo-0002.md)
 
@@ -28,9 +32,13 @@
 
 ### Capítulo III — Gabinetes dos membros do Governo Regional
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 13/2017/M - Diário da República n.º 214/2017, Série I de 2017-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368), em vigor a partir de 2017-11-08, produz efeitos a partir de 2017-10-20
+
 [Artigo 11.º — Composição dos gabinetes](artigo-0011.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 13/2017/M - Diário da República n.º 214/2017, Série I de 2017-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368), em vigor a partir de 2017-11-08, produz efeitos a partir de 2017-10-20
 
 [Artigo 12.º — Reestruturações orgânicas](artigo-0012.md)
 

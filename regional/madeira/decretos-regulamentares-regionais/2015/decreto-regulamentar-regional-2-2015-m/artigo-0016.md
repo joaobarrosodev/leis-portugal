@@ -9,3 +9,5 @@
 4 - Os projetos integrados no PIDDAR mantêm a expressão orçamental decorrente do Orçamento da Região Autónoma da Madeira para 2015, sendo os encargos processados pelos serviços ou organismos que tutelam os respetivos setores.
 
 5 - Todos os atos do Governo Regional relacionados com a aplicação do presente diploma, que envolvam aumento de despesas ou diminuição de receitas, são aprovados pelo Secretário Regional das Finanças e da Administração Pública.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 13/2017/M - Diário da República n.º 214/2017, Série I de 2017-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368), em vigor a partir de 2017-11-08, produz efeitos a partir de 2017-10-20

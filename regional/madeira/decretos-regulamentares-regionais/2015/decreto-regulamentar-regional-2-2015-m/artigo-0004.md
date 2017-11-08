@@ -54,4 +54,6 @@ f) Ponta do Oeste - Sociedade de Promoção e Desenvolvimento da Zona Oeste da M
 
 5 - A Secretaria Regional das Finanças e da Administração Pública exerce ainda, em relação às demais empresas públicas do setor empresarial da Região Autónoma da Madeira, as competências que lhe são cometidas por lei.
 
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 13/2017/M - Diário da República n.º 214/2017, Série I de 2017-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368), em vigor a partir de 2017-11-08, produz efeitos a partir de 2017-10-20
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 9/2017/M - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2017-108028574), em vigor a partir de 2017-08-22

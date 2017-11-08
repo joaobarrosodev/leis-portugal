@@ -49,3 +49,5 @@ f) Madeira Parques Empresariais, Sociedade Gestora, S. A.
 4 - As competências e definição das orientações na Cimentos Madeira, Lda., e na SILOMAD - Silos da Madeira, S. A., empresas participadas integradas no setor empresarial da Região Autónoma da Madeira, são cometidas à Secretaria Regional da Economia, Turismo e Cultura.
 
 5 - A orientação da participação pública na AREAM - Agência Regional da Energia e Ambiente da Região Autónoma da Madeira, é da competência da Secretaria Regional da Economia, Turismo e Cultura.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto Regulamentar Regional n.º 13/2017/M - Diário da República n.º 214/2017, Série I de 2017-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2017-114157368), em vigor a partir de 2017-11-08, produz efeitos a partir de 2017-10-20
