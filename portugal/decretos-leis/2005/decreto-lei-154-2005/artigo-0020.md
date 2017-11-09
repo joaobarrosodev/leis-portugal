@@ -20,6 +20,10 @@ h) Proibição de plantação em zonas contaminadas;
 
 i) Selagem das embalagens.
 
-2 - Sem prejuízo do disposto no número anterior, quando, no decurso das inspecções fitossanitárias, os serviços de inspecção verificarem a presença de organismos prejudiciais aos vegetais e produtos vegetais, não em consequência do incumprimento por parte dos operadores económicos das exigências fitossanitárias legalmente estabelecidas mas por outras causas, poderão aqueles operadores beneficiar das ajudas financeiras em termos a definir por despacho do Ministro da Agricultura, do Desenvolvimento Rural e das Pescas.
+j) Proibição de dar aos vegetais, produtos vegetais e outros objetos uso ou destino diferentes dos constantes da notificação.
 
-3 - Até à publicação do despacho referido no número anterior, mantém-se em vigor o Despacho Normativo n.º 7/2002, de 9 de Fevereiro.
+2 - Em caso de incumprimento das medidas ordenadas ao abrigo do número anterior, e sempre que justificável, o Estado pode aplicar aquelas medidas substituindo-se ao faltoso e cobrando-lhe a totalidade das despesas resultantes das operações que efetuar.
+
+3 - Sem prejuízo do disposto no n.º 1, quando, no decurso das inspeções fitossanitárias, os serviços de inspeção verificarem a presença de organismos prejudiciais aos vegetais e produtos vegetais, não em consequência do incumprimento por parte dos operadores económicos das exigências fitossanitárias legalmente estabelecidas mas por outras causas, podem aqueles operadores vir a beneficiar das ajudas financeiras, em termos a definir por despacho do membro do Governo responsável pela área da agricultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06

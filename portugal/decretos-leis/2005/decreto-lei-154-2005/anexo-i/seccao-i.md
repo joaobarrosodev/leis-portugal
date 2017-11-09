@@ -4,6 +4,12 @@ a) Insectos, ácaros e nemátodos em qualquer fase do seu desenvolvimento
 
 1 - Acleris spp. (não europeias).
 
+1.1 — Agrilus anxius Gory.
+
+1.2 — Agrilus planipennis Fairmaire.
+
+1.3 — Anthonomus eugenii Cano.
+
 2 - Amauromyza maculosa (Malloch).
 
 3 - Anomala orientalis Waterhouse.
@@ -12,9 +18,11 @@ a) Insectos, ácaros e nemátodos em qualquer fase do seu desenvolvimento
 
 4.1 - Anoplophora glabripennis (Motschulsky).
 
-5 - Anoplophora malasiaca (Forster).
+5 -  [Revogado].
 
 6 - Arrhenodes minutus Drury.
+
+6.1 - Bactericera cockerelli (Sulc.).
 
 7 - Bemisia tabaci Genn. (populações não europeias) vector de vírus, tais como:
 
@@ -40,7 +48,7 @@ b) Draeculacephala minerva Ball;
 
 c) Graphocephala atropunctata (Signoret).
 
-9 - Choristoneura spp. (não europeias).
+9 - (Revogado).
 
 10 - Conotrachelus nenuphar (Herbst).
 
@@ -52,9 +60,13 @@ c) Graphocephala atropunctata (Signoret).
 
 10.4 - Diabrotica virgifera Le Conte.
 
+10.5 — Diaphorina citri Kuway.
+
 11 - Heliothis zea (Boddie).
 
 11.1 - Hirschmanniella spp. com excepção de Hirschmanniella gracilis (de Man) Luc & Goodey.
+
+11.2 — Keiferia lycopersicella (Walsingham).
 
 12 - Liriomyza sativae Blanchard.
 
@@ -73,6 +85,10 @@ c) Graphocephala atropunctata (Signoret).
 18 - Pseudopithyophthorus minutissimus (Zimmermann).
 
 19 - Pseudopithyophthorus pruinosus (Eichhoff).
+
+19.1 — Rhynchophorus palmarum (L.).
+
+19.2 — Saperda candida Fabricius.
 
 20 - Scaphoideus luteolus (Van Duzee).
 
@@ -132,15 +148,27 @@ x) Rhagoletis ribicola Doane;
 
 z) Rhagoletis suavis (Loew).
 
+25.1 — Thaumatotibia leucotreta (Meyrick)
+
 26 - Xiphinema americanum Cobb sensu lato (populações não europeias).
 
 27 - Xiphinema californicum Lamberti et Bleve-Zacheo.
 
 b) Bactérias
 
-1 - Xylella fastidiosa (Well et Raju).
+0.1 — Candidatus Liberibacter spp., agente causal da
 
-c) Fungos
+doença de Huanglongbing dos citrinos/enverdecimento
+
+dos citrinos.
+
+1 — [Revogado].
+
+2 — Xanthomonas citri pv. aurantifolii.
+
+2.1 — Xanthomonas citri pv., citri.
+
+c) Fungos:
 
 1 - Ceratocystis fagacearum (Bretz) Hunt.
 
@@ -158,7 +186,7 @@ c) Fungos
 
 8 - Melampsora farlowii (Arthur) Davis.
 
-9 - Monilia fructicola (Winter) Honey.
+9 — [Revogado].
 
 10 - Mycosphaerella larici-leptolepis Ito et al.
 
@@ -166,7 +194,9 @@ c) Fungos
 
 12 - Phoma andina Turkensteen.
 
-13 - Phyllosticta solitaria Ell. et Ev.
+12.1 — Phyllosticta citricarpa (McAlpine) Van der Aa.
+
+13 — Phyllosticta solitaria Ellis & Everhart.
 
 14 - Septoria lycopersici Speg. var. malagutii Ciccarone et Boerema.
 
@@ -178,7 +208,7 @@ c) Fungos
 
 d) Vírus e organismos afins
 
-1 - Elm phlöem necrosis mycoplasm.
+1 -  [Revogado].
 
 2 - Vírus da batateira e organismos afins, tais como:
 
@@ -190,7 +220,7 @@ c) Arracacha virus B, estirpe oca;
 
 d) Potato black ringspot virus;
 
-e) Potato spindle tuber viroid;
+e)  [Revogado].
 
 f) Potato virus T;
 
@@ -249,3 +279,7 @@ g) Florida tomato virus.
 e) Vegetais parasitas
 
 1 - Arceuthobium spp. (não europeias).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 137/2017 - Diário da República n.º 215/2017, Série I de 2017-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2017-114163923), em vigor a partir de 2017-11-09
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06

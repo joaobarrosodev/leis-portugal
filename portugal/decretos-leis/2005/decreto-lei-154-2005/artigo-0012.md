@@ -1,6 +1,6 @@
 ###### Artigo 12.º — Obrigações dos operadores económicos
 
-1 - Nos termos do presente diploma, os operadores económicos inscritos no registo oficial ficam sujeitos às seguintes obrigações:
+1 - Os operadores económicos inscritos no registo oficial, ao abrigo do disposto no presente decreto-lei, ficam sujeitos às seguintes obrigações:
 
 a) Possuir um esquema actualizado das instalações onde são cultivados, produzidos, armazenados, mantidos ou utilizados os vegetais, produtos vegetais e outros objectos;
 
@@ -32,9 +32,9 @@ e) Comunicação prévia à estância aduaneira, bem como ao serviço de inspec�
 
 a) Comunicar previamente ao serviço de inspecção do local de destino a introdução dos vegetais, produtos vegetais e outros objectos, devendo essa comunicação conter, em particular:
 
-i) O nome, o endereço e a localização do local de inspecção aprovado;
+i) O nome, o endereço e a localização do local de inspeção aprovado;
 
-ii) A data e a hora previstas de chegada dos produtos em causa ao local de inspecção aprovado;
+ii) A data e a hora previstas de chegada dos produtos em causa ao local de inspeção aprovado;
 
 iii) O eventual número de série do documento de transporte fitossanitário a que se refere a alínea d) do n.º 6 do artigo 18.º;
 
@@ -42,8 +42,10 @@ iv) Caso sejam conhecidos, a data e o local em que foi preenchido o documento de
 
 v) O nome, o endereço e o número de registo oficial do importador;
 
-vi) O número de referência do certificado fitossanitário e ou do certificado fitossanitário de reexportação ou ainda qualquer outro documento fitossanitário exigido;
+vi) O número de referência do certificado fitossanitário e, ou, do certificado fitossanitário de reexportação ou ainda qualquer outro documento fitossanitário exigido;
 
 b) Comunicar, igualmente, qualquer alteração que venha a verificar-se relativa às informações prestadas nos termos da alínea anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27

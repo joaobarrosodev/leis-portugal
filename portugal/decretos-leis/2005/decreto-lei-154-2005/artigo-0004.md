@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Serviços responsáveis
 
-1 - Compete à Direcção-Geral de Agricultura e Desenvolvimento Rural (DGADR), organismo que detém a qualidade de autoridade fitossanitária nacional, a aplicação e o controlo do disposto no presente decreto-lei e legislação complementar, em articulação com as direcções regionais de agricultura e pescas (DRAP) e a Autoridade Florestal Nacional (AFN), nos termos previstos em diploma próprio.
+1 - Compete à Direção-Geral de Alimentação e Veterinária (DGAV), na qualidade de autoridade fitossanitária nacional, a aplicação e o controlo do disposto no presente decreto-lei e legislação complementar, em articulação com as direções regionais de agricultura e pescas (DRAP) e com o Instituto da Conservação da Natureza e das Florestas, I. P. (ICNF, I. P.), nos termos previstos em diploma próprio.
 
 2 - Sem prejuízo das competências atribuídas por lei à DGPC, nas Regiões Autónomas dos Açores e da Madeira a aplicação e o controlo do disposto no presente diploma e legislação complementar são exercidos pelos respectivos órgãos de governo próprio.
 
@@ -15,6 +15,8 @@ a) Tenham consagrado nos seus diplomas orgânicos ou nos seus estatutos que pros
 b) Não tenham, nem os seus membros, qualquer interesse pessoal nos resultados do exercício das actividades que lhes venham a ser delegadas.
 
 6 - Exceptua-se da alínea a) do número anterior a realização de análises laboratoriais, que pode ser delegada em pessoas colectivas, públicas ou privadas, que as efectuem fora do âmbito dos fins de interesse público que prosseguem, bem como em pessoas colectivas, públicas ou privadas, que não prossigam fins de interesse público, desde que, neste caso, haja garantia de imparcialidade, de qualidade e protecção das informações confidenciais e de inexistência de qualquer conflito de interesses entre o exercício das tarefas que lhes são delegadas e as suas outras actividades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2010 - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2010-613403), em vigor a partir de 2010-04-18
 

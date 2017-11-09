@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Registo oficial
 
-1 - Para efeitos do cumprimento das medidas de protecção fitossanitária, os seguintes operadores económicos devem estar obrigatoriamente inscritos no registo oficial:
+1 - Para efeito do cumprimento das medidas de proteção fitossanitária, os seguintes operadores económicos devem estar obrigatoriamente inscritos no registo oficial atribuído e mantido pela DGAV:
 
 a) Os produtores e importadores de vegetais, produtos vegetais e outros objectos referidos nos anexos IV e V;
 
@@ -12,11 +12,19 @@ d) (Revogada).
 
 e) (Revogada).
 
-f) Os operadores económicos referidos na Portaria n.º 1339-A/2008, de 20 de Novembro, alterada pelas Portarias n.os 230-B/2009, de 27 de Fevereiro, e 1460/2009, de 31 de Dezembro, que estabelece os termos da aplicação das medidas aprovadas pela Norma Internacional para as Medidas Fitossanitárias n.º 15 da FAO, relativas a material de embalagem de madeira não processada, estabelece as exigências a que as empresas transformadoras se devem sujeitar, e as competências de fiscalização da actividade e do cumprimento das medidas de protecção fitossanitária.
+f) [Revogada];
+
+g) Outros operadores económicos cuja inscrição seja determinada e condicionada por lei ou regulamento.
 
 2 - O registo oficial compreende as e está condicionado às actividades específicas que os operadores económicos podem realizar no exercício da sua actividade, as quais são expressamente autorizadas, caso a caso, mediante comunicação escrita aos requerentes.
 
-3 - O registo oficial dos operadores económicos pode ser suspenso ou cancelado quando se verifique que aqueles agentes não cumprem as medidas de protecção fitossanitária em vigor ou exerçam actividades para as quais não detenham as autorizações oficiais específicas referidas no número anterior.
+3 - Sem prejuízo de responsabilidade contraordenacional, em caso de não cumprimento das exigências que consubstanciam cada autorização concedida e das demais medidas de proteção fitossanitária estabelecidas no presente decreto-lei, a DGAV pode proceder à suspensão ou ao cancelamento do registo oficial dos operadores económicos.
+
+4 - A suspensão do registo oficial referida no número anterior dura pelo período de tempo necessário à completa averiguação das causas das inconformidades verificadas, execução das ações corretivas e avaliação da respetiva eficácia.
+
+5 - A notificação da suspensão ou do cancelamento do registo oficial aos interessados implica a cessação imediata das atividades autorizadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06
 
 > Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 95/2011 - Diário da República n.º 151/2011, Série I de 2011-08-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2011-669979), em vigor a partir de 2011-08-13
 

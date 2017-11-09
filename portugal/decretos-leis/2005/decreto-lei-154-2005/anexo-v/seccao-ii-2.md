@@ -10,7 +10,9 @@ Sem prejuízo dos vegetais, produtos vegetais e outros objectos constantes da se
 
 4 - Partes de vegetais, excepto frutos e sementes de Amelanchier Med., Chaenomeles Lindl., Cotoneaster Ehrh., Crataegus L., Cydonia Mill., Eriobotrya Lindl., Malus Mill., Mespilus L., Photinia davidiana (Dcne.) Cardot, Pyracantha Roem., Pyrus L. e Sorbus L.
 
-5 - Sementes de Dolichos Jacq., Mangifera spp., Beta vulgaris L. e Phaseolus vulgaris L.
+5 — Sementes de Castanea Mill., Dolichos Jacq., Mangifera
+
+spp., Beta vulgaris L. e Phaseolus vulgaris L..
 
 6 - Sementes e frutos (cápsulas) de Gossypium spp. e algodão não descaroçado.
 
@@ -20,10 +22,14 @@ Sem prejuízo dos vegetais, produtos vegetais e outros objectos constantes da se
 
 a) Tenha sido obtida, no todo ou em parte, de coníferas (Coniferales), excepto a descascada, originária de países terceiros europeus, e de Castanea Mill., excepto a descascada; e
 
-b) Corresponda a uma das seguintes designações constantes da segunda parte do anexo I do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1987&id=387R2658" title="Link para Regulamento da Comunidade Europeia">2658/87</a>, do Conselho, de 23 de Julho:
+b) Corresponda a uma das seguintes designações constantes da segunda parte do anexo I do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1987&id=387R2658" title="Link para Regulamento da Comunidade Europeia">2658/87</`��, do Conselho, de 23 de Julho:
 
 (ver tabela no documento original)
 
 8 - Partes de vegetais de Eucaliptus L'Hérit.
 
 9 - Casca isolada de coníferas (Coniferales) originária de países terceiros europeus.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 137/2017 - Diário da República n.º 215/2017, Série I de 2017-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2017-114163923), em vigor a partir de 2017-11-09
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06

@@ -10,7 +10,7 @@ i) Os frutos, no sentido botânico do termo, desde que não submetidos a congela
 
 ii) Os legumes, desde que não submetidos a congelação;
 
-iii) Os tubérculos, bolbos e rizomas;
+iii) Os tubérculos, bolbos, rizomas e cormos;
 
 iv) As flores de corte;
 
@@ -70,9 +70,9 @@ s) «Lote» um conjunto de unidades de um único produto, identificável pela su
 
 t) «Remessa» um volume de mercadorias abrangidas por um único documento para efeitos de formalidades aduaneiras ou outras, como, por exemplo, um único certificado fitossanitário ou um documento alternativo ou marca, sendo que uma remessa pode ser constituída por um ou mais lotes;
 
-u) «Destino aduaneiro» os destinos aduaneiros referidos no n.º 15 do artigo 4.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia">2913/92</a>, do Conselho, de 12 de Outubro, que estabelece o Código Aduaneiro Comunitário;
+u) «Destino aduaneiro» os destinos aduaneiros referidos no n.º 15 do artigo 4.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia!�2913/92</a>, do Conselho, de 12 de Outubro, que estabelece o Código Aduaneiro Comunitário;
 
-v) «Trânsito» a circulação de mercadorias sujeitas a fiscalização aduaneira de um ponto para o outro do território aduaneiro da Comunidade, referida no artigo 91.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia">2913/92</a>, do Conselho, de 12 de Outubro;
+v) «Trânsito» a circulação de mercadorias sujeitas a fiscalização aduaneira de um ponto para o outro do território aduaneiro da Comunidade, referida no artigo 91.º do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1992&id=392R2913" title="Link para Regulamento da Comunidade Europeia">2913/92</`�, do Conselho, de 12 de Outubro;
 
 x) «Serviço de inspecção» o serviço oficial de um Estado membro ou de um país terceiro responsável pela realização das inspecções fitossanitárias;
 
@@ -89,6 +89,8 @@ dd) «País terceiro» um país não pertencente à Comunidade Europeia.
 ee) «Posto de inspecção» o local físico onde se realiza a inspecção fitossanitária e que, quando situado num ponto de entrada, se designa por posto de inspecção fitossanitária fronteiriço (PIFF).
 
 2 - Salvo disposição em contrário, o presente diploma apenas se aplica à madeira que mantém parte ou a totalidade da sua superfície natural arredondada, com ou sem casca, ou se apresenta sob a forma de estilhas, partículas, serradura, desperdícios de madeira e, ainda, àquela que se apresenta sob a forma de cobros de porão, calços, paletas ou materiais de embalagem utilizados no transporte de qualquer tipo de objectos desde que apresente um risco relevante do ponto de vista fitossanitário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
 
