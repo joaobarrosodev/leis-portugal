@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE GESTÃO DOS REEMBOLSOS DOS SISTEMAS DE INCENTIVOS DO QREN
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
