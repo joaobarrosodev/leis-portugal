@@ -1,0 +1,15 @@
+Portaria n.º 342-A/2017
+
+de 9 de novembro
+
+O país foi atingido durante este ano de 2017, no decurso do verão e início do outono, por um conjunto de incêndios, deflagrados em datas precisas e com extensão variada, com grande incidência na região Centro e Norte, mas também com ocorrências nas regiões de Lisboa e Vale do Tejo e Alentejo, cuja violência e dimensão dos danos provocados não têm paralelo com situações verificadas nos anos anteriores no período homólogo.
+
+A devastação provocada e a expressão dos prejuízos causados por estes incêndios, nas zonas atingidas, permitem reconhecê-los como catástrofe natural e acionar, em apoio das explorações agrícolas que sofreram diretamente os efeitos de tais eventos, medidas de restabelecimento do potencial produtivo previstas no Programa de Desenvolvimento Rural do Continente, abreviadamente designado PDR 2020, nomeadamente o apoio 6.2.2, «Restabelecimento do potencial produtivo», inserido na ação 6.2 «Prevenção e restabelecimento do potencial produtivo». Além disso, a extensão dos danos emergentes destes incêndios foi de tal ordem que os tornam em catástrofes naturais de caráter muito singular, face à violência anormal que apresentaram. Esta circunstância permite considerar toda a intervenção dos apoios a conceder, como constituindo uma intervenção específica em todo o potencial produtivo atingido.
+
+Tal apoio foi desde logo acionado em relação aos incêndios deflagrados em julho e agosto que atingiram as regiões Norte, Centro, Lisboa e Vale do Tejo e Alentejo, pelo Despacho n.º 8851-A/2017, de 4 de outubro, publicado no Diário da República, 2.ª série, n.º 193, de 6 de outubro. Para estes casos, face à extensão dos prejuízos, adotou-se um regime especial de níveis de apoio, de acordo com a Portaria n.º 295/2017, de 2 de outubro. Em setembro, os municípios da Covilhã, Fundão, Penafiel e Sertã viram-se atingidos por incêndios cuja extensão lhes deixou uma percentagem de área ardida muito significativa, e em outubro, o incêndio de efeitos particularmente violentos deflagrado a dia 15, atingiu 41 municípios.
+
+As declarações de prejuízos já recolhidas permitem identificar a diversidade de perfis das explorações agrícolas afetadas. O balanço que já é possível fazer das candidaturas apresentadas no âmbito do despacho que acionou o apoio 6.2.2 em relação aos incêndios de julho e agosto, bem como as declarações de prejuízo já recolhidas nas demais ocorrências de setembro e outubro, permitem encarar a abertura do apoio 6.2.2 «Restabelecimento do potencial produtivo» sobre todo este período, considerando-o globalmente, e procurando encontrar, em função disso, um regime de níveis de apoio a aplicar nas áreas atingidas por estas catástrofes naturais, assim reconhecidas, que se mostre capaz de assegurar uma aplicação mais justa e equitativa desta medida de apoio.
+
+Assim:
+
+Manda o Governo, pelo Ministro da Agricultura, Florestas e Desenvolvimento Rural, ao abrigo da alínea b) do n.º 2 do artigo 5.º do Decreto-Lei n.º 156/2014, de 27 de outubro, na redação do Decreto-Lei n.º 215/2015, de 6 de outubro, o seguinte:
