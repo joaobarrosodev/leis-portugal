@@ -50,7 +50,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Listas indicativas das características, pressões e impactos a que se referem o n.º 1 do artigo 8.º, o n.º 2 do artigo 9.º, a alínea a) do n.º 1 do artigo 10.º e o n.º 1 do artigo 11.º](anexo-i/anexo.md)
+[Anexo I — Listas indicativas de elementos do ecossistema, pressões antropogénicas e atividades humanas com importância para as águas marinhas a que se referem o n.º 1 do artigo 8.º, o n.º 2 do artigo 9.º, a alínea a) do n.º 1 do artigo 10.º e o n.º 1 do artigo 11.º](anexo-i/anexo.md)
 
 [Anexo II — Descritores qualitativos para a definição do bom estado ambiental, a que se refere o n.º 1 do artigo 9.º](anexo-ii/anexo.md)
 
