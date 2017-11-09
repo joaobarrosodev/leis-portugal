@@ -84,25 +84,47 @@ O responsável pela colocação no mercado da embalagem aerossol tem de descreve
 
 2.1.3 - A resistência mecânica da embalagem aerossol não deve poder ser diminuída por ação das substâncias contidas no recipiente, mesmo durante um prolongado período de armazenagem.
 
-2.2 - Rotulagem. - Sem prejuízo do disposto no Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, devem figurar nas embalagens aerossóis, de modo visível, legível e indelével e em língua portuguesa:
+2.2 – Rotulagem. – Sem prejuízo do disposto no Regulamento (CE) n.º 1272/2008, do Parlamento
 
-a) Qualquer que seja o seu conteúdo,
+Europeu e do Conselho, de 16 de dezembro de 2008, devem figurar nas embalagens aerossóis, de
 
-i) A advertência de perigo H229: «Recipiente sob pressão: risco de explosão sob a ação do calor»;
+modo visível, legível e indelével e em língua portuguesa, as seguintes marcações:
 
-ii) As recomendações de prudência P210 e P251 previstas na parte 1 do quadro 6.2 do anexo IV do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+a) Sempre que o aerossol for classificado como “não inflamável”, de acordo com os critérios do n.º
 
-iii) A recomendação de prudência P410 + P412 prevista na parte 1 do quadro 6.4 do anexo IV do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+1.9, a palavra-sinal “Atenção” e os outros elementos do rótulo para “aerossóis da categoria /�
 
-iv) A recomendação de prudência P102 prevista na parte 1 do quadro 6.1 do anexo IV do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, no caso de a embalagem aerossol ser um produto de consumo;
+previstos no quadro 2.3.1 do anexo I do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e
 
-v) Quaisquer precauções de funcionamento adicionais que alertem os consumidores para os perigos específicos do produto; se a embalagem aerossol for acompanhada de instruções de utilização separadas, estas últimas devem igualmente refletir tais precauções de funcionamento;
+do Conselho, de 16 de dezembro de 2008;
 
-b) Sempre que o aerossol for classificado como «não inflamável», de acordo com os critérios do n.º 1.9, a palavra-sinal «Atenção»;
+b) Sempre que o aerossol for classificado como “inflamável”, de acordo com os critérios do n.º 1.9, a
 
-c) Sempre que o aerossol for classificado como «inflamável», de acordo com os critérios do n.º 1.9, a palavra-sinal «Atenção» e os outros elementos do rótulo para «aerossóis inflamáveis da categoria 2» previstos no quadro 2.3.2 do anexo I do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+palavra-sinal “Atenção” e os outros elementos do rótulo para “aerossóis da categoria 2” previstos no
 
-d) Sempre que o aerossol for classificado como «extremamente inflamável», de acordo com os critérios do n.º 1.9, a palavra-sinal «Perigo» e os outros elementos do rótulo para «aerossóis inflamáveis da categoria 1» previstos no quadro 2.3.2 do anexo I do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008.
+quadro 2.3.1 do anexo I do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do
+
+Conselho, de 16 de dezembro de 2008;
+
+c) Sempre que o aerossol for classificado como “extremamente inflamável”, de acordo com os
+
+critérios do n.º 1.9, a palavra-sinal “Perigo” e os outros elementos do rótulo para “aerossóis da
+
+categoria 1” previstos no quadro 2.3.1 do anexo I do Regulamento (CE) n.º 1272/2008, do
+
+Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+
+d) No caso de a embalagem aerossol ser um produto de consumo, a recomendação de prudência
+
+P102 prevista na parte 1, quadro 6.1, do anexo IV do Regulamento (CE) n.º 1272/2008, do
+
+Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
+
+e) Quaisquer precauções de funcionamento adicionais que alertem os consumidores para os perigos
+
+específicos do produto; se a embalagem aerossol for acompanhada de instruções de utilização
+
+separadas, estas últimas devem igualmente refletir tais precauções de funcionamento.
 
 2.3 - Volume da fase líquida. - A 50ºC, o volume da fase líquida não deve exceder 90 % da capacidade líquida.
 
@@ -118,9 +140,11 @@ a) Para recipientes destinados a ser cheios a uma pressão inferior a 6,7 bar, a
 
 b) Para recipientes destinados a ser cheios a uma pressão igual ou superior a 6,7 bar, a 50ºC, a pressão de ensaio deve ser superior em 50 % à pressão interna a 50ºC.
 
-3.1.2 - Enchimento. - A 50ºC, a pressão na embalagem aerossol não deve exceder 12 bar.
+3.1.2 – Enchimento. – A 50°C, a pressão na embalagem aerossol não deve exceder os valores
 
-Contudo, se o aerossol não contiver um gás ou uma mistura de gases com uma faixa de inflamabilidade com o ar a 20ºC e uma pressão normalizada de 1,013 bar, a pressão permissível máxima a 50ºC é de 13,2 bar.
+indicados no quadro a seguir, em função do teor de gases presentes na embalagem aerossol:
+
+(ver documento original)
 
 4 - Disposições especiais relativas às embalagens aerossóis cujo recipiente é de vidro:
 
@@ -529,5 +553,7 @@ b) A altura máxima da chama em centímetros;
 c) A duração da chama em segundos;
 
 d) A massa do produto submetido a ensaio.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 137/2017 - Diário da República n.º 215/2017, Série I de 2017-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2017-114163923), em vigor a partir de 2017-11-09, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 62/2014 - Diário da República n.º 80/2014, Série I de 2014-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2014-25343717), em vigor a partir de 2014-04-29
