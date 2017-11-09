@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-10-07 | Decreto-Lei n.º 304/98 |
 | 2011-10-05 | Decreto-Lei n.º 103/2011 |
+| 2017-11-09 | Decreto-Lei n.º 137/2017 |
