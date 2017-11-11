@@ -70,4 +70,6 @@ b) É dispensado o pagamento das taxas previstas nas tabelas v e vi.
 
 10 - O pedido de anulação da inscrição no CNV não dispensa a entidade proponente do pagamento da taxa definida na tabela i, relativo à manutenção referente ao último ano em que a referida variedade integrou a edição do CNV.
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 298/2017 - Diário da República n.º 197/2017, Série I de 2017-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/298-2017-108284970), em vigor a partir de 2017-11-11
+
 > Alterado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 82/2017 - Diário da República n.º 137/2017, Série I de 2017-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2017-107703391), em vigor a partir de 2017-07-19

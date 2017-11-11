@@ -52,4 +52,6 @@ c) Das tabelas iii e iv, quando estes serviços sejam realizados pelas DRAP, os 
 
 11 - O pedido de anulação da inscrição no CNV não dispensa a entidade proponente do pagamento da taxa definida na tabela i, relativo à manutenção referente ao último ano em que a referida variedade integrou a edição do CNV.
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 298/2017 - Diário da República n.º 197/2017, Série I de 2017-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/298-2017-108284970), em vigor a partir de 2017-11-11
+
 > Alterado pelo/a [Portaria n.º 622/2009 - Diário da República n.º 110/2009, Série I de 2009-06-08](https://diariodarepublica.pt/dr/detalhe/portaria/622-2009-494501), em vigor a partir de 2009-06-09

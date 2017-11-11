@@ -21,3 +21,5 @@ b) É dispensado o pagamento das taxas previstas nos n.os 3 e 4 da tabela.
 7 - As taxas fixadas na tabela são reduzidas em 50 % quando se trate entidades licenciadas exclusivamente para o modo de produção biológico.
 
 8 - As taxas fixadas incluem os custos decorrentes de actos de inspecção fitossanitária ou de emissão de passaporte fitossanitário, quando a eles haja lugar.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 298/2017 - Diário da República n.º 197/2017, Série I de 2017-10-12](https://diariodarepublica.pt/dr/detalhe/portaria/298-2017-108284970), em vigor a partir de 2017-11-11
