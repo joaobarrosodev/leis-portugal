@@ -2,7 +2,7 @@
 
 1 - O apoio previsto na presente portaria é concedido sob a forma de subvenção não reembolsável.
 
-2 - O nível de apoio para a operação n.º 2.2.1, «Apoio ao fornecimento de serviços de aconselhamento agrícola e florestal» é de 80 % das despesas elegíveis, até ao montante máximo de apoio de (euro) 1.500 euros por serviço de aconselhamento individual.
+2 - O nível de apoio para a operação n.º 2.2.1, 'Apoio ao fornecimento de serviços de aconselhamento agrícola e florestal' é de 100 % das despesas elegíveis, até ao montante máximo de apoio de (euro) 1.500 euros por serviço de aconselhamento individual.
 
 3 - O nível de apoio para a operação n.º 2.2.2, «Apoio à criação de serviços de aconselhamento» é de 60 % das despesas elegíveis e conforme os seguintes limites mínimos de investimento:
 
@@ -23,3 +23,5 @@ b) Em caso de candidatura em parceria, para cada entidade parceira que não se i
 6 - O nível de apoio para a operação n.º 2.2.3, «Apoio à formação de conselheiros» é de 75 % da despesa total elegível, até ao montante máximo de (euro) 150.000 euros, por beneficiário, por um período não superior a três anos.
 
 7 - No caso da operação n.º 2.2.2 «Apoio à criação de serviços de aconselhamento», o apoio a conceder é cumulável com outros auxílios de minimis enquadrados no Regulamento (UE) n.º 1407/2013, da Comissão, de 18 de dezembro de 2013, desde que o respetivo montante acumulado, durante o período de três exercícios financeiros consecutivos, não exceda (euro) 200.000 por beneficiário.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 343/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/portaria/343-2017-114177788), em vigor a partir de 2017-11-11, produz efeitos a partir de 2017-10-17

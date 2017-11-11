@@ -76,6 +76,8 @@
 
 [Artigo 34.º — Entrada em vigor e produção de efeitos](artigo-0034.md)
 
+[Assinatura](assinatura.md)
+
 ## ANEXOS
 
 [Anexo I — Áreas temáticas incluídas nos serviços de aconselhamento agrícola](anexo-i/anexo.md)
