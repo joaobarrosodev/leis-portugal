@@ -24,13 +24,17 @@
 
 [Artigo 11.º — Conselho Nacional na modalidade restrita](artigo-0011.md)
 
-[Artigo 12.º — Coordenações regionais](artigo-0012.md)
+[Artigo 12.º — Coordenações das Regiões Autónomas](artigo-0012.md)
 
 [Artigo 13.º — Equipa técnica operativa](artigo-0013.md)
+
+[Artigo 13.º-A — Equipas técnicas regionais](artigo-0013-a.md)
 
 [Artigo 14.º — Apoio logístico, administrativo e financeiro](artigo-0014.md)
 
 [Artigo 15.º — Estrutura orçamental](artigo-0015.md)
+
+[Artigo 15.º-A — Mapa de cargos de direção](artigo-0015-a.md)
 
 [Artigo 16.º — Auditorias](artigo-0016.md)
 
@@ -41,3 +45,7 @@
 [Artigo 19.º — Norma revogatória](artigo-0019.md)
 
 [Artigo 20.º — Entrada em vigor](artigo-0020.md)
+
+[Anexo — (mapa a que se refere o artigo 15.º-A)](anexo/anexo.md)
+
+[Assinatura](anexo/assinatura.md)

@@ -1,8 +1,8 @@
 ###### Artigo 15.º — Estrutura orçamental
 
-1 - As receitas e as despesas relativas à Comissão Nacional constituem uma orgânica ao nível da subdivisão do orçamento da Secretaria-Geral do Ministério da Solidariedade, Emprego e Segurança Social, sendo objeto de registo contabilístico autónomo.
+1 - (Revogado.)
 
-2 - A Comissão Nacional dispõe das receitas provenientes de dotações que lhe forem atribuídas pelo Orçamento da Segurança Social.
+2 - A Comissão Nacional dispõe das receitas provenientes de dotações que lhe forem atribuídas pelo orçamento da segurança social ou outro organismo das diferentes entidades que compõem o Conselho Nacional.
 
 3 - A Comissão Nacional dispõe ainda das seguintes receitas próprias:
 
@@ -15,3 +15,5 @@ c) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou outr
 4 - As receitas próprias atribuídas para determinado fim ficam consignadas à realização das despesas para que foram concedidas.
 
 5 - Constituem despesas da Comissão Nacional as que resultem de encargos inerentes ao seu funcionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 139/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2017-114177786), em vigor a partir de 2017-11-11
