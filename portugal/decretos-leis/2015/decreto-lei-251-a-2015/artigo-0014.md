@@ -12,8 +12,10 @@
 
 6 - O Ministro das Finanças exerce a superintendência sobre a Imprensa Nacional-Casa da Moeda, S.A., sem prejuízo da superintendência da Ministra da Presidência e da Modernização Administrativa no que se refere ao serviço público de edição do Diário da República.
 
-7 - O Ministro das Finanças exerce a direção sobre a Inspeção-Geral das Finanças, em coordenação com o Ministro Adjunto, no âmbito do exercício da tutela inspetiva sobre as autarquias locais, as demais formas de organização territorial autárquica e o sector empresarial local.
+7 - O Ministro das Finanças exerce a direção sobre a Inspeção-Geral das Finanças, em coordenação com o Ministro da Administração Interna, no âmbito do exercício da tutela inspetiva sobre as autarquias locais, as demais formas de organização territorial autárquica e o setor empresarial local.
 
 8 - O Ministro das Finanças exerce as competências de elaboração da proposta técnica do Programa de Investimento e Despesas de Desenvolvimento da Administração Central (PIDDAC), bem como o acompanhamento e avaliação da sua execução, em coordenação com os demais membros do Governo competentes em razão da matéria, em especial com o Ministro do Planeamento e das Infraestruturas na área do investimento cofinanciado.
 
 9 - O Ministro das Finanças exerce ainda os poderes que lhe são conferidos pelo n.º 6 do artigo 22.º, pelo n.º 5 do artigo 25.º, pelo n.º 6 do artigo 27.º, e pelo n.º 6 do artigo 28.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 138/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2017-114177785), em vigor a partir de 2017-11-15

@@ -22,7 +22,7 @@ a) O Gabinete de Planeamento, Políticas e Administração Geral;
 
 b) As direções regionais de agricultura e pescas.
 
-5 - A Ministra do Mar, conjuntamente com o Ministro Adjunto, com o Ministro do Ambiente e com o Ministro da Agricultura, Florestas e Desenvolvimento Rural, exerce a direção sobre a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, no que diz respeito às suas áreas de competência.
+5 - A Ministra do Mar, conjuntamente com o Ministro da Administração Interna, com o Ministro do Ambiente e com o Ministro da Agricultura, Florestas e Desenvolvimento Rural, exerce a direção sobre a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, no que diz respeito às suas áreas de competência.
 
 6 - A Ministra do Mar, conjuntamente com o Ministro da Agricultura, Florestas e Desenvolvimento Rural, exerce a superintendência e tutela do Instituto de Financiamento da Agricultura e Pescas, I.P., e em coordenação com o Ministro das Finanças e com o Ministro do Planeamento e das Infraestruturas.
 
@@ -45,3 +45,5 @@ b) As direções regionais de agricultura e pescas.
 15 - Compete à Ministra do Mar definir as orientações estratégicas para o Observatório para o Atlântico, em coordenação com o Ministro da Ciência, Tecnologia e Ensino Superior, o Ministro da Economia e o Ministro do Ambiente.
 
 16 - A Ministra do Mar exerce ainda os poderes que lhe são conferidos pelo n.º 4 do artigo 12.º, pelo n.º 5 do artigo 15.º, e pela alínea d) do n.º 2 do artigo 24.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 138/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2017-114177785), em vigor a partir de 2017-11-15

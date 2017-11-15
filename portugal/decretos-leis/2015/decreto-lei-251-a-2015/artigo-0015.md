@@ -10,6 +10,8 @@
 
 5 - Compete ao Ministro da Defesa Nacional definir as orientações estratégicas para o Instituto Hidrográfico, bem como fixar objetivos e acompanhar a sua execução, em coordenação com o Ministro da Ciência, Tecnologia e Ensino Superior e a Ministra do Mar.
 
-6 - O Ministro da Defesa Nacional conduz a atividade interministerial de planeamento civil de emergência, em matérias da sua competência e, especificamente, no que respeita às relações com a Organização do Tratado do Atlântico Norte (OTAN), em coordenação com a Ministra da Administração Interna.
+6 - O Ministro da Defesa Nacional conduz a atividade interministerial de planeamento civil de emergência, em matérias da sua competência e, especificamente, no que respeita às relações com a Organização do Tratado do Atlântico Norte (OTAN), em coordenação com o Ministro da Administração Interna.
 
 7 - O Ministro da Defesa Nacional exerce ainda os poderes que lhe são conferidos pelo n.º 13 do artigo 28.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 138/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2017-114177785), em vigor a partir de 2017-11-15

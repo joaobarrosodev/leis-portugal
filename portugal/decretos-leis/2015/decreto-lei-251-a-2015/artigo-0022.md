@@ -12,8 +12,10 @@
 
 6 - O Ministro do Trabalho, Solidariedade e da Segurança Social exerce a superintendência e tutela sobre a Caixa Geral de Aposentações, I.P., em coordenação com o Ministro das Finanças.
 
-7 - O Ministro do Trabalho, Solidariedade e Segurança Social exerce a superintendência da Comissão para a Igualdade no Trabalho e no Emprego, em coordenação com o Ministro Adjunto.
+7 - O Ministro do Trabalho, Solidariedade e Segurança Social exerce a superintendência da Comissão para a Igualdade no Trabalho e no Emprego, em coordenação com a Ministra da Presidência e da Modernização Administrativa.
 
-8 - O Ministro do Trabalho, Solidariedade e Segurança Social exerce a tutela sobre o Conselho Nacional para as Políticas de Solidariedade, Voluntariado, Família, Reabilitação e Segurança Social, em coordenação com o Ministro Adjunto no que diz respeito às matérias de cidadania e igualdade.
+8 - O Ministro do Trabalho, Solidariedade e Segurança Social exerce a tutela sobre o Conselho Nacional para as Políticas de Solidariedade, Voluntariado, Família, Reabilitação e Segurança Social, em coordenação com a Ministra da Presidência e da Modernização Administrativa no que diz respeito às matérias de cidadania e igualdade.
 
 9 - O Ministro do Trabalho, Solidariedade e Segurança Social exerce ainda os poderes que lhe são conferidos pelo n.º 8 do artigo 20.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 138/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2017-114177785), em vigor a partir de 2017-11-15

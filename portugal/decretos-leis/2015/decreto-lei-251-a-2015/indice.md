@@ -81,3 +81,5 @@
 [Artigo 35.º — Audição dos órgãos de governo próprio das Regiões Autónomas](artigo-0035.md)
 
 [Artigo 36.º — Produção de efeitos](artigo-0036.md)
+
+[Assinatura](assinatura.md)
