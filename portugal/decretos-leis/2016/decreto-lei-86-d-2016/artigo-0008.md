@@ -10,4 +10,6 @@ c) No que se refere ao regime da fusão, cisão e dissolução, aplicam-se as di
 
 2 - Nas demais matérias relativas à organização e funcionamento da Carris, aplica-se, em tudo o que não for contrariado pelo presente decreto-lei, o disposto na legislação aplicável ao setor empresarial local.
 
-3 - A transmissão de ações prevista no artigo 4.º não afeta a situação jurídico-laboral dos trabalhadores da Carris.
+3 - A transmissão de ações prevista no artigo 4.º não afeta a situação jurídico-laboral dos trabalhadores da Carris, mantendo-se em vigor os respetivos instrumentos de regulamentação coletiva de trabalho e os direitos dos trabalhadores, nos termos do respetivo enquadramento legal.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/lei/107-2017-114177783), em vigor a partir de 2017-11-15

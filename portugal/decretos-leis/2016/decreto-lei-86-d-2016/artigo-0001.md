@@ -8,14 +8,22 @@ b) A transmissão para o município de Lisboa da posição contratual detida pel
 
 c) A transmissão da totalidade das ações representativas do capital social da Carris, do Estado para o município de Lisboa.
 
-2 - São ainda definidas, para os efeitos da alínea c) do número anterior:
+d) A salvaguarda dos direitos dos trabalhadores da Carris e das suas participadas;
+
+e) A garantia do progressivo funcionamento em rede do sistema metropolitano de transportes públicos.
+
+2 - São ainda definidos, para os efeitos da alínea c) do número anterior:
 
 a) As obrigações financeiras do Estado e do município de Lisboa;
 
 b) O estatuto aplicável ao setor empresarial do município de Lisboa dedicado à mobilidade urbana.
+
+c) O regime de intransmissibilidade das ações representativas do capital social da Carris.
 
 3 - O presente decreto-lei procede ainda à alteração:
 
 a) Do Decreto-Lei n.º 174/2014, de 5 de dezembro, que estabelece o quadro jurídico geral da concessão de serviço público de transporte público coletivo de superfície de passageiros na cidade de Lisboa, sem prejuízo da manutenção da concessão atribuída à Companhia Carris de Ferro de Lisboa, S. A.;
 
 b) Do Regime Jurídico do Serviço Público de Transporte de Passageiros (RJSPTP), aprovado pela Lei n.º 52/2015, de 9 de junho, alterada pela Lei n.º 7-A/2016, de 30 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/lei/107-2017-114177783), em vigor a partir de 2017-11-15

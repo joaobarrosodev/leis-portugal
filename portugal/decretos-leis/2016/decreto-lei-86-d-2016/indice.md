@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Transmissão de ações](artigo-0004.md)
 
+[Artigo 4.º-A — Condições de reversão](artigo-0004-a.md)
+
 [Artigo 5.º — Transmissão de património imobiliário](artigo-0005.md)
 
 [Artigo 6.º — Obrigações financeiras do Estado](artigo-0006.md)
@@ -31,6 +33,8 @@
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Lista de imóveis da Carris](anexo-i/anexo.md)
 
