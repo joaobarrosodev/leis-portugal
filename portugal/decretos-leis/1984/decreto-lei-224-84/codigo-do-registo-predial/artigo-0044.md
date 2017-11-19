@@ -14,11 +14,27 @@ e) (Revogada);
 
 f) (Revogada);
 
+g) Sempre que esteja em causa o pagamento de uma quantia, a indicação do momento em que tal ocorre e do meio de pagamento utilizado.
+
 2 - O documento comprovativo do teor da inscrição matricial deve ter sido emitido com antecedência não superior a um ano.
 
 3 — Se o prédio não estiver descrito, deve ser comprovada essa circunstância por certidão passada pela conservatória com antecedência não superior a três meses.
 
 4 — Da certidão dos actos referidos no n.o 1, passada para fins de registo, devem constar todos os elementos aí previstos.
+
+5 - Para o cumprimento do disposto na alínea g) do n.º 1, caso o pagamento ocorra antes ou no momento da celebração do ato, deve ser consignado no instrumento:
+
+a) Tratando-se de pagamento em numerário, a moeda utilizada;
+
+b) Tratando-se de pagamento por cheque, o seu número e a entidade sacada;
+
+c) Tratando-se de pagamento através da realização de uma transferência de fundos:
+
+i) A identificação da conta do ordenante e da conta do beneficiário, mediante a menção dos respetivos números e prestadores de serviços de pagamento;
+
+ii) Quando o ordenante ou o beneficiário não realize a transferência por intermédio de uma conta de pagamento, mediante a menção do identificador único da transação ou do número do instrumento de pagamento utilizado e do respetivo emitente.»
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 125/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/125-2013-499550), em vigor a partir de 2013-09-01
 
