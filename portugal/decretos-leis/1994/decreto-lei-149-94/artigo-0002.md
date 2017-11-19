@@ -8,6 +8,8 @@ b) A modificação de algum ou alguns dos elementos constantes do acto constitut
 
 c) A extinção.
 
-2 - O registo do acto constitutivo deve ser pedido no prazo de seis meses a contar da data da assinatura do instrumento de constituição.
+2 - O registo dos factos previstos no número anterior deve ser pedido no prazo de dois meses, a contar da data em que tiverem sido titulados.
 
-3 - O registo dos factos previstos nas alíneas b) e c) do n.º 1 deve ser pedido no prazo de 90 dias a contar da data em que tiverem sido titulados.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
