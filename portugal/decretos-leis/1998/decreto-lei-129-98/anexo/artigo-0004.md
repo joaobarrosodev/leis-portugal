@@ -20,8 +20,14 @@ h) Empresários individuais que exerçam actividade económica legalmente não q
 
 i) Instrumentos de gestão fiduciária e sucursais financeiras exteriores registados na Zona Franca da Madeira.
 
-2 - O FCPC pode ainda, enquanto for necessário para efeitos fiscais, incluir informação respeitante a quaisquer sujeitos passivos da relação jurídica tributária não abrangidos pelo número fiscal de pessoa singular.
+2 - O FCPC pode ainda incluir informação:
+
+a) De quaisquer sujeitos passivos da relação jurídica tributária não abrangidos pelo número fiscal de pessoa singular, enquanto tal for necessário para efeitos fiscais, incluindo de fundos fiduciários e de outros centros de interesses coletivos sem personalidade jurídica com uma estrutura ou funções similares que não se encontrem integrados no FCPC nos termos do número anterior;
+
+b) De qualquer outra entidade sujeita à obrigação de declaração do beneficiário efetivo, nos termos da lei.
 
 3 - (Revogado).
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
 
 > Alterado pelo/a Artigo 26.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, Suplemento n.º 1, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
