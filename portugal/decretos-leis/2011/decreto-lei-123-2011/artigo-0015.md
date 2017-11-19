@@ -26,6 +26,12 @@ j) Prestar serviços a departamentos da área da justiça, a outros departamento
 
 l) Regulamentar, controlar e fiscalizar a actividade notarial e exercer a acção disciplinar sobre os notários, nos termos previstos na lei.
 
+m) Cooperar com entidades congéneres ou outras, nacionais ou estrangeiras, designadamente através da celebração de protocolos, acordos ou outros instrumentos jurídicos de colaboração na sua área de atuação, bem como assegurar a representação em organizações internacionais cuja atividade se desenvolva no âmbito da sua missão;
+
+n) Colaborar com as autoridades competentes na definição e na execução das políticas de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo, bem como assegurar a disponibilização de informação sobre a identificação das pessoas singulares que detêm a propriedade e o controlo de pessoas coletivas e de centros de interesses coletivos sem personalidade jurídica, nos termos previstos na lei.
+
 3 - O IRN, I. P., é dotado apenas de autonomia administrativa.
 
 4 - O IRN, I. P., é dirigido por um conselho directivo, constituído por um presidente, um vice-presidente e um vogal.
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
