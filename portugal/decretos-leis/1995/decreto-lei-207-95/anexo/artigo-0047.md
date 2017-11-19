@@ -16,6 +16,22 @@ d) (Revogada).
 
 4 - O testamento público, a escritura de revogação de testamento e o instrumento de aprovação de testamento cerrado devem conter, como menção especial, a data de nascimento do testador e os nomes completos dos pais.
 
+5 - O instrumento destinado a titular atos sujeitos a registo deve ainda conter, sempre que esteja em causa o pagamento de uma quantia, a indicação do momento em que tal ocorre e do meio de pagamento utilizado.
+
+6 - Para o cumprimento do disposto no número anterior, caso o pagamento ocorra antes ou no momento da celebração do ato, deve ser consignado no instrumento:
+
+a) Tratando-se de pagamento em numerário, a moeda utilizada;
+
+b) Tratando-se de pagamento por cheque, o seu número e a entidade sacada;
+
+c) Tratando-se de pagamento através da realização de uma transferência de fundos:
+
+i) A identificação da conta do ordenante e da conta do beneficiário, mediante a menção dos respetivos números e prestadores de serviços de pagamento;
+
+ii) Quando o ordenante ou o beneficiário não realize a transferência por intermédio de uma conta de pagamento, mediante a menção do identificador único da transação ou do número do instrumento de pagamento utilizado e do respetivo emitente.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
+
 > Alterado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 130/95 - Diário da República n.º 252/1995, Suplemento n.º 2, Série I-A de 1995-10-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/130-1995-515871), em vigor a partir de 1995-10-31
