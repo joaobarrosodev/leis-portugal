@@ -136,6 +136,8 @@
 
 [Artigo 27.º-A — Procedimento especial de transmissão, oneração e registo de imóveis](anexo/artigo-0027-a.md)
 
+[Artigo 27.º-B — Emolumentos do Registo Central do Beneficiário Efetivo](anexo/artigo-0027-b.md)
+
 #### Secção X — Isenções ou reduções emolumentares
 
 [Artigo 28.º — Isenções ou reduções emolumentares](anexo/artigo-0028.md)
