@@ -24,7 +24,7 @@ j) Grau de deficiência;
 
 k) Contactos telefónicos;
 
-l) Correio electrónico.
+l) Correio eletrónico.
 
 2 -O NIF a atribuir automaticamente é considerado igualmente um elemento de identificação do interessado, nos termos do artigo 2.º
 
@@ -51,3 +51,5 @@ h) Número de Identificação Bancária (NIB) ou Número Internacional de Conta 
 i) NIF do substituto tributário.
 
 5 -Os elementos referidos nas alíneas i), k) e l) do n.º 1, bem como nas alíneas c) e h) do número anterior são facultativos.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2013 - Diário da República n.º 31/2013, Série I de 2013-02-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2013-258704), produz efeitos a partir de 2013-02-27

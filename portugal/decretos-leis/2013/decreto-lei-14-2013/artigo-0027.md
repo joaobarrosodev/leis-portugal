@@ -1,6 +1,6 @@
 ###### Artigo 27.º — Inscrição oficiosa
 
-1 -Sem prejuízo da infracção que ao caso couber, a AT procede fundamentadamente à inscrição oficiosa, para efeitos de atribuição de NIF, designadamente, nas seguintes situações:
+1- Sem prejuízo da infração que ao caso couber, a AT procede fundamentadamente à inscrição oficiosa, para efeitos de atribuição de NIF, designadamente, nas seguintes situações:
 
 a) O contribuinte não proceda à respetiva inscrição, estando para isso obrigado a fazê-lo nos termos do artigo 3.º;
 
@@ -13,3 +13,5 @@ d) As entidades sejam não residentes no território nacional, mas possuam sede 
 2 -Nas situações previstas nas alíneas a) e c) do número anterior, a AT comunica ao contribuinte, por escrito, a respetiva inscrição.
 
 3 -Após a inscrição, e se aplicável em conformidade com o disposto no capítulo II, é emitido cartão de contribuinte.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2013 - Diário da República n.º 31/2013, Série I de 2013-02-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2013-258704), produz efeitos a partir de 2013-02-27

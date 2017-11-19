@@ -92,7 +92,7 @@
 
 ### Capítulo I — Do Registo
 
-[Artigo 33.º — Atos praticados perante ou pela Administração Tributária e Aduaneira](artigo-0033.md)
+[Artigo 33.º — Atos praticados perante ou pela Autoridade Tributária e Aduaneira](artigo-0033.md)
 
 [Artigo 34.º — Eficácia da comunicação dos factos sujeitos a registo](artigo-0034.md)
 
@@ -121,3 +121,5 @@
 [Artigo 44.º — Norma revogatória](artigo-0044.md)
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
+
+[Assinatura](assinatura.md)

@@ -8,10 +8,12 @@ a) Receção, instrução e execução dos pedidos de atribuição do NIF;
 
 b) Receção, instrução e execução dos pedidos de atualização dos elementos constantes do registo;
 
-c) Execução do cancelamento (e suspensão) do registo;
+c) Execução do cancelamento e suspensão do registo;
 
 d) Personalização do cartão de contribuinte;
 
 e) Cooperação entre entidades competentes, quando legalmente permitido.
 
 3 -A recolha e o tratamento dos dados necessários às operações referidas no número anterior, com exceção da alínea d), só podem ser efetuados por entidades ou serviços da Administração Pública e respetivos trabalhadores em funções públicas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2013 - Diário da República n.º 31/2013, Série I de 2013-02-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2013-258704), produz efeitos a partir de 2013-02-27

@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Elementos identificativos
 
-1 -Para efeitos de atribuição de NIF às entidades previstas nas alíneas b) e c) do n.º 2 do artigo 11.º e, quando aplicável, são declarados e devidamente recolhidos pela AT os seguintes elementos identificativos:
+1- Para efeitos de atribuição de NIF às entidades previstas nas alíneas b) e c) do n.º 2 do artigo 11.º, são declarados e devidamente recolhidos pela AT os seguintes elementos identificativos, quando aplicável:
 
 a) Denominação social;
 
@@ -14,7 +14,7 @@ e) NIF do representante legal;
 
 f) Contactos telefónicos;
 
-g) Correio electrónico.
+g) Correio eletrónico.
 
 2 -São declarados pelo substituto tributário, para efeitos da alínea a) do n.º 2 do artigo 11.º, os seguintes elementos identificativos, quando aplicável:
 
@@ -29,3 +29,5 @@ d) Número de Identificação Bancária (NIB) ou Número Internacional de Conta 
 e) NIF do substituto tributário.
 
 3 -Sempre que o NIF corresponda ao NIPC atribuído pelo RNPC, os elementos identificativos são transmitidos por esta entidade à AT, por meio de transmissão eletrónica de dados.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2013 - Diário da República n.º 31/2013, Série I de 2013-02-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2013-258704), produz efeitos a partir de 2013-02-27
