@@ -21,3 +21,7 @@ g) Realizar e promover a investigação técnica e científica no domínio tribu
 h) Informar os contribuintes e os operadores económicos sobre as respectivas obrigações fiscais e aduaneiras e apoiá-los no cumprimento das mesmas;
 
 i) Assegurar o licenciamento do comércio externo dos produtos tipificados em legislação especial e gerir os regimes restritivos do respectivo comércio externo.
+
+j) Colaborar com as autoridades competentes na definição e na execução das políticas de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo, bem como assegurar a disponibilização de informação sobre a identificação das pessoas singulares que detêm a propriedade e o controlo de pessoas coletivas e de centros de interesses coletivos sem personalidade jurídica, nos termos previstos na lei.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
