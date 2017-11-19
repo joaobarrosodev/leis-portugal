@@ -14,6 +14,8 @@ e) A prestação de informação relativa a dados contabilísticos anuais para f
 
 f) A prestação de informação de natureza estatística à Direção-Geral das Atividades Económicas (DGAE), para os efeitos previstos no regime jurídico de acesso e exercício de atividades de comércio, serviços e restauração, aprovado em anexo ao Decreto-Lei n.º 10/2015, de 16 de janeiro.
 
+g) A confirmação da informação sobre o beneficiário efetivo, nos termos previstos em legislação especial.
+
 2 - Com a entrega da IES, devem ser igualmente apresentadas as seguintes declarações:
 
 a) A declaração anual de informação contabilística e fiscal prevista no n.º 1 do artigo 113.º do CIRS, quando respeite a pessoas singulares que não sejam titulares de estabelecimentos individuais de responsabilidade limitada;
@@ -25,5 +27,7 @@ c) A declaração anual prevista nos n.os 1 e 2 do artigo 52.º do Código do Im
 3 - As obrigações legais previstas no n.º 1 do artigo 2.º são exclusivamente cumpridas através da entrega da IES.
 
 4 - As entidades obrigadas ao cumprimento das obrigações legais referidas nos números anteriores são determinadas pela legislação respectiva.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 10/2015 - Diário da República n.º 11/2015, Série I de 2015-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2015-66229856), em vigor a partir de 2015-03-01
