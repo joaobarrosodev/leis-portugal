@@ -47,3 +47,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-02-13 | REGULAMENTO (UE) 2017/110 |
 | 2017-05-17 | REGULAMENTO DE EXECUÇÃO (UE) 2017/736 |
 | 2017-07-01 | REGULAMENTO (UE) 2017/893 DA COMISSÃO de 24 de maio de 2017 |
+| 2017-11-20 | REGULAMENTO (UE) 2017/1972 |

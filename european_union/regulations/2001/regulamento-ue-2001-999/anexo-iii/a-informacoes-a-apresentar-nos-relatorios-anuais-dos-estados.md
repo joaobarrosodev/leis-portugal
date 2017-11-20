@@ -12,6 +12,28 @@
 
 6. Repartição geográfica, incluindo país de origem, se diferente do país de notificação, dos casos positivos de EEB e tremor epizoótico. Para cada caso de EET em bovinos, ovinos e caprinos deve ser indicado o ano e, sempre que possível, o mês do nascimento. Os casos de EET considerados atípicos devem ser indicados. Para os casos de tremor epizoótico, farão objeto de relatório, quando adequado, os resultados das análises moleculares primária e secundária referidas no anexo X, capítulo C, ponto 3.2, alínea c).
 
-7. Em animais que não bovinos, ovinos e caprinos, número de amostras e de casos de EET confirmados, por espécie.
+7. Em animais que não bovinos, ovinos e caprinos, bem como em cervídeos, com exceção dos abrangidos pelo programa trienal de vigilância da doença emaciante crónica referido no capítulo A, parte III, A, do presente anexo, o número de amostras e de casos confirmados de EET, por espécie.
 
 8. Genótipo e, sempre que possível, raça dos ovinos com resultados positivos às EET e objeto de amostragem em conformidade com o disposto no capítulo A, parte II, ponto 8.1, ou em conformidade com o disposto no capítulo A, parte II, ponto 8.2.
+
+9. Para os Estados-Membros abrangidos pelo programa trienal de vigilância da doença emaciante crónica referido no capítulo A, parte III, A, do presente anexo, o relatório anual para os anos de 2018, 2019 e 2020 deve incluir:
+
+a) o número de amostras de cervídeos submetidas a testes, por grupo-alvo, de acordo com os seguintes critérios:
+
+— identificador da unidade amostral primária (UAP),
+
+— espécie,
+
+— sistema de gestão: criação, em cativeiro, selvagem ou semidomesticado,
+
+— grupo-alvo,
+
+— sexo.
+
+b) os resultados dos testes rápidos e de confirmação (número de resultados positivos e negativos) e, quando aplicável, dos exames de caracterização de isolados, o tecido recolhido, bem como o teste rápido e a técnica de confirmação utilizados;
+
+c) a localização geográfica, incluindo o país de origem dos casos positivos de EET, se diferente do Estado-Membro declarante;
+
+d) o genótipo e a espécie de cada cervídeo que tenha tido resultados positivos no teste às EET;
+
+e) quando testado, o genótipo dos cervídeos testados e que tenham tido resultados negativos no teste às EET.
