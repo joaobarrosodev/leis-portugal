@@ -1,4 +1,4 @@
-### 8. Faixa costeira da croácia [(27)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0029)
+### 8. Faixa costeira da croácia [()](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0012)
 
 | Zona geográfica | Estado-Membro | Espécies | Volume ou características especiais |
 | --- | --- | --- | --- |

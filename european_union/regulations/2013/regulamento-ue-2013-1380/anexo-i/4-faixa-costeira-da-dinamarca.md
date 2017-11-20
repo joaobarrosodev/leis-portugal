@@ -51,6 +51,6 @@
 | Badejo | Ilimitado |  |  |
 | Sarda | Ilimitado |  |  |
 | Skagerrak (4 a 12 milhas) | Suécia | Todas | Ilimitado |
-| Kattegat (3 a 12 milhas [(^1^)](http://publications.europa.eu/resource/cellar/65394081-0736-49c1-b819-0f9269e8ae15.0015.02/DOC_1#E0028)) | Suécia | Todas | Ilimitado |
+| Kattegat (3 a 12 milhas [(^1^)](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0011)) | Suécia | Todas | Ilimitado |
 | Mar Báltico (3 a 12 milhas) | Suécia | Todas | Ilimitado |
 | (^1^)Medidas a partir da linha de costa. |  |  |  |

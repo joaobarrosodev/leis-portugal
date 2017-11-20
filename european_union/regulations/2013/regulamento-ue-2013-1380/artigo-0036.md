@@ -22,6 +22,6 @@ A União deve adotar medidas adequadas em relação aos países terceiros que pe
 
 3. Os Estados-Membros devem adotar as medidas adequadas para assegurar o controlo, a inspeção e a execução das atividades realizadas no âmbito da Política Comum das Pescas, incluindo o estabelecimento de sanções efetivas, proporcionadas e dissuasivas.
 
-5. Em derrogação ao n.º 1, até 31 de dezembro de 2021, a França fica isenta da obrigação de incluir no seu registo de navios de pesca da União os navios com menos de 10 metros de comprimento de fora a fora e que operam a partir de Maiote.
+4. Em derrogação ao n.º 1, até 31 de dezembro de 2021, a França fica isenta da obrigação de incluir no seu registo de navios de pesca da União os navios com menos de 10 metros de comprimento de fora a fora e que operam a partir de Maiote.
 
-6. Até 31 de dezembro de 2021, a França deve manter um registo provisório dos navios de pesca com menos de 10 metros de comprimento de fora a fora e que operam a partir de Maiote. Esse registo deve incluir pelo menos o nome, comprimento de fora a fora e código de identificação de cada navio. Os navios registados no registo provisório são considerados navios registados em Maiote.
+5. Até 31 de dezembro de 2021, a França deve manter um registo provisório dos navios de pesca com menos de 10 metros de comprimento de fora a fora e que operam a partir de Maiote. Esse registo deve incluir pelo menos o nome, comprimento de fora a fora e código de identificação de cada navio. Os navios registados no registo provisório são considerados navios registados em Maiote.
