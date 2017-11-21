@@ -5,3 +5,5 @@ As faltas de entrada no estabelecimento prisional do condenado em prisão por di
 TÍTULO III
 
 Reclusos estrangeiros
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21

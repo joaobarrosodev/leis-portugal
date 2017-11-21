@@ -10,9 +10,27 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo REGULAMENTO GERAL DOS ESTABELECIMENTOS PRISIONAIS](anexo-regulamento-geral-dos-estabelecimentos-prisionais/anexo.md)
 
 ## Parte I — Aplicação
+
+[Artigo 1.º — Âmbito de aplicação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0001.md)
+
+## Parte II — Regime comum
+
+## Título I — Âmbito
+
+[Artigo 2.º — Regime comum](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0002.md)
+
+## Título II — Ingresso, afectação, transferências e libertação
+
+### Capítulo I — Ingresso no estabelecimento prisional
+
+#### Secção I — Procedimentos de ingresso
+
+[Artigo 3.º — Ingresso inicial](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0003.md)
 
 [Artigo 4.º — Registo do ingresso](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0004.md)
 
@@ -38,13 +56,19 @@
 
 [Artigo 15.º — Cartões de identificação e de utente](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0015.md)
 
+#### Secção II — Processo individual
+
 [Artigo 16.º — Processo individual único](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0016.md)
 
 [Artigo 17.º — Acesso a documentos para fins de investigação académica](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0017.md)
 
+#### Secção III — Alojamento e avaliação inicial
+
 [Artigo 18.º — Alojamento no sector de admissão](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0018.md)
 
 [Artigo 19.º — Avaliação inicial](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0019.md)
+
+### Capítulo II — Afectação e transferências
 
 [Artigo 20.º — Afectação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0020.md)
 
@@ -64,6 +88,8 @@
 
 [Artigo 28.º — Medicação em situação de transferência](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0028.md)
 
+### Capítulo III — Libertação
+
 [Artigo 29.º — Ordem de libertação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0029.md)
 
 [Artigo 30.º — Determinação do momento da libertação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0030.md)
@@ -73,6 +99,10 @@
 [Artigo 32.º — Entrega de objectos, documentos e valores](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0032.md)
 
 [Artigo 33.º — Libertação fora do estabelecimento prisional](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0033.md)
+
+## Título III — Alojamento, objectos pessoais, vestuário, higiene pessoal, roupa de cama, alimentação e cantinas
+
+### Capítulo I — Alojamento e objectos pessoais
 
 [Artigo 34.º — Alojamento](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0034.md)
 
@@ -90,11 +120,15 @@
 
 [Artigo 41.º — Tabaco](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0041.md)
 
+### Capítulo II — Vestuário, higiene pessoal e roupa de cama
+
 [Artigo 42.º — Vestuário e calçado](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0042.md)
 
 [Artigo 43.º — Higiene pessoal](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0043.md)
 
 [Artigo 44.º — Roupa de cama e de banho](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0044.md)
+
+### Capítulo III — Alimentação
 
 [Artigo 45.º — Alimentação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0045.md)
 
@@ -111,6 +145,8 @@
 [Artigo 51.º — Serviço de venda directa](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0051.md)
 
 [Artigo 52.º — Gestão dos serviços de cantina e de venda directa](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0052.md)
+
+## Título IV — Prestação de cuidados de saúde
 
 [Artigo 53.º — Avaliação clínica inicial](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0053.md)
 
@@ -140,6 +176,10 @@
 
 [Artigo 66.º — Acompanhamento de greve de fome](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0066.md)
 
+## Título V — Tratamento prisional
+
+### Capítulo I — Avaliação e programação do tratamento prisional
+
 [Artigo 67.º — Avaliação do recluso](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0067.md)
 
 [Artigo 68.º — Programação do tratamento prisional](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0068.md)
@@ -147,6 +187,8 @@
 [Artigo 69.º — Plano individual de readaptação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0069.md)
 
 [Artigo 70.º — Aprovação e homologação do plano individual de readaptação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0070.md)
+
+### Capítulo II — Ensino e formação profissional
 
 [Artigo 71.º — Organização do ensino](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0071.md)
 
@@ -159,6 +201,8 @@
 [Artigo 75.º — Acesso à formação profissional](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0075.md)
 
 [Artigo 76.º — Frequência de acção de formação profissional](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0076.md)
+
+### Capítulo III — Trabalho e actividade ocupacional
 
 [Artigo 77.º — Âmbito de aplicação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0077.md)
 
@@ -188,9 +232,13 @@
 
 [Artigo 90.º — Remunerações e outras receitas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0090.md)
 
+### Capítulo IV — Programas
+
 [Artigo 91.º — Tipos de programas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0091.md)
 
 [Artigo 92.º — Condições](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0092.md)
+
+### Capítulo V — Actividades sócio-culturais e desportivas
 
 [Artigo 93.º — Actividades culturais e recreativas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0093.md)
 
@@ -199,6 +247,8 @@
 [Artigo 95.º — Actividade desportiva](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0095.md)
 
 [Artigo 96.º — Acesso à actividade desportiva organizada](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0096.md)
+
+## Título VI — Apoio social e económico
 
 [Artigo 97.º — Acompanhamento pelo estabelecimento prisional](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0097.md)
 
@@ -210,6 +260,12 @@
 
 [Artigo 101.º — Assistência espiritual e religiosa](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0101.md)
 
+## Título VII — Contactos com o exterior
+
+### Capítulo I — Comunicação com advogado, solicitador, notário ou conservador
+
+#### Secção I — Comunicação com advogado
+
 [Artigo 102.º — Direito de comunicação com advogado](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0102.md)
 
 [Artigo 103.º — Horário](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0103.md)
@@ -218,7 +274,13 @@
 
 [Artigo 105.º — Telemóveis, computadores e outros equipamentos](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0105.md)
 
+#### Secção II — Visitas de solicitadores, notários e conservadores
+
 [Artigo 106.º — Visitas de solicitadores, notários e conservadores](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0106.md)
+
+### Capítulo II — Visitas
+
+#### Secção I — Visitas pessoais
 
 [Artigo 107.º — 1.ª visita](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0107.md)
 
@@ -242,9 +304,13 @@
 
 [Artigo 117.º — Visitas por videoconferência](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0117.md)
 
+#### Secção II — Não autorização e proibição de visita
+
 [Artigo 118.º — Não autorização de visita](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0118.md)
 
 [Artigo 119.º — Proibição de visitas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0119.md)
+
+#### Secção III — Visitas íntimas
 
 [Artigo 120.º — Requisitos](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0120.md)
 
@@ -256,7 +322,11 @@
 
 [Artigo 124.º — Suspensão, revogação e cessação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0124.md)
 
+#### Secção IV — Visitas aos estabelecimentos prisionais
+
 [Artigo 125.º — Visitas aos estabelecimentos prisionais](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0125.md)
+
+### Capítulo III — Correspondência
 
 [Artigo 126.º — Envio e recepção de correspondência](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0126.md)
 
@@ -270,6 +340,8 @@
 
 [Artigo 131.º — Controlo e retenção da correspondência e encomendas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0131.md)
 
+### Capítulo IV — Contactos telefónicos e outros meios de comunicação
+
 [Artigo 132.º — Comunicações telefónicas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0132.md)
 
 [Artigo 133.º — Identificação dos destinatários](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0133.md)
@@ -281,6 +353,8 @@
 [Artigo 136.º — Outros meios de comunicação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0136.md)
 
 [Artigo 137.º — Contactos com órgãos de comunicação social](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0137.md)
+
+### Capítulo V — Licenças de saída do estabelecimento prisional
 
 [Artigo 138.º — Licenças de saída jurisdicionais](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0138.md)
 
@@ -300,6 +374,10 @@
 
 [Artigo 146.º — Incumprimento das licenças de saída administrativas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0146.md)
 
+## Título VIII — Ordem e segurança
+
+### Capítulo I — Meios comuns de segurança
+
 [Artigo 147.º — Meios comuns de segurança](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0147.md)
 
 [Artigo 148.º — Observação de reclusos](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0148.md)
@@ -318,6 +396,8 @@
 
 [Artigo 155.º — Videovigilância](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0155.md)
 
+### Capítulo II — Meios especiais de segurança
+
 [Artigo 156.º — Apreensão temporária de objectos](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0156.md)
 
 [Artigo 157.º — Observação durante o período nocturno](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0157.md)
@@ -329,6 +409,10 @@
 [Artigo 160.º — Cela de separação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0160.md)
 
 [Artigo 161.º — Quarto de segurança](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0161.md)
+
+## Título IX — Procedimento disciplinar
+
+#### Secção I — Procedimento
 
 [Artigo 162.º — Notícia da infracção](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0162.md)
 
@@ -352,6 +436,8 @@
 
 [Artigo 172.º — Registo](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0172.md)
 
+#### Secção II — Execução das medidas de permanência obrigatória no alojamento e de internamento em cela disciplinar
+
 [Artigo 173.º — Permanência obrigatória no alojamento](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0173.md)
 
 [Artigo 174.º — Internamento em cela disciplinar](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0174.md)
@@ -359,6 +445,8 @@
 [Artigo 175.º — Assistência médica](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0175.md)
 
 [Artigo 176.º — Características e equipamento da cela disciplinar](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0176.md)
+
+## Título X — Execução das medidas de permanência obrigatória no alojamento e de internamento em cela disciplinar
 
 [Artigo 177.º — Exercício do direito de reclamação, petição, queixa e exposição](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0177.md)
 
@@ -454,6 +542,8 @@
 
 ## Parte V — Regras especiais
 
+## Título I — Prisão preventiva
+
 [Artigo 221.º — Âmbito](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0221.md)
 
 [Artigo 222.º — Visitas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0222.md)
@@ -464,11 +554,17 @@
 
 [Artigo 225.º — Licenças de saída especiais](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0225.md)
 
+## Título II — Prisão por dias livres e regime de semidetenção
+
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
+
 [Artigo 226.º — Ingresso](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0226.md)
 
 [Artigo 227.º — Execução](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0227.md)
 
 [Artigo 228.º — Faltas e incumprimentos](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0228.md)
+
+## Título III — Reclusos estrangeiros
 
 [Artigo 229.º — Âmbito](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0229.md)
 
@@ -486,6 +582,8 @@
 
 [Artigo 236.º — Libertação de recluso estrangeiro com pena acessória de expulsão](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0236.md)
 
+## Título IV — Mulheres
+
 [Artigo 237.º — Âmbito](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0237.md)
 
 [Artigo 238.º — Higiene pessoal](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0238.md)
@@ -497,6 +595,8 @@
 [Artigo 241.º — Execução de medidas disciplinares de permanência no alojamento e de internamento em cela disciplinar](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0241.md)
 
 [Artigo 242.º — Libertação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0242.md)
+
+## Título V — Reclusos com filhos menores
 
 [Artigo 243.º — Âmbito](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0243.md)
 
@@ -515,6 +615,8 @@
 [Artigo 250.º — Visitas](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0250.md)
 
 [Artigo 251.º — Diligências ao exterior](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0251.md)
+
+## Título VI — Medida de segurança de internamento e internamento de imputável portador de anomalia psíquica
 
 [Artigo 252.º — Âmbito](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0252.md)
 
