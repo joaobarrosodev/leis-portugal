@@ -11,3 +11,7 @@
 5 - As pessoas referidas no número anterior prestam o seu consentimento aos serviços de reinserção social, por simples declaração escrita, a qual deve acompanhar a informação referida no n.º 2 do artigo 7.º, ou ser enviada, posteriormente, ao juiz.
 
 6 - O consentimento do arguido ou condenado é revogável a todo o tempo.
+
+7 - Não se aplica o disposto no n.º 1 se o condenado ou o arguido não possuírem o discernimento necessário para avaliar o sentido e o alcance do consentimento.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21

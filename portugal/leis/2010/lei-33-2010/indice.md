@@ -48,7 +48,9 @@
 
 [Artigo 19.º — Execução](artigo-0019.md)
 
-[Artigo 20.º — Regime de progressividade da execução](artigo-0020.md)
+[Artigo 20.º — Individualização da execução](artigo-0020.md)
+
+[Artigo 20.º-A — Apoio social e económico](artigo-0020-a.md)
 
 [Artigo 21.º — Relatórios periódicos](artigo-0021.md)
 
@@ -60,7 +62,7 @@
 
 [Artigo 23.º — Execução](artigo-0023.md)
 
-[Artigo 24.º — Aplicação do regime de progressividade da execução](artigo-0024.md)
+[Artigo 24.º — Regime de progressividade da execução](artigo-0024.md)
 
 [Artigo 25.º — Relatórios periódicos](artigo-0025.md)
 
@@ -71,6 +73,14 @@
 [Artigo 27.º — Comunicações](artigo-0027.md)
 
 [Artigo 28.º — Relatórios periódicos](artigo-0028.md)
+
+#### Secção VI — Obrigação de permanência na habitação por crime de incêndio florestal
+
+> Aditado pelo/a Artigo 10.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373)
+
+[Artigo 28.º-A — Execução](artigo-0028-a.md)
+
+[Artigo 28.º-B — Ausências do local de vigilância eletrónica](artigo-0028-b.md)
 
 ### Capítulo III — Do tratamento dos dados da vigilância electrónica
 
@@ -95,3 +105,5 @@
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)

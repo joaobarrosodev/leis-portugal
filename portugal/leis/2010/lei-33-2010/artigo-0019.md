@@ -1,5 +1,7 @@
 ###### Artigo 19.º — Execução
 
-1 - Para aplicação da pena referida na alínea b) do artigo 1.º, o tribunal solicita aos serviços de reinserção social a informação prévia prevista no n.º 2 do artigo 7.º, a elaborar no prazo de cinco dias úteis.
+1 - Se do processo não resultar a informação necessária para a execução da pena de prisão em regime de permanência na habitação, referida na alínea b) do artigo 1.º, o tribunal solícita aos serviços de reinserção social a informação prévia prevista no n.º 2 do artigo 7.º, a elaborar no prazo de sete dias úteis.
 
-2 - O tribunal notifica os serviços de reinserção social da sentença transitada em julgado que aplicar a pena referida no número anterior, devendo estes serviços proceder à instalação dos equipamentos de vigilância electrónica no prazo máximo de quarenta e oito horas.
+2 - O tribunal notifica os serviços de reinserção social da sentença transitada em julgado que decida a execução da pena de prisão em regime de permanência na habitação, devendo estes serviços proceder à instalação dos equipamentos de vigilância eletrónica no prazo máximo de quarenta e oito horas.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
