@@ -1,5 +1,7 @@
 ###### Artigo 155.º — Formas de processo
 
-1 - Para além dos previstos em lei avulsa, existem as seguintes formas de processo: internamento, homologação, liberdade condicional, licença de saída jurisdicional, verificação da legalidade, impugnação, modificação da execução da pena de prisão, indulto e cancelamento provisório do registo criminal.
+1 - Para além dos previstos em lei avulsa, existem as seguintes formas de processo: internamento, homologação, liberdade condicional, licença de saída jurisdicional, verificação da legalidade, impugnação, modificação da execução da pena de prisão, regime de permanência na habitação, indulto e cancelamento provisório do registo criminal.
 
 2 - A todos os casos a que não corresponda uma forma de processo referida no número anterior aplica-se o processo supletivo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21

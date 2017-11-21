@@ -15,3 +15,5 @@ b) Se houver incumprimento de condições a que tenha sido subordinado.
 a) Comunicado ao condenado e ao Ministério Público;
 
 b) Comunicado aos respectivos processos de condenação e aos serviços de identificação criminal através de boletim do registo criminal.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373)

@@ -11,3 +11,5 @@
 a) Notificar o requerente para, em prazo a fixar, completar o pedido ou juntar documentos em falta;
 
 b) Ordenar a produção dos meios de prova oferecidos pelo requerente e os demais que tenha por convenientes para a boa decisão da causa.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373)

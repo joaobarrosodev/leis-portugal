@@ -27,3 +27,5 @@ f) Cômputo da pena, homologado pela autoridade judiciária competente.
 4 - A instrução do processo deve estar concluída no prazo de 90 dias a contar da data de autuação no tribunal de execução das penas.
 
 5 - O prazo referido no número anterior pode, excepcionalmente, ser prorrogado até ao limite de 120 dias se o juiz, oficiosamente ou a requerimento, assim o decidir fundamentadamente.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373)

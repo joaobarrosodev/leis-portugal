@@ -348,6 +348,8 @@
 
 ### Capítulo II — Prisão por dias livres e em regime de semidetenção
 
+> Revogado pelo/a Artigo 13.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
+
 [Artigo 125.º — Execução, faltas e termo do cumprimento](anexo/artigo-0125.md)
 
 ### Capítulo III — Medida de segurança de internamento e internamento de imputável portador de anomalia psíquica
@@ -616,7 +618,21 @@
 
 [Artigo 222.º — Recurso](anexo/artigo-0222.md)
 
-### Capítulo X — Indulto
+### Capítulo X — Regime de permanência na habitação
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
+
+[Artigo 222.º-A — Homologação do plano de reinserção social](anexo/artigo-0222-a.md)
+
+[Artigo 222.º-B — Autorizações de ausência](anexo/artigo-0222-b.md)
+
+[Artigo 222.º-C — Modificação das autorizações de ausência e das regras de conduta](anexo/artigo-0222-c.md)
+
+[Artigo 222.º-D — Incidentes](anexo/artigo-0222-d.md)
+
+### Capítulo XI — Indulto
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
 
 [Artigo 223.º — Legitimidade](anexo/artigo-0223.md)
 
@@ -630,7 +646,9 @@
 
 [Artigo 228.º — Revogação](anexo/artigo-0228.md)
 
-### Capítulo XI — Cancelamento provisório do registo criminal
+### Capítulo XII — Cancelamento provisório do registo criminal
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
 
 [Artigo 229.º — Finalidade do cancelamento e legitimidade](anexo/artigo-0229.md)
 
@@ -642,7 +660,9 @@
 
 [Artigo 233.º — Revogação](anexo/artigo-0233.md)
 
-### Capítulo XII — Processo supletivo
+### Capítulo XIII — Processo supletivo
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373), em vigor a partir de 2017-11-21
 
 [Artigo 234.º — Tramitação](anexo/artigo-0234.md)
 

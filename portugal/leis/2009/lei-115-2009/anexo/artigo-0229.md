@@ -7,3 +7,5 @@
 3 - Na impossibilidade de juntar o documento a que se refere o número anterior, pode ser feita por qualquer outro meio a prova do cumprimento das obrigações de indemnizar, da sua extinção por qualquer meio legal ou da impossibilidade do seu cumprimento.
 
 4 - Com o requerimento podem ser oferecidas testemunhas, até ao máximo de cinco, bem como outros meios de prova da verificação dos pressupostos do cancelamento provisório, previstos na Lei de Identificação Criminal.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 94/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/lei/94-2017-108038373)
