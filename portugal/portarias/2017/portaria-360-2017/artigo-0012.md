@@ -1,0 +1,3 @@
+###### Artigo 12.º — Situações excecionais
+
+Excecionalmente, e devidamente fundamentada, o conselho diretivo do ICNF, I. P., pode, mediante deliberação a publicar no seu sítio da Internet, estabelecer a nível nacional, regional, por bacia hidrográfica ou por massa de água, e por tempo determinado, a obrigatoriedade de devolução ou de não devolução à água de determinadas espécies ou de exemplares com determinadas dimensões, tendo em consideração questões relacionadas com a estrutura e funcionamento dos ecossistemas aquáticos, com a gestão, proteção e conservação das populações piscícolas e com o estado das massas de água.
