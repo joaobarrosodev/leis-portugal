@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - O presente regulamento estabelece as regras aplicáveis ao cofinanciamento, pelo Fundo Europeu de Desenvolvimento Regional (FEDER) e pelo Fundo Social Europeu (FSE), de operações no domínio da competitividade e internacionalização, quer no âmbito do sistema de incentivos às empresas, quer no âmbito do sistema de apoio à modernização e capacitação da Administração Pública, quer no âmbito do sistema de apoio à investigação científica e tecnológica, quer ainda no âmbito do sistema de apoio a ações coletivas, no período de programação 2014-2020.
+1 - O presente regulamento estabelece as regras aplicáveis ao cofinanciamento, pelo Fundo Europeu de Desenvolvimento Regional (FEDER) e pelo Fundo Social Europeu (FSE), de operações no domínio da competitividade e internacionalização, quer no âmbito do sistema de incentivos às empresas, quer no âmbito do sistema de apoio à transformação digital da Administração Pública, quer no âmbito do sistema de apoio à investigação científica e tecnológica, quer ainda no âmbito do sistema de apoio a ações coletivas, no período de programação 2014-2020.
 
 2 - Os programas operacionais financiadores dos sistemas de incentivos e de apoio previstos neste regulamento são:
 
@@ -17,3 +17,5 @@ e) Programa Operacional Regional Alentejo;
 f) Programa Operacional Regional Algarve.
 
 3 - O disposto no presente regulamento tem aplicação em todo o território de Portugal continental.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24

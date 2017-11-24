@@ -40,4 +40,6 @@ iv) Estimular processos de consolidação e transmissão empresarial;
 
 v) Reduzir assimetrias de informação ao nível empresarial, facilitar escolhas estratégicas e estimular o diagnóstico precoce;
 
-f) A componente formação associada às tipologias de operações definidas nas alíneas anteriores enquadra-se na prioridade de investimento 8.5"Adaptação à mudança dos trabalhadores, das empresas e dos empresários" do objetivo temático 8.
+f) Para além das tipologias de operações referidas, podem ainda ser apoiadas operações enquadradas na prioridade de investimento 8.5 do objetivo temático 8.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24

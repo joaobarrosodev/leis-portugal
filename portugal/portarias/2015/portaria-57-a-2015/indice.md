@@ -180,7 +180,9 @@
 
 [Artigo 80.º — Enquadramento europeu de auxílios de Estado](anexo/artigo-0080.md)
 
-## Parte III — Sistema de apoio à modernização e capacitação da Administração Pública
+## Parte III — Sistema de apoio à transformação digital da Administração Pública
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
 
 [Artigo 81.º — Objeto](anexo/artigo-0081.md)
 

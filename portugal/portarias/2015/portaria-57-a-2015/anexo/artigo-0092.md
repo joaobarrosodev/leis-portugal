@@ -1,6 +1,6 @@
 ###### Artigo 92.º — Indicadores de resultado
 
-1- As operações a financiar no sistema de apoios à modernização e capacitação da Administração Pública devem contribuir para os seguintes indicadores de resultado dos PO:
+1 - As operações a financiar no sistema de apoio à transformação digital da Administração Pública devem contribuir para os seguintes indicadores de resultado dos PO:
 
 a) Prioridade de investimento 2.3 - percentagem de indivíduos com idade entre 16 e 74 anos que preencheram e enviaram pela Internet impressos ou formulários oficiais nos últimos 12 meses face ao total de indivíduos;
 
@@ -13,3 +13,5 @@ d) Prioridade de investimento 11.1 - percentagem de trabalhadores em funções p
 2- Os avisos para apresentação de candidaturas, por concurso ou por convite, devem definir os resultados a contratualizar com os beneficiários com base nos indicadores de resultados mencionados no número anterior, ou outros que tenham contributo indireto para o alcance dos mesmos, considerando o nível das tipologias de ação e respetivas operações.
 
 3- Os resultados a obter pelas operações decorrentes do disposto no número anterior, para além de ponderados no âmbito do processo de seleção das operações, são tidos em consideração para efeitos de aplicação do artigo 99.º, nos termos a definir nos avisos para apresentação de candidaturas, bem como no processo de avaliação de candidaturas subsequentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24

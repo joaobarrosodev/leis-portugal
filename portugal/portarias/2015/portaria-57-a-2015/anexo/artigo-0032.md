@@ -64,4 +64,8 @@ c) Resultarem de aquisições a entidades acreditadas para a prestação do serv
 
 9- Os custos elegíveis apresentados nos pedidos de pagamento do beneficiário, assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto para as despesas que integram a alínea d) do n.º 1 do presente artigo, às quais pode ser aplicada a modalidade de custos simplificados, a definir em orientação técnica pelas autoridades de gestão.
 
+10 - Quando estejam em causa investimentos iniciais inseridos em regiões afetadas por calamidades naturais, os custos salariais previstos no n.º 6 podem reportar-se à criação de postos de trabalho cujos níveis de qualificação sejam adequados ao investimento inicial em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

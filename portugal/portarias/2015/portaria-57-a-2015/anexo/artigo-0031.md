@@ -8,7 +8,7 @@ i) 10 pontos percentuais (p. p.) a atribuir a médias empresas, independentement
 
 ii) 20 p. p. a atribuir a micro e pequenas empresas, em projetos com despesa elegível inferior a 5 milhões de euros;
 
-b) Majoração «territórios de baixa densidade»: 10 p.p. a atribuir a projetos localizados em territórios de baixa densidade;
+b) Majoração 'territorial': 10 p.p. a atribuir a projetos localizados em territórios de baixa densidade ou afetados por calamidades naturais;
 
 c) (Revogada.)
 
@@ -20,7 +20,7 @@ f) Majoração «sustentabilidade»: 10 p.p. a atribuir a projetos que demonstre
 
 g) Majoração «execução do investimento»: até 10 p.p. a atribuir a projetos que cumpram ou antecipem o plano de execução dos investimentos aprovado em candidatura nas condições a definir por deliberação da CIC Portugal 2020.
 
-2- Para efeitos de atribuição da majoração referida na anterior alínea b) do número anterior, os territórios de baixa densidade são definidos em aviso para apresentação de abertura de candidatura.
+2 - Para efeitos de atribuição da majoração referida na alínea b) do número anterior, os territórios abrangidos são definidos em aviso para apresentação de candidatura.
 
 3- O incentivo atribuído por projeto não pode exceder as taxas máximas, expressas em equivalente de subvenção bruta (ESB) conforme mapa de auxílios com finalidade regional 2014-2020 aprovado pela Comissão Europeia (Auxílio Estatal n.º SA 38571), sendo que o ajustamento, quando necessário, é efetuado na taxa máxima de isenção de reembolso do incentivo, prevista no n.º 3 do artigo anterior.
 
@@ -37,6 +37,8 @@ a) Em 10 p.p. se a formação for dada a trabalhadores com deficiência ou desfa
 b) Em 10 p.p. se o incentivo for concedido a médias empresas e em 20 p.p. se for concedido a micro e pequenas empresas.
 
 6- O incentivo a conceder, nos projetos no âmbito do vale empreendedorismo, é calculado através da aplicação às despesas elegíveis de uma taxa máxima de 75%.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/142-2017-106901298), em vigor a partir de 2017-04-21
 

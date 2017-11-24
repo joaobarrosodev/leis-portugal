@@ -28,7 +28,7 @@ c) Abranger no mínimo 10 PME, salvo o disposto na alínea seguinte;
 
 d) Abranger no mínimo 5 PME, desde que envolvam atividades diferenciadas e complementares, não existam nem participações cruzadas no capital social, nem sócios, gerentes ou administradores comuns;
 
-e) Identificar na candidatura pelo menos 50% das PME a abranger no projeto conjunto, com o mínimo de 5.
+e) Identificar na candidatura pelo menos 50 % das PME a abranger no projeto conjunto, com o mínimo de 5, exceto no caso dos projetos de Formação-Ação em que não se aplica esta condição.
 
 3- Para além dos critérios referidos nos números anteriores, quando o projeto se inserir numa nova atividade económica o beneficiário tem de demonstrar, na conclusão do mesmo, a existência de volume de negócios associado a essa atividade.
 
@@ -47,6 +47,8 @@ e) Identificar de forma clara, objetiva e prática, o problema a solucionar e de
 f) Demonstrar a natureza incremental e não recorrente da atividade contratada;
 
 g) Corresponder a uma aquisição de serviços a entidade registada enquanto entidades acreditadas, nos termos definidos no artigo 17.º, e evidenciar que no âmbito da aquisição do serviço foi efetuada a consulta a pelo menos duas das entidades acreditadas no domínio de intervenção selecionado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/142-2017-106901298), em vigor a partir de 2017-04-21
 

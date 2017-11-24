@@ -15,3 +15,7 @@ a) Envolver pelo menos dois beneficiários;
 b) Ser nomeado um beneficiário líder, ao qual compete assegurar a coordenação global da operação e a interlocução dos vários beneficiários junto das autoridades de gestão em tudo o que respeite à gestão técnica, administrativa e financeira da operação;
 
 c) Existir um acordo escrito entre as entidades envolvidas, explicitando o âmbito da cooperação, a identificação do beneficiário líder, a responsabilidade conjunta entre as partes, deveres e direitos das partes, e questões inerentes à propriedade final dos bens de equipamento adquiridos ou desenvolvidos no âmbito da execução da operação.
+
+3 - As operações apoiadas pelo FSE têm uma duração máxima de 36 meses, podendo ser prorrogada em casos devidamente justificados e aceites pelas autoridades de gestão, sem prejuízo dos avisos para apresentação de candidaturas poderem definir outro prazo de duração.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24

@@ -60,9 +60,9 @@ b) O cofinanciamento dos investimentos localizados nas regiões de Lisboa e Alga
 
 c) Sempre que existam, num mesmo projeto, investimentos localizados nas regiões de Lisboa ou Algarve e investimentos localizados em regiões menos desenvolvidas, cada componente será financiada, de acordo com o previsto nas anteriores alíneas a) e b).
 
-A.2 - Sistema de apoio à modernização e capacitação da administração pública
+A.2 - Sistema de apoio à transformação digital da administração pública
 
-8 - No que respeita ao sistema de apoio à modernização e capacitação da Administração Pública obedece aos seguintes critérios:
+8 - No que respeita ao sistema de apoio à transformação digital da Administração Pública obedece aos seguintes critérios:
 
 a) No âmbito do programa operacional Competitividade e Internacionalização são financiadas as operações promovidas pela seguinte tipologia de beneficiários:
 
@@ -117,5 +117,7 @@ a) Autoridade de gestão do Programa Operacional Competitividade e Internacional
 b) Autoridade de gestão de cada Programa Operacional Regional, para projetos realizados na respetiva região NUTS II
 
 14 - O cofinanciamento dos investimentos localizados nas regiões NUTS II de Lisboa e Algarve é assegurado pela autoridade de gestão do respetivo Programa Operacional Regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20
