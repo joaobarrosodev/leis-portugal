@@ -92,8 +92,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0bcb2e8c-4a33-4516-9b7c-8bfe9f029517.0015.02/DOC_1#src.E0001)) JO L 30 de 31.1.2002, p. 44.
+> ([^1^](http://publications.europa.eu/resource/cellar/1e2f2029-d7a7-4239-bf3e-6d1bf80e355b.0015.02/DOC_1#src.E0001)) JO L 30 de 31.1.2002, p. 44.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0bcb2e8c-4a33-4516-9b7c-8bfe9f029517.0015.02/DOC_1#src.E0002)) JO L 198 de 22.7.1991, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/1e2f2029-d7a7-4239-bf3e-6d1bf80e355b.0015.02/DOC_1#src.E0002)) JO L 198 de 22.7.1991, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0bcb2e8c-4a33-4516-9b7c-8bfe9f029517.0015.02/DOC_1#src.E0003)) JO L 228 de 1.9.2009, p. 3.
+> ([^3^](http://publications.europa.eu/resource/cellar/1e2f2029-d7a7-4239-bf3e-6d1bf80e355b.0015.02/DOC_1#src.E0003)) JO L 228 de 1.9.2009, p. 3.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/1e2f2029-d7a7-4239-bf3e-6d1bf80e355b.0015.02/DOC_1#src.E0004)) Diretiva 1999/74/CE do Conselho, de 19 de julho de 1999, que estabelece as normas mínimas relativas à protecção das galinhas poedeiras (JO L 203 de 3.8.1999, p. 53).

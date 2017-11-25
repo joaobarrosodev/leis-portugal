@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-05-18 | Regulamento de Execução (UE) n. o 458/2013 |
 | 2013-07-01 | Regulamento (UE) n. o 519/2013 |
 | 2017-07-11 | REGULAMENTO DE EXECUÇÃO (UE) 2017/1185 |
+| 2017-11-25 | REGULAMENTO DELEGADO (UE) 2017/2168 |
