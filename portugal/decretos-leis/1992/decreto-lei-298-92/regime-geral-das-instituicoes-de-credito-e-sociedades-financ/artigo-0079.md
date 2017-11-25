@@ -8,15 +8,19 @@ a) Ao Banco de Portugal, no âmbito das suas atribuições;
 
 b) À Comissão do Mercado de Valores Mobiliários, no âmbito das suas atribuições;
 
-c) Ao Fundo de Garantia de Depósitos, ao Sistema de Indemnização aos Investidores e ao Fundo de Resolução, no âmbito das respetivas atribuições;
+c) À Autoridade de Supervisão de Seguros e Fundos de Pensões, no âmbito das suas atribuições;
 
-d) Às autoridades judiciárias, no âmbito de um processo penal;
+d) Ao Fundo de Garantia de Depósitos, ao Sistema de Indemnização aos Investidores e ao Fundo de Resolução, no âmbito das respetivas atribuições;
 
-e) À administração tributária, no âmbito das suas atribuições;
+e) Às autoridades judiciárias, no âmbito de um processo penal;
 
-f) Quando exista outra disposição legal que expressamente limite o dever de segredo.
+f) À administração tributária, no âmbito das suas atribuições;
+
+g) Quando exista outra disposição legal que expressamente limite o dever de segredo.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2017 - Diário da República n.º 227/2017, Série I de 2017-11-24](https://diariodarepublica.pt/dr/detalhe/lei/109-2017-114248651), em vigor a partir de 2017-11-25
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

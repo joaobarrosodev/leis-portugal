@@ -20,7 +20,9 @@ f) Resultados obtidos, do ponto de vista financeiro ou empresarial, por entidade
 
 g) Insolvência pessoal, independentemente da respetiva qualificação;
 
-h) Ações cíveis, processos administrativos ou processos criminais, bem como quaisquer outras circunstâncias que, atento o caso concreto, possam ter um impacto significativo sobre a solidez financeira da pessoa em causa.
+h) Ações cíveis, processos administrativos ou processos criminais, bem como quaisquer outras circunstâncias que, atento o caso concreto, possam ter um impacto significativo sobre a solidez financeira da pessoa em causa;
+
+i) O currículo profissional e potenciais conflitos de interesse, quando parte do percurso profissional tenha sido realizado em entidade relacionada direta ou indiretamente com a instituição financeira em causa, seja por via de participações financeiras ou de relações comerciais.
 
 4 - No seu juízo valorativo, o Banco de Portugal deve ter em consideração, à luz das finalidades preventivas do presente artigo, além dos factos enunciados no número anterior ou de outros de natureza análoga, toda e qualquer circunstância cujo conhecimento lhe seja legalmente acessível e que, pela gravidade, frequência ou quaisquer outras características atendíveis, permitam fundar um juízo de prognose sobre as garantias que a pessoa em causa oferece em relação a uma gestão sã e prudente da instituição de crédito.
 
@@ -45,5 +47,7 @@ f) Factos praticados na qualidade de administrador, diretor ou gerente de qualqu
 8 - O Banco de Portugal consulta a base de dados de sanções da Autoridade Bancária Europeia para efeitos da avaliação de idoneidade.
 
 9 - Considera-se verificada a idoneidade dos membros dos órgãos de administração e fiscalização das instituições de crédito que se encontrem registados junto da Comissão do Mercado de Valores Mobiliários, da Autoridade de Supervisão de Seguros e Fundos de Pensões ou de autoridades de supervisão da União Europeia, quando esse registo esteja sujeito a exigências de controlo da idoneidade, a menos que factos supervenientes conduzam o Banco de Portugal a pronunciar-se em sentido contrário.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2017 - Diário da República n.º 227/2017, Série I de 2017-11-24](https://diariodarepublica.pt/dr/detalhe/lei/109-2017-114248651), em vigor a partir de 2017-11-25
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

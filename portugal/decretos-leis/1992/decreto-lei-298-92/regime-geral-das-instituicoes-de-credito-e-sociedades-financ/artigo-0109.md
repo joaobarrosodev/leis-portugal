@@ -10,9 +10,11 @@
 
 5 - O disposto no presente artigo não se aplica às operações de concessão de crédito de que sejam beneficiárias instituições de crédito, sociedades financeiras ou sociedades gestoras de participações sociais, que se encontrem incluídas no perímetro de supervisão em base consolidada a que esteja sujeita a instituição de crédito em causa, nem às sociedades gestoras de fundos de pensões, empresas de seguros, corretoras e outras mediadoras de seguros que dominem ou sejam dominadas por qualquer entidade incluída no mesmo perímetro de supervisão.
 
-6 - Os montantes de crédito referidos no presente artigo e no n.º 5 do artigo 85.º serão sempre agregados para efeitos do cômputo dos respectivos limites.
+6 - Os montantes de crédito referidos no presente artigo são sempre agregados para efeitos do cômputo dos respetivos limites.
 
 7 - Os montantes de crédito concedidos, sob qualquer forma ou modalidade, incluindo a prestação de garantias, a pessoa que direta ou indiretamente detenha participação qualificada numa instituição de crédito e a sociedade que essa pessoa direta ou indiretamente domine, e às entidades participadas pela instituição de crédito, são discriminadas no relatório anual da instituição de crédito em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2017 - Diário da República n.º 227/2017, Série I de 2017-11-24](https://diariodarepublica.pt/dr/detalhe/lei/109-2017-114248651), em vigor a partir de 2017-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 118/2015 - Diário da República n.º 169/2015, Série I de 2015-08-31](https://diariodarepublica.pt/dr/detalhe/lei/118-2015-70139954), em vigor a partir de 2015-09-01
 

@@ -18,6 +18,32 @@
 
 9 - A fatura-recibo referida no número anterior designa uma declaração global recapitulativa de todas as comissões e despesas associadas a conta de depósito à ordem, não prejudicando as obrigações de faturação e declarativas previstas na legislação fiscal.
 
+10 - A fatura-recibo prevista no n.º 8 deve conter as seguintes informações:
+
+a) A comissão unitária cobrada por cada serviço e o número de vezes que o serviço foi utilizado durante o período abrangido e, nos casos em que os serviços estejam combinados num pacote, a comissão cobrada pelo pacote, o número de vezes que a comissão correspondente ao pacote de serviços foi cobrada durante o período abrangido e a comissão adicional cobrada por qualquer serviço que ultrapasse a quantidade abrangida pela comissão do pacote, quando existam;
+
+b) O montante total das comissões cobradas durante o período abrangido para cada serviço, cada pacote de serviços prestados e qualquer serviço que ultrapasse a quantidade abrangida pela comissão do pacote;
+
+c) A taxa de juro aplicada à facilidade de descoberto ou à ultrapassagem de crédito associada à conta de pagamento e o montante total dos juros cobrados relativamente ao saldo a descoberto durante o período abrangido, sempre que aplicável;
+
+d) A taxa de juro remuneratória aplicada à conta de pagamento e o montante total dos juros auferidos durante o período abrangido, sempre que aplicável;
+
+e) O montante total das comissões cobradas para todos os serviços prestados durante o período abrangido.
+
+11 - A fatura-recibo prevista no n.º 8 deve, ainda, obedecer às seguintes características:
+
+a) Ter uma apresentação e disposição claras, que facilite a leitura, com carateres de tamanho legível;
+
+b) Adotar o formato de apresentação normalizado e o símbolo comum, estabelecido nas normas técnicas de execução adotadas pela Comissão Europeia;
+
+c) Ser exato, não induzir em erro e encontrar-se expresso na moeda da conta de pagamento ou, se o consumidor e o prestador de serviços de pagamento assim tiverem acordado, noutra moeda;
+
+d) Conter o título «extrato de comissões» no topo da primeira página, junto de um símbolo comum, de forma a permitir a sua distinção de qualquer outra documentação;
+
+e) Ser redigido em português, salvo se o consumidor e o prestador de serviços de pagamento tiverem acordado noutra língua.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 107/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2017-108074436), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 66/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/66-2015-69727377), em vigor a partir de 2015-10-04
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 211-A/2008 - Diário da República n.º 213/2008, 1º Suplemento, Série I de 2008-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/211-a-2008-626446), produz efeitos a partir de 2008-10-12

@@ -1,6 +1,6 @@
 ###### Artigo 81.º — Cooperação com outras entidades
 
-1 - O disposto nos artigos anteriores não obsta, igualmente, a que o Banco de Portugal troque informações com a Comissão do Mercado de Valores Mobiliários, o Instituto de Seguros de Portugal, a Caixa Central do Crédito Agrícola Mútuo, com autoridades, organismos e pessoas que exerçam funções equivalentes às destas entidades em outro Estado membro da Comunidade Europeia e ainda com as seguintes entidades igualmente pertencentes a um Estado membro da Comunidade Europeia:
+1 - O disposto nos artigos anteriores não obsta, igualmente, a que o Banco de Portugal troque informações com a Comissão do Mercado de Valores Mobiliários, a Autoridade de Supervisão de Seguros e Fundos de Pensões, a Caixa Central de Crédito Agrícola Mútuo, o Conselho Nacional de Supervisores Financeiros, com autoridades, organismos e pessoas que exerçam funções equivalentes às destas entidades em outro Estado-Membro da União Europeia e ainda com as seguintes entidades igualmente pertencentes a um Estado-Membro da União Europeia:
 
 a) Organismos encarregados da gestão dos sistemas de garantia de depósitos ou de proteção dos investidores, quanto às informações necessárias ao cumprimento das suas funções;
 
@@ -59,6 +59,8 @@ e) Para efeitos da política monetária e do funcionamento ou supervisão dos si
 f) Para assegurar o funcionamento correto dos sistemas de compensação em caso de incumprimento, ainda que potencial, por parte dos intervenientes nesse mercado.
 
 7 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado-Membro da União Europeia ou de países não membros com o consentimento expresso dessas entidades e, se for o caso, exclusivamente para os efeitos autorizados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2017 - Diário da República n.º 227/2017, Série I de 2017-11-24](https://diariodarepublica.pt/dr/detalhe/lei/109-2017-114248651), em vigor a partir de 2017-11-25
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
