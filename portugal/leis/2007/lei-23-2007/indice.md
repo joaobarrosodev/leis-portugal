@@ -132,6 +132,8 @@
 
 [Artigo 51.º — Visto de curta duração](artigo-0051.md)
 
+[Artigo 51.º-A — Visto de curta duração para trabalho sazonal por período igual ou inferior a 90 dias](artigo-0051-a.md)
+
 [Artigo 52.º — Condições gerais de concessão de vistos de residência, de estada temporária e de curta duração](artigo-0052.md)
 
 [Artigo 53.º — Formalidades prévias à concessão de vistos](artigo-0053.md)
@@ -142,7 +144,21 @@
 
 [Artigo 55.º — Visto de estada temporária no âmbito da transferência de trabalhadores](artigo-0055.md)
 
-[Artigo 56.º — Visto de estada temporária para exercício de actividade profissional subordinada de carácter temporário](artigo-0056.md)
+[Artigo 56.º — Visto de estada temporária para trabalho sazonal por período superior a 90 dias](artigo-0056.md)
+
+[Artigo 56.º-A — Indeferimento do pedido de visto de estada temporária para trabalho sazonal](artigo-0056-a.md)
+
+[Artigo 56.º-B — Cancelamento do visto de curta duração ou do visto de estada temporária para trabalho sazonal](artigo-0056-b.md)
+
+[Artigo 56.º-C — Procedimentos e garantias processuais](artigo-0056-c.md)
+
+[Artigo 56.º-D — Direitos, igualdade de tratamento e alojamento](artigo-0056-d.md)
+
+[Artigo 56.º-E — Inspeções e proteção de trabalhadores sazonais](artigo-0056-e.md)
+
+[Artigo 56.º-F — Sanções](artigo-0056-f.md)
+
+[Artigo 56.º-G — Estatísticas](artigo-0056-g.md)
 
 [Artigo 57.º — Visto de estada temporária para actividade de investigação ou altamente qualificada](artigo-0057.md)
 
@@ -154,13 +170,13 @@
 
 [Artigo 60.º — Visto de residência para exercício de actividade profissional independente ou para imigrantes empreendedores](artigo-0060.md)
 
-[Artigo 61.º — Visto de residência para actividade de investigação ou altamente qualificada](artigo-0061.md)
+[Artigo 61.º — Visto de residência para atividade docente, altamente qualificada ou cultural](artigo-0061.md)
 
 [Artigo 61.º-A — Visto de residência para atividade altamente qualificada exercida por trabalhador subordinado](artigo-0061-a.md)
 
-[Artigo 62.º — Visto de residência para estudo, intercâmbio de estudantes, estágio profissional ou voluntariado](artigo-0062.md)
+[Artigo 62.º — Visto de residência para investigação, estudo, intercâmbio de estudantes do ensino secundário, estágio e voluntariado](artigo-0062.md)
 
-[Artigo 63.º — Visto de residência no âmbito da mobilidade dos estudantes do ensino superior](artigo-0063.md)
+[Artigo 63.º — Mobilidade de estudantes do ensino superior](artigo-0063.md)
 
 [Artigo 64.º — Visto de residência para efeitos de reagrupamento familiar](artigo-0064.md)
 
@@ -183,6 +199,8 @@
 ### Capítulo V — Prorrogação de permanência
 
 [Artigo 71.º — Prorrogação de permanência](artigo-0071.md)
+
+[Artigo 71.º-A — Prorrogação de permanência para trabalho sazonal](artigo-0071-a.md)
 
 [Artigo 72.º — Limites da prorrogação de permanência](artigo-0072.md)
 
@@ -232,9 +250,9 @@
 
 [Artigo 88.º — Autorização de residência para exercício de actividade profissional subordinada](artigo-0088.md)
 
-[Artigo 89.º — Autorização de residência para exercício de actividade profissional independente](artigo-0089.md)
+[Artigo 89.º — Autorização de residência para exercício de atividade profissional independente ou para imigrantes empreendedores](artigo-0089.md)
 
-[Artigo 90.º — Autorização de residência para actividade de investigação ou altamente qualificada](artigo-0090.md)
+[Artigo 90.º — Autorização de residência para atividade de docência, altamente qualificada ou cultural](artigo-0090.md)
 
 ##### Subsecção II — Autorização de residência para atividade de investimento
 
@@ -242,23 +260,37 @@
 
 [Artigo 90.º-A — Autorização de residência para atividade de investimento](artigo-0090-a.md)
 
-##### Subsecção III — Autorização de residência para estudo, estágio profissional não remunerado ou voluntariado
+##### Subsecção III — Autorização de residência para investigação, estudo, estágio profissional ou voluntariado
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08
 
-[Artigo 91.º — Autorização de residência emitida a estudantes do ensino superior](artigo-0091.md)
+[Artigo 91.º — Autorização de residência para estudantes do ensino superior](artigo-0091.md)
 
-[Artigo 92.º — Autorização de residência emitida para estudantes do ensino secundário](artigo-0092.md)
+[Artigo 91.º-A — Mobilidade dos estudantes do ensino superior](artigo-0091-a.md)
 
-[Artigo 93.º — Autorização de residência para estagiários não remunerados](artigo-0093.md)
+[Artigo 91.º-B — Autorização de residência para investigadores](artigo-0091-b.md)
+
+[Artigo 91.º-C — Mobilidade dos investigadores](artigo-0091-c.md)
+
+[Artigo 92.º — Autorização de residência para estudantes](artigo-0092.md)
+
+[Artigo 93.º — Autorização de residência para estagiários](artigo-0093.md)
 
 [Artigo 94.º — Autorização de residência para voluntários](artigo-0094.md)
 
-[Artigo 95.º — Cancelamento e não renovação](artigo-0095.md)
+[Artigo 95.º — Indeferimento e cancelamento](artigo-0095.md)
 
-[Artigo 96.º — Garantias processuais e transparência](artigo-0096.md)
+[Artigo 96.º — Procedimento, acesso à informação e garantias processuais](artigo-0096.md)
 
-[Artigo 97.º — Exercício de actividade profissional subordinada](artigo-0097.md)
+[Artigo 97.º — Exercício de atividade profissional](artigo-0097.md)
+
+[Artigo 97.º-A — Igualdade de tratamento](artigo-0097-a.md)
+
+[Artigo 97.º-B — Ponto de Contacto Nacional](artigo-0097-b.md)
+
+[Artigo 97.º-C — Estatísticas](artigo-0097-c.md)
 
 ##### Subsecção IV — Autorização de residência para reagrupamento familiar
 
@@ -354,7 +386,31 @@
 
 [Artigo 123.º — Regime excepcional](artigo-0123.md)
 
+[Artigo 123.º-A — Regime especial para deslocalização de empresas](artigo-0123-a.md)
+
 [Artigo 124.º — Menores estrangeiros nascidos no País](artigo-0124.md)
+
+##### Subsecção IX — Autorização de residência para trabalhador transferido dentro da empresa 'ICT' e para mobilidade de longo prazo 'ICT móvel
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
+
+[Artigo 124.º-A — Autorização de residência para trabalhador transferido dentro de empresa - 'Autorização de Residência TDE - ICT'](artigo-0124-a.md)
+
+[Artigo 124.º-B — Concessão de autorização de residência para trabalhador transferido dentro da empresa](artigo-0124-b.md)
+
+[Artigo 124.º-C — Indeferimento e cancelamento](artigo-0124-c.md)
+
+[Artigo 124.º-D — Procedimentos, garantias processuais e acesso a informação](artigo-0124-d.md)
+
+[Artigo 124.º-E — Mobilidade dos trabalhadores transferidos dentro da empresa](artigo-0124-e.md)
+
+[Artigo 124.º-F — Direitos do trabalhador transferido dentro da empresa e igualdade de tratamento](artigo-0124-f.md)
+
+[Artigo 124.º-G — Sanções](artigo-0124-g.md)
+
+[Artigo 124.º-H — Ponto de Contacto Nacional](artigo-0124-h.md)
+
+[Artigo 124.º-I — Estatísticas](artigo-0124-i.md)
 
 ### Capítulo VII — Estatuto do residente de longa duração
 
