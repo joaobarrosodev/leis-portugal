@@ -11,3 +11,5 @@ b) Se encontre habilitado a exercer a actividade independente, sempre que aplic�
 a) Tenham efectuado operações de investimento; ou
 
 b) Comprovem possuir meios financeiros disponíveis em Portugal, incluindo os decorrentes de financiamento obtido junto de instituição financeira em Portugal, e demonstrem, por qualquer meio, a intenção de proceder a uma operação de investimento em território português.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26

@@ -26,6 +26,12 @@ k) Diretiva n.º 2011/51/UE, do Parlamento Europeu e do Conselho, de 11 de maio,
 
 l) Diretiva n.º 2011/98/UE, do Parlamento Europeu e do Conselho, de 13 de dezembro, relativa a um procedimento de pedido único de concessão de uma autorização única para os nacionais de países terceiros residirem e trabalharem no território de um Estado membro e a um conjunto de direitos para os trabalhadores de países terceiros que residem legalmente num Estado membro.
 
+m) Diretiva 2014/36/UE, do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa às condições de entrada e de permanência de nacionais de Estados terceiros para efeitos de trabalho sazonal;
+
+n) Diretiva 2014/66/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa às condições de entrada e residência de nacionais de Estados terceiros no quadro de transferências dentro das empresas;
+
+o) Diretiva (UE) 2016/801, do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativa às condições de entrada e de residência de nacionais de Estados terceiros para efeitos de investigação, de estudos, de formação, de voluntariado, de programas de intercâmbio de estudantes, de projetos educativos e de colocação au pair.
+
 2 - Simultaneamente, procede-se à consolidação no direito nacional da transposição dos seguintes actos comunitários:
 
 a) Decisão Quadro, do Conselho, de 28 de Novembro de 2002, relativa ao reforço do quadro penal para a prevenção do auxílio à entrada, ao trânsito e à residência irregulares;
@@ -35,5 +41,7 @@ b) Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0040" title="Link para Dir
 c) Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0051" title="Link para Directiva da Comunidade Europeia">2001/51/CE</a>, do Conselho, de 28 de Junho, que completa as disposições do artigo 26.º da Convenção de Aplicação do Acordo de Schengen, de 14 de Junho de 1985;
 
 d) Directiva n.º <a href="eurlex.asp?ano=2002&id=302L0090" title="Link para Directiva da Comunidade Europeia">2002/90/CE</a>, do Conselho, de 28 de Novembro, relativa à definição do auxílio à entrada, ao trânsito e à residência irregulares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

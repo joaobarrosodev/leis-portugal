@@ -1,11 +1,35 @@
-###### Artigo 95.º — Cancelamento e não renovação
+###### Artigo 95.º — Indeferimento e cancelamento
 
-Sem prejuízo do disposto nos artigos 78.º e 85.º, a autorização de residência emitida com base nas disposições da presente secção pode ser cancelada ou não renovada se o seu titular:
+1 - Sem prejuízo do disposto no artigo 77.º, o pedido de concessão de autorização de residência com base nas disposições da presente secção é indeferido se:
 
-a) Não preencher ou deixar de preencher os requisitos estipulados no artigo 62.º, bem como, segundo a categoria por que seja abrangido, nos artigos 91.º a 94.º; ou
+a) O requerente não preencher as condições previstas no artigo 62.º, bem como, segundo a categoria por que seja abrangido, nos artigos 90.º a 94.º;
 
-b) Não respeitar o disposto no artigo 97.º; ou
+b) Os documentos apresentados tiverem sido obtidos de modo fraudulento, falsificados ou adulterados;
 
-c) Não progredir nos estudos com aproveitamento.
+c) A entidade de acolhimento tiver sido estabelecida ou funcione com o principal propósito de facilitar a entrada de nacionais de Estado terceiro, ou se tiver sido sancionada, em conformidade com a legislação nacional, por trabalho não declarado e/ou emprego ilegal; ou
+
+d) A entidade de acolhimento não tiver respeitado as obrigações legais em matéria de segurança social, fiscalidade, direitos laborais ou condições de trabalho ou estiver a ser ou tenha sido dissolvida ou declarada insolvente, nos termos da legislação nacional, ou não registar qualquer atividade económica.
+
+2 - Sem prejuízo do disposto no artigo 78.º, o pedido de renovação de autorização de residência com base nas disposições da presente secção é indeferido se, consoante os casos:
+
+a) O requerente deixar de preencher as condições previstas no artigo 62.º, bem como, segundo a categoria por que seja abrangido, nos artigos 90.º a 94.º;
+
+b) O requerente residir em território nacional por razões diferentes daquelas pelas quais a residência foi autorizada;
+
+c) O requerente exercer atividade profissional em violação do disposto no artigo 97.º;
+
+d) O requerente não progredir nos estudos com aproveitamento;
+
+e) Os documentos apresentados tiverem sido obtidos de modo fraudulento, falsificados ou adulterados;
+
+f) Se verificar a ocorrência de uma das situações previstas nas alíneas c) e d) do número anterior.
+
+3 - Sem prejuízo do n.º 1 do artigo 85.º, a autorização de residência é cancelada se se verificarem as situações do número anterior.
+
+4 - A decisão de indeferimento de concessão ou de renovação, bem como de cancelamento, tem em consideração as circunstâncias específicas do caso e respeitam o princípio da proporcionalidade.
+
+5 - Sempre que o investigador ou estudante do ensino superior se encontre a residir no território de outro Estado membro ao abrigo das disposições de mobilidade e o SEF tiver conhecimento da situação, notifica as autoridades desse Estado membro do cancelamento da autorização de residência ao abrigo do n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

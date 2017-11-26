@@ -10,7 +10,7 @@ c) Até 90 dias, se o interessado for titular de um visto de residência;
 
 d) Até 90 dias, prorrogáveis por um igual período, se o interessado for titular de um visto de curta duração ou tiver sido admitido no País sem exigência de visto;
 
-e) Até um ano, prorrogável por igual período, se o interessado for titular de um visto de estada temporária, com excepção dos casos previstos na alínea c) do n.º 1 do artigo 54.º, em que a prorrogação só é admitida até 90 dias.
+e) Até um ano, se o interessado for titular de um visto de estada temporária.
 
 2 - A prorrogação de permanência pode ser concedida, para além dos limites previstos no número anterior, na pendência de pedido de autorização de residência, bem como em casos devidamente fundamentados.
 
@@ -21,3 +21,5 @@ e) Até um ano, prorrogável por igual período, se o interessado for titular de
 5 - Sem prejuízo das sanções previstas na presente lei e salvo quando ocorram circunstâncias excepcionais, não são deferidos os pedidos de prorrogação de permanência quando sejam apresentados decorridos 30 dias após o termo do período de permanência autorizado.
 
 6 - A prorrogação de permanência é concedida sob a forma de vinheta autocolante de modelo a aprovar por portaria do Ministro da Administração Interna.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26

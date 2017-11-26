@@ -4,6 +4,8 @@
 
 2 - O visto pode ser concedido com um prazo de validade de um ano e para uma ou mais entradas, não podendo a duração de uma estada ininterrupta ou a duração total das estadas sucessivas exceder 90 dias em cada 180 dias a contar da data da primeira passagem de uma fronteira externa.
 
-3 - Em casos devidamente fundamentados, e quando tal se revele de interesse para o País, pode ser concedido, por despacho conjunto dos Ministros da Administração Interna e dos Negócios Estrangeiros, um visto de múltiplas entradas a determinadas categorias de pessoas com um prazo de validade superior a um ano.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

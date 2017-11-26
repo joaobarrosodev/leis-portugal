@@ -32,7 +32,7 @@ n) Que tenham beneficiado de autorização de residência concedida ao abrigo do
 
 o) Que, tendo beneficiado de autorização de residência para estudantes do ensino secundário, concedida ao abrigo do artigo 92.º, ou de autorização de residência para estudantes do 1.º ciclo do ensino superior, concedida ao abrigo do artigo 91.º, e concluído os seus estudos pretendam exercer em território nacional uma atividade profissional, subordinada ou independente, salvo quando aquela autorização tenha sido emitida no âmbito de acordos de cooperação e não existam motivos ponderosos de interesse nacional que o justifiquem;
 
-p) Que, tendo beneficiado de autorização de residência para estudantes do 2.º ou 3.º ciclos do ensino superior, concedida ao abrigo do artigo 91.º, e concluído os seus estudos pretendam usufruir do período máximo de um ano para procurar trabalho compatível com as suas qualificações, em Portugal;
+p) Que, tendo beneficiado de autorização de residência para estudo em instituição de ensino superior nos termos do artigo 91.º ou de autorização de residência para investigação nos termos do artigo 91.º-B, e concluídos, respetivamente, os estudos ou a investigação, pretendam usufruir do período máximo de um ano para procurar trabalho ou criar uma empresa em território nacional compatível com as suas qualificações;
 
 q) Que, tendo beneficiado de visto de estada temporária para atividade de investigação ou altamente qualificada, pretendam exercer em território nacional uma atividade de investigação, uma atividade docente num estabelecimento de ensino superior ou altamente qualificada, subordinada ou independente:
 
@@ -49,6 +49,8 @@ r) Que façam prova da atividade de investimento, nos termos a que se refere a a
 6 - Sempre que o menor, sem razão atendível, deixe de frequentar o ensino secundário ou profissional pode ser cancelada ou não renovada a autorização de residência temporária concedida ao abrigo da alínea b) do n.º 1 e do n.º 4.
 
 7 - Os titulares de autorização de residência concedida com dispensa de visto ao abrigo dos números anteriores gozam dos direitos previstos no artigo 83.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2015 - Diário da República n.º 125/2015, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-2015-67637970), em vigor a partir de 2015-07-01
 

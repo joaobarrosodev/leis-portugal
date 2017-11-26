@@ -18,12 +18,14 @@ b) Sendo titular de uma autorização de residência permanente, 24 meses seguid
 
 3 - A ausência para além dos limites previstos no número anterior deve ser justificada mediante pedido apresentado no SEF antes da saída do residente do território nacional ou, em casos excepcionais, após a sua saída.
 
-4 - Não é cancelada a autorização de residência aos cidadãos que estejam ausentes por períodos superiores aos previstos no n.º 2, quando comprovem que durante a sua ausência do território nacional estiveram no país de origem e que no mesmo desenvolveram uma actividade profissional ou empresarial ou de natureza cultural ou social.
+4 - Não é cancelada a autorização de residência aos cidadãos que estejam ausentes por períodos superiores aos previstos no n.º 2, quando comprovem que durante a sua ausência de território nacional desenvolveram atividade profissional ou empresarial ou de natureza cultural ou social.
 
 5 - O cancelamento da autorização de residência deve ser notificado ao interessado e comunicado, por via electrónica, ao ACIDI, I. P., e ao Conselho Consultivo com indicação dos fundamentos da decisão e implica a apreensão do correspondente título.
 
 6 - É competente para o cancelamento o Ministro da Administração Interna, com a faculdade de delegação no director-geral do SEF.
 
 7 - A decisão de cancelamento é susceptível de impugnação judicial, com efeito meramente devolutivo, perante os tribunais administrativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

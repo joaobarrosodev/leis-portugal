@@ -1,12 +1,24 @@
-###### Artigo 61.º — Visto de residência para actividade de investigação ou altamente qualificada
+###### Artigo 61.º — Visto de residência para atividade docente, altamente qualificada ou cultural
 
-1 - É concedido visto de residência para efeitos de realização de investigação científica a nacionais de Estados terceiros que tenham sido admitidos como estudantes de ensino superior ao nível de doutoramento ou como investigadores a colaborar num centro de investigação oficialmente reconhecido, nomeadamente através de contrato de trabalho ou promessa de contrato de trabalho, de um contrato ou proposta escrita de prestação de serviços ou de uma bolsa de investigação científica.
+1 - Sem prejuízo da aplicação do regime relativo ao 'cartão azul UE', previsto no artigo 121.º-A e seguintes, é concedido ao nacional de Estado terceiro visto de residência para exercício de atividade docente em instituição de ensino ou de formação profissional ou de atividade altamente qualificada ou cultural, desde que preencha as condições do artigo 52.º e disponha de:
 
-2 - É igualmente concedido visto de residência para o exercício de uma atividade docente num estabelecimento de ensino superior ou uma atividade altamente qualificada a nacionais de Estados terceiros que disponham de contrato de trabalho, de promessa de contrato de trabalho, de carta convite emitida pelo estabelecimento de ensino superior ou de um contrato de prestação de serviços.
+a) Contrato de trabalho ou promessa de contrato de trabalho ou contrato de prestação de serviços; ou
 
-3 - O prazo para a decisão sobre o pedido de visto a que se refere o presente artigo é de 30 dias.
+b) Carta convite emitida por instituição de ensino ou de formação profissional; ou
+
+c) Termo de responsabilidade de empresa certificada nos termos definidos por portaria dos membros do Governo responsáveis pelas áreas da administração interna e da economia; ou
+
+d) Carta convite emitida por empresa ou entidade que realize, em território nacional, uma atividade cultural reconhecida pelo membro do Governo responsável pela área da cultura como de interesse para o país ou como tal definida na lei; ou
+
+e) Carta convite emitida por centro de investigação.
+
+2 - (Revogado.)
+
+3 - O prazo para a decisão do pedido de visto a que se refere o presente artigo é de 30 dias.
 
 4 - Aos nacionais de Estados terceiros abrangidos pelo presente artigo não é aplicável o regime previsto no artigo 59.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2015 - Diário da República n.º 125/2015, Série I de 2015-06-30](https://diariodarepublica.pt/dr/detalhe/lei/63-2015-67637970), em vigor a partir de 2015-07-01
 
