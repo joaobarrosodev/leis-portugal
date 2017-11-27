@@ -14,4 +14,6 @@ b) A omissão de factos ou dados relevantes para efeito de atribuição, manuten
 
 c) A prática de acto ou omissão que constitua o senhorio no direito de resolver o contrato de arrendamento nos termos do NRAU, nomeadamente a mora no pagamento da renda por período superior a três meses.
 
-5 - Quando haja lugar à cessação do apoio financeiro nos termos do número anterior, os jovens ou os membros do agregado jovem não podem candidatar-se a qualquer apoio público para fins habitacionais durante um período de cinco anos.
+5 - Quando haja lugar à cessação do apoio financeiro nos termos do número anterior, os jovens ou os membros do agregado jovem não podem candidatar-se a qualquer apoio público para fins habitacionais durante um período de dois anos, agravado para cinco anos em caso de dolo na prática dos atos ou omissões nele previstos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 87/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/87-2017-108021182), em vigor a partir de 2017-11-27
