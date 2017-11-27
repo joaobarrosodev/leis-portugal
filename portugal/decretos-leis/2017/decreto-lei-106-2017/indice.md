@@ -27,3 +27,5 @@
 [Artigo 12.º — Norma revogatória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)

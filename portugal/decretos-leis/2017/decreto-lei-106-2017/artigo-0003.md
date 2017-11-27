@@ -6,4 +6,6 @@
 
 a) Em relação a participações recebidas em suporte eletrónico de dados por meio informático, informação referente a matérias discriminadas em portaria;
 
-b) Em relação a participações recebidas em suporte de papel, designadamente por parte de microempresas de trabalhadores independentes ou de serviço doméstico, a respetiva cópia digitalizada, bem como a informação em suporte eletrónico de dados por meio informático de alguns elementos destas participações discriminados em portaria.
+b) Em relação a participações recebidas em suporte de papel, designadamente por parte de microempresas, de trabalhadores independentes ou de serviço doméstico, a respetiva cópia digitalizada, bem como a informação em suporte eletrónico de dados por meio informático de alguns elementos destas participações discriminados em portaria.
+
+> Retificado pelo/a [Declaração de Retificação n.º 25/2017 - Diário da República n.º 184/2017, Série I de 2017-09-22](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2017-108193003), em vigor a partir de 2017-11-27
