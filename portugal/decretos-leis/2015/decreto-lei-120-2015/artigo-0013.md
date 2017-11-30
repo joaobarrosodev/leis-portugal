@@ -28,4 +28,8 @@ g) Um representante da União das Mutualidades Portuguesas.
 
 h) Um representante da Santa Casa da Misericórdia de Lisboa.
 
+i) Um representante da CONFECOOP - Confederação Cooperativa Portuguesa, CCRL.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 143/2017 - Diário da República n.º 230/2017, Série I de 2017-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2017-114276583), em vigor a partir de 2017-11-30
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 68/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2016-75644169), em vigor a partir de 2016-11-04
