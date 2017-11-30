@@ -1,0 +1,3 @@
+### 3.4.19. WHITE SPIRIT E SBP
+
+White Spirit e SBP definem-se como destilados intermédios refinados com destilação na faixa da nafta/querosene. Incluem os *industrial spirit* (também designados por SBP: óleos leves com destilação entre 30 °C e 200 °C; há 7 ou 8 tipos de *industrial spirit*, em função da posição do corte na faixa de destilação — os tipos são definidos de acordo com a diferença de temperatura entre os pontos de destilação para 5 % e 90 % em volume, que não é superior a 60 °C) e os *white spirit* (destilado industrial com um ponto de inflamação acima de 30 °C e a faixa de destilação é de 135 °C a 200 °C).

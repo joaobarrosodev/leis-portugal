@@ -1,0 +1,3 @@
+### 3.2.1. GÁS NATURAL
+
+O gás natural inclui os gases que se apresentam, em forma líquida ou gasosa, em jazidas subterrâneas, constituídos principalmente por metano, independente do método de extração (convencional e não convencional). Inclui tanto o gás «não associado», proveniente de jazidas de onde se extraem hidrocarbonetos apenas na forma gasosa, como o gás «associado», obtido juntamente com o petróleo bruto, assim como o metano recuperado de minas de carvão (grisu) ou de veios de carvão (metano de hulha). O gás natural não inclui o biogás nem os gases manufaturados. As transferências de tais produtos para a rede de gás natural devem ser comunicadas separadamente do gás natural. O gás natural inclui o gás natural liquefeito (GNL) e o gás natural comprimido (GNC).

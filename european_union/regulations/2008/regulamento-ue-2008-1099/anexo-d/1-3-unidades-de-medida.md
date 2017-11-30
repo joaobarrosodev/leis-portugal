@@ -1,3 +1,3 @@
 ### 1.3. Unidades de medida
 
-As quantidades de gás natural devem ser declaradas em TJ, com base no poder calorífico superior.
+As quantidades comunicadas devem ser declaradas em TJ (Tera-Joules), com base no poder calorífico superior (PCS).

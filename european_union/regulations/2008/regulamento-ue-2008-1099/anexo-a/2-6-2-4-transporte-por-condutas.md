@@ -1,0 +1,3 @@
+### 2.6.2.4. Transporte por condutas
+
+Quantidades de combustível utilizadas como energia no apoio e funcionamento de condutas que transportam gases, líquidos, pastas e outras mercadorias. Inclui a energia utilizada para estações de bombagem e manutenção da conduta. Exclui a energia utilizada para a distribuição por conduta de gás natural ou manufaturado, água quente ou vapor do distribuidor aos utilizadores finais (a incluir no setor da energia), a energia utilizada para a distribuição final de água às famílias e a utilizadores industriais, comerciais e outros (a incluir nos serviços comerciais e públicos) e as perdas que ocorram durante este transporte entre distribuidor e utilizadores finais (a incluir como perdas na distribuição).

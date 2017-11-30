@@ -1,5 +1,3 @@
 ### 4.3. Unidades de medida
 
-1. Quantidades energéticas 10^3^ toneladas
-
-2. Poderes caloríficos MJ/tonelada
+As quantidades comunicadas devem ser declaradas em kt (quilotoneladas). Os poderes caloríficos devem ser declarados em MJ/t (Mega-Joules por tonelada).

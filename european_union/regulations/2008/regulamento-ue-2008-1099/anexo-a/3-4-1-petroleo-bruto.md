@@ -1,0 +1,3 @@
+### 3.4.1. PETRÓLEO BRUTO
+
+O petróleo bruto é um óleo mineral de origem natural composto por uma mistura de hidrocarbonetos e impurezas associadas, como o enxofre. Existe em fase líquida em condições normais de temperatura e pressão à superfície e as suas características físicas (densidade, viscosidade, etc.) são altamente variáveis. Esta categoria inclui os condensados de campo ou de instalações extraídos dos gases associados e não associados, quando são misturados com o fluxo de petróleo bruto comercial. Declarar as quantidades independentemente do método de extração (convencional e não convencional). O petróleo bruto não inclui os LGN.

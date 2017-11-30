@@ -1,0 +1,3 @@
+### 2.6.2.6. Aviação doméstica
+
+Quantidades de combustível fornecidas a aeronaves para a aviação doméstica. Inclui o combustível utilizado para fins diferentes do voo, por exemplo, no banco de ensaio de motores. A distinção interna/internacional deve ser determinada com base nos lugares de partida e aterragem e não pela nacionalidade da linha aérea. Inclui os trajetos de distância considerável entre dois aeroportos num país com territórios ultramarinos. Exclui os combustíveis utilizados por linhas aéreas para os seus veículos rodoviários (a incluir em Não especificado noutras posições — Transportes) e a utilização militar de carburantes para aviões (a incluir em Não especificado noutras posições — Outro).

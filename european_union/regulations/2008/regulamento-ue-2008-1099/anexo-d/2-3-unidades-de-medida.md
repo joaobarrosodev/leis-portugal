@@ -1,3 +1,3 @@
 ### 2.3. Unidades de medida
 
-As quantidades de energia devem ser expressas em GWh.
+As quantidades comunicadas devem ser declaradas em GWh (Giga-Watt-hora)

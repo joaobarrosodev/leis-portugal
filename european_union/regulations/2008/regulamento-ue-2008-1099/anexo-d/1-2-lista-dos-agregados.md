@@ -1,10 +1,13 @@
 ### 1.2. Lista dos agregados
 
-Será declarada a lista de agregados seguinte.
+Os agregados seguintes devem ser declarados.
 
-| 1. Produção |
-| --- |
-| 2. Importações |
-| 3. Exportações |
-| 4. Variação de *stocks* Um aumento dos *stocks* é apresentado como um número negativo e uma diminuição dos *stocks* é apresentada como um número positivo. |
-| 5. Abastecimento É calculado como: Produção + importações - exportações + variações de *stocks* |
+1.2.1. Produção
+
+1.2.2. Importações
+
+1.2.3. Exportações
+
+1.2.4. Variação de *stocks*
+
+1.2.5. *Stocks* finais totais no território nacional
