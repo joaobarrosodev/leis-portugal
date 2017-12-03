@@ -14,10 +14,6 @@
 
 [Artigo 4.º — Zonas](artigo-0004.md)
 
-## TÍTULO II
-
-### MEDIDAS TÉCNICAS APLICÁVEIS NA ZONA 1
-
 ## CAPÍTULO 1
 
 ### Restrições à utilização de determinados tipos de navios e de artes
@@ -118,36 +114,8 @@
 
 [Lista das espécies altamente migradoras](anexo-i/lista-das-especies-altamente-migradoras.md)
 
-## ANEXO II
-
-[Lista dos tunídeos e espécies afins da ICCAT](anexo-ii/lista-dos-tunideos-e-especies-afins-da-iccat.md)
-
-## ANEXO III
-
-[Comprimento dos navios (n.º 2 do artigo 6.º)](anexo-iii/comprimento-dos-navios-n-o-2-do-artigo-6-o.md)
-
-[ANEXO IV](anexo-iv/anexo.md)
-
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0001)) JO L 179 de 23.6.1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/d747fb9a-cb2c-4d5c-8599-bc26c7355386.0015.02/DOC_1#src.E0001)) JO L 348 de 30.12.2005, p. 28.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0002)) JO L 162 de 18.6.1986, p. 33.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0003)) JO L 236 de 5.10.1995, p. 24.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0004)) JO L 348 de 30.12.2005, p. 26.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0005)) JO L 15 de 19.1.2005, p. 9.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0006)) JO L 32 de 4.2.2005, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0007)) JO L 137 de 19.5.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 831/2004 (JO L 127 de 29.4.2004, p. 33).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0008)) JO L 358 de 31.12.2002, p. 59.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão com a última redacção que lhe foi dada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0010)) JO L 348 de 30.12.2005, p. 28.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#src.E0011)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).
+> ([^2^](http://publications.europa.eu/resource/cellar/d747fb9a-cb2c-4d5c-8599-bc26c7355386.0015.02/DOC_1#src.E0002)) JO L 5 de 9.1.2004, p. 25. Regulamento alterado pelo Regulamento (CE) n.º 1799/2006 (JO L 341 de 7.12.2006, p. 26).

@@ -22,4 +22,4 @@ b) A lista dos navios que arvoram o seu pavilhão e participam na pesca dirigida
 
 A Comissão transmite essas informações anualmente ao Secretariado da ICCAT antes de 31 de Maio.
 
-5. As listas a que se refere o n.º 4 mencionarão o número interno do «ficheiro da frota» atribuído ao navio, nos termos do anexo I do Regulamento (CE) n.º 26/2004 da Comissão, de 30 de Dezembro de 2003, relativo ao ficheiro comunitário dos navios de pesca ([^11^](http://publications.europa.eu/resource/cellar/d51fb6d9-761b-41c5-9a5e-f6a0b264b8f5.0018.03/DOC_1#E0011)), assim como o tipo de arte utilizada.
+5. As listas a que se refere o n.º 4 mencionarão o número interno do «ficheiro da frota» atribuído ao navio, nos termos do anexo I do Regulamento (CE) n.º 26/2004 da Comissão, de 30 de Dezembro de 2003, relativo ao ficheiro comunitário dos navios de pesca ([^2^](http://publications.europa.eu/resource/cellar/d747fb9a-cb2c-4d5c-8599-bc26c7355386.0015.02/DOC_1#E0002)), assim como o tipo de arte utilizada.
