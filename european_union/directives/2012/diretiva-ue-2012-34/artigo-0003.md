@@ -74,7 +74,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 30) «Manutenção pesada», trabalhos que não são realizados regularmente no âmbito das atividades quotidianas e que exigem que o veículo seja retirado do serviço;
 
-31) «Empresa verticalmente integrada», uma empresa em que, na aceção do Regulamento (CE) n.º 139/2004 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/99c50e2a-0ca8-40d8-9da7-343aadce7eef.0015.02/DOC_1#E0001)):
+31) «Empresa verticalmente integrada», uma empresa em que, na aceção do Regulamento (CE) n.º 139/2004 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/629b3f80-57d6-4843-85a0-92c3d9a58b94.0015.02/DOC_1#E0001)):
 
 a) um gestor de infraestrutura é controlado por uma empresa que exerce simultaneamente controlo sobre uma ou várias empresas ferroviárias que prestam serviços ferroviários na rede do gestor de infraestrutura,
 
