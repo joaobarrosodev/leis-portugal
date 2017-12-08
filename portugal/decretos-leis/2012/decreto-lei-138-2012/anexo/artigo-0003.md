@@ -70,13 +70,31 @@ iii) Triciclos a motor de potência superior a 15 kW, se o titular for maior de 
 
 iv) Veículos da categoria B1;
 
-v) Veículos agrícolas das categorias I e II;
+v) Veículos agrícolas da categoria I;
 
-vi) Máquinas industriais ligeiras;
+vi) Veículos agrícolas da categoria II, mediante frequência de ação de formação, ministrada por entidade autorizada, nos termos a fixar por despacho dos membros do Governo responsáveis pelas áreas da administração interna, dos transportes e da agricultura;
 
-f) Categoria C: veículos da categoria C1, veículos agrícolas das categorias I, II e III e máquinas industriais pesadas;
+vii) Máquinas industriais ligeiras;
 
-g) Categoria D: veículos da categoria D1, veículos agrícolas das categorias I, II e III e máquinas industriais pesadas;
+f) Categoria C:
+
+i) Veículos da categoria C1;
+
+ii) Veículo agrícola da categoria I;
+
+iii) Veículos agrícolas das categorias II e III, mediante frequência de ação de formação, ministrada por entidade autorizada, nos termos a fixar por despacho dos membros do Governo responsáveis pelas áreas da administração interna, dos transportes e da agricultura;
+
+iv) Máquinas industriais pesadas.
+
+g) Categoria D:
+
+i) Veículos da categoria D1;
+
+ii) Veículo agrícola da categoria I;
+
+iii) Veículos agrícolas das categorias II e III, mediante frequência de ação de formação, ministrada por entidade autorizada, nos termos a fixar por despacho dos membros do Governo responsáveis pelas áreas da administração interna, dos transportes e da agricultura;
+
+iv) Máquinas industriais pesadas.
 
 h) Categoria BE: Tratores agrícolas ou florestais com reboque ou com máquina agrícola ou florestal rebocada, desde que a massa máxima do conjunto não exceda 6 000 kg;
 
@@ -87,5 +105,7 @@ j) Categorias CE e DE: conjuntos de veículos acoplados das categorias C1E e D1E
 k) Categoria CE: conjuntos de veículos acoplados da categoria DE desde que o titular possua a categoria D.
 
 5 - As categorias de veículos abrangidas pela extensão de habilitação referidas no número anterior são também registadas na carta de condução, com exceção da categoria A1 quando obtida por extensão da categoria B.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 151/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2017-114315241), em vigor a partir de 2017-12-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

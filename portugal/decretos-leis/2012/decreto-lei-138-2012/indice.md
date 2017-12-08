@@ -74,7 +74,7 @@
 
 [Artigo 9.º — Autorização temporária de condução](anexo/artigo-0009.md)
 
-[Artigo 10.º — Licenças especiais de condução de ciclomotores](anexo/artigo-0010.md)
+[Artigo 10.º — Carta de condução da categoria AM entre os 14 e os 16 anos](anexo/artigo-0010.md)
 
 [Artigo 11.º — Licença especial de condução](anexo/artigo-0011.md)
 

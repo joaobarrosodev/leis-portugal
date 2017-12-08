@@ -8,7 +8,7 @@ b) Dispor da aptidão física, mental e psicológica exigida para o exercício d
 
 c) Ter sido aprovado no exame de condução para a categoria ou categorias de veículos a que se candidata;
 
-d) Não ser titular de carta de condução de igual categoria emitida por outro Estado membro da União Europeia ou do espaço económico europeu, salvo se entregar aquele título para troca por título nacional;
+d) Não ser titular de carta de condução emitida por outro Estado membro da União Europeia ou do Espaço Económico Europeu, salvo se entregar aquele título para troca por título de condução nacional;
 
 e) Não se encontrar a cumprir sanção acessória de proibição ou de inibição de conduzir ou medida de segurança de interdição de concessão de carta de condução determinada por autoridade judicial ou administrativa portuguesa;
 
@@ -29,5 +29,7 @@ a) Sendo candidato à categoria A2, disponha de, pelo menos, dois anos de titula
 b) Sendo candidato à categoria A, disponha de, pelo menos, dois anos de titularidade da carta de condução da categoria A2, descontado o tempo que tenha estado proibido ou inibido de conduzir.
 
 4 - É cancelado o título de condução obtido com fundamento em falsas declarações ou pressupostos falsos ou afetados por erro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 151/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2017-114315241), em vigor a partir de 2017-12-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19
