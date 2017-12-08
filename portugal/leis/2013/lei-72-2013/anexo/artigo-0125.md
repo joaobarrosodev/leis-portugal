@@ -12,7 +12,7 @@ d) Títulos de condução emitidas por Estado estrangeiro, desde que este reconh
 
 e) Licenças internacionais de condução, desde que apresentadas com o título nacional que as suporta;
 
-f) Licenças especiais de condução de ciclomotores;
+f) (Revogada.)
 
 g) Licenças especiais de condução;
 
@@ -33,5 +33,7 @@ i) Autorizações temporárias de condução.
 7 - (Revogado.)
 
 8 - Quem infringir o disposto nos n.os 3 e 5, sendo titular de licença válida, é sancionado com coima de (euro) 300 a (euro) 1 500.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 151/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2017-114315241), em vigor a partir de 2017-12-08
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30

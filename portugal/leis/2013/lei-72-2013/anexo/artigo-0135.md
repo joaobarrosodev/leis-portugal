@@ -26,10 +26,12 @@ a) Os comitentes que exijam dos condutores um esforço inadequado à prática se
 
 b) Os pais ou tutores que conheçam a inabilidade ou a imprudência dos seus filhos menores ou dos seus tutelados e não obstem, podendo, a que eles pratiquem a condução;
 
-c) Os pais ou tutores de menores habilitados com licença especial de condução emitida nos termos do n.º 2 do artigo 125.º;
+c) Os pais ou tutores de menores habilitados com cartas de condução da categoria AM, com a menção da restrição 790;
 
 d) Os condutores de veículos que transportem passageiros menores ou inimputáveis e permitam que estes não façam uso dos acessórios de segurança obrigatórios;
 
 e) Os que facultem a utilização de veículos a pessoas que não estejam devidamente habilitadas para conduzir, que estejam sob influência de álcool ou de substâncias psicotrópicas, ou que se encontrem sujeitos a qualquer outra forma de redução das faculdades físicas ou psíquicas necessárias ao exercício da condução.
 
 8 - O titular do documento de identificação do veículo ou, nos casos referidos pela alínea c) do n.º 3, o locatário responde subsidiariamente pelo pagamento das coimas e das custas que forem devidas pelo autor da contraordenação, sem prejuízo do direito de regresso contra este, quando haja utilização abusiva do veículo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 151/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2017-114315241), em vigor a partir de 2017-12-08
