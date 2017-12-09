@@ -1,0 +1,7 @@
+###### Artigo 31.º — Procedimento de acesso ao SES para efeitos de aplicação da lei
+
+1. Uma unidade operacional referida no artigo 29.º, n.º 5, apresenta um pedido fundamentado, por via eletrónica ou por escrito, a um ponto central de acesso referido no artigo 29.º, n.º 3, para aceder aos dados do SES. Após a receção de um pedido de acesso, esse ou ponto central de acesso verifica se estão preenchidas as condições de acesso referidas no artigo 32.º. Se as condições de acesso estiverem preenchidas, esse ou ponto central de acesso trata os pedidos. Os dados do SES disponibilizados são transmitidos a uma unidade operacional referida no artigo 29.º, n.º 5, de forma a não comprometer a segurança dos dados.
+
+2. Em casos de urgência, quando seja necessário impedir um perigo iminente para a vida de uma pessoa associado a uma infração terrorista ou outra infração penal grave, o ponto central de acesso referido no artigo 29.º, n.º 3, trata imediatamente o pedido e só verifica posteriormente se estão preenchidas todas as condições referidas no artigo 32.º, nomeadamente se existiu de facto um caso de urgência. A verificação posterior é efetuada sem demora indevida, e em todo o caso no prazo máximo de sete dias úteis, após o tratamento do pedido.
+
+3. Se a verificação *ex post* determinar que o acesso aos dados do SES não se justificava, todas as autoridades que acederam aos referidos dados apagam as informações obtidas a partir do SES e informam o ponto central de acesso pertinente do Estado-Membro em que o pedido de apagamento foi efetuado.
