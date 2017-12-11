@@ -14,7 +14,13 @@ b) Supressão de materiais e componentes dos EEE das listas dos anexos III e IV,
 
 2. As medidas aprovadas nos termos da alínea a) do n.º 1 têm um prazo de validade que pode ir até cinco anos para as categorias 1 a 7, 10 e 11 do anexo I, e até sete anos para as categorias 8 e 9 do anexo I. Os prazos de validade são fixados caso a caso e podem ser renovados.
 
-Para as isenções constantes do anexo III em 21 de Julho de 2011, o prazo de validade máximo, susceptível de ser renovado, é de cinco anos para as categorias 1 a 7 e 10 do anexo I, a partir de 21 de Julho de 2011, e de sete anos para as categorias 8 e 9 do anexo I, a partir das datas aplicáveis fixadas no n.º 3 do artigo 4.º, salvo se especificado um prazo mais curto.
+Para as isenções constantes do anexo III em 21 de julho de 2011, a menos que seja fixado um prazo mais curto, o prazo de validade máximo, que pode ser renovado, é de:
+
+a) para as categorias 1 a 7 e a categoria 10 do anexo I, cinco anos a partir de 21 de julho de 2011;
+
+b) para as categorias 8 e 9 do anexo I, sete anos a partir das datas aplicáveis previstas no artigo 4.º, n.º 3; e
+
+c) para a categoria 11 do anexo I, cinco anos a partir de 22 de julho de 2019.
 
 Para as isenções constantes do anexo IV em 21 de Julho de 2011, o período de validade máximo, susceptível de ser renovado, será de sete anos a partir das datas aplicáveis fixadas no n.º 3 do artigo 4.º, salvo se especificado um período mais curto.
 
@@ -26,13 +32,15 @@ a) Acusar por escrito a recepção de um pedido no prazo de 15 dias após a sua 
 
 b) Informar sem demora os Estados-Membros do pedido e facultar-lhes o mesmo e qualquer outra informação suplementar fornecida pelo requerente;
 
+b-A) No prazo de um mês a contar da receção de um pedido, indicar ao requerente, aos Estados-Membros e ao Parlamento Europeu um prazo para a adoção da sua decisão sobre o pedido;
+
 c) Tornar acessível ao público um resumo do pedido;
 
 d) Avaliar o pedido e a respectiva justificação.
 
 5. Um pedido de renovação de uma isenção deve ser apresentado até 18 meses antes da data de caducidade da isenção.
 
-A Comissão deve decidir sobre um pedido de renovação de uma isenção no prazo máximo de 6 meses antes da data de caducidade da isenção existente, a menos que circunstâncias específicas justifiquem outros prazos. A isenção existente permanece válida até a Comissão ter tomado uma decisão sobre a renovação do pedido.
+[**►M32**](http://publications.europa.eu/resource/celex/32017L2102) —————**◄** A isenção existente permanece válida até a Comissão ter tomado uma decisão sobre a renovação do pedido.
 
 6. No caso de o pedido de renovação de uma isenção ser indeferido ou de uma isenção ser revogada, a isenção expira num prazo mínimo de 12 meses e num prazo máximo de 18 meses a contar da data da decisão.
 

@@ -2,8 +2,6 @@
 
 1. Sem prejuízo do n.º 2, a presente directiva é aplicável aos EEE abrangidos pelas categorias definidas no anexo I.
 
-2. Sem prejuízo dos n.^os^ 3 e 4 do artigo 4.º, os Estados-Membros devem dispor que os EEE não abrangidos pelo âmbito de aplicação da Directiva 2002/95/CE, mas que estariam em situação de não conformidade com a presente directiva, possam, não obstante, continuar a ser disponibilizados no mercado até 22 de Julho de 2019.
-
 3. A presente directiva é aplicável sem prejuízo dos requisitos da legislação da União nos domínios das normas de segurança e de saúde e dos produtos químicos, nomeadamente o Regulamento (CE) n.º 1907/2006, bem como dos requisitos específicos da legislação da União em matéria de gestão de resíduos.
 
 4. A presente directiva não se aplica a:
@@ -26,4 +24,6 @@ h) Dispositivos médicos implantáveis activos;
 
 i) Painéis fotovoltaicos a utilizar num sistema concebido, montado e instalado por profissionais para utilização permanente num local definido para produzir energia a partir de luz solar, para aplicações públicas, comerciais, industriais e residenciais;
 
-j) Equipamento especificamente concebido para fins de investigação e de desenvolvimento disponível exclusivamente num contexto inter-empresas.
+j) Equipamento especificamente concebido para fins de investigação e de desenvolvimento disponível exclusivamente num contexto inter-empresas;
+
+k) Órgãos de tubos.

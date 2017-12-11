@@ -26,7 +26,7 @@ Para efeitos da presente directiva, entende-se por:
 
 12. «Colocação no mercado», a primeira disponibilização de um EEE no mercado da União;
 
-13. «Norma harmonizada», uma norma adoptada por um dos organismos europeus de normalização constantes do anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/374c79c2-24a8-424f-ab97-8d860d65721c.0015.03/DOC_1#E0001)), com base num pedido apresentado pela Comissão nos termos do artigo 6.º da Directiva 98/34/CE;
+13. «Norma harmonizada», uma norma adoptada por um dos organismos europeus de normalização constantes do anexo I da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/99410903-55f0-495a-8a06-0f88a5b49a11.0015.02/DOC_1#E0001)), com base num pedido apresentado pela Comissão nos termos do artigo 6.º da Directiva 98/34/CE;
 
 14. «Especificação técnica», o documento que estabelece os requisitos técnicos que devem ser cumpridos por um produto, um processo ou um serviço;
 
@@ -46,7 +46,7 @@ Para efeitos da presente directiva, entende-se por:
 
 22. «Dispositivo médico de diagnóstico *in vitro*», um dispositivo médico de diagnóstico *in vitro* na acepção da alínea b) do n.º 2 do artigo 1.º da Directiva 98/79/CE;
 
-23. «Dispositivo médico implantável activo», qualquer dispositivo médico implantável activo na acepção da alínea c) do n.º 2 do artigo 1.º da Directiva 90/385/CEE do Conselho, de 20 de Junho de 1990, relativa à aproximação das legislações dos Estados-Membros respeitantes aos dispositivos medicinais implantáveis activos ([^2^](http://publications.europa.eu/resource/cellar/374c79c2-24a8-424f-ab97-8d860d65721c.0015.03/DOC_1#E0002));
+23. «Dispositivo médico implantável activo», qualquer dispositivo médico implantável activo na acepção da alínea c) do n.º 2 do artigo 1.º da Directiva 90/385/CEE do Conselho, de 20 de Junho de 1990, relativa à aproximação das legislações dos Estados-Membros respeitantes aos dispositivos medicinais implantáveis activos ([^2^](http://publications.europa.eu/resource/cellar/99410903-55f0-495a-8a06-0f88a5b49a11.0015.02/DOC_1#E0002));
 
 24. «Instrumentos industriais de monitorização e controlo», os instrumentos de monitorização e controlo concebidos para uma utilização exclusivamente industrial ou profissional;
 
@@ -56,4 +56,4 @@ Para efeitos da presente directiva, entende-se por:
 
 27. «Peça sobresselente», uma peça separada de um EEE que pode substituir uma parte de um EEE. O EEE não pode funcionar como previsto sem essa peça do EEE. A funcionalidade do EEE é reposta ou é melhorada sempre que a peça é substituída por uma peça sobresselente;
 
-28. «Máquinas móveis não rodoviárias destinadas exclusivamente a utilização profissional», máquinas que dispõem de uma fonte de alimentação a bordo cujo funcionamento necessita de mobilidade ou de movimento contínuo ou semicontínuo em funcionamento entre uma sucessão de locais de trabalho fixos e que se destinam a uma utilização exclusivamente profissional.
+28. «Máquinas móveis não rodoviárias destinadas exclusivamente a utilização profissional», máquinas que dispõem de uma fonte de alimentação a bordo ou com tração e com uma fonte de alimentação externa cujo funcionamento necessita de mobilidade ou de movimento contínuo ou semicontínuo em funcionamento entre uma sucessão de locais de trabalho fixos e que se destinam a uma utilização exclusivamente profissional.
