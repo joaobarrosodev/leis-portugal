@@ -1,0 +1,283 @@
+# Decreto-Lei n.º 152-D/2017
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições e princípios gerais
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
+
+[Artigo 3.º — Definições](artigo-0003.md)
+
+[Artigo 4.º — Princípios gerais de gestão de fluxos específicos de resíduos](artigo-0004.md)
+
+[Artigo 5.º — Responsabilidade pela gestão](artigo-0005.md)
+
+[Artigo 6.º — Requisitos de transporte de resíduos](artigo-0006.md)
+
+### Capítulo II — Regras comuns de gestão de fluxos específicos de resíduos abrangidos pela responsabilidade alargada do produtor
+
+#### Secção I — Sistemas de gestão
+
+[Artigo 7.º — Sistemas de gestão de fluxos específicos de resíduos](artigo-0007.md)
+
+[Artigo 8.º — Qualificação dos operadores de tratamento de resíduos](artigo-0008.md)
+
+#### Secção II — Sistema individual
+
+[Artigo 9.º — Sistema individual de gestão de fluxos específicos de resíduos](artigo-0009.md)
+
+#### Secção III — Sistema integrado
+
+[Artigo 10.º — Sistema integrado de gestão de fluxos específicos de resíduos](artigo-0010.md)
+
+[Artigo 11.º — Entidade gestora](artigo-0011.md)
+
+[Artigo 12.º — Obrigações da entidade gestora](artigo-0012.md)
+
+[Artigo 13.º — Rede de receção e recolha seletiva de resíduos](artigo-0013.md)
+
+[Artigo 14.º — Financiamento da entidade gestora](artigo-0014.md)
+
+[Artigo 15.º — Modelo de financiamento](artigo-0015.md)
+
+[Artigo 16.º — Licenciamento da entidade gestora](artigo-0016.md)
+
+[Artigo 17.º — Articulação entre entidades gestoras](artigo-0017.md)
+
+[Artigo 18.º — Mecanismo de alocação e compensação](artigo-0018.md)
+
+#### Secção IV — Sistema de registo
+
+[Artigo 19.º — Registo de produtores e outros intervenientes](artigo-0019.md)
+
+[Artigo 20.º — Representante autorizado](artigo-0020.md)
+
+### Capítulo III — Fluxos de resíduos abrangidos pela responsabilidade alargada do produtor
+
+#### Secção I — Embalagens e resíduos de embalagens
+
+[Artigo 21.º — Responsabilidade pela gestão das embalagens e resíduos de embalagens](artigo-0021.md)
+
+[Artigo 22.º — Sistemas de gestão das embalagens e resíduos de embalagens](artigo-0022.md)
+
+[Artigo 23.º — Sistemas de gestão de embalagens reutilizáveis](artigo-0023.md)
+
+[Artigo 24.º — Rede de recolha própria das entidades gestoras de embalagens e resíduos de embalagens](artigo-0024.md)
+
+[Artigo 25.º — Prevenção](artigo-0025.md)
+
+[Artigo 26.º — Requisitos essenciais das embalagens](artigo-0026.md)
+
+[Artigo 27.º — Normas relativas aos requisitos técnicos das embalagens](artigo-0027.md)
+
+[Artigo 28.º — Símbolo](artigo-0028.md)
+
+[Artigo 29.º — Objetivos de valorização](artigo-0029.md)
+
+[Artigo 30.º — Normas de execução e especificações técnicas](artigo-0030.md)
+
+##### Subsecção I — Embalagens e resíduos de embalagens - sacos de plástico leves
+
+[Artigo 31.º — Isenções](artigo-0031.md)
+
+[Artigo 32.º — Produção, receção e armazenagem](artigo-0032.md)
+
+[Artigo 33.º — Estatuto dos sujeitos passivos](artigo-0033.md)
+
+[Artigo 34.º — Tipos e funcionamento do entreposto fiscal](artigo-0034.md)
+
+[Artigo 35.º — Circulação](artigo-0035.md)
+
+[Artigo 36.º — Entradas e saídas do entreposto fiscal](artigo-0036.md)
+
+[Artigo 37.º — Unidade de tributação](artigo-0037.md)
+
+[Artigo 38.º — Faturação](artigo-0038.md)
+
+[Artigo 39.º — Introdução no consumo](artigo-0039.md)
+
+[Artigo 40.º — Liquidação e pagamento](artigo-0040.md)
+
+[Artigo 41.º — Reporte de informação](artigo-0041.md)
+
+[Artigo 42.º — Medidas específicas relativas a rótulos ou marcas para sacos de plástico biodegradáveis e compostáveis](artigo-0042.md)
+
+[Artigo 43.º — Ações de sensibilização](artigo-0043.md)
+
+#### Secção II — Óleos usados
+
+[Artigo 44.º — Hierarquia de operações de gestão de óleos usados](artigo-0044.md)
+
+[Artigo 45.º — Objetivos de gestão e metas anuais](artigo-0045.md)
+
+[Artigo 46.º — Responsabilidade pela gestão](artigo-0046.md)
+
+[Artigo 47.º — Especificações técnicas](artigo-0047.md)
+
+[Artigo 48.º — Armazenagem](artigo-0048.md)
+
+[Artigo 49.º — Tratamento](artigo-0049.md)
+
+[Artigo 50.º — Regeneração e reciclagem](artigo-0050.md)
+
+[Artigo 51.º — Regras de amostragem e análise](artigo-0051.md)
+
+#### Secção III — Pneus usados
+
+[Artigo 52.º — Objetivos de gestão e metas anuais](artigo-0052.md)
+
+[Artigo 53.º — Regras para a comercialização e recolha](artigo-0053.md)
+
+[Artigo 54.º — Regras para a preparação para reutilização e outras formas de valorização](artigo-0054.md)
+
+#### Secção IV — Resíduos de Equipamentos Elétricos e Eletrónicos
+
+[Artigo 55.º — Princípios de conceção e gestão de equipamentos elétricos e eletrónicos](artigo-0055.md)
+
+[Artigo 56.º — Objetivos e metas anuais de recolha de equipamentos elétricos e eletrónicos](artigo-0056.md)
+
+[Artigo 57.º — Objetivos nacionais de valorização de equipamentos elétricos e eletrónicos](artigo-0057.md)
+
+[Artigo 58.º — Recolha seletiva de resíduos de equipamentos elétricos e eletrónicos](artigo-0058.md)
+
+[Artigo 59.º — Regras específicas para a recolha e transporte](artigo-0059.md)
+
+[Artigo 60.º — Tratamento adequado](artigo-0060.md)
+
+[Artigo 61.º — Regras para o tratamento](artigo-0061.md)
+
+[Artigo 62.º — Preparação para reutilização](artigo-0062.md)
+
+[Artigo 63.º — Transferências de resíduos de equipamentos elétricos e eletrónicos](artigo-0063.md)
+
+[Artigo 64.º — Transferência de equipamentos elétricos e eletrónicos usados suspeitos de serem resíduos](artigo-0064.md)
+
+[Artigo 65.º — Responsabilidade pela recolha de resíduos de equipamentos elétricos e eletrónicos provenientes de utilizadores particulares](artigo-0065.md)
+
+[Artigo 66.º — Responsabilidade pela recolha de resíduos de equipamentos elétricos e eletrónicos provenientes de utilizadores não particulares](artigo-0066.md)
+
+[Artigo 67.º — Financiamento da gestão de resíduos de equipamentos elétricos e eletrónicos provenientes de utilizadores não particulares](artigo-0067.md)
+
+[Artigo 68.º — Sensibilização e informação dos utilizadores](artigo-0068.md)
+
+[Artigo 69.º — Informação para instalações de tratamento](artigo-0069.md)
+
+#### Secção V — Pilhas a acumuladores
+
+[Artigo 70.º — Obrigações dos fabricantes de pilhas ou acumuladores e dos fabricantes dos aparelhos que os contêm](artigo-0070.md)
+
+[Artigo 71.º — Metas anuais de recolha de resíduos de pilhas e acumuladores portáteis](artigo-0071.md)
+
+[Artigo 72.º — Recolha de resíduos de pilhas e acumuladores portáteis](artigo-0072.md)
+
+[Artigo 73.º — Recolha de resíduos de baterias e acumuladores industriais e de baterias e acumuladores para veículos automóveis provenientes de utilizadores finais particulares](artigo-0073.md)
+
+[Artigo 74.º — Recolha de resíduos de baterias e acumuladores industriais e de baterias e acumuladores para veículos automóveis provenientes de utilizadores finais não particulares](artigo-0074.md)
+
+[Artigo 75.º — Rotulagem](artigo-0075.md)
+
+[Artigo 76.º — Tratamento, reciclagem e eliminação de pilhas e acumuladores portáteis e de baterias, acumuladores industriais, baterias e acumuladores para veículos automóveis](artigo-0076.md)
+
+[Artigo 77.º — Tecnologias de fabrico de pilhas e acumuladores e de tratamento e de reciclagem dos respetivos resíduos](artigo-0077.md)
+
+[Artigo 78.º — Pequenos produtores](artigo-0078.md)
+
+[Artigo 79.º — Informação e sensibilização dos utilizadores](artigo-0079.md)
+
+#### Secção VI — Veículos em fim de vida
+
+[Artigo 80.º — Objetivos de gestão](artigo-0080.md)
+
+[Artigo 81.º — Responsabilidade](artigo-0081.md)
+
+[Artigo 82.º — Prevenção](artigo-0082.md)
+
+[Artigo 83.º — Rotulagem, identificação de componentes e informação](artigo-0083.md)
+
+[Artigo 84.º — Funcionamento do sistema integrado de gestão de VFV](artigo-0084.md)
+
+[Artigo 85.º — Cancelamento da matrícula e emissão do certificado de destruição](artigo-0085.md)
+
+[Artigo 86.º — Dispensa de apresentação de documentação](artigo-0086.md)
+
+[Artigo 87.º — Operadores de gestão de VFV](artigo-0087.md)
+
+### Capítulo IV — Colocação no mercado, fiscalização e regime contraordenacional
+
+[Artigo 88.º — Proibições de colocação e disponibilização no mercado](artigo-0088.md)
+
+[Artigo 89.º — Inspeção e fiscalização](artigo-0089.md)
+
+[Artigo 90.º — Contraordenações ambientais](artigo-0090.md)
+
+[Artigo 91.º — Outras contraordenações](artigo-0091.md)
+
+[Artigo 92.º — Instrução e decisão dos processos](artigo-0092.md)
+
+[Artigo 93.º — Apreensão cautelar](artigo-0093.md)
+
+### Capítulo V — Disposições complementares, transitórias e finais
+
+[Artigo 94.º — Aplicação subsidiária do RGGR](artigo-0094.md)
+
+[Artigo 95.º — Outros fluxos específicos](artigo-0095.md)
+
+[Artigo 96.º — Regulamentação](artigo-0096.md)
+
+[Artigo 97.º — Dever de colaboração e apresentação de documentação](artigo-0097.md)
+
+[Artigo 98.º — Regiões autónomas](artigo-0098.md)
+
+[Artigo 99.º — Avaliação da aplicação do regime](artigo-0099.md)
+
+[Artigo 100.º — Qualificação de operadores](artigo-0100.md)
+
+[Artigo 101.º — Normas técnicas para transporte de óleos usados](artigo-0101.md)
+
+[Artigo 102.º — Norma transitória](artigo-0102.md)
+
+[Artigo 103.º — Norma revogatória](artigo-0103.md)
+
+[Artigo 104.º — Entrada em vigor](artigo-0104.md)
+
+[Anexo II — [a que se refere a alínea r) do n.º 1 do artigo 3.º]](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o n.º 5 do artigo 6.º e o n.º 2 do artigo 61.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere o n.º 8 do artigo 6.º)](anexo-iv/anexo.md)
+
+[Anexo V — [a que se refere a alínea b) do n.º 4 do artigo 19.º]](anexo-v/anexo.md)
+
+[Anexo VI — (a que se refere o n.º 5 do artigo 19.º)](anexo-vi/anexo.md)
+
+[Anexo VII — (a que se refere o n.º 5 do artigo 20.º)](anexo-vii/anexo.md)
+
+[Anexo VIII — (a que se referem os n.os 2 e 3 do artigo 26.º, o artigo 27.º e o n.º 1 do artigo 88.º)](anexo-viii/anexo.md)
+
+[Anexo IX — (a que se refere o n.º 3 do artigo 28.º)](anexo-ix/anexo.md)
+
+[Anexo X — (a que se refere o n.º 1 do artigo 57.º)](anexo-x/anexo.md)
+
+[Anexo XI — (a que se refere o n.º 2 do artigo 60.º)](anexo-xi/anexo.md)
+
+[Anexo XII — (a que se refere o n.º 1 do artigo 64.º)](anexo-xii/anexo.md)
+
+[Anexo XIII — [a que se refere a alínea e) do n.º 1, o n.º 4 do artigo 68.º e o n.º 5 do artigo 69.º]](anexo-xiii/anexo.md)
+
+[Anexo XIV — [a que se refere a alínea a) do n.º 2 do artigo 71.º]](anexo-xiv/anexo.md)
+
+[Anexo XV — (a que se refere o n.º 1 do artigo 75.º)](anexo-xv/anexo.md)
+
+[Anexo XVI — (a que se refere o n.º 2 do artigo 82.º)](anexo-xvi/anexo.md)
+
+[Anexo XVII — (a que se refere o n.º 1 do artigo 83.º)](anexo-xvii/anexo.md)
+
+[Parte 1 — Polímeros de base e suas características especiais](anexo-xvii/parte-1.md)
+
+[Parte 2 — Cargas e materiais de reforço](anexo-xvii/parte-2.md)
+
+[Anexo XVIII — (a que se referem os n.os 5 e 9 do artigo 85.º)](anexo-xviii/anexo.md)
+
+[Anexo XIX — [a que se referem os n.os 1, 2, 5, 7 e 8 e as alíneas a) e c) do n.º 9 do artigo 87.º]](anexo-xix/anexo.md)
