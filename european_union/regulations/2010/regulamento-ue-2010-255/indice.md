@@ -40,10 +40,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4b94b95c-5c2c-44c3-ba65-890cecfab2b6.0015.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 20.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/4b94b95c-5c2c-44c3-ba65-890cecfab2b6.0015.02/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/4b94b95c-5c2c-44c3-ba65-890cecfab2b6.0015.02/DOC_1#src.E0003)) JO L 342 de 24.12.2005, p. 20.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/4b94b95c-5c2c-44c3-ba65-890cecfab2b6.0015.02/DOC_1#src.E0004)) JO L 14 de 22.1.1993, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/c2e26240-09be-457e-a83d-b9b05a6fae37.0015.02/DOC_1#src.E0001)) JO L 14 de 22.1.1993, p. 1.
