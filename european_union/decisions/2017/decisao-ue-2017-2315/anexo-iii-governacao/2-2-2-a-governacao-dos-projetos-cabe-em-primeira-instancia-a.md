@@ -1,0 +1,7 @@
+### 2.2.2. A governação dos projetos cabe, em primeira instância, aos Estados-Membros participantes
+
+Quando o Conselho aprovar a lista de projetos para a CEP, é necessário anexar uma lista dos Estados-Membros participantes associados a cada projeto. Os Estados-Membros participantes num projeto terão previamente apresentado coletivamente esse projeto.
+
+Os Estados-Membros participantes associados a um projeto decidirão entre si, por unanimidade, as modalidades e o âmbito da sua cooperação, incluindo o contributo necessário exigido para aderir ao projeto. Estabelecerão as regras de governação do projeto e decidirão da admissão de outros Estados-Membros participantes durante o ciclo do projeto, com estatuto de participante ou de observador. No entanto, seria conveniente elaborar um conjunto comum de regras de governação que possa ser adaptado a cada projeto individual. Tal asseguraria uma forma de normalização na governação de todos os projetos e facilitaria o seu lançamento. No que respeita em particular aos projetos de desenvolvimento de capacidades, a gestão do projeto (especificações, estratégia de aquisição, escolha da agência de execução, seleção das empresas, etc.) será da exclusiva responsabilidade dos Estados-Membros participantes associados ao projeto.
+
+Os Estados-Membros participantes devem informar os Estados-Membros não participantes acerca dos projetos, consoante for adequado.

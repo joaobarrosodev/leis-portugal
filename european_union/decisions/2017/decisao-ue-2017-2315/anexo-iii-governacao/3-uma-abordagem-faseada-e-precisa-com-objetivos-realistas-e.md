@@ -1,0 +1,7 @@
+### 3. Uma abordagem faseada e precisa com objetivos realistas e vinculativos para cada fase
+
+Os compromissos assumidos pelos Estados-Membros participantes serão cumpridos através de esforços nacionais e de projetos concretos.
+
+Uma abordagem faseada e realista é essencial para garantir a participação na CEP de uma vanguarda dos Estados-Membros e, por conseguinte, garantir os seus objetivos em termos de ambição e inclusividade. Muito embora os Estados-Membros participantes envidem esforços no sentido de cumprirem todos os seus compromissos assim que a CEP seja oficialmente lançada, alguns compromissos podem ser cumpridos mais rapidamente do que outros. Para o efeito, tem que ser acordada pelos Estados-Membros participantes uma abordagem faseada.
+
+A organização das fases terá em conta outras questões calendarizadas já existentes (como a implementação do Plano de Ação Europeu de Defesa, o lançamento do próximo Quadro Financeiro Plurianual em 2021 e os compromissos já assumidos pelos Estados-Membros noutros contextos). Duas fases respetivas (2018-2021 e 2021-2025) permitirão a sequenciação dos compromissos. Depois de 2025, terá lugar um processo de reapreciação. Para o efeito, os Estados-Membros participantes avaliarão o cumprimento de todos os compromissos da CEP e decidirão sobre novos compromissos, com vista a iniciar uma nova etapa rumo a uma integração europeia de segurança e defesa.
