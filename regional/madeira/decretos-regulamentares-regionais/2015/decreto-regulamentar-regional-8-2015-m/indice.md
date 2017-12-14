@@ -20,7 +20,7 @@
 
 [Artigo 6.º — Serviços da administração indireta](artigo-0006.md)
 
-[Artigo 7.º — Setor empresarial da Região Autónoma da Madeira](artigo-0007.md)
+[Artigo 7.º — Setor empresarial da Região Autónoma da Madeira e entidades tuteladas](artigo-0007.md)
 
 #### Secção II — Gabinete do Secretário Regional
 
@@ -61,6 +61,8 @@
 [Artigo 21.º — Revogação](artigo-0021.md)
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 13.º)](anexo-i/anexo.md)
 
