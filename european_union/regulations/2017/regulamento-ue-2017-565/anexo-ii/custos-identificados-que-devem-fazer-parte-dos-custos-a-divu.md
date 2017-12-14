@@ -1,0 +1,18 @@
+#### Custos identificados que devem fazer parte dos custos a divulgar aos clientes ([^14^](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0014))
+
+| Elementos de custos a divulgar | Exemplos: |  |
+| --- | --- | --- |
+| **Encargos pontuais relativos à prestação de um serviço de investimento** | Todos os custos e encargos pagos à empresa de investimento no início ou no fim do(s) serviço(s) de investimento prestado(s). | Comissões de depósito, comissões de rescisão e custos de mudança [(^1^)](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0015). |
+| **Encargos correntes relativos à prestação de um serviço de investimento** | Todos os custos e encargos correntes pagos às empresas de investimento pelos serviços prestados ao cliente. | Comissões de gestão, comissões de consultoria, comissões de custódia. |
+| **Todos os custos relacionados com transações iniciadas no decurso da prestação de um serviço de investimento** | Todos os custos e encargos relacionados com transações realizadas pela empresa de investimento ou por outras partes. | Comissões de corretagem [(^2^)](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0016), encargos de entrada e saída pagos ao gestor do fundo, comissões da plataforma, majorações (incorporadas no preço da transação), imposto de selo, imposto sobre as transações e custos cambiais. |
+| **Quaisquer encargos relacionados com serviços auxiliares** | Quaisquer custos e encargos relacionados com serviços auxiliares que não estejam incluídos nos custos supramencionados. | Custos de estudos. Custos de custódia. |
+| **Custos esporádicos** |  | Comissões de desempenho |
+| (^1^)Os custos de mudança devem ser entendidos como os custos (caso existem) incorridos pelos investidores através da mudança de uma empresa de investimento para uma outra empresa de investimento. (^2^)As comissões de corretagem devem ser entendidas como os custos cobrados pelas empresas de investimento para a execução de ordens. |  |  |
+
+| Elementos de custos a divulgar | Exemplos: |  |
+| --- | --- | --- |
+| **Encargos pontuais** | Todos os custos e encargos (incluídos no preço ou acrescidos ao preço do instrumento financeiro) pagos aos fornecedores do produto no início ou no final do investimento no instrumento financeiro. | Comissão de gestão concentrada no início do período, comissão de estruturação [(^1^)](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0017), comissão de distribuição. |
+| **Encargos correntes** | Todos os custos e encargos correntes relacionados com a gestão do produto financeiro que são deduzidos do valor do instrumento financeiro durante o investimento no instrumento financeiro. | Comissões de gestão, custos de serviço, comissões de *swap*, custos e comissões de empréstimo de valores mobiliários, custos de financiamento. |
+| **Todos os custos relacionados com as transações** | Todos os custos e encargos incorridos em resultado da aquisição e alienação de investimentos. | Comissões de corretagem, encargos de entrada e saída pagos pelo fundo, majorações incorporadas no preço da transação, imposto de selo, imposto sobre as transações e custos cambiais. |
+| **Custos esporádicos** |  | Comissões de desempenho |
+| (^1^)As comissões de estruturação devem ser entendidas como as comissões cobradas pelos produtores de produtos de investimento estruturados para estruturar os produtos. Podem abranger uma gama mais vasta de serviços prestados pelo produtor. |  |  |
