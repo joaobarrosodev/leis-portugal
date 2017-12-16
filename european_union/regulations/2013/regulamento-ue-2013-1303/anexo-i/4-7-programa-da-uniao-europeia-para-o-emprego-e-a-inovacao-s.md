@@ -1,4 +1,4 @@
-### 4.7. Programa da União Europeia para o Emprego e a Inovação Social («EaSI») ([^27^](http://publications.europa.eu/resource/cellar/61c22d49-61d5-49a5-934e-7dcd2d0e9240.0016.02/DOC_2#E0027))
+### 4.7. Programa da União Europeia para o Emprego e a Inovação Social («EaSI») ([^27^](http://publications.europa.eu/resource/cellar/30e482ef-58e0-46c6-be50-c64fa3fab120.0016.02/DOC_1#E0027))
 
 1. Os Estados-Membros devem promover e assegurar, em conformidade com o artigo 4.º, n.º 6, uma coordenação eficaz entre o Programa da União Europeia para o Emprego e a Inovação Social («EaSI») e o apoio que os FEEI prestam, no âmbito dos objetivos temáticos de emprego e de inclusão social. Isto inclui a coordenação do apoio prestado no âmbito do eixo EURES do EaSI com ações para melhorar a mobilidade laboral transnacional apoiado pelo FSE de modo a promover a mobilidade geográfica dos trabalhadores e fomentar as oportunidades de emprego, bem como a coordenação entre o apoio dado pelos FEEI em prol do autoemprego, do empreendedorismo, da criação de empresas e empresas sociais e o apoio do EaSI ao abrigo do eixo microfinanciamento e empreendedorismo social.
 

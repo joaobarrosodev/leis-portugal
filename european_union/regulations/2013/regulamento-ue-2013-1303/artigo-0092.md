@@ -1,16 +1,16 @@
 ###### Artigo 92.º — Recursos para o objetivo de Investimento no Crescimento e no Emprego e para o objetivo da Cooperação Territorial Europeia
 
-1. Os recursos destinados ao objetivo de Investimento no Crescimento e no Emprego ascendem a 96,33 % dos recursos globais (ou seja, um montante total de 313 197 435 409 EUR) e repartem-se do seguinte modo:
+1. Os recursos destinados ao objetivo de Investimento no Crescimento e no Emprego correspondem a 96,09 % dos recursos globais (ou seja, um montante total de 317 103 114 309 EUR) e repartem-se do seguinte modo:
 
-a) 52,45 % (ou seja, um montante total de 164 279 015 916 EUR) para as regiões menos desenvolvidas;
+a) 48,64 % (ou seja, um montante total de 160 498 028 177 EUR) para as regiões menos desenvolvidas;
 
-b) 10,24 % (ou seja, um montante total de 32 084 931 311 EUR) para as regiões em transição;
+b) 10,19 % (ou seja, um montante total de 33 621 675 154 EUR) para as regiões em transição;
 
-c) 15,67 % (ou seja, um montante total de 49 084 308 755 EUR) para as regiões mais desenvolvidas;
+c) 15,43 % (ou seja, um montante total de 50 914 723 304 EUR) para as regiões mais desenvolvidas;
 
-d) 21,19 % (ou seja, um montante total de 66 362 384 703 EUR) para os Estados-Membros apoiados pelo Fundo de Coesão;
+d) 20,01 % (ou seja, um montante total de 66 029 882 135 EUR), para os Estados-Membros apoiados pelo Fundo de Coesão;
 
-e) 0,44 % (ou seja, um montante total de 1 386 794 724 EUR) sob a forma de financiamento adicional para as regiões ultraperiféricas identificadas no artigo 349.º do TFUE e para as regiões do nível NUTS 2 que cumpram os critérios estabelecidos no artigo 2.º do Protocolo n.º 6 do Ato de Adesão de 1994.
+e) 0,42 % (ou seja, um montante total de 1 378 882 914 EUR) sob a forma de financiamento adicional, para as regiões ultraperiféricas identificadas no artigo 349.º do TFUE e para as regiões do nível NUTS 2 que cumpram os critérios estabelecidos no artigo 2.º do Protocolo n.º 6 do Ato de Adesão de 1994.
 
 2. Para além dos montantes previstos no artigo 91.º e no n.º 1 do presente artigo, para os anos de 2014 e 2015 são disponibilizados montantes adicionais de 94 200 000 EUR e de 92 400 000 EUR, respetivamente, conforme estabelecido no anexo VII, sob «Ajustamentos adicionais». Estes montantes são fixados na decisão da Comissão a que se refere o artigo 91.º, n.º 2.
 
@@ -18,7 +18,7 @@ e) 0,44 % (ou seja, um montante total de 1 386 794 724 EUR) sob a forma de finan
 
 4. A fim de assegurar a atribuição de investimento suficiente ao emprego dos jovens, à mobilidade laboral, ao conhecimento, à inclusão social e à luta contra a pobreza, a quota de recursos dos Fundos Estruturais disponível para a planificação de programas operacionais no âmbito do objetivo de Investimento no Crescimento e no Emprego atribuída pelo FSE a cada Estado-Membro não pode ser inferior à quota correspondente do FSE para esse Estado-Membro atribuída nos programas operacionais a título dos objetivos da Convergência e da Competitividade Regional e do Emprego para o período de programação 2007-2013. A esta quota deve ser acrescentado o montante adicional para cada Estado-Membro determinado de acordo com o método estabelecido no anexo IX para assegurar que a quota do FSE enquanto percentagem dos recursos combinados totais para os Fundos Estruturais e o Fundo de Coesão a nível da União, excluindo o apoio do Fundo de Coesão para as infraestruturas de transporte no âmbito do MIE referido no n.º 6, e o apoio dos Fundos Estruturais para o auxílio às pessoas mais carenciadas referido no n.º 7, nos Estados-Membros não seja inferior a 23,1 %. Para efeitos de aplicação do presente número, considera-se que o investimento concedido pelo FSE à Iniciativa para o Emprego dos Jovens é integrado na parte dos Fundos Estruturais imputada ao FSE.
 
-5. Os recursos destinados à Iniciativa para o Emprego dos Jovens ascendem a 3 000 000 000 EUR a título da dotação específica destinada à Iniciativa para o Emprego dos Jovens e a pelo menos 3 000 000 000 EUR a título do investimento do FSE especificamente orientado para esse objetivo.
+5. Os recursos destinados à IEJ ascendem a 4 039 707 225 EUR a título da dotação específica destinada à IEJ e, pelo menos, 4 039 707 225 EUR a título do investimento do FSE especificamente orientado para esse objetivo.
 
 6. O montante do apoio do Fundo de Coesão a transferir para o MIE é de 10 000 000 000 EUR. Deve ser consagrado a projetos de infraestruturas de transportes em conformidade com o Regulamento (UE) n.º 1316/2013 exclusivamente nos Estados-Membros elegíveis para financiamento a título do Fundo de Coesão.
 
@@ -40,6 +40,6 @@ As dotações anuais correspondentes ao apoio dos Fundos Estruturais a que se re
 
 8. São atribuídos 330 000 000 EUR, dos recursos dos Fundos Estruturais para o objetivo de Investimento no Crescimento e no Emprego, a ações inovadoras geridas direta ou indiretamente pela Comissão no domínio do desenvolvimento urbano sustentável.
 
-9. Os recursos destinados ao objetivo da Cooperação Territorial Europeia ascendem a 2,75 % dos recursos globais para autorizações orçamentais dos Fundos para o período de 2014 a 2020 (ou seja, um montante total de 8 948 259 330 EUR).
+9. Os recursos destinados ao objetivo de Cooperação Territorial Europeia correspondem a 2,69 % dos recursos globais para autorização orçamental dos Fundos, para o período de 2014 a 2020 (ou seja, um montante total de 8 865 148 841 EUR).
 
 10. Para efeitos do presente artigo, dos artigos 18.º, 91.º, 93.º, 95.º, 99.º e 120.º, do anexo I e do anexo X do presente regulamento, do artigo 4.º do Regulamento do FEDER, dos artigos 4.º e 16.º a 23.º do Regulamento do FSE, e do artigo 3.º, n.º 3, do Regulamento do CTE, a região ultraperiférica de Maiote é considerada uma região NUTS de nível 2, ficando abrangida pela categoria de região menos desenvolvida. Para efeitos do artigo 3.º, n.^os^ 1 e 2, do Regulamento CTE, as regiões de Maiote e de Saint Martin são consideradas regiões NUTS de nível 3.
