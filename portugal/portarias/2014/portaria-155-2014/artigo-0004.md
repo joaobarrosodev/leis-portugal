@@ -2,7 +2,7 @@
 
 1 - A área geográfica de produção da IG «Terras do Dão» corresponde à área prevista no anexo I da presente portaria da qual faz parte integrante e abrange:
 
-a) Do distrito de Aveiro, no município de Sever do Vouga, a freguesia Couto de Esteves e da União de Freguesias de Cedrim e Paradela, apenas a freguesia de Cedrim;
+a) Do distrito de Aveiro, no município de Sever do Vouga, da União de Freguesias de Cedrim e Paradela, apenas a freguesia de Cedrim;
 
 b) Do distrito de Coimbra, todas as freguesias dos municípios de Arganil, Oliveira do Hospital e Tábua;
 
@@ -12,6 +12,8 @@ d) Do distrito de Viseu, todas as freguesias dos municípios de Carregal do Sal,
 
 2 - A área geográfica de produção de vinhos e vinho espumante com direito a serem comercializados com a indicação complementar da sub-região «Terras de Lafões» é a seguinte:
 
-a) Do distrito de Aveiro, no município de Sever do Vouga, a freguesia Couto de Esteves e da União de Freguesias de Cedrim e Paradela, apenas a freguesia de Cedrim;
+a) Do distrito de Aveiro, no município de Sever do Vouga, da União de Freguesias de Cedrim e Paradela, apenas a freguesia de Cedrim;
 
 b) Do distrito de Viseu, todas as freguesias dos municípios de Oliveira de Frades, São Pedro do Sul, Vouzela e Castro Daire e as freguesias de Bodiosa, Calde, Campo, Lordosa e Ribafeita do município de Viseu.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 378/2017 - Diário da República n.º 241/2017, Série I de 2017-12-18](https://diariodarepublica.pt/dr/detalhe/portaria/378-2017-114365363), em vigor a partir de 2017-12-19
