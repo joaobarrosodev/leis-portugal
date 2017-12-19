@@ -1,0 +1,11 @@
+###### Artigo 8.º — Pagamento da taxa de justiça e benefício do apoio judiciário
+
+1 - O responsável pelo prévio pagamento da taxa de justiça ou de outra quantia devida a título de custas, de multa ou outra penalidade deve indicar, em campo próprio dos formulários de apresentação de peça processual constantes do sistema informático de suporte à atividade dos tribunais administrativos e fiscais, a referência que consta do documento único de cobrança (DUC), encontrando-se dispensado de juntar ao processo o respetivo documento comprovativo do pagamento.
+
+2 - Nos casos referidos no número anterior, a comprovação do prévio pagamento é efetuada automaticamente por comunicação entre o Sistema de Cobranças do Estado, o sistema informático de registo das custas processuais e o sistema informático de suporte à atividade dos tribunais administrativos e fiscais.
+
+3 - Nos casos em que cabe à secretaria notificar o responsável para o pagamento da taxa de justiça ou de outra quantia devida a título de custas, de multa ou outra penalidade, e seja emitida guia acompanhada de DUC para esse efeito, a comprovação do pagamento efetua-se automaticamente por simples comunicação eletrónica entre os sistemas referidos no número anterior, estando o responsável pelo pagamento dispensado de indicar, nos termos do n.º 1, a referência que consta do DUC.
+
+4 - Nos casos em que a lei exija a junção de documento comprovativo do pagamento das quantias a que se refere o n.º 1, o mesmo é apresentado por transmissão eletrónica de dados, nos termos da alínea b) do n.º 1 do artigo 5.º
+
+5 - O pedido ou a concessão do benefício do apoio judiciário são comprovados através da apresentação, por transmissão eletrónica de dados, dos correspondentes documentos comprovativos, nos termos definidos para os restantes documentos na alínea b) do n.º 1 do artigo 5.º
