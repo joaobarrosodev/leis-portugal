@@ -39,3 +39,5 @@ g) As associações candidatam os seus dirigentes através do preenchimento de u
 3 - Todos os procedimentos são executados em formato electrónico.
 
 4 - As candidaturas estão sujeitas às vagas existentes por acção de formação, devendo existir no mínimo 10 e no máximo 20 por cada acção.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 382/2017 - Diário da República n.º 243/2017, Série I de 2017-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/382-2017-114384688), em vigor a partir de 2017-12-21

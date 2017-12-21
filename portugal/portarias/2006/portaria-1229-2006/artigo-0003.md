@@ -31,3 +31,5 @@ Candidatos e destinatários
 1 - São candidatas às medidas de apoio do Programa Formar as associações de jovens inscritas no RNAJ que pretendam dotar os seus dirigentes associativos da formação necessária à execução das actividades que desenvolvem.
 
 2 - São destinatários do apoio formativo prestado no âmbito do Programa Formar os dirigentes associativos das associações de jovens inscritas no RNAJ.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 382/2017 - Diário da República n.º 243/2017, Série I de 2017-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/382-2017-114384688), em vigor a partir de 2017-12-21

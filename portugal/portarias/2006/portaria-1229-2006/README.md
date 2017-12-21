@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-11-15 | Portaria n.º 1229/2006 |
 | 2007-09-26 | Declaração de Rectificação n.º 1/2007 |
+| 2017-12-21 | Portaria n.º 382/2017 |
