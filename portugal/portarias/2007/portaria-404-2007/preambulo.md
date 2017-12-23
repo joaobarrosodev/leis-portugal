@@ -30,13 +30,17 @@ O curso cujo funcionamento é autorizado pela presente portaria rege-se pelo dis
 
 Duração
 
-O curso tem a duração de três semestres lectivos.
+O curso tem a duração de dois semestres letivos.
+
+> Alterado pelo/a [Portaria n.º 374/2017](https://diariodarepublica.pt/dr/detalhe/portaria/374-2017-114365359), publicado em 2017-12-18.
 
 4.º
 
 Créditos
 
-O número de créditos, segundo o sistema europeu de transferência e acumulação de créditos, necessário à obtenção do diploma de especialização em Enfermagem de Reabilitação é de 90.
+O número de créditos, segundo o sistema europeu de transferência e acumulação de créditos, necessário à obtenção do diploma de especialização em Enfermagem de Reabilitação é de 60.
+
+> Alterado pelo/a [Portaria n.º 374/2017](https://diariodarepublica.pt/dr/detalhe/portaria/374-2017-114365359), publicado em 2017-12-18.
 
 5.º
 

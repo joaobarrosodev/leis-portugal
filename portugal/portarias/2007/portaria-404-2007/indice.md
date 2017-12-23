@@ -2,4 +2,4 @@
 
 [preambulo](preambulo.md)
 
-[ANEXO — Instituto Politécnico de Saúde do Norte](anexo/anexo.md)
+[ANEXO — Escola Superior de Saúde do Vale do Ave do Instituto Politécnico de Saúde do Norte](anexo/anexo.md)
