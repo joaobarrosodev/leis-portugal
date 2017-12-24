@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-12-03 | Regulamento (CE) n.° 1370/2007 do Parlamento Europeu e do Conselho, de 23 de Outubro de 2007 |
+| 2017-12-24 | REGULAMENTO (UE) 2016/2338 |

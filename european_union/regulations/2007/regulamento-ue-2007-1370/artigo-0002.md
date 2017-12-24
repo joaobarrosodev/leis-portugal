@@ -18,7 +18,7 @@ g) «Compensação por serviço público», qualquer vantagem, nomeadamente fina
 
 h) «Adjudicação por ajuste directo», a adjudicação de um contrato de serviço público a um determinado operador de serviços públicos sem qualquer processo prévio de concurso;
 
-i) «Contrato de serviço público», um ou vários actos juridicamente vinculativos que estabeleçam o acordo entre uma autoridade competente e um operador de serviço público para confiar a este último a gestão e a exploração dos serviços públicos de transporte de passageiros sujeitos às obrigações de serviço público. Nos termos da legislação dos Estados-Membros, o contrato pode consistir igualmente numa decisão aprovada pela autoridade competente: — sob a forma de um acto individual de tipo legislativo ou regulamentar, ou — que inclua as condições em que a autoridade competente presta ela própria os serviços ou confia a sua prestação a um operador interno;
+i) «Contrato de serviço público», um ou vários actos juridicamente vinculativos que estabeleçam o acordo entre uma autoridade competente e um operador de serviço público para confiar a este último a gestão e a exploração dos serviços públicos de transporte de passageiros sujeitos às obrigações de serviço público. Nos termos da legislação dos Estados-Membros, o contrato pode consistir igualmente numa decisão aprovada pela autoridade competente:
 
 — sob a forma de um acto individual de tipo legislativo ou regulamentar, ou
 
@@ -30,4 +30,6 @@ k) «Valor», o valor de um serviço, linha, contrato de serviço público ou re
 
 l) «Regra geral», a medida que é aplicável sem discriminação a todos os serviços de transporte público de passageiros de um mesmo tipo numa determinada zona geográfica da responsabilidade de uma autoridade competente;
 
-m) «Serviço público integrado de transporte de passageiros», um serviço de transportes interligados no interior de uma zona geográfica determinada, com um serviço de informações, sistema de bilhética e horário únicos.
+m) «Serviço público integrado de transporte de passageiros», um serviço de transportes interligados no interior de uma zona geográfica determinada, com um serviço de informações, sistema de bilhética e horário únicos;
+
+a-A) «Serviços públicos de transporte ferroviário de passageiros», o transporte público ferroviário de passageiros, excluindo o transporte de passageiros por outros sistemas guiados, como os metropolitanos ou os metropolitanos ligeiros de superfície.
