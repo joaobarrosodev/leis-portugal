@@ -1,17 +1,19 @@
-###### Artigo 6.º — Requisitos de reconhecimento
+###### Artigo 6.º — Requisitos de reconhecimento das EGF
 
 1 - Podem ser reconhecidas como EGF as entidades que cumpram os seguintes requisitos:
 
-a) Prossigam os objetivos previstos no artigo 3.º;
+a) Prossigam os objetivos previstos no n.º 1 do artigo 3.º;
 
-b) Tenham como objeto social a silvicultura, gestão e exploração florestal;
+b) Tenham como objeto social a silvicultura, a gestão e exploração florestais e, no caso das associações, a prestação de serviços aos seus associados nessas áreas;
 
-c) Revistam a forma jurídica de cooperativa agrícola, de sociedade por quotas, de sociedade anónima;
+c) Revistam a forma jurídica de cooperativa agrícola, de associação com personalidade jurídica, de sociedade por quotas ou de sociedade anónima;
 
-d) Apresentem uma área mínima de ativos sob sua gestão, de acordo com o disposto no artigo anterior;
+d)  (Revogada.)
 
 e) Disponham de certificação florestal ou comprometam-se a dispor nos termos referidos no número seguinte e no artigo 8.º;
 
 f) Demonstrem capacidade de gestão adequada aos objetivos a alcançar.
 
 2 - As entidades devem ainda assumir o compromisso, aquando da entrega do pedido de reconhecimento, de promover a certificação florestal dos ativos sob sua gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2017 - Diário da República n.º 242/2017, Série I de 2017-12-19](https://diariodarepublica.pt/dr/detalhe/lei/111-2017-114380262), em vigor a partir de 2017-12-24

@@ -1,3 +1,7 @@
-###### Artigo 3.º — Objetivos das entidades de gestão florestal
+###### Artigo 3.º — Objetivos das EGF e das UGF
 
-As EGF visam promover e facilitar a gestão conjunta dos espaços florestais, preferencialmente no minifúndio, segundo os princípios da gestão florestal sustentável, através da constituição de áreas de exploração que permitam proporcionar a valorização e rendibilidade adequada dos ativos.
+1 - As EGF visam promover e facilitar a gestão conjunta dos espaços florestais, preferencialmente no minifúndio, segundo os princípios da gestão florestal sustentável, através da constituição de áreas de exploração que permitam proporcionar a valorização e rendibilidade adequada dos ativos.
+
+2 - As UGF visam promover e facilitar a gestão conjunta dos espaços florestais contínuos, preferencialmente no minifúndio e pelos próprios proprietários agregados em cooperativas ou associações, segundo os princípios da gestão florestal sustentável, em áreas que permitam proporcionar a valorização e rendibilidade adequada dos ativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2017 - Diário da República n.º 242/2017, Série I de 2017-12-19](https://diariodarepublica.pt/dr/detalhe/lei/111-2017-114380262), em vigor a partir de 2017-12-24
