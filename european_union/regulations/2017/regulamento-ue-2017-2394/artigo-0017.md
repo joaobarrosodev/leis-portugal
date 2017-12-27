@@ -1,0 +1,11 @@
+###### Artigo 17.º — Início de uma ação coordenada e designação do coordenador
+
+1. Caso haja uma suspeita razoável de infração generalizada, as autoridades competentes às quais a referida infração diga respeito dão início a uma ação coordenada com base num acordo entre si. Os serviços de ligação únicos aos quais a referida infração diga respeito e a Comissão são notificados, sem demora, do início da ação coordenada.
+
+2. As autoridades competentes a que a infração generalizada de que há suspeita diz respeito designam de entre si uma autoridade competente a que a referida infração diga respeito como coordenador. Se essas autoridades competentes não conseguirem chegar a acordo a respeito da designação, a Comissão assume a função de coordenador.
+
+3. Se a Comissão tiver uma suspeita razoável da ocorrência de uma infração generalizada ao nível da União, notifica sem demora as autoridades e os serviços de ligação únicos a que a alegada infração diz respeito, nos termos do artigo 26.º. Na notificação, a Comissão indica os fundamentos que justificam a eventual ação coordenada. As autoridades competentes às quais a infração generalizada ao nível da União de que há suspeita diz respeito procedem às devidas investigações com base nas informações de que disponham ou a que tenham facilmente acesso. As autoridades competentes às quais a infração generalizada ao nível da União de que há suspeita diz respeito comunicam os resultados dessas investigações às outras autoridades competentes, aos serviços de ligação únicos a que a referida infração diz respeito e à Comissão nos termos do artigo 26.º, no prazo de um mês a contar da data de notificação da Comissão. Caso as investigações revelem a eventual ocorrência de uma infração generalizada ao nível da União, as autoridades competentes a que a infração diz respeito dão início à ação coordenada e tomam as medidas previstas no artigo 19.º e, se for caso disso, as medidas previstas nos artigos 20.º e 21.º.
+
+4. As ações coordenadas iniciadas referidas no n.º 3 são coordenadas pela Comissão.
+
+5. Uma autoridade competente associa-se à ação coordenada se, durante esta última, se tornar manifesto que a infração generalizada ou a infração generalizada ao nível da União lhe diz respeito.

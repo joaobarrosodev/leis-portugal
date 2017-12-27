@@ -1,0 +1,9 @@
+###### Artigo 32.º — Cooperação internacional
+
+1. Na medida do necessário para alcançar o objetivo do presente regulamento, a União colabora com países terceiros e com as organizações internacionais competentes nos domínios abrangidos pelo presente regulamento, a fim de defender os interesses dos consumidores. A União e os países terceiros interessados podem celebrar acordos que estabeleçam disposições em matéria de cooperação, incluindo o estabelecimento de disposições de assistência mútua, e o intercâmbio de informações confidenciais e de programas de pessoal.
+
+2. Os acordos celebrados entre a União e países terceiros em matéria de cooperação e assistência mútua na proteção e no reforço dos interesses dos consumidores devem respeitar as regras de proteção de dados aplicáveis à transferência de dados pessoais para países terceiros.
+
+3. Sempre que uma autoridade competente receber de uma autoridade de um país terceiro informações que sejam pertinentes para as autoridades competentes de outros Estados-Membros, comunica-as a essas autoridades competentes, na medida em que o permitam os acordos bilaterais de assistência com esse país terceiro aplicáveis e na medida em que essas informações estejam de acordo com a legislação da União relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais.
+
+4. As informações comunicadas ao abrigo do presente regulamento podem ser comunicadas também a uma autoridade competente de um país terceiro por uma autoridade competente, ao abrigo de um acordo bilateral de assistência com esse país terceiro, desde que tenha sido obtida a aprovação da autoridade competente que primeiro comunicou a informação, e desde que a aprovação esteja de acordo com a legislação da União relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais.

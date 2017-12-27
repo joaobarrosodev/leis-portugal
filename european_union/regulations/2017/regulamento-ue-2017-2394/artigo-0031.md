@@ -1,0 +1,5 @@
+###### Artigo 31.º — Intercâmbio de funcionários entre autoridades competentes
+
+1. As autoridades competentes podem participar em programas de intercâmbio de funcionários com outros Estados-Membros, no intuito de reforçar a cooperação. As autoridades competentes tomam as medidas necessárias para permitir que os funcionários de outros Estados-Membros participem ativamente nas suas atividades. Para o efeito, esses funcionários são autorizados a desempenhar as funções que lhes forem confiadas pela autoridade competente de acolhimento, nos termos da lei deste.
+
+2. Durante o intercâmbio, a responsabilidade civil e penal do funcionário é idêntica à dos funcionários da autoridade competente de acolhimento. Os funcionários dos outros Estados-Membros cumprem as normas profissionais e as pertinentes normas de conduta internas da autoridade competente de acolhimento. As normas de conduta garantem, em particular, a proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais, a equidade processual e o devido cumprimento das normas de confidencialidade e sigilo profissional e comercial estabelecidas no artigo 33.º.
