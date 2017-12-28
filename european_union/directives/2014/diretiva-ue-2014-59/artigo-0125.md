@@ -10,9 +10,9 @@ i) uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Re
 
 ii) no que respeita às Diretivas 2002/65/CE e 2005/60/CE, as autoridades competentes para assegurar o cumprimento dos requisitos previstos nessas diretivas pelas instituições de crédito e pelas instituições financeiras,
 
-iii) no que respeita à Diretiva 2014/49/UE do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0022)), uma autoridade designada na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva,
+iii) no que respeita à Diretiva 2014/49/UE do Parlamento Europeu e do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0023)), uma autoridade designada na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva,
 
-iv) no que respeita à Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0023)), a autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva.
+iv) no que respeita à Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0024)), a autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, dessa diretiva.
 
 2) Ao artigo 40.º, n.º 6, é aditado o seguinte parágrafo:
 

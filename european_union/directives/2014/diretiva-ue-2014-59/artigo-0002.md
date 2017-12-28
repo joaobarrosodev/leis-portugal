@@ -42,7 +42,7 @@
 
 20) «Poder de resolução», um poder referido nos artigos 63.º a 72.º;
 
-21) «Autoridade competente», uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, incluindo o Banco Central Europeu no que diz respeito às funções específicas que lhe são atribuídas pelo Regulamento (UE) n.º 1024/2013 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0001));
+21) «Autoridade competente», uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, incluindo o Banco Central Europeu no que diz respeito às funções específicas que lhe são atribuídas pelo Regulamento (UE) n.º 1024/2013 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0001));
 
 22) «Ministérios competentes», os ministérios das finanças, ou outros ministérios dos Estados-Membros, responsáveis pelas decisões económicas, financeiras e orçamentais a nível nacional no âmbito das competências nacionais, designados nos termos do artigo 3.º, n.º 5;
 
@@ -100,7 +100,11 @@ b) A aplicação coordenada de instrumentos de resolução e o exercício coorde
 
 47) «Processos normais de insolvência», procedimentos coletivos de insolvência que determinam a inibição parcial ou total de um devedor e a designação de um liquidatário ou de um administrador, normalmente aplicáveis às instituições ao abrigo do direito nacional, e que podem ser específicos para essas instituições ou geralmente aplicáveis às pessoas singulares ou coletivas;
 
-48) «Instrumentos de dívida» referidos no artigo 63.º, n.º 1, alíneas g) e j), obrigações e outros títulos de dívida negociáveis, instrumentos que originam ou reconhecem uma dívida e instrumentos que conferem direitos a adquirir instrumentos de dívida;
+48) «Instrumentos de dívida»:
+
+i) para efeitos do artigo 63.º, n.º 1, alíneas g) e j), obrigações e outros títulos de dívida negociáveis, instrumentos que originam ou reconhecem uma dívida e instrumentos que conferem direitos a adquirir instrumentos de dívida; e
+
+ii) para efeitos do artigo 108.º, obrigações e outros títulos de dívida negociáveis e instrumentos que originam ou reconhecem uma dívida;
 
 49) «Instituição-mãe num Estado-Membro», uma instituição-mãe num Estado-Membro na aceção do artigo 4.º, n.º 1, ponto 28, do Regulamento (UE) n.º 575/2013;
 
@@ -196,9 +200,9 @@ b) A aplicação coordenada de instrumentos de resolução e o exercício coorde
 
 95) «Depósitos elegíveis», depósitos elegíveis na aceção do artigo 2.º, n.º 1, ponto 4, da Diretiva 2014/49/UE;
 
-96) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0002));
+96) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0002));
 
-97) «Acordo de garantia financeira com transferência de titularidade», um acordo de garantia financeira com transferência de titularidade na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0003));
+97) «Acordo de garantia financeira com transferência de titularidade», um acordo de garantia financeira com transferência de titularidade na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0003));
 
 98) «Convenção de compensação e de novação» (*netting agreement*), um acordo ao abrigo do qual determinados créditos ou obrigações podem ser convertidos num único crédito líquido, incluindo convenções de compensação e de novação com vencimento antecipado (*close-out netting agreements*) nos termos dos quais, caso ocorra um acontecimento que desencadeia a execução (independentemente da forma como esteja definido e do lugar onde esteja definido), as obrigações das partes são antecipadas, passando a ser imediatamente devidas, ou são extintas e, em qualquer dos casos, são convertidas num único crédito líquido, ou por ele substituídas, incluindo a «cláusula de compensação com vencimento antecipado» (*close-out netting provisions*) na aceção do artigo 2.º, n.º 1, alínea n), subalínea i), da Diretiva 2002/47/CE e a «compensação» na aceção do artigo 2.º, alínea k), da Diretiva 98/26/CE;
 
@@ -244,11 +248,11 @@ f) Acordos-quadro respeitantes a todos os tipos de contratos ou acordos referido
 
 104) «Depositante», um depositante na aceção do artigo 2.º, n.º 1, ponto 6, da Diretiva 2014/49/UE;
 
-105) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0004));
+105) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0004));
 
 106) «Autoridade macroprudencial nacional designada», a autoridade encarregada de aplicar a política macroprudencial a que se refere a recomendação B1 da Recomendação do Comité Europeu do Risco Sistémico, de 22 de dezembro de 2011, sobre o mandato macroprudencial das autoridades nacionais (ESRB/2011/3);
 
-107) «Micro, pequenas e médias empresas», as micro, pequenas e médias empresas definidas em função do critério do volume de negócios anual referido no artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0005));
+107) «Micro, pequenas e médias empresas», as micro, pequenas e médias empresas definidas em função do critério do volume de negócios anual referido no artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0005));
 
 108) «Mercado regulamentado», um mercado regulamentado na aceção do artigo 4.º, n.º 1, ponto 21, da Diretiva 2014/65/UE.
 

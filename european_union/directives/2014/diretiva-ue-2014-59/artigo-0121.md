@@ -4,7 +4,7 @@ A Diretiva 2007/36/CE é alterada do seguinte modo:
 
 1) Ao artigo 1.º, é aditado o seguinte número:
 
-«4. Os Estados-Membros asseguram que a presente diretiva não é aplicável em caso de recurso aos instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*6^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0019)).
+«4. Os Estados-Membros asseguram que a presente diretiva não é aplicável em caso de recurso aos instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*6^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0020)).
 
 2) Ao artigo 5.º, são aditados os seguintes números:
 

@@ -4,9 +4,9 @@ A Diretiva 2001/24/CE é alterada do seguinte modo:
 
 1) Ao artigo 1.º, são aditados os seguintes números:
 
-«3. A presente diretiva é também aplicável às empresas de investimento na aceção do artigo 4.º, n.º 1, ponto 2, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0013)) e às suas sucursais situadas em Estados-Membros diferentes do da sua sede.
+«3. A presente diretiva é também aplicável às empresas de investimento na aceção do artigo 4.º, n.º 1, ponto 2, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0014)) e às suas sucursais situadas em Estados-Membros diferentes do da sua sede.
 
-4. Em caso de aplicação dos instrumentos de resolução e de exercício dos poderes de resolução previstos na Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0014)), a presente diretiva é também aplicável às instituições financeiras, às empresas e às empresas-mãe abrangidas pela Diretiva 2014/59/UE.
+4. Em caso de aplicação dos instrumentos de resolução e de exercício dos poderes de resolução previstos na Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0015)), a presente diretiva é também aplicável às instituições financeiras, às empresas e às empresas-mãe abrangidas pela Diretiva 2014/59/UE.
 
 5. Os artigos 4.º e 7.º da presente diretiva não são aplicáveis caso se aplique o artigo 83.º da Diretiva 2014/59/UE.
 
@@ -34,7 +34,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 — "Processo de liquidação", um processo coletivo aberto e controlado pelas autoridades administrativas ou judiciais de um Estado-Membro com o objetivo de proceder à liquidação dos bens, sob fiscalização dessas autoridades, inclusive quando esse processo é concluído por uma concordata ou por outra medida análoga;
 
-— "Mercado regulamentado", um mercado regulamentado na aceção do artigo 4.º, n.º 1, ponto 21, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/d0b04f19-06b0-4609-a79c-4d58c340cde3.0015.02/DOC_1#E0015));
+— "Mercado regulamentado", um mercado regulamentado na aceção do artigo 4.º, n.º 1, ponto 21, da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^*3^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0016));
 
 — "Instrumento", um instrumento na aceção do artigo 4.º, n.º 1, ponto 50, alínea b), do Regulamento (UE) n.º 575/2013.
 
