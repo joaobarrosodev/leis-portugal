@@ -1,0 +1,5 @@
+###### Artigo 37.º — Sobrepesca de quotas nas águas da União
+
+1. Quando a Comissão verificar que um país terceiro excedeu as quotas que lhe foram atribuídas para uma unidade populacional ou para um grupo de unidades populacionais, procede a deduções das quotas atribuídas a esse país em relação a essa unidade populacional ou a esse grupo de unidades populacionais nos anos subsequentes. A Comissão envida esforços para assegurar que a amplitude dessas deduções seja coerente com as deduções impostas aos Estados-Membros em circunstâncias semelhantes.
+
+2. Se não puder ser efetuada uma dedução nos termos do n.º 1 em relação à quota de uma unidade populacional ou de um grupo de unidades populacionais que tenham sido objeto de sobrepesca por o país terceiro não dispor de quotas suficientes para essa unidade populacional ou para esse grupo de unidades populacionais, a Comissão pode proceder, após consultar o país terceiro em causa, a deduções das quotas de outras unidades populacionais ou de outros grupos de unidades populacionais atribuídas nos anos subsequentes a esse país terceiro na mesma zona geográfica, ou com o mesmo valor comercial.
