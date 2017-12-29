@@ -8,4 +8,6 @@ Esta percentagem pode ser revista por ocasião da revisão geral da presente dir
 
 3. A Comissão procede à revisão da quantidade total de licenças de emissão a atribuir aos operadores de aeronaves nos termos do n.º 4 do artigo 30.º
 
+3-A. Após 31 de dezembro de 2023, a atribuição de licenças para as atividades da aviação com origem e destino em aeródromos situados em países fora do Espaço Económico Europeu (EEE) é objeto da revisão a que se refere o artigo 28.º-B.
+
 4. Até 2 de Agosto de 2009, a Comissão toma uma decisão relativa às emissões históricas da aviação com base nos melhores dados disponíveis, incluindo estimativas baseadas em informações sobre o tráfego efectivo. Esta decisão é examinada no comité a que se refere o n.º 1 do artigo 23.º

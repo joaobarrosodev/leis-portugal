@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Leilão de licenças de emissão
 
-1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C nem sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/d5b657d9-0b58-4777-b35e-7974097c7ff3.0015.02/DOC_1#E0013)).
+1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C nem sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e2185b41-5051-4928-9483-ab36873d5fe3.0015.02/DOC_1#E0001)).
 
 1-A. Nos casos em que o volume de licenças de emissão a leiloar pelos Estados-Membros no último ano de cada período referido no artigo 13.º, n.º 1, da presente diretiva, exceda em mais de 30 % o volume médio esperado de leilões para os dois primeiros anos do período seguinte, antes da aplicação do artigo 1.º, n.º 5, da Decisão (UE) 2015/1814, dois terços da diferença entre os volumes são deduzidos dos volumes de leilões no último ano do período e acrescentados, em parcelas iguais, aos volumes a leiloar pelos Estados-Membros nos dois primeiros anos do período seguinte.
 
