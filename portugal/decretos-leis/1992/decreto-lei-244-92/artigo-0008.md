@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Pedido de reconhecimento
 
-1 - O pedido de reconhecimento deverá ser dirigido ao Ministro da Economia, acompanhado dos seguintes elementos:
+1 - O pedido de reconhecimento deverá ser dirigido ao membro do Governo responsável pela área da economia, acompanhado dos seguintes elementos:
 
 a) Cópia autenticada dos estatutos da pessoa colectiva a reconhecer ou exemplar do Diário da República que os contenha;
 
@@ -13,5 +13,7 @@ d) Programa de actividades e serviços que se visem desenvolver;
 e) Documento comprovativo da declaração de utilidade pública.
 
 2 - Tendo em vista a apreciação e decisão, poderão ser solicitados aos requerentes elementos complementares, bem como ser suscitada a audição de entidades administrativas ou outras da área territorial em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 154/2017 - Diário da República n.º 248/2017, Série I de 2017-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2017-114420276), em vigor a partir de 2017-12-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 81/2000 - Diário da República n.º 108/2000, Série I-A de 2000-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2000-275463), em vigor a partir de 2000-05-15
