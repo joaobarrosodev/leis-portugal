@@ -8,7 +8,9 @@ b) Grupo Consultivo do VIS;
 
 c) Grupo Consultivo do Eurodac;
 
-d) Qualquer outro Grupo Consultivo respeitante a um sistema informático de grande escala, caso tal se encontre previsto no acto normativo relevante que regule o desenvolvimento, a criação, o funcionamento e a utilização desse sistema informático de grande escala.
+d) Qualquer outro Grupo Consultivo respeitante a um sistema informático de grande escala, caso tal se encontre previsto no acto normativo relevante que regule o desenvolvimento, a criação, o funcionamento e a utilização desse sistema informático de grande escala;
+
+d-A) O Grupo Consultivo do SES.
 
 2. Cada Estado-Membro que esteja vinculado, nos termos da legislação da União, por qualquer acto normativo que regule o desenvolvimento, a criação, o funcionamento e a utilização de um sistema informático de grande escala, bem como a Comissão, nomeia por um período de três anos, eventualmente renovável, um membro para o Grupo Consultivo respeitante a esse sistema informático de grande escala.
 
@@ -16,7 +18,7 @@ A Dinamarca nomeia também um membro para o Grupo Consultivo respeitante a um si
 
 Cada país associado à execução, à aplicação e ao desenvolvimento do acervo de Schengen, às medidas relativas ao Eurodac e às medidas relativas a outros sistemas informáticos de grande escala que participe num sistema informático de grande escala específico nomeia um membro para o Grupo Consultivo respeitante a esse sistema informático de grande escala.
 
-3. A Europol e a Eurojust podem nomear cada uma um representante para o Grupo Consultivo do SIS II. A Europol também pode nomear um representante para os grupos consultivo do VIS e do Eurodac.
+3. [**►M2**](http://publications.europa.eu/resource/celex/32017R2226) A Europol e a Eurojust podem nomear cada uma um representante para o Grupo Consultivo do SIS II. A Europol também pode nomear um representante para os Grupos Consultivos do VIS, do Eurodac e do SES.**◄**
 
 4. Os membros do Conselho de Administração não podem ser membros dos Grupos Consultivos. O Director Executivo ou o seu representante está autorizado a participar em todas as reuniões dos Grupos Consultivos na qualidade de observador.
 

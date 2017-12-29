@@ -40,11 +40,11 @@ r) Nomeia um responsável pela protecção de dados, nos termos do Regulamento (
 
 s) Adopta, até 22 de Maio de 2012, as disposições práticas para a aplicação do Regulamento (CE) n.º 1049/2001;
 
-t) Adopta os relatórios sobre o funcionamento técnico do SIS II, nos termos, respectivamente, do artigo 50.º, n.º 4, do Regulamento (CE) n.º 1987/2006 e do artigo 66.º, n.º 4, da Decisão 2007/533/JAI, e do VIS, nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI;
+t) Adota os relatórios sobre o funcionamento técnico do SIS II nos termos do artigo 50.º, n.º 4, do Regulamento (CE) n.º 1987/2006 e do artigo 66.º, n.º 4, da Decisão 2007/533/JAI, do VIS nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI, e do SES nos termos do artigo 72.º, n.º 4, do Regulamento (UE) 2017/2226;
 
 u) Adota o relatório anual de atividades do Sistema Central do Eurodac por força do artigo 40.º, n.º 1, do Regulamento (UE) n.º 603/2013;
 
-v) Formula observações sobre os relatórios da Autoridade Europeia para a Proteção de Dados em matéria de auditoria por força do artigo 45.º, n.º 2, do Regulamento (CE) n.º 1987/2006, do artigo 42.º, n.º 2, do Regulamento (CE) n.º 767/2008 e do artigo 31.º, n.º 2, do Regulamento (UE) n.º 603/2013 e assegura que seja dado o adequado seguimento a essas auditorias;
+v) Formula observações sobre os relatórios de auditoria da Autoridade Europeia para a Proteção de Dados nos termos do artigo 45.º, n.º 2, do Regulamento (CE) n.º 1987/2006, do artigo 42.º, n.º 2, do Regulamento (CE) n.º 767/2008, do artigo 31.º, n.º 2, do Regulamento (UE) n.º 603/2013 e do artigo 56.º, n.º 2, do Regulamento (UE) 2017/2226, e assegura que seja dado o adequado seguimento a essas auditorias;
 
 w) Publica estatísticas relacionadas com o SIS II nos termos, respectivamente, do artigo 50.º, n.º 3, do Regulamento (CE) n.º 1987/2006 e do artigo 66.º, n.º 3, da Decisão 2007/533/JAI;
 
@@ -54,6 +54,12 @@ y) Assegura a publicação anual da lista das autoridades competentes autorizada
 
 z) Assegura a publicação anual da lista das unidades por força do artigo 27.º, n.º 2, do Regulamento (UE) n.º 603/2013;
 
-aa) Desempenha quaisquer outras funções que lhe sejam atribuídas de acordo com o presente regulamento.
+aa) Desempenha quaisquer outras funções que lhe sejam atribuídas de acordo com o presente regulamento;
+
+s-A) Adota os relatórios sobre o desenvolvimento do SES nos termos do artigo 72.º, n.º 2, do Regulamento (UE) 2017/2226;
+
+x-A) Publica estatísticas relacionadas com o SES nos termos do artigo 63.º do Regulamento (UE) 2017/2226;
+
+z-A) Assegura a publicação anual da lista das autoridades competentes nos termos do artigo 65.º, n.º 2, do Regulamento (UE) 2017/2226.
 
 2. O Conselho de Administração pode aconselhar o Director Executivo em qualquer matéria estritamente relacionada com o desenvolvimento ou a gestão operacional dos sistemas informáticos de grande escala.
