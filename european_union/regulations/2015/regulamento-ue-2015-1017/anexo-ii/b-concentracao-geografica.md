@@ -1,0 +1,3 @@
+### b) Concentração geográfica
+
+As operações apoiadas pelo FEIE não podem concentrar-se em nenhum território específico no fim do período de investimento [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) —————**◄**. Para o efeito, o Conselho Diretivo aprova orientações indicativas em matéria de diversificação e concentração geográficas. O Conselho Diretivo pode decidir alterar esses limites indicativos, após consultar o Comité de Investimento. O Conselho Diretivo deve explicar, por escrito, as suas decisões relacionadas com os limites indicativos ao Parlamento Europeu e ao Conselho. O FEIE deve procurar abranger todos os Estados-Membros.

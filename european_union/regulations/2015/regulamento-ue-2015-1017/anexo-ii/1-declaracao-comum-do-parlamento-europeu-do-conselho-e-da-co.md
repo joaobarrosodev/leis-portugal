@@ -1,0 +1,3 @@
+### 1. Declaração comum do Parlamento Europeu, do Conselho e da Comissão sobre a repartição relativa ao Horizonte 2020
+
+"O Parlamento Europeu, o Conselho e a Comissão acordam em que as seguintes rubricas orçamentais não irão contribuir para o financiamento do FEIE: "Reforço da investigação de fronteira no Conselho Europeu de Investigação", "Ações Marie Sklodowska-Curie" e "Difusão da excelência e alargamento da participação". O montante remanescente resultante da utilização adicional da margem, em comparação com a proposta da Comissão, será reafetado às outras rubricas orçamentais do Horizonte 2020 proporcionalmente às reduções propostas pela Comissão. A repartição indicativa está indicada no anexo I do Regulamento FEIE."

@@ -1,0 +1,7 @@
+### 7. Limites de exposição por categoria de risco
+
+a) Os valores-limite de exposição para as categorias de atividades especiais diminuem à medida que o nível de risco aumenta, tal como expresso na classificação de empréstimo das operações. O limite é, assim, geralmente mais elevado para o risco classificável como sendo de dívida do que para o risco classificável como sendo de capitais próprios;
+
+b) Refletindo a disponibilidade da melhoria do risco de crédito proporcionada pela garantia da UE, os limites de exposição para o FEIE são fixados pelo BEI a um nível acima do limite equivalente ao abrigo das atividades por conta e risco do BEI. Os membros do Conselho Diretivo e do Comité de Investimento recebem um enquadramento circunstanciado dos limites de risco do FEIE. O Conselho Diretivo supervisiona regularmente a evolução do perfil de risco da carteira do FEIE e adota, se necessário, as medidas adequadas;
+
+c) As operações com montantes mais elevados do que os limites específicos do FEIE podem ser incluídas na carteira do FEIE a título excecional, com o acordo do Conselho Diretivo, desde que a adicionalidade e o valor acrescentado fiquem inequivocamente demonstrados e que a sua inclusão não seja suscetível de pôr em causa o objetivo em termos de nível de risco do conjunto da carteira no fim do período de investimento [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) —————**◄**.

@@ -1,0 +1,21 @@
+### 6. Formas de investimento
+
+a) Os instrumentos de dívida e de capital próprio a que se refere o artigo 10.º, n.º 2, alínea a), são indicados no âmbito de uma Secção Infraestruturas e Inovação, que inclui uma subsecção para os instrumentos de dívida e uma subsecção para os instrumentos de capital próprio. A afetação das operações ([^13^](http://publications.europa.eu/resource/cellar/ed0cdbd8-7dff-4453-8441-3746eb65143a.0016.02/DOC_1#E0018)) a uma ou a outra das subsecções baseia-se no sistema de classificação de empréstimos do BEI e na avaliação normalizada de risco do BEI, ficando sujeita às orientações prestadas pelo Conselho Diretivo;
+
+b) Secção Infraestruturas e Inovação – Subsecção Instrumentos de Dívida
+
+— [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) No caso de operações classificáveis como sendo de dívida, o BEI ou o FEI efetuam a sua avaliação normalizada de risco, que envolve o cálculo da probabilidade de incumprimento e da taxa de recuperação. Com base nestes parâmetros, o BEI ou o FEI quantificam o risco de cada operação.**◄** Esse cálculo é efetuado sem ter em conta a garantia da UE, a fim de refletir o risco global da operação.
+
+— [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) Cada operação classificável como sendo de dívida recebe uma classificação de risco (a classificação de empréstimo da operação), de acordo com o sistema de classificação de empréstimos do BEI ou do FEI.**◄** As informações sobre a classificação de empréstimos figuram na documentação do projeto destinada ao Comité de Investimento. As operações com um perfil de risco mais elevado do que os projetos apoiados pelas operações normais do BEI são referidas como atividades especiais, tal como definidas no artigo 16.º do Estatuto do BEI e nas orientações de política do risco de crédito do BEI. As operações apoiadas pela garantia da UE possuem, em geral, um perfil de risco mais elevado do que as operações normais do BEI e, por conseguinte, inserem-se no âmbito das atividades especiais. As operações com melhor classificação de empréstimo podem ser incluídas na carteira do FEIE, desde que o seu valor acrescentado fique claramente demonstrado e que a sua inclusão seja conforme com o requisito de aporte de adicionalidade.
+
+— [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) Os projetos devem ser económica e tecnicamente viáveis e o financiamento do BEI deve ser organizado de acordo com princípios bancários sólidos e deve respeitar os princípios de elevado nível de gestão de risco estabelecidos pelo BEI ou pelo FEI nas suas orientações internas.**◄** Todas as informações pertinentes são disponibilizadas aos membros do Conselho Diretivo e do Comité de Investimento.
+
+— [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) Os produtos classificáveis como sendo de dívida são tarifados de acordo com o artigo 4.º, n.º 2, alínea a), subalínea iv).**◄**
+
+c) Secção Infraestruturas e Inovação – Subsecção Instrumentos de Capital Próprio
+
+— No caso de operações com instrumentos de capital próprio, a garantia da UE pode ser usada para apoiar os investimentos diretos em empresas ou projetos a título individual (investimentos diretos de capital próprio) ou para financiar riscos relacionados com fundos ou carteiras análogas (carteira de fundos próprios), desde que o BEI também invista também, pari passu, em relação ao seu próprio risco. [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) A determinação de que uma operação envolve ou não envolve riscos de capital próprio, independentemente da sua forma jurídica e da sua nomenclatura, baseia-se na avaliação normalizada do BEI ou do FEI.**◄**
+
+— [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) As operações realizadas pelo BEI com instrumentos de capital próprio são efetuadas em conformidade com as normas e os procedimentos internos do BEI ou do FEI.**◄** Todas as informações pertinentes para a avaliação da operação são disponibilizadas aos membros do Conselho Diretivo e do Comité de Investimento.
+
+— [**►M1**](http://publications.europa.eu/resource/celex/32017R2396) Os investimentos com instrumentos de capital próprio são tarifados de acordo com o artigo 4.º, n.º 2, alínea a), subalínea iv).**◄**

@@ -1,0 +1,7 @@
+### 1. Âmbito de aplicação
+
+O objetivo das presentes orientações de investimento consiste em servir de base, conjuntamente com o presente regulamento, para o Comité de Investimento tomar decisões, de forma transparente e independente, sobre a utilização da garantia da UE nas operações do BEI elegíveis ao abrigo do FEIE, em conformidade com os objetivos e com outros requisitos pertinentes fixados no presente regulamento.
+
+As presentes orientações de investimento baseiam-se nos princípios estabelecidos pelo presente regulamento no que diz respeito aos objetivos gerais, aos critérios de elegibilidade, aos instrumentos elegíveis e à definição de adicionalidade. As presentes orientações de investimento complementam o presente regulamento: i) aprofundando as diretrizes em matéria de elegibilidade; ii) proporcionando um quadro de risco para as operações; iii) definindo limiares de diversificação setorial e geográfica; e iv) definindo critérios de avaliação do contributo para os objetivos do FEIE para facilitar a definição de prioridades.
+
+As presentes orientações de investimento aplicam-se apenas às operações do FEIE relacionadas com os instrumentos de dívida e de capital próprio a que se refere o artigo 10.º, n.º 2, alínea a), do presente regulamento, e, por conseguinte, não são aplicáveis às operações do FEIE relacionadas com os instrumentos referidos no artigo 10.º, n.º 2, alínea b).
