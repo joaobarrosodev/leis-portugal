@@ -1,10 +1,12 @@
 ###### Artigo 15.º
 
-1 - Caso qualquer fatura não tenha sido regularizada na data do seu vencimento, o montante em dívida começará a vencer juros de mora à taxa de 9,88 % ao ano.
+1 - A falta de pagamento da fatura na data do seu vencimento implica o pagamento de juros de mora, calculados à taxa de 9,74 % ao ano.
 
 2 - A taxa de juros de mora a que se refere o número anterior é uma taxa simples, calculada dia a dia sobre o montante em dívida.
 
 3 - Os juros são calculados e facturados em euros.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 385-F/2017 - Diário da República n.º 249/2017, 1º Suplemento, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/385-f-2017-114426008), em vigor a partir de 2017-12-30, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 94/2017 - Diário da República n.º 46/2017, Série I de 2017-03-06](https://diariodarepublica.pt/dr/detalhe/portaria/94-2017-106555635), em vigor a partir de 2017-03-07, produz efeitos a partir de 2017-01-01
 
