@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, são aplicáveis as seguintes definições:
 
-1) "Projeto de interesse comum", um projeto identificado nos Regulamentos (UE) n.º 1315/2013, (UE) n.º 347/2013 ou (UE) n.º 283/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/3981ad42-0d87-49f7-b28a-49dd826dcc14.0015.02/DOC_1#E0001));
+1) "Projeto de interesse comum", um projeto identificado nos Regulamentos (UE) n.º 1315/2013, (UE) n.º 347/2013 ou (UE) n.º 283/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e1dbfa6e-47d7-4362-8017-d2ef8cf06ade.0015.02/DOC_1#E0001));
 
 2) "Troço transfronteiriço", no setor dos transportes, o troço que assegura a continuidade de um projeto de interesse comum entre os nós urbanos mais próximos em ambos os lados da fronteira de dois Estados-Membros ou entre um Estado-Membro e um país vizinho;
 

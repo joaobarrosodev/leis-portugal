@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-03-20 | Regulamento Delegado (UE) n. o 275/2014 |
 | 2015-07-04 | REGULAMENTO (UE) 2015/1017 |
 | 2017-11-04 | REGULAMENTO (UE) 2017/1953 |
+| 2017-12-30 | REGULAMENTO (UE) 2017/2396 |
