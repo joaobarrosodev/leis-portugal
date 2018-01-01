@@ -90,4 +90,6 @@
 
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (parâmetros a que se referem o n.º 2 do artigo 5.º e o n.º 2 do artigo 6.º)](anexo/anexo.md)
