@@ -162,7 +162,7 @@
 
 [Artigo 51.º — Serviço de incêndio, funções de autoridade e afectação ao parque do Estado](anexo-i/artigo-0051.md)
 
-[Artigo 52.º — Instituições particulares de solidariedade social](anexo-i/artigo-0052.md)
+[Artigo 52.º — Pessoas coletivas de utilidade pública e instituições particulares de solidariedade social, cooperativas e associações de e para pessoas com deficiência](anexo-i/artigo-0052.md)
 
 [Artigo 53.º — Táxis e veículos afectos à actividade de aluguer](anexo-i/artigo-0053.md)
 
@@ -189,6 +189,12 @@
 ##### Subsecção III — Transferência de residência
 
 [Artigo 58.º — Transferência de residência](anexo-i/artigo-0058.md)
+
+##### Subsecção IV — Outras isenções
+
+> Aditado pelo/a Artigo 255.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
+[Artigo 63.º-A — Aquisição por via sucessória](anexo-i/artigo-0063-a.md)
 
 [Artigo 59.º — Condições relativas à transferência de residência](anexo-i/artigo-0059.md)
 
