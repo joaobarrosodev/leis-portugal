@@ -80,7 +80,9 @@ Artigo 5.º
 
 Entrada em vigor
 
-A presente lei entra em vigor 180 dias após a sua publicação.
+A presente lei entra em vigor a 1 de janeiro de 2018.
+
+> Alterado pelo/a [Lei n.º 114/2017](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), publicado em 2017-12-29.
 
 Aprovada em 19 de julho de 2017.
 
