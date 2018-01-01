@@ -24,6 +24,8 @@
 
 [Artigo 9.º — Comissão de avaliação](artigo-0009.md)
 
+[Artigo 9.º-A — Peritos competentes](artigo-0009-a.md)
+
 [Artigo 10.º — Autoridade nacional, grupo de pontos focais das autoridades de AIA e CCAIA](artigo-0010.md)
 
 [Artigo 11.º — Articulação de procedimentos](artigo-0011.md)
@@ -88,7 +90,7 @@
 
 [Artigo 32.º — Consulta recíproca](artigo-0032.md)
 
-[Artigo 33.º — Projetos com impactes nos outros Estados-membros da União Europeia](artigo-0033.md)
+[Artigo 33.º — Projetos com impactes em outros Estados-Membros da União Europeia](artigo-0033.md)
 
 [Artigo 34.º — Procedimento](artigo-0034.md)
 
@@ -138,7 +140,7 @@
 
 [Anexo II — [a que se refere a alínea b) do n.º 3 do artigo 1.º do Decreto -Lei n.º 151-B/2013, de 31 de outubro]](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere as subalíneas ii) a iii) da alínea b) e c) do n.º 3 do artigo 1.º)](anexo-iii/anexo.md)
+[Anexo III — [a que se referem as subalíneas ii) e iii) da alínea b) e a alínea c) do n.º 3 do artigo 1.º, o n.º 4 e a alínea a) do n.º 11 do artigo 3.º e a alínea a) do n.º 1 do artigo 10.º]](anexo-iii/anexo.md)
 
 [Anexo IV — (a que se refere o n.º 1 do artigo 3.º)](anexo-iv/anexo.md)
 

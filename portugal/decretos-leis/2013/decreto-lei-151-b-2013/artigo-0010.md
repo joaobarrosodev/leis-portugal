@@ -2,7 +2,7 @@
 
 1 - A APA, I.P., exerce as funções de autoridade nacional de AIA, assegurando a coordenação e apoio técnico no âmbito do presente decreto-lei, competindo-lhe, nomeadamente:
 
-a) Definir normas técnicas para aplicação harmonizada dos procedimentos previstos no presente decreto-lei;
+a) Definir normas técnicas e orientações para uma aplicação harmonizada dos procedimentos previstos no presente decreto-lei, designadamente no que respeita à densificação dos critérios previstos no anexo III;
 
 b) Elaborar e aprovar o regulamento de funcionamento da CA, publicitando-o no seu sítio na Internet e no balcão único eletrónico;
 
@@ -27,3 +27,5 @@ h) Organizar e manter atualizado um sistema de informação sobre a AIA e promov
 5 - Compete ao CCAIA acompanhar genericamente a aplicação do presente regime jurídico, elaborar recomendações tendo em vista a melhoria da eficácia e eficiência do processo de AIA e pronunciar-se, quando solicitado pela autoridade nacional de AIA ou pelo membro do Governo responsável pela área do ambiente, sobre as matérias que lhe sejam submetidas para apreciação.
 
 6 - A composição e o funcionamento do CCAIA é definido por portaria dos membros do Governo responsáveis pela área do ambiente e pelas áreas de tutela dos projetos abrangidos pelo presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01

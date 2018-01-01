@@ -40,7 +40,7 @@ i) Promover a consulta pública e elaborar o respetivo relatório;
 
 j) Proceder à publicitação dos documentos e informações nos termos do presente decreto-lei;
 
-k) Emitir a DIA, exceto em caso de proposta de DIA desfavorável, a qual deve ser remetida ao membro do Governo responsável pela área do ambiente;
+k) Emitir a DIA, com exceção dos projetos em que a autoridade de AIA é simultaneamente o proponente, caso em que a proposta de DIA é remetida ao membro do Governo responsável pela área do ambiente;
 
 l) Dirigir o procedimento de verificação da conformidade ambiental do projeto de execução e emitir a respetiva decisão;
 
@@ -53,5 +53,7 @@ o) Enviar à autoridade nacional de AIA as decisões de dispensa de procedimento
 p) Remeter à autoridade nacional de AIA as informações e os documentos que integram os procedimentos de AIA e de verificação da conformidade ambiental do projeto de execução;
 
 q) Promover, sempre que necessário, contactos com o proponente e entidades com responsabilidade em matérias relevantes para a AIA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2014 - Diário da República n.º 58/2014, Série I de 2014-03-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2014-572123), em vigor a partir de 2014-03-29

@@ -2,10 +2,22 @@
 
 São objetivos da AIA:
 
-a) Avaliar, de forma integrada, os possíveis impactes ambientais significativos, diretos e indiretos, decorrentes da execução dos projetos e das alternativas apresentadas, tendo em vista suportar a decisão sobre a viabilidade ambiental dos mesmos;
+a) Identificar, descrever e avaliar, de forma integrada, em função de cada caso particular, os possíveis impactes ambientais significativos, diretos e indiretos, de um projeto e das alternativas apresentadas, tendo em vista suportar a decisão sobre a respetiva viabilidade ambiental, e ponderando nomeadamente os seus efeitos sobre:
+
+i) A população e a saúde humana;
+
+ii) A biodiversidade, em especial no que respeita às espécies e habitats protegidos nos termos do Decreto-Lei n.º 140/99, de 24 de abril, na sua redação atual;
+
+iii) O território, o solo, a água, o ar, o clima, incluindo as alterações climáticas;
+
+iv) Os bens materiais, o património cultural, arquitetónico e arqueológico e a paisagem;
+
+v) A interação entre os fatores mencionados, incluindo os efeitos decorrentes da vulnerabilidade do projeto perante os riscos de acidentes graves ou de catástrofes que sejam relevantes para o projeto em causa.
 
 b) Definir medidas destinadas a evitar, minimizar ou compensar tais impactes, auxiliando a adoção de decisões ambientalmente sustentáveis;
 
 c) Instituir um processo de verificação, a posteriori, da eficácia das medidas adotadas, designadamente, através da monitorização dos efeitos dos projetos avaliados;
 
 d) Garantir a participação pública e a consulta dos interessados na formação de decisões que lhes digam respeito, privilegiando o diálogo e o consenso no desempenho da função administrativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01

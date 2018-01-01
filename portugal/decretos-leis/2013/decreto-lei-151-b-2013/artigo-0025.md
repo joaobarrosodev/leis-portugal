@@ -1,10 +1,10 @@
 ###### Artigo 25.º — Alteração à DIA ou à decisão sobre a conformidade ambiental do projeto de execução
 
-1 - Na vigência de uma DIA ou de uma decisão sobre a conformidade ambiental do projeto de execução, podem as mesmas ser objeto de alteração no que diz respeito às medidas de minimização e de compensação e aos planos de monitorização, sempre que haja motivo fundamentado ou circunstâncias que o justifiquem.
+1 - As medidas de minimização e de compensação ou programas de monitorização de uma DIA, ou de decisão sobre a conformidade ambiental do projeto de execução, podem ser alteradas sempre que haja motivo fundamentado ou circunstâncias que o justifiquem.
 
 2 - As alterações referidas no número anterior podem ocorrer por iniciativa da autoridade de AIA, uma vez auscultado o proponente sobre a sua viabilidade económica e técnica, ou por requerimento do proponente.
 
-3 - A decisão sobre o pedido de alteração da DIA é proferida pela autoridade de AIA ou pelo membro do Governo responsável pela área do ambiente, nos termos previstos nos n.os 6 e 8 do artigo 16.º, no prazo máximo de 45 dias a contar da data do pedido, e comunicada à entidade licenciadora ou competente para a autorização e ao proponente.
+3 - A decisão sobre o pedido de alteração da DIA é proferida pela autoridade de AIA, ou pelo membro do Governo responsável pela área do ambiente nos casos previstos na parte final do n.º 1 do artigo 19.º, no prazo máximo de 45 dias a contar da data do pedido, e comunicada à entidade licenciadora ou competente para a autorização e ao proponente.
 
 4 - A decisão sobre o pedido de alteração da decisão sobre a conformidade ambiental do projeto de execução é proferida pela autoridade de AIA no prazo máximo de 40 dias a contar da data do pedido, e comunicada à entidade licenciadora ou competente para a autorização e ao proponente.
 
@@ -15,3 +15,5 @@
 7 - Caso não seja proferida a decisão nos prazos referidos nos n.os 3 e 4 consideram-se os respetivos pedidos tacitamente deferidos.
 
 8 - Aos pedidos de alteração de DIA aplicam-se com as necessárias adaptações o procedimento e prazos previstos no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01

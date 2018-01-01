@@ -4,12 +4,16 @@
 
 2 - Para efeitos do disposto no número anterior o proponente apresenta, junto da entidade licenciadora ou competente para a autorização do projeto, o projeto de execução, acompanhado do RECAPE, os quais são remetidos, no prazo de cinco dias, à autoridade de AIA.
 
-3 - O procedimento de verificação da conformidade ambiental do projeto de execução inicia-se com a receção, pela autoridade de AIA, dos elementos necessários à sua correta instrução previstos no número anterior, constituindo a falta de algum elemento razão para a rejeição liminar do pedido, fato que é comunicado ao proponente e à entidade licenciadora ou competente para a autorização do projeto.
+3 - Excetuam-se do disposto no número anterior os projetos para os quais não se encontram definidos procedimentos de licenciamento ou autorização, caso em que o proponente apresenta a documentação diretamente na autoridade de AIA.
 
-4 - Recebida a documentação referida no n.º 2, a autoridade de AIA remete-a à CA ou às entidades representadas na CA conforme as especificidades do RECAPE e do projeto de execução assim o justifiquem.
+4 - O procedimento de verificação da conformidade ambiental do projeto de execução inicia-se com a receção, pela autoridade de AIA, da documentação necessária à sua correta instrução, constituindo a falta de algum dos elementos previstos no n.º 2 fundamento de rejeição liminar do pedido, a qual é comunicada ao proponente e à entidade licenciadora ou competente para a autorização do projeto.
 
-5 - A autoridade de AIA promove ainda a consulta pública, nos termos do presente decreto-lei, por um período de 15 dias.
+5 - Recebida a documentação referida no n.º 2, a autoridade de AIA remete-a à CA ou às entidades representadas na CA conforme as especificidades do RECAPE e do projeto de execução assim o justifiquem.
 
-6 - No prazo de sete dias após o termo do período da consulta pública, a autoridade de AIA elabora e disponibiliza o relatório da consulta pública.
+6 - A autoridade de AIA promove ainda a consulta pública, nos termos do presente decreto-lei, por um período de 15 dias.
 
-7 - A autoridade de AIA ou a CA, considerando o previsto no n.º 4, tendo em conta a análise técnica do RECAPE, do relatório da consulta pública e de outros elementos relevantes constantes do processo, elabora o parecer técnico final sobre a conformidade ambiental do projeto de execução e, quando essa tarefa recaia sobre a CA, remete-o à autoridade de AIA até 10 dias antes do termo do prazo previsto no n.º 5 do artigo seguinte.
+7 - No prazo de sete dias após o termo do período da consulta pública, a autoridade de AIA elabora e disponibiliza o relatório da consulta pública.
+
+8 - A autoridade de AIA ou a CA, considerando o previsto no n.º 5, e tendo em conta a análise técnica do RECAPE, do relatório da consulta pública e de outros elementos relevantes constantes do processo, elabora o parecer técnico final sobre a conformidade ambiental do projeto de execução e, quando essa tarefa recaia sobre a CA, remete-o à autoridade de AIA até 10 dias antes do termo do prazo previsto no n.º 7 do artigo seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01
