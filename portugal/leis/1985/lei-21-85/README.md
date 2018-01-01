@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-01-01 | Lei n.º 37/2009 |
 | 2011-01-01 | Lei n.º 55-A/2010 |
 | 2011-04-17 | Lei n.º 9/2011 |
+| 2018-01-01 | Lei n.º 114/2017 |
