@@ -2,7 +2,7 @@
 
 1 - Os fontanários não ligados à rede pública de distribuição de água que sejam origem única de água para consumo humano e propriedade do município ou das juntas de freguesia devem integrar o PCQA do serviço em baixa.
 
-2 - Os contratos relativos a sistemas de gestão delegada ou concessionada celebrados a partir da entrada em vigor do presente decreto-lei devem indicar a quem compete o cumprimento do disposto no número anterior, presumindo-se que tal responsabilidade impende sobre o delegante ou concedente na ausência de menção expressa.
+2 - Os contratos relativos a sistemas de gestão delegada ou concessionada celebrados a partir da entrada em vigor do presente decreto-lei devem indicar a quem compete o cumprimento do disposto no número anterior, independentemente da propriedade dos fontanários.
 
 3 - As entidades titulares dos sistemas de abastecimento que tenham delegado ou concessionado as obrigações referidas no n.º 1 apenas para parte da sua área geográfica de influência mantêm aquelas obrigações na área geográfica não incluída no âmbito da delegação ou da concessão.
 
@@ -10,4 +10,6 @@
 
 5 - As entidades gestoras em baixa podem integrar no PCQA os fontanários propriedade do município ou das juntas de freguesia, não ligados à rede pública de distribuição de água, que não sejam origem única de água para consumo humano.
 
-6 - No caso dos fontanários referidos no número anterior que não tenham sido integrados no PCQA, as entidades gestoras devem colocar placas informativas de água não controlada ou de água imprópria para consumo humano, conforme o caso.
+6 - No caso dos fontanários que não sejam origem única de água para consumo humano e que não tenham sido integrados no PCQA, as entidades gestoras devem providenciar a colocação de placas informativas de água não controlada ou de água imprópria para consumo humano, de acordo com as orientações da autoridade da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01

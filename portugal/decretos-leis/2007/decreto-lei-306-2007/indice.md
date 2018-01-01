@@ -22,6 +22,10 @@
 
 [Artigo 8.º — Obrigações gerais](artigo-0008.md)
 
+[Artigo 8.º-A — Gestão do risco](artigo-0008-a.md)
+
+[Artigo 8.º-B — Medidas de proteção da integridade dos sistemas de abastecimento](artigo-0008-b.md)
+
 [Artigo 9.º — Tratamento da água destinada ao consumo humano](artigo-0009.md)
 
 [Artigo 10.º — Verificação da conformidade](artigo-0010.md)
@@ -36,6 +40,8 @@
 
 [Artigo 14.º — Elaboração e aprovação](artigo-0014.md)
 
+[Artigo 14.º-A — Avaliação do risco](artigo-0014-a.md)
+
 [Artigo 15.º — Implementação](artigo-0015.md)
 
 [Artigo 16.º — Controlo de fontanários não ligados à rede pública](artigo-0016.md)
@@ -44,9 +50,9 @@
 
 ### Capítulo IV — Incumprimentos
 
-[Artigo 18.º — Comunicação de incumprimentos](artigo-0018.md)
+[Artigo 18.º — Comunicação de incumprimentos dos valores paramétricos](artigo-0018.md)
 
-[Artigo 19.º — Correcção dos incumprimentos](artigo-0019.md)
+[Artigo 19.º — Investigação e adoção de medidas de correção](artigo-0019.md)
 
 [Artigo 20.º — Persistência de incumprimentos](artigo-0020.md)
 
@@ -62,11 +68,15 @@
 
 ### Capítulo V — Laboratórios de ensaios
 
-[Artigo 26.º — Aptidão dos laboratórios de ensaios](artigo-0026.md)
+[Artigo 26.º — Aptidão e acreditação dos laboratórios](artigo-0026.md)
+
+[Artigo 26.º-A — Recusa de realização de ensaios em laboratório](artigo-0026-a.md)
 
 [Artigo 27.º — Prova de acreditação](artigo-0027.md)
 
-[Artigo 28.º — Utilização de métodos analíticos](artigo-0028.md)
+[Artigo 28.º — Ensaios de controlo da qualidade](artigo-0028.md)
+
+[Artigo 28.º-A — Supervisão dos laboratórios](artigo-0028-a.md)
 
 ### Capítulo VI — Fiscalização e regime contra-ordenacional
 
@@ -81,6 +91,8 @@
 [Artigo 33.º — Instrução de processos de contra-ordenação e aplicação de sanções](artigo-0033.md)
 
 [Artigo 34.º — Destino das coimas](artigo-0034.md)
+
+[Artigo 34.º-A — Tramitação das comunicações e notificações](artigo-0034-a.md)
 
 ### Capítulo VII — Disposições complementares, transitórias e finais
 
@@ -110,8 +122,8 @@
 
 [Parte III — - Parâmetros indicadores](anexo-i/parte-iii.md)
 
-[Anexo II — (a que se refere o n.º 1 do artigo 10.º)](anexo-ii/anexo.md)
+[Anexo II — (a que se referem os artigos 8.º, 10.º e 14.º-A)](anexo-ii/anexo.md)
 
-[Anexo III — (a que se refere o n.º 2 do artigo 14.º)](anexo-iii/anexo.md)
+[Anexo III — (a que se refere o artigo 14.º)](anexo-iii/anexo.md)
 
-[Anexo IV — (a que se refere o n.º 1 do artigo 28.º)](anexo-iv/anexo.md)
+[Anexo IV — (a que se refere o artigo 28.º)](anexo-iv/anexo.md)

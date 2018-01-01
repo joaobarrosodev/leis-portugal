@@ -33,3 +33,5 @@ f) Indicação da duração pretendida para a derrogação.
 10 - Nos casos em que seja concedida uma derrogação a uma entidade gestora em alta, esta é extensível às respectivas entidades gestoras em baixa para as zonas abastecidas com água adquirida à respectiva entidade gestora em alta, que para este efeito deve informar a entidade gestora em baixa.
 
 11 - O disposto no presente artigo e nos artigos seguintes não se aplica à água para consumo humano colocada à venda em garrafas e outros recipientes.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01

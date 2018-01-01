@@ -7,3 +7,5 @@
 3 - Em circunstâncias excepcionais e devidamente fundamentadas, as entidades gestoras podem solicitar à autoridade competente uma terceira derrogação, por um período máximo de três anos, a qual é submetida à Comissão Europeia caso a autoridade competente entenda existirem razões ponderosas que a justifiquem.
 
 4 - Na sequência do disposto no número anterior, a Comissão Europeia toma uma decisão no prazo máximo de três meses.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01

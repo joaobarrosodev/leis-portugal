@@ -1,5 +1,7 @@
 ###### Artigo 33.º — Instrução de processos de contra-ordenação e aplicação de sanções
 
-1 - No caso dos sistemas de abastecimento público, a instrução dos processos e a aplicação das coimas é realizada pela autoridade competente, cabendo a aplicação das coimas ao dirigente máximo desta entidade.
+1 - No caso dos sistemas de abastecimento público, a instrução dos processos e a aplicação das coimas é realizada pela ERSAR.
 
-2 - No caso dos sistemas de abastecimento particular, a instrução dos processos compete à ASAE e a aplicação das sanções à Comissão de Aplicação das Coimas em Matéria Económica e de Publicidade.
+2 - No caso dos sistemas de abastecimento particular, a instrução dos processos e a aplicação das coimas compete à ASAE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01

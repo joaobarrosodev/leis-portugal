@@ -13,3 +13,5 @@
 6 - O pedido de dispensa referido no n.º 1 pode ser renovado, desde que não tenham sido detectados incumprimentos no ano a que se refere o PCQA mencionado no número anterior.
 
 7 - As entidades gestoras devem comunicar à autoridade competente, logo que dela tenha conhecimento, qualquer alteração das circunstâncias com base nas quais foi concedida a dispensa do controlo analítico.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 152/2017 - Diário da República n.º 235/2017, Série I de 2017-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-2017-114315242), em vigor a partir de 2018-01-01
