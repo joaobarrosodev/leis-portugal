@@ -4,9 +4,11 @@
 
 2 - São transferidas para os municípios as dotações inscritas no orçamento do Ministério da Educação para pagamento das despesas a que se refere o número anterior.
 
-3 - Em 2017, as transferências de recursos para pagamento das despesas a que se refere o presente artigo não são atualizadas.
+3 - Em 2018, as transferências de recursos para pagamento das despesas a que se refere o presente artigo não são atualizadas.
 
-4 - A partir de 2018, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+4 - A partir de 2019, as transferências de recursos financeiros a que se refere o presente artigo são incluídas no FSM e atualizadas segundo as regras aplicáveis às transferências para as autarquias locais.
+
+> Alterado pelo/a Artigo 310.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 268.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
