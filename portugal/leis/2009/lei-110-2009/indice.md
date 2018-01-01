@@ -72,7 +72,7 @@
 
 [Artigo 23.º — Direito à informação](anexo/artigo-0023.md)
 
-[Artigo 23.º-A — Caixa postal eletrónica](anexo/artigo-0023-a.md)
+[Artigo 23.º-A — Notificações eletrónicas](anexo/artigo-0023-a.md)
 
 ## Parte II — Regimes contributivos do sistema previdencial
 
@@ -236,7 +236,21 @@
 
 [Artigo 83.º — Taxa contributiva](anexo/artigo-0083.md)
 
-##### Subsecção V — Trabalhadores em situação de pré-reforma
+##### Subsecção V — Jovens em férias escolares
+
+> Aditado pelo/a Artigo 65.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
+[Artigo 83.º-A — Âmbito pessoal](anexo/artigo-0083-a.md)
+
+[Artigo 83.º-B — Âmbito material](anexo/artigo-0083-b.md)
+
+[Artigo 83.º-C — Base de incidência contributiva](anexo/artigo-0083-c.md)
+
+[Artigo 83.º-D — Taxa contributiva](anexo/artigo-0083-d.md)
+
+##### Subsecção VI — Trabalhadores em situação de pré-reforma
+
+> Alterado pelo/a Artigo 65.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586)
 
 [Artigo 84.º — Âmbito pessoal](anexo/artigo-0084.md)
 
@@ -248,7 +262,9 @@
 
 [Artigo 88.º — Taxa contributiva](anexo/artigo-0088.md)
 
-##### Subsecção VI — Pensionistas em actividade
+##### Subsecção VII — Pensionistas em actividade
+
+> Alterado pelo/a Artigo 65.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 [Artigo 89.º — Âmbito pessoal](anexo/artigo-0089.md)
 
