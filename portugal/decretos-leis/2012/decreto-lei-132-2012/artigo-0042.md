@@ -2,7 +2,7 @@
 
 1 - O contrato de trabalho a termo resolutivo produz efeitos a partir do 1.º dia útil imediatamente a seguir ao da aceitação, e tem a duração mínima de 30 dias e máxima até ao final do ano escolar, incluindo período de férias.
 
-2 - A sucessão de contratos de trabalho a termo resolutivo celebrados com o Ministério da Educação na sequência de colocação obtida em horário anual e completo, no mesmo grupo de recrutamento, não pode exceder o limite de quatro anos ou três renovações.
+2 - A sucessão de contratos de trabalho a termo resolutivo celebrados com o Ministério da Educação na sequência de colocação obtida em horário anual e completo, no mesmo grupo de recrutamento ou em grupos de recrutamento diferentes, não pode exceder o limite de três anos ou duas renovações.
 
 3 - Os contratos celebrados nos termos do número anterior correspondem ao intervalo definido no artigo 42.º-A, pelo que, para efeitos de aplicação do presente artigo, não se consideram os completamentos e aditamentos ao horário de colocação.
 
@@ -32,7 +32,7 @@ d) Concordância expressa das partes.
 
 12 - No caso de o docente substituído se apresentar durante o período de realização dos trabalhos de avaliação, o contrato mantém-se em vigor até à sua respetiva conclusão.
 
-13 - A verificação do limite indicado no n.º 2 determina a abertura de vaga no quadro de zona pedagógica onde se situa o agrupamento de escolas ou escola não agrupada em que o docente se encontra a lecionar.
+13 - A verificação do limite indicado no n.º 2 determina a abertura de vaga no grupo de recrutamento e no quadro de zona pedagógica onde se situa o agrupamento de escolas ou escola não agrupada em que o docente se encontra a lecionar.
 
 14 - Para efeitos do disposto no número anterior, só releva o tempo de serviço prestado em estabelecimentos de educação ou ensino da rede do Ministério da Educação, em grupo de recrutamento, com qualificação profissional e componente letiva.
 
@@ -41,6 +41,8 @@ d) Concordância expressa das partes.
 16 - Os modelos destinados à celebração do contrato e à renovação são aprovados pela Direção-Geral da Administração Escolar, estando disponibilizados na respetiva aplicação informática.
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 83-A/2014 - Diário da República n.º 99/2014, 1º Suplemento, Série I de 2014-05-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-a-2014-25345121) A renovação do contrato a termo resolutivo prevista no n.º 3 do artigo 42.º do Decreto-Lei n.º 132/2012, de 27 de junho, é aplicada a partir de 1 de setembro de 2014.
+
+> Alterado pelo/a Artigo 315.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 28/2017 - Diário da República n.º 53/2017, Série I de 2017-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2017-106607298), em vigor a partir de 2019-03-16
 
