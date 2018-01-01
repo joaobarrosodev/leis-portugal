@@ -34,7 +34,7 @@
 
 [Artigo 13.º — Invalidade e inexigibilidade do contrato de crédito](artigo-0013.md)
 
-[Artigo 14.º — Informação sobre a taxa nominal](artigo-0014.md)
+[Artigo 14.º — Informação a prestar durante a vigência do contrato de créditol](artigo-0014.md)
 
 [Artigo 15.º — Informação nos contratos de crédito sob a forma de facilidade de descoberto](artigo-0015.md)
 
@@ -52,15 +52,17 @@
 
 [Artigo 22.º — Utilização de títulos de crédito com função de garantia](artigo-0022.md)
 
-[Artigo 23.º — Ultrapassagem do limite de crédito em contratos de crédito em conta corrente](artigo-0023.md)
+[Artigo 23.º — Ultrapassagem de crédito](artigo-0023.md)
 
 ### Capítulo IV — Taxa anual de encargos efectiva global
 
 [Artigo 24.º — Cálculo da TAEG](artigo-0024.md)
 
-### Capítulo V — Mediadores de crédito
+### Capítulo V — Intermediários de Crédito
 
-[Artigo 25.º — Actividade e obrigações dos mediadores de crédito](artigo-0025.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 42-A/2013 - Diário da República n.º 62/2013, 3º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440)
+
+[Artigo 25.º — Atividade e obrigações dos intermediários de crédito](artigo-0025.md)
 
 ### Capítulo VI — Disposições finais
 
@@ -76,7 +78,7 @@
 
 [Artigo 31.º — Fiscalização e instrução dos processos](artigo-0031.md)
 
-[Artigo 32.º — Resolução extrajudicial de litígios](artigo-0032.md)
+[Artigo 32.º — Resolução alternativa de litígios](artigo-0032.md)
 
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 
@@ -88,12 +90,14 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I
 
 [Parte I](anexo-i/parte-i.md)
 
-[Parte II — Pressupostos adicionais para o cálculo da taxa anual de encargos efectiva global](anexo-i/parte-ii.md)
+[Parte II — Pressupostos adicionais para o cálculo da taxa anual de encargos efetiva global (TAEG)](anexo-i/parte-ii.md)
 
 [Anexo II — Informação normalizada europeia em matéria de crédito a consumidores](anexo-ii/anexo.md)
 
-[Anexo III — Informação normalizada europeia em matéria de crédito a consumidores relativa a descobertos, crédito a consumidores concedido por certas organizações de crédito e conversão de dívidas.](anexo-iii/anexo.md)
+[Anexo III — Informação normalizada europeia em matéria de crédito aos consumidores relativa a descobertos e conversão de dívidas](anexo-iii/anexo.md)

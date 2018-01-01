@@ -1,6 +1,6 @@
-###### Artigo 23.º — Ultrapassagem do limite de crédito em contratos de crédito em conta corrente
+###### Artigo 23.º — Ultrapassagem de crédito
 
-1 - No caso de crédito em conta corrente que preveja a ultrapassagem do limite de crédito pelo consumidor, o contrato deve incluir também as informações referidas na alínea f) do n.º 3 do artigo 6.º e da alínea e) do n.º 2 do artigo 8.º
+1 - Nos casos em que no contrato de depósito à ordem ou no contrato de crédito sob a forma de facilidade de descoberto se preveja a possibilidade de ultrapassagem de crédito pelo consumidor, devem especificar-se no respetivo clausulado as informações previstas na alínea f) do n.º 3 do artigo 6.º e na alínea e) do n.º 2 do artigo 8.º.
 
 2 - As informações referidas no número anterior devem ser prestadas pelo credor de forma periódica, através de suporte em papel ou outro meio duradouro, de modo claro, conciso e legível.
 
@@ -13,3 +13,5 @@ b) Do montante excedido;
 c) Da taxa nominal aplicável;
 
 d) De eventuais sanções, encargos ou juros de mora aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42-A/2013 - Diário da República n.º 62/2013, 3º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440)

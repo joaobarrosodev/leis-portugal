@@ -8,11 +8,11 @@ b) «Credor» a pessoa, singular ou colectiva, que concede ou que promete conced
 
 c) «Contrato de crédito» o contrato pelo qual um credor concede ou promete conceder a um consumidor um crédito sob a forma de diferimento de pagamento, mútuo, utilização de cartão de crédito, ou qualquer outro acordo de financiamento semelhante;
 
-d) «Facilidade de descoberto» o contrato expresso pelo qual um credor permite a um consumidor dispor de fundos que excedem o saldo da sua conta corrente;
+d) 'Facilidade de descoberto' o contrato expresso pelo qual um credor permite a um consumidor dispor de fundos que excedem o saldo da sua conta de depósito à ordem;
 
-e) «Ultrapassagem de crédito» descoberto aceite tacitamente pelo credor permitindo a um consumidor dispor de fundos que excedem o saldo da sua conta corrente ou da facilidade de descoberto acordada;
+e) 'Ultrapassagem de crédito' o descoberto aceite tacitamente pelo credor permitindo a um consumidor dispor de fundos que excedem o saldo da sua conta de depósito à ordem ou da facilidade de descoberto acordada;
 
-f) «Mediador de crédito» a pessoa, singular ou colectiva, que não actue na qualidade de credor e que, no exercício da sua actividade comercial ou profissional e contra remuneração pecuniária ou outra vantagem económica acordada:
+f) 'Intermediário de crédito' a pessoa, singular ou coletiva, que não atue na qualidade de credor e que, no exercício da sua atividade comercial ou profissional e contra remuneração pecuniária ou outra vantagem económica acordada:
 
 i) Apresenta ou propõe contratos de crédito a consumidores;
 
@@ -41,3 +41,5 @@ i) O crédito concedido servir exclusivamente para financiar o pagamento do pre�
 ii) Ambos os contratos constituírem objectivamente uma unidade económica, designadamente se o crédito ao consumidor for financiado pelo fornecedor ou pelo prestador de serviços ou, no caso de financiamento por terceiro, se o credor recorrer ao fornecedor ou ao prestador de serviços para preparar ou celebrar o contrato de crédito ou se o bem ou o serviço específico estiverem expressamente previstos no contrato de crédito.
 
 2 - Não é considerado contrato de crédito o contrato de prestação continuada de serviços ou de fornecimento de bens de um mesmo tipo em que o consumidor tenha o direito de efectuar o pagamento dos serviços ou dos bens à medida que são fornecidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42-A/2013 - Diário da República n.º 62/2013, 3º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440)

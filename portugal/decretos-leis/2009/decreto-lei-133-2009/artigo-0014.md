@@ -1,7 +1,11 @@
-###### Artigo 14.º — Informação sobre a taxa nominal
+###### Artigo 14.º — Informação a prestar durante a vigência do contrato de créditol
 
-1 - Sem prejuízo da aplicação da alínea a) do n.º 2 do artigo 22.º do Decreto-Lei n.º 446/85, de 25 de Outubro, alterado pelo Decreto-Lei n.º 249/99, de 7 de Julho, o consumidor deve ser informado de quaisquer alterações da taxa nominal, em papel ou noutro suporte duradouro, antes da entrada em vigor dessas alterações.
+1 - Sem prejuízo da aplicação da alínea a) do n.º 2 do artigo 22.º do Decreto-Lei n.º 446/85, de 25 de outubro, alterado pelo Decreto-Lei n.º 249/99, de 7 de julho, o consumidor deve ser informado de quaisquer alterações da taxa nominal, em suporte de papel ou noutro suporte duradouro, antes da entrada em vigor dessas alterações.
 
 2 - A informação deve incluir o montante dos pagamentos a efectuar após a entrada em vigor da nova taxa nominal e, se o número ou a frequência dos pagamentos forem alterados, os pormenores das alterações.
 
 3 - As partes podem estipular no contrato de crédito que a informação referida no n.º 1 seja prestada periodicamente ao consumidor se a alteração da taxa nominal resultar da modificação da taxa de referência e a nova taxa de referência for publicada pelos meios adequados e estiver acessível nas instalações do credor.
+
+4 - Durante a vigência do contrato de crédito, as instituições de crédito estão ainda obrigadas a prestar informação regular aos consumidores nos termos, periodicidade e suporte a definir, mediante aviso, pelo Banco de Portugal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42-A/2013 - Diário da República n.º 62/2013, 3º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440)

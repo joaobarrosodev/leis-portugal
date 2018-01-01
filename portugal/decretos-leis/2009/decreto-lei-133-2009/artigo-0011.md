@@ -6,4 +6,6 @@
 
 3 - Se o pedido de crédito for rejeitado com fundamento nos dados constantes da lista pública de execuções ou dos dados a que se referem os números anteriores, o credor deve informar o consumidor imediata, gratuita e justificadamente desse facto e dos elementos constantes da respectiva base de dados, salvo se a prestação destas informações for proibida por outras disposições do direito comunitário ou for contrária a objectivos de ordem pública ou de segurança pública.
 
-4 - As informações prestadas pelo Banco de Portugal destinam-se exclusivamente aos credores, devendo estes assegurar, de acordo com a Lei n.º 67/98, de 26 de Outubro, e com o artigo 7.º do Decreto-Lei n.º 204/2008, de 14 de Outubro, a protecção dos dados relativos às pessoas singulares, sendo-lhes vedada a sua transmissão a terceiros.
+4 - As informações prestadas pelas entidades gestoras de bases de dados, utilizadas em Portugal para avaliar a solvabilidade dos consumidores, destinam-se aos credores, sem prejuízo do mencionado no número anterior, devendo estes assegurar, de acordo com a Lei n.º 67/98, de 26 de Outubro, a protecção dos dados relativos às pessoas singulares, sendo-lhes vedada a sua transmissão a terceiros.
+
+> Alterado pelo/a Artigo 88.º do/a [Decreto-Lei n.º 72-A/2010 - Diário da República n.º 117/2010, 1º Suplemento, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-a-2010-569757)

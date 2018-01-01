@@ -10,24 +10,32 @@ c) Contratos de crédito cujo montante total de crédito seja inferior a (euro) 
 
 d) Contratos de locação de bens móveis de consumo duradouro que não prevejam o direito ou a obrigação de compra da coisa locada, seja no próprio contrato, seja em contrato separado;
 
-e) Contratos de crédito sob a forma de facilidades de descoberto que estabeleçam a obrigação de reembolso do crédito no prazo de um mês;
+e) (Revogada);
 
 f) Contratos de crédito em que o crédito seja concedido sem juros e outros encargos;
 
-g) Contratos de crédito em que o crédito deva ser reembolsado no prazo de três meses e pelo qual seja devido o pagamento de encargos insignificantes, com excepção dos casos em que o credor seja uma instituição de crédito ou uma sociedade financeira;
+g) Contratos de crédito em que o crédito deva ser reembolsado no prazo de três meses e pelo qual seja devido o pagamento de encargos insignificantes, com exceção dos casos em que o credor seja uma instituição de crédito;
 
 h) Contratos de crédito cujo crédito é concedido por um empregador aos seus empregados, a título subsidiário, sem juros ou com TAEG inferior às taxas praticadas no mercado, e que não sejam propostos ao público em geral;
 
-i) Contratos de crédito celebrados com empresas de investimento, tal como definidas no n.º 1 do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, ou com instituições de crédito, tal como definidas no artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia">2006/48/CE</a>, do Parlamento Europeu e do Conselho, de 14 de Junho, que tenham por objecto autorizar um investidor a realizar uma transacção que incida sobre um ou mais dos instrumentos especificados na secção C do anexo i da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, sempre que a empresa de investimento ou a instituição de crédito que concede o crédito intervenha nessa transacção;
+i) Contratos de crédito celebrados com empresas de investimento, tal como definidas no n.º 1 do artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros, ou com instituições de crédito, tal como definidas no artigo 4.º da Directiva n.º <a href="eurlex.asp?ano=2006&id=306L0048" title="Link para Directiva da Comunidade Europeia!���2006/48/CE</`�, do Parlamento Europeu e do Conselho, de 14 de Junho, que tenham por objecto autorizar um investidor a realizar uma transacção que incida sobre um ou mais dos instrumentos especificados na secção C do anexo i da Directiva n.º <a href="eurlex.asp?ano=2004&id=304L0039" title="Link para Directiva da Comunidade Europeia">2004/39/CE</`��, sempre que a empresa de investimento ou a instituição de crédito que concede o crédito intervenha nessa transacção;
 
 j) Contratos de crédito que resultem de transacção em tribunal ou perante outra autoridade pública;
 
 l) Contratos de crédito que se limitem a estabelecer o pagamento diferido de uma dívida preexistente, sem quaisquer encargos;
 
-m) Contratos de crédito exclusivamente garantidos por penhor constituído pelo consumidor;
+m) Contratos de crédito celebrados no âmbito da atividade prestamista, nos termos dos quais o consumidor deva entregar ao credor um bem em penhor e em que a responsabilidade do consumidor se limite exclusivamente a essa garantia;
 
 n) Contratos que digam respeito a empréstimos concedidos a um público restrito, ao abrigo de disposição legal de interesse geral, com taxas de juro inferiores às praticadas no mercado ou sem juros ou noutras condições mais favoráveis para os consumidores do que as praticadas no mercado e com taxas de juro não superiores às praticadas no mercado.
 
-2 - No caso de contratos de crédito na modalidade de facilidade de descoberto que estabeleçam a obrigação de reembolso do crédito a pedido ou no prazo de três meses, são aplicáveis apenas os artigos 1.º a 4.º, o n.º 1 do artigo 5.º, o n.º 4 do artigo 5.º, as alíneas a) a c) do n.º 5 do artigo 5.º, o n.º 9 do artigo 6.º, os artigos 8.º a 11.º, o n.º 1 do artigo 12.º, o n.º 5 do artigo 12.º, os artigos 15.º, 18.º, 21.º e os artigos 24.º e seguintes.
+2 - No caso de contratos de crédito sob a forma de facilidade de descoberto que estabeleçam a obrigação de reembolso do crédito a pedido ou no prazo de três meses, são aplicáveis apenas os artigos 1.º a 4.º, os n.os 1, 3 e 4 do artigo 5.º, as alíneas a) a c) do n.º 5 do artigo 5.º, o n.º 9 do artigo 6.º, os artigos 8.º a 11.º, os n.os 1, 2 e 5 do artigo 12.º, os artigos 15.º, 18.º, 21.º e os artigos 24.º e seguintes.
 
-3 - No caso de contratos de crédito na modalidade de ultrapassagem de crédito, apenas são aplicáveis os artigos 1.º a 4.º, o artigo 23.º e os artigos 26.º e seguintes.
+3 - Aos contratos de crédito sob a forma de facilidade de descoberto que estabeleçam a obrigação de reembolso do crédito no prazo de um mês apenas é aplicável o disposto nos artigos 1.º a 4.º, nos n.os 1, 3 e 4 do artigo 5.º, nas alíneas a) a c) do n.º 5 do artigo 5.º, no n.º 8 do artigo 8.º, nos artigos 10.º e 11.º, nos n.os 1 e 2 do artigo 12.º, no artigo 15.º, no artigo 24.º, no artigo 26.º e nos artigos 29.º e seguintes.
+
+4 - O disposto nos artigos 1.º a 4.º, no artigo 23.º e nos artigos 26.º e seguintes é aplicável aos contratos de crédito na modalidade de ultrapassagem de crédito, mesmo que o montante total do crédito concedido seja inferior a (euro) 200.
+
+5 - Não obstante o disposto na alínea c) do n.º 1, o presente decreto-lei aplica-se aos contratos de crédito sem garantia hipotecária ou outro direito sobre coisa imóvel, cuja finalidade seja a realização de obras em imóveis e com um montante total de crédito superior a (euro) 75 000.
+
+> Alterado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 74-A/2017 - Diário da República n.º 120/2017, 1º Suplemento, Série I de 2017-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581), em vigor a partir de 2018-01-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42-A/2013 - Diário da República n.º 62/2013, 3º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440)

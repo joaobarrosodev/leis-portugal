@@ -2,7 +2,7 @@
 
 1 - Os contratos de crédito devem ser exarados em papel ou noutro suporte duradouro, em condições de inteira legibilidade.
 
-2 - A todos os contraentes, incluindo os garantes, deve ser entregue, no momento da respectiva assinatura, um exemplar devidamente assinado do contrato de crédito.
+2 - Todos os contraentes, incluindo os garantes, devem receber um exemplar do contrato de crédito, sendo que, no caso de contratos de crédito celebrados presencialmente, o exemplar deve ser entregue no momento da assinatura do contrato de crédito.
 
 3 - Além das menções constantes das alíneas a) a g), primeiro período, e h) do n.º 3 do artigo 6.º, o contrato de crédito deve especificar, de forma clara e concisa, os seguintes elementos:
 
@@ -45,3 +45,5 @@ b) A indicação de que, a seu pedido, pode ser exigido ao consumidor, em qualqu
 c) O procedimento a adoptar para o consumidor exercer o direito de livre revogação do contrato de crédito; e
 
 d) As informações sobre os encargos aplicáveis a partir da celebração do contrato de crédito e, se for o caso, as condições em que estes podem ser alterados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42-A/2013 - Diário da República n.º 62/2013, 3º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440)

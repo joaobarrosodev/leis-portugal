@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Publicidade
 
-1 - Sem prejuízo das normas aplicáveis à actividade publicitária em geral e do disposto no Decreto-Lei n.º 57/2008, de 26 de Março, que transpõe para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=2005&id=305L0029" title="Link para Directiva da Comunidade Europeia">2005/29/CE</a>, do Parlamento Europeu e do Conselho, de 11 de Maio, a publicidade ou qualquer comunicação comercial em que um credor se proponha conceder crédito ou se sirva de um mediador de crédito para a celebração de contratos de crédito deve indicar a TAEG para cada modalidade de crédito, mesmo que este seja apresentado como gratuito, sem juros ou utilize expressões equivalentes.
+1 - Sem prejuízo das normas aplicáveis à atividade publicitária em geral e do disposto no Decreto-Lei n.º 57/2008, de 26 de março, que transpõe para a ordem jurídica interna a Diretiva n.º 2005/29/CE, do Parlamento Europeu e do Conselho, de 11 de maio, relativa às práticas comerciais desleais das empresas nas relações com os consumidores no mercado interno, a publicidade ou qualquer comunicação comercial em que um credor se proponha conceder crédito ou se sirva de um intermediário de crédito para a celebração de contratos de crédito deve indicar a TAEG para cada modalidade de crédito, mesmo que este seja apresentado como gratuito, sem juros ou utilize expressões equivalentes.
 
 2 - Se, em função das condições concretas do crédito, houver lugar à aplicação de diferentes TAEG, todas devem ser indicadas.
 
@@ -23,3 +23,7 @@ e) O preço a pronto e o montante do eventual sinal, no caso de crédito sob a f
 f) O montante total imputado ao consumidor e o montante das prestações, se for o caso.
 
 6 - Se a celebração de contrato relativo a um serviço acessório ao contrato de crédito, nomeadamente o seguro, for necessária para a obtenção do crédito ou para a obtenção do crédito nos termos e nas condições de mercado, e o custo desse serviço acessório não puder ser antecipadamente determinado, deve igualmente ser mencionada, de modo claro, conciso e visível, a obrigação de celebrar esse contrato, bem como a TAEG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42-A/2013 - Diário da República n.º 62/2013, 3º Suplemento, Série I de 2013-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2013-276440)
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 55/2009 - Diário da República n.º 147/2009, Série I de 2009-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/55-2009-493054)

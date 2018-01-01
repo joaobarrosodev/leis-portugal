@@ -4,7 +4,9 @@
 
 2 - A garantia prestada é nula se, em relação ao garante, não for observado o prescrito no n.º 2 do artigo anterior.
 
-3 - O contrato de crédito é anulável, se faltar algum dos elementos referidos nas alíneas a) a f), h) a l) e n) do n.º 3 do artigo anterior ou nas alíneas b) e c) do n.º 5 do artigo anterior.
+3 - O contrato de crédito é anulável, se faltar algum dos elementos referidos nas alíneas a) a f), h) a m) e o) do n.º 3 do artigo anterior ou nas alíneas b) e c) do n.º 5 do artigo anterior.»
+
+11 - No artigo 30.º, n.º 1, onde se lê:
 
 4 - A não inclusão dos elementos referidos na alínea g) do n.º 3 do artigo anterior determina a respectiva inexigibilidade.
 
@@ -17,3 +19,5 @@
 a) Tratando-se de contrato de crédito para financiamento da aquisição de bens ou serviços mediante pagamento a prestações, a obrigação do consumidor quanto ao pagamento é reduzida ao preço a contado e o consumidor mantém o direito de realizar tal pagamento nos prazos convencionados;
 
 b) Nos restantes contratos, a obrigação do consumidor quanto ao pagamento é reduzida ao montante do crédito concedido e o consumidor mantém o direito a realizar o pagamento nas condições que tenham sido acordadas ou que resultem dos usos.
+
+> Rectificado pelo/a [Declaração de Rectificação n.º 55/2009 - Diário da República n.º 147/2009, Série I de 2009-07-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/55-2009-493054)
