@@ -30,12 +30,18 @@ b) No caso de o pedido não ser conforme com a lei ou regulamentos aplicáveis;
 
 c) No caso previsto no n.º 2 do artigo 9.º
 
-4 - Os pedidos de atribuição de licença de produção que não possam ser considerados por falta de capacidade na data e local pretendidos pelo promotor podem, mediante prestação de caução, ficar a aguardar reserva da capacidade até à data estabelecida para a execução das obras previstas no plano de desenvolvimento e investimento na rede de transporte (PDIRT) ou no plano de desenvolvimento e investimento na rede de distribuição (PDIRD).
+4 - Quando, no mesmo período, dos definidos no n.º 2 do artigo 33.º-J, sejam apresentados pedidos que, globalmente, excedam a capacidade de receção de eletricidade da zona de rede, a atribuição da licença de produção ou emissão de comunicação prévia, ao abrigo do regime remuneratório geral, é atribuída, até ao limite da capacidade disponível na zona de rede respetiva, por sorteio, de entre aqueles que se encontrem devidamente instruídos e em condições de serem licenciados, por período e zona de rede, a realizar de acordo com regulamento aprovado por portaria do membro do Governo responsável pela área da energia, sendo todos os pedidos objeto de sorteio ordenados, atribuindo-se o licenciamento de imediato até ao limite da capacidade disponível na zona de rede e os restantes após o reforço de rede na respetiva zona ou conjunto de zonas e até ao limite do respetivo reforço, sem prejuízo do disposto no n.º 5.
 
-5 - No caso previsto no número anterior, a entidade licenciadora pode atribuir a licença de produção mediante acordo entre o interessado e o operador da RESP a que se pretende ligar, para antecipação do reforço da capacidade de receção da RESP, em relação ao estabelecido no PDIRT ou no PDIRD, caso em que o interessado comparticipa nos encargos financeiros resultantes da antecipação do reforço da rede.
+5 - Os pedidos de atribuição de licença de produção que não possam ser considerados por falta de capacidade na data e local pretendidos pelo promotor podem, mediante prestação de caução, ficar a aguardar reserva da capacidade até à data estabelecida para a execução das obras previstas no plano de desenvolvimento e investimento na rede de transporte (PDIRT) ou no plano de desenvolvimento e investimento na rede de distribuição (PDIRD).
 
-6 - No caso de comparticipação nos custos do reforço da rede, referidos no número anterior, a prestação da caução prevista no n.º 4 não é obrigatória.
+6 - No caso previsto no número anterior, a entidade licenciadora pode atribuir a licença de produção mediante acordo entre o interessado e o operador da RESP a que se pretende ligar, para antecipação do reforço da capacidade de receção da RESP, em relação ao estabelecido no PDIRT ou no PDIRD, caso em que o interessado comparticipa nos encargos financeiros resultantes da antecipação do reforço da rede.
 
-7 - Na falta do acordo previsto no n.º 5, compete à DGEG, a pedido do interessado e ouvida a ERSE, arbitrar os valores da comparticipação.
+7 - No caso de comparticipação nos custos do reforço da rede, referidos no número anterior, a prestação da caução prevista no n.º 4 não é obrigatória.
+
+8 - Na falta do acordo previsto no n.º 5, compete à DGEG, a pedido do interessado e ouvida a ERSE, arbitrar os valores da comparticipação.
+
+9 - Os investimentos no reforço da rede na respetiva zona ou conjuntos de zonas fundados nos pedidos previstos no presente artigo são aprovados, nos termos legais, após parecer prévio favorável da ERSE, que avaliará o custo-benefício para os consumidores.
+
+> Alterado pelo/a Artigo 207.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
