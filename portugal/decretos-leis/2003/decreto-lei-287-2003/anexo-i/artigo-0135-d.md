@@ -8,4 +8,10 @@
 
 4 - A declaração, de modelo a aprovar por portaria e a apresentar exclusivamente no Portal das Finanças, deve ser efetuada de 1 de abril a 31 de maio.
 
+5 - A declaração apresentada nos termos do n.º 2 atualiza a matriz quanto à titularidade dos prédios.
+
+6 - A opção a que se refere o n.º 1 é válida até ao exercício da respetiva renúncia.
+
+> Alterado pelo/a Artigo 257.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
 > Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

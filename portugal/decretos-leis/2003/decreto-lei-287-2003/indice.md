@@ -144,6 +144,8 @@
 
 ### Capítulo IV — Do objecto e tipos de avaliação na determinação do valor patrimonial tributário
 
+[Artigo 13.º-A — Informação matricial](anexo-i/artigo-0013-a.md)
+
 [Artigo 14.º — Objecto da avaliação](anexo-i/artigo-0014.md)
 
 [Artigo 15.º — Tipos de avaliação](anexo-i/artigo-0015.md)
@@ -507,6 +509,10 @@
 > Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 [Artigo 135.º-K — Situações especiais](anexo-i/artigo-0135-k.md)
+
+[Artigo 135.º-L — Limites mínimos](anexo-i/artigo-0135-l.md)
+
+[Artigo 135.º-M — Correção das opções](anexo-i/artigo-0135-m.md)
 
 ### Capítulo XVI — Disposições diversas
 

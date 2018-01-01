@@ -20,7 +20,7 @@ a) Celebração de contrato-promessa de aquisição e alienação de bens imóve
 
 b) Cessão da posição contratual no exercício do direito conferido por contrato-promessa referido na alínea anterior;
 
-c) Outorga de procuração que confira poderes de alienação de bem imóvel ou de partes sociais a que se refere a alínea d) do n.º 2 em que, por renúncia ao direito de revogação ou cláusula de natureza semelhante, o representado deixe de poder revogar a procuração;
+c) Outorga de procuração que confira poderes de alienação de bem imóvel ou de partes sociais ou unidades de participação a que se referem as alíneas d) e e) do n.º 2 em que, por renúncia ao direito de revogação ou cláusula de natureza semelhante, o representado deixe de poder revogar a procuração;
 
 d) Outorga de instrumento com substabelecimento de procuração com os poderes e efeitos previstos na alínea anterior;
 
@@ -47,6 +47,8 @@ g) As transmissões de bens imóveis por fusão ou cisão das sociedades referid
 h) As transmissões de benfeitorias e as aquisições de bens imóveis por acessão.
 
 6 - O disposto na alínea c) do número anterior não é aplicável sempre que o excesso da quota-parte resultar de acto de partilha por efeito de dissolução do casamento que não tenha sido celebrado sob o regime de separação de bens.
+
+> Alterado pelo/a Artigo 261.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

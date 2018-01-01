@@ -8,6 +8,16 @@ a) (euro) 600 000, quando o sujeito passivo é uma pessoa singular;
 
 b) (euro) 600 000, quando o sujeito passivo é uma herança indivisa.
 
-3 - Não são contabilizados para a soma referida no n.º 1 do artigo 135.º-B o valor dos prédios que no ano anterior tenham estado isentos ou não sujeitos a tributação em IMI.
+3 - Não são contabilizados para a soma referida no n.º 1 do artigo 135.º-B:
+
+a) O valor dos prédios que no ano anterior tenham estado isentos ou não sujeitos a tributação em IMI;
+
+b) O valor dos prédios que se destinem exclusivamente à construção de habitação social ou a custos controlados cujos titulares sejam cooperativas de habitação e construção ou associações de moradores;
+
+c) O valor dos prédios ou partes de prédios urbanos cujos titulares sejam condomínios, quando o valor patrimonial tributário de cada prédio ou parte de prédio não exceda 20 vezes o valor anual do indexante de apoios sociais;
+
+d) O valor dos prédios ou partes de prédios urbanos cujos titulares sejam cooperativas de habitação e construção e associações de moradores.
+
+> Alterado pelo/a Artigo 257.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 219.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

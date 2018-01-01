@@ -6,7 +6,9 @@
 
 3 - A qualidade de sujeito passivo é determinada em conformidade com os critérios estabelecidos no artigo 8.º do presente Código, com as necessárias adaptações, tendo por referência a data de 1 de janeiro do ano a que o adicional ao imposto municipal sobre imóveis respeita.
 
-4 - Não são sujeitos passivos do adicional ao imposto municipal sobre imóveis as empresas municipais, assim como as cooperativas de habitação e construção quando exclusivamente proprietárias, usufrutuárias ou superficiárias de prédios para construção de habitação social ou a custos controlados.
+4 - Não são sujeitos passivos do adicional ao imposto municipal sobre imóveis as empresas municipais.
+
+> Alterado pelo/a Artigo 257.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 85/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/85-2017-108021180), em vigor a partir de 2017-08-19
 
