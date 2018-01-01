@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Compensação de encargos
 
-1 - Os encargos com o exercício da ação inspetiva nos casinos e nas salas de jogo do bingo e com o combate aos jogos ilícitos de fortuna ou azar de base territorial, decorrentes do funcionamento do Serviço de Regulação e Inspeção de Jogos e da ação desenvolvida pela ASAE naquele domínio, são suportados pelas receitas provenientes:
+1 - Os encargos com o exercício da ação inspetiva nos casinos, nas salas de máquinas, nas salas de jogo do bingo e com o combate aos jogos ilícitos de fortuna ou azar de base territorial, decorrentes do funcionamento do Serviço de Regulação e Inspeção de Jogos e da ação desenvolvida pela ASAE naquele domínio, são suportados pelas receitas provenientes:
 
 a) De empresas concessionárias das zonas de jogo, nos termos definidos no presente artigo;
 
@@ -20,10 +20,14 @@ c) Zona de jogo da Figueira da Foz - 1,8;
 
 d) Zonas de jogo do Algarve, Funchal, Porto Santo, Açores, Troia e Vidago-Pedras Salgadas - 0,6.
 
-5 - As concessionárias das zonas de jogo do Porto Santo e dos Açores, quanto a esta última no que respeita à concessão da sala de máquinas da ilha do Faial, iniciam o cumprimento desta obrigação um ano antes de principiar a exploração do jogo.
+5 - A comparticipação de cada concessionária de zona de jogo, relativa a salas de máquinas, é paga na proporção do correspondente a 50 % dos valores numéricos previstos no número anterior, por cada sala.
 
-6 - A entrega das contrapartidas a que se alude nos n.os 4 e 5 é feita à ordem do Turismo de Portugal, I. P., até ao dia 10 de cada mês.
+6 - As concessionárias das zonas de jogo do Porto Santo e dos Açores, quanto a esta última no que respeita à concessão da sala de máquinas da ilha do Faial, iniciam o cumprimento desta obrigação um ano antes de principiar a exploração do jogo.
 
-7 - O Turismo de Portugal, I.P., transfere anualmente para a ASAE, da verba referida no número anterior, o montante necessário para suportar os encargos decorrentes da participação desta autoridade no combate aos jogos ilícitos de fortuna ou azar de base territorial, o qual não pode ultrapassar 50% dos custos de funcionamento do Serviço de Regulação e Inspeção de Jogos.
+7 - A entrega das contrapartidas a que se alude nos n.os 4 e 5 é feita à ordem do Turismo de Portugal, I. P., até ao dia 10 de cada mês.
+
+8 - O Turismo de Portugal, I.P., transfere anualmente para a ASAE, da verba referida no número anterior, o montante necessário para suportar os encargos decorrentes da participação desta autoridade no combate aos jogos ilícitos de fortuna ou azar de base territorial, o qual não pode ultrapassar 50% dos custos de funcionamento do Serviço de Regulação e Inspeção de Jogos.
+
+> Alterado pelo/a Artigo 314.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2015 - Diário da República n.º 83/2015, Série I de 2015-04-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2015-67098359), em vigor a partir de 2015-06-28
