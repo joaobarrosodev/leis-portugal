@@ -19,3 +19,5 @@
 9 - A entidade gestora deve prever condições específicas a acordar com os produtores face à dimensão da atividade e nas situações pontuais de colocação de EEE no mercado, nos termos a definir na sua licença.
 
 10 - A entidade gestora deve desenvolver e implementar mecanismos apropriados para assegurar o reembolso dos valores de prestação financeira aos produtores, no caso de os EEE serem transferidos para colocação no mercado fora do território nacional.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

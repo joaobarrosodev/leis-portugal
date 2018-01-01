@@ -31,3 +31,5 @@ k) Meios de disponibilização pública da informação recolhida e dos resultad
 l) Mecanismos para garantir a integridade, segurança e confidencialidade do sistema.
 
 4 - O licenciamento previsto no n.º 1 está sujeito ao pagamento de uma taxa fixada em EUR 25 000,00, destinada a custear os encargos administrativos que lhe são inerentes, aplicando-se igualmente uma taxa de averbamento resultante da alteração das condições da licença, fixada em EUR 1 000,00.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

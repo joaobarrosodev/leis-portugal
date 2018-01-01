@@ -23,3 +23,5 @@ f) As funções do sistema de gestão de REEE adotado.
 5 - Os EEE colocados no mercado, em Portugal, devem ostentar uma marcação com o símbolo apresentado no anexo VII ao presente decreto-lei, para além da necessidade de marcação nos termos do n.º 5 do artigo 31.º
 
 6 - Caso a dimensão ou função dos EEE não permita a marcação nos termos do número anterior, o símbolo deve ser impresso na embalagem, nas instruções de utilização e na garantia dos EEE.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

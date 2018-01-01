@@ -29,3 +29,5 @@ B - Informações a apresentar nos relatórios:
 4 - Quantidade, em unidades e em peso, de EEE colocado no mercado nacional, por categoria.
 
 5 - Quantidade, em peso, de resíduos de EEE recolhidos seletivamente, reciclados (incluindo preparados para reutilização), valorizados e eliminados em Portugal, bem como transferidos para dentro ou fora da União Europeia, por categoria.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

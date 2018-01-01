@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -12,7 +14,11 @@
 
 ### Capítulo II — Gestão de resíduos de equipamentos elétricos e eletrónicos
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 4.º — Princípios de conceção](artigo-0004.md)
 
@@ -24,6 +30,8 @@
 
 #### Secção II — Recolha e transporte de resíduos de equipamentos elétricos e eletrónicos
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 8.º — Recolha seletiva](artigo-0008.md)
 
 [Artigo 9.º — Regras gerais para a recolha e o transporte](artigo-0009.md)
@@ -34,6 +42,8 @@
 
 #### Secção III — Tratamento de resíduos de equipamentos elétricos e eletrónicos
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 12.º — Tratamento adequado](artigo-0012.md)
 
 [Artigo 13.º — Regras para o tratamento](artigo-0013.md)
@@ -42,11 +52,15 @@
 
 #### Secção IV — Transferências de resíduos de equipamentos elétricos e eletrónicos
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 15.º — Transferências de resíduos de equipamentos elétricos e eletrónicos](artigo-0015.md)
 
 [Artigo 16.º — Transferência de equipamentos elétricos e eletrónicos usados suspeitos serem resíduos](artigo-0016.md)
 
 ### Capítulo III — Responsabilidade pela gestão de resíduos de equipamentos elétricos e eletrónicos
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 17.º](artigo-0017.md)
 
@@ -60,7 +74,11 @@
 
 ### Capítulo IV — Sistemas de gestão de resíduos de equipamentos elétricos e eletrónicos
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 #### Secção I — Sistema coletivo de gestão de resíduos de equipamentos elétricos e eletrónicos
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 22.º — Sistema coletivo](artigo-0022.md)
 
@@ -78,15 +96,21 @@
 
 #### Secção II — Sistema individual de gestão de resíduos de equipamentos elétricos e eletrónicos
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 29.º — Sistema individual](artigo-0029.md)
 
 ### Capítulo V — Sensibilização e informação
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 30.º — Sensibilização e informação dos utilizadores](artigo-0030.md)
 
 [Artigo 31.º — Informação para instalações de tratamento](artigo-0031.md)
 
 ### Capítulo VI — Obrigações de registo
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 32.º — Registo de produtores](artigo-0032.md)
 
@@ -95,6 +119,8 @@
 [Artigo 34.º — Entidade competente para o registo](artigo-0034.md)
 
 ### Capítulo VII — Centro de coordenação e registo
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 35.º — Natureza e constituição](artigo-0035.md)
 
@@ -108,6 +134,8 @@
 
 ### Capítulo VIII — Fiscalização e regime contraordenacional
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 40.º — Fiscalização](artigo-0040.md)
 
 [Artigo 41.º — Contraordenações ambientais](artigo-0041.md)
@@ -119,6 +147,8 @@
 [Artigo 44.º — Instrução, decisão dos processos e sanções acessórias](artigo-0044.md)
 
 ### Capítulo IX — Disposições complementares, transitórias e finais
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 45.º — Dever de colaboração](artigo-0045.md)
 

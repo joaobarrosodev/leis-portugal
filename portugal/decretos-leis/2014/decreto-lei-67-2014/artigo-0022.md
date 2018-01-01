@@ -25,3 +25,5 @@ g) A transferência de responsabilidade nos termos do n.º 7 do artigo 32.º e o
 h) A obrigação dos produtores transmitirem a informação às instalações de tratamento nos termos previstos no artigo 31.º;
 
 i) A obrigação dos produtores participarem e colaborarem nas medidas de prevenção a prever no plano de prevenção de REEE da entidade gestora.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

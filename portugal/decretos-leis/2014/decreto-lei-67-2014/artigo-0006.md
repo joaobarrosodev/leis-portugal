@@ -13,3 +13,5 @@
 6 - Para efeitos de cálculo dos objetivos estabelecidos no n.º 1, os produtores, individualmente ou através de uma entidade gestora licenciada, devem manter registos do peso de REEE e respetivas frações que saiam da instalação de recolha, entrem e saiam das instalações de tratamento e que entrem na instalação de valorização ou de reciclagem/preparação para reutilização.
 
 7 - Sem prejuízo da responsabilidade atribuída aos operadores licenciados para o tratamento de REEE, os produtores, individualmente ou através de uma entidade gestora licenciada, devem garantir a rastreabilidade dos REEE recolhidos na rede de sistemas de recolha, bem como das respetivas frações, até à saída da instalação de valorização ou de reciclagem/preparação para reutilização.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

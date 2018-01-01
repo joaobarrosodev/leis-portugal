@@ -43,3 +43,5 @@ d) Previna riscos para o ambiente, a saúde pública e a segurança das pessoas 
 9 - Os produtores, individualmente ou através de uma entidade gestora licenciada nos termos do artigo 26.º, os SGRU e os distribuidores não são obrigados a aceitar REEE suscetíveis de pôr em risco a saúde e a segurança do pessoal que os manuseia devido a contaminação.
 
 10 - Se for recusada a receção de REEE nos termos do número anterior, deve ser efetuado um registo da ocorrência junto do centro de coordenação e registo previsto no n.º 2 do artigo 35.º, cabendo ao detentor proceder ao correto encaminhamento desses resíduos nos termos do Decreto-Lei n.º 178/2006, de 5 de setembro, alterado pelo Decreto-Lei n.º 173/2008, de 26 de agosto, pela Lei n.º 64-A/2008, de 31 de dezembro, e pelos Decretos-Leis n.os 183/2009, de 10 de agosto, 73/2011, de 17 de junho, e 127/2013, de 30 de agosto.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

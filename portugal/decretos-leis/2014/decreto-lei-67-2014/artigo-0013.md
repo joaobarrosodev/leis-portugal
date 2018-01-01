@@ -11,3 +11,5 @@
 5 - Os operadores licenciados para o tratamento de REEE são qualificados pela APA, I. P., de acordo com os requisitos mínimos de qualidade técnica e eficiência a estabelecer nos termos do n.º 3, com vista, nomeadamente à consecução dos objetivos de valorização previstos no artigo 6.º
 
 6 - Para efeitos do disposto no número anterior, os operadores licenciados para o tratamento de REEE estão sujeitos a uma obrigação de reporte anual de informação devidamente auditada, nos termos a estabelecer pela APA, I. P.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

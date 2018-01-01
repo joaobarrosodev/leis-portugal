@@ -7,3 +7,5 @@
 3 - A entidade referida no número anterior fica vinculada ao dever de confidencialidade das informações que constituam segredo comercial ou industrial, bem como à notificação prévia do tratamento de dados pessoais à Comissão Nacional de Proteção de Dados nos termos previstos nos artigos 27.º e 29.º da Lei n.º 67/98, de 26 de outubro.
 
 4 - O centro de coordenação e registo deve estar licenciado e operacional no prazo de um ano após a entrada em vigor do presente decreto-lei.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

@@ -45,3 +45,5 @@ b) Equipamentos contendo gases que empobreçam a camada de ozono ou tenham um po
 c) Lâmpadas de descarga de gás: o mercúrio deve ser retirado.
 
 4 - Atendendo a considerações de caráter ambiental e ao interesse da preparação para reutilização e da reciclagem, os n.os 1 e 2 devem ser aplicados por forma a não impedir uma preparação para reutilização ou reciclagem ambientalmente corretas dos componentes ou aparelhos completos.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

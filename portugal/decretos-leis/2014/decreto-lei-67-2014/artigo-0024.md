@@ -17,3 +17,5 @@ f) Assegurar um efetivo controlo e monitorização do sistema coletivo, nomeadam
 g) Promover a sensibilização, informação e educação dos diversos intervenientes no ciclo de vida dos EEE;
 
 h) Promover o desenvolvimento de projetos de investigação e desenvolvimento orientados para a melhoria de processos relevantes no âmbito da prevenção e gestão de REEE.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

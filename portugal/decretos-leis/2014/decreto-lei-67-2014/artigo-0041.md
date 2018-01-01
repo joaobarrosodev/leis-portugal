@@ -69,3 +69,5 @@ k) O incumprimento da manutenção de registos cronológicos nos termos do dispo
 5 - O produto das coimas previstas no presente artigo é repartido de acordo com o disposto no artigo 73.º da Lei n.º 50/2006, de 29 de agosto, alterada pela Lei n.º 89/2009, de 31 de agosto.
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181) É revogada a alínea g) do n.º 3 do artigo 41.º do Decreto-Lei n.º 67/2014, de 7 de maio, na parte que se refere ao incumprimento da obrigação da informação prevista no seu artigo 39.º
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

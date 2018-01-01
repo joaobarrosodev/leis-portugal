@@ -13,3 +13,5 @@
 6 - Os produtores que fornecem EEE através de técnicas de comunicação à distância, tal como definidos na subalínea iv) da alínea v) do n.º 1 do artigo 3.º, também estão sujeitos às obrigações constantes nos números anteriores.
 
 7 - Os produtores podem cumprir as obrigações previstas nos n.os 2 e 3 individualmente ou através de uma entidade gestora licenciada.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

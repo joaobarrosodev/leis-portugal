@@ -7,3 +7,5 @@
 3 - Os REEE exportados a partir de Portugal só contam para o cumprimento dos objetivos de valorização previstos no artigo 6.º se o exportador puder provar que o tratamento ocorreu em condições equivalentes aos requisitos do presente decreto-lei, de acordo com os critérios de avaliação da equivalência das condições que vierem a ser adotados a nível comunitário.
 
 4 - Sem prejuízo do disposto no número anterior, a APA, I. P., pode definir mecanismos específicos de controlo e verificação das transferências, nos termos previstos no artigo 49.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1013" title="Link para Regulamento da Comunidade Europeia">1013/2006</a>, do Parlamento Europeu e do Conselho, de 14 de junho de 2006, com vista a assegurar que os REEE transferidos a partir de Portugal são geridos sem pôr em perigo a saúde humana e de forma ambientalmente correta.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

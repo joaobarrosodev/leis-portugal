@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objeto
 
 O presente decreto-lei aprova o regime jurídico da gestão de resíduos de equipamentos elétricos e eletrónicos (REEE), estabelecendo medidas de proteção do ambiente e da saúde humana, com os objetivos de prevenir ou reduzir os impactes adversos decorrentes da produção e gestão desses resíduos, diminuir os impactes globais da utilização dos recursos, melhorar a eficiência dessa utilização, e contribuir para o desenvolvimento sustentável, transpondo para a ordem jurídica interna a Diretiva n.º <a href="eurlex.asp?ano=2012&id=312L0019" title="Link para Directiva da Comunidade Europeia">2012/19/UE</a>, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativa aos REEE, que reformula a Diretiva n.º <a href="eurlex.asp?ano=2002&id=302L0096" title="Link para Directiva da Comunidade Europeia">2002/96/CE</a>, do Parlamento Europeu e do Conselho, de 27 de janeiro de 2003.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

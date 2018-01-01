@@ -19,3 +19,5 @@ a) O transporte previsto na alínea d) do n.º 2 do artigo 17.º;
 b) O transporte entre o ponto de retoma e outro local pertencente à mesma entidade onde se procede à armazenagem preliminar dos REEE como parte do processo de recolha;
 
 c) O transporte entre o ponto de recolha e o centro de receção.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

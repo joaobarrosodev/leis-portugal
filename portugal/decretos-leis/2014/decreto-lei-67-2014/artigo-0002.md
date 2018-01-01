@@ -65,3 +65,5 @@ j) Dispositivos médicos e dispositivos médicos de diagnóstico in vitro ou ace
 k) Dispositivos médicos implantáveis ativos.
 
 4 - O disposto no presente decreto-lei não prejudica a aplicação da legislação específica nos domínios das normas de segurança e de saúde e dos produtos químicos, nomeadamente do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1907" title="Link para Regulamento da Comunidade Europeia">1907/2006</a>, do Parlamento Europeu e do Conselho, de 18 de dezembro de 2006, cuja execução é assegurada na ordem jurídica interna pelo Decreto-Lei n.º 293/2009, de 13 de outubro, bem como dos requisitos específicos previstos na legislação relativa à gestão de resíduos e, ainda, à conceção de produtos, constante do Decreto-Lei n.º 12/2011, de 24 de janeiro.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

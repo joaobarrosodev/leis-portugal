@@ -27,3 +27,5 @@ e) A apresentação de documentos demonstrativos da viabilidade da proposta.
 4 - As entidades que desenvolvam ações ou campanhas de recolha em colaboração com as entidades gestoras dos sistemas coletivos de gestão de REEE, previstas em acordo celebrado entre ambas as partes, estão isentas da autorização da APA, I. P., devendo as entidades gestoras informar a APA, I. P., previamente à realização dessas ações ou campanhas.
 
 5 - A APA, I. P., divulga no seu sítio na Internet as ações e campanhas de recolha de REEE autorizadas nos termos do presente artigo.
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
