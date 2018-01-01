@@ -12,7 +12,9 @@ b) Quando, na acção de inspecção, se apure ocultação dolosa de factos ou r
 
 c) (Revogada);
 
-d) Outros motivos de natureza excecional, mediante autorização fundamentada do diretor-geral da Autoridade Tributária e Aduaneira.
+d) Quando seja necessário realizar novas diligências em resultado de o sujeito passivo apresentar factos novos durante a audição prévia;
+
+e) Outros motivos de natureza excecional, mediante autorização fundamentada do diretor-geral da Autoridade Tributária e Aduaneira.
 
 4 - A prorrogação do prazo do procedimento de inspeção deve ocorrer até ao seu termo, antes da emissão da nota de diligência, e é notificada à entidade inspecionada com a indicação da data previsível do termo do procedimento.
 
@@ -29,6 +31,8 @@ d) A administração tributária tenha necessidade de recorrer aos instrumentos 
 6 - Caso se verifique alguma das situações referidas no número anterior, deve o sujeito passivo ser notificado do início da data de suspensão.
 
 7 - O decurso do prazo do procedimento de inspeção determina o fim dos atos externos de inspeção, não afetando, porém, o direito à liquidação dos tributos.
+
+> Alterado pelo/a Artigo 272.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 233.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

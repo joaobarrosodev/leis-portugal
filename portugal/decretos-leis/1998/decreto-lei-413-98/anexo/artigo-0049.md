@@ -10,6 +10,10 @@ b) Âmbito e extensão da inspecção a realizar.
 
 3 - A carta-aviso conterá um anexo contendo os direitos, deveres e garantias dos sujeitos passivos e demais obrigados tributários no procedimento de inspecção.
 
+4 - À notificação prevista nos números anteriores é aplicável o n.º 10 do artigo 39.º do Código de Procedimento e de Processo Tributário.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 93/2017 - Diário da República n.º 147/2017, Série I de 2017-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2017-107791615), em vigor a partir de 2017-07-01
+
 > Alterado pelo/a [Lei n.º 75-A/2014 - Diário da República n.º 188/2014, 1º Suplemento, Série I de 2014-09-30](https://diariodarepublica.pt/dr/detalhe/lei/75-a-2014-57701290), em vigor a partir de 2014-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 50/2005 - Diário da República n.º 166/2005, Série I-A de 2005-08-30](https://diariodarepublica.pt/dr/detalhe/lei/50-2005-245332)
