@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DO ALUNO DOS ENSINOS BÁSICO E SECUNDÁRIO
 
 ### Capítulo I — Disposições gerais
