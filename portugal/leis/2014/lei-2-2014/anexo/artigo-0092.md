@@ -18,7 +18,9 @@ f) O regime de dedução por lucros retidos e reinvestidos (DLRR), previsto no C
 
 g) O regime de remuneração convencional do capital social previsto no artigo 41.º-A do Estatuto dos Benefícios Fiscais.
 
-h) O incentivo à produção cinematográfica previsto no artigo 59.º-E do Estatuto dos Benefícios Fiscais.
+h) O incentivo à produção cinematográfica e audiovisual previsto no artigo 59.º-F do Estatuto dos Benefícios Fiscais.
+
+> Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 22/2017 - Diário da República n.º 38/2017, Série I de 2017-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2017-106509196), em vigor a partir de 2017-02-23
 

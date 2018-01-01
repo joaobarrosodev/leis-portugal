@@ -30,6 +30,10 @@ b) Em caso de transformação do estabelecimento estável em sociedade, não é 
 
 11 - Em caso de afetação de elementos patrimoniais de uma entidade residente a um seu estabelecimento estável situado noutro Estado membro da União Europeia ou do Espaço Económico Europeu que esteja vinculado a cooperação administrativa no domínio do intercâmbio de informações e da assistência à cobrança equivalente à estabelecida na União Europeia, relativamente ao qual tenha sido exercida a opção prevista no n.º 1, é aplicável, com as necessárias adaptações, o disposto nos n.os 2 a 9 do artigo 83.º
 
+12 - Para efeitos da determinação do lucro tributável imputável a cada estabelecimento estável, o sujeito passivo deve adotar critérios de imputação proporcional adequados e devidamente justificados para a repartição dos gastos, perdas ou variações patrimoniais negativas que estejam relacionados quer com operações imputáveis, ou elementos patrimoniais afetos, a um estabelecimento estável, quer com outras operações ou elementos patrimoniais do sujeito passivo.
+
+> Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

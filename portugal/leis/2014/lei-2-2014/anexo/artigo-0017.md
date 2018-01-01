@@ -9,3 +9,7 @@
 a) Estar organizada de acordo com a normalização contabilística e outras disposições legais em vigor para o respetivo setor de atividade, sem prejuízo da observância das disposições previstas neste Código;
 
 b) Refletir todas as operações realizadas pelo sujeito passivo e ser organizada de modo que os resultados das operações e variações patrimoniais sujeitas ao regime geral do IRC possam claramente distinguir-se dos das restantes.
+
+c) Estar organizada com recurso a meios informáticos.
+
+> Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01

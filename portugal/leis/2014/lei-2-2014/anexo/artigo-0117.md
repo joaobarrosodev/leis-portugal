@@ -18,7 +18,11 @@ d) Declaração financeira e fiscal por país, nos termos do artigo 121.º-A.
 
 5 - Quando as declarações não forem consideradas suficientemente claras, a Autoridade Tributária e Aduaneira notifica os sujeitos passivos para prestarem por escrito, no prazo que lhes for fixado, nunca inferior a cinco dias, os esclarecimentos indispensáveis.
 
-6 - A obrigação a que se refere a alínea b) do n.º 1 não abrange as entidades isentas ao abrigo do artigo 9.º, exceto quando estejam sujeitas a uma qualquer tributação autónoma ou quando obtenham rendimentos de capitais que não tenham sido objeto de retenção na fonte com caráter definitivo.
+6 - A obrigação a que se refere a alínea b) do n.º 1 não abrange:
+
+a) As entidades isentas ao abrigo do artigo 9.º, exceto quando estejam sujeitas a uma qualquer tributação autónoma ou quando obtenham rendimentos de capitais que não tenham sido objeto de retenção na fonte com caráter definitivo;
+
+b) As entidades que apenas aufiram rendimentos não sujeitos a IRC, exceto quando estejam sujeitas a uma qualquer tributação autónoma.
 
 7 - (Revogado.)
 
@@ -27,6 +31,8 @@ d) Declaração financeira e fiscal por país, nos termos do artigo 121.º-A.
 9 - A não tributação em IRC das entidades abrangidas pelo regime de transparência fiscal nos termos do artigo 6.º não as desobriga de apresentação ou envio das declarações referidas no n.º 1.
 
 10 - Relativamente às sociedades ou outras entidades em liquidação, as obrigações declarativas que ocorram posteriormente à dissolução são da responsabilidade dos respetivos liquidatários ou do administrador da falência.
+
+> Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-01-01
 

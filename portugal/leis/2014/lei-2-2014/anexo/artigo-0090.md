@@ -4,9 +4,15 @@
 
 a) Quando a liquidação deva ser feita pelo sujeito passivo nas declarações a que se referem os artigos 120.º e 122.º, tem por base a matéria coletável que delas conste;
 
-b) Na falta de apresentação da declaração a que se refere o artigo 120.º, a liquidação é efetuada até 30 de novembro do ano seguinte àquele a que respeita ou, no caso previsto no n.º 2 do referido artigo, até ao fim do 6.º mês seguinte ao do termo do prazo para apresentação da declaração aí mencionada e tem por base o valor anual da retribuição mínima mensal ou, quando superior, a totalidade da matéria coletável do exercício mais próximo que se encontre determinada;
+b) Na falta de apresentação da declaração a que se refere o artigo 120.º, a liquidação é efetuada até 30 de novembro do ano seguinte àquele a que respeita ou, no caso previsto no n.º 2 do referido artigo, até ao fim do 6.º mês seguinte ao do termo do prazo para apresentação da declaração aí mencionada e tem por base o maior dos seguintes montantes:
 
-c) Na falta de liquidação nos termos das alíneas anteriores, a mesma tem por base os elementos de que a administração fiscal disponha.
+1) A matéria coletável determinada, com base nos elementos de que a administração tributária e aduaneira disponha, de acordo com as regras do regime simplificado, com aplicação do coeficiente de 0,75;
+
+2) A totalidade da matéria coletável do período de tributação mais próximo que se encontre determinada;
+
+3) O valor anual da retribuição mínima mensal.
+
+c) (Revogada).
 
 2 - Ao montante apurado nos termos do número anterior são efetuadas as seguintes deduções, pela ordem indicada:
 
@@ -39,5 +45,7 @@ e) A relativa a retenções na fonte não suscetíveis de compensação ou reemb
 11 - Nos casos em que seja aplicável o disposto na alínea b) do n.º 2 do artigo 79.º, são efetuadas anualmente liquidações com base na matéria coletável determinada com caráter provisório, devendo, face à liquidação correspondente à matéria coletável respeitante a todo o período de liquidação, cobrar-se ou anular-se a diferença apurada.
 
 12 - A liquidação prevista no n.º 1 pode ser corrigida, se for caso disso, dentro do prazo a que se refere o artigo 101.º, cobrando-se ou anulando-se então as diferenças apuradas.
+
+> Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 82-C/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-c-2014-66022083), em vigor a partir de 2015-01-05

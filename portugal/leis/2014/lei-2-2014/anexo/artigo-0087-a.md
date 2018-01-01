@@ -8,8 +8,10 @@
 
 a) Quando superior a (euro) 7 500 000 e até (euro) 35 000 000, é dividido em duas partes: uma, igual a (euro) 6 000 000, à qual se aplica a taxa de 3 %; outra, igual ao lucro tributável que exceda (euro) 7 500 000, à qual se aplica a taxa de 5 %;
 
-b) Quando superior a (euro) 35 000 000, é dividido em três partes: uma, igual a (euro) 6 000 000, à qual se aplica a taxa de 3 %; outra, igual a (euro) 27 500 000, à qual se aplica a taxa de 5 %, e outra igual ao lucro tributável que exceda (euro) 35 000 000, à qual se aplica a taxa de 7 %.
+b) Quando superior a (euro) 35 000 000, é dividido em três partes: uma, igual a (euro) 6 000 000, à qual se aplica a taxa de 3 %; outra, igual a (euro) 27 500 000, à qual se aplica a taxa de 5 %, e outra igual ao lucro tributável que exceda (euro) 35 000 000, à qual se aplica a taxa de 9 %.
 
 3 - Quando seja aplicável o regime especial de tributação dos grupos de sociedades, as taxas a que se refere o n.º 1 incidem sobre o lucro tributável apurado na declaração periódica individual de cada uma das sociedades do grupo, incluindo a da sociedade dominante.
 
 4 - Os sujeitos passivos referidos nos números anteriores devem proceder à liquidação da derrama adicional na declaração periódica de rendimentos a que se refere o artigo 120.º
+
+> Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
