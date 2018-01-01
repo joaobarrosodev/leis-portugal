@@ -14,6 +14,8 @@ a) Impressas em corpo negro Helvética sobre fundo branco, em minúsculas, com e
 
 b) Colocadas no centro da superfície que lhes está reservada e, nas embalagens paralelepipédicas e em qualquer embalagem exterior, paralelas ao bordo lateral da embalagem individual ou da embalagem exterior.
 
+c) Cobrir 50 % das superfícies em que são impressas.
+
 4 - Nos maços de cigarros, bem como nas embalagens de tabaco de enrolar, com forma paralelepipédica, a advertência geral deve figurar na parte inferior de uma das superfícies laterais das embalagens individuais e a mensagem informativa na parte inferior da outra superfície lateral, devendo estas advertências de saúde ter uma largura não inferior a 20 mm.
 
 5 - Nos maços com forma de caixa com uma tampa articulada, em que as superfícies laterais se dividem em duas partes quando o maço é aberto, a advertência geral e a mensagem informativa devem figurar na sua totalidade nas maiores dessas superfícies que se dividem, devendo a advertência geral figurar também no lado de dentro da aba superior que fica visível quando o maço é aberto e não podendo as superfícies laterais deste tipo de maço ter uma altura inferior a 16 mm.
@@ -23,5 +25,7 @@ b) Colocadas no centro da superfície que lhes está reservada e, nas embalagens
 a) Nas superfícies que assegurem a visibilidade integral dessas advertências de saúde, em termos a estabelecer de acordo com os procedimentos definidos no n.º 6 do artigo 9.º e no artigo 25.º da Diretiva 2014/40/UE, do Parlamento Europeu e do Conselho, de 3 de abril de 2014, se o tabaco de enrolar for comercializado em bolsas;
 
 b) Na superfície exterior da tampa da embalagem, para a advertência geral, e na superfície interior da tampa da embalagem, para a mensagem informativa, se o tabaco de enrolar for comercializado em embalagens cilíndricas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

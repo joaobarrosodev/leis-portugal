@@ -28,8 +28,10 @@ e) Aditivos que, na sua forma sem combustão, têm propriedades cancerígenas, m
 
 9 - A Direção-Geral da Saúde pode solicitar à Comissão Europeia que determine se um produto do tabaco é abrangido pelo âmbito de aplicação do n.º 7.
 
-10 - Aos produtos do tabaco que não sejam cigarros e tabaco de enrolar não se aplicam as proibições previstas nos n.os 1 e 7.
+10 - Aos produtos do tabaco que não sejam cigarros e tabaco de enrolar não se aplicam as proibições previstas nos n.os 1 e 5.
 
 11 - Os fabricantes e os importadores de produtos do tabaco suportam os encargos necessários para avaliação se um produto do tabaco tem um aroma distintivo, se são usados aditivos ou aromas proibidos e se um produto do tabaco contém aditivos em quantidades que aumentem em grau significativo e mensurável o efeito tóxico ou de dependência do produto do tabaco em causa ou as suas propriedades cancerígenas, mutagénicas ou tóxicas para a reprodução.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

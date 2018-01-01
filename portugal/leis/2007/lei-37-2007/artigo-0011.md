@@ -10,9 +10,9 @@
 
 5 - As advertências de saúde devem permanecer intactas quando a embalagem individual for aberta, com exceção dos maços com aba macia articulada, caso em que a advertência de saúde pode ser dividida quando a embalagem for aberta, mas apenas de um modo que assegure a integridade gráfica e a visibilidade do texto, fotografias e informações de ajuda a deixar de fumar.
 
-6 - As dimensões das advertências de saúde previstas nos artigos 11.º-A, 11.º-B e 11.º-C são calculadas em relação à superfície em questão quando a embalagem está fechada.
+6 - As dimensões das advertências de saúde previstas nos artigos 11.º-A, 11.º-B, 11.º-C e 11.º-D são calculadas em relação à superfície em questão quando a embalagem está fechada.
 
-7 - As advertências de saúde são rodeadas de uma moldura negra com 1 mm de largura dentro da superfície reservada a essas advertências.
+7 - As advertências de saúde são rodeadas de uma moldura negra com 1 mm de largura dentro da superfície reservada a essas advertências, com exceção das advertências de saúde previstas no artigo 11.º-C.
 
 8 - Às imagens de embalagens individuais e de qualquer embalagem exterior para efeitos publicitários são aplicáveis as regras do presente capítulo.
 
@@ -21,5 +21,7 @@
 10 - (Revogado).
 
 11 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

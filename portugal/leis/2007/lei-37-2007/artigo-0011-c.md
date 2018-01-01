@@ -12,7 +12,7 @@
 
 6 - Nas embalagens individuais com tampa articulada, a outra superfície mais visível seguinte é a que fica visível quando a embalagem é aberta.
 
-7 - A advertência geral referida no presente artigo deve cobrir 30 % das superfícies da embalagem individual e de qualquer embalagem exterior e figurar nas duas maiores superfícies da embalagem individual e de qualquer embalagem exterior.
+7 - A advertência geral referida no presente artigo deve cobrir 30 % da superfície mais visível da embalagem individual e de qualquer embalagem exterior.
 
 8 - A advertência em texto referida no presente artigo deve cobrir 40 % da superfície relevante da embalagem individual e de qualquer embalagem exterior.
 
@@ -23,5 +23,7 @@
 11 - O texto das advertências de saúde deve ser paralelo ao texto principal da superfície reservada para essas advertências.
 
 12 - As advertências de saúde devem ser rodeadas de uma moldura negra de largura não inferior a 3 mm e não superior a 4 mm, sendo que essa moldura deve figurar fora da superfície reservada às advertências de saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

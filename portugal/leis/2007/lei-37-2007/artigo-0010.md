@@ -14,12 +14,14 @@ d) Resulta na formação de substâncias com propriedades cancerígenas, mutagé
 
 3 - Os estudos a que se refere o número anterior têm em conta o fim a que se destinam os produtos em causa e examinam, em especial, as emissões resultantes do processo de combustão em que está envolvido o aditivo em causa, bem como a interação desse aditivo com outros ingredientes contidos nos produtos em causa, podendo ser efetuados estudos conjuntos por fabricantes ou importadores que utilizem o mesmo aditivo nos seus produtos do tabaco, desde que tal aditivo seja utilizado numa composição comparável do produto.
 
-4 - Os fabricantes ou importadores elaboram um relatório sobre os resultados dos estudos previstos nos números anteriores, que deve incluir um resumo e uma compilação circunstanciada da literatura científica disponível sobre esse aditivo e um resumo dos dados internos sobre os efeitos do aditivo, e apresentam-no, no prazo de 18 meses após o aditivo em causa ter sido incluído na lista prioritária referida no n.º 1, à Direção-Geral da Saúde e à Comissão Europeia, podendo por estas ser requeridas informações suplementares, a integrar no relatório.
+4 - Os fabricantes ou importadores elaboram um relatório sobre os resultados dos estudos previstos nos números anteriores, que deve incluir um resumo e uma compilação circunstanciada da literatura científica disponível sobre esse aditivo e um resumo dos dados internos sobre os efeitos do aditivo, e apresentam-no, no prazo de 18 meses após o aditivo em causa ter sido incluído na lista prioritária referida no n.º 1, à Comissão Europeia e uma cópia à Direção-Geral da Saúde, podendo por estas ser requeridas informações suplementares, a integrar no relatório.
 
 5 - A Comissão Europeia e a Direção-Geral da Saúde podem requerer que o relatório a que se refere o número anterior seja objeto de revisão por um organismo científico independente, em especial no que respeita à sua exaustividade, metodologia e conclusões.
 
 6 - Pela revisão do relatório referido no n.º 4 são devidas taxas, por parte dos fabricantes e importadores de produtos do tabaco, a fixar por portaria dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
 
 7 - As pequenas e médias empresas, na aceção do Decreto-Lei n.º 372/2007, de 6 de novembro, alterado pelo Decreto-Lei n.º 143/2009, de 16 de junho, ficam isentas das obrigações estabelecidas no presente artigo, se o relatório sobre o aditivo em questão for elaborado por outro fabricante ou importador.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

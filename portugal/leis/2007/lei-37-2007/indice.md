@@ -102,7 +102,11 @@
 
 [Artigo 20.º — Informação e educação para a saúde](artigo-0020.md)
 
+[Artigo 20.º-A — Proteção aos trabalhadores](artigo-0020-a.md)
+
 [Artigo 21.º — Consultas de cessação tabágica](artigo-0021.md)
+
+[Artigo 21.º-A — Comparticipação dos medicamentos](artigo-0021-a.md)
 
 [Artigo 22.º — Grupo técnico consultivo](artigo-0022.md)
 

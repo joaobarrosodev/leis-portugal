@@ -22,4 +22,8 @@
 
 11 - O disposto no presente artigo é aplicável aos produtos à base de plantas para fumar.
 
+12 - O disposto no presente artigo é igualmente aplicável aos dispositivos ou recargas, incluindo o papel de enrolar, dispositivos eletrónicos para aquecimento de tabaco e outros dispositivos ou acessórios necessários à utilização de produtos do tabaco, de cigarros eletrónicos e de produtos à base de plantas para fumar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01

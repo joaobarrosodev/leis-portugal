@@ -28,12 +28,14 @@ e) Potencial de criação de dependência e toxicidade, e
 
 f) Elementos de contacto do fabricante ou do importador e da pessoa coletiva ou singular a contactar.
 
-4 - As embalagens individuais e as embalagens exteriores dos cigarros eletrónicos e recargas devem apresentar, nos termos previstos nos n.os 2 e 3 do artigo 11.º-C, a seguinte advertência de saúde:
+4 - As embalagens individuais e as embalagens exteriores dos cigarros eletrónicos e recargas devem apresentar, nos termos previstos nos n.os 2 e 3 do artigo 11.º-D, a seguinte advertência de saúde:
 
 'Este produto contém nicotina, uma substância que cria forte dependência. Não é recomendado o seu uso por não fumadores.'
 
 5 - As embalagens individuais e as embalagens exteriores dos cigarros eletrónicos e recargas devem ainda conter a lista de todos os ingredientes do produto, por ordem decrescente de peso, a indicação do teor de nicotina do produto e da libertação por dose, o número do lote e uma recomendação no sentido de manter o produto fora do alcance das crianças.
 
 6 - As embalagens individuais e as embalagens exteriores dos cigarros eletrónicos e recargas não podem incluir os elementos ou características previstos no artigo 13.º, com exceção dos previstos nas alíneas a) e c) do n.º 1 do mesmo artigo, no que se refere à informação sobre o teor de nicotina e sobre os aromatizantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 109/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/109-2015-70114078), em vigor a partir de 2016-01-01
