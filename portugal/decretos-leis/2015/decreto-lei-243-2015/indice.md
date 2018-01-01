@@ -398,6 +398,8 @@
 
 [Artigo 167.º — Entrada em vigor](artigo-0167.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — (a que se refere o n.º 1 do artigo 62.º, o n.º 3 do artigo 79.º, o n.º 3 do artigo 86.º e o n.º 3 do artigo 90.º)
 
 [Anexo II — Posições e níveis remuneratórios](anexo-ii/anexo.md)
