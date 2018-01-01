@@ -23,3 +23,5 @@ f) Documento comprovativo da existência de seguro obrigatório de responsabilid
 5 - Sempre que do certificado ou relatório referidos nos números anteriores conste que algum dos pontos enunciados no n.º 10 do relatório de inspecção foi inspeccionado há menos de três meses, tal ponto não será objecto de nova inspecção salvo se, devido a deficiência ou não conformidade manifestas, o deva ser.
 
 6 - Para os efeitos do disposto nos números anteriores e para além dos demais equipamentos exigíveis, pode a DGV aprovar os equipamentos para a detecção, com os veículos em movimento, do teor dos gases de escape.
+
+> Revogado pelo/a Artigo 25.º do/a [Decreto-Lei n.º 144/2017 - Diário da República n.º 230/2017, Série I de 2017-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2017-114276584), em vigor a partir de 2018-01-01
