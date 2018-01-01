@@ -88,6 +88,8 @@
 
 [Artigo 35.º — Medidas de reequilíbrio orçamental](artigo-0035.md)
 
+[Artigo 35.º-A — Dispensa de fixação da taxa máxima de IMI](artigo-0035-a.md)
+
 ### Capítulo III — Reestruturação financeira
 
 [Artigo 36.º — Objetivo da reestruturação financeira](artigo-0036.md)
