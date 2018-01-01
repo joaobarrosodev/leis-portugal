@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | Lei n.º 83-C/2013 e mais 1 ato |
 | 2016-10-01 | Lei n.º 34/2016 |
 | 2017-06-01 | Decreto-Lei n.º 53-A/2017 |
+| 2018-01-01 | Lei n.º 114/2017 |
