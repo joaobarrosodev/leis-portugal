@@ -8,9 +8,9 @@ b) Código do Imposto sobre o Rendimento das Pessoas Coletivas, aprovado pelo De
 
 c) Código do Imposto sobre o Valor Acrescentado, aprovado pelo Decreto-Lei n.º 394-B/84, de 26 de dezembro;
 
-d) Código do Imposto Municipal sobre Imóveis, aprovado pelo Decreto-Lei n.º 287/2003, de 12 de novembro;
+d) (Revogada.)
 
-e) (Revogada.)
+e) Código do Imposto Municipal sobre a Transmissão Onerosa de Imóveis, aprovado pelo Decreto-Lei n.º 287/2003, de 12 de novembro;
 
 f) Código do Imposto de Selo, aprovado pela Lei n.º 150/99, de 11 de setembro;
 
@@ -19,5 +19,7 @@ g) Código do Imposto Único de Circulação, aprovado pela Lei n.º 22-A/2007, 
 h) Estatuto dos Benefícios Fiscais, aprovado pelo Decreto-Lei n.º 215/89, de 1 de julho.
 
 i) Estatuto dos Benefícios Fiscais, aprovado pelo Decreto-Lei n.º 215/89, de 1 de julho, exceto no que se refere aos benefícios associados ao imposto regulado pelo Código do Imposto Municipal sobre os Imóveis.
+
+> Alterado pelo/a Artigo 323.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01, produz efeitos a partir de 2017-08-29
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 100/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/100-2017-108063581), em vigor a partir de 2017-08-29
