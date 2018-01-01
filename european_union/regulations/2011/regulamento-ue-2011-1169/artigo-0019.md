@@ -1,6 +1,8 @@
 ###### Artigo 19.º — Omissão da lista de ingredientes
 
-1. A lista de ingredientes não é exigida para os seguintes géneros alimentícios:
+1.
+
+A lista de ingredientes não é exigida para os seguintes géneros alimentícios:
 
 a) Frutas e produtos hortícolas frescos, incluindo as batatas, que não tenham sido descascados, cortados ou objecto de outros tratamentos similares;
 
@@ -10,7 +12,7 @@ c) Vinagres de fermentação, quando provenientes exclusivamente de um único pr
 
 d) Queijo, manteiga, leite e nata fermentados, desde que não lhes tenham sido adicionados outros ingredientes para além de produtos lácteos, enzimas alimentares e culturas de microrganismos necessários para o seu fabrico ou, no caso dos queijos que não sejam frescos ou fundidos, o sal necessário ao seu fabrico;
 
-e) Géneros alimentícios constituídos por um único ingrediente, desde que: i) a denominação do género alimentício seja idêntica à denominação do ingrediente, ou ii) a denominação do género alimentício permita determinar inequivocamente a natureza do ingrediente.
+e) Géneros alimentícios constituídos por um único ingrediente, desde que:
 
 i) a denominação do género alimentício seja idêntica à denominação do ingrediente, ou
 

@@ -1,0 +1,21 @@
+#### PARTE A — DISPOSIÇÕES ESPECÍFICAS RELATIVAS À INDICAÇÃO DOS INGREDIENTES POR ORDEM DECRESCENTE DE PESO
+
+Categoria de ingredientes Disposição relativa à indicação em função do peso
+
+1. Água adicionada e ingredientes voláteis São enumerados na lista em função do seu peso no produto acabado. A quantidade de água adicionada como ingrediente num género alimentício é determinada subtraindo à quantidade total do produto acabado a quantidade total dos outros ingredientes utilizados. Não é exigido que esta quantidade seja considerada se o seu peso não for superior a 5 % do produto acabado. Esta derrogação não se aplica à carne, aos preparados de carne, produtos da pesca não transformados e aos moluscos bivalves não transformados.
+
+2. Ingredientes utilizados sob forma concentrada ou desidratada e reconstituídos durante o fabrico Podem ser enumerados em função do seu peso antes da concentração ou da desidratação.
+
+3. Ingredientes utilizados em géneros alimentícios concentrados ou desidratados, destinados a ser reconstituídos por adição de água Podem ser enumerados em função da sua proporção no produto reconstituído, desde que a lista de ingredientes seja acompanhada por uma indicação tal como «Ingredientes do produto reconstituído» ou «Ingredientes do produto pronto para consumo».
+
+4. Frutos, produtos hortícolas ou cogumelos, nenhum dos quais predomine significativamente em termos de peso e misturados em proporções susceptíveis de variações, utilizados numa mistura como ingredientes de um género alimentício Podem ser agrupados na lista de ingredientes sob a designação de «Frutos», «Produtos hortícolas» ou «Cogumelos», seguida da menção «Em proporções variáveis», imediatamente seguida da enumeração dos frutos, produtos hortícolas ou cogumelos presentes. Neste caso, a mistura é incluída na lista de ingredientes, nos termos do artigo 18.º, n.º 1, em função do peso total dos frutos, produtos hortícolas ou cogumelos presentes.
+
+5. Misturas de especiarias ou de plantas aromáticas, em que nenhuma predomine significativamente em proporção do peso Podem ser enumeradas de acordo com uma ordem diferente, desde que a lista de ingredientes seja acompanhada de uma indicação tal como «em proporções variáveis».
+
+6. Ingredientes que representem menos de 2 % do produto acabado Podem ser enumerados numa ordem diferente, após os outros ingredientes.
+
+7. Ingredientes semelhantes ou substituíveis entre si, susceptíveis de serem utilizados no fabrico ou na preparação de um género alimentício sem alterar a sua composição, natureza ou valor equivalente, e desde que representem menos de 2 % do produto acabado A sua designação na lista de ingredientes pode ser feita por via da menção «Contém … e/ou …» se pelo menos um de dois ingredientes, no máximo, estiver presente no produto acabado. Esta disposição não se aplica aos aditivos alimentares, aos ingredientes enumerados na parte C do presente anexo, nem às substâncias ou produtos enumerados no anexo II que provoquem alergias ou intolerâncias.
+
+8. Óleos refinados de origem vegetal Podem ser agrupados na lista de ingredientes sob a designação de «Óleos vegetais», imediatamente seguida da enumeração de indicações da origem específica vegetal, e pode ser seguida da menção «Em proporções variáveis». Se forem agrupados, os óleos vegetais são incluídos na lista de ingredientes, nos termos do n.º 1 do artigo 18.º, em função do peso total dos óleos vegetais presentes. O qualificativo «totalmente hidrogenado» ou «parcialmente hidrogenado», conforme adequado, deve acompanhar a menção de óleo hidrogenado.
+
+9. Matérias gordas refinadas de origem vegetal [**►C1**](http://publications.europa.eu/resource/celex/32011R1169R%2806%29) Podem ser agrupados na lista de ingredientes sob a designação de «Gorduras vegetais» ou «Matérias gordas vegetais», imediatamente seguida**◄** da enumeração de indicações da origem específica vegetal, e pode ser seguida da menção «Em proporções variáveis». Se forem agrupadas, as matérias gordas vegetais são incluídas na lista de ingredientes, nos termos do artigo 18.º, n.º 1, em função do peso total das matérias gordas vegetais presentes. O qualificativo «totalmente hidrogenado» ou «parcialmente hidrogenado», conforme adequado, deve acompanhar a menção de matérias gordas hidrogenadas.

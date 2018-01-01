@@ -1,0 +1,3 @@
+#### PARTE C — DESIGNAÇÃO DE CERTOS INGREDIENTES POR DENOMINAÇÃO DA RESPECTIVA CATEGORIA SEGUIDA DA SUA DENOMINAÇÃO ESPECÍFICA OU NÚMERO E
+
+Sem prejuízo do artigo 21.º, os aditivos alimentares e as enzimas alimentares, que não os especificados no artigo 20.º, alínea b), pertencentes a uma das categorias enumeradas na presente parte, são obrigatoriamente designados pela denominação dessa categoria, seguida da sua denominação específica ou, se for o caso, do seu número E. Se um ingrediente pertencer a várias categorias, é indicada a que corresponde à sua função principal no caso do género alimentício em questão.

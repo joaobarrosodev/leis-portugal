@@ -1,22 +1,28 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, são aplicáveis as seguintes definições:
+1.
+
+Para efeitos do presente regulamento, são aplicáveis as seguintes definições:
 
 a) As definições de «género alimentício», «legislação alimentar», «empresa do sector alimentar», «operador de uma empresa do sector alimentar», «comércio retalhista», «colocação no mercado» e «consumidor final» constantes do artigo 2.º e do artigo 3.º, pontos 1, 2, 3, 7, 8 e 18, do Regulamento (CE) n.º 178/2002;
 
-b) As definições de «transformação», «produtos não transformados» e «produtos transformados» constantes do artigo 2.º, n.º 1, alíneas m), n) e o), do Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à higiene dos géneros alimentícios [([^27])](http://publications.europa.eu/resource/cellar/519f20de-6cb8-46d0-b02f-412e34d5a653.0008.03/DOC_1#ntr27-L_2011304PT.01001801-E0027);
+b) As definições de «transformação», «produtos não transformados» e «produtos transformados» constantes do artigo 2.º, n.º 1, alíneas m), n) e o), do Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo à higiene dos géneros alimentícios ([^1^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0001));
 
-c) A definição de «enzima alimentar» constante do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo às enzimas alimentares [([^28])](http://publications.europa.eu/resource/cellar/519f20de-6cb8-46d0-b02f-412e34d5a653.0008.03/DOC_1#ntr28-L_2011304PT.01001801-E0028);
+c) A definição de «enzima alimentar» constante do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1332/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo às enzimas alimentares ([^2^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0002));
 
-d) As definições de «aditivo alimentar», «auxiliar tecnológico» e «agente de transporte» constantes do artigo 3.º, n.º 2, alíneas a) e b), e do anexo I, ponto 5, do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aditivos alimentares [([^29])](http://publications.europa.eu/resource/cellar/519f20de-6cb8-46d0-b02f-412e34d5a653.0008.03/DOC_1#ntr29-L_2011304PT.01001801-E0029);
+d) As definições de «aditivo alimentar», «auxiliar tecnológico» e «agente de transporte» constantes do artigo 3.º, n.º 2, alíneas a) e b), e do anexo I, ponto 5, do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aditivos alimentares ([^3^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0003));
 
-e) A definição de «aromas» constante do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios [([^30])](http://publications.europa.eu/resource/cellar/519f20de-6cb8-46d0-b02f-412e34d5a653.0008.03/DOC_1#ntr30-L_2011304PT.01001801-E0030);
+e) A definição de «aromas» constante do artigo 3.º, n.º 2, alínea a), do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^4^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0004));
 
-f) As definições de «carne», «carne separada mecanicamente», «preparados de carne», «produtos da pesca» e «produtos à base de carne» constantes do anexo I, pontos 1.1, 1.14, 1.15, 3.1 e 7.1, do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal [([^31])](http://publications.europa.eu/resource/cellar/519f20de-6cb8-46d0-b02f-412e34d5a653.0008.03/DOC_1#ntr31-L_2011304PT.01001801-E0031);
+f) As definições de «carne», «carne separada mecanicamente», «preparados de carne», «produtos da pesca» e «produtos à base de carne» constantes do anexo I, pontos 1.1, 1.14, 1.15, 3.1 e 7.1, do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^5^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0005));
 
-g) A definição de «publicidade» constante do artigo 2.º, alínea a), da Directiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa à publicidade enganosa e comparativa [([^32])](http://publications.europa.eu/resource/cellar/519f20de-6cb8-46d0-b02f-412e34d5a653.0008.03/DOC_1#ntr32-L_2011304PT.01001801-E0032).
+g) A definição de «publicidade» constante do artigo 2.º, alínea a), da Directiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa à publicidade enganosa e comparativa ([^6^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0006));
 
-2. São igualmente aplicáveis as seguintes definições:
+h) A definição de «nanomaterial artificial» constante do artigo 3.º, n.º 2, alínea f), do Regulamento (UE) 2015/2283 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#E0007)).
+
+2.
+
+São igualmente aplicáveis as seguintes definições:
 
 a) «Informação sobre os géneros alimentícios», a informação respeitante a um género alimentício disponibilizada ao consumidor final através de um rótulo, de outro material que acompanhe o género alimentício ou por qualquer outro meio, incluindo as ferramentas tecnológicas modernas ou a comunicação verbal;
 
@@ -55,12 +61,6 @@ q) «Ingrediente primário», um ingrediente ou ingredientes de um género alime
 r) «Data de durabilidade mínima de um género alimentício», a data até à qual o género alimentício conserva as suas propriedades específicas nas condições de conservação adequadas;
 
 s) «Nutriente», as proteínas, os hidratos de carbono, os lípidos, a fibra, o sódio, as vitaminas e os sais minerais constantes do anexo XIII, parte A, ponto 1, do presente regulamento, e as substâncias que pertencem a uma dessas categorias ou são suas componentes;
-
-t) «Nanomaterial artificial», qualquer material intencionalmente produzido com uma ou mais dimensões da ordem de 100 nm ou menos, ou composto por partes funcionais diversas, internamente ou à superfície, muitas das quais têm uma ou mais dimensões da ordem de 100 nm ou menos, incluindo estruturas, aglomerados ou agregados que, conquanto possam ter uma dimensão superior a 100 nm, conservam propriedades características da nanoescala. As propriedades características da nanoescala incluem: i) as que estão relacionadas com a grande área de superfície específica dos materiais considerados; e/ou ii) propriedades físico-químicas específicas que divergem das da não-nanoforma do mesmo material.
-
-i) as que estão relacionadas com a grande área de superfície específica dos materiais considerados; e/ou
-
-ii) propriedades físico-químicas específicas que divergem das da não-nanoforma do mesmo material.
 
 u) «Técnica de comunicação à distância», qualquer meio que, sem a presença física e simultânea do fornecedor e do consumidor, possa ser utilizado tendo em vista a celebração do contrato entre as referidas partes.
 

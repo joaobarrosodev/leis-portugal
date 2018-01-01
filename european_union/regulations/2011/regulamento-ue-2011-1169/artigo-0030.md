@@ -1,6 +1,8 @@
 ###### Artigo 30.º — Conteúdo
 
-1. A declaração nutricional obrigatória deve incluir os seguintes elementos:
+1.
+
+A declaração nutricional obrigatória deve incluir os seguintes elementos:
 
 a) Valor energético; e
 
@@ -8,11 +10,13 @@ b) Quantidade de lípidos, ácidos gordos saturados, hidratos de carbono, açúc
 
 Se for caso disso, pode ser incluída uma declaração, na proximidade imediata da declaração nutricional, que indique que o teor de sal se deve exclusivamente à presença de sódio naturalmente presente.
 
-2. O conteúdo da declaração nutricional obrigatória referida no n.º 1 pode ser complementado pela indicação das quantidades de um ou mais dos seguintes elementos:
+2.
+
+O conteúdo da declaração nutricional obrigatória referida no n.º 1 pode ser complementado pela indicação das quantidades de um ou mais dos seguintes elementos:
 
 a) Ácidos gordos monoinsaturados;
 
-b) Ácidos gordos poliinsaturados;
+b) Ácidos gordos polinsaturados;
 
 c) Polióis;
 
@@ -22,7 +26,9 @@ e) Fibra,
 
 f) Vitaminas ou sais minerais enumerados no anexo XIII, parte A, ponto 1, presentes em quantidades significativas, tal como especificado no referido anexo, parte A, ponto 2.
 
-3. Caso a rotulagem de um género alimentício pré-embalado contenha a declaração nutricional obrigatória referida no n.º 1, podem ser repetidas as informações seguintes na mesma:
+3.
+
+Caso a rotulagem de um género alimentício pré-embalado contenha a declaração nutricional obrigatória referida no n.º 1, podem ser repetidas as informações seguintes na mesma:
 
 a) Valor energético; ou
 
@@ -30,7 +36,9 @@ b) Valor energético juntamente com as quantidades de lípidos, ácidos gordos s
 
 4. Não obstante o disposto no artigo 36.º, n.º 1, caso o rótulo dos produtos referidos no artigo 16.º, n.º 4, inclua uma declaração nutricional, o conteúdo da declaração pode limitar-se apenas ao valor energético.
 
-5. Sem prejuízo do artigo 44.º e não obstante o disposto no artigo 36.º, n.º 1, caso o rótulo dos produtos referidos no artigo 44.º, n.º 1, inclua uma declaração nutricional, o conteúdo dessa declaração pode limitar-se apenas:
+5.
+
+Sem prejuízo do artigo 44.º e não obstante o disposto no artigo 36.º, n.º 1, caso o rótulo dos produtos referidos no artigo 44.º, n.º 1, inclua uma declaração nutricional, o conteúdo dessa declaração pode limitar-se apenas:
 
 a) Ao valor energético; ou
 

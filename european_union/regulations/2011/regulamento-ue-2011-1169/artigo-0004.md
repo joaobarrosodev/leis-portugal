@@ -1,10 +1,12 @@
 ###### Artigo 4.º — Princípios que regem a informação obrigatória sobre os géneros alimentícios
 
-1. Sempre que a legislação em matéria de informação sobre os géneros alimentícios imponha a prestação de informação obrigatória, essa informação deve pertencer, em especial, a uma das seguintes categorias:
+1.
+
+Sempre que a legislação em matéria de informação sobre os géneros alimentícios imponha a prestação de informação obrigatória, essa informação deve pertencer, em especial, a uma das seguintes categorias:
 
 a) Informação sobre a identidade, a composição, as propriedades ou outras características do género alimentício;
 
-b) Informação sobre a protecção da saúde dos consumidores e a utilização segura do género alimentício. Esta informação deve referir-se, em especial: i) às características de composição que possam ter efeitos nocivos para a saúde de certos grupos de consumidores, ii) à durabilidade, às condições de conservação e à utilização segura, iii) ao impacto na saúde, incluindo os riscos e consequências ligados a um consumo nocivo e perigoso do género alimentício;
+b) Informação sobre a protecção da saúde dos consumidores e a utilização segura do género alimentício. Esta informação deve referir-se, em especial:
 
 i) às características de composição que possam ter efeitos nocivos para a saúde de certos grupos de consumidores,
 

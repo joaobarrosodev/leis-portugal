@@ -140,10 +140,6 @@
 
 [Artigo 49.º — Alterações ao Regulamento (CE) n.º 1924/2006](artigo-0049.md)
 
-## Notas
-
-> [(^*1^)](http://publications.europa.eu/resource/cellar/519f20de-6cb8-46d0-b02f-412e34d5a653.0008.03/DOC_1#ntc*1-L_2011304PT.01001801-E0039) [JO L 304 de 22.11.2011, p. 18](http://publications.europa.eu/resource/oj/JOL_2011_304_R_TOC) »."
-
 [Artigo 50.º — Alterações ao Regulamento (CE) n.º 1925/2006](artigo-0050.md)
 
 [Artigo 51.º — Exercício da delegação](artigo-0051.md)
@@ -155,3 +151,129 @@
 [Artigo 54.º — Medidas transitórias](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor e data de aplicação](artigo-0055.md)
+
+## ANEXO I
+
+### DEFINIÇÕES ESPECÍFICAS
+
+[A que se refere o artigo 2.º, n.º 4](anexo-i/a-que-se-refere-o-artigo-2-o-n-o-4.md)
+
+## ANEXO II
+
+[SUBSTÂNCIAS OU PRODUTOS QUE PROVOCAM ALERGIAS OU INTOLERÂNCIAS](anexo-ii/substancias-ou-produtos-que-provocam-alergias-ou-intoleranci.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
+## ANEXO IV
+
+[DEFINIÇÃO DE «ALTURA DE x»](anexo-iv/definicao-de-altura-de-x.md)
+
+[Legenda](anexo-iv/legenda.md)
+
+## ANEXO V
+
+[GÉNEROS ALIMENTÍCIOS ISENTOS DO REQUISITO DE DECLARAÇÃO NUTRICIONAL OBRIGATÓRIA](anexo-v/generos-alimenticios-isentos-do-requisito-de-declaracao-nutr.md)
+
+## ANEXO VI
+
+### DENOMINAÇÃO DO GÉNERO ALIMENTÍCIO E MENÇÕES QUE A ACOMPANHAM
+
+[PARTE A — MENÇÕES OBRIGATÓRIAS QUE ACOMPANHAM A DENOMINAÇÃO DO GÉNERO ALIMENTÍCIO](anexo-vi/parte-a.md)
+
+[PARTE B — REQUISITOS ESPECÍFICOS RELATIVOS À DESIGNAÇÃO DE «CARNE PICADA»](anexo-vi/parte-b.md)
+
+[PARTE C — REQUISITOS ESPECÍFICOS RELATIVOS À DESIGNAÇÃO DAS TRIPAS PARA ENCHIDOS](anexo-vi/parte-c.md)
+
+## ANEXO VII
+
+### INDICAÇÃO E DESIGNAÇÃO DE INGREDIENTES
+
+[PARTE A — DISPOSIÇÕES ESPECÍFICAS RELATIVAS À INDICAÇÃO DOS INGREDIENTES POR ORDEM DECRESCENTE DE PESO](anexo-vii/parte-a.md)
+
+[PARTE B — DESIGNAÇÃO DE DETERMINADOS INGREDIENTES POR INDICAÇÃO DA CATEGORIA E NÃO DO NOME ESPECÍFICO](anexo-vii/parte-b.md)
+
+[PARTE C — DESIGNAÇÃO DE CERTOS INGREDIENTES POR DENOMINAÇÃO DA RESPECTIVA CATEGORIA SEGUIDA DA SUA DENOMINAÇÃO ESPECÍFICA OU NÚMERO E](anexo-vii/parte-c.md)
+
+[PARTE D — DESIGNAÇÃO DOS AROMAS NA LISTA DE INGREDIENTES](anexo-vii/parte-d.md)
+
+[PARTE E — DESIGNAÇÃO DE INGREDIENTES COMPOSTOS](anexo-vii/parte-e.md)
+
+## ANEXO VIII
+
+[INDICAÇÃO QUANTITATIVA DE INGREDIENTES](anexo-viii/indicacao-quantitativa-de-ingredientes.md)
+
+## ANEXO IX
+
+[DECLARAÇÃO DE QUANTIDADE LÍQUIDA](anexo-ix/declaracao-de-quantidade-liquida.md)
+
+## ANEXO X
+
+[DATA DE DURABILIDADE MÍNIMA, DATA-LIMITE DE CONSUMO E DATA DE CONGELAÇÃO](anexo-x/data-de-durabilidade-minima-data-limite-de-consumo-e-data-de.md)
+
+[ANEXO XI](anexo-xi/anexo.md)
+
+## ANEXO XII
+
+[TÍTULO ALCOOMÉTRICO](anexo-xii/titulo-alcoometrico.md)
+
+## ANEXO XIII
+
+### DOSES DE REFERÊNCIA
+
+[PARTE A — DOSES DIÁRIAS DE REFERÊNCIA DE VITAMINAS E SAIS MINERAIS (ADULTOS)](anexo-xiii/parte-a.md)
+
+[PARTE B — DOSES DE REFERÊNCIA DE ENERGIA E DE DETERMINADOS NUTRIENTES, COM EXCEPÇÃO DE VITAMINAS E SAIS MINERAIS (ADULTOS)](anexo-xiii/parte-b.md)
+
+## ANEXO XIV
+
+### FACTORES DE CONVERSÃO
+
+[FACTORES DE CONVERSÃO PARA O CÁLCULO DO VALOR ENERGÉTICO](anexo-xiv/factores-de-conversao-para-o-calculo-do-valor-energetico.md)
+
+## ANEXO XV
+
+[EXPRESSÃO E APRESENTAÇÃO DA DECLARAÇÃO NUTRICIONAL](anexo-xv/expressao-e-apresentacao-da-declaracao-nutricional.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0001)) JO L 139 de 30.4.2004, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0002)) JO L 354 de 31.12.2008, p. 7.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0003)) JO L 354 de 31.12.2008, p. 16.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0004)) JO L 354 de 31.12.2008, p. 34.
+
+> ([^5^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0005)) JO L 139 de 30.4.2004, p. 55.
+
+> ([^6^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0006)) JO L 376 de 27.12.2006, p. 21.
+
+> ([^7^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0007)) Regulamento (UE) 2015/2283 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo a novos alimentos, que altera o Regulamento (UE) n.º 1169/2011 do Parlamento Europeu e do Conselho e que revoga o Regulamento (CE) n.º 258/97 do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1852/2001 da Comissão (JO L 327 de 11.12.2015, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0008)) JO L 93 de 31.3.2006, p. 1.
+
+> ([^9^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0009)) JO L 93 de 31.3.2006, p. 12.
+
+> ([^10^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0010)) JO L 183 de 12.7.2002, p. 51.
+
+> ([^11^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0011)) JO L 164 de 26.6.2009, p. 45.
+
+> ([^12^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0012)) JO L 124 de 20.5.2009, p. 21.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0013)) JO L 204 de 21.7.1998, p. 37.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0014)) JO L 304 de 22.11.2011, p. 18».
+
+> ([^15^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0015)) JO L 304 de 22.11.2011, p. 18».
+
+> ([^16^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0016)) JO L 314 de 1.12.2009, p. 10.
+
+> ([^17^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0017)) E respectivos produtos derivados, desde que o processo a que tenham sido submetidos não seja susceptível de aumentar o nível de alergenicidade avaliado pela Autoridade relativamente ao produto a partir do qual foram produzidos.
+
+> ([^18^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0019)) JO L 66 de 13.3.1999, p. 26.
+
+> ([^19^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0020)) JO L 66 de 13.3.1999, p. 16.
+
+> ([^20^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0026)) Unicamente no caso dos queijos fundidos e dos produtos à base de queijo fundido.
+
+> ([^21^](http://publications.europa.eu/resource/cellar/608bc3f4-1b51-4942-a1e7-059fb88efd76.0015.02/DOC_3#src.E0027)) Não é exigida a indicação do nome específico ou do número E.
