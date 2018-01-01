@@ -20,8 +20,12 @@ h) A violação da obrigação prevista nos n.os 8 e 9 do artigo 13.º;
 
 i) A falta de informação e de apresentação do relatório previsto no n.º 2 do artigo 14.º-A;
 
-j) O incumprimento do disposto nos n.os 3, 4, 5 e 6 do artigo 14.º-A.
+j) O incumprimento da redução da meta obrigatória de 6 % estabelecida no n.º 4 do artigo 14.º-A;
+
+k) A violação do poder de acesso previsto dos n.os 8 e 9 do artigo 14.º-A;
 
 2 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01

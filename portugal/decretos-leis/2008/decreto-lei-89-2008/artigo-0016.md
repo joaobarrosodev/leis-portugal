@@ -1,18 +1,20 @@
 ###### Artigo 16.º — Fiscalização, instrução do processo e aplicação das coimas e das sanções acessórias
 
-1 - Sem prejuízo das competências atribuídas no artigo 13.º à DGEG e à ENMC, E. P. E., bem como das competências próprias de outras entidades, a fiscalização do presente decreto-lei compete à ASAE.
+1 - Sem prejuízo das competências atribuídas no artigo 13.º, 14.º e 14.º-A à DGEG, bem como das competências próprias de outras entidades, a fiscalização do presente decreto-lei compete à entidade fiscalizadora especializada para o setor energético.
 
-2 - A instrução dos processos de contraordenação, a aplicação das coimas e sanções acessórias competem à ASAE.
+2 - A instrução dos processos de contraordenação, a aplicação das coimas e sanções acessórias competem à entidade fiscalizadora especializada para o setor energético, sem prejuízo das competências da DGEG relativamente à instrução dos processos de contraordenação, aplicação das coimas e sanções acessórias.
 
 3 - O produto resultante da aplicação das coimas tem a seguinte distribuição:
 
 a) 60 % para o Estado;
 
-b) 25 % para a ASAE;
+b) 25 % para a entidade instrutora;
 
-c) 10 % para a ENMC, E. P. E.;
+c) 5 % para a entidade fiscalizadora especializada para o setor energético;
 
-d) 5 % para a DGEG, entidade responsável pela coordenação do sistema de controlo de qualidade.
+d) 10 % para a DGEG, entidade responsável pela coordenação do sistema de controlo de qualidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-E/2015 - Diário da República n.º 191/2015, 1º Suplemento, Série I de 2015-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-e-2015-70409927), em vigor a partir de 2015-10-01
 

@@ -6,11 +6,11 @@ a) (Revogada.)
 
 b) 'Biocombustível' o combustível líquido ou gasoso para transportes produzido a partir de biomassa;
 
-c) 'Biodiesel - FAME' o éster metílico produzido a partir de óleos vegetais ou animais, com qualidade de combustível para motores diesel, para utilização como biocombustível, cuja composição e propriedades obedecem à EN 14214;
+c) «Biodiesel (FAME)» o éster metílico de ácidos gordos produzido a partir de óleos vegetais ou animais, com qualidade de combustível para motores diesel, para utilização como biocombustível, cuja composição e propriedades obedecem à EN 14214;
 
-d) «Biodiesel - HVO» o biodiesel produzido pela hidrogenação e isomerização de óleo vegetal ou animal;
+d) [Revogada]
 
-e) «Bio-ETBE (bioéter etil-ter-butílico» o ETBE produzido a partir do bietanol, sendo a percentagem volumétrica do bio-ETBE considerada como biocombustível de 47 %;
+e) [Revogada]
 
 f) 'Bioetanol' o etanol produzido a partir da biomassa e ou da fracção biodegradável de resíduos para utilização como biocombustível;
 
@@ -27,5 +27,17 @@ l) 'Fornecedor' a entidade responsável pela passagem do combustível ou da ener
 m) 'Emissões de gases com efeito de estufa ao longo do ciclo de vida' todas as emissões líquidas de CO(índice 2), CH(índice 4) e N(índice 2)O atribuíveis ao combustível, incluindo qualquer componente da mistura, ou à energia por ele fornecida, estando abrangidas todas as fases relevantes, desde a extracção ou cultivo, incluindo a reafectação do solo, o transporte e a distribuição, o processamento e a combustão, independentemente do local onde ocorram as emissões;
 
 n) 'Emissões de gases com efeito de estufa por unidade de energia' a massa total em equivalente de CO(índice 2) das emissões de gases com efeito de estufa associadas ao combustível ou à energia fornecida, dividida pelo conteúdo energético total do combustível ou da energia fornecida, para o combustível, expressa sob a forma do seu poder calorífico inferior.
+
+o) «Combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes», combustíveis líquidos ou gasosos, com exceção dos biocombustíveis, cujo teor energético provém de fontes de energia renováveis distintas da biomassa e que são usados nos transportes;
+
+p) «Culturas ricas em amido», culturas constituídas principalmente por cereais (independentemente de se utilizarem apenas os grãos ou, como no caso do milho verde, toda a planta), tubérculos e raízes (como as batatas, tupinambos, batatas doces, mandiocas e inhames) e cormos (como o taro e colocásia-comestível);
+
+q) «Biocombustíveis com baixo risco de alteração indireta do uso do solo», biocombustíveis cujas matérias-primas foram produzidas no âmbito de regimes que reduzem a deslocação da produção para outros fins distintos da produção de biocombustíveis e que foram produzidos respeitando os critérios de sustentabilidade para biocombustíveis previstos no artigo 7.º-B da Diretiva 98/70/CE, transposto para a ordem jurídica interna pelo Decreto-Lei n.º 117/2010, de 25 de outubro, na sua redação atual;
+
+r) «Resíduo da transformação», uma substância que não é o produto ou produtos finais que se procura obter diretamente com um processo de produção; não é o objetivo primário do processo de produção e este não foi deliberadamente modificado para o produzir;
+
+s) «Resíduos da agricultura, aquicultura, pescas e silvicultura», resíduos diretamente gerados pela atividade agrícola, aquícola, piscícola e silvícola; não incluem os resíduos provenientes das indústrias conexas e da transformação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 142/2010 - Diário da República n.º 253/2010, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/142-2010-306625), em vigor a partir de 2011-01-01
