@@ -12,4 +12,6 @@
 
 6 - Os custos da segunda avaliação serão suportados pelo mutuário ou candidato a mutuário.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 74-A/2017 - Diário da República n.º 120/2017, 1º Suplemento, Série I de 2017-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581), em vigor a partir de 2018-01-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 59/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/lei/59-2012-191993), em vigor a partir de 2012-12-09

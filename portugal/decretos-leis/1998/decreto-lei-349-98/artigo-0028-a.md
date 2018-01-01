@@ -24,4 +24,6 @@ b) Obrigação do arrendatário depositar a renda na conta bancária do mutuári
 
 6 - O contrato de arrendamento previsto na alínea a) do n.º 1 cessa com a venda executiva ou dação em cumprimento do imóvel hipotecado fundada em incumprimento do contrato de empréstimo pelo mutuário, salvo se o banco e o mutuário tiverem, com fundamento no arrendamento, acordado na alteração das condições do crédito à habitação.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 74-A/2017 - Diário da República n.º 120/2017, 1º Suplemento, Série I de 2017-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581), em vigor a partir de 2018-01-01
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 59/2012 - Diário da República n.º 217/2012, Série I de 2012-11-09](https://diariodarepublica.pt/dr/detalhe/lei/59-2012-191993), em vigor a partir de 2012-12-09
