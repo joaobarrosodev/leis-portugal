@@ -74,6 +74,6 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
-[Assinatura](anexo-i/assinatura.md)
+[Anexo I — Entidades que, nos termos do artigo 2.º, estão abrangidas pela obrigação de disponibilização do livro de reclamações](anexo-i/anexo.md)
 
-[Anexo — Entidades que, nos termos do artigo 2.º, estão abrangidas pela obrigação de disponibilização do livro de reclamações](anexo-i/anexo.md)
+[Assinatura](anexo-i/assinatura.md)
