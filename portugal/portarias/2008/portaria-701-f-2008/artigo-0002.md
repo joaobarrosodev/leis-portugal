@@ -9,3 +9,5 @@ b) Um sistema de informação dedicado aos contratos de locação e aquisição 
 c) Uma área comum dedicada a todos os contratos públicos cuja formação ou execução se encontre sujeita ao CCP, incluindo os referidos nas alíneas anteriores.
 
 2 - Para efeitos da presente portaria, consideram-se serviços relacionados com obras públicas todos aqueles que digam directa e principalmente respeito à preparação e execução de obras públicas, designadamente, elaboração de estudos e projectos de engenharia e arquitectura, fiscalização de obras, assessorias especializadas e coordenação de segurança em projecto e em obra.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
