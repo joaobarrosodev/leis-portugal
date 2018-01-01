@@ -8,9 +8,9 @@
 
 4 - O reconhecimento das isenções previstas no presente artigo depende de pedido dirigido à Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, anterior ou concomitante à apresentação da DAV, instruído com cópia do alvará para o exercício da actividade, licença de táxi e prova da qualidade da forma societária do sujeito passivo.
 
-5 - Os automóveis ligeiros de passageiros e de utilização mista não previstos nos artigos 8.º e 9.º, novos, que se destinem ao exercício de actividades de aluguer sem condutor, beneficiam, na introdução no consumo, de uma isenção correspondente a 40 % do montante do imposto, nas condições seguintes:
+5 - Os automóveis ligeiros de passageiros e de utilização mista não previstos no artigo 8.º e nos n.os 1 e 2 do artigo 9.º, bem como os veículos previstos no n.º 3 do artigo 9.º, novos, que se destinem ao exercício de atividades de aluguer sem condutor, beneficiam, na introdução no consumo, de uma isenção correspondente a 40 % do montante do imposto, nas condições seguintes:
 
-a) Os veículos devem possuir um nível de emissão de CO(índice 2) até 120 g/km, confirmado pelo respectivo certificado de conformidade;
+a) Os veículos devem possuir um nível de emissão de CO(índice 2) até 120 g/km, ou até 165 g/km no caso dos veículos previstos no n.º 3 do artigo 9.º, confirmado pelo respetivo certificado de conformidade;
 
 b) As empresas beneficiárias locadoras devem estar licenciadas para o exercício exclusivo da actividade de aluguer de automóveis;
 
@@ -25,6 +25,8 @@ a) Cumpram o disposto nas alíneas b), c) e d) do número anterior;
 b) Os veículos com estas características não representem mais de 10 % da frota da entidade beneficiária.
 
 7 - O estatuto de entidade beneficiária exige a inscrição prévia na Direcção-Geral das Alfândegas e dos Impostos Especiais sobre o Consumo, instruído com cópia do alvará para o exercício da actividade e prova da qualidade da forma societária do sujeito passivo, sendo as reduções do imposto para os veículos requeridas através de formulário próprio, anterior ou concomitante à apresentação da declaração aduaneira de veículos (DAV).
+
+> Alterado pelo/a Artigo 254.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 217.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

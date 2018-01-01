@@ -8,7 +8,7 @@ b) Automóveis e motociclos da propriedade de Estados estrangeiros, de missões 
 
 c) Automóveis e motociclos que, tendo mais de 20 anos e constituindo peças de museus públicos, só ocasionalmente sejam objecto de uso e não efectuem deslocações anuais superiores a 500 quilómetros;
 
-d) Veículos não motorizados, exclusivamente eléctricos ou movidos a energias renováveis não combustíveis, veículos especiais de mercadorias sem capacidade de transporte, ambulâncias, veículos funerários e tractores agrícolas;
+d) Veículos não motorizados, exclusivamente elétricos ou movidos a energias renováveis não combustíveis, veículos especiais de mercadorias sem capacidade de transporte, ambulâncias e veículos dedicados ao transporte de doentes nos termos da regulamentação aplicável, veículos funerários e tratores agrícolas;
 
 e) Veículos da categoria B que possuam um nível de emissão de CO2 até 180g/km e veículos da categoria A, que se destinem ao serviço de aluguer com condutor (letra «T») ou ao transporte em táxi;
 
@@ -47,6 +47,8 @@ a) Os veículos da categoria D, quando autorizados ou licenciados para o transpo
 b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma.
 
 9 - Estão isentos os veículos que, embora permaneçam em território nacional por um período superior a 183 dias, se encontrem matriculados em série normal de outro Estado membro e preencham os requisitos exigíveis para beneficiar do regime de admissão temporária previsto no artigo 34.º do Código do Imposto sobre Veículos para missões, estágios, estudos e trabalho transfronteiriço.
+
+> Alterado pelo/a Artigo 262.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

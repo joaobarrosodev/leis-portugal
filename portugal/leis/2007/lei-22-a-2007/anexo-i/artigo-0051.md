@@ -22,9 +22,11 @@ c) Cópia da sentença ou decisão que determinou a perda ou abandono da viatura
 
 d) Declaração emitida pelo serviço competente do município ou freguesia acompanhada de factura pró-forma identificativa da marca, modelo e versão do veículo a adquirir, no caso referido na alínea d) do número anterior.
 
-e) Declaração emitida pelo Instituto da Conservação da Natureza e das Florestas, I. P. da qual constem as características técnicas dos veículos, no caso referido na alínea e) do número anterior.
+e) Os veículos adquiridos para o exercício de funções operacionais das equipas de sapadores florestais pelo Instituto da Conservação da Natureza e das Florestas, I. P., bem como os veículos adquiridos pelas corporações de bombeiros para o cumprimento das missões de proteção civil, nomeadamente socorro, assistência, apoio e combate a incêndios.
 
 3 - Os veículos referidos nas alíneas a), d) e e) do n.º 1 devem ostentar dizeres identificadores da entidade beneficiária, inscritos de forma permanente nas partes laterais e posterior, em dimensão não inferior à da matrícula, considerando-se de outro modo haver introdução ilegal no consumo.
+
+> Alterado pelo/a Artigo 254.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 159.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
