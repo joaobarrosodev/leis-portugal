@@ -14,17 +14,9 @@ a) se a entidade adjudicante não oferecer acesso direto e a título gratuito po
 
 b) se o anúncio de concurso for publicado nos termos do artigo 125.º, n.º 2, alínea b).
 
-2. No caso dos concursos públicos relativos aos contratos de valor igual ou superior aos limiares referidos no artigo 170.º, n.º 1, o prazo mínimo para a receção das propostas é de 42 dias a contar da data de envio do anúncio de concurso.
+2. Nos concursos abertos, o prazo mínimo para a receção das propostas é de 37 dias a contar da data de envio do anúncio de concurso.
 
-3. No caso de concursos limitados, quando haja recurso ao diálogo concorrencial referido no artigo 132.º e nos procedimentos por negociação com a publicação prévia de um anúncio para contratos de valor superior aos limiares fixados no artigo 170.º, n.º 1, o prazo mínimo para a receção dos pedidos de participação é de 37 dias a contar da data de envio do anúncio de concurso.
-
-No caso dos concursos limitados relativos a contratos de valor igual ou superior aos limiares fixados no artigo 170.º, n.º 1, o prazo mínimo para a receção das propostas é de 40 dias a contar da data de envio do convite.
-
-No entanto, no caso dos concursos com convite à manifestação de interesse a que se refere o artigo 136.º, n.º 1, o prazo mínimo é de:
-
-a) 21 dias a contar da data de envio do convite à apresentação de propostas, para a receção das propostas no caso do procedimento previsto no artigo 136.º, n.º 1, alínea a), e no artigo 136.º, n.º 3, alínea b), subalínea i);
-
-b) 10 dias para a receção dos pedidos de participação e 21 dias para a receção das propostas no caso do procedimento em duas fases a que se refere o artigo 136.º, n.º 3, alínea b), subalínea ii).
+3. Nos concursos limitados, nos diálogos concorrenciais, nos procedimentos concorrenciais com negociação, nos sistemas de aquisição dinâmicos e nas parcerias para a inovação, o prazo mínimo para a receção dos pedidos de participação é de 32 dias a contar da data de envio do anúncio de concurso.
 
 4. Nos concursos limitados e nos procedimentos concorrenciais com negociação, o prazo mínimo para a receção de propostas é de 30 dias a contar da data de envio do convite à apresentação de propostas.
 
