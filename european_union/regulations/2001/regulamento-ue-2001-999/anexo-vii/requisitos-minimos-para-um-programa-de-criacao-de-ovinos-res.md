@@ -26,6 +26,16 @@ b) a raridade da raça;
 
 c) o afastamento da possibilidade de consanguinidade ou de desvio genético.
 
+8. Se o Estado-Membro autorizar, em conformidade com o segundo parágrafo do ponto 1, a amostragem e a determinação do genótipo de carneiros reprodutores de efetivos que não participam no programa de criação, o genótipo da proteína do prião para os codões 136, 141, 154 e 171 deve ser determinado numa amostra mínima representativa de toda a população ovina do Estado-Membro, quer:
+
+a) uma vez de três em três anos, com uma amostra mínima de, pelo menos, 1 560 ovinos; quer
+
+b) com uma frequência e com uma dimensão da amostra determinadas pelo Estado-Membro com base na conformidade com os seguintes critérios:
+
+i) o plano de amostragem tem em conta os dados epidemiológicos relevantes recolhidos durante estudos anteriores, incluindo dados sobre o genótipo da proteína do prião de ovinos para os codões 136, 141, 154 e 171 por raça, região, idade, sexo e tipo de efetivo,
+
+ii) o plano de amostragem permite, pelo menos, detetar uma alteração de 5 % na prevalência do genótipo num período de três anos, com uma potência de 80 % e um nível de confiança de 95 %.
+
 1. O programa de criação procurará aumentar a frequência do alelo ARR no efetivo de ovinos, diminuindo e ao mesmo tempo diminuir a prevalência dos alelos que tiverem revelado um contributo para a suscetibilidade às EET.
 
 2. Os requisitos mínimos aplicáveis aos efectivos participantes serão os seguintes:

@@ -1,36 +1,50 @@
 #### Requisitos gerais
 
-Os Estados Membros devem elaborar e disponibilizar ao público listas atualizadas:
+1. Os Estados Membros devem elaborar e disponibilizar ao público listas atualizadas:
 
-a) Dos matadouros que podem fornecer sangue produzido em conformidade com a secção C, alínea a), do capítulo IV;
+a) Dos matadouros registados como não dedicados ao abate de ruminantes, em conformidade com o capítulo IV, secção C, alínea a), primeiro parágrafo, bem como dos matadouros autorizados que podem fornecer sangue produzido em conformidade com o capítulo IV, secção C, alínea a), segundo, terceiro e quarto parágrafos;
 
-b) Das unidades de transformação autorizadas que produzem produtos derivados do sangue, em conformidade com a secção C, alínea c), do capítulo IV;
+b) Das unidades de transformação registadas como dedicadas exclusivamente à transformação de sangue de não ruminantes, em conformidade com o capítulo IV, secção C, alínea c), primeiro parágrafo, bem como das unidades de transformação autorizadas que produzam produtos derivados do sangue, em conformidade com o capítulo IV, secção C, alínea c), segundo, terceiro e quarto parágrafos;
 
-c) Dos matadouros e instalações de desmancha que podem fornecer subprodutos animais destinados a ser utilizados na produção de proteínas animais transformadas, em conformidade com a secção D, alínea a), do capítulo IV;
+c) Dos matadouros, instalações de desmancha e estabelecimentos registados como não dedicados, respetivamente, ao abate de ruminantes, à desossa ou ao corte de carne de ruminantes e à manipulação de produtos provenientes de ruminantes, que podem fornecer subprodutos animais destinados a ser utilizados na produção de proteínas animais transformadas provenientes de não ruminantes, em conformidade com o capítulo IV, secção D, alínea a), primeiro parágrafo, bem como dos matadouros, instalações de desmancha e outros estabelecimentos autorizados, que podem fornecer subprodutos animais destinados a ser utilizados na produção de proteínas animais transformadas provenientes de não ruminantes, em conformidade com o capítulo IV, secção D, alínea a), segundo, terceiro e quarto parágrafos;
 
-d) Das unidades de transformação autorizadas que produzem proteínas animais transformadas provenientes de não ruminantes e que funcionam em conformidade com a secção D, alínea c), do capítulo IV;
+d) Das unidades de transformação registadas como não dedicadas à transformação de subprodutos animais provenientes de ruminantes, em conformidade com o capítulo IV, secção D, alínea c), primeiro parágrafo, bem como das unidades de transformação autorizadas que produzam proteínas animais transformadas provenientes de não ruminantes que funcionem em conformidade com o capítulo IV, secção D, alínea c), segundo, terceiro e quarto parágrafos;
 
-e) dos estabelecimentos autorizados referidos na secção B do capítulo III, na secção D, alínea d), do capítulo IV, e na secção E, alínea c), do capítulo IV;
+e) Dos estabelecimentos autorizados de alimentos compostos para animais que produzam, em conformidade com o capítulo III, secção B, alimentos compostos para animais que contenham farinha de peixe, fosfato dicálcico e fosfato tricálcico de origem animal ou produtos derivados do sangue provenientes de não ruminantes;
 
-f) dos autoprodutores que estão registados e funcionam em conformidade com as condições estabelecidas na secção B do capítulo III e na secção D, alínea d), do capítulo IV.
+f) Dos estabelecimentos autorizados de alimentos compostos para animais que produzam, em conformidade com o capítulo IV, secção D, alínea d), alimentos compostos para animais que contenham proteínas animais transformadas provenientes de não ruminantes; bem como dos estabelecimentos autorizados de alimentos compostos para animais que produzam, em conformidade com o capítulo V, secção E, ponto 3, alínea b), subalínea ii), exclusivamente alimentos compostos para animais destinados a exportação a partir da União ou alimentos compostos para animais destinados a exportação a partir da União e alimentos compostos para animais de aquicultura destinados a ser colocados no mercado;
 
-1. As matérias-primas para alimentação animal a granel e os alimentos compostos para animais a granel que contenham produtos provenientes de ruminantes que não os enumerados nas alíneas a), b) e c) seguintes devem ser transportados em veículos e contentores que não sejam utilizados no transporte de alimentos para animais de criação, à exceção de animais destinados à produção de peles com pelo:
+g) Dos estabelecimentos autorizados de produção de alimentos compostos para animais que produzam, em conformidade o capítulo IV, secção E, alínea d), substitutos do leite que contenham farinha de peixe destinados a animais de criação não desmamados das espécies ruminantes;
 
-a) Leite, produtos à base de leite, produtos derivados do leite, colostro e produtos à base de colostro;
+h) Dos estabelecimentos autorizados de produção de alimentos compostos para animais que produzam, em conformidade com o capítulo IV, secção F, alínea b), alimentos compostos para animais que contenham proteínas animais transformadas provenientes de insetos de criação;
 
-b) Fosfato dicálcico e fosfato tricálcico de origem animal;
+i) Das unidades de armazenagem autorizadas em conformidade com o capítulo III, secção A, ponto 3, ou em conformidade com o capítulo V, secção E, ponto 3, alínea d), terceiro parágrafo.
 
-c) Proteínas hidrolisadas derivadas de couros e peles de ruminantes.
+2. Os Estados-Membros devem elaborar listas atualizadas dos autoprodutores registados em conformidade com o capítulo III, secção B, ponto 3, com o capítulo IV, secção D, alínea d), subalínea ii), e com o capítulo IV, secção F, alínea b), subalínea ii).
 
-2. Em derrogação ao disposto no ponto 1, os veículos e contentores que tenham sido anteriormente utilizados no transporte das matérias-primas para alimentação animal a granel e dos alimentos compostos para animais a granel enumerados nessa alínea podem ser utilizados no transporte de alimentos destinados a animais de criação, à exceção de animais destinados à produção de peles com pelo, desde que sejam limpos com antecedência a fim de evitar a contaminação cruzada, em conformidade com um procedimento documentado previamente autorizado pela autoridade competente.
-
-Os alimentos compostos que contêm produtos provenientes de ruminantes, com exceção dos indicados nas alíneas a), b) e c), não devem ser produzidos em estabelecimentos que produzam alimentos para animais de criação, com exceção de animais destinados à produção de peles com pelo:
+1. As matérias-primas para alimentação animal a granel e os alimentos compostos para animais a granel que contenham produtos provenientes de ruminantes, com exceção dos enumerados nas alíneas a) a d) seguintes, devem ser transportados em veículos e contentores e armazenados em instalações de armazenagem que não sejam utilizados, respetivamente, no transporte ou armazenagem de alimentos para animais de criação, com exceção de animais destinados à produção de peles com pelo:
 
 a) Leite, produtos à base de leite, produtos derivados do leite, colostro e produtos à base de colostro;
 
 b) Fosfato dicálcico e fosfato tricálcico de origem animal;
 
-c) Proteínas hidrolisadas derivadas de couros e peles de ruminantes.
+c) Proteínas hidrolisadas derivadas de couros e peles de ruminantes;
+
+d) Gorduras fundidas provenientes de ruminantes, com um nível máximo de impurezas insolúveis de 0,15 %, em peso, e os derivados dessas gorduras.
+
+2. Em derrogação ao disposto no ponto 1, os veículos, contentores e instalações de armazenagem que tenham sido anteriormente utilizados no transporte ou armazenagem das matérias-primas para alimentação animal a granel e dos alimentos compostos para animais a granel enumerados nesse ponto podem ser utilizados no transporte ou armazenagem de alimentos destinados a animais de criação, à exceção de animais destinados à produção de peles com pelo, desde que sejam limpos com antecedência a fim de evitar a contaminação cruzada, em conformidade com um procedimento documentado previamente autorizado pela autoridade competente.
+
+1. Os alimentos compostos destinados a animais produtores de peles com pelo ou a animais de companhia que contêm produtos provenientes de ruminantes, com exceção dos enumerados nas alíneas a) a d) seguintes, não devem ser produzidos em estabelecimentos que produzam alimentos para animais de criação, com exceção de animais destinados à produção de peles com pelo:
+
+a) Leite, produtos à base de leite, produtos derivados do leite, colostro e produtos à base de colostro;
+
+b) Fosfato dicálcico e fosfato tricálcico de origem animal;
+
+c) Proteínas hidrolisadas derivadas de couros e peles de ruminantes;
+
+d) Gorduras fundidas provenientes de ruminantes, com um nível máximo de impurezas insolúveis de 0,15 %, em peso, e os derivados dessas gorduras.
+
+2. Os alimentos compostos destinados a animais produtores de peles com pelo ou a animais de companhia que contenham proteínas animais transformadas provenientes de não ruminantes, com exceção da farinha de peixe, não devem ser produzidos em estabelecimentos que produzam alimentos para animais de criação, com exceção de animais destinados à produção de peles com pelo ou de animais de aquicultura.
 
 A utilização e a armazenagem de matérias-primas para a alimentação animal e de alimentos compostos para animais de criação que contenham produtos provenientes de ruminantes, com exceção dos enumerados nas alíneas a) a d), deve ser proibida em explorações que mantenham animais de criação, exceto animais destinados à produção de peles com pelo:
 
@@ -44,9 +58,9 @@ d) Gorduras fundidas provenientes de ruminantes, com um nível máximo de impure
 
 1. A exportação de proteínas animais transformadas provenientes de ruminantes, ou de proteínas animais transformadas provenientes de ruminantes e de não ruminantes, é sujeita ao cumprimento das seguintes condições:
 
-a) As proteínas animais transformadas devem ser transportadas em contentores selados, diretamente da unidade de transformação onde são produzidas até ao ponto de saída do território da União, que deve ser de um posto de inspeção fronteiriço constante do anexo I da Decisão 2009/821/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/834944c9-6260-4e44-9d6e-c66a125e36d5.0015.02/DOC_1#E0030)). Antes de sair do território da União, o operador responsável pela organização do transporte das proteínas animais transformadas deve informar a autoridade competente desse posto de inspeção fronteiriço da chegada da remessa ao ponto de saída;
+a) As proteínas animais transformadas devem ser transportadas em contentores selados, diretamente da unidade de transformação onde são produzidas até ao ponto de saída do território da União, que deve ser de um posto de inspeção fronteiriço constante do anexo I da Decisão 2009/821/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/125c1d66-bfea-414e-9ade-c1919ffe4cc8.0015.02/DOC_1#E0030)). Antes de sair do território da União, o operador responsável pela organização do transporte das proteínas animais transformadas deve informar a autoridade competente desse posto de inspeção fronteiriço da chegada da remessa ao ponto de saída;
 
-b) A remessa deve ser acompanhada de um documento comercial devidamente preenchido, apresentado de acordo com o modelo estabelecido no anexo VIII, capítulo III, ponto 6, do Regulamento (UE) n.º 142/2011 e emitido a partir do sistema informático veterinário integrado (TRACES) introduzido pela Decisão 2004/292/CE da Comissão ([^25^](http://publications.europa.eu/resource/cellar/834944c9-6260-4e44-9d6e-c66a125e36d5.0015.02/DOC_1#E0031)). Nesse documento comercial, o posto de inspeção fronteiriço de saída deve ser indicado como ponto de saída na casa I.28;
+b) A remessa deve ser acompanhada de um documento comercial devidamente preenchido, apresentado de acordo com o modelo estabelecido no anexo VIII, capítulo III, ponto 6, do Regulamento (UE) n.º 142/2011 e emitido a partir do sistema informático veterinário integrado (TRACES) introduzido pela Decisão 2004/292/CE da Comissão ([^25^](http://publications.europa.eu/resource/cellar/125c1d66-bfea-414e-9ade-c1919ffe4cc8.0015.02/DOC_1#E0031)). Nesse documento comercial, o posto de inspeção fronteiriço de saída deve ser indicado como ponto de saída na casa I.28;
 
 c) Quando a remessa chegar ao ponto de saída, a autoridade competente do posto de inspeção fronteiriço deve verificar o selo de cada um dos contentores apresentados no posto de inspeção fronteiriço.
 

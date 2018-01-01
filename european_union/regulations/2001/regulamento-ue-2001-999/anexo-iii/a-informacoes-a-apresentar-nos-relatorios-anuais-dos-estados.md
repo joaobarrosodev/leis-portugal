@@ -14,7 +14,7 @@
 
 7. Em animais que não bovinos, ovinos e caprinos, bem como em cervídeos, com exceção dos abrangidos pelo programa trienal de vigilância da doença emaciante crónica referido no capítulo A, parte III, A, do presente anexo, o número de amostras e de casos confirmados de EET, por espécie.
 
-8. Genótipo e, sempre que possível, raça dos ovinos com resultados positivos às EET e objeto de amostragem em conformidade com o disposto no capítulo A, parte II, ponto 8.1, ou em conformidade com o disposto no capítulo A, parte II, ponto 8.2.
+8. Genótipo e, sempre que possível, raça dos ovinos com resultados positivos às EET e objeto de amostragem em conformidade com o disposto no capítulo A, parte II, ponto 8.
 
 9. Para os Estados-Membros abrangidos pelo programa trienal de vigilância da doença emaciante crónica referido no capítulo A, parte III, A, do presente anexo, o relatório anual para os anos de 2018, 2019 e 2020 deve incluir:
 

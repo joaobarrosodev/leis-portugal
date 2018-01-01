@@ -1,8 +1,8 @@
 #### Condições gerais para a aplicação de certas derrogações previstas no capítulo II
 
-1. Os seguintes produtos destinados a ser utilizados na alimentação de animais de criação não ruminantes devem ser transportados em veículos e contentores que não sejam utilizados no transporte de alimentos para ruminantes:
+1. Os seguintes produtos destinados a ser utilizados na alimentação de animais de criação não ruminantes devem ser transportados em veículos e contentores e armazenados em instalações de armazenagem que não sejam utilizados, respetivamente, no transporte ou na armazenagem de alimentos para ruminantes:
 
-a) Proteínas animais transformadas a granel, incluindo farinha de peixe, provenientes de não ruminantes;
+a) Proteínas animais transformadas a granel provenientes de não ruminantes, incluindo farinha de peixe e proteínas animais transformadas provenientes de insetos de criação;
 
 b) Fosfato dicálcico e fosfato tricálcico a granel de origem animal;
 
@@ -10,11 +10,13 @@ c) Produtos derivados do sangue a granel provenientes de não ruminantes;
 
 d) Alimentos compostos para animais a granel contendo as matérias-primas para alimentação animal enumeradas nas alíneas a), b) e c).
 
-2. Em derrogação ao disposto no ponto 1, os veículos e contentores que tenham sido anteriormente utilizados no transporte dos produtos referidos nesse ponto podem ser posteriormente utilizados no transporte de alimentos para ruminantes, desde que sejam limpos com antecedência a fim de evitar a contaminação cruzada, em conformidade com um procedimento documentado previamente autorizado pela autoridade competente.
+2. Em derrogação ao disposto no ponto 1, os veículos, contentores e instalações de armazenagem que tenham sido anteriormente utilizados no transporte ou armazenagem dos produtos referidos nesse ponto podem ser posteriormente utilizados no transporte ou armazenagem de alimentos para ruminantes, desde que sejam limpos com antecedência a fim de evitar a contaminação cruzada, em conformidade com um procedimento documentado previamente autorizado pela autoridade competente.
 
-3. As proteínas animais transformadas a granel, com exceção da farinha de peixe, provenientes de não ruminantes e os alimentos compostos para animais a granel que contenham essas proteínas animais transformadas devem ser transportados em veículos e contentores que não sejam utilizados no transporte de alimentos destinados a animais de criação não ruminantes, com exceção dos animais de aquicultura.
+3. As unidades de armazenagem que armazenem em conformidade com o ponto 2 as matérias-primas para alimentação animal e os alimentos compostos para animais referidos no ponto 1 devem ser autorizadas pela autoridade competente com base na verificação da sua conformidade com os requisitos referidos no ponto 2.
 
-4. Em derrogação ao disposto no ponto 3, os veículos e contentores que tenham sido anteriormente utilizados no transporte dos produtos referidos nesse ponto podem ser posteriormente utilizados no transporte de alimentos para animais destinados a animais de criação não ruminantes, com exceção dos animais de aquicultura, desde que sejam limpos com antecedência a fim de evitar a contaminação cruzada, em conformidade com um procedimento documentado previamente autorizado pela autoridade competente.
+4. As proteínas animais transformadas a granel provenientes de não ruminantes, incluindo proteínas animais transformadas provenientes de insetos de criação mas excluindo a farinha de peixe, e os alimentos compostos para animais a granel que contenham essas proteínas animais transformadas devem ser transportados em veículos e contentores e armazenados em instalações de armazenagem que não sejam utilizados, respetivamente, para o transporte ou a armazenagem de alimentos destinados a animais de criação não ruminantes, com exceção dos animais de aquicultura.
+
+5. Em derrogação ao disposto no ponto 4, os veículos, contentores e instalações de armazenagem que tenham sido anteriormente utilizados no transporte ou armazenagem dos produtos referidos nesse ponto podem ser posteriormente utilizados no transporte ou armazenagem de alimentos para animais destinados a animais de criação não ruminantes, com exceção dos animais de aquicultura, desde que sejam limpos com antecedência a fim de evitar a contaminação cruzada, em conformidade com um procedimento documentado previamente autorizado pela autoridade competente.
 
 1. Os alimentos compostos para animais destinados a ser utilizados na alimentação de animais de criação não ruminantes e que contenham as seguintes matérias-primas para alimentação animal devem ser produzidos em estabelecimentos que não produzam alimentos compostos para ruminantes e que estejam autorizados pela autoridade competente:
 
@@ -30,7 +32,7 @@ a) Os alimentos compostos para ruminantes devem ser fabricados e mantidos, duran
 
 b) Os registos detalhados das compras e das utilizações dos produtos enumerados no ponto 1 e das vendas de alimentos compostos para animais que contenham esses produtos devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos;
 
-c) Há que efetuar regularmente a colheita e análise de amostras dos alimentos compostos para ruminantes a fim de comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/834944c9-6260-4e44-9d6e-c66a125e36d5.0015.02/DOC_1#E0029)); a frequência da colheita e análise de amostras é determinada com base numa avaliação dos riscos levada a cabo pelo operador no âmbito dos seus procedimentos com base nos princípios de análise de riscos e pontos de controlo críticos (princípios HACCP – *Hazard Analysis and Critical Control Points*); os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos.
+c) Há que efetuar regularmente a colheita e análise de amostras dos alimentos compostos para ruminantes a fim de comprovar a ausência de constituintes de origem animal não autorizados, utilizando os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo dos alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009 da Comissão ([^23^](http://publications.europa.eu/resource/cellar/125c1d66-bfea-414e-9ade-c1919ffe4cc8.0015.02/DOC_1#E0029)); a frequência da colheita e análise de amostras é determinada com base numa avaliação dos riscos levada a cabo pelo operador no âmbito dos seus procedimentos com base nos princípios de análise de riscos e pontos de controlo críticos (princípios HACCP – *Hazard Analysis and Critical Control Points*); os resultados dessa colheita e análise de amostras devem ser mantidos à disposição da autoridade competente durante um período de, pelo menos, cinco anos.
 
 3. Em derrogação ao ponto 1, não é necessário atribuir uma autorização específica para a produção de alimentos completos a partir de alimentos compostos que contenham os produtos enumerados nesse ponto aos autoprodutores, desde que respeitem as seguintes condições:
 
