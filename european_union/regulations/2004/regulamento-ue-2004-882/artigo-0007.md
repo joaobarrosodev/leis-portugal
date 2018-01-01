@@ -8,7 +8,7 @@ a) Às informações relativas às actividades de controlo das autoridades compe
 
 b) Às informações nos termos do artigo 10.º do Regulamento (CE) n.º 178/2002.
 
-2. A autoridade competente deve tomar medidas para impedir que o seu pessoal revele informações a que tenha tido acesso na execução de controlos oficiais e que, pela sua natureza, sejam abrangidas pelo sigilo profissional, quando devidamente justificado. O sigilo profissional não impede as autoridades competentes de divulgarem as informações a que se refere a alínea b) do n.º 1. Não são afectadas as regras da Directiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados ([^1^](http://publications.europa.eu/resource/cellar/b007a2f6-e175-4dde-ba0a-fbd246966973.0015.02/DOC_1#E0001)).
+2. A autoridade competente deve tomar medidas para impedir que o seu pessoal revele informações a que tenha tido acesso na execução de controlos oficiais e que, pela sua natureza, sejam abrangidas pelo sigilo profissional, quando devidamente justificado. O sigilo profissional não impede as autoridades competentes de divulgarem as informações a que se refere a alínea b) do n.º 1. Não são afectadas as regras da Directiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados ([^1^](http://publications.europa.eu/resource/cellar/1ebce226-3059-4fd9-8372-babcb2ed95eb.0015.02/DOC_1#E0001)).
 
 3. As informações abrangidas pelo sigilo profissional incluem, nomeadamente:
 
@@ -16,6 +16,6 @@ b) Às informações nos termos do artigo 10.º do Regulamento (CE) n.º 178/200
 
 — dados pessoais;
 
-— os documentos abrangidos por uma excepção nos termos do Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^2^](http://publications.europa.eu/resource/cellar/b007a2f6-e175-4dde-ba0a-fbd246966973.0015.02/DOC_1#E0002));
+— os documentos abrangidos por uma excepção nos termos do Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^2^](http://publications.europa.eu/resource/cellar/1ebce226-3059-4fd9-8372-babcb2ed95eb.0015.02/DOC_1#E0002));
 
 — as informações protegidas pela legislação nacional e comunitária relativa, nomeadamente, ao sigilo profissional, à confidencialidade das deliberações, às relações internacionais e à defesa nacional.
