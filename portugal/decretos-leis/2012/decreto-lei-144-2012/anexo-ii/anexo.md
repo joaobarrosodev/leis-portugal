@@ -68,4 +68,6 @@ A inspeção deve incidir, pelo menos, nos pontos e aplicar as normas e métodos
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 144/2017 - Diário da República n.º 230/2017, Série I de 2017-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2017-114276584), em vigor a partir de 2018-01-01
+
 > Rectificado pelo/a [Declaração de Retificação n.º 44/2012 - Diário da República n.º 174/2012, Série I de 2012-09-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2012-174866), em vigor a partir de 2012-08-10

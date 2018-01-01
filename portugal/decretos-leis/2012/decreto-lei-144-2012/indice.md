@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Regime aplicável a determinados veículos](artigo-0003.md)
 
+[Artigo 3.º-A — Definições](artigo-0003-a.md)
+
 [Artigo 4.º — Finalidade das inspeções](artigo-0004.md)
 
 [Artigo 5.º — Procedimentos de inspeção](artigo-0005.md)
@@ -28,6 +30,14 @@
 
 [Artigo 13.º — Reprovação do veículo](artigo-0013.md)
 
+[Artigo 13.º-A — Instalações e equipamentos de inspeção](artigo-0013-a.md)
+
+[Artigo 13.º-B — Centros de inspeção](artigo-0013-b.md)
+
+[Artigo 13.º-C — Inspetores](artigo-0013-c.md)
+
+[Artigo 13.º-D — Supervisão dos centros de inspeção](artigo-0013-d.md)
+
 [Artigo 14.º — Fiscalização e regime contraordenacional](artigo-0014.md)
 
 [Artigo 15.º — Regulamentação](artigo-0015.md)
@@ -47,3 +57,13 @@
 [Anexo III — Inspeções extraordinárias](anexo-iii/anexo.md)
 
 [Anexo IV — Inspeções para atribuição de nova matrícula](anexo-iv/anexo.md)
+
+[Anexo V — (a que se refere o n.º 3 do artigo 13.º-A)](anexo-ii-2/anexo.md)
+
+[Anexo VI — (a que se refere o n.º 1 do artigo 13.º-C)](anexo-vi/anexo.md)
+
+[Anexo VII — (a que se refere o artigo 13.º-D)](anexo-vii/anexo.md)
+
+[Anexo VIII — (a que se refere o n.º 2 do artigo 5.º)](anexo-viii/anexo.md)
+
+[Anexo IX — (a que se refere o n.º 3 do artigo 5.º)](anexo-ix/anexo.md)
