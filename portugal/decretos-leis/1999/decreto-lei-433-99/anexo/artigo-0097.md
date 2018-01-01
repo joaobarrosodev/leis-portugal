@@ -38,6 +38,12 @@ q) Outros meios processuais previstos na lei.
 
 3 - São também regulados pelas normas sobre processo nos tribunais administrativos os conflitos de competências entre tribunais tributários e tribunais administrativos e entre órgãos da administração tributária do governo central, dos governos regionais e das autarquias locais.
 
+4 - Os atos processuais, incluindo os atos das partes que devam ser praticados por escrito, as notificações entre mandatários, entre estes e os representantes da Fazenda Pública, e as notificações aos representantes da Fazenda Pública e ao Ministério Público, bem como a tramitação do processo judicial tributário, são efetuados nos termos previstos para os processos nos tribunais administrativos, designadamente nos artigos 24.º e 25.º do Código de Processo nos Tribunais Administrativos.
+
+5 - No contencioso associado à execução fiscal o disposto no número anterior é aplicável apenas a partir da receção dos autos em tribunal.
+
+> Alterado pelo/a Artigo 270.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

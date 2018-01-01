@@ -8,7 +8,9 @@
 
 4 - Caso se apure que o pedido de pagamento em prestações não obedece aos pressupostos legais de que depende a sua autorização, o mesmo será indeferido de imediato, com notificação ao requerente dos fundamentos do mesmo indeferimento.
 
-5 - É dispensada a prestação de garantia quando, à data do pedido, o devedor tenha dívidas fiscais, legalmente não suspensas, de valor inferior a (euro) 5000 para pessoas singulares, ou (euro) 10 000 para pessoas coletivas.
+5 - É dispensada a prestação de garantia para dívidas em execução fiscal de valor inferior a (euro) 5000 para pessoas singulares, ou (euro) 10 000 para pessoas coletivas.
+
+> Alterado pelo/a Artigo 270.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 229.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
