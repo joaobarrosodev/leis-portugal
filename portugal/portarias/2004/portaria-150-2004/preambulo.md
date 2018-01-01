@@ -168,7 +168,7 @@ Para todos os efeitos previstos na lei, designadamente no n.º 3 do artigo 16.º
 
 78) Ilha Tuvalu;
 
-79) Uruguai;
+79) Urugai;
 
 80) República de Vanuatu;
 
@@ -178,6 +178,12 @@ Para todos os efeitos previstos na lei, designadamente no n.º 3 do artigo 16.º
 
 83) República Árabe do Yémen.
 
+> Nota: [Artigo 290.º, Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586) São repostos da lista dos países, territórios e regiões com regimes de tributação privilegiada claramente mais favoráveis, aprovada pela Portaria n.º 150/2004, de 13 de fevereiro, a Ilha de Man, Jersey e o Uruguai, como consequência da revogação do disposto na Portaria n.º 345-A/2016 de 30 de dezembro, pela Lei n.º 114/2017, de 29 de dezembro.
+
 > Retificado pelo/a [Declaração de Rectificação n.º 31/2004 - Diário da República n.º 70/2004, Série I-B de 2004-03-23](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/31-2004-209621), em vigor a partir de 2004-02-18
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 292/2011 - Diário da República n.º 214/2011, Série I de 2011-11-08](https://diariodarepublica.pt/dr/detalhe/portaria/292-2011-146525), em vigor a partir de 2011-11-09
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 345-A/2016 - Diário da República n.º 250/2016, 3º Suplemento, Série I de 2016-12-30](https://diariodarepublica.pt/dr/detalhe/portaria/345-a-2016-105669774), produz efeitos a partir de 2017-01-01
+
+> Alterado pelo/a Artigo 290.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
