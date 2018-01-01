@@ -16,7 +16,7 @@
 
 [Artigo 6.º — Legislação aplicável](artigo-0006.md)
 
-[Artigo 6.º-A — Caixa postal eletrónica](artigo-0006-a.md)
+[Artigo 6.º-A — Notificações eletrónicas](artigo-0006-a.md)
 
 [Artigo 7.º — Títulos executivos](artigo-0007.md)
 
@@ -33,6 +33,8 @@
 [Artigo 13.º — Pagamento em prestações](artigo-0013.md)
 
 [Artigo 13.º-A — Pagamentos por conta](artigo-0013-a.md)
+
+[Artigo 13.º-B — Dispensa de garantia](artigo-0013-b.md)
 
 [Artigo 14.º — Caução](artigo-0014.md)
 
