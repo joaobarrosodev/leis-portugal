@@ -1,0 +1,3 @@
+### Informações a incluir no relatório anual dos Estados-Membros a que se refere o artigo 54.º, alínea b)
+
+Todas as informações se reportam ao ano objeto do relatório. O relatório deve igualmente incluir informações sobre as despesas pagas depois do final desse ano e elementos sobre os controlos efetuados e as sanções administrativas aplicadas relativamente ao ano em causa, incluindo os controlos efetuados e as sanções aplicadas depois do final do referido ano. No que diz respeito às informações que variam ao longo do ano, o relatório anual deve conter uma descrição geral das variações das informações que ocorreram durante o ano objeto do relatório, bem como a situação existente em 31 de dezembro do ano objeto do relatório.

@@ -1,0 +1,3 @@
+###### Artigo 76.º — Sanções nacionais
+
+Sem prejuízo das sanções definidas no Regulamento (UE) n.º 1306/2013, no Regulamento (UE) n.º 1308/2013, no presente regulamento ou no Regulamento de Execução (UE) 2017/892, os Estados-Membros devem aplicar sanções a nível nacional, em caso de irregularidades no que respeita aos requisitos estabelecidos nos referidos regulamentos, nomeadamente no que respeita às organizações de produtores que não executem um programa operacional. Essas sanções devem ser efetivas, proporcionadas e dissuasivas, a fim de assegurar uma proteção adequada dos interesses financeiros da União.

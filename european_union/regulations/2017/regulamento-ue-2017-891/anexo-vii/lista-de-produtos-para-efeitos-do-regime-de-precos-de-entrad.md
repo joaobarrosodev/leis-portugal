@@ -1,0 +1,3 @@
+### Lista de produtos para efeitos do regime de preços de entrada estabelecido no Título III
+
+Sem prejuízo das regras de interpretação da Nomenclatura Combinada, o enunciado da designação das mercadorias tem apenas valor indicativo. Para os efeitos do presente anexo, o domínio de aplicação das disposições previstas no Título III é determinado pelo âmbito dos códigos NC tal como se encontram estabelecidos aquando da adoção do presente regulamento. Nos casos em que um código NC é precedido de «ex», o domínio de aplicação dos direitos adicionais é determinado, simultaneamente, pelos âmbitos do código NC e da designação das mercadorias em causa e pelo período de aplicação correspondente.

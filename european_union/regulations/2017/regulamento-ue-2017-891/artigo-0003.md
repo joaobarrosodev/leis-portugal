@@ -1,0 +1,3 @@
+###### Artigo 3.º — Estatuto jurídico das organizações de produtores
+
+Os Estados-Membros devem definir as pessoas coletivas que podem solicitar o reconhecimento nos termos do artigo 154.º do Regulamento (UE) n.º 1308/2013 atendendo às estruturas jurídicas e administrativas nacionais. Se for caso disso, devem também estabelecer disposições sobre as partes claramente definidas de pessoas coletivas que podem solicitar o reconhecimento nos termos do mesmo artigo. Os Estados-Membros podem adotar regras complementares sobre o reconhecimento das organizações de produtores e as pessoas coletivas que podem solicitar o reconhecimento como organizações de produtores.

@@ -1,0 +1,15 @@
+###### Artigo 13.º — Externalização
+
+1. As atividades cuja externalização pode ser autorizada por um Estado-Membro, em conformidade com o artigo 155.º do Regulamento (UE) n.º 1308/2013, devem estar relacionadas com os objetivos fixados no artigo 152.º, n.º 1, alínea c), do mesmo regulamento e podem incluir, nomeadamente, a recolha, armazenagem, embalagem e comercialização dos produtos dos membros da organização de produtores.
+
+2. As organizações de produtores que externalizem atividades devem estabelecer acordos comerciais, sob a forma de contratos, acordos ou protocolos escritos, com outras entidades, incluindo um ou vários dos seus membros ou uma filial, para efeitos de prestação da atividade em questão. A organização de produtores conserva a responsabilidade pela garantia da realização da atividade externalizada e o controlo, gestão e supervisão globais do acordo comercial para a realização da atividade.
+
+No entanto, considera-se que a atividade é executada pela organização de produtores se for realizada por uma associação de organizações de produtores ou por uma cooperativa cujos membros sejam cooperativas e da qual a organização de produtores seja membro, ou por uma filial que cumpra o requisito dos 90 % a que se refere o artigo 22.º, n.º 8.
+
+3. O controlo, gestão e supervisão globais referidos no n.º 2, primeiro parágrafo, deve ser eficaz, requerendo que o contrato, acordo ou protocolo de externalização:
+
+a) permita que a organização de produtores emita instruções vinculativas e inclua disposições que permitam que aquela cesse o contrato, acordo ou protocolo se o prestador não respeitar os termos e condições nele previstos;
+
+b) preveja termos e condições pormenorizados, incluindo obrigações e prazos para a comunicação regular de informações, para que as organizações de produtores possam proceder ao controlo efetivo das atividades externalizadas.
+
+Os contratos, acordos ou protocolos de externalização, bem como as comunicações a que se refere a alínea b) do primeiro parágrafo, devem ser mantidos pela organização de produtores durante pelo menos cinco anos, para efeitos de controlos *ex post*; estes documentos devem ser disponibilizados aos membros que os solicitem.

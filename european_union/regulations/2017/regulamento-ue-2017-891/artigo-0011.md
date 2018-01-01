@@ -1,0 +1,13 @@
+###### Artigo 11.º — Atividades principais das organizações de produtores
+
+1. A atividade principal de uma organização de produtores diz respeito à concentração da oferta e à colocação no mercado dos produtos dos seus membros relativamente aos quais é reconhecida.
+
+A colocação no mercado a que se refere o primeiro parágrafo é efetuada pela organização de produtores ou sob o seu controlo, em caso de externalização prevista no artigo 13.º. A colocação no mercado deve incluir, entre outros, a decisão sobre o produto a vender, a forma de venda e, a menos que esta se realize por leilão, a negociação sobre quantidades e preços.
+
+As organizações de produtores devem manter registos, incluindo documentos contabilísticos, durante pelo menos cinco anos, que comprovem que as mesmas concentraram a oferta e colocaram no mercado produtos dos seus membros para os quais são reconhecidas.
+
+2. Uma organização de produtores pode vender produtos de produtores que não sejam membros de uma organização de produtores nem de uma associação de organizações de produtores se for reconhecida para esses produtos e desde que o valor económico dessa atividade seja inferior ao valor da sua produção comercializada calculada em conformidade com o artigo 22.º.
+
+3. A comercialização de frutas e produtos hortícolas comprados diretamente a outra organização de produtores, bem como de produtos relativamente aos quais a organização de produtores não é reconhecida, não é considerada como fazendo parte das atividades da organização de produtores.
+
+4. Caso se aplique o artigo 22.º, n.º 8, o disposto no n.º 2 do presente artigo é aplicável, *mutatis mutandis*, às filiais em causa.
