@@ -22,4 +22,6 @@
 
 > Nota: [Artigo 4.º, Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699) A alteração introduzida no presente artigo, aplica-se aos procedimentos de licenciamento de entidades gestoras, incluindo renovação de licenças, que se encontrem em curso à data da entrada em vigor do presente decreto-lei.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

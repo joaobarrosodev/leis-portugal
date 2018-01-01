@@ -13,3 +13,5 @@ d) Ocupar, no caso das pilhas cilíndricas, pelo menos 1,5 % da superfície da p
 2 - Caso a pilha, acumulador ou bateria de pilhas tenha uma dimensão reduzida face aos requisitos referidos no número anterior, não é obrigatória a sua marcação, devendo imprimir-se na embalagem o símbolo com a dimensão mínima de 1 cm x 1 cm.
 
 (ver documento original)
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

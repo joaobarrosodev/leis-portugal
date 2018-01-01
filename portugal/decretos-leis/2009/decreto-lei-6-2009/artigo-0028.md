@@ -70,6 +70,8 @@ aa) [Revogada].
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699) A revogação das alíneas x), z) e aa) do n.º 2 do presente artigo só produz efeitos a partir da entrada em funcionamento do registo de produtores, nos termos do disposto no artigo 45.º do Decreto-Lei n.º 178/2006, de 5 de setembro.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 266/2009 - Diário da República n.º 189/2009, Série I de 2009-09-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/266-2009-490706), em vigor a partir de 2009-10-04

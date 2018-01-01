@@ -6,4 +6,6 @@
 
 3 - A APA, I. P., publicita as medidas de isenção propostas e os respetivos fundamentos e notifica-as à Comissão, para que as aprove ou rejeite, e aos outros Estados-Membros.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

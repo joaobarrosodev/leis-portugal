@@ -20,4 +20,6 @@ c) Outros pontos de recolha instalados pela entidade gestora licenciada nos term
 
 7 - Os pontos de recolha seletiva referidos no presente artigo não estão sujeitos aos requisitos de licenciamento ou registo, nos termos, respetivamente, dos artigos 23.º e 45.º do Decreto-Lei n.º 178/2006, de 5 de setembro.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

@@ -13,3 +13,5 @@ c) As funções da entidade gestora no âmbito da gestão de resíduos de pilhas
 d) Os efeitos sobre o ambiente e a saúde humana decorrentes da presença de substâncias perigosas nos resíduos de pilhas e acumuladores;
 
 e) O significado do símbolo referido no artigo 12.º, bem como dos símbolos químicos do mercúrio (Hg), do cádmio (Cd) e do chumbo (Pb).
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01

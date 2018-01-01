@@ -16,4 +16,6 @@ b) Às pilhas e acumuladores portáteis utilizados em ferramentas elétricas sem
 
 4 - As pilhas e acumuladores que não satisfaçam os requisitos do presente artigo mas que tenham sido legalmente colocados no mercado antes da data de aplicação das respetivas proibições podem continuar a ser comercializados até ao esgotamento das existências.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30

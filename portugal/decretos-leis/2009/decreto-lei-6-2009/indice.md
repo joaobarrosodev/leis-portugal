@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Definições](artigo-0003.md)
 
 ### Capítulo II — Gestão de pilhas e acumuladores e dos respectivos resíduos
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 4.º — Princípios de gestão](artigo-0004.md)
 
@@ -39,6 +43,8 @@
 [Artigo 15.º — Custo ambiental](artigo-0015.md)
 
 ### Capítulo III — Sistema integrado e sistema individual
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 16.º — Sistemas de gestão de resíduos de pilhas e acumuladores](artigo-0016.md)
 
@@ -70,6 +76,8 @@
 
 ### Capítulo V — Fiscalização e regime sancionatório
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 [Artigo 27.º — Inspecção e fiscalização](artigo-0027.md)
 
 [Artigo 28.º — Contra-ordenações](artigo-0028.md)
@@ -81,6 +89,8 @@
 [Artigo 31.º — Produto das coimas](artigo-0031.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 [Artigo 32.º — Relatórios](artigo-0032.md)
 

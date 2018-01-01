@@ -22,4 +22,6 @@ g) A obrigatoriedade de transmissão de informação periódica por parte do pro
 
 h) A obrigatoriedade de prestação de informação, por parte da entidade gestora, sobre as ações desenvolvidas e os respetivos resultados alcançados, particularmente no que se refere às categorias de pilhas e acumuladores que dizem respeito ao produtor.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 173/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/173-2015-70095699), em vigor a partir de 2015-08-30
