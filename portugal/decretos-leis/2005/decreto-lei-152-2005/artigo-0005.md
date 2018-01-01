@@ -56,4 +56,16 @@ iii) Experiência de três anos relevante e continuada adquirida nos últimos ci
 
 5 - O disposto nos n.os 3 e 4 é aplicável durante um prazo de três anos após a entrada em vigor do presente diploma.
 
+6 - Os técnicos qualificados na categoria I nos termos da alínea a) do n.º 2 do artigo 3.º do Regulamento de Execução (UE) n.º 2015/2067, da Comissão, de 17 de novembro de 2015, podem obter a qualificação nos termos previstos no n.º 1 do presente artigo para os grupos F-A ou F-B, caso satisfaçam os seguintes requisitos:
+
+a) Para efeitos de qualificação no grupo F-A, a detenção de licenciatura em engenharia ou engenharia técnica;
+
+b) Para efeitos de qualificação no grupo F-B, o 12.º ano de escolaridade.
+
+7 - Os técnicos qualificados na categoria I nos termos da alínea a) do n.º 2 do artigo 3.º do Regulamento de Execução (UE) n.º 2015/2067, da Comissão, de 17 de novembro de 2015, estão automaticamente qualificados como técnicos do grupo F-C, devendo requerer a emissão do correspondente certificado à APA, de acordo com o disposto no artigo seguinte.
+
+8 - Os técnicos qualificados na categoria I nos termos da alínea a) do n.º 2 do artigo 3.º do Regulamento de Execução (UE) n.º 2015/2067, da Comissão, de 17 de novembro de 2015, caso pretendam a qualificação nos grupos F-A ou F-B, devem requerer a emissão do correspondente certificado à APA, de acordo com o disposto no artigo seguinte.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 145/2017 - Diário da República n.º 231/2017, Série I de 2017-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2017-114288884), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 35/2008 - Diário da República n.º 41/2008, Série I de 2008-02-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2008-247445), em vigor a partir de 2008-02-28
