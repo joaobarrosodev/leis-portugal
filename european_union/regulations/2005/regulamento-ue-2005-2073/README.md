@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | REGULAMENTO (UE) N. o 209/2013 |
 | 2014-06-01 | REGULAMENTO (UE) N. o 1019/2013 e mais 1 ato |
 | 2017-01-01 | REGULAMENTO (UE) 2015/2285 |
+| 2018-01-01 | REGULAMENTO (UE) 2017/1495 |

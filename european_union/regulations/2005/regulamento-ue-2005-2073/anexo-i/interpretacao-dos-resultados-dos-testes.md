@@ -2,7 +2,7 @@
 
 Os limites indicados referem-se a cada unidade de amostra testada.
 
-Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^7^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#E0030)).
+Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^7^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#E0030)).
 
 *L. monocytogenes* em alimentos prontos para consumo destinados a lactentes e a fins medicinais específicos:
 

@@ -18,9 +18,9 @@ f) «Período de vida útil»: o período correspondente ao intervalo de tempo q
 
 g) «Alimentos prontos para consumo»: alimentos destinados pelo produtor ou fabricante ao consumo humano directo, sem necessidade de cozedura ou outra transformação, eficazes para eliminar ou reduzir para um nível aceitável os microrganismos perigosos;
 
-h) «Alimentos destinados a lactentes»: alimentos especificamente destinados a lactentes, conforme definidos na Directiva 91/321/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#E0004));
+h) «Alimentos destinados a lactentes»: alimentos especificamente destinados a lactentes, conforme definidos na Directiva 91/321/CEE da Comissão ([^4^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#E0004));
 
-i) «Alimentos destinados a fins medicinais específicos»: alimentos dietéticos destinados a fins medicinais específicos, conforme definidos na Directiva 1999/21/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#E0005));
+i) «Alimentos destinados a fins medicinais específicos»: alimentos dietéticos destinados a fins medicinais específicos, conforme definidos na Directiva 1999/21/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#E0005));
 
 j) «Amostra»: conjunto constituído por uma ou várias unidades ou por uma porção de matéria seleccionadas por diversos meios numa população ou numa grande quantidade de matéria, destinado a proporcionar informação sobre uma dada característica da população ou matéria estudada e a constituir a base de uma decisão relativa à população ou matéria em questão ou ao processo que lhe deu origem;
 
@@ -28,4 +28,4 @@ k) «Amostra representativa»: uma amostra em que estão preservadas as caracter
 
 l) «Cumprimento de critérios microbiológicos»: a obtenção de resultados satisfatórios ou aceitáveis, conforme fixados no anexo I, ao efectuar testes relativamente aos valores estabelecidos para os critérios, mediante a colheita de amostras, a realização de análises e a aplicação de medidas correctivas, em conformidade com a legislação alimentar e as instruções dadas pelas autoridades competentes;
 
-m) A definição de «rebentos» estabelecida no artigo 2.º, alínea a), do Regulamento de Execução (UE) n.º 208/2013 da Comissão, de 11 de março de 2013, relativo aos requisitos de rastreabilidade dos rebentos e das sementes destinadas à produção de rebentos ([^6^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#E0006)).
+m) A definição de «rebentos» estabelecida no artigo 2.º, alínea a), do Regulamento de Execução (UE) n.º 208/2013 da Comissão, de 11 de março de 2013, relativo aos requisitos de rastreabilidade dos rebentos e das sementes destinadas à produção de rebentos ([^6^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#E0006)).

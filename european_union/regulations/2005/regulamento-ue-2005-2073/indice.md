@@ -78,6 +78,6 @@
 
 > () JO L 91 de 7.4.1999, p. 29.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#src.E0006)) Ver página 16 do presente Jornal Oficial.
+> ([^1^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#src.E0006)) Ver página 16 do presente Jornal Oficial.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d6491f9d-bc98-44b4-ae65-24fa74c7cf3c.0014.02/DOC_1#src.E0030)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos princípios de análise dos perigos e de pontos de controlo críticos ou das boas práticas de higiene nos processos.
+> ([^2^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#src.E0030)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos princípios de análise dos perigos e de pontos de controlo críticos ou das boas práticas de higiene nos processos.
