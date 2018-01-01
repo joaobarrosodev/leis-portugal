@@ -6,4 +6,6 @@
 
 3 - Para efeitos de inspeção, a EIG pode aceder ao projeto da instalação de gás e à declaração de conformidade de execução através da plataforma eletrónica e regista nesta a declaração de inspeção emitida nos termos do artigo 16.º, quando esta não possa ser emitido através desta plataforma.
 
-4 - O código de acesso ao certificado é entregue pela EI às entidades previstas no artigo 17.º, no prazo máximo de sete dias.
+4 - O código de acesso à declaração é entregue pela EIG às entidades previstas no artigo 17.º, no prazo máximo de sete dias.
+
+> Retificado pelo/a [Declaração de Retificação n.º 34/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2017-108265121), em vigor a partir de 2018-01-01

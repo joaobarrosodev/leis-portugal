@@ -8,4 +8,6 @@ b) Sejam alteradas, reparadas ou alvo de manutenção as instalações existente
 
 c) Os aparelhos a gás sejam instalados, reparados, adaptados ou alvo de manutenção.
 
-2 - A declaração mencionada no número anterior atesta a conformidade de execução, em consonância com o disposto no n.º 2 do artigo 8.º
+2 - A declaração mencionada no número anterior atesta a conformidade de execução, em consonância com o disposto no n.º 1 do artigo 8.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 34/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/34-2017-108265121), em vigor a partir de 2018-01-01
