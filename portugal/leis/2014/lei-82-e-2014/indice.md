@@ -278,7 +278,7 @@
 
 [Artigo 78.º — Deduções à coleta](anexo/artigo-0078.md)
 
-[Artigo 78.º-A — Deduções dos dependentes e ascendentes](anexo/artigo-0078-a.md)
+[Artigo 78.º-A — Deduções dos descendentes e ascendentes](anexo/artigo-0078-a.md)
 
 [Artigo 78.º-B — Dedução das despesas gerais familiares](anexo/artigo-0078-b.md)
 
