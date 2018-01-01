@@ -50,9 +50,11 @@ w) Campolide - (euro) 1 684 763,47;
 
 x) Parque das Nações - (euro) 3 357 148,78.
 
-2 - Para além das transferências financeiras previstas no artigo 37.º da Lei n.º 73/2013, de 3 de setembro, as freguesias situadas no concelho de Lisboa têm anualmente direito a um montante previsto na lei do Orçamento do Estado, que resulta da atualização dos valores definidos no número anterior por aplicação do Índice de Preços no Consumidor - Área Metropolitana de Lisboa.
+2 - Para além das transferências financeiras previstas no artigo 37.º da Lei n.º 73/2013, de 3 de setembro, as freguesias situadas no concelho de Lisboa têm anualmente direito a um montante previsto no Orçamento do Estado, que resulta da atualização dos valores definidos no número anterior por aplicação da percentagem de variação do índice de preços no consumidor - anual, da Área Metropolitana de Lisboa, relativo ao ano anterior ao da elaboração do Orçamento do Estado e divulgado pela autoridade estatística nacional.
 
 3 - Os recursos financeiros previstos no presente artigo são transferidos mensalmente até ao dia 15 de cada mês.
+
+> Alterado pelo/a Artigo 81.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
