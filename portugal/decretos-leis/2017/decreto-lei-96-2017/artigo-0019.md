@@ -24,8 +24,10 @@ e) Instalações de estabelecimentos agrícolas e pecuários que pertençam ao t
 
 f) Instalações de balneários que pertençam ao tipo C e cuja potência a alimentar pela rede seja superior a 20 kVA.
 
-3 - São aplicáveis à inspeção periódica, com as necessárias adaptações, as disposições relativas à inspeção inicial dos nos n.os 2 a 4 do artigo 8.º e nos artigos 9.º a 11.º
+3 - São aplicáveis à inspeção periódica, com as necessárias adaptações, as disposições relativas à inspeção inicial dos n.os 2 e 3 do artigo 8.º e nos artigos 9.º a 11.º
 
 4 - Sempre que a instalação elétrica seja sujeita a uma intervenção de manutenção, atestada por declaração de conformidade ou termo de responsabilidade de uma EI ou um técnico responsável pela execução ou exploração, o prazo para a realização da próxima inspeção periódica conta-se a partir da data desta intervenção.
 
 5 - São fixados por despacho do diretor-geral de Energia e Geologia, a aprovar no prazo de três meses contados da data de entrada em vigor do presente decreto-lei, as metodologias e os procedimentos de realização de inspeções periódicas, bem como as regras técnicas a que as mesmas devem obedecer e as melhorias em termos de segurança a que serão obrigadas as instalações estabelecidas com base em regulamentos de segurança anteriores às RTIEBT, tendo em consideração a sua antiguidade e risco para pessoas, animais e bens.
+
+> Retificado pelo/a [Declaração de Retificação n.º 33/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2017-108265120), em vigor a partir de 2018-01-01

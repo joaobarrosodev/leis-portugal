@@ -6,6 +6,8 @@
 
 3 - Quando a declaração de inspeção faça menção à existência de uma deficiência não grave do tipo NG-1, a sua validade é de apenas 60 dias contados da data sua disponibilização nos termos do número seguinte, caducando no final deste prazo.
 
-4 - O código de acesso da declaração de inspeção é, de imediato, entregue pela EIIL à entidade exploradora.
+4 - O código de acesso à declaração de inspeção é, de imediato, entregue pela EIIEL à entidade exploradora.
 
 5 - A menção de deficiências graves ou de deficiências não graves do tipo NG-1 implicam a emissão de nova declaração que não mencione tais deficiências.
+
+> Retificado pelo/a [Declaração de Retificação n.º 33/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/33-2017-108265120), em vigor a partir de 2018-01-01
