@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | REGULAMENTO (UE) N. o 1372/2013 |
 | 2015-01-01 | REGULAMENTO (UE) N. o 1368/2014 |
 | 2017-04-11 | REGULAMENTO (UE) 2017/492 DA COMISSÃO de 21 de março de 2017 |
+| 2018-01-01 | leis-portugal (ato por identificar) |
