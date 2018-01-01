@@ -36,10 +36,12 @@ p) Se podem ser concedidos empréstimos aos participantes e sob que forma;
 
 q) Condições em que as entidades gestoras e os associados se reservam o direito de modificar as cláusulas acordadas;
 
-r) Causas de extinção do fundo, sem prejuízo do disposto no artigo 30.º
+r) Causas de extinção do fundo ou de uma quota-parte deste, sem prejuízo do disposto no artigo 30.º;
 
 s) Regras de designação e representação dos associados, participantes e beneficiários na comissão de acompanhamento e funções da comissão;
 
 t) Menção expressa de que o plano de pensões resulta de instrumento de regulamentação coletiva de trabalho, se aplicável.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

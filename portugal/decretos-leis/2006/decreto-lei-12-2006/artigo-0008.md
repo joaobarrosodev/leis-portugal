@@ -16,12 +16,18 @@ b) Tenha sido apresentado à entidade gestora um pedido formulado por escrito pe
 
 6 - Sem prejuízo da possibilidade de remição da pensão em capital, as pensões resultantes de planos de pensões de contribuição definida são garantidas através de um seguro celebrado em nome e por conta do beneficiário.
 
-7 - As pensões referidas no número anterior podem ser pagas directamente pelo fundo se os associados assumirem o pagamento de eventuais contribuições extraordinárias para garantia da manutenção do seu valor e se forem cumpridos os requisitos de ordem prudencial que para o efeito sejam estabelecidos em norma regulamentar do Instituto de Seguros de Portugal.
+7 - As pensões referidas no número anterior podem ser pagas diretamente pelo fundo de pensões, nos termos previstos em norma regulamentar da ASF, nos casos em que:
+
+a) Os associados assumam o pagamento de eventuais contribuições extraordinárias para garantia da manutenção do seu valor; ou
+
+b) O pagamento de cada pensão seja assegurado até ao limite da capacidade financeira da conta individual do beneficiário, obtido o acordo prévio do mesmo.
 
 8 - No caso de planos de pensões de contribuição definida em que a entidade gestora não assume o risco de investimento, o participante pode adiar o reembolso ou o recebimento do benefício, nas formas previstas no presente artigo, por um período máximo de dois anos a contar do momento em que se verifica a contingência que confere o direito aos mesmos, mediante comunicação escrita dirigida à entidade gestora, em suporte de papel ou outro suporte duradouro.
 
 9 - No caso previsto no número anterior, o montante a que o participante tem direito permanece no fundo de pensões, mantendo-se as condições do plano de pensões que vigorem à data em que o participante exerce o direito ao adiamento do reembolso ou recebimento do benefício.
 
 10 - As pensões previstas no n.º 6 têm natureza vitalícia, exceto tratando-se de pensões por orfandade, por pré-reforma, ou de pensões que preencham as condições fixadas pela ASF em norma regulamentar
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
