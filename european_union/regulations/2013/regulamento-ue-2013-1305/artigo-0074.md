@@ -2,7 +2,7 @@
 
 O comité de acompanhamento certifica-se do desempenho do programa de desenvolvimento rural e da eficácia da sua execução. Para o efeito, além das funções referidas no artigo 49.º do Regulamento (UE) n.º 1303/2013, o comité de acompanhamento:
 
-a) É consultado e emite um parecer, no prazo de quatro meses a contar da decisão de aprovação do programa, sobre os critérios de seleção das operações a financiar, que são revistos de acordo com as necessidades da programação;
+a) É consultado e emite um parecer, antes da publicação do convite à apresentação de propostas pertinente, sobre os critérios de seleção das operações a financiar, que são revistos de acordo com as necessidades da programação;
 
 b) Examina as atividades e as realizações ligadas aos progressos registados na execução do plano de avaliação do programa;
 

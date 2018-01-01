@@ -32,7 +32,7 @@ h) Um plano de financiamento que compreende:
 
 i) um quadro que indica, em conformidade com o artigo 58.º, n.º 4, a contribuição total do FEADER prevista para cada ano. Se for caso disso, este quadro indica também, separadamente, as dotações destinadas às regiões menos desenvolvidas e os fundos transferidos para o FEADER em aplicação do artigo 7.º, n.º 2, do Regulamento (UE) n.º 1307/2013. A contribuição anual do FEADER prevista é compatível com o quadro financeiro plurianual;
 
-ii) um quadro que especifica, para cada medida, para cada tipo de operação que beneficia de uma taxa de contribuição específica do FEADER e para assistência técnica, a contribuição total prevista da União e a taxa de contribuição do FEADER aplicável. Se for caso disso, este quadro indica também, separadamente, a taxa de contribuição do FEADER prevista para as regiões menos desenvolvidas e para outras regiões;
+ii) um quadro que especifica, para cada medida, para cada tipo de operação que beneficia de uma taxa de contribuição específica do Feader, para o tipo de operação referida no artigo 37.º, n.º 1, e no artigo 39.º-A, e para assistência técnica, a contribuição total prevista da União e a taxa de contribuição do Feader aplicável. Se for caso disso, este quadro indica também, separadamente, a taxa de contribuição do Feader para as regiões menos desenvolvidas e para outras regiões;
 
 i) Um plano dos indicadores, discriminados por domínios, que compreende os objetivos referidos no artigo 8.º, n.º 1, alínea c), e os resultados e as despesas previstas para cada medida de desenvolvimento rural escolhida em relação a um domínio correspondente;
 

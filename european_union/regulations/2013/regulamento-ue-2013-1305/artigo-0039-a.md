@@ -1,0 +1,5 @@
+###### Artigo 39.º-A — Instrumento de estabilização dos rendimentos para os agricultores de um setor específico
+
+1. O apoio previsto no artigo 36.º, n.º 1, alínea d), só é concedido, em casos devidamente justificados, se a diminuição do rendimento exceder um limiar de pelo menos 20 % do rendimento anual médio do agricultor nos três anos anteriores ou do seu valor médio em três dos cinco anos anteriores, excluindo o valor mais alto e o valor mais baixo. Podem ser utilizados índices para calcular a perda anual de rendimento do agricultor. Para efeitos do artigo 36.º, n.º 1, alínea d), entende-se por «rendimento» a soma das receitas que o agricultor obtém do mercado, incluindo todas as formas de apoio público e deduzidos os custos dos fatores de produção. Os pagamentos efetuados aos agricultores pelo fundo mutualista compensam menos de 70 % da perda de rendimento do produtor durante o ano em que este se tenha tornado elegível para beneficiar dessa ajuda.
+
+2. O artigo 39.º, n.^os^ 2 a 5, aplica-se para efeitos de apoio ao abrigo do artigo 36.º, n.º 1, alínea d).

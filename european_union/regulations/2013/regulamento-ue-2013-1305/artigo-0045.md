@@ -18,6 +18,8 @@ e) Aos custos da elaboração de planos de gestão florestal ou de instrumentos 
 
 4. Os beneficiários de apoio ligado ao investimento podem solicitar aos organismos pagadores competentes o pagamento de um adiantamento de, no máximo, 50 % da ajuda pública ligada ao investimento, se essa possibilidade for prevista no programa de desenvolvimento rural.
 
-5. Os fundos de maneio acessórios e ligados a novo investimento no setor agrícola ou florestal que recebe apoio do FEADER através de um instrumento financeiro estabelecido nos termos do artigo 37.º do Regulamento (UE) n.º 1303/2013 podem constituir despesas elegíveis. Essas despesas elegíveis não devem exceder 30 % do montante total das despesas elegíveis para o investimento. O pedido correspondente deve ser devidamente fundamentado.
+5. Se o apoio for prestado através de um instrumento financeiro estabelecido nos termos do artigo 37.º do Regulamento (UE) n.º 1303/2013, os fundos de maneio podem constituir despesas elegíveis. Essas despesas elegíveis não podem exceder 200 000 EUR ou 30 % do montante total das despesas elegíveis para o investimento, consoante o que for mais elevado.
 
 6. A fim de atender às características específicas de determinados tipos de investimentos, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 83.º, que estabeleçam as condições em que outros custos relacionados com os contratos de locação financeira, equipamentos em segunda mão podem ser considerados despesas elegíveis, e que especifiquem os tipos de infraestruturas de energias renováveis elegíveis para apoio.
+
+7. Os n.^os^ 1, 2 e 3 não se aplicam caso o apoio seja concedido sob a forma de instrumentos financeiros.

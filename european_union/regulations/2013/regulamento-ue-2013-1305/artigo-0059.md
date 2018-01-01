@@ -28,9 +28,11 @@ d) A taxa de contribuição aplicável à medida em causa aumentada em 10 pontos
 
 e) De 100 % para as operações financiadas pelos fundos transferidos para o FEADER em aplicação do artigo 136.º-A, n.º 1, do Regulamento (CE) n.º 73/2009 e do artigo 7.º, n.º 2, e do artigo 14.º, n.º 1, do Regulamento (UE) n.º 1307/2013;
 
-f) 100 % para um montante de 100 milhões EUR, a preços de 2011, atribuído à Irlanda, para um montante de 500 milhões EUR, a preços de 2011, atribuído a Portugal, e para um montante de 7 milhões EUR, a preços de 2011, atribuído a Chipre, na condição de que esses Estados-Membros estejam a receber assistência financeira na aceção dos artigos 136.º e 143.º do TFUE em 1 de janeiro de 2014 ou, após essa data, até 2016, ano em que a aplicação desta disposição deve ser reavaliada;
+f) De 100 % para um montante de 100 milhões de EUR, a preços de 2011, atribuído à Irlanda, para um montante de 500 milhões de EUR, a preços de 2011, atribuído a Portugal, e para um montante de 7 milhões de EUR, a preços de 2011, atribuído a Chipre;
 
-g) Em relação aos Estados-Membros que estejam a receber em 1 de janeiro de 2014 ou posteriormente assistência financeira ao abrigo dos artigos 136.º e 143.º do TFUE, a taxa de contribuição do FEADER resultante da aplicação do artigo 24.º, n.º 1, do Regulamento (UE) n.º 1303/2013 pode ser aumentada num máximo de 10 pontos percentuais adicionais, até um total máximo de 95 % das despesas a pagar por esses Estados-Membros nos primeiros dois anos da aplicação do programa de desenvolvimento rural. A taxa de contribuição do FEADER que seria aplicável sem esta derrogação deve, no entanto, ser respeitada para as despesas públicas totais incorridas durante o período de programação.
+g) Em relação aos Estados-Membros que estejam a receber em 1 de janeiro de 2014 ou posteriormente assistência financeira ao abrigo dos artigos 136.º e 143.º do TFUE, a taxa de contribuição do FEADER resultante da aplicação do artigo 24.º, n.º 1, do Regulamento (UE) n.º 1303/2013 pode ser aumentada num máximo de 10 pontos percentuais adicionais, até um total máximo de 95 % das despesas a pagar por esses Estados-Membros nos primeiros dois anos da aplicação do programa de desenvolvimento rural. A taxa de contribuição do FEADER que seria aplicável sem esta derrogação deve, no entanto, ser respeitada para as despesas públicas totais incorridas durante o período de programação;
+
+h) Igual à taxa de contribuição referida no artigo 39.º-A, n.º 13, do Regulamento (UE) n.º 1303/2013 para o instrumento financeiro referido no artigo 38.º, n.º 1, alínea c), desse regulamento.
 
 5. Pelo menos 5 % e, no caso da Croácia, 2,5 % do montante total da contribuição do FEADER para o programa de desenvolvimento rural são reservados para a LEADER.
 

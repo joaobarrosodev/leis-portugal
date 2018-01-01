@@ -8,11 +8,13 @@ b) Promover a criação de serviços de gestão agrícola, de substituição na 
 
 c) Promover a formação de conselheiros.
 
-2. Os beneficiários do apoio previsto no n.º 1, alíneas a) e c), são os prestadores dos serviços de aconselhamento ou de formação. O apoio previsto no n.º 1, alínea b), é concedido à autoridade ou organismo selecionado para criar os serviços de gestão agrícola, de substituição na exploração e de aconselhamento agrícola ou florestal.
+2. Os beneficiários do apoio previsto nos termos do n.º 1, alíneas a) e c), são os prestadores dos serviços de aconselhamento ou de formação, ou a autoridade de gestão. Caso o beneficiário seja a autoridade de gestão, o prestador de serviços de aconselhamento ou de formação é selecionado por um organismo funcionalmente independente da autoridade de gestão. O apoio previsto no n.º 1, alínea b), é concedido à autoridade ou ao organismo selecionados para criar os serviços de gestão agrícola, de substituição na exploração e de aconselhamento agrícola ou florestal.
 
-3. As autoridades ou organismos selecionados para fornecer serviços de aconselhamento devem dispor dos recursos adequados, em termos de pessoal qualificado e com formação regular, bem como de experiência e fiabilidade no que respeita aos domínios em que se propõem intervir. Os beneficiários desta medida são escolhidos na sequência de convite à apresentação de propostas. O procedimento de seleção é regido pela direito dos contratos públicos e é aberto tanto aos organismos públicos como aos privados. O procedimento deve ser objetivo e excluir os candidatos que apresentem conflitos de interesses.
+3. As autoridades ou organismos selecionados para fornecer serviços de aconselhamento dispõem dos recursos adequados, em termos de pessoal qualificado e com formação regular, e de experiência e fiabilidade no que respeita aos domínios em que prestam aconselhamento. No âmbito desta medida, os prestadores de serviços são escolhidos na sequência de um processo de seleção aberto aos organismos públicos e aos organismos privados. Esse processo de seleção é objetivo e exclui os candidatos com conflitos de interesses.
 
 Ao prestarem aconselhamento, os serviços de aconselhamento devem respeitar as obrigações de confidencialidade referidas no artigo 13.º, n.º 2, do Regulamento (UE) n.º 1306/2013.
+
+3-A. Para efeitos do presente artigo, e nos termos do artigo 65.º, n.º 1, os Estados-Membros efetuam todas as verificações a nível do prestador de serviços de aconselhamento ou de formação.
 
 4. O aconselhamento aos diversos agricultores, aos jovens agricultores tal como definidos no presente regulamento, e a outros gestores de terras está associado a, pelo menos, uma das prioridades da União em matéria de desenvolvimento rural e abrange, no mínimo, um dos seguintes elementos:
 

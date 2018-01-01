@@ -1,16 +1,16 @@
 ###### Artigo 16.º — Regimes de qualidade para os produtos agrícolas e os géneros alimentícios
 
-1. O apoio concedido no âmbito desta medida abrange os agricultores e agrupamentos de agricultores que participam pela primeira vez em:
+1. O apoio concedido ao abrigo desta medida abrange os agricultores e os agrupamentos de agricultores que participam pela primeira vez, ou que participaram nos cinco anos precedentes, em:
 
 a) Regimes de qualidade criados ao abrigo dos seguintes regulamentos e disposições:
 
-i) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/9c2cb2d1-9b5d-4a01-acc3-ebf94c980289.0015.02/DOC_1#E0004));
+i) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0004));
 
-ii) Regulamento (CE) n.º 834/2007 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/9c2cb2d1-9b5d-4a01-acc3-ebf94c980289.0015.02/DOC_1#E0005));
+ii) Regulamento (CE) n.º 834/2007 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0005));
 
-iii) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/9c2cb2d1-9b5d-4a01-acc3-ebf94c980289.0015.02/DOC_1#E0006));
+iii) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0006));
 
-iv) Regulamento (CE) n.º 1601/91 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/9c2cb2d1-9b5d-4a01-acc3-ebf94c980289.0015.02/DOC_1#E0007));
+iv) Regulamento (CE) n.º 1601/91 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0007));
 
 v) Parte II, Título II, Capítulo I, Secção 2, do Regulamento (UE) n.º 1308/2013, no que diz respeito aos produtos vitivinícolas;
 
@@ -32,13 +32,15 @@ iv) O regime é transparente e assegura total rastreabilidade dos produtos; ou
 
 c) Regimes voluntários de certificação dos produtos agrícolas que os Estados-Membros reconheçam como cumprindo as orientações da União sobre as melhores práticas para o funcionamento dos regimes voluntários de certificação dos produtos agrícolas e géneros alimentícios.
 
-2. O apoio concedido a título desta medida pode cobrir também os custos decorrentes das ações de informação e promoção desenvolvidas no mercado interno por agrupamentos de produtores relativamente a produtos abrangidos por um regime de qualidade que beneficie de apoio ao abrigo do n.º 1.
+2. O apoio concedido ao abrigo desta medida pode abranger também os custos decorrentes das ações de informação e promoção realizadas por agrupamentos de produtores relativamente a produtos abrangidos por um regime de qualidade que beneficie de apoio ao abrigo do n.º 1 do presente artigo. Em derrogação do artigo 70.º, n.º 3, do Regulamento (UE) n.º 1303/2013, essas ações só podem ser realizadas no mercado interno.
 
-3. O apoio prestado a título do n.º 1 é concedido sob a forma de incentivo financeiro anual, cujo nível é determinado em função do nível dos custos fixos decorrentes da participação em regimes que beneficiem de apoio, por um período máximo de cinco anos.
+3. O apoio previsto no n.º 1 é concedido sob a forma de um incentivo financeiro anual, cujo nível é determinado em função do nível dos custos fixos decorrentes da participação em regimes que beneficiem de apoio, por um período máximo de cinco anos.
 
-Para efeitos do disposto no presente número, entende-se por "custos fixos" as despesas de participação num regime de qualidade que beneficie de apoio e a contribuição anual para participar nesse regime, incluindo, se for caso disso, as despesas de verificação do cumprimento do caderno de especificações do sistema.
+Em caso de uma primeira participação antes da apresentação do pedido de apoio ao abrigo do n.º 1, da duração máxima de cinco anos é deduzido o número de anos decorridos entre a primeira participação num regime de qualidade e a data do pedido de apoio.
 
-Para efeitos do presente artigo, entende-se por "agricultor" o agricultor ativo na aceção do artigo 9.º do Regulamento (UE) n.º 1307/2013.
+Para efeitos do presente número, entende-se por «custos fixos» as despesas de participação num regime de qualidade que beneficie de apoio e a contribuição anual para participar nesse regime, incluindo, se for caso disso, as despesas de verificação do cumprimento do caderno de especificações do regime.
+
+Para efeitos do presente artigo, entende-se por «agricultor» um agricultor ativo na aceção do artigo 9.º do Regulamento (UE) n.º 1307/2013, tal como aplicável no Estado-Membro em causa.
 
 4. O apoio é limitado às taxas de apoio e montantes máximos fixados no Anexo II.
 

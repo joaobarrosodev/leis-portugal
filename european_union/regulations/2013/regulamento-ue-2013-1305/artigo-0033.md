@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Bem-estar dos animais
 
-1. Os pagamentos relacionados com o bem-estar dos animais no âmbito desta medida são concedidos aos agricultores que se comprometam, a título voluntário, a realizar operações que consistam num ou mais compromissos em matéria de bem-estar dos animais e sejam agricultores ativos na aceção do artigo 9.º do Regulamento (UE) n.º 1307/2013.
+1. Os pagamentos relacionados com o bem-estar dos animais no âmbito desta medida são concedidos aos agricultores que se comprometam a realizar voluntariamente operações consistentes em um ou mais compromissos em matéria de bem-estar dos animais e que sejam agricultores ativos na aceção do artigo 9.º do Regulamento (UE) n.º 1307/2013, tal como aplicável no Estado-Membro em causa.
 
 2. Os pagamentos relacionados com o bem-estar dos animais abrangem apenas os compromissos que ultrapassem as normas obrigatórias pertinentes estabelecidas nos termos do Título VI, Capítulo I, do Regulamento (UE) n.º 1306/2013 e outros requisitos obrigatórios pertinentes. Estes requisitos são identificados no programa.
 

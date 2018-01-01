@@ -26,13 +26,19 @@ O apoio previsto no n.º 1, alínea c), é concedido a agricultores elegíveis p
 
 3. Qualquer pessoa singular ou coletiva ou grupo de pessoas singulares ou coletivas, seja qual for o estatuto jurídico que o direito nacional confira ao grupo e aos seus membros, pode ser considerada(o) membro do agregado familiar da exploração agrícola, com exceção dos trabalhadores agrícolas. Se uma pessoa coletiva ou um grupo de pessoas coletivas for considerada(o) membro do agregado familiar da exploração agrícola, esse membro deve exercer uma atividade agrícola na exploração à data do pedido de apoio.
 
-4. O apoio previsto no n.º 1, alínea a), está sujeito à apresentação de um plano de atividades. A execução deste último tem início no prazo de nove meses a contar da data da decisão de concessão da ajuda.
+4. O pedido de apoio ao abrigo do n.º 1, alínea a), subalínea i), é apresentado o mais tardar 24 meses após a data da instalação.
 
-Em relação aos jovens agricultores que beneficiem de apoio a título do n.º 1, alínea a), subalínea i), o plano de atividades deve prever que o jovem agricultor está conforme ao disposto no artigo 9.º do Regulamento (UE) n.º 1307/2013, relativamente aos agricultores ativos, no prazo de 18 meses a contar da data da sua instalação.
+O apoio previsto no n.º 1, alínea a), está sujeito à apresentação de um plano de atividades. A execução do plano de atividades tem início no prazo de nove meses a contar da data da decisão de concessão da ajuda. O plano de atividades tem uma duração máxima de cinco anos.
 
-Os Estados-Membros definem os limites máximo e mínimo que garantem às explorações agrícolas a possibilidade de terem acesso ao apoio previsto no n.º 1, alínea a), subalíneas i) e iii). O limite mínimo para o apoio previsto no n.º 1, alínea a), subalínea i), é superior ao limite máximo fixado para o apoio previsto no n.º 1, alínea a), subalínea iii). O apoio é limitado às explorações abrangidas pela definição de micro e pequenas empresas.
+O plano de atividades prevê que o jovem agricultor cumpra o disposto no artigo 9.º do Regulamento (UE) n.º 1307/2013, tal como aplicável no Estado-Membro em causa, no prazo de 18 meses a contar da data da decisão de concessão da ajuda.
 
-5. O apoio previsto no n.º 1, alínea a), é concedido sob a forma de pagamento efetuado em, pelo menos, duas frações num período máximo de cinco anos. As frações podem ser degressivas. O pagamento da última fração, a título do n.º 1, alínea a), subalíneas i) e ii), está sujeito à correta execução do plano de atividades.
+Os Estados-Membros definem a(s) ação(ações) referida(s) no artigo 2.º, n.º 1, alínea s), nos programas de desenvolvimento rural.
+
+Os Estados-Membros fixam o limiar inferior e o limiar superior por beneficiário ou por exploração para permitir o acesso ao apoio previsto no n.º 1, alínea a), subalíneas i) e iii). O limiar inferior do apoio previsto no n.º 1, alínea a), subalínea i), é mais elevado do que o limiar superior do apoio previsto no n.º 1, alínea a), subalínea iii). O apoio é limitado às explorações abrangidas pela definição de micro e pequenas empresas.
+
+4-A. Em derrogação do artigo 37.º, n.º 1, do Regulamento (UE) n.º 1303/2013, o apoio previsto no n.º 1, alínea a), subalínea i), do presente artigo também pode ser concedido sob a forma de instrumentos financeiros, ou como uma combinação de subvenções e de instrumentos financeiros.
+
+5. O apoio previsto no n.º 1, alínea a), é concedido sob a forma de um pagamento efetuado em pelo menos duas frações. As frações podem ser degressivas. O pagamento da última fração, a título do n.º 1, alínea a), subalíneas i) e ii), está sujeito à correta execução do plano de atividades.
 
 6. O montante máximo do apoio previsto no n.º 1, alínea a), é fixado no Anexo II. Os Estados-Membros determinam o montante do apoio a título do n.º 1, alínea a), subalíneas i) e ii), tendo em conta a situação socioeconómica da zona abrangida pelo programa.
 

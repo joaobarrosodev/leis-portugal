@@ -12,7 +12,7 @@ Os beneficiários do apoio são os prestadores de serviços das ações de forma
 
 Os organismos que prestam os serviços de transferência de conhecimentos e de informação devem dispor de capacidades adequadas em termos de qualificações e de formação regular do pessoal para realizar esta tarefa.
 
-4. São elegíveis, no âmbito desta medida, as despesas de organização e realização da transferência de conhecimentos ou das ações de informação. No caso de projetos de demonstração, o apoio pode também cobrir custos de investimento pertinentes. As despesas de deslocação e alojamento e as ajudas de custo dos participantes, bem como os custos de substituição dos agricultores, são também elegíveis. Todos os custos a que se refere o presente número devem ser pagos ao beneficiário.
+4. São elegíveis, no âmbito desta medida, as despesas de organização e realização da transferência de conhecimentos ou das ações de informação. As infraestruturas instaladas devido a uma ação de demonstração podem ser utilizadas após a conclusão da operação. No caso de projetos de demonstração, o apoio pode também cobrir custos de investimento pertinentes. As despesas de deslocação e alojamento e as ajudas de custo dos participantes, bem como os custos de substituição dos agricultores, são também elegíveis. Todos os custos a que se refere o presente número são pagos ao beneficiário.
 
 5. A fim de assegurar que os programas de intercâmbio e as visitas a explorações agrícolas e florestais ficam claramente demarcados de ações similares ao abrigo de outros programas da União, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 83.º, relativamente à duração e ao conteúdo dos programas de intercâmbio e às visitas a explorações agrícolas e florestais.
 

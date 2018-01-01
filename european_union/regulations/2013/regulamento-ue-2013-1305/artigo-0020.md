@@ -19,3 +19,5 @@ g) Os investimentos destinados à relocalização de atividades e à reconversã
 2. O apoio concedido a título desta medida abrange apenas pequenas infraestruturas, conforme definidas por cada Estado-Membro no programa. Contudo, os programas de desenvolvimento rural podem prever derrogações específicas a esta regra para os investimentos em banda larga e em energias renováveis. Nesse caso, devem ser estabelecidos critérios bem definidos que assegurem complementaridade com os apoios concedidos ao abrigo de outros instrumentos da União.
 
 3. Os investimentos referidos no n.º 1 são elegíveis para apoio se as operações em questão forem executadas de acordo com os planos de desenvolvimento dos municípios e aldeias em zonas rurais e dos respetivos serviços básicos – quando tais planos existam – e devem ser coerentes com eventuais estratégias pertinentes de desenvolvimento local.
+
+4. Os n.^os^ 2 e 3 não se aplicam quando o apoio é concedido sob a forma de instrumentos financeiros.

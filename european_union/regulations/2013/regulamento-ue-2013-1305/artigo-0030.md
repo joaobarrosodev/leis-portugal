@@ -2,7 +2,7 @@
 
 1. O apoio no âmbito desta medida é concedido anualmente, por hectare de superfície agrícola ou por hectare de floresta, com vista a compensar os beneficiários pelos custos adicionais e pela perda de rendimentos resultantes das desvantagens decorrentes da aplicação das Diretivas 92/43/CEE e 2009/147/CE e da Diretiva-Quadro da Água nas zonas em questão.
 
-Ao calcular os pagamentos referidos no primeiro parágrafo, os Estados-Membros deduzem o montante necessário para excluir o duplo financiamento das práticas referidas no artigo 43.º do Regulamento (UE) n.º 1307/2013.
+Ao calcular os pagamentos relativos ao apoio referidos no primeiro parágrafo, os Estados-Membros deduzem o montante necessário para excluir o duplo financiamento das práticas referidas no artigo 43.º do Regulamento (UE) n.º 1307/2013. Os Estados-Membros podem calcular a dedução como um montante médio fixo aplicado a todos os beneficiários em causa que executem essas submedidas.
 
 2. O apoio é concedido aos agricultores e aos detentores privados de zonas florestais e às associações de detentores privados de zonas florestais. Em casos devidamente justificados, pode também ser concedido a outros gestores de terras.
 

@@ -8,7 +8,7 @@ b) Os investimentos destinados à recuperação de terras agrícolas e ao restab
 
 2. O apoio é concedido aos agricultores ou a agrupamentos de agricultores. Pode também ser concedido a entidades públicas se for estabelecida uma relação entre os investimentos realizados por essas entidades e o potencial de produção agrícola.
 
-3. O apoio previsto no n.º 1, alínea b), está sujeito ao reconhecimento oficial, pelas autoridades públicas competentes dos Estados-Membros, da ocorrência de uma catástrofe natural e de que esta, ou as medidas adotadas em conformidade com a Diretiva 2000/29/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/9c2cb2d1-9b5d-4a01-acc3-ebf94c980289.0015.02/DOC_1#E0008)) para erradicar ou circunscrever uma doença das plantas ou uma praga, provocaram a destruição de, pelo menos, 30 % do potencial agrícola considerado.
+3. O apoio previsto no n.º 1, alínea b), está sujeito ao reconhecimento oficial, pelas autoridades públicas competentes dos Estados-Membros, da ocorrência de uma catástrofe natural e de que esta, ou as medidas adotadas em conformidade com a Diretiva 2000/29/CE do Conselho ([^8^](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0008)) para erradicar ou circunscrever uma doença das plantas ou uma praga, provocaram a destruição de, pelo menos, 30 % do potencial agrícola considerado.
 
 4. Não é concedido apoio no âmbito desta medida pela perda de rendimentos decorrente da catástrofe natural ou do acontecimento catastrófico.
 
