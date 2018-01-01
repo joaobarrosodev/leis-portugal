@@ -18,7 +18,9 @@
 
 [Artigo 4.º-D — Deveres complementares](artigo-0004-d.md)
 
-[Artigo 5.º — Casos especiais de resolução](artigo-0005.md)
+[Artigo 5.º — Resolução do contrato de depósito à ordem](artigo-0005.md)
+
+[Artigo 5.º-A — Disponibilização de meios de resolução alternativa de litígios](artigo-0005-a.md)
 
 [Artigo 6.º — Protecção de dados](artigo-0006.md)
 

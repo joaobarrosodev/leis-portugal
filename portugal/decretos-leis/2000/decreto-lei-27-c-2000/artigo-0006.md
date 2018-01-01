@@ -12,4 +12,6 @@
 
 6 - O tratamento de dados pessoais previsto no presente diploma fica sujeito ao regime jurídico estabelecido pela Lei da Proteção de Dados Pessoais, aprovada pela Lei n.º 67/98, de 26 de outubro.
 
+> Revogado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 107/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2017-108074436), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 225/2012 - Diário da República n.º 201/2012, Série I de 2012-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/225-2012-192418), em vigor a partir de 2012-10-18

@@ -1,14 +1,18 @@
 ###### Artigo 7.º-A — Deveres de informação
 
-1 -  (Revogado).
+1 - [Revogado].
 
 2 - As instituições de crédito devem:
 
-a) Divulgar publicamente nas suas agências as condições de contratação e manutenção das contas bancárias de depósito à ordem constituídas ao abrigo do presente diploma;
+a) Divulgar publicamente nas suas agências as condições de contratação e manutenção das contas bancárias de depósito à ordem constituídas ao abrigo do presente diploma, indicando expressamente que não é necessária a aquisição de produtos ou serviços adicionais para aceder a uma conta de serviços mínimos;
 
 b) Informar os seus clientes da possibilidade de conversão da actual conta bancária em conta bancária de serviços mínimos bancários ao abrigo do presente diploma, e os respectivos pressupostos daquela conversão, com o primeiro extracto de cada ano.
 
+c) Disponibilizar informação aos seus clientes sobre o procedimento de acesso a meios de resolução alternativa de litígios.
+
 3 - Para os efeitos e termos previstos no presente artigo, o Banco de Portugal deve definir, mediante aviso, qual a informação a ser divulgada e a forma adequada para a sua publicitação.
+
+> Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 107/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2017-108074436), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 66/2015 - Diário da República n.º 129/2015, Série I de 2015-07-06](https://diariodarepublica.pt/dr/detalhe/lei/66-2015-69727377), em vigor a partir de 2015-10-04
 
