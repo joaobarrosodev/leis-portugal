@@ -1,3 +1,5 @@
 ###### Artigo 10.º — Apoio técnico e administrativo
 
-O apoio administrativo aos gabinetes é prestado pela secretaria-geral ou serviços equiparados dos respectivos departamentos governamentais, podendo recorrer-se ao destacamento de funcionários dos quadros respectivos para apoio aos gabinetes.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), publicado em 2012-01-20.

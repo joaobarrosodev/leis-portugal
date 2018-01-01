@@ -1,5 +1,5 @@
 ###### Artigo 5.º — Secretários pessoais
 
-1 - Aos secretários pessoais compete prestar aos membros do Governo o apoio administrativo que lhes for determinado.
+(Revogado.)
 
-2 - O número de secretários pessoais não pode ser superior a quatro nos gabinetes dos ministros, a dois nos gabinetes dos secretários de Estado e a um nos gabinetes dos subsecretários de Estado.
+> Revogado pelo/a [Decreto-Lei n.º 11/2012](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2012-544376), publicado em 2012-01-20.
