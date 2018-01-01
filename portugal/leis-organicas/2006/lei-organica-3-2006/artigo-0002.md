@@ -6,4 +6,6 @@
 
 3 - Nas eleições em que haja círculos uninominais, a lei eleitoral respectiva estabelece mecanismos que assegurem a representação mínima de cada um dos sexos prevista no n.º 1.
 
-4 - Excepciona-se do disposto no n.º 1 a composição das listas para os órgãos das freguesias com 750 ou menos eleitores e para os órgãos dos municípios com 7500 ou menos eleitores.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2017 - Diário da República n.º 84/2017, Série I de 2017-05-02](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2017-106955047), em vigor a partir de 2018-01-01

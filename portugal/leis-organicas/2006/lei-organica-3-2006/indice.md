@@ -17,3 +17,5 @@
 [Artigo 7.º — Redução da subvenção para as campanhas eleitorais](artigo-0007.md)
 
 [Artigo 8.º — Reapreciação](artigo-0008.md)
+
+[Assinatura](assinatura.md)
