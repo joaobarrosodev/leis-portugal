@@ -4,7 +4,7 @@
 
 2 - Os trabalhadores acima referidos transitam para a categoria de técnico de emergência pré-hospitalar, sendo reposicionados em termos remuneratórios de acordo com o disposto no artigo 104.º da Lei n.º 12-A/2008, de 27 de fevereiro, e nos artigos 41.º e 42.º da LTFP.
 
-3 - Sempre que, por aplicação do disposto no n.º 2 do artigo 104.º da Lei n.º 12-A/2008, de 27 de fevereiro, a remuneração base a que atualmente têm direito seja inferior à 1.ª posição remuneratória da categoria para a qual transitam, os trabalhadores são reposicionados na posição remuneratória, automaticamente criada, de nível remuneratório inferior à 1.ª posição da categoria para a qual transitam, de montante pecuniário correspondente à remuneração base a que atualmente têm direito.
+3 - (Revogado).
 
 4 - Nos casos em que os trabalhadores referidos no artigo anterior devam obter aprovação em curso de formação, para efeitos de transição, deve o INEM, I. P., ministrá-la no prazo máximo de 18 meses.
 
@@ -13,3 +13,5 @@
 6 - Da lista nominativa a que se refere o número anterior consta, relativamente a cada trabalhador, entre outros elementos, a referência à modalidade de constituição do vínculo de emprego público, categoria, conteúdo funcional, posição remuneratória e nível remuneratório.
 
 7 - Os pontos obtidos no âmbito do processo da avaliação do desempenho anterior ao processo de transição para a carreira especial TEPH relevam nesta carreira para efeitos de alteração da posição remuneratória.
+
+> Alterado pelo/a Artigo 43.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
