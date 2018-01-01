@@ -16,13 +16,15 @@ d) A legislação ou a prática administrativa não permita o acesso e a troca e
 
 4 - As alterações que sejam introduzidas na lista a que se refere o n.º 1, nomeadamente em consequência de pedidos nos termos do número anterior, apenas produzem efeitos para o futuro.
 
-5 - São, igualmente, considerados países, territórios ou regiões com regime claramente mais favorável aqueles que, ainda que não constem da lista referida no n.º 1 deste artigo, não disponham de um imposto de natureza idêntica ou similar ao IRC ou, existindo, a taxa aplicável seja inferior a 60 % da taxa de imposto prevista no n.º 1 do artigo 87.º do Código do IRC, sempre que, cumulativamente:
+5 - São, igualmente, considerados países ou jurisdições com regime claramente mais favorável aqueles que, ainda que não constem da lista referida no n.º 1 deste artigo, não disponham de um imposto de natureza idêntica ou similar ao IRC ou, existindo, a taxa aplicável seja inferior a 60 % da taxa de imposto prevista no n.º 1 do artigo 87.º do Código do IRC, sempre que, cumulativamente:
 
-a) Os códigos e leis tributárias o refiram expressamente;
+a) Seja feita remissão expressa nos códigos e leis tributárias para este número do presente artigo;
 
-b) Existam relações especiais, nos termos do n.º 4 do artigo 63.º do Código do IRC, entre pessoas ou entidades aí residentes e residentes em território português.
+b) Existam relações especiais, nos termos das alíneas a) a g) do n.º 4 do artigo 63.º do Código do IRC, entre as pessoas ou entidades envolvidas nas operações subjacentes às normas referidas na alínea anterior.
 
-6 - O disposto no n.º 5 não é aplicável quando os países, territórios ou regiões correspondam a Estado membro da União Europeia ou a Estado membro do Espaço Económico Europeu, neste último caso desde que esse Estado esteja vinculado a cooperação administrativa no domínio da fiscalidade equivalente à estabelecida no âmbito da União Europeia.
+6 - O disposto no n.º 5 não é aplicável a Estados-Membros da União Europeia ou a Estados-Membros do Espaço Económico Europeu, neste último caso desde que esse Estado esteja vinculado a cooperação administrativa no domínio da fiscalidade equivalente à estabelecida no âmbito da União Europeia.
+
+> Alterado pelo/a Artigo 268.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 91/2017 - Diário da República n.º 161/2017, Série I de 2017-08-22](https://diariodarepublica.pt/dr/detalhe/lei/91-2017-108030504), em vigor a partir de 2017-08-23
 

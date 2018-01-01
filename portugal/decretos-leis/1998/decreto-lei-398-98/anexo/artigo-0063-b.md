@@ -18,6 +18,8 @@ g) Quando se verifique a existência comprovada de dívidas à administração f
 
 h) Quando se trate de informações solicitadas nos termos de acordos ou convenções internacionais em matéria fiscal a que o Estado português esteja vinculado.
 
+i) Constitui também fundamento da derrogação do sigilo bancário, em sede de procedimento administrativo de inspeção tributária, a comunicação de operações suspeitas, remetidas à Autoridade Tributária e Aduaneira, pelo Departamento Central de Investigação e Ação Penal da Procuradoria-Geral da República (DCIAP) e pela Unidade de Informação Financeira (UIF), no âmbito da legislação relativa à prevenção e repressão do branqueamento de capitais e financiamento do terrorismo.
+
 2 - A administração tributária tem, ainda, o poder de aceder diretamente aos documentos bancários e aos documentos emitidos por outras entidades financeiras previstas como tal no artigo 3.º da Lei n.º 25/2008, de 5 de junho, nas situações de recusa da sua exibição ou de autorização para a sua consulta, quando se trate de familiares ou terceiros que se encontrem numa relação especial com o contribuinte.
 
 3 - (Revogado.)
@@ -41,6 +43,8 @@ h) Quando se trate de informações solicitadas nos termos de acordos ou conven�
 12 - A administração tributária presta ao ministério da tutela informação anual de caráter estatístico sobre os processos em que ocorreu o levantamento do sigilo bancário e do sigilo previsto no Regime Jurídico do Contrato de Seguro, a qual é remetida à Assembleia da República com a apresentação do relatório detalhado sobre a evolução do combate à fraude e à evasão fiscais, previsto no artigo 64.º-B.
 
 13 - Nos casos abrangidos pela alínea h) do n.º 1, não há lugar a notificação dos interessados nem a audição prévia do familiar ou terceiro quando o pedido de informações tenha caráter urgente ou essa audição ou notificação possa prejudicar as investigações em curso no Estado ou jurisdição requerente das informações e tal seja expressamente solicitado por este Estado ou jurisdição.
+
+> Alterado pelo/a Artigo 268.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 220.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

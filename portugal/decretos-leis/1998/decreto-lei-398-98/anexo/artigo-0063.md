@@ -18,7 +18,7 @@ f) Utilizar as suas instalações quando a utilização for necessária ao exerc
 
 3 - Sem prejuízo do número anterior, o acesso à informação protegida pelo sigilo bancário e pelo sigilo previsto no Regime Jurídico do Contrato de Seguro faz-se nos termos previstos nos artigos 63.º-A, 63.º-B e 63.º-C.
 
-4 - O procedimento da inspecção e os deveres de cooperação são os adequados e proporcionais aos objectivos a prosseguir, só podendo haver mais de um procedimento externo de fiscalização respeitante ao mesmo sujeito passivo ou obrigado tributário, imposto e período de tributação mediante decisão, fundamentada com base em factos novos, do dirigente máximo do serviço, salvo se a fiscalização visar apenas a confirmação dos pressupostos de direitos que o contribuinte invoque perante a administração tributária e sem prejuízo do apuramento da situação tributária do sujeito passivo por meio de inspecção ou inspecções dirigidas a terceiros com quem mantenha relações económicas.
+4 - O procedimento da inspeção e os deveres de cooperação são os adequados e proporcionais aos objetivos a prosseguir, só podendo haver mais de um procedimento externo de fiscalização respeitante ao mesmo sujeito passivo ou obrigado tributário, imposto e período de tributação mediante decisão, fundamentada com base em factos novos, do dirigente máximo do serviço, salvo se o procedimento visar apenas a consulta, recolha de documentos ou elementos ou a confirmação dos pressupostos de direitos que o contribuinte invoque perante a administração tributária e sem prejuízo do apuramento da situação tributária do sujeito passivo por meio de inspeção ou inspeções dirigidas a terceiros com quem mantenha relações económicas.
 
 5 - A falta de cooperação na realização das diligências previstas no n.º 1 só será legítima quando as mesmas impliquem:
 
@@ -39,6 +39,8 @@ a) Nos casos de acesso directo, cópia da decisão fundamentada proferida pelo d
 b) Nos casos de acesso directo com audição prévia obrigatória do sujeito passivo ou de familiares ou terceiros que se encontrem numa relação especial com o contribuinte, prevista no n.º 5 do artigo 63.º-B, cópia da decisão fundamentada proferida pelo director-geral dos Impostos ou pelo director-geral das Alfândegas e dos Impostos Especiais sobre o Consumo e cópia da notificação dirigida para o efeito de assegurar a referida audição prévia.
 
 8 - As instituições de crédito, sociedades financeiras e demais entidades devem cumprir as obrigações relativas ao acesso a elementos cobertos pelo sigilo a que estejam vinculadas no prazo de 10 dias úteis.
+
+> Alterado pelo/a Artigo 268.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 220.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
