@@ -2,12 +2,16 @@
 
 1 - A AM compreende os seguintes órgãos:
 
-a) A Assembleia dos Académicos;
+a) Presidente de Honra;
 
-b) O Presidente;
+b) A Assembleia dos Académicos;
 
-c) O Conselho Académico;
+c) O Presidente;
 
-d) A Assembleia Cultural.
+d) O Conselho Académico;
+
+e) A Assembleia Cultural.
 
 2 - A estrutura e o funcionamento dos serviços da AM são definidos no respetivo regulamento interno.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 10/2017 - Diário da República n.º 240/2017, Série I de 2017-12-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/10-2017-114358691), em vigor a partir de 2018-01-01

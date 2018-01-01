@@ -490,6 +490,8 @@
 
 [Artigo 14.º — Órgãos e serviços](anexo-ii/artigo-0014.md)
 
+[Artigo 14.º-A — Presidente de Honra](anexo-ii/artigo-0014-a.md)
+
 [Artigo 15.º — Assembleia dos Académicos](anexo-ii/artigo-0015.md)
 
 [Artigo 16.º — Presidente](anexo-ii/artigo-0016.md)

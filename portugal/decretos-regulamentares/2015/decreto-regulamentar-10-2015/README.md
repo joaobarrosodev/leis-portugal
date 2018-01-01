@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-07-31 | Decreto Regulamentar n.º 10/2015 |
 | 2016-05-25 | Decreto Regulamentar n.º 1/2016 |
+| 2018-01-01 | Decreto Regulamentar n.º 10/2017 |
