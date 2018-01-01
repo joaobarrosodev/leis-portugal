@@ -266,10 +266,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0001)) Diretiva 2003/48/CE do Conselho, de 3 de junho de 2003, relativa à tributação dos rendimentos da poupança sob a forma de juros (JO L 157 de 26.6.2003, p. 38).
+> ([^1^](http://publications.europa.eu/resource/cellar/968594b7-d920-45d3-a66b-889b589c408e.0015.02/DOC_1#src.E0001)) Diretiva 2003/48/CE do Conselho, de 3 de junho de 2003, relativa à tributação dos rendimentos da poupança sob a forma de juros (JO L 157 de 26.6.2003, p. 38).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0002)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^2^](http://publications.europa.eu/resource/cellar/968594b7-d920-45d3-a66b-889b589c408e.0015.02/DOC_1#src.E0002)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0003)) JO L 84 de 31.3.2010, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/968594b7-d920-45d3-a66b-889b589c408e.0015.02/DOC_1#src.E0003)) JO L 84 de 31.3.2010, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0c401604-c32e-4cad-9940-0d8a031115f5.0015.03/DOC_1#src.E0004)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^4^](http://publications.europa.eu/resource/cellar/968594b7-d920-45d3-a66b-889b589c408e.0015.02/DOC_1#src.E0004)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/968594b7-d920-45d3-a66b-889b589c408e.0015.02/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
