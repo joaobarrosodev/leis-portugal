@@ -16,4 +16,14 @@ f) Quaisquer outras informações e documentos solicitados para o acompanhamento
 
 2 - A violação do dever de informação previsto no n.º 1 implica a dissolução dos respetivos órgãos da empresa local, constituindo-se os seus titulares, na medida da culpa, na obrigação de indemnizar as entidades públicas participantes pelos prejuízos causados pela retenção prevista nos n.os 2 e seguintes do artigo 44.º
 
+3 - As empresas locais enviam à Direção-Geral das Autarquias Locais, anualmente e nos termos por esta definidos, através de aplicação disponibilizada para o efeito:
+
+a) Os documentos referidos no n.º 1;
+
+b) A informação relativa aos artigos 32.º, 37.º, 40.º e 41.º;
+
+c) Os elementos a que se referem as alíneas a) e b) do n.º 5 do artigo 25.º do Decreto-Lei n.º 133/2013, de 3 de outubro, alterado pelas Leis n.os 75-A/2014, de 30 de setembro, e 42/2016, de 28 de dezembro.
+
+> Alterado pelo/a Artigo 300.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2015 - Diário da República n.º 137/2015, Série I de 2015-07-16](https://diariodarepublica.pt/dr/detalhe/lei/69-2015-69820476), em vigor a partir de 2015-07-17

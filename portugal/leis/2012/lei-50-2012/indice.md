@@ -76,6 +76,8 @@
 
 [Artigo 31.º — Princípios de gestão](artigo-0031.md)
 
+[Artigo 31.º-A — Contabilidade das empresas locais](artigo-0031-a.md)
+
 [Artigo 32.º — Viabilidade económico-financeira e racionalidade económica](artigo-0032.md)
 
 [Artigo 33.º — Parceiros privados](artigo-0033.md)
