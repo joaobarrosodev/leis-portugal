@@ -34,12 +34,14 @@ podem decidir utilizar mais de 13 % do limite máximo nacional anual fixado no A
 
 5. Em derrogação das percentagens fixadas nos n.ºs 1 a 4, os Estados-Membros podem optar por utilizar até 3 milhões EUR por ano para financiamento de apoio associado.
 
-6. Os Estados-Membros podem rever, até 1 de agosto de 2016, a sua decisão tomada ao abrigo dos n.ºs 1 a 4 e decidir, com efeitos a partir de 2017:
+6. Os Estados-Membros podem rever, até 1 de agosto de qualquer ano, a decisão que tomaram ao abrigo do presente capítulo e decidir, com efeitos a partir do ano seguinte:
 
-a) Manter inalterada, aumentar ou diminuir a percentagem fixada ao abrigo dos n.ºs 1, 2 e 3, dentro dos limites aí estabelecidos se for caso disso, ou manter inalterada ou diminuir a percentagem fixada ao abrigo do n.º 4;
+a) Manter inalterada, aumentar ou diminuir a percentagem fixada ao abrigo dos n.^os^ 1, 2 e 3, dentro dos limites neles estabelecidos, se for caso disso, ou manter inalterada ou diminuir a percentagem fixada ao abrigo do n.º 4;
 
-b) Modificar as condições para a concessão do apoio;
+b) Alterar as condições de concessão do apoio;
 
 c) Cessar a concessão do apoio ao abrigo do presente capítulo.
+
+Os Estados-Membros notificam a Comissão dessas decisões até à data referida no primeiro parágrafo.
 
 7. Com base na decisão tomada por cada Estado-Membro ao abrigo dos n.ºs 1 a 6 do presente artigo, a Comissão adota anualmente atos de execução que fixam os limites máximos correspondentes para o apoio associado. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 71.º, n.º 2.

@@ -4,13 +4,13 @@
 
 Se as terras aráveis de um agricultor tiverem uma área superior a 30 hectares e não forem totalmente dedicadas a culturas sob água durante uma parte significativa do ano, ou durante uma parte significativa do ciclo da cultura, deve haver pelo menos três culturas diferentes nessas terras aráveis. A cultura principal não deve ocupar mais de 75 % das terras aráveis e as duas culturas principais não devem ocupar, juntas, mais de 95 % das terras aráveis.
 
-2. Sem prejuízo do número de culturas exigido ao abrigo do n.º 1, os limiares máximos neles estabelecidos não se aplicam às explorações se a erva ou outras forrageiras herbáceas ou as terras em pousio ocuparem mais de 75 % das terras aráveis. Nesse caso, a cultura principal na superfície arável remanescente não deve ocupar mais de 75 % desta superfície arável remanescente, a não ser que esta mesma superfície remanescente seja ocupada por erva ou outras forrageiras herbáceas ou por terras em pousio.
+2. Sem prejuízo do número de culturas exigido nos termos do n.º 1, os limiares máximos nele fixados não se aplicam às explorações se a erva ou outras forrageiras herbáceas, ou as terras em pousio ou dedicadas a culturas sob água durante uma parte significativa do ano ou uma parte significativa do ciclo de cultivo, ocuparem mais de 75 % das terras aráveis. Nesse caso, a cultura principal na superfície arável remanescente não pode ocupar mais de 75 % desta superfície, a não ser que esta mesma superfície remanescente seja ocupada por erva ou por outras forrageiras herbáceas, ou por terras em pousio.
 
 3. Os n.ºs 1 e 2 não se aplicam às explorações:
 
-a) Em que mais de 75 % das terras aráveis sejam utilizados para a produção de erva ou outras forrageiras herbáceas, sejam terras em pousio ou sejam objeto de uma combinação destas utilizações, desde que a superfície arável não abrangida por estas utilizações não ultrapasse 30 hectares;
+a) Em que mais de 75 % das terras aráveis sejam utilizados para a produção de erva ou de outras forrageiras herbáceas, ou para a cultura de leguminosas, sejam terras em pousio ou sejam objeto de uma combinação dessas utilizações;
 
-b) Em que mais de 75 % da superfície agrícola elegível sejam prados permanentes, sejam utilizados para a produção de erva ou outras forrageiras herbáceas ou para culturas sob água durante uma parte significativa do ano ou durante uma parte significativa do ciclo de cultivo, ou sejam objeto de uma combinação destas utilizações, desde que a superfície arável não abrangida por estas utilizações não ultrapasse 30 hectares;
+b) Em que mais de 75 % da superfície agrícola elegível sejam prados permanentes, sejam utilizados para a produção de erva ou de outras forrageiras herbáceas, ou para culturas sob água durante uma parte significativa do ano ou durante uma parte significativa do ciclo de cultivo, ou sejam objeto de uma combinação dessas utilizações;
 
 c) Em que mais de 50 % das superfícies ocupadas por terras aráveis declaradas não tenham sido declarados pelo agricultor no seu pedido de ajuda do ano anterior caso se conclua, mediante comparação dos dados geoespaciais, que todas as terras aráveis estão a ser cultivadas com uma cultura diferente da do ano civil anterior;
 
@@ -26,7 +26,7 @@ c) Terras em pousio;
 
 d) Erva ou outras forrageiras herbáceas.
 
-As culturas de inverno e as culturas de primavera são consideradas culturas distintas, mesmo que pertençam ao mesmo género.
+As culturas de inverno e as culturas de primavera são consideradas culturas distintas, mesmo que pertençam ao mesmo género. O *Triticum spelta* é considerado uma cultura distinta das culturas pertencentes ao mesmo género.
 
 5. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 70.º, que:
 

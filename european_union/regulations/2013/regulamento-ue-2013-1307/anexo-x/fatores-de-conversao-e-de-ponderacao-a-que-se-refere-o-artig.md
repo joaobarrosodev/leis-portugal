@@ -17,7 +17,15 @@
 | Faixas de hectares elegíveis que confinam com florestas (por 1m) |  |  |  |  |
 |  | Sem produção | 6 | 1,5 | 9 m^2^ |
 | Com produção | 6 | 0,3 | 1,8 m^2^ |  |
-| Superfícies com talhadias de curta rotação (por 1m^2^) | n. a. | 0,3 | 0,3 m^2^ |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32017R2393) |  |  |  |  |
+| Superfícies com talhadias de curta rotação (por 1 m^2^) | n.a. | 0,5 | 0,5 m^2^ |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32017R1155) |  |  |  |  |
 | Superfícies florestadas referidas no artigo 32.º, n.º 2, alínea b), subalínea ii) (por 1m^2^) | n. a. | 1 | 1 m^2^ |  |
 | Superfícies com culturas secundárias ou coberto vegetal (por 1m^2^) | n. a. | 0,3 | 0,3 m^2^ |  |
-| Superfícies com culturas fixadoras de azoto (por 1m^2^) | n. a. | 0,7 | 0,7 m^2^ |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32017R2393) |  |  |  |  |
+| Superfícies com culturas fixadoras de azoto (por 1 m^2^) | n.a. | 1 | 1 m^2^ |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32017R2393) |  |  |  |  |
+| Superfícies com *Miscanthus* | n.a. | 0,7 | 0,7 m^2^ |  |
+| Superfícies com *Silphium perfoliatum* | n.a. | 0,7 | 0,7 m^2^ |  |
+| Terras deixadas em pousio para plantas melíferas (espécies ricas em pólen e néctar) | n.a. | 0,7 | 1,5 m^2^ |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32017R1155) |  |  |  |  |

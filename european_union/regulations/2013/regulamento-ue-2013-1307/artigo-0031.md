@@ -20,7 +20,7 @@ e) De direitos ao pagamento atribuídos indevidamente, nos termos do artigo 63.�
 
 f) De uma redução linear do valor dos direitos ao pagamento ao abrigo do regime de pagamento de base a nível nacional ou regional quando a reserva nacional ou as reservas regionais não for suficiente para cobrir os casos referidos no artigo 30.º, n.º 9, do presente regulamento;
 
-g) Caso os Estados-Membros considerem necessária uma redução linear do valor dos direitos ao pagamento ao abrigo do regime de pagamento de base a nível nacional ou regional a fim de abranger os casos a que se refere o artigo 30.º, n.º 6, do presente regulamento;
+g) Caso os Estados-Membros considerem necessário uma redução linear do valor dos direitos ao pagamento ao abrigo do regime de pagamento de base a nível nacional ou regional, a fim de abranger os casos a que se refere o artigo 30.º, n.º 6, do presente regulamento. Além disso, os Estados-Membros que recorram já a essa redução linear podem aplicar também, no mesmo ano, uma redução linear do valor dos direitos ao pagamento ao abrigo do regime de pagamento de base a nível nacional ou regional, a fim de abranger os casos a que se refere o artigo 30.º, n.º 7, primeiro parágrafo, alíneas a) e b), do presente regulamento;
 
 h) Da aplicação do artigo 34.º, n.º 4, do presente regulamento;
 

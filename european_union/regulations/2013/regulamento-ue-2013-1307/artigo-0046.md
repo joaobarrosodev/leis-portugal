@@ -1,6 +1,6 @@
 ###### Artigo 46.º — Superfície de interesse ecológico
 
-1. Caso as terras aráveis de uma exploração cubram mais de 15 hectares, os agricultores asseguram que, a partir de 1 de janeiro de 2015, uma superfície correspondente a pelo menos 5 % das terras aráveis da exploração que o agricultor declarou nos termos do artigo 72.º, n.º 1, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1306/2013 e, se forem consideradas superfícies de interesse ecológico pelo Estado-Membro nos termos do n.º 2, incluindo as superfícies referidas nas alíneas c), d), g) e h) desse número, sejam superfícies de interesse ecológico.
+1. Caso as terras aráveis de uma exploração cubram mais de 15 hectares, os agricultores asseguram que, a partir de 1 de janeiro de 2015, uma superfície correspondente a pelo menos 5 % das terras aráveis da exploração que o agricultor declarou nos termos do artigo 72.º, n.º 1, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1306/2013 e, se forem consideradas superfícies de interesse ecológico pelo Estado-Membro nos termos do n.º 2, incluindo as superfícies referidas nas alíneas c), d), g), h), k) e l) desse número, sejam superfícies de interesse ecológico.
 
 A percentagem referida no primeiro parágrafo do presente número é aumentada de 5 % para 7 % sob reserva de um ato legislativo do Parlamento Europeu e do Conselho nos termos do artigo 43.º, n.º 2, do TFUE.
 
@@ -26,17 +26,23 @@ h) Superfícies florestadas, como referido no artigo 32.º, n.º 2, alínea b), 
 
 i) Superfícies com culturas secundárias, ou coberto vegetal criado por plantio ou germinação, sujeitas à aplicação dos fatores de ponderação referidos no n.º 3 do presente artigo;
 
-j) Superfícies ocupadas por culturas fixadoras de azoto.
+j) Superfícies ocupadas por culturas fixadoras de azoto;
 
-Com exceção das superfícies da exploração referidas no primeiro parágrafo, alíneas g) e h), do presente número, a superfície de interesse ecológico situa-se nas terras aráveis da exploração. No caso das superfícies referidas no primeiro parágrafo, alíneas c) e d), do presente número, a superfície de interesse ecológico pode também ser adjacente às terras aráveis da exploração que o agricultor declarou nos termos do artigo 72.º, n.º 1, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1306/2013.
+k) Superfícies com *Miscanthus*;
+
+l) Superfícies com *Silphium perfoliatum*;
+
+m) Terras deixadas em pousio para plantas melíferas (espécies ricas em pólen e néctar).
+
+Com exceção das superfícies da exploração referidas no primeiro parágrafo, alíneas g), h), k) e l), do presente número, a superfície de interesse ecológico situa-se nas terras aráveis da exploração. No caso das superfícies referidas no primeiro parágrafo, alíneas c) e d), do presente número, a superfície de interesse ecológico pode também ser adjacente às terras aráveis da exploração declarada pelo agricultor nos termos do artigo 72.º, n.º 1, primeiro parágrafo, alínea a), do Regulamento (UE) n.º 1306/2013.
 
 3. A fim de simplificar a administração e de ter em conta as características dos tipos de superfícies de interesse ecológico enumerados no n.º 2, primeiro parágrafo, bem como de facilitar a respetiva medição, os Estados-Membros podem utilizar os fatores de conversão e/ou ponderação constantes do Anexo X ao calcularem o total de hectares correspondentes à superfície de interesse ecológico da exploração. Se um Estado-Membro decidir considerar como superfície de interesse ecológico as superfícies referidas n.º 2, primeiro parágrafo, alínea i), ou qualquer outra superfície sujeita a um fator de ponderação inferior a 1, é obrigatório utilizar os fatores de ponderação definidos no Anexo X.
 
 4. O n.º 1 não se aplica às explorações:
 
-a) Em que mais de 75 % das terras aráveis sejam utilizados para a produção de erva ou outras forrageiras herbácea, sejam terras em pousio, sejam utilizadas para a cultura de leguminosas ou sejam objeto de uma combinação destas utilizações, desde que a superfície arável não abrangida por estas utilizações não ultrapasse 30 hectares;
+a) Em que mais de 75 % das terras aráveis sejam utilizados para a produção de erva ou de outras forrageiras herbáceas, sejam terras em pousio, sejam utilizados para a cultura de leguminosas ou sejam objeto de uma combinação dessas utilizações;
 
-b) Em que mais de 75 % da superfície agrícola elegível sejam prados permanentes, sejam utilizados para a produção de erva ou outras forrageiras herbáceas ou para culturas sob água durante uma parte significativa do ano ou durante uma parte significativa do ciclo de cultivo, ou sejam objeto de uma combinação destas utilizações, desde que a superfície arável não abrangida por estas utilizações não ultrapasse 30 hectares;
+b) Em que mais de 75 % da superfície agrícola elegível sejam prados permanentes, sejam utilizados para a produção de erva ou de outras forrageiras herbáceas, ou para culturas sob água durante uma parte significativa do ano ou durante uma parte significativa do ciclo de cultivo, ou sejam objeto de uma combinação dessas utilizações;
 
 5. Os Estados-Membros podem decidir aplicar até metade dos pontos percentuais das superfícies de interesse ecológico mencionadas no n.º 1 a nível regional para obter superfícies de interesse ecológico adjacentes. Os Estados-Membros designam as superfícies e as obrigações dos agricultores ou agrupamentos de agricultores participantes. As superfícies e obrigações designadas visam apoiar a execução de políticas da União em matéria de ambiente, clima e biodiversidade.
 

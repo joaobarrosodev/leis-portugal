@@ -16,6 +16,10 @@ A fim de diferenciar o regime de pagamento único por superfície e na condiçã
 
 4. A Comissão adota atos de execução que fixam, para cada Estado-Membro, o limite máximo nacional anual do regime de pagamento único por superfície, deduzindo do limite máximo nacional anual fixado no Anexo II os limites máximos fixados nos termos dos artigos 42.º, 47.º, 49.º, 51.º e 53.º. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 71.º, n.º 2.
 
+Para cada Estado-Membro, pode ser acrescentada ao montante calculado nos termos do primeiro parágrafo do presente número uma percentagem máxima de 3 % do limite máximo nacional anual aplicável fixado no anexo II, após dedução do montante resultante da aplicação do artigo 47.º, n.º 1, para o ano em questão. Quando um Estado-Membro aplicar esse aumento, a Comissão toma-o em consideração ao fixar o limite máximo nacional anual para o regime de pagamento único por superfície nos termos do primeiro parágrafo do presente número. Para o efeito, até 31 de janeiro de 2018, os Estados-Membros notificam a Comissão das percentagens anuais de aumento do montante calculado nos termos do n.º 1 do presente artigo em todos os anos civis a partir de 2018.
+
+Os Estados-Membros podem rever anualmente a decisão referida no segundo parágrafo do presente número. Para o efeito, os Estados-Membros notificam a Comissão das decisões baseadas nessa revisão até 1 de agosto do ano que precede a sua aplicação.
+
 5. Salvo em caso de força maior ou em circunstâncias excecionais, os hectares referidos no n.º 2 estão à disposição do agricultor numa data a fixar pelo Estado-Membro, a qual não deve ser posterior à data fixada nesse Estado-Membro para a alteração do pedido de ajuda, como referido no artigo 72.º, n.º 1, do Regulamento (UE) n.º 1306/2013.
 
 6. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 70.º, no que diz respeito às regras relativas à elegibilidade e ao acesso dos agricultores ao regime de pagamento único por superfície.

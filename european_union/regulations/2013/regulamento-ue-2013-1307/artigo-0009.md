@@ -20,7 +20,9 @@ a) Cujas atividades agrícolas constituam apenas uma parte insignificante das su
 
 b) Cuja principal atividade ou objeto social não consista no exercício de uma atividade agrícola.
 
-4. Os n.ºs 2 e 3 não são aplicáveis aos agricultores que, relativamente ao ano anterior, apenas tenham recebido pagamentos diretos não superiores a um determinado montante. Esse montante é decidido pelos Estados-Membros com base em critérios objetivos, como as suas características nacionais ou regionais, e não deve ser superior a 5 000 EUR.
+3-A. Em complemento dos n.^os^ 1, 2 e 3, os Estados-Membros podem decidir que não sejam concedidos pagamentos diretos aos agricultores não inscritos, a título das suas atividades agrícolas, num registo nacional fiscal ou de segurança social.
+
+4. Os n.^os^ 2, 3 e 3-A não são aplicáveis aos agricultores que, relativamente ao ano anterior, apenas tenham recebido pagamentos diretos não superiores a um determinado montante. Esse montante é decidido pelos Estados-Membros com base em critérios objetivos, tais como as suas características nacionais ou regionais, e não pode exceder 5 000 EUR.
 
 5. No intuito de garantir a proteção dos direitos dos agricultores, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 70.º, que estabeleçam:
 
@@ -32,4 +34,8 @@ c) Critérios que permitam fixar os montantes dos pagamentos diretos a que se re
 
 d) Critérios que os agricultores devem preencher no intuito de provar, para efeitos dos n.ºs 2 e 3, que as suas atividades agrícolas não são insignificantes e que a sua principal atividade ou objeto social consiste no exercício de uma atividade agrícola.
 
-6. Os Estados-Membros notificam a Comissão até 1 de agosto de 2014 das decisões referidas nos n.ºs 2, 3 ou 4 e, em caso de alterações à mesma, no prazo de duas semanas a contar da data em que uma decisão de alteração seja tomada.
+6. Os Estados-Membros notificam a Comissão das decisões referidas nos n.^os^ 2, 3 ou 4 até 1 de agosto de 2014, e das decisões referidas no n.º 3-A até 31 de março de 2018. Em caso de alteração dessas decisões, os Estados-Membros notificam a Comissão no prazo de duas semanas a contar da data em que tenha sido tomada uma decisão de alteração.
+
+7. Os Estados-Membros podem decidir, a partir de 2018 ou de qualquer outro ano subsequente, que as pessoas ou grupos de pessoas abrangidos pelo âmbito de aplicação do n.º 2, primeiro e segundo parágrafos, podem invocar apenas um ou dois dos três critérios referidos no n.º 2, terceiro parágrafo, a fim de demonstrar que são agricultores ativos. Os Estados-Membros notificam a Comissão dessa decisão, se aplicada a partir de 2018, até 31 de março de 2018 ou, se aplicada a partir de um ano subsequente, até 1 de agosto do ano anterior à sua aplicação.
+
+8. Os Estados-Membros podem decidir deixar de aplicar o n.º 2 a partir de 2018 ou de qualquer outro ano subsequente. Os Estados-Membros notificam a Comissão dessa decisão, se aplicada a partir de 2018, até 31 de março de 2018 ou, se aplicada a partir de um ano subsequente, até 1 de agosto do ano anterior à sua aplicação.

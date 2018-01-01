@@ -12,9 +12,7 @@ a) Em 31 de dezembro de 2014, tenham direitos de pagamento concedidos nos termos
 
 b) Não disponham de hectares elegíveis para a ativação de direitos de pagamento a título do regime de pagamento de base referido no Título III, Capítulo 1, do presente regulamento.
 
-5. O apoio associado só pode ser concedido na medida necessária para criar um incentivo à manutenção dos níveis atuais de produção nos setores ou regiões em causa.
-
-6. O apoio associado tem a forma de um pagamento anual e é concedido dentro de limites quantitativos definidos e baseados em superfícies e rendimentos fixos ou num número fixo de animais.
+6. O apoio associado é um regime de limitação da produção que assume a forma de um pagamento anual baseado em superfícies e rendimentos fixos ou num número fixo de animais, respeitando os limites financeiros máximos a determinar pelos Estados-Membros para cada medida e notificados à Comissão.
 
 7. No caso das pessoas coletivas ou de grupos de pessoas singulares e coletivas, os Estados-Membros podem aplicar a redução referida no n.º 6 aos membros dessas pessoas coletivas ou agrupamentos se a legislação nacional previr que a cada um deles incumbem direitos e obrigações comparáveis aos dos agricultores individuais que têm estatuto de responsável da exploração, designadamente no que respeita ao seu estatuto económico, social e fiscal, desde que tenham contribuído para fortalecer as estruturas agrícolas das pessoas coletivas ou agrupamentos em causa.
 
@@ -25,3 +23,5 @@ b) Não disponham de hectares elegíveis para a ativação de direitos de pagame
 a) As condições de concessão de apoio associado;
 
 b) As regras sobre a coerência com outras medidas da União e sobre o cúmulo de apoio.
+
+10. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 70.º, que complementem o presente regulamento relativamente a medidas destinadas a evitar que os beneficiários de apoio associado voluntário sejam afetados por desequilíbrios estruturais do mercado num setor. Esses atos delegados permitem que os Estados-Membros decidam que esse apoio pode continuar a ser pago até 2020 com base nas unidades de produção para as quais tenha sido concedido apoio associado voluntário num período de referência anterior.

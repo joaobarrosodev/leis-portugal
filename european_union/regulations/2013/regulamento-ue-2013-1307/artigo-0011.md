@@ -12,4 +12,6 @@ Caso um Estado-Membro decida conceder aos agricultores um pagamento redistributi
 
 5. No caso das pessoas coletivas ou de grupos de pessoas singulares ou coletivas, os Estados-Membros podem aplicar a redução referida no n.º 1 aos membros dessas pessoas coletivas ou agrupamentos se a legislação nacional previr que a cada um deles incumbem direitos e obrigações comparáveis aos dos agricultores individuais que têm estatuto de responsável da exploração, designadamente no que respeita ao seu estatuto económico, social e fiscal, desde que tenham contribuído para fortalecer as estruturas agrícolas das pessoas coletivas ou agrupamentos em causa.
 
-6. Até 1 de agosto de 2014, os Estados-Membros notificam a Comissão das decisões tomadas a título do presente artigo e do produto estimado das reduções para os anos compreendidos entre 2015 e 2019.
+6. Os Estados-Membros podem rever anualmente as suas decisões sobre a redução dos pagamentos nos termos do presente artigo, desde que essa revisão não conduza a uma redução dos montantes disponíveis para o desenvolvimento rural.
+
+Os Estados-Membros notificam a Comissão das decisões tomadas nos termos do presente artigo, e do produto estimado das reduções para os anos que vão até 2019, até 1 de agosto do ano que precede a aplicação dessas decisões, mas a última data possível para essa notificação é 1 de agosto de 2018.
