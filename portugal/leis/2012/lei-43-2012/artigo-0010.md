@@ -12,4 +12,8 @@ c) Não promover quaisquer novas parcerias público-privadas.
 
 3 - As obrigações previstas nos n.os 2 e 3 do artigo 15.º do Decreto-Lei n.º 38/2008, de 7 de março, não se aplicam aos encargos ou investimentos com comparticipação dos Fundos Europeus Estruturais e de Investimento (FEEI) ou de outros fundos de apoio aos investimentos inscritos no orçamento da União Europeia, devendo os municípios, neste caso, proceder à comunicação dos mesmos aos membros do Governo responsáveis pelas áreas das finanças e das autarquias locais.
 
+4 - Não carecem de autorização prévia dos membros do Governo para assumir encargos ou realizar investimentos que não estejam previstos no respetivo Plano, desde que seja respeitado o limite global fixado nesse Plano para este tipo de despesas.
+
+> Alterado pelo/a Artigo 297.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 254.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

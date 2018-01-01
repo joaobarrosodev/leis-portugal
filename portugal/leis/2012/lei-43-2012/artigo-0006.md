@@ -26,6 +26,12 @@ d) Restantes medidas previstas no artigo 11.º do Decreto-Lei n.º 38/2008, de 7
 
 5 - Os objetivos e as medidas apresentadas no Plano são objeto de reanálise, pelo município e pelo Estado, com uma periodicidade anual.
 
-6 - A aplicação do Plano é suspensa a partir da data da verificação do cumprimento do limite da dívida total, previsto no artigo 52.º da Lei n.º 73/2013, de 3 de setembro, na redação que lhe foi dada pela Lei n.º 7-A/2016, de 30 de março, voltando o Plano a vigorar em caso de incumprimento do referido limite.
+6 - A câmara municipal pode propor à assembleia municipal a suspensão da aplicação do Plano se, após a aprovação dos documentos de prestação de contas, verificar que o município cumpre, a 31 de dezembro do ano anterior, o limite da dívida total previsto no artigo 52.º da Lei n.º 73/2013, de 3 de setembro.
+
+7 - Em caso de aprovação pela assembleia municipal da proposta referida no número anterior, a suspensão do Plano produz efeitos a partir da data da receção pela DGAL da comunicação da deliberação a que se refere o número anterior, acompanhada de uma demonstração do cumprimento do limite da dívida total previsto no artigo 52.º da Lei n.º 73/2013, de 3 de setembro, voltando o Plano a vigorar em caso de incumprimento do referido limite.
+
+8 - O Plano, e todas as obrigações dele constantes, cessam no momento da liquidação completa, com recurso a fundos próprios ou alheios, do empréstimo vigente concedido pelo Estado.
+
+> Alterado pelo/a Artigo 297.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 254.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
