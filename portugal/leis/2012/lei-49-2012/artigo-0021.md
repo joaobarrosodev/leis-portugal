@@ -18,6 +18,8 @@ b) Assunção pelo município de pessoal necessário para assegurar o exercício
 
 c) Assunção de despesas com pessoal que decorram dos respetivos processos de dissolução e da internalização das atividades pelo município.
 
+> Revogado pelo/a Artigo 299.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 255.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 165.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

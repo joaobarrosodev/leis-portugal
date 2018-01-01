@@ -50,6 +50,8 @@
 
 ### Capítulo V — Situação económico-financeira e mecanismos de flexibilidade
 
+> Revogado pelo/a Artigo 299.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
 [Artigo 20.º — Situação económico-financeira](artigo-0020.md)
 
 [Artigo 21.º — Mecanismos de flexibilidade](artigo-0021.md)

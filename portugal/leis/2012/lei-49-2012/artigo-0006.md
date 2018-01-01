@@ -1,9 +1,11 @@
 ###### Artigo 6.º — Provimento de diretores municipais
 
-1 - Sem prejuízo do disposto nos n.os 3 e 4, o cargo de diretor municipal apenas pode ser provido nos municípios cuja população seja igual ou superior a 100 000.
+1 - O cargo de diretor municipal pode ser provido nos municípios desde que assegurada a correspondente cobertura orçamental e demonstrados critérios de racionalidade organizacional face às atribuições e competências detidas.
 
-2 - A cada fração populacional de 100 000 corresponde a faculdade de provimento de um diretor municipal.
+2 - (Revogado.)
 
-3 - Os municípios cuja participação no montante total dos fundos a que se refere o n.º 1 do artigo 19.º da Lei n.º 2/2007, de 15 de janeiro, seja igual ou superior a 8 (por mil) podem prover um diretor municipal, a acrescer aos providos nos termos dos números anteriores.
+3 - (Revogado.)
 
-4 - Os municípios cujo número de dormidas turísticas seja igual ou superior a 1 000 000 por cada ano civil, e por cada fração igual, podem prover um diretor municipal, a acrescer aos providos nos termos dos números anteriores, com o limite de dois.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 298.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
