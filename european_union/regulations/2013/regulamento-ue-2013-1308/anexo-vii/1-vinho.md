@@ -12,7 +12,7 @@ c) Um título alcoométrico total não superior a 15 % vol. No entanto, a títul
 
 — o limite máximo do título alcoométrico total pode atingir 20 % vol para os vinhos produzidos sem qualquer enriquecimento provenientes de certas zonas vitícolas da União, a determinar pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2,
 
-— o limite máximo do título alcoométrico total pode exceder 15 % vol para os vinhos com denominação de origem protegida produzidos sem enriquecimento;
+— o limite máximo do título alcoométrico total pode exceder 15 % vol para os vinhos com denominação de origem protegida produzidos sem enriquecimento ou enriquecidos apenas, por processos de concentração parcial enumerados no anexo VIII, parte I, secção B, ponto 1, desde que o caderno de especificações constante da ficha técnica da denominação de origem protegida em causa permita essa possibilidade;
 
 d) Sob reserva de derrogações que possam ser adotadas pela Comissão por meio de atos delegados nos termos do artigo 75.º, n.º 2, um teor de acidez total, expresso em ácido tartárico, não inferior a 3,5 gramas por litro, isto é, 46,6 miliequivalentes por litro.
 

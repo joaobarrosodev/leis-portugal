@@ -1,6 +1,6 @@
 ###### Artigo 107.º — Nomes de vinhos atualmente protegidos
 
-1. Os nomes de vinhos referidos nos artigos 51.º e 54.º do Regulamento (CE) n.º 1493/1999 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0015)) e no artigo 28.º do Regulamento (CE) n.º 753/2002 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0016)) ficam automaticamente protegidos ao abrigo do presente regulamento. A Comissão inscreve-os no registo previsto no artigo 104.º do presente regulamento.
+1. Os nomes de vinhos referidos nos artigos 51.º e 54.º do Regulamento (CE) n.º 1493/1999 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0016)) e no artigo 28.º do Regulamento (CE) n.º 753/2002 da Comissão ([^17^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0017)) ficam automaticamente protegidos ao abrigo do presente regulamento. A Comissão inscreve-os no registo previsto no artigo 104.º do presente regulamento.
 
 2. A Comissão toma a correspondente medida formal de retirar os nomes de vinhos a que é aplicável o artigo 118.º-S, n.º 3, do Regulamento (CE) n.º 1234/2007 do registo previsto no artigo 104.º do presente regulamento por meio de atos de execução adotados sem aplicar o procedimento referido no artigo 229.º, n.^os^ 2 ou 3, do presente regulamento.
 
@@ -10,4 +10,4 @@ Até 31 de dezembro de 2014, a Comissão pode, por sua própria iniciativa, adot
 
 Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 229.º, n.º 2.
 
-4. No que se refere à Croácia, os nomes de vinhos publicados no *Jornal Oficial da União Europeia* ([^17^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0017)) ficam protegidos ao abrigo do presente regulamento, sob reserva de um resultado favorável do procedimento de oposição. A Comissão inscreve-os no registo previsto no artigo 104.º.
+4. No que se refere à Croácia, os nomes de vinhos publicados no *Jornal Oficial da União Europeia* ([^18^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0018)) ficam protegidos ao abrigo do presente regulamento, sob reserva de um resultado favorável do procedimento de oposição. A Comissão inscreve-os no registo previsto no artigo 104.º.

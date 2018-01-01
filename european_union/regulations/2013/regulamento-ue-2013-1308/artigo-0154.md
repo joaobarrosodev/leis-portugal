@@ -10,9 +10,11 @@ c) Apresente provas suficientes de que está apta a exercer adequadamente as sua
 
 d) Possua estatutos que sejam consentâneos com as alíneas a), b) e c) do presente número.
 
-2. Os Estados-Membros podem decidir que as organizações de produtores que forem reconhecidas, antes de 1 de janeiro de 2014, nos termos do direito nacional e que reúnam as condições previstas no n.º 1 do presente artigo são consideradas organizações de produtores nos termos do artigo 152.º.
+1-A. Mediante pedido, os Estados-Membros podem decidir conceder mais do que um reconhecimento a uma organização de produtores que opere em vários dos setores referidos no artigo 1.º, n.º 2, desde que essa organização de produtores preencha as condições referidas no n.º 1 do presente artigo em relação a cada um dos setores para os quais é reconhecida.
 
-3. As organizações de produtores que forem reconhecidas, antes de 1 de janeiro de 2014, nos termos do direito nacional e que não reúnam as condições previstas no n.º 1 podem continuar a exercer as suas atividades ao abrigo do direito nacional até 1 de janeiro de 2015.
+2. Os Estados-Membros podem decidir que as organizações de produtores que tenham sido reconhecidas antes de 1 de janeiro de 2018 e que reúnam as condições estabelecidas no n.º 1 do presente artigo, sejam consideradas organizações de produtores nos termos do artigo 152.º.
+
+3. Caso as organizações de produtores tenham sido reconhecidas antes de 1 de janeiro de 2018, mas não satisfaçam as condições estabelecidas no n.º 1 do presente artigo, os Estados-Membros retiram o seu reconhecimento o mais tardar até 31 de dezembro de 2020.
 
 4. Os Estados-Membros:
 

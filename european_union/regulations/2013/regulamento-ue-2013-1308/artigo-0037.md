@@ -32,7 +32,7 @@ d) As medidas de prevenção e gestão de crises, no que respeita:
 
 i) à possibilidade de os Estados-Membros não aplicarem uma ou mais medidas de prevenção e gestão de crises;
 
-ii) às condições relativas ao artigo 33.º, n.º 3, primeiro parágrafo, alíneas a), b) e c);
+ii) às condições relativas ao artigo 33.º, n.º 3, primeiro parágrafo, alíneas a), b), c) e i);
 
 iii) aos destinos admissíveis, a decidir pelos Estados-Membros, dos produtos retirados;
 

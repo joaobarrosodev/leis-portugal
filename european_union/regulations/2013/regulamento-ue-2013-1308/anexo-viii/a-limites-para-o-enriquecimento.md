@@ -10,4 +10,4 @@ b) 2 % vol na zona vitícola B;
 
 c) 1,5 % vol nas zonas vitícolas C.
 
-3. Em anos em que as condições climáticas tenham sido excecionalmente desfavoráveis, os Estados-Membros podem solicitar que o(s) limite(s) estabelecido(s) no ponto 2 sejam aumentados de 0,5 %. Em resposta a esse pedido, a Comissão, no exercício das competências referidas no artigo 91.º, adota o ato de execução tão rapidamente quanto possível, esforçando-se por tomar uma decisão no prazo de quatro semanas a contar da data de apresentação do pedido.
+3. Nos anos em que as condições climáticas tenham sido excecionalmente desfavoráveis, os Estados-Membros podem aumentar o(s) limite(s) estabelecido(s) no ponto 2 em 0,5 %, a título excecional para as regiões em causa. Os Estados-Membros notificam a Comissão desse aumento.

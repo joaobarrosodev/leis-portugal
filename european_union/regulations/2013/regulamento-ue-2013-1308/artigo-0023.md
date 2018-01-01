@@ -44,7 +44,7 @@ c) matérias gordas adicionadas;
 
 d) edulcorantes adicionados;
 
-e) intensificadores artificiais de sabor E 620 a E 650 adicionados, conforme definidos no Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0004)).
+e) intensificadores artificiais de sabor E 620 a E 650 adicionados, conforme definidos no Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0004)).
 
 Não obstante o disposto no primeiro parágrafo do presente número, os Estados-Membros podem decidir, após terem obtido a devida autorização das suas autoridades nacionais responsáveis pela saúde e pela nutrição em conformidade com os respetivos procedimentos nacionais, que os produtos elegíveis referidos nos n.^os^ 4 e 5 podem conter quantidades limitadas de açúcar adicionado, de sal adicionado e/ou de matérias gordas adicionadas.
 

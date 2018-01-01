@@ -12,7 +12,7 @@ d) Promoção dos produtos, quer no estado fresco quer transformados;
 
 e) Medidas ambientais, especialmente as que respeitam à água, e métodos de produção respeitadores do ambiente, incluindo a agricultura biológica;
 
-f) Prevenção e gestão de crises.
+f) Prevenção e gestão de crises, incluindo o acompanhamento de outras organizações de produtores, associações de organizações de produtores, agrupamentos de produtores ou produtores individuais.
 
 Os programas operacionais são apresentados aos Estados-Membros para aprovação.
 
@@ -32,9 +32,9 @@ a) Investimentos que permitam gerir mais eficazmente os volumes colocados no mer
 
 b) Medidas de formação e intercâmbio de melhores práticas;
 
-c) A promoção e a comunicação, tanto para efeitos de prevenção como durante um período de crise;
+c) A promoção e a comunicação, incluindo ações e atividades que visem a diversificação e a consolidação dos mercados de frutas e produtos hortícolas, tanto para efeitos de prevenção como durante um período de crise;
 
-d) A participação nas despesas administrativas da constituição de fundos mutualistas;
+d) A participação nas despesas administrativas da constituição de fundos mutualistas e a contribuição financeira destinada a reconstituir os fundos mutualistas após o pagamento de compensações a produtores membros que tenham sofrido uma diminuição acentuada dos seus rendimentos devido a condições de mercado adversas;
 
 e) A replantação de pomares sempre que tal seja necessário na sequência do arranque obrigatório por motivos de saúde ou de fitossanidade, com base numa instrução emitida pela autoridade competente do Estado-Membro;
 
@@ -42,7 +42,9 @@ f) A retirada do mercado;
 
 g) A colheita em verde ou a não colheita de frutas e produtos hortícolas;
 
-h) Os seguros de colheita.
+h) Os seguros de colheita;
+
+i) O acompanhamento de outras organizações de produtores, associações de organizações de produtores, agrupamentos de produtores ou produtores individuais.
 
 O apoio aos seguros de colheitas contribui para proteger os rendimentos dos produtores quando se registam prejuízos resultantes de catástrofes naturais, fenómenos climáticos adversos, doenças ou pragas.
 
@@ -54,9 +56,9 @@ As organizações de produtores podem contrair empréstimos em condições comer
 
 4. Para efeitos da presente secção, entende-se por:
 
-a) "Colheita em verde", a colheita completa, numa determinada superfície, de produtos não amadurecidos e não comercializáveis que não tenham sido danificados antes da colheita em verde, por razões climáticas, fitossanitárias ou outras;
+a) «Colheita em verde», a colheita completa, numa determinada superfície, de produtos não amadurecidos e não comercializáveis que não tenham sido danificados antes da colheita em verde, por razões climáticas, fitossanitárias ou outras;
 
-b) "Não colheita", a interrupção do ciclo de produção em curso na superfície em causa apesar de o produto estar bem desenvolvido e ter qualidade sã, leal e comercial. A destruição dos produtos causada por fenómenos climáticos ou por doenças não é considerada como não colheita.
+b) «Não colheita», a interrupção do ciclo de produção em curso na superfície em causa apesar de o produto estar bem desenvolvido e ter qualidade sã, leal e comercial. A destruição dos produtos causada por fenómenos climáticos ou por doenças não é considerada como não colheita.
 
 5. Os Estados-Membros asseguram que:
 
@@ -64,9 +66,9 @@ a) Os programas operacionais incluam duas ou mais ações ambientais; ou
 
 b) Pelo menos 10 % das despesas no âmbito dos programas operacionais digam respeito a ações ambientais.
 
-As ações ambientais devem respeitar os requisitos relativos aos pagamentos agroambientais previstos no artigo 28.º, n.º 3, do Regulamento (UE) n.º 1305/2013
+As ações ambientais respeitam os requisitos relativos aos compromissos ligados ao agroambiente e ao clima ou à agricultura biológica previstos no artigo 28.º, n.º 3, e no artigo 29.º, n.^os^ 2 e 3, do Regulamento (UE) n.º 1305/2013.
 
-Sempre que pelo menos 80 % dos produtores membros de uma organização de produtores estejam sujeitos a um ou mais compromissos agroambientais idênticos previstos no artigo 28.º, n.º 3, do Regulamento (UE) n.º 1305/2013, cada um desses compromissos conta como uma ação ambiental, na aceção do primeiro parágrafo, alínea a), do presente número.
+Caso pelo menos 80 % dos produtores membros de uma organização de produtores estejam sujeitos a um ou mais compromissos ligados ao agroambiente e ao clima ou à agricultura biológica idênticos, previstos no artigo 28.º, n.º 3, e no artigo 29.º, n.^os^ 2 e 3, do Regulamento (UE) n.º 1305/2013, cada um desses compromissos conta como uma ação ambiental, na aceção do primeiro parágrafo, alínea a), do presente número.
 
 O apoio às ações ambientais referidas no primeiro parágrafo do presente número cobre os custos adicionais e as perdas de rendimento decorrentes dessas ações.
 

@@ -20,7 +20,7 @@ vii) ovos;
 
 viii) carne de aves de capoeira;
 
-b) Os produtos indicados na alínea a), subalíneas i) a iii), v) e vii), do presente número, a exportar sob a forma de mercadorias transformadas nos termos do Regulamento (CE) n.º 1216/2009 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0026)), e sob a forma dos produtos que contêm açúcar enumerados no Anexo I, Parte X, alínea b), do presente regulamento.
+b) Os produtos indicados na alínea a), subalíneas i) a iii), v) e vii), do presente número, a exportar sob a forma de mercadorias transformadas nos termos do Regulamento (CE) n.º 1216/2009 do Conselho ([^27^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0027)), e sob a forma dos produtos que contêm açúcar enumerados no Anexo I, Parte X, alínea b), do presente regulamento.
 
 2. As restituições à exportação concedidas a produtos exportados sob a forma de mercadorias transformadas não podem ser superiores às aplicáveis aos mesmos produtos exportados sem transformação.
 

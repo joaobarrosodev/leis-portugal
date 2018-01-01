@@ -1,6 +1,6 @@
 ###### Artigo 194.º — Medidas de salvaguarda
 
-1. A Comissão adota medidas de salvaguarda contra importações para a União, sob reserva do n.º 3 do presente artigo, nos termos do Regulamento (CE) n.º 260/2009 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0024)) e do Regulamento (CE) n.º 625/2009 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0025)).
+1. A Comissão adota medidas de salvaguarda contra importações para a União, sob reserva do n.º 3 do presente artigo, nos termos do Regulamento (CE) n.º 260/2009 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0025)) e do Regulamento (CE) n.º 625/2009 do Conselho ([^26^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0026)).
 
 2. Salvo disposição em contrário de qualquer outro ato do Parlamento Europeu e do Conselho ou qualquer outro ato do Conselho, as medidas de salvaguarda contra importações para a União previstas em acordos internacionais celebrados nos termos do TFUE são adotadas pela Comissão nos termos do n.º 3 do presente artigo.
 

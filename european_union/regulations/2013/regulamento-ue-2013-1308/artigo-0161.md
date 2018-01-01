@@ -1,8 +1,14 @@
 ###### Artigo 161.º — Reconhecimento das organizações de produtores no setor do leite e dos produtos lácteos
 
-1. Os Estados-Membros reconhecem como organizações de produtores do setor do leite e dos produtos lácteos todas as pessoas coletivas ou partes claramente definidas de pessoas coletivas que o solicitem, desde que estas:
+1. Mediante pedido, os Estados-Membros reconhecem como organizações de produtores do setor do leite e dos produtos lácteos todas as entidades jurídicas, ou as partes claramente definidas dessas entidades, que:
 
-a) Satisfaçam as exigências estabelecidas no artigo 152.º, n.º 3;
+a) Sejam compostas por produtores do setor do leite e dos produtos lácteos, tenham sido constituídas por sua iniciativa e tenham um propósito específico, que pode incluir um ou mais dos seguintes objetivos:
+
+i) assegurar a programação da produção e a sua adaptação à procura, nomeadamente em termos de qualidade e de quantidade,
+
+ii) concentrar a oferta e colocar no mercado a produção dos seus membros,
+
+iii) otimizar os custos de produção e estabilizar os preços no produtor;
 
 b) Reúnam um número mínimo de membros e/ou representem um volume mínimo de produção comercializável, a determinar pelo Estado-Membro interessado, na sua zona de atividade;
 
@@ -10,7 +16,7 @@ c) Ofereçam garantias suficientes de que são capazes de desenvolver as suas at
 
 d) Possuam estatutos que sejam compatíveis com as alíneas a), b) e c) do presente número.
 
-2. Os Estados-Membros podem decidir que as organizações de produtores reconhecidas antes de 2 de abril de 2012 nos termos do direito nacional e que preenchem as condições previstas no n.º 1 do presente artigo sejam consideradas reconhecidas como organizações de produtores nos termos do artigo 152.º, n.º 3.
+2. Os Estados-Membros podem decidir que as organizações de produtores que tenham sido reconhecidas antes de 2 de abril de 2012 nos termos do direito nacional e que preencham as condições estabelecidas no n.º 1 sejam consideradas organizações de produtores reconhecidas.
 
 3. Os Estados-Membros:
 

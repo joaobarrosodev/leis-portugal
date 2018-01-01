@@ -14,7 +14,7 @@ a) Ser apresentado por várias organizações de produtores da União que partic
 
 b) Ser apresentado por uma ou mais organizações de produtores que participem em ações de caráter interprofissional;
 
-c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos pelo Regulamento (CE) n.º 834/2007 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0005));
+c) Abranger apenas apoios específicos à produção de produtos biológicos abrangidos pelo Regulamento (CE) n.º 834/2007 do Conselho ([^5^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0005));
 
 d) Ser o primeiro apresentado por uma organização de produtores reconhecida que resulte de uma fusão entre duas organizações de produtores reconhecidas;
 
@@ -24,8 +24,12 @@ f) Ser apresentado por organizações de produtores de Estados-Membros nos quais
 
 g) Ser apresentado por uma organização de produtores de uma região ultraperiférica referida no artigo 349.º do TFUE.
 
-4. O limite de 50 % previsto no n.º 1 é aumentado para 100 % no caso das retiradas de frutas ou produtos hortícolas do mercado que não excedam 5 % do volume da produção comercializada por cada organização de produtores e que sejam escoadas:
+4. O limite de 50 % fixado no n.º 1 é aumentado para 100 % nos seguintes casos:
 
-a) Por distribuição gratuita a fundações e organizações caritativas, aprovadas para esse fim pelos Estados-Membros, para as atividades de assistência das mesmas a pessoas cujo direito a assistência pública, nomeadamente por insuficiência dos meios de subsistência necessários, seja reconhecido pela legislação nacional; ou
+a) Retiradas de frutas e produtos hortícolas do mercado que não excedam 5 % do volume da produção comercializada por cada organização de produtores e que sejam escoadas:
 
-b) Por distribuição gratuita a qualquer dos seguintes destinatários: instituições penitenciárias, escolas, aos estabelecimentos referidos no artigo 22.º, colónias de férias infantis, hospitais ou lares de idosos, designados pelos Estados-Membros, os quais tomam todas as medidas necessárias para assegurar que as quantidades distribuídas a este título acresçam às normalmente adquiridas pelos estabelecimentos em causa.
+i) por distribuição gratuita a fundações e organizações caritativas, aprovadas para o efeito pelos Estados-Membros, para as atividades de assistência das mesmas a pessoas cujo direito a assistência pública, nomeadamente por insuficiência dos meios de subsistência necessários, seja reconhecido pela legislação nacional,
+
+ii) por distribuição gratuita a instituições penitenciárias, escolas e outras instituições de ensino público, estabelecimentos referidos no artigo 22.º, colónias de férias infantis, bem como hospitais e lares de idosos, designados pelos Estados-Membros, os quais tomam todas as medidas necessárias para assegurar que as quantidades distribuídas a este título acresçam às normalmente adquiridas pelos estabelecimentos em causa;
+
+b) Ações relacionadas com o acompanhamento de outras organizações de produtores, ou de agrupamentos de produtores reconhecidos nos termos do artigo 125.º-E do Regulamento (CE) n.º 1234/2007 ou do artigo 27.º do Regulamento (UE) n.º 1305/2013, desde que essas organizações ou agrupamentos sejam das regiões dos Estados-Membros referidas no artigo 35.º, n.º 1, do presente regulamento, ou de produtores individuais.

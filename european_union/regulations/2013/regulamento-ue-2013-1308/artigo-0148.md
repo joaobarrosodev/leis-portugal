@@ -6,7 +6,11 @@ Se o Estado-Membro decidir que as entregas de leite cru efetuadas por um agricul
 
 Para efeitos do presente artigo, entende-se por «recoletor» uma empresa que transporte leite cru de um agricultor ou de outro recoletor para um transformador de leite cru ou para outro recoletor, sendo a propriedade do leite cru transferida em cada caso.
 
-2. O contrato e/ou a proposta de contrato a que se refere o n.º 1 devem:
+1-A. Caso os Estados-Membros não utilizem as possibilidades previstas no n.º 1 do presente artigo, um produtor, uma organização de produtores, ou uma associação de organizações de produtores podem exigir que todas as entregas de leite cru a um transformador de leite cru sejam objeto de um contrato escrito entre as partes e/ou de uma proposta escrita de contrato apresentada pelos primeiros compradores, nas condições previstas no n.º 4 do presente artigo.
+
+Se o primeiro comprador for uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE, o contrato ou a proposta de contrato não são obrigatórios, sem prejuízo da possibilidade de as partes utilizarem um contrato-tipo elaborado por uma organização interprofissional.
+
+2. O contrato e/ou a proposta de contrato a que se referem os n.^os^ 1 e 1-A devem:
 
 a) Ser feitos antes da entrega,
 
@@ -30,13 +34,17 @@ v) as modalidades de recolha ou de entrega de leite cru, e
 
 vi) as regras aplicáveis em caso de força maior.
 
-3. Em derrogação do n.º 1, não é exigível um contrato e/ou uma proposta de contrato caso o agricultor entregue o leite cru a uma cooperativa da qual seja membro e cujos estatutos ou regras e decisões neles previstas ou deles derivadas contenham disposições de efeitos semelhantes aos das disposições estabelecidas no n.º 2, alíneas a), b) e c).
+3. Em derrogação do n.^os^ 1 e 1-A, não é exigível um contrato e/ou uma proposta de contrato caso o membro de uma cooperativa entregue o leite cru à cooperativa da qual é membro, e os estatutos dessa cooperativa ou as regras e as decisões neles previstas ou deles derivadas contenham disposições de efeitos semelhantes aos das disposições estabelecidas no n.º 2, alíneas a), b) e c).
 
 4. Todos os elementos dos contratos de entrega de leite cru celebrados por agricultores, recoletores ou transformadores de leite cru, incluindo os referidos no n.º 2, alínea c), são negociados livremente entre as partes.
 
-Sem prejuízo do primeiro parágrafo, é aplicável uma das seguintes disposições ou ambas:
+Não obstante o primeiro parágrafo, é aplicável uma ou mais das seguintes disposições:
 
-a) Caso decida tornar obrigatórios os contratos escritos para a entrega de leite cru nos termos do n.º 1, o Estado-Membro pode estabelecer uma duração mínima aplicável apenas aos contratos escritos entre o agricultor e o primeiro comprador de leite cru; essa duração mínima deve ser de pelo menos seis meses e não pode prejudicar o correto funcionamento do mercado interno;
+a) Caso decida tornar obrigatórios os contratos escritos para a entrega de leite cru nos termos do n.º 1, o Estado-Membro pode estabelecer:
+
+i) a obrigação de as partes chegarem a acordo sobre a relação entre uma determinada quantidade entregue e o preço a pagar por essa entrega,
+
+ii) uma duração mínima, aplicável apenas aos contratos escritos entre um agricultor e o primeiro comprador de leite cru; essa duração mínima é pelo menos de seis meses e não pode prejudicar o correto funcionamento do mercado interno;
 
 b) Caso decida que o primeiro comprador de leite cru tem de apresentar uma proposta escrita de contrato ao agricultor nos termos do n.º 1, o Estado-Membro pode prever que a proposta tenha de incluir uma duração mínima do contrato nos termos estabelecidos pela legislação nacional aplicável nesta matéria; essa duração mínima deve ser de pelo menos seis meses e não pode prejudicar o correto funcionamento do mercado interno.
 

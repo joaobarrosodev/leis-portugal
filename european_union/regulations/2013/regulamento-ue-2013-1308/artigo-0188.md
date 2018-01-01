@@ -1,7 +1,7 @@
-###### Artigo 188.º — Outras competências de execução
+###### Artigo 188.º — Processo de repartição de contingentes pautais
 
-1. A Comissão adota atos de execução relativos à gestão do processo que garantam que as quantidades disponíveis no contingente pautal não sejam excedidas, designadamente fixando um coeficiente de atribuição para cada pedido caso se atinjam as quantidades disponíveis, recusando pedidos pendentes e, sempre que necessário, suspendendo a apresentação de pedidos.
+1. Através de uma publicação adequada na Internet, a Comissão torna públicos os resultados da repartição dos contingentes pautais relativamente aos pedidos notificados, tendo em conta os contingentes pautais disponíveis e os pedidos notificados.
 
-2. A Comissão pode adotar atos de execução relativos à reatribuição das quantidades não utilizadas.
+2. A publicação referida no n.º 1 faz também referência, quando apropriado, à necessidade de rejeitar pedidos pendentes, de suspender a apresentação de pedidos ou de atribuir as quantidades não utilizadas.
 
-3. Os atos de execução referidos no presente artigo são adotados sem aplicar o procedimento a que se refere o artigo 229.º, n.^os^ 2 ou 3.
+3. Os Estados-Membros emitem certificados de importação e de exportação para as quantidades solicitadas no âmbito dos contingentes pautais de importação e de exportação, sujeitos aos respetivos coeficientes de atribuição e após a sua publicação pela Comissão nos termos do n.º 1.

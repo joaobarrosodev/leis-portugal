@@ -1,6 +1,6 @@
 ###### Artigo 149.º — Negociações contratuais no setor do leite e dos produtos lácteos
 
-1. Uma organização de produtores do setor do leite e dos produtos lácteos reconhecida ao abrigo do artigo 152.º, n.º 3, pode negociar em nome dos seus membros agricultores, relativamente a uma parte ou à totalidade da sua produção conjunta, os contratos para a entrega de leite cru por um agricultor a um transformador de leite cru ou a um recoletor na aceção do artigo 148.º, n.º 1, terceiro parágrafo.
+1. Uma organização de produtores do setor do leite e dos produtos lácteos reconhecida ao abrigo do artigo 161.º, n.º 1, pode negociar em nome dos seus membros agricultores, relativamente a uma parte ou à totalidade da sua produção conjunta, os contratos para a entrega de leite cru por um agricultor a um transformador de leite cru ou a um recoletor na aceção do artigo 148.º, n.º 1, terceiro parágrafo.
 
 2. As negociações pela organização de produtores podem realizar-se:
 
@@ -36,7 +36,7 @@ As decisões referidas no presente número não são aplicáveis antes da data d
 
 7. Para efeitos do presente artigo, entende-se por:
 
-a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^21^](http://publications.europa.eu/resource/cellar/dee73930-7351-4565-b6da-19f7b7c016a1.0015.02/DOC_1#E0021));
+a) «Autoridade nacional da concorrência», a autoridade referida no artigo 5.º do Regulamento (CE) n.º 1/2003 do Conselho ([^22^](http://publications.europa.eu/resource/cellar/5a8a643a-4564-4854-acb5-13f2e46c0175.0015.02/DOC_1#E0022));
 
 b) «PME», uma micro, pequena ou média empresa, na aceção da Recomendação 2003/361/CE.
 

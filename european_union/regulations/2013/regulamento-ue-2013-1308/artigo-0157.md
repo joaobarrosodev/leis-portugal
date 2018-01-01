@@ -34,7 +34,13 @@ xii) incentivo ao consumo saudável e responsável dos produtos no mercado inter
 
 xiii) promoção do consumo e/ou fornecimento de informações relativas aos produtos nos mercados interno e externo;
 
-xiv) contribuição para a gestão dos subprodutos e para a redução e gestão dos resíduos.
+xiv) contribuição para a gestão dos subprodutos e para a redução e gestão dos resíduos;
+
+xv) definir cláusulas-tipo de partilha de valor, na aceção do artigo 172.º-A, incluindo os ganhos e as perdas registados no mercado, para determinar a forma como qualquer evolução dos preços pertinentes de mercado dos produtos em causa ou de outros mercados de matérias primas deve ser repartida entre eles;
+
+xvi) aplicar medidas para prevenir e gerir os riscos para a saúde animal, os riscos fitossanitários e os riscos ambientais.
+
+1-A. Mediante pedido, os Estados-Membros podem decidir conceder mais do que um reconhecimento a uma organização interprofissional que opere em vários dos setores referidos no artigo 1.º, n.º 2, desde que a organização interprofissional em causa preencha as condições referidas no n.º 1 e, se for caso disso, no n.º 3, em relação a cada um dos setores para os quais solicita o reconhecimento.
 
 2. Em casos devidamente justificados, os Estados-Membros podem decidir, com base em critérios objetivos e não discriminatórios que a condição no artigo 158.º, n.º 1, alínea c), é cumprida pela limitação do número de organizações interprofissionais a nível regional ou nacional, se tal estiver previsto pelas regras nacionais em vigor antes de 1 de janeiro de 2014 e desde que tal não prejudique o bom funcionamento do mercado interno.
 
@@ -66,4 +72,8 @@ ix) desenvolver métodos e instrumentos que permitam melhorar a qualidade dos pr
 
 x) explorar o potencial da agricultura biológica e proteger e promover este tipo de agricultura, bem como a produção de produtos com denominações de origem, marcas de qualidade e indicações geográficas; e
 
-xi) promover a produção integrada ou outros métodos de produção respeitadores do ambiente.
+xi) promover a produção integrada ou outros métodos de produção respeitadores do ambiente;
+
+xii) definir cláusulas-tipo de partilha de valor, na aceção do artigo 172.º-A, incluindo os ganhos e as perdas registados no mercado, para determinar a forma como qualquer evolução dos preços pertinentes de mercado dos produtos em causa ou de outros mercados de matérias primas deve ser repartida entre eles; e
+
+xiii) aplicar medidas para prevenir e gerir os riscos para a saúde animal, os riscos fitossanitários e os riscos ambientais.

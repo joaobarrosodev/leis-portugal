@@ -18,7 +18,7 @@ g) À observância das normas de comercialização em caso de retiradas;
 
 h) Às despesas de transporte, triagem e embalagem em caso de distribuição gratuita;
 
-i) Às medidas de promoção, comunicação e formação em caso de prevenção e gestão de crises;
+i) Às medidas de promoção, comunicação, formação e acompanhamento em casos de prevenção e gestão de crises;
 
 j) À aplicação de operações de retirada, colheita em verde, não colheita e medidas de seguros de colheita;
 
