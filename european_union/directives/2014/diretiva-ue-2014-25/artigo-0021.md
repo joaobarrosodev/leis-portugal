@@ -8,7 +8,7 @@ b) Os serviços de arbitragem e de conciliação;
 
 c) Qualquer dos seguintes serviços jurídicos:
 
-i) representação de um cliente por um advogado, na aceção do artigo 1.o da Diretiva 77/249/CEE do Conselho ([^32^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0032)):
+i) representação de um cliente por um advogado, na aceção do artigo 1.o da Diretiva 77/249/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/77c2dd0d-a43f-4d86-a6f1-14f1f0e6a8c3.0015.02/DOC_1#E0003)):
 
 — numa arbitragem ou conciliação realizada num Estado-Membro ou num país terceiro ou perante uma instância internacional de arbitragem ou conciliação, ou
 
@@ -22,7 +22,7 @@ iv) em serviços jurídicos prestados por administradores ou tutores nomeados, o
 
 v) noutros serviços jurídicos que no Estado-Membro em causa estejam ligados, ainda que a título ocasional, ao exercício da autoridade pública;
 
-d) Os contratos de serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^33^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0033)), e às operações realizadas com o Fundo Europeu de Estabilidade Financeira;
+d) Os contratos de serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/77c2dd0d-a43f-4d86-a6f1-14f1f0e6a8c3.0015.02/DOC_1#E0004)), e às operações realizadas com o Fundo Europeu de Estabilidade Financeira;
 
 e) Os empréstimos, relacionados ou não com a emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros;
 
@@ -32,4 +32,4 @@ g) Os serviços públicos de transporte de passageiros por caminho de ferro ou m
 
 h) Os serviços de defesa civil, proteção civil e prevenção de riscos que sejam prestados por organizações ou associações sem fins lucrativos e que sejam abrangidos pelos seguintes códigos CPV: 75250000-3, 75251000-0, 75251100-1, 75251110-4, 75251120-7, 75252000-7, 75222000-8, 98113100-9 e 85143000-3, exceto serviços de transporte de doentes em ambulância;
 
-i) Os contratos de tempo de antena ou de fornecimento de programas adjudicados a prestadores de serviços de comunicação social audiovisuais ou radiofónicos. Para efeitos do presente artigo, os «serviços de comunicação social audiovisuais» têm o mesmo significado que no artigo 1.o, n.o 1, alínea d), da Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^34^](http://publications.europa.eu/resource/cellar/01d39ebd-21ee-403c-802d-6c0a0f6230bb.0015.02/DOC_1#E0034)). O termo «programa» tem o mesmo significado que no artigo 1.o, n.o 1, alínea b), dessa diretiva, mas inclui também programas de rádio e os respetivos conteúdos. Além disso, para efeitos da presente disposição, o termo «conteúdos dos programas» tem o mesmo significado que o de «programa».
+i) Os contratos de tempo de antena ou de fornecimento de programas adjudicados a prestadores de serviços de comunicação social audiovisuais ou radiofónicos. Para efeitos do presente artigo, os «serviços de comunicação social audiovisuais» têm o mesmo significado que no artigo 1.o, n.o 1, alínea d), da Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/77c2dd0d-a43f-4d86-a6f1-14f1f0e6a8c3.0015.02/DOC_1#E0005)). O termo «programa» tem o mesmo significado que no artigo 1.o, n.o 1, alínea b), dessa diretiva, mas inclui também programas de rádio e os respetivos conteúdos. Além disso, para efeitos da presente disposição, o termo «conteúdos dos programas» tem o mesmo significado que o de «programa».
