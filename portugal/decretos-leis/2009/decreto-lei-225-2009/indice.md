@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Publicidade](artigo-0010.md)
 
+[Artigo 9.º-A — Autarquias locais das Regiões Autónomas dos Açores e da Madeira](artigo-0009-a.md)
+
 ### Capítulo III — Fundo de Emergência Municipal
 
 [Artigo 11.º — Objecto](artigo-0011.md)
@@ -35,3 +37,5 @@
 [Artigo 13.º — Financiamento do Fundo](artigo-0013.md)
 
 [Artigo 14.º — Administração](artigo-0014.md)
+
+[Assinatura](assinatura.md)
