@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-01-26 | REGULAMENTO DE EXECUÇÃO (UE) N. o 52/2013 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 e mais 1 ato |
 | 2013-12-31 | leis-portugal (ato por identificar) |
+| 2018-01-01 | leis-portugal (ato por identificar) |

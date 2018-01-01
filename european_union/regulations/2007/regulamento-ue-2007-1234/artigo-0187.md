@@ -1,3 +1,0 @@
-###### Artigo 187.º — Perturbações causadas pelas cotações ou pelos preços no mercado mundial
-
-Se, no que se refere aos produtos dos sectores dos cereais, do arroz, do açúcar e do leite e produtos lácteos, as cotações ou os preços, no mercado mundial, de um ou vários produtos atingirem um nível que perturbe, ou ameace perturbar, o abastecimento do mercado comunitário e essa situação for susceptível de perdurar ou de se agravar, a Comissão pode adoptar as medidas necessárias para o sector em causa. A Comissão pode, designadamente, suspender os direitos de importação, no todo ou em parte, para certas quantidades.

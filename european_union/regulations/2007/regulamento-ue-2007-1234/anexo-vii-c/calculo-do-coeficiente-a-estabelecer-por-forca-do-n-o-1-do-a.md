@@ -1,5 +1,0 @@
-### CÁLCULO DO COEFICIENTE A ESTABELECER POR FORÇA DO N.º 1 DO ARTIGO 52.º-A
-
-1. Para efeitos do cálculo estabelecido no ponto 2, entende-se por: a) «Coeficiente a nível do Estado-Membro»: o coeficiente a estabelecer de acordo com o ponto 2; b) «Redução»: o valor obtido dividindo a renúncia total a quotas de açúcar no Estado-Membro, incluindo as renúncias na campanha de comercialização a que se aplica a retirada, pela quota nacional de açúcar fixada no anexo III do Regulamento (CE) n.º 318/2006, na versão aplicável em 1 de Julho de 2006. No caso dos Estados-Membros que não eram membros da Comunidade em 1 de Julho de 2006, a referência a esse anexo remete para a versão aplicável na data da sua adesão à Comunidade; c) «Coeficiente»: o coeficiente estabelecido pela Comissão de acordo com o n.º 2 do artigo 52.º
-
-2. Para as campanhas de comercialização de 2008/2009 e 2009/2010, o coeficiente a nível do Estado-Membro é igual ao coeficiente aumentado por [(1/0,6) × redução] × (1 – coeficiente). Se o resultado for superior a 1, o coeficiente aplicável é igual a 1.

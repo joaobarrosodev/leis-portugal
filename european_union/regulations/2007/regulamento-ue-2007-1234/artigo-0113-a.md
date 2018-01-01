@@ -1,9 +1,0 @@
-###### Artigo 113.º-A — Requisitos adicionais para a comercialização dos produtos do sector das frutas e produtos hortícolas
-
-1. Os produtos do sector das frutas e produtos hortícolas que se destinem a ser vendidos no estado fresco ao consumidor só podem ser comercializados se forem de qualidade sã, leal e comercial e se o país de origem for indicado.
-
-2. As normas de comercialização a que se referem o n.º 1 do presente artigo e as alíneas b) e c) do n.º 1 do artigo 113.º são aplicáveis em todos os estádios da comercialização, incluindo a importação e a exportação, salvo disposição em contrário da Comissão.
-
-3. O detentor dos produtos dos sectores das frutas e produtos hortícolas e dos produtos transformados à base de frutas e produtos hortícolas abrangidos pelas normas de comercialização só pode expor, pôr à venda, vender, entregar ou comercializar esses produtos de qualquer outra forma na Comunidade, se estiverem em conformidade com as referidas normas, cabendo-lhe garantir essa conformidade.
-
-4. Além do disposto no segundo parágrafo do n.º 3 do artigo 113.º e sem prejuízo de quaisquer disposições específicas que possam ser aprovadas pela Comissão nos termos do artigo 194.º, designadamente no respeitante à aplicação coerente nos Estados-Membros dos controlos de conformidade, os Estados-Membros controlam selectivamente, com base numa análise de riscos, a conformidade dos produtos dos sectores das frutas e produtos hortícolas e dos produtos transformados à base de frutas e produtos hortícolas com as respectivas normas de comercialização. Esses controlos devem centrar-se nos estádios anteriores à saída das zonas de produção, no momento do acondicionamento ou do carregamento dos produtos. Para os produtos provenientes de países terceiros, os controlos são efectuados antes da introdução em livre prática.

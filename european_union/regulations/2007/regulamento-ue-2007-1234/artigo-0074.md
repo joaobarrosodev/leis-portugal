@@ -1,9 +1,0 @@
-###### Artigo 74.º — Transferências de quotas juntamente com as terras
-
-1. As quotas individuais são transferidas com a exploração para os produtores que a retomem, em caso de venda, arrendamento, transmissão por herança ou herança antecipada, ou de qualquer outra transferência que tenha efeitos jurídicos comparáveis para os produtores, segundo regras a determinar pelos Estados-Membros tendo em conta as superfícies utilizadas para a produção leiteira ou outros critérios objectivos e eventuais acordos entre as partes. A parte da quota que não seja transferida, quando aplicável, com a exploração é acrescentada à reserva nacional.
-
-2. Sempre que, nos termos do n.º 1, tenham sido ou sejam transferidas quotas através de arrendamentos rurais ou por outros meios que tenham efeitos jurídicos comparáveis, os Estados-Membros podem determinar, com base em critérios objectivos e para que as quotas sejam exclusivamente atribuídas aos produtores, que a quota não seja transferida com a exploração.
-
-3. Em caso de transferência de terras para autoridades públicas e/ou por motivos de utilidade pública ou quando a transferência for efectuada para fins não agrícolas, os Estados-Membros devem prever a aplicação das disposições necessárias à salvaguarda dos legítimos interesses das partes e, nomeadamente, que o produtor cujas terras são transferidas tenha condições para prosseguir a produção leiteira, caso pretenda fazê-lo.
-
-4. Na ausência de acordo entre as partes, no caso de arrendamentos rurais que caduquem sem recondução possível em condições análogas ou em situações com efeitos jurídicos comparáveis, as quotas individuais disponíveis são transferidas, total ou parcialmente, para os produtores que os retomem, segundo disposições adoptadas pelos Estados-Membros, tendo em conta os interesses legítimos das partes.

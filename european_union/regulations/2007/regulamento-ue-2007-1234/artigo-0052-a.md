@@ -1,5 +1,0 @@
-###### Artigo 52.º-A — Retirada de açúcar nas campanhas de comercialização de 2008/2009 e 2009/2010
-
-1. Em derrogação do n.º 2 do artigo 52.º do presente regulamento, para os Estados-Membros cuja quota nacional de açúcar tenha sido reduzida em consequência de renúncias a quotas ao abrigo do artigo 3.º e do n.º 4 do artigo 4.º-A do Regulamento (CE) n.º 320/2006, e relativamente às campanhas de comercialização de 2008/2009 e 2009/2010, o coeficiente aplicável é fixado pela Comissão em aplicação do anexo VII-C do presente regulamento.
-
-2. Uma empresa que, ao abrigo das alíneas a) ou b) do n.º 1 do artigo 3.º do Regulamento (CE) n.º 320/2006, renuncie, com efeitos a partir da campanha de comercialização seguinte, à totalidade da quota que lhe tenha sido atribuída, se o solicitar, não fica sujeita à aplicação dos coeficientes a que se refere o n.º 2 do artigo 52.º do presente regulamento. O pedido deve ser apresentado antes do final da campanha de comercialização a que se aplica a retirada.

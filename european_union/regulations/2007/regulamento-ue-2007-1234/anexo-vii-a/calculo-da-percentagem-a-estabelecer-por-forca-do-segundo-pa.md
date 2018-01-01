@@ -1,5 +1,0 @@
-### CÁLCULO DA PERCENTAGEM A ESTABELECER POR FORÇA DO SEGUNDO PARÁGRAFO DO N.º 2 DO ARTIGO 59.º
-
-1. Para efeitos do cálculo estabelecido no ponto 2, entende-se por: a) «Percentagem a nível do Estado-Membro»: a percentagem a estabelecer de acordo com o ponto 2 para efeitos da determinação da quantidade total a reduzir a nível do Estado-Membro em causa; b) «Percentagem comum»: a percentagem comum estabelecida pela Comissão de acordo com o primeiro parágrafo do n.º 2 do artigo 59.º; c) «Redução»: o valor obtido dividindo a renúncia total a quotas no Estado-Membro pela quota nacional fixada no anexo III do Regulamento (CE) n.º 318/2006, na versão aplicável em 1 de Julho de 2006. No caso dos Estados-Membros que não eram membros da Comunidade em 1 de Julho de 2006, a referência a esse anexo remete para a versão aplicável na data da sua adesão à Comunidade.
-
-2. A percentagem a nível do Estado-Membro é a que resulta da multiplicação da percentagem comum por 1 – [(1/0,6) × redução]. Se o resultado for inferior a zero, a percentagem aplicável é igual a zero.

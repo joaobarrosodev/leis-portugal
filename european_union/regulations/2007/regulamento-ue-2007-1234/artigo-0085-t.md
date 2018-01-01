@@ -1,3 +1,0 @@
-###### Artigo 85.º-T — Condicionalidade
-
-Sempre que seja estabelecido que um agricultor não respeitou na sua exploração, em algum momento durante três anos após o pagamento do prémio ao arranque, os requisitos legais de gestão e as boas condições agrícolas e ambientais a que se referem os artigos 3.º a 7.º do Regulamento (CE) n.º 1782/2003 e que esse incumprimento resulta de um acto ou omissão directamente imputável ao agricultor, o montante do pagamento é reduzido ou cancelado, parcial ou totalmente, em função das gravidade, extensão, permanência e reiteração do incumprimento, e, se for caso disso, o agricultor é obrigado a reembolsá-lo de acordo com as condições fixadas nas referidas disposições.

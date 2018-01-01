@@ -1,3 +1,0 @@
-### IX. Sanções
-
-Sem prejuízo de quaisquer disposições específicas que possam ser adoptadas pela Comissão em conformidade com o artigo 194.º do presente regulamento, os Estados-Membros fixam as regras relativas às sanções aplicáveis em caso de infracção às disposições do artigo 113.º-B e do presente anexo e tomam todas as medidas necessárias para garantir a sua aplicação. As sanções previstas devem ser efectivas, proporcionadas e dissuasivas. Até 1 de Julho de 2009 os Estados-Membros notificam a Comissão das disposições relativas às sanções, devendo notificá-la imediatamente de qualquer alteração posterior que lhes diga respeito.
