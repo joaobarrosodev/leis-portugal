@@ -8,7 +8,7 @@
 
 4 - No caso de o interessado não juntar no prazo de 50 dias os elementos solicitados pela CCDR nos termos do número anterior ou de os juntar de forma deficiente ou insuficiente, o procedimento de avaliação de incidências ambientais é encerrado, devendo a CCDR notificar desse facto a entidade licenciadora e o promotor.
 
-5 - No prazo de 10 dias a contar da receção dos elementos mencionados no n.º 2 ou da receção dos elementos adicionais referidos no n.º 3 do presente artigo, a CCDR promove a publicação de aviso contendo os elementos referidos nas alíneas a), b), j) e m) do n.º 1 do artigo 14.º do RJAIA, a identificação dos documentos que integram o procedimento, a indicação do local e data onde estes se encontram disponíveis para consulta e o prazo de duração da consulta pública, que é de 20 dias.
+5 - No prazo de 10 dias a contar da receção dos elementos mencionados no n.º 2 ou da receção dos elementos adicionais referidos no n.º 3 do presente artigo, a CCDR procede à divulgação da identificação do projeto, do seu proponente e localização, da entidade competente para o autorizar ou licenciar e das entidades junto das quais é possível apresentar opiniões, sugestões e outros contributos, bem como a identificação dos documentos que integram o procedimento, a indicação do local onde estes se encontram disponíveis para consulta, e o prazo de duração da consulta pública, que é de 20 dias.
 
 6 - Em razão das especificidades do projeto ou do estudo de incidências ambientais, a CCDR pode promover a consulta de outras entidades, as quais devem pronunciar-se no prazo de 20 dias.
 
@@ -17,5 +17,7 @@
 8 - A não emissão de parecer no prazo de 20 dias contados da data de promoção das consultas previstas nos números anteriores equivale à emissão de parecer favorável.
 
 9 - As consultas previstas nos números anteriores são dispensadas se os respetivos pareceres, com uma antiguidade não superior a um ano, forem apresentados com o pedido formulado pelo interessado ao abrigo do artigo 33.º-J.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 152-B/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-b-2017-114337013), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
