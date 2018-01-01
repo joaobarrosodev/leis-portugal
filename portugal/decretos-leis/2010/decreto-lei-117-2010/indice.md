@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
 
-[Artigo 2.º — Biocombustíveis, biomassa e biolíquidos](artigo-0002.md)
+[Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Produção e critérios de sustentabilidade
 
@@ -52,13 +52,15 @@
 
 [Artigo 19.º — Pequenos produtores dedicados](artigo-0019.md)
 
+[Artigo 19.º-A — Leilões de TdB](artigo-0019-a.md)
+
 ### Capítulo IV — Coordenação e supervisão
 
 [Artigo 20.º — Verificação do cumprimento dos critérios de sustentabilidade](artigo-0020.md)
 
 [Artigo 21.º — Regulamento da Entidade Coordenadora](artigo-0021.md)
 
-[Artigo 22.º — Supervisão](artigo-0022.md)
+[Artigo 22.º — Fiscalização](artigo-0022.md)
 
 [Artigo 23.º — Comunicação à Comissão Europeia](artigo-0023.md)
 
@@ -93,3 +95,7 @@
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Teor energético dos combustíveis para transportes](anexo-ii/anexo.md)
+
+[Anexo III](anexo-iii/anexo.md)
+
+[Anexo IV](anexo-iv/anexo.md)

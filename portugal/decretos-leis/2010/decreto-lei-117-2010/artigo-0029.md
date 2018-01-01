@@ -13,3 +13,5 @@ b) Ter-se constituído como entreposto fiscal de transformação até ao final N
 a) A cada produtor ser atribuída uma quantidade correspondente a metade da quantidade de biodiesel por si incorporada no consumo no ano anterior;
 
 b) A quantidade remanescente ser distribuída por todos os produtores que a ela se candidatem, de forma proporcional à capacidade instalada, não sendo considerado para este efeito os valores de capacidade instalada que superem as 120 000 t.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01

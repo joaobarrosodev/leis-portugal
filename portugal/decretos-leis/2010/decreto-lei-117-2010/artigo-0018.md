@@ -1,9 +1,11 @@
 ###### Artigo 18.º — Cancelamento dos TdB
 
-1 - A verificação do cumprimento da obrigação de incorporação prevista no n.º 1 do artigo 11.º é efetuada trimestralmente pela ENMC, E. P. E.
+1 - A verificação do cumprimento da obrigação de incorporação prevista no n.º 1 do artigo 11.º é efetuada trimestralmente pela entidade fiscalizadora especializada para o setor energético.
 
-2 - Para efeitos do disposto no número anterior, os incorporadores apresentamos TdB comprovativos da obrigação de incorporação junto da ENMC, E. P. E., até ao final do mês seguinte ao trimestre a que esta respeita.
+2 - Para efeitos do disposto no número anterior, os incorporadores apresentamos TdB comprovativos da obrigação de incorporação junto da entidade fiscalizadora especializada para o setor energético, até ao final do mês seguinte ao trimestre a que esta respeita.
 
-3 - A ENMC, E. P. E., procede ao cancelamento dos TdB apresentados ao abrigo do n.º 2 do artigo 11.º e do número anterior.
+3 - A entidade fiscalizadora especializada para o setor energético, procede ao cancelamento dos TdB apresentados ao abrigo do n.º 2 do artigo 11.º e do número anterior.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2016 - Diário da República n.º 211/2016, Série I de 2016-11-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2016-75644170), em vigor a partir de 2016-11-04

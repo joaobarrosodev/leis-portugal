@@ -1,7 +1,11 @@
 ###### Artigo 23.º — Comunicação à Comissão Europeia
 
-1 - A DGEG comunica à Comissão Europeia, de dois em dois anos, a começar em 2013, as quantidades de biocombustíveis incorporadas no consumo nos dois anos anteriores.
+1 - A DGEG comunica à Comissão Europeia, de dois em dois anos, até 31 de dezembro, com início em 2017, as quantidades de biocombustíveis incorporadas no consumo nos dois anos anteriores.
 
-2 - Na comunicação referida no número anterior são consideradas a dobrar as quantidades de biocombustíveis provenientes de resíduos, detritos, material celulósico não alimentar e material lenho-celulósico.
+2 - Na comunicação referida no número anterior, as quantidades de biocombustíveis provenientes das matérias-primas e outros combustíveis enumerados no Anexo IV do presente decreto-lei são consideradas a dobrar.
 
-3 - Esta comunicação deve ainda incluir um capítulo referente à análise da verificação do cumprimento dos critérios de sustentabilidade previstos nos artigos 4.º, 6.º, 7.º e 8.º
+3 - A comunicação deve conter informação relativa ao desenvolvimento e partilha de biocombustíveis produzidos a partir de matérias-primas enumeradas no anexo IV ao presente decreto-lei, incluindo uma avaliação de recursos centrada nos aspetos de sustentabilidade relacionados com o efeito de substituição de produtos da alimentação humana e animal pela produção de biocombustível, tendo devidamente em conta os princípios da hierarquia de resíduos estabelecidos no Decreto-Lei n.º 178/2006, de 5 de setembro, na sua redação atual, e o princípio da utilização da biomassa em cascata levando em consideração as circunstâncias económicas e tecnológicas, regionais e locais, a manutenção do necessário teor de carbono nos solos e a qualidade dos solos e dos ecossistemas.
+
+4 - Esta comunicação deve ainda incluir um capítulo referente à análise da verificação do cumprimento dos requisitos de sustentabilidade previstos nos artigos 4.º, 6.º, 7.º e 8.º e à indicação das quantidades de biocombustíveis e de biolíquidos, em teor energético, que correspondem a cada uma das categorias de matérias-primas enumeradas no anexo III ao presente decreto-lei, bem como informação relativa às medidas tomadas para assegurar a fiabilidade e a proteção contra a fraude, de forma a prevenir que as matérias-primas sejam intencionalmente modificadas ou rejeitadas para poderem ser abrangidas pelo anexo IV ao presente decreto-lei.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01

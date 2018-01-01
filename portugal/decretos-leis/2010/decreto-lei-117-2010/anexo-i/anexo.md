@@ -66,19 +66,19 @@ CH(índice 4) - 23.
 
 7 - A contabilização anual das emissões provenientes de alterações do carbono armazenado devidas a alterações do uso do solo, el, deve ser feita dividindo as emissões totais em quantidades iguais ao longo de 20 anos. Para o cálculo dessas emissões, aplica-se a seguinte fórmula:
 
-el = (CSR - CSA) x 3,664 x 1/20 x 1/P - eB
+el = (CSR-CSA) x 3,664 x 1/20 x 1/P-eB
 
 em que:
 
-el é a contabilização anual das emissões provenientes de alterações do carbono armazenado devidas a alterações do uso do solo (medidas em massa de equivalente de CO(índice 2) por unidade de energia produzida por biocombustíveis);
+3,664 é o quociente obtido dividindo a massa molecular do CO(índice 2) (44,010 g/mol) pela massa molecular do carbono (12,011 g/mol);
 
-CSR é o carbono armazenado por unidade de superfície associado ao uso de referência do solo (medido em massa de carbono por unidade de superfície, incluindo solo e vegetação). O uso de referência do solo reporta-se a Janeiro de 2008, ou 20 anos antes da obtenção da matéria-prima, caso esta última data seja posterior;
+el, é a contabilização anual das emissões provenientes de alterações do carbono armazenado devidas a alterações do uso do solo [medidas em massa (gramas) de equivalente de CO2 por unidade de energia de biocombustíveis ou de biolíquidos (megajoules)]. Os "terrenos de cultura" (tal como definidos pelo PIAC) e os "terrenos de culturas perenes" são considerados um uso do solo;
 
-CSA é o carbono armazenado por unidade de superfície associado ao uso efectivo do solo (medido em massa de carbono por unidade de superfície, incluindo solo e vegetação). Nos casos em que o carbono esteja armazenado durante mais de um ano, o valor atribuído ao CSA é o do armazenamento estimado por unidade de superfície passados 20 anos ou quando a cultura atingir o estado de maturação, consoante o que ocorrer primeiro;
+CSR, é o carbono armazenado por unidade de superfície associado ao uso de referência do solo (medido em massa (toneladas) de carbono por unidade de superfície, incluindo solo e vegetação). A referência de uso do solo deve ser o uso do solo em janeiro de 2008, ou 20 anos antes da obtenção da matéria-prima, consoante o que ocorrer mais tarde;
 
-P é a produtividade da cultura (medida em quantidade de energia produzida pelos biocombustíveis ou outros biolíquidos por unidade de superfície por ano);
+CSA, é o carbono armazenado por unidade de superfície associado ao uso efetivo do solo (medido em massa (toneladas) de carbono por unidade de superfície, incluindo solo e vegetação). Nos casos em que o carbono armazenado se acumule durante mais de um ano, o valor atribuído ao CSA é o do armazenamento estimado por unidade de superfície passados vinte anos ou quando a cultura atingir o estado de maturação, consoante o que ocorrer primeiro;
 
-eB é a bonificação de 29 gCO(índice 2eq)/MJ para os biocombustíveis ou outros biolíquidos cuja biomassa é obtida a partir de solos degradados reconstituídos, nas condições previstas no n.º 8.
+P, é a produtividade da cultura (medida em energia de biocombustível ou de biolíquido por unidade de superfície por ano); e eB, é a bonificação de 29 gCO2eq/MJ para os biocombustíveis ou os biolíquidos cuja biomassa é obtida a partir de solos degradados reconstituídos, nas condições previstas no n.º 8.
 
 8 - A bonificação de 29 gCO(índice 2eq)/MJ é atribuída se existirem elementos que atestem que o terreno em questão:
 
@@ -166,4 +166,4 @@ Total para o cultivo, processamento, transporte e distribuição
 
 (ver documento original)
 
-> Nota: [Artigo 58.º, Decreto-Lei n.º 84/2022 - Diário da República n.º 236/2022, Série I de 2022-12-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2022-204502328) Os anexos i e ii do presente decreto-lei mantiveram-se em vigor até à publicação da Portaria n.º 110-A/2023, de 24 de abril, ou seja, até 24 de abril de 2023.
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 152-C/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-c-2017-114337041), em vigor a partir de 2018-01-01
