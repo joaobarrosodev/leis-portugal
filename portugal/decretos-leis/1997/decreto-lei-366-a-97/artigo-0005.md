@@ -26,6 +26,8 @@ a) Nas fases de conceção e de produção de novas embalagens, diligenciar no s
 
 b) Promover a reciclagem de resíduos de embalagens, bem como dos seus componentes e materiais, integrando-os como matéria-prima secundária nos seus processos produtivos, sempre que possível e em quantidades progressivamente crescentes.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181), em vigor a partir de 2016-11-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2015 - Diário da República n.º 70/2015, Série I de 2015-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2015-66953313), em vigor a partir de 2015-04-11

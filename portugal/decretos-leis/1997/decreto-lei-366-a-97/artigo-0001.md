@@ -6,6 +6,8 @@
 
 3 - O disposto no presente diploma não prejudica a legislação em vigor em matéria de transporte de embalagens e produtos embalados, bem como a legislação em matéria de qualidade das embalagens, nomeadamente quanto à segurança, protecção da saúde e higiene dos produtos embalados, e ainda as disposições relativas aos resíduos perigosos, nos termos do disposto na legislação em vigor.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 110/2013 - Diário da República n.º 148/2013, Série I de 2013-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2013-498526), em vigor a partir de 2013-08-07
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2006 - Diário da República n.º 101/2006, Série I-A de 2006-05-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2006-284949), em vigor a partir de 2006-05-30

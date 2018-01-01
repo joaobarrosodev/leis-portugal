@@ -28,6 +28,8 @@ c) Pelo encaminhamento dos resíduos de embalagens presentes nos resíduos urban
 
 8 - Os produtores de resíduos de embalagens não urbanas têm de proceder, dentro das suas instalações, à recolha selectiva e triagem desses resíduos e providenciar a sua valorização, directamente em unidades devidamente licenciadas para o efeito ou de acordo com o disposto no artigo seguinte.
 
+> Revogado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2016 - Diário da República n.º 212/2016, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2016-75662181), em vigor a partir de 2016-11-05
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2015 - Diário da República n.º 70/2015, Série I de 2015-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2015-66953313), em vigor a partir de 2015-04-11
