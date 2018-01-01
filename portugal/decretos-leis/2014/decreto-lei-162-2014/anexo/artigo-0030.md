@@ -6,7 +6,7 @@ a) Terrenos, salvo no caso de se destinarem à exploração de concessões minei
 
 b) Construção, aquisição, reparação e ampliação de quaisquer edifícios, salvo quando afetos a atividades produtivas ou administrativas;
 
-c) Viaturas ligeiras de passageiros ou mistas, barcos de recreio e aeronaves de turismo;
+c) Viaturas ligeiras de passageiros ou mistas, salvo quando afetas à exploração de serviço público de transportes ou destinadas a serem alugadas no exercício da atividade normal do sujeito passivo, barcos de recreio e aeronaves de turismo;
 
 d) Artigos de conforto ou decoração, salvo equipamento hoteleiro afeto a exploração turística;
 
@@ -22,4 +22,4 @@ e) Ativos afetos a atividades no âmbito de acordos de concessão ou de parceria
 
 6 - Quando ocorra a transmissão onerosa dos ativos em que seja concretizado o reinvestimento dos lucros retidos antes de decorrido o prazo previsto no número anterior, o sujeito passivo deve reinvestir, no mesmo período de tributação ou no período de tributação seguinte, o respetivo valor de realização em aplicações relevantes nos termos do presente artigo, os quais devem ser detidos, pelo menos, pelo período necessário para completar aquele prazo.
 
-> Nota: [Artigo 360.º, Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436) As alterações dos prazos previstos no n.º 1 do artigo 29.º e no n.º 5 do artigo 30.º do CFI, são aplicáveis aos prazos em curso no primeiro dia do período de tributação relativo a 2020.
+> Alterado pelo/a Artigo 284.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
