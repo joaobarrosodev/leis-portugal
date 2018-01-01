@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-10-01 | Lei n.º 122/2015 |
 | 2017-05-01 | Lei n.º 8/2017 |
 | 2017-06-17 | Decreto-Lei n.º 68/2017 |
+| 2018-01-01 | Declaração de Retificação n.º 6/2018 e mais 1 ato |
