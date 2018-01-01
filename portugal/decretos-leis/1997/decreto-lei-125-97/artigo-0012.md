@@ -15,3 +15,5 @@ b) Da aplicação do disposto no artigo 11.º do Decreto-Lei n.º 262/89, de 17 
 5 - A manutenção das instalações de gás dos edifícios é da responsabilidade dos seus proprietários.
 
 6 - As partes comuns das instalações de gás dos edifícios ficam sujeitas às inspecções quinquenais, nos termos estabelecidos no artigo 13.º do Decreto-Lei n.º 262/89, de 17 de Agosto.
+
+> Revogado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 97/2017 - Diário da República n.º 154/2017, Série I de 2017-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2017-107987278), em vigor a partir de 2018-01-01
