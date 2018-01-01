@@ -12,4 +12,6 @@ b) Eventuais custos associados aos produtos e serviços propostos nos termos do 
 
 4 - O direito de exigir o cumprimento de condição relativa à contratação de outros produtos ou serviços financeiros acordada nos termos do n.º 2 prescreve no prazo de um ano após a sua não verificação.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 74-A/2017 - Diário da República n.º 120/2017, 1º Suplemento, Série I de 2017-06-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-a-2017-107561581), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 192/2009 - Diário da República n.º 158/2009, Série I de 2009-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/192-2009-493693), em vigor a partir de 2009-10-16
