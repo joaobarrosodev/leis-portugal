@@ -34,7 +34,7 @@ m) (Revogada.)
 
 n) No reporte, o primeiro alienante;
 
-o) Nos seguros, o tomador e, na actividade de mediação, o mediador;
+o) Nos seguros, o tomador, nos seguros de grupo contributivo, o segurado na proporção do prémio que suporte, e, na atividade de mediação, o mediador;
 
 p) (Revogada.)
 
@@ -53,6 +53,8 @@ v) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de inve
 x) Nas situações previstas na verba n.º 29 da Tabela Geral, os fundos de investimento mobiliário, fundos de investimento imobiliário, sociedades de investimento mobiliário e sociedades de investimento imobiliário.
 
 4 - (Revogado.)
+
+> Alterado pelo/a Artigo 242.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 22/2017 - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/lei/22-2017-107061810), em vigor a partir de 2017-05-24
 

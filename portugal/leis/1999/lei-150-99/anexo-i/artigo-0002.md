@@ -14,7 +14,7 @@ e) Empresas seguradoras relativamente à soma do prémio do seguro, custo da ap�
 
 f) Entidades emitentes de letras e outros títulos de crédito, entidades editantes de cheques e livranças ou, no caso de títulos emitidos no estrangeiro, a primeira entidade que intervenha na negociação ou pagamento;
 
-g) Locador e sublocador, nos arrendamentos e subarrendamentos;
+g) (Revogada);
 
 h) Outras entidades que intervenham em actos e contratos ou emitam ou utilizem os documentos, títulos ou papéis;
 
@@ -54,11 +54,15 @@ b) Nas demais transmissões gratuitas, incluindo as aquisições por usucapião,
 
 4 - (Revogado).
 
-5 - Para efeitos do disposto na alínea g) do n.º 1, é sujeito passivo:
+5 - Nas situações previstas na verba n.º 2 da Tabela Geral, é sujeito passivo do imposto o locador e o sublocador.
+
+6 - Para efeitos do disposto no número anterior, é sujeito passivo:
 
 a) Em caso de pluralidade de locadores ou de sublocadores, aquele que proceder à apresentação da declaração prevista no artigo 60.º ou o primeiro locador ou sublocador identificado na referida declaração, quando apresentada por terceiro autorizado, sem prejuízo da responsabilidade de qualquer dos locadores ou sublocadores, nos termos gerais, em caso de incumprimento da obrigação declarativa;
 
 b) No arrendamento e subarrendamento de prédio pertencente a herança indivisa ou de parte comum de prédio constituído em propriedade horizontal, a herança indivisa representada pelo cabeça de casal e o condomínio representado pelo administrador, respetivamente.
+
+> Alterado pelo/a Artigo 242.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 

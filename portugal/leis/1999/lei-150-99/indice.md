@@ -38,7 +38,9 @@
 
 [Artigo 8.º — Averbamento da isenção](anexo-i/artigo-0008.md)
 
-### Capítulo III — Valor tributável
+### Capítulo III — Obrigações acessórias e fiscalização
+
+> Alterado pelo/a Artigo 244.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 [Artigo 9.º — Valor tributável](anexo-i/artigo-0009.md)
 
@@ -152,6 +154,8 @@
 
 [Artigo 52.º — Declaração anual](anexo-i/artigo-0052.md)
 
+[Artigo 52.º-A — Declaração mensal de imposto do selo](anexo-i/artigo-0052-a.md)
+
 [Artigo 53.º — Obrigações contabilísticas](anexo-i/artigo-0053.md)
 
 [Artigo 54.º — Relação de cheques e vales do correio passados ou de outros títulos](anexo-i/artigo-0054.md)
@@ -161,6 +165,8 @@
 [Artigo 56.º — Declaração anual das entidades públicas](anexo-i/artigo-0056.md)
 
 [Artigo 57.º — Obrigações dos tribunais](anexo-i/artigo-0057.md)
+
+[Artigo 56.º-A — Declaração mensal das entidades públicas](anexo-i/artigo-0056-a.md)
 
 [Artigo 58.º — Títulos de crédito passados no estrangeiro](anexo-i/artigo-0058.md)
 
