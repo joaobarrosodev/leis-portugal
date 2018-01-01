@@ -6,7 +6,7 @@ a) A violação das proibições previstas no n.º 3 do artigo 9.º;
 
 b) A violação da proibição de proceder à operação de mistura, incluindo a diluição de resíduos perigosos nos termos do n.º 2 do artigo 21.º-A;
 
-c) A violação da proibição da mistura de óleos usados nos termos do n.º 4 do artigo 22.º-A;
+c) (Revogada);
 
 d) O exercício não licenciado das actividades de tratamento de resíduos em violação do disposto no n.º 2 do artigo 9.º e no artigo 23.º;
 
@@ -14,7 +14,7 @@ e) O incumprimento pelo operador de gestão de resíduos das medidas impostas pe
 
 f) A realização de operações de gestão de resíduos com base em licença suspensa ou revogada pela entidade licenciadora nos termos do artigo 38.º;
 
-g) A gestão de fluxos específicos de resíduos sem licença ou autorização nos termos do n.º 1 do artigo 44.º
+g) (Revogada);
 
 2 - Constitui contra-ordenação ambiental grave, punível nos termos da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e rectificada pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro, a prática dos seguintes actos:
 
@@ -48,7 +48,7 @@ o) A realização de operações de gestão de resíduos com base em licença tr
 
 p) A cessação de actividade da operação de gestão de resíduos licenciada sem a aceitação por parte da entidade licenciadora de um pedido de renúncia da respectiva licença, nos termos previstos no artigo 40.º
 
-q) A gestão de fluxos específicos de resíduos em violação das condições estabelecidas na licença ou autorização nos termos do n.º 2 do artigo 44.º;
+q)(Revogada);
 
 r) O incumprimento da obrigação de inscrição e registo de dados no SIRER, em violação do disposto no artigo 48.º;
 
@@ -79,6 +79,8 @@ g) O incumprimento dos prazos de inscrição e de registo nos termos do artigo 4
 4 - A tentativa e a negligência são puníveis.
 
 5 - Pode ser objecto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de Agosto, alterada pela Lei n.º 89/2009, de 31 de Agosto, e rectificada pela Declaração de Rectificação n.º 70/2009, de 1 de Outubro, a condenação pela prática das infracções muito graves e graves previstas nos n.os 1 e 2 quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstractamente aplicável.
+
+> Alterado pelo/a Artigo 103.º do/a [Decreto-Lei n.º 152-D/2017 - Diário da República n.º 236/2017, 2º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-d-2017-114337042), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 103/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2015-67485179), em vigor a partir de 2015-08-14
 
