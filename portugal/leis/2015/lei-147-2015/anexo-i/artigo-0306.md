@@ -10,7 +10,7 @@
 
 5 - A ASF pode apresentar à EIOPA um pedido para que esta declare a existência de uma situação adversa excecional, caso seja previsível que as empresas de seguros ou de resseguros que representem uma quota significativa do mercado ou das classes de negócio afetadas não conseguirão cumprir um dos requisitos enumerados no n.º 3.
 
-6 - Na sequência de uma declaração da EIOPA nos termos do n.º 4 do artigo 138.º da Diretiva 2009/138/CE, do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, constatando a existência de uma situação adversa excecional referida no número anterior, a ASF pode prorrogar, para as empresas afetadas, o prazo referido no número anterior por um período máximo de sete anos, tendo em consideração todos os fatores relevantes, nomeadamente a duração média das provisões técnicas.
+6 - Na sequência de uma declaração da EIOPA nos termos do n.º 4 do artigo 138.º da Diretiva 2009/138/CE, do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, constatando a existência de uma situação adversa excecional referida no número anterior, a ASF pode prorrogar, para as empresas afetadas, o prazo referido no n.º 4 por um período máximo de sete anos, tendo em consideração todos os fatores relevantes, nomeadamente a duração média das provisões técnicas.
 
 7 - Considera-se que existe uma situação adversa excecional quando a situação financeira de empresas de seguros ou de resseguros que representem uma quota significativa do mercado ou das classes de negócio afetadas seja afetada de forma grave ou adversa por uma ou mais das seguintes circunstâncias:
 
@@ -29,3 +29,5 @@ b) Declarar a cessação de uma situação adversa excecional.
 9 - No caso previsto no n.º 6, a empresa de seguros ou de resseguros apresenta, de três em três meses, à ASF um relatório sobre a evolução da situação, expondo as medidas tomadas e os progressos realizados face aos objetivos previstos no n.º 3.
 
 10 - A prorrogação do prazo referida no n.º 6 é revogada caso o relatório sobre a evolução da situação evidencie que, entre a data da verificação do incumprimento ou do risco de incumprimento do requisito de capital de solvência e a data da apresentação do relatório, não se constatam progressos significativos face aos objetivos previstos no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

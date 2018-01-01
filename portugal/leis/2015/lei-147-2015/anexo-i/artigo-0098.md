@@ -23,3 +23,9 @@
 11 - O ajustamento de volatilidade não é aplicado a carteiras de responsabilidades de seguros cuja melhor estimativa seja calculada com recurso à estrutura temporal das taxas de juro sem risco relevante que inclua o ajustamento de congruência previsto no artigo 96.º
 
 12 - Sem prejuízo do disposto no artigo 117.º, o requisito de capital de solvência não cobre o risco de perda de fundos próprios de base que resulte de alterações do ajustamento de volatilidade.
+
+13 - Quando o ajustamento de volatilidade à estrutura temporal das taxas de juro sem risco relevante for definido em ato de execução da Comissão Europeia, as empresas de seguros e de resseguros utilizam essas informações técnicas no cálculo do ajustamento de volatilidade.
+
+14 - Relativamente às moedas e aos mercados nacionais para os quais o ajustamento de volatilidade previsto no número anterior não for adotado em ato de execução da Comissão Europeia, não pode ser aplicado qualquer ajustamento de volatilidade à estrutura temporal das taxas de juro sem risco relevante a utilizar no cálculo da melhor estimativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

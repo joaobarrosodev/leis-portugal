@@ -4,7 +4,7 @@
 
 a) Apreensão e perda, a favor do Estado, do objeto da infração e do benefício económico obtido pelo infrator através da sua prática, com observância, na parte aplicável, do disposto no regime geral das contraordenações;
 
-b) Quando o agente seja pessoa singular, inibição do exercício de funções de administração, direção, chefia, titularidade de órgãos sociais, representação, mandato e fiscalização nas entidades sujeitas à supervisão da ASF e nas que com estas se encontrem em relação de domínio ou de grupo, por um período até três anos, nos casos previstos nos artigos 378.º e 379.º, ou de um a 10 anos, nos casos previstos no artigo 380.º;
+b) Quando o agente seja pessoa singular, inibição do exercício de funções de administração, direção, chefia, titularidade de órgãos sociais, representação, mandato e fiscalização nas entidades sujeitas à supervisão da ASF e nas que com estas se encontrem em relação de domínio ou de grupo, por um período até três anos, nos casos previstos nos artigos 369.º e 370.º, ou de um a 10 anos, nos casos previstos no artigo 371.º;
 
 c) Interdição total ou parcial, por um período até três anos, de celebração de contratos com novos tomadores de seguros ou segurados do ramo, modalidade, produto ou operação a que a contraordenação respeita;
 
@@ -15,3 +15,5 @@ e) Suspensão, por um período de seis meses a três anos, do exercício do dire
 f) Publicação da decisão definitiva ou transitada em julgado.
 
 2 - A publicação a que se refere a alínea f) do número anterior é efetuada, na íntegra ou por extrato, a expensas do infrator, num local idóneo para o cumprimento das finalidades de proteção dos clientes e do sistema financeiro, designadamente, num jornal nacional, regional ou local, consoante o que, no caso, se afigure mais adequado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

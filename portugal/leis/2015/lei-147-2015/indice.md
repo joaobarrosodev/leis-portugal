@@ -76,6 +76,8 @@
 
 [Artigo 37.º — Produção de efeitos](artigo-0037.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Regime jurídico de acesso e exercício da atividade seguradora e resseguradora](anexo-i/anexo.md)
 
 ## Título I — Disposições gerais

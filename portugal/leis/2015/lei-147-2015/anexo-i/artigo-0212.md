@@ -6,4 +6,6 @@
 
 3 - Se, apesar das medidas tomadas ao abrigo do número anterior, ou devido à inadequação ou inexistência dessas medidas pela autoridade de supervisão do Estado membro de origem, a empresa de resseguros persistir na situação irregular, é aplicável, com as devidas adaptações, o disposto nos n.os 3 e 4 do artigo 207.º
 
-4 - A empresa de seguros deve apresentar à ASF os documentos que lhe sejam solicitados para os efeitos dos números anteriores.
+4 - A empresa de resseguros deve apresentar à ASF os documentos que lhe sejam solicitados para os efeitos dos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

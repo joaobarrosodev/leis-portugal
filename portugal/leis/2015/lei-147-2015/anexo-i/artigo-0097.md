@@ -25,3 +25,7 @@ c) Para ativos não referidos na alínea anterior, não pode ser inferior a 35 %
 7 - A probabilidade de incumprimento referida na alínea a) do número anterior deve basear-se em estatísticas de incumprimento de longo prazo relevantes para o ativo em relação à sua duração, qualidade de crédito e classe.
 
 8 - Nos casos em que não seja possível determinar um spread de crédito fiável com base nas estatísticas de incumprimento referidas no número anterior, o spread fundamental corresponde à fração da média de longo prazo do spread sobre a taxa de juro sem risco estabelecida nas alíneas b) e c) do n.º 6.
+
+9 - Quando o spread fundamental para o cálculo do ajustamento de congruência for definido, para cada moeda pertinente e para cada duração, qualidade de crédito e classe de ativos pertinente, em ato de execução da Comissão Europeia, as empresas de seguros e de resseguros utilizam essas informações técnicas no cálculo do ajustamento de congruência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

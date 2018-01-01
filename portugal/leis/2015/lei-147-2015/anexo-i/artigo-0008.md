@@ -30,7 +30,7 @@ v) Energia nuclear;
 
 vi) Aluimento de terras;
 
-i) «Outros danos em coisas», que abrange os danos sofridos por outros bens que não os referidos nas alíneas c) a g), quando causados por evento distinto dos previstos no número anterior;
+i) 'Outros danos em coisas', que abrange os danos sofridos por outros bens que não os referidos nas alíneas c) a g), quando causados por evento distinto dos previstos na alínea anterior;
 
 j) «Responsabilidade civil de veículos terrestres motorizados», que abrange a responsabilidade resultante da utilização de veículos terrestres motorizados, incluindo a responsabilidade do transportador;
 
@@ -89,3 +89,5 @@ r) «Assistência», que abrange as seguintes modalidades:
 i) Assistência a pessoas em dificuldades no decurso de deslocações ou ausências do domicílio ou do local de residência habitual;
 
 ii) Assistência a pessoas em dificuldades em circunstâncias distintas das referidas na subalínea anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

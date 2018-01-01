@@ -37,3 +37,5 @@ b) Os elementos sujeitos a registo;
 c) Os documentos que suportam os elementos a registar;
 
 d) Os meios humanos, materiais e financeiros considerados adequados ao desempenho das funções do revisor oficial de contas a quem compete emitir a certificação legal de contas, bem como os requisitos específicos de independência que deve cumprir para efeitos do registo
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

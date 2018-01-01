@@ -6,4 +6,6 @@
 
 3 - A função responsável pela gestão das reclamações pode ser instituída por uma empresa de seguros ou por empresas de seguros que se encontrem em relação de controlo ou estreita, desde que, em qualquer caso, lhe sejam garantidas as condições necessárias a evitar conflitos de interesses.
 
-4 - Compete à função prevista no n.º 1 gerir a receção e resposta às reclamações que lhe sejam apresentadas pelos tomadores de seguros, segurados, beneficiários ou terceiros lesados, de acordo com os critérios e procedimentos fixados no respetivo regulamento de funcionamento, sem prejuízo de o tratamento e apreciação das mesmas poder ser efetuado pelas unidades orgânicas relevantes.
+4 - Compete à função prevista no n.º 2 gerir a receção e resposta às reclamações que lhe sejam apresentadas pelos tomadores de seguros, segurados, beneficiários ou terceiros lesados, de acordo com os critérios e procedimentos fixados no respetivo regulamento de funcionamento, sem prejuízo de o tratamento e apreciação das mesmas poder ser efetuado pelas unidades orgânicas relevantes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

@@ -42,10 +42,12 @@ m) Determinar a realização de auditorias financeiras e legais à empresa de se
 
 6 - A remuneração dos administradores provisórios é fixada pela ASF e constitui encargo da empresa de seguros ou de resseguros em causa.
 
-7 - Sem prejuízo de outro tipo de responsabilidade, os administradores provisórios apenas são responsáveis perante os acionistas e credores gerais da empresa de seguros e de resseguros pelos danos que resultem de ações ou omissões ilícitas por eles cometidas no exercício das suas funções ou culpa grave.
+7 - Sem prejuízo de outro tipo de responsabilidade, os administradores provisórios apenas são responsáveis perante os acionistas e credores gerais da empresa de seguros e de resseguros pelos danos que resultem de ações ou omissões ilícitas por eles cometidas no exercício das suas funções com dolo ou culpa grave.
 
 8 - Os membros do órgão de administração que tenham cessado funções nos termos do n.º 1 devem fornecer de imediato todas as informações e prestar a colaboração que lhes seja exigida pela ASF ou pela empresa.
 
 9 - No âmbito de procedimentos cautelares que tenham por objeto a suspensão de deliberações tomadas pelo órgão de que o administrador provisório faça parte, e no sentido proposto ou decidido por este, presume-se, para todos os efeitos legais, que o prejuízo resultante da suspensão é superior ao que pode derivar da execução da deliberação.
 
 10 - A ASF publica, no seu sítio na Internet, a designação ou a prorrogação das funções de qualquer membro provisório do órgão de administração, especificando as funções e poderes que lhe são atribuídos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

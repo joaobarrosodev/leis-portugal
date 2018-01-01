@@ -20,9 +20,9 @@ iv) Caso mais de uma empresa de seguros ou de resseguros com sede na União Euro
 
 v) Caso o grupo não tenha uma empresa-mãe, ou em qualquer circunstância não prevista nas subalíneas anteriores, pela autoridade de supervisão que tiver autorizado a empresa de seguros ou de resseguros com o total do balanço mais elevado.
 
-4 - Em casos específicos, as autoridades de supervisão interessadas podem, a pedido de qualquer delas, decidir conjuntamente derrogar os critérios estabelecidos nos n.os 2 e 3, caso a sua aplicação seja inadequada, tendo em conta a estrutura do grupo e a importância relativa das atividades das empresas de seguros ou de resseguros em diferentes países, e designar como supervisor do grupo uma autoridade de supervisão diferente.
+4 - Em casos específicos, as autoridades de supervisão interessadas podem, a pedido de qualquer delas, decidir conjuntamente derrogar os critérios estabelecidos no número anterior, caso a sua aplicação seja inadequada, tendo em conta a estrutura do grupo e a importância relativa das atividades das empresas de seguros ou de resseguros em diferentes países, e designar como supervisor do grupo uma autoridade de supervisão diferente.
 
-5 - Para efeitos do disposto no número anterior, qualquer das autoridades de supervisão interessadas pode solicitar a análise conjunta sobre a adequação dos critérios referidos nos n.os 2 e 3, não devendo ser realizada mais de uma análise conjunta deste tipo por ano.
+5 - Para efeitos do disposto no número anterior, qualquer das autoridades de supervisão interessadas pode solicitar a análise conjunta sobre a adequação dos critérios referidos no n.º 3, não devendo ser realizada mais de uma análise conjunta deste tipo por ano.
 
 6 - As autoridades de supervisão interessadas envidam todos os esforços para tomar uma decisão conjunta sobre a escolha do supervisor do grupo no prazo de três meses a contar do pedido de discussão, conferindo ao grupo a oportunidade de manifestar a sua opinião antes da tomada a decisão.
 
@@ -39,3 +39,5 @@ v) Caso o grupo não tenha uma empresa-mãe, ou em qualquer circunstância não 
 12 - O supervisor do grupo designado transmite a decisão conjunta ao grupo e ao colégio de supervisores, fundamentando-a devidamente.
 
 13 - Na falta de uma decisão conjunta, as funções do supervisor do grupo são exercidas pela autoridade de supervisão identificada nos termos do n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

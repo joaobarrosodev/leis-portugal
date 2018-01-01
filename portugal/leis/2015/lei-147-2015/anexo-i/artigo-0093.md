@@ -9,3 +9,7 @@
 4 - A melhor estimativa é calculada pelo seu valor bruto, sem dedução dos montantes recuperáveis de contratos de resseguro e de entidades com objeto específico de titularização de riscos de seguros.
 
 5 - Os montantes recuperáveis de contratos de resseguro e de entidades com objeto específico de titularização de riscos de seguros devem ser calculados separadamente, nos termos do artigo 102.º
+
+6 - Quando a estrutura temporal das taxas de juro sem risco relevante a utilizar no cálculo da melhor estimativa for definida em ato de execução da Comissão Europeia, as empresas de seguros e de resseguros utilizam essas informações técnicas no cálculo da melhor estimativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

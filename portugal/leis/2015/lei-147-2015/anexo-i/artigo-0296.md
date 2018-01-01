@@ -1,6 +1,6 @@
 ###### Artigo 296.º — Reporte dos documentos de prestação de contas
 
-1 - No setor dos seguros e as companhias financeiras mistas que integrem um grupo relativamente ao qual a ASF detém a qualidade de supervisor do grupo, apresentam-lhe anualmente, em relação ao conjunto da atividade exercida no ano civil imediatamente anterior, os documentos de prestação de contas consolidadas e demais elementos definidos por norma regulamentar da mesma autoridade.
+1 - As empresas de seguros ou de resseguros participantes, as sociedades gestoras de participações no setor dos seguros e as companhias financeiras mistas que integrem um grupo relativamente ao qual a ASF detém a qualidade de supervisor do grupo, apresentam-lhe anualmente, em relação ao conjunto da atividade exercida no ano civil imediatamente anterior, os documentos de prestação de contas consolidadas e demais elementos definidos por norma regulamentar da mesma autoridade.
 
 2 - Os documentos referidos no número anterior são remetidos à ASF até 15 dias após a realização da assembleia geral anual para a aprovação de contas.
 
@@ -11,3 +11,5 @@
 5 - As empresas de seguros e de resseguros participantes, as sociedades gestoras de participações no setor dos seguros e as companhias financeiras mistas devem ainda, no mínimo semestralmente, elaborar a demonstração da posição financeira e a conta de ganhos e perdas consolidadas.
 
 6 - Compete à ASF, sem prejuízo do disposto na lei geral sobre publicação dos documentos de prestação de contas, definir, por norma regulamentar, os elementos, os meios, os termos e o prazo de publicação dos documentos de prestação de contas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

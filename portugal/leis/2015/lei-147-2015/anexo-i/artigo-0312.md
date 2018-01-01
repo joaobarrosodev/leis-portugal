@@ -16,6 +16,8 @@
 
 8 - A responsabilidade dos membros da comissão de fiscalização pelos atos que pratiquem no exercício das suas funções está sujeita à disciplina específica da atividade dos membros do órgão de fiscalização ou, no caso de se tratar de revisores oficiais de contas ou de sociedades de revisores oficiais de contas, à disciplina específica da respetiva atividade e estatuto profissional.
 
-9 - Sem prejuízo de outro tipo de responsabilidade, os membros da comissão de fiscalização apenas são responsáveis perante os acionistas e credores gerais da empresa de seguros e de resseguros pelos danos que resultem de ações ou omissões ilícitas por eles cometidas no exercício das suas funções ou culpa grave.
+9 - Sem prejuízo de outro tipo de responsabilidade, os membros da comissão de fiscalização apenas são responsáveis perante os acionistas e credores gerais da empresa de seguros e de resseguros pelos danos que resultem de ações ou omissões ilícitas por eles cometidas no exercício das suas funções com dolo ou culpa grave.
 
 10 - As entidades suspensas ou substituídas nos termos dos números anteriores devem fornecer de imediato todas as informações e prestar a colaboração que lhes seja solicitada pela ASF ou pelos novos titulares designados para o órgão de fiscalização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01

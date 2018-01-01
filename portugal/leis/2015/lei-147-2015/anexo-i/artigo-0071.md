@@ -8,8 +8,10 @@
 
 a) Por decisão da ASF que o determine;
 
-b) Em virtude do cancelamento da pessoa suspensa;
+b) Em virtude do cancelamento do registo da pessoa suspensa;
 
 c) Em consequência da adoção de uma das medidas previstas no n.º 3 do artigo 45.º;
 
 d) Pelo decurso de 30 dias sobre a data da suspensão, sem que seja instaurado procedimento com vista a adotar alguma das decisões previstas nas alíneas b) e c), de cujo início deve ser notificada a empresa de seguros ou de resseguros e o titular do cargo em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01
