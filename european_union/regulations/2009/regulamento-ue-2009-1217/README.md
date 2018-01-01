@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 737/2011 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 1318/2013 |
+| 2018-01-01 | REGULAMENTO DELEGADO (UE) 2017/2278 |

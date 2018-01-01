@@ -60,7 +60,7 @@
 
 [Dinamarca](anexo-i/dinamarca.md)
 
-[Alemanha (RF)](anexo-i/alemanha-rf.md)
+[Alemanha](anexo-i/alemanha.md)
 
 [Estónia](anexo-i/estonia.md)
 
@@ -114,14 +114,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0001)) Parecer emitido em 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial).
-
-> ([^2^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0002)) JO 109 de 23.6.1965, p. 1859/65.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0003)) Ver Anexo II.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0004)) JO L 335 de 13.12.2008, p. 3.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/6ea5c9bb-466c-4353-a01e-06d8d53d4f7e.0018.02/DOC_1#src.E0006)) JO L 55 de 28.2.2011, p. 13.
+> ([^1^](http://publications.europa.eu/resource/cellar/d6ce48dc-b1b8-43eb-b28e-77967cc86dad.0015.02/DOC_1#src.E0001)) JO L 55 de 28.2.2011, p. 13.
