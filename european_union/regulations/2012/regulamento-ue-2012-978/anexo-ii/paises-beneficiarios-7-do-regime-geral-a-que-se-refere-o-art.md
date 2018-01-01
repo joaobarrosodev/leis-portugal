@@ -1,4 +1,4 @@
-### Países beneficiários ([^7^](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#E0008))do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)
+### Países beneficiários ([^7^](http://publications.europa.eu/resource/cellar/19d5a40b-2a03-47b0-bbb3-b4286979d6c1.0015.02/DOC_1#E0008))do regime geral a que se refere o artigo 1.º, n.º 2, alínea a)
 
 | Coluna A | : | código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -28,12 +28,12 @@
 | CK | Ilhas Cook |
 | [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
-| CN | China, República Popular da |
+| CN | [**►C1**](http://publications.europa.eu/resource/celex/32013R1421R%2801%29) China, República Popular da [(^1^)](http://publications.europa.eu/resource/cellar/19d5a40b-2a03-47b0-bbb3-b4286979d6c1.0015.02/DOC_1#E0009) **◄** |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | CV | Cabo Verde |
 | DJ | Jibuti |
-| EC | Equador |
+| EC | [**►C1**](http://publications.europa.eu/resource/celex/32013R1421R%2801%29) Equador [(^1^)](http://publications.europa.eu/resource/cellar/19d5a40b-2a03-47b0-bbb3-b4286979d6c1.0015.02/DOC_1#E0009) **◄** |
 | ER | Eritreia |
 | ET | Etiópia |
 | [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
@@ -73,7 +73,7 @@
 | MM | Mianmar/Burma |
 | MN | Mongólia |
 | MR | Mauritânia |
-| MV | Maldivas |
+| MV | [**►C1**](http://publications.europa.eu/resource/celex/32013R1421R%2801%29) Maldivas [(^1^)](http://publications.europa.eu/resource/cellar/19d5a40b-2a03-47b0-bbb3-b4286979d6c1.0015.02/DOC_1#E0009) **◄** |
 | MW | Maláui |
 | MZ | Moçambique |
 | [▼M6](http://publications.europa.eu/resource/celex/32014R1016) ————— |  |
@@ -106,7 +106,7 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | TD | Chade |
 | TG | Togo |
-| TH | Tailândia [(^1^)](http://publications.europa.eu/resource/cellar/f531891a-5eb7-41b1-b5e9-d322264f92d4.0015.02/DOC_1#E0009) |
+| TH | Tailândia [(^1^)](http://publications.europa.eu/resource/cellar/19d5a40b-2a03-47b0-bbb3-b4286979d6c1.0015.02/DOC_1#E0009) |
 | TJ | Tajiquistão |
 | TL | Timor Leste |
 | [▼M5](http://publications.europa.eu/resource/celex/32014R1015) ————— |  |
@@ -116,7 +116,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | TV | República de Tuvalu |
 | TZ | Tanzânia |
-| UA | Ucrânia |
+| [▼M12](http://publications.europa.eu/resource/celex/32017R0217) ————— |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
 | UG | Uganda |
 | UZ | Usbequistão |
 | VN | Vietname |
