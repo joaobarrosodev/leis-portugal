@@ -15,3 +15,7 @@ b) Certificado, emitido pelo Estado onde se encontra estabelecido, comprovativo 
 5 - O pedido de reembolso pode ainda ser efectuado por via electrónica, acompanhado de relação, conforme modelo aprovado, da qual constem os elementos identificativos das facturas ou documentos de importação, referidos no n.º 2 do artigo 7.º
 
 6 - Quando considerar não dispor de todas as informações pertinentes para apreciar o fundamento do pedido de reembolso, a Direcção-Geral dos Impostos pode solicitar quaisquer outras informações necessárias, incluindo, no caso de pedidos apresentados por via electrónica, a apresentação dos originais dos documentos constantes da relação que acompanha o pedido.
+
+7 - Aos pedidos de reembolso apresentados nos termos do n.º 1 é aplicável o limite mínimo do valor do reembolso definido no artigo 8.º
+
+> Alterado pelo/a Artigo 275.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01

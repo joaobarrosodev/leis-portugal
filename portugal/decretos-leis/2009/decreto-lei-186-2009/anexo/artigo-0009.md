@@ -1,7 +1,11 @@
 ###### Artigo 9.º — Alteração do pedido de reembolso
 
-1 - Após a apresentação de um pedido de reembolso e antes de ser tomada a decisão, o requerente pode proceder à substituição do pedido, o que determina a anulação do pedido anterior e o início de uma nova contagem do prazo para a decisão.
+1 - Após a apresentação de um pedido de reembolso o requerente pode proceder à alteração do pedido, dentro do prazo referido no n.º 5 do artigo 8.º
 
-2 - Se, após a apresentação do pedido de reembolso, for alterada a percentagem de dedução a que o requerente tem direito no Estado membro onde se encontra estabelecido, deve o mesmo proceder à correcção, em conformidade, do montante pedido ou já reembolsado, a relevar num pedido de reembolso apresentado durante o ano civil seguinte àquele a que o reembolso respeita ou, caso não apresente qualquer pedido de reembolso durante esse ano civil, mediante declaração submetida separadamente por via electrónica através do Estado membro de estabelecimento.
+2 - Sem prejuízo do disposto no número anterior, poderá ainda ser apresentado um pedido de reembolso durante o ano civil seguinte àquele a que o reembolso respeita, quando a correção em causa se referir aos elementos a que se refere o n.º 2 do artigo 7.º
 
-3 - A substituição do pedido de reembolso a que se refere o n.º 1 e a correcção a que se refere o n.º 2 só são consideradas quando apresentadas no prazo referido no n.º 5 do artigo 8.º
+3 - (Revogado.)
+
+4 - Se, após a apresentação do pedido de reembolso, for alterada a percentagem de dedução a que o requerente tem direito no Estado membro onde se encontra estabelecido, deve o mesmo proceder à correcção, em conformidade, do montante pedido ou já reembolsado, a relevar num pedido de reembolso apresentado durante o ano civil seguinte àquele a que o reembolso respeita ou, caso não apresente qualquer pedido de reembolso durante esse ano civil, mediante declaração submetida separadamente por via electrónica através do Estado membro de estabelecimento.
+
+> Alterado pelo/a Artigo 275.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01

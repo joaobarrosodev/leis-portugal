@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime de reembolso do IVA a sujeitos passivos não estabelecidos no Estado membro de reembolso
 
 ### Capítulo I — Âmbito do regime
@@ -36,9 +38,13 @@
 
 ### Capítulo III — Reembolso a sujeitos passivos não estabelecidos em território nacional
 
+#### Secção 1 — Disposições comuns
+
 [Artigo 5.º — Âmbito de aplicação](anexo/artigo-0005.md)
 
 [Artigo 6.º — Operações que conferem direito à dedução](anexo/artigo-0006.md)
+
+#### Secção 2 — Regime aplicável a sujeitos passivos estabelecidos noutros Estados membros
 
 [Artigo 7.º — Apresentação do pedido](anexo/artigo-0007.md)
 
@@ -61,6 +67,8 @@
 [Artigo 16.º — Indeferimento do pedido](anexo/artigo-0016.md)
 
 [Artigo 17.º — Reembolso indevido](anexo/artigo-0017.md)
+
+#### Secção 3 — Regime aplicável a sujeitos passivos estabelecidos fora da Comunidade
 
 [Artigo 18.º — Âmbito](anexo/artigo-0018.md)
 

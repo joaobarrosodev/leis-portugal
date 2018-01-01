@@ -8,4 +8,6 @@
 
 4 - O pedido de reembolso deve respeitar ao imposto suportado em aquisições de bens ou serviços facturadas ao sujeito passivo não estabelecido em território nacional durante o período a que o reembolso respeita, quando o IVA se tenha tornado exigível nesse período, ou em importações de bens efectuadas durante esse período, podendo também incluir facturas ou documentos de importação não incluídos em pedidos anteriores, desde que referentes a operações concluídas durante o ano civil em questão.
 
-5 - Em qualquer dos casos referidos nos números anteriores, o pedido deve ser apresentado ao Estado membro de estabelecimento até 30 de Setembro do ano civil seguinte àquele em que o imposto se tornou exigível.
+5 - Em qualquer dos casos referidos nos números anteriores, o pedido deve ser apresentado ao Estado-Membro de estabelecimento até 30 de setembro do ano civil seguinte àquele em que o imposto se tornou exigível, sem prejuízo do disposto nos n.os 2 e 4 do artigo seguinte.
+
+> Alterado pelo/a Artigo 275.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01

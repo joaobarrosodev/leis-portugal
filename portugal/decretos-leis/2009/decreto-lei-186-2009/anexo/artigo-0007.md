@@ -14,7 +14,7 @@ e) O período de reembolso a que respeita o pedido;
 
 f) Uma declaração do requerente em como reúne as condições referidas no n.º 1 do artigo 5.º
 
-2 - O pedido de reembolso deve conter, relativamente a cada documento de importação ou factura emitida em território nacional, nos termos dos artigos 36.º ou 39.º do Código do IVA, as seguintes informações:
+2 - O pedido de reembolso deve conter, relativamente a cada documento de importação ou fatura emitida em território nacional, nos termos dos artigos 36.º, 39.º ou 40.º do Código do IVA, as seguintes informações:
 
 a) O nome, endereço e, excepto no caso de importação, o número de identificação fiscal do fornecedor ou prestador dos serviços, precedido do prefixo PT;
 
@@ -31,3 +31,5 @@ e) A natureza dos bens e serviços adquiridos, definidos por códigos de identif
 4 - O pedido de reembolso é apresentado em língua portuguesa ou inglesa.
 
 5 - A Direcção-Geral dos Impostos notifica o requerente, por via electrónica, da data em que o pedido foi recepcionado.
+
+> Alterado pelo/a Artigo 275.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
