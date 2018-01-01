@@ -466,7 +466,7 @@
 
 ## ANEXO XI
 
-[REGISTOS (^44^)](anexo-xi/registos-44.md)
+[REGISTOS (^23^)](anexo-xi/registos-23.md)
 
 ## ANEXO XII
 
@@ -486,90 +486,48 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0001)) JO C 191 de 29.6.2012, p. 84.
+> ([^1^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) (JO L 154 de 21.6.2003, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0002)) JO C 391 de 18.12.2012, p. 49.
+> ([^2^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0002)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0003)) Posição do Parlamento Europeu de 15 de janeiro de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 11 de fevereiro de 2014.
+> ([^3^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0003)) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva Serviços de Comunicação Social Audiovisual) (JO L 95 de 15.4.2010, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0004)) Diretiva 2004/17/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação de contratos nos setores da água, da energia, dos transportes e dos serviços postais (JO L 134 de 30.4.2004, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0004)) Diretiva 77/249/CEE do Conselho, de 22 de março de 1977, tendente a facilitar o exercício efetivo da livre prestação de serviços pelos advogados (JO L 78 de 26.3.1977, p. 17).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0005)) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços (JO L 134 de 30.4.2004, p. 114).
+> ([^5^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0005)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0006)) Aprovada pela Decisão 2010/48/CE do Conselho, de 26 de novembro de 2009, relativa à celebração, pela Comunidade Europeia, da Convenção das Nações Unidas sobre os Direitos das Pessoas com Deficiência (JO L 23 de 27.1.2010, p. 35).
+> ([^6^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0006)) Diretiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas eletrónicas (JO L 13 de 19.1.2000, p. 12).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0007)) Diretiva 2009/81/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativa à coordenação dos processos de adjudicação de determinados contratos de empreitada, contratos de fornecimento e contratos de serviços por autoridades ou entidades adjudicantes nos domínios da defesa e da segurança, e que altera as Diretivas 2004/17/CE e 2004/18/CE (JO L 216 de 20.8.2009, p. 76).
+> ([^7^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0007)) Decisão 2009/767/CE da Comissão, de 16 de outubro de 2009, que determina medidas destinadas a facilitar a utilização de procedimentos informatizados através de balcões únicos, nos termos da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho relativa aos serviços no mercado interno (JO L 274 de 20.10.2009, p. 36).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0008)) Decisão 94/800/CE do Conselho, de 22 de dezembro de 1994, relativa à celebração, em nome da Comunidade Europeia e em relação às matérias da sua competência, dos acordos resultantes das negociações multilaterais do Uruguay Round (1986/1994) (JO L 336 de 23.12.1994, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0008)) Decisão 2011/130/UE da Comissão, de 25 de fevereiro de 2011, que estabelece requisitos mínimos para o processamento transfronteiras de documentos assinados eletronicamente pelas autoridades competentes nos termos da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho relativa aos serviços no mercado interno (JO L 53 de 26.2.2011, p. 66).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0009)) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos celebrados pelas entidades que operam nos setores da água, da energia, dos transportes e dos serviços postais (ver página 243 do presente Jornal Oficial).
+> ([^9^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0009)) Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho, de 5 de julho de 2006, relativo aos agrupamentos europeus de cooperação territorial (AECT) (JO L 210 de 31.7.2006, p. 19).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1370/2007 do Parlamento Europeu e do Conselho, de 23 de outubro de 2007, relativo aos serviços públicos de transporte ferroviário e rodoviário de passageiros e que revoga os Regulamentos (CEE) n.º 1191/69 e (CEE) n.º 1107/70 do Conselho (JO L 315 de 3.12.2007, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0011)) Diretiva 96/71/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 1996, relativa ao destacamento de trabalhadores no âmbito de uma prestação de serviços (JO L 18 de 21.1.1997, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0011)) Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008, relativa à luta contra a criminalidade organizada (JO L 300 de 11.11.2008, p. 42).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0012)) Regulamento (UE) n.º 1025/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à normalização europeia, que altera as Diretivas 89/686/CEE e 93/15/CEE do Conselho e as Diretivas 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE do Parlamento Europeu e do Conselho e revoga a Decisão 87/95/CEE do Conselho e a Decisão n.º 1673/2006/CE do Parlamento Europeu e do Conselho (JO L 316 de 14.11.2012, p. 12).
+> ([^12^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0012)) JO C 195 de 25.6.1997, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0013)) Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho, de 17 de junho de 2008, sobre a lei aplicável às obrigações contratuais (Roma I) (JO L 177 de 4.7.2008, p. 6).
+> ([^13^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0013)) Decisão-Quadro 2003/568/JAI do Conselho, de 22 de julho de 2003, relativa ao combate à corrupção no setor privado (JO L 192 de 31.7.2003, p. 54).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0014)) Diretiva 89/665/CEE do Conselho, de 21 de dezembro de 1989, que coordena as disposições legislativas, regulamentares e administrativas relativas à aplicação dos processos de recurso em matéria de adjudicação dos contratos de direito público de obras de fornecimentos (JO L 395 de 30.12.1989, p. 33).
+> ([^14^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0014)) JO C 316 de 27.11.1995, p. 48.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0015)) Regulamento (CE) n.º 1221/2009 do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativo à participação voluntária de organizações num sistema comunitário de ecogestão e auditoria (EMAS), que revoga o Regulamento (CE) n.º 761/2001 e as Decisões 2001/681/CE e 2006/193/CE da Comissão (JO L 342 de 22.12.2009, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0015)) Decisão-Quadro do Conselho, de 13 de junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0016)) Diretiva 2009/33/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à promoção de veículos de transporte rodoviário não poluentes e energeticamente eficientes (JO L 120 de 15.5.2009, p. 5).
+> ([^16^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0016)) Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0017)) Regulamento (CE) n.º 106/2008 do Parlamento Europeu e do Conselho, de 15 de janeiro de 2008, relativo a um Programa Comunitário de Rotulagem em Matéria de Eficiência Energética para Equipamento de Escritório (JO L 39 de 13.2.2008, p. 1).
+> ([^17^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0017)) Diretiva 2011/36/UE do Parlamento Europeu e do Conselho, de 5 de abril de 2011, relativa à prevenção e luta contra o tráfico de seres humanos e à proteção das vítimas, e que substitui a Decisão-Quadro 2002/629/JAI do Conselho (JO L 101 de 15.4.2011, p. 1).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0018)) Regulamento (CEE, Euratom) n.º 1182/71 do Conselho, de 3 de junho de 1971, relativo à determinação das regras aplicáveis aos prazos, às datas e aos termos (JO L 124 de 8.6.1971, p. 1).
+> ([^18^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0018)) Recomendação da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0019)) Regulamento (CE) n.º 2195/2002 do Parlamento Europeu e do Conselho, de 5 de novembro de 2002, relativo ao Vocabulário Comum para os Contratos Públicos (CPV) (JO L 340 de 16.12.2002, p. 1).
+> ([^19^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0019)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0020)) Regulamento (UE) n.º 1024/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à cooperação administrativa através do Sistema de Informação do Mercado Interno e que revoga a Decisão 2008/49/CE da Comissão («Regulamento IMI») (JO L 316 de 14.11.2012, p. 1).
+> ([^20^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0020)) Diretiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de julho de 2002, relativa ao tratamento de dados pessoais e à proteção da privacidade no setor das comunicações eletrónicas (Diretiva relativa à privacidade e às comunicações eletrónicas) (JO L 201 de 31.7.2002, p. 37).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0021)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^21^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0021)) Decisão 71/306/CEE do Conselho, de 26 de julho de 1971, que institui um Comité Consultivo para os Contratos de Empreitada de Obras Públicas (JO L 185 de 16.8.1971, p. 15).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0022)) Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho, de 26 de maio de 2003, relativo à instituição de uma Nomenclatura Comum das Unidades Territoriais Estatísticas (NUTS) (JO L 154 de 21.6.2003, p. 1).
+> ([^22^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0023)) Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção e que revoga a Diretiva 89/106/CEE do Conselho (JO L 88 de 4.4.2011, p. 5).
 
-> ([^23^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0023)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
-
-> ([^24^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0024)) Diretiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de março de 2010, relativa à coordenação de certas disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à oferta de serviços de comunicação social audiovisual (Diretiva Serviços de Comunicação Social Audiovisual) (JO L 95 de 15.4.2010, p. 1).
-
-> ([^25^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0025)) Diretiva 77/249/CEE do Conselho, de 22 de março de 1977, tendente a facilitar o exercício efetivo da livre prestação de serviços pelos advogados (JO L 78 de 26.3.1977, p. 17).
-
-> ([^26^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0026)) Diretiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa aos mercados de instrumentos financeiros, que altera as Diretivas 85/611/CEE e 93/6/CEE do Conselho e a Diretiva 2000/12/CE do Parlamento Europeu e do Conselho e que revoga a Diretiva 93/22/CEE do Conselho (JO L 145 de 30.4.2004, p. 1).
-
-> ([^27^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0027)) Diretiva 1999/93/CE do Parlamento Europeu e do Conselho, de 13 de dezembro de 1999, relativa a um quadro legal comunitário para as assinaturas eletrónicas (JO L 13 de 19.1.2000, p. 12).
-
-> ([^28^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0028)) Decisão 2009/767/CE da Comissão, de 16 de outubro de 2009, que determina medidas destinadas a facilitar a utilização de procedimentos informatizados através de balcões únicos, nos termos da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho relativa aos serviços no mercado interno (JO L 274 de 20.10.2009, p. 36).
-
-> ([^29^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0029)) Decisão 2011/130/UE da Comissão, de 25 de fevereiro de 2011, que estabelece requisitos mínimos para o processamento transfronteiras de documentos assinados eletronicamente pelas autoridades competentes nos termos da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho relativa aos serviços no mercado interno (JO L 53 de 26.2.2011, p. 66).
-
-> ([^30^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0030)) Regulamento (CE) n.º 1082/2006 do Parlamento Europeu e do Conselho, de 5 de julho de 2006, relativo aos agrupamentos europeus de cooperação territorial (AECT) (JO L 210 de 31.7.2006, p. 19).
-
-> ([^31^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0031)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
-
-> ([^32^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0032)) Decisão-Quadro 2008/841/JAI do Conselho, de 24 de outubro de 2008, relativa à luta contra a criminalidade organizada (JO L 300 de 11.11.2008, p. 42).
-
-> ([^33^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0033)) JO C 195 de 25.6.1997, p. 1.
-
-> ([^34^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0034)) Decisão-Quadro 2003/568/JAI do Conselho, de 22 de julho de 2003, relativa ao combate à corrupção no setor privado (JO L 192 de 31.7.2003, p. 54).
-
-> ([^35^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0035)) JO C 316 de 27.11.1995, p. 48.
-
-> ([^36^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0036)) Decisão-Quadro do Conselho, de 13 de junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
-
-> ([^37^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0037)) Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
-
-> ([^38^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0038)) Diretiva 2011/36/UE do Parlamento Europeu e do Conselho, de 5 de abril de 2011, relativa à prevenção e luta contra o tráfico de seres humanos e à proteção das vítimas, e que substitui a Decisão-Quadro 2002/629/JAI do Conselho (JO L 101 de 15.4.2011, p. 1).
-
-> ([^39^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0039)) Recomendação da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
-
-> ([^40^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0040)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
-
-> ([^41^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0041)) Diretiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de julho de 2002, relativa ao tratamento de dados pessoais e à proteção da privacidade no setor das comunicações eletrónicas (Diretiva relativa à privacidade e às comunicações eletrónicas) (JO L 201 de 31.7.2002, p. 37).
-
-> ([^42^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0042)) Decisão 71/306/CEE do Conselho, de 26 de julho de 1971, que institui um Comité Consultivo para os Contratos de Empreitada de Obras Públicas (JO L 185 de 16.8.1971, p. 15).
-
-> ([^43^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0044)) Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho, de 9 de março de 2011, que estabelece condições harmonizadas para a comercialização dos produtos de construção e que revoga a Diretiva 89/106/CEE do Conselho (JO L 88 de 4.4.2011, p. 5).
-
-> ([^44^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#src.E0045)) Para efeitos do artigo 58.º, n.º 2, os «registos profissionais e comerciais» são os que constam da lista do presente Anexo e, quando forem efetuadas alterações a nível nacional, os registos que os substituam.
+> ([^23^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#src.E0024)) Para efeitos do artigo 58.º, n.º 2, os «registos profissionais e comerciais» são os que constam da lista do presente Anexo e, quando forem efetuadas alterações a nível nacional, os registos que os substituam.

@@ -2,17 +2,17 @@
 
 1. As autoridades adjudicantes devem excluir um operador económico da participação num procedimento de contratação se tiverem determinado, mediante verificação em conformidade com os artigos 59.o, 60.o e 61.o, ou se de qualquer outro modo tiverem conhecimento de que esse operador económico foi condenado por decisão final transitada em julgado com fundamento num dos seguintes motivos:
 
-a) Participação numa organização criminosa, tal como definida no artigo 2.o da Decisão-Quadro 2008/841/JAI do Conselho ([^32^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0032));
+a) Participação numa organização criminosa, tal como definida no artigo 2.o da Decisão-Quadro 2008/841/JAI do Conselho ([^11^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0011));
 
-b) Corrupção, tal como definida no artigo 3.o da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia ([^33^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0033)) e no artigo 2.o, n.o 1, da Decisão-Quadro 2003/568/JAI do Conselho ([^34^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0034)), ou ainda na aceção da legislação nacional da autoridade adjudicante ou do operador económico;
+b) Corrupção, tal como definida no artigo 3.o da Convenção relativa à luta contra a corrupção em que estejam implicados funcionários da União Europeia ou dos Estados-Membros da União Europeia ([^12^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0012)) e no artigo 2.o, n.o 1, da Decisão-Quadro 2003/568/JAI do Conselho ([^13^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0013)), ou ainda na aceção da legislação nacional da autoridade adjudicante ou do operador económico;
 
-c) Fraude, na aceção do artigo 1.o da Convenção relativa à Proteção dos Interesses Financeiros das Comunidades Europeias ([^35^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0035));
+c) Fraude, na aceção do artigo 1.o da Convenção relativa à Proteção dos Interesses Financeiros das Comunidades Europeias ([^14^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0014));
 
-d) Infrações terroristas ou infrações relacionadas com atividades terroristas, tal como definidas, respetivamente, no artigo 1.o e no artigo 3.o da Decisão-Quadro 2002/475/JAI do Conselho ([^36^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0036)), ou ainda instigação, cumplicidade ou tentativa de infração nos termos do artigo 4.o da referida decisão-quadro;
+d) Infrações terroristas ou infrações relacionadas com atividades terroristas, tal como definidas, respetivamente, no artigo 1.o e no artigo 3.o da Decisão-Quadro 2002/475/JAI do Conselho ([^15^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0015)), ou ainda instigação, cumplicidade ou tentativa de infração nos termos do artigo 4.o da referida decisão-quadro;
 
-e) Branqueamento de capitais ou financiamento do terrorismo, tal como definidos no artigo 1.o da Diretiva 2005/60/CE do Parlamento e do Conselho ([^37^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0037));
+e) Branqueamento de capitais ou financiamento do terrorismo, tal como definidos no artigo 1.o da Diretiva 2005/60/CE do Parlamento e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0016));
 
-f) Trabalho infantil e outras formas de tráfico de seres humanos, tal como definidos no artigo 2.o da Diretiva 2011/36/UE do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0038)).
+f) Trabalho infantil e outras formas de tráfico de seres humanos, tal como definidos no artigo 2.o da Diretiva 2011/36/UE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0017)).
 
 A obrigação de excluir um operador económico aplica-se também caso a pessoa condenada por decisão final transitada em julgado seja membro dos órgãos administrativos, de direção ou de supervisão desse operador económico ou tenha poderes de representação, decisão ou controlo nesses órgãos.
 

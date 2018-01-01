@@ -12,7 +12,7 @@ Até 18 de abril de 2017 e em seguida de três em três anos, os Estados-Membros
 
 A Comissão pode, a intervalos não superiores a três anos, solicitar aos Estados-Membros que prestem informações sobre a aplicação prática das políticas estratégicas nacionais de contratação pública.
 
-Para efeitos do disposto no presente número e no n.o 4 do presente artigo, as PME são entendidas na aceção da Recomendação 2003/361/CE da Comissão ([^39^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0039)).
+Para efeitos do disposto no presente número e no n.o 4 do presente artigo, as PME são entendidas na aceção da Recomendação 2003/361/CE da Comissão ([^18^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0018)).
 
 Com base nas informações recebidas nos termos do presente número, a Comissão publica periodicamente um relatório sobre a execução e as melhores práticas das políticas nacionais em matéria de contratação pública no mercado interno.
 

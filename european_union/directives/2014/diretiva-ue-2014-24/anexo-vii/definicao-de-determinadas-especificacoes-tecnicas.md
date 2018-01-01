@@ -12,7 +12,7 @@ b) «Norma europeia»: uma norma aprovada por um organismo europeu de normaliza�
 
 c) «Norma nacional»: uma norma aprovada por um organismo nacional de normalização e acessível ao público em geral.
 
-3) «Avaliação Técnica Europeia»: a avaliação documentada do desempenho de um produto de construção, em relação às suas características essenciais, em conformidade com o respetivo documento de avaliação europeu, conforme definido no artigo 2.º, ponto 12, do Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho ([^43^](http://publications.europa.eu/resource/cellar/5c33929b-3b42-4906-b060-00b88fa8901b.0015.02/DOC_1#E0044)).
+3) «Avaliação Técnica Europeia»: a avaliação documentada do desempenho de um produto de construção, em relação às suas características essenciais, em conformidade com o respetivo documento de avaliação europeu, conforme definido no artigo 2.º, ponto 12, do Regulamento (UE) n.º 305/2011 do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0023)).
 
 4) «Especificação técnica comum»: uma especificação técnica no domínio das TIC estabelecida de acordo com o disposto nos artigos 13.º e 14.º do Regulamento (UE) n.º 1025/2012.
 
