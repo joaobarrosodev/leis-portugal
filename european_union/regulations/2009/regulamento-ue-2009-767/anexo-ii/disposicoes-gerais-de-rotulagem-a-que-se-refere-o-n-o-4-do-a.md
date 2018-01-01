@@ -8,7 +8,7 @@
 
 a) Em checo, a designação «krmiva» pode ser substituída por «produkty ke krmení», se aplicável; em alemão, a designação «Einzelfuttermittel» pode ser substituída por «Futtermittel-Ausgangserzeugnis»; em grego, a expressão «πρώτη ύλη ζωοτροφών» pode ser substituída por «απλή ζωοτροφή»; em italiano, a expressão «materia prima per mangimi» pode ser substituída por «mangime semplice»;
 
-b) Na designação de alimentos para animais de companhia, são aceites as seguintes expressões: em búlgaro «храна»; em espanhol «alimento»; em checo a designação «kompletní krmná směs» pode ser substituída por «kompletní krmivo» e «doplňková krmná směs» pode ser substituída por «doplňkové krmivo»; em inglês, «pet food»; em italiano, «alimento»; em húngaro, «állateledel»; em neerlandês, «samengesteld voeder»; em polaco, «karma»; em esloveno «hrana za hišne živali»; em finlandês «lemmikkieläinten ruoka».
+b) Na designação de alimentos para animais de companhia, são aceites as seguintes expressões: em búlgaro «храна»; em espanhol «alimento»; em checo a designação «kompletní krmná směs» pode ser substituída por «kompletní krmivo» e «doplňková krmná směs» pode ser substituída por «doplňkové krmivo»; em inglês «pet food»; em italiano «alimento»; em húngaro «állateledel»; em neerlandês «samengesteld voeder»; em polaco «karma»; em esloveno «hrana za hišne živali»; em finlandês «lemmikkieläinten ruoka»; em estónio «lemmikloomatoit»; em croata «hrana za kućne ljubimce».
 
 4. As instruções para uma utilização correcta dos alimentos complementares para animais e matérias-primas para alimentação animal que contenham aditivos em quantidades superiores aos teores máximos fixados para os alimentos completos para animais devem especificar a quantidade máxima:
 
