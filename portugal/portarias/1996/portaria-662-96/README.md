@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-08-15 | Lei n.º 14/2015 |
 | 2015-10-05 | Portaria n.º 325/2015 |
 | 2016-02-21 | Portaria n.º 27-B/2016 |
+| 2018-01-01 | Decreto-Lei n.º 96/2017 |

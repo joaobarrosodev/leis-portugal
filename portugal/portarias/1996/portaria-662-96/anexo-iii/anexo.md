@@ -368,4 +368,6 @@ c) Foi constituída a caução prevista no RAERIIE.
 
 7 - A cessão, no todo ou em parte, da posição contratual ou a associação com outras entidades para o exercício da actividade de ERIIE só poderá ser efectuada com autorização expressa da ANIIE, concedida na sequência de obtenção de parecer favorável da DGE.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 96/2017 - Diário da República n.º 154/2017, Série I de 2017-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2017-107987277), em vigor a partir de 2018-01-01
+
 > Revogado pelo/a Artigo 37.º do/a [Lei n.º 14/2015 - Diário da República n.º 32/2015, Série I de 2015-02-16](https://diariodarepublica.pt/dr/detalhe/lei/14-2015-66528823), em vigor a partir de 2015-08-15

@@ -204,6 +204,8 @@ Disposição final
 
 (Revogado)
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 96/2017 - Diário da República n.º 154/2017, Série I de 2017-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2017-107987277), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 27-B/2016 - Diário da República n.º 32/2016, 1º Suplemento, Série I de 2016-02-16](https://diariodarepublica.pt/dr/detalhe/portaria/27-b-2016-73609926), em vigor a partir de 2016-02-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2015 - Diário da República n.º 193/2015, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/325-2015-70427489), em vigor a partir de 2015-10-05
