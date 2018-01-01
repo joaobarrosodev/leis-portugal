@@ -4,7 +4,7 @@
 
 2 - São excluídas as propostas cuja análise revele:
 
-a) Que não apresentam algum dos atributos, nos termos do disposto na alínea b) do n.º 1 do artigo 57.º;
+a) Que não apresentam algum dos atributos ou algum dos termos ou condições, nos termos, respetivamente, do disposto nas alíneas b) e c) do n.º 1 do artigo 57.º;
 
 b) Que apresentam atributos que violem os parâmetros base fixados no caderno de encargos ou que apresentem quaisquer termos ou condições que violem aspectos da execução do contrato a celebrar por aquele não submetidos à concorrência, sem prejuízo do disposto nos n.os 4 a 6 e 8 a 11 do artigo 49.º;
 
@@ -12,14 +12,20 @@ c) A impossibilidade de avaliação das mesmas em virtude da forma de apresenta�
 
 d) Que o preço contratual seria superior ao preço base;
 
-e) Um preço total anormalmente baixo, cujos esclarecimentos justificativos não tenham sido apresentados ou não tenham sido considerados nos termos do disposto no artigo seguinte;
+e) Um preço ou custo anormalmente baixo, cujos esclarecimentos justificativos não tenham sido apresentados ou não tenham sido considerados nos termos do disposto no artigo seguinte;
 
 f) Que o contrato a celebrar implicaria a violação de quaisquer vinculações legais ou regulamentares aplicáveis;
 
 g) A existência de fortes indícios de actos, acordos, práticas ou informações susceptíveis de falsear as regras de concorrência.
 
-3 - A exclusão de quaisquer propostas com fundamento no disposto nas alíneas e) e g) do número anterior deve ser imediatamente comunicada à Autoridade da Concorrência e, no caso de empreitadas ou de concessões de obras públicas, igualmente ao Instituto da Construção e do Imobiliário, I. P.
+3 - A exclusão de quaisquer propostas com fundamento no disposto na alínea e) do número anterior, bem como a existência de indícios de práticas restritivas do comércio, ainda que não tenham dado origem à exclusão da proposta, devem ser comunicadas à Autoridade de Segurança Alimentar e Económica.
 
-4 - A exclusão de quaisquer propostas com fundamento no disposto na alínea e) do n.º 2 deve ser comunicada à Comissão Europeia, desde que o anúncio do respectivo procedimento tenha sido publicado no Jornal Oficial da União Europeia.
+4 - A exclusão de quaisquer propostas com fundamento no disposto na alínea g) do n.º 2, bem como a existência de indícios de práticas restritivas da concorrência, ainda que não tenham dado origem à exclusão da proposta, devem ser comunicadas à Autoridade da Concorrência.
+
+5 - A exclusão de quaisquer propostas com fundamento no disposto na alínea e) do n.º 2, devido ao facto do operador económico ter obtido um auxílio estatal e não poder provar que o mesmo é compatível com o mercado interno na aceção do artigo 107.º do Tratado sobre o Funcionamento da União Europeia, deve ser comunicada à Autoridade da Concorrência e, quando o anúncio do respetivo procedimento tenha sido publicado no Jornal Oficial da União Europeia, também à Comissão Europeia.
+
+> Retificado pelo/a [Declaração de Retificação n.º 42/2017 - Diário da República n.º 231/2017, Série I de 2017-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2017-114288878), em vigor a partir de 2018-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

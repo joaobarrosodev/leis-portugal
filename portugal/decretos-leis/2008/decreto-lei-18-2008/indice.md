@@ -56,6 +56,8 @@
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)
 
+[Artigo 1.º-A — Princípios](anexo/artigo-0001-a.md)
+
 [Artigo 2.º — Entidades adjudicantes](anexo/artigo-0002.md)
 
 [Artigo 3.º — Contraentes públicos](anexo/artigo-0003.md)
@@ -64,7 +66,15 @@
 
 [Artigo 5.º — Contratação excluída](anexo/artigo-0005.md)
 
+[Artigo 5.º-A — Contratos no âmbito do setor público](anexo/artigo-0005-a.md)
+
+[Artigo 5.º-B — Regime da contratação excluída](anexo/artigo-0005-b.md)
+
 [Artigo 6.º — Restrição do âmbito de aplicação](anexo/artigo-0006.md)
+
+[Artigo 6.º-A — Contratos de serviços sociais e de outros serviços específicos](anexo/artigo-0006-a.md)
+
+[Artigo 6.º-B — Acordo sobre Contratos Públicos da Organização Mundial do Comércio](anexo/artigo-0006-b.md)
 
 ## Título II — Sectores da água, da energia, dos transportes e dos serviços postais
 
@@ -96,7 +106,7 @@
 
 ### Capítulo II — Escolha do procedimento e valor do contrato
 
-[Artigo 17.º — Noção](anexo/artigo-0017.md)
+[Artigo 17.º — Valor do contrato](anexo/artigo-0017.md)
 
 [Artigo 18.º — Escolha do procedimento](anexo/artigo-0018.md)
 
@@ -106,7 +116,7 @@
 
 [Artigo 21.º — Escolha do procedimento de formação de outros contratos](anexo/artigo-0021.md)
 
-[Artigo 22.º — Divisão em lotes](anexo/artigo-0022.md)
+[Artigo 22.º — Contratação de prestações do mesmo tipo em diferentes procedimentos](anexo/artigo-0022.md)
 
 ### Capítulo III — Escolha do procedimento em função de critérios materiais
 
@@ -120,11 +130,15 @@
 
 [Artigo 27.º — Escolha do ajuste directo para a formação de contratos de aquisição de serviços](anexo/artigo-0027.md)
 
+[Artigo 27.º-A — Consulta prévia](anexo/artigo-0027-a.md)
+
 [Artigo 28.º — Escolha de concurso sem publicação de anúncio no Jornal Oficial da União Europeia](anexo/artigo-0028.md)
 
-[Artigo 29.º — Escolha do procedimento de negociação](anexo/artigo-0029.md)
+[Artigo 29.º — Escolha do procedimento de negociação e do diálogo concorrencial](anexo/artigo-0029.md)
 
 [Artigo 30.º — Escolha do diálogo concorrencial](anexo/artigo-0030.md)
+
+[Artigo 30.º-A — Escolha da parceria para a inovação](anexo/artigo-0030-a.md)
 
 ### Capítulo IV — Outras regras de escolha do procedimento
 
@@ -136,17 +150,21 @@
 
 ## Título II — Fase de formação do contrato
 
-### Capítulo I — Anúncios pré-procedimentais
+### Capítulo I — Preparação do procedimento
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 [Artigo 34.º — Anúncio de pré-informação](anexo/artigo-0034.md)
 
 [Artigo 35.º — Anúncio periódico indicativo](anexo/artigo-0035.md)
 
+[Artigo 35.º-A — Consulta preliminar ao mercado](anexo/artigo-0035-a.md)
+
 ### Capítulo II — Início do procedimento
 
 [Artigo 36.º — Decisão de contratar e decisão de autorização da despesa](anexo/artigo-0036.md)
 
-[Artigo 37.º — Decisão de contratar nas parcerias públicas-privadas](anexo/artigo-0037.md)
+[Artigo 37.º — Decisão de contratar nas parcerias público-privadas](anexo/artigo-0037.md)
 
 [Artigo 38.º — Decisão de escolha do procedimento](anexo/artigo-0038.md)
 
@@ -164,9 +182,11 @@
 
 [Artigo 44.º — Cadernos de encargos relativos a contratos de concessão](anexo/artigo-0044.md)
 
-[Artigo 45.º — Caderno de encargos das parcerias públicas-privadas](anexo/artigo-0045.md)
+[Artigo 45.º — Caderno de encargos das parcerias público-privadas](anexo/artigo-0045.md)
 
 [Artigo 46.º — Formulários de caderno de encargos](anexo/artigo-0046.md)
+
+[Artigo 46.º-A — Adjudicação por lotes](anexo/artigo-0046-a.md)
 
 [Artigo 47.º — Preço base](anexo/artigo-0047.md)
 
@@ -174,7 +194,9 @@
 
 [Artigo 49.º — Especificações técnicas](anexo/artigo-0049.md)
 
-[Artigo 50.º — Esclarecimentos e rectificação das peças do procedimento](anexo/artigo-0050.md)
+[Artigo 49.º-A — Rótulos e relatórios de ensaio, certificação e outros meios de prova](anexo/artigo-0049-a.md)
+
+[Artigo 50.º — Esclarecimentos, retificação e alteração das peças procedimentais](anexo/artigo-0050.md)
 
 [Artigo 51.º — Prevalência](anexo/artigo-0051.md)
 
@@ -186,7 +208,11 @@
 
 [Artigo 54.º — Agrupamentos](anexo/artigo-0054.md)
 
+[Artigo 54.º-A — Contratos reservados](anexo/artigo-0054-a.md)
+
 [Artigo 55.º — Impedimentos](anexo/artigo-0055.md)
+
+[Artigo 55.º-A — Relevação dos impedimentos](anexo/artigo-0055-a.md)
 
 ### Capítulo V — Proposta
 
@@ -203,6 +229,8 @@
 [Artigo 61.º — Erros e omissões do caderno de encargos](anexo/artigo-0061.md)
 
 [Artigo 62.º — Modo de apresentação das propostas](anexo/artigo-0062.md)
+
+[Artigo 62.º-A — Catálogos eletrónicos](anexo/artigo-0062-a.md)
 
 [Artigo 63.º — Fixação do prazo para a apresentação das propostas](anexo/artigo-0063.md)
 
@@ -224,9 +252,9 @@
 
 [Artigo 70.º — Análise das propostas](anexo/artigo-0070.md)
 
-[Artigo 71.º — Preço anormalmente baixo](anexo/artigo-0071.md)
+[Artigo 71.º — Preço ou custo anormalmente baixo](anexo/artigo-0071.md)
 
-[Artigo 72.º — Esclarecimentos sobre as propostas](anexo/artigo-0072.md)
+[Artigo 72.º — Esclarecimentos e suprimento de propostas e candidaturas](anexo/artigo-0072.md)
 
 [Artigo 73.º — Noção de adjudicação](anexo/artigo-0073.md)
 
@@ -263,6 +291,8 @@
 [Artigo 86.º — Não apresentação dos documentos de habilitação](anexo/artigo-0086.md)
 
 [Artigo 87.º — Falsidade de documentos e declarações](anexo/artigo-0087.md)
+
+[Artigo 87.º-A — Outras causas de caducidade da adjudicação](anexo/artigo-0087-a.md)
 
 ### Capítulo IX — Caução
 
@@ -324,11 +354,13 @@
 
 ## Título III — Tramitação procedimental
 
-### Capítulo I — Ajuste directo
+### Capítulo I — Consulta prévia e ajuste direto
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 #### Secção I — Disposições comuns
 
-[Artigo 112.º — Noção de ajuste directo](anexo/artigo-0112.md)
+[Artigo 112.º — Noção de consulta prévia e de ajuste direto](anexo/artigo-0112.md)
 
 [Artigo 113.º — Escolha das entidades convidadas](anexo/artigo-0113.md)
 
@@ -362,7 +394,9 @@
 
 [Artigo 127.º — Publicitação e eficácia do contrato](anexo/artigo-0127.md)
 
-#### Secção III — Regime simplificado
+#### Secção III — Ajuste direto simplificado
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 [Artigo 128.º — Tramitação](anexo/artigo-0128.md)
 
@@ -378,7 +412,7 @@
 
 [Artigo 132.º — Programa do concurso](anexo/artigo-0132.md)
 
-[Artigo 133.º — Consulta e fornecimento das peças do procedimento](anexo/artigo-0133.md)
+[Artigo 133.º — Disponibilização eletrónica das peças do concurso](anexo/artigo-0133.md)
 
 [Artigo 134.º — Devolução do preço pago pela disponibilização das peças do concurso](anexo/artigo-0134.md)
 
@@ -592,11 +626,43 @@
 
 [Artigo 218.º — Prazos mínimos para a apresentação das propostas em procedimento de diálogo concorrencial](anexo/artigo-0218.md)
 
+### Capítulo VI — Parceria para a inovação
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
+[Artigo 218.º-A — Regime](anexo/artigo-0218-a.md)
+
+[Artigo 218.º-B — Convite à apresentação de propostas de projetos de investigação e desenvolvimento](anexo/artigo-0218-b.md)
+
+[Artigo 218.º-C — Negociação das propostas de projetos de investigação e desenvolvimento](anexo/artigo-0218-c.md)
+
+[Artigo 218.º-D — Análise das propostas e celebração da parceria](anexo/artigo-0218-d.md)
+
 ## Título IV — Instrumentos procedimentais especiais
 
 ### Capítulo I — Concurso de concepção
 
 [Artigo 219.º — Âmbito](anexo/artigo-0219.md)
+
+[Artigo 219.º-A — Âmbito e modalidades](anexo/artigo-0219-a.md)
+
+[Artigo 219.º-B — Disposições gerais](anexo/artigo-0219-b.md)
+
+[Artigo 219.º-C — Publicidade](anexo/artigo-0219-c.md)
+
+[Artigo 219.º-D — Termos de referência](anexo/artigo-0219-d.md)
+
+[Artigo 219.º-E — Júri do concurso de conceção](anexo/artigo-0219-e.md)
+
+[Artigo 219.º-F — Formalidades do concurso público de conceção](anexo/artigo-0219-f.md)
+
+[Artigo 219.º-G — Formalidades do concurso limitado de conceção](anexo/artigo-0219-g.md)
+
+[Artigo 219.º-H — Formalidades do concurso de conceção simplificado](anexo/artigo-0219-h.md)
+
+[Artigo 219.º-I — Decisão de seleção e prémios](anexo/artigo-0219-i.md)
+
+[Artigo 219.º-J — Concurso de ideias](anexo/artigo-0219-j.md)
 
 [Artigo 220.º — Modalidades do concurso de concepção](anexo/artigo-0220.md)
 
@@ -644,6 +710,14 @@
 
 [Artigo 241.º — Versões iniciais de proposta](anexo/artigo-0241.md)
 
+[Artigo 241.º-A — Participação e qualificação dos candidatos](anexo/artigo-0241-a.md)
+
+[Artigo 241.º-B — Convite à apresentação de proposta](anexo/artigo-0241-b.md)
+
+[Artigo 241.º-C — Leilão e catálogos eletrónicos](anexo/artigo-0241-c.md)
+
+[Artigo 241.º-D — Atualização da documentação dos candidatos qualificados](anexo/artigo-0241-d.md)
+
 [Artigo 242.º — Anúncio simplificado](anexo/artigo-0242.md)
 
 [Artigo 243.º — Convite](anexo/artigo-0243.md)
@@ -664,6 +738,18 @@
 
 [Artigo 250.º — Selecção dos interessados qualificados](anexo/artigo-0250.md)
 
+### Capítulo IV — Serviços sociais e outros serviços específicos
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
+[Artigo 250.º-A — Contratos de serviços sociais e de outros serviços específicos](anexo/artigo-0250-a.md)
+
+[Artigo 250.º-B — Publicação de anúncios](anexo/artigo-0250-b.md)
+
+[Artigo 250.º-C — Procedimentos pré-contratuais](anexo/artigo-0250-c.md)
+
+[Artigo 250.º-D — Contratos reservados para determinados serviços](anexo/artigo-0250-d.md)
+
 ## Título V — Acordos quadro
 
 ### Capítulo I — Celebração de acordos quadro
@@ -680,13 +766,15 @@
 
 [Artigo 256.º — Prazo máximo de vigência dos acordos quadro](anexo/artigo-0256.md)
 
+[Artigo 256.º-A — Obtenção de preço mais vantajoso fora do acordo-quadro](anexo/artigo-0256-a.md)
+
 ### Capítulo II — Celebração de contratos ao abrigo de acordos quadro
 
 [Artigo 257.º — Regras gerais](anexo/artigo-0257.md)
 
-[Artigo 258.º — Celebração de contratos ao abrigo de acordos quadro cujos termos abranjam todos os seus aspectos submetidos à concorrência](anexo/artigo-0258.md)
+[Artigo 258.º — Celebração de contratos ao abrigo de acordos-quadro cujos termos abranjam todos os seus aspetos submetidos à concorrência](anexo/artigo-0258.md)
 
-[Artigo 259.º — Celebração de contratos ao abrigo de acordos quadro cujos termos não abranjam todos os seus aspectos submetidos à concorrência](anexo/artigo-0259.md)
+[Artigo 259.º — Celebração de contratos ao abrigo de acordos-quadro cujos termos não abranjam todos os seus aspetos submetidos à concorrência](anexo/artigo-0259.md)
 
 ## Título VI — Centrais de compras
 
@@ -707,6 +795,16 @@
 [Artigo 265.º — Procedimento de formação dos contratos públicos de aprovisionamento](anexo/artigo-0265.md)
 
 [Artigo 266.º — Prazo máximo de vigência dos contratos públicos de aprovisionamento](anexo/artigo-0266.md)
+
+## Título VI-A — Alienação de bens móveis
+
+> Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
+[Artigo 266.º-A — Âmbito](anexo/artigo-0266-a.md)
+
+[Artigo 266.º-B — Disponibilização](anexo/artigo-0266-b.md)
+
+[Artigo 266.º-C — Alienação](anexo/artigo-0266-c.md)
 
 ## Título VII — Garantias administrativas
 
@@ -736,7 +834,9 @@
 
 ## Parte III — Regime substantivo dos contratos administrativos
 
-## Título I — Contratos administrativos em geral
+## Título I — Regime substantivo dos contratos administrativos
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 ### Capítulo I — Disposições gerais
 
@@ -772,6 +872,8 @@
 
 [Artigo 290.º — Informação e sigilo](anexo/artigo-0290.md)
 
+[Artigo 290.º-A — Gestor do contrato](anexo/artigo-0290-a.md)
+
 [Artigo 291.º — Protecção do co-contratante pelo contraente público](anexo/artigo-0291.md)
 
 [Artigo 292.º — Adiantamentos de preço](anexo/artigo-0292.md)
@@ -792,9 +894,13 @@
 
 [Artigo 299.º-A — Vencimento das obrigações pecuniárias](anexo/artigo-0299-a.md)
 
+[Artigo 299.º-B — Fatura eletrónica](anexo/artigo-0299-b.md)
+
 [Artigo 300.º — Revisão de preços](anexo/artigo-0300.md)
 
 [Artigo 301.º — Prémios por cumprimento antecipado](anexo/artigo-0301.md)
+
+[Artigo 301.º-A — Contratos com forte componente de inovação](anexo/artigo-0301-a.md)
 
 ### Capítulo IV — Conformação da relação contratual
 
@@ -826,7 +932,7 @@
 
 [Artigo 314.º — Consequências](anexo/artigo-0314.md)
 
-[Artigo 315.º — Obrigação de transparência](anexo/artigo-0315.md)
+[Artigo 315.º — Publicidade das modificações](anexo/artigo-0315.md)
 
 ### Capítulo VI — Cessão da posição contratual e subcontratação
 
@@ -834,13 +940,17 @@
 
 [Artigo 317.º — Limites à cessão e à subcontratação pelo co-contratante](anexo/artigo-0317.md)
 
-[Artigo 318.º — Cessão e subcontratação pelo co-contratante autorizadas no contrato](anexo/artigo-0318.md)
+[Artigo 318.º — Cessão e subcontratação pelo cocontratante](anexo/artigo-0318.md)
 
-[Artigo 319.º — Autorização à cessão e à subcontratação pelo co-contratante na fase de execução](anexo/artigo-0319.md)
+[Artigo 318.º-A — Cessão da posição contratual por incumprimento do cocontratante](anexo/artigo-0318-a.md)
+
+[Artigo 319.º — Autorização à subcontratação pelo cocontratante na fase de execução](anexo/artigo-0319.md)
 
 [Artigo 320.º — Recusa de autorização à subcontratação](anexo/artigo-0320.md)
 
 [Artigo 321.º — Responsabilidade do co-contratante](anexo/artigo-0321.md)
+
+[Artigo 321.º-A — Pagamento direto ao subcontratado](anexo/artigo-0321-a.md)
 
 [Artigo 322.º — Direitos de step in e step out](anexo/artigo-0322.md)
 
@@ -886,11 +996,13 @@
 
 [Artigo 338.º — Contratos entre contraentes públicos](anexo/artigo-0338.md)
 
-#### Secção III — Execução e modificação de parcerias públicas-privadas
+#### Secção III — Execução e modificação de parcerias público-privadas
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01.
 
 [Artigo 339.º — Dever de informação](anexo/artigo-0339.md)
 
-[Artigo 340.º — Fiscalização, acompanhamento e modificação de parcerias públicas-privadas](anexo/artigo-0340.md)
+[Artigo 340.º — Fiscalização, acompanhamento e modificação de parcerias público-privadas](anexo/artigo-0340.md)
 
 [Artigo 341.º — Partilha de benefícios](anexo/artigo-0341.md)
 
@@ -966,11 +1078,11 @@
 
 #### Secção VI — Modificações objectivas
 
-[Artigo 370.º — Trabalhos a mais](anexo/artigo-0370.md)
+[Artigo 370.º — Trabalhos complementares](anexo/artigo-0370.md)
 
-[Artigo 371.º — Obrigação de execução de trabalhos a mais](anexo/artigo-0371.md)
+[Artigo 371.º — Obrigação de execução de trabalhos complementares](anexo/artigo-0371.md)
 
-[Artigo 372.º — Recusa da execução de trabalhos a mais](anexo/artigo-0372.md)
+[Artigo 372.º — Recusa da execução de trabalhos complementares](anexo/artigo-0372.md)
 
 [Artigo 373.º — Preço e prazo de execução dos trabalhos a mais](anexo/artigo-0373.md)
 
@@ -982,13 +1094,13 @@
 
 [Artigo 377.º — Preço e prazo de execução dos trabalhos de suprimento de erros e omissões](anexo/artigo-0377.md)
 
-[Artigo 378.º — Responsabilidade pelos erros e omissões](anexo/artigo-0378.md)
+[Artigo 378.º — Responsabilidade pelos trabalhos complementares](anexo/artigo-0378.md)
 
 [Artigo 379.º — Trabalhos a menos](anexo/artigo-0379.md)
 
 [Artigo 380.º — Inutilização de trabalhos já executados](anexo/artigo-0380.md)
 
-[Artigo 381.º — Indemnização por supressão de trabalhos](anexo/artigo-0381.md)
+[Artigo 381.º — Indemnização por redução do preço contratual](anexo/artigo-0381.md)
 
 [Artigo 382.º — Revisão ordinária de preços](anexo/artigo-0382.md)
 
@@ -1066,7 +1178,9 @@
 
 [Artigo 409.º — Exercício de poderes e prerrogativas de autoridade](anexo/artigo-0409.md)
 
-[Artigo 410.º — Prazo](anexo/artigo-0410.md)
+[Artigo 410 — Prazo](anexo/artigo-0410.md)
+
+[Artigo 410.º-A — Valor do contrato de concessão](anexo/artigo-0410-a.md)
 
 [Artigo 411.º — Concessionário](anexo/artigo-0411.md)
 
@@ -1088,6 +1202,8 @@
 
 [Artigo 420.º — Direitos do concedente](anexo/artigo-0420.md)
 
+[Artigo 420.º-A — Modificações ao contrato](anexo/artigo-0420-a.md)
+
 [Artigo 421.º — Sequestro](anexo/artigo-0421.md)
 
 [Artigo 422.º — Resgate](anexo/artigo-0422.md)
@@ -1108,7 +1224,7 @@
 
 #### Secção III — Concessão de serviços públicos
 
-[Artigo 429.º — Princípios gerais](anexo/artigo-0429.md)
+[Artigo 429.º — Princípios gerais e regime especial](anexo/artigo-0429.md)
 
 [Artigo 430.º — Contratos afins](anexo/artigo-0430.md)
 
@@ -1164,9 +1280,25 @@
 
 [Artigo 453.º — Obrigações de serviço público](anexo/artigo-0453.md)
 
-[Artigo 454.º — Serviços a mais](anexo/artigo-0454.md)
+[Artigo 454.º — Serviços complementares](anexo/artigo-0454.md)
 
-## Parte IV — Regime contra-ordenacional
+## Parte IV — Governação e regime sancionatório
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
+### Capítulo I — Governação
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
+[Artigo 454.º-A — Acompanhamento e monitorização dos contratos públicos](anexo/artigo-0454-a.md)
+
+[Artigo 454.º-B — Auditoria e fiscalização dos contratos públicos](anexo/artigo-0454-b.md)
+
+[Artigo 454.º-C — Dever de colaboração com outras autoridades](anexo/artigo-0454-c.md)
+
+### Capítulo II — Regime sancionatório
+
+> Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 [Artigo 455.º — Restrição do âmbito de aplicação](anexo/artigo-0455.md)
 
@@ -1178,19 +1310,21 @@
 
 [Artigo 459.º — Tentativa e negligência](anexo/artigo-0459.md)
 
-[Artigo 460.º — Sanção acessória](anexo/artigo-0460.md)
+[Artigo 460.º — Sanção de proibição de participação](anexo/artigo-0460.md)
 
 [Artigo 461.º — Competência para o processo de contra-ordenação](anexo/artigo-0461.md)
 
 [Artigo 462.º — Cobrança das coimas](anexo/artigo-0462.md)
 
-[Artigo 463.º — Publicidade da sanção acessória](anexo/artigo-0463.md)
+[Artigo 463.º — Publicidade da sanção](anexo/artigo-0463.md)
 
 [Artigo 464.º — Responsabilidade criminal](anexo/artigo-0464.md)
 
+[Artigo 464.º-A — Proibição de participação decorrente de incumprimento contratual](anexo/artigo-0464-a.md)
+
 ## Parte V — Disposições finais
 
-[Artigo 465.º — Obrigação de comunicação](anexo/artigo-0465.md)
+[Artigo 465.º — Publicitação dos contratos](anexo/artigo-0465.md)
 
 [Artigo 466.º — Observatório das obras públicas](anexo/artigo-0466.md)
 
@@ -1208,14 +1342,36 @@
 
 [Artigo 473.º — Imposto sobre o valor acrescentado](anexo/artigo-0473.md)
 
-[Anexo I — Modelo de declaração [a que se refere a alínea a) do n.º 1 do artigo 57.º]](anexo-i/anexo.md)
+[Artigo 474.º — Montantes dos limiares europeus](anexo/artigo-0474.md)
 
-[Anexo II — Modelo de declaração [a que se refere a alínea a) do n.º 1 do artigo 81.º]](anexo-ii/anexo.md)
+[Artigo 475.º — Base de dados de certificados (e-Certis)](anexo/artigo-0475.md)
 
-[Anexo III — Modelo de ficha (a que se refere o n.º 1 do artigo 127.º)](anexo-iii/anexo.md)
+[Artigo 476.º — Resolução alternativa de litígios](anexo/artigo-0476.md)
+
+[Anexo I — Modelo de declaração](anexo-i/anexo.md)
+
+[Anexo II — Modelo de declaração](anexo-ii/anexo.md)
+
+[Anexo III — Modelo de ficha](anexo-iii/anexo.md)
 
 [Anexo IV — Expressão matemática que traduz o requisito mínimo de capacidade financeira [a que se refere a alínea i) do n.º 1, o n.º 4 do artigo 164.ºe o n.º 2 do artigo 165.º]](anexo-iv/anexo.md)
 
-[Anexo V — Modelo de declaração (a que se refere o n.º 1 do artigo 168.º)](anexo-v/anexo.md)
+[Anexo V — Modelo de declaração](anexo-v/anexo.md)
 
 [Anexo VI — Modelo de declaração bancária [a que se refere a alínea a) do n.º 3 do artigo 179.º]](anexo-vi/anexo.md)
+
+[Anexo VII — Especificações técnicas](anexo-vii/anexo.md)
+
+[Anexo VIII — Lista de serviços de investigação e de desenvolvimento](anexo-viii/anexo.md)
+
+[Anexo IX — Lista de serviços de saúde, serviços sociais, serviços de ensino e outros serviços específicos](anexo-ix/anexo.md)
+
+[Anexo X — Lista de serviços de saúde, serviços sociais e serviços culturais que podem participar em procedimentos reservados](anexo-x/anexo.md)
+
+[Anexo XI — Lista de atividades de construção civil](anexo-xi/anexo.md)
+
+[Anexo XII — Modelos para a aceitação da jurisdição de centro de arbitragem institucionalizado](anexo-xii/anexo.md)
+
+[Anexo XIII — Modelo de declaração de inexistência de conflito de interesses](anexo-xiii/anexo.md)
+
+[Anexo XIV — Recurso a catálogos eletrónicos no sistema de aquisição dinâmico e nos acordos-quadro](anexo-xiv/anexo.md)

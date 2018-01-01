@@ -10,13 +10,13 @@ b) Que sejam apresentadas por concorrentes em violação do disposto no n.º 2 d
 
 c) Que sejam apresentadas por concorrentes relativamente aos quais ou, no caso de agrupamentos concorrentes, relativamente a qualquer dos seus membros, a entidade adjudicante tenha conhecimento que se verifica alguma das situações previstas no artigo 55.º;
 
-d) Que não sejam constituídas por todos os documentos exigidos nos termos do disposto no n.º 1 do artigo 57.º;
+d) Que não sejam constituídas por todos os documentos exigidos nos termos do disposto nos n.os 1 e 2 do artigo 57.º;
 
 e) Que não cumpram o disposto nos n.os 4 e 5 do artigo 57.º ou nos n.os 1 e 2 do artigo 58.º;
 
 f) Que sejam apresentadas como variantes quando estas não sejam admitidas pelo programa do concurso, ou em número superior ao número máximo por ele admitido;
 
-g) Que sejam apresentadas como variantes quando, apesar de estas serem admitidas pelo programa do concurso, não seja apresentada a proposta base;
+g) Que sejam apresentadas como variantes quando não seja apresentada a proposta base;
 
 h) Que sejam apresentadas como variantes quando seja proposta a exclusão da respectiva proposta base;
 
@@ -32,10 +32,16 @@ n) Que sejam apresentadas por concorrentes em violação do disposto nas regras 
 
 o) Cuja análise revele alguma das situações previstas no n.º 2 do artigo 70.º
 
-3 - Quando o mesmo concorrente apresente mais de uma proposta, em violação do disposto no n.º 7 do artigo 59.º, ou um número de propostas variantes superior ao número máximo admitido pelo programa de concurso, de acordo com o disposto na alínea j) do n.º 1 do artigo 132.º, o júri deve também propor a exclusão de todas as propostas por ele apresentadas.
+3 - Nos casos previstos nas alíneas f) e i) do número anterior, o júri deve propor a exclusão de todas as propostas variantes, a qual não implica a exclusão da proposta base.
 
 4 - Do relatório preliminar deve ainda constar referência aos esclarecimentos prestados pelos concorrentes nos termos do disposto no artigo 72.º
 
 5 - Quando, nos termos do disposto na secção seguinte, seja adoptada uma fase de negociação aberta a todos os concorrentes cujas propostas não sejam excluídas, o júri não deve aplicar o critério de adjudicação nem propor a ordenação das propostas no relatório preliminar para efeitos do disposto no n.º 1.
+
+> Retificado pelo/a [Declaração de Retificação n.º 42/2017 - Diário da República n.º 231/2017, Série I de 2017-11-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/42-2017-114288878), em vigor a partir de 2018-01-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 36-A/2017 - Diário da República n.º 209/2017, 2º Suplemento, Série I de 2017-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-a-2017-114132971), em vigor a partir de 2018-01-01
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11
