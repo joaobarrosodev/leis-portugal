@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Disposições específicas](artigo-0012.md)
 
+[Artigo 12.º-A — Motoristas](artigo-0012-a.md)
+
 [Artigo 13.º — Revogação](artigo-0013.md)
