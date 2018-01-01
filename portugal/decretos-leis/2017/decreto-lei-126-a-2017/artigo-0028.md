@@ -16,4 +16,6 @@ e) Por morte do titular.
 
 3 - Os efeitos da cessação reportam-se ao início do mês seguinte àquele em que ocorra a causa da cessação, sem prejuízo do disposto no número seguinte.
 
-4 - A cessação do direito à prestação decorrente da alteração do grau de incapacidade produz efeitos a partir do início do mês seguinte ao do termo do prazo previsto no artigo 33.º
+4 - A cessação do direito à prestação decorrente da alteração do grau de incapacidade produz efeitos a partir do início do mês seguinte ao do termo do prazo previsto no artigo 32.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2017 - Diário da República n.º 224/2017, Série I de 2017-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2017-114223835), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01

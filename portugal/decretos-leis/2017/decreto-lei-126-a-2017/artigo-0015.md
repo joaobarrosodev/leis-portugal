@@ -4,7 +4,7 @@
 
 a) Ter residência em território nacional nos termos do artigo 9.º;
 
-b) Ter idade compreendida entre os 18 anos e a idade normal de acesso à pensão de velhice do regime geral, sem prejuízo do disposto no n.º 3;
+b) Ter 18 anos ou idade superior, sem prejuízo do disposto no n.º 4;
 
 c) Ter uma deficiência da qual resulte um grau de incapacidade igual ou superior a 60 %, devidamente certificada nos termos previstos no artigo 34.º, sem prejuízo do disposto no número seguinte.
 
@@ -19,3 +19,7 @@ c) Ter uma deficiência da qual resulte um grau de incapacidade igual ou superio
 6 - O agravamento do grau de incapacidade para um valor igual ou superior a 80 % só releva se, comprovadamente, a certificação da deficiência que atesta o agravamento do grau de incapacidade tiver sido requerida antes dos 55 anos de idade, ainda que a certificação ocorra posteriormente.
 
 7 - Salvo o disposto em instrumento internacional a que Portugal se encontre vinculado ou em legislação especial, a prestação não é transferível para fora do território nacional.
+
+> Alterado pelo/a Artigo 126.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2017 - Diário da República n.º 224/2017, Série I de 2017-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2017-114223835), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01

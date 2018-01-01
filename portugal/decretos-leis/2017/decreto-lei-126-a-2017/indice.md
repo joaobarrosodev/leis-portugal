@@ -125,3 +125,5 @@
 [Artigo 53.º — Norma revogatória](artigo-0053.md)
 
 [Artigo 54.º — Entrada em vigor e produção de efeitos](artigo-0054.md)
+
+[Assinatura](assinatura.md)

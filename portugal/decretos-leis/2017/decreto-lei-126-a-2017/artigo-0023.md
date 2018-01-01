@@ -1,6 +1,6 @@
 ###### Artigo 23.º — Início do direito à prestação
 
-1 - A prestação é devida a partir do início do mês em que foi apresentado o requerimento, devidamente instruído, sem prejuízo do disposto no n.º 5.
+1 - A prestação é devida a partir do início do mês em que foi apresentado o requerimento, devidamente instruído, sem prejuízo do disposto nos n.os 5 e 6.
 
 2 - Considera-se que o requerimento está devidamente instruído na data em que é apresentado o último documento comprovativo das condições de atribuição necessárias ao reconhecimento do direito, sem prejuízo do disposto no número seguinte.
 
@@ -11,3 +11,5 @@
 5 - Nas situações em que o titular junta comprovativo do pedido de certificação da deficiência, o deferimento fica dependente da apresentação do original do atestado médico de incapacidade multiúso, sendo a prestação devida a partir do mês de entrega do documento de certificação.
 
 6 - Nas situações em que o grau de incapacidade igual ou superior a 60 % tenha resultado de junta médica de recurso, a prestação é devida desde o início do mês em que ocorreu a certificação objeto de recurso.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2017 - Diário da República n.º 224/2017, Série I de 2017-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2017-114223835), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01

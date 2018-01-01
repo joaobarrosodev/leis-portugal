@@ -12,7 +12,7 @@ d) O titular da prestação não faculte a informação requerida pelos serviço
 
 e) Não sejam disponibilizados pelo titular os elementos comprovativos das condições de atribuição relevantes para a avaliação do direito à manutenção da prestação;
 
-f) Não haver provas da existência de falsas declarações por parte do titular ou da pessoa referida no artigo 31.º
+f) Quando haja provas da existência de falsas declarações por parte do titular ou da pessoa referida no artigo 31.º
 
 2 - O direito ao complemento suspende-se quando se verifique uma das seguintes situações:
 
@@ -27,3 +27,5 @@ d) Institucionalização em equipamento social financiado pelo Estado ou em fam�
 3 - A suspensão do direito à prestação, nos termos dos números anteriores, não prejudica a sua retoma, oficiosamente ou por solicitação do interessado, quando se voltem a verificar os condicionalismos de atribuição.
 
 4 - A suspensão e a retoma da prestação têm lugar no mês seguinte àquele em que a entidade gestora competente da segurança social tem conhecimento dos factos que determinaram aquelas situações, ou do pedido de retoma apresentado pelo interessado.
+
+> Retificado pelo/a [Declaração de Retificação n.º 39/2017 - Diário da República n.º 224/2017, Série I de 2017-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2017-114223835), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
