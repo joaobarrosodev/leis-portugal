@@ -90,9 +90,15 @@
 
 33.2 - Para efeitos do disposto nos números anteriores, o valor do prédio é o do seu valor patrimonial, o valor declarado ou aquele que as partes lhe atribuírem se for superior.
 
-34 - Os emolumentos devidos pela realização de atos de registo de factos relativos a prédio rústico ou misto a disponibilizar, ou disponibilizado, na bolsa de terras a que se refere a lei que cria a bolsa nacional de terras para utilização agrícola, florestal ou silvopastoril, designada por 'Bolsa de terras' e relacionados com a finalidade dessa disponibilização, são reduzidos em 75 %
+34 - Os emolumentos devidos pela realização de atos de registo de factos relativos a prédio rústico ou misto a disponibilizar, ou disponibilizado, na bolsa de terras ou no banco de terras, e relacionados com a finalidade dessa disponibilização, são reduzidos em 75 %.
+
+35 - Os emolumentos devidos pela realização de atos de registo de factos relativos a prédios rústicos destinados à exploração florestal, adquiridos por entidades de gestão florestal (EGF) reconhecidas, ou por associados destas, que afetem, no prazo de seis meses, esses prédios à gestão dessa EGF, são reduzidos em 75 %.
+
+36 - A redução prevista no número anterior é igualmente aplicável às unidades de gestão florestal (UGF) reconhecidas, ou por associados destas, desde que seja promovida a afetação dos prédios rústicos à gestão dessa UGF, no prazo aí previsto.
 
 > Nota: [Artigo 25.º, Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527) O disposto nos n.os 21 e 25 do artigo 28.º do Regulamento Emolumentar dos Registos e do Notariado, entra em vigor, respectivamente, no dia 31 de outubro e no dia 1 de outubro de 2007.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 110/2017 - Diário da República n.º 240/2017, Série I de 2017-12-15](https://diariodarepublica.pt/dr/detalhe/lei/110-2017-114358690), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 63/2012 - Diário da República n.º 238/2012, Série I de 2012-12-10](https://diariodarepublica.pt/dr/detalhe/lei/63-2012-190576), em vigor a partir de 2012-12-15
 
