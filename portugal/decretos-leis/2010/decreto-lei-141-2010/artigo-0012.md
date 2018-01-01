@@ -1,4 +1,4 @@
-###### Artigo 12.º — Competências da EEGO
+###### Artigo 12.º — Competências da entidade emissora de garantias de origem
 
 1 - São competências da EEGO:
 
@@ -10,8 +10,10 @@ c) A disponibilização para consulta pública da informação relevante e não 
 
 d) A realização de outras acções e procedimentos necessários ao desempenho das suas funções.
 
-2 - O modo de exercício das funções da EEGO consta de um manual de procedimentos, a ser elaborado por aquela entidade e aprovado pela DGEG, no prazo de 90 dias após a constituição da EEGO.
+2 - Nas situações previstas no n.º 4 do artigo anterior, a DGEG aprova um manual de procedimentos que determina o modo de exercício das funções da EEGO, a ser elaborado pela entidade terceira no prazo de 90 dias após a constituição da EEGO.
 
 3 - O membro do Governo responsável pela área da energia define, mediante portaria, o procedimento aplicável ao registo, junto da EEGO, dos produtores de eletricidade a partir de fontes de energia renováveis e dos produtores de energia de aquecimento e arrefecimento a partir de fontes de energia renováveis previstos no artigo 9.º-A.
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), produz efeitos a partir de 2015-05-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

@@ -66,11 +66,11 @@
 
 [Artigo 10.º — Forma e emissão das garantias de origem](artigo-0010.md)
 
-[Artigo 11.º — Entidade responsável pela emissão das garantias de origem (EEGO)](artigo-0011.md)
+[Artigo 11.º — Entidade responsável pela emissão das garantias de origem](artigo-0011.md)
 
-[Artigo 12.º — Competências da EEGO](artigo-0012.md)
+[Artigo 12.º — Competências da entidade emissora de garantias de origem](artigo-0012.md)
 
-[Artigo 13.º — Contabilidade, custos e receitas da EEGO](artigo-0013.md)
+[Artigo 13.º — Contabilidade, custos e receitas da entidade emissora de garantias de origem](artigo-0013.md)
 
 [Artigo 14.º — Obrigações dos produtores](artigo-0014.md)
 
