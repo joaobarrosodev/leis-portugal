@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Produção de efeitos](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de pessoal dirigente](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 2 do artigo 15.º)](anexo-ii/anexo.md)
