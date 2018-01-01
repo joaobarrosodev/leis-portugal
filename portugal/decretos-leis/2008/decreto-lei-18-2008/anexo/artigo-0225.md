@@ -27,3 +27,5 @@ c) Ao referido na alínea a) do artigo 16.º da Directiva n.º <a href="eurlex.a
 7 - A publicação do anúncio no Jornal Oficial da União Europeia não dispensa a publicação do anúncio referido no n.º 1 do artigo anterior.
 
 8 - O envio para publicação dos anúncios referidos no número anterior deve ocorrer em simultâneo.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

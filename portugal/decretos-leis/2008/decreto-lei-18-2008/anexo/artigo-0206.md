@@ -4,6 +4,8 @@
 
 2 - O número de candidatos a qualificar indicado no programa do procedimento de diálogo concorrencial não pode ser inferior a três.
 
-3 - O critério de adjudicação das propostas no procedimento de diálogo concorrencial só pode ser o da proposta economicamente mais vantajosa.
+3 - A modalidade do critério de adjudicação das propostas no procedimento de diálogo concorrencial é a prevista na alínea a) do n.º 1 do artigo 74.º
 
-4 - Quando, fundamentadamente, não estiverem ainda reunidas as condições para ser definidos os valores dos coeficientes de ponderação dos factores e dos eventuais subfactores que densificam o critério de adjudicação, estes devem ser indicados no programa do procedimento apenas por ordem decrescente de importância.
+4 - Quando, fundamentadamente, não estiverem ainda reunidas as condições para definir os valores dos coeficientes de ponderação dos fatores e dos eventuais subfatores que densificam a modalidade prevista no número anterior, estes devem ser indicados no programa do procedimento por ordem decrescente de importância.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

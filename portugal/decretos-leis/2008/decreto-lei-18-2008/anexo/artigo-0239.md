@@ -9,3 +9,5 @@
 4 - Não podem ser cobradas aos interessados ou aos concorrentes quaisquer despesas relacionadas com a instituição ou a operatividade do sistema.
 
 5 - A instituição de um sistema de aquisição dinâmico rege-se, com as necessárias adaptações, pelas disposições que regulam o concurso público, em tudo o que não esteja especialmente previsto nos artigos seguintes e seja com eles compatível.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

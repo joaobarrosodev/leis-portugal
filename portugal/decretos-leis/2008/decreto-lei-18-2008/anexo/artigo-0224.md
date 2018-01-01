@@ -3,3 +3,5 @@
 1 - O concurso de concepção é publicitado no Diário da República através de anúncio conforme modelo aprovado por portaria dos ministros responsáveis pela edição do Diário da República e pelas áreas das finanças e das obras públicas.
 
 2 - O anúncio referido no número anterior ou um resumo dos seus elementos mais importantes pode ser posteriormente divulgado por qualquer outro meio considerado conveniente, nomeadamente através da sua publicação em plataforma electrónica utilizada pela entidade adjudicante.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

@@ -18,4 +18,6 @@ R — o valor médio dos resultados operacionais do candidato nos últimos três
 
 2 - No caso de o candidato se ter constituído há menos de três exercícios, para efeitos do cálculo de R só são tidos em conta os resultados operacionais do candidato nos exercícios concluídos, sendo o denominador da função adaptado em conformidade.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11

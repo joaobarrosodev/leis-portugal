@@ -15,3 +15,5 @@
 7 - O relatório final do concurso deve ainda indicar, fundamentadamente, quais os candidatos a excluir, quer por não preencherem os requisitos mínimos de capacidade técnica exigidos nos termos de referência, quer por terem apresentado as respectivas candidaturas após o termo do prazo fixado para o efeito.
 
 8 - No caso de os termos de referência preverem a obrigatoriedade de apresentação dos trabalhos de concepção através de correio electrónico ou de outro meio de transmissão electrónica de dados, o disposto nos números anteriores é aplicável com as necessárias adaptações.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

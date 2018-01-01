@@ -1,6 +1,6 @@
 ###### Artigo 139.º — Modelo de avaliação das propostas
 
-1 - No caso de o critério de adjudicação adoptado ser o da proposta economicamente mais vantajosa, o modelo de avaliação das propostas deve ser elaborado de acordo com o disposto nos n.os 2 a 4.
+1 - Caso a determinação da proposta economicamente mais vantajosa se faça pela relação qualidade-preço, ou a avaliação do preço ou custo se decomponha em mais do que um fator de avaliação, o modelo de avaliação das propostas tem de observar o disposto nos números seguintes.
 
 2 - A pontuação global de cada proposta, expressa numericamente, corresponde ao resultado da soma das pontuações parciais obtidas em cada factor ou subfactor elementar, multiplicadas pelos valores dos respectivos coeficientes de ponderação.
 
@@ -9,3 +9,5 @@
 4 - Na elaboração do modelo de avaliação das propostas não podem ser utilizados quaisquer dados que dependam, directa ou indirectamente, dos atributos das propostas a apresentar, com excepção dos da proposta a avaliar.
 
 5 - As pontuações parciais de cada proposta são atribuídas pelo júri através da aplicação da expressão matemática referida no n.º 3 ou, quando esta não existir, através de um juízo de comparação do respectivo atributo com o conjunto ordenado referido no mesmo número.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

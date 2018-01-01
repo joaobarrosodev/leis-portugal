@@ -4,7 +4,7 @@
 
 a) A identificação das partes e dos respectivos representantes, assim como do título a que intervêm, com indicação dos actos que os habilitam para esse efeito;
 
-b) A identificação dos alvarás ou títulos de registo das partes;
+b) A identificação dos alvarás ou certificados de empreiteiro de obras públicas das partes;
 
 c) A descrição do objecto do subcontrato;
 
@@ -19,3 +19,5 @@ f) O prazo de execução das prestações objecto do subcontrato.
 3 - O disposto no número anterior é igualmente aplicável aos contratos de subempreitada celebrados entre o subempreiteiro e um terceiro.
 
 4 - Os empreiteiros, os subempreiteiros, assim como os terceiros são obrigadas a manter em arquivo os contratos celebrados em que são intervenientes pelo período de cinco anos a contar da data da conclusão das obras.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

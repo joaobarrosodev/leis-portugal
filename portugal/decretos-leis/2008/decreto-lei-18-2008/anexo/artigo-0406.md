@@ -6,7 +6,7 @@ a) Se não for feita consignação da obra no prazo de seis meses contados da da
 
 b) Se, havendo sido feitas uma ou mais consignações parciais, o retardamento da consignação ou consignações subsequentes acarretar a interrupção dos trabalhos por mais de 120 dias, seguidos ou interpolados;
 
-c) Se, avaliados os trabalhos a mais, os trabalhos de suprimento de erros e omissões e os trabalhos a menos, relativos ao contrato e resultantes de actos ou factos não imputáveis ao empreiteiro, ocorrer uma redução superior a 20  % do preço contratual;
+c) Se, avaliados os trabalhos complementares e os trabalhos a menos, relativos ao contrato e resultantes de atos ou factos não imputáveis ao empreiteiro, ocorrer uma redução superior a 20 % do preço contratual;
 
 d) Se a suspensão da empreitada se mantiver:
 
@@ -15,3 +15,5 @@ i) Por período superior a um quinto do prazo de execução da obra, quando resu
 ii) Por período superior a um décimo do mesmo prazo, quando resulte de facto imputável ao dono da obra;
 
 e) Se, verificando-se os pressupostos do artigo 354.º, os danos do empreiteiro excederem 20  % do preço contratual.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01.

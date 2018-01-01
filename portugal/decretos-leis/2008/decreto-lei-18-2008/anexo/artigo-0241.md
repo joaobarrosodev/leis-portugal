@@ -11,3 +11,5 @@
 5 - Consideram-se rejeitadas as propostas, tanto na versão inicial como na versão alterada, relativamente às quais a entidade adjudicante não proceda à notificação prevista no n.º 3.
 
 6 - São admitidos no sistema todos os interessados que apresentem uma versão inicial de proposta, ou uma versão alterada da mesma, que não seja rejeitada.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

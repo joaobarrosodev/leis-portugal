@@ -10,4 +10,6 @@
 
 5 - O órgão competente para a decisão de contratar pode sempre exigir ao adjudicatário, em prazo que fixar para o efeito, a apresentação dos originais de quaisquer documentos cuja reprodução tenha sido apresentada nos termos do disposto no n.º 1, em caso de dúvida fundada sobre o conteúdo ou a autenticidade destes, sendo aplicável, com as necessárias adaptações, o disposto no artigo 86.º
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 278/2009 - Diário da República n.º 192/2009, Série I de 2009-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/278-2009-491176), em vigor a partir de 2009-10-07

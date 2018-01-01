@@ -10,19 +10,23 @@ c) As autarquias locais;
 
 d) Os institutos públicos;
 
-e) As fundações públicas;
+e) As entidades administrativas independentes;
 
-f) As associações públicas;
+f) O Banco de Portugal;
 
-g) As associações de que façam parte uma ou várias das pessoas colectivas referidas nas alíneas anteriores, desde que sejam maioritariamente financiadas por estas, estejam sujeitas ao seu controlo de gestão ou tenham um órgão de administração, de direcção ou de fiscalização cuja maioria dos titulares seja, directa ou indirectamente, designada pelas mesmas.
+g) As fundações públicas;
+
+h) As associações públicas;
+
+i) As associações de que façam parte uma ou várias das pessoas colectivas referidas nas alíneas anteriores, desde que sejam maioritariamente financiadas por estas, estejam sujeitas ao seu controlo de gestão ou tenham um órgão de administração, de direcção ou de fiscalização cuja maioria dos titulares seja, directa ou indirectamente, designada pelas mesmas.
 
 2 - São também entidades adjudicantes:
 
-a) Quaisquer pessoas coletivas que, independentemente da sua natureza pública ou privada:
+a) Os organismos de direito público, considerando-se como tais quaisquer pessoas coletivas que, independentemente da sua natureza pública ou privada:
 
-i) Tenham sido criadas especificamente para satisfazer necessidades de interesse geral, sem carácter industrial ou comercial, entendendo-se como tal aquelas cuja atividade económica se não submeta à lógica do mercado e da livre concorrência; e
+i) Tenham sido criadas especificamente para satisfazer necessidades de interesse geral, sem caráter industrial ou comercial, entendendo-se como tais aquelas cuja atividade económica se não submeta à lógica concorrencial de mercado, designadamente por não terem fins lucrativos ou por não assumirem os prejuízos resultantes da sua atividade; e
 
-ii) Sejam maioritariamente financiadas pelas entidades referidas no número anterior, estejam sujeitas ao seu controlo de gestão ou tenham um órgão de administração, de direcção ou de fiscalização cuja maioria dos titulares seja, directa ou indirectamente, designada por aquelas entidades;
+ii) Sejam maioritariamente financiadas por entidades referidas no número anterior ou por outros organismos de direito público, ou a sua gestão esteja sujeita a controlo por parte dessas entidades, ou tenham órgãos de administração, direção ou fiscalização cujos membros tenham, em mais de metade do seu número, sido designados por essas entidades;
 
 b) Quaisquer pessoas colectivas que se encontrem na situação referida na alínea anterior relativamente a uma entidade que seja, ela própria, uma entidade adjudicante nos termos do disposto na mesma alínea;
 
@@ -31,6 +35,8 @@ c)  (Revogada);
 d) As associações de que façam parte uma ou várias das pessoas colectivas referidas nas alíneas anteriores, desde que sejam maioritariamente financiadas por estas, estejam sujeitas ao seu controlo de gestão ou tenham um órgão de administração, de direcção ou de fiscalização cuja maioria dos titulares seja, directa ou indirectamente, designada pelas mesmas;
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11
 

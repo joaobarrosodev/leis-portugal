@@ -13,3 +13,5 @@ d) Locação ou aquisição de bens móveis;
 e) Aquisição de serviços.
 
 2 - Quando a entidade adjudicante seja uma das referidas no n.º 2 do artigo 2.º ou o Banco de Portugal, a parte ii do presente Código só é aplicável à formação dos contratos cujo objecto abranja prestações típicas dos contratos enumerados no número anterior.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

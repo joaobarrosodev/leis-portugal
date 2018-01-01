@@ -1,8 +1,12 @@
-###### Artigo 318.º — Cessão e subcontratação pelo co-contratante autorizadas no contrato
+###### Artigo 318.º — Cessão e subcontratação pelo cocontratante
 
-1 - O contrato pode autorizar a cessão da posição contratual e a subcontratação a entidades nele identificadas.
+1 - A possibilidade de cessão da posição contratual deve constar expressamente do contrato, em cláusula de revisão ou opção inequívoca, salvo quando se verifique uma das seguintes condições:
 
-2 - A autorização da cessão da posição contratual depende:
+a) Quando haja transmissão universal ou parcial da posição do cocontratante, na sequência de reestruturação societária, nomeadamente, oferta pública de aquisição, aquisição ou fusão, a favor de cessionário que satisfaça os requisitos mínimos de habilitação e de capacidade técnica e de capacidade económica e financeira exigidos ao cocontratante;
+
+b) Quando o próprio contraente público assume as obrigações do cocontratante para com os subcontratados.
+
+2 - A autorização da cessão da posição contratual depende ainda:
 
 a) Da prévia apresentação dos documentos de habilitação relativos ao potencial cessionário que sejam exigidos ao cedente na fase de formação do contrato em causa;
 
@@ -19,3 +23,5 @@ b) Do preenchimento, por parte do potencial subcontratado, de requisitos mínimo
 5 - A estipulação contratual prevista no número anterior não pode ter por efeito restringir, limitar ou falsear a concorrência garantida pelo disposto no presente Código relativamente à formação do contrato, não podendo, designadamente, limitar a possibilidade de recurso à capacidade técnica de terceiras entidades que se afigure essencial para efeitos de qualificação do co-contratante.
 
 6 - A autorização estabelecida no contrato não dispensa a observância, no momento da cessão ou subcontratação, dos limites e requisitos previstos, respectivamente, no artigo anterior e nos números anteriores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

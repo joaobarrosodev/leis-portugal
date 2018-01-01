@@ -5,3 +5,9 @@
 2 - As entidades adjudicantes referidas no número anterior podem ainda constituir centrais de compras exclusivamente destinadas a um determinado sector de actividade.
 
 3 - A constituição, a estrutura orgânica e o funcionamento das centrais de compras regem-se por diploma próprio.
+
+4 - As entidades adjudicantes nacionais podem recorrer a atividades de compras centralizadas oferecidas por centrais de compras situadas noutros Estados da União Europeia sempre que estas ofereçam condições mais vantajosas do que as oferecidas pelas centrais de compras previstas no n.º 1.
+
+5 - Os contratos celebrados pelas centrais de compras situadas noutros Estados da União Europeia regem-se pelas disposições nacionais do respetivo Estado.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

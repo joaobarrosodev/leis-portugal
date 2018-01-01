@@ -1,7 +1,9 @@
 ###### Artigo 470.º — Contagem dos prazos na fase de formação dos contratos
 
-1 - Os prazos referidos no presente Código relativos aos procedimentos de formação de contratos contam-se nos termos do disposto no artigo 72.º do Código do Procedimento Administrativo e não lhes é aplicável, em caso algum, o disposto no artigo 73.º do mesmo Código.
+1 - Os prazos referidos no presente Código relativos aos procedimentos de formação de contratos contam-se nos termos do disposto no artigo 87.º do Código do Procedimento Administrativo e não lhes é aplicável, em caso algum, o disposto no artigo 88.º do mesmo Código.
 
-2 - Ao prazo para a apresentação das propostas no concurso público urgente não é aplicável o disposto na alínea a) do n.º 1 do artigo 72.º do Código do Procedimento Administrativo.
+2 - Ao prazo para a apresentação das propostas no concurso público urgente não é aplicável o disposto na alínea b) do artigo 87.º do Código do Procedimento Administrativo.
 
 3 - Os prazos fixados para a apresentação das propostas, das candidaturas e das soluções são contínuos, não se suspendendo nos sábados, domingos e feriados.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

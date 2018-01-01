@@ -2,8 +2,10 @@
 
 O sistema de aquisição dinâmico compreende as seguintes fases:
 
-a) Instituição do sistema;
+a) Instituição do sistema, divulgado através da publicação de anúncio no Diário da República e no Jornal Oficial da União Europeia, quando obrigatório, nos termos das alíneas b) ou c) do n.º 3 do artigo 474.º;
 
-b) Anúncio simplificado;
+b) Apresentação das candidaturas e qualificação dos candidatos, a qual se prolonga durante o período de vigência do sistema de aquisição dinâmico;
 
-c) Adjudicação.
+c) Apresentação e análise das propostas e adjudicação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

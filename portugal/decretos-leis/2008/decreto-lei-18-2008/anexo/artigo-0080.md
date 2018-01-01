@@ -2,4 +2,6 @@
 
 1 - A decisão de não adjudicação prevista no artigo anterior determina a revogação da decisão de contratar.
 
-2 - Quando as circunstâncias previstas nas alíneas c) e d) do n.º 1 do artigo anterior ocorrerem entre o início do procedimento e o termo do prazo de apresentação das propostas, a decisão de contratar também pode ser revogada.
+2 -  (Revogado)
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

@@ -1,6 +1,12 @@
 ###### Artigo 105.º — Não outorga do contrato
 
-1 - A adjudicação caduca se, por facto que lhe seja imputável, o adjudicatário não comparecer no dia, hora e local fixados para a outorga do contrato, bem como, no caso de o adjudicatário ser um agrupamento, se os seus membros não se tiverem associado nos termos previstos no n.º 4 do artigo 54.º
+1 - A adjudicação caduca nos seguintes casos:
+
+a) Se, por facto que lhe seja imputável, o adjudicatário não comparecer no dia, hora e local fixados para a outorga do contrato;
+
+b) Se, por facto que lhe seja imputável, o adjudicatário não remeter o contrato assinado eletronicamente, no prazo fixado pelo órgão competente para a decisão de contratar;
+
+c) Se, no caso de o adjudicatário ser um agrupamento, os seus membros não se tiverem associado nos termos previstos no n.º 4 do artigo 54.º
 
 2 - Nos casos previstos no número anterior, o adjudicatário perde a caução prestada a favor da entidade adjudicante, devendo o órgão competente para a decisão de contratar adjudicar a proposta ordenada em lugar subsequente.
 
@@ -8,4 +14,6 @@
 
 4 - No caso previsto no número anterior, o adjudicatário pode, em alternativa, exigir judicialmente a celebração do contrato.
 
-5 - No caso de se tratar de um contrato de empreitada ou de concessão de obras públicas, a não outorga do contrato por parte do adjudicatário deve ser imediatamente comunicada ao Instituto da Construção e do Imobiliário, I. P., pela entidade adjudicante.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

@@ -24,6 +24,8 @@ b) Erros e omissões do projeto de execução que não se incluam na alínea ant
 
 7 - As listas com a identificação dos erros e das omissões detetados pelos interessados, bem como as decisões previstas nos n.os 4 a 6, são publicitadas em plataforma eletrónica utilizada pela entidade adjudicante e juntas às peças do procedimento que se encontrem patentes para consulta, devendo todos os interessados que as tenham adquirido ser imediatamente notificados do facto.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 149/2012 - Diário da República n.º 134/2012, Série I de 2012-07-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2012-179776), em vigor a partir de 2012-08-11
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 18-A/2008 - Diário da República n.º 62/2008, 1º Suplemento, Série I de 2008-03-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/18-a-2008-260915), em vigor a partir de 2008-07-30

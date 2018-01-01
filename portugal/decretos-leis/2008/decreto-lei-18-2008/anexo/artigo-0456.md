@@ -6,8 +6,10 @@ a) A participação de candidato ou de concorrente que se encontre em alguma das
 
 b) A não apresentação pelo adjudicatário, no prazo fixado para o efeito, de quaisquer documentos de habilitação exigidos no presente Código ou pelo órgão competente para a decisão de contratar;
 
-c) A não apresentação de documentos comprovativos da titularidade de habilitação profissional específica pelo adjudicatário, em violação do disposto no n.º 1 do artigo 234.º;
+c) A não apresentação de documentos comprovativos da titularidade de habilitação profissional específica pelo adjudicatário, em violação do disposto no n.º 5 do artigo 219.º-I;
 
 d) A apresentação de documentos falsos de habilitação, de documentos que constituem a proposta e de documentos destinados à qualificação;
 
 e) A prestação de falsas declarações no decurso da fase de formação do contrato por qualquer candidato ou concorrente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

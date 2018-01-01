@@ -12,7 +12,7 @@ c) Que sejam apresentadas por candidatos relativamente aos quais ou, no caso de 
 
 d) Que sejam apresentadas por candidatos que não preencham os requisitos referidos no n.º 4 do artigo 164.º, desde que o programa do concurso assim o preveja expressamente;
 
-e) Que não sejam constituídas por todos os documentos exigidos, salvo por aqueles que se refiram ao requisito de capacidade financeira previsto no n.º 2 do artigo 165.º desde que tenha sido apresentado um dos documentos previstos no n.º 3 do artigo 179.º;
+e) Que não sejam constituídas por todos os documentos exigidos, salvo por aqueles que se refiram ao requisito de capacidade financeira e tenha sido apresentado o Documento Europeu Único de Contratação Pública ou um dos documentos previstos no n.º 3 do artigo 179.º;
 
 f) Que não cumpram o disposto nos n.os 2 e 3 do artigo 168.º;
 
@@ -29,3 +29,5 @@ l) Cuja análise revele que os respectivos candidatos não preenchem os requisit
 3 - No caso de a qualificação assentar no sistema de selecção, previsto no artigo 181.º, o relatório preliminar da fase de qualificação deve propor a ordenação dos candidatos que preencham os requisitos mínimos de capacidade técnica e de capacidade financeira exigidos.
 
 4 - Do relatório preliminar da fase de qualificação deve ainda constar referência aos esclarecimentos prestados pelos candidatos nos termos do disposto no artigo anterior.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

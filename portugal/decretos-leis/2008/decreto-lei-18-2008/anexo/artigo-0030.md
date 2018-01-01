@@ -13,3 +13,5 @@ c) Definir, em termos suficientemente claros e precisos, a estrutura jurídica o
 3 - A impossibilidade objectiva referida no número anterior não pode, em qualquer caso, resultar da carência efectiva de apoios de ordem técnica, jurídica ou financeira de que a entidade adjudicante, usando da diligência devida, possa dispor.
 
 4 - A adopção do procedimento de diálogo concorrencial destina-se a permitir à entidade adjudicante debater, com os potenciais interessados na execução do contrato a celebrar, os aspectos referidos nas alíneas do n.º 2, com vista à sua definição.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

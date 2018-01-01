@@ -1,6 +1,6 @@
 ###### Artigo 307.º — Natureza das declarações do contraente público
 
-1 - Com excepção dos casos previstos no número seguinte, as declarações do contraente público sobre interpretação e validade do contrato ou sobre a sua execução são meras declarações negociais, pelo que, na falta de acordo do co-contratante, o contraente público apenas pode obter os efeitos pretendidos através do recurso à acção administrativa comum.
+1 - Com exceção dos casos previstos no número seguinte, as declarações do contraente público sobre interpretação e validade do contrato ou sobre a sua execução são meras declarações negociais, pelo que, na falta de acordo do cocontratante, o contraente público apenas pode obter os efeitos pretendidos através do recurso à ação administrativa.
 
 2 - Revestem a natureza de acto administrativo as declarações do contraente público sobre a execução do contrato que se traduzam em:
 
@@ -10,4 +10,8 @@ b) Modificação unilateral das cláusulas respeitantes ao conteúdo e ao modo d
 
 c) Aplicação das sanções previstas para a inexecução do contrato;
 
-d) Resolução unilateral do contrato.
+d) Resolução unilateral do contrato;
+
+e) Cessão da posição contratual do cocontratante para terceiro.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

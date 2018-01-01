@@ -4,13 +4,17 @@
 
 a) Ajuste directo;
 
-b) Concurso público;
+b) Consulta prévia;
 
-c) Concurso limitado por prévia qualificação;
+c) Concurso público;
 
-d) Procedimento de negociação;
+d) Concurso limitado por prévia qualificação;
 
-e) Diálogo concorrencial.
+e) Procedimento de negociação;
+
+f) Diálogo concorrencial.
+
+g) Parceria para a inovação.
 
 2 - Para os efeitos do disposto no número anterior, consideram-se submetidas à concorrência de mercado, designadamente, as prestações típicas abrangidas pelo objecto dos seguintes contratos, independentemente da sua designação ou natureza:
 
@@ -25,3 +29,5 @@ d) Locação ou aquisição de bens móveis;
 e) Aquisição de serviços;
 
 f) Sociedade.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

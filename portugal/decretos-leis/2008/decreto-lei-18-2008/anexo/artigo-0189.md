@@ -12,7 +12,7 @@ c) Os documentos referidos na alínea c) do n.º 1 do artigo 57.º, se for o cas
 
 d) Os documentos que constituem a proposta que podem ser redigidos em língua estrangeira, nos termos do disposto no n.º 2 do artigo 58.º;
 
-e) Se é admissível a apresentação de propostas variantes e o número máximo de propostas variantes admitidas;
+e) Se é admissível ou não a apresentação de propostas variantes, e o número máximo de propostas variantes admitidas;
 
 f) O prazo para a apresentação das propostas;
 
@@ -20,9 +20,11 @@ g) O prazo da obrigação de manutenção das propostas, quando superior ao prev
 
 h) O modo de prestação da caução, ou os termos em que não seja exigida essa prestação de acordo com o disposto no n.º 4 do artigo 88.º;
 
-i) O valor da caução, quando esta for exigida nos termos do disposto no n.º 3 do artigo 89.º;
+i) O valor da caução, quando esta for exigida;
 
-j) O endereço do sítio da Internet onde é disponibilizado o caderno de encargos aos candidatos que ainda o não tenham adquirido.
+j) (Revogada.)
+
+k) A indicação do prazo limite para identificação de erros e omissões e para resposta quanto aos mesmos, se superior ao previsto no artigo 50.º
 
 3 - O convite pode indicar, ainda que por referência ao preço base fixado no caderno de encargos, um valor a partir do qual o preço total resultante de uma proposta é considerado anormalmente baixo.
 
@@ -31,3 +33,5 @@ j) O endereço do sítio da Internet onde é disponibilizado o caderno de encarg
 5 - Para a formação de contratos que digam directa e principalmente respeito a uma ou a várias das actividades exercidas nos sectores da água, da energia, dos transportes e dos serviços postais pelas entidades adjudicantes referidas no n.º 1 do artigo 7.º, o programa do concurso pode conter regras destinadas a proteger o carácter confidencial das informações contidas nas peças do procedimento.
 
 6 - As normas do convite prevalecem sobre quaisquer indicações constantes dos anúncios com elas desconformes, mas as normas contidas no programa do concurso prevalecem sobre aquelas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

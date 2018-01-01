@@ -11,3 +11,5 @@ c) Os documentos referidos nos n.os 4, 6, 7 e 8 do artigo 81.º devem ser aprese
 2 - Sem prejuízo do disposto na alínea b) do número anterior, no caso de se tratar de um procedimento de formação de um contrato de empreitada ou de concessão de obras públicas, todos os membros do agrupamento concorrente que exerçam a actividade da construção devem apresentar o respectivo alvará ou título de registo emitido pelo Instituto da Construção e do Imobiliário, I. P.
 
 3 - É aplicável aos membros dos agrupamentos concorrentes o disposto no n.º 5 do artigo 81.º
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

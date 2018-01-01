@@ -1,3 +1,5 @@
 ###### Artigo 230.º — Fixação dos prazos para a apresentação dos documentos
 
 O prazo para a apresentação dos documentos destinados à qualificação, quando a modalidade escolhida for a de concurso limitado por prévia qualificação, bem como o prazo para a apresentação dos documentos que materializam os trabalhos de concepção, são fixados livremente pela entidade adjudicante, tendo em conta o tempo necessário à respectiva elaboração, em função da natureza, das características e da complexidade inerentes ao concurso em causa.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01

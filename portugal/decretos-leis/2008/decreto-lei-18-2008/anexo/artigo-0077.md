@@ -6,10 +6,16 @@
 
 a) Apresentar os documentos de habilitação exigidos nos termos do disposto no artigo 81.º;
 
-b) Prestar caução, se esta for devida, nos termos do disposto nos artigos 88.º a 91.º, indicando expressamente o seu valor;
+b) Prestar caução, se esta for devida, indicando expressamente o seu valor;
 
 c) Confirmar no prazo para o efeito fixado, se for o caso, os compromissos assumidos por terceiras entidades relativos a atributos ou a termos ou condições da proposta adjudicada.
 
+d) Se pronunciar sobre a minuta de contrato, quando este for reduzido a escrito;
+
+e) Confirmar no prazo para o efeito fixado, se for o caso, a constituição da sociedade comercial, de acordo com os requisitos fixados nas peças do procedimento e os termos da proposta adjudicada.
+
 3 - As notificações referidas nos números anteriores devem ser acompanhadas do relatório final de análise das propostas.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 131/2010 - Diário da República n.º 240/2010, Série I de 2010-12-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/131-2010-307201), em vigor a partir de 2011-01-13
