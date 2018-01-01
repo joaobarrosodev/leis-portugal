@@ -2,9 +2,9 @@
 
 1 - O disposto nos números seguintes e no artigo 7.º apenas se aplica nas situações em que se verifique um posicionamento na carreira docente diferente daquele que resultou da aplicação do Decreto-Lei n.º 15/2007, de 19 de Janeiro, tendo como referência o posicionamento do docente à data de entrada em vigor daquele diploma.
 
-2 - Os docentes que à data de entrada em vigor do presente diploma se encontram posicionados nos 1.º e 2.º escalões mantêm-se na estrutura e escala indiciária aprovada pelo Decreto-Lei n.º 312/99, de 10 de Agosto, aplicando-se as regras de progressão previstas naquele diploma, até perfazerem, no seu cômputo global, oito anos de tempo de serviço docente para efeitos de progressão na carreira, com avaliação de desempenho mínima de Bom, após o que transitam para o 1.º escalão da nova carreira.
+2 - Revogado;
 
-3 - Os docentes que à data de entrada em vigor do presente diploma se encontram posicionados no 3.º escalão mantêm-se na estrutura e escala indiciária aprovada pelo Decreto-Lei n.º 312/99, de 10 de Agosto, até perfazerem três anos de permanência no escalão para efeitos de progressão, com avaliação de desempenho mínima de Bom, após o que transitam para o 1.º escalão da nova carreira.
+3 - Revogado;
 
 4 - Os docentes que à data de entrada em vigor do presente diploma se encontram posicionados nos 4.º, 5.º e 6.º escalões transitam para a nova estrutura da carreira para o escalão a que corresponda o índice remuneratório igual àquele em que se encontrem posicionados.
 
@@ -33,5 +33,7 @@ b) São integrados na nova estrutura de carreira no 5.º escalão após perfazer
 13 - Da transição a que se referem os números anteriores não pode decorrer, em caso algum, diminuição do valor da remuneração base que o docente auferia à data de entrada em vigor do presente diploma.
 
 14 - A transição para a nova carreira e escalão efectua-se sem quaisquer formalidades, para além da elaboração pela unidade orgânica de uma lista nominativa de transição, a afixar em local apropriado que possibilite a sua consulta pelos interessados.
+
+> Alterado pelo/a Artigo 52.º do/a [Decreto Legislativo Regional n.º 3/2017/A - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a [Decreto Legislativo Regional n.º 4/2009/A - Diário da República n.º 76/2009, Série I de 2009-04-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2009-603770), em vigor a partir de 2009-04-21
