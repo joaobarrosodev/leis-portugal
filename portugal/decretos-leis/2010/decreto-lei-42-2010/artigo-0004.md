@@ -4,8 +4,10 @@
 
 2 - O capital do Fundo é subscrito integralmente pelo Estado, através da Direcção-Geral do Tesouro e Finanças.
 
-3 - O capital do Fundo é realizado no prazo de cinco dias após a entrada em vigor do presente diploma, pelo valor equivalente a 10 % do valor subscrito, devendo o capital remanescente ser realizado até ao final do 5.º ano de duração do Fundo, à medida das necessidades de financiamento dos projectos elegíveis, mediante proposta apresentada pela entidade gestora do Fundo.
+3 - O capital do Fundo é realizado no prazo de cinco dias após a entrada em vigor do presente diploma, pelo valor equivalente a 10 % do valor subscrito, devendo o capital remanescente ser realizado até ao final do décimo ano de duração do Fundo, à medida das necessidades de financiamento dos projetos elegíveis, mediante proposta apresentada pela entidade gestora do Fundo.
 
 4 - O capital do Fundo é representado por unidades de participação com o valor unitário nominal de (euro) 1000.
 
 5 - As unidades de participação do Fundo podem ser transferidas, onerosamente, nos termos da lei e em condições de mercado, a favor de qualquer empresa pública ou instituição de crédito com sede em Portugal.
+
+> Alterado pelo/a Artigo 313.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
