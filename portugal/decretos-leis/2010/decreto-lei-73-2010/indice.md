@@ -48,6 +48,8 @@
 
 [Artigo 10.º — Formalização da introdução no consumo](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Introduções no consumo globalizadas](anexo/artigo-0010-a.md)
+
 ### Capítulo II — Liquidação, pagamento e reembolso do imposto
 
 [Artigo 11.º — Liquidação do imposto](anexo/artigo-0011.md)

@@ -10,15 +10,17 @@
 
 a) Elemento específico - (euro) 0,080/g;
 
-b) Elemento ad valorem - 16 %.
+b) Elemento ad valorem - 15 %.
 
-5 - O imposto relativo ao tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar, ao rapé, ao tabaco de mascar e ao tabaco aquecido, resultante da aplicação do número anterior, não pode ser inferior a (euro) 0,169/g.
+5 - O imposto relativo ao tabaco de corte fino destinado a cigarros de enrolar, e restantes tabacos de fumar, ao rapé, ao tabaco de mascar e ao tabaco aquecido, resultante da aplicação do número anterior, não pode ser inferior a (euro) 0,171/g.
 
 6 - Para efeitos de determinação do imposto aplicável, caso o peso das embalagens individuais, expresso em gramas, constitua um número decimal, esse peso é arredondado:
 
 a) Por excesso, para o número inteiro imediatamente superior, quando o algarismo da primeira casa decimal for igual ou superior a cinco;
 
 b) Por defeito, para o número inteiro imediatamente inferior, nos restantes casos.
+
+> Alterado pelo/a Artigo 247.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

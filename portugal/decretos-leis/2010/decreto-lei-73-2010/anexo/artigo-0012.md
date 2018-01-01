@@ -1,8 +1,8 @@
 ###### Artigo 12.º — Pagamento e facto extintivo da dívida
 
-1 - O imposto deve ser pago até ao último dia útil do mês da liquidação.
+1 - O imposto deve ser pago até ao último dia útil do mês em que foi notificada a liquidação, nas situações previstas no artigo 10.º-A e, nas restantes situações, até ao 15.º dia após a notificação da liquidação.
 
-2 - No caso de liquidação efectuada nos termos do n.º 3 do artigo anterior, o imposto deve ser pago até ao 15.º dia após a notificação da liquidação.
+2 - (Revogado.)
 
 3 - Não há lugar a cobrança do imposto quando o montante liquidado for inferior a (euro) 10 ou, no caso das bebidas sem fins comerciais, não seja excedido o limite de 30 litros de produto acabado por ano e por produtor.
 
@@ -11,6 +11,8 @@
 5 - Os custos e encargos inerentes ao depósito, à inutilização ou à venda, incluindo análises e estudos, dos produtos apreendidos, abandonados ou declarados perdidos, são da responsabilidade das pessoas singulares ou colectivas que detinham os referidos produtos.
 
 6 - Para efeitos do n.º 4, o abandono dos produtos deve ser solicitado ao diretor da alfândega competente, no prazo previsto no n.º 2 do artigo seguinte.
+
+> Alterado pelo/a Artigo 247.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
