@@ -10,10 +10,8 @@
 
 5 - Podem ser comercializados até 20 de maio de 2017 os produtos à base de plantas para fumar, cuja produção ou importação em território nacional, bem como a sua entrada no mesmo território quando provenientes de outro Estado membro, ocorra antes de 20 de maio de 2016.
 
-6 - Até 20 de maio de 2019, a obrigação de posicionamento prevista no n.º 3 do artigo 11.º-B passa a ser:
-
-a) No caso de uma embalagem individual feita de cartão, a advertência de saúde combinada que deve figurar na face traseira é posicionada diretamente abaixo da estampilha especial;
-
-b) No caso da embalagem individual ser feita de material macio, é reservada para a estampilha especial uma superfície retangular com altura não superior a 13 mm entre o bordo superior da embalagem e o bordo superior da advertência de saúde combinada, não devendo as marcas e os logótipos ser posicionados acima das advertências de saúde.
+6 - Revogado
 
 7 - A lista a que se refere o n.º 4 do artigo 9.º é comunicada pelo Instituto Português da Acreditação, I. P., à Direção-Geral da Saúde, no prazo de 30 dias, a contar da data da entrada em vigor da presente lei.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 63/2017 - Diário da República n.º 149/2017, Série I de 2017-08-03](https://diariodarepublica.pt/dr/detalhe/lei/63-2017-107805893), em vigor a partir de 2018-01-01
