@@ -9,3 +9,5 @@
 4 - Cinco anos após a publicação do presente diploma e se a experiência decorrente da sua aplicação o demonstrar necessário, a ACN, ouvidas as AC, deve apresentar proposta, que tome em conta o equilíbrio dos interesses envolvidos para a instituição, de medidas legislativas que tornem obrigatória a partilha neste âmbito das informações em causa e fixem o processo para a utilização dessas informações.
 
 5 - As experiências com animais vertebrados têm de cumprir o disposto no Decreto-Lei n.º 129/92, de 6 de Julho, e na Portaria n.º 1005/92, de 23 de Outubro, com as alterações introduzidas pela Portaria n.º 1131/97, de 7 de Novembro.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

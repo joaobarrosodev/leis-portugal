@@ -37,3 +37,5 @@ g) Ficha de segurança, preparada de acordo com a alínea b) do n.º 8 do artigo
 2 - A AC, aplicando o disposto no artigo 11.º, com excepção do seu n.º 7 e com as devidas adaptações, deve proceder ao registo, após verificação pela CATPB, do baixo risco do produto biocida para o qual aquele é solicitado.
 
 3 - O prazo máximo para o procedimento de registo é de 60 dias a contar da data de apresentação do pedido pelo requerente.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

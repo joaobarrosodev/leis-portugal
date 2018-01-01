@@ -185,3 +185,5 @@ Embalagem (tipo, material, dimensões, etc.), compatibilidade da preparação co
 X - Resumo e avaliação de II a IX.
 
 (nota 1) Não será necessário proceder a um teste da irritação ocular se tiver sido demonstrado que o produto biocida tem propriedades corrosivas potenciais.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

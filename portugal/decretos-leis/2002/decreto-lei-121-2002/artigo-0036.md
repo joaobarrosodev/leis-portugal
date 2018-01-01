@@ -5,3 +5,5 @@
 2 - Independentemente dos prazos internos de recurso, a ACN, a solicitação da respectiva AC, deve dar conhecimento imediato à Comissão Europeia e às autoridades competentes dos restantes Estados-Membros da utilização do mecanismo referido no número anterior, indicando as razões que fundamentam a decisão.
 
 3 - Em qualquer caso, deve ser acatada a decisão que sobre a matéria vier a ser adoptada a nível comunitário, corrigindo-se a decisão anteriormente tomada, se for o caso.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

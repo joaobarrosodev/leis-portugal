@@ -23,3 +23,5 @@ i) A não transmissão das informações adequadas e suficientes em conformidade
 2 - Sendo o infractor pessoa singular, os montantes mínimos e máximos previstos no número anterior são reduzidos a um quinto do seu valor.
 
 3 - A negligência é sempre punível.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

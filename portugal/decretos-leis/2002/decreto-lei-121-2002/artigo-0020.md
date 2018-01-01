@@ -15,3 +15,5 @@ b) Elaborarem e mantiverem registos escritos que especifiquem a identificação 
 5 - Quando a colocação no mercado do produto ou substância ocorra noutro Estado-Membro, mas as experiências ou testes decorram em território nacional, o requerente deve, nesse caso, obter sempre a autorização, para a realização dos mesmos, junto da respectiva AC, que para o efeito deve fazer observar os procedimentos previstos no artigo 11.º e ouvir a CATPB, dando desse facto conhecimento à ACN.
 
 6 - Na aplicação deste artigo devem ser respeitadas as condições comuns, em especial as quantidades máximas de substâncias activas ou de produtos biocidas que podem ser libertados durante as experiências e os dados mínimos a apresentar, em conformidade com o n.º 4, que venham a ser fixados por decisão comunitária, nos termos do n.º 5 do artigo 17.º da Directiva n.º 98/8/CE, do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

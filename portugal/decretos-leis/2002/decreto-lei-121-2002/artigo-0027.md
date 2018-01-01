@@ -5,3 +5,5 @@
 2 - A publicidade de um produto biocida deve ser sempre acompanhada da menção, facilmente visualizável no anúncio, «Utilize os biocidas com cuidado. Leia sempre o rótulo e a informação relativa ao produto antes de o utilizar» e não pode ser enganosa no que respeita aos riscos do produto para o ser humano ou os animais ou para o ambiente, nem conter as indicações de «produto biocida de baixo risco», «não tóxico», «inofensivo» ou quaisquer outras de sentido idêntico.
 
 3 - É, porém, permitido que os anunciantes substituam, na menção referida no número anterior, a palavra «biocida» por uma descrição rigorosa do tipo de produto anunciado.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

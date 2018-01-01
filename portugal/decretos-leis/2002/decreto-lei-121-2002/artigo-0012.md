@@ -43,3 +43,5 @@ m) Informações relativas a qualquer perigo específico para o ambiente, nomead
 6 - Desde que não contrariem as condições de autorização concedida ao abrigo do presente diploma, podem ser aceites alterações de embalagem e rotulagem de produtos biocidas identificados como insecticidas, rodenticidas, avicidas ou moluscicidas, autorizados ao abrigo do presente diploma e igualmente sujeitos ao disposto no Decreto-Lei n.º 294/88, de 24 de Agosto, com as alterações introduzidas pelo Decreto-Lei n.º 385/93, de 18 de Novembro, por forma que os produtos cumpram os requisitos impostos em matéria de classificação, embalagem e rotulagem de pesticidas.
 
 7 - Para efeito de aprovação da embalagem pela AC, antes da colocação do produto biocida no mercado o requerente deve fornecer amostras, modelos ou projectos da embalagem, rotulagem e folhetos.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

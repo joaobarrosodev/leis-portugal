@@ -35,3 +35,5 @@ a) Uma amostra, modelo ou projecto da embalagem, da rotulagem e do folheto, se f
 b) Uma ficha de segurança relativa ao produto, quando este é classificado como perigoso, elaborada de acordo com o disposto no artigo 31.º da Portaria n.º 1152/97, de 12 de Novembro, alterada pelo Decreto-Lei n.º 189/99, de 2 de Junho;
 
 c) Uma ficha de segurança relativa a cada substância activa que seja utilizada exclusivamente em produtos biocidas, de acordo com os requisitos impostos pelos artigos 21.º e 22.º do Regulamento para a Notificação de Substâncias Químicas e para a Classificação, Embalagem e Rotulagem de Substâncias Perigosas.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

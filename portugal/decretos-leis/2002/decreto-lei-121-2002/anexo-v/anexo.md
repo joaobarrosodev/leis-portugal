@@ -57,3 +57,5 @@ Tipo de produto 21: produtos anti-incrustantes. - Produtos utilizados no control
 Tipo de produto 22: fluidos de embalsamamento e taxidermia. - Produtos utilizados na desinfecção e conservação de cadáveres humanos ou animais ou de partes destes.
 
 Tipo de produto 23: controlo de outros vertebrados. - Produtos utilizados no controlo de outros animais prejudiciais.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

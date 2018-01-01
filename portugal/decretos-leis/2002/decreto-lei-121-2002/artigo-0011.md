@@ -69,3 +69,5 @@ e) A embalagem e o rótulo do produto e, eventualmente, o folheto dão cumprimen
 14 - Por cada pedido recebido é elaborado um processo que inclua, no mínimo, cópia do pedido, um registo das decisões que sobre o mesmo recaírem e das que recaírem sobre os processos apresentados, nos termos das alíneas c), d) e e) do n.º 1, e ainda o resumo destes, de que deve fornecer cópia, quando solicitada pela ACN em sequência de pedido da Comissão Europeia ou das autoridades nacionais competentes de outros Estados-Membros.
 
 15 - Devem ainda as AC facultar todos os dados necessários à apreciação integral dos pedidos e assegurar que os requerentes forneçam uma cópia da respectiva documentação técnica, sempre que solicitada pela ACN em sequência de pedido da Comissão Europeia ou das autoridades nacionais competentes de outros Estados-Membros.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

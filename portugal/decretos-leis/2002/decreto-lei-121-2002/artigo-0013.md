@@ -13,3 +13,5 @@
 6 - A AC transmite à ACN as informações obtidas nos termos dos n.os 4 e 5 anteriores.
 
 7 - A ACN deve notificar de imediato as autoridades nacionais competentes dos outros Estados-Membros e a Comissão Europeia de quaisquer informações que lhe forem transmitidas pela AC, em conformidade com o número anterior, relativas aos efeitos adversos para o ser humano, os animais ou o ambiente, ou da nova composição de um produto biocida e das suas substâncias activas, impurezas, outros produtos envolvidos na fórmula ou resíduos.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

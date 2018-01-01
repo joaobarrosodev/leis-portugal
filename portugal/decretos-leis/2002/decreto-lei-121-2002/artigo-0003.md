@@ -51,3 +51,5 @@ c) «Investigação e desenvolvimento científicos» a experimentação científ
 d) «Investigação e desenvolvimento da produção» o desenvolvimento posterior de uma substância, durante o qual as áreas de aplicação da substância são testadas por meio de utilização de produções piloto ou de ensaios de produção;
 
 e) «Processo» o conjunto dos elementos previstos no n.º 2 do artigo 10.º na forma de apresentação por este determinada.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

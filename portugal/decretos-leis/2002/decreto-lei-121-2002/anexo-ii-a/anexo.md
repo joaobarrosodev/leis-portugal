@@ -255,3 +255,5 @@ X - Resumo e avaliação de II a IX.
 (nota 4) Podem não ser exigidos testes de toxicidade e de cancerigenicidade a longo prado se for plenamente comprovado que não são necessários.
 
 (nota 5) Se, em casos excepcionais, se alegar que este teste é desnecessário, essa alegação deve ser plenamente comprovada.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

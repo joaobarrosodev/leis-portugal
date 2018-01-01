@@ -51,3 +51,5 @@ n) Primeiros socorros e aconselhamento médico a prestar em caso de lesões corp
 8 - Deve ser garantida a confidencialidade dos dados, a que se tiver acesso através de comunicação da Comissão Europeia ou de uma das autoridades nacionais competentes de outro Estado-Membro e que foi concedida por uma delas, observando-se igualmente neste caso o disposto no n.º 6.
 
 9 - No caso de o requerente, o fabricante ou o importador do produto biocida ou da substância activa vier a revelar posteriormente informações, para as quais foi concedida confidencialidade nos termos deste artigo, deve dar conhecimento imediato do facto à respectiva AC, que dele dará conhecimento à ACN.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

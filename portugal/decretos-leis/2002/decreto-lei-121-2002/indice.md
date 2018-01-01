@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -19,6 +21,8 @@
 [Artigo 7.º — Comissão Consultiva de Biocidas](artigo-0007.md)
 
 ### Capítulo II — Colocação no mercado de produtos biocidas
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
 
 [Artigo 8.º — Autorização de colocação no mercado de produtos biocidas](artigo-0008.md)
 
@@ -50,9 +54,13 @@
 
 ### Capítulo III — Reconhecimento mútuo de produtos biocidas
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
+
 [Artigo 22.º — Procedimento de reconhecimento mútuo de produtos biocidas](artigo-0022.md)
 
 ### Capítulo IV — Substâncias activas que podem ser utilizadas em produtos biocidas
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
 
 [Artigo 23.º — Colocação no mercado de substâncias activas](artigo-0023.md)
 
@@ -62,9 +70,13 @@
 
 ### Capítulo V — Protecção da confidencialidade dos dados
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
+
 [Artigo 26.º — Pedidos de confidencialidade](artigo-0026.md)
 
 ### Capítulo VI — Protecção do consumidor e do utilizador
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
 
 [Artigo 27.º — Publicidade](artigo-0027.md)
 
@@ -73,6 +85,8 @@
 [Artigo 29.º — Controlo de produtos venenosos](artigo-0029.md)
 
 ### Capítulo VII — Inspecção, infracções e sanções
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
 
 [Artigo 30.º — Fiscalização](artigo-0030.md)
 
@@ -98,9 +112,9 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — Lista de substâncias ativas e seus requisitos decididos a nível europeu para inclusão em produtos biocidas](anexo-i/anexo.md)
+[Anexo I — Lista de substâncias ativas e seus requisitos decididos a nível comunitário para inclusão em produtos biocidas](anexo-i/anexo.md)
 
-[Anexo I-A](anexo-i-a/anexo.md)
+[Anexo I-A — Lista de substâncias ativas e seus requisitos decididos a nível comunitário para inclusão em produtos biocidas de baixo risco](anexo-i-a/anexo.md)
 
 [Anexo I-B — Lista de substâncias de base e seus requisitos decididos a nível comunitário](anexo-i-b/anexo.md)
 

@@ -7,3 +7,5 @@
 3 - Ponderado o motivo da decisão de anulação e de acordo com parecer da CATPB, a AC pode conceder um prazo, a fixar em conformidade com aquele motivo, para a eliminação ou o armazenamento, a comercialização e a utilização das existências, observando sempre na sua fixação os prazos eventualmente previstos em decisão tomada ao abrigo do Decreto-Lei n.º 264/98, de 19 de Agosto, ou de decisão comunitária que der origem à eliminação da substância activa presente no produto biocida em causa dos anexos I ou I-A.
 
 4 - A AC pode igualmente cancelar uma autorização concedida nos termos do n.º 1 do artigo 8.º, mediante pedido devidamente fundamentado do respectivo titular, observando-se, se adequado, o disposto no artigo 11.º, dando desse facto conhecimento à ACN.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

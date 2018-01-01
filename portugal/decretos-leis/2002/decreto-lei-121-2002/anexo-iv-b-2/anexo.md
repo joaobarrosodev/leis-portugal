@@ -174,4 +174,6 @@ II) No que respeita aos organismos activos, rotulagem com menção do grupo de r
 
 X - Resumo de II a IX.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
+
 > Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 332/2007 - Diário da República n.º 194/2007, Série I de 2007-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/332-2007-641717), em vigor a partir de 2007-12-31

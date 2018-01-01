@@ -131,3 +131,5 @@ Efeitos em microrganismos específicos, não alvo (flora e fauna), que se afigur
 4 - Outros efeitos.
 
 5 - Resumo e avaliação dos n.os 2, 3 e 4.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

@@ -94,6 +94,8 @@ f) Decreto-Lei n.º 330/90, de 23 de Outubro, na redacção actual, que aprova o
 
 5 - As disposições relativas à classificação, embalagem e rotulagem dos produtos biocidas não se aplicam ao seu transporte por via ferroviária, rodoviária, fluvial, marítima ou aérea.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2010 - Diário da República n.º 204/2010, Série I de 2010-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2010-307850), em vigor a partir de 2010-10-25
 
 > Alterado pelo/a Artigo 71.º do/a [Decreto-Lei n.º 145/2009 - Diário da República n.º 115/2009, Série I de 2009-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/145-2009-494558), em vigor a partir de 2010-03-21

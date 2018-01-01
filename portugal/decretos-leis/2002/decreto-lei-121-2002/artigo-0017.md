@@ -30,4 +30,6 @@ b) Estava já colocada no mercado em 14 de Maio de 2000 e este prazo expirar ant
 
 5 - Sem prejuízo das obrigações impostas pelos números anteriores, no caso de um produto já autorizado nos termos do artigo 8.º, n.º 1, e em conformidade com o artigo 11.º, a AC pode autorizar que os requerentes subsequentes de uma autorização utilizem dados fornecidos pelo primeiro requerente, desde que a CATPB considere que os referidos requerentes subsequentes comprovaram que o produto biocida é idêntico e as respectivas substâncias activas são as mesmas que as anteriormente autorizadas, incluindo quanto ao grau de pureza e à natureza das impurezas.
 
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2010 - Diário da República n.º 38/2010, Série I de 2010-02-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2010-609369), em vigor a partir de 2010-02-25

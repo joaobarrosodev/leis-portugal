@@ -21,3 +21,5 @@ h) A indicação de que o produto pertence ou não a um tipo especial, como, por
 2 - Para além do disposto no número anterior, a ACN, de acordo com as informações prestadas pelas AC, deve elaborar uma lista anual dos produtos biocidas autorizados ou registados no território nacional e remetê-la às autoridades nacionais dos outros Estados-Membros e à Comissão Europeia.
 
 3 - A ACN deve remeter à Comissão Europeia, cada três anos e até 30 de Novembro do 3.º ano, relatório das acções que forem levadas a efeito pelas AC para controlo da observância dos requisitos fixados no presente diploma, bem como informações sobre eventuais envenenamentos com produtos biocidas, devendo o primeiro desses relatórios ser remetido em 2003.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

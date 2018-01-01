@@ -443,3 +443,5 @@ V - Integração global das conclusões
 96 - Em seguida, antes de adoptar a decisão de autorização do produto biocida, deve-se atender devidamente a quaisquer efeitos inaceitáveis relevantes, à eficácia do produto biocida e às vantagens decorrentes da sua utilização;
 
 97 - Por último, deve-se decidir se o produto biocida pode ou não ser autorizado e se tal autorização deve ou não estar sujeita a restrições ou condições, nos termos do presente decreto-lei.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

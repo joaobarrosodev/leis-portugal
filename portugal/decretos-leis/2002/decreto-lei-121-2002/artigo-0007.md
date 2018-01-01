@@ -29,3 +29,5 @@ b) Propor medidas de coordenação entre as entidades envolvidas a nível nacion
 c) Diagnosticar os problemas a nível dos circuitos comerciais e das relações entre as empresas do sector e os serviços oficiais, bem como os decorrentes da aplicação dos biocidas e proceder à sua avaliação;
 
 d) Estudar e propor medidas no domínio da informação, formação e das medidas regulamentares adequadas aos problemas diagnosticados.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

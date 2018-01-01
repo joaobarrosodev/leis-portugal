@@ -17,3 +17,5 @@ c) Nenhuma autoridade nacional dos restantes Estados-Membros levante objecções
 5 - Ao tomar conhecimento da decisão referida no número anterior, a ACN deve informar imediatamente do facto, devidamente justificado, as autoridades nacionais competentes dos outros Estados-Membros e a Comissão Europeia.
 
 6 - Em qualquer caso, a AC deve acatar a decisão comunitária, prolongando a referida autorização pelo período por aquela fixado, repetindo-a ou anulando-a, conforme o caso.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

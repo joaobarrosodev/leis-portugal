@@ -15,3 +15,5 @@ d) Elaborar e remeter à Comissão Europeia as listas anuais de produtos biocida
 e) Participar no procedimento comunitário para a criação das listas de substâncias activas para inclusão em produtos biocidas e da lista de substâncias de base;
 
 d) Criar e manter o sistema de informação específico previsto no artigo 28.º
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01

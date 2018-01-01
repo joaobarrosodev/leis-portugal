@@ -31,3 +31,5 @@ c) Direcção-Geral do Ambiente no que respeita à avaliação do risco para o a
 4 - Para efeitos do número anterior, todos, os serviços e organismos da Administração Pública prestarão a colaboração entendida necessária pela Direcção-Geral da Saúde para avaliação técnica dos produtos biocidas, especificamente no que respeita aos aspectos relativos aos seus efeitos inaceitáveis e à sua eficácia.
 
 5 - A avaliação técnica dos produtos biocidas referidos nas alíneas b) e c) do n.º 1 compete a cada uma das AC, sem prejuízo do disposto no presente diploma quanto às atribuições e competências da Comissão de Avaliação Técnica dos Produtos Biocidas.
+
+> Revogado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 140/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/140-2017-114177787), em vigor a partir de 2018-01-01
