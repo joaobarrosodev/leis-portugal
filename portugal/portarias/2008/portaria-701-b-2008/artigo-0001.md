@@ -34,4 +34,6 @@ o) Por um representante da Associação Portuguesa de Projectistas e Consultores
 
 3 - A coordenação da CA cabe, conjuntamente, aos representantes dos Ministérios das Finanças e da Administração Pública e das Obras Públicas, Transportes e Comunicações.
 
+> Revogado pelo/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a [Portaria n.º 1265/2009 - Diário da República n.º 201/2009, Série I de 2009-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/1265-2009-482826), em vigor a partir de 2009-10-17
