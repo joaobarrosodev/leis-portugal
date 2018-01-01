@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-01-11 | Decreto-Lei n.º 8/2011 |
 | 2011-08-06 | Portaria n.º 260-A/2011 |
 | 2012-05-18 | Decreto-Lei n.º 106/2012 |
+| 2018-01-01 | Lei n.º 114/2017 |
