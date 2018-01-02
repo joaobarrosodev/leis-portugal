@@ -21,3 +21,5 @@ g) Assegurar a interligação com outros serviços e organismos no âmbito das a
 h) Assegurar a participação e desenvolver relações de cooperação, no âmbito das atribuições que prossegue, nos domínios do aperfeiçoamento e da simplificação dos actos normativos, com outras entidades nos planos interno e internacional, nomeadamente no quadro da União Europeia, dos países de língua oficial portuguesa e da Organização para a Cooperação e Desenvolvimento Económico;
 
 i) Exercer as demais atribuições que lhe sejam cometidas por lei.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 149/2017 - Diário da República n.º 234/2017, Série I de 2017-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2017-114311302), em vigor a partir de 2018-01-02
