@@ -36,7 +36,7 @@ n) Assegurar a elaboração do orçamento de funcionamento e do orçamento de in
 
 o) Assegurar o pagamento, por conta da rubrica adequada do respectivo orçamento, dos subsídios atribuídos a entidades públicas ou privadas por despacho do Primeiro-Ministro ou do membro do Governo em quem este delegar;
 
-p) Gerir o DIGESTO - Sistema Integrado de Tratamento e da Informação Jurídica, assegurando o tratamento da informação jurídica e a difusão de informação legislativa e jurídica de base, e administrar a PCMLEX;
+p) (Revogada).
 
 q) Promover a publicação dos diplomas do Governo, garantindo o registo, preparação, envio e controlo da publicação dos diplomas no Diário da República;
 
@@ -47,5 +47,7 @@ s) Proceder à elaboração de estudos e propostas legislativas e regulamentares
 t) Proceder à recolha de informação relevante com vista à definição e ou aperfeiçoamento das políticas públicas na área da comunicação social e da sociedade de informação;
 
 u) Assegurar a administração global das instalações do Palácio Foz.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 149/2017 - Diário da República n.º 234/2017, Série I de 2017-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2017-114311302), em vigor a partir de 2018-01-02
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24/2015 - Diário da República n.º 26/2015, Série I de 2015-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2015-66443112), em vigor a partir de 2015-02-07
