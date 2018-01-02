@@ -17,3 +17,5 @@ d) Ajudas de custo, senhas de presença e despesas de deslocação decorrentes d
 4 - O tempo de serviço prestado no CEJUR em regime de exclusividade suspende a contagem dos prazos para a apresentação de relatórios ou a prestação de provas para a carreira docente do ensino superior ou para a carreira de investigação científica, bem como os prazos relativos a comissões de serviço ou a cargos públicos de exercício temporário, por virtude da lei, acto ou contrato.
 
 5 - O regime de exclusividade constitui condição para o exercício, em destacamento, de apoio à produção de actos normativos do Governo, nos gabinetes dos membros do Governo responsáveis pela coordenação do procedimento legislativo na PCM.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 149/2017 - Diário da República n.º 234/2017, Série I de 2017-12-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/149-2017-114311302), em vigor a partir de 2018-01-02
