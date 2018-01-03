@@ -4,7 +4,7 @@
 
 2 - O incentivo ao investimento, na componente FEDER, é atribuído com os seguintes limites:
 
-a) Taxa base: 40 % para os investimentos localizados em territórios de baixa densidade ou 30 % para os investimentos localizados nos restantes territórios;
+a) Taxa base: 40 % para os investimentos localizados em territórios de baixa densidade ou afetados por calamidades naturais, nos termos a definir no aviso de abertura de candidatura, ou 30 % para os investimentos localizados nos restantes territórios;
 
 b) Majorações até um máximo de 20 pontos percentuais a definir em sede de aviso de abertura de candidaturas em função dos seguintes fatores:
 
@@ -25,3 +25,5 @@ ii) Projetos de criação de empresas previstos na alínea a) do artigo 6.º;
 iii) Para trabalhadores do género sub-representado ou para trabalhadores qualificados nos termos definidos nas alíneas g) e m) do artigo 2.º;
 
 4 - Para os postos de trabalho criados com termo, é atribuída uma majoração no caso de conversão do contrato de trabalho a termo certo em contrato de trabalho sem termo, que corresponde ao valor equivalente a duas vezes a retribuição base mensal nele prevista até ao limite de cinco vezes o valor do IAS.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1/2018 - Diário da República n.º 1/2018, Série I de 2018-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/1-2018-114426058), em vigor a partir de 2018-01-03
