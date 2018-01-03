@@ -1,3 +1,0 @@
-###### Artigo 64.ºA — Cláusula de revisão
-
-Até 1 de Dezembro de 2011, a Comissão deve rever os artigos 2.º, 4.º, 10.º-B, 13.º, 15.º, 18.º, 19.º, 21.º, 22.º, 24.º, 25.º, 27.º a 30.º, 40.º, 44.º, 45.º, 56.º e 58.º e apresentar eventuais propostas legislativas adequadas para permitir, no que se refere à presente directiva, a plena aplicação dos actos delegados adoptados nos termos do artigo 290.º do TFUE e dos actos de execução adoptados nos termos do artigo 291.º do TFUE. Sem prejuízo das medidas de execução já adoptadas, as competências atribuídas à Comissão no artigo 64.º para adoptar medidas de execução subsistentes após a entrada em vigor do Tratado de Lisboa em 1 de Dezembro de 2009 deixam de ser aplicáveis em 1 de Dezembro de 2012.
