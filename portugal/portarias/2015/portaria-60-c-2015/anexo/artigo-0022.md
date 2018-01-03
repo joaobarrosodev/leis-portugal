@@ -10,4 +10,8 @@ c) O número de doutorandos e pós-doutorados provenientes ou formados nas próp
 
 2 - A priorização dos financiamentos deve atender ao sucesso na transição dos doutorados e pós-doutorados para o mercado de trabalho.
 
+3 - A duração máxima das operações previstas na alínea c) do n.º 1 e na alínea c) do n.º 2 do artigo 21.º é de 48 meses, ao abrigo do n.º 2 do artigo 3.º do Regulamento de Normas Comuns sobre o Fundo Social Europeu, instituído pela Portaria n.º 60-A/2015, de 2 de março, na redação que lhe foi dada pelas Portarias n.os 242/2015, de 13 de agosto, 122/2016, de 4 de maio, e 129/2017, de 5 de abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2018 - Diário da República n.º 1/2018, Série I de 2018-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2018-114426059), em vigor a partir de 2018-01-03
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 148/2016 - Diário da República n.º 99/2016, Série I de 2016-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/148-2016-74498467), em vigor a partir de 2016-05-24
