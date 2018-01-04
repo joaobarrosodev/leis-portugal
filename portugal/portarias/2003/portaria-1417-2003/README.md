@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-12-30 | Portaria n.º 1417/2003 |
 | 2008-02-07 | leis-portugal (ato por identificar) |
+| 2018-01-04 | Portaria n.º 380/2017 |
