@@ -44,4 +44,8 @@
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadros](anexo/anexo.md)
+
+[Anexo VI — Elementos essenciais do contrato-promessa de arrendamento](anexo-vi/anexo.md)
