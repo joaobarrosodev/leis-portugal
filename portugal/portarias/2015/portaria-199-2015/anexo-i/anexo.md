@@ -12,17 +12,21 @@
 
 2 - Despesas não elegíveis:
 
-2.1 - A cobertura de perdas relativas a riscos seguráveis não seguros por opção de gestão de risco do beneficiário não é elegível;
+2.1 - (Revogado.)
 
 2.2 - Aquisição de plantas anuais e sua plantação;
 
-2.3 - Bens cuja amortização a legislação fiscal permita ser efetuada num único ano;
+2.3 - (Revogado.)
 
 2.4 - IVA recuperável.
 
 Limites às elegibilidades
 
 3 - As contribuições em espécie constituem despesas elegíveis desde que se refiram ao fornecimento de equipamento ou de trabalho voluntário não remunerado, até ao limite do autofinanciamento.
+
+4 - A cobertura de perdas relativas a riscos seguráveis e efetivamente seguros por opção de gestão de risco do beneficiário é elegível na parte em que exceder as indemnizações de seguros ou outros mecanismos de gestão de risco, bem como outras ajudas recebidas a título de compensação pelas perdas registadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 9/2018 - Diário da República n.º 4/2018, Série I de 2018-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/9-2018-114457669), em vigor a partir de 2018-01-06, produz efeitos a partir de 2017-07-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 260-A/2017 - Diário da República n.º 162/2017, 1º Suplemento, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/260-a-2017-108047885), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-07-26
 
