@@ -12,7 +12,7 @@
 
 6 - Ao valor dos pedidos de pagamento deve ser descontado, se for caso disso, o montante de apoio já pago a título de adiantamento.
 
-7 - O primeiro pedido de pagamento deve corresponder a um mínimo de 25 % do valor do apoio aprovado para o projeto e deve ser apresentado até à data limite fixada para a execução material do projeto.
+7 - (Derrogado).
 
 8 - O último pedido de pagamento deve ser apresentado no prazo máximo de 90 dias após o fim do período de execução material do projeto e após a submissão à EG do relatório final estabelecido no artigo 14.º
 
@@ -20,4 +20,4 @@
 
 10 - Sob certas condições definidas nas normas complementares de aplicação previstas no artigo 3.º, o beneficiário pode apresentar um certificado das demonstrações financeiras que acompanham os pedidos de pagamento, nos termos do artigo 41.º do Regulamento de Execução (UE) 2016/1150, da Comissão, de 15 de abril.
 
-> Nota: [Artigo 24.º, Portaria n.º 311/2018 - Diário da República n.º 233/2018, Série I de 2018-12-04](https://diariodarepublica.pt/dr/detalhe/portaria/311-2018-117222795) Aos concursos 1/2018 e seguintes, abertos ao abrigo da Portaria n.º 303/2016, de 5 de dezembro, aplica-se o regime constante dos artigos 16.º, 18.º, 20.º e os n.os 1, 2 e 3 do artigo 21.º da presente portaria, ficando derrogados, para os referidos concursos, o disposto nos correspondentes artigos 16.º, 18.º, 20.º e 21.º da Portaria n.º 303/2016, de 5 de dezembro.
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 10/2018 - Diário da República n.º 4/2018, Série I de 2018-01-05](https://diariodarepublica.pt/dr/detalhe/portaria/10-2018-114457670), em vigor a partir de 2018-01-06
