@@ -17,3 +17,7 @@ f) Manter, devidamente organizado em dossier, toda a documentação relativa ao 
 g) Prestar ao ICNF, I. P., todos os esclarecimentos solicitados;
 
 h) Sujeitar-se às ações de controlo, físicas e contabilísticas, destinadas à verificação da regularidade da aplicação do apoio concedido, nos termos do presente Regulamento.
+
+i) Os resultados dos investimentos e trabalhos apoiados pelo Fundo devem ser disponibilizados publicamente pelas entidades beneficiárias, designadamente no seu sítio da internet, salvaguardando, nomeadamente, as questões relativas a direitos intelectuais.»
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 42/2016 - Diário da República n.º 47/2016, Série I de 2016-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/42-2016-73803674)

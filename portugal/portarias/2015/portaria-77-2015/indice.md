@@ -34,7 +34,13 @@
 
 [Artigo 8.º — Comissão de Acompanhamento e Análise de Candidaturas](anexo/artigo-0008.md)
 
+[Artigo 8.º-A — Despesas](anexo/artigo-0008-a.md)
+
 [Artigo 9.º — Competências da CAAC](anexo/artigo-0009.md)
+
+[Artigo 9.º-A — Fiscal único](anexo/artigo-0009-a.md)
+
+[Artigo 9.º-B — Sistema de controlo interno do Fundo](anexo/artigo-0009-b.md)
 
 [Artigo 10.º — Instrumentos de gestão](anexo/artigo-0010.md)
 
