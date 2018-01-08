@@ -2,7 +2,7 @@
 
 Para efeitos do presente diploma, considera-se:
 
-a) «Centro de actividades de tempos livres (ATL)» o local onde se desenvolvam actividades de apoio social e de complemento curricular destinadas a crianças com idades compreendidas entre o ingresso no ensino básico e os 12 anos;
+a) «Centro de atividades de tempos livres (CATL)» o local destinado a crianças e jovens a partir do ingresso no sistema de ensino e durante a escolaridade obrigatória, onde se promove a ocupação dos tempos livres num contexto de aprendizagem não formal, através da promoção do lazer, entendido como o conjunto de experiências e vivências que visam o desenvolvimento individual e social, promovidas num ambiente lúdico, de liberdade e com potencial pedagógico;
 
 b) «Creche» o estabelecimento frequentado por crianças com idade compreendida entre o termo da licença por maternidade, paternidade ou adopção e os 3 anos;
 
@@ -31,3 +31,5 @@ n) «Jardim-de-infância» o estabelecimento de educação frequentado por crian
 o) «Nível de formação profissional» um dos níveis a que se refere o anexo da Decisão n.º <a href="eurlex.asp?ano=1985&id=385D0368" title="Link para Decisão da Comunidade Europeia">85/368/CEE</a>, publicada no Jornal Oficial das Comunidades Europeias de 31 de Julho de 1985;
 
 p) «Valência educativa privada» a valência educativa de qualquer natureza, incluindo as creches, infantários e centros de actividades de tempos livres, pertencente a um estabelecimento de educação ou de ensino dos sectores particular, cooperativo ou solidário.
+
+> Alterado pelo/a Artigo 51.º do/a [Decreto Legislativo Regional n.º 1/2018/A - Diário da República n.º 2/2018, Série I de 2018-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2018-114440373), em vigor a partir de 2018-01-08
