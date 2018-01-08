@@ -8,9 +8,11 @@
 
 4 - Excluem-se do disposto no n.º 2 os beneficiários que se encontrem em situação de doença prolongada e os estudantes deslocados fora da Região, cuja situação se encontre devidamente comprovada.
 
-5 - Qualquer cidadão que passe à situação de pensionista e reúna as condições para beneficiar do complemento regional de pensão deve apresentar, conjuntamente com o requerimento, nos 90 dias subsequentes, os documentos que comprovem o quantitativo da respectiva pensão e prova de residência, respectivamente, nos termos dos números anteriores.
+5 - Qualquer cidadão que passe à situação de pensionista ou beneficiário de prestação social de inclusão e reúna as condições para beneficiar do complemento regional de pensão deve apresentar, conjuntamente com o requerimento, nos noventa dias subsequentes, os documentos que comprovem o quantitativo da respetiva pensão ou prestação social e prova de residência, respetivamente, nos termos dos números anteriores.
 
 6 - O requerimento referido no número anterior, bem como os documentos referidos nos n.os 1, 2 e 4, poderão ainda ser apresentados em qualquer momento para além daquele prazo, processando-se, neste caso, o respectivo complemento a partir do mês seguinte à data da sua apresentação.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto Legislativo Regional n.º 1/2018/A - Diário da República n.º 2/2018, Série I de 2018-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2018-114440373), em vigor a partir de 2018-01-08, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 40.º do/a [Decreto Legislativo Regional n.º 3/2017/A - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649), em vigor a partir de 2017-04-18, produz efeitos a partir de 2017-01-01
 

@@ -14,13 +14,15 @@ d) (Revogada);
 
 e) 50 % para aqueles cujos rendimentos mensais sejam superiores a 696,00 (euro) e inferior ou igual a 1.693,00 (euro), no caso de pensionistas deficientes.
 
-3 - Para efeitos do disposto no número anterior, são relevantes os rendimentos mensais de pensão, trabalho e atividade por conta própria.
+3 - Para efeitos do disposto no número anterior, são relevantes os rendimentos mensais de pensão, prestação social de inclusão, trabalho e atividade por conta própria.
 
 4 - Para efeitos do disposto no n.º 2, entende-se por retribuição mínima mensal garantida, o montante previsto no artigo 3.º
 
 5- Para efeitos de apuramento de rendimentos são excluídos os montantes auferidos a título de complemento por dependência, complemento por cônjuge a cargo, complemento solidário para idoso e outros de natureza análoga.
 
 6 - Sempre que da atribuição do complemento regional de pensão resultar a mudança da taxa de incidência do imposto sobre o rendimento das pessoas singulares (IRS), devidamente comprovada pelo beneficiário, será garantido, sobre o montante ilíquido apurado nos termos do número anterior, o acréscimo de complemento correspondente a 25% do quantitativo referido no mesmo número.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto Legislativo Regional n.º 1/2018/A - Diário da República n.º 2/2018, Série I de 2018-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2018-114440373), em vigor a partir de 2018-01-08, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 40.º do/a [Decreto Legislativo Regional n.º 3/2017/A - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2017-106874649), em vigor a partir de 2017-04-18, produz efeitos a partir de 2017-01-01
 
