@@ -1,8 +1,8 @@
 ###### Artigo 6.º — Obrigações financeiras do Estado
 
-O Estado assume as obrigações inerentes às seguintes matérias:
+1 - O Estado assume as obrigações inerentes às seguintes matérias:
 
-a) À dívida financeira da Carris, enquanto dívida bancária acumulada reconhecida no balanço da Carris em 31 de dezembro de 2016, bem como os encargos financeiros resultantes da referida dívida que se possam vencer após aquela data;
+a) À dívida financeira da Carris, enquanto dívida acumulada reconhecida no balanço da Carris em 31 de dezembro de 2016, bem como os encargos financeiros resultantes da referida dívida que se possam vencer após aquela data;
 
 b) Às responsabilidades formadas ou em formação relativas a complementos de pensões de reforma ou invalidez dos trabalhadores da Carris já reformados em 31 de dezembro de 2016, e dos trabalhadores em funções na Carris nessa data, tal como previstas no âmbito do acordo de empresa regulador das relações laborais existentes entre a Carris e os trabalhadores ao seu serviço, na redação em vigor em 31 de dezembro de 2016, a assumir pela Caixa Geral de Aposentações e a regular em diploma próprio;
 
@@ -13,3 +13,7 @@ d) Às compensações financeiras no âmbito da prestação da obrigação de se
 e) A quaisquer eventuais responsabilidades que venham a ser apuradas, em termos definitivos, incluindo despesas, honorários de advogados e custas, em decorrência da celebração pela Carris, até 31 de dezembro de 2016, de contratos de derivados financeiros com instituições financeiras, seja por via de execução ou liquidação contratual, seja por via judicial ou arbitral;
 
 f) A quaisquer eventuais responsabilidades que venham a ser apuradas, em termos definitivos, designadamente por sentença judicial ou acórdão arbitral transitados em julgado, desde que a Carris não tenha deixado de atuar, na direção dos correspondentes processos, como um gestor diligente, criterioso e ordenado, em prol do interesse da empresa, relativamente a factos formados até 31 de dezembro de 2016 ou, caso se trate de responsabilidades relativas a factos que, tendo tido início até essa data, se formaram posteriormente, e, em qualquer dos casos, desde que as mesmas não estejam reveladas no balanço da Carris referente ao ano de 2016.
+
+2 - A assunção das obrigações previstas nas alíneas a) e b) do número anterior, reconhecidas no balanço da Carris em 31 de dezembro de 2016, é efetuada para efeitos de cobertura de prejuízos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2018 - Diário da República n.º 5/2018, Série I de 2018-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2018-114472723), em vigor a partir de 2018-01-09, produz efeitos a partir de 2017-02-01
