@@ -1,0 +1,3 @@
+###### Artigo 11.º — Regras relativas à responsabilidade
+
+Os Estados-Membros asseguram que as questões relativas à responsabilidade, no que se refere à implantação e à utilização de aplicações e serviços STI constantes das especificações aprovadas nos termos do artigo 6.º, sejam tratadas em conformidade com a legislação em vigor da União, nomeadamente a Directiva 85/374/CEE do Conselho, de 25 de Julho de 1985, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros em matéria de responsabilidade decorrente dos produtos defeituosos ([^2^](http://publications.europa.eu/resource/cellar/cc6d3b27-2e1d-4d30-93b0-b7e8903dddaa.0015.02/DOC_1#E0002)), bem como com a legislação nacional aplicável.
