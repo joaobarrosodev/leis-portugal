@@ -10,7 +10,7 @@
 
 [Artigo 4º — Cessação dos mandatos e de funções dirigentes, de chefia e de secretariado](artigo-0004.md)
 
-[Artigo 5º — Transição dos trabalhadores da RAMEDM](artigo-0005.md)
+[Artigo 5.º — Transição dos trabalhadores da RAMEDM](artigo-0005.md)
 
 [Artigo 6º — Registo](artigo-0006.md)
 
