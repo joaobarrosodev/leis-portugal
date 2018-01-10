@@ -188,6 +188,8 @@ Versão (se disponível);
 
 (W) Capacidade do(s) depósito(s) de combustível (em litros).
 
+X) Comprovativo da inspeção técnica, data da próxima inspeção técnica ou caducidade do atual certificado.
+
 2.6 - As entidades emissoras podem incluir no certificado de matrícula informações complementares, designadamente acrescentando, entre parêntesis, aos códigos de identificação, conforme estabelecido nos n.os 2.4 e 2.5, códigos nacionais adicionais.
 
 3 - Especificações do certificado de matrícula sob a forma de cartão inteligente:
@@ -501,3 +503,5 @@ b) O valor a atribuir a AID é solicitado a um laboratório seleccionado pela Co
 3.12.3.1 - Para verificar a autenticidade dos dados de matrícula armazenados, deve ser verificada a assinatura electrónica correspondente. Isto significa que, além de permitir a leitura dos dados de matrícula, o cartão de matrícula deve ainda permitir a leitura da assinatura electrónica correspondente;
 
 3.12.3.2 - A chave pública para verificação da assinatura pode ser extraída do cartão, procedendo à leitura do certificado da autoridade emissora correspondente. Os certificados contêm a chave pública e a identificação da autoridade correspondente. A verificação da assinatura pode ser efectuada utilizando outro sistema que não o cartão de matrícula.
+
+> Alterado pelo/a Anexo I do/a [Decreto-Lei n.º 152-A/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-a-2017-114337012), em vigor a partir de 2018-01-10
