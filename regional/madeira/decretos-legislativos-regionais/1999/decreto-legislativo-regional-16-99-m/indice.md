@@ -48,6 +48,8 @@
 
 [Artigo 6.º — Obrigações](anexo/artigo-0006.md)
 
+[Artigo 6.º-A — Cobrança coerciva de dívidas](anexo/artigo-0006-a.md)
+
 ### CAPÍTULO III — Órgãos sociais
 
 #### SECÇÃO I — Disposição geral
