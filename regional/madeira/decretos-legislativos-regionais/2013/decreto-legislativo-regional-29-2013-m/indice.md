@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Cargos específicos de coordenação](artigo-0008.md)
 
+[Artigo 8.º-A — Norma interpretativa](artigo-0008-a.md)
+
 [Artigo 9.º — Recrutamento para categoria de ingresso](artigo-0009.md)
 
 [Artigo 10.º — Recrutamento para categoria superior](artigo-0010.md)
@@ -52,15 +54,17 @@
 
 [Artigo 25.º — Reposicionamento remuneratório](artigo-0025.md)
 
-[Artigo 27.º — Subsídios de penosidade](artigo-0027.md)
-
 [Artigo 26.º — Posições remuneratórias complementares](artigo-0026.md)
+
+[Artigo 27.º — Subsídios de penosidade](artigo-0027.md)
 
 [Artigo 28.º — Disposição transitória](artigo-0028.md)
 
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Estrutura da carreira de guarda florestal](anexo-i/anexo.md)
 
