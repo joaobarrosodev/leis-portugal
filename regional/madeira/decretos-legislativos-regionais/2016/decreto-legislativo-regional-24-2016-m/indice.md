@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Norma revogatória](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [ANEXO — CÓDIGO FISCAL DO INVESTIMENTO NA REGIÃO AUTÓNOMA DA MADEIRA](anexo/anexo.md)
 
 ### Capítulo I — Regimes abrangidos
@@ -121,3 +123,5 @@
 ### Capítulo VII — Limites máximos aplicáveis aos auxílios estatais com finalidade regional
 
 [Artigo 45.º — Limites máximos aplicáveis aos auxílios estatais com finalidade regional](anexo/artigo-0045.md)
+
+[Artigo 46.º — Condições e Fiscalização](anexo/artigo-0046.md)
