@@ -40,6 +40,8 @@
 
 [Artigo 8.º — Empréstimos de accionistas](anexo/artigo-0008.md)
 
+[Artigo 8.º-A — Cobrança coerciva de dívidas](anexo/artigo-0008-a.md)
+
 ### CAPÍTULO III — Órgãos sociais
 
 [Artigo 9.º — Órgãos sociais](anexo/artigo-0009.md)
