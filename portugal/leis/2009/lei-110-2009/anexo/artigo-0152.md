@@ -10,11 +10,13 @@ c) O valor total da prestação de serviços por pessoa colectiva e por pessoa s
 
 2 - É ainda objeto da mesma declaração a identificação dos valores necessários ao apuramento do rendimento relevante dos trabalhadores independentes que não possam ser obtidos por interconexão de dados com a autoridade tributária.
 
-3 - A apresentação referida nos números anteriores é feita por preenchimento de anexo da segurança social ao modelo 3 da declaração do imposto sobre o rendimento das pessoas singulares, efetuada no prazo legal para a entrega da declaração fiscal, o qual é remetido para os serviços da segurança social pela entidade tributária competente.
+3 - (Revogado.)
 
-4 - Quando esteja em causa o acesso a subsídio por cessação de atividade que ocorra em momento anterior à data da obrigação declarativa nos termos no número anterior, a declaração do valor da atividade é efetuada com o requerimento do subsídio, para efeitos de imediata emissão de documento de cobrança.
+4 - Quando esteja em causa o acesso a subsídio por cessação de atividade que ocorra em momento anterior à data da obrigação declarativa prevista no presente artigo, a declaração do valor da atividade é efetuada com o requerimento do subsídio.
 
 5 - A violação do disposto no presente artigo constitui contraordenação leve.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2018 - Diário da República n.º 6/2018, Série I de 2018-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2018-114484243), em vigor a partir de 2018-01-10, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

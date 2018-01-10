@@ -1,12 +1,8 @@
 ###### Artigo 145.º — Produção de efeitos
 
-1 - No caso de primeiro enquadramento no regime dos trabalhadores independentes, o enquadramento só produz efeitos quando o rendimento relevante anual do trabalhador ultrapasse seis vezes o valor do IAS e após o decurso de pelo menos 12 meses.
+1 - No caso de primeiro enquadramento no regime dos trabalhadores independentes, este só produz efeitos no primeiro dia do 12.º mês posterior ao do início de atividade.
 
-2 - Os efeitos referidos no número anterior produzem-se:
-
-a) No 1.º dia do 12.º mês posterior ao do início de actividade quando tal ocorra em data posterior a Setembro;
-
-b) No 1.º dia do mês de novembro do ano subsequente ao do início de atividade nos restantes casos.
+2 - (Revogado.)
 
 3 - No caso de reinício de actividade, o enquadramento produz efeitos no 1.º dia do mês do reinício.
 
@@ -17,6 +13,8 @@ b) No 1.º dia do mês de novembro do ano subsequente ao do início de atividade
 6 - No caso de requerimento apresentado por cônjuge de trabalhador independente, o enquadramento produz efeitos no mês seguinte ao da apresentação do requerimento, sem prejuízo do disposto no número seguinte.
 
 7 - A produção de efeitos do enquadramento previsto no número anterior depende da prévia produção de efeitos do enquadramento do trabalhador independente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2018 - Diário da República n.º 6/2018, Série I de 2018-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2018-114484243), em vigor a partir de 2018-01-10, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 

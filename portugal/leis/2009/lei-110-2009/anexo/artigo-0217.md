@@ -2,6 +2,8 @@
 
 1 - É condição geral do pagamento das prestações aos trabalhadores independentes e aos beneficiários do seguro social voluntário que os mesmos tenham a sua situação contributiva regularizada até ao termo do 3.º mês imediatamente anterior ao do evento determinante da atribuição da prestação.
 
-2 - Considera-se que a situação contributiva do trabalhador independente se encontra regularizada desde que se encontrem pagas as contribuições da sua responsabilidade.
+2 - (Revogado).
 
 3 - A não verificação do disposto no n.º 1 determina a suspensão do pagamento das prestações a partir da data em que as mesmas sejam devidas.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 2/2018 - Diário da República n.º 6/2018, Série I de 2018-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2018-114484243), em vigor a partir de 2018-01-10, produz efeitos a partir de 2019-01-01

@@ -1,12 +1,14 @@
-###### Artigo 164.º — Escolha da base de incidência contributiva
+###### Artigo 164.º — Direito de opção
 
-1 - Notificado do escalão de base de incidência contributiva que lhe é aplicável por força do disposto no artigo anterior, o trabalhador independente pode requerer, no prazo que for fixado na respetiva notificação, que lhe seja aplicado um escalão escolhido entre os dois escalões imediatamente inferiores ou imediatamente superiores, sem prejuízo dos limites mínimos previstos nos n.os 3 e 4 do mesmo artigo.
+1 - No momento da declaração trimestral, o trabalhador independente pode optar pela fixação de um rendimento superior ou inferior até 25 % àquele que resultar dos valores declarados nos termos do artigo 151.º-A, sem prejuízo dos limites previstos no artigo anterior.
 
-2 - Em fevereiro e junho de cada ano, o trabalhador independente pode pedir a alteração da base de incidência contributiva aplicada, dentro dos limites previstos no número anterior, para produzir efeitos a partir do mês seguinte.
+2 - A opção a que se refere o número anterior é efetuada em intervalos de 5 %.
 
-3 - Nos casos em que o rendimento relevante determinado, nos termos do n.º 1 do artigo 162.º, seja igual ou inferior a 12 vezes o valor do IAS, é fixado oficiosamente como base de incidência contributiva 50 % do IAS.
+3 - Notificado da base de incidência contributiva que lhe é aplicável por força do disposto no n.º 3 do artigo 162.º, o trabalhador independente pode requerer, no prazo que for fixado na respetiva notificação, que lhe seja aplicado o regime de apuramento trimestral do rendimento relevante, ficando sujeito à obrigação declarativa trimestral a partir de janeiro.
 
-4 - O trabalhador independente pode renunciar à fixação oficiosa da base de incidência contributiva determinada nos termos do número anterior, apresentando requerimento para o efeito, sendo posicionado no 1.º escalão.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2018 - Diário da República n.º 6/2018, Série I de 2018-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2018-114484243), em vigor a partir de 2018-01-10, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 171.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
