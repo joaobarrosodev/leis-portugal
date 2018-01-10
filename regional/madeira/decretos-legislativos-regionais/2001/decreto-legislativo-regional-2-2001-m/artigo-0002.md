@@ -14,11 +14,13 @@ c) Tenham sede ou direcção efectiva fora do território nacional e possuam est
 
 4 - Para efeitos da contagem do prazo referido no número anterior, no caso dos estaleiros de construção, de fiscalização ou de montagem, o prazo aplica-se a cada estaleiro, individualmente, a partir da data de início de actividade, incluindo os trabalhos preparatórios, não sendo relevantes as interrupções voluntárias ou a empreitada ter sido encomendada a diversas pessoas ou ainda, as subempreitadas.
 
-5 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade de natureza agrícola, comercial ou industrial que sejam qualificados como pequena ou média empresa nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, a taxa de IRC aplicável aos primeiros (euro) 15 000 de matéria coletável é de 17 %, aplicando-se a taxa prevista no n.º 1 ao excedente.
+5 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial, que sejam qualificados como pequena ou média empresa, nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, na sua atual redação a taxa de IRC aplicável aos primeiros (euro) 15 000 de matéria coletável é de 16 %, aplicando-se a taxa prevista no número anterior ao excedente.
 
 6 - A aplicação da taxa prevista no número anterior, está sujeita às regras comunitárias para os auxílios de minimis definidas no Regulamento (CE) n.º 1998/2006, da Comissão, de 15 de dezembro.
 
-7 - O disposto nos números 5 e 6 aplica-se aos períodos de tributação que se iniciaram, ou aos factos tributários que ocorreram, em ou após 1 de janeiro de 2014.
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 2/2018/M - Diário da República n.º 6/2018, Série I de 2018-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2018-114484244), em vigor a partir de 2018-01-10, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 18.º do/a [Decreto Legislativo Regional n.º 18/2014/M - Diário da República n.º 252/2014, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/18-2014-66012654), em vigor a partir de 2015-01-01
 
