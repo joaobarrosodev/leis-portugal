@@ -452,6 +452,8 @@
 
 [Artigo 151.º — Obrigação contributiva](anexo/artigo-0151.md)
 
+[Artigo 151.º-A — Obrigação declarativa](anexo/artigo-0151-a.md)
+
 [Artigo 152.º — Declaração anual da atividade](anexo/artigo-0152.md)
 
 [Artigo 153.º — Declaração de serviços adquiridos](anexo/artigo-0153.md)
@@ -478,7 +480,9 @@
 
 [Artigo 163.º — Base de incidência contributiva dos trabalhadores independentes](anexo/artigo-0163.md)
 
-[Artigo 164.º — Escolha da base de incidência contributiva](anexo/artigo-0164.md)
+[Artigo 164.º — Direito de opção](anexo/artigo-0164.md)
+
+[Artigo 164.º-A — Revisão anual](anexo/artigo-0164-a.md)
 
 [Artigo 165.º — Determinação da base de incidência contributiva em situações especiais](anexo/artigo-0165.md)
 
@@ -779,6 +783,8 @@
 [Artigo 282.º — Instituições competentes](anexo/artigo-0282.md)
 
 [Artigo 283.º — Contribuições da responsabilidade das entidades contratantes](anexo/artigo-0283.md)
+
+[Artigo 283.º-A — Efeitos específicos no registo de remunerações](anexo/artigo-0283-a.md)
 
 [Artigo 284.º — Beneficiários de programas de estágios](anexo/artigo-0284.md)
 
