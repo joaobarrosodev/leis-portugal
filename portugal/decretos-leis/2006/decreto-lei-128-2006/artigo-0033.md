@@ -1,21 +1,17 @@
-###### Artigo 33.º — Troca de livretes atribuídos pelas câmaras municipais
+###### Artigo 33.º — Substituição de livretes atribuídos pelas câmaras municipais
 
-1 - As matrículas válidas atribuídas por câmaras municipais devem ser canceladas e substituídas, a requerimento dos interessados, dentro dos seguintes prazos:
+1 - Os veículos que ainda possuam matrícula atribuída pelas câmaras municipais só podem circular na via pública desde que as respetivas matrículas sejam canceladas e substituídas pelas previstas no presente decreto-lei.
 
-a) No ano de 2006, para os veículos matriculados até 31 de Dezembro de 1989;
-
-b) No ano de 2007, para os veículos matriculados entre 1 de Janeiro de 1990 e 31 de Dezembro de 1999;
-
-c) No ano de 2008, para os veículos matriculados entre 1 de Janeiro de 2000 e 31 de Dezembro de 2005.
-
-2 - As matrículas atribuídas pela Direcção-Geral de Viação no âmbito do estabelecido no número anterior são da série geral em uso naquela Direcção-Geral, procedendo-se à sua atribuição em simultâneo com o cancelamento da matrícula atribuída pela câmara municipal.
+2 - As matrículas atribuídas pelo IMT, I. P., no âmbito do estabelecido no número anterior são da série geral em uso naquele Instituto, procedendo-se à sua atribuição em simultâneo com o cancelamento da matrícula atribuída pela câmara municipal.
 
 3 - Após o cancelamento da matrícula referido no número anterior, deve ser dado conhecimento à respectiva câmara municipal, com indicação do novo número de matrícula atribuído ao veículo.
 
-4 - Para cada veículo matriculado nos termos do presente regime transitório é emitido um documento de identificação do modelo em uso na Direcção-Geral de Viação, devendo ser averbado no mesmo o número da matrícula anterior.
+4 - Por cada veículo matriculado é emitido um documento de identificação do veículo, devendo ser averbado no mesmo o número da matrícula anterior.
 
 5 - Para efeitos do referido nos n.os 1 e 2, o requerimento a solicitar a emissão de novo documento de identificação do veículo deve ser acompanhado do original do livrete do veículo ou de documento equivalente emitido pela respectiva Câmara Municipal.
 
-6 - A emissão de documento de identificação do veículo efectuada nos termos do n.º 1 não carece do pagamento de taxa.
+6 - (Revogado.)
 
-7 - Sempre que o cancelamento e a substituição previstos no n.º 1 sejam efectuados depois dos prazos fixados no mesmo número, é devida a taxa respectiva.
+7 - Para o cancelamento e a substituição de matrículas previstos no n.º 1, é devida a taxa respetiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 152-A/2017 - Diário da República n.º 236/2017, 1º Suplemento, Série I de 2017-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/152-a-2017-114337012), em vigor a partir de 2018-01-11

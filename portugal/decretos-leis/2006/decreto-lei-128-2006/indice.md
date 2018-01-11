@@ -18,13 +18,15 @@
 
 [Artigo 7.º — Matrícula de veículos isentos ao abrigo do Decreto-Lei n.º 103-A/90, de 23 de Março](artigo-0007.md)
 
+[Artigo 7.º-A — Matrícula na hora](artigo-0007-a.md)
+
 ### Capítulo II — Matrícula de veículos
 
 #### Secção I — Matrícula requerida pelo fabricante para veículos novos com homologação geral
 
 [Artigo 8.º — Veículos com homologação europeia](artigo-0008.md)
 
-[Artigo 9.º — Veículos sem homologação europeia.....](artigo-0009.md)
+[Artigo 9.º — Veículos com homologação nacional](artigo-0009.md)
 
 [Artigo 10.º — Pedido de atribuição de matrícula](artigo-0010.md)
 
@@ -66,6 +68,10 @@
 
 [Artigo 26.º — Prazo para o pedido de matrícula](artigo-0026.md)
 
+[Artigo 26.º-A — Suspensão](artigo-0026-a.md)
+
+[Artigo 26.º-B — Reconhecimento da validade do certificado de inspeção técnica](artigo-0026-b.md)
+
 ### Capítulo III — Certificação
 
 [Artigo 27.º — Certificação documental](artigo-0027.md)
@@ -76,9 +82,13 @@
 
 [Artigo 29.º — Elementos do registo](artigo-0029.md)
 
-[Artigo 30.º — Responsável da base de dados](artigo-0030.md)
+[Artigo 30.º — Responsável pelo Sistema de Informação de Veículos e Homologações](artigo-0030.md)
 
 [Artigo 31.º — Acesso aos dados](artigo-0031.md)
+
+[Artigo 31.º-A — Fiscalização](artigo-0031-a.md)
+
+[Artigo 31.º-B — Produto das coimas](artigo-0031-b.md)
 
 ### Capítulo V — Regime sancionatório
 
@@ -86,8 +96,10 @@
 
 ### Capítulo VI — Disposições finais
 
-[Artigo 33.º — Troca de livretes atribuídos pelas câmaras municipais](artigo-0033.md)
+[Artigo 33.º — Substituição de livretes atribuídos pelas câmaras municipais](artigo-0033.md)
 
 [Artigo 34.º — Regiões Autónomas](artigo-0034.md)
 
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
+
+[Assinatura](assinatura.md)
