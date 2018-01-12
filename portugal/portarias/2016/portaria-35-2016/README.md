@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-03-01 | Portaria n.º 35/2016 |
+| 2018-01-12 | Declaração de Retificação n.º 2/2018 e mais 1 ato |
