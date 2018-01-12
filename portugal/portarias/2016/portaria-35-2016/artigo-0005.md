@@ -22,8 +22,12 @@ c) Para determinação de corpos cetónicos na urina (preço unitário) - 0,0767
 
 d) Agulhas e seringas (preço unitário) - 0,0719 EUR;
 
-e) Lancetas (preço unitário) - 0,0575 EUR.
+e) Lancetas (preço unitário) - 0,0575 EUR;
+
+f) Sensor para determinação de glicose intersticial - 53,00 EUR.
 
 3 - No caso de embalagens com mais de 50 tiras-teste para determinação de glicose no sangue, deduz-se 10 % ao preço unitário referido no número anterior, passando este a ser considerado o PVP máximo.
 
 4 - Podem ser livremente praticados preços inferiores aos PVP máximos, que são, para efeitos de aplicação da presente Portaria, os definidos neste artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 15/2018 - Diário da República n.º 8/2018, Série I de 2018-01-11](https://diariodarepublica.pt/dr/detalhe/portaria/15-2018-114509691), em vigor a partir de 2018-01-12, produz efeitos a partir de 2018-01-08
