@@ -5,3 +5,5 @@
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º — Ao texto da Convenção é formulada a seguinte reserva:](artigo-0002.md)
+
+[Assinatura](assinatura.md)

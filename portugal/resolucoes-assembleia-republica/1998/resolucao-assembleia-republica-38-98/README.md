@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-07-31 | Resolução da Assembleia da República n.º 38/98 |
+| 2018-01-13 | Resolução da Assembleia da República n.º 3/2018 |
