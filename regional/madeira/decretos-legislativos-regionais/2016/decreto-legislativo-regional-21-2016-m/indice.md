@@ -28,7 +28,7 @@
 
 [Artigo 9.º — Competências do presidente](artigo-0009.md)
 
-[Artigo 10.º — Competência do vice-presidente](artigo-0010.md)
+[Artigo 10.º — Competências dos vogais](artigo-0010.md)
 
 #### Secção II — Fiscal único
 

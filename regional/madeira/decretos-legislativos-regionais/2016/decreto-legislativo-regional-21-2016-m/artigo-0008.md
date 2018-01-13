@@ -37,3 +37,7 @@ d) Adquirir, alienar ou onerar bens imóveis, nos termos da lei e após autoriza
 e) Assegurar as condições necessárias ao exercício do controlo financeiro e orçamental pelas entidades legalmente competentes;
 
 f) Exercer os demais poderes previstos na lei, nos estatutos ou que lhe tenham sido delegados;
+
+3 - O IFCN, IP-RAM é representado, designadamente, em juízo ou na prática de atos jurídicos, pelo presidente do conselho diretivo, por dois dos seus membros, ou por mandatários especialmente designados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2018/M - Diário da República n.º 9/2018, Série I de 2018-01-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2018-114513613), em vigor a partir de 2018-01-13

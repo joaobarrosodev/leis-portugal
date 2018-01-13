@@ -22,4 +22,6 @@ i) Solicitar a colaboração das autoridades policiais para impor o cumprimento 
 
 j) Aplicar as demais sanções previstas na lei.
 
-2 - O presidente pode delegar competências, com ou sem poderes de subdelegação, no vice-presidente ou em pessoal com funções de direção no IFCN, IP-RAM.
+2 - O presidente pode delegar competências, com ou sem poderes de subdelegação, nos vogais ou no pessoal com funções de direção no IFCN, IP-RAM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 3/2018/M - Diário da República n.º 9/2018, Série I de 2018-01-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2018-114513613), em vigor a partir de 2018-01-13
