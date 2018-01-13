@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-05-18 | Portaria n.º 134/2015 |
 | 2016-09-10 | Portaria n.º 233/2016 |
 | 2016-09-16 | Portaria n.º 249/2016 |
+| 2018-01-13 | Declaração de Retificação n.º 5/2018 e mais 1 ato |
