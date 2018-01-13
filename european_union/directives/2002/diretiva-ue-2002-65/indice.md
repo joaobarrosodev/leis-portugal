@@ -48,36 +48,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0001)) JO C 385 de 11.12.1998, p. 10 e
+> ([^1^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0001)) JO L 135 de 31.5.1994, p. 5.
 
-> JO C 177 E de 27.6.2000, p. 21.
+> ([^2^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0002)) JO L 84 de 26.3.1997, p. 22.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0002)) JO C 169 de 16.6.1999, p. 43.
+> ([^3^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0003)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu, de 5 de Maio de 1999, (JO C 279 de 1.10.1999, p. 207), posição comum do Conselho, de 19 de Dezembro de 2002, (JO C 58 E de 5.3.2002, p. 32) e decisão do Parlamento Europeu de 14 de Maio de 2002 (ainda não publicada no Jornal Oficial). Decisão do Conselho, de 26 de Junho de 2002, (ainda não publicada no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0004)) JO L 280 de 29.10.1994, p. 83.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0004)) JO L 178 de 17.7.2000, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0005)) JO L 149 de 11.6.2005, p. 22.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0005)) JO L 12 de 16.1.2001, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0006)) JO L 95 de 21.4.1993, p. 29.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0006)) JO L 144 de 4.6.1997, p. 19.
+> ([^*1^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0007)) JO L 271 de 9.10.2002, p. 16.»;
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0007)) JO L 166 de 11.6.1998, p. 51. Directiva com a última redacção que lhe foi dada pela Directiva 2000/31/CE (JO L 178 de 17.7.2001, p. 1).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0008)) JO L 330 de 29.11.1990, p. 50. Directiva com a última redacção que lhe foi dada pela Directiva 92/96/CEE (JO L 360 de 9.12.1992, p. 1).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0009)) JO L 135 de 31.5.1994, p. 5.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0010)) JO L 84 de 26.3.1997, p. 22.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0011)) JO L 319 de 5.12.2007, p. 1.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0012)) JO L 280 de 29.10.1994, p. 83.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0013)) JO L 149 de 11.6.2005, p. 22.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0014)) JO L 95 de 21.4.1993, p. 29.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0015)) JO L 271 de 9.10.2002, p. 16.»;
-
-> ([^16^](http://publications.europa.eu/resource/cellar/5011250d-a8d9-45e3-9ee2-34dcfcfe5637.0018.03/DOC_1#src.E0016)) JO L 271 de 9.10.2002, p. 16.»
+> ([^*2^](http://publications.europa.eu/resource/cellar/29622b72-285c-45b2-9613-08b5d777ad7e.0015.02/DOC_1#src.E0008)) JO L 271 de 9.10.2002, p. 16.»
