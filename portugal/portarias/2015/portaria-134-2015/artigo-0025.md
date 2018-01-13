@@ -1,8 +1,8 @@
 ###### Artigo 25.º — Critérios de seleção das candidaturas
 
-1 - Para efeitos de seleção das candidaturas aos apoios previstos no presente capítulo são considerados, designadamente, os seguintes critérios:
+1 - Para efeitos de seleção das candidaturas aos apoios previstos no presente capítulo, sem prejuízo do uso de critérios específicos para determinadas operações ou tipologias de investimento e do princípio da coesão territorial, são considerados, designadamente, os seguintes critérios gerais comuns:
 
-a) Candidaturas respeitantes a investimentos apresentados por entidades gestoras de ZIF ou por aderentes de ZIF;
+a) Candidaturas respeitantes a investimentos apresentados por entidades gestoras de ZIF;
 
 b) Candidaturas respeitantes a investimentos em espaços florestais com certificação de gestão florestal;
 
@@ -13,3 +13,5 @@ d) Candidaturas respeitantes a beneficiários cujas explorações florestais se 
 e) Candidaturas respeitantes a investimentos que se situem em superfícies submetidas ao Regime Florestal.
 
 2 - A hierarquização dos critérios constantes do número anterior, bem como os respetivos fatores, fórmulas, ponderação e critérios de desempate, são definidos pela autoridade de gestão e divulgados no portal do PDR 2020, em www.pdr-2020.pt, no respetivo anúncio do período de apresentação de candidaturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 15-C/2018 - Diário da República n.º 9/2018, 2º Suplemento, Série I de 2018-01-12](https://diariodarepublica.pt/dr/detalhe/portaria/15-c-2018-114515398), em vigor a partir de 2018-01-13

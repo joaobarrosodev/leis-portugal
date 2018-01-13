@@ -6,13 +6,17 @@ a) Controlo de agentes bióticos nocivos em espaços florestais situados em áre
 
 i) Controlo de Bursaphelenchus xylophilus, em coníferas hospedeiras;
 
-ii) Controlo do declínio de montados de sobro e azinho afetados, entre outras, por Phytophthora spp. e Platypus cylindrus;
+ii) Controlo do declínio de montados de sobro e azinho afetados, entre outras, por Phytophthora spp., Platypus cylindrus, Lymantria dispar e Coroebus undatus;
 
-iii) Controlo do declínio de povoamentos de castanheiro afetados por Phytophthora spp. ou Cryphonectria parasítica;
+iii) Controlo do declínio de povoamentos de castanheiro afetados por Phytophthora spp., Cryphonectria parasitica e Dryocosmus kuriphilus;
 
-iv) Controlo de Gonipterus platensis ou Phoracanta spp., em povoamentos de eucaliptos;
+iv) Controlo de Gonipterus platensis e Phoracanta spp., em povoamentos de eucaliptos;
 
-b) Controlo de espécies invasoras lenhosas;
+v) Controlo de Leptoglossus occidentalis, em povoamentos de pinheiro-manso;
+
+vi) Controlo de espécies invasoras lenhosas;
+
+b) (Revogada.)
 
 c) Defesa da floresta contra agentes abióticos:
 
@@ -21,3 +25,5 @@ i) Instalação e manutenção de troços de rede primária de faixas de gestão
 ii) Instalação e manutenção de mosaicos de parcelas de gestão de combustível;
 
 iii) Instalação e manutenção de pontos de água.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 15-C/2018 - Diário da República n.º 9/2018, 2º Suplemento, Série I de 2018-01-12](https://diariodarepublica.pt/dr/detalhe/portaria/15-c-2018-114515398), em vigor a partir de 2018-01-13
