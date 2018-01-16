@@ -50,6 +50,8 @@
 
 [Artigo 18.º — Exploração de dados](artigo-0018.md)
 
+[Artigo 18.º-A — Avaliação](artigo-0018-a.md)
+
 [Artigo 19.º — Informação da Comissão](artigo-0019.md)
 
 [Artigo 20.º — Revogação](artigo-0020.md)
@@ -72,13 +74,11 @@
 
 ## ANEXO III
 
-### Valores-limite e outras disposições directamente relacionadas
-
-### (Artigo 16.º)
+### Valores-limite e outras disposições diretamente relacionadas (Artigo 16.º)
 
 [A. VALORES-LIMITE DE EXPOSIÇÃO PROFISSIONAL](anexo-iii/a-valores-limite-de-exposicao-profissional.md)
 
-[Β. OUTRAS DISPOSIÇÕES DIRECTAMENTE RELACIONADAS](anexo-iii/outras-disposicoes-directamente-relacionadas.md)
+[B. OUTRAS DISPOSIÇÕES DIRETAMENTE RELACIONADAS](anexo-iii/b-outras-disposicoes-diretamente-relacionadas.md)
 
 ## ANEXO IV
 
@@ -98,24 +98,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO C 368 de 20.12.1999, p. 18.
+> ([^1^](http://publications.europa.eu/resource/cellar/e700ca12-3420-4577-b7e0-a13200753017.0015.02/DOC_2#src.E0001)) Diretiva 2009/148/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho (JO L 330 de 16.12.2009, p. 28).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 2 de Setembro de 2003 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 30 de Março de 2004.
+> ([^2^](http://publications.europa.eu/resource/cellar/e700ca12-3420-4577-b7e0-a13200753017.0015.02/DOC_2#src.E0002)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0003)) JO L 196 de 26.7.1990, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 1999/38/CE (JO L 138 de 1.6.1999, p. 66).
-
-> ([^4^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0004)) Ver parte A do anexo IV.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0005)) JO L 183 de 29.6.1989, p. 1. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0006)) JO 196 de 16.8.1967, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0007)) JO L 200 de 30.7.1999, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0008)) JO L 185 de 9.7.1974, p. 15. Decisão revogada pela decisão do Conselho de 22 de Julho de 2003 (JO C 218 de 13.9.2003, p. 1).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0009)) Diretiva 2009/148/CE do Parlamento Europeu e do Conselho, de 30 de novembro de 2009, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho (JO L 330 de 16.12.2009, p. 28).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
-
-> ([^11^](http://publications.europa.eu/resource/cellar/95dcd930-dd44-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0011)) O volume 62 das monografias relativas à avaliação dos riscos de cancro nos seres humanos «Pós de madeira e formaldeído», publicado pelo Centro Internacional de Investigação do Cancro, Lyon, 1995, contém uma lista de algumas folhosas.
+> ([^3^](http://publications.europa.eu/resource/cellar/e700ca12-3420-4577-b7e0-a13200753017.0015.02/DOC_2#src.E0003)) O volume 62 das monografias relativas à avaliação dos riscos de cancro nos seres humanos «Pós de madeira e formaldeído», publicado pelo Centro Internacional de Investigação do Cancro, Lyon, 1995, contém uma lista de algumas folhosas.

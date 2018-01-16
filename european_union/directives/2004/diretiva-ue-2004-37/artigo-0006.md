@@ -15,3 +15,5 @@ e) O tipo de equipamento de protecção a utilizar;
 f) A natureza e o grau da exposição;
 
 g) Os casos de substituição.
+
+Os Estados-Membros tomam em conta as informações previstas no primeiro parágrafo, alíneas a) a g), do presente artigo nos seus relatórios apresentados à Comissão nos termos do artigo 17.º-A da Diretiva 89/391/CEE.

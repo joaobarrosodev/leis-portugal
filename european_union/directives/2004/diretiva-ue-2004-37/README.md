@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-03-25 | leis-portugal (ato por identificar) |
+| 2018-01-16 | DIRETIVA (UE) 2017/2398 |

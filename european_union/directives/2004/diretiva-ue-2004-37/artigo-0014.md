@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Vigilância médica
 
-1. Os Estados-Membros, de acordo com a legislação e a prática nacionais, devem estabelecer medidas para assegurar uma vigilância sanitária adequada dos trabalhadores relativamente aos quais os resultados da avaliação referida no n.º 2 do artigo 3.º revelem um risco para a sua segurança ou saúde.
+1. Os Estados-Membros estabelecem, em conformidade com o direito ou as práticas nacionais, medidas para assegurar uma vigilância médica adequada dos trabalhadores relativamente aos quais os resultados da avaliação referida no artigo 3.º, n.º 2, revelem um risco para a sua saúde ou a sua segurança. O médico ou a autoridade responsável pela vigilância médica dos trabalhadores pode indicar que a vigilância médica deve prosseguir após o termo da exposição, durante o tempo que considerarem ser necessário para preservar a saúde do trabalhador em causa.
 
 2. As medidas referidas no n.º 1 devem ser de natureza a permitir que todos os trabalhadores possam ser submetidos, quando se justifique, a uma vigilância médica adequada:
 
@@ -26,4 +26,6 @@ Nesse caso, procede-se a uma nova avaliação do risco de exposição, nos termo
 
 7. Constam do anexo II recomendações práticas relativas à vigilância médica dos trabalhadores.
 
-8. Nos termos das legislações e/ou práticas nacionais, a autoridade responsável deve ser notificada de todos os casos de cancro identificados como resultantes da exposição a um agente cancerígeno ou mutagénico durante o trabalho.
+8. Todos os casos de cancro que, em conformidade com o direito ou as práticas nacionais, tenham sido identificados como sendo resultantes da exposição profissional a um agente cancerígeno ou mutagénico são notificados à autoridade competente.
+
+Os Estados-Membros tomam em conta as informações previstas no presente número nos seus relatórios apresentados à Comissão nos termos do artigo 17.º-A da Diretiva 89/391/CEE.
