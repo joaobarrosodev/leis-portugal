@@ -6,7 +6,7 @@
 
 a) Organizar o arquivo de forma a garantir o acesso célere aos originais dos documentos de suporte dos lançamentos;
 
-b) Registar nos documentos originais o número de lançamento na contabilidade e a menção do seu financiamento através do FSE, indicando a designação do programa operacional, o número da candidatura e o correspondente valor imputado e, quando tal registo nos documentos originais não seja possível, apresentar, sempre que solicitado, verbete produzido por software de contabilidade adequado do qual constem as referências às contas movimentadas na contabilidade geral e à chave de imputação utilizada;
+b) (Revogada.)
 
 c) No caso de custos comuns, identificar, para cada operação, a chave de imputação e os seus pressupostos;
 
@@ -16,10 +16,12 @@ d) Elaborar e submeter à autoridade de gestão a listagem de todas as despesas 
 
 4 - Quando os beneficiários sejam entidades da Administração Pública, a obrigação prevista no número anterior é assumida pelo responsável financeiro designado pela respetiva entidade;
 
-5 - As entidades públicas sujeitas à apresentação da conta de gerência ao Tribunal de Contas podem, em situações excecionais, devidamente fundamentadas, nomeadamente quando assumam a qualidade de entidades beneficiárias responsáveis pela execução de políticas públicas, a que se refere o artigo 39.º do Decreto-Lei n.º 137/2014, de 12 de setembro, ser dispensadas, pela autoridade de gestão, do cumprimento do disposto na alínea b) do n.º 2, desde que respeitados os princípios da não duplicação de apoios comunitários e do registo contabilístico e que não resulte prejudicada a verificação da respetiva despesa.
+5 - (Revogado.)
 
 6 - A aquisição de bens e serviços apenas pode ser justificada através de fatura ou documentos equivalentes fiscalmente aceites, sendo o seu pagamento aferido pelo respetivo recibo;
 
 7 - As faturas, os recibos ou os documentos equivalentes fiscalmente aceites, bem como os documentos de suporte à imputação de custos comuns, devem identificar claramente o respetivo bem ou serviço.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 19/2018 - Diário da República n.º 12/2018, Série I de 2018-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/19-2018-114538725), em vigor a partir de 2018-01-18
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 122/2016 - Diário da República n.º 86/2016, Série I de 2016-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/122-2016-74334113), em vigor a partir de 2016-05-05
