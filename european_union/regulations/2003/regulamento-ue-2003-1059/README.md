@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-07 | REGULAMENTO (UE) N. o 1319/2013 |
 | 2014-09-02 | REGULAMENTO (UE) N. o 868/2014 |
 | 2016-12-19 | REGULAMENTO (UE) 2016/2066 |
+| 2018-01-18 | REGULAMENTO (UE) 2017/2391 |

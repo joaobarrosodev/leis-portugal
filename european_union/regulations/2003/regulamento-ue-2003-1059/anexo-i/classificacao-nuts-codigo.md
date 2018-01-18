@@ -5,9 +5,9 @@
 | BE |  |  |  |
 | BE1 | RÉGION DE BRUXELLES-CAPITALE/BRUSSELS HOOFDSTEDELIJK GEWEST |  |  |
 | BE10 |  | Région de Bruxelles-Capitale/Brussels Hoofdstedelijk Gewest |  |
-| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/2b5111f0-2c60-4b4f-85ba-b1aec613ae39.0015.02/DOC_1#E0001) de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad |
+| BE100 |  |  | Arr. [(^1^)](http://publications.europa.eu/resource/cellar/c71efbc2-b319-4648-9fec-a775ac37ce48.0015.02/DOC_2#E0002) de Bruxelles-Capitale/Arr. van Brussel-Hoofdstad |
 | BE2 | VLAAMS GEWEST |  |  |
-| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/2b5111f0-2c60-4b4f-85ba-b1aec613ae39.0015.02/DOC_1#E0002) Antwerpen |  |
+| BE21 |  | Prov. [(^2^)](http://publications.europa.eu/resource/cellar/c71efbc2-b319-4648-9fec-a775ac37ce48.0015.02/DOC_2#E0003) Antwerpen |  |
 | BE211 |  |  | Arr. Antwerpen |
 | BE212 |  |  | Arr. Mechelen |
 | BE213 |  |  | Arr. Turnhout |
@@ -1091,7 +1091,7 @@
 | ITG2B |  |  | Medio Campidano |
 | ITG2C |  |  | Carbonia-Iglesias |
 | ITH | NORD-EST |  |  |
-| ITH1 |  | Provincia Autonoma di Bolzano/Bozen [(^1^)](http://publications.europa.eu/resource/cellar/2b5111f0-2c60-4b4f-85ba-b1aec613ae39.0015.02/DOC_1#E0003) |  |
+| ITH1 |  | Provincia Autonoma di Bolzano/Bozen [(^1^)](http://publications.europa.eu/resource/cellar/c71efbc2-b319-4648-9fec-a775ac37ce48.0015.02/DOC_2#E0004) |  |
 | ITH10 |  |  | Bolzano-Bozen |
 | ITH2 |  | Provincia Autonoma di Trento |  |
 | ITH20 |  |  | Trento |
