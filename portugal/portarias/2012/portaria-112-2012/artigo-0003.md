@@ -39,3 +39,5 @@ i) Elaborar relatórios financeiros e preparar a prestação anual de contas.
 a) Assegurar a receção, classificação, registo e distribuição interna da correspondência entrada na Secretaria-Geral;
 
 b) Assegurar o serviço de expedição da correspondência da Secretaria-Geral e dos serviços, comissões e grupos de trabalho aos quais preste apoio.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 26/2018 - Diário da República n.º 14/2018, Série I de 2018-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/26-2018-114550499), em vigor a partir de 2018-01-20

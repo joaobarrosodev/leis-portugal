@@ -41,3 +41,5 @@ c) Organizar o sistema de arquivo geral da Secretaria-Geral de forma a proporcio
 d) Elaborar e atualizar as tabelas gerais de avaliação, seleção e eliminação de documentos;
 
 e) Organizar e manter o arquivo histórico de acordo com as regras arquivísticas nacionais e internacionais.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 26/2018 - Diário da República n.º 14/2018, Série I de 2018-01-19](https://diariodarepublica.pt/dr/detalhe/portaria/26-2018-114550499), em vigor a partir de 2018-01-20

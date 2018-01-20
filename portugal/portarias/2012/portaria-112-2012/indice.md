@@ -16,6 +16,12 @@
 
 [Artigo 7.º — Unidade Ministerial de Compras](artigo-0007.md)
 
+[Artigo 7.º-A — Direção de Serviços de Coordenação e Gestão Orçamental](artigo-0007-a.md)
+
+[Artigo 7.º-B — Direção de Serviços de Auditoria e Controlo Interno](artigo-0007-b.md)
+
 [Artigo 8.º — Unidades orgânicas flexíveis](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)
