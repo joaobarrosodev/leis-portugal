@@ -6,15 +6,15 @@
 
 23.º As inutilizações de estampilhas, ocorridas durante o processo de fabrico nos entrepostos de produção situados no território nacional, podem ser objecto de procedimento simplificado de justificação.
 
-24.º Para efeitos do número anterior, consideram-se automaticamente justificadas as inutilizações de estampilhas até ao limite de 1 % das estampilhas consumidas anualmente, no decorrer do processo produtivo.
+24.º - Para efeitos do número anterior, consideram-se automaticamente justificadas as inutilizações de estampilhas até ao limite de 1,5% das estampilhas consumidas anualmente, no decorrer do processo produtivo.
 
 25.º As estampilhas especiais não utilizadas até 31 de Dezembro do ano a que respeitem devem ser destruídas sob controlo presencial das autoridades aduaneiras, nos termos do n.º 21.º
 
 26.º A inutilização ou o extravio de estampilhas, devidos a caso fortuito ou de força maior, só podem ser justificados em face de prova reconhecida em despacho ministerial proferido em processo administrativo, devendo ser comunicados à estância aduaneira competente, para efeitos de confirmação, até ao 2.º dia útil imediato ao da sua ocorrência.
 
-27.º Para efeitos do disposto no n.º 7 do artigo 93.º do Código dos Impostos Especiais de Consumo, os produtos de tabaco manufacturado podem ser objecto de comercialização e venda ao público dentro dos seguintes prazos:
+27.º Os produtos de tabaco que tenham aposta a estampilha especial prevista no Código dos Impostos Especiais de Consumo, em vigor para um determinado ano económico, só podem ser objeto de comercialização e venda ao público dentro dos seguintes prazos:
 
-a) Maço de cigarros, até ao final do 3.º mês do ano seguinte ao que corresponde a estampilha aposta;
+a) Maço de cigarros, até ao final do 3.º mês do ano seguinte ao que corresponde a estampilha aposta, exceto se não houver qualquer aumento do imposto aplicável aos cigarros que produza efeitos nesse ano, podendo, neste caso, os maços de cigarros ser comercializados e vendidos ao público até ao final do 3.º mês do ano em que se verifique aumento do imposto;
 
 b) Tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar, até ao final do ano seguinte ao que corresponde a estampilha aposta;
 
@@ -33,6 +33,8 @@ b) Estampilha especial, aprovada pela presente portaria, respeitante ao ano econ
 31.º As Portarias n.os 443/90, de 16 de Junho, e 67/94, de 31 de Janeiro, vigoram até 31 de Dezembro de 2007, sendo revogadas com a entrada em vigor da presente portaria.
 
 32.º O modelo de estampilha referido no n.º 2 da presente portaria só poderá ser utilizado nas embalagens de produtos de tabaco manufacturado introduzidas no consumo a partir de 1 de Janeiro de 2008.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 33/2018 - Diário da República n.º 17/2018, Série I de 2018-01-24](https://diariodarepublica.pt/dr/detalhe/portaria/33-2018-114561722), em vigor a partir de 2018-01-25
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 329/2015 - Diário da República n.º 194/2015, Série I de 2015-10-05](https://diariodarepublica.pt/dr/detalhe/portaria/329-2015-70423760), em vigor a partir de 2015-10-10, produz efeitos a partir de 2016-01-01
 
