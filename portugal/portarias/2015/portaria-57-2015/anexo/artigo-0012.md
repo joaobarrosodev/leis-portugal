@@ -30,13 +30,7 @@ a) Jovens agricultores que receberam direitos ao pagamento provenientes da reser
 
 b) Agricultores que apresentaram PU em 2013 com número de hectares elegíveis inferior a 0,5 hectares, se a candidatura à reserva nacional for apresentada em 2015;
 
-c) Agricultores que, sendo proprietários, efetuaram o arrendamento total de terras e correspondentes direitos ao pagamento de RPU em 2013, caso se verifiquem cumulativamente as seguintes situações:
-
-i) A data de cessação desse arrendamento for anterior a 1 de junho de 2019;
-
-ii) Após a data de cessação do arrendamento mantenham a posse e detenção da exploração;
-
-iii) Requeiram a atribuição de direitos ao pagamento no ano em que cessou o arrendamento.
+c) (Revogada);
 
 d) Agricultores titulares de direitos de RPU em 2013, sem ativação nesse ano, mas com ativação de direitos em 2014, se a candidatura à reserva nacional for apresentada em 2015;
 
@@ -51,6 +45,8 @@ e) Agricultores que tenham comprado hectares elegíveis entre 15 de maio de 2013
 9 - Os agricultores referidos no n.º 7 apenas são elegíveis para efeitos de atribuição de direitos ao pagamento quando tenham iniciado a atividade agrícola até dois anos antes da data de apresentação de um pedido de atribuição de direitos.
 
 10 - São ainda atribuídos pela reserva nacional os direitos que vierem a ser reconhecidos ao agricultor por decisão judicial transitada em julgado ou ato administrativo definitivo.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 35/2018 - Diário da República n.º 18/2018, Série I de 2018-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/35-2018-114561768), em vigor a partir de 2018-01-26, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 321/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/321-2016-105371773), em vigor a partir de 2016-12-17, produz efeitos a partir de 2017-01-01
 

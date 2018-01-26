@@ -10,7 +10,7 @@ b) Culturas permanentes;
 
 c) Prados e pastagens permanentes:
 
-i) Em sob coberto de quercíneas, sob coberto de castanheiro ou pinheiro manso não explorados para a produção de fruto ou sob coberto das várias espécies de árvores referidas;
+i) Em sob coberto de quercíneas, sob coberto de castanheiro, pinheiro manso ou oliveira, que não sejam explorados para a produção de fruto, ou em sob coberto das várias espécies de árvores referidas;
 
 ii) Sem predominância de vegetação arbustiva;
 
@@ -33,5 +33,7 @@ b) Ao longo do período de compromisso, as parcelas de superfícies florestadas 
 8 - Sempre que sejam realizadas atividades não agrícolas nas subparcelas referidas no n.º 2, a duração máxima dessas atividades está limitada a 30 dias, devendo ser comunicada ao IFAP, I. P., com uma antecedência mínima de 10 dias úteis.
 
 9 - A comunicação ao IFAP, I. P., referida no número anterior deve incluir a identificação das subparcelas onde essas atividades serão desenvolvidas, a data de início, a duração e a finalidade das mesmas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 35/2018 - Diário da República n.º 18/2018, Série I de 2018-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/35-2018-114561768), em vigor a partir de 2018-01-26, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 24-B/2016 - Diário da República n.º 29/2016, 1º Suplemento, Série I de 2016-02-11](https://diariodarepublica.pt/dr/detalhe/portaria/24-b-2016-73576686), em vigor a partir de 2016-02-12, produz efeitos a partir de 2016-01-01
