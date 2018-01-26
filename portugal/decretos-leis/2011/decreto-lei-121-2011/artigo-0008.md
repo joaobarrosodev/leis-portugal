@@ -1,34 +1,36 @@
 ###### Artigo 8.º — Secretaria-Geral
 
-1 - A Secretaria-Geral, abreviadamente designada por SG, tem por missão assegurar as funções de apoio técnico e administrativo aos órgãos, serviços e gabinetes dos membros do Governo integrados no MNE, nos domínios da gestão de recursos humanos, financeiros e patrimoniais, do protocolo do Estado, do apoio jurídico e contencioso, das tecnologias de informação e comunicação, da formação do pessoal, da diplomacia pública e da informação e ainda acompanhar e avaliar a execução de políticas, dos instrumentos de planeamento e os resultados dos sistemas de organização e gestão, em articulação com os demais serviços do ministério, podendo preparar e executar actividades administrativas dos demais serviços do MNE.
+1 - A Secretaria-Geral, abreviadamente designada por SG, tem por missão assegurar as funções de apoio político-diplomático, técnico e administrativo aos órgãos, serviços e gabinetes dos membros do Governo integrados no MNE, nos domínios do desenvolvimento das linhas estratégicas da política externa portuguesa, da gestão de recursos humanos, financeiros e patrimoniais, do protocolo do Estado, do apoio jurídico e contencioso, das tecnologias de informação e comunicação, da formação do pessoal, da diplomacia pública e da informação e ainda acompanhar e avaliar a execução de políticas, dos instrumentos de planeamento e os resultados dos sistemas de organização e gestão, em articulação com os demais serviços do ministério, podendo preparar e executar atividades administrativas dos demais serviços do MNE.
 
 2 - A SG prossegue, designadamente, as seguintes atribuições:
 
-a) Promover a aplicação das medidas de política de organização e de recursos humanos definidas para a Administração Pública, coordenando e apoiando os serviços e organismos do MNE na respectiva execução, bem como emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal;
+a) Promover o desenvolvimento das linhas estratégicas da política externa portuguesa;
 
-b) Assegurar a elaboração dos orçamentos de funcionamento e de investimento do MNE, bem como acompanhar a respectiva execução;
+b) Promover a aplicação das medidas de política de organização e de recursos humanos definidas para a Administração Pública, coordenando e apoiando os serviços e organismos do MNE na respectiva execução, bem como emitir pareceres em matéria de organização, recursos humanos e criação ou alteração de mapas de pessoal;
 
-c) Gerir e zelar pela conservação dos recursos patrimoniais dos serviços internos e serviços periféricos externos do MNE e promover a necessária renovação desses meios, em articulação com os organismos competentes;
+c) Assegurar a elaboração dos orçamentos de funcionamento e de investimento do MNE, bem como acompanhar a respectiva execução;
 
-d) Assegurar o exercício das funções desempenhadas pelo Protocolo do Estado, legalmente cometidas ao MNE;
+d) Gerir e zelar pela conservação dos recursos patrimoniais dos serviços internos e serviços periféricos externos do MNE e promover a necessária renovação desses meios, em articulação com os organismos competentes;
 
-e) Assegurar o apoio técnico-jurídico e contencioso aos serviços internos e aos serviços periféricos externos do MNE, bem como acompanhar a negociação de tratados e acordos internacionais;
+e) Assegurar o exercício das funções desempenhadas pelo Protocolo do Estado, legalmente cometidas ao MNE;
 
-f) Coligir e publicar os documentos relativos à política externa portuguesa, de acordo com as orientações do ministro, bem como coordenar a organização e preservação do património e do arquivo histórico, promovendo boas práticas de gestão de documentos nos serviços e organismos do MNE e procedendo à recolha, tratamento, conservação e comunicação dos arquivos que deixem de ser de uso corrente por parte dos organismos produtores;
+f) Assegurar o apoio técnico-jurídico e contencioso aos serviços internos e aos serviços periféricos externos do MNE, bem como acompanhar a negociação de tratados e acordos internacionais;
 
-g) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização, o reforço da utilização das tecnologias de informação e comunicação e a política de qualidade, no âmbito do MNE, sem prejuízo das atribuições cometidas por lei a outros serviços, bem como assegurar a articulação com os organismos com atribuições interministeriais nestas áreas;
+g) Coligir e publicar os documentos relativos à política externa portuguesa, de acordo com as orientações do ministro, bem como coordenar a organização e preservação do património e do arquivo histórico, promovendo boas práticas de gestão de documentos nos serviços e organismos do MNE e procedendo à recolha, tratamento, conservação e comunicação dos arquivos que deixem de ser de uso corrente por parte dos organismos produtores;
 
-h) Programar e coordenar as medidas que promovam a formação ao longo da vida dos funcionários diplomáticos e do restante pessoal do MNE;
+h) Estudar, programar e coordenar a aplicação de medidas tendentes a promover, de forma permanente e sistemática, a inovação, a modernização, o reforço da utilização das tecnologias de informação e comunicação e a política de qualidade, no âmbito do MNE, sem prejuízo das atribuições cometidas por lei a outros serviços, bem como assegurar a articulação com os organismos com atribuições interministeriais nestas áreas;
 
-i) Promover uma política de informação e diplomacia pública, garantindo a produção de informação adequada, designadamente estatística, no quadro do sistema estatístico nacional, nas áreas de intervenção do MNE;
+i) Programar e coordenar as medidas que promovam a formação ao longo da vida dos funcionários diplomáticos e do restante pessoal do MNE;
 
-j) Gerir os contratos de prestação de serviços de suporte, não integrados em entidades públicas prestadoras de serviços partilhados;
+j) Promover uma política de informação e diplomacia pública, garantindo a produção de informação adequada, designadamente estatística, no quadro do sistema estatístico nacional, nas áreas de intervenção do MNE;
+
+k) Gerir os contratos de prestação de serviços de suporte, não integrados em entidades públicas prestadoras de serviços partilhados;
 
 l) Assegurar as funções de unidade ministerial de compras;
 
 m) Assegurar o normal funcionamento do MNE nas áreas que não sejam da competência de outros serviços.
 
-3 - Junto do secretário-geral, que a eles preside, funcionam o Conselho Diplomático e o Conselho de Directores-Gerais.
+3 - Junto do secretário-geral, que a eles preside, funcionam o Conselho Diplomático, o Conselho de Diretores-Gerais e o Conselho Coordenador Político-Diplomático.
 
 4 - A Secretaria-Geral integra os seguintes serviços, na dependência directa do secretário-geral:
 
@@ -51,3 +53,5 @@ c) No Departamento de Assuntos Jurídicos, por um director, cargo de direcção 
 d) No Instituto Diplomático, por um director, cargo de direcção superior de 2.º grau.
 
 6 - A SG é dirigida por um secretário-geral, coadjuvado por um secretário-geral-adjunto, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 3/2018 - Diário da República n.º 18/2018, Série I de 2018-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2018-114561766), em vigor a partir de 2018-01-26

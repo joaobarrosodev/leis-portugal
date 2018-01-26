@@ -32,7 +32,7 @@ n) Assegurar a coordenação com os outros departamentos, serviços ou entidades
 
 3 - Junto da DGPE funcionam:
 
-a) O Conselho Coordenador Político-Diplomático, com funções de coordenação dos serviços do MNE nos assuntos de natureza político-diplomática;
+a) (Revogada);
 
 b) A Comissão Interministerial de Política Externa, com funções de coordenação das intervenções dos restantes ministérios no âmbito das relações internacionais, visando a acção unitária e coerente do Estado Português na ordem internacional;
 
@@ -41,3 +41,5 @@ c) A Autoridade Nacional para a Convenção sobre a Proibição do Desenvolvimen
 d) A Autoridade Nacional para efeitos do Tratado de Proibição Total de Ensaios Nucleares.
 
 4 - A DGPE é dirigida por um director-geral, coadjuvado por três subdirectores-gerais, cargos de direcção superior de 1.º e 2.º graus, respectivamente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 3/2018 - Diário da República n.º 18/2018, Série I de 2018-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2018-114561766), em vigor a partir de 2018-01-26
