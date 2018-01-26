@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-02-12 | Portaria n.º 24-B/2016 |
 | 2016-12-17 | Portaria n.º 321/2016 |
 | 2017-09-15 | Portaria n.º 273/2017 |
+| 2018-01-26 | Declaração de Retificação n.º 7/2018 e mais 1 ato |
