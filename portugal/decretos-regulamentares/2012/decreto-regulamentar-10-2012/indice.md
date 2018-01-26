@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Conselho de Directores-Gerais](artigo-0007.md)
 
+[Artigo 7.º-A — Conselho Coordenador Político-Diplomático](artigo-0007-a.md)
+
 [Artigo 8.º — Protocolo do Estado](artigo-0008.md)
 
 [Artigo 9.º — Chefe do Protocolo do Estado](artigo-0009.md)
@@ -46,4 +48,6 @@
 
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
-[Anexo — Mapa de pessoal dirigente](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 19.º)](anexo/anexo.md)
