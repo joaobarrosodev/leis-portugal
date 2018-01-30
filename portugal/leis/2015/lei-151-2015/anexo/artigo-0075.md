@@ -8,17 +8,19 @@ b) A utilização de dotações no âmbito do programa integrado na missão de b
 
 c) A execução do orçamento consolidado dos serviços e entidades do setor das administrações públicas;
 
-d) As alterações orçamentais aprovadas pelo Governo;
+d) O volume e a evolução das cativações nos orçamentos das entidades que integram a administração direta e indireta do Estado, desagregados por ministério, por programa e por medida;
 
-e) As operações de gestão da dívida pública, o recurso ao crédito público e as condições específicas dos empréstimos públicos celebrados nos termos previstos na lei do Orçamento do Estado e na legislação relativa à emissão e gestão da dívida pública;
+e) As alterações orçamentais aprovadas pelo Governo;
 
-f) Os empréstimos concedidos e outras operações ativas de crédito realizadas nos termos previstos na lei do Orçamento do Estado;
+f) As operações de gestão da dívida pública, o recurso ao crédito público e as condições específicas dos empréstimos públicos celebrados nos termos previstos na lei do Orçamento do Estado e na legislação relativa à emissão e gestão da dívida pública;
 
-g) As garantias pessoais concedidas pelo Estado nos termos da lei do Orçamento do Estado e demais legislação aplicável, incluindo a relação nominal dos beneficiários dos avales e fianças concedidas pelo Estado, com explicitação individual dos respetivos valores, bem como do montante global em vigor;
+g) Os empréstimos concedidos e outras operações ativas de crédito realizadas nos termos previstos na lei do Orçamento do Estado;
 
-h) Os fluxos financeiros entre Portugal e a União Europeia.
+h) As garantias pessoais concedidas pelo Estado nos termos da lei do Orçamento do Estado e demais legislação aplicável, incluindo a relação nominal dos beneficiários dos avales e fianças concedidas pelo Estado, com explicitação individual dos respetivos valores, bem como do montante global em vigor;
 
-2 - Os elementos informativos a que se referem as alíneas a) e b) do número anterior são disponibilizados pelo Governo à Assembleia da República mensalmente, e os elementos referidos nas restantes alíneas do mesmo número são disponibilizados trimestralmente, devendo, em qualquer caso, o respetivo envio efetuar-se nos 60 dias seguintes ao período a que respeitam.
+i) Os fluxos financeiros entre Portugal e a União Europeia.
+
+2 - Os elementos informativos a que se referem as alíneas a), b) e d) do número anterior são disponibilizados pelo Governo à Assembleia da República mensalmente, e os elementos referidos nas restantes alíneas do mesmo número são disponibilizados trimestralmente, devendo, em qualquer caso, o respetivo envio efetuar-se nos 60 dias seguintes ao período a que respeitam.
 
 3 - O Tribunal de Contas envia à Assembleia da República os relatórios finais referentes ao exercício das suas competências de controlo orçamental.
 
@@ -31,3 +33,5 @@ a) Informações técnicas relacionadas com as respetivas funções de controlo 
 b) Relatórios intercalares e pareceres sobre os resultados do controlo da execução do Orçamento do Estado ao longo do ano;
 
 c) Quaisquer informações técnicas ou esclarecimentos necessários ao controlo da execução orçamental, à apreciação do Orçamento do Estado e do parecer sobre a Conta Geral do Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2018 - Diário da República n.º 20/2018, Série I de 2018-01-29](https://diariodarepublica.pt/dr/detalhe/lei/2-2018-114582931), em vigor a partir de 2018-01-30

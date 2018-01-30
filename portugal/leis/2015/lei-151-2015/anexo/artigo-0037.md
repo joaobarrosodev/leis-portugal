@@ -57,3 +57,7 @@ h) Transferências orçamentais para as autarquias locais e entidades intermunic
 i) Transferências orçamentais para entidades não integradas no setor da administração central;
 
 j) Benefícios tributários, estimativas de receitas cessantes, sua justificação económica e social e, bem assim, a identificação de medidas destinadas à cobertura da receita cessante que resulte da criação ou alargamento de quaisquer benefícios fiscais.
+
+k) Montantes das verbas sujeitas a cativação em cada programa orçamental, por classificação orgânica e funcional, discriminada por serviços integrados e serviços e fundos autónomos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2018 - Diário da República n.º 20/2018, Série I de 2018-01-29](https://diariodarepublica.pt/dr/detalhe/lei/2-2018-114582931), em vigor a partir de 2018-01-30
