@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-01-09 | Regulamento (CE) n.° 26/2004 da Comissão, de 30 de Dezembro de 2003 |
 | 2006-12-14 | REGULAMENTO (CE) N. o 1799/2006 |
 | 2014-07-19 | REGULAMENTO DE EXECUÇÃO (UE) N. o 741/2014 |
+| 2018-02-01 | leis-portugal (ato por identificar) |
