@@ -6,4 +6,6 @@
 
 3 - Quando, nas candidaturas plurianuais, o financiamento aprovado para o ano civil não seja integralmente executado, as verbas em causa transitam automaticamente para o ano civil seguinte.
 
-4 - Os capítulos seguintes podem prever disposições específicas em matéria de condições de alteração da operação, em função da natureza das tipologias de operações em causa.
+4 - Os capítulos seguintes podem prever disposições específicas em matéria de condições da alteração da operação, em função da natureza das tipologias em causa, nomeadamente no que se refere ao disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2015-03-31

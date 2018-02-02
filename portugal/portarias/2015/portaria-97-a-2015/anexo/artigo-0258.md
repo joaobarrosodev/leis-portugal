@@ -16,4 +16,6 @@ f) Aquisição e instalação de equipamentos para prestação de serviços de t
 
 g) Adaptação de equipamentos com vista à sua conversão em USF.
 
-2 - Nos POR Centro e Alentejo é elegível a aquisição de viaturas devidamente equipadas para garantir serviços de proximidade, nomeadamente unidades móveis de saúde, unidades móveis de intervenção precoce e unidades de emergência médica.
+2 - Nos POR Centro, Alentejo e Algarve é elegível a aquisição de viaturas devidamente equipadas para garantir serviços de proximidade, nomeadamente unidades móveis de saúde, unidades móveis de intervenção precoce e unidades de emergência médica.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2015-03-31

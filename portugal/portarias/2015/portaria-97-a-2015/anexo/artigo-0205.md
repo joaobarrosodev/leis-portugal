@@ -1,6 +1,6 @@
 ###### Artigo 205.º — Tipologia de operações
 
-O presente capítulo aplica-se às seguintes tipologias de operações:
+1 - O presente capítulo aplica-se às seguintes tipologias de operações:
 
 a) Contratos Locais de Desenvolvimento Social (CLDS), prevista nas PI 9i dos eixos prioritários 3 do PO ISE e 6 do POR Lisboa e do POR Algarve;
 
@@ -8,7 +8,7 @@ b) Programa Escolhas, prevista nas PI 9i dos eixos prioritários 3 do PO ISE e 6
 
 c) Bolsa especializada de voluntariado, prevista na PI 9i do eixo prioritário 3 do PO ISE;
 
-d) Capacitação institucional para os parceiros do Conselho Nacional para a Economia Social (CNES), prevista nas PI 9v do eixo prioritário 3 do PO ISE;
+d) Capacitação institucional para os parceiros do Conselho Nacional para a Economia Social (CNES), prevista na PI 9v do eixo prioritário 3 do PO ISE;
 
 e) Operações previstas na PI 9i dos eixos prioritários 7 do POR Norte, 5 do POR Centro e 6 do POR Lisboa, do POR Alentejo e do POR Algarve, que visem:
 
@@ -19,3 +19,7 @@ ii) Desenvolver iniciativas para a inovação e a experimentação social que fa
 iii) Reduzir a pobreza, a exclusão social e o desemprego em territórios urbanos problemáticos;
 
 iv) Fomentar abordagens locais inovadoras de desenvolvimento social e promover estratégias locais de inclusão ativa.
+
+2 - As operações previstas na alínea e) do número anterior são apresentadas pelas entidades beneficiárias, a título individual ou em parceria, nos termos do disposto no artigo 7.º do Regulamento Que Estabelece Normas Comuns sobre o Fundo Social Europeu, aprovado pela Portaria n.º 60-A/2015, de 2 de março, alterado pelas Portarias n.os 242/2015, de 13 de agosto, 122/2016, de 4 de maio, e 129/2017, de 5 de abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2015-03-31

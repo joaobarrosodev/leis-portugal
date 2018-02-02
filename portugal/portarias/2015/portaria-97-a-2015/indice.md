@@ -30,6 +30,8 @@
 
 [Artigo 12.º — Modalidades e procedimentos para apresentação, análise e decisão dos pedidos de pagamento](anexo/artigo-0012.md)
 
+[Artigo 12.º-A — Início da operação](anexo/artigo-0012-a.md)
+
 [Artigo 13.º — Condições de alteração da operação](anexo/artigo-0013.md)
 
 [Artigo 14.º — Suspensão de pagamentos](anexo/artigo-0014.md)
@@ -230,7 +232,9 @@
 
 [Artigo 93.º — Beneficiários](anexo/artigo-0093.md)
 
-#### Secção III — Formação modular para desempregados de longa duração
+#### Secção III — Formação modular para desempregados mais afastados do (re)ingresso no mercado de trabalho
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2015-03-31
 
 [Artigo 94.º — Objetivos](anexo/artigo-0094.md)
 
@@ -309,6 +313,8 @@
 [Artigo 124.º — Grupo-alvo](anexo/artigo-0124.md)
 
 [Artigo 125.º — Beneficiários](anexo/artigo-0125.md)
+
+[Artigo 125.º-A — Modalidades e procedimentos de apresentação de candidaturas](anexo/artigo-0125-a.md)
 
 #### Secção XI — Formação e sensibilização para um voluntariado de continuidade
 
@@ -394,6 +400,8 @@
 
 [Artigo 158.º — Beneficiários](anexo/artigo-0158.md)
 
+[Artigo 158.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0158-a.md)
+
 #### Secção IV — Projeto de mediadores municipais interculturais
 
 [Artigo 159.º — Objetivos](anexo/artigo-0159.md)
@@ -401,6 +409,8 @@
 [Artigo 160.º — Ações elegíveis](anexo/artigo-0160.md)
 
 [Artigo 161.º — Beneficiários](anexo/artigo-0161.md)
+
+[Artigo 161.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0161-a.md)
 
 [Secção V](anexo/seccao-v.md)
 
@@ -410,6 +420,8 @@
 
 [Artigo 164.º — Beneficiários](anexo/artigo-0164.md)
 
+[Artigo 164.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0164-a.md)
+
 [Secção VI](anexo/seccao-vi.md)
 
 [Artigo 165.º — Objetivos](anexo/artigo-0165.md)
@@ -417,6 +429,8 @@
 [Artigo 166.º — Ações elegíveis](anexo/artigo-0166.md)
 
 [Artigo 167.º — Beneficiários](anexo/artigo-0167.md)
+
+[Artigo 167.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0167-a.md)
 
 ### Capítulo VI — Serviços e respostas
 
@@ -431,6 +445,8 @@
 [Artigo 171.º — Área geográfica de aplicação](anexo/artigo-0171.md)
 
 [Artigo 172.º — Forma, montantes e limites dos apoios](anexo/artigo-0172.md)
+
+[Artigo 172.º-A — Revisão de candidaturas plurianuais](anexo/artigo-0172-a.md)
 
 [Artigo 173.º — Indicadores de resultado](anexo/artigo-0173.md)
 
@@ -465,6 +481,8 @@
 [Artigo 184.º — Ações elegíveis](anexo/artigo-0184.md)
 
 [Artigo 185.º — Beneficiários](anexo/artigo-0185.md)
+
+[Artigo 185.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0185-a.md)
 
 #### Secção VI — Cuidados especializados
 

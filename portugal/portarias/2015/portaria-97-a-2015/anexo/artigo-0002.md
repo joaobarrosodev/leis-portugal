@@ -6,7 +6,7 @@ a) «Áreas carenciadas», as áreas delimitadas pelas autoridades urbanas no pl
 
 b) «Autoridade Urbana», município com o qual a autoridade de gestão contrata a responsabilidade pela execução de um plano estratégico de desenvolvimento urbano sustentável;
 
-c) «Desempregado de Longa Duração», o trabalhador sem emprego, disponível para o trabalho e à procura de emprego há 12 meses ou mais, contando este prazo a partir da data de inscrição nos centros de emprego;
+c) (Revogada);
 
 d) «Desenvolvimento Local de Base Comunitária (DLBC)», a abordagem territorial apoiada por um, ou mais, fundo europeu estrutural e de investimento, que financia a execução das estratégias de desenvolvimento local, elaboradas e promovidas pelas comunidades locais, através de Grupos de Ação Local maioritariamente compostos por representantes dos interesses socioeconómicos locais privados e que incidem em territórios homogéneos e limitados;
 
@@ -43,3 +43,5 @@ s) «Microempresas», as empresas que empregam menos de 10 pessoas e cujo volume
 t) «Micro, pequenas e médias empresas», as empresas que empregam menos de 250 pessoas e cujo volume de negócios anual não excede 50 milhões de euros ou cujo balanço total anual não excede 43 milhões de euros, nos termos da Recomendação da Comissão n.º 2003/361/CE, de 6 de maio;
 
 u) «Pequenas empresas», as empresas que empregam menos de 50 pessoas e cujo volume de negócios anual ou balanço total anual não excede 10 milhões de euros, nos termos da Recomendação da Comissão n.º 2003/361/CE, de 6 de maio.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2018-02-02

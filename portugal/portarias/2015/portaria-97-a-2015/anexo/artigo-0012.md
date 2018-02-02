@@ -14,6 +14,6 @@ c) Comunicação do início ou reinício da operação.
 
 4 - No caso de candidaturas plurianuais, o beneficiário fica obrigado a submeter eletronicamente, no portal do Portugal 2020 até 31 de março de cada ano, a informação anual da execução física e financeira, reportada a 31 de dezembro do ano anterior, ao abrigo do disposto na alínea b) do n.º 7 do artigo 25.º do Decreto-Lei n.º 159/2014, de 27 de outubro.
 
-5 - Os pagamentos, nos casos em que seja adotada a modalidade de custos simplificados, são efetuados em função da atividade comprovada e registada à data de referência do reembolso em causa, de acordo com as normas de aplicação previstas na regulamentação própria ou nos avisos para apresentação de candidaturas.
+5 -(Revogado).
 
-> Nota: [Artigo 3.º, Portaria n.º 163/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/163-2020-136990470) A alteração introduzida ao n.º 2 do artigo 12.º produz efeitos relativamente às operações que se encontram ainda em curso.
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2015-03-31
