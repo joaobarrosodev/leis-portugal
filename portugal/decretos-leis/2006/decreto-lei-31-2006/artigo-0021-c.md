@@ -4,8 +4,10 @@
 
 2 - Todos os distribuidores e operadores retalhistas de GPL engarrafado são obrigados a realizar a receção e troca de garrafas vazias de GPL, independentemente da marca, através de mecanismos de armazenamento e transporte que assegurem o tratamento não discriminatório dos consumidores e dos distribuidores e que não envolvam o pagamento de encargos adicionais para o consumidor e de acordo com princípios de racionalidade económica, eficiência operacional e segurança.
 
-3 - Compete à ENMC, E.P.E., regulamentar os mecanismos previstos no número anterior, após consulta ao Conselho Nacional para os Combustíveis e à Autoridade da Concorrência, com vista a evitar o tratamento discriminatório de distribuidores e consumidores.
+3 - (Revogado).
 
 4 - A comercialização de gás engarrafado pode ser feita em unidades de aferição de peso, nos termos a regulamentar por portaria do membro do Governo responsável pela área da energia, sob proposta da ENMC, E.P.E..
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 5/2018 - Diário da República n.º 24/2018, Série I de 2018-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2018-114627386), em vigor a partir de 2018-02-03
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20
