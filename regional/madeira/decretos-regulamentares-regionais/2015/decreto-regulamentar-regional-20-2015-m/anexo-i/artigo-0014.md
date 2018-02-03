@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Gabinete da Unidade de Gestão e Planeamento da SRE
 
-1 - O GUG tem por missão o tratamento integral e centralizado de todas as matérias contabilísticas, orçamentais, financeiras e patrimoniais dos serviços simples, integrados, serviços e fundos autónomos e entidades que integram o universo das administrações públicas em contas nacionais e a articulação direta entre os diversos departamentos e a Secretaria Regional das Finanças e da Administração Pública no âmbito das matérias de controlo orçamental e financeiro; garantir uma gestão previsional fiável e sustentada, assente na realização de estudos, visando contribuir para a tomada de decisão, nomeadamente, no âmbito das políticas educativas, de juventude e do desporto.
+1 - O GUG tem por missão o tratamento integral e centralizado de todas as matérias contabilísticas, orçamentais, financeiras e patrimoniais dos serviços simples, integrados, serviços e fundos autónomos e entidades que integram o universo das administrações públicas em contas nacionais e a articulação direta entre os diversos departamentos e a Vice-presidência do Governo (VP) no âmbito das matérias de controlo orçamental e financeiro; garantir uma gestão previsional fiável e sustentada, assente na realização de estudos, visando contribuir para a tomada de decisão, nomeadamente, no âmbito das políticas educativas, de juventude, do desporto, dos assuntos parlamentares, das comunidades madeirenses e imigração, da administração da justiça e da comunicação social.
 
 2 - São atribuições do GUG, nomeadamente:
 
@@ -10,7 +10,7 @@ b) Elaborar, difundir e apoiar a criação de instrumentos de recolha de dados, 
 
 c) Providenciar o apoio financeiro aos estabelecimentos de ensino particular e cooperativo, às instituições particulares de solidariedade social na área da educação e às escolas profissionais privadas;
 
-d) Proceder ao reporte orçamental e financeiro à Secretaria Regional das Finanças e da Administração Pública;
+d) Proceder ao reporte orçamental e financeiro à VP;
 
 e) Controlar a execução e a regularidade da execução orçamental, dos serviços tutelados pelos respetivos departamentos do Governo Regional;
 
@@ -41,3 +41,5 @@ q) Exercer as demais atribuições que lhe forem cometidas por lei ou determinad
 3 - O GUG é dirigido por um diretor equiparado, para todos efeitos legais, a subdiretor regional.
 
 4 - O diretor poderá, nos termos da lei, delegar as competências que julgar convenientes no pessoal afeto ao GUG.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2018/M - Diário da República n.º 24/2018, Série I de 2018-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2018-114627387), em vigor a partir de 2018-02-03

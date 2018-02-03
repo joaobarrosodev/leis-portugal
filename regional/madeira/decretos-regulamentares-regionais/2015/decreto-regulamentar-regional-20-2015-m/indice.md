@@ -62,6 +62,8 @@
 
 [Artigo 19.º — Direção Regional de Juventude e Desporto](anexo-i/artigo-0019.md)
 
+[Artigo 19.º-A — Direção Regional da Administração da Justiça](anexo-i/artigo-0019-a.md)
+
 ##### Subsecção III — Inspeção Regional de Educação
 
 [Artigo 20.º — Missão e atribuições](anexo-i/artigo-0020.md)
@@ -84,7 +86,7 @@
 
 [Artigo 28.º — Sistema Centralizado de Gestão](anexo-i/artigo-0028.md)
 
-[Artigo 29.º — Carreira de coordenador](anexo-i/artigo-0029.md)
+[Artigo 29.º — Carreiras subsistentes](anexo-i/artigo-0029.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
@@ -104,4 +106,4 @@
 
 [Anexo II — Cargos de direção superior da administração indireta](anexo-ii/anexo.md)
 
-[Anexo III](anexo-iii/anexo.md)
+[Anexo III — Dotação de lugares dos dirigentes intermédios dos serviços dependentes do Gabinete do Secretário Regional e da IRE](anexo-iii/anexo.md)

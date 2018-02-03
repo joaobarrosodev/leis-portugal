@@ -1,6 +1,6 @@
 ###### Artigo 28.º — Sistema Centralizado de Gestão
 
-1 - Para assegurar uma gestão mais eficiente e eficaz dos recursos humanos na SRE é adotado o sistema centralizado de gestão estabelecido no artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M, de 12 de janeiro, com a redação dada pelo Decreto Legislativo Regional n.º 9/2010/M, de 4 de junho, relativamente a todos os trabalhadores com relação jurídica por tempo indeterminado, de todas as carreiras e categorias dos serviços da sua administração direta.
+1 - Para assegurar uma gestão mais eficiente e eficaz dos recursos humanos na SRE é adotado o sistema centralizado de gestão estabelecido no artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M, de 12 de janeiro, alterado pelos pelo Decretos Legislativos Regionais n.os 9/2010/M, de 4 de junho, e 26/2012/M, de 3 de setembro, relativamente a todos os trabalhadores com relação jurídica por tempo indeterminado, de todas as carreiras e categorias dos serviços da sua administração direta, com exceção da DRAJ.
 
 2 - O sistema centralizado de gestão consiste na concentração na SRE dos trabalhadores referidos no número anterior, através de lista nominativa, e sua posterior afetação aos órgãos e serviços da sua administração direta, de acordo com as necessidades verificadas, por despacho do Secretário Regional.
 
@@ -15,3 +15,5 @@
 7 - A lista nominativa referida no n.º 2 será atualizada de acordo como disposto no n.º 12 do artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M, de 12 de janeiro, com a redação dada pelo Decreto Legislativo Regional n.º 9/2010/M, de 4 de junho e alterado pelo Decreto Legislativo Regional n.º 26/2012/M, de 3 de setembro, bem como sempre que haja saída definitiva de trabalhadores abrangidos no regime centralizado da SRE, procedendo-se neste caso à eliminação destes da referida lista.
 
 8 - Em tudo aquilo que o presente diploma seja omisso relativamente ao sistema centralizado de gestão adotado pela SRE aplica-se o disposto no artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M, de 12 de janeiro, com a redação dada pelo Decreto Legislativo Regional n.º 9/2010/M, de 4 de junho e alterado pelo n.º 26/2012/M, de 3 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2018/M - Diário da República n.º 24/2018, Série I de 2018-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2018-114627387), em vigor a partir de 2018-02-03

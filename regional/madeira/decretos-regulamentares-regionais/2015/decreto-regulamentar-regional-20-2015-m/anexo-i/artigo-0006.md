@@ -12,6 +12,10 @@ d) Direção Regional de Inovação e Gestão (DRIG);
 
 e) Direção Regional da Juventude e Desporto (DRJD);
 
-f) Inspeção Regional de Educação (IRE).
+f) Direção Regional da Administração da Justiça (DRAJ);
 
-2 - A natureza, atribuições e orgânica de cada um dos organismos e serviços previstos nas alíneas b), c), d), e e) do número anterior constarão de decreto regulamentar regional.
+g) Inspeção Regional de Educação (IRE).
+
+2 - A natureza, atribuições e orgânica de cada um dos organismos e serviços previstos nas alíneas b) a f) do número anterior constarão de decreto regulamentar regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2018/M - Diário da República n.º 24/2018, Série I de 2018-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2018-114627387), em vigor a partir de 2018-02-03
