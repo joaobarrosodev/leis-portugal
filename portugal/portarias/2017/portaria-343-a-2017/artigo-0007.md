@@ -10,4 +10,6 @@
 
 5 - A garantia a que se refere o n.º 1 do artigo 71.º da Lei n.º 69/2017, de 11 de agosto, reveste a forma de contrato e é concedida imediatamente após a verificação dos requisitos aplicáveis.
 
-6 - A garantia a que se refere o n.º 2 do artigo 71.º da Lei n.º 69/2017, de 11 de agosto, reveste a forma de despacho do membro do Governo responsável pela área das finanças e é concedida 365 dias após a data da concessão da garantia referida no número anterior.
+6 - A garantia a que se refere o n.º 2 do artigo 71.º da Lei n.º 69/2017, de 11 de agosto, reveste a forma de despacho do membro do Governo responsável pela área das finanças e é concedida até 365 dias após a data do início da oferta de subscrição, até ao montante previsto na alínea b) do n.º 1 do artigo 4.º.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 38-A/2018 - Diário da República n.º 21/2018, 1º Suplemento, Série I de 2018-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/38-a-2018-114602439), em vigor a partir de 2018-02-04, produz efeitos a partir de 2018-01-31
