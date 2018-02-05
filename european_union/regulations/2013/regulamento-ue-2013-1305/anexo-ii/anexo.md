@@ -9,7 +9,7 @@
 | 17.º, n.º 3 | Investimentos em ativos físicos |  | Setor agrícola |
 | 50 % | Do montante dos investimentos elegíveis em regiões menos desenvolvidas e em todas as regiões cujo PIB *per capita* no período de 2007-2013 tenha sido inferior a 75 % da média da UE-25 no período de referência, mas seja superior a 75 % da média do PIB da UE-27; |  |  |
 | 75 % | Do montante dos investimentos elegíveis nas regiões ultraperiféricas |  |  |
-| 75 % | Do montante dos investimentos elegíveis na Croácia para a execução da Diretiva 91/676/CEE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0014) no prazo máximo de quatro anos a partir da data de adesão, nos termos do artigo 3.º, n.º 2, e do artigo 5.º, n.º 1, dessa diretiva |  |  |
+| 75 % | Do montante dos investimentos elegíveis na Croácia para a execução da Diretiva 91/676/CEE do Conselho [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0014) no prazo máximo de quatro anos a partir da data de adesão, nos termos do artigo 3.º, n.º 2, e do artigo 5.º, n.º 1, dessa diretiva |  |  |
 | 75 % | Do montante dos investimentos elegíveis nas ilhas menores do mar Egeu |  |  |
 | 40 % | [**►M7**](http://publications.europa.eu/resource/celex/32017R2393) Do montante dos investimentos elegíveis noutras regiões As taxas acima indicadas podem ser aumentadas em 20 pontos percentuais adicionais, desde que o máximo do apoio combinado não exceda 90 %, para: — Jovens agricultores por um período máximo de cinco anos a contar da data da instalação, conforme definida no programa de desenvolvimento rural, ou para a conclusão das ações definidas no plano de atividades a que se refere o artigo 19.º, n.º 4;**◄** — Investimentos coletivos e projetos integrados, incluindo os ligados a uma fusão das organizações de produtores; — Zonas sujeitas a condicionantes naturais e outras condicionantes específicas, referidas no artigo 32.º; — Operações apoiadas no quadro da PEI; — Investimentos ligados a operações ao abrigo dos artigos 28.º e 29.º |  |  |
 |  | Transformação e comercialização de produtos enumerados no Anexo I do TFUE |  |  |
@@ -31,21 +31,21 @@
 | 40 % | Do montante dos investimentos elegíveis noutras regiões |  |  |
 | 27.º, n.º 4 | Criação de agrupamentos e organizações de produtores | 10 % | Em percentagem da produção comercializada nos primeiros cinco anos após o reconhecimento. O apoio é degressivo. |
 | 100 000 | Montante máximo anual em todos os casos |  |  |
-| 28.º, n.º 8 | Agroambiente e clima | 600 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas anuais |
-| 900 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas perenes especializadas |  |  |
-| 450 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por ha e por ano para outras utilizações das terras |  |  |
-| 200 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por cabeça normal (CN) e por ano para a criação de raças locais ameaçadas de abandono |  |  |
-| 29.º, n.º 5 | Agricultura biológica | 600 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas anuais |
-| 900 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas perenes especializadas |  |  |
-| 450 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por ha e por ano para outras utilizações das terras |  |  |
-| 30.º, n.º 7 | Pagamentos a título da Natura 2000 e da Diretiva-Quadro da Água | 500 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Máximo por ha e por ano durante o período inicial não superior a cinco anos |
-| 200 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Máximo por ha e por ano |  |  |
-| 50 [(^2^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0016) | Mínimo por ha e por ano para os pagamentos a título da Diretiva-Quadro da Água |  |  |
+| 28.º, n.º 8 | Agroambiente e clima | 600 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas anuais |
+| 900 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas perenes especializadas |  |  |
+| 450 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por ha e por ano para outras utilizações das terras |  |  |
+| 200 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por cabeça normal (CN) e por ano para a criação de raças locais ameaçadas de abandono |  |  |
+| 29.º, n.º 5 | Agricultura biológica | 600 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas anuais |
+| 900 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por ha e por ano para as culturas perenes especializadas |  |  |
+| 450 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por ha e por ano para outras utilizações das terras |  |  |
+| 30.º, n.º 7 | Pagamentos a título da Natura 2000 e da Diretiva-Quadro da Água | 500 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Máximo por ha e por ano durante o período inicial não superior a cinco anos |
+| 200 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Máximo por ha e por ano |  |  |
+| 50 [(^2^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0016) | Mínimo por ha e por ano para os pagamentos a título da Diretiva-Quadro da Água |  |  |
 | 31.º, n.º 3 | Pagamentos a favor de zonas sujeitas a condicionantes naturais ou a outras condicionantes específicas | 25 | Mínimo por ha e por ano para a média da superfície da exploração do beneficiário que recebe o apoio |
-| 250 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Máximo por ha e por ano |  |  |
-| 450 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Máximo por ha e por ano em zonas de montanha, na aceção do artigo 32.º, n.º 2 |  |  |
+| 250 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Máximo por ha e por ano |  |  |
+| 450 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Máximo por ha e por ano em zonas de montanha, na aceção do artigo 32.º, n.º 2 |  |  |
 | 33.º, n.º 3 | Bem-estar dos animais | 500 | Por CN |
-| 34.º, n.º 3 | Serviços silvoambientais e climáticos, conservação das florestas | 200 [(^1^)](http://publications.europa.eu/resource/cellar/f3839824-25af-484f-a730-64841ad98659.0015.02/DOC_1#E0015) | Por ha e por ano |
+| 34.º, n.º 3 | Serviços silvoambientais e climáticos, conservação das florestas | 200 [(^1^)](http://publications.europa.eu/resource/cellar/f0eeec83-d5a3-4b6f-be42-11d22f89672c.0015.02/DOC_1#E0015) | Por ha e por ano |
 | [▼M7](http://publications.europa.eu/resource/celex/32017R2393) |  |  |  |
 | 37.º, n.º 5 | Seguro de colheitas, animais e plantas | 70 % | Do prémio do seguro a pagar |
 | 38.º, n.º 5 | Fundos mutualistas para fenómenos climáticos adversos, doenças dos animais e das plantas, pragas e incidentes ambientais | 70 % | Dos custos elegíveis |

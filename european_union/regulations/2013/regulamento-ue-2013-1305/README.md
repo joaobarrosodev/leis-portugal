@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-05-23 | REGULAMENTO DELEGADO (UE) 2015/791 e mais 1 ato |
 | 2017-05-20 | REGULAMENTO (UE) 2017/825 |
 | 2018-01-01 | REGULAMENTO (UE) 2017/2393 |
+| 2018-02-05 | REGULAMENTO DELEGADO (UE) 2018/162 |
