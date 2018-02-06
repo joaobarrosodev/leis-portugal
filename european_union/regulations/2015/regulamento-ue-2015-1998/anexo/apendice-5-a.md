@@ -1,4 +1,4 @@
-#### BAGAGEM DE PORÃO
+#### APÊNDICE 5-A
 
 No que respeita à bagagem de porão, os países terceiros enumerados a seguir, bem como os outros países e territórios aos quais, em conformidade com o artigo 355.º do Tratado sobre o Funcionamento da União Europeia, não é aplicável o título VI da parte III do Tratado, foram reconhecidos por aplicarem normas de segurança equivalentes às normas de base comuns em matéria de segurança da aviação civil:
 
@@ -8,13 +8,15 @@ No que respeita à bagagem de porão, os países terceiros enumerados a seguir, 
 
 **Gronelândia (aeroporto de Kangerlussuaq)**
 
-**Guernesey**
+**Guernsey**
 
 **Ilha de Man**
 
 **Jersey**
 
 **Montenegro**
+
+**República de Singapura (aeroporto de Changi)**
 
 **Estados Unidos da América**
 

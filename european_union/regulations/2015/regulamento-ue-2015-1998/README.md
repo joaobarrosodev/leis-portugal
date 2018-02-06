@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-11-14 | Regulamento de Execução (UE) 2015/1998 da Comissão, de 5 de novembro de 2015 |
 | 2016-02-29 | REGULAMENTO DE EXECUÇÃO (UE) 2015/2426 |
 | 2017-06-07 | REGULAMENTO DE EXECUÇÃO (UE) 2017/815 e mais 1 ato |
+| 2018-02-06 | REGULAMENTO DE EXECUÇÃO (UE) 2018/55 |

@@ -1,6 +1,6 @@
 #### APÊNDICE 6-A
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#E0005)) relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#E0005)) relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e com os respetivos atos de execução,
 
 Declaro que,
 

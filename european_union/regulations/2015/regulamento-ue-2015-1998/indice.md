@@ -84,9 +84,7 @@
 
 [APÊNDICE 3-A](anexo/apendice-3-a.md)
 
-#### APÊNDICE 3-B
-
-[SEGURANÇA DAS AERONAVES](anexo/seguranca-das-aeronaves.md)
+[APÊNDICE 3-B](anexo/apendice-3-b.md)
 
 ### 4. PASSAGEIROS E BAGAGEM DE CABINA
 
@@ -108,9 +106,7 @@
 
 [APÊNDICE 4-A](anexo/apendice-4-a.md)
 
-#### APÊNDICE 4-B
-
-[PASSAGEIROS E BAGAGEM DE CABINA](anexo/passageiros-e-bagagem-de-cabina.md)
+[APÊNDICE 4-B](anexo/apendice-4-b.md)
 
 [APÊNDICE 4-C](anexo/apendice-4-c.md)
 
@@ -132,9 +128,7 @@
 
 [5.4. ARTIGOS PROIBIDOS](anexo/5-4-artigos-proibidos.md)
 
-#### APÊNDICE 5-A
-
-[BAGAGEM DE PORÃO](anexo/bagagem-de-porao.md)
+[APÊNDICE 5-A](anexo/apendice-5-a.md)
 
 [APÊNDICE 5-B](anexo/apendice-5-b.md)
 
@@ -408,46 +402,46 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0001)) Regulamento (CE) n.º 272/2009 da Comissão, de 2 de abril de 2009, que complementa as normas de base comuns para a proteção da aviação civil definidas no anexo ao Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho (JO L 91 de 3.4.2009, p. 7).
+> ([^1^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0001)) Regulamento (CE) n.º 272/2009 da Comissão, de 2 de abril de 2009, que complementa as normas de base comuns para a proteção da aviação civil definidas no anexo ao Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho (JO L 91 de 3.4.2009, p. 7).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0002)) Decisão de Execução C(2015) 8005 final da Comissão, que estabelece as medidas de execução das normas de base comuns sobre a segurança da aviação, contém as informações a que se refere o artigo 18.º, alínea a), do Regulamento (CE) n.º 300/2008 e revoga a Decisão (2010) 774 de 13 de abril de 2010.
+> ([^2^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0002)) Decisão de Execução C(2015) 8005 final da Comissão, que estabelece as medidas de execução das normas de base comuns sobre a segurança da aviação, contém as informações a que se refere o artigo 18.º, alínea a), do Regulamento (CE) n.º 300/2008 e revoga a Decisão (2010) 774 de 13 de abril de 2010.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0003)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0003)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 748/2009 da Comissão, de 5 de agosto de 2009, relativo à lista de operadores de aeronaves que realizaram uma das atividades de aviação enumeradas no anexo I da Diretiva 2003/87/CE em ou após 1 de janeiro de 2006, inclusive, com indicação do Estado-Membro responsável em relação a cada operador de aeronave (JO L 219 de 22.8.2009, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0004)) Regulamento (CE) n.º 748/2009 da Comissão, de 5 de agosto de 2009, relativo à lista de operadores de aeronaves que realizaram uma das atividades de aviação enumeradas no anexo I da Diretiva 2003/87/CE em ou após 1 de janeiro de 2006, inclusive, com indicação do Estado-Membro responsável em relação a cada operador de aeronave (JO L 219 de 22.8.2009, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0005)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
+> ([^5^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0005)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0006)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
+> ([^6^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0006)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0007)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0008)) Os Estados-Membros da União: Alemanha, Áustria, Bélgica, Bulgária, Chipre, Croácia, Dinamarca, Eslováquia, Eslovénia, Espanha, Estónia, Finlândia, França, Grécia, Hungria, Irlanda, Itália, Letónia, Lituânia, Luxemburgo, Malta, Países Baixos, Polónia, Portugal, Reino Unido, República Checa, Roménia e Suécia.
+> ([^8^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0008)) Os Estados-Membros da União: Alemanha, Áustria, Bélgica, Bulgária, Chipre, Croácia, Dinamarca, Eslováquia, Eslovénia, Espanha, Estónia, Finlândia, França, Grécia, Hungria, Irlanda, Itália, Letónia, Lituânia, Luxemburgo, Malta, Países Baixos, Polónia, Portugal, Reino Unido, República Checa, Roménia e Suécia.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0009)) A carga aérea, o correio aéreo ou as aeronaves com destino à UE ou ao EEE constantes da presente lista de controlo de validação são equivalentes à carga aérea, ao correio aéreo ou às aeronaves com destino à União e à Islândia, à Noruega e à Suíça.
+> ([^9^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0009)) A carga aérea, o correio aéreo ou as aeronaves com destino à UE ou ao EEE constantes da presente lista de controlo de validação são equivalentes à carga aérea, ao correio aéreo ou às aeronaves com destino à União e à Islândia, à Noruega e à Suíça.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0010)) Os Estados-Membros da União: Alemanha, Áustria, Bélgica, Bulgária, Chipre, Croácia, Dinamarca, Eslováquia, Eslovénia, Espanha, Estónia, Finlândia, França, Grécia, Hungria, Irlanda, Itália, Letónia, Lituânia, Luxemburgo, Malta, Países Baixos, Polónia, Portugal, Reino Unido, República Checa, Roménia e Suécia.
+> ([^10^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0010)) Os Estados-Membros da União: Alemanha, Áustria, Bélgica, Bulgária, Chipre, Croácia, Dinamarca, Eslováquia, Eslovénia, Espanha, Estónia, Finlândia, França, Grécia, Hungria, Irlanda, Itália, Letónia, Lituânia, Luxemburgo, Malta, Países Baixos, Polónia, Portugal, Reino Unido, República Checa, Roménia e Suécia.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0011)) A carga aérea, o correio aéreo ou as aeronaves com destino à UE ou ao EEE constantes da presente lista de controlo de validação são equivalentes à carga aérea, ao correio aéreo ou às aeronaves com destino à União e à Islândia, à Noruega e à Suíça.
+> ([^11^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0011)) A carga aérea, o correio aéreo ou as aeronaves com destino à UE ou ao EEE constantes da presente lista de controlo de validação são equivalentes à carga aérea, ao correio aéreo ou às aeronaves com destino à União e à Islândia, à Noruega e à Suíça.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0012)) Os Estados-Membros da União: Alemanha, Áustria, Bélgica, Bulgária, Chipre, Croácia, Dinamarca, Eslováquia, Eslovénia, Espanha, Estónia, Finlândia, França, Grécia, Hungria, Irlanda, Itália, Letónia, Lituânia, Luxemburgo, Malta, Países Baixos, Polónia, Portugal, Reino Unido, República Checa, Roménia e Suécia.
+> ([^12^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0012)) Os Estados-Membros da União: Alemanha, Áustria, Bélgica, Bulgária, Chipre, Croácia, Dinamarca, Eslováquia, Eslovénia, Espanha, Estónia, Finlândia, França, Grécia, Hungria, Irlanda, Itália, Letónia, Lituânia, Luxemburgo, Malta, Países Baixos, Polónia, Portugal, Reino Unido, República Checa, Roménia e Suécia.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0013)) A carga aérea ou o correio aéreo ou as aeronaves com destino à UE ou ao EEE e constantes da presente lista de controlo de validação são equivalentes à carga aérea ou ao correio aéreo ou às aeronaves com destino à UE e à Islândia, à Noruega e à Suíça.
+> ([^13^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0013)) A carga aérea ou o correio aéreo ou as aeronaves com destino à UE ou ao EEE e constantes da presente lista de controlo de validação são equivalentes à carga aérea ou ao correio aéreo ou às aeronaves com destino à UE e à Islândia, à Noruega e à Suíça.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0014)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
+> ([^14^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0014)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0015)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
+> ([^15^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0015)) Regulamento (CEE) n.º 2454/93 da Comissão, de 2 de julho de 1993, que fixa determinadas disposições de aplicação do Regulamento (CEE) n.º 2913/92 do Conselho que estabelece o Código Aduaneiro Comunitário (JO L 253 de 11.10.1993, p. 1).
 
-> ([^16^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0016)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
+> ([^16^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0016)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0017)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
+> ([^17^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0017)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0018)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
+> ([^18^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0018)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
 
-> ([^19^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0019)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
+> ([^19^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0019)) Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho, de 11 de março de 2008, relativo ao estabelecimento de regras comuns no domínio da segurança da aviação civil e que revoga o Regulamento (CE) n.º 2320/2002 (JO L 97 de 9.4.2008, p. 72).
 
-> ([^20^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0020)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
+> ([^20^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0020)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
 
-> ([^21^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0021)) Recomendação 1999/519/CE do Conselho, de 12 de julho de 1999, relativa à limitação da exposição da população aos campos eletromagnéticos (0 Hz-300 GHz) (JO L 199 de 30.7.1999, p. 59).
+> ([^21^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0021)) Recomendação 1999/519/CE do Conselho, de 12 de julho de 1999, relativa à limitação da exposição da população aos campos eletromagnéticos (0 Hz-300 GHz) (JO L 199 de 30.7.1999, p. 59).
 
-> ([^22^](http://publications.europa.eu/resource/cellar/79409a00-e738-4791-950a-d7c2ded435e1.0015.02/DOC_1#src.E0022)) Diretiva 2013/35/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às prescrições mínimas de segurança e saúde em matéria de exposição dos trabalhadores aos riscos devidos aos agentes físicos (campos eletromagnéticos) (20.ª diretiva especial na aceção do artigo 16.º, n.º 1, da Diretiva 89/391/CEE) e que revoga a Diretiva 2004/40/CE (JO L 179 de 29.6.2013, p. 1).
+> ([^22^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#src.E0022)) Diretiva 2013/35/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às prescrições mínimas de segurança e saúde em matéria de exposição dos trabalhadores aos riscos devidos aos agentes físicos (campos eletromagnéticos) (20.ª diretiva especial na aceção do artigo 16.º, n.º 1, da Diretiva 89/391/CEE) e que revoga a Diretiva 2004/40/CE (JO L 179 de 29.6.2013, p. 1).
