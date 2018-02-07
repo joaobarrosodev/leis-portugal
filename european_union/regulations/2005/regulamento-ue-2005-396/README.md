@@ -40,3 +40,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-10 | REGULAMENTO (UE) 2016/1785 e mais 8 atos |
 | 2017-08-23 | REGULAMENTO (UE) 2017/170 e mais 2 atos |
 | 2017-11-03 | REGULAMENTO (UE) 2017/627 DA COMISSÃO de 3 de abril de 2017 e mais 2 atos |
+| 2018-02-07 | REGULAMENTO (UE) 2017/978 DA COMISSÃO de 9 de junho de 2017 e mais 5 atos |

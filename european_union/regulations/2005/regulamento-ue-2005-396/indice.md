@@ -194,8 +194,6 @@
 
 > Clofentezina — códigos 0500000 e 1000000: soma de todos os compostos que contenham a fracção 2-clorobenzoílo, expressa em clofentezina
 
-> (+): Dimetoate — código 0140020: O limite máximo de resíduos foi definido temporariamente na pendência da conclusão da revisão ao abrigo do artigo 12.º, n.º 2
-
 > (+): Fenamifos — código 0233010: O limite máximo de resíduos foi definido temporariamente na pendência da conclusão da revisão ao abrigo do artigo 12.º, n.º 2
 
 > Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. Metabolito 490M9 = ácido 2-[2-(4-hidroxi-2-metilfenoximetil)fenil]-2-metoxi-iminoacético
@@ -203,8 +201,6 @@
 > Lambda-cialotrina - código 1000000 exceto 1040000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
 
 > Milbemectina — código 0500000: milbemectina
-
-> Tiabendazol — código 1000000: soma do tiabendazol e do 5-hidroxitiabendazol
 
 > Tiofanato-metilo — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime
 
