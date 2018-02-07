@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-03-29 | Regulamento (CE) n.° 273/2008 da Comissão, de 5 de Março de 2008 |
+| 2018-02-07 | leis-portugal (ato por identificar) |
