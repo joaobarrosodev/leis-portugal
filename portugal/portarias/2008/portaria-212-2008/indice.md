@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — REGULAMENTO DE GESTÃO DO FUNDO DE CERTIFICADOS DE REFORMA
 
 [Artigo 1.º — Denominação do fundo e objectivos](anexo-i/artigo-0001.md)

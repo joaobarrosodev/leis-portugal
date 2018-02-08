@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-02-29 | Portaria n.º 212/2008 |
+| 2018-02-08 | Portaria n.º 44/2018 |
