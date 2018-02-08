@@ -3,6 +3,6 @@
 | Código ISO | Estado-Membro | Regiões |
 | --- | --- | --- |
 | ES | Espanha | Todas as regiões |
-| IT | Itália | Região de Friul-Venécia Juliana Região do Veneto Região da Lombardia |
+| IT | Itália | Região de Emília-Romanha Região de Friul-Venécia Juliana Região da Lombardia Região de Veneto |
 | LT | Lituânia | Todas as regiões |
 | PL | Polónia | Voivodato dolnośląskie: todos os powiaty; Voivodato kujawsko-pomorskie: todos os powiaty; Voivodato lubelskie: todos os powiaty; Voivodato lubuskie: todos os powiaty; Voivodato łódzkie: todos os powiaty; Voivodato małopolskie: todos os powiaty; Voivodato mazowieckie: todos os powiaty; Voivodato opolskie: todos os powiaty; Voivodato podkarpackie: todos os powiaty; Voivodato podlaskie, os seguintes powiaty: grajewski, kolneński, łomżyński, Łomża, wysokomazowiecki, zambrowski; Voivodato pomorskie: todos os powiaty; Voivodato śląskie: todos os powiaty; Voivodato świętokrzyskie: todos os powiaty; Voivodato warmińsko-mazurskie: todos os powiaty; Voivodato wielkopolskie: todos os powiaty; Voivodato zachodniopomorskie: todos os powiaty. |
