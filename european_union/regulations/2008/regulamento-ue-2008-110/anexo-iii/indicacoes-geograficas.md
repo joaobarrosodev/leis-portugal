@@ -14,7 +14,7 @@
 | *Ron de Guatemala* | Guatemala |  |
 | 2. Whisky/Whiskey |  |  |
 |  | *Scotch Whisky* | Reino Unido (Escócia) |
-| *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0022) | Irlanda |  |
+| *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0013) | Irlanda |  |
 | *Whisky breton/Whisky de Bretagne* | França |  |
 | *Whisky alsacien/Whisky d'Alsace* | França |  |
 | 3. Aguardentes de cereais |  |  |
@@ -145,7 +145,7 @@
 | *Hrvatska loza* | Croácia |  |
 | *Hrvatska stara šljivovica* | Croácia |  |
 | *Slavonska šljivovica* | Croácia |  |
-| *Pisco* [(^2^)](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0023) | Peru |  |
+| *Pisco* [(^2^)](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0014) | Peru |  |
 | 10. Aguardentes de sidra e de perada |  |  |
 |  | *Calvados* | França |
 | *Calvados Pays d'Auge* | França |  |
@@ -155,7 +155,7 @@
 | *Eau-de-vie de poiré de Normandie* | França |  |
 | *Eau-de-vie de cidre du Maine* | França |  |
 | *Aguardiente de sidra de Asturias* | Espanha |  |
-| *Somerset Cider Brandy* [(^3^)](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0024) | Reino Unido |  |
+| *Somerset Cider Brandy* [(^3^)](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0015) | Reino Unido |  |
 | 15. Vodka |  |  |
 |  | *Svensk Vodka/Swedish Vodka* | Suécia |
 | *Suomalainen Vodka/Finsk Vodka/Vodka of Finland* | Finlândia |  |
@@ -204,15 +204,15 @@
 | *Slovenska travarica* | Eslovénia |  |
 | 31. Vodka Aromatizado |  |  |
 |  | Vodka à base de ervas da planície da Podláquia do Norte aromatizado com extrato de «erva de bisonte»*/Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy żubrowej* | Polónia |
-| *Polska Wódka/Polish Vodka* [(^4^)](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0025) | Polónia |  |
-| *Originali lietuviška degtinė/Original Lithuanian vodka* [(^4^)](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0025) | Lituânia |  |
+| *Polska Wódka/Polish Vodka* [(^4^)](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0016) | Polónia |  |
+| *Originali lietuviška degtinė/Original Lithuanian vodka* [(^4^)](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0016) | Lituânia |  |
 | 32. Licor |  |  |
 |  | *Berliner Kümmel* | Alemanha |
 | *Hamburger Kümmel* | Alemanha |  |
 | *Münchener Kümmel* | Alemanha |  |
 | *Chiemseer Klosterlikör* | Alemanha |  |
 | *Bayerischer Kräuterlikör* | Alemanha |  |
-| *Irish Cream* [(^5^)](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0026) | Irlanda |  |
+| *Irish Cream* [(^5^)](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0017) | Irlanda |  |
 | *Palo de Mallorca* | Espanha |  |
 | *Mirto di Sardegna* | Itália |  |
 | *Liquore di limone di Sorrento* | Itália |  |

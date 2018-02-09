@@ -10,6 +10,6 @@ iii) Adição de extractos destilados naturais de plantas anisadas;
 
 b) O título alcoométrico volúmico mínimo das bebidas espirituosas anisadas é de 15 %;
 
-c) Na elaboração das bebidas espirituosas anisadas só podem ser utilizados substâncias e [**►M1**](http://publications.europa.eu/resource/celex/32008R1334) preparações**◄** aromatizantes naturais, tal como definidos no artigo 1.º, n.º 2, alínea b), subalínea i), e alínea c), da Directiva 88/388/CEE;
+c) Na elaboração das bebidas espirituosas anisadas só podem ser utilizadas substâncias e [**►M1**](http://publications.europa.eu/resource/celex/32008R1334) preparações**◄** aromatizantes naturais, tal como definidas no artigo 1.º, n.º 2, alínea b), subalínea i), e alínea c), da Directiva 88/388/CEE;
 
 d) Podem ser adicionados outros extractos vegetais ou sementes aromáticas, desde que seja garantida a predominância do sabor do anis.

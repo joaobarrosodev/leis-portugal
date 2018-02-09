@@ -30,13 +30,13 @@ viii) Furfural: não detectável.
 
 3) *Edulcoração*
 
-a) Açúcar semibranco, açúcar branco, açúcar branco extra, dextrose, frutose, xarope de glucose, açúcar líquido, açúcar líquido invertido e xarope de açúcar invertido, tal como definidos na Directiva 2001/111/CE do Conselho, de 20 de Dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana ([^17^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0017));
+a) Açúcar semibranco, açúcar branco, açúcar branco extra, dextrose, frutose, xarope de glucose, açúcar líquido, açúcar líquido invertido e xarope de açúcar invertido, tal como definidos na Directiva 2001/111/CE do Conselho, de 20 de Dezembro de 2001, relativa a determinados açúcares destinados à alimentação humana ([^8^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0008));
 
 b) Mosto de uva concentrado e rectificado, mosto de uva concentrado, mosto de uva fresco;
 
 c) Açúcar caramelizado, obtido exclusivamente por aquecimento controlado da sacarose, sem adição de bases, ácidos minerais ou qualquer outro aditivo químico;
 
-d) Mel, tal como definido na Directiva 2001/110/CE do Conselho, de 20 de Dezembro de 2001, relativa ao mel ([^18^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#E0018));
+d) Mel, tal como definido na Directiva 2001/110/CE do Conselho, de 20 de Dezembro de 2001, relativa ao mel ([^9^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#E0009));
 
 e) Xarope de alfarroba;
 

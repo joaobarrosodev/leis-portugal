@@ -4,4 +4,4 @@ a) Entende-se por *anis* destilado o *anis* que contém álcool destilado com as
 
 b) O título alcoométrico volúmico mínimo do *anis* destilado é de 35 %;
 
-c) Na elaboração do *anis* destilado só podem ser utilizados substâncias e [**►M1**](http://publications.europa.eu/resource/celex/32008R1334) preparações**◄** aromatizantes naturais, tal como definidos no artigo 1.º, n.º 2, alínea b), subalínea i), e alínea c), da Directiva 88/388/CEE.
+c) Na elaboração do *anis* destilado só podem ser utilizadas substâncias e [**►M1**](http://publications.europa.eu/resource/celex/32008R1334) preparações**◄** aromatizantes naturais, tal como definidas no artigo 1.º, n.º 2, alínea b), subalínea i), e alínea c), da Directiva 88/388/CEE.

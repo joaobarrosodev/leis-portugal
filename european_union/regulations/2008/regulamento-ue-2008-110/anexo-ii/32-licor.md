@@ -54,7 +54,7 @@ ii) Licores de plantas:
 
 — vulnerária;
 
-d) Quando é utilizado álcool etílico de origem agrícola para reproduzir métodos de produção bem estabelecidos, podem ser utilizados os seguintes termos compostos na apresentação de licores produzidos na Comunidade:
+d) Quando é utilizado álcool etílico de origem agrícola para reproduzir métodos de produção bem estabelecidos, podem ser utilizadas os seguintes termos compostos na apresentação de licores produzidos na Comunidade:
 
 — *prune brandy*,
 

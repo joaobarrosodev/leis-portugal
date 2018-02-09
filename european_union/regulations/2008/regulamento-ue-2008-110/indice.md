@@ -106,7 +106,7 @@
 
 [9. Aguardente de frutos](anexo-ii/9-aguardente-de-frutos.md)
 
-[10. Aguardente de sidra e aguardente de perada](anexo-ii/10-aguardente-de-sidra-e-aguardente-de-perada.md)
+[10. Aguardente de sidra, aguardente de perada e aguardente de sidra e de perada](anexo-ii/10-aguardente-de-sidra-aguardente-de-perada-e-aguardente-de.md)
 
 [11. Aguardente de mel](anexo-ii/11-aguardente-de-mel.md)
 
@@ -190,44 +190,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0001)) JO C 324 de 30.12.2006, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0001)) JO L 354 de 31.12.2008, p. 34.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 19 de Junho de 2007 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 17 de Dezembro de 2007.
+> ([^2^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0002)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191 de 28.5.2004, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 do Conselho.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0003)) JO L 160 de 12.6.1989, p. 1. Regulamento com a última redacção que lhe foi dada pelo Acto de Adesão de 2005.
+> ([^3^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0003)) JO L 40 de 11.2.1989, p. 1. Directiva alterada pela Decisão 92/10/CEE do Conselho (JO L 6 de 11.1.1992, p. 35).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0004)) JO L 105 de 25.4.1990, p. 9. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2140/98 (JO L 270 de 7.10.1998, p. 9).
+> ([^4^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0004)) JO L 11 de 14.1.1994, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1891/2006 (JO L 386 de 29.12.2006, p. 14).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0005)) JO L 109 de 6.5.2000, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2007/68/CE da Comissão (JO L 310 de 28.11.2007, p. 11).
+> ([^5^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0005)) Regulamento (CEE) n.º 2009/92 da Comissão, de 20 de Julho de 1992, que determina os métodos de análise comunitários do álcool etílico de origem agrícola utilizado na elaboração das bebidas espirituosas, dos vinhos aromatizados, das bebidas espirituosas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (JO L 203 de 21.7.1992, p. 10).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0006)) JO L 184 de 15.7.1988, p. 61. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0006)) Regulamento (CE) n.º 1267/94 da Comissão, de 1 de Junho de 1994, que aplica os acordos entre a União Europeia e países terceiros relativos ao reconhecimento mútuo de determinadas bebidas espirituosas (JO L 138 de 2.6.1994, p. 7). Regulamento alterado pelo Regulamento (CE) n.º 1434/97 (JO L 196 de 24.7.1997, p. 56).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0007)) JO L 336 de 23.12.1994, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0007)) Regulamento (CE) n.º 2870/2000 da Comissão, de 19 de Dezembro de 2000, que estabelece métodos de análise comunitários de referência aplicáveis no sector das bebidas espirituosas (JO L 333 de 29.12.2000, p. 20). Regulamento alterado pelo Regulamento (CE) n.º 2091/2002 (JO L 322 de 27.11.2002, p. 11).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0008)) JO L 93 de 31.3.2006, p. 12. Regulamento alterado pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0008)) JO L 10 de 12.1.2002, p. 53.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^9^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0009)) JO L 10 de 12.1.2002, p. 47.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0010)) JO L 354 de 31.12.2008, p. 34.
+> ([^10^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0010)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0011)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191 de 28.5.2004, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 do Conselho.
+> ([^11^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0011)) JO L 330 de 5.12.1998, p. 32. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0012)) JO L 40 de 11.2.1989, p. 1. Directiva alterada pela Decisão 92/10/CEE do Conselho (JO L 6 de 11.1.1992, p. 35).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0013)) JO L 11 de 14.1.1994, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1891/2006 (JO L 386 de 29.12.2006, p. 14).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0014)) Regulamento (CEE) n.º 2009/92 da Comissão, de 20 de Julho de 1992, que determina os métodos de análise comunitários do álcool etílico de origem agrícola utilizado na elaboração das bebidas espirituosas, dos vinhos aromatizados, das bebidas espirituosas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (JO L 203 de 21.7.1992, p. 10).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0015)) Regulamento (CE) n.º 1267/94 da Comissão, de 1 de Junho de 1994, que aplica os acordos entre a União Europeia e países terceiros relativos ao reconhecimento mútuo de determinadas bebidas espirituosas (JO L 138 de 2.6.1994, p. 7). Regulamento alterado pelo Regulamento (CE) n.º 1434/97 (JO L 196 de 24.7.1997, p. 56).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0016)) Regulamento (CE) n.º 2870/2000 da Comissão, de 19 de Dezembro de 2000, que estabelece métodos de análise comunitários de referência aplicáveis no sector das bebidas espirituosas (JO L 333 de 29.12.2000, p. 20). Regulamento alterado pelo Regulamento (CE) n.º 2091/2002 (JO L 322 de 27.11.2002, p. 11).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0017)) JO L 10 de 12.1.2002, p. 53.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0018)) JO L 10 de 12.1.2002, p. 47.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0019)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0020)) JO L 330 de 5.12.1998, p. 32. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/caa94e32-57bc-4280-a228-b908b21f0228.0015.02/DOC_1#src.E0021)) JO L 237 de 10.9.1994, p. 13. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
+> ([^12^](http://publications.europa.eu/resource/cellar/631f8945-3065-4450-9848-a6c9d0d2cef0.0015.02/DOC_1#src.E0012)) JO L 237 de 10.9.1994, p. 13. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.

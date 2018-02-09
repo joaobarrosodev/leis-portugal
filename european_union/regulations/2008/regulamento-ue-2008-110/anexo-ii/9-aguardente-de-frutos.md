@@ -54,7 +54,7 @@ d) A aguardente de frutos não pode ser objecto de adição de álcool tal como 
 
 e) A aguardente de frutos não pode ser aromatizada;
 
-f) A denominação de venda da aguardente de frutos deve ser «aguardente de» seguida do nome do fruto, da baga ou do legume como, por exemplo, aguardente de cereja ou *kirsch*, aguardente de ameixa ou slivovitz, aguardente de mirabela, de pêssego, de maçã, de pêra, de alperce, de figo, de citrinos, de uva ou de outro fruto.
+f) A denominação de venda de uma aguardente de frutos deve ser «aguardente de» seguida do nome do fruto, da baga ou do legume como, por exemplo, aguardente de cereja ou *kirsch*, aguardente de ameixa ou *slivovitz*, aguardente de mirabela, de pêssego, de maçã, de pera, de alperce, de figo, de citrinos, de uva ou de outro fruto. No caso das línguas checa, croata, eslovena, eslovaca, grega, polaca e romena, a denominação de venda pode ser expressa pelo nome do fruto completado por um sufixo.
 
 — mirabela [*Prunus domestica* L. subsp. *syriaca* (Borkh.) Janch. ex Mansf.],
 
