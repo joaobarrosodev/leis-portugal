@@ -1,15 +1,5 @@
-###### Artigo 11.º — Direitos dos membros do conselho municipal de juventude
+###### Artigo 11.º — Organização interna
 
-1 - Os membros do conselho municipal de juventude identificados nas alíneas d) a h) do artigo 4.º têm o direito de:
+No âmbito da sua organização interna, compete ao conselho municipal de juventude aprovar o seu regulamento interno, o seu plano e o relatório de atividades, bem como constituir comissões eventuais para missões temporárias.
 
-a) Intervir nas reuniões do plenário;
-
-b) Participar nas votações de todas as matérias submetidas à apreciação do conselho municipal de juventude;
-
-c) Nomear o representante do município no Conselho de Juventude da Madeira, não podendo este já ter representatividade naquele órgão consultivo;
-
-d) Propor a adopção de recomendações pelo conselho municipal de juventude;
-
-e) Solicitar e obter acesso à informação e documentação necessária ao exercício do seu mandato junto dos órgãos e serviços das autarquias locais, bem como das respectivas entidades empresariais municipais.
-
-2 - Os restantes membros do conselho municipal de juventude apenas gozam dos direitos identificados nas alíneas a), d) e e) do número anterior.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2018/M - Diário da República n.º 28/2018, Série I de 2018-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2018-114655028), em vigor a partir de 2018-02-09

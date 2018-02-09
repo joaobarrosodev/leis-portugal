@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Participantes externos
 
-Por deliberação do conselho municipal de juventude, podem ser convidados a participar nas suas reuniões, sem direito de voto, pessoas de reconhecido mérito, outros titulares de órgãos da autarquia, representantes das entidades referidas no número anterior que não disponham do estatuto de observador permanente ou representantes de outras entidades públicas ou privadas cuja presença seja considerada útil para os trabalhos.
+(Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2018/M - Diário da República n.º 28/2018, Série I de 2018-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2018-114655028), em vigor a partir de 2018-02-09

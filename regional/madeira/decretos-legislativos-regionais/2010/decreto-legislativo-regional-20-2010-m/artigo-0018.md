@@ -1,7 +1,5 @@
-###### Artigo 18.º — Regime transitório
+###### Artigo 18.º — Comissões eventuais
 
-1 - As regras de funcionamento dos conselhos municipais de juventude existentes à data de entrada em vigor do presente decreto legislativo regional devem ser adaptadas no prazo de seis meses a contar da data de publicação.
+Para a preparação dos pareceres a submeter à apreciação do plenário do conselho municipal de juventude e para a apreciação de questões pontuais, pode o conselho municipal de juventude deliberar a constituição de comissões eventuais de duração limitada.
 
-2 - Os municípios que à data de entrada em vigor da presente lei não se encontrem dotados de um conselho municipal de juventude devem proceder à sua instituição, nos termos do presente decreto legislativo regional, no prazo de seis meses a contar da data de entrada em vigor da presente lei.
-
-3 - As entidades representadas nos conselhos municipais de juventude devem proceder à designação dos seus representantes, previstos no artigo 4.º do presente decreto legislativo regional, no prazo de 30 dias após a instituição ou adaptação dos conselhos municipais de juventude, consoante o caso.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2018/M - Diário da República n.º 28/2018, Série I de 2018-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2018-114655028), em vigor a partir de 2018-02-09

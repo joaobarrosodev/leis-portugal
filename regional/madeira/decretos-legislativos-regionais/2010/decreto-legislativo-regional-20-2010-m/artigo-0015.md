@@ -1,11 +1,9 @@
-###### Artigo 15.º — Comissão permanente
+###### Artigo 15.º — Funcionamento
 
-1 - Compete à comissão permanente do conselho municipal de juventude:
+1 - O conselho municipal de juventude pode reunir em plenário e em secções especializadas permanentes.
 
-a) Coordenar as iniciativas do conselho e organizar as suas actividades externas;
+2 - O conselho municipal de juventude pode consagrar no seu regulamento interno a constituição de uma comissão permanente que assegure o seu funcionamento entre reuniões do plenário.
 
-b) Assegurar o funcionamento e a representação do conselho entre as reuniões do plenário.
+3 - O conselho municipal de juventude pode, ainda, deliberar sobre a constituição de comissões eventuais de duração temporária.
 
-2 - O número de membros da comissão permanente bem como as regras de funcionamento são fixados no regulamento do conselho municipal de juventude.
-
-3 - O presidente da comissão permanente e os demais membros são eleitos pelo plenário do conselho municipal de juventude.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2018/M - Diário da República n.º 28/2018, Série I de 2018-02-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2018-114655028), em vigor a partir de 2018-02-09
