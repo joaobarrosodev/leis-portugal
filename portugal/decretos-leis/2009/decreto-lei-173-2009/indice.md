@@ -114,7 +114,7 @@
 
 [Artigo 42.º — Engarrafamento e rotulagem](anexo-i/artigo-0042.md)
 
-[Artigo 43.º — Símbolos e selos de garantia](anexo-i/artigo-0043.md)
+[Artigo 43.º — Selos de garantia](anexo-i/artigo-0043.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 3.º do estatuto)](anexo-i-2/anexo.md)
 
