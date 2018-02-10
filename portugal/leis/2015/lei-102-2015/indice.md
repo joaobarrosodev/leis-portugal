@@ -30,11 +30,15 @@
 
 ### Capítulo III — Condições do financiamento colaborativo
 
+#### Secção I — Financiamento colaborativo de donativo ou recompensa
+
 [Artigo 12.º — Titularidade e registo](artigo-0012.md)
 
 [Artigo 13.º — Características da oferta](artigo-0013.md)
 
 [Artigo 14.º — Informações quanto à oferta](artigo-0014.md)
+
+#### Secção II — Financiamento colaborativo de capital ou empréstimo
 
 [Artigo 15.º — Titularidade e registo](artigo-0015.md)
 
@@ -50,12 +54,14 @@
 
 [Artigo 21.º — Regime para o financiamento de capital ou por empréstimo](artigo-0021.md)
 
-[Artigo 22.º — Regime sancionatório](artigo-0022.md)
-
 ### Capítulo IV — Disposições finais e transitórias
+
+[Artigo 22.º — Regime sancionatório](artigo-0022.md)
 
 [Artigo 23.º — Regulamentação](artigo-0023.md)
 
 [Artigo 24.º — Salvaguarda de situações constituídas](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)
