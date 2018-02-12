@@ -1832,19 +1832,10 @@
 | E 962 | Sal de aspartame-acessulfame | 1 000 | (11)b (49) (50) | Unicamente hóstias e obreias (*essoblaten*) |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
 | E 969 | Advantame | 10 |  | Unicamente hóstias e obreias |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 950 | Acessulfame K | 1 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
-| E 951 | Aspartame | 1 700 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 600 | (51) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 170 | (52) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
-| E 955 | Sucralose | 700 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
-| E 959 | Neo-hesperidina DC | 150 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
-| E 961 | Neotame | 55 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
-| E 962 | Sal de aspartame-acessulfame | 1 000 | (11)a (49) (50) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial**◄** |  |
+| [▼M75](http://publications.europa.eu/resource/celex/32018R0097) ————— |  |  |  |  |  |
 | [▼M14](http://publications.europa.eu/resource/celex/32012R1049) |  |  |  |  |  |
 | E 964 | Xarope de poliglicitol | 300 000 |  | Unicamente produtos com [**►C8**](http://publications.europa.eu/resource/celex/32012R1049R%2802%29) valor energético reduzido**◄** ou sem adição de açúcar Período de aplicação: a partir de 29 de novembro de 2012 |  |
-| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
-| E 969 | Advantame | 17 |  | Unicamente produtos de padaria e pastelaria fina destinados a uma alimentação especial |  |
+| [▼M75](http://publications.europa.eu/resource/celex/32018R0097) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -1919,8 +1910,8 @@
 | E 331 | Citratos de sódio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | E 332 | Citratos de potássio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
 | E 333 | Citratos de cálcio | *quantum satis* |  | Unicamente *gehakt*, preparados pré-embalados de carne fresca picada e preparados de carne aos quais foram adicionados outros ingredientes que não aditivos ou sal |  |
-| [▼M69](http://publications.europa.eu/resource/celex/32017R0871) |  |  |  |  |  |
-| E 338-452 | Ácido fosfórico — fosfatos — di-, tri- e polifosfatos | 5 000 | (1) (4) | Unicamente *breakfast sausages*: neste produto, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo ao produto o seu aspeto típico; fiambre cinzento salgado de Natal finlandês, *burger meat* com um teor mínimo de 4 % de vegetais e/ou de cereais misturados com a carne, *Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk*, *ahjupraad, Bílá klobása, Vinná klobása, Sváteční klobása* e *Syrová klobása* |  |
+| [▼M74](http://publications.europa.eu/resource/celex/32018R0074) |  |  |  |  |  |
+| E 338-452 | Ácido fosfórico — fosfatos — di-, tri- e polifosfatos | 5 000 | (1) (4) | Unicamente *breakfast sausages*: neste produto, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo ao produto o seu aspeto típico; fiambre cinzento salgado de Natal finlandês, *burger meat* com um teor mínimo de 4 % de vegetais e/ou de cereais misturados com a carne, *Kasseler, Bräte, Surfleisch, toorvorst, šašlõkk*, *ahjupraad, Bílá klobása, Vinná klobása, Sváteční klobása*, *Syrová klobása* e espetadas verticais giratórias congeladas de carne de carneiro, borrego, vitela e/ou vaca tratada com tempero líquido, ou de carne de aves de capoeira tratada com ou sem tempero líquido, utilizada isoladamente e/ou combinada, bem como em fatias e/ou picada, e destinada a ser assada por um operador de uma empresa do setor alimentar e depois consumida pelo consumidor final |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 401 | Alginato de sódio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap,* *gyros* e *souvlaki* |  |
 | E 402 | Alginato de potássio | *quantum satis* |  | Unicamente preparados em que foram injetados ingredientes; preparados de carne compostos de partes de carne tratadas de forma diferente — picadas, fatiadas ou transformadas — e que foram combinadas. Exceto *bifteki, soutzoukaki, kebap, gyros* e *souvlaki* |  |

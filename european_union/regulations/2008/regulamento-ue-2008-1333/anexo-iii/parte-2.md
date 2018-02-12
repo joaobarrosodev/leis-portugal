@@ -7,7 +7,7 @@
 | E 210 | Ácido benzóico |  |  |
 | E 211 | Benzoato de sódio |  |  |
 | E 212 | Benzoato de potássio |  |  |
-| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/55e56c5e-37e8-4498-b5cb-8b8e04a0d3aa.0015.02/DOC_1#E0039) |
+| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#E0039) |
 | E 320 | Butil-hidroxianisole (BHA) | 20 mg/kg, estremes ou em combinação (expresso em relação à matéria gorda) na preparação; 0,4 mg/kg no produto final (estremes ou em combinação) | Emulsionantes que contenham ácidos gordos |
 | E 321 | Butil-hidroxitolueno (BHT) |  |  |
 | E 338 | Ácido fosfórico | 40 000 mg/kg, estremes ou em combinação, na preparação (expresso em P2O5) | Preparações do corante E 163 antocianinas |
