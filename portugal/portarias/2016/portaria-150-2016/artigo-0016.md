@@ -6,7 +6,7 @@ a) Executar as operações nos termos e condições aprovados;
 
 b) Cumprir a legislação e normas obrigatórias relacionadas com a natureza do investimento;
 
-c) Cumprir os normativos legais em matéria de contratação pública relativamente à execução dos investimentos, quando aplicável;
+c) Adotar comportamentos que respeitem os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços, e cumprir os normativos legais em matéria de contratação pública relativamente à execução dos investimentos, quando aplicável;
 
 d) Proceder à publicitação dos apoios que lhes forem atribuídos, nos termos da legislação comunitária aplicável e das orientações técnicas do PDR 2020;
 
@@ -29,3 +29,5 @@ l) Possuir uma situação económica e financeira equilibrada, com uma autonomia
 m) Conservar os documentos relativos à realização da operação, sob a forma de documentos originais ou de cópias autenticadas, em suporte digital, quando legalmente admissível, ou em papel, durante o prazo de três anos, a contar da data do encerramento ou da aceitação da Comissão Europeia sobre a declaração de encerramento do PDR 2020, consoante a fase em que o encerramento da operação tenha sido incluída, ou pelo prazo fixado na legislação nacional aplicável ou na legislação específica em matéria de auxílios de Estado, se estas fixarem prazo superior;
 
 n) Dispor de um processo relativo à operação, preferencialmente em suporte digital, com toda a documentação relacionada com a mesma devidamente organizada, incluindo o suporte de um sistema de contabilidade para todas as transações referentes à operação.
+
+> Alterado pelo/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
