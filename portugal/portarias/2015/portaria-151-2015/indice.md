@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor e produção de efeitos](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Incumprimentos de compromissos dos apoios «Pagamento Natura» da ação n.º 7.3](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)
