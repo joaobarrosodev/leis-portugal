@@ -1670,6 +1670,8 @@ Notas técnicas
 
 ML10 - "Veículo aéreo não tripulado" ("UAV") - Qualquer "aeronave" capaz de iniciar um voo e de manter um voo e uma navegação controlados sem presença humana a bordo.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2018-114682826), em vigor a partir de 2018-02-13
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2017 - Diário da República n.º 112/2017, Série I de 2017-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2017-107495703), em vigor a partir de 2017-06-10
 
 > Alterado pelo/a Anexo do/a [Decreto-Lei n.º 78/2016 - Diário da República n.º 225/2016, Série I de 2016-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2016-75784267), em vigor a partir de 2010-11-24
