@@ -24,6 +24,10 @@ j) Assegurar diretamente ou através de outra entidade pública ou privada, a ge
 
 k) Proceder, caso não esteja instalado, à instalação de contadores de medição de consumo de água até à data da conclusão física da operação.
 
+l) Adotar comportamentos que respeitem os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços.
+
 2 - No caso de operações previstas na alínea a) do n.º 5 do artigo 6.º, os beneficiários devem ainda atingir, após a conclusão física da operação, uma redução efetiva do consumo de água mínima de 50 % relativamente à poupança potencial de água referida na mesma alínea, a verificar no prazo de cinco anos.
 
 3 - Quando a candidatura respeite apenas a estudos a que se refere o n.º 2 do artigo 6.º, os beneficiários devem cumprir as obrigações previstas nas alíneas a), c) a g) e i).
+
+> Alterado pelo/a Artigo 25.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
