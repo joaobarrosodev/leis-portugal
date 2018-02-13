@@ -10,6 +10,8 @@
 
 5 - A omissão ou prestação de falsas informações para efeitos da aplicação do artigo 10.º e n.º 2 do artigo 12.º da presente portaria determina a exclusão da candidatura ou a anulação administrativa da decisão de aprovação e respetiva devolução da totalidade dos apoios recebidos.
 
-6 - O incumprimento, à data da apresentação do último pedido de pagamento, de qualquer dos critérios de seleção nas condições definidas no aviso de abertura do concurso, determina a redução de 20 % da ajuda atribuída por cada critério não cumprido.
+6 - O incumprimento, à data da apresentação do último pedido de pagamento, de um ou mais dos critérios de seleção contratualmente fixados como condicionantes de verificação obrigatória, determina a redução dos pagamentos efetuados ou a pagar em 25 %, incluindo a perda de majoração associada, quando aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 301-B/2016 - Diário da República n.º 230/2016, 1º Suplemento, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-b-2016-105283971), em vigor a partir de 2016-12-01

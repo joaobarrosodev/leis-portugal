@@ -22,8 +22,12 @@ i) Garantir que todos os pagamentos e recebimentos referentes à operação são
 
 j) Manter a situação relativa aos critérios de seleção nas condições definidas no aviso de abertura.
 
+k) Adotar comportamentos que respeitem os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços.
+
 2 - Os beneficiários do apoio à ação 3.2, «Investimento na exploração agrícola», devem ainda manter o registo da respetiva exploração no Sistema de Identificação Parcelar, até à data da conclusão da operação.
 
 3 - Os beneficiários do apoio à ação 3.3, «Investimento na transformação e comercialização», devem ainda possuir uma situação económica e financeira equilibrada, com uma autonomia financeira (AF) pós-projeto igual ou superior a 20 %, aferida no momento do último pagamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 301-B/2016 - Diário da República n.º 230/2016, 1º Suplemento, Série I de 2016-11-30](https://diariodarepublica.pt/dr/detalhe/portaria/301-b-2016-105283971), em vigor a partir de 2016-12-01
