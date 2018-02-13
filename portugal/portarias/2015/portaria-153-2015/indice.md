@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor e produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Incumprimentos de compromissos da ação n.º 7.1, «Agricultura biológica»](anexo-i/anexo.md)
 
 [Anexo II — Incumprimentos de compromissos da ação n.º 7.2, «Produção integrada»](anexo-ii/anexo.md)
