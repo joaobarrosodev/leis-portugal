@@ -14,7 +14,9 @@ b) Pelo assistente, se o procedimento não depender de acusação particular, re
 
 5 - O despacho de abertura de instrução é notificado ao Ministério Público, ao assistente, ao arguido e ao seu defensor.
 
-6 - É aplicável o disposto no n.º 13 do artigo 113.º
+6 - É aplicável o disposto no n.º 14 do artigo 113.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2018 - Diário da República n.º 20/2018, Série I de 2018-01-29](https://diariodarepublica.pt/dr/detalhe/lei/1-2018-114582930), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 

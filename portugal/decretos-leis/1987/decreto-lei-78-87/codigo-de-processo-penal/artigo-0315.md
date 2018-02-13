@@ -1,12 +1,14 @@
 ###### Artigo 315.º — (Contestação e rol de testemunhas)
 
-1 - O arguido, em 20 dias a contar da notificação do despacho que designa dia para a audiência, apresenta, querendo, a contestação, acompanhada do rol de testemunhas. É aplicável o disposto no n.º 13 do artigo 113.º
+1 - O arguido, em 20 dias a contar da notificação do despacho que designa dia para a audiência, apresenta, querendo, a contestação, acompanhada do rol de testemunhas. É aplicável o disposto no n.º 14 do artigo 113.º
 
 2 - A contestação não está sujeita a formalidades especiais.
 
 3 - Juntamente com o rol de testemunhas, o arguido indica os peritos e consultores técnicos que devem ser notificados para a audiência.
 
 4 - Ao rol de testemunhas é aplicável o disposto na alínea d) do n.º 3 e nos n.os 7 e 8 do artigo 283.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 1/2018 - Diário da República n.º 20/2018, Série I de 2018-01-29](https://diariodarepublica.pt/dr/detalhe/lei/1-2018-114582930), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 27/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/27-2015-66970760), em vigor a partir de 2015-05-14
 
