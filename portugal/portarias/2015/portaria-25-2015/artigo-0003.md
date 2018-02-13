@@ -4,7 +4,7 @@ Para efeitos de aplicação da presente portaria, e para além das definições 
 
 a) «Aconselhamento agrícola», a consultadoria agrícola efetuada por entidade reconhecida para o efeito no âmbito do sistema de aconselhamento agrícola previsto na Portaria n.º 353/2008, de 8 de maio;
 
-b) «Agricultor ativo», a pessoa singular ou coletiva, de natureza pública ou privada, que exerça atividade agrícola e que receba um montante de pagamentos diretos não superior a 5.000 (euro) ou que, recebendo mais de 5.000 (euro), não exerça as atividades previstas no n.º 2 do artigo 9.º do Regulamento (UE) n.º 1307/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013;
+b) 'Agricultor ativo', a pessoa singular ou coletiva, de natureza pública ou privada, que exerça atividade agrícola, não sendo aplicáveis as disposições previstas nos n.os 2, 3 e 3-A do artigo 9.º do Regulamento (UE) n.º 1307/2013, na redação dada pelo Regulamento (UE) 2017/2393, do Parlamento e do Conselho, de 13 de dezembro de 2017.
 
 c) «Animais em pastoreio», os animais, do próprio ou de outrem, que apascentam as superfícies forrageiras e que não estão confinados a um espaço físico de forma permanente;
 
@@ -47,6 +47,8 @@ u) «Superfície forrageira», as subparcelas destinadas à alimentação animal
 v) 'Superfície forrageira elegível', as subparcelas destinadas à alimentação animal ocupadas por culturas forrageiras temporárias, prados e pastagens permanentes sem predominância de vegetação arbustiva, superfícies em sobcoberto de sobreiros para produção de cortiça utilizadas para pastoreio e, no caso da Agricultura Biológica, os prados e pastagens permanentes prática local;
 
 w) «Terras aráveis», as subparcelas cultivadas para produção vegetal ou as disponíveis para produção vegetal, ainda que se encontrem em pousio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 338-A/2016 - Diário da República n.º 248/2016, 2º Suplemento, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/338-a-2016-105643559), em vigor a partir de 2017-01-01
 
