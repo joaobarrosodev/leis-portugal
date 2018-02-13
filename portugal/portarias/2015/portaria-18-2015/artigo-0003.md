@@ -2,7 +2,7 @@
 
 Para efeitos de aplicação da presente portaria, e para além das definições constantes do artigo 3.º do Decreto-Lei n.º 159/2014, de 27 de outubro, entende-se por:
 
-a) «Agricultor ativo», a pessoa singular ou coletiva, de natureza pública ou privada, que exerça atividade agrícola e que receba um montante de pagamentos diretos não superior a 5.000 (euro) ou que, recebendo mais de 5.000 (euro), não exerça as atividades previstas no n.º 2 do artigo 9.º do Regulamento (UE) n.º 1307/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013;
+a) 'Agricultor ativo', a pessoa singular ou coletiva, de natureza pública ou privada, que exerça atividade agrícola, não sendo aplicáveis as disposições previstas nos n.os 2, 3 e 3-A do artigo 9.º do Regulamento (UE) n.º 1307/2013, na redação dada pelo Regulamento (UE) 2017/2393, do Parlamento e do Conselho, de 13 de dezembro de 2017.
 
 b) «Atividade agrícola», a produção, a criação ou o cultivo de produtos agrícolas, incluindo a colheita, a ordenha, a criação de animais, e a detenção de animais para fins de produção;
 
@@ -24,4 +24,4 @@ j) «Tomador do seguro», pessoa coletiva que celebra o contrato de seguro colet
 
 k) «Unidade de produção», o conjunto de parcelas agrícolas ou florestais, contínuas ou não, que constituem uma unidade técnico-económica, caracterizada pela utilização em comum de mão-de-obra e dos meios de produção, submetida a uma gestão única, independentemente do título de posse, do regime jurídico e da área ou localização.
 
-> Nota: [Artigo 3.º, Portaria n.º 204/2021 - Diário da República n.º 195/2021, Série I de 2021-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/204-2021-172481666) A presente portaria entra em vigor no dia seguinte ao da sua publicação, aplicando-se, com as devidas adaptações, às candidaturas respeitantes a apólices de seguro contratadas a partir de 1 de janeiro de 2021.
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
