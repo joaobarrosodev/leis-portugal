@@ -48,6 +48,8 @@
 
 [Artigo 20.º — Entrada em vigor e produção de efeitos](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Tipologia de atividades do plano de ação](anexo-i/anexo.md)
 
 [Anexo II — Reduções e exclusões](anexo-ii/anexo.md)
