@@ -12,4 +12,6 @@
 
 6 - O apoio é pago proporcionalmente à realização do investimento elegível e nas demais condições previstas na decisão de aprovação.
 
-7 - Podem ser apresentados até quatro pedidos de pagamento por candidatura aprovada, não sendo contabilizado o pedido de pagamento a título de adiantamento a que alude o artigo seguinte.
+7 - Em regra, podem ser apresentados até quatro pedidos de pagamento por candidatura aprovada, não sendo contabilizado o pedido de pagamento a título de adiantamento a que alude o artigo seguinte, podendo o gestor, em função da natureza das operações aprovadas, autorizar a apresentação de pedidos de pagamento adicionais.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 47/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/47-2018-114682829), em vigor a partir de 2018-02-13
