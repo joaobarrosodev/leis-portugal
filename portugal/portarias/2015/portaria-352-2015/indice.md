@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor e produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Incumprimentos de compromissos da operação «Sementeira direta ou mobilização na linha» da ação n.º 7.4, «Conservação do solo»](anexo-i/anexo.md)
 
 [Anexo II — Incumprimentos de compromissos da operação «Enrelvamento da entrelinha de culturas permanentes» da ação n.º 7.4, «Conservação do solo»](anexo-ii/anexo.md)
