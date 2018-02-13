@@ -21,3 +21,5 @@ Despesas elegíveis operação 3.3.2 - Pequenos investimentos na transformação
 Despesas não elegíveis operação 3.3.2 - Pequenos investimentos na transformação e comercialização de produtos agrícolas
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
