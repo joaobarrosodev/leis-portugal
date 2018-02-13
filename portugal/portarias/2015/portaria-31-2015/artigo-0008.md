@@ -4,7 +4,7 @@
 
 a) Manter as condições previstas na alínea b) do artigo 4.º durante o período de duração do plano empresarial, nomeadamente as relativas à detenção do capital social;
 
-b) Cumprir o plano empresarial referido no n.º 1 do artigo 5.º;
+b) (Revogada;
 
 c) Exercer a atividade agrícola na exploração pelo período mínimo de cinco anos a contar da data de aceitação da concessão do apoio;
 
@@ -45,6 +45,8 @@ c) Formação complementar por recurso aos serviços de aconselhamento agrícola
 4 - A realização da formação prevista no número anterior é verificada em sede de último pedido de pagamento.
 
 5 - Para efeitos de atribuição da majoração relativa à instalação em regime de exclusividade, os beneficiários devem assegurar o cumprimento desta condição no prazo de doze meses a contar da data de aceitação da concessão do apoio e manter a respetiva condição durante todo o período de duração do plano empresarial.
+
+> Alterado pelo/a Artigo 28.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 283/2017 - Diário da República n.º 185/2017, Série I de 2017-09-25](https://diariodarepublica.pt/dr/detalhe/portaria/283-2017-108205180), em vigor a partir de 2017-09-26, produz efeitos a partir de 2015-02-13
 
