@@ -10,4 +10,6 @@
 
 [Artigo 4.º — Entrada em vigor e produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Incumprimentos de compromissos da ação n.º 7.8, «Recursos genéticos»](anexo/anexo.md)
