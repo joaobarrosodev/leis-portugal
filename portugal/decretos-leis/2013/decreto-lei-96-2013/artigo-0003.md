@@ -2,8 +2,10 @@
 
 Para efeitos do presente decreto-lei entende-se por:
 
-a) «Arborização», ação de instalar árvores de espécies florestais, por sementeira ou plantação, em terras que não tenham sido ocupadas por floresta anteriormente, conferindo ao solo onde é realizada um cariz de solo florestal;
+a) 'Arborização', ação de instalar árvores de espécies florestais, por sementeira ou plantação, em terrenos que não tenham sido ocupados por floresta nos últimos 10 anos;
 
-b) «Povoamento florestal», extensão de terreno com área superior ou igual a 5000 metros quadrados e largura superior ou igual a 20 metros, com um grau de coberto, definido pela razão entre a área da projeção horizontal das copas e a área total da parcela, superior ou igual a 10%, onde se verifica a presença de arvoredo florestal que, pelas suas características ou forma de exploração, tenha atingido, ou venha a atingir, porte arbóreo, altura superior a 5 metros, independentemente da fase em que se encontre no momento da observação;
+b) 'Povoamento florestal', terreno com área maior ou igual a 0,5 hectares e largura maior ou igual a 20 metros onde se verifica a presença de árvores florestais que tenham atingido, ou com capacidade para atingir, uma altura superior a 5 metros e um grau de coberto maior ou igual a 10 %;
 
-c) «Rearborização», ação de reinstalar árvores de espécies florestais, por sementeira ou plantação, em terras que já tenham sido ocupadas por floresta e que, por esse fato, o solo já possuísse um cariz de solo florestal.
+c) 'Rearborização', ação de reinstalar árvores de espécies florestais, por sementeira ou plantação, em terrenos que já tenham sido ocupados por floresta, nos últimos 10 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13

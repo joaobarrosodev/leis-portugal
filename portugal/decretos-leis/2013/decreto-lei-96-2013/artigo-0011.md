@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Deferimento tácito
 
-1 - Consideram-se tacitamente deferidos os pedidos de autorização prévia que não forem decididos no prazo de 45 dias contados da data de apresentação do respetivo pedido, sem prejuízo das causas de suspensão.
+1 - Consideram-se tacitamente deferidos os pedidos de autorização que não forem decididos no prazo de 60 dias contados da data de apresentação do respetivo pedido, sem prejuízo das causas de suspensão.
 
 2 - Constituem causas de suspensão do prazo de decisão para efeitos do disposto no número anterior, sem prejuízo de outras previstas na lei, as seguintes:
 
@@ -9,3 +9,11 @@ a) A comunicação ao requerente para regularização do pedido ou dos documento
 b) A audiência prévia.
 
 3 - O procedimento de autorização considera-se suspenso pelo período fixado pelo ICNF, I.P., para a supressão das irregularidades do pedido ou da sua instrução ou para a apresentação de resposta em audiência prévia, consoante o caso.
+
+4 - Não se produz, contudo, o deferimento tácito nos pedidos de autorização:
+
+a) Que digam respeito a arborização ou rearborização com espécies do género Eucalyptus s. p.;
+
+b) Em que a área da arborização corresponda a 10 ha ou superior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 77/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/77-2017-108010873), em vigor a partir de 2018-02-13

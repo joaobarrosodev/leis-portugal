@@ -8,13 +8,17 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
+[Artigo 3.º-A — Arborizações e rearborizações com espécies do género Eucalyptus s. p.](artigo-0003-a.md)
+
+[Artigo 3.º-B — Projetos de compensação](artigo-0003-b.md)
+
 [Artigo 4.º — Autorização prévia](artigo-0004.md)
 
 [Artigo 5.º — Comunicação prévia](artigo-0005.md)
 
 [Artigo 6.º — Dispensa de autorização e de comunicação prévia](artigo-0006.md)
 
-[Artigo 7.º — Pedido e comunicação](artigo-0007.md)
+[Artigo 7.º — Autorização e comunicação prévia](artigo-0007.md)
 
 [Artigo 8.º — Sistema de informação](artigo-0008.md)
 
@@ -24,11 +28,13 @@
 
 [Artigo 11.º — Deferimento tácito](artigo-0011.md)
 
-[Artigo 12.º — Sistema Nacional de Áreas Classificadas](artigo-0012.md)
+[Artigo 12.º — Rede Nacional de Áreas Protegidas e Rede Natura 2000](artigo-0012.md)
 
 [Artigo 13.º — Reconstituição da situação](artigo-0013.md)
 
 [Artigo 14.º — Programa de recuperação](artigo-0014.md)
+
+[Artigo 14.º-A — Embargo](artigo-0014-a.md)
 
 [Artigo 15.º — Contraordenações](artigo-0015.md)
 
@@ -47,3 +53,5 @@
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
