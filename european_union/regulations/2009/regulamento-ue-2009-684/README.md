@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | REGULAMENTO (UE) N. o 519/2013 |
 | 2014-02-13 | REGULAMENTO DE EXECUÇÃO (UE) N. o 76/2014 |
 | 2016-04-06 | REGULAMENTO DE EXECUÇÃO (UE) 2016/379 |
+| 2018-02-15 | REGULAMENTO DE EXECUÇÃO (UE) 2018/503 |

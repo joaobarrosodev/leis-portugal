@@ -58,14 +58,10 @@
 
 [12. UNIDADES DE MEDIDA](anexo-ii/12-unidades-de-medida.md)
 
+[13: TEMPO DE VIAGEM MÁXIMO POR MODO DE TRANSPORTE](anexo-ii/13-tempo-de-viagem-maximo-por-modo-de-transporte.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0001)) JO L 9 de 14.1.2009, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/2ecb2d7c-552e-4552-959f-5759762ecf0b.0015.02/DOC_1#src.E0001)) JO L 359 de 4.12.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0002)) JO L 162 de 1.7.2003, p. 5.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0003)) JO L 276 de 19.9.1992, p. 1.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0004)) JO L 359 de 4.12.2004, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/0ef65b57-a4ae-4499-a51a-ca3e4d789050.0015.02/DOC_1#src.E0011)) *UN/ECE Trade Facilitation Recommendation n.º 3*, terceira edição, adoptada pelo Grupo de trabalho da CEE/ONU sobre a facilitação dos procedimentos do comércio internacional, Genebra, Janeiro de 1996, *ECE/TRADE/201*.
+> ([^2^](http://publications.europa.eu/resource/cellar/2ecb2d7c-552e-4552-959f-5759762ecf0b.0015.02/DOC_1#src.E0008)) *UN/ECE Trade Facilitation Recommendation n.º 3*, terceira edição, adoptada pelo Grupo de trabalho da CEE/ONU sobre a facilitação dos procedimentos do comércio internacional, Genebra, Janeiro de 1996, *ECE/TRADE/201*.
