@@ -18,10 +18,50 @@
 
 [Artigo 8.º](artigo-0008.md)
 
-## Notas
+## ANEXO
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/eeccde1e-5a38-424a-9f2f-51cd58be9a2b.0018.02/DOC_1#ntc1-L_2009124PT.01003001-E0001) [JO L 183 de 29.6.1989, p. 1](http://publications.europa.eu/resource/oj/JOL_1989_183_R_TOC).
+## ACORDO
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/eeccde1e-5a38-424a-9f2f-51cd58be9a2b.0018.02/DOC_1#ntc2-L_2009124PT.01003001-E0002) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+[celebrado pela ECSA e pela ETF relativo à Convenção sobre Trabalho Marítimo, 2006](anexo/celebrado-pela-ecsa-e-pela-etf-relativo-a-convencao-sobre-tr.md)
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/eeccde1e-5a38-424a-9f2f-51cd58be9a2b.0018.02/DOC_1#ntc3-L_2009124PT.01003001-E0003) [JO L 167 de 2.7.1999, p. 33](http://publications.europa.eu/resource/oj/JOL_1999_167_R_TOC).
+[DEFINIÇÕES E ÂMBITO DE APLICAÇÃO](anexo/definicoes-e-ambito-de-aplicacao.md)
+
+### REGRAS E NORMAS
+
+#### TÍTULO 1
+
+[REQUISITOS MÍNIMOS PARA TRABALHAR A BORDO DE NAVIOS](anexo/requisitos-minimos-para-trabalhar-a-bordo-de-navios.md)
+
+#### TÍTULO 2
+
+[CONDIÇÕES DE EMPREGO](anexo/condicoes-de-emprego.md)
+
+#### TÍTULO 3
+
+[ALOJAMENTO, INSTALAÇÕES DE LAZER, ALIMENTAÇÃO E RESTAURAÇÃO](anexo/alojamento-instalacoes-de-lazer-alimentacao-e-restauracao.md)
+
+#### TÍTULO 4
+
+[PROTECÇÃO DA SAÚDE, ASSISTÊNCIA MÉDICA E BEM-ESTAR](anexo/proteccao-da-saude-assistencia-medica-e-bem-estar.md)
+
+#### TÍTULO 5
+
+[CUMPRIMENTO E EXECUÇÃO](anexo/cumprimento-e-execucao.md)
+
+[DISPOSIÇÕES FINAIS](anexo/disposicoes-finais.md)
+
+## ANEXO A
+
+[ALTERAÇÕES AO ACORDO SOBRE A ORGANIZAÇÃO DO TEMPO DE TRABALHO DOS MARÍTIMOS CELEBRADO EM 30 DE SETEMBRO DE 1998](anexo-a/alteracoes-ao-acordo-sobre-a-organizacao-do-tempo-de-trabalh.md)
+
+[1. Cláusula 1](anexo-a/1-clausula-1.md)
+
+[2. Cláusula 2, alínea c)](anexo-a/2-clausula-2-alinea-c.md)
+
+[3. Cláusula 2, alínea d)](anexo-a/3-clausula-2-alinea-d.md)
+
+[4. Cláusula 6](anexo-a/4-clausula-6.md)
+
+[5. Cláusula 13](anexo-a/5-clausula-13.md)
+
+[6. Cláusula 16](anexo-a/6-clausula-16.md)
