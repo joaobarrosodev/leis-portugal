@@ -16,4 +16,6 @@
 
 7 - As taxas fixadas incluem os custos decorrentes de actos de inspecção fitossanitária ou de emissão de passaporte fitossanitário, quando a eles haja lugar.
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 17/2018 - Diário da República n.º 11/2018, Série I de 2018-01-16](https://diariodarepublica.pt/dr/detalhe/portaria/17-2018-114528124), em vigor a partir de 2018-02-15
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 8/2010 - Diário da República n.º 3/2010, Série I de 2010-01-06](https://diariodarepublica.pt/dr/detalhe/portaria/8-2010-460175), em vigor a partir de 2010-01-07
