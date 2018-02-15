@@ -1,34 +1,32 @@
-## Anexo — Critérios para a gestão de combustíveis no âmbito das redes secundárias de gestão de combustíveis
+## Anexo — Critérios para a gestão de combustíveis no âmbito das redes secundárias de gestão de combustível
 
-A) Critérios gerais - nas faixas de gestão de combustíveis envolventes aos edifícios, aglomerados populacionais, equipamentos e infraestruturas devem ser cumpridos cumulativamente os seguintes critérios:
+I. Para efeitos de gestão de combustíveis no âmbito das redes secundárias de gestão de combustível envolventes aos edifícios, aglomerados populacionais, equipamentos e infraestruturas, aos estratos arbóreos, arbustivos e subarbustivos, não integrados em áreas agrícolas, com exceção das áreas de pousio e de pastagens permanentes, ou de jardim, aplicam-se os seguintes critérios:
 
-1 - No estrato arbóreo, a distância entre as copas das árvores deve ser no mínimo de 4 m e a desramação deve ser de 50% da altura da árvore até que esta atinja os 8 m, altura a partir da qual a desramação deve alcançar no mínimo 4 m acima do solo.
+a) No estrato arbóreo a distância entre as copas das árvores deve ser no mínimo de 10 m nos povoamentos de pinheiro bravo e eucalipto, devendo estar desramadas em 50 % da sua altura até que esta atinja os 8 m, altura a partir da qual a desramação deve alcançar no mínimo 4 m acima do solo;
 
-2 - No estrato arbustivo e subarbustivo, o fitovolume total não pode exceder 2000 m3/ha, devendo simultaneamente ser cumpridas as seguintes condições:
+b) No estrato arbóreo, nas espécies não mencionadas na alínea anterior, a distância entre as copas das árvores permitidas deve ser no mínimo de 4 m e a desramação deve ser de 50 % da altura da árvore até que esta atinja os 8 m, altura a partir da qual a desramação deve alcançar no mínimo 4 m acima do solo;
 
-a) Deve ser garantida a descontinuidade horizontal dos combustíveis entre a infra-estrutura e o limite externo da faixa de gestão de combustíveis;
+c) No estrato arbustivo a altura máxima da vegetação não pode exceder 50 cm;
 
-b) A altura máxima da vegetação é a constante do quadro n.º 1, variando em função da percentagem de cobertura do solo.
+d) No estrato subarbustivo a altura máxima da vegetação não pode exceder 20 cm.
 
-QUADRO N.º 1
+II. No caso de infraestruturas da rede viária às quais se associem alinhamentos arbóreos com especial valor patrimonial ou paisagístico, ainda que das espécies previstas na alínea a) do n.º I, deve ser garantida na preservação do arvoredo o disposto no número anterior numa faixa correspondente à projeção vertical dos limites das suas copas acrescida de uma faixa de largura não inferior a 10 m para cada lado.
 
-(ver documento original)
+III. Nas faixas de gestão de combustíveis envolventes aos edifícios devem ainda ser cumpridos, cumulativamente, os seguintes critérios:
 
-3 - Os estratos arbóreo, arbustivo e subarbustivo remanescentes devem ser organizados espacialmente por forma a evitar a continuidade vertical dos diferentes estratos combustíveis.
+1 - As copas das árvores e dos arbustos devem estar distanciadas no mínimo 5 m da edificação, evitando-se ainda a sua projeção sobre a cobertura do edifício.
 
-4 - No caso de infra-estruturas da rede viária às quais se associem alinhamentos arbóreos com especial valor patrimonial ou paisagístico, deve ser garantida a preservação do arvoredo a aplicação do disposto nos números anteriores numa faixa correspondente à projecção vertical dos limites das suas copas acrescida de uma faixa de largura não inferior a 10 m para cada um lado.
-
-5 - No caso de faixas de gestão de combustível que abranjam arvoredo classificado de interesse público, zonas de proteção a edifícios e monumentos nacionais, manchas de arvoredo com especial valor patrimonial ou paisagístico ou manchas de arvoredo e outra vegetação protegida no âmbito da conservação da natureza e biodiversidade, tal como identificado em instrumento de gestão florestal, ou outros instrumentos de gestão territorial ou de gestão da Rede Natura 2000, pode a comissão municipal de defesa da floresta aprovar critérios específicos de gestão de combustíveis.
-
-B) Critérios suplementares para as faixas envolventes a edifícios - nas faixas de gestão de combustíveis envolventes aos edifícios para além do disposto no ponto A) deste anexo, devem ainda ser cumpridos, cumulativamente, os seguintes critérios:
-
-1 - As copas das árvores e dos arbustos devem estar distanciadas no mínimo 5 m da edificação, evitando-se ainda a sua projecção sobre a cobertura do edifício.
-
-2 - Excepcionalmente, no caso de arvoredo de especial valor patrimonial ou paisagístico pode admitir-se uma distância inferior a 5 m, desde que seja reforçada a descontinuidade horizontal e vertical de combustíveis e garantida a ausência de acumulação de combustíveis na cobertura do edifício.
+2 - Excecionalmente, no caso de arvoredo de especial valor patrimonial ou paisagístico pode admitir-se uma distância inferior a 5 m, desde que seja reforçada a descontinuidade horizontal e vertical de combustíveis e garantida a ausência de acumulação de combustíveis na cobertura do edifício.
 
 3 - Sempre que possível, deverá ser criada uma faixa pavimentada de 1 m a 2 m de largura, circundando todo o edifício.
 
 4 - Não poderão ocorrer quaisquer acumulações de substâncias combustíveis, como lenha, madeira ou sobrantes de exploração florestal ou agrícola, bem como de outras substâncias altamente inflamáveis.
+
+IV. No caso de faixas de gestão de combustível que abranjam arvoredo classificado de interesse público, zonas de proteção a edifícios e monumentos nacionais, manchas de arvoredo com especial valor patrimonial ou paisagístico ou manchas de arvoredo e outra vegetação protegida no âmbito da conservação da natureza e biodiversidade, tal como identificado em instrumento de gestão florestal, ou outros instrumentos de gestão territorial ou de gestão da Rede Natura 2000, pode a comissão municipal de defesa da floresta aprovar critérios específicos de gestão de combustíveis.
+
+V. A aplicação dos critérios estabelecidos nos pontos anteriores pode ser excecionada mediante pedido apresentado pela entidade responsável pela gestão de combustível, quando da aplicação dos mesmos possa resultar um risco significativo e fundamentado para a estabilidade dos solos e taludes de vias rodo ou ferroviárias, através de despacho dos membros do Governo responsáveis pelas áreas da proteção civil e das infraestruturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2018 - Diário da República n.º 32/2018, Série I de 2018-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2018-114685734), em vigor a partir de 2018-02-15
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 

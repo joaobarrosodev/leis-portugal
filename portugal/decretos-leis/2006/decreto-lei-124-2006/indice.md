@@ -150,4 +150,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — Critérios para a gestão de combustíveis no âmbito das redes secundárias de gestão de combustíveis](anexo/anexo.md)
+[Anexo — Critérios para a gestão de combustíveis no âmbito das redes secundárias de gestão de combustível](anexo/anexo.md)

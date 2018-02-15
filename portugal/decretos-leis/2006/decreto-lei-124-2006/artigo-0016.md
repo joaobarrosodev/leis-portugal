@@ -26,9 +26,9 @@ d) Para o efeito do disposto nas alíneas anteriores, é aprovado um normativo q
 
 6 - Aos proprietários de terrenos confinantes com os indicados no número anterior não é aplicável o disposto no n.º 2 do artigo anterior.
 
-7 - Os condicionamentos previstos neste artigo não se aplicam aos edifícios inseridos nas áreas previstas nos n.os 9 e 12 do artigo anterior.
+7 - Os condicionalismos previstos neste artigo não se aplicam aos edifícios inseridos nas áreas previstas nos n.os 10 e 13 do artigo anterior.
 
-8 - As ampliações dos aglomerados populacionais, das infraestruturas, equipamentos e demais áreas mencionadas nos n.os 9, 10 e 11 do artigo anterior ou novas áreas destinadas às mesmas finalidades podem, no âmbito dos planos municipais ou intermunicipais de ordenamento do território, ser admitidas em áreas classificadas na cartografia de perigosidade de incêndio rural definida em PMDFCI como alta e muito alta perigosidade se verificado cumulativamente o seguinte:
+8 - As ampliações dos aglomerados populacionais, das infraestruturas, equipamentos e demais áreas mencionadas nos n.os 10 e 13 do artigo anterior ou novas áreas destinadas às mesmas finalidades podem, no âmbito dos planos municipais ou intermunicipais de ordenamento do território, ser admitidas em áreas classificadas na cartografia de perigosidade de incêndio rural definida em PMDFCI como alta e muito alta perigosidade se verificado cumulativamente o seguinte:
 
 a) Ser tecnicamente viável a minimização do perigo de incêndio;
 
@@ -37,6 +37,8 @@ b) Serem concretizadas através de unidades operativas de planeamento e gestão 
 c) Existência de parecer vinculativo do ICNF, I. P., solicitado pela câmara municipal.
 
 9 - Os regulamentos municipais devem definir as regras decorrentes das medidas de defesa estabelecidas nos PMDFCI para as áreas edificadas consolidadas.
+
+> Retificado pelo/a [Declaração de Retificação n.º 27/2017 - Diário da República n.º 190/2017, Série I de 2017-10-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/27-2017-108238704), em vigor a partir de 2017-08-18
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 
