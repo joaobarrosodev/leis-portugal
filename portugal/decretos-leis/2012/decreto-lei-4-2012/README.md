@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-26 | Decreto-Lei n.º 41/2013 |
 | 2015-02-07 | Decreto-Lei n.º 24/2015 |
 | 2018-01-02 | Decreto-Lei n.º 149/2017 |
+| 2018-02-17 | Decreto-Lei n.º 12/2018 |
