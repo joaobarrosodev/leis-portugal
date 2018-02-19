@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-15 | REGULAMENTO (UE) N. o 929/2010 |
 | 2012-12-04 | REGULAMENTO DE EXECUÇÃO (UE) N. o 923/2012 e mais 1 ato |
 | 2016-12-23 | REGULAMENTO DE EXECUÇÃO (UE) 2016/2120 |
+| 2018-02-19 | REGULAMENTO DE EXECUÇÃO (UE) 2018/139 |
