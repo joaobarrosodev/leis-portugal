@@ -1,0 +1,3 @@
+###### Artigo 27.º — Prevenção de conflitos de interesses
+
+Sem prejuízo do disposto no artigo 17.º, um mediador ou uma empresa de seguros que exerça a atividade de distribuição de produtos de investimento com base em seguros deve manter e utilizar mecanismos organizativos e administrativos eficazes, por forma a tomar todas as medidas razoáveis destinadas a evitar que conflitos de interesses prejudiquem os interesses dos seus clientes, conforme determinado no artigo 28.º. Estes mecanismos devem ser proporcionados em relação às atividades desenvolvidas, aos produtos de seguros vendidos e ao tipo de distribuidor.

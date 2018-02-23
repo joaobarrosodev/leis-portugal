@@ -1,0 +1,7 @@
+###### Artigo 7.º — Repartição de competências entre os Estados-Membros de origem e de acolhimento
+
+1. Se o local de atividade principal de um mediador de seguros, de resseguros ou de seguros a título acessório estiver situado num Estado-Membro diferente do Estado-Membro de origem, a autoridade competente desse outro Estado-Membro pode acordar com a autoridade competente do Estado-Membro de origem em atuar como se fosse a autoridade competente do Estado-Membro de origem no que respeita às disposições previstas nos capítulos IV, V, VI e VII. Se houver um acordo nesse sentido, a autoridade competente do Estado-Membro de origem notifica sem demora desse facto o mediador de seguros, de resseguros ou de seguros a título acessório e a EIOPA.
+
+2. A autoridade competente do Estado-Membro de acolhimento é responsável por assegurar que os serviços prestados pelo estabelecimento localizado no seu território cumpram as obrigações previstas nos capítulos V e VI, bem como as medidas adotadas em conformidade com os mesmos.
+
+A autoridade competente do Estado-Membro de acolhimento tem o direito de verificar os procedimentos do estabelecimento e de exigir as alterações necessárias para permitir que a autoridade competente assegure o cumprimento das obrigações previstas nos capítulos V e VI, bem como nas medidas adotadas em conformidade com os mesmos, em relação aos serviços prestados ou às atividades exercidas pelo estabelecimento no seu território.

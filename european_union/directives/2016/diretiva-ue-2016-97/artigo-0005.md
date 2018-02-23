@@ -1,0 +1,13 @@
+###### Artigo 5.º — Incumprimento das obrigações no exercício da livre prestação de serviços
+
+1. Caso a autoridade competente do Estado-Membro de acolhimento tenha motivos para considerar que um mediador de seguros, de resseguros ou de seguros a título acessório, que atue no seu território em regime de livre prestação de serviços, não está a cumprir as obrigações estabelecidas na presente diretiva, deve dar conhecimento desse facto à autoridade competente do Estado-Membro de origem.
+
+Após avaliar a informação recebida nos termos do primeiro parágrafo, a autoridade competente do Estado-Membro de origem toma, se aplicável, e, nesse caso, na primeira oportunidade, as medidas apropriadas para corrigir a situação, e comunica-as à autoridade competente do Estado-Membro de acolhimento.
+
+Nos casos em que, apesar das medidas tomadas pelo Estado-Membro de origem ou devido à inadequação ou à falta de tais medidas, um mediador de seguros, de resseguros ou de seguros a título acessório continue a agir de forma claramente prejudicial para os interesses dos consumidores do Estado-Membro de acolhimento em larga escala, ou para o funcionamento regular dos mercados de seguros e de resseguros, a autoridade competente do Estado-Membro de acolhimento, após informar a autoridade competente do Estado-Membro de origem, pode tomar as medidas adequadas para prevenir novas irregularidades, inclusive, se for absolutamente necessário, impedindo o mediador de exercer novas atividades no seu território.
+
+As autoridades competentes do Estado-Membro de origem ou do Estado-Membro de acolhimento podem ainda remeter a questão à EIOPA e solicitar a sua assistência nos termos do artigo 19.º do Regulamento (UE) n.º 1094/2010. Nesse caso, a EIOPA pode agir no exercício das competências que lhe são conferidas por esse artigo.
+
+2. O disposto no n.º 1 não afeta a competência do Estado-Membro de acolhimento para tomar as medidas apropriadas para prevenir ou sancionar as irregularidades cometidas no seu território, caso sejam necessárias medidas imediatas para salvaguardar os direitos dos consumidores. Esta competência inclui a possibilidade de impedir os mediadores de seguros, de resseguros e de seguros a título acessório de exercerem novas atividades no seu território.
+
+3. As medidas adotadas pelas autoridades competentes do Estado-Membro de acolhimento ao abrigo do presente artigo devem ser comunicadas ao mediador de seguros, de resseguros ou de seguros a título acessório interessado num documento devidamente fundamentado, e notificadas sem demora à autoridade competente do Estado-Membro de origem, à EIOPA e à Comissão.

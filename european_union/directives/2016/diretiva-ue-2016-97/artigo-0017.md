@@ -1,0 +1,7 @@
+###### Artigo 17.º — Princípio geral
+
+1. Os Estados-Membros asseguram que os distribuidores de seguros atuem sempre, no quadro do exercício da atividade de distribuição de seguros, de forma honesta, correta e profissional, em conformidade com os melhores interesses dos seus clientes.
+
+2. Sem prejuízo da Diretiva 2005/29/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a4afa4ec-3a64-46f8-a7c6-88c4ca4d436e.0015.02/DOC_1#E0003)), os Estados-Membros asseguram que todas as informações relativas ao âmbito da presente diretiva, incluindo as comunicações comerciais, enviadas pelos distribuidores de seguros aos seus clientes ou potenciais clientes, sejam corretas, claras e não enganosas. As comunicações comerciais devem ser sempre claramente identificadas como tal.
+
+3. Os Estados-Membros asseguram que os distribuidores de seguros não sejam remunerados, nem remunerem ou avaliem o desempenho dos seus empregados, de um modo que colida com o seu dever de agir de acordo com os melhores interesses dos seus clientes. Em particular, um distribuidor de seguros não pode recorrer a mecanismos de remuneração, de objetivos de vendas ou de outro tipo, suscetíveis de constituir um incentivo, para si ou para os seus empregados, à recomendação de um determinado produto de seguros a um cliente, quando o distribuidor de seguros poderia propor um produto de seguros diferente que correspondesse melhor às necessidades desse cliente.
