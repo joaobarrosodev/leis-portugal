@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Apresentação dos pedidos de pagamento
 
-1 - A apresentação dos pedidos de pagamento efetua-se através da submissão de formulário eletrónico disponível no portal do Portugal 2020, em www.portugal2020.pt, e no portal do IFAP, I. P., em www.ifap.pt, considerando-se a data de submissão como a data de apresentação do pedido de pagamento.
+1 - A apresentação dos pedidos de pagamento efetua-se através da submissão de formulário eletrónico disponível no portal do IFAP, I. P., em www.ifap.pt, considerando-se a data de submissão como a data de apresentação do pedido de pagamento.
 
 2 - O pedido de pagamento reporta-se às despesas efetivamente realizadas e pagas, devendo os respetivos comprovativos e demais documentos que o integram ser submetidos eletronicamente de acordo com os procedimentos aprovados pelo IFAP, I. P., e divulgados no respetivo portal, em www.ifap.pt.
 
@@ -17,3 +17,5 @@
 8 - Em casos excecionais e devidamente justificados, o IFAP, I. P., pode autorizar a prorrogação do prazo estabelecido no número anterior.
 
 9 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 61-A/2018 - Diário da República n.º 42/2018, 1º Suplemento, Série I de 2018-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/61-a-2018-114787303), em vigor a partir de 2018-03-01
