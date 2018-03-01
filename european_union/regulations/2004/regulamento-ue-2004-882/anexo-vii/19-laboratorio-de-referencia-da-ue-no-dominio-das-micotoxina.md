@@ -1,7 +1,7 @@
-### 19. Laboratório de referência da UE no domínio das micotoxinas
+### 19. Laboratório de referência da UE no domínio das micotoxinas e das toxinas vegetais nos alimentos para animais e nos géneros alimentícios
 
-Centro Comum de Investigação da Comissão Europeia
+RIKILT (Stichting Wageningen Research)
 
-Geel
+Wageningen
 
-Bélgica
+Países Baixos

@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-02-28 | REGULAMENTO (UE) 2017/212 |
 | 2017-08-16 | REGULAMENTO (UE) 2017/1389 |
 | 2018-01-01 | REGULAMENTO (UE) 2017/2460 |
+| 2018-03-01 | REGULAMENTO (UE) 2018/192 |
