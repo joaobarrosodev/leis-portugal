@@ -6,18 +6,4 @@ O presente regulamento é aplicável a partir de 22 de julho de 2013, com exceç
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
 
-Feito em Estrasburgo, em 17 de abril de 2013.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**M. SCHULZ**
-
-***Pelo Conselho***
-
-***A Presidente***
-
-**L. CREIGHTON**
-
 ---

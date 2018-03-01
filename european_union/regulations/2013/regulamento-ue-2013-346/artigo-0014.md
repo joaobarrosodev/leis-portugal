@@ -4,9 +4,9 @@
 
 a) A identidade do gestor e de quaisquer outros prestadores de serviços contratados pelo gestor no âmbito da sua gestão, bem como uma descrição das respetivas obrigações;
 
-b) O montante de fundos próprios de que o gestor dispõe, bem como uma exposição detalhada dos motivos pelos quais o gestor considera que esse montante é suficiente para a manutenção dos recursos humanos e técnicos necessários a uma gestão correta dos seus fundos de empreendedorismo social qualificados;
+b) O montante de fundos próprios de que o gestor dispõe para a manutenção dos recursos humanos e técnicos necessários a uma gestão correta dos seus fundos de empreendedorismo social qualificados;
 
-c) Uma descrição da estratégia e dos objetivos de investimento do fundo de empreendedorismo social qualificado, incluindo: i) os tipos de empresas em carteira elegíveis em que o fundo tenciona investir, ii) quaisquer outros fundos de empreendedorismo social qualificados em que o fundo tenciona investir, iii) os tipos de empresas em carteira elegíveis em que os outros fundos de empreendedorismo social qualificados a que se refere a subalínea ii) tencionam investir, iv) os investimentos não elegíveis que o fundo tenciona realizar, v) as técnicas que o fundo tenciona utilizar, e vi) quaisquer restrições ao investimento aplicáveis;
+c) Uma descrição da estratégia e dos objetivos de investimento do fundo de empreendedorismo social qualificado, incluindo:
 
 i) os tipos de empresas em carteira elegíveis em que o fundo tenciona investir,
 
@@ -42,7 +42,7 @@ m) Uma descrição dos procedimentos pelos quais o fundo de empreendedorismo soc
 
 2. As informações referidas no n.º 1 devem ser corretas, claras e não suscetíveis de induzir em erro. Devem, se for caso disso, ser atualizadas e revistas periodicamente.
 
-3. Caso o gestor de fundos de empreendedorismo social qualificados deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação [([^11])](http://publications.europa.eu/resource/cellar/5914d3f1-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntr11-L_2013115PT.01001801-E0011), ou por força de legislação nacional aplicável aos fundos de empreendedorismo social qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.
+3. Caso o gestor de fundos de empreendedorismo social qualificados deva publicar um prospeto nos termos da Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação ([^2^](http://publications.europa.eu/resource/cellar/f798cbc3-c58e-4089-ae49-8937ea88c85b.0016.02/DOC_1#E0002)), ou por força de legislação nacional aplicável aos fundos de empreendedorismo social qualificados, as informações referidas no n.º 1 do presente artigo poderão ser prestadas separadamente ou como parte do prospeto.
 
 4. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 26.º, para especificar:
 

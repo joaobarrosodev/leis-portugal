@@ -30,8 +30,16 @@ m) Uma avaliação de todos os obstáculos que possam ter impedido o investiment
 
 2. A revisão a que se refere o n.º 1 deve ser efetuada:
 
-a) Até 22 de julho de 2017 no que se refere às alíneas a) a e) e g) a m); e
+a) Até [**►M1**](http://publications.europa.eu/resource/celex/32017R1991) 2 de março de 2022**◄** no que se refere às alíneas a) a e) e g) a m); e
 
 b) Até 22 de julho de 2015 no que se refere à alínea f).
 
 3. Após a revisão a que se refere o n.º 1 e após consulta da ESMA, a Comissão deve apresentar um relatório ao Parlamento Europeu e ao Conselho, acompanhado, se for caso disso, de propostas legislativas.
+
+4. Em paralelo com a revisão nos termos do artigo 69.º da Diretiva 2011/61/UE, em especial no que diz respeito aos gestores registados nos termos do artigo 3.º, n.º 2, alínea b), dessa diretiva, a Comissão analisa:
+
+a) A gestão dos fundos de empreendedorismo social qualificados e a conveniência de introduzir alterações no regime jurídico, incluindo a opção de um passaporte de gestão; e
+
+b) A adequação da definição de «comercialização» no que respeita aos fundos de empreendedorismo social qualificados e o impacto dessa definição e das diferentes interpretações que lhe são dadas a nível nacional no funcionamento e na viabilidade dos fundos de empreendedorismo social qualificados, bem como na distribuição transfronteiriça destes fundos.
+
+Na sequência dessa revisão, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho, acompanhado, se for caso disso, de uma proposta legislativa.
