@@ -42,9 +42,15 @@
 
 [Artigo 14.º](artigo-0014.md)
 
+[Artigo 14.º-A](artigo-0014-a.md)
+
+[Artigo 14.º-B](artigo-0014-b.md)
+
 [Artigo 15.º](artigo-0015.md)
 
 [Artigo 16.º](artigo-0016.md)
+
+[Artigo 16.º-A](artigo-0016-a.md)
 
 [Artigo 17.º](artigo-0017.md)
 
@@ -55,6 +61,8 @@
 [Artigo 20.º](artigo-0020.md)
 
 [Artigo 21.º](artigo-0021.md)
+
+[Artigo 21.º-A](artigo-0021-a.md)
 
 [Artigo 22.º](artigo-0022.md)
 
@@ -76,28 +84,14 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc1-L_2013115PT.01000101-E0001) [JO C 175 de 19.6.2012, p. 11](http://publications.europa.eu/resource/oj/JOC_2012_175_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc2-L_2013115PT.01000101-E0002) [JO C 191 de 29.6.2012, p. 72](http://publications.europa.eu/resource/oj/JOC_2012_191_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0002)) JO L 177 de 30.6.2006, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc3-L_2013115PT.01000101-E0003) Posição do Parlamento Europeu de 12 de março de 2013 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 21 de março de 2013.
+> ([^3^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0003)) JO L 335 de 17.12.2009, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc4-L_2013115PT.01000101-E0004) [JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0004)) Regulamento (UE) n.º 651/2014 da Comissão, de 17 de junho de 2014, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado (JO L 187 de 26.6.2014, p. 1).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc5-L_2013115PT.01000101-E0005) [JO L 174 de 1.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0005)) JO L 390 de 31.12.2004, p. 38.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc6-L_2013115PT.01000101-E0006) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc7-L_2013115PT.01000101-E0007) [JO L 331 de 15.12.2010, p. 84](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc8-L_2013115PT.01000101-E0008) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc9-L_2013115PT.01000101-E0009) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc10-L_2013115PT.01000101-E0010) [JO L 177 de 30.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc11-L_2013115PT.01000101-E0011) [JO L 335 de 17.12.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_335_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc12-L_2013115PT.01000101-E0012) [JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/001cf2ee-acc8-11e2-ab01-01aa75ed71a1.0019.04/DOC_1#ntc13-L_2013115PT.01000101-E0013) [JO L 345 de 31.12.2003, p. 64](http://publications.europa.eu/resource/oj/JOL_2003_345_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/2a83c014-a31a-4c86-a7ea-7a533cc1c88a.0016.02/DOC_1#src.E0006)) JO L 345 de 31.12.2003, p. 64.

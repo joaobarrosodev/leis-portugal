@@ -13,3 +13,5 @@ d) Realizar inspeções no local, com ou sem aviso prévio;
 e) Tomar medidas apropriadas para assegurar que o gestor de um fundo de capital de risco qualificado continue a cumprir o disposto no presente regulamento;
 
 f) Emitir ordens no sentido de assegurar que o gestor de um fundo de capital de risco qualificado cumpra o disposto no presente regulamento e não repita qualquer conduta que possa constituir uma violação do presente regulamento.
+
+A ESMA organiza e conduz avaliações entre pares, nos termos do artigo 30.º do Regulamento (UE) n.º 1095/2010, a fim de reforçar a coerência dos processos referentes aos poderes de supervisão e investigação executados pelas autoridades competentes por força do presente regulamento.

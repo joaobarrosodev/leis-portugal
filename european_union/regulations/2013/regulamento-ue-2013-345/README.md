@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-04-25 | Regulamento (UE) n. ° 345/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013 |
+| 2018-03-01 | REGULAMENTO (UE) 2017/1991 |
