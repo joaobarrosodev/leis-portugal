@@ -31,3 +31,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-05-03 | DECISÃO DE EXECUÇÃO (UE) 2016/685 |
 | 2016-11-01 | DECISÃO DE EXECUÇÃO (UE) 2016/1917 |
 | 2017-05-11 | DECISÃO DE EXECUÇÃO (UE) 2017/800 |
+| 2018-03-02 | DECISÃO DE EXECUÇÃO (UE) 2018/313 |

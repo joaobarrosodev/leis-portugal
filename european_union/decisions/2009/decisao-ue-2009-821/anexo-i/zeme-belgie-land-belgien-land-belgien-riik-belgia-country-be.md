@@ -7,10 +7,10 @@
 |  | Afrulog | HC(2), NHC |  |  |  |
 | [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
 | Charleroi Airport | BE CRL 4 | A |  |  | O(14) |
-| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
 | Brussel-Zaventem Bruxelles-Zaventem | BE BRU 4 | A | Flight Care 2 | NHC(2) | U, E, O |
-| Avia Partner | HC(2) |  |  |  |  |
-| WFS | HC-T(2) |  |  |  |  |
+| Avia Partner | HC-T(2) |  |  |  |  |
+| WFS | HC-T(CH)(2) |  |  |  |  |
 | Swiss Port | HC(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Gent Gand | BE GNE 1 | P |  | HC-NT(6), NHC-NT(6) |  |

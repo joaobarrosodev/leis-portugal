@@ -10,8 +10,8 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Algeciras | ES ALG 1 | P | Productos | HC, NHC |  |
 | Animales |  | U, E, O |  |  |  |
-| [▼M21](http://publications.europa.eu/resource/celex/32017D0800) |  |  |  |  |  |
-| Alicante | ES ALC 4 | A |  | HC(2), NHC(2) | O(10) |
+| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
+| Alicante | ES ALC 4 | A |  | HC(2), NHC(2) (*) | O(10) (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Alicante | ES ALC 1 | P |  | HC, NHC-NT |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
@@ -45,11 +45,12 @@
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Las Palmas de Gran Canaria | ES LPA 1 | P | Productos | HC, NHC |  |
 | Animales (*) |  | U (*), E (*), O (*) |  |  |  |
-| [▼M19](http://publications.europa.eu/resource/celex/32016D0685) |  |  |  |  |  |
-| Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2)(*), HC-NT(2)(*), NHC(2) | U, E, O |
+| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
+| Madrid | ES MAD 4 | A | Iberia | HC-T(FR)(2) (*), HC-NT(2) (*), NHC(2) | U, E, O |
 | Swissport | HC(2), NHC(2) | O |  |  |  |
 | PER4 | HC-T(CH)(2) |  |  |  |  |
 | WFS: World Wide Flight Services | HC(2), NHC-T(CH)(2), NHC-NT | O |  |  |  |
+| Alaire | HC-T(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
@@ -84,10 +85,10 @@
 | Valencia | ES VLC 1 | P |  | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Vigo (*) | ES VGO 4 | A |  | HC(2) (*), NHC(2) (*) |  |
-| [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
 | Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |
 | Frioya | HC-T(FR)(2)(3) |  |  |  |  |
-| Frigalsa (*) | HC-T(FR)(2)(3) (*) |  |  |  |  |
+| Frigalsa | HC-T(FR)(3) |  |  |  |  |
 | Pescanova | HC-T(FR)(2)(3) |  |  |  |  |
 | Fandicosta (*) | HC-T(FR)(2)(3) (*) |  |  |  |  |
 | Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |

@@ -6,6 +6,6 @@
 | Dublin Airport | IE DUB 4 | A |  |  | E |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Dublin Port | IE DUB 1 | P |  | HC(2), NHC |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
-| Shannon | IE SNN 4 | A |  | HC(2), NHC(2) | U, E |
+| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
+| Shannon | IE SNN 4 | A |  | HC(2), NHC(2) | E |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

@@ -21,8 +21,8 @@
 | København | DK CPH 4 | A | Centre 1 | NHC(2) |  |
 | Centre 3 |  | U, E, O |  |  |  |
 | Centre 4 | HC(2) |  |  |  |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| København | DK CPH 1 | P |  | HC(1), NHC-T(FR), NHC-NT |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
+| København | DK CPH 1 | P |  | HC(1)(2), NHC-T(FR)(2), NHC-NT(2) |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32014D0704) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Skagen | DK SKA 1 | P |  | HC-(FR)(1)(2)(3), NHC(6) |  |

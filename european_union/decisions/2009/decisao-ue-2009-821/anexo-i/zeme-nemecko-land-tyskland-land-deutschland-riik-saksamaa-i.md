@@ -19,8 +19,8 @@
 | [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
 | Hamburg Hafen | DE HAM 1 | P | Altenwerder Kirchtal | HC, NHC-T(FR), NHC-NT |  |
 | Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |
-| [▼M14](http://publications.europa.eu/resource/celex/32013D0491) |  |  |  |  |  |
-| Hannover-Langenhagen | DE HAJ 4 | A |  | HC-T(FR)(2), HC-NT(2), NHC(2) | O (10) |
+| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
+| Hannover-Langenhagen | DE HAJ 4 | A |  |  | O(10) |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) ————— |  |  |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Jade-Weser-Port Wilhelmshaven | DE WVN 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
