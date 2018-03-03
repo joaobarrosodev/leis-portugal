@@ -2,9 +2,11 @@
 
 1 - O disposto no presente Código aplica-se sem prejuízo do estabelecido na legislação especial sobre o consumidor relativamente a procedimentos de reestruturação do passivo e no Regime Extrajudicial de Recuperação de Empresas.
 
-2 - Os benefícios fiscais constantes dos artigos 268.º a 270.º dependem de reconhecimento prévio da Autoridade Tributária e Aduaneira, quando aplicados no âmbito do Decreto-Lei n.º 178/2012, de 3 de agosto.
+2 - (Revogado).
 
 3 - O disposto no presente Código não prejudica o regime constante de legislação especial relativa a contratos de garantia financeira.
+
+> Alterado pelo/a Artigo 36.º do/a [Lei n.º 8/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179), em vigor a partir de 2018-03-03
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
