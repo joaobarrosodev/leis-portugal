@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2008-06-30 | Regulamento (CE) n. o 555/2008 da Comissão, de 27 de Junho de 2008 |
+| 2018-03-03 | REGULAMENTO (CE) N. o 42/2009 e mais 16 atos |

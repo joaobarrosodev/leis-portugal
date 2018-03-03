@@ -1,3 +1,0 @@
-###### Artigo 38.º — Definição
-
-Para os efeitos do presente título, entende-se por «remessa» a quantidade de um produto expedida por um expedidor para um destinatário, apresentada a coberto de uma única declaração aduaneira de introdução em livre prática. Cada declaração de introdução em livre prática pode contemplar apenas mercadorias com a mesma origem, em conformidade com os artigos 23.º e 24.º do Regulamento (CEE) n.º 2913/92 [([^16])](http://publications.europa.eu/resource/cellar/db170131-dc8e-4c02-bf2c-793697e23084.0018.02/DOC_1#ntr16-L_2008170PT.01000101-E0016), e um só código da nomenclatura combinada.

@@ -1,5 +1,0 @@
-###### Artigo 75.º — Superfície plantada
-
-1. Para efeitos das medidas de reestruturação e reconversão de vinhas, de colheita em verde e de arranque, referidas nos artigos 11.º, 12.º e 98.º do Regulamento (CE) n.º 479/2008, entende-se por «superfície plantada com vinha» a superfície delimitada pelo perímetro exterior das cepas, ampliada com uma faixa tampão de largura igual a metade da distância entre as linhas. A superfície plantada é determinada em conformidade com o n.º 1, primeiro parágrafo, do artigo 30.º do Regulamento (CE) n.º 796/2004 da Comissão [([^20])](http://publications.europa.eu/resource/cellar/db170131-dc8e-4c02-bf2c-793697e23084.0018.02/DOC_1#ntr20-L_2008170PT.01000101-E0020).
-
-2. Se o rendimento histórico a que se refere o n.º 2 do artigo 101.º do Regulamento (CE) n.º 479/2008 for determinado com base numa superfície que não corresponda à definição constante do n.º 1 do presente artigo, os Estados-Membros podem recalcular o rendimento dividindo a produção da exploração, parcela ou categoria de vinho pela superfície plantada com vinha, definida no n.º 1, que produziu o volume de vinho em causa.

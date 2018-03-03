@@ -6,7 +6,7 @@ Todavia:
 
 a) Continuam a aplicar-se as regras pertinentes dos Regulamentos (CE) n.º 1227/2000 e (CE) n.º 1623/2000, desde que as medidas elegíveis no âmbito do Regulamento (CE) n.º 1493/1999 tenham tido início ou sido tomadas antes de 1 de Agosto de 2008;
 
-b) Continua a aplicar-se o quadro 10 do anexo do Regulamento (CE) n.º 1227/2000, salvo disposição em contrário num regulamento de execução relativo à rotulagem e apresentação de vinhos, a adoptar com base no artigo 63.º do Regulamento (CE) n.º 479/2008;
+b) Continua a aplicar-se o quadro 9 do anexo do Regulamento (CE) n.º 1227/2000, salvo disposição em contrário num regulamento de execução relativo à rotulagem e apresentação de vinhos, a adoptar com base no artigo 63.º do Regulamento (CE) n.º 479/2008;
 
 c) Continua em vigor, até 31 de Julho de 2012, o anexo I do Regulamento (CE) n.º 1623/2000.
 
