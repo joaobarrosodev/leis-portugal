@@ -5,3 +5,5 @@
 2 - Caso corresponda ao disposto no n.º 2 do artigo 252.º do CIRE e, no âmbito do SIREVE, tenha sido objeto de aprovação escrita por credores que representem mais de dois terços do valor total dos créditos relacionados pela empresa neste procedimento, a proposta de acordo pode ser submetida, pela empresa que recorreu ao SIREVE, ao juiz do tribunal competente para o processo de insolvência, para suprimento da aprovação dos restantes credores relacionados pela empresa neste procedimento e consequente homologação, com os mesmos efeitos previstos no CIRE para o plano de pagamentos.
 
 3 - Para efeitos do disposto no número anterior, é dispensada a notificação dos credores cuja aprovação escrita conste do requerimento apresentado, sendo apenas notificados, nos termos do artigo 256.º do CIRE, os credores cuja aprovação se requer que seja suprida pelo Tribunal.
+
+> Revogado pelo/a Artigo 36.º do/a [Lei n.º 8/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179), em vigor a partir de 2018-03-03

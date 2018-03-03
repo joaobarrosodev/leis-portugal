@@ -19,3 +19,5 @@ Foram ouvidos a União Geral de Trabalhadores (UGT), a Confederação Empresaria
 Assim:
 
 Nos termos do disposto na alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Lei n.º 8/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179) O Decreto-Lei n.º 178/2012, de 3 de agosto é revogado, sem prejuízo do disposto no n.º 3 do artigo 35.º da mesma Lei. Os procedimentos de Sistema de Recuperação de Empresas por Via Extrajudicial (SIREVE), regulados pelo Decreto-Lei n.º 178/2012, de 3 de agosto, alterado pelo Decreto-Lei n.º 26/2015, de 6 de fevereiro, que estejam em curso sem que tenha sido celebrado acordo, podem ser concluídos ao abrigo do regime em que foram desencadeados, nos termos e prazos estipulados no referido diploma.
