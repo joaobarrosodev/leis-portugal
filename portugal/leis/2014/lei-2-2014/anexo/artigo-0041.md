@@ -8,13 +8,17 @@ b) Em processo de insolvência, quando a mesma for decretada de caráter limitad
 
 c) Em processo de insolvência ou em processo especial de revitalização, quando seja proferida sentença de homologação do plano de insolvência ou do plano de recuperação que preveja o não pagamento definitivo do crédito;
 
-d) Nos termos previstos no SIREVE, após celebração do acordo previsto no artigo 12.º do referido regime;
+d) (Revogada.)
 
 e) No âmbito de litígios emergentes da prestação de serviços públicos essenciais, após decisão arbitral;
 
 f) Nos termos do regime jurídico da prestação de serviços públicos essenciais, os créditos se encontrem prescritos e o seu valor não ultrapasse o montante de (euro) 750.
 
+g) Quando for celebrado e depositado na Conservatória do Registo Comercial acordo sujeito ao Regime Extrajudicial de Recuperação de Empresas (RERE) que cumpra com o disposto no n.º 3 do artigo 27.º do RERE e do qual resulte o não pagamento definitivo do crédito.
+
 2 - (Revogado.)
+
+> Alterado pelo/a Artigo 31.º do/a [Lei n.º 8/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/8-2018-114796179), em vigor a partir de 2018-03-03
 
 > Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
