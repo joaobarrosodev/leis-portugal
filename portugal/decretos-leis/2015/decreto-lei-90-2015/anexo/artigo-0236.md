@@ -8,10 +8,12 @@
 
 4 - Os conteúdos funcionais dos cargos relativos aos diferentes postos da categoria de sargentos, no âmbito do previsto nos números anteriores, têm a seguinte caracterização genérica:
 
-a) No posto de sargento-mor, funções ligadas ao planeamento, organização, direção, inspeção, coordenação, controlo e segurança, nos setores do pessoal e do material;
+a) No posto de sargento-mor, o desempenho do cargo de assessor do CEMA para a categoria de sargentos e de funções ligadas ao planeamento, organização, direção, inspeção, coordenação, controlo e segurança, nos sectores do pessoal e do material;
 
-b) No posto de sargento-chefe, funções ligadas ao planeamento, organização, direção, coordenação e controlo, nos setores do pessoal e do material;
+b) No posto de sargento-chefe, o desempenho de cargos de chefia técnica e de funções ligadas ao planeamento, organização, direção, coordenação e controlo, nos sectores do pessoal e do material;
 
 c) No posto de sargento-ajudante, funções ligadas à organização, coordenação e controlo, nos setores do pessoal e do material;
 
-d) Nos postos de primeiro-sargento, segundo-sargento e subsargento, funções de chefia e comando de secções de unidades navais, de unidades de fuzileiros ou de mergulhadores.
+d) Nos postos de primeiro-sargento e segundo-sargento, funções de chefia e comando de secções de unidades navais, de unidades de fuzileiros ou de mergulhadores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 10/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/10-2018-114796181), em vigor a partir de 2018-03-03

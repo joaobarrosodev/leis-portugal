@@ -4,7 +4,7 @@
 
 2 - Os cargos e as funções específicos de cada posto são os previstos na estrutura orgânica legalmente aprovada no âmbito das Forças Armadas, designadamente:
 
-a) No posto de sargento-mor, o desempenho do cargo de adjunto do comandante das unidades, estabelecimentos e órgãos, bem como supervisionar e coordenar atividades de natureza administrativo-logística, podendo chefiar, supervisionar, coordenar e exercer funções de formação;
+a) No posto de sargento-mor, o desempenho dos cargos de assessor do CEME para a categoria de sargentos e de adjunto do comandante das unidades, estabelecimentos e órgãos, bem como supervisionar e coordenar atividades de natureza administrativa-logística, podendo chefiar, supervisionar, coordenar e exercer funções de formação;
 
 b) No posto de sargento-chefe, o exercício de funções de chefia e coordenação de natureza técnica, bem como chefiar, coordenar e exercer funções de formação e de natureza administrativo-logística, relacionadas com o seu nível de responsabilidade;
 
@@ -14,4 +14,6 @@ d) No posto de primeiro-sargento, o exercício de funções de chefia e as próp
 
 e) No posto de segundo-sargento, o exercício de funções de chefia e próprias da sua especialização técnica e operacional, bem como exercer funções de formação e de natureza administrativo-logística, relacionadas com o seu nível de responsabilidade;
 
-f) No posto de furriel, o exercício de funções próprias da sua especialização técnica e operacional e de funções de formação, relacionadas com o seu nível de responsabilidade.
+f) (Revogada).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 10/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/10-2018-114796181), em vigor a partir de 2018-03-03

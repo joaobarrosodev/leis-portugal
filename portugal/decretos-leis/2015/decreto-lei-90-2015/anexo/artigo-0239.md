@@ -28,4 +28,6 @@ e) Músicos (MUS);
 
 f) Corneteiros (CORN) e clarins (CLAR).
 
-4 - Os quadros especiais referidos nos números anteriores contemplam os seguintes postos: sargento-mor, sargento-chefe, sargento-ajudante, primeiro-sargento, segundo-sargento e furriel.
+4 - Os quadros especiais referidos nos números anteriores contemplam os seguintes postos: sargento-mor, sargento-chefe, sargento-ajudante, primeiro-sargento e segundo-sargento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 10/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/10-2018-114796181), em vigor a partir de 2018-03-03

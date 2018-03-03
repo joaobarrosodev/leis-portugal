@@ -10,4 +10,6 @@ b) No posto de sargento-chefe, o desempenho de cargos de chefia técnica; o exer
 
 c) No posto de sargento-ajudante, o exercício de funções de coordenação e de execução técnica; o exercício de funções de controlo e formação e o exercício de outras funções de natureza equivalente;
 
-d) No posto de primeiro-sargento, segundo-sargento e furriel, o exercício de funções de execução técnica; o exercício de funções de formação e o exercício de outras funções de natureza equivalente.
+d) No posto de primeiro-sargento e segundo-sargento, o exercício de funções de execução técnica, o exercício de funções de formação e o exercício de outras funções de natureza equivalente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 10/2018 - Diário da República n.º 44/2018, Série I de 2018-03-02](https://diariodarepublica.pt/dr/detalhe/lei/10-2018-114796181), em vigor a partir de 2018-03-03

@@ -50,6 +50,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ESTATUTO DOS MILITARES DAS FORÇAS ARMADAS](anexo/anexo.md)
 
 ## Livro I — Parte geral
@@ -95,6 +97,8 @@
 [Artigo 16.º — Direitos, liberdades e garantias](anexo/artigo-0016.md)
 
 [Artigo 17.º — Honras militares](anexo/artigo-0017.md)
+
+[Artigo 16.º-A — Direito de associação](anexo/artigo-0016-a.md)
 
 [Artigo 18.º — Remuneração](anexo/artigo-0018.md)
 
@@ -662,11 +666,11 @@
 
 [Artigo 252.º — Formação militar](anexo/artigo-0252.md)
 
+[Artigo 253.º — Ingresso em categorias superiores](anexo/artigo-0253.md)
+
 ## Livro III — Dos regimes de contrato e de voluntariado
 
 ## Título I — Parte comum
-
-[Artigo 253.º — Ingresso em categorias superiores](anexo/artigo-0253.md)
 
 [Artigo 254.º — Condições de admissão](anexo/artigo-0254.md)
 
