@@ -1,5 +1,0 @@
-###### Artigo 11.º — Declarações de existências
-
-As pessoas singulares ou colectivas ou os agrupamentos dessas pessoas, com excepção dos consumidores privados e dos retalhistas, apresentam anualmente às autoridades competentes dos Estados-Membros uma declaração das existências de mostos de uvas, de mostos de uvas concentrados, de mostos de uvas concentrados rectificados e de vinhos na sua posse em 31 de Julho, de que constem, pelo menos, os elementos indicados no anexo V. No que respeita aos produtos vitícolas comunitários, não constam dessa declaração os provenientes de uvas colhidas na vindima do mesmo ano civil.
-
-Todavia, os Estados-Membros cuja produção de vinho não exceda 50 000 hectolitros por ano podem dispensar das declarações referidas no primeiro parágrafo os comerciantes não retalhistas que detenham existências em quantidade reduzida, desde que as autoridades competentes estejam em condições de fornecer à Comissão uma avaliação estatística das referidas existências no Estado-Membro.
