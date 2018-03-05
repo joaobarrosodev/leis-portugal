@@ -1,41 +1,81 @@
-### Notas técnicas
+#### Notas técnicas
 
-*1.* *'Proteção contra agentes QBRN' é um espaço interior autónomo que contém elementos como sistemas de sobrepressurização, isolamento ou ventilação, aberturas de ventilação limitadas com filtros QBRN e pontos de acesso reservado que incorporam trincos pneumáticos.*
+*1.* *Os 'materiais reativos' são concebidos por forma a produzir uma reação exotérmica exclusivamente quando submetidos a taxas de corte elevadas e para serem utilizados como forros ou invólucros de ogivas.*
 
-*2.* *'Sistema pre-wet or wash down' é um sistema de aspersão com água do mar capaz de molhar simultaneamente a superstrutura externa e os conveses de um navio.*
+*2.* *Os pós de 'materiais reativos' são produzidos, por exemplo, por um processo de moagem em moinho de bolas de alta energia.*
 
-d. Sistemas ativos antiarmas especificados em ML4.b., ML5.c. ou ML11.a. com uma das seguintes características:
+*3.* *As configurações de "materiais reativos" são produzidas, por exemplo, por um processo de sinterização seletiva a laser.*
 
-1. 'Proteção contra agentes QBRN';
+*Nota 1* *O ponto ML8 não abrange as seguintes substâncias, a não ser quando compostas ou misturadas com "materiais energéticos" mencionados no ponto ML8.a. ou pós metálicos referidos no ponto ML8.c.:*
 
-2. Casco e superstrutura, especialmente concebidos para reduzir a secção transversal dos radares;
+*a.* *Pierato de amónio (CAS 131-74-8);*
 
-3. Dispositivos de redução da assinatura térmica (como um sistema de arrefecimento dos gases de escape), excluindo os especialmente concebidos para aumentar a eficiência global das centrais elétricas ou diminuir o impacto ambiental; ou
+*b.* *Pólvora negra;*
 
-4. Um sistema de desmagnetização concebido para reduzir a assinatura magnética de todo o navio;
+*c.* *Hexanitrodifenilamina (CAS 131-73-7);*
 
-b. Motores e sistemas de propulsão, como se segue, especialmente concebidos para uso militar e seus componentes, especialmente concebidos para uso militar:
+*d.* *Difluoroamina (CAS 10405-27-3);*
 
-1. Motores diesel especialmente concebidos para submarinos e com todas as seguintes características:
+*e.* *Nitroamido (CAS 9056-38-6);*
 
-a. Potência igual ou superior a 1,12 MW (1 500 CV); e
+*f.* *Nitrato de potássio (CAS 7757-79-1);*
 
-b. Velocidade de rotação igual ou superior a 700 rpm;
+*g.* *Tetranitronaftaleno;*
 
-2. Motores elétricos especialmente concebidos para submarinos que possuam todas as seguintes características:
+*h.* *Trinitroanisol;*
 
-a. Potência superior a 0,75 MW (1 000 CV);
+*i.* *Trinitronaftaleno;*
 
-b. Inversão rápida;
+*j.* *Trinitroxileno;*
 
-c. Arrefecimento por líquido; e
+*k.* *N-pirrolidinona; 1-metil-2-pirrolidinona (CAS 872-50-4);*
 
-d. Totalmente fechados;
+*l.* *Dioctilmaleato (CAS 142-16-5);*
 
-3. Motores diesel não magnéticos que possuam todas as seguintes características:
+*m.* *Etilhexilacrilato (CAS 103-11-7);*
 
-a. Potência igual ou superior a 37,3 kW (50 CV); e
+*n.* *Trietil-alumínio (TEA) (CAS 97-93-8), trimetil-alumínio (TMA) (CAS 75-24-1) e outros metais pirofóricos alquilos e arilos de lítio, sódio, magnésio, zinco ou boro;*
 
-b. massa de material não magnético superior a 75 % do total da sua massa;
+*o.* *Nitrocelulose (CAS 9004-70-0);*
 
-4. Sistemas de 'propulsão independente do ar atmosférico' (AIP) especialmente concebidos para submarinos;
+*p.* *Nitroglicerina (ou gliceroltrinitrato, trinitroglicerina) (NG) (CAS 55-63-0);*
+
+*q.* *2,4,6-trinitrotolueno (TNT) (CAS 118-96-7);*
+
+*r.* *Dinitrato de etilenodiamina (EDDN) (CAS 20829-66-7);*
+
+*s.* *Tetranitrato de pentaeritritol (PETN) (CAS 78-11-5);*
+
+*t.* *Azida de chumbo (CAS 13424-46-9), estifnato de chumbo normal (CAS 15245-44-0) e estifnato de chumbo básico (CAS 12403-82-6), e explosivos primários ou composições iniciadoras que contenham azidas ou complexos de azida;*
+
+*u.* *Dinitrato de trietilenoglicol (TEGDN) (CAS 111-22-8);*
+
+*v.* *2,4,6-trinitroresorcinol (ácido estífnico) (CAS 82-71-3);*
+
+*w.* *Dietildifenilureia (CAS 85-98-3); dimetildifenilureia (CAS 611-92-7); metiletildifenil ureia [Centralites];*
+
+*x.* *N,N-difenilureia (difenilureia assimétrica) (CAS 603-54-3);*
+
+*y.* *Metil-N,N-difenilureia (metil difenilureia assimétrica) (CAS 13114-72-2);*
+
+*z.* *Etil-N,N-difenilureia (etil difenilureia assimétrica) (CAS 64544-71-4);*
+
+*aa.* *2-nitrodifenilamina (2-NDPA) (CAS 119-75-5);*
+
+*bb.* *4-nitrodifenilamina (4-NDPA) (CAS 836-30-6);*
+
+*cc.* *2,2-dinitropropanol (CAS 918-52-5);*
+
+*dd.* *Nitroguanidina (CAS 556-88-7) (ver o ponto 1C011.d. da Lista de Produtos e Tecnologias de Dupla Utilização da UE).*
+
+*Nota 2* *O ponto ML8. não se aplica ao perclorato de amónio (ML8.d.2.), ao NTO (ML8.a.18.) nem ao catoceno (ML8.f.4.b.), que preencham todos os seguintes critérios:*
+
+*a.* *Especialmente configurados e formulados para dispositivos de produção de gás para uso civil;*
+
+*b.* *Compostos ou misturados, com agentes ligantes ou plastizantes termoendurecidos não ativos, e de massa inferior a 250 g;*
+
+*c.* *Que tenham um máximo de 80% de perclorato de amónio (ML8.d.2.) na sua massa de material ativo;*
+
+*d.* *Que tenham no máximo 4 g de NTO (ML8.a.18.); e*
+
+*e.* *Que tenham no máximo 1 g de catoceno (ML8.f.4.b.).*

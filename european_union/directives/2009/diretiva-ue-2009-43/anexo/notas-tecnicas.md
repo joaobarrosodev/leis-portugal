@@ -1,8 +1,8 @@
-### Notas técnicas
+#### Notas técnicas
 
 *1.* *Para efeitos do ponto ML8, excluindo o ponto ML8.c.11. ou o ponto ML8.c.12., entende-se por 'mistura' uma composição de duas ou mais substâncias em que pelo menos uma está incluída nos subpontos do ponto ML8.*
 
-*2.* *Qualquer substância enumerada nos subpontos do ponto ML8 está abrangida pela presente lista, mesmo quando utilizada numa aplicação diferente da indicada. (por exemplo, o TAGN é predominantemente utilizado como explosivo, mas pode também ser utilizado como combustível ou como oxidante.)*
+*2.* *Qualquer substância enumerada nos subpontos do ponto ML8 está abrangida pela presente lista, mesmo quando utilizada numa aplicação diferente da indicada (por exemplo, o TAGN é predominantemente utilizado como explosivo, mas pode também ser utilizado como combustível ou como oxidante).*
 
 *3.* *Para efeitos do ponto ML8, entende-se por granulometria o diâmetro médio das partículas com base no peso ou no volume. As normas internacionais ou nacionais equivalentes serão usadas no processo de amostragem e determinação da granulometria.*
 
@@ -26,7 +26,7 @@ a. "Explosivos" a seguir indicados e suas 'misturas':
 
 9. DDPO (2,6-diamino-3,5-dinitropirazina-1-óxido, PZO) (CAS 194486-77-6);
 
-10. DIPAM (3,3′-diamino-2,2′,4,4′,6,6′-hexanitrobifenilo ou dipicramida) (CAS 17215-44-0);
+10. DIPAM (3,3'-diamino-2,2',4,4',6,6'-hexanitrobifenilo ou dipicramida) (CAS 17215-44-0);
 
 11. DNGU (DINGU ou dinitroglicolurilo) (CAS 55510-04-8);
 
@@ -37,6 +37,12 @@ a. DAAOF (DAAF, DAAFox ou diaminoazoxifurazano);
 b. DAAzF (diaminoazofurazano) (CAS 78644-90-3);
 
 13. HMX e seus derivados (ver também o ponto ML8.g.5. para os seus "precursores"), como se segue:
+
+a. HMX (ciclotetrametilenotetranitramina, octa-hidro-1,3,5,7-tetranitro-1,3,5,7-tetrazina, 1,3,5,7 tetranitro-1,3,5,7-tetraza-ciclooctano, octogénio ou octogene) (CAS 2691-41-0);
+
+b. Análogos difluoroaminados de HMX;
+
+c. K-55 (2,4,6,8-tetranitro-2,4,6,8-tetraazabiciclo [3,3,0]-octanona-3, tetranitrosemiglicoril, ou ceto-biciclo HMX) (CAS 130256-72-3);
 
 14. HNAD (hexanitroadamantano) (CAS 143850-71-9);
 
@@ -98,7 +104,7 @@ b. NNHT (2-nitroimino-5-nitro-hexahidro-1,3,5-triazina) (CAS 130400-13-4);
 
 32. Triazóis, como se segue:
 
-a. 5-azida-2-nitrotriazol;
+a. 5-azido-2-nitrotriazol;
 
 b. ADHTDN (4-amino-3,5-dihidrazino-1,2,4-triazol dinitramida) (CAS 1614-08-0);
 
@@ -136,10 +142,12 @@ b. Uma pressão de detonação superior a 34 GPa (340 kbar);
 
 a. BTAT (Bis(2,2,2-trinitroetil)-3,6-diaminotetrazina);
 
-b LAX-112 (3,6-diamino-1,2,4,5-tetrazina-1,4-dióxido);
+b. LAX-112 (3,6-diamino-1,2,4,5-tetrazina-1,4-dióxido);
 
-39. Material energético iónico com ponto de fusão entre os 343 K (70 °C) e os 373 K (100 °C) e uma velocidade de detonação superior a 6 800 m/s ou uma pressão de detonação superior a 18 GPa (180 kbar);
+39. Material energético iónico com ponto de fusão entre os 343 K (70°C) e os 373 K (100°C) e uma velocidade de detonação superior a 6 800 m/s ou uma pressão de detonação superior a 18 GPa (180 kbar);
 
 40. BTNEN (Bis(2,2,2-trinitroetil)-nitramina) (CAS 19836-28-3);
+
+41. FTDO (5,6-(3',4'-furazano)– 1,2,3,4-tetrazina-1,3-dióxido);
 
 *Nota* *O ponto ML8a. inclui 'co-cristais explosivos'.*

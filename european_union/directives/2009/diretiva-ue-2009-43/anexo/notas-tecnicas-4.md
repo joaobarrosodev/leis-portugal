@@ -1,9 +1,5 @@
 #### Notas técnicas
 
-*1.* *"Anticorpos anti-idiotípicos" são anticorpos que se ligam aos sítios específicos de ligação a antigénios de outros anticorpos;*
+*1.* *Não se aplica desde 2014.*
 
-*2.* *"Anticorpos monoclonais" são proteínas que se ligam a um sítio antigénico e são produzidas por um único clone de células;*
-
-*3.* *"Anticorpos policlonais" são misturas de proteínas que se ligam ao antigénio específico e são produzidas por mais de um clone de células;*
-
-*4* *"Recetores" são estruturas biológicas macromoleculares capazes de se ligar a ligandos cuja ligação afeta funções fisiológicas.*
+*2.* *Para efeitos do ponto ML17, o termo 'modificado(a)s' significa qualquer alteração estrutural, elétrica, mecânica ou outra que confira a um artigo não militar capacidades militares equivalentes às de um artigo especialmente concebido para uso militar.*
