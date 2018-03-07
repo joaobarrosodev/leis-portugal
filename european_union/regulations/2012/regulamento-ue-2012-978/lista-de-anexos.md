@@ -12,7 +12,7 @@
 | Anexo IV | – | Países beneficiários do acordo especial Países beneficiários do regime geral a que se refere o artigo 1.º, n.º 2, alínea c) |
 | --- | --- | --- |
 
-| Anexo V | – | Lista dos produtos incluídos no regime geral a que se refere o artigo 1.º, n.º 2, alínea a) |
+| Anexo V | – | Lista de produtos incluídos no regime geral referido no artigo 1.º, n.º 2, alínea a) |
 | --- | --- | --- |
 
 | Anexo VI | – | Modalidades de aplicação do artigo 8.º |
@@ -24,7 +24,7 @@
 | Anexo VIII | – | Convenções referidas no artigo 9.º |
 | --- | --- | --- |
 
-| Anexo IX | – | Lista dos produtos incluídos no regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b) |
+| Anexo IX | – | Lista de produtos incluídos no regime especial de incentivo ao desenvolvimento sustentável e à boa governação a que se refere o artigo 1.º, n.º 2, alínea b) |
 | --- | --- | --- |
 
 | Anexo X | – | Quadro de correspondência |

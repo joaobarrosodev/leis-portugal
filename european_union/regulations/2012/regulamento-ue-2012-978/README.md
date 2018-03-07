@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-01-01 | REGULAMENTO DELEGADO (UE) 2015/1979 e mais 1 ato |
 | 2017-05-19 | REGULAMENTO DELEGADO (UE) 2017/836 |
 | 2018-01-01 | leis-portugal (ato por identificar) |
+| 2018-03-07 | REGULAMENTO DELEGADO (UE) 2018/216 |
