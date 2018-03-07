@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-04-22 | DECISÃO DE EXECUÇÃO (UE) 2016/629 |
 | 2017-01-09 | DIRETIVA (UE) 2016/2309 |
 | 2017-04-13 | DECISÃO DE EXECUÇÃO (UE) 2017/695 |
+| 2018-03-07 | DIRETIVA (UE) 2018/217 DA COMISSÃO de 31 de janeiro de 2018 |
