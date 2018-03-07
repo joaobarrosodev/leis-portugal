@@ -2,7 +2,7 @@
 
 1 - Dentro do prazo fixado no n.º 1 do artigo 7.º do presente regulamento, as candidaturas são formalizadas mediante requerimento dirigido à Secretária-Geral do Ministério dos Negócios Estrangeiros através:
 
-a) De correio eletrónico, para o endereço concursoconselheiros2015@mne.pt ou,
+a) De correio eletrónico, para o endereço institucional indicado para o efeito no Aviso de abertura do concurso;
 
 b) De carta registada, com aviso de receção, para a sede do Ministério dos Negócios Estrangeiros; ou
 
@@ -17,3 +17,5 @@ a) Identificação completa, incluindo nome, filiação, naturalidade, número e
 b) Indicação da categoria que o candidato detém e serviço ou posto em que está colocado;
 
 c) Curriculum vitae comentado e outros documentos que possam comprovar a experiência, competências e desempenho profissionais para o acesso à categoria de conselheiro de embaixada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2018 - Diário da República n.º 46/2018, Série I de 2018-03-06](https://diariodarepublica.pt/dr/detalhe/portaria/65-2018-114819070), em vigor a partir de 2018-03-07

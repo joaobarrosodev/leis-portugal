@@ -6,4 +6,6 @@
 
 3 - Após homologação, o júri promove, de imediato, a publicação da lista de classificação final dos candidatos no Diário da República e publicita-a pelos meios identificados no n.º 2 do artigo 2.º.
 
-4 - Da homologação da lista cabe reclamação, a apresentar no prazo de dez dias úteis, ao Ministro de Estado e dos Negócios Estrangeiros, o qual deve decidir em igual prazo.
+4 - Da homologação da lista cabe reclamação, a apresentar no prazo de 10 dias úteis, ao Ministro dos Negócios Estrangeiros, o qual deve decidir em igual prazo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 65/2018 - Diário da República n.º 46/2018, Série I de 2018-03-06](https://diariodarepublica.pt/dr/detalhe/portaria/65-2018-114819070), em vigor a partir de 2018-03-07

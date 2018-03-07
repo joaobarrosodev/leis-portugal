@@ -10,13 +10,15 @@
 
 [Artigo 4.º — (...)](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO CONCURSO DE ACESSO À CATEGORIA DE CONSELHEIRO DE EMBAIXADA
 
 [Artigo 1.º — Abertura de concurso](anexo/artigo-0001.md)
 
 [Artigo 2.º — Publicidade](anexo/artigo-0002.md)
 
-[Artigo 3.º — Composição e funcionamento do júri](anexo/artigo-0003.md)
+[Artigo 3.º — Composição do júri](anexo/artigo-0003.md)
 
 [Artigo 4.º — Nomeação do júri](anexo/artigo-0004.md)
 
