@@ -32,8 +32,10 @@ f) Assistente operacional: Total: ...
 
 g) Outros profissionais: Total: ...
 
-2 - O pessoal afeto ao CRI deve estar sujeito ao regime de dedicação exclusiva na instituição, sem prejuízo do disposto no número seguinte.
+2 - Sem prejuízo do disposto no número seguinte, o pessoal a afetar ao CRI deve preferencialmente exercer toda a sua atividade profissional na instituição.
 
-3 - O conselho de administração pode, fundamentadamente, dispensar a exigência de dedicação exclusiva até um máximo de 20 % do pessoal de cada grupo profissional previsto nas alíneas do n.º 1.
+3 - A regra prevista no número anterior pode ser dispensada por deliberação fundamentada do conselho de administração.
 
 4 - O recrutamento de profissionais externos ao ..., E. P. E., depende da fundamentada inexistência de colaboradores com o perfil adequado às necessidades do CRI, bem como da demonstração de imprescindibilidade dos elementos pretendidos, e de concordância expressa do conselho de administração.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/71-2018-114832292), em vigor a partir de 2018-03-09

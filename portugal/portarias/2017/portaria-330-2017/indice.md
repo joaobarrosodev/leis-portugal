@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Modelo de Regulamento Interno dos CRI](anexo/anexo.md)
 
 [Anexo — Regulamento Interno do Centro de Responsabilidade Integrado](anexo-2/anexo.md)

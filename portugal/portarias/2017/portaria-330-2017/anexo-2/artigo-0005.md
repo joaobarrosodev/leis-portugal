@@ -8,4 +8,6 @@
 
 4 - Sempre que um CRI seja constituído por um único serviço clínico, o respetivo diretor acumula a função de diretor do CRI e do serviço.
 
-5 - O diretor do CRI é um médico de reconhecido mérito, em regime de exclusividade de funções no SNS e que obrigatoriamente tenha formação e competência reconhecidas em gestão.
+5 - Sem prejuízo do disposto no n.º 3 do artigo 3.º, o diretor do CRI é um médico de reconhecido mérito, que obrigatoriamente possua formação e competência reconhecidas em gestão, e deve exercer toda a sua atividade profissional na instituição
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/71-2018-114832292), em vigor a partir de 2018-03-09
