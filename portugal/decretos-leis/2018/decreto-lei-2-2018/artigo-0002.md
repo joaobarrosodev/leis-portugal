@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Alteração ao Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social
 
-Os artigos 139.º, 140.º, 145.º, 146.º, 151.º, 152.º, 155.º, 157.º, 159.º, 161.º, 162.º, 163.º, 164.º, 165.º, 166.º, 168.º e 283.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado em anexo à Lei n.º 110/2009, de 16 de setembro, alterada pela Lei n.º 119/2009, de 30 de dezembro, pelo Decreto-Lei n.º 140-B/2010, de 30 de dezembro, e pelas Leis n.os 55-A/2010, de 31 de dezembro, 64-B/2011, de 30 de dezembro, 20/2012, de 14 de maio, 66-B/2012, de 31 de dezembro, 83-C/2013, de 31 de dezembro, 82-B/2014, de 31 de dezembro, 42/2016, de 28 de dezembro, e 93/2017, de 1 de agosto, passam a ter a seguinte redação:
+Os artigos 139.º, 140.º, 145.º, 146.º, 151.º, 152.º, 155.º, 157.º, 159.º, 161.º, 162.º, 163.º, 164.º, 165.º, 166.º, 168.º e 283.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado em anexo à Lei n.º 110/2009, de 16 de setembro, alterada pela Lei n.º 119/2009, de 30 de dezembro, pelo Decreto-Lei n.º 140-B/2010, de 30 de dezembro, pelas Leis n.os 55-A/2010, de 31 de dezembro, 64-B/2011, de 30 de dezembro, 20/2012, de 14 de maio, 66-B/2012, de 31 de dezembro, 83-C/2013, de 31 de dezembro, 82-B/2014, de 31 de dezembro, e 42/2016, de 28 de dezembro, e pelo Decreto-Lei n.º 93/2017, de 1 de agosto, passam a ter a seguinte redação:
 
 «Artigo 139.º
 
@@ -170,7 +170,7 @@ Artigo 163.º
 
 3 - Sempre que o rendimento relevante seja apurado nos termos do n.º 3 do artigo anterior, a base de incidência mensal corresponde ao duodécimo do lucro tributável, com o limite mínimo de 1,5 vezes o valor do IAS, sendo fixada em outubro para produzir efeitos no ano civil seguinte.
 
-4 - A base de incidência contributiva dos trabalhadores independentes com rendimento relevante mensal médio apurado trimestralmente de montante igual ou superior a 4 vezes o valor do IAS, que acumulem atividade com atividade profissional por conta de outrem nos termos da alínea a) do artigo 157.º, corresponde ao valor que ultrapasse aquele limite.
+4 - A base de incidência contributiva dos trabalhadores independentes com rendimento relevante mensal médio apurado trimestralmente de montante igual ou superior a 4 vezes o valor do IAS, que acumulem atividade com atividade profissional por conta de outrem nos termos da alínea a) do n.º 1 do artigo 157.º, corresponde ao valor que ultrapasse aquele limite.
 
 5 - A base de incidência contributiva considerada em cada mês tem como limite máximo 12 vezes o valor do IAS.
 
@@ -245,3 +245,5 @@ Artigo 283.º
 2 - [...].
 
 3 - [...].»
+
+> Alterado pelo/a [Declaração de Retificação n.º 9/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-2018-114834168), publicado em 2018-03-09.

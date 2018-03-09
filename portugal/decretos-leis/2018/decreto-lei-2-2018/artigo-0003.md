@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Aditamento ao Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social
 
-São aditados ao Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado em anexo à Lei n.º 110/2009, de 16 de setembro, alterada pela Lei n.º 119/2009, de 30 de dezembro, pelo Decreto-Lei n.º 140-B/2010, de 30 de dezembro, e pelas Leis n.os 55-A/2010, de 31 de dezembro, 64-B/2011, de 30 de dezembro, 20/2012, de 14 de maio, 66-B/2012, de 31 de dezembro, 83-C/2013, de 31 de dezembro, 82-B/2014, de 31 de dezembro, 42/2016, de 28 de dezembro, e 93/2017, de 1 de agosto, os artigos 151.º-A, 164.º-A e 283.º-A, com a seguinte redação:
+São aditados ao Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado em anexo à Lei n.º 110/2009, de 16 de setembro, alterada pela Lei n.º 119/2009, de 30 de dezembro, pelo Decreto-Lei n.º 140-B/2010, de 30 de dezembro, pelas Leis n.os 55-A/2010, de 31 de dezembro, 64-B/2011, de 30 de dezembro, 20/2012, de 14 de maio, 66-B/2012, de 31 de dezembro, 83-C/2013, de 31 de dezembro, 82-B/2014, de 31 de dezembro, e 42/2016, de 28 de dezembro, e pelo Decreto-Lei n.º 93/2017, de 1 de agosto, os artigos 151.º-A, 164.º-A e 283.º-A, com a seguinte redação:
 
 «Artigo 151.º-A
 
@@ -30,7 +30,7 @@ Artigo 164.º-A
 
 Revisão anual
 
-1 - Os serviços da segurança social procedem, anualmente, à revisão das declarações relativas ao ano anterior com base na comunicação de rendimentos efetuada nos termos do n.º 7 do artigo 162.º e notificam o trabalhador independente das diferenças apuradas.
+1 - Os serviços da segurança social procedem, anualmente, à revisão das declarações relativas ao ano anterior com base na comunicação de rendimentos efetuada nos termos do n.º 6 do artigo 162.º e notificam o trabalhador independente das diferenças apuradas.
 
 2 - O pagamento de contribuições resultante da revisão é considerado, para todos os efeitos, como efetuado fora do prazo.
 
@@ -39,3 +39,5 @@ Artigo 283.º-A
 Efeitos específicos no registo de remunerações
 
 As remunerações registadas nas situações dos trabalhadores independentes com rendimento relevante mensal médio apurado trimestralmente de montante igual ou superior a 4 vezes o valor do IAS, que acumulem atividade com atividade profissional por conta de outrem nos termos da alínea a) do artigo 157.º, apenas relevam para determinação da remuneração de referência nas eventualidades de invalidez, velhice e morte.»
+
+> Alterado pelo/a [Declaração de Retificação n.º 9/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-2018-114834168), publicado em 2018-03-09.
