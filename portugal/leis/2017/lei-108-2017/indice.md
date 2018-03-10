@@ -83,3 +83,5 @@
 [Artigo 33.º — Regulamentação](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
