@@ -14,6 +14,8 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+[Artigo 6.º-A](artigo-0006-a.md)
+
 [Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º](artigo-0008.md)
@@ -38,7 +40,13 @@
 
 [Artigo 18.º](artigo-0018.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
+
+### Lista das pessoas singulares e coletivas, entidades e organismos referidos no artigo 2 º
+
+[Pessoas](anexo-i/pessoas.md)
+
+[Entidades](anexo-i/entidades.md)
 
 ## ANEXO II
 
@@ -101,11 +109,3 @@
 [REINO UNIDO](anexo-ii/reino-unido.md)
 
 [Endereço da Comissão Europeia para o envio das notificações:](anexo-ii/endereco-da-comissao-europeia-para-o-envio-das-notificacoes.md)
-
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/e0de37d1-e681-4073-b766-ec4e340aa04c.0015.02/DOC_5#src.E0001)) Ver página 16 do presente Jornal Oficial.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/e0de37d1-e681-4073-b766-ec4e340aa04c.0015.02/DOC_5#src.E0002)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
-
-> ([^3^](http://publications.europa.eu/resource/cellar/e0de37d1-e681-4073-b766-ec4e340aa04c.0015.02/DOC_5#src.E0003)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
