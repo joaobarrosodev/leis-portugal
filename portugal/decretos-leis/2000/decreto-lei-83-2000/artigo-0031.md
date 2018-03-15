@@ -16,11 +16,13 @@ c) Os Presidentes dos Governos Regionais, quando destinado a personalidades das 
 
 a) Os serviços e embaixadas de Portugal designados por despacho do Ministro dos Negócios Estrangeiros;
 
-b) A Secretaria-Geral do Ministério da Administração Interna (SG/MAI);
+b) O Serviço de Estrangeiros e Fronteiras (SEF);
 
 c) Os serviços designados pelos governos regionais.
 
 5 - A concessão de passaporte especial pelas embaixadas deve ser comunicada, de imediato, à Secretaria-Geral do Ministério dos Negócios Estrangeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 19/2018 - Diário da República n.º 52/2018, Série I de 2018-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2018-114857711), em vigor a partir de 2018-03-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 138/2006 - Diário da República n.º 143/2006, Série I de 2006-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2006-539241), em vigor a partir de 2006-07-31
 

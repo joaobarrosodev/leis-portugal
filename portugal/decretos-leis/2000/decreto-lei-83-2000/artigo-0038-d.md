@@ -8,7 +8,7 @@ b) Os governos regionais, através do secretário regional competente, nos termo
 
 c) As autoridades consulares portuguesas declaradas competentes para o efeito pelo Ministro dos Negócios Estrangeiros;
 
-d) O Centro Emissor para a Rede Consular do Ministério dos Negócios Estrangeiros;
+d) (Revogada);
 
 e) (Revogada.)
 
@@ -17,6 +17,8 @@ e) (Revogada.)
 a) Uma indisponibilidade momentânea do sistema de concessão dos passaportes;
 
 b) A circunstância de a entidade competente não se encontrar acreditada como centro emissor de passaportes.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 19/2018 - Diário da República n.º 52/2018, Série I de 2018-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/19-2018-114857711), em vigor a partir de 2018-03-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 97/2011 - Diário da República n.º 181/2011, Série I de 2011-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2011-671034), em vigor a partir de 2011-09-21
 
