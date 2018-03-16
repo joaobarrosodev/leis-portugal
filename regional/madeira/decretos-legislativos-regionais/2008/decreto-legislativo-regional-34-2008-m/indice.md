@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Contratação excluída](artigo-0003.md)
 
-[Artigo 4.º — Escolha do procedimento](artigo-0004.md)
+[Artigo 4.º — Escolha do procedimento e redução do contrato a escrito](artigo-0004.md)
 
 [Artigo 5.º — Impedimentos](artigo-0005.md)
 
@@ -17,6 +17,10 @@
 [Artigo 7.º — Documentos de habilitação](artigo-0007.md)
 
 [Artigo 8.º — Escolha das entidades convidadas](artigo-0008.md)
+
+[Artigo 8.º-A — Gestor do Contrato](artigo-0008-a.md)
+
+[Artigo 8.º-B — Valor da caução](artigo-0008-b.md)
 
 [Artigo 9.º — Posse administrativa e constituição de servidões](artigo-0009.md)
 
