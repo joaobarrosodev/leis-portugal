@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-03-11 | REGULAMENTO (UE) 2016/239 |
 | 2016-04-01 | leis-portugal (ato por identificar) |
 | 2017-07-28 | REGULAMENTO (UE) 2017/1237 DA COMISSÃO de 7 de julho de 2017 |
+| 2018-03-19 | REGULAMENTO (UE) 2018/290 |
