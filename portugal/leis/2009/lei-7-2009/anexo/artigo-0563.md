@@ -4,6 +4,8 @@
 
 2 - Decorrido um ano desde a publicidade da decisão condenatória sem que o agente tenha sido novamente condenado por contra-ordenação grave ou muito grave, é a mesma eliminada do registo referido no artigo anterior.
 
-3 - O disposto no n.º 1 não se aplica no caso de contraordenação a que se refere o n.º 4 do artigo 29.º.
+3 - O disposto no n.º 1 não se aplica no caso de contraordenação a que se refere o n.º 5 do artigo 29.º.
+
+> Retificado pelo/a [Declaração de Retificação n.º 28/2017 - Diário da República n.º 190/2017, Série I de 2017-10-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/28-2017-108238705)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01

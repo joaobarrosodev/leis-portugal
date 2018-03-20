@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-04-02 | Lei n.º 8/2016 |
 | 2016-09-22 | Lei n.º 28/2016 |
 | 2017-10-01 | Lei n.º 73/2017 |
+| 2018-03-20 | Lei n.º 14/2018 |

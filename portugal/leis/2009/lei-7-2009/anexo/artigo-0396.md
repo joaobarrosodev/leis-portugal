@@ -1,4 +1,4 @@
-###### Artigo 396.º — Indemnização devida ao trabalhador
+###### Artigo 396.º — Indemnização ou compensação devida ao trabalhador
 
 1 - Em caso de resolução do contrato com fundamento em facto previsto no n.º 2 do artigo 394.º, o trabalhador tem direito a indemnização, a determinar entre 15 e 45 dias de retribuição base e diuturnidades por cada ano completo de antiguidade, atendendo ao valor da retribuição e ao grau da ilicitude do comportamento do empregador, não podendo ser inferior a três meses de retribuição base e diuturnidades.
 
@@ -7,3 +7,7 @@
 3 - O valor da indemnização pode ser superior ao que resultaria da aplicação do n.º 1 sempre que o trabalhador sofra danos patrimoniais e não patrimoniais de montante mais elevado.
 
 4 - No caso de contrato a termo, a indemnização não pode ser inferior ao valor das retribuições vincendas.
+
+5 - Em caso de resolução do contrato com o fundamento previsto na alínea d) do n.º 3 do artigo 394.º, o trabalhador tem direito a compensação calculada nos termos do artigo 366.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 14/2018 - Diário da República n.º 55/2018, Série I de 2018-03-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2018-114886221), em vigor a partir de 2018-03-20

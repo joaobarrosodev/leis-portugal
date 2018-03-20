@@ -748,7 +748,9 @@
 
 [Artigo 285.º — Efeitos de transmissão de empresa ou estabelecimento](anexo/artigo-0285.md)
 
-[Artigo 286.º — Informação e consulta de representantes dos trabalhadores](anexo/artigo-0286.md)
+[Artigo 286.º — Informação e consulta dos trabalhadores e de representantes dos trabalhadores](anexo/artigo-0286.md)
+
+[Artigo 286.º-A — Direito de oposição do trabalhador](anexo/artigo-0286-a.md)
 
 [Artigo 287.º — Representação dos trabalhadores após a transmissão](anexo/artigo-0287.md)
 
@@ -1030,7 +1032,7 @@
 
 [Artigo 395.º — Procedimento para resolução de contrato pelo trabalhador](anexo/artigo-0395.md)
 
-[Artigo 396.º — Indemnização devida ao trabalhador](anexo/artigo-0396.md)
+[Artigo 396.º — Indemnização ou compensação devida ao trabalhador](anexo/artigo-0396.md)
 
 [Artigo 397.º — Revogação da resolução](anexo/artigo-0397.md)
 
