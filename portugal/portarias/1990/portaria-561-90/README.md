@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-01-20 | Portaria n.º 27/2001 |
 | 2004-01-22 | Portaria n.º 80/2004 |
 | 2010-12-08 | Portaria n.º 1220/2010 |
+| 2018-03-24 | Portaria n.º 82/2018 |

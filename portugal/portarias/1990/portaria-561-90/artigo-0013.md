@@ -2,7 +2,7 @@
 
 1 - Nos períodos a seguir mencionados, não é permitido pescar, manter a bordo, transbordar, desembarcar, reter, transportar, armazenar, expor ou colocar à venda as seguintes espécies:
 
-a) Lampreia - de 1 de Maio a 31 de Dezembro, inclusive;
+a) Lampreia - de 1 de maio a 31 de dezembro, inclusive, bem como no período de defeso intermédio, entre o pôr-do-sol do dia 29 de março e o pôr-do-sol do dia 3 de abril;
 
 b) Sável e savelha - de 1 de Junho a 31 de Janeiro, inclusive;
 
@@ -18,9 +18,15 @@ g) Solha - de 1 de Março a 31 de Maio, inclusive.
 
 h) (Revogada.)
 
-2 - Dentro das épocas hábeis de pesca, por despacho do membro do Governo competente em matéria de pescas, pode ser restringida a utilização de determinadas artes e estabelecidos defesos, tendo em conta a necessidade de conservação e gestão dos recursos ocorrentes.
+2 - No período de defeso intermédio estabelecido na alínea a) do número anterior é ainda interdita a utilização de redes de tresmalho de deriva.
+
+3 - Dentro das épocas hábeis de pesca, por despacho do membro do Governo competente em matéria de pescas, pode ser restringida a utilização de determinadas artes e estabelecidos defesos, tendo em conta a necessidade de conservação e gestão dos recursos ocorrentes.
 
 Artigo 16.º
+
+4 - O período de defeso intermédio previsto na alínea a) do n.º 1 pode ser alterado por despacho do Diretor-Geral de Recursos Naturais, Segurança e Serviços Marítimos, tendo em conta as necessidades de conservação e gestão dos recursos, ouvidos os representantes do setor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 82/2018 - Diário da República n.º 59/2018, Série I de 2018-03-23](https://diariodarepublica.pt/dr/detalhe/portaria/82-2018-114908240), em vigor a partir de 2018-03-24
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1220/2010 - Diário da República n.º 234/2010, Série I de 2010-12-03](https://diariodarepublica.pt/dr/detalhe/portaria/1220-2010-306641), em vigor a partir de 2010-12-08
 
