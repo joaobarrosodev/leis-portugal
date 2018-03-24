@@ -22,8 +22,8 @@ h) Dinamizar e coordenar a rede interministerial de agentes de modernização e 
 
 i) Promover a realização de estudos, análises estatísticas e prospetivas e estimular atividades de investigação, de desenvolvimento tecnológico e de divulgação de boas práticas, nas áreas da simplificação administrativa e regulatória e da administração eletrónica;
 
-j) Propor a criação e dirigir equipas de projeto, de natureza transitória e interministerial ou interdepartamental, para concretização, desenvolvimento e avaliação de ações de modernização e da simplificação administrativa e regulatória, designadamente através de avaliação de encargos administrativos da legislação, na vertente da sua simplificação corretiva.
+j) Propor a criação e dirigir equipas de projeto, de natureza transitória e interministerial ou interdepartamental, para concretização, desenvolvimento e avaliação de ações de modernização e da simplificação administrativa e regulatória, designadamente através de avaliação de encargos administrativos da legislação, na vertente da sua simplificação corretiva, bem como para desenvolvimento e operação de serviços de tecnologias de informação e comunicação.
 
-3 - A AMA, I. P., é equiparada a entidade pública empresarial, para efeitos de desenvolvimento e gestão de redes de lojas para os cidadãos e para as empresas.
+3 - A AMA, I. P., é equiparada a entidade pública empresarial, para efeitos de desenvolvimento e gestão de redes de lojas para os cidadãos e para empresas, bem como para o desenvolvimento e operação de serviços de tecnologias de informação e comunicação.
 
-> Nota: [Artigo 8.º, Decreto-Lei n.º 96/2025 - Diário da República n.º 160/2025, Série I de 2025-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2025-932837040) As alterações introduzidas nas alíneas b), c), e), h), i) e k) do n.º 2 do presente artigo entram em vigor no dia 20 de outubro de 2025.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2018 - Diário da República n.º 59/2018, Série I de 2018-03-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2018-114908238), em vigor a partir de 2018-03-24
