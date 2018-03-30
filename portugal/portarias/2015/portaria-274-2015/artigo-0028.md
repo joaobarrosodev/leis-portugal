@@ -8,12 +8,14 @@ b) Cumprirem as condições legais necessárias ao exercício da respetiva ativi
 
 c) Terem a situação tributária e contributiva regularizada perante a administração fiscal e a segurança social, sem prejuízo do disposto no n.º 2;
 
-d) Terem a situação regularizada em matéria de reposições no âmbito do financiamento do FEADER e do FEAGA, ou terem constituído garantia a favor do IFAP, I. P.;
+d) Terem a situação regularizada em matéria de reposições no âmbito do financiamento do FEADER e do FEAGA, ou terem constituído garantia a favor do IFAP, I. P., sem prejuízo do disposto no n.º 3;
 
 e) Não terem sido condenados em processo-crime por factos que envolvam disponibilidades financeiras no âmbito do FEADER e do FEAGA;
 
-f) Deterem um sistema de contabilidade organizada ou simplificada nos termos da legislação em vigor.
+f) Deterem um sistema de contabilidade organizada ou simplificada nos termos da legislação em vigor, sem prejuízo do disposto no n.º 3.
 
 2 - A condição prevista na alínea c) do n.º 1 pode ser aferida até à data de apresentação do primeiro pedido de pagamento.
 
-3 - A condição prevista na alínea f) do n.º 1 pode ser demonstrada até à data de aceitação da concessão do apoio.
+3 - As condições previstas nas alíneas d) e f) do n.º 1 podem ser demonstradas até à data de aceitação da concessão do apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 89/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613), em vigor a partir de 2018-04-30

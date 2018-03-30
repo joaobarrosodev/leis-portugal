@@ -10,4 +10,6 @@
 
 5 - Os critérios de realização das visitas ao local da operação durante o seu período de execução são definidos de acordo com o disposto no Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro.
 
-6 - No caso das operações com custos definidos exclusivamente através de tabelas normalizadas de custos unitários, o pagamento apenas é realizado após visita ao local da operação.
+6 - No caso de pedidos de pagamento com despesas definidas através de tabelas normalizadas de custos unitários, o pagamento apenas é realizado após visita ao local da operação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 89/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613), em vigor a partir de 2018-04-30

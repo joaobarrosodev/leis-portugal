@@ -18,7 +18,7 @@ g) Manter a atividade e as condições legais necessárias ao exercício da mesm
 
 h) Não locar ou alienar os equipamentos, os povoamentos florestais e as instalações cofinanciadas, durante o período de cinco anos a contar da data de aceitação da concessão do apoio, ou até à data da conclusão da operação, se esta ultrapassar os cinco anos, sem prévia autorização da autoridade de gestão;
 
-i) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário, exceto em situações devidamente justificadas ou nas operações exclusivamente baseadas em custos definidos através de tabelas normalizadas;
+i) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário, exceto em situações devidamente justificadas ou nas operações com despesas definidas através de tabelas normalizadas de custos unitários;
 
 j) Permitir o acesso aos locais de realização dos investimentos e àqueles onde se encontrem os elementos e documentos necessários ao acompanhamento e controlo do projeto aprovado;
 
@@ -29,3 +29,5 @@ l) Dispor de um processo relativo à operação, preferencialmente em suporte di
 m) Assegurar o fornecimento de elementos necessários às atividades de monitorização e de avaliação dos investimentos e participar em processos de inquirição relacionados com as mesmas;
 
 n) Adotar comportamentos que respeitem os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 89/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613), em vigor a partir de 2018-04-30
