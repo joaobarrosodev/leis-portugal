@@ -8,8 +8,22 @@ b) Incidam em territórios rurais;
 
 c) Apresentem coerência técnica, económica e financeira;
 
-d) Contribuam para a melhoria da estrutura das populações piscícolas e da composição das comunidades aquáticas, assim como para a promoção, valorização e divulgação da pesca ou para a sistematização de informação com ela relacionada.
+d) Contribuam para uma ou mais das seguintes melhorias no sistema pesqueiro:
 
-e) Tenham um custo total elegível, apurado em sede de análise, inferior ou igual a 75.000 euros.
+i) Reabilitação ou recuperação do habitat;
 
-2 - O cumprimento das condições previstas nas alíneas a) e d) do número anterior está sujeita a confirmação por parte do ICNF, I. P., mediante solicitação por parte da autoridade de gestão.
+ii) Melhoria da conetividade longitudinal para as espécies aquícolas;
+
+iii) Melhoria da composição e estrutura das populações piscícolas;
+
+iv) Melhoria na estrutura e funcionamento do ecossistema aquático;
+
+v) Promoção, valorização e divulgação da pesca e dos produtos da pesca;
+
+vi) Melhoria na aquisição, tratamento e disponibilização de informação sobre a pesca, os recursos aquícolas e a gestão pesqueira.
+
+e) (Revogada.)
+
+2 - O cumprimento das condições previstas nas alíneas a) e d) do número anterior está sujeita a confirmação por parte do ICNF, I. P..
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 90/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/90-2018-114944614), em vigor a partir de 2018-03-30

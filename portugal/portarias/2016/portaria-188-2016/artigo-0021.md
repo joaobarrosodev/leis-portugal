@@ -6,8 +6,10 @@
 
 3 - O parecer referido no n.º 1 é emitido num prazo máximo de 45 dias úteis contados a partir da data limite de apresentação das candidaturas e, quando emitido pelas DRAP, é remetido à autoridade de gestão.
 
-4 - O secretariado técnico aplica os critérios de seleção, em função do princípio da coesão territorial e da dotação orçamental referida no respetivo anúncio e submete à decisão do gestor a aprovação das candidaturas.
+4 - O secretariado técnico aplica os critérios de seleção, em função dos princípios gerais aplicáveis e da dotação orçamental referida no respetivo anúncio, e submete à decisão do gestor a aprovação das candidaturas.
 
 5 - Antes de ser adotada a decisão final os candidatos são ouvidos, nos termos do Código de Procedimento Administrativo, designadamente quanto à eventual intenção de indeferimento total ou parcial e respetivos fundamentos.
 
 6 - As candidaturas são objeto de decisão pelo gestor no prazo de 60 dias úteis contados a partir da data limite para a respetiva apresentação, após audição da comissão de gestão, sendo a mesma comunicada aos candidatos pela autoridade de gestão, no prazo máximo de 5 dias úteis a contar da data da sua emissão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 90/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/90-2018-114944614), em vigor a partir de 2018-03-30

@@ -4,10 +4,12 @@
 
 a) Incidam em ZCN, ZCM, ZCT ou ZCA;
 
-b) Apresentem coerência técnica, nomeadamente no que respeita à conformidade com o POEC ou com PG, aprovados pelo ICNF, I. P., bem como coerência económica e financeira;
+b) Apresentem coerência técnica, nomeadamente no que respeita à conformidade com o POEC ou com PG, aprovados pelo ICNF, I. P.;
 
 c) Se desenvolvam em territórios rurais;
 
-d) Tenham um custo total elegível, apurado em sede de análise, inferior ou igual a 75.000 euros.
+d)  (Revogada.)
 
-2 - O cumprimento da condição prevista na alínea a) do número anterior está sujeita a confirmação por parte do ICNF, I. P., mediante solicitação por parte da autoridade de gestão.
+2 - O cumprimento da condição prevista na alínea a) do número anterior está sujeita à disponibilização, por parte do ICNF, I. P., do limite atualizado das zonas de caça abrangidas pelos pedidos de apoio apresentados, no Sistema de Identificação Parcelar (SIP) do IFAP, I. P..
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 90/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/90-2018-114944614), em vigor a partir de 2018-03-30
