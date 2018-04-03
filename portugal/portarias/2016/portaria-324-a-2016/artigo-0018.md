@@ -15,3 +15,5 @@ d) O prazo para a apresentação das propostas;
 e) O prazo da obrigação de manutenção das propostas, quando superior ao previsto no artigo 65.º do CCP.
 
 3 - O convite pode ainda conter regras específicas sobre a fase de apresentação e análise das propostas e adjudicação, considerando, designadamente, que podem ser adjudicadas propostas por lotes, desde que não tenham por efeito impedir, restringir ou falsear a concorrência.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 92/2018 - Diário da República n.º 64/2018, Série I de 2018-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-114952498), em vigor a partir de 2018-04-03

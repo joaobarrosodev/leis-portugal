@@ -25,3 +25,5 @@ i) Experiência e qualificação técnica dos formadores;
 j) Relevância das atividades propostas no plano de formação, face aos domínios temáticos previstos.
 
 3 - Os fatores e os subfactores são valorados de acordo com os coeficientes de ponderação divulgados no programa do concurso.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 92/2018 - Diário da República n.º 64/2018, Série I de 2018-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-114952498), em vigor a partir de 2018-04-03

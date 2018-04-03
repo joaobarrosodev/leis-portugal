@@ -1,23 +1,15 @@
-###### Artigo 21.º — Análise das propostas
+###### Artigo 21.º — Análise e decisão das candidaturas
 
-1 - A autoridade de gestão analisa as propostas em todos os seus atributos e aplica o modelo de avaliação.
+1 - A autoridade de gestão analisa e emite parecer sobre as candidaturas, do qual consta a apreciação do cumprimento dos critérios de elegibilidade da operação, e do beneficiário, bem como a aplicação dos critérios referidos no artigo 8.º-A, o apuramento do montante do custo total elegível e o nível de apoio previsional.
 
-2 - São excluídas as propostas:
+2 - Sem prejuízo do disposto no n.º 3 do artigo 11.º do Decreto-Lei n.º 159/2014, de 27 de outubro, são solicitados aos candidatos, quando se justifique, os documentos exigidos no formulário de candidatura ou elementos complementares, constituindo a falta de entrega dos mesmos ou a ausência de resposta, fundamento para a não aprovação da candidatura.
 
-a) Que não apresentem algum dos atributos submetidos à concorrência, nos termos do disposto na alínea b) do n.º 1 do artigo 57.º do CCP;
+3 - O parecer referido no n.º 1 é emitido num prazo máximo de 45 dias úteis contados a partir da data limite para apresentação das candidaturas.
 
-b) Que não cumpram os critérios de elegibilidade das operações previstos no artigo 7.º da presente portaria;
+4 - O secretariado técnico aplica os critérios de seleção, em função do princípio da coesão territorial e da dotação orçamental referida no respetivo anúncio e submete à decisão do gestor a aprovação das candidaturas.
 
-c) Que apresentem atributos que violem os parâmetros base fixados no caderno de encargos ou que apresentem quaisquer termos ou condições que violem aspetos da execução do regime de aplicação dos apoios não submetidos à concorrência, sem prejuízo do disposto nos n.os 4 a 6 e 8 a 11 do artigo 49.º do CCP;
+5 - Antes de ser adotada a decisão final os candidatos são ouvidos, nos termos do Código do Procedimento Administrativo, designadamente quanto à eventual intenção de indeferimento total ou parcial e respetivos fundamentos.
 
-d) Impossíveis de avaliar em virtude da forma de apresentação de algum dos respetivos atributos;
+6 - As candidaturas são objeto de decisão pelo gestor no prazo de 60 dias úteis contados a partir da data limite para a respetiva apresentação, após audição da comissão de gestão, sendo a mesma comunicada aos candidatos pela autoridade de gestão, no prazo máximo de cinco dias úteis a contar da data da sua emissão.
 
-e) Cujo preço contratual, tal como definido no CCP, seja superior ao preço base;
-
-f) Cujo preço total seja anormalmente baixo e os esclarecimentos justificativos não tenham sido apresentados ou considerados nos termos do disposto no artigo seguinte;
-
-g) Cujas prestações decorrentes da execução da operação implicariam a violação de quaisquer vinculações legais ou regulamentares aplicáveis;
-
-h) Cuja análise revele a existência de fortes indícios de atos, acordos, práticas ou informações suscetíveis de falsear as regras de concorrência.
-
-3 - A exclusão de quaisquer propostas com fundamento no disposto nas alíneas f) e h) do número anterior deve ser imediatamente comunicada à Autoridade da Concorrência.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 92/2018 - Diário da República n.º 64/2018, Série I de 2018-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-114952498), em vigor a partir de 2018-04-03

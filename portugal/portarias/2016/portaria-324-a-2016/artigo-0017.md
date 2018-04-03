@@ -31,3 +31,5 @@ h) Cuja análise revele que os respetivos candidatos não preenchem os requisito
 7 - A decisão de qualificação é notificada aos candidatos no prazo máximo de 30 dias após o termo do prazo fixado para a apresentação das candidaturas, sem prejuízo da possibilidade de fixação no anúncio de um prazo superior.
 
 8 - Os candidatos qualificados passam à fase seguinte em condições de igualdade.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 92/2018 - Diário da República n.º 64/2018, Série I de 2018-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-114952498), em vigor a partir de 2018-04-03

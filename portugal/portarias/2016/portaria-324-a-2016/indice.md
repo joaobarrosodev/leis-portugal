@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Despesas elegíveis e não elegíveis](artigo-0008.md)
 
+[Artigo 8.º-A — Critérios de seleção das candidaturas](artigo-0008-a.md)
+
 [Artigo 9.º — Obrigações dos beneficiários](artigo-0009.md)
 
 [Artigo 10.º — Forma, nível e limites do apoio](artigo-0010.md)
@@ -30,13 +32,13 @@
 
 [Artigo 11.º — Aplicação do Código dos Contratos Públicos](artigo-0011.md)
 
-[Artigo 12.º — Anúncio](artigo-0012.md)
+[Artigo 12.º — Anúncios](artigo-0012.md)
 
 [Artigo 13.º — Qualificação](artigo-0013.md)
 
 [Artigo 14.º — Candidatura](artigo-0014.md)
 
-[Artigo 15.º — Modo de apresentação das candidaturas](artigo-0015.md)
+[Artigo 15.º — Apresentação das candidaturas](artigo-0015.md)
 
 [Artigo 16.º — Lista dos candidatos e consulta das candidaturas apresentadas](artigo-0016.md)
 
@@ -48,7 +50,7 @@
 
 [Artigo 20.º — Apresentação das propostas](artigo-0020.md)
 
-[Artigo 21.º — Análise das propostas](artigo-0021.md)
+[Artigo 21.º — Análise e decisão das candidaturas](artigo-0021.md)
 
 [Artigo 22.º — Esclarecimentos sobre as propostas](artigo-0022.md)
 
@@ -72,7 +74,7 @@
 
 [Artigo 32.º — Controlo](artigo-0032.md)
 
-[Artigo 33.º — Reduções e exclusões](artigo-0033.md)
+[Artigo 33.º — Reduções, suspensões e exclusões](artigo-0033.md)
 
 [Artigo 34.º — Entrada em vigor e produção de efeitos](artigo-0034.md)
 

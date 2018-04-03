@@ -9,3 +9,5 @@ b) Documentos que, em função das prestações decorrentes do regime de aplica�
 c) Quaisquer outros documentos que o concorrente considere indispensáveis para os efeitos do disposto na parte final da alínea anterior.
 
 2 - Quando a proposta seja apresentada por uma parceria, a declaração referida na alínea a) do n.º 1 deve ser assinada por todas as entidades parceiras com intervenção nas operações propostas.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 92/2018 - Diário da República n.º 64/2018, Série I de 2018-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-114952498), em vigor a partir de 2018-04-03

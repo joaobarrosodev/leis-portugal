@@ -1,27 +1,19 @@
-###### Artigo 12.º — Anúncio
+###### Artigo 12.º — Anúncios
 
-1 - O procedimento inicia-se com a publicação de anúncio no portal do Portugal 2020, em www.portugal2020.pt, e no portal do PDR2020, em www.pdr-2020.pt, publicitado em dois órgãos de comunicação social e no Jornal Oficial da União Europeia, do qual consta o programa do concurso e o caderno de encargos.
+1 - Os anúncios dos períodos de apresentação das candidaturas são aprovados pelo gestor, após audição da comissão de gestão, e indicam, nomeadamente, o seguinte:
 
-2 - O programa referido no número anterior deve indicar, nomeadamente:
+a) Os objetivos e as prioridades visadas;
 
-a) A identificação do concurso;
+b) A tipologia das operações a apoiar;
 
-b) A entidade adjudicante;
+c) A dotação orçamental a atribuir;
 
-c) A identificação dos apoios a disponibilizar e dos lotes constituídos para o efeito;
+d) O número máximo de candidaturas admitidas por beneficiário;
 
-d) O endereço do sítio da Internet onde o caderno de encargos se encontra disponível;
+e) Os critérios de seleção e respetivos fatores, fórmulas, ponderação e critério de desempate, em função dos objetivos e prioridades fixados, bem como a pontuação mínima para seleção;
 
-e) Os documentos de habilitação, diretamente relacionados com o objeto do contrato a celebrar, a apresentar nos termos do disposto no artigo 81.º do CCP;
+f) A forma, o nível e os limites dos apoios a conceder, respeitando o disposto no artigo 10.º
 
-f) O prazo para a apresentação das candidaturas, com respeito pelos prazos mínimos fixados no CCP;
+2 - Os anúncios são divulgados pela autoridade de gestão, no portal do Portugal 2020, em www.portugal2020.pt e no portal do PDR 2020, em www.pdr-2020.pt e publicitados em dois órgãos de comunicação social.
 
-g) Os documentos que constituem a candidatura, que podem ser redigidos em língua estrangeira nos termos do disposto no n.º 3 do artigo 169.º do CCP;
-
-h) O prazo para a apresentação dos documentos de habilitação pelo adjudicatário, bem como o prazo a conceder pela entidade adjudicante para a supressão de irregularidades detetadas nos documentos apresentados que possam levar à caducidade da adjudicação nos termos do disposto no artigo 86.º do CCP;
-
-i) O modelo de avaliação das propostas, explicitando claramente os fatores e eventuais subfactores relativos aos aspetos de execução submetidos à concorrência pelo caderno de encargos, os valores dos respetivos coeficientes de ponderação e, relativamente a cada um dos fatores ou subfactores elementares, a respetiva escala de pontuação, bem como a expressão matemática ou o conjunto ordenado de diferentes atributos suscetíveis de serem propostos que permita a atribuição das pontuações parciais, assente no critério de adjudicação da proposta economicamente mais vantajosa;
-
-j) O prazo para a decisão de qualificação, quando superior ao previsto no artigo 187.º do CCP.
-
-3 - A autoridade de gestão é o órgão competente para prestar esclarecimentos.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 92/2018 - Diário da República n.º 64/2018, Série I de 2018-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/92-2018-114952498), em vigor a partir de 2018-04-03
