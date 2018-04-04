@@ -78,16 +78,32 @@
 
 [Artigo 32.º — Mata Nacional do Pinhal do Rei](artigo-0032.md)
 
-[Artigo 33.º — Biótopo - Programa Corine](artigo-0033.md)
+[Artigo 33.º — Perímetro de rega do Lis](artigo-0033.md)
 
-[Artigo 34.º — Perímetro de rega do Lis](artigo-0034.md)
+[Artigo 34.º — Áreas percorridas por incêndios florestais](artigo-0034.md)
 
-[Artigo 35.º — Áreas percorridas por incêndios florestais](artigo-0035.md)
+[Artigo 35.º — Áreas afectas à exploração de recursos minerais](artigo-0035.md)
 
-[Artigo 36.º — Áreas afectas à exploração de recursos minerais](artigo-0036.md)
+[Artigo 36.º — Contra-ordenações](artigo-0036.md)
 
 ## TÍTULO IV — Da aplicação do Plano
 
-[Artigo 37.º — Contra-ordenações](artigo-0037.md)
+[Artigo 37.º — Coimas e sanções acessórias](artigo-0037.md)
 
-[Artigo 38.º — Coimas e sanções acessórias](artigo-0038.md)
+[Artigo 38.º — Âmbito e identificação](artigo-0038.md)
+
+[Artigo 39.º](artigo-0039.md)
+
+[Artigo 40.º — Regime de Proteção e Salvaguarda](artigo-0040.md)
+
+[Artigo 41.º — Regime de proteção e salvaguarda](artigo-0041.md)
+
+[Artigo 42.º — Regime de proteção e salvaguarda](artigo-0042.md)
+
+[Artigo 43.º — Identificação](artigo-0043.md)
+
+[Artigo 44.º — Regime de proteção e salvaguarda](artigo-0044.md)
+
+[Artigo 45.º — Regime de proteção e salvaguarda](artigo-0045.md)
+
+[Artigo 46.º — Regime de proteção e salvaguarda](artigo-0046.md)
