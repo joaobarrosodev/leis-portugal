@@ -1,17 +1,21 @@
-###### Artigo 38.º — Coimas e sanções acessórias
+###### Artigo 38.º — Âmbito e identificação
 
-1 - O montante das coimas a aplicar encontra-se fixado no artigo 25.º do [Decreto-Lei n.º 69/90](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-1990-332412), de 2 de Março.
+1 - O presente título estabelece as regras aplicáveis às Faixas de Proteção e Salvaguarda, delimitadas na Carta de Ordenamento - Faixas de Proteção e Salvaguarda, as quais prevalecem sobre as demais regras estabelecidas no presente Regulamento.
 
-2 - A tentativa e a negligência são puníveis.
+2 - As Faixas de Proteção e Salvaguarda da Zona Terrestre de Proteção compreendem as seguintes tipologias:
 
-3 - As contra-ordenações previstas no artigo anterior podem ainda determinar, quando a gravidade da infracção o justifique, a aplicação das seguintes sanções acessórias:
+a) Faixa de Proteção Costeira;
 
-a) A apreensão dos objectos pertencentes ao agente que tenham sido utilizados como instrumentos no cometimento da infracção;
+b) Faixa de Proteção Complementar;
 
-b) A interdição do exercício, na área do município, até ao máximo de dois anos, da profissão ou actividades conexas com a infracção praticada;
+c) Margem;
 
-c) A privação do direito a subsídios outorgados por entidades ou serviços públicos.
+d) Faixas de Salvaguarda em Litoral Arenoso - Nível I e Nível II;
 
-4 - Compete à Câmara Municipal da Marinha Grande a instrução dos processos de contra-ordenação e a aplicação das respectivas coimas e sanções acessórias.
+e) Faixas de Salvaguarda ao Galgamento e Inundação Costeira - Nível I e Nível II;
 
-[(ver documento original)](https://files.diariodarepublica.pt/1s/1995/04/094b00/22912299.pdf)
+f) Faixa de Salvaguarda em Litoral de Arriba Nível I e Áreas de Instabilidade Potencial;
+
+g) Faixas de Salvaguarda em Litoral de Arriba Nível II.
+
+> Alterado pelo/a [Aviso n.º 4419/2018](https://diariodarepublica.pt/dr/detalhe/aviso/4419-2018-114969574), publicado em 2018-04-04.
