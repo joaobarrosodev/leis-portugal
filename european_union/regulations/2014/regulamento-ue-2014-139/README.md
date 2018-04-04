@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-02-14 | Regulamento (UE) n. ° 139/2014 da Comissão, de 12 de fevereiro de 2014 |
 | 2014-03-06 | leis-portugal (ato por identificar) |
 | 2017-02-21 | M1 |
+| 2018-04-04 | REGULAMENTO (UE) 2018/401 DA COMISSÃO de 14 de março de 2018 |

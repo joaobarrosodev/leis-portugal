@@ -62,15 +62,15 @@ Para efeitos do presente regulamento, entende-se por:
 
 22) «Pista por instrumentos», um dos seguintes tipos de pista destinados à operação de aeronaves que utilizam procedimentos de aproximação por instrumentos:
 
-1. «Pista de aproximação de não-precisão»: uma pista de aproximação por instrumentos provida de ajudas visuais e de uma ajuda não visual que fornecem, no mínimo, orientação direcional adequada para a aproximação direta;
+1. «Pista de aproximação de não-precisão»: uma pista provida de ajudas visuais e, pelo menos, de uma ajuda não visual, destinadas a operações de aterragem na sequência de uma operação de aproximação por instrumentos de tipo A;
 
-2. «Pista de aproximação de precisão, categoria I»: uma pista por instrumento provida de ajudas visuais e não visuais destinadas a operações com uma altura de decisão não inferior a 60 m (200 pés) e com uma visibilidade não inferior a 800 m ou um alcance visual da pista não inferior a 550 m;
+2. «Pista de aproximação de precisão, categoria I»: uma pista provida de ajudas visuais e, pelo menos, de uma ajuda não visual, destinadas a operações de aterragem na sequência de uma operação de aproximação por instrumentos de tipo B CAT I;
 
-3. «Pista de aproximação de precisão, categoria II»: uma pista por instrumento provida de ajudas visuais e não visuais destinadas a operações com uma altura de decisão (DH) inferior a 60 m (200 pés), mas não inferior a 30 m (100 pés), e um alcance visual de pista (RVR) não inferior a 300 m;
+3. «Pista de aproximação de precisão, categoria II»: uma pista provida de ajudas visuais e, pelo menos, de uma ajuda não visual, destinadas a operações de aterragem na sequência de uma operação de aproximação por instrumentos de tipo B CAT II;
 
-4. «Pista de aproximação de precisão, categoria III»: uma pista por instrumentos provida de ajudas visuais e não visuais para a superfície e ao longo da pista, e: A. prevista para operações com uma altura de decisão (DH) inferior a 30 m (100 pés), ou sem altura de decisão e com um alcance visual de pista (RVR) não inferior a 175 m; ou B. prevista para operações com uma altura de decisão (DH) inferior a 15 m (50 pés), ou sem altura de decisão e com um alcance visual de pista (RVR) inferior a 175 m, mas não inferior a 50 m; ou C. prevista para operações sem altura de decisão (DH) e sem limitações de alcance visual de pista (RVR);
+4. «Pista de aproximação de precisão, categoria III»: uma pista provida de ajudas visuais e, pelo menos, de uma ajuda não visual, destinadas a operações de aterragem na sequência de uma operação de aproximação por instrumentos de tipo B CAT IIIA, IIIB ou IIIC para a superfície e ao longo da pista;
 
-23) «Integridade», grau de segurança operacional de que um dado aeronáutico ou o seu valor não foram perdidos nem alterados desde a originação do dado ou a sua alteração autorizada.
+23) «Integridade», grau de segurança operacional de que um dado aeronáutico ou o seu valor não foram perdidos nem alterados desde a originação do dado ou a sua alteração autorizada;
 
 24) «Distância disponível para aterragem» (LDA), o comprimento de pista declarado como disponível e adequado para a corrida de aterragem de um avião;
 
@@ -145,5 +145,19 @@ Para efeitos do presente regulamento, entende-se por:
 — prestação de serviços de gestão da placa de estacionamento (sim/não);
 
 — nível de proteção para salvamento e combate a incêndios;
+
+47-A) «Operação de aproximação por instrumentos de tipo A», uma operação de aproximação por instrumentos com uma altura mínima de descida ou altura de decisão igual ou superior a 75 m (250 pés);
+
+47-B) «Operação de aproximação por instrumentos de tipo B», uma operação de aproximação por instrumentos com uma altura de decisão inferior a 75 m (250 pés). As operações de aproximação por instrumentos de tipo B são classificadas do seguinte modo:
+
+1. Categoria I (CAT I): Uma altura de decisão não inferior a 60 m (200 pés) e com uma visibilidade não inferior a 800 m ou um alcance visual de pista não inferior a 550 m;
+
+2. Categoria II (CAT II): Uma altura de decisão inferior a 60 m (200 pés) mas não inferior a 30 m (100 pés) e um alcance visual de pista não inferior a 300 m;
+
+3. Categoria IIIA (CAT IIIA): Uma altura de decisão inferior a 30 m (100 pés), ou sem altura de decisão e com um alcance visual de pista não inferior a 175 m;
+
+4. Categoria IIIB (CAT IIIB): Uma altura de decisão inferior a 15 m (50 pés), ou sem altura de decisão e com um alcance visual de pista inferior a 175 m mas não inferior a 50 m;
+
+5. Categoria IIIC (CAT IIIC): Sem altura de decisão e sem limitações de alcance visual da pista;
 
 48) «Ajudas visuais», os indicadores, equipamento de sinalização, sinalizações, luzes, painéis e sinalizadores (balizas) ou combinações dos mesmos.
