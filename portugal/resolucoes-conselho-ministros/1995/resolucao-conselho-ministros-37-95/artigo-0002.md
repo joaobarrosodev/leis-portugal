@@ -6,4 +6,8 @@
 
 3 - As disposições do presente Regulamento aplicam-se a todas as acções de iniciativa pública, privada ou cooperativa a realizar na área de intervenção do Plano.
 
-4 - O PDM da Marinha Grande será revisto no prazo máximo de vigência de 10 anos após a sua publicação no Diário da República.
+4 - São consideradas como compatíveis com as normas de uso do solo ou de edificabilidade previstas no presente regulamento, as atividades abrangidas pelo artigo 1.º do [Decreto-Lei n.º 165/2014](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2014-58752835), de 5 de novembro e artigo 3.º da [Lei n.º 21/2016](https://diariodarepublica.pt/dr/detalhe/lei/21-2016-74967215), de 19 de julho, cujos processos de regularização tenham obtido, ao abrigo do regime consagrado nestes diplomas, deliberação favorável ou favorável condicionada.
+
+5 - O PDM da Marinha Grande será revisto no prazo máximo de vigência de 10 anos após a sua publicação no Diário da República.
+
+> Alterado pelo/a [Aviso n.º 1313/2017](https://diariodarepublica.pt/dr/detalhe/aviso/1313-2017-106384803), publicado em 2017-02-02.
