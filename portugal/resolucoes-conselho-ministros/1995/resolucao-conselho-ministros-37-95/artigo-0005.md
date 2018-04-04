@@ -58,7 +58,7 @@ h) Não é permitida a construção de anexos (garagens, arrecadações e outras
 
 Envolvente da área central. - Densidade habitacional máxima - 40 fogos/ha; índice de construção bruto - 0,8; cércea máxima - quatro pisos; estacionamento - 1 lugar/fogo para habitação e 1 lugar/50 m2 de área coberta para comércio e serviços.
 
-Restante área urbana. - Densidade habitacional máxima - 30 fogos/ha; índice de construção bruto - 0,6; cércea máxima - três pisos ou 9,5 m2 de altura; estacionamento - 1 lugar/fogo para habitação e 1 lugar/50 m2 de área coberta para comércio e serviços.
+Restante área urbana - densidade habitacional máxima - 30 fogos/ha; índice de construção bruto - 0,6; cércea máxima - três pisos ou 9,5 m de altura; estacionamento - um lugar/fogo para habitação e um lugar/50 m2 de área coberta para comércio e serviços.
 
 9 - No Plano de Urbanização de Vieira de Leiria deverão observar-se os seguintes índices e parâmetros urbanísticos, que devem desde já ser observados na gestão urbanística:
 
@@ -77,3 +77,5 @@ Densidade habitacional máxima - 20 fogos/ha; índice de construção bruto - 0,
 13 - A Câmara Municipal será compensada dos encargos decorrentes de operação de loteamento, pela realização de infra-estruturas urbanísticas exteriores à área a lotear, através da aplicação da taxa municipal de urbanização aos proprietários e demais titulares de direitos reais sobre o terreno objecto das referidas operações.
 
 14 - O valor da taxa municipal de urbanização (TMU) será definido em regulamento próprio.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1998-286118), publicado em 1998-12-30.

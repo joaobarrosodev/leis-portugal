@@ -8,8 +8,6 @@ b) É interdita a construção ao longo de uma faixa de 1 m, medida para um lado
 
 c) Fora das áreas urbanas é interdita a plantação de árvores ao longo de uma faixa de 10 m, medidos para um e outro lado do traçado das adutoras e condutas distribuidoras de água e colectores de emissários de esgotos;
 
-d) É interdita a construção numa faixa de 200 m, a partir da vedação das zonas afectas a estações de tratamento de águas residuais, bem como de abertura de poços ou furos ou o estabelecimento de captações de água que se destinem à rega ou consumo doméstico.
-
 2 - Em torno das captações subterrâneas consideram-se duas áreas de protecção:
 
 a) Próxima, definida pelo círculo com 50 m em torno da captação, onde não devem existir:
@@ -45,3 +43,5 @@ Indústrias cujos esgotos possam originar poluição importante, tais como as de
 a) Interdição de instalar depósitos de recolha de lixos a menos de 400 m dos limites do perímetro das áreas urbanas;
 
 b) Na faixa de 400 m referida na alínea anterior são apenas permitidas explorações florestais, sendo interdita a abertura de poços, furos ou o estabelecimento de captações de água que se destinem à rega ou ao consumo doméstico.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1998-286118), publicado em 1998-12-30.

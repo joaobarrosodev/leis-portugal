@@ -6,7 +6,7 @@
 
 3 - A ocupação das áreas industriais e das ARAE será regulamentada pelos planos de pormenor e os respectivos regulamentos, sem prejuízo de outras especificações que se consideram necessárias, ocupam-se designadamente das classes de actividades industriais, áreas para instalação de armazéns e serviços de apoio às actividades produtivas, índice volumétrico, afastamentos das edificações aos limites do lote e faixas de protecção entre edificações industriais, área de parqueamento e forma de acesso aos lotes, sistemas de segurança, tratamento de efluentes, abastecimento de água e energia eléctrica, definindo, se possível, as zonas alimentadas em BT e MT.
 
-4 - Consideram-se desde já, para as áreas industriais da Marinha Pequena, Vieira de Leiria e para a expansão da zona industrial e Marinha Grande, os seguintes indicadores urbanísticos:
+4 - Consideram-se desde já, para as áreas industriais da Marinha Pequena, Vieira de Leiria e para a expansão da zona industrial da Marinha Grande, os seguintes indicadores urbanísticos:
 
 a) Percentagem de ocupação - 50%;
 
@@ -65,3 +65,5 @@ a) O tratamento dos efluentes deverá, quando necessário, ser realizado em esta
 b) Os espaços livres não impermeabilizados serão tratados como espaços verdes arborizados, constituindo uma faixa de protecção e isolamento;
 
 c) Seja respeitada a legislação em vigor em matéria de poluição geral.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1998-286118), publicado em 1998-12-30.

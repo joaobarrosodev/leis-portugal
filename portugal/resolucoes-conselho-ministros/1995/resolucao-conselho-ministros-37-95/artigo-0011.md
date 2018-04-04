@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Da edificabilidade
 
-1 - Nas áreas não urbanizáveis, sem prejuízo das condicionantes associadas a cada área, nomeadamente das Reservas Agrícola e Ecológica Nacionais, e para além dos casos previstos no capítulo anterior e nas áreas de habitat disperso previstas no artigo seguinte, os quais se regem pelas disposições expressas, somente será licenciada a edificação quando esta for destinada à habitação e estiver vinculada à actividade agrícola ou florestal ou de apoio às infra-estruturas, e nas seguintes condições:
+1 - Nas áreas não urbanizáveis, sem prejuízo das condicionantes associadas a cada área, nomeadamente RAN e REN, e para além dos casos previstos no artigo anterior e nas áreas de habitat disperso previstas no artigo seguinte, os quais se regem pelas disposições expressas, somente será licenciada a edificação quando esta for destinada à habitação e estiver vinculada à actividade agrícola ou florestal ou de apoio às infra-estruturas e nas seguintes condições:
 
 a) Só e permitida a edificação de habitação em parcelas de cadastro com dimensão igual ou superior a 0,5 ha;
 
@@ -21,3 +21,5 @@ c) As construções de novos edifícios nas áreas não urbanizáveis não poder
 d) Nas construções com dois pisos, a área de pavimento do piso superior não poderá exceder 60% da área de pavimento do piso térreo ou piso inferior;
 
 e) Exceptuam-se destas duas últimas disposições os silos, depósitos de água e instalações especiais tecnicamente justificadas.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1998-286118), publicado em 1998-12-30.

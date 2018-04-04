@@ -1,3 +1,5 @@
-###### Artigo 33.º — Biótopo - Programa Corine
+###### Artigo 33.º — Perímetro de rega do Lis
 
-Todas as acções pretendidas na área do biótopo delimitada na planta de condicionantes não previstas no PDM estão sujeitas ao parecer do SNPRCN.
+As áreas do perímetro de rega do Lis regulam-se pelos regimes específicos consagrados na legislação em vigor.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1998-286118), publicado em 1998-12-30.

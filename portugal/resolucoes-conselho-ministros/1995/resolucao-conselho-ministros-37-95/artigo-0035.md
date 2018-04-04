@@ -1,23 +1,45 @@
-###### Artigo 35.º — Áreas percorridas por incêndios florestais
+###### Artigo 35.º — Áreas afectas à exploração de recursos minerais
 
-1 - Nos terrenos com povoamentos florestais percorridos por incêndios ficam proibidos, pelo prazo de 10 anos a contar da data do fogo:
+1 - Nas áreas de reserva e de salvaguarda à exploração de recursos minerais (pedreiras, estrutura diapírica e exploração abandonada do lignito), não são autorizadas nem previstas acções que pela sua natureza e dimensão inviabilizem o aproveitamento dos recursos existentes.
 
-a) Todas as acções que tenham por objectivo, ou simplesmente tenham por efeito, a divisão em lotes de qualquer área de um ou vários prédios destinados, imediata ou subsequentemente, à construção;
+2 - Nas zonas de defesa a exploração de pedreiras terá as seguintes faixas de protecção, medidas a partir da bordadura de cada exploração:
 
-b) A realização de obras de urbanização, incluindo as destinadas a conjuntos de aldeamentos turísticos e a parques industriais, bem como a construção de vias de acesso a veículos automóveis ou a simples preparação do terreno com essa finalidade;
+a) De 5 m, relativamente a prédios rústicos vizinhos, murados ou não;
 
-c) A realização de obras novas para fins habitacionais, industriais ou turísticos;
+b) De 15 m, relativamente a caminhos públicos;
 
-d) A construção, remodelação ou reconstrução e demolição de quaisquer edificações ou construções;
+c) De 20 m, relativamente a condutas de fluidos, linhas eléctricas de baixa tensão, linhas aéreas de telecomunicações e teleféricos, não integrados na exploração da pedreira;
 
-e) O estabelecimento de quaisquer novas actividades agrícolas, industriais, turísticas ou outras que possam ter um impacte ambiental negativo;
+d) De 30 m, relativamente a linhas férreas, pontes, rios navegáveis, canais, cabos subterrâneos eléctricos e de telecomunicações, edifícios e locais de uso público;
 
-f) A introdução de alterações à morfologia do solo ou do coberto vegetal;
+e) De 50 m, relativamente a estradas nacionais ou municipais;
 
-g) O lançamento de águas residuais industriais ou de uso doméstico ou quaisquer outros efluentes líquidos poluentes;
+f) De 70 m, relativamente a auto-estradas e estradas internacionais;
 
-h) O corte ou colheita de espécies botânicas não cultivadas e a introdução de espécies exóticas, de cultivo ou não;
+g) De 100 m, relativamente a monumentos nacionais, locais classificados de valor turístico, instalações e obras das Forças Armadas e forças dos serviços de segurança, escolas e hospitais;
 
-i) O campismo fora de locais destinados para esse fim.
+h) De 500 m, relativamente a locais ou zonas com valor científico ou paisagístico e, como tal, já classificados pela entidade para o efeito competente;
 
-2 - A proibição referida no número anterior apenas pode ser levantada mediante despacho conjunto dos Ministros do Planeamento e da Administração do Território, da Agricultura e do Ambiente e Recursos Naturais, sobre pedido fundamentado dos interessados em que se demonstre, nomeadamente, que o incêndio da propriedade em causa se ficou a dever a causas fortuitas a que estes interessados são totalmente alheios.
+i) A largura da zona de defesa deverá aumentar 1 m por cada metro de desnível que exista entre cada ponto da bordadura da escavação e o objecto a proteger.
+
+3 - Define-se uma faixa non aedificandi de 50 m para as explorações de inertes existentes.
+
+4 - Nas áreas de salvaguarda para exploração são permitidas diferentes formas de ocupação compatíveis com a vocação dos seus solos desde que licenciadas pela Câmara Municipal.
+
+5 - Sem prejuízo do disposto nos n.os 1 e 2, as áreas reservadas e a salvaguardar para a exploração dos recursos minerais estão sujeitas aos condicionamentos da legislação em vigor.
+
+6 - a) Serão objecto de licenciamento municipal todas as explorações de massas minerais em que não seja excedido nenhum dos seguintes limites:
+
+Número de trabalhadores - 15;
+
+Potência total dos meios mecânicos utilizados na exploração - 500 cavalos;
+
+Profundidade de escavação - 10 m;
+
+b) Tal licenciamento implica a apresentação de planos de lavra e de recuperação paisagística das áreas afectadas pelas explorações que se venham a construir.
+
+c) Todas as explorações em que seja ultrapassado um dos limites referidos na alínea a) ou se tratar de uma exploração subterrânea, o licenciamento é da competência da delegação regional da indústria e energia.
+
+7 - Os proprietários das áreas de exploração de substâncias minerais abandonadas à data da entrada em vigor deste Regulamento estão obrigados a executar as medidas de segurança e recuperação paisagística das áreas afectadas que lhes forem determinadas pela Câmara Municipal.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 153/98](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/153-1998-286118), publicado em 1998-12-30.
