@@ -13,3 +13,5 @@
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
+
+[Assinatura](assinatura.md)
