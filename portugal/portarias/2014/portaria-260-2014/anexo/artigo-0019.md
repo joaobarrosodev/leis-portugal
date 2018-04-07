@@ -78,6 +78,8 @@ d) Um painel de publicidade, no terço inferior dos painéis laterais, em políg
 
 10. Não são admitidas inscrições de quaisquer expressões ou símbolos suscetíveis de dificultar a identificação como ambulância ou interpretação do tipo.
 
-11. As ambulâncias de emergência do INEM têm características próprias, definidas em respetivo regulamento.
+11 - As ambulâncias de emergência médica do INEM e as ambulâncias de emergência médica que operam exclusivamente no âmbito do SIEM através da constituição de Postos de Emergência Médica têm características próprias definidas em regulamento, aprovado por deliberação do Conselho Diretivo do INEM.
 
 12. As ambulâncias do Tipo B e C dos corpos de Bombeiros são de cor vermelha (RAL 3000) e têm faixa e inscrições de cor branca, nos termos do presente regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 96/2018 - Diário da República n.º 68/2018, Série I de 2018-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/96-2018-114988990), em vigor a partir de 2018-04-07
