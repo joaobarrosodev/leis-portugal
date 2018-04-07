@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 26 de outubro de 2017. - O Ministro da Agricultura, Florestas e Desenvolvimento Rural, Luís Manuel Capoulas Santos, em 30 de outubro de 2017.
