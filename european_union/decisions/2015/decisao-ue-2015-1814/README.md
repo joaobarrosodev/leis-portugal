@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-10-09 | Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho, de 6 de outubro de 2015 |
+| 2018-04-08 | DIRETIVA (UE) 2018/410 |
