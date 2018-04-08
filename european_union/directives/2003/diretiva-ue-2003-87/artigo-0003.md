@@ -16,13 +16,7 @@ f) «Operador», qualquer pessoa que explore ou controle uma instalação ou, ca
 
 g) «Pessoa», qualquer pessoa singular ou colectiva;
 
-h) «Novo operador»,
-
-— qualquer instalação que desenvolva uma ou mais das actividades indicadas no anexo I e que tenha obtido um título de emissão de gases com efeito de estufa pela primeira vez após 30 de Junho de 2011,
-
-— qualquer instalação que desenvolva uma actividade contemplada pela primeira vez no regime comunitário, nos termos dos n.^os^ 1 ou 2 do artigo 24.º, ou
-
-— qualquer instalação que desenvolva uma ou mais das actividades indicadas no anexo I ou uma actividade contemplada no regime comunitário nos termos dos n.^os^ 1 ou 2 do artigo 24.º, e que tenha sido objecto de extensão significativa após 30 de Junho de 2011, apenas no que se refere a essa extensão;
+h) «Novo operador», qualquer instalação que desenvolva uma ou mais das atividades enumeradas no anexo I e que tenha obtido um título de emissão de gases com efeito de estufa pela primeira vez durante o período que se inicia três meses antes da data de apresentação da lista prevista no artigo 11.º, n.º 1, e que termina três meses antes da data de apresentação da lista seguinte nos termos do mesmo artigo;
 
 i) «Público», uma ou mais pessoas e, em conformidade com a legislação ou práticas nacionais, associações, organizações ou grupos de pessoas;
 
@@ -40,7 +34,7 @@ o) «Operador de aeronave», a pessoa responsável pela operação de uma aerona
 
 p) «Operador de transportes aéreos comerciais», o operador que, mediante remuneração, presta serviços de transporte aéreo regulares ou não regulares ao público para o transporte de passageiros, carga ou correio;
 
-q) «Estado-Membro responsável», o Estado-Membro encarregado da aplicação do regime comunitário em relação a um operador de aeronaves, nos termos do artigo 18.º-A;
+q) «Estado-Membro responsável», o Estado-Membro encarregado da aplicação do [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) CELE**◄** em relação a um operador de aeronaves, nos termos do artigo 18.º-A;
 
 r) «Emissões atribuídas à aviação», as emissões de todos os voos abrangidos pelas actividades de aviação enumeradas no Anexo I com partida de um aeródromo situado no território de um Estado-Membro e de todos os voos com chegada a um aeródromo situado no território de um Estado-Membro provenientes de um país terceiro;
 

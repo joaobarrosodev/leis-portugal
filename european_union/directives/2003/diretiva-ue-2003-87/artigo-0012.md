@@ -1,12 +1,14 @@
 ###### Artigo 12.º — Transferência, devolução e anulação de licenças de emissão
 
-1. Os Estados-Membros devem assegurar a possibilidade de transferência de licenças de emissão entre:
+1.
 
-a) Pessoas no interior da Comunidade;
+Os Estados-Membros devem assegurar a possibilidade de transferência de licenças de emissão entre:
 
-b) Pessoas no interior da Comunidade e pessoas de países terceiros nos quais essas licenças de emissão sejam reconhecidas nos termos do artigo 25.º, sem outras restrições que não sejam as estabelecidas na presente directiva ou aprovadas nos termos da mesma.
+a) Pessoas no interior da [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) União**◄**;
 
-1-A. A Comissão examina, até 31 de Dezembro de 2010, se o mercado das licenças de emissão está devidamente protegido contra o abuso de informação privilegiada e contra acções de manipulação do mercado e, se for caso disso, apresenta propostas para garantir essa protecção. As disposições aplicáveis da Directiva 2003/6/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao abuso de informação privilegiada e à manipulação de mercado (abuso de mercado) ([^2^](http://publications.europa.eu/resource/cellar/e2185b41-5051-4928-9483-ab36873d5fe3.0015.02/DOC_1#E0002)), podem ser utilizadas com as necessárias adaptações para aplicação ao comércio de produtos.
+b) Pessoas no interior da [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) União**◄** e pessoas de países terceiros nos quais essas licenças de emissão sejam reconhecidas nos termos do artigo 25.º, sem outras restrições que não sejam as estabelecidas na presente directiva ou aprovadas nos termos da mesma.
+
+1-A. A Comissão examina, até 31 de Dezembro de 2010, se o mercado das licenças de emissão está devidamente protegido contra o abuso de informação privilegiada e contra acções de manipulação do mercado e, se for caso disso, apresenta propostas para garantir essa protecção. As disposições aplicáveis da Directiva 2003/6/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao abuso de informação privilegiada e à manipulação de mercado (abuso de mercado) ([^7^](http://publications.europa.eu/resource/cellar/48fe62a7-7c74-40a0-991f-9cffdfc443d5.0015.02/DOC_1#E0007)), podem ser utilizadas com as necessárias adaptações para aplicação ao comércio de produtos.
 
 2. Os Estados-Membros devem assegurar o reconhecimento das licenças de emissão concedidas pela autoridade competente dos outros Estados-Membros para efeitos [**►M2**](http://publications.europa.eu/resource/celex/32008L0101) do cumprimento das obrigações dos operadores de aeronaves nos termos do n.º 2-A ou**◄** do cumprimento dos deveres dos operadores nos termos do n.º 3.
 
@@ -16,8 +18,8 @@ b) Pessoas no interior da Comunidade e pessoas de países terceiros nos quais es
 
 3-A. Se necessário, e enquanto for necessário a fim de proteger a integridade ambiental do RCLE-UE, os operadores de aeronaves e os demais operadores do RCLE-UE devem ser proibidos de utilizar as licenças emitidas por um Estado-Membro em relação aos quais existem obrigações extintas dos operadores de aeronaves e outros operadores. O ato jurídico a que se refere no artigo 19.º deve incluir as medidas necessárias nos casos a que se refere o presente parágrafo.
 
-3-A. Não é obrigatória a devolução de licenças relativamente às emissões que tiverem sido comprovadamente objecto de captura e transporte para armazenamento permanente numa instalação validamente autorizada nos termos da Directiva 2009/31/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao armazenamento geológico de dióxido de carbono ([^3^](http://publications.europa.eu/resource/cellar/e2185b41-5051-4928-9483-ab36873d5fe3.0015.02/DOC_1#E0003)).
+3-A. Não é obrigatória a devolução de licenças relativamente às emissões que tiverem sido comprovadamente objecto de captura e transporte para armazenamento permanente numa instalação validamente autorizada nos termos da Directiva 2009/31/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao armazenamento geológico de dióxido de carbono ([^8^](http://publications.europa.eu/resource/cellar/48fe62a7-7c74-40a0-991f-9cffdfc443d5.0015.02/DOC_1#E0008)).
 
-4. Os Estados-Membros devem tomar as medidas necessárias para assegurar que as licenças de emissão sejam anuladas a qualquer momento, a pedido do seu titular.
+4. Os Estados-Membros devem tomar as medidas necessárias para assegurar que as licenças de emissão sejam anuladas a qualquer momento, a pedido do seu titular. [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) Em caso de encerramento da capacidade de produção de eletricidade no respetivo território devido a medidas nacionais suplementares, os Estados-Membros podem cancelar licenças de emissão da quantidade total de licenças a vender por eles em leilão, a que se refere o artigo 10.º, n.º 2, até uma quantidade correspondente às emissões médias verificadas da instalação em causa durante o período de cinco anos que antecedeu o encerramento. O Estado-Membro em causa informa a Comissão de que tenciona proceder a tal cancelamento de acordo com os atos delegados adotados nos termos do artigo 10.º, n.º 4.**◄**
 
 5. Os n.^os^ 1 e 2 aplicam-se sem prejuízo do disposto no artigo 10.º-C.

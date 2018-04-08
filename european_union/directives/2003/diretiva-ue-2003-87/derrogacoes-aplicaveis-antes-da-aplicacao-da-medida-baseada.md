@@ -1,6 +1,8 @@
 ##### Derrogações aplicáveis antes da aplicação da medida baseada no mercado global da OACI
 
-1. Não obstante o disposto no artigo 12.º, n.º 2-A, no artigo 14.º, n.º 3, e no artigo 16.º, os Estados-Membros consideraram cumpridos os requisitos estabelecidos nas referidas disposições e não adotam nenhuma medida contra os operadores de aeronaves no que diz respeito a:
+1.
+
+Não obstante o disposto no artigo 12.º, n.º 2-A, no artigo 14.º, n.º 3, e no artigo 16.º, os Estados-Membros consideraram cumpridos os requisitos estabelecidos nas referidas disposições e não adotam nenhuma medida contra os operadores de aeronaves no que diz respeito a:
 
 a) Todas as emissões provenientes de voos com origem ou destino em aeródromos situados em países que não pertencem ao EEE, em cada ano civil a partir de 1 de janeiro de 2013 e até 31 de dezembro de 2023, sem prejuízo da revisão a que se refere o artigo 28.º-B;
 
@@ -22,6 +24,6 @@ No que diz respeito às atividades no período compreendido entre 1 de janeiro d
 
 5. Não obstante o disposto no artigo 3.º-G, os operadores de aeronaves não devem ser obrigados a apresentar planos de monitorização que estabeleçam medidas de monitorização e de declaração das emissões dos voos que beneficiam das exceções previstas no n.º 1, alíneas a) e b) do presente artigo.
 
-6. Não obstante o disposto nos artigos 3.º-G, 12.º, 15.º e 18.º-A, caso as emissões totais anuais de um operador de aeronaves sejam inferiores a 25 000 toneladas de CO2, ou caso as emissões totais anuais, provenientes dos voos não mencionados no n.º 1, alíneas a) e b), do presente artigo, de um operador de aeronaves sejam inferiores a 3 000 toneladas de CO2, essas emissões devem ser consideradas emissões verificadas se tiverem sido determinadas utilizando o instrumento aplicável aos pequenos emissores aprovado nos termos do Regulamento (UE) n.º 606/2010 da Comissão ([^5^](http://publications.europa.eu/resource/cellar/e2185b41-5051-4928-9483-ab36873d5fe3.0015.02/DOC_1#E0006)) e prestado pelo Eurocontrol com dados do seu serviço de assistência do RCLE. Os Estados-Membros podem aplicar procedimentos simplificados aos operadores de aeronaves não comerciais desde que a precisão desses procedimentos não seja inferior à oferecida pelo instrumento aplicável aos pequenos emissores.
+6. Não obstante o disposto nos artigos 3.º-G, 12.º, 15.º e 18.º-A, caso as emissões totais anuais de um operador de aeronaves sejam inferiores a 25 000 toneladas de CO2, ou caso as emissões totais anuais, provenientes dos voos não mencionados no n.º 1, alíneas a) e b), do presente artigo, de um operador de aeronaves sejam inferiores a 3 000 toneladas de CO2, essas emissões devem ser consideradas emissões verificadas se tiverem sido determinadas utilizando o instrumento aplicável aos pequenos emissores aprovado nos termos do Regulamento (UE) n.º 606/2010 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/48fe62a7-7c74-40a0-991f-9cffdfc443d5.0015.02/DOC_1#E0014)) e prestado pelo Eurocontrol com dados do seu serviço de assistência do RCLE. Os Estados-Membros podem aplicar procedimentos simplificados aos operadores de aeronaves não comerciais desde que a precisão desses procedimentos não seja inferior à oferecida pelo instrumento aplicável aos pequenos emissores.
 
 7. O n.º 1 do presente artigo é aplicável aos países com os quais tenha sido celebrado um acordo nos termos do artigo 25.º ou 25.º-A e exclusivamente em consonância com os termos desse mesmo acordo

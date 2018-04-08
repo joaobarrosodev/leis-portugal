@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-30 | REGULAMENTO (UE) N. o 421/2014 |
 | 2015-10-29 | DECISÃO (UE) 2015/1814 |
 | 2017-12-29 | REGULAMENTO (UE) 2017/2392 |
+| 2018-04-08 | DIRETIVA (UE) 2018/410 |

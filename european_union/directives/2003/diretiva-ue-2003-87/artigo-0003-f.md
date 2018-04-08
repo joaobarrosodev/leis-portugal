@@ -1,6 +1,8 @@
 ###### Artigo 3.º-F — Reserva especial para certos operadores de aeronaves
 
-1. Em cada um dos períodos referidos no n.º 2 do artigo 3.º-C, devem ser reservados 3 % da quantidade total de licenças de emissão a atribuir numa reserva especial destinada aos operadores de aeronaves:
+1.
+
+Em cada um dos períodos referidos no n.º 2 do artigo 3.º-C, devem ser reservados 3 % da quantidade total de licenças de emissão a atribuir numa reserva especial destinada aos operadores de aeronaves:
 
 a) Que iniciem uma actividade de aviação abrangida pelo Anexo I depois do ano de monitorização para o qual tenham sido apresentados dados referentes às toneladas-quilómetro ao abrigo do n.º 1 do artigo 3.º-E relativamente a um dos períodos a que se refere o n.º 2 do artigo 3.º-C; ou
 
@@ -12,7 +14,9 @@ e cuja actividade ao abrigo da alínea a), ou actividade adicional ao abrigo da 
 
 O número de licenças a atribuir a um operador de aeronaves ao abrigo da alínea b) do n.º 1 não deve ultrapassar 1 000 000.
 
-3. Um pedido apresentado ao abrigo do n.º 2:
+3.
+
+Um pedido apresentado ao abrigo do n.º 2:
 
 a) Deve incluir os dados verificados referentes às toneladas-quilómetro nos termos dos Anexos IV e V relativos às actividades de aviação enumeradas no Anexo I realizadas pelo operador de aeronaves no segundo ano civil do período a que se refere o n.º 2 do artigo 3.º-C a que o pedido diz respeito;
 
@@ -38,7 +42,9 @@ b) Do crescimento absoluto em toneladas-quilómetro que exceda a percentagem est
 
 6. O valor de referência a que se refere o n.º 5 não deve dar origem a uma atribuição anual por tonelada-quilómetro superior à atribuição anual por tonelada-quilómetro aos operadores de aeronaves ao abrigo do n.º 4 do artigo 3.º-E.
 
-7. No prazo de três meses a contar da data da aprovação de uma decisão pela Comissão ao abrigo do n.º 5, cada Estado-Membro responsável calcula e publica:
+7.
+
+No prazo de três meses a contar da data da aprovação de uma decisão pela Comissão ao abrigo do n.º 5, cada Estado-Membro responsável calcula e publica:
 
 a) As licenças de emissão atribuídas a partir da reserva especial a cada um dos operadores de aeronaves cujo pedido tenha sido apresentado à Comissão nos termos do n.º 4. Essa atribuição é calculada multiplicando o valor de referência a que se refere o n.º 5:
 
@@ -49,5 +55,3 @@ ii) pelo crescimento absoluto em toneladas-quilómetro que exceda a percentagem 
 b) As licenças de emissão atribuídas a cada operador de aeronaves para cada ano, determinadas dividindo as licenças de emissão atribuídas ao abrigo da alínea a) pelo número de anos civis completos remanescentes no período a que se refere o n.º 2 do artigo 3.º-C a que a atribuição diz respeito.
 
 8. As licenças de emissão não atribuídas a partir da reserva especial são leiloadas pelos Estados-Membros.
-
-9. A Comissão pode aprovar regras pormenorizadas sobre o funcionamento da reserva especial ao abrigo do presente artigo, incluindo a avaliação da conformidade com os critérios de elegibilidade previstos no n.º 1. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 23.º

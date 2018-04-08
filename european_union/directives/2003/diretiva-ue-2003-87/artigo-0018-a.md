@@ -1,19 +1,23 @@
 ###### Artigo 18.º-A — Estado-Membro responsável
 
-1. O Estado-Membro responsável em relação a um operador de aeronaves é:
+1.
 
-a) No caso de um operador de aeronaves com uma licença de exploração válida concedida por um Estado-Membro em conformidade com as disposições do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^4^](http://publications.europa.eu/resource/cellar/e2185b41-5051-4928-9483-ab36873d5fe3.0015.02/DOC_1#E0004)), o Estado-Membro que concedeu a licença de exploração a esse operador de aeronaves; e
+O Estado-Membro responsável em relação a um operador de aeronaves é:
+
+a) No caso de um operador de aeronaves com uma licença de exploração válida concedida por um Estado-Membro em conformidade com as disposições do Regulamento (CEE) n.º 2407/92 do Conselho, de 23 de Julho de 1992, relativo à concessão de licenças às transportadoras aéreas ([^9^](http://publications.europa.eu/resource/cellar/48fe62a7-7c74-40a0-991f-9cffdfc443d5.0015.02/DOC_1#E0009)), o Estado-Membro que concedeu a licença de exploração a esse operador de aeronaves; e
 
 b) Nos restantes casos, o Estado-Membro com a estimativa mais elevada de emissões atribuídas à aviação em relação aos voos efectuados por esse operador de aeronaves durante o ano de base.
 
 2. Quando nos dois primeiros anos de qualquer dos períodos a que se refere o artigo 3.º-C não for atribuída ao Estado-Membro responsável por um operador de aeronaves abrangido pela alínea b) do n.º 1 do presente artigo nenhuma das emissões atribuídas à aviação provenientes de voos por este efectuados, o operador de aeronaves é transferido para outro Estado-Membro responsável no que se refere ao período seguinte. O novo Estado-Membro responsável é o Estado-Membro com a estimativa mais elevada de emissões atribuídas à aviação provenientes dos voos efectuados por esse operador de aeronaves durante os dois primeiros anos do período anterior.
 
-3. Com base nas melhores informações disponíveis, a Comissão:
+3.
+
+Com base nas melhores informações disponíveis, a Comissão:
 
 a) Antes de 1 de Fevereiro de 2009, publica uma lista dos operadores de aeronaves que tenham realizado uma das actividades da aviação enumeradas no Anexo I a partir do dia 1 de Janeiro de 2006, inclusive, indicando o Estado-Membro responsável por cada operador de aeronaves nos termos do n.º 1; e
 
 b) Antes de 1 de Fevereiro de cada ano subsequente, actualiza a lista de modo a incluir os operadores de aeronaves que tenham entretanto realizado uma das actividades da aviação enumeradas no Anexo I.
 
-4. A Comissão pode elaborar, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 23.º, orientações relativas à gestão dos operadores de aeronaves ao abrigo da presente directiva pelos Estados-Membros responsáveis.
+4. A Comissão pode elaborar, pelo [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) procedimento de exame a que se refere o artigo 22.º-A, n.º 2**◄**, orientações relativas à gestão dos operadores de aeronaves ao abrigo da presente directiva pelos Estados-Membros responsáveis.
 
-5. Para efeitos do n.º 1, entende-se por «ano de base», em relação aos operadores de aeronaves que tenham iniciado as suas operações na Comunidade após 1 de Janeiro de 2006, o primeiro ano civil em que exerceram as suas actividades, e, em todos os restantes casos, o ano civil que teve início em 1 de Janeiro de 2006.
+5. Para efeitos do n.º 1, entende-se por «ano de base», em relação aos operadores de aeronaves que tenham iniciado as suas operações na [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) União**◄** após 1 de Janeiro de 2006, o primeiro ano civil em que exerceram as suas actividades, e, em todos os restantes casos, o ano civil que teve início em 1 de Janeiro de 2006.
