@@ -70,7 +70,7 @@
 
 [Artigo 26.º — Validade do concurso local](anexo-i/artigo-0026.md)
 
-[Artigo 27.º — Gabinete de Apoio aos Concursos de Acesso à Escola Superior de Música, Artes e Espetáculo](anexo-i/artigo-0027.md)
+[Artigo 27.º — Gabinete de Apoio aos Concursos de Acesso à Escola Superior de Música e Artes do Espetáculo](anexo-i/artigo-0027.md)
 
 [Artigo 28.º — Comunicação à Direção-Geral do Ensino Superior](anexo-i/artigo-0028.md)
 
@@ -136,7 +136,7 @@
 
 [Artigo 26.º — Validade do concurso local](anexo-ii/artigo-0026.md)
 
-[Artigo 27.º — Gabinete de Apoio aos Concursos de Acesso à Escola Superior de Música, Artes e Espetáculo](anexo-ii/artigo-0027.md)
+[Artigo 27.º — Gabinete de Apoio aos Concursos de Acesso à Escola Superior de Música e Artes do Espetáculo](anexo-ii/artigo-0027.md)
 
 [Artigo 28.º — Comunicação à Direção-Geral do Ensino Superior](anexo-ii/artigo-0028.md)
 
