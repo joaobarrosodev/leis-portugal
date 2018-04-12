@@ -2,9 +2,9 @@
 
 1 - Constituem obrigações dos titulares de zonas de caça:
 
-a) Efectuar a sinalização da zona de caça e conservá-la em bom estado;
+a) Efetuar e manter a sinalização das zonas de caça;
 
-b) Cumprir e fazer cumprir as normas reguladoras do exercício da caça;
+b) Cumprir as normas reguladoras do exercício da caça que lhes são diretamente aplicáveis;
 
 c) Efectuar o pagamento da taxa anual;
 
@@ -20,6 +20,8 @@ g) Não permitir que, nos dois últimos anos de concessão, seja caçado um núm
 
 3 - Os concessionários de zonas de caça devem comunicar à DGRF as alterações da sede social, no prazo de 90 dias contado da mesma.
 
-4 - Os concessionários devem proceder à actualização dos planos de ordenamento cinegético sempre que ocorram alterações significativas no meio com reflexos sobre as espécies a explorar.
+4 - Os concessionários devem apresentar um novo plano de ordenamento e exploração cinegética (POEC) sempre que no decurso de um período de concessão ocorram alterações significativas no meio, com reflexos sobre as espécies a explorar e também quando ocorra renovação automática da concessão, devendo, neste último caso, ser apresentado nos seis meses seguintes ao do termo do período cessante.
 
 5 - Os concessionários devem prestar informações e colaborar com a DGRF e com o ICN no que respeita às áreas classificadas, em tudo o que estas fundamentadamente solicitarem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12

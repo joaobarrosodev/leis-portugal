@@ -410,6 +410,8 @@
 
 [Artigo 168.º — Informação](artigo-0168.md)
 
+[Artigo 168.º-A — Balcão do Empreendedor](artigo-0168-a.md)
+
 [Artigo 169.º — Regiões Autónomas](artigo-0169.md)
 
 [Artigo 169.º-A — Publicação de despachos sobre matéria cinegética](artigo-0169-a.md)

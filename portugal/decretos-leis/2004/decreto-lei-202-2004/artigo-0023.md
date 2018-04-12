@@ -10,7 +10,13 @@
 
 5 - A aprovação dos planos referidos no número anterior é da responsabilidade da DGRF, em conjunto com o ICN nas áreas classificadas.
 
-6 - O exercício da caça nas ZCN está sujeito ao pagamento de taxas, cujo montante é fixado por despacho do ministro que tutela a entidade que gere a zona de caça.
+6 - O exercício da caça nas ZCN está sujeito ao pagamento de taxa cujo valor é fixado por despacho do membro do Governo responsável pela área das florestas, podendo ser diferenciado em função da espécie, do processo de caça, dos quantitativos de abate e, no caso de caça menor, da prioridade estabelecida no artigo 15.º
+
+7 - No caso de caça maior, o valor da taxa a que se refere o número anterior pode ser estabelecido por licitação em hasta pública, a partir de um valor mínimo fixado por despacho do membro do Governo responsável pela área das florestas.
+
+8 - Nas ZCN sob a tutela da defesa e da justiça, o disposto nos n.os 6 e 7 é definido por despacho dos respetivos membros do Governo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 2/2011 - Diário da República n.º 4/2011, Série I de 2011-01-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2011-485605), em vigor a partir de 2011-01-10
 

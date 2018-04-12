@@ -20,7 +20,7 @@ h) A infracção ao disposto na alínea a) do artigo 19.º e na alínea a) do n.
 
 i) O não cumprimento pelos titulares de zonas de caça do disposto nas alíneas b), c) e f) do n.º 1 do artigo 42.º e no n.º 3 do artigo 43.º;
 
-j) O não cumprimento pelos titulares de zonas de caça do disposto na alínea e) do n.º 1 e nos n.os 2, 3 e 5 do artigo 42.º, nos n.os 2 e 3 do artigo 43.º e no n.º 7 do artigo 117.º;
+j) O não cumprimento pelos titulares de zonas de caça do disposto na alínea e) do n.º 1 e nos n.os 2, 3 e 5 do artigo 42.º, a não apresentação de um novo POEC quando ocorra renovação automática da concessão, no prazo de seis meses após o termo do período de concessão cessante, de acordo com o previsto na parte final do n.º 4 do artigo 42.º, e o não cumprimento dos n.os 2 e 3 do artigo 43.º e do n.º 7 do artigo 117.º;
 
 l) O não cumprimento pelos titulares de zonas de caça do disposto na alínea g) do n.º 1 do artigo 42.º;
 
@@ -38,15 +38,15 @@ r) O exercício da caça no período estabelecido para a renovação excepcional
 
 s) O transporte de armas de fogo e de aves de presa, por parte dos secretários ou mochileiros, fora das condições previstas no n.º 1 do artigo 77.º;
 
-t) A infracção ao disposto nos n.os 3 e 4 do artigo 77.º;
+t) A infração ao disposto no n.º 3 do artigo 77.º;
 
 u) A infração ao disposto nas alíneas a) a d) do n.º 3 do artigo 79.º e do n.º 1 do artigo 80.º;
 
 v) A infracção ao disposto no n.º 5 do artigo 79.º e no n.º 2 do artigo 80.º;
 
-x) A infracção ao disposto no n.º 2 do artigo 83.º, no n.º 4 do artigo 84.º e no n.º 3 do artigo 85.º;
+x) A infração ao disposto no n.º 2 do artigo 83.º e no n.º 3 do artigo 85.º;
 
-z) A utilização, no exercício venatório, de cães em número superior ao previsto nos n.os 1 e 3 do artigo 84.º;
+z) A utilização de matilhas com um número de cães diferente do previsto na alínea s) do artigo 2.º ou cujos cães e condutor não possuam o registo previsto no n.º 5 do artigo 84.º, bem como a utilização no ato venatório de um número de cães superior ao previsto nos n.os 1 e 3 do artigo 84.º;
 
 aa) A infracção ao disposto no n.º 2 do artigo 87.º;
 
@@ -103,6 +103,8 @@ f) De (euro) 500 a (euro) 3700, no caso das alíneas a), b), c), f), i), o), bb)
 3 - No caso de se tratar de pessoas colectivas, o montante máximo das coimas definidas nas alíneas a), b), c), d) e e) do número anterior é de (euro) 22400.
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 167/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-2015-70064733), produz efeitos a partir de 2015-08-26
 

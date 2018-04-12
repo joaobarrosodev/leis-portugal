@@ -10,7 +10,7 @@ c) De batida - aquele em que o caçador aguarda, para capturar, as espécies cin
 
 d) Com furão - aquele em que o caçador se coloca à espera para capturar coelhos-bravos com auxílio de furão;
 
-e) A corricão - aquele em que o caçador se desloca a pé ou a cavalo para capturar espécies cinegéticas apenas com o auxílio de cães de caça e com ou sem pau;
+e) A corricão - aquele em que o caçador se desloca a pé ou a cavalo para capturar espécies cinegéticas apenas com o auxílio de cães de caça, conduzidos pelo próprio ou por auxiliar, e com ou sem pau;
 
 f) De cetraria - aquele em que o caçador, para capturar espécies cinegéticas utiliza aves de presa para esse fim adestradas, com ou sem auxílio de cães de caça;
 
@@ -25,3 +25,5 @@ i) Com lança - aquele em que o caçador para capturar exemplares de caça maior
 3 - Nos terrenos cinegéticos não ordenados a bater ou a montear é proibido o exercício venatório nos 15 dias anteriores à realização da batida ou montaria e numa faixa com largura de 500 m circundante daqueles terrenos, nos dias das batidas ou montarias, desde que devidamente sinalizados.
 
 4 - É proibido enxotar, bater ou praticar quaisquer actos que possam conduzir intencionalmente as espécies cinegéticas de uns terrenos para outros, com excepção das batidas e montarias devidamente autorizadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24/2018 - Diário da República n.º 71/2018, Série I de 2018-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2018-115012859), em vigor a partir de 2018-04-12
