@@ -1,0 +1,7 @@
+###### Artigo 5.º — Validade dos identificadores únicos e desativação
+
+1. Os identificadores únicos gerados pelos emitentes de ID podem ser utilizados para marcar embalagens individuais ou agregadas, tal como previsto nos artigos 6.º e 10.º, no prazo máximo de seis meses a contar da data de receção dos identificadores únicos pelo operador económico. Após este período, os identificadores únicos deixam de ser válidos e os operadores económicos devem garantir que não são utilizados para marcar embalagens individuais ou agregadas.
+
+2. O sistema de repositórios deve assegurar que os identificadores únicos que não tenham sido utilizados no prazo de seis meses a que se refere o n.º 1 são automaticamente desativados.
+
+3. Em qualquer momento, os fabricantes e importadores podem obter a desativação dos identificadores únicos mediante a transmissão de um pedido de desativação ao repositório primário relevante. Os outros operadores económicos podem obter a desativação dos identificadores únicos mediante a transmissão de um pedido de desativação através do encaminhador. O pedido de desativação deve ser apresentado por via eletrónica, em conformidade com o artigo 36.º, e deve conter as informações enumeradas no anexo II, capítulo II, secção 2, ponto 2.3, no formato aí indicado. A desativação não deve interferir com a integridade das informações já conservadas relativas ao identificador único.
