@@ -6,12 +6,4 @@ O presente regulamento é aplicável aos pedidos de ajudas relativos aos anos ci
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
 
-Feito em Bruxelas, em 16 de junho de 2014.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
 ---
