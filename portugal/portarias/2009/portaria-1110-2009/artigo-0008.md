@@ -16,4 +16,6 @@ b) Não cumpram os deveres de participação assídua inerentes ao mandato que e
 
 c) Renunciem ao mandato, devendo informar as entidades que os nomearam.
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 103/2018 - Diário da República n.º 76/2018, Série I de 2018-04-18](https://diariodarepublica.pt/dr/detalhe/portaria/103-2018-115132733), em vigor a partir de 2018-04-19
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 100/2014 - Diário da República n.º 90/2014, Série I de 2014-05-12](https://diariodarepublica.pt/dr/detalhe/portaria/100-2014-25343685), em vigor a partir de 2014-05-13
