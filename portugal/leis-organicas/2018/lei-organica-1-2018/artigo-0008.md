@@ -1,0 +1,7 @@
+###### Artigo 8.º — Norma revogatória
+
+São revogados:
+
+a) O n.º 3 do artigo 101.º, o n.º 3 do artigo 102.º, o artigo 102.º-C e os n.os 2, 3 e 4 do artigo 103.º da [Lei n.º 28/82](https://diariodarepublica.pt/web/guest/pesquisa/-/search/626985/details/normal?l=1), de 15 de novembro, alterada pela [Lei n.º 143/85](https://diariodarepublica.pt/web/guest/pesquisa/-/search/564260/details/normal?l=1), de 26 de novembro, pela [Lei n.º 85/89](https://diariodarepublica.pt/web/guest/pesquisa/-/search/547057/details/normal?l=1), de 7 de setembro, pela [Lei n.º 88/95](https://diariodarepublica.pt/web/guest/pesquisa/-/search/546980/details/normal?l=1), de 1 de setembro, pela [Lei n.º 13-A/98](https://diariodarepublica.pt/web/guest/pesquisa/-/search/226440/details/normal?l=1), de 26 de fevereiro, pela [Lei Orgânica n.º 1/2011](https://diariodarepublica.pt/web/guest/pesquisa/-/search/146220/details/normal?l=1), de 30 de novembro, pela [Lei Orgânica n.º 5/2015](https://diariodarepublica.pt/web/guest/pesquisa/-/search/66953311/details/normal?l=1), de 10 de abril, e pela [Lei Orgânica n.º 11/2015](https://diariodarepublica.pt/web/guest/pesquisa/-/search/70133803/details/normal?l=1), de 28 de agosto;
+
+b) Os artigos 10.º, 26.º, 29.º e 31.º, o n.º 4 do artigo 32.º e os artigos 34.º, 40.º, 42.º, 45.º, 48.º e 49.º da [Lei Orgânica n.º 2/2005](https://diariodarepublica.pt/web/guest/pesquisa/-/search/457047/details/normal?l=1), de 10 de janeiro (Lei de Organização e Funcionamento da Entidade das Contas e Financiamentos Políticos).
