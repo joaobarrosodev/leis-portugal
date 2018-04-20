@@ -6,4 +6,6 @@
 
 a) Concurso extraordinário de vinculação do pessoal docente das componentes técnico-artísticas do ensino artístico especializado para o exercício de funções nas áreas das artes visuais e dos audiovisuais, nos estabelecimentos públicos de ensino;
 
-b) Concurso interno antecipado nos termos da alínea c) do n.º 1 do artigo 6.º do Decreto-Lei n.º 132/2012, de 27 de junho, na sua redação atual, e concurso externo extraordinário previsto no artigo 39.º da Lei n.º 114/2017, de 29 de dezembro, que se aplicam com as especificidades constantes do presente decreto-lei.
+b) Concurso interno antecipado nos termos da alínea c) do n.º 1 do artigo 6.º do Decreto-Lei n.º 132/2012, de 27 de junho, na sua redação atual, e concurso externo extraordinário previsto no artigo 39.º da Lei n.º 114/2017, de 29 de dezembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei/17-2018-115138847), em vigor a partir de 2018-04-20

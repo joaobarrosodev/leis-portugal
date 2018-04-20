@@ -16,7 +16,7 @@
 
 ### Capítulo III — Concurso interno antecipado e concurso externo extraordinário
 
-[Artigo 5.º — Regras especiais do concurso interno antecipado](artigo-0005.md)
+[Artigo 5.º — Concurso interno antecipado](artigo-0005.md)
 
 [Artigo 6.º — Renovação dos contratos a termo resolutivo](artigo-0006.md)
 
@@ -37,6 +37,8 @@
 [Artigo 12.º — Norma transitória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Regime de Seleção e Recrutamento de Docentes do Ensino Artístico Especializado da Música e da Dança](anexo/anexo.md)
 
