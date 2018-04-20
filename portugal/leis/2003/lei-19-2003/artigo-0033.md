@@ -1,9 +1,11 @@
 ###### Artigo 33.º — Competência para aplicar as sanções
 
-1 - O Tribunal Constitucional é competente para aplicação das coimas previstas no presente capítulo.
+1 - A Entidade das Contas e Financiamentos Políticos é competente para a aplicação das coimas previstas no presente capítulo.
 
-2 - O Tribunal Constitucional actua, nos prazos legais, por iniciativa própria ou da Entidade das Contas e Financiamentos Políticos, a requerimento do Ministério Público ou mediante queixa apresentada por cidadãos eleitores.
+2 - A Entidade das Contas e Financiamentos Políticos atua, nos prazos legais, por iniciativa própria ou mediante queixa apresentada pelos cidadãos eleitores.
 
 3 - O produto das coimas reverte para o Estado.
 
-4 - O Tribunal pode determinar a publicitação de extracto da decisão, a expensas do infractor, num dos jornais diários de maior circulação nacional, regional ou local, consoante o caso.
+4 - A Entidade das Contas e Financiamentos Políticos pode determinar a publicitação de extrato da decisão, a seu requerimento, em local próprio no sítio na Internet do Tribunal Constitucional.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846), em vigor a partir de 2018-04-20

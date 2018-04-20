@@ -8,8 +8,12 @@
 
 4 - As pessoas colectivas que violem o disposto quanto ao capítulo II são punidas com coima mínima equivalente ao dobro do montante do donativo proibido e máxima equivalente ao quíntuplo desse montante.
 
-5 - Os administradores das pessoas colectivas que pessoalmente participem na infracção prevista no número anterior são punidos com coima mínima no valor de 5 vezes o valor do IAS e máxima no valor de 200 vezes o valor do IAS.
+5 - As pessoas coletivas que violem o disposto no artigo 8.º-A são punidas com coima mínima no valor de 10 vezes o valor do IAS e máxima no valor de 200 vezes o valor do IAS.
 
-6 - A não apresentação das contas no prazo previsto no n.º 1 do artigo 26.º determina a suspensão do pagamento da subvenção estatal a que o partido tem direito até à data da referida apresentação.
+6 - Os administradores das pessoas coletivas que pessoalmente participem nas infrações previstas nos n.os 4 e 5 são punidos com coimas mínima no valor de 5 vezes o valor do IAS e máxima no valor de 200 vezes o valor do IAS.
+
+7 - A não apresentação das contas no prazo previsto no n.º 1 do artigo 26.º determina a suspensão do pagamento da subvenção estatal a que o partido tem direito até à data da referida apresentação.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846), em vigor a partir de 2018-04-20
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

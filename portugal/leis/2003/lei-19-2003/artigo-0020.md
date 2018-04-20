@@ -26,6 +26,8 @@ e) 150 vezes o valor do IAS nos municípios com 10 000 ou menos eleitores.
 
 4 - Os limites previstos nos números anteriores aplicam-se aos partidos políticos, coligações ou grupos de cidadãos eleitores proponentes, de acordo com o determinado em cada lei eleitoral.
 
-5 - Para determinação dos valores referenciados no n.º 1, devem os partidos políticos ou coligações declarar ao Tribunal Constitucional o número de candidatos apresentados relativamente a cada acto eleitoral.
+5 - Para determinação dos valores referenciados no n.º 1, devem os partidos políticos ou coligações declarar à Entidade das Contas e Financiamentos Políticos o número de candidatos apresentados relativamente a cada ato eleitoral.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846), em vigor a partir de 2018-04-20
 
 > Alterado pelo/a Artigo 152.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01

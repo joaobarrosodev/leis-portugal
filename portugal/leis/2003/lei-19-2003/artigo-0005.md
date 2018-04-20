@@ -14,7 +14,11 @@
 
 7 - A subvenção prevista nos números anteriores é também concedida aos partidos que, tendo concorrido à eleição para a Assembleia da República e não tendo conseguido representação parlamentar, obtenham um número de votos superior a 50000, desde que a requeiram ao Presidente da Assembleia da República.
 
+8 - A cada partido que haja concorrido a ato eleitoral, ainda que em coligação, e que obtenha representação na Assembleia Legislativa da região autónoma é concedida uma subvenção anual, desde que a requeira ao Presidente dessa Assembleia Legislativa, que consiste numa quantia em dinheiro fixada no diploma que estabelece a orgânica dos serviços da respetiva Assembleia Legislativa, adequada às suas necessidades de organização e de funcionamento, sendo paga em duodécimos, por conta de dotações especiais para esse efeito inscritas no Orçamento da respetiva Assembleia Legislativa, aplicando-se, em caso de coligação, o n.º 3.
+
 > Nota: [Acórdão do Tribunal Constitucional n.º 801/2014 - Diário da República n.º 247/2014, Série I de 2014-12-23](https://diariodarepublica.pt/dr/detalhe/acordao-tribunal-constitucional/801-2014-65983204) Declarada a inconstitucionalidade, com força obrigatória geral, das normas constantes do n.º 8 do artigo 5.º da Lei n.º 19/2003, de 20 de junho, na redação que lhe foi dada pelo artigo 1.º da Lei n.º 55/2010, de 24 de dezembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 4/2017 - Diário da República n.º 11/2017, Série I de 2017-01-16](https://diariodarepublica.pt/dr/detalhe/lei/4-2017-105762365), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 5/2015 - Diário da República n.º 70/2015, Série I de 2015-04-10](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2015-66953311), em vigor a partir de 2015-04-11
 

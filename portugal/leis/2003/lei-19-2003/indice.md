@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Financiamentos proibidos](artigo-0008.md)
 
+[Artigo 8.º-A — Cedência de espaços](artigo-0008-a.md)
+
 [Artigo 9.º — Despesas dos partidos políticos](artigo-0009.md)
 
 [Artigo 10.º — Benefícios](artigo-0010.md)
