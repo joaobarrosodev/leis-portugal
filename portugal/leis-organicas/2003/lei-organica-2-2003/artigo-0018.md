@@ -8,10 +8,12 @@ b) Não apresentação de candidaturas durante um período de seis anos consecut
 
 c) Não comunicação de lista actualizada dos titulares dos órgãos nacionais por um período superior a seis anos;
 
-d) Não apresentação de contas em três anos consecutivos;
+d) Não apresentação de contas em três anos consecutivos ou cinco interpolados num período de 10 anos;
 
 e) Impossibilidade de citar ou notificar, de forma reiterada, na pessoa de qualquer dos titulares dos seus órgãos nacionais, conforme a anotação constante do registo existente no Tribunal.
 
 2 - A decisão de extinção fixa, a requerimento do Ministério Público ou de qualquer membro, o destino dos bens que serão atribuídos ao Estado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846), em vigor a partir de 2018-04-20
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 2/2008 - Diário da República n.º 93/2008, Série I de 2008-05-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2008-249195), em vigor a partir de 2008-05-15
