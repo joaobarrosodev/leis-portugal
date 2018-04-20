@@ -1,6 +1,6 @@
 ###### Artigo 32.º — Decisão sobre a prestação de contas dos partidos políticos
 
-1 - Após receber o parecer da Entidade referido no artigo anterior, o Tribunal Constitucional decide, em plenário, relativamente a cada partido político, num dos seguintes sentidos:
+1 - Tendo em conta as respostas dos partidos políticos, nos termos do n.º 5 do artigo 30.º, a Entidade decide, relativamente a cada partido, num dos seguintes sentidos:
 
 a) Contas não prestadas;
 
@@ -10,8 +10,10 @@ c) Contas prestadas com irregularidades.
 
 2 - Para que possa ser havida como cumprida pelos partidos políticos a obrigação de prestação de contas é necessário que a estas subjaza um suporte documental e contabilístico devidamente organizado, nas suas várias vertentes, que permita conhecer da situação financeira e patrimonial dos partidos.
 
-3 - No caso previsto na alínea c) do n.º 1, o Tribunal discrimina as irregularidades apuradas.
+3 - No caso previsto na alínea c) do n.º 1, a Entidade discrimina as irregularidades apuradas.
 
-4 - Verificando o Tribunal, no processo de apreciação das contas que lhe foram submetidas, a ocorrência objectiva de irregularidades nas mesmas, ordena a vista dos autos ao Ministério Público para que este possa promover a aplicação da respectiva coima, nos termos do artigo 103.º-A da lei sobre organização, funcionamento e processo do Tribunal Constitucional.
+4 - (Revogado.)
 
-5 - O Tribunal notifica também os partidos políticos da decisão a que se refere o n.º 1.
+5 - A Entidade notifica os partidos políticos da decisão a que se refere o n.º 1.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846), em vigor a partir de 2018-04-20

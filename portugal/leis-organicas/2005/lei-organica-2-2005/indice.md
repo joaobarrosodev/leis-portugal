@@ -72,7 +72,7 @@
 
 [Artigo 27.º — Auditoria às contas dos partidos políticos](artigo-0027.md)
 
-[Artigo 28.º — Parecer sobre o incumprimento da obrigação de entrega de contas dos partidos políticos](artigo-0028.md)
+[Artigo 28.º — Incumprimento da obrigação de entrega de contas dos partidos políticos](artigo-0028.md)
 
 [Artigo 29.º — Decisão sobre o incumprimento da obrigação de entrega de contas dos partidos políticos](artigo-0029.md)
 
@@ -82,7 +82,7 @@
 
 [Artigo 32.º — Decisão sobre a prestação de contas dos partidos políticos](artigo-0032.md)
 
-[Artigo 33.º — Notificação aos partidos políticos das promoções do Ministério Público](artigo-0033.md)
+[Artigo 33.º — Decisão sobre as contraordenações em matéria de contas dos partidos políticos](artigo-0033.md)
 
 [Artigo 34.º — Decisão sobre as contra-ordenações em matéria de contas de partidos políticos](artigo-0034.md)
 
@@ -90,13 +90,13 @@
 
 [Artigo 35.º — Entrega das contas das campanhas eleitorais](artigo-0035.md)
 
-[Artigo 36.º — Envio das contas das campanhas eleitorais](artigo-0036.md)
+[Artigo 36.º — Instrução e apreciação](artigo-0036.md)
 
 [Artigo 37.º — Contas de campanhas autárquicas](artigo-0037.md)
 
 [Artigo 38.º — Auditoria às contas das campanhas eleitorais](artigo-0038.md)
 
-[Artigo 39.º — Parecer sobre o incumprimento da obrigação de entrega de contas das campanhas eleitorais](artigo-0039.md)
+[Artigo 39.º — Incumprimento da obrigação de entrega de contas das campanhas eleitorais](artigo-0039.md)
 
 [Artigo 40.º — Decisão sobre o incumprimento da obrigação de entrega de contas das campanhas eleitorais](artigo-0040.md)
 
@@ -106,13 +106,15 @@
 
 [Artigo 43.º — Decisão sobre a prestação de contas das campanhas eleitorais](artigo-0043.md)
 
-[Artigo 44.º — Notificação às candidaturas das promoções do Ministério Público](artigo-0044.md)
+[Artigo 44.º — Decisão sobre as contraordenações em matéria de contas das campanhas eleitorais](artigo-0044.md)
 
 [Artigo 45.º — Decisão sobre as contra-ordenações em matéria de contas das campanhas eleitorais](artigo-0045.md)
 
 ### Capítulo VII — Sanções
 
 [Artigo 46.º — Competência para aplicação de sanções](artigo-0046.md)
+
+[Artigo 46.º-A — Notificações](artigo-0046-a.md)
 
 [Artigo 47.º — Incumprimento dos deveres de comunicação e colaboração](artigo-0047.md)
 
@@ -121,3 +123,5 @@
 [Artigo 48.º — Regime transitório](artigo-0048.md)
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
+
+[Assinatura](assinatura.md)
