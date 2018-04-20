@@ -268,6 +268,8 @@
 
 ### Subcapítulo I-A — Processos relativos ao contencioso da perda de mandato de Deputados
 
+> Alterado pelo/a Artigo 8.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846)
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 13-A/98 - Diário da República n.º 48/1998, 1º Suplemento, Série I-A de 1998-02-26](https://diariodarepublica.pt/dr/detalhe/lei/13-a-1998-226440), em vigor a partir de 1998-02-27
 
 [Artigo 91.º-A — Contencioso da perda de mandato de Deputados](artigo-0091-a.md)
@@ -326,7 +328,7 @@
 
 [Artigo 103.º — Registo e contencioso relativos a partidos, coligações e frentes](artigo-0103.md)
 
-[Artigo 103.º-A — Aplicação de coimas em matéria de contas dos partidos políticos](artigo-0103-a.md)
+[Artigo 103.º-A — Apreciação de recurso de aplicação de coima em matéria de contas dos partidos políticos](artigo-0103-a.md)
 
 [Artigo 103.º-B — Não apresentação de contas pelos partidos políticos](artigo-0103-b.md)
 

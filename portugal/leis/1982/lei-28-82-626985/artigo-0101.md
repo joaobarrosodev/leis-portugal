@@ -4,6 +4,8 @@
 
 2 - O processo relativo ao contencioso de apresentação de candidaturas é regulado pelas leis eleitorais.
 
-3 - De acordo com o disposto nos números anteriores são atribuídas ao Tribunal Constitucional as competências dos tribunais da relação previstas no n.º 1 do artigo 32.º, no n.º 2 do artigo 34.º e no artigo 35.º da Lei n.º 14/79, de 16 de Maio, no n.º 1 do artigo 32.º e nos artigos 34.º e 35.º do Decreto-Lei n.º 267/80, de 8 de Agosto, no n.º 1 do artigo 26.º e nos artigos 28.º e 29.º do Decreto-Lei n.º 318-E/76, de 30 de Abril, e nos artigos 25.º e 28.º do Decreto-Lei n.º 701-B/76, de 29 de Setembro.
+3 - (Revogado;)
+
+> Alterado pelo/a Artigo 8.º do/a [Lei Orgânica n.º 1/2018 - Diário da República n.º 77/2018, Série I de 2018-04-19](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2018-115138846), em vigor a partir de 2024-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 85/89 - Diário da República n.º 206/1989, Série I de 1989-09-07](https://diariodarepublica.pt/dr/detalhe/lei/85-1989-547057)
