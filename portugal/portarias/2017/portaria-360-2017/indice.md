@@ -32,8 +32,10 @@
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
 
-[Anexo I — (a que se referem o n.º 1 do artigo 3.º, n.os 1 e 3 do artigo 4.º, artigo 8.º, n.º 1 do artigo 9.º)](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
 
-[Anexo II — (a que se referem o n.º 1 do artigo 5.º, artigo 8.º, n.º 1 do artigo 10.º)](anexo-ii/anexo.md)
+[Anexo I — (a que se referem o n.º 1 do artigo 3.º, n.os 1 e 3 do artigo 4.º, artigo 8.º e n.º 1 do artigo 9.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se referem o n.º 1 do artigo 5.º, artigo 8.º e n.º 1 do artigo 10.º)](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere o n.º 2 do artigo 9.º)](anexo-iii/anexo.md)
