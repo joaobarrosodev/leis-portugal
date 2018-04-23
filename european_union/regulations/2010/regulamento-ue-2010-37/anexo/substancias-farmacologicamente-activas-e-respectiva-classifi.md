@@ -802,6 +802,9 @@
 | Sisapronil | Sisapronil | Bovinos, caprinos | 100 μg/kg 2 000 μg/kg 200 μg/kg 100 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes ativos contra os ectoparasitas |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | *Solidago virgaurea* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
+| [▼M73](http://publications.europa.eu/resource/celex/32018R0520) |  |  |  |  |  |  |
+| Solvente nafta, aromática leve, com uma concentração de cumeno não superior a 2,5 % e uma concentração de benzeno não superior a 0,0002 % | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso cutâneo. Apenas num volume não superior a 15 μl de solvente nafta/kg de peso corporal | NENHUMA ENTRADA |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Somatossalme | NÃO SE APLICA | Salmões | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Strychni semen* | NÃO SE APLICA | Bovinos, ovinos, caprinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para administração por via oral em doses que não excedam o equivalente a 0,1 mg de estricnina/kg de peso corporal | NENHUMA ENTRADA |
 | Subcarbonato de bismuto | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral | NENHUMA ENTRADA |
