@@ -8,11 +8,19 @@
 
 a) Durante o período de voo do vetor e fora desse período, os Estados-Membros devem realizar prospeções sobre os vegetais suscetíveis nas zonas tampão por inspeção, amostragem e realização de testes sobre os vegetais e o vetor para a deteção da presença do NMP. Devem igualmente efetuar prospeções do vetor do NMP durante o seu período de voo. Essas prospeções devem prestar especial atenção aos vegetais suscetíveis que estejam mortos, com sintomas de declínio ou afetados pelo fogo ou pela tempestade e aos vetores que estejam situados em zonas onde o NMP é suscetível de estar presente ou onde a manifestação retardada de sintomas é plausível. A amostragem dos vegetais suscetíveis deve ser efetuada em várias partes de cada vegetal, incluindo a copa. As prospeções devem igualmente ser efetuadas em troncos cortados, resíduos do corte e detritos de ocorrência natural que apresentem sinais de atividade dos insetos vetores, situados nas partes das zonas demarcadas onde não esteja prevista a ocorrência de sintomas de murchidão dos vegetais suscetíveis.
 
-b) Os Estados-Membros devem, em todas as zonas tampão em causa, identificar e abater todos os vegetais suscetíveis que estiverem mortos, com sintomas de declínio ou afetados pelo fogo ou pela tempestade. Devem remover e eliminar os vegetais abatidos e os sobrantes florestais, tomando todas as precauções necessárias para evitar a propagação do NMP e do seu vetor antes e durante o abate e nas seguintes condições:
+b) Os Estados-Membros devem, em todas as zonas tampão em causa, identificar e abater todos os vegetais suscetíveis que estiverem mortos, com sintomas de declínio ou afetados pelo fogo ou pela tempestade. Devem remover e eliminar os vegetais abatidos e os sobrantes florestais, tomando todas as precauções necessárias para evitar a propagação do NMP e do seu vetor antes e durante o abate e até à eliminação dos vegetais abatidos e sobrantes florestais, nas seguintes condições:
 
-i) Os vegetais suscetíveis identificados fora do período de voo do vetor devem, antes do próximo período de voo, ser abatidos e destruídos no local, transportados sob controlo oficial para a zona infestada, ou removidos. No último caso, a madeira e a casca desses vegetais devem ou ser tratadas, tal como estabelecido no anexo III, secção 1, ponto 2, alínea a), ou transformadas, tal como estabelecido no anexo III, secção 2, ponto 2, alínea b),
+(i) os vegetais suscetíveis identificados fora do período de voo do vetor devem, antes do próximo período de voo, ser abatidos e destruídos no local, transportados sob controlo oficial para a zona infestada, ou removidos. No último caso, a madeira e a casca desses vegetais devem ou ser tratadas, tal como estabelecido no anexo III, secção 1, ponto 2, alínea a), ou transformadas, tal como estabelecido no anexo III, secção 2, ponto 2, alínea b),
 
-ii) Os vegetais suscetíveis identificados durante o período de voo do vetor devem de imediato ser abatidos e destruídos no local, transportados sob controlo oficial para a zona infestada, ou removidos. No último caso, a madeira e a casca desses vegetais devem ou ser tratadas, tal como estabelecido no anexo III, secção 1, ponto 2, alínea a), ou transformadas, tal como estabelecido no anexo III, secção 2, ponto 2, alínea b).
+(ii) os vegetais suscetíveis identificados durante o período de voo do vetor devem de imediato ser abatidos e destruídos no local, transportados sob controlo oficial para a zona infestada, ou removidos. No último caso, a madeira e a casca desses vegetais devem ou ser tratadas, tal como estabelecido no anexo III, secção 1, ponto 2, alínea a), ou transformadas, tal como estabelecido no anexo III, secção 2, ponto 2, alínea b).
+
+— áreas adjacentes à zona infestada,
+
+— áreas em que existem sinais de atividade dos insetos vetores,
+
+— áreas com um aumento do número de árvores com sintomas de declínio, indicando a possível presença do NMP,
+
+— quaisquer outras áreas que apresentem o risco mais elevado de infestação pelo NMP.
 
 c) No que se refere à madeira suscetível identificada na zona tampão durante o período de voo do vetor, tal como referido na alínea b), os Estados-Membros devem proceder ao descasque dos toros dos vegetais suscetíveis abatidos, ou tratar esses toros com um inseticida reconhecido como eficaz contra o vetor, ou cobrir os toros com uma rede própria impregnada com um inseticida dessa natureza imediatamente após o abate.
 

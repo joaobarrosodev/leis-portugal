@@ -66,10 +66,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0001)) Boletim EPPO 39 (3): 344-353.
+> ([^1^](http://publications.europa.eu/resource/cellar/ebfa2bd4-b20e-4d74-b120-c2c3400a1a43.0015.02/DOC_1#src.E0001)) Boletim EPPO 39 (3): 344-353.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0002)) JO L 4 de 8.1.1993, p. 22.
+> ([^2^](http://publications.europa.eu/resource/cellar/ebfa2bd4-b20e-4d74-b120-c2c3400a1a43.0015.02/DOC_1#src.E0002)) JO L 4 de 8.1.1993, p. 22.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0003)) Secretariado da Convenção Fitossanitária Internacional (1995), norma internacional para as medidas fitossanitárias n.º 4: Requisitos para o estabelecimento de zonas indemnes de organismos prejudiciais.
+> ([^3^](http://publications.europa.eu/resource/cellar/ebfa2bd4-b20e-4d74-b120-c2c3400a1a43.0015.02/DOC_1#src.E0003)) Secretariado da Convenção Fitossanitária Internacional (1995), norma internacional para as medidas fitossanitárias n.º 4: Requisitos para o estabelecimento de zonas indemnes de organismos prejudiciais.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/0fe9f046-2059-40f8-973b-a09a9123d4e2.0015.02/DOC_1#src.E0004)) Secretariado da Convenção Fitossanitária Internacional (2009), norma internacional para as medidas fitossanitárias n.º 15: Regulamento de materiais de embalagem de madeira no comércio internacional.
+> ([^4^](http://publications.europa.eu/resource/cellar/ebfa2bd4-b20e-4d74-b120-c2c3400a1a43.0015.02/DOC_1#src.E0004)) Secretariado da Convenção Fitossanitária Internacional (2009), norma internacional para as medidas fitossanitárias n.º 15: Regulamento de materiais de embalagem de madeira no comércio internacional.
