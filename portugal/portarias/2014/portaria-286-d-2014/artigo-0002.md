@@ -13,3 +13,7 @@ a) Exerçam a sua atividade no âmbito de planos plurianuais, definidos no n.º 
 b) Efetuem descargas ou transbordos fora de portos nacionais; ou
 
 c) Detenham uma licença especial de pesca.
+
+d) Se encontrem licenciadas para a pesca com arte de cerco.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 110/2018 - Diário da República n.º 80/2018, Série I de 2018-04-24](https://diariodarepublica.pt/dr/detalhe/portaria/110-2018-115172418), em vigor a partir de 2018-04-25
