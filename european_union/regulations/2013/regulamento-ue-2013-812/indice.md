@@ -18,14 +18,84 @@
 
 [Artigo 8.º — Entrada em vigor e aplicação](artigo-0008.md)
 
+## ANEXO I
+
+[Definições aplicáveis aos anexos II a IX](anexo-i/definicoes-aplicaveis-aos-anexos-ii-a-ix.md)
+
+## ANEXO II
+
+### Classes de eficiência energética
+
+[1. CLASSES DE EFICIÊNCIA ENERGÉTICA DO AQUECIMENTO DE ÁGUA DOS AQUECEDORES DE ÁGUA](anexo-ii/1-classes-de-eficiencia-energetica-do-aquecimento-de-agua-do.md)
+
+[2. CLASSES DE EFICIÊNCIA ENERGÉTICA DOS RESERVATÓRIOS DE ÁGUA QUENTE](anexo-ii/2-classes-de-eficiencia-energetica-dos-reservatorios-de-agua.md)
+
+## ANEXO III
+
+### Os rótulos
+
+[1. AQUECEDORES DE ÁGUA](anexo-iii/1-aquecedores-de-agua.md)
+
+[2. RESERVATÓRIOS DE ÁGUA QUENTE](anexo-iii/2-reservatorios-de-agua-quente.md)
+
+[3. SISTEMAS MISTOS DE AQUECEDOR DE ÁGUA E DISPOSITIVO SOLAR](anexo-iii/3-sistemas-mistos-de-aquecedor-de-agua-e-dispositivo-solar.md)
+
+## ANEXO IV
+
+### Ficha de produto
+
+[1. AQUECEDORES DE ÁGUA](anexo-iv/1-aquecedores-de-agua.md)
+
+[2. RESERVATÓRIOS DE ÁGUA QUENTE](anexo-iv/2-reservatorios-de-agua-quente.md)
+
+[3. DISPOSITIVOS SOLARES](anexo-iv/3-dispositivos-solares.md)
+
+[4. SISTEMAS MISTOS DE AQUECEDOR DE ÁGUA E DISPOSITIVO SOLAR](anexo-iv/4-sistemas-mistos-de-aquecedor-de-agua-e-dispositivo-solar.md)
+
+## ANEXO V
+
+### Documentação técnica
+
+[1. AQUECEDORES DE ÁGUA](anexo-v/1-aquecedores-de-agua.md)
+
+[2. RESERVATÓRIOS DE ÁGUA QUENTE](anexo-v/2-reservatorios-de-agua-quente.md)
+
+[3. DISPOSITIVOS SOLARES](anexo-v/3-dispositivos-solares.md)
+
+[4. SISTEMAS MISTOS DE AQUECEDOR DE ÁGUA E DISPOSITIVO SOLAR](anexo-v/4-sistemas-mistos-de-aquecedor-de-agua-e-dispositivo-solar.md)
+
+## ANEXO VI
+
+### Informações a fornecer nos casos em que não se pode esperar que os utilizadores finais vejam o produto exposto, exceto na Internet
+
+[1. AQUECEDORES DE ÁGUA](anexo-vi/1-aquecedores-de-agua.md)
+
+[2. RESERVATÓRIOS DE ÁGUA QUENTE](anexo-vi/2-reservatorios-de-agua-quente.md)
+
+[3. SISTEMAS MISTOS DE AQUECEDOR DE ÁGUA E DISPOSITIVO SOLAR](anexo-vi/3-sistemas-mistos-de-aquecedor-de-agua-e-dispositivo-solar.md)
+
+## ANEXO VII
+
+[Medições](anexo-vii/medicoes.md)
+
+## ANEXO VIII
+
+[Método de cálculo da eficiência energética do aquecimento de água dos aquecedores de água](anexo-viii/metodo-de-calculo-da-eficiencia-energetica-do-aquecimento-de.md)
+
+## ANEXO IX
+
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-ix/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+## ANEXO X
+
+[Informações a fornecer em caso de venda, locação ou locação com opção de compra através da Internet](anexo-x/informacoes-a-fornecer-em-caso-de-venda-locacao-ou-locacao-c.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/32299d7f-172a-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2013239PT.01008301-E0001) [JO L 153 de 18.6.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_153_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/1c3e1207-f28d-41f6-a374-02c860ac198e.0015.02/DOC_103#src.E0001)) JO L 334 de 17.12.2010, p. 17.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/32299d7f-172a-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2013239PT.01008301-E0002) Ver página 162 do presente Jornal Oficial.
+> ([^2^](http://publications.europa.eu/resource/cellar/1c3e1207-f28d-41f6-a374-02c860ac198e.0015.02/DOC_103#src.E0002)) Ver página 1 do presente Jornal Oficial.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/32299d7f-172a-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2013239PT.01008301-E0003) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/1c3e1207-f28d-41f6-a374-02c860ac198e.0015.02/DOC_103#src.E0003)) JO L 315 de 14.11.2012, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/32299d7f-172a-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2013239PT.01008301-E0004) [JO L 334 de 17.12.2010, p. 17](http://publications.europa.eu/resource/oj/JOL_2010_334_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/32299d7f-172a-11e3-8d1c-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2013239PT.01008301-E0005) Ver página 1 do presente Jornal Oficial.
+> ([^4^](http://publications.europa.eu/resource/cellar/1c3e1207-f28d-41f6-a374-02c860ac198e.0015.02/DOC_103#src.E0004)) JO L 27 de 30.1.2010, p. 1.

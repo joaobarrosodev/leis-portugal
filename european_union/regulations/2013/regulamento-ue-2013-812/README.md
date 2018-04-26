@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-09-06 | Regulamento Delegado (UE) n. ° 812/2013 da Comissão, de 18 de fevereiro de 2013 |
+| 2018-04-26 | REGULAMENTO DELEGADO (UE) N. o 518/2014 e mais 2 atos |
