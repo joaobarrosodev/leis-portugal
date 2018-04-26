@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-04-25 | Regulamento (UE) n. ° 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013 |
 | 2014-01-10 | REGULAMENTO DELEGADO (UE) N. o 1391/2013 |
 | 2016-02-16 | REGULAMENTO DELEGADO (UE) 2016/89 |
+| 2018-04-26 | REGULAMENTO DELEGADO (UE) 2018/540 |

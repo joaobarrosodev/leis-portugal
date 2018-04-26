@@ -112,7 +112,7 @@
 
 ## ANEXO VII
 
-### Lista da união de projetos de interesse comum («lista da união») referida no artigo 3.º, n.º 4
+### LISTA DA UNIÃO DE PROJETOS DE INTERESSE COMUM («LISTA DA UNIÃO») REFERIDA NO ARTIGO 3.º, N.º 4
 
 ### A. PRINCÍPIOS APLICADOS NA ELABORAÇÃO DA LISTA DA UNIÃO
 
@@ -120,7 +120,7 @@
 
 [2) Tratamento das subestações e das estações de compressão](anexo-vii/2-tratamento-das-subestacoes-e-das-estacoes-de-compressao.md)
 
-[3) Definição de «já não considerado projeto de interesse comum»](anexo-vii/3-definicao-de-ja-nao-considerado-projeto-de-interesse-comum.md)
+[3) Projetos já não considerados de interesse comum e projetos integrados noutros projetos de interesse comum](anexo-vii/3-projetos-ja-nao-considerados-de-interesse-comum-e-projetos.md)
 
 [4) Definição de «projeto de interesse comum igualmente classificado nas autoestradas da eletricidade»](anexo-vii/4-definicao-de-projeto-de-interesse-comum-igualmente-classif.md)
 
@@ -130,7 +130,7 @@
 
 [2) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Ocidental» («NSI West Electricity»)](anexo-vii/2-corredor-prioritario-interligacoes-norte-sul-de-eletricida.md)
 
-[3) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e do Sudeste» («NSI East Electricity»)](anexo-vii/3-corredor-prioritario-interligacoes-norte-sul-de-eletricida.md)
+[3) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e Meridional» («NSI East Electricity»)](anexo-vii/3-corredor-prioritario-interligacoes-norte-sul-de-eletricida.md)
 
 [4) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia» («BEMIP Electricity»)](anexo-vii/4-corredor-prioritario-plano-de-interligacao-do-mercado-balt.md)
 
@@ -148,70 +148,58 @@
 
 [11) Domínio temático prioritário «Autoestradas da eletricidade»](anexo-vii/11-dominio-tematico-prioritario-autoestradas-da-eletricidade.md)
 
-[Declaração da Comissão Europeia sobre a elegibilidade dos projetos de interesse comum para assistência financeira da UE no contexto das infraestruturas energéticas transeuropeias Capítulo V do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^32^)]](anexo-vii/declaracao-da-comissao-europeia-sobre-a-elegibilidade-dos-pr.md)
+[12) Redes transfronteiriças de dióxido de carbono](anexo-vii/12-redes-transfronteiricas-de-dioxido-de-carbono.md)
+
+### C. LISTAS DE «PROJETOS QUE DEIXARAM DE SER CONSIDERADOS DE INTERESSE COMUM» E DE «PROJETOS QUE PASSARAM A FAZER PARTE DE OUTROS PROJETOS DE INTERESSE COMUM»
+
+[1) Corredor prioritário «Rede ao largo nos mares do norte» («NSOG»)](anexo-vii/1-corredor-prioritario-rede-ao-largo-nos-mares-do-norte-nsog-2.md)
+
+[2) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Ocidental» («NSI West Electricity»)](anexo-vii/2-corredor-prioritario-interligacoes-norte-sul-de-eletricida-2.md)
+
+[3) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e do Sudeste» («NSI East Electricity»)](anexo-vii/3-corredor-prioritario-interligacoes-norte-sul-de-eletricida-2.md)
+
+[4) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia» («BEMIP Electricity»)](anexo-vii/4-corredor-prioritario-plano-de-interligacao-do-mercado-balt-2.md)
+
+[5) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Ocidental» («NSI West Gas»)](anexo-vii/5-corredor-prioritario-interligacoes-norte-sul-de-gas-natura-2.md)
+
+[6) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Centro-Oriental e do Sudeste» («NSI East Gas»)](anexo-vii/6-corredor-prioritario-interligacoes-norte-sul-de-gas-natura-2.md)
+
+[7) Corredor prioritário «Corredor Meridional de Gás» («SGC»)](anexo-vii/7-corredor-prioritario-corredor-meridional-de-gas-sgc-2.md)
+
+[8) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia no setor do gás» («BEMIP Gas»)](anexo-vii/8-corredor-prioritario-plano-de-interligacao-do-mercado-balt-2.md)
+
+[9) Corredor prioritário «Ligações de fornecimento de petróleo na Europa Centro-Oriental» («OSC»)](anexo-vii/9-corredor-prioritario-ligacoes-de-fornecimento-de-petroleo-2.md)
+
+[10) Domínio temático prioritário «Implantação de Redes Inteligentes»](anexo-vii/10-dominio-tematico-prioritario-implantacao-de-redes-intelig-2.md)
+
+[11) Domínio temático prioritário «Autoestradas da eletricidade»](anexo-vii/11-dominio-tematico-prioritario-autoestradas-da-eletricidade-2.md)
+
+[Declaração da Comissão Europeia sobre a elegibilidade dos projetos de interesse comum para assistência financeira da UE no contexto das infraestruturas energéticas transeuropeias Capítulo V do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^9^)]](anexo-vii/declaracao-da-comissao-europeia-sobre-a-elegibilidade-dos-pr.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0001)) JO C 143 de 22.5.2012, p. 125.
+> ([^1^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0001)) Diretiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de junho de 2003, que estabelece regras comuns para o mercado interno de gás natural (JO L 176 de 15.7.2003, p. 57).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0002)) JO C 277 de 13.9.2012, p. 137.
+> ([^2^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1228/2003 do Parlamento Europeu e do Conselho, de 26 de junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade (JO L 176 de 15.7.2003, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0003)) Posição do Parlamento Europeu de 12 de março de 2013 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 21 de março de 2013.
+> ([^3^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0003)) JO L 162 de 22.6.2007, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0004)) Resolução do Parlamento Europeu, de 5 de julho de 2011, sobre as prioridades em infraestruturas energéticas para 2020 e mais além (JO C 33 E de 5.2.2013, p. 46).
+> ([^4^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0004)) JO L 210 de 31.7.2006, p. 25
 
-> ([^5^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0005)) JO L 262 de 22.9.2006, p. 1.
+> ([^*1^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0005)) JO L 115 de 25.4.2013, p. 39.».
 
-> ([^6^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0006)) Diretiva 2009/28/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à promoção da utilização de energia proveniente de fontes renováveis (JO L 140 de 5.6.2009, p. 16).
+> ([^*2^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0006)) JO L 115 de 25.4.2013, p. 39.»;
 
-> ([^7^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0007)) JO L 211 de 14.8.2009, p. 55.
+> ([^*3^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0007)) JO L 55 de 28.2.2011, p. 13.».
 
-> ([^8^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0008)) JO L 211 de 14.8.2009, p. 94.
+> ([^*4^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0008)) JO L 115 de 25.4.2013, p. 39.»;
 
-> ([^9^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0009)) JO L 345 de 23.12.2008, p. 75.
+> ([^5^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0009)) Sob reserva e a contar da data de adesão da Croácia.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0010)) JO L 211 de 14.8.2009, p. 15.
+> ([^6^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0010)) Sem prejuízo e a contar da data de adesão da Croácia.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0011)) JO L 55 de 28.2.2011, p. 13.
+> ([^7^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0011)) JO L 140 de 5.6.2009, p. 114.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0012)) JO L 211 de 14.8.2009, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0012)) JO L 295 de 12.11.2010, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0013)) JO L 206 de 22.7.1992, p. 7.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0014)) JO L 327 de 22.12.2000, p. 1.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0015)) JO L 26 de 28.1.2012, p. 1.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0016)) JO L 197 de 21.7.2001, p. 30.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0017)) JO L 124 de 17.5.2005, p. 4.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0018)) JO L 211 de 14.8.2009, p. 36.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0019)) JO L 200 de 31.7.2009, p. 31.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0020)) Diretiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de junho de 2003, que estabelece regras comuns para o mercado interno de gás natural (JO L 176 de 15.7.2003, p. 57).
-
-> ([^21^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0021)) Regulamento (CE) n.º 1228/2003 do Parlamento Europeu e do Conselho, de 26 de junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade (JO L 176 de 15.7.2003, p. 1).
-
-> ([^22^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0022)) JO L 162 de 22.6.2007, p. 1.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0023)) JO L 210 de 31.7.2006, p. 25
-
-> ([^24^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0024)) JO L 115 de 25.4.2013, p. 39.».
-
-> ([^25^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0025)) JO L 115 de 25.4.2013, p. 39.»;
-
-> ([^26^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0026)) JO L 55 de 28.2.2011, p. 13.».
-
-> ([^27^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0027)) JO L 115 de 25.4.2013, p. 39.»;
-
-> ([^28^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0028)) Sob reserva e a contar da data de adesão da Croácia.
-
-> ([^29^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0029)) Sem prejuízo e a contar da data de adesão da Croácia.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0030)) JO L 140 de 5.6.2009, p. 114.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0031)) JO L 295 de 12.11.2010, p. 1.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/4efef62f-b4c2-465f-96fc-273f5479a0dc.0015.02/DOC_1#src.E0032)) Ver página 39 do presente Jornal Oficial.
+> ([^9^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0014)) Ver página 39 do presente Jornal Oficial.

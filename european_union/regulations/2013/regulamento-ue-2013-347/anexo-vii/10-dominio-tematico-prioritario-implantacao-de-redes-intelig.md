@@ -2,8 +2,10 @@
 
 N.º Definição
 
-10.1 Projeto Zona Verde Atlântico Norte (Irlanda, Reino Unido/Irlanda do Norte): visa reduzir os cortes da geração eólica mediante a implementação de uma infraestrutura de comunicação, o reforço da interligação e do controlo da rede e o estabelecimento de protocolos (transfronteiriços) de gestão do consumo
+10.3 SINCRO.GRID (Eslovénia, Croácia) – Integração inovadora de soluções tecnológicas sinérgicas na maturidade a fim de aumentar simultaneamente a segurança operacional dos sistemas elétricos da Eslovénia e da Croácia
 
-10.2 Green-Me (França, Itália): visa reforçar a integração das fontes de energia renováveis através da implementação de sistemas de automatização, controlo e monitorização nas subestações AT e AT/MT; inclui comunicação com os produtores de energias renováveis e armazenamento em subestações primárias, bem como novos intercâmbios de dados para melhor gestão das interligações transfronteiriças
+10.4 ACON (República Checa, Eslováquia) – O principal objetivo do projeto ACON (Again COnnected Networks) é aumentar a integração dos mercados checo e eslovaco de eletricidade
 
-10.3 SINCRO.GRID (Eslovénia/Croácia): visa resolver problemas ligados ao congestionamento, ao controlo da frequência e à tensão da rede para que possa aumentar-se o recurso a fontes de energia renováveis e diminuir-se o recurso às fontes convencionais, por meio da integração de novos elementos ativos das redes de transporte e de distribuição no centro de controlo transfronteiriço virtual, baseados em meios avançados de gestão de dados, na otimização em comum da rede e em previsões efetuadas entre ORT adjacentes ou ORD adjacentes
+10.5 ALPGRID (Áustria, Itália) – Integração inovadora de soluções tecnológicas sinérgicas na maturidade a fim de aumentar simultaneamente a eficiência operacional dos sistemas elétricos regionais da Itália e da Áustria
+
+10.6 Smart Border Initiative (França, Alemanha) – Iniciativa que ligará as políticas francesa e alemã de apoio às cidades e territórios destes Estados-Membros nas suas estratégias de transição energética e na integração no mercado europeu
