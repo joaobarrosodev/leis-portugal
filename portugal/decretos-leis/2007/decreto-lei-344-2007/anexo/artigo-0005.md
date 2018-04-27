@@ -4,7 +4,7 @@
 
 2 - As entidades da Administração Pública envolvidas no controlo de segurança das barragens são:
 
-a) O Instituto da Água, I. P. (INAG), na qualidade de organismo com competência genérica de controlo de segurança das barragens, que se designa por Autoridade Nacional de Segurança de Barragens (Autoridade);
+a) A Agência Portuguesa do Ambiente, I. P. (APA, I. P.), na qualidade de organismo com competência genérica de controlo de segurança das barragens, que se designa por Autoridade Nacional de Segurança de Barragens (doravante, Autoridade);
 
 b) O Laboratório Nacional de Engenharia Civil (LNEC), na qualidade de consultor da Autoridade em matéria de controlo de segurança das barragens;
 
@@ -12,4 +12,6 @@ c) A Autoridade Nacional de Protecção Civil (ANPC), como entidade orientadora 
 
 3 - A Comissão de Segurança de Barragens (CSB) funciona junto da Autoridade e tem a composição e as competências definidas no presente Regulamento.
 
-4 - O dono de obra é a entidade responsável pela obra perante a Autoridade, para efeitos de aplicação do presente Regulamento, em virtude de deter um título jurídico suficiente para construir ou explorar a barragem ou, na ausência daquele título, em virtude da efectiva execução material da obra ou da sua exploração.
+4 - [Revogado].
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 21/2018 - Diário da República n.º 62/2018, Série I de 2018-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2018-114937037), em vigor a partir de 2018-04-27

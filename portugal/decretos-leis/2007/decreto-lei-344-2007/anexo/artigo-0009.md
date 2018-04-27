@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Comissão de Segurança de Barragens
 
-1 - A CSB, cujo presidente será designado por despacho do membro do Governo com tutela sobre o INAG, sendo os restantes membros designados pela entidade que representam, funciona junto deste Instituto e tem a seguinte composição:
+1 - A CSB, cujo presidente deve ser designado por despacho do membro do Governo com tutela sobre o organismo com competência genérica de controlo de segurança das barragens, sendo os restantes membros designados pela entidade que representam, funciona junto da Autoridade e tem a seguinte composição:
 
 a) Três representantes da Autoridade;
 
@@ -16,7 +16,7 @@ f) Dois especialistas em aproveitamentos hidráulicos, um proposto pela Comissã
 
 g) Dois representantes da concessionária dos grandes aproveitamentos hidroeléctricos;
 
-h) Um representante do Ministério da Agricultura, do Desenvolvimento Rural e das Pescas;
+h) Um representante do membro do Governo responsável pela área da agricultura;
 
 i) Dois representantes das associações de agricultores;
 
@@ -26,9 +26,17 @@ l) Um representante dos Produtores de Energia em Regime Especial, proposto pela 
 
 m) Um representante da Associação Nacional de Municípios Portugueses.
 
+n) Um representante da Direção-Geral de Energia e Geologia;
+
+o) Um representante do Grupo AdP - Águas de Portugal, SGPS, S. A.;
+
+p) Um representante da Associação Portuguesa das Empresas do Setor Elétrico;
+
+q) Um representante das Forças de Segurança.
+
 2 - Compete à CSB:
 
-a) Pronunciar-se obrigatoriamente sobre normas a aprovar pelo Governo relativas a segurança de barragens;
+a) Pronunciar-se obrigatoriamente sobre documentos normativos, nomeadamente sobre documentos a aprovar pelo Governo, relativos a segurança de barragens;
 
 b) Pronunciar-se obrigatoriamente, sem efeito suspensivo, quando haja recurso do dono de obra quanto a decisões da Autoridade em matérias abrangidas pelo presente Regulamento;
 
@@ -40,4 +48,6 @@ d) Analisar a situação das barragens portuguesas do ponto de vista da seguran�
 
 4 - A CSB reunirá com periodicidade mínima anual, reunião de cuja ordem de trabalhos deve constar obrigatoriamente a análise sobre a situação referida na alínea d) do n.º 2.
 
-5 - Ao INAG compete suportar, logística e financeiramente, o funcionamento da CSB.
+5 - À Autoridade compete suportar, logística e financeiramente, o funcionamento da CSB.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 21/2018 - Diário da República n.º 62/2018, Série I de 2018-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2018-114937037), em vigor a partir de 2018-04-27

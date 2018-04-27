@@ -16,4 +16,6 @@ b) Os parâmetros definidores do comportamento normal da obra, com vista ao cont
 
 c) As informações complementares que possam contribuir para uma melhor previsão do comportamento da barragem para cenários de acidente;
 
-d) Uma eventual proposta de adaptação do plano de observação para o período subsequente.
+d) Uma eventual proposta de atualização do plano de observação para o período subsequente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 21/2018 - Diário da República n.º 62/2018, Série I de 2018-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2018-114937037), em vigor a partir de 2018-04-27

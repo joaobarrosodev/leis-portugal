@@ -70,12 +70,14 @@ h) Manter actualizado o plano de emergência interno;
 
 i) Informar os serviços de protecção civil definidos no plano de emergência interno das alterações efectuadas que influenciem os danos potenciais para as barragens da classe i;
 
-j) Promover as adaptações do plano de observação.
+j) Promover as atualizações do plano de observação.
 
 5 - Cabe ao dono de obra, em caso de abandono ou demolição, submeter à aprovação da Autoridade o respectivo projecto e proceder à sua execução.
 
 6 - Cabe ao dono de obra suportar as despesas originadas pelo controlo de segurança, pelas medidas de protecção civil no âmbito do plano de emergência interno e ainda por outras medidas consideradas indispensáveis pela Autoridade.
 
-7 - As despesas resultantes da actividade das entidades da Administração Pública envolvidas no controlo de segurança de barragens, por via das competências atribuídas no presente Regulamento, serão suportadas pelo dono de obra, num montante anual que depende da fase da obra, dos danos potenciais associados e da dimensão e do tipo de obra, e que constará de tabela a publicar por portaria conjunta dos membros do Governo responsáveis pelas áreas das obras públicas e do ambiente.
+7 - As despesas resultantes da atividade das entidades da Administração Pública envolvidas no controlo de segurança de barragens, por via das competências atribuídas no presente Regulamento, serão suportadas pelo dono de obra, num montante anual que depende da fase da obra, dos danos potenciais associados e da dimensão e do tipo de obra, e que constará de tabela a publicar por portaria dos membros do Governo responsáveis pelas áreas das obras públicas e do ambiente.
 
 8 - O regime especial de contra-ordenações, embargos administrativos e sanções acessórias relativas às infracções cometidas pelo dono de obra às disposições do presente Regulamento será definido em diploma próprio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 21/2018 - Diário da República n.º 62/2018, Série I de 2018-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2018-114937037), em vigor a partir de 2018-04-27

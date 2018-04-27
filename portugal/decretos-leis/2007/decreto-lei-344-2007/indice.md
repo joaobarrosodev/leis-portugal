@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Disposições gerais
@@ -144,10 +146,12 @@
 
 [Artigo 54.º — Elaboração e actualização do plano de emergência externo](anexo/artigo-0054.md)
 
+[Artigo 54.º-A — Procedimentos de emergência simplificados para as barragens da classe ii](anexo/artigo-0054-a.md)
+
 ### Capítulo IV — Disposições complementares e transitórias
 
-[Artigo 55.º — Normas](anexo/artigo-0055.md)
+[Artigo 55.º — Documentos técnicos de apoio](anexo/artigo-0055.md)
 
 [Artigo 56.º — Aplicação às barragens em fase de construção, de primeiro enchimento e de exploração](anexo/artigo-0056.md)
 
-[Anexo — Classificação das barragens em função dos danos potenciais](anexo-2/anexo.md)
+[Anexo — Classificação das barragens](anexo-2/anexo.md)

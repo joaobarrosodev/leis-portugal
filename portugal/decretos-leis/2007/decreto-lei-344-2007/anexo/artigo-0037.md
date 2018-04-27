@@ -6,8 +6,10 @@
 
 a) Promover a adaptação do plano de observação, tendo em conta o programa de esvaziamento e contemplando os aspectos previstos no n.º 2 do artigo 29.º, com os ajustamentos convenientes;
 
-b) Submeter as adaptações do plano de observação a aprovação prévia da Autoridade;
+b) Submeter as atualizações do plano de observação a aprovação prévia da Autoridade;
 
 c) Promover, após cada esvaziamento rápido, a elaboração de um relatório do comportamento da obra.
 
 3 - Com base no comportamento observado, a Autoridade decidirá sobre eventuais medidas correctivas, as quais poderão exigir a revisão das regras de exploração da barragem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 21/2018 - Diário da República n.º 62/2018, Série I de 2018-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2018-114937037), em vigor a partir de 2018-04-27

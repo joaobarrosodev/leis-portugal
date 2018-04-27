@@ -1,19 +1,23 @@
-## Anexo — Classificação das barragens em função dos danos potenciais
+## Anexo — Classificação das barragens
 
-1 - Classificam-se as barragens em função dos danos potenciais associados à onda de inundação correspondente ao cenário de acidente mais desfavorável.
+1 - Classificam-se as barragens em função da sua perigosidade e dos danos potenciais associados à onda de inundação correspondente ao cenário de acidente mais desfavorável.
 
-2 - Os danos devem ser avaliados na região do vale a jusante da barragem, onde a onda de inundação pode afectar a população, os bens e o ambiente.
+2 - A perigosidade da barragem deve ser caracterizada pelo fator (ver documento original), sendo H a altura da barragem, em metros, e V a capacidade da albufeira, em hm3.
 
-a) A população será avaliada em função do número de pessoas que ocupam a região que pode ser afectada, designado por número de residentes, considerando como residente cada pessoa que ocupe em permanência as habitações, os equipamentos sociais ou as instalações, e considerando ainda os ocupantes temporários, nomeadamente dos equipamentos sociais e das instalações comerciais e industriais, turísticas e recreativas, mas afectando o respectivo número pelo factor um terço.
+3 - Os danos potenciais devem ser avaliados na região do vale a jusante da barragem, onde a onda de inundação pode afetar a população, os bens e o ambiente, devendo:
 
-b) Os bens serão avaliados em função das habitações e dos equipamentos sociais, instalações e infra-estruturas, tendo em consideração a interrupção dos serviços prestados, bem como do ambiente, tendo em consideração o seu valor e capacidade de recuperação e devendo ser considerada a existência de instalações de produção ou de armazenagem de substâncias perigosas.
+a) A população ser avaliada em função do número de edificações fixas com carácter residencial permanente (Y);
 
-3 - A região do vale a jusante da barragem referida no número anterior deve ser delimitada:
+b) Os danos potenciais ser avaliados tendo em consideração a existência de infraestruturas, instalações e bens ambientais importantes.
 
-a) Com base em resultados obtidos por aplicação de modelos hidrodinâmicos ao estudo da onda de cheia, podendo também ser utilizados modelos simplificados ou fórmulas empíricas, se devidamente justificado, no caso de barragens das classes ii ou iii;
+4 - A região do vale a jusante referida no número anterior deve ser delimitada pela secção do rio em que o caudal decorrente da rotura da barragem atinge a ordem de grandeza do caudal de dimensionamento do descarregador de cheias, sendo tal secção definida da seguinte forma:
 
-b) Por uma secção do rio localizada 10 km a jusante da barragem, no caso de pequenas barragens com altura acima do leito do rio inferior a 10 m e volume armazenado inferior a 200 000 m3, devendo ainda considerar-se que a onda de inundação não atingirá cotas superiores à do talvegue adicionada de metade da altura da barragem acima do leito do rio.
+a) Com base em resultados obtidos por aplicação de modelos hidrodinâmicos ao estudo da onda de cheia, podendo também ser utilizados modelos simplificados ou fórmulas empíricas, se devidamente justificado;
 
-4 - A classe da barragem definida em função da ocupação humana expressa em termos de residentes e dos bens e ambiente existentes na região do vale a jusante referida nos n.os 2 e 3 é a que resulta da aplicação do quadro seguinte:
+b) Por uma secção do rio localizada 10 km a jusante da barragem, no caso de barragens com H (igual ou menor que) 15 m e X (menor que) 100.
+
+5 - A classe da barragem resulta da aplicação do quadro seguinte:
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 21/2018 - Diário da República n.º 62/2018, Série I de 2018-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2018-114937037), em vigor a partir de 2018-04-27

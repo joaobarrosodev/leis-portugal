@@ -1,23 +1,27 @@
 ###### Artigo 56.º — Aplicação às barragens em fase de construção, de primeiro enchimento e de exploração
 
-1 - O dono de obra deve submeter a aprovação da Autoridade, no prazo máximo de um ano a partir da data da entrada em vigor do presente Regulamento, para as barragens nas fases de construção, de primeiro enchimento e de exploração:
+1 - O dono de obra deve submeter à aprovação da Autoridade, no prazo máximo de um ano a partir da data da entrada em vigor das alterações ao presente Regulamento, para as barragens nas fases de construção, de primeiro enchimento e de exploração, uma proposta devidamente justificada da classe a atribuir à barragem, de acordo com o anexo ao presente Regulamento.
 
-a) Proposta, devidamente justificada, da classe a atribuir à barragem em função dos danos potenciais associados, de acordo com o anexo deste Regulamento;
+2 - Na falta de cumprimento do prazo do disposto no número anterior, a Autoridade atribui uma classe à barragem, não devendo ultrapassar o prazo de um ano.
 
-b) Avaliação da conformidade da barragem com as disposições do presente Regulamento aplicáveis às barragens da classe atribuída;
+3 - Excecionalmente, e em situações devidamente fundamentadas, o prazo previsto no número anterior pode ser prorrogável por igual período de tempo, até ao máximo de dois anos.
 
-c) No caso da avaliação referida na alínea anterior, conduzir à identificação de não conformidades com as disposições do presente Regulamento, proposta de adequadas medidas correctivas ou de procedimentos alternativos devidamente justificados.
+4 - A classificação da barragem pode ser revista pela Autoridade, sempre que as circunstâncias que ditaram essa classificação tenham sofrido alteração.
 
-2 - Para as barragens em fase de construção ou de primeiro enchimento, o prazo para estudar e implementar as medidas correctivas ou procedimentos alternativos referidos na alínea c) do n.º 1, que podem incluir a realização de projectos e obras, não deverá exceder dois anos a partir da respectiva data de aprovação pela Autoridade.
+5 - A decisão de classificação da barragem por parte da Autoridade é suscetível de impugnação nos termos do Código do Procedimento Administrativo.
 
-3 - Para as barragens em fase de exploração, o prazo para estudar e implementar as medidas correctivas ou procedimentos alternativos referidos na alínea c) do n.º 1, que podem incluir a realização de projectos e obras, não deverão exceder os prazos a seguir indicados, contados a partir da respectiva data de aprovação pela Autoridade:
+6 - O dono de obra deve proceder à avaliação da conformidade da barragem com as disposições do presente Regulamento aplicáveis às barragens da classe atribuída e, no caso da avaliação conduzir à identificação de não conformidades, deve o dono de obra apresentar proposta de adequadas medidas corretivas ou de procedimentos alternativos devidamente justificados, no caso de dificuldades técnicas na implementação de algumas daquelas medidas corretivas.
+
+7 - Para as barragens em fase de construção, o prazo para estudar e implementar as medidas corretivas ou procedimentos alternativos referidos no n.º 4, que podem incluir a realização de projetos e obras, não deverá exceder dois anos a partir da respetiva data de aprovação pela Autoridade.
+
+8 - Para as barragens em fase de primeiro enchimento ou de exploração, o estudo das medidas corretivas ou dos procedimentos alternativos referidos no n.º 4, não deve exceder os prazos a seguir indicados, contados a partir da data de aprovação pela Autoridade:
 
 a) Dois anos, para as barragens da classe i;
 
-b) Quatro anos, para as barragens da classe ii;
+b) Quatro anos, para as barragens da classe ii.
 
-c) Seis anos, para as barragens da classe iii.
+9 - A Autoridade pode estabelecer prioridades ou prazos para implementação das medidas corretivas ou procedimentos alternativos referidos nos números anteriores, em função de critérios baseados em análises de risco.
 
-4 - A Autoridade poderá estabelecer prioridades ou outros prazos para implementação das medidas correctivas ou procedimentos alternativos referidos nos números anteriores, em função de critérios baseados em análises de risco.
+10 - Na falta de cumprimento do disposto nos números anteriores, a Autoridade toma as medidas legais adequadas, que podem incluir a suspensão da exploração do aproveitamento.
 
-5 - Na falta de cumprimento do disposto nos números anteriores, a Autoridade tomará as medidas legais adequadas, que podem incluir a suspensão da exploração do aproveitamento ou o seu abandono.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 21/2018 - Diário da República n.º 62/2018, Série I de 2018-03-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2018-114937037), em vigor a partir de 2018-04-27
