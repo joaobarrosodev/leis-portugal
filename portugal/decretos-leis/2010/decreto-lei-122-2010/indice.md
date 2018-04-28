@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Dotações para a categoria de enfermeiro principal](artigo-0003.md)
 
-[Artigo 4.º — Remuneração das funções de direcção e chefia](artigo-0004.md)
+[Artigo 4.º — Remuneração das funções de direção e chefia, bem como das funções de enfermeiro que exijam a posse de título de enfermeiro especialista](artigo-0004.md)
 
 [Artigo 5.º — Reposicionamento remuneratório](artigo-0005.md)
 
@@ -21,5 +21,7 @@
 [Artigo 9.º — Alteração ao Decreto-Lei n.º 248/2009, de 22 de Setembro](artigo-0009.md)
 
 [Artigo 10.º — Produção de efeitos](artigo-0010.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo](anexo/anexo.md)
