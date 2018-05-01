@@ -15,3 +15,7 @@
 [Artigo 6.º — Informação](artigo-0006.md)
 
 [Artigo 7.º — Registo](artigo-0007.md)
+
+[Artigo 8.º — Dispensa ao domicílio e/ou através da Internet de outras tecnologias de saúde](artigo-0008.md)
+
+[Assinatura](assinatura.md)
