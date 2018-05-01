@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-04-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 355/2012 |
 | 2014-04-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 707/2014 |
 | 2016-05-01 | REGULAMENTO DE EXECUÇÃO (UE) 2016/873 |
+| 2018-05-01 | REGULAMENTO DE EXECUÇÃO (UE) 2018/791 |
