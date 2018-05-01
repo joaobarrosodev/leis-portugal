@@ -10,7 +10,7 @@ b) Efectuar os controlos segundo os métodos descritos no processo e referidos n
 
 3 - Compete ainda ao fabricante assegurar o respeito pelas boas práticas de fabrico e, em particular:
 
-a) Criar e aplicar um sistema eficaz de garantia da qualidade farmacêutica que envolva a participação activa da gestão e do pessoal dos vários departamentos e implique a realização reiterada de auto-inspecções;
+a) Criar, aplicar e manter um sistema eficaz de qualidade farmacêutica que envolva a participação ativa da gestão e do pessoal dos vários departamentos e implique a realização reiterada de autoinspeções;
 
 b) Assegurar que as instalações e equipamentos respeitam as exigências previstas no presente decreto-lei;
 
@@ -32,14 +32,16 @@ j) Proceder à análise periódica dos métodos de fabrico, à luz do progresso 
 
 l) Estabelecer e manter um sistema de documentação;
 
-m) Criar e manter um sistema de controlo da qualidade independente da produção, sob a responsabilidade de uma pessoa que preencha os requisitos necessários em termos de qualificações;
+m) Criar e manter um sistema de controlo da qualidade sob a responsabilidade de uma pessoa que preencha os requisitos necessários em termos de qualificações e seja independente da produção.
 
 n) Implementar um sistema de registo e análise das reclamações.
 
 4 - O fabricante coloca um ou mais laboratórios de controlo da qualidade, com pessoal e equipamento adequados à execução do exame e ensaio das matérias-primas e dos materiais de embalagem e do ensaio de produtos intermédios e acabados, à disposição da pessoa responsável a que se referem as alíneas d) e m) do número anterior, ou garante o acesso desta pessoa aos mesmos.
 
-5 - Aquando do controlo final dos produtos acabados que precede a saída para venda, a distribuição ou o uso em ensaios clínicos, o sistema de controlo de qualidade toma em consideração, além dos resultados analíticos, outros dados essenciais, como as condições de produção, os resultados dos controlos durante o fabrico, a análise dos documentos relativos ao fabrico e a conformidade dos produtos com as respectivas especificações, incluindo a embalagem final.
+5 - Aquando do controlo final dos medicamentos acabados que precede a libertação para venda ou distribuição ou o uso em ensaios clínicos, o sistema de controlo de qualidade deve tomar em consideração, além dos resultados analíticos, dados essenciais, como as condições de produção, os resultados dos controlos durante o fabrico, o exame dos documentos relativos ao fabrico e a conformidade dos produtos com as respetivas especificações, incluindo a embalagem acabada final.
 
 6 - Se, na sequência da aplicação do disposto na alínea j) do n.º 3, se revelar necessário alterar os termos da autorização de introdução no mercado ou introduzir uma alteração ao pedido apresentado pelo promotor do ensaio clínico, de acordo com o disposto na respectiva legislação, a proposta de alteração é submetida ao INFARMED, nos termos previstos na legislação aplicável.
 
 7 - O fabrico de medicamentos apenas pode ser suspenso ou proibido nos casos previstos nas alíneas c) a e) do n.º 1 do artigo 25.º ou de desrespeito dos requisitos previstos no artigo 56.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2018 - Diário da República n.º 80/2018, Série I de 2018-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2018-115172415), em vigor a partir de 2018-05-01

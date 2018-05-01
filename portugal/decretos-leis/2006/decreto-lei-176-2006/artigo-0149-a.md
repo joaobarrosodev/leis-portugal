@@ -14,4 +14,8 @@ c) São preparados de forma não rotineira, de acordo com padrões de qualidade 
 
 4 - A portaria a que se refere o número anterior define os requisitos de rastreabilidade e farmacovigilância, bem como as normas de qualidade a que devem obedecer os medicamentos de terapia avançada que reúnam as condições referidas no n.º 1.
 
+5 - No fabrico de medicamentos de terapia avançada devem ser tidas em consideração as orientações das boas práticas de fabrico específicas para este tipo de medicamentos referidas no artigo 5.º do Regulamento (CE) n.º 1394/2007, do Parlamento Europeu e do Conselho, de 13 de novembro de 2007.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2018 - Diário da República n.º 80/2018, Série I de 2018-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2018-115172415), em vigor a partir de 2018-05-01
+
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

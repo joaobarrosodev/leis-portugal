@@ -7,3 +7,5 @@
 3 - Os dados armazenados electronicamente são protegidos por métodos de segurança, tais como a duplicação ou cópias de segurança e transferência para outro sistema de armazenamento, de forma a evitar a sua perda ou danificação, devendo ainda ser mantidos registos de verificação.
 
 4 - À matéria regulada no presente artigo é aplicável, com as devidas adaptações, o disposto no artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2018 - Diário da República n.º 80/2018, Série I de 2018-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2018-115172415), em vigor a partir de 2018-05-01

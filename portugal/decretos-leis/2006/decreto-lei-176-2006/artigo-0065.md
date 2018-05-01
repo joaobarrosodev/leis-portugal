@@ -8,4 +8,6 @@
 
 4 - Devem ser integralmente respeitadas as disposições legais em vigor em matéria de higiene e segurança no trabalho e ao vestuário do pessoal.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2018 - Diário da República n.º 80/2018, Série I de 2018-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2018-115172415), em vigor a partir de 2018-05-01
+
 > Retificado pelo/a [Declaração de Retificação n.º 47/2013 - Diário da República n.º 213/2013, Série I de 2013-11-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/47-2013-504759), em vigor a partir de 2013-09-06

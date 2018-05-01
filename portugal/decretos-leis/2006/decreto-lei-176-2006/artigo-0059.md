@@ -14,9 +14,9 @@ e) Facultar imediatamente o acesso aos locais e instalações pelos trabalhadore
 
 f) Disponibilizar ao director técnico os meios necessários ao cumprimento das suas obrigações;
 
-g) Assegurar que todas as operações de fabrico de medicamentos, incluindo os destinados exclusivamente a exportação, se efectuam em conformidade com as boas práticas de fabrico e com as respectivas autorizações de fabrico;
+g) Assegurar que todas as operações de fabrico ou de importação de medicamentos, incluindo os destinados exclusivamente a exportação, se efetuam em conformidade com as boas práticas de fabrico e com as respetivas autorizações de fabrico;
 
-h) Assegurar que todas as operações integradas no fabrico de medicamentos cuja introdução no mercado ou comercialização careça de autorização são efectuadas no respeito pelas informações dadas no pedido de autorização e aceites pelas autoridades competentes;
+h) Assegurar que todas as operações integradas no fabrico ou na importação de medicamentos cuja introdução no mercado ou comercialização careça de autorização são efetuadas no respeito pelas informações dadas no pedido de autorização de introdução no mercado e aceites pelas autoridades competentes;
 
 i) Comprovar, através da elaboração de relatório, a execução dos controlos realizados no medicamento, nos seus componentes e produtos intermédios de fabrico, de acordo com os métodos de controlo descritos em aplicação do disposto na alínea h) do n.º 2 do artigo 15.º;
 
@@ -75,5 +75,7 @@ b) Assegurarem o mesmo grau de eficácia que os originais na verificação da au
 9 - Os fabricantes, incluindo os que desenvolvem as atividades de substituição de dispositivos de segurança, são responsáveis pelos danos causados nos casos e nas condições previstos no Decreto-Lei n.º 383/89, de 6 de novembro, alterado pelo Decreto-Lei n.º 131/2001, de 24 de abril.
 
 10 - As boas práticas de distribuição são aprovadas por regulamento do INFARMED, I.P., tendo em consideração as diretrizes aprovadas pela Comissão Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2018 - Diário da República n.º 80/2018, Série I de 2018-04-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2018-115172415), em vigor a partir de 2018-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
