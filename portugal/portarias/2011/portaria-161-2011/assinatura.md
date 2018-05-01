@@ -1,1 +1,3 @@
 O Ministro de Estado e das Finanças, Fernando Teixeira dos Santos, em 5 de Abril de 2011. - Pelo Ministro da Agricultura, do Desenvolvimento Rural e das Pescas, Rui Pedro de Sousa Barreiro, Secretário de Estado das Florestas e Desenvolvimento Rural, em 7 de Fevereiro de 2011. - A Ministra da Educação, Maria Isabel Girão de Melo Veiga Vilar, em 8 de Fevereiro de 2011.
+
+> Revogado pelo/a Artigo 24.º do/a [Portaria n.º 113/2018 - Diário da República n.º 83/2018, Série I de 2018-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/113-2018-115200303), em vigor a partir de 2018-05-01, produz efeitos a partir de 2017-08-01

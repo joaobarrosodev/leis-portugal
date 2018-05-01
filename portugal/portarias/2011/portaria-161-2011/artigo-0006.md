@@ -8,4 +8,6 @@
 
 4 - Os pedidos de pagamento relativos ao 1.º semestre do ano lectivo de 2010-2011, na RAA e na RAM, podem ser apresentados até 15 de Junho de 2011.
 
+> Revogado pelo/a Artigo 24.º do/a [Portaria n.º 113/2018 - Diário da República n.º 83/2018, Série I de 2018-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/113-2018-115200303), em vigor a partir de 2018-05-01, produz efeitos a partir de 2017-08-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 233/2011 - Diário da República n.º 114/2011, Série I de 2011-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/233-2011-670010), em vigor a partir de 2011-06-16, produz efeitos a partir de 2011-04-23
