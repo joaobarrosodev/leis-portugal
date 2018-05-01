@@ -132,6 +132,22 @@
 
 [Artigo 47.º — Assistência e outros procedimentos em matéria de aeronáutica civil](anexo/artigo-0047.md)
 
+[Artigo 47.º-A — Acesso à proteção consular](anexo/artigo-0047-a.md)
+
+[Artigo 47.º-B — Cidadão e Estado membro não representados no território de país terceiro](anexo/artigo-0047-b.md)
+
+[Artigo 47.º-C — Membros da família de cidadão não representado no território de país terceiro](anexo/artigo-0047-c.md)
+
+[Artigo 47.º-D — Identificação](anexo/artigo-0047-d.md)
+
+[Artigo 47.º-E — Compromisso de reembolso](anexo/artigo-0047-e.md)
+
+[Artigo 47.º-F — Procedimento](anexo/artigo-0047-f.md)
+
+[Artigo 47.º-G — Relação de despesas dos atos de proteção consular](anexo/artigo-0047-g.md)
+
+[Artigo 47.º-H — Procedimento em caso de crise](anexo/artigo-0047-h.md)
+
 #### Secção III — Emissão de documentos
 
 [Artigo 48.º — Passaportes e outros documentos de viagem](anexo/artigo-0048.md)
@@ -212,6 +228,10 @@
 
 [Artigo 74.º — Cooperação judiciária e administrativa](anexo/artigo-0074.md)
 
-[Artigo 75.º — Cooperação comunitária](anexo/artigo-0075.md)
+[Artigo 75.º — Cooperação entre Estados membros da União Europeia](anexo/artigo-0075.md)
 
 [Artigo 76.º — Cooperação com a comunidade lusófona](anexo/artigo-0076.md)
+
+[Anexo I — (a que se refere o n.º 3 do artigo 47.º-E)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o n.º 2 do artigo 47.º-F)](anexo-ii/anexo.md)
