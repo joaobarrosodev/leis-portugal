@@ -4,117 +4,125 @@
 
 ### Capítulo I — Princípios gerais
 
-[Artigo 1.º — Unidades orgânicas](artigo-0002.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Princípios de actuação, instrumentos e critérios de gestão](artigo-0003.md)
+[Artigo 2.º — Atribuições gerais dos serviços](artigo-0002.md)
+
+[Artigo 3.º — Princípios de actuação, instrumentos e critérios de gestão](artigo-0003.md)
 
 ### Capítulo II — Órgãos e serviços na dependência directa do Presidente da Assembleia da República
 
 #### Secção I — Secretário-geral
 
-[Artigo 3.º — Atribuições e competências](artigo-0004.md)
+[Artigo 4.º — Atribuições e competências](artigo-0004.md)
 
-[Artigo 4.º — Adjuntos do secretário-geral](artigo-0005.md)
+[Artigo 5.º — Adjuntos do secretário-geral](artigo-0005.md)
 
 #### Secção II — Auditor jurídico
 
-[Artigo 5.º — Âmbito funcional](artigo-0006.md)
+[Artigo 6.º — Âmbito funcional](artigo-0006.md)
 
 ### Capítulo III — Estrutura e organização dos serviços
 
-[Artigo 6.º — Unidades orgânicas](artigo-0007.md)
+#### Secção I — Estrutura orgânica
 
-#### Secção I — Direcção de Serviços de Apoio Técnico e de Secretariado
+> Alterado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
 
-[Artigo 7.º — Competência e estrutura](artigo-0008.md)
+[Artigo 7.º — Unidades orgânicas e outros serviços](artigo-0007.md)
 
-[Artigo 8.º — Divisão de Apoio ao Plenário](artigo-0009.md)
+#### Secção II — Direção de Apoio Parlamentar
 
-[Artigo 9.º — Divisão de Apoio às Comissões](artigo-0010.md)
+> Alterado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
 
-[Artigo 10.º — Divisão de Redacção e Apoio Audiovisual](artigo-0011.md)
+[Artigo 8.º — Competência e estrutura](artigo-0008.md)
 
-[Artigo 10.º-A — Unidade Técnica de Apoio Orçamental](artigo-0012.md)
+[Artigo 9.º — Divisão de Apoio ao Plenário](artigo-0009.md)
 
-#### Secção II — Direcção de Serviços de Documentação, Informação e Comunicação
+[Artigo 10.º — Divisão de Apoio às Comissões](artigo-0010.md)
 
-[Artigo 11.º — Competências e estrutura](artigo-0013.md)
+[Artigo 11.º — Divisão de Redação](artigo-0011.md)
 
-[Artigo 12.º — Divisão de Informação Legislativa e Parlamentar](artigo-0014.md)
+[Artigo 12.º — Unidade Técnica de Apoio Orçamental](artigo-0012.md)
 
-[Artigo 13.º — Divisão de Edições](artigo-0017.md)
+#### Secção III — Direção de Informação e Cultura
 
-[Artigo 14.º — Centro de Informação ao Cidadão e Relações Públicas](artigo-0014-2.md)
+> Alterado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
+
+[Artigo 13.º — Competências e estrutura](artigo-0013.md)
+
+[Artigo 14.º — Divisão de Informação Legislativa e Parlamentar](artigo-0014.md)
 
 [Artigo 15.º — Biblioteca](artigo-0015.md)
 
 [Artigo 16.º — Arquivo Histórico-Parlamentar](artigo-0016.md)
 
-#### Secção III — Direcção de Serviços Administrativos e Financeiros
+[Artigo 17.º — Divisão de Edições](artigo-0017.md)
 
-[Artigo 17.º — Competências e estrutura](artigo-0019.md)
+[Artigo 18.º — Divisão Museológica e para a Cidadania](artigo-0018.md)
 
-[Artigo 18.º — Divisão de Recursos Humanos e Administração](artigo-0020.md)
+[Artigo 23.º — Gabinete Médico e de Enfermagem](artigo-0023.md)
 
-[Artigo 19.º — Divisão de Gestão Financeira](artigo-0021.md)
+#### Secção IV — Direção Administrativa e Financeira
 
-[Artigo 20.º — Divisão de Aprovisionamento e Património](artigo-0022.md)
+> Alterado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
 
-#### Secção IV — Gabinete de Relações Internacionais e Protocolo
+[Artigo 19.º — Competências e estrutura](artigo-0019.md)
 
-[Artigo 21.º — Competências e estrutura](artigo-0024.md)
+[Artigo 20.º — Divisão de Recursos Humanos e Formação](artigo-0020.md)
 
-[Artigo 22.º — Divisão de Relações Internacionais](artigo-0025.md)
+[Artigo 21.º — Divisão de Gestão Financeira](artigo-0021.md)
 
-[Artigo 23.º — Divisão de Protocolo](artigo-0026.md)
+[Artigo 22.º — Divisão de Aprovisionamento e Património](artigo-0022.md)
 
-#### Secção V — Centro de Informática
+[Artigo 24.º — Competências e estrutura](artigo-0024.md)
 
-[Artigo 24.º — Competências](artigo-0027.md)
+[Artigo 25.º — Divisão de Relações Internacionais e Cooperação](artigo-0025.md)
 
-#### Secção VI — Gabinete de Controlo Orçamental Externo
+[Artigo 26.º — Divisão de Relações Públicas e Protocolo](artigo-0026.md)
+
+#### Secção V — Direção de Relações Internacionais, Públicas e Protocolo
+
+> Alterado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
+
+[Artigo 27.º — Competências e estrutura](artigo-0027.md)
+
+[Artigo 28.º — Divisão de Infraestruturas Tecnológicas](artigo-0028.md)
+
+[Artigo 29.º — Divisão de Sistemas de Informação](artigo-0029.md)
+
+#### Secção VI — Direção de Tecnologias de Informação
+
+> Alterado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
 
 > Aditado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
 
-[Artigo 24.º-A — Gabinete de Controlo Orçamental Externo (GCOE)](artigo-0030.md)
+[Artigo 30.º — Competências](artigo-0030.md)
 
-#### Secção VII — Centro de Formação Parlamentar e Interparlamentar
+[Artigo 31.º — Competências e coordenação](artigo-0031.md)
 
-> Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
+#### Secção VII — Gabinete de Controlo e Auditoria
 
-[Artigo 25.º — Competências](artigo-0025-2.md)
-
-#### Secção VIII — Museu
+> Alterado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
 
 > Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
 
-[Artigo 26.º — Competências](artigo-0026-2.md)
+#### Secção VIII — Gabinete de Comunicação
 
-#### Secção IX — Gabinete Médico e de Enfermagem
+> Aditado pelo/a Artigo 4.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
 
-> Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
+#### Secção IX — Serviço de Segurança
 
-[Artigo 27.º — Competências e funcionamento](artigo-0023.md)
-
-#### Secção X — Serviço de Segurança
+> Alterado pelo/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061)
 
 > Alterado pelo/a Artigo 3.º do/a [Resolução da Assembleia da República n.º 48/2015 - Diário da República n.º 88/2015, Série I de 2015-05-07](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/48-2015-67164531), em vigor a partir de 2015-05-08
 
-[Artigo 28.º — Orgânica e funcionamento](artigo-0032.md)
+[Artigo 32.º — Orgânica e funcionamento](artigo-0032.md)
 
 ### Capítulo IV — Disposições gerais
 
-[Artigo 29.º — Pessoal dirigente](artigo-0033.md)
+[Artigo 33.º — Pessoal dirigente](artigo-0033.md)
 
-[Artigo 30.º — Estatuto do pessoal da Assembleia da República](artigo-0034.md)
-
-[Artigo 31.º — Quadro de pessoal](artigo-0031.md)
-
-[Artigo 32.º — Recrutamento e selecção de pessoal](artigo-0032-2.md)
-
-[Artigo 33.º — Admissão e provimento de lugares](artigo-0033-2.md)
-
-[Artigo 34.º — Funções do pessoal em geral](artigo-0034-2.md)
+[Artigo 34.º — Estatuto dos funcionários parlamentares](artigo-0034.md)
 
 [Artigo 35.º — Estruturas de participação de deputados no acompanhamento da gestão da Assembleia da República](artigo-0035.md)
 
@@ -122,19 +130,17 @@
 
 [Artigo 37.º — Níveis de decisão](artigo-0037.md)
 
-[Artigo 38.º — Intercâmbio com outros departamentos](artigo-0038.md)
+[Artigo 38.º — Intercâmbio com outros serviços](artigo-0038.md)
 
 [Artigo 39.º — Comunicação interserviços](artigo-0039.md)
 
 [Artigo 40.º — Equipas de projecto](artigo-0040.md)
 
-[Artigo 41.º — Cartão de identidade](artigo-0040-2.md)
+[Artigo 40.º — Cartão de identificação e livre-trânsito](artigo-0040-2.md)
 
-[Artigo 42.º — Livre trânsito](artigo-0042.md)
+[Artigo 41.º — Disposições transitórias](artigo-0041.md)
 
-[Artigo 43.º — Disposições transitórias](artigo-0041.md)
-
-[Artigo 44.º — Disposições finais](artigo-0044.md)
+[Artigo 42.º — Disposições finais](artigo-0042.md)
 
 [Assinatura](assinatura.md)
 

@@ -1,27 +1,29 @@
-###### Artigo 12.º — Divisão de Informação Legislativa e Parlamentar
+###### Artigo 14.º — Divisão de Informação Legislativa e Parlamentar
 
-1 - Compete à DILP:
+Compete à DILP:
 
-a) Tratar e difundir a legislação decorrente da actividade parlamentar;
+a) Assegurar, em articulação com todos os serviços intervenientes, a administração e o carregamento dos conteúdos de bases de dados relativas à atividade legislativa e parlamentar;
 
-b) Adquirir, tratar e difundir a legislação nacional, mantendo actualizados os ficheiros de legislação e jurisprudência existentes;
+b) Tratar, difundir e recuperar informação relativa à atividade legislativa e parlamentar;
 
-c) Adquirir, tratar e difundir informação legislativa e parlamentar estrangeira pertinente para o acompanhamento da actividade legislativa e parlamentar nacional;
+c) Apoiar a Mesa da Assembleia da República na preparação do relatório da atividade, no fim de cada sessão legislativa e legislatura;
 
-d) Organizar e difundir produtos de informação devidamente tratados, contendo sínteses, análises e quadros comparativos em matérias de interesse para a actividade parlamentar;
+d) Apoiar as comissões parlamentares e a Conferência dos Presidentes das Comissões Parlamentares na elaboração do relatório de progresso sobre a aprovação e entrada em vigor das leis e da consequente regulamentação, no início de cada sessão legislativa, bem como outros relatórios no âmbito do processo de melhoria do controlo da aplicação das leis e da fiscalização da atividade do Governo e da Administração Pública;
 
-e) Apoiar a Mesa na preparação do relatório da actividade da Assembleia da República correspondente a cada sessão legislativa;
+e) Colaborar na elaboração de compilações legislativas na área de trabalho das comissões parlamentares;
 
-f) Preparar o projecto de relatório de actividade legislativa da Assembleia da República no fim de cada legislatura;
+f) Sistematizar e atualizar a legislação estruturante sobre a atividade parlamentar;
 
-g) Satisfazer os pedidos de informação dos grupos parlamentares, gabinetes e demais utilizadores da Assembleia da República no domínio da actividade legislativa parlamentar nacional e estrangeira, bem como os de organismos estrangeiros congéneres, instituições estrangeiras e internacionais e ainda os de instituições nacionais no domínio da actividade parlamentar.
+g) Participar, em articulação com as restantes unidades orgânicas competentes, na elaboração de notas técnicas das iniciativas legislativas;
 
-2 - Compete ainda à DILP:
+h) Apoiar os trabalhos da Assembleia da República na área da informação legislativa e parlamentar, organizando, para o efeito, dossiês de informação e direito comparado, notas informativas e outros instrumentos de estudo que apoiem os órgãos e serviços parlamentares;
 
-a) Assegurar a organização, funcionamento e administração dos conteúdos da base de dados relativa à actividade parlamentar e processo legislativo comum (PLC), em colaboração com todos os serviços intervenientes;
+i) Elaborar, produzir e difundir produtos de informação, contendo sínteses, análises e quadros comparativos, no domínio da atividade legislativa e parlamentar;
 
-b) Assegurar a organização, funcionamento e administração dos conteúdos da base de dados «Debates»;
+j) Assegurar o acesso a sistemas de informação, redes e bases de dados externas, nacionais e estrangeiras, bem como das instituições e órgãos da União Europeia, de natureza jurídica, em coordenação com os serviços competentes;
 
-c) Assegurar a ligação de sistemas de informação, redes e bases de dados externas, nacionais e estrangeiras, bem como dos órgãos institucionais da União Europeia, de natureza jurídica, permitindo um acesso mais rápido e eficaz às fontes de informação disponíveis.
+k) Assegurar a participação da Assembleia da República no Centro Europeu de Pesquisa e Documentação Parlamentar (CERDP);
 
-3 - A DILP é responsável pelo apoio aos trabalhos da Assembleia da República na área de informação legislativa e parlamentar, organizando, para o efeito, cadernos de informação, notas informativas e boletins de difusão e outros instrumentos adequados.
+l) Satisfazer os pedidos de informação dos grupos parlamentares, gabinetes e demais utilizadores da Assembleia da República no domínio da atividade legislativa parlamentar nacional e estrangeira, bem como os de organismos estrangeiros congéneres, instituições estrangeiras e internacionais e ainda os de instituições nacionais no domínio da atividade parlamentar.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

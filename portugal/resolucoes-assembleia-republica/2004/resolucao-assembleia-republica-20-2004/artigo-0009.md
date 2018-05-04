@@ -1,59 +1,57 @@
-###### Artigo 8.º — Divisão de Apoio ao Plenário
+###### Artigo 9.º — Divisão de Apoio ao Plenário
 
-1 - Compete à DAPLEN:
+Compete à DAPLEN:
 
-a) Prestar apoio administrativo e de secretariado ao Plenário, à Mesa e à Comissão Permanente;
+a) Prestar apoio jurídico e administrativo especializado ao Presidente da Assembleia da República, ao Plenário, à Mesa e à Comissão Permanente, fornecendo toda a informação e documentação necessárias às respetivas atividades, designadamente às discussões e votações;
 
-b) Registar, numerar e organizar os processos relativos às propostas e projectos de lei, resoluções, pedidos de apreciação de decretos-leis, requerimentos, moções, votos, interpelações e perguntas ao Governo e a outros actos parlamentares;
+b) Assegurar apoio especializado à Conferência de Líderes e fornecer informação e documentação, designadamente com vista aos agendamentos;
 
-c) Remeter à DRAA os documentos a publicar no Diário da Assembleia da República, nos termos do Regimento;
+c) Registar, numerar, organizar e disponibilizar os projetos e propostas de lei, os projetos e propostas de resolução, os projetos de regimento e de deliberação, os pedidos de apreciação de decretos-leis, os requerimentos, as moções, os votos, as interpelações, os debates e outros atos e documentos parlamentares;
 
-d) Remeter à DAC os processos relativos à actividade legislativa e de fiscalização que tenham de ser apreciados pelas comissões parlamentares;
+d) Informar semanalmente sobre os pedidos de arrastamento recebidos;
 
-e) Acompanhar a tramitação das iniciativas legislativas em estreita articulação com a DAC;
+e) Manter atualizado o boletim informativo em conformidade com os agendamentos efetuados pela Conferência de Líderes e os pedidos de arrastamento recebidos, disponibilizando-o na Intranet;
 
-f) Analisar a conformidade dos requisitos formais, constitucional e regimentalmente previstos, quando da apresentação de iniciativas legislativas;
+f) Proceder aos registos e demais carregamentos nas bases de dados de atividade parlamentar, com a informação de que dispõe em primeiro lugar e que esteja na sua esfera de competência, designadamente no âmbito da atividade legislativa e de fiscalização;
 
-g) Verificar a redacção final dos textos aprovados pela Assembleia da República, de acordo com as deliberações do Plenário, e promover a preparação dos respectivos autógrafos;
+g) Remeter à DR os documentos a publicar no Diário da Assembleia da República, nos termos do Regimento;
 
-h) Elaborar notas, informações e pareceres técnicos necessários à regular tramitação das iniciativas legislativas;
+h) Elaborar e promover a disponibilização da agenda das reuniões plenárias e efetuar, nos termos do Regimento, as respetivas convocatórias;
 
-i) Assegurar o expediente relativo ao envio à Presidência da República dos autógrafos dos diplomas para efeitos de assinatura ou promulgação, bem como promover a publicação no Diário da República das leis, resoluções e deliberações e suas rectificações;
+i) Assegurar o procedimento relativo ao registo de presenças e de faltas dos Deputados no Plenário, nos termos do disposto no Estatuto dos Deputados, nas Resoluções da Assembleia da República e demais diplomas aplicáveis;
 
-j) Promover as rectificações dos actos legislativos que se tornem necessárias;
+j) Elaborar, em articulação com a Mesa, o guião das votações a efetuar em Plenário, promovendo a sua disponibilização nos termos e prazos previstos no Regimento;
 
-l) Elaborar e promover a distribuição da agenda das reuniões plenárias e efectuar, nos termos do Regimento, as respectivas convocatórias;
+k) Elaborar para o Presidente da Assembleia da República notas de admissibilidade de iniciativas legislativas, projetos de resolução, propostas de resolução e apreciações parlamentares e disponibilizá-las;
 
-m) Assegurar o registo de presenças de deputados no Plenário, assim como comunicar as suas substituições e faltas, nos termos do Regimento;
+l) Participar, em articulação com os restantes serviços competentes, na elaboração de notas técnicas das iniciativas legislativas;
 
-n) Prestar apoio técnico especializado ao Plenário, à Mesa e à Comissão Permanente, fornecendo de forma sistemática toda a informação técnica necessária, designadamente, às discussões e votações e aos anúncios a efectuar;
+m) Elaborar a proposta de redação final dos textos aprovados pelo Plenário, bem como assegurar o seu envio à comissão competente;
 
-o) Prestar apoio técnico especializado à Conferência dos Representantes dos Grupos Parlamentares para os efeitos previstos no Regimento da Assembleia da República;
+n) Promover para assinatura do Presidente da Assembleia da República a preparação das deliberações, resoluções, decretos e autógrafos e respetivo expediente;
 
-p) Fornecer aos diferentes serviços da Assembleia da República e utilizadores institucionais a informação parlamentar disponível que lhe seja solicitada;
+o) Assegurar o expediente relativo ao envio ao Presidente da República dos autógrafos das leis para efeitos de promulgação, bem como às comunicações relativas à aprovação de propostas de resolução (acordos e tratados) e ao assentimento às deslocações do Presidente da República ao estrangeiro;
 
-q) Elaborar quadros, mapas e gráficos respeitantes à tramitação de iniciativas legislativas em colaboração com a Divisão de Informação Legislativa e Parlamentar, quando necessário;
+p) Elaborar as declarações da Assembleia da República de caducidade, para assinatura do Secretário da Mesa, e de retificação, nomeação, renúncia ou substituição, para assinatura do Secretário-Geral;
 
-r) Efectuar em tempo real o carregamento de todos os campos das bases de dados relativas à actividade parlamentar e processo legislativo comum (PLC) e ao sistema de informação base da Assembleia da República (SIBAR) com a informação de que dispõe em primeiro lugar e que está na sua esfera de competência.
+q) Assegurar o expediente com a Imprensa Nacional-Casa da Moeda (INCM) e enviar para publicação na 1.ª série do Diário da República as leis, resoluções, declarações e suas retificações;
 
-2 - Compete ainda à DAPLEN:
+r) Articular com a INCM a verificação da conformidade da publicação das leis, resoluções, declarações e suas retificações;
 
-a) Promover o acolhimento dos deputados no início do mandato, assegurando o apoio documental necessário em articulação com os demais serviços da Assembleia da República, de acordo com as suas competências;
+s) Analisar a tramitação da atividade parlamentar, em colaboração com os outros serviços competentes;
 
-b) Organizar os registos biográficos dos deputados e fornecer aos serviços competentes os elementos deles constantes que devam ser publicados;
+t) Acompanhar e apoiar o processo relativo às perguntas ao Governo e requerimentos dos Deputados;
 
-c) Organizar e manter actualizado um ficheiro de todos os deputados à Assembleia da República, registando as substituições, suspensões, cessações, renúncias e perdas de mandatos, cuja informação deverá ser transmitida à DSDIC, designadamente, para efeitos do relatório de actividades, e à DSAF, de acordo com as competências respectivas;
+u) Informar o Presidente e a Conferência de Líderes sobre as eleições a realizar e preparar, organizar e acompanhar todos os processos de eleição para o Presidente da Assembleia da República, a Mesa e o Conselho de Administração, bem como as eleições de titulares de entidades administrativas independentes e órgãos externos para os quais a Assembleia da República designa membros;
 
-d) Elaborar e manter actualizadas as listas de deputados por ordem alfabética, por círculos, por partidos e nomes parlamentares com as moradas correspondentes;
+v) Elaborar, quando necessário, os autos de posse das entidades referidas na alínea anterior;
 
-e) Fornecer aos deputados e ex-deputados honorários os respectivos cartões de identidade;
+w) Prestar apoio aos Deputados no âmbito do preenchimento dos respetivos registos biográficos;
 
-f) Elaborar o expediente necessário à obtenção dos passaportes diplomático e especial;
+x) Manter atualizadas as listas de Deputados, assegurando o carregamento nas respetivas bases de dados de toda a informação de que disponha em primeiro lugar, relativa aos Deputados e ao exercício do respetivo mandato;
 
-g) Elaborar o expediente necessário para obtenção de licença de uso e porte de arma para os deputados que a solicitarem;
+y) Elaborar os cartões de antigo Deputado e de Deputado Honorário, verificando previamente o cumprimento dos respetivos requisitos legais;
 
-h) Promover, em articulação com a Divisão de Recursos Humanos e Administração, a inscrição e regularização do regime de segurança social a que os deputados tenham direito;
+z) Passar as certidões de exercício de funções e de contagem de tempo de serviço prestado aos Deputados e ex-Deputados que as solicitarem.
 
-i) Promover a inscrição e manter actualizado o sistema de seguros dos deputados;
-
-j) Passar as certidões de contagem de tempo de serviço prestado aos deputados e ex-deputados que as solicitarem.
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

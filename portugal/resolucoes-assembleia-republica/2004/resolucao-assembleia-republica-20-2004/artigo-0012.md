@@ -1,38 +1,24 @@
-###### Artigo 10.º-A — Unidade Técnica de Apoio Orçamental
+###### Artigo 12.º — Unidade Técnica de Apoio Orçamental
 
-1 - Compete à UTAO elaborar estudos e documentos de trabalho técnico sobre a gestão orçamental e financeira pública, no âmbito das seguintes matérias:
+Compete à UTAO elaborar estudos e documentos de trabalho técnico sobre a gestão orçamental e financeira pública efetuando:
 
-a) Análise técnica da proposta de lei de Orçamento do Estado e suas alterações;
+a) A análise técnica da proposta de lei de Orçamento do Estado e respetivas alterações;
 
-b) Avaliação técnica sobre a Conta Geral do Estado;
+b) A avaliação técnica sobre a Conta Geral do Estado;
 
-c) Acompanhamento técnico da execução orçamental, para o conjunto das administrações públicas, incluindo na análise a elaborar os seguintes elementos (em valor absoluto para as grandes rubricas e também em percentagem do PIB para o saldo orçamental):
+c) O acompanhamento técnico da execução orçamental em contabilidade pública e em contabilidade nacional;
 
-i) Orçamento aprovado;
+d) A análise técnica às revisões do Programa de Estabilidade e Crescimento ou documento equivalente de programação orçamental de médio prazo;
 
-ii) Execução mensal e cumulativa no final do período em análise;
+e) A avaliação e o acompanhamento dos contratos de parceria público privados, de concessão e de reequilíbrio financeiro celebrados por qualquer entidade pública, nomeadamente os encargos decorrentes da sua celebração, processo de negociações e alterações contratuais e o seu cumprimento;
 
-iii) Projecção para o final do ano;
+f) O estudo técnico sobre o impacte orçamental das iniciativas legislativas que o Presidente da Assembleia da República lhe entenda submeter, quer por iniciativa própria, quer na sequência de solicitação da comissão parlamentar competente;
 
-d) Análise técnica às revisões do Programa de Estabilidade e Crescimento;
+g) O acompanhamento técnico da dívida pública, do endividamento contraído e investimento realizado por entidades incluídas no setor das administrações públicas;
 
-e) Avaliação e acompanhamento dos contratos de Parceria Público Privados celebrados por qualquer entidade pública, nomeadamente os encargos decorrentes da sua celebração, processo de negociações e alterações contratuais e o seu cumprimento;
+h) Outros trabalhos que lhe sejam determinados pela comissão parlamentar que detenha a competência em matéria orçamental e financeira, ou que a esta sejam submetidos pelo Presidente da Assembleia da República ou por outras comissões parlamentares.
 
-f) Avaliação e acompanhamento dos contratos de Concessão celebrados por qualquer entidade pública, nomeadamente os encargos decorrentes da sua celebração, processo de negociações e alterações contratuais e o seu cumprimento;
-
-g) Avaliação e acompanhamento dos contratos de Reequilíbrio Financeiro celebrados por qualquer entidade pública, nomeadamente os encargos decorrentes da sua celebração, processo de negociações, alterações contratuais e o seu cumprimento;
-
-h) Estudo técnico sobre o impacte orçamental das iniciativas legislativas admitidas, que o Presidente da Assembleia da República entenda submeter à comissão especializada que detenha a competência em matéria orçamental e financeira, nos termos da alínea d) do n.º 1 do artigo 17.º do Regimento da Assembleia da República;
-
-i) Outros trabalhos que lhe sejam determinados pela comissão especializada que detenha a competência em matéria orçamental e financeira, ou que a esta sejam submetidos pelo Presidente da Assembleia da República ou por outras comissões especializadas.
-
-j) Realização de reportes trimestrais sobre o endividamento contraído e investimento realizado em todas as entidades e empresas do sector público e à administração regional e local.
-
-2 - A UTAO é composta por 8 a 10 técnicos, a recrutar através de mobilidade interna ou cedência de interesse público, nos termos da Lei de Organização e Funcionamento dos Serviços da Assembleia da República (LOFAR) e demais legislação aplicável.
-
-3 - A UTAO funciona de acordo com o seu regulamento interno, aprovado pelo Presidente da Assembleia da República, mediante proposta da comissão especializada que detenha a competência em matéria orçamental e financeira.
-
-4 - A comissão especializada que detenha a competência em matéria orçamental e financeira pode submeter à aprovação do Presidente da Assembleia da República, nos termos do n.º 3 do artigo 48.º da LOFAR, a contratação de estudos a outras entidades sobre matérias que justifiquem elevado grau de complexidade técnica e científica.
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
 
 > Alterado pelo/a [Resolução da Assembleia da República n.º 60/2014 - Diário da República n.º 123/2014, Série I de 2014-06-30](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/60-2014-25345624), em vigor a partir de 2014-07-05
 

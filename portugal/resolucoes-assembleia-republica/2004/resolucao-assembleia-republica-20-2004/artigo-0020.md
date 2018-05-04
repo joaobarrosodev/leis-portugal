@@ -1,49 +1,45 @@
-###### Artigo 18.º — Divisão de Recursos Humanos e Administração
+###### Artigo 20.º — Divisão de Recursos Humanos e Formação
 
-À DRHA compete assegurar os procedimentos técnicos e administrativos relativos à gestão dos recursos humanos e de suporte administrativo comum, competindo-lhe:
+À DRHF compete assegurar os procedimentos técnicos e administrativos relativos à gestão dos recursos humanos, cabendo-lhe, em particular:
 
-a) Manter actualizada a informação relativa ao pessoal e propor os mecanismos adequados ao melhor aproveitamento dos recursos humanos, promovendo os levantamentos, inquéritos e estudos necessários para o efeito;
+a) Promover as ações de recrutamento, seleção, admissão, contratação, promoção, progressão e cessação da relação jurídica de emprego parlamentar;
 
-b) Promover as acções de recrutamento, selecção, provimento, promoção, progressão e extinção da relação jurídica de emprego;
+b) Proceder ao acolhimento dos funcionários parlamentares admitidos em regime de estágio, nomeadamente através da recolha e tratamento dos dados necessários para o início de funções na Assembleia da República, bem como de ações de integração nos vários serviços e da colaboração com os dirigentes e os orientadores de estágio durante os respetivos períodos probatórios;
 
-c) Proceder ao acolhimento do pessoal admitido, através, nomeadamente, de acções de inserção no meio ambiente e da distribuição de um manual de acolhimento;
+c) Manter atualizada a informação relativa aos funcionários parlamentares e demais trabalhadores que exerçam funções nos órgãos e serviços da Assembleia da República, propondo os mecanismos adequados ao melhor aproveitamento e valorização dos recursos humanos, promovendo os levantamentos, inquéritos e estudos necessários para o efeito;
 
-d) Promover a execução da avaliação do desempenho;
+d) Informar e dar parecer sobre questões relativas ao Estatuto dos Funcionários Parlamentares, em particular, bem como sobre outras questões relativas ao regime jurídico aplicável aos funcionários parlamentares e demais trabalhadores que, independentemente da modalidade de vinculação e da constituição da relação jurídica de emprego, exerçam funções nos órgãos e serviços da Assembleia da República;
 
-e) Desenvolver estudos de descrição e análise de funções, visando a criação de um sistema previsional de recursos humanos, planos de carreiras, perfil dos postos de trabalho, normas de mobilidade e o diagnóstico do potencial humano da Assembleia da República;
+e) Instruir e acompanhar os processos de doenças profissionais e acidentes de trabalho e colaborar, neste âmbito, com o GME no acompanhamento dos funcionários parlamentares e demais trabalhadores que exerçam funções na Assembleia da República;
 
-f) Colaborar com o CFPI na concepção e execução da política de formação;
+f) Assegurar o tratamento das matérias relacionadas com cadastro e assiduidade, bem como relativas a subsídios de estudo e outros abonos e comparticipações financeiras, previdência, ADSE e segurança social dos funcionários parlamentares e demais trabalhadores que exerçam funções nos órgãos e serviços da Assembleia da República;
 
-g) Elaborar o balanço social;
+g) Promover a inscrição e regularização dos Deputados como beneficiários do regime de segurança social a que tenham direito;
 
-h) Informar e dar parecer sobre questões relativas ao regime jurídico do pessoal que preste serviço na Assembleia da República;
+h) Promover e acompanhar a avaliação do desempenho;
 
-i) Assegurar o expediente relativo à gestão, cadastro, assiduidade, previdência e segurança social do pessoal dos serviços e dos gabinetes da Assembleia da República;
+i) Elaborar o balanço social;
 
-j) Colaborar com a Divisão de Apoio ao Plenário na inscrição e regularização do regime de segurança social a que os deputados tenham direito;
+j) Emitir cartões de identificação e livre-trânsito dos funcionários parlamentares e dos gabinetes;
 
-l) Elaborar o plano de acção social, acompanhar a sua aplicação e prestar informação aos utentes sobre os meios e recursos disponíveis por parte da Assembleia da República e de outras instituições a que podem recorrer;
+k) Desenvolver estudos de análise de funções e de necessidades, visando a criação de um sistema previsional de recursos humanos, planos de carreiras, perfil dos postos de trabalho, orientações de mobilidade entre serviços e o diagnóstico do potencial humano da Assembleia da República;
+
+l) Estudar, propor e implementar políticas de gestão e qualidade dos recursos humanos;
 
 m) Promover um sistema de aplicação de normas de higiene, saúde e segurança no trabalho em colaboração com o GME e com a DAPAT;
 
-n) Colaborar com o GME no acompanhamento do pessoal em casos de doença e acidentes de serviço;
+n) Gerir as inscrições na creche da Assembleia da República e zelar pelo seu regular funcionamento, nomeadamente fiscalizando a qualidade dos serviços prestados, alimentação e equipamentos;
 
-o) Remeter à DGF os elementos necessários ao processamento de quaisquer abonos;
+o) Promover a divulgação de normas internas e de toda a informação a difundir pelos serviços, bem como a publicação na 2.ª série do Diário da República dos atos com eficácia externa;
 
-p) Assegurar a emissão de certidões e declarações no âmbito dos respectivos serviços;
+p) Superintender os assistentes operacionais parlamentares, com exceção dos que estejam afetos às portas destinadas a visitantes;
 
-q) Emitir cartões de identidade dos funcionários parlamentares e dos gabinetes, bem como os cartões previstos no Regulamento de Acesso, Circulação e Permanência nas Instalações da Assembleia da República em colaboração com o Serviço de Segurança;
+q) Elaborar diagnósticos de necessidades de formação e conceber e executar a política de formação;
 
-r) Assegurar o recebimento, selecção, encaminhamento e expedição de toda a correspondência da Assembleia da República, procedendo ao respectivo registo e tratamento, de acordo com as normas superiormente dimanadas;
+r) Organizar as ações de formação necessárias, visando, através do desenvolvimento e qualificação dos recursos humanos, modernizar e promover a eficácia dos serviços parlamentares e valorizar e motivar os funcionários parlamentares e demais trabalhadores que exercem funções nos órgãos e serviços da Assembleia da República;
 
-s) Participar na gestão do sistema de arquivos da Assembleia da República, assegurando o arquivo respeitante à correspondência expedida;
+s) Promover os cursos de formação específicos da parte teórica do período experimental para ingresso nas carreiras da Assembleia da República;
 
-t) Coordenar o movimento postal, obtendo os correspondentes documentos de despesa, elaborando os respectivos mapas e encaminhando-os para a DGF;
+t) Apoiar o Secretário-Geral nas questões relativas às relações laborais e respetivo regime jurídico aplicável, bem como, neste âmbito, no relacionamento com o Sindicato dos Funcionários Parlamentares.
 
-u) Promover a divulgação de normas internas e de toda a informação a difundir pelos serviços;
-
-v) Superintender no pessoal auxiliar;
-
-x) Apoiar o secretário-geral no domínio das relações laborais com o Sindicato dos Funcionários Parlamentares decorrentes da legislação aplicável;
-
-z) Zelar pelo serviço de portaria e vigilância.
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

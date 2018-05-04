@@ -1,23 +1,9 @@
-###### Artigo 43.º — Disposições transitórias
+###### Artigo 41.º — Disposições transitórias
 
-1 - A estrutura aprovada pela presente resolução substitui a anterior estrutura dos serviços da Assembleia da República, considerando-se automaticamente reformulada a partir da data da sua entrada em vigor.
+1 - A estrutura aprovada pela presente resolução substitui a anterior estrutura dos serviços da Assembleia da República a partir da data da sua entrada em vigor.
 
-2 - Mantêm-se em funções todos os dirigentes da Assembleia da República, excepto nos casos previstos nos números seguintes.
+2 - Mantêm-se em funções todos os dirigentes da Assembleia da República, exceto nos casos em que sejam extintas as unidades orgânicas que dirigiam.
 
-3 - Transitam para o cargo de director da BIB, do AHP e do Museu os seus actuais coordenadores.
+3 - Transita para o cargo de chefe de divisão da DMC a atual diretora do Museu.
 
-4 - Cessam as respectivas comissões de serviço o chefe de divisão de Gestão Financeira e o chefe de divisão das Edições, mantendo-se as actuais nomeações em substituição até que se efectuem as novas nomeações previstas no n.º 5.
-
-5 - Serão nomeados dirigentes para novos cargos:
-
-a) Chefe de divisão do Centro de Apoio ao Cidadão;
-
-b) Chefe de divisão de Edições;
-
-c) Chefe de divisão de Gestão Financeira;
-
-d) Director do CFPI;
-
-e) Chefe de divisão do Protocolo;
-
-f) Chefe de divisão de Relações Internacionais.
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

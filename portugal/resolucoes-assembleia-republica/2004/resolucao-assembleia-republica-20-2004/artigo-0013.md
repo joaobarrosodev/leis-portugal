@@ -1,41 +1,27 @@
-###### Artigo 11.º — Competências e estrutura
+###### Artigo 13.º — Competências e estrutura
 
-1 - À DSDIC compete:
+1 - Compete à DIC:
 
-a) Assegurar o apoio documental e bibliográfico aos trabalhos da Assembleia da República, designadamente organizando, para consulta, as colecções de legislação, de obras e de outros documentos existentes, quer em depósito, quer em outras instituições a que possa recorrer;
+a) Assegurar a coordenação das unidades orgânicas que lhe estão adstritas, garantindo uma eficaz gestão de recursos e meios para o cumprimento adequado das competências de cada uma;
 
-b) Organizar e manter actualizado um centro de documentação com a função de recolher bibliografia, documentação, textos, diplomas legais, actos normativos e administrativos e demais elementos de informação científica e técnica relacionada com a actividade desenvolvida pela Assembleia da República;
+b) Assegurar, em conjunto com os respetivos chefes de divisão, a definição estratégica dos trabalhos a efetuar e o seu planeamento, designadamente através da elaboração atempada de instrumentos de gestão, tais como planos e relatórios de atividades;
 
-c) Criar e manter permanentemente actualizados dossiers relativos a grandes temas nacionais e internacionais;
+c) Coordenar e promover, em conjunto com os respetivos chefes de divisão, a preparação do orçamento anual dos serviços e zelar pela sua boa execução;
 
-d) Recolher, tratar e difundir a informação resultante dos actos da Assembleia da República, bem como a decorrente da actividade parlamentar estrangeira e de organizações internacionais;
+d) Coordenar, nas áreas da sua competência, a definição e execução dos programas de cooperação com outros parlamentos;
 
-e) Recolher, analisar, tratar, arquivar e promover a difusão da legislação, nacional e estrangeira, e de toda a informação legislativa com interesse para a Assembleia da República;
+e) Garantir o apoio técnico e logístico ao órgão parlamentar encarregue dos assuntos culturais.
 
-f) Analisar e tratar os documentos parlamentares estrangeiros, jornais, revistas, boletins e demais informação internacional com vista à organização de dossiers, notas e fichas respeitantes a assuntos de actualidade e interesse para a prossecução dos trabalhos da Assembleia da República;
-
-g) Organizar e manter em funcionamento um centro de informação ao cidadão, utilizando designadamente as novas tecnologias de informação para o reforço da comunicação entre a Assembleia da República e o cidadão;
-
-h) Assegurar a gestão da Biblioteca;
-
-i) Recolher, analisar, tratar, arquivar e divulgar a informação produzida pelos órgãos de comunicação social;
-
-j) Assegurar a gestão do Arquivo Histórico-Parlamentar e promover a conservação e preservação do seu património;
-
-l) Planificar e promover a edição de publicações com interesse para a Assembleia da República e para o público em geral;
-
-m) Construir e gerir as respectivas bases de dados;
-
-n) Cooperar com instituições nacionais, estrangeiras e internacionais em matéria de documentação e informação.
-
-2 - A DSDIC compreende as seguintes divisões:
+2 - A DIC compreende:
 
 a) A Divisão de Informação Legislativa e Parlamentar (DILP);
 
-b) A Divisão de Edições (DE);
+b) A Biblioteca (BIB);
 
-c) O Centro de Informação ao Cidadão e Relações Públicas (CIC/RP);
+c) O Arquivo Histórico Parlamentar (AHP);
 
-d) A Biblioteca (BIB);
+d) A Divisão de Edições;
 
-e) O Arquivo Histórico-Parlamentar (AHP).
+e) A Divisão Museológica e para a Cidadania (DMC).
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

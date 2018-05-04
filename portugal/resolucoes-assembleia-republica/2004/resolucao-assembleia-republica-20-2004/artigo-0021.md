@@ -1,53 +1,47 @@
-###### Artigo 19.º — Divisão de Gestão Financeira
+###### Artigo 21.º — Divisão de Gestão Financeira
 
 Compete à DGF:
 
-a) Preparar propostas de orçamento ordinário e dos orçamentos suplementares da Assembleia da República;
+a) Elaborar propostas de orçamento anual da Assembleia da República, de orçamentos suplementares e de alterações orçamentais, com os contributos dos diferentes serviços;
 
-b) Executar o orçamento, utilizando os suportes de informação determinados por lei;
+b) Propor a descativação de verbas, nos termos da legislação em vigor;
 
-c) Desenvolver os estudos necessários à definição da política financeira da Assembleia da República;
+c) Executar o orçamento da receita e da despesa, procedendo aos registos contabilísticos necessários no sistema informático de gestão utilizado;
 
-d) Propor a implementação de novas medidas no domínio da gestão financeira;
+d) Definir e aplicar procedimentos de controlo, em todas as fases de execução do orçamento, verificando a respetiva legalidade e eficiência e promovendo as respetivas correções;
 
-e) Promover a adopção do Plano Oficial de Contas da Assembleia da República e gerir a sua correcta e eficaz aplicação;
+e) Elaborar mapas e emitir relatórios de execução adequados ao necessário controlo da gestão, colaborando na definição dos respetivos indicadores;
 
-f) Desenvolver e utilizar mecanismos de auditoria interna quanto ao processamento de receitas e despesas da Assembleia da República;
+f) Preparar a conta da Assembleia da República e o respetivo relatório;
 
-g) Proceder aos registos contabilísticos e à elaboração e remessa de documentos determinados por lei ou regulamento;
+g) Proceder ao envio da informação financeira, no âmbito da execução e da conta, através de suporte material ou informático, nos termos da legislação em vigor;
 
-h) Verificar a legalidade e eficiência de procedimentos e documentos, promovendo as respectivas correcções ou comunicações;
+h) Exercer a gestão financeira, propondo a implementação de novas medidas e mantendo atualizado o manual de procedimentos;
 
-i) Elaborar os mapas e relatórios de execução e avaliação orçamental que se mostrem necessários ao adequado controlo da gestão, bem como colaborar na definição dos respectivos indicadores;
+i) Promover a adoção e gerir a aplicação de sistemas de normalização contabilística;
 
-j) Arrecadar as receitas e efectuar o pagamento das despesas autorizadas, procedendo aos registos legais;
+j) Assegurar a gestão de tesouraria, procedendo à cobrança das receitas e ao pagamento das despesas orçamentadas e autorizadas;
 
-l) Gerir os fundos permanentes aprovados e propor a alteração das respectivas importâncias;
+k) Enviar os pedidos de libertação de verbas a transferir do Orçamento do Estado;
 
-m) Preparar a conta de gerência e o respectivo relatório;
+l) Propor a atribuição de fundos de maneio e gerir a sua reconstituição mensal;
 
-n) Colaborar com os outros serviços na orçamentação das respectivas actividades;
+m) Processar abonos e remunerações a Deputados, a funcionários e demais trabalhadores que exerçam funções na Assembleia da República, bem como a funcionários dos grupos parlamentares, nos termos por estes solicitados e com os limites da legislação em vigor;
 
-o) Processar os vencimentos e outros abonos aos deputados e funcionários, bem como aos funcionários dos grupos parlamentares, desde que por estes solicitado;
+n) Processar as subvenções públicas aos partidos políticos, aos grupos parlamentares e no âmbito das campanhas eleitorais, nos termos da legislação em vigor;
 
-p) Processar as subvenções aos partidos e grupos parlamentares;
+o) Processar as transferências de verbas para as entidades independentes, cujo orçamento integra o orçamento da Assembleia da República, nos termos por aquelas solicitados;
 
-q) Processar os abonos aos membros do Conselho de Fiscalização dos Serviços de Informações;
+p) Processar abonos e remunerações a membros e a funcionários das entidades independentes, cujo orçamento integra o orçamento da Assembleia da República, bem como executar o respetivo orçamento, nos termos por aquelas solicitados e da legislação em vigor;
 
-r) Assegurar a obtenção de moeda estrangeira;
+q) Proceder ao envio da informação relativa ao processamento de abonos e de remunerações, através de suporte material ou informático, nos termos da legislação em vigor;
 
-s) Promover o expediente relativo às requisições de fundos ao Orçamento do Estado, antecipação de duodécimos e transferências de verbas do orçamento da Assembleia da República;
+r) Controlar os movimentos de tesouraria, efetuando mensalmente a reconciliação bancária;
 
-t) Elaborar as relações de todos os descontos efectuados para efeitos de depósito à ordem das respectivas entidades;
+s) Emitir faturas e guias de reposição e assegurar a sua cobrança;
 
-u) Controlar o movimento de tesouraria, efectuando mensalmente o seu balancete;
+t) Assegurar o expediente relativo à emissão de certidões, declarações ou guias de vencimento, respeitantes ao pagamento de abonos e à entrega de descontos;
 
-v) Emitir guias de reposição e anulação;
+u) Emitir parecer e organizar os processos de atribuição, em regime transitório, de subsídios de reintegração e de subvenção mensal vitalícia a Deputados, neste último caso a remeter à Caixa Geral de Aposentações.
 
-x) Emitir guias de vencimento bem como certidões ou declarações respeitantes a quaisquer abonos, descontos e períodos a que respeitem;
-
-z) Organizar os processos e emitir pareceres referentes à atribuição aos deputados do subsídio de reintegração, bem como da subvenção mensal vitalícia e pensão de sobrevivência e proceder à respectiva remessa para a Caixa Geral de Aposentações;
-
-aa) Providenciar, mensalmente, a transferência de verbas para os organismos autónomos que funcionam junto da Assembleia da República;
-
-bb) Emitir relatórios de análise e controlo financeiro das deslocações em trabalho político no âmbito dos círculos de emigração da Europa e fora da Europa.
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

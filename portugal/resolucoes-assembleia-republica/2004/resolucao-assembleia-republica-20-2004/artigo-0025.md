@@ -1,21 +1,25 @@
-###### Artigo 22.º — Divisão de Relações Internacionais
+###### Artigo 25.º — Divisão de Relações Internacionais e Cooperação
 
-À DRI compete:
+Compete à DRIC:
 
-a) Recolher, analisar, seleccionar, armazenar, tratar e fornecer informação e documentos sobre a actividade internacional e interparlamentar da Assembleia da República;
+a) Selecionar, analisar, produzir e divulgar informação sobre a atividade internacional e interparlamentar da Assembleia da República;
 
-b) Assegurar o secretariado, no País e no estrangeiro, das delegações, grupos de amizade formados entre parlamentares portugueses e de outros parlamentos, representações ou deputações, no âmbito das relações internacionais da Assembleia da República;
+b) Prestar apoio técnico especializado e de secretariado às delegações ou representações da Assembleia da República;
 
-c) Colaborar com os presidentes das delegações permanentes da Assembleia junto das organizações parlamentares internacionais na organização dos respectivos programas de trabalho e prestar-lhes apoio técnico;
+c) Assessorar os presidentes e membros das delegações permanentes da Assembleia da República junto das organizações parlamentares internacionais;
 
-d) Organizar os programas das actividades sociais, culturais e outras respeitantes a reuniões parlamentares internacionais realizadas no País;
+d) Prestar apoio técnico especializado e de secretariado aos grupos parlamentares de amizade;
 
-e) Organizar e acompanhar as visitas à Assembleia da República de delegações parlamentares e de outras delegações ou convidados estrangeiros;
+e) Promover, organizar e coordenar os programas de cooperação parlamentar, em articulação com os serviços competentes, de forma a assegurar, sempre que possível, a realização conjunta das diversas atividades neles previstas;
 
-f) Promover, organizar e acompanhar os planos de cooperação parlamentar com os parlamentos estrangeiros com os quais Portugal mantenha relações de entendimento e amizade;
+f) Organizar, em articulação com a DRPP, os programas das reuniões parlamentares internacionais realizadas em Portugal;
 
-g) Promover a obtenção, no quadro do orçamento da Assembleia da República e em articulação com a DGF, dos meios necessários às deslocações dos deputados, nomeadamente ajudas de custo, vistos nos passaportes, reservas e títulos de transporte e hotelaria;
+g) Organizar e prestar apoio técnico especializado no âmbito das visitas oficiais à Assembleia da República de entidades, delegações ou representações estrangeiras, em articulação com os órgãos e serviços competentes bem como com entidades externas;
 
-h) Efectuar em tempo real o carregamento de todos os campos da base de dados relativa à actividade parlamentar e processo legislativo comum (PLC) com a informação de que dispõe em primeiro lugar e que está na sua esfera de competência;
+h) Proceder à gestão dos contratos relativos à prestação de serviços de viagens e alojamento no âmbito de missões oficiais ao estrangeiro e avaliar a qualidade e eficiência dos mesmos;
 
-i) Manter e avaliar a qualidade e eficiência do contrato de prestação de serviços celebrado pela Assembleia da República para a gestão de sistema de viagens exigidas pela actividade parlamentar.
+i) Elaborar o expediente necessário à obtenção dos passaportes diplomático e especial, bem como dos vistos;
+
+j) Apoiar a realização de atividades de formação interparlamentar, designadamente, organizando ações que se destinem a promover a cooperação com os parlamentos dos países de língua portuguesa.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

@@ -1,33 +1,37 @@
-###### Artigo 24.º — Competências
+###### Artigo 27.º — Competências e estrutura
 
-1 - Ao CINF compete o desenvolvimento, gestão e manutenção das infra-estruturas de informática e comunicação de dados da Assembleia da República, em colaboração com os serviços e os grupos parlamentares.
+1 - Compete à DTI:
 
-2 - Consideram-se infra-estruturas de informática e comunicação de dados o conjunto de redes locais da Assembleia da República, independentemente da sua localização física, englobando todos os equipamentos dos órgãos e serviços da Assembleia da República e de quaisquer outros órgãos ou serviços dependentes, bem como dos grupos parlamentares e do Gabinete do Ministro para os Assuntos Parlamentares, competindo, nomeadamente, ao CINF:
+a) Definir, planear, normalizar e supervisionar a arquitetura global do Sistema de Informação da Assembleia da República (SIAR), entendendo-se este como todos os equipamentos, redes, sistemas, aplicações e dados, independentemente da sua localização física, englobando ainda os recursos informáticos dos órgãos e serviços da Assembleia da República, bem como os equipamentos dos grupos parlamentares e das entidades administrativas independentes que sejam propriedade da Assembleia da República, salvaguardada, neste último caso, a natureza específica destas entidades, designadamente no que concerne à independência no exercício das respetivas competências;
 
-a) Proceder ao levantamento das necessidades em meios informáticos e propor soluções que concorram para a sua satisfação;
+b) Assegurar o desenvolvimento, evolução, disponibilização contínua e operacionalidade do SIAR;
 
-b) Conceber a arquitectura global do sistema de informação da Assembleia da República, tendo em conta a evolução tecnológica;
+c) Proceder ao levantamento das necessidades no quadro das tecnologias de informação e comunicação e propor soluções para a sua satisfação;
 
-c) Instalar, gerir e manter as redes locais dos grupos parlamentares e outros órgãos ou serviços dependentes da Assembleia da República;
+d) Assegurar, em estreita colaboração com todos os órgãos e serviços da Assembleia da República, soluções tecnológicas que promovam a automação, desburocratização e simplificação do trabalho parlamentar;
 
-d) Exercer a função de administração de dados, em estreita colaboração com os serviços da Assembleia da República;
+e) Apoiar os utilizadores do SIAR, assegurando a organização e funcionamento de um serviço técnico de apoio ao utilizador;
 
-e) Conceber, desenvolver e implementar, em estreita colaboração com os serviços da Assembleia da República, as soluções de tratamento automático de informação;
+f) Apoiar, na sua área de competências, a realização de conferências, colóquios, videoconferências e outros eventos;
 
-f) Assegurar a gestão integrada e a manutenção do parque informático da Assembleia da República e do respectivo sistema de comunicações;
+g) Promover a divulgação eficaz dos serviços prestados e da forma de utilização dos equipamentos e soluções informáticas;
 
-g) Proceder aos estudos técnicos necessários à aquisição de material informático e promover a respectiva aquisição nos termos legais;
+h) Promover, em colaboração com o serviço responsável, a realização de ações de formação destinadas aos técnicos de informática e restantes utilizadores, no âmbito das soluções tecnológicas disponibilizadas;
 
-h) Definir e promover a utilização de normas e procedimentos comuns relativos a linguagens, documentação, segurança da informação, produtos e equipamentos;
+i) Promover e propor a implementação das medidas necessárias à garantia do suporte técnico das soluções informáticas existentes na Assembleia da República;
 
-i) Assegurar o desenvolvimento e a operacionalidade do sistema informático da Assembleia da República com o objectivo de divulgar a actividade legislativa e parlamentar junto do cidadão, em estreita colaboração com os serviços e os grupos parlamentares;
+j) Assegurar a coordenação das unidades orgânicas que lhe estão adstritas, garantindo uma eficaz gestão de recursos e meios para o cumprimento adequado das suas competências;
 
-j) Apoiar os utilizadores do sistema informático da Assembleia da República, sob forma descentralizada, junto de cada serviço, sector ou grupo parlamentar;
+k) Assegurar, em conjunto com os respetivos chefes de divisão, a definição estratégica dos trabalhos a efetuar e o seu planeamento, designadamente através da elaboração atempada de instrumentos de gestão, tais como planos e relatórios de atividades;
 
-l) Recolher, seleccionar e divulgar informação sobre a evolução tecnológica dos equipamentos e suporte lógico;
+l) Coordenar e promover, em conjunto com os respetivos chefes de divisão, a preparação do orçamento anual do serviço e zelar pela sua boa execução;
 
-m) Promover, em colaboração com o CFPI, a realização das acções de formação dos técnicos e dos utilizadores;
+m) Coordenar, nas suas áreas de competências, a definição e execução dos programas de cooperação com outros parlamentos.
 
-n) Manter contactos regulares com todos os utilizadores para eficaz divulgação e utilização dos equipamentos.
+2 - A DTI compreende:
 
-3 - O CINF é dirigido por um director de serviços.
+a) A Divisão de Infraestruturas Tecnológicas (DIT);
+
+b) A Divisão de Sistemas de Informação (DSI).
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

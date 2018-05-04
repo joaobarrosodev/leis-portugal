@@ -2,22 +2,24 @@
 
 Compete à BIB:
 
-a) Adquirir, tratar e difundir a informação científica e técnica nacional e estrangeira e de organismos internacionais, nas várias áreas do conhecimento, bem como a informação relativa à actividade das instituições e órgãos comunitários, apresentada em qualquer suporte documental;
+a) Adquirir, tratar e difundir a informação bibliográfica, científica e técnica, estrangeira e de organizações internacionais, nas várias áreas do conhecimento, pertinente para o apoio à atividade parlamentar;
 
-b) Adquirir, tratar e difundir a informação produzida pelos órgãos de comunicação social de âmbito nacional e eventualmente de âmbito local, regional e internacional que seja considerada de interesse para o desenvolvimento das actividades da Assembleia da República;
+b) Gerir o acervo bibliográfico da Biblioteca e zelar pela sua conservação e preservação;
 
-c) Efectuar todos os procedimentos necessários à aquisição das espécies documentais propondo os princípios orientadores de uma política de aquisições;
+c) Gerir os conteúdos das bases de dados de gestão de biblioteca e outras no âmbito da sua atividade;
 
-d) Difundir a informação tratada através de meios manuais e informáticos;
+d) Participar, em articulação com as restantes unidades orgânicas competentes, na elaboração de notas técnicas das iniciativas legislativas;
 
-e) Oferecer um serviço de atendimento e de fotocópias aos utilizadores, para satisfazer os seus pedidos de informação, facultando a documentação para consulta presencial e para empréstimo, de acordo com o regulamento interno da BIB;
+e) Elaborar, produzir e difundir produtos de informação, em matérias de interesse para a atividade parlamentar, nomeadamente no que respeita aos portais das comissões parlamentares;
 
-f) Compilar e facultar a consulta, aos utentes, das actas das comissões relativas a reuniões públicas;
+f) Efetuar todos os procedimentos necessários à aquisição das espécies documentais de acordo com as necessidades dos utilizadores;
 
-g) Promover a conservação e restauro do seu património documental;
+g) Adquirir e difundir a informação produzida pelos órgãos de comunicação social de âmbito nacional e, eventualmente, de âmbito local, regional e internacional, que seja considerada de interesse para o desenvolvimento das atividades da Assembleia da República;
 
-h) Assegurar a existência, para consulta, de uma colecção do Diário da República e do Diário da Assembleia da República;
+h) Promover e colaborar em atividades de divulgação do património bibliográfico da Assembleia da República, designadamente no que concerne ao Livro Antigo;
 
-i) Assegurar a ligação a bases de dados externas de natureza científica e técnica, nacionais e estrangeiras, bem como às bases de dados dos órgãos institucionais da União Europeia, com a excepção das de natureza jurídica, permitindo um acesso mais rápido e eficaz às fontes de informação disponíveis;
+i) Cooperar com outras instituições nacionais e estrangeiras em matéria de partilha de informação;
 
-j) Cooperar com instituições nacionais, estrangeiras e internacionais em matéria de documentação e informação.
+j) Preservar e disponibilizar a coleção impressa do Diário da Assembleia da República e do Diário da República.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

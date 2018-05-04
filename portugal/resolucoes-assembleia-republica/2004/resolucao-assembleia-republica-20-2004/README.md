@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-06-24 | Resolução da Assembleia da República n.º 57/2010 |
 | 2014-07-05 | Resolução da Assembleia da República n.º 60/2014 |
 | 2015-05-08 | Resolução da Assembleia da República n.º 48/2015 |
+| 2018-05-04 | Resolução da Assembleia da República n.º 74/2018 |

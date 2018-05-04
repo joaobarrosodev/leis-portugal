@@ -1,25 +1,27 @@
 ###### Artigo 16.º — Arquivo Histórico-Parlamentar
 
-1 - Compete ao AHP:
+Compete ao AHP:
 
-a) Zelar pela conservação dos documentos das antigas Cortes Constitucionais, do Congresso da República, da Assembleia Nacional e da Câmara Corporativa, da Assembleia Constituinte e da Assembleia da República;
+a) Assegurar a gestão do expediente da Assembleia da República;
 
-b) Recolher, registar, catalogar e indexar e conservar as espécies documentais relativas às legislaturas findas;
+b) Apoiar a organização dos arquivos correntes dos serviços da Assembleia da República;
 
-c) Recolher, seleccionar, tratar e divulgar manuscritos e outras fontes históricas disponíveis;
+c) Definir metodologias que otimizem a gestão documental da Assembleia da República, elaborando os instrumentos necessários à sua concretização e implementando metodologias que incrementem a eficácia da produção, tramitação e arquivo dos documentos;
 
-d) Recolher, tratar e conservar a informação áudio-visual, bem como promover a reciclagem dos respectivos suportes;
+d) Incorporar os documentos produzidos pelos serviços no final de cada legislatura ou decorridos os prazos administrativos, legais ou probatórios, estipulados no regulamento de gestão de documentos de arquivo e respetiva tabela de seleção de documentos;
 
-e) Recolher, seleccionar, tratar e conservar os documentos fotográficos referentes aos deputados e a actos e factos da Assembleia da República;
+e) Promover a organização e descrição dos documentos à sua guarda;
 
-f) Prestar informações sobre a documentação existente no Arquivo quando lhe sejam pedidas individualmente ou por quaisquer instituições nacionais ou estrangeiras;
+f) Zelar pela conservação de todos os documentos, em todos os suportes, evitando a sua degradação física, extravio e indisponibilização, designadamente recorrendo a planos de preservação;
 
-g) Publicar com regularidade instrumentos de trabalho relativos às espécies reunidas;
+g) Gerir o arquivo fotográfico, catalogando as imagens e os respetivos suportes;
 
-h) Elaborar e propor os regulamentos de conservação e eliminação de documentos dos serviços;
+h) Gerir o acesso aos documentos em qualquer suporte e a comunicação da informação por eles veiculada, que se encontram à sua guarda;
 
-i) Promover e colaborar em actividades de divulgação do património documental do AHP;
+i) Promover e colaborar em atividades de divulgação do património arquivístico;
 
-j) Fomentar e apoiar contactos com outros arquivos históricos, tanto nacionais como estrangeiros.
+j) Promover doações de documentos relativos à atividade parlamentar;
 
-2 - O regulamento do AHP define as condições de cedência de documentos, por prazo certo, de acesso dos vários utilizadores aos diferentes tipos de documentos e de transferência dos documentos administrativos e das legislaturas findas.
+k) Garantir, na sequência da política definida pela Assembleia da República e da legislação aplicável, a segurança dos documentos à sua guarda e da informação neles contida.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

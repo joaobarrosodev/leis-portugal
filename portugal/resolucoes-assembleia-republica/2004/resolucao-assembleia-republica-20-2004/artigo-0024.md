@@ -1,23 +1,33 @@
-###### Artigo 21.º — Competências e estrutura
+###### Artigo 24.º — Competências e estrutura
 
-1 - O GARIP é a unidade orgânica especialmente encarregada de apoiar e dinamizar as relações externas da Assembleia da República.
+1 - Compete à DRIPP:
 
-2 - Ao GARIP compete:
+a) Coordenar as unidades orgânicas que lhe estão adstritas, pautando-se por princípios de boa afetação de recursos humanos e materiais, no âmbito das competências que lhes estão atribuídas;
 
-a) Promover a divulgação da actividade da Assembleia da República no estrangeiro;
+b) Assegurar, em conjunto com os respetivos chefes de divisão, a definição estratégica dos trabalhos a efetuar e o seu planeamento, designadamente através da elaboração atempada de instrumentos de gestão, tais como planos e relatórios de atividades;
 
-b) Prestar apoio às delegações parlamentares nas organizações internacionais e nas missões oficiais ao estrangeiro;
+c) Coordenar e promover, em conjunto com os chefes de divisão, a preparação do orçamento anual do serviço e zelar pela sua boa execução;
 
-c) Planear e colaborar na realização de solenidades, comemorações e visitas oficiais à Assembleia da República e assegurar o respectivo protocolo;
+d) Zelar pelo cumprimento dos objetivos estratégicos que forem definidos no âmbito das suas competências;
 
-d) Organizar e assessorar as conferências, colóquios ou outras reuniões de âmbito internacional promovidas pela Assembleia da República, fora do âmbito estritamente partidário;
+e) Prestar assessoria, no âmbito das relações internacionais, ao Presidente da Assembleia da República, bem como a assessoria protocolar nos atos oficiais da Assembleia da República;
 
-e) Assegurar um serviço de tradução e garantir serviços de interpretação especializados em todos os actos da Assembleia da República para os quais forem julgados necessários;
+f) Coordenar e promover, no âmbito da diplomacia parlamentar, a adoção de boas práticas que assegurem o apoio técnico e especializado às delegações e representações da Assembleia da República, assim como a boa execução dos planos de cooperação bilaterais e multilaterais estabelecidos;
 
-f) Assegurar o carregamento das bases de dados relativas à actividade parlamentar e processo legislativo comum (PLC) em tempo real.
+g) Coordenar a organização das visitas oficiais à Assembleia da República, em articulação com os órgãos e serviços competentes bem como com entidades externas;
 
-3 - O Gabinete de Relações Internacionais e Protocolo compreende:
+h) Organizar e coordenar as cerimónias oficiais da Assembleia da República;
 
-a) A Divisão de Relações Internacionais (DRI);
+i) Coordenar as atividades de relações públicas promovidas pela Assembleia da República ou por entidades externas;
 
-b) A Divisão de Protocolo (DP).
+j) Assegurar a boa gestão dos procedimentos no âmbito da execução de contratos inerentes à respetiva atividade, designadamente de fornecimento de transporte e alojamento de missões oficiais;
+
+k) Assegurar o serviço de tradução e interpretação.
+
+2 - A DRIPP compreende:
+
+a) A Divisão de Relações Internacionais e Cooperação (DRIC);
+
+b) A Divisão de Relações Públicas e Protocolo (DRPP).
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04

@@ -1,21 +1,17 @@
-###### Artigo 27.º — Competências e funcionamento
+###### Artigo 23.º — Gabinete Médico e de Enfermagem
 
-1 - A Assembleia da República dispõe de um GME com as condições adequáveis à prestação de cuidados médicos e de enfermagem correntes ou de emergência aos deputados e funcionários parlamentares.
+1 - Compete ao GME:
 
-2 - Ao GME compete:
+a) A realização de consultas e a prestação de cuidados médicos e de enfermagem;
 
-a) A prestação de consultas e de cuidados médicos e de enfermagem;
+b) A realização de exames médicos periódicos destinados aos funcionários parlamentares e demais trabalhadores que exercem funções nos órgãos, serviços e grupos parlamentares da Assembleia da República;
 
-b) A realização de exames médicos periódicos destinados ao pessoal ao serviço da Assembleia da República;
+c) O acompanhamento em casos de doença profissional e de acidentes de trabalho;
 
-c) O acompanhamento em casos de doença e acidentes de serviço;
+d) A participação na supervisão das condições ambientais, higiene, saúde e segurança no trabalho.
 
-d) A participação na supervisão do ambiente e das condições de higiene e segurança no trabalho:
+2 - O GME deve assegurar assistência médica e de enfermagem, designadamente durante a ocorrência de trabalhos parlamentares, nos termos a definir em regulamento próprio.
 
-e) As vacinações.
+3 - Os efetivos do GME são fixados por despacho do Presidente da Assembleia da República, sob proposta do Secretário-Geral e precedendo parecer do Conselho de Administração, sendo recrutados em regime de cedência de interesse público ou contrato de prestação de serviços, nas condições a definir no respetivo acordo ou contrato.
 
-3 - O GME deverá assegurar a presença de um médico durante as sessões plenárias e, nos restantes dias, a presença de um enfermeiro em horário correspondente ao funcionamento normal da Assembleia da República.
-
-4 - Os efectivos do GME serão fixados anualmente por despacho do Presidente da Assembleia da República, sob proposta do secretário-geral.
-
-5 - O pessoal médico e de enfermagem será recrutado em regime de requisição ou de contrato de prestação de serviços, nas condições a definir no respectivo contrato.
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 74/2018 - Diário da República n.º 56/2018, Série I de 2018-03-20](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/74-2018-114891061), em vigor a partir de 2018-05-04
