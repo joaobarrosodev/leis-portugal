@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 1.º)](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -30,7 +32,9 @@
 
 [Artigo 9.º — Apresentação das candidaturas](anexo/artigo-0009.md)
 
-[Artigo 10.º — Análise e decisão das candidaturas](anexo/artigo-0010.md)
+[Artigo 10.º — Análise e decisão das candidaturas localizadas no Continente](anexo/artigo-0010.md)
+
+[Artigo 10.º-A — Análise e decisão das candidaturas localizadas nas Regiões Autónomas](anexo/artigo-0010-a.md)
 
 [Artigo 11.º — Termo de aceitação](anexo/artigo-0011.md)
 

@@ -32,4 +32,6 @@ n) Outras despesas que se revelem necessárias ao encerramento do PROMAR e à pr
 
 2 - A elegibilidade temporal é comprovada pelas datas constantes nas faturas ou outros documentos de valor probatório equivalente das despesas apresentadas.
 
-3 - As despesas são justificadas pelos custos elegíveis efetivamente incorridos e pagos, podendo ser imputadas através de custos simplificados, com base em critérios de imputação devidamente justificados e quantificáveis, desde que verificáveis ao longo da execução da operação.
+3 - As despesas elegíveis correspondem a custos efetivamente incorridos e pagos, podendo ser justificadas com base em critérios de imputação devidamente fundamentados, quantificáveis e verificáveis ao longo da execução da operação.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 120/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/120-2018-115221288), em vigor a partir de 2018-05-05, produz efeitos a partir de 2016-03-25
