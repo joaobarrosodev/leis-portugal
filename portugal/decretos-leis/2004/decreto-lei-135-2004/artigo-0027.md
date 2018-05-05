@@ -6,4 +6,6 @@ a) Regime especial de alienação, nos termos dos artigos seguintes pelo prazo d
 
 b) Regime especial de alienação, nos termos dos artigos seguintes no caso de habitações reabilitadas ao abrigo da alínea d) do artigo 12.º e atribuídas em regime de renda apoiada, pelo prazo de 10 anos a contar da data de conclusão das obras de reabilitação;
 
-c) Regime especial de alienação, nos termos estabelecidos no Decreto-Lei n.º 167/93, de 7 de Maio, quando atribuídos em regime de propriedade resolúvel.
+c) (Revogado.)
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 29/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2018-115221283), em vigor a partir de 2018-05-05

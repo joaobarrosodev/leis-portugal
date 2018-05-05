@@ -12,6 +12,8 @@ b) Requalificação de bairros sociais degradados ou desprovidos de equipamentos
 
 3 - Independentemente do acesso dos municípios ao PROHABITA, também as Regiões Autónomas têm acesso a este Programa, através dos respectivos governos regionais.
 
-4 - O PROHABITA pode ainda ser concretizado, sem necessidade de celebração de acordo de colaboração, mediante o financiamento directo a agregados familiares carenciados nos termos previstos no presente diploma.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 29/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2018-115221283), em vigor a partir de 2018-05-05
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 54/2007 - Diário da República n.º 50/2007, Série I de 2007-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2007-518445), em vigor a partir de 2007-04-11

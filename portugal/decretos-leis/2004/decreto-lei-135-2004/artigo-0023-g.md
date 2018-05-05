@@ -12,4 +12,6 @@
 
 6 - Os valores correspondentes a apoios financeiros ou em espécie concedidos por outras entidades para a realização das obras devem ser deduzidos do valor do custo das mesmas para efeito da aplicação do disposto nos n.os 3 e 4 do presente artigo.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 29/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2018-115221283), em vigor a partir de 2018-05-05
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2007 - Diário da República n.º 50/2007, Série I de 2007-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2007-518445), em vigor a partir de 2007-04-11

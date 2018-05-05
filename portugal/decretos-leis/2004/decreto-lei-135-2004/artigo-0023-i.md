@@ -14,4 +14,6 @@ c) A situação de alojamento é pelo período máximo de dois anos, que apenas 
 
 4 - O município, os serviços do centro distrital de segurança social do Instituto da Segurança Social, I. P., ou, se for o caso, outras entidades devem assegurar o acompanhamento dos agregados familiares tendo em vista a resolução da carência habitacional no termo do período referido na alínea c) do n.º 1.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 29/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/29-2018-115221283), em vigor a partir de 2018-05-05
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 54/2007 - Diário da República n.º 50/2007, Série I de 2007-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2007-518445), em vigor a partir de 2007-04-11
