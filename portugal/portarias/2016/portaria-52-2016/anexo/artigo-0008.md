@@ -16,31 +16,31 @@ v) Outros custos administrativos, incluindo custos operacionais e com recursos h
 
 b) No âmbito das operações enquadráveis na alínea b) do artigo 4.º, os custos operacionais ligados à implementação, gestão, acompanhamento, animação e avaliação da estratégia de desenvolvimento local, a saber:
 
-i) Custos diretos com pessoal:
+i) Custos com pessoal:
 
-- Remunerações e outras prestações de natureza salarial, encargos sociais e outras despesas associadas em condições a definir em Orientação Técnica Específica;
+Remunerações e outras prestações de natureza salarial, encargos sociais e outras despesas associadas em condições a definir em Orientação Técnica Específica;
 
-ii) Outros custos diretos:
+ii) Outros Custos
 
-- Despesas de formação de pessoal;
+Despesas de formação de pessoal;
 
-- Deslocações e estadas, em conformidade com os valores previstos para as ajudas de custo na administração pública;
+Deslocações e estadas, em conformidade com os valores previstos para as ajudas de custo na administração pública;
 
-- Encargos relacionados com locação e utilização de veículos, incluindo o aluguer operacional;
+Encargos relacionados com locação e utilização de veículos, incluindo o aluguer operacional;
 
-- Encargos com rendas de instalações em condições a definir em Orientação Técnica Específica;
+Encargos com rendas de instalações em condições a definir em Orientação Técnica Específica;
 
-- Encargos com trabalhos de adaptação de instalações;
+Encargos com trabalhos de adaptação de instalações;
 
-- Aquisição de mobiliário e equipamento de escritório, incluindo economato e consumíveis de impressão;
+Aquisição de mobiliário e equipamento de escritório, incluindo economato e consumíveis de impressão;
 
-- Equipamentos informáticos, infraestruturas tecnológicas e sistemas de informação, de comunicação e de monitorização;
+Equipamentos informáticos, infraestruturas tecnológicas e sistemas de informação, de comunicação e de monitorização;
 
-- Aquisição de bens e serviços, incluindo os recursos a apoios técnicos especializados, como o desenvolvimento aplicacional, nos domínios das comunicações, da Internet, multimédia, publicidade, divulgação e sensibilização;
+Aquisição de bens e serviços, incluindo os recursos a apoios técnicos especializados, como o desenvolvimento aplicacional, nos domínios das comunicações, da Internet, multimédia, publicidade, divulgação e sensibilização;
 
-iii) Custos indiretos:
+Encargos com instalações e despesas de funcionamento, como água, eletricidade, comunicações, serviços de limpeza, produtos de higiene e limpeza, na medida em que correspondam a custos efetivamente incorridos e pagos, justificadas com base em critérios de imputação devidamente fundamentados, quantificáveis e verificáveis ao longo da execução da operação;
 
-- Encargos com instalações, tais como despesas de funcionamento como água, eletricidade, comunicações, serviços de limpeza, produtos de higiene e limpeza.
+Encargos com garantias bancárias que constituam pressuposto do adiantamento dos apoios.
 
 2 - Sem prejuízo das regras gerais constantes do artigo 15.º do Decreto-Lei n.º 159/2014, de 27 de outubro, são consideradas não elegíveis, no âmbito das operações enquadráveis na alínea b) do artigo 4.º, as seguintes despesas:
 
@@ -59,3 +59,5 @@ ii) Juros durante a realização do investimento e fundo de maneio;
 iii) Custos relacionados com contratos de locação financeira como a margem do locador, os custos do refinanciamento dos juros, as despesas gerais e os prémios de seguro;
 
 iv) Despesas de pré-financiamento e de preparação de processos de contratação de empréstimos bancários e quaisquer outros encargos inerentes a financiamentos.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 121/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/121-2018-115221289), em vigor a partir de 2018-05-05, produz efeitos a partir de 2016-03-25

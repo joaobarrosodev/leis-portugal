@@ -4,7 +4,7 @@ Sem prejuízo das obrigações previstas no artigo 24.º do Decreto-Lei n.º 159
 
 a) Assegurar a sua participação, no âmbito da segunda fase do concurso «Desenvolvimento de Base Comunitária, Concurso para apresentação de candidaturas», na fase de interação com a Comissão de Avaliação das candidaturas;
 
-b) Executar as operações do plano de ação nos termos e prazos previstos nos planos de atividade anuais, de acordo com modelo divulgado pela Autoridade de Gestão do Mar 2020;
+b) Executar as operações do plano de ação nos termos e prazos previstos nos planos de atividade anuais;
 
 c) Elaborar os relatórios de Avaliação da Estratégia, de acordo com modelo divulgado pela Autoridade de Gestão do Mar 2020;
 
@@ -29,3 +29,5 @@ l) Adotar comportamentos que respeitem os princípios da transparência, da conc
 m) Permitir o acesso aos locais de realização das operações e àqueles onde se encontrem os elementos e documentos necessários ao acompanhamento e controlo do projeto aprovado;
 
 n) Assegurar o fornecimento de elementos necessários às atividades de monitorização e de avaliação das operações e participar em processos de inquirição relacionados com as mesmas.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 121/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/121-2018-115221289), em vigor a partir de 2018-05-05, produz efeitos a partir de 2016-03-25

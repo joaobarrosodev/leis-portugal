@@ -20,10 +20,12 @@ c) Podem ser apresentados até quatro pedidos de pagamentos anuais por candidatu
 
 d) O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias a contar da data de conclusão da operação, sob pena do seu indeferimento;
 
-e) Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação do prazo estabelecido na subalínea anterior;
+e) Em casos excecionais e devidamente justificados, o gestor pode autorizar a apresentação de pedidos de pagamento adicionais aos previstos na alínea c), bem como a prorrogação do prazo estabelecido na alínea anterior;
 
-f) O disposto nos n.os 3 e 4 não é aplicável às despesas gerais de encargos com instalações, nomeadamente despesas de funcionamento classificadas como custos indiretos, as quais decorrem das despesas com pessoal, apresentadas no pedido de pagamento.
+f) (Revogado.)
 
 7 - O apoio é pago proporcionalmente à realização do investimento elegível e nas demais condições previstas na decisão de aprovação.
 
 8 - A concessão e o montante dos adiantamentos ficam limitados às disponibilidades financeiras do Mar 2020.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 121/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/121-2018-115221289), em vigor a partir de 2018-05-05, produz efeitos a partir de 2016-03-25
