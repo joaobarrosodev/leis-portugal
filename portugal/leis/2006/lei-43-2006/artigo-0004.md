@@ -20,6 +20,10 @@ h) Reuniões na Comissão de Assuntos Europeus com membros do Governo sobre inic
 
 i) Audição de personalidades nomeadas ou designadas pelo Governo para cargos da União Europeia.
 
+j) Reuniões conjuntas, entre a Comissão de Assuntos Europeus, a comissão parlamentar competente em razão da matéria e o membro do Governo competente, na semana anterior à data das reuniões do Conselho dos Ministros dos Negócios Estrangeiros, sempre que forem discutidas questões relativas à Cooperação Estruturada Permanente;
+
+k) Debate anual em sessão plenária a realizar no primeiro trimestre de cada ano, com a participação do Governo, sobre a participação de Portugal na Cooperação Estruturada Permanente, nos termos do disposto no n.º 6 do artigo 42.º e do artigo 46.º do Tratado da União Europeia.
+
 2 - A Assembleia da República, por sua iniciativa ou a pedido do Governo e no exercício das suas competências, aprecia, nos termos regimentais, os projetos de orientação das políticas e ações da União Europeia.
 
 3 - A Assembleia da República aprecia a programação financeira da União Europeia, designadamente no que respeita aos fundos estruturais e ao Fundo de Coesão, nos termos da Lei de Enquadramento Orçamental, das Grandes Opções do Plano, do Plano de Desenvolvimento Regional ou de outros programas nacionais em que se preveja a utilização daqueles fundos.
@@ -27,5 +31,7 @@ i) Audição de personalidades nomeadas ou designadas pelo Governo para cargos d
 4 - A Assembleia da República ou o Governo podem ainda, sem prejuízo do disposto nos números anteriores, suscitar o debate sobre todos os assuntos e posições em discussão nas instituições europeias que envolvam matéria da sua competência.
 
 5 - Nos termos do Protocolo Relativo à Aplicação dos Princípios da Subsidiariedade e da Proporcionalidade anexo aos tratados que regem a União Europeia, a Assembleia da República pode, através de resolução, instar o Governo a interpor recurso junto do Tribunal de Justiça da União Europeia com fundamento em violação do princípio da subsidiariedade por ato legislativo da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 18/2018 - Diário da República n.º 84/2018, Série I de 2018-05-02](https://diariodarepublica.pt/dr/detalhe/lei/18-2018-115203957), em vigor a partir de 2018-05-07
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2012 - Diário da República n.º 96/2012, Série I de 2012-05-17](https://diariodarepublica.pt/dr/detalhe/lei/21-2012-551986), em vigor a partir de 2012-05-22
