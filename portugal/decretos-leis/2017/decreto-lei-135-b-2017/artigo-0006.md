@@ -16,8 +16,10 @@ f) Declarar que procederam ao acionamento dos seguros existentes, podendo autori
 
 g) Garantir pelo menos 85 % do nível de emprego existente antes da ocorrência dos incêndios, no prazo máximo de seis meses após a conclusão do projeto;
 
-h) Dispor de contabilidade organizada nos termos da legislação aplicável;
+h) (Revogada);
 
 i) Demonstrar que não se trata de uma empresa sujeita a uma injunção de recuperação, ainda pendente, na sequência de uma decisão anterior da Comissão Europeia que declara um auxílio ilegal e incompatível com o mercado interno, conforme previsto na alínea a) do n.º 4 do artigo 1.º do Regulamento (UE) n.º 651/2014, da Comissão, de 16 de junho de 2014, que declara certas categorias de auxílio compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado;
 
 j) Declarar que, à data da ocorrência dos incêndios, não tinha salários em atraso.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 31/2018 - Diário da República n.º 87/2018, Série I de 2018-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2018-115226935), em vigor a partir de 2018-05-08

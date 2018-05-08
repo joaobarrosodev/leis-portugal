@@ -34,4 +34,6 @@
 
 [Artigo 16.º — Entrada em vigor e produção de efeitos](artigo-0016.md)
 
-[Anexo — (a que se refere o n.º 4 do artigo 11.º)](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o n.º 4 do artigo 10.º)](anexo/anexo.md)

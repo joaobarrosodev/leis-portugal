@@ -17,3 +17,7 @@ f) Cumprir as normas em matéria de contratação pública relativamente à exec
 g) Manter o investimento afeto à respetiva atividade e na localização geográfica definida na operação nos três anos seguintes ao pagamento final;
 
 h) Indicar os contratos de seguro que possui e que prevejam a cobertura de danos e prejuízos decorrentes dos incêndios, podendo autorizar a consulta junto das respetivas companhias de seguro de informações relativas aos mesmos.
+
+i) Celebrar contratos de seguros que prevejam a cobertura de danos e prejuízos decorrentes de incêndios e de outras catástrofes naturais em equipamentos, instalações e outros bens apoiados no âmbito do projeto e mantê-los em vigor durante o respetivo período de vida útil económica.»
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2018 - Diário da República n.º 87/2018, Série I de 2018-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2018-115226935), em vigor a partir de 2018-05-08
