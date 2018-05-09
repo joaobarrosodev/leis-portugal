@@ -25,3 +25,7 @@ b) Os representantes das comissões de coordenação e desenvolvimento regional 
 c) Os representantes dos municípios territorialmente abrangidos pelo plano sectorial em causa.
 
 8 - O plano de desenvolvimento e investimento da rede de transporte (PDIRT) previsto no Decreto-Lei n.º 172/2006, de 23 de Agosto, tem de respeitar o conteúdo do plano sectorial previsto no n.º 6 do presente artigo e os limites de exposição a que se refere o artigo 2.º
+
+9 - Nos processos de licenciamento, os projetos de traçados de novas linhas, de instalações ou de equipamentos têm de ser acompanhados de um parecer, devidamente fundamentado, das câmaras municipais cujo território é abrangido.
+
+> Alterado pelo/a [Lei n.º 20/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/lei/20-2018-115221281), em vigor a partir de 2018-05-09

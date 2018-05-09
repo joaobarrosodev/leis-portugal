@@ -15,3 +15,5 @@
 [Artigo 6.º — Promoção do conhecimento, da informação e da investigação](artigo-0006.md)
 
 [Artigo 7.º — Disposições finais](artigo-0007.md)
+
+[Assinatura](assinatura.md)

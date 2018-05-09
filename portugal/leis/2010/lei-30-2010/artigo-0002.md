@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Limites de exposição humana
 
-1 - Compete ao Governo regulamentar, por decreto-lei, os níveis da exposição humana máxima admitida a campos electromagnéticos, derivados das linhas, instalações ou equipamentos de alta e muito alta tensão a que se refere o artigo anterior, tanto para os casos de campos magnéticos, como para os de campos eléctricos, no quadro das orientações da Organização Mundial de Saúde e das melhores práticas da União Europeia.
+1 - Compete ao Governo regulamentar, por decreto-lei, no prazo de seis meses a contar da entrada em vigor da presente lei, os níveis da exposição humana máxima admitida a campos eletromagnéticos, derivados das linhas, instalações ou equipamentos de alta e muito alta tensão a que se refere o artigo anterior, tanto para os casos de campos magnéticos como para os de campos elétricos, no quadro das orientações da Organização Mundial da Saúde e das melhores práticas da União Europeia.
 
 2 - A regulamentação dos níveis da exposição humana aos campos magnéticos deve comportar patamares especialmente prudentes para as situações de:
 
@@ -15,3 +15,7 @@ d) Parques e zonas de recreio infantil;
 e) Edifícios residenciais;
 
 f) Espaços, instalações e equipamentos desportivos.
+
+3 - Os patamares especialmente prudentes, referidos no número anterior, devem atender, designadamente, às distâncias que não coloquem dúvidas sobre o risco para a saúde, assim como, na impossibilidade de cumprir os distanciamentos mínimos por razões devidamente fundamentadas, à possibilidade de instalação das linhas de alta e muito alta tensão em subsolo.
+
+> Alterado pelo/a [Lei n.º 20/2018 - Diário da República n.º 86/2018, Série I de 2018-05-04](https://diariodarepublica.pt/dr/detalhe/lei/20-2018-115221281), em vigor a partir de 2018-05-09
