@@ -18,7 +18,7 @@ d) As consequências decorrentes da eventual detenção de outra conta de depós
 
 5 - Para além das situações previstas na lei e nos regulamentos em vigor, as instituições de crédito apenas podem recusar a abertura de conta de serviços mínimos bancários se:
 
-a) À data do pedido de abertura de conta, o interessado for titular de uma ou mais contas de depósito à ordem em instituição de crédito, salvo no caso previsto no n.º 3 do artigo 4.º-B;
+a) À data do pedido de abertura de conta, o interessado for titular de uma ou mais contas de depósito à ordem em instituição de crédito, salvo nos casos previstos nos n.os 3 e 4 do artigo 4.º-B;
 
 b) O interessado recusar a emissão da declaração prevista no n.º 2;
 
@@ -27,6 +27,8 @@ c) [Revogada].
 6 - [Revogado].
 
 7 - Em caso de recusa da abertura de uma conta de serviços mínimos bancários, as instituições de crédito informam imediatamente o interessado, mediante comunicação em papel ou noutro suporte duradouro, e de forma gratuita, sobre os motivos que justificaram aquela recusa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 21/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/lei/21-2018-115235753), em vigor a partir de 2018-05-09
 
 > Alterado pelo/a Artigo 27.º do/a [Decreto-Lei n.º 107/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/107-2017-108074436), em vigor a partir de 2018-01-01
 
