@@ -2,7 +2,7 @@
 
 1 - Na rotulagem e apresentação dos vinhos, mosto de uvas, mosto de uvas parcialmente fermentado e mosto de uva concentrado, são obrigatórias as seguintes disposições complementares:
 
-a) A expressão «engarrafador» ou «engarrafado por» que precede a indicação do nome ou a denominação social do engarrafador pode ser substituído por «preparador» ou «preparado por» ou outra expressão análoga no caso dos vinhos espumantes, sem prejuízo do disposto no artigo 16.º da presente portaria, e por «acondicionador ou embalador» e «acondicionado por» ou «embalado por», sempre que se trate de um enchimento de outros recipientes que não garrafas;
+a) A expressão 'engarrafador' ou 'engarrafado por' que precede a indicação do nome ou a denominação social do engarrafador pode ser substituído por 'preparador' ou 'preparado por' ou outra expressão análoga no caso dos vinhos espumantes, sem prejuízo do disposto no artigo 17.º da presente portaria, e por 'acondicionador ou embalador' e 'acondicionado por' ou 'embalado por', sempre que se trate de um enchimento de outros recipientes que não garrafas;
 
 b) A indicação do nome ou denominação social do engarrafador pode ser feita através de um código correspondente ao número de engarrafador atribuído pelo IVV, I. P., precedida da expressão «Eng. n.º», desde que figure por extenso o nome de uma entidade que, além do engarrafador, intervenha no circuito comercial do produto, bem como do município ou parte do município em que tal entidade tem a sua sede social, sem prejuízo de disposições específicas estabelecidas nos cadernos de especificações dos produtos com direito a DO ou IG;
 
@@ -25,3 +25,5 @@ g) A referência ao lote deve ser precedida da letra maiúscula «L», seguida d
 a) «Vinho Sem Álcool», a bebida que apresente um título alcoométrico volúmico adquirido não superior a 0,5 % vol. obtida exclusivamente a partir de vinhos submetidos a tratamentos específicos de desalcoolização previstos na legislação em vigor;
 
 b) «Vinho Parcialmente Desalcoolizado», a bebida que tenha sido obtida exclusivamente a partir de vinhos submetidos a tratamentos específicos de desalcoolização e apresente um título alcoométrico volúmico adquirido superior a 0,5 % vol. e inferior ao título alcoométrico adquirido estabelecido para a categoria do produto em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2018 - Diário da República n.º 89/2018, Série I de 2018-05-09](https://diariodarepublica.pt/dr/detalhe/portaria/130-2018-115251292), em vigor a partir de 2018-05-10
