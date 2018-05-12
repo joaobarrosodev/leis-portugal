@@ -51,3 +51,5 @@ Infracções em matéria de condicionamentos
 2 - A realização de espectáculos de variedades ou diversão referidos no n.º 1 do artigo 13.º sem a licença especial exigida, ou com a inobservância das condições que nesta sejam estabelecidas, é punida com coima de (euro) 100 a (euro) 1000.
 
 3 - ...»
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180)

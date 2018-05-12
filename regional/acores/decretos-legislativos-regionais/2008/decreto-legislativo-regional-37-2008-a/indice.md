@@ -116,13 +116,13 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 42.º — Objecto](artigo-0042.md)
+[Artigo 42.º — Âmbito de aplicação](artigo-0042.md)
 
 [Artigo 43.º — Definições](artigo-0043.md)
 
 ##### Subsecção I — Licenciamento
 
-[Artigo 44.º — Condições de realização](artigo-0044.md)
+[Artigo 44.º — Obrigatoriedade de licenciamento](artigo-0044.md)
 
 [Artigo 45.º — Tourada tradicional, não tradicional e particular](artigo-0045.md)
 
@@ -130,7 +130,7 @@
 
 [Artigo 47.º — Tourada depois do sol posto](artigo-0047.md)
 
-[Artigo 48.º — Largada de touros](artigo-0048.md)
+[Artigo 48.º — Espera de gado e largada de toiros](artigo-0048.md)
 
 [Artigo 49.º — Período de realização e horário](artigo-0049.md)
 
@@ -140,25 +140,33 @@
 
 [Artigo 52.º — Direito de oposição](artigo-0052.md)
 
-#### Secção II — Da tourada
+#### Secção II — Condução da tourada
 
-##### Subsecção I — Da lide
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
 
-[Artigo 53.º — Número de touros](artigo-0053.md)
+##### Subsecção I — Lide em tourada à corda
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
+
+[Artigo 53.º — Número de toiros e duração da lide](artigo-0053.md)
 
 [Artigo 54.º — Percurso e limites](artigo-0054.md)
 
 [Artigo 55.º — Duração da lide](artigo-0055.md)
 
-[Artigo 56.º — Instrumentos musicais, aparelhos sonoros e sinais de saída e recolha do touro](artigo-0056.md)
+[Artigo 56.º — Sinais de saída e recolha do toiro e difusão sonora](artigo-0056.md)
 
 [Artigo 57.º — Estacionamento e circulação de veículos](artigo-0057.md)
 
+[Artigo 57.º-A — Percursos alternativos e reserva de estacionamento](artigo-0057-a.md)
+
 [Artigo 58.º — Abrigos e vedações](artigo-0058.md)
 
-[Artigo 59.º — Instrumentos tradicionais](artigo-0059.md)
+[Artigo 59.º — Instrumentos de lide](artigo-0059.md)
 
-##### Subsecção II — Do touro
+##### Subsecção II — Toiro de corda
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
 
 [Artigo 60.º — Peso e idade](artigo-0060.md)
 
@@ -168,17 +176,19 @@
 
 [Artigo 63.º — Acto de enjaulamento, gaiolas e termo da tourada](artigo-0063.md)
 
-[Artigo 64.º — Touro embolado e período de descanso obrigatório](artigo-0064.md)
+[Artigo 64.º — Embolamento e período de descanso obrigatório](artigo-0064.md)
 
 [Artigo 65.º — Registo no documento de identificação do bovino](artigo-0065.md)
 
 [Artigo 66.º — Registo das touradas à corda](artigo-0066.md)
 
-[Artigo 67.º — Validade da certificação](artigo-0067.md)
+[Artigo 67.º — Validade da certificação veterinária](artigo-0067.md)
 
 [Artigo 68.º — Recolha de dados](artigo-0068.md)
 
-##### Subsecção III — Da corda e dos pastores
+##### Subsecção III — Corda e pastores
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
 
 [Artigo 69.º — Características da corda](artigo-0069.md)
 
@@ -186,25 +196,53 @@
 
 [Artigo 71.º — Trajes tradicionais](artigo-0071.md)
 
-#### Secção III — Da emissão de licenças
+#### Secção III — Emissão de licenças e publicidade
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
 
 [Artigo 72.º — Competência e procedimento](artigo-0072.md)
+
+[Artigo 72.º-A — Proibição e cancelamento do licenciamento](artigo-0072-a.md)
 
 [Artigo 73.º — Horário e percurso da tourada](artigo-0073.md)
 
 [Artigo 74.º — Publicidade](artigo-0074.md)
 
-#### Secção IV — Da responsabilidade e fiscalização
+#### Secção IV — Responsabilidade e fiscalização
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 5/2018/A - Diário da República n.º 91/2018, Série I de 2018-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2018-115276180), em vigor a partir de 2018-05-12
 
 [Artigo 75.º — Responsabilidade do promotor](artigo-0075.md)
 
 [Artigo 76.º — Responsabilidade do ganadeiro](artigo-0076.md)
 
-[Artigo 77.º — Delegado municipal](artigo-0077.md)
+[Artigo 77.º — Delegados municipais](artigo-0077.md)
 
-[Artigo 78.º — Polícia de Segurança Pública e autoridade marítima](artigo-0078.md)
+[Artigo 77.º-A — Funções do delegado municipal](artigo-0077-a.md)
 
-[Artigo 79.º — Contra-ordenações](artigo-0079.md)
+[Artigo 78.º — Polícia de Segurança Pública, Autoridade Marítima e Guarda Nacional Republicana](artigo-0078.md)
+
+#### Secção V — Regime de contraordenações
+
+[Artigo 79.º — Normas gerais](artigo-0079.md)
+
+[Artigo 79.º-A — Falta de licença](artigo-0079-a.md)
+
+[Artigo 79.º-B — Estropiamento ou morte da rês](artigo-0079-b.md)
+
+[Artigo 79.º-C — Intromissão ou lide com instrumento ilícito](artigo-0079-c.md)
+
+[Artigo 79.º-D — Falta de seguros](artigo-0079-d.md)
+
+[Artigo 79.º-E — Estacionamento e circulação](artigo-0079-e.md)
+
+[Artigo 79.º-F — Sanções em touradas à corda e outros divertimentos tauromáquicos](artigo-0079-f.md)
+
+[Artigo 79.º-G — Instrução dos processos](artigo-0079-g.md)
+
+[Artigo 79.º-H — Aplicação das coimas](artigo-0079-h.md)
+
+[Artigo 79.º-I — Produto das coimas](artigo-0079-i.md)
 
 [Artigo 80.º — Fiscalização](artigo-0080.md)
 
