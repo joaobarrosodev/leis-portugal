@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-04-18 | Decreto Legislativo Regional n.º 8/2007/A |
 | 2008-06-07 | Decreto Legislativo Regional n.º 13/2008/A |
 | 2008-08-06 | Decreto Legislativo Regional n.º 37/2008/A |
+| 2018-05-12 | Decreto Legislativo Regional n.º 5/2018/A |
