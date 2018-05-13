@@ -7,3 +7,5 @@
 3. As instalações do antigo Instituto Comercial de Coimbra, afectas ao funcionamento do Instituto Comercial de Coimbra, são igualmente transferidas, com dispensa de quaisquer formalidades, para o Instituto Superior de Contabilidade e Administração de Coimbra, conforme o previsto no n.º 2 do artigo 5.º do Decreto-Lei n.º 830/74, de 31 de Dezembro.
 
 4. Transferem-se para cada um dos institutos superiores de contabilidade e administração todos os direitos e obrigações relativos ao equipamento e instalações mencionados nos números anteriores.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13

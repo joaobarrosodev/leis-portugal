@@ -21,3 +21,5 @@ a) Cooperar com os órgãos de cada instituto sempre que estes o solicitarem;
 b) Transmitir ao Ministério da Educação e Investigação Científica os seus pareceres ou propostas sobre medidas que for necessário tomar;
 
 c) Fomentar o intercâmbio de experiências pedagógicas entre os diversos institutos e entre estes e o exterior.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
