@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1975-05-26 | Decreto-Lei n.º 260-A/75 |
 | 1975-06-18 | Rectificação |
 | 1980-07-14 | Decreto-Lei n.º 217/80 |
+| 2018-05-13 | Decreto-Lei n.º 32/2018 |
