@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1975-06-26 | Decreto-Lei n.º 313/75 |
 | 1979-08-30 | Decreto-Lei n.º 340/79 |
+| 2018-05-13 | Decreto-Lei n.º 32/2018 |
