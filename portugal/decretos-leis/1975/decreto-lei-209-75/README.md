@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1975-04-18 | Decreto-Lei n.º 209/75 |
 | 1975-06-04 | Rectificação |
+| 2018-05-13 | Decreto-Lei n.º 32/2018 |
