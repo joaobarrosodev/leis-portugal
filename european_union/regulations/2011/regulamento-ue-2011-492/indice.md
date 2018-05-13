@@ -124,12 +124,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0001)) JO C 44 de 11.2.2011, p. 170.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0002)) Posição do Parlamento Europeu de 7 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 21 de Março de 2011.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0003)) JO L 257 de 19.10.1968, p. 2.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0004)) Ver anexo I.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/e97d55ac-db1a-40ff-bb00-36ce205f84ab.0016.02/DOC_1#src.E0005)) JO L 255 de 30.9.2005, p. 22.
+> ([^1^](http://publications.europa.eu/resource/cellar/aa50387f-e74a-4ee2-8697-442e42eeb671.0016.02/DOC_1#src.E0001)) JO L 255 de 30.9.2005, p. 22.
