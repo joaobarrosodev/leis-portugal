@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1975-03-31 | Decreto-Lei n.º 169-C/75 |
 | 1976-01-05 | Decreto-Lei n.º 760/75 |
 | 1983-07-01 | Decreto-Lei n.º 239/83 |
+| 2018-05-13 | Decreto-Lei n.º 32/2018 |
