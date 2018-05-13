@@ -29,3 +29,5 @@ Art. 344.º O director-geral será substituído nas suas faltas e impedimentos p
 § único. ...
 
 Art. 345.º Os subdirectores-gerais serão substituídos nas suas faltas e impedimentos por um dos directores de serviços em serviço na Direcção-Geral, em cada caso designado pelo Ministro das Finanças, sob proposta do director-geral.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
