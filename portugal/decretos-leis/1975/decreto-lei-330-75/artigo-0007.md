@@ -27,3 +27,5 @@ Três delegados do Conselho de Imprensa.
 8. Se a reclamação julgada procedente pelo conselho superior recair sobre despacho ou conduta que represente falta grave do director-geral, o conselho superior pode propor a sua exoneração ao Ministro da Comunicação Social, com o parecer favorável do conselho de administração, que para o efeito reunirá sem a presença do visado, e após conclusão do adequado processo disciplinar, onde deverá figurar a defesa daquele.
 
 9. O conselho superior emitirá, até ao último dia de Fevereiro de cada ano, um parecer que será obrigatoriamente objecto de publicação e apreciará um relatório sobre a actividade da ANOP, quanto ao cumprimento das obrigações fundamentais enunciadas no artigo 6.º Este relatório, que também deverá ser objecto de publicação, é da responsabilidade do director-geral e deverá ser submetido ao conselho superior no prazo máximo de trinta dias, a contar do termo de cada exercício.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13

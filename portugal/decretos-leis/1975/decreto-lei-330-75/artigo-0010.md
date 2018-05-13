@@ -13,3 +13,5 @@
 6. O conselho de administração reúne ordinariamente, pelo menos, uma vez por semana e extraordinariamente sempre que o presidente, ou quem suas vezes fizer, e o director-geral o convocar.
 
 7. Para o conselho deliberar é indispensável a maioria dos seus membros em exercício.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13

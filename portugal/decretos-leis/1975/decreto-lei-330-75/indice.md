@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
+
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
@@ -14,6 +16,8 @@
 
 ### Capítulo II — Objecto social, competência e atribuições
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
+
 [Artigo 5.º](artigo-0005.md)
 
 [Artigo 6.º](artigo-0006.md)
@@ -22,7 +26,11 @@
 
 ### Capítulo III — Administração e fiscalização
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
+
 #### Secção I — O conselho de administração
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
 
 [Artigo 8.º](artigo-0008.md)
 
@@ -35,6 +43,8 @@
 [Artigo 12.º](artigo-0012.md)
 
 #### Secção II — O conselho fiscal
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
 
 [Artigo 13.º](artigo-0013.md)
 
@@ -54,6 +64,8 @@
 
 ### Capítulo IV — Gestão financeira
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
+
 [Artigo 21.º](artigo-0021.md)
 
 [Artigo 22.º](artigo-0022.md)
@@ -68,11 +80,15 @@
 
 ### Capítulo V — Do pessoal
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
+
 [Artigo 27.º](artigo-0027.md)
 
 [Artigo 28.º](artigo-0028.md)
 
 ### Capítulo VI — Disposições finais
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 32/2018 - Diário da República n.º 88/2018, Série I de 2018-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2018-115235757), em vigor a partir de 2018-05-13
 
 [Artigo 29.º](artigo-0029.md)
 
