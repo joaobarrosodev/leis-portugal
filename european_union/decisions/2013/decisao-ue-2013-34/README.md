@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-04-15 | Decisão 2014/220/PESC do Conselho de 15 de abril de 2014 |
 | 2016-03-23 | DECISÃO (PESC) 2016/446 DO CONSELHO de 23 de março de 2016 |
 | 2017-06-08 | DECISÃO (UE) 2017/971 DO CONSELHO de 8 de junho de 2017 |
+| 2018-05-14 | DECISÃO (PESC) 2018/716 DO CONSELHO de 14 de maio de 2018 |
