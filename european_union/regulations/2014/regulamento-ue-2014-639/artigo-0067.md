@@ -8,4 +8,4 @@ a) Uma lista das medidas afetadas e dos montantes transferidos;
 
 b) As zonas elegíveis ou o número de animais, por cada medida afetada no exercício em causa, após a execução de todas as verificações das candidaturas apresentadas;
 
-c) A demonstração, por cada medida afetada, de que a transferência não cria um incentivo à produção que exceda os níveis de produção atuais, e de que não são anuladas decisões notificadas à Comissão nos termos do artigo 54.º do Regulamento (UE) n.º 1307/2013 e dos n.^os^ 1 e 2 do presente artigo.
+c) A demonstração, por cada medida afetada, de que a transferência é coerente com o caráter limitativo da produção do regime a que se refere o artigo 52.º, n.º 6, do Regulamento (UE) n.º 1307/2013 e de que não são anuladas as decisões notificadas à Comissão nos termos do artigo 54.º desse regulamento e dos n.^os^ 1 e 2 do presente artigo.
