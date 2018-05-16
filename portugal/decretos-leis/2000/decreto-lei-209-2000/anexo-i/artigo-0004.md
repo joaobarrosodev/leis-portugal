@@ -12,4 +12,10 @@ d) A prestação de serviços no domínio da liquidação de sociedades dissolvi
 
 e) A prestação de serviços técnicos de administração e gestão às participadas.
 
+f) A prestação de serviços de consultoria de natureza intelectual, a empresas públicas do setor empresarial do Estado, bem como a aquisição destes serviços em nome, por conta ou em benefício de tais empresas;
+
+g) A instituição e gestão de plataformas de cooperação e de partilha de conhecimento em rede entre as empresas públicas do setor empresarial do Estado.
+
 2 - A PARPÚBLICA pode participar em agrupamentos complementares de empresas e em agrupamentos europeus de interesse económico.
+
+> Alterado pelo/a Artigo 155.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
