@@ -18,7 +18,7 @@ i) Assegurar a gestão dos contratos de prestação de serviços de suporte não
 
 ii) Assegurar a centralização e desmaterialização dos procedimentos de contratação pública, exercendo as funções de unidade ministerial de compras;
 
-b) Assegurar os demais procedimentos de contratação pública para as forças e serviços de segurança e demais serviços do MAI, em aquisições superiores a (euro) 150 000.
+b) (Revogada).
 
 4 - A SG prossegue ainda as atribuições definidas nas áreas seguintes, designadamente no âmbito de uma gestão eficiente dos recursos com os demais serviços do MAI, e sem prejuízo das competências legais dos dirigentes máximos dos serviços destinatários:
 
@@ -171,6 +171,8 @@ m) Apoiar, em matéria informática, os serviços congéneres da Comunidade dos 
 10 - A SG assegura, nos termos da lei, o apoio administrativo e logístico integral, bem como a gestão administrativa do património afeto aos gabinetes dos membros do Governo do MAI, à Autoridade Nacional de Segurança Rodoviária (ANSR), às comissões, grupos de trabalho e outros organismos sem estrutura administrativa própria.
 
 11 - Para assegurar a prossecução das suas atribuições, a SG pode promover formas alargadas de parceria e de cooperação com outras entidades, nacionais ou estrangeiras, designadamente com universidades, centros de investigação e empresas de consultoria e de serviços de tradução.
+
+> Alterado pelo/a Artigo 168.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 112/2014 - Diário da República n.º 132/2014, Série I de 2014-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2014-25345903), em vigor a partir de 2014-07-12
 
