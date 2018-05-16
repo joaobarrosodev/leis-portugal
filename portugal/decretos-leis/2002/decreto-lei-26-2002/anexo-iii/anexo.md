@@ -520,25 +520,21 @@ Contudo, neste capítulo só se registam as devoluções que têm lugar depois d
 
 São igualmente englobados neste grupo outros saldos que porventura permaneçam nos cofres do Estado, nomeadamente na posse do serviço e na posse do Tesouro.
 
-17.00.00 - «Operações extraorçamentais». - Neste agrupamento englobam-se as operações que não são consideradas receita orçamental, mas com expressão na tesouraria.
+17.00.00 - 'Operações extraorçamentais'. - Neste agrupamento englobam-se as operações que não são consideradas receita orçamental, mas com expressão na tesouraria.
 
 Este capítulo desagrega-se em três grupos, que a seguir se apresentam:
 
-17.01.00 - «Operações de tesouraria - Retenção de receitas do Estado»;
+17.01.00 - 'Operações de tesouraria - Cobrança de receitas do Estado Português';
 
-17.02.00 - «Outras operações de tesouraria»;
+17.02.00 - 'Outras operações de tesouraria';
 
-17.03.00 - «Reposições abatidas nos pagamentos»;
+17.03.00 - 'Reposições abatidas nos pagamentos';
 
-17.04.00 - «Contas de ordem».
+17.01.00 - 'Operações de tesouraria - Cobrança de receitas do Estado Português' - Engloba os montantes de receita do Estado Português cobrada pelos serviços e entidades públicas atuando na qualidade de agentes do Estado Português.
 
-17.01.00 - «Operações de tesouraria - Retenção de receitas do Estado». - Engloba os montantes provenientes de impostos, contribuições e outros que tenham ficado por entregar nos cofres públicos, como, por exemplo, o IRS, o imposto do selo, a ADSE, etc.
+17.02.00 - 'Outras operações de tesouraria'. - Incluem-se os montantes provenientes da cobrança de fundos alheios, por exemplo, por motivo de intermediação de fundos, constituição ou reforço de cauções que deverão constituir posteriormente exfluxos de entrega às entidades a quem respeitam.
 
-17.02.00 - «Outras operações de tesouraria». - Incluem-se os montantes provenientes de retenção de fundos alheios que deverão constituir posteriormente fluxos de entrega às entidades a quem respeitam, como, por exemplo, os descontos em vencimentos que não sejam receitas do Estado, as cauções e garantias de fornecedores, as quotas de sindicatos, emolumentos, etc.
-
-17.03.00 - «Reposições abatidas nos pagamentos». - Abrange as receitas resultantes das entradas de fundos na tesouraria em resultado de pagamentos orçamentais indevidos ocorridos no próprio ano.
-
-17.04.00 - «Contas de ordem». - Incluem-se os movimentos extra-orçamentais relativos às receitas próprias geradas pelos organismos dotados de autonomia administrativa e financeira, que se encontrem inseridas no mecanismo de depósito no Tesouro, previsto na legislação em vigor (ver nota 12).
+17.03.00 - 'Reposições abatidas nos pagamentos'. - Abrange as receitas resultantes das entradas de fundos na tesouraria em resultado de pagamentos orçamentais indevidos ocorridos no próprio ano.
 
 Despesas públicas
 
@@ -996,13 +992,11 @@ Com excepção dos «Outros passivos financeiros», os restantes subagrupamentos
 
 Outras despesas
 
-12.00.00 - «Operações extra-orçamentais». - Neste agrupamento englobam-se as operações que não são consideradas despesa orçamental mas com expressão na tesouraria.
+12.00.00 - 'Operações extraorçamentais'. - Neste agrupamento englobam-se as operações que não são consideradas despesa orçamental mas com expressão na tesouraria.
 
-12.01.00 - «Operações de tesouraria - Entrega de receitas do Estado». - Incluem-se os montantes provenientes de impostos, contribuições e outros, que tenham ficado por entregar nos cofres públicos, como por exemplo o IRS, o imposto do selo, a ADSE, etc.
+12.01.00 - 'Operações de tesouraria - Entrega de receitas do Estado'. - Incluem-se os montantes entregues ao Estado Português resultantes de receita cobrada pelos serviços e entidades públicas que atuam na qualidade de agentes do Estado Português.
 
-12.02.00 - «Outras operações de tesouraria». - Incluem-se os montantes relativos a fundos alheios, entregues às entidades competentes e que constituem fluxos de caixa relativos a descontos em vencimentos, que não sejam receitas do Estado, a cauções e garantias de fornecedores, a quotas de sindicatos, a emolumentos, etc.
-
-12.03.00 - «Contas de ordem». - Incluem-se os movimentos extra-orçamentais relativos às receitas próprias geradas pelos organismos dotados de autonomia administrativa e financeira, que se encontrem inseridos no mecanismo de depósito no Tesouro, previsto na legislação em vigor (ver nota 37).
+12.02.00 - 'Outras operações de tesouraria'. - Incluem-se os montantes relativos a fundos alheios, entregues às entidades competentes, como é o caso de devolução de cauções, intermediação de fundos, etc.
 
 (nota 1) Lei n.º 150/99, 11 Setembro;
 
@@ -1077,5 +1071,7 @@ Outras despesas
 (nota 36) Lei n.º 6/91, de 2 de Fevereiro;
 
 (nota 37) Decreto-Lei n.º 459/82, de 26 de Novembro.
+
+> Alterado pelo/a Artigo 156.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
 
 > Retificado pelo/a [Declaração de Rectificação n.º 8-F/2002 - Diário da República n.º 50/2002, 2º Suplemento, Série I-A de 2002-02-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/8-f-2002-303472), em vigor a partir de 2002-02-15
