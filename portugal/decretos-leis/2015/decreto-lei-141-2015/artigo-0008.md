@@ -4,7 +4,7 @@
 
 2 - O património imobiliário constante do anexo II ao presente decreto-lei e que dele faz parte integrante é afeto à DGLAB.
 
-3 - O património imobiliário constante do anexo III ao presente decreto-lei e que dele faz parte integrante é afeto ao Ministério dos Negócios Estrangeiros.
+3 - (Revogado).
 
 4 - O património imobiliário constante do anexo IV ao presente decreto-lei e que dele faz parte integrante é afeto à UL.
 
@@ -19,3 +19,5 @@
 9 - As transmissões de bens, direitos e obrigações e registos, resultantes do disposto no presente artigo ficam isentas de quaisquer taxas e emolumentos.
 
 10 - Constitui receita da UL a totalidade do produto da alienação ou constituição de direitos sobre os bens imóveis que integram o seu património nos termos do n.º 1, quando a mesma se destine à construção, reabilitação ou aquisição de bens destinados a atividades de ensino, investigação ou desenvolvimento.
+
+> Alterado pelo/a Artigo 180.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
