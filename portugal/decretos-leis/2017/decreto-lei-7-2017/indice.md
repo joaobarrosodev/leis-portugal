@@ -56,6 +56,8 @@
 
 [Artigo 27.º — Produção de efeitos](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
 
 [Anexo I — (a que se refere o artigo 22.º)](anexo-i/anexo.md)
