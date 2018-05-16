@@ -64,6 +64,8 @@
 
 [Artigo 25.º — (Tempo acrescido)](estatuto-da-aposentacao/artigo-0025.md)
 
+[Artigo 25.º-A — Contagem do tempo de serviço militar obrigatório](estatuto-da-aposentacao/artigo-0025-a.md)
+
 [Artigo 26.º — (Tempo sem serviço e tempo parcial)](estatuto-da-aposentacao/artigo-0026.md)
 
 [Artigo 27.º — (Tempo não contável)](estatuto-da-aposentacao/artigo-0027.md)

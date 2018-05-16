@@ -46,3 +46,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-10-01 | Lei n.º 75-A/2014 |
 | 2015-01-01 | Lei n.º 82-B/2014 |
 | 2017-10-07 | Decreto-Lei n.º 126-B/2017 |
+| 2018-05-16 | Decreto-Lei n.º 33/2018 |
