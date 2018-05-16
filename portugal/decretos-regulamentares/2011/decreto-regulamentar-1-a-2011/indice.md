@@ -104,9 +104,13 @@
 
 [Artigo 42.º — Conversão do contrato de trabalho de muito curta duração em contrato de trabalho a termo](artigo-0042.md)
 
+[Artigo 42.º-A — Jovens contratados no período de férias escolares](artigo-0042-a.md)
+
 [Artigo 43.º — Prova da situação de trabalhador em situação de pré-reforma](artigo-0043.md)
 
 [Artigo 44.º — Prova da situação de pensionista](artigo-0044.md)
+
+[Artigo 44.º-A — Pensionistas em funções públicas](artigo-0044-a.md)
 
 [Artigo 45.º — Prova de contrato intermitente](artigo-0045.md)
 
