@@ -22,4 +22,6 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 1.º)](anexo/anexo.md)

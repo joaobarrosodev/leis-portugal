@@ -11,3 +11,7 @@
 5 - Os valores previstos nos pontos 1.3.7, 2.5.1, 2.5.2, 2.7.1 e 2.7.2 do anexo não são aplicáveis aos agentes e militares das forças de segurança, nas situações especialmente previstas em regulamentação especial, ou quando outro valor resulte de protocolos celebrados com entidades públicas ou privadas, nacionais ou estrangeiras.
 
 6 - Os valores relativos a perícias e exames forenses constam de regulamentação própria.
+
+7 - A prestação do serviço com o código 2.3.2 por parte da GNR ou da PSP ao Gabinete Nacional de Segurança é isenta de pagamento.
+
+> Alterado pelo/a Artigo 171.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
