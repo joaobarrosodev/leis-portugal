@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-05-05 | Resolução do Conselho de Ministros n.º 51/2006 |
+| 2018-05-16 | Decreto-Lei n.º 33/2018 |
