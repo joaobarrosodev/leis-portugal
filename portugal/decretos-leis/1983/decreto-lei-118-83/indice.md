@@ -178,7 +178,7 @@
 
 [Artigo 62.º — (Prazo de entrega de documentos)](artigo-0062.md)
 
-[Artigo 63.º — (Valor probatório dos documentos)](artigo-0063.md)
+[Artigo 63.º — Entrega de documentos](artigo-0063.md)
 
 [Artigo 64.º — (Prestação de serviços)](artigo-0064.md)
 
