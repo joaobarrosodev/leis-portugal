@@ -18,7 +18,7 @@ c) Se trate de serviços relativos à aquisição ou à locação, independentem
 
 d) Se trate de serviços de arbitragem, conciliação ou mediação;
 
-e) Se trate de serviços de investigação e desenvolvimento não abrangidos pela alínea j) do n.º 4 do artigo 5.º, desde que o valor estimado do contrato seja inferior aos limiares estabelecidos nas alíneas b) e c) do n.º 3 do artigo 474.º;
+e) Se trate de serviços de investigação e desenvolvimento não excluídos pela alínea j) do n.º 4 do artigo 5.º, desde que o valor estimado do contrato seja inferior aos limites estabelecidos nas alíneas b) e c) do n.º 3 do artigo 474.º;
 
 f) (Revogada.)
 
@@ -39,6 +39,8 @@ i) Se trate de adquirir serviços, em condições especialmente mais vantajosas 
 6 - A entidade adjudicante deve indemnizar os concorrentes pelos encargos em que comprovadamente incorreram com a elaboração das respectivas propostas apresentadas no concurso de concepção quando a decisão de escolha do ajuste directo, ao abrigo do disposto na alínea g) do n.º 1, tenha caducado ou não tenha sido tomada no prazo previsto no número anterior.
 
 7 - (Revogado.)
+
+> Alterado pelo/a Artigo 159.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 

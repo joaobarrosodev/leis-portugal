@@ -26,11 +26,11 @@ h) Contratos celebrados ao abrigo do disposto no regime jurídico dos contratos 
 
 i) Contratos que, nos termos da lei, sejam declarados secretos ou cuja execução deva ser acompanhada de medidas especiais de segurança, bem como quando os interesses essenciais de defesa e segurança do Estado o exigirem;
 
-j) Contratos de aquisição de serviços de investigação e desenvolvimento abrangidos pelos códigos CPV referidos no anexo viii ao presente Código, que dele faz parte integrante, desde que se verifiquem cumulativamente as seguintes condições:
+j) Contratos de aquisição de serviços de investigação e desenvolvimento, exceto os contratos de investigação e desenvolvimento com os códigos CPV 73000000-2 a 73120000-9, 73300000-5, 73420000-2 e 73430000-5 em que se verifiquem cumulativamente as seguintes condições:
 
-i) Os resultados obtidos com os respetivos serviços não revertam exclusivamente a favor da entidade adjudicante, para utilização no exercício da sua própria atividade;
+i) Os resultados destinam-se exclusivamente à entidade adjudicante, para utilização no exercício da sua própria atividade;
 
-ii) O pagamento dos serviços em causa não seja integralmente suportado pela entidade adjudicante, designadamente por se tratar de projeto cofinanciado por fundos nacionais ou europeus.
+ii) O serviço prestado é integralmente remunerado pela entidade adjudicante
 
 5 - (Revogado.)
 
@@ -39,6 +39,8 @@ ii) O pagamento dos serviços em causa não seja integralmente suportado pela en
 7 - (Revogado.)
 
 8 - A parte ii não é aplicável aos contratos celebrados pelas entidades referidas no n.º 2 do artigo 2.º, e pelo Banco de Portugal, que não abranjam prestações típicas da empreitada de obras públicas, concessão de obras públicas, concessão de serviços públicos, locação e aquisição de bens móveis ou aquisição de serviços.
+
+> Alterado pelo/a Artigo 159.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 111-B/2017 - Diário da República n.º 168/2017, 2º Suplemento, Série I de 2017-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-b-2017-108086621), em vigor a partir de 2018-01-01
 
