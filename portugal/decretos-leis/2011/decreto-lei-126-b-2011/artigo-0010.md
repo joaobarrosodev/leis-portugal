@@ -18,7 +18,7 @@ i) Assegurar a gestão dos contratos de prestação de serviços de suporte não
 
 ii) Assegurar a centralização e desmaterialização dos procedimentos de contratação pública, exercendo as funções de unidade ministerial de compras;
 
-c) Assegurar os procedimentos de contratação pública para as forças e serviços de segurança e demais serviços do MAI, em aquisições superiores a (euro) 150 000;
+c) [Revogada];
 
 d) Acompanhar e apoiar a política de instalações das forças e serviços de segurança e demais serviços do MAI, manter atualizado o respetivo recenseamento e centralizar a informação relativa ao património daquele ministério.
 
@@ -79,6 +79,8 @@ d) Assegurar o apoio técnico ao utilizador na área das tecnologias da informa�
 9 - Compete à SG assegurar a prossecução de quaisquer outras atribuições, ações e atividades que lhe sejam cometidas por lei ou por determinação superior, bem como, no quadro das atribuições de caráter genérico e transversais, designadamente, instruir os processos de concessão de passaporte especial e os referentes à concessão de mercês honoríficas.
 
 10 - A SG é dirigida por um secretário-geral, coadjuvado por quatro secretários-gerais adjuntos, cargos de direção superior de 1.º e 2.º graus, respetivamente.
+
+> Alterado pelo/a Artigo 161.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2014 - Diário da República n.º 132/2014, Série I de 2014-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2014-25345903), em vigor a partir de 2014-07-12
 
