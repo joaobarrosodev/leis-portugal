@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Micro, pequenas e médias empresas](artigo-0004.md)
 
-[Artigo 5.º — Ministério da Defesa Nacional, Forças Armadas e forças e serviços de segurança](artigo-0005.md)
+[Artigo 5.º — Redução de taxa](artigo-0005.md)
 
 [Artigo 6.º — Destino das receitas](artigo-0006.md)
 
