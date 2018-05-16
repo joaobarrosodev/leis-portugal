@@ -4,8 +4,10 @@
 
 2 - A junta de recurso tem a mesma composição da junta médica prevista no artigo anterior, devendo ser integrada por médicos diferentes, à excepção do médico da escolha do sinistrado, que pode ser o mesmo.
 
-3 - À junta de recurso aplica-se o disposto nos n.os 2, 3, 4 e 6 do artigo anterior.
+3 - À junta médica de recurso é aplicavel o disposto nos n.os 2 a 6 do artigo 21.º
 
 4 - A junta médica, cuja decisão é objecto de recurso, deve facultar ao sinistrado, a solicitação deste, as informações constantes do respectivo processo no prazo de dois dias úteis.
 
 5 - Se a junta de recurso declarar o sinistrado em condições de regressar ao serviço, as faltas dadas até à notificação dessa decisão são consideradas justificadas.
+
+> Alterado pelo/a Artigo 154.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16

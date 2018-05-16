@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Junta médica
 
-1 - A verificação e confirmação da incapacidade temporária, a atribuição da alta ou a sua revisão, previstas nos artigos 19.º e 20.º, e a emissão do parecer referido no artigo 23.º competem a uma junta médica composta por dois médicos da ADSE, um dos quais preside, e um médico da escolha do sinistrado.
+1 - A verificação e confirmação da incapacidade temporária, a atribuição da alta ou a sua revisão, previstas nos artigos 19.º e 20.º, e a emissão do parecer referido no artigo 23.º competem a uma junta médica composta por dois médicos da ADSE, um dos quais preside, a qual pode ainda ser integrada por um médico da escolha do sinistrado.
 
 2 - Caso se demonstre necessário, a ADSE poderá fazer substituir um dos seus representantes na junta médica por um perito médico-legal.
 
@@ -13,3 +13,5 @@
 6 - Os hospitais, estabelecimentos de saúde ou quaisquer outras entidades devem prestar à junta médica a informação que lhes seja solicitada e fornecer-lhes os elementos de natureza clínica relativos aos trabalhadores sinistrados.
 
 7 - As decisões da junta médica são notificadas ao sinistrado e à respectiva entidade empregadora.
+
+> Alterado pelo/a Artigo 154.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
