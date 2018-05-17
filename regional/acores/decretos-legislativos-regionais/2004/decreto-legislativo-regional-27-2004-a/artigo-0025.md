@@ -1,21 +1,13 @@
-###### Artigo 25.º — Limitações
+###### Artigo 25.º — Auto de achamento
 
-1 - Sem prejuízo do disposto no número seguinte, os trabalhos arqueológicos subaquáticos não poderão efectuar-se em áreas onde se encontrem:
+1 - A entidade a quem for comunicado o achado ou localização de bens lavrará um auto de achado fortuito.
 
-a) Reservas naturais;
+2 - O auto deverá especificar a natureza e as características do achado, o local ou as coordenadas geográficas, o dia e a hora da descoberta, bem como a identificação do achador.
 
-b) Zonas militares temporária ou permanentemente restritas;
+3 - A entidade que lavrar o auto guardará o achado, caso tenha sido recolhido, ou, quando isso não for possível, assegurará o depósito do mesmo em condições de segurança.
 
-c) Zonas de pesca delimitadas;
+4 - É obrigatória a entrega ao achador de cópia do auto e recibo do depósito do achado.
 
-d) Zonas de passagem de cabos de telecomunicações e de energia, oleodutos, gasodutos e emissários;
+5 - A entidade que lavrar o auto enviará de imediato cópias ao departamento do Governo Regional competente em matéria de cultura, e à autoridade aduaneira, bem como à autoridade marítima que tenha jurisdição sobre o local do achado.
 
-e) Zonas de exploração geotérmica ou de quaisquer minerais;
-
-f) Navios de guerra afundados durante a II Guerra Mundial ou embarcações e aeronaves que, nos termos do direito internacional, estejam sob soberania de Estado estrangeiro, excepto quando obtido o acordo do respectivo Governo;
-
-g) Navios afundados que contenham explosivos, óleos ou outros materiais a bordo cuja libertação ponha em perigo a qualidade do ambiente;
-
-h) Corredores de navegação delimitados por esquemas de separação de tráfego ou sempre que possa ser afectada a segurança da navegação ou a exploração comercial dos portos.
-
-2 - Mediante proposta do departamento do Governo Regional competente em matéria de cultura, e quando esses trabalhos se revelem indispensáveis à salvaguarda de bens de valor cultural, pode ser autorizada a realização de trabalhos arqueológicos subaquáticos nas áreas referidas no número anterior, por resolução do Conselho do Governo Regional, ouvidos os órgãos consultivos competentes.
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 6/2018/A - Diário da República n.º 94/2018, Série I de 2018-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2018-115304969), em vigor a partir de 2018-05-17
