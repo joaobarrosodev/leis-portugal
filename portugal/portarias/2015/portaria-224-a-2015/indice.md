@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
-[Anexo I — (Quadro a que se refere o artigo 2.º, n.º 1)](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
 
-[Anexo II — (Minuta do contrato de patrocínio a que se refere o artigo 6.º, n.º 1)](anexo-ii/anexo.md)
+[Anexo I — (quadro a que se refere o n.º 1 do artigo 2.º)](anexo-i/anexo.md)
+
+[Anexo II — Minuta de Contrato de Patrocínio (a que se refere o n.º 1 do artigo 6.º da Portaria n.º 224-A/2015, de 29 de julho)](anexo-ii/anexo.md)
