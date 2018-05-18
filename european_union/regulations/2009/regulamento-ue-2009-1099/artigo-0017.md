@@ -16,7 +16,7 @@ Para efeitos do número anterior, entende-se por «cabeça normal», uma unidade
 
 Na aplicação do primeiro parágrafo, os Estados-Membros adoptam as seguintes taxas de conversão:
 
-a) Bovinos adultos, na acepção do Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») [([^11])](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntr11-L_2009303PT.01000101-E0011), e equídeos: 1 cabeça normal;
+a) Bovinos adultos, na acepção do Regulamento (CE) n.º 1234/2007 do Conselho, de 22 de Outubro de 2007, que estabelece uma organização comum dos mercados agrícolas e disposições específicas para certos produtos agrícolas (Regulamento «OCM única») ([^1^](http://publications.europa.eu/resource/cellar/06332478-ca86-422a-8267-38f79d0cf092.0015.02/DOC_1#E0001)), e equídeos: 1 cabeça normal;
 
 b) Outros animais bovinos: 0,50 cabeça normal;
 

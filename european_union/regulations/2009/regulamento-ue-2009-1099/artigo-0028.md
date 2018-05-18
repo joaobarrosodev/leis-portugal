@@ -4,7 +4,7 @@
 
 No entanto, para efeitos do disposto no n.º 1 do artigo 29.º do presente regulamento, continuam a aplicar-se as seguintes disposições da Directiva 93/119/CE:
 
-a) Anexo A: i) ponto 1 da secção I, ii) ponto 1, segundo período do ponto 3, pontos 6, 7, 8 e primeiro período do ponto 9 da secção II;
+a) Anexo A:
 
 i) ponto 1 da secção I,
 

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-11-18 | Regulamento (CE) n. o 1099/2009 do Conselho, de 24 de Setembro de 2009 |
+| 2018-05-18 | REGULAMENTO DE EXECUÇÃO (UE) 2018/723 |

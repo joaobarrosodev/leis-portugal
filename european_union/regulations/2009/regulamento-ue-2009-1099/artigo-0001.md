@@ -8,7 +8,7 @@ Porém, no que respeita aos peixes, são aplicáveis unicamente os requisitos es
 
 3. O presente regulamento não se aplica:
 
-a) Se os animais forem mortos: i) durante experiências científicas efectuadas sob o controlo de uma autoridade competente, ii) durante actividades cinegéticas ou de pesca de lazer, iii) em manifestações culturais ou desportivas;
+a) Se os animais forem mortos:
 
 i) durante experiências científicas efectuadas sob o controlo de uma autoridade competente,
 

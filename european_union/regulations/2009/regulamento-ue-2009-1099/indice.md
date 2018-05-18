@@ -90,26 +90,78 @@
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
+## ANEXO I
+
+### LISTA DE MÉTODOS DE ATORDOAMENTO E RESPECTIVAS ESPECIFICAÇÕES
+
+### (a que se refere o artigo 4.º)
+
+#### CAPÍTULO I
+
+[Métodos](anexo-i/metodos.md)
+
+#### CAPÍTULO II
+
+#### Requisitos específicos aplicáveis a certos métodos
+
+[1. Dispositivo de êmbolo retráctil não perfurante](anexo-i/1-dispositivo-de-embolo-retractil-nao-perfurante.md)
+
+[2. Maceração](anexo-i/2-maceracao.md)
+
+[3. Deslocação cervical e golpe percussor na cabeça](anexo-i/3-deslocacao-cervical-e-golpe-percussor-na-cabeca.md)
+
+[4. Atordoamento eléctrico (aplicação da corrente apenas à cabeça)](anexo-i/4-atordoamento-electrico-aplicacao-da-corrente-apenas-a-cabe.md)
+
+[5. Atordoamento (aplicação da corrente da cabeça ao corpo)](anexo-i/5-atordoamento-aplicacao-da-corrente-da-cabeca-ao-corpo.md)
+
+[6. Atordoamento de aves de capoeira em tanque de imersão](anexo-i/6-atordoamento-de-aves-de-capoeira-em-tanque-de-imersao.md)
+
+[7. Dióxido de carbono em concentração elevada](anexo-i/7-dioxido-de-carbono-em-concentracao-elevada.md)
+
+[8. Dióxido de carbono, gases inertes ou uma combinação destas misturas gasosas](anexo-i/8-dioxido-de-carbono-gases-inertes-ou-uma-combinacao-destas.md)
+
+[9. Monóxido de carbono (de fonte pura ou associado a outros gases)](anexo-i/9-monoxido-de-carbono-de-fonte-pura-ou-associado-a-outros-ga.md)
+
+[10. Atordoamento a baixa pressão atmosférica](anexo-i/10-atordoamento-a-baixa-pressao-atmosferica.md)
+
+## ANEXO II
+
+### CONFIGURAÇÃO, CONSTRUÇÃO E EQUIPAMENTOS DOS MATADOUROS
+
+### (a que se refere o artigo 14.º)
+
+[1. Todas as instalações de estabulação](anexo-ii/1-todas-as-instalacoes-de-estabulacao.md)
+
+[2. Instalações de estabulação para animais não transportados em contentores](anexo-ii/2-instalacoes-de-estabulacao-para-animais-nao-transportados.md)
+
+[3. Equipamento e instalações de imobilização](anexo-ii/3-equipamento-e-instalacoes-de-imobilizacao.md)
+
+[4. Equipamento de atordoamento eléctrico (excepto equipamento de atordoamento em tanque de imersão).](anexo-ii/4-equipamento-de-atordoamento-electrico-excepto-equipamento.md)
+
+[5. Equipamento de atordoamento em tanque de imersão](anexo-ii/5-equipamento-de-atordoamento-em-tanque-de-imersao.md)
+
+[6. Equipamento de atordoamento por gás para suínos e aves de capoeira](anexo-ii/6-equipamento-de-atordoamento-por-gas-para-suinos-e-aves-de.md)
+
+[7. Atordoamento a baixa pressão atmosférica](anexo-ii/7-atordoamento-a-baixa-pressao-atmosferica.md)
+
+## ANEXO III
+
+### REGRAS OPERACIONAIS PARA OS MATADOUROS
+
+### (a que se refere o artigo 15.º)
+
+[1. Chegada, encaminhamento e manipulação dos animais](anexo-iii/1-chegada-encaminhamento-e-manipulacao-dos-animais.md)
+
+[2. Regras adicionais para mamíferos estabulados (excepto coelhos e lebres)](anexo-iii/2-regras-adicionais-para-mamiferos-estabulados-excepto-coelh.md)
+
+[3. Sangria dos animais](anexo-iii/3-sangria-dos-animais.md)
+
+## ANEXO IV
+
+### CORRESPONDÊNCIA ENTRE AS ACTIVIDADESE OS REQUISITOS DO EXAME DE APTIDÃO
+
+[(a que se refere o artigo 21.º)](anexo-iv/a-que-se-refere-o-artigo-21-o.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc1-L_2009303PT.01000101-E0001) Parecer de 6 de Maio de 2009 (ainda não publicado no Jornal Oficial).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc2-L_2009303PT.01000101-E0002) Parecer de 25 de Fevereiro de 2009 (ainda não publicado no Jornal Oficial).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc3-L_2009303PT.01000101-E0003) [JO L 340 de 31.12.1993, p. 21](http://publications.europa.eu/resource/oj/JOL_1993_340_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc4-L_2009303PT.01000101-E0004) [JO L 31 de 1.2.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_031_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc5-L_2009303PT.01000101-E0005) [JO L 139 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc6-L_2009303PT.01000101-E0006) [JO L 139 de 30.4.2004, p. 55](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc7-L_2009303PT.01000101-E0007) [JO L 191 de 28.5.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_191_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc8-L_2009303PT.01000101-E0008) [JO L 226 de 25.6.2004, p. 83](http://publications.europa.eu/resource/oj/JOL_2004_226_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc9-L_2009303PT.01000101-E0009) [JO L 378 de 31.12.1982, p. 58](http://publications.europa.eu/resource/oj/JOL_1982_378_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc10-L_2009303PT.01000101-E0010) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/d77bf99e-e4be-4704-b301-91fb04eb18c0.0018.02/DOC_1#ntc11-L_2009303PT.01000101-E0011) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/06332478-ca86-422a-8267-38f79d0cf092.0015.02/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
