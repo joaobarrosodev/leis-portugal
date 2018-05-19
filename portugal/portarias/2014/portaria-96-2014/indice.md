@@ -17,3 +17,9 @@
 [Artigo 7.º — Validade e caducidade do registo](artigo-0007.md)
 
 [Artigo 8.º — Funcionamento do RENTEV](artigo-0008.md)
+
+[Artigo 10.º — Tratamento de dados pessoais](artigo-0010.md)
+
+[Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
