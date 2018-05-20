@@ -1,11 +1,11 @@
 ###### Artigo 7.º
 
-1. Sempre que se faça referência ao procedimento definido no presente artigo, a Comissão é assistida pelo comité instituído pelo artigo 8.o da Directiva 96/96/CE do Conselho, de 20 de Dezembro de 1996, relativa à aproximação das legislações dos Estados-Membros respeitantes ao controlo técnico dos veículos a motor e seus reboques(7), a seguir designado por "comité", composto por representantes dos Estados-Membros e presidido pelo representante da Comissão.
+1. O poder de adotar atos delegados é conferido à Comissão nas condições estabelecidas no presente artigo.
 
-2. O representante da Comissão submete à apreciação do comité um projecto das medidas a tomar. O comité emite o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão em causa. O parecer é emitido por maioria, nos termos previstos no n.o 2 do artigo 148.o do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-Membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+2. O poder de adotar atos delegados referido no artigo 6.º é conferido à Comissão por um prazo de cinco anos a contar de 19 de maio de 2014. A Comissão elabora um relatório sobre a delegação de poderes pelo menos nove meses antes do final do prazo de cinco anos. A delegação de poderes é tacitamente prorrogada por prazos de igual duração, salvo se o Parlamento Europeu ou o Conselho a tal se opuserem pelo menos três meses antes do final de cada prazo.
 
-3. a) A Comissão adopta as medidas projectadas desde que sejam conformes com o parecer do comité;
+3. A delegação de poderes a que se refere o artigo 6.º pode ser revogada em qualquer momento pelo Parlamento Europeu ou pelo Conselho. A decisão de revogação põe termo à delegação dos poderes nela especificados. A decisão de revogação produz efeitos a partir do dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia* ou de uma data posterior nela especificada. A decisão de revogação não afeta os atos delegados já em vigor.
 
-b) Se as medidas projectadas não forem conformes com o parecer do comité, ou na ausência de parecer, a Comissão submete sem demora ao Conselho uma proposta relativa às medidas a tomar. O Conselho delibera por maioria qualificada.
+4. Assim que adotar um ato delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
 
-Se, no termo de un prazo de três meses a contar da data em que o assunto foi submetido à apreciação do Conselho, este último ainda não tiver deliberado, a Comissão adopta as medidas propostas.
+5. Os atos delegados adotados nos termos do artigo 6.º só entram em vigor se não tiverem sido formuladas objeções pelo Parlamento Europeu ou pelo Conselho no prazo de dois meses a contar da notificação desse ato ao Parlamento Europeu e o Conselho, ou se, antes do termo desse prazo, o Parlamento Europeu e o Conselho tiverem informado a Comissão de que não têm objeções a formular. O referido prazo é prorrogado por dois meses por iniciativa do Parlamento Europeu ou do Conselho.
