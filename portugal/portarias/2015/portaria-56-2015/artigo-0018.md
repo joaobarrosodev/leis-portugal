@@ -24,4 +24,8 @@ f) No que respeita ao apoio «Manutenção de rotação de sequeiro cereal-pousi
 
 2 - Para efeitos da subalínea i) da alínea a) do número anterior, é elegível a totalidade da superfície de prados e pastagens permanentes prática local em zona de baldio, desde que pelo menos 80 % da área de baldio se encontre situada dentro da área geográfica de aplicação do apoio.
 
+3 - Em derrogação do disposto nas alíneas d), e) e f) do n.º 1, quando se verifiquem situações de seca extrema ou severa, reconhecidas pelas autoridades nacionais competentes, o cereal praganoso de sequeiro pode ser substituído por pousio, não havendo lugar à representatividade mínima a que se refere a alínea b) do artigo 24.º, a alínea c) do artigo 25.º e a alínea d) do artigo 26.º, todos da presente portaria.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 144/2018 - Diário da República n.º 97/2018, Série I de 2018-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/144-2018-115360040), em vigor a partir de 2018-05-22, produz efeitos a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 374/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/portaria/374-2015-70748599), em vigor a partir de 2015-10-21

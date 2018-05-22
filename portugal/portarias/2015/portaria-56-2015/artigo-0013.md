@@ -12,4 +12,8 @@
 
 6 - Caso o montante total das candidaturas apresentadas exceda a dotação orçamental disponível, os montantes do apoio a conceder por beneficiário são objeto de rateio, reduzindo-se proporcionalmente em função do excesso verificado.
 
+7 - Quando se verifiquem situações de seca extrema ou severa reconhecidas pelas autoridades nacionais competentes, o nível de encabeçamento referido no n.º 4 passa para um mínimo de 0,1 CN/ha de superfície forrageira.
+
+> Alterado pelo/a Artigo 6.º do/a [Portaria n.º 144/2018 - Diário da República n.º 97/2018, Série I de 2018-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/144-2018-115360040), em vigor a partir de 2018-05-22, produz efeitos a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 154-B/2016 - Diário da República n.º 104/2016, 1º Suplemento, Série I de 2016-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/154-b-2016-74590179), em vigor a partir de 2016-06-01, produz efeitos a partir de 2016-01-01
