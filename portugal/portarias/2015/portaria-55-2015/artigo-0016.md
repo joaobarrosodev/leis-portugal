@@ -24,6 +24,10 @@ f) Roubo ou outras razões imputáveis a circunstâncias naturais da vida da man
 
 6 - O disposto no número anterior não se aplica aos beneficiários que tenham transmitido total ou parcialmente o compromisso previsto na alínea c) do n.º 1 do artigo 10.º
 
+7 - Os beneficiários que pretendam repor o efetivo reduzido na sequência de situações de seca extrema ou severa, ou demais calamidades reconhecidas pelas autoridades nacionais competentes, podem proceder ao respetivo aumento de efetivo pecuário, expresso em CN.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 144/2018 - Diário da República n.º 97/2018, Série I de 2018-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/144-2018-115360040), em vigor a partir de 2018-05-22, produz efeitos a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 90/2017 - Diário da República n.º 43/2017, Série I de 2017-03-01](https://diariodarepublica.pt/dr/detalhe/portaria/90-2017-106531325), em vigor a partir de 2017-03-02
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 4/2016 - Diário da República n.º 11/2016, Série I de 2016-01-18](https://diariodarepublica.pt/dr/detalhe/portaria/4-2016-73163704), em vigor a partir de 2016-01-19, produz efeitos a partir de 2015-02-10
