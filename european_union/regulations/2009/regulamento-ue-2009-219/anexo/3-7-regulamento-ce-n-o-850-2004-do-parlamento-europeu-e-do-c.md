@@ -1,4 +1,4 @@
-### 3.7. Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo a poluentes orgânicos persistentes ([^25^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0026))
+### 3.7. Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de Abril de 2004, relativo a poluentes orgânicos persistentes ([^15^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0020))
 
 No que se refere ao Regulamento (CE) n.º 850/2004, deverá ser atribuída competência à Comissão para fixar alguns limites de concentração nos anexos, para alterar os anexos sempre que seja inscrita uma substância nas listas da convenção ou do protocolo, para alterar as entradas existentes e para adaptar os anexos ao progresso científico e técnico. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 850/2004, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

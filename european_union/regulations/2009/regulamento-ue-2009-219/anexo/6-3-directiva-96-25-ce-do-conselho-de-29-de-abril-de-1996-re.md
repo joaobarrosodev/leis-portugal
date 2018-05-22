@@ -1,4 +1,4 @@
-### 6.3. Directiva 96/25/CE do Conselho, de 29 de Abril de 1996, relativa à circulação e à utilização de matérias-primas para alimentação animal ([^40^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0041))
+### 6.3. Directiva 96/25/CE do Conselho, de 29 de Abril de 1996, relativa à circulação e à utilização de matérias-primas para alimentação animal ([^26^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0035))
 
 No que se refere à Directiva 96/25/CE, deverá ser atribuída competência à Comissão para estabelecer e alterar a lista de substâncias cuja circulação ou utilização para alimentação animal seja proibida ou limitada e para alterar o anexo em função da evolução dos conhecimentos científicos e técnicos. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 96/25/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

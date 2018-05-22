@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-03-31 | Regulamento (CE) n. o 219/2009 do Parlamento Europeu e do Conselho, de 11 de Março de 2009 |
 | 2012-07-20 | REGULAMENTO (UE) N. o 530/2012 |
 | 2016-04-20 | DIRETIVA 2014/28/UE |
+| 2018-05-22 | DIRETIVA (UE) 2016/802 e mais 1 ato |

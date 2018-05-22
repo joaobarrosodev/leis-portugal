@@ -1,4 +1,4 @@
-### 7.9. Regulamento (CE) n.º 789/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo à transferência de navios de carga e de passageiros entre registos na Comunidade ([^60^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0063))
+### 7.9. Regulamento (CE) n.º 789/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo à transferência de navios de carga e de passageiros entre registos na Comunidade ([^41^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0057))
 
 No que se refere ao Regulamento (CE) n.º 789/2004, deverá ser atribuída competência à Comissão para alterar determinadas definições a fim de ter em conta a evolução a nível internacional, nomeadamente na OMI, e de melhorar a eficácia do presente regulamento à luz da experiência adquirida e dos progressos técnicos. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 789/2004, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -8,7 +8,7 @@ Por conseguinte, o Regulamento (CE) n.º 789/2004 é alterado do seguinte modo:
 
 Procedimento de comité
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^61^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0064)).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^*12^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0058)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

@@ -1,4 +1,4 @@
-### 7.2. Directiva 97/70/CE do Conselho, de 11 de Dezembro de 1997, que estabelece um regime de segurança harmonizado para os navios de pesca de comprimento igual ou superior a 24 metros ([^50^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0051))
+### 7.2. Directiva 97/70/CE do Conselho, de 11 de Dezembro de 1997, que estabelece um regime de segurança harmonizado para os navios de pesca de comprimento igual ou superior a 24 metros ([^35^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0045))
 
 No que se refere à Directiva 97/70/CE, deverá ser atribuída competência à Comissão para aprovar as disposições relativas, por um lado, à interpretação harmonizada de certas disposições do anexo do Protocolo de Torremolinos e à aplicação da referida directiva, por outro. Deverá, igualmente ser atribuída competência à Comissão para alterar certas disposições da directiva e dos seus anexos, no sentido de aplicar, para efeitos da mesma directiva, as ulteriores alterações ao Protocolo de Torremolinos que entrem em vigor após a aprovação daquela. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 97/70/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -22,9 +22,9 @@ b) Os artigos 2.º, 3.º, 4.º, 6.º e 7.º da presente directiva podem ser adap
 
 Procedimento de comité
 
-1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^51^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0052)).
+1. A Comissão é assistida pelo Comité para a Segurança Marítima e a Prevenção da Poluição por Navios (COSS), criado pelo artigo 3.º do Regulamento (CE) n.º 2099/2002 do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0046)).
 
-2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^52^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0053)), tendo-se em conta o disposto no seu artigo 8.º.
+2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão ([^*9^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0047)), tendo-se em conta o disposto no seu artigo 8.º.
 
 O prazo previsto no n.º 6 do artigo 5.º da Decisão 1999/468/CE é de dois meses.
 

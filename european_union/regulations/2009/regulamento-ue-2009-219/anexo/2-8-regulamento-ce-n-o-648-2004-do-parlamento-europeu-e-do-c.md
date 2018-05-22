@@ -1,4 +1,4 @@
-### 2.8. Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativo aos detergentes ([^17^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0018))
+### 2.8. Regulamento (CE) n.º 648/2004 do Parlamento Europeu e do Conselho, de 31 de Março de 2004, relativo aos detergentes ([^8^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0012))
 
 No que se refere ao Regulamento (CE) n.º 648/2004, deverá ser atribuída competência à Comissão para adaptar os anexos deste e para aprovar eventuais alterações ou aditamentos necessários para aplicar as regras do referido regulamento aos detergentes à base de solventes, sempre que necessário. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 648/2004, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

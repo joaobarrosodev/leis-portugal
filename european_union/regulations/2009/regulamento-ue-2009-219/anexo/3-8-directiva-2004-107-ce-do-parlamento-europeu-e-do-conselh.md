@@ -1,4 +1,4 @@
-### 3.8. Directiva 2004/107/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa ao arsénio, ao cádmio, ao mercúrio, ao níquel e aos hidrocarbonetos aromáticos policíclicos no ar ambiente ([^26^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0027))
+### 3.8. Directiva 2004/107/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa ao arsénio, ao cádmio, ao mercúrio, ao níquel e aos hidrocarbonetos aromáticos policíclicos no ar ambiente ([^16^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0021))
 
 No que se refere à Directiva 2004/107/CE, deverá ser atribuída competência à Comissão para adaptar certas disposições e anexos ao progresso científico e técnico. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2004/107/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

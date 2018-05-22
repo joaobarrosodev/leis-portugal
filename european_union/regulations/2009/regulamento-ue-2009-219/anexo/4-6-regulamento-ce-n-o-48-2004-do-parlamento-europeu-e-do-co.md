@@ -1,4 +1,4 @@
-### 4.6. Regulamento (CE) n.º 48/2004 do Parlamento Europeu e do Conselho, de 5 de Dezembro de 2003, relativo à produção anual das estatísticas comunitárias da indústria siderúrgica para os anos de referência de 2003 a 2009 ([^36^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0037))
+### 4.6. Regulamento (CE) n.º 48/2004 do Parlamento Europeu e do Conselho, de 5 de Dezembro de 2003, relativo à produção anual das estatísticas comunitárias da indústria siderúrgica para os anos de referência de 2003 a 2009 ([^22^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0031))
 
 No que se refere ao Regulamento (CE) n.º 48/2004, deverá ser atribuída competência à Comissão para actualizar a lista das características abrangidas por esse regulamento. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 48/2004, nomeadamente completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

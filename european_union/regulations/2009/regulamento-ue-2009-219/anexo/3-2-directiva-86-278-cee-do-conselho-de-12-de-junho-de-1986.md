@@ -1,4 +1,4 @@
-### 3.2. Directiva 86/278/CEE do Conselho, de 12 de Junho de 1986, relativa à protecção do ambiente, e em especial dos solos, na utilização agrícola de lamas de depuração ([^20^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0021))
+### 3.2. Directiva 86/278/CEE do Conselho, de 12 de Junho de 1986, relativa à protecção do ambiente, e em especial dos solos, na utilização agrícola de lamas de depuração ([^11^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0015))
 
 No que se refere à Directiva 86/278/CEE, deverá ser atribuída competência à Comissão para adaptar os anexos ao progresso técnico e científico. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 86/278/CEE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

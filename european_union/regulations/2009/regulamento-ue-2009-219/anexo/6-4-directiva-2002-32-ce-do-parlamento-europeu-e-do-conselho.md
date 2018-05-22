@@ -1,4 +1,4 @@
-### 6.4. Directiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de Maio de 2002, relativa às substâncias indesejáveis nos alimentos para animais ([^41^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0042))
+### 6.4. Directiva 2002/32/CE do Parlamento Europeu e do Conselho, de 7 de Maio de 2002, relativa às substâncias indesejáveis nos alimentos para animais ([^27^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0036))
 
 No que se refere à Directiva 2002/32/CE, deverá ser atribuída competência à Comissão para alterar e adaptar os anexos I e II em função da evolução dos conhecimentos científicos e técnicos e para definir critérios suplementares para os processos de descontaminação. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2002/32/CE, nomeadamente completando-a mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -22,7 +22,7 @@ Por conseguinte, a Directiva 2002/32/CE é alterada do seguinte modo:
 
 3. O artigo 11.º passa a ter a seguinte redacção:
 
-1. A Comissão é assistida pelo Comité Permanente dos Alimentos para Animais, criado pelo artigo 1.º da Decisão 70/372/CEE do Conselho ([^42^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0043)).
+1. A Comissão é assistida pelo Comité Permanente dos Alimentos para Animais, criado pelo artigo 1.º da Decisão 70/372/CEE do Conselho ([^*7^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0037)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 5.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

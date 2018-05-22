@@ -1,4 +1,4 @@
-### 7.1. Regulamento (CEE) n.º 3821/85 do Conselho, de 20 de Dezembro de 1985, relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários ([^49^](http://publications.europa.eu/resource/cellar/59862e42-5121-4f59-b732-9f2f7a0225a8.0015.02/DOC_1#E0050))
+### 7.1. Regulamento (CEE) n.º 3821/85 do Conselho, de 20 de Dezembro de 1985, relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários ([^34^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0044))
 
 No que se refere ao Regulamento (CEE) n.º 3821/85, deverá ser atribuída competência à Comissão para proceder às alterações necessárias para adaptar os anexos ao progresso técnico. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CEE) n.º 3821/85, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
