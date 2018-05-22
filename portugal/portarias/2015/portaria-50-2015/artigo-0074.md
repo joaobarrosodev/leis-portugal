@@ -18,6 +18,10 @@ e) Epizootia que afete parte dos efetivos ou razões sanitárias de ordem zooté
 
 f) Roubo ou outras razões imputáveis a circunstâncias naturais da vida da manada, do rebanho ou do cão de guarda de rebanho, desde que mantido o compromisso previsto na alínea d) do n.º 1 do artigo 55.º, designadamente, morte do animal em consequência de doença ou na sequência de acidente, cuja responsabilidade não possa ser imputada ao beneficiário, quando não seja possível manter os animais nem proceder à sua substituição.
 
+4 - No âmbito do apoio 'Proteção do lobo-ibérico', os beneficiários que pretendam repor o efetivo reduzido na sequência de situações de seca extrema ou severa, ou demais calamidades reconhecidas pelas autoridades nacionais competentes, podem proceder ao respetivo aumento de efetivo pecuário, expresso em CN.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 144/2018 - Diário da República n.º 97/2018, Série I de 2018-05-21](https://diariodarepublica.pt/dr/detalhe/portaria/144-2018-115360040), em vigor a partir de 2018-05-22, produz efeitos a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 91/2018 - Diário da República n.º 64/2018, Série I de 2018-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/91-2018-114952497), em vigor a partir de 2018-04-07, produz efeitos a partir de 2018-02-15
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 4/2016 - Diário da República n.º 11/2016, Série I de 2016-01-18](https://diariodarepublica.pt/dr/detalhe/portaria/4-2016-73163704), em vigor a partir de 2016-01-19, produz efeitos a partir de 2015-02-10
