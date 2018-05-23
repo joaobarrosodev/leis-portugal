@@ -18,8 +18,12 @@
 
 [Artigo 8.º — Controlo e fiscalização](artigo-0008.md)
 
+[Artigo 8.º-A — Comunicação à Direção-Geral do Tesouro e Finanças](artigo-0008-a.md)
+
 [Artigo 9.º — Regulamentação](artigo-0009.md)
 
 [Artigo 10.º — Regime transitório](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
