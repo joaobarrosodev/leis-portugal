@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-06-11 | Regulamento (UE) n. ° 546/2011 da Comissão, de 10 de Junho de 2011 |
+| 2018-05-24 | REGULAMENTO (UE) 2018/676 DA COMISSÃO de 3 de maio de 2018 |

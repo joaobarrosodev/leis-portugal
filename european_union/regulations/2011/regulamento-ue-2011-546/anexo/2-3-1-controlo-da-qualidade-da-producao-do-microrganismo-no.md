@@ -1,0 +1,3 @@
+### 2.3.1. Controlo da qualidade da produção do microrganismo no produto fitofarmacêutico
+
+Devem avaliar-se os critérios propostos de garantia da qualidade da produção do microrganismo. Nos critérios de avaliação relacionados com o controlo do processo, devem ter-se em conta as boas práticas de fabrico, as práticas operacionais, os fluxos do processo, as práticas de limpeza, a monitorização microbiana e as condições de higiene, a fim de assegurar a boa qualidade do microrganismo. No sistema de controlo de qualidade devem incluir-se, nomeadamente, a qualidade, a estabilidade e a pureza do microrganismo.

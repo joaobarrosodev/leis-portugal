@@ -1,0 +1,7 @@
+### 2.7. Propriedades físico-químicas
+
+2.7.1. Os Estados-Membros devem avaliar o teor real em substância activa no produto fitofarmacêutico e a sua estabilidade durante a armazenagem.
+
+2.7.2. Os Estados-Membros devem avaliar as propriedades físico-químicas do produto fitofarmacêutico e, nomeadamente: — existindo uma especificação adequada da Organização das Nações Unidas para a Alimentação e a Agricultura (FAO), as propriedades físico-químicas descritas nessa especificação, — não existindo uma especificação da FAO adequada, todas as propriedades físico-químicas pertinentes para a formulação, tal como se expõem no *Manual on the development and use of FAO and WHO specifications for plant protection products* (Manual sobre o desenvolvimento e utilização das especificações da FAO e da OMS para os produtos fitofarmacêuticos). Essa avaliação deve ter em conta as seguintes informações: i) os dados relativos às propriedades físico-químicas da substância activa previstos no anexo do Regulamento (UE) n.º 544/2011, bem como os resultados da sua avaliação, ii) os dados relativos às propriedades físico-químicas do produto fitofarmacêutico previstos no anexo do Regulamento (UE) n.º 545/2011.
+
+2.7.3. Quando no rótulo proposto se exigir ou recomendar a utilização do produto fitofarmacêutico juntamente com outros produtos fitofarmacêuticos ou adjuvantes na forma de uma mistura extemporânea, deve ser avaliada a compatibilidade físico-química dos produtos componentes da mistura.
