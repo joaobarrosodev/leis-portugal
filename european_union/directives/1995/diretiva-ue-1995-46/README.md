@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1995-11-23 | Directiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995 |
 | 2003-11-20 | leis-portugal (ato por identificar) |
+| 2018-05-25 | leis-portugal (ato por identificar) |
