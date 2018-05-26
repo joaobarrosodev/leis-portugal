@@ -28,6 +28,8 @@ c) Estágio em Diplomacia Política e Apoio Consular
 
 - Cód. 225 - História e Arqueologia;
 
+- Cód. 226 - Filosofia e Ética;
+
 - Cód. 311 - Psicologia;
 
 - Cód. 312 - Sociologia e outros estudos;
@@ -36,6 +38,8 @@ c) Estágio em Diplomacia Política e Apoio Consular
 
 - Cód. 314 - Economia
 
+- Cód. 321 - Jornalismo e Reportagem;
+
 - Cód. 345 - Gestão e Administração;
 
 - Cód. 346 - Secretariado e Trabalho Administrativo
@@ -43,5 +47,7 @@ c) Estágio em Diplomacia Política e Apoio Consular
 - Cód. 380 - Direito.
 
 4 - Por cada área de estágio, é divulgada no sítio do PEPAC-MNE, a lista de serviços periféricos externos onde os estágios poderão decorrer e o número total de vagas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 151/2018 - Diário da República n.º 101/2018, Série I de 2018-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/151-2018-115392186), em vigor a partir de 2018-05-26
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 331-B/2016 - Diário da República n.º 244/2016, 2º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/portaria/331-b-2016-105602342), em vigor a partir de 2016-12-23
