@@ -2826,12 +2826,17 @@
 | E 426 | Hemicelulose de soja | 30 000 |  | Unicamente molhos emulsionados |  |
 | E 432-436 | Polissorbatos | 5 000 | (1) | Unicamente molhos emulsionados |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente guarnições |  |
+| [▼M78](http://publications.europa.eu/resource/celex/32018R0682) |  |  |  |  |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente molhos emulsionados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) | Unicamente molhos emulsionados |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
 | E 951 | Aspartame | 350 |  |  |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 | (52) |  |  |
 | E 955 | Sucralose | 450 |  |  |  |
+| [▼M77](http://publications.europa.eu/resource/celex/32018R0677) |  |  |  |  |  |
+| E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 120 | (60) | Excepto molho de soja (fermentado e não fermentado) |  |
@@ -3860,6 +3865,9 @@
 | E 951 | Aspartame | 500 |  |  |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) |  |  |
 | E 955 | Sucralose | 200 |  |  |  |
+| [▼M77](http://publications.europa.eu/resource/celex/32018R0677) |  |  |  |  |  |
+| E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | E 960 | Glicosídeos de esteviol | 20 | (60) |  |  |

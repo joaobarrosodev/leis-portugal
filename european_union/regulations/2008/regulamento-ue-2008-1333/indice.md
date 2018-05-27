@@ -172,18 +172,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0001)) Ver a página 34 do presente Jornal Oficial.
+> ([^1^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0001)) Ver a página 34 do presente Jornal Oficial.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0002)) JO L 330 de 5.12.1998, p. 32.
+> ([^2^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0002)) JO L 330 de 5.12.1998, p. 32.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0003)) JO L 268 de 24.9.1991, p. 69.
+> ([^3^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0003)) JO L 268 de 24.9.1991, p. 69.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0004)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
+> ([^4^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0004)) JO L 139 de 30.4.2004, p. 55. Rectificação no JO L 226 de 25.6.2004, p. 22.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0005)) JO L 186 de 30.6.1989, p. 21.
+> ([^5^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0005)) JO L 186 de 30.6.1989, p. 21.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0006)) Regulamento (UE) n.º 231/2012 da Comissão, de 9 de março de 2012, que estabelece especificações para os aditivos alimentares enumerados nos anexos II e III do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho (JO L 83 de 22.3.2012, p. 1.)
+> ([^6^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0006)) Regulamento (UE) n.º 231/2012 da Comissão, de 9 de março de 2012, que estabelece especificações para os aditivos alimentares enumerados nos anexos II e III do Regulamento (CE) n.º 1333/2008 do Parlamento Europeu e do Conselho (JO L 83 de 22.3.2012, p. 1.)
 
-> ([^7^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0030)) aplicável até 31 de janeiro de 2014.
+> ([^7^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0030)) aplicável até 31 de janeiro de 2014.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/70ac2016-6a2b-4fc7-8e2f-7be69d0cd4b5.0015.02/DOC_1#src.E0031)) aplicável a partir de 1 de fevereiro de 2014.
+> ([^8^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#src.E0031)) aplicável a partir de 1 de fevereiro de 2014.
