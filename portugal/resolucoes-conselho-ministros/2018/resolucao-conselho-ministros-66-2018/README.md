@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-05-23 | Resolução do Conselho de Ministros n.º 66/2018 |
+| 2018-05-28 | Declaração de Retificação n.º 16/2018 |
