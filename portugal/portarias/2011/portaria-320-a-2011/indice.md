@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Direção de Serviços do Imposto Municipal sobre Imóveis](artigo-0006.md)
 
-[Artigo 7.º](artigo-0007.md)
+[Artigo 7.º — Direção de Serviços do Imposto Municipal sobre as Transmissões Onerosas de Imóveis, do Imposto do Selo, do Imposto Único de Circulação e das Contribuições Especiais](artigo-0007.md)
 
 [Artigo 8.º — Direção de Serviços de Avaliações](artigo-0008.md)
 
@@ -66,11 +66,13 @@
 
 [Artigo 32.º — Direção de Serviços de Cooperação e Relações Institucionais](artigo-0032.md)
 
-[Artigo 33.º — Direção de Serviços de Comunicação e Apoio ao Contribuinte](artigo-0033.md)
+[Artigo 33.º — Direção de Serviços de Comunicação, Promoção e Apoio ao Cumprimento](artigo-0033.md)
 
 [Artigo 34.º — Unidade dos Grandes Contribuintes](artigo-0034.md)
 
 [Artigo 34.º-A — Direção de Serviços de Gestão do Risco](artigo-0034-a.md)
+
+[Artigo 34.º-B — Direção de Serviços de Contratação Pública e Logística](artigo-0034-b.md)
 
 [Artigo 35.º — Organização dos serviços desconcentrados](artigo-0035.md)
 
@@ -81,6 +83,10 @@
 [Artigo 38.º — Estrutura dos serviços desconcentrados de âmbito regional](artigo-0038.md)
 
 [Artigo 39.º — Serviços desconcentrados de âmbito local](artigo-0039.md)
+
+[Artigo 39.º-A — Postos de atendimento da Autoridade Tributária e Aduaneira nas Lojas do Cidadão](artigo-0039-a.md)
+
+[Artigo 39.º-B — Serviço de atendimento ao contribuinte](artigo-0039-b.md)
 
 [Artigo 40.º — Núcleos](artigo-0040.md)
 

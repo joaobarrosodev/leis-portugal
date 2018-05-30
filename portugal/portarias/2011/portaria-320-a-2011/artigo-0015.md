@@ -20,6 +20,8 @@ g) Atribuir o número de identificação fiscal às pessoas singulares e coletiv
 
 h) Apreciar os pedidos de informação relativa a dados constantes do registo único de contribuintes;
 
-i) Conceber e atualizar modelos declarativos e formulários;
+i) Conceber e atualizar modelos declarativos;
 
 j) Propor e acompanhar o ciclo de vida dos sistemas de informação, de acordo com a metodologia em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01

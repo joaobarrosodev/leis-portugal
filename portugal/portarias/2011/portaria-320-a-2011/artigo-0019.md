@@ -20,10 +20,14 @@ g) Promover a seleção de contribuintes e ações de vigilância e fiscalizaç�
 
 h) Gerir a troca de informações com países comunitários e com países terceiros com os quais Portugal tenha celebrado convenções sobre dupla tributação;
 
-i) Conceber e atualizar modelos declarativos e formulários;
+i) Conceber e atualizar modelos declarativos;
 
 j) Elaborar pareceres e realizar estudos e trabalhos técnicos relacionados com a respetiva área de intervenção sempre que tal lhe seja solicitado;
 
 k) Estudar e propor medidas legislativas e regulamentares;
 
-l) Propor e acompanhar o ciclo de vida dos sistemas de informação, de acordo com a metodologia em vigor.
+l) Propor e acompanhar o ciclo de vida dos sistemas de informação, de acordo com a metodologia em vigor;
+
+m) Assegurar o funcionamento do sistema 'e-fatura' e do sistema de gestão do documento eletrónico de transporte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01

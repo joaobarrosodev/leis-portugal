@@ -29,3 +29,9 @@ k) Promover e assegurar as relações com organismos nacionais vocacionados para
 l) Coordenar o pré-contencioso e o contencioso comunitário;
 
 m) Promover a inventariação e sistematização do acervo museológico tributário e aduaneiro e assegurar a recolha, seleção e tratamento da documentação histórica e gerir o respetivo arquivo histórico.
+
+n) Realizar estudos de análise económica no domínio da fiscalidade e de avaliação do impacto orçamental de medidas de natureza fiscal;
+
+o) Assegurar, em articulação com outras unidades orgânicas da AT, a elaboração de estimativas e previsões da receita fiscal, bem como o acompanhamento da evolução das receitas cobradas pela AT.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01

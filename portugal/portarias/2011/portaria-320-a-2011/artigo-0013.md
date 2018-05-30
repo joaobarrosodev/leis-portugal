@@ -27,3 +27,7 @@ j) Representar a AT, como autoridade licenciadora, junto da Autoridade Nacional 
 k) Gerir as medidas restritivas em razão dos embargos decretados por Órgão Internacional;
 
 l) Propor e acompanhar o ciclo de vida dos sistemas de informação da sua responsabilidade de acordo com a metodologia em vigor.
+
+m) Assegurar a coordenação com as Autoridades das Regiões Autónomas dos Açores e da Madeira com competência delegada para a execução do licenciamento do comércio externo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01

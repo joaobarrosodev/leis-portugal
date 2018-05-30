@@ -38,4 +38,8 @@ p) Promover iniciativas de benchmarking nacional e internacional, visando a inov
 
 q) Implementar e gerir processos de qualidade de acordo com as normas e padrões internacionais;
 
-r) Definir e gerir o modelo de disponibilização de conteúdos dos portais internos e externos da AT, manter a taxonomia global de suporte e gerir os componentes transversais.
+r) Definir e gerir o modelo de disponibilização de conteúdos dos portais internos e externos da AT, manter a taxonomia global de suporte e gerir os componentes transversais;
+
+s) Coordenar a gestão do 'Sistema de Gestão de Processos e Serviços'.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01

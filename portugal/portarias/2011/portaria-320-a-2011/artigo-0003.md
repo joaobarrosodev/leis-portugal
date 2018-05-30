@@ -8,7 +8,7 @@ a) Estudar, conceber e propor medidas legislativas e regulamentares;
 
 b) Uniformizar a aplicação das normas fiscais e os procedimentos dos serviços, designadamente, através da sistematização das decisões administrativas e da elaboração de instruções;
 
-c) Conceber e atualizar modelos declarativos e formulários;
+c) Conceber e atualizar modelos declarativos;
 
 d) Definir as regras de liquidação, de recolha e de validação central da informação;
 
@@ -24,4 +24,8 @@ i) Elaborar estudos técnicos e estatísticos, incluindo os referentes aos dados
 
 j) Emitir pareceres sobre os casos que lhe forem submetidos para apreciação;
 
-k) Apreciar recursos hierárquicos e procedimentos de revisão oficiosa de atos tributários.
+k) Apreciar recursos hierárquicos e procedimentos de revisão oficiosa de atos tributários;
+
+l) Proceder ao cálculo dos juros compensatórios, quando devidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01

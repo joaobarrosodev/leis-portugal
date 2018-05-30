@@ -1,6 +1,6 @@
 ###### Artigo 30.º — Direção de Serviços de Consultadoria Jurídica e Contencioso
 
-1 - A Direção de Serviços de Consultadoria Jurídica e Contencioso, abreviadamente designada por DSCJC, assegura o acompanhamento de processos de contencioso administrativo, tributário e aduaneiro, elabora pareceres e presta apoio técnico-jurídico na preparação de diplomas legais e consultoria jurídica em matérias conexas com a atividade administrativa e tributária.
+1 - A Direção de Serviços de Consultadoria Jurídica e Contencioso, abreviadamente designada por DSCJC, assegura o acompanhamento de processos de contencioso administrativo, tributário e aduaneiro, elabora pareceres e presta apoio técnico-jurídico e consultoria jurídica em matérias conexas com a atividade administrativa e tributária.
 
 2 - À DSCJC, no âmbito das suas atribuições, compete, designadamente:
 
@@ -14,10 +14,12 @@ d) Colaborar na preparação ou emitir pareceres relativamente a projetos de dip
 
 e) Exercer o patrocínio judiciário e a representação em juízo dos órgãos da AT;
 
-f) Assegurar o patrocínio judiciário dos trabalhadores da AT na situação de réus ou arguidos em processos judiciais, por atos ou omissões ocorridas no exercício ou por causa do exercício das suas funções;
+f) Assegurar o patrocínio judiciário dos trabalhadores da AT em processos judiciais, por atos ou omissões ocorridas no exercício ou por causa do exercício das suas funções;
 
 g) Colaborar com o Ministério Público na defesa dos interesses do Estado, prestando-lhe o apoio técnico que for solicitado;
 
 h) Instruir processos disciplinares, de inquérito e de sindicância;
 
 i) Propor orientações e instruções que contribuam para a interpretação e aplicação mais uniforme da legislação de caráter geral, em matéria administrativa, tributária ou aduaneira.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01
