@@ -1,3 +1,9 @@
 ###### Artigo 5.º — Entrada em vigor
 
-O presente diploma entra em vigor no dia 1 de janeiro de 2018.
+1 - O presente diploma entra em vigor no dia 1 de janeiro de 2018.
+
+2 - O regime contraordenacional previsto no Decreto-Lei n.º 169/2009, de 31 de julho, não se aplica na Região Autónoma da Madeira até à adaptação da plataforma informática gerida pelo IMT, I. P., que permite a emissão de cartões tacográficos, a implementar no prazo de dois anos a partir da produção de efeitos do presente diploma.
+
+3 - Os equipamentos de controlo analógico ou digital devem ser instalados nos veículos de transporte de passageiros e mercadorias obrigados ao uso de tacógrafo, no prazo previsto no número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 8/2018/M - Diário da República n.º 104/2018, Série I de 2018-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2018-115414263), em vigor a partir de 2018-05-31, produz efeitos a partir de 2018-01-01
