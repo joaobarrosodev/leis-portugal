@@ -1,0 +1,1 @@
+A Secretária de Estado da Segurança Social, Cláudia Sofia de Almeida Gaspar Joaquim, em 27 de outubro de 2016. - O Secretário de Estado da Saúde, Manuel Martins dos Santos Delgado, em 19 de outubro de 2016.
