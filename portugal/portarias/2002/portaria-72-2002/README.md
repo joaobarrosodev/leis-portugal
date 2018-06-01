@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-01-19 | Portaria n.º 72/2002 |
+| 2018-06-01 | leis-portugal (ato por identificar) |
