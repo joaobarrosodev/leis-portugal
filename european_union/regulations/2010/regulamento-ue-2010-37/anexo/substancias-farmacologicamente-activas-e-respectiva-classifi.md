@@ -408,7 +408,18 @@
 | Peixes de barbatana | 1 000 μg/kg | Músculo e pele em proporções naturais |  |  |  |  |
 | Todas as outras espécies destinadas à produção de alimentos | 100 μg/kg 200 μg/kg 2 000 μg/kg 300 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
 | Floroglucinol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Fluazuron | Fluazuron | Bovinos | 200 μg/kg 7 000 μg/kg 500 μg/kg 500 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
+| [▼M74](http://publications.europa.eu/resource/celex/32018R0523) |  |  |  |  |  |  |
+| Fluazuron | Fluazuron | Todos os ruminantes, exceto bovinos e ovinos | 200 μg/kg | Músculo | Não utilizar em animais produtores de leite para consumo humano | Agentes antiparasitários/Agentes (ativos) contra os ectoparasitas |
+| 7 000 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 500 μg/kg | Fígado |  |  |  |  |  |
+| 500 μg/kg | Rim |  |  |  |  |  |
+|  | Bovinos | 200 μg/kg | Músculo | NENHUMA ENTRADA |  |  |
+| 7 000 μg/kg | Tecido adiposo |  |  |  |  |  |
+| 500 μg/kg | Fígado |  |  |  |  |  |
+| 500 μg/kg | Rim |  |  |  |  |  |
+| 200 μg/kg | Leite |  |  |  |  |  |
+|  | Peixes de barbatana | 200 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Flubendazol | Soma de flubendazol e (2-amino-1H-benzimidazol-5-il)-(4-fluorofenil)-metanona | Aves de capoeira, suínos | 50 μg/kg 50 μg/kg 400 μg/kg 300 μg/kg | Músculo Pele e tecido adiposo Fígado Rim | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os endoparasitas |
 | Flubendazol | Aves de capoeira | 400 μg/kg | Ovos |  |  |  |
 | Flumequina | Flumequina | Bovinos, ovinos, caprinos, suínos | 200 μg/kg 300 μg/kg 500 μg/kg 1 500 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
