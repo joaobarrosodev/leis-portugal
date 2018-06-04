@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 37/2018
+
+Cria o 1.º Direito - Programa de Apoio ao Acesso à Habitação
+
+- Identificador: `pt:dre:115440317:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2018-115868810)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2018/decreto-lei-37-2018.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2018-06-04 | Decreto-Lei n.º 37/2018 |

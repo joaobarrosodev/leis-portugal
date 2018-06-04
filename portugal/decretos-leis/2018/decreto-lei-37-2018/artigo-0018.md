@@ -1,0 +1,9 @@
+###### Artigo 18.º — Condições gerais dos financiamentos
+
+1 - Os financiamentos podem ser constituídos por comparticipação, por empréstimo ou por comparticipação e empréstimo e, em qualquer dos casos, têm como limite máximo o valor de referência estabelecido para cada solução habitacional nos termos do presente decreto-lei, sem prejuízo dos limites específicos relativos a cada uma dessas soluções.
+
+2 - O montante total do financiamento à promoção de soluções habitacionais através de aquisição, de aquisição e reabilitação, de reabilitação ou de construção não pode exceder 90 % do valor de referência aplicável ou do valor total das despesas elegíveis, se este for inferior, sem prejuízo do disposto no número seguinte.
+
+3 - Nos casos de financiamento a beneficiários diretos ou de financiamento de soluções habitacionais relativas às situações a que se referem os artigos 10.º, 11.º e 12.º, o montante máximo do financiamento corresponde ao valor total das despesas elegíveis ou ao valor de referência aplicável ao caso, se este for inferior.
+
+> Nota: [Artigo 13.º, Decreto-Lei n.º 81/2020 - Diário da República n.º 193/2020, Série I de 2020-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2020-144454578) O disposto no n.º 4 do artigo 18.º do Decreto-Lei n.º 37/2018, de 4 de junho, na redação introduzida pelo presente decreto-lei, é aplicável aos edifícios e empreendimentos já financiados ao abrigo do 1.º Direito, bem como a obras em curso cujo nível de execução o IHRU, I. P., entenda ainda o justificar.
