@@ -26,11 +26,11 @@
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 54/2007 - Diário da República n.º 50/2007, Série I de 2007-03-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2007-518445)
 
+[Artigo 8.º-A — Criação de equipamento social](artigo-0008-a.md)
+
 [Artigo 7.º — Valor global](artigo-0007.md)
 
 [Artigo 8.º — Situações excepcionais](artigo-0008.md)
-
-[Artigo 8.º-A — Criação de equipamento social](artigo-0008-a.md)
 
 #### Secção III — Entidades financiadoras e beneficiários
 
@@ -50,8 +50,6 @@
 
 [Artigo 12.º — Fins dos financiamentos](artigo-0012.md)
 
-[Artigo 13.º — Preços máximos](artigo-0013.md)
-
 [Artigo 14.º — Do financiamento ao arrendamento](artigo-0014.md)
 
 [Artigo 15.º — Modalidades dos financiamentos](artigo-0015.md)
@@ -59,6 +57,8 @@
 [Artigo 16.º — Condições e limites dos financiamentos](artigo-0016.md)
 
 [Artigo 16.º-A — Valores máximos e limites de financiamento à construção](artigo-0016-a.md)
+
+[Artigo 13.º — Preços máximos](artigo-0013.md)
 
 [Artigo 16.º-B — Limites de financiamento à aquisição e reabilitação](artigo-0016-b.md)
 
