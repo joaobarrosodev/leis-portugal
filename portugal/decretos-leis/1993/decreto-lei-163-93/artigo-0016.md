@@ -4,6 +4,8 @@
 
 2 - Nos casos previstos no número anterior, os créditos do INH gozam de privilégio creditório imobiliário sobre os prédios e fracções autónomas por ele financiados.
 
+> Revogado pelo/a Artigo 85.º do/a [Decreto-Lei n.º 37/2018 - Diário da República n.º 106/2018, Série I de 2018-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2018-115440317), em vigor a partir de 2018-06-05
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 271/2003 - Diário da República n.º 250/2003, Série I-A de 2003-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/271-2003-466834), em vigor a partir de 2003-10-29
 
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 1/2001 - Diário da República n.º 3/2001, Série I-A de 2001-01-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2001-235308), em vigor a partir de 2001-01-09
