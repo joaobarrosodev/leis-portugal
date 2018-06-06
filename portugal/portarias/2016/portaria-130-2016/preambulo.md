@@ -13,5 +13,3 @@ Introduz-se também, no que se refere às sociedades, uma regra aplicável ao pe
 Assim:
 
 Manda o Governo, pelo Secretário de Estado dos Assuntos Fiscais, ao abrigo do disposto no n.º 3 do artigo 68.º-B da Lei Geral Tributária, aprovada pelo Decreto-Lei n.º 398/98, de 17 de dezembro, o seguinte:
-
-> Nota: [Artigo 5.º, Portaria n.º 318/2021 - Diário da República n.º 248/2021, Série I de 2021-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/318-2021-176492359) As pessoas singulares que integraram o cadastro dos grandes contribuintes, antes da entrada em vigor desta portaria, mantêm-se a ser acompanhadas pela UGC, aplicando-se as regras de permanência referidas na última parte do n.º 7 do artigo anterior.

@@ -6,4 +6,6 @@
 
 3 - A relação tem uma vigência de quatro anos podendo, por despacho do diretor-geral da Autoridade Tributária e Aduaneira, ser anualmente acrescida dos contribuintes que passem a preencher os correspondentes requisitos, sem prejuízo do disposto no número anterior.
 
-4 - As pessoas singulares referidas nas alíneas f) a h) do artigo 1.º, quando se verifique o preenchimento de pelo menos um dos critérios ali previstos, são notificadas de que passam a ser acompanhadas pela Unidade dos Grandes Contribuintes, mantendo-se nessa situação durante os quatro anos seguintes ao da notificação e ainda que deixem de preencher o critério que levou ao seu acompanhamento por aquela Unidade.
+4 - As pessoas singulares referidas nas alíneas f) a i) do artigo 1.º, quando se verifique o preenchimento de pelo menos um dos critérios ali previstos, são notificadas de que passam a ser acompanhadas pela Unidade dos Grandes Contribuintes, mantendo-se nessa situação durante os quatro anos seguintes ao da notificação e ainda que deixem de preencher o critério que levou ao seu acompanhamento por aquela Unidade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2016 - Diário da República n.º 125/2016, Série I de 2016-07-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2016-74843510), em vigor a partir de 2016-05-11
