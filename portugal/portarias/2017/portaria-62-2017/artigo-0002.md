@@ -47,3 +47,5 @@ b) (euro) 120,86, em relação ao 2.º escalão de rendimentos;
 c) (euro) 95,08, em relação ao 3.º escalão de rendimentos.
 
 3 - O montante do subsídio de funeral, previsto na alínea d) do artigo 3.º do Decreto-Lei n.º 176/2003, de 2 de agosto, é de (euro) 214,93.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 160/2018 - Diário da República n.º 108/2018, Série I de 2018-06-06](https://diariodarepublica.pt/dr/detalhe/portaria/160-2018-115460875), em vigor a partir de 2018-06-11, produz efeitos a partir de 2018-01-01
