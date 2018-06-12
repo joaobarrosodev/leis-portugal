@@ -16,7 +16,11 @@
 
 8 - Para efeitos do disposto no número anterior, relativamente ao CASNS e ao CCSNS, a Direção-Geral de Saúde (DGS) colabora com a SPMS, E. P. E., realizando auditorias clínicas e de qualidade.
 
-9 - Para a realização do seu objecto, a SPMS, E. P. E., pode ainda constituir ou participar noutras empresas públicas ou sociedades, observados os requisitos previstos na lei aplicável e mediante autorização conjunta dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+9 - No âmbito dos serviços partilhados de conferência de faturas de medicamentos, de meios complementares de diagnóstico e terapêutica e de outras áreas de prestações de saúde, a SPMS, E. P. E., tem por missão assegurar a atividade e a gestão do Centro de Controlo e Monitorização do SNS (CCMSNS).
+
+10 - Para a realização do seu objecto, a SPMS, E. P. E., pode ainda constituir ou participar noutras empresas públicas ou sociedades, observados os requisitos previstos na lei aplicável e mediante autorização conjunta dos membros do Governo responsáveis pelas áreas das finanças e da saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 38/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2018-115487877), em vigor a partir de 2018-06-12, produz efeitos a partir de 2018-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 69/2017 - Diário da República n.º 115/2017, Série I de 2017-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2017-107522251), em vigor a partir de 2017-06-17
 
