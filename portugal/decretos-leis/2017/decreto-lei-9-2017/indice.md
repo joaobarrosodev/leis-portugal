@@ -152,6 +152,8 @@
 
 [Artigo 62.º — Entrada em vigor](artigo-0062.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 4 do artigo 2.º)](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

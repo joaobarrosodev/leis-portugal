@@ -26,7 +26,7 @@ k) «Fabricante», a pessoa singular ou coletiva que fabrica ou manda conceber o
 
 l) «Importador», uma pessoa singular ou coletiva estabelecida na UE que coloca explosivos provenientes de países terceiros no mercado da UE;
 
-m) «Iniciadores de precursão», os objetos constituídos por uma cápsula de metal ou plástica contendo uma pequena quantidade de uma mistura explosiva primária, facilmente inflamada sob o efeito de um choque e que servem de elementos de iniciação nos cartuchos para armas de pequeno calibre e nos acendedores de percussão para as cargas propulsoras;
+m) 'Iniciadores de percussão', os objetos constituídos por uma cápsula de metal ou plástica contendo uma pequena quantidade de uma mistura explosiva primária, facilmente inflamada sob o efeito de um choque e que servem de elementos de iniciação nos cartuchos para armas de pequeno calibre e nos acendedores de percussão para as cargas propulsoras;
 
 n) «Iniciadores e reforçadores», os objetos constituídos por uma carga de explosivo detonante, com ou sem meios de escorvamento, utilizados para reforçar o poder de escorvamento dos detonadores ou do cordão detonante, ou ainda para incrementar a velocidade de detonação de explosivos de desmonte;
 
@@ -34,7 +34,7 @@ o) «Legislação de harmonização da UE», legislação da UE destinada a harm
 
 p) «Mandatário», a pessoa singular ou coletiva estabelecida na UE, mandatada por escrito pelo fabricante para praticar determinados atos em seu nome;
 
-q) «Marcação CE», a marcação através da qual o fabricante indica que um explosivo cumpre os requisitos aplicáveis estabelecidos na legislação de harmonização da UE que prevê a sua aposição «Marcação de forma duradoura», a marcação que se mantenha legível ao longo de todo o ciclo de vida do explosivo, nas condições normais de armazenagem, transporte e utilização;
+q) 'Marcação CE', a marcação através da qual o fabricante indica que um explosivo cumpre os requisitos aplicáveis estabelecidos na legislação de harmonização da União Europeia, que prevê a sua aposição;
 
 r) «Marcação de forma duradoura», a marcação que se mantenha legível ao longo de todo o ciclo de vida do explosivo, nas condições normais de armazenagem, transporte e utilização;
 
@@ -63,3 +63,5 @@ cc) «Tambores e outros recipientes», a embalagem metálica, plástica ou de ca
 dd) «Temporizadores», os objetos explosivos que contenham elementos de interrupção, retardo ou iniciação da cadeia explosiva;
 
 ee) «Transferência», qualquer deslocação física de explosivos no interior do território da UE, exceto as deslocações realizadas no mesmo local.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12

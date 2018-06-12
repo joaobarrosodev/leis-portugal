@@ -8,6 +8,12 @@ a) Explosivos transportados e entregues não embalados ou em autotanques para de
 
 b) Explosivos fabricados no local de emprego e carregados imediatamente após serem produzidos (produção in situ);
 
+c) Mechas;
+
+d) Rastilhos (mechas de mineiro);
+
+e) Iniciadores de percussão.
+
 3 - A identificação única é marcada ou firmemente aposta no explosivo de forma duradoura e claramente legível, considerando-se marcação de forma duradoura aquela que se mantenha legível ao longo de todo o ciclo de vida do explosivo, nas condições normais de armazenamento, transporte e utilização.
 
 4 - Quando um explosivo for sujeito a processos de fabrico subsequentes, os fabricantes são obrigados a marcar o explosivo com uma identificação única nova, sempre que a identificação única original já não esteja marcada em conformidade com o disposto no número anterior.
@@ -15,3 +21,5 @@ b) Explosivos fabricados no local de emprego e carregados imediatamente após se
 5 - A marcação prevista no n.º 1 não é aplicável nos casos em que o explosivo seja fabricado para exportação e esteja marcado com uma identificação, conforme os requisitos do país de importação e que permita a rastreabilidade do explosivo, devendo para o efeito ser apresentada certidão emitida pelo país de importação que ateste a conformidade dessa marcação.
 
 6 - Os distribuidores que reacondicionem explosivos devem certificar-se de que a identificação única é aposta no explosivo e na unidade de acondicionamento mais pequena.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12
