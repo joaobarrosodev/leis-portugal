@@ -64,12 +64,14 @@
 
 [Artigo 22.º — Sanções acessórias](artigo-0022.md)
 
-[Artigo 23.º — Instrução, aplicação e destino da receita das coimas](artigo-0023.md)
+[Artigo 23.º — Fiscalização, instrução, aplicação e destino da receita das coimas](artigo-0023.md)
 
 [Artigo 24.º — Regiões Autónomas](artigo-0024.md)
 
 [Artigo 25.º — Normas regulamentares](artigo-0025.md)
 
 [Artigo 26.º — Norma revogatória](artigo-0026.md)
+
+[Anexo](anexo/anexo.md)
 
 [Assinatura](anexo/assinatura.md)
