@@ -16,4 +16,6 @@ Lista de espécies que devem obedecer aos princípios diretores da União Intern
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12, produz efeitos a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2017 - Diário da República n.º 175/2017, Série I de 2017-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2017-108125021), em vigor a partir de 2017-09-12
