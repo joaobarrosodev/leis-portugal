@@ -30,7 +30,7 @@ l) Prosseguir as atribuições conferidas por lei em matéria de terapêuticas n
 
 m) Prosseguir as atribuições conferidas por lei em matéria de prestação de cuidados de saúde transfronteiriços;
 
-n) Assegurar e gerir, diretamente ou por intermédio de entidade contratada para o efeito, um centro de conferência de faturas do SNS, de medicamentos, de meios complementares de diagnóstico e terapêutica, e de outras áreas de prestações de saúde;
+n) [Revogada.]
 
 o) Assegurar a harmonização em matéria de tabelas e nomenclaturas do Serviço Nacional de Saúde com os subsistemas públicos de saúde;
 
@@ -49,6 +49,8 @@ q) Assegurar o Inventário Nacional dos Profissionais de Saúde.
 7 - No âmbito das suas atribuições, a ACSS, I. P., pode emitir instruções genéricas que vinculam os organismos e serviços do Ministério da Saúde, os serviços e estabelecimentos do SNS, bem como as entidades que integram funcionalmente o SNS, designadamente os estabelecimentos com gestão privada e as entidades com convenção com o SNS.
 
 8 - As entidades integradas no SNS, independentemente da natureza jurídica, incluindo as entidades com contrato ou convenção no âmbito do SNS devem prestar à ACSS, I. P., toda a informação indispensável à prossecução das suas atribuições, nomeadamente a necessária à coordenação, monitorização e controlo das actividades do SNS.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 38/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2018-115487877), em vigor a partir de 2018-06-12.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 206/2015 - Diário da República n.º 186/2015, Série I de 2015-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/206-2015-70361623), em vigor a partir de 2015-09-24
 
