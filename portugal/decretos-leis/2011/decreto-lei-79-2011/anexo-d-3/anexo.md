@@ -29,3 +29,5 @@ i) A aquisição de um conhecimento aprofundado da preparação e utilização d
 2 - Prestar ajuda activa na identificação de focos de doença de Newcastle nos Estados membros, através do estudo dos isolados de vírus que lhe sejam enviados para confirmação do diagnóstico, caracterização e estudos epizootiológicos.
 
 3 - Facilitar a formação ou reciclagem dos peritos em diagnóstico de laboratório, para harmonização das técnicas de diagnóstico em toda a Comunidade.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12

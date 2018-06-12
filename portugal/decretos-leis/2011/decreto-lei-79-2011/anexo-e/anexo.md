@@ -21,3 +21,5 @@ Os planos de emergência devem prever pelo menos:
 9 - Precisões sobre a quantidade de vacina contra a doença de Newcastle considerada necessária em caso de recurso à vacinação de emergência;
 
 10 - Disposições regulamentares necessárias à execução dos planos de emergência.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12
