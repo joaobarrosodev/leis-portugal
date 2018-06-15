@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-06-06 | leis-portugal (ato por identificar) |
+| 2018-06-15 | Lei n.º 25/2018 |

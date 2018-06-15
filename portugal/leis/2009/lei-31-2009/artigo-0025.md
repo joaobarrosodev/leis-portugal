@@ -12,4 +12,12 @@
 
 6 - As pessoas mencionadas no número anterior ficam sujeitas às obrigações previstas na presente lei que sejam compatíveis com a função que desempenham, devendo comprovar no prazo de três meses contados da entrada em vigor da portaria prevista no artigo 24.º a contratação de seguro de responsabilidade civil adequado.
 
+7 - Os titulares de licenciatura em engenharia civil referidos no anexo vi da Diretiva 2005/36/CE, do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa ao reconhecimento das qualificações profissionais, alterada pela Diretiva 2013/55/UE, de 20 de novembro de 2013, com formação iniciada nos anos letivos aí referidos, e que comprovem que, no âmbito das disposições do Decreto n.º 73/73, de 28 de fevereiro, tenham subscrito, entre 1 de novembro de 2009 e 1 de novembro de 2017, projeto de arquitetura que tenha merecido aprovação municipal, podem elaborar os projetos especificamente previstos no referido Decreto, nas condições nele estabelecidas e no respeito pelo regime legal em vigor para a atividade, ficando, no entanto, sujeitos ao cumprimento dos deveres consagrados na presente lei e, quando aplicável, à sua comprovação perante as entidades administrativas competentes.
+
+8 - Os titulares das licenciaturas em engenharia civil referidos no número anterior devem registar-se junto do IMPIC, I. P., que é responsável pela emissão de título para o exercício da atividade, fazendo prova de que reúnem as condições referidas na presente lei.
+
+9 - Os agentes técnicos de arquitetura e engenharia podem assumir as funções de direção de obra e direção de fiscalização de obra em obras de classe 4 ou inferior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2018 - Diário da República n.º 113/2018, Série I de 2018-06-14](https://diariodarepublica.pt/dr/detalhe/lei/25-2018-115501070), em vigor a partir de 2018-06-15
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 40/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/lei/40-2015-67356985), em vigor a partir de 2015-06-06

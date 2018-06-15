@@ -54,4 +54,6 @@ b) As obras sejam realizadas em imóveis classificados, em vias de classificaç�
 
 6 - O disposto nos pontos anteriores não prejudica o exercício das atividades em causa por profissionais em livre prestação de serviços, nos termos da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio, e dos estatutos dos profissionais em causa.
 
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 25/2018 - Diário da República n.º 113/2018, Série I de 2018-06-14](https://diariodarepublica.pt/dr/detalhe/lei/25-2018-115501070), em vigor a partir de 2018-06-15
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 40/2015 - Diário da República n.º 105/2015, Série I de 2015-06-01](https://diariodarepublica.pt/dr/detalhe/lei/40-2015-67356985), em vigor a partir de 2015-06-06
