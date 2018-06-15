@@ -1,6 +1,4 @@
-###### Artigo 42.º
-
-Competência para instrução dos processos de contraordenação e aplicação de sanções e medidas cautelares
+###### Artigo 42.º — Competência para instrução dos processos de contraordenação e aplicação de sanções e medidas cautelares
 
 1 - A instrução dos processos de contraordenação é da competência dos serviços do IMPIC, I. P.
 

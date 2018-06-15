@@ -1,6 +1,4 @@
-## Anexo III
-
-Número mínimo de pessoal técnico na área da produção e da segurança de empreiteiros de obras públicas
+## Anexo III — Número mínimo de pessoal técnico na área da produção e da segurança de empreiteiros de obras públicas
 
 (a que se refere o n.º 2 do artigo 10.º)
 

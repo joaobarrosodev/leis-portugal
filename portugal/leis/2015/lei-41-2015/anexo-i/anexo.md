@@ -1,6 +1,4 @@
-## Anexo I
-
-Descrição das categorias e subcategorias de obras e trabalhos e respetivas qualificações profissionais mínimas exigidas para a execução de empreitadas de obras públicas
+## Anexo I — Descrição das categorias e subcategorias de obras e trabalhos e respetivas qualificações profissionais mínimas exigidas para a execução de empreitadas de obras públicas
 
 (a que se refere o n.º 2 do artigo 6.º)
 
@@ -31,3 +29,5 @@ g) Nos casos em que a alínea a) não se aplique, através do reconhecimento de 
 h) Através de declaração prévia nos termos do artigo 5.º da Lei n.º 9/2009, de 4 de março, alterada pelas Leis n.os 41/2012, de 28 de agosto, e 25/2014, de 2 de maio, tratando-se de profissionais em livre prestação de serviços em território nacional que não estejam abrangidos pelas alíneas a) e g) do presente número, apresentada perante a autoridade sectorialmente competente para o controlo da profissão em causa, nos termos da legislação aplicável, ou, caso tal autoridade não esteja designada, pelo IMPIC, I. P.
 
 4 - Os certificados de aptidão profissional emitidos em momento anterior à entrada em vigor do Decreto-Lei n.º 92/2011, de 27 de julho, e válidos a essa data consideram-se emitidos sem dependência de qualquer período de validade, não carecendo de ser objeto de renovação nem de ser substituídos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 25/2018 - Diário da República n.º 113/2018, Série I de 2018-06-14](https://diariodarepublica.pt/dr/detalhe/lei/25-2018-115501070), em vigor a partir de 2018-06-15

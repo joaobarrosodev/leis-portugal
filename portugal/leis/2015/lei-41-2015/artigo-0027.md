@@ -1,6 +1,4 @@
-###### Artigo 27.º
-
-Habilitação de prestadores estabelecidos noutros Estados para execução de empreitadas de obras particulares
+###### Artigo 27.º — Habilitação de prestadores estabelecidos noutros Estados para execução de empreitadas de obras particulares
 
 1 - O ingresso na atividade de empreiteiro de obras particulares por empresa que se pretenda estabelecer em território nacional através do reconhecimento de autorizações legalmente detidas noutro Estado do Espaço Económico Europeu onde estejam estabelecidas, nos termos do n.º 2 do artigo 45.º, ou enquanto empresa nacional de Estado signatário do Acordo Geral sobre Comércio de Serviços da Organização Mundial do Comércio depende do preenchimento cumulativo dos seguintes requisitos:
 

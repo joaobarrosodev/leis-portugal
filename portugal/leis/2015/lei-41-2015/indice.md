@@ -46,7 +46,7 @@
 
 [Artigo 17.º — Deveres no exercício da atividade](artigo-0017.md)
 
-[Artigo 18.º](artigo-0018.md)
+[Artigo 18.º — Deveres das empresas de construção perante o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P.](artigo-0018.md)
 
 [Artigo 19.º — Consórcios e agrupamentos de empresas](artigo-0019.md)
 
@@ -76,7 +76,7 @@
 
 #### Secção II — Exercício da atividade de empreiteiro de obras particulares por prestadores estabelecidos noutros Estados
 
-[Artigo 27.º](artigo-0027.md)
+[Artigo 27.º — Habilitação de prestadores estabelecidos noutros Estados para execução de empreitadas de obras particulares](artigo-0027.md)
 
 [Artigo 28.º — Livre prestação de serviços de construção de obras particulares](artigo-0028.md)
 
@@ -88,7 +88,7 @@
 
 ### Capítulo V — Fiscalização e sanções
 
-[Artigo 31.º](artigo-0031.md)
+[Artigo 31.º — Competências de inspeção e fiscalização do Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P.](artigo-0031.md)
 
 [Artigo 32.º — Responsabilidade pelas infrações](artigo-0032.md)
 
@@ -110,7 +110,7 @@
 
 [Artigo 41.º — Determinação da sanção aplicável](artigo-0041.md)
 
-[Artigo 42.º](artigo-0042.md)
+[Artigo 42.º — Competência para instrução dos processos de contraordenação e aplicação de sanções e medidas cautelares](artigo-0042.md)
 
 [Artigo 43.º — Cobrança coerciva de coimas](artigo-0043.md)
 
@@ -140,8 +140,10 @@
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
 
-[Anexo I](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — Descrição das categorias e subcategorias de obras e trabalhos e respetivas qualificações profissionais mínimas exigidas para a execução de empreitadas de obras públicas](anexo-i/anexo.md)
 
 [Anexo II — Subcategorias de trabalhos enquadráveis nos certificados de empreiteiro de obras públicas](anexo-ii/anexo.md)
 
-[Anexo III](anexo-iii/anexo.md)
+[Anexo III — Número mínimo de pessoal técnico na área da produção e da segurança de empreiteiros de obras públicas](anexo-iii/anexo.md)

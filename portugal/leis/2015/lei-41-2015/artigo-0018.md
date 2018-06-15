@@ -1,6 +1,4 @@
-###### Artigo 18.º
-
-Deveres das empresas de construção perante o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P.
+###### Artigo 18.º — Deveres das empresas de construção perante o Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P.
 
 1 - As empresas de construção estabelecidas em território nacional são obrigadas a comunicar ao IMPIC, I. P., as seguintes ocorrências, no prazo de 15 dias a contar da respetiva verificação:
 
