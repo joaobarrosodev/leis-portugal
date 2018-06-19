@@ -1,0 +1,7 @@
+###### Artigo 17.º — Revisão
+
+1. A aplicação presente regulamento será continuamente objeto de análise tendo em conta, nomeadamente, a evolução da situação a nível internacional e os esforços envidados para atingir os objetivos de longo prazo do Acordo de Paris.
+
+Com base nas conclusões do relatório preparado nos termos do artigo 14.º, n.º 3, e nos resultados da avaliação efetuada nos termos do artigo 13.º, n.º 2, alínea b), a Comissão apresenta, se for caso disso, propostas para garantir que a integridade do objetivo global da União de redução das emissões de gases com efeito de estufa até 2030 e a sua contribuição para os objetivos do Acordo de Paris são respeitadas.
+
+2. A Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho, no prazo de seis meses após cada balanço mundial acordado nos termos do artigo 14.º do Acordo de Paris, sobre a aplicação do presente regulamento, que inclua, sempre que oportuno, uma avaliação dos impactos das flexibilidades a que se refere o artigo 11.º e sobre a contribuição do presente regulamento para o objetivo global da União de redução das emissões de gases com efeito de estufa até 2030 bem como a sua contribuição para os objetivos do Acordo de Paris, em especial no que se refere à necessidade de políticas e medidas suplementares da União, incluindo um quadro pós-2030, tendo em vista alcançar o necessário aumento das reduções e remoções dos gases com efeito de estufa na União, e apresentará propostas, se for caso disso.
