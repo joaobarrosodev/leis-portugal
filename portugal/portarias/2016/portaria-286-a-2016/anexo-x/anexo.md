@@ -37,3 +37,5 @@ Medida 5, «Repovoamento do efetivo apícola - Distribuição de rainhas autóct
 Medida 6, «Investigação e desenvolvimento - Apoio a projetos de investigação aplicada»
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 174/2018 - Diário da República n.º 115/2018, Série I de 2018-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/174-2018-115524265), em vigor a partir de 2018-06-19

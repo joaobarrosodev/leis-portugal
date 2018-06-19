@@ -1,15 +1,13 @@
-###### Artigo 66.º — Despesas elegíveis e não elegíveis
+###### Artigo 66.º — Ações elegíveis
 
-1 - São elegíveis as seguintes despesas, executadas e pagas por qualquer dos parceiros referidos no artigo 64.º:
+1 - São elegíveis as atividades de investigação científica a desenvolver pelos parceiros no âmbito da execução de projetos de investigação aplicada, nas seguintes temáticas:
 
-a) Atividades de investigação científica a desenvolver no âmbito da execução de projetos de investigação aplicada, nas seguintes temáticas:
+a) Sanidade apícola;
 
-i) Sanidade apícola;
+b) Maneio e tecnologia na produção e processamento dos produtos apícolas;
 
-ii) Maneio e tecnologia na produção e processamento dos produtos apícolas;
+c) Promoção e valorização da qualidade e segurança alimentar dos produtos apícolas.
 
-iii) Promoção e valorização da qualidade e segurança alimentar dos produtos apícolas;
+2 - São ainda elegíveis as atividades de divulgação e de disseminação dos resultados dos projetos de investigação aplicada, executadas quer pelos beneficiários, quer por qualquer dos parceiros.
 
-b) Atividades de divulgação e de disseminação dos resultados dos projetos de investigação aplicada.
-
-2 - Não são elegíveis as despesas com a aquisição de equipamento ou com pessoal afeto aos beneficiários, designadamente remunerações ou partes de remunerações e respetivos encargos associados.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 174/2018 - Diário da República n.º 115/2018, Série I de 2018-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/174-2018-115524265), em vigor a partir de 2018-06-19

@@ -18,7 +18,7 @@ g) Efetuar, no mínimo uma vez por ano apícola, visitas aos estabelecimentos de
 
 h) Acompanhar os estabelecimentos de extração e de processamento de mel dos apicultores associados inscritos na candidatura, existentes ou a criar nas organizações de produtores, com a implementação de boas práticas de higiene e do sistema HACCP (Hazard Analysis and Critical Control Point);
 
-i) Apresentar ao IFAP, I. P., nos modelos por ele definidos e divulgados no respetivo sítio da Internet, em www.ifap.pt, relatórios trimestrais contendo a descrição e quantificação das atividades desenvolvidas, bem como a justificação dos desvios verificados relativamente às atividades previstas na candidatura.
+i) Apresentar ao IFAP, I. P., no modelo por ele definido e divulgado no respetivo sítio da internet, em ifap.pt, um relatório anual de atividades, contendo a descrição e quantificação das atividades desenvolvidas, bem como a justificação dos desvios verificados relativamente às atividades previstas nas candidaturas, juntamente com o último pedido de pagamento.
 
 2 - Os beneficiários da medida prevista na presente secção que sejam uniões ou federações de apicultores, sem prejuízo das obrigações previstas no artigo 6.º, são obrigados a:
 
@@ -29,3 +29,5 @@ b) Assegurar a realização, no mínimo, de duas ações de formação e de divu
 c) Apresentar ao IFAP, I. P., um relatório anual de atividades, por entidade, que inclua todas as medidas previstas na candidatura, juntamente com o último pedido de pagamento;
 
 d) Apresentar anualmente ao IFAP, I. P., relatório de avaliação do ano apícola anterior e propostas de melhoria para o ano apícola seguinte.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 174/2018 - Diário da República n.º 115/2018, Série I de 2018-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/174-2018-115524265), em vigor a partir de 2018-06-19

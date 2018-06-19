@@ -1,9 +1,11 @@
-###### Artigo 27.º — Forma, montante e níveis da ajuda
+###### Artigo 27.º — Forma, níveis e limites da ajuda
 
 1 - A ajuda à medida prevista na presente secção assume a forma de subvenção não reembolsável.
 
-2 - Os níveis e limites da ajuda são os seguintes:
+2 - O nível da ajuda é de 70 % do montante total das despesas elegíveis e executadas previstas no artigo 24.º, sem prejuízo do disposto nos números seguintes.
 
-a) No caso das despesas elegíveis referidas nas alíneas a) a e) do artigo 24.º, o nível da ajuda é de 70 % da despesa executada anualmente, até ao limite máximo de 40.000 euros por ano;
+3 - As despesas previstas na alínea f) do artigo 24.º estão limitadas a 4 % do montante total das despesas elegíveis e executadas previstas nas alíneas a) a e) do mesmo artigo.
 
-b) No caso da despesa elegível referida na alínea f) do artigo 24.º, o nível da ajuda é de 4 % da despesa executada anualmente.
+4 - O limite máximo da ajuda é de quarenta mil euros por ano.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 174/2018 - Diário da República n.º 115/2018, Série I de 2018-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/174-2018-115524265), em vigor a partir de 2018-06-19

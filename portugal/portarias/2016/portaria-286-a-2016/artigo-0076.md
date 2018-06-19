@@ -1,6 +1,6 @@
 ###### Artigo 76.º — Alteração das candidaturas
 
-1 - Podem ser apresentadas alterações às candidaturas anuais já aprovadas, até 20 de junho do ano apícola em curso, desde que, cumulativamente:
+1 - Podem ser apresentadas alterações às candidaturas anuais já aprovadas, até 20 de maio do ano apícola em curso desde que, cumulativamente:
 
 a) Sejam apresentadas antes de qualquer notificação no âmbito do controlo da medida em causa;
 
@@ -15,3 +15,5 @@ c) Não impliquem um aumento da ajuda aprovada.
 a) As alterações incidam sobre os anos apícolas seguintes;
 
 b) Não impliquem um aumento do montante da ajuda aprovado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 174/2018 - Diário da República n.º 115/2018, Série I de 2018-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/174-2018-115524265), em vigor a partir de 2018-06-19
