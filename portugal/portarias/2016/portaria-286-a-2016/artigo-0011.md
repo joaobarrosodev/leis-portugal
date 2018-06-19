@@ -14,7 +14,7 @@ a) EGZC que revistam a forma de OP reconhecidas para o setor do mel;
 
 b) EGZC que revistam a forma de associação ou cooperativa;
 
-c) OP reconhecidas para o setor do mel, no que respeita à prioridade prevista na alínea c) do número anterior;
+c) OP reconhecidas para o setor do mel;
 
 d) Associações e cooperativas;
 
@@ -27,3 +27,5 @@ a) Maior índice de cobertura, calculado através da fórmula prevista no anexo 
 b) Maior número de colmeias dos associados inscritos na candidatura;
 
 c) Maior número de apicultores associados inscritos na candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 152/2017 - Diário da República n.º 85/2017, Série I de 2017-05-03](https://diariodarepublica.pt/dr/detalhe/portaria/152-2017-106960763), em vigor a partir de 2016-11-10

@@ -64,7 +64,7 @@
 
 [Artigo 26.º — Obrigações específicas dos beneficiários](artigo-0026.md)
 
-[Artigo 27.º — Forma, montante e níveis da ajuda](artigo-0027.md)
+[Artigo 27.º — Forma, níveis e limites da ajuda](artigo-0027.md)
 
 ### Capítulo III — Medida 2, «Luta contra a varroose - Luta integrada contra a varroose»
 
@@ -156,7 +156,7 @@
 
 [Artigo 65.º — Condições de acesso](artigo-0065.md)
 
-[Artigo 66.º — Despesas elegíveis e não elegíveis](artigo-0066.md)
+[Artigo 66.º — Ações elegíveis](artigo-0066.md)
 
 [Artigo 67.º — Critérios de seleção das candidaturas](artigo-0067.md)
 
@@ -211,6 +211,8 @@
 [Artigo 87.º — Regime subsidiário](artigo-0087.md)
 
 [Artigo 88.º — Entrada em vigor](artigo-0088.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Critério de desempate «Maior índice de cobertura»](anexo-i/anexo.md)
 
