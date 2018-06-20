@@ -50,6 +50,8 @@ e) Obras estrangeiras produzidas total ou parcialmente em Portugal, mediante rec
 
 14 - Os procedimentos de requerimento e reconhecimento do direito ao incentivo, de restituição do crédito remanescente, bem como os critérios de admissão dos projetos e de majoração da taxa de dedução são regulamentados por portaria dos membros do Governo responsáveis pelas áreas das finanças e da cultura.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 45/2018 - Diário da República n.º 116/2018, Série I de 2018-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2018-115536002), em vigor a partir de 2018-06-20
+
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 22/2017 - Diário da República n.º 38/2017, Série I de 2017-02-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2017-106509196), em vigor a partir de 2017-02-23
