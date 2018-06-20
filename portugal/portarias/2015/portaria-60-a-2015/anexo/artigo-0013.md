@@ -6,7 +6,7 @@ a) Bolsas de profissionalização, de montante mensal equivalente a 10 % do Inde
 
 b) Bolsas para material de estudo, fixadas em função do grau de carência económica do formando, correspondente ao valor atribuído pelas respetivas medidas e escalões previstos no âmbito da ação social escolar da responsabilidade do Ministério da Educação e Ciência, a atribuir a jovens que frequentem ações de qualificação inicial de dupla certificação;
 
-c) Bolsas de formação atribuídas a pessoas desempregadas com idade igual ou superior a 23 anos, não se aplicando este limite de idades a jovens que reconhecidamente não estejam em educação, formação ou no emprego (jovens NEET) e que não sejam beneficiários da bolsa prevista na alínea a), bem como no caso de pessoas que se encontrem em risco de exclusão social ou com deficiências ou incapacidades, não podendo em regra o valor máximo mensal elegível dessa bolsa ultrapassar o valor de 35 % do IAS, sendo que este valor pode ascender a 50 % do IAS, quando forem destinatários pessoas com deficiências ou incapacidades;
+c) Bolsas de formação atribuídas a pessoas desempregadas, ou em risco de desemprego, nos termos definidos em diploma próprio, com idade igual ou superior a 23 anos, não se aplicando este limite de idades a jovens que reconhecidamente não estejam em educação, formação ou no emprego (jovens NEET) e que não sejam beneficiários da bolsa prevista na alínea a), bem como no caso de pessoas que se encontrem em risco de exclusão social ou com deficiências ou incapacidades, não podendo em regra o valor máximo mensal elegível dessa bolsa ultrapassar o valor de 50 % do IAS, sendo que este valor pode ascender a 65 % do IAS, quando forem destinatários pessoas com deficiências ou incapacidades;
 
 d) Despesas com prestações sociais dos formandos desempregados, nomeadamente subsídio de desemprego, subsídio social de desemprego e rendimento social de inserção quando estes frequentem cursos de educação e formação de adultos, formações modulares certificadas e formações para a inclusão, a tempo inteiro ou com uma duração a fixar na regulamentação específica, quando estas ofertas sejam promovidas pelos centros de formação do Instituto do Emprego e Formação Profissional, I. P. (IEFP, I. P.), não cumulativos com a atribuição de bolsa de formação prevista na alínea anterior;
 
@@ -65,6 +65,8 @@ Nhf = número mensal de horas de formação frequentadas pelo formando.
 10 - O somatório dos apoios previstos nas alíneas g) e i) do n.º 1 não pode ultrapassar o valor de 75 % do IAS.
 
 11 - O somatório dos apoios previstos nas alíneas g) e i) do n.º 1 com os previstos nos n.os 3 e 4, não pode ultrapassar o valor de 100 % do IAS.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 175/2018 - Diário da República n.º 116/2018, Série I de 2018-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/175-2018-115536009), em vigor a partir de 2018-06-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 19/2018 - Diário da República n.º 12/2018, Série I de 2018-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/19-2018-114538725), em vigor a partir de 2018-01-18
 

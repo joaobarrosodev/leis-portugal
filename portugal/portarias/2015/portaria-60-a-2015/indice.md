@@ -46,6 +46,8 @@
 
 [Artigo 20.º — Contribuição pública nacional](anexo/artigo-0020.md)
 
+[Artigo 20.º-A — Fixação de condições diversas e montantes distintos](anexo/artigo-0020-a.md)
+
 [Artigo 21.º — Processos em curso](anexo/artigo-0021.md)
 
 [Artigo 22.º — Produção de efeitos](anexo/artigo-0022.md)
