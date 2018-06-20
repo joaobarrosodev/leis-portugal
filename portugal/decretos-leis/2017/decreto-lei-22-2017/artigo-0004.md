@@ -1,8 +1,8 @@
 ###### Artigo 4.º — Aditamento ao Estatuto dos Benefícios Fiscais
 
-É aditado o artigo 59.º-E ao EBF, com a seguinte redação:
+É aditado o artigo 59.º-F ao EBF, com a seguinte redação:
 
-«Artigo 59.º-E
+«Artigo 59.º-F
 
 Incentivo fiscal à produção cinematográfica
 
@@ -53,3 +53,7 @@ e) Obras estrangeiras produzidas total ou parcialmente em Portugal, mediante rec
 13 - O presente incentivo é cumulável com outros apoios estatais, até aos limites da taxa de intensidade de auxílio estabelecidos no Regulamento (UE) n.º 651/2014 da Comissão, de 16 de junho de 2014, não podendo, em qualquer caso, haver duplo financiamento de uma mesma rubrica.
 
 14 - Os procedimentos de requerimento e reconhecimento do direito ao incentivo, de restituição do crédito remanescente, bem como os critérios de admissão dos projetos e de majoração da taxa de dedução são regulamentados por portaria dos membros do Governo responsáveis pelas áreas das finanças e da cultura.»
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 45/2018 - Diário da República n.º 116/2018, Série I de 2018-06-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2018-115536002), em vigor a partir de 2018-06-20
+
+> Retificado pelo/a [Declaração de Retificação n.º 13/2017 - Diário da República n.º 74/2017, Série I de 2017-04-13](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/13-2017-106874645), em vigor a partir de 2017-02-23
