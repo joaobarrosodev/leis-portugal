@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-11-11 | Portaria n.º 1451/2002 |
+| 2018-06-21 | leis-portugal (ato por identificar) |
