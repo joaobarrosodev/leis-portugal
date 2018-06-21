@@ -14,36 +14,36 @@ e) Elaborar as propostas de regulamentos que se revelem necessários ao funciona
 
 f) Praticar todos os demais atos necessários à sua correta administração e desenvolvimento;
 
-g) Manter em ordem a documentação e contabilidade do Fundo, por forma a assegurar o registo de todas as operações realizadas e a identificar claramente a sua estrutura patrimonial e de funcionamento;
+g) Utilizar os saldos do Fundo, os quais transitam automaticamente para o ano económico subsequente, desde que respeitantes a saldos de receitas de fundos europeus e destinados a aplicar em ativos financeiros;
 
-h) Acompanhar e elaborar relatórios periódicos relativos à evolução da situação económica e financeira das empresas em que o Fundo detenha aplicações e assegurar o acompanhamento da execução de projetos que o Fundo haja apoiado;
+h) Autorizar as despesas, independentemente do valor, a assumir pelo Fundo na celebração de contratos exclusivamente financiados por fundos europeus e as despesas relativas à parte financiada por fundos europeus de contratos cofinanciados;
 
-i) Prestar ao conselho geral e aos participantes todas as informações sobre a execução da estratégia de investimentos, as operações realizadas e a realizar, as empresas participadas pelo Fundo, bem como sobre a evolução das contas do Fundo;
+i) Autorizar a assunção de encargos plurianuais com ativos financeiros desde que exclusivamente financiados por fundos europeus e na parte financiada por fundos europeus no caso de encargos cofinanciados;
 
-j) Calcular com periodicidade trimestral o valor do Fundo, discriminando a composição da carteira de operações;
+j) Manter em ordem a documentação e contabilidade do Fundo, por forma a assegurar o registo de todas as operações realizadas e a identificar claramente a sua estrutura patrimonial e de funcionamento;
 
-k) Fornecer às autoridades competentes todas as informações obrigatórias ou as que pelas mesmas sejam solicitadas;
+k) Acompanhar e elaborar relatórios periódicos relativos à evolução da situação económica e financeira das empresas em que o Fundo detenha aplicações e assegurar o acompanhamento da execução de projetos que o Fundo haja apoiado;
 
-l) Estabelecer protocolos com outras entidades ou instituições públicas, independentemente da forma que as mesmas assumam, tendo em vista a contratação dos seus serviços no apoio ao Fundo, dentro da respetiva área de especialidade;
+l) Prestar ao conselho geral e aos participantes todas as informações sobre a execução da estratégia de investimentos, as operações realizadas e a realizar, as empresas participadas pelo Fundo, bem como sobre a evolução das contas do Fundo;
 
-m) Elaborar os relatórios e contas da atividade do Fundo;
+m) Calcular com periodicidade trimestral o valor do Fundo, discriminando a composição da carteira de operações;
 
-n) Remeter à Inspeção-Geral de Finanças, até 31 de maio de cada ano, os relatórios e contas da atividade do Fundo relativos ao exercício anterior, acompanhados do relatório do revisor oficial de contas;
+n) Estabelecer protocolos com outras entidades ou instituições públicas, independentemente da forma que as mesmas assumam, tendo em vista a contratação dos seus serviços no apoio ao Fundo, dentro da respetiva área de especialidade;
 
-o) Submeter ao conselho geral, até 30 de junho de cada ano, os relatórios e contas da atividade do Fundo relativos ao exercício anterior, acompanhados do parecer da Inspeção-Geral de Finanças e do relatório do revisor oficial de contas;
+o) Elaborar os relatórios e contas da atividade do Fundo;
 
-p) Apresentar aos membros do Governo responsáveis pelas áreas das finanças, do desenvolvimento e coesão e da economia os relatórios e contas aprovados em conselho geral, no prazo máximo de 30 dias a contar da data da sua aprovação;
+p) Remeter à Inspeção-Geral de Finanças, até 31 de maio de cada ano, os relatórios e contas da atividade do Fundo relativos ao exercício anterior, acompanhados do relatório do revisor oficial de contas;
 
-q) Convocar as reuniões do comité de investimento e elaborar as respetivas atas, bem como prestar aos seus membros o apoio técnico de que estes possam necessitar para o exercício das respetivas funções;
+q) Submeter ao conselho geral, até 30 de junho de cada ano, os relatórios e contas da atividade do Fundo relativos ao exercício anterior, acompanhados do parecer da Inspeção-Geral de Finanças e do relatório do revisor oficial de contas;
 
-r) Assegurar mecanismos de publicitação da sua intervenção, bem como a divulgação e promoção dos instrumentos financeiros e dos apoios financiados pelos FEEI, que permitam que as empresas direta ou indiretamente apoiadas e o público em geral conheçam a origem do respetivo financiamento;
+r) Apresentar aos membros do Governo responsáveis pelas áreas das finanças, do desenvolvimento e coesão e da economia os relatórios e contas aprovados em conselho geral, no prazo máximo de 30 dias a contar da data da sua aprovação;
 
-s) Colaborar com as autoridades de gestão dos programas operacionais financiadores e demais financiadores em todas as atividades de avaliação dos recursos que lhe estão afetos;
+s) Convocar as reuniões do comité de investimento e elaborar as respetivas atas, bem como prestar aos seus membros o apoio técnico de que estes possam necessitar para o exercício das respetivas funções;
 
-t) Assegurar o cumprimento das obrigações de reporte de informação necessário ao acompanhamento da execução física, financeira e contabilística das operações apoiadas, exigindo às empresas a assunção e cumprimento das respetivas obrigações nesse domínio;
+t) Assegurar mecanismos de publicitação da sua intervenção, bem como a divulgação e promoção dos instrumentos financeiros e dos apoios financiados pelos FEEI, que permitam que as empresas direta ou indiretamente apoiadas e o público em geral conheçam a origem do respetivo financiamento;
 
-u) No âmbito do processo de acompanhamento referido na alínea anterior deve ser organizado um dossier com todos os documentos suscetíveis de comprovar as informações, declarações prestadas, bem como todos os documentos comprovativos da realização das aplicações efetuadas, que deverá ser consultável a qualquer momento pelos organismos intervenientes no financiamento do Fundo, e que deve ser mantido até três anos após a data de encerramento dos respetivos programas operacionais financiadores e;
-
-v) Garantir, para efeitos de acompanhamento, monitorização, controlo e avaliação, a existência de um sistema de informação que permita, aos financiadores e participantes do Fundo, conhecer todas as aplicações de capital e quase capital nas empresas beneficiárias, bem como recolher informação sobre indicadores, resultados e metas, assegurando o respeito pelas questões de sigilo e segregação de funções na gestão do Fundo; o sistema de informação deverá ainda disponibilizar informação sobre as aplicações sectoriais e regionais por prioridade de investimento e níveis de emprego.
+u) Colaborar com as autoridades de gestão dos programas operacionais financiadores e demais financiadores em todas as atividades de avaliação dos recursos que lhe estão afetos;
 
 2 - A entidade gestora pode subcontratar a prestação de serviços de natureza técnica para o cumprimento das suas competências, mediante autorização do conselho geral.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 46/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2018-115552672), em vigor a partir de 2018-06-21

@@ -39,3 +39,5 @@
 [Artigo 18.º — Aplicação de resultados](artigo-0018.md)
 
 [Artigo 19.º — Extinção](artigo-0019.md)
+
+[Assinatura](assinatura.md)
