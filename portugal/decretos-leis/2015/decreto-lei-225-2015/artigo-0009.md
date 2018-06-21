@@ -18,24 +18,32 @@ f) Aprovar as operações que se enquadrem nos objetivos do FC&QC e que não sej
 
 g) Preparar a proposta de decisão e fornecer todos os elementos necessários para que o conselho geral se possa pronunciar sobre as operações cuja aprovação seja da competência deste órgão;
 
-h) Adquirir bens para o FC&QC, exercer os respetivos direitos e alienar ou onerar os bens que integram o seu património, bem como assegurar o pontual cumprimento das suas obrigações;
+h) Utilizar os saldos do FC&QC, os quais transitam automaticamente para o ano económico subsequente, desde que respeitantes a saldos de receitas de fundos europeus e destinados a aplicar em ativos financeiros;
 
-i) Aplicar os recursos de tesouraria disponíveis do FC&QC, de acordo com critérios de diligência e racionalidade;
+i) Autorizar, independentemente do valor, as despesas a assumir pelo FC&QC na celebração de contratos exclusivamente financiados por fundos europeus e as despesas relativas à parte financiada por fundos europeus de contratos cofinanciados;
 
-j) Manter em ordem a documentação e contabilidade do FC&QC, de modo a assegurar o registo das operações realizadas e a identificar claramente a sua estrutura patrimonial e de funcionamento, bem como assegurar a respetiva segregação por programa financiador, origem de fundos e instrumento financeiro implementado;
+j) Autorizar a assunção de encargos plurianuais com ativos financeiros desde que exclusivamente financiados por fundos europeus e na parte financiada por fundos europeus no caso de encargos cofinanciados;
 
-l) Assegurar o acompanhamento da execução dos projetos que sejam objeto de financiamento pelo FC&QC;
+k) Adquirir bens para o FC&QC, exercer os respetivos direitos e alienar ou onerar os bens que integram o seu património, bem como assegurar o pontual cumprimento das suas obrigações;
 
-m) Prestar aos participantes e financiadores todas as informações sobre a execução da estratégia de investimentos e sobre as operações realizadas e a realizar, bem como sobre a evolução das contas do FC&QC;
+l) Aplicar os recursos de tesouraria disponíveis do FC&QC, de acordo com critérios de diligência e racionalidade;
 
-n) Fornecer às autoridades competentes todas as informações obrigatórias ou as que pelas mesmas sejam solicitadas;
+m) Manter em ordem a documentação e contabilidade do FC&QC, de modo a assegurar o registo das operações realizadas e a identificar claramente a sua estrutura patrimonial e de funcionamento, bem como assegurar a respetiva segregação por programa financiador, origem de fundos e instrumento financeiro implementado;
 
-o) Elaborar os relatórios e contas da atividade do FC&QC;
+n) Assegurar o acompanhamento da execução dos projetos que sejam objeto de financiamento pelo FC&QC;
 
-p) Remeter à Inspeção-Geral de Finanças (IGF) os relatórios e contas da atividade do FC&QC, até 31 de maio de cada ano, acompanhadas do relatório do ROC;
+o) Prestar aos participantes e financiadores todas as informações sobre a execução da estratégia de investimentos e sobre as operações realizadas e a realizar, bem como sobre a evolução das contas do FC&QC;
 
-q) Submeter ao conselho geral, até 30 de junho de cada ano, os relatórios e contas da atividade do FC&QC, acompanhados do parecer da IGF e do relatório do ROC;
+p) Fornecer às autoridades competentes todas as informações obrigatórias ou as que pelas mesmas sejam solicitadas;
 
-r) Apresentar aos membros do Governo responsáveis pelas áreas das finanças, da economia e do desenvolvimento regional os relatórios e contas aprovados em conselho geral, no prazo máximo de 30 dias, a contar da data da sua aprovação;
+q) Elaborar os relatórios e contas da atividade do FC&QC;
 
-s) Garantir, para efeitos de acompanhamento, monitorização, controle e avaliação, a existência de um sistema de informação que permita aos programas financiadores terem acesso à informação sobre as operações, bem como incluir recolha de informação sobre indicadores, resultados e metas, assegurando o respeito pelas questões de sigilo e segregação de funções na gestão do FC&QC.
+r) Remeter à Inspeção-Geral de Finanças (IGF) os relatórios e contas da atividade do FC&QC, até 31 de maio de cada ano, acompanhadas do relatório do ROC;
+
+s) Submeter ao conselho geral, até 30 de junho de cada ano, os relatórios e contas da atividade do FC&QC, acompanhados do parecer da IGF e do relatório do ROC;
+
+t) Apresentar aos membros do Governo responsáveis pelas áreas das finanças, da economia e do desenvolvimento regional os relatórios e contas aprovados em conselho geral, no prazo máximo de 30 dias, a contar da data da sua aprovação;
+
+u) Garantir, para efeitos de acompanhamento, monitorização, controle e avaliação, a existência de um sistema de informação que permita aos programas financiadores terem acesso à informação sobre as operações, bem como incluir recolha de informação sobre indicadores, resultados e metas, assegurando o respeito pelas questões de sigilo e segregação de funções na gestão do FC&QC.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2018-115552672), em vigor a partir de 2018-06-21
