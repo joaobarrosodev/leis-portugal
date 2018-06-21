@@ -22,4 +22,6 @@ g) Quaisquer outras verbas que por lei ou contrato lhes sejam atribuídas, desig
 
 4 - As receitas do Fundo são exclusivamente aplicadas no desenvolvimento das suas atividades no âmbito da finalidade que prossegue.
 
-5 - Os saldos que venham a ser apurados no fim de cada ano económico transitam para o ano seguinte, nos termos do decreto-lei de execução orçamental.
+5 - Os saldos de receitas de fundos europeus que venham a ser apurados no fim de cada ano económico transitam automaticamente para o ano seguinte.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 46/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2018-115552672), em vigor a partir de 2018-06-21

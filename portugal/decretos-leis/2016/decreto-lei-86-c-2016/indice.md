@@ -24,6 +24,10 @@
 
 [Artigo 11.º — Apoio técnico, administrativo e logístico](artigo-0011.md)
 
+[Artigo 11.º-A — Plano de contas](artigo-0011-a.md)
+
 [Artigo 12.º — Extinção](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)

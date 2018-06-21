@@ -19,3 +19,11 @@ b) Na vertente financeira, pela IFD - Instituição Financeira de Desenvolviment
 a) O pagamento dos apoios financeiros aprovados e das restantes despesas do Fundo, nos termos previstos no artigo anterior;
 
 b) A gestão das disponibilidades do Fundo de acordo com planos financeiros e orçamentos anuais, bem como apresentar anualmente um relatório da gestão financeira.
+
+c) Utilizar os saldos do Fundo, os quais transitam automaticamente para o ano económico subsequente, desde que respeitantes a saldos de receitas de fundos europeus e destinados a aplicar em ativos financeiros;
+
+d) Autorizar, independentemente do valor, as despesas a assumir pelo Fundo na celebração de contratos exclusivamente financiados por fundos europeus e as despesas relativas à parte financiada por fundos europeus de contratos cofinanciados;
+
+e) Autorizar a assunção de encargos plurianuais com ativos financeiros desde que exclusivamente financiados por fundos europeus e na parte financiada por fundos europeus no caso de encargos cofinanciados.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 46/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2018-115552672), em vigor a partir de 2018-06-21
