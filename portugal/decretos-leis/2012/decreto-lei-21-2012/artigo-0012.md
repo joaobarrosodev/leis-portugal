@@ -28,7 +28,17 @@ e) Quaisquer outras receitas atribuídas por lei, por contrato ou a outro títul
 
 f) As quantias atribuídas por terceiros a título de subsídio, patrocínio ou restituição.
 
-4 - Os centros culturais portugueses e as estruturas de coordenação do ensino de português no estrangeiro dispõem das seguintes receitas próprias:
+4 - Os centros portugueses da cooperação dispõem das seguintes receitas próprias:
+
+a) As quantias cobradas por atividades ou serviços prestados a entidades públicas ou privadas;
+
+b) O produto da venda de publicações e outros materiais próprios;
+
+c) O rendimento de bens próprios ou de que tenha a fruição;
+
+d) As quantias provenientes da devolução de taxas e impostos indiretos pagos na aquisição de bens e serviços nos mercados locais no estrangeiro.
+
+5 - Os centros culturais portugueses e as estruturas de coordenação do ensino de português no estrangeiro dispõem das seguintes receitas próprias:
 
 a) As quantias provenientes de inscrições em cursos de aprendizagem e formação;
 
@@ -36,6 +46,8 @@ b) As quantias resultantes da disponibilização de serviços de interesse para 
 
 c) As quantias provenientes da devolução de taxas e impostos indirectos pagos na aquisição de bens e serviços nos mercados locais, no estrangeiro.
 
-5 - As dotações a que se refere o n.º 1 são entregues ao Camões, I. P., por antecipação, de harmonia com o plano de actividades e o orçamento, aprovados em duodécimos trimestrais.
+6 - As dotações a que se refere o n.º 1 são entregues ao Camões, I. P., por antecipação, de harmonia com o plano de actividades e o orçamento, aprovados em duodécimos trimestrais.
 
-6 - Os saldos das dotações orçamentais afectas a despesas de cooperação transitam para o ano económico seguinte por meio da abertura de créditos especiais, a autorizar nos termos da lei.
+7 - Os saldos das dotações orçamentais afectas a despesas de cooperação transitam para o ano económico seguinte por meio da abertura de créditos especiais, a autorizar nos termos da lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2018 - Diário da República n.º 118/2018, Série I de 2018-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2018-115553661), em vigor a partir de 2018-06-22

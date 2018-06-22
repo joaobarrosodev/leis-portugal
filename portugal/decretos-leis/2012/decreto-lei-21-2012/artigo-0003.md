@@ -82,6 +82,10 @@ q) Assegurar a qualidade do ensino da língua e cultura portuguesas no estrangei
 
 r) Fomentar o ensino do português como língua não materna e estrangeira nos curricula e sistemas de ensino, designadamente em países com comunidades de língua portuguesa.
 
+s) Articular com os serviços e organismos na área da cultura, sem prejuízo das respetivas atribuições;
+
+t) Apoiar em articulação com os serviços e organismos na área da cultura, educação, ciência, tecnologia e ensino superior, a promoção e divulgação da atividade científica e do património científico português, material ou imaterial, no quadro da representação nacional, da promoção dos interesses do país e da comunicação e cooperação com as autoridades e as sociedades civis dos Estados parceiros, bem como na ligação dos portugueses neles residentes.
+
 4 - Compete ao Camões, I. P., no âmbito da educação pré-escolar e dos ensinos básico e secundário do ensino português no estrangeiro, em articulação com o Ministério da Educação e Ciência:
 
 a) A qualificação do ensino da língua portuguesa no estrangeiro, nomeadamente no desenvolvimento de formas e modelos complementares de certificação e avaliação das respectivas aprendizagens e de acreditação e transferência dos respectivos créditos;
@@ -97,3 +101,5 @@ e) O desenvolvimento e promoção da utilização de plataformas para o ensino e
 f) A difusão do ensino da língua portuguesa no estrangeiro, através das Escolas Portuguesas tuteladas pelo Ministério da Educação e Ciência.
 
 5 - A prossecução das atribuições previstas na alínea n) do n.º 2 e nas alíneas f), i) e o) do n.º 3 é objecto de regulamentos específicos, a aprovar por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros e das finanças.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2018 - Diário da República n.º 118/2018, Série I de 2018-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2018-115553661), em vigor a partir de 2018-06-22

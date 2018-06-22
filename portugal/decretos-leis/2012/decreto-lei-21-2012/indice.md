@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Organização interna](artigo-0008.md)
 
+[Artigo 8.º-A — Centros portugueses da cooperação](artigo-0008-a.md)
+
 [Artigo 9.º — Centros culturais portugueses](artigo-0009.md)
 
 [Artigo 10.º — Estruturas de coordenação do ensino de português no estrangeiro](artigo-0010.md)
@@ -37,3 +39,5 @@
 [Artigo 17.º — Norma revogatória](artigo-0017.md)
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
+
+[Assinatura](assinatura.md)
