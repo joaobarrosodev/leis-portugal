@@ -1,6 +1,6 @@
-###### Artigo 19.º — Garantias dos agentes da cooperação, funcionários e agentes da Administração Pública
+###### Artigo 19.º — Garantias dos agentes da cooperação, trabalhadores com vínculo de emprego público
 
-1 - Ao agente da cooperação, funcionário ou agente da Administração Pública, é garantido:
+1 - Ao agente da cooperação, trabalhador com vínculo de emprego público, é garantido:
 
 a) O direito de se candidatar a qualquer concurso de promoção, nos termos da legislação aplicável, competindo à entidade promotora ou executora o pagamento da sua deslocação, se for indispensável;
 
@@ -8,4 +8,6 @@ b) O direito a um período de férias, no ano em que retomar funções e no segu
 
 2 - O tempo de serviço prestado como agente da cooperação será contado para todos os efeitos legais, nomeadamente antiguidade, diuturnidades, progressão e promoção na carreira, como se tivesse sido prestado no lugar de origem.
 
-3 - Ao cônjuge do agente da cooperação ou quem com ele viva em situação análoga há mais de dois anos, pode ser concedida licença sem vencimento, caso seja funcionário ou agente da Administração Pública, nos termos previstos nos artigos 84.º a 88.º do Decreto-Lei n.º 100/99, de 31 de Março.
+3 - Ao cônjuge do agente de cooperação ou quem com ele viva em situação análoga há mais de dois anos pode ser concedida licença sem remuneração para acompanhamento de cônjuge colocado no estrangeiro, caso seja titular de vínculo de emprego público, nos termos previstos no artigo 282.º da LGTFP, aprovada pela Lei n.º 35/2014, de 20 de junho.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 49/2018 - Diário da República n.º 118/2018, Série I de 2018-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2018-115553662), em vigor a partir de 2018-06-22

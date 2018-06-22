@@ -1,7 +1,11 @@
 ###### Artigo 15.º — Transportes
 
-1 - É da responsabilidade do promotor o pagamento das despesas de transporte e bagagens dos agentes da cooperação, entre o local da sua residência e o local de destino, no início e no fim do contrato, cujos limites são fixados por portaria conjunta dos Ministérios das Finanças e dos Negócios Estrangeiros.
+1 - É da responsabilidade do promotor ou executor o pagamento das despesas de transporte e de bagagens dos agentes da cooperação, entre o local da sua residência e o local de destino, no início e no fim do contrato.
 
-2 - No caso de contratos celebrados por período superior a um ano, as despesas referidas no número anterior, englobam o cônjuge ou quem com ele viva em situação análoga há mais de dois anos e filhos menores do agente.
+2 - O transporte do agente de cooperação é efetuado por via aérea, em classe económica e na tarifa menos onerosa praticada para a época do ano e respetivo destino.
 
-3 - Nos casos previstos no n.º 3 do artigo anterior, o Estado Português, por intermédio do IPAD, assumirá os encargos referidos nos n.os 1 e 2, caso não sejam suportados pela entidade ou Estado receptor da acção.
+3 - As despesas de bagagem compreendem os custos de transporte de excesso de bagagem, acompanhada ou não, até ao limite de 30 kg.
+
+4 - Nos casos previstos no n.º 3 do artigo 14.º, o Estado Português, por intermédio do Camões, I. P., assumirá os encargos referidos nos n.os 1 e 2, caso não sejam suportados pela entidade ou Estado recetor da ação.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 49/2018 - Diário da República n.º 118/2018, Série I de 2018-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2018-115553662), em vigor a partir de 2018-06-22

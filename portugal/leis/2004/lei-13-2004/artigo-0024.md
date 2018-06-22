@@ -4,8 +4,14 @@
 
 a) Cumprir com todas as suas obrigações contratuais tendo em conta os objectivos da acção de cooperação em que se encontrem integrados;
 
-b) Respeitar os usos e costumes e não incorrer em práticas que prejudiquem as relações existentes entre o Estado Português e o Estado beneficiário;
+b) Respeitar as disposições legais vigentes no país parceiro;
 
-c) Não interferir nos assuntos internos do Estado beneficiário.
+c) Respeitar os usos e costumes e não incorrer em práticas que prejudiquem as relações existentes entre o Estado Português e o Estado beneficiário;
 
-2 - A actuação do agente da cooperação que viole o disposto no número anterior constitui fundamento de justa causa para efeitos de rescisão do respectivo contrato.
+d) Não interferir nos assuntos internos do Estado beneficiário.
+
+2 - O agente da cooperação está sujeito ao dever de diligência e sigilo sobre todos os assuntos que lhe sejam confiados ou de que tenha conhecimento por inerência das suas funções.
+
+3 - A atuação do agente da cooperação que viole o disposto nos números anteriores constitui fundamento de justa causa para efeitos de rescisão do respetivo contrato.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 49/2018 - Diário da República n.º 118/2018, Série I de 2018-06-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2018-115553662), em vigor a partir de 2018-06-22
