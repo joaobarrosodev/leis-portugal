@@ -1,0 +1,3 @@
+###### Artigo 14.º — Revogação da regulamentação anterior
+
+É revogada a regulamentação de condições de trabalho dos trabalhadores administrativos não abrangidos por regulamentação coletiva específica aprovada pela Portaria n.º 736/2006, de 26 de julho, publicada no Diário da República, 1.ª série, n.º 143, de 26 de julho de 2006, alterada pelas Portarias n.os 1636/2007, 1548/2008, 191/2010, 1068/2010, 210/2012 e 382/2015, respetivamente publicadas no Diário da República, 1.ª série, n.os 251, de 31 de dezembro de 2007, 252, de 31 de dezembro de 2008, 68, de 8 de abril de 2010, 203, de 19 de outubro de 2010, 134, de 12 de julho de 2012, e 209, de 29 de outubro de 2015.
