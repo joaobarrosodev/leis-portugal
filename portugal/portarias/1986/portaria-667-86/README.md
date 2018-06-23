@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1986-11-07 | Portaria n.º 667/86 |
+| 2018-06-23 | Portaria n.º 183/2018 |

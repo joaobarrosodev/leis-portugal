@@ -1,0 +1,1 @@
+O CENJOR durará por tempo indeterminado desde a data da sua criação, sem prejuízo do disposto em XXIV, e o seu âmbito territorial abrange a totalidade do País.
