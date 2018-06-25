@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime jurídico de acesso e exercício de atividades de comércio, serviços e restauração](anexo/anexo.md)
 
 ## Título I — Parte geral
@@ -49,6 +51,8 @@
 [Artigo 3.º — Liberdade de acesso e exercício de atividades de comércio, serviços e restauração](anexo/artigo-0003.md)
 
 ### Capítulo II — Acesso às atividades de comércio, serviços e restauração
+
+#### Secção Única — Meras comunicações prévias e procedimentos de controlo
 
 [Artigo 4.º — Meras comunicações prévias](anexo/artigo-0004.md)
 
@@ -97,6 +101,8 @@
 ## Título II — Exercício das atividades de comércio, serviços e restauração
 
 ### Capítulo I — Requisitos gerais de exercício
+
+#### Secção Única — Requisitos gerais para as atividades de comércio, serviços e restauração
 
 [Artigo 21.º — Obrigações previstas noutros diplomas](anexo/artigo-0021.md)
 
@@ -352,6 +358,8 @@
 
 [Artigo 132.º — Área destinada aos clientes](anexo/artigo-0132.md)
 
+[Artigo 132.º-A — Área destinada aos animais de companhia](anexo/artigo-0132-a.md)
+
 [Artigo 133.º — Capacidade do estabelecimento](anexo/artigo-0133.md)
 
 [Artigo 134.º — Informações a disponibilizar ao público](anexo/artigo-0134.md)
@@ -369,6 +377,8 @@
 [Artigo 139.º — Cessação da atividade](anexo/artigo-0139.md)
 
 ## Título III — Utilização privativa de domínio público
+
+### Capítulo Único — Regime geral de utilização do domínio público
 
 [Artigo 140.º — Utilização de domínio público](anexo/artigo-0140.md)
 

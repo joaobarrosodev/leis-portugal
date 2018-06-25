@@ -1,7 +1,9 @@
 ###### Artigo 29.º — Meios alternativos de resolução de litígios
 
-1 - Os operadores económicos que, no âmbito da atividade de comércio a retalho ou de prestação de serviços, sejam aderentes de um ou mais centros de arbitragem de conflitos de consumo em funcionamento devem informar os consumidores sobre essa adesão.
+1 - Os operadores económicos que, no âmbito da atividade de comércio a retalho ou de prestação de serviços, sejam aderentes de um ou mais centros de arbitragem de conflitos de consumo estão obrigados a informar os consumidores sobre a respetiva adesão nos termos previstos no artigo 18.º da Lei n.º 144/2015, de 8 de setembro.
 
-2 - A informação sobre a adesão dos operadores económicos referidos no número anterior aos centros de arbitragem de conflitos de consumo deve constar dos contratos celebrados com os consumidores, ser afixada no respetivo estabelecimento comercial e divulgada no sítio na Internet, quando exista, através da colocação de sinal distintivo.
+2 - (Revogado).
 
-3 - A violação do disposto nos números anteriores constitui contraordenação leve.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 102/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/102-2017-108041482), em vigor a partir de 2017-07-01
