@@ -1,6 +1,6 @@
 ### Outros produtos referidos no artigo 2.º, n.º 1
 
-| **Referências à parte A** |  | **Número de código** | **Outros produtos aos quais se aplicam os mesmos LMR** [(^1^)](http://publications.europa.eu/resource/cellar/8d36d52f-7331-4d9e-bcbe-09e5564daf1c.0015.03/DOC_1#E0018) |  |  |  |
+| **Referências à parte A** |  | **Número de código** | **Outros produtos aos quais se aplicam os mesmos LMR** [(^1^)](http://publications.europa.eu/resource/cellar/2facdb9f-f797-11e8-9982-01aa75ed71a1.0020.03/DOC_1#E0018) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Categoria** | **Número de código** | **Produto principal do grupo ou subgrupo** **ou** **nome do grupo ou subgrupo** |  | **Nomes comuns/sinónimos** | **Nomes científicos** |  |
 | (1) | (2) | (3) |  | (4) | (5) | (6) |
@@ -564,7 +564,7 @@
 |  | 0290000-005 | Ascophyllum nodosum | *Ascophyllum nodosum* |  |  |  |
 |  | 0290000-990 | Outras algas |  |  |  |  |
 |  | 0290000-991 | Outros organismos procariotas |  |  |  |  |
-| 0300000 | 0300010 | Feijões |  | 0300010-001 | Espécies enumeradas com os números de código 0260010 -XXX, sementes secas, exceto soja/edamame [(^2^)](http://publications.europa.eu/resource/cellar/8d36d52f-7331-4d9e-bcbe-09e5564daf1c.0015.03/DOC_1#E0019) |  |
+| 0300000 | 0300010 | Feijões |  | 0300010-001 | Espécies enumeradas com os números de código 0260010 -XXX, sementes secas, exceto soja/edamame [(^2^)](http://publications.europa.eu/resource/cellar/2facdb9f-f797-11e8-9982-01aa75ed71a1.0020.03/DOC_1#E0019) |  |
 | 0300030 | Ervilhas |  | 0300030-001 | Espécies enumeradas com os números de código 0260030 -XXX, sementes secas, exceto vagens de moringa/acácia-branca |  |  |
 | 0400000 | 0401060 | Sementes de colza |  | 0401060-001 | Sementes de rabanete | *Raphanus sativus* convar. *oleifer* |
 |  | 0401060-002 | Sementes de nabo-colza | *Brassica rapa* subsp. *oleifera* |  |  |  |
