@@ -8,7 +8,7 @@ a) Emissões de poluentes;
 
 b) Níveis sonoros no exterior.
 
-3. São aplicáveis as disposições relativas às categorias de motores, valores-limite de emissões de escape, ciclos de ensaio, períodos de durabilidade das emissões, requisitos em matéria de emissões de escape, monitorização das emissões de motores em serviço, e realização de medições e ensaios, bem como as disposições transitórias e as disposições que permitem a rápida homologação UE e colocação no mercado de motores da fase V previstas para as máquinas móveis não rodoviárias no Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c47b03f5-adeb-452a-8f70-2922feaaa6c6.0015.02/DOC_1#E0002)) e nos atos delegados e de execução adotados ao abrigo desse regulamento.
+3. São aplicáveis as disposições relativas às categorias de motores, valores-limite de emissões de escape, ciclos de ensaio, períodos de durabilidade das emissões, requisitos em matéria de emissões de escape, monitorização das emissões de motores em serviço, e realização de medições e ensaios, bem como as disposições transitórias e as disposições que permitem a rápida homologação UE e colocação no mercado de motores da fase V previstas para as máquinas móveis não rodoviárias no Regulamento (UE) 2016/1628 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b96b5ba4-1fa5-4bba-8b50-a4e419e619dd.0015.02/DOC_1#E0002)) e nos atos delegados e de execução adotados ao abrigo desse regulamento.
 
 Para efeitos de colocação no mercado, registo ou entrada em funcionamento de tratores das categorias T2, T4.1 e C2, os motores da gama de potência 56-130 kW que preencham os requisitos da fase III-B devem ser considerados motores de transição, como previsto no artigo 3.º, ponto 32, do Regulamento (UE) 2016/1628.
 
@@ -26,7 +26,7 @@ Estes valores devem ser medidos com os procedimentos de ensaio estabelecidos nos
 
 Esses requisitos técnicos específicos devem ser de molde a aumentar ou, pelo menos, a manter, o nível de desempenho ambiental previsto nas diretivas referidas no artigo 76.º, n.º 1, e, quando aplicável, no artigo 77.º.
 
-Em derrogação do princípio estabelecido no segundo parágrafo, a Comissão fica habilitada a alterar até 31 de dezembro de 2016 o Regulamento Delegado (UE) 2015/96 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/c47b03f5-adeb-452a-8f70-2922feaaa6c6.0015.02/DOC_1#E0003)) de modo a que:
+Em derrogação do princípio estabelecido no segundo parágrafo, a Comissão fica habilitada a alterar até 31 de dezembro de 2016 o Regulamento Delegado (UE) 2015/96 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/b96b5ba4-1fa5-4bba-8b50-a4e419e619dd.0015.02/DOC_1#E0003)) de modo a que:
 
 a) Para efeitos de homologação UE para os tratores das categorias T2, T4.1 e C2, o período de adiamento fixado no artigo 11.º, n.º 4, do Regulamento Delegado (UE) 2015/96 seja de quatro anos; e
 
