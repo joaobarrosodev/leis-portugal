@@ -94,6 +94,8 @@
 
 [Artigo 22.º — Comunicação dos dados](anexo/artigo-0022.md)
 
+[Artigo 22.º-A — Certidão online](anexo/artigo-0022-a.md)
+
 [Artigo 23.º — Acesso aos dados pelos seus titulares](anexo/artigo-0023.md)
 
 [Artigo 24.º — Informação para fins de investigação ou de estatística](anexo/artigo-0024.md)

@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-12-03 | Decreto-Lei n.º 250/2012 |
 | 2015-11-01 | Decreto-Lei n.º 201/2015 |
 | 2017-11-19 | Lei n.º 89/2017 |
+| 2018-06-26 | Declaração de Retificação n.º 24/2018 e mais 1 ato |
