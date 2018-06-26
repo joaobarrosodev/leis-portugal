@@ -14,6 +14,8 @@
 
 7 - Sendo interposto o recurso a que se refere o n.º 2 do artigo 292.º, a falta de valor probatório, total ou parcial, do documento emitido em país estrangeiro pode ser suprida com base nas declarações ou meios de prova complementares apresentados em sede de recurso.
 
-8 - Os documentos referidos no n.º 1, quando escritos em língua estrangeira, devem ser acompanhados de tradução feita ou certificada nos termos previstos na lei.
+8 - Os documentos referidos no n.º 1, quando escritos em língua estrangeira, devem ser acompanhados de tradução feita ou certificada nos termos previstos na lei, salvo se estiverem redigidos em língua inglesa, francesa ou espanhola e o funcionário competente dominar essa língua.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 51/2018 - Diário da República n.º 120/2018, Série I de 2018-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/51-2018-115578234), em vigor a partir de 2018-06-26
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29
