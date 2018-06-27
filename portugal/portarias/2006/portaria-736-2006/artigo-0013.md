@@ -20,4 +20,6 @@ b) Pagamento das despesas de transporte, alojamento e alimentação, mediante a 
 
 5 - As horas suplementares correspondentes a trajectos e esperas, previstas na alínea b) do n.º 3, não contam para o limite fixado no n.º 3 do artigo 7.º
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 182/2018 - Diário da República n.º 119/2018, Série I de 2018-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/182-2018-115561641), em vigor a partir de 2018-06-27
+
 > Retificado pelo/a [Declaração de Rectificação n.º 64-A/2006 - Diário da República n.º 184/2006, 1º Suplemento, Série I de 2006-09-22](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-a-2006-549388), produz efeitos a partir de 2006-07-31

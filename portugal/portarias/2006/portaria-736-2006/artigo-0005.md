@@ -7,3 +7,5 @@
 3 - Na situação referida no número anterior, se o trabalhador exercer as funções durante 90 dias consecutivos ou 120 dias interpolados num período de 12 meses e o impedimento do trabalhador substituído se tornar definitivo tem direito a ingressar na profissão a que corresponda remuneração mais elevada ou na categoria da mesma profissão em que o substituído estava integrado.
 
 4 - O trabalhador qualificado em profissão a que corresponda retribuição mais elevada, nos termos do número anterior, pode igualmente exercer com regularidade funções da sua anterior profissão.
+
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 182/2018 - Diário da República n.º 119/2018, Série I de 2018-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/182-2018-115561641), em vigor a partir de 2018-06-27

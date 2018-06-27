@@ -78,4 +78,6 @@ Trabalhador de limpeza. - Executa o serviço de limpeza das instalações admini
 
 Tradutor. - Faz traduções e retroversões de e para línguas estrangeiras de livros, catálogos artigos de revista e outros textos de carácter técnico.
 
+> Revogado pelo/a Artigo 14.º do/a [Portaria n.º 182/2018 - Diário da República n.º 119/2018, Série I de 2018-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/182-2018-115561641), em vigor a partir de 2018-06-27
+
 > Retificado pelo/a [Declaração de Rectificação n.º 64/2006 - Diário da República n.º 183/2006, Série I de 2006-09-21](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/64-2006-541778), produz efeitos a partir de 2006-07-31
