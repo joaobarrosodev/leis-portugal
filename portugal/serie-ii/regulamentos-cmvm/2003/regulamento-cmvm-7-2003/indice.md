@@ -2,19 +2,21 @@
 
 [Diploma](preambulo.md)
 
-### Capítulo I — Taxas relativas a actos de supervisão
+### Capítulo I — Atos e serviços de registo, autorizações e aprovações e outros atos
+
+> Alterado pelo/a Artigo 4.º do/a [Regulamento da CMVM n.º 2/2018 - Diário da República n.º 122/2018, Série II de 2018-06-27](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2018-115596283), em vigor a partir de 2018-06-28
 
 [Artigo 1.º — Registo de entidades](artigo-0001.md)
 
-[Artigo 2.º — Registo de mercados, sistemas de negociação multilateral, sistemas conexos, actividades e serviços](artigo-0002.md)
+[Artigo 2.º — Registo de mercados, sistemas de negociação, sistemas conexos, atividades, serviços e regras](artigo-0002.md)
 
-[Artigo 3.º — Comercialização de instituições de investimento colectivo estrangeiras](artigo-0003.md)
+[Artigo 3.º — Comercialização de organismos de investimento coletivo estrangeiros](artigo-0003.md)
 
 [Artigo 4.º — Autorizações e aprovações](artigo-0004.md)
 
 [Artigo 5.º — Registo de oferta pública de aquisição, de aquisição potestativa e verificação de requisitos para a alienação potestativa](artigo-0005.md)
 
-[Artigo 6.º — Aprovação de prospectos, de publicidade e de nota informativa](artigo-0006.md)
+[Artigo 6.º — Prospetos, documentos de informação, notas informativas, publicidade e informação ao investidor](artigo-0006.md)
 
 [Artigo 7.º — Dispensa](artigo-0007.md)
 
@@ -26,15 +28,17 @@
 
 [Artigo 10.º — Cópias e certidões](artigo-0010.md)
 
-### Capítulo II — Taxas relativas a serviços e actividades de supervisão
-
 [Artigo 11.º — Serviços de manutenção do registo de mercados não regulamentados e suas entidades gestoras](artigo-0011.md)
 
 [Artigo 12.º — Serviços de supervisão da informação prestada pelos emitentes](artigo-0012.md)
 
 [Artigo 12.º-A — Sistema de Indemnização aos Investidores](artigo-0012-a.md)
 
-### Capítulo III — Liquidação e pagamento
+[Artigo 12.º-B — Nova difusão e reabertura de ciclo de reporte ou de divulgação](artigo-0012-b.md)
+
+### Capítulo II — Liquidação e pagamento
+
+> Alterado pelo/a Artigo 4.º do/a [Regulamento da CMVM n.º 2/2018 - Diário da República n.º 122/2018, Série II de 2018-06-27](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2018-115596283), em vigor a partir de 2018-06-28
 
 [Artigo 13.º — Constituição das obrigações](artigo-0013.md)
 
@@ -50,7 +54,9 @@
 
 [Artigo 19.º — Juros de mora](artigo-0019.md)
 
-### Capítulo IV — Disposições finais
+### Capítulo III — Disposições finais
+
+> Alterado pelo/a Artigo 4.º do/a [Regulamento da CMVM n.º 2/2018 - Diário da República n.º 122/2018, Série II de 2018-06-27](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2018-115596283), em vigor a partir de 2018-06-28
 
 [Artigo 20.º — Norma revogatória](artigo-0020.md)
 

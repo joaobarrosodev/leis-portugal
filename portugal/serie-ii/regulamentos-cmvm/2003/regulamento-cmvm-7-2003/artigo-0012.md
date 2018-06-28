@@ -18,6 +18,10 @@ c) Euro 750, quando tenham outros valores mobiliários admitidos à negociação
 
 3 - O disposto no presente artigo não é aplicável a sociedades de titularização e a sociedades de capital de risco.
 
+> Alterado pelo/a Artigo 4.º do/a [Regulamento da CMVM n.º 2/2018 - Diário da República n.º 122/2018, Série II de 2018-06-27](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2018-115596283)
+
+> Revogado pelo/a Artigo 3.º do/a [Regulamento da CMVM n.º 4/2016 - Diário da República n.º 2/2017, Série II de 2017-01-03](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/4-2016-105687016), em vigor a partir de 2017-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 2/2008 - Diário da República n.º 97/2008, Série II de 2008-05-20](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/2-2008-1465502), em vigor a partir de 2008-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Regulamento da CMVM n.º 3/2005 - Diário da República n.º 133/2005, Série II de 2005-07-13](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2005-3258171), em vigor a partir de 2005-07-13
