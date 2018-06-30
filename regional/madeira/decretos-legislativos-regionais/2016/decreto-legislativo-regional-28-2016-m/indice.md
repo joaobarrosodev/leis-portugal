@@ -92,7 +92,7 @@
 
 [Artigo 33.º — Manifestação de preferências](artigo-0033.md)
 
-[Artigo 34.º — Continuidade pedagógica](artigo-0034.md)
+[Artigo 34.º — Afetação quadrienal](artigo-0034.md)
 
 [Artigo 35.º — Bolsa para substituições](artigo-0035.md)
 
@@ -114,7 +114,7 @@
 
 [Artigo 42.º — Listas de contratação inicial](artigo-0042.md)
 
-[Artigo 43.º — Necessidades residuais](artigo-0043.md)
+[Artigo 43.º — Reserva de recrutamento](artigo-0043.md)
 
 [Artigo 44.º — Oferta de emprego](artigo-0044.md)
 
@@ -157,5 +157,7 @@
 [Artigo 60.º — Norma revogatória e de produção de efeitos](artigo-0060.md)
 
 [Artigo 61.º — Entrada em vigor](artigo-0061.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 6 do artigo 48.º)](anexo/anexo.md)

@@ -2,9 +2,11 @@
 
 1 - Sem prejuízo do disposto no número seguinte, a abertura dos concursos de seleção e recrutamento de pessoal docente obedece à seguinte periodicidade:
 
-a) Anual para o concurso externo;
+a) Anual para o concurso externo, salvo na ausência de docentes que reúnam as condições referidas no n.º 2 do artigo 46.º;
 
-b) Quadrienal para o concurso interno, exceto se houver a necessidade de se proceder a um reajustamento na afetação de docentes às escolas, caso em que, por despacho do membro do Governo Regional responsável pela área da educação, o prazo previsto na alínea anterior poderá ser antecipado.
+b) Quadrienal para o concurso interno, exceto se houver a necessidade de se proceder a um reajustamento na vinculação de docentes às escolas e aos quadros de zona pedagógica, caso em que, por despacho do membro do Governo Regional responsável pela área da educação, poderá ser aberto um concurso interno extraordinário;
+
+c) Com vista ao reajustamento dos grupos de recrutamento de vínculo, poderá ser desencadeado um procedimento especial de transição de grupo de recrutamento, a definir por portaria do membro do Governo Regional responsável pela área da educação, mediada a participação das organizações sindicais, devendo-se, para esse efeito, salvaguardar o princípio da graduação profissional.
 
 2 - Para efeitos de preenchimento dos horários que surjam, em resultado da variação de necessidades temporárias, são abertos anualmente os seguintes concursos:
 
@@ -12,7 +14,9 @@ a) Concurso de afetação;
 
 b) Mobilidade interna;
 
-c) Contratação.
+c) Contratação inicial;
+
+d) Reserva de recrutamento.
 
 3 - A abertura dos concursos referidos na alínea a) do n.º 1 e na c) do n.º 2 traduz-se na apresentação de uma única candidatura, aplicável a todos os grupos de recrutamento e a todos os momentos dos concursos.
 
@@ -35,3 +39,7 @@ f) Identificação e local de disponibilização do formulário de inscrição;
 g) Menção da regra para apuramento da quota de emprego a preencher por pessoas com deficiência e de outras adaptações em matéria de colocação;
 
 h) Motivos de exclusão da candidatura.
+
+i) Calendário indicativo das várias fases dos concursos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2018/M - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2018-115609040), em vigor a partir de 2018-06-30

@@ -13,3 +13,7 @@ b) 2.ª prioridade - docentes de carreira de escola do Continente e das escolas 
 4 - O docente na situação de mobilidade interna é remunerado pela escola de destino.
 
 5 - Os docentes com contrato de trabalho em funções públicas por tempo indeterminado, objeto de mobilidade para escolas nos termos da portaria da mobilidade a que se refere o artigo 64.º do Estatuto, têm prioridade de colocação sobre os docentes mencionados no n.º 1.
+
+6 - A colocação dos docentes referidos no n.º 1 mantém-se até ao limite de quatro anos, se na escola em que o docente foi colocado subsistir componente letiva com a duração mínima de seis horas e, no caso dos docentes da alínea a) do n.º 1, desde que se mantenha a inexistência de horário com a duração mínima de seis horas na escola de origem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2018/M - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2018-115609040), em vigor a partir de 2018-06-30

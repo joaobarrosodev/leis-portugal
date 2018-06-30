@@ -20,14 +20,20 @@ a) Concurso de afetação;
 
 b) Mobilidade interna;
 
-c) Contratação;
+c) Contratação inicial;
 
-d) Oferta pública.
+d) Reserva de recrutamento;
+
+e) Oferta pública.
 
 6 - O concurso de afetação visa a colocação de docentes dos quadros de zona pedagógica, numa determinada escola.
 
-7 - A mobilidade interna destina-se a docentes dos quadros de escola que pretendam exercer transitoriamente funções docentes noutra escola.
+7 - A mobilidade interna destina-se a docentes de quadro de escola aos quais não seja possível atribuir pelo menos 6 horas de componente letiva ou que pretendam exercer transitoriamente funções docentes noutra escola.
 
-8 - O concurso de contratação e as ofertas públicas de emprego visam suprir necessidades transitórias não satisfeitas pelos demais concursos, através da celebração de contrato de trabalho a termo resolutivo.
+8 - O concurso de contratação inicial e as ofertas públicas de emprego visam suprir necessidades transitórias não satisfeitas pelos demais concursos, através da celebração de contrato de trabalho a termo resolutivo.
 
-9 - Os docentes colocados através dos concursos referidos nas alíneas a) e c) do n.º 5, nas situações em que se afigura necessário assegurar os serviços da educação especial, as atividades de enriquecimento curricular ou a disciplina de inglês no 1.º ciclo do ensino básico, podem completar o horário numa ou mais escolas, devendo a vaga ser disponibilizada na escola com maior componente letiva, a qual será responsável pela remuneração.
+9 - Nas situações em que se afigure necessário assegurar os serviços da educação especial, as atividades de enriquecimento curricular ou a disciplina de inglês no 1.º ciclo do ensino básico, podem completar o horário numa ou mais escolas, devendo a vaga ser disponibilizada na escola com maior componente letiva, a qual será responsável pela remuneração.
+
+10 - O disposto no número anterior é aplicável aos docentes dos demais níveis de ensino, em casos excecionais e devidamente fundamentados, designadamente quando não seja possível assegurar o cumprimento da componente letiva numa única escola, mediante a anuência do próprio, quando se trate de um docente do quadro de escola.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2018/M - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2018-115609040), em vigor a partir de 2018-06-30
