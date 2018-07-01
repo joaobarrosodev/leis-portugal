@@ -10,8 +10,10 @@
 
 5 - É aplicável às vistorias de reexame o regime das vistorias prévias previsto no artigo 25.º-A, com as devidas adaptações.
 
-6 - O título digital de exploração é sempre atualizado pela entidade coordenadora na sequência da realização das vistorias de conformidade.
+6 - O título digital de exploração é sempre atualizado pela entidade coordenadora na sequência da realização das vistorias de reexame.
 
 7 - A não realização atempada da vistoria de reexame, por motivo não imputável ao industrial, não prejudica a continuidade da exploração do estabelecimento industrial.
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2015-67485176), produz efeitos a partir de 2015-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

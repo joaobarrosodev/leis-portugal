@@ -26,12 +26,14 @@ d) De tipo 1 ou 2 que, não se encontrando abrangida pelo n.º 1, implique, por 
 
 e) De tipo 3 que implique a sua classificação como estabelecimento de tipo 2;
 
-f) De qualquer tipo, que implique a alteração das características de efluentes rejeitados após tratamento ou dos volumes titulados, bem como das áreas do domínio hídrico ocupadas, nos termos do disposto no regime de utilização de recursos hídricos.
+f) De qualquer tipo, que implique a alteração do título de emissões para o ar na aceção do Regime da prevenção e controlo das emissões de poluentes para o ar, e das características de efluentes rejeitados após tratamento ou dos volumes titulados, bem como das áreas do domínio hídrico ocupadas, nos termos do disposto no regime de utilização de recursos hídricos.
 
 4 - Fica sujeita a procedimento de mera comunicação prévia a alteração a estabelecimento industrial de tipo 3 que não se encontre abrangida pelo disposto nos n.os 1 e 3, que implique a alteração da atividade económica, classificada de acordo com a respetiva CAE, exercida no estabelecimento.
 
 5 - O âmbito dos procedimentos de alteração de estabelecimento referidos nos números anteriores e das respetivas avaliações técnicas limita-se aos elementos e partes da instalação industrial que possam ser afetados pela alteração, exceto se o requerente pedir a antecipação do reexame global das condições de exploração, sendo os respetivos elementos instrutórios definidos na portaria referida no n.º 1 do artigo 21.º
 
 6 - O procedimento de alteração do estabelecimento industrial implica a atualização do título digital correspondente.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

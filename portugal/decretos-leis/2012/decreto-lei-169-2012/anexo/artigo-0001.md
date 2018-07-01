@@ -16,6 +16,8 @@ v) Regime jurídico de utilização de recursos hídricos;
 
 vi) Regime do comércio europeu de licenças de emissão de gases com efeitos de estufa (CELE);
 
+vii) Regime da prevenção e controlo das emissões de poluentes para o ar, aprovado pelo Decreto-Lei n.º 39/2018, de 11 de junho.
+
 b) Regime jurídico respeitante à saúde e segurança no trabalho;
 
 c) Regime jurídico relativo à exploração de atividade agroalimentar que utilize matéria-prima de origem animal não transformada, de atividade que envolva a manipulação de subprodutos de origem animal, ou de atividade de fabrico de alimentos para animais;
@@ -31,5 +33,7 @@ a) Prevenir os riscos e inconvenientes resultantes da exploração dos estabelec
 b) Promover a simplificação e desburocratização dos atos e procedimentos da Administração Pública necessários à aplicação dos regimes jurídicos referidos no número anterior, tendo em vista contribuir para dinamização e competitividade da indústria nacional, num quadro de políticas de desenvolvimento económico sustentável.
 
 3 - O SIR aplica-se às atividades industriais a que se refere o anexo i ao SIR, do qual faz parte integrante, com exclusão das secções acessórias de estabelecimentos de comércio e de restauração ou de bebidas destinadas à realização de atividades industriais, às quais é aplicável, para todos os efeitos legais, o regime de acesso e exercício da atividade que rege estes estabelecimentos, nos termos e com os limites aí previstos.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

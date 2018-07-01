@@ -6,7 +6,7 @@
 
 a) A execução de projeto de instalação de estabelecimento industrial de tipo 1, sem que tenha sido emitido o título digital de instalação referido no artigo 24.º;
 
-b) [Revogado];
+b) [Revogada.]
 
 c) A execução de projeto de instalação de estabelecimento industrial de tipo 2, sem que tenha sido emitido o título digital de instalação e exploração referido no artigo 32.º;
 
@@ -24,7 +24,7 @@ i) O início da exploração de um estabelecimento industrial de tipo 1 ou de ti
 
 j) O início da exploração de estabelecimento industrial de tipo 3, em violação do disposto no artigo 34.º;
 
-k) A inobservância das condições de exploração do estabelecimento industrial fixadas no título digital de exploração ou no título digital de instalação e exploração, respetivamente, nos termos previstos no n.º 2 do artigo 25.º-B ou no n.º 2 do artigo 32.º e no n.º 6 do artigo 37.º;
+k) A inobservância das condições de exploração do estabelecimento industrial fixadas no título digital de exploração ou no título digital de instalação e exploração, respetivamente, nos termos previstos no n.º 2 do artigo 25.º -B ou no n.º 2 do artigo 32.º e no n.º 6 do artigo 39.º;
 
 l) A inobservância das condições de exploração de ZER fixadas no título digital de exploração nos termos previstos nos n.os 2 e 3 do artigo 50.º, ou ainda, aquando da respetiva atualização, nos termos do n.º 6 do artigo 52.º;
 
@@ -41,5 +41,7 @@ q) A infração ao disposto no n.º 4 do artigo 71.º
 3 - No caso das infrações referidas nas alíneas a), c), d), e), f), h), i) e j) do número anterior, os valores mínimos das coimas referidas no corpo do mesmo número são agravados para o dobro.
 
 4 - A negligência é punível com coima de valor reduzido a metade.
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2015-67485176), produz efeitos a partir de 2015-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

@@ -28,12 +28,16 @@ g) (Revogada.)
 
 h) Decisão desfavorável quanto à atribuição do número de controlo veterinário ou número de identificação individual, consoante se trate de operador no setor dos géneros alimentícios ou subprodutos de origem animal ou do setor dos alimentos para animais, respetivamente, quando tal atribuição seja exigível nos termos da legislação aplicável;
 
-i) Falta de apresentação da aprovação do projeto de arquitetura ou da informação prévia favorável, a que se refere o n.º 2 do artigo 17.º
+i) Falta de apresentação da aprovação do projeto de arquitetura ou da informação prévia favorável, a que se refere o n.º 2 do artigo 17.º;
 
-5 - O título digital de instalação pode ser emitido antes da decisão final nos procedimentos de licença ambiental, de título de utilização de recursos hídricos, de título de emissão de gases com efeito de estufa, de parecer ou licença de operação de gestão de resíduos, de atribuição do número de controlo veterinário ou do número de identificação individual e de autorização de equipamentos a instalar em estabelecimento industrial abrangidos por legislação específica, que são apenas condição do título digital de exploração do estabelecimento.
+j) Indeferimento do pedido do título de emissões para o ar (TEAR), inscrito no TUA.
+
+5 - O título digital de instalação pode ser emitido antes da decisão final nos procedimentos de licença ambiental, de título de utilização de recursos hídricos, de título de emissão de gases com efeito de estufa, de parecer ou licença de operação de gestão de resíduos, de título de emissões para o ar, de atribuição do número de controlo veterinário ou do número de identificação individual e de autorização de equipamentos a instalar em estabelecimento industrial abrangidos por legislação específica, que são apenas condição do título digital de exploração do estabelecimento.
 
 6 - O título digital de instalação é emitido de forma eletrónica e automática pelo «Balcão do empreendedor», sendo enviada notificação ao requerente, à entidade coordenadora, à câmara municipal territorialmente competente, às entidades públicas consultadas, bem como às entidades cuja consulta tenha sido dispensada ao abrigo do n.º 3 do artigo 23.º
 
 7 - Verificando-se uma causa de não emissão do título digital de instalação, nos termos previstos no n.º 4, o «Balcão do empreendedor» envia notificação às entidades referidas no número anterior.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

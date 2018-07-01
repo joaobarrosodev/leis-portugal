@@ -26,7 +26,9 @@ d) Indeferimento de título ou de decisão sobre o pedido de informação prévi
 
 e) Indeferimento do pedido de alvará de operação de gestão de resíduos, inscrito no TUA;
 
-f) Falta de decisão ou decisão desfavorável quanto à atribuição do número de controlo veterinário ou número de identificação individual, consoante se trate de operador no setor dos géneros alimentícios ou subprodutos de origem animal ou do setor dos alimentos para animais respetivamente, quando tal atribuição seja exigível nos termos da legislação aplicável.
+f) Falta de decisão ou decisão desfavorável quanto à atribuição do número de controlo veterinário ou número de identificação individual, consoante se trate de operador no setor dos géneros alimentícios ou subprodutos de origem animal ou do setor dos alimentos para animais respetivamente, quando tal atribuição seja exigível nos termos da legislação aplicável;
+
+g) Indeferimento do pedido do título de emissões para o ar, inscrito no TUA, ou a desconformidade com as condições constantes do mesmo.
 
 7 - A emissão de título digital de exploração é notificada, de forma eletrónica e automática, pelo «Balcão do empreendedor», ao requerente, à entidade coordenadora, à câmara municipal territorialmente competente, às entidades públicas consultadas, bem como às entidades cuja consulta tenha sido dispensada ao abrigo do n.º 3 do artigo 23.º
 
@@ -35,5 +37,7 @@ f) Falta de decisão ou decisão desfavorável quanto à atribuição do número
 9 - O requerente deve comunicar à entidade coordenadora a data de início da exploração com uma antecedência não inferior a cinco dias, sendo tal comunicação notificada automaticamente através do «Balcão do empreendedor» a todas as entidades consultadas, bem como às entidades cuja consulta tenha sido dispensada nos termos do n.º 3 do artigo 23.º
 
 10 - Verificando-se uma causa de não emissão do título de exploração, nos termos previstos no n.º 6, o «Balcão do empreendedor» envia notificação ao requerente e demais entidades referidas no n.º 7.
+
+> Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

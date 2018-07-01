@@ -12,12 +12,14 @@ b) For junto ao procedimento licença, autorização, aprovação, registo, pare
 
 c) For junto ao procedimento relatório de avaliação da conformidade com a legislação aplicável;
 
-d) For junto ao procedimento relatório de avaliação da conformidade com a legislação aplicável na área técnica da saúde e segurança no trabalho elaborado por entidade acreditada.
+d) For junto ao procedimento relatório de avaliação da conformidade com a legislação aplicável nas áreas técnicas da segurança alimentar e ou da saúde e segurança no trabalho elaborado por entidade acreditada.
 
 4 - (Revogado.)
 
 5 - (Revogado.)
 
 6 - O prazo para pronúncia da entidade consultada suspende-se na data em que é remetida à entidade coordenadora a solicitação a que se referem os n.os 7 e 8 do artigo 21.º, retomando o seu curso após a data da emissão do comprovativo eletrónico de regular instrução mencionado no n.º 12 do artigo 21.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2015-67485176), produz efeitos a partir de 2015-06-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

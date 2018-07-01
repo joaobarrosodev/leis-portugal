@@ -16,4 +16,8 @@ Estabelecimentos onde são exercidas as atividades económicas, que seguidamente
 
 (ver documento original)
 
+> Nota: [Declaração de Retificação n.º 29/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2015-67485176) 1. Na Parte 2-A, na coluna «atividade exercida a título individual ou em microempresa», correspondente à subclasse CAE 32400, onde se lê: «Fabrico de jogos e brinquedos (inclui confeção de bonecos de pano)» deve ler-se: «Fabrico de jogos e brinquedos (inclui confeção de miniaturas e de bonecos de pano)». 2. Na Parte 2-B, na coluna «atividade produtiva», correspondente à subclasse CAE 13920, onde se lê: «Confeção de bonecos de pano e de artigos têxteis para o lar» deve ler-se: «Confeção de artigos têxteis para o lar». 3. Na Parte 2-B, na coluna «atividade produtiva», correspondente à subclasse CAE 32400, onde se lê: «Todas (inclui fabrico de miniaturas)» deve ler-se: «Todas (inclui fabrico de miniaturas e de bonecos de pano)».
+
+> Retificado pelo/a [Declaração de Retificação n.º 29/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/29-2015-67485176), produz efeitos a partir de 2015-06-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01

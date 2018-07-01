@@ -102,8 +102,6 @@
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
 
-##### Subsecção I — Procedimento de autorização prévia individualizada
-
 [Artigo 20.º — Objeto do procedimento](anexo/artigo-0020.md)
 
 [Artigo 21.º — Pedido de título digital de instalação](anexo/artigo-0021.md)
@@ -119,10 +117,6 @@
 [Artigo 25.º-A — Vistoria prévia ao início da exploração](anexo/artigo-0025-a.md)
 
 [Artigo 25.º-B — Título digital de exploração](anexo/artigo-0025-b.md)
-
-##### Subsecção II — Procedimento de autorização prévia padronizada
-
-> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
 
 [Artigo 26.º — Objeto e âmbito do procedimento de autorização prévia padronizada](anexo/artigo-0026.md)
 
