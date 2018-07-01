@@ -68,4 +68,6 @@
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 3 do artigo 16.º)](anexo/anexo.md)

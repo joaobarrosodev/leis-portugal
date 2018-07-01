@@ -66,6 +66,10 @@ y) «Título Único Ambiental» ou «TUA»: o documento emitido de acordo com o 
 
 z) «Título de Utilização de Recursos Hídricos» ou «TURH»: a decisão, emitida de acordo com o Decreto-Lei n.º 226-A/2007, de 31 de maio, que permite o desenvolvimento de atividades que tem impactes significativo no estado das águas;
 
-aa) «Título de emissão de gases com efeito de estufa» ou «TEGEE»: a decisão emitida de acordo com o disposto no capítulo III do Decreto-Lei n.º 38/2013, de 15 de março, que permite a emissão dos gases com efeito de estufa, para uma parte ou para a totalidade da instalação, mediante prova de que o operador é capaz de monitorizar e comunicar as informações relativas a emissões de acordo com o Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012.
+aa) «Título de emissão de gases com efeito de estufa» ou «TEGEE»: a decisão emitida de acordo com o disposto no capítulo III do Decreto-Lei n.º 38/2013, de 15 de março, que permite a emissão dos gases com efeito de estufa, para uma parte ou para a totalidade da instalação, mediante prova de que o operador é capaz de monitorizar e comunicar as informações relativas a emissões de acordo com o Regulamento (UE) n.º 601/2012, da Comissão, de 21 de junho de 2012;
+
+bb) «Título de emissões para o ar» ou «TEAR», decisão emitida de acordo com o Decreto-Lei n.º 39/2018, de 11 de junho, que permite o desenvolvimento de atividades com emissões significativas de poluentes para o ar, e que faz parte integrante do TUA.
 
 2 - Os conceitos estabelecidos no número anterior prevalecem sobre os correspondentes conceitos ou definições constantes dos regimes jurídicos referidos no n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

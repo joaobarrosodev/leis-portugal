@@ -20,10 +20,14 @@ h) Do regime jurídico do licenciamento da instalação e da exploração dos ce
 
 i) Dos procedimentos ambientais previstos no regime jurídico de gestão de resíduos das explorações de depósitos minerais e de massas minerais, previsto no Decreto-Lei n.º 10/2010, de 4 de fevereiro, alterado pelo Decreto-Lei n.º 31/2013, de 22 de fevereiro;
 
-j) Dos procedimentos de avaliação de incidências ambientais, previstos nos artigos 33.º-R a 33.º-U da secção IV do Decreto-Lei n.º 172/2006, de 23 de agosto, alterado pelo Decreto-Lei n.º 215-B/2012, de 8 de outubro.
+j) Dos procedimentos de avaliação de incidências ambientais, previstos nos artigos 33.º-R a 33.º-U da secção IV do Decreto-Lei n.º 172/2006, de 23 de agosto, alterado pelo Decreto-Lei n.º 215-B/2012, de 8 de outubro;
+
+k) Regime da prevenção e controlo das emissões de poluentes para o ar, aprovado pelo Decreto-Lei n.º 39/2018, de 11 de junho.
 
 2 - O presente decreto-lei não prejudica os regimes de emissão de títulos de utilização dominial nas áreas sob jurisdição portuária nos termos da competência das administrações portuárias, designadamente, nos termos do artigo 13.º da Lei n.º 58/2005, de 29 de dezembro, alterada pelos Decretos-Leis n.os 245/2009, de 22 de setembro, 60/2012, de 14 de março, e 130/2012, de 22 de junho, e do n.º 3 do artigo 38.º do Decreto-Lei n.º 226-A/2007, de 31 de maio.
 
 3 - O procedimento de emissão do TUA relativo ao exercício de uma atividade abrangida pelos regimes específicos aplicáveis às atividades económicas é efetuado em articulação com os procedimentos aplicáveis ao abrigo daqueles regimes legais, sendo para o efeito assegurada a integração do Sistema Integrado de Licenciamento do Ambiente (SILiAmb) com as correspondentes plataformas eletrónicas através da Plataforma de Interoperabilidade da Administração Pública (iAP).
 
 4 - O LUA relativamente ao exercício de um uso ou de uma atividade no espaço marítimo nacional é efetuado em articulação com os procedimentos previstos e aplicáveis em matéria de ordenamento e gestão do espaço marítimo nacional, através do respetivo balcão único eletrónico, via iAP.
+
+> Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
