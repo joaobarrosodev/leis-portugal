@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Princípios e objectivos](artigo-0002.md)
@@ -36,13 +38,19 @@
 
 ### Capítulo II — Valores limite de emissão
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
+
 #### Secção I — Normas gerais
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 [Artigo 16.º — Objectivos e princípios](artigo-0016.md)
 
 [Artigo 17.º — Aplicação de VLE](artigo-0017.md)
 
 #### Secção II — Monitorização das emissões
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 [Artigo 18.º — Medições](artigo-0018.md)
 
@@ -58,6 +66,8 @@
 
 #### Secção III — Cumprimento de VLE
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
+
 [Artigo 24.º — Condições de cumprimento de VLE](artigo-0024.md)
 
 [Artigo 25.º — Tolerâncias](artigo-0025.md)
@@ -68,9 +78,13 @@
 
 #### Secção IV — Equipamento
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
+
 [Artigo 28.º — Metrologia](artigo-0028.md)
 
 ### Capítulo III — Descarga de poluentes atmosféricos
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 [Artigo 29.º — Normas de descarga para a atmosfera](artigo-0029.md)
 
@@ -81,6 +95,8 @@
 [Artigo 32.º — Normas relativas à construção de chaminés](artigo-0032.md)
 
 ### Capítulo IV — Fiscalização e sanções
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 
 [Artigo 33.º — Fiscalização](artigo-0033.md)
 
@@ -98,6 +114,8 @@
 
 ### Capítulo V — Disposições finais e transitórias
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
+
 [Artigo 40.º — Revisão de VLE e de limiares mássicos](artigo-0040.md)
 
 [Artigo 41.º — Aplicação às Regiões Autónomas](artigo-0041.md)
@@ -107,6 +125,8 @@
 [Artigo 43.º — Disposições transitórias aplicáveis às instalações existentes](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor](artigo-0044.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Elementos constituintes do plano de monitorização para o autocontrolo no caso de fontes múltiplas](anexo-i/anexo.md)
 

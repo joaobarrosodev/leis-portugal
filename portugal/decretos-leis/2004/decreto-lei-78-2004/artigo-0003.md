@@ -29,3 +29,5 @@ d) As instalações ou parte de instalações utilizadas exclusivamente para inv
 4 - O regime aplicável às instalações abrangidas pelo Decreto-Lei n.º 194/2000, de 21 de Agosto, relativo à prevenção e controlo integrados da poluição, e que sejam objecto de licença ambiental, prevalece sobre as disposições do presente diploma no que se refere às emissões atmosféricas, desde que o procedimento de licença ambiental esteja concluído à data de entrada em vigor do presente diploma.
 
 5 - A aplicação do presente diploma não prejudica o disposto no Decreto-Lei n.º 276/99, de 23 de Julho, relativo à qualidade do ar, pelo que as condições constantes dos planos de acção aí previstos, em particular no que respeita às emissões das instalações localizadas nas áreas afectas, prevalecem sobre os requisitos do presente diploma.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

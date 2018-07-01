@@ -9,3 +9,5 @@
 4 - As hottes laboratoriais não estão sujeitas a VLE, devendo, todavia, a cota máxima das respectivas chaminés ser sempre superior, em pelo menos 1 m, à cota máxima do próprio edifício.
 
 5 - As estufas de secagem de madeira e de folha de madeira existentes na indústria da fileira da madeira não estão sujeitas a VLE, devendo, todavia, a cota máxima das respectivas chaminés ser sempre superior, em pelo menos 1 m, à cota máxima do obstáculo próximo mais desfavorável.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

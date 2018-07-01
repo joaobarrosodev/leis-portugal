@@ -71,3 +71,9 @@ m) Violação da altura mínima das chaminés, nos termos previstos no n.º 2 do
 n) Não cumprimento das condições de controlo das emissões impostas no n.º 5 do artigo 30.º;
 
 o) Não cumprimento das normas relativas à construção de chaminés, previstas no artigo 32.º
+
+3 - A tentativa e a negligência são puníveis, sendo nesse caso reduzidos para metade os limites mínimos e máximos das coimas referidos no presente artigo.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 126/2006 - Diário da República n.º 126/2006, Série I de 2006-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2006-537861), em vigor a partir de 2006-03-04

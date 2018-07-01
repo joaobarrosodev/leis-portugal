@@ -9,3 +9,5 @@
 4 - São obrigatoriamente comunicadas à CCDR competente, num prazo de quarenta e oito horas, as situações abrangidas pelo disposto no n.º 1, com excepção dos períodos de arranque e paragem programados.
 
 5 - As CCDR remetem mensalmente ao IA todas as notificações recebidas referentes às fontes de emissão abrangidas pelo disposto no n.º 1 do artigo 20.º
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

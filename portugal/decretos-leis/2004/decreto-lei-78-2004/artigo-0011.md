@@ -9,3 +9,5 @@
 4 - Nas situações previstas no número anterior, a CCDR adopta as providências que entenda necessárias, designadamente a imposição de medidas adicionais para que o funcionamento da instalação regresse à normalidade, ou, caso se justifique, a suspensão da actividade, nos termos do artigo 26.º
 
 5 - As situações de funcionamento deficiente ou de avaria do equipamento não podem, em circunstância alguma, exceder um total de cento e setenta horas em cada ano civil.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

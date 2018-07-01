@@ -17,3 +17,5 @@ c) Nenhum valor médio horário excede em mais de 100% o VLE, quando se trate de
 5 - Se dois ou mais equipamentos independentes forem instalados ou alterados de modo que os respectivos efluentes gasosos sejam emitidos por uma única chaminé comum, tendo em conta factores técnicos e económicos, o complexo formado deve ser considerado uma única fonte de emissão.
 
 6 - Para efeitos do disposto no número anterior, são fixados VLE específicos através das portarias referidas no n.º 1 do artigo 17.º
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

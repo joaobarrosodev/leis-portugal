@@ -11,3 +11,5 @@ c) Promoção da educação ambiental visando o esclarecimento, a formação e a
 d) Lançamento de programas de investigação e de desenvolvimento no domínio da prevenção e controlo da poluição;
 
 e) Elaboração e manutenção de um inventário nacional de fontes de emissão de poluentes atmosféricos.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

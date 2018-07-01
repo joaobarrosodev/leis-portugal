@@ -13,3 +13,5 @@
 6 - As secções da chaminé onde se proceda às amostragens e as respectivas plataformas devem satisfazer os requisitos estabelecidos na norma portuguesa em vigor.
 
 7 - Nos casos em que não seja aplicável o n.º 6, e desde que tecnicamente justificado, podem ser estabelecidas secções de amostragem alternativas à mencionada no número anterior, de acordo com o disposto no artigo 22.º
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

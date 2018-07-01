@@ -8,4 +8,8 @@
 
 4 - Em caso de concurso de infractores, a responsabilidade pelo dano é solidária.
 
-5 - O pedido de indemnização fundado na violação das disposições do presente diploma será sempre deduzido perante os tribunais comuns.
+5 - (Revogado).
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2006 - Diário da República n.º 126/2006, Série I de 2006-07-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2006-537861), em vigor a partir de 2006-03-04

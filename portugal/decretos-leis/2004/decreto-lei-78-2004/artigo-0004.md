@@ -113,3 +113,5 @@ xx) «Substâncias» os elementos e compostos químicos no estado natural ou pro
 zz) «Tectos de emissão nacionais» a quantidade máxima de uma substância, expressa em unidades de massa, que pode ser emitida a nível nacional durante um ano civil;
 
 aaa) «Valor limite de emissão ou VLE» a massa de um poluente atmosférico, expressa em termos de determinados parâmetros específicos, em concentração, percentagem e ou nível de uma emissão que não deve ser excedida durante um ou mais períodos determinados e calculada em condições normais de pressão e temperatura.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

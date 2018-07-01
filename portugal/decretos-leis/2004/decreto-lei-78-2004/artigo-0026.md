@@ -15,3 +15,5 @@ c) Adopte qualquer outra medida que promova a rápida redução das emissões do
 4 - O disposto no número anterior não se aplica se estiver em causa uma instalação cujo funcionamento seja considerado imprescindível ao interesse público, reconhecido por despacho conjunto dos Ministros da tutela e das Cidades, Ordenamento do Território e Ambiente.
 
 5 - A CCDR deve manter o IA e a entidade coordenadora do licenciamento informados aquando da ocorrência e desenvolvimentos de situações como as previstas nos números anteriores.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

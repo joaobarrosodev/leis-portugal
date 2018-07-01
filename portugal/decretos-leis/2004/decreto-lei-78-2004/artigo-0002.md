@@ -11,3 +11,5 @@ b) O fomento de iniciativas públicas e privadas ou de parcerias destinadas a pr
 c) A promoção de políticas e medidas concretas que permitam, num quadro global, coordenar e articular esforços na redução das emissões de gases com efeito de estufa originados em instalações abrangidas pelo presente diploma;
 
 d) A adopção de medidas adequadas à progressiva redução e ao controlo dos efeitos da transferência de poluição atmosférica a longas distâncias, designadamente numa perspectiva transfronteiriça.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01

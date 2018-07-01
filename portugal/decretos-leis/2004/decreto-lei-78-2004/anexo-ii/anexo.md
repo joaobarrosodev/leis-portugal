@@ -39,3 +39,5 @@ r) Indicação dos equipamentos de medição utilizados.
 Anexos: detalhes sobre o sistema de qualidade utilizado; certificados de calibração dos equipamentos de medição; cópias de outros dados de suporte essenciais.
 
 (nota *) Deverá ser remetida apenas no primeiro relatório, ou sempre que ocorra uma alteração substancial.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
