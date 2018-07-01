@@ -4,40 +4,6 @@
 
 [Artigo 1.º — Objectivo](artigo-0001.md)
 
-[Artigo 2.º — Âmbito](artigo-0002.md)
-
-[Artigo 3.º — Definições](artigo-0003.md)
-
 [Artigo 4.º — Valores-limite nacionais de emissão](artigo-0004.md)
 
-[Artigo 5.º — Objectivos ambientais intermédios](artigo-0005.md)
-
-[Artigo 6.º — Programas nacionais](artigo-0006.md)
-
-[Artigo 9.º — Relatórios da Comissão](artigo-0009.md)
-
-[Artigo 10.º — Revisão](artigo-0010.md)
-
-[Artigo 11.º — Cooperação com países terceiros](artigo-0011.md)
-
-[Artigo 12.º — Relatórios sobre as emissões de navios e aeronaves](artigo-0012.md)
-
-[Artigo 13.º — Comité](artigo-0013.md)
-
-[Artigo 14.º — Sanções](artigo-0014.md)
-
-[Artigo 15.º — Transposição](artigo-0015.md)
-
-[Artigo 16.º — Entrada em vigor](artigo-0016.md)
-
-[Artigo 17.º — Destinatários](artigo-0017.md)
-
 [ANEXO I](anexo-i/anexo.md)
-
-## ANEXO II
-
-[Valores-limite de emissão aplicáveis ao SO2, NOx e COV](anexo-ii/valores-limite-de-emissao-aplicaveis-ao-so2-nox-e-cov.md)
-
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/76ebdcc1-82af-4813-8bf3-7f95079cb211.0015.02/DOC_1#src.E0001)) Ver p. 1 do presente Jornal Oficial.
