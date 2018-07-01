@@ -5,3 +5,5 @@
 2 - As autoridades administrativas e policiais prestam auxílio aos funcionários da ASAE no exercício das suas funções de fiscalização.
 
 3 - Deve ser facultada aos elementos dos serviços de inspecção toda a informação necessária ao exercício da actividade fiscalizadora.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

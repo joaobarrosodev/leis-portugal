@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Tipos de agências de viagens e turismo](artigo-0002.md)
@@ -16,7 +18,11 @@
 
 ### Capítulo II — Requisitos de acesso à actividade das agências de viagens e turismo
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 #### Secção I — Regime geral
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
 
 [Artigo 6.º — Requisitos de acesso à actividade](artigo-0006.md)
 
@@ -28,6 +34,8 @@
 
 #### Secção II — Regimes especiais
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 [Artigo 10.º — Livre prestação de serviços](artigo-0010.md)
 
 [Artigo 11.º — Instituições de economia social](artigo-0011.md)
@@ -36,13 +44,19 @@
 
 ### Capítulo III — Exercício da actividade das agências de viagens e turismo
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 #### Secção I — Princípios gerais
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
 
 [Artigo 13.º — Transportador público rodoviário](artigo-0013.md)
 
 [Artigo 14.º — Livro de reclamações](artigo-0014.md)
 
 #### Secção II — Viagens
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
 
 [Artigo 15.º — Noção e espécies](artigo-0015.md)
 
@@ -51,6 +65,8 @@
 [Artigo 17.º — Obrigações acessórias](artigo-0017.md)
 
 #### Secção III — Viagens organizadas
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
 
 [Artigo 18.º — Programas de viagem](artigo-0018.md)
 
@@ -76,11 +92,15 @@
 
 ### Capítulo IV — Da responsabilidade das agências de viagem perante os seus clientes
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 [Artigo 29.º — Princípios gerais](artigo-0029.md)
 
 [Artigo 30.º — Limites](artigo-0030.md)
 
 ### Capítulo V — Das garantias dos consumidores
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
 
 [Artigo 31.º — Fundo de garantia de viagens e turismo](artigo-0031.md)
 
@@ -95,6 +115,8 @@
 [Artigo 36.º — Exclusão da cobertura do seguro de responsabilidade civil](artigo-0036.md)
 
 ### Capítulo VI — Da fiscalização e sanções
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
 
 [Artigo 37.º — Entidade fiscalizadora competente](artigo-0037.md)
 
@@ -113,6 +135,8 @@
 [Artigo 44.º — Produto das coimas](artigo-0044.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
 
 [Artigo 45.º — Tramitação desmaterializada](artigo-0045.md)
 

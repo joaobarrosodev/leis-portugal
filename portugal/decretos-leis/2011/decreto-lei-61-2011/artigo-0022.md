@@ -9,3 +9,5 @@
 4 - A cessão vincula também os terceiros prestadores de serviços, devendo a agência comunicar-lhes tal facto no prazo de 48 horas.
 
 5 - Caso não seja possível a cessão da posição contratual prevista no n.º 1 por força dos regulamentos de transportes aplicáveis, deve tal informação ser prestada, por escrito, ao cliente, no momento da reserva.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

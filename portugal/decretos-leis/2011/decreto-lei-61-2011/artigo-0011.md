@@ -14,4 +14,6 @@ d) Não sejam utilizados meios publicitários para a sua promoção dirigidos ao
 
 3 - As entidades referidas no n.º 1 devem contratar um seguro de responsabilidade civil que cubra os riscos decorrentes das viagens a realizar.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544), em vigor a partir de 2012-08-29

@@ -11,3 +11,5 @@ b) O transporte de clientes pelos empreendimentos turísticos e agentes de anima
 c) A venda de serviços de empresas transportadoras feita pelos seus agentes ou por outras empresas transportadoras com as quais tenham serviços combinados.
 
 3 - Entende-se por meios de transporte próprios aqueles que são propriedade da empresa, bem como aqueles em que a empresa utilizadora seja a locatária.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

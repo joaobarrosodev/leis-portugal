@@ -13,3 +13,5 @@ c) Um representante da Associação Portuguesa das Agências de Viagens e Turism
 d) Um representante de associação de defesa do consumidor a designar pelo requerente.
 
 3 - A comissão arbitral delibera no prazo máximo de 20 dias após a sua convocação, sendo a deliberação tomada por maioria dos membros presentes, tendo o presidente voto de qualidade.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

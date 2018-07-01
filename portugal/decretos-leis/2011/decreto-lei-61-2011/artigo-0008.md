@@ -30,4 +30,6 @@ e) A alteração de qualquer outro elemento integrante do registo.
 
 4 - Pela inscrição de cada agência de viagens e turismo é devida ao Turismo de Portugal, I.P., uma taxa no valor de (euro) 750, atualizado automaticamente a 1 de março de cada ano com base na variação do índice médio de preços no consumidor no continente relativo ao ano anterior, excluindo a habitação, e publicado no Instituto Nacional de Estatística, I.P.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2014 - Diário da República n.º 32/2014, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2014-572452), em vigor a partir de 2014-02-15

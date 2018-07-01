@@ -23,3 +23,5 @@ e) O prestador de serviços de alojamento não puder ser responsabilizado pela d
 6 - Quando as agências intervierem como meras intermediárias em vendas ou reservas de serviços avulsos solicitados pelo cliente, apenas são responsáveis pela correcta emissão dos títulos de alojamento e de transporte.
 
 7 - Consideram-se clientes, para efeitos do disposto no presente artigo, todos os beneficiários da prestação de serviços, ainda que não tenham sido partes no contrato.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

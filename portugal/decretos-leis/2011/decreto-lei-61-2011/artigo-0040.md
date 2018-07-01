@@ -42,6 +42,8 @@ b) A violação ao disposto no n.º 4 do artigo 8.º
 
 6 - A infracção ao disposto no artigo 14.º constitui contra-ordenação punida nos termos previstos no Decreto-Lei n.º 156/2005, de 15 de Setembro, alterado pelo Decreto-Lei n.º 371/2007, de 6 de Novembro, pelo Decreto-Lei n.º 118/2009, de 19 de Maio, e pelo Decreto-Lei n.º 317/2009, de 30 de Outubro.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 128/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2014-56384880), em vigor a partir de 2014-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544), em vigor a partir de 2012-08-29

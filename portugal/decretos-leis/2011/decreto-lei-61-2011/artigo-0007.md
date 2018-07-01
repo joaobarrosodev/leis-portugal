@@ -28,4 +28,6 @@ e) Comprovativo do pagamento da taxa a que se refere o n.º 4 do artigo 8.º
 
 6 - Uma vez regularmente efectuada a mera comunicação prévia, o requerente pode iniciar a actividade, desde que se encontre paga a taxa a que se refere o n.º 4 do artigo 8.º
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544), em vigor a partir de 2012-08-29

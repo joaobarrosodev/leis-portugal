@@ -14,4 +14,6 @@ b) (euro) 10 000, as agências organizadoras e as que sejam simultaneamente vend
 
 6 - A contribuição referida no número anterior é efetuada no prazo de 30 dias a contar da data da notificação do Turismo de Portugal, I. P., devendo a agência, em simultâneo, facultar o acesso à informação empresarial simplificada (IES) que tenha apresentado para efeitos fiscais, para comprovação do seu volume de negócios e apuramento do escalão que lhe seja aplicável e respetivo montante a contribuir, nos termos do anexo referido número anterior.
 
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 199/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/199-2012-174544)

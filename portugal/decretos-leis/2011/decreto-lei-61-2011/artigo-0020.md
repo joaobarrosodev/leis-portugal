@@ -37,3 +37,5 @@ o) Assistência devida a clientes nos termos previstos no artigo 28.º
 4 - O contrato deve conter a indicação de que o grupo e a classificação do alojamento utilizado são determinados pela legislação do Estado de acolhimento.
 
 5 - O contrato deve ser acompanhado de cópia, em papel ou noutro suporte duradouro facilmente acessível pelo cliente, da ou das apólices de seguro vendidas pela agência de viagens no quadro desse contrato, nos termos da alínea f) do n.º 2 do artigo 3.º
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

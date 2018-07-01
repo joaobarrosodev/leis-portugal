@@ -9,3 +9,5 @@
 4 - As agências de viagens e turismo que acedam à profissão de transportador público rodoviário, interno ou internacional de passageiros, podem efectuar todo o tipo de transporte ocasional com veículos automóveis pesados de passageiros.
 
 5 - As agências de viagens e turismo previstas no n.º 1 podem alugar os meios de transporte a outras agências.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

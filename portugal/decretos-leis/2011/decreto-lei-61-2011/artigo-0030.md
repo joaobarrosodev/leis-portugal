@@ -25,3 +25,5 @@ c) O valor declarado pelo cliente, quanto aos artigos depositados à guarda do e
 4 - As agências têm direito de regresso sobre os fornecedores de bens e serviços relativamente às quantias pagas no cumprimento da obrigação de indemnizar prevista nos números anteriores.
 
 5 - A responsabilidade da agência por danos não corporais pode ser contratualmente limitada ao valor correspondente a cinco vezes o preço do serviço vendido.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

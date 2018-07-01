@@ -11,3 +11,5 @@
 5 - Caso se verifique alguma deficiência na execução do contrato relativamente a serviços de alojamento e transporte, o cliente deve, sempre que possível, contactar a agência de viagens, através dos meios previstos nas alíneas b) e c) do artigo 21.º, para que esta possa assegurar, em tempo útil, a prestação de serviços equivalentes aos contratados.
 
 6 - Quando não seja possível contactar a agência de viagens nos termos previstos no número anterior ou quando esta não assegure, em tempo útil, a prestação de serviços equivalentes aos contratados, o cliente pode contratar com terceiros serviços de alojamento e transporte não incluídos no contrato, a expensas da agência de viagens.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01

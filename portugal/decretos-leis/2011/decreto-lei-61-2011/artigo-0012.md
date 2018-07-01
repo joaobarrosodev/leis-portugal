@@ -5,3 +5,5 @@
 2 - O pedido de inscrição no RNAAT por agências de viagens e turismo é instruído com os documentos identificados nas alíneas d) a g) do n.º 3 do artigo 11.º do Decreto-Lei n.º 108/2009, de 15 de Maio.
 
 3 - As agências de viagens e turismo ficam isentas do pagamento da taxa devida pela inscrição no RNAAT.
+
+> Revogado pelo/a Artigo 54.º do/a [Decreto-Lei n.º 17/2018 - Diário da República n.º 48/2018, Série I de 2018-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/17-2018-114832293), em vigor a partir de 2018-07-01
