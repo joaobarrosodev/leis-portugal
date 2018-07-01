@@ -18,10 +18,12 @@ Taxa Comparticipação t(índice n) - Comparticipação do Estado sobre o medica
 
 Embalagens t(índice n) - N.º de embalagens dispensadas do medicamento no trimestre em análise.
 
-3 - Os custos referidos no n.º 1 correspondem ao somatório da remuneração específica paga às farmácias, no trimestre em análise (t(índice n)), de acordo com os valores constantes do n.º 2 do artigo 2.º
+3 - Os custos referidos no n.º 1 correspondem ao somatório da remuneração específica paga às farmácias, no trimestre em análise (tn), de acordo com os valores constantes do n.º 2 do artigo 2.º, com exclusão do IVA.
 
 4 - No caso de se verificar que a diferença entre a poupança e os custos é negativa (S-C), no mês seguinte ao apuramento daquela diferença haverá um desconto automático, que será abatido aos montantes devidos pelo Ministério da Saúde pela dispensa de medicamentos em farmácia apurados pelo Centro de Conferência de Faturas.
 
-5 - O desconto a que se refere o número anterior é proporcional ao valor da faturação com medicamentos comparticipados de cada farmácia.
+5 - O desconto a que se refere o número anterior será proporcional à remuneração específica recebida por cada farmácia no período em causa.
 
 6 - As farmácias emitem as notas de crédito necessárias à regularização contabilística do desconto previsto no número anterior no prazo máximo de um mês após a efetivação do desconto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 188/2018 - Diário da República n.º 124/2018, Série I de 2018-06-29](https://diariodarepublica.pt/dr/detalhe/portaria/188-2018-115609038), em vigor a partir de 2018-07-01
