@@ -6,7 +6,7 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Atividade de rent-a-car](artigo-0002.md)
+[Artigo 2.º — Atividade de rent-a-car e sharing](artigo-0002.md)
 
 [Artigo 3.º — Acesso à atividade](artigo-0003.md)
 
@@ -22,19 +22,31 @@
 
 [Artigo 8.º — Veículos automóveis de matrícula estrangeira](artigo-0008.md)
 
-### Capítulo III — Contrato de aluguer de veículos de passageiros sem condutor
+### Capítulo III — Contrato de aluguer de rent-a-car e sharing
 
-[Artigo 9.º — Forma e conteúdo](artigo-0009.md)
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 47/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2018-115552673), em vigor a partir de 2018-07-01
+
+[Artigo 9.º — Forma e conteúdo do contrato de rent-a-car](artigo-0009.md)
+
+[Artigo 9.º-A — Forma e conteúdo do contrato de sharing](artigo-0009-a.md)
+
+[Artigo 9.º-B — Convolação em contrato de rent-a-car](artigo-0009-b.md)
+
+[Artigo 9.º-C — Plataforma eletrónica](artigo-0009-c.md)
 
 [Artigo 10.º — Cláusulas contratuais gerais](artigo-0010.md)
 
-[Artigo 11.º — Reserva](artigo-0011.md)
+[Artigo 11.º — Reserva no contrato de rent-a-car](artigo-0011.md)
+
+[Artigo 11.º-A — Reserva no contrato de sharing](artigo-0011-a.md)
 
 [Artigo 12.º — Deveres do locador](artigo-0012.md)
 
 [Artigo 13.º — Contrato adicional](artigo-0013.md)
 
-[Artigo 14.º — Registo dos contratos](artigo-0014.md)
+[Artigo 14.º — Registo dos contratos de rent-a-car](artigo-0014.md)
+
+[Artigo 14.º-A — Registos dos contratos de sharing](artigo-0014-a.md)
 
 [Artigo 15.º — Documentação que deve acompanhar o veículo](artigo-0015.md)
 

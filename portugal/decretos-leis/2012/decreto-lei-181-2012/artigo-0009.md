@@ -1,4 +1,4 @@
-###### Artigo 9.º — Forma e conteúdo
+###### Artigo 9.º — Forma e conteúdo do contrato de rent-a-car
 
 1 - O contrato de aluguer de veículos de passageiros sem condutor é reduzido a escrito e assinado pelas partes contratantes, devendo existir sempre um exemplar em português.
 
@@ -10,23 +10,25 @@ a) A identificação das partes;
 
 b) A identificação do veículo alugado;
 
-c) O preço a pagar, com descrição de todos os seus componentes fixos e variáveis ou, quando não for possível indicar o preço exato, o método de cálculo do preço e o valor total expectável, bem como menção do imposto aplicável;
+c) O preço total a pagar, com descrição de todos os seus componentes fixos e variáveis, incluindo o montante devido, ou respetiva forma de cálculo, no caso de devolução do veículo com nível inferior de combustível àquele que tinha à data do seu levantamento, bem como a menção do imposto aplicável, sem prejuízo do disposto no n.º 4;
 
-d) As importâncias recebidas pelo locador a título de caução;
+d) Indicação do nível de combustível no depósito à data do levantamento do veículo;
 
-e) Os serviços complementares convencionados, respetivo preço e condições, e, tratando-se de seguros, as suas coberturas e exclusões;
+e) As importâncias recebidas pelo locador a título de caução;
 
-f) A data e local do início e fim do aluguer, bem como as condições a observar pelo locatário aquando da entrega do veículo no termo do contrato, com menção clara de que a devolução do veículo com nível de combustível inferior ao que tinha à data do seu levantamento pode implicar a cobrança de determinado valor a fixar de acordo com o n.º 9;
+f) Os serviços complementares convencionados, respetivo preço e condições, e, tratando-se de seguros, as suas coberturas e exclusões;
 
-g) O nome, endereço e número de telefone do serviço de assistência.
+g) A data, hora e local do início e fim do aluguer, bem como as condições a observar pelo locatário aquando da entrega do veículo no termo do contrato;
 
-4 - O locador pode recusar o aluguer, quando o cliente não ofereça garantias de cumprimento do contrato.
+h) O nome, endereço e número de telefone do serviço de assistência.
 
-5 - O locador pode retirar ao locatário o veículo alugado antes do termo do contrato, bem como rescindir o contrato, nos termos da lei, com fundamento em incumprimento das cláusulas contratuais.
+4 - Sempre que o locador intervenha no contrato de aluguer de veículo sem condutor enquanto prestador de um serviço contratado pelo locatário a terceiro, na modalidade de voucher pré-pago ou outra modalidade que envolva o pré-pagamento do serviço junto de terceiro, o preço total a pagar cobre apenas o preço dos serviços complementares que venham a ser convencionados diretamente entre o locador e o locatário, devendo a referência àquela modalidade de pagamento constar expressamente do contrato.
 
-6 - Em caso de alteração das condições inicialmente acordadas, nomeadamente pela contratação de serviços adicionais, a mesma deve constar de documento autónomo, assinado pelo locatário.
+5 - O locador pode recusar o aluguer quando o cliente não ofereça garantias de cumprimento do contrato.
 
-7 - Sem prejuízo do disposto no Decreto-Lei n.º 446/85, de 25 de outubro, alterado pelo Decreto-Lei n.º 220/95, de 31 de agosto, pelo Decreto-Lei n.º 249/99, de 7 de julho, e pelo Decreto-Lei n.º 323/2001, de 17 de dezembro, são proibidas e nulas as cláusulas contratuais que estabeleçam:
+6 - O locador pode retirar ao locatário o veículo alugado antes do termo do contrato, bem como rescindir o contrato, nos termos da lei, com fundamento em incumprimento das cláusulas contratuais.
+
+7 - Sem prejuízo do disposto no Decreto-Lei n.º 446/85, de 25 de outubro, na sua redação atual, são proibidas e nulas as cláusulas contratuais que estabeleçam:
 
 a) A aceitação pelo locatário de vícios não aparentes ou não reconhecíveis no veículo;
 
@@ -40,6 +42,14 @@ e) Que a celebração do contrato fica dependente da autorização do locatário
 
 f) Que a celebração do contrato fica dependente da celebração de outros contratos, designadamente de seguros não obrigatórios.
 
-8 - Nos casos em que o locatário devolva o veículo com o nível de combustível inferior àquele que tinha à data do seu levantamento, o locador pode cobrar um valor fixado de acordo com o princípio da proporcionalidade, que não ultrapasse a média dos custos incorridos pelo locador para o reabastecimento dos veículos, devendo a média ser calculada, em cada estabelecimento, tendo por base os custos relativos à afetação de recursos humanos e à deslocação do veículo para o reabastecimento.
+g) O acionamento da caução por danos no veículo, provocados ou não pelo locatário, sem prévia informação e prova dos danos em causa.
+
+8 - Em caso de alteração das condições inicialmente acordadas, nomeadamente pela contratação de serviços adicionais, a mesma deve constar de documento autónomo, assinado pelo locatário.
+
+9 - Nos casos em que o locatário devolva o veículo com o nível de combustível inferior àquele que tinha à data do seu levantamento, o locador pode cobrar ao locatário um valor proporcional face aos custos incorridos para o abastecimento, não devendo cobrar qualquer valor adicional quando o veículo seja devolvido com o mesmo nível de combustível registado no início do aluguer.
+
+10 - Em alternativa ao disposto no n.º 1, e desde que respeitadas as condições previstas no presente artigo, o contrato pode igualmente ser celebrado em suporte eletrónico, sem prejuízo da disponibilidade dos elementos do contrato durante a utilização do veículo na atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2018-115552673), em vigor a partir de 2018-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 207/2015 - Diário da República n.º 187/2015, Série I de 2015-09-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2015-70373436), em vigor a partir de 2015-09-29

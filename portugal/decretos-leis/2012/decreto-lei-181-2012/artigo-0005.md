@@ -6,4 +6,6 @@
 
 a) Proibição legal para o exercício do comércio;
 
-b) Condenação, com trânsito em julgado, por infrações cometidas às normas relativas ao regime das prestações de natureza retributiva, ou às condições de higiene e segurança no trabalho, à proteção do ambiente e à responsabilidade profissional, nos casos em que tenha sido decretada a interdição do exercício da atividade de rent-a-car, ou inibição do exercício do comércio por ter sido declarada a falência ou insolvência, enquanto não for levantada a inibição ou a reabilitação do falido.
+b) Condenação, com trânsito em julgado, por infrações, de natureza penal ou contraordenacional, a normas relativas às prestações de natureza retributiva, às condições de higiene e segurança no trabalho, à proteção do ambiente e à responsabilidade profissional, desde que tenha sido acessoriamente decretada a interdição do exercício da atividade de rent-a-car ou de sharing, e até à respetiva reabilitação, ou ainda em caso de inibição do exercício do comércio por ter sido declarada a falência ou insolvência, enquanto não for levantada a inibição.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2018-115552673), em vigor a partir de 2018-07-01

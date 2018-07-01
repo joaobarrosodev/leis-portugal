@@ -1,3 +1,5 @@
 ###### Artigo 8.º — Veículos automóveis de matrícula estrangeira
 
-Os veículos automóveis de matrícula estrangeira em regime de aluguer sem condutor, admitidos temporariamente no território nacional, apenas podem ser realugados nos termos previstos no artigo 37.º do Código do Imposto sobre Veículos, aprovado pela Lei n.º 22-A/2007, de 29 de junho, alterada pela Lei n.º 67-A/2007, de 31 de dezembro, pela Lei n.º 44/2008, de 27 de agosto, pela Lei n.º 64-A/2008, de 31 e de dezembro, pela Lei n.º 3-B/2010, de 28 de abril, pela Lei n.º 55-A/2010, de 31 de dezembro, e pela Lei n.º 64-B/2011, de 30 de dezembro.
+Os veículos automóveis de matrícula estrangeira em regime de aluguer sem condutor, admitidos temporariamente no território nacional, apenas podem ser realugados nos termos previstos no artigo 37.º do Código do Imposto sobre Veículos, aprovado pela Lei n.º 22-A/2007, de 29 de junho, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 47/2018 - Diário da República n.º 117/2018, Série I de 2018-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2018-115552673), em vigor a partir de 2018-07-01
