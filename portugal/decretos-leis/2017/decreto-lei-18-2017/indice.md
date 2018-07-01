@@ -102,6 +102,8 @@
 
 [Artigo 40.º — Produção de efeitos](artigo-0040.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Especificidades estatutárias](anexo-i/anexo.md)
 
 [Anexo II — ESTATUTOS DOS HOSPITAIS, CENTROS HOSPITALARES E INSTITUTOS PORTUGUESES DE ONCOLOGIA, E. P. E.](anexo-ii/anexo.md)

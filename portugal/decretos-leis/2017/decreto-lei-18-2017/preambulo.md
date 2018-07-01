@@ -17,5 +17,3 @@ Assim, em cumprimento do previsto no programa do Governo, com vista entre outros
 Assim:
 
 Ao abrigo do disposto no Decreto-Lei n.º 133/2013, de 3 de outubro, alterado pela Lei n.º 75-A/2014, de 30 de setembro, e nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 105.º, Decreto-Lei n.º 52/2022 - Diário da República n.º 150/2022, Série I de 2022-08-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2022-187049881) revoga o presente diploma, sem prejuízo do regime transitório constante do seu artigo 104.º.

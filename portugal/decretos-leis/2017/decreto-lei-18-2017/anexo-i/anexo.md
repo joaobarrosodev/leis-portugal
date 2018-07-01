@@ -19,3 +19,5 @@ MAPA III
 (a que se refere o n.º 1 do artigo 32.º)
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 44/2018 - Diário da República n.º 115/2018, Série I de 2018-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2018-115524263), em vigor a partir de 2018-07-01
