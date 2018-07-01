@@ -1,0 +1,61 @@
+###### Artigo 6.º — Requisitos de informação dos contratos celebrados à distância e dos contratos celebrados fora do estabelecimento comercial
+
+1. Antes de o consumidor ficar vinculado por um contrato à distância ou celebrado fora do estabelecimento comercial ou por uma proposta correspondente, o profissional faculta ao consumidor, de forma clara e compreensível, as seguintes informações:
+
+a) Características principais dos bens ou serviços, na medida adequada ao suporte utilizado e aos bens e serviços em causa;
+
+b) Identidade do profissional, como o seu nome, firma ou denominação social;
+
+c) Endereço geográfico no qual o profissional está estabelecido, o seu número de telefone e de fax, bem como o seu endereço de correio electrónico, se existirem, para permitir ao consumidor contactá-lo rapidamente e comunicar com ele de modo eficaz e, se for o caso, o endereço geográfico e a identidade do profissional por conta de quem actua;
+
+d) No caso de ser diferente do endereço comunicado no termos da alínea c), o endereço geográfico do estabelecimento comercial do profissional e, se aplicável, o do profissional por conta de quem actua, onde o consumidor possa apresentar uma reclamação;
+
+e) Preço total dos bens ou serviços, incluindo impostos e taxas ou, quando devido à natureza dos bens ou serviços o preço não puder ser calculado de forma antecipada, a forma como o preço é calculado, bem como, se for caso disso, todos os encargos suplementares de transporte, de entrega e postais, e quaisquer outros custos ou, quando tais encargos não puderem ser razoavelmente calculados de forma antecipada, indicação de que podem ser exigíveis. No caso de um contrato de duração indeterminada ou que inclua uma assinatura, o preço total inclui os custos totais por período de facturação. No caso de se tratar de contratos com uma tarifa fixa, o preço total equivale igualmente aos custos mensais totais. Sempre que os custos totais não puderem ser razoavelmente calculados de forma antecipada, deve ser apresentada a forma de calcular o preço;
+
+f) Custo da utilização do meio de comunicação à distância para a celebração do contrato, sempre que esse custo for calculado numa base diferente da tarifa de base;
+
+g) Modalidades de pagamento, de entrega, de execução, a data-limite em que o profissional se compromete a entregar os bens ou a prestar os serviços, bem como, se for caso disso, o sistema de tratamento de reclamações do profissional;
+
+h) Sempre que exista um direito de retractação, as condições, o prazo e o procedimento de exercício desse direito nos termos do artigo 11.º, n.º 1, bem como modelo de formulário de retractação apresentado no anexo I, Parte B;
+
+i) Se aplicável, a indicação de que o consumidor tem de suportar os custos da devolução dos bens em caso de retractação e, no caso dos contratos à distância, se os bens, pela sua natureza, não puderem ser devolvidos normalmente pelo correio, os custos da devolução dos bens;
+
+j) Sempre que o consumidor exercer o direito de retractação após ter apresentado um pedido nos termos do artigo 7.º, n.º 3, ou do artigo 8.º, n.º 8, a informação de que o consumidor terá a responsabilidade de pagar ao profissional custos razoáveis nos termos do artigo 14.º, n.º 3;
+
+k) Sempre que não se aplique o direito de retractação nos termos do artigo 16.º, a informação de que o consumidor não beneficia de um direito de retractação ou, se for caso disso, as circunstâncias em que o consumidor perde o seu direito de retractação;
+
+l) Aviso da existência de uma garantia legal de conformidade dos bens;
+
+m) Se aplicável, a existência e condições de assistência pós-venda, de serviços pós-venda e de garantias comerciais;
+
+n) Existência de códigos de conduta relevantes, na acepção do artigo 2.º, alínea f), da Directiva 2005/29/CE, e modo de obter as respectivas cópias, se aplicável;
+
+o) Duração do contrato, se aplicável, ou, se o contrato for de duração indeterminada ou de renovação automática, as condições para a sua rescisão;
+
+p) Se aplicável, duração mínima das obrigações dos consumidores decorrentes do contrato;
+
+q) Se aplicável, existência de depósitos ou outras garantias financeiras, e respectivas condições, a pagar ou prestar pelo consumidor a pedido do profissional;
+
+r) Se aplicável, funcionalidade dos conteúdos digitais, incluindo as medidas de protecção técnica;
+
+s) Se aplicável, qualquer interoperabilidade relevante dos conteúdos digitais com equipamentos e programas informáticos de que o profissional tenha ou possa razoavelmente ter conhecimento;
+
+t) Se aplicável, possibilidade de acesso a um mecanismo extrajudicial de reclamação e recurso a que o profissional esteja submetido e o modo de acesso ao mesmo.
+
+2. O n.º 1 aplica-se igualmente aos contratos de fornecimento de água, gás ou electricidade, caso não sejam postos à venda em volume ou quantidade limitados, e ao aquecimento urbano ou aos conteúdos digitais que não sejam fornecidos num suporte material.
+
+3. No caso das hastas públicas, a informação referida no n.º 1, alíneas b), c) e d), pode ser substituída pelos elementos equivalentes relativos ao leiloeiro.
+
+4. As informações a que se refere o n.º 1, alíneas h), i) e j), podem ser prestadas mediante o modelo de instruções de retractação apresentado no anexo I, Parte A. Considera-se que o profissional cumpriu os requisitos de informação estabelecidos no n.º 1, alíneas h), i) e j), se tiver entregue essas instruções ao consumidor correctamente preenchidas.
+
+5. As informações referidas no n.º 1 são parte integrante do contrato celebrado à distância ou fora do estabelecimento comercial e não podem ser alteradas, salvo acordo expresso das partes contratantes em contrário.
+
+6. No caso de o profissional não cumprir os requisitos de informação relativos aos encargos suplementares ou outros custos referidos no n.º 1, alínea e), ou aos custos de devolução dos bens referidos no n.º 1, alínea i), o consumidor não tem de suportar os referidos custos ou encargos.
+
+7. Os Estados-Membros podem manter ou introduzir no seu direito nacional requisitos linguísticos em matéria de informação contratual, de forma a assegurar que essa informação seja facilmente compreendida pelos consumidores.
+
+8. Os requisitos de informação estabelecidos na presente directiva completam os requisitos de informação contidos nas Directivas 2006/123/CE e 2000/31/CE e não impedem os Estados-Membros de estabelecer requisitos de informação suplementares nos termos das referidas directivas.
+
+Sem prejuízo do primeiro parágrafo, sempre que alguma disposição da Directiva 2006/123/CE ou da Directiva 2000/31/CE relativa ao conteúdo das informações e à forma como devem ser fornecidas for incompatível com uma disposição da presente directiva, prevalece a disposição da presente directiva.
+
+9. Incumbe ao profissional o ónus da prova relativamente ao cumprimento dos requisitos em matéria de informação estabelecidos no presente capítulo.

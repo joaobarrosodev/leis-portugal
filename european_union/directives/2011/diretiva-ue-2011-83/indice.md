@@ -1,0 +1,119 @@
+# Directiva 2011/83/UE do Parlamento Europeu e do Conselho, de 25 de Outubro de 2011
+
+[preambulo](preambulo.md)
+
+## CAPÍTULO I
+
+### OBJECTO, DEFINIÇÕES E ÂMBITO DE APLICAÇÃO
+
+[Artigo 1.º — Objecto](artigo-0001.md)
+
+[Artigo 2.º — Definições](artigo-0002.md)
+
+[Artigo 3.º — Âmbito de aplicação](artigo-0003.md)
+
+[Artigo 4.º — Nível de harmonização](artigo-0004.md)
+
+## CAPÍTULO II
+
+### INFORMAÇÃO AO CONSUMIDOR SOBRE CONTRATOS DIFERENTES DOS CONTRATOS À DISTÂNCIA OU DOS CONTRATOS CELEBRADOS FORA DO ESTABELECIMENTO COMERCIAL
+
+[Artigo 5.º — Requisitos de informação aplicáveis a contratos diferentes dos contratos à distância ou dos contratos celebrados fora do estabelecimento comercial](artigo-0005.md)
+
+## CAPÍTULO III
+
+### INFORMAÇÃO AO CONSUMIDOR E DIREITO DE RETRACTAÇÃO PARA CONTRATOS À DISTÂNCIA E PARA CONTRATOS CELEBRADOS FORA DO ESTABELECIMENTO COMERCIAL
+
+[Artigo 6.º — Requisitos de informação dos contratos celebrados à distância e dos contratos celebrados fora do estabelecimento comercial](artigo-0006.md)
+
+[Artigo 7.º — Requisitos formais aplicáveis aos contratos celebrados fora do estabelecimento comercial](artigo-0007.md)
+
+[Artigo 8.º — Requisitos formais aplicáveis aos contratos à distância](artigo-0008.md)
+
+[Artigo 9.º — Direito de retractação](artigo-0009.md)
+
+[Artigo 10.º — Omissão de informação sobre o direito de retractação](artigo-0010.md)
+
+[Artigo 11.º — Exercício do direito de retractação](artigo-0011.md)
+
+[Artigo 12.º — Efeitos da retractação](artigo-0012.md)
+
+[Artigo 13.º — Obrigações do profissional em caso de retractação](artigo-0013.md)
+
+[Artigo 14.º — Obrigações do consumidor em caso de retractação](artigo-0014.md)
+
+[Artigo 15.º — Efeitos do exercício do direito de retractação em contratos acessórios](artigo-0015.md)
+
+[Artigo 16.º — Excepções ao direito de retractação](artigo-0016.md)
+
+## CAPÍTULO IV
+
+### OUTROS DIREITOS DOS CONSUMIDORES
+
+[Artigo 17.º — Âmbito de aplicação](artigo-0017.md)
+
+[Artigo 18.º — Entrega](artigo-0018.md)
+
+[Artigo 19.º — Taxas pela utilização de meios de pagamento](artigo-0019.md)
+
+[Artigo 20.º — Transferência do risco](artigo-0020.md)
+
+[Artigo 21.º — Comunicação por telefone](artigo-0021.md)
+
+[Artigo 22.º — Pagamentos adicionais](artigo-0022.md)
+
+## CAPÍTULO V
+
+### DISPOSIÇÕES GERAIS
+
+[Artigo 23.º — Execução](artigo-0023.md)
+
+[Artigo 24.º — Sanções](artigo-0024.md)
+
+[Artigo 25.º — Carácter imperativo da directiva](artigo-0025.md)
+
+[Artigo 26.º — Informação](artigo-0026.md)
+
+[Artigo 27.º — Fornecimento não solicitado](artigo-0027.md)
+
+[Artigo 28.º — Transposição](artigo-0028.md)
+
+[Artigo 29.º — Dever de informação](artigo-0029.md)
+
+[Artigo 30.º — Relatórios pela Comissão e revisão](artigo-0030.md)
+
+## CAPÍTULO VI
+
+### DISPOSIÇÕES FINAIS
+
+[Artigo 31.º — Revogações](artigo-0031.md)
+
+[Artigo 32.º — Alteração à Directiva 93/13/CEE](artigo-0032.md)
+
+[Artigo 33.º — Alteração à Directiva 1999/44/CE](artigo-0033.md)
+
+[Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Artigo 35.º — Destinatários](artigo-0035.md)
+
+## ANEXO I
+
+### Informações referentes ao exercício do direito de retractação
+
+[A. Modelo de instruções de retractação](anexo-i/a-modelo-de-instrucoes-de-retractacao.md)
+
+[B. Modelo de formulário de retractação](anexo-i/b-modelo-de-formulario-de-retractacao.md)
+
+[ANEXO II](anexo-ii/anexo.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0001)) Diretiva (UE) 2015/2302 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa às viagens organizadas e aos serviços de viagem conexos, que altera o Regulamento (CE) n.º 2006/2004 e a Diretiva 2011/83/UE do Parlamento Europeu e do Conselho e revoga a Diretiva 90/314/CEE do Conselho (JO L 326 de 11.12.2015, p. 1).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0002)) JO L 33 de 3.2.2009, p. 10.
+
+> ([^3^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0003)) JO L 133 de 22.5.2008, p. 66.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0004)) JO L 271 de 9.10.2002, p. 16.
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/2579d558-84aa-4c5d-9270-187a5b066b5f.0015.02/DOC_1#src.E0005)) Riscar o que não interessa.
