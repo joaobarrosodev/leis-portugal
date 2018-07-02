@@ -6,4 +6,4 @@
 
 3. As autoridades competentes devem informar a Comissão de todas as autorizações de utilização do logótipo, indicando o nome e sede do produtor, os produtos e o período de concessão do direito.
 
-Esta notificação deve ocorrer nos termos do Regulamento (CE) n.º 792/2009.
+A notificação prevista no presente número deve efetuar-se nos termos do Regulamento Delegado (UE) 2017/1183 e do Regulamento de Execução (UE) 2017/1185.
