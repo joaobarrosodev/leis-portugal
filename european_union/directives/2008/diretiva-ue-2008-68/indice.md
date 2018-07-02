@@ -40,6 +40,12 @@
 
 [I.3. Derrogações nacionais](anexo-i/i-3-derrogacoes-nacionais.md)
 
+[1. Prescrições aplicáveis aos contentores-cisterna](anexo-i/1-prescricoes-aplicaveis-aos-contentores-cisterna.md)
+
+[2. Rotulagem](anexo-i/2-rotulagem.md)
+
+[3. Prescrições relativas à exploração](anexo-i/3-prescricoes-relativas-a-exploracao.md)
+
 ## ANEXO II
 
 ### TRANSPORTE FERROVIÁRIO
@@ -58,4 +64,4 @@
 
 [III.2. Disposições transitórias adicionais](anexo-iii/iii-2-disposicoes-transitorias-adicionais.md)
 
-[III.3. Derrogações nacionais](anexo-iii/iii-3-derrogacoes-nacionais.md)
+### III.3. Derrogações nacionais
