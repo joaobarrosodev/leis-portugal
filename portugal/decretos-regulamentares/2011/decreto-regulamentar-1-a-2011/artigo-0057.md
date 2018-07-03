@@ -8,7 +8,7 @@ b) Cessar a sua actividade;
 
 c) Quando se verifique o início de actividade independente própria.
 
-2 - O enquadramento dos cônjuges dos trabalhadores independentes cessa ainda pela:
+2 - O enquadramento cessa ainda pela:
 
 a) Dissolução do casamento;
 
@@ -18,4 +18,8 @@ c) Anulação do casamento;
 
 d) Separação judicial de pessoas e bens.
 
+e) Dissolução da união de facto.
+
 3 - A comunicação dos factos determinantes da cessação de enquadramento previstos na alínea c) do n.º 1 e no n.º 2 é obrigatoriamente efectuada pelo cônjuge até ao final do mês em que os factos se verifiquem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2019-01-01

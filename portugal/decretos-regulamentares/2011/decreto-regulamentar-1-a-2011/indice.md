@@ -138,13 +138,23 @@
 
 [Artigo 54.º-B — Produção de efeitos da aplicação da taxa contributiva](artigo-0054-b.md)
 
+[Artigo 54.º-C — Exclusão do regime](artigo-0054-c.md)
+
 [Artigo 55.º — Opção das cooperativas pelo regime dos trabalhadores independentes](artigo-0055.md)
 
 [Artigo 56.º — Comunicação do início de actividade dos cônjuges dos trabalhadores independentes](artigo-0056.md)
 
 [Artigo 57.º — Cessação de enquadramento dos cônjuges dos trabalhadores independentes](artigo-0057.md)
 
-[Artigo 58.º — Declaração de serviços prestados](artigo-0058.md)
+[Artigo 57.º-A — Produção de efeitos facultativa](artigo-0057-a.md)
+
+[Artigo 57.º-B — Obrigação declarativa](artigo-0057-b.md)
+
+[Artigo 57.º-C — Opção pelo regime de apuramento trimestral](artigo-0057-c.md)
+
+[Artigo 57.º-D — Contabilidade organizada](artigo-0057-d.md)
+
+[Artigo 58.º — Declaração anual da atividade](artigo-0058.md)
 
 [Artigo 59.º — Isenção da obrigação de contribuir por acumulação com trabalho por conta de outrem](artigo-0059.md)
 
@@ -154,13 +164,13 @@
 
 [Artigo 62.º — Elementos necessários para a determinação do rendimento relevante](artigo-0062.md)
 
-[Artigo 62.º-A — Reavaliação da base de incidência](artigo-0062-a.md)
+[Artigo 62.º-A — Revisão anual da base de incidência](artigo-0062-a.md)
 
 [Artigo 62.º-B — Verificação das condições determinantes da reavaliação](artigo-0062-b.md)
 
-[Artigo 63.º — Comunicação anual da fixação da base de incidência contributiva e da taxa](artigo-0063.md)
+[Artigo 63.º — Comunicação da obrigação contributiva](artigo-0063.md)
 
-[Artigo 64.º — Base de incidência contributiva dos cônjuges](artigo-0064.md)
+[Artigo 64.º — Elementos da obrigação contributiva dos cônjuges](artigo-0064.md)
 
 [Artigo 65.º — Taxa contributiva mais favorável](artigo-0065.md)
 
@@ -209,6 +219,8 @@
 [Artigo 80.º — Regularização da dívida à segurança social no âmbito da execução cível](artigo-0080.md)
 
 [Artigo 81.º — Pagamento em prestações](artigo-0081.md)
+
+[Artigo 81.º-A — Juros de mora](artigo-0081-a.md)
 
 #### Secção II — Situação contributiva
 
