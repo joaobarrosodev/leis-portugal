@@ -30,6 +30,6 @@ a) Aos terminais existentes de caudal inferior a 10 000 toneladas/ano e,
 
 b) Aos terminais novos de caudal inferior a 5 000 toneladas/ano se estiverem situados em pequenas ilhas de remota localização.
 
-Os Estados-membros informarão a Comissão dos terminais abrangidos por esta derrogação através do relatório previsto no artigo 9.º
+Os Estados-Membros devem informar a Comissão dos terminais abrangidos por esta derrogação.
 
 5. O Reino de Espanha pode conceder uma derrogação de um ano, tempo-limite previsto na alínea b) do n.º 2.

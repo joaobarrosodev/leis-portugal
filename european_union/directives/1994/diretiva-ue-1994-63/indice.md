@@ -56,18 +56,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0001)) JO n.º C 227 de 3.9.1992, p. 3 e JO n.º C 270 de 6.10.1993, p. 12.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0002)) JO n.º C 73 de 15.3.1993, p. 6.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 24 de Junho de 1993 (JO n.º C 194 de 19.7.1993, p. 325), posição Comum do Conselho de (ainda não publicada no Jornal Oficial) e decisão do Parlamento Europeu de 9 de Março de 1994. JO n.º C 91 de 28.3.1994, p. 82. Confirmado em 2.12.1994. JO n.º C 342 de 20.12.1993, p. 15. Projecto comum do Comité de Conciliação de 8 de Novembro de 1994.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0004)) JO n.º C 112 de 20.12.1973, p. 1; JO n.º C 139 de 13.6.1977, p. 1; JO n.º C 46 de 17.2.1983, p. 1; JO n.º C 328 de 7.12.1988, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0005)) JO n.º L 242 de 30.8.1991, p. 2.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0006)) JO n.º L 109 de 26.4.1983, p. 8. Directiva alterada pela última vez pela Directiva 92/400/CEE da Comissão (JO n.º L 221 de 6.8.1992, p. 55).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0007)) JO n.º L 301 de 28.10.1982, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#src.E0008)) JO n.º L 377 de 31.12.1991, p. 48.
+> ([^1^](http://publications.europa.eu/resource/cellar/497a1025-a071-4c37-a548-a8a4e2103e6e.0015.02/DOC_1#src.E0001)) JO n.º L 301 de 28.10.1982, p. 1.

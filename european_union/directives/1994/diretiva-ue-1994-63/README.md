@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1994-12-31 | Directiva 94/63/CEE do Parlamento Europeu e do Conselho, de 20 de Dezembro de 1994 |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1882/2003 e mais 1 ato |
+| 2018-07-04 | DECISÃO (UE) 2018/853 |

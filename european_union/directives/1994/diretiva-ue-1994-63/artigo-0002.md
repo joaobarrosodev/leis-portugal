@@ -22,7 +22,7 @@ i) «Caudal», a maior das quantidades totais de gasolinas carregadas num ano nu
 
 j) «Unidade de recuperação de vapor», o equipamento para a recuperação de gasolinas a partir dos seus vapores, incluindo os eventuais sistemas de reservatórios-tampão num terminal;
 
-k) «Embarcação», as embarcações de navegação interior, tal como definidas no capítulo I da Directiva 82/714/CEE do Conselho, de 4 de Outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior ([^7^](http://publications.europa.eu/resource/cellar/4f034756-91e3-4d1e-a7b0-fd473caa0e0b.0018.03/DOC_1#E0007));
+k) «Embarcação», as embarcações de navegação interior, tal como definidas no capítulo I da Directiva 82/714/CEE do Conselho, de 4 de Outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior ([^1^](http://publications.europa.eu/resource/cellar/497a1025-a071-4c37-a548-a8a4e2103e6e.0015.02/DOC_1#E0001));
 
 l) «Valor-alvo de referência», a orientação dada para avaliar a adequação genérica às soluções técnicas constantes dos anexos que não constitui um valor-limite em função do qual seja avaliado o rendimento de cada uma das instalações, terminais e estações de serviço;
 
