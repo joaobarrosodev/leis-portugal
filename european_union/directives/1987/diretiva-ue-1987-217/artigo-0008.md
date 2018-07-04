@@ -1,6 +1,6 @@
-###### Artigo 8o
+###### Artigo 8º
 
-Sem prejuízo da Directiva 78/319/CEE ([11](http://publications.europa.eu/resource/cellar/5ba44faa-6d8d-4491-9dd8-b32c983d9c73.0018.02/DOC_1#E0011)), com a última redacção que lhe foi dada pelo Acto de Adesão de 1985, os Estados-membros tomarão as medidas necessárias no sentido de:
+Sem prejuízo da Directiva 78/319/CEE ([^2^](http://publications.europa.eu/resource/cellar/0bc153fa-8b69-47de-b701-b69b01f184ae.0015.02/DOC_1#E0002)), com a última redacção que lhe foi dada pelo Acto de Adesão de 1985, os Estados-membros tomarão as medidas necessárias no sentido de:
 
 — evitar a libertação para a atmosfera de fibras ou poeiras de amianto, bem como o derramamento de líquidos que possam conter fibras de amianto, durante o transporte e depósito de resíduos que contenham fibras ou poeiras de amianto,
 

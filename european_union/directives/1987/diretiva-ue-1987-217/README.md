@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1987-03-28 | Directiva 87/217/CEE do Conselho de 19 de Março de 1987 |
 | 2003-06-05 | leis-portugal (ato por identificar) |
+| 2018-07-04 | M1 e mais 3 atos |
