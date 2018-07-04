@@ -82,7 +82,9 @@
 
 [Artigo 28.º — Sanções](artigo-0028.md)
 
-[Artigo 29.º — Alteração dos anexos](artigo-0029.md)
+[Artigo 29.º — Alteração dos Anexos](artigo-0029.md)
+
+[Artigo 29.º-A — Exercício da delegação](artigo-0029-a.md)
 
 [Artigo 30.º — Procedimento de comité](artigo-0030.md)
 
@@ -142,38 +144,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0001)) JO C 27 de 3.2.2009, p. 75.
+> ([^1^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 17 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Abril de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0003)) JO L 33 de 7.2.1994, p. 11.
+> ([^3^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0004)) JO L 242 de 10.9.2002, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0005)) JO L 103 de 25.4.1979, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0005)) JO L 24 de 29.1.2008, p. 8.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0006)) JO L 175 de 5.7.1985, p. 40.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0007)) JO L 275 de 25.10.2003, p. 32.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0008)) JO L 143 de 30.4.2004, p. 56.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0009)) JO L 377 de 31.12.1991, p. 48.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0011)) JO L 114 de 27.4.2006, p. 9. A Directiva 2006/12/CE é revogada pela Directiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008, relativa aos resíduos e que revoga certas directivas (JO L 312 de 22.11.2008, p. 3) com efeitos a partir de 12 de Dezembro de 2010.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0012)) JO L 190 de 12.7.2006, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0013)) JO L 327 de 22.12.2000, p. 1.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0014)) JO L 372 de 27.12.2006, p. 19.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0015)) JO L 309 de 27.11.2001, p. 1.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0016)) JO C 321 de 31.12.2003, p. 1.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0018)) JO L 103 de 25.4.1979, p. 1.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/42927676-cba6-4298-84cb-5c34d06b2174.0018.03/DOC_1#src.E0019)) JO L 206 de 22.7.1992, p. 7.
+> ([^5^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0006)) JO L 206 de 22.7.1992, p. 7.

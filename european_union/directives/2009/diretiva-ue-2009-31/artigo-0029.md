@@ -1,3 +1,3 @@
-###### Artigo 29.º — Alteração dos anexos
+###### Artigo 29.º — Alteração dos Anexos
 
-Podem ser aprovadas medidas para alterar os anexos. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 30.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 29.º-A no que diz respeito à alteração dos anexos, a fim de os adaptar ao progresso técnico e científico. Tal adaptação não pode resultar numa diminuição do nível de segurança conferido pelos critérios contidos no Anexo I nem num enfraquecimento dos princípios de monitorização contidos no anexo II.
