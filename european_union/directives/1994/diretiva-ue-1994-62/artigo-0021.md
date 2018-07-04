@@ -1,11 +1,7 @@
-###### Artigo 21º
+###### Artigo 21.º — Procedimento de comité
 
-Procedimento de comitologia 1. A Comissão será assistida por um comité composto por representantes dos Estados-membros e presidido pelo representante da Comissão.
+1. A Comissão é assistida pelo comité criado pelo artigo 39.º da Diretiva 2008/98/CE. Este comité é um comité na aceção do Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/3112a3ea-9e9b-488e-bd5f-80a95e2a6802.0015.02/DOC_2#E0011)).
 
-2. O representante da Comissão submeterá à apreciação do comité um projecto das medidas a tomar. O comité emitirá o seu parecer sobre esse projecto num prazo que o presidente pode fixar em função da urgência da questão. O parecer será emitido por maioria, nos termos previstos no nº 2 do artigo 148º do Tratado para a adopção das decisões que o Conselho é chamado a tomar sob proposta da Comissão. Nas votações no comité, os votos dos representantes dos Estados-membros estão sujeitos à ponderação definida no artigo atrás referido. O presidente não participa na votação.
+2. Caso se remeta para o presente número, aplica-se o artigo 5.º do Regulamento (UE) n.º 182/2011.
 
-3. a) A Comissão adoptará as medidas projectadas desde que sejam conformes com o parecer do comité.
-
-b) Se as medidas projectadas não forem conformes com o parecer do comité, ou na ausência de parecer, a Comissão submeterá sem demora ao Conselho uma proposta relativa às medidas a tomar. O Conselho deliberará por maioria qualificada.
-
-Se, no termo de um prazo que não pode em caso algum ultrapassar três meses a contar da data em que o assunto foi submetido à apreciação do Conselho, este último ainda não tiver deliberado, a Comissão adoptará as medidas propostas.
+Na falta de parecer do comité, a Comissão não adota o projeto de ato de execução, aplicando-se o artigo 5.º, n.º 4, terceiro parágrafo, do Regulamento (UE) n.º 182/2011.

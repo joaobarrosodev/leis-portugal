@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-12-31 | Directiva 94/62/CE do Parlamento Europeu e do Conselho, de 20 de Dezembro de 1994 |
+| 2018-07-04 | M1 e mais 6 atos |

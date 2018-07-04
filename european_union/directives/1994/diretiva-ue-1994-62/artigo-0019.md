@@ -1,3 +1,5 @@
-###### Artigo 19º
+###### Artigo 19.º — Adaptação ao progresso científico e técnico
 
-Adaptação ao progresso científico e técnico As alterações necessárias para adaptar ao progresso científico e técnico o sistema de identificação, referido no nº 2 do artigo 8º, no último travessão do artigo 10º e no anexo I, bem como os programas relacionados com o sistema de bases de dados referidos no nº 3 do artigo 12º e no anexo III, serão adoptados nos termos do procedimento previsto no artigo 21º
+1. A Comissão adota os atos de execução necessários para adaptar o sistema de identificação referido no artigo 8.º, n.º 2, e no artigo 10.º, segundo parágrafo, sexto travessão, ao progresso científico e técnico. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 21.º, n.º 2.
+
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 21.º-A, para alterar a lista do anexo I com exemplos ilustrativos para a definição de embalagem.
