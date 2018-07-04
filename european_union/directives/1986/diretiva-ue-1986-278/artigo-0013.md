@@ -1,5 +1,5 @@
 ###### Artigo 13.º
 
-A Comissão adapta ao progresso técnico e científico as disposições dos anexos da directiva, com excepção dos parâmetros e valores referidos nos anexos I A, I B e I C, de qualquer elemento susceptível de afectar a avaliação desses valores, bem como dos parâmetros a analisar referidos nos anexos II A e II B.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 15.º-A no que diz respeito à alteração dos anexos a fim de os adaptar ao progresso técnico e científico.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 15.º.
+O primeiro parágrafo não é aplicável aos parâmetros e aos valores referidos nos anexos I A, I B e I C, a quaisquer fatores suscetíveis de afetar a avaliação desses valores, nem aos parâmetros de análise referidos nos anexos II A e II B.

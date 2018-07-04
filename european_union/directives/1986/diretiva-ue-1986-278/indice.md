@@ -28,9 +28,9 @@
 
 [Artigo 13.º](artigo-0013.md)
 
-[Artigo 14.º](artigo-0014.md)
-
 [Artigo 15.º](artigo-0015.md)
+
+[Artigo 15.º-A](artigo-0015-a.md)
 
 [Artigo 16.º](artigo-0016.md)
 
@@ -76,18 +76,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0001)) JO n.º C 264 de 8.10.1982, p. 3 e JO n.º C 154 de 14.6.1984, p. 6.
+> ([^1^](http://publications.europa.eu/resource/cellar/653444a8-562f-4378-8b3f-1f5db680d30f.0015.02/DOC_1#src.E0001)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0002)) JO n.º C 77 de 19.3.1984, p. 136.
+> ([^2^](http://publications.europa.eu/resource/cellar/653444a8-562f-4378-8b3f-1f5db680d30f.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0003)) JO n.º C 90 de 5.4.1983, p. 27.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0004)) JO n.º L 194 de 25.7.1975, p. 39.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0005)) JO n.º L 84 de 31.3.1978, p. 43.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0006)) JO n.º L 194 de 25.7.1975, p. 26.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0007)) JO n.º L 20 de 26.1.1980, p. 43.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/f912f8c5-8f00-4416-95e3-0fbc40b64a8a.0018.03/DOC_1#src.E0008)) JO n.º L 377 de 31.12.1991, p. 48.
+> ([^3^](http://publications.europa.eu/resource/cellar/653444a8-562f-4378-8b3f-1f5db680d30f.0015.02/DOC_1#src.E0003)) JO L 123 de 12.5.2016, p. 1.
