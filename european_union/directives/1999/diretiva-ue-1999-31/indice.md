@@ -12,6 +12,12 @@
 
 [Artigo 5.º — Resíduos e tratamentos não admissíveis em aterro](artigo-0005.md)
 
+[Artigo 5.º-A — Regras para calcular o cumprimento das metas](artigo-0005-a.md)
+
+[Artigo 5.º-B — Relatório de alerta precoce](artigo-0005-b.md)
+
+[Artigo 5.º-C — Intercâmbio de informações e das melhores práticas](artigo-0005-c.md)
+
 [Artigo 6.º — Resíduos admissíveis nas diferentes classes de aterros](artigo-0006.md)
 
 [Artigo 7.º — Pedido de licença](artigo-0007.md)
@@ -30,11 +36,17 @@
 
 [Artigo 14.º — Aterros já existentes](artigo-0014.md)
 
-[Artigo 15.º — Obrigação de apresentação de relatórios](artigo-0015.md)
+[Artigo 15.º — Apresentação de relatórios](artigo-0015.md)
 
-[Artigo 16.º — Procedimento de comité](artigo-0016.md)
+[Artigo 15.º-A — Instrumentos para promover a transição para uma economia mais circular](artigo-0015-a.md)
 
-[Artigo 17.º](artigo-0017.md)
+[Artigo 15.º-B — Determinação do coeficiente de permeabilidade para os aterros](artigo-0015-b.md)
+
+[Artigo 15.º-C — Norma da União para a amostragem de resíduos](artigo-0015-c.md)
+
+[Artigo 16.º — Reexame dos anexos](artigo-0016.md)
+
+[Artigo 17.º — Procedimento de comité](artigo-0017.md)
 
 [Artigo 18.º — Transposição](artigo-0018.md)
 
@@ -74,8 +86,6 @@
 
 [4. Oreintações para os processos preliminares de admissão de resíduos](anexo-ii/4-oreintacoes-para-os-processos-preliminares-de-admissao-de.md)
 
-[5. Amostragem de resíduos](anexo-ii/5-amostragem-de-residuos.md)
-
 [6. Disposições especificamente aplicáveis ao mercúrio metálico](anexo-ii/6-disposicoes-especificamente-aplicaveis-ao-mercurio-metalic.md)
 
 ## ANEXO III
@@ -100,32 +110,24 @@
 
 [6. Disposições especificamente aplicáveis ao mercúrio metálico](anexo-iii/6-disposicoes-especificamente-aplicaveis-ao-mercurio-metalic.md)
 
+## ANEXO IV
+
+[PLANO DE EXECUÇÃO A APRESENTAR NOS TERMOS DO ARTIGO 5.º, N.º 6](anexo-iv/plano-de-execucao-a-apresentar-nos-termos-do-artigo-5-o-n-o.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0001)) JO C 156 de 24.5.1997, p. 10.
+> ([^1^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0001)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0002)) JO C 355 de 21.11.1997, p. 4.
+> ([^2^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0003)) Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativo a transferências de resíduos (JO L 190 de 12.7.2006, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 19 de Fevereiro de 1998 (JO C 80 de 16.3.1998, p. 196), Posição comum do Conselho de 4 de Junho de 1998 (JO C 333 de 30.10.1998, p. 15) e Decisão do Parlamento Europeu de 9 de Fevereiro de 1999 (JO C 150 de 28.5.1999, p. 78)
+> ([^3^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0004)) JO L 175 de 5.7.1985, p. 40. Directiva alterada pela Directiva 97/11/CE (JO L 73 de 14.3.1997, p. 5).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0004)) JO C 122 de 18.5.1990, p. 2.
+> ([^4^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0005)) JO L 158 de 23.6.1990, p. 56.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0005)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pela Decisão 96/350/CE (JO L 135 de 6.6.1996, p. 32).
+> ([^5^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0006)) JO L 30 de 6.2.1993, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 120/97 (JO L 22 de 24.1.1997, p. 14).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0006)) JO L 257 de 10.10.1996, p. 26.
+> ([^6^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0007)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0007)) JO L 377 de 31.12.1991, p. 20. Directiva com a última redacção que lhe foi dada pela Directiva 94/31/CE (JO L 168 de 2.7.1994, p. 28).
+> ([^7^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0008)) JO L 20 de 26.1.1980, p. 43, com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31.12.1991, p. 48).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0008)) JO L 175 de 5.7.1985, p. 40. Directiva alterada pela Directiva 97/11/CE (JO L 73 de 14.3.1997, p. 5).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0009)) JO L 158 de 23.6.1990, p. 56.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0010)) JO L 30 de 6.2.1993, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 120/97 (JO L 22 de 24.1.1997, p. 14).
-
-> ([^11^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0011)) JO L 377 de 31.12.1991, p. 48.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0012)) Decisão 1999/468/CE do Conselho, de 28 de Junho de 1999, que fixa as regras de exercício das competências de execução atribuídas à Comissão (JO L 184 de 17.7.1999, p. 23; rectificação: JO L 269 de 19.10.1999, p. 45).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0013)) JO L 20 de 26.1.1980, p. 43, com a última redacção que lhe foi dada pela Directiva 91/692/CEE (JO L 377 de 31.12.1991, p. 48).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#src.E0022)) Parâmetros recomendados: pH, TOC, fenóis, metais pesados, fluoretos, AS, petróleo, hidrocarbonetos.
+> ([^8^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#src.E0017)) Parâmetros recomendados: pH, TOC, fenóis, metais pesados, fluoretos, AS, petróleo, hidrocarbonetos.

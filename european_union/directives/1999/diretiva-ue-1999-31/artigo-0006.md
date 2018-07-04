@@ -2,7 +2,9 @@
 
 Os Estados-membros tomarão medidas para que:
 
-a) Só sejam depositados em aterros os resíduos que tenham sido tratados. Esta disposição poderá não se aplicar a resíduos inertes cujo tratamento não seja tecnicamente viável, ou a quaisquer outros resíduos cujo tratamento não contribua para os objectivos da presente directiva estabelecidos no artigo 1.º mediante a redução da quantidade de resíduos ou dos perigos para a saúde humana ou o ambiente;
+a) [▼C1](http://publications.europa.eu/resource/celex/31999L0031R%2806%29)
+
+Só sejam depositados em aterros os resíduos que tenham sido tratados. Esta disposição não se aplica a resíduos inertes cujo tratamento não seja tecnicamente viável, ou a quaisquer outros resíduos cujo tratamento não contribua para os objectivos da presente directiva estabelecidos no artigo 1.º mediante a redução da quantidade de resíduos ou dos perigos para a saúde humana ou o ambiente.
 
 b) Só sejam encaminhados para um aterro de resíduos perigosos os resíduos perigosos que correspondam aos critérios definidos no anexo II;
 

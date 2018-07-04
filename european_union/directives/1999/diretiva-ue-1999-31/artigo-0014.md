@@ -8,6 +8,8 @@ b) Após a apresentação do plano de ordenamento, as autoridades competentes to
 
 c) Autorização, pelas autoridades competentes, dos trabalhos necessários, com base no plano de ordenamento aprovado, e fixação de um período de transição para a execução do plano. Todos os aterros existentes deverão preencher os requisitos da presente directiva, com excepção dos requisitos do ponto 1 do anexo I, no prazo de oito anos a contar da data prevista no n.º 1 do artigo 18.º;
 
+d)
+
 i) No prazo de um ano a contar da data estabelecida no n.º 1 do artigo 18.º, os artigos 4.º, 5.º e 11.º e o anexo II passarão a ser aplicáveis aos aterros destinados a resíduos perigosos;
 
 ii) No prazo de três anos a contar da data prevista no n.º 1 do artigo 18.º, o artigo 6.º passará a ser aplicável aos aterros para resíduos perigosos.

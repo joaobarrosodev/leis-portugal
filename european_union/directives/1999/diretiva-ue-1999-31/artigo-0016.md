@@ -1,5 +1,3 @@
-###### Artigo 16.º — Procedimento de comité
+###### Artigo 16.º — Reexame dos anexos
 
-As alterações necessárias à adaptação dos anexos da presente directiva ao progresso científico e técnico e as medidas de alteração relativas à normalização dos métodos de controlo, amostragem e análise respeitantes à deposição de resíduos em aterros são aprovadas pela Comissão, assistida pelo comité estabelecido pelo artigo 18.º da Directiva 2006/12/CE. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, nomeadamente completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 17.º. Para o efeito e no caso do anexo II, o comité tem em conta os princípios gerais e os procedimentos gerais para os critérios de verificação e admissão referidos no anexo II, ao definir para cada uma das classes de aterros critérios específicos, e/ou métodos de verificação e valores-limite associados, incluindo, em caso de necessidade, tipos específicos de aterros dentro de cada classe, sem excluir a armazenagem subterrânea.
-
-A Comissão aprova, e quando necessário altera, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 17.º, disposições para a harmonização e a comunicação regular dos dados estatísticos referidos nos artigos 5.º, 7.º e 11.º.
+A Comissão procede ao reexame periódico dos anexos e, se necessário, apresenta as propostas legislativas adequadas.

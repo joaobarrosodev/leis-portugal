@@ -16,7 +16,7 @@ f) Plano de exploração, acompanhamento e controlo proposto;
 
 g) Plano de encerramento e de manutenção após encerramento proposto;
 
-h) Sempre que, nos termos da Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^8^](http://publications.europa.eu/resource/cellar/8076bdc2-2d95-45e1-8381-14aa3b017d40.0018.03/DOC_1#E0008)), for obrigatório um estudo de impacto ambiental, as informações fornecidas pelo construtor nos termos do artigo 5.º dessa directiva;
+h) Sempre que, nos termos da Directiva 85/337/CEE do Conselho, de 27 de Junho de 1985, relativa à avaliação dos efeitos de determinados projectos públicos e privados no ambiente ([^3^](http://publications.europa.eu/resource/cellar/ad36e612-2942-4c8c-b3f3-333804f132c0.0015.02/DOC_2#E0004)), for obrigatório um estudo de impacto ambiental, as informações fornecidas pelo construtor nos termos do artigo 5.º dessa directiva;
 
 i) A garantia financeira por parte do requerente, ou qualquer outro meio equivalente, consoante exigido no n.º 1, alínea d), do artigo 8.º da presente directiva.
 
