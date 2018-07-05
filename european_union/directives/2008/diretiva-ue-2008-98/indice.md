@@ -6,7 +6,7 @@
 
 ### OBJECTO, ÂMBITO DE APLICAÇÃO E DEFINIÇÕES
 
-[Artigo 1.º — Objecto e âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
 
 [Artigo 2.º — Exclusões do âmbito de aplicação](artigo-0002.md)
 
@@ -26,11 +26,19 @@
 
 [Artigo 8.º — Responsabilidade alargada do produtor](artigo-0008.md)
 
+[Artigo 8.º-A — Requisitos gerais mínimos aplicáveis aos regimes de responsabilidade alargada do produtor](artigo-0008-a.md)
+
 [Artigo 9.º — Prevenção de resíduos](artigo-0009.md)
 
 [Artigo 10.º — Valorização](artigo-0010.md)
 
-[Artigo 11.º — Reutilização e reciclagem](artigo-0011.md)
+[Artigo 11.º](artigo-0011.md)
+
+[Preparação para a reutilização e reciclagem](preparacao-para-a-reutilizacao-e-reciclagem.md)
+
+[Artigo 11.º-A — Regras para calcular o cumprimento das metas](artigo-0011-a.md)
+
+[Artigo 11.º-B — Relatório de alerta precoce](artigo-0011-b.md)
 
 [Artigo 12.º — Eliminação](artigo-0012.md)
 
@@ -52,11 +60,11 @@
 
 [Artigo 19.º — Rotulagem de resíduos perigosos](artigo-0019.md)
 
-[Artigo 20.º — Resíduos perigosos produzidos por habitações](artigo-0020.md)
+[Artigo 20.º — Resíduos perigosos produzidos pelas habitações](artigo-0020.md)
 
 [Artigo 21.º — Óleos usados](artigo-0021.md)
 
-[Artigo 22.º — Bio-resíduos](artigo-0022.md)
+[Artigo 22.º — Biorresíduos](artigo-0022.md)
 
 ## CAPÍTULO IV
 
@@ -102,9 +110,11 @@
 
 ### DISPOSIÇÕES FINAIS
 
-[Artigo 37.º — Apresentação de relatórios e revisão](artigo-0037.md)
+[Artigo 37.º — Apresentação de relatórios](artigo-0037.md)
 
-[Artigo 38.º — Interpretação e adaptação ao progresso técnico](artigo-0038.md)
+[Artigo 38.º — Intercâmbio de informações e partilha das melhores práticas, interpretação e adaptação ao progresso técnico](artigo-0038.md)
+
+[Artigo 38.º-A — Exercício da delegação](artigo-0038-a.md)
 
 [Artigo 39.º — Procedimento de comité](artigo-0039.md)
 
@@ -137,6 +147,14 @@
 [Medidas com incidência na fase de concepção, produção e distribuição](anexo-iv/medidas-com-incidencia-na-fase-de-concepcao-producao-e-distr.md)
 
 [Medidas com incidência na fase de consumo e utilização](anexo-iv/medidas-com-incidencia-na-fase-de-consumo-e-utilizacao.md)
+
+## ANEXO IV-A
+
+[EXEMPLOS DE INSTRUMENTOS ECONÓMICOS E OUTRAS MEDIDAS PARA INCENTIVAR A APLICAÇÃO DA HIERARQUIA DOS RESÍDUOS REFERIDA NO ARTIGO 4.º, N.º 3 (^16^)](anexo-iv-a/exemplos-de-instrumentos-economicos-e-outras-medidas-para-in.md)
+
+## ANEXO IV-B
+
+[PLANO DE EXECUÇÃO A APRESENTAR NOS TERMOS DO ARTIGO 11.º, N.º 3](anexo-iv-b/plano-de-execucao-a-apresentar-nos-termos-do-artigo-11-o-n-o.md)
 
 [ANEXO V](anexo-v/anexo.md)
 

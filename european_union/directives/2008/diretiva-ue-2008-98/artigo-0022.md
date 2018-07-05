@@ -1,11 +1,15 @@
-###### Artigo 22.º — Bio-resíduos
+###### Artigo 22.º — Biorresíduos
 
-Os Estados-Membros tomam medidas, se for caso disso, e, nos termos dos artigos 4.º e 13.º, incentivam:
+1. Os Estados-Membros asseguram que, até 31 de dezembro de 2023 e sem prejuízo do artigo 10.º, n.^os^ 2 e 3, os biorresíduos são separados e reciclados na origem, ou são recolhidos seletivamente e não são misturados com outros tipos de resíduos.
 
-a) A recolha selectiva de bio-resíduos, tendo em vista a sua compostagem e digestão anaeróbia;
+Os Estados-Membros podem permitir que os resíduos com propriedades de biodegradabilidade e compostabilidade semelhantes que cumpram as normas europeias aplicáveis ou eventuais normas nacionais equivalentes para embalagens valorizáveis através da compostagem e biodegradação, sejam recolhidos com os biorresíduos.
 
-b) O tratamento dos bio-resíduos em moldes que satisfaçam um elevado nível de protecção do ambiente;
+2. Os Estados-Membros tomam medidas nos termos dos artigos 4.º e 13.º, para:
 
-c) A utilização de materiais ambientalmente seguros produzidos a partir de bio-resíduos.
+a) Incentivar a reciclagem, incluindo a compostagem e a digestão, de biorresíduos de modo a satisfazer um elevado nível de proteção ambiental e a obter como resultado um produto que cumpra os elevados padrões de qualidade aplicáveis;
 
-A Comissão procede a uma avaliação da gestão dos bio-resíduos tendo em vista a apresentação de uma proposta, se adequado. A avaliação examina a oportunidade do estabelecimento de requisitos mínimos para a gestão dos bio-resíduos e de critérios de qualidade para a sua compostagem e digestão anaeróbia, a fim de garantir um nível elevado de protecção da saúde humana e do ambiente.
+b) Incentivar a compostagem doméstica; e
+
+c) Promover a utilização de materiais produzidos a partir de biorresíduos.
+
+3. Até 31 de dezembro de 2018, a Comissão solicita às organizações europeias de normalização que elaborem normas europeias para os biorresíduos que entram em processos de reciclagem orgânica, para o composto e para o digerido, com base nas melhores práticas disponíveis.

@@ -1,11 +1,29 @@
-###### Artigo 37.º — Apresentação de relatórios e revisão
+###### Artigo 37.º — Apresentação de relatórios
 
-1. De três em três anos, os Estados-Membros apresentam à Comissão informações sobre a aplicação da presente directiva, sob a forma de relatório sectorial em versão electrónica. Esse relatório deve ainda incluir informações sobre a gestão dos óleos usados e sobre os progressos realizados na execução dos programas de prevenção de resíduos e, se necessário, informações sobre as medidas previstas no artigo 8.º relativas à responsabilidade alargada do produtor.
+1. Os Estados-Membros comunicam à Comissão os dados relativos à aplicação do artigo 11.º, n.º 2, alíneas a) a e), e n.º 3, para cada ano civil.
 
-O relatório deve ser elaborado com base num questionário ou num esquema estabelecido pela Comissão nos termos do artigo 6.º da Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente ([^5^](http://publications.europa.eu/resource/cellar/40835c86-a3d4-4f50-81f3-3366dacc9208.0015.02/DOC_3#E0005)). O relatório é enviado à Comissão no prazo de nove meses a contar do termo do período de três anos a que diz respeito.
+Os dados são comunicados por via eletrónica no prazo de 18 meses a contar do final do ano de referência em relação ao qual foram recolhidos. Os dados são comunicados de acordo com o modelo estabelecido pela Comissão, em conformidade com o n.º 7 do presente artigo.
 
-2. A Comissão envia o questionário ou esquema aos Estados-Membros seis meses antes do início do período abrangido pelo relatório sectorial.
+O primeiro período de referência começa no primeiro ano civil completo após a adoção do ato de execução que estabelece o modelo do relatório em que os dados devem ser comunicados, em conformidade com o n.º 7 do presente artigo.
 
-3. A Comissão publica um relatório sobre a aplicação da presente directiva no prazo de nove meses a contar da recepção dos relatórios sectoriais dos Estados-Membros elaborados nos termos do n.º 1.
+2. Para efeitos de verificação do cumprimento do disposto no artigo 11.º, n.º 2, alínea b), os Estados-Membros comunicam a quantidade de resíduos utilizados em operações de enchimento e outras operações de valorização material separadamente da quantidade de resíduos preparados para a reutilização ou reciclados. Os Estados-Membros comunicam como enchimento o reprocessamento de resíduos em materiais destinados a operações de enchimento.
 
-4. No primeiro relatório a apresentar até 12 de Dezembro de 2014, a Comissão examina a aplicação da presente directiva, incluindo as disposições em matéria de eficiência energética, e apresenta uma proposta de revisão, se for caso disso. O relatório avalia igualmente os programas, objectivos e indicadores de prevenção de resíduos em vigor nos Estados-Membros e examina a oportunidade de estabelecer programas ao nível comunitário, incluindo regimes de responsabilidade do produtor para determinados fluxos de resíduos, objectivos, indicadores, medidas em matéria de reciclagem e operações de valorização energética e de materiais que possam contribuir mais eficazmente para alcançar os objectivos estabelecidos nos artigos 1.º e 4.º
+Para efeitos de verificação do cumprimento do disposto no artigo 11.º, n.º 2, alíneas c), d e e), e n.º 3, os Estados-Membros comunicam a quantidade de resíduos preparados para a reutilização separadamente da quantidade de resíduos reciclados.
+
+3. Os Estados-Membros comunicam à Comissão os dados relativos à aplicação do artigo 9.º, n.^os^ 4 e 5, todos os anos.
+
+Os dados são comunicados por via eletrónica no prazo de 18 meses a contar do final do ano de referência em relação ao qual foram recolhidos. Os dados são comunicados de acordo com o modelo estabelecido pela Comissão, em conformidade com o n.º 7 do presente artigo.
+
+O primeiro período de referência começa no primeiro ano civil completo a após a adoção do ato de execução que estabelece o modelo do relatório em que os dados devem ser comunicados, em conformidade com o n.º 7 do presente artigo.
+
+4. Os Estados-Membros comunicam à Comissão os dados sobre os lubrificantes minerais ou sintéticos ou os óleos industriais colocados no mercado, e os óleos usados objeto de recolha seletiva e tratados, para cada ano civil.
+
+Os dados são comunicados por via eletrónica no prazo de 18 meses a contar do final do ano de referência em relação ao qual foram recolhidos. Os dados são comunicados de acordo com o modelo estabelecido pela Comissão em conformidade com o n.º 7.
+
+O primeiro período de referência começa no primeiro ano civil completo a contar da adoção do ato de execução que estabelece o modelo do relatório em que os dados devem ser comunicados em conformidade com o n.º 7.
+
+5. Os dados comunicados pelos Estados-Membros nos termos do presente artigo são acompanhados de um relatório de controlo da qualidade e de um relatório sobre as medidas tomadas nos termos do artigo 11.º-A, n.^os^ 3 e 8, incluindo informações detalhadas sobre as taxas médias de perda, se aplicável. Essas informações são comunicadas de acordo com o modelo de relatório estabelecido pela Comissão em conformidade com o n.º 7 do presente artigo.
+
+6. A Comissão analisa os dados comunicados nos termos do presente artigo e publica um relatório sobre os resultados dessa análise. O relatório avalia a organização da recolha de dados, as fontes dos dados e a metodologia utilizadas nos Estados-Membros, bem como a exaustividade, a fiabilidade, a atualidade e a coerência dos dados. Esta avaliação pode incluir recomendações específicas para melhorias. O relatório é elaborado após a data da primeira comunicação dos dados pelos Estados-Membros e, posteriormente, de quatro em quatro anos.
+
+7. Até 31 de março de 2019, a Comissão adota atos de execução para estabelecer o modelo de relatório em que os dados devem ser comunicados a que se referem os n.^os^ 1, 3, 4 e 5 do presente artigo. Para efeitos da apresentação do relatório sobre a aplicação do artigo 11.º, n.º 2, alíneas a) e b), os Estados-Membros utilizam o modelo estabelecido na Decisão de Execução da Comissão de 18 de abril de 2012 que estabelece um questionário para as comunicações pelos Estados-Membros sobre a aplicação da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho relativa aos resíduos. Para efeitos da apresentação do relatório sobre resíduos alimentares, devem ser tidas em conta as metodologias desenvolvidas nos termos do artigo 9.º, n.º 8, quando for estabelecido o modelo do relatório. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 39.º, n.º 2, da presente diretiva.

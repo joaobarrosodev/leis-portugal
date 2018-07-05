@@ -10,4 +10,6 @@ b) Seja cumprido o disposto no artigo 13.º e não sejam agravados os impactos a
 
 c) A operação de mistura seja conforme às melhores técnicas disponíveis.
 
-3. Sob reserva de critérios de viabilidade técnica e económica, caso tenham sido misturados resíduos perigosos de forma contrária ao estabelecido no n.º 1, deve proceder-se à sua separação, se tal for possível e necessário, a fim de dar cumprimento ao disposto no artigo 13.º
+3. Caso tenham sido ilicitamente misturados resíduos perigosos em violação do presente artigo, os Estados-Membros asseguram, sem prejuízo do artigo 36.º, que é efetuada a separação, se tal for tecnicamente viável e necessário, a fim de dar cumprimento ao disposto no artigo 13.º.
+
+Caso não seja necessária a separação nos termos do primeiro parágrafo do presente número, os Estados-Membros asseguram que os resíduos indiferenciados são tratados numa instalação que tenha obtido uma licença nos termos do artigo 23.º para tratar essa mistura.

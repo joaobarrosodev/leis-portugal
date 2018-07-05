@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-11-22 | Directiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008 |
 | 2015-06-01 | REGULAMENTO (UE) N. o 1357/2014 |
 | 2015-07-31 | DIRETIVA (UE) 2015/1127 |
+| 2018-07-05 | REGULAMENTO (UE) 2017/997 DO CONSELHO de 8 de junho de 2017 e mais 1 ato |

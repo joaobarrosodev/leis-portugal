@@ -10,13 +10,21 @@ Esses planos, isoladamente ou articulados entre si, devem abranger todo o territ
 
 a) Tipo, quantidade e origem dos resíduos gerados no território, dos resíduos que podem ser transferidos para o território nacional ou a partir deste, e avaliação prospectiva da evolução dos fluxos de resíduos;
 
-b) Sistemas de recolha de resíduos e principais instalações de eliminação e valorização existentes, designadamente eventuais disposições especiais destinadas aos óleos usados, aos resíduos perigosos ou aos fluxos de resíduos constantes de legislação comunitária específica;
+b) Principais instalações de eliminação e de valorização existentes, designadamente eventuais disposições especiais destinadas aos óleos usados, aos resíduos perigosos, aos resíduos que contêm grandes quantidades de matérias-primas críticas, ou aos fluxos de resíduos abrangidos por legislação específica da União;
 
-c) Uma avaliação das necessidades em matéria de novos sistemas de recolha, de encerramento das instalações de resíduos existentes, de infra-estruturas suplementares para as instalações de resíduos nos termos do artigo 16.º e, se necessário, dos investimentos correspondentes;
+c) Uma avaliação das necessidades de encerramento das instalações de resíduos existentes e de infraestruturas suplementares para as instalações de resíduos nos termos do artigo 16.º.
+
+c-A) Informações sobre as medidas para atingir o objetivo estabelecido no artigo 5.º, n.º 3, alínea a), da Diretiva 1999/31/CE ou noutros documentos estratégicos que abranjam todo o território do Estado-Membro em causa;
+
+c-B) Uma avaliação dos sistemas de recolha de resíduos existentes, incluindo o âmbito material e territorial abrangidos pela recolha seletiva e medidas destinadas a melhorar o seu funcionamento, das eventuais derrogações concedidas nos termos do artigo 10.º, n.º 3, e da necessidade de novos sistemas de recolha;
 
 d) Informações suficientes sobre os critérios de localização para a identificação dos locais e a capacidade das futuras instalações de eliminação ou das principais instalações de valorização, se necessário;
 
-e) Políticas gerais de gestão de resíduos, designadamente tecnologias e métodos previstos para a gestão de resíduos, ou políticas relativas a outros resíduos que coloquem problemas de gestão específicos.
+e) Políticas gerais de gestão de resíduos, designadamente tecnologias e métodos previstos para a gestão de resíduos, ou políticas relativas a outros resíduos que coloquem problemas de gestão específicos;
+
+f) Medidas para combater e evitar todas as formas de deposição de lixo em espaços públicos e para limpar todos os tipos de lixo;
+
+g) Indicadores e metas qualitativos ou quantitativos adequados, inclusive quanto à quantidade de resíduos produzidos e o seu tratamento, e quanto à quantidade de resíduos urbanos eliminados ou sujeitos a valorização energética.
 
 4. O plano de gestão de resíduos pode conter, tendo em conta o nível geográfico e a cobertura da zona de planeamento, os seguintes elementos:
 
@@ -28,4 +36,4 @@ c) A realização de campanhas de sensibilização e de informação dirigidas a
 
 d) Uma indicação dos locais de eliminação de resíduos historicamente contaminados e medidas para a sua reabilitação.
 
-5. Os planos de gestão de resíduos devem ser conformes com os requisitos de planeamento em matéria de resíduos estabelecidos no artigo 14.º da Directiva 94/62/CE e com a estratégia para a redução dos resíduos biodegradáveis destinados a aterros, referida no artigo 5.º da Directiva 1999/31/CE.
+5. Os planos de gestão de resíduos devem cumprir os requisitos de planeamento de resíduos estabelecidos no artigo 14.º da Diretiva 94/62/CE, as metas estabelecidas no artigo 11.º, n.^os^ 2 e 3, da presente diretiva e os requisitos do artigo 5.º da Diretiva 1999/31/CE, e para efeitos de prevenção de deposição de lixo, os requisitos estabelecidos no artigo 13.º da Diretiva 2008/56/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0007)) e no artigo 11.º da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0008)).

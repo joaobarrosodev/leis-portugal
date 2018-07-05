@@ -17,3 +17,5 @@ e) Eliminação.
 Os Estados-Membros asseguram que este procedimento seja completo e transparente e respeite as regras de planeamento nacionais quanto à consulta e à participação das partes interessadas e dos cidadãos.
 
 Os Estados-Membros tomam em conta os princípios gerais de protecção do ambiente da precaução e da sustentabilidade, a exequibilidade técnica e a viabilidade económica e a protecção dos recursos, bem como os impactos globais em termos ambientais, de saúde humana e sociais, nos termos dos artigos 1.º e 13.º
+
+3. Os Estados-Membros utilizam instrumentos económicos e outras medidas para proporcionar incentivos à aplicação da hierarquia dos resíduos, como os indicados no anexo IV-A ou outros instrumentos e medidas adequados.

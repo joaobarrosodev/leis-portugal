@@ -22,7 +22,9 @@ b) Os subprodutos animais, incluindo os produtos transformados abrangidos pelo R
 
 c) As carcaças de animais cuja morte não tenha resultado de abate, incluindo os animais mortos para erradicação de doenças epizoóticas, e que tenham sido eliminadas nos termos do Regulamento (CE) n.º 1774/2002;
 
-d) Os resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais e da exploração de pedreiras, abrangidos pela Directiva 2006/21/CE do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativa à gestão dos resíduos de indústrias extractivas ([^1^](http://publications.europa.eu/resource/cellar/40835c86-a3d4-4f50-81f3-3366dacc9208.0015.02/DOC_3#E0001)).
+d) Os resíduos resultantes da prospecção, extracção, tratamento e armazenagem de recursos minerais e da exploração de pedreiras, abrangidos pela Directiva 2006/21/CE do Parlamento Europeu e do Conselho, de 15 de Março de 2006, relativa à gestão dos resíduos de indústrias extractivas ([^1^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0001));
+
+e) As substâncias que se destinam a ser utilizadas como matérias-primas para alimentação animal na aceção do artigo 3.º, n.º 2, alínea g), do Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/41878b46-eefa-4e88-a001-438b74dfac82.0015.02/DOC_2#E0002)) e que não são nem contêm subprodutos animais.
 
 3. Sem prejuízo do cumprimento das obrigações decorrentes da demais legislação comunitária aplicável, os sedimentos deslocados no interior das águas de superfície para efeitos de gestão das águas e dos cursos de água, de prevenção de inundações ou de atenuação dos efeitos de inundações e secas ou da recuperação de terras são excluídos do âmbito de aplicação da presente directiva caso se prove que tais sedimentos não são perigosos.
 
