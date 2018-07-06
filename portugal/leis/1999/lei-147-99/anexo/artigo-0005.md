@@ -2,7 +2,7 @@
 
 Para efeitos da presente lei, considera-se:
 
-a) Criança ou jovem - a pessoa com menos de 18 anos ou a pessoa com menos de 21 anos que solicite a continuação da intervenção iniciada antes de atingir os 18 anos;
+a) Criança ou jovem - a pessoa com menos de 18 anos ou a pessoa com menos de 21 anos que solicite a continuação da intervenção iniciada antes de atingir os 18 anos, e ainda a pessoa até aos 25 anos sempre que existam, e apenas enquanto durem, processos educativos ou de formação profissional;
 
 b) Guarda de facto - a relação que se estabelece entre a criança ou o jovem e a pessoa que com ela vem assumindo, continuadamente, as funções essenciais próprias de quem tem responsabilidades parentais;
 
@@ -13,5 +13,7 @@ d) Entidades com competência em matéria de infância e juventude - as pessoas 
 e) Medida de promoção dos direitos e de protecção - a providência adoptada pelas comissões de protecção de crianças e jovens ou pelos tribunais, nos termos do presente diploma, para proteger a criança e o jovem em perigo;
 
 f) Acordo de promoção e protecção - compromisso reduzido a escrito entre as comissões de protecção de crianças e jovens ou o tribunal e os pais, representante legal ou quem tenha a guarda de facto e, ainda, a criança e o jovem com mais de 12 anos, pelo qual se estabelece um plano contendo medidas de promoção de direitos e de protecção.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 23/2017 - Diário da República n.º 99/2017, Série I de 2017-05-23](https://diariodarepublica.pt/dr/detalhe/lei/23-2017-107061811)
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01

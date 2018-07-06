@@ -22,6 +22,10 @@ i) Ser acolhido, sempre que possível, em casa de acolhimento ou família de aco
 
 j) Não ser separado de outros irmãos acolhidos, exceto se o seu superior interesse o desaconselhar.
 
+k) Nas condições referidas no n.º 2 do artigo 3.º, obter autorização de residência em Portugal e o processo de naturalização, nos termos do n.º 3 do artigo 6.º da Lei n.º 37/81, de 3 de outubro.
+
 2 - Os direitos referidos no número anterior constam necessariamente do regulamento interno das casas de acolhimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2018 - Diário da República n.º 128/2018, Série I de 2018-07-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2018-115643971), em vigor a partir de 2018-07-06
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 142/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/142-2015-70215246), em vigor a partir de 2015-10-01

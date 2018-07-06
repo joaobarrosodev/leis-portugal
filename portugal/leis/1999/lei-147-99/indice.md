@@ -58,7 +58,7 @@
 
 [Artigo 13.º-B — Reclamações](anexo/artigo-0013-b.md)
 
-[Artigo 14.º — Apoio logístico](anexo/artigo-0014.md)
+[Artigo 14.º — Apoio ao funcionamento](anexo/artigo-0014.md)
 
 ##### Subsecção II — Competências, composição e funcionamento
 
