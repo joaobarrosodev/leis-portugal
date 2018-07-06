@@ -20,7 +20,7 @@
 
 #### Secção II — Aquisição da nacionalidade pela adopção
 
-[Artigo 5.º — (Aquisição por adopção plena)](artigo-0005.md)
+[Artigo 5.º — Aquisição por adoção](artigo-0005.md)
 
 #### Secção III — Aquisição da nacionalidade por naturalização
 
@@ -32,7 +32,9 @@
 
 [Artigo 8.º — (Declaração relativa à perda da nacionalidade)](artigo-0008.md)
 
-### Capítulo IV — Oposição à aquisição da nacionalidade por efeito da vontade ou da adopção
+### Capítulo IV — Oposição à aquisição da nacionalidade por efeito da vontade
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 2/2018 - Diário da República n.º 128/2018, Série I de 2018-07-05](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2018-115643970), em vigor a partir de 2018-07-06
 
 [Artigo 9.º — (Fundamentos)](artigo-0009.md)
 
@@ -44,13 +46,17 @@
 
 [Artigo 12.º — (Efeitos das alterações de nacionalidade)](artigo-0012.md)
 
+[Artigo 12.º-A — Nulidade](artigo-0012-a.md)
+
+[Artigo 12.º-B — Consolidação da nacionalidade](artigo-0012-b.md)
+
 ### Capítulo VI — Disposições gerais
 
 [Artigo 13.º — Suspensão de procedimentos](artigo-0013.md)
 
 [Artigo 14.º — (Efeitos do estabelecimento da filiação)](artigo-0014.md)
 
-[Artigo 15.º — Residência legal](artigo-0015.md)
+[Artigo 15.º — Residência](artigo-0015.md)
 
 ## Título II — Registo, prova e contencioso da nacionalidade
 
@@ -90,7 +96,7 @@
 
 ## Título IV — Disposições transitórias e finais
 
-[Artigo 29.º — (Aquisição da nacionalidade por adoptados)](artigo-0029.md)
+[Artigo 29.º — Aquisição da nacionalidade por adotados](artigo-0029.md)
 
 [Artigo 30.º — (Aquisição da nacionalidade por mulher casada com estrangeiro)](artigo-0030.md)
 
