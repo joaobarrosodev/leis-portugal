@@ -14,7 +14,7 @@ e) O Decreto-Lei n.º 395/77, de 17 de setembro, que revoga o Decreto n.º 197/7
 
 f) O Decreto-Lei n.º 107/78, de 24 de maio, que fixa as letras dos vencimentos do pessoal do serviço diplomático;
 
-g) O Decreto-Lei n.º 202/78, de 15 de julho, que estabelece normas relativas ao cargo de conselheiro técnico do Ministério dos Negócios Estrangeiros, dando nova redação ao artigo 6.º do Decreto-Lei n.º 483/74, de 25 de setembro;
+g) O Decreto-Lei n.º 202/78, de 22 de julho, que estabelece normas relativas ao cargo de conselheiro técnico do Ministério dos Negócios Estrangeiros, dando nova redação ao artigo 6.º do Decreto-Lei n.º 483/74, de 25 de setembro;
 
 h) O Decreto-Lei n.º 209/78, de 27 de julho, que aprova o Protocolo Relativo ao Regime de Taxas de Fretes a Praticar entre os Portos da República Portuguesa e da República de Cabo Verde;
 
@@ -25,3 +25,5 @@ j) O Decreto-Lei n.º 469/79, de 13 de dezembro, que dá nova redação a vário
 k) O Decreto-Lei n.º 532/79, de 31 de dezembro, que aprova a Lei Orgânica do Laboratório Nacional de Investigação Científica Tropical - LNICT;
 
 l) O Decreto-Lei n.º 572-B/80, de 26 de dezembro, que prorroga o prazo fixado no artigo 24.º do Decreto-Lei n.º 486/79, de 18 de dezembro.
+
+> Alterado pelo/a [Declaração de Retificação n.º 20/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2018-115652963), publicado em 2018-07-06.

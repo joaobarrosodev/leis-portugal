@@ -2,7 +2,7 @@
 
 Nos termos do artigo 1.º, consideram-se revogados, na área de atribuições da economia, os seguintes diplomas:
 
-a) O Decreto-Lei n.º 60/75, de 13 de fevereiro, que autoriza o Governo a alterar estatutos da Marconi;
+a) O Decreto-Lei n.º 60/75, de 17 de fevereiro, que autoriza o Governo a alterar estatutos da Marconi;
 
 b) O Decreto-Lei n.º 158-A/75, de 26 de março, que cria o Ministério para o Planeamento e Coordenação Económica;
 
@@ -10,7 +10,7 @@ c) O Decreto-Lei n.º 198/75, de 14 de abril, que dá nova designação às Casa
 
 d) O Decreto-Lei n.º 315/75, de 27 de junho, que altera a composição da Comissão Reguladora do Comércio de Bacalhau;
 
-e) O Decreto-Lei n.º 409/75, de 5 de agosto, que reestrutura o Ministério da Comunicação Social;
+e) O Decreto-Lei n.º 409/75, de 2 de agosto, que reestrutura o Ministério da Comunicação Social;
 
 f) O Decreto-Lei n.º 412-B/75, de 7 de agosto, que cria o Ministério do Comércio Interno;
 
@@ -40,7 +40,7 @@ r) O Decreto-Lei n.º 49-A/76, de 20 de janeiro, que cria no Ministério do Com�
 
 s) O Decreto-Lei n.º 68-A/76, de 24 de janeiro, que determina que os novos preços do açúcar em rama e dos açúcares refinado corrente e granulado entrem em vigor no dia 26 de janeiro de 1976;
 
-t) O Decreto-Lei n.º 103-A/76, de 24 de fevereiro, que fixa, para a campanha de 1975-1976, os preços máximos de venda à lavoura para a batata de semente da produção nacional e importada;
+t) O Decreto-Lei n.º 103-A/76, de 4 de fevereiro, que fixa, para a campanha de 1975-1976, os preços máximos de venda à lavoura para a batata de semente da produção nacional e importada;
 
 u) O Decreto-Lei n.º 135/76, de 17 de fevereiro, que prorroga o prazo de validade do Decreto-Lei n.º 606/75, de 3 de novembro (regime de concessão de subsídios);
 
@@ -237,3 +237,5 @@ lllll) O Decreto-Lei n.º 509/80, de 21 de outubro, que possibilita a afetação
 mmmmm) O Decreto-Lei n.º 536/80, de 7 de novembro, que reestrutura o setor público no campo dos produtos refinados;
 
 nnnnn) O Decreto-Lei n.º 543/80, de 10 de novembro, que introduz alterações ao Estatuto da Fábrica-Escola Irmãos Stephens, E. P. (FEIS).
+
+> Alterado pelo/a [Declaração de Retificação n.º 20/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2018-115652963), publicado em 2018-07-06.

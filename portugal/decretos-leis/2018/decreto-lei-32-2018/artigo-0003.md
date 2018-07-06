@@ -52,7 +52,7 @@ x) Decreto-Lei n.º 602/75, de 29 de outubro, que transfere para o Estado de Ang
 
 y) O Decreto-Lei n.º 683-B/76, de 10 de setembro, que cria na Presidência do Conselho de Ministros e na dependência do Primeiro-Ministro o Comissariado para os Desalojados;
 
-z) O Decreto-Lei n.º 674-A/75, de 2 de dezembro, que nacionaliza as posições sociais do capital da RTP, Radiotelevisão Portuguesa;
+z) O Decreto-Lei n.º 674-D/75, de 2 de dezembro, que nacionaliza as posições sociais do capital da RTP, Radiotelevisão Portuguesa;
 
 aa) O Decreto-Lei n.º 229-D/76, de 1 de abril, que procede à revogação do artigo 11.º do Decreto-Lei n.º 719/74, de 18 de dezembro (requisição por parte do Estado de quaisquer gestores ou técnicos de todas as empresas do setor privado);
 
@@ -303,3 +303,5 @@ ssssss) O Decreto-Lei n.º 561-A/80, de 4 de dezembro, que decreta luto nacional
 tttttt) O Decreto-Lei n.º 574/80, de 31 de dezembro, que introduz alterações ao Decreto-Lei n.º 346/77, de 20 de agosto (Secretariado Nacional de Reabilitação), e extingue a Comissão Militar de Reabilitação e Assistência (CMRA);
 
 uuuuuu) O Decreto-Lei n.º 588/80, de 31 de dezembro, que prorroga o prazo referido no artigo 2.º, n.º 2, do Decreto-Lei n.º 513-U/79, de 27 de dezembro (cessação do regime de instalação dos serviços e estabelecimentos dependentes da Secretaria de Estado da Saúde), na redação que lhe foi dada pelo Decreto-Lei n.º 96/80, de 5 de maio, no tocante aos Serviços Médico-Sociais.
+
+> Alterado pelo/a [Declaração de Retificação n.º 20/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2018-115652963), publicado em 2018-07-06.

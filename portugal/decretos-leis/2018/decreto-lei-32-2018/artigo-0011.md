@@ -50,7 +50,7 @@ w) O Decreto-Lei n.º 183/76, de 10 de março, que altera o Decreto-Lei n.º 215
 
 x) O Decreto-Lei n.º 223/76, de 30 de março, que procede à revogação do Decreto-Lei n.º 456/72, de 14 de novembro (fixa as condições a que deve obedecer o pagamento dos subsídios ou gratificações previstos nas normas reguladoras dos contratos individuais de trabalho);
 
-y) O Decreto-Lei n.º 225-E/76, de 30 de março, que determina que o Decreto n.º 785/75, de 31 de dezembro [que introduz alterações nos Decretos n.os 45266 e 46548, respetivamente de 23 de setembro de 1963 e de 23 de setembro de 1965 (juros de mora relativos a dívidas à Previdência)], produz efeitos a partir de 1 de abril de 1976;
+y) O Decreto-Lei n.º 225-E/76, de 31 de março, que determina que o Decreto n.º 785/75, de 31 de dezembro [que introduz alterações nos Decretos n.os 45266 e 46548, respetivamente de 23 de setembro de 1963 e de 23 de setembro de 1965 (juros de mora relativos a dívidas à Previdência)], produz efeitos a partir de 1 de abril de 1976;
 
 z) O Decreto-Lei n.º 318-A/76, de 30 de abril, que suspende por trinta dias a aplicação do artigo 9.º do Decreto-Lei n.º 25-D/76, de 15 de janeiro (permite a antecipação da reforma para os 60 anos em determinadas circunstâncias), bem como o Decreto-Lei n.º 427-A/76, de 1 de junho (prorroga por mais noventa dias o prazo de suspensão de aplicação do artigo 9.º do Decreto-Lei n.º 25-D/76, de 15 de janeiro, previsto no artigo 1.º do Decreto-Lei n.º 318-A/76, de 30 de abril), bem como o Decreto-Lei n.º 723/76, de 13 de outubro (suspende até 31 de dezembro de 1976 o Decreto-Lei n.º 25-D/76, de 15 de janeiro);
 
@@ -271,3 +271,5 @@ cccccc) O Decreto-Lei n.º 527/80, de 5 de novembro, que permite, em certas cond
 dddddd) O Decreto-Lei n.º 528/80, de 5 se novembro, que atribui competência aos conselhos diretivos das escolas preparatórias e secundárias para executarem obras de conservação, restauro e manutenção dos edifícios a seu cargo;
 
 eeeeee) O Decreto-Lei n.º 555/80, de 28 de novembro, que passa para os reitores das Universidades e dos Institutos Universitários a competência para a concessão de equiparação a bolseiro no país e fora do país.
+
+> Alterado pelo/a [Declaração de Retificação n.º 20/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2018-115652963), publicado em 2018-07-06.

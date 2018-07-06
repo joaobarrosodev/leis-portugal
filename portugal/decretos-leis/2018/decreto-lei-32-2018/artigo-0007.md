@@ -4,7 +4,7 @@ Nos termos do artigo 1.º, consideram-se revogados, na área de atribuições da
 
 a) O Decreto-Lei n.º 39/75, de 1 de fevereiro, que extingue as Secretarias-Gerais da Assembleia Nacional e da Câmara Corporativa;
 
-b) O Decreto-Lei n.º 93-D/75, de 28 de fevereiro, relativo ao direito de voto de cidadãos não militares em Moçambique;
+b) O Decreto-Lei n.º 93-B/75, de 28 de fevereiro, relativo ao direito de voto de cidadãos não militares em Moçambique;
 
 c) O Decreto-Lei n.º 139/75, de 18 de março, que cria no arquipélago da Madeira uma Junta de Planeamento e fixa a sua composição e competência;
 
@@ -189,3 +189,5 @@ nnnn) O Decreto-Lei n.º 452/80, de 8 de outubro, que fixa os vencimentos base a
 oooo) O Decreto-Lei n.º 511/80, de 25 de outubro, que reestrutura os Serviços Sociais da Guarda Fiscal;
 
 pppp) O Decreto-Lei n.º 563/80, 6 de dezembro, que modifica o regime relativo à trasladação de cadáveres.
+
+> Alterado pelo/a [Declaração de Retificação n.º 20/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2018-115652963), publicado em 2018-07-06.

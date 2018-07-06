@@ -58,7 +58,7 @@ aa) O Decreto-Lei n.º 400/77, de 24 de setembro, que dá nova redação ao arti
 
 bb) O Decreto-Lei n.º 401/77, de 24 de setembro, que torna extensivo o crédito agrícola de emergência às cooperativas vitivinícolas e frutícolas;
 
-cc) O Decreto-Lei n.º 546/77, de 30 de dezembro, que altera o Decreto-Lei n.º 221/77, de 28 de maio (Lei Orgânica do Ministério da Agricultura e Pescas);
+cc) O Decreto-Lei n.º 546/77, de 31 de dezembro, que altera o Decreto-Lei n.º 221/77, de 28 de maio (Lei Orgânica do Ministério da Agricultura e Pescas);
 
 dd) O Decreto-Lei n.º 16/78, de 18 de janeiro, que dá nova redação aos artigos 2.º e 5.º do Decreto-Lei n.º 56/77, de 18 de fevereiro (alterações ao Decreto-Lei n.º 251/75, de 23 de maio, relativo ao crédito agrícola de emergência), e prorroga até 30 de junho de 1978 o prazo a que se refere o artigo 11.º do Decreto-Lei n.º 75-N/77, de 28 de fevereiro (Determina que o montante global dos avales concedidos pelo Instituto de Reorganização Agrária possa atingir 7 milhões de contos);
 
@@ -111,3 +111,5 @@ aaa) O Decreto-Lei n.º 278/80, de 14 de agosto, que determina que todos os bens
 bbb) O Decreto-Lei n.º 293/80, de 16 de agosto, que transfere para a Região Autónoma da Madeira as competências e atribuições que, no âmbito regional, eram exercidas através da Junta Nacional dos Produtos Pecuários;
 
 ccc) O Decreto-Lei n.º 326/80, de 26 de agosto, que esclarece dúvidas suscitadas relativamente ao Ministério da Agricultura e Pescas pelo Decreto-Lei n.º 182/80, de 3 de junho (funcionários do quadro geral de adidos).
+
+> Alterado pelo/a [Declaração de Retificação n.º 20/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2018-115652963), publicado em 2018-07-06.

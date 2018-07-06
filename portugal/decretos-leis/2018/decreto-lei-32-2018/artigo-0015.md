@@ -46,7 +46,7 @@ u) O Decreto-Lei n.º 444/79, de 9 de novembro, que estabelece normas com vista 
 
 v) O Decreto-Lei n.º 109/80, de 10 de maio, que prorroga por cento e oitenta dias o prazo fixado no n.º 2 do artigo 19.º do Decreto-Lei n.º 137/79, de 18 de maio (regulamenta as sociedades de investimento), contado a partir da data da entrada em vigor da Lei n.º 64/79, de 4 de outubro (alteração, por ratificação, do Decreto-Lei n.º 137/79, de 18 de maio);
 
-w) O Decreto-Lei n.º 120/80, de 13 de maio, que dá nova redação aos artigos 5.º e 34.º do Estatuto da Empresa Nacional de Urânio, E. P. (ENU);
+w) O Decreto-Lei n.º 120/80, de 15 de maio, que dá nova redação aos artigos 5.º e 34.º do Estatuto da Empresa Nacional de Urânio, E. P. (ENU);
 
 x) O Decreto-Lei n.º 125/80, de 17 de maio, que determina que os poderes atribuídos relativamente à nomeação e exoneração dos membros dos conselhos de gestão do Banco Comercial dos Açores e da Companhia de Seguros Açoreana sejam transferidos para o Governo da Região Autónoma dos Açores;
 
@@ -161,3 +161,5 @@ zzz) O Decreto-Lei n.º 567/80, de 11 de dezembro, que autoriza o Ministro das F
 aaaa) O Decreto-Lei n.º 568/80, de 11 de dezembro, que fixa em 975000 contos o limite de emissão da moeda de 5$00;
 
 bbbb) O Decreto-Lei n.º 572-A/80, de 26 de dezembro, que aprova o estatuto da Companhia de Seguro de Créditos, E. P. (Cosec).
+
+> Alterado pelo/a [Declaração de Retificação n.º 20/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/20-2018-115652963), publicado em 2018-07-06.
