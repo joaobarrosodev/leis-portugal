@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-07-15 | DIRETIVA DELEGADA (UE) 2016/1028 e mais 1 ato |
 | 2017-11-06 | DIRETIVA DELEGADA (UE) 2016/585 |
 | 2017-12-11 | DIRETIVA (UE) 2017/2102 |
+| 2018-07-06 | DIRETIVA DELEGADA (UE) 2017/1009 e mais 2 atos |
