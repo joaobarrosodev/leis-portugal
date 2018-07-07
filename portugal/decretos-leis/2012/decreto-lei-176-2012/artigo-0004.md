@@ -17,3 +17,5 @@ f) Implementação de um sistema modular, como via alternativa ao currículo do 
 g) Incentivo, tanto ao aluno como ao seu encarregado de educação, à frequência de escola cujo projeto educativo melhor responda ao percurso e às motivações de aprendizagem do aluno.
 
 2 - Os alunos a frequentar cursos de ensino vocacional podem integrar o ensino básico geral, no final de cada ciclo de estudos, mediante a realização das provas ou exames previstos na legislação aplicável.
+
+> Revogado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 55/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2018-115652962), em vigor a partir de 2018-07-07
