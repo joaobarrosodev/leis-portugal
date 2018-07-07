@@ -1,6 +1,6 @@
 ## ANEXO
 
-| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/3703385d-1068-4880-bcd1-9f1663a79ccb.0015.02/DOC_1#E0009) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/3703385d-1068-4880-bcd1-9f1663a79ccb.0015.02/DOC_1#E0010) |
+| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/4e4fb91d-02a4-4efb-8c70-51c3fa6f6372.0015.02/DOC_1#E0009) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/4e4fb91d-02a4-4efb-8c70-51c3fa6f6372.0015.02/DOC_1#E0010) |
 | --- | --- | --- | --- |
 | 1-Fenil-2-propanona | Fenilacetona | 2914 31 00 | 103-79-7 |
 | Ácido N-acetilantranílico | Ácido 2-acetamidobenzóico | 2924 23 00 | 89-52-1 |
@@ -8,6 +8,10 @@
 | 3,4-Metilenodioxifenilpropano-2-ona | 1-(1,3-benzodioxol-5-ilo)propan-2-ona | 2932 92 00 | 4676-39-5 |
 | Piperonal |  | 2932 93 00 | 120-57-0 |
 | Safrol |  | 2932 94 00 | 94-59-7 |
+| [▼M3](http://publications.europa.eu/resource/celex/32018R0729) |  |  |  |
+| 4-anilino-*N*-fenetilpiperidina (ANPP) |  | 2933 39 99 | 21409-26-7 |
+| *N*-fenetil-4-piperidona (NPP) |  | 2933 39 99 | 39742-60-4 |
+| [▼B](http://publications.europa.eu/resource/celex/32005R0111) |  |  |  |
 | Efedrina |  | 2939 41 00 | 299-42-3 |
 | Pseudoefedrina |  | 2939 42 00 | 90-82-4 |
 | Norefedrina |  | [**►M1**](http://publications.europa.eu/resource/celex/32013R1259) 2939 44 00 **◄** | 14838-15-4 |
@@ -22,11 +26,11 @@
 | (1S,2S)-(+)-Cloropseudoefedrina |  | 2939 99 00 | 73393-61-0 |
 | (1R,2R)-(-)-Cloropseudoefedrina |  | 2939 99 00 | 771434-80-1 |
 | [▼B](http://publications.europa.eu/resource/celex/32005R0111) |  |  |  |
-| Formas estereoisoméricas das substâncias enumeradas na presente categoria, sempre que tais formas sejam possíveis, excepto as da catina [(^3^)](http://publications.europa.eu/resource/cellar/3703385d-1068-4880-bcd1-9f1663a79ccb.0015.02/DOC_1#E0011). |  |  |  |
+| Formas estereoisoméricas das substâncias enumeradas na presente categoria, sempre que tais formas sejam possíveis, excepto as da catina [(^3^)](http://publications.europa.eu/resource/cellar/4e4fb91d-02a4-4efb-8c70-51c3fa6f6372.0015.02/DOC_1#E0011). |  |  |  |
 | Sais das substâncias enumeradas na presente categoria, sempre que a existência desses sais seja possível, excepto os sais da catina. |  |  |  |
 | (^1^)JO L 290 de 28.10.2002, p. 1. (^2^)O número de registo CAS é o «*Chemical Abstracts Service Registry Number*» (número de registo do *Chemical Abstracts Service*), um identificador numérico único específico de cada substância e da sua estrutura. O número CAS é específico de cada isómero e de cada sal de isómero. Importa sublinhar que o número CAS dos sais das substâncias acima enumeradas é diferente do número CAS das próprias substâncias. (^3^)Também denominada (+)-norpseudoefedrina (código NC 2939 43 00 e número CAS 492-39-7). |  |  |  |
 
-| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/3703385d-1068-4880-bcd1-9f1663a79ccb.0015.02/DOC_1#E0012) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/3703385d-1068-4880-bcd1-9f1663a79ccb.0015.02/DOC_1#E0013) |
+| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/4e4fb91d-02a4-4efb-8c70-51c3fa6f6372.0015.02/DOC_1#E0012) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/4e4fb91d-02a4-4efb-8c70-51c3fa6f6372.0015.02/DOC_1#E0013) |
 | --- | --- | --- | --- |
 | Anidrido acético |  | 2915 24 00 | 108-24-7 |
 | Ácido fenilacético |  | 2916 34 00 | 103-82-2 |
@@ -36,7 +40,7 @@
 | Sais das substâncias enumeradas na presente categoria, sempre que a existência desses sais seja possível. |  |  |  |
 | (^1^)JO L 290 de 28.10.2002, p. 1. (^2^)O número CAS é o «*Chemical Abstracts Service Registry Number*» (número de registo do *Chemical Abstracts Service*), um identificador numérico único específico de cada substância e da sua estrutura. O número CAS é específico de cada isómero e de cada sal de isómero. Importa sublinhar que o número CAS dos sais das substâncias acima enumeradas é diferente do número CAS das próprias substâncias. |  |  |  |
 
-| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/3703385d-1068-4880-bcd1-9f1663a79ccb.0015.02/DOC_1#E0014) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/3703385d-1068-4880-bcd1-9f1663a79ccb.0015.02/DOC_1#E0015) |
+| Substância | Denominação NC (caso seja diferente) | Código NC [(^1^)](http://publications.europa.eu/resource/cellar/4e4fb91d-02a4-4efb-8c70-51c3fa6f6372.0015.02/DOC_1#E0014) | Número CAS [(^2^)](http://publications.europa.eu/resource/cellar/4e4fb91d-02a4-4efb-8c70-51c3fa6f6372.0015.02/DOC_1#E0015) |
 | --- | --- | --- | --- |
 | Ácido clorídrico | Cloreto de hidrogénio | 2806 10 00 | 7647-01-0 |
 | Ácido sulfúrico |  | 2807 00 10 | 7664-93-9 |

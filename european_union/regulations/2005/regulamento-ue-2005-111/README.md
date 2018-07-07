@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2005-01-26 | Regulamento (CE) n.° 111/2005 do Conselho, de 22 de Dezembro de 2004 |
 | 2013-12-30 | REGULAMENTO (UE) N. o 1259/2013 |
 | 2016-09-21 | REGULAMENTO DELEGADO (UE) 2016/1443 |
+| 2018-07-07 | REGULAMENTO DELEGADO (UE) 2018/729 |
