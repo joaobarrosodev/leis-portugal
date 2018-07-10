@@ -25,3 +25,5 @@
 [Artigo 11.º — Disposições finais e transitórias](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor e produção de efeitos](artigo-0012.md)
+
+[Assinatura](assinatura.md)
