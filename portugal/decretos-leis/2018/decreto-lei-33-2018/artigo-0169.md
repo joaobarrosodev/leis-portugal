@@ -20,12 +20,14 @@ e) [...];
 
 f) [...];
 
-g) Assegurar todos os procedimentos de contratação pública no domínio das competências específicas atribuídas pelo regime jurídico do sistema nacional de compras públicas;
+g) [...];
 
-h) [...];
+h) Assegurar todos os procedimentos de contratação pública no domínio das competências específicas atribuídas pelo regime jurídico do sistema nacional de compras públicas;
 
 i) [...];
 
 j) [...];
 
 k) [...].»
+
+> Alterado pelo/a [Declaração de Retificação n.º 22/2018](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-2018-115674375), publicado em 2018-07-10.
