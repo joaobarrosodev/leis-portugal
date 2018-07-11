@@ -13,3 +13,5 @@
 6 - As crianças e jovens com perturbações do espectro do autismo podem matricular-se e frequentar escolas com unidades de ensino estruturado a que se refere alínea a) do n.º 3 do artigo 4.º independentemente da sua área de residência.
 
 7 - As crianças e jovens com multideficiência e com surdocegueira podem matricular-se e frequentar escolas com unidades especializadas a que se refere a alínea b) do n.º 3 do artigo 4.º, independentemente da sua área de residência.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

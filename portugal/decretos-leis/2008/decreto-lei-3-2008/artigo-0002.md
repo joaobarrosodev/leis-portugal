@@ -11,3 +11,5 @@
 5 - Toda a informação resultante da intervenção técnica e educativa está sujeita aos limites constitucionais e legais, em especial os relativos à reserva da intimidade da vida privada e familiar e ao tratamento automatizado, conexão, transmissão, utilização e protecção de dados pessoais, sendo garantida a sua confidencialidade.
 
 6 - Estão vinculados ao dever do sigilo os membros da comunidade educativa que tenham acesso à informação referida no número anterior.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

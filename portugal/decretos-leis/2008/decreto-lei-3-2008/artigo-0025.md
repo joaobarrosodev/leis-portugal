@@ -45,3 +45,5 @@ i) Planear e participar, em colaboração com as associações relevantes da com
 7 - As escolas ou agrupamentos de escolas onde funcionem unidades de ensino estruturado devem ser apetrechados com mobiliário e equipamento essenciais às necessidades específicas da população com perturbações do espectro do autismo e introduzir as modificações nos espaços e nos materiais que se considerem necessárias face ao modelo de ensino a implementar.
 
 8 - Compete ao conselho executivo da escola ou agrupamento de escolas organizar, acompanhar e orientar o funcionamento da unidade de ensino estruturado.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

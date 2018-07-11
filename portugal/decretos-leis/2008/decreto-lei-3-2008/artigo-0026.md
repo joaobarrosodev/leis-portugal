@@ -43,3 +43,5 @@ g) Planear e participar, em colaboração com as associações da comunidade, em
 7 - As escolas ou agrupamentos de escolas onde funcionem unidades de apoio especializado devem ser apetrechados com os equipamentos essenciais às necessidades específicas dos alunos com multideficiência ou surdocegueira e introduzir as modificações nos espaços e mobiliário que se mostrem necessárias face às metodologias e técnicas a implementar.
 
 8 - Compete ao conselho executivo da escola ou agrupamento de escolas organizar acompanhar e orientar o desenvolvimento da unidade especializada.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

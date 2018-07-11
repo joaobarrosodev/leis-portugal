@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objectivos, enquadramento e princípios orientadores
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Princípios orientadores](artigo-0002.md)
@@ -16,6 +18,8 @@
 
 ### Capítulo II — Procedimentos de referenciação e avaliação
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
+
 [Artigo 5.º — Processo de referenciação](artigo-0005.md)
 
 [Artigo 6.º — Processo de avaliação](artigo-0006.md)
@@ -23,6 +27,8 @@
 [Artigo 7.º — Serviço docente nos processos de referenciação e de avaliação](artigo-0007.md)
 
 ### Capítulo III — Programa educativo individual e plano individual de transição
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
 
 [Artigo 8.º — Programa educativo individual](artigo-0008.md)
 
@@ -42,6 +48,8 @@
 
 ### Capítulo IV — Medidas educativas
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
+
 [Artigo 16.º — Adequação do processo de ensino e de aprendizagem](artigo-0016.md)
 
 [Artigo 17.º — Apoio pedagógico personalizado](artigo-0017.md)
@@ -58,6 +66,8 @@
 
 ### Capítulo V — Modalidades específicas de educação
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
+
 [Artigo 23.º — Educação bilingue de alunos surdos](artigo-0023.md)
 
 [Artigo 24.º — Educação de alunos cegos e com baixa visão](artigo-0024.md)
@@ -69,6 +79,8 @@
 [Artigo 27.º — Intervenção precoce na infância](artigo-0027.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 21/2008 - Diário da República n.º 91/2008, Série I de 2008-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-2008-249230), em vigor a partir de 2008-05-17
 

@@ -15,3 +15,5 @@ c) A introdução de uma língua estrangeira escrita (L3) do 3.º ciclo do ensin
 4 - As adequações curriculares podem consistir igualmente na introdução de objectivos e conteúdos intermédios em função das competências terminais do ciclo ou de curso, das características de aprendizagem e dificuldades específicas dos alunos.
 
 5 - As adequações curriculares individuais podem traduzir-se na dispensa das actividades que se revelem de difícil execução em função da incapacidade do aluno, só sendo aplicáveis quando se verifique que o recurso a tecnologias de apoio não é suficiente para colmatar as necessidades educativas resultantes da incapacidade.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

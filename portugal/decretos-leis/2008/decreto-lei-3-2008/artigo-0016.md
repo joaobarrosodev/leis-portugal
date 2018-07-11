@@ -25,3 +25,5 @@ f) Tecnologias de apoio.
 a) As metas e estratégias que a escola se propõe realizar com vista a apoiar os alunos com necessidades educativas especiais de carácter permanente;
 
 b) A identificação das respostas específicas diferenciadas a disponibilizar para alunos surdos, cegos, com baixa visão, com perturbações do espectro do autismo e com multideficiência.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

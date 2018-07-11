@@ -33,3 +33,5 @@ i) Assegurar a formação e aconselhamento aos professores, pais, encarregados d
 7 - Consideram-se equipamentos informáticos adequados, os seguintes: computadores equipados com leitor de ecrã com voz em português e linha braille, impressora braille, impressora laser para preparação de documentos e concepção de relevos; scanner; máquina para produção de relevos, máquinas braille; cubarítmos; calculadoras electrónicas; lupas de mão; lupa TV; software de ampliação de caracteres; software de transcrição de texto em braille; gravadores adequados aos formatos áudio actuais e suportes digitais de acesso à Internet.
 
 8 - Compete ao conselho executivo do agrupamento de escolas e escolas secundárias organizar, acompanhar e orientar o funcionamento e o desenvolvimento da resposta educativa adequada à inclusão dos alunos cegos e com baixa visão.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

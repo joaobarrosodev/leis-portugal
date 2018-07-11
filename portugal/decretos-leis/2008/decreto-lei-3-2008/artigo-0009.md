@@ -27,3 +27,5 @@ i) Identificação dos técnicos responsáveis;
 j) Definição do processo de avaliação da implementação do programa educativo individual;
 
 l) A data e assinatura dos participantes na sua elaboração e dos responsáveis pelas respostas educativas a aplicar.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11

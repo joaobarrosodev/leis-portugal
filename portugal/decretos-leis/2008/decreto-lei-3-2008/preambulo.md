@@ -17,3 +17,5 @@ Entre os alunos com deficiências e incapacidades alguns necessitam de acções 
 Assim:
 
 No desenvolvimento do regime jurídico estabelecido pela Lei n.º 46/86, de 14 de Outubro, e nos termos da alínea c) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Artigo 41.º, Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961) O presente decreto-lei produz efeitos a partir do ano escolar 2018-2019

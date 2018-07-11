@@ -106,4 +106,6 @@ h) Colaborar e desenvolver com as associações de pais e com as associações d
 
 26 - Compete ao conselho executivo do agrupamento de escolas ou da escola secundária garantir, organizar, acompanhar e orientar o funcionamento e o desenvolvimento da resposta educativa adequada à inclusão dos alunos surdos.
 
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 21/2008 - Diário da República n.º 91/2008, Série I de 2008-05-12](https://diariodarepublica.pt/dr/detalhe/lei/21-2008-249230), em vigor a partir de 2008-05-17

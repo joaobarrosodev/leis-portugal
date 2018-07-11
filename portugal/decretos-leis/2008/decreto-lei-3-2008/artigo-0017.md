@@ -13,3 +13,5 @@ d) O reforço e desenvolvimento de competências específicas.
 2 - O apoio definido nas alíneas a), b) e c) do número anterior é prestado pelo educador de infância, pelo professor de turma ou de disciplina, conforme o nível de educação ou de ensino do aluno.
 
 3 - O apoio definido na alínea d) do n.º 1 é prestado, consoante a gravidade da situação dos alunos e a especificidade das competências a desenvolver, pelo educador de infância, professor da turma ou da disciplina, ou pelo docente de educação especial.
+
+> Revogado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 54/2018 - Diário da República n.º 129/2018, Série I de 2018-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/54-2018-115652961), em vigor a partir de 2018-07-11
