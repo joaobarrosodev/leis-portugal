@@ -2,7 +2,7 @@
 
 (a que se refere o artigo 8.º)
 
-Despesas elegíveis ação 3.2 - Investimento na exploração agrícola
+Despesas elegíveis ação n.º 3.2 - Investimento na exploração agrícola
 
 (ver documento original)
 
@@ -10,13 +10,15 @@ Despesas não elegíveis ação 3.2 - Investimento na exploração agrícola
 
 (ver documento original)
 
-Despesas elegíveis ação 3.3 - Investimento na transformação e comercialização de produtos agrícolas
+Despesas elegíveis ação n.º 3.3 - Investimento na transformação e comercialização de produtos agrícolas
 
 (ver documento original)
 
-Despesas não elegíveis ação 3.3 - Investimento na transformação e comercialização de produtos agrícolas
+Despesas não elegíveis ação n.º 3.3 - Investimento na transformação e comercialização de produtos agrícolas
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 206/2018 - Diário da República n.º 132/2018, Série I de 2018-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/206-2018-115678438), em vigor a partir de 2018-07-12, produz efeitos a partir de 2018-05-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
 
