@@ -16,4 +16,8 @@ f) Apresentem PGF aprovado ou comprovativo da sua entrega no ICNF, I. P., quando
 
 2 - São excluídos do apoio os investimentos relativos a atividades agrícolas, a definir em sede de Orientação Técnica Específica (OTE), localizados em superfícies que beneficiem de apoio agroambiental.
 
+3 - Em derrogação do disposto na alínea c) do n.º 1, as operações da tipologia 'Cortinas de abrigo' apenas devem respeitar as densidades mínimas previstas no anexo vi da presente portaria, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 205/2018 - Diário da República n.º 132/2018, Série I de 2018-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/205-2018-115678437), em vigor a partir de 2018-07-12
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 89/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613), em vigor a partir de 2018-04-30

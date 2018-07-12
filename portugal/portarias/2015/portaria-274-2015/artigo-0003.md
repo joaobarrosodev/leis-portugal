@@ -50,6 +50,8 @@ w) 'Zona de intervenção florestal (ZIF)', a área territorial contínua e deli
 
 2 - A existência de rede de faixas de gestão de combustível não prejudica a contiguidade das áreas confinantes.
 
-3 - Consideram-se no âmbito das intervenções a que se refere a alínea k) do n.º 1, aquelas que incluam áreas submetidas ao regime florestal detidas por pessoas coletivas públicas da administração central ou local, zonas de intervenção florestal, baldios, áreas de intervenção cujos detentores sejam entidades do setor empresarial do Estado e local e entidades coletivas de gestão florestal, numa área mínima contínua ou contígua de 100 ha ou áreas de intervenção apresentadas por organismos da Administração Local, desde que estas estejam em consonância com a totalidade da área definida e calendarizada no Plano Municipal de Defesa da Floresta Contra Incêndios (PMDFCI), para cada tipologia de intervenção, no âmbito da respetiva área geográfica.
+3 - Consideram-se no âmbito das intervenções a que se refere a alínea k) do n.º 1, aquelas que incluam áreas submetidas ao regime florestal detidas por pessoas coletivas públicas da Administração Central ou Local, zonas de intervenção florestal, baldios, áreas de intervenção cujos detentores sejam entidades do Setor Empresarial do Estado e Local e entidades coletivas de gestão florestal, numa área mínima contínua ou contígua de 100 ha ou áreas de intervenção apresentadas por organismos da Administração Local, numa área mínima contínua ou contígua de 100 ha.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 205/2018 - Diário da República n.º 132/2018, Série I de 2018-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/205-2018-115678437), em vigor a partir de 2018-07-12
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 89/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613), em vigor a partir de 2018-04-30

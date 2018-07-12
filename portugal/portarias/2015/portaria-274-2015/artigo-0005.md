@@ -4,7 +4,7 @@
 
 a) Investimento elegível até ao limite de 2 milhões de euros por ZIF ou por baldio;
 
-b) Investimento elegível até ao limite de 2 milhões de euros para entidades coletivas públicas e entidades coletivas de gestão florestal;
+b) Investimento elegível até ao limite de 2 milhões de euros para entidades coletivas públicas e entidades coletivas de gestão florestal, por mata nacional e por perímetro florestal, geridos pelo Instituto da Conservação da Natureza e das Florestas, I. P.;
 
 c) Investimento elegível até ao limite de 1 milhão de euros para os restantes beneficiários.
 
@@ -19,5 +19,7 @@ b) 20 p.p. nas taxas de apoio previstas, se o valor do investimento elegível fo
 4 - A diminuição dos níveis de apoio prevista no número anterior aplica-se de forma progressiva aos valores correspondentes a cada escalão, sendo aplicada, a todos os investimentos elegíveis, a taxa média ponderada resultante, que vigora durante toda a execução do projeto.
 
 5 - Para efeitos dos números anteriores, considera-se um só beneficiário o candidato que, de forma direta ou indireta, detém ou é detido em pelo menos 50 % do capital por outro beneficiário ou candidato, bem como quando o candidato ou beneficiário é detido, de forma direta ou indireta, em pelo menos 50 % do capital, pela mesma entidade, ainda que esta não seja candidata.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 205/2018 - Diário da República n.º 132/2018, Série I de 2018-07-11](https://diariodarepublica.pt/dr/detalhe/portaria/205-2018-115678437), em vigor a partir de 2018-07-12
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 89/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613), em vigor a partir de 2018-04-30
