@@ -164,9 +164,25 @@
 
 [Artigo 44.º — Funcionamento](anexo/artigo-0044.md)
 
-#### Secção V — Conselho tarifário
+#### Secção V — Conselho para os Combustíveis
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 57-A/2018 - Diário da República n.º 134/2018, 1º Suplemento, Série I de 2018-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2018-115698415), em vigor a partir de 2018-07-14
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 212/2012 - Diário da República n.º 186/2012, Série I de 2012-09-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-2012-175526), em vigor a partir de 2012-09-26
+
+[Artigo 44.º-A — Função](anexo/artigo-0044-a.md)
+
+[Artigo 44.º-B — Composição e designação](anexo/artigo-0044-b.md)
+
+[Artigo 44.º-C — Organização](anexo/artigo-0044-c.md)
+
+[Artigo 44.º-D — Competência](anexo/artigo-0044-d.md)
+
+[Artigo 44.º-E — Funcionamento](anexo/artigo-0044-e.md)
+
+#### Secção VI — Conselho Tarifário
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 57-A/2018 - Diário da República n.º 134/2018, 1º Suplemento, Série I de 2018-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2018-115698415), em vigor a partir de 2018-07-14
 
 [Artigo 45.º — Função](anexo/artigo-0045.md)
 

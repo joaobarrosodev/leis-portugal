@@ -2,7 +2,7 @@
 
 1 - O conselho de administração é composto por um presidente e dois vogais.
 
-2 - O presidente e os vogais devem possuir qualificações adequadas e reconhecida independência e competência técnica e profissional na área da eletricidade e do gás natural.
+2 - O presidente e os vogais devem possuir qualificações adequadas e reconhecida independência e competência técnica e profissional nas áreas reguladas.
 
 3 - O presidente e os vogais são designados por resolução do Conselho de Ministros, sob proposta do membro do Governo responsável pela área da energia, que deve ser acompanhada de parecer da Comissão de Recrutamento e Seleção da Administração Pública relativo à adequação do perfil do indivíduo às funções a desempenhar, incluindo o cumprimento das regras de incompatibilidade e impedimento aplicáveis.
 
@@ -15,6 +15,8 @@
 7 - Os membros do conselho de administração têm remuneração adequada a assegurar um correto desempenho das suas funções, fixada pela comissão de vencimentos, cuja composição, competências e funcionamento são regulados por lei.
 
 8 - A utilização de cartões de crédito e outros instrumentos de pagamento, viaturas, comunicações, prémios, suplementos e gozo de benefícios sociais pelos membros do conselho de administração obedece ao disposto no Decreto-Lei n.º 71/2007, de 27 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57-A/2018 - Diário da República n.º 134/2018, 1º Suplemento, Série I de 2018-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2018-115698415), em vigor a partir de 2018-07-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 84/2013 - Diário da República n.º 120/2013, Série I de 2013-06-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2013-497411), em vigor a partir de 2013-06-26
 
