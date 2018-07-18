@@ -18,10 +18,14 @@ g) Promover e assegurar a articulação entre o Governo Regional e a Assembleia 
 
 h) Assegurar a representação do Governo Regional nas comissões interministeriais e noutros organismos nacionais, quando as respetivas atribuições abranjam questões relativas à situação dos emigrantes madeirenses;
 
-i) Assegurar os encargos relativos às iniciativas das instituições de defesa e militares.
+i) Assegurar os encargos relativos às iniciativas das instituições de defesa e militares;
+
+j) Assegurar os meios indispensáveis ao funcionamento do Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira.
 
 2 - São ainda cometidas à SRE as atribuições referentes à manutenção, gestão e apoio às casas da Madeira de Lisboa, Porto e Coimbra em território continental e na Região Autónoma dos Açores.
 
 3 - As atribuições da SRE são exercidas promovendo uma lógica de subsidiariedade, através da descentralização de competências em diversas áreas do conhecimento, na melhoria dos processos da educação, ensino e aprendizagem, no planeamento, na administração e na avaliação das políticas educativas, desportivas, de formação profissional, da ciência e tecnologia, da juventude, dos assuntos parlamentares, das comunidades madeirenses e imigração, da administração da justiça e da comunicação social.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 10/2018/M - Diário da República n.º 134/2018, Série I de 2018-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2018-115692919), em vigor a partir de 2018-07-18, produz efeitos a partir de 2018-02-03
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2018/M - Diário da República n.º 24/2018, Série I de 2018-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2018-114627387), em vigor a partir de 2018-02-03
