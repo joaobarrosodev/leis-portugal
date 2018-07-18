@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Alteração de artigos](artigo-0002.md)
 
+[Artigo 3.º — Aditamento de artigo](artigo-0003.md)
+
 [Artigo 4.º — Transição](artigo-0004.md)
 
 [Artigo 5.º — Lista nominativa e afetação de pessoal](artigo-0005.md)
@@ -15,6 +17,8 @@
 [Artigo 7.º — Republicação](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo
 
