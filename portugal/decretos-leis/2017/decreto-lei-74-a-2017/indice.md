@@ -54,6 +54,8 @@
 
 [Artigo 21.º — Empréstimos a taxa de juro variável](artigo-0021.md)
 
+[Artigo 21.º-A — Taxa de juro de valor negativo](artigo-0021-a.md)
+
 ### Capítulo VI — Informação e direitos relativos aos contratos de crédito
 
 [Artigo 22.º — Informação a prestar durante a vigência do contrato de crédito](artigo-0022.md)
@@ -111,6 +113,8 @@
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Ficha de Informação Normalizada Europeia](anexo-i/anexo.md)
 

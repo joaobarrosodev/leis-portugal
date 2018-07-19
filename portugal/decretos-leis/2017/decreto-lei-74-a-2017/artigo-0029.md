@@ -117,3 +117,7 @@ bf) A não comunicação ao Banco de Portugal das entidades a que os mutuantes h
 bg) O incumprimento de dever de encaminhar a resolução de litígios transfronteiriços para entidade aderente à rede FIN-NET, em violação do disposto no n.º 4 do artigo 38.º;
 
 bh) As violações dos regulamentos emitidos em cumprimento ou para execução das disposições do presente decreto-lei, relacionadas com os incumprimentos referidos nas alíneas anteriores.
+
+bi) O incumprimento dos deveres previstos no artigo 21.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2018 - Diário da República n.º 137/2018, Série I de 2018-07-18](https://diariodarepublica.pt/dr/detalhe/lei/32-2018-115712241), em vigor a partir de 2018-07-19
