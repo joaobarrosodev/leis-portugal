@@ -16,6 +16,8 @@ e) Outros regimes de qualidade reconhecidos a nível nacional que cumpram os req
 
 a) Agrupamentos gestores dos produtos agrícolas e géneros alimentícios abrangidos pelo regime referido na alínea a) do número anterior;
 
-b) Organizações profissionais que exerçam, exclusivamente, atividades no âmbito destes regimes, desde que não representem setores de produtos agrícolas;
+b) Organizações profissionais que exerçam atividades no âmbito destes regimes, desde que não representem setores de produtos agrícolas;
 
-c) Organizações interprofissionais que exerçam, exclusivamente, atividades no âmbito destes regimes.
+c) Organizações interprofissionais que exerçam atividades no âmbito destes regimes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 214/2018 - Diário da República n.º 137/2018, Série I de 2018-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/214-2018-115712244), em vigor a partir de 2018-07-19

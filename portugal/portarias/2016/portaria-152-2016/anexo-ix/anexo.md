@@ -22,7 +22,7 @@ São consideradas elegíveis as despesas relacionadas com as atividades a desenv
 
 8 - Equipamento informático e software standard e específico, incluindo o desenvolvimento de plataformas eletrónicas de comercialização e websites;
 
-9 - Construção ou obras de adaptação ou modernização de edifícios;
+9 - Construção ou obras de adaptação ou modernização de edifícios, incluindo equipamentos no domínio da eficiência energética e energias renováveis.
 
 10 - Outras despesas intangíveis diretamente associadas a atividades comerciais.
 
@@ -35,3 +35,5 @@ Despesas não elegíveis
 13 - Equipamentos em segunda mão;
 
 14 - Despesas relativas a material promocional que se considerem supérfluas ou injustificadas para os objetivos da operação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 214/2018 - Diário da República n.º 137/2018, Série I de 2018-07-18](https://diariodarepublica.pt/dr/detalhe/portaria/214-2018-115712244), em vigor a partir de 2018-07-19
