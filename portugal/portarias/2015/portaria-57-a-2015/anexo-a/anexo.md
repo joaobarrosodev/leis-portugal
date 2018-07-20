@@ -118,6 +118,8 @@ b) Autoridade de gestão de cada Programa Operacional Regional, para projetos re
 
 14 - O cofinanciamento dos investimentos localizados nas regiões NUTS II de Lisboa e Algarve é assegurado pela autoridade de gestão do respetivo Programa Operacional Regional.
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2018-115730625), em vigor a partir de 2018-07-20
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

@@ -12,7 +12,15 @@ b) No caso de PME, apresentem um rácio de autonomia financeira não inferior a 
 
 2 - O rácio de autonomia financeira referido no número anterior é calculado através da seguinte fórmula:
 
-(ver documento original)
+AF = CP(índice e)/AT
+
+em que:
+
+AF - autonomia financeira da empresa;
+
+CP(índice e) - capital próprio da empresa, incluindo os suprimentos desde que estes venham a ser incorporados em capital próprio até à data da assinatura do termo de aceitação ou do contrato, conforme aplicável;
+
+AT - ativo total da empresa.
 
 3 - Para efeitos do disposto na alínea c) do n.º 1 do artigo 26.º consideram-se adequadamente financiados com capitais próprios os projetos de investimento cuja despesa elegível seja coberta por um mínimo de 20 % de capitais próprios, calculado através de uma das seguintes fórmulas:
 
@@ -23,3 +31,5 @@ b) No caso de PME, apresentem um rácio de autonomia financeira não inferior a 
 5 - Para as empresas com início de atividade registado há menos de um ano, tendo por referência a data da candidatura, não se aplica a condição estabelecida no n.º 1.
 
 6 - Para efeitos da aferição do cumprimento do financiamento adequado com capitais próprios em sede de encerramento financeiro, as novas entradas de capital social, prestações suplementares e empréstimos de sócios e acionistas, podem ser substituídos pelo montante dos resultados líquidos gerados pela empresa e retidos durante o período de realização projeto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2018-115730625), em vigor a partir de 2018-07-20

@@ -10,7 +10,7 @@ ii) Aquisição de patentes a fontes externas ou por estas licenciadas, a preço
 
 iii) Matérias-primas, materiais consumíveis e componentes necessárias para a construção de instalações piloto ou experimentais e ou de demonstração e para a construção de protótipos;
 
-iv) Aquisição de serviços a terceiros, incluindo assistência técnica, científica e consultoria, bem como os custos decorrentes da utilização de plataformas eletrónicas de inovação aberta e "crowdsourcing";
+iv) Aquisição de serviços a terceiros, incluindo assistência técnica, científica e consultoria, bem como os custos decorrentes da utilização de plataformas eletrónicas de inovação aberta e 'crowdsourcing';
 
 v) Aquisição de instrumentos e equipamento científico e técnico, na medida em que for utilizado no projeto e durante a sua execução;
 
@@ -101,5 +101,7 @@ a) Serem exclusivamente imputáveis ao estabelecimento do beneficiário onde se 
 b) Resultarem de aquisições em condições de mercado a terceiros não relacionados com o adquirente;
 
 c) Resultarem de aquisições a entidades acreditadas para a prestação do serviço em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2018-115730625), em vigor a partir de 2018-07-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20
