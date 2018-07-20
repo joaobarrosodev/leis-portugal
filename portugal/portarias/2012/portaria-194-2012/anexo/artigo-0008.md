@@ -4,7 +4,9 @@
 
 2 - Os Centros Culturais Portugueses são criados por despacho dos membros do Governo responsáveis pelas áreas dos negócios estrangeiros, finanças e administração pública, precedendo estudo de avaliação das condições locais de difusão da língua e da cultura portuguesas, mediante proposta do conselho diretivo do Camões, I. P.
 
-3 - Os Centros Culturais Portugueses desenvolvem a sua ação de acordo com um plano de atividades anual, sem prejuízo de deverem atuar na dependência funcional do chefe de missão diplomática, ou equiparado, da respetiva área geográfica, competindo-lhes designadamente:
+3 - Nas situações de recrutamento por escolha a direção da atividade dos centros culturais portugueses é assegurada, localmente, pelo titular do cargo de pessoal especializado do Ministério dos Negócios Estrangeiros com a área cultural, colocado junto da missão diplomática ou posto consular.
+
+4 - Os Centros Culturais Portugueses desenvolvem a sua ação de acordo com um plano de atividades anual, sem prejuízo de deverem atuar na dependência funcional do chefe de missão diplomática, ou equiparado, da respetiva área geográfica, competindo-lhes designadamente:
 
 a) Desenvolver e realizar uma programação cultural regular, diferenciada em função de contextos e públicos, promovendo, sempre que possível, a articulação com entidades e criadores locais;
 
@@ -15,3 +17,5 @@ c) Promover cursos de português língua estrangeira, português língua segunda
 d) Articular e acompanhar a atividade dos docentes do ensino português no estrangeiro nos países onde não estejam criadas estruturas de coordenação;
 
 e) Facilitar a utilização das suas instalações para ações desenvolvidas no âmbito de acordos com entidades terceiras.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 215/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/215-2018-115730623), em vigor a partir de 2018-07-20

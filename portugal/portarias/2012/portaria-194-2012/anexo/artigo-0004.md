@@ -81,3 +81,5 @@ f) Apoiar e promover a produção de conteúdos culturais para apresentação e 
 g) Coordenar e gerir o programa de apoio à edição, bem como propor linhas de atuação editoriais, próprias ou em coedição, destinadas à divulgação da língua e da cultura portuguesas no estrangeiro;
 
 h) Editar materiais de divulgação da língua e da cultura portuguesas em diferentes suportes.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 215/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/215-2018-115730623), em vigor a partir de 2018-07-20

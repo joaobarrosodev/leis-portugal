@@ -73,3 +73,5 @@ f) Propor os meios de divulgação para o público da informação sobre a polí
 g) Propor estratégias de envolvimento do público nas suas atividades;
 
 h) Assegurar a produção de conteúdos para divulgação através da Internet, nomeadamente através do portal do Camões, I. P., na Internet, em articulação com a Direção de Serviços de Planeamento e Gestão.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 215/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/215-2018-115730623), em vigor a partir de 2018-07-20
