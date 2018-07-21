@@ -22,11 +22,9 @@ ii) não conferirem o direito de subscrição ou aquisição de outros tipos de 
 
 iii) certificarem a recepção de depósitos reembolsáveis,
 
-iv) serem abrangidos por um regime de garantia de depósitos ao abrigo da Directiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos ([^1^](http://publications.europa.eu/resource/cellar/60c2f3ac-1c9b-4fea-8921-34c92017f775.0015.02/DOC_1#E0001));
+iv) serem abrangidos por um regime de garantia de depósitos ao abrigo da Directiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994, relativa aos sistemas de garantia de depósitos ([^1^](http://publications.europa.eu/resource/cellar/eaab1225-3c20-4e34-b00c-97d754104afd.0015.02/DOC_1#E0001));
 
 g) Às participações de capital não fungíveis cujo objectivo principal seja o de proporcionar ao detentor o direito de ocupar um apartamento ou outro tipo de bem imóvel ou parte destes, quando as partes não possam ser vendidas sem renúncia a esse direito;
-
-h) Aos valores mobiliários incluídos numa oferta cujo valor total na União seja inferior a 5 000 000 EUR, a calcular ao longo de um período de 12 meses;
 
 i) Às *bostadsobligationer* emitidas regularmente por instituições de crédito na Suécia cuja finalidade principal é a garantia de empréstimos hipotecários, desde que:
 

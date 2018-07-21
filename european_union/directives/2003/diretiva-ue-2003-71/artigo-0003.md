@@ -10,9 +10,7 @@ b) Uma oferta de valores mobiliários dirigida a menos de 150 pessoas singulares
 
 c) Uma oferta de valores mobiliários dirigida a investidores que adquiram valores mobiliários por um valor total de pelo menos 100 000 EUR por investidor, por cada oferta distinta; e/ou
 
-d) Uma oferta de valores mobiliários cujo valor nominal unitário ascenda a pelo menos 100 000 EUR; e/ou
-
-e) Uma oferta de valores mobiliários com um valor total na União inferior a 100 000 EUR, a calcular ao longo de um período de 12 meses.
+d) Uma oferta de valores mobiliários cujo valor nominal unitário ascenda a pelo menos 100 000 EUR.
 
 No entanto, qualquer revenda subsequente de valores mobiliários que tenham sido anteriormente objecto de um ou mais dos tipos de oferta mencionados no presente número deve ser considerada uma oferta distinta, sendo aplicável a definição constante da alínea d) do n.º 1 do artigo 2.º para determinar se essa revenda constitui uma oferta de valores mobiliários ao público. A colocação de valores mobiliários através de intermediários financeiros é subordinada à publicação de um prospecto caso nenhuma das condições indicadas nas alíneas a) a e) seja preenchida para a colocação final.
 
