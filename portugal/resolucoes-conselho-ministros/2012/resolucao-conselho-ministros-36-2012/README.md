@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-03-26 | Resolução do Conselho de Ministros n.º 36/2012 |
+| 2018-07-21 | Resolução do Conselho de Ministros n.º 92/2018 |
