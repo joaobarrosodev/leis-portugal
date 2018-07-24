@@ -14,8 +14,12 @@
 
 7 - Até à celebração do contrato de trabalho previsto no número anterior, mantém-se em vigor o contrato de trabalho em funções públicas a termo resolutivo incerto celebrado para efeitos de internato médico.
 
-8 - O incumprimento da obrigação de permanência prevista no n.º 5 determina a impossibilidade de celebração de contrato de trabalho pelo período de três anos, com serviços ou estabelecimentos de saúde integrados no SNS, bem como com órgãos ou serviços sob tutela ou superintendência do Ministério da Saúde.
+8 - O preenchimento de uma vaga preferencial confere direito a um regime de incentivos específicos, a definir em portaria, que inclui, entre outros, a majoração salarial, a valorização pontual no sistema de avaliação de progressão de carreira, o aumento do número de dias de férias e de dias anuais para formação em comissão de serviço e o apoio monetário para a realização de formações.
 
-9 - Excetua-se do disposto no número anterior o caso em que, mediante autorização do membro do Governo responsável pela área da saúde, ou, no caso de vaga preferencial em serviços ou estabelecimentos de saúde das Regiões Autónomas, do membro do Governo Regional responsável pela área da saúde, o médico venha a celebrar contrato de trabalho com outro estabelecimento ou serviço de saúde considerado carenciado nos termos da lei.
+9 - O incumprimento da obrigação de permanência prevista no n.º 5 determina a impossibilidade de celebração de contrato de trabalho pelo período de três anos, com serviços ou estabelecimentos de saúde integrados no SNS, bem como com órgãos ou serviços sob tutela ou superintendência do Ministério da Saúde.
 
-10 - Às vagas preferenciais não se aplica o regime previsto na alínea b) do n.º 2 do artigo 28.º
+10 - Excetua-se do disposto no número anterior o caso em que, mediante autorização do membro do Governo responsável pela área da saúde, ou, no caso de vaga preferencial em serviços ou estabelecimentos de saúde das Regiões Autónomas, do membro do Governo Regional responsável pela área da saúde, o médico venha a celebrar contrato de trabalho com outro estabelecimento ou serviço de saúde considerado carenciado nos termos da lei.
+
+11 - Às vagas preferenciais não se aplica o regime previsto na alínea b) do n.º 2 do artigo 28.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 34/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/lei/34-2018-115730616), em vigor a partir de 2018-07-24
