@@ -14,7 +14,7 @@ c) Ao número de hectares elegíveis declarados no PU, até ao máximo de 90, ou
 
 d) A 0,5 direitos no caso dos agricultores da alínea b) do n.º 5 do artigo anterior;
 
-e) Ao menor número entre o número de direitos RPU correspondentes ao respetivo contrato de arrendamento e os hectares elegíveis declarados, descontado da área com direitos, no ano em que termina o contrato de arrendamento para os beneficiários referidos na alínea c) do n.º 5 do artigo anterior;
+e) (Revogada);
 
 f) Ao menor número entre o número de hectares elegíveis que foram declarados em 2014 e 2015 para os beneficiários referidos na alínea d) do n.º 5 do artigo anterior;
 
@@ -31,5 +31,7 @@ g) Ao menor número entre o número de hectares elegíveis constantes da escritu
 8 - No caso de uma decisão judicial transitada em julgado ou ato administrativo definitivo insuscetível de impugnação, a atribuição nesse ano está condicionada a que a data dessa decisão não seja posterior ao último dia do prazo para a apresentação do PU ao abrigo do RPB.
 
 9 - No caso de uma decisão judicial transitada em julgado ou ato administrativo definitivo insuscetível de impugnação posterior ao último dia do prazo para apresentação do PU, o pedido de atribuição de direitos à reserva nacional só pode ser apresentado no ano seguinte.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2018 - Diário da República n.º 43/2018, Série I de 2018-03-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2018-114782542), em vigor a partir de 2018-01-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 409/2015 - Diário da República n.º 231/2015, Série I de 2015-11-25](https://diariodarepublica.pt/dr/detalhe/portaria/409-2015-71100901), em vigor a partir de 2015-11-26, produz efeitos a partir de 2015-02-28
