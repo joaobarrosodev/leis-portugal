@@ -1,3 +1,0 @@
-### A. Caso possível
-
-Qualquer pessoa que preencha os critérios clínicos (estados gripais ou IRA).

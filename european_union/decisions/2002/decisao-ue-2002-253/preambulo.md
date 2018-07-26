@@ -1,25 +1,9 @@
-de 19 de Março de 2002
+> 02002D0253 — PT — 26.07.2018 — 006.001
 
-que estabelece definições de casos para a notificação de doenças transmissíveis à rede comunitária ao abrigo da Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-[notificada com o número C(2002) 1043]
+[►B](http://publications.europa.eu/resource/celex/32002D0253) [DECISÃO DA COMISSÃO](http://publications.europa.eu/resource/celex/32002D0253) [de 19 de Março de 2002](http://publications.europa.eu/resource/celex/32002D0253) [que estabelece definições de casos para a notificação de doenças transmissíveis à rede comunitária ao abrigo da Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho](http://publications.europa.eu/resource/celex/32002D0253) [[notificada com o número C(2002) 1043]](http://publications.europa.eu/resource/celex/32002D0253) [(2002/253/CE)](http://publications.europa.eu/resource/celex/32002D0253) (JO L 086, 3.4.2002, p.44)
 
-(2002/253/CE)
+**Revogada por:**
 
-A COMISSÃO DAS COMUNIDADES EUROPEIAS,
-
-Tendo em conta o Tratado que institui a Comunidade Europeia,
-
-Tendo em conta a Decisão n.º 2119/98/CE do Parlamento Europeu e do Conselho, de 24 de Setembro de 1998, que institui uma rede de vigilância epidemiológica e de controlo das doenças transmissíveis na Comunidade ([^1^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#E0001)) e, nomeadamente, a alínea c) do artigo 3.º,
-
-(1) Os Estados-Membros deverão divulgar as informações relativas à evolução epidemiológica e à emergência de ameaças para a saúde pública causadas por doenças transmissíveis, recorrendo à utilização da rede comunitária de forma a permitir a realização de comparações com o intuito de definir as acções preventivas e de controlo a serem tomadas a nível comunitário e nacional.
-
-(2) Para que tais informações sejam comparáveis, o estabelecimento de definições de casos é um pré-requisito mesmo nas situações em que as redes de vigilância específica de doenças não tenham ainda sido concretizadas. Assim que a presente decisão entrar em vigor, estas definições de casos deverão ser utilizadas para a notificação à rede comunitária e deverão estar em conformidade com as normas relativas à protecção de dados individuais.
-
-(3) As definições de casos que permitam a notificação comparável devem ser incluídas num sistema ordenado que permita às estruturas e/ou autoridades dos Estados-Membros flexibilidade na notificação da informação relativa a doenças e a questões especiais em matéria de saúde. Estas definições de casos facilitarão, nomeadamente, a notificação de doenças referidas na Decisão 2000/96/CE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4b223a87-4817-42f9-924a-660e7cc5c8d5.0018.03/DOC_1#E0002)).
-
-(4) As definições de casos deverão ser construídas por forma a permitir a todos os Estados-Membros participar na notificação a um nível o mais alargado possível, utilizando dados dos seus sistemas existentes. Deverão permitir diferentes níveis de confidencialidade e de especificidade de acordo com os diferentes objectivos da recolha de informação e deverão ser facilmente alteráveis.
-
-(5) As medidas previstas na presente decisão estão em conformidade com o parecer do Comité instituído pela Decisão n.º 2119/98/CE,
-
-ADOPTOU A PRESENTE DECISÃO:
+- [Decisão de Execução (UE) 2018/945 da Comissão de 22 de junho de 2018](http://publications.europa.eu/resource/celex/32018D0945) — L 170 — 1 — 6.7.2018

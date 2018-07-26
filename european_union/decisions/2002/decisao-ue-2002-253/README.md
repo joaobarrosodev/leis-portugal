@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-05-01 | DECISÃO DA COMISSÃO de 30 de Abril de 2009 |
 | 2009-07-11 | DECISÃO DA COMISSÃO de 10 de Julho de 2009 |
 | 2012-09-27 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 8 de agosto de 2012 |
+| 2018-07-26 | leis-portugal (ato por identificar) |
