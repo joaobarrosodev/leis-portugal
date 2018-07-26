@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Processos coletivos», os processos de insolvência em que estão em causa todos, ou uma parte significativa dos credores do devedor, desde que, neste último caso, os processos não afetem os créditos dos credores que neles não participam;
 
-2) «Organismos de investimento coletivo», os organismos de investimento coletivo em valores mobiliários (OICVM), tal como definidos na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1e5b8ce8-06dd-4767-a902-f87a81e340b5.0016.02/DOC_1#E0001)), e os fundos de investimento alternativos (FIA), tal como definidos na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/1e5b8ce8-06dd-4767-a902-f87a81e340b5.0016.02/DOC_1#E0002));
+2) «Organismos de investimento coletivo», os organismos de investimento coletivo em valores mobiliários (OICVM), tal como definidos na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#E0001)), e os fundos de investimento alternativos (FIA), tal como definidos na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#E0002));
 
 3) «Devedor não desapossado», um devedor em relação ao qual tenha sido aberto um processo de insolvência que não implique necessariamente a nomeação de um administrador da insolvência ou a transferência integral de todos os direitos e deveres de administração dos bens do devedor para um administrador da insolvência e em que, por conseguinte, o devedor mantenha o controlo total ou, pelo menos, parcial dos seus bens e negócios;
 
@@ -62,4 +62,4 @@ viii) créditos sobre terceiros, distintos dos créditos relativos aos bens refe
 
 13) «Grupo de sociedades», uma empresa-mãe e todas as suas empresas filiais;
 
-14) «Empresa-mãe», uma empresa que controla, direta ou indiretamente, uma ou mais empresas filiais. Uma empresa que elabora demonstrações financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/1e5b8ce8-06dd-4767-a902-f87a81e340b5.0016.02/DOC_1#E0003)) é considerada uma empresa-mãe.
+14) «Empresa-mãe», uma empresa que controla, direta ou indiretamente, uma ou mais empresas filiais. Uma empresa que elabora demonstrações financeiras consolidadas nos termos da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/eddaf0d2-0b7a-4136-9b8e-06663e9e6c83.0016.02/DOC_1#E0003)) é considerada uma empresa-mãe.

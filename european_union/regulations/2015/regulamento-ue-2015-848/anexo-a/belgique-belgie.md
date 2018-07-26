@@ -14,4 +14,4 @@
 
 — De gerechtelijke vereffening/La liquidation judiciaire,
 
-— De voorlopige ontneming van beheer, bepaald in artikel 8 van de faillissementswet/Le dessaisissement provisoire, visé à l'article 8 de la loi sur les faillites,
+— De voorlopige ontneming van het beheer, als bedoeld in artikel XX.32 van het Wetboek van economisch recht/Le dessaisissement provisoire de la gestion, visé à l'article XX.32 du Code de droit économique,
