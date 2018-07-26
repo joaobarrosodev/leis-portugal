@@ -1,3 +1,0 @@
-###### Artigo 8.º
-
-Quando se criarem redes de vigilância específicas destinadas a zoonoses para as quais seja necessária a vigilância de casos em seres humanos, nos termos da Directiva 92/117/CEE, esta vigilância far-se-á em conformidade com a Decisão n.º 2119/98/CE e os dados necessários à aplicação da Directiva 92/117/CEE serão inteiramente disponibilizados para esse objectivo. Para o efeito, proceder-se-á, na medida do possível, à definição de casos e de métodos de vigilância da doença no ser humano, de forma a que os dados recolhidos correspondam também aos objectivos da Directiva 92/117/CEE.
