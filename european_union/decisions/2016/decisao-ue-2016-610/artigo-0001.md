@@ -4,7 +4,7 @@
 
 2. Tendo por objetivo a modernização, a eficácia e a responsabilização democrática das Forças Armadas Centro-Africanas (FACA), a EUTM RCA presta:
 
-a) Aconselhamento estratégico ao Ministério da Defesa, ao Estado-Maior e às Forças Armadas da RCA;
+a) Aconselhamento estratégico ao Gabinete do Presidente, ao Ministério da Defesa, ao Estado-Maior e às Forças Armadas e aconselhamento na cooperação civil-militar ao ministro do Interior e à Gendarmaria;
 
 b) Instrução aos sargentos e oficiais das FACA;
 
