@@ -1,0 +1,5 @@
+#### Registo dos certificados de navegação interior da União
+
+1. As autoridades competentes conservam um arquivo das minutas ou cópia de todos os certificados de navegação interior da União que emitiram e aí inserem todas as menções e alterações nos certificados, bem como as anulações e substituições de certificados. As autoridades competentes procedem à correspondente atualização do registo referido no artigo 17.º da presente diretiva.
+
+2. Para permitir a tomada de medidas administrativas com vista à preservação da segurança e da normalidade da navegação e à aplicação dos artigos 2.02 a 2.15 do presente anexo e dos artigos 6.º, 9.º, 10.º, 13.º, 14.º, 15.º, 20.º, 21.º e 22.º da presente diretiva, deve ser facultada às autoridades competentes dos outros Estados-Membros e aos Estados Contratantes da Convenção de Manheim, bem como, sob reserva de um nível equivalente de proteção da privacidade, a países terceiros, a consulta ao registo efetuado segundo o modelo estabelecido no anexo II, com base em acordos administrativos.

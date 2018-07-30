@@ -18,7 +18,7 @@ a) Transbordadores;
 
 b) Embarcações militares;
 
-c) Navios de mar, inclusive rebocadores e empurradores marítimos que: i) naveguem ou tenham a sua base em águas fluviomarítimas, ou ii) naveguem temporariamente em vias navegáveis interiores, na condição de terem pelo menos: — um certificado que ateste a conformidade com a Convenção Internacional para a Salvaguarda da Vida Humana no Mar de 1974 (SOLAS), ou um certificado equivalente; um certificado que ateste a conformidade com a Convenção Internacional das Linhas de Carga de 1966, ou um certificado equivalente, e um certificado internacional de prevenção da poluição por hidrocarbonetos (IOPP) que ateste a conformidade com a Convenção Internacional para a Prevenção da Poluição por Navios de 1973/78 (Marpol); — tratando-se de navios de mar não abrangidos pela Convenção SOLAS, pela Convenção Internacional das Linhas de Carga de 1966, nem pela Convenção Marpol, os certificados pertinentes e as marcas de bordo livre exigidos pela legislação dos seus Estados de bandeira; — tratando-se de embarcações de passageiros não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado relativo às regras e normas de segurança para as embarcações de passageiros emitido em conformidade com a Diretiva 2009/45/CE do Parlamento Europeu e do Conselho [([^8])](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntr8-L_2016252PT.01011801-E0008); ou — tratando-se de embarcações de recreio não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado do Estado de bandeira que demonstre um nível adequado de segurança.
+c) Navios de mar, inclusive rebocadores e empurradores marítimos que:
 
 i) naveguem ou tenham a sua base em águas fluviomarítimas, ou
 
@@ -28,6 +28,6 @@ ii) naveguem temporariamente em vias navegáveis interiores,
 
 — tratando-se de navios de mar não abrangidos pela Convenção SOLAS, pela Convenção Internacional das Linhas de Carga de 1966, nem pela Convenção Marpol, os certificados pertinentes e as marcas de bordo livre exigidos pela legislação dos seus Estados de bandeira;
 
-— tratando-se de embarcações de passageiros não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado relativo às regras e normas de segurança para as embarcações de passageiros emitido em conformidade com a Diretiva 2009/45/CE do Parlamento Europeu e do Conselho [([^8])](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntr8-L_2016252PT.01011801-E0008); ou
+— tratando-se de embarcações de passageiros não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado relativo às regras e normas de segurança para as embarcações de passageiros emitido em conformidade com a Diretiva 2009/45/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#E0001)); ou
 
 — tratando-se de embarcações de recreio não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado do Estado de bandeira que demonstre um nível adequado de segurança.

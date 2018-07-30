@@ -2,7 +2,7 @@
 
 Os veículos aquáticos que naveguem nas vias navegáveis interiores da União a que se refere o artigo 4.º devem estar munidos dos seguintes documentos originais:
 
-a) Se navegarem nas vias navegáveis da zona R: — um certificado emitido nos termos do artigo 22.º da Convenção Revista para a Navegação do Reno, ou — um certificado de navegação interior da União que ateste que o veículo aquático satisfaz plenamente, se for caso disso por força das disposições transitórias ao abrigo do anexo II da presente diretiva para os veículos aquáticos que naveguem no Reno (zona R), as prescrições técnicas a que se referem os anexos II e V da presente diretiva, as quais tenham sido determinadas como equivalentes das prescrições técnicas previstas em aplicação da Convenção Revista para a Navegação do Reno, de acordo com a regras e os procedimentos aplicáveis;
+a) Se navegarem nas vias navegáveis da zona R:
 
 — um certificado emitido nos termos do artigo 22.º da Convenção Revista para a Navegação do Reno, ou
 

@@ -2,9 +2,9 @@
 
 1. A Comissão mantém a BDEE de forma a apoiar medidas administrativas com vista à preservação da segurança e da normalidade da navegação e para assegurar a aplicação da presente diretiva.
 
-O tratamento de dados pessoais efetuado pelos Estados-Membros obedece ao disposto no direito da União sobre a proteção de dados pessoais, em especial o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho [([^9])](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntr9-L_2016252PT.01011801-E0009).
+O tratamento de dados pessoais efetuado pelos Estados-Membros obedece ao disposto no direito da União sobre a proteção de dados pessoais, em especial o Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#E0002)).
 
-O tratamento das informações pela Comissão observa o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho [([^10])](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntr10-L_2016252PT.01011801-E0010).
+O tratamento das informações pela Comissão observa o disposto no Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#E0003)).
 
 2. Os Estados-Membros asseguram que, para cada veículo aquático, as autoridades competentes inscrevem sem demora na BDEE:
 
@@ -18,7 +18,7 @@ d) Os dados de quaisquer pedidos de certificados recusados ou pendentes nos term
 
 e) Quaisquer alterações aos dados referidos nas alíneas a) a d).
 
-3. Os dados referidos no n.º 2 podem ser tratados pelas autoridades competentes dos Estados-Membros, pelas partes contratantes da Convenção Revista para a Navegação do Reno e por países terceiros incumbidos de tarefas relacionadas com a aplicação da presente diretiva e da Diretiva 2005/44/CE do Parlamento Europeu e do Conselho [([^11])](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntr11-L_2016252PT.01011801-E0011), para os seguintes fins:
+3. Os dados referidos no n.º 2 podem ser tratados pelas autoridades competentes dos Estados-Membros, pelas partes contratantes da Convenção Revista para a Navegação do Reno e por países terceiros incumbidos de tarefas relacionadas com a aplicação da presente diretiva e da Diretiva 2005/44/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#E0004)), para os seguintes fins:
 
 a) Aplicar a presente diretiva e a Diretiva 2005/44/CE;
 

@@ -98,30 +98,112 @@
 
 [Artigo 40.º — Destinatários](artigo-0040.md)
 
+[LISTA DE ANEXOS](lista-de-anexos.md)
+
+## ANEXO I
+
+### LISTA DAS VIAS NAVEGÁVEIS INTERIORES DA UNIÃO EUROPEIA REPARTIDAS GEOGRAFICAMENTE NAS ZONAS 1, 2 E 3
+
+[CAPÍTULO 1](anexo-i/capitulo-1.md)
+
+[CAPÍTULO 2](anexo-i/capitulo-2.md)
+
+## ANEXO II
+
+[PRESCRIÇÕES TÉCNICAS MÍNIMAS APLICÁVEIS AOS VEÍCULOS AQUÁTICOS QUE NAVEGAM NAS VIAS NAVEGÁVEIS INTERIORES DAS ZONAS 1, 2, 3 E 4](anexo-ii/prescricoes-tecnicas-minimas-aplicaveis-aos-veiculos-aquatic.md)
+
+## ANEXO III
+
+[DOMÍNIOS EM QUE SE PODEM ESTABELECER PRESCRIÇÕES TÉCNICAS ADICIONAIS APLICÁVEIS AOS VEÍCULOS AQUÁTICOS QUE NAVEGAM NAS VIAS NAVEGÁVEIS INTERIORES DAS ZONAS 1 E 2 E DA ZONA 3 (NÃO INTERLIGADA)](anexo-iii/dominios-em-que-se-podem-estabelecer-prescricoes-tecnicas-ad.md)
+
+## ANEXO IV
+
+[DOMÍNIOS EM QUE SE PODEM REDUZIR AS PRESCRIÇÕES TÉCNICAS PARA OS VEÍCULOS AQUÁTICOS QUE NAVEGAM NAS VIAS NAVEGÁVEIS INTERIORES DAS ZONAS 3 E 4](anexo-iv/dominios-em-que-se-podem-reduzir-as-prescricoes-tecnicas-par.md)
+
+## ANEXO V
+
+### DISPOSIÇÕES PROCESSUAIS ESPECÍFICAS
+
+[Artigo 2.01](anexo-v/artigo-0002-01.md)
+
+[Comissões de inspeção](anexo-v/comissoes-de-inspecao.md)
+
+[Artigo 2.02](anexo-v/artigo-0002-02.md)
+
+[Artigo 2.03](anexo-v/artigo-0002-03.md)
+
+[Apresentação do veículo aquático à inspeção](anexo-v/apresentacao-do-veiculo-aquatico-a-inspecao.md)
+
+[Artigo 2.04](anexo-v/artigo-0002-04.md)
+
+[Artigo 2.05](anexo-v/artigo-0002-05.md)
+
+[Artigo 2.06](anexo-v/artigo-0002-06.md)
+
+[Artigo 2.07](anexo-v/artigo-0002-07.md)
+
+[Menções e alterações no certificado de navegação interior da União](anexo-v/mencoes-e-alteracoes-no-certificado-de-navegacao-interior-da.md)
+
+[Artigo 2.08](anexo-v/artigo-0002-08.md)
+
+[Artigo 2.09](anexo-v/artigo-0002-09.md)
+
+[Inspeção periódica](anexo-v/inspecao-periodica.md)
+
+[Artigo 2.10](anexo-v/artigo-0002-10.md)
+
+[Inspeção voluntária](anexo-v/inspecao-voluntaria.md)
+
+[Artigo 2.11](anexo-v/artigo-0002-11.md)
+
+[Artigo 2.12](anexo-v/artigo-0002-12.md)
+
+[Artigo 2.13](anexo-v/artigo-0002-13.md)
+
+[Artigo 2.14](anexo-v/artigo-0002-14.md)
+
+[Artigo 2.15](anexo-v/artigo-0002-15.md)
+
+[Despesas](anexo-v/despesas.md)
+
+[Artigo 2.16](anexo-v/artigo-0002-16.md)
+
+[Informações](anexo-v/informacoes.md)
+
+[Artigo 2.17](anexo-v/artigo-0002-17.md)
+
+[Registo dos certificados de navegação interior da União](anexo-v/registo-dos-certificados-de-navegacao-interior-da-uniao.md)
+
+[Artigo 2.18](anexo-v/artigo-0002-18.md)
+
+[Número único europeu de identificação de embarcação](anexo-v/numero-unico-europeu-de-identificacao-de-embarcacao.md)
+
+[Artigo 2.19](anexo-v/artigo-0002-19.md)
+
+[Artigo 2.20](anexo-v/artigo-0002-20.md)
+
+[Notificações](anexo-v/notificacoes.md)
+
+## ANEXO VI
+
+### SOCIEDADES DE CLASSIFICAÇÃO
+
+[Critérios para o reconhecimento de sociedades de classificação](anexo-vi/criterios-para-o-reconhecimento-de-sociedades-de-classificac.md)
+
+## ANEXO VII
+
+[TABELA DE CORRESPONDÊNCIA](anexo-vii/tabela-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2016252PT.01011801-E0001) [JO C 177 de 11.6.2014, p. 58](http://publications.europa.eu/resource/oj/JOC_2014_177_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#src.E0001)) Diretiva 2009/45/CE do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa às regras e normas de segurança para os navios de passageiros (JO L 163 de 25.6.2009, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2016252PT.01011801-E0002) [JO C 126 de 26.4.2014, p. 48](http://publications.europa.eu/resource/oj/JOC_2014_126_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#src.E0002)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral da Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2016252PT.01011801-E0003) Posição do Parlamento Europeu de 15 de abril de 2014 (ainda não publicada no Jornal Oficial) e posição do Conselho em primeira leitura de 16 de junho de 2016 (ainda não publicada no Jornal Oficial). Posição do Parlamento Europeu de 14 de setembro de 2016.
+> ([^3^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#src.E0003)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2016252PT.01011801-E0004) Diretiva 2006/87/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, que estabelece as prescrições técnicas das embarcações de navegação interior e que revoga a Diretiva 82/714/CEE do Conselho ([JO L 389 de 30.12.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_389_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#src.E0004)) Diretiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade (JO L 255 de 30.9.2005, p. 152).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2016252PT.01011801-E0005) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
+> ([^5^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#src.E0005)) Diretiva 82/714/CEE do Conselho, de 4 de outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior (JO L 301 de 28.10.1982, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2016252PT.01011801-E0006) Diretiva 2009/100/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao reconhecimento recíproco dos certificados de navegabilidade emitidos para as embarcações de navegação interior ([JO L 259 de 2.10.2009, p. 8](http://publications.europa.eu/resource/oj/JOL_2009_259_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2016252PT.01011801-E0007) [JO L 123 de 12.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_123_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2016252PT.01011801-E0008) Diretiva 2009/45/CE do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa às regras e normas de segurança para os navios de passageiros ([JO L 163 de 25.6.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_163_R_TOC)).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2016252PT.01011801-E0009) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral da Proteção de Dados) ([JO L 119 de 4.5.2016, p. 1](http://publications.europa.eu/resource/oj/JOL_2016_119_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2016252PT.01011801-E0010) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC)).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2016252PT.01011801-E0011) Diretiva 2005/44/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa a serviços de informação fluvial (RIS) harmonizados nas vias navegáveis interiores da Comunidade ([JO L 255 de 30.9.2005, p. 152](http://publications.europa.eu/resource/oj/JOL_2005_255_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2016252PT.01011801-E0012) Diretiva 82/714/CEE do Conselho, de 4 de outubro de 1982, que estabelece as prescrições técnicas das embarcações de navegação interior ([JO L 301 de 28.10.1982, p. 1](http://publications.europa.eu/resource/oj/JOL_1982_301_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/716da0f9-7bd1-11e6-b076-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2016252PT.01011801-E0013) Diretiva 91/672/CEE do Conselho, de 16 de dezembro de 1991, sobre o reconhecimento recíproco dos certificados nacionais de condução de embarcações para transporte de mercadorias e de passageiros por navegação interior ([JO L 373 de 31.12.1991, p. 29](http://publications.europa.eu/resource/oj/JOL_1991_373_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#src.E0006)) Diretiva 91/672/CEE do Conselho, de 16 de dezembro de 1991, sobre o reconhecimento recíproco dos certificados nacionais de condução de embarcações para transporte de mercadorias e de passageiros por navegação interior (JO L 373 de 31.12.1991, p. 29).
