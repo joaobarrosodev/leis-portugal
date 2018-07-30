@@ -10,8 +10,4 @@ ii) a coluna vertebral, excluindo as vértebras do rabo, as apófises espinhosas
 
 iii) as amígdalas, os últimos quatro metros do intestino delgado, o ceco e o mesentério dos animais de qualquer idade;
 
-b) No que se refere às espécies ovina e caprina:
-
-i) o crânio, incluindo o cérebro e os olhos, as amígdalas e a espinal medula de animais com idade superior a 12 meses, ou que apresentem um incisivo permanente que tenha perfurado a gengiva, e
-
-ii) o baço e o íleo de animais de qualquer idade.
+b) No que se refere às espécies ovina e caprina: o crânio, incluindo o cérebro e os olhos, e a espinal medula de animais com idade superior a 12 meses, ou que apresentem um incisivo permanente que tenha perfurado a gengiva, ou com idade superior a 12 meses tal como estimada por um método aprovado pela autoridade competente do Estado-Membro de abate.

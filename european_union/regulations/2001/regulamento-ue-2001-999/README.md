@@ -49,3 +49,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-01 | REGULAMENTO (UE) 2017/893 DA COMISSÃO de 24 de maio de 2017 |
 | 2017-11-20 | REGULAMENTO (UE) 2017/1972 |
 | 2018-01-01 | REGULAMENTO (UE) 2017/894 DA COMISSÃO de 24 de maio de 2017 |
+| 2018-07-30 | REGULAMENTO (UE) 2018/969 DA COMISSÃO de 9 de julho de 2018 |
