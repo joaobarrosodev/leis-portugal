@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-09-12 | M7 e mais 5 atos |
 | 2018-03-14 | M13 e mais 14 atos |
 | 2018-05-14 | REGULAMENTO DE EXECUÇÃO (UE) 2018/705 |
+| 2018-07-31 | REGULAMENTO DE EXECUÇÃO (UE) 2018/1072 |
