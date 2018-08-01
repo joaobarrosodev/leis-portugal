@@ -4,4 +4,8 @@
 
 2 - A sede e a administração efectiva da sociedade de consultoria para investimento devem situar-se em Portugal.
 
-3 - Em tudo que não venha previsto no presente decreto-lei aplica-se subsidiariamente o Código dos Valores Mobiliários.
+3 - A prestação de serviços de consultoria relativamente a depósitos estruturados pelas sociedades de consultoria para investimento está sujeita à supervisão do Banco de Portugal, regendo-se pelo disposto no Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, e pelo disposto em legislação específica.
+
+4 - Em tudo o que não venha previsto no presente decreto-lei e não diga respeito à prestação de serviços de consultoria relativamente a depósitos estruturados aplica-se subsidiariamente o Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

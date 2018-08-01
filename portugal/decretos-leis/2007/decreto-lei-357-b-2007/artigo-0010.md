@@ -16,4 +16,8 @@ e) A adequada supervisão da sociedade de consultoria para investimento seja inv
 
 f) A adequada supervisão da sociedade de consultoria para investimento seja inviabilizada por força de quaisquer disposições legais ou regulamentares de país terceiro a que esteja sujeita qualquer pessoa com a qual a sociedade tenha relação de proximidade ou por dificuldades inerentes à aplicação das mesmas.
 
+g) A adequada supervisão da sociedade de consultoria para investimento seja inviabilizada nos termos do disposto no Regulamento Delegado (UE) 2017/1943 da Comissão, de 14 de julho de 2016, que complementa a Diretiva 2014/65/EU, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, no que diz respeito às normas técnicas de regulamentação sobre a informação e os requisitos para efeitos de autorização das empresas de investimento.
+
 3 - A concessão de autorização implica o registo inicial de actividades referido no artigo 295.º do Código dos Valores Mobiliários.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Idoneidade e qualificação profissional](artigo-0006.md)
 
+[Artigo 6.º-A — Governo da sociedade](artigo-0006-a.md)
+
 [Artigo 7.º — Requisitos patrimoniais](artigo-0007.md)
 
 [Artigo 8.º — Informação financeira](artigo-0008.md)
