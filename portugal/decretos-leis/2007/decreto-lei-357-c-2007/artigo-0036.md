@@ -1,14 +1,12 @@
 ###### Artigo 36.º — Código deontológico
 
-1 - As sociedades gestoras de mercado regulamentado ou de sistema de negociação multilateral devem aprovar um código deontológico ao qual ficam sujeitas:
-
-a) Os titulares dos seus órgãos;
+1 - As sociedades gestoras de mercado regulamentado ou de sistemas de negociação multilateral ou organizado devem aprovar um código deontológico ao qual ficam sujeitas:
 
 b) Os seus trabalhadores;
 
 c) Os membros dos mercados por si geridos;
 
-d) Quaisquer entidades que intervenham nos mercados ou sistemas geridos pela sociedade gestora de mercado regulamentado ou pela sociedade gestora de sistema de negociação multilateral ou que tenham acesso às instalações desses mercados ou sistemas geridos pela sociedade, quanto aos deveres relacionados com essa intervenção ou acesso.
+d) Quaisquer entidades que intervenham nos mercados ou sistemas geridos pela sociedade gestora de mercado regulamentado ou pela sociedade gestora de sistemas de negociação multilateral ou organizado ou que tenham acesso às instalações desses mercados ou sistemas geridos pela sociedade, quanto aos deveres relacionados com essa intervenção ou acesso.
 
 2 - O código deontológico deve regular, designadamente:
 
@@ -25,3 +23,5 @@ e) As sanções adequadas à gravidade da infracção disciplinar, podendo preve
 3 - As normas que tenham por destinatários os titulares dos órgãos e os trabalhadores da sociedade e os membros de mercados por si geridos devem estabelecer níveis elevados de exigência.
 
 4 - O código deontológico e respectivas alterações devem ser comunicados à CMVM, no prazo de 15 dias após a sua aprovação.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

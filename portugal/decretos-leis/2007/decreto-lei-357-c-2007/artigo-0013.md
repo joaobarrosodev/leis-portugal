@@ -10,4 +10,8 @@ c) Ter-se a CMVM oposto ao projecto de aquisição ou de aumento de participaç�
 
 2 - O incumprimento do dever de comunicação previsto no artigo anterior determina a inibição dos direitos de voto, até à realização da comunicação em falta.
 
+3 - A CMVM pode determinar a inibição do exercício dos direitos de voto inerentes à participação em causa com fundamento em factos relevantes de que tome conhecimento após a constituição ou aumento de participação qualificada e que criem o receio fundado de que a influência exercida pelo detentor de participação qualificada pode prejudicar a gestão sã e prudente da sociedade participada.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702)

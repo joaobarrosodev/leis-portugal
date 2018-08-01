@@ -10,13 +10,15 @@
 
 [Artigo 3.º — Sede](artigo-0003.md)
 
-## Título II — Sociedades gestoras de mercado regulamentado e sociedades gestoras de sistema de negociação multilateral
+## Título II — Sociedades gestoras de mercado regulamentado e sociedades gestoras de sistemas de negociação multilateral ou organizados
+
+> Alterado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 ### Capítulo I — Objecto e participações
 
 [Artigo 4.º — Objecto e firma das sociedades gestoras de mercado regulamentado](artigo-0004.md)
 
-[Artigo 5.º — Objecto e firma das sociedades gestoras de sistemas de negociação multilateral](artigo-0005.md)
+[Artigo 5.º — Objeto e firma das sociedades gestoras de sistemas de negociação multilateral ou organizado](artigo-0005.md)
 
 [Artigo 6.º — Participações permitidas](artigo-0006.md)
 
@@ -43,6 +45,8 @@
 ### Capítulo II — Administração e fiscalização
 
 [Artigo 16.º — Requisitos dos titulares dos órgãos](artigo-0016.md)
+
+[Artigo 16.º-A — Comité de nomeações](artigo-0016-a.md)
 
 [Artigo 17.º — Comunicação dos titulares dos órgãos](artigo-0017.md)
 
@@ -100,11 +104,31 @@
 
 [Artigo 39.º — Princípios de exercício do poder disciplinar](artigo-0039.md)
 
-### Capítulo VII — Regras prudenciais
+[Artigo 39.º-A — Gestão de sistemas de negociação multilateral ou organizado](artigo-0039-a.md)
+
+### Capítulo VII — Regras prudenciais e de organização
+
+> Alterado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+#### Secção I — Regras gerais
+
+> Aditado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 [Artigo 40.º — Regras prudenciais e de organização](artigo-0040.md)
 
 [Artigo 41.º — Aquisição de imóveis](artigo-0041.md)
+
+#### Secção II — Supervisão prudencial de sociedades gestoras de sistemas de negociação multilateral ou organizados
+
+> Aditado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 41.º-A — Regras prudenciais](artigo-0041-a.md)
+
+[Artigo 41.º-B — Gestão de riscos](artigo-0041-b.md)
+
+[Artigo 41.º-C — Plano de atividades de supervisão](artigo-0041-c.md)
+
+[Artigo 41.º-D — Intervenção corretiva, administração provisória e resolução](artigo-0041-d.md)
 
 ## Título III — Sociedades gestoras de câmara de compensação
 
@@ -116,7 +140,9 @@
 
 [Artigo 44.º — Regulamentação](artigo-0044.md)
 
-## Título IV — Sociedades gestoras de sistema de liquidação e de sistema centralizado de valores mobiliários
+## Título IV — Sociedades gestoras de sistema de liquidação e sociedades gestoras de sistema centralizado de valores mobiliários
+
+> Alterado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 [Artigo 45.º — Objecto social](artigo-0045.md)
 
@@ -125,6 +151,34 @@
 [Artigo 47.º — Firma](artigo-0047.md)
 
 [Artigo 48.º — Segregação patrimonial](artigo-0048.md)
+
+## Título IV-A — Serviços de comunicação de dados de negociação
+
+> Aditado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+### Capítulo I — Autorização de prestadores de serviços de comunicação de dados de negociação
+
+> Aditado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 48.º-A — Objeto social](artigo-0048-a.md)
+
+[Artigo 48.º-B — Regime jurídico e capital social](artigo-0048-b.md)
+
+[Artigo 48.º-C — Firma](artigo-0048-c.md)
+
+[Artigo 48.º-D — Autorização e registo](artigo-0048-d.md)
+
+[Artigo 48.º-E — Procedimento de autorização](artigo-0048-e.md)
+
+### Capítulo II — Organização interna
+
+> Aditado pelo/a Artigo 24.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 48.º-F — Sistemas de publicação autorizados](artigo-0048-f.md)
+
+[Artigo 48.º-G — Sistemas de prestação de informação consolidada (CTP)](artigo-0048-g.md)
+
+[Artigo 48.º-H — Sistemas de reporte autorizados (ARM)](artigo-0048-h.md)
 
 ## Título V — Disposições finais e transitórias
 

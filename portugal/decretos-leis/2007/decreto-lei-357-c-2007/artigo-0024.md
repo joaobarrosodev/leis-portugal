@@ -16,7 +16,7 @@ f) Ocorrerem faltas graves na actividade da sociedade, designadamente na adminis
 
 g) Não observância das normas, legais e regulamentares, que lhe sejam aplicáveis ou não acatamento de determinações das autoridades competentes;
 
-h) A sociedade não adopte as medidas referidas no n.º 6 do artigo 29.º;
+h) (Revogada);
 
 i) Extinção do mercado regulamentado gerido pela sociedade.
 
@@ -27,5 +27,7 @@ i) Extinção do mercado regulamentado gerido pela sociedade.
 4 - Havendo recurso da decisão de revogação, presume-se que a suspensão da execução determina grave lesão do interesse público.
 
 5 - A revogação da autorização é comunicada à Autoridade Europeia dos Valores Mobiliários e dos Mercados.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 18/2013 - Diário da República n.º 26/2013, Série I de 2013-02-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2013-258114), em vigor a partir de 2013-02-07

@@ -1,3 +1,5 @@
 ###### Artigo 39.º — Princípios de exercício do poder disciplinar
 
-As sociedades gestoras de mercado regulamentado ou de sistema de negociação multilateral devem exercer o poder disciplinar de acordo com princípios de justiça e de equidade, assegurando o exercício do contraditório e a fundamentação das respectivas decisões.
+As sociedades gestoras de mercado regulamentado ou de sistemas de negociação multilateral ou organizado devem exercer o poder disciplinar de acordo com princípios de justiça e de equidade, assegurando o exercício do contraditório e a fundamentação das respetivas decisões.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

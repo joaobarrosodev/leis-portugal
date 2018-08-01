@@ -12,4 +12,8 @@ c) Pessoa singular ou colectiva que controla uma entidade referida na alínea a)
 
 3 - Perante a recepção de pedido de parecer de outra autoridade competente, a CMVM comunica as informações essenciais à apreciação de projectos de aquisição de participações qualificadas, assim como, caso venham a ser solicitadas, outras informações relevantes.
 
+4 - A CMVM consulta, através do Banco de Portugal, a base de dados de sanções da Autoridade Bancária Europeia para efeitos da apreciação do proposto adquirente.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 52/2010 - Diário da República n.º 102/2010, Série I de 2010-05-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2010-332702)
