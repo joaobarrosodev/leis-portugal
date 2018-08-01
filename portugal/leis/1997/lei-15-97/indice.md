@@ -26,9 +26,11 @@
 
 [Artigo 10.º — Garantias do marítimo](artigo-0010.md)
 
+[Artigo 10.º-A — Conselhos de empresa europeus](artigo-0010-a.md)
+
 [Artigo 11.º — Transferência de embarcação](artigo-0011.md)
 
-[Artigo 12.º — Transmissão da empresa armadora ou da embarcação](artigo-0012.md)
+[Artigo 12.º — Transmissão da empresa armadora](artigo-0012.md)
 
 [Artigo 13.º — Bens e haveres dos tripulantes](artigo-0013.md)
 
