@@ -14,4 +14,6 @@ a) A data e hora de receção da ordem e o modo de pagamento; e
 
 b) A data-valor de referência.
 
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 63-A/2013 - Diário da República n.º 90/2013, 1º Suplemento, Série I de 2013-05-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-a-2013-475919), em vigor a partir de 2013-09-07, produz efeitos a partir de 2013-09-07

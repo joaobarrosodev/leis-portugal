@@ -152,9 +152,9 @@
 
 ### Capítulo V — Investidores
 
-[Artigo 30.º — Investidores qualificados](anexo/artigo-0030.md)
+[Artigo 30.º — Investidores profissionais](anexo/artigo-0030.md)
 
-[Artigo 31.º — Acção popular](anexo/artigo-0031.md)
+[Artigo 31.º — Ação popular](anexo/artigo-0031.md)
 
 [Artigo 32.º — Associações de defesa dos investidores](anexo/artigo-0032.md)
 
@@ -618,9 +618,19 @@
 
 [Artigo 200.º — Sistemas de negociação multilateral](anexo/artigo-0200.md)
 
+[Artigo 200.º-A — Sistemas de negociação organizado](anexo/artigo-0200-a.md)
+
 [Artigo 201.º — Internalização sistemática](anexo/artigo-0201.md)
 
-### Capítulo II — Mercados regulamentados e sistemas de negociação multilateral
+[Artigo 201.º-A — Sistemas de negociação multilateral de PME em crescimento](anexo/artigo-0201-a.md)
+
+[Artigo 201.º-B — Obrigação de negociação de ações em formas organizadas de negociação](anexo/artigo-0201-b.md)
+
+[Artigo 201.º-C — Obrigação de negociação de derivados em plataformas de negociação](anexo/artigo-0201-c.md)
+
+### Capítulo II — Mercados regulamentados, sistemas de negociação multilateral e sistemas de negociação organizados
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -638,17 +648,21 @@
 
 [Artigo 204.º — Objecto de negociação](anexo/artigo-0204.md)
 
-[Artigo 205.º — Admissão e selecção para negociação](anexo/artigo-0205.md)
+[Artigo 205.º — Admissão e seleção para negociação](anexo/artigo-0205.md)
 
 [Artigo 205.º-A — Informação sobre admissão, negociação e exclusão](anexo/artigo-0205-a.md)
 
-[Artigo 206.º — Membros](anexo/artigo-0206.md)
+[Artigo 206.º — Membros ou participantes](anexo/artigo-0206.md)
 
 [Artigo 207.º — Operações](anexo/artigo-0207.md)
 
 [Artigo 208.º — Sistemas de negociação](anexo/artigo-0208.md)
 
+[Artigo 208.º-A — Requisitos dos sistemas de negociação](anexo/artigo-0208-a.md)
+
 [Artigo 209.º — Regras](anexo/artigo-0209.md)
+
+[Artigo 209.º-A — Execução de ordens em sistemas de negociação organizado](anexo/artigo-0209-a.md)
 
 [Artigo 210.º — Direitos inerentes](anexo/artigo-0210.md)
 
@@ -658,9 +672,13 @@
 
 [Artigo 213.º — Suspensão e exclusão da negociação em mercado regulamentado](anexo/artigo-0213.md)
 
+[Artigo 213.º-A — Interrupção da negociação em mercado regulamentado](anexo/artigo-0213-a.md)
+
 [Artigo 214.º — Poderes da CMVM](anexo/artigo-0214.md)
 
 [Artigo 215.º — Efeitos da suspensão e da exclusão](anexo/artigo-0215.md)
+
+[Artigo 215.º-A — Informação sobre ofertas e operações numa plataforma de negociação](anexo/artigo-0215-a.md)
 
 [Artigo 216.º — Regulamentação](anexo/artigo-0216.md)
 
@@ -686,7 +704,11 @@
 
 [Artigo 222.º — Cotação](anexo/artigo-0222.md)
 
+[Artigo 222.º-A — Variação mínima de ofertas de preços](anexo/artigo-0222-a.md)
+
 [Artigo 223.º — Admissão de membros](anexo/artigo-0223.md)
+
+[Artigo 223.º-A — Comissões](anexo/artigo-0223-a.md)
 
 ##### Subsecção II — Membros
 
@@ -786,7 +808,7 @@
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
-[Artigo 252.º — Internalizadores sistemáticos](anexo/artigo-0252.md)
+[Artigo 252.º — Internalização sistemática](anexo/artigo-0252.md)
 
 [Artigo 253.º — Informação sobre ofertas](anexo/artigo-0253.md)
 
@@ -809,6 +831,18 @@
 [Artigo 257.º-C — Operações de dirigentes relativas a licenças de emissão](anexo/artigo-0257-c.md)
 
 [Artigo 257.º-D — Difusão de informação](anexo/artigo-0257-d.md)
+
+### Capítulo V — Limites de posições, controlos de gestão e reporte de posições em derivados de mercadorias, licenças de emissão e respetivos derivados
+
+> Aditado pelo/a Artigo 22.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 257.º-E — Limites de posições em instrumentos financeiros derivados de mercadorias](anexo/artigo-0257-e.md)
+
+[Artigo 257.º-F — Controlos de gestão de posições em instrumentos financeiros derivados de mercadorias](anexo/artigo-0257-f.md)
+
+[Artigo 257.º-G — Reporte de posições de instrumentos financeiros derivados de mercadorias, licenças de emissão e respetivos derivados](anexo/artigo-0257-g.md)
+
+[Artigo 257.º-H — Comunicações entre a CMVM e outras autoridades competentes](anexo/artigo-0257-h.md)
 
 ## Título V — Contraparte central, compensação e liquidação
 
@@ -910,6 +944,12 @@
 
 [Artigo 288.º — Responsabilidade civil](anexo/artigo-0288.md)
 
+### Capítulo III — Acesso não discriminatório para compensação de instrumentos financeiros
+
+> Aditado pelo/a Artigo 22.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 288.º-A — Acesso não discriminatório para compensação de instrumentos financeiros](anexo/artigo-0288-a.md)
+
 ## Título VI — Intermediação
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 23-F/99 - Diário da República n.º 303/1999, Suplemento n.º 2, Série I-A de 1999-12-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/23-f-1999-249989), em vigor a partir de 2000-03-01
@@ -928,7 +968,7 @@
 
 [Artigo 293.º — Intermediários financeiros](anexo/artigo-0293.md)
 
-[Artigo 294.º — Consultoria para investimento](anexo/artigo-0294.md)
+[Artigo 294.º — Consultoria para investimento e consultoria para investimento independente](anexo/artigo-0294.md)
 
 [Artigo 294.º-A — Actividade do agente vinculado e respectivos limites](anexo/artigo-0294-a.md)
 
@@ -942,6 +982,8 @@
 
 [Artigo 295.º — Requisitos de exercício](anexo/artigo-0295.md)
 
+[Artigo 295.º-A — Participação em leilões de licenças de emissão](anexo/artigo-0295-a.md)
+
 [Artigo 296.º — Função do registo](anexo/artigo-0296.md)
 
 [Artigo 297.º — Elementos sujeitos a registo](anexo/artigo-0297.md)
@@ -952,7 +994,7 @@
 
 [Artigo 300.º — Recusa de registo](anexo/artigo-0300.md)
 
-[Artigo 301.º — Consultores para investimento](anexo/artigo-0301.md)
+[Artigo 301.º — Registo de consultores para investimento autónomos e comunicação de colaboradores de intermediários financeiros](anexo/artigo-0301.md)
 
 [Artigo 302.º — Suspensão do registo](anexo/artigo-0302.md)
 
@@ -994,6 +1036,8 @@
 
 [Artigo 305.º-F — Comunicação interna de factos, provas e informações](anexo/artigo-0305-f.md)
 
+[Artigo 305.º-G — Conhecimentos e competências dos colaboradores do intermediário financeiro](anexo/artigo-0305-g.md)
+
 ##### Subsecção III — Salvaguarda dos bens de clientes
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -1008,7 +1052,15 @@
 
 [Artigo 306.º-D — Movimentação de contas](anexo/artigo-0306-d.md)
 
-##### Subsecção IV — Registos e conservação de documentos
+[Artigo 306.º-E — Acordos de garantia financeira com transferência de titularidade](anexo/artigo-0306-e.md)
+
+[Artigo 306.º-F — Constituição de garantias ou direitos de compensação](anexo/artigo-0306-f.md)
+
+[Artigo 306.º-G — Responsável pelo controlo do cumprimento em matéria de salvaguarda de bens de clientes](anexo/artigo-0306-g.md)
+
+##### Subsecção IV — Contabilidade, registo e conservação de documentos
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
@@ -1022,7 +1074,7 @@
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
-[Artigo 308.º — Âmbito](anexo/artigo-0308.md)
+[Artigo 308.º — Âmbito e regime](anexo/artigo-0308.md)
 
 [Artigo 308.º-A — Princípios aplicáveis à subcontratação](anexo/artigo-0308-a.md)
 
@@ -1036,7 +1088,7 @@
 
 [Artigo 309.º — Princípios gerais](anexo/artigo-0309.md)
 
-[Artigo 309.º-A — Política em matéria de conflitos de interesses](anexo/artigo-0309-a.md)
+[Artigo 309.º-A — Conflitos de interesses](anexo/artigo-0309-a.md)
 
 [Artigo 309.º-B — Conflitos de interesses potencialmente prejudiciais para um cliente](anexo/artigo-0309-b.md)
 
@@ -1049,6 +1101,24 @@
 [Artigo 309.º-F — Operação pessoal](anexo/artigo-0309-f.md)
 
 [Artigo 309.º-G — Gestão de ativos](anexo/artigo-0309-g.md)
+
+[Artigo 309.º-H — Remuneração de colaboradores](anexo/artigo-0309-h.md)
+
+##### Subsecção VI-A — Política e procedimentos internos de aprovação de produção e distribuição de instrumentos financeiros
+
+> Aditado pelo/a Artigo 22.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 309.º-I — Deveres gerais dos intermediários financeiros que produzem ou distribuem instrumentos financeiros](anexo/artigo-0309-i.md)
+
+[Artigo 309.º-J — Política e procedimentos internos de aprovação de produção de instrumentos financeiros](anexo/artigo-0309-j.md)
+
+[Artigo 309.º-K — Política e procedimentos internos de aprovação da distribuição de instrumentos financeiros](anexo/artigo-0309-k.md)
+
+[Artigo 309.º-L — Deveres de monitorização dos instrumentos financeiros produzidos ou distribuídos](anexo/artigo-0309-l.md)
+
+[Artigo 309.º-M — Mecanismos de governação interna](anexo/artigo-0309-m.md)
+
+[Artigo 309.º-N — Deveres de prestação e obtenção de informação pelos intermediários financeiros](anexo/artigo-0309-n.md)
 
 ##### Subsecção VII — Defesa do mercado
 
@@ -1086,11 +1156,19 @@
 
 [Artigo 312.º-G — Informação sobre custos](anexo/artigo-0312-g.md)
 
+[Artigo 312.º-H — Informação específica a prestar no âmbito da consultoria para investimento](anexo/artigo-0312-h.md)
+
 ##### Subsecção IX — Benefícios ilegítimos
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
-[Artigo 313.º — Proibição geral e dever de divulgação](anexo/artigo-0313.md)
+[Artigo 313.º — Proibição de benefícios ilegítimos e deveres de divulgação](anexo/artigo-0313.md)
+
+[Artigo 313.º-A — Benefícios permitidos](anexo/artigo-0313-a.md)
+
+[Artigo 313.º-B — Proibição de benefícios ilegítimos na prestação de serviços de consultoria para investimento independente ou de gestão de carteiras](anexo/artigo-0313-b.md)
+
+[Artigo 313.º-C — Benefícios permitidos relativamente a recomendações de investimento](anexo/artigo-0313-c.md)
 
 ##### Subsecção X — Apreciação do carácter adequado da operação
 
@@ -1116,7 +1194,7 @@
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
-[Artigo 316.º — Informação sobre operações realizadas fora de mercado regulamentado ou de sistema de negociação multilateral](anexo/artigo-0316.md)
+[Artigo 316.º — Informação sobre operações de internalizadores sistemáticos e intermediários financeiros que negoceiem fora de uma plataforma de negociação](anexo/artigo-0316.md)
 
 #### Secção IV — Categorização de investidores
 
@@ -1124,13 +1202,27 @@
 
 [Artigo 317.º — Disposições gerais](anexo/artigo-0317.md)
 
-[Artigo 317.º-A — Procedimentos para a solicitação de tratamento como investidor não qualificado](anexo/artigo-0317-a.md)
+[Artigo 317.º-A — Procedimentos para a solicitação de tratamento como investidor não profissional](anexo/artigo-0317-a.md)
 
-[Artigo 317.º-B — Requisitos e procedimentos para a solicitação de tratamento como investidor qualificado](anexo/artigo-0317-b.md)
+[Artigo 317.º-B — Requisitos e procedimentos para a solicitação de tratamento como investidor profissional](anexo/artigo-0317-b.md)
 
 [Artigo 317.º-C — Responsabilidade e adequação da qualificação](anexo/artigo-0317-c.md)
 
 [Artigo 317.º-D — Contrapartes elegíveis](anexo/artigo-0317-d.md)
+
+#### Secção IV-A — Negociação algorítmica, acesso eletrónico direto e membros compensadores
+
+> Aditado pelo/a Artigo 22.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 317.º-E — Negociação algorítmica](anexo/artigo-0317-e.md)
+
+[Artigo 317.º-F — Negociação algorítmica de alta frequência](anexo/artigo-0317-f.md)
+
+[Artigo 317.º-G — Negociação algorítmica com estratégia de criação de mercado](anexo/artigo-0317-g.md)
+
+[Artigo 317.º-H — Acesso eletrónico direto](anexo/artigo-0317-h.md)
+
+[Artigo 317.º-I — Deveres de membros compensadores](anexo/artigo-0317-i.md)
 
 #### Secção V — Regulamentação
 
@@ -1150,7 +1242,7 @@
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
-[Artigo 321.º — Contratos com investidores não qualificados](anexo/artigo-0321.md)
+[Artigo 321.º — Contratos com investidores](anexo/artigo-0321.md)
 
 [Artigo 321.º-A — Conteúdo mínimo dos contratos](anexo/artigo-0321-a.md)
 
@@ -1160,7 +1252,7 @@
 
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
-[Artigo 323.º — Deveres de informação no âmbito da execução de ordens](anexo/artigo-0323.md)
+[Artigo 323.º — Informação contratual e periódica](anexo/artigo-0323.md)
 
 [Artigo 323.º-A — Deveres de informação no âmbito da gestão de carteiras](anexo/artigo-0323-a.md)
 
@@ -1230,7 +1322,7 @@
 
 ### Capítulo III — Negociação por conta própria
 
-[Artigo 346.º — Actuação como contraparte do cliente](anexo/artigo-0346.md)
+[Artigo 346.º — Atuação como contraparte do cliente](anexo/artigo-0346.md)
 
 [Artigo 347.º — Conflito de interesses](anexo/artigo-0347.md)
 
@@ -1398,7 +1490,11 @@
 
 [Artigo 396.º — Contraparte central e sistemas de liquidação](anexo/artigo-0396.md)
 
+[Artigo 396.º-A — Serviços de comunicação de dados de negociação](anexo/artigo-0396-a.md)
+
 [Artigo 397.º — Actividades de intermediação](anexo/artigo-0397.md)
+
+[Artigo 397.º-A — Negociação algorítmica, acesso eletrónico direto e membros compensadores](anexo/artigo-0397-a.md)
 
 [Artigo 398.º — Deveres profissionais](anexo/artigo-0398.md)
 

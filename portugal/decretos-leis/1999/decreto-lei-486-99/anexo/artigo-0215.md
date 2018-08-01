@@ -8,7 +8,9 @@
 
 4 - Se a tal não obstar a urgência da decisão, a entidade gestora de mercado regulamentado notifica o emitente para se pronunciar sobre a suspensão ou a exclusão no prazo que para o efeito lhe fixar.
 
-5 - Quando seja informada pela autoridade competente de outro Estado membro da União Europeia da respectiva decisão de suspensão ou exclusão de um instrumento financeiro da negociação em mercado regulamentado desse Estado membro, a CMVM ordena a suspensão ou exclusão da negociação desse instrumento financeiro em mercado regulamentado ou em sistema de negociação multilateral registado em Portugal, excepto quando tal puder causar prejuízos significativos aos interesses dos investidores ou ao bom funcionamento dos mercados.
+5 - Quando seja informada pela autoridade competente de outro Estado membro da União Europeia da respetiva decisão relativa à suspensão ou exclusão da negociação de um instrumento financeiro ou derivado relativo ou indexado ao mesmo, a CMVM ordena a suspensão ou exclusão da negociação dos instrumentos financeiros negociados numa plataforma de negociação ou por internalizador sistemático registado em Portugal, exceto quando tal puder causar prejuízos significativos aos interesses dos investidores ou ao bom funcionamento dos mercados.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

@@ -14,9 +14,9 @@ c) A prestação de informação à CMVM que não seja completa, verdadeira, act
 
 a) Prática de factos referidos nos números anteriores, se os valores mobiliários ou os instrumentos financeiros a que a informação respeita não forem negociados em mercado regulamentado e se a operação tiver valor igual ou inferior ao limite máximo da coima prevista para as contra-ordenações graves;
 
-b) Envio às entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários e às contrapartes centrais de informação que não seja completa, verdadeira, atual, clara, objetiva e lícita;
+b) Envio às entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários e às contrapartes centrais de informação que não seja completa, verdadeira, atual, clara, objetiva e lícita;
 
-c) Falta de envio, total ou parcial, de documentos ou de informações às entidades gestoras de mercados regulamentados;
+c) Falta de envio, total ou parcial, de documentos ou de informações às entidades gestoras de mercados regulamentados ou de sistemas de negociação multilateral ou organizado;
 
 d) Publicação ou divulgação de informação não acompanhada de relatório ou parecer elaborados por auditor ou a omissão de declaração de que a informação não foi sujeita a auditoria, quando a lei o exija;
 
@@ -33,6 +33,8 @@ b) Aprovação pela CMVM, quando exigida;
 c) Referência ao prospecto;
 
 d) Divulgação prévia de prospecto preliminar, em caso de recolha de intenções de investimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31
 

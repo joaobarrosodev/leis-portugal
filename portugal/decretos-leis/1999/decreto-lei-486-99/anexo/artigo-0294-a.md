@@ -20,7 +20,7 @@ b) Delegar noutras pessoas os poderes que lhe foram conferidos pelo intermediár
 
 c) Sem prejuízo do disposto na alínea b) do n.º 1, celebrar quaisquer contratos em nome do intermediário financeiro;
 
-d) Receber ou entregar dinheiro, salvo se o intermediário financeiro o autorizar;
+d) Receber ou entregar dinheiro ou instrumentos financeiros, salvo se o intermediário financeiro o autorizar;
 
 e) Actuar ou tomar decisões de investimento em nome ou por conta dos investidores;
 
@@ -31,6 +31,8 @@ f) Receber dos investidores qualquer tipo de remuneração.
 a) Proceder à sua identificação perante aqueles, bem como à do intermediário financeiro em nome e por conta de quem exerce a actividade;
 
 b) Entregar documento escrito contendo informação completa, designadamente sobre os limites a que está sujeito no exercício da sua actividade.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 117-A/2007 - Diário da República n.º 250/2007, Suplemento n.º 3, Série I de 2007-12-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/117-a-2007-227273), em vigor a partir de 2007-11-01
 

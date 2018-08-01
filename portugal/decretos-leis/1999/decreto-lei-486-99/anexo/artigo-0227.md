@@ -2,7 +2,7 @@
 
 1 - Só podem ser admitidos à negociação valores mobiliários cujo conteúdo e forma de representação sejam conformes ao direito que lhes é aplicável e que tenham sido, em tudo o mais, emitidos de harmonia com a lei pessoal do emitente.
 
-2 - São definidas nos artigos 35.º a 37.º do Regulamento (CE) n.º 1287/2006, da Comissão, de 10 de Agosto, as características dos diferentes tipos de instrumentos financeiros que devem ser tidas em consideração pela entidade gestora do mercado regulamentado ao avaliar se o mesmo foi emitido em termos que permitam a sua admissão à negociação.
+2 - São definidas em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, as características dos diferentes tipos de instrumentos financeiros que devem ser tidas em consideração pela entidade gestora do mercado regulamentado ao avaliar se o mesmo foi emitido em termos que permitam a sua admissão à negociação.
 
 3 - O emitente deve satisfazer os seguintes requisitos:
 
@@ -27,6 +27,8 @@ a) Verificar se os emitentes de valores mobiliários admitidos à negociação n
 b) Facilitar aos membros do mercado regulamentado o acesso às informações que tenham sido divulgadas ao público por parte dos emitentes;
 
 c) Verificar regularmente se os valores mobiliários que estão admitidos à negociação no mercado regulamentado continuam a cumprir os requisitos de admissão.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

@@ -8,7 +8,7 @@ b) As ofertas públicas de valores mobiliários emitidos pelo Banco Central Euro
 
 c) As ofertas relativas a valores mobiliários emitidos por uma instituição de investimento colectivo de tipo aberto realizadas pelo emitente ou por sua conta;
 
-d) As ofertas em mercado regulamentado ou sistema de negociação multilateral registado na CMVM que sejam apresentadas exclusivamente através dos meios de comunicação próprios desse mercado ou sistema e que não sejam precedidas ou acompanhadas de prospecção ou de recolha de intenções de investimento junto de destinatários indeterminados ou de promoção publicitária;
+d) As ofertas em mercado regulamentado ou sistemas de negociação multilateral ou organizado registados na CMVM que sejam apresentadas exclusivamente através dos meios de comunicação próprios desse mercado ou sistema e que não sejam precedidas ou acompanhadas de prospeção ou de recolha de intenções de investimento junto de destinatários indeterminados ou de promoção publicitária;
 
 e) As ofertas públicas de distribuição de valores mobiliários de valor nominal unitário igual ou superior a (euro) 100 000 ou cujo preço de subscrição ou de venda por destinatário seja igual ou superior àquele montante, por cada oferta distinta;
 
@@ -35,6 +35,8 @@ n) As ofertas públicas de valores mobiliários representativos de dívida emiti
 2 - Para efeitos das alíneas h) e j) do número anterior, entende-se por emissão de maneira contínua ou repetida o conjunto de emissões que envolva pelo menos duas emissões distintas de valores mobiliários de tipo e ou categoria semelhante ao longo de um período de 12 meses.
 
 3 - Nos casos das alíneas a), b), i) e j) do n.º 1, o emitente tem o direito de elaborar um prospecto, ficando este sujeito às regras do presente Código e dos diplomas que o complementem.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2016 - Diário da República n.º 107/2016, Série I de 2016-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2016-74605300), em vigor a partir de 2016-06-04
 

@@ -6,7 +6,9 @@
 
 3 - As operações em que intervenha uma contraparte central tornam-se eficazes perante esta após o seu registo junto da mesma.
 
-4 - Além das operações previstas no Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, estão ainda sujeitas a compensação com interposição de contraparte central as operações realizadas em mercado regulamentado e sistema de negociação multilateral sobre os instrumentos financeiros referidos nas alíneas e) e f) do n.º 1 do artigo 2.º
+4 - Além das operações previstas no Regulamento (UE) n.º 648/2012, do Parlamento Europeu e do Conselho, de 4 de julho de 2012, estão ainda sujeitas a compensação com interposição de contraparte central as operações realizadas em mercado regulamentado sobre os instrumentos financeiros referidos nas alíneas e) e f) do n.º 1 do artigo 2.º, sem prejuízo do disposto nos artigos 29.º a 31.º do Regulamento (UE) n.º 600/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e respetiva regulamentação e atos delegados.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 40/2014 - Diário da República n.º 54/2014, Série I de 2014-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2014-571934), em vigor a partir de 2014-04-17, produz efeitos a partir de 2014-04-17
 

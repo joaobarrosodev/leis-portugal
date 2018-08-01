@@ -14,4 +14,6 @@ b) A quantidade da ordem recebida seja mais elevada do que o volume das ordens d
 
 5 - Sempre que o internalizador sistemático faça ofertas de preços para quantidades diferentes e receba uma ordem entre essas mesmas quantidades que decida executar, deve executar a ordem a um dos preços divulgados ou a outro preço, neste último caso se permitido ao abrigo dos n.os 2 e 3.
 
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

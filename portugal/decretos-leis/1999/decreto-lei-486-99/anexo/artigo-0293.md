@@ -8,7 +8,7 @@ b) As entidades gestoras de instituições de investimento colectivo autorizadas
 
 c) As instituições com funções correspondentes às referidas nas alíneas anteriores que estejam autorizadas a exercer em Portugal qualquer actividade de intermediação financeira.
 
-d) As sociedades de investimento mobiliário e as sociedades de investimento imobiliário.
+d) As sociedades de investimento mobiliário autogeridas e as sociedades de investimento imobiliário autogeridas.
 
 2 - São empresas de investimento em instrumentos financeiros:
 
@@ -22,9 +22,11 @@ d) As sociedades mediadoras dos mercados monetário e de câmbios;
 
 e) As sociedades de consultoria para investimento;
 
-f) As sociedades gestoras de sistemas de negociação multilateral;
+f) As sociedades gestoras de sistemas de negociação multilateral ou organizado;
 
 g) Outras que como tal sejam qualificadas por lei, ou que, não sendo instituições de crédito, sejam pessoas cuja actividade, habitual e profissionalmente exercida, consista na prestação, a terceiros, de serviços de investimento, ou no exercício de actividades de investimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 71/2010 - Diário da República n.º 117/2010, Série I de 2010-06-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2010-335466), em vigor a partir de 2010-06-23
 

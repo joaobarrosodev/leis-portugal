@@ -8,7 +8,9 @@ b) Da identidade dos membros desse mercado que se encontrem estabelecidos em Por
 
 2 - A CMVM pode autorizar a disponibilização, em território nacional, de mecanismos adequados a facilitar o acesso e a negociação a mercado autorizado em Estado que não seja membro da União Europeia desde que aqueles se encontrem sujeitos a requisitos legais e de supervisão equivalentes.
 
-3 - Nas circunstâncias previstas no artigo 16.º do Regulamento (CE) n.º 1287/2006, de 10 de Agosto, a CMVM estabelece com a autoridade competente do Estado membro em que o mercado regulamentado foi autorizado acordo de cooperação visando a adequada supervisão do mesmo.
+3 - Nas circunstâncias previstas em regulamentação e ato delegado da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, a CMVM estabelece com a autoridade competente do Estado membro em que o mercado regulamentado foi autorizado acordo de cooperação visando a adequada supervisão do mesmo.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

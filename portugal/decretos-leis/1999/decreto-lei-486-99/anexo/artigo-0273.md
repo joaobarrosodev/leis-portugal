@@ -10,7 +10,7 @@ c) Garantias a prestar a favor da contraparte central;
 
 d) Regras de gestão, prudenciais e de contabilidade, necessárias para garantir a separação patrimonial.
 
-2 - Em relação aos sistemas utilizados na liquidação de operações de mercado regulamentado ou de sistema de negociação multilateral, a CMVM, sob proposta ou com audiência prévia da entidade gestora dos sistemas em causa, define ou concretiza, através de regulamento:
+2 - Em relação aos sistemas utilizados na liquidação de operações de mercado regulamentado ou de sistemas de negociação multilateral ou organizado, a CMVM, sob proposta ou com audiência prévia da entidade gestora dos sistemas em causa, define ou concretiza, através de regulamento:
 
 a) Os prazos em que deve processar-se a liquidação;
 
@@ -21,6 +21,8 @@ c) A ordenação das operações a compensar e a liquidar;
 d) O registo das operações realizadas através do sistema e sua contabilidade.
 
 3 - O Banco de Portugal regulamenta os sistemas por si geridos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

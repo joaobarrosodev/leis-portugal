@@ -24,17 +24,21 @@ i) De divulgar ordens que não sejam imediatamente executáveis;
 
 j) De respeitar as regras relativas à agregação de ordens e à afectação de operações;
 
-l) De não executar ordens, sem o consentimento do cliente, fora de mercado regulamentado ou de sistema de negociação multilateral;
+k) De não executar ordens, sem o consentimento do cliente, fora de mercado regulamentado ou de sistema de negociação multilateral ou organizado;
 
-m) De adoptar uma política de execução de ordens ou de a avaliar com a frequência exigida por lei;
+l) De adoptar uma política de execução de ordens ou de a avaliar com a frequência exigida por lei;
 
-n) De respeitar a exigência de forma escrita nos contratos de intermediação financeira, quando exigível;
+m) De respeitar a exigência de forma escrita nos contratos de intermediação financeira, quando exigível;
 
-o) De respeitar as regras relativas à apreciação do carácter adequado da operação em função do perfil do cliente.
+n) De respeitar as regras relativas à apreciação do carácter adequado da operação em função do perfil do cliente;
+
+o) De adotar e aplicar políticas e procedimentos relativas à produção e distribuição de instrumentos financeiros produzidos ou comercializados pelo intermediário financeiro.
 
 3 - (Revogado).
 
-4 - Constitui contra-ordenação grave a violação por entidades autorizadas a exercer actividades de intermediação financeira de qualquer dos seguintes deveres:
+4 - Constitui contraordenação muito grave a violação de proibição ou restrição de comercialização, distribuição ou venda de instrumentos financeiros ou de exercício de determinada atividade ou prática financeira, adotada pela CMVM ou pela Autoridade Europeia dos Valores Mobiliários e dos Mercados.
+
+5 - Constitui contra-ordenação grave a violação por entidades autorizadas a exercer actividades de intermediação financeira de qualquer dos seguintes deveres:
 
 a) De conservar os documentos pelo prazo legalmente exigido;
 
@@ -51,6 +55,8 @@ f) De respeitar as regras sobre subcontratação;
 g) De manter o registo do cliente;
 
 h) De respeitar as regras sobre categorização de investidores.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 

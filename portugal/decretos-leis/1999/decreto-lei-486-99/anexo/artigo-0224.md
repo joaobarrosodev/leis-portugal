@@ -8,6 +8,8 @@
 
 4 - A pedido da autoridade competente referida no número anterior, a CMVM informa-a, em prazo razoável, da identidade dos membros remotos do mercado autorizado em Portugal estabelecidos nesse Estado membro.
 
-5 - Nas circunstâncias previstas no artigo 16.º do Regulamento (CE) n.º 1287/2006, de 10 de Agosto, a CMVM estabelece com a autoridade competente do Estado membro em que o mecanismo foi disponibilizado acordo de cooperação visando a adequada supervisão do mercado regulamentado em causa.
+5 - Nas circunstâncias previstas em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, a CMVM estabelece com a autoridade competente do Estado membro em que o mecanismo foi disponibilizado acordo de cooperação visando a adequada supervisão do mercado regulamentado em causa.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

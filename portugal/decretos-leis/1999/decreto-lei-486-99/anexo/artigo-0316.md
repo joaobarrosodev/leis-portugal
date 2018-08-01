@@ -1,7 +1,9 @@
-###### Artigo 316.º — Informação sobre operações realizadas fora de mercado regulamentado ou de sistema de negociação multilateral
+###### Artigo 316.º — Informação sobre operações de internalizadores sistemáticos e intermediários financeiros que negoceiem fora de uma plataforma de negociação
 
-1 - O disposto nos n.os 3 a 6 do artigo 221.º aplica-se aos intermediários financeiros relativamente a operações que executem, por conta própria ou em nome de clientes, fora de mercado regulamentado ou de sistema de negociação multilateral, sobre acções admitidas à negociação em mercado regulamentado.
+1 - Os intermediários financeiros que negoceiem por conta própria ou em nome de clientes, realizem operações em instrumentos financeiros negociados numa plataforma de negociação, incluindo internalizadores sistemáticos, divulgam a informação sobre as operações realizadas nos termos previstos nos artigos 20.º e 21.º do Regulamento (UE) n.º 600/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, e respetiva regulamentação e atos delegados.
 
 2 - (Revogado).
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

@@ -1,13 +1,9 @@
 ###### Artigo 305.º-C — Auditoria interna
 
-1 - O intermediário financeiro deve estabelecer um serviço de auditoria interna, que actue com independência, responsável por:
+1 - O intermediário financeiro estabelece um serviço de auditoria interna, que é independente sempre que tal seja adequado e proporcional, tendo em conta a natureza, a dimensão e a complexidade das atividades, bem como o tipo de atividades de intermediação financeira prestadas, nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
 
-a) Adoptar e manter um plano de auditoria para examinar e avaliar a adequação e a eficácia dos sistemas, procedimentos e normas que suportam o sistema de controlo interno do intermediário financeiro;
+2 - (Revogado).
 
-b) Emitir recomendações baseadas nos resultados das avaliações realizadas e verificar a sua observância; e
-
-c) Elaborar e apresentar ao órgão de administração e ao órgão de fiscalização um relatório, de periodicidade pelo menos anual, sobre questões de auditoria, indicando e identificando as recomendações que foram seguidas.
-
-2 - O dever previsto no número anterior é aplicável sempre que adequado e proporcional, tendo em conta a natureza, a dimensão e a complexidade das actividades, bem como o tipo de actividades de intermediação financeira prestadas.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, Suplemento n.º 2, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
