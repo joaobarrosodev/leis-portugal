@@ -160,6 +160,8 @@
 
 [Artigo 31.º — Supervisão das funções e atividades subcontratadas](anexo-i/artigo-0031.md)
 
+[Artigo 31.º-A — Participação de infrações à ASF](anexo-i/artigo-0031-a.md)
+
 #### Secção II — Sigilo profissional e troca de informações
 
 [Artigo 32.º — Sigilo profissional](anexo-i/artigo-0032.md)
@@ -995,6 +997,8 @@
 #### Secção II — Ilícitos em especial
 
 [Artigo 369.º — Contraordenações simples](anexo-i/artigo-0369.md)
+
+[Artigo 369.º-A — Índices de referência](anexo-i/artigo-0369-a.md)
 
 [Artigo 370.º — Contraordenações graves](anexo-i/artigo-0370.md)
 

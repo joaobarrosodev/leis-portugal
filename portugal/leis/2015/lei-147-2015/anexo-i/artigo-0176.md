@@ -4,8 +4,10 @@
 
 2 - A decisão de revogação deve ser fundamentada e notificada à empresa de seguros ou de resseguros.
 
-3 - Quando a empresa se dedique à comercialização de produtos de seguros ligados a fundos de investimento, a decisão de revogação é precedida de parecer da Comissão do Mercado de Valores Mobiliários.
+3 - (Revogado).
 
 4 - A revogação total da autorização implica dissolução e liquidação da sociedade.
 
 5 - A ASF comunica a decisão de revogação à EIOPA.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

@@ -10,8 +10,10 @@ c) Do cumprimento das normas legais, regulamentares e administrativas aplicávei
 
 d) De grupos seguradores e resseguradores, nos termos do presente regime.
 
-2 - O disposto no número anterior não prejudica as atribuições da Comissão do Mercado de Valores Mobiliários relativamente a produtos de seguros ligados a fundos de investimento.
+2 - (Revogado).
 
 3 - Nas ações de impugnação das decisões da ASF em matéria de supervisão, tomadas seja no âmbito do presente regime, seja no âmbito da legislação específica que rege a atividade das entidades supervisionadas nos termos do n.º 1, presume-se, até prova em contrário, que a suspensão da eficácia determina grave lesão do interesse público.
 
 4 - Nos casos em que das decisões a que se refere o número anterior resultem danos para terceiros, a responsabilidade civil pessoal dos seus autores apenas pode ser efetivada mediante ação de regresso da ASF e se a gravidade da conduta do agente o justificar, salvo se a mesma constituir crime.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

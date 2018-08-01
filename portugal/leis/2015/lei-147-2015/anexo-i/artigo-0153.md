@@ -10,4 +10,6 @@
 
 5 - A ASF pode proibir ou impedir a comercialização de produtos de seguros que prejudiquem ou possam prejudicar os interesses dos tomadores de seguros, segurados ou beneficiários, designadamente por serem desadequados ao respetivo perfil ou por induzirem ou contribuírem manifestamente para agravar situações de conflito com os seus interesses.
 
-6 - No caso de produtos de seguros ligados a fundos de investimento, a ASF, antes de adotar uma decisão nos termos do número anterior, consulta a Comissão do Mercado de Valores Mobiliários.
+6 - (Revogado).
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
