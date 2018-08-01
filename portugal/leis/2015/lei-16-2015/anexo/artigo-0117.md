@@ -1,10 +1,10 @@
-###### Artigo 117.º — Recusa de pedido de gestão de organismo de investimento coletivo em valores mobiliários em Portugal
+###### Artigo 117.º — Recusa de pedido de gestão de organismos de investimento coletivo em valores mobiliários em Portugal
 
 1 - A CMVM apenas pode recusar o pedido da entidade gestora se esta:
 
 a) Não cumprir as regras aplicáveis;
 
-b) Não estiver autorizada pelas autoridades competentes do seu Estado membro de origem a gerir organismo de investimento coletivo em valores mobiliários do tipo daquele para o qual pretende autorização; ou
+b) Não estiver autorizada pelas autoridades competentes do seu Estado membro de origem a gerir OICVM do tipo daquele para o qual pretende autorização; ou
 
 c) Não apresentar a documentação referida no n.º 1 do artigo anterior.
 

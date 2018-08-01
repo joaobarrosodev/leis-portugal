@@ -1,6 +1,6 @@
 ###### Artigo 161.º — Conteúdo dos relatórios e contas e relatórios dos auditores
 
-1 - Os relatórios e contas anuais e semestrais dos organismos de investimento coletivo devem conter um balanço, uma demonstração de resultados do exercício e respetivos anexos, um relatório de gestão, incluindo, nomeadamente, a descrição das atividades do exercício e as outras informações previstas no esquema B do anexo II ao presente Regime Geral e que dele faz parte integrante, bem como todas as informações significativas que permitam aos investidores formar, com conhecimento de causa, um juízo sobre a evolução da atividade e os resultados do organismo de investimento coletivo.
+1 - Os relatórios e contas anuais e semestrais dos organismos de investimento coletivo devem conter um balanço, uma demonstração de resultados do exercício e respetivos anexos, uma demonstração dos fluxos de caixa, um relatório de gestão, incluindo, nomeadamente, a descrição das atividades do exercício e as outras informações previstas no esquema B do anexo II ao presente Regime Geral e que dele faz parte integrante, bem como todas as informações significativas que permitam aos investidores formar, com conhecimento de causa, um juízo sobre a evolução da atividade e os resultados do organismo de investimento coletivo.
 
 2 - O relatório e contas anual dos organismos de investimento coletivo contém ainda:
 
@@ -8,11 +8,17 @@ a) O montante total das remunerações do exercício económico, subdividido em 
 
 b) O montante agregado da remuneração discriminado por categorias de colaboradores, incluindo os indicados na alínea b) do n.º 2 do artigo 78.º;
 
-c) A descrição do modo como a remuneração e os benefícios foram calculados;
+c) No caso de se tratar de um OICVM:
 
-d) Os resultados da verificação do cumprimento da política e procedimentos de remuneração, a que se referem as alíneas b) e c) do n.º 1 do anexo i, incluindo as irregularidades ocorridas;
+i) A descrição do modo como a remuneração e os benefícios foram calculados;
 
-e) As alterações significativas da política de remuneração adotada.
+ii) Os resultados da verificação do cumprimento da política e procedimentos de remuneração, a que se referem as alíneas b) e c) do n.º 1 do anexo I ao presente Regime Geral, incluindo as irregularidades ocorridas;
+
+iii) As alterações significativas da política de remuneração adotada;
+
+d) (Revogada.)
+
+e) (Revogada.)
 
 3 - Caso o organismo de investimento coletivo distribua um rendimento intercalar, o relatório e contas semestral deve indicar o resultado deduzido de impostos para o semestre respetivo e montante de rendimento pago ou a pagar.
 
@@ -24,11 +30,11 @@ e) As alterações significativas da política de remuneração adotada.
 
 7 - Em nota anexa ao relatório e contas anual dos organismos de investimento coletivo, as entidades responsáveis pela gestão dão publicidade aos erros de valorização das unidades de participação do organismo de investimento coletivo e aos montantes pagos aos organismos de investimento coletivo e aos participantes com caráter compensatório deles decorrentes.
 
-8 - O relatório do auditor sobre o relatório e contas anual dos organismos de investimento coletivo deve pronunciar-se, nomeadamente, sobre:
+8 - O relatório do auditor sobre os relatórios e contas anual e semestral dos organismos de investimento coletivo deve pronunciar-se, nomeadamente, sobre:
 
 a) O adequado cumprimento das políticas de investimentos e de distribuição dos resultados definidas no regulamento de gestão do organismo de investimento coletivo;
 
-b) A adequada avaliação efetuada pela entidade responsável pela gestão dos ativos e passivos do organismo de investimento coletivo, em especial no que respeita aos instrumentos financeiros transacionados fora de mercado regulamentado e de sistema de negociação multilateral e aos ativos imobiliários;
+b) A adequada avaliação efetuada pela entidade responsável pela gestão dos ativos e passivos do organismo de investimento coletivo, em especial no que respeita aos instrumentos financeiros transacionados no mercado de balcão e aos ativos imobiliários;
 
 c) O controlo das operações com as entidades referidas no n.º 1 do artigo 147.º;
 
@@ -41,5 +47,11 @@ f) O controlo dos movimentos de subscrição e de resgate das unidades de partic
 g) O cumprimento dos deveres de registo relativos aos ativos não financeiros, quando aplicável.
 
 9 - O conteúdo e o formato do relatório e contas anual de organismo de investimento alternativo obedecem ao disposto no Regulamento Delegado (UE) n.º 231/2013 da Comissão Europeia, de 19 de dezembro de 2012.
+
+10 - O conteúdo dos relatórios e contas anuais e semestrais dos organismos de investimento coletivo obedece ainda ao disposto no artigo 13.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

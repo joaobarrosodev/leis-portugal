@@ -4,9 +4,9 @@
 
 2 - Regem-se por legislação especial:
 
-a) Os organismos de investimento em capital de risco, os fundos de empreendedorismo social e os organismos de investimento alternativo especializado;
+a) Os organismos de investimento em capital de risco, os fundos de empreendedorismo social, os organismos de investimento alternativo especializado e os organismos de investimento coletivo previstos em legislação da União Europeia;
 
-b) Os fundos de pensões, sem prejuízo da sujeição dos fundos de pensões abertos de adesão individual ao dever de elaborar e disponibilizar o documento com informações fundamentais destinadas aos investidores, ao dever de prestar informação aos participantes e às regras relativas a publicidade, nos termos definidos em regulamento da Comissão do Mercado de Valores Mobiliários (CMVM);
+b) Os fundos de pensões;
 
 c) Os fundos de titularização de créditos, os fundos de gestão de património imobiliário, os fundos públicos destinados ao financiamento de sistemas de segurança social e de regimes de pensões de reforma e
 
@@ -21,5 +21,11 @@ d) As sociedades de investimento mobiliário para fomento da economia.
 6 - Quando no presente Regime Geral se imponham deveres ou imputem atuações ou intenções a organismos de investimento coletivo, devem entender-se como sujeitos do dever as entidades responsáveis pela gestão, salvo se outro sentido resultar da disposição em causa.
 
 7 - À entidade responsável pela gestão que gere apenas organismos de investimento coletivo cujos únicos participantes sejam a própria ou as suas empresas-mãe, as suas filiais ou outras filiais das respetivas empresas-mãe e ao organismo de investimento coletivo nesta situação não se aplica o regime relativo à atividade e comercialização a nível da União Europeia, desde que nenhum dos participantes seja um organismo de investimento coletivo.
+
+8 - As entidades habilitadas a gerir organismos de investimento alternativo (OIA) ao abrigo do presente Regime Geral estão, independentemente do montante dos ativos que compõem as carteiras dos OIA sob gestão, sujeitas aos atos delegados e de execução emitidos ao abrigo da Diretiva n.º 2011/61/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativo.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 77/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2017-107596682), em vigor a partir de 2017-07-01

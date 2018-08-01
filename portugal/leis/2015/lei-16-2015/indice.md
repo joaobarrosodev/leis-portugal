@@ -68,7 +68,7 @@
 
 [Artigo 20.º — Instrução do pedido](anexo/artigo-0020.md)
 
-[Artigo 21.º — Decisão](anexo/artigo-0021.md)
+[Artigo 21.º — Apreciação e decisão](anexo/artigo-0021.md)
 
 [Artigo 22.º — Recusa de autorização](anexo/artigo-0022.md)
 
@@ -140,7 +140,7 @@
 
 [Artigo 50.º — Capital dos organismos de investimento coletivo sob forma societária](anexo/artigo-0050.md)
 
-[Artigo 51.º — Administração, fiscalização e titulares de participações qualificadas](anexo/artigo-0051.md)
+[Artigo 51.º — Administração, fiscalização e titulares de participações qualificadas dos organismos de investimento coletivo sob forma societária autogeridos](anexo/artigo-0051.md)
 
 [Artigo 52.º — Gestão do organismo de investimento coletivo sob forma societária](anexo/artigo-0052.md)
 
@@ -148,13 +148,13 @@
 
 [Artigo 54.º — Designação de entidade gestora por organismo de investimento coletivo sob forma societária heterogerido](anexo/artigo-0054.md)
 
-[Artigo 55.º — Contrato com a entidade gestora](anexo/artigo-0055.md)
+[Artigo 55.º — Contrato com a entidade gestora de organismo de investimento coletivo sob forma societária heterogerido](anexo/artigo-0055.md)
 
-[Artigo 56.º — Função de fiscalização da entidade gestora](anexo/artigo-0056.md)
+[Artigo 56.º — Função de fiscalização da entidade gestora de organismo de investimento coletivo sob forma societária heterogerido](anexo/artigo-0056.md)
 
 [Artigo 57.º — Condições de exercício de atividade dos organismos de investimento coletivo sob forma societária autogeridos](anexo/artigo-0057.md)
 
-[Artigo 58.º — Registo dos organismos de investimento coletivo sob forma societária](anexo/artigo-0058.md)
+[Artigo 58.º — Registo dos organismos de investimento coletivo sob forma societária autogeridos](anexo/artigo-0058.md)
 
 [Artigo 59.º — Competência da assembleia geral dos organismos de investimento coletivo sob forma societária de capital fixo](anexo/artigo-0059.md)
 
@@ -188,7 +188,7 @@
 
 [Artigo 69.º — Atividades permitidas à sociedade gestora de fundos de investimento imobiliário](anexo/artigo-0069.md)
 
-[Artigo 70.º — Registo das sociedades gestoras de fundos de investimento](anexo/artigo-0070.md)
+[Artigo 70.º — Registo das atividades das sociedades gestoras de fundos de investimento](anexo/artigo-0070.md)
 
 [Artigo 71.º — Fundos próprios](anexo/artigo-0071.md)
 
@@ -196,11 +196,15 @@
 
 ##### Subsecção I — Disposições gerais
 
-[Artigo 72.º — Normas aplicáveis](anexo/artigo-0072.md)
+[Artigo 72.º — Regime aplicável à atividade de gestão de organismos de investimento coletivo](anexo/artigo-0072.md)
+
+[Artigo 72.º-A — Regras gerais de conduta](anexo/artigo-0072-a.md)
 
 [Artigo 73.º — Dever de agir no interesse dos participantes](anexo/artigo-0073.md)
 
 [Artigo 74.º — Dever de diligência](anexo/artigo-0074.md)
+
+[Artigo 74.º-A — Deveres de informação relativos a execução de ordens de subscrição e de resgate](anexo/artigo-0074-a.md)
 
 [Artigo 75.º — Independência e impedimento](anexo/artigo-0075.md)
 
@@ -210,9 +214,47 @@
 
 [Artigo 78.º — Política de remuneração](anexo/artigo-0078.md)
 
-##### Subsecção II — Organização interna
+##### Subsecção I-A — Gestão de riscos
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
+
+[Artigo 78.º-A — Política de gestão de riscos](anexo/artigo-0078-a.md)
+
+[Artigo 78.º-B — Avaliação, acompanhamento e revisão da política de gestão de riscos](anexo/artigo-0078-b.md)
 
 [Artigo 79.º — Avaliação e gestão de riscos](anexo/artigo-0079.md)
+
+[Artigo 79.º-A — Gestão da liquidez](anexo/artigo-0079-a.md)
+
+[Artigo 79.º-B — Cálculo da exposição global no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-b.md)
+
+[Artigo 79.º-C — Abordagem baseada nos compromissos no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-c.md)
+
+[Artigo 79.º-D — Risco de contraparte e concentração de emitentes no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-d.md)
+
+[Artigo 79.º-E — Procedimentos de cálculo do valor dos instrumentos financeiros derivados negociados no mercado de balcão no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-e.md)
+
+[Artigo 79.º-F — Relatório sobre os instrumentos financeiros derivados no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-f.md)
+
+##### Subsecção II — Organização interna
+
+[Artigo 79.º-G — Requisitos gerais](anexo/artigo-0079-g.md)
+
+[Artigo 79.º-H — Organização e procedimentos internos](anexo/artigo-0079-h.md)
+
+[Artigo 79.º-I — Recursos](anexo/artigo-0079-i.md)
+
+[Artigo 79.º-J — Políticas e procedimentos de contabilidade](anexo/artigo-0079-j.md)
+
+[Artigo 79.º-K — Controlo pela direção de topo e pelo órgão de fiscalização](anexo/artigo-0079-k.md)
+
+[Artigo 79.º-L — Verificação do cumprimento (compliance)](anexo/artigo-0079-l.md)
+
+[Artigo 79.º-M — Auditoria interna](anexo/artigo-0079-m.md)
+
+[Artigo 79.º-N — Gestão de riscos](anexo/artigo-0079-n.md)
+
+[Artigo 79.º-O — Operações pessoais](anexo/artigo-0079-o.md)
 
 [Artigo 80.º — Execução das operações sobre instrumentos financeiros por conta dos organismos de investimento coletivo geridos](anexo/artigo-0080.md)
 
@@ -226,25 +268,37 @@
 
 [Artigo 85.º — Registo de ordens de subscrição e resgate](anexo/artigo-0085.md)
 
-[Artigo 86.º — Tratamento de reclamações dos participantes](anexo/artigo-0086.md)
+[Artigo 86.º — Tratamento de reclamações e prestação de informação](anexo/artigo-0086.md)
 
-[Artigo 87.º — Pedidos de informação do público e das autoridades competentes](anexo/artigo-0087.md)
+[Artigo 87.º — Tratamento eletrónico de dados](anexo/artigo-0087.md)
 
 [Artigo 87.º-A — Comunicação interna de factos, provas e informações](anexo/artigo-0087-a.md)
 
-[Artigo 88.º — Prazo de conservação](anexo/artigo-0088.md)
+[Artigo 88.º — Conservação de registos](anexo/artigo-0088.md)
 
 ##### Subsecção III — Conflitos de interesses e operações proibidas
 
-[Artigo 89.º — Registo de atividades que originam conflitos de interesses](anexo/artigo-0089.md)
+[Artigo 88.º-A — Conflitos de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0088-a.md)
+
+[Artigo 88.º-B — Critérios de identificação de conflitos de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0088-b.md)
+
+[Artigo 88.º-C — Política em matéria de conflito de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0088-c.md)
+
+[Artigo 88.º-D — Procedimentos e medidas em matéria de conflito de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0088-d.md)
+
+[Artigo 89.º — Gestão e acompanhamento de conflitos de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0089.md)
+
+[Artigo 89.º-A — Conflitos de interesses no âmbito da gestão de organismos de investimento alternativo](anexo/artigo-0089-a.md)
 
 [Artigo 90.º — Exercício dos direitos de voto](anexo/artigo-0090.md)
 
 [Artigo 91.º — Operações proibidas à entidade gestora](anexo/artigo-0091.md)
 
-[Artigo 92.º — Benefícios a favor dos participantes](anexo/artigo-0092.md)
+[Artigo 92.º — Benefícios ilegítimos](anexo/artigo-0092.md)
 
-#### Secção IV — Avaliação de ativos
+##### Subsecção IV — Avaliação de ativos
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 93.º — Princípios gerais](anexo/artigo-0093.md)
 
@@ -252,7 +306,9 @@
 
 [Artigo 95.º — Responsabilidade pela valorização](anexo/artigo-0095.md)
 
-#### Secção V — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
+#### Secção IV — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 96.º — Pedido de autorização e elementos de conexão a Portugal](anexo/artigo-0096.md)
 
@@ -282,7 +338,9 @@
 
 [Artigo 109.º — Litígios da entidade gestora de país terceiro autorizada em Portugal](anexo/artigo-0109.md)
 
-#### Secção VI — Atividade na União Europeia de entidades gestoras estabelecidas em Portugal e de entidades gestoras de país terceiro autorizadas em Portugal
+#### Secção V — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 110.º — Direito de exercer a atividade noutro Estado membro](anexo/artigo-0110.md)
 
@@ -292,19 +350,23 @@
 
 [Artigo 113.º — Colaboração na supervisão de entidades autorizadas em Portugal](anexo/artigo-0113.md)
 
-#### Secção VII — Atividade em Portugal de entidades gestoras autorizadas noutros Estados membros
+#### Secção VI — Atividade na União Europeia de entidades gestoras estabelecidas em Portugal e de entidades gestoras de país terceiro autorizadas em Portugal
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 114.º — Direito de estabelecimento e liberdade de prestação de serviços](anexo/artigo-0114.md)
 
 [Artigo 115.º — Direito aplicável à constituição e funcionamento de organismo de investimento coletivo](anexo/artigo-0115.md)
 
-[Artigo 116.º — Instrução do pedido de gestão de organismo de investimento coletivo em valores mobiliários em Portugal](anexo/artigo-0116.md)
+[Artigo 116.º](anexo/artigo-0116.md)
 
-[Artigo 117.º — Recusa de pedido de gestão de organismo de investimento coletivo em valores mobiliários em Portugal](anexo/artigo-0117.md)
+[Artigo 117.º — Recusa de pedido de gestão de organismos de investimento coletivo em valores mobiliários em Portugal](anexo/artigo-0117.md)
 
 [Artigo 118.º — Informação para fins estatísticos](anexo/artigo-0118.md)
 
-#### Secção VIII — Atividade em Portugal com conexão a países terceiros
+#### Secção VII — Atividade em Portugal com conexão a países terceiros
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 119.º — Gestão de organismos de investimento alternativo de países terceiros não comercializados na União Europeia](anexo/artigo-0119.md)
 
@@ -337,6 +399,14 @@
 [Artigo 127.º — Contrato com o depositário relativo a organismo de investimento coletivo estabelecido em Portugal](anexo/artigo-0127.md)
 
 [Artigo 128.º — Conteúdo do contrato](anexo/artigo-0128.md)
+
+#### Secção III — Funções do depositário relativas ao registo de unidades de participação
+
+> Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
+
+[Artigo 128.º-A — Gestão de sistema centralizado](anexo/artigo-0128-a.md)
+
+[Artigo 128.º-B — Função de único intermediário financeiro registador](anexo/artigo-0128-b.md)
 
 ### Capítulo III — Entidades comercializadoras
 
@@ -376,7 +446,7 @@
 
 [Artigo 139.º — Encargos e receitas](anexo/artigo-0139.md)
 
-[Artigo 140.º — Condições de subscrição, resgate e transferência](anexo/artigo-0140.md)
+[Artigo 140.º — Comissões de subscrição, resgate e transferência](anexo/artigo-0140.md)
 
 [Artigo 141.º — Subscrições de unidades de participação de um organismo de investimento coletivo em outro organismo de investimento coletivo](anexo/artigo-0141.md)
 
@@ -393,6 +463,8 @@
 [Artigo 147.º — Operações vedadas](anexo/artigo-0147.md)
 
 [Artigo 148.º — Ativos não elegíveis](anexo/artigo-0148.md)
+
+[Artigo 148.º-A — Exposição a titularização](anexo/artigo-0148-a.md)
 
 [Artigo 149.º — Operações proibidas ao organismo de investimento coletivo](anexo/artigo-0149.md)
 
@@ -414,7 +486,9 @@
 
 [Artigo 156.º — Dever de disponibilização do documento com informações fundamentais destinadas aos investidores](anexo/artigo-0156.md)
 
-##### Subsecção II — Prospeto, regulamento de gestão e contrato de sociedade
+##### Subsecção II — Prospeto e regulamento de gestão
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 157.º — Elaboração do prospeto](anexo/artigo-0157.md)
 
@@ -429,6 +503,8 @@
 [Artigo 161.º — Conteúdo dos relatórios e contas e relatórios dos auditores](anexo/artigo-0161.md)
 
 [Artigo 162.º — Composição da carteira](anexo/artigo-0162.md)
+
+[Artigo 162.º-A — Factos relevantes](anexo/artigo-0162-a.md)
 
 ##### Subsecção IV — Divulgação
 
@@ -588,7 +664,7 @@
 
 #### Secção II — Informação
 
-[Artigo 219.º — Possibilidade de transferência e reutilização de ativos](anexo/artigo-0219.md)
+[Artigo 219.º — Possibilidade de transferência e reutilização de ativos pelo corretor principal](anexo/artigo-0219.md)
 
 [Artigo 220.º — Informação financeira](anexo/artigo-0220.md)
 
@@ -638,7 +714,9 @@
 
 ##### Divisão IV — Regime não harmonizado de comercialização de organismos de investimento alternativo
 
-[Artigo 237.º — Comercialização exclusiva em Portugal de organismos de investimento alternativo de país terceiro](anexo/artigo-0237.md)
+[Artigo 237.º — Comercialização exclusiva em Portugal de organismos de investimento alternativo não estabelecidos em Portugal](anexo/artigo-0237.md)
+
+[Artigo 237.º-A — Comercialização em Portugal de organismos de investimento alternativo junto de investidores não profissionais](anexo/artigo-0237-a.md)
 
 ##### Subsecção II — Comercialização na União Europeia
 
@@ -741,5 +819,7 @@
 [Anexo I — Política de Remuneração](anexo-i/anexo.md)
 
 ## Anexo II
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29

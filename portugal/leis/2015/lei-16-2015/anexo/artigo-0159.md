@@ -1,12 +1,12 @@
 ###### Artigo 159.º — Conteúdo do regulamento de gestão
 
-1 - O regulamento de gestão contém os elementos de identificação do organismo de investimento coletivo, da entidade responsável pela gestão, do depositário, das entidades subcontratadas e das funções que exercem, e define de forma clara os direitos e obrigações dos participantes, da entidade responsável pela gestão e do depositário, as condições para a substituição destas entidades, a política de investimentos e as condições de liquidação do organismo de investimento coletivo.
+1 - O regulamento de gestão contém os elementos de identificação do organismo de investimento coletivo, da entidade gestora, do depositário, das entidades subcontratadas e das funções que exercem, e define de forma clara os direitos e obrigações dos participantes, da entidade gestora e do depositário, as condições para a substituição destas entidades, a política de investimentos e as condições de liquidação do organismo de investimento coletivo.
 
 2 - O regulamento de gestão indica, nomeadamente:
 
 a) A denominação do organismo de investimento coletivo, que não pode estar em desacordo com a política de investimentos e de rendimentos, a data de constituição e respetiva duração;
 
-b) A denominação e sede da entidade responsável pela gestão, as condições da sua substituição e a identificação das funções e entidades efetivamente subcontratadas;
+b) A denominação e sede da entidade gestora, as condições da sua substituição e a identificação das funções e entidades efetivamente subcontratadas;
 
 c) No caso dos organismos de investimento coletivo sob forma societária heterogeridos, as funções que incumbem a estes e a articulação com a entidade gestora;
 
@@ -34,7 +34,7 @@ iv) As especiais características do organismo de investimento coletivo em funç
 
 g) A política de distribuição de rendimentos do organismo de investimento coletivo, definida objetivamente por forma, em especial, a permitir verificar se a política é de capitalização ou de distribuição, parcial ou total e, neste caso, quais os critérios e periodicidade de distribuição;
 
-h) A política geral da entidade gestora relativa ao exercício dos direitos de voto inerentes às ações detidas pelo organismo de investimento coletivo;
+h) A política geral da entidade gestora relativa ao exercício dos direitos de voto inerentes aos instrumentos financeiros detidos pelo organismo de investimento coletivo;
 
 i) A existência de comissões de subscrição, de resgate e de transferência entre organismos de investimento coletivo e indicação dos respetivos valores;
 
@@ -54,7 +54,7 @@ p) O valor inicial da unidade de participação para efeitos de constituição d
 
 q) As condições de transferência de unidades de participação de organismo de investimento coletivo;
 
-r) Todos os encargos suportados pelo organismo de investimento coletivo;
+r) Todos os encargos suportados pelo organismo de investimento coletivo, incluindo informação sobre a política da entidade responsável pela gestão quanto à contratação de estudos de investimento (research);
 
 s) O valor, o modo de cálculo e as condições de cobrança das comissões de gestão e de depósito, e o valor máximo das comissões de gestão que podem ser cobradas em simultâneo ao próprio organismo de investimento coletivo e aos restantes organismos de investimento coletivo em que pretenda investir;
 
@@ -62,11 +62,17 @@ t) As condições de suspensão das operações de subscrição e resgate das un
 
 u) As regras e método de cálculo do valor dos ativos do organismo de investimento coletivo;
 
-v) Síntese da política de execução de operações e da política de transmissão de ordens;
+v) Indicação do local, podendo ser sítio da Internet, onde são disponibilizadas as políticas de execução de operações e de transmissão de ordens;
 
 w) Período do exercício económico anual quando diferente do correspondente ao ano civil;
 
 x) O regime de liquidação do organismo de investimento coletivo.
+
+y) O sistema de registo das unidades de participação do organismo de investimento coletivo e, caso o mesmo seja um sistema centralizado:
+
+i) A entidade gestora do sistema centralizado; e
+
+ii) As normas do sistema, incluindo as regras aplicáveis na relação com as entidades registadoras, quando o mesmo seja gerido pelo depositário.
 
 3 - O regulamento de gestão de um organismo de investimento coletivo fechado indica ainda:
 
@@ -111,3 +117,9 @@ viii) A escala, a natureza e a extensão da atividade da entidade responsável p
 d) A existência e a competência de comités consultivos ou de investimentos e de consultores externos;
 
 e) Outros elementos exigidos pela CMVM que, tendo em conta as especificidades apresentadas pelo organismo de investimento, sejam considerados relevantes.
+
+5 - O regulamento de gestão de organismos de investimento alternativo de subscrição particular ou dirigido exclusivamente a investidores profissionais contém ainda a informação prevista no artigo 14.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -4,7 +4,7 @@
 
 a) Descrição da estratégia e dos objetivos de investimento do organismo de investimento alternativo;
 
-b) Informação sobre o local de estabelecimento do eventual organismo de investimento alternativo de tipo principal e sobre o local de estabelecimento dos fundos de tipo de alimentação, se aplicável;
+b) Informação sobre o local de estabelecimento do eventual OIA de tipo principal e sobre o local de estabelecimento dos organismos de tipo de alimentação, se aplicável;
 
 c) Descrição dos tipos de ativos em que o organismo de investimento alternativo pode investir e das técnicas que pode utilizar, com todos os riscos que lhes estejam associados;
 
@@ -71,3 +71,9 @@ a) Quaisquer alterações do nível máximo do efeito de alavancagem a que a ent
 b) O valor total do efeito de alavancagem a que o organismo de investimento alternativo recorreu.
 
 7 - A prestação de informação aos investidores ao abrigo dos n.os 5 e 6 obedece ao disposto no Regulamento Delegado (UE) n.º 231/2013 da Comissão Europeia, de 19 de dezembro de 2012.
+
+8 - A informação a divulgar nos termos dos n.os 1 e 4 anteriores inclui ainda os elementos previstos no artigo 14.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
