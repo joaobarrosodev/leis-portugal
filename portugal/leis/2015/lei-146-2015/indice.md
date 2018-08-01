@@ -92,6 +92,10 @@
 
 [Artigo 38.º — Inspeção de navios de bandeira estrangeira](artigo-0038.md)
 
+[Artigo 38.º-A — Conselhos de empresa europeus](artigo-0038-a.md)
+
+[Artigo 38.º-B — Transmissão da empresa armadora](artigo-0038-b.md)
+
 ## Título IV — Disposições complementares, transitórias e finais
 
 [Artigo 39.º — Cuidados de saúde urgentes](artigo-0039.md)
@@ -117,6 +121,8 @@
 [Artigo 49.º — Norma revogatória](artigo-0049.md)
 
 [Artigo 50.º — Entrada em vigor](artigo-0050.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 5 do artigo 34.º)](anexo-i/anexo.md)
 
