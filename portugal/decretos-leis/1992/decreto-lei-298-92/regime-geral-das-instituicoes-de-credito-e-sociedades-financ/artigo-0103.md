@@ -16,7 +16,7 @@ e) Existência de razões suficientes para suspeitar que, relacionada com a aqui
 
 3 - O Banco de Portugal pode solicitar ao proposto adquirente, por escrito, elementos e informações complementares, bem como realizar as averiguações que considere necessárias, até ao 50.º dia útil do prazo previsto no número seguinte.
 
-4 - Sem prejuízo do disposto nos n.os 5 e 6, o Banco de Portugal informa o proposto adquirente da sua decisão no prazo de 60 dias úteis a contar da data em que tiverem sido comunicadas as informações previstas no n.º 5 do artigo 102.º
+4 - Sem prejuízo do disposto nos n.os 5 e 6, o Banco de Portugal informa o proposto adquirente da sua decisão no prazo de 60 dias úteis a contar da data em que tiverem sido comunicadas as informações previstas no n.º 7 do artigo 102.º
 
 5 - O pedido de elementos ou de informações complementares efetuado pelo Banco de Portugal suspende o prazo de apreciação, entre a data do pedido e a data de receção da resposta do proposto adquirente.
 
@@ -39,6 +39,8 @@ b) Pode divulgar ao público as razões que fundamentam a oposição, por sua in
 10 - Quando não deduza oposição, o Banco de Portugal poderá fixar prazo razoável para a realização da operação projectada, entendendo-se, nos casos em que nada disser, que aquele é de um ano.
 
 11 - Na decisão do Banco de Portugal devem ser indicadas as eventuais observações ou reservas expressas pela autoridade competente no âmbito do processo de cooperação previsto no artigo 103.º-A.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

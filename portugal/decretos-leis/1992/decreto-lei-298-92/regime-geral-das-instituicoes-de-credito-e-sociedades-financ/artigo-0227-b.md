@@ -4,21 +4,23 @@
 
 2 - A decisão judicial que confirme, altere ou revogue a decisão condenatória do Banco de Portugal ou do tribunal de 1.ª instância é obrigatoriamente divulgada nos termos do número anterior.
 
-3 - A divulgação tem lugar em regime de anonimato caso:
+3 - O Banco de Portugal pode divulgar em regime de anonimato, diferir a divulgação ou não divulgar caso:
 
-a) A sanção seja imposta a uma pessoa singular e, na sequência de uma avaliação prévia obrigatória, se demonstre que a publicação de dados pessoais é desproporcionada face à gravidade da infração;
+a) Se demonstre, na sequência de uma avaliação prévia obrigatória, que a divulgação da identidade da pessoa singular ou coletiva condenada é desproporcional face à gravidade da infração em causa;
 
-b) A divulgação ponha em causa a estabilidade dos mercados financeiros ou comprometa uma investigação criminal em curso;
+b) A divulgação possa pôr em causa a estabilidade dos mercados financeiros ou comprometa uma investigação em curso;
 
-c) A publicação possa, tanto quanto seja possível determinar, causar danos desproporcionais face à gravidade da infração aos entes coletivos ou pessoas singulares em causa.
+c) A divulgação possa, tanto quanto seja possível determinar, causar danos concretos ao agente manifestamente desproporcionais face à gravidade da infração em causa.
 
-4 - Caso se preveja que as circunstâncias previstas no número anterior podem cessar num prazo razoável, a publicação da identidade da pessoa singular ou coletiva condenada pode ser adiada durante esse período.
+4 - Caso se preveja que as circunstâncias previstas no número anterior podem cessar num período razoável, a divulgação da identidade da pessoa singular ou coletiva condenada pode ser adiada durante esse período.
 
-5 - As informações divulgadas nos termos dos números anteriores mantêm-se disponíveis no sítio na Internet do Banco de Portugal durante cinco anos, contados a partir do momento em que a decisão condenatória se torne definitiva ou transite em julgado, não podendo ser indexadas a motores de pesquisa da Internet.
+5 - As informações divulgadas nos termos dos números anteriores mantêm-se disponíveis no sítio da Internet do Banco de Portugal durante cinco anos contados, a partir da data que a decisão se torne definitiva ou transite em julgado, salvo se tiver sido aplicada uma sanção acessória com duração superior, caso em que a informação se mantém até ao termo do cumprimento da sanção, não podendo ser indexadas a motores de pesquisa da Internet.
 
 6 - Independentemente do trânsito em julgado, as decisões judiciais relativas ao crime de atividade ilícita de receção de depósitos e outros fundos reembolsáveis são divulgadas pelo Banco de Portugal nos termos dos números anteriores.
 
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) O presente artigo não se aplica aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

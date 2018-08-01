@@ -16,19 +16,21 @@ e) A consultoria para investimento em um ou mais instrumentos financeiros referi
 
 f) A tomada firme e a colocação, com ou sem garantia, de instrumentos financeiros referidos no n.º 3;
 
-g) A gestão de sistemas de negociação multilateral;
+g) A gestão de sistemas de negociação multilateral ou organizado;
 
-2.º Serviços auxiliares: os indicados na secção B do anexo i da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
+2.º Serviços auxiliares: qualquer dos serviços referidos na secção B do anexo I da Diretiva 2014/65/EU, do Parlamento Europeu e do Conselho, de 15 de maio de 2014;
 
-3.º Instrumentos financeiros: qualquer contrato que dê origem, simultaneamente, a um activo financeiro de uma parte e a um passivo financeiro ou instrumento de capital de outra parte, incluindo, no mínimo, os instrumentos referidos na secção C do anexo i da Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril;
+3.º Instrumentos financeiros: qualquer dos instrumentos especificados na secção C do anexo I da Diretiva 2014/65/EU, do Parlamento Europeu e do Conselho, de 15 de maio de 2014;
 
 4.º [Revogado];
 
-5.º Agente vinculado: a pessoa singular ou colectiva que, sob a responsabilidade total e incondicional de uma única empresa de investimento em cujo nome actua, promove serviços de investimento e ou serviços auxiliares junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros e ou presta um aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos financeiros ou serviços;
+5.º Agente vinculado: uma pessoa singular ou coletiva que, sob a responsabilidade total e incondicional de uma única instituição de crédito ou empresa de investimento em cujo nome atua, promove serviços de investimento e/ou serviços auxiliares de serviços de investimento junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros ou presta aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos ou serviços financeiros;
 
 6.º 'Sociedade gestora de fundos de investimento mobiliário', a sociedade cuja atividade habitual consista na gestão de organismos de investimento coletivo;
 
 7.º 'Sociedade gestora de fundos de investimento imobiliário', a sociedade cuja atividade habitual consista na gestão de organismos de investimento imobiliário.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 16/2015 - Diário da República n.º 38/2015, Série I de 2015-02-24](https://diariodarepublica.pt/dr/detalhe/lei/16-2015-66581992), em vigor a partir de 2015-03-26
 

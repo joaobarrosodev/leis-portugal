@@ -4,6 +4,10 @@
 
 2 - O disposto no artigo 29.º-A é aplicável ao estabelecimento das sucursais referidas no número anterior, quando as mesmas se proponham exercer em Portugal alguma atividade de intermediação de instrumentos financeiros.
 
+3 - São, igualmente, aplicáveis, com as necessárias adaptações, as disposições das alíneas b) e d) do artigo 199.º-FA às sucursais de instituições financeiras com sede em país terceiro.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01

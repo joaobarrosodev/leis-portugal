@@ -2,9 +2,9 @@
 
 1 - A autorização da instituição pode ser revogada com os seguintes fundamentos, além de outros legalmente previstos:
 
-a) Se tiver sido obtida por meio de falsas declarações ou outros expedientes ilícitos, independentemente das sanções penais que ao caso couberem;
+a) Se tiver sido obtida por meio de falsas declarações ou outros expedientes ilícitos, independentemente das sanções que ao caso couberem;
 
-b) Se deixar de se verificar algum dos requisitos estabelecidos no artigo 14.º;
+b) Se deixar de se verificar alguma das condições de autorização exigidas para a respetiva constituição;
 
 c) Se a atividade da instituição de crédito não corresponder ao objeto estatutário autorizado;
 
@@ -35,6 +35,8 @@ m) Se a instituição de crédito cometer uma das infrações a que se refere o 
 4 - A revogação da autorização concedida a uma instituição de crédito com sede em Portugal que seja filial de um grupo transfronteiriço ou a uma empresa-mãe de um grupo transfronteiriço é feita em cumprimento do disposto nos artigos 145.º-AI e 145.º-AJ respetivamente.
 
 5 - A revogação da autorização implica dissolução e liquidação da instituição de crédito, salvo se, no caso indicado nas alíneas d) e i) do n.º 1, o Banco de Portugal o dispensar.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

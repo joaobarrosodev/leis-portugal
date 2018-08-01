@@ -34,7 +34,9 @@ b) O direito ao pagamento da componente variável da remuneração sujeita a dif
 
 a) Participou ou foi responsável por uma atuação que resultou em perdas significativas para a instituição de crédito;
 
-b) Deixou de cumprir critérios de adequação e idoneidade.
+b) Deixou de cumprir critérios de adequação e idoneidade;
+
+c) Participou ou foi responsável pela comercialização, junto de investidores não profissionais, de produtos ou instrumentos financeiros.
 
 10 - Para efeitos do disposto no número anterior:
 
@@ -55,5 +57,7 @@ a) Caso a cessação da atividade do colaborador ocorra antes da reforma, os ben
 b) Quando o colaborador atinja a situação de reforma, os benefícios discricionários de pensão de que seja titular e cujo direito à respetivo pagamento já tenha sido adquirido são retidos pela instituição de crédito por um período de cinco anos, findo o qual são entregues ao colaborador.
 
 15 - As regras decorrentes do presente artigo não podem ser afastadas, designadamente através da utilização por parte dos colaboradores de qualquer mecanismo de cobertura de risco tendente a atenuar os efeitos de alinhamento pelo risco inerentes às modalidades de remuneração ou através do pagamento da componente variável da remuneração por intermédio de entidades instrumentais ou outros métodos com efeito equivalente.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

@@ -6,15 +6,19 @@ a) Não é aplicável a alínea b) do n.º 1 do artigo 14.º;
 
 b) O capital das empresas de investimento que adoptem a forma de sociedade anónima deve ser representado por acções nominativas;
 
-c) Não é aplicável o disposto no n.º 3 do artigo 16.º;
+c) A autorização concedida é comunicada à Comissão do Mercado de Valores Mobiliários, que notifica a Autoridade Europeia dos Valores Mobiliários e dos Mercados daquela autorização;
 
-d) O disposto no artigo 18.º é também aplicável quando a empresa a constituir seja filial de uma empresa de investimento autorizada noutro país, ou filial de empresa-mãe de empresa de investimento nestas condições, ou dominada pelas mesmas pessoas singulares ou colectivas que dominem uma empresa de investimento autorizada noutro país;
+d) Não é aplicável a parte final da alínea c) do n.º 1 do artigo 17.º no que respeita à identificação dos vinte maiores acionistas quando não existam participações qualificadas;
 
 e) [Revogada.]
 
-f) O artigo 33.º aplica-se sem prejuízo do disposto em lei especial;
+f) O disposto no artigo 18.º é também aplicável quando a empresa a constituir seja filial de uma empresa de investimento, instituição de crédito ou empresa de seguros autorizada noutro país, ou filial de empresa-mãe de empresa de investimento, instituição de crédito ou empresa de seguros nestas condições, ou dominada pelas mesmas pessoas singulares ou coletivas que dominem uma empresa de investimento, instituição de crédito ou empresa de seguros autorizada noutro país;
 
-g) Por decisão da Comissão Europeia podem ser limitadas as autorizações para a constituição ou aquisição de participações qualificadas em empresas de investimento dominadas por pessoas coletivas ou singulares de países terceiros, ou suspensas as apreciações dos respetivos pedidos de autorização, ainda que já apresentados.
+g) O artigo 33.º aplica-se sem prejuízo do disposto em lei especial;
+
+h) Por decisão da Comissão Europeia podem ser limitadas as autorizações para a constituição ou aquisição de participações qualificadas em empresas de investimento dominadas por pessoas coletivas ou singulares de países terceiros, ou suspensas as apreciações dos respetivos pedidos de autorização, ainda que já apresentados.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

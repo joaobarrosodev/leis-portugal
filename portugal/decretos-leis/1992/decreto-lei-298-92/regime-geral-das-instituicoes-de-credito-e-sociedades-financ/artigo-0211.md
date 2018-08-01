@@ -18,69 +18,73 @@ g) A falsificação da contabilidade e a inexistência de contabilidade organiza
 
 h) A inobservância de relações e limites prudenciais constantes do n.º 2 do artigo 96.º, sem prejuízo do n.º 3 do mesmo artigo, bem como dos artigos 97.º, 101.º, 109.º, 112.º e 113.º, ou de outros determinados em normal geral pelo membro do Governo responsável pela área das finanças ou pelo Banco de Portugal nos termos do artigo 99.º, quando dela resulte ou possa resultar grave prejuízo para o equilíbrio financeiro da entidade em causa;
 
-i) As infracções às normas sobre conflitos de interesse dos artigos 85.º e 86.º;
+i) As infrações às normas sobre conflitos de interesses constantes dos artigos 85.º a 86.º-B;
 
 j) A violação das normas sobre crédito concedido a detentores de participações qualificadas constantes dos n.os 1 a 3 do artigo 109.º;
 
-l) Os actos dolosos de gestão ruinosa, em detrimento de depositantes, investidores e demais credores, praticados pelos membros dos órgãos sociais;
+k) Os actos dolosos de gestão ruinosa, em detrimento de depositantes, investidores e demais credores, praticados pelos membros dos órgãos sociais;
 
-m) A prática, pelos detentores de participações qualificadas, de actos que impeçam ou dificultem, de forma grave, uma gestão sã e prudente da entidade em causa;
+l) A prática, pelos detentores de participações qualificadas, de actos que impeçam ou dificultem, de forma grave, uma gestão sã e prudente da entidade em causa;
 
-n) A desobediência ilegítima a determinações do Banco de Portugal ditadas especificamente, nos termos da lei, para o caso individual considerado, bem como a prática de actos sujeitos por lei a apreciação prévia do Banco de Portugal, quando este tenha manifestado a sua oposição;
+m) A desobediência ilegítima a determinações do Banco de Portugal ditadas especificamente, nos termos da lei, para o caso individual considerado, bem como a prática de actos sujeitos por lei a apreciação prévia do Banco de Portugal, quando este tenha manifestado a sua oposição;
 
-o) A recusa ou obstrução ao exercício da actividade de inspecção do Banco de Portugal;
+n) A recusa ou obstrução ao exercício da actividade de inspecção do Banco de Portugal;
 
-p) A omissão de comunicação devida ao Banco de Portugal, nos termos do n.º 1 do artigo 32.º, bem como a omissão das medidas a que se referem os n.os 3 e 6 do artigo 30.º-C e o n.º 5 do artigo 32.º;
+o) A omissão de comunicação devida ao Banco de Portugal, nos termos do n.º 1 do artigo 32.º, bem como a omissão das medidas a que se referem os n.os 3 e 6 do artigo 30.º-C e o n.º 5 do artigo 32.º;
 
-q) A prestação ao Banco de Portugal de informações falsas, ou de informações incompletas susceptíveis de induzir a conclusões erróneas de efeito idêntico ou semelhante ao que teriam informações falsas sobre o mesmo objecto;
+p) A prestação ao Banco de Portugal de informações falsas, ou de informações incompletas susceptíveis de induzir a conclusões erróneas de efeito idêntico ou semelhante ao que teriam informações falsas sobre o mesmo objecto;
 
-r) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos ou para o Fundo de Resolução;
+q) O incumprimento das obrigações de contribuição para o Fundo de Garantia de Depósitos ou para o Fundo de Resolução;
 
-s) A violação da norma sobre concessão de crédito constante do n.º 1 do artigo 118.º- A;
+r) A violação da norma sobre concessão de crédito constante do n.º 1 do artigo 118.º- A;
 
-t) A violação das normas sobre elaboração, apresentação e revisão dos planos de recuperação e dos planos de recuperação de grupo, bem como a falta de introdução das alterações exigidas pelo Banco de Portugal a esses planos;
+s) A violação das normas sobre elaboração, apresentação e revisão dos planos de recuperação e dos planos de recuperação de grupo, bem como a falta de introdução das alterações exigidas pelo Banco de Portugal a esses planos;
 
-u) O incumprimento dos deveres informativos necessários à elaboração, revisão e atualização dos planos de resolução e dos planos de resolução de grupo constantes dos artigos 116.º-J e 116.º-K;
+t) O incumprimento dos deveres informativos necessários à elaboração, revisão e atualização dos planos de resolução e dos planos de resolução de grupo constantes dos artigos 116.º-J e 116.º-K;
 
-v) O incumprimento do dever de notificação previsto no n.º 1 do artigo 116.º-X, bem como a prestação de apoio financeiro intragrupo em incumprimento do disposto no n.º 7 do mesmo artigo;
+u) O incumprimento do dever de notificação previsto no n.º 1 do artigo 116.º-X, bem como a prestação de apoio financeiro intragrupo em incumprimento do disposto no n.º 7 do mesmo artigo;
 
-w) O incumprimento dos deveres de comunicação previstos no artigo 116.º-Z, bem como do dever de informação previsto no n.º 6 do mesmo artigo;
+v) O incumprimento dos deveres de comunicação previstos no artigo 116.º-Z, bem como do dever de informação previsto no n.º 6 do mesmo artigo;
 
-x) O incumprimento das medidas determinadas pelo Banco de Portugal para efeitos da remoção das deficiências ou dos constrangimentos à execução do plano de recuperação ou da eliminação dos constrangimentos à resolubilidade, nos termos do disposto no n.º 2 do artigo 116.º-G e nos n.os 3 e 4 do artigo 116.º-P;
+w) O incumprimento das medidas determinadas pelo Banco de Portugal para efeitos da remoção das deficiências ou dos constrangimentos à execução do plano de recuperação ou da eliminação dos constrangimentos à resolubilidade, nos termos do disposto no n.º 2 do artigo 116.º-G e nos n.os 3 e 4 do artigo 116.º-P;
 
-y) O incumprimento das medidas de intervenção corretiva previstas nas alíneas a) a d), f) a l) e n) a q) do n.º 1 do artigo 141.º;
+x) O incumprimento das medidas de intervenção corretiva previstas nas alíneas a) a d), f) a l) e n) a q) do n.º 1 do artigo 141.º;
 
-z) A prática ou omissão de actos susceptível de impedir ou dificultar a aplicação de medidas de intervenção correctiva ou de resolução;
+y) A prática ou omissão de actos susceptível de impedir ou dificultar a aplicação de medidas de intervenção correctiva ou de resolução;
 
-aa) A prática ou omissão de ato suscetível de impedir ou dificultar o exercício dos poderes e deveres que incumbem à comissão de fiscalização e ao fiscal único ou aos membros da administração provisória, nos termos previstos, respetivamente, nos artigos 143.º e 145.º-A;
+z) A prática ou omissão de ato suscetível de impedir ou dificultar o exercício dos poderes e deveres que incumbem à comissão de fiscalização e ao fiscal único ou aos membros da administração provisória, nos termos previstos, respetivamente, nos artigos 143.º e 145.º-A;
 
-bb) O incumprimento dos deveres de informação e de colaboração a que estão obrigados, nos termos do disposto no n.º 3 do artigo 141.º, no n.º 10 do artigo 143.º, no n.º 2 do artigo 145.º ou no n.º 4 do artigo 145.º-F, os membros dos órgãos de administração e de fiscalização, o fiscal único, os titulares de cargos de direção de topo, o revisor oficial de contas ou a sociedade de revisores oficiais de contas suspensos ou substituídos;
+aa) O incumprimento dos deveres de informação e de colaboração a que estão obrigados, nos termos do disposto no n.º 3 do artigo 141.º, no n.º 10 do artigo 143.º, no n.º 2 do artigo 145.º ou no n.º 4 do artigo 145.º-F, os membros dos órgãos de administração e de fiscalização, o fiscal único, os titulares de cargos de direção de topo, o revisor oficial de contas ou a sociedade de revisores oficiais de contas suspensos ou substituídos;
 
-cc) A omissão das comunicações devidas às autoridades competentes em matéria de aquisição, alienação e detenção de participações qualificadas previstas nos artigos 102.º, 107.º e 108.º;
+bb) A omissão de comunicações devidas às autoridades competentes em matéria de aquisição, alienação e detenção de participações qualificadas previstas no artigo 102.º, no n.º 3 do artigo 104.º e nos artigos 107.º e 108.º;
 
-dd) A aquisição de participação qualificada apesar da oposição da autoridade competente, em violação do artigo 103.º;
+cc) A aquisição de participação qualificada apesar da oposição da autoridade competente, em violação do artigo 103.º;
 
-ee) A omissão das informações e comunicações devidas às autoridades competentes previstas no n.º 2 do artigo 108.º do presente Regime Geral e nos artigos 99.º e 101.º, no n.º 1 do artigo 394.º, nos n.os 1 e 2 do artigo 415.º e no n.º 1 do artigo 430.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, nos prazos estabelecidos, bem como a sua prestação de forma incompleta ou inexata;
+dd) A omissão das informações e comunicações devidas às autoridades competentes previstas no n.º 2 do artigo 108.º do presente Regime Geral e nos artigos 99.º e 101.º, no n.º 1 do artigo 394.º, nos n.os 1 e 2 do artigo 415.º e no n.º 1 do artigo 430.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, nos prazos estabelecidos, bem como a sua prestação de forma incompleta ou inexata;
 
-ff) A inobservância dos rácios de adequação de fundos próprios previstos nos artigos 92.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+ee) A inobservância dos rácios de adequação de fundos próprios previstos nos artigos 92.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-gg) O incumprimento do plano de conservação de fundos próprios previsto no artigo 138.º-AD ou das medidas impostas pelo Banco de Portugal nos termos do mesmo;
+ff) O incumprimento do plano de conservação de fundos próprios previsto no artigo 138.º-AD ou das medidas impostas pelo Banco de Portugal nos termos do mesmo;
 
-hh) O incumprimento das medidas nacionais adotadas em execução do artigo 458.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+gg) O incumprimento das medidas nacionais adotadas em execução do artigo 458.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-ii) A omissão da implementação de sistemas de governo, em violação do artigo 14.º;
+hh) A omissão de implementação de sistemas de governo e de mecanismos de governação, em violação do artigo 14.º;
 
-jj) A inobservância reiterada do dever de dispor de ativos líquidos adequados, em violação do artigo 412.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+ii) A inobservância reiterada do dever de dispor de ativos líquidos adequados, em violação do artigo 412.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-kk) A inobservância dos limites aos grandes riscos fixados no artigo 395.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+jj) A inobservância dos limites aos grandes riscos fixados no artigo 395.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-ll) A exposição ao risco de crédito de uma posição de titularização, com inobservância das condições estabelecidas no artigo 405.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+kk) A exposição ao risco de crédito de uma posição de titularização, com inobservância das condições estabelecidas no artigo 405.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-mm) A omissão da divulgação de informações ou a divulgação de informações incompletas ou inexatas, em violação dos n.os 1 a 3 do artigo 431.º ou do n.º 1 do artigo 451.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+ll) A omissão da divulgação de informações ou a divulgação de informações incompletas ou inexatas, em violação dos n.os 1 a 3 do artigo 431.º ou do n.º 1 do artigo 451.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-nn) O pagamento a detentores de instrumentos incluídos nos fundos próprios da instituição de crédito, sempre que esses pagamentos sejam proibidos, em violação dos artigos 138.º-AA a 138.º-AC do presente Regime Geral ou dos artigos 28.º, 51.º ou 63.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
+mm) O pagamento a detentores de instrumentos incluídos nos fundos próprios da instituição de crédito, sempre que esses pagamentos sejam proibidos, em violação dos artigos 138.º-AA a 138.º-AC do presente Regime Geral ou dos artigos 28.º, 51.º ou 63.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
-oo) A permissão de que uma ou mais pessoas que incumpram o disposto nos artigos 30.º, 31.º e 33.º se tornem ou continuem a ser membros dos órgãos de administração ou de fiscalização.
+nn) A permissão de que uma ou mais pessoas que incumpram o disposto nos artigos 30.º, 31.º e 33.º se tornem ou continuem a ser membros dos órgãos de administração ou de fiscalização;
+
+oo) O incumprimento dos deveres a observar no âmbito da organização interna constantes do artigo 90.º-A;
+
+pp) O incumprimento dos deveres a observar na conceção e comercialização de produtos e serviços constantes dos artigos 90.º-B e 90.º-C.
 
 2 - No caso de uma pessoa coletiva, o limite máximo da coima abstratamente aplicável é elevado ao montante correspondente a 10 % do total do volume de negócios anual líquido do exercício económico anterior à data da decisão condenatória, incluindo o rendimento bruto constituído por juros e receitas equiparadas, o rendimento proveniente de ações e de outros títulos de rendimento variável ou fixo e comissões recebidas nos termos do artigo 316.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, sempre que este montante seja determinável e superior àquele limite.
 
@@ -89,6 +93,8 @@ oo) A permissão de que uma ou mais pessoas que incumpram o disposto nos artigos
 4 - Caso a pessoa coletiva seja uma filial, o rendimento bruto considerado é o rendimento bruto resultante das contas consolidadas da empresa-mãe no exercício económico anterior.
 
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) As alterações produzidas pela Lei n.º 28/2009 ao presente artigo não se aplicam aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

@@ -78,6 +78,8 @@
 
 [Artigo 19.º — Decisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0019.md)
 
+[Artigo 19.º-A — Cumprimento contínuo das condições de autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0019-a.md)
+
 [Artigo 20.º — Recusa de autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0020.md)
 
 [Artigo 21.º — Caducidade da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0021.md)
@@ -284,6 +286,10 @@
 
 [Artigo 77.º-D — Intervenção do Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-d.md)
 
+[Artigo 77.º-E — Deveres especiais na comercialização ao retalho de produtos e instrumentos financeiros pelas instituições de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-e.md)
+
+[Artigo 77.º-F — Remuneração e avaliação dos colaboradores que intervenham na comercialização ao retalho de produtos e instrumentos financeiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0077-f.md)
+
 ### Capítulo III — Segredo profissional
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
@@ -312,6 +318,10 @@
 
 [Artigo 86.º — Outras operações](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0086.md)
 
+[Artigo 86.º-A — Mecanismos organizacionais e administrativos](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0086-a.md)
+
+[Artigo 86.º-B — Remuneração e avaliação do pessoal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0086-b.md)
+
 ### Capítulo V — Defesa da concorrência
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 1/2008 - Diário da República n.º 2/2008, Série I de 2008-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2008-386799), em vigor a partir de 2008-01-04
@@ -323,6 +333,18 @@
 [Artigo 89.º — Publicidade](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0089.md)
 
 [Artigo 90.º — Intervenção do Banco de Portugal](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0090.md)
+
+### Capítulo VI — Organização interna das instituições de crédito
+
+> Aditado pelo/a Artigo 23.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 90.º-A — Registos e arquivo](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0090-a.md)
+
+[Artigo 90.º-B — Obrigações das instituições de crédito na conceção de depósitos e produtos de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0090-b.md)
+
+[Artigo 90.º-C — Obrigações das instituições de crédito na comercialização de depósitos e produtos de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0090-c.md)
+
+[Artigo 90.º-D — Intervenção do Banco de Portugal em matéria de procedimentos de monitorização e governação de depósitos e produtos de crédito](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0090-d.md)
 
 ## Título VII — Supervisão prudencial
 
@@ -1078,6 +1100,18 @@
 
 [Artigo 199.º-F — Irregularidades quando esteja em causa a prestação de serviços e actividades de investimento](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-f.md)
 
+### Capítulo IV-A — Atividade, em Portugal, de empresas de investimento com sede em países terceiros
+
+> Aditado pelo/a Artigo 16.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 199.º-FA — Sucursais de empresas de investimento com sede em países terceiros](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-fa.md)
+
+[Artigo 199.º-FB — Autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-fb.md)
+
+[Artigo 199.º-FC — Revogação da autorização](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-fc.md)
+
+[Artigo 199.º-FD — Prestação de serviços por exclusiva iniciativa do cliente](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-fd.md)
+
 ### Capítulo V — Cooperação com outras entidades
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
@@ -1093,6 +1127,8 @@
 > Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 357-A/2007 - Diário da República n.º 210/2007, 2º Suplemento, Série I de 2007-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/357-a-2007-241222), em vigor a partir de 2007-11-01
 
 [Artigo 199.º-I — Remissão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-i.md)
+
+[Artigo 199.º-IA — Prestação de serviços de investimento na União Europeia por instituições de crédito através de agente vinculado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-ia.md)
 
 [Artigo 199.º-J — Outras competências das autoridades de supervisão](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0199-j.md)
 
@@ -1122,7 +1158,7 @@
 
 [Artigo 206.º — Graduação da sanção](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0206.md)
 
-[Artigo 207.º — Cumprimento do dever omitido](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0207.md)
+[Artigo 207.º — Injunções e cumprimento do dever violado](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0207.md)
 
 [Artigo 208.º — Concurso de infracções](regime-geral-das-instituicoes-de-credito-e-sociedades-financ/artigo-0208.md)
 

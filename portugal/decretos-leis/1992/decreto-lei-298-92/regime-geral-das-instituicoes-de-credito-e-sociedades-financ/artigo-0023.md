@@ -6,7 +6,7 @@
 
 3 - O Banco de Portugal dá à decisão de revogação a publicidade conveniente e toma as providências necessárias para o imediato encerramento de todos os estabelecimentos da instituição de crédito, o qual se mantêm até ao início de funções dos liquidatários.
 
-4 - (Revogado.)
+4 - [Revogado.]
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

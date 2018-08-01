@@ -12,6 +12,24 @@ c) Supervisionar o processo de divulgação e os deveres de informação ao Banc
 
 d) Acompanhar e controlar a atividade da direção de topo.
 
-3 - Os órgãos de administração e de fiscalização acompanham e avaliam periodicamente a eficácia dos sistemas de governo da instituição de crédito e, no âmbito das respetivas competências, tomam e propõem as medidas adequadas para corrigir quaisquer deficiências detetadas nos mesmos.
+3 - Sem prejuízo das demais competências previstas na lei, compete ainda aos órgãos de administração e fiscalização das instituições de crédito definir, aprovar e controlar os sistemas de governo referentes:
+
+a) À política em matéria de serviços e produtos, em conformidade com o nível de tolerância ao risco da instituição de crédito;
+
+b) À organização da instituição de crédito para efeito da conceção e comercialização de depósitos e produtos de crédito, incluindo as qualificações, a capacidade técnica e os conhecimentos dos seus colaboradores, os recursos e os procedimentos de governação e monitorização, tendo em conta a natureza, a escala e a complexidade das suas atividades; e
+
+c) À política de remuneração das pessoas singulares que, ao serviço da instituição de crédito, têm contacto direto com clientes no âmbito da comercialização de depósitos e produtos de crédito e, bem assim, das pessoas singulares que, direta ou indiretamente, estão envolvidas na gestão ou supervisão dessas pessoas, de modo a encorajar uma conduta empresarial responsável, o tratamento equitativo dos clientes e a evitar conflitos de interesses.
+
+4 - Os órgãos de administração e de fiscalização acompanham e avaliam periodicamente a eficácia dos sistemas de governo da instituição de crédito, a adequação e a execução dos objetivos estratégicos relativos à conceção e à comercialização de depósitos e produtos de crédito, e a eficácia dos procedimentos de governação e monitorização aplicados, devendo ainda, no âmbito das respetivas competências, tomar e propor as medidas adequadas para corrigir as deficiências detetadas.
+
+5 - Cabe, em especial, à direção de topo das instituições de crédito, com o apoio das funções de gestão de riscos e de controlo do cumprimento das obrigações legais e regulamentares (compliance):
+
+a) Acompanhar em permanência a conformidade da atividade desenvolvida no âmbito da conceção e comercialização de depósitos e produtos de crédito com os procedimentos de governação e monitorização estabelecidos;
+
+b) Avaliar periodicamente a adequação dos procedimentos de governação e monitorização de depósitos e produtos de crédito relativamente aos objetivos enunciados no n.º 1 do artigo 90.º-B e no n.º 1 do artigo 90.º-C, propondo ao órgão de administração a alteração dos referidos procedimentos caso se revelem inadequados;
+
+6 - Sem prejuízo do disposto nos números anteriores, os relatórios de controlo de cumprimento dirigidos aos órgãos de administração e de fiscalização devem incluir informação sobre os depósitos e os produtos de crédito criados e comercializados pela instituição de crédito e a respetiva estratégia de comercialização, devendo ser disponibilizados ao Banco de Portugal, mediante solicitação deste.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23

@@ -2,9 +2,11 @@
 
 1 - Salvo o disposto no n.º 2 do artigo 199.º-I e em lei especial, o título vii é aplicável, com as necessárias adaptações, às sociedades financeiras com exceção dos artigos 91.º, 92.º, 116.º-D a 116.º-Z, 117.º a 117.º-B e 122.º a 124.º
 
-2 - As sociedades financeiras previstas nas subalíneas vii) a x) da alínea b) do n.º 1 do artigo 6.º não estão sujeitas ao disposto nos artigos 102.º a 111.º, devendo os adquirentes de participações iguais ou superiores a 10 % do capital social ou dos direitos de voto de sociedade financeira não abrangida pelo título X-A comunicar esse facto ao Banco de Portugal, nos termos previstos no artigo 104.º, podendo nesta situação, o Banco de Portugal exigir a prestação das informações a que se refere o n.º 5 do artigo 102.º e o n.º 3 do artigo 103.º e usar dos poderes previstos no artigo 106.º
+2 - As sociedades financeiras previstas nas subalíneas vii) a x) da alínea b) do n.º 1 do artigo 6.º não estão sujeitas ao disposto nos artigos 102.º a 111.º, devendo os adquirentes de participações iguais ou superiores a 10 % do capital social ou dos direitos de voto de sociedade financeira não abrangida pelo título X-A comunicar esse facto ao Banco de Portugal, nos termos previstos no artigo 104.º, podendo, nesta situação, o Banco de Portugal exigir a prestação das informações a que se refere o n.º 4 do artigo 102.º e o n.º 3 do artigo 103.º e usar dos poderes previstos no artigo 106.º
 
 3 - Quando uma instituição financeira com sede no estrangeiro, que preste serviços ou disponha de escritório de representação em Portugal, exerça no País atividade de intermediação de instrumentos financeiros, a supervisão dessa atividade compete igualmente à Comissão do Mercado de Valores Mobiliários.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

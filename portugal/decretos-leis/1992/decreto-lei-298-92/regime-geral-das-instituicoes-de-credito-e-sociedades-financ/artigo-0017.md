@@ -6,7 +6,7 @@ a) Caracterização do tipo de instituição de crédito a constituir e projeto 
 
 b) Programa de atividades, com indicação do tipo de operações a realizar, implantação geográfica, estrutura orgânica e meios humanos, técnicos e materiais utilizados, bem como contas previsionais para cada um dos primeiros três anos de atividade;
 
-c) Identificação dos acionistas fundadores, com especificação do capital por cada um subscrito;
+c) Identificação dos acionistas, diretos e indiretos, pessoas singulares ou coletivas, que detenham participações qualificadas e os montantes dessas participações, incluindo a identidade do último beneficiário ou beneficiários efetivos, nos termos da definição prevista na alínea h) do n.º 1 do artigo 2.º da Lei n.º 83/2017, de 18 de agosto, ou, caso não existam participações qualificadas, identificação dos vinte maiores acionistas;
 
 d) Exposição fundamentada sobre a adequação da estrutura acionista à estabilidade da instituição de crédito;
 
@@ -24,9 +24,9 @@ b) Processos eficazes de identificação, gestão, controlo e comunicação dos 
 
 c) Mecanismos adequados de controlo interno, incluindo procedimentos administrativos e contabilísticos sólidos e políticas e práticas de remuneração que promovam e sejam coerentes com uma gestão sã e prudente dos riscos.
 
-3 - Os dispositivos, processos, procedimentos, mecanismos, políticas e práticas previstos no número anterior devem ser completos e proporcionais aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, devendo ser tomados em consideração os critérios técnicos previstos nos artigos 115.º-A a 115.º-F, 115.º-H e 115.º-K a 115.º-V.
+3 - Os dispositivos, processos, procedimentos, mecanismos, políticas e práticas previstos no número anterior devem ser completos e proporcionais aos riscos inerentes ao modelo de negócio e à natureza, nível e complexidade das atividades de cada instituição de crédito, devendo ser tomados em consideração os critérios técnicos previstos nos artigos 86.º-A, 86.º-B, 90.º-A a 90.º-C, 115.º-A a 115.º-F, 115.º-H e 115.º-K a 115.º-V.
 
-4 - Devem ainda ser apresentadas as seguintes informações relativas a acionistas fundadores que sejam pessoas coletivas detentoras de participações qualificadas na instituição de crédito a constituir:
+4 - Devem ainda ser apresentadas as seguintes informações relativas a acionistas, diretos ou indiretos, que sejam pessoas coletivas detentoras de participações qualificadas na instituição de crédito a constituir:
 
 a) Contrato de sociedade ou estatutos e relação dos membros do órgão de administração;
 
@@ -39,6 +39,8 @@ d) Relação das sociedades em cujo capital a pessoa coletiva participante deten
 5 - A apresentação de elementos referidos no número anterior poderá ser dispensada quando o Banco de Portugal deles já tenha conhecimento.
 
 6 - O Banco de Portugal poderá solicitar aos requerentes informações complementares e levar a efeito as averiguações que considere necessárias.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 
