@@ -15,3 +15,5 @@
 7 - A emissão e a comercialização de produtos financeiros complexos regem-se por lei especial.
 
 8 - Até à aprovação da lei referida no número anterior, as autoridades responsáveis pela supervisão dos produtos financeiros complexos regulamentam os deveres de informação e transparência a que devem obedecer as mensagens publicitárias e os prospectos informativos respeitantes àqueles instrumentos, bem como o modelo de fiscalização do cumprimento de tais deveres.
+
+> Revogado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
