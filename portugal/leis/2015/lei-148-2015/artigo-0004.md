@@ -1,6 +1,4 @@
-###### Artigo 4.º
-
-Deveres de comunicação de conflitos de interesses e de segredo da Ordem dos Revisores Oficiais de Contas
+###### Artigo 4.º — Deveres de comunicação de conflitos de interesses e de segredo da Ordem dos Revisores Oficiais de Contas
 
 1 - A Ordem dos Revisores Oficiais de Contas comunica à CMVM as situações de potencial conflito de interesses no exercício das suas competências, para efeitos da sua supervisão.
 

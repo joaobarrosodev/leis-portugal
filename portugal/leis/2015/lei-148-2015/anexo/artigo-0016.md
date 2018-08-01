@@ -1,6 +1,4 @@
-###### Artigo 16.º
-
-Registo de auditores e entidades de auditoria autorizadas a exercer a atividade de revisão de contas em país terceiro
+###### Artigo 16.º — Registo de auditores e entidades de auditoria autorizadas a exercer a atividade de revisão de contas em país terceiro
 
 1 - Os auditores e entidades de auditoria de países terceiros que apresentem relatório de auditoria das contas individuais ou consolidadas de uma entidade com sede fora da União Europeia e com valores mobiliários admitidos à negociação num mercado regulamentado em Portugal, devem ser registados na CMVM, sem prejuízo da isenção prevista no n.º 7.
 

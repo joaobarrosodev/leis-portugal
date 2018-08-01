@@ -1,6 +1,4 @@
-###### Artigo 17.º
-
-Instrução do pedido de registo de auditores e entidades de auditoria autorizadas a exercer a atividade de revisão de contas em país terceiro
+###### Artigo 17.º — Instrução do pedido de registo de auditores e entidades de auditoria autorizadas a exercer a atividade de revisão de contas em país terceiro
 
 1 - O pedido de registo junto da CMVM de auditores de países terceiros mencionado no artigo anterior deve ser instruído, nomeadamente com os seguintes elementos atualizados:
 

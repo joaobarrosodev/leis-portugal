@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Fiscalização das entidades de interesse público](artigo-0003.md)
 
-[Artigo 4.º](artigo-0004.md)
+[Artigo 4.º — Deveres de comunicação de conflitos de interesses e de segredo da Ordem dos Revisores Oficiais de Contas](artigo-0004.md)
 
 [Artigo 5.º — Alteração ao Decreto-Lei n.º 5/2015, de 8 de janeiro](artigo-0005.md)
 
@@ -27,6 +27,8 @@
 [Artigo 12.º — Norma revogatória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
@@ -72,9 +74,9 @@
 
 #### Secção IV — Auditores e entidades de auditoria de países terceiros
 
-[Artigo 16.º](anexo/artigo-0016.md)
+[Artigo 16.º — Registo de auditores e entidades de auditoria autorizadas a exercer a atividade de revisão de contas em país terceiro](anexo/artigo-0016.md)
 
-[Artigo 17.º](anexo/artigo-0017.md)
+[Artigo 17.º — Instrução do pedido de registo de auditores e entidades de auditoria autorizadas a exercer a atividade de revisão de contas em país terceiro](anexo/artigo-0017.md)
 
 [Artigo 18.º — Registo de auditores e entidades de auditoria de países terceiros](anexo/artigo-0018.md)
 

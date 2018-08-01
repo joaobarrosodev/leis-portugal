@@ -6,7 +6,7 @@ a) Os emitentes de valores mobiliários admitidos à negociação num mercado re
 
 b) As instituições de crédito;
 
-c) As empresas de investimento;
+c) As empresas de investimento, salvo as sociedades de consultoria para investimento;
 
 d) Os organismos de investimento coletivo sob forma contratual e societária, previstos no regime geral dos organismos de investimento coletivo, aprovado pela Lei n.º 16/2015, de 24 de fevereiro;
 
@@ -25,3 +25,5 @@ j) As sociedades gestoras de participações sociais no sector dos seguros e as 
 k) Os fundos de pensões;
 
 l) As empresas públicas que, durante dois anos consecutivos, apresentem um volume de negócios superior a (euro) 50 000 000, ou um ativo líquido total superior a (euro) 300 000 000.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
