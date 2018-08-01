@@ -30,4 +30,6 @@ l) Assegurar e coordenar o processo de avaliação e quantificação do impacto 
 
 3 - No contexto do acompanhamento da supervisão pós programa de ajustamento macroeconómico a efetuar pela Comissão Europeia, pelo Banco Central Europeu e pelo Fundo Monetário Internacional, compete ainda ao GPEARI servir como entidade técnica de ligação entre o Governo e os representantes destas instituições, centralizando a comunicação e a partilha de informação dos vários ministérios, serviços e organismos envolvidos e promovendo a cooperação e a comunicação entre estes, no âmbito de medidas transversais.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar n.º 7/2018 - Diário da República n.º 134/2018, Série I de 2018-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/7-2018-115692917), em vigor a partir de 2018-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 3/2015 - Diário da República n.º 73/2015, Série I de 2015-04-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/3-2015-66990215), em vigor a partir de 2015-05-01
