@@ -4,8 +4,10 @@
 
 2 - As unidades de participação de organismos de investimento coletivo abertos são emitidas e resgatadas a pedido dos participantes, de acordo com o estipulado nos documentos constitutivos e em regulamento da CMVM.
 
-3 - As unidades de participação de organismos de investimento coletivo fechados não podem ser objeto de resgate, salvo o disposto no n.º 2 do artigo 62.º
+3 - As unidades de participação de organismos de investimento coletivo fechados não podem ser objeto de resgate, salvo disposição legal ou regulamentar em contrário.
 
 4 - Salvo disposição em contrário, os organismos de investimento coletivo sob forma societária de capital fixo observam o regime dos fundos de investimento fechados e os organismos de investimento coletivo sob forma societária de capital variável o dos fundos de investimento abertos.
 
 5 - A tipologia de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários é estabelecida em regulamento da CMVM considerando, designadamente, os ativos e as regras de composição das carteiras.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -6,4 +6,6 @@
 
 3 - Aos organismos de investimento coletivo sob forma societária fica reservada a designação «SICAF» ou «SICAV» ou, no caso dos organismos de investimento imobiliário, «SICAFI» ou «SICAVI», consoante se constituam, respetivamente, com capital fixo ou variável, devendo a mesma integrar a sua denominação.
 
-4 - Nos organismos de investimento alternativo em valores mobiliários e em ativos não financeiros as expressões referidas nos n.os 2 e 3 incluem a designação «alternativo», nos seguintes termos: «fundo de investimento alternativo», «SICAF - investimento alternativo» ou «SICAV - investimento alternativo», «SICAFI - investimento alternativo» ou «SICAVI - investimento alternativo» consoante aplicável.
+4 - Nos OIAVM e OIAnF, as expressões referidas nos n.os 2 e 3 incluem a designação 'alternativo', nos seguintes termos: 'fundo de investimento alternativo', 'SICAF - investimento alternativo' ou 'SICAV - investimento alternativo', consoante aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

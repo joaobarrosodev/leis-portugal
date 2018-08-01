@@ -1,4 +1,4 @@
-###### Artigo 56.º — Função de fiscalização da entidade gestora
+###### Artigo 56.º — Função de fiscalização da entidade gestora de organismo de investimento coletivo sob forma societária heterogerido
 
 1 - A entidade gestora de organismo de investimento coletivo sob forma societária heterogerido assegura o cumprimento dos requisitos previstos no presente Regime Geral que sejam da responsabilidade deste ou de outra entidade agindo em nome do mesmo.
 
@@ -9,3 +9,5 @@
 4 - Se, apesar das diligências tomadas na sequência do pedido referido no número anterior, o incumprimento persistir, o organismo de investimento coletivo deixa de poder ser comercializado, devendo a entidade gestora renunciar ao desempenho das funções de gestão do mesmo.
 
 5 - A CMVM informa as autoridades competentes dos Estados membros de acolhimento da entidade gestora do organismo de investimento coletivo da impossibilidade de comercialização do organismo de investimento em causa.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

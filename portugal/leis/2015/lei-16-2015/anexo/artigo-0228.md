@@ -4,7 +4,7 @@
 
 a) Não facilitar, apoiar ou ordenar qualquer distribuição, redução de capital, amortização de ações ou aquisição de ações próprias pela sociedade; e
 
-b) Na medida em que esteja autorizado a votar em nome do organismo de investimento alternativo nas reuniões do órgão de administração da sociedade, não pode votar a favor de qualquer distribuição, redução de capital, amortização de ações ou aquisição de ações próprias pela sociedade.
+b) Na medida em que esteja autorizada a votar em nome do OIA nas reuniões do órgão de administração da sociedade, não pode votar a favor de qualquer distribuição, redução de capital, amortização de ações ou aquisição de ações próprias pela sociedade.
 
 2 - As obrigações previstas no número anterior incidem sobre:
 
@@ -21,3 +21,5 @@ a) O termo «distribuição» compreende, nomeadamente, o pagamento de dividendo
 b) As disposições relativas à redução do capital não se aplicam a uma redução do capital subscrito que tenha por finalidade compensar perdas sofridas ou incorporar valores numa reserva que não possa ser distribuída, contanto que, em consequência daquela operação, o montante da referida reserva não ultrapasse 10 % do capital subscrito reduzido; e
 
 c) A restrição estabelecida na alínea c) fica sujeita ao disposto no Código das Sociedades Comerciais sobre aquisição de ações próprias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

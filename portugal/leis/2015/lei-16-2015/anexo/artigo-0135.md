@@ -11,3 +11,5 @@
 5 - Sempre que o uso de instrumentos financeiros derivados não gerar uma exposição adicional para os organismos de investimento coletivo, a exposição subjacente não tem de ser incluída no cálculo dos compromissos.
 
 6 - Quando é utilizada a abordagem baseada nos compromissos, os empréstimos de valores mobiliários contraídos em nome do organismo de investimento coletivo não têm de ser incluídos no cálculo da exposição global.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

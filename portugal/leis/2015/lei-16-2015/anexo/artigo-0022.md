@@ -4,13 +4,13 @@
 
 a) O conteúdo dos elementos que instruem o pedido é insuficiente;
 
-b) O organismo de investimento coletivo sob forma societária não demonstra ter capacidade para cumprir os deveres estabelecidos no presente Regime Geral;
+b) O organismo de investimento coletivo sob forma societária autogerido não demonstra ter capacidade para cumprir os deveres estabelecidos no presente Regime Geral;
 
 c) A entidade gestora da União Europeia não está autorizada a gerir organismos de investimento coletivo em valores mobiliários no Estado membro onde tem a sua sede estatutária;
 
 d) Esteja impedida a comercialização das unidades de participação do organismo de investimento coletivo em causa em Portugal, nomeadamente por força de uma disposição dos respetivos documentos constitutivos.
 
-2 - A CMVM recusa igualmente o pedido de autorização de organismo de investimento coletivo sob forma societária caso o efetivo exercício das funções de supervisão seja posto em causa por:
+2 - A CMVM recusa igualmente o pedido de autorização de organismo de investimento coletivo sob forma societária autogerido caso o efetivo exercício das funções de supervisão seja posto em causa por:
 
 a) Relações estreitas existentes entre o mesmo e outras pessoas singulares ou coletivas;
 
@@ -24,4 +24,6 @@ c) Dificuldades relacionadas com a aplicação das referidas disposições legai
 
 5 - A CMVM pode recusar a aquisição de determinados tipos de ativos para o património de um organismo de investimento alternativo, sempre que a proteção dos investidores e do regular funcionamento do mercado o imponha.
 
-6 - Havendo fundamento para a recusa nos termos previstos nos números anteriores, a CMVM, antes de recusar o pedido, notifica os requerentes, dando-lhes o prazo máximo de 10 dias para suprirem a insuficiência, quando apropriado, e para se pronunciarem quanto à apreciação da CMVM.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

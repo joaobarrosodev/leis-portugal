@@ -18,8 +18,16 @@ g) A taxa de supervisão devida à CMVM.
 
 2 - Os custos relativos à mediação e avaliação de imóveis apenas são imputáveis aos organismos de investimento coletivo relativamente a negócios que para este sejam concretizados.
 
-3 - Constituem, nomeadamente, receitas dos organismos de investimento coletivo as resultantes do investimento ou transação dos ativos que os compõem, bem como os rendimentos desses ativos, as comissões de subscrição, resgate e transferência e os benefícios previstos no artigo 92.º
+3 - Podem também constituir encargos do organismo de investimento coletivo os custos de realização de estudos de investimento (research) desde que cumpridas as seguintes condições:
 
-4 - Não obstante o disposto no número anterior, parte ou a totalidade das comissões de subscrição, resgate e transferência podem reverter para a entidade comercializadora, desde que tal esteja previsto nos documentos constitutivos do organismo de investimento coletivo.
+a) Os custos correspondem a serviços efetivamente prestados ao organismo de investimento coletivo; e
 
-5 - As demais regras relativas a receitas e encargos do organismo de investimento coletivo são definidas em regulamento da CMVM.
+b) O relatório e contas anual inclui informação quantitativa sobre os custos de realização de estudos de investimento (research).
+
+4 - Constituem, nomeadamente, receitas dos organismos de investimento coletivo, as resultantes do investimento ou transação dos ativos que os compõem, bem como os rendimentos desses ativos, as comissões de subscrição, resgate e transferência, e os benefícios admitidos ao abrigo do artigo 92.º
+
+5 - Não obstante o disposto no número anterior, parte ou a totalidade das comissões de subscrição, resgate e transferência podem reverter para a entidade comercializadora, desde que tal esteja previsto nos documentos constitutivos do organismo de investimento coletivo.
+
+6 - As demais regras relativas a receitas e encargos do organismo de investimento coletivo são definidas em regulamento da CMVM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

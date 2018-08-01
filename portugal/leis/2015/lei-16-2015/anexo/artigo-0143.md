@@ -2,14 +2,16 @@
 
 1 - A carteira do organismo de investimento coletivo é valorizada ao seu justo valor, de acordo com as regras fixadas nos documentos constitutivos, nos termos definidos em regulamento da CMVM.
 
-2 - O valor das unidades de participação dos organismos de investimento coletivo é calculado e divulgado:
+2 - O valor das unidades de participação dos organismos de investimento coletivo é calculado e divulgado aquando de cada subscrição, resgate, reembolso ou anulação de unidades de participação e pelo menos:
 
 a) Todos os dias úteis para os organismos de investimento coletivo em valores mobiliários, salvo se a CMVM autorizar uma periodicidade até ao limite de um mês, nas condições de subscrição e resgate definidas nos documentos constitutivos;
 
-b) Mensalmente, no mínimo, para os organismos de investimento alternativo em valores mobiliários abertos;
+b) Mensalmente, para os OIAVM abertos;
 
-c) Mensalmente, no mínimo, para os organismos de investimento imobiliário abertos e em todos os dias em que as operações de subscrição sejam permitidas nas condições definidas nos documentos constitutivos;
+c) Mensalmente, para os OII;
 
-d) Mensalmente para os organismos de investimento coletivo fechados, com referência ao último dia do mês anterior, salvo se a CMVM autorizar os organismos de investimento coletivo que não sejam organismos de investimento alternativo em valores mobiliários uma periodicidade inferior, até um limite de seis meses.
+d) Mensalmente para os OIAVM fechados e para os OIAnF, salvo se a CMVM autorizar quanto a estes últimos uma periodicidade inferior, até um limite de seis meses.
 
 3 - O valor das unidades de participação é divulgado em todos os locais e meios de comercialização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

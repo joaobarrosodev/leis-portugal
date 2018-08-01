@@ -1,10 +1,10 @@
 ###### Artigo 84.º — Registo das operações
 
-1 - A entidade gestora deve adotar, para cada operação do organismo de investimento coletivo, um registo imediato das informações adequadas para permitir a reconstituição da ordem ou da decisão de investimento e da operação executada.
+1 - As entidades gestoras de OICVM adotam, para cada operação do OICVM, um registo imediato das informações adequadas para permitir a reconstituição da ordem ou da decisão de investimento e da operação executada.
 
 2 - Quando se trate de operações sobre instrumentos financeiros, o registo referido no número anterior deve incluir os seguintes dados:
 
-a) O nome ou outra denominação do organismo de investimento coletivo e da pessoa que atua em nome do organismo de investimento coletivo;
+a) O nome ou outra denominação do OICVM e da pessoa que atua em nome OICVM;
 
 b) Os detalhes necessários para identificar o instrumento em questão;
 
@@ -22,6 +22,10 @@ h) Quando aplicável, os motivos da revogação de uma ordem;
 
 i) Em relação a operações executadas, a identificação da contraparte e da estrutura de negociação.
 
-3 - Entende-se por estrutura de negociação o referido no n.º 2 do artigo 331.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+3 - Entende-se por estrutura de negociação as formas organizadas de negociação previstas no artigo 198.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, ou um criador de mercado ou outro prestador de liquidez ou uma entidade que desempenhe num país terceiro funções semelhantes às desempenhadas por qualquer das entidades referidas.
 
-4 - São objeto de registo especial organizado pela entidade gestora, nos termos previstos em regulamento da CMVM, as operações sobre instrumentos financeiros admitidos à negociação em mercado regulamentado realizadas fora de mercado regulamentado e de sistema de negociação multilateral.
+4 - (Revogado.)
+
+5 - As entidades gestoras de OIA observam, nesta matéria, o disposto no artigo 64.º do Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

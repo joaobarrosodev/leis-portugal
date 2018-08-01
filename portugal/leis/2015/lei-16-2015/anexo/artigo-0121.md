@@ -28,7 +28,7 @@ f) Elaborar e manter atualizada a relação cronológica de todas as operações
 
 g) Elaborar mensalmente o inventário discriminado dos ativos e dos passivos do organismo de investimento coletivo;
 
-h) Fiscalizar e garantir perante os participantes o cumprimento da legislação aplicável e dos documentos constitutivos do organismo de investimento coletivo, designadamente no que se refere:
+h) Fiscalizar e garantir perante os participantes o cumprimento da legislação aplicável e dos documentos constitutivos do organismo de investimento coletivo no que se refere:
 
 i) À política de investimentos, nomeadamente no que toca à aplicação de rendimentos;
 
@@ -38,7 +38,7 @@ iii) Ao cálculo do valor, à emissão, ao resgate, reembolso, alienação e ext
 
 iv) À matéria de conflito de interesses;
 
-i) Enviar anualmente à CMVM um relatório sobre a fiscalização desenvolvida, nos termos a definir em regulamento da CMVM e informar imediatamente a CMVM de incumprimentos detetados que possam prejudicar os participantes;
+i) Informar imediatamente a CMVM de incumprimentos detetados que possam prejudicar os participantes;
 
 j) Informar imediatamente a entidade responsável pela gestão da alteração dos membros do seu órgão de administração, devendo aquela entidade notificar imediatamente a CMVM sobre a referida alteração.
 
@@ -47,5 +47,7 @@ j) Informar imediatamente a entidade responsável pela gestão da alteração do
 a) Da receção de todos os pagamentos efetuados pelos participantes ou em nome destes no momento da subscrição de unidades de participação;
 
 b) Do correto registo de qualquer numerário do organismo de investimento coletivo em contas abertas em nome do organismo de investimento coletivo ou da entidade responsável pela gestão que age em nome deste, num banco central, numa instituição de crédito da União Europeia ou num banco autorizado num país terceiro ou noutra entidade da mesma natureza no mercado relevante onde são exigidas contas em numerário, desde que essa entidade esteja sujeita a regulamentação e supervisão prudenciais eficazes que tenham o mesmo efeito que a legislação da União e sejam efetivamente aplicadas, nos termos dos n.os 5 a 7 do artigo 306.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

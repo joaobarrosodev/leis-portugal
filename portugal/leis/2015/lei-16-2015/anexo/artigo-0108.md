@@ -15,3 +15,5 @@ c) A entidade gestora não cumpriu o disposto nos n.os 2 e 3 do artigo anterior 
 4 - Para efeitos do disposto no n.º 1 e no número anterior é aplicável, com as necessárias adaptações, o procedimento previsto nos n.os 2 a 8 do artigo anterior.
 
 5 - Caso a CMVM discorde da avaliação feita sobre a escolha do Estado membro de referência nos termos do artigo anterior ou do presente, pode submeter a questão à Autoridade Europeia dos Valores Mobiliários e dos Mercados, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

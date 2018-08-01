@@ -13,3 +13,5 @@ c) Requisitos de fundos próprios aplicáveis às sociedades gestoras.
 3 - A gestão referida no número anterior inclui os atos previstos no artigo 66.º e é remunerada nos termos do artigo 67.º
 
 4 - Os organismos de investimento alternativo sob forma societária autogeridos estão ainda sujeitos ao disposto nas secções VI e VIII do capítulo I do título II, devendo as referências a «sociedade gestora» ou a «entidade gestora» aí previstas ser entendidas, para este efeito, como «organismo de investimento alternativo sob forma societária autogerido».
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

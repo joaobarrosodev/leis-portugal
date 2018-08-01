@@ -29,3 +29,5 @@ h) A entidade gestora de país terceiro dispuser de capital inicial mínimo de (
 4 - Caso uma autoridade competente recuse um pedido de troca de informações formulado ao abrigo dos mecanismos previstos na alínea d) do n.º 1, a CMVM pode submeter a questão à Autoridade Europeia dos Valores Mobiliários, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010, do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
 
 5 - É correspondentemente aplicável o disposto no artigo 247.º caso o Banco de Portugal e a CMVM tenham motivos claros e demonstráveis para discordar da autorização de uma entidade gestora de país terceiro por parte das autoridades competentes do seu Estado membro de referência.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

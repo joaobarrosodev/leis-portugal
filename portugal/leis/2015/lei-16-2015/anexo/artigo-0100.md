@@ -22,6 +22,8 @@ i) A identificação e o local onde está estabelecido o representante legal da 
 
 j) As informações a que se refere o n.º 1 do artigo 70.º, podendo limitar-se aos organismos de investimento alternativo da União Europeia que a entidade gestora de país terceiro tenciona gerir e aos organismos de investimento alternativo que a entidade gestora de país terceiro gere e tenciona comercializar na União Europeia com um passaporte.
 
-2 - Ao procedimento de autorização é aplicável o disposto no n.º 6 do artigo 20.º e no n.º 2 do artigo 70.º
+2 - Ao procedimento de autorização é aplicável o disposto no n.º 7 do artigo 20.º e no n.º 2 do artigo 70.º
 
 3 - Caso a CMVM discorde da autorização concedida pelas autoridades competentes do Estado membro de referência da entidade gestora de país terceiro, pode submeter a questão à Autoridade Europeia dos Valores Mobiliários e dos Mercados, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

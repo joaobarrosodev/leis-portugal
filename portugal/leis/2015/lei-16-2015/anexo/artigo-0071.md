@@ -22,6 +22,8 @@ a) Deter fundos próprios suplementares suficientes para cobrir eventuais riscos
 
 b) Celebrar um seguro de responsabilidade civil profissional suficiente que cubra a responsabilidade por atos de negligência profissional e que seja adequado aos riscos cobertos.
 
-8 - Os fundos próprios, incluindo eventuais fundos próprios suplementares referidos na alínea a) do número anterior, devem ser investidos em ativos líquidos e não devem incluir posições especulativas.
+8 - Os fundos próprios mínimos e suplementares previstos nos números anteriores devem ser investidos em ativos líquidos e não devem incluir posições especulativas.
 
 9 - As sociedades gestoras que exerçam as atividades referidas na alínea a) do n.º 2 do artigo 68.º e na alínea b) do artigo 69.º ficam ainda sujeitas, no que se refere à sua atividade, ao regime de supervisão prudencial aplicável às empresas de investimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

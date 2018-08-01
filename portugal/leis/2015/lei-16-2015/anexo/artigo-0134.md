@@ -15,3 +15,5 @@ b) Considerando o risco de mercado da carteira do organismo de investimento cole
 5 - Sempre que um organismo de investimento coletivo utilizar técnicas e instrumentos para aumentar a alavancagem ou a exposição ao risco de mercado, incluindo acordos de recompra ou concessão de empréstimo de valores mobiliários, estas transações devem ser consideradas no cálculo da exposição global do organismo de investimento coletivo.
 
 6 - A entidade responsável pela gestão calcula a exposição global a instrumentos financeiros derivados na periodicidade prevista para a divulgação do valor das respetivas unidades de participação.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

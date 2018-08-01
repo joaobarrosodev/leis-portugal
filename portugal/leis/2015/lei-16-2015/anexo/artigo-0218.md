@@ -10,7 +10,7 @@ b) Um máximo de 25 % do respetivo valor líquido global em imóveis e unidades 
 
 3 - Os documentos constitutivos do organismo de investimento alternativo em valores mobiliários e do organismo de investimento em ativos não financeiros concretizam, em particular:
 
-a) Os limites de investimento, assegurando a diversificação de carteira em consonância com o princípio de repartição de riscos previsto na alínea aa) do n.º 1 do artigo 2.º, em função do valor líquido global do organismo de investimento alternativo em valores mobiliários ou do organismo de investimento em ativos não financeiros:
+a) Os limites de investimento em função do valor líquido global do OIAVM ou do OIAnF:
 
 i) Por ativo ou entidade;
 
@@ -29,3 +29,5 @@ b) Os limites máximos de endividamento.
 6 - A entidade responsável pela gestão não pode, relativamente ao conjunto de organismos de investimento em ativos não financeiros que gere, adquirir mais de 25 % das unidades de participação de um organismo de investimento imobiliário ou das ações de uma sociedade imobiliária.
 
 7 - O investimento por organismo de investimento em ativos não financeiros em unidades de participação de organismos de investimento imobiliário fechados depende de estes apresentarem uma duração igual ou inferior à do organismo de investimento em ativos não financeiros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

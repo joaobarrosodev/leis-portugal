@@ -1,6 +1,6 @@
 ###### Artigo 97.º — Regime aplicável
 
-1 - Uma entidade gestora de país terceiro que pretenda obter a autorização prévia a que se referem os n.os 1 e 2 do artigo anterior deve cumprir todas as disposições do presente Regime Geral relativas à comercialização transfronteiriça, na União Europeia, de organismos de investimento alternativo da União Europeia por entidades gestoras da União Europeia.
+1 - Uma entidade gestora de país terceiro que pretenda obter a autorização prévia a que se referem os n.os 1 e 2 do artigo anterior deve cumprir todas as disposições do presente Regime Geral com exceção das relativas à comercialização transfronteiriça, na União Europeia, de OIA da União Europeia por entidades gestoras da União Europeia.
 
 2 - Caso esse cumprimento seja incompatível com o cumprimento da legislação a que está sujeita a entidade gestora de país terceiro ou o organismo de investimento alternativo de país terceiro comercializado na União Europeia, a entidade gestora de país terceiro não é obrigada a cumprir o disposto no presente Regime Geral se puder provar que:
 
@@ -9,3 +9,5 @@ a) É impossível compatibilizar o cumprimento do presente Regime Geral com o cu
 b) A entidade gestora de país terceiro ou o organismo de investimento alternativo de país terceiro estão sujeitos a legislação que prevê uma norma equivalente com o mesmo objetivo regulamentar, que oferece o mesmo nível de proteção aos investidores do organismo de investimento alternativo de país terceiro; e
 
 c) A entidade gestora de país terceiro ou o organismo de investimento alternativo de país terceiro cumprem a norma equivalente referida na alínea anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

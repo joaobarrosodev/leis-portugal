@@ -11,3 +11,9 @@ c) Dois meses, no caso de organismos de investimento em ativos não financeiros;
 d) Um ano, no caso de organismos de investimento imobiliário.
 
 2 - A CMVM pode prorrogar os prazos previstos no número anterior, a requerimento devidamente fundamentado da entidade responsável pela gestão.
+
+3 - A decisão da CMVM é notificada no prazo de 20 dias a contar da receção do pedido completamente instruído e torna-se eficaz na data de notificação de decisão de deferimento.
+
+4 - Na ausência de decisão da CMVM na data do termo do prazo estabelecido no número anterior, a autorização considera-se concedida.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

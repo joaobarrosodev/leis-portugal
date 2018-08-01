@@ -13,3 +13,5 @@ c) Avaliar a eficácia da política adotada nos termos da alínea a) e, em parti
 3 - As entidades gestoras devem avaliar a política referida na alínea a) do número anterior anualmente e sempre que ocorra qualquer alteração relevante suscetível de afetar a capacidade da entidade gestora para continuar a obter os melhores resultados possíveis para os organismos de investimento coletivo que gere.
 
 4 - As entidades gestoras devem ser capazes de demonstrar que transmitiram ordens para execução por conta dos organismos de investimento coletivo que gerem em conformidade com a política referida na alínea a) do n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -9,3 +9,5 @@ a) A Autoridade Europeia dos Valores Mobiliários e dos Mercados desse facto;
 b) As autoridades competentes dos Estados membros caso a entidade gestora de país terceiro pretenda comercializar unidades de participação de organismos de investimento alternativo por si geridos nesses Estados membros.
 
 3 - Caso a CMVM discorde da avaliação feita sobre a aplicação do regime da Diretiva n.º 2011/61/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, transposto no presente artigo pelas autoridades competentes do Estado membro de referência da entidade gestora de país terceiro, pode submeter a questão à Autoridade Europeia dos Valores Mobiliários e dos Mercados, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

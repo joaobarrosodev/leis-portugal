@@ -9,3 +9,5 @@ b) Por avaliador externo, que deverá ser uma pessoa singular ou coletiva indepe
 2 - Tratando-se de imóveis que integrem o património de organismos de investimento coletivo, a avaliação é realizada por dois avaliadores externos, designados «peritos avaliadores de imóveis».
 
 3 - Caso a função de avaliação dos ativos não seja desempenhada por um avaliador externo, a CMVM pode exigir que os procedimentos de avaliação sejam verificados por um auditor registado na CMVM, se adequado, ou por outro avaliador externo, nos termos previstos em regulamento da CMVM.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

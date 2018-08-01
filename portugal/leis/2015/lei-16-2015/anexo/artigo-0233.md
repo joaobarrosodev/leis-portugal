@@ -17,3 +17,5 @@ c) Informação relativa às alterações subsequentes aos elementos constantes 
 a) São produzidos em português ou em língua de uso corrente na esfera financeira internacional; e
 
 b) Podem ser transmitidos por via eletrónica.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

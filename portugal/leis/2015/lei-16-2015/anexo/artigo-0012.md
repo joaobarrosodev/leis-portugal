@@ -10,10 +10,12 @@
 
 5 - O valor das unidades de participação do compartimento patrimonial autónomo determina-se, em cada momento, pela divisão do valor líquido global do compartimento patrimonial autónomo pelo número de unidades de participação desse compartimento patrimonial autónomo em circulação.
 
-6 - O organismo de investimento coletivo com compartimentos patrimoniais autónomos tem um único prospeto, ainda que as políticas de investimento destes sejam necessariamente distintas entre si, que, além de outras exigências previstas no presente Regime Jurídico, estabelece uma segregação de conteúdos adequada que permita estabelecer a correspondência unívoca entre cada compartimento patrimonial autónomo e a informação que a ele respeita, bem como os critérios para repartição de responsabilidades comuns a mais do que um subfundo.
+6 - O organismo de investimento coletivo com compartimentos patrimoniais autónomos tem um único prospeto, ainda que as políticas de investimento destes sejam necessariamente distintas entre si, que, além de outras exigências previstas no presente Regime Geral, estabelece uma segregação de conteúdos adequada que permita estabelecer a correspondência unívoca entre cada compartimento patrimonial autónomo e a informação que a ele respeita, bem como os critérios para repartição de responsabilidades comuns a mais do que um compartimento patrimonial autónomo.
 
-7 - A cada compartimento patrimonial autónomo é aplicável o regime jurídico estabelecido para o respetivo organismo de investimento coletivo, incluindo o regime das unidades de participação e os requisitos relativos ao valor líquido global.
+7 - A cada compartimento patrimonial autónomo é aplicável o regime jurídico estabelecido para o respetivo organismo de investimento coletivo, incluindo o regime das unidades de participação e os requisitos relativos ao valor líquido global de acordo com o disposto no n.º 5 do artigo 16.º
 
 8 - Os documentos constitutivos do organismo de investimento coletivo definem as condições aplicáveis à transferência de unidades de participação entre compartimentos patrimoniais autónomos.
 
 9 - São mantidas contas autónomas para cada um dos compartimentos patrimoniais autónomos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

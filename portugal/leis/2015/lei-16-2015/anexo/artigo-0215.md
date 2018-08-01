@@ -4,11 +4,11 @@
 
 2 - Além dos ativos em geral elegíveis para integrar o património dos organismos de investimento imobiliário, são ainda elegíveis para integrar o património de organismos especiais de investimento imobiliário os prédios mistos ou rústicos, simples direitos de exploração sobre imóveis e instrumentos financeiros derivados para qualquer finalidade.
 
-3 - Aos organismos especiais de investimento imobiliário são aplicáveis, além dos demais limites definidos nos documentos constitutivos, o limite ao investimento previsto na alínea a) do n.º 1 do artigo 211.º e ainda:
+3 - Aos organismos especiais de investimento imobiliário são aplicáveis, além dos demais limites definidos nos documentos constitutivos, os seguintes:
 
-a) O limite previsto na alínea d) do n.º 1 do artigo 211.º, salvo tratando-se de organismo que preveja investir 50 % ou mais do seu ativo total em unidades de participação de organismos de investimento imobiliário;
+a) O limite ao investimento previsto na alínea d) do n.º 1 do artigo 211.º caso o organismo seja aberto, salvo tratando-se de organismo que preveja investir 50 % ou mais do seu ativo total em unidades de participação de OII;
 
-b) O limite ao endividamento previsto na alínea h) do n.º 1 do artigo 211.º ou na alínea d) do n.º 1 do artigo 212.º, consoante o organismo seja aberto ou fechado, respetivamente.
+b) O limite ao endividamento previsto na alínea h) do n.º 1 do artigo 211.º ou na alínea d) do n.º 1 do artigo 212.º, caso o organismo seja aberto ou fechado de subscrição pública, respetivamente.
 
 4 - Na ausência da definição dos limites na política de investimento, aplicam-se os limites estabelecidos para os organismos de investimento imobiliários, consoante a sua espécie e natureza.
 
@@ -19,3 +19,5 @@ a) Mais de 20 % do ativo total do organismo de investimento no mesmo município 
 b) Mais de 30 % do ativo total do organismo de investimento em municípios, ou circunscrições territoriais equivalentes contíguos.
 
 6 - Os limites previstos no número anterior são de 50 %, caso os organismos especiais de investimento imobiliário tenham subscrito um seguro que cubra o respetivo património.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -1,6 +1,6 @@
 ###### Artigo 87.º-A — Comunicação interna de factos, provas e informações
 
-1 - As entidades gestoras adotam meios e procedimentos específicos, independentes e autónomos para que os seus funcionários ou colaboradores comuniquem factos, provas ou informações relativas a infrações ou irregularidades previstas no presente regime geral, e organizam o tratamento e a conservação dos elementos recebidos.
+1 - As entidades gestoras adotam meios e procedimentos específicos, independentes e autónomos para que os seus funcionários ou colaboradores comuniquem a nível interno factos, provas ou informações relativas a infrações ou irregularidades previstas no presente Regime Geral, e organizam o tratamento e a conservação dos elementos recebidos.
 
 2 - As comunicações efetuadas podem ser identificadas ou anónimas e os factos, provas ou informações podem dizer respeito a infrações já consumadas, que estejam a ser executadas ou que, à luz dos elementos disponíveis, se possa prever com probabilidade que venham a ser praticadas.
 
@@ -25,5 +25,7 @@ e) A descrição das medidas internas adotadas ou as razões por que não foram 
 7 - As comunicações de factos, provas, informações ou denúncias efetuadas ao abrigo dos números anteriores não podem, por si só, servir de fundamento à instauração, pelas entidades gestoras ou pelas pessoas ou entidades denunciadas, de qualquer procedimento disciplinar, civil ou criminal relativamente ao autor das mesmas, exceto se forem falsas e tiverem sido apresentadas de má-fé.
 
 8 - A CMVM pode regulamentar o disposto no presente artigo, designadamente quanto aos tipos de canais específicos a adotar, aos procedimentos a seguir, às formas de apresentação das comunicações ou denúncias e aos mecanismos de confidencialidade, segurança e conservação da informação, e ao envio à CMVM de informação sobre as comunicações ou denúncias recebidas e o respetivo processamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29

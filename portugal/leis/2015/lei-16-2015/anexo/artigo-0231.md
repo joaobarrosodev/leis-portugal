@@ -6,7 +6,7 @@
 
 a) A atividade das entidades não cumpra ou venha a não cumprir o disposto no presente Regime Geral;
 
-b) Tratando-se de organismo de investimento alternativo de tipo alimentação, o organismo de investimento de tipo principal não seja um organismo de investimento alternativo da União Europeia gerido por uma entidade gestora da União Europeia.
+b) Tratando-se de OIA de tipo alimentação, o organismo de investimento de tipo principal não seja um OIA da União Europeia gerido por uma sociedade gestora prevista no n.º 1 do artigo 65.º ou por uma entidade gestora da União Europeia.
 
 3 - As entidades podem iniciar a comercialização das unidades de participação a partir da data da notificação, prevista no n.º 1, de decisão que indique tal possibilidade.
 
@@ -15,3 +15,5 @@ b) Tratando-se de organismo de investimento alternativo de tipo alimentação, o
 a) As autoridades competentes dos Estados membros de origem dos organismos de investimento alternativo; e
 
 b) A Autoridade Europeia dos Valores Mobiliários e dos Mercados, no caso de organismos de investimento alternativo geridos por entidade gestora de país terceiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

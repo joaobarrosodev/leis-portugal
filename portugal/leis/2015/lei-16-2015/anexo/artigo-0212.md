@@ -1,6 +1,6 @@
 ###### Artigo 212.º — Património dos organismos de investimento imobiliário fechados de subscrição pública
 
-1 - Aos organismos de investimento imobiliários fechados objeto de oferta pública de subscrição é aplicável o disposto no artigo anterior, com as seguintes adaptações:
+1 - Sem prejuízo das regras gerais previstas na divisão I da presente subsecção, aos OII fechados objeto de oferta pública de subscrição é aplicável o disposto no artigo anterior, com as seguintes adaptações:
 
 a) O desenvolvimento de projetos de construção não pode representar, no seu conjunto, mais de 50 % do ativo total do organismo de investimento imobiliário, salvo se tais projetos se destinarem à reabilitação de imóveis, caso em que tal limite é de 60 %;
 
@@ -11,3 +11,5 @@ c) O valor dos imóveis arrendados, ou objeto de outras formas de exploração o
 d) O endividamento não pode representar mais de 33 % do ativo total do organismo de investimento imobiliário.
 
 2 - Em caso de aumento de capital do organismo de investimento imobiliário, os limites definidos na alínea a) do n.º 1 do artigo anterior aplicam-se a partir de um ano a contar da data do referido aumento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

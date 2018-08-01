@@ -18,7 +18,7 @@ c) Alteração dos titulares da maioria do capital social da entidade responsáv
 
 d) Relações de domínio ou de grupo referentes à entidade responsável pela gestão;
 
-e) Inclusão de novas entidades comercializadoras;
+e) (Revogada.)
 
 f) Redução dos montantes globais cobrados a título de comissões de gestão, depósito, subscrição, resgate e transferência ou fixação de outras condições mais favoráveis;
 
@@ -26,22 +26,28 @@ g) Atualização de dados quantitativos;
 
 h) Adaptações a alterações legislativas ou regulamentares;
 
-i) Meras correções formais que não se enquadrem em disposição legal específica.
+i) Atualizações relativas a modificações ocorridas no organismo de investimento coletivo sujeitas a comunicação à CMVM, nomeadamente as previstas nos artigos 42.º e 62.º;
 
-4 - São comunicadas previamente à CMVM, podendo esta deduzir oposição no prazo de 15 dias a contar desta comunicação, e tornam-se eficazes após o decurso deste prazo ou após a data de notificação da decisão expressa de não oposição as alterações:
+j) Meras correções formais que não se enquadrem em disposição legal específica.
 
-a) Aos documentos constitutivos não abrangidas pelos números anteriores nem pelos n.os 5 e 6 do artigo 51.º e artigos 77.º e 125.º;
+4 - As seguintes alterações são comunicadas previamente à CMVM, podendo esta deduzir oposição no prazo de 15 dias a contar desta comunicação, tornando-se eficazes após o decurso deste prazo ou após a data de notificação da decisão expressa de não oposição:
 
-b) Aos contratos referidos na alínea b) do n.º 1 do artigo 20.º, bem como os projetos de contratos com novas entidades e as alterações a estes;
+a) As alterações aos documentos constitutivos não abrangidas pelos números anteriores, nem pelos n.os 5 e 6 do artigo 51.º e artigos 77.º e 125.º;
 
-c) Aos elementos referidos na alínea f) do n.º 1 e proémio e alínea g) do n.º 2 do artigo 20.º
+b) As alterações, a cessação e a celebração de novos contratos com as entidades referidas nas alíneas b) e c) do n.º 1 do artigo 20.º;
+
+c) As alterações aos elementos referidos na alínea f) do n.º 1, nas alíneas a) e f) do n.º 2 do artigo 20.º e na alínea a) do n.º 3 do artigo 20.º
 
 5 - A entidade responsável pela gestão informa ainda a CMVM de qualquer alteração dos elementos e informações apresentados para efeitos de instrução do pedido de autorização.
 
-6 - Salvo tratando-se de organismos de investimento coletivo sob forma societária autogeridos, as alterações aos elementos e informações apresentados com o pedido de autorização de:
+6 - Salvo tratando-se de organismos de investimento coletivo sob forma societária autogeridos, as alterações aos documentos constitutivos e a outros elementos e informações apresentados com o pedido de autorização de:
 
-a) Organismos de investimento alternativo dirigidos exclusivamente a investidores qualificados ficam apenas sujeitas a comunicação subsequente à CMVM;
+a) OIA dirigidos exclusivamente a investidores profissionais ficam apenas sujeitas a comunicação subsequente à CMVM;
 
-b) Organismos de investimento alternativo de subscrição particular são comunicadas à CMVM tornando-se eficazes na data de receção da comunicação.
+b) OIA de subscrição particular são comunicadas à CMVM tornando-se eficazes na data de receção da comunicação.
 
-7 - A comunicação de qualquer alteração deve ser instruída com toda a documentação a ela respeitante.
+7 - As alterações aos documentos constitutivos são divulgadas mediante publicação da sua versão atualizada na data da comunicação à CMVM, logo após o decurso do prazo de oposição, ou na data de notificação da decisão expressa de não oposição, consoante o caso, sendo a entidade gestora responsável pelos prejuízos sofridos pelos participantes ou investidores em resultado do incumprimento deste dever de publicação.
+
+8 - A comunicação de qualquer alteração deve ser instruída com toda a documentação a ela respeitante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -15,3 +15,5 @@
 7 - Os mecanismos e procedimentos de avaliação das exposições dos organismos de investimento coletivo relativamente a instrumentos financeiros derivados transacionados fora de mercado regulamentado e de sistema de negociação multilateral devem ser adequadamente documentados.
 
 8 - Os mecanismos e procedimentos de avaliação devem ser adequados e proporcionados à natureza e à complexidade dos instrumentos financeiros derivados transacionados fora de mercado regulamentado e de sistema de negociação multilateral em causa.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -1,6 +1,6 @@
 ###### Artigo 258.º — Responsabilidade pelas contraordenações
 
-1 - Pela prática das contraordenações previstas no presente regime podem ser responsabilizadas pessoas singulares, pessoas coletivas, independentemente da regularidade da sua constituição, sociedades e associações sem personalidade jurídica.
+1 - Pela prática das contraordenações previstas no presente Regime Geral podem ser responsabilizadas pessoas singulares, pessoas coletivas, independentemente da regularidade da sua constituição, sociedades e associações sem personalidade jurídica.
 
 2 - As pessoas coletivas e as entidades que lhes são equiparadas no número anterior são responsáveis pelas contraordenações previstas no presente regime quando os factos tiverem sido praticados, no exercício das respetivas funções ou em seu nome ou por sua conta, pelos membros dos seus órgãos sociais, mandatários, representantes ou trabalhadores.
 
@@ -13,3 +13,5 @@
 6 - Não obsta à responsabilidade individual dos agentes a circunstância de o tipo legal da infração exigir determinados elementos pessoais e estes só se verificarem na pessoa coletiva, na entidade equiparada ou num dos agentes envolvidos, nem a circunstância de, sendo exigido que o agente pratique o facto no seu interesse, ter o agente atuado no interesse de outrem.
 
 7 - A invalidade ou ineficácia do ato que serve de fundamento à atuação do agente em nome de outrem não impede a aplicação do disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

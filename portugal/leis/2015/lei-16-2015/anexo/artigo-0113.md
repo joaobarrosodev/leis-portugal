@@ -13,3 +13,5 @@ b) Tratando-se de entidade gestora de país terceiro, requer as informações ne
 4 - Antes de revogar a autorização ou de cancelar o registo da entidade gestora de um organismo de investimento coletivo em valores mobiliários autorizado noutro Estado membro, o Banco de Portugal e a CMVM, consoante as competências em causa, consultam as autoridades competentes dos Estados membros de origem do organismo de investimento coletivo em valores mobiliários.
 
 5 - A CMVM, após informação prévia ao Banco de Portugal, notifica, de imediato, as autoridades competentes do Estado membro de origem do organismo de investimento coletivo em valores mobiliários de quaisquer problemas detetados a nível da entidade gestora, que possam afetar em termos materiais a capacidade desta para desempenhar corretamente as suas funções respeitantes ao organismo de investimento coletivo em valores mobiliários, ou do não cumprimento de qualquer dos requisitos estabelecidos no capítulo I do título II.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

@@ -16,8 +16,10 @@ a) Assenta num valor de mercado atualizado fiável do instrumento ou, se esse va
 
 b) A sua verificação é realizada por:
 
-i) Um terceiro considerado adequado, independente da contraparte do instrumento financeiro derivado negociado fora de mercado regulamentado e de sistema de negociação multilateral e com uma frequência apropriada; ou
+i) Um terceiro considerado adequado, independente da contraparte do instrumento financeiro derivado negociado no mercado de balcão e com uma frequência apropriada; ou
 
 ii) Um serviço da entidade responsável pela gestão independente do departamento responsável pela gestão dos ativos, devidamente equipado para o efeito.
 
 4 - A referência a instrumentos financeiros líquidos exclui os instrumentos financeiros derivados sobre mercadorias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

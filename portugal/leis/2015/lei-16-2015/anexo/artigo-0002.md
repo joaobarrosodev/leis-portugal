@@ -112,19 +112,19 @@ z) «Investidor qualificado», a entidade como tal qualificada nos termos previs
 
 aa) «Organismos de investimento coletivo», as instituições, dotadas ou não de personalidade jurídica, que têm como fim o investimento coletivo de capitais obtidos junto de investidores, cujo funcionamento se encontra sujeito a um princípio de repartição de riscos e à prossecução do exclusivo interesse dos participantes, subdividindo-se em:
 
-i) «Organismos de investimento coletivo em valores mobiliários», que são organismos abertos:
+i) 'Organismos de investimento coletivo em valores mobiliários' (OICVM), que são organismos abertos:
 
 1.º) Cujo objeto exclusivo é o investimento coletivo de capitais de investidores não exclusivamente qualificados em valores mobiliários ou outros ativos financeiros líquidos referidos na subsecção I da secção I do capítulo II do título III e que cumpram os limites previstos na subsecção II da mesma secção; e
 
 2.º) Cujas unidades de participação são, a pedido dos seus titulares, readquiridas ou resgatadas, direta ou indiretamente, a cargo destes organismos, equiparando-se a estas reaquisições ou resgates o facto de um organismo de investimento coletivo em valores mobiliários agir de modo a que o valor das suas unidades de participação em mercado regulamentado não se afaste significativamente do seu valor patrimonial líquido; e
 
-ii) «Organismos de investimento alternativo», que são os demais, designadamente os previstos na alínea a) do n.º 2 do artigo anterior e ainda:
+ii) 'Organismos de investimento alternativo' (OIA), que são os demais, designadamente os previstos na alínea a) do n.º 2 do artigo anterior e ainda:
 
-1.º) Os organismos abertos ou fechados, cujo objeto é o investimento coletivo em valores mobiliários ou outros ativos financeiros, designados «organismos de investimento alternativo em valores mobiliários»;
+1.º) Os organismos abertos ou fechados, cujo objeto é o investimento coletivo em valores mobiliários ou outros ativos financeiros, designados organismos de investimento alternativo em valores mobiliários (OIAVM);
 
-2.º) Os organismos abertos ou fechados, cujo objeto é o investimento em ativos imobiliários, designados «organismos de investimento imobiliário»;
+2.º) Os organismos abertos ou fechados, cujo objeto é o investimento em ativos imobiliários, designados organismos de investimento imobiliário (OII);
 
-3.º) Outros organismos fechados cujo objeto inclua o investimento em ativos não financeiros que sejam bens duradouros e tenham valor determinável, designados «organismos de investimento em ativos não financeiros»;
+3.º) Outros organismos fechados cujo objeto inclua o investimento em ativos não financeiros que sejam bens duradouros e tenham valor determinável, designados organismos de investimento em ativos não financeiros (OIAnF);
 
 bb) «Organismos de investimento coletivo da União Europeia»:
 
@@ -144,7 +144,7 @@ iii) Tenham por qualquer outra forma uma exposição de pelo menos 85 % dos seus
 
 ee) «Organismos de investimento coletivo de tipo principal», os organismos no qual outro organismo de investimento coletivo investe ou no qual detém uma exposição nos termos da alínea anterior;
 
-ff) «Participação qualificada», a participação referida na alínea u) do artigo 2.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro;
+ff) 'Participação qualificada', a participação assim definida no artigo 2.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro;
 
 gg) «Relação de grupo», a relação entre sociedades coligadas entre si nos termos em que o Código das Sociedades Comerciais caracteriza este tipo de relação, independentemente de as respetivas sedes se situarem em Portugal ou no estrangeiro;
 
@@ -168,6 +168,18 @@ mm) «Suporte duradouro», qualquer instrumento que permita ao investidor armaze
 
 nn) «Valor líquido global do organismo de investimento coletivo ou de compartimento patrimonial autónomo deste», o montante correspondente ao valor total dos respetivos ativos menos o valor total dos seus passivos.
 
+oo) 'Direção de topo', as pessoas singulares que desempenhem funções executivas ou que dirijam efetivamente a atividade da entidade responsável pela gestão;
+
+pp) 'Pessoa relevante':
+
+i) Titulares do órgão de administração e as pessoas que dirigem efetivamente a atividade da entidade responsável pela gestão;
+
+ii) Colaboradores da entidade responsável pela gestão e quaisquer outras pessoas singulares cujos serviços são disponibilizados e controlados pela entidade responsável pela gestão, que estejam envolvidos na prestação, pela entidade responsável pela gestão, da atividade de gestão de organismos de investimento coletivo;
+
+iii) Pessoas singulares de entidades subcontratadas, que estejam diretamente envolvidas na prestação de serviços à entidade responsável pela gestão, com vista à prestação por esta entidade da atividade de gestão de organismos de investimento coletivo;
+
 2 - Todos os estabelecimentos criados em Portugal por uma entidade gestora da União Europeia são considerados uma única sucursal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 124/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2015-69736205), em vigor a partir de 2015-07-08

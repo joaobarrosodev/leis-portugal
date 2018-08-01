@@ -18,6 +18,8 @@ e) Elementos necessários à constituição do organismo de investimento coletiv
 
 4 - No caso de fusões transfronteiriças:
 
-a) Sem prejuízo do disposto no artigo 35.º, as informações referidas no n.º 1 são redigidas em português ou, caso a autoridade competente de outro Estado membro envolvido não aprove essa língua, em inglês ou noutra língua aceite pela CMVM;
+a) Sem prejuízo do disposto no artigo 35.º, os elementos referidos no n.º 1 são redigidos em português e, caso a autoridade competente de outro Estado membro envolvido não aprove essa língua, em inglês ou noutra língua aceite pela CMVM e pela referida autoridade competente de outro Estado membro;
 
 b) Logo que o processo esteja completo, a CMVM envia cópias das informações referidas no n.º 1 às autoridades competentes do Estado membro de origem do organismo incorporante.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

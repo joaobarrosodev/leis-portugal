@@ -13,3 +13,5 @@ c) Informação relativa às alterações subsequentes aos elementos constantes 
 3 - À comercialização referida no n.º 1 e ao processo de notificação tendente a essa comercialização é ainda aplicável o disposto nos n.os 2 a 4 do artigo 233.º
 
 4 - Caso uma autoridade competente que tenha remetido o processo de notificação previsto no n.º 1 recuse um pedido da CMVM de troca de informações nos termos das normas técnicas de regulamentação aprovadas pela Comissão Europeia que especifiquem os procedimentos de coordenação e de troca de informações entre autoridades competentes, a CMVM pode igualmente submeter a questão à Autoridade Europeia dos Valores Mobiliários e dos Mercados para os efeitos previstos no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

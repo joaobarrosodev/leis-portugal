@@ -6,7 +6,7 @@ a) 10 % do seu valor líquido global em valores mobiliários e instrumentos do m
 
 b) 20 % do seu valor líquido global em depósitos constituídos junto de uma mesma entidade.
 
-2 - A exposição do organismo de investimento coletivo em valores mobiliários ao risco de contraparte numa transação de instrumentos derivados fora de mercado regulamentado e de sistema de negociação multilateral não pode ser superior a:
+2 - A exposição do OICVM ao risco de contraparte numa transação de instrumentos derivados no mercado de balcão não pode ser superior a:
 
 a) 10 % do seu valor líquido global quando a contraparte for uma instituição de crédito sedeada num Estado membro ou, caso esteja sedeada num país terceiro, estar sujeita a normas prudenciais que a CMVM considere equivalentes às previstas na legislação da União Europeia;
 
@@ -14,15 +14,15 @@ b) 5 % do seu valor líquido global, nos outros casos.
 
 3 - O conjunto dos valores mobiliários e instrumentos do mercado monetário que, por emitente, representem mais de 5 % do valor líquido global do organismo de investimento coletivo não pode ultrapassar 40 % deste valor.
 
-4 - O limite referido no número anterior não é aplicável a depósitos e a transações sobre instrumentos financeiros derivados realizadas fora de mercado regulamentado e de sistema de negociação multilateral quando a contraparte for uma entidade sujeita a supervisão prudencial.
+4 - O limite referido no número anterior não é aplicável a depósitos e a transações sobre instrumentos financeiros derivados realizadas no mercado de balcão quando a contraparte for uma entidade sujeita a supervisão prudencial.
 
 5 - O limite referido na alínea a) do n.º 1 é elevado para 35 % no caso de valores mobiliários e instrumentos do mercado monetário emitidos ou garantidos por um Estado membro, pelas suas autoridades locais ou regionais, por um terceiro Estado ou por instituições internacionais de caráter público a que pertençam um ou mais Estados membros.
 
-6 - Os limites referidos na alínea a) do n.º 1 e no n.º 3 são, respetivamente, elevados para 25 % e 80 %, no caso de obrigações, nomeadamente hipotecárias, emitidas por uma instituição de crédito com sede num Estado membro.
+6 - Os limites referidos na alínea a) do n.º 1 e no n.º 3 são, respetivamente, elevados para 25 % e 80 %, no caso de obrigações garantidas por ativos que, durante todo o seu período de validade, possam cobrir direitos relacionados com as mesmas e que, no caso de falência do emitente, sejam utilizados prioritariamente para reembolsar o capital e pagar os juros vencidos, nomeadamente obrigações hipotecárias, emitidas por uma instituição de crédito com sede num Estado membro.
 
-7 - Das condições de emissão das obrigações referidas no número anterior tem de resultar, nomeadamente, que o valor por elas representado está garantido por ativos que cubram integralmente, até ao vencimento das obrigações, os compromissos daí decorrentes e que sejam afetos por privilégio ao reembolso do capital e ao pagamento dos juros devidos em caso de incumprimento do emitente.
+7 - (Revogado.)
 
-8 - Sem prejuízo do disposto nos n.os 5 e 6, um organismo de investimento coletivo em valores mobiliários não pode acumular um valor superior a 20 % do seu valor líquido global em valores mobiliários, instrumentos do mercado monetário, depósitos e exposição a instrumentos financeiros derivados negociados fora de mercado regulamentado e sistema de negociação multilateral junto da mesma entidade.
+8 - Sem prejuízo do disposto nos n.os 5 e 6, um OICVM não pode acumular um valor superior a 20 % do seu valor líquido global em valores mobiliários, instrumentos do mercado monetário, depósitos e exposição a instrumentos financeiros derivados negociados no mercado de balcão junto da mesma entidade.
 
 9 - Os valores mobiliários e instrumentos do mercado monetário referidos nos n.os 5 e 6 não são considerados para aplicação do limite de 40 % estabelecido no n.º 3.
 
@@ -38,4 +38,10 @@ b) 5 % do seu valor líquido global, nos outros casos.
 
 15 - A CMVM envia à Autoridade Europeia dos Valores Mobiliários e dos Mercados e à Comissão Europeia uma lista das categorias de obrigações referidas no n.º 6, bem como das categorias de emitentes que, nos termos da lei e das disposições relativas à supervisão, estão autorizados a emitir obrigações que satisfaçam os critérios estabelecidos no presente artigo, juntamente com uma nota que especifique o estatuto das garantias prestadas.
 
-16 - No caso de investimento em instrumentos financeiros derivados baseados num índice, os valores que o integram não contam para efeitos dos limites referidos no presente artigo.
+16 - Para efeitos do disposto no número anterior, os emitentes comunicam ao Banco de Portugal os elementos e as informações que se revelem necessários, nos termos e condições a regulamentar pelo Banco de Portugal.
+
+17 - O Banco de Portugal transmite à CMVM as informações relevantes que tenha recebido ao abrigo do número anterior.
+
+18 - No caso de investimento em instrumentos financeiros derivados baseados num índice, os valores que o integram não contam para efeitos dos limites referidos no presente artigo e no n.º 1 do artigo 148.º desde que, quanto a este, o índice cumpra os requisitos previstos no n.º 3 do artigo 178.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

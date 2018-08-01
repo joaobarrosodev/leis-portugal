@@ -10,6 +10,8 @@
 
 5 - No âmbito do processo de liquidação, a alienação de instrumentos financeiros não admitidos à negociação em mercado regulamentado não pode ser efetuada com base em avaliação efetuada há mais de 15 dias úteis.
 
-6 - Os encargos relativos à liquidação dos organismos de investimento coletivo apenas podem ser imputados aos participantes no caso previsto na alínea c) do n.º 1 do artigo 42.º e desde que previsto nos respetivos documentos constitutivos.
+6 - (Revogado).
 
 7 - No caso de não ser possível ao liquidatário proceder ao pagamento do produto da liquidação a algum dos participantes dentro do prazo definido para a conclusão da liquidação, adota os procedimentos necessários para salvaguardar esse direito, nomeadamente através de consignação em depósito dos montantes devidos, devendo esse facto ser comunicado de imediato à CMVM.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

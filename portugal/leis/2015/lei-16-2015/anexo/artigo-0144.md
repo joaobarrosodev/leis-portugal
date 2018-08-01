@@ -10,7 +10,7 @@ c) Sempre que ocorram circunstâncias suscetíveis de induzir alterações signi
 
 d) Previamente a qualquer aumento ou redução de capital, com uma antecedência não superior a seis meses, relativamente à data de realização do aumento ou redução;
 
-e) Previamente à fusão e cisão de organismos de investimento imobiliário, caso a última avaliação dos imóveis que integrem os respetivos patrimónios tenha sido realizada há mais de seis meses relativamente à data de produção de efeitos da fusão;
+e) Previamente à fusão e cisão de OII, caso a última avaliação dos imóveis que integrem os respetivos patrimónios tenha sido realizada há mais de seis meses relativamente à data de produção de efeitos da operação;
 
 f) Previamente à liquidação em espécie de organismos de investimento coletivo, com uma antecedência não superior a seis meses, relativamente à data de realização da liquidação.
 
@@ -41,3 +41,5 @@ b) As condições de divulgação dos relatórios de avaliação, bem como do se
 c) O montante significativo de obras de melhoramento, ampliação e requalificação de imóveis; e
 
 d) Regras específicas de valorização para os projetos de construção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

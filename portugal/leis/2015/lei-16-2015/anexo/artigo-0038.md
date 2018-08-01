@@ -6,4 +6,6 @@
 
 3 - Sem prejuízo do disposto no número anterior, as operações de subscrição e resgate das unidades de participação dos organismos de investimento coletivo em valores mobiliários envolvidos na fusão podem ser suspensas por um período de tempo não superior ao maior dos prazos máximos para efeito do pagamento dos pedidos de resgate previstos para esses organismos de investimento coletivo em valores mobiliários, imediatamente anterior à data da fusão.
 
-4 - Para efeitos das condições de resgate aplicáveis aos participantes, a data de subscrição das unidades de participação a considerar é a data em que foram subscritas as unidades de participação dos organismos de investimento coletivo em valores mobiliários incorporados.
+4 - Para efeitos das condições aplicáveis aos pedidos de resgate apresentados após a fusão, a data de subscrição das unidades de participação a considerar é a data em que foram subscritas as unidades de participação dos OICVM incorporados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

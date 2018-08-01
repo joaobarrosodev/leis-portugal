@@ -4,7 +4,7 @@
 
 a) Valores mobiliários e instrumentos de mercado monetário:
 
-i) Admitidos à negociação ou negociados em mercado regulamentado de Estado membro, na aceção dos artigos 199.º e 209.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, ou em outro mercado regulamentado de um Estado membro com funcionamento regular, reconhecido e aberto ao público;
+i) Admitidos à negociação ou negociados em mercado regulamentado de Estado membro, na aceção do artigo 199.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, ou em outro mercado regulamentado de um Estado membro com funcionamento regular, reconhecido e aberto ao público;
 
 ii) Admitidos à negociação ou negociados num outro mercado regulamentado de país terceiro, com funcionamento regular, reconhecido e aberto ao público, desde que a escolha desse mercado seja autorizada pela CMVM ou esteja prevista nos documentos constitutivos;
 
@@ -24,7 +24,7 @@ v) Tais organismos de investimento coletivo em valores mobiliários ou outros or
 
 d) Depósitos bancários à ordem ou a prazo não superior a 12 meses e que sejam suscetíveis de mobilização antecipada, junto de instituições de crédito com sede em Estado membro ou num país terceiro, desde que, neste caso, sujeitas a normas prudenciais equivalentes às que constam do direito da União Europeia;
 
-e) Instrumentos financeiros derivados negociados nos mercados regulamentados referidos na alínea a), ou instrumentos financeiros derivados transacionados fora de mercado regulamentado e de sistema de negociação multilateral, desde que:
+e) Instrumentos financeiros derivados negociados nos mercados regulamentados referidos na alínea a), ou instrumentos financeiros derivados transacionados no mercado de balcão, desde que:
 
 i) Os ativos subjacentes sejam abrangidos pelo presente número, instrumentos financeiros que possuam pelo menos uma característica desses ativos, ou sejam índices financeiros, taxas de juro, de câmbio ou divisas nos quais o organismo de investimento coletivo em valores mobiliários possa efetuar as suas aplicações, nos termos dos documentos constitutivos;
 
@@ -54,7 +54,7 @@ ii) Atualização das informações referidas na subalínea anterior numa base p
 
 iii) Disponibilidade de estatísticas fiáveis sobre a emissão ou o programa de emissão ou outros dados que permitam uma avaliação adequada dos riscos de crédito relacionados com o investimento nesses instrumentos;
 
-d) Emitidos por outras entidades, reconhecidas pela CMVM, desde que o investimento nesses valores confira aos investidores uma proteção equivalente à referida nas alíneas a) a c) e o emitente:
+d) Emitidos por sociedades comerciais ou por outras categorias de entidades reconhecidas em regulamento da CMVM, desde que o investimento nesses valores confira aos investidores uma proteção equivalente à referida nas alíneas a) a c) e o emitente:
 
 i) Seja uma entidade com capital e reservas de montante mínimo de (euro) 10 000 000 que apresente e publique as suas contas anuais em conformidade com a Diretiva n.º 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013;
 
@@ -95,3 +95,5 @@ d) Disponibilidade de estatísticas fiáveis sobre a emissão ou os programas de
 8 - Não podem ser adquiridos para os organismos de investimento coletivo em valores mobiliários metais preciosos nem certificados representativos destes.
 
 9 - Os organismos de investimento coletivo sob forma societária podem adquirir os bens móveis e imóveis indispensáveis ao exercício direto da sua atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

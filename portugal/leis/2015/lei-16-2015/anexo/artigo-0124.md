@@ -40,4 +40,6 @@ b) A entidade responsável pela gestão tenha encarregado o depositário de subc
 
 5 - Para efeitos do presente artigo, não é considerada subcontratação de funções de guarda a prestação de serviços de liquidação por sistemas de liquidação de valores mobiliários ou de serviços equiparados no caso de prestação por entidades de países terceiros.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

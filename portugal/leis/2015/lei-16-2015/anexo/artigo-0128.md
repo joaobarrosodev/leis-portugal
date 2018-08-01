@@ -1,18 +1,18 @@
 ###### Artigo 128.º — Conteúdo do contrato
 
-1 - O contrato referido no n.º 1 do artigo anterior inclui, nomeadamente, a respetiva remuneração e os seguintes elementos relativos aos serviços prestados:
+1 - O contrato referido no n.º 1 do artigo anterior inclui a remuneração do depositário e ainda o conteúdo mínimo definido:
 
-a) Procedimentos relativos a cada tipo de ativos do organismo de investimento coletivo confiados ao depositário, incluindo os relacionados com a sua guarda;
+a) No artigo 2.º do Regulamento Delegado (UE) n.º 2016/438, da Comissão, de 17 de dezembro de 2015, quando respeite a OICVM;
 
-b) Procedimentos relativos à alteração dos documentos constitutivos, distinguindo as situações em que o depositário deve ser informado e as que exigem o seu acordo prévio;
+b) No artigo 83.º do Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012, quando respeite a OIA;
 
-c) Meios e procedimentos relativos à transmissão à entidade responsável pela gestão das informações relevantes ao desempenho das suas funções, incluindo os relacionados com o exercício de todos os direitos associados a instrumentos financeiros, bem como dos meios e procedimentos que permitam à entidade responsável pela gestão aceder atempadamente à informação sobre as contas do organismo de investimento coletivo;
+c) (Revogada.);
 
-d) Meios e procedimentos relativos ao acesso a toda a informação relevante de que o depositário necessita para o cumprimento das suas obrigações;
+d) (Revogada.);
 
-e) Procedimentos que permitam inquirir acerca do comportamento da entidade responsável pela gestão e avaliar a qualidade da informação transmitida, nomeadamente através de visitas presenciais;
+e) (Revogada.);
 
-f) Procedimentos que permitam à entidade responsável pela gestão analisar o desempenho do depositário relativamente às suas obrigações contratuais.
+f) (Revogada.);
 
 2 - (Revogado).
 
@@ -45,5 +45,7 @@ b) As condições em que o contrato pode ser alterado ou cessado;
 c) Em caso de substituição de depositário, o procedimento pelo qual o anterior depositário transmite ao novo depositário as informações relevantes;
 
 d) Nos casos em que as partes aceitam utilizar meios eletrónicos para a transmissão de parte ou da totalidade das informações que trocam entre si, a forma como é mantido o registo dessas informações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29

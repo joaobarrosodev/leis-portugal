@@ -20,13 +20,13 @@ h) Os membros dos órgãos sociais de qualquer das entidades referidas nas alín
 
 i) O pessoal e demais colaboradores de qualquer das entidades referidas nas alíneas a) a f);
 
-j) Os diferentes organismos de investimento coletivo por si geridos.
+j) Os diferentes organismos de investimento coletivo por si geridos ou organismos de investimento coletivo geridos por entidades referidas nas alíneas anteriores.
 
 2 - A entidade responsável pela gestão pode, por conta dos organismos de investimento coletivo que gere, adquirir ou alienar instrumentos financeiros às entidades referidas no número anterior quando:
 
 a) A transação seja realizada em mercado regulamentado ou em sistema de negociação multilateral e a contraparte seja desconhecida; ou
 
-b) Obtida a prévia autorização da CMVM, se verifique uma das seguintes condições:
+b) Se verifique uma das seguintes condições:
 
 i) O preço da transação, considerando os custos da mesma, seja mais favorável que o preço formado em mercado regulamentado ou sistema de negociação multilateral ou, caso este não exista, que as ofertas firmes de entidades que não se encontrem em relação de domínio ou de grupo com a entidade responsável pela gestão, desde que daí resulte uma inequívoca e comprovada vantagem para o organismo de investimento coletivo;
 
@@ -50,28 +50,44 @@ v) Consideradas as especificidades da operação e do seu contexto haja uma ineq
 
 a) Constituir como garantes ou contrapartes do organismo de investimento coletivo de capital garantido entidades que se encontrem nas situações previstas no n.º 1, desde que demonstre perante a CMVM que a gestão do organismo de investimento coletivo é conduzida de modo autónomo em relação à eventual necessidade de acionamento das garantias, no estrito cumprimento da política de investimento e no interesse dos participantes;
 
-b) Adquirir, alienar, arrendar ou contratar outra forma de exploração onerosa de imóveis às entidades referidas no n.º 1, obtida a prévia autorização da CMVM, mediante requerimento da entidade responsável pela gestão demonstrando as vantagens da operação e acompanhado dos seguintes elementos:
+b) Adquirir ou alienar imóveis às entidades referidas no n.º 1, desde que se verifiquem cumulativamente os seguintes requisitos:
 
-i) Relatórios dos peritos avaliadores de imóveis;
+i) A fixação do preço da operação resulte da informação constante dos relatórios de avaliação dos imóveis abrangidos pela operação, nos termos previstos no artigo 144.º do presente Regime Geral;
 
-ii) Caso aplicável, informação relativa à comparação dos valores propostos com os praticados no mesmo imóvel, relativamente a outros arrendatários, ou em imóveis adjacentes que possam servir de base comparativa;
+ii) O preço da operação:
 
-iii) Projeto de contrato a celebrar.
+1.º) Seja igual ou superior ao maior dos valores determinados pelos peritos avaliadores de imóveis, no caso de alienação do imóvel pelo organismo de investimento coletivo;
 
-5 - Os valores determinados pelos peritos avaliadores referidos no número anterior servem de referência ao preço da transação proposta, não podendo este preço ser superior, no caso de aquisição do imóvel pelo organismo de investimento coletivo, ao menor dos valores determinados pelos peritos, nem inferior, no caso da alienação do imóvel pelo organismo, ao maior dos valores determinados pelos peritos.
+2.º) Seja igual ou inferior ao menor dos valores determinados pelos peritos avaliadores de imóveis, no caso de aquisição do imóvel pelo organismo de investimento coletivo;
 
-6 - A entidade responsável pela gestão tem o dever de conhecer as relações previstas neste artigo.
+3.º) Corresponda à média dos valores determinados pelos peritos avaliadores de imóveis, no caso de operações entre dois organismos de investimento coletivo;
 
-7 - A decisão é notificada no prazo, contado da data da receção do pedido ou das informações complementares que a CMVM considere necessárias, de:
+c) Arrendar ou contratar outra forma de exploração onerosa de imóveis às entidades referidas no n.º 1, desde que se verifiquem cumulativamente os seguintes requisitos:
 
-a) 10 dias, no que respeita às transações previstas na alínea b) do n.º 2;
+i) A fixação do valor da renda resulte de informação escrita prestada por pelo menos dois peritos avaliadores de imóveis, com uma antecedência não superior a seis meses, que indique expressamente os valores de renda de mercado aplicáveis ao imóvel objeto da operação;
 
-b) 30 dias, no que respeita às transações previstas no n.º 4.
+ii) O valor da renda seja igual ou superior ao maior dos valores indicados pelos peritos avaliadores de imóveis mencionados na subalínea anterior.
 
-8 - Na ausência de notificação no prazo referido no número anterior considera-se indeferido o pedido.
+5 - As operações referidas na alínea b) do n.º 2 e nas alíneas b) e c) do n.º 4 são objeto de comunicação à CMVM nos cinco dias subsequentes à sua realização, acompanhada de uma declaração fundamentada do órgão de administração da entidade responsável pela gestão que:
 
-9 - Não se aplica a exigência de autorização prevista na alínea b) do n.º 2 e no n.º 4 aos organismos de investimento alternativo de subscrição particular ou dirigidos exclusivamente a investidores qualificados, desde que exista acordo em assembleia de participantes de:
+a) Ateste o cumprimento dos requisitos aplicáveis à operação, em especial dos previstos nas subalíneas i) a v) da alínea b) do n.º 2, na subalínea ii) da alínea b) do n.º 4 e na subalínea ii) da alínea c) do n.º 4, consoante aplicável; e
 
-a) 75 % dos votos correspondentes às unidades de participação; e
+b) Demonstre as vantagens da operação para os participantes;
 
-b) Da maioria dos votos correspondentes às unidades de participação dos participantes que não se encontrem numa das relações previstas no n.º 1.
+c) Mencione expressamente os valores indicados pelos peritos avaliadores de imóveis que serviram de referência para fixação do preço da operação ou da renda, nas situações previstas nas alíneas b) e c) do n.º 4.
+
+7 - (Revogado.)
+
+8 - (Revogado.)
+
+9 - A realização das operações previstas na alínea b) do n.º 2 e nas alíneas b) e c) do n.º 4 que envolvam exclusivamente OIA de subscrição particular ou dirigidos exclusivamente a investidores profissionais não carece de comunicação à CMVM, e está apenas sujeita:
+
+a) Ao acordo de todos os participantes, previamente à realização de cada operação, no caso de OIA dirigidos exclusivamente a investidores profissionais que não sejam de tipo fechado; ou
+
+b) À aprovação em assembleia de participantes, no caso de OIA de subscrição particular ou de OIA dirigidos exclusivamente a investidores profissionais que sejam de tipo fechado, desde que a deliberação tenha sido tomada:
+
+i) Por 75 % dos votos emitidos; e
+
+ii) Pela maioria dos votos emitidos correspondentes às unidades de participação dos participantes que não se encontrem numa das relações previstas no n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

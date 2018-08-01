@@ -10,7 +10,7 @@ b) Tratando-se de organismo de investimento coletivo sob forma societária, da e
 
 3 - A aprovação dos documentos constitutivos rege-se pelo disposto nos n.os 5 e 7 do artigo 118.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
 
-4 - O organismo de investimento coletivo considera-se constituído na data:
+4 - Concedida a autorização referida no n.º 1, o organismo de investimento coletivo considera-se constituído na data:
 
 a) Do registo comercial do respetivo contrato de sociedade, tratando-se de organismo de investimento coletivo sob forma societária; ou
 
@@ -23,3 +23,5 @@ ii) Do conjunto de subscrições efetuadas no período inicial de subscrição, 
 5 - A liquidação financeira das subscrições relativas a fundo de investimento fechado ocorre até ao dia útil seguinte ao termo do período de subscrição.
 
 6 - A data referida no n.º 4 é comunicada imediatamente à CMVM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

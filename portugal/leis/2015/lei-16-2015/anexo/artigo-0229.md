@@ -1,7 +1,9 @@
 ###### Artigo 229.º — Informação aos investidores
 
-1 - As entidades gestoras da União Europeia e de país terceiro que comercializem em Portugal unidades de participação de organismos de investimento alternativo não estabelecidos em Portugal exclusivamente junto de investidores qualificados divulgam em território nacional as informações e documentos que devam ser divulgados relativamente aos organismos de investimento alternativo estabelecidos em Portugal em que exista obtenção de capitais exclusivamente junto de investidores qualificados.
+1 - As entidades gestoras da União Europeia e de país terceiro que comercializem em Portugal unidades de participação de OIA não estabelecidos em Portugal exclusivamente junto de investidores profissionais disponibilizam aos investidores em território nacional o relatório e contas anual e o documento com as informações aos investidores referidas no artigo 221.º
 
-2 - As informações e documentos referidos no número anterior devem ser divulgados nos termos aplicáveis aos organismos de investimento alternativo estabelecidos em Portugal, podendo ser divulgados em português, inglês ou noutro idioma aprovado pela CMVM.
+2 - O relatório e contas anual deve ser disponibilizado aos investidores, a pedido destes, e o documento com as informações aos investidores referido no artigo 221.º, em momento anterior ao investimento e de acordo com os respetivos documentos constitutivos, bem como em momento anterior a qualquer alteração significativa dos mesmos, em português ou numa língua de uso corrente na esfera financeira internacional.
 
 3 - A informação contabilística apresentada no relatório e contas anual dos organismos de investimento alternativo não constituídos em Portugal deve ser organizada de acordo com as normas contabilísticas do Estado membro de origem ou país terceiro onde o organismo de investimento alternativo esteja estabelecido e com as regras contabilísticas previstas nos documentos constitutivos do mesmo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

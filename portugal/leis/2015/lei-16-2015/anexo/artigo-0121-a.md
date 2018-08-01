@@ -16,4 +16,12 @@ d) Coberta por garantias líquidas de elevada qualidade recebidas pelo organismo
 
 4 - Para efeitos do disposto na alínea d) do número anterior, o valor de mercado da garantia corresponde permanentemente pelo menos ao valor de mercado dos ativos reutilizados, acrescido de um prémio.
 
+5 - A reutilização de ativos pelos depositários de OIA exclusivamente dirigidos a investidores profissionais ou de subscrição particular fica apenas sujeita:
+
+a) Ao consentimento prévio da entidade responsável pela gestão;
+
+b) A previsão nos documentos constitutivos e no contrato entre as partes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
+
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29

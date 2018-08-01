@@ -12,8 +12,10 @@ d) Foi celebrado contrato escrito entre as partes fixando os termos em que o ava
 
 2 - O avaliador externo não pode subcontratar a terceiros as suas funções.
 
-As funções de avaliador externo do organismo de investimento coletivo não podem ser desempenhadas pelo depositário ou pelo auditor do mesmo, salvo se estes tiverem separado, funcional e hierarquicamente, o exercício das funções de depositário ou de auditor do exercício das funções de avaliador externo e os potenciais conflitos de interesses forem devidamente identificados, geridos, acompanhados e divulgados aos respetivos investidores.
+3 - As funções de avaliador externo do organismo de investimento coletivo não podem ser desempenhadas pelo depositário ou pelo auditor do mesmo, salvo se estes tiverem separado, funcional e hierarquicamente, o exercício das funções de depositário ou de auditor do exercício das funções de avaliador externo e os potenciais conflitos de interesses forem devidamente identificados, geridos, acompanhados e divulgados aos respetivos investidores.
 
-3 - As entidades responsáveis pela gestão devem notificar a CMVM da designação do avaliador externo, podendo a CMVM exigir a substituição do avaliador em caso de não verificação dos requisitos previstos no n.º 1.
+4 - As entidades responsáveis pela gestão devem notificar a CMVM da designação do avaliador externo, podendo a CMVM exigir a substituição do avaliador em caso de não verificação dos requisitos previstos no n.º 1.
 
-4 - O avaliador externo é responsável perante a entidade responsável pela gestão por qualquer prejuízo por esta sofrido em resultado do incumprimento doloso ou negligente das suas funções.
+5 - O avaliador externo é responsável perante a entidade responsável pela gestão por qualquer prejuízo por esta sofrido em resultado do incumprimento doloso ou negligente das suas funções.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

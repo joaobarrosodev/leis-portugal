@@ -18,7 +18,7 @@ iii) Avaliar a carteira e determinar o valor das unidades de participação e em
 
 iv) Cumprir e controlar a observância das normas aplicáveis, dos documentos constitutivos dos organismos de investimento coletivo e dos contratos celebrados no âmbito da atividade dos mesmos;
 
-v) Proceder ao registo dos participantes, caso aplicável;
+v) Proceder ao registo dos participantes na condição prevista no n.º 4;
 
 vi) Distribuir rendimentos;
 
@@ -39,3 +39,9 @@ b) Administrar imóveis, gerir instalações e controlar e supervisionar o desen
 c) Prestar outros serviços relacionados com a gestão do organismo de investimento alternativo e ativos, incluindo sociedades, em que tenha investido por conta do organismo de investimento alternativo.
 
 3 - A entidade gestora só pode ser autorizada a prestar as atividades previstas nas alíneas b) e c) do n.º 1 e no n.º 2 se estiver autorizada para o exercício da atividade referida na alínea a) do n.º 1.
+
+4 - A entidade gestora pode assegurar, sem necessidade de registo na CMVM para a prestação desse serviço, o registo individualizado das unidades de participação dos organismos de investimento coletivo sob gestão quando assegure a respetiva comercialização, desde que as unidades de participação estejam integradas em sistema centralizado.
+
+5 - Quando a entidade gestora assegure o registo referido no número anterior fica sujeita às regras aplicáveis ao registo individualizado de valores mobiliários previstas no Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, e respetiva regulamentação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

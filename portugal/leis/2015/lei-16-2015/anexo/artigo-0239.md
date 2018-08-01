@@ -14,10 +14,12 @@ b) Tratando-se de organismo de investimento alternativo da União Europeia de ti
 
 5 - A CMVM informa da possibilidade referida no número anterior:
 
-a) As autoridades competentes dos Estados membros de origem dos organismos de investimento alternativo constituídos noutro Estado membro, geridos por entidade responsável pela gestão;
+a) As autoridades competentes dos Estados membros de origem dos OIA constituídos noutro Estado membro, geridos por entidade gestora prevista no n.º 1 do artigo 65.º;
 
-b) A Autoridade Europeia dos Valores Mobiliários e dos Mercados quanto aos organismos de investimento alternativo de país terceiro, geridos por entidade responsável pela gestão e entidade gestora de país terceiro autorizada em Portugal;
+b) A Autoridade Europeia dos Valores Mobiliários e dos Mercados quanto aos OIA de país terceiro, geridos por entidade gestora prevista no n.º 1 do artigo 65.º e entidade gestora de país terceiro autorizada em Portugal;
 
 c) As entidades referidas nas alíneas anteriores, no caso de organismos de investimento alternativo constituídos noutro Estado membro geridos por entidades gestoras de país terceiro autorizadas em Portugal.
 
-6 - O processo completo de notificação e a declaração referidos nos n.os 1 e 3 são produzidos em português ou em língua de uso corrente na esfera financeira internacional.
+6 - O processo completo de notificação e a declaração referidos nos n.os 1 e 3 são produzidos em língua de uso corrente na esfera financeira internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

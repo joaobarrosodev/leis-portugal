@@ -2,4 +2,6 @@
 
 1 - A entidade responsável pela gestão elabora e mantém atualizado o prospeto para cada organismo de investimento coletivo por si gerido.
 
-2 - O disposto no número anterior não é aplicável aos organismos de investimento alternativo de subscrição particular ou dirigidos exclusivamente a investidores qualificados, sem prejuízo do dever de elaborar e manter atualizado o regulamento de gestão nos termos do artigo 159.º
+2 - O disposto no número anterior não é aplicável aos OIA fechados ou dirigidos exclusivamente a investidores profissionais, sem prejuízo do dever de elaborar e manter atualizado o regulamento de gestão nos termos do artigo 159.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

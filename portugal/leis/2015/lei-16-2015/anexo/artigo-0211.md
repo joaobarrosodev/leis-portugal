@@ -1,6 +1,6 @@
 ###### Artigo 211.º — Património dos organismos de investimento imobiliário abertos
 
-1 - Aos organismos de investimento imobiliário abertos são aplicáveis as seguintes regras:
+1 - Sem prejuízo das regras gerais previstas na divisão I da presente subsecção, aos OII abertos são aplicáveis as seguintes regras:
 
 a) O valor dos ativos imobiliários não pode representar menos de dois terços do ativo total do organismo;
 
@@ -33,3 +33,5 @@ h) O endividamento não pode representar mais de 25 % do ativo total do organism
 6 - Em casos devidamente fundamentados pela entidade responsável pela gestão, pode a CMVM autorizar que os organismos de investimento imobiliário detenham transitoriamente uma estrutura patrimonial que não respeite algumas das alíneas do n.º 1.
 
 7 - A CMVM pode fixar regras técnicas sobre a estrutura patrimonial dos organismos de investimento imobiliário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -13,3 +13,7 @@ b) Avaliação de informação tendo em vista aferir a acumulação de riscos si
 4 - O Banco de Portugal e a CMVM estabelecem os métodos apropriados para verificar se as entidades responsáveis pela gestão cumprem as obrigações que sobre elas impendem, tomando em consideração as orientações estabelecidas pela Autoridade Europeia dos Valores Mobiliários e dos Mercados.
 
 5 - A competência para a supervisão prudencial referida no n.º 1 mantém-se mesmo que as entidades gestoras aí referidas exerçam a sua atividade noutros Estados membros.
+
+6 - Na supervisão do disposto no presente Regime Geral, a CMVM tem os poderes previstos no título VII do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

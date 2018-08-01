@@ -1,11 +1,15 @@
 ###### Artigo 82.º — Tratamento de operações
 
-1 - A entidade gestora deve adotar procedimentos e mecanismos que permitam a execução célere, equilibrada e expedita das operações realizadas por conta dos organismos de investimento coletivo e que satisfaçam, designadamente, as seguintes condições:
+1 - As entidades gestoras de OICVM adotam procedimentos e mecanismos que permitam a execução célere, equilibrada e expedita das operações realizadas por conta dos OICVM e que satisfaçam, designadamente, as seguintes condições:
 
-a) Registo e afetação das operações executadas por conta dos organismos de investimento coletivo de forma rápida e rigorosa;
+a) Registo e afetação das operações executadas por conta dos OICVM de forma rápida e rigorosa;
 
-b) Execução das operações por conta de organismos de investimento coletivo comparáveis de modo sequencial e célere, salvo se as características da operação ou as condições prevalecentes no mercado tornarem tal impraticável ou se a salvaguarda dos interesses dos organismos de investimento coletivo exigir um procedimento alternativo.
+b) Execução das operações por conta de OICVM comparáveis de modo sequencial e célere, salvo se as características da operação ou as condições prevalecentes no mercado tornarem tal impraticável ou se a salvaguarda dos interesses dos OICVM exigir um procedimento alternativo.
 
-2 - Os ativos ou os fundos recebidos aquando da liquidação das operações executadas devem ser inscritos de forma célere e correta na conta dos organismos de investimento coletivo.
+2 - Os ativos ou os fundos recebidos aquando da liquidação das operações executadas devem ser inscritos de forma célere e correta na conta dos OICVM.
 
-3 - As entidades gestoras não podem usar ilicitamente as informações respeitantes a operações pendentes do organismo de investimento coletivo e devem tomar todas as medidas razoáveis para impedir a utilização ilícita dessas informações por qualquer pessoa referida no n.º 5 do artigo 304.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+3 - As entidades gestoras de OICVM não podem usar ilicitamente as informações respeitantes a operações pendentes do OICVM e tomam todas as medidas razoáveis para impedir a utilização ilícita dessas informações por qualquer pessoa relevante.
+
+4 - As entidades gestoras de OIA observam, nesta matéria, o disposto no artigo 25.º do Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

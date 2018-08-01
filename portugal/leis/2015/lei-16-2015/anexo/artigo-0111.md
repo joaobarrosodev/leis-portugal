@@ -25,3 +25,5 @@ c) Identidade e elementos de contacto das pessoas responsáveis pela gestão da 
 7 - A CMVM notifica imediatamente a entidade gestora do envio, podendo esta começar a prestar os seus serviços nos Estados membros de acolhimento a partir da data dessa notificação.
 
 8 - A CMVM informa igualmente a Autoridade Europeia dos Valores Mobiliários e dos Mercados de que a entidade gestora pode começar a gerir os organismos de investimento coletivo nos Estados membros de acolhimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

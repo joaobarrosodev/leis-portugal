@@ -20,7 +20,7 @@ vii) Reaquisição de unidades de participação pelo organismo de investimento 
 
 viii) Termos e condições de desenvolvimento e de avaliação, pelos organismos de investimento imobiliário, de projetos de construção de imóveis;
 
-ix) Condições e limites de arrendamento ou de outras formas de exploração onerosa de imóveis do fundo de investimento no âmbito de contratos celebrados com as entidades previstas no n.º 1 do artigo 147.º;
+ix) Condições e limites de arrendamento ou de outras formas de exploração onerosa de imóveis do organismo de investimento coletivo no âmbito de contratos celebrados com as entidades previstas no n.º 1 do artigo 147.º;
 
 x) Dispensa do cumprimento de deveres por determinados tipos de organismos de investimento coletivo, em função das suas características, e imposição do cumprimento de outros, designadamente em matéria de diversificação de risco e prestação de informação;
 
@@ -42,7 +42,7 @@ vi) Os critérios, métodos e as normas técnicas de avaliação dos imóveis qu
 
 vii) Definição de critérios de avaliação do valor da volatilidade;
 
-viii) Registo de operações, por conta dos organismos de investimento coletivo, sobre ativos admitidos à negociação em mercado regulamentado realizadas fora de mercado regulamentado ou de sistema de negociação multilateral;
+viii) Registo de operações, por conta dos organismos de investimento coletivo, sobre ativos admitidos à negociação em mercado regulamentado realizadas no mercado de balcão;
 
 ix) Compensação dos participantes em consequência de erros, irregularidades ou outros eventos;
 
@@ -107,3 +107,5 @@ iv) Formalidades e prazos de dissolução e liquidação de organismos de invest
 v) Condições de suspensão da subscrição e do resgate de unidades de participação.
 
 2 - Na regulamentação prevista no número anterior, deve ter-se em conta a natureza, a dimensão e a complexidade das atividades exercidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

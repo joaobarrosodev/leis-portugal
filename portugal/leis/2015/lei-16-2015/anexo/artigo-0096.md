@@ -2,7 +2,7 @@
 
 1 - Deve obter autorização prévia da CMVM a entidade gestora de país terceiro que pretenda:
 
-a) Apenas gerir um ou mais organismos de investimento alternativo constituídos em Portugal, destinados exclusivamente a investidores qualificados;
+a) Apenas gerir um ou mais OIA constituídos em Portugal;
 
 b) Comercializar, exclusivamente junto de investidores qualificados, vários organismos de investimento alternativo da União Europeia e de países terceiros, desde que Portugal seja o Estado membro onde se comercialize a maior parte desses organismos.
 
@@ -25,3 +25,5 @@ d) Comercializar vários organismos de investimento alternativo da União Europe
 6 - Caso a entidade gestora de país terceiro não seja devidamente informada, no prazo de sete dias a contar da tomada de decisão pelas autoridades competentes ou, na ausência de decisão no prazo de um mês a contar da apresentação do pedido de autorização, da decisão tomada, pode essa entidade gestora escolher Portugal como Estado membro de referência, sem prejuízo do disposto no n.º 15 do artigo 1.º do Regulamento de Execução (UE) n.º 448/2013, da Comissão, de 15 de maio de 2013.
 
 7 - A entidade gestora de país terceiro deve poder provar a sua intenção de efetivamente exercer atividades de comercialização em Portugal por meio da divulgação da sua estratégia de comercialização à CMVM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

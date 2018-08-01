@@ -10,4 +10,6 @@ c) A autorização tiver sido obtida com recurso a falsas declarações ou a qua
 
 d) O organismo de investimento coletivo deixar de reunir as condições de concessão da autorização.
 
-2 - Constitui ainda fundamento de revogação de autorização de organismo de investimento coletivo fechado de duração indeterminada a não apresentação do pedido de admissão à negociação em mercado regulamentado ou em sistema de negociação multilateral no prazo referido no n.º 8 do artigo 62.º, o indeferimento do mesmo ou a ausência de admissão ou de seleção no prazo de 12 meses.
+2 - Constitui ainda fundamento de revogação de autorização de organismo de investimento coletivo fechado de duração indeterminada, a não apresentação do pedido de admissão à negociação em mercado regulamentado ou em sistema de negociação multilateral no prazo referido no n.º 8 e na alínea c) do n.º 9 do artigo 62.º, o indeferimento do mesmo ou a ausência de admissão ou de seleção no prazo de 12 meses.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

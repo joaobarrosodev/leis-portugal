@@ -8,6 +8,8 @@
 
 4 - Não podem ser qualificadas como membros independentes pessoas que, de modo direto ou indireto, prestem serviços ou mantenham relação comercial significativa, ou o tenham feito nos dois anos antecedentes, com a entidade gestora ou sociedade que com esta se encontre em relação de domínio ou de grupo.
 
-5 - Sem prejuízo do disposto no artigo 33.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, é vedado aos colaboradores e aos membros do órgão de administração da entidade gestora exercer funções de decisão e execução de investimentos ou de quaisquer funções noutra entidade responsável pela gestão de organismo de investimento coletivo que exerça uma atividade concorrente.
+5 - Sem prejuízo do disposto no artigo 33.º do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, é vedado aos colaboradores e aos membros do órgão de administração da entidade gestora exercer funções de decisão e execução de investimentos noutra entidade responsável pela gestão de organismo de investimento coletivo que exerça uma atividade concorrente.
 
 6 - As entidades gestoras comunicam ao Banco de Portugal, logo que deles tomem conhecimento, os factos referidos no n.º 4 que sejam supervenientes ao seu registo e que digam respeito a membros independentes do órgão de administração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

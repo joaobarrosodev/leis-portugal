@@ -11,3 +11,5 @@ b) Um só participante não pode deter mais de 75 % das unidades de participaç�
 3 - Os requisitos previstos no n.º 1 não podem ser incumpridos por um período superior a seis meses.
 
 4 - O disposto no n.º 1 não é aplicável aos organismos de investimento alternativo de subscrição particular ou dirigidos exclusivamente a investidores qualificados.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

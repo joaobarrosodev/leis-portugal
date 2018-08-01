@@ -4,10 +4,12 @@
 
 a) As entidades responsáveis pela gestão não podem ser depositários dos organismos de investimento coletivo sob gestão;
 
-b) O corretor principal que atue como contraparte de um organismo de investimento coletivo não pode ser depositário do mesmo organismo de investimento coletivo, salvo se tenha funcional e hierarquicamente separado o desempenho das suas funções de depositário das suas funções de corretor principal e que os potenciais conflitos de interesses sejam devidamente identificados, geridos, acompanhados e divulgados aos participantes do organismo de investimento coletivo;
+b) O corretor principal que atue como contraparte de um OIA não pode ser depositário do mesmo OIA, salvo se tenha funcional e hierarquicamente separado o desempenho das suas funções de depositário das suas funções de corretor principal e que os potenciais conflitos de interesses sejam devidamente identificados, geridos, acompanhados e divulgados aos participantes do OIA;
 
-c) O corretor principal apenas pode ser subcontratado para as funções de guarda se forem cumpridas as condições aplicáveis previstas no artigo 124.º
+c) O corretor principal apenas pode ser subcontratado para as funções de guarda de ativos de OIA se forem cumpridas as condições aplicáveis previstas no artigo 124.º
 
-2 - O depositário, no exercício das respetivas funções, atua com honestidade, equidade, profissionalismo, independência e no exclusivo interesse dos participantes.
+2 - O depositário, no exercício das respetivas funções, atua com honestidade, equidade e profissionalismo.
 
 3 - O depositário não pode exercer atividades relativas ao organismo de investimento coletivo ou à entidade responsável pela gestão que possam criar conflitos de interesses entre os participantes, a entidade responsável pela gestão e o próprio depositário, salvo se tenha separado funcional e hierarquicamente o desempenho das suas funções de depositário de outras funções potencialmente conflituantes e que os potenciais conflitos de interesses sejam devidamente identificados, geridos, acompanhados e divulgados aos participantes do organismo de investimento coletivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

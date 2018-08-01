@@ -33,3 +33,5 @@ a) A Autoridade Europeia dos Valores Mobiliários e dos Mercados desse facto e, 
 b) As autoridades competentes dos demais Estados membros onde sejam comercializadas unidades de participação de organismos de investimento alternativo geridos pela entidade gestora de país terceiro;
 
 c) Se aplicável, as autoridades competentes dos Estados membros de origem dos organismos de investimento alternativo geridos pela entidade gestora de país terceiro.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
