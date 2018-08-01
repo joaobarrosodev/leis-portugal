@@ -17,3 +17,5 @@ b) Até ao início do cumprimento de sanção acessória de efeito equivalente.
 3 - A determinação da suspensão preventiva pode ser publicada.
 
 4 - Quando, nos termos do n.º 1, seja determinada a suspensão total das actividades ou das funções exercidas pelo arguido e este venha a ser condenado, no mesmo processo, em sanção acessória que consista em interdição ou inibição do exercício das mesmas actividades ou funções, é descontado no cumprimento da sanção acessória o tempo de duração da suspensão preventiva.
+
+> Revogado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675)

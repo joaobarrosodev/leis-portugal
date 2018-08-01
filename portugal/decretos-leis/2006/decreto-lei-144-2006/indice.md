@@ -168,6 +168,8 @@
 
 [Artigo 67.º — Recurso judicial dos actos do Instituto de Seguros de Portugal](artigo-0067.md)
 
+[Artigo 67.º-A — Participação de infrações à ASF](artigo-0067-a.md)
+
 ### Capítulo VI — Sanções
 
 #### Secção I — Disposições gerais
