@@ -50,9 +50,11 @@ v) Sumária caracterização funcional do provedor dos participantes e benefici�
 
 4 - O valor das unidades de participação dos fundos de pensões abertos é divulgado diariamente nos locais e meios de comercialização das mesmas, excepto no caso de fundos que apenas admitam adesões colectivas, em que é divulgado com periodicidade mínima mensal.
 
-5 - O regime de responsabilidade por erros de valorização é estabelecido por norma regulamentar do Instituto de Seguros de Portugal, ouvida a Comissão do Mercado de Valores Mobiliários.
+5 - O regime de responsabilidade por erros de valorização é estabelecido por norma regulamentar da ASF.
 
 6 - Os fundos de pensões previstos no Decreto-Lei n.º 158/2002, de 2 de julho, alterado pelo Decreto-Lei n.º 125/2009, de 22 de maio, e pelas Leis n.os 57/2012, de 9 de novembro, e 44/2013, de 3 de julho, relativo aos planos poupança-reforma/educação, estão abrangidos pelo disposto no n.º 3.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 

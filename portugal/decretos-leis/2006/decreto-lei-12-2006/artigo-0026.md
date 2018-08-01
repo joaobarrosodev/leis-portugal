@@ -18,7 +18,7 @@ e) Informação dos termos e condições de exercício dos direitos de resoluç�
 
 f) Disposições relativas ao exame das reclamações respeitantes ao contrato, incluindo a referência à possibilidade de intervenção do provedor dos participantes e beneficiários, sua identificação e respectivos contactos, sem prejuízo do recurso aos tribunais;
 
-g) Referência ao Instituto de Seguros de Portugal e à Comissão do Mercado de Valores Mobiliários, como sendo as autoridades de supervisão competentes;
+g) Referência à ASF, como sendo a autoridade de supervisão competente;
 
 h) Discriminação da informação enviada pela entidade gestora ao participante na vigência do contrato, e respectiva periodicidade;
 
@@ -31,6 +31,8 @@ i) Em anexo, cópia do regulamento de gestão.
 6 - A alteração dos contratos de adesão individual e a transferência do valor patrimonial correspondente às unidades de participação efetua-se por acordo escrito, nos termos contratualmente previstos, sem prejuízo do cumprimento dos deveres de informação por parte da entidade gestora.
 
 7 - É vedada a concessão de empréstimos aos participantes com base nas unidades de participação detidas.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 

@@ -326,6 +326,8 @@
 
 [Artigo 96.º-S — Direito subsidiário](artigo-0096-s.md)
 
+[Artigo 96.º-T — Índices de referência](artigo-0096-t.md)
+
 ## Título X — Disposições finais e transitórias
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675)

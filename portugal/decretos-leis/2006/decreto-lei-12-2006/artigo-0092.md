@@ -2,7 +2,7 @@
 
 1 - Compete ao Instituto de Seguros de Portugal a supervisão dos fundos de pensões constituídos ao abrigo do presente decreto-lei, bem como das respectivas entidades gestoras, incluindo a actividade transfronteiriça.
 
-2 - O disposto no número anterior não prejudica os poderes de supervisão atribuídos à Comissão do Mercado de Valores Mobiliários em matéria de comercialização de contratos de adesão individual a fundos de pensões.
+2 - (Revogado).
 
 3 - As entidades para as quais sejam transferidas, nos termos do presente decreto-lei, funções que influenciem a situação financeira dos fundos de pensões referidos no número anterior, ou sejam, de alguma forma, relevantes para a sua supervisão eficaz, ficam sujeitas à supervisão do Instituto de Seguros de Portugal, na medida dessa relevância, sendo-lhes aplicável, com as devidas adaptações, o previsto nos artigos seguintes, incluindo o disposto em matéria de inspecções.
 
@@ -13,6 +13,8 @@
 6 - (Revogado).
 
 7 - Ao Instituto de Seguros de Portugal é conferida legitimidade processual para requerer judicialmente a declaração de nulidade ou anulação dos negócios nulos ou anuláveis celebrados pelas entidades gestoras com prejuízo dos participantes e ou beneficiários dos fundos de pensões.
+
+> Alterado pelo/a Artigo 29.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 34.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
