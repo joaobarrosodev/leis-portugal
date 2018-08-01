@@ -46,6 +46,14 @@
 
 [Artigo 18.º — Direito subsidiário](artigo-0018.md)
 
+### Capítulo IV-A — Participação de infrações
+
+> Aditado pelo/a Artigo 21.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
+
+[Artigo 18.º-A — Participação interna de infrações](artigo-0018-a.md)
+
+[Artigo 18.º-B — Participação de infrações às autoridades competentes](artigo-0018-b.md)
+
 ### Capítulo V — Alterações legislativas
 
 [Artigo 19.º — Alteração ao Código dos Valores Mobiliários](artigo-0019.md)

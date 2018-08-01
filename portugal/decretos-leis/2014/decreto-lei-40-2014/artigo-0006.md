@@ -1,13 +1,15 @@
 ###### Artigo 6.º — Contraordenações graves
 
-Constituem contraordenação grave os seguintes factos ilícitos típicos:
+Constitui contraordenação grave a violação pelas contrapartes financeiras e contrapartes não financeiras dos deveres constantes dos Regulamentos EMIR ou OFVM, bem como dos seus atos delegados e restante regulamentação europeia ou nacional, nomeadamente:
 
-a) Inobservância, pelas contrapartes financeiras e contrapartes não financeiras, do dever de comunicação de dados respeitantes a contratos de derivados, previsto nos n.os 1 e 3 do artigo 9.º do Regulamento e nos respetivos atos delegados;
+a) Comunicação de dados respeitantes a contratos de derivados;
 
-b) Inobservância, pelas contrapartes financeiras e contrapartes não financeiras, do dever de conservação de dados respeitantes a contratos de derivados, previsto no n.º 2 do artigo 9.º do Regulamento;
+b) Conservação de dados respeitantes a contratos de derivados;
 
-c) Inobservância, pelas contrapartes financeiras e contrapartes não financeiras, do dever de avaliação diária do saldo dos contratos em curso, previsto no n.º 2 do artigo 11.º do Regulamento e nos respetivos atos delegados;
+c) Avaliação diária do saldo dos contratos em curso;
 
-d) Inobservância, pelas contrapartes financeiras e contrapartes não financeiras, do dever de divulgação pública de informações sobre a isenção concedida, previsto no n.º 11 do artigo 11.º do Regulamento e nos respetivos atos delegados;
+d) Divulgação pública de informações sobre a isenção concedida;
 
-e) Inobservância, pelas contrapartes financeiras e contrapartes não financeiras, dos deveres impostos na regulamentação emitida pelas entidades supervisoras, nomeadamente o Banco de Portugal, a CMVM e o Instituto de Seguros de Portugal para assegurar a supervisão do cumprimento dos deveres impostos pelo Regulamento.
+e) Deveres impostos na regulamentação emitida pelas entidades supervisoras, nomeadamente a ASF, o Banco de Portugal e a CMVM, para assegurar a supervisão do cumprimento dos deveres impostos pelos regulamentos EMIR ou OFVM.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
