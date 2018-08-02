@@ -4,6 +4,6 @@
 
 2. As avaliações *ex post* são concluídas até 31 de dezembro de 2024.
 
-3. A avaliação *ex post* dos programas específicos referidos no artigo 39.º, n.º 4, primeiro parágrafo, alínea b), é efetuada pela Comissão e concluída até 31 de dezembro de 2019.
+3. Os n.^os^ 1 e 2 do presente artigo aplicam-se também às contribuições do FEDER ou do FEADER para os programas específicos referidos no artigo 39.º, n.º 4, primeiro parágrafo, alínea b).
 
 4. Até 31 de dezembro de 2025, a Comissão elabora um relatório de síntese para cada um dos FEEI delineando as principais conclusões das avaliações *ex post*.

@@ -4,7 +4,9 @@
 
 a) Instrumentos financeiros criados a nível da União, geridos direta ou indiretamente pela Comissão;
 
-b) Instrumentos financeiros criados a nível nacional, regional, transnacional ou transfronteiriço, geridos pela autoridade de gestão ou sob a sua responsabilidade.
+b) Instrumentos financeiros criados a nível nacional, regional, transnacional ou transfronteiriço, geridos pela autoridade de gestão ou sob a sua responsabilidade;
+
+c) Instrumentos financeiros que combinem essa contribuição com os produtos financeiros do BEI no âmbito do FEIE, em conformidade com o artigo 39.º-A.
 
 2. As contribuições dos FEEI para os instrumentos financeiros previstos no n.º 1, alínea a), devem ser objeto de uma contabilidade separada e destinam-se a ser utilizadas, de acordo com os objetivos dos FEEI respetivos, para apoiar ações e destinatários finais que correspondam ao programa ou programas que asseguram essas contribuições.
 
@@ -24,32 +26,46 @@ A Comissão adota atos de execução que estabeleçam as normas e condições qu
 
 a) Investir no capital de entidades legais existentes ou recentemente criadas, incluindo as financiadas por outros FEEI, cuja atividade vise especificamente a aplicação dos instrumentos financeiros em conformidade com os objetivos dos FEEI respetivos e que sejam responsáveis pelas ações de execução; o apoio concedido a essas entidades limita-se aos montantes necessários para realizar os novos investimentos de acordo com o artigo 37.º e em consonância com os objetivos do presente regulamento; ou
 
-b) Atribuir as ações de execução:
+b) Confiar a realização de ações de execução, através da adjudicação direta de um contrato:
 
-i) ao Banco Europeu de Investimento;
+i) ao BEI,
 
-ii) a uma instituição financeira internacional de que um Estado-Membro seja acionista ou a uma instituição financeira estabelecida num Estado-Membro para promover determinado interesse público sob o controlo de uma autoridade pública;
+ii) a uma instituição financeira internacional de que um Estado-Membro seja acionista,
 
-iii) a um organismo de direito público ou privado;
+iii) a um banco ou instituição de capitais públicos, constituídos como entidades jurídicas que exercem atividades financeiras numa base profissional e cumprem todas as condições seguintes:
 
-c) Realizar diretamente as ações de execução, no caso de instrumentos financeiros constituídos exclusivamente por empréstimos ou garantias. Neste caso, considera-se que a autoridade de gestão é a beneficiária, de acordo com a definição prevista no artigo 2.º, ponto 10.
+— não há participação direta de capital privado, com exceção das formas de participação de capital privado sem controlo e sem bloqueio exigidas pelas disposições legislativas nacionais, em conformidade com os Tratados, e que não exercem influência decisiva no banco ou instituição pertinente, e com exceção das formas de participação de capital privado que não conferem influência sobre as decisões relativas à gestão corrente do instrumento financeiro apoiado pelos FEEI;
 
-Ao executar o instrumento financeiro, os organismos referidos nas alíneas a), b) e c) do primeiro parágrafo devem garantir o cumprimento da legislação aplicável, incluindo as regras que abrangem FEEI, auxílios estatais, contratação pública e normas pertinentes e legislação aplicável sobre a prevenção do branqueamento de capitais, a luta contra o terrorismo e a fraude fiscal. Esses organismos não estabelecem nem mantêm relações comerciais com entidades sediadas em territórios cujas jurisdições não cooperam com a União no que toca à aplicação das normas fiscais internacionalmente acordadas e devem transpor esses requisitos nos seus contratos com os intermediários financeiros selecionados.
+— operam sob um mandato de natureza pública atribuído pela autoridade competente de um Estado-Membro a nível nacional ou regional, que prevê, enquanto atribuição exclusiva ou parcial, o exercício de atividades de desenvolvimento económico que contribuam para os objetivos dos FEEI;
+
+— exercem, enquanto atribuição exclusiva ou parcial„ atividades de desenvolvimento económico, que contribuem para os objetivos dos FEEI, em regiões, domínios de intervenção ou setores para os quais o acesso ao financiamento a partir de fontes de mercado não está geralmente disponível ou é insuficiente,
+
+— operam sem ter como objetivo principal a maximização dos lucros, mas asseguram a sustentabilidade financeira a longo prazo das suas atividades;
+
+— asseguram que a adjudicação direta de um contrato referido na presente alínea não proporcione quaisquer benefícios diretos ou indiretos para as suas atividades comerciais através de medidas adequadas, de acordo com o direito aplicável; e
+
+— estão sujeitas à fiscalização por uma autoridade independente, de acordo com o direito aplicável.
+
+c) Confiar a realização de ações de execução a outro organismo de direito público ou privado; ou;
+
+d) Realizar diretamente ações de execução, no caso de instrumentos financeiros constituídos exclusivamente por empréstimos ou garantias. Nesse caso, considera-se que a autoridade de gestão é o beneficiário, na aceção do artigo 2.º, ponto 10.
+
+Ao executar o instrumento financeiro, os organismos referidos no primeiro parágrafo, as alíneas a) a d), do presente número garantem o cumprimento do direito aplicável e dos requisitos estabelecidos no artigo 155.º, n.^os^ 2 e 3 do Regulamento Financeiro.
 
 A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 149.º, no que diz respeito às regras específicas adicionais sobre o papel, as obrigações e a responsabilidade dos organismos que executam os instrumentos financeiros, aos critérios de seleção associados e aos produtos que podem ser disponibilizados através dos instrumentos financeiros, de acordo com o artigo 37.º. A Comissão notifica esses atos delegados simultaneamente ao Parlamento Europeu e ao Conselho até 22 de abril de 2014.
 
-5. Ao executarem fundos de fundos, os organismos referidos no n.º 4, primeiro parágrafo, alíneas a) e b), podem também confiar parte dessa execução a intermediários financeiros, desde que garantam sob sua responsabilidade que esses intermediários financeiros preenchem os critérios previstos no artigo 140.º, n.^os^ 1, 2 e 4, do Regulamento Financeiro. Os intermediários financeiros são selecionados com base num procedimento aberto, transparente, proporcionado e não discriminatório, que evite conflitos de interesses.
+5. Ao executarem fundos de fundos, os organismos referidos no n.º 4, primeiro parágrafo, alíneas a), b) e c), do presente artigo podem também atribuir parte dessa execução a intermediários financeiros, desde que garantam sob sua responsabilidade que os intermediários financeiros preenchem os critérios previstos no artigo 33.º, n.º 1, e no artigo 209.º, n.º 2, do Regulamento Financeiro. Os intermediários financeiros são selecionados com base num procedimento aberto, transparente, proporcionado e não discriminatório, que evite conflitos de interesses.
 
-6. Os organismos a que se refere o n.º 4, primeiro parágrafo, alínea b), aos quais sejam confiadas ações de execução, podem criar contas bancárias em nome próprio e em nome da autoridade de gestão, ou criar o instrumento financeiro como bloco financeiro separado dentro de uma instituição financeira. No caso de um bloco financeiro separado, uma contabilidade separada distingue os recursos do programa investidos no instrumento financeiro dos outros recursos disponíveis na instituição financeira. Os ativos detidos nas contas bancárias e nesses blocos financeiros separados são geridos de acordo com o princípio da boa gestão financeira, respeitando regras apropriadas em matéria de prudência e garantindo suficiente liquidez.
+6. Os organismos referidos no n.º 4, primeiro parágrafo, alíneas b) e c), aos quais seja confiada a realização de ações de execução, abrem contas fiduciárias em nome próprio e em nome da autoridade de gestão, ou criam o instrumento financeiro como bloco financeiro separado dentro da instituição. No caso de um bloco financeiro separado, uma contabilidade separada distingue os recursos do programa investidos no instrumento financeiro dos outros recursos disponíveis na instituição. Os ativos detidos nas contas fiduciárias e nesses blocos financeiros separados são geridos de acordo com o princípio da boa gestão financeira, respeitando regras apropriadas em matéria prudencial e garantindo suficiente liquidez.
 
-7. Caso um instrumento financeiro seja executado ao abrigo do n.º 4, primeiro parágrafo, alíneas a) e b), sob reserva da estrutura de execução do instrumento financeiro, os termos e as condições das contribuições dos programas para o instrumentos financeiro são fixados em acordos de financiamento em conformidade com o anexo IV aos seguintes níveis:
+7. Caso um instrumento financeiro seja executado ao abrigo do n.º 4, primeiro parágrafo, alíneas a), b) e c), sob reserva da estrutura de execução do instrumento financeiro, os termos e as condições das contribuições dos programas para os instrumentos financeiros são fixados em acordos de financiamento em conformidade com o anexo IV aos seguintes níveis:
 
 a) Se adequado, entre os representantes da autoridade de gestão devidamente mandatados e o organismo que executa o fundo de fundos; e
 
 b) Entre os representantes da autoridade de gestão devidamente mandatados, ou, se adequado, o organismo que executa o fundo de fundos, e o organismo que executa o instrumento financeiro.
 
-8. Para os instrumentos financeiros implementados no âmbito do n.º 4, primeiro parágrafo, alínea c), os termos e condições das contribuições dos programas para os instrumentos financeiros são fixados num documento estratégico, em conformidade com o anexo IV, a analisar pelo comité de acompanhamento.
+8. Para os instrumentos financeiros executados ao abrigo do n.º 4, primeiro parágrafo, alínea d), os termos e as condições das contribuições dos programas para os instrumentos financeiros são fixados num documento estratégico, em conformidade com o anexo IV, a analisar pelo comité de acompanhamento.
 
 9. Podem ser fornecidas contribuições públicas nacionais e privadas, incluindo contribuições em espécie, se relevantes, tal como referido no artigo 37.º, n.º 10, a nível do fundo dos fundos, do instrumento financeiro ou dos destinatários finais, de acordo com a regulamentação específica do Fundo.
 
-10. A Comissão adota atos de execução que estabeleçam condições uniformes aplicáveis às modalidades da transferência e gestão das contribuições do programa geridas pelos organismos referidos no n.º 4, primeiro parágrafo. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 150.º, n.º 3.
+10. A Comissão adota atos de execução que estabelecem condições uniformes aplicáveis às formas da transferência e de gestão das contribuições do programa geridas pelos organismos referidos no n.º 4, primeiro parágrafo, do presente artigo, e no artigo 39.º-A, n.º 5. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 150.º, n.º 3.

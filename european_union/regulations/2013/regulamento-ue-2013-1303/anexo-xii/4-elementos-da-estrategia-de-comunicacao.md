@@ -18,4 +18,4 @@ g) Indicação da forma como as medidas de informação e comunicação devem se
 
 h) Se for caso disso, uma descrição da utilização dos principais resultados do anterior programa operacional;
 
-i) Uma atualização anual estabelecendo as atividades de informação e comunicação a efetuar no ano seguinte.
+i) Uma atualização anual que estabeleça as atividades de informação e comunicação, incluindo medidas destinadas a aumentar a notoriedade da ação dos Fundos, a aplicar no ano seguinte, com base nomeadamente nos ensinamentos retirados sobre a eficácia de tais medidas.

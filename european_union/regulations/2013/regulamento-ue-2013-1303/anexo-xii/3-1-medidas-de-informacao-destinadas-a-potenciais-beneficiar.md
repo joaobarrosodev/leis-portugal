@@ -14,4 +14,4 @@ d) Os critérios de seleção das operações a apoiar;
 
 e) Os pontos de contacto a nível nacional, regional ou local onde podem ser obtidas informações sobre os programas operacionais;
 
-f) A responsabilidade, por parte dos potenciais beneficiários, de informar o público quanto ao objetivo da operação e quanto ao apoio prestado à operação pelos Fundos, nos termos do ponto 2.2. A autoridade de gestão pode requerer aos potenciais beneficiários que proponham, a título indicativo, atividades de comunicação proporcionais à dimensão da operação, nas candidaturas.
+f) A responsabilidade de os beneficiários informarem o público sobre o objetivo da operação e o apoio dos Fundos à operação, de acordo com a subsecção 2.2, a partir do momento em que o beneficiário recebe o documento que estabelece as condições de apoio à operação a que se refere o artigo 125.º, n.º 3, alínea c). A autoridade de gestão pode requerer aos potenciais beneficiários que proponham nas candidaturas, a título indicativo, atividades de comunicação que se destinem a aumentar a notoriedade da ação dos Fundos e sejam proporcionais à dimensão da operação.

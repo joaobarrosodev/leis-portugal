@@ -8,19 +8,21 @@ Os Estados-Membros definem as funções respetivas do grupo de ação local e da
 
 3. As funções dos grupos de ação local incluem o seguinte:
 
-a) Reforçar a capacidade dos agentes locais para desenvolver e executar operações, incluindo fomentar as suas capacidades de gestão de projetos;
+a) Reforçar a capacidade dos agentes locais inclusive os potenciais beneficiários, para desenvolver e executar operações, incluindo através da promoção das suas capacidades de preparar e gerir os seus projetos;
 
-b) Definir um procedimento de seleção não discriminatório e transparente e critérios objetivos para a seleção das operações que evitem conflitos de interesses, que garantam que pelo menos 50 % dos votos nas decisões de seleção correspondam a parceiros que não sejam autoridades públicas, e que permitam uma seleção por procedimento escrito;
+b) Definir um procedimento de seleção não discriminatório e transparente, que evite conflitos de interesses, garanta que pelo menos 50 % dos votos nas decisões de seleção correspondem a parceiros que não sejam autoridades públicas e permita uma seleção por procedimento escrito;
 
-c) Respeitar a coerência com a estratégia de desenvolvimento local de base comunitária ao selecionar as operações, estabelecendo prioridades de acordo com o seu contributo para os objetivos e metas das estratégias;
+c) Elaborar e aprovar critérios objetivos e não discriminatórios para a seleção de operações que garantam a coerência com a estratégia de desenvolvimento local de base comunitária, classificando essas operações por ordem de prioridade em função do seu contributo para a consecução dos objetivos e das metas dessa estratégia;
 
-d) Preparar e publicar convites à apresentação de propostas ou um procedimento contínuo de apresentação de projetos, incluindo a definição de critérios de seleção;
+d) Preparar e publicar convites à apresentação de propostas ou um procedimento contínuo de apresentação de projetos;
 
 e) Receber e avaliar os pedidos de apoio;
 
 f) Selecionar as operações e fixar o montante do apoio e, se for caso disso, apresentar as propostas ao organismo responsável pela verificação final da elegibilidade antes da aprovação;
 
 g) Monitorizar a execução da estratégia de desenvolvimento local de base comunitária e as operações apoiadas, e realizar ações específicas de avaliação ligadas a essa estratégia.
+
+Se desempenharem funções não abrangidas pelo primeiro parágrafo, alíneas a) a g), que sejam da responsabilidade da autoridade de gestão, da autoridade de certificação ou do organismo pagador, os grupos de ação local são designados como organismos intermédios de acordo com as regras específicas do Fundo.
 
 4. Sem prejuízo do n.º 3, alínea b), o grupo de ação local pode ser um beneficiário e executar operações de acordo com a estratégia de desenvolvimento local de base comunitária.
 

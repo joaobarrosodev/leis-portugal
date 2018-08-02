@@ -6,7 +6,7 @@ a) As questões que afetem o desempenho do programa operacional;
 
 b) Os progressos realizados na aplicação do plano de avaliação e o seguimento dado às conclusões das avaliações;
 
-c) A execução da estratégia de comunicação;
+c) A execução da estratégia de comunicação, incluindo as medidas de informação e comunicação e das medidas destinadas a aumentar a notoriedade da ação dos Fundos;
 
 d) A execução de grandes projetos;
 
@@ -22,7 +22,7 @@ i) Os instrumentos financeiros.
 
 2. Em derrogação do artigo 49.º, n.º 3, o comité de acompanhamento examina e aprova:
 
-a) A metodologia e os critérios de seleção das operações;
+a) A metodologia e os critérios de seleção das operações, exceto caso esses critérios sejam aprovados por grupos de ação local, nos termos do artigo 34.º, n.º 3, alínea c);
 
 b) Os relatórios anuais e finais de execução;
 

@@ -4,7 +4,7 @@
 
 No exercício das suas funções, a autoridade de auditoria pode utilizar um método de amostragem não estatístico, em casos devidamente justificados, de acordo com os padrões internacionais de auditoria aceites, e caso o número de operações durante um exercício contabilístico seja insuficiente para permitir a utilização de um método estatístico.
 
-Nesses casos, a dimensão da amostra deve ser suficiente para permitir que a autoridade de auditoria emita um parecer de auditoria válido nos termos do artigo 59.º, n.º 5, segundo parágrafo, do Regulamento Financeiro.
+Nesses casos, a dimensão da amostra deve ser suficiente para permitir que a autoridade de auditoria emita um parecer de auditoria válido nos termos do [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.º 7, do Regulamento Financeiro**◄**.
 
 O método de amostragem não estatístico deve abranger pelo menos 5 % das operações para as quais foram declaradas despesas à Comissão durante um exercício contabilístico, e 10 % das despesas declaradas à Comissão durante um exercício contabilístico.
 
@@ -16,7 +16,7 @@ O método de amostragem não estatístico deve abranger pelo menos 5 % das opera
 
 5. A autoridade de auditoria elabora:
 
-a) Um parecer de auditoria nos termos do artigo 59.º, n.º 5, segundo parágrafo, do Regulamento Financeiro;
+a) Um parecer de auditoria nos termos do [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.º 7, do Regulamento Financeiro**◄**;
 
 b) Um relatório de controlo que apresente as principais conclusões das auditorias efetuadas nos termos do n.º 1, incluindo conclusões relativas às deficiências encontradas nos sistemas de gestão e controlo, e as medidas corretivas propostas e executadas.
 

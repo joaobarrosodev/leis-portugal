@@ -6,4 +6,4 @@
 
 3. O comité de acompanhamento tem de ser consultado e deve, se considerar adequado, emitir um parecer em caso de alteração do programa proposta pela autoridade de gestão.
 
-4. O comité de acompanhamento pode fazer observações à autoridade de gestão sobre a execução do programa e a sua avaliação, incluindo ações relacionadas com a redução dos encargos administrativos dos beneficiários. O comité de acompanhamento monitoriza as medidas tomadas na sequência dessas observações.
+4. O comité de acompanhamento pode fazer observações à autoridade de gestão sobre a execução e a avaliação do programa, incluindo ações relacionadas com a redução dos encargos administrativos dos beneficiários. O comité de acompanhamento pode também fazer observações sobre a notoriedade do apoio dos FEEI bem como sobre a forma como é chamada a atenção para os resultados desse apoio. O comité de acompanhamento monitoriza as medidas tomadas na sequência das suas observações.

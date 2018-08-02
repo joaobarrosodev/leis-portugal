@@ -7,5 +7,3 @@
 3. Durante o período de programação, a autoridade de gestão assegura a realização de avaliações, incluindo para determinar a eficácia, a eficiência e o impacto de cada programa, com base no plano de avaliação, e assegura que as avaliações estão sujeitas ao acompanhamento adequado em conformidade com as regras específicas dos Fundos. Pelo menos uma vez durante o período de programação, deve ser realizada uma avaliação para determinar de que forma os FEEI contribuíram para os objetivos de cada prioridade. Todas as avaliações são analisadas pelo comité de acompanhamento e transmitidas à Comissão.
 
 4. A Comissão pode avaliar os programas por iniciativa própria. A Comissão informa do facto a autoridade de gestão e envia os resultados à autoridade de gestão e ao comité de acompanhamento em causa.
-
-5. Os n.^os^ 1, 2 e 3 do presente artigo não se aplicam aos programas específicos referidos no artigo 39.º, n.º 4, primeiro parágrafo, alínea b).

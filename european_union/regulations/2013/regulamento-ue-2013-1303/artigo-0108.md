@@ -1,6 +1,6 @@
 ###### Artigo 108.º — Comité de direção e alteração dos planos de ação conjuntos
 
-1. O Estado-Membro ou a autoridade de gestão criam um comité de direção para o plano de ação conjunto, distinto do comité de acompanhamento dos programas operacionais pertinentes. O comité de direção reúne-se pelo menos duas vezes por ano e presta contas à autoridade de gestão. A autoridade de gestão informa o comité de acompanhamento relevante acerca dos resultados do trabalho desenvolvido pelo comité de direção e dos progressos na execução do plano de ação conjunto, nos termos do artigo 110.º, n.º 1, alínea a), e do artigo 125.º, n.º 2, alínea a).
+1. O Estado-Membro ou a autoridade de gestão criam um comité de direção para o plano de ação conjunto, que pode ser distinto do comité de acompanhamento dos programas operacionais relevantes. O comité de direção reúne-se pelo menos duas vezes por ano e presta contas à autoridade de gestão. Se tal for pertinente, a autoridade de gestão informa o comité de acompanhamento relevante acerca dos resultados do trabalho desenvolvido pelo comité de direção e dos progressos na execução do plano de ação conjunto, nos termos do artigo 110.º, n.º 1, alínea e), e do artigo 125.º, n.º 2, alínea a).
 
 A composição do comité de direção é decidida pelo Estado-Membro, de acordo com a autoridade de gestão competente e respeitando o princípio de parceria.
 

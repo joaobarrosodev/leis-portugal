@@ -8,7 +8,7 @@
 
 4. O Estado-Membro designa, para cada programa operacional, uma autoridade ou um organismo público nacional, regional ou local, funcionalmente independente da autoridade de gestão e da autoridade de certificação, para exercer as funções de autoridade de auditoria. Pode ser designada uma única autoridade de auditoria para vários programas operacionais.
 
-5. No que se refere aos Fundos e no caso do FEAMP, e desde que o princípio da separação de funções seja respeitado, a autoridade de gestão, a autoridade de certificação e, se for caso disso, a autoridade de auditoria podem fazer parte da mesma autoridade ou do mesmo organismo público.
+5. No que se refere aos Fundos e ao FEAMP, desde que o princípio da separação de funções seja respeitado, a autoridade de gestão, a autoridade de certificação e, se for caso disso, a autoridade de auditoria podem fazer parte da mesma autoridade pública ou do mesmo organismo público.
 
 No caso de programas operacionais em que o montante total do apoio dos Fundos seja superior a 250 000 000 EUR ou, no caso do FEAMP, superior a 100 000 000 EUR, a autoridade de auditoria pode fazer parte da mesma autoridade ou do mesmo organismo público que a autoridade de gestão, se, nos termos das disposições aplicáveis ao anterior período de programação, a Comissão, antes da aprovação do programa operacional em causa, tiver informado o Estado-Membro da sua conclusão de que pode basear-se essencialmente no seu parecer de auditoria, ou se a Comissão se tiver certificado, baseando-se na experiência do anterior período de programação, de que a organização e responsabilidade institucionais da autoridade de auditoria são garantias suficientes da independência e fiabilidade do seu funcionamento.
 

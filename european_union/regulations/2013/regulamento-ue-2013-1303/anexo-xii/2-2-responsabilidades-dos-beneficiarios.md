@@ -1,6 +1,6 @@
 ### 2.2. Responsabilidades dos beneficiários
 
-1. Todas as ações de informação e de comunicação realizadas pelo beneficiário devem evidenciar o apoio dos Fundos à operação, apresentando:
+1. Todas as medidas de informação e de comunicação e todas as medidas para aumentar a notoriedade da ação dos Fundos realizadas pelo beneficiário devem evidenciar o apoio dos Fundos à operação, apresentando:
 
 a) O emblema da União Europeia, em conformidade com as características técnicas fixadas no ato de execução adotado pela Comissão, em conformidade com o artigo 115.º, n.º 4, juntamente com uma referência à União;
 
@@ -21,3 +21,5 @@ b) Colocando, no caso de operações não cobertas pelos pontos 4 e 5, pelo meno
 a) A participação pública total na operação excede 500 000 EUR;
 
 b) A operação consiste na aquisição de um objeto físico ou no financiamento de trabalhos de infraestrutura ou construção.
+
+6. As responsabilidades estabelecidas na presente subsecção são aplicáveis a partir do momento em que o beneficiário recebe o documento que estabelece as condições de apoio à operação referido no artigo 125.º, n.º 3, alínea c).

@@ -1,6 +1,6 @@
 ###### Artigo 41.º — Pedidos de pagamento, incluindo despesas para os instrumentos financeiros
 
-1. No que diz respeito aos instrumentos financeiros previstos no artigo 38.º, n.º 1, alínea a), e aos instrumentos financeiros previstos no artigo 38.º, n.º 1, alínea b), executados nos termos do artigo 38.º, n.º 4, alíneas a) e b), os pedidos para os pagamentos intermédios das contribuições dos programas pagas para o instrumento financeiro são faseados ao longo do período de elegibilidade previsto no artigo 65.º, n.º 2 («período de elegibilidade»), nas seguintes condições:
+1. No que diz respeito aos instrumentos financeiros referidos no artigo 38.º, n.º 1, alíneas a) e c), e aos instrumentos financeiros previstos no artigo 38.º, n.º 1, alínea b), que sejam executados nos termos do artigo 38.º, n.º 4, primeiro parágrafo, alíneas a), b) e c), os pedidos de pagamento intercalar das contribuições dos programas pagas para o instrumento financeiro são faseados ao longo do período de elegibilidade previsto no artigo 65.º, n.º 2 («período de elegibilidade») nas seguintes condições:
 
 a) O montante da contribuição do programa pago para o instrumento financeiro incluído em cada pedido de pagamento intercalar, apresentado durante o período de elegibilidade, não pode exceder 25 % do montante total das contribuições do programa afetadas ao instrumento financeiro no âmbito do acordo de financiamento pertinente, correspondentes às despesas, na aceção do artigo 42.º, n.º 1, alíneas a), b) e d), a pagar previsivelmente durante o período de elegibilidade. Os pedidos de pagamento intercalar apresentados após o período de elegibilidade devem incluir o montante total das despesas elegíveis na aceção do artigo 42.º;
 
@@ -14,7 +14,7 @@ ii) no que se refere ao terceiro pedido de pagamento intercalar e aos pedidos su
 
 d) Os pedidos de pagamento intercalar que incluam despesas relacionadas com os instrumentos financeiros devem indicar separadamente o montante total das contribuições do programa pagas para o instrumento financeiro e os montantes pagos como despesas elegíveis, na aceção do artigo 42.º, n.º 1, alíneas a), b) e d).
 
-2. No que se refere aos instrumentos financeiros referidos no artigo 38.º, n.º 1, alínea b), executados nos termos do artigo 38.º, n.º 4, alínea c), os pedidos de pagamentos intermédios e o pagamento do saldo final devem incluir o montante total dos pagamentos efetuados pela autoridade de gestão para investimentos nos destinatários finais referidos no artigo 42.º, n.º 1, alíneas a) e b).
+2. No que diz respeito aos instrumentos financeiros referidos no artigo 38.º, n.º 1, alínea b), executados nos termos do artigo 38.º, n.º 4, primeiro parágrafo, alínea d), os pedidos de pagamento intercalar e de pagamento do saldo final incluem o montante total dos pagamentos efetuados pela autoridade de gestão para investimentos nos destinatários finais referidos no artigo 42.º, n.º 1, primeiro parágrafo, alíneas a) e b).
 
 3. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 149.º, no que diz respeito às regras aplicáveis à restituição de pagamentos para os instrumentos financeiros e aos ajustamentos subsequentes para os pedidos de pagamento.
 

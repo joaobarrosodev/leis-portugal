@@ -16,7 +16,7 @@
 
 O primeiro parágrafo não é aplicável no caso de uma falha grave no funcionamento efetivo dos sistemas de gestão e controlo que, antes da data da deteção pela Comissão ou pelo Tribunal de Contas Europeu:
 
-a) Tenha sido identificada na declaração de gestão, no relatório anual de controlo ou no parecer de auditoria apresentados à Comissão nos termos do artigo 59.º, n.º 5, do Regulamento Financeiro, ou noutros relatórios de auditoria apresentados à Comissão pela autoridade de auditoria, e tenha sido objeto de medidas adequadas, ou
+a) Tenha sido identificada na declaração de gestão, no relatório anual de controlo ou no parecer de auditoria apresentados à Comissão nos termos do [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.^os^ 5, 6 e 7, do Regulamento Financeiro**◄**, ou noutros relatórios de auditoria apresentados à Comissão pela autoridade de auditoria, e tenha sido objeto de medidas adequadas, ou
 
 b) Tenha sido objeto de medidas corretivas adequadas por parte do Estado-Membro.
 

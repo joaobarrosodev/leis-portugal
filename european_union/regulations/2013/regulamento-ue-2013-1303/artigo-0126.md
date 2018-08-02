@@ -4,7 +4,7 @@ A autoridade de certificação de um programa operacional é responsável, em pa
 
 a) Elaborar e apresentar à Comissão os pedidos de pagamento e certificar-se de que os pedidos resultam de sistemas fiáveis de contabilidade, que se baseiam em documentos comprovativos verificáveis e que foram verificados pela autoridade de gestão;
 
-b) Elaborar as contas a que se refere o artigo 59.º, n.º 5, alínea a), do Regulamento Financeiro;
+b) Elaborar as contas a que se refere o [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.º 5, alínea a), e n.º 6, do Regulamento Financeiro**◄**;
 
 c) Certificar a integralidade, a exatidão e a veracidade das contas e que as despesas inscritas nas contas cumprem a legislação aplicável e correspondem às operações selecionadas para financiamento em conformidade com os critérios do programa operacional e com a legislação aplicável;
 

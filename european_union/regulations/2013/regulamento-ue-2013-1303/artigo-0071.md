@@ -16,6 +16,6 @@ Os Estados-Membros podem reduzir o prazo estabelecido no primeiro parágrafo a t
 
 3. As operações apoiadas pelo FSE e as operações apoiadas pelos outros FEEI, que não envolvam investimentos em infraestruturas ou investimentos produtivos, só reembolsam a contribuição do Fundo caso sejam obrigadas a manter o investimento pelas regras sobre os auxílios estatais e nos casos de cessação ou deslocalização de uma atividade produtiva dentro do prazo previsto nessas regras.
 
-4. Os n.^os^ 1, 2 e 3 não são aplicáveis às contribuições destinadas ou provenientes de instrumentos financeiros ou a qualquer operação sujeita à cessação de uma atividade produtiva por razões de insolvência não fraudulenta.
+4. Os n.^os^ 1, 2 e 3 do presente artigo não são aplicáveis às contribuições para instrumentos financeiros ou através de instrumentos financeiros ou para a locação-compra nos termos do artigo 45.º, n.º 2, alínea b), do Regulamento (UE) n.º 1305/2013, nem às operações sujeitas à cessação de uma atividade produtiva por razões de insolvência não fraudulenta.
 
 5. Os n.^os^ 1, 2 e 3 não são aplicáveis às pessoas singulares que beneficiem de apoio para investimento e, após a realização da operação de investimento, se tornem elegíveis para o apoio ao abrigo do Regulamento (UE) n.º 1309/2013 Parlamento Europeu e do Conselho, nos casos em que o investimento em causa esteja diretamente ligado a um tipo de atividade elegível para apoio do Fundo Europeu de Ajustamento à Globalização.

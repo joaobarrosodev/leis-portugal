@@ -8,6 +8,6 @@ As ações realizadas enquanto ITI podem ser complementadas por apoio financeiro
 
 Caso os ITI sejam complementados por apoio financeiro do FEADER ou do FEAMP, a dotação financeira indicativa e as medidas abrangidas devem ser estabelecidas no programa ou programas pertinentes de acordo com as regras específicas do Fundo.
 
-3. O Estado-Membro ou a autoridade de gestão pode designar um ou vários organismos intermédios, incluindo autoridades locais, entidades de desenvolvimento regional ou organizações não governamentais, para assegurar a gestão e a execução dos ITI de acordo com as regras específicas do Fundo.
+3. O Estado-Membro ou a autoridade de gestão pode delegar determinadas funções nos termos das regras específicas do Fundo num ou em vários organismos intermédios, incluindo autoridades locais, entidades de desenvolvimento regional ou organizações não-governamentais, associados à gestão e à execução dos ITI.
 
 4. O Estado-Membro ou as autoridades de gestão relevantes asseguram que o sistema de monitorização do programa ou programas preveja a identificação das operações e realizações de uma prioridade que contribuam para os ITI.

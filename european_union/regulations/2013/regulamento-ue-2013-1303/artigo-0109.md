@@ -1,6 +1,6 @@
 ###### Artigo 109.º — Gestão financeira e controlo dos planos de ação conjuntos
 
-1. Os pagamentos ao beneficiário de um plano de ação conjunto assumem a forma de montantes fixos ou de tabelas normalizadas de custos unitários. O limite máximo previsto para os montantes fixos no artigo 67.º, n.º 1, alínea c), não é aplicável.
+1. Os pagamentos ao beneficiário de um plano de ação conjunto assumem a forma de montantes fixos ou de tabelas normalizadas de custos unitários. [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) —————**◄**
 
 2. A gestão financeira, o controlo e a auditoria do plano de ação conjunto visam exclusivamente verificar o cumprimento das condições de pagamento definidas na decisão que aprova o plano de ação conjunto.
 

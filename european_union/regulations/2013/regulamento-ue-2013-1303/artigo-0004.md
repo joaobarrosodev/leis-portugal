@@ -12,9 +12,9 @@
 
 6. De acordo com as respetivas competências, a Comissão e os Estados-Membros asseguram a coordenação dos FEEI entre si e com as outras políticas, estratégias e instrumentos relevantes da União, incluindo as políticas, estratégias e instrumentos do âmbito da ação externa da União.
 
-7. A parte do orçamento da União afetada aos FEEI é executada no quadro da gestão partilhada entre os Estados-Membros e a Comissão, nos termos do artigo 59.º do Regulamento Financeiro, com exceção do montante do apoio do Fundo de Coesão transferido para o MIE, referido no artigo 92.º, n.º 6, do presente regulamento, das medidas inovadoras adotadas por iniciativa da Comissão nos termos do artigo 8.º do Regulamento FEDER, da assistência técnica prestada por iniciativa da Comissão e do apoio à gestão direta nos termos do Regulamento FEAMP.
+7. A parte do orçamento da União afetada aos FEEI é executada no quadro da gestão partilhada entre os Estados-Membros e a Comissão, nos termos do [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º do Regulamento Financeiro**◄**, com exceção do montante do apoio do Fundo de Coesão transferido para o MIE, referido no artigo 92.º, n.º 6, do presente regulamento, das medidas inovadoras adotadas por iniciativa da Comissão nos termos do artigo 8.º do Regulamento FEDER, da assistência técnica prestada por iniciativa da Comissão e do apoio à gestão direta nos termos do Regulamento FEAMP.
 
-8. A Comissão e os Estados-Membros respeitam o princípio da boa gestão financeira, nos termos do artigo 30.º do Regulamento Financeiro.
+8. A Comissão e os Estados-Membros respeitam o princípio da boa gestão financeira, nos termos do artigo 33.º, do artigo 36.º, n.º 1, e do artigo 61.º do Regulamento Financeiro.
 
 9. A Comissão e os Estados-Membros asseguram a eficácia dos FEEI durante a sua preparação e execução, no que diz respeito ao acompanhamento, à avaliação e ao reporte de informações.
 

@@ -26,4 +26,16 @@ A Comissão adota atos de execução que estabeleçam o formato da notificação
 
 5. Os grandes projetos notificados à Comissão ao abrigo do n.º 1 ou submetidos à sua aprovação ao abrigo do n.º 2 constam da lista dos grandes projetos num programa operacional.
 
-6. As despesas relativas a um grande projeto podem ser incluídas num pedido de pagamento após a notificação a que se refere o n.º 1 ou após a apresentação para a aprovação a que se refere o n.º 2. Caso a Comissão não aprove o grande projeto selecionado pela autoridade de gestão, a declaração de despesas subsequente à adoção da decisão da Comissão deve ser retificada.
+6. As despesas relativas a um grande projeto podem ser incluídas num pedido de pagamento após a apresentação para aprovação a que se refere o n.º 2. Caso a Comissão não aprove o grande projeto selecionado pela autoridade de gestão, a declaração de despesas subsequente à retirada do pedido pelo Estado-Membro ou à adoção da decisão da Comissão é retificada.
+
+7. Caso um grande projeto seja avaliado por peritos independentes nos termos do n.º 1 do presente artigo, as despesas relativas a esse grande projeto podem ser incluídas num pedido de pagamento após a autoridade de gestão ter informado a Comissão da apresentação aos peritos independentes das informações requeridas nos termos do artigo 101.º.
+
+É realizada uma revisão da qualidade por peritos independentes no prazo de seis meses a contar da apresentação dessas informações aos peritos independentes.
+
+As despesas correspondentes são retiradas e a declaração de despesas é retificada, nos seguintes casos:
+
+a) Se a revisão da qualidade pelos peritos independentes não for notificada à Comissão no prazo de três meses a contar do termo do prazo referido no segundo parágrafo;
+
+b) Se a apresentação das informações for anulada pelo Estado-Membro; ou
+
+c) Se a avaliação pertinente for negativa.

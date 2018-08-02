@@ -1,17 +1,25 @@
 ###### Artigo 70.º — Elegibilidade das operações em função da localização
 
-1. As operações apoiadas pelos FEEI, sujeitas às derrogações referidas nos n.^os^ 2 e 3 e às regras específicas dos Fundos, devem estar localizadas na área do programa.
+1. Sob reserva das derrogações referidas no n.º 2 e das regras específicas dos Fundos, as operações apoiadas pelos FEEI devem estar localizadas na área do programa.
 
-2. As autoridades de gestão podem aceitar que uma operação seja realizada fora da área do programa, mas dentro da União, desde que sejam respeitadas as seguintes condições:
+As operações relativas à prestação de serviços aos cidadãos ou às empresas que abrangem a totalidade do território de um Estado-Membro são consideradas como localizadas em todas as áreas do programa num Estado-Membro. Nesses casos, as despesas são afetadas proporcionalmente às áreas do programa em causa, com base em critérios objetivos.
+
+O segundo parágrafo do presente número não se aplica ao programa nacional referido no artigo 6.º, n.º 2, do Regulamento (UE) n.º 1305/2013, nem ao programa específico para a criação e o funcionamento da rede rural nacional referida no artigo 54.º, n.º 1, desse regulamento.
+
+2. A autoridade de gestão pode aceitar que uma operação seja executada fora da área do programa, mas dentro da União, desde que sejam respeitadas todas as seguintes condições:
 
 a) A operação beneficia a área do programa;
 
-b) O montante total atribuído a título do programa às operações localizadas fora da área do programa não excede 15 % da ajuda do FEDER, do Fundo de Coesão e do FEAMP para a prioridade em causa, ou, 5 % do apoio do FEADER concedido para o programa;
+b) O montante total proveniente do FEDER, do Fundo de Coesão, do FEADER ou do FEAMP atribuído a título do programa às operações localizadas fora da área do programa não excede 15 % do apoio do FEDER, do Fundo de Coesão, do FEADER ou do FEAMP para a prioridade em causa no momento da adoção do programa;
 
 c) O comité de acompanhamento autorizou a operação ou os tipos de operação em causa;
 
-d) As obrigações em matéria de gestão, controlo e auditoria da operação são asseguradas pelas autoridades responsáveis pelo programa ao abrigo do qual a operação é apoiada, ou foram celebrados acordos com as autoridades da área de execução da operação.
+d) As autoridades responsáveis pelo programa ao abrigo do qual essa operação é apoiada cumprem as obrigações de gestão, controlo e auditoria da operação ou celebram acordos com as autoridades da área de execução da operação.
 
-3. No que diz respeito às operações de assistência técnica ou ligadas a ações de promoção, as despesas podem ser incorridas fora da União, desde que sejam cumpridas as condições estabelecidas no n.º 2, alínea a), e que sejam respeitadas as obrigações em matéria de gestão, controlo e auditoria da operação.
+Caso as operações financiadas pelos Fundos e pelo FEAMP sejam executadas fora da área do programa nos termos do n.º 2 e proporcionem benefícios tanto fora como dentro da área do programa, as despesas conexas são afetadas proporcionalmente a essas áreas, com base em critérios objetivos.
 
-4. Os n.^os^ 1, 2 e 3 não se aplicam aos programas do âmbito do objetivo da cooperação territorial europeia, e os n.^os^ 2 e 3 não se aplicam às operações apoiadas pelo FSE.
+Caso as operações digam respeito ao objetivo temático referido no artigo 9.º, primeiro parágrafo, ponto 1, e sejam executadas fora do Estado-Membro mas dentro da União, aplica-se apenas o presente número, primeiro parágrafo, alíneas b) e d).
+
+3. No que diz respeito às operações de assistência técnica ou ligadas a medidas de informação, de comunicação e de notoriedade e a atividades de promoção, bem como às operações abrangidas pelo objetivo temático referido artigo 9.º, primeiro parágrafo, ponto 1, a despesa pode ser incorrida fora da União, desde que seja necessária para a execução satisfatória da operação.
+
+4. Os n.^os^ 1, 2 e 3 não se aplicam aos programas inseridos no âmbito do objetivo da Cooperação Territorial Europeia, e os n.^os^ 2 e 3 não se aplicam às operações apoiadas pelo FSE.

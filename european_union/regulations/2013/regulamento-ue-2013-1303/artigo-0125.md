@@ -26,7 +26,7 @@ iii) baseados nos princípios gerais consagrados nos artigos 7.º e 8.º;
 
 b) Assegurar que a operação selecionada corresponde ao âmbito do Fundo ou Fundos em causa e pode ser atribuída à categoria de intervenção ou, no caso do FEAMP, uma medida identificada na ou nas prioridades do programa operacional;
 
-c) Assegurar que seja disponibilizado ao beneficiário um documento sobre as condições de apoio para cada operação, incluindo os requisitos específicos aplicáveis aos produtos ou serviços a realizar no âmbito da operação, o plano de financiamento e o prazo de execução;
+c) Assegurar que seja disponibilizado ao beneficiário um documento que estabeleça as condições de apoio para cada operação, incluindo os requisitos específicos aplicáveis aos produtos ou serviços a fornecer no âmbito da operação, o plano de financiamento, o prazo de execução e os requisitos relativos à informação, à comunicação e à notoriedade;
 
 d) Verificar se o beneficiário tem capacidade administrativa, financeira e operacional para cumprir as condições referidas na alínea c), antes de a operação ser aprovada;
 
@@ -38,7 +38,11 @@ g) Determinar a categoria de intervenção ou, no caso do FEAMP, as medidas a qu
 
 4. No que se refere à gestão financeira e ao controlo do programa operacional, a autoridade de gestão é responsável por:
 
-a) Verificar a realização efetiva dos produtos e serviços cofinanciados e o pagamento das despesas declaradas pelos beneficiários, bem como a sua conformidade com a legislação aplicável, com o programa operacional e com as condições de apoio à operação;
+a) Verificar que os produtos e serviços cofinanciados foram fornecidos, que a operação está em conformidade com a legislação aplicável, com o programa operacional e com as condições de apoio da operação, e:
+
+i) quando os custos devam ser reembolsados nos termos do artigo 67.º, n.º 1, primeiro parágrafo, alínea a), que o montante das despesas declaradas pelos beneficiários em relação a esses custos foi pago;
+
+ii) no caso de custos reembolsados nos termos do artigo 67.º, n.º 1, primeiro parágrafo, alíneas b), a e), que as condições de reembolso das despesas ao beneficiário foram cumpridas;
 
 b) Garantir que os beneficiários envolvidos na execução das operações reembolsadas, com base em custos elegíveis efetivamente suportados, utilizam um sistema contabilístico separado ou a codificação contabilística adequada para todas as transações relacionadas com a operação;
 
@@ -46,7 +50,7 @@ c) Adotar medidas antifraude eficazes e proporcionadas, tendo em conta os riscos
 
 d) Estabelecer procedimentos para que todos os documentos sobre a despesa e as auditorias, necessários para garantir um registo adequado das auditorias, sejam conservados nos termos do artigo 72.º, alínea g);
 
-e) Elaborar a declaração de gestão e o resumo anual a que se refere o artigo 59.º, n.º 5, alíneas a) e b), do Regulamento Financeiro.
+e) Elaborar a declaração de gestão e o resumo anual a que se refere o [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.º 5, alíneas a) e b), e n.^os^ 6 e 7, do Regulamento Financeiro**◄**.
 
 Em derrogação do primeiro parágrafo, alínea a), o Regulamento CTE pode estabelecer regras específicas sobre as verificações aplicáveis aos programas de cooperação.
 

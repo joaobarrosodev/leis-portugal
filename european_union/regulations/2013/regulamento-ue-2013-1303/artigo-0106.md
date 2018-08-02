@@ -2,35 +2,29 @@
 
 Os planos de ação conjuntos incluem:
 
-1. Uma análise das necessidades de desenvolvimento e dos objetivos que justificam o plano de ação conjunto, tendo em conta os objetivos dos programas operacionais e, se for caso disso, as recomendações específicas por país relevantes e as orientações gerais das políticas económicas dos Estados-Membros e da União, ao abrigo do artigo 121.º, n.º 2, do TFUE bem como as recomendações relevantes do Conselho a considerar pelos Estados-Membros nas políticas nacionais de emprego, em conformidade com o artigo 148.º, n.º 4, do TFUE;
+1. Uma descrição dos objetivos do plano de ação conjunto e do modo como este contribui para os objetivos do programa ou para as recomendações específicas relevantes por país, as orientações gerais das políticas económicas dos Estados-Membros e da União, ao abrigo do artigo 121.º, n.º 2, do TFUE, e as recomendações relevantes do Conselho a ter em conta pelos Estados-Membros nas políticas nacionais de emprego, ao abrigo do artigo 148.º, n.º 4, do TFUE;
 
-2. Um enquadramento descrevendo a relação entre os objetivos gerais e específicos do plano de ação conjunto, as metas intermédias e os objetivos fixados para as realizações e os resultados, e os projetos ou tipos de projetos previstos;
-
-3. Os indicadores comuns e específicos utilizados para monitorizar as realizações e os resultados, se relevante, por eixo prioritário;
+3. Uma descrição dos projetos ou dos tipos de projetos previstos, juntamente com as metas intermédias, se for caso disso, e os objetivos fixados para as realizações e os resultados associados aos indicadores comuns por eixo prioritário, se for o caso;
 
 4. Informações sobre o âmbito geográfico e sobre os grupos-alvo do plano de ação conjunto;
 
 5. O período de execução previsto;
 
-6. Uma análise dos seus efeitos na promoção da igualdade entre homens e mulheres e na prevenção da discriminação;
+6. Uma confirmação de que o plano de ação conjunto contribuirá para a abordagem de promoção da igualdade entre homens e mulheres, conforme previsto no programa ou acordo de parceria pertinentes;
 
-7. Uma análise dos seus efeitos na promoção do desenvolvimento sustentável, se apropriado;
+7. Uma confirmação de que o plano de ação conjunto contribuirá para a abordagem relativa ao desenvolvimento sustentável, conforme previsto no programa ou acordo de parceria pertinentes;
 
 8. As disposições de execução, incluindo os seguintes elementos:
 
-a) a designação do beneficiário responsável pela execução do plano de ação conjunto, apresentando garantias da sua competência no domínio considerado, bem como da sua capacidade de gestão administrativa e financeira
+a) Informações sobre a seleção do plano de ação conjunto pela autoridade de gestão, nos termos do artigo 125.º, n.º 3;
 
-b) as modalidades de realização do plano de ação conjunto, em conformidade com o artigo 108.º;
+b) Disposições relativas à realização do plano de ação conjunto, nos termos do artigo 108.º;
 
-c) os mecanismos de monitorização e avaliação do plano de ação conjunto, incluindo disposições que garantam a qualidade, a recolha e a conservação de dados sobre o cumprimento das metas intermédias, das realizações e dos resultados;
-
-d) as disposições para garantir a divulgação de informações e a comunicação em relação ao plano de ação conjunto e aos Fundos;
+c) Mecanismos de monitorização e avaliação do plano de ação conjunto, incluindo disposições que garantam a qualidade, a recolha e a conservação dos dados sobre o cumprimento das metas intermédias, das realizações e dos resultados;
 
 9. As disposições financeiras do plano de ação conjunto, incluindo os seguintes elementos:
 
-a) os custos de cumprimento das metas intermédias, das realizações e dos resultados no que se refere ao ponto 2, com base nos métodos previstos no artigo 67.º, n.º 5, do presente regulamento e no artigo 14.º do Regulamento FSE;
-
-b) um calendário indicativo dos pagamentos ao beneficiário relacionado com as objetivos intermédios e com as metas;
+a) os custos de cumprimento das metas intermédias e dos objetivos fixados para as realizações e os resultados, determinados, no caso das tabelas normalizadas de custos unitários e dos montantes fixos, com base nos métodos previstos no artigo 67.º, n.º 5, do presente regulamento e no artigo 14.º do Regulamento FSE;
 
 c) o plano de financiamento, por programa operacional e eixo prioritário, incluindo o montante total elegível e o montante de despesa pública.
 

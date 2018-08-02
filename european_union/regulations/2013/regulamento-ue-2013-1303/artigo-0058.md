@@ -2,7 +2,7 @@
 
 1. Por iniciativa da Comissão, os FEEI podem apoiar as medidas de preparação, monitorização, assistência administrativa e técnica, avaliação, auditoria e controlo necessárias para a execução do presente regulamento.
 
-As medidas a que se refere o primeiro parágrafo podem ser executadas diretamente pela Comissão ou indiretamente, por entidades ou pessoas, com exceção dos Estados-Membros, nos termos do artigo 60.º do Regulamento Financeiro.
+As medidas a que se refere o primeiro parágrafo podem ser executadas diretamente pela Comissão ou indiretamente, por entidades ou pessoas, com exceção dos Estados-Membros, nos termos do [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 154.º do Regulamento Financeiro**◄**.
 
 As medidas a que se refere o primeiro parágrafo podem incluir, nomeadamente:
 
@@ -16,7 +16,7 @@ d) Medidas relacionadas com a análise, gestão, monitorização, intercâmbio d
 
 e) Avaliações, relatórios de peritos, estatísticas e estudos, inclusive de caráter geral, sobre o funcionamento atual e futuro dos FEEI, que podem ser efetuados, se adequado, pelo BEI;
 
-f) Ações de divulgação de informações, apoio à criação de redes, realização de ações de comunicação, sensibilização e promoção da cooperação e intercâmbio de experiências, inclusive com os países terceiros;
+f) Ações de divulgação de informações, apoio à criação de redes, realização de atividades de comunicação que dediquem especial atenção aos resultados e ao valor acrescentado do apoio dos FEEI, e à chamada de atenção para promoção da cooperação e do intercâmbio de experiências, inclusive com os países terceiros;
 
 g) Instalação, funcionamento e interligação de sistemas informatizados para fins de gestão, monitorização, auditoria, controlo e avaliação;
 
@@ -30,6 +30,8 @@ k) A divulgação de boas práticas para ajudar os Estados-Membros a reforçar a
 
 l) Ações financiadas ao abrigo do Regulamento (UE) 2017/825, a fim de contribuir para a concretização da estratégia da União para um crescimento inteligente, sustentável e inclusivo.
 
-Para garantir uma maior eficiência na comunicação com o público em geral e maiores sinergias entre as ações de comunicação realizadas por iniciativa da Comissão, os recursos afetados a estas ações ao abrigo do presente regulamento contribuirão igualmente para a comunicação institucional sobre as prioridades políticas da União, desde que estas prioridades estejam relacionadas com os objetivos gerais do presente regulamento.
+A Comissão dedica pelo menos 15 % dos recursos referidos no presente artigo ao objetivo de aumentar a eficiência na comunicação com o público e de obter sinergias mais fortes entre as atividades de comunicação realizadas por iniciativa da Comissão, alargando a base de conhecimentos sobre os resultados alcançados, em particular através do aumento da eficácia na recolha e divulgação de dados e da realização de avaliações e apresentação de relatórios e, em especial, salientando o contributo dos FEEI para melhorar as condições de vida das populações e aumentando a notoriedade do apoio dos FEEI, bem como chamando a atenção para os resultados e o valor acrescentado desse apoio. Se necessário, as medidas de informação, comunicação e notoriedade sobre os resultados e o valor acrescentado do apoio dos FEEI, com especial destaque para as operações, são prosseguidas após o encerramento dos programas. Essas medidas contribuem também para a comunicação institucional das prioridades políticas da União, na medida em que estas se relacionem com os objetivos gerais do presente regulamento.
+
+Consoante a finalidade, as medidas referidas no presente artigo podem ser financiadas como despesas operacionais ou administrativas.
 
 2. A Comissão elabora anualmente, por meio de atos de execução, planos quanto ao tipo de ações relacionadas com as medidas enumeradas no n.º 1, caso esteja prevista uma contribuição dos FEEI.

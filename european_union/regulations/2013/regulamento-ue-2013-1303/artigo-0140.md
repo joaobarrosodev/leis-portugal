@@ -10,7 +10,7 @@ O prazo a que refere se o primeiro e o segundo parágrafos é interrompido em ca
 
 2. A autoridade de gestão informa os beneficiários da data de início do prazo referido no n.º 1.
 
-3. Os documentos são conservados na sua forma original ou sob a forma de cópias autenticadas dos documentos originais, ou através da utilização de suportes de dados normalmente aceites, incluindo as versões eletrónicas de documentos originais ou os documentos existentes apenas em versão eletrónica.
+3. Os documentos são conservados na sua forma original ou sob a forma de cópias autenticadas dos documentos originais, ou através da utilização de suportes de dados normalmente aceites, incluindo as versões eletrónicas de documentos originais ou os documentos existentes apenas em versão eletrónica. [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) Se os documentos forem conservados em suportes de dados normalmente aceites em conformidade com o procedimento previsto no n.º 5, não são necessários originais.**◄**
 
 4. Qualquer tipo de conservação dos documentos que permita a identificação das pessoas visadas é limitado ao período estritamente necessário para os fins da recolha e do tratamento posterior dos dados.
 

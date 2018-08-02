@@ -25,3 +25,5 @@ A fim de contribuir para a estratégia da União para um crescimento inteligente
 11) Reforçar a capacidade institucional das autoridades públicas e das partes interessadas e a eficiência da administração pública.
 
 Os objetivos temáticos traduzem-se em prioridades específicas para cada um dos FEEI e são definidos nas regras específicas dos Fundos.
+
+As prioridades estabelecidas para cada FEEI nas regras específicas do Fundo abrangem, nomeadamente, a utilização apropriada de cada FEEI nos domínios da migração e do asilo. Nesse contexto, deve ser assegurada a coordenação com o Fundo para o Asilo, a Migração e a Integração, criado pelo Regulamento (UE) n.º 516/2014 do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0013)) se for caso disso.

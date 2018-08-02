@@ -34,9 +34,9 @@ f) Às operações cujo apoio público assuma a forma de montantes fixos ou de u
 
 g) Às operações executadas no âmbito de um plano de ação conjunto, desde que a receita líquida tenha sido considerada *ex ante*;
 
-h) Às operações cujos montantes ou taxas de apoio estejam definidos no anexo II do Regulamento FEADER ou no Regulamento FEAMP, com exceção das operações ao abrigo do Regulamento FEAMP que remetam para o presente número; ou
+h) Às operações relativamente às quais os montantes ou as taxas de apoio estejam definidos no anexo II do Regulamento FEADER ou no Regulamento FEAMP, com exceção das operações relativamente às quais se remeta para o presente número no Regulamento FEAMP; ou
 
-i) Às operações cujo custo total elegível não ultrapasse os 50 000 EUR.
+i) Às operações cujo custo total elegível não ultrapasse 100 000 EUR.
 
 Para efeitos do presente artigo e do artigo 61.º, não é considerado receita e não é deduzido das despesas elegíveis da operação o pagamento recebido pelo beneficiário em aplicação de uma penalização contratual relativa ao incumprimento do contrato entre o beneficiário e terceiros, ou que tenha resultado do facto de um terceiro escolhido de acordo com as regras sobre contratos públicos ter retirado a sua oferta (depósito).
 
@@ -46,4 +46,4 @@ As regras específicas dos Fundos para o FEAMP podem derrogar o primeiro parágr
 
 10. Em derrogação do n.º 9, as disposições específicas sobre a data de início da elegibilidade podem ser estabelecidos no Regulamento FEADER.
 
-11. Uma operação pode receber apoio de um ou vários FEEI ou de um ou vários programas e de outros instrumentos da União, desde que o item de despesa indicado no pedido de pagamento para reembolso por um dos FEEI não receba apoio de outro Fundo ou instrumento da União, nem apoio do mesmo Fundo no âmbito de outro programa.
+11. Uma operação pode receber apoio de um ou vários FEEI ou de um ou vários programas e de outros instrumentos da União, desde que a despesa declarada no pedido de pagamento para um dos FEEI não seja declarada para apoio de outro Fundo ou instrumento da União, nem para apoio do mesmo Fundo no âmbito de outro programa. O montante das despesas a inscrever no pedido de pagamento de um FEEI pode ser calculado para cada FEEI e para o programa ou programas em causa numa base proporcional de acordo com o documento que indica as condições de apoio.

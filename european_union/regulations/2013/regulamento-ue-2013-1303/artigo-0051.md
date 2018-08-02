@@ -1,6 +1,6 @@
 ###### Artigo 51.º — Reunião anual de avaliação
 
-1. Pela primeira vez em 2016 e até 2023, inclusive, são organizadas reuniões anuais de avaliação entre a Comissão e cada Estado-Membro, para analisar o desempenho de cada programa, tendo em conta o relatório anual de execução e, se aplicável, as observações da Comissão.
+1. É organizada uma reunião anual de avaliação, a partir de 2016 e até 2023 inclusive, entre a Comissão e cada Estado-Membro, com vista a analisar o desempenho de cada programa, tendo em conta o relatório anual de execução e, quando aplicável, as observações da Comissão. Nesta reunião, são também avaliadas as atividades de comunicação e informação do programa, em especial os resultados e a eficácia das medidas tomadas para informar o público sobre os resultados e o valor acrescentado do apoio dos FEEI.
 
 2. As reuniões anuais de avaliação podem abranger vários programas. Em 2017 e 2019, as reuniões anuais de avaliação abordam todos os programas no Estado-Membro em causa e têm igualmente em conta os relatórios intercalares apresentados pelo Estado-Membro nesses anos, nos termos do artigo 52.º.
 

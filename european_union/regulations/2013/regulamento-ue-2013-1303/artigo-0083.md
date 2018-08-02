@@ -6,7 +6,7 @@ a) Na sequência de informação fornecida por um organismo de auditoria naciona
 
 b) O gestor orçamental delegado tenha de realizar verificações adicionais, na sequência de informações alertando-o para a existência de irregularidades, com consequências financeiras graves, nas despesas declaradas num pedido de pagamento;
 
-c) Não seja apresentado um dos documentos exigidos pelo artigo 59.º, n.º 5, do Regulamento Financeiro.
+c) Não seja apresentado um dos documentos exigidos pelo [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.^os^ 5, 6 e 7, do Regulamento Financeiro**◄**.
 
 Os Estados-Membros podem dar o seu acordo à prorrogação do período de interrupção por mais três meses.
 

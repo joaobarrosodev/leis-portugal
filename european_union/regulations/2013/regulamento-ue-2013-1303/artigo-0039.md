@@ -2,17 +2,17 @@
 
 1. Para efeitos do presente artigo, entende-se por «financiamento de dívidas» os empréstimos, a locação financeira ou as garantias.
 
-2. Os Estados-Membros podem utilizar o FEDER e o FEADER para fazer uma contribuição financeira para os instrumentos financeiros referidos no artigo 38.º, n.º 1, alínea a), do presente regulamento geridos indiretamente pela Comissão, estando as funções de execução confiadas ao BEI, nos termos do artigo 58.º, n.º 1, alínea c), subalínea (iii) e do artigo 139.º, n.º 4, do Regulamento Financeiro, relativamente às seguintes atividades:
+2. Os Estados-Membros podem utilizar o FEDER e o FEADER durante o período de elegibilidade previsto no artigo 65.º, n.º 2, do presente regulamento, para fazer uma contribuição financeira para os instrumentos financeiros referidos no artigo 38.º, n.º 1, alínea a), do presente regulamento geridos indiretamente pela Comissão com o BEI, nos termos do artigo 62.º, n.º 1, primeiro parágrafo, alínea c), subalínea iii) do Regulamento Financeiro, e do artigo 208.º, n.º 4, do Regulamento Financeiro, relativamente às seguintes atividades:
 
 a) Garantias não niveladas que conferem uma redução das necessidades de capital a intermediários financeiros para novas carteiras de créditos bancários a PME elegíveis, nos termos do artigo 37.º, n.º 4, do presente regulamento;
 
-b) Titularização, tal como definida no artigo 4.º, n.º 1, ponto 61, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/30e482ef-58e0-46c6-be50-c64fa3fab120.0016.02/DOC_1#E0016)), de uma das seguintes alternativas:
+b) Titularização, tal como definida no artigo 4.º, n.º 1, ponto 61, do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0021)), de uma das seguintes alternativas:
 
 i) carteiras de créditos bancários a PME e a outras empresas com menos de 500 trabalhadores;
 
 ii) novas carteiras de créditos bancários a PME.
 
-A contribuição financeira referida no primeiro parágrafo, alíneas a) e b), deve contribuir para «tranches júnior» e/ou «mezzanine» das carteiras nelas mencionadas, na condição de o intermediário financeiro em causa reter uma parte suficiente do risco das carteiras, no mínimo igual aos requisitos de retenção dos riscos estabelecidos na Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/30e482ef-58e0-46c6-be50-c64fa3fab120.0016.02/DOC_1#E0017)) e do Regulamento (UE) n º 575/2013, para garantir um alinhamento adequado dos juros. No caso da titularização referida no primeiro parágrafo, alínea b), o intermediário financeiro é obrigado a iniciar um novo financiamento por empréstimo para as PME elegíveis, nos termos do artigo 37.º, n.º 4, do presente regulamento.
+A contribuição financeira referida no primeiro parágrafo, alíneas a) e b), deve contribuir para «tranches júnior» e/ou «mezzanine» das carteiras nelas mencionadas, na condição de o intermediário financeiro em causa reter uma parte suficiente do risco das carteiras, no mínimo igual aos requisitos de retenção dos riscos estabelecidos na Diretiva 2013/36/UE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0022)) e do Regulamento (UE) n º 575/2013, para garantir um alinhamento adequado dos juros. No caso da titularização referida no primeiro parágrafo, alínea b), o intermediário financeiro é obrigado a iniciar um novo financiamento por empréstimo para as PME elegíveis, nos termos do artigo 37.º, n.º 4, do presente regulamento.
 
 Os Estados-Membros que pretendam participar nesses instrumentos financeiros devem contribuir com um montante que corresponda às necessidades de financiamento da dívida das PME nesse Estado-Membro e à estimativa da procura para o referido financiamento, tendo em conta a avaliação *ex ante* referida no n.º 4, primeiro parágrafo, alínea a), e que, em caso algum, pode exceder 7 % da dotação do FEDER e do FEADER atribuída a esse Estado-Membro. A contribuição agregada do FEDER e do FEADER paga por todos os Estados-Membros participantes deve ficar sujeita a um limite máximo global de 8 500 000 000 EUR (a preços de 2011).
 
@@ -28,9 +28,9 @@ Se a participação de um Estado-Membro no instrumento financeiro for interrompi
 
 4. A contribuição financeira a que se refere o n.º 2 deve satisfazer as seguintes condições:
 
-a) Em derrogação do disposto no artigo 37.º, n.º 2, estar baseada numa avaliação *ex ante* a nível da União efetuada pelo BEI e pela Comissão;
+a) Em derrogação do artigo 37.º, n.º 2, baseia-se numa avaliação *ex ante* a nível da União efetuada pelo BEI e pela Comissão ou, se estiverem disponíveis dados mais recentes, numa avaliação *ex ante* a nível da União, nacional ou regional.
 
-b) Ser fornecida por cada Estado-Membro participante como parte de um programa nacional específico único por participação financeira do FEDER e do FEADER em apoio do objetivo temático estabelecido no artigo 9.º, primeiro parágrafo, n.º 3;
+b) É fornecida por cada Estado-Membro participante como parte de um eixo prioritário separado no âmbito de um programa em caso de contribuição do FEDER, ou de um programa nacional específico único por contribuição financeira do FEDER e do FEADER em apoio do objetivo temático estabelecido no artigo 9.º, primeiro parágrafo, ponto 3;
 
 c) Ficar sujeita às condições previstas num acordo de financiamento celebrado entre cada Estado-Membro participante e o BEI, incluindo, nomeadamente:
 
@@ -66,13 +66,13 @@ Nem as garantias emitidas, nem as operações de titularização pertinentes ser
 
 6. Em derrogação do artigo 38.º, n.º 2, primeiro parágrafo, as contribuições financeiras a que se refere o n.º 2 do presente artigo podem ser depositadas em contas separadas por Estado-Membro ou, se dois ou mais Estados-Membros participantes derem o seu consentimento, numa única conta que contemple todos esses Estados-Membros e seja utilizada de acordo com os objetivos específicos dos programas por conta do qual são feitas as contribuições.
 
-7. Em derrogação ao artigo 41.º, n.º 1 e 2, no que se refere às contribuições financeiras referidas no n.º 2 do presente artigo, o pedido de pagamento à Comissão formulado pelo Estado-Membro terá por base a totalidade dos montantes a pagar por esse Estado-Membro ao BEI, de acordo com os prazos definidos no acordo de financiamento a que se refere o n.º 4, primeiro parágrafo, alínea c), do presente artigo. Os pedidos de pagamento devem basear-se nos montantes solicitados pelo BEI, considerados necessários para cobrir as autorizações relativas a contratos de garantia ou operações de titularização que deverão ser concluídos nos três meses seguintes. Os pagamentos dos Estados-Membros ao BEI devem ser efetuados sem demora e, em qualquer caso, antes de as autorizações serem concedidas pelo BEI.
+7. Em derrogação do artigo 41.º, n.^os^ 1 e 2, no que se refere às contribuições financeiras referidas no n.º 2 do presente artigo, o pedido de pagamento à Comissão formulado pelo Estado-Membro tem por base a totalidade dos montantes a pagar por esse Estado-Membro ao BEI, de acordo com os prazos definidos no acordo de financiamento a que se refere o n.º 4, primeiro parágrafo, alínea c), do presente artigo. Os pedidos de pagamento baseiam-se nos montantes solicitados pelo BEI, considerados necessários para cobrir as autorizações ao abrigo de acordos de garantia ou as operações de titularização a concluir nos três meses seguintes. Os pagamentos dos Estados-Membros ao BEI são efetuados sem demora e, em qualquer caso, antes de as autorizações serem concedidas pelo BEI.
 
-8. Aquando do encerramento do programa, as despesas elegíveis, a que se refere o artigo 42.º, n.º 1, alíneas a) e b), devem ser o montante total das contribuições do programa pagas ao instrumento financeiro, que correspondem:
+8. Aquando do encerramento do programa, as despesas elegíveis a que se refere o artigo 42.º, n.º 1, primeiro parágrafo, alíneas a) e b) devem ser o montante total das contribuições do programa pagas ao instrumento financeiro, que correspondem:
 
 a) Para as atividades referidas no n.º 2, primeiro parágrafo, alínea a), do presente artigo, aos recursos indicados no artigo 42.º, n.º 1, primeiro parágrafo, alínea b);
 
-b) Para as atividades referidas no n.º 2, primeiro parágrafo, alínea b), do presente artigo, ao montante agregado do novo financiamento da dívida resultante das operações de titularização, pago ou em benefício das PME elegíveis, no período de elegibilidade indicado no artigo 65.º, n.º 2.
+b) Para as atividades referidas no n.º 2, primeiro parágrafo, alínea b), do presente artigo, ao montante agregado do novo financiamento da dívida resultante das operações de titularização, de que beneficiaram direta ou indiretamente as PME elegíveis, no período de elegibilidade previsto no artigo 65.º, n.º 2.
 
 9. Para efeitos do disposto nos artigos 44.º e 45.º, as garantias não mobilizadas e os montantes recuperados em relação, respetivamente, às garantias não niveladas e às operações de titularização são considerados recursos reembolsados aos instrumentos financeiros. Aquando da liquidação dos instrumentos financeiros, o produto líquido da liquidação, após dedução dos custos, das taxas e do pagamento dos montantes devidos aos credores preferenciais às contribuições do FEDER e do FEADER, deve ser devolvido aos Estados-Membros em causa, proporcionalmente às suas contribuições para o instrumento financeiro.
 

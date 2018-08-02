@@ -1,6 +1,6 @@
 ###### Artigo 137.º — Elaboração das contas
 
-1. As contas a que se refere o artigo 59.º, n.º 5, alínea a), do Regulamento Financeiro são apresentadas à Comissão para cada programa operacional. As contas correspondem ao exercício contabilístico e incluem, para cada prioridade e, se aplicável, para cada fundo e para cada categoria de regiões:
+1. As contas a que se refere o [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.º 5, alínea a), e n.º 6, do Regulamento Financeiro**◄** são apresentadas à Comissão para cada programa operacional. As contas correspondem ao exercício contabilístico e incluem, para cada prioridade e, se aplicável, para cada fundo e para cada categoria de regiões:
 
 a) O montante total das despesas elegíveis inscritas nos sistemas contabilísticos da autoridade de certificação que tenha sido incluído nos pedidos de pagamento apresentados à Comissão nos termos do artigo 131.º e do artigo 135.º, n.º 2, até 31 de julho após o encerramento do exercício contabilístico, o montante total da despesa pública correspondente incorrida ao realizar as operações, e o montante total dos pagamentos correspondentes aos beneficiários nos termos do artigo 132.º, n.º 1;
 

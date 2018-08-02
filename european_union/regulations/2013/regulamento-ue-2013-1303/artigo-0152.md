@@ -13,3 +13,9 @@
 6. A Grécia estabelece um mecanismo para assegurar que os montantes adicionais disponibilizados na sequência das medidas previstas nos n.^os^ 4 e 5 do presente artigo sejam utilizados exclusivamente para pagamentos a beneficiários e a operações para os seus programas operacionais.
 
 A Grécia apresenta à Comissão um relatório sobre a execução dos n.^os^ 4 e 5 do presente artigo até ao final de 2016 e faz o ponto da situação no relatório de execução final a apresentar nos termos do artigo 89.º, n.º 1, alínea a), do Regulamento (CE) n.º 1083/2006.
+
+7. A autoridade de gestão, ou o comité de acompanhamento para os programas no âmbito do objetivo de Cooperação Territorial Europeia, podem decidir não aplicar o artigo 67.º, n.º 2-A, durante um período máximo de 12 meses a partir de 2 de agosto de 2018.
+
+Caso a autoridade de gestão, ou o comité de acompanhamento para os programas no âmbito do objetivo de Cooperação Territorial Europeia, considerem que o artigo 67.º, n.º 2-A, gera um encargo administrativo desproporcionado, pode decidir prorrogar por um período que considere adequado o período de transição referido no primeiro parágrafo do presente número. A autoridade de gestão ou o comité de acompanhamento notificam a Comissão de tal decisão antes do termo do período de transição inicial.
+
+O primeiro e o segundo parágrafos não se aplicam às subvenções nem às ajudas reembolsáveis apoiadas pelo FSE que beneficiem de um apoio público não superior a 50 000 EUR.

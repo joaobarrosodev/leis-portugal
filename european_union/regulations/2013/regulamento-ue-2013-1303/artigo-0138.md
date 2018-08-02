@@ -1,6 +1,6 @@
 ###### Artigo 138.º — Apresentação de informações
 
-Para cada ano entre 2016 e 2025, inclusive, os Estados-Membros apresentam, no prazo fixado no artigo 59.º, n.º 5, do Regulamento Financeiro, os documentos referidos nesse artigo, a saber:
+Para cada ano entre 2016 e 2025, inclusive, os Estados-Membros apresentam, no prazo fixado no [**►M6**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º, n.º 5, e n.º 7, segundo parágrafo, do Regulamento Financeiro**◄**, os documentos referidos nesse artigo, a saber:
 
 a) As contas a que se refere o artigo 137.º, n.º 1, do presente regulamento, relativas ao exercício contabilístico precedente;
 

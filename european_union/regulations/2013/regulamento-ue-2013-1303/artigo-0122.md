@@ -14,7 +14,7 @@ c) Detetados e corrigidos pela autoridade de gestão ou certificação antes da 
 
 Em todos os demais casos, nomeadamente os que precedam uma insolvência ou os casos de suspeita de fraude, as irregularidades detetadas, bem como as medidas preventivas e corretivas que lhes estão associadas, devem ser comunicadas à Comissão.
 
-Caso um montante indevidamente pago a um beneficiário não possa ser recuperado e tal resulte de incumprimento ou negligência do Estado-Membro, compete ao Estado-Membro reembolsar o montante em causa ao orçamento da União. Os Estados-Membros podem decidir não recuperar um montante pago indevidamente se o montante a recuperar do beneficiário, excluindo juros, não exceder 250 EUR da participação de qualquer dos Fundos ou da participação do FEAMP.
+Sempre que um montante indevidamente pago a um beneficiário por uma operação não possa ser recuperado como resultado de incumprimento ou negligência do Estado-Membro, compete ao Estado-Membro reembolsar o montante em causa ao orçamento da União. Os Estados-Membros podem decidir não recuperar um montante pago indevidamente se o montante a recuperar do beneficiário, excluindo juros, não exceder 250 EUR da contribuição dos Fundos para uma operação num exercício contabilístico.
 
 A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 149.º, no que diz respeito às regras pormenorizadas adicionais sobre os critérios de determinação dos casos de irregularidades a comunicar, os dados a fornecer e às condições e aos procedimentos a aplicar para determinar se os montantes irrecuperáveis devem ser reembolsados pelos Estados-Membros.
 
