@@ -4,6 +4,6 @@
 
 2. Dentro do limite estabelecido no n.º 1, o Parlamento Europeu e o Conselho disponibilizam uma verba para assistência técnica no início de cada ano, com base numa proposta da Comissão.
 
-3. As ações previstas no n.º 1 devem ser executadas nos termos do Regulamento Financeiro e de acordo com as regras de execução aplicáveis a esta forma de execução do orçamento.
+3. As ações previstas no n.º 1 são executadas nos termos do Regulamento Financeiro.
 
 4. A assistência técnica da Comissão deve incluir a prestação de informações e orientações aos Estados-Membros quanto à utilização, ao acompanhamento e à avaliação do FEG. A Comissão deve prestar igualmente informações e orientações claras sobre a utilização do FEG aos parceiros sociais europeus e nacionais.

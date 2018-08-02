@@ -6,11 +6,9 @@
 
 3. A Comissão, por um lado, e o Parlamento Europeu e o Conselho, por outro, devem esforçar-se por reduzir ao mínimo o tempo necessário para a mobilização do FEG.
 
-4. Caso a Comissão conclua que estão preenchidas as condições para prestar uma contribuição financeira do FEG, apresenta uma proposta para o mobilizar. A decisão de mobilizar o FEG é tomada conjuntamente pelo Parlamento Europeu e pelo Conselho no prazo de um mês após a transmissão ao Parlamento Europeu e ao Conselho. O Conselho delibera por maioria qualificada e o Parlamento Europeu por maioria dos membros que o compõem e de três quintos dos votos expressos.
+4. Caso a Comissão conclua que as condições para prestar uma contribuição financeira do FEG estão preenchidas, apresenta uma proposta para o mobilizar. A decisão de mobilizar o FEG é tomada conjuntamente pelo Parlamento Europeu e pelo Conselho no prazo de um mês após a transmissão ao Parlamento Europeu e ao Conselho. O Conselho delibera por maioria qualificada e o Parlamento Europeu por maioria dos membros que o compõem e de três quintos dos votos expressos.
 
-Ao mesmo tempo que apresenta a sua proposta de decisão de mobilização do FEG, a Comissão apresenta ao Parlamento Europeu e ao Conselho uma proposta de transferência para as rubricas orçamentais relevantes. Em caso de desacordo, é iniciado um procedimento de concertação tripartida.
-
-As transferências relacionadas com o FEG são realizadas nos termos do artigo 27.º do Regulamento Financeiro.
+As transferências relacionadas com o FEG são realizadas nos termos do artigo 31.º do Regulamento Financeiro, em princípio, no prazo máximo de sete dias a contar da data de adoção da decisão relevante pelo Parlamento Europeu e pelo Conselho.
 
 5. Ao mesmo tempo que adota uma proposta de decisão de mobilização do FEG, a Comissão adota, através de um ato de execução, uma decisão relativa à concessão de uma contribuição financeira, que deve entra em vigor na data em que o Parlamento Europeu e o Conselho aprovam a decisão de mobilização do FEG.
 

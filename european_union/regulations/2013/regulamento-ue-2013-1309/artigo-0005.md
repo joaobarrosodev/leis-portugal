@@ -4,7 +4,7 @@
 
 2. O Estado-Membro requerente deve calcular o número referido no n.º 1 com base numa das seguintes datas:
 
-a) A data em que o empregador notifique por escrito, nos termos do artigo 3.º, n.º 1, da Diretiva 98/59/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2dded6ba-0d71-4ed5-ae8e-6f2c05631575.0015.02/DOC_1#E0001)), a autoridade pública competente do projeto de despedimento coletivo; neste caso, o Estado-Membro requerente presta informações complementares à Comissão sobre o número real de despedimentos efetuado nos termos do artigo 4.º, n.º 1, do presente regulamento, antes de a Comissão concluir a sua avaliação;
+a) A data em que o empregador notifique por escrito, nos termos do artigo 3.º, n.º 1, da Diretiva 98/59/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/0b6713e1-dd3c-4fa1-8d68-131506303caa.0016.02/DOC_1#E0001)), a autoridade pública competente do projeto de despedimento coletivo; neste caso, o Estado-Membro requerente presta informações complementares à Comissão sobre o número real de despedimentos efetuado nos termos do artigo 4.º, n.º 1, do presente regulamento, antes de a Comissão concluir a sua avaliação;
 
 b) A data de notificação pelo empregador do despedimento ou do termo do contrato de trabalho do trabalhador;
 

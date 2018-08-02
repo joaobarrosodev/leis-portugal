@@ -2,7 +2,7 @@
 
 1. Na sequência da entrada em vigor da decisão relativa à concessão da contribuição financeira adotada nos termos do artigo 15.º, n.º 5, a Comissão paga a contribuição financeira ao Estado-Membro em causa num montante único de pré-financiamento de 100 %, em princípio no prazo de 15 dias. O pré-financiamento é regularizado aquando do encerramento da contribuição financeira, nos termos do artigo 18.º, n.º 2.
 
-2. A contribuição financeira referida no n.º 1 é executada em regime de gestão partilhada, nos termos do artigo 59.º do Regulamento Financeiro.
+2. A contribuição financeira referida no n.º 1 é executada em regime de gestão partilhada, nos termos do [**►M1**](http://publications.europa.eu/resource/celex/32018R1046) artigo 63.º do Regulamento Financeiro**◄**.
 
 3. As condições técnicas precisas de financiamento são determinadas pela Comissão na decisão relativa à concessão da contribuição financeira referida no artigo 15.º, n.º 5.
 
