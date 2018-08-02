@@ -1,0 +1,11 @@
+###### Artigo 7.º — Desenvolvimento urbano sustentável
+
+1. O FEDER apoia o desenvolvimento urbano sustentável no âmbito dos programas operacionais, através de ações integradas em estratégias para enfrentar os desafios económicos, ambientais, climáticos, demográficos e sociais que afetam as zonas urbanas, tendo simultaneamente em conta a necessidade de promover ligações entre os meios urbano e rural.
+
+2. O desenvolvimento urbano sustentável deve realizar-se através dos investimentos territoriais integrados referido no artigo 36.º do Regulamento (UE) n.º 1303/2013 ou por meio de um programa operacional específico, ou um eixo prioritário específico nos termos do artigo 96.º, n.º 1, primeiro parágrafo, alínea c) do Regulamento (UE) n.º 1303/2013.
+
+3. O Acordo de Parceria de cada Estado Membro deve estabelecer, em função da sua situação territorial específica, os princípios que presidem à seleção das zonas urbanas onde devem ser realizadas ações de desenvolvimento urbano sustentável e estabelecer uma dotação indicativa para estas ações a nível nacional.
+
+4. Pelo menos 5 % dos recursos do FEDER atribuídos a nível nacional ao objetivo de investimento no crescimento e no emprego devem ser atribuídos a ações integradas de desenvolvimento urbano sustentável em relação às quais as cidades, os organismos sub-regionais ou locais responsáveis pela execução de estratégias urbanas sustentáveis ("autoridades urbanas") devem ser responsáveis pelas funções relativas, pelo menos, à seleção das operações nos termos do artigo 123.º, n.º 6, do Regulamento (UE) n.º 1303/2013, ou, quando adequado, nos termos do artigo 123.º, n.º 7, desse regulamento. O montante indicativo a ser afetado para efeitos do n.º 2 do presente artigo é fixado no programa operacional ou programas operacionais em causa.
+
+5. A autoridade de gestão determina, em consulta com a autoridade urbana, o âmbito das funções a desempenhar pela autoridade urbana relativas à gestão das ações integradas de desenvolvimento urbano sustentável. A autoridade de gestão deve registar formalmente a sua decisão por escrito. A autoridade de gestão pode reservar-se o direito de, antes da aprovação, proceder a uma verificação final da elegibilidade das operações.
