@@ -16,7 +16,7 @@ c) Seja gerida de forma empreendedora, responsável e transparente, designadamen
 
 2) "Microcrédito", um empréstimo de até 25 000 euros;
 
-3) "Microempresa", uma empresa, incluindo um trabalhador independente, que empregue menos de 10 pessoas e cujo volume de negócios anual ou balanço total anual não exceda 2 milhões de euros, de acordo com o disposto na Recomendação 2003/361/CE da Comissão ([^13^](http://publications.europa.eu/resource/cellar/ed0f6463-2671-47b2-ba69-91bec637eec5.0016.02/DOC_1#E0013));
+3) "Microempresa", uma empresa, incluindo um trabalhador independente, que empregue menos de 10 pessoas e cujo volume de negócios anual ou balanço total anual não exceda 2 milhões de euros, de acordo com o disposto na Recomendação 2003/361/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c23d031c-04b5-424f-9aa1-23ca1bcad2ce.0016.02/DOC_1#E0001));
 
 4) "Microfinanciamento", garantias, microcrédito, capital próprio e quase-capital alargado a pessoas e microempresas com dificuldades de acesso a crédito;
 

@@ -1,3 +1,0 @@
-###### Artigo 33.º — Reafetação de fundos entre os eixos e a cada uma das secções temáticas dentro de cada eixo
-
-A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 34.º, no que diz respeito à reafetação de fundos entre os eixos e a cada uma das secções temáticas dentro de cada eixo que exceda o montante indicativo fixado em cada caso em mais de 5 % e até 10 %, caso a evolução do contexto socioeconómico ou as conclusões da avaliação intercalar prevista no artigo 13.º, n.º 1 o exijam. A reafetação de fundos às secções temáticas dentro de cada eixo deve refletir-se nos programas de trabalho referidos no artigo 32.º.

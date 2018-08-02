@@ -2,13 +2,13 @@
 
 1. O enquadramento financeiro para a execução do Programa para o período compreendido entre 1 de janeiro de 2014 e 31 de dezembro de 2020 é de 919 469 000 EUR, a preços correntes.
 
-2. São atribuídas aos eixos definidos no artigo 3.º, n.º 1, as seguintes percentagens indicativas:
+2. Durante todo o período de vigência do Programa, aplicam-se, em média, aos eixos definidos no artigo 3.º, n.º 1, as seguintes percentagens indicativas:
 
-a) 61 % para o eixo Progress;
+a) Pelo menos 55 % para o eixo Progress;
 
-b) 18 % para o eixo EURES;
+b) Pelo menos 18 % para o eixo EURES;
 
-c) 21 % para o eixo Microfinanciamento e Empreendedorismo Social.
+c) Pelos menos 18 % para o eixo Microfinanciamento e Empreendedorismo Social.
 
 3. A Comissão pode utilizar até 2 % do enquadramento financeiro referido no n.º 1 para financiar as despesas operacionais destinadas a apoiar a execução do Programa.
 

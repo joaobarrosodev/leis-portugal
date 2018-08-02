@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-12-20 | Regulamento (UE) n. ° 1296/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013 |
 | 2016-05-12 | REGULAMENTO (UE) 2016/589 |
+| 2018-08-02 | REGULAMENTO (UE, Euratom) 2018/1046 |

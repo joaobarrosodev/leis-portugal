@@ -1,9 +1,9 @@
 ###### Artigo 25.º — Secções temáticas e financiamento
 
-O eixo Microfinanciamento e Empreendedorismo Social apoia ações de uma ou várias das secções temáticas enumeradas nas alíneas a) e b). Ao longo de todo o período de vigência do Programa, a repartição da dotação indicativa prevista no artigo 5.º, n.º 2, alínea c), entre as diferentes secções deve respeitar as seguintes percentagens mínimas:
+O eixo Microfinanciamento e Empreendedorismo Social apoia ações das secções temáticas referidas nas alíneas a) e b). Durante todo o período de vigência do Programa, a repartição indicativa da dotação global afeta ao eixo Microfinanciamento e Empreendedorismo Social, entre as diferentes secções temáticas deve respeitar as seguintes percentagens mínimas:
 
-a) Microfinanciamento para os grupos vulneráveis e as microempresas: 45 %;
+a) Microfinanciamento para os grupos vulneráveis e as microempresas: 35 %;
 
-b) Empreendedorismo social: 45 %.
+b) Empreendedorismo social: 35 %.
 
-O remanescente é atribuído às secções temáticas referidas nas alíneas a) ou b), ou a uma combinação de algumas dessas secções.
+O remanescente é atribuído às secções temáticas referidas nas alíneas a) ou b) do primeiro parágrafo, ou a uma combinação das mesmas.
