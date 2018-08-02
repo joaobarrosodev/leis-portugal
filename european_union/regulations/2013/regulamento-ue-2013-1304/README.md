@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-12-20 | Regulamento (UE) n. ° 1304/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 |
 | 2015-05-22 | REGULAMENTO (UE) 2015/779 |
+| 2018-08-02 | REGULAMENTO (UE, Euratom) 2018/1046 |

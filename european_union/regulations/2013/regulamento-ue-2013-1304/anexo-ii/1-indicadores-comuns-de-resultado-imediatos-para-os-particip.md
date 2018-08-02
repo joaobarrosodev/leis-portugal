@@ -1,6 +1,6 @@
 ### 1) Indicadores comuns de resultado imediatos para os participantes
 
-"Participantes" ([^4^](http://publications.europa.eu/resource/cellar/5cb8909c-8561-4212-9cc2-a12c67c288ac.0016.02/DOC_2#E0004)) são as pessoas que beneficiam diretamente de uma intervenção da IEJ e que podem ser identificadas pelas suas características e inquiridas sobre as mesmas, e a quem as despesas específicas são destinadas.
+"Participantes" ([^4^](http://publications.europa.eu/resource/cellar/025ba364-e088-47ec-a10c-47922b92522e.0016.02/DOC_1#E0004)) são as pessoas que beneficiam diretamente de uma intervenção da IEJ e que podem ser identificadas pelas suas características e inquiridas sobre as mesmas, e a quem as despesas específicas são destinadas.
 
 Os indicadores de resultado imediatos são os seguintes:
 
