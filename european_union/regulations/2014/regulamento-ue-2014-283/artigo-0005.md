@@ -8,9 +8,13 @@
 
 4. As ações que contribuem para projetos de interesse comum no domínio das infraestruturas de serviços digitais são apoiadas por:
 
-a) Contratos públicos; e/ou
+a) Contratos públicos,
 
-b) Subvenções.
+b) Subvenções, e/ou
+
+c) Instrumentos financeiros previstos no n.º 5.
+
+4-A. A contribuição total do orçamento da União para instrumentos financeiros destinados a infraestruturas de serviços digitais referidas no n.º 4, alínea c), do presente artigo, não pode exceder 10 % do enquadramento financeiro para o setor das telecomunicações referido no artigo 5.º, n.º 1, alínea b), do Regulamento (UE) n.º 1316/2013.
 
 5. As ações que contribuem para projetos de interesse comum no domínio das redes de banda larga são apoiadas:
 

@@ -2,7 +2,7 @@
 
 A fim de serem elegíveis para assistência financeira, as ações devem ter por objetivo a disponibilização de conectividade local sem fio gratuita e isenta de condições discriminatórias nos centros de vida social local, inclusive nos espaços exteriores acessíveis ao público que desempenham um papel importante na vida social das comunidades locais. Para efeitos de acessibilidade, essas ações devem proporcionar o acesso a serviços pelo menos nas línguas relevantes do Estado-Membro em causa e, na medida do possível, noutras línguas oficiais das instituições da União.
 
-A assistência financeira é disponibilizada a organismos do setor público, na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2016/2102 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c1cf5b5f-a772-4248-95b8-5b19ec6c40f6.0016.02/DOC_1#E0002)), que se proponham disponibilizar, nos termos do direito nacional, conectividade local sem fio gratuita e isenta de condições discriminatórias por meio da instalação de pontos locais de acesso sem fio.
+A assistência financeira é disponibilizada a organismos do setor público, na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2016/2102 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/fa322417-2950-419f-87b3-8da1866f2a25.0016.02/DOC_1#E0002)), que se proponham disponibilizar, nos termos do direito nacional, conectividade local sem fio gratuita e isenta de condições discriminatórias por meio da instalação de pontos locais de acesso sem fio.
 
 As ações de disponibilização de conectividade sem fio por meio de pontos locais de acesso sem fio são elegíveis para financiamento se:
 

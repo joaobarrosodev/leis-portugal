@@ -12,7 +12,7 @@ c) "Módulos": infraestruturas básicas de serviços digitais, que são elemento
 
 d) "Plataformas de serviços de base": os nós centrais das infraestruturas de serviços digitais, destinados a assegurar a conectividade, o acesso e a interoperabilidade transeuropeus, sendo abertas aos Estados-Membros e podendo ser abertas a outras entidades;
 
-e) "Serviços genéricos": serviços de interconexão/conversão (gateway) que ligam uma ou mais infraestruturas nacionais a uma ou mais plataformas de serviços de base;
+e) "Serviços genéricos": serviços de interconexão/conversão («gateway») que ligam uma ou mais infraestruturas nacionais às plataformas de serviços de base, bem como serviços que aumentam a capacidade de uma infraestrutura de serviços digitais proporcionando acesso a instalações de computação e de armazenamento e gestão de dados de desempenho elevado;
 
 f) "Redes de banda larga": redes de acesso com e sem fios (inclusive por satélite), infraestruturas auxiliares e redes de base capazes de fornecer conectividade com débito muito elevado;
 

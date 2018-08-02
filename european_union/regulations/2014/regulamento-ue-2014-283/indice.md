@@ -44,6 +44,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c1cf5b5f-a772-4248-95b8-5b19ec6c40f6.0016.02/DOC_1#src.E0001)) Diretiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno (JO L 376 de 27.12.2006, p. 36).
+> ([^1^](http://publications.europa.eu/resource/cellar/fa322417-2950-419f-87b3-8da1866f2a25.0016.02/DOC_1#src.E0001)) Diretiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativa aos serviços no mercado interno (JO L 376 de 27.12.2006, p. 36).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c1cf5b5f-a772-4248-95b8-5b19ec6c40f6.0016.02/DOC_1#src.E0002)) Diretiva (UE) 2016/2102 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativa à acessibilidade dos sítios *web* e das aplicações móveis de organismos do setor público (JO L 327 de 2.12.2016, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/fa322417-2950-419f-87b3-8da1866f2a25.0016.02/DOC_1#src.E0002)) Diretiva (UE) 2016/2102 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativa à acessibilidade dos sítios *web* e das aplicações móveis de organismos do setor público (JO L 327 de 2.12.2016, p. 1).

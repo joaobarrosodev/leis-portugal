@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Intercâmbio de informações, monitorização e apresentação de relatórios
 
-1. Com base nas informações recebidas nos termos do artigo 22.º, terceiro parágrafo, do Regulamento (UE) n.º 1316/2013, os Estados-Membros e a Comissão trocam informações e melhores práticas sobre os progressos alcançados na aplicação do presente regulamento. Se for adequado, os Estados-Membros envolvem neste processo as autoridades locais e regionais. A Comissão publica uma súmula anual dessas informações e apresenta-a ao Parlamento Europeu e ao Conselho.
+1. Com base nas informações recebidas nos termos do artigo 22.º, terceiro parágrafo, do Regulamento (UE) n.º 1316/2013, os Estados-Membros e a Comissão trocam informações e melhores práticas sobre os progressos alcançados na aplicação do presente regulamento, incluindo a utilização de instrumentos financeiros. Se for adequado, os Estados-Membros envolvem neste processo as autoridades locais e regionais. A Comissão publica uma súmula anual dessas informações e apresenta-a ao Parlamento Europeu e ao Conselho.
 
 2. A Comissão consulta e é assistida por um grupo de peritos, composto por um representante de cada Estado-Membro. Em particular, o grupo de peritos assiste a Comissão:
 
