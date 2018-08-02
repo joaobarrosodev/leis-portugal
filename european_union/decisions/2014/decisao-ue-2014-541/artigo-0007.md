@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros que pretendam participar na execução das ações enunciadas no artigo 4.º apresentam à Comissão um pedido em que demonstrem que cumprem os seguintes critérios:
 
-a) Ser proprietário de ou ter acesso a: i) sensores SST disponíveis ou em desenvolvimento e recursos técnicos e humanos necessários para os operar, que sejam adequados, ou ii) capacidades de análise operacional e de tratamento de dados especificamente concebidas para SST, que sejam adequadas;
+a) Ser proprietário de ou ter acesso a:
 
 i) sensores SST disponíveis ou em desenvolvimento e recursos técnicos e humanos necessários para os operar, que sejam adequados, ou
 
