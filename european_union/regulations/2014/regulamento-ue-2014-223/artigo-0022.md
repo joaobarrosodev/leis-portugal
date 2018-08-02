@@ -1,0 +1,9 @@
+###### Artigo 22.º — Período de elegibilidade
+
+1. O presente artigo não prejudica a aplicação das regras de elegibilidade das medidas de assistência técnica por iniciativa da Comissão estabelecidas no artigo 27.º.
+
+2. São elegíveis para apoio ao abrigo do programa operacional as despesas incorridas e pagas por um beneficiário entre 1 de dezembro de 2013 e 31 de dezembro de 2023.
+
+3. Não podem ser selecionadas para apoio do programa operacional as operações fisicamente concluídas ou totalmente executadas antes da apresentação à autoridade de gestão do pedido de financiamento ao abrigo do programa operacional pelo beneficiário, independentemente de este ter efetuado todos os pagamentos correspondentes.
+
+4. No caso de alteração de um programa operacional, a despesa que se tornou elegível em virtude dessa alteração só é elegível a partir da data de apresentação do pedido de alteração pelo Estado-Membro à Comissão.
