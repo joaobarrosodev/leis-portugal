@@ -20,7 +20,7 @@
 
 10 - Caso o visado pelo processo não manifeste o seu acordo, nos termos do número anterior, o processo de contraordenação prossegue os seus termos, ficando sem efeito a minuta de transação a que se refere o n.º 8.
 
-11 - A proposta de transação apresentada nos termos do n.º 7 é considerada revogada decorrido o prazo referido no n.º 9 sem manifestação de concordância do visado pelo processo, e não pode ser utilizada como elemento de prova contra nenhum visado no procedimento de transação.
+11 - A proposta de transação apresentada nos termos do n.º 7 é considerada sem efeito decorrido o prazo referido no n.º 9 sem manifestação de concordância do visado pelo processo, e não pode ser utilizada como elemento de prova contra nenhum visado no procedimento de transação.
 
 12 - A minuta de transação convola-se em decisão definitiva condenatória com a confirmação do visado pelo processo, nos termos do n.º 9, e o pagamento da coima aplicada, não podendo os factos voltar a ser apreciados como contraordenação para os efeitos da presente lei.
 
@@ -31,3 +31,5 @@
 15 - Para efeitos do disposto no n.º 1 do artigo 25.º, a Autoridade da Concorrência concede acesso às propostas de transação apresentadas nos termos do presente artigo, não sendo delas permitida qualquer reprodução, exceto se autorizada pelo autor.
 
 16 - Não é concedido o acesso de terceiros às propostas de transação apresentadas nos termos do presente artigo, exceto se autorizado pelo autor.
+
+> Alterado pelo/a Artigo 20.º do/a [Lei n.º 23/2018 - Diário da República n.º 107/2018, Série I de 2018-06-05](https://diariodarepublica.pt/dr/detalhe/lei/23-2018-115456103), em vigor a partir de 2018-08-04

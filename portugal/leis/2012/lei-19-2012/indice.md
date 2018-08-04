@@ -230,6 +230,8 @@
 
 [Artigo 94.º — Taxas](artigo-0094.md)
 
+[Artigo 94.º-A — Informação da Autoridade da Concorrência pelos tribunais](artigo-0094-a.md)
+
 ### Capítulo XI — Disposições finais e transitórias
 
 [Artigo 95.º — Alteração à Lei n.º 2/99, de 13 de janeiro](artigo-0095.md)
@@ -245,3 +247,5 @@
 [Artigo 100.º — Aplicação da lei no tempo](artigo-0100.md)
 
 [Artigo 101.º — Entrada em vigor](artigo-0101.md)
+
+[Assinatura](assinatura.md)
