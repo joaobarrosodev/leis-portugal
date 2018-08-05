@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-06-19 | Regulamento (CE) n. o 676/2007 do Conselho, de 11 de Junho de 2007 |
 | 2011-01-01 | REGULAMENTO (CE) N. o 1224/2009 |
+| 2018-08-05 | leis-portugal (ato por identificar) |
