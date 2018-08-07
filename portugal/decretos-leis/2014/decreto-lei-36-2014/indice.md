@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Candidatura](artigo-0008.md)
 
+[Artigo 8.º-A — Estudante em situação de emergência por razões humanitárias](artigo-0008-a.md)
+
 ### Capítulo III — Regime do estudante internacional
 
 [Artigo 9.º — Propinas](artigo-0009.md)
@@ -34,7 +36,7 @@
 
 [Artigo 12.º — Integração social e cultural](artigo-0012.md)
 
-[Artigo 13.º — Reingresso, mudança de curso e transferência](artigo-0013.md)
+[Artigo 13.º — Reingresso e mudança de par instituição/curso](artigo-0013.md)
 
 [Artigo 14.º — Regulamento](artigo-0014.md)
 
@@ -42,7 +44,7 @@
 
 ### Capítulo IV — Disposições finais e transitórias
 
-[Artigo 16.º — Propinas dos ciclos de estudos de mestrado e de doutoramento no ensino superior público](artigo-0016.md)
+[Artigo 16.º — Propinas dos ciclos de estudos de cursos técnicos superiores profissionais, de mestrado e de doutoramento no ensino superior público](artigo-0016.md)
 
 [Artigo 17.º — Avaliação da aplicação](artigo-0017.md)
 

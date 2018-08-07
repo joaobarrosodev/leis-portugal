@@ -6,10 +6,14 @@ a) As condições concretas de ingresso em cada um dos seus ciclos de estudos e 
 
 b) Os termos em que deve ser apresentada a candidatura à matrícula e inscrição através do concurso especial de acesso e ingresso para estudantes internacionais.
 
+c) A possibilidade de aplicação de procedimentos alternativos de verificação das condições de acesso e ingresso por parte dos estudantes em situação de emergência por razões humanitárias, quando as suas qualificações não possam ser comprovadas documentalmente.
+
 2 - Os órgãos legal e estatutariamente competentes da instituição de ensino superior deliberam sobre:
 
 a) O valor dos emolumentos devidos pela candidatura;
 
-b) O valor da propina de matrícula e da propina anual de inscrição em cada ciclo de estudos.
+b) O valor da propina anual e taxa de matrícula e inscrição a pagar pelos estudantes internacionais pela frequência dos ciclos de estudos.
 
 3 - O regulamento e as suas alterações são objeto de publicação, obrigatória, na 2.ª série do Diário da República e no sítio na Internet da instituição de ensino superior com uma antecedência não inferior a três meses em relação à data de início das candidaturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 62/2018 - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2018-115924012), em vigor a partir de 2018-08-07
