@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Objeto](artigo-0001.md)
+[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Cooperação](artigo-0002.md)
 
