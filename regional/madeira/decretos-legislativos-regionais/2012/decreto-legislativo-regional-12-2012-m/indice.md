@@ -58,7 +58,7 @@
 
 [Artigo 20.º — Enfermeiro-diretor](anexo-i/artigo-0020.md)
 
-[Artigo 21.º — Fiscal único](anexo-i/artigo-0021.md)
+[Artigo 21.º — Conselho fiscal e revisor oficial de contas](anexo-i/artigo-0021.md)
 
 [Artigo 22.º — Competências](anexo-i/artigo-0022.md)
 

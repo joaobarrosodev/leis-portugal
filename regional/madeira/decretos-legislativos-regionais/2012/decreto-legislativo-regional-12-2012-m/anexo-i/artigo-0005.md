@@ -20,14 +20,16 @@ a) Aprovar os planos de atividades e os orçamentos;
 
 b) Aprovar os documentos de prestação de contas;
 
-c) Autorizar a aquisição e venda de bens imóveis, bem como a sua oneração, mediante parecer prévio do fiscal único;
+c) Autorizar a aquisição e venda de bens imóveis, bem como a sua oneração, mediante parecer prévio do conselho fiscal;
 
 d) Determinar os aumentos e reduções de capital;
 
-e) Autorizar a realização de investimentos, quando as verbas globais correspondentes não estejam previstas nos orçamentos aprovados e sejam de valor superior a 2 % do capital estatutário, mediante parecer do fiscal único;
+e) Autorizar a realização de investimentos, quando as verbas globais correspondentes não estejam previstas nos orçamentos aprovados e sejam de valor superior a 2 % do capital estatutário, mediante parecer do conselho fiscal;
 
 f) Autorizar a contração de empréstimos de valor, individual ou acumulado, igual ou superior a 10 % do capital estatutário;
 
 g) Autorizar cedências de exploração de serviços, nos termos da lei;
 
 h) Autorizar os demais atos que, nos termos da legislação aplicável, necessitem de aprovação tutelar.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 12/2018/M - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-115924019), em vigor a partir de 2018-08-07

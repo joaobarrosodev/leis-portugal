@@ -16,4 +16,6 @@ f) Relação dos empréstimos contraídos a médio e longo prazo;
 
 g) Certificação legal de contas;
 
-h) Relatório e parecer do fiscal único.
+h) Relatório e parecer do Conselho Fiscal.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 12/2018/M - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-115924019), em vigor a partir de 2018-08-07
