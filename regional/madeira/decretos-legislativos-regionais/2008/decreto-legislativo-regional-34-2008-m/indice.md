@@ -22,6 +22,8 @@
 
 [Artigo 8.º-B — Valor da caução](artigo-0008-b.md)
 
+[Artigo 8.º-C — Obrigações do contraente público](artigo-0008-c.md)
+
 [Artigo 9.º — Posse administrativa e constituição de servidões](artigo-0009.md)
 
 [Artigo 10.º — Contra-ordenações muito graves](artigo-0010.md)
