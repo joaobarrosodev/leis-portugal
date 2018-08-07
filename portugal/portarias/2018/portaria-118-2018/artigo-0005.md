@@ -20,7 +20,7 @@ ii) Demonstração do potencial de produção da exploração agrícola, express
 
 iii) Indicação das etapas e metas para o desenvolvimento das atividades da exploração agrícola;
 
-iv) Descrição da totalidade dos investimentos a realizar, com valor igual ou superior a (euro) 25 000, por jovem agricultor, e inferior ou igual a (euro) 3 000 000, por beneficiário, incluindo, se aplicável, os investimentos constantes da candidatura à ação n.º 3.2, «Investimentos na exploração agrícola», do PDR 2020;
+iv) Descrição da totalidade dos investimentos a realizar, com valor igual ou superior a (euro) 25 000, por jovem agricultor, e inferior ou igual a (euro) 5 000 000, por beneficiário, incluindo os investimentos constantes da candidatura à ação n.º 3.1.2 «Investimentos de jovens agricultores na exploração agrícola», do PDR 2020;
 
 v) Descrição detalhada das ações necessárias ao desenvolvimento das atividades da exploração agrícola, designadamente as relacionadas com a sustentabilidade ambiental e a eficiência na utilização dos recursos, o aconselhamento agrícola e a formação;
 
@@ -43,3 +43,5 @@ c) 100 % dos investimentos materiais e imateriais, diretamente relacionados com 
 d) Até (euro) 2000 relativos a formação.
 
 4 - As condições previstas nas alíneas c) e d) do n.º 1 podem ser aferidas até à data de aceitação da concessão do apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2018 - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/portaria/225-2018-115924018), em vigor a partir de 2018-08-07, produz efeitos a partir de 2018-05-01
