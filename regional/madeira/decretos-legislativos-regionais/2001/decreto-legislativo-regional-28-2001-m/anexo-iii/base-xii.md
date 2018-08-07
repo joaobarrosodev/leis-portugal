@@ -20,12 +20,14 @@ h) Respeitar o conjunto de normas legais e regulamentares em vigor e que tenham 
 
 i) Manter um cadastro actualizado dos bens afectos à concessão e das relações jurídicas estabelecidas para o seu cumprimento e fornecê-lo à concedente, sempre que tal lhe seja solicitado;
 
-j) Elaborar um relatório anual do estado da concessão, nomeadamente para entrega à concedente, de onde constem as indicações necessárias quanto à qualidade do serviço público prestado, os dados relativos ao cadastro e a situação concreta quanto às obrigações de constituir seguros e de liquidar os respectivos prémios;
+j) (Revogada)
 
 k) Assegurar o cumprimento das disposições legais e regulamentares que incidem sobre a concessão pelos utentes dos parques empresariais, sem prejuízo da responsabilidade que sobre estes directamente recaia;
 
 l) Promover, nacional e internacionalmente, os parques empresariais de que exerça a gestão, no âmbito do desenvolvimento da Região Autónoma da Madeira:
 
 m) Procurar financiamentos, nos mercados nacional e internacional, em termos mais competitivos do que os que se encontram, actualmente, disponíveis para a expansão das suas actividades.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto Legislativo Regional n.º 12/2018/M - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-115924019), em vigor a partir de 2018-08-07
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 6/2015/M - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2015-70007184), em vigor a partir de 2015-08-14
