@@ -1,13 +1,15 @@
-###### Artigo 21.º — Fiscal único
+###### Artigo 21.º — Conselho fiscal e revisor oficial de contas
 
-1 - O fiscal único é o órgão responsável pelo controlo da legalidade, da regularidade e da boa gestão financeira e patrimonial do SESARAM, E. P. E.
+1 - A fiscalização e controlo da gestão financeira e patrimonial é exercida por um conselho fiscal e por um revisor oficial de contas ou por uma sociedade de revisores oficiais de contas, que não seja membro daquele órgão, obrigatoriamente de entre os auditores registados na Comissão do Mercado de Valores Mobiliários.
 
-2 - O fiscal único é nomeado por despacho conjunto dos Secretários Regionais das Finanças e da Administração Pública e da Saúde, obrigatoriamente de entre revisores oficiais de contas ou sociedades de revisores oficias de contas, por um período de três anos, apenas renovável uma vez.
+2 - O conselho fiscal é constituído por três membros efetivos e por um suplente, sendo um deles o presidente do órgão.
 
-3 - O fiscal único tem sempre um suplente, que é igualmente revisor oficial de contas ou sociedade de revisores oficiais de contas.
+3 - Os membros do conselho fiscal são nomeados, sob proposta do conselho de administração, por despacho dos membros do Governo responsáveis pelas áreas das finanças e da saúde, por um período de três anos, renovável por uma única vez.
 
-4 - Cessando o mandato, o fiscal único mantém-se em exercício de funções até à nomeação do substituto.
+4 - O revisor oficial de contas ou a sociedade de revisores oficiais de contas é nomeado por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças e da saúde, sob proposta fundamentada do conselho fiscal, tendo o mandato a duração de três anos, renovável por uma única vez.
 
-5 - A remuneração do fiscal único é fixada por despacho conjunto dos Secretários Regionais das Finanças e da Administração Pública e da Saúde.
+5 - A remuneração do conselho fiscal é fixada no despacho a que se refere o n.º 3, atendendo ao grau de complexidade e de exigência inerente ao exercício do respetivo cargo e tendo em conta os critérios de classificação do SESARAM, E. P. E..
 
-6 - Não pode ser designado fiscal único ou suplente quem for beneficiário de vantagens particulares do próprio SESARAM, E. P. E., ou nele tenha exercido funções de administração nos últimos três anos, nem os revisores oficiais de contas em relação aos quais se verifiquem outras incompatibilidades previstas na lei.
+6 - Cessando o mandato do conselho fiscal e do revisor oficial de contas ou da sociedade de revisores oficiais de contas, mantêm-se os titulares em exercício de funções, até à designação de novos ou à declaração governamental de cessação de funções.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 12/2018/M - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-115924019), em vigor a partir de 2018-08-07

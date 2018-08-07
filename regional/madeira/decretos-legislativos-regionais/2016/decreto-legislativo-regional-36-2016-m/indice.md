@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -58,7 +60,7 @@
 
 [Artigo 20.º — Enfermeiro-diretor](anexo-i/artigo-0020.md)
 
-[Artigo 21.º — Fiscal único](anexo-i/artigo-0021.md)
+[Artigo 21.º — Conselho fiscal e revisor oficial de contas](anexo-i/artigo-0021.md)
 
 [Artigo 22.º — Competências](anexo-i/artigo-0022.md)
 

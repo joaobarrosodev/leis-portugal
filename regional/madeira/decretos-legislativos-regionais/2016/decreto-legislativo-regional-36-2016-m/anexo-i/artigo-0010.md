@@ -4,8 +4,10 @@ São órgãos do SESARAM, E. P. E.:
 
 a) O conselho de administração;
 
-b) O fiscal único;
+b) O Conselho Fiscal;
 
 c) O diretor clínico;
 
 d) O enfermeiro-diretor.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto Legislativo Regional n.º 12/2018/M - Diário da República n.º 150/2018, Série I de 2018-08-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-115924019), em vigor a partir de 2018-08-07
