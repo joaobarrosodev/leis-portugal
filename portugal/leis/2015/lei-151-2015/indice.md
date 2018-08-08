@@ -6,11 +6,11 @@
 
 [Artigo 2.º — Aprovação](artigo-0002.md)
 
-[Artigo 3.º — Alterações legislativas para compatibilização com a Lei de Enquadramento Orçamental](artigo-0003.md)
+[Artigo 3.º — Revisão da legislação da gestão financeira pública](artigo-0003.md)
 
 [Artigo 4.º — Unidade de Implementação da Lei de Enquadramento Orçamental](artigo-0004.md)
 
-[Artigo 5.º — Regulamentação](artigo-0005.md)
+[Artigo 5.º — Regulamentação dos programas orçamentais](artigo-0005.md)
 
 [Artigo 6.º — Base contabilística dos programas orçamentais](artigo-0006.md)
 
