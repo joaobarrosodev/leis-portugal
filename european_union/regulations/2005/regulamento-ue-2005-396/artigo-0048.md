@@ -4,4 +4,4 @@
 
 2. A alínea f) do n.º 1 do artigo 4.º da Directiva 91/414/CEE passa a ter a seguinte redacção:
 
-«f) Sempre que adequado, os LMR para os produtos agrícolas afectados pela utilização a que se refere a autorização tiverem sido fixados ou alterados de acordo com o Regulamento (CE) n.º 396/2005 ([^*1^](http://publications.europa.eu/resource/cellar/2facdb9f-f797-11e8-9982-01aa75ed71a1.0020.03/DOC_1#E0006)).
+«f) Sempre que adequado, os LMR para os produtos agrícolas afectados pela utilização a que se refere a autorização tiverem sido fixados ou alterados de acordo com o Regulamento (CE) n.º 396/2005 ([^*1^](http://publications.europa.eu/resource/cellar/e17c97e5-f7cf-11e8-9982-01aa75ed71a1.0019.03/DOC_1#E0006)).
