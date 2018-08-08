@@ -9,3 +9,5 @@
 4 - Após a sua aprovação, a informação sobre as provas globais é afixada em lugar público da escola no decurso do 1.º período letivo.
 
 5 - A não realização da prova global por motivos excecionais, devidamente comprovados, dá lugar à marcação de nova prova, desde que o encarregado de educação do aluno tenha apresentado a respetiva justificação ao órgão competente de gestão e direção da escola, no prazo de dois dias úteis a contar da data da sua realização, e a mesma tenha sido aceite pelo referido órgão.
+
+> Revogado pelo/a Artigo 50.º do/a [Portaria n.º 223-A/2018 - Diário da República n.º 149/2018, 1º Suplemento, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/223-a-2018-115886163), em vigor a partir de 2018-08-08

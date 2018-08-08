@@ -10,4 +10,8 @@ b) Os tempos apresentados para as áreas disciplinares e ou disciplinas não voc
 
 c) Não podem ser aplicados apenas os mínimos, em simultâneo, em todas as áreas disciplinares e disciplinas, abrangidas pela alínea anterior, sem prejuízo de poderem ser feitos ajustes de compensação entre semanas;
 
-d) Os ajustes de tempo que venham a ser necessários nas áreas disciplinares e ou disciplinas abrangidas pelas alíneas anteriores de modo a cumprir o total de tempo mínimo definido nos planos de estudo é determinado pela escola de ensino básico geral, quando o curso seja frequentado em regime articulado.
+d) Os ajustes de tempo que venham a ser necessários nas áreas disciplinares e ou disciplinas abrangidas pelas alíneas b) e c) de modo a cumprir o total de tempo mínimo definido nos planos de estudo são determinados pela escola de ensino básico geral, quando o curso seja frequentado em regime articulado.
+
+> Revogado pelo/a Artigo 50.º do/a [Portaria n.º 223-A/2018 - Diário da República n.º 149/2018, 1º Suplemento, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/223-a-2018-115886163), em vigor a partir de 2018-08-08
+
+> Retificado pelo/a [Declaração de Retificação n.º 55/2012 - Diário da República n.º 189/2012, Série I de 2012-09-28](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/55-2012-175537), em vigor a partir de 2012-08-04

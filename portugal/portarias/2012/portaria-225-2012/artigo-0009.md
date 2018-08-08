@@ -23,3 +23,5 @@ c) Excecionalmente pode ser autorizado, mediante requerimento do órgão compete
 d) As disciplinas de Iniciação à Prática Vocal e de Prática Vocal do Curso Básico de Canto Gregoriano são lecionadas a grupos de dois a cinco alunos e a disciplina de Prática Instrumental é lecionada individualmente.
 
 e) Podem ser lecionadas em simultâneo a alunos de diferentes anos/graus disciplinas cuja natureza pode implicar a integração de alunos provenientes de diversos níveis e ou regimes de frequência.
+
+> Revogado pelo/a Artigo 50.º do/a [Portaria n.º 223-A/2018 - Diário da República n.º 149/2018, 1º Suplemento, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/223-a-2018-115886163), em vigor a partir de 2018-08-08

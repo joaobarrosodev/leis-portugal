@@ -19,3 +19,5 @@
 9 - Mediante o reconhecimento do carácter de excecionalidade do aluno pelo estabelecimento de ensino responsável pela lecionação da componente de formação vocacional, os alunos que, embora não tendo ainda concluído o 9.º ano de escolaridade, tenham obtido aprovação em todas as disciplinas da componente da formação vocacional dos Cursos Básicos de Dança, de Música ou de Canto Gregoriano e desde que cumpridas as demais normas de acesso aplicáveis, podem frequentar, em regime integrado ou articulado, disciplinas dos cursos de nível secundário nas áreas da Dança e da Música.
 
 10 - Nos casos previstos no número anterior, o aluno deve frequentar, no mínimo, três disciplinas das componentes de formação científica ou técnica-artística do plano de estudos do curso de nível secundário.
+
+> Revogado pelo/a Artigo 50.º do/a [Portaria n.º 223-A/2018 - Diário da República n.º 149/2018, 1º Suplemento, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/portaria/223-a-2018-115886163), em vigor a partir de 2018-08-08

@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Produção de efeitos](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Curso Básico de Dança - 2.º Ciclo](anexo-i/anexo.md)
 
 [Anexo II — Curso Básico de Dança - 3.º Ciclo](anexo-ii/anexo.md)
