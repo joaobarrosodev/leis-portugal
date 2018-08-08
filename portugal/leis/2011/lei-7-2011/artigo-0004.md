@@ -9,3 +9,5 @@ b) Solicitar o aperfeiçoamento do pedido;
 c) Rejeitar o pedido, quando da análise dos documentos instrutórios resultar que este manifestamente não se coaduna com as normas aplicáveis.
 
 2 - Caso tenha sido solicitado o aperfeiçoamento do pedido nos termos da alínea b) do número anterior, o conservador deve decidir o pedido no prazo de oito dias a contar da data da apresentação dos elementos adicionais.
+
+> Revogado pelo/a Artigo 18.º do/a [Lei n.º 38/2018 - Diário da República n.º 151/2018, Série I de 2018-08-07](https://diariodarepublica.pt/dr/detalhe/lei/38-2018-115933863), em vigor a partir de 2018-08-08
