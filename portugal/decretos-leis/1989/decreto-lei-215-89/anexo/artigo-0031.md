@@ -1,6 +1,14 @@
 ###### Artigo 31.º — Depósitos de instituições de crédito não residentes
 
-Ficam isentos de IRC os juros de depósitos a prazo efectuados em estabelecimentos legalmente autorizados a recebê-los por instituições de crédito não residentes.
+1 - Ficam isentos de IRC os juros de depósitos a prazo efectuados em estabelecimentos legalmente autorizados a recebê-los por instituições de crédito não residentes.
+
+2 - O benefício fiscal previsto no número anterior não é aplicável:
+
+a) Quando os titulares dos rendimentos obtidos sejam entidades com residência ou domicílio em país, território ou região a que se referem o n.º 1 do artigo 63.º-D da Lei Geral Tributária, aprovada pelo Decreto-Lei n.º 398/98, de 17 de dezembro, na sua redação atual;
+
+b) Quando as entidades não residentes e sem estabelecimento estável em território português sejam detidas, direta ou indiretamente, em mais de 25 %, por entidades residentes, exceto quando essa entidade seja residente noutro Estado-Membro da União Europeia, num Estado signatário do Acordo sobre Espaço Económico Europeu que esteja vinculado a cooperação administrativa no domínio da fiscalidade equivalente à estabelecida no âmbito da União Europeia ou num Estado com o qual tenha sido celebrada e se encontre em vigor convenção para evitar a dupla tributação que preveja a troca de informações.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 43/2018 - Diário da República n.º 153/2018, Série I de 2018-08-09](https://diariodarepublica.pt/dr/detalhe/lei/43-2018-115946548), em vigor a partir de 2018-08-10, produz efeitos a partir de 2018-07-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 

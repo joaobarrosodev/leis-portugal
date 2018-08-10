@@ -4,6 +4,8 @@
 
 2 - A diferença, quando positiva, entre o valor devido aquando do encerramento dos planos de poupança em acções e as importâncias entregues pelo subscritor está sujeita a retenção na fonte à taxa liberatória de 21,5 %, sem prejuízo da possibilidade de englobamento, por opção do sujeito passivo, caso em que o imposto retido tem a natureza de pagamento por conta.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 43/2018 - Diário da República n.º 153/2018, Série I de 2018-08-09](https://diariodarepublica.pt/dr/detalhe/lei/43-2018-115946548), em vigor a partir de 2018-08-10, produz efeitos a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01

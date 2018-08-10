@@ -20,6 +20,8 @@ d) «Criação líquida de postos de trabalho» a diferença positiva, num dado 
 
 6 - O regime previsto no n.º 1 só pode ser concedido uma única vez por trabalhador admitido nessa entidade ou noutra entidade com a qual existam relações especiais nos termos do artigo 63.º do Código do IRC.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 43/2018 - Diário da República n.º 153/2018, Série I de 2018-08-09](https://diariodarepublica.pt/dr/detalhe/lei/43-2018-115946548), em vigor a partir de 2018-08-10, produz efeitos a partir de 2018-07-01
+
 > Alterado pelo/a Artigo 119.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 10/2009 - Diário da República n.º 48/2009, Série I de 2009-03-10](https://diariodarepublica.pt/dr/detalhe/lei/10-2009-604822), em vigor a partir de 2009-01-01
