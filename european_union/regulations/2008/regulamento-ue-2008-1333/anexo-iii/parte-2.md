@@ -3,11 +3,13 @@
 | Número E do aditivo alimentar adicionado | Designação do aditivo alimentar | Teor máximo | Preparações de aditivos alimentares a que o aditivo alimentar pode ser adicionado |
 | --- | --- | --- | --- |
 | Quadro 1 |  | *quantum satis* | Todas as preparações de aditivos alimentares |
-| E 200 – E 203 | Ácido sórbico – sorbatos (quadro 2 da parte 6) | 1 500 mg/kg, estremes ou em combinação, na preparação; 15 mg/kg no produto final, expresso em ácido livre | Preparações de corantes |
-| E 210 | Ácido benzóico |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |
+| E 200 – 202 | Ácido sórbico – sorbato de potássio (quadro 2 da parte 6) | 1 500 mg/kg, estremes ou em combinação, na preparação; 15 mg/kg no produto final, expresso em ácido livre | Preparações de corantes |
+| E 210 | Ácido benzoico |  |  |
 | E 211 | Benzoato de sódio |  |  |
 | E 212 | Benzoato de potássio |  |  |
-| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#E0039) |
+| [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
+| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0039) |
 | E 320 | Butil-hidroxianisole (BHA) | 20 mg/kg, estremes ou em combinação (expresso em relação à matéria gorda) na preparação; 0,4 mg/kg no produto final (estremes ou em combinação) | Emulsionantes que contenham ácidos gordos |
 | E 321 | Butil-hidroxitolueno (BHT) |  |  |
 | E 338 | Ácido fosfórico | 40 000 mg/kg, estremes ou em combinação, na preparação (expresso em P2O5) | Preparações do corante E 163 antocianinas |

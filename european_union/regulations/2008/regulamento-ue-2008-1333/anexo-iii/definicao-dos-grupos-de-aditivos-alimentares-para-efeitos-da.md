@@ -123,9 +123,7 @@ Número E Designação
 
 E 200 Ácido sórbico
 
-E 202 Sorbato de potássio
-
-E 203 Sorbato de cálcio
+E 200 Sorbato de potássio
 
 Número E Designação
 

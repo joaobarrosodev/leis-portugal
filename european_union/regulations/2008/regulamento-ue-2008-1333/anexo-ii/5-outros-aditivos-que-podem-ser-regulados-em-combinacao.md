@@ -1,14 +1,12 @@
 ### 5. Outros aditivos que podem ser regulados em combinação
 
-a) E 200-203: Ácido sórbico – sorbatos (SA)
+a) E 200 – 202: Ácido sórbico – sorbato de potássio (SA)
 
 Número E Designação
 
 E 200 Ácido sórbico
 
 E 202 Sorbato de potássio
-
-E 203 Sorbato de cálcio
 
 b) E 210-213: Ácido benzóico – benzoatos (BA)
 
@@ -24,57 +22,41 @@ E 213 Benzoato de cálcio
 
 c) E 200-213: Ácido sórbico – sorbatos; ácido benzóico – benzoatos (SA + BA)
 
-Número E Designação
-
-E 200 Ácido sórbico
-
-E 202 Sorbato de potássio
-
-E 203 Sorbato de cálcio
-
-E 210 Ácido benzóico
-
-E 211 Benzoato de sódio
-
-E 212 Benzoato de potássio
-
-E 213 Benzoato de cálcio
+| Número E | Designação |
+| --- | --- |
+| E 200 | Ácido sórbico |
+| E 202 | Sorbato de potássio |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) ————— |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
+| E 210 | Ácido benzóico |
+| E 211 | Benzoato de sódio |
+| E 212 | Benzoato de potássio |
+| E 213 | Benzoato de cálcio |
 
 d) E 200-219: Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos (SA + BA + PHB)
 
-Número E Designação
+| Número E | Designação |
+| --- | --- |
+| E 200 | Ácido sórbico |
+| E 202 | Sorbato de potássio |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) ————— |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
+| E 210 | Ácido benzóico |
+| E 211 | Benzoato de sódio |
+| E 212 | Benzoato de potássio |
+| E 213 | Benzoato de cálcio |
+| E 214 | *p*-Hidroxibenzoato de etilo |
+| E 215 | *p*-Hidroxibenzoato de etilo sódico |
+| E 218 | *p*-Hidroxibenzoato de metilo |
+| E 219 | *p*-Hidroxibenzoato de metilo sódico |
 
-E 200 Ácido sórbico
-
-E 202 Sorbato de potássio
-
-E 203 Sorbato de cálcio
-
-E 210 Ácido benzóico
-
-E 211 Benzoato de sódio
-
-E 212 Benzoato de potássio
-
-E 213 Benzoato de cálcio
-
-E 214 *p*-Hidroxibenzoato de etilo
-
-E 215 *p*-Hidroxibenzoato de etilo sódico
-
-E 218 *p*-Hidroxibenzoato de metilo
-
-E 219 *p*-Hidroxibenzoato de metilo sódico
-
-e) E 200-203; 214-219: Ácido sórbico – sorbatos; *p*-hidroxibenzoatos (SA + PHB)
+e) E 200-202; 214-219: Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos (SA + PHB)
 
 Número E Designação
 
 E 200 Ácido sórbico
 
 E 202 Sorbato de potássio
-
-E 203 Sorbato de cálcio
 
 E 214 *p*-Hidroxibenzoato de etilo
 
@@ -167,7 +149,7 @@ l) E 338-341, E 343 e E 450-452: Ácido fosfórico – fosfatos – di, tri e po
 | E 340 | Fosfatos de potássio |
 | E 341 | Fosfatos de cálcio |
 | E 343 | Fosfatos de magnésio |
-| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#E0029) |
+| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0029) |
 | E 451 | Trifosfatos |
 | E 452 | Polifosfatos |
 | (^1^)Não se inclui o E 450 (ix) |  |
@@ -238,7 +220,7 @@ E 522 Sulfato de alumínio e potássio
 
 E 523 Sulfato de alumínio e amónio
 
-s.1) E 551 – 559: Dióxido de silício – silicatos ([^7^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#E0030))
+s.1) E 551 – 559: Dióxido de silício – silicatos ([^7^](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0030))
 
 Número E Designação
 
@@ -258,7 +240,7 @@ E 556 Silicato de alumínio e cálcio
 
 E 559 Silicato de alumínio (caulino)
 
-s.2) E 551 – 553: Dióxido de silício – silicatos ([^8^](http://publications.europa.eu/resource/cellar/414c6ecd-a403-4742-9f51-764379d6ebfa.0015.03/DOC_1#E0031))
+s.2) E 551 – 553: Dióxido de silício – silicatos ([^8^](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0031))
 
 Número E Designação
 

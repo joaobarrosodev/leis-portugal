@@ -34,7 +34,9 @@
 | **01.2** | **Produtos lácteos fermentados, não aromatizados, incluindo o leitelho natural não aromatizado (excepto leitelho esterilizado), não tratados termicamente após a fermentação** |  |  |  |  |
 | **01.3** | **Produtos lácteos fermentados, não aromatizados, tratados termicamente após a fermentação** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente coalhada |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente coalhada |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | **01.4** | **Produtos lácteos fermentados aromatizados, incluindo os produtos tratados termicamente** |  |  |  |  |
@@ -53,7 +55,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 300 | (1) (2) | Unicamente sobremesas à base de produtos lácteos não submetidos a tratamento térmico |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 300 | (1) (2) | Unicamente sobremesas à base de produtos lácteos não submetidos a tratamento térmico |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 297 | Ácido fumárico | 4 000 |  | Unicamente sobremesas com aromas de frutos |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di-, tri- e polifosfatos | 3 000 | (1) (4) |  |  |
 | E 355-357 | Ácido adípico – adipatos | 1 000 |  | Unicamente sobremesas com aromas de frutos |  |
@@ -175,7 +179,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Unicamente queijos não curados aromatizados |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 |  | Unicamente queijos não curados aromatizados |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 234 | Nisina | 10 |  | Unicamente Mascarpone |  |
 | E 260 | Ácido acético | *quantum satis* |  | Unicamente Mozzarella |  |
 | E 270 | Ácido láctico | *quantum satis* |  | Unicamente Mozzarella |  |
@@ -207,8 +213,10 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente queijo de pasta vermelha marmoreada (ou jaspeada) |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente queijos pré-embalados, em fatias e cortados; queijos em camadas e queijos com adição de géneros alimentícios |  |
-| E 200-203 | Ácido sórbico – sorbatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente queijos pré-embalados, em fatias e cortados; queijos em camadas e queijos com adição de géneros alimentícios |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 234 | Nisina | 12,5 | (29) |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 235 | Natamicina | 1 mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  | Unicamente no tratamento externo de queijos de pasta dura, semidura e semimole não cortados |  |
@@ -255,7 +263,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.4** | **Queijos de soro de leite** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1), (2) | Unicamente queijos pré-embalados, em fatias; queijos em camadas e queijos com adição de géneros alimentícios |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente queijos pré-embalados, em fatias; queijos em camadas e queijos com adição de géneros alimentícios |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 251-252 | Nitratos | 150 | (30) | Unicamente leite para queijo de pasta dura, semidura e semimole |  |
 | E 260 | Ácido acético | *quantum satis* |  |  |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
@@ -284,7 +294,9 @@
 | E 160a | Carotenos | *quantum satis* |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  |  |  |
 | E 160b | Anato, bixina, norbixina | 15 |  |  |  |
-| E 200- 203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 234 | Nisina | 12,5 | (29) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) |  |  |
 | E 427 | Goma de cássia | 2 500 |  |  |  |
@@ -312,8 +324,10 @@
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente produtos curados de cor laranja, amarela e branco-creme |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente produtos de pasta vermelha marmoreada (ou jaspeada) |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  | Unicamente produtos curados |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente produtos não curados; produtos curados pré-embalados, em fatias; produtos curados em camadas e produtos curados com adição de géneros alimentícios |  |
-| E 200-203 | Ácido sórbico – sorbatos | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente produtos não curados; produtos curados pré-embalados, em fatias; produtos curados em camadas e produtos curados com adição de géneros alimentícios |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | *quantum satis* |  | Unicamente no tratamento da superfície de produtos curados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 234 | Nisina | 12,5 | (29) | Unicamente produtos curados e fundidos |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 235 | Natamicina | 1 mg/dm^2^ de superfície (ausente a 5 mm de profundidade) |  | Unicamente no tratamento externo de produtos à base de queijo de pasta dura, semidura e semimole não cortados |  |
@@ -337,8 +351,10 @@
 | **01.8** | **Sucedâneos de produtos lácteos, incluindo branqueadores para bebidas** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | *quantum satis* | (1) (2) | Unicamente sucedâneos de queijo (apenas tratamento da superfície) |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente sucedâneos de queijo à base de proteínas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente sucedâneos de queijo à base de proteínas |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | *quantum satis* | (1) (2) | Unicamente sucedâneos de queijo (apenas tratamento da superfície) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 251-252 | Nitratos | 150 | (30) | Unicamente sucedâneos de queijo à base de produtos lácteos |  |
 | E 280-283 | Ácido propiónico – propionatos | *quantum satis* |  | Unicamente sucedâneos de queijo (apenas tratamento da superfície) |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente sucedâneos de natas batidas |  |
@@ -423,8 +439,10 @@
 | E 100 | Curcumina | *quantum satis* |  | Excepto manteiga com teor reduzido de matéria gorda |  |
 | E 160a | Carotenos | *quantum satis* |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Excepto manteiga com teor reduzido de matéria gorda |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente emulsões gordas (excepto manteiga) com 60 % ou mais de matérias gordas |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente emulsões gordas com menos de 60 % de matérias gordas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente emulsões gordas (exceto manteiga) com 60 % ou mais de matérias gordas |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente emulsões gordas com menos de 60 % de matérias gordas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 310-320 | Galatos, TBHQ e BHA, estremes ou em combinação | 200 | (1) (2) | Unicamente gorduras para fritura |  |
 | E 321 | Butil-hidroxitolueno (BHT) | 100 |  | Unicamente gorduras para fritura |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente matérias gordas para barrar |  |
@@ -524,8 +542,9 @@
 | **04.1.1** | **Frutas e produtos hortícolas frescos e inteiros** |  |  |  |  |
 | [▼M25](http://publications.europa.eu/resource/celex/32013R0510) |  |  |  |  |  |
 | E 172 | Óxidos e hidróxidos de ferro | 6 |  | Unicamente como intensificador de contraste para a marcação de citrinos, melões e romãs, a fim de: — repetir todos ou alguns elementos informativos obrigatórios exigidos pela legislação da União e/ou pelo direito nacional, — e/ou — indicar voluntariamente a marca comercial, método de produção, o código PLU, o código QR e/ou o código de barras Período de aplicação: A partir de 24 de junho de 2013. |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 20 |  | Unicamente no tratamento da superfície de citrinos frescos não descascados |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 20 |  | Unicamente no tratamento da superfície de citrinos frescos não descascados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 10 | (3) | Unicamente uvas de mesa, líchias frescas (medido em relação às partes comestíveis) e mirtilos (apenas *Vaccinium corymbosum*) |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente milho doce embalado em vácuo |  |
 | E 445 | Ésteres de glicerol de colofónia | 50 |  | Unicamente no tratamento da superfície de citrinos |  |
@@ -597,7 +616,9 @@
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente conservas de frutos vermelhos |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente frutas secas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente frutas secas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente coco seco |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos hortícolas de cor branca, transformados, incluindo leguminosas |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente cogumelos secos |  |
@@ -639,10 +660,14 @@
 | E 160a | Carotenos | *quantum satis* |  | Unicamente produtos hortícolas (excepto azeitonas) |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente produtos hortícolas (excepto azeitonas) |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente produtos hortícolas (excepto azeitonas) |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente produtos hortícolas (excepto azeitonas) |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente azeitonas e preparações à base de azeitona |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 2 000 | (1) (2) | Unicamente produtos hortícolas (exceto azeitonas) |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente azeitonas e preparações à base de azeitona |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente azeitonas e preparações à base de azeitona |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente azeitonas e preparações à base de azeitona |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente azeitonas e preparações à base de azeitona |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Excepto azeitonas e pimentos amarelos em salmoura |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 500 | (3) | Unicamente pimentos amarelos em salmoura |  |
 | E 579 | Gluconato ferroso | 150 | (56) | Unicamente azeitonas escurecidas por oxidação |  |
@@ -809,11 +834,14 @@
 | E 163 | Antocianinas | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
 | E 171 | Dióxido de titânio | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
 | E 172 | Óxidos e hidróxidos de ferro | *quantum satis* |  | Apenas sucedâneos de ovas de peixe à base de algas marinhas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente preparações de frutas e produtos hortícolas, incluindo preparações à base de algas, molhos à base de frutas, *aspic* e exceto purés, mousses, compotas, saladas e produtos similares, em lata ou em frasco |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente preparações de frutas e produtos hortícolas, incluindo preparações à base de algas, molhos à base de frutas, *aspic* e excepto purés, mousses, compotas, saladas e produtos similares, em lata ou em frasco |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente preparações à base de algas e azeitonas e preparações à base de azeitona |  |
 | E 210-213 | Ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente beterraba-vermelha cozida |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente preparações à base de azeitona |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente preparações à base de azeitona |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos hortícolas de cor branca e cogumelos, transformados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente frutas secas reidratadas, líchias e *mostarda di frutta* |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 300 | (3) | Unicamente polpa de cebola, de alho e de chalota |  |
@@ -881,7 +909,9 @@
 | **04.2.5** | **Doces, geleias, citrinadas e produtos semelhantes** |  |  |  |  |
 | **04.2.5.1** | **Doces extra e geleias extra, tal como definidos na Directiva 2001/113/CE** |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente doces, geleias e citrinadas com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente doces, geleias e citrinadas produzidos com fruta tratada com sulfitos |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
@@ -942,7 +972,9 @@
 | E 161b | Luteína | 100 | (31) | Excepto creme de castanha |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Excepto creme de castanha |  |
 | E 163 | Antocianinas | *quantum satis* |  | Excepto creme de castanha |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos para barrar com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; pastas para barrar; *mermeladas* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente produtos com baixo teor de açúcar e produtos semelhantes de baixo valor calórico ou sem açúcar; *mermeladas* **◄** |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente doces, geleias e citrinadas produzidos com fruta tratada com sulfitos |  |
@@ -1015,8 +1047,10 @@
 | E 142 | Verde S | 100 | (31) | Excepto *crème de pruneaux* |  |
 | E 160d | Licopeno | 10 | (31) | Excepto *crème de pruneaux* |  |
 | E 161b | Luteína | 100 | (31) | Excepto *crème de pruneaux* |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Outras pastas de barrar de frutas, *mermeladas* |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) | Unicamente marmelada |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Outras pastas de barrar de frutas, *mermeladas* |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) | Unicamente marmelada |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Outras pastas de barrar de frutas, *mermeladas* |  |
 | E 210-213 | Ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente *dulce de membrillo* |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) |  |  |
@@ -1090,8 +1124,9 @@
 | [▼M56](http://publications.europa.eu/resource/celex/32015R1378) |  |  |  |  |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente grânulos e flocos secos de batata |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente grânulos e flocos secos de batata |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente massa de batata e pedaços de batata pré-fritos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente massa de batata e pedaços de batata pré-fritos |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 400 | (3) | Unicamente produtos à base de batata desidratados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 25 | (1) | Unicamente batata desidratada |  |
@@ -1182,8 +1217,10 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 174 | Prata | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria |  |
 | E 175 | Ouro | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria |  |
-| E 200-219 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos | 1 500 | (1) (2) (5) | Excepto fruta e produtos hortícolas confitados, cristalizados ou glaceados |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente fruta e produtos hortícolas confitados, cristalizados ou glaceados |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-219 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos; *p*-hidroxibenzoatos | 1 500 | (1) (2) (5) | Exceto fruta e produtos hortícolas confitados, cristalizados ou glaceados |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente fruta e produtos hortícolas confitados, cristalizados ou glaceados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente fruta e produtos hortícolas, angélicas e cascas de citrinos confitados, cristalizados ou glaceados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos de confeitaria à base de xarope de glucose (transferência apenas a partir do xarope de glucose) |  |
 | E 297 | Ácido fumárico | 1 000 |  | Unicamente produtos de confeitaria à base de açúcar |  |
@@ -1341,7 +1378,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 300 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 297 | Ácido fumárico | 2 000 |  |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* | (1) (4) |  |  |
@@ -1442,8 +1481,10 @@
 | E 173 | Alumínio | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria à base de açúcar para a decoração de bolos e de produtos de pastelaria |  |
 | E 174 | Prata | *quantum satis* |  | Unicamente produtos para decoração de chocolates |  |
 | E 175 | Ouro | *quantum satis* |  | Unicamente produtos para decoração de chocolates |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente coberturas (xaropes para panquecas, xaropes aromatizados para batidos de leite e gelados; produtos semelhantes) |  |
-| E 200-219 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos | 1 500 | (1) (2) (5) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente coberturas (xaropes para panquecas, xaropes aromatizados para batidos de leite e gelados; produtos semelhantes) |  |
+| E 200-219 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos; *p*-hidroxibenzoatos | 1 500 | (1) (2) (5) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente produtos de confeitaria à base de xarope de glucose (transferência apenas a partir do xarope de glucose) |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 40 | (3) | Unicamente coberturas (xaropes para panquecas, xaropes aromatizados para batidos de leite e gelados; produtos semelhantes) |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Unicamente recheios de fruta para produtos de pastelaria |  |
@@ -1646,8 +1687,8 @@
 | **06.4.4** | ***Gnocchi* de batata** |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | Grupo I | Aditivos |  |  | Exceto *gnocchi* de batata frescos refrigerados |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 270 | Ácido láctico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
 | E 304 | Ésteres de ácidos gordos do ácido ascórbico | quantum satis |  | Unicamente *gnocchi* de batata frescos refrigerados |  |
@@ -1657,7 +1698,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.4.5** | **Recheios para massas alimentícias (raviole e produtos semelhantes)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) |  |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32012R1149) |  |  |  |  |  |
 | E 392 | Extratos de [**►C4**](http://publications.europa.eu/resource/celex/32012R1149R%2801%29) alecrim**◄** | 250 | (41) (46) | Unicamente em recheios para massas alimentícias secas recheadas Período de aplicação: A partir de 25 de dezembro de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1691,7 +1733,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 20 |  | Unicamente polmes para revestimento |  |
 | E 160d | Licopeno | 30 |  | Unicamente polmes para revestimento |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 12 000 | (1) (4) |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
@@ -1709,8 +1753,10 @@
 | **06.7** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Cereais pré-cozinhados ou transformados**◄**** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente *polenta* |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente *semmelknödelteig* |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente *polenta* |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente *Semmelknödelteig* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente cereais pré-cozinhados**◄** |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente arroz e produtos à base de arroz pré-embalados e prontos a consumir, para venda a retalho |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
@@ -1722,7 +1768,8 @@
 | **07.1.** | **Pão** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto produtos das categorias 7.1.1 e 7.1.2 |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente pão de malte |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente pão pré-embalado em fatias e pão de centeio, [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Produtos de panificação e pastelaria**◄** parcialmente cozidos pré-embalados destinados à venda a retalho e pão com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** destinado à venda a retalho |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente pão pré-embalado em fatias e pão de centeio, produtos de panificação e pastelaria parcialmente cozidos pré-embalados destinados à venda a retalho e pão com valor energético reduzido destinado à venda a retalho |  |
 | [▼M64](http://publications.europa.eu/resource/celex/32016R0683) |  |  |  |  |  |
 | E 280-283 | Ácido propiónico — propionatos | 3 000 | (1) (6) | Unicamente pão pré-embalado em fatias e pão de centeio |  |
 | E 280-283 | Ácido propiónico — propionatos | 2 000 | (1) (6) | Unicamente pão com valor energético reduzido; pão parcialmente cozido pré-embalado; pãezinhos, «tortillas» e pão pita pré-embalados; *pølsebrød*, *boller* e *dansk flutes* pré-embalados |  |
@@ -1788,7 +1835,8 @@
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 25 |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente produtos com uma actividade da água superior a 0,65 |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente produtos com uma atividade da água superior a 0,65 |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre — sulfitos | 50 | (3) | Unicamente bolachas e biscoitos secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1964,7 +2012,9 @@
 | E 160a | Carotenos | 20 |  | Unicamente enchidos |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | 10 |  | Unicamente enchidos |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente enchidos |  |
-| E 200-219 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos | *quantum satis* | (1) (2) | Tratamento da superfície de produtos à base de carne secos |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-219 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos; *p*-hidroxibenzoatos | *quantum satis* | (1) (2) | Unicamente tratamento da superfície de produtos à base de carne secos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 235 | Natamicina | 1 | (8) | Unicamente tratamento da superfície de enchidos curados e secos |  |
 | E 249-250 | Nitritos | 150 | (7) |  |  |
 | E 251-252 | Nitratos | 150 | (7) |  |  |
@@ -2009,10 +2059,10 @@
 | E 160a | Carotenos | 20 |  | Unicamente enchidos, patês e terrinas de carne |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | 10 |  | Unicamente enchidos, patês e terrinas de carne |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente enchidos, patês e terrinas de carne |  |
-| E 200-203; 214-219 | Ácido sórbico – sorbatos; *p*-hidroxibenzoatos | 1 000 | (1) (2) | Unicamente patês |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente *aspic* |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| E 200-219 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos | *quantum satis* | (1) (2) | Unicamente tratamento da superfície de produtos à base de carne secos |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) | Unicamente patês |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente *aspic* |  |
+| E 200-219 | Ácido sórbico – sorbato de potássio; ácido benzoico – benzoatos; *p*-hidroxibenzoatos | *quantum satis* | (1) (2) | Unicamente tratamento da superfície de produtos à base de carne secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente *aspic* |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
@@ -2088,8 +2138,10 @@
 | E 104 | Amarelo de quinoleína | 10 | (62) | Unicamente invólucros comestíveis |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  | Unicamente invólucros comestíveis |  |
-| E 200-203 | Ácido sórbico – sorbatos | *quantum satis* |  | Unicamente invólucros à base de colagénio com uma actividade da água superior a 0,6 |  |
-| E 200-203; 214-219 | Ácido sórbico – sorbatos; *p*-hidroxibenzoatos | 1 000 | (1) (2) | Unicamente revestimentos gelatinosos de produtos à base de carne (cozinhados, curados ou secos) |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | *quantum satis* |  | Unicamente invólucros à base de colagénio com uma atividade da água superior a 0,6 |  |
+| E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) | Unicamente revestimentos gelatinosos de produtos à base de carne (cozinhados, curados ou secos) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 4 000 | (1) (4) | Unicamente agentes de revestimento para carne |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 339 | Fosfatos de sódio | 12 600 | (4) (89) | Unicamente em invólucros naturais para enchidos |  |
@@ -2298,11 +2350,11 @@
 | E 163 | Antocianinas | *quantum satis* | (37) | Unicamente peixe fumado |  |
 | E 160d | Licopeno | 10 |  | Unicamente sucedâneos de salmão |  |
 | E 160d | Licopeno | 30 |  | Unicamente pastas de peixe e de crustáceos, crustáceos pré-cozidos, surimi, peixe fumado |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | *Aspic* |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente peixe salgado seco |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente semiconservas de peixe e produtos da pesca, incluindo moluscos, crustáceos, surimi e pastas de peixe e de crustáceos; crustáceos e moluscos cozidos |  |
-| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
-| E 200-213 | Ácido sórbico — sorbatos; Ácido benzoico — benzoatos | 6 000 | (1) (2) | Unicamente *Crangon crangon* e *Crangon vulgaris*, cozidos |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | *Aspic* |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 200 | (1) (2) | Unicamente peixe salgado seco |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 2 000 | (1) (2) | Unicamente semiconservas de peixe e produtos da pesca, incluindo moluscos, crustáceos, surimi e pastas de peixe e de crustáceos; crustáceos e moluscos cozidos |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 6 000 | (1) (2) | Unicamente *Crangon crangon* e *Crangon vulgaris*, cozidos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente crustáceos e moluscos cozidos |  |
 | [▼M51](http://publications.europa.eu/resource/celex/32015R0538) |  |  |  |  |  |
@@ -2385,7 +2437,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 200 | (61) | Exceto ovas de esturjão (caviar) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  | Excepto ovas de esturjão (caviar) |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente semiconservas à base de peixe, incluindo produtos à base de ovas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 2 000 | (1) (2) | Unicamente semiconservas à base de peixe, incluindo produtos à base de ovas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 284 | Ácido bórico | 4 000 | (54) | Unicamente ovas de esturjão (caviar) |  |
 | E 285 | Tetraborato de sódio (bórax) | 4 000 | (54) | Unicamente ovas de esturjão (caviar) |  |
 | E 315 | Ácido eritórbico | 1 500 | (9) | Unicamente conservas e semiconservas à base de peixe |  |
@@ -2416,9 +2470,10 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 5 000 | (1) (2) | Unicamente ovos líquidos (claras, gemas ou ovos inteiros) |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 5 000 | (1) (2) | Unicamente ovos líquidos (claras, gemas ou ovos inteiros) |  |
 | E 234 | Nisina | 6,25 |  | Unicamente ovos líquidos pasteurizados (claras, gemas ou ovos inteiros) |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) | Unicamente ovos líquidos (claras, gemas ou ovos inteiros) |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) |  |  |
@@ -2477,7 +2532,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 961 | Neotame | *quantum satis* |  |  |  |
 | E 962 | Sal de aspartame-acessulfame | *quantum satis* |  |  |  |
-| E 200-219 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos; *p*-hidroxibenzoatos | 500 | (1) (2) | Unicamente se o teor de água for superior a 75 % |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-219 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos; *p*-hidroxibenzoatos | 500 | (1) (2) | Unicamente se o teor de água for superior a 75 % |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 330 | Ácido cítrico | *quantum satis* |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
 | E 407 | Carragenina | *quantum satis* |  |  |  |
@@ -2687,7 +2744,9 @@
 | E 104 | Amarelo de quinoleína | 10 | (62) | Unicamente temperos, por exemplo pó de caril, mistura para *tandoori* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 50 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente temperos à base de sumos de citrinos |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 200 | (1) (13) |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
@@ -2723,8 +2782,9 @@
 | E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 50 | (61) |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 35 | (61) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 250 | (3) | Excepto mostarda de Dijon |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 500 | (3) | Unicamente mostarda de Dijon |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (41) (46) |  |  |
@@ -2760,7 +2820,9 @@
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 50 |  |  |  |
 | E 160d | Licopeno | 20 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente sopas líquidas e caldos (não enlatados) |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 500 | (1) (2) | Unicamente sopas líquidas e caldos (não enlatados) |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente sopas e caldos desidratados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) |  |  |
 | E 363 | Ácido succínico | 5 000 |  |  |  |
@@ -2807,10 +2869,12 @@
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 30 | (64) | Unicamente em *pickles* e *picalilli* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 50 |  | Excepto molhos à base de tomate |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente molhos emulsionados com menos de 60 % de matérias gordas |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas; molhos não emulsionados |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente molhos emulsionados com menos de 60 % de matérias gordas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente molhos emulsionados com menos de 60 % de matérias gordas |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas; molhos não emulsionados |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 2 000 | (1) (2) | Unicamente molhos emulsionados com menos de 60 % de matérias gordas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente molhos emulsionados com menos de 60 % de matérias gordas |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) |  |  |
@@ -2826,7 +2890,7 @@
 | E 426 | Hemicelulose de soja | 30 000 |  | Unicamente molhos emulsionados |  |
 | E 432-436 | Polissorbatos | 5 000 | (1) | Unicamente molhos emulsionados |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) |  |  |
-| [▼M78](http://publications.europa.eu/resource/celex/32018R0682) |  |  |  |  |  |
+| [▼M79](http://publications.europa.eu/resource/celex/32018R0682) |  |  |  |  |  |
 | E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente molhos emulsionados |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 491-495 | Ésteres de sorbitano | 5 000 | (1) | Unicamente molhos emulsionados |  |
@@ -2834,7 +2898,7 @@
 | E 951 | Aspartame | 350 |  |  |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 | (52) |  |  |
 | E 955 | Sucralose | 450 |  |  |  |
-| [▼M77](http://publications.europa.eu/resource/celex/32018R0677) |  |  |  |  |  |
+| [▼M78](http://publications.europa.eu/resource/celex/32018R0677) |  |  |  |  |  |
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
@@ -2867,7 +2931,9 @@
 | **12.7** | **Saladas e pastas de barrar salgadas** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 350 |  | Unicamente *Feinkostsalat* |  |
 | E 951 | Aspartame | 350 |  | Unicamente *Feinkostsalat* |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 | (52) | Unicamente *Feinkostsalat* |  |
@@ -2897,7 +2963,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Unicamente sucedâneos de carne e peixe à base de proteínas vegetais |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  | Unicamente sucedâneos de carne e peixe à base de proteínas vegetais |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente sucedâneos de carne, peixe, crustáceos, cefalópodes e queijo à base de proteínas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente sucedâneos de carne, peixe, crustáceos, cefalópodes e queijo à base de proteínas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente sucedâneos de carne, peixe, crustáceos e cefalópodes |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente gelatina |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) | Unicamente bebidas à base de proteínas vegetais |  |
@@ -3174,7 +3242,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 200 |  |  |  |
 | E 406 | Ágar-ágar | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias |  |
@@ -3224,7 +3294,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 200 |  |  |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) |  |  |
@@ -3279,8 +3351,10 @@
 | **14.1.2** | **Sumos de frutos, tal como definidos na Directiva 2001/112/CE, e sumos de produtos hortícolas** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente sumos de produtos hortícolas |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  | Unicamente sumo de uva |  |
-| E 200-203 | Ácido sórbico – sorbatos | 500 | (1) (2) | Unicamente s*ød … saft* e *sødet … saft* |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) | Unicamente sumo de uva não fermentado para utilização como vinho de missa |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 500 | (1) (2) | Unicamente *sød … saft* e *sødet … saft* |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 2 000 | (1) (2) | Unicamente sumo de uva não fermentado para utilização como vinho de missa |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente s*ød … saft* e *sødet … saft* |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 2 000 | (3) | Unicamente sumo de uva concentrado para fabrico de vinho caseiro |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente sumos de laranja, toranja, maçã e ananás, para distribuição avulsa em estabelecimentos de restauração |  |
@@ -3297,8 +3371,10 @@
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | **14.1.3** | **Néctares de frutos, tal como definidos na Directiva 2001/112/CE, néctares de produtos hortícolas e produtos semelhantes** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente néctares de produtos hortícolas; os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
-| E 200-203 | Ácido sórbico – sorbatos | 300 | (1) (2) | Unicamente xaropes de frutos tradicionais suecos e finlandeses |  |
-| E 200-203 | Ácido sórbico – sorbatos | 250 | (1) (2) | Unicamente xaropes de frutos tradicionais suecos; o teor máximo aplica-se caso também se tenha usado E 210-213, ácido benzóico – benzoatos |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 250 | (1) (2) | Unicamente xaropes de frutos tradicionais suecos; o teor máximo aplica-se caso também se tenha usado E 210 – 213, ácido benzoico – benzoatos |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 300 | (1) (2) | Unicamente xaropes de frutos tradicionais suecos e finlandeses |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 150 | (1) (2) | Unicamente xaropes de frutos tradicionais suecos e finlandeses |  |
 | E 270 | Ácido láctico | 5 000 |  |  |  |
 | E 296 | Ácido málico | *quantum satis* |  | Unicamente xaropes de frutos tradicionais suecos e finlandeses |  |
@@ -3344,8 +3420,10 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Exceto leite com chocolate e produtos de malte |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 12 |  | Excepto bebidas para diluir |  |
-| E 200-203 | Ácido sórbico – sorbatos | 300 | (1) (2) | Excepto bebidas de base láctea |  |
-| E 200-203 | Ácido sórbico – sorbatos | 250 | (1) (2) | O teor máximo aplica-se caso também se tenha usado E 210-213, ácido benzóico – benzoatos |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 250 | (1) (2) | O teor máximo aplica-se caso também se tenha usado E 210 – 213, ácido benzoico – benzoatos |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 300 | (1) (2) | Exceto bebidas de base láctea |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 150 | (1) (2) | Excepto bebidas de base láctea |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) | Unicamente a quantidade transferida a partir de concentrados em bebidas não-alcoólicas aromatizadas que contenham sumos de frutos |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente bebidas não-alcoólicas aromatizadas que contenham pelo menos 235 g/l de xarope de glicose |  |
@@ -3422,7 +3500,9 @@
 | E 904 | Goma laca | *quantum satis* |  | Unicamente como agente de revestimento de café em grão |  |
 | **14.1.5.2** | **Outros** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Excepto chá em folhas não aromatizado; incluindo café aromatizado de preparação instantânea; os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados em bebidas |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 600 | (1) (2) | Unicamente chá líquido concentrado e infusões líquidas concentradas de frutos e plantas |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 600 | (1) (2) | Unicamente chá líquido concentrado e infusões líquidas concentradas de frutos e plantas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) | Unicamente chá líquido concentrado |  |
 | E 297 | Ácido fumárico | 1 000 |  | Unicamente produtos instantâneos para preparação de infusões de plantas e chás aromatizados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) | Unicamente bebidas à base de café destinadas a máquinas de distribuição automática; chás instantâneos e infusões de plantas instantâneas |  |
@@ -3455,7 +3535,9 @@
 | E 150c | Caramelo de amónia | 9 500 |  | Unicamente *Bière de table/Tafelbier/Table beer* (com um teor original de mosto inferior a 6 %); *brown ale, porter, stout* e *old ale* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente cerveja sem álcool; cerveja em barril, contendo mais de 0,5 % de açúcares fermentáveis e/ou sumos ou concentrados de fruta adicionados |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente cerveja em barril, contendo mais de 0,5 % de açúcares fermentáveis e/ou sumos ou concentrados de fruta adicionados |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente cerveja em barril, contendo mais de 0,5 % de açúcares fermentáveis e/ou sumos ou concentrados de fruta adicionados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 20 | (3) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 |  | Unicamente cerveja com segunda fermentação no barril |  |
 | E 270 | Ácido láctico | *quantum satis* |  |  |  |
@@ -3475,7 +3557,7 @@
 | E 961 | Neotame | 20 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; «Bière de table/Tafelbier/Table Beer» (com um teor original de mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 miliequivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
-| E 969 | Advantame | 6 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; « Bière de table/Tafelbier/Table Beer »(com um teor original do mosto inferior a 6 %) com exclusão da« Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo« oud bruin» |  |
+| E 969 | Advantame | 6 |  | Unicamente cerveja sem álcool ou com um teor alcoólico não superior a 1,2 % vol; « Bière de table/Tafelbier/Table Beer »(com um teor original do mosto inferior a 6 %) com exclusão da «Obergäriges Einfachbier»; cervejas com uma acidez mínima de 30 mili-equivalentes, expressos em NaOH; cervejas pretas do tipo «oud bruin» |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 25 | (52) | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
 | E 951 | Aspartame | 25 |  | Unicamente cerveja com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** |  |
@@ -3502,7 +3584,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **14.2.2** | **Vinho e outros produtos definidos no Regulamento (CE) n.º 1234/2007, bem como os seus sucedâneos sem álcool** |  |  |  |  |
 | A utilização de aditivos é autorizada ao abrigo do Regulamento (CE) n.º 1234/2007 do Conselho, da Decisão 2006/232/CE do Conselho, do Regulamento (CE) n.º 606/2009 da Comissão e das respectivas medidas de execução |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente produtos sem álcool |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente produtos sem álcool |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32012R0570) |  |  |  |  |  |
 | E 210-213 | Ácido benzoico – benzoatos | 200 | (1) (2) | Unicamente produtos sem álcool Período de aplicação: A partir de 19 de julho de 2012 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3521,7 +3604,9 @@
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (64) | Exceto *cidre bouché* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *cidre bouché* |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) |  |  |
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
@@ -3563,8 +3648,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 1 | (61) |  |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
 | E 160d | Licopeno | 10 |  | Exceto *wino owocowe markowe* |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 260 | (3) | Unicamente vinho artesanal (*made wine*) |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
@@ -3589,7 +3675,9 @@
 | **14.2.5** | **Hidromel** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Os aditivos E 420, E 421, E 953, E 965, E 966, E 967 e E 968 não podem ser utilizados |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (24) |  |  |
@@ -3662,8 +3750,8 @@
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 163 | Antocianinas | quantum satis |  | Unicamente *americano* |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) |  |  |
 | [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3706,8 +3794,8 @@
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 150a-d | Caramelos | quantum satis |  | Exceto *sangria, clarea, zurra* |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) |  |  |
 | [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3738,7 +3826,8 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 10 |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) |  |  |
 | [▼M36](http://publications.europa.eu/resource/celex/32014R0059) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre - sulfitos | 200 | (3) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -3772,8 +3861,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
@@ -3848,7 +3937,9 @@
 | E 160b | Anato, bixina, norbixina | 10 |  | Excepto aperitivos salgados extrudidos ou expandidos |  |
 | E 160b | Anato, bixina, norbixina | 20 |  | Unicamente aperitivos salgados extrudidos ou expandidos |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-203; 214-219 | Ácido sórbico – sorbatos; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente aperitivos à base de cereais ou de batata |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente aperitivos à base de cereais |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
@@ -3865,7 +3956,7 @@
 | E 951 | Aspartame | 500 |  |  |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 100 | (52) |  |  |
 | E 955 | Sucralose | 200 |  |  |  |
-| [▼M77](http://publications.europa.eu/resource/celex/32018R0677) |  |  |  |  |  |
+| [▼M78](http://publications.europa.eu/resource/celex/32018R0677) |  |  |  |  |  |
 | E 957 | Taumatina | 5 |  | Unicamente como intensificador de sabor |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
@@ -3900,7 +3991,9 @@
 | Grupo III | Corantes com um teor máximo em combinação | 100 |  | Unicamente frutos de casca rija revestidos e salgados |  |
 | E 160b | Anato, bixina, norbixina | 10 |  | Unicamente frutos de casca rija revestidos e salgados |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-203; 214-219 | Ácido sórbico – sorbatos; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) | Unicamente frutos de casca rija revestidos |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) | Unicamente frutos de casca rija revestidos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente frutos de casca rija marinados |  |
 | E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
@@ -3955,9 +4048,11 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 1 000 | (1) (2) | Unicamente *Frugtgrød, Rote Grütze* e *Pasha* |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) | Unicamente *Ostkaka* |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 300 | (1) (2) | Unicamente sobremesas à base de produtos lácteos não submetidos a tratamento térmico |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente *Frugtgrød, Rote Grütze* e *Pasha* |  |
+| E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente *Ostkaka* |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 300 | (1) (2) | Unicamente sobremesas à base de produtos lácteos não submetidos a tratamento térmico |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente *Frugtgrød* e *Rote Grütze* |  |
 | E 234 | Nisina | 3 |  | Unicamente pudins de semolina e tapioca e produtos semelhantes |  |
 | E 280-283 | Ácido propiónico – propionatos | 1 000 | (1) (6) | Unicamente *Christmas pudding* |  |
@@ -4026,7 +4121,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 35 | (61) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente produtos fornecidos em forma seca e que contenham preparações de vitamina A e de combinações de vitaminas A e D |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente produtos fornecidos em forma seca e que contenham preparações de vitamina A e de combinações de vitaminas A e D |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
@@ -4106,7 +4203,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| E 200-213 | Ácido sórbico – sorbatos; ácido benzóico – benzoatos | 2 000 | (1) (2) |  |  |
+| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
+| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 2 000 | (1) (2) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
