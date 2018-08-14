@@ -4,7 +4,7 @@
 
 2 - A Conservatória dos Registos Centrais envia à DGAI cópia dos assentos de perda de cidadania portuguesa dos cidadãos maiores de 17 anos.
 
-3 - A Direcção-Geral da Administração da Justiça, do Ministério da Justiça, envia à DGAI informação dos cidadãos que sejam privados dos seus direitos políticos por decisão judicial transitada em julgado, bem como dos cidadãos que, encontrando-se nessa situação, completem 17 anos.
+3 - A Direção-Geral da Administração da Justiça envia à administração eleitoral da Secretaria-Geral do Ministério da Administração Interna informação dos cidadãos que sejam privados dos seus direitos políticos por decisão judicial transitada em julgado, bem como dos cidadãos que, encontrando-se nessa situação, completem 17 anos.
 
 4 - O Instituto das Tecnologias de Informação na Justiça, I. P., comunica à DGAI a relação dos cidadãos falecidos, bem como dos cidadãos que completem 17 anos.
 
@@ -21,5 +21,7 @@
 10 - As entidades referidas nos n.os 2, 3, 4 e 5 também comunicam à DGAI quaisquer factos determinantes da reaquisição da capacidade eleitoral activa.
 
 11 - Compete à DGAI, através do SIGRE, disponibilizar às comissões recenseadoras a informação relativa às alterações que decorram dos casos previstos nos n.os 2, 3, 4, 8, 9 e 10 do presente artigo.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2018 - Diário da República n.º 155/2018, Série I de 2018-08-13](https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385), em vigor a partir de 2018-08-14
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

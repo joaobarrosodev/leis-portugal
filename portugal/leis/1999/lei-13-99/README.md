@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-02-07 | Lei n.º 3/2002 |
 | 2005-09-09 | Lei Orgânica n.º 4/2005 |
 | 2008-10-26 | Lei n.º 47/2008 |
+| 2018-08-14 | Lei n.º 47/2018 |

@@ -2,9 +2,9 @@
 
 1 - A BDRE é constituída pelos seguintes dados identificativos dos eleitores, comunicados pelos respectivos sistemas de identificação nacional ou pelas comissões recenseadoras:
 
-a) Número de inscrição;
+a) (Revogada.)
 
-b) Designação da comissão recenseadora e ou posto de recenseamento onde está inscrito;
+b) Designação da comissão recenseadora e posto de recenseamento onde está inscrito;
 
 c) Nome completo;
 
@@ -34,7 +34,7 @@ o) Número de telefone, telemóvel e endereço electrónico, desde que obtidos c
 
 a) Para os eleitores referidos nas alíneas c) e d) do artigo 4.º, título de residência válido comprovativo do tempo mínimo de residência fixado na Lei Eleitoral dos Órgãos das Autarquias Locais;
 
-b) Menção de «eleitor do Presidente da República» nos casos de inscrições efectuadas em comissão recenseadora sediada no estrangeiro, conforme o disposto no artigo 42.º;
+b) (Revogada.)
 
 c) Menção da opção feita pelos eleitores da União Europeia não nacionais do Estado Português, nos termos do disposto no n.º 5 do artigo 37.º;
 
@@ -42,8 +42,14 @@ d) A informação relativa à capacidade eleitoral activa;
 
 e) Menção de que é titular do estatuto de igualdade de direitos políticos;
 
-f) A opção feita pelos cidadãos portugueses recenseados em países da União Europeia, nos termos do disposto no n.º 1 do artigo 44.º
+f) A opção feita pelos cidadãos portugueses recenseados em países da União Europeia, nos termos do disposto no artigo 44.º;
 
-3 - Para efeitos de verificação da identificação, eliminação de inscrições indevidas, por mudança de morada, por óbito ou pela detecção de situações irregulares, a DGAI, em colaboração com as entidades públicas competentes, assegura a interconexão entre a BDRE e os outros sistemas de informação relevantes, a qual é efectuada, unicamente, quanto às categorias de dados referidos no presente artigo e fazendo-se de acordo com as regras e procedimentos previstos na presente lei.
+g) A opção feita pelos cidadãos portugueses residentes no estrangeiro entre votar presencialmente ou votar por via postal nas eleições para a Assembleia da República, nos termos da respetiva lei eleitoral.
+
+3 - Para efeitos de verificação da identificação, eliminação ou alteração de inscrições, por cancelamento de inscrição voluntária, por mudança de morada, por óbito ou pela deteção de situações irregulares, a administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, em colaboração com as entidades públicas competentes, assegura a interconexão entre a BDRE e os outros sistemas de informação relevantes, a qual é efetuada, unicamente, quanto às categorias de dados referidos no presente artigo e de acordo com as regras e procedimentos previstos na presente lei.
+
+4 - Os serviços do cartão de cidadão asseguram a existência de campo que permita aos cidadãos nacionais residentes no estrangeiro assinalarem se pretendem permanecer inscritos no recenseamento.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2018 - Diário da República n.º 155/2018, Série I de 2018-08-13](https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385), em vigor a partir de 2018-08-14
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

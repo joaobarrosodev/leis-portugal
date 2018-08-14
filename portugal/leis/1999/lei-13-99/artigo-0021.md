@@ -18,6 +18,8 @@ g) Prestar esclarecimentos aos eleitores sobre os aspectos atinentes ao recensea
 
 h) Publicitar a informação sobre a organização do recenseamento.
 
-2 - Às comissões recenseadoras sediadas no estrangeiro compete ainda remeter à DGAI, através do SIGRE, os dados respeitantes ao recenseamento eleitoral dos cidadãos previstos na alínea a) do artigo 4.º para inserção na BDRE.
+2 - Às comissões recenseadoras sediadas no estrangeiro compete ainda remeter à administração eleitoral da Secretaria-Geral do Ministério da Administração Interna, através do SIGRE, os dados respeitantes ao recenseamento eleitoral dos cidadãos nacionais detentores de bilhete de identidade que aí promovam as suas inscrições.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2018 - Diário da República n.º 155/2018, Série I de 2018-08-13](https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385), em vigor a partir de 2018-08-14
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26

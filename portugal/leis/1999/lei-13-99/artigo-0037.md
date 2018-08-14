@@ -1,10 +1,10 @@
 ###### Artigo 37.º — Teor da inscrição
 
-1 - Quando a inscrição não seja automática é efectuada, através do SIGRE, mediante o preenchimento dos campos de informação seguintes:
+1 - Quando não seja automática, a inscrição é efetuada através do SIGRE, mediante o preenchimento dos campos de informação seguintes:
 
-a) Número de inscrição;
+a) (Revogada.)
 
-b) Designação da comissão recenseadora e ou posto de recenseamento onde está inscrito;
+b) Designação da comissão recenseadora e posto de recenseamento onde está inscrito;
 
 c) Nome completo;
 
@@ -34,13 +34,15 @@ o) Número de telefone, telemóvel e endereço electrónico, desde que obtidos c
 
 a) Para os eleitores referidos nas alíneas c) e d) do artigo 4.º, título de residência válido, comprovativo do tempo mínimo de residência fixado na Lei Eleitoral dos Órgãos das Autarquias Locais;
 
-b) Menção de «eleitor do Presidente da República» nos casos de inscrições efectuadas em comissão recenseadora sediada no estrangeiro, conforme o disposto no artigo 42.º;
+b) (Revogada.)
 
 c) Menção da opção feita pelos eleitores da União Europeia não nacionais do Estado Português, nos termos do disposto no n.º 5 do presente artigo;
 
-d) A opção feita pelos cidadãos portugueses recenseados em países da União Europeia, nos termos do disposto no n.º 1 do artigo 44.º
+d) A opção feita pelos cidadãos portugueses recenseados em países da União Europeia, nos termos do disposto no artigo 44.º;
 
-3 - A identificação para efeitos de inscrição dos eleitores referidos nas alíneas c) e d) do artigo 4.º faz-se exclusivamente através do título de residência válido emitido pelo Serviço de Estrangeiros e Fronteiras, do Ministério da Administração Interna.
+e) A opção feita pelos cidadãos portugueses residentes no estrangeiro entre votar presencialmente ou votar por via postal nas eleições para a Assembleia da República, nos termos da respetiva lei eleitoral.
+
+3 - A identificação para efeitos de inscrição dos eleitores referidos nas alíneas c) e d) do artigo 4.º faz-se exclusivamente através do título de residência válido emitido pelo SEF.
 
 4 - Quando a inscrição respeitar a cidadão estrangeiro, este deve ainda apresentar declaração formal, especificando:
 
@@ -53,6 +55,8 @@ c) Que não se encontra privado do direito de voto no Estado de origem, exceptua
 5 - No caso de o eleitor da União Europeia não nacional do Estado Português manifestar a vontade de exercer o direito de voto nas eleições para o Parlamento Europeu, a declaração formal especificará ainda que o eleitor apenas exercerá esse direito de voto em Portugal e não se encontra privado do mesmo no Estado membro de origem, sendo tal opção devidamente anotada na BDRE.
 
 6 - Os eleitores que desejem alterar a opção referida no número anterior devem declará-lo junto da comissão recenseadora respectiva, que a comunica à BDRE.
+
+> Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2018 - Diário da República n.º 155/2018, Série I de 2018-08-13](https://diariodarepublica.pt/dr/detalhe/lei/47-2018-116029385), em vigor a partir de 2018-08-14
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 47/2008 - Diário da República n.º 165/2008, Série I de 2008-08-27](https://diariodarepublica.pt/dr/detalhe/lei/47-2008-453269), em vigor a partir de 2008-10-26
 
