@@ -13,3 +13,5 @@ b) Na componente de formação científica do Curso Secundário de Canto.
 4 - As disciplinas de Oferta Complementar podem ser lecionadas, consoante as suas características e a sua integração no currículo, em qualquer dos anos de escolaridade.
 
 5 - Os estabelecimentos de ensino informam a Agência Nacional para a Qualificação e o Ensino Profissional, I. P. (ANQEP, I. P.), da proposta da(s) disciplina(s) de Oferta Complementar que pretendem oferecer, nos termos e condições constantes de orientações a transmitir por aquele organismo.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

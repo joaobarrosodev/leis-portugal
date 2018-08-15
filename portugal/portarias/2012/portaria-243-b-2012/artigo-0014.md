@@ -15,3 +15,5 @@
 7 - Compete ao conselho pedagógico ou equivalente definir o elenco das disciplinas referidas no número anterior, o qual deve constar do regulamento interno.
 
 8 - Os estabelecimentos de ensino secundário geral devem aceitar os alunos que se matriculem em cursos secundários nas áreas da dança ou da música em regime articulado, em escolas do ensino artístico especializado da música com as quais tenham estabelecido protocolos.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

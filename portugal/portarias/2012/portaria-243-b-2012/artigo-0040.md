@@ -13,3 +13,5 @@
 6 - O órgão competente de direção ou gestão do estabelecimento de ensino pode determinar, sempre que o considere justificado, a repetição da reunião do conselho de turma, informando sobre os motivos que fundamentam tal determinação.
 
 7 - Se, após a repetição da reunião, subsistirem factos que, no entender do órgão competente de direção ou gestão do estabelecimento de ensino, impeçam a ratificação das deliberações do conselho de turma, deve a situação ser apreciada em reunião do conselho pedagógico ou equivalente.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

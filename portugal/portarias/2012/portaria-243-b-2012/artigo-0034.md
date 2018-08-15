@@ -43,3 +43,5 @@ a) No caso de disciplinas anuais, considera-se o aluno aprovado, sem atribuiçã
 b) No caso de disciplinas plurianuais, considera-se o aluno aprovado ou em condições de progredir na disciplina, conforme se trate ou não do ano terminal da mesma, sem atribuição de classificação nesse ano curricular;
 
 c) Para efeitos de atribuição de classificação final de disciplina, no caso referido na alínea anterior, considera-se a classificação obtida ou a média aritmética simples, arredondada às unidades, das classificações obtidas no ano ou anos em que foi atribuída classificação, exceto se a classificação final for inferior a 10 valores, caso em que o aluno realiza prova de equivalência à frequência.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

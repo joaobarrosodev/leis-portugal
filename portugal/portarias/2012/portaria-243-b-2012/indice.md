@@ -4,7 +4,11 @@
 
 ### Capítulo I — Objeto, organização e funcionamento
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
@@ -28,6 +32,8 @@
 
 #### Secção II — Admissão de alunos
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 [Artigo 11.º — Disposições comuns](artigo-0011.md)
 
 [Artigo 12.º — Disposições específicas do curso secundário de dança](artigo-0012.md)
@@ -38,6 +44,8 @@
 
 #### Secção III — Constituição de turmas
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 [Artigo 15.º — Disposições comuns](artigo-0015.md)
 
 [Artigo 16.º — Disposições específicas do curso secundário de dança](artigo-0016.md)
@@ -46,7 +54,11 @@
 
 ### Capítulo III — Avaliação
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 #### Secção I — Processo de avaliação
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
 
 [Artigo 18.º — Intervenientes](artigo-0018.md)
 
@@ -57,6 +69,8 @@
 [Artigo 21.º — Registo, tratamento e análise da informação](artigo-0021.md)
 
 #### Secção II — Especificidades da avaliação
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
 
 [Artigo 22.º — Avaliação sumativa interna](artigo-0022.md)
 
@@ -80,6 +94,8 @@
 
 #### Secção III — Efeitos da avaliação
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 [Artigo 32.º — Avaliação sumativa interna](artigo-0032.md)
 
 [Artigo 33.º — Classificação final das disciplinas](artigo-0033.md)
@@ -96,6 +112,8 @@
 
 #### Secção IV — Conselho de turma
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 [Artigo 39.º — Constituição e funcionamento](artigo-0039.md)
 
 [Artigo 40.º — Registo das classificações e ratificação das deliberações](artigo-0040.md)
@@ -106,9 +124,13 @@
 
 #### Secção V — Conclusão
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 [Artigo 43.º — Conclusão e certificação](artigo-0043.md)
 
 ### Capítulo IV — Disposições transitórias e finais
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
 
 [Artigo 44.º — Norma transitória](artigo-0044.md)
 

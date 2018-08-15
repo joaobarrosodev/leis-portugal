@@ -14,4 +14,6 @@ b) Na disciplina bienal de Filosofia da componente de formação geral.
 
 5 - As condições de admissão às provas mencionadas no número anterior bem como os procedimentos específicos e os preceitos a observar no desenvolvimento das mesmas são os estabelecidos na legislação em vigor para os alunos do nível secundário de educação.
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 419-B/2012 - Diário da República n.º 246/2012, 1º Suplemento, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/419-b-2012-292693), em vigor a partir de 2012-12-21

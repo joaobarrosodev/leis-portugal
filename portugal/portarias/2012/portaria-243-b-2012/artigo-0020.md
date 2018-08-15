@@ -31,3 +31,5 @@ a) Na disciplina de Português, a componente de oralidade tem um peso de 25 % no
 b) Nas disciplinas de Língua Estrangeira e Português Língua Não Materna (PLNM) a componente de oralidade tem um peso de 30 % no cálculo da classificação a atribuir em cada momento formal de avaliação, nos termos da alínea a) do n.º 4 do artigo 22.º
 
 7 - São obrigatórios momentos formais de avaliação da dimensão prática ou experimental, integrados no processo de ensino, nas disciplinas em que tal seja definido, de acordo com orientações da Agência Nacional para a Qualificação e o Ensino Profissional, I. P. (ANQEP, I. P.).
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

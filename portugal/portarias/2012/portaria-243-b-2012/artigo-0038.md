@@ -21,3 +21,5 @@ c) Tenham frequentado o Curso Secundário de Dança, de Música, de Canto ou de 
 d) Se verifique a manutenção da situação do incumprimento do dever de assiduidade por parte do aluno, cumpridos por parte do estabelecimento de ensino os procedimentos inerentes à ultrapassagem do limite de faltas injustificadas previsto na lei.
 
 7 - Os alunos que, por motivo de força maior devidamente comprovado, se encontrem numa das situações referidas nas alíneas a), b) ou c) do número anterior podem, mediante requerimento apresentado ao órgão competente de direção ou gestão do estabelecimento de ensino que ministra as componentes de formação científica e técnica-artística, renovar a matrícula, desde que tal seja aprovado pelo conselho pedagógico ou equivalente e, no caso dos alunos que se encontrem na situação descrita na alínea c), a renovação de matrícula não acarrete aumento de encargos para o erário público.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

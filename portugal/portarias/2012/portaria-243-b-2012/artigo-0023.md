@@ -17,3 +17,5 @@ c) Decisão, conforme os casos, sobre a progressão nas disciplinas ou transiç�
 5 - A decisão quanto à classificação final a atribuir a cada aluno é da competência do conselho de turma.
 
 6 - Compete ao diretor de turma coordenar o processo de tomada de decisões relativas a esta forma de avaliação sumativa e garantir a sua natureza globalizante, bem como o respeito pelos critérios de avaliação referidos no n.º 1 do artigo 19.º
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

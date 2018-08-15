@@ -15,3 +15,5 @@ e) Sem prejuízo do disposto na alínea seguinte, as disciplinas frequentadas ou
 f) Os estabelecimentos de ensino podem definir a transição entre disciplinas dos planos de estudos em extinção que não constam dos anexos viii e ix e disciplinas de oferta complementar ou disciplinas de opção dos planos de estudos aprovados pela presente portaria.
 
 2 - Até à homologação referida no n.º 4 do artigo 2.º, aplicam-se os programas atualmente em vigor, com ajustamentos, caso seja necessário.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

@@ -27,3 +27,5 @@ Assim:
 Ao abrigo da alínea c) do n.º 1 e do n.º 3 do artigo 6.º e do n.º 6 do artigo 23.º do Decreto-Lei n.º 139/2012, de 5 de julho;
 
 Manda o Governo, pelo Ministro da Educação e Ciência, o seguinte:
+
+> Nota: [Artigo 55.º, Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173) A revogação da presente Portaria produz efeitos a partir do ano letivo de: 2018/2019, no que respeita ao 10.º ano de escolaridade; 2019/2020, no que respeita ao 11.º ano de escolaridade; e 2020/2021, no que respeita ao 12.º ano de escolaridade.

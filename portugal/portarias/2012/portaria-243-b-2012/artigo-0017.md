@@ -15,3 +15,5 @@ c) O número mínimo de alunos, por disciplina, em Educação Vocal e Técnica V
 d) As disciplinas de Coro Gregoriano e de Prática de Canto Gregoriano são disciplinas de conjunto.
 
 4 - Excecionalmente, pode ser autorizado, consoante as características das disciplinas e mediante requerimento do órgão competente de direção ou gestão do estabelecimento de ensino dirigido aos serviços do Ministério da Educação e Ciência competentes, o funcionamento em termos diferentes dos expressos nas alíneas do número anterior.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

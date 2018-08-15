@@ -26,4 +26,6 @@
 
 13 - A aprovação na disciplina, na situação considerada no número anterior, verifica-se quando o aluno obtém naquela prova uma classificação igual ou superior a 10 valores.
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 > Retificado pelo/a [Declaração de Retificação n.º 58/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/58-2012-176365), produz efeitos a partir de 2012-08-18

@@ -7,3 +7,5 @@
 3 - Os critérios de avaliação constituem referenciais comuns no interior de cada escola, sendo operacionalizados pelo conselho de turma.
 
 4 - O órgão competente de direção ou gestão da escola assegura a divulgação dos critérios aos vários intervenientes.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

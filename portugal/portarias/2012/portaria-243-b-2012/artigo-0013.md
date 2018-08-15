@@ -21,3 +21,5 @@ a) Em regime integrado ou articulado, desde que, em todas as disciplinas das com
 b) Em regime supletivo, com idade não superior a 23 anos de idade, em 31 de agosto do ano letivo anterior àquele em que se matriculam, independentemente do ano e nível de escolaridade frequentado.
 
 4 - Podem ser admitidos alunos em regime supletivo em condições distintas das expressas nas alíneas b) dos n.os 2 e 3 do presente artigo, desde que os mesmos não sejam objeto de financiamento público.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

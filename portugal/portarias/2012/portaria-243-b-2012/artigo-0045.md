@@ -23,3 +23,5 @@ i) O Despacho n.º 51/SERE/89, de 26 de agosto;
 j) O Despacho n.º 65/SERE/90, de 23 de outubro;
 
 k) O Despacho n.º 19592/2004, de 17 de setembro.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

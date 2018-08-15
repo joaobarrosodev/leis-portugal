@@ -7,3 +7,5 @@
 3 - A FCT realiza-se, preferencialmente, em posto de trabalho, em companhias de dança profissionais, empresas ou noutras organizações, sob a forma de experiências de trabalho pontuais ou sob a forma de estágio.
 
 4 - A FCT pode ainda assumir a forma de simulação de um conjunto de atividades profissionais relevantes para o perfil de saída do curso a desenvolver em condições similares às do contexto real de trabalho.
+
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15

@@ -14,4 +14,6 @@ O plano de estudos apresenta, para referência e para efeito exemplificativo, a 
 
 > Nota: [Declaração de Retificação n.º 58/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/58-2012-176365) Na alínea f) do anexo n.º 1 - Curso Secundário de Dança - Parte A, onde se lê: «f) O aluno está obrigado a frequentar, no 11.º e 12.º ano, uma das disciplinas. Excetua-se a ressalva constante na alínea b).» deve ler-se: «f) O aluno está obrigado a frequentar, nos 11.º e 12.º anos, uma das disciplinas. Excetua-se a ressalva constante na alínea b).
 
+> Revogado pelo/a Artigo 55.º do/a [Portaria n.º 229-A/2018 - Diário da República n.º 156/2018, 1º Suplemento, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/portaria/229-a-2018-116068173), em vigor a partir de 2018-08-15
+
 > Retificado pelo/a [Declaração de Retificação n.º 58/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/58-2012-176365), produz efeitos a partir de 2012-08-18
