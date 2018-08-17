@@ -14,11 +14,11 @@ e) Concretização da componente a que se refere a alínea b) do n.º 1 do artig
 
 f Regimes de precedências e de avaliação de conhecimentos no curso de mestrado;
 
-g) Regime de prescrição do direito à inscrição, tendo em consideração, no ensino público e quando aplicável, o disposto sobre esta matéria na Lei n.º 37/2003, de 22 de agosto, alterada pelas Leis n.os 49/2005, de 30 de agosto, e 62/2007, de 10 de setembro;
+g) Regime de prescrição do direito à inscrição, tendo em consideração, no ensino público e quando aplicável, o disposto sobre esta matéria na Lei n.º 37/2003, de 22 de agosto, na sua redação atual;
 
 h) Processo de nomeação do orientador ou dos orientadores, condições em que é admitida a co-orientação e regras a observar na orientação;
 
-i) Regras sobre a apresentação e entrega da dissertação, do trabalho de projecto ou do relatório de estágio, e sua apreciação;
+i) Regras sobre a apresentação e entrega da dissertação, do trabalho de projeto ou do relatório de estágio, e sua apreciação, sem prejuízo do disposto no artigo 46.º-D;
 
 j) Prazos máximos para a realização do acto público de defesa da dissertação, do trabalho de projecto ou do relatório de estágio;
 
@@ -33,6 +33,8 @@ n) Elementos que constam obrigatoriamente dos diplomas e cartas de curso;
 o) Prazo de emissão do diploma, da carta de curso e do suplemento ao diploma;
 
 p) Processo de acompanhamento pelos órgãos pedagógico e científico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), em vigor a partir de 2018-08-17
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 

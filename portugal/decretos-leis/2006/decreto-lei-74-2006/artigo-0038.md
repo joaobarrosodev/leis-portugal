@@ -1,6 +1,6 @@
 ###### Artigo 38.º — Normas regulamentares do doutoramento
 
-O órgão legal e estatutariamente competente de cada universidade ou instituto universitário aprova as normas relativas às seguintes matérias:
+O órgão legal e estatutariamente competente de cada instituição de ensino superior aprova as normas relativas às seguintes matérias:
 
 a) Regras sobre a admissão no ciclo de estudos, em especial as condições de natureza académica e curricular, as normas de candidatura e os critérios de selecção;
 
@@ -12,7 +12,7 @@ d) Processo de registo do tema do doutoramento;
 
 e) Condições de preparação da tese ou da apresentação dos trabalhos previstos nas alíneas a) e b) do n.º 2 do artigo 31.º;
 
-f) Regras sobre a apresentação e entrega da tese ou dos trabalhos previstos nas alíneas a) e b) do n.º 2 do artigo 31.º e sua apreciação;
+f) Regras sobre a apresentação e entrega da tese ou dos trabalhos previstos nas alíneas a) e b) do n.º 2 do artigo 31.º e sua apreciação, sem prejuízo do disposto no artigo 46.º-D;
 
 g) Regras sobre os prazos máximos para a realização do acto público de defesa da tese ou dos trabalhos previstos nas alíneas a) e b) do n.º 2 do artigo 31.º;
 
@@ -25,6 +25,8 @@ j) Processo de atribuição da qualificação final;
 l) Elementos que constam obrigatoriamente dos diplomas e cartas doutorais;
 
 m) Prazo de emissão do diploma, da carta doutoral e do suplemento ao diploma;
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), em vigor a partir de 2018-08-17
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 

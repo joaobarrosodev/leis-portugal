@@ -16,6 +16,8 @@
 
 [Artigo 4.º — Graus académicos e diplomas](artigo-0004.md)
 
+[Artigo 4.º-A — Ofertas formativas](artigo-0004-a.md)
+
 ### Capítulo II — Licenciatura
 
 [Artigo 5.º — Grau de licenciado](artigo-0005.md)
@@ -89,6 +91,8 @@
 [Artigo 37.º — Titulação do grau de doutor](artigo-0037.md)
 
 [Artigo 38.º — Normas regulamentares do doutoramento](artigo-0038.md)
+
+[Artigo 38.º-A — Orientação](artigo-0038-a.md)
 
 ### Capítulo V — Diploma de técnico superior profissional
 
@@ -216,19 +220,23 @@
 
 [Artigo 46.º-C — Estudantes em regime de tempo parcial](artigo-0046-c.md)
 
+[Artigo 46.º-D — Entrega de dissertações, trabalhos de projetos, relatórios e teses em formato digital](artigo-0046-d.md)
+
 [Artigo 47.º — Professores recrutados através de concursos de provas públicas no âmbito do ensino politécnico](artigo-0047.md)
 
 [Artigo 48.º — Regras aplicáveis ao funcionamento dos júris](artigo-0048.md)
 
 [Artigo 49.º — Registo de graus e diplomas, certidões e cartas](artigo-0049.md)
 
-[Artigo 49.º-A — Plataforma eletrónica de registo](artigo-0049-a.md)
+[Artigo 49.º-A — Plataforma de registo de graus, diplomas, teses e dissertações](artigo-0049-a.md)
 
 [Artigo 50.º — Depósito legal](artigo-0050.md)
 
 [Artigo 51.º — Línguas estrangeiras](artigo-0051.md)
 
 [Artigo 51.º-A — Financiamento](artigo-0051-a.md)
+
+[Artigo 51.º-B — Fixação de taxas e emolumentos](artigo-0051-b.md)
 
 ## Título III — Acreditação e entrada em funcionamento dos ciclos de estudos
 
@@ -241,6 +249,8 @@
 [Artigo 54.º-A — Procedimento de acreditação e registo de ciclos de estudos](artigo-0054-a.md)
 
 [Artigo 55.º — Modalidades de acreditação](artigo-0055.md)
+
+[Artigo 55.º-A — Ciclos de estudos autorizados a funcionar no estrangeiro](artigo-0055-a.md)
 
 [Artigo 56.º — Financiamento](artigo-0056.md)
 
@@ -318,7 +328,7 @@
 
 [Artigo 76.º-B — Entrada em funcionamento das alterações](artigo-0076-b.md)
 
-[Artigo 76.º-C — Instrução do processo de registo](artigo-0076-c.md)
+[Artigo 76.º-C — Instrução do processo de registo e publicação](artigo-0076-c.md)
 
 [Artigo 77.º — Início de funcionamento](artigo-0077.md)
 

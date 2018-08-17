@@ -1,14 +1,14 @@
 ###### Artigo 34.º — Júri do doutoramento
 
-1 - A tese, ou os trabalhos previstos nas alíneas a) e b) do n.º 2 do artigo 31.º, são objeto de apreciação e discussão pública por um júri nomeado pelo órgão legal e estatutariamente competente da universidade ou do instituto universitário.
+1 - A tese ou os trabalhos previstos nas alíneas a) e b) do n.º 2 do artigo 31.º são objeto de apreciação e discussão pública por um júri nomeado pelo órgão legal e estatutariamente competente da instituição de ensino superior.
 
 2 - O júri de doutoramento é constituído:
 
-a) Pelo reitor, que preside, ou por quem ele nomeie para esse fim;
+a) Pelo dirigente máximo da instituição de ensino superior, que preside, ou por quem ele nomeie para esse fim;
 
 b) Por um mínimo de quatro vogais doutorados, podendo um destes ser o orientador;
 
-3 - Sempre que exista mais do que um orientador apenas um pode integrar o júri.
+3 - Nos ciclos de estudos em associação com instituições de ensino superior estrangeiras, sempre que existir mais do que um orientador, podem participar dois orientadores no júri, sendo nessa situação o júri constituído por um mínimo de seis vogais doutorados.
 
 4 - (Revogado).
 
@@ -27,6 +27,8 @@ a) Quando seja professor ou investigador na área ou áreas científicas do cicl
 b) Em caso de empate.
 
 10 - Das reuniões do júri são lavradas actas, das quais constam os votos de cada um dos seus membros e a respectiva fundamentação, que pode ser comum a todos ou a alguns membros do júri.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2018-116068879), em vigor a partir de 2018-08-17
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 63/2016 - Diário da República n.º 176/2016, Série I de 2016-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2016-75319452), em vigor a partir de 2016-09-14
 
