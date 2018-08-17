@@ -1,0 +1,35 @@
+###### Artigo 11.º — Instrução de candidaturas de beneficiários diretos
+
+1 - As candidaturas dos beneficiários diretos referidos no artigo 25.º do Decreto-Lei n.º 37/2018 para construção, reabilitação ou aquisição de habitação própria e permanente são instruídas, nomeadamente, com os seguintes elementos:
+
+a) Elementos de identificação da pessoa ou das pessoas que integram o agregado habitacional nos termos do n.º 3 do artigo 17.º do Decreto-Lei n.º 135/99, de 22 de abril, na sua redação atual, incluindo, designadamente, atestado médico de incapacidade multiúso, no caso de indicação de pessoa com grau de incapacidade permanente igual ou superior a 60 %;
+
+b) Informação referida no n.º 2 do artigo 6.º da presente portaria e códigos de identificação atribuídos pelo município ao agregado e às pessoas que o integram;
+
+c) Caracterização da situação habitacional indigna da pessoa ou do agregado;
+
+d) Pedido de apoio e solução habitacional proposta, com previsão do valor das correspondentes despesas nos termos do artigo 14.º do Decreto-Lei n.º 37/2018;
+
+e) Comprovativos da titularidade do terreno ou da habitação, nos casos de candidatura a apoio para construção ou reabilitação;
+
+f) Declaração dos outros cotitulares, ou de quem os represente, nas situações previstas no n.º 2 do artigo 32.º do Decreto-Lei n.º 37/2018, aceitando a sua intervenção no processo para autorização da contratação dos financiamentos ou concedendo essa autorização com menção ao conhecimento das condições legais aplicáveis;
+
+g) Comprovativos do encargo com empréstimos em curso, garantidos por hipoteca constituída sobre o terreno ou a habitação objeto das obras;
+
+h) No caso de obras, cópia de três orçamentos, com indicação do orçamento adotado e de fundamentação sucinta da escolha;
+
+i) Parecer do município sobre a solução habitacional proposta, designadamente quanto:
+
+i) À sua adequação ao caso concreto;
+
+ii) À participação do município na promoção da solução habitacional, se for o caso, com indicação da forma adotada para o efeito nos termos do artigo 61.º do Decreto-Lei n.º 37/2018;
+
+iii) À inexistência ou inadequação de resposta para o beneficiário em habitação municipal ou no âmbito de uma solução habitacional promovida por outra entidade, no caso de aquisição ou aquisição e reabilitação de uma habitação ao abrigo do disposto no artigo 33.º do Decreto-Lei n.º 37/2018;
+
+iv) Às medidas complementares de avaliação da taxa de esforço e de acompanhamento técnico e social consideradas necessárias para a estabilidade da solução habitacional pelos serviços municipais e ou sociais competentes.
+
+2 - Quando a solução habitacional proposta for de aquisição ou aquisição e reabilitação de uma habitação, o IHRU, I. P., pode optar por atribuir uma habitação adequada à pessoa ou ao agregado em substituição da solução habitacional solicitada, nos termos do artigo 33.º do Decreto-Lei n.º 37/2018.
+
+3 - No caso da alínea g) do n.º 1 do presente artigo, cabe ao IHRU, I. P., por iniciativa própria ou do município competente, assegurar que não é excedida a taxa de esforço estabelecida na parte final do n.º 1 do artigo 38.º do Decreto-Lei n.º 37/2018, podendo para tal propor a reformulação da candidatura, designadamente através do aumento do prazo do empréstimo, do montante da comparticipação ou de outra solução habitacional.
+
+4 - No caso de pessoas e agregados habitacionais que preencham os requisitos de elegibilidade do programa 1.º Direito e tenham a sua residência própria e permanente em frações integradas em prédios nos quais qualquer das entidades previstas nas alíneas a) e b) do artigo 26.º do Decreto-Lei n.º 37/2018 seja igualmente proprietária de outras frações, esta entidade, se necessário com a participação do município competente, pode apoiar ou agir em representação daquelas pessoas e agregados na apresentação de pedidos de apoio financeiro para a reabilitação das respetivas frações e ou da quota-parte das partes comuns do prédio em que aquelas se integram, bem como ao nível da promoção da reabilitação.
