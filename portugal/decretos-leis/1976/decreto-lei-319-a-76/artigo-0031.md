@@ -2,11 +2,13 @@
 
 1. A cada freguesia corresponde uma assembleia de voto.
 
-2 - As assembleias de voto das freguesias com um número de eleitores sensivelmente superior a 1000 são divididas em secções de voto, de modo que o número de eleitores de cada uma não ultrapasse sensivelmente esse limite.
+2 - As assembleias de voto das freguesias com um número de eleitores sensivelmente superior a 1500 são divididas em secções de voto, de modo que o número de eleitores de cada uma não ultrapasse sensivelmente esse limite.
 
 3 - Até ao 35.º dia anterior ao dia da eleição, o presidente da câmara municipal determina os desdobramentos previstos no número anterior, comunicando-os imediatamente à correspondente junta de freguesia.
 
 4 - Da decisão referida no número anterior cabe recurso, a interpor no prazo de dois dias, por iniciativa das juntas de freguesia ou de, pelo menos, 10 eleitores de qualquer assembleia de voto, para o tribunal da comarca com jurisdição na sede do distrito ou Região Autónoma, que decide em definitivo e em igual prazo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
 
 > Alterado pelo/a Artigo 3.º do/a [Lei Orgânica n.º 1/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2011-146220), em vigor a partir de 2011-12-01
 

@@ -106,6 +106,8 @@
 
 [Artigo 35.º — Mesas das assembleias e secções de voto](artigo-0035.md)
 
+[Artigo 35.º-A — Mesas de voto antecipado em mobilidade](artigo-0035-a.md)
+
 [Artigo 36.º — (Delegados das candidaturas)](artigo-0036.md)
 
 [Artigo 37.º — (Designação dos delegados das candidaturas)](artigo-0037.md)
@@ -196,15 +198,15 @@
 
 [Artigo 70.º — Presencialidade e pessoalidade do voto](artigo-0070.md)
 
-[Artigo 70.º-A — Voto antecipado](artigo-0070-a.md)
+[Artigo 70.º-A — Voto antecipado em mobilidade](artigo-0070-a.md)
 
-[Artigo 70.º-B — Modo de exercício do direito de voto antecipado por razões profissionais](artigo-0070-b.md)
+[Artigo 70.º-B — Voto antecipado](artigo-0070-b.md)
 
-[Artigo 70.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0070-c.md)
+[Artigo 70.º-C — Modo de exercício do direito de voto antecipado em mobilidade em território nacional](artigo-0070-c.md)
 
-[Artigo 70.º-D — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0070-d.md)
+[Artigo 70.º-D — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0070-d.md)
 
-[Artigo 70.º — Modo de exercício do direito de voto antecipado por estudantes](artigo-0070-e.md)
+[Artigo 70.º-E — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0070-e.md)
 
 [Artigo 71.º — (Unicidade de voto)](artigo-0071.md)
 
@@ -240,7 +242,7 @@
 
 [Artigo 85.º — (Proibição da presença de força armada e casos em que pode ser requisitada)](artigo-0085.md)
 
-[Artigo 86.º — (Boletins de voto)](artigo-0086.md)
+[Artigo 86.º — Boletins de voto e matrizes em braille](artigo-0086.md)
 
 [Artigo 86.º-A — Boletins de voto no estrangeiro](artigo-0086-a.md)
 
