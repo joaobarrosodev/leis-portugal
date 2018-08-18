@@ -4,6 +4,12 @@
 
 [Artigo 1.º](artigo-0001.md)
 
+[Artigo 2.º](artigo-0002.md)
+
+[Artigo 3.º](artigo-0003.md)
+
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ## Título I — Âmbito e capacidade eleitoral
@@ -599,9 +605,3 @@
 [Artigo 235.º — Aplicação](anexo/artigo-0235.md)
 
 [Anexo — Recibo comprovativo do voto antecipado](anexo-2/anexo.md)
-
-[Artigo 2.º](artigo-0002.md)
-
-[Artigo 3.º](artigo-0003.md)
-
-[Assinatura](assinatura.md)
