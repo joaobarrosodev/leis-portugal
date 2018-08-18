@@ -1,10 +1,16 @@
-###### Artigo 79.º — Pessoalidade e presencialidade do voto
+###### Artigo 79.º — Modo de exercício do direito de voto
 
 1 - O direito de voto é exercido directamente pelo cidadão eleitor.
 
 2 - Sem prejuízo do disposto no artigo 97.º, não é admitida nenhuma forma de representação ou delegação no exercício do direito de sufrágio.
 
-3 - O direito de voto é exercido presencialmente pelo cidadão eleitor, salvo o disposto quanto ao modo de exercício do voto antecipado.
+3 - O direito de voto dos eleitores residentes no território nacional é exercido presencialmente.
+
+4 - Os eleitores residentes no estrangeiro exercem o direito de voto presencialmente ou pela via postal, consoante optem junto da respetiva comissão recenseadora no estrangeiro até à data da marcação de cada ato eleitoral.
+
+5 - No estrangeiro, apenas será admitido a votar o eleitor inscrito no caderno eleitoral existente no posto ou secção consular a que pertence a localidade onde reside.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
 
 > Alterado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 3/2010 - Diário da República n.º 241/2010, Série I de 2010-12-15](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2010-306947), em vigor a partir de 2010-12-20
 

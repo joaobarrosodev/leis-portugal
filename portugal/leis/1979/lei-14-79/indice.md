@@ -18,7 +18,7 @@
 
 [Artigo 5.º — Inelegibilidades gerais](artigo-0005.md)
 
-[Artigo 6.º — (Inelegibilidades especiais)](artigo-0006.md)
+[Artigo 6.º — Inelegibilidades especiais](artigo-0006.md)
 
 [Artigo 7.º — Funcionários públicos](artigo-0007.md)
 
@@ -112,9 +112,15 @@
 
 [Artigo 40.º — Assembleias de voto](artigo-0040.md)
 
+[Artigo 40.º-A — Assembleia de voto no estrangeiro](artigo-0040-a.md)
+
+[Artigo 40.º-B — Mesas de voto antecipado em mobilidade](artigo-0040-b.md)
+
 [Artigo 41.º — Dia e hora das assembleias de voto](artigo-0041.md)
 
 [Artigo 42.º — Local das assembleias de voto](artigo-0042.md)
+
+[Artigo 42.º-A — Locais de assembleia de voto no estrangeiro](artigo-0042-a.md)
 
 [Artigo 43.º — Editais sobre as assembleias de voto](artigo-0043.md)
 
@@ -206,17 +212,21 @@
 
 #### Secção I — Exercício do direito de sufrágio
 
-[Artigo 79.º — Pessoalidade e presencialidade do voto](artigo-0079.md)
+[Artigo 79.º — Modo de exercício do direito de voto](artigo-0079.md)
 
-[Artigo 79.º-A — Voto antecipado](artigo-0079-a.md)
+[Artigo 79.º-A — Voto antecipado em mobilidade](artigo-0079-a.md)
 
-[Artigo 79.º-B — Modo de exercício do direito de voto antecipado por razões profissionais](artigo-0079-b.md)
+[Artigo 79.º-B — Voto antecipado](artigo-0079-b.md)
 
-[Artigo 79.º-C — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0079-c.md)
+[Artigo 79.º-C — Modo de exercício do direito de voto antecipado em mobilidade em território nacional](artigo-0079-c.md)
 
-[Artigo 79.º-D — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0079-d.md)
+[Artigo 79.º-D — Modo de exercício do direito de voto antecipado por doentes internados e por presos](artigo-0079-d.md)
 
-[Artigo 79.º-E — Modo de exercício do voto por estudantes](artigo-0079-e.md)
+[Artigo 79.º-E — Modo de exercício do direito de voto antecipado por eleitores deslocados no estrangeiro](artigo-0079-e.md)
+
+[Artigo 79.º-F — Direito de opção dos eleitores residentes no estrangeiro](artigo-0079-f.md)
+
+[Artigo 79.º-G — Voto postal por eleitores residentes no estrangeiro](artigo-0079-g.md)
 
 [Artigo 80.º — Unicidade do voto](artigo-0080.md)
 
@@ -228,7 +238,7 @@
 
 [Artigo 84.º — (Local de exercício de sufrágio)](artigo-0084.md)
 
-[Artigo 85.º — Extravio do cartão de eleitor](artigo-0085.md)
+[Artigo 85.º — Informação sobre o local de exercício de sufrágio](artigo-0085.md)
 
 #### Secção II — Votação
 
@@ -250,7 +260,7 @@
 
 [Artigo 94.º — Proibição de presença de força armada e casos em que pode comparecer](artigo-0094.md)
 
-[Artigo 95.º — Boletins de voto](artigo-0095.md)
+[Artigo 95.º — Boletins de voto e matrizes em braille](artigo-0095.md)
 
 [Artigo 96.º — Modo como vota cada eleitor](artigo-0096.md)
 
@@ -268,6 +278,8 @@
 
 [Artigo 101.º — Contagem dos votantes e dos boletins de voto](artigo-0101.md)
 
+[Artigo 101.º-A — Apuramento da votação presencial no estrangeiro](artigo-0101-a.md)
+
 [Artigo 102.º — Contagem dos votos](artigo-0102.md)
 
 [Artigo 103.º — Destino dos boletins de voto nulos ou objecto de reclamação ou protesto](artigo-0103.md)
@@ -278,7 +290,33 @@
 
 [Artigo 106.º — (Envio à assembleia de apuramento geral)](artigo-0106.md)
 
-#### Secção II — Apuramento geral
+[Artigo 106.º-A — Envio às assembleias de apuramento geral dos círculos eleitorais do estrangeiro](artigo-0106-a.md)
+
+#### Secção II — Apuramento da votação dos eleitores residentes no estrangeiro
+
+> Aditado pelo/a Artigo 9.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
+
+[Artigo 106.º-B — Edital sobre as assembleias de recolha e contagem dos votos](artigo-0106-b.md)
+
+[Artigo 106.º-C — Mesas das assembleias de recolha e contagem dos votos](artigo-0106-c.md)
+
+[Artigo 106.º-D — Designação dos delegados das listas nas assembleias de recolha e contagem](artigo-0106-d.md)
+
+[Artigo 106.º-E — Designação dos membros das mesas das assembleias de recolha e contagem](artigo-0106-e.md)
+
+[Artigo 106.º-F — Constituição das mesas das assembleias de recolha e contagem](artigo-0106-f.md)
+
+[Artigo 106.º-G — Cadernos eleitorais](artigo-0106-g.md)
+
+[Artigo 106.º-H — Outros elementos de trabalho da mesa das assembleias de recolha e contagem](artigo-0106-h.md)
+
+[Artigo 106.º-I — Operações das assembleias de recolha e contagem dos votos](artigo-0106-i.md)
+
+[Artigo 106.º-J — Apuramento geral da eleição nos círculos eleitorais dos residentes no estrangeiro](artigo-0106-j.md)
+
+#### Secção III — Apuramento geral
+
+> Alterado pelo/a Artigo 9.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
 
 [Artigo 107.º — Apuramento geral do círculo](artigo-0107.md)
 
@@ -428,7 +466,7 @@
 
 [Artigo 171.º — (Termo de prazos)](artigo-0171.md)
 
-[Artigo 172.º — Regime aplicável fora do território nacional](artigo-0172.md)
+[Artigo 172.º — Remissões](artigo-0172.md)
 
 [Artigo 172.º-A — Direito subsidiário](artigo-0172-a.md)
 
