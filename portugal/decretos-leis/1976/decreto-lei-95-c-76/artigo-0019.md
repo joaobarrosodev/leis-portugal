@@ -13,3 +13,5 @@
 6. Após a destruição dos envelopes brancos, os presidentes mandarão abrir os envelopes verdes, a fim de conferir o número de boletins de votos recolhidos.
 
 7. Seguidamente, observar-se-á o disposto no artigo 96.º, n.os 3 e 4, e no artigo 97.º do Decreto-Lei n.º 93-C/76, de 29 de Janeiro.
+
+> Revogado pelo/a Artigo 10.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18

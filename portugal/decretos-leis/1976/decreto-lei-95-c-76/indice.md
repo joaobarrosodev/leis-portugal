@@ -4,17 +4,23 @@
 
 ### Capítulo I — Organização do processo eleitoral
 
+> Revogado pelo/a Artigo 10.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
+
 [Artigo 1.º — (Apresentação de candidaturas)](artigo-0001.md)
 
 [Artigo 2.º — (Publicação das listas)](artigo-0002.md)
 
 ### Capítulo II — Campanha eleitoral
 
+> Revogado pelo/a Artigo 10.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
+
 [Artigo 3.º — (Campanha eleitoral)](artigo-0003.md)
 
 [Artigo 4.º — (Promoção e realização da campanha eleitoral)](artigo-0004.md)
 
 ### Capítulo III — Processo de eleição quanto aos eleitores residentes no estrangeiro
+
+> Revogado pelo/a Artigo 10.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
 
 [Artigo 5.º — (Exercício do direito de voto. Requisitos)](artigo-0005.md)
 
@@ -49,6 +55,8 @@
 [Artigo 20.º — (Apuramento geral da eleição nos círculos eleitorais dos residentes no estrangeiro)](artigo-0020.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 10.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
 
 [Artigo 21.º — (Directivas de execução)](artigo-0021.md)
 

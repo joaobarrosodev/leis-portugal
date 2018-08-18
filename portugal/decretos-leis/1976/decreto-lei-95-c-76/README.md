@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1976-01-30 | Decreto-Lei n.º 95-C/76 |
 | 1995-04-12 | Lei n.º 10/95 |
+| 2018-08-18 | Lei Orgânica n.º 3/2018 |

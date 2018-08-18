@@ -11,3 +11,5 @@
 5. O presidente da Comissão Nacional das Eleições decidirá a reclamação em vinte e quatro horas e, se a atender, procederá imediatamente a nova designação, contra a qual não poderá haver reclamação.
 
 6. Até cinco dias antes do dia da eleição a Comissão Nacional das Eleições lavrará os alvarás de nomeação dos membros das mesas das assembleias de recolha e contagem de votos dos residentes no estrangeiro.
+
+> Revogado pelo/a Artigo 10.º do/a [Lei Orgânica n.º 3/2018 - Diário da República n.º 158/2018, Série I de 2018-08-17](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2018-116090196), em vigor a partir de 2018-08-18
