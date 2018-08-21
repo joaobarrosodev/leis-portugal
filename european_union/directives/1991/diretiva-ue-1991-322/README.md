@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1991-07-05 | Directiva 91/322/CEE da Comissão, de 29 de Maio de 1991 |
 | 2006-03-01 | DIRECTIVA 2006/15/CE |
+| 2018-08-21 | DIRETIVA (UE) 2017/164 |
