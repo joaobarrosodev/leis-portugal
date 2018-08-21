@@ -95,3 +95,5 @@
 [Artigo 37.º — Regulamentação](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)
