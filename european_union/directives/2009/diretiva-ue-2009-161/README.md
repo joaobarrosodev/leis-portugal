@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-19 | Directiva 2009/161/UE da Comissão, de 17 de Dezembro de 2009 |
+| 2018-08-21 | DIRETIVA (UE) 2017/164 |
