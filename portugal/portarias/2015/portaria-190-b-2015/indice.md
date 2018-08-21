@@ -142,6 +142,8 @@
 
 [Artigo 61.º — Beneficiários](anexo/artigo-0061.md)
 
+[Artigo 60.º-A — Modalidade de acesso por convite](anexo/artigo-0060-a.md)
+
 [Artigo 62.º — Requisitos dos polos de receção](anexo/artigo-0062.md)
 
 [Artigo 63.º — Requisitos das entidades mediadoras](anexo/artigo-0063.md)
@@ -156,7 +158,7 @@
 
 [Artigo 67.º — Fundamentos para alteração da decisão de aprovação](anexo/artigo-0067.md)
 
-[Artigo 68.º — Obrigações das entidades coordenadoras](anexo/artigo-0068.md)
+[Artigo 68.º — Constituem obrigações das entidades coordenadoras:](anexo/artigo-0068.md)
 
 [Artigo 69.º — Obrigações das entidades mediadoras](anexo/artigo-0069.md)
 
