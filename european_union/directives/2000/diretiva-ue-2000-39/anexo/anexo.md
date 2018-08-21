@@ -1,9 +1,9 @@
 ## ANEXO
 
-| EINECS [(^1^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0007) | CAS [(^2^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0008) | Nome do agente | Valores limite | Notação [(^3^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0009) |  |  |  |
+| EINECS [(^1^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0001) | CAS [(^2^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0002) | Nome do agente | Valores limite | Notação [(^3^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0003) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 8 horas [(^4^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0010) | Curta duração [(^5^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0011) |  |  |  |  |  |  |
-| mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0012) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0013) | mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0012) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/5706b32c-7d20-41cf-aff9-a4b81224570b.0019.03/DOC_1#E0013) |  |  |  |  |
+| 8 horas [(^4^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0004) | Curta duração [(^5^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0005) |  |  |  |  |  |  |
+| mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0006) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0007) | mg/m^3^ [(^6^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0006) | ppm [(^7^)](http://publications.europa.eu/resource/cellar/08b917d9-083d-4313-9c47-68b54a98d3a0.0015.02/DOC_1#E0007) |  |  |  |  |
 | 200-467-2 | 60-29-7 | Éter dietílico | 308 | 100 | 616 | 200 | — |
 | 200-662-2 | 67-64-1 | Acetona | 1 210 | 500 | — | — | — |
 | 200-663-8 | 67-66-3 | Clorofórmio | 10 | 2 | — | — | Cutânea |
@@ -23,7 +23,8 @@
 | 203-313-2 | 105-60-2 | e-Caprolactama (pó e vapor) | 10 | — | 40 | — | — |
 | 203-388-1 | 106-35-4 | 3-Heptanona | 95 | 20 | — | — | — |
 | 203-396-5 | 106-42-3 | p-Xileno | 221 | 50 | 442 | 100 | Cutânea |
-| 203-400-5 | 106-46-7 | 1,4-Diclorobenzeno | 122 | 20 | 306 | 50 | — |
+| [▼M3](http://publications.europa.eu/resource/celex/32017L0164) ————— |  |  |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32000L0039) |  |  |  |  |  |  |  |
 | 203-470-7 | 107-18-6 | Álcool alílico | 4,8 | 2 | 12,1 | 5 | Cutânea |
 | 203-473-3 | 107-21-1 | Etilenoglicol | 52 | 20 | 104 | 40 | Cutânea |
 | 203-539-1 | 107-98-2 | 1-Metoxi-2-propanol | 375 | 100 | 568 | 150 | Cutânea |
@@ -70,5 +71,3 @@
 | 252-104-2 | 34590-94-8 | (Metil-2-metoxietoxi)-propanol | 308 | 50 | — | — | Cutânea |
 | Fluoretos inorgânicos | 2,5 | — | — | — | — |  |  |
 | (^1^)EINECS: Inventário europeu das substâncias químicas existentes no mercado (European Inventory of Existing Chemical Substances). (^2^)CAS: *Chemical Abstract Service Registry Number*. (^3^)Uma notação cutânea atribuída ao valor limite de exposição assinala a possibilidade de absorção significativa através da pele. (^4^)Medido ou calculado em relação a um período de referência de 8 horas em média ponderada. (^5^)Valor limite acima do qual não devem ocorrer exposições e referente a um período de 15 minutos, excepto quando houver especificação em contrário. (^6^)mg/m^3^: miligramas por metro cúbico de ar a 20 °C e 101,3 kPa. (^7^)ppm: partes por milhão em volume no ar (ml/m^3^). |  |  |  |  |  |  |  |
-
----

@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2000-06-16 | Directiva 2000/39/CE da Comissão, de 8 de Junho de 2000 |
 | 2006-03-01 | Directiva 2006/15/CE |
 | 2010-01-08 | DIRECTIVA 2006/15/CE e mais 1 ato |
+| 2018-08-21 | DIRETIVA (UE) 2017/164 |
