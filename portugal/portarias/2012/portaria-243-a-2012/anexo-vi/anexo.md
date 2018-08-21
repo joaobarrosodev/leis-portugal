@@ -13,3 +13,5 @@
 6 - Toda a informação relativa à realização da PEA deve ser afixada pelas escolas até ao dia 15 de maio.
 
 7 - Caso o aluno não compareça à prestação da PEA, não lhe poderá ser atribuída qualquer classificação, pelo que se considera que o aluno não obteve aproveitamento na disciplina.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21

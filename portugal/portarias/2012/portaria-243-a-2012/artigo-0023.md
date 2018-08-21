@@ -38,4 +38,6 @@ a) Considera-se o aluno aprovado ou em condições de progredir na disciplina, c
 
 b) Para efeitos de atribuição de classificação final de disciplina, considera-se a classificação obtida ou a média aritmética simples, arredondada às unidades, das classificações obtidas no ano ou anos em que foi atribuída classificação, exceto se a classificação final for inferior a 10 valores, caso em que o aluno deve realizar prova de equivalência à frequência.
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 419-A/2012 - Diário da República n.º 246/2012, 1º Suplemento, Série I de 2012-12-20](https://diariodarepublica.pt/dr/detalhe/portaria/419-a-2012-292692), em vigor a partir de 2012-12-21

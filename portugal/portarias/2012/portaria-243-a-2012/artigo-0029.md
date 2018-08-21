@@ -13,3 +13,5 @@
 6 - O órgão de gestão e administração do estabelecimento de ensino pode determinar, sempre que o considere justificado, a repetição da reunião do conselho de turma, informando sobre os motivos que fundamentam tal determinação.
 
 7 - Se, após a repetição da reunião, subsistirem factos que, no entender do órgão de gestão e administração do estabelecimento de ensino, impeçam a ratificação das deliberações do conselho de turma, deve a situação ser apreciada em reunião do conselho pedagógico ou equivalente.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21

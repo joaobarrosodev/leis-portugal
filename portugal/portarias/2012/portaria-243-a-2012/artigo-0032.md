@@ -15,3 +15,5 @@ b) Um certificado que discrimine as disciplinas do plano de estudos, o trabalho 
 5 - A emissão do diploma, certificado e certidões é da responsabilidade do órgão de gestão e administração do agrupamento de escolas ou escola não agrupada.
 
 6 - Os modelos de diploma e certificado, previstos neste artigo, são definidos por despacho do membro do Governo responsável pela área da educação.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21

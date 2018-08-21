@@ -13,3 +13,5 @@ Assim:
 Ao abrigo do disposto nos n.os 3 do artigo 6.º e 6 do artigo 23.º, ambos do Decreto-Lei n.º 139/2012, de 5 de julho:
 
 Manda o Governo, pelo Ministro da Educação e Ciência, o seguinte:
+
+> Nota: [Artigo 48.º, Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275) O presente diploma é revogado pela Portaria n.º 232-A/2018, nos termos do seu artigo 48.º

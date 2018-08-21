@@ -13,3 +13,5 @@ a) A orientação e o acompanhamento do aluno são partilhados, sob coordenaçã
 b) Os alunos têm direito a um seguro que garanta a cobertura dos riscos das deslocações a que estão obrigados, bem como das atividades a desenvolver.
 
 5 - Os contratos e protocolos referidos nos n.os 2 e 3 não geram nem titulam relações de trabalho subordinado e caducam com a conclusão da formação para que foram celebrados.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21

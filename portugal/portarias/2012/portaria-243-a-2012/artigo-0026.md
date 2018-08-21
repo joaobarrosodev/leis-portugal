@@ -21,3 +21,5 @@
 10 - Os alunos excluídos por faltas na disciplina de Educação Moral e Religiosa realizam, no final do 10.º, 11.º ou 12.º ano de escolaridade, consoante o ano em que se verificou a exclusão, uma prova especial de avaliação, elaborada ao nível de escola, de acordo com a natureza da disciplina.
 
 11 - A aprovação na disciplina, na situação considerada no número anterior, verifica-se quando o aluno obtém naquela prova uma classificação igual ou superior a 10 valores.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21

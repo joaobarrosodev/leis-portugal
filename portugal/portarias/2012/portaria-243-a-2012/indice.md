@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objeto, organização e funcionamento
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Organização dos cursos](artigo-0002.md)
@@ -22,7 +24,11 @@
 
 ### Capítulo II — Avaliação
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
+
 #### Secção I — Processo de avaliação
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
 
 [Artigo 9.º — Intervenientes](artigo-0009.md)
 
@@ -33,6 +39,8 @@
 [Artigo 12.º — Registo, tratamento e análise da informação](artigo-0012.md)
 
 #### Secção II — Especificidades da avaliação
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
 
 [Artigo 13.º — Avaliação sumativa interna](artigo-0013.md)
 
@@ -52,6 +60,8 @@
 
 #### Secção III — Efeitos da avaliação
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
+
 [Artigo 21.º — Avaliação sumativa interna](artigo-0021.md)
 
 [Artigo 22.º — Classificação final das disciplinas](artigo-0022.md)
@@ -68,6 +78,8 @@
 
 #### Secção IV — Conselho de turma
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
+
 [Artigo 28.º — Constituição e funcionamento](artigo-0028.md)
 
 [Artigo 29.º — Registo das classificações e ratificação das deliberações](artigo-0029.md)
@@ -78,9 +90,13 @@
 
 #### Secção V — Conclusão
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
+
 [Artigo 32.º — Conclusão e certificação](artigo-0032.md)
 
 ### Capítulo III — Disposições finais
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
 
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
 

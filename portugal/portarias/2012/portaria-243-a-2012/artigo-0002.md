@@ -15,3 +15,5 @@
 7 - Os agrupamentos de escolas ou escolas não agrupadas, ao abrigo da sua autonomia e no desenvolvimento do seu projeto educativo, podem apresentar propostas que, cumprindo no mínimo as matrizes curriculares legalmente estabelecidas, as complementem.
 
 8 - As propostas previstas no número anterior são apresentadas e aprovadas pelos serviços do Ministério da Educação e Ciência com competências ao nível do processo do planeamento da rede de ofertas educativas, devendo sempre atender à necessidade de incorporar, no plano de estudos respetivo, a natureza complementar da oferta, ficando a sua aprovação dependente da disponibilidade de recursos humanos e físicos e da avaliação dos fundamentos pedagógicos.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21

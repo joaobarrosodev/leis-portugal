@@ -17,3 +17,5 @@ b) A classificação obtida nestas disciplinas não é considerada para efeitos 
 4 - Após a conclusão de qualquer curso, o aluno pode frequentar outro curso ou outras disciplinas do mesmo ou de outros cursos, de acordo com a oferta educativa e formativa da escola.
 
 5 - A classificação obtida nas disciplinas referidas no número anterior pode contar, por opção do aluno, para efeitos de cálculo da média final de curso, desde que a frequência seja iniciada no ano seguinte ao da conclusão do curso e as disciplinas integrem o plano de estudos do curso concluído.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21

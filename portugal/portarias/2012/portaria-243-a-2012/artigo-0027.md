@@ -14,4 +14,6 @@
 
 7 - Aos alunos que não concluíram o ensino secundário por não terem obtido aprovação em uma ou duas disciplinas do 11.º ano é permitida, para além da renovação da matrícula nas disciplinas em que não obtiveram aprovação, a matrícula em disciplinas do 12.º ano para efeitos de melhoria de classificação, de acordo com as possibilidades da escola.
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 232-A/2018 - Diário da República n.º 159/2018, 1º Suplemento, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-a-2018-116132275), em vigor a partir de 2018-08-21
+
 > Retificado pelo/a [Declaração de Retificação n.º 59/2012 - Diário da República n.º 198/2012, Série I de 2012-10-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/59-2012-176360), em vigor a partir de 2012-08-18
