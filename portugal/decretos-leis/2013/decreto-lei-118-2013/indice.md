@@ -36,6 +36,8 @@
 
 [Artigo 12.º — Acompanhamento da qualidade do ar interior](artigo-0012.md)
 
+[Artigo 12.º-A — Avaliação de presença de colónias de Legionella](artigo-0012-a.md)
+
 [Artigo 13.º — Técnicos do Sistema de Certificação Energética dos Edifícios](artigo-0013.md)
 
 [Artigo 14.º — Obrigações dos proprietários dos edifícios ou sistemas](artigo-0014.md)
