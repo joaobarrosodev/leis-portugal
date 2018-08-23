@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objeto
+
+1 - A presente portaria procede à regulamentação dos cursos profissionais de nível secundário de dupla certificação, escolar e profissional, a que se referem a alínea a) do n.º 1 do artigo 9.º do Decreto-Lei n.º 396/2007, de 31 de dezembro, alterado pelo Decreto-Lei n.º 14/2017, de 26 de janeiro, que regula o Sistema Nacional de Qualificações, e a alínea b) do n.º 4 do artigo 7.º do Decreto-Lei n.º 55/2018, de 6 de julho, tomando como referência a matriz curricular-base constante do anexo VIII deste último decreto-lei.
+
+2 - A presente portaria define ainda as regras e procedimentos da conceção e operacionalização do currículo dos cursos previstos no número anterior, bem como da avaliação e certificação das aprendizagens, tendo em vista o perfil profissional associado à respetiva qualificação do Catálogo Nacional de Qualificações (CNQ), conferente do nível 4 do Quadro Nacional de Qualificações (QNQ) e correspondente nível do Quadro Europeu de Qualificações (QEQ), bem como o Perfil dos Alunos à Saída da Escolaridade Obrigatória.
