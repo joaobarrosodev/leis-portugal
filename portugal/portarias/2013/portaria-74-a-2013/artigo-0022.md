@@ -17,3 +17,5 @@ c) A identificação do projeto da PAP e respetiva classificação final.
 5 - No final de cada ano do ciclo de formação são tornadas públicas as classificações das disciplinas concluídas.
 
 6 - No final do curso são tornadas públicas as classificações da FCT e da PAP.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

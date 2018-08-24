@@ -4,6 +4,8 @@
 
 ### Capítulo I — Organização e funcionamento
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Organização dos cursos](artigo-0002.md)
@@ -24,7 +26,11 @@
 
 ### Capítulo II — Avaliação
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
+
 #### Secção I — Processo de avaliação
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
 
 [Artigo 10.º — Objeto e finalidades](artigo-0010.md)
 
@@ -37,6 +43,8 @@
 [Artigo 14.º — Registo, tratamento e análise da informação](artigo-0014.md)
 
 #### Secção II — Especificidades da avaliação
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
 
 [Artigo 15.º — Avaliação sumativa](artigo-0015.md)
 
@@ -60,6 +68,8 @@
 
 #### Secção III — Classificação e aprovação
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
+
 [Artigo 25.º — Classificações](artigo-0025.md)
 
 [Artigo 26.º — Aprovação e progressão](artigo-0026.md)
@@ -71,6 +81,8 @@
 [Artigo 29.º — Classificação para efeitos de prosseguimento de estudos](artigo-0029.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
 
 [Artigo 30.º — Autorização de funcionamento dos cursos](artigo-0030.md)
 

@@ -19,3 +19,5 @@ f) Os critérios de classificação a observar pelo júri da PAP;
 g) Outras disposições que a escola entender por convenientes, designadamente, o modo de justificação de falta à apresentação da PAP e a marcação de uma segunda data para o efeito.
 
 h) O número de horas semanais, constantes do horário dos alunos, para a concretização da PAP.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

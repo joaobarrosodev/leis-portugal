@@ -23,3 +23,5 @@
 11 - A aprendizagem visada pela FCT inclui, em todas as modalidades, a aquisição de conhecimentos e o desenvolvimento de capacidades no âmbito da saúde e segurança no trabalho.
 
 12 - O professor orientador da FCT é designado pelo órgão competente de direção ou gestão da escola, ouvido o diretor de curso, de entre os professores que lecionam as disciplinas da componente de formação técnica.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

@@ -14,6 +14,8 @@ M é a média aritmética simples, arredondada às unidades, das classificaçõe
 
 5 - [Revogado].
 
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 165-B/2015 - Diário da República n.º 107/2015, 1º Suplemento, Série I de 2015-06-03](https://diariodarepublica.pt/dr/detalhe/portaria/165-b-2015-67401231), em vigor a partir de 2015-06-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 59-C/2014 - Diário da República n.º 47/2014, 1º Suplemento, Série I de 2014-03-07](https://diariodarepublica.pt/dr/detalhe/portaria/59-c-2014-302502), em vigor a partir de 2014-03-08

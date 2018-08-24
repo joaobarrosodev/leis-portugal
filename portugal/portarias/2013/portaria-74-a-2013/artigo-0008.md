@@ -27,3 +27,5 @@ b) Proceder a uma avaliação qualitativa do perfil de progressão de cada aluno
 c) Elaborar uma síntese das principais dificuldades evidenciadas por cada aluno, com indicações relativas a atividades de recuperação e ou enriquecimento, a anexar ao relatório descritivo a que se refere a alínea anterior;
 
 d) Identificar o perfil da evolução dos alunos, fundamentado na avaliação de cada módulo e na progressão registada em cada disciplina, a anexar ao relatório descritivo a que se refere a alínea b).
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

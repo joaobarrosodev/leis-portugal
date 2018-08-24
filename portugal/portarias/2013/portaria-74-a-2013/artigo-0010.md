@@ -15,3 +15,5 @@ b) Adequar e diferenciar as estratégias de ensino, estimulando o desenvolviment
 c) Certificar a aprendizagem realizada;
 
 d) Contribuir para a melhoria da qualidade do sistema educativo, possibilitando a tomada de decisões para o seu aperfeiçoamento e reforço da confiança social no seu funcionamento.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

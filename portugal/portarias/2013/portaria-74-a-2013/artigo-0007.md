@@ -9,3 +9,5 @@
 4 - Nas disciplinas de caráter laboratorial, oficinal, informático ou artístico ou que impliquem trabalho prático ou experimental, pode haver lugar ao desdobramento de turmas, nos termos definidos por despacho do membro do Governo responsável pela área da educação.
 
 5 - É possível agregar disciplinas e ou componentes de formação comuns de dois cursos diferentes, mediante autorização prévia dos serviços competentes em matéria de autorização de funcionamento dos cursos e, quando aplicável, de financiamento.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

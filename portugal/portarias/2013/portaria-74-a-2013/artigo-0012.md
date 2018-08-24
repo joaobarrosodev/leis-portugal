@@ -13,3 +13,5 @@ d) As estratégias de apoio educativo;
 e) A participação dos alunos em projetos de ligação entre a escola, a comunidade e o mundo do trabalho.
 
 2 - Os órgãos de gestão e administração da escola asseguram a divulgação dos critérios referidos no número anterior aos vários intervenientes, em especial aos alunos e aos encarregados de educação.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

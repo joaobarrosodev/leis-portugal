@@ -17,3 +17,5 @@ d) Estabilidade do corpo docente detentor de conhecimentos e experiência adequa
 e) Capacidade para o estabelecimento de relações de cooperação com o tecido económico e social envolvente, nomeadamente com as empresas e as autarquias locais, concretizada na capacidade de negociar protocolos que permitam a realização e o acompanhamento da FCT, bem como a inserção profissional dos futuros diplomados;
 
 f) Instalações e equipamentos adequados e capacidade de gestão e administração dos mesmos, bem como a demais logística associada ao desenvolvimento da formação prática laboratorial, oficinal, artística e em contexto de trabalho.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24

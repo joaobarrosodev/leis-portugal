@@ -9,3 +9,5 @@
 4 - A avaliação sumativa interna incide ainda sobre a formação em contexto de trabalho e integra, no final do último ano do ciclo de formação, uma PAP.
 
 5 - A avaliação sumativa interna expressa-se numa escala de 0 a 20 valores.
+
+> Revogado pelo/a Artigo 47.º do/a [Portaria n.º 235-A/2018 - Diário da República n.º 162/2018, 1º Suplemento, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-a-2018-116154369), em vigor a partir de 2018-08-24
