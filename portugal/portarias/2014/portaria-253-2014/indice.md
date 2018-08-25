@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO CONCURSO DE RECRUTAMENTO E SELEÇÃO DE JUÍZES DE PAZ
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
