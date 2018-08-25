@@ -2,9 +2,13 @@
 
 [Diploma](preambulo.md)
 
+[Assinatura](assinatura.md)
+
+## Anexo — REGULAMENTO INTERNO DO JULGADO DE PAZ DO CONCELHO DE TERRAS DE BOURO
+
 [Artigo 1.º — Sede](anexo/artigo-0001.md)
 
-[Artigo 2.º — Funcionamento](anexo/artigo-0002.md)
+[Artigo 2.º — Horários](anexo/artigo-0002.md)
 
 [Artigo 3.º — Coordenação do Julgado de Paz](anexo/artigo-0003.md)
 
@@ -16,7 +20,7 @@
 
 [Artigo 7.º — Serviço de Atendimento](anexo/artigo-0007.md)
 
-[Artigo 8.º — Competências da Direcção-Geral da Administração Extrajudicial](anexo/artigo-0008.md)
+[Artigo 8.º — Competência do serviço do Ministério da Justiça organicamente responsável pela promoção dos julgados de paz](anexo/artigo-0008.md)
 
 [Artigo 9.º — Competências do município de Terras de Bouro](anexo/artigo-0009.md)
 
