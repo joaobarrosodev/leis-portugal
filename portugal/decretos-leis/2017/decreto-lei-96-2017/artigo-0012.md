@@ -2,7 +2,7 @@
 
 1 - A entidade exploradora de instalações elétricas previstas na alínea a) do n.º 1 do artigo 4.º deve apresentar na plataforma eletrónica da DGEG um pedido de atribuição do certificado de exploração, acompanhado dos seguintes documentos:
 
-a) Projeto simplificado da instalação elétrica, ou ficha eletrotécnica, quando tenha sido elaborado projeto nos termos do artigo 5.º;
+a) Ficha eletrotécnica, quando tenha sido elaborado projeto nos termos do artigo 5.º;
 
 b) Termo de responsabilidade pelo projeto, se aplicável nos termos do artigo 5.º;
 
@@ -23,3 +23,5 @@ d) Termo de responsabilidade pela exploração e o relatório de exploração, s
 7 - São aplicáveis à vistoria, as disposições relativas à inspeção constantes do n.º 3 do artigo 8.º, dos artigos 9.º e 10.º e dos n.os 2 e 5 do artigo 11.º
 
 8 - A vistoria é dispensada se a entidade exploradora apresentar declaração de inspeção subscrita por EIIEL, até ao termo do prazo para pagamento da taxa de vistoria.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/61-2018-116130015), em vigor a partir de 2018-08-26

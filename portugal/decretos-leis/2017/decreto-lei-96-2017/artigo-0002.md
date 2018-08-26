@@ -20,9 +20,9 @@ h) «Operador da rede de distribuição (ORD)» a pessoa singular ou coletiva qu
 
 i) «Projetista», o profissional habilitado nos termos da Lei n.º 14/2015, de 16 de fevereiro, responsável pelo projeto da instalação elétrica;
 
-j) «Projeto da instalação elétrica», o conjunto de peças escritas e desenhadas e outros elementos de uma instalação elétrica necessários para a sua execução e correta exploração;
+j) 'Projeto da instalação elétrica', o conjunto de peças escritas e desenhadas e outros elementos de uma instalação elétrica necessários para a verificação das disposições regulamentares de segurança aplicáveis na vistoria ou inspeção, sua execução e correta exploração;
 
-k) «Projeto simplificado da instalação elétrica», o conjunto sucinto de peças escritas e desenhadas e outros elementos representativos de uma instalação elétrica necessários para a verificação das disposições regulamentares de segurança aplicáveis na vistoria ou inspeção;
+k) (Revogada.)
 
 l) «Rede Elétrica de Serviço Público (RESP)», o conjunto das instalações de serviço público destinadas ao transporte e à distribuição de eletricidade que integram a Rede Nacional de Transporte (RNT), a Rede Nacional de Distribuição em alta tensão (RND-MT/AT) e a Rede Nacional de Distribuição em baixa tensão (RND-BT);
 
@@ -35,3 +35,5 @@ o) «Sistema de Registo de Instalações Elétricas de Serviço Particular (SRIE
 p) «Técnicos responsáveis das instalações elétricas», as pessoas singulares que assumem a responsabilidade pelo projeto, pela execução ou pela exploração das instalações elétricas, nos termos da Lei n.º 14/2015, de 16 de fevereiro;
 
 q) «Termo de responsabilidade», declaração de compromisso do técnico responsável pelo projeto, pela execução ou pela exploração da instalação elétrica de que esta está conforme com as normas legais, regulamentares e técnicas aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/61-2018-116130015), em vigor a partir de 2018-08-26

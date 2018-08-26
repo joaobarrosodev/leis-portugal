@@ -8,8 +8,10 @@ b) Declaração de conformidade da execução ou termo de responsabilidade pela 
 
 i) Instalações elétricas de tipo A com potência igual ou inferior a 100 kVA, desde que estejam equipadas com dispositivos sensíveis à corrente residual diferencial de alta sensibilidade e integrados nos grupos geradores;
 
-ii) Instalações elétricas do tipo C, quando de caracter temporário, ou em locais residenciais, neste caso desde que a potência da instalação seja igual ou inferior a 10,35 kVA;
+ii) Instalações elétricas do tipo C, quando de carácter temporário, ou em locais residenciais, neste caso desde que a potência da instalação seja igual ou inferior a 6,90 kVA;
 
 c) Declaração de inspeção, emitido por uma EIIEL, nos termos do artigo 8.º, no caso de instalações elétricas de tipo A e do tipo C, não abrangidas pelas alíneas anteriores.
 
 2 - O operador da RESP a que se liga a instalação, sempre que devidamente fundamentado, procede à verificação da conformidade das proteções de ligação à rede e respetivos equipamentos de contagem da eletricidade, como condição para o início do fornecimento de eletricidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/61-2018-116130015), em vigor a partir de 2018-08-26

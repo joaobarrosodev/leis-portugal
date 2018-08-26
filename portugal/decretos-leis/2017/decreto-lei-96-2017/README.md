@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2017-08-10 | Decreto-Lei n.º 96/2017 |
 | 2018-01-01 | Declaração de Retificação n.º 33/2017 e mais 1 ato |
+| 2018-08-26 | Lei n.º 61/2018 |

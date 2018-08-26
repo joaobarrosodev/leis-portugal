@@ -2,7 +2,7 @@
 
 1 - O registo referido na alínea c) do n.º 2 do artigo anterior contem a seguinte informação:
 
-a) Os projetos simplificados das instalações elétricas e os termos de responsabilidade emitidos pelos projetistas;
+a) Os projetos das instalações elétricas e os termos de responsabilidade emitidos pelos projetistas;
 
 b) As declarações de conformidade da execução ou os termos de responsabilidade pela execução das instalações elétricas emitidos pelos técnicos responsáveis pela execução das EI, ou pelos técnicos responsáveis pela execução, a título individual;
 
@@ -23,3 +23,5 @@ e) Os certificados de exploração e relatórios de vistoria ou revistoria emiti
 6 - Os registos e outros dados referidos no presente artigo obedecem às regras aplicáveis à constituição e manutenção de bases de dados, e respeitam as regras de confidencialidade exigíveis, não podendo os dados pessoais ser cedidos a terceiros nem utilizados para outros fins que não os previstos no presente decreto-lei e em conformidade com as disposições legais aplicáveis à proteção de dados pessoais.
 
 7 - O pessoal afeto ao sistema de registo e de supervisão está sujeito a sigilo profissional, sem prejuízo do cumprimento dos deveres de informação previstos na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 61/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/61-2018-116130015), em vigor a partir de 2018-08-26
