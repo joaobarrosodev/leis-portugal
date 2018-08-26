@@ -2,7 +2,7 @@
 
 1 - A instalação de gás e a instalação dos aparelhos a gás devem ser executadas por EI e obedecer aos seguintes requisitos:
 
-a) Estar conforme com o regulamento técnico relativo ao projeto, construção, exploração e manutenção das instalações de gás combustível canalizado em edifícios,
+a) Estar conforme com o projeto aprovado e com o regulamento técnico relativo ao projeto, construção, exploração e manutenção das instalações de gás combustível canalizado em edifícios;
 
 b) Os aparelhos e os componentes da instalação utilizados devem ostentar a marcação «CE», sendo que os aparelhos devem também estar acompanhados pela respetiva declaração de conformidade emitida pelo fabricante;
 
@@ -19,3 +19,5 @@ c) Cumprir a legislação específica dos aparelhos a gás e as instruções do 
 6 - No caso da instalação de aparelhos a gás ligados a um sistema solar térmico deve ser garantido que o aparelho possa ser isolado do sistema de modo a que seja possível o seu ensaio aquando da inspeção.
 
 7 - O regulamento técnico previsto na alínea a) do n.º 1 é aprovado por portaria do membro do Governo responsável pela área da energia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 59/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/59-2018-116130013), em vigor a partir de 2018-08-26

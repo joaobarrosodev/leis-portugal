@@ -18,7 +18,7 @@
 
 #### Secção II — Projeto das instalações de gás e da instalação dos aparelhos a gás
 
-[Artigo 5.º — Projeto](artigo-0005.md)
+[Artigo 5.º — Elementos do projeto](artigo-0005.md)
 
 [Artigo 6.º — Elementos do projeto](artigo-0006.md)
 
