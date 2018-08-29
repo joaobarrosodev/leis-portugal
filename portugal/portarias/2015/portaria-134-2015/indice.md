@@ -48,6 +48,8 @@
 
 [Artigo 20.º — Tipologias de intervenção ao nível das explorações florestais](artigo-0020.md)
 
+[Artigo 20.º-A — Apoio complementar](artigo-0020-a.md)
+
 [Artigo 21.º — Tipologias de intervenção de escala territorial relevante](artigo-0021.md)
 
 [Artigo 22.º — Critérios de elegibilidade das operações ao nível da exploração](artigo-0022.md)
