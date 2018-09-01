@@ -7,3 +7,5 @@
 3 - O âmbito de aplicação dos procedimentos previstos nos artigos 29.º, 33.º a 40.º e 47.º-A da Lei n.º 53/2006, de 7 de dezembro, alterada pelas Leis n.os 11/2008, de 20 de fevereiro, 64-A/2008, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, é o da Região Autónoma da Madeira.
 
 4 - O procedimento concursal próprio previsto no artigo 33.º da Lei n.º 53/2006, de 7 de dezembro, alterada pelas Leis n.os 11/2008, de 20 de fevereiro, 64-A/2008, de 31 de dezembro, e 64-B/2011, de 30 de dezembro, opera, em primeiro lugar, para o pessoal colocado em mobilidade especial no âmbito da Região Autónoma da Madeira.
+
+> Revogado pelo/a Artigo 43.º do/a [Decreto Legislativo Regional n.º 11/2018/M - Diário da República n.º 149/2018, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134), em vigor a partir de 2018-09-01

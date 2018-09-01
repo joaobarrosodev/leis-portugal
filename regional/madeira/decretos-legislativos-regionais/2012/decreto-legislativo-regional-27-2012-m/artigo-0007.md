@@ -1,5 +1,7 @@
 ###### Artigo 7.º — Bolsa de emprego público da Madeira
 
-1 - Reportam-se à bolsa de emprego público da Madeira (BEP-RAM) todas as menções a publicações a efetuar na bolsa de emprego público (BEP), constantes do capítulo iii da Lei n.º 53/2006, de 7 de dezembro, alterada pelos diplomas referidos no artigo 1.º
+1 - (Revogado)
 
 2 - As condições de funcionamento e demais regulamentação da BEP-RAM constarão de decreto regulamentar regional, sem prejuízo da aplicabilidade do regime referido no número anterior até à sua entrada em vigor.
+
+> Alterado pelo/a Artigo 43.º do/a [Decreto Legislativo Regional n.º 11/2018/M - Diário da República n.º 149/2018, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134), em vigor a partir de 2018-09-01
