@@ -4,6 +4,8 @@
 
 ### Capítulo I — Dos princípios fundamentais
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 1.º — Natureza e fins em geral](artigo-0001.md)
 
 [Artigo 2.º — Fins em especial](artigo-0002.md)
@@ -32,7 +34,11 @@
 
 ### Capítulo II — Das instituições e dos associados
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 #### Secção I — Da constituição e dos estatutos e regulamentos
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 13.º — Constituição](artigo-0013.md)
 
@@ -51,6 +57,8 @@
 [Artigo 20.º — Garantia do equilíbrio financeiro](artigo-0020.md)
 
 #### Secção II — Dos associados
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 21.º — Categorias de associados](artigo-0021.md)
 
@@ -74,7 +82,11 @@
 
 ### Capítulo III — Da inscrição e dos benefícios
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 #### Secção I — Dos benefícios em geral
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 31.º — Âmbito da inscrição](artigo-0031.md)
 
@@ -90,6 +102,8 @@
 
 #### Secção II — Das instalações, equipamentos sociais e serviços
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 37.º — Instalações, equipamentos sociais e serviços](artigo-0037.md)
 
 [Artigo 38.º — Utentes](artigo-0038.md)
@@ -97,6 +111,8 @@
 [Artigo 39.º — Autonomia financeira e orçamental](artigo-0039.md)
 
 #### Secção III — Dos acordos de cooperação
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 40.º — Acordos de cooperação entre associações mutualistas](artigo-0040.md)
 
@@ -106,7 +122,11 @@
 
 ### Capítulo IV — Do regime financeiro
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 43.º — Aceitação de heranças, legados e doações](artigo-0043.md)
 
@@ -114,7 +134,11 @@
 
 #### Secção II — Dos fundos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 ##### Subsecção I — Dos fundos das associações mutualistas em geral
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 45.º — Fundos disponíveis](artigo-0045.md)
 
@@ -128,9 +152,13 @@
 
 ##### Subsecção II — Dos fundos das associações mutualistas gestoras de regimes profissionais complementares
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 50.º — Fundos autónomos dos regimes profissionais complementares](artigo-0050.md)
 
 #### Secção III — Do balanço técnico e da melhoria de benefícios
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 51.º — Balanço técnico](artigo-0051.md)
 
@@ -141,6 +169,8 @@
 [Artigo 54.º — Subvenções](artigo-0054.md)
 
 #### Secção IV — Da aplicação de valores
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 55.º — Aplicação de valores](artigo-0055.md)
 
@@ -154,11 +184,17 @@
 
 #### Secção V — Dos empréstimos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 60.º — Empréstimos](artigo-0060.md)
 
 ### Capítulo V — Da organização e funcionamento
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 #### Secção I — Da assembleia geral
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 61.º — Composição](artigo-0061.md)
 
@@ -190,17 +226,23 @@
 
 #### Secção II — Da assembleia de delegados
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 75.º — Definição](artigo-0075.md)
 
 [Artigo 76.º — Competência](artigo-0076.md)
 
 #### Secção III — Da mesa da assembleia geral
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 77.º — Composição](artigo-0077.md)
 
 [Artigo 78.º — Competência](artigo-0078.md)
 
 #### Secção IV — Da direcção ou conselho de administração
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 79.º — Composição e funcionamento](artigo-0079.md)
 
@@ -212,17 +254,23 @@
 
 #### Secção V — Do conselho fiscal
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 83.º — Composição e funcionamento](artigo-0083.md)
 
 [Artigo 84.º — Competência](artigo-0084.md)
 
 #### Secção VI — Do conselho geral
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 85.º — Definição e composição](artigo-0085.md)
 
 [Artigo 86.º — Competência](artigo-0086.md)
 
 #### Secção VII — Disposições comuns aos órgãos electivos
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 87.º — Elegibilidade](artigo-0087.md)
 
@@ -252,6 +300,8 @@
 
 ### Capítulo VI — Da extinção das associações mutualistas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 100.º — Formas de extinção](artigo-0100.md)
 
 [Artigo 101.º — Extinção por deliberação](artigo-0101.md)
@@ -272,6 +322,8 @@
 
 ### Capítulo VII — Da tutela
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
+
 [Artigo 109.º — Objectivos da tutela](artigo-0109.md)
 
 [Artigo 110.º — Obrigações genéricas das associações](artigo-0110.md)
@@ -291,6 +343,8 @@
 [Artigo 117.º — Tutela](artigo-0117.md)
 
 ### Capítulo VIII — Das disposições finais e transitórias
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
 
 [Artigo 118.º — Estatuto do pessoal](artigo-0118.md)
 

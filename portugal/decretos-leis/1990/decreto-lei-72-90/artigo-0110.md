@@ -11,3 +11,5 @@ c) Patentear a escrituração e demais documentos da associação à inspecção
 d) Ter devidamente escriturados os livros de actas e demais documentos da associação.
 
 2 - Os orçamentos e contas das associações mutualistas não estão sujeitos a visto, salvo os respeitantes aos estabelecimentos e serviços abrangidos por acordos de cooperação com instituições ou serviços oficiais.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01
