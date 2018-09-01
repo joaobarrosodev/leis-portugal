@@ -22,6 +22,8 @@ i) Colaborar na execução da política de gestão das reservas dos produtos pet
 
 j) Monitorizar as reservas, solicitando aos operadores obrigados o cumprimento das obrigações de informação previstas na lei e mantendo um registo atualizado das reservas de segurança.
 
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
+
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 130/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2014-56384882), em vigor a partir de 2014-08-30
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 165/2013 - Diário da República n.º 243/2013, Série I de 2013-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938), em vigor a partir de 2013-12-17

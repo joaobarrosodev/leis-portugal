@@ -12,7 +12,7 @@ c) Definir os objetivos a alcançar pela ENMC, E.P.E., no exercício da respetiv
 
 d) Apresentar ao membro do Governo responsável pela área das finanças as propostas para a designação dos membros do conselho de administração da ENMC, E.P.E.;
 
-e) Designar os membros do órgão previsto na alínea e) do n.º 1 do artigo 7.º e os membros previstos nas alíneas a), d) e e) do n.º 1 do artigo 16.º;
+e) Designar os membros previstos nas alíneas a), d) e e) do n.º 1 do artigo 16.º;
 
 f) Determinar a mobilização de reservas, em caso de perturbação grave do abastecimento de produtos petrolíferos no País, nomeadamente caso se configure uma situação de crise energética, como definida no artigo 2.º do Decreto-Lei n.º 114/2001, de 7 de abril, alterado pelo Decreto-Lei n.º 224/2002, de 30 de outubro;
 
@@ -61,6 +61,8 @@ c) Propor a designação de um vogal do conselho de administração, que deve ap
 d) Propor a designação dos restantes vogais do conselho de administração, observado o disposto na alínea d) do n.º 2;
 
 e) Designar os membros dos órgãos sociais a que se referem as alíneas b) e c) do n.º 1 do artigo 7.º
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 165/2013 - Diário da República n.º 243/2013, Série I de 2013-12-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2013-483938), em vigor a partir de 2013-12-17
 

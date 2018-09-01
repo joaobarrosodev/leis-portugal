@@ -11,3 +11,5 @@ b) Tenham assistido a reunião anterior em que na sua presença tenham sido fixa
 c) Tenham sido avisados da reunião por qualquer forma previamente acordada;
 
 d) Compareçam e aceitem participar na reunião.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01

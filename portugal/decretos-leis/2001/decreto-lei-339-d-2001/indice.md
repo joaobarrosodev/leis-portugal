@@ -102,7 +102,7 @@
 
 [Artigo 19.º-A — Organização interna](anexo-ii/artigo-0019-a.md)
 
-[Artigo 19.º-B — Competências](anexo-ii/artigo-0019-b.md)
+[Artigo 19.º-B — Unidade de reservas petrolíferas](anexo-ii/artigo-0019-b.md)
 
 ### Capítulo IV — Da gestão patrimonial e financeira
 

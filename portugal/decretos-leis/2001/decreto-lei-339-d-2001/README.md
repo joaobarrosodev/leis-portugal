@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-12-19 | Decreto-Lei n.º 242/2008 |
 | 2013-12-17 | Declaração de Retificação n.º 9-A/2014 e mais 1 ato |
 | 2014-08-30 | Decreto-Lei n.º 130/2014 |
+| 2018-09-01 | Decreto-Lei n.º 69/2018 |
