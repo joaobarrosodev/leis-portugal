@@ -258,7 +258,7 @@
 
 [Artigo 84.º — (Domicílio electivo)](anexo/artigo-0084.md)
 
-[Artigo 85.º — (Domicílio legal dos menores e interditos)](anexo/artigo-0085.md)
+[Artigo 85.º — Domicílio legal dos menores e dos maiores acompanhados](anexo/artigo-0085.md)
 
 [Artigo 86.º — (Domicílio legal da mulher casada)](anexo/artigo-0086.md)
 
@@ -342,7 +342,9 @@
 
 [Artigo 121.º — (Curadoria provisória e definitiva)](anexo/artigo-0121.md)
 
-#### Secção V — Incapacidades
+#### Secção V — Menores e maiores acompanhados
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
 ##### Subsecção I — Condição jurídica dos menores
 
@@ -366,7 +368,7 @@
 
 [Artigo 130.º — (Efeitos da maioridade)](anexo/artigo-0130.md)
 
-[Artigo 131.º — (Pendência de acção de interdição ou inabilitação)](anexo/artigo-0131.md)
+[Artigo 131.º — Pendência de ação de acompanhamento de maior](anexo/artigo-0131.md)
 
 [Artigo 132.º — (Emancipação)](anexo/artigo-0132.md)
 
@@ -380,47 +382,47 @@
 
 [Artigo 137.º — (Revogação da emancipação)](anexo/artigo-0137.md)
 
-##### Subsecção III — Interdições
+##### Subsecção III — Maiores acompanhados
 
-[Artigo 138.º — (Pessoas sujeitas a interdição)](anexo/artigo-0138.md)
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
-[Artigo 139.º — (Capacidade do interdito e regime da interdição)](anexo/artigo-0139.md)
+[Artigo 138.º — Acompanhamento](anexo/artigo-0138.md)
 
-[Artigo 140.º — (Competência dos tribunais comuns)](anexo/artigo-0140.md)
+[Artigo 139.º — Decisão judicial](anexo/artigo-0139.md)
+
+[Artigo 140.º — Objetivo e supletividade](anexo/artigo-0140.md)
 
 [Artigo 141.º — (Legitimidade)](anexo/artigo-0141.md)
 
-[Artigo 142.º — (Providências provisórias)](anexo/artigo-0142.md)
+[Artigo 142.º — Menores](anexo/artigo-0142.md)
 
-[Artigo 143.º — (A quem incumbe a tutela)](anexo/artigo-0143.md)
+[Artigo 143.º — Acompanhante](anexo/artigo-0143.md)
 
-[Artigo 144.º — (Exercício do poder paternal)](anexo/artigo-0144.md)
+[Artigo 144.º — Escusa e exoneração](anexo/artigo-0144.md)
 
-[Artigo 145.º — (Dever especial do tutor)](anexo/artigo-0145.md)
+[Artigo 145.º — Âmbito e conteúdo do acompanhamento](anexo/artigo-0145.md)
 
-[Artigo 146.º — (Escusa da tutela e exoneração do tutor)](anexo/artigo-0146.md)
+[Artigo 146.º — Cuidado e diligência](anexo/artigo-0146.md)
 
-[Artigo 147.º — (Publicidade da interdição)](anexo/artigo-0147.md)
+[Artigo 147.º — Direitos pessoais e negócios da vida corrente](anexo/artigo-0147.md)
 
-[Artigo 148.º — (Actos do interdito posteriores ao registo da sentença)](anexo/artigo-0148.md)
+[Artigo 148.º — Internamento](anexo/artigo-0148.md)
 
-[Artigo 149.º — (Actos praticados no decurso da acção)](anexo/artigo-0149.md)
+[Artigo 149.º — Cessação e modificação do acompanhamento](anexo/artigo-0149.md)
 
-[Artigo 150.º — (Actos anteriores à publicidade da acção)](anexo/artigo-0150.md)
+[Artigo 150.º — Conflito de interesses](anexo/artigo-0150.md)
 
-[Artigo 151.º — (Levantamento da interdição)](anexo/artigo-0151.md)
+[Artigo 151.º — Retribuição do acompanhante e prestação de contas](anexo/artigo-0151.md)
 
-##### Subsecção IV — Inabilitações
+[Artigo 152.º — Remoção e exoneração do acompanhante](anexo/artigo-0152.md)
 
-[Artigo 152.º — (Pessoas sujeitas a inabilitação)](anexo/artigo-0152.md)
+[Artigo 153.º — Publicidade](anexo/artigo-0153.md)
 
-[Artigo 153.º — (Suprimento da inabilidade)](anexo/artigo-0153.md)
+[Artigo 154.º — Atos do acompanhado](anexo/artigo-0154.md)
 
-[Artigo 154.º — (Administração dos bens do inabilitado)](anexo/artigo-0154.md)
+[Artigo 155.º — Revisão periódica](anexo/artigo-0155.md)
 
-[Artigo 155.º — (Levantamento da inabilitação)](anexo/artigo-0155.md)
-
-[Artigo 156.º — (Regime supletivo)](anexo/artigo-0156.md)
+[Artigo 156.º — Mandato com vista a acompanhamento](anexo/artigo-0156.md)
 
 ### Capítulo II — Pessoas colectivas
 
@@ -822,7 +824,7 @@
 
 [Artigo 319.º — (Suspensão a favor de militares e pessoas adstritas às forças militares)](anexo/artigo-0319.md)
 
-[Artigo 320.º — (Suspensão a favor de menores, interditos ou inabilitados)](anexo/artigo-0320.md)
+[Artigo 320.º — Suspensão a favor de menores e dos maiores acompanhados](anexo/artigo-0320.md)
 
 [Artigo 321.º — (Suspensão por motivo de força maior ou dolo do obrigado)](anexo/artigo-0321.md)
 
@@ -1764,7 +1766,7 @@
 
 [Artigo 705.º — (Credores com hipoteca legal)](anexo/artigo-0705.md)
 
-[Artigo 706.º — (Registo da hipoteca a favor de incapazes)](anexo/artigo-0706.md)
+[Artigo 706.º — Registo da hipoteca a favor de menor ou de maior acompanhado](anexo/artigo-0706.md)
 
 [Artigo 707.º — (Substituição por outra caução)](anexo/artigo-0707.md)
 
@@ -2982,9 +2984,9 @@
 
 [Artigo 1174.º — (Casos de caducidade)](anexo/artigo-1174.md)
 
-[Artigo 1175.º — (Morte, interdição ou inabilitação do mandante)](anexo/artigo-1175.md)
+[Artigo 1175.º — Morte ou acompanhamento do mandante](anexo/artigo-1175.md)
 
-[Artigo 1176.º — (Morte, interdição ou incapacidade natural do mandatário)](anexo/artigo-1176.md)
+[Artigo 1176.º — Morte, acompanhamento ou incapacidade natural do mandatário](anexo/artigo-1176.md)
 
 [Artigo 1177.º — (Pluralidade de mandatários)](anexo/artigo-1177.md)
 
@@ -4378,6 +4380,8 @@
 
 [Artigo 1707.º — (Revogabilidade das cláusulas de reversão ou fideicomissárias)](anexo/artigo-1707.md)
 
+[Artigo 1707.º-A — Regime da renúncia à condição de herdeiro](anexo/artigo-1707-a.md)
+
 [Artigo 1708.º — (Capacidade para celebrar convenções antenupciais)](anexo/artigo-1708.md)
 
 [Artigo 1709.º — (Anulabilidade por falta de autorização)](anexo/artigo-1709.md)
@@ -5674,7 +5678,7 @@
 
 ### Capítulo III — Casos de indisponibilidade relativa
 
-[Artigo 2192.º — (Tutor, curador, administrador legal de bens e protutor)](anexo/artigo-2192.md)
+[Artigo 2192.º — Acompanhante e administrador legal de bens](anexo/artigo-2192.md)
 
 [Artigo 2193.º — (Pessoas a cuja guarda o menor esteja entregue)](anexo/artigo-2193.md)
 

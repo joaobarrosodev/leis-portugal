@@ -1,3 +1,7 @@
-###### Artigo 151.º — (Levantamento da interdição)
+###### Artigo 151.º — Retribuição do acompanhante e prestação de contas
 
-Cessando a causa que determinou a interdição, pode esta ser levantada a requerimento do próprio interdito ou das pessoas mencionadas no n.º 1 do artigo 141.º
+1 - As funções do acompanhante são gratuitas, sem prejuízo da alocação de despesas, consoante a condição do acompanhado e a do acompanhante.
+
+2 - O acompanhante presta contas ao acompanhado e ao tribunal, quando cesse a sua função ou, na sua pendência, quando assim seja judicialmente determinado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10

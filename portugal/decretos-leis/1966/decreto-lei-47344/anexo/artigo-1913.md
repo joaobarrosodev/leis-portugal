@@ -4,13 +4,15 @@
 
 a) Os condenados definitivamente por crime a que a lei atribua esse efeito;
 
-b) Os interditos e os inabilitados por anomalia psíquica;
+b) Os maiores acompanhados, apenas no casos em que a sentença de acompanhamento assim o declare;
 
 c) Os ausentes, desde a nomeação do curador provisório.
 
-2. Consideram-se de pleno direito inibidos de representar o filho e administrar os seus bens os menores não emancipados e os interditos e inabilitados não referidos na alínea b) do número anterior.
+2 - Os menores não emancipados consideram-se de pleno direito inibidos de representar o filho e administrar os seus bens.
 
 3. As decisões judiciais que importem inibição do exercício das responsabilidades parentais são comunicadas, logo que transitem em julgado, ao tribunal competente, a fim de serem tomadas as providências que no caso couberem.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 

@@ -6,4 +6,10 @@ a) A instituição de herdeiro ou a nomeação de legatário em favor de qualque
 
 b) A instituição de herdeiro ou a nomeação de legatário em favor de terceiro, feita por qualquer dos esposados.
 
+c) A renúncia recíproca à condição de herdeiro legitimário do outro cônjuge.
+
 2. São também admitidas na convenção antenupcial cláusulas de reversão ou fideicomissárias relativas às liberalidades aí efectuadas, sem prejuízo das limitações a que genèricamente estão sujeitas essas cláusulas.
+
+3 - A estipulação referida na alínea c) do n.º 1 apenas é admitida caso o regime de bens, convencional ou imperativo, seja o da separação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 48/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/48-2018-116043535), em vigor a partir de 2018-09-01

@@ -8,11 +8,13 @@ b) O prazo internupcial;
 
 c) O parentesco no terceiro grau da linha colateral;
 
-d) O vínculo de tutela, curatela ou administração legal de bens;
+d) O vínculo de tutela, acompanhamento de maior ou administração legal de bens;
 
 e) (Revogada);
 
 f) A pronúncia do nubente pelo crime de homicídio doloso, ainda que não consumado, contra o cônjuge do outro, enquanto não houver despronúncia ou absolvição por decisão passada em julgado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 143/2015 - Diário da República n.º 175/2015, Série I de 2015-09-08](https://diariodarepublica.pt/dr/detalhe/lei/143-2015-70215247)
 
