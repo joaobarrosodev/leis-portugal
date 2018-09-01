@@ -10,7 +10,15 @@ c) A progenitor de descendente comum em 1.º grau; ou
 
 d) A pessoa particularmente indefesa, nomeadamente em razão da idade, deficiência, doença, gravidez ou dependência económica, que com ele coabite;
 
-2 - No caso previsto no número anterior, se o agente praticar o facto contra menor, na presença de menor, no domicílio comum ou no domicílio da vítima é punido com pena de prisão de dois a cinco anos.
+é punido com pena de prisão de um a cinco anos, se pena mais grave lhe não couber por força de outra disposição legal.
+
+2 - No caso previsto no número anterior, se o agente:
+
+a) Praticar o facto contra menor, na presença de menor, no domicílio comum ou no domicílio da vítima; ou
+
+b) Difundir através da Internet ou de outros meios de difusão pública generalizada, dados pessoais, designadamente imagem ou som, relativos à intimidade da vida privada de uma das vítimas sem o seu consentimento;
+
+é punido com pena de prisão de dois a cinco anos.
 
 3 - Se dos factos previstos no n.º 1 resultar:
 
@@ -23,6 +31,8 @@ b) A morte, o agente é punido com pena de prisão de três a dez anos.
 5 - A pena acessória de proibição de contacto com a vítima deve incluir o afastamento da residência ou do local de trabalho desta e o seu cumprimento deve ser fiscalizado por meios técnicos de controlo à distância.
 
 6 - Quem for condenado por crime previsto neste artigo pode, atenta a concreta gravidade do facto e a sua conexão com a função exercida pelo agente, ser inibido do exercício do poder paternal, da tutela ou da curatela por um período de 1 a 10 anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 44/2018 - Diário da República n.º 153/2018, Série I de 2018-08-09](https://diariodarepublica.pt/dr/detalhe/lei/44-2018-115946549), em vigor a partir de 2018-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/19-2013-258498), em vigor a partir de 2013-03-23
 
