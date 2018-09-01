@@ -20,6 +20,10 @@ g) Cooperar com empresas e com outros parceiros da sociedade civil, de modo a co
 
 h) Promover e participar na formação em consórcios de investigação e de desenvolvimento, atenta a sua qualidade de laboratório do Estado.
 
+i) Coordenar o processo de verificação do cumprimento dos critérios de sustentabilidade dos biocombustíveis, sem prejuízo das atribuições da Entidade Nacional para o Setor Energético, E. P. E., para a emissão de títulos de biocombustíveis e a fiscalização do cumprimento das normas de promoção da utilização de biocombustíveis;
+
+j) Apoiar cientificamente a atividade de fiscalização do setor energético, nomeadamente na elaboração de regras, métodos e procedimentos de trabalho, tendo em vista garantir a idoneidade e credibilidade científica dos atos e meios probatórios.
+
 3 - Para a prossecução das suas atribuições, o LNEG, I. P., pode ainda:
 
 a) Colaborar com outras entidades, públicas ou privadas, nacionais ou estrangeiras, nomeadamente integrando associações e agências internacionais em representação do Estado, sem prejuízo das atribuições do Ministério dos Negócios Estrangeiros;
@@ -27,3 +31,5 @@ a) Colaborar com outras entidades, públicas ou privadas, nacionais ou estrangei
 b) Acolher bolseiros e estabelecer ou colaborar em programas de formação, remunerados por bolsas, dirigidos a indivíduos com as habilitações adequadas;
 
 c) Atuar como entidade certificadora nas suas áreas de competência.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
