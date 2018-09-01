@@ -20,6 +20,8 @@ f) As condições das infraestruturas destinadas ao público.
 
 4 - Os comercializadores retalhistas colaboram com as ações e os procedimentos de inspeção de qualidade do combustível objeto de comercialização e do serviço prestado, fornecendo o combustível estritamente necessário à recolha da amostragem, em conformidade com as normas e os procedimentos legais aplicáveis e com as fichas de especificação de produto, sem direito ao reembolso do valor, ficando assegurado o direito de verificar e contestar os resultados.
 
-5 - A ENMC, E.P.E., no âmbito do sistema metrológico nacional, procede à realização de verificações extraordinárias ao equipamento métrico de distribuição de combustíveis.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 69/2018 - Diário da República n.º 164/2018, Série I de 2018-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/69-2018-116165764), em vigor a partir de 2018-09-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 244/2015 - Diário da República n.º 204/2015, Série I de 2015-10-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/244-2015-70737913), em vigor a partir de 2015-10-20
