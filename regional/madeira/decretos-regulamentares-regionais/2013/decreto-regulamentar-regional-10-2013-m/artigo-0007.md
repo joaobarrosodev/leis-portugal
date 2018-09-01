@@ -8,4 +8,6 @@
 
 4 - A divulgação da informação a que se referem as alíneas e) e f) do n.º 1 do artigo 5.º menciona as habilitações literárias e profissionais, atividade desempenhada, a carreira e a categoria e o concelho de residência.
 
-5 - A divulgação de informação respeitante ao pessoal a que se refere a alínea d) do n.º 1 do artigo 5.º, para além de outros dados previstos em legislação especial aplicável, menciona as habilitações literárias e profissionais, atividade desempenhada, a carreira, a categoria e a remuneração correspondentes, bem como os concelhos da sua residência e da localização do serviço de origem.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 43.º do/a [Decreto Legislativo Regional n.º 11/2018/M - Diário da República n.º 149/2018, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134), em vigor a partir de 2018-09-01
