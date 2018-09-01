@@ -38,6 +38,8 @@ e) Os postos de trabalho relativos a necessidades de recrutamento.
 
 14 - Aos trabalhadores mantidos no sistema centralizado do respetivo departamento e ou no quadro interdepartamental regional governamental durante mais de 15 dias, consecutivos ou interpolados, sem afetação aos órgãos e serviços da administração regional autónoma da Madeira, aplica-se a Lei n.º 53/2006, de 7 de dezembro, alterada pelas Leis n.os 11/2008, de 20 de fevereiro, 64-A/2008, de 31 de dezembro, e 64-B/2011, de 30 de dezembro.
 
+> Revogado pelo/a Artigo 43.º do/a [Decreto Legislativo Regional n.º 11/2018/M - Diário da República n.º 149/2018, Série I de 2018-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2018-115886134), em vigor a partir de 2018-09-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 26/2012/M - Diário da República n.º 170/2012, Série I de 2012-09-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2012-174831), em vigor a partir de 2012-09-04
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2010/M - Diário da República n.º 108/2010, Série I de 2010-06-04](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2010-332756), em vigor a partir de 2010-06-05, produz efeitos a partir de 2010-06-05

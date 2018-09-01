@@ -1,3 +1,7 @@
+Decreto Legislativo Regional n.º 1/2009/M
+
+Adapta à administração regional autónoma da Madeira a Lei n.º 12-A/2008, de 27 de Fevereiro, que estabelece os regimes de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas.
+
 A Lei n.º 12-A/2008, de 27 de Fevereiro, estabeleceu os regimes de vinculação, de carreiras e de remunerações dos trabalhadores que exercem funções públicas e estatuiu no n.º 2 do artigo 3.º a sua adaptação às Regiões Autónomas, à qual se procede através do presente diploma.
 
 Nesse sentido, são introduzidas normas que adaptam competências em matérias de natureza orçamental e de gestão de despesas relativas às situações de emprego, já constituídas ou a constituir, e salvaguarda-se a validade de situações relativas ao recrutamento e mobilidade de pessoal que se encontrem pendentes.
