@@ -22,4 +22,8 @@ i) Promover o desenvolvimento de conhecimentos técnicos e respetiva difusão e 
 
 j) Gerir os fundos que lhe sejam confiados por lei.
 
+k) Supervisionar e regular a atividade desenvolvida por associações mutualistas, ou respetivas federações, uniões e confederações, nos termos definidos em lei especial.
+
 2 - A supervisão da ASF abrange toda a atividade das entidades a ela sujeitas, incluindo as atividades conexas ou complementares da atividade principal, e é exercida de harmonia com a legislação nacional e da União Europeia em vigor.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 59/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2018-115879178), em vigor a partir de 2018-09-01

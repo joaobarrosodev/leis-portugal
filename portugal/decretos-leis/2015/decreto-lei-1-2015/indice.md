@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 3.º)](anexo/anexo.md)
 
 ### Capítulo I — Princípios gerais
