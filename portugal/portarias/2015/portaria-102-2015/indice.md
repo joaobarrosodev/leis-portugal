@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (artigos 2.º, 4.º, 5.º, 7.º e 11.º)](anexo-i/anexo.md)
 
 [Anexo II — Tabela de referência](anexo-ii/anexo.md)
