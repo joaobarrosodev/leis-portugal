@@ -25,3 +25,5 @@
 [Artigo 11.º — Deveres complementares do FAM](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor e produção de feitos](artigo-0012.md)
+
+[Assinatura](assinatura.md)
