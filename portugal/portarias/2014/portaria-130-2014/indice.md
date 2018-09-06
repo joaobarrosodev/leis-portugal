@@ -36,4 +36,6 @@
 
 [Artigo 17.º — Norma Revogatória](artigo-0017.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo II — (a que se refere o artigo 6.º)](anexo-ii/anexo.md)

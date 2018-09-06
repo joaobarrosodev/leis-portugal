@@ -20,7 +20,7 @@ h) Aguardente vínica - 37,5 % vol.;
 
 i) Aguardente bagaceira - 37,5 % vol.
 
-2 - O vinho, vinho frisante e vinho frisante gaseificado que ostente o designativo «Leve» deve possuir um título alcoométrico volúmico adquirido mínimo de 7,5% vol. e máximo de 10% vol., uma acidez total expressa em ácido tartárico igual ou superior a 4,5 g/l., bem como a sobrepressão máxima de 1 bar, no caso do vinho.
+2 - O vinho, vinho frisante e vinho frisante gaseificado que ostente o designativo 'Leve' deve possuir um título alcoométrico volúmico adquirido mínimo de 7,5 % vol. e máximo de 10,5 % vol., uma acidez total expressa em ácido tartárico igual ou superior a 4,5 g/l., bem como a sobrepressão máxima de 1 bar, no caso do vinho.
 
 3 - Os vinhos licorosos devem possuir um título alcoométrico volúmico total não inferior a 17,5% vol.
 
@@ -29,3 +29,5 @@ i) Aguardente bagaceira - 37,5 % vol.
 5 - Os restantes parâmetros analíticos e organoléticos devem apresentar os requisitos estabelecidos para os respetivos produtos nas disposições legais em vigor e os definidos em regulamento interno da entidade certificadora.
 
 6 - A aprovação dos vinhos e produtos vitivinícolas com direito a IG «Lisboa» depende do cumprimento do disposto nos números anteriores a confirmar mediante realização de análises físico-químicas e organoléticas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 248/2018 - Diário da República n.º 171/2018, Série I de 2018-09-05](https://diariodarepublica.pt/dr/detalhe/portaria/248-2018-116330684), em vigor a partir de 2018-09-06
