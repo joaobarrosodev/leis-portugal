@@ -1,10 +1,10 @@
 ###### Artigo 2.º — Âmbito do «passe sub23@superior.tp»
 
-1 - O «passe sub23@superior.tp» destina-se aos estudantes, matriculados e inscritos no ensino superior, até aos 23 anos, inclusive, e confere o direito ao transporte nas mesmas condições dos restantes títulos de transporte mensais em vigor.
+1 - O «passe sub23@superior.tp» destina-se aos estudantes do ensino superior até aos 23 anos, inclusive, e aos estudantes de ensino superior inscritos nos cursos de Medicina e Arquitetura, até aos 24 anos de idade, e confere o direito ao transporte nas mesmas condições dos passes mensais em vigor, designadamente os intermodais, os combinados e os passes de rede ou de linha correspondentes ao percurso casa/estabelecimento de ensino superior.
 
 2 - O «passe sub23@superior.tp» é aplicável aos serviços de transporte público colectivo de passageiros, designadamente carreiras rodoviárias urbanas e interurbanas, serviços ferroviários urbanos e suburbanos, regionais e inter-regionais, transportes em metropolitano, em metropolitano ligeiro de superfície, noutros sistemas guiados e transportes fluviais.
 
-3 - O «passe sub23@superior.tp» é mensal, podendo ser utilizado durante 12 meses, com início no primeiro mês do ano lectivo a que respeita.
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 249-A/2018 - Diário da República n.º 172/2018, 1º Suplemento, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-a-2018-116345870), em vigor a partir de 2018-09-07
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 261/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/261-2017-108086610), em vigor a partir de 2017-09-02
 

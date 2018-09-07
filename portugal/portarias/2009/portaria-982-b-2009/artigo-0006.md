@@ -12,4 +12,8 @@
 
 6 - O direito à compensação financeira prevista no n.º 1 está condicionado à manutenção da oferta de passes de estudante (com esta ou outra designação) existentes à data de 1 de janeiro de 2017.
 
+7 - Nos casos em que é aplicado o «passe sub23@superior.tp» aos serviços de transporte coletivo de passageiros autorizados ou concessionados pelos organismos da administração regional, as responsabilidades de monitorização, fiscalização e compensação financeira descritas nos números anteriores são asseguradas pelas entidades regionais no âmbito das respetivas competências.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 249-A/2018 - Diário da República n.º 172/2018, 1º Suplemento, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-a-2018-116345870), em vigor a partir de 2018-09-07
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 261/2017 - Diário da República n.º 169/2017, Série I de 2017-09-01](https://diariodarepublica.pt/dr/detalhe/portaria/261-2017-108086610), em vigor a partir de 2017-09-02
