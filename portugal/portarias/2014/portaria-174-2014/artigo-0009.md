@@ -20,6 +20,8 @@ h) Gestão de reclamações;
 
 i) Demais regras de funcionamento.
 
-2 - O regulamento interno é elaborado pela entidade promotora e gestora da unidade e é enviado à ECR, para aprovação, antes da entrada em funcionamento da unidade.
+2 - O regulamento interno é elaborado pela entidade promotora e gestora da unidade e, antes da entrada em funcionamento da unidade, é enviado à ECR para aprovação, a efetuar no prazo máximo de 30 dias úteis, contados da data da receção do mesmo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 249/2018 - Diário da República n.º 172/2018, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-2018-116341229), em vigor a partir de 2018-09-07
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 50/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/50-2017-106388650), em vigor a partir de 2017-03-01

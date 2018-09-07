@@ -12,7 +12,7 @@ c) A manutenção e tratamento de estomas;
 
 d) A terapêutica parentérica;
 
-e) As medidas de suporte respiratório designadamente a oxigenoterapia ou a ventilação assistida;
+e) As medidas de suporte respiratório designadamente a oxigenoterapia ou a ventilação assistida não invasiva;
 
 f) Ajuste terapêutico e ou de administração de terapêutica, com supervisão continuada.
 
@@ -57,6 +57,10 @@ b) Com necessidade exclusiva de apoio social;
 c) Cujo objetivo de internamento seja o estudo diagnóstico;
 
 d) Cujo regime terapêutico inclua antibióticos de uso exclusivo hospitalar.
+
+e) Com necessidades de cuidados paliativos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 249/2018 - Diário da República n.º 172/2018, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-2018-116341229), em vigor a partir de 2018-09-07
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 50/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/50-2017-106388650), em vigor a partir de 2017-03-01
 

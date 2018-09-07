@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Funcionamento das unidades de internamento
 
-1 - As unidades de internamento prestam cuidados de saúde e de apoio social, na sequência de episódio de doença aguda ou da necessidade de prevenção de agravamentos de doença crónica, centrados na reabilitação, readaptação, manutenção e cuidados paliativos a pessoas que se encontram em situação de dependência, com vista à sua reintegração sociofamiliar.
+1 - As unidades de internamento prestam cuidados de saúde e de apoio social, na sequência de episódio de doença aguda ou da necessidade de prevenção de agravamentos de doença crónica, centrados na reabilitação, readaptação, manutenção e ações paliativas a pessoas que se encontram em situação de dependência, com vista à sua reintegração sociofamiliar.
 
 2 - A concretização dos objetivos das unidades da RNCCI exige um funcionamento que proporcione e garanta ao utente:
 
@@ -21,3 +21,5 @@ g) Atividades de convívio e lazer;
 h) Participação, ensino e treino dos familiares/cuidadores informais.
 
 3 - A prestação de cuidados exige uma avaliação multidisciplinar das necessidades do utente, realizada nas 48 horas após a admissão, e implica a elaboração de um plano individual de intervenção.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 249/2018 - Diário da República n.º 172/2018, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-2018-116341229), em vigor a partir de 2018-09-07
