@@ -8,19 +8,21 @@ a) Em qualquer posto de venda dos operadores em que os respectivos passes se enc
 
 b) Exclusivamente nos postos de venda assistida, se o utilizador pretender alterar o tipo de passe, casos em que o operador de transporte deve proceder à respectiva reinscrição no cartão.
 
-3 - O título de transporte passe «4_18@escola.tp» terá os seguintes descontos:
+3 - O «passe 4_18@escola.tp» tem os seguintes descontos:
 
 a) 60 % para os estudantes beneficiários do Escalão «A» da Ação Social Escolar;
 
-b) 25 % para os estudantes beneficiários do Escalão «B» da Ação Social Escolar;
+b) 25 % para os restantes estudantes do ensino não superior, dos 4 aos 18 anos, inclusive, não abrangidos pelo disposto na alínea anterior.
 
-c) 25 % para estudantes inseridos em famílias que cumpram o critério estabelecido na alínea c) do n.º 2 do artigo 3.º-A da Portaria n.º 272/2011, de 23 de setembro, alterada pela Portaria n.º 36/2012, de 8 de fevereiro.
+c) (Revogada.)
 
 4 - Os descontos referidos no número anterior são calculados em relação ao valor da tarifa inteira dos passes mensais em vigor, designadamente intermodal, combinado e de rede ou de linha, sendo o preço final arredondado aos 5 cêntimos mais próximos.
 
-5 - Para beneficiarem dos descontos previstos nas alíneas a) e b) do n.º 3, os estudantes devem apresentar declaração, segundo o modelo constante do anexo à presente portaria da qual faz parte integrante, emitida pelo estabelecimento de ensino que ateste que estão abrangidos pelo respetivo escalão, no âmbito do regime da Ação Social Escolar.
+5 - Para beneficiarem dos descontos previstos na alínea a) do n.º 3, os estudantes devem apresentar declaração, segundo o modelo constante do anexo à presente portaria da qual faz parte integrante, emitida pelo estabelecimento de ensino que ateste que estão abrangidos pelo respetivo escalão, no âmbito do regime da Ação Social Escolar.
 
-6 - Para beneficiarem dos descontos previstos na alínea c) do n.º 3, os estudantes devem apresentar declaração, segundo o modelo constante do anexo à presente portaria da qual faz parte integrante, emitida pelo estabelecimento de ensino e cumprir com os critérios estabelecidos nos artigos 3.º-B, 3.º-C, 4.º, 6.º-A e 6.º-B da Portaria n.º 272/2011, de 23 de setembro, alterada pela Portaria n.º 36/2012, de 8 de fevereiro.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 249-A/2018 - Diário da República n.º 172/2018, 1º Suplemento, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-a-2018-116345870), em vigor a partir de 2018-09-07, produz efeitos a partir de 2018-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 268-A/2012 - Diário da República n.º 169/2012, 2º Suplemento, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/268-a-2012-139030), em vigor a partir de 2012-09-01
 

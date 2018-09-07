@@ -14,4 +14,10 @@ b) Os operadores de transporte facultarão ao IMTT, I. P., o acesso aos originai
 
 5 - O cálculo das compensações financeiras, bem como a certificação da informação exigida para efeito de pagamento, fica cometida ao IMTT, I. P., sem prejuízo das competências da Inspecção-Geral de Finanças (IGF).
 
+6 - O direito à compensação financeira prevista no n.º 1 está condicionado à manutenção da oferta de passes de estudante, com esta ou outra designação, existente à data de 1 de janeiro de 2018.
+
+7 - Nos casos em que é aplicado o «passe 4_18@escola.tp» aos serviços de transporte coletivo de passageiros autorizados ou concessionados pelos organismos da administração regional, as responsabilidades de monitorização, fiscalização e compensação financeira descritas nos números anteriores são asseguradas pelas entidades regionais no âmbito das respetivas competências.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 249-A/2018 - Diário da República n.º 172/2018, 1º Suplemento, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/249-a-2018-116345870), em vigor a partir de 2018-09-07, produz efeitos a partir de 2018-09-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 982-A/2009 - Diário da República n.º 170/2009, 2º Suplemento, Série I de 2009-09-02](https://diariodarepublica.pt/dr/detalhe/portaria/982-a-2009-244880), em vigor a partir de 2009-09-03
