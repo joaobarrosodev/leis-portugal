@@ -54,6 +54,8 @@ n) Serologia do HIV;
 
 o) Eletrocardiograma.
 
-11 - Para os episódios transferidos para hospital de destino, as consultas e MCDT realizados sem que se tenha verificado a intervenção cirúrgica programada, por motivo não imputável à unidade prestadora, são faturados ao hospital de origem ao valor previsto, respetivamente, no n.º 6 do artigo 5.º e nas tabelas de preços aprovadas no Anexo IV à presente portaria, da qual faz parte integrante.
+11 - Para os episódios transferidos para hospital de destino, as consultas e MCDT realizados sem que se tenha verificado a intervenção cirúrgica programada, por motivo não imputável à unidade prestadora, são faturados ao hospital de origem ao valor previsto, respetivamente, no n.º 1 do artigo 15.º do Anexo I à presente portaria, da qual faz parte integrante, e nas tabelas de preços aprovadas no Anexo IV à presente portaria, da qual faz parte integrante.
 
 12 - São considerados motivos não imputáveis à unidade prestadora, para efeitos do número anterior, a desistência, recusa ou falecimento do utente, não sustentados em ações danosas perpetuadas pelo hospital  de destino, quando o hospital de origem é o responsável pela devolução do episódio e noutras situações em que a URGA estabeleça que o motivo é externo à instituição de destino.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01

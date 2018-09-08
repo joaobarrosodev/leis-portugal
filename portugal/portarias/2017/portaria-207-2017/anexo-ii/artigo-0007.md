@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Critérios específicos de cálculo de preço
 
-1 - No GDH 363 - Procedimentos na mama exceto mastectomia, para qualquer nível de severidade, quando os procedimentos e diagnósticos efetuados corresponderem aos indicados na tabela X do anexo III da presente portaria, da qual faz parte integrante, e forem decorrentes de doença maligna, o preço a faturar é de 2.587 (euro).
+1 - No GDH 363 - Procedimentos na mama exceto mastectomia, para o nível de severidade 1, quando os procedimentos e diagnósticos efetuados corresponderem aos indicados na tabela X do Anexo III da presente portaria, da qual faz parte integrante, e forem decorrentes de doença maligna, o preço a faturar é de (euro) 2587, sendo que para os restantes níveis de severidade aplicam-se os preços constantes do n.º 6 do artigo 4.º deste Anexo.
 
 2 - Nas situações que envolvam colocação de dispositivos médicos implantáveis cujo valor exceda os 200 (euro) (IVA não incluído), ao valor previsto no n.º 4 do artigo 4.º acresce o valor da prótese.
 
@@ -10,9 +10,9 @@
 
 5 - Excecionam-se do previsto no n.º 2:
 
-a) As situações em que o GDH gerado corresponda ao valor 170, 171, 176, 302, 303, 304, 313, vigorando o valor previsto no n.º 4 do artigo 4.º;
+a) As situações em que o GDH gerado corresponda ao valor 73, 170, 171, 176, 301, 302, 303, 304, 313, 331 ou 363, vigorando o valor previsto no n.º 4 do artigo 4.º;
 
-b) O GDH 363, aplicando-se de acordo com os procedimentos realizados no n.º 1 do presente artigo.
+b) As situações previstas no n.º 1.
 
 6 - Os montantes anuais globais limites que condicionam a autorização prevista no n.º 4 são fixados em 150.000 (euro) para a Administração Regional de Saúde do Norte, I. P., 150.000 (euro) para a Administração Regional de Saúde do Centro, I. P., 150.000 (euro) para a Administração Regional de Saúde de Lisboa e Vale do Tejo, I. P., de 50.000 (euro) para a Administração Regional de Saúde do Alentejo, I. P., e 50.000 (euro) para a Administração Regional de Saúde do Algarve, I. P., sendo os pagamentos da responsabilidade do hospital de origem.
 
@@ -22,7 +22,7 @@ b) O GDH 363, aplicando-se de acordo com os procedimentos realizados no n.º 1 d
 
 9 - Caso a entidade convencionada não consiga proceder à transferência do utente, deverá contactar o hospital de origem que deve intervir no processo, garantindo a respetiva transferência.
 
-10 - Nos casos em que a transferência não ocorra, a responsabilidade financeira do internamento numa unidade de cuidados intensivos será do hospital de origem após os três primeiros dias.
+10 - Nos casos em que a transferência prevista no número anterior não ocorra, a responsabilidade financeira do internamento numa unidade de cuidados intensivos será do hospital que elaborou a proposta de tratamento, após os três primeiros dias.
 
 11 - O pagamento da produção cirúrgica adicional, quando realizada no âmbito do SIGIC e se tenha verificado a realização de intervenções com múltiplos procedimentos independentes, ou múltiplas intervenções, é acrescido de um valor correspondente ao somatório de 45 % do valor dos GDH que lhes correspondam, até ao máximo acumulado de 45 % do valor do GDH considerado principal.
 
@@ -31,3 +31,5 @@ b) O GDH 363, aplicando-se de acordo com os procedimentos realizados no n.º 1 d
 13 - Pela especial complexidade envolvida, o valor referido no n.º 4 do artigo 4.º é acrescido de 20 % quando o procedimento realizado seja algum dos constantes de Circular Normativa a publicar pela Administração Central do Sistema de Saúde, I. P., sobre esta matéria.
 
 14 - Relativamente ao número anterior, não há lugar à acumulação de acréscimos, prevalecendo o valor referido no n.º 12, quando se verifique que o procedimento realizado se refere a patologia neoplásica maligna e que está previsto na referida Circular Normativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01

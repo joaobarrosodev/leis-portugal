@@ -16,4 +16,8 @@
 
 8 - Cabe ao diretor do serviço responsável pela validação do plano terapêutico definir, no âmbito do enquadramento estabelecido pelo Conselho de Administração (CA), para cada episódio no momento do agendamento da atividade se se trata de produção base ou adicional interna.
 
-9 - Cabe ao CA da instituição estabelecer um regulamento que indique a atividade passível de efetuar em produção adicional interna e estabelecer as normas que devem ser prosseguidas.
+9 - A constituição das equipas para realização da produção adicional interna depende apenas do órgão máximo de gestão da instituição hospitalar do SNS, que para tal autoriza o diretor do conselho de gestão do Centro de Responsabilidade Integrado (CRI) ou diretor ou coordenador de um serviço cirúrgico a nomear colaboradores para integrarem as equipas que vão assegurar a produção referida.
+
+10 - Cabe ao CA da instituição estabelecer um regulamento que indique a atividade passível de efetuar em produção adicional interna e estabelecer as normas que devem ser prosseguidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-01

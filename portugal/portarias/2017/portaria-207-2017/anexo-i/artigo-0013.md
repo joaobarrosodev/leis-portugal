@@ -17,3 +17,7 @@ c) A cada sessão, no mesmo dia e com o mesmo objetivo terapêutico ou de diagn�
 5 - Quando o doente tiver sido internado por complicações, nas 24 horas posteriores à alta, não há lugar ao pagamento do episódio decorrido em regime de ambulatório, faturando-se apenas um GDH correspondente aos diagnósticos e procedimentos efetuados no Episódio de Internamento.
 
 6 - Os medicamentos de fornecimento obrigatório pelas farmácias dos hospitais aos doentes em regime ambulatório são faturados ao preço de custo.
+
+7 - No caso de doentes seguidos em ambulatório nos centros especializados em Medicina Física e de Reabilitação, o pagamento é efetuado por pacote de cuidados, ao valor de 111 (euro), o que inclui observação clínica, diagnóstico, administração ou prescrição terapêutica em consultas externas, prescrição de sessões de hospital de dia e aconselhamento ou verificação da evolução do seu estado de saúde.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01

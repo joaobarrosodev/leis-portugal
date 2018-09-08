@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Regulamento das Tabelas de Preços das Instituições e Serviços Integrados no SNS
 
 #### Secção I — Disposições Gerais
@@ -84,7 +86,7 @@
 
 [Artigo 7.º — Critérios específicos de cálculo de preço](anexo-ii/artigo-0007.md)
 
-[Artigo 8.º — Faturação de GDH médicos em produção adicional](anexo-ii/artigo-0008.md)
+[Artigo 8.º — Faturação de GDH médicos em produção adicional transferida](anexo-ii/artigo-0008.md)
 
 [Artigo 9.º — Regras de faturação](anexo-ii/artigo-0009.md)
 
@@ -94,4 +96,8 @@
 
 ## Anexo III — Tabelas de Preços
 
+> Republicado pelo/a Anexo III do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01
+
 ## Anexo IV — Tabelas de Meios Complementares de Diagnóstico e Terapêutica
+
+> Republicado pelo/a Anexo IV do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01
