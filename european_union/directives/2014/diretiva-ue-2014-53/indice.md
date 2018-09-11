@@ -134,34 +134,58 @@
 
 [Artigo 52.º — Destinatários](artigo-0052.md)
 
+## ANEXO I
+
+[EQUIPAMENTOS NÃO ABRANGIDOS PELA PRESENTE DIRETIVA](anexo-i/equipamentos-nao-abrangidos-pela-presente-diretiva.md)
+
+## ANEXO II
+
+[MÓDULO A DE AVALIAÇÃO DA CONFORMIDADE](anexo-ii/modulo-a-de-avaliacao-da-conformidade.md)
+
+## ANEXO III
+
+### MÓDULOS B E C DE AVALIAÇÃO DA CONFORMIDADE
+
+[EXAME UE DE TIPO E CONFORMIDADE COM O TIPO BASEADA NO CONTROLO INTERNO DA PRODUÇÃO](anexo-iii/exame-ue-de-tipo-e-conformidade-com-o-tipo-baseada-no-contro.md)
+
+#### Módulo B
+
+[Exame UE de tipo](anexo-iii/exame-ue-de-tipo.md)
+
+#### Módulo C
+
+[Conformidade com o tipo baseada no controlo interno da produção](anexo-iii/conformidade-com-o-tipo-baseada-no-controlo-interno-da-produ.md)
+
+## ANEXO IV
+
+### MÓDULO H DE AVALIAÇÃO DA CONFORMIDADE
+
+[CONFORMIDADE BASEADA NA GARANTIA DA QUALIDADE TOTAL](anexo-iv/conformidade-baseada-na-garantia-da-qualidade-total.md)
+
+## ANEXO V
+
+[CONTEÚDO DA DOCUMENTAÇÃO TÉCNICA](anexo-v/conteudo-da-documentacao-tecnica.md)
+
+## ANEXO VI
+
+[DECLARAÇÃO UE DE CONFORMIDADE (N.º XXX) (^4^)](anexo-vi/declaracao-ue-de-conformidade-n-o-xxx-4.md)
+
+## ANEXO VII
+
+[DECLARAÇÃO UE DE CONFORMIDADE SIMPLIFICADA](anexo-vii/declaracao-ue-de-conformidade-simplificada.md)
+
+## ANEXO VIII
+
+[TABELA DE CORRESPONDÊNCIA](anexo-viii/tabela-de-correspondencia.md)
+
+[DECLARAÇÃO DO PARLAMENTO EUROPEU](anexo-viii/declaracao-do-parlamento-europeu.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc1-L_2014153PT.01006201-E0001) [JO C 133 de 9.5.2013, p. 58](http://publications.europa.eu/resource/oj/JOC_2013_133_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0001)) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) (JO L 108 de 24.4.2002, p. 33).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc2-L_2014153PT.01006201-E0002) Posição do Parlamento Europeu de 13 de março de 2014 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 14 de abril de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0002)) Diretiva 96/98/CE do Conselho, de 20 de dezembro de 1996, relativa aos equipamentos marítimos (JO L 46 de 17.2.1997, p. 25).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc3-L_2014153PT.01006201-E0003) Diretiva 1999/5/CE do Parlamento Europeu e do Conselho, de 9 de março de 1999, relativa aos equipamentos de rádio e equipamentos terminais de telecomunicações e ao reconhecimento mútuo da sua conformidade ([JO L 91 de 7.4.1999, p. 10](http://publications.europa.eu/resource/oj/JOL_1999_091_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0003)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc4-L_2014153PT.01006201-E0004) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 ([JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc5-L_2014153PT.01006201-E0005) Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativa a um quadro comum para a comercialização de produtos, e que revoga a Decisão 93/465/CEE ([JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc6-L_2014153PT.01006201-E0006) Diretiva 2014/35/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização das legislações dos Estados-Membros respeitantes à disponibilização no mercado de material elétrico destinado a ser utilizado dentro de certos limites de tensão ([JO L 96 de 29.3.2014, p. 357](http://publications.europa.eu/resource/oj/JOL_2014_096_R_TOC)).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc7-L_2014153PT.01006201-E0007) Diretiva 2014/30/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa à harmonização das legislações dos Estados-Membros respeitantes à compatibilidade eletromagnética ([JO L 96 de 29.3.2014, p. 79](http://publications.europa.eu/resource/oj/JOL_2014_096_R_TOC)).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc8-L_2014153PT.01006201-E0008) Diretiva 2008/63/CE da Comissão, de 20 de junho de 2008, relativa à concorrência nos mercados de terminais de telecomunicações ([JO L 162 de 21.6.2008, p. 20](http://publications.europa.eu/resource/oj/JOL_2008_162_R_TOC)).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc9-L_2014153PT.01006201-E0009) Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras sobre os serviços da sociedade da informação ([JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc10-L_2014153PT.01006201-E0010) Decisão n.º 676/2002/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar para a política do espetro de radiofrequências na Comunidade Europeia (Decisão sobre o espetro de radiofrequências) ([JO L 108 de 24.4.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_108_R_TOC)).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc11-L_2014153PT.01006201-E0011) Decisão 2007/344/CE da Comissão, de 16 de maio de 2007, relativa à disponibilização harmonizada de informações sobre a utilização do espetro na Comunidade ([JO L 129 de 17.5.2007, p. 67](http://publications.europa.eu/resource/oj/JOL_2007_129_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc12-L_2014153PT.01006201-E0012) Regulamento (UE) n.º 1025/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à normalização europeia, que altera as Diretivas 89/686/CEE e 93/15/CEE do Conselho e as Diretivas 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE do Parlamento Europeu e do Conselho e revoga a Decisão 87/95/CEE do Conselho e a Decisão n.º 1673/2006/CE do Parlamento Europeu e do Conselho ([JO L 316 de 14.11.2012, p. 12](http://publications.europa.eu/resource/oj/JOL_2012_316_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc13-L_2014153PT.01006201-E0013) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc14-L_2014153PT.01006201-E0014) [JO C 369 de 17.12.2011, p. 14](http://publications.europa.eu/resource/oj/JOC_2011_369_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/1b79e176-e181-11e3-8cd4-01aa75ed71a1.0018.02/DOC_1#ntc15-L_2014153PT.01006201-E0015) Diretiva 2002/21/CE do Parlamento Europeu e do Conselho, de 7 de março de 2002, relativa a um quadro regulamentar comum para as redes e serviços de comunicações eletrónicas (diretiva-quadro) ([JO L 108 de 24.4.2002, p. 33](http://publications.europa.eu/resource/oj/JOL_2002_108_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/52b108a1-e581-4a51-ba99-c6f743756833.0015.02/DOC_1#src.E0004)) É facultativo para o fabricante atribuir um número à declaração UE de conformidade.
