@@ -16,4 +16,4 @@ c) Receber uma cópia do relatório final.
 
 5. Os peritos nomeados nos termos do n.º 4 podem participar, nos termos da legislação aplicável, na identificação das vítimas e nas reuniões com os sobreviventes do seu Estado.
 
-6. Em conformidade com o n.º 1 do artigo 2.º do Regulamento (CE) n.º 785/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo aos requisitos de seguro para transportadoras aéreas e operadores de aeronaves ([^8^](http://publications.europa.eu/resource/cellar/2d139ca2-4440-48a3-82c8-e64813422663.0017.02/DOC_1#E0008)), as companhias aéreas dos países terceiros também devem cumprir as obrigações em matéria de seguro estabelecidas nesse regulamento.
+6. Em conformidade com o n.º 1 do artigo 2.º do Regulamento (CE) n.º 785/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativo aos requisitos de seguro para transportadoras aéreas e operadores de aeronaves ([^3^](http://publications.europa.eu/resource/cellar/35a5e597-8797-4feb-8262-f689ad1c4e32.0016.03/DOC_1#E0003)), as companhias aéreas dos países terceiros também devem cumprir as obrigações em matéria de seguro estabelecidas nesse regulamento.

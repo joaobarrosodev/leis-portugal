@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-11-12 | Regulamento (UE) n. ° 996/2010 do Parlamento Europeu e do Conselho, de 20 de Outubro de 2010 |
 | 2015-11-15 | REGULAMENTO (UE) N. o 376/2014 |
+| 2018-09-11 | REGULAMENTO (UE) 2018/1139 |
