@@ -8,7 +8,7 @@ a) Medidas para superar um problema de compatibilidade eletromagnética existent
 
 b) Medidas tomadas por questões de segurança para proteger redes públicas de telecomunicações ou estações de receção ou transmissão quando utilizadas por razões de segurança em situações espetrais bem definidas.
 
-Sem prejuízo da Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas [([^11])](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr11-L_2014096PT.01007901-E0011), os Estados-Membros devem notificar a Comissão e os demais Estados-Membros dessas medidas especiais.
+Sem prejuízo da Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas ([^3^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#E0003)), os Estados-Membros devem notificar a Comissão e os demais Estados-Membros dessas medidas especiais.
 
 As medidas especiais que tenham sido aceites devem ser publicadas pela Comissão no *Jornal Oficial da União Europeia*.
 

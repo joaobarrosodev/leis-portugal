@@ -6,11 +6,15 @@
 
 a) Equipamentos abrangidos pela Diretiva 1999/5/CE;
 
-b) Produtos, peças e equipamentos aeronáuticos referidos no Regulamento (CE) n.º 216/2008 do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação, e que revoga a Diretiva 91/670/CEE do Conselho, o Regulamento (CE) n.º 1592/2002 e a Directiva 2004/36/CE [([^9])](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr9-L_2014096PT.01007901-E0009);
+b) Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#E0001)) e se destine exclusivamente a uma utilização aeronáutica:
 
-c) Equipamentos de rádio utilizados por radioamadores, na aceção que lhe é dada pelos regulamentos de rádio adotados no âmbito da Constituição da União Internacional das Telecomunicações e da Convenção da União Internacional das Telecomunicações [([^10])](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntr10-L_2014096PT.01007901-E0010), exceto se estiverem disponíveis no mercado;
+i) aeronaves que não sejam aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado;
 
-d) Equipamentos cujas características físicas tenham uma natureza intrínseca tal que: i) sejam incapazes de gerar ou contribuir para emissões eletromagnéticas que excedam o nível que permite aos equipamentos de rádio e de telecomunicações, bem como a outros equipamentos, funcionar da forma prevista, e ii) funcionem sem degradação inaceitável na presença de perturbações eletromagnéticas normalmente resultantes da sua utilização prevista;
+ii) aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado cujos projetos tenham sido certificados nos termos do artigo 56.º, n.º 1 do referido regulamento e se destinem a operar apenas em frequências atribuídas de acordo com o Regulamento das Radiocomunicações da União Internacional das Telecomunicações para uso aeronáutico protegido;
+
+c) Equipamentos de rádio utilizados por radioamadores, na aceção que lhe é dada pelos regulamentos de rádio adotados no âmbito da Constituição da União Internacional das Telecomunicações e da Convenção da União Internacional das Telecomunicações ([^2^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#E0002)), exceto se estiverem disponíveis no mercado;
+
+d) Equipamentos cujas características físicas tenham uma natureza intrínseca tal que:
 
 i) sejam incapazes de gerar ou contribuir para emissões eletromagnéticas que excedam o nível que permite aos equipamentos de rádio e de telecomunicações, bem como a outros equipamentos, funcionar da forma prevista, e
 

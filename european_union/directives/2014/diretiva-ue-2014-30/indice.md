@@ -120,26 +120,44 @@
 
 [Artigo 47.º — Destinatários](artigo-0047.md)
 
+## ANEXO I
+
+### REQUISITOS ESSENCIAIS
+
+[1. Requisitos gerais](anexo-i/1-requisitos-gerais.md)
+
+[2. Requisitos específicos para instalações fixas](anexo-i/2-requisitos-especificos-para-instalacoes-fixas.md)
+
+## ANEXO II
+
+[MÓDULO A: CONTROLO INTERNO DA PRODUÇÃO](anexo-ii/modulo-a-controlo-interno-da-producao.md)
+
+## ANEXO III
+
+### PARTE A
+
+[Módulo B: exame UE de tipo](anexo-iii/modulo-b-exame-ue-de-tipo.md)
+
+### PARTE B
+
+[Módulo C: conformidade com o tipo baseada no controlo interno da produção](anexo-iii/modulo-c-conformidade-com-o-tipo-baseada-no-controlo-interno.md)
+
+## ANEXO IV
+
+[Declaração UE de conformidade (N.º XXXX) (^4^)](anexo-iv/declaracao-ue-de-conformidade-n-o-xxxx-4.md)
+
+[ANEXO V](anexo-v/anexo.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
+[DECLARAÇÃO DO PARLAMENTO EUROPEU](anexo-vi/declaracao-do-parlamento-europeu.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2014096PT.01007901-E0001) [JO C 181 de 21.6.2012, p. 105](http://publications.europa.eu/resource/oj/JOC_2012_181_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0001)) Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, relativo a regras comuns no domínio da aviação civil, que cria a Agência da União Europeia para a Segurança da Aviação, altera os Regulamentos (CE) n.º 2111/2005, (CE) n.º 1008/2008, (UE) n.º 996/2010, (UE) n.º 376/2014 e Diretivas 2014/30/UE, e 2014/53/UE do Parlamento Europeu e do Conselho, e que revoga os Regulamentos (CE) n.º 552/2004 e (CE) n.º 216/2008 do Parlamento Europeu e do Conselho e o Regulamento do Conselho (CEE) n.º 3922/91 (JO L 212 de 22.8.2018, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2014096PT.01007901-E0002) Posição do Parlamento Europeu de 5 de fevereiro de 2014 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 20 de fevereiro de 2014.
+> ([^2^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0002)) Constituição e Convenção da União Internacional das Telecomunicações, adotada pela Conferência Plenipotenciária Adicional (Genebra, 1992), com a redação que lhe foi dada pela Conferência Plenipotenciária (Quioto, 1994).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2014096PT.01007901-E0003) [JO L 390 de 31.12.2004, p. 24](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0003)) JO L 204 de 21.7.1998, p. 37.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2014096PT.01007901-E0004) [JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2014096PT.01007901-E0005) [JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2014096PT.01007901-E0006) [JO L 91 de 7.4.1999, p. 10](http://publications.europa.eu/resource/oj/JOL_1999_091_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2014096PT.01007901-E0007) [JO L 316 de 14.11.2012, p. 12](http://publications.europa.eu/resource/oj/JOL_2012_316_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2014096PT.01007901-E0008) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2014096PT.01007901-E0009) [JO L 79 de 19.3.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_079_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc10-L_2014096PT.01007901-E0010) Constituição e Convenção da União Internacional das Telecomunicações, adotada pela Conferência Plenipotenciária Adicional (Genebra, 1992), com a redação que lhe foi dada pela Conferência Plenipotenciária (Quioto, 1994).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/a0c91ade-b71f-11e3-86f9-01aa75ed71a1.0019.03/DOC_1#ntc11-L_2014096PT.01007901-E0011) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/bdda86da-2c39-4883-93d1-0e8103f451d6.0015.03/DOC_1#src.E0004)) É facultativo para o fabricante atribuir um número à declaração de conformidade.
