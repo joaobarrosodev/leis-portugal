@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-03-31 | Regulamento (CE) n.° 552/2004 do Parlamento Europeu e do Conselho, de 10 de Março de 2004 |
 | 2009-12-04 | REGULAMENTO (CE) N. o 1070/2009 |
+| 2018-09-11 | leis-portugal (ato por identificar) |

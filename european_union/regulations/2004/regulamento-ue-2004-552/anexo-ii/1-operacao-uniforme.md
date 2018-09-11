@@ -1,3 +1,0 @@
-### 1. Operação uniforme
-
-Os sistemas de gestão do tráfego aéreo e os respectivos componentes serão concebidos, fabricados, mantidos e operados, segundo os processos adequados e validados, de forma a assegurar a operação uniforme da REGTA, a todo o momento e em todas as fases do voo. A operação uniforme pode ser expressa, em especial, em termos de partilha de informações, incluindo informações relevantes sobre a situação operacional, interpretação comum das informações, desempenhos comparáveis de processamento e procedimentos conexos que permitam desempenhos operacionais comuns, aprovados para a totalidade ou partes da REGTA.
