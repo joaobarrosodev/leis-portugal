@@ -1,0 +1,3 @@
+### LISTA DOS REQUISITOS APLICÁVEIS AOS SISTEMAS OBRIGATÓRIOS E VOLUNTÁRIOS DE COMUNICAÇÃO DE OCORRÊNCIAS
+
+*Nota:* Os campos de dados devem ser preenchidos com as informações solicitadas. Caso as autoridades competentes dos Estados-Membros ou a Agência não possam incluir essas informações por não terem sido fornecidas pela organização ou pelo autor da comunicação, o campo de dados pode ser preenchido com a menção «desconhecido». No entanto, a fim de garantir que as informações adequadas sejam transmitidas, a utilização da menção «desconhecido» deverá, tanto quanto possível, ser evitada, e o relatório deverá, se possível, ser preenchido com as informações numa fase posterior.
