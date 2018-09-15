@@ -110,18 +110,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0001)) JO L 316 de 31.10.1992, p. 12. Directiva com a última redacção que lhe foi dada pela Directiva 94/74/CE (JO L 365 de 31.12.1994, p. 46).
+> ([^1^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#src.E0001)) JO L 293 de 24.10.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 29/2002 da Comissão (JO L 6 de 10.1.2002, p. 3).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0002)) JO L 316 de 31.10.1992, p. 19. Directiva com a última redacção que lhe foi dada pela Directiva 94/74/CE.
+> ([^2^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#src.E0002)) JO L 279 de 23.10.2001, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0003)) JO L 76 de 23.3.1992, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2000/47/CE (JO L 193 de 29.7.2000, p. 73).
-
-> ([^4^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0004)) JO L 316 de 31.10.1992, p. 21.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0005)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0006)) JO L 293 de 24.10.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 29/2002 da Comissão (JO L 6 de 10.1.2002, p. 3).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0007)) JO L 279 de 23.10.2001, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#src.E0008)) JO L 42 de 23.2.1970, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#src.E0003)) JO L 42 de 23.2.1970, p. 1.

@@ -16,7 +16,7 @@ f) Os produtos abrangidos pelo código NC 3811;
 
 g) Os produtos abrangidos pelo código NC 3817;
 
-h) Os produtos abrangidos pelos códigos NC 3824 90 99, quando destinados a serem utilizados como carburante ou combustível de aquecimento;
+h) Os produtos abrangidos pelos códigos NC [**►M3**](http://publications.europa.eu/resource/celex/32018D0552) 3824 99 86, 3824 99 92 (exceto preparações antiferrugem que contenham aminas como elementos ativos e solventes e diluentes, compósitos, inorgânicos, para vernizes e produtos semelhantes), 3824 99 93, 3824 99 96 (exceto preparações antiferrugem que contenham aminas como elementos ativos e solventes e diluentes, compósitos, inorgânicos, para vernizes e produtos semelhantes), 3826 00 10 e 3826 00 90 **◄**, quando destinados a serem utilizados como carburante ou combustível de aquecimento;
 
 2. A presente directiva é igualmente aplicável:
 
@@ -46,10 +46,10 @@ b) As seguintes utilizações de produtos energéticos e electricidade:
 
 — processos mineralógicos.
 
-— Entende-se por processos mineralógicos, os processos classificados na nomenclatura NACE sob o código DI 26 «Fabricação de outros produtos minerais não metálicos» no Regulamento (CEE) n.º 3037/90 do Conselho, de 9 de Outubro de 1990, relativo à nomenclatura estatística das actividades económicas na Comunidade Europeia ([^6^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#E0006)).
+— Entende-se por processos mineralógicos, os processos classificados na nomenclatura NACE sob o código DI 26 «Fabricação de outros produtos minerais não metálicos» no Regulamento (CEE) n.º 3037/90 do Conselho, de 9 de Outubro de 1990, relativo à nomenclatura estatística das actividades económicas na Comunidade Europeia ([^1^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#E0001)).
 
 — Todavia, as disposições do artigo 20.º serão aplicáveis a estes produtos energéticos.
 
-5. Os códigos da Nomenclatura Combinada para que remete a presente directiva são os constantes do Regulamento (CE) n.º 2031/2001 da Comissão, de 6 de Agosto de 2001, que altera o anexo I do Regulamento (CEE) n.º 2658/87 do Conselho relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^7^](http://publications.europa.eu/resource/cellar/c5a8c4d0-a486-4f21-bc1f-cf5ef4421956.0018.03/DOC_2#E0007)).
+5. Os códigos da Nomenclatura Combinada para que remete a presente directiva são os constantes do Regulamento (CE) n.º 2031/2001 da Comissão, de 6 de Agosto de 2001, que altera o anexo I do Regulamento (CEE) n.º 2658/87 do Conselho relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^2^](http://publications.europa.eu/resource/cellar/f7c808a9-0fd2-4fcd-b7a0-1dbb0dcdbf72.0015.02/DOC_1#E0002)).
 
 Deve ser tomada anualmente uma decisão de actualização dos códigos da nomenclatura combinada para os produtos referidos na presente directiva, de acordo com o procedimento previsto no n.º 2 do artigo 27.º. Dessa decisão não devem resultar quaisquer alterações dos níveis mínimos de tributação aplicados na presente directiva, nem o aditamento ou retirada de quaisquer produtos energéticos e da electricidade.
