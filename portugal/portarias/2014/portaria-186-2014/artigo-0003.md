@@ -31,3 +31,5 @@ k) Alteração de elementos no certificado de qualificação ou na declaração 
 4 - Os valores previstos na presente portaria são atualizados automaticamente, todos os anos, no mês de janeiro, por aplicação do índice de preços no consumidor publicado pelo Instituto Nacional de Estatística, I. P., arredondando-se o resultado obtido para a casa decimal superior, devendo a APA, I. P. proceder à sua divulgação em www.apambiente.pt.
 
 5 - O produto das taxas cobradas ao abrigo do presente diploma constitui receita própria da APA, I. P.
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 266/2018 - Diário da República n.º 181/2018, Série I de 2018-09-19](https://diariodarepublica.pt/dr/detalhe/portaria/266-2018-116432995), em vigor a partir de 2018-09-20

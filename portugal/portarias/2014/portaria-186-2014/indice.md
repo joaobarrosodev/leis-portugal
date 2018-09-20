@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 1.º)](anexo-i/anexo.md)
 
 [Artigo 1.º — Objeto e âmbito](anexo-i/artigo-0001.md)
