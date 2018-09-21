@@ -1,7 +1,5 @@
 ###### Artigo 13.º — Classificação final
 
-1 - Considera-se aprovado no ano comum do internato médico o interno que tenha obtido uma classificação de Apto em cada um dos blocos formativos.
+(Revogado.)
 
-2 - A classificação da avaliação dos diferentes blocos formativos deve ser formalmente comunicada à direcção do internato do hospital de colocação, que deverá dar conhecimento do resultado da classificação final do interno à respectiva comissão regional dos internatos médicos.
-
-3 - A classificação final no ano comum será expressa sob a forma de Apto ou Não apto.
+> Revogado pelo/a [Portaria n.º 268/2018](https://diariodarepublica.pt/dr/detalhe/portaria/268-2018-116460405), publicado em 2018-09-21.

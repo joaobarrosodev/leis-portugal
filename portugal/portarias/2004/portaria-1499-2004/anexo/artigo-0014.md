@@ -1,5 +1,5 @@
 ###### Artigo 14.º — Registo da informação
 
-1 - A frequência de cada um dos blocos e períodos de formação, os parâmetros de avaliação usados, bem como a classificação obtida em cada um deles, devem ser registados em suporte individual, cujo modelo será aprovado e distribuído aos serviços formadores pelo Ministério da Saúde.
+(Revogado.)
 
-2 - As informações registadas deverão ser confirmadas pelos intervenientes directos na formação e pela direcção do internato médico do hospital de colocação.
+> Revogado pelo/a [Portaria n.º 268/2018](https://diariodarepublica.pt/dr/detalhe/portaria/268-2018-116460405), publicado em 2018-09-21.

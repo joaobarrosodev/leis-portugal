@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Ano comum
 
-O ano comum corresponde a um processo de formação inicial do internato médico e abrange todos os ramos de diferenciação profissional.
+(Revogado.)
+
+> Revogado pelo/a [Portaria n.º 268/2018](https://diariodarepublica.pt/dr/detalhe/portaria/268-2018-116460405), publicado em 2018-09-21.
