@@ -5,3 +5,13 @@
 2 - No ano de 2019, as zonas de caça associativas e turísticas concessionadas cujos terrenos se situem em mais de 50 % nos concelhos referidos no número anterior ficam isentas do pagamento da taxa anual a que se referem, respetivamente, as alíneas c) e d) do n.º 2 do artigo 8.º da Portaria n.º 431/2006, de 3 de maio, alterada pelas Portarias n.os 1405/2008, de 4 de dezembro, 210/2010, de 15 de abril, e 267/2014, de 18 de dezembro.
 
 3 - A isenção a que se refere o número anterior é publicitada no sítio da Internet do Instituto da Conservação da Natureza e das Florestas, I. P.
+
+4 - Durante a época venatória 2018/2019, com exceção da caça ao javali pelo processo de espera em terrenos ordenados, não é permitido o exercício da caça nos terrenos situados no interior da linha perimetral, da área percorrida pelo grande incêndio que ocorreu nos concelhos de Monchique, Odemira, Portimão e Silves, bem como numa faixa de proteção de 250 metros envolvente da mesma.
+
+5 - Compete ao Instituto da Conservação da Natureza e das Florestas, I. P., divulgar no seu sítio da Internet o mapa com a área onde não é permitido caçar, bem como as zonas de caça abrangidas.
+
+6 - No ano de 2019, as zonas de caça associativas e turísticas cujos terrenos se encontrem abrangidos pelo disposto no n.º 4, ficam isentas do pagamento da taxa anual a que se referem, respetivamente, as alíneas c) e d) do n.º 2 do n.º 8.º da Portaria n.º 431/2006, de 3 de maio, alterada pelas Portarias n.os 1405/2008, de 4 de dezembro, 210/2010, de 15 de abril, e 267/2014, de 18 de dezembro, proporcionalmente aos hectares, ou fração de hectare, afetados por aquela disposição.
+
+7 - A isenção a que se refere o número anterior é calculada pelo ICNF, I. P., em função da área abrangida pelo disposto no n.º 4 à data de 1 de janeiro de 2019 e publicitada no seu sítio da Internet.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 267-A/2018 - Diário da República n.º 182/2018, 1º Suplemento, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-a-2018-116433030), em vigor a partir de 2018-09-21

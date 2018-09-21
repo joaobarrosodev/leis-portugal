@@ -12,4 +12,6 @@
 
 [Artigo 5.º — Produção de efeitos](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 3.º)](anexo/anexo.md)
