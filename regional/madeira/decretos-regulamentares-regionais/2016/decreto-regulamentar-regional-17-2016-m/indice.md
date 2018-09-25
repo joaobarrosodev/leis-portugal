@@ -26,8 +26,12 @@
 
 [Artigo 8.º — Norma transitória](artigo-0008.md)
 
+[Artigo 8.º-A — Carreiras subsistentes](artigo-0008-a.md)
+
 [Artigo 9.º — Norma revogatória](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Dotação de lugares a que se refere o artigo 6.º](anexo/anexo.md)
