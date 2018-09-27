@@ -1,5 +1,7 @@
 ###### Artigo 6.º — Limites quantitativos
 
-1 - O presente regime apenas é aplicável aos abastecimentos até ao limite máximo de 30 000 litros por viatura abrangida nos termos do artigo anterior e por ano civil.
+1 - O presente regime apenas é aplicável aos abastecimentos até ao limite máximo de 35.000 litros por viatura abrangida nos termos do artigo anterior e por ano civil.
 
 2 - A alteração da propriedade ou do locatário da viatura abrangida não interrompe a contagem para efeito dos limites fixados no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 269/2018 - Diário da República n.º 186/2018, Série I de 2018-09-26](https://diariodarepublica.pt/dr/detalhe/portaria/269-2018-116508077), em vigor a partir de 2018-09-27, produz efeitos a partir de 2018-01-01
