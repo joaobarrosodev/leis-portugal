@@ -566,8 +566,10 @@
 | Isobutano | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | [▼M7](http://publications.europa.eu/resource/celex/32011R0363) |  |  |  |  |  |  |
 | Isoeugenol | Isoeugenol | Peixes de barbatana | 6 000 μg/kg | Músculo e pele em proporções naturais | Não aplicável | Agentes activos a nível do sistema nervoso/Agentes activos a nível do sistema nervoso central |
+| [▼M77](http://publications.europa.eu/resource/celex/32018R1076) |  |  |  |  |  |  |
+| Isoflurano | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Para utilização por inalação | Anestesia geral |
+| Suínos | LMR não exigido | NÃO SE APLICA | Para utilização por inalação em leitões até aos 7 dias de idade |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
-| Isoflurano | NÃO SE APLICA | Equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso como anestésico | NENHUMA ENTRADA |
 | Isoleucina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Isopropanol | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Isoxsuprina | NÃO SE APLICA | Bovinos, equídeos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso terapêutico em conformidade com a Directiva 96/22/CEE do Conselho | NENHUMA ENTRADA |
