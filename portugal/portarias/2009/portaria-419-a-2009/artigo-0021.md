@@ -24,4 +24,6 @@ h) Data de emissão e assinatura.
 
 4 - Quando solicitada, a guia é imediatamente emitida e entregue ao responsável pelo pagamento ou enviada ao responsável que não estiver presente.
 
+> Alterado pelo/a [Declaração de Retificação n.º 43/2013 - Diário da República n.º 207/2013, Série I de 2013-10-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/43-2013-502991), em vigor a partir de 2013-09-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 284/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/portaria/284-2013-499549), em vigor a partir de 2013-09-01

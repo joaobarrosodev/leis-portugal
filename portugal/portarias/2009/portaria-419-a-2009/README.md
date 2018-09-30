@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-03 | Portaria n.º 1/2012 |
 | 2012-03-29 | Portaria n.º 82/2012 |
 | 2013-09-01 | Declaração de Retificação n.º 43/2013 e mais 1 ato |
+| 2018-09-30 | Portaria n.º 267/2018 |
