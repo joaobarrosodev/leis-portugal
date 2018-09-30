@@ -10,7 +10,7 @@
 
 ### Capítulo II — Prática e consulta eletrónicas de atos pelos administradores judiciais
 
-[Artigo 3.º — Apresentação de peças processuais e documentos](artigo-0003.md)
+[Artigo 3.º — Apresentação de peças processuais e documentos e realização de comunicações destinadas a mandatários](artigo-0003.md)
 
 [Artigo 4.º — Nomeação e substituição dos administradores judiciais](artigo-0004.md)
 
@@ -45,5 +45,7 @@
 [Artigo 16.º — Regime transitório](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Documento de identificação profissional dos administradores judiciais](anexo/anexo.md)
