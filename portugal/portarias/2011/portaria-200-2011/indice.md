@@ -2,7 +2,7 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º](artigo-0001.md)
+[Artigo 1.º — Determinação das sociedades comerciais a que se aplica as tabelas I-C e II-B do Regulamento das Custas Processuais](artigo-0001.md)
 
 [Artigo 2.º — Autoliquidação da taxa de justiça](artigo-0002.md)
 
@@ -17,3 +17,5 @@
 [Artigo 7.º — Revogação](artigo-0007.md)
 
 [Artigo 8.º — Produção de efeitos](artigo-0008.md)
+
+[Assinatura](assinatura.md)
