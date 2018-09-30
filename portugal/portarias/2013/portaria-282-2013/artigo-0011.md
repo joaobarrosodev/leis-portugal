@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Citação edital por incerteza do lugar
 
-1 - A citação edital do executado ou do cônjuge determinada por incerteza do lugar é feita pela afixação de edital e pela publicação de anúncio em página informática de acesso público, no endereço eletrónico http://www.citius.mj.pt.
+1 - A citação edital do executado ou do cônjuge determinada por incerteza do lugar é feita pela afixação de edital e pela publicação de anúncio em página informática de acesso público, na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
 
 2 - O edital é afixado na porta da última residência ou sede que o executado teve no país.
 
@@ -22,12 +22,14 @@ g) De forma autónoma da informação referida nas alíneas anteriores, a refer�
 
 h) A data da afixação;
 
-i) A referência à publicação de anúncio eletrónico, a realizar num prazo máximo de cinco dias úteis, no endereço eletrónico http://www.citius.mj.pt.
+i) A referência à publicação de anúncio eletrónico, a realizar num prazo máximo de cinco dias úteis, na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
 
-4 - No prazo máximo de cinco dias úteis após a afixação do edital, o agente de execução faz publicar, através do sistema informático de suporte à atividade dos agentes de execução, no endereço eletrónico http://www.citius.mj.pt, o anúncio eletrónico de citação edital.
+4 - No prazo máximo de cinco dias úteis após a afixação do edital, o agente de execução faz publicar, através do sistema informático de suporte à atividade dos agentes de execução, na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt, o anúncio eletrónico de citação edital.
 
 5 - O anúncio eletrónico de citação edital contém a informação referida nas alíneas a) a h) do n.º 3.
 
 6 - O sistema informático de suporte à atividade dos agentes de execução assegura a publicitação, no anúncio eletrónico, da data da sua publicação.
 
 7 - A contagem do prazo para a defesa faz-se a partir da data de publicação do anúncio eletrónico efetuada nos termos dos números anteriores.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27

@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Anúncio eletrónico
 
-1 - A venda dos bens penhorados é publicitada, nos termos da alínea a) do n.º 1 do artigo 817.º do Código de Processo Civil, através de anúncio na página informática de acesso público, no endereço eletrónico http://www.citius.mj.pt.
+1 - A venda dos bens penhorados é publicitada, nos termos da alínea a) do n.º 1 do artigo 817.º do Código de Processo Civil, através de anúncio na página informática de acesso público, na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
 
 2 - O anúncio contém:
 
@@ -25,3 +25,5 @@ i) Menção, sendo caso disso, ao facto de a sentença que serve de título exec
 3 - O anúncio deve ainda conter quaisquer outras informações relevantes, designadamente ónus ou encargos que incidam sobre o bem, e que não caduquem com a venda, bem como, sempre que possível, fotografia que permita identificar as características exatas do bem e o seu estado de conservação.
 
 4 - A publicação dos anúncios é efetuada de forma a que não seja possível a sua indexação a motores de busca.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27

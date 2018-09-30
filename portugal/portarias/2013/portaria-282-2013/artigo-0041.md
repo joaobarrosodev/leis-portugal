@@ -4,6 +4,8 @@
 
 2 - A lista de agentes de execução contém a informação referida no n.º 3 do artigo 2.º
 
-3 - A lista de agentes de execução é disponibilizada em página informática de acesso público, no sítio oficial da Câmara dos Solicitadores e em página informática de acesso público, no endereço eletrónico http://www.citius.mj.pt.
+3 - A lista de agentes de execução é disponibilizada em página informática de acesso público, no sítio oficial da Ordem dos Solicitadores e dos Agentes de Execução e em página informática de acesso público, na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
 
 4 - A lista de agentes de execução é publicada de modo a não ser possível a sua indexação a motores de busca.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27
