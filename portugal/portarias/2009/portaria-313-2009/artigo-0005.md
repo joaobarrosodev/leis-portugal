@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Organização e conteúdo da lista pública de execuções
 
-1 - A lista pública de execuções é uma lista eletrónica de dados, disponível na Internet através do endereço eletrónico de acesso público http://www.citius.mj.pt.
+1 - A lista pública de execuções é uma lista eletrónica de dados, disponível na Internet na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
 
 2 - A lista pública de execuções contém a seguinte informação:
 
@@ -19,6 +19,8 @@ f) Data da extinção do processo executivo; e
 g) Data da inclusão na lista.
 
 3 - A lista pública de execuções organiza-se também de modo a permitir a realização de pesquisas pelos campos referidos nas alíneas a), b) e d) do número anterior.
+
+> Alterado pelo/a Artigo 10.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 279/2013 - Diário da República n.º 163/2013, Série I de 2013-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/279-2013-499518), em vigor a partir de 2013-09-01
 
