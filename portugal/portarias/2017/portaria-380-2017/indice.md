@@ -28,6 +28,8 @@
 
 [Artigo 11.º — Requisitos da transmissão eletrónica de dados](artigo-0011.md)
 
+[Artigo 11.º-A — Requisitos técnicos para acesso e prática de atos](artigo-0011-a.md)
+
 [Artigo 12.º — Digitalização pela secretaria e consulta de documentos em suporte físico](artigo-0012.md)
 
 ### Capítulo III — Distribuição
@@ -62,6 +64,8 @@
 
 [Artigo 24.º — Consulta de processos por mandatários e representantes em juízo](artigo-0024.md)
 
+[Artigo 24.º-A — Consulta de processos pelas partes e por quem revele interesse atendível](artigo-0024-a.md)
+
 ### Capítulo VII — Organização de suporte físico
 
 [Artigo 25.º — Peças processuais e documentos em suporte físico](artigo-0025.md)
@@ -81,3 +85,5 @@
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
+
+[Assinatura](assinatura.md)
