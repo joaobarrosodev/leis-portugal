@@ -14,10 +14,12 @@ e) Desistência do pedido, nos termos do n.º 2 do artigo 15.º-G da Lei n.º 6/
 
 f) Outro requerimento ou ato processual que deva ser apresentado quando o procedimento esteja a correr junto do BNA.
 
-2 - O requerente detentor de cartão do cidadão pode ainda apresentar os requerimentos ou outras peças processuais através do preenchimento e envio de formulários próprios constantes da página eletrónica do BNA, de acordo com os procedimentos e instruções aí constantes.
+2 - O requerente detentor de cartão do cidadão pode ainda apresentar os requerimentos ou outras peças processuais através do preenchimento e envio de formulários próprios constantes na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt, de acordo com os procedimentos e instruções aí constantes.
 
 3 - À oposição à impugnação do título para desocupação do locado e à contestação do pedido de diferimento da desocupação, bem como às demais peças processuais que devem ser apresentadas no tribunal onde corra o respetivo processo, aplica-se o disposto no Código de Processo Civil e na respetiva legislação complementar quanto à apresentação das peças processuais.
 
 4 - Os autos são apresentados à distribuição sempre que se suscite questão sujeita a decisão judicial, correndo, no entanto, nos próprios autos e perante o mesmo juiz as questões sujeitas a decisão judicial relativas a procedimento especial de despejo anteriormente distribuído.
 
 5 - O processo corre em tribunal quando seja requerida ou decorra da lei a prática de ato da competência do juiz e até à prática do mesmo.
+
+> Alterado pelo/a Artigo 15.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27

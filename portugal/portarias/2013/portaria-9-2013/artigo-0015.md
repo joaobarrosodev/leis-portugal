@@ -8,4 +8,6 @@ a) Certificados de assinatura eletrónica qualificada emitidos no âmbito do Sis
 
 b) Certificados de assinatura eletrónica avançada especialmente emitidos para o efeito pelo Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.
 
-3- Quando a notificação seja elaborada e assinada nos termos definidos nos números anteriores, a versão em suporte de papel contém a indicação de ter sido assinada naqueles termos, bem como dos dados necessários para o notificado consultar a versão eletrónica da notificação nos endereços eletrónicos www.bna.mj.pt e www.citius.mj.pt.
+3 - Quando a notificação seja elaborada e assinada nos termos definidos nos números anteriores, a versão em suporte de papel contém a indicação de ter sido assinada naqueles termos, bem como dos dados necessários para o notificado consultar a versão eletrónica da notificação na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
+
+> Alterado pelo/a Artigo 15.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27

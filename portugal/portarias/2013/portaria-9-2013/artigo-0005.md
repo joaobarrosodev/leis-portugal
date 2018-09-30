@@ -2,9 +2,9 @@
 
 1 - O requerimento de despejo pode ser apresentado pelo próprio requerente através das seguintes formas:
 
-a) Com recurso à assinatura digital constante do cartão de cidadão, através do preenchimento e envio de formulário eletrónico do requerimento de despejo disponível na página informática do BNA, constante do endereço eletrónico www.bna.mj.pt, juntamente com os documentos que pretende juntar em suporte eletrónico e procedendo à assinatura digital do requerimento no final, de acordo com os procedimentos e instruções aí constantes;
+a) Com recurso à assinatura digital constante do cartão de cidadão, através do preenchimento e envio de formulário eletrónico do requerimento de despejo disponível na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt, juntamente com os documentos que pretende juntar em suporte eletrónico e procedendo à assinatura digital do requerimento no final, de acordo com os procedimentos e instruções aí constantes;
 
-b) Procedendo ao preenchimento do formulário eletrónico do requerimento de despejo disponível na página informática do BNA, constante do endereço eletrónico www.bna.mj.pt, de acordo com os procedimentos e instruções aí constantes, sendo-lhe atribuído no final do preenchimento um número de referência do requerimento, com o qual se deve dirigir, no prazo de 10 dias, a uma secretaria judicial competente para rececionar o requerimento de modo a concluir a apresentação do mesmo, fazendo-se acompanhar da versão em papel dos documentos que devem ser apresentados com o requerimento;
+b) Procedendo ao preenchimento do formulário eletrónico do requerimento de despejo disponível na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt, de acordo com os procedimentos e instruções aí constantes, sendo-lhe atribuído no final do preenchimento um número de referência do requerimento, com o qual se deve dirigir, no prazo de 10 dias, a uma secretaria judicial competente para rececionar o requerimento de modo a concluir a apresentação do mesmo, fazendo-se acompanhar da versão em papel dos documentos que devem ser apresentados com o requerimento;
 
 c) Procedendo à entrega do requerimento, em papel, devidamente preenchido e assinado, juntamente com a versão em papel de todos os documentos que o devem acompanhar, numa das secretarias judiciais competentes para rececionar o requerimento.
 
@@ -20,4 +20,6 @@ c) Procedendo à entrega do requerimento, em papel, devidamente preenchido e ass
 
 7 - Compete à secretaria judicial que procedeu à receção do requerimento de despejo arquivar a declaração de concordância assinada pelo requerente prevista no n.º 3 ou a versão em papel do requerimento de despejo assinada pelo requerente.
 
-8 - São competentes para receber o requerimento de despejo nos casos previstos na alínea b) e c) do n.º 1 as secretarias judiciais definidas por despacho do diretor-geral da Direção-Geral da Administração da Justiça (DGAJ), disponibilizado nas páginas eletrónicas da DGAJ, do BNA e no Portal Citius.
+8 - São competentes para receber o requerimento de despejo nos casos previstos nas alíneas b) e c) do n.º 1 as secretarias judiciais definidas por despacho do diretor-geral da Direção-Geral da Administração da Justiça (DGAJ), disponibilizado na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt.
+
+> Alterado pelo/a Artigo 15.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2018-11-27
