@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-08-26 | Portaria n.º 280/2013 |
 | 2017-05-29 | Declaração de Retificação n.º 16/2017 e mais 1 ato |
+| 2018-09-30 | Portaria n.º 267/2018 |

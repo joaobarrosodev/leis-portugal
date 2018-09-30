@@ -30,11 +30,17 @@
 
 [Artigo 12.º — Apresentação de peças processuais por mais de um mandatário](artigo-0012.md)
 
+[Artigo 12.º-A — Digitalização pela secretaria e consulta de documentos em suporte físico](artigo-0012-a.md)
+
 [Artigo 13.º — Requisitos da transmissão eletrónica de dados](artigo-0013.md)
 
 [Artigo 14.º — Ficheiro informático a solicitação do juiz](artigo-0014.md)
 
 [Artigo 15.º — Recursos](artigo-0015.md)
+
+[Artigo 15.º-A — Prática de atos perante administradores judiciais](artigo-0015-a.md)
+
+[Artigo 15.º-B — Requisitos técnicos para acesso e prática de atos](artigo-0015-b.md)
 
 ### Capítulo III — Distribuição
 
@@ -46,7 +52,7 @@
 
 ### Capítulo IV — Atos processuais de magistrados e funcionários judiciais
 
-[Artigo 19.º — Atos processuais de magistrados em suporte informático](artigo-0019.md)
+[Artigo 19.º — Atos processuais de magistrados](artigo-0019.md)
 
 [Artigo 20.º — Requisito adicional de segurança](artigo-0020.md)
 
@@ -68,7 +74,7 @@
 
 [Artigo 27.º — Consulta de processos por advogados e solicitadores](artigo-0027.md)
 
-[Artigo 27.º-A — Consulta de processos executivos pelas partes](artigo-0027-a.md)
+[Artigo 27.º-A — Consulta de processos pelas partes e por quem revele interesse atendível](artigo-0027-a.md)
 
 ### Capítulo VII — Organização do processo
 

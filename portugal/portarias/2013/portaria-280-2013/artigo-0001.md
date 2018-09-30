@@ -1,6 +1,6 @@
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - A presente portaria regulamenta a tramitação eletrónica dos processos nos tribunais judiciais de 1.ª instância, ressalvado o disposto nos números seguintes.
+1 - A presente portaria regulamenta a tramitação eletrónica dos processos nos tribunais judiciais.
 
 2 - No que respeita à tramitação eletrónica dos processos penais nos tribunais judiciais de 1.ª instância, o regime previsto na presente portaria é aplicável apenas a partir da receção dos autos em tribunal a que se referem o n.º 1 do artigo 311.º e os artigos 386.º, 391.º-C e 396.º do Código de Processo Penal.
 
@@ -16,7 +16,7 @@ a) Definição do sistema informático no qual é efetuada a tramitação eletr�
 
 b) Apresentação de peças processuais e documentos por transmissão eletrónica de dados, nos termos dos n.os 1 a 3 do artigo 144.º do Código de Processo Civil, incluindo a apresentação do requerimento de interposição de recurso, das alegações e contra-alegações de recurso e da reclamação contra o indeferimento do recurso e a subida dos recursos, nos termos dos artigos 643.º, 644.º, 646.º, 671.º, 688.º e 696.º do Código de Processo Civil, e a apresentação do requerimento de interposição de recurso, das motivações, da reclamação contra a não admissão ou retenção do recurso, e da resposta ao recurso, nos termos dos artigos 405.º, 411.º e 413.º do Código de Processo Penal;
 
-c) Apresentação de peças processuais e documentos pelos magistrados do Ministério Público nos processos em que intervenham no exercício das competências previstas nas alíneas a), c), d), e), g) e o) do n.º 1 do artigo 3.º do Estatuto do Ministério Público e no Livro II do Código da Execução das Penas e Medidas Privativas da Liberdade;
+c) Apresentação de peças processuais e documentos pelos magistrados do Ministério Público nos processos em que intervenham no exercício das suas competências;
 
 d) Comprovação do prévio pagamento da taxa de justiça e demais quantias devidas a título de custas, de multa ou outra penalidade, ou da concessão do benefício do apoio judiciário, de acordo com o n.º 4 do artigo 145.º, o n.º 4 do artigo 552.º e o n.º 1 do artigo 570.º do Código de Processo Civil e com a alínea a) do n.º 1 e o n.º 2 do artigo 14.º e com os n.os 2 e 8 do artigo 32.º do Regulamento das Custas Processuais;
 
@@ -28,7 +28,7 @@ g) Prática de atos processuais por meios eletrónicos por magistrados e funcion
 
 h) Publicação do anúncio de citação edital em página informática de acesso público, nos termos do n.º 1 do artigo 240.º do Código de Processo Civil;
 
-i) Notificações por transmissão eletrónica de dados, nos termos do artigo 248.º, do artigo 252.º e do artigo 255.º do Código de Processo Civil;
+i) Notificações por transmissão eletrónica de dados, nos termos do artigo 248.º, do artigo 252.º e do artigo 255.º do Código de Processo Civil e do n.º 11 do artigo 113.º do Código de Processo Penal;
 
 j) Consulta dos processos, nos termos do n.º 3 do artigo 163.º do Código de Processo Civil;
 
@@ -36,7 +36,11 @@ k) Organização no processo físico das peças eletrónicas;
 
 l) Comunicações entre tribunais e entre estes e os agentes de execução.
 
+m) Prática de atos processuais pelos mandatários perante administradores judiciais por via eletrónica, nos termos do n.º 2 do artigo 17.º e do n.º 2 do artigo 128.º do Código da Insolvência e da Recuperação de Empresas.
+
 7 - A presente portaria regula ainda a apresentação de peças processuais e documentos por transmissão eletrónica de dados, distribuição de processos por meios eletrónicos, prática de atos processuais por meios eletrónicos por magistrados e funcionários judiciais e notificações e comunicações por transmissão eletrónica de dados, de acordo com o previsto no Livro II do Código da Execução das Penas e Medidas Privativas da Liberdade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2019-04-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170/2017 - Diário da República n.º 101/2017, Série I de 2017-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/170-2017-107078025), em vigor a partir de 2017-05-29
 

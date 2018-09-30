@@ -12,4 +12,16 @@
 
 6 - Nas situações previstas nos n.os 2 e 5, não devem ser apresentados os duplicados ou cópias da peça processual ou dos documentos.
 
+7 - Os documentos nos formatos previstos nas alíneas b) e d) do artigo 8.º não são tidos em consideração para efeitos do disposto no n.º 1, podendo o conjunto desses documentos ter, por peça processual, uma dimensão que não exceda os 100 MB.
+
+8 - Nos casos em que o limite previsto no número anterior seja ultrapassado devem os documentos ser divididos no menor número possível de requerimentos que respeitem esse limite.
+
+9 - Nos casos em que um único documento por si só exceda o limite previsto no n.º 7, deve o mesmo:
+
+a) Caso a sua dimensão não exceda 1 GB, ser entregue ao tribunal através de suporte eletrónico de dados com interface de acesso USB 2.0 ou 3.0 do tipo A e com sistema de ficheiros formatado em FAT32;
+
+b) Caso a sua dimensão exceda 1 GB, ser dividido no menor número de ficheiros que respeitem esse limite, que devem ser entregues ao tribunal através de suporte eletrónico de dados com interface de acesso USB 2.0 ou 3.0 do tipo A e com sistema de ficheiros formatado em FAT32.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30, produz efeitos a partir de 2019-04-02
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170/2017 - Diário da República n.º 101/2017, Série I de 2017-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/170-2017-107078025), em vigor a partir de 2017-05-29

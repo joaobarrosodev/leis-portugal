@@ -4,6 +4,8 @@
 
 2 - Quando o ato processual a notificar contenha documentos que apenas existam no processo em suporte físico, deve ser enviada cópia dos mesmos ao mandatário, por carta registada dirigida ao seu escritório ou domicílio escolhido, podendo igualmente ser notificado pessoalmente pelo funcionário quando se encontre no edifício do tribunal.
 
-3 - O disposto no presente capítulo aplica-se às notificações enviadas pelo ou para o Ministério Público, no exercício das competências resultantes das alíneas a), d), e), g) e o) do n.º 1 do artigo 3.º do Estatuto do Ministério Público.
+3 - O disposto no presente artigo e no artigo seguinte aplica-se às notificações enviadas pelo ou para o Ministério Público.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 267/2018 - Diário da República n.º 182/2018, Série I de 2018-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/267-2018-116433035), em vigor a partir de 2018-09-30
 
 > Rectificado pelo/a [Declaração de Retificação n.º 44/2013 - Diário da República n.º 207/2013, Série I de 2013-10-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2013-502992), em vigor a partir de 2013-09-01, produz efeitos a partir de 2013-09-01
