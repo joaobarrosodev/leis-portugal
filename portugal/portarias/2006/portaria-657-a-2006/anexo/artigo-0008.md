@@ -26,6 +26,12 @@ i) Outros elementos identificadores da entidade sujeita a registo cuja menção 
 
 4 - As alterações ao código CAE constantes do Sistema de Informação da Classificação Portuguesa das Actividades Económicas (SICAE) são automaticamente reflectidas na matrícula.
 
+5 - É igualmente refletida na matrícula a informação de que a entidade não cumpriu a obrigação de declaração do beneficiário efetivo, que seja comunicada pelo Registo Central do Beneficiário Efetivo.
+
+6 - A informação referida no número anterior é eliminada após comunicação do Registo Central de Beneficiário Efetivo de que cessou a situação de incumprimento.
+
+> Alterado pelo/a Artigo 12.º do/a [Portaria n.º 233/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/portaria/233-2018-116130016), em vigor a partir de 2018-10-01
+
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 4/2009 - Diário da República n.º 1/2009, Série I de 2009-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/4-2009-396947), em vigor a partir de 2009-01-03
