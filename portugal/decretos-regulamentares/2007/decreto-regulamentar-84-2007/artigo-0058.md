@@ -16,4 +16,6 @@ b) Duas fotografias iguais tipo passe, a cores e fundo liso, actualizadas e com 
 
 4 - No caso de deferimento dos pedidos é emitido título de residência substitutivo, com a mesma natureza e validade que o inicial, no qual será feita menção de autorização de trabalho.
 
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

@@ -8,10 +8,14 @@ b) Quando aplicável, declaração emitida pela entidade competente para a verif
 
 2 - O pedido de visto de residência para imigrantes empreendedores que pretendam investir em Portugal ou já o tenham feito é acompanhado de:
 
-a) Declaração de que realizou ou pretende realizar uma operação de investimento em Portugal, com indicação da sua natureza, valor e duração; e
+a) (Revogada.)
 
 b) Comprovativo de que efectuou operações de investimento; ou
 
-c) Comprovativos de que possui meios financeiros disponíveis em Portugal, incluindo os obtidos junto de instituição financeira em Portugal, e da intenção de proceder a uma operação de investimento em território português, devidamente descrita e identificada.
+c) Comprovativo de que possui meios financeiros disponíveis em Portugal, incluindo os obtidos junto de instituição financeira em Portugal, e da intenção de proceder a uma operação de investimento em território português, devidamente descrita e identificada; ou
 
-3 - O pedido de visto de residência previsto no número anterior será apreciado tendo em conta, nomeadamente, a relevância económica, social, científica, tecnológica, ou cultural do investimento.
+d) Declaração do IAPMEI - Agência para a Competitividade e Inovação, I. P., comprovativa da celebração de contrato de incubação com incubadora certificada, nos termos da legislação aplicável.
+
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01

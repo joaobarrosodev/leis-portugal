@@ -32,6 +32,8 @@
 
 [Artigo 12.º — Documentos a apresentar](artigo-0012.md)
 
+[Artigo 12.º-A — Meios de subsistência](artigo-0012-a.md)
+
 [Artigo 13.º — Instrução do pedido](artigo-0013.md)
 
 [Artigo 14.º — Parecer obrigatório](artigo-0014.md)
@@ -42,9 +44,13 @@
 
 [Artigo 17.º — Visto de curta duração](artigo-0017.md)
 
+[Artigo 17.º-A — Visto de curta duração para trabalho sazonal](artigo-0017-a.md)
+
 [Artigo 18.º — Visto de estada temporária para tratamento médico e para acompanhamento familiar](artigo-0018.md)
 
 [Artigo 19.º — Visto de estada temporária no âmbito da transferência de trabalhadores](artigo-0019.md)
+
+[Artigo 19.º-A — Visto de estada temporária para exercício de uma atividade profissional independente de carácter temporário](artigo-0019-a.md)
 
 [Artigo 20.º — Visto de estada temporária para exercício de uma actividade profissional subordinada ou independente de carácter temporário](artigo-0020.md)
 
@@ -53,6 +59,10 @@
 [Artigo 22.º — Visto de estada temporária para o exercício de actividade desportiva amadora](artigo-0022.md)
 
 [Artigo 23.º — Visto de estada temporária em casos excepcionais](artigo-0023.md)
+
+[Artigo 23.º-A — Visto de estada temporária para trabalho sazonal superior a 90 dias](artigo-0023-a.md)
+
+[Artigo 23.º-B — Visto de estada temporária para frequência de curso em estabelecimento de ensino ou de formação profissional](artigo-0023-b.md)
 
 [Artigo 24.º — Visto de residência](artigo-0024.md)
 
@@ -70,11 +80,11 @@
 
 [Artigo 31.º — Visto de residência para o exercício de actividade profissional independente ou para imigrantes empreendedores](artigo-0031.md)
 
-[Artigo 32.º — Visto de residência para actividade de investigação, actividade docente em estabelecimento de ensino superior ou altamente qualificada](artigo-0032.md)
+[Artigo 32.º — Visto de residência para atividade docente, altamente qualificada ou cultural](artigo-0032.md)
 
-[Artigo 32.º-A — Visto de residência para atividade altamente qualificada subordinada](artigo-0032-a.md)
+[Artigo 32.º-A — Visto de residência para atividade altamente qualificada exercida por trabalhador subordinado](artigo-0032-a.md)
 
-[Artigo 33.º — Visto de residência para estudo, intercâmbio de estudantes, estágio profissional ou voluntariado](artigo-0033.md)
+[Artigo 33.º — Visto de residência para investigação, estudo, intercâmbio de estudantes do ensino secundário, estágio e voluntariado](artigo-0033.md)
 
 [Artigo 34.º — Visto de residência no âmbito da mobilidade de estudantes do ensino superior](artigo-0034.md)
 
@@ -122,7 +132,7 @@
 
 #### Secção I — Disposições gerais
 
-[Artigo 51.º — Formulação do pedido](artigo-0051.md)
+[Artigo 51.º — Formulação e tramitação do pedido](artigo-0051.md)
 
 [Artigo 52.º — Competência](artigo-0052.md)
 
@@ -136,17 +146,25 @@
 
 [Artigo 56.º — Pedido de concessão de autorização de residência para actividade de investigação ou altamente qualificada](artigo-0056.md)
 
-[Artigo 57.º — Pedido de concessão de autorização de residência para estudo, estágio profissional não remunerado ou voluntariado](artigo-0057.md)
+[Artigo 57.º — Pedido de concessão de autorização de residência para estudo, investigação, estágio ou voluntariado](artigo-0057.md)
 
 [Artigo 58.º — Exercício de actividade profissional subordinada, de actividade de investigação, actividade docente em estabelecimento de ensino superior ou altamente qualificada por titular de autorização de residência para estudo.](artigo-0058.md)
 
+[Artigo 58.º-A — Mobilidade dos estudantes do ensino superior](artigo-0058-a.md)
+
+[Artigo 58.º-B — Mobilidade dos investigadores](artigo-0058-b.md)
+
 [Artigo 59.º — Concessão de autorização de residência a vítimas de tráfico de pessoas ou cidadãos objecto de acção de auxílio à imigração ilegal que colaborem com as autoridades na investigação](artigo-0059.md)
 
-[Artigo 60.º — Pedido de concessão de autorização de residência ou de cartão azul UE por titulares de estatuto de residente de longa duração ou de cartão azul UE concedidos por um Estado membro da União Europeia.](artigo-0060.md)
+[Artigo 60.º — Pedido de concessão de autorização de residência por titulares do estatuto de residente de longa duração concedido por um Estado membro da União Europeia](artigo-0060.md)
 
 [Artigo 61.º — Pedido de concessão de autorização de residência com dispensa de visto de residência](artigo-0061.md)
 
 [Artigo 62.º — Concessão de autorização de residência ao abrigo do regime excepcional](artigo-0062.md)
+
+[Artigo 62.º-A — Regime especial para deslocalização de empresas](artigo-0062-a.md)
+
+[Artigo 62.º-B — Trabalhadores transferidos dentro de empresa - "Autorização de Residência TDE-ICT"](artigo-0062-b.md)
 
 [Artigo 63.º — Pedido de renovação de autorização de residência temporária ou de cartão azul UE](artigo-0063.md)
 
@@ -160,17 +178,17 @@
 
 [Artigo 65.º — Pedido de renovação do título de autorização de residência permanente](artigo-0065.md)
 
-[Artigo 65.º-A — Requisitos quantitativos mínimos relativos à atividade de investimento](artigo-0065-a.md)
+[Artigo 65.º-A — Requisitos relativos à atividade de investimento](artigo-0065-a.md)
 
 [Artigo 65.º-B — Requisito temporal mínimo de atividade de investimento](artigo-0065-b.md)
 
 [Artigo 65.º-C — Prazos mínimos de permanência](artigo-0065-c.md)
 
-[Artigo 65.º-D — Meios de prova para concessão de autorização de residência](artigo-0065-d.md)
+[Artigo 65.º-D — Meios de prova do investimento](artigo-0065-d.md)
 
 [Artigo 65.º-E — Meios de prova para renovação de autorização de residência](artigo-0065-e.md)
 
-[Artigo 65.º-F — Divulgação](artigo-0065-f.md)
+[Artigo 65.º-F — Divulgação e apresentação de pedidos](artigo-0065-f.md)
 
 [Artigo 65.º-G — Verificação consular](artigo-0065-g.md)
 
@@ -179,6 +197,8 @@
 [Artigo 65.º-I — Auditoria](artigo-0065-i.md)
 
 [Artigo 65.º-J — Manual de procedimentos do SEF](artigo-0065-j.md)
+
+[Artigo 65.º-K — Concessão de autorização de residência permanente a titulares de autorização de residência para atividade de investimento](artigo-0065-k.md)
 
 #### Secção V — Reagrupamento familiar
 

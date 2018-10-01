@@ -12,6 +12,8 @@ d) Comprovativo da situação de excepcionalidade que ateste o carácter humanit
 
 e) Comprovativo do exercício da actividade relevante no domínio científico, cultural, desportivo, económico ou social.
 
-2 - Para efeitos da alínea b) do n.º 1 do artigo 123.º da Lei n.º 23/2007, de 4 de julho, republicada em anexo à Lei n.º 29/2012, de 9 de agosto, o SEF pode solicitar, quando se justifique, a demonstração de um período superior a um ano de inserção no mercado laboral.
+2 - Para efeitos da alínea b) do n.º 1 do artigo 123.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual, o SEF deve considerar, ponderadas as circunstâncias concretas do caso, como razões humanitárias a inserção no mercado laboral por um período superior a um ano.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

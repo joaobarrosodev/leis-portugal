@@ -6,7 +6,7 @@
 
 a) Documento emitido pelo estabelecimento de ensino, comprovativo da aceitação da matrícula;
 
-b) Declaração comprovativa de acolhimento por família, nas condições previstas na alínea c) do n.º 5 do artigo 62.º da Lei n.º 23/2007, de 4 de julho, republicada em anexo à Lei n.º 29/2012, de 9 de agosto; ou,
+b) Declaração comprovativa de acolhimento por família, nas condições previstas na alínea c) do n.º 6 do artigo 62.º da Lei n.º 23/2007, de 4 de julho, na sua redação atual; ou
 
 c) Comprovativo de alojamento.
 
@@ -19,5 +19,7 @@ c) Comprovativo de alojamento.
 a) Contrato de prestação de serviços celebrado entre o cidadão estrangeiro e o consumidor final;
 
 b) Certificado de posse das habilitações técnicas requeridas para a prestação do serviço em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 2/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/2-2013-259899), em vigor a partir de 2013-03-19

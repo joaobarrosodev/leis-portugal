@@ -6,7 +6,11 @@
 
 3 - No caso de o pedido de renovação do título ser apresentado após o decurso do seu prazo de validade, o pedido deve ser sempre acompanhado de prova de permanência em território nacional ou comprovativo dos motivos de ausência.
 
-4 - À renovação do título de residência permanente por alteração dos elementos de identificação aplica-se o disposto nos n.os 10 e 11 do artigo 63.º
+4 - À renovação do título de residência permanente por alteração dos elementos de identificação aplica-se o disposto nos n.os 12 e 13 do artigo 63.º
+
+5 - O pedido de renovação pode ser pedido entre os 90 e os 30 dias anteriores à caducidade do título.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto Regulamentar n.º 15-A/2015 - Diário da República n.º 171/2015, 1º Suplemento, Série I de 2015-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/15-a-2015-70167924)
 

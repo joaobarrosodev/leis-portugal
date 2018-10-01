@@ -1,6 +1,6 @@
 ###### Artigo 43.º — Formulação e forma de concessão dos pedidos de prorrogação de permanência
 
-1 - Os pedidos de prorrogação de permanência são apresentados presencialmente e em impresso próprio assinado pelo requerente, instruídos com toda a documentação necessária, acompanhados, se necessário, de duas fotografias iguais, tipo passe, a cores e fundo liso, actualizadas e com boas condições de identificação.
+1 - Os pedidos de prorrogação de permanência são apresentados, em qualquer direção ou delegação regional do SEF, em impresso próprio assinado pelo requerente ou pelo seu representante legal ou por via eletrónica, instruídos com toda a documentação necessária, acompanhados, se necessário, de duas fotografias iguais, tipo passe, a cores e fundo liso, atualizadas e com boas condições de identificação.
 
 2 - Quando o requerente for menor ou incapaz, o pedido é formulado e assinado pelo respectivo representante legal.
 
@@ -9,3 +9,7 @@
 4 - A prorrogação de permanência é concedida sob a forma de vinheta autocolante, de modelo aprovado por portaria do membro do Governo responsável pela área da administração interna.
 
 5 - O fluxo de informação decorrente dos pedidos de prorrogação de permanência é processado nos termos do n.º 2 do artigo 212.º da Lei n.º 23/2007, de 4 de Julho.
+
+6 - O disposto no n.º 1 não isenta o requerente da recolha dos dados biométricos e da aposição pelo SEF da respetiva vinheta.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 9/2018 - Diário da República n.º 175/2018, Série I de 2018-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/9-2018-116382281), em vigor a partir de 2018-10-01
