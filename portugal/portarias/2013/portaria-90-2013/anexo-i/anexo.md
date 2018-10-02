@@ -4,6 +4,8 @@ Embarcações licenciadas para pesca com palangre de superfície no Atlântico a
 
 (ver documento original)
 
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 271-A/2018 - Diário da República n.º 189/2018, 1º Suplemento, Série I de 2018-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/271-a-2018-116576561), em vigor a partir de 2018-10-02
+
 > Alterado pelo/a Anexo I do/a [Portaria n.º 247/2016 - Diário da República n.º 177/2016, Série I de 2016-09-14](https://diariodarepublica.pt/dr/detalhe/portaria/247-2016-75307951), em vigor a partir de 2016-09-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 119/2014 - Diário da República n.º 106/2014, Série I de 2014-06-03](https://diariodarepublica.pt/dr/detalhe/portaria/119-2014-25345928), em vigor a partir de 2014-06-04
