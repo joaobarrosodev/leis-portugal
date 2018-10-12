@@ -24,6 +24,8 @@
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 118/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806) Aos militares que à data de 2000-11-19 se encontrassem a prestar serviço efectivo em RC, mas cujo vínculo contratual tenha sido formalizado em data anterior, ressalvada que fique a conveniência para o serviço militar, é permitida a candidatura ao incentivo previsto no presente artigo a partir do último semestre do 6.º ano de duração do vínculo contratual.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2018-116640900), em vigor a partir de 2018-10-12
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320/2007 - Diário da República n.º 187/2007, Série I de 2007-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2007-642062), em vigor a partir de 2007-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 118/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806), em vigor a partir de 2004-05-26, produz efeitos a partir de 2000-11-19

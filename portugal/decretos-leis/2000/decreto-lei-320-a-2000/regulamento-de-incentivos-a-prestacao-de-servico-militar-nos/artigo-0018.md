@@ -19,3 +19,5 @@ f) Possuir melhor avaliação de mérito.
 3 - Os ramos comunicam à DGPRM as informações necessárias ao processo de selecção.
 
 4 - Se se verificar desequilíbrio duradouro entre os candidatos provenientes dos diversos ramos, classes, armas, serviço ou especialidades, o Ministro da Defesa Nacional tem a faculdade de autorizar, por despacho, após audição do Conselho de Chefes de Estado-Maior, que se proceda à contingentação das vagas entre eles; os critérios do n.º 1 do presente artigo serão então aplicados em cada um dos contingentes.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2018-116640900), em vigor a partir de 2018-10-12

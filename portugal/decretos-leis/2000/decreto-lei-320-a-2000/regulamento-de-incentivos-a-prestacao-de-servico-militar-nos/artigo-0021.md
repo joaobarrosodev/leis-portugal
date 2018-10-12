@@ -16,6 +16,8 @@ b) Quando o vínculo contratual não seja renovado por iniciativa do militar ou 
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 118/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/118-2004-270806) No caso dos militares que à data de 2000-11-19 se encontrassem já a prestar serviço efectivo em RC, mas cujo vínculo contratual tenha sido formalizado em data anterior, o período máximo a que se refere o n.º 2 do presente artigo é fixado em seis anos.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2018-116640900), em vigor a partir de 2018-10-12
+
 > Alterado pelo/a Artigo 43.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320/2007 - Diário da República n.º 187/2007, Série I de 2007-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2007-642062), em vigor a partir de 2007-10-02

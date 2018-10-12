@@ -38,6 +38,8 @@ e) A não frequência de cursos de formação profissional dos níveis i, ii e i
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 320/2007 - Diário da República n.º 187/2007, Série I de 2007-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2007-642062) As alterações produzidas pelo Decreto-Lei n.º 320/2007 não abrangem os militares que, a 2007-10-02, tenham atingido o período mínimo de serviço efetivo em RC, nem os cidadãos que, a 2007-10-02, tenham adquirido um direito a uma prestação determinada ou a um regime de acesso preferencial ao abrigo do presente regime.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2018-116640900), em vigor a partir de 2018-10-12
+
 > Alterado pelo/a Artigo 39.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 320/2007 - Diário da República n.º 187/2007, Série I de 2007-09-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/320-2007-642062), em vigor a partir de 2007-10-02

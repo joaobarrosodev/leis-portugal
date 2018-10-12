@@ -15,3 +15,5 @@ c) À DGPRM cabem os contactos com organismos públicos e a execução do sistem
 4 - A DGPRM e os chefes de estado-maior farão relatórios quadrimestrais e um relatório anual sobre a aplicação do presente decreto-lei, sintetizando as suas actividades e as dos ramos, os quais serão presentes ao Ministro da Defesa Nacional até ao final do mês seguinte ao período a que se referem.
 
 5 - Os relatórios anuais referidos no número anterior podem incluir projectos de adaptação do sistema de incentivos vigentes para melhor concretização dos objectivos legais.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2018-116640900), em vigor a partir de 2018-10-12

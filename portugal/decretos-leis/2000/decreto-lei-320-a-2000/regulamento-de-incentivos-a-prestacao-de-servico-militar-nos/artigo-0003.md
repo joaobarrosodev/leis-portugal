@@ -28,4 +28,6 @@ e) O cumprimento de missões que, por natureza ou modo de desenvolvimento, não 
 
 9 - Os militares em RV e RC requerem ao superior hierárquico competente as autorizações necessárias para a aplicação do Estatuto do Trabalhador-Estudante, assim como as autorizações necessárias ao acesso aos restantes incentivos constantes do presente Regulamento.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2018-116640900), em vigor a partir de 2018-10-12
+
 > Retificado pelo/a [Declaração de Rectificação n.º 16-S/2000 - Diário da República n.º 300/2000, 5º Suplemento, Série I-A de 2000-12-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/16-s-2000-315511), produz efeitos a partir de 2000-11-19

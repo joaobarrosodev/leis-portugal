@@ -5,3 +5,5 @@
 2 - Os ramos comunicam aos militares em situação de RC e de RV as condições referidas no número anterior.
 
 3 - Ao regime estabelecido no n.º 1 aplica-se, com as necessárias adaptações, o disposto para o Estatuto do Trabalhador-Estudante.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 76/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2018-116640900), em vigor a partir de 2018-10-12
