@@ -21,3 +21,5 @@ b) Exista adequada dotação de efectivos para a categoria e área funcional a i
 8 - O tempo de serviço prestado em RV e RC é contabilizado para efeitos de atribuição da prestação pecuniária, nos termos previstos na alínea f) do n.º 1 do artigo 13.º, desde que atingido o tempo de duração do contrato inicial em que o militar se vinculou em RCE.
 
 9 - Aos militares que transitem do RV ou RC para o RCE aplica-se o disposto no n.º 2 do artigo 6.º
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 75/2018 - Diário da República n.º 196/2018, Série I de 2018-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/75-2018-116640899), em vigor a partir de 2018-10-12

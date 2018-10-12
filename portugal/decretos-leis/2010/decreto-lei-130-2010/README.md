@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-12-14 | Decreto-Lei n.º 130/2010 |
 | 2015-08-04 | Decreto-Lei n.º 147/2015 |
+| 2018-10-12 | Decreto-Lei n.º 75/2018 |

@@ -26,15 +26,15 @@
 
 [Artigo 9.º — Renovação do vínculo contratual](artigo-0009.md)
 
-[Artigo 10.º — Reconhecimento da formação](artigo-0010.md)
+[Artigo 10.º — Certificação da formação](artigo-0010.md)
 
-[Artigo 11.º — Condições especiais de promoção](artigo-0011.md)
+[Artigo 11.º — Condições de promoção](artigo-0011.md)
 
 [Artigo 12.º — Rescisão por iniciativa do militar](artigo-0012.md)
 
 #### Secção II — Incentivos à prestação de serviço militar em RCE
 
-[Artigo 13.º — Elenco de incentivos](artigo-0013.md)
+[Artigo 13.º — Regime de incentivos](artigo-0013.md)
 
 ### Capítulo III — Disposições transitórias e finais
 
