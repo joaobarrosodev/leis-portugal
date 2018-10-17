@@ -1,4 +1,4 @@
-###### Artigo 2.º — Características e outros elementos da cunhagem
+###### Artigo 2.º — Características e outros elementos de cunhagem
 
 1 - As características visuais das moedas de coleção referidas no artigo anterior são as seguintes:
 
@@ -8,7 +8,7 @@ b) A moeda designada «Espigueiros do Noroeste Peninsular» apresenta no anverso
 
 c) A moeda designada «Rosa Mota» apresenta, no anverso, de forma estilizada e orlada, a representação de muitas pernas em posição de corrida, a legenda «Portugal» e o valor facial e na parte superior o escudo de armas; no reverso, à esquerda, a representação do rosto da atleta em perfil e, do lado direito, as legendas «Rosa Mota 2018» e «INCM» e a indicação do autor;
 
-d) A moeda designada «A Águia-Imperial» apresenta no anverso, ocupando todo o campo central, a representação de uma águia em voo, do lado direito o Escudo Nacional com a esfera armilar e na sua base o valor facial, na parte inferior, do lado esquerdo, inscreve-se a legenda «Portugal 2018»; no reverso, a representação de um perfil em grande plano da águia, orlada na parte superior com a legenda «A Águia-Imperial», e na parte inferior a legenda «INCM» e a indicação do autor;
+d) A moeda designada 'A Águia Imperial' apresenta no anverso, ocupando todo o campo central, a representação de uma águia em voo, do lado direito o escudo nacional com a esfera armilar e na sua base o valor facial, na parte inferior do lado esquerdo inscreve-se a legenda 'INCM' e a indicação do autor; no reverso a representação de um perfil em grande plano da águia, orlada na parte superior com a legenda 'Águia Imperial', e na parte inferior a legenda 'Portugal 2018';
 
 e) A moeda designada «Trevo de 4 Folhas» apresenta no anverso, ocupando todo o campo central, um conjunto de trevos e respetivos caules e raízes, na parte inferior, do lado direito, figuram o valor facial e o escudo de armas, e na orla esquerda, a legenda «Portugal 2018»; no reverso, no campo central, a representação de trevos em grande plano e na orla inferior figuram a legenda «Trevo de 4 Folhas», a indicação do autor e a legenda «INCM». No reverso da moeda de acabamento especial tipo «Provas numismáticas» (proof), em prata, as pétalas das flores que dominam a composição são coloridas;
 
@@ -27,3 +27,5 @@ h) A moeda designada «Centenário do Armistício» apresenta no anverso, ocupan
 5 - As moedas produzidas ao abrigo da presente portaria são cunhadas com acabamento normal e com acabamento especial do tipo «Provas numismáticas» (proof), de acordo com o fixado no artigo 4.º do Decreto-Lei n.º 246/2007, de 26 de junho.
 
 6 - As moedas com acabamento especial são devidamente protegidas e apresentadas em embalagens próprias.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 278/2018 - Diário da República n.º 199/2018, Série I de 2018-10-16](https://diariodarepublica.pt/dr/detalhe/portaria/278-2018-116696178), em vigor a partir de 2018-10-17
