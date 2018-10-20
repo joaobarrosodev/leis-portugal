@@ -31,3 +31,5 @@ g) Declaração da entidade patronal que autorize o candidato a acumular funçõ
 6 - Sem prejuízo do disposto no número anterior, o documento referido na alínea g) do n.º 4 pode ser apresentado até à data da homologação da lista de classificação final.
 
 7 - Em qualquer fase do procedimento de selecção, o júri pode exigir a apresentação de prova dos originais dos documentos referidos no n.º 4.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 283/2018 - Diário da República n.º 202/2018, Série I de 2018-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/283-2018-116734771), em vigor a partir de 2018-10-20

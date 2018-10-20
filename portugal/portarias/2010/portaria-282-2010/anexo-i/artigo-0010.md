@@ -15,3 +15,5 @@
 7 - Após homologação, as listas são publicadas e notificadas aos candidatos, nos termos da lei.
 
 8 - Do acto de homologação previsto no número anterior cabe recurso hierárquico, a interpor para o Ministro da Justiça.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 283/2018 - Diário da República n.º 202/2018, Série I de 2018-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/283-2018-116734771), em vigor a partir de 2018-10-20

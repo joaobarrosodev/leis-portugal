@@ -8,7 +8,11 @@
 
 [Artigo 3.º](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — REGULAMENTO DO PROCEDIMENTO DE SELECÇÃO DE MEDIADORES PARA PRESTAR SERVIÇOS NOS JULGADOS DE PAZ
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 283/2018 - Diário da República n.º 202/2018, Série I de 2018-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/283-2018-116734771), em vigor a partir de 2018-10-20
 
 [Artigo 1.º — Objecto](anexo-i/artigo-0001.md)
 
@@ -35,6 +39,8 @@
 [Artigo 12.º — Disposições finais](anexo-i/artigo-0012.md)
 
 ## Anexo II — REGULAMENTO DO PROCEDIMENTO DE SELECÇÃO DE MEDIADORES PARA PRESTAR SERVIÇOS NO SISTEMA DE MEDIAÇÃO FAMILIAR
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 283/2018 - Diário da República n.º 202/2018, Série I de 2018-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/283-2018-116734771), em vigor a partir de 2018-10-20
 
 [Artigo 1.º — Objecto](anexo-ii/artigo-0001.md)
 

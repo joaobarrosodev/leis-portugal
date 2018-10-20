@@ -11,3 +11,5 @@
 5 - Do acto de exclusão cabe reclamação para o júri, a apresentar no prazo de 15 dias.
 
 6 - Apreciadas as reclamações, ou não as havendo, é publicada a lista definitiva dos candidatos admitidos e excluídos.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 283/2018 - Diário da República n.º 202/2018, Série I de 2018-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/283-2018-116734771), em vigor a partir de 2018-10-20
