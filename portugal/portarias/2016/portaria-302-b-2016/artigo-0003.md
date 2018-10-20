@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo das contas financeiras qualificadas como excluídas ao abrigo das condições previstas nas alíneas a) a f) do n.º 1 do artigo 4.º-E do Decreto-Lei n.º 61/2013, de 10 de maio, devem ser tratadas como contas financeiras excluídas, para efeitos da alínea g) do n.º 1 do mesmo artigo, as seguintes:
 
-a) Os Planos Poupança-Reforma;
+a) (Revogado.)
 
 b) As contas preexistentes que não sejam contratos de renda, cujo saldo anual não exceda 1.000 dólares dos Estados Unidos (USD), desde que sejam qualificáveis como contas inativas.
 
@@ -23,3 +23,5 @@ a) O titular inicie uma operação, relativamente à conta ou a qualquer outra c
 b) O titular contacte com a instituição financeira reportante que mantém essa conta, relativamente à conta ou a qualquer outra por si detida junto da instituição financeira reportante;
 
 c) Deixe de ser qualificada como inativa ao abrigo da legislação e dos regulamentos ou dos procedimentos normais de funcionamento da instituição financeira reportante.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 282/2018 - Diário da República n.º 202/2018, Série I de 2018-10-19](https://diariodarepublica.pt/dr/detalhe/portaria/282-2018-116734770), em vigor a partir de 2018-10-20
