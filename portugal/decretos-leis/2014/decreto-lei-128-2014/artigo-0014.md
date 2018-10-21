@@ -16,4 +16,6 @@
 
 8 - Nas instalações sanitárias comuns a vários quartos, desde que não separadas por género, os chuveiros devem configurar espaços autónomos separados por portas com fecho interior.
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 62/2018 - Diário da República n.º 161/2018, Série I de 2018-08-22](https://diariodarepublica.pt/dr/detalhe/lei/62-2018-116152179), em vigor a partir de 2018-10-21
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 63/2015 - Diário da República n.º 79/2015, Série I de 2015-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2015-67059141), em vigor a partir de 2015-06-22

@@ -16,7 +16,7 @@
 
 [Artigo 5.º — Registo](artigo-0005.md)
 
-[Artigo 6.º — Mera comunicação prévia](artigo-0006.md)
+[Artigo 6.º — Comunicação prévia com prazo](artigo-0006.md)
 
 [Artigo 7.º — Título de abertura ao público](artigo-0007.md)
 
@@ -34,9 +34,13 @@
 
 [Artigo 13.º — Requisitos de segurança](artigo-0013.md)
 
+[Artigo 13.º-A — Solidariedade e seguro de responsabilidade civil](artigo-0013-a.md)
+
 [Artigo 14.º — «Hostel»](artigo-0014.md)
 
 [Artigo 15.º — Estabelecimentos comerciais e de prestação de serviços](artigo-0015.md)
+
+[Artigo 15.º-A — Áreas de contenção](artigo-0015-a.md)
 
 ### Capítulo IV — Exploração e funcionamento
 
@@ -49,6 +53,8 @@
 [Artigo 19.º — Período de funcionamento](artigo-0019.md)
 
 [Artigo 20.º — Livro de reclamações](artigo-0020.md)
+
+[Artigo 20.º-A — Contribuições para o condomínio](artigo-0020-a.md)
 
 ### Capítulo V — Fiscalização e sanções
 
