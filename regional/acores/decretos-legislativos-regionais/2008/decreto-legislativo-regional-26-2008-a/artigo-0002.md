@@ -20,6 +20,8 @@ c) Dentro de cada carreira e ou categoria, quando imprescindível, da área de f
 
 7 - Na informação referida no número anterior deve igualmente constar o número de postos de trabalho que podem ser disponibilizados tendo em conta as necessidades de afectação a outros órgãos e serviços.
 
-8 - A informação a que se refere este artigo deve igualmente ser remetida ao membro do Governo Regional responsável pela área da Administração Pública.
+8 - O mapa anual global consolidado de recrutamento destinado ao recrutamento de entre indivíduos sem vínculo de emprego público ou com vínculo de emprego público a termo é aprovado por despacho dos membros do Governo Regional responsáveis pelas áreas das finanças e da Administração Pública durante o primeiro trimestre do respetivo ano orçamental e publicado na bolsa de emprego público dos Açores - BEP-Açores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2018/A - Diário da República n.º 203/2018, Série I de 2018-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2018-116747928), em vigor a partir de 2018-10-23
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 17/2009/A - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/17-2009-491435), em vigor a partir de 2009-10-15
