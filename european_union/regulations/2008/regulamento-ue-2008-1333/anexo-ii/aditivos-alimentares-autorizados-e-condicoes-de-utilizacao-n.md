@@ -106,7 +106,9 @@
 | E 300 | Ácido ascórbico | *quantum satis* |  |  |  |
 | E 301 | Ascorbato de sódio | *quantum satis* |  |  |  |
 | E 304 | Ésteres de ácidos gordos do ácido ascórbico | *quantum satis* |  |  |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente leite em pó para máquinas de distribuição automática |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente leite em pó para máquinas de distribuição automática |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 322 | Lecitinas | *quantum satis* |  |  |  |
 | E 331 | Citratos de sódio | *quantum satis* |  |  |  |
 | E 332 | Citratos de potássio | *quantum satis* |  |  |  |
@@ -410,7 +412,9 @@
 | E 307 | Alfa-tocoferol | 200 |  | Unicamente azeite refinado e óleo de bagaço de azeitona refinado |  |
 | E 308 | Gama-tocoferol | *quantum satis* |  | Excepto óleos virgens e azeites |  |
 | E 309 | Delta-tocoferol | *quantum satis* |  | Excepto óleos virgens e azeites |  |
-| E 310-320 | Galatos, TBHQ e BHA, estremes ou em combinação | 200 | (1) (41) | Unicamente gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico; óleos e gorduras para fritura (com excepção do óleo de bagaço de azeitona) e banhas, óleos de peixe e gorduras de bovino, de aves e de ovinos |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (41) | Unicamente gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico; óleos e gorduras para fritura (com exceção do óleo de bagaço de azeitona) e banhas, óleos de peixe e gorduras de bovino, de aves e de ovinos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 321 | Butil-hidroxitolueno (BHT) | 100 | (41) | Unicamente gorduras e óleos utilizados no fabrico, por profissionais, de géneros alimentícios submetidos a tratamento térmico; óleos e gorduras para fritura (com excepção do óleo de bagaço de azeitona) e banhas, óleos de peixe e gorduras de bovino, de aves e de ovinos |  |
 | E 322 | Lecitinas | 30 000 |  | Excepto óleos virgens e azeites |  |
 | E 330 | Ácido cítrico | *quantum satis* |  | Excepto óleos virgens e azeites |  |
@@ -442,8 +446,9 @@
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente emulsões gordas (exceto manteiga) com 60 % ou mais de matérias gordas |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente emulsões gordas com menos de 60 % de matérias gordas |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (2) | Unicamente gorduras para fritura |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 310-320 | Galatos, TBHQ e BHA, estremes ou em combinação | 200 | (1) (2) | Unicamente gorduras para fritura |  |
 | E 321 | Butil-hidroxitolueno (BHT) | 100 |  | Unicamente gorduras para fritura |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente matérias gordas para barrar |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 100 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 115.º e no anexo XV do Regulamento (CE) n.º 1234/2007, com um teor de matéria gorda igual ou inferior a 41 % |  |
@@ -1111,7 +1116,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.5.4** | **Manteigas de frutos de casca rija e pastas de barrar à base de frutos de casca rija** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (41) | Unicamente frutos de casca rija transformados |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (41) | Unicamente frutos de casca rija transformados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1), (4) | Unicamente matérias gordas para barrar, com excepção da manteiga |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
@@ -1129,7 +1136,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 400 | (3) | Unicamente produtos à base de batata desidratados |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) |  |  |
-| E 310-320 | Galatos, TBHQ e BHA | 25 | (1) | Unicamente batata desidratada |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 25 | (1) | Unicamente batata desidratada |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Incluindo batata pré-frita congelada e ultracongelada**◄** |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) | Unicamente produtos à base de batata desidratados |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos à base de batata transformados e pré-embalados |  |
@@ -1382,7 +1391,9 @@
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 500 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 297 | Ácido fumárico | 2 000 |  |  |  |
-| E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 400 | (1) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* | (1) (4) |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 5 000 |  |  |  |
@@ -1633,7 +1644,9 @@
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
 | E 162 | Vermelho de beterraba, betanina | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
 | E 163 | Antocianinas | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente cereais pré-cozinhados**◄** |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) | Unicamente cereais pré-cozinhados |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 10 000 |  | Unicamente cereais para pequeno-almoço tipo Granola |  |
 | E 481-482 | Estearoíl-2-lactilatos | 5 000 | (1) |  |  |
@@ -1756,8 +1769,9 @@
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente *polenta* |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente *Semmelknödelteig* |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente cereais pré-cozinhados |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente cereais pré-cozinhados**◄** |  |
 | E 426 | Hemicelulose de soja | 10 000 |  | Unicamente arroz e produtos à base de arroz pré-embalados e prontos a consumir, para venda a retalho |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
 | E 472a | Ésteres acéticos de mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
@@ -1841,7 +1855,9 @@
 | E 220-228 | Dióxido de enxofre — sulfitos | 50 | (3) | Unicamente bolachas e biscoitos secos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 280-283 | Ácido propiónico – propionatos | 2 000 | (1) (6) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente padaria e pastelaria fina pré-embalada (incluindo produtos de confeitaria à base de farinha) com uma atividade da água superior a 0,65**◄** |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente misturas para bolos |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente misturas para bolos |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 20 000 | (1) (4) |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
 | E 450 (ix) | Di-hidrogenodifosfato de magnésio | 15 000 | (4)(81) |  |  |
@@ -2019,8 +2035,9 @@
 | E 249-250 | Nitritos | 150 | (7) |  |  |
 | E 251-252 | Nitratos | 150 | (7) |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
 | E 315 | Ácido eritórbico | 500 | (9) | Unicamente produtos curados e produtos em conserva |  |
 | E 316 | Eritorbato de sódio | 500 | (9) | Unicamente produtos curados e produtos em conserva |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
@@ -2076,8 +2093,8 @@
 | E 301 | Ascorbato de sódio | *quantum satis* |  | Unicamente *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 315 | Ácido eritórbico | 500 | (9) | [**►C9**](http://publications.europa.eu/resource/celex/32011R1129R%2809%29) Unicamente produtos de salga e charcutaria e conservas de carne**◄** |  |
 | E 316 | Eritorbato de sódio | 500 | (9) | [**►C9**](http://publications.europa.eu/resource/celex/32011R1129R%2809%29) Unicamente produtos de salga e charcutaria e conservas de carne**◄** |  |
-| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) | Unicamente carne desidratada |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Excepto *foie gras, foie gras entier, blocs de foie gras, libamáj, libamáj egészben, libamáj tömbben* |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 250 |  | Unicamente *libamáj, libamáj egészben, libamáj tömbben* |  |
@@ -2748,7 +2765,9 @@
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 200 | (3) | Unicamente temperos à base de sumos de citrinos |  |
-| E 310-321 | Galatos, TBHQ, BHA e BHT | 200 | (1) (13) |  |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 200 | (1) (13) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 551-559 | Dióxido de silício – silicatos | 30 000 | (1) | Unicamente temperos Período de aplicação: até 31 de janeiro de 2014 |  |
@@ -2822,8 +2841,9 @@
 | E 160d | Licopeno | 20 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 500 | (1) (2) | Unicamente sopas líquidas e caldos (não enlatados) |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) | Unicamente sopas e caldos desidratados |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) | Unicamente sopas e caldos desidratados |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 3 000 | (1) (4) |  |  |
 | E 363 | Ácido succínico | 5 000 |  |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (46) |  |  |
@@ -2877,7 +2897,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 210-213 | Ácido benzóico – benzoatos | 1 000 | (1) (2) | Unicamente molhos emulsionados com menos de 60 % de matérias gordas |  |
 | E 210-213 | Ácido benzóico – benzoatos | 500 | (1) (2) | Unicamente molhos emulsionados com 60 % ou mais de matérias gordas |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) |  |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 385 | Etilenodiaminotetracetato de cálcio dissódico (EDTA de cálcio dissódico) | 75 |  | Unicamente molhos emulsionados |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 100 | (41) (46) |  |  |
@@ -3941,7 +3963,9 @@
 | E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente aperitivos à base de cereais ou de batata |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) | Unicamente aperitivos à base de cereais |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente aperitivos à base de cereais |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 50 | (41) (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 3 000 |  | Unicamente aperitivos à base de cereais ou de batata |  |
@@ -3995,7 +4019,9 @@
 | E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) | Unicamente frutos de casca rija revestidos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente frutos de casca rija marinados |  |
-| E 310-320 | Galatos, TBHQ e BHA | 200 | (1) (13) |  |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
+| E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) (13) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | E 416 | Goma *karaya* | 10 000 |  | Unicamente revestimento para frutos de casca rija |  |
@@ -4104,78 +4130,83 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **17** | **Suplementos alimentares, tal como definidos na Directiva 2002/46/CE, excepto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
-| **17.1** | **Suplementos alimentares que se apresentam em forma sólida, incluindo cápsulas, comprimidos e formas semelhantes, excepto as formas para mastigar** |  |  |  |  |
-| Grupo I | Aditivos |  |  | E 410, E 412, E 415 e E 417 não podem ser utilizados para produzir géneros alimentícios desidratados que se destinem a ser reidratados após ingestão |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
+| **17** | **Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE** |  |  |  |  |
+|  | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |
+|  | Os teores máximos de utilização que são indicados para os corantes, polióis, adoçantes e E 200-213, E 338-452, E 405, E 416, E 426, E 432-436, E 459, E 468, E 473-475, E 491-495, E 551-553, E 901-904, E 961, E 1201-1204, E 1505 e E 1521 referem-se aos suplementos alimentares prontos a consumir preparados de acordo com as instruções de utilização fornecidas pelo fabricante. O fator de diluição para os suplementos alimentares que têm de ser diluídos ou dissolvidos tem de ser comunicado, juntamente com as instruções de utilização. |  |  |  |  |
+| **17.1** | **Suplementos alimentares que se apresentam em forma sólida, exceto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
+| Grupo I | Aditivos |  |  | E 410, E 412, E 415, E 417 e E 425 não podem ser utilizados para produzir suplementos alimentares desidratados que se destinem a ser reidratados após ingestão |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | Grupo III | Corantes com um teor máximo em combinação | 300 |  | Período de aplicação: até 31 de julho de 2014 |  |
 | Grupo III | Corantes com um teor máximo em combinação | 300 | (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  |  |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 104 | Amarelo de quinoleína | 35 | (61) |  |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 35 | (61) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| E 104 | Amarelo de quinoleína | 35 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 104 | Amarelo de quinoleína | 35 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 Exceto suplementos alimentares para mastigar |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 Unicamente suplementos alimentares para mastigar |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 35 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 35 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 Exceto suplementos alimentares para mastigar |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 Unicamente suplementos alimentares para mastigar |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
-| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente produtos fornecidos em forma seca e que contenham preparações de vitamina A e de combinações de vitaminas A e D |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
-| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
-| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
+| E 200-213 | Ácido sórbico — sorbatos; ácido benzoico — benzoatos | 1 000 | (1) (2) | Unicamente suplementos alimentares em forma seca e que contenham preparações de vitamina A e de combinações de vitaminas A e D, exceto suplementos alimentares para mastigar |  |
+| E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 400 | (1) |  |  |
+| E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | *quantum satis* |  |  |  |
+| E 392 | Extratos de alecrim | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
 | E 416 | Goma *karaya* | *quantum satis* |  |  |  |
 | E 426 | Hemicelulose de soja | 1 500 |  |  |  |
 | E 432-436 | Polissorbatos | *quantum satis* |  |  |  |
-| E 459 | Beta-ciclodextrina | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias |  |
-| E 468 | Carboximetilcelulose de sódio reticulada | 30 000 |  |  |  |
+| E 459 | Beta-ciclodextrina | *quantum satis* |  | Unicamente suplementos alimentares em comprimidos e drageias |  |
+| E 468 | Carboximetilcelulose de sódio reticulada | 30 000 |  | Exceto suplementos alimentares para mastigar |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
 | E 491-495 | Ésteres de sorbitano | *quantum satis* | (1) |  |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: Até 31 de janeiro de 2014 |  |
-| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: A partir de 1 de fevereiro de 2014 |  |
-| [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
+| E 551-559 | Dióxido de silício — silicatos | *quantum satis* |  | Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício — silicatos | *quantum satis* |  | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
 | E 900 | Dimetilpolissiloxano | 10 | (91) | Unicamente suplementos alimentares sob a forma de comprimidos efervescentes |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  |  |  |
 | E 902 | Cera de candelilha | *quantum satis* |  |  |  |
 | E 903 | Cera de carnaúba | 200 |  |  |  |
 | E 904 | Goma laca | *quantum satis* |  |  |  |
 | E 950 | Acessulfame K | 500 |  |  |  |
+| E 950 | Acessulfame K | 2 000 |  | Unicamente suplementos alimentares para mastigar |  |
 | E 951 | Aspartame | 2 000 |  |  |  |
+| E 951 | Aspartame | 5 500 |  | Unicamente suplementos alimentares para mastigar |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 500 | (51) |  |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 250 | (51) | Unicamente suplementos alimentares para mastigar |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 500 | (52) |  |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 1 200 | (52) | Unicamente suplementos alimentares para mastigar |  |
 | E 955 | Sucralose | 800 |  |  |  |
+| E 955 | Sucralose | 2 400 |  | Unicamente suplementos alimentares para mastigar |  |
+| E 957 | Taumatina | 400 |  | Unicamente suplementos alimentares para mastigar |  |
 | E 959 | Neo-hesperidina DC | 100 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
+| E 959 | Neo-hesperidina DC | 400 |  | Unicamente suplementos alimentares para mastigar |  |
 | E 960 | Glicosídeos de esteviol | 670 | (60) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| E 960 | Glicosídeos de esteviol | 1 800 | (60) | Unicamente suplementos alimentares para mastigar |  |
 | E 961 | Neotame | 60 |  |  |  |
-| E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
+| E 961 | Neotame | 185 |  | Unicamente suplementos alimentares para mastigar |  |
+| E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor, exceto suplementos alimentares para mastigar |  |
+| E 961 | Neotame | 2 |  | Unicamente suplementos alimentares para mastigar à base de vitaminas e/ou de minerais, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 500 | (11)a (49) (50) |  |  |
-| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente suplementos alimentares para mastigar |  |
 | E 969 | Advantame | 20 |  |  |  |
+| E 969 | Advantame | 55 |  | Unicamente suplementos alimentares para mastigar |  |
+| E 1201 | Polivinilpirrolidona | *quantum satis* |  | Unicamente suplementos alimentares em comprimidos e drageias |  |
+| E 1202 | Polivinilpolipirrolidona | *quantum satis* |  | Unicamente suplementos alimentares em comprimidos e drageias |  |
+| E 1203 | Poli(álcool vinílico) (PVA) | 18 000 |  | Unicamente suplementos alimentares em cápsulas e comprimidos |  |
+| E 1204 | Pululana | *quantum satis* |  | Unicamente suplementos alimentares em cápsulas e comprimidos |  |
+| E 1205 | Copolímero de metacrilato básico | 100 000 |  | Exceto suplementos alimentares para mastigar |  |
+| E 1206 | Copolímero de metacrilato neutro | 200 000 |  | Exceto suplementos alimentares para mastigar |  |
+| E 1207 | Copolímero de metacrilato aniónico | 100 000 |  | Exceto suplementos alimentares para mastigar |  |
+| E 1208 | Copolímero de acetato de vinilo-polivinilpirrolidona | 100 000 |  | Exceto suplementos alimentares para mastigar |  |
+| E 1209 | Copolímero de enxerto de álcool polivinílico-polietilenoglicol | 100 000 |  | Exceto suplementos alimentares para mastigar |  |
+| E 1505 | Citrato trietílico | 3 500 |  | Unicamente suplementos alimentares em cápsulas e comprimidos |  |
+| E 1521 | Polietilenoglicol | 10 000 |  | Unicamente suplementos alimentares em cápsulas e comprimidos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 1201 | Polivinilpirrolidona | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias |  |
-| E 1202 | Polivinilpolipirrolidona | *quantum satis* |  | Unicamente géneros alimentícios em comprimidos e drageias |  |
-| E 1203 | Poli(álcool vinílico) (PVA) | 18 000 |  | Unicamente em cápsulas e comprimidos |  |
-| E 1204 | Pululana | *quantum satis* |  | Unicamente em cápsulas e comprimidos |  |
-| E 1205 | Copolímero de metacrilato básico | 100 000 |  |  |  |
-| [▼M29](http://publications.europa.eu/resource/celex/32013R0816) |  |  |  |  |  |
-| E 1206 | Copolímero de metacrilato neutro | 200 000 |  |  |  |
-| E 1207 | Copolímero de metacrilato aniónico | 100 000 |  |  |  |
-| [▼M37](http://publications.europa.eu/resource/celex/32014R0264) |  |  |  |  |  |
-| E 1208 | Copolímero de acetato de vinilo-polivinilpirrolidona | 100 000 |  |  |  |
-| [▼M43](http://publications.europa.eu/resource/celex/32014R0685) |  |  |  |  |  |
-| E 1209 | Copolímero de enxerto de álcool polivinílico-polietilenoglicol | 100 000 |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 1505 | Citrato trietílico | 3 500 |  | Unicamente em cápsulas e comprimidos |  |
-| E 1521 | Polietilenoglicol | 10 000 |  | Unicamente em cápsulas e comprimidos |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
@@ -4192,48 +4223,57 @@
 | (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (91): O teor máximo aplica-se ao suplemento alimentar dissolvido pronto para consumo quando diluído com 200 ml de água |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **17.2** | **Suplementos alimentares que se apresentam em forma líquida** |  |  |  |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
+| **17.2** | **Suplementos alimentares que se apresentam em forma líquida, exceto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
+| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (69) | Período de aplicação: a partir de 1 de agosto de 2014 Unicamente suplementos alimentares em xarope |  |
 | Grupo III | Corantes com um teor máximo em combinação | 100 |  |  |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| Grupo IV | Polióis | *quantum satis* |  |  |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 104 | Amarelo de quinoleína | 10 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Período de aplicação: de 1 de janeiro de 2014 a 31 de julho de 2014 |  |
+| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | E 160d | Licopeno | 30 |  |  |  |
-| [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
-| E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 2 000 | (1) (2) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
-| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
-| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
+| E 200-213 | Ácido sórbico — sorbatos; ácido benzoico — benzoatos | 2 000 | (1) (2) | Exceto suplementos alimentares em xarope |  |
+| E 310-321 | Galato de propilo, TBHQ, BHA e BHT | 400 | (1) |  |  |
+| E 338-452 | Ácido fosfórico — fosfatos — di, tri e polifosfatos | *quantum satis* |  |  |  |
+| E 392 | Extratos de alecrim | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
 | E 416 | Goma *karaya* | *quantum satis* |  |  |  |
 | E 426 | Hemicelulose de soja | 1 500 |  |  |  |
 | E 432-436 | Polissorbatos | *quantum satis* |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
-| E 491-495 | Ésteres de sorbitano | *quantum satis* |  |  |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: Até 31 de janeiro de 2014 |  |
-| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: A partir de 1 de fevereiro de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| E 491-495 | Ésteres de sorbitano | *quantum satis* | (1) |  |  |
+| E 551-559 | Dióxido de silício — silicatos | *quantum satis* |  | Período de aplicação: até 31 de janeiro de 2014 |  |
+| E 551-553 | Dióxido de silício — silicatos | *quantum satis* |  | Período de aplicação: a partir de 1 de fevereiro de 2014 |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
+| E 950 | Acessulfame K | 2 000 |  | Unicamente suplementos alimentares em xarope |  |
 | E 951 | Aspartame | 600 |  |  |  |
+| E 951 | Aspartame | 5 500 |  | Unicamente suplementos alimentares em xarope |  |
 | E 952 | Ácido ciclâmico e seus sais de Na e Ca | 400 | (51) |  |  |
+| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 250 | (51) | Unicamente suplementos alimentares em xarope |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 80 | (52) |  |  |
+| E 954 | Sacarina e seus sais de Na, K e Ca | 1 200 | (52) | Unicamente suplementos alimentares em xarope |  |
 | E 955 | Sucralose | 240 |  |  |  |
+| E 955 | Sucralose | 2 400 |  | Unicamente suplementos alimentares em xarope |  |
+| E 957 | Taumatina | 400 |  | Unicamente suplementos alimentares em xarope |  |
 | E 959 | Neo-hesperidina DC | 50 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
+| E 959 | Neo-hesperidina DC | 400 |  | Unicamente suplementos alimentares em xarope |  |
 | E 960 | Glicosídeos de esteviol | 200 | (60) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
+| E 960 | Glicosídeos de esteviol | 1 800 | (60) | Unicamente suplementos alimentares em xarope |  |
 | E 961 | Neotame | 20 |  |  |  |
-| E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor |  |
+| E 961 | Neotame | 185 |  | Unicamente suplementos alimentares em xarope |  |
+| E 961 | Neotame | 2 |  | Unicamente como intensificador de sabor, exceto suplementos alimentares em xarope |  |
+| E 961 | Neotame | 2 |  | Unicamente suplementos alimentares em xarope à base de vitaminas e/ou de minerais, como intensificador de sabor |  |
 | E 962 | Sal de aspartame-acessulfame | 350 | (11)a (49) (50) |  |  |
-| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
+| E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) | Unicamente suplementos alimentares em xarope |  |
 | E 969 | Advantame | 6 |  |  |  |
+| E 969 | Advantame | 55 |  | Unicamente suplementos alimentares em xarope |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
@@ -4247,72 +4287,7 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| **17.3** | **Suplementos alimentares que se apresentam em forma de xarope ou para mastigar** |  |  |  |  |
-| Grupo I | Aditivos |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
-| Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* | (69) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| Grupo IV | Polióis | *quantum satis* |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 |  | Unicamente suplementos alimentares sólidos Período de aplicação: até 31 de julho de 2014 |  |
-| Grupo III | Corantes com um teor máximo em combinação | 300 | (69) | Unicamente suplementos alimentares sólidos Período de aplicação: a partir de 1 de agosto de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| Grupo III | Corantes com um teor máximo em combinação | 100 |  | Unicamente suplementos alimentares líquidos |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
-| E 110 | Amarelo-sol FCF/amarelo alaranjado S | 10 | (61) |  |  |
-| E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160d | Licopeno | 30 |  |  |  |
-| E 310-321 | Galatos, TBHQ, BHA e BHT | 400 | (1) |  |  |
-| E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | *quantum satis* |  |  |  |
-| E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 400 | (46) |  |  |
-| E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
-| E 416 | Goma *karaya* | *quantum satis* |  |  |  |
-| E 426 | Hemicelulose de soja | 1 500 |  |  |  |
-| E 432-436 | Polissorbatos | *quantum satis* |  |  |  |
-| E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) |  |  |
-| E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
-| E 491-495 | Ésteres de sorbitano | *quantum satis* |  |  |  |
-| [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
-| E 551-559 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: Até 31 de janeiro de 2014 |  |
-| E 551-553 | Dióxido de silício – silicatos | *quantum satis* |  | Período de aplicação: A partir de 1 de fevereiro de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 901 | Cera de abelhas (branca e amarela) | *quantum satis* |  |  |  |
-| E 902 | Cera de candelilha | *quantum satis* |  |  |  |
-| E 903 | Cera de carnaúba | 200 |  |  |  |
-| E 904 | Goma laca | *quantum satis* |  |  |  |
-| E 950 | Acessulfame K | 2 000 |  |  |  |
-| E 951 | Aspartame | 5 500 |  |  |  |
-| E 952 | Ácido ciclâmico e seus sais de Na e Ca | 1 250 | (51) |  |  |
-| E 954 | Sacarina e seus sais de Na, K e Ca | 1 200 | (52) |  |  |
-| E 955 | Sucralose | 2 400 |  |  |  |
-| E 957 | Taumatina | 400 |  |  |  |
-| E 959 | Neo-hesperidina DC | 400 |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| E 960 | Glicosídeos de esteviol | 1 800 | (60) |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 961 | Neotame | 185 |  |  |  |
-| E 961 | Neotame | 2 |  | Unicamente suplementos alimentares à base de vitaminas e/ou de minerais, como intensificador de sabor |  |
-| E 962 | Sal de aspartame-acessulfame | 2 000 | (11)a (49) (50) |  |  |
-| [▼M39](http://publications.europa.eu/resource/celex/32014R0497) |  |  |  |  |  |
-| E 969 | Advantame | 55 |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
-| (11): Os teores encontram-se expressos em a) equivalentes de acessulfame K ou em b) equivalentes de aspartame |  |  |  |  |  |
-| (49): Os teores máximos de utilização são derivados dos teores máximos de utilização dos constituintes, aspartame (E 951) e acessulfame K (E 950) |  |  |  |  |  |
-| (50): A utilização do sal de aspartame-acessulfame, quer estreme quer combinado com E 950 ou E 951, não pode ter por consequência a ultrapassagem dos teores máximos quer de E 950 quer de E 951 |  |  |  |  |  |
-| (51): Os teores máximos de utilização encontram-se expressos em ácido livre |  |  |  |  |  |
-| (52): Os teores máximos de utilização encontram-se expressos em imida livre |  |  |  |  |  |
-| (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
-| (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
-| [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
-| (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
-| [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
-| (69): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 150 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M82](http://publications.europa.eu/resource/celex/32018R1497) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |

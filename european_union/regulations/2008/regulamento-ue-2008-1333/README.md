@@ -51,3 +51,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-02-12 | REGULAMENTO (UE) 2018/74 e mais 1 ato |
 | 2018-05-27 | M76 e mais 2 atos |
 | 2018-08-12 | REGULAMENTO (UE) 2018/98 |
+| 2018-10-29 | REGULAMENTO (UE) 2018/1461 e mais 2 atos |

@@ -10,9 +10,11 @@
 | E 211 | Benzoato de sódio |  |  |
 | E 212 | Benzoato de potássio |  |  |
 | E 213 | Benzoato de cálcio |  |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |
+| E 310 | Galato de propilo | Óleos essenciais | 1 000 mg/kg (galato de propilo, TBHQ e BHA, estremes ou em combinação) em óleos essenciais |
+| E 319 | *terc*-Butil-hidroquinona (TBHQ) |  |  |
+| E 320 | Butil-hidroxianisole (BHA) | Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0042) (galato de propilo) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0042) (TBHQ e BHA, estremes ou em combinação) em aromas |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
-| E 310 E 311 E 312 E 319 E 320 | Galato de propilo Galato de octilo Galato de dodecilo *terc*-Butil-hidroquinona (TBHQ) Butil-hidroxianisole (BHA) | Óleos essenciais | 1 000 mg/kg (galatos, TBHQ e BHA, estremes ou em combinação) em óleos essenciais |
-| Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0042) (galatos, estremes ou em combinação) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0042) (TBHQ e BHA, estremes ou em combinação) em aromas |  |  |
 | E 338 – E 452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos (quadro 6 da parte 6) | Todos os aromas | 40 000 mg/kg (estremes ou em combinação, expresso em P2O5) em aromas |
 | E 392 | Extractos de [**►C3**](http://publications.europa.eu/resource/celex/32011R1130R%2802%29) alecrim**◄** | Todos os aromas | 1 000 mg/kg (expresso como a soma de carnosol e de ácido carnósico) em aromas |
 | E 416 | Goma *karaya* | Todos os aromas | 50 000 mg/kg em aromas |
@@ -28,7 +30,7 @@
 | Emulsões de óleos aromatizantes utilizadas na categoria 15: Aperitivos e salgadinhos prontos a comer | 440 mg/kg no género alimentício final |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
 | E 425 | *Konjac* | Todos os aromas | *quantum satis* |
-| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0043) | 10 000 mg/kg em aromas |
+| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0043) | 10 000 mg/kg em aromas |
 | Géneros alimentícios que contenham aromas à base de soluções aquosas de fumo e aromas à base de oleorresinas de especiarias | 1 000 mg/kg no género alimentício final |  |  |
 | E 459 | Beta-ciclodextrina | Aromas encapsulados em: |  |
 | — chás aromatizados e bebidas instantâneas em pó aromatizadas | 500 mg/l no género alimentício final |  |  |
@@ -46,4 +48,4 @@
 | E 1519 | Álcool benzílico | Aromas para: |  |
 | — licores, vinhos aromatizados, bebidas aromatizadas à base de vinho e cocktails aromatizados de produtos vitivinícolas | 100 mg/l no género alimentício final |  |  |
 | — produtos de confeitaria, incluindo chocolate e padaria fina | 250 mg/kg a partir de todas as fontes nos géneros alimentícios tal como consumidos ou tal como reconstituídos de acordo com as instruções do fabricante |  |  |
-| (^1^)Regra da proporcionalidade: quando forem utilizadas combinações de galatos, TBHQ e BHA, os teores de cada uma destas substâncias deverão ser reduzidos proporcionalmente. (^2^)As oleorresinas de especiarias definem-se como extractos de especiarias em que se procedeu à evaporação do solvente de extracção deixando uma mistura do óleo volátil e do material resinoso da especiaria. |  |  |  |
+| (^1^) [**►M81**](http://publications.europa.eu/resource/celex/32018R1481) Regra da proporcionalidade: quando forem utilizadas combinações de galato de propilo, TBHQ e BHA, os teores de cada uma destas substâncias deverão ser reduzidos proporcionalmente.**◄** (^2^)As oleorresinas de especiarias definem-se como extractos de especiarias em que se procedeu à evaporação do solvente de extracção deixando uma mistura do óleo volátil e do material resinoso da especiaria. |  |  |  |

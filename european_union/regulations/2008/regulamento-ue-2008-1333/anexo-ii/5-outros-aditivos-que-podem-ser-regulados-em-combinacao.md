@@ -126,15 +126,11 @@ E 282 Propionato de cálcio
 
 E 283 Propionato de potássio
 
-k) E 310-320: Galatos, TBHQ e BHA
+k) E 310-320: Galato de propilo, TBHQ e BHA
 
 Número E Designação
 
 E 310 Galato de propilo
-
-E 311 Galato de octilo
-
-E 312 Galato de dodecilo
 
 E 319 *terc*-Butil-hidroquinona (TBHQ)
 
@@ -149,7 +145,7 @@ l) E 338-341, E 343 e E 450-452: Ácido fosfórico – fosfatos – di, tri e po
 | E 340 | Fosfatos de potássio |
 | E 341 | Fosfatos de cálcio |
 | E 343 | Fosfatos de magnésio |
-| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0029) |
+| E 450 | Difosfatos [(^1^)](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0029) |
 | E 451 | Trifosfatos |
 | E 452 | Polifosfatos |
 | (^1^)Não se inclui o E 450 (ix) |  |
@@ -220,7 +216,7 @@ E 522 Sulfato de alumínio e potássio
 
 E 523 Sulfato de alumínio e amónio
 
-s.1) E 551 – 559: Dióxido de silício – silicatos ([^7^](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0030))
+s.1) E 551 – 559: Dióxido de silício – silicatos ([^7^](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0030))
 
 Número E Designação
 
@@ -240,7 +236,7 @@ E 556 Silicato de alumínio e cálcio
 
 E 559 Silicato de alumínio (caulino)
 
-s.2) E 551 – 553: Dióxido de silício – silicatos ([^8^](http://publications.europa.eu/resource/cellar/2123db9d-9afd-4c8e-8f48-6c127a70d78e.0015.02/DOC_1#E0031))
+s.2) E 551 – 553: Dióxido de silício – silicatos ([^8^](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0031))
 
 Número E Designação
 
