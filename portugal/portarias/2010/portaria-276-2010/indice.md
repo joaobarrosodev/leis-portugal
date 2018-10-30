@@ -34,4 +34,4 @@
 
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
 
-[Anexo II — (a que se refere o artigo 2.º)](anexo-ii/anexo.md)
+[Anexo II — (a que se refere o artigo 4.º)](anexo-ii/anexo.md)
