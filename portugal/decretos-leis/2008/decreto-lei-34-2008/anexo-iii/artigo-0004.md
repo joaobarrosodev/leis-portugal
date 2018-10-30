@@ -22,7 +22,7 @@ i) Os menores ou respectivos representantes legais, nos recursos de decisões re
 
 j) Os arguidos detidos, sujeitos a prisão preventiva ou a cumprimento de pena de prisão efectiva, em estabelecimento prisional, quando a secretaria do Tribunal tenha concluído pela sua insuficiência económica nos termos da lei de acesso ao direito e aos tribunais, em quaisquer requerimentos ou oposições, nos habeas corpus e nos recursos interpostos em qualquer instância, desde que a situação de prisão ou detenção se mantenha no momento do devido pagamento;
 
-l) Os incapazes, ausentes e incertos quando representados pelo Ministério Público ou por defensor oficioso, mesmo que os processos decorram nas conservatórias de registo civil;
+l) Os menores, maiores acompanhados, ausentes e incertos quando representados pelo Ministério Público ou por defensor oficioso, mesmo que os processos decorram nas conservatórias de registo civil;
 
 m) Os agentes das forças e serviços de segurança, em processo penal por ofensa sofrida no exercício das suas funções, ou por causa delas;
 
@@ -66,6 +66,8 @@ f) Os processos de confiança judicial de menor, tutela, adopção e outros de n
 
 g) (Revogada.)
 
+h) Os maiores acompanhados ou respetivos acompanhantes nos processos de instauração, revisão e levantamento de acompanhamento.
+
 3 - Nos casos previstos nas alíneas c) e d) do n.º 1, a parte isenta fica obrigada ao pagamento de custas quando se conclua que os actos não foram praticados em virtude do exercício das suas funções ou quando tenha actuado dolosamente ou com culpa grave.
 
 4 - No caso previsto na alínea u) do n.º 1, a parte isenta é responsável pelo pagamento das custas, nos termos gerais, em todas as acções no âmbito das quais haja beneficiado da isenção, caso ocorra a desistência do pedido de insolvência ou quando este seja indeferido liminarmente ou por sentença.
@@ -79,6 +81,8 @@ g) (Revogada.)
 > Nota: [Artigo 10.º, Lei n.º 72/2014 - Diário da República n.º 168/2014, Série I de 2014-09-02](https://diariodarepublica.pt/dr/detalhe/lei/72-2014-56388820) A alteração ao presente artigo, é aplicável aos processos iniciados a partir da 2 de outubro de 2014 e aos processos pendentes nessa data.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 31 de agosto de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10.
 
 > Alterado pelo/a Artigo 265.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01.
 

@@ -114,7 +114,7 @@
 
 [Artigo 14.º — Oportunidade do pagamento](anexo-iii/artigo-0014.md)
 
-[Artigo 14.º-A — Dispensa do pagamento da segunda prestação](anexo-iii/artigo-0014-a.md)
+[Artigo 14.º-A — Não pagamento da segunda prestação](anexo-iii/artigo-0014-a.md)
 
 [Artigo 15.º — Dispensa de pagamento prévio](anexo-iii/artigo-0015.md)
 
@@ -186,7 +186,7 @@
 
 [TABELA I — (a que se referem os artigos 6.º, 7.º, 11.º, 12.º e 13.º do Regulamento)](tabela-i/anexo.md)
 
-[TABELA II — (a que se referem os n.ºs 1, 3 e 5 do artigo 7.º do Regulamento)](anexo-tabela-ii/anexo.md)
+[Anexo TABELA II — (a que se referem os n.os 1, 4, 5 e 7 do artigo 7.º do Regulamento)](anexo-tabela-ii/anexo.md)
 
 [TABELA III — (a que se referem os n.ºs 4 e 5 do artigo 8.º do Regulamento)](anexo-tabela-iii/anexo.md)
 

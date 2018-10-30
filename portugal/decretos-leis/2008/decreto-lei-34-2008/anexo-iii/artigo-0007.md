@@ -16,7 +16,11 @@
 
 8 - Consideram-se procedimentos ou incidentes anómalos as ocorrências estranhas ao desenvolvimento normal da lide que devam ser tributados segundo os princípios que regem a condenação em custas.
 
+9 - A modificação do objeto do processo, no âmbito da ação administrativa, está sujeita a tributação, nos termos do 1.1 da tabela I-B.
+
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2018 - Diário da República n.º 208/2018, Série I de 2018-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2018-116809383), em vigor a partir de 2018-10-30.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-09-01.
 

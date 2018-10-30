@@ -14,6 +14,12 @@
 
 7 - Nas causas de valor superior a (euro) 275 000, o remanescente da taxa de justiça é considerado na conta a final, salvo se a especificidade da situação o justificar e o juiz de forma fundamentada, atendendo designadamente à complexidade da causa e à conduta processual das partes, dispensar o pagamento.
 
+8 - Quando o processo termine antes de concluída a fase de instrução, não há lugar ao pagamento do remanescente.
+
+9 - Nos processos administrativos, a taxa de justiça é reduzida a 90 % do seu valor quando a parte proceda à elaboração e apresentação dos respetivos articulados em conformidade com os formulários e instruções práticas constantes de portaria do membro do Governo responsável pela área da justiça.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 86/2018 - Diário da República n.º 208/2018, Série I de 2018-10-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2018-116809383), em vigor a partir de 2018-10-30.
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 7/2012 - Diário da República n.º 31/2012, Série I de 2012-02-13](https://diariodarepublica.pt/dr/detalhe/lei/7-2012-543045), em vigor a partir de 2012-03-29.
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 52/2011 - Diário da República n.º 73/2011, Série I de 2011-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2011-276805), em vigor a partir de 2011-05-13.
