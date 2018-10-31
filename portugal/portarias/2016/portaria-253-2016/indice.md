@@ -156,6 +156,8 @@
 
 [Artigo 60.º — Entrada em vigor](artigo-0060.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Modelo do certificado de competência](anexo-i/anexo.md)
 
 [Anexo II — Modelo do certificado de dispensa](anexo-ii/anexo.md)

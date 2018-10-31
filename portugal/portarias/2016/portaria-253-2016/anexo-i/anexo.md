@@ -41,3 +41,5 @@ m) Cargo da pessoa autorizada a emitir o certificado em língua inglesa;
 n) Data de nascimento do titular, no formato DD/MM/AAAA;
 
 o) Assinatura do titular.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2018 - Diário da República n.º 209/2018, Série I de 2018-10-30](https://diariodarepublica.pt/dr/detalhe/portaria/292-2018-116826826), em vigor a partir de 2018-10-31
