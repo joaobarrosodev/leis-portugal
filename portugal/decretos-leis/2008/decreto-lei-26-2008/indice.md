@@ -107,3 +107,5 @@
 [Artigo 44.º — Regulamentação](artigo-0044.md)
 
 [Artigo 45.º — Entrada em vigor e produção de efeitos](artigo-0045.md)
+
+[Assinatura](assinatura.md)

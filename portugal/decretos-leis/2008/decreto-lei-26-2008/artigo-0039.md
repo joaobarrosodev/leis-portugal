@@ -1,11 +1,17 @@
 ###### Artigo 39.º — Atribuições
 
-1 - Ao IGFCSS, I. P., compete administrar o regime público de capitalização, incluindo a gestão, em regime de capitalização, do fundo de certificados de reforma.
+1 - Ao IGFCSS, I. P. compete:
 
-2 - Ao ISS, I. P., compete assegurar o processo de adesão, informar os interessados, sem prejuízo das competências dos serviços da segurança social das Regiões Autónomas, bem como proceder ao pagamento dos complementos, sem prejuízo do disposto no n.º 5.
+a) Administrar o regime público de capitalização, incluindo a gestão, em regime de capitalização, do fundo de certificados de reforma;
+
+b) Proceder ao pagamento dos complementos e dos resgates podendo delegar esta competência no IGFSS, I. P.
+
+2 - Ao ISS, I. P., compete assegurar o processo de adesão e informar os interessados, sem prejuízo das competências dos serviços da segurança social das Regiões Autónomas.
 
 3 - Ao Instituto de Informática, I. P., ao ISS, I. P., à CGA e aos serviços competentes da segurança social das Regiões Autónomas compete assegurar a gestão da informação necessária à concretização dos direitos decorrentes do regime público de capitalização.
 
 4 - Ao IGFSS, I. P., compete arrecadar as contribuições pagas ao fundo e proceder à sua transferência para o IGFCSS, I. P., na qualidade de entidade gestora daquele fundo.
 
 5 - À CGA compete proceder ao pagamento dos complementos aos respectivos beneficiários.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2018 - Diário da República n.º 199/2018, Série I de 2018-10-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2018-116696175), em vigor a partir de 2018-11-01

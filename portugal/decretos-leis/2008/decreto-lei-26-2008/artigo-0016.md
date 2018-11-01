@@ -16,11 +16,13 @@ f) Impedimento para o trabalho por motivo de doença por período superior a 30 
 
 g) Invalidez relativa.
 
+h) Cessação do pagamento da contribuição pela entidade empregadora, nos termos do n.º 4 do artigo 10.º
+
 2 - As situações previstas nas alíneas a) e b) do número anterior são verificadas oficiosamente no caso de aderentes inscritos no sistema público de segurança social e da CGA e por declaração do aderente nos demais casos, produzindo efeitos no mês seguinte ao da sua verificação ou comunicação.
 
 3 - A situação prevista na alínea e) do n.º 1 é de verificação oficiosa.
 
-4 - Nas situações previstas na alínea a) do n.º 1 em que seja reconhecido ao aderente o direito a prestações de desemprego, a suspensão só se verifica no mês seguinte ao do termo do respectivo período de concessão, ou a requerimento do aderente, com efeitos no mês seguinte ao da sua apresentação.
+4 - Nas situações previstas nas alíneas a) e b) do n.º 1 em que seja reconhecido ao aderente o direito a prestações de desemprego ou por cessação de atividade, a suspensão só se verifica no mês seguinte ao do termo do respetivo período de concessão, ou a requerimento do aderente, com efeitos no mês seguinte ao da sua apresentação.
 
 5 - O disposto na alínea c) do n.º 1 produz efeitos a partir do mês de Março subsequente ao da manifestação de vontade, sem prejuízo do disposto no artigo 8.º
 
@@ -29,3 +31,5 @@ g) Invalidez relativa.
 7 - Nas situações previstas pelas alíneas f) e g) do n.º 1, a suspensão depende de requerimento do aderente e, nestes casos, produz efeitos no mês seguinte ao da sua apresentação.
 
 8 - A decisão de suspensão da obrigação contributiva ao regime público de capitalização não está sujeita a audiência prévia dos interessados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2018 - Diário da República n.º 199/2018, Série I de 2018-10-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2018-116696175), em vigor a partir de 2018-11-01
