@@ -14,9 +14,13 @@ d) Ano de exercício a que respeita a prestação de contas.
 
 3 - A BDCA deve estar organizada de forma a permitir o registo e a publicação automáticas da prestação de contas, em termos a definir por portaria do membro do Governo responsável pela área da justiça.
 
-4 - Por cada registo de prestação de contas é disponibilizada uma certidão permanente gratuita, válida pelo período de três meses.
+4 - Da BDCA não pode constar o ficheiro SAF-T (PT) relativo à contabilidade nem outra informação que, nos termos da legislação especial, não respeite ao cumprimento da obrigação prevista na alínea c) do n.º 1 do artigo 2.º
 
-5 - A BDCA é de acesso público, designadamente através da emissão de certidões, nos termos, condições e custo a definir na portaria referida no n.º 3.
+5 - Por cada registo de prestação de contas é disponibilizada uma certidão permanente gratuita, válida pelo período de três meses.
+
+6 - A BDCA é de acesso público, designadamente através da emissão de certidões, nos termos, condições e custo a definir na portaria referida no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2018 - Diário da República n.º 210/2018, Série I de 2018-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2018-116826872), em vigor a partir de 2018-11-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 209/2012 - Diário da República n.º 182/2012, Série I de 2012-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/209-2012-176071), em vigor a partir de 2012-10-01
 
