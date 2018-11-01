@@ -48,3 +48,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-10-07 | Decreto-Lei n.º 126-B/2017 |
 | 2018-05-16 | Decreto-Lei n.º 33/2018 |
 | 2018-09-22 | Decreto-Lei n.º 73/2018 |
+| 2018-11-01 | Decreto-Lei n.º 77/2018 |
