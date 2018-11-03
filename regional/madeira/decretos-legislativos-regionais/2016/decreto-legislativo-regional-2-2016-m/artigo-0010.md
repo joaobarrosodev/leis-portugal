@@ -14,7 +14,7 @@ d) Um representante da Delegação da Madeira da União dos Sindicatos Independe
 
 e) Um representante da Associação Comercial e Industrial do Funchal (ACIF);
 
-f) Um representante da Associação de Comércio e Serviços (ACS);
+f) Um representante da Associação de Agricultores da Madeira;
 
 g) Um representante de Associação de Indústria - Associação da Construção da Região Autónoma da Madeira (ASSICOM);
 
@@ -25,3 +25,5 @@ g) Um representante de Associação de Indústria - Associação da Construção
 5 - Em matéria de concertação social, não carecem de aprovação pelo plenário as deliberações tomadas pela respetiva comissão especializada.
 
 6 - Compete à Comissão Permanente de Concertação Social aprovar o seu regulamento específico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 20/2018/M - Diário da República n.º 211/2018, Série I de 2018-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/20-2018-116852292), em vigor a partir de 2018-11-03
