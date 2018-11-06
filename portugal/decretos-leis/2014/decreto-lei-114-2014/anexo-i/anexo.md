@@ -14,6 +14,8 @@ e) Valor da componente variável resultante da sua aplicação aos consumos real
 
 f) Preços aplicados a eventuais serviços auxiliares do serviço de abastecimento que tenham sido prestados.
 
+g) Informação simplificada sobre os resultados da última verificação da qualidade da água para consumo humano, obtidos na implementação do programa de controlo da qualidade da água (PCQA).
+
 2 - Serviço de saneamento de águas residuais urbanas:
 
 a) Valor unitário da componente fixa do preço do serviço de saneamento e valor resultante da sua aplicação ao período de prestação do serviço identificado que está a ser objeto de faturação;
@@ -26,7 +28,9 @@ d) Valor(es) unitário(s) da componente variável do preço do serviço de sanea
 
 e) Valor da componente variável do serviço de saneamento, discriminando eventuais acertos face a volumes ou valores já faturados;
 
-f) Tarifas aplicadas a eventuais serviços auxiliares do serviço de saneamento que tenham sido prestados.
+f) Tarifas aplicadas a eventuais serviços auxiliares do serviço de saneamento que tenham sido prestados;
+
+g) Informação simplificada sobre os resultados obtidos no saneamento de águas residuais urbanas.
 
 3 - Serviço de gestão de resíduos urbanos:
 
@@ -36,6 +40,10 @@ b) Indicação do método de aplicação da componente variável do preço do se
 
 c) Quantidade de resíduos urbanos recolhidos, repartida por escalões de consumo, quando aplicável;
 
-d) Valor da componente variável do serviço de gestão de resíduos, discriminando eventuais acertos face a quantidades ou valores já faturados;
+d) Informação simplificada, com periodicidade anual, sobre a distribuição do encaminhamento de resíduos urbanos para as diferentes operações de gestão;
 
-e) Tarifas aplicadas a eventuais serviços auxiliares do serviço de gestão de resíduos que tenham sido prestados.
+e) Valor da componente variável do serviço de gestão de resíduos, discriminando eventuais acertos face a quantidades ou valores já faturados;
+
+f) Tarifas aplicadas a eventuais serviços auxiliares do serviço de gestão de resíduos que tenham sido prestados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2018 - Diário da República n.º 152/2018, Série I de 2018-08-08](https://diariodarepublica.pt/dr/detalhe/lei/41-2018-115940706), em vigor a partir de 2018-11-06
