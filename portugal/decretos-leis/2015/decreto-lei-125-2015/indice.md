@@ -38,6 +38,8 @@
 
 [Artigo 18.º — Entrada em vigor](artigo-0018.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 13.º)](anexo/anexo.md)
 
 ### Capítulo I — Do âmbito
