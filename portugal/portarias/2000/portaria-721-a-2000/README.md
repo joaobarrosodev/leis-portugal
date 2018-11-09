@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2000-09-05 | Portaria n.º 721-A/2000 |
+| 2018-11-09 | Portaria n.º 170/2009 e mais 2 atos |
