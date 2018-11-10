@@ -2,7 +2,9 @@
 
 1. As pessoas que solicitarem tratamento confidencial das informações por elas apresentadas nos termos do presente regulamento devem apresentar uma prova verificável de que a divulgação dessas informações pode prejudicar os seus interesses comerciais ou a protecção da privacidade e da integridade da pessoa.
 
-2. Em geral, considera-se que a divulgação das informações a seguir indicadas prejudica a protecção dos interesses comerciais ou da privacidade e da integridade dos interessados:
+2.
+
+Em geral, considera-se que a divulgação das informações a seguir indicadas prejudica a protecção dos interesses comerciais ou da privacidade e da integridade dos interessados:
 
 a) Método de fabrico;
 
@@ -18,4 +20,4 @@ f) Informações relativas à composição completa de um produto fitofarmacêut
 
 g) Nomes e endereços das pessoas que participam nos testes em animais vertebrados.
 
-3. O presente artigo não prejudica a aplicação da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^4^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#E0004)).
+3. O presente artigo não prejudica a aplicação da Directiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2003, relativa ao acesso do público às informações sobre ambiente ([^4^](http://publications.europa.eu/resource/cellar/3079c46d-e072-11e8-b690-01aa75ed71a1.0019.03/DOC_1#E0004)).

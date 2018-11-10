@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-07-01 | REGULAMENTO (UE) N. o 518/2013 |
 | 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
 | 2017-08-28 | REGULAMENTO (UE) 2017/1432 |
+| 2018-11-10 | REGULAMENTO (UE) 2018/605 DA COMISSÃO de 19 de abril de 2018 |

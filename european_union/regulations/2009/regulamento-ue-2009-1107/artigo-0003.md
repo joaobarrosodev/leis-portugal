@@ -32,13 +32,13 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 15. «Microrganismos», qualquer entidade microbiológica, incluindo fungos inferiores e vírus, celular ou não celular, dotada de capacidade de replicação ou de transferência de material genético;
 
-16. «Organismos geneticamente modificados», os organismos cujo material genético foi modificado, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^2^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#E0002));
+16. «Organismos geneticamente modificados», os organismos cujo material genético foi modificado, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^2^](http://publications.europa.eu/resource/cellar/3079c46d-e072-11e8-b690-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 17. «Zona», um grupo de Estados-Membros, tal como definido no anexo I;
 
 18. «Boas práticas fitossanitárias», práticas mediante as quais os tratamentos que envolvem a aplicação de produtos fitofarmacêuticos a determinados vegetais ou produtos vegetais, em conformidade com as condições das suas utilizações autorizadas, são seleccionados, doseados e distribuídos no tempo para assegurar uma eficácia aceitável com a quantidade mínima necessária, tendo devidamente em conta as condições locais e as possibilidades de controlo biológico e das culturas;
 
-19. «Boas práticas de laboratório», as práticas definidas no ponto 2.1 do anexo I da Directiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas ([^3^](http://publications.europa.eu/resource/cellar/f4ec0590-be57-450b-b25c-0d83b46bf112.0015.02/DOC_1#E0003));
+19. «Boas práticas de laboratório», as práticas definidas no ponto 2.1 do anexo I da Directiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas ([^3^](http://publications.europa.eu/resource/cellar/3079c46d-e072-11e8-b690-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 20. «Boas práticas experimentais», as práticas que respeitam as orientações 181 e 152 da Organização Europeia para a Protecção das Plantas (OEPP);
 
