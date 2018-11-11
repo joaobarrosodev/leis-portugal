@@ -40,4 +40,6 @@ g) Se o termo do contrato de locação financeira ou de aluguer for posterior à
 
 13 - Não são elegíveis as despesas pagas no âmbito de contratos efetuados através de intermediários ou consultores, em que o montante a pagar é expresso em percentagem do montante cofinanciado ou das despesas elegíveis da operação.
 
-14 - Não são elegíveis os pagamentos em numerário, exceto, no âmbito dos fundos da política de coesão, nas situações em que se revele ser este o meio de pagamento mais frequente, em função da natureza das despesas, e desde que num quantitativo unitário inferior a 250 euros.
+14 - Sem prejuízo da regulamentação europeia aplicável, não são elegíveis os pagamentos em numerário, exceto nas situações em que se revele ser este o meio de pagamento mais frequente, em função da natureza das despesas, e desde que num quantitativo unitário inferior a 250 euros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 88/2018 - Diário da República n.º 213/2018, Série I de 2018-11-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2018-116895169), em vigor a partir de 2018-11-11, produz efeitos a partir de 2017-06-17
