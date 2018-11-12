@@ -1,0 +1,3 @@
+###### Artigo 147.º — Reclamação para o Banco de Portugal
+
+Sem prejuízo do acesso aos meios judiciais competentes, os utilizadores de serviços de pagamento, ou as suas associações representativas, bem como os demais interessados, podem apresentar, diretamente ao Banco de Portugal, reclamações fundadas no incumprimento do disposto no Regulamento (CE) n.º 924/2009, do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, no Regulamento (UE) n.º 260/2012, do Parlamento Europeu e do Conselho, de 14 de março de 2012, e no Regulamento (UE) n.º 2015/751, do Parlamento Europeu e do Conselho, de 29 de abril de 2015, nos termos previstos no artigo 143.º do presente Regime Jurídico.
