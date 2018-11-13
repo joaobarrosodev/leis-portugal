@@ -15,3 +15,5 @@ b) Decorrido um certo prazo; ou
 c) Na data em que o ordenante colocar fundos à disposição do respectivo prestador de serviços de pagamento.
 
 5 - Se a data acordada nos termos do número anterior não for um dia útil para o prestador do serviço de pagamento, considera-se que a ordem de pagamento foi recebida no dia útil seguinte.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

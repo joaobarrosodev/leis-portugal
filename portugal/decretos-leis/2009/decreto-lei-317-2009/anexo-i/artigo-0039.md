@@ -23,3 +23,5 @@ i) Aja ou possa agir na qualidade de prestador de serviços de pagamento tanto p
 ii) Licencie outros prestadores de serviços de pagamento a participar no sistema, não tendo estes últimos direito a negociar comissões entre si relativamente ao sistema de pagamento, embora possam estabelecer os respectivos preços relativamente a ordenantes e beneficiários.
 
 4 - Compete ao Banco de Portugal, ao abrigo das atribuições que lhe são conferidas pela sua Lei Orgânica, velar pela aplicação do disposto no presente artigo, sem prejuízo das competências da Autoridade da Concorrência.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

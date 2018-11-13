@@ -5,3 +5,5 @@
 2 - A presente subsecção é ainda aplicável às operações de pagamento realizadas nas moedas dos Estados membros não pertencentes à zona euro, salvo acordo em contrário entre o utilizador e o respectivo prestador de serviços de pagamento, sendo que as partes não podem, no entanto, afastar a aplicação do disposto no artigo 84.º
 
 3 - Quando o utilizador e o respectivo prestador de serviços de pagamento acordem num prazo mais longo do que os fixados no artigo 80.º para as operações de pagamento intracomunitárias, esse prazo não pode ser superior a quatro dias úteis a contar do momento da recepção nos termos do artigo 75.º
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

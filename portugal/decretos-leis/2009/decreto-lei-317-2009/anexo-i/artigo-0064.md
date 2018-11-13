@@ -14,4 +14,6 @@ e) Em derrogação do disposto nos artigos 80.º e 81.º, se apliquem outros pra
 
 2 - Os artigos 71.º e 72.º são igualmente aplicáveis à moeda eletrónica na aceção da alínea d) do artigo 2.º, salvo se o prestador do serviço de pagamento do ordenante não tiver a possibilidade de bloquear o instrumento de pagamento que só permita armazenar fundos cujo montante nunca exceda (euro) 150.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

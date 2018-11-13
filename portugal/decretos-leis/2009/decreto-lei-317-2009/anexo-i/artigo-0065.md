@@ -11,3 +11,5 @@
 5 - O consentimento dado à execução de um conjunto de operações de pagamento pode igualmente ser retirado, daí resultando que qualquer operação de pagamento subsequente deva ser considerada não autorizada.
 
 6 - Os procedimentos de comunicação e de retirada do consentimento são acordados entre o ordenante e o prestador do serviço de pagamento.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

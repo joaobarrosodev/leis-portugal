@@ -16,4 +16,6 @@ e) A data-valor do débito ou a data de recepção da ordem de pagamento.
 
 3 - O contrato-quadro deve incluir uma cláusula estipulando que, por solicitação expressa do utilizador de serviços de pagamento, o prestador de serviços de pagamento fica obrigado a prestar gratuitamente as informações referidas no n.º 1, em suporte de papel, uma vez por mês.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

@@ -7,3 +7,5 @@
 3 - Se o contrato de serviço de pagamento de carácter isolado tiver sido celebrado, a pedido do utilizador do serviço de pagamento, através de um meio de comunicação à distância que não permita ao prestador do serviço de pagamento respeitar o disposto nos n.os 1 e 2, este último deve cumprir as obrigações aí estabelecidas imediatamente após a execução da operação de pagamento.
 
 4 - As obrigações estabelecidas nos n.os 1 e 2 podem ser cumpridas mediante a entrega de uma cópia do projecto de contrato de prestação de serviço de pagamento de carácter isolado ou do projecto de ordem de pagamento que inclua as informações e condições especificadas no artigo 48.º
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

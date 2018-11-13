@@ -15,3 +15,5 @@ e) A alínea j) do artigo 35.º e o artigo 41.º do Decreto-Lei n.º 95/2006, de
 f) O artigo 7.º do Decreto-Lei n.º 18/2007, de 22 de Janeiro;
 
 g) O Aviso do Banco de Portugal n.º 3/2001, de 7 de Março.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

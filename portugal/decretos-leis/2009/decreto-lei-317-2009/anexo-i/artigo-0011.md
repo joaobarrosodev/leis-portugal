@@ -30,4 +30,6 @@ l) (Revogada.)
 
 3 - Aplica-se o disposto nos n.os 2 a 4 do artigo 17.º do RGICSF, com as necessárias adaptações, relativamente às informações a apresentar pelas pessoas colectivas que sejam detentoras de participações qualificadas na instituição a constituir.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

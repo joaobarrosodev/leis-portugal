@@ -11,3 +11,5 @@ c) O montante de eventuais encargos da operação de pagamento que o ordenante d
 d) Se for caso disso, a taxa de câmbio aplicada à operação de pagamento pelo prestador de serviços de pagamento do ordenante, ou uma referência à mesma, se for diferente da taxa resultante da alínea d) do n.º 1 do artigo 48.º, bem como o montante da operação de pagamento após essa conversão monetária; e
 
 e) A data de recepção da ordem de pagamento.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

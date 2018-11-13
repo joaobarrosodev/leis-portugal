@@ -11,3 +11,5 @@ c) Todos os encargos a pagar pelo utilizador ao prestador do serviço de pagamen
 d) Se for caso disso, a taxa de câmbio efectiva ou a taxa de câmbio de referência a aplicar à operação de pagamento.
 
 2 - Se for caso disso, quaisquer outras informações e condições pertinentes especificadas no artigo 53.º devem ser disponibilizadas ao utilizador do serviço de pagamento de uma forma facilmente acessível.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

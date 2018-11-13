@@ -16,4 +16,6 @@ b) O montante da operação de pagamento exceder o montante que o ordenante pode
 
 6 - Pode ser acordado, no contrato quadro, entre o ordenante e o respectivo prestador de serviços de pagamento, que o ordenante não tenha direito a reembolso caso tenha comunicado directamente ao prestador do serviço de pagamento o seu consentimento à execução da operação de pagamento e, se for caso disso, que o referido prestador ou o beneficiário tenham prestado ou disponibilizado ao ordenante informações sobre a futura operação de pagamento, pela forma acordada, pelo menos, quatro semanas antes da data de execução.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

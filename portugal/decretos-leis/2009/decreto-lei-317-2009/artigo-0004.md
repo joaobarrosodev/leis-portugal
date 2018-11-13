@@ -11,3 +11,5 @@ Sociedades relevantes para sistemas de pagamentos
 2 - As entidades que exerçam qualquer actividade no âmbito dos sistemas de pagamentos devem comunicar esse facto ao Banco de Portugal e prestar-lhe todas as informações que ele lhes solicitar.
 
 3 - Para os efeitos do n.º 1, considera-se especialmente relevante para os sistemas de pagamentos, nomeadamente, a actividade de gestão de uma rede electrónica através da qual se efectuem pagamentos.»
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

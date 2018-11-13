@@ -10,4 +10,6 @@
 
 5 - Não obstante o disposto nos números anteriores e nos artigos 33.º-B e 33.º-C, o Banco de Portugal pode adotar os procedimentos previstos no artigo 6.º, a fim de assegurar que as instituições de moeda eletrónica afetam à exploração da sua atividade de emissão de moeda eletrónica e de prestação de serviços de pagamento um nível suficiente de fundos próprios, designadamente quando as atividades referidas no n.º 2 do artigo 8.º-A prejudiquem ou possam prejudicar a solidez financeira das instituições.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08

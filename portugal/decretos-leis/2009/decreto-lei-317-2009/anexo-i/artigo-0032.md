@@ -22,4 +22,6 @@ b) Assegurando que os fundos sejam cobertos por uma apólice de seguro ou outra 
 
 6 - O Banco de Portugal define, por aviso, as demais regras técnicas e procedimentos necessários à aplicação do presente artigo, designadamente o que se entende por activos seguros, líquidos e de baixo risco, para efeitos do disposto na subalínea ii) da alínea a) do n.º 2, bem como as condições essenciais da apólice de seguro ou da garantia equivalente e os termos e procedimentos do respectivo accionamento, para efeitos do disposto na alínea b) do n.º 2.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534)

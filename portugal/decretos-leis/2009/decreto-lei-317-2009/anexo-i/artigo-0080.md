@@ -9,3 +9,5 @@
 4 - O prestador de serviços de pagamento do beneficiário deve estabelecer a data-valor e disponibilizar o montante da operação de pagamento na conta de pagamento do beneficiário após receber os fundos nos termos do artigo 84.º
 
 5 - O prestador de serviços de pagamento do beneficiário deve transmitir as ordens de pagamento emitidas pelo beneficiário ou através deste ao prestador de serviços de pagamento do ordenante dentro dos prazos acordados entre o beneficiário e o respectivo prestador de serviços de pagamento, por forma a permitir a liquidação, em relação aos débitos directos, na data de execução acordada.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

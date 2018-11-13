@@ -4,4 +4,6 @@
 
 2 - Nas situações abrangidas pelo Decreto-Lei n.º 95/2006, de 29 de maio, alterado pelo Decreto-Lei n.º 317/2009, de 30 de outubro, e pelas Leis n.os 40/2011, de 24 de outubro, e 14/2012, de 26 de março, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, transpondo para a ordem jurídica nacional a Diretiva n.º 2002/65/CE, do Parlamento Europeu e do Conselho, de 23 de setembro, relativa à comercialização à distância de serviços financeiros prestados a consumidores, os artigos 42.º, 47.º, 48.º, 52.º e 53.º do presente regime jurídico prevalecem sobre o disposto no artigo 9.º, no n.º 1 do artigo 11.º, no artigo 13.º, no artigo 14.º, com exceção das alíneas c) a h), no artigo 15.º, com exceção das alíneas a), b) e c) do n.º 1 e do n.º 2, e ainda no artigo 16.º, com exceção da alínea a) do referido decreto-lei.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

@@ -26,4 +26,6 @@ e) Atividades profissionais diversas da emissão de moeda eletrónica, em confor
 
 8 - As instituições de moeda eletrónica que exerçam simultaneamente as atividades a que se refere a alínea e) do n.º 2 ficam sujeitas às disposições do Código da Insolvência e Recuperação de Empresas, com as especialidades constantes dos n.os 9, 10 e 11 do artigo anterior, aplicáveis, sempre que necessário, com as devidas adaptações.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08

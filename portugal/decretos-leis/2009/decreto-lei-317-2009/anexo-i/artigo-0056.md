@@ -12,4 +12,6 @@
 
 6 - Os encargos regularmente facturados pela prestação de serviços de pagamento são apenas devidos pelo utilizador de serviços de pagamento na parte proporcional ao período decorrido até à data de resolução do contrato, sendo que, se tais encargos forem pagos antecipadamente, devem ser restituídos na parte proporcional ao período ainda não decorrido.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

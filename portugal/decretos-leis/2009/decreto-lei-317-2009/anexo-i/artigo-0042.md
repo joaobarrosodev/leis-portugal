@@ -7,3 +7,5 @@ a) Ser transmitidas em língua portuguesa, excepto quando seja acordada entre as
 b) Ser enunciadas em termos facilmente compreensíveis e de forma clara e inteligível; e
 
 c) Permitir a leitura fácil por um leitor de acuidade visual média, nos casos em que sejam prestadas através de suporte de papel ou de outro suporte duradouro.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

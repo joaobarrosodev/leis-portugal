@@ -11,3 +11,5 @@
 a) O prestador do serviço de pagamento do ordenante deve assegurar que o beneficiário recebe o montante integral da operação de pagamento iniciada pelo ordenante;
 
 b) O prestador de serviços de pagamento do beneficiário deve assegurar que este recebe o montante integral da operação, nas operações iniciadas pelo beneficiário ou através dele.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13

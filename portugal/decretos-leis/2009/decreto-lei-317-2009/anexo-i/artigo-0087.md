@@ -16,4 +16,6 @@
 
 8 - Para além da responsabilidade prevista nos números anteriores, os prestadores de serviços de pagamento são responsáveis perante os utilizadores dos respectivos serviços de pagamento por quaisquer encargos cuja responsabilidade lhes caiba e por quaisquer juros a que estejam sujeitos os utilizadores do serviço de pagamento em consequência da não execução ou da execução incorrecta da operação de pagamento.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08

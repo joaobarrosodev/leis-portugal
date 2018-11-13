@@ -24,4 +24,6 @@ b) Se a instituição de moeda eletrónica exercer uma ou mais das atividades re
 
 7 - Não obstante o disposto nos n.os 3 a 6, o direito ao reembolso por parte das pessoas que, não sendo consumidores, aceitem moeda eletrónica em pagamentos fica sujeito à disciplina do contrato celebrado entre os emitentes de moeda eletrónica e as pessoas em causa.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08

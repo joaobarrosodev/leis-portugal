@@ -16,4 +16,6 @@ b) Pode divulgar ao público as razões que fundamentam a oposição, por sua in
 
 6 - Os artigos 105.º e 106.º do RGICSF são aplicáveis, com as necessárias adaptações, à inibição dos direitos de voto na instituição de moeda eletrónica participada ou em entidade que detenha, direta ou indiretamente, direitos de voto na instituição de moeda eletrónica participada e, ainda, à inibição dos direitos de voto exercidos pela instituição participada noutras instituições com as quais se encontre em relação de domínio, direto ou indireto.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Aditado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08

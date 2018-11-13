@@ -30,6 +30,8 @@
 
 ## Título I — Disposições gerais e introdutórias
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 [Artigo 1.º — Objecto](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Definições](anexo-i/artigo-0002.md)
@@ -44,9 +46,13 @@
 
 ## Título II — Prestadores de serviços de pagamento e emitentes de moeda eletrónica
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 ### Capítulo I — Acesso e condições gerais da actividade
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 [Artigo 7.º — Prestadores de serviços de pagamento Princípio da exclusividade](anexo-i/artigo-0007.md)
 
@@ -61,6 +67,8 @@
 [Artigo 9.º-A — Deveres de abstenção, registo e comunicação de operações com entidades sediadas em jurisdição offshore](anexo-i/artigo-0009-a.md)
 
 ### Capítulo II — Autorização e registo das instituições de pagamento e de moeda eletrónica
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
@@ -94,6 +102,8 @@
 
 ### Capítulo III — Direito de estabelecimento e liberdade de prestações de serviços das instituições de pagamento e das instituições de moeda eletrónica
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 23.º — Requisitos gerais](anexo-i/artigo-0023.md)
@@ -112,11 +122,17 @@
 
 ### Capítulo IV — Supervisão das instituições de pagamento e das instituições de moeda eletrónica
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 #### Secção I — Normas prudenciais
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 ##### Subsecção I — Instituições de pagamento
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
@@ -133,6 +149,8 @@
 [Artigo 33.º — Contabilidade e revisão legal das contas](anexo-i/artigo-0033.md)
 
 ##### Subsecção II — Instituições de moeda eletrónica
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
@@ -156,6 +174,8 @@
 
 #### Secção II — Supervisão do Banco de Portugal
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 [Artigo 34.º — Procedimentos de supervisão](anexo-i/artigo-0034.md)
 
 [Artigo 35.º — Instituições autorizadas noutros Estados membros](anexo-i/artigo-0035.md)
@@ -168,13 +188,21 @@
 
 ### Capítulo V — Disposição comum
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 [Artigo 39.º — Regras sobre acesso a sistemas de pagamento](anexo-i/artigo-0039.md)
 
 ## Título III — Prestação e utilização de serviços de pagamento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 ### Capítulo I — Transparência das condições e dos requisitos de informação aplicáveis aos serviços de pagamento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 #### Secção I — Regras gerais
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 [Artigo 40.º — Âmbito de aplicação](anexo-i/artigo-0040.md)
 
@@ -190,6 +218,8 @@
 
 #### Secção II — Operações de pagamento de carácter isolado
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 [Artigo 46.º — Âmbito de aplicação](anexo-i/artigo-0046.md)
 
 [Artigo 47.º — Informações gerais pré-contratuais relativas a operações de pagamento de carácter isolado](anexo-i/artigo-0047.md)
@@ -201,6 +231,8 @@
 [Artigo 50.º — Informações a prestar ao beneficiário após a execução da operação de pagamento](anexo-i/artigo-0050.md)
 
 #### Secção III — Contratos quadro
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 [Artigo 51.º — Âmbito de aplicação](anexo-i/artigo-0051.md)
 
@@ -222,13 +254,19 @@
 
 #### Secção IV — Disposições comuns
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 [Artigo 60.º — Moeda e conversão monetária](anexo-i/artigo-0060.md)
 
 [Artigo 61.º — Informações sobre encargos adicionais ou reduções](anexo-i/artigo-0061.md)
 
 ### Capítulo II — Direitos e obrigações relativamente à prestação e utilização de serviços de pagamento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 #### Secção I — Disposições comuns
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 [Artigo 62.º — Âmbito de aplicação](anexo-i/artigo-0062.md)
 
@@ -237,6 +275,8 @@
 [Artigo 64.º — Derrogação para instrumentos de pagamento e moeda eletrónica de baixo valor](anexo-i/artigo-0064.md)
 
 #### Secção II — Autorização de operações de pagamento
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 [Artigo 65.º — Consentimento e retirada do consentimento](anexo-i/artigo-0065.md)
 
@@ -260,7 +300,11 @@
 
 #### Secção III — Execução de operações de pagamento
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 ##### Subsecção I — Ordens de pagamento e montantes transferidos
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 [Artigo 75.º — Recepção de ordens de pagamento](anexo-i/artigo-0075.md)
 
@@ -271,6 +315,8 @@
 [Artigo 78.º — Montantes transferidos e recebidos](anexo-i/artigo-0078.md)
 
 ##### Subsecção II — Prazo de execução e data-valor
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 [Artigo 79.º — Âmbito de aplicação](anexo-i/artigo-0079.md)
 
@@ -286,6 +332,8 @@
 
 ##### Subsecção III — Responsabilidade
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 [Artigo 85.º — Identificadores únicos incorrectos](anexo-i/artigo-0085.md)
 
 [Artigo 86.º — Não execução ou execução deficiente de ordens de pagamento emitidas pelo ordenante](anexo-i/artigo-0086.md)
@@ -300,9 +348,13 @@
 
 #### Secção IV — Protecção de dados
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 [Artigo 91.º — Protecção de dados](anexo-i/artigo-0091.md)
 
 ## Título IV — Emissão e carácter reembolsável da moeda eletrónica
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 > Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
@@ -316,6 +368,8 @@
 
 ## Título V — Resolução extrajudicial de litígios e procedimento de reclamação
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
 [Artigo 92.º — Disponibilização de meios de resolução extrajudicial de litígios](anexo-i/artigo-0092.md)
@@ -323,6 +377,8 @@
 [Artigo 93.º — Reclamação para o Banco de Portugal](anexo-i/artigo-0093.md)
 
 ## Título VI — Regime contra-ordenacional
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 
@@ -339,6 +395,8 @@
 [Artigo 99.º — Regime aplicável](anexo-i/artigo-0099.md)
 
 ## Título VII — Disposições complementares, transitórias e finais
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-11-08
 

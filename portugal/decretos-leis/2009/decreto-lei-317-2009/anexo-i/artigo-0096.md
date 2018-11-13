@@ -18,4 +18,6 @@ a) No caso de decisões do Banco de Portugal que se tenham tornado já definitiv
 
 b) No caso de decisões do Banco de Portugal que tenham sido objecto de impugnação judicial, na página na Internet do Banco de Portugal, com menção expressa do carácter não definitivo da decisão condenatória por interposição de recurso da mesma.
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 91/2018 - Diário da República n.º 217/2018, Série I de 2018-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2018-116936932), em vigor a partir de 2018-11-13
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 242/2012 - Diário da República n.º 215/2012, Série I de 2012-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/242-2012-191534), em vigor a partir de 2012-12-08
