@@ -10,7 +10,7 @@ b) O Laboratório Nacional de Engenharia Civil, I.P., em coordenação com o Min
 
 c) O Instituto dos Mercados Públicos, do Imobiliário e da Construção, I.P.;
 
-d) O Instituto da Mobilidade e dos Transportes, I. P., em coordenação com o Ministro da Administração Interna, o Ministro do Ambiente e a Ministra do Mar, em razão das matérias relacionadas com as respetivas áreas;
+d) O Instituto da Mobilidade e dos Transportes, I. P., em coordenação com o Ministro da Administração Interna, o Ministro do Ambiente e da Transição Energética e a Ministra do Mar, em razão das matérias relacionadas com as respetivas áreas;
 
 e) A Unidade Nacional de Gestão do Mecanismo Financeiro do Espaço Económico Europeu.
 
@@ -20,8 +20,10 @@ e) A Unidade Nacional de Gestão do Mecanismo Financeiro do Espaço Económico E
 
 5 - Compete ao Ministro do Planeamento e das Infraestruturas a definição da estratégia, orientações, acompanhamento, avaliação e gestão global e operacional da execução dos programas financiados por fundos europeus, nomeadamente no âmbito da política de coesão da União Europeia, sem prejuízo do âmbito de competências do Ministro da Agricultura, Florestas e Desenvolvimento Rural e da Ministra do Mar.
 
-6 - O Ministro do Planeamento e das Infraestruturas exerce a tutela sobre as Comissões de Coordenação e Desenvolvimento Regional, em coordenação com o Ministro da Administração Interna, no que diz respeito à relação com as autarquias locais, e com o Ministro do Ambiente, no que diz respeito à definição de orientações estratégicas e à fixação de objetivos nas matérias de ambiente e ordenamento do território.
+6 - O Ministro do Planeamento e das Infraestruturas exerce a direção sobre as Comissões de Coordenação e Desenvolvimento Regional, em coordenação com o Ministro da Administração Interna, no que diz respeito à relação com as autarquias locais, e com o Ministro do Ambiente e da Transição Energética, no que diz respeito à definição de orientações estratégicas e à fixação de objetivos nas matérias de ambiente e ordenamento do território.
 
-7 - O Ministro do Planeamento e das Infraestruturas exerce ainda os poderes que lhe são conferidos pelo n.º 8 do artigo 14.º, pelo n.º 5 do artigo 25.º, pelo n.º 6 do artigo 27.º, e pelos n.os 6 e 8 do artigo 28.º
+7 - O Ministro do Planeamento e das Infraestruturas exerce ainda os poderes que lhe são conferidos pelo n.º 8 do artigo 14.º, pelo n.º 10 do artigo 18.º, pelo n.º 6 do artigo 27.º, e pelos n.os 6 e 8 do artigo 28.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 138/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2017-114177785), em vigor a partir de 2017-11-15

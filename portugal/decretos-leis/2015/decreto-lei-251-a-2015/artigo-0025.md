@@ -21,3 +21,5 @@ c) A Entidade Reguladora dos Serviços Energéticos.
 7 - Sem prejuízo dos poderes legalmente conferidos ao Conselho de Ministros e ao Ministro das Finanças, o Ministro da Economia exerce as competências que lhe são conferidas por lei sobre as entidades do setor empresarial do Estado, no domínio das matérias referidas no n.º 1.
 
 8 - O Ministro da Economia exerce ainda os poderes que lhe são conferidos pelo n.º 3 do artigo 12.º, pelo n.º 5 do artigo 13.º, pelo n.º 3 do artigo 17.º, pelo n.º 5 do artigo 21.º, pelos n.os 4 e 5 do artigo 22.º, e pelo n.º 15 do artigo 28.º
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14

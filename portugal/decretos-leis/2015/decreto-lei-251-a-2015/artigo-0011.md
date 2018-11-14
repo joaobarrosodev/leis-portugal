@@ -6,7 +6,7 @@
 
 a) Ministra da Presidência e da Modernização Administrativa;
 
-b) Ministro Adjunto;
+b) [Revogada];
 
 c) Secretário de Estado dos Assuntos Parlamentares;
 
@@ -14,7 +14,7 @@ d) Secretária de Estado Adjunta do Primeiro-Ministro;
 
 e) Secretário de Estado da Presidência do Conselho de Ministros;
 
-f) Secretária de Estado Adjunta e da Modernização Administrativa;
+f) Secretário de Estado Adjunto e da Modernização Administrativa;
 
 g) [Revogada];
 
@@ -30,6 +30,8 @@ h) Secretária de Estado para a Cidadania e a Igualdade.
 
 7 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes do Primeiro-Ministro, nos termos do respetivo diploma orgânico.
 
-8 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes do Ministro da Cultura e do Ministro do Planeamento e das Infraestruturas.
+8 - A Presidência do Conselho de Ministros assegura o apoio aos serviços dependentes da Ministra da Cultura e do Ministro do Planeamento e das Infraestruturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 138/2017 - Diário da República n.º 217/2017, Série I de 2017-11-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2017-114177785), em vigor a partir de 2017-11-15

@@ -42,7 +42,7 @@
 
 [Artigo 17.º — Justiça](artigo-0017.md)
 
-[Artigo 18.º — Adjunto](artigo-0018.md)
+[Artigo 18.º — Adjunto e da Economia](artigo-0018.md)
 
 [Artigo 19.º — Cultura](artigo-0019.md)
 
@@ -58,7 +58,7 @@
 
 [Artigo 25.º — Economia](artigo-0025.md)
 
-[Artigo 26.º — Ambiente](artigo-0026.md)
+[Artigo 26.º — Ambiente e Transição Energética](artigo-0026.md)
 
 [Artigo 27.º — Agricultura, Florestas e Desenvolvimento Rural](artigo-0027.md)
 
