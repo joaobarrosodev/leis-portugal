@@ -8,10 +8,12 @@ a) 60 % para a dimensão científica e pedagógica;
 
 b) 20 % para a dimensão participação nas atividades desenvolvidas no estabelecimento de educação, de ensino ou de instituição de educação especial ou no serviço técnico da Direção Regional de Educação;
 
-c) 20 % para a dimensão formação contínua e desenvolvimento profissional.
+c) 20 % para a dimensão formação contínua e desenvolvimento profissional, sendo que, caso se trate de docente com contrato a termo resolutivo que não tenha realizado formação, é atribuída a classificação mínima de 6,5 valores nesta dimensão;
 
 3 - Havendo observação de atividades educativas, aulas ou estratégias de intervenção, a avaliação externa representa 70 % da percentagem prevista na alínea a) do número anterior.
 
 4 - A secção de avaliação do desempenho docente do conselho pedagógico, do conselho escolar, do conselho técnico interno e da comissão de representação do pessoal docente atribui a classificação final, após analisar e harmonizar as propostas dos avaliadores, garantindo a aplicação das percentagens de diferenciação dos desempenhos previstas no artigo anterior.
 
 5 - A avaliação final é comunicada por escrito ao avaliado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 13/2018/M - Diário da República n.º 220/2018, Série I de 2018-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2018-116979747), em vigor a partir de 2018-11-16, produz efeitos a partir de 2018-01-01

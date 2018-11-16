@@ -4,9 +4,9 @@
 
 2 - A observação de atividades educativas ou aulas é obrigatória nos seguintes casos:
 
-a) Docentes em período probatório;
+a) (Revogado).
 
-b) Docentes integrados nos 2.º e 4.º escalões da carreira;
+b) (Revogado).
 
 c) Para atribuição da menção de Excelente, em qualquer escalão;
 
@@ -22,6 +22,8 @@ d) Docentes integrados na carreira que tenham obtido na última avaliação de d
 
 7 - Para o efeito previsto na alínea c) do n.º 2 do presente artigo, a observação de atividades educativas, aulas ou estratégias de intervenção deve ser requerida pelo avaliado ao diretor, presidente do conselho executivo, presidente da comissão provisória, presidente da comissão executiva instaladora, diretor técnico ou diretor do serviço técnico da Direção Regional de Educação até ao final do primeiro período do ano escolar anterior ao da sua realização ou até o início do ano escolar no caso do 5.º escalão.
 
-8 - Não há lugar à observação de atividades educativas, aulas e estratégias de intervenção dos docentes em regime de contrato, salvo quando se encontrarem em regime probatório ou na situação prevista na alínea b) do n.º 4 do artigo 23.º
+8 - Não há lugar à observação de atividades educativas, aulas e estratégias de intervenção dos docentes em regime de contrato, salvo na situação prevista na alínea b) do n.º 4 do artigo 23.º
 
 9 - Para efeitos do disposto no n.º 2, os procedimentos a adotar sempre que, por força do exercício de cargos ou funções não possa haver lugar à observação de atividades educativas, aulas ou estratégias de intervenção são os estabelecidos por portaria conjunta dos membros do Governo responsáveis pelas áreas da Administração Pública e educação, ouvidas as associações sindicais.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 13/2018/M - Diário da República n.º 220/2018, Série I de 2018-11-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/13-2018-116979747), em vigor a partir de 2018-11-16, produz efeitos a partir de 2018-01-01
