@@ -18,4 +18,6 @@ g) Manter actualizado o registo de assiduidade dos funcionários dos Serviços d
 
 h) Apoiar a actividade desenvolvida pelo Julgado de Paz.
 
-2 - A coordenação do Serviço de Apoio Administrativo é assegurada por quem para o efeito vier a ser designado pelo juiz de paz-coordenador.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 297/2018 - Diário da República n.º 221/2018, Série I de 2018-11-16](https://diariodarepublica.pt/dr/detalhe/portaria/297-2018-116997464), em vigor a partir de 2018-11-17
