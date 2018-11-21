@@ -1,0 +1,13 @@
+###### Artigo 11.º — Atribuições relativas à infraestrutura de comunicação
+
+1. A Agência desempenha todas as atribuições relativas às infraestruturas de comunicação dos sistemas que lhe são cometidas pelos atos jurídicos da União que regem os sistemas, com exceção dos sistemas que utilizam o EuroDomain na sua infraestrutura de comunicação. No caso dos sistemas que utilizam o EuroDomain, cabem à Comissão as atribuições de execução orçamental, de aquisição e renovação, e de questões contratuais. Nos termos dos atos jurídicos da União que regem os sistemas que utilizam o EuroDomain, as atribuições relativas à infraestrutura de comunicação, incluindo a gestão operacional e a segurança, são repartidas entre a Agência e a Comissão. A fim de assegurar a coerência no exercício das responsabilidades respetivas, a Agência e a Comissão devem celebrar acordos de trabalho operacionais, a consignar em memorando de entendimento.
+
+2. A infraestrutura de comunicação deve ser adequadamente gerida e controlada, a fim de a proteger das ameaças, e garantir a sua segurança e a dos sistemas, incluindo a segurança dos dados cujo intercâmbio se efetua através da infraestrutura de comunicação.
+
+3. A Agência deve adotar medidas adequadas, incluindo planos de segurança que, entre outras, impeçam a leitura, a cópia, a alteração ou a supressão de dados pessoais não autorizadas durante a sua transmissão ou o transporte de suportes de dados, em especial por meio de técnicas de cifragem adequadas. Devem estar cifradas todas as informações operacionais relacionadas com o sistema que circulem na infraestrutura de comunicação.
+
+4. As atribuições relativas ao fornecimento, instalação, manutenção e monitorização da infraestrutura de comunicação podem ser confiadas a entidades ou organismos externos de direito privado, em conformidade com o Regulamento (UE, Euratom) 2018/1046. Tais atribuições são exercidas sob a responsabilidade da Agência e sob a sua supervisão atenta.
+
+Ao desempenhar as atribuições a que se refere o primeiro parágrafo, todas as entidades ou organismos externos de direito privado, incluindo o fornecedor da rede, ficam vinculados às medidas de segurança referidas no n.º 3 e não têm acesso, de forma alguma, a qualquer dado operacional armazenado nos sistemas ou transferido através da infraestrutura de comunicação, nem aos intercâmbios SIS II relativos ao Sirene.
+
+5. A Agência mantém a competência para a gestão das chaves criptográficas, não podendo esta ser confiada a nenhuma entidade externa de direito privado. Tal não prejudica os contratos em vigor relativos às infraestruturas de comunicação do SIS II, do VIS e do Eurodac.

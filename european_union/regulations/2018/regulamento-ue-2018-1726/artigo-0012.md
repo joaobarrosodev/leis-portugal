@@ -1,0 +1,3 @@
+###### Artigo 12.º — Qualidade dos dados
+
+Sem prejuízo das responsabilidades dos Estados-Membros no que respeita aos dados introduzidos nos sistemas, a Agência deve trabalhar, com a estreita participação dos seus grupos consultivos e em colaboração com a Comissão, no sentido de estabelecer, para todos os sistemas, mecanismos automatizados de controlo da qualidade dos dados e indicadores comuns desta, e de criar um repositório central que contenha apenas dados anonimizados de relatórios e estatísticas, sujeitos a disposições específicas de atos jurídicos da União que regem o desenvolvimento, a criação, o funcionamento e a utilização dos sistemas.

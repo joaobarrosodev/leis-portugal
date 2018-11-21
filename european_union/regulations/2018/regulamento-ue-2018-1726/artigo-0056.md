@@ -1,0 +1,3 @@
+###### Artigo 56.º — Disposições transitórias relativas ao diretor-executivo
+
+O diretor-executivo da Agência europeia para a gestão operacional de sistemas informáticos de grande escala no espaço de liberdade, segurança e justiça, nomeado com base no artigo 18.º do Regulamento (UE) n.º 1077/2011, desempenha, durante o período remanescente do seu mandato, as funções de diretor-executivo da Agência, nos termos do artigo 24.º do presente regulamento. As outras condições do seu contrato permanecem inalteradas. Se uma decisão de prorrogação do mandato do diretor-executivo, em conformidade com o artigo 18.º, n.º 4, do Regulamento (UE) n.º 1077/2011, for adotada antes de 11 de dezembro de 2018, o mandato é prorrogado automaticamente até 31 de outubro de 2022.

@@ -1,0 +1,15 @@
+###### Artigo 44.º — Documento único de programação
+
+1. O diretor-executivo elabora, anualmente, um projeto de documento único de programação para o ano seguinte, em conformidade com o disposto no artigo 32.º do Regulamento Delegado (UE) n.º 1271/2013 e com a disposição aplicável das regras financeiras da Agência adotadas nos termos do artigo 49.º do presente regulamento, tendo em conta as orientações estabelecidas pela Comissão.
+
+O documento único de programação inclui um programa plurianual, um programa de trabalho anual, assim como o orçamento da Agência e informações sobre os seus recursos, tal como indicado em pormenor nas regras financeiras da Agência adotadas nos termos do artigo 49.º.
+
+2. O Conselho de Administração adota o projeto de documento único de programação, após consulta aos grupos consultivos, e transmite-o ao Parlamento Europeu, ao Conselho e à Comissão até 31 de janeiro, assim como qualquer versão atualizada desse documento.
+
+3. O Conselho de Administração adota anualmente, até 30 de novembro, por maioria de dois terços dos seus membros com direito de voto, em conformidade com o processo orçamental anual, o documento único de programação, tendo em conta o parecer da Comissão. O Conselho de Administração assegura que a versão definitiva do documento único de programação é transmitida ao Parlamento Europeu, ao Conselho e à Comissão, e publicada.
+
+4. O documento único de programação torna-se definitivo após a aprovação final do orçamento geral da União, devendo, se necessário, ser ajustado em conformidade. O documento único de programação é, subsequentemente, transmitido ao Parlamento Europeu, ao Conselho e à Comissão, e publicado.
+
+5. O programa de trabalho anual para o ano seguinte contém os objetivos pormenorizados e os resultados esperados, incluindo indicadores de desempenho. Inclui igualmente uma descrição das ações a financiar e uma indicação de recursos financeiros e humanos afetados a cada ação, em conformidade com os princípios da orçamentação e gestão por atividades. O programa de trabalho anual deve ser coerente com o programa de trabalho plurianual referido no n.º 6. Deve indicar claramente as funções que tenham sido acrescentadas, modificadas ou suprimidas em relação ao exercício financeiro anterior. O Conselho de Administração altera o programa de trabalho anual adotado sempre que seja cometida à Agência uma nova atribuição. As alterações substanciais do programa de trabalho anual devem ser adotadas segundo o procedimento aplicado ao programa de trabalho anual inicial. O Conselho de Administração pode delegar no diretor-executivo a competência para efetuar alterações não substanciais ao programa de trabalho anual.
+
+6. O programa de trabalho plurianual deve estabelecer a programação estratégica global, incluindo objetivos, resultados esperados e indicadores de desempenho. Deve estabelecer igualmente a programação dos recursos, incluindo o orçamento plurianual e o pessoal. A programação dos recursos deve ser atualizada anualmente. A programação estratégica deve ser atualizada sempre que necessário, particularmente em função do resultado da avaliação a que se refere o artigo 39.º.
