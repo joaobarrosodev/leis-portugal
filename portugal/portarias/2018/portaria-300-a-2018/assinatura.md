@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 20 de novembro de 2018. - O Ministro da Agricultura, Florestas e Desenvolvimento Rural, Luís Manuel Capoulas Santos, em 21 de novembro de 2018.
