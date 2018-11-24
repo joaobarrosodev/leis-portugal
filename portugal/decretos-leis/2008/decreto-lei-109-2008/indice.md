@@ -14,11 +14,23 @@
 
 ### Capítulo III — Coordenador e facilitador
 
-[Artigo 4.º — Nomeação](artigo-0004.md)
+[Artigo 4.º — Designação](artigo-0004.md)
+
+[Artigo 4.º-A — Procedimento especial de qualificação](artigo-0004-a.md)
 
 [Artigo 5.º — Independência](artigo-0005.md)
 
+[Artigo 5.º-A — Gestor responsável](artigo-0005-a.md)
+
+[Artigo 5.º-B — Processo especial](artigo-0005-b.md)
+
 [Artigo 6.º — Atribuição de faixas horárias](artigo-0006.md)
+
+[Artigo 6.º-A — Competências](artigo-0006-a.md)
+
+[Artigo 6.º-B — Receitas e despesas](artigo-0006-b.md)
+
+[Artigo 6.º-C — Acesso aos sistemas de informação e a ferramentas informáticas](artigo-0006-c.md)
 
 ### Capítulo IV — Comité Nacional de Coordenação
 
@@ -36,9 +48,21 @@
 
 [Artigo 11.º — Taxas](artigo-0011.md)
 
+[Artigo 11.º-A — Procedimento de fixação dos montantes da taxa](artigo-0011-a.md)
+
+[Artigo 11.º-B — Procedimentos](artigo-0011-b.md)
+
+[Artigo 11.º-C — Liquidação e cobrança da taxa](artigo-0011-c.md)
+
+[Artigo 11.º-D — Isenções](artigo-0011-d.md)
+
+[Artigo 11.º-E — Contagem de prazos](artigo-0011-e.md)
+
 [Artigo 12.º — Norma revogatória](artigo-0012.md)
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)
 
 ## Anexo — ESTATUTOS DO COMITÉ NACIONAL DE COORDENAÇÃO
 

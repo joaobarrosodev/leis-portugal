@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Atribuições
 
-1 - Compete ao CNC apresentar propostas e dar parecer junto da entidade coordenadora nacional, relativamente a:
+1 - Compete ao CNC apresentar propostas e dar parecer junto da entidade coordenadora, relativamente a:
 
 a) Parâmetros de coordenação;
 
@@ -10,12 +10,16 @@ c) Melhorias na utilização e capacidade do aeroporto coordenado;
 
 d) Orientações locais para atribuição de faixas horárias;
 
-e) Fiscalização da utilização das faixas horárias atribuídas, tendo em conta, nomeadamente, eventuais preocupações ambientais;
+e) Fixação da taxa de atribuição de faixas horárias;
 
-f) Melhoria das condições de tráfego existentes no aeroporto coordenado;
+f) Fiscalização da utilização das faixas horárias atribuídas, tendo em conta, nomeadamente, eventuais preocupações ambientais;
 
-g) Dificuldades enfrentadas pelos novos operadores;
+g) Melhoria das condições de tráfego existentes no aeroporto coordenado;
 
-h) Todas as questões relativas à capacidade do aeroporto coordenado.
+h) Dificuldades enfrentadas pelos novos operadores;
+
+i) Todas as questões relativas à capacidade do aeroporto coordenado.
 
 2 - Compete, ainda, ao CNC estabelecer formas de mediação entre todas as partes envolvidas, no que respeita a reclamações relativas à atribuição de faixas horárias.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24

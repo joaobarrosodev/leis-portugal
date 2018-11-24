@@ -1,9 +1,17 @@
 ###### Artigo 2.º — Definições e abreviaturas
 
-Sem prejuízo das definições constantes do Regulamento (CEE) n.º <a href="eurlex.asp?ano=1993&id=393R0095" title="Link para Regulamento da Comunidade Europeia">95/93</a>, do Conselho, de 18 de Janeiro, alterado pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R0793" title="Link para Regulamento da Comunidade Europeia">793/2004</a>, do Parlamento Europeu e do Conselho, de 21 de Abril, entendem-se, ainda, para efeitos do disposto no presente decreto-lei, por:
+Sem prejuízo das definições constantes do Regulamento (CEE) n.º 95/93, do Conselho, de 18 de janeiro de 1993, na sua redação atual, entende-se, ainda, para efeitos do disposto no presente decreto-lei, por:
 
-a)  «INAC, I. P.» o Instituto Nacional de Aviação Civil, I. P.;
+a) 'ANAC' Autoridade Nacional da Aviação Civil;
 
-b) «Período IATA de Inverno» o período de tempo decorrido entre o último domingo de Outubro e o último sábado de Março;
+b) 'Entidade coordenadora' a entidade à qual é atribuída a prestação do serviço público de coordenação da atribuição de faixas horárias nos aeroportos coordenados e à qual incumbe, após designação, a prestação de serviços de facilitação de horários nos aeroportos com horários facilitados;
 
-c) «Período IATA de Verão», período de tempo decorrido entre o último domingo de Março e o último sábado de Outubro.
+c) 'Gestor responsável' a entidade designada pela entidade coordenadora para exercer um conjunto de competências de gestão, incluindo a atribuição de faixas horárias;
+
+d) 'Operador aéreo' qualquer pessoa singular ou coletiva que opere ou pretenda operar uma ou mais aeronaves, num ou mais aeródromos;
+
+e) «Período IATA de Inverno» o período de tempo decorrido entre o último domingo de Outubro e o último sábado de Março;
+
+f) «Período IATA de Verão», período de tempo decorrido entre o último domingo de Março e o último sábado de Outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24

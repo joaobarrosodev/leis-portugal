@@ -12,4 +12,6 @@
 
 6 - Nas assembleias gerais destinadas a eleger os membros dos órgãos do CNC não é permitida a representação voluntária.
 
-7 - Têm assento na assembleia geral um representante da entidade coordenadora nacional e um representante do INAC, I. P., na qualidade de observadores, sem direito a voto.
+7 - Têm assento na assembleia geral um representante da entidade coordenadora, um representante da ANAC e um representante do Turismo de Portugal, I. P., na qualidade de observadores, sem direito a voto.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24
