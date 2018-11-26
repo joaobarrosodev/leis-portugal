@@ -18,9 +18,9 @@ g) Divisão dos Direitos Humanos, integrada na Direção de Serviços das Organi
 
 h) Divisão das Organizações políticas regionais e das questões transnacionais, integrada na Direção de Serviços das Organizações Políticas Internacionais;
 
-i) Divisão dos Assuntos do Mar, do Ambiente, da Energia, do Desenvolvimento Sustentável e das Organizações Económicas, Técnicas e Científicas, integrada na Direção de Serviços das Organizações Económicas Internacionais;
+i) Divisão dos Assuntos do Mar, do Ambiente, da Energia, e das Organizações Económicas, Técnicas e Científicas;
 
-j) Divisão dos Assuntos Multilaterais Económicos e Financeiros do Desenvolvimento, da Agricultura, da Saúde e do Trabalho, integrada na Direção de Serviços das Organizações Económicas Internacionais;
+j) Divisão dos Assuntos Multilaterais Económicos e Financeiros do Desenvolvimento, do Desenvolvimento Sustentável, das Migrações, da Agricultura, da Saúde e do Trabalho;
 
 k) Divisão dos Países Africanos de Língua Oficial Portuguesa e da África Austral, integrada na Direção de Serviços da África Subsariana;
 
@@ -35,3 +35,7 @@ o) Divisão da América Latina e Caraíbas, integrada na Direção de Serviços 
 p) Divisão de Relações Bilaterais com os países da Ásia e das Organizações Multilaterais Asiáticas, integrada na Direção de Serviços da Ásia e da Oceânia;
 
 q) Divisão da Comunidade dos Países de Língua Portuguesa.
+
+> Alterado pelo/a [Despacho n.º 10964/2018](https://diariodarepublica.pt/dr/detalhe/despacho/10964-2018-117105898), publicado em 2018-11-26.
+
+> Alterado pelo/a [Despacho n.º 10964/2018](https://diariodarepublica.pt/dr/detalhe/despacho/10964-2018-117105898), publicado em 2018-11-26.
