@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto e âmbito de aplicação
+
+O BCE exerce, pelo presente regulamento a faculdade conferida às autoridades competentes nos termos do artigo 178.º, n.º 2, alínea d), do Regulamento (UE) n.º 575/2013 relativamente ao limiar para a avaliação do caráter significativo das obrigações de crédito vencidas. O presente regulamento aplica-se exclusivamente às instituições de crédito classificadas como significativas em conformidade com o artigo 6.º, n.º 4, do Regulamento (UE) n.º 1024/2013 e com a parte IV e o artigo 147.º, n.º 1, do Regulamento (UE) n.º 468/2014 (BCE/2014/17), independentemente do método utilizado para cálculo dos montantes das respetivas posições ponderadas pelo risco.
