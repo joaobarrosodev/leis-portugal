@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-03-08 | Despacho n.º 3443/2012 |
+| 2018-11-26 | Despacho n.º 3019/2015 e mais 1 ato |

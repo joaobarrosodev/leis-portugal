@@ -34,9 +34,9 @@
 
 [Divisão das Organizações políticas regionais e das questões transnacionais](divisao-das-organizacoes-politicas-regionais-e-das-questoes.md)
 
-[Artigo 10.º — Divisão dos Assuntos do Mar, do Ambiente, da Energia, do Desenvolvimento Sustentável e das Organizações Económicas, Técnicas e Científicas](artigo-0010.md)
+[Artigo 10.º — Divisão dos Assuntos do Mar, do Ambiente, da Energia, e das Organizações Económicas, Técnicas e Científicas](artigo-0010.md)
 
-[Artigo 11.º — Divisão dos Assuntos Multilaterais Económicos e Financeiros do Desenvolvimento, da Agricultura, da Saúde e do Trabalho](artigo-0011.md)
+[Artigo 11.º — Divisão dos Assuntos Multilaterais Económicos e Financeiros do Desenvolvimento, do Desenvolvimento Sustentável, das Migrações, da Agricultura, da Saúde e do Trabalho.](artigo-0011.md)
 
 [Artigo 12.º](artigo-0012.md)
 
