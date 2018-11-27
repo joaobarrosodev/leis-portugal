@@ -10,7 +10,7 @@
 
 5 - O pagamento é proporcional à realização do investimento elegível, devendo o montante da última prestação representar, pelo menos, 20 % da despesa total elegível da operação.
 
-6 - Podem ser apresentados até quatro pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
+6 - Podem ser apresentados até cinco pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
 
 7 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias a contar da data de conclusão do investimento, sob pena do seu indeferimento.
 
@@ -20,4 +20,4 @@
 
 www.pdr-2020.pt.
 
-> Nota: [Artigo 2.º, Portaria n.º 157/2024/1 - Diário da República n.º 108/2024, Série I de 2024-06-05](https://diariodarepublica.pt/dr/detalhe/portaria/157-2024-867843038) As alterações introduzidas no presente artigo aplicam-se a todos os pedidos de pagamento relativos a candidaturas das operações 10.2.1.3 "Diversificação de atividades na exploração agrícola" e 10.2.1.6 "Renovação de Aldeias", submetidas desde 1 de janeiro de 2022, ainda que respeitantes a anúncios já encerrados.
+> Alterado pelo/a Artigo 16.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27

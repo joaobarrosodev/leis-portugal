@@ -1,6 +1,6 @@
 ###### Artigo 50.º — Obrigações dos beneficiários
 
-Os beneficiários dos apoios previstos na presente portaria devem cumprir, além das obrigações enunciadas no Decreto-Lei n.º 159/2014, de 27 de outubro, alterado pelo Decreto-Lei n.º 215/2015, de 6 de outubro, as seguintes obrigações:
+1 - Os beneficiários dos apoios previstos na presente portaria devem cumprir, além das obrigações enunciadas no Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual, as seguintes obrigações:
 
 a) Executar a operação nos termos e condições aprovados;
 
@@ -27,3 +27,9 @@ k) Manter o registo da exploração no SIP até à data da conclusão da operaç
 l) Adquirir capacidade profissional adequada à atividade a desenvolver, quando não a possua à data de apresentação da candidatura, no prazo máximo de 24 meses a contar da data de aceitação da concessão do apoio ou até à data de submissão do último pedido de pagamento se essa ocorrer num prazo inferior, no caso do apoio «Diversificação de atividades na exploração agrícola»;
 
 m) Manter os postos de trabalho criados até ao termo do período de cinco anos contados a partir da data de aceitação da concessão do apoio, ou até à data da conclusão da operação, se esta ultrapassar os cinco anos, caso tenham beneficiado do disposto na alínea b) do n.º 1 dos artigos 18.º e 25.º ou da majoração prevista no anexo VIII da presente portaria.
+
+n) Comprovar o início da execução física da operação no prazo definido para o efeito, através da apresentação, no mesmo prazo, de pedido de pagamento, não incluindo o pedido de pagamento a título de adiantamento.
+
+2 - Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação do prazo estabelecido na alínea n) do número anterior.
+
+> Alterado pelo/a Artigo 16.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
