@@ -10,7 +10,7 @@
 
 5 - O pagamento é proporcional à realização do investimento elegível, devendo o montante da última prestação representar, pelo menos, 10 % da despesa total elegível da operação.
 
-6 - Podem ser apresentados até três pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
+6 - Podem ser apresentados até quatro pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
 
 7 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias a contar da data de conclusão do investimento, sob pena do seu indeferimento.
 
@@ -23,5 +23,7 @@
 10 - O disposto nos n.os 2, 3, 5 e 6 não é aplicável aos projetos com custos definidos exclusivamente através de tabelas normalizadas de custos unitários, podendo, nesse caso, ser apresentados até dois pedidos de pagamento por operação.
 
 11 - O disposto nos n.os 2 e 3 não é aplicável aos projetos ou parte de projetos com despesas definidas através de tabelas normalizadas de custos unitários.
+
+> Alterado pelo/a Artigo 10.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 89/2018 - Diário da República n.º 63/2018, Série I de 2018-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/89-2018-114944613), em vigor a partir de 2018-04-30
