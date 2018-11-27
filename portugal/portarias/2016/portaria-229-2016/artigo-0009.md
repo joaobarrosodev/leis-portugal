@@ -26,8 +26,14 @@ k) Proceder, caso não esteja instalado, à instalação de contadores de mediç
 
 l) Adotar comportamentos que respeitem os princípios da transparência, da concorrência e da boa gestão dos dinheiros públicos, de modo a prevenir situações suscetíveis de configurar conflito de interesses, designadamente nas relações estabelecidas entre os beneficiários e os seus fornecedores ou prestadores de serviços.
 
+m) Comprovar o início da execução da operação no prazo definido para o efeito, através da apresentação, no mesmo prazo, de pedido de pagamento, não incluindo o pedido de pagamento a título de adiantamento.
+
 2 - No caso de operações previstas na alínea a) do n.º 5 do artigo 6.º, os beneficiários devem ainda atingir, após a conclusão física da operação, uma redução efetiva do consumo de água mínima de 50 % relativamente à poupança potencial de água referida na mesma alínea, a verificar no prazo de cinco anos.
 
 3 - Quando a candidatura respeite apenas a estudos a que se refere o n.º 2 do artigo 6.º, os beneficiários devem cumprir as obrigações previstas nas alíneas a), c) a g) e i).
+
+4 - Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação do prazo estabelecido na alínea m) do n.º 1.
+
+> Alterado pelo/a Artigo 18.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 25.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
