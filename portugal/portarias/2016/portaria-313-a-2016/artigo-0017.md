@@ -10,7 +10,7 @@
 
 5 - O pagamento é proporcional à realização do investimento elegível, devendo o montante da última prestação representar, pelo menos, 20 % da despesa total elegível da operação.
 
-6 - Podem ser apresentados até seis pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
+6 - Podem ser apresentados até sete pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
 
 7 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias a contar da data de conclusão da operação, sob pena do seu indeferimento, devendo o beneficiário assegurar previamente a validação pela Autoridade de Gestão do relatório final do projeto de cooperação identificado na alínea l) do artigo 10.º, para as operações previstas nas alíneas c) e d) do artigo. 4.º
 
@@ -21,5 +21,7 @@
 10 - No caso das operações previstas nas alíneas a) e b) do artigo 4.º, só há lugar à apresentação de um único pedido de pagamento, por operação, devendo o beneficiário assegurar previamente a validação pela Autoridade de Gestão do relatório final de atividade de preparação identificado na alínea k) do artigo 10.º
 
 11 - O disposto nos n.os 2 e 3 não é aplicável às despesas gerais de encargos com instalações, nomeadamente despesas de funcionamento classificadas como custos indiretos, as quais decorrem das despesas com pessoal apresentadas no pedido de pagamento, bem como às deslocações, estadas e ajudas de custo na Europa e fora da Europa.
+
+> Alterado pelo/a Artigo 20.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 252/2017 - Diário da República n.º 151/2017, Série I de 2017-08-07](https://diariodarepublica.pt/dr/detalhe/portaria/252-2017-107963501), em vigor a partir de 2017-08-08
