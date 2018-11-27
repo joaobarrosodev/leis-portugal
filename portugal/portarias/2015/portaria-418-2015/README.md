@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2015-12-10 | Portaria n.º 418/2015 |
 | 2016-05-05 | Portaria n.º 124/2016 |
+| 2018-11-27 | Declaração de Retificação n.º 40/2018 e mais 1 ato |
