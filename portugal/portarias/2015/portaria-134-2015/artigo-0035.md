@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Apresentação dos pedidos de pagamento
 
-1 - A apresentação dos pedidos de pagamento do apoio ao investimento efetua-se através de submissão de formulário eletrónico disponível no portal do IFAP, I. P., em www.ifap.pt, considerando-se a data de submissão como a data de apresentação do pedido de pagamento.
+1 - Os beneficiários dos apoios previstos no presente capítulo, sem prejuízo das obrigações enunciadas no artigo 24.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual, são obrigados a:
 
 2 - O pedido de pagamento reporta-se às despesas efetivamente realizadas e pagas, devendo os respetivos comprovativos e demais documentos que o integram ser submetidos eletronicamente de acordo com os procedimentos aprovados pelo IFAP, I. P., e divulgados no respetivo portal, em www.ifap.pt.
 
@@ -16,7 +16,7 @@
 
 8 - Não se verificando a sua regularização, a reposição do valor adiantado deve ser efetuada no prazo de 30 dias úteis, vencendo-se juros de mora desde a data do pagamento.
 
-9 - Podem ser apresentados até três pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
+9 - Podem ser apresentados até quatro pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
 
 10 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias a contar da data de conclusão do investimento, sob pena do seu indeferimento.
 
@@ -27,6 +27,8 @@
 13 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt e no portal do PDR 2020, em www.pdr-2020.pt.
 
 14 - O disposto nos n.os 2, 3, 6, 7 e 8 não é aplicável aos projetos ou parte de projetos com custos definidos através de custos unitários.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 237-B/2018 - Diário da República n.º 165/2018, 1º Suplemento, Série I de 2018-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/237-b-2018-116236989), em vigor a partir de 2018-08-29
 
