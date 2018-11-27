@@ -12,4 +12,6 @@
 
 [Artigo 5.º — Norma revogatória](artigo-0005.md)
 
-[Anexo — Acetato de glatirâmero](anexo/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo — ANEXO I](anexo/anexo.md)
