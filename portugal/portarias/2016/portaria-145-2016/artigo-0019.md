@@ -6,7 +6,7 @@
 
 3 - Apenas são aceites os pedidos de pagamentos relativos a despesas pagas por transferência bancária, débito em conta ou cheque, comprovados por extrato bancário, nos termos previstos no termo de aceitação e nos números seguintes.
 
-4 - Podem ser apresentados até três pedidos de pagamento por ano e por cada candidatura aprovada.
+4 - Podem ser apresentados até quatro pedidos de pagamento por ano e por cada candidatura aprovada.
 
 5 - O último pedido de pagamento deve ser submetido no prazo máximo de 90 dias a contar da data de conclusão do plano de formação, sendo o respetivo pagamento efetuado após verificação pela autoridade de gestão do relatório final de execução.
 
@@ -15,3 +15,5 @@
 7 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt, e no portal do PDR 2020, em www.pdr-2020.pt.;
 
 8 - O disposto nos n.os 2 e 3 não é aplicável às despesas que assumam a modalidade de custos simplificados.
+
+> Alterado pelo/a Artigo 14.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27

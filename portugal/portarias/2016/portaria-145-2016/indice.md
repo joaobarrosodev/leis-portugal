@@ -58,6 +58,8 @@
 
 [Artigo 24.º — Entrada em vigor](artigo-0024.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Domínios temáticos das ações de formação específica](anexo-i/anexo.md)
 
 [Anexo II — Despesas elegíveis e não elegíveis](anexo-ii/anexo.md)
