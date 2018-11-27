@@ -10,7 +10,7 @@
 
 5 - O pagamento é proporcional à realização do investimento elegível, devendo o montante da última prestação representar, pelo menos, 20 % da despesa total elegível da operação.
 
-6 - Podem ser apresentados até quatro pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
+6 - Podem ser apresentados até cinco pedidos de pagamento por candidatura aprovada, não incluindo o pedido de pagamento a título de adiantamento.
 
 7 - O disposto nos n.os 2, 3, 5 e 6 não é aplicável aos projetos ou componentes dos projetos com custos simplificados, sendo neste caso apresentado um único pedido de pagamento após a execução da operação sujeita a custo simplificado.
 
@@ -21,3 +21,5 @@
 a) Ser detentor da respetiva licença de exploração industrial atualizada, tratando-se do exercício de atividades sujeitas a licenciamento industrial;
 
 b) Ser detentor de alvará de licença de utilização atualizado ou de licença sanitária, tratando-se de estabelecimentos comerciais.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
