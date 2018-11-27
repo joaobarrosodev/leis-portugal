@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Obrigações dos beneficiários
 
-Os beneficiários dos apoios previstos na presente portaria, além das obrigações enunciadas no artigo 24.º do Decreto-Lei n.º 159/2014, de 27 de outubro, são obrigados a:
+1 - Os beneficiários dos apoios previstos na presente portaria, além das obrigações enunciadas no artigo 24.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual, são obrigados a:
 
 a) Executar a operação nos termos e condições aprovados;
 
@@ -25,3 +25,9 @@ j) Manter o reconhecimento como entidade prestadora de serviços de aconselhamen
 k) Não locar ou alienar os equipamentos cofinanciados, durante o período de cinco anos a contar da data da aceitação da concessão do apoio, ou até ao termo da perenidade da operação, definida no termo de aceitação, sem prévia autorização da autoridade de gestão;
 
 l) Concluir a prestação de cada serviço de aconselhamento agrícola ou florestal no prazo de um ano após a celebração do respetivo contrato de aconselhamento.
+
+m) Comprovar o início da execução física da operação no prazo definido para o efeito, através da apresentação, no mesmo prazo, de pedido de pagamento, não incluindo o pedido de pagamento a título de adiantamento.
+
+2 - Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação do prazo estabelecido na alínea m) do número anterior.
+
+> Alterado pelo/a Artigo 21.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
