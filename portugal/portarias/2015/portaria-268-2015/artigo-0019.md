@@ -2,7 +2,7 @@
 
 1 - A apresentação dos pedidos de pagamento efetua-se através de submissão de formulário eletrónico disponível no portal do Portugal 2020, em www.portugal2020.pt, e no portal do IFAP, I. P., em www.ifap.pt, considerando-se a data de submissão como a data de apresentação do pedido de pagamento.
 
-2 - As entidades beneficiárias podem apresentar quatro pedidos de pagamento anuais, reportando-se às ações efetivamente realizadas, de acordo com o programa previamente aprovado.
+2 - As entidades beneficiárias podem apresentar cinco pedidos de pagamento anuais, reportando-se às ações efetivamente realizadas, de acordo com o programa previamente aprovado.
 
 3 - Pode ser apresentado um pedido de pagamento a título de adiantamento sobre o valor das ações do programa aprovado, no máximo até 20 % da despesa pública aprovada, mediante a constituição de garantia a favor do IFAP, I. P., correspondente a 100 % do montante do adiantamento.
 
@@ -11,6 +11,8 @@
 5 - Em casos excecionais e devidamente justificados, o IFAP, I. P. pode autorizar a prorrogação do prazo estabelecido no número anterior.
 
 6 - No ano do encerramento do PDR 2020, o último pedido de pagamento deve ser submetido até seis meses antes da respetiva data de encerramento, a qual é divulgada no portal do IFAP, I. P., em www.ifap.pt,e no portal do PDR 2020, em www.pdr-2020.pt..
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170/2016 - Diário da República n.º 114/2016, Série I de 2016-06-16](https://diariodarepublica.pt/dr/detalhe/portaria/170-2016-74711477), em vigor a partir de 2016-06-17
 

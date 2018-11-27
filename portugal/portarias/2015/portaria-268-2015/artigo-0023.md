@@ -10,4 +10,8 @@
 
 5 - À recuperação dos montantes indevidamente recebidos, designadamente por incumprimento dos critérios de elegibilidade ou de obrigações dos beneficiários, aplica-se o disposto nos artigos 7.º do Regulamento de Execução (UE) n.º 809/2014, da Comissão, de 17 de julho, 26.º do Decreto-Lei n.º 159/2014, de 27 de outubro, e 12.º do Decreto-Lei n.º 195/2012, de 13 de agosto, e na demais legislação aplicável.
 
+6 - A não comprovação do início da execução física da operação no prazo previsto na alínea n) do n.º 1 do artigo 10.º ou no n.º 2 do artigo 10.º, quando aplicável, constitui fundamento suscetível de determinar a revogação do apoio à operação.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
+
 > Alterado pelo/a Artigo 16.º do/a [Portaria n.º 46/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/46-2018-114682828), em vigor a partir de 2018-02-13
