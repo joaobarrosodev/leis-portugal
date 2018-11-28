@@ -12,6 +12,12 @@ c) Detenham autorização para a alteração do estabelecimento, nos casos aplic
 
 d) Comprovem a propriedade do terreno e ou das instalações ou o direito ao seu uso, nos casos aplicáveis;
 
-e) Demonstrem, mediante relatório de comercialização independente, a existência de boas perspetivas de mercado sustentáveis para o produto;
+e) Sendo empresas aquícolas em início de atividade e propondo-se realizar investimentos produtivos:
 
-f) Sendo empresas aquícolas em início de atividade, apresentem plano empresarial e, quando o investimento seja superior a (euro) 50 000, um estudo de viabilidade, incluindo uma avaliação ambiental da operação realizada por entidade habilitada para o efeito.
+i) Demonstrem, mediante relatório de comercialização independente, a existência de boas perspetivas de mercado sustentáveis para o produto;
+
+ii) Apresentem plano empresarial e, quando o investimento seja superior a (euro) 50 000, um estudo de viabilidade, incluindo uma avaliação ambiental da operação.
+
+f) [Revogado.]
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 305/2018 - Diário da República n.º 228/2018, Série I de 2018-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/305-2018-117128626), em vigor a partir de 2018-11-28, produz efeitos a partir de 2016-03-24
