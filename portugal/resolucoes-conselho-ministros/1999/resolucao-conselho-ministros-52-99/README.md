@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-06-11 | Resolução do Conselho de Ministros n.º 52/99 |
+| 2018-11-30 | Aviso n.º 17712/2018 |
