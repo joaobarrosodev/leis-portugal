@@ -8,7 +8,7 @@ b) Abertura ou encerramento da ZAB fora das datas legal ou contratualmente defin
 
 c) Incumprimento dos requisitos estabelecidos para a respectiva ZAB, quanto ao número de nadadores-salvadores;
 
-d) Abertura da ZAB sem que estejam efectuadas as vistorias nos termos legalmente estabelecidos;
+d) Abertura da ZAB sem que seja efetuada a verificação das condições estabelecidas na licença quanto à implantação do apoio de praia, apoio balnear ou equipamentos conexos;
 
 e) Não participação de acidentes nas ZAB à autoridade marítima, no prazo de vinte e quatro horas após a sua ocorrência;
 
@@ -27,6 +27,8 @@ l) Não delimitação dos corredores de navegação restrita, em particular os d
 m) Inobservância das determinações das entidades competentes quanto aos meios de informação ao público, em especial as especificações do Instituto de Socorros a Náufragos, adiante designado por ISN, no respeitante a meios e equipamentos afectos à segurança, vigilância, socorro, salvamento e assistência aos banhistas;
 
 n) Sinalização insuficiente das zonas de toldos e de chapéus-de-sol e demais áreas da ZAB, com ressalva daquelas referidas na alínea b) do n.º 2.
+
+o) Início da atividade da ZAB sem que estejam efetuadas as vistorias e verificações técnicas respeitantes à prestação de serviços de vigilância, segurança e assistência aos utilizadores da praia.
 
 2 - Constituem contra-ordenação punível com coima de (euro) 350 a (euro) 3500 os seguintes actos praticados pelos titulares de licenças ou concessões de ZAB, responsáveis pela assistência aos banhistas:
 
@@ -47,3 +49,5 @@ g) Não manter os materiais e equipamentos destinados à informação, vigilânc
 h) Não ter disponíveis os uniformes adequados para os nadadores-salvadores;
 
 i) Incumprimento das disposições estabelecidas pela autoridade marítima, designadamente as respeitantes às condições necessárias ao acto de licenciamento.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 97/2018 - Diário da República n.º 228/2018, Série I de 2018-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2018-117128623), em vigor a partir de 2018-12-02, produz efeitos a partir de 2019-01-01

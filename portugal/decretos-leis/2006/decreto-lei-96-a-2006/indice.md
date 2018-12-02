@@ -39,3 +39,5 @@
 [Artigo 14.º — Destino do produto das coimas](artigo-0014.md)
 
 [Artigo 15.º — Direito subsidiário](artigo-0015.md)
+
+[Assinatura](assinatura.md)
