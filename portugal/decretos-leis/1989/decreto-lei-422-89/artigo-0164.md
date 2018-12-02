@@ -1,8 +1,10 @@
 ###### Artigo 164.º — Competência
 
-1 - O membro do Governo responsável pela área da administração interna pode delegar, com faculdade de subdelegação, a competência que lhe é atribuída pelos artigos 159.º a 163.º, nomeadamente a aplicação de coimas e respectivas sanções acessórias.
+1 - O presidente da câmara municipal pode delegar, com faculdade de subdelegação, a competência que lhe é atribuída pelos artigos 159.º a 162.º
 
-2 - Compete às autoridades policiais autuantes a instrução dos processos contra-ordenacionais, sendo o Serviço de Inspecção de Jogos do Turismo de Portugal, I. P., o serviço técnico consultivo e pericial destas entidades.
+2 - Compete às entidades autuantes a instrução dos processos de contraordenação e aplicação de coimas e respetivas sanções acessórias, sendo o Serviço de Regulação e Inspeção de Jogos, o serviço técnico consultivo e pericial destas entidades.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 98/2018 - Diário da República n.º 228/2018, Série I de 2018-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2018-117128624), em vigor a partir de 2018-12-02, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 114/2011 - Diário da República n.º 230/2011, Série I de 2011-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2011-146221), em vigor a partir de 2011-12-01
 
