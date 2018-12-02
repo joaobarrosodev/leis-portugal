@@ -4,6 +4,8 @@
 
 2 - No caso em que a utilização se situe em mais do que uma área territorial, a competência para o licenciamento cabe à ARH onde se situar a maior área ocupada pela utilização ou, na impossibilidade de seguir este critério, é competente a entidade que tiver jurisdição na área onde se localiza a intervenção principal.
 
-3 - Em áreas da jurisdição das autoridades marítimas compete aos capitães dos portos licenciar os apoios de praia previstos no n.º 2 do artigo 63.º
+3 - Compete aos municípios territorialmente competentes licenciar os apoios de praia previstos nos n.os 1, 2 e 3 do artigo 63.º
 
 4 - Compete ao INAG definir e harmonizar os procedimentos necessários à atribuição dos títulos de utilização dos recursos hídricos.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 97/2018 - Diário da República n.º 228/2018, Série I de 2018-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2018-117128623), em vigor a partir de 2018-12-02, produz efeitos a partir de 2019-01-01
