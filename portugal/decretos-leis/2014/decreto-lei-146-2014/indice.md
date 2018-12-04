@@ -43,3 +43,5 @@
 [Artigo 20.º — Alteração ao Decreto-Lei n.º 44/2005, de 23 de fevereiro](artigo-0020.md)
 
 [Artigo 21.º — Entrada em vigor](artigo-0021.md)
+
+[Assinatura](assinatura.md)
