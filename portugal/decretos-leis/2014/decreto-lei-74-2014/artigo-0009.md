@@ -32,6 +32,8 @@ e) Serviços técnicos;
 
 f) Utilização do espaço.
 
-8 - A instalação referida no n.º 6 e o protocolo referido no número anterior são realizados ao abrigo do regime previsto nos artigos 124.º e seguintes da Lei n.º 75/2013, de 12 de setembro.
+8 - A instalação referida no n.º 6 e o protocolo referido no número anterior são realizados ao abrigo do regime previsto no presente decreto-lei.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 104/2018 - Diário da República n.º 230/2018, Série I de 2018-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2018-117142870), em vigor a partir de 2018-12-04, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2017 - Diário da República n.º 166/2017, Série I de 2017-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2017-108068704), em vigor a partir de 2017-08-30
