@@ -10,4 +10,8 @@
 
 5 - Nos municípios em que se justifique, os corpos de bombeiros voluntários ou mistos detidos pelas associações humanitárias de bombeiros podem dispor de equipas de intervenção permanente, cuja composição e funcionamento é definida por portaria do membro do Governo responsável pela área da administração interna.
 
-6 - O serviço operacional dos bombeiros voluntários, designadamente no que concerne ao número de horas de actividade, tipologia de serviço a prestar e obrigações no âmbito da formação que devem ser cumpridas para obtenção dos direitos, benefícios e regalias previstos no regime jurídico dos bombeiros portugueses, é aprovado por portaria do membro do Governo responsável pela área da administração interna, ouvido o Conselho Nacional de Bombeiros.
+6 - Os municípios em cuja área territorial atuem as equipas de intervenção permanente podem apoiar o funcionamento das mesmas, designadamente comparticipando nos custos com seguros de acidentes de trabalho dos elementos que integram as equipas de intervenção permanente e nos custos com a aquisição de equipamentos a elas afetos.
+
+7 - O serviço operacional dos bombeiros voluntários, designadamente no que concerne ao número de horas de actividade, tipologia de serviço a prestar e obrigações no âmbito da formação que devem ser cumpridas para obtenção dos direitos, benefícios e regalias previstos no regime jurídico dos bombeiros portugueses, é aprovado por portaria do membro do Governo responsável pela área da administração interna, ouvido o Conselho Nacional de Bombeiros.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 103/2018 - Diário da República n.º 230/2018, Série I de 2018-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2018-117142869), em vigor a partir de 2018-12-04, produz efeitos a partir de 2019-01-01
