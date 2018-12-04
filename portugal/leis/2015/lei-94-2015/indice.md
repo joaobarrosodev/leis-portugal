@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Financiamento estrutural](artigo-0006.md)
 
+[Artigo 6.º-A — Parecer prévio das entidades intermunicipais](artigo-0006-a.md)
+
 [Artigo 7.º — Outras fontes de financiamento](artigo-0007.md)
 
 [Artigo 8.º — Fundo de Proteção Social do Bombeiro](artigo-0008.md)
