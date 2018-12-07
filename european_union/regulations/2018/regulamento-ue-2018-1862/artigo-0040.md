@@ -1,0 +1,5 @@
+###### Artigo 40.º — Indicações relativas a pessoas procuradas desconhecidas para efeitos de identificação nos termos do direito nacional
+
+Os Estados-Membros podem introduzir no SIS indicações relativas a pessoas procuradas desconhecidas que contenham apenas dados dactiloscópicos. Esses dados dactiloscópicos são constituídos por conjuntos completos ou incompletos de impressões digitais ou palmares detetadas em locais de infrações terroristas ou de outros crimes graves objeto de investigação. Só são introduzidos no SIS caso seja possível apurar, com grau de probabilidade muito elevado, que pertencem a um autor da infração.
+
+Se a autoridade competente do Estado-Membro autor da indicação não puder determinar a identidade do suspeito a partir dos dados de qualquer outra base de dados nacional, internacional ou da União pertinente, os dados dactiloscópicos a que se refere o primeiro parágrafo só podem ser introduzidos nesta categoria de indicações com a menção «pessoa procurada desconhecida» para efeitos de identificação dessa pessoa.

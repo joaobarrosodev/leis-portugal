@@ -1,0 +1,19 @@
+###### Artigo 44.º. — Autoridades nacionais competentes com direito de acesso aos dados no SIS
+
+1. As autoridades nacionais competentes têm acesso aos dados introduzidos no SIS, bem como direito a consultá-los, diretamente ou através de uma cópia da base de dados do SIS, para efeitos de:
+
+a) Controlos de fronteira, em conformidade com o disposto no Regulamento (UE) 2016/399;
+
+b) Verificações policiais e aduaneiras efetuadas no interior do Estado-Membro em causa, e respetiva coordenação pelas autoridades designadas;
+
+c) Prevenção, deteção, investigação ou repressão de infrações terroristas ou outras infrações penais graves ou execução de sanções penais, no Estado-Membro em causa, desde que seja aplicável a Diretiva (UE) 2016/680;
+
+d) Análise das condições e tomada de decisões relativas à entrada e permanência de nacionais de países terceiros no território dos Estados-Membros, inclusive no que respeita aos títulos de residência e vistos de longa duração, e ao regresso de nacionais de países terceiros, bem como da realização de controlos de nacionais de países terceiros que tenham entrado ilegalmente ou estejam em situação irregular no território dos Estados-Membros;
+
+e) Controlos de segurança de nacionais de países terceiros que tenham requerido proteção internacional, desde que as autoridades que efetuam esses controlos não sejam «órgãos de decisão», tal como definidos no artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho [([^38])](http://publications.europa.eu/resource/cellar/75ca2f4f-f9ed-11e8-a96d-01aa75ed71a1.0019.03/DOC_1#ntr38-L_2018312PT.01005601-E0038), e, se aplicável, prestação de aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho [([^39])](http://publications.europa.eu/resource/cellar/75ca2f4f-f9ed-11e8-a96d-01aa75ed71a1.0019.03/DOC_1#ntr39-L_2018312PT.01005601-E0039).
+
+2. O direito de acesso aos dados no SIS, bem como o direito de os consultar diretamente, pode ser exercido pelas autoridades nacionais competentes responsáveis pela naturalização, nos termos previstos no direito nacional, para efeitos de análise de um pedido de naturalização.
+
+3. O direito de acesso aos dados introduzidos no SIS, bem como o direito de os consultar diretamente, pode ser igualmente exercido pelas autoridades judiciárias nacionais, nomeadamente as autoridades responsáveis pela instauração de ações penais e inquéritos judiciários antes de deduzida a acusação contra uma pessoa, no exercício das suas funções, nos termos do direito nacional, bem como pelas respetivas autoridades de coordenação.
+
+4. As autoridades competentes referidas no presente artigo são incluídas na lista referida no artigo 56.º, n.º 7.

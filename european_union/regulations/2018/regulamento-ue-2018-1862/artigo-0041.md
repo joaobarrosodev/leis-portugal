@@ -1,0 +1,3 @@
+###### Artigo 41.º — Execução das medidas a tomar com base numa indicação
+
+Em caso de resposta positiva que corresponda aos dados introduzidos nos termos do artigo 40.º, a identidade da pessoa é determinada em conformidade com o direito nacional e mediante verificação por parte de um perito de que os dados dactiloscópicos armazenados no SIS pertencem a essa pessoa. Os Estados-Membros de execução comunicam as informações sobre a identidade e o paradeiro da pessoa ao Estado-Membro autor da indicação através do intercâmbio de informações suplementares para facilitar a investigação atempada do caso.
