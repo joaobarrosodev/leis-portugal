@@ -16,4 +16,10 @@ f) Apoiar o Governo, sempre que para tal seja solicitada, na definição de estr
 
 g) Desenvolver as ações necessárias para cumprimento dos objetivos do FSSSE.
 
+h) Elaborar, conjuntamente com a ERSE, relatório anual sobre o impacto nas tarifas anuais de uso global do sistema aplicável aos clientes finais e comercializadores dos consumos de energia elétrica resultantes da afetação da contribuição extraordinária sobre o setor energético aos CIEG e, em concreto, ao SPRE.
+
 2 - As entidades gestoras podem encarregar algum ou alguns dos seus trabalhadores ou dirigentes do desempenho permanente de atividades que tenham a ver com a gestão ou o funcionamento do FSSSE.
+
+3 - Para efeitos do disposto na alínea h) do n.º 1, as entidades gestoras devem dar a conhecer à ERSE as previsões dos montantes referidos no artigo 3.º a alocar às tarifas de cada ano, caso aplicável, até 15 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 109-A/2018 - Diário da República n.º 236/2018, 1º Suplemento, Série I de 2018-12-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/109-a-2018-117327593), em vigor a partir de 2018-12-08

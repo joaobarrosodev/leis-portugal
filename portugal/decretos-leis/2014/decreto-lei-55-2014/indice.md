@@ -21,3 +21,5 @@
 [Artigo 9.º — Avaliação do Fundo para a Sustentabilidade Sistémica do Setor Energético](artigo-0009.md)
 
 [Artigo 10.º — Fiscalização](artigo-0010.md)
+
+[Assinatura](assinatura.md)
