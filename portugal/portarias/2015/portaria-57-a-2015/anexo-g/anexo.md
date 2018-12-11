@@ -10,7 +10,11 @@ a) No caso de Não PME, apresentem um rácio de autonomia financeira não inferi
 
 b) No caso de PME, apresentem um rácio de autonomia financeira não inferior a 0,15;
 
-c) No caso de entidades não empresariais do sistema de I&I, apresentem situação líquida positiva.
+c) No caso de entidades não empresariais do sistema de I&I:
+
+i) De natureza privada, apresentarem situação líquida positiva;
+
+ii) De natureza pública, demonstrarem ter capacidade de financiamento da operação.
 
 2 - O rácio de autonomia financeira referido no número anterior é calculado através da seguinte fórmula:
 
@@ -25,3 +29,5 @@ c) No caso de entidades não empresariais do sistema de I&I, apresentem situaç�
 (ver documento original)
 
 6 - Para efeitos da aferição do cumprimento do financiamento adequado com capitais próprios em sede de encerramento financeiro, as novas entradas de capital social, prestações suplementares e empréstimos de sócios e acionistas, podem ser substituídos pelo montante dos resultados líquidos gerados pela empresa e retidos durante o período de realização projeto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11

@@ -2,7 +2,7 @@
 
 1- Para além das obrigações previstas no artigo 12.º, são ainda exigíveis, para a tipologia de investimento a que respeita a presente secção as seguintes:
 
-a) Para os projetos com a majoração «demonstração e disseminação» prevista na alínea c) do n.º 1 do artigo 31.º:
+a) (Revogada).
 
 i) Permitir a divulgação, em plataforma de acesso livre, do âmbito do processo e resultados do projeto, sem prejuízo dos requisitos relativos à proteção de propriedade intelectual;
 
@@ -17,3 +17,5 @@ b) Proceder ao reembolso do incentivo reembolsável nos termos previstos no plan
 3- Apenas nos casos de inovação produtiva Não PME, constitui ainda obrigação dos beneficiários não deslocalizar, para fora da União Europeia, a atividade respeitante ao investimento produtivo apoiado, durante dez anos após o pagamento final ao beneficiário, conforme estabelecido no n.º 2 do artigo 71.º do Regulamento (UE) n.º 1303/2013, de 17 de dezembro.
 
 4- Os postos trabalho criados nos termos do previsto no n.º 6 do artigo 32.º devem manter-se por um período de cinco anos, ou três anos de caso de PME, a contar da data de contratação, não podendo ainda a empresa beneficiária, durante a vigência do contrato de concessão de incentivos, reduzir o número total de trabalhadores ao serviço da empresa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11

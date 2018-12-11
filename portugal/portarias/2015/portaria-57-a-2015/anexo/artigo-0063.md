@@ -4,7 +4,7 @@
 
 a) Projetos individuais, realizados por uma empresa;
 
-b) Projetos em copromoção, liderados por uma empresa, envolvendo a colaboração efetiva entre entidades do sistema de I&I no desenvolvimento de atividades de I&D, nomeadamente a colaboração entre empresas ou entre estas e entidades não empresariais do sistema de I&I.
+b) Projetos em copromoção, liderados por uma empresa, envolvendo a colaboração efetiva entre entidades do sistema de I&I no desenvolvimento de atividades de I&D, nomeadamente a colaboração entre empresas ou entre estas e entidades não empresariais do sistema de I&I, ou promovidos por instituições sem finalidades lucrativos com atividades de I&D participadas por empresas e instituições científicas e tecnológicas no capital associativo.
 
 2- Para a tipologia programas mobilizadores apenas é admitida a modalidade de candidatura em copromoção.
 
@@ -15,3 +15,5 @@ b) Projetos em copromoção, liderados por uma empresa, envolvendo a colaboraç�
 a) Projetos individuais sempre que realizados por uma PME, visando criar na empresa, de forma sustentada, competências internas de I&D e de gestão da inovação, através de unidades estruturadas com características de permanência e dedicadas exclusivamente a atividades de I&D e tendo por base um plano de atividades;
 
 b) Projetos em copromoção sempre que lideradas por uma PME, visando a constituição e dinamização de estruturas I&D de forma colaborativa, assentes no estabelecimento de parcerias estratégicas de médio e longo prazo entre diferentes atores do sistema de I&I, tendo como objetivos principais a cooperação na identificação de desafios e na definição de projetos, a partilha de recursos e infraestruturas e a mobilidade e/ou intercâmbio de recursos humanos qualificados entre empresas ou entre estas e organismos de I&D, com vista à transferência de tecnologia e partilha de conhecimento, e tendo por base planos de atividades partilhados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11

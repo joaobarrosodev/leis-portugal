@@ -6,7 +6,7 @@ a) Ter data de candidatura, ou pedido de auxílio nos termos do n.º 8 do presen
 
 b) Ser sustentado por uma análise estratégica da empresa que identifique as áreas de competitividade críticas para o negócio em que se insere, diagnostique a situação da empresa nestas áreas críticas e fundamente as opções de investimento consideradas na candidatura;
 
-c) Demonstrar a viabilidade económico-financeira e que se encontram asseguradas as fontes de financiamento, incluindo o financiamento por capitais próprios nos termos definidos no anexo C, sendo que o beneficiário deverá assegurar pelo menos 25% dos custos elegíveis com recursos próprios ou alheios, que não incluam qualquer financiamento estatal, conforme previsto no n.º 14 do artigo 14.º do Regulamento (UE) n.º 651/2014, de 16 de junho;
+c) Demonstrar a viabilidade económico-financeira, designadamente através da análise de risco da empresa e do projeto, e que se encontram asseguradas as fontes de financiamento, incluindo o financiamento por empréstimo bancário quando necessário, e por capitais próprios nos termos definidos no anexo C, sendo que o beneficiário deverá assegurar pelo menos 25 % dos custos elegíveis com recursos próprios ou alheios, que não incluam qualquer financiamento estatal, conforme previsto no n.º 14 do artigo 14.º do Regulamento (UE) n.º 651/2014, de 16 de junho;
 
 d) Demonstrar o efeito de incentivo, nos termos previstos no artigo seguinte;
 
@@ -69,6 +69,8 @@ a) Devem cumprir o disposto no artigo 6.º do Regulamento (UE) n.º 651/2014, de
 b) Devem ser utilizados no âmbito do concurso para apresentação de candidaturas imediatamente subsequente à data da sua solicitação, exclusivamente pela mesma empresa que os submeteu, respeitando a configuração e o calendário apresentados, sem prejuízo das alterações aceites em sede de decisão sobre a candidatura;
 
 c) Podem ser suspensos em casos fundamentados, designadamente em situações de dotações orçamentais insuficientes para a abertura de novos concursos, mediante decisão da Comissão Interministerial de Coordenação do Portugal 2020, sob proposta da respetiva Autoridade de Gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2018-115730625), em vigor a partir de 2018-07-20
 

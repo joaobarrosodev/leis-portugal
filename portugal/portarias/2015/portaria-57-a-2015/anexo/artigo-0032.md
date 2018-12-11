@@ -66,6 +66,10 @@ c) Resultarem de aquisições a entidades acreditadas para a prestação do serv
 
 10 - Quando estejam em causa investimentos iniciais inseridos em regiões afetadas por calamidades naturais, os custos salariais previstos no n.º 6 podem reportar-se à criação de postos de trabalho cujos níveis de qualificação sejam adequados ao investimento inicial em causa.
 
+11 - Nos casos em que a componente reembolsável é financiada por um Instrumento Financeiro, as despesas elegíveis são divididas entre o apoio concedido através do presente sistema de incentivo e o instrumento financeiro, assegurando a não cumulação de apoios e os limites de auxílios em cada componente.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

@@ -74,7 +74,11 @@
 
 [Artigo 29.º — Critérios de elegibilidade dos beneficiários](anexo/artigo-0029.md)
 
-[Artigo 30.º — Forma, montante e limites dos incentivos](anexo/artigo-0030.md)
+[Artigo 30.º — Natureza e limite dos incentivos](anexo/artigo-0030.md)
+
+[Artigo 30.º-A — Incentivo não reembolsável](anexo/artigo-0030-a.md)
+
+[Artigo 30.º-B — Incentivo reembolsável](anexo/artigo-0030-b.md)
 
 [Artigo 31.º — Taxas de financiamento](anexo/artigo-0031.md)
 

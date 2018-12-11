@@ -2,7 +2,7 @@
 
 1 - Os critérios de elegibilidade dos projetos são os seguintes:
 
-a) Ter data de candidatura anterior à data de início dos trabalhos, conforme definição prevista na alínea uu) do artigo 2.º;
+a) Ter data de candidatura anterior à data de início dos trabalhos, conforme definição prevista na alínea uu) do artigo 2.º, no caso dos projetos integrados na área de redes e outras formas de parceria e cooperação;
 
 b) Demonstrar que se encontram asseguradas as fontes de financiamento da parcela de investimento total não coberta pelo financiamento público, através de:
 
@@ -14,7 +14,7 @@ iii) Documento validado pelo órgão competente, para outras fontes de financiam
 
 c) Evidenciar uma natureza coletiva, abrangente e não discriminatória que possa responder a riscos e oportunidades comuns de um conjunto alargado de empresas e que, acompanhados de uma ampla divulgação, se traduza na disponibilização livre e universal de todos os seus resultados sem benefício particular para qualquer entidade;
 
-d) Demonstrar o efeito de incentivo, conforme previsto no artigo seguinte;
+d) Demonstrar o efeito de incentivo, no caso dos projetos integrados na área de redes e outras formas de parceria e cooperação, conforme previsto no artigo seguinte;
 
 e) Estar inserido nos domínios prioritários da estratégia de investigação e inovação para uma especialização inteligente se incluído na tipologia de projetos previstos para a transferência do conhecimento científico e tecnológico e para as redes e outras formas de parceria e cooperação;
 
@@ -22,7 +22,7 @@ f) No caso de projetos do turismo, estar alinhado com as respetivas estratégias
 
 g) Ter uma duração máxima de execução de 24 meses, exceto em casos devidamente justificados;
 
-h) Iniciar a execução do projeto no prazo máximo de três meses, após a comunicação da decisão de financiamento;
+h) Iniciar a execução do projeto no prazo máximo de três meses, após a comunicação da decisão de financiamento, salvo em situações devidamente justificadas e autorizadas pela autoridade de gestão;
 
 i) Assegurar que o projeto se desenvolve na região ou regiões definidas nos avisos para apresentação de candidaturas ou convites, sendo, no entanto, admissível a realização de ações noutros locais, incluindo no estrangeiro, desde que essas ações beneficiem a economia da região ou regiões em causa;
 
@@ -35,5 +35,7 @@ k) Não se constituir como passível de enquadramento nas regras de auxílios es
 a) Identificar o beneficiário líder;
 
 b) Apresentar um protocolo que explicite o âmbito da copromoção com a identificação dos diversos parceiros, as funções e atividades de cada um, a orçamentação associada a cada intervenção, bem como os mecanismos de articulação, acompanhamento e avaliação previstos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 142/2017 - Diário da República n.º 78/2017, Série I de 2017-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/142-2017-106901298), em vigor a partir de 2017-04-21

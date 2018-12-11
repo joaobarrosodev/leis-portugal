@@ -28,7 +28,7 @@ c.3) Majoração «Divulgação ampla dos resultados», desde que os resultados 
 
 3- No caso de projetos em copromoção, a taxa de incentivo das entidades não empresariais do sistema de I&I é calculada em função da média ponderada das taxas de incentivo aplicadas a cada uma das empresas beneficiárias ou de 75% quando a cooperação não implique auxílios de Estado indiretos às empresas beneficiárias e esta percentagem for superior à taxa média acima referida, devendo para tal estar preenchida uma das seguintes condições:
 
-a) Os resultados que não dão origem a direitos da propriedade industrial (DPI) podem ser amplamente divulgados, e quaisquer DPI resultantes das atividades dos organismos ou infraestruturas de investigação são integralmente afetos a essas entidades, as quais são titulares de todos os direitos de propriedade;
+a) Os resultados que não dão origem a direitos de propriedade intelectual (DPI) podem ser amplamente divulgados, e quaisquer DPI resultantes das atividades dos organismos ou infraestruturas de investigação são integralmente afetos a essas entidades, as quais são titulares de todos os direitos de propriedade.
 
 b) Quaisquer DPI resultantes do projeto, bem como direitos de acesso conexos, são afetados a diferentes parceiros da colaboração de uma forma que reflita adequadamente os seus pacotes de trabalho, contribuições e respetivos interesses;
 
@@ -51,5 +51,7 @@ b) Em 10 p.p. se o incentivo for concedido a médias empresas e em 20 p.p. se fo
 9- O incentivo global atribuído a cada entidade beneficiária para atividades de investigação industrial e de desenvolvimento experimental não pode exceder, respetivamente, os limites máximos, expressos em ESB, de 80% e 60% das despesas elegíveis.
 
 10- No caso dos projetos do vale I&D, o incentivo a conceder é calculado através da aplicação às despesas elegíveis de uma taxa máxima de 75%.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20

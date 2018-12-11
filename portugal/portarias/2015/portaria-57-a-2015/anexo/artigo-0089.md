@@ -10,7 +10,7 @@ c) Aquisição de software expressamente para a operação;
 
 d) Aquisição, implementação, e prestação de serviços, infraestruturas e equipamentos de comunicações, incluindo os custos diretamente atribuíveis para os colocar na localização e nas condições necessárias ao seu funcionamento;
 
-e) Aquisição, implementação, e prestação de serviços, infraestruturas e equipamentos de centros de dados e computação em nuvem, incluindo os custos diretamente atribuíveis para os colocar na localização e nas condições necessárias ao seu funcionamento;
+e) Aquisição, implementação e prestação de serviços, infraestruturas e equipamentos de centros de dados e computação em nuvem, incluindo os custos diretamente atribuíveis para os colocar na localização e nas condições necessárias ao seu funcionamento, designadamente as despesas com utilização dos serviços de computação em nuvem, que poderão corresponder à duração do projeto;
 
 f) Aquisição de equipamento básico, designadamente mobiliário, sinalética, comunicações e equipamentos relacionados com o atendimento, desde que devidamente justificado como necessário para a implementação da operação;
 
@@ -45,5 +45,7 @@ c) Demonstrem possuir benefícios efetivos sobre a população localizada nas re
 d) Apenas serão consideradas para efeitos financiamento, o equivalente a 67 % das despesas elegíveis realizadas naquela região, correspondente ao nível de concentração da população de Portugal Continental nas regiões Norte, Centro e Alentejo.
 
 8- Os avisos para apresentação de candidaturas, por concurso ou por convite, podem fixar regras mais restritivas de elegibilidade do que as previstas nos números anteriores, bem como fixar a elegibilidade das despesas em função das tipologias das operações elegíveis e dos fundos a mobilizar, em termos de âmbito temático, territorial ou outras condicionantes aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 360-A/2017 - Diário da República n.º 226/2017, 1º Suplemento, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/portaria/360-a-2017-114248647), em vigor a partir de 2017-11-24

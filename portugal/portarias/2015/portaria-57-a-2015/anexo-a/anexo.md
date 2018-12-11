@@ -10,9 +10,9 @@ I - Incentivos à inovação empresarial e empreendedorismo
 
 a) O cofinanciamento dos investimentos localizados nas regiões menos desenvolvidas NUTS II (Norte, Centro e Alentejo) é assegurado por:
 
-i) Autoridade de gestão do programa operacional Competitividade e Internacionalização, para projetos com investimento total superior a 3M (euro);
+i) Autoridade de gestão do programa operacional Competitividade e Internacionalização, para projetos com investimento total superior ao limite definido em aviso para apresentação de candidaturas e projetos multirregionais;
 
-ii) Autoridade de gestão do programa operacional regional, desde que realizados na respetiva NUTS II, para projetos com investimento total igual ou inferior a 3M (euro);
+ii) Autoridade de gestão do programa operacional regional, desde que realizados na respetiva NUTS II, para projetos com investimento total igual ou inferior a 5M(euro);
 
 b) O cofinanciamento dos investimentos localizados nas regiões de Lisboa e Algarve é assegurado pela autoridade de gestão do respetivo programa operacional regional.
 
@@ -117,6 +117,8 @@ a) Autoridade de gestão do Programa Operacional Competitividade e Internacional
 b) Autoridade de gestão de cada Programa Operacional Regional, para projetos realizados na respetiva região NUTS II
 
 14 - O cofinanciamento dos investimentos localizados nas regiões NUTS II de Lisboa e Algarve é assegurado pela autoridade de gestão do respetivo Programa Operacional Regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 316/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/portaria/316-2018-117279936), em vigor a partir de 2018-12-11, produz efeitos a partir de 2018-12-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2018 - Diário da República n.º 138/2018, Série I de 2018-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/217-2018-115730625), em vigor a partir de 2018-07-20
 
