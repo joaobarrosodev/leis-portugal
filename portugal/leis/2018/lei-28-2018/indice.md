@@ -7,3 +7,5 @@
 [Artigo 2.º — Revisão](artigo-0002.md)
 
 [Artigo 3.º — Regulamentação](artigo-0003.md)
+
+[Assinatura](assinatura.md)
