@@ -6,4 +6,6 @@
 
 3 - Em terrenos cinegéticos não ordenados, o número autorizado de campos de treino de caça não pode ser superior a três por entidade.
 
-4 - Excetuam-se do disposto nos números anteriores os campos de treino de caça provisórios destinados à realização de provas de cães e de Santo Huberto e outras similares, quando promovidas por organizações de canicultores, de caçadores, ou seus representantes, cuja área máxima pode atingir 1000 ha.
+4 - Excetuam-se do disposto nos números anteriores os campos de treino de caça destinados à realização de provas de cães e de Santo Huberto, quando promovidas por organizações de canicultores, de caçadores, ou seus representantes, e entidades titulares e gestoras de Zonas de Caça, cuja área máxima pode atingir 1000 ha.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 318/2018 - Diário da República n.º 238/2018, Série I de 2018-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/318-2018-117343901), em vigor a partir de 2018-12-12

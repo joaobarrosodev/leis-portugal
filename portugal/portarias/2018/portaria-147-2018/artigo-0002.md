@@ -10,4 +10,6 @@ b) Planta de implantação, com localização do campo de treino de tiro, se for
 
 c) Consentimento, por escrito, dos titulares do direito de propriedade dos terrenos englobados ou dos usufrutuários, bem como dos arrendatários, se os houver.
 
-3 - Independentemente do disposto no número anterior, o pedido de instalação de campos de treino de caça em ZCA e ZCT constituídas ou a constituir deve contemplar o plano de ordenamento e exploração cinegética.
+3 - Independentemente do disposto no número anterior, o pedido de instalação de campos de treino de caça em ZCA e ZCT constituídas, ou a constituir, deve constar do plano de ordenamento e exploração cinegética, devendo este ser alterado em caso de zonas de caça já constituídas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 318/2018 - Diário da República n.º 238/2018, Série I de 2018-12-11](https://diariodarepublica.pt/dr/detalhe/portaria/318-2018-117343901), em vigor a partir de 2018-12-12
