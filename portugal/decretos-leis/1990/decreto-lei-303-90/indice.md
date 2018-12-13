@@ -20,4 +20,6 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Artifícios pirotécnicos de sinalização](anexo/anexo.md)
