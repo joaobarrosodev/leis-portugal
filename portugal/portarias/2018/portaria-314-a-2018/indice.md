@@ -10,4 +10,8 @@
 
 [Artigo 4.º — Revisão de preços dos medicamentos genéricos](artigo-0004.md)
 
+[Artigo 4.º-A — Prazos](artigo-0004-a.md)
+
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
+
+[Assinatura](assinatura.md)
