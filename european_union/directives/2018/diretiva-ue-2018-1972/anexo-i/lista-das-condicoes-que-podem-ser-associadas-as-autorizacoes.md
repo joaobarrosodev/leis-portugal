@@ -1,0 +1,3 @@
+### LISTA DAS CONDIÇÕES QUE PODEM SER ASSOCIADAS ÀS AUTORIZAÇÕES GERAIS, AOS DIREITOS DE UTILIZAÇÃO DO ESPETRO DE RADIOFREQUÊNCIAS E AOS DIREITOS DE UTILIZAÇÃO DE RECURSOS DE NUMERAÇÃO
+
+O presente anexo prevê a lista máxima de condições que podem ser associadas às autorizações gerais aplicáveis às redes e aos serviços de comunicações eletrónicas, com exceção dos serviços de comunicações interpessoais independentes do número (parte A), às redes de comunicações eletrónicas (parte B), aos serviços de comunicações eletrónicas, com exceção dos serviços de comunicações interpessoais independentes do número (parte C), aos direitos de utilização do espetro de radiofrequências (parte D) e aos direitos de utilização de recursos de numeração (parte E).

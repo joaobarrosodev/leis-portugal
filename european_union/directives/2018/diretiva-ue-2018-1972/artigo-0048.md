@@ -1,0 +1,15 @@
+###### Artigo 48.º
+
+Concessão de direitos individuais de utilização do espetro de radiofrequências
+
+1. Se for necessário conceder direitos individuais de utilização do espetro de radiofrequências, os Estados-Membros concedem esses direitos, mediante pedido, a qualquer empresa para o fornecimento de redes ou serviços de comunicações eletrónicas ao abrigo da autorização geral a que se refere o artigo 12.º, sem prejuízo do disposto no artigo 13.º, no artigo 21.º, n.º 1, alínea c), e no artigo 55.º, e em quaisquer outras regras que garantam a utilização eficiente desses recursos, nos termos da presente diretiva.
+
+2. Sem prejuízo dos critérios e procedimentos específicos aprovados pelos Estados-Membros para a concessão de direitos individuais de utilização do espetro de radiofrequências aos fornecedores de serviços de conteúdos de radiodifusão sonora ou televisiva tendo em vista a realização de objetivos de interesse geral nos termos do direito da União, os direitos individuais de utilização do espetro de radiofrequências são concedidos através de procedimentos abertos, objetivos, transparentes, não discriminatórios e proporcionados e de acordo com o disposto no artigo 45.º.
+
+3. Pode aplicar-se uma exceção ao requisito de procedimentos abertos nos casos em que se demonstre que a concessão de direitos individuais de utilização do espetro de radiofrequências aos fornecedores de serviços de conteúdos de radiodifusão sonora ou televisiva é necessária para realizar um objetivo de interesse geral, tal como estabelecido pelos Estados-Membros nos termos do direito da União.
+
+4. As autoridades competentes analisam os pedidos de direitos individuais de utilização do espetro de radiofrequências no contexto de processos de seleção em conformidade com critérios de elegibilidade objetivos, transparentes, proporcionais e não discriminatórios estabelecidos previamente e que refletem as condições associadas a esses direitos. As autoridades competentes podem solicitar todas as informações necessárias aos requerentes a fim de avaliarem, com base nesses critérios, a sua aptidão para respeitarem essas condições. Se a autoridade competente concluir que um candidato não possui a aptidão necessária, apresenta uma decisão fundamentada nesse sentido.
+
+5. Ao concederem direitos individuais de utilização do espetro de radiofrequências, os Estados-Membros especificam se esses direitos podem ser transferidos ou ser objeto de locação pelo seu titular e em que condições são aplicáveis os artigos 45.º e 51.º.
+
+6. A autoridade competente adota, comunica e torna públicas as decisões sobre a concessão de direitos individuais de utilização do espetro de radiofrequências logo que possível após a receção do pedido completo e no prazo de seis semanas, no caso do espetro de radiofrequências declarado disponível para serviços de comunicações eletrónicas no seu plano nacional de atribuição de frequências. Este prazo não prejudica o artigo 55.º, n.º 7, e os acordos internacionais aplicáveis à utilização do espetro de radiofrequências ou de posições orbitais.

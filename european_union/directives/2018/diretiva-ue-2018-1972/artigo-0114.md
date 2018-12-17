@@ -1,0 +1,9 @@
+###### Artigo 114.º
+
+Obrigações de transporte
+
+1. Os Estados-Membros podem impor obrigações razoáveis de transporte («must carry») para a transmissão de canais de rádio e televisão específicos e de serviços complementares relacionados, em particular serviços de acessibilidade, a fim de permitir um acesso adequado aos utilizadores finais com deficiência, e dados de apoio a serviços de televisão conectada e GEP às empresas sob a sua jurisdição que oferecem redes e serviços de comunicações eletrónicas utilizados para a distribuição de emissões de rádio e canais de televisão ao público, quando um número significativo de utilizadores finais dessas redes e serviços as utilize como meio principal de receção de emissões de rádio e canais de televisão. Tais obrigações apenas devem ser impostas se necessário para a realização de objetivos de interesse geral claramente definidos por cada Estado-Membro e devem ser proporcionadas e transparentes.
+
+2. Até 21 de dezembro de 2019 e, depois, de cinco em cinco anos, os Estados-Membros devem rever as obrigações a que se refere o n.º 1, salvo se os Estados-Membros tiverem realizado essa revisão nos quatro anos anteriores.
+
+3. O n.º 1 do presente artigo e o artigo 59.º, n.º 2, não prejudicam a competência dos Estados-Membros para determinar uma remuneração adequada, se for caso disso, no que toca às medidas tomadas nos termos do presente artigo, velando simultaneamente para que, em circunstâncias análogas, não haja discriminação no tratamento dos fornecedores de redes e serviços de comunicações eletrónicas. Nos casos em que seja prevista uma remuneração, os Estados-Membros devem assegurar que a obrigação de remuneração está claramente estabelecida no direito nacional, incluindo, quando pertinente, os critérios para calcular a referida remuneração. Os Estados-Membros devem assegurar também que a remuneração é aplicada de forma proporcionada e transparente.

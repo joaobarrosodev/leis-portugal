@@ -1,0 +1,21 @@
+###### Artigo 85.º
+
+Prestação do serviço universal a um preço acessível
+
+1. As autoridades reguladoras nacionais, em coordenação com outras autoridades competentes, acompanham a evolução e o nível dos preços de retalho para os serviços a que se refere o artigo 84.º, n.º 1, disponíveis no mercado, nomeadamente no que respeita aos preços nacionais e ao rendimento dos consumidores nacionais.
+
+2. Se os Estados-Membros constatarem que, em função das condições nacionais, os preços de retalho dos serviços a que se refere o artigo 84.º, n.º 1, não são acessíveis, dado que os consumidores com baixos rendimentos ou com necessidades sociais especiais não conseguem aceder aos mesmos, tomam as medidas necessárias para assegurar a esses consumidores a acessibilidade dos preços do serviço de acesso adequado à internet de banda larga e a serviços de comunicações vocais pelo menos num local fixo.
+
+Para esse efeito, os Estados-Membros podem assegurar que esses consumidores sejam apoiados para efeitos de comunicação ou exigir aos fornecedores desses serviços que ofereçam a esses consumidores opções ou pacotes de tarifários diferentes dos oferecidos em condições comerciais normais, ou ambos. Para o efeito, os Estados-Membros podem exigir a esses fornecedores que apliquem tarifas comuns, incluindo o nivelamento geográfico dos preços, em todo o território.
+
+Em circunstâncias excecionais, em particular quando a imposição de obrigações nos termos do segundo parágrafo do presente número a todos os fornecedores resulte comprovadamente num encargo administrativo ou financeiro excessivo para os fornecedores ou para o Estado-Membro, um Estado-Membro pode, a título excecional, decidir impor a obrigação de oferecer essas opções ou pacotes tarifários apenas a empresas designadas. O artigo 86.º aplica-se com as necessárias adaptações a tal designação. Quando um Estado-Membro designar empresas, deve velar por que todos os consumidores com baixos rendimentos ou com necessidades sociais especiais beneficiem da escolha de empresas que ofereçam opções tarifárias que correspondam às suas necessidades, a menos que essa escolha seja impossível ou possa criar um encargo organizacional ou financeiro suplementar excessivo.
+
+Os Estados-Membros garantem que os consumidores que têm direito a tais opções ou pacotes tarifários possam celebrar um contrato ou com uma empresa que fornece os serviços a que se refere o artigo 84.º, n.º 1, ou com a empresa designada nos termos do presente número, que os respetivos números permaneçam à sua disposição por um período de tempo adequado e que se evite que o serviço possa ser desligado injustificadamente.
+
+3. Os Estados-Membros asseguram que as empresas que fornecem opções ou pacotes tarifários a consumidores com baixos rendimentos ou com necessidades sociais especiais nos termos do n.º 2, mantêm as autoridades reguladoras nacionais e outras autoridades competentes informadas do conteúdo das ofertas em causa. As autoridades reguladoras nacionais, em coordenação com outras autoridades competentes, garantem que as condições nas quais as empresas oferecem opções ou pacotes tarifários nos termos do n.º 2 são plenamente transparentes, tornadas públicas e aplicadas em conformidade com o princípio da não discriminação. As autoridades reguladoras nacionais, em coordenação com outras autoridades competentes, podem exigir que essas opções ou pacotes tarifários sejam alterados ou suprimidos.
+
+4. Os Estados-Membros asseguram, em função das condições nacionais, que seja prestado o apoio necessário aos consumidores com deficiência, e, sendo o caso, que sejam tomadas medidas específicas, a fim de assegurar que equipamentos terminais conexos e equipamentos específicos e serviços específicos que facilitem um acesso equivalente, inclusive, se necessário, os serviços de conversação total e de retransmissão, se encontram disponíveis e a preços acessíveis.
+
+5. Ao aplicar o disposto no presente artigo, os Estados-Membros devem procurar reduzir ao mínimo as distorções do mercado.
+
+6. Os Estados-Membros podem alargar o âmbito de aplicação do presente artigo aos utilizadores finais que sejam microempresas, pequenas e médias empresas ou organizações sem fins lucrativos.
