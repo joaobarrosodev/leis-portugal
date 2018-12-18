@@ -1,0 +1,7 @@
+###### Artigo 30.º-A
+
+1. Os Estados-Membros asseguram que as autoridades ou entidades reguladoras nacionais tomem medidas adequadas para trocarem mutuamente, e prestarem à Comissão, as informações necessárias para a aplicação da presente diretiva, em particular dos artigos 2.º, 3.º e 4.º.
+
+2. No contexto do intercâmbio de informações previsto no n.º 1, quando as autoridades ou entidades reguladoras nacionais receberem informações de um fornecedor de serviços de comunicação social sob a sua jurisdição de que prestará um serviço total ou principalmente dirigido ao público de outro Estado-Membro, a autoridade ou entidade reguladora nacional no Estado-Membro competente informa a autoridade ou entidade reguladora nacional do Estado-Membro visado.
+
+3. Se a autoridade ou entidade reguladora de um Estado-Membro cujo território seja visado por um fornecedor de serviços de comunicação social sob a jurisdição de outro Estado-Membro enviar um pedido relativo às atividades desse fornecedor à autoridade ou entidade reguladora do Estado-Membro com jurisdição sobre ele, esta última autoridade ou entidade reguladora faz o possível por dar resposta ao pedido no prazo de dois meses, sem prejuízo de prazos mais rigorosos aplicáveis nos termos da presente diretiva. Sempre que solicitada, a autoridade ou entidade reguladora do Estado-Membro visado presta à autoridade eu entidade reguladora do Estado-Membro competente todas as informações suscetíveis de o ajudar a dar resposta ao pedido.

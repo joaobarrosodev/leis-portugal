@@ -1,7 +1,15 @@
 ###### Artigo 13.º
 
-1. Os Estados-Membros devem assegurar que os serviços de comunicação social audiovisual a pedido prestados por fornecedores de serviços de comunicação social sob a sua jurisdição promovam, quando viável e pelos meios adequados, a produção de obras europeias e o acesso às mesmas. Tal promoção pode dizer respeito, por exemplo, à contribuição financeira de tais serviços para a produção e a aquisição de direitos de obras europeias ou à percentagem e/ou relevo das obras europeias no catálogo de programas oferecido pelo serviço de comunicação social audiovisual a pedido.
+1. Os Estados-Membros asseguram que os fornecedores de serviços de comunicação social audiovisual a pedido sob a sua jurisdição garantam uma quota de pelo menos 30 % de obras europeias nos seus catálogos e lhes garantam uma posição proeminente.
 
-2. Os Estados-Membros devem informar a Comissão até 19 de Dezembro de 2011 e, a partir daí, de quatro em quatro anos, da aplicação do disposto no n.º 1.
+2. Caso os Estados-Membros exijam que os fornecedores de serviços de comunicação social sob a sua jurisdição contribuam financeiramente para a produção de obras europeias, nomeadamente através de investimentos diretos em conteúdos e de contribuições para fundos nacionais, podem igualmente exigir que os fornecedores de serviços de comunicação social que visem audiências situadas nos seus territórios, mas estejam estabelecidos noutro Estado-Membro, façam essas contribuições financeiras, que devem ser proporcionadas e não discriminatórias.
 
-3. Com base nas informações fornecidas pelos Estados-Membros e num estudo independente, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação do disposto no n.º 1, tendo em conta a evolução do mercado e das tecnologias e o objectivo da diversidade cultural.
+3. No caso a que se refere o n.º 2, a contribuição financeira baseia-se apenas nos rendimentos auferidos nos Estados-Membros visados. Se o Estado-Membro em que o fornecedor de serviços de comunicação social está estabelecido impuser uma contribuição financeira, deve ter em conta as contribuições financeiras impostas pelos Estados-Membros visados. As contribuições financeiras devem cumprir o direito da União, nomeadamente as regras em matéria de auxílios estatais.
+
+4. Os Estados-Membros informam a Comissão até 19 de dezembro de 2021 e, em seguida, de dois em dois anos, da execução dos n.^os^ 1 e 2.
+
+5. Com base nas informações fornecidas pelos Estados-Membros e num estudo independente, a Comissão informa o Parlamento Europeu e o Conselho da aplicação dos n.^os^ 1 e 2, tendo em conta a evolução do mercado e das tecnologias e o objetivo da diversidade cultural.
+
+6. A obrigação imposta nos termos do n.º 1, bem como o requisito imposto aos fornecedores de serviços de comunicação social que visem audiências de outros Estados-Membros, estabelecido no n.º 2, não se aplicam aos fornecedores de serviços de comunicação social com um baixo volume de negócios ou com baixas audiências. Os Estados-Membros podem igualmente dispensar essas obrigações ou esses requisitos nos casos em que sejam impraticáveis ou injustificados em razão da natureza ou do tema dos serviços de comunicação social audiovisual.
+
+7. A Comissão emite orientações sobre o cálculo da percentagem de obras europeias a que se refere o n.º 1 e sobre a definição de baixas audiências e de baixo volume de negócios a que se refere o n.º 6, após consultar o Comité de Contacto.

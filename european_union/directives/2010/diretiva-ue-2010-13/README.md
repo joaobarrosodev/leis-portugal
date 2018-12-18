@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-04-15 | Directiva 2010/13/UE do Parlamento Europeu e do Conselho, de 10 de Março de 2010 |
+| 2018-12-18 | DIRETIVA (UE) 2018/1808 |

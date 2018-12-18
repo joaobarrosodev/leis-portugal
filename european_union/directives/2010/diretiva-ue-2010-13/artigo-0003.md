@@ -1,45 +1,37 @@
 ###### Artigo 3.º
 
-1. Os Estados-Membros devem assegurar a liberdade de recepção e não colocar entraves à retransmissão nos seus territórios de serviços de comunicação social audiovisual provenientes de outros Estados-Membros por razões que relevem dos domínios coordenados pela presente directiva.
+1. Os Estados-Membros asseguram a liberdade de receção e não podem pôr entraves à retransmissão nos seus territórios de serviços de comunicação social audiovisual provenientes de outros Estados-Membros por razões que relevem dos domínios coordenados pela presente diretiva.
 
-2. No que diz respeito à radiodifusão televisiva, os Estados-Membros podem, provisoriamente, estabelecer derrogações ao n.º 1, se estiverem reunidas as seguintes condições:
+2. Os Estados-Membros podem estabelecer, provisoriamente, derrogações do n.º 1 do presente artigo se um serviço de comunicação social audiovisual prestado por um fornecedor de serviços de comunicação social sob a jurisdição de outro Estado-Membro infringir manifesta, séria e gravemente o artigo 6.º, n.º 1, alínea a), ou o artigo 6.º-A, n.º 1, ou se atentar contra a saúde pública ou comportar um risco sério e grave de atentado à saúde pública.
 
-a) Uma emissão televisiva proveniente de outro Estado-Membro infringir manifesta, séria e gravemente os n.^os^ 1 ou 2 do artigo 27.º e/ou o artigo 6.º;
+A derrogação referida no primeiro parágrafo está sujeita às seguintes condições:
 
-b) O organismo de radiodifusão televisiva tenha infringido a ou as disposições previstas na alínea a), pelo menos duas vezes no decurso dos doze meses precedentes;
+a) Durante os 12 meses anteriores, o fornecedor de serviços de comunicação social já incorreu, pelo menos duas vezes, na prática de um ou mais comportamentos descritos no primeiro parágrafo;
 
-c) O Estado-Membro em causa tenha notificado por escrito o organismo de radiodifusão televisiva e a Comissão das alegadas violações e das medidas que tenciona tomar no caso de tal violação voltar a verificar-se;
+b) O Estado-Membro em causa notificou por escrito o fornecedor de serviços de comunicação social, o Estado-Membro com jurisdição sobre esse fornecedor e a Comissão das alegadas infrações e das medidas proporcionadas que tenciona tomar no caso de tais infrações voltarem a ocorrer;
 
-d) As consultas entre o Estado-Membro de transmissão e a Comissão não tenham conduzido a uma resolução amigável, no prazo de quinze dias a contar da notificação prevista na alínea c), persistindo a alegada violação.
+c) O Estado-Membro em causa respeitou o direito de defesa do fornecedor de serviços de comunicação social e, em particular, deu-lhe a oportunidade de expressar os seus pontos de vista sobre as alegadas infrações; e
 
-A Comissão tomará posição mediante decisão, no prazo de dois meses a contar da notificação das medidas tomadas pelo Estado-Membro, sobre a sua compatibilidade com o direito da União. Em caso de decisão negativa, será solicitado ao Estado-Membro que ponha urgentemente termo à medida em causa.
+d) As consultas com o Estado-Membro com jurisdição sobre o fornecedor de serviços de comunicação social e com a Comissão não conduziram a uma solução amigável no prazo de um mês a contar da data da receção, pela Comissão, da notificação referida na alínea b).
 
-3. O disposto no n.º 2 não prejudica a aplicação de qualquer procedimento, medida ou sanção contra as referidas violações no Estado-Membro sob cuja jurisdição se encontre o organismo de radiodifusão televisiva em causa.
+No prazo de três meses a contar da data da receção da notificação das medidas tomadas pelo Estado-Membro em causa, e após ter solicitado o parecer do ERGA nos termos do artigo 30.º-B, n.º 3, alínea d), a Comissão toma uma decisão sobre a compatibilidade dessas medidas com o direito da União. A Comissão mantém o Comité de Contacto devidamente informado. Caso decida que essas medidas são incompatíveis com o direito da União, a Comissão exige que o Estado-Membro em causa ponha termo urgentemente às medidas em questão.
 
-4. No que se refere aos serviços de comunicação social audiovisual a pedido, os Estados-Membros podem tomar medidas derrogatórias do n.º 1 em relação a determinado serviço caso sejam preenchidas as seguintes condições:
+3. Os Estados-Membros podem estabelecer, provisoriamente, derrogações do n.º 1 do presente artigo se um serviço de comunicação social audiovisual prestado por um fornecedor de serviços de comunicação social sob a jurisdição de outro Estado-Membro infringir manifesta, séria e gravemente o artigo 6.º, n.º 1, alínea b), ou se atentar contra a segurança pública ou comportar um risco sério e grave de atentado à segurança pública, incluindo a salvaguarda da segurança e da defesa nacionais.
 
-a) As medidas serem: i) necessárias por uma das seguintes razões: — defesa da ordem pública, em especial a prevenção, investigação, detecção e repressão de actos criminosos, incluindo a protecção de menores e a luta contra o incitamento ao ódio fundado na raça, no sexo, na religião ou na nacionalidade, e contra as violações da dignidade da pessoa humana, — protecção da saúde pública, — segurança pública, incluindo a salvaguarda da segurança e da defesa nacionais, — defesa dos consumidores, incluindo os investidores, ii) tomadas relativamente a um serviço a pedido que lese os objectivos referidos na subalínea i) ou comporte um risco sério e grave de prejudicar esses objectivos, iii) proporcionais a esses objectivos;
+A derrogação a que se refere o primeiro parágrafo está sujeita às seguintes condições:
 
-i) necessárias por uma das seguintes razões: — defesa da ordem pública, em especial a prevenção, investigação, detecção e repressão de actos criminosos, incluindo a protecção de menores e a luta contra o incitamento ao ódio fundado na raça, no sexo, na religião ou na nacionalidade, e contra as violações da dignidade da pessoa humana, — protecção da saúde pública, — segurança pública, incluindo a salvaguarda da segurança e da defesa nacionais, — defesa dos consumidores, incluindo os investidores,
+a) Durante os 12 meses anteriores, o comportamento a que se refere o primeiro parágrafo ocorreu pelo menos uma vez;
 
-— defesa da ordem pública, em especial a prevenção, investigação, detecção e repressão de actos criminosos, incluindo a protecção de menores e a luta contra o incitamento ao ódio fundado na raça, no sexo, na religião ou na nacionalidade, e contra as violações da dignidade da pessoa humana,
+b) O Estado-Membro em causa notificou por escrito o fornecedor de serviços de comunicação social, o Estado-Membro com jurisdição sobre esse fornecedor e a Comissão da alegada infração e das medidas proporcionadas que tenciona tomar no caso de tais infrações voltarem a ocorrer.
 
-— protecção da saúde pública,
+O Estado-Membro em causa respeita os direitos de defesa do fornecedor de serviços de comunicação social em causa e, em particular, dá-lhe a oportunidade de expressar os seus pontos de vista sobre as alegadas infrações.
 
-— segurança pública, incluindo a salvaguarda da segurança e da defesa nacionais,
+No prazo de três meses a contar da data da receção da notificação das medidas tomadas pelo Estado-Membro em causa, e após ter solicitado o parecer do ERGA nos termos do artigo 30.º-B, n.º 3, alínea d), a Comissão toma uma decisão sobre a compatibilidade dessas medidas com o direito da União. A Comissão mantém o Comité de Contacto devidamente informado. Caso decida que essas medidas são incompatíveis com o direito da União, a Comissão exige que o Estado-Membro em causa ponha termo urgentemente às medidas em questão.
 
-— defesa dos consumidores, incluindo os investidores,
+4. O disposto nos n.^os^ 2 e 3 não prejudica a aplicação de procedimentos, medidas ou sanções contra as referidas infrações no Estado-Membro com jurisdição sobre o fornecedor de serviços de comunicação social em causa.
 
-ii) tomadas relativamente a um serviço a pedido que lese os objectivos referidos na subalínea i) ou comporte um risco sério e grave de prejudicar esses objectivos,
+5. Em casos urgentes, e o mais tardar um mês após a alegada infração, os Estados-Membros podem derrogar das condições estabelecidas no n.º 3, alíneas a) e b). Nesses casos, as medidas tomadas são notificadas no mais curto prazo possível à Comissão e ao Estado-Membro a cuja jurisdição o fornecedor de serviços de comunicação social está sujeito, e são indicadas as razões pelas quais o Estado-Membro considera que existe uma situação de urgência. A Comissão examina, no mais curto prazo possível, a compatibilidade das medidas notificadas com o direito da União. Caso conclua que as medidas são incompatíveis com o direito da União, a Comissão exige que o Estado-Membro em causa ponha termo urgentemente a essas medidas.
 
-iii) proporcionais a esses objectivos;
+6. Se a Comissão não dispuser das informações necessárias para tomar uma decisão nos termos do n.º 2 ou do n.º 3, solicita ao Estado-Membro em causa, no prazo de um mês a contar da data da receção da notificação, todas as informações necessárias para tomar essa decisão. O prazo para a tomada da decisão pela Comissão é suspenso até o Estado-Membro em causa ter prestado as referidas informações necessárias. Em todo o caso, a suspensão do prazo não pode exceder um mês.
 
-b) Antes de tomar as medidas em questão, e sem prejuízo de diligências judiciais, nomeadamente a instrução e os actos praticados no âmbito de uma investigação criminal, o Estado-Membro deve: i) ter solicitado ao Estado-Membro a cuja jurisdição o fornecedor de serviços de comunicação social está sujeito que tome medidas, sendo que este último não as tomou ou tomou medidas inadequadas, ii) ter notificado a Comissão e o Estado-Membro a cuja jurisdição o fornecedor de serviços de comunicação social está sujeito da sua intenção de tomar tais medidas.
-
-i) ter solicitado ao Estado-Membro a cuja jurisdição o fornecedor de serviços de comunicação social está sujeito que tome medidas, sendo que este último não as tomou ou tomou medidas inadequadas,
-
-ii) ter notificado a Comissão e o Estado-Membro a cuja jurisdição o fornecedor de serviços de comunicação social está sujeito da sua intenção de tomar tais medidas.
-
-5. Os Estados-Membros podem, em casos urgentes, derrogar as condições previstas na alínea b) do n.º 4. Nesse caso, as medidas devem ser notificadas no mais curto prazo à Comissão e ao Estado-Membro a cuja jurisdição o fornecedor de serviços de comunicação social está sujeito, indicando as razões pelas quais consideram que existe uma situação de urgência.
-
-6. Sem prejuízo da possibilidade que o Estado-Membro tem de dar seguimento às medidas a que se referem os n.^os^ 4 e 5, a Comissão analisa, com a maior celeridade, a compatibilidade das medidas notificadas com o direito da União. Caso conclua que as medidas são incompatíveis com o direito da União, a Comissão solicita ao Estado-Membro em causa que se abstenha de tomar qualquer das medidas propostas ou que ponha termo, com urgência, às medidas já tomadas.
+7. Os Estados-Membros e a Comissão procedem periodicamente ao intercâmbio de experiências e das melhores práticas no que se refere ao procedimento estabelecido no presente artigo no âmbito do Comité de Contacto e do ERGA.

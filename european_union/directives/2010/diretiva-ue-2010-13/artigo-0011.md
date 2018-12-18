@@ -1,31 +1,23 @@
 ###### Artigo 11.º
 
-1. O disposto nos n.^os^ 2, 3 e 4 será somente aplicável a programas produzidos após 19 de Dezembro de 2009.
+1. O disposto no presente artigo só é aplicável a programas produzidos após 19 de dezembro de 2009.
 
-2. É proibida a colocação de produto.
+2. A colocação de produto é autorizada em todos os serviços de comunicação social audiovisual, exceto em noticiários e em programas de atualidade informativa, em programas relativos a assuntos dos consumidores, em programas religiosos e em programas infantis.
 
-3. Em derrogação do disposto no n.º 2, a colocação de produto é admitida nos seguintes casos, salvo decisão em contrário de um Estado-Membro:
+3. Os programas que contenham a colocação de produto cumprem os seguintes requisitos:
 
-a) Em obras cinematográficas, filmes e séries concebidas para serviços de comunicação social audiovisual, programas sobre desporto e programas de entretenimento ligeiro;
+a) Os seus conteúdos e a sua organização numa grelha de programas, no caso da radiodifusão televisiva, ou num catálogo, no caso dos serviços de comunicação social audiovisual a pedido, não podem, em circunstância alguma, ser influenciados de um modo que afete a responsabilidade e a independência editorial do fornecedor de serviços de comunicação social;
 
-b) Nos casos em que não exista pagamento mas apenas o fornecimento gratuito de determinados bens ou serviços, designadamente ajudas materiais à produção e prémios, tendo em vista a sua inclusão num programa.
+b) Não podem incentivar diretamente a compra ou o aluguer de produtos ou de serviços, nomeadamente fazendo referências promocionais específicas a esses produtos ou serviços;
 
-A excepção prevista na alínea a) não se aplica aos programas infantis.
+c) Não podem dar proeminência indevida ao produto em questão;
 
-Os programas que contenham colocação de produto devem respeitar pelo menos todos os seguintes requisitos:
+d) Os telespetadores devem ser claramente informados da existência da colocação de produto mediante uma identificação adequada no início e no fim do programa, e aquando do seu recomeço após uma interrupção publicitária, a fim de evitar confusões para o telespetador.
 
-a) Os seus conteúdos e, no caso da radiodifusão televisiva, a sua programação não devem, em circunstância alguma, ser influenciados de um modo que afecte a responsabilidade e a independência editorial do fornecedor do serviço de comunicação social;
+Os Estados-Membros podem dispensar do cumprimento dos requisitos estabelecidos na alínea d), exceto no caso de programas produzidos ou encomendados pelo fornecedor de serviços de comunicação social ou por uma empresa sua associada.
 
-b) Não devem encorajar directamente a compra ou o aluguer de produtos ou serviços, nomeadamente fazendo referências promocionais específicas a esses produtos ou serviços;
+4. Os programas não podem conter, em circunstância alguma, colocação de produto relativa a:
 
-c) Não devem dar relevo indevido ao produto em questão;
-
-d) Os telespectadores devem ser claramente informados da existência da colocação de produto. Os programas que contenham colocação de produto devem ser adequadamente identificados no início e no fim, e aquando do seu recomeço depois de uma interrupção publicitária, para evitar eventuais confusões por parte do telespectador.
-
-A título de derrogação, os Estados-Membros podem optar por dispensar o cumprimento dos requisitos estabelecidos na alínea d) desde que o programa em questão não tenha sido produzido nem encomendado pelo próprio fornecedor de serviços de comunicação social nem por uma empresa sua filial.
-
-4. Os programas não podem em circunstância alguma conter colocação de produto relativa a:
-
-a) Produtos do tabaco ou cigarros, nem colocação de produto de empresas cuja principal actividade seja o fabrico ou a venda de cigarros e outros produtos do tabaco;
+a) Cigarros e outros produtos do tabaco, bem como cigarros eletrónicos e recargas, ou colocação de produto de empresas cuja principal atividade seja o fabrico ou a venda desses produtos;
 
 b) Medicamentos ou tratamentos médicos específicos apenas disponíveis mediante receita médica no Estado-Membro a cuja jurisdição o fornecedor do serviço de comunicação social está sujeito.

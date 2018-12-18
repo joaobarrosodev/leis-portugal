@@ -1,5 +1,11 @@
 ###### Artigo 33.º
 
-Até 19 de Dezembro de 2011 e, daí em diante, de três em três anos, a Comissão deve apresentar ao Parlamento Europeu, ao Conselho e ao Comité Económico e Social Europeu um relatório sobre a aplicação da presente directiva e, se necessário, formular propostas destinadas à sua adaptação à evolução no domínio dos serviços de comunicação social audiovisual, em especial à luz dos progressos tecnológicos recentes, da competitividade do sector e dos níveis de educação para os *media* em todos os Estados-Membros.
+A Comissão acompanha a aplicação da presente diretiva pelos Estados-Membros.
 
-Esse relatório deve também avaliar a questão da publicidade televisiva que acompanhe ou esteja incluída em programas infantis e analisar, nomeadamente, se as regras quantitativas e qualitativas constantes da presente directiva proporcionaram o nível de protecção exigido.
+Até 19 de dezembro de 2022 e, em seguida, de três em três anos, a Comissão apresenta ao Parlamento Europeu, ao Conselho e ao Comité Económico e Social Europeu um relatório sobre a aplicação da presente diretiva.
+
+Até 19 de dezembro de 2026, a Comissão apresenta ao Parlamento Europeu e ao Conselho uma avaliação *ex post* do impacto da presente diretiva e do seu valor acrescentado, acompanhada, se for caso disso, de propostas para a sua revisão.
+
+A Comissão mantém o Comité de Contacto e o ERGA devidamente informados sobre os trabalhos e as atividades de cada uma das duas instâncias.
+
+A Comissão assegura que as informações recebidas dos Estados-Membros sobre as medidas que estes tenham tomado nos domínios coordenados pela presente diretiva sejam comunicadas ao Comité de Contacto e ao ERGA.
