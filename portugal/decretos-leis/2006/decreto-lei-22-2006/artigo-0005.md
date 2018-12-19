@@ -4,6 +4,8 @@
 
 2 - O pessoal da carreira de guardas florestais da DGRF transita para o quadro de pessoal civil da GNR, com a categoria, antiguidade e índice remuneratório que actualmente possui.
 
-3 - Para o efeito do número anterior, é criada, no quadro de pessoal civil da GNR, a carreira florestal, cujos lugares são extintos quando vagarem.
+3 - Para o efeito do número anterior é criada, no quadro de pessoal civil da GNR, a carreira de guarda-florestal.
 
-4 - Ao pessoal da carreira florestal da Guarda é aplicável, com as necessárias adaptações, o regime definido no Decreto-Lei n.º 111/98, de 24 de Abril, com as alterações dos Decretos-Leis n.os 388/98, de 4 de Dezembro, e 278/2001, de 19 de Outubro.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 114/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2018-117428717), em vigor a partir de 2018-12-19
