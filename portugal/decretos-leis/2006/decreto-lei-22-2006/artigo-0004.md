@@ -11,3 +11,5 @@
 5 - A coordenação da acção do GIPS no âmbito da estrutura de protecção civil é a regulada pela lei e efectiva-se pelos mecanismos definidos por portaria do Ministro da Administração Interna, ouvido o comandante-geral da GNR.
 
 6 - O GIPS é colocado para efeitos administrativos e logísticos em unidades da Guarda, em condições a definir por despacho do comandante-geral.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 113/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2018-117428716), em vigor a partir de 2018-12-19

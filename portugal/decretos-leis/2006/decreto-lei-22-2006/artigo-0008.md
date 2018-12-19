@@ -8,4 +8,6 @@
 
 4 - O Ministro da Administração Interna define, por portaria, as alterações ao regulamento de uniformes dos guardas florestais decorrentes da integração na GNR, ouvido o comandante-geral.
 
-5 - O Ministro da Administração Interna, ouvido o comandante-geral da GNR, por despacho, declara operacional o GIPS, bem como as áreas territoriais de responsabilidade que progressivamente lhe são atribuídas.
+5 - (Revogado.)
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 113/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/113-2018-117428716), em vigor a partir de 2018-12-19
