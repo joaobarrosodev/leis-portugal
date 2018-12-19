@@ -8,8 +8,10 @@
 
 4 - A sede de destacamento territorial é um centro de atividade funcional operacional e administrativo.
 
-5 - A sede de posto territorial é um centro de atividade funcional operacional, constante do anexo i ao presente decreto-lei, que dele faz parte integrante, não havendo lugar a direito de ocupação de posto de trabalho à medida que vagar.
+5 - A sede de posto territorial é um centro de atividade funcional operacional, constante do anexo i do presente decreto-lei, que dele faz parte integrante.
 
 6 - Podem ainda ser definidos outros centros de atividade funcional por despacho do comandante-geral da Guarda.
 
 7 - Sempre que, por motivos operacionais ou de gestão de recursos humanos se justifique, para ato ou missão de serviço, podem ser constituídos grupos de trabalho mistos, com militares e guardas florestais, ambos da Guarda.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 114/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2018-117428717), em vigor a partir de 2018-12-19

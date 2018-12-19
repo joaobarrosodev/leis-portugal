@@ -36,7 +36,7 @@
 
 #### Secção III — Dos direitos
 
-[Artigo 13.º — Documento de identificação profissional](artigo-0013.md)
+[Artigo 13.º — Documento de identificação de guarda-florestal](artigo-0013.md)
 
 [Artigo 14.º — Direito de acesso](artigo-0014.md)
 
@@ -56,7 +56,9 @@
 
 [Artigo 22.º — Outros direitos](artigo-0022.md)
 
-### Capítulo III — Da hierarquia e carreira
+### Capítulo III — Hierarquia, ingresso e carreira
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2018-117428717), em vigor a partir de 2018-12-19
 
 #### Secção I — Da hierarquia
 
@@ -64,9 +66,17 @@
 
 [Artigo 24.º — Hierarquia em atos e cerimónias](artigo-0024.md)
 
-#### Secção II — Carreira
+#### Secção II — Ingresso e carreira
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2018-117428717), em vigor a partir de 2018-12-19
 
 [Artigo 25.º — Carreira](artigo-0025.md)
+
+[Artigo 25.º-A — Ingresso na carreira](artigo-0025-a.md)
+
+[Artigo 25.º-B — Condições gerais de admissão](artigo-0025-b.md)
+
+[Artigo 25.º-C — Condições especiais de admissão](artigo-0025-c.md)
 
 [Artigo 26.º — Promoção na carreira](artigo-0026.md)
 
@@ -116,9 +126,11 @@
 
 [Artigo 45.º — Ajudas de custo](artigo-0045.md)
 
-### Capítulo VIII — Aposentação
+### Capítulo VIII — Aposentação e reforma
 
-[Artigo 46.º — Aposentação](artigo-0046.md)
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 114/2018 - Diário da República n.º 243/2018, Série I de 2018-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2018-117428717), em vigor a partir de 2018-12-19
+
+[Artigo 46.º — Aposentação e reforma](artigo-0046.md)
 
 [Artigo 47.º — Contagem do tempo de serviço](artigo-0047.md)
 
@@ -131,6 +143,8 @@
 [Artigo 50.º — Disposições finais](artigo-0050.md)
 
 [Artigo 51.º — Entrada em vigor](artigo-0051.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Centros de atividade funcional operacionais na sede de posto territorial](anexo-i/anexo.md)
 
