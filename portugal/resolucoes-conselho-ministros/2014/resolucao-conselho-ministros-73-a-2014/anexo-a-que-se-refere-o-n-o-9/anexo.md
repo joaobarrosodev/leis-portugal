@@ -20,7 +20,7 @@ Atividade académica relevante:
 
 É investigador do Centro de Estudos Sociais da Universidade de Coimbra (CES) e do Centro de Estudos Cooperativos e da Economia Social (CECES), no âmbito do qual é docente, desde 2010, da pós-graduação Economia Social - Cooperativismo, Mutualismo e Solidariedade, distinguida em 2015 pela CASES com o Prémio Cooperação e Solidariedade, na categoria Estudos Pós-Graduados.
 
-Ao longo da sua carreira académica tem mantido contacto regular com instituições do setor social, tanto no contexto das atividades do CECES como no contexto do ensino graduado, tendo desenvolvido inúmeros projetos de gestão com organizações sociais.
+Ao longo da sua carreira académica tem mantido contacto regular com instituições do setor social, tanto no contexto das atividades do CECES, como no contexto do ensino graduado, tendo desenvolvido inúmeros projetos de gestão com organizações sociais.
 
 Tem sido orador convidado em diversos eventos promovidos por instituições públicas e privadas, com intervenções especialmente centradas nos temas da Ética e da Responsabilidade Social das Empresas, destacando-se, como exemplos, a participação em seminários a convite do Grupo de Reflexão e Apoio à Cidadania Empresarial (GRACE), da Associação Portuguesa de Ética Empresarial (APEE) ou do Instituto Nacional de Reabilitação.
 
@@ -35,5 +35,7 @@ Alguns projetos relevantes:
 Foi investigador responsável, entre 2011 e 2014, do projeto transnacional (Portugal-Espanha-Brasil), financiado pela FCT, com o título A ética dos alunos e a tolerância de professores e instituições perante a fraude académica no ensino superior. Deste projeto resultou um dos mais abrangentes estudos sobre fraude académica em Portugal, envolvendo a participação de docentes e estudantes do ensino superior.
 
 Entre 2013 e 2015, participou no Projeto Sustentabilidade na Ação Social, da Universidade de Coimbra, destinado a repensar e a desenvolver a política e a estratégia de ação social na instituição. Deste projeto resultou uma avaliação e revisão profunda dos serviços sociais prestados pela Universidade de Coimbra, com impactos relevantes na qualidade e extensão da oferta do mais antigo e mais amplo sistema de ação social proporcionado por uma instituição de ensino superior em Portugal.
+
+> Alterado pelo/a ANEXO I do/a [Resolução do Conselho de Ministros n.º 157/2017 - Diário da República n.º 202/2017, Série I de 2017-10-19](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/157-2017-108323924), em vigor a partir de 2017-10-16
 
 > Alterado pelo/a ANEXO do/a [Resolução do Conselho de Ministros n.º 74/2016 - Diário da República n.º 227/2016, Série I de 2016-11-25](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/74-2016-75796639), em vigor a partir de 2016-11-03
