@@ -1,0 +1,7 @@
+###### Artigo 20.º — Acesso e operação das redes
+
+1. Se for caso disso, os Estados-Membros devem avaliar a necessidade de expandir a atual infraestrutura da rede de gás para facilitar a integração do gás de fontes renováveis.
+
+2. Se for caso disso, os Estados-Membros devem exigir que os operadores de redes de transporte e os operadores de redes de distribuição publiquem, normas técnicas nos termos do artigo 8.º da Diretiva 2009/73/CE, nomeadamente no que se refere às normas de ligação à rede que incluam requisitos de qualidade, odor e pressão do gás. Os Estados-Membros devem igualmente exigir que os operadores de sistemas de transporte e os operadores de sistemas de distribuição publiquem as tarifas de ligação ao gás de fontes renováveis, com base em critérios objetivos, transparentes e não discriminatórios.
+
+3. Em função da sua avaliação, incluída nos planos nacionais integrados em matéria de energia e clima nos termos do anexo I do Regulamento (UE) 2018/1999, sobre a necessidade de construir novas infraestruturas para aquecimento e arrefecimento urbano a partir de fontes de energia renováveis de modo a alcançar a meta da União estabelecida no artigo 3.º, n.º 1, da presente diretiva, os Estados-Membros devem, se for caso disso, tomar as medidas necessárias para desenvolver uma infraestrutura de aquecimento e arrefecimento urbano com vista a permitir o desenvolvimento de aquecimento e arrefecimento a partir de grandes centrais de biomassa, de energia solar, de energia ambiente e de energia geotérmica e a partir de calor e frio residuais.

@@ -1,0 +1,9 @@
+###### Artigo 6.º — Estabilidade do apoio financeiro
+
+1. Sem prejuízo das adaptações necessárias para cumprimento dos artigos 107.º e 108.º do TFUE, os Estados-Membros asseguram que o nível, bem como as condições, do apoio concedido aos projetos de energia renovável não sejam revistos de forma a afetar negativamente os direitos adquiridos ao abrigo dos mesmos e a prejudicar a viabilidade económica dos projetos que já beneficiam de apoio.
+
+2. Os Estados-Membros podem adaptar o nível de apoio de acordo com critérios objetivos, desde que esses critérios sejam estabelecidos na conceção inicial do regime de apoio.
+
+3. Os Estados-Membros devem publicar um calendário de longo prazo que preveja a atribuição previsível do apoio, que abranja como referência, pelo menos, os cinco anos seguintes, ou, em caso de restrições de planeamento orçamental, os três anos seguintes, e que inclua prazos indicativos, a frequência dos concursos, se for caso disso, bem como a capacidade e o orçamento previstos, ou o apoio unitário máximo que se prevê atribuir e as tecnologias elegíveis previstas, se aplicável. O referido calendário deve ser atualizado anualmente ou, se necessário, para ter em conta a evolução recente do mercado ou a atribuição previsível do apoio.
+
+4. Os Estados-Membros devem avaliar, pelo menos de cinco em cinco anos, a eficácia dos regimes de apoio à eletricidade de fontes renováveis, bem como os seus principais efeitos distributivos nos diversos grupos de consumidores e nos investimentos. Essa avaliação deve ter em conta os efeitos de eventuais alterações dos regimes de apoio. O planeamento indicativo de longo prazo que rege as decisões sobre o apoio e a conceção de novos apoios deve ter em conta os resultados dessa avaliação. Os Estados-Membros devem incluir a avaliação nas atualizações aplicáveis dos seus planos nacionais integrados em matéria de energia e clima, nos termos do Regulamento (UE) 2018/1999.

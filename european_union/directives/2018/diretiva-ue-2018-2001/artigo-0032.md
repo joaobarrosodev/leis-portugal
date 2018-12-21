@@ -1,0 +1,3 @@
+###### Artigo 32.º — Atos de execução
+
+Os atos de execução a que se referem o artigo 29.º, n.º 3, segundo parágrafo, o artigo 29.º, n.º 8, o artigo 30.º, n.º 5, primeiro parágrafo, n.º 6, segundo parágrafo, e n.º 8, primeiro parágrafo, e o artigo 31.º, n.º 4, primeiro parágrafo, e n.º 6, da presente diretiva, devem ter plenamente em conta as disposições relativas à redução das emissões de gases com efeito de estufa nos termos do artigo 7.º-A da Diretiva 98/70/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/4914966c-6ce4-11e9-9f05-01aa75ed71a1.0021.02/DOC_2#E0007)).
