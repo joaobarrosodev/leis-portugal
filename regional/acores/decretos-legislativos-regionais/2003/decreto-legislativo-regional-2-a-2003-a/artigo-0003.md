@@ -9,3 +9,5 @@
 4 - Caberá à SPRHI, S. A., promover junto das conservatórias competentes o registo dos bens e direitos que lhe pertençam e que estejam legalmente sujeitos a registo.
 
 5 - O presente diploma constitui título de aquisição bastante, para todos os efeitos legais, incluindo os de registo, dos bens referidos no n.º 2.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 15/2018/A - Diário da República n.º 245/2018, Série I de 2018-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2018-117447719), em vigor a partir de 2018-12-21

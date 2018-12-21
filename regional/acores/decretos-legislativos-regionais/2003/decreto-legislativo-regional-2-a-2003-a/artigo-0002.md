@@ -9,3 +9,5 @@ a) Os poderes para requerer a expropriação por utilidade pública de imóveis 
 b) O direito de utilizar e administrar bens, do domínio público ou privado da Região Autónoma dos Açores, que estejam ou venham a estar afectos ao exercício da sua actividade;
 
 c) Os poderes e prerrogativas da Região Autónoma dos Açores quanto à protecção, desocupação, demolição e defesa administrativa da posse de terrenos e ou instalações que lhe estejam afectos e das obras por si contratadas, podendo ainda, nos termos da lei, ocupar temporariamente os terrenos de particulares de que necessite para estaleiros, depósitos de materiais, alojamento de pessoal operário e instalação de escritórios, sem prejuízo do direito à indemnização a que houver lugar.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 15/2018/A - Diário da República n.º 245/2018, Série I de 2018-12-20](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/15-2018-117447719), em vigor a partir de 2018-12-21
