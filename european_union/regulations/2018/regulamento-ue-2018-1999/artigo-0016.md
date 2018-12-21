@@ -1,0 +1,3 @@
+###### Artigo 16.º — Plano estratégico para o metano
+
+Dado o elevado potencial de aquecimento global do metano e o seu tempo de vida relativamente curto na atmosfera, a Comissão deve analisar as implicações, em termos de execução de políticas e medidas, para fins de redução do impacto a curto e médio prazo das emissões de metano nas emissões de gases com efeito de estufa da União. Tendo em conta os objetivos da economia circular, conforme adequado, a Comissão deve considerar as opções políticas para dar rapidamente resposta às emissões de metano e apresentar um plano estratégico da União para o metano, como parte integrante da estratégia de longo prazo da União referida no artigo 15.º.

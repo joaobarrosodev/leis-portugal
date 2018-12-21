@@ -1,0 +1,3 @@
+###### Artigo 11.º — Diálogo a vários níveis sobre clima e energia
+
+Cada Estado-Membro deve estabelecer, de acordo com as regras nacionais, um diálogo a vários níveis sobre clima e energia no qual as autoridades locais, as organizações da sociedade civil, as empresas, os investidores, outras partes interessadas relevantes e o público em geral tenham a possibilidade de participar ativamente e debater os diferentes cenários previstos para as políticas em matéria de energia e de clima, incluindo a longo prazo, e analisar os progressos realizados, salvo se já possuir uma estrutura para esse efeito. Os planos nacionais integrados em matéria de energia e de clima podem ser debatidos no âmbito desse diálogo.
