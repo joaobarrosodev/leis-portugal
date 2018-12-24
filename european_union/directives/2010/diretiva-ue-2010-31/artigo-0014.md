@@ -1,17 +1,31 @@
-###### Artigo 14.º — Inspecção dos sistemas de aquecimento
+###### Artigo 14.º — Inspeção dos sistemas de aquecimento
 
-1. Os Estados-Membros estabelecem as medidas necessárias para a realização de inspecções periódicas às partes acessíveis dos sistemas utilizados para o aquecimento de edifícios, nomeadamente o gerador de calor, o sistema de controlo e a bomba ou bombas de circulação, com caldeiras de potência nominal útil, para fins de aquecimento de espaços, superior a 20 kW. As inspecções incluem uma avaliação do rendimento da caldeira e da adequação da sua capacidade em função das necessidades de aquecimento do edifício. A avaliação da adequação da capacidade da caldeira não precisa de ser repetida se não forem efectuadas modificações no sistema de aquecimento ou em algo que altere as necessidades de aquecimento do edifício.
+1. Os Estados-Membros estabelecem as medidas necessárias para a realização de inspeções periódicas às partes acessíveis dos sistemas de aquecimento ou dos sistemas combinados de aquecimento e ventilação, com potência nominal útil superior a 70 kW, nomeadamente o gerador de calor, o sistema de controlo e a bomba ou bombas de circulação utilizados para o aquecimento de edifícios. As inspeções incluem uma avaliação do rendimento e do dimensionamento do gerador de calor em função das necessidades de aquecimento do edifício e têm em conta, se for caso disso, as capacidades do sistema de aquecimento ou do sistema combinado de aquecimento e ventilação para otimizar o seu desempenho em condições de funcionamento típicas ou normais.
 
-Os Estados-Membros podem reduzir a frequência dessas inspecções ou aligeirá-las, conforme adequado, sempre que exista um sistema electrónico de monitorização e controlo.
+Caso não sejam efetuadas alterações no sistema de aquecimento, no sistema combinado de aquecimento e ventilação ou não se alterarem as necessidades de aquecimento do edifício, após ter sido realizada uma inspeção nos termos do presente número, os Estados-Membros podem decidir não tornar obrigatória a repetição da avaliação do dimensionamento do gerador.
 
-2. Os Estados-Membros podem estabelecer frequências de inspecção diferentes em função do tipo e da potência nominal útil do sistema de aquecimento, tendo devidamente em conta os custos da inspecção do sistema de aquecimento e as poupanças de energia estimadas susceptíveis de resultar da inspecção.
+2. Os sistemas técnicos dos edifícios explicitamente abrangidos por um critério de desempenho energético acordado ou por um acordo contratual que preveja um nível acordado de melhoria da eficiência energética, como, por exemplo, um contrato de desempenho energético ou que sejam operados por empresas de serviços de abastecimento público ou por um operador de rede, estando, por conseguinte, sujeitos a medidas de monitorização do desempenho do sistema, estão isentos do cumprimento dos requisitos estabelecidos no n.º 1, desde que o impacto geral desta abordagem seja equivalente ao que resulta da aplicação do n.º 1.
 
-3. Os sistemas de aquecimento com caldeiras de potência nominal útil superior a 100 kW devem ser inspeccionados pelo menos de dois em dois anos.
+3. Em alternativa ao n.º 1, e desde que o impacto geral desta abordagem seja equivalente ao que resulta da aplicação do n.º 1, os Estados-Membros podem decidir tomar medidas para assegurar que os utilizadores sejam aconselhados sobre a substituição dos geradores de calor, outras alterações ao sistema de aquecimento ou ao sistema combinado de aquecimento e ventilação e sobre soluções alternativas para avaliar o rendimento e o dimensionamento adequado desses sistemas.
 
-Para as caldeiras a gás, este período pode ser aumentado para quatro anos.
+Antes de aplicarem as medidas alternativas referidas no primeiro parágrafo do presente número, em relatório a apresentar à Comissão, cada Estado-Membro deve documentar a equivalência entre o impacto dessas medidas e o impacto das medidas a que se refere o n.º 1.
 
-4. Em vez de aplicarem os n.^os^ 1, 2 e 3, os Estados-Membros podem decidir tomar medidas para assegurar que sejam fornecidas aos utilizadores recomendações sobre a substituição das caldeiras, sobre outras alterações ao sistema de aquecimento e sobre soluções alternativas para avaliar a eficiência e a potência adequada da caldeira. O impacto geral desta abordagem é equivalente ao que resulta do disposto nos n.^os^ 1, 2 e 3.
+Esse relatório deve ser apresentado à Comissão como parte do plano nacional integrado em matéria de energia e de clima dos Estados-Membros, a que se refere o artigo 3.º do Regulamento (UE) 2018/1999.
 
-Os Estados-Membros que decidam aplicar as medidas referidas no primeiro parágrafo devem apresentar à Comissão, até 30 de Junho de 2011, um relatório sobre a equivalência entre essas medidas e as medidas a que se referem os n.^os^ 1, 2 e 3 do presente artigo. Os Estados-Membros apresentam estes relatórios à Comissão de três em três anos. Os relatórios podem ser incluídos nos planos de acção para a eficiência energética a que se refere o n.º 2 do artigo 14.º da Directiva 2006/32/CE.
+4. Os Estados-Membros estabelecem os requisitos necessários para assegurar que, se técnica e economicamente viável, os edifícios não residenciais cuja potência nominal útil ou potência do sistema de aquecimento ou do sistema combinado de aquecimento e ventilação seja superior a 290kW, estejam, equipados com sistemas de automatização e controlo até 2025.
 
-5. Após receber o relatório nacional de um Estado-Membro sobre a aplicação da opção descrita no n.º 4, a Comissão pode solicitar mais informações específicas acerca dos requisitos e da equivalência das medidas estabelecidas nesse número. Nesse caso, o Estado-Membro em causa apresenta as informações solicitadas, ou propõe alterações, num prazo de nove meses.
+Os sistemas de automatização e controlo dos edifícios devem ter capacidade para:
+
+a) Monitorizar, registar e analisar continuamente o consumo de energia, e permitir a sua regulação contínua;
+
+b) Proceder à análise comparativa da eficiência energética do edifício, detetar perdas de eficiência dos sistemas técnicos do edifício e informar a pessoa responsável pelas instalações ou pela gestão técnica do edifício sobre as possibilidades de melhoria da eficiência energética; e
+
+c) Permitir a comunicação com sistemas técnicos ligados e outros equipamentos no interior do edifício e assegurar a interoperabilidade com sistemas técnicos de edifícios com diferentes tipos de tecnologias exclusivas, dispositivos e fabricantes.
+
+5. Os Estados-Membros podem estabelecer requisitos destinados a assegurar que os edifícios residenciais estejam equipados com:
+
+a) A funcionalidade de monitorização eletrónica contínua capaz de medir a eficiência dos sistemas e informar os proprietários ou gestores de edifícios de uma eventual diminuição significativa dessa eficiência ou da necessidade de assistência técnica aos sistemas; e
+
+b) Funcionalidades de controlo eficazes para otimizar a geração, distribuição, armazenamento e utilização da energia.
+
+6. Os edifícios que cumpram o disposto nos n.^os^ 4 ou 5 estão isentos do cumprimento dos requisitos estabelecidos no n.º 1.

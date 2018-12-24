@@ -8,4 +8,4 @@ Os Estados-Membros tomam, além disso, as medidas necessárias para assegurar qu
 
 Os Estados-Membros determinam esses requisitos mínimos de desempenho energético em conformidade com o artigo 4.º
 
-No que diz respeito aos edifícios sujeitos a grandes renovações, os Estados-Membros incentivam a análise e tomada em consideração dos sistemas alternativos de elevada eficiência a que se refere o n.º 1 do artigo 6.º, na medida em que tal seja possível do ponto de vista técnico, funcional e económico.
+No que diz respeito aos edifícios sujeitos a grandes renovações, os Estados-Membros incentivam a introdução de sistemas alternativos altamente eficientes, se tal for exequível do ponto de vista técnico, funcional e economicamente viável, que proporcionem condições climáticas saudáveis no interior dos edifícios, e que façam face aos riscos relacionados com incêndios e com uma intensa atividade sísmica.

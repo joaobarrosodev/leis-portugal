@@ -1,0 +1,3 @@
+###### Artigo 19.º-A — Estudo de viabilidade
+
+Antes de 2020, a Comissão finaliza um estudo de viabilidade que clarifique as possibilidades e o calendário de introdução de inspeções aos sistemas de ventilação autónomos e de um passaporte facultativo de renovação de edifícios que seja complementar aos certificados de desempenho energético, a fim de proporcionar um roteiro a longo prazo e por etapas para a renovação de edifícios específicos com base em critérios de qualidade, na sequência de uma auditoria energética, e que descreva as medidas e obras de renovação pertinentes para melhorar o desempenho energético.

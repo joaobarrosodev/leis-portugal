@@ -1,15 +1,33 @@
-###### Artigo 15.º — Inspecção dos sistemas de ar condicionado
+###### Artigo 15.º — Inspeção dos sistemas de ar condicionado
 
-1. Os Estados-Membros estabelecem as medidas necessárias para a realização de inspecções periódicas às partes acessíveis dos sistemas de ar condicionado com potência nominal útil superior a 12 kW. As inspecções incluem uma avaliação do rendimento do sistema de ar condicionado e da adequação da sua potência em função dos requisitos de climatização do edifício. A avaliação da adequação da potência do sistema de ar condicionado não precisa de ser repetida se não forem efectuadas modificações no sistema ou em algo que altere as necessidades de arrefecimento do edifício.
+1. Os Estados-Membros estabelecem as medidas necessárias para a realização de inspeções periódicas às partes acessíveis dos sistemas de ar condicionado ou dos sistemas combinados de ar condicionado e ventilação com potência nominal útil superior a 70 kW. As inspeções incluem uma avaliação do rendimento do sistema de ar condicionado e do seu dimensionamento em função das necessidades de climatização do edifício e têm em conta, se for caso disso, as capacidades do sistema de ar condicionado ou do sistema combinado de ar condicionado e ventilação para otimizar o seu desempenho em condições de funcionamento típicas ou normais.
 
-Os Estados-Membros podem reduzir a frequência dessas inspecções ou aligeirá-las, conforme adequado, sempre que exista um sistema electrónico de monitorização e controlo.
+Caso não sejam efetuadas alterações no sistema de ar condicionado ou no sistema combinado de ar condicionado e ventilação ou não se alterarem as necessidades de climatização do edifício após ter sido realizada uma inspeção nos termos do presente número, os Estados-Membros podem decidir não tornar obrigatória a repetição da avaliação do dimensionamento do sistema de ar condicionado.
 
-2. Os Estados-Membros podem estabelecer frequências de inspecção diferentes em função do tipo e da potência nominal útil do sistema de ar condicionado, tendo devidamente em conta os custos da inspecção do sistema de ar condicionado e as poupanças de energia estimadas susceptíveis de resultar da inspecção.
+Os Estados-Membros que mantiverem requisitos mais rigorosos nos termos do artigo 1.º, n.º 3, ficam isentos da obrigação de os notificar à Comissão.
 
-3. Ao estabelecerem as medidas referidas nos n.^os^ 1 e 2 do presente artigo, os Estados-Membros asseguram, tanto quanto económica e tecnicamente viável, que as inspecções sejam efectuadas em consonância com a inspecção dos sistemas de aquecimento e de outros sistemas técnicos a que se refere o artigo 14.º da presente directiva, e com a inspecção de fugas a que se refere o Regulamento (CE) n.º 842/2006 do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativo a determinados gases fluorados com efeito de estufa [([^17])](http://publications.europa.eu/resource/cellar/3d6e31e5-6fcc-48df-8b49-bcfed2164774.0018.02/DOC_1#ntr17-L_2010153PT.01001301-E0017).
+2. Os sistemas técnicos dos edifícios explicitamente abrangidos por um critério de desempenho energético acordado ou por um acordo contratual que preveja um nível acordado de melhoria da eficiência energética, como, por exemplo, um contrato de desempenho energético ou que sejam operados por empresas de serviços de abastecimento público ou por um operador de rede, estando, por conseguinte, sujeitos a medidas de monitorização do desempenho do sistema, estão isentos do cumprimento dos requisitos estabelecidos no n.º 1, desde que o impacto geral desta abordagem seja equivalente ao que resulta da aplicação do n.º 1.
 
-4. Em vez de aplicarem os n.^os^ 1 e 2, os Estados-Membros podem decidir tomar medidas para assegurar que os utilizadores sejam aconselhados quanto à substituição dos sistemas de ar condicionado ou quanto a outras modificações do sistema de ar condicionado, o que pode passar por inspecções para avaliar a eficiência e a potência adequada do sistema de ar condicionado. O impacto geral desta abordagem é equivalente ao que resulta do disposto nos n.^os^ 1, 2 e 3.
+3. Em alternativa ao n.º 1, e desde que o impacto geral desta abordagem seja equivalente ao que resulta da aplicação do n.º 1, os Estados-Membros podem decidir tomar medidas para assegurar que os utilizadores sejam aconselhados sobre a substituição dos sistemas de ar condicionado ou dos sistemas combinados de ar condicionado e ventilação, sobre outras alterações ao sistema de ar condicionado ou ao sistema combinado de ar condicionado e ventilação e sobre soluções alternativas para avaliar o rendimento e o dimensionamento adequado desses sistemas.
 
-Os Estados-Membros que decidam aplicar as medidas referidas no primeiro parágrafo devem apresentar à Comissão, até 30 de Junho de 2011, um relatório sobre a equivalência entre essas medidas e as medidas a que se referem os n.^os^ 1, 2 e 3 do presente artigo. Os Estados-Membros apresentam estes relatórios à Comissão de três em três anos. Os relatórios podem ser incluídos nos planos de acção para a eficiência energética a que se refere o n.º 2 do artigo 14.º da Directiva 2006/32/CE.
+Antes de aplicarem as medidas alternativas referidas no primeiro parágrafo do presente número, em relatório a apresentar à Comissão, cada Estado-Membro, deve documentar a equivalência entre o impacto dessas medidas e o das medidas a que se refere o n.º 1.
 
-5. Após receber o relatório nacional de um Estado-Membro sobre a aplicação da opção descrita no n.º 4, a Comissão pode solicitar mais informações específicas acerca dos requisitos e da equivalência das medidas estabelecidas nesse número. Nesse caso, o Estado-Membro em causa apresenta as informações solicitadas, ou propõe alterações, num prazo de nove meses.
+Esse relatório deve ser apresentado à Comissão como parte do plano nacional integrado em matéria de energia e de clima dos Estados-Membros, a que se refere o artigo 3.º do Regulamento (UE) 2018/1999.
+
+4. Os Estados-Membros estabelecem os requisitos necessários para assegurar que, se técnica e economicamente viável, os edifícios não residenciais cujos sistemas de ar condicionado ou sistemas combinados de ar condicionado e ventilação tenham uma potência nominal útil superior a 290 kW, estejam, equipados com sistemas de automatização e controlo até 2025.
+
+Os sistemas de automatização e controlo dos edifícios devem ter capacidade para:
+
+a) Monitorizar, registar e analisar continuamente o consumo de energia, e permitir a sua regulação contínua;
+
+b) Proceder à análise comparativa da eficiência energética do edifício, detetar perdas de eficiência dos sistemas técnicos do edifício e informar a pessoa responsável pelas instalações ou pela gestão técnica do edifício sobre as possibilidades de melhoria da eficiência energética; e
+
+c) Permitir a comunicação com sistemas técnicos ligados e outros equipamentos no interior do edifício e assegurar a interoperabilidade com sistemas técnicos de edifícios com diferentes tipos de tecnologias exclusivas, dispositivos e fabricantes.
+
+5. Os Estados-Membros podem estabelecer requisitos destinados a assegurar que os edifícios residenciais estejam equipados com:
+
+a) A funcionalidade de monitorização eletrónica contínua capaz de medir a eficiência dos sistemas e informar os proprietários ou gestores de edifícios de uma eventual diminuição significativa dessa eficiência ou da necessidade de assistência técnica aos sistemas; e
+
+b) Funcionalidades de controlo eficazes para otimizar a geração, distribuição, armazenamento e utilização da energia.
+
+6. Os edifícios que cumpram o disposto nos n.^os^ 4 ou 5 estão isentos do cumprimento dos requisitos estabelecidos no n.º 1.

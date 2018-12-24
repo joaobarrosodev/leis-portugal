@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-06-18 | Directiva 2010/31/UE do Parlamento Europeu e do Conselho, de 19 de Maio de 2010 |
+| 2018-12-24 | DIRETIVA (UE) 2018/844 e mais 1 ato |

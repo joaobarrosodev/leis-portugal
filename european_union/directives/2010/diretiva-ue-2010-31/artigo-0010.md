@@ -20,6 +20,20 @@ c) A coordenação dos planos de financiamento da União e nacionais e de outras
 
 Com base nessa análise, e em conformidade com o quadro financeiro plurianual, a Comissão pode apresentar ao Parlamento Europeu e ao Conselho, se o considerar apropriado, propostas respeitantes a instrumentos da União.
 
-6. Ao concederem incentivos para a construção ou para as grandes renovações de edifícios, os Estados-Membros tomam em conta os níveis óptimos de rentabilidade do desempenho energético.
+6. Os Estados-Membros fazem depender as medidas financeiras que adotarem para a melhoria da eficiência energética aquando da renovação dos edifícios das poupanças de energia planeadas ou conseguidas, tal como determinadas por um ou mais dos seguintes critérios:
+
+a) Desempenho energético dos equipamentos ou materiais utilizados para a renovação. Nesse caso, os equipamentos ou materiais utilizados para a renovação são instalados por um instalador com o nível adequado de certificação ou qualificação;
+
+b) Valores-padrão para o cálculo das poupanças de energia nos edifícios;
+
+c) Melhoria conseguida com essa renovação, comparando os certificados de desempenho energético emitidos antes e depois da renovação;
+
+d) Resultados de uma auditoria energética;
+
+e) Resultados de outro método pertinente, transparente e proporcionado que evidencie a melhoria do desempenho energético.
+
+6-A. As bases de dados referentes aos certificados de desempenho energético permitem recolher dados sobre o consumo de energia medido ou calculado dos edifícios abrangidos, inclusive, pelo menos, dos edifícios públicos para os quais tenha sido emitido, nos termos do artigo 13.º, um certificado de desempenho energético a que se refere o artigo 12.º
+
+6-B. Pelo menos os dados agregados e anonimizados de acordo com os requisitos da União e nacionais em matéria de proteção de dados são facultados, a pedido, para fins estatísticos e de investigação bem como ao proprietário do edifício.
 
 7. O disposto na presente directiva não impede os Estados-Membros de concederem incentivos para edifícios novos, para renovações ou para componentes que excedam os níveis óptimos de rentabilidade.

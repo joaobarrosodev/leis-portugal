@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros tomam as medidas necessárias para informar os proprietários ou os inquilinos dos edifícios ou das fracções autónomas sobre os vários métodos e práticas que contribuem para a melhoria do desempenho energético.
 
-2. Os Estados-Membros facultam aos proprietários ou aos inquilinos dos edifícios, em especial, informações sobre os certificados de desempenho energético e os relatórios de inspecção, sobre a sua finalidade e os seus objectivos, sobre as formas rentáveis de melhorar o desempenho energético do edifício e, se for caso disso, sobre os instrumentos financeiros disponíveis para melhorar o desempenho energético do edifício.
+2. Os Estados-Membros facultam aos proprietários ou aos inquilinos dos edifícios, em especial, informações sobre os certificados de desempenho energético, sobre a sua finalidade e os seus objetivos, sobre medidas rentáveis e, se for caso disso, instrumentos financeiros, para melhorar o desempenho energético do edifício, e ainda sobre a substituição de caldeiras a combustíveis fósseis por alternativas mais sustentáveis. Os Estados-Membros facultam as informações através de meios de aconselhamento acessíveis e transparentes, tais como aconselhamento sobre renovações e balcões únicos.
 
 A pedido dos Estados-Membros, a Comissão apoia os Estados-Membros na realização de campanhas de informação para efeitos do n.º 1 e do primeiro parágrafo do presente número, que podem ser objecto de programas da União.
 

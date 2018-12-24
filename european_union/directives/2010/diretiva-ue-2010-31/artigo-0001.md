@@ -8,7 +8,7 @@ a) Ao quadro geral comum para uma metodologia de cálculo do desempenho energét
 
 b) À aplicação de requisitos mínimos para o desempenho energético dos edifícios novos e das fracções autónomas novas;
 
-c) À aplicação de requisitos mínimos para o desempenho energético dos: i) edifícios existentes, fracções autónomas e componentes de edifícios sujeitos a grandes renovações, ii) elementos construtivos da envolvente dos edifícios com impacto significativo no desempenho energético da envolvente quando forem renovados ou substituídos, e iii) sistemas técnicos dos edifícios quando for instalado um novo sistema ou quando o sistema existente for substituído ou melhorado;
+c) À aplicação de requisitos mínimos para o desempenho energético dos:
 
 i) edifícios existentes, fracções autónomas e componentes de edifícios sujeitos a grandes renovações,
 
