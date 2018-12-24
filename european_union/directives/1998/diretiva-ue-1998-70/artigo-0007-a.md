@@ -6,7 +6,7 @@ No caso dos fornecedores de biocombustíveis destinados a ser utilizados na avia
 
 A partir de 1 de Janeiro de 2011, os fornecedores devem apresentar anualmente à autoridade designada pelo Estado-Membro um relatório sobre a intensidade dos gases com efeito de estufa dos combustíveis e da energia fornecidos em cada Estado-Membro, prestando, no mínimo, informações sobre os seguintes elementos:
 
-a) O volume total de cada tipo de combustível ou de energia fornecidos, com indicação do local de aquisição e da origem desses produtos; e
+a) O volume total de cada tipo de combustível ou energia fornecido; e
 
 b) As emissões de gases com efeito de estufa ao longo do ciclo de vida, por unidade de energia;
 
@@ -14,7 +14,7 @@ Os Estados-Membros devem garantir que os relatórios sejam sujeitos a verificaç
 
 Se for caso disso, a Comissão emite orientações para a aplicação do disposto no presente número.
 
-2. Os Estados-Membros devem exigir aos fornecedores que reduzam, até 31 de Dezembro de 2020, de forma tão gradual quanto possível, até 10 % das emissões de gases com efeito de estufa ao longo do ciclo de vida, por unidade de energia de combustível e de energia fornecida, por comparação com as normas mínimas para os combustíveis referidas na alínea b) do n.º 5. Esta redução é constituída pelos seguintes elementos:
+2. Os Estados-Membros devem exigir aos fornecedores que reduzam, até 31 de dezembro de 2020, de forma tão gradual quanto possível, até 10 % as emissões de gases com efeito de estufa ao longo do ciclo de vida, por unidade de energia de combustível e de energia fornecida, por comparação com as normas mínimas para os combustíveis estabelecidas no anexo II da Diretiva (UE) 2015/652 do Conselho. Esta redução deve consistir no seguinte:
 
 a) 6 % até 31 de Dezembro de 2020. Os Estados-Membros podem exigir aos fornecedores, para o efeito, que cumpram os seguintes objectivos intercalares: 2 % até 31 de Dezembro de 2014 e 4 % até 31 de Dezembro de 2017;
 
@@ -24,7 +24,7 @@ i) o fornecimento de energia no sector dos transportes para utilização em qual
 
 ii) a utilização de qualquer tecnologia (incluindo a captura e o armazenamento de carbono) capaz de reduzir as emissões de gases com efeito de estufa ao longo do ciclo de vida, por unidade de energia de combustível ou de energia fornecida;
 
-c) 2 % adicionais, enquanto objectivo indicativo a atingir até 31 de Dezembro de 2020, nos termos da alínea i) do n.º 1 do artigo 9.º, mediante a utilização de créditos adquiridos através do Mecanismo de Desenvolvimento Limpo do Protocolo de Quioto, nas condições definidas na Directiva 2003/87/CE, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^19^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0019)), para reduzir as emissões no sector do abastecimento de combustíveis.
+c) 2 % adicionais, enquanto objectivo indicativo a atingir até 31 de Dezembro de 2020, nos termos da alínea i) do n.º 1 do artigo 9.º, mediante a utilização de créditos adquiridos através do Mecanismo de Desenvolvimento Limpo do Protocolo de Quioto, nas condições definidas na Directiva 2003/87/CE, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^7^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0007)), para reduzir as emissões no sector do abastecimento de combustíveis.
 
 Os Estados-Membros podem prever que a contribuição máxima dos biocombustíveis produzidos a partir de cereais e de outras culturas ricas em amido, de culturas açucareiras e oleaginosas e de culturas feitas como culturas principais essencialmente para fins energéticos em terrenos agrícolas, para efeitos de cumprimento do objetivo referido no primeiro parágrafo do presente número, não seja superior à contribuição máxima prevista no artigo 3.º, n.º 4, segundo parágrafo, alínea d), da Diretiva 2009/28/CE.
 

@@ -1,6 +1,6 @@
-### Parte A. Estimativas provisórias das emissões de biocombustíveis decorrentes da alteração indireta do uso do solo (gCO2eq/MJ) ([^27^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0040))
+### Parte A. Estimativas provisórias das emissões de biocombustíveis decorrentes da alteração indireta do uso do solo (gCO2eq/MJ) ([^15^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0028))
 
-| Grupo de matérias-primas | Média [(^1^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0041) | Variância de percentis resultante da análise de sensibilidade [(^2^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0042) |
+| Grupo de matérias-primas | Média [(^1^)](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0029) | Variância de percentis resultante da análise de sensibilidade [(^2^)](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0030) |
 | --- | --- | --- |
 | Cereais e outras culturas ricas em amido | 12 | 8 a 16 |
 | Açúcares | 13 | 4 a 17 |

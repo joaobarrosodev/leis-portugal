@@ -17,7 +17,7 @@
 | biodiesel de soja | 40 % | 31 % |
 | Biodiesel de óleo de palma (processo não especificado) | 36 % | 19 % |
 | Biodiesel de óleo de palma (processo com captura de metano na produção de óleo) | 62 % | 56 % |
-| Biodiesel de óleo vegetal ou animal [(^1^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0034) residual | 88 % | 83 % |
+| Biodiesel de óleo vegetal ou animal [(^1^)](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0022) residual | 88 % | 83 % |
 | Óleo vegetal, tratado com hidrogénio, de colza | 51 % | 47 % |
 | Óleo vegetal, tratado com hidrogénio, de girassol | 65 % | 62 % |
 | Óleo vegetal, tratado com hidrogénio, de óleo de palma (processo não especificado) | 40 % | 26 % |
@@ -26,4 +26,4 @@
 | Biogás produzido a partir de resíduos orgânicos urbanos, como gás natural comprimido | 80 % | 73 % |
 | Biogás produzido a partir de estrume húmido, como gás natural comprimido | 84 % | 81 % |
 | Biogás produzido a partir de estrume seco, como gás natural comprimido | 86 % | 82 % |
-| (^1^)Não inclui óleo animal fabricado a partir de subprodutos de origem animal classificados como matérias da categoria 3 nos termos do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano [(^2^)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0035) (^2^)JO L 273 de 10.10.2002, p. 1. |  |  |
+| (^*1^)Não inclui óleo animal fabricado a partir de subprodutos de origem animal classificados como matérias da categoria 3 nos termos do Regulamento (CE) n.º 1774/2002 do Parlamento Europeu e do Conselho, de 3 de Outubro de 2002, que estabelece regras sanitárias relativas aos subprodutos animais não destinados ao consumo humano [(^1^)](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0023) (^1^)JO L 273 de 10.10.2002, p. 1. |  |  |

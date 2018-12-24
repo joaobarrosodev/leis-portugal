@@ -2,11 +2,11 @@
 
 Para efeitos da presente directiva, entende-se por:
 
-1. «Gasolina», qualquer óleo mineral volátil destinado ao funcionamento de motores de combustão interna de ignição comandada para a propulsão de veículos e abrangidos pelos códigos NC 2710 11 41, 2710 11 45, 2710 11 49, 2710 11 51 e 2710 11 59 ([^13^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0013)).
+1. «Gasolina», qualquer óleo mineral volátil destinado ao funcionamento de motores de combustão interna de ignição comandada para a propulsão de veículos e abrangidos pelos códigos NC 2710 11 41, 2710 11 45, 2710 11 49, 2710 11 51 e 2710 11 59 ([^1^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0001)).
 
-2. «Combustível para motores de ignição por compressão», os gasóleos abrangidos pelo código NC 2710 19 41 [(13)](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0013), e utilizados para a propulsão dos veículos a que se referem as Directivas 70/220/CEE e 88/77/CEE.
+2. «Combustível para motores de ignição por compressão», os gasóleos abrangidos pelo código NC 2710 19 41 [(1)](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0001), e utilizados para a propulsão dos veículos a que se referem as Directivas 70/220/CEE e 88/77/CEE.
 
-3. «Gasóleos para máquinas móveis não rodoviárias (incluindo as embarcações de navegação interior), tractores agrícolas e florestais e embarcações de recreio», os combustíveis líquidos derivados do petróleo abrangidos pelos códigos CN 2710 19 41 e 2710 19 45 ([^14^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0014)), destinados a utilização em motores de ignição por compressão referidos nas Directivas 94/25/CE ([^15^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0015)), 97/68/CE ([^16^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0016)) e 2000/25/CE ([^17^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0017)) do Parlamento Europeu e do Conselho.
+3. «Gasóleos para máquinas móveis não rodoviárias (incluindo as embarcações de navegação interior), tractores agrícolas e florestais e embarcações de recreio», os combustíveis líquidos derivados do petróleo abrangidos pelos códigos CN 2710 19 41 e 2710 19 45 ([^2^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0002)), destinados a utilização em motores de ignição por compressão referidos nas Directivas 94/25/CE ([^3^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0003)), 97/68/CE ([^4^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0004)) e 2000/25/CE ([^5^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0005)) do Parlamento Europeu e do Conselho.
 
 4. «Regiões ultraperiféricas», França, no que se refere aos departamentos franceses ultramarinos, Portugal, no que se refere aos Açores e à Madeira, e Espanha no que se refere às Ilhas Canárias.
 
@@ -18,7 +18,7 @@ Para efeitos da presente directiva, entende-se por:
 
 8. «Fornecedor», a entidade responsável pela passagem do combustível ou da energia através de um entreposto fiscal para a cobrança do imposto especial de consumo ou, quando este imposto não seja devido, qualquer outra entidade competente designada por um Estado-Membro.
 
-9. «Biocombustíveis», o definido na Directiva 2009/28/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009 relativa à promoção da utilização de energia proveniente de fontes renováveis ([^18^](http://publications.europa.eu/resource/cellar/9ecb0336-545d-42c6-aa26-da6b704080aa.0015.02/DOC_1#E0018)).
+9. «Biocombustíveis», o definido na Directiva 2009/28/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009 relativa à promoção da utilização de energia proveniente de fontes renováveis ([^6^](http://publications.europa.eu/resource/cellar/2e2956b2-3436-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0006)).
 
 10. «Combustíveis líquidos e gasosos renováveis de origem não biológica para os transportes», combustíveis líquidos ou gasosos, com exceção dos biocombustíveis, cujo teor energético provém de fontes de energia renováveis distintas da biomassa e que são usados nos transportes.
 
