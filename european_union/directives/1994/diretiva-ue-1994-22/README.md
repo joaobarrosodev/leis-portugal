@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1994-06-30 | Directiva 94/22/CE do Parlamento Europeu e do Conselho, de 30 de Maio de 1994 |
+| 2018-12-24 | REGULAMENTO (UE) 2018/1999 |
