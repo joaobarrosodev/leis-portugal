@@ -1,3 +1,0 @@
-###### Artigo 29.º — Relatório da Comissão
-
-A Comissão acompanha a aplicação do presente regulamento. No seu relatório, apresentado nos termos do n.º 6 do artigo 52.º da Directiva 2009/73/CE, a Comissão também se deve pronunciar sobre a experiência adquirida com a aplicação do presente regulamento. O relatório deve analisar nomeadamente até que ponto o presente regulamento conseguiu assegurar condições de acesso às redes de transporte de gás não discriminatórias e que reflictam devidamente os custos, contribuindo para a liberdade de escolha dos clientes num mercado interno plenamente funcional e para a segurança do abastecimento a longo prazo. Se necessário, o relatório é acompanhado de propostas e/ou recomendações adequadas.

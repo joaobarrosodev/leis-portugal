@@ -58,8 +58,6 @@
 
 [Artigo 28.º — Procedimento de comité](artigo-0028.md)
 
-[Artigo 29.º — Relatório da Comissão](artigo-0029.md)
-
 [Artigo 30.º — Derrogações e isenções](artigo-0030.md)
 
 [Artigo 31.º — Revogações](artigo-0031.md)
@@ -108,20 +106,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 23.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0002)) JO C 172 de 5.7.2008, p. 55.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 9 de Julho de 2008 (ainda não publicada no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 (JO C 75 E de 31.3.2009, p 38) e posição do Parlamento Europeu de 22 de Abril de 2009 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2009.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0004)) JO L 176 de 15.7.2003, p. 57.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0005)) JO L 289 de 3.11.2005, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0006)) Ver página 94 do presente Jornal Oficial.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0007)) Ver página 1 do presente Jornal Oficial.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#src.E0009)) JO L 115 de 25.4.2013, p. 39.
+> ([^1^](http://publications.europa.eu/resource/cellar/4c8384ea-3456-11e9-8d04-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 115 de 25.4.2013, p. 39.

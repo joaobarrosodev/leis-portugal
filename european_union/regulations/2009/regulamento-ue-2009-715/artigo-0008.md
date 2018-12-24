@@ -58,7 +58,7 @@ l) Eficiência energética no respeitante às redes de gás.
 
 Mais concretamente, o plano de desenvolvimento da rede à escala comunitária deve:
 
-a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no artigo 12.º, n.º 1, e, se for caso disso, os aspetos relativos à União do planeamento das redes que figuram no Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias ([^9^](http://publications.europa.eu/resource/cellar/d0aadfc3-ddf7-4840-b788-563741d511b6.0015.02/DOC_1#E0009)); ser submetido a uma análise custo-benefício de acordo com a metodologia estabelecida tal como previsto no artigo 11.º do referido regulamento;
+a) Basear-se nos planos de investimento nacionais, tendo em conta os planos de investimento regionais referidos no artigo 12.º, n.º 1, e, se for caso disso, os aspetos relativos à União do planeamento das redes que figuram no Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho, de 17 de abril de 2013, relativo às orientações para as infraestruturas energéticas transeuropeias ([^1^](http://publications.europa.eu/resource/cellar/4c8384ea-3456-11e9-8d04-01aa75ed71a1.0020.03/DOC_1#E0001)); ser submetido a uma análise custo-benefício de acordo com a metodologia estabelecida tal como previsto no artigo 11.º do referido regulamento;
 
 b) No tocante às interligações transfronteiriças, basear-se também nas necessidades razoáveis dos utilizadores da rede e incluir compromissos de longo prazo dos investidores referidos nos artigos 14.º e 22.º da Directiva 2009/73/CE; e
 
