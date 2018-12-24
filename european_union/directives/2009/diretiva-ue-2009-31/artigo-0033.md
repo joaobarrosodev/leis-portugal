@@ -2,7 +2,7 @@
 
 Na Directiva 2001/80/CE é inserido o seguinte artigo:
 
-1. Os Estados-Membros asseguram que os operadores de todas as instalações de combustão com potência eléctrica nominal igual ou superior a 300 MW cuja licença inicial de construção ou, na falta de tal procedimento, a licença inicial de exploração tenha sido concedida após a entrada em vigor da Directiva 2009/31/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao armazenamento geológico de dióxido de carbono [()](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#E0004), verifiquem se estão reunidas as seguintes condições:
+1. Os Estados-Membros asseguram que os operadores de todas as instalações de combustão com potência eléctrica nominal igual ou superior a 300 MW cuja licença inicial de construção ou, na falta de tal procedimento, a licença inicial de exploração tenha sido concedida após a entrada em vigor da Directiva 2009/31/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009, relativa ao armazenamento geológico de dióxido de carbono [()](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0004), verifiquem se estão reunidas as seguintes condições:
 
 — disponibilidade de locais de armazenamento adequados,
 

@@ -144,12 +144,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0002)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
+> ([^2^](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho, de 21 de maio de 2013, relativo à criação de um mecanismo de monitorização e de comunicação de informações sobre emissões de gases com efeito de estufa e de comunicação a nível nacional e da União de outras informações relevantes no que se refere às alterações climáticas, e que revoga a Decisão n.º 280/2004/CE (JO L 165 de 18.6.2013, p. 13).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^3^](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0005)) JO L 103 de 25.4.1979, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 103 de 25.4.1979, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#src.E0006)) JO L 206 de 22.7.1992, p. 7.
+> ([^5^](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 206 de 22.7.1992, p. 7.

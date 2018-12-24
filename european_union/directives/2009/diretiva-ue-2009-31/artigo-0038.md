@@ -1,7 +1,5 @@
 ###### Artigo 38.º — Revisão
 
-1. A Comissão transmite ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação da presente directiva no prazo de nove meses a contar da recepção dos relatórios a que se refere o artigo 27.º.
-
 2. No relatório a transmitir até 31 de Março de 2015, a Comissão avalia, com base na experiência adquirida com a aplicação da presente directiva, à luz da experiência adquirida com a CAC e tendo em conta os progressos técnicos e os conhecimentos científicos mais recentes, nomeadamente:
 
 — se se demonstrou suficientemente que o CO2 ficará permanentemente contido, de modo a impedir e reduzir o mais possível os efeitos negativos para o ambiente e os eventuais riscos daí resultantes para a saúde humana, e que a CAC é segura para o ambiente e os seres humanos,

@@ -22,7 +22,7 @@ h) Domínios da envolvente do complexo que podem ser afectados pelo armazenament
 
 i) Distribuição populacional na região que cobre o local de armazenamento;
 
-j) Proximidade de recursos naturais valiosos (incluindo, especialmente, zonas da rede Natura 2000 a que se referem a Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens ([^4^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#E0005)), e a Directiva 92/43/CEE do Conselho, de 21 de Maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens ([^5^](http://publications.europa.eu/resource/cellar/34c684c8-aa92-469d-ae22-af72e5474e89.0015.02/DOC_1#E0006)), água subterrânea potável e hidrocarbonetos);
+j) Proximidade de recursos naturais valiosos (incluindo, especialmente, zonas da rede Natura 2000 a que se referem a Directiva 79/409/CEE do Conselho, de 2 de Abril de 1979, relativa à conservação das aves selvagens ([^4^](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0005)), e a Directiva 92/43/CEE do Conselho, de 21 de Maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens ([^5^](http://publications.europa.eu/resource/cellar/d5ece860-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0006)), água subterrânea potável e hidrocarbonetos);
 
 k) Actividades em torno do complexo de armazenamento e suas possíveis interacções (por exemplo, pesquisa, produção e armazenamento de hidrocarbonetos, utilização geotérmica de aquíferos e utilização de reservas de água subterrâneas);
 
