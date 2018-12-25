@@ -26,7 +26,7 @@ a) Localização em terrenos não privados;
 
 b) As intervenções devem contribuir para a implementação das orientações/medidas preconizadas nos seguintes instrumentos de planeamento:
 
-i) ENAAC;
+i) (Revogada.)
 
 ii) Plano Nacional de Defesa da Floresta contra Incêndios (PNDFCI);
 
@@ -39,5 +39,7 @@ v) Planos municipais e distritais de defesa da floresta contra incêndios;
 11) No caso da tipologia de operações prevista nas subalíneas iv) e v) da alínea a) do ponto 2.1 do n.º 2 do artigo 82.º as intervenções devem ser realizadas em áreas de Muito Alta e de Média perigosidade a incêndios florestais, identificadas na Avaliação Nacional de Risco, nomeadamente na lista de freguesias oficial correspondente a esta classificação (ICNF/ANPC/2014), áreas integradas no Sistema Nacional de Áreas Classificadas, incluindo a Rede Nacional de Áreas Protegidas e a Rede Natura 2000, áreas florestais submetidas a regime florestal (Matas Nacionais e Perímetros Florestais), Baldios ou outras áreas sob gestão da Administração Pública;
 
 12) No caso da tipologia de operações prevista nas subalíneas iii) e iv) da alínea a) do ponto 2.2 do n.º 2 do artigo 82.º as obrigações definidas nas alíneas 10) e 11) do presente artigo para o Continente, são enquadradas nos planos setoriais regionais e nos instrumentos de gestão territorial da Região Autónoma da Madeira, a identificar em sede de aviso.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

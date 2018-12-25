@@ -10,9 +10,11 @@
 
 5 - Os apoios a conceder aos beneficiários para a tipologia de operação prevista na alínea c) do artigo 36.º revestem a natureza de subvenção reembolsável.
 
-6 - Nos casos em que os apoios sejam concedidos a ESE, as subvenções são reembolsáveis a 100 %, não estando o reembolso dependente das economias de energia alcançadas.
+6 - (Revogado.)
 
 7 - Os apoios a conceder à tipologia de operação prevista na alínea d) do artigo 36.º têm a natureza de subvenções não reembolsáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2017 - Diário da República n.º 208/2017, Série I de 2017-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/325-2017-114109938), em vigor a partir de 2017-10-28
 

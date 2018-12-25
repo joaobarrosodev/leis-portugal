@@ -1,3 +1,5 @@
 ###### Artigo 53.º — Objetivos Específicos
 
-Os apoios têm como objetivo específico potenciar o aumento da eficiência energética através do desenvolvimento de redes inteligentes que permitam dotar os consumidores da informação e ferramentas necessárias e criar sinergias tendo em vista a redução de custos, através do apoio ao desenvolvimento de projetos-piloto de sistemas de distribuição inteligente, em concretização das Diretivas 2006/32/CE e 2009/72/CE, contribuindo assim para uma estratégia integrada de promoção da eficiência energética e das energias renováveis, conforme preconizado na Resolução do Conselho de Ministros n.º 20/2013, de 10 de abril, que estabelece o Plano Nacional de Ação para a Eficiência Energética e o PNAER
+(Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

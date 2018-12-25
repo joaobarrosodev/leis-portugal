@@ -8,9 +8,11 @@
 
 4 - As tipologias de operações de investimento exclusivamente dirigido à climatização e ou à iluminação, previstas nas subalíneas iii) e iv) da alínea a) do artigo 29.º, são apoiadas unicamente através de subvenção reembolsável.
 
-5 - Os apoios a conceder às ESE revestem a natureza de instrumentos financeiros, sendo reembolsáveis a 100 %, não estando o reembolso dependente das economias de energia alcançadas, e realizados através de um instrumento financeiro.
+5 - (Revogado.)
 
 6 - Os apoios a conceder às tipologias de operações previstas nas alíneas c) e d) do artigo 29.º têm a natureza de subvenções não reembolsáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2017 - Diário da República n.º 208/2017, Série I de 2017-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/325-2017-114109938), em vigor a partir de 2017-10-28
 

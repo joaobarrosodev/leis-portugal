@@ -18,6 +18,8 @@ g) Empresas concessionárias municipais, intermunicipais ou multimunicipais;
 
 h) Outras entidades mediante protocolo ou outras formas de cooperação com as entidades identificadas nas alíneas anteriores;
 
-i) Organismo que implementa o instrumento financeiro, no caso das operações destinadas a proporcionar a otimização e gestão eficiente de ativos.
+i) (Revogada.)
 
 2 - As entidades que se enquadrem no número anterior do presente artigo podem submeter operações em parceria devendo, nesta situação, designar um líder que assumirá perante a Autoridade de Gestão o estatuto de beneficiário, independentemente das relações que o mesmo estabelecer com os outros parceiros na operação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

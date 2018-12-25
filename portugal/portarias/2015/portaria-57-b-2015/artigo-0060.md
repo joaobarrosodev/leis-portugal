@@ -14,6 +14,10 @@ iv) Projetos de promoção da utilização de pneus energeticamente eficientes p
 
 b) Intervenções ao nível do apoio à promoção da utilização de transportes ecológicos e da mobilidade sustentável, com o objetivo de apoiar sistemas de transportes com baixas emissões de carbono, de entre os quais se inclui a promoção da mobilidade elétrica, atualização tecnológica dos postos de carregamento elétricos públicos e adaptação de pontos de carregamento públicos para fichas normalizadas e comuns a toda a UE, alargamento da rede de pontos de carregamento públicos em espaços de acesso público, lançamento de medidas e ações de promoção nacional da mobilidade elétrica.
 
+c) Investimentos infraestruturais que visem a mobilidade urbana multimodal sustentável, incluindo a instalação, alargamento/expansão e modernização de sistemas de mobilidade urbana, nomeadamente: sistemas de metro pesado e ligeiro de passageiros; sistemas de mobilidade rodoviária elétrica e sistemas ferroviários urbanos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 404-A/2015 - Diário da República n.º 226/2015, 1º Suplemento, Série I de 2015-11-18](https://diariodarepublica.pt/dr/detalhe/portaria/404-a-2015-71049717), em vigor a partir de 2015-11-19, produz efeitos a partir de 2015-02-27

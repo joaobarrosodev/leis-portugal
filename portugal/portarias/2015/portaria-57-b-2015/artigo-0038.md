@@ -14,4 +14,6 @@ e) Ter por base a categoria de desempenho energético inicial do edifício, deve
 
 f) Evidenciar que foram considerados como requisitos mínimos obrigatórios os estabelecidos na Diretiva relativa ao Desempenho Energético nos Edifícios e na Diretiva relativa à Promoção de Energia proveniente de fontes de renováveis, nos edifícios porquanto se tratam de edifícios já existentes.
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2017 - Diário da República n.º 208/2017, Série I de 2017-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/325-2017-114109938), em vigor a partir de 2017-10-28

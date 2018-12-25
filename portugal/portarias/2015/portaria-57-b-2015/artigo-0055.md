@@ -1,9 +1,5 @@
 ###### Artigo 55.º — Beneficiários
 
-Para os efeitos previstos na presente secção são beneficiários os seguintes tipos de entidades:
+(Revogado.)
 
-a) Entidades públicas ou concessionárias (Operadores de redes de distribuição de eletricidade em baixa tensão - ORD), no que respeita às ações descritas nas alíneas b) e d) do artigo anterior;
-
-b) Entidade(s) gestora(s) das Operações Logísticas de Mudança de Comercializador (OLMC) de eletricidade e gás natural, no que respeita às ações descritas nas alíneas a) e c) do artigo anterior;
-
-c) Entidade Reguladora de Serviços Energéticos (ERSE) e DGEG, no que respeita às ações descritas na alínea a) do artigo anterior.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

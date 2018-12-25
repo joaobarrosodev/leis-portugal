@@ -128,6 +128,8 @@
 
 #### Secção 7 — Desenvolvimento e a implantação de sistemas de distribuição inteligente que operem a níveis de baixa e média tensão
 
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
+
 [Artigo 53.º — Objetivos Específicos](artigo-0053.md)
 
 [Artigo 54.º — Tipologias das operações](artigo-0054.md)
@@ -142,9 +144,9 @@
 
 #### Secção 8 — Eficiência e diversificação energética nos transportes públicos coletivos e promoção da utilização de transportes ecológicos e da mobilidade sustentável
 
-[Artigo 59.º — Objetivos Específicos](artigo-0059.md)
-
 [Artigo 60.º — Tipologias das operações](artigo-0060.md)
+
+[Artigo 59.º — Objetivos Específicos](artigo-0059.md)
 
 [Artigo 61.º — Beneficiários](artigo-0061.md)
 
@@ -154,9 +156,9 @@
 
 [Artigo 64.º — Forma dos Apoios](artigo-0064.md)
 
-#### Secção 9 — Promoção de estratégias de baixo teor de carbono para todos os tipos de territórios, nomeadamente as zonas urbanas, incluindo a promoção da mobilidade urbana multimodal sustentável.
-
 [Artigo 65.º — Objetivos Específicos](artigo-0065.md)
+
+#### Secção 9 — Promoção de estratégias de baixo teor de carbono para todos os tipos de territórios, nomeadamente as zonas urbanas, incluindo a promoção da mobilidade urbana multimodal sustentável.
 
 [Artigo 66.º — Tipologias das operações](artigo-0066.md)
 
@@ -166,9 +168,9 @@
 
 #### Secção 10 — Conservação da Natureza
 
-[Artigo 69.º — Objetivo específico](artigo-0069.md)
-
 [Artigo 70.º — Tipologias de operações](artigo-0070.md)
+
+[Artigo 69.º — Objetivo específico](artigo-0069.md)
 
 [Artigo 71.º — Beneficiários](artigo-0071.md)
 
@@ -194,11 +196,11 @@
 
 #### Secção 12 — Adaptação às Alterações Climáticas e Prevenção e Gestão de Riscos
 
+[Artigo 82.º — Tipologias de operações](artigo-0082.md)
+
 [Artigo 81.º — Objetivos específicos](artigo-0081.md)
 
 [Artigo 83.º — Beneficiários](artigo-0083.md)
-
-[Artigo 82.º — Tipologias de operações](artigo-0082.md)
 
 [Artigo 84.º — Critérios Específicos de Elegibilidade das Operações](artigo-0084.md)
 
@@ -230,15 +232,15 @@
 
 [Artigo 96.º — Beneficiários](artigo-0096.md)
 
-[Artigo 98.º — Critérios de elegibilidade dos beneficiários](artigo-0098.md)
-
 [Artigo 97.º — Critérios de Elegibilidade das Operações](artigo-0097.md)
+
+[Artigo 98.º — Critérios de elegibilidade dos beneficiários](artigo-0098.md)
 
 [Artigo 99.º — Despesas elegíveis](artigo-0099.md)
 
 [Artigo 100.º — Forma dos apoios](artigo-0100.md)
 
-[Artigo 101.º — Revisão e revogação do apoio](artigo-0101.md)
+[Artigo 101.º — Revogação do Financiamento](artigo-0101.md)
 
 [Artigo 102.º — Objetivos Específicos](artigo-0102.md)
 

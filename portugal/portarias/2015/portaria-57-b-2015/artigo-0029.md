@@ -20,8 +20,10 @@ i) Instalação de painéis solares térmicos para produção de água quente sa
 
 ii) Instalação de sistemas de produção de energia para autoconsumo a partir de fontes de energia renovável.
 
-c) Auditorias, estudos, diagnósticos e análises energéticas necessários à realização dos investimentos, e à implementação de Planos de Ação de eficiência energética bem como a avaliação «ex-post» independente que permita a avaliação e o acompanhamento do desempenho e da eficiência energética do investimento;
+c) Auditorias energéticas necessárias à realização dos investimentos, e à implementação de Planos de Ação de eficiência energética bem como a avaliação ex post independente que permita a avaliação e o acompanhamento do desempenho e da eficiência energética do investimento.
 
 d) Campanhas de sensibilização e de promoção da eficiência energética dirigidas à Administração Pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

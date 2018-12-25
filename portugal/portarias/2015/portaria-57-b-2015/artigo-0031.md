@@ -14,6 +14,8 @@ e) (Revogada.)
 
 f) Incidir apenas sobre infraestruturas já existentes de propriedade e de utilização da Administração Pública, não sendo financiadas despesas de funcionamento e de manutenção;
 
-g) No caso das operações que sejam implementadas ao abrigo de um contrato de gestão de eficiência energética, promovido por uma entidade da Administração Pública, evidenciar que têm condições de apresentar um contrato de gestão de eficiência energética nos termos do Decreto-Lei n.º 29/2011, de 28 de fevereiro, para efeitos de assinatura do termo de aceitação, em termos a definir nos Avisos de Abertura.
+g) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 325/2017 - Diário da República n.º 208/2017, Série I de 2017-10-27](https://diariodarepublica.pt/dr/detalhe/portaria/325-2017-114109938), em vigor a partir de 2017-10-28

@@ -60,7 +60,7 @@ bb) PERSU 2020 - Plano Estratégico para os Resíduos Urbanos, para o territóri
 
 cc) Plano de ação para a regeneração urbana: plano relativo a uma área territorialmente delimitada, incidindo em espaços inframunicipais, em concreto centros históricos, zonas ribeirinhas ou zonas de conversão de zonas industriais abandonadas inseridos em Áreas de Reabilitação Urbana (ARU);
 
-dd) Princípio do poluidor-pagador: previsto no Enquadramento Comunitário dos Auxílios Estatais a favor do ambiente (2008/C82/01), que estipula que os custos da luta contra a poluição devem ser imputados ao poluidor que a provoca, exceto quando o responsável pela poluição não possa ser identificado ou não possa ser responsabilizado por força da legislação comunitária ou nacional ou não possa ser obrigado a suportar os custos da recuperação. Neste contexto, entende-se por poluição a degradação do ambiente causada, direta ou indiretamente, pelo poluidor ou a criação de condições conducentes à sua degradação no meio físico ou nos recursos naturais;
+dd) Princípio do poluidor-pagador: previsto nas orientações comunitárias relativas a auxílios estatais à proteção ambiental e à energia 2014-2020 (2014/C 200/01), que estipula que os custos da luta contra a poluição devem ser imputados ao poluidor que a provoca, exceto quando o responsável pela poluição não possa ser identificado ou não possa ser responsabilizado por força da legislação comunitária ou nacional ou não possa ser obrigado a suportar os custos da recuperação. Neste contexto, entende-se por poluição a degradação do ambiente causada, direta ou indiretamente, pelo poluidor ou a criação de condições conducentes à sua degradação no meio físico ou nos recursos naturais;
 
 ee) Quadro de Ações Prioritárias da Rede Natura 2000 (PAF): o documento que estabelece as medidas prioritárias de financiamento comunitário da Rede Natura 2000, definidas pelos Estados-Membros da União Europeia em articulação com a Comissão Europeia nos termos do artigo 8.º da Diretiva 92/43/CE (Diretiva Habitats);
 
@@ -75,3 +75,5 @@ ii) Sistemas de saneamento de águas residuais em alta: aqueles que permitem, o 
 jj) Sistemas de saneamento de águas residuais em baixa: aqueles que permitem, desde os domicílios das populações servidas, a recolha e o transporte incluindo elevação das águas residuais;
 
 kk) Zonas Especiais de Conservação (ZEC) - as áreas como tal definidas pelo Decreto-Lei n.º 140/99, de 24 de abril, alterado e republicado pelo Decreto-Lei n.º 49/2005, de 24 de fevereiro, com as alterações introduzidas pelo Decreto-Lei n.º 156-A/2013, de 8 de novembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

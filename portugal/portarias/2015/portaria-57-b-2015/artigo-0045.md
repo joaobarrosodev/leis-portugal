@@ -4,4 +4,6 @@ Sem prejuízo dos critérios gerais de elegibilidade definidos no artigo 5.º do
 
 a) Apresentar auditoria energética que demonstre a adequação do investimento;
 
-b) Evidenciar que as intervenções resultam em melhoramentos significativos em termos de eficiência energética, correspondendo a um aumento em, pelo menos, dois níveis no certificado de desempenho energético face à categoria de desempenho energético anterior à realização do investimento.
+b) Evidenciar que as intervenções resultam em melhoramentos significativos em termos de eficiência energética, correspondendo a um aumento em, pelo menos, dois níveis no desempenho energético do edifício face à categoria de desempenho energético anterior à realização do investimento ou aumento mínimo de 20 % do seu desempenho energético.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

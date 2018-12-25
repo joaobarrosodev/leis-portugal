@@ -2,7 +2,7 @@
 
 1 - Para além das despesas referidas no artigo 7.º do presente Regulamento Específico, as operações a que se refere a presente secção devem satisfazer os seguintes critérios:
 
-a) Nos casos em que estão previstas intervenções nos edifícios, deverão ser tidos em conta os custos-padrão máximos definidos pela DGEG e publicitados nos avisos de abertura de candidatura;
+a) Nos casos em que estão previstas intervenções nos edifícios e as mesmas sejam tipificáveis, deverão ser tidos em conta os custos-padrão máximos por tecnologia ou por superfície intervencionada, quando definidos pela DGEG e publicitados nos avisos de abertura de candidatura;
 
 b) A despesa elegível com investimento em produção de energia elétrica para autoconsumo a partir de fontes de energias renováveis está limitada a 30 % do montante de investimento total elegível da candidatura.
 
@@ -23,5 +23,9 @@ ii) Reforço estrutural;
 iii) Intervenções nas redes elétricas, de abastecimento de água, de saneamento, de ITED, ou outras;
 
 iv) Outras reparações.
+
+> Nota: [Artigo 4.º, Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428) As alterações produzidas pela Portaria n.º 332/2018 são aplicáveis aos projetos que ainda não tenham sido objeto de decisão de encerramento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 238/2016 - Diário da República n.º 167/2016, Série I de 2016-08-31](https://diariodarepublica.pt/dr/detalhe/portaria/238-2016-75214145), em vigor a partir de 2016-09-01

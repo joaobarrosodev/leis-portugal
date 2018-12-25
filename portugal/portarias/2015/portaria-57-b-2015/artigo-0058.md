@@ -1,5 +1,5 @@
 ###### Artigo 58.º — Forma dos apoios
 
-1 - Os apoios a conceder revestem a natureza de subvenções reembolsáveis.
+(Revogado.)
 
-2 - O mecanismo de financiamento será desenhado de forma a que sejam recuperadas, durante um período mínimo correspondente a metade da vida útil do investimento, a totalidade das poupanças energéticas e outros benefícios devidamente contabilizados em termos globais, quer do operador da rede de distribuição, quer dos consumidores finais. Esta recuperação não poderá ser inferior a 50 % do apoio comunitário concedido.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25

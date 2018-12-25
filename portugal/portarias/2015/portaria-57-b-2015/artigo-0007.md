@@ -20,7 +20,7 @@ h) Ações de informação, de divulgação, de sensibilização e de publicidad
 
 i) Aquisição de serviços de execução de operação de cadastro predial do prédio ou prédios em que incide a operação, incluindo aluguer de equipamento;
 
-j) Outras despesas necessárias à execução da operação, desde que sejam especificamente discriminadas, justificadas e aprovadas pela Autoridade de Gestão.
+j) (Revogada.)
 
 2 - As despesas elegíveis a cofinanciamento a que se refere a alínea b) do n.º 1 do presente artigo estão limitadas a 10 % do total da despesa total elegível da operação, desde que tenham sido previstas e se, cumulativamente, forem observadas as seguintes regras:
 
@@ -79,3 +79,5 @@ c) A amortização referir-se exclusivamente ao período de cofinanciamento da o
 a) Funcionamento, manutenção ou reparação ligadas à exploração das infraestruturas;
 
 b) Intervenções de reconversão que alterem o uso das infraestruturas cofinanciadas há menos de 10 anos, salvo disposições mais restritivas previstas nas secções específicas do presente regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 332/2018 - Diário da República n.º 247/2018, Série I de 2018-12-24](https://diariodarepublica.pt/dr/detalhe/portaria/332-2018-117487428), em vigor a partir de 2018-12-25
