@@ -1,6 +1,6 @@
 #### Capítulo II: rotulagem dos constituintes analíticos a que se refere o artigo 17.º, n.º 1, alínea f), e o artigo 22.º, n.º 1
 
-1. Os constituintes analíticos dos alimentos compostos para animais destinados a animais utilizados na alimentação humana devem ser indicados no rótulo, precedidos da menção «Constituintes analíticos» ([^12^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#E0016)), do seguinte modo:
+1. Os constituintes analíticos dos alimentos compostos para animais destinados a animais utilizados na alimentação humana devem ser indicados no rótulo, precedidos da menção «Constituintes analíticos» ([^12^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0016)), do seguinte modo:
 
 | Alimentos compostos para animais | Espécies-alvo | Constituintes analíticos e teores |
 | --- | --- | --- |

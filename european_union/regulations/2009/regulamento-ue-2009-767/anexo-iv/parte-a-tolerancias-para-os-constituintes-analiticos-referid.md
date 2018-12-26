@@ -4,7 +4,7 @@
 
 2. Sempre que se verifique que a composição de uma matéria-prima para alimentação animal ou de um alimento composto para animais se desvia do valor constante do rótulo relativo aos constituintes analíticos referidos nos anexos I, V, VI e VII, aplicam-se as seguintes tolerâncias:
 
-| Constituinte | Teor declarado do constituinte | Tolerância [(^1^)](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#E0013) |  |
+| Constituinte | Teor declarado do constituinte | Tolerância [(^1^)](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0013) |  |
 | --- | --- | --- | --- |
 |  | [%] | Abaixo do valor constante do rótulo | Acima do valor constante do rótulo |
 | matéria gorda bruta | < 8 | 1 | 2 |
@@ -44,7 +44,7 @@
 | 1 - 5 | 30 % | 30 % |  |
 | > 5 | 1,5 | 1,5 |  |
 | cinza insolúvel no ácido clorídrico | < 1 | não são estabelecidos limites | 0,3 |
-| 1 - < 5 | 30 % |  |  |
+| [**►M4**](http://publications.europa.eu/resource/celex/32018R1903) 1 - 5**◄** | 30 % |  |  |
 | > 5 | 1,5 |  |  |
 | potássio | < 1 | 0,2 | 0,4 |
 | 1 - 5 | 20 % | 40 % |  |
@@ -53,6 +53,6 @@
 | 2 - < 5 | 20 % |  |  |
 | 5 - 12,5 | 1 |  |  |
 | > 12,5 | 8 % |  |  |
-| valor energético [(^2^)](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#E0014) |  | 5 % | 10 % |
-| valor proteico [(^2^)](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#E0014) |  | 10 % | 20 % |
+| valor energético [(^2^)](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0014) |  | 5 % | 10 % |
+| valor proteico [(^2^)](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0014) |  | 10 % | 20 % |
 | (^1^)As tolerâncias são indicadas como um valor percentual absoluto (este valor deve ser subtraído/acrescentado ao teor declarado) ou como um valor relativo seguido de «%» (esta percentagem deve ser aplicada ao teor declarado para calcular o desvio aceitável). (^2^)As tolerâncias são aplicáveis quando não tenha sido estabelecida uma tolerância em conformidade com um método da UE ou com um método nacional oficial no Estado-Membro em que o alimento para animais é colocado no mercado, ou em conformidade com um método adotado pelo Comité Europeu de Normalização (https://standards.cen.eu/dyn/www/f?p=204:32:0::::FSP_ORG_ID,FSP_LANG_ID:6308,25&cs=1C252307F473504B6354F4EE56B99E235). |  |  |  |

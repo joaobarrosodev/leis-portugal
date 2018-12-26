@@ -30,7 +30,7 @@ c) Aditivos para os quais sejam excedidos os teores máximos recomendados estabe
 
 6. Os aditivos para alimentação animal não mencionados nos pontos 1, 2 e 4 podem ser indicados voluntariamente pelo menos com a sua denominação ou, no caso dos compostos aromatizantes, pelo menos com o respetivo grupo funcional.
 
-7. Sem prejuízo do disposto no ponto 6, se um aditivo organolético ou nutritivo for objeto de rotulagem voluntária, a sua quantidade adicionada deve ser indicada em conformidade com os pontos 1 ou 2, consoante o caso.
+7. Sem prejuízo do disposto no ponto 6, se um aditivo organolético ou nutritivo for objeto de rotulagem voluntária, a quantidade adicionada deve ser indicada em conformidade com o ponto 1, ou, no caso de aditivos para alimentação animal do grupo funcional vitaminas, provitaminas e substâncias quimicamente bem definidas de efeito semelhante, a quantidade total garantida durante o prazo de validade completo deve ser indicada em conformidade com o ponto 2.
 
 8. Se um aditivo pertencer a mais de um grupo funcional, deve ser indicado o grupo funcional ou a categoria apropriada à sua principal função no alimento para animais em causa.
 

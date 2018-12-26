@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-09-01 | Regulamento (CE) n. o 767/2009 do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
 | 2010-09-01 | REGULAMENTO (UE) N. o 568/2010 e mais 1 ato |
 | 2018-01-01 | REGULAMENTO (UE) 2017/2279 |
+| 2018-12-26 | REGULAMENTO (UE) 2018/1903 |

@@ -138,32 +138,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0001)) JO L 147 de 31.5.2001, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 147 de 31.5.2001, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0002)) JO L 273 de 10.10.2002, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 273 de 10.10.2002, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0003)) JO L 268 de 18.10.2003, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 268 de 18.10.2003, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0004)) JO L 268 de 18.10.2003, p. 24.
+> ([^4^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 268 de 18.10.2003, p. 24.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0005)) JO L 189 de 20.7.2007, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 189 de 20.7.2007, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0006)) JO L 144 de 4.6.1997, p. 19.
+> ([^6^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 144 de 4.6.1997, p. 19.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 35 de 8.2.2005, p. 1.»;
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0008)) JO L 229 de 1.9.2009, p. 1».
+> ([^*2^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 229 de 1.9.2009, p. 1».
 
-> ([^7^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0009)) JO L 123 de 24.4.1998, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 123 de 24.4.1998, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0010)) JO L 135 de 30.5.1991, p. 40.
+> ([^8^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 135 de 30.5.1991, p. 40.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0011)) A expressão «águas residuais» não abrange as «águas de processo», isto é, a água que circula em circuitos independentes integrados em unidades de produção de géneros alimentícios ou de alimentos para animais; quando estes circuitos forem abastecidos com água, não poderá utilizar-se água na alimentação animal a menos que seja água salubre e limpa, conforme especificado no artigo 4.º da Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32). No caso das indústrias da pesca, esses circuitos também podem ser alimentados com água do mar limpa, na acepção do artigo 2.º do Regulamento (CE) n.º 852/2004 do Parlamento europeu e do Conselho de 29 de Abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1). As águas de processo não podem ser usadas na alimentação animal a menos que contenham matérias provenientes de alimentos para animais ou géneros alimentícios e que se apresentem tecnicamente isentas de agentes de limpeza, desinfectantes e outras substâncias não autorizadas pela legislação em matéria de alimentação animal.
+> ([^9^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0011)) A expressão «águas residuais» não abrange as «águas de processo», isto é, a água que circula em circuitos independentes integrados em unidades de produção de géneros alimentícios ou de alimentos para animais; quando estes circuitos forem abastecidos com água, não poderá utilizar-se água na alimentação animal a menos que seja água salubre e limpa, conforme especificado no artigo 4.º da Directiva 98/83/CE do Conselho, de 3 de Novembro de 1998, relativa à qualidade da água destinada ao consumo humano (JO L 330 de 5.12.1998, p. 32). No caso das indústrias da pesca, esses circuitos também podem ser alimentados com água do mar limpa, na acepção do artigo 2.º do Regulamento (CE) n.º 852/2004 do Parlamento europeu e do Conselho de 29 de Abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1). As águas de processo não podem ser usadas na alimentação animal a menos que contenham matérias provenientes de alimentos para animais ou géneros alimentícios e que se apresentem tecnicamente isentas de agentes de limpeza, desinfectantes e outras substâncias não autorizadas pela legislação em matéria de alimentação animal.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0012)) A expressão «resíduos urbanos sólidos» não se refere aos restos de cozinha e de mesa na acepção do Regulamento (CE) n.º 1774/2002.
+> ([^10^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0012)) A expressão «resíduos urbanos sólidos» não se refere aos restos de cozinha e de mesa na acepção do Regulamento (CE) n.º 1774/2002.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0015)) 1 unidade neste ponto é igual a 1 mg, 1 000 UI, 1 × 10^9^ UFC ou 100 unidades de actividade enzimática do respectivo aditivo por kg de alimento, conforme o caso.
+> ([^11^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0015)) 1 unidade neste ponto é igual a 1 mg, 1 000 UI, 1 × 10^9^ UFC ou 100 unidades de actividade enzimática do respectivo aditivo por kg de alimento, conforme o caso.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0016)) Em alemão «analytische Bestandteile» pode ser substituído por «Inhaltsstoffe». Em sueco «Analytiska beståndsdelar» pode ser substituído por «Analyserat innehåll».
+> ([^12^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0016)) Em alemão «analytische Bestandteile» pode ser substituído por «Inhaltsstoffe». Em sueco «Analytiska beståndsdelar» pode ser substituído por «Analyserat innehåll».
 
-> ([^13^](http://publications.europa.eu/resource/cellar/f8f03641-b364-4165-9fd0-c879d42476e5.0015.02/DOC_1#src.E0017)) Em alemão «analytische Bestandteile» pode ser substituído por «Inhaltsstoffe». Em sueco «Analytiska beståndsdelar» pode ser substituído por «Analyserat innehåll».
+> ([^13^](http://publications.europa.eu/resource/cellar/fc8262cb-2926-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0017)) Em alemão «analytische Bestandteile» pode ser substituído por «Inhaltsstoffe». Em sueco «Analytiska beståndsdelar» pode ser substituído por «Analyserat innehåll».
