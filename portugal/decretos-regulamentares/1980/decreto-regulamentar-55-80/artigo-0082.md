@@ -15,3 +15,5 @@ d) Se não houver funcionários classificados por mérito em condições de prom
 3 - Os conservadores e notários com classificação de serviço inferior à de Bom na última inspecção não podem ser graduados para promoção à 1.ª classe.
 
 4 - Os funcionários nas condições referidas no número anterior, passado que seja um ano sobre a última classificação podem requerer uma inspecção extraordinária para melhoria de classificação.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01

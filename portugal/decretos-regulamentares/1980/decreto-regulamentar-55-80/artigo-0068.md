@@ -19,3 +19,5 @@ e) Entre os conservadores e notários com menos de três anos de serviço ou com
 4 - Para a graduação dos candidatos a primeira nomeação dispensados do concurso de habilitação atender-se-á à classificação e data da licenciatura.
 
 5 - A classificação de serviço dos funcionários dos serviços técnicos da Direcção-Geral dos Registos e do Notariado a considerar para fins de provimento em lugares de conservador ou notário é a que lhes for atribuída pelo director-geral.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
