@@ -18,6 +18,8 @@
 
 9 - Para efeitos de antiguidade na classe, o serviço dos funcionários a que se refere o número anterior é contado separadamente em cada um dos serviços.
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 300/93 - Diário da República n.º 204/1993, Série I-A de 1993-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/300-1993-633943), em vigor a partir de 1993-09-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 449/80 - Diário da República n.º 232/1980, Série I de 1980-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/449-1980-462182), em vigor a partir de 1980-10-12

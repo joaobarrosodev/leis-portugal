@@ -7,3 +7,5 @@
 3 - Os ajudantes em serviços anexados que venham a ser colocados em serviço diferente de alguma das espécies a cujo quadro pertençam são eliminados do quadro a que deixem de pertencer.
 
 4 - aplicável aos ajudantes a regra do n.º 4 do artigo 33.º
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
