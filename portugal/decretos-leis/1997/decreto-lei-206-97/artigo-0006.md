@@ -9,3 +9,5 @@
 4 - Os membros dos júris referidos nos n.os 2 e 3 são designados pelo Ministro da Justiça, sob proposta do director-geral, exceptuados os docentes da faculdade de direito.
 
 5 - Os membros do júri docentes da faculdade de direito são designados pelo órgão directivo da faculdade.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
