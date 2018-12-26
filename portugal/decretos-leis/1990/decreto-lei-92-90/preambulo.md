@@ -1,3 +1,7 @@
+Decreto-Lei n.º 92/90
+
+de 17 de Março
+
 A falta de formação profissional adequada para conservadores e notários e a sua total inexistência para os oficiais dos registos e do notariado tem sido uma crítica constante nas ultimas décadas ao sistema legal vigente.
 
 Por outro lado, o Acórdão do Tribunal Constitucional de 8 de Março de 1988, ao declarar a inconstitucionalidade do dispositivo da alínea b) do n.º 1 do artigo 113.º do Regulamento dos Serviços dos Registos e do Notariado, veio impor que fossem revistas as regras de ingresso na carreira de escriturário.

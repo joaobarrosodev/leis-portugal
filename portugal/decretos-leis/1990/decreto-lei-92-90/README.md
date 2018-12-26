@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-07-08 | Decreto-Lei n.º 238/93 |
 | 1995-10-05 | Decreto-Lei n.º 256/95 |
 | 1997-08-17 | Decreto-Lei n.º 206/97 |
+| 2018-12-26 | Decreto-Lei n.º 115/2018 |

@@ -4,7 +4,11 @@
 
 ### Capítulo I — Carreira de conservador e notário
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
+
 #### Secção I — Ingresso
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 1.º — Ingresso na carreira de conservador e notário](artigo-0001.md)
 
@@ -17,6 +21,8 @@
 [Artigo 5.º — Férias e faltas](artigo-0005.md)
 
 #### Secção II — Provas de aptidão
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 6.º — Selecção para ingresso](artigo-0006.md)
 
@@ -34,11 +40,15 @@
 
 #### Secção III — Cursos
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
+
 [Artigo 13.º — Curso de extensão universitária](artigo-0013.md)
 
 [Artigo 14.º — Curso de formação](artigo-0014.md)
 
 #### Secção IV — Estágio
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 15.º — Duração e objectivos](artigo-0015.md)
 
@@ -53,6 +63,8 @@
 [Artigo 20.º — Repetição do estágio](artigo-0020.md)
 
 #### Secção V — Concurso de provas públicas
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 21.º — Prazo do concurso](artigo-0021.md)
 
@@ -72,6 +84,8 @@
 
 #### Secção VI — Adjuntos de conservadores e notários
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
+
 [Artigo 29.º — Colocação](artigo-0029.md)
 
 [Artigo 30.º — Direitos, deveres e incompatibilidades dos adjuntos de conservador e notário](artigo-0030.md)
@@ -82,7 +96,11 @@
 
 ### Capítulo II — Carreira de escriturário dos registos e do notariado
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
+
 #### Secção I — Processo de admissão
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 33.º — Ingresso na carreira](artigo-0033.md)
 
@@ -91,6 +109,8 @@
 [Artigo 35.º — Condições de admissão](artigo-0035.md)
 
 #### Secção II — Provas de aptidão
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 36.º — Selecção para ingresso](artigo-0036.md)
 
@@ -102,6 +122,8 @@
 
 #### Secção III — Estágio
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
+
 [Artigo 40.º — Estágio](artigo-0040.md)
 
 [Artigo 41.º — Colocação de estagiários](artigo-0041.md)
@@ -109,6 +131,8 @@
 [Artigo 42.º — Regime do estágio](artigo-0042.md)
 
 #### Secção IV — Provas públicas
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 43.º — Regime do concurso](artigo-0043.md)
 
@@ -119,6 +143,8 @@
 [Artigo 46.º — Provimento](artigo-0046.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 115/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2018-117471256), em vigor a partir de 2018-12-26, produz efeitos a partir de 2018-01-01
 
 [Artigo 47.º — Centros de formação de oficiais dos registos e do notariado](artigo-0047.md)
 
