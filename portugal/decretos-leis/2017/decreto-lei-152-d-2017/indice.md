@@ -64,6 +64,12 @@
 
 [Artigo 23.º — Sistemas de gestão de embalagens reutilizáveis](artigo-0023.md)
 
+[Artigo 23.º-A — Sistema de incentivo à devolução de embalagens de bebidas em plástico não reutilizáveis](artigo-0023-a.md)
+
+[Artigo 23.º-B — Área assinalada e dedicada a bebidas em embalagens reutilizáveis ou 100 % biodegradáveis](artigo-0023-b.md)
+
+[Artigo 23.º-C — Sistema de depósito de embalagens não reutilizáveis de bebidas em plástico, vidro, metais ferrosos e alumínio não reutilizáveis](artigo-0023-c.md)
+
 [Artigo 24.º — Rede de recolha própria das entidades gestoras de embalagens e resíduos de embalagens](artigo-0024.md)
 
 [Artigo 25.º — Prevenção](artigo-0025.md)
@@ -241,6 +247,8 @@
 [Artigo 103.º — Norma revogatória](artigo-0103.md)
 
 [Artigo 104.º — Entrada em vigor](artigo-0104.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo II — [a que se refere a alínea r) do n.º 1 do artigo 3.º]](anexo-ii/anexo.md)
 

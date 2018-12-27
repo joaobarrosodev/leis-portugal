@@ -10,6 +10,10 @@ c) O incumprimento por parte do produtor do produto ou do representante autoriza
 
 d) O incumprimento do dever de suportar os custos nos termos do n.º 3 do artigo 67.º
 
+e) O incumprimento por parte da entidade gestora do disposto nos artigos 23.º -A e 23.º -C;
+
+f) O incumprimento por parte da grande superfície comercial integrada no projeto-piloto do disposto no artigo 23.º -B.
+
 2 - A negligência é punível, sendo os limites mínimos e máximos das coimas reduzidos para metade.
 
 3 - O produto das coimas previstas no presente artigo é distribuído da seguinte forma:
@@ -21,3 +25,5 @@ b) 20 % para a entidade que aplica a coima;
 c) 10 % para a entidade autuante;
 
 d) 10 % para a DGAE.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2018 - Diário da República n.º 248/2018, Série I de 2018-12-26](https://diariodarepublica.pt/dr/detalhe/lei/69-2018-117484671), em vigor a partir de 2018-12-27
