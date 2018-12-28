@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-07-29 | Lei n.º 34/2004 |
 | 2008-01-01 | Lei n.º 47/2007 |
 | 2018-08-13 | Lei n.º 40/2018 |
+| 2018-12-28 | Decreto-Lei n.º 120/2018 |
