@@ -24,7 +24,7 @@ d) Comparticipação da segurança social aos utentes no âmbito da Rede Naciona
 
 e) Apoios sociais à habitação atribuídos pelo Estado quando tal atribuição dependa da verificação da condição de recursos dos beneficiários;
 
-f) Outros apoios sociais ou subsídios atribuídos pelos serviços da administração central do Estado, qualquer que seja a sua natureza, previstos em actos legislativos ou regulamentares.
+f) (Revogada).
 
 3 - O presente decreto-lei procede ainda à alteração dos diplomas seguintes:
 
@@ -37,6 +37,8 @@ c) Decreto-Lei n.º 176/2003, de 2 de Agosto, alterado pelos Decretos-Leis n.os 
 d) Decreto-Lei n.º 283/2003, de 8 de Novembro, alterado pelo Decreto-Lei n.º 42/2006, de 23 de Fevereiro;
 
 e) Decreto-Lei n.º 91/2009, de 9 de Abril.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 120/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2018-117503936), em vigor a partir de 2018-12-28
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
