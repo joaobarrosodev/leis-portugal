@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-01-07 | Declaração de Retificação n.º 46-A/2014 e mais 1 ato |
 | 2015-12-01 | Decreto-Lei n.º 214-G/2015 |
 | 2017-08-19 | Lei n.º 79/2017 |
+| 2018-12-29 | Decreto-Lei n.º 121/2018 |
