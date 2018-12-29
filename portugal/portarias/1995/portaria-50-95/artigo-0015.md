@@ -1,10 +1,12 @@
 ###### Artigo 15.º
 
-1 - A falta de pagamento da fatura na data do seu vencimento implica o pagamento de juros de mora, calculados à taxa de 9,74 % ao ano.
+1 - A falta de pagamento da fatura na data do seu vencimento implica o pagamento de juros de mora, calculados à taxa de 9,68 % ao ano.
 
 2 - A taxa de juros de mora a que se refere o número anterior é uma taxa simples, calculada dia a dia sobre o montante em dívida.
 
 3 - Os juros são calculados e facturados em euros.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 337-A/2018 - Diário da República n.º 250/2018, 1º Suplemento, Série I de 2018-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/337-a-2018-117514551), em vigor a partir de 2018-12-29, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 385-F/2017 - Diário da República n.º 249/2017, 1º Suplemento, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/385-f-2017-114426008), em vigor a partir de 2017-12-30, produz efeitos a partir de 2018-01-01
 
