@@ -12,4 +12,6 @@ d) Pediatria Médica, com a duração de 2 meses.
 
 2 - O bloco formativo de Cuidados de Saúde Primários integra as vertentes de Medicina Geral e Familiar e de Saúde Pública, esta última com a duração de duas semanas.
 
-3 - A sequência dos blocos formativos não tem carácter obrigatório, devendo ser realizados na íntegra de forma contínua, não podendo ser interrompidos para a realização de outros blocos.
+3 - A sequência dos blocos formativos não tem carácter obrigatório, devendo, sempre que possível, ser realizados na íntegra de forma contínua.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 337/2018 - Diário da República n.º 250/2018, Série I de 2018-12-28](https://diariodarepublica.pt/dr/detalhe/portaria/337-2018-117514521), em vigor a partir de 2018-12-31, produz efeitos a partir de 2019-01-01

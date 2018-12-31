@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor e produção de efeitos](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Programa Formativo da Formação Geral
 
 ### Capítulo I — Programa Formativo da Formação Geral
