@@ -62,6 +62,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 3 do artigo 1.º)](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais

@@ -4,10 +4,12 @@
 
 2 - Para efeitos do disposto no número anterior, a IP, S. A., assume a posição de gestor de infraestruturas, nos termos do contrato de concessão geral da rede rodoviária nacional celebrado com o Estado e dos contratos de concessão que com o mesmo venham a ser celebrados, bem como a gestão das demais infraestruturas sob sua administração.
 
-3 - O Estado pode delegar na IP, S. A., a preparação dos processos de abertura à concorrência da exploração de serviço de transporte ferroviário em regime de serviço público, em linhas férreas, troços de linhas e ramais, que integram ou venham a integrar a Rede Ferroviária Nacional, os quais devem ser objeto de apreciação e parecer prévio vinculativo da Autoridade da Mobilidade e dos Transportes, nos termos das suas competências de regulação e de promoção e defesa da concorrência.
+3 - (Revogado).
 
 4 - O Estado pode, ainda, enquanto autoridade de transportes competente quanto ao serviço público de transporte de passageiros, em modo ferroviário pesado, delegar ou concessionar a posição de autoridade competente para efeitos de atribuição a terceiros da exploração de serviço de transporte ferroviário em regime de serviço público, nos termos da legislação europeia e nacional aplicável.
 
 5 - Estão ainda incluídos no objeto da IP, S. A., as atividades de exploração do domínio público ferroviário e rodoviário do Estado, e do seu património autónomo, designadamente a exploração de áreas de serviço, de parques de estacionamento, bem como dos sistemas de informação e gestão de tráfego, dos sistemas de segurança ferroviária e rodoviária, do canal técnico e das redes de comunicações entre infraestruturas ou entre estas e os veículos, as estações, os terminais e outras instalações ferroviárias.
 
 6 - A IP, S. A., pode exercer também quaisquer atividades complementares ou subsidiárias do seu objeto principal, relativas, designadamente, à exploração do conhecimento, da inovação, da tecnologia e dos ativos materiais e imateriais da IP, S. A., em regime comercial ou concorrencial, no país ou no estrangeiro, bem como a exploração de outros ramos de atividades comercial ou industrial deles acessórios que não prejudiquem e não colidam com a prossecução do mesmo.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
