@@ -1,4 +1,4 @@
-###### Artigo 68.º — Receitas
+###### Artigo 68.º — Receitas e despesas
 
 1 - A entidade intermunicipal dispõe de património e finanças próprios.
 
@@ -29,3 +29,7 @@ j) As transferências do Orçamento do Estado, nos termos do artigo seguinte;
 k) Quaisquer outras receitas permitidas por lei.
 
 4 - Constituem despesas da entidade intermunicipal os encargos decorrentes da prossecução das suas atribuições.
+
+5 - O disposto nos artigos 45.º, 46.º e 46.º-A aplica-se, com as necessárias adaptações, às entidades intermunicipais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01

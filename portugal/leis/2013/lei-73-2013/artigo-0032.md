@@ -24,4 +24,6 @@ e) De 40 001 a 80 000 habitantes - 0,75;
 
 f) Mais de 80 000 habitantes - 1.
 
-3 - Os elementos e os indicadores para aplicação dos critérios referidos nos números anteriores são comunicados, de forma discriminada, à Assembleia da República, juntamente com a proposta de Lei do Orçamento do Estado.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01

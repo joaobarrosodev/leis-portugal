@@ -24,6 +24,8 @@ ii) 12,5 % na razão direta do número de crianças até aos três anos de idade
 
 iii) 15 % na razão direta do número de adultos com mais de 65 anos residentes em lares ou inscritos em centros de dia e programas de apoio ao domicílio.
 
-2 - Tratando-se de uma transferência financeira consignada a um fim específico, caso o município não realize despesa elegível de montante pelo menos igual à verba que lhe foi afeta, no ano subsequente é deduzida à verba a que teria direito ao abrigo do FSM a diferença entre a receita de FSM e a despesa correspondente.
+2 - (Revogado.)
 
-3 - Para efeitos do disposto no número anterior, a contabilidade analítica por centro de custos deve permitir identificar os custos referentes às funções educação, saúde e ação social.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01

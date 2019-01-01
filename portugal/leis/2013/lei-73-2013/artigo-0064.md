@@ -21,3 +21,5 @@ h) A definição de um regime de acompanhamento técnico e financeiro contínuo 
 i) A possibilidade de recusa de assistência financeira pelo FAM, nomeadamente quando o município não reúna condições para o cumprimento do serviço da dívida;
 
 j) Previsão de que o incumprimento das cláusulas contratuais ou do programa de ajustamento municipal constitui fundamento bastante para a sua resolução.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01

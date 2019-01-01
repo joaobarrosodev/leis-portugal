@@ -9,3 +9,5 @@
 4 - Sem prejuízo do disposto no número anterior, os orçamentos incluem os programas, medidas e projetos ou atividades que implicam encargos plurianuais.
 
 5 - O ano económico coincide com o ano civil.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01

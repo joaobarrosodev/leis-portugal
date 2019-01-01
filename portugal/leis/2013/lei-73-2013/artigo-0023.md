@@ -22,4 +22,6 @@ i) O produto da participação nos recursos públicos determinada nos termos do 
 
 j) Outras receitas estabelecidas por lei ou regulamento a favor das freguesias.
 
-2 - O disposto no artigo 22.º, no âmbito da cooperação técnica e financeira, aplica-se às freguesias.
+2 - As freguesias são ouvidas antes da concessão, por parte do Estado ou dos municípios, de isenções fiscais subjetivas relativas aos impostos municipais referidos na alínea a) do número anterior, no que respeita à fundamentação da decisão de conceder a referida isenção, e são informadas quanto à despesa fiscal envolvida, havendo lugar a compensação em caso de discordância expressa da respetiva freguesia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01
