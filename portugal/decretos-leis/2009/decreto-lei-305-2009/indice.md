@@ -53,3 +53,5 @@
 [Artigo 18.º — Regiões Autónomas](artigo-0018.md)
 
 [Artigo 19.º — Revisão dos serviços](artigo-0019.md)
+
+[Assinatura](assinatura.md)
