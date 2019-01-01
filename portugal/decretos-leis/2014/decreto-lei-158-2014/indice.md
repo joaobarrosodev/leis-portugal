@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor e produção de efeitos](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 3.º)](anexo/anexo.md)
 
 ### Capítulo I — Âmbito de aplicação do regime
