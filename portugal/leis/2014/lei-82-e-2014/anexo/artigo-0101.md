@@ -14,9 +14,9 @@ e) 25 %, tratando-se de rendimentos da categoria F.
 
 2 - Tratando-se de rendimentos referidos no artigo 71.º, a retenção na fonte nele prevista cabe:
 
-a) Às entidades devedoras dos rendimentos referidos nos n.os 1 e 4 e na alínea c) do n.º 12 do artigo 71.º;
+a) Às entidades devedoras dos rendimentos referidos nos n.os 1 e 4 e na alínea c) do n.º 16 do artigo 71.º;
 
-b) Às entidades que paguem ou coloquem à disposição os rendimentos referidos na alínea b) do n.º 1 e nas alíneas a) e b) do n.º 12 do artigo 71.º
+b) Às entidades que paguem ou coloquem à disposição os rendimentos referidos na alínea b) do n.º 1 e nas alíneas a) e b) do n.º 16 do artigo 71.º
 
 3 - Tratando-se de rendimentos de valores mobiliários sujeitos a registo ou depósito, emitidos por entidades residentes em território português, o disposto na alínea a) do n.º 1 e na alínea a) do n.º 2 é da responsabilidade das entidades registadoras ou depositárias.
 
@@ -39,5 +39,7 @@ b) Às entidades que paguem ou coloquem à disposição os rendimentos referidos
 12 - As sociedades gestoras de património residentes em território português com conta aberta nos termos do n.º 1 do artigo 5.º do Decreto-Lei n.º 163/94, de 4 de junho, alterado pelos Decretos-Leis n.os 17/97, de 21 de janeiro, e 99/98, de 21 de abril, junto de entidades registadoras ou depositárias, estão obrigadas ao cumprimento das obrigações previstas no presente Código para as entidades registadoras ou depositárias, designadamente as de retenção na fonte, de pagamento e declarativas.
 
 13 - Sempre que os rendimentos decorrentes do arrendamento se enquadrem na categoria B, o locador deve comunicar esse facto ao locatário.
+
+> Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02

@@ -94,6 +94,8 @@
 
 [Artigo 12.º — Delimitação negativa de incidência](anexo/artigo-0012.md)
 
+[Artigo 12.º-A — Regime fiscal aplicável a ex-residentes](anexo/artigo-0012-a.md)
+
 #### Secção II — Incidência pessoal
 
 [Artigo 13.º — Sujeito passivo](anexo/artigo-0013.md)

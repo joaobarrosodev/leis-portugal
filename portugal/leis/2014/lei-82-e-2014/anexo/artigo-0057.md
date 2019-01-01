@@ -6,7 +6,7 @@
 
 3 - Nas situações de contitularidade, tratando-se de rendimentos da categoria B, incumbe ao contitular a quem pertença a respetiva administração apresentar na sua declaração de rendimentos a totalidade dos elementos contabilísticos exigidos nos termos das secções precedentes para o apuramento do rendimento tributável, nela identificando os restantes contitulares e a parte que lhes couber.
 
-4 - Para efeitos do disposto nos n.os 5 a 7 do artigo 10.º, devem os sujeitos passivos:
+4 - Para efeitos do disposto nos n.os 5 a 9 do artigo 10.º, devem os sujeitos passivos:
 
 a) Mencionar a intenção de efetuar o reinvestimento na declaração do ano de realização, indicando na mesma e nas declarações dos dois anos seguintes, os investimentos efetuados;
 
@@ -16,4 +16,4 @@ b) Comprovar, quando solicitado, a afetação do imóvel à sua habitação perm
 
 6 - Sempre que, no mesmo ano, o sujeito passivo tenha, em Portugal, dois estatutos de residência, deve proceder à entrega de uma declaração de rendimentos relativa a cada um deles, sem prejuízo da possibilidade de dispensa, nos termos gerais.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 13/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2025-909816057) As alterações introduzidas no presente artigo são aplicáveis às declarações de rendimentos relativas aos anos de 2024 e seguintes, a entregar após dia 7 de março de 2025.
+> Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

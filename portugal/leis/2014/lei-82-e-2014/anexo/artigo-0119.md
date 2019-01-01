@@ -10,7 +10,7 @@ c) Entregar à Autoridade Tributária e Aduaneira uma declaração de modelo ofi
 
 i) Até ao dia 10 do mês seguinte ao do pagamento ou colocação à disposição, caso se trate de rendimentos do trabalho dependente, ainda que isentos ou não sujeitos a tributação, sem prejuízo de poder ser estabelecido por portaria do Ministro das Finanças a sua entrega anual nos casos em que tal se justifique;
 
-ii) Até ao final do mês de janeiro de cada ano, relativamente aos restantes rendimentos do ano anterior;
+ii) Até ao dia 10 de fevereiro de cada ano, relativamente aos restantes rendimentos do ano anterior.
 
 d) Apresentar a declaração a que se refere a alínea anterior nos 30 dias imediatos à ocorrência de qualquer facto que determine a alteração dos rendimentos já declarados ou que implique a obrigação de os declarar.
 
@@ -57,3 +57,5 @@ b) Entregar à Autoridade Tributária e Aduaneira, até ao final do mês de feve
 c) Emitir a declaração prevista na alínea b) do n.º 1 nas condições previstas no n.º 3.
 
 13 - (Revogado.)
+
+> Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

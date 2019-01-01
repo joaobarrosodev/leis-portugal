@@ -8,14 +8,16 @@
 
 4 - As pessoas singulares que sejam sujeitos passivos de IVA apenas podem beneficiar das deduções à coleta relativamente às faturas que titulam aquisições efetuadas fora do âmbito da sua atividade empresarial ou profissional.
 
-5 - O valor das deduções à coleta é apurado pela Autoridade Tributária e Aduaneira com base nas faturas que lhe forem comunicadas, por via eletrónica, até ao dia 15 de fevereiro do ano seguinte ao da sua emissão, relativamente a cada adquirente nelas identificado.
+5 - O valor das deduções à coleta é apurado pela Autoridade Tributária e Aduaneira com base nas faturas que lhe forem comunicadas, por via eletrónica, até ao dia 25 de fevereiro do ano seguinte ao da sua emissão, relativamente a cada adquirente nelas identificado.
 
-6 - A Autoridade Tributária e Aduaneira disponibiliza no Portal das Finanças o montante das deduções à coleta até ao final do mês de fevereiro do ano seguinte ao da emissão das faturas.
+6 - A Autoridade Tributária e Aduaneira disponibiliza no Portal das Finanças o montante das deduções à coleta até ao dia 15 de março do ano seguinte ao da emissão das faturas.
 
-7 - Do cálculo do montante das deduções à coleta referido no número anterior, pode o adquirente reclamar, até ao dia 15 de março do ano seguinte ao da emissão, de acordo com as normas aplicáveis ao procedimento de reclamação graciosa com as devidas adaptações.
+7 - Do cálculo do montante das deduções à coleta referido no número anterior, pode o adquirente reclamar, até ao dia 31 de março do ano seguinte ao da emissão, de acordo com as normas aplicáveis ao procedimento de reclamação graciosa, com as devidas adaptações.
 
 8 - À dedução prevista no presente artigo são aplicáveis, com as necessárias adaptações, os n.os 6 a 8 do artigo 3.º do Decreto-Lei n.º 198/2012, de 24 de agosto, alterado pela Lei n.º 66-B/2012, de 31 de dezembro, pelo Decreto-Lei n.º 71/2013, de 30 de maio, e pela Lei n.º 83-C/2013, de 31 de dezembro.
 
 9 - No caso de famílias monoparentais, a dedução prevista no n.º 1 é de 45 % do valor suportado por qualquer membro do agregado familiar, com o limite global de (euro) 335.
+
+> Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2016 - Diário da República n.º 146/2016, Série I de 2016-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2016-75069302), em vigor a partir de 2016-08-02
