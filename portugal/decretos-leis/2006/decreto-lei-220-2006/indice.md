@@ -154,6 +154,8 @@
 
 [Artigo 59.º — Situações especiais de prolongamento do subsídio social de desemprego](artigo-0059.md)
 
+[Artigo 59.º-A — Apoio aos desempregados de longa duração](artigo-0059-a.md)
+
 ### Capítulo IX — Acumulação e coordenação das prestações
 
 [Artigo 60.º — Princípio de não acumulação](artigo-0060.md)
