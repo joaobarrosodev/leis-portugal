@@ -10,9 +10,11 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-### Capítulo II — Serviços liberalizados e concessionados
+### Capítulo II — Serviços ocasionais, turísticos ou históricos
 
-[Artigo 4.º — Serviços liberalizados e concessionados](artigo-0004.md)
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
+
+[Artigo 4.º — Serviços ocasionais, turísticos ou históricos](artigo-0004.md)
 
 ### Capítulo III — Acesso à actividade de transporte ferroviário
 

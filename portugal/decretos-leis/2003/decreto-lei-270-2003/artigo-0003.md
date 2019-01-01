@@ -38,9 +38,9 @@ q) Revogada;
 
 r) Revogada;
 
-s) «Serviços concessionados» os serviços que só podem ser efetuados ao abrigo de concessão ou delegação, nos termos da lei;
+s) Revogada;
 
-t) «Serviços liberalizados» os serviços que podem ser efetuados por qualquer empresa, desde que reúna as condições enunciadas no presente diploma;
+t) Revogada;;
 
 u) «Sistema de gestão da segurança (SGS)» a organização e as disposições adotadas pelo gestor da infraestrutura ou por empresa de transporte ferroviário para garantir a segurança da gestão das suas operações;
 
@@ -59,6 +59,8 @@ aa) «Detentor» a pessoa ou entidade que explora um veículo enquanto meio de t
 ab) «Entidade responsável pela manutenção» a entidade responsável pela manutenção de um veículo, registada como tal no RMN;
 
 ac) «Veículo» um veículo ferroviário apto a circular com as suas próprias rodas em linhas férreas, com ou sem tração, sendo composto por um ou mais subsistemas ou partes de subsistemas estruturais e funcionais.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 65.º do/a [Decreto-Lei n.º 217/2015 - Diário da República n.º 196/2015, Série I de 2015-10-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/217-2015-70476205), em vigor a partir de 2015-10-08
 
