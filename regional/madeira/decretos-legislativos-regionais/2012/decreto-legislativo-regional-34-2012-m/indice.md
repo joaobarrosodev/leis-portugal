@@ -62,6 +62,8 @@
 
 [Artigo 17.º — Poderes de autoridade](anexo/artigo-0017.md)
 
+[Artigo 17.º-A — Suplementos remuneratórios](anexo/artigo-0017-a.md)
+
 ### Capítulo VII — Articulação e colaboração com outras entidades
 
 [Artigo 18.º — Articulação com os serviços centrais e instituições de segurança social](anexo/artigo-0018.md)
