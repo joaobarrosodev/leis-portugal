@@ -14,7 +14,7 @@ e) O incumprimento das regras relativas à indemnização do preço do bilhete a
 
 f) A recusa de emissão de documento comprovativo de atraso, nos termos do artigo 17.º;
 
-g) O incumprimento das obrigações relativas à fixação e divulgação de preços a que se refere o artigo 21.º;
+g) (Revogada);
 
 h) O incumprimento das obrigações relativas aos títulos de transporte a que se referem os artigos 22.º e 23.º;
 
@@ -35,5 +35,7 @@ c) O incumprimento das disposições relativas às queixas dos passageiros em vi
 5 - A aplicação das contra-ordenações previstas no presente artigo não prejudica a responsabilidade civil e criminal a que houver lugar.
 
 6 - A tentativa e a negligência são sempre puníveis, sendo os limites máximos e mínimos das coimas reduzidos a metade.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2015 - Diário da República n.º 46/2015, Série I de 2015-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2015-66674047), em vigor a partir de 2015-04-01

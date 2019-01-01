@@ -12,6 +12,8 @@
 
 [Artigo 3.º — Contrato de transporte](artigo-0003.md)
 
+[Artigo 3.º-A — Entidades competentes](3-a.md)
+
 [Artigo 4.º — Obrigações do operador, do gestor da infraestrutura ou do gestor de estação](artigo-0004.md)
 
 [Artigo 5.º — Transporte de passageiros com mobilidade condicionada](artigo-0005.md)
@@ -48,7 +50,7 @@
 
 [Artigo 19.º — Regras e critérios para a fixação dos preços](artigo-0019.md)
 
-[Artigo 20.º — Regimes especiais de preços](artigo-0020.md)
+[Artigo 20.º — Fixação de preços](artigo-0020.md)
 
 [Artigo 21.º — Fixação e divulgação dos preços](artigo-0021.md)
 
@@ -78,11 +80,11 @@
 
 ### Capítulo VI — Comunicações do operador e fiscalização
 
-[Artigo 32.º — Serviços urbanos, suburbanos, regionais, inter-regionais e de longo curso](artigo-0032.md)
+[Artigo 32.º — Deveres de informação](artigo-0032.md)
 
-[Artigo 33.º — Dever de comunicação](artigo-0033.md)
+[Artigo 33.º — Dever de cooperação](artigo-0033.md)
 
-[Artigo 34.º — Fiscalização](artigo-0034.md)
+[Artigo 34.º — Supervisão e fiscalização](artigo-0034.md)
 
 ### Capítulo VII — Regime sancionatório
 

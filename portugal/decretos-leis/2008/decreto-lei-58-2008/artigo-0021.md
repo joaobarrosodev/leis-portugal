@@ -14,4 +14,6 @@
 
 7 - Os preços dos serviços de transporte ferroviário e as suas alterações devem ser divulgados ao público com a antecedência mínima de 10 dias antes da sua entrada em vigor, através da afixação nos locais de venda dos títulos de transporte e, caso seja possível, da publicitação no sítio da Internet do operador.
 
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2015 - Diário da República n.º 46/2015, Série I de 2015-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2015-66674047), em vigor a partir de 2015-04-01

@@ -2,11 +2,11 @@
 
 1 - Se o passageiro não utilizar o título de transporte por motivo alheio ao operador, não há lugar a qualquer reembolso, salvo o disposto no número seguinte.
 
-2 - Nos serviços de transporte regional, inter-regional e de longo curso, o passageiro tem direito a reaver até 75 % do valor pago, pelo título de transporte, mediante a sua apresentação e desde que o reembolso seja solicitado:
+2 - Nos serviços de transporte regional, de longo curso e internacional, o passageiro tem direito a reaver até 75 % do valor pago pelo título de transporte, mediante a sua apresentação e desde que o reembolso seja solicitado:
 
 a) Até três horas antes do início da viagem, quando se trate de serviços de transporte com lugar reservado;
 
-b) Até trinta minutos antes do início da viagem, quando se trate de serviços de transporte regional e inter-regional.
+b) Até 30 minutos antes do início da viagem, quando se trate de serviços de transporte regional e de longo curso.
 
 3 - Há direito a reembolso do preço do título de transporte pago pelo passageiro se, por razões imputáveis ao operador, o atraso à partida exceder trinta minutos em viagens com duração inferior a uma hora ou exceder sessenta minutos em viagens com duração igual ou superior a uma hora.
 
@@ -25,5 +25,7 @@ a) Ser solicitado no prazo de 30 dias após a verificação do atraso;
 b) Ser efetuado no prazo máximo de 30 dias a contar da apresentação do pedido.
 
 9 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2015 - Diário da República n.º 46/2015, Série I de 2015-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2015-66674047), em vigor a partir de 2015-04-01
