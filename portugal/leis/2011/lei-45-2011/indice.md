@@ -42,7 +42,7 @@
 
 [Artigo 14.º — Venda antecipada](artigo-0014.md)
 
-[Artigo 15.º — Isenção de imposto único de circulação](artigo-0015.md)
+[Artigo 15.º — Isenções](artigo-0015.md)
 
 [Artigo 16.º — Bens imóveis](artigo-0016.md)
 
