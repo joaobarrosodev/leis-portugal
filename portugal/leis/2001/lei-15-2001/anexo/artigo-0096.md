@@ -1,6 +1,6 @@
 ###### Artigo 96.º — Introdução fraudulenta no consumo
 
-1 - Quem, com intenção de se subtrair ao pagamento dos impostos especiais sobre o álcool e as bebidas alcoólicas, produtos petrolíferos e energéticos ou tabaco:
+1 - Quem, com intenção de se subtrair ao pagamento dos impostos especiais sobre o álcool, as bebidas alcoólicas e as bebidas adicionadas de açúcar ou outros edulcorantes, produtos petrolíferos e energéticos ou tabaco:
 
 a) Introduzir no consumo produtos tributáveis sem o cumprimento das formalidades legalmente exigidas;
 
@@ -21,6 +21,8 @@ f) Obtiver, mediante falsas declarações ou qualquer outro meio fraudulento, um
 2 - Na mesma pena incorre quem, com intenção de se subtrair ao pagamento da prestação tributária devida, introduzir no consumo veículo tributável com obtenção de benefício ou vantagem fiscal mediante falsas declarações, ou qualquer outro meio fraudulento, se o valor da prestação tributária em falta for superior a (euro) 15 000 ou ainda, quando inferior a este valor e com a intenção de o iludir, as condutas que lhe estão associadas sejam praticadas de forma organizada ou assumam dimensão internacional.
 
 3 - A tentativa é punível.
+
+> Alterado pelo/a Artigo 298.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 226.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

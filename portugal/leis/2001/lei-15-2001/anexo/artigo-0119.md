@@ -12,6 +12,10 @@
 
 6 - Não é aplicada a coima prevista no número anterior se estiver regularizada a falta cometida e a mesma revelar um diminuto grau de culpa, o que se presume quando as inexatidões se refiram ao montante de rendimentos comunicados por substituto tributário.
 
+7 - As omissões ou inexatidões relativas à declaração a que se referem os n.os 2 e 6 do artigo 63.º-A da lei geral tributária são puníveis com coima prevista no n.º 4 do artigo 116.º.
+
+> Alterado pelo/a Artigo 298.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 232.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
 > Alterado pelo/a Artigo 155.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01

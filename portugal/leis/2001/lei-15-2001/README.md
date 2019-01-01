@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-01-01 | Lei n.º 42/2016 |
 | 2017-08-23 | Lei n.º 92/2017 |
 | 2017-08-25 | Lei n.º 98/2017 |
+| 2019-01-01 | Lei n.º 71/2018 |

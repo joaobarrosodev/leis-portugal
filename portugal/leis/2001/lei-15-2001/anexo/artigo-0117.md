@@ -8,7 +8,7 @@
 
 4 - A falta de apresentação ou apresentação fora do prazo legal das declarações ou fichas para inscrição ou actualização de elementos do número fiscal de contribuinte das pessoas singulares é punível com coima de (euro) 75 a (euro) 375.
 
-5 - A falta de comunicação, ou a comunicação fora do prazo legal, da adesão à caixa postal eletrónica é punível com coima de (euro) 50 a (euro) 250.
+5 - (Revogado).
 
 6 - A falta de apresentação da documentação respeitante à política adotada em matéria de preços de transferência, bem como a falta de apresentação, no prazo legalmente previsto, da declaração financeira e fiscal por país relativa às entidades de um grupo multinacional, é punível com coima de (euro) 500 a (euro) 10 000, acrescida de 5 % por cada dia de atraso no cumprimento da presente obrigação.
 
@@ -19,6 +19,8 @@
 9 - Quando a infração prevista no n.º 1 diga respeito às comunicações exigidas nos artigos 3.º e 3.º-A do Decreto-Lei n.º 198/2012, de 24 de agosto, alterado pela Lei n.º 66-B/2012, de 31 de dezembro, e pelo Decreto-Lei n.º 71/2013, de 30 de maio, a mesma constitui contraordenação grave, punível com coima de (euro) 200 a (euro) 10 000.
 
 10 - A falta de apresentação, ou apresentação fora do prazo legal da declaração de registo e da comunicação à administração tributária, da informação a que as instituições financeiras reportantes se encontram obrigadas a prestar por força do disposto no Decreto-Lei n.º 61/2013, de 10 de maio, na sua redação atual, no prazo que legalmente seja fixado, é punível com coima de (euro) 500 a (euro) 22 500.
+
+> Alterado pelo/a Artigo 299.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25
 

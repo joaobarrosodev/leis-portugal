@@ -4,7 +4,11 @@
 
 2 - Para efeitos deste artigo, são equiparadas às declarações referidas no número anterior as declarações que o contribuinte periodicamente deva efectuar para efeitos estatísticos ou similares.
 
-3 - O disposto no n.º 1 não é aplicável quando o sujeito passivo, no ano a que respeita a declaração de rendimentos, esteja abrangido por uma das situações de dispensa de declaração previstas no artigo 58.º do Código do IRS.»
+3 - O disposto no n.º 1 não é aplicável quando o sujeito passivo, no ano a que respeita a declaração de rendimentos, esteja abrangido por uma das situações de dispensa de declaração previstas no artigo 58.º do Código do IRS.
+
+4 - Quando a infração prevista no n.º 1 diga respeito à falta de apresentação ou apresentação fora do prazo legal da declaração a que se referem os n.os 2 e 6 do artigo 63.º-A da lei geral tributária, é punível com coima de 3000 (euro) a 165 000 (euro).
+
+> Alterado pelo/a Artigo 298.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 82-E/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-e-2014-66022085), em vigor a partir de 2015-01-01
 
