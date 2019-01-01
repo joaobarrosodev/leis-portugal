@@ -80,7 +80,7 @@
 
 [Artigo 22.º — Certificado de origem](artigo-0022.md)
 
-[Artigo 23.º — Entidade responsável pela emissão das garantias e certificados de origem](artigo-0023.md)
+[Artigo 23.º — Entidade responsável pela emissão das garantias e certificados de origem (EEGO)](artigo-0023.md)
 
 [Artigo 24.º — Competências da EEGO](artigo-0024.md)
 

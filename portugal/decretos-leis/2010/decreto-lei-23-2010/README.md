@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-03-25 | Decreto-Lei n.º 23/2010 |
 | 2010-08-28 | Lei n.º 19/2010 |
 | 2015-05-05 | Decreto-Lei n.º 68-A/2015 |
+| 2019-01-01 | Lei n.º 71/2018 |
