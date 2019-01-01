@@ -4,13 +4,13 @@
 
 2 - A percentagem estabelecida no número anterior pode ser majorada da seguinte forma:
 
-a) Até 10 %, em função do índice per capita de poder de compra da região em que se localize o projeto, de acordo com os seguintes escalões:
+a) Até 12 %, em função do índice per capita de poder de compra da região em que se localize o projeto, de acordo com os seguintes escalões:
 
-i) Em 6 %, caso o projeto se localize numa região NUTS 2 que, à data de apresentação da candidatura, não apresente um índice per capita de poder de compra superior a 90 % da média nacional nos dois últimos apuramentos anuais publicados pelo Instituto Nacional de Estatística, I. P. (INE, I. P.); ou
+i) Em 8 %, caso o projeto se localize numa região NUTS 2 que, à data de apresentação da candidatura, não apresente um índice per capita de poder de compra superior a 90 % da média nacional nos dois últimos apuramentos anuais publicados pelo Instituto Nacional de Estatística, I. P. (INE, I. P.); ou
 
-ii) Em 8 %, caso o projeto se localize numa região NUTS 3 que, à data da candidatura, não apresente um índice per capita de poder de compra superior a 90 % da média nacional nos dois últimos apuramentos anuais publicados pelo INE, I. P; ou
+ii) Em 10 %, caso o projeto se localize numa região NUTS 3 que, à data da candidatura, não apresente um índice per capita de poder de compra superior a 90 % da média nacional nos dois últimos apuramentos anuais publicados pelo INE, I. P.; ou
 
-iii) Em 10 %, caso o projeto se localize num concelho que, à data da candidatura, não apresente um índice per capita de poder de compra superior a 80 % da média nacional nos dois últimos apuramentos anuais publicados pelo INE, I. P.;
+iii) Em 12 %, caso o projeto se localize num concelho que, à data da candidatura, não apresente um índice per capita de poder de compra superior a 80 % da média nacional nos dois últimos apuramentos anuais publicados pelo INE, I. P.;
 
 b) Até 8 %, caso o projeto proporcione a criação de postos de trabalho ou a sua manutenção até ao final da vigência do contrato referido no artigo 20.º de acordo com os oito escalões seguintes:
 
@@ -37,3 +37,5 @@ c) Até 6 %, em caso de excecional contributo do projeto para as condições enu
 4 - As percentagens de majoração previstas nos números anteriores podem ser atribuídas cumulativamente, respeitando o limite total de 25 % das aplicações relevantes.
 
 5 - O benefício fiscal total corresponde à quantia resultante da aplicação das percentagens referidas neste artigo ao valor das aplicações relevantes efetivamente realizadas.
+
+> Alterado pelo/a Artigo 301.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
