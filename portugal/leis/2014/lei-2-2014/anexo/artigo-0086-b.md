@@ -16,7 +16,7 @@ f) 1,00 do valor de aquisição dos incrementos patrimoniais obtidos a título g
 
 g) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento.
 
-2 - O valor determinado nos termos do número anterior não pode ser inferior a 60 % do valor anual da retribuição mensal mínima garantida.
+2 - (Revogado).
 
 3 - Nos setores de revenda de combustíveis, de tabacos, de veículos sujeitos ao imposto sobre os veículos e de álcool e bebidas alcoólicas não se consideram, para efeitos da determinação da matéria coletável nos termos do n.º 1, os montantes correspondentes aos impostos especiais sobre o consumo e ao imposto sobre os veículos.
 
@@ -35,6 +35,8 @@ g) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local 
 10 - Em caso de correção aos valores de base contabilística utilizados para o apuramento da matéria coletável nos termos do n.º 1 por recurso a métodos indiretos, de acordo com o artigo 90.º da Lei Geral Tributária, é aplicável, com as necessárias adaptações, o disposto nos artigos 57.º a 62.º
 
 11 - Quando o sujeito passivo tenha beneficiado da aplicação do regime previsto no artigo 48.º, não sendo concretizado o reinvestimento até ao fim do 2.º período de tributação seguinte ao da realização, acresce à matéria coletável desse período de tributação a diferença ou a parte proporcional da diferença prevista no n.º 1 daquele artigo não incluída no lucro tributável majorada em 15 %.
+
+> Alterado pelo/a Artigo 265.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 197.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

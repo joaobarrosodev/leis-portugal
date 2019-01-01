@@ -17,3 +17,7 @@ a) Aos ativos intangíveis adquiridos no âmbito de operações de fusão, cisã
 b) Ao goodwill respeitante a participações sociais;
 
 c) Aos ativos intangíveis adquiridos a entidades residentes em país, território ou região sujeito a um regime fiscal claramente mais favorável constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças.
+
+d) Aos ativos intangíveis adquiridos a entidades com as quais existam relações especiais nos termos do n.º 4 do artigo 63.º
+
+> Alterado pelo/a Artigo 263.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

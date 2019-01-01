@@ -4,7 +4,7 @@
 
 2 - Relativamente aos sujeitos passivos que, nos termos dos n.os 2 e 3 do artigo 8.º, adotem um período de tributação diferente do ano civil, a declaração deve ser enviada até ao último dia do 5.º mês seguinte à data do termo desse período, independentemente de esse dia ser útil ou não útil, prazo que é igualmente aplicável relativamente ao período mencionado na alínea d) do n.º 4 do artigo 8.º
 
-3 - No caso de cessação de atividade nos termos do n.º 5 do artigo 8.º, a declaração de rendimentos relativa ao período de tributação em que a mesma se verificou deve ser enviada até ao 30.º dia seguinte ao da data da cessação, independentemente de esse dia ser útil ou não útil, aplicando-se igualmente este prazo ao envio da declaração relativa ao período de tributação imediatamente anterior, quando ainda não tenham decorrido os prazos mencionados nos n.os 1 e 2.
+3 - No caso de cessação de atividade nos termos do n.º 5 do artigo 8.º, a declaração de rendimentos relativa ao período de tributação em que a mesma se verificou deve ser enviada até ao último dia do terceiro mês seguinte ao da data da cessação, independentemente de esse dia ser útil ou não útil, aplicando-se igualmente este prazo ao envio da declaração relativa ao período de tributação imediatamente anterior, quando ainda não tenham decorrido os prazos mencionados nos n.os 1 e 2.
 
 4 - As entidades que não tenham sede nem direção efetiva em território português, e que neste obtenham rendimentos não imputáveis a estabelecimento estável aí situado, são igualmente obrigadas a enviar a declaração mencionada no n.º 1, desde que relativamente aos mesmos não haja lugar a retenção na fonte a título definitivo.
 
@@ -35,5 +35,7 @@ b) Cada uma das sociedades do grupo, incluindo a sociedade dominante, deve envia
 a) Até ao último dia do 5.º mês seguinte ao da dissolução, independentemente de esse dia ser útil ou não útil, a declaração relativa ao período decorrido desde o início do período de tributação em que se verificou a dissolução até à data desta;
 
 b) Até ao último dia do 5.º mês seguinte à data do termo do período de tributação, independentemente de esse dia ser útil ou não útil, a declaração relativa ao período decorrido entre o dia seguinte ao da dissolução e o termo do período de tributação em que esta se verificou.
+
+> Alterado pelo/a Artigo 263.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
