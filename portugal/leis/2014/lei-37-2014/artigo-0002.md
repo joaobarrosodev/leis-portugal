@@ -1,8 +1,8 @@
 ###### Artigo 2.º — Chave Móvel Digital
 
-1 - A todo o cidadão, com idade igual ou superior a 16 anos, que não se encontre interdito ou inabilitado, é permitida a associação do seu número de identificação civil a um único número de telemóvel e ou a um único endereço de correio eletrónico.
+1 - A todo o cidadão é permitida a associação do seu número de identificação civil a um único número de telemóvel, podendo também associar o seu endereço de correio eletrónico.
 
-2 - No caso de cidadão estrangeiro, também pode ser feita a associação referida no número anterior com o respetivo número de passaporte.
+2 - No caso de cidadão estrangeiro que não tenha número de identificação civil, a associação referida no número anterior é efetuada através do número de identificação fiscal constante dos títulos de residência ou de outros documentos previstos na Lei n.º 23/2007, de 4 de julho, dos cartões de residência concedidos nos termos da Lei n.º 37/2006, de 9 de agosto, ou do respetivo número de passaporte.
 
 3 - A associação prevista nos números anteriores serve apenas para a obtenção da CMD como mecanismo voluntário e alternativo de autenticação perante serviços públicos prestados de forma digital para todo o utilizador, nacional ou não nacional, não podendo ser os dados assim obtidos utilizados para qualquer outro fim.
 
@@ -12,7 +12,7 @@
 
 6 - Para obter a CMD, o utente pode:
 
-a) Solicitar o seu registo após a entrega do cartão do cidadão;
+a) Solicitar o seu registo após a entrega do cartão de cidadão ou do título, cartão ou certificado de residência;
 
 b) Solicitar, por via eletrónica, a associação acima prevista e escolher a sua palavra-chave permanente, mediante autenticação eletrónica, através do certificado digital constante do seu cartão de cidadão ou de outro meio de identificação eletrónica validamente reconhecido em Estados membros da União Europeia;
 
@@ -39,5 +39,7 @@ d) Dirigir-se a uma Loja do Cidadão, a uma conservatória do registo civil, a o
 15 - A portaria referida no número anterior define, ainda, o modelo de sustentabilidade da CMD, designadamente em relação aos custos com o envio dos SMS.
 
 16 - Podem ser estabelecidas outras formas de obtenção da CMD, mediante acordo celebrado com a AMA, I. P., com homologação do membro do Governo responsável pela área da modernização administrativa.
+
+> Alterado pelo/a Artigo 331.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 32/2017 - Diário da República n.º 106/2017, Série I de 2017-06-01](https://diariodarepublica.pt/dr/detalhe/lei/32-2017-107114304), em vigor a partir de 2017-10-01

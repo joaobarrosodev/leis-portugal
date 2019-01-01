@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Presunção de autoria](artigo-0004.md)
 
+[Artigo 4.º-A — Acesso a dados pessoais](artigo-0004-a.md)
+
 [Artigo 5.º — Regulamentação](artigo-0005.md)
 
 [Artigo 6.º — Produção de efeitos](artigo-0006.md)
