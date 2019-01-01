@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Cessação ou alteração das prestações](artigo-0004.md)
 
+[Artigo 4.º-A — Fixação do montante e atualização da prestação](artigo-0004-a.md)
+
 [Artigo 5.º — Responsabilidade civil e criminal](artigo-0005.md)
 
 [Artigo 6.º — Fundo de Garantia dos Alimentos Devidos a Menores](artigo-0006.md)
