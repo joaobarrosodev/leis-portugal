@@ -8,11 +8,13 @@ b) A qualidade de pensionista ou de beneficiário, nos termos definidos no artig
 
 c) A certificação da situação de dependência e respetivo grau.
 
-2 - Constitui ainda condição de atribuição do complemento por dependência do 1.º grau, o pensionista não receber pensão de valor superior a (euro) 600, considerando-se para este efeito a soma de todas as pensões recebidas pelo pensionista com a mesma natureza.
+2 - (Revogado).
 
-3 - Para efeito do disposto no número anterior, considera-se que têm a mesma natureza, por um lado, as pensões atribuídas por morte e, por outro, todas as outras pensões.
+3 - (Revogado).
 
-4 - As pensões por incapacidade permanente para o trabalho e por morte, decorrentes de acidente de trabalho ou doença profissional, bem como outras pensões de natureza indemnizatória não relevam para os efeitos do disposto nos números anteriores.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 115.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 246/2015 - Diário da República n.º 205/2015, Série I de 2015-10-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/246-2015-70748601), em vigor a partir de 2016-01-01
 
