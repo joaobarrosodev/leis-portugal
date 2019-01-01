@@ -4,6 +4,8 @@
 
 2 - O quantitativo mensal dos rendimentos do trabalho, a considerar para efeitos do número anterior, corresponde aos valores seguintes, conforme o caso:
 
-a) No início da acumulação, ao valor da remuneração declarada pelo pensionista;
+a) No início da acumulação, ao valor da remuneração declarada pelo pensionista ou oficiosamente apurada pela entidade gestora das pensões;
 
 b) Posteriormente, a 1/14 das remunerações auferidas no ano anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935), em vigor a partir de 2019-01-01, produz efeitos a partir de 2019-01-01

@@ -10,4 +10,6 @@
 
 5 - O disposto no n.º 7 do artigo anterior é aplicável às situações abrangidas no presente artigo.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935), em vigor a partir de 2019-01-01, produz efeitos a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 167-E/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-e-2013-164427), em vigor a partir de 2014-01-01

@@ -60,6 +60,8 @@
 
 [Artigo 21.º — Flexibilização da idade de pensão de velhice](artigo-0021.md)
 
+[Artigo 21.º-A — Antecipação da idade de pensão de velhice por carreiras contributivas muito longas](artigo-0021-a.md)
+
 [Artigo 22.º — Antecipação da idade de pensão de velhice por motivo da natureza da actividade exercida](artigo-0022.md)
 
 [Artigo 23.º — Antecipação da idade de pensão de velhice por razões conjunturais](artigo-0023.md)

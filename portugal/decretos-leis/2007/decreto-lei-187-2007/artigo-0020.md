@@ -4,11 +4,13 @@
 
 a) Regime de flexibilização da idade de pensão de velhice;
 
-b) Regimes de antecipação da idade de pensão de velhice, por motivo da natureza especialmente penosa ou desgastante da actividade profissional exercida, expressamente reconhecida por lei;
+b) Regime de antecipação da idade de pensão de velhice por carreiras contributivas muito longas;
 
-c) Medidas temporárias de protecção específica a actividades ou empresas por razões conjunturais;
+c) Regimes de antecipação da idade de pensão de velhice, por motivo da natureza especialmente penosa ou desgastante da actividade profissional exercida, expressamente reconhecida por lei;
 
-d) Regime de antecipação da pensão de velhice nas situações de desemprego involuntário de longa duração.
+d) Medidas temporárias de protecção específica a actividades ou empresas por razões conjunturais;
+
+e) Regime de antecipação da pensão de velhice nas situações de desemprego involuntário de longa duração.
 
 2 - A idade normal de acesso à pensão de velhice em 2014 e 2015 é igual a 65 anos mais o número de meses necessários à compensação do efeito redutor no cálculo das pensões resultante da aplicação do fator de sustentabilidade correspondente a 2013, calculado nos termos do n.º 3 do artigo 35.º, tendo por referência a taxa mensal de bonificação de 1%.
 
@@ -30,8 +32,12 @@ d) Regime de antecipação da pensão de velhice nas situações de desemprego i
 
 7 - Para efeitos do número anterior, os beneficiários devem apresentar declaração que comprove a prestação de trabalho ou da atividade, emitida pelo empregador, pelo prestador do serviço, ou pela entidade beneficiária da atividade prestada, consoante os casos.
 
-8 - Na data em que o beneficiário perfaça 65 anos, a idade normal de acesso à pensão é reduzida em quatro meses por cada ano civil que exceda os 40 anos de carreira contributiva com registo de remunerações relevante para efeitos de taxa de formação da pensão, não podendo a redução resultar no acesso à pensão de velhice antes daquela idade.
+8 - A idade pessoal de acesso à pensão de velhice é a que resulta da redução, por relação à idade normal de acesso à pensão em vigor, de 4 meses por cada ano civil que exceda os 40 anos de carreira contributiva com registo de remunerações relevantes para cálculo da pensão, não podendo a redução resultar no acesso à pensão de velhice antes dos 60 anos de idade.
 
 9 - A idade normal de acesso à pensão, determinada nos termos dos números anteriores, consta de portaria do membro do Governo responsável pela área da solidariedade e da segurança social, a publicar no segundo ano civil imediatamente anterior.
+
+> Nota: [Artigo 8.º, Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935) O regime de flexibilização da idade de pensão de velhice, previsto na alínea a) do n.º 1 do artigo 20.º produz efeitos nos seguintes termos: a) A partir de 1 de janeiro de 2019, aplica-se aos beneficiários com idade igual ou superior a 63 anos e cujas pensões tenham início a partir daquela data; b) A partir de 1 de outubro de 2019, aplicam-se aos beneficiários cujas pensões tenham início a partir daquela data. 3 - Até à produção de efeitos prevista na alínea b) do número anterior, os beneficiários com idade inferior a 63 anos mantêm a possibilidade de acesso à pensão de velhice através do regime de flexibilização da idade de pensão de velhice em vigor em 31 de dezembro de 2018, sendo a pensão calculada nos termos desse regime.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935), em vigor a partir de 2019-01-01, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 167-E/2013 - Diário da República n.º 253/2013, 3º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/167-e-2013-164427), em vigor a partir de 2014-01-01
