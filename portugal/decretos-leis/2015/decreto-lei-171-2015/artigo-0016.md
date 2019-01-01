@@ -10,4 +10,8 @@
 
 5 - Em casos excecionais, designadamente de inoperacionalidade temporária de sistema informático de suporte, pode ser autorizada pelos serviços de identificação criminal a emissão de certificados solicitada por entidades legalmente habilitadas por qualquer outra via suscetível de deixar registo escrito e que permita comprovar a respetiva autenticidade.
 
+6 - O acesso à informação em registo pelo Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., é efetuado mediante consulta em linha, através de webservice, nos termos do n.º 1, relativamente a todos os inscritos no Portal dos Fornecedores do Estado de que seja necessária informação, apenas sendo emitido certificado de registo criminal no caso de dever ser certificada informação vigente no registo criminal.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 72/2018 - Diário da República n.º 176/2018, Série I de 2018-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2018-116388437), em vigor a partir de 2019-01-01
+
 > Retificado pelo/a [Declaração de Retificação n.º 44/2015 - Diário da República n.º 191/2015, Série I de 2015-09-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2015-70411877), produz efeitos a partir de 2015-08-30
