@@ -1,4 +1,4 @@
-#### CAPÍTULO VII: ARMAZENAGEM E TRANSPORTE
+### CAPÍTULO VII: ARMAZENAGEM E TRANSPORTE
 
 Os operadores das empresas do sector alimentar devem garantir que a armazenagem e o transporte de carne de ungulados domésticos sejam efectuados em conformidade com os requisitos seguintes.
 
@@ -8,11 +8,56 @@ b) Durante as operações de refrigeração, deve existir uma ventilação adequ
 
 2. A carne deve atingir a temperatura especificada no ponto 1 e ser mantida a essa temperatura durante a armazenagem.
 
-3. A carne deve atingir a temperatura especificada no ponto 1 antes do transporte e ser mantida a essa temperatura durante o transporte. No entanto, este poderá também ser realizado, se a autoridade competente assim o autorizar, para permitir o fabrico de produtos específicos, desde que:
+3. A carne deve atingir a temperatura especificada no ponto 1 antes do transporte e ser mantida a essa temperatura durante o transporte.
 
-a) Esse transporte seja efectuado de acordo com os requisitos especificados pela autoridade competente no que respeita ao transporte de um determinado estabelecimento para outro;
+a) se a autoridade competente assim o autorizar, o transporte de carne para a produção de produtos específicos pode ser realizado antes de a temperatura especificada no ponto 1 ser atingida, desde que:
 
-b) A carne deixe imediatamente o matadouro, ou uma sala de desmancha no mesmo local das instalações de abate, e o transporte não dure mais de duas horas.
+i) esse transporte seja efetuado de acordo com os requisitos que as autoridades competentes de origem e de destino especifiquem no que respeita ao transporte de um determinado estabelecimento para outro,
+
+ii) a carne deixe imediatamente o matadouro, ou uma sala de desmancha no mesmo local das instalações de abate, e o transporte não dure mais de duas horas,
+
+iii) esse transporte seja justificado por razões tecnológicas;
+
+b) o transporte de carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças, de ovinos e caprinos, de bovinos e de suínos, pode começar antes de ser atingida a temperatura especificada no ponto 1, desde que estejam preenchidas todas as seguintes condições:
+
+i) a temperatura é monitorizada e registada no âmbito dos procedimentos baseados nos princípios HACCP,
+
+ii) os operadores das empresas do setor alimentar que expedem e transportam as carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças receberam autorização documentada da autoridade competente do local de partida para fazer uso desta derrogação,
+
+iii) o veículo que transporta as carcaças, meias carcaças, quartos e meias carcaças cortadas em três grandes peças está equipado com um instrumento que monitoriza e regista as temperaturas do ar a que estão sujeitas as carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças, de um modo que permita às autoridades competentes verificar a conformidade com as condições de tempo e temperatura estabelecidas na alínea viii),
+
+iv) o veículo que transporta as carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças recolhe carne de um único matadouro em cada transporte,
+
+v) as carcaças, as meias carcaças, os quartos e as meias carcaças cortadas em três grandes peças objeto desta derrogação devem ter uma temperatura central de 15 °C no início do transporte se forem transportadas no mesmo compartimento que carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças que satisfaçam o requisito de temperatura estabelecido no ponto 1 (ou seja, 7 °C),
+
+vi) a remessa é acompanhada de uma declaração do operador da empresa do setor alimentar; essa declaração deve indicar a duração da refrigeração antes do carregamento, a hora em que foi iniciado o carregamento das carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças, a temperatura da superfície nesse momento, a temperatura máxima do ar durante o transporte a que as carcaças, as meias carcaças, os quartos ou as meias carcaças cortadas em três grandes peças podem estar sujeitas, o tempo de transporte máximo permitido, a data da autorização e o nome da autoridade competente que concede a derrogação,
+
+vii) o operador da empresa do setor alimentar de destino deve notificar as autoridades competentes antes de receber pela primeira vez carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças que não atingem a temperatura especificada no ponto 1 antes do transporte,
+
+viii) a carne é transportada em conformidade com os seguintes parâmetros:
+
+— Para um tempo de transporte máximo ([^7^](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0007)) de seis horas:
+
+| Espécie | Temperatura da superfície [(^1^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0008) | Período máximo de refrigeração até atingir a temperatura da superfície [(^2^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0009) | Temperatura máxima do ar durante o transporte [(^3^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0010) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças [(^4^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0011) |
+| --- | --- | --- | --- | --- |
+| Ovinos e caprinos | 7 °C | 8 horas | 6 °C | log10 3,5 ufc/cm^2^ |
+| Bovinos | 20 horas | log10 3,5 ufc/cm^2^ |  |  |
+| Suínos | 16 horas | log10 4 ufc/cm^2^ |  |  |
+| (^1^)Temperatura máxima da superfície autorizada aquando do carregamento e posteriormente, medida na parte mais espessa das carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças. (^2^)Tempo máximo permitido a partir do momento do abate até se atingir a temperatura máxima da superfície autorizada aquando do carregamento. (^3^)A temperatura máxima do ar a que a carne pode estar sujeita a partir do momento em que se inicia o carregamento e ao longo de todo o período de transporte. (^4^)Limite máximo da média logarítmica diária do número de colónias aeróbias em carcaças no matadouro determinada com base em sessões de amostragem consecutivas num período contínuo deslizante (*rolling window*) de 10 semanas, autorizado para as carcaças da espécie em causa, tal como avaliado pelo operador a contento da autoridade competente, de acordo com os procedimentos de amostragem e análise estabelecidos no anexo I, capítulo 2, pontos 2.1.1 e 2.1.2, e capítulo 3, ponto 3.2, do Regulamento (CE) n.º 2073/2005 da Comissão, de 15 de novembro de 2005, relativo a critérios microbiológicos aplicáveis aos géneros alimentícios (JO L 338 de 22.12.2005, p. 1). |  |  |  |  |
+
+— Para um tempo de transporte máximo [(7)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0007) de 30 horas:
+
+| Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central [(^1^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0012) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
+| --- | --- | --- | --- | --- | --- |
+| Suínos | 7 °C | 16 horas | 15 °C | 6 °C | log10 4 ufc/cm^2^ |
+| (^1^)Temperatura central máxima da carne autorizada no momento do carregamento e posteriormente. |  |  |  |  |  |
+
+— Para um tempo de transporte máximo [(7)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0007) de 60 horas:
+
+| Espécie | Temperatura da superfície (^2^) | Período máximo de refrigeração até atingir a temperatura da superfície (^3^) | Temperatura central (^6^) | Temperatura máxima do ar durante o transporte (^4^) | Limite máximo da média logarítmica diária do número de colónias aeróbias nas carcaças (^5^) |
+| --- | --- | --- | --- | --- | --- |
+| Ovinos e caprinos | 4 °C | 12 horas | 15 °C | 3 °C | log10 3 ufc/cm^2^ |
+| Bovinos | 24 horas |  |  |  |  |
 
 4. A carne destinada à congelação deve ser congelada sem demoras injustificadas, tendo em conta, sempre que necessário, um período de estabilização antes da congelação.
 

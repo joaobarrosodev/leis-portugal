@@ -27,3 +27,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-06-01 | REGULAMENTO (UE) N. o 218/2014 e mais 1 ato |
 | 2014-11-17 | REGULAMENTO (UE) N. o 1137/2014 |
 | 2016-04-01 | REGULAMENTO (UE) 2016/355 DA COMISSÃO de 11 de março de 2016 |
+| 2019-01-01 | REGULAMENTO (UE) 2017/1978 e mais 1 ato |

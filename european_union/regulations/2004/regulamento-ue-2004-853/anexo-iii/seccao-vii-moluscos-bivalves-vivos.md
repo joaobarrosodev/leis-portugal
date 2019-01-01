@@ -1,6 +1,6 @@
 ### SECÇÃO VII: MOLUSCOS BIVALVES VIVOS
 
-1. A presente secção é aplicável aos moluscos bivalves vivos. Com excepção das disposições em matéria de depuração, aplica-se igualmente aos equinodermes vivos, tunicados vivos e gastrópodes marinhos vivos. As disposições relativas à classificação das zonas de produção estabelecidas no capítulo II, parte A, da presente secção não são aplicáveis aos gastrópodes marinhos vivos que não se alimentam por filtração.
+1. A presente secção é aplicável aos moluscos bivalves vivos. Com exceção das disposições em matéria de depuração, aplica-se igualmente aos equinodermes vivos, tunicados vivos e gastrópodes marinhos vivos. As disposições relativas à classificação das zonas de produção estabelecidas no capítulo II, parte A, da presente secção não são aplicáveis aos gastrópodes marinhos vivos e aos equinodermes que não se alimentam por filtração.
 
 2. Os capítulos I a VIII são aplicáveis aos animais apanhados nas zonas de produção que a autoridade competente tenha classificado em conformidade com o Regulamento (CE) n.º 854/2004. O capítulo IX aplica-se aos pectinídeos apanhados fora destas zonas.
 

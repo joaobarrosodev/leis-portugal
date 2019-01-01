@@ -1,4 +1,4 @@
-#### CAPÍTULO V: HIGIENE DURANTE A DESMANCHA E A DESOSSA
+### CAPÍTULO V: HIGIENE DURANTE A DESMANCHA E A DESOSSA
 
 Os operadores das empresas do sector alimentar devem assegurar que a desmancha e a desossa da carne dos ungulados domésticos se processa em conformidade com as regras seguidamente enunciadas.
 
@@ -15,3 +15,5 @@ c) Sempre que as instalações tenham sido aprovadas para a desmancha de carne d
 3. No entanto, a carne pode ser desossada e desmanchada antes de atingir a temperatura referida na alínea b) do ponto 2, em conformidade com o ponto 3 do capítulo VII.
 
 4. A carne poderá igualmente ser desossada e desmanchada antes de alcançar a temperatura referida na alínea b) do ponto 2 quando a sala de desmancha se encontrar no mesmo local que as instalações de abate. Neste caso, a carne deverá ser transferida para a sala de desmancha directamente das instalações de abate ou após um período de espera numa câmara de refrigeração. Assim que estiver desmanchada e, se for caso disso, embalada, a carne deve ser refrigerada até atingir a temperatura referida na alínea b) do ponto 2.
+
+5. As carcaças, meias carcaças, quartos ou meias carcaças cortadas em três grandes peças podem ser desossadas e desmanchadas antes de atingirem a temperatura referida na alínea b) do ponto 2 quando tiverem sido transportadas ao abrigo da derrogação prevista na alínea b) do ponto 3 do capítulo VII da secção I. Nesse caso, durante a desmancha e a desossa a carne deve ser submetida a temperaturas do ar que assegurem uma diminuição contínua da sua temperatura. Assim que estiver desmanchada e, se for caso disso, embalada, a carne deve ser refrigerada até atingir a temperatura referida na alínea b) do ponto 2 se não se encontrar já abaixo desta temperatura.
