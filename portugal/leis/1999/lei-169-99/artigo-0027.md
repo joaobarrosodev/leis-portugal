@@ -18,7 +18,11 @@ d) Podem ainda exercer o mandato em regime de tempo inteiro mais dois vogais do 
 
 5 - A possibilidade de exercício de funções a tempo inteiro habilita igualmente o exercício de funções apenas a meio tempo, nomeadamente nos casos em que tal seja necessário para assegurar o cumprimento dos limites com encargos anuais previstos no n.º 3.
 
-6 - O número de eleitores relevante para efeitos dos números anteriores é o constante do recenseamento vigente na data das eleições gerais, imediatamente anteriores, para a assembleia de freguesia.
+6 - A possibilidade de exercício de funções a meio tempo nos termos do n.º 1, cujo pagamento de remunerações e encargos é assegurada pelo Orçamento do Estado, habilita igualmente o exercício de funções em regime de tempo inteiro desde que cumpridos os requisitos da alínea b) do n.º 3, caso em que a remuneração e encargos remanescentes são assegurados pelo orçamento próprio da freguesia.
+
+7 - O número de eleitores relevante para efeitos dos números anteriores é o constante do recenseamento vigente na data das eleições gerais, imediatamente anteriores, para a assembleia de freguesia.
+
+> Alterado pelo/a Artigo 342.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 193.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

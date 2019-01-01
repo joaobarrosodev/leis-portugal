@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-01 | Lei Orgânica n.º 1/2011 |
 | 2013-09-30 | Lei n.º 75/2013 |
 | 2016-03-31 | Lei n.º 7-A/2016 |
+| 2019-01-01 | Lei n.º 71/2018 |
