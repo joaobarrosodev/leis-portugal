@@ -19,3 +19,5 @@ d) Em todos os casos de cancelamento de um registo o número do registo cancelad
 a) Os números de registo, em cada repartição marítima e para cada um dos cinco tipos de embarcações acima referidos, são os da série natural dos números inteiros a começar em 1;
 
 b) Em todos os casos de cancelamento de um registo, o respectivo número não voltará a ser usado em qualquer embarcação do mesmo tipo, salvo quando o cancelamento seja devido a reforma e a embarcação mantenha a mesma classificação.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01

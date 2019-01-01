@@ -21,3 +21,5 @@ d) O zero da escala deve corresponder à parte inferior da quilha, suposta prolo
 e) Quando for impossível ou muito difícil a marcação na roda de proa ou no cadaste do leme, a D. M. M. pode autorizar que ela seja feita no costado, o mais próximo possível daquelas posições normais; adicionalmente, em embarcações de grande comprimento, pode ser exigida a marcação de uma escala a meia-nau;
 
 f) Quando as escalas atinjam superfícies curvas, deve a sua marcação efectuar-se pelo transporte da graduação correspondente feita numa régua vertical.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01

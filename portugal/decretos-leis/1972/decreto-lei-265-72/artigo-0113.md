@@ -17,3 +17,5 @@ a) Nas mesmas condições do número de registo ou conjunto de identificação e
 b) À popa.
 
 4. O porto de registo é inscrito à popa, por baixo do nome.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01

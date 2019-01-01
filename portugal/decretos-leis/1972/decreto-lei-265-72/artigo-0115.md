@@ -20,4 +20,6 @@ b) À popa.
 
 6. As dificuldades que possam surgir na marcação das inscrições nos termos deste artigo são resolvidas, caso por caso, pela D. M. M.
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 162/88 - Diário da República n.º 112/1988, Série I de 1988-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/162-1988-374828), em vigor a partir de 1988-05-19

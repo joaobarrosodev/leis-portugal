@@ -19,3 +19,5 @@ f) Arqueação bruta e líquida.
 3. A marca do bordo livre e linhas de carga é usada e marcada de acordo com as disposições das convenções internacionais e legislação nacional em vigor.
 
 4. Além das inscrições referidas no número anterior, as autoridades marítimas podem permitir a inscrição de siglas que julguem conveniente manter, para respeitar qualquer tradição regional, desde que não prejudiquem a identificação da embarcação.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01

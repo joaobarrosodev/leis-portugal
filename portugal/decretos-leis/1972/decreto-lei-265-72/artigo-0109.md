@@ -29,3 +29,5 @@ c) Nomes em línguas usadas no território nacional, que não a portuguesa, desd
 d) Nomes próprios e apelidos de origem estrangeira que sejam usados por cidadãos portugueses.
 
 4. Os nomes das embarcações não podem ser alterados senão depois de decorridos cinco anos, a não ser que haja reforma ou transferência de registo da embarcação.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01

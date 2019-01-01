@@ -15,3 +15,5 @@ d) Escalas de calados.
 3. As embarcações de pesca local e costeira de arqueação bruta igual ou inferior a 20 t têm apenas as inscrições das alíneas a) e b) do n.º 1.
 
 4. As embarcações utilizadas na apanha de plantas marinhas com equipamentos de mergulho autónomo e semi-autónomo são pintadas nas obras mortas de cor amarela e têm no costado, a um e outro bordo, as palavras «apanha submarina de algas».
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01

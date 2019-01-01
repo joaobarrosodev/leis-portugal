@@ -33,3 +33,5 @@ g) Sistema de propulsão, devidamente identificado, e, tratando-se de veleiros, 
 6. No caso de extravio ou inutilização do título de propriedade, deve ser passada, com ressalva, segunda via, a requerimento do proprietário, o qual deve assinar termo de responsabilidade na repartição marítima do porto de registo.
 
 7. Só podem extrair-se certidões, públicas-formas ou fotocópias do título de propriedade para fins admitidos por lei, devendo nelas consignar-se que só são válidas para os fins a que se destinam.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 92/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2018-116950303), em vigor a partir de 2019-01-01
