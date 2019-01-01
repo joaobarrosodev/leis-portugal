@@ -190,12 +190,6 @@
 
 [Artigo 58.º — Transferência de residência](anexo-i/artigo-0058.md)
 
-##### Subsecção IV — Outras isenções
-
-> Aditado pelo/a Artigo 255.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
-
-[Artigo 63.º-A — Aquisição por via sucessória](anexo-i/artigo-0063-a.md)
-
 [Artigo 59.º — Condições relativas à transferência de residência](anexo-i/artigo-0059.md)
 
 [Artigo 60.º — Condições relativas ao veículo](anexo-i/artigo-0060.md)
@@ -205,6 +199,12 @@
 [Artigo 62.º — Funcionários diplomáticos e consulares portugueses](anexo-i/artigo-0062.md)
 
 [Artigo 63.º — Funcionários, agentes das Comunidades Europeias e parlamentares europeus](anexo-i/artigo-0063.md)
+
+##### Subsecção IV — Outras isenções
+
+> Aditado pelo/a Artigo 255.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
+
+[Artigo 63.º-A — Aquisição por via sucessória](anexo-i/artigo-0063-a.md)
 
 ### Capítulo VII — Disposições finais
 

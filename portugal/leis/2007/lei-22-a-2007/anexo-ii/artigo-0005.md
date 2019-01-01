@@ -44,9 +44,13 @@ b) Através da Internet, se a informação relativa à incapacidade estiver conf
 
 a) Os veículos da categoria D, quando autorizados ou licenciados para o transporte de grandes objectos;
 
-b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma.
+b) Os veículos das categorias C e D que efectuem transporte exclusivamente na área territorial de uma região autónoma;
+
+c) Os veículos de categoria C, com peso bruto superior a 3500 kg, em relação aos quais os sujeitos passivos do imposto exerçam a título principal a atividade de diversão itinerante, e desde que os veículos se encontrem exclusivamente afetos a essa atividade.
 
 9 - Estão isentos os veículos que, embora permaneçam em território nacional por um período superior a 183 dias, se encontrem matriculados em série normal de outro Estado membro e preencham os requisitos exigíveis para beneficiar do regime de admissão temporária previsto no artigo 34.º do Código do Imposto sobre Veículos para missões, estágios, estudos e trabalho transfronteiriço.
+
+> Alterado pelo/a Artigo 289.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 262.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
