@@ -42,3 +42,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-01-01 | Lei n.º 42/2016 e mais 1 ato |
 | 2018-01-01 | Lei n.º 114/2017 |
 | 2018-03-03 | leis-portugal (ato por identificar) |
+| 2019-01-01 | leis-portugal (ato por identificar) |
