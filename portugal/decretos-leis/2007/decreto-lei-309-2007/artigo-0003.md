@@ -4,7 +4,7 @@
 
 a) Identificação e cadastro contributivo, das bases de dados da CGA, da ADSE, da ADM, da SGMJ, da SAD da GNR e da PSP, da DGITA e do II, I. P.;
 
-b) Nacionalidade, residência e estado civil, das bases de dados do IRN, I. P.;
+b) Nome e apelidos, número de identificação civil, data de nascimento, estado civil, nacionalidade, residência e data de óbito, das bases de dados do IRN, I. P.;
 
 c) Benefícios sociais, das bases de dados da CGA, da ADSE, da ADM, da SGMJ, da SAD da GNR e da PSP e do II, I. P.;
 
@@ -27,3 +27,7 @@ b) Atribuição rigorosa das prestações sociais, as das alíneas a) a h);
 c) Prevenção e combate à fraude e evasão relacionadas com cotizações, contribuições das entidades empregadoras e encargos com pensões, as das alíneas a) e c) a h);
 
 d) Apuramento de indicadores quantitativos de apoio à gestão de recursos humanos, as das alíneas a), c) e d).
+
+e) Atualização das bases de dados de utentes e de utilizadores dos serviços eletrónicos da CGA, as da alínea b).
+
+> Alterado pelo/a Artigo 339.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
