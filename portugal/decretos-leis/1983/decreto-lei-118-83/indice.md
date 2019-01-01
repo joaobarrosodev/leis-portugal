@@ -80,7 +80,7 @@
 
 [Artigo 27.º — (Aposentadoria)](artigo-0027.md)
 
-[Artigo 28.º — (Produtos medicamentosos)](artigo-0028.md)
+[Artigo 28.º — Comparticipação de medicamentos e dispositivos médicos](artigo-0028.md)
 
 [Artigo 29.º — (Meios de correcção e compensação)](artigo-0029.md)
 
