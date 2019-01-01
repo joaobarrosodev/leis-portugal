@@ -34,7 +34,7 @@
 
 [Artigo 13.º — Requisitos de segurança](artigo-0013.md)
 
-[Artigo 13.º-A — Solidariedade e seguro de responsabilidade civil](artigo-0013-a.md)
+[Artigo 13.º-A — Solidariedade e seguros](artigo-0013-a.md)
 
 [Artigo 14.º — «Hostel»](artigo-0014.md)
 
