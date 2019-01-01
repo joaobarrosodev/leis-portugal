@@ -34,6 +34,10 @@ l) Transferências monetárias ou bancárias de pessoas singulares ou colectivas
 
 6 - Para efeitos do disposto nos n.os 1 e 2, consideram-se os rendimentos anuais.
 
+7 - O disposto na alínea g) do n.º 1 não se aplica aos rendimentos auferidos pelos pensionistas das Regiões Autónomas, a título de complemento regional de pensão ou outros, desde que atribuídos pelas Regiões Autónomas.
+
+> Alterado pelo/a Artigo 318.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 151/2009 - Diário da República n.º 124/2009, Série I de 2009-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2009-491929), em vigor a partir de 2009-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 236/2006 - Diário da República n.º 236/2006, Série I de 2006-12-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/236-2006-545580), em vigor a partir de 2007-01-01
