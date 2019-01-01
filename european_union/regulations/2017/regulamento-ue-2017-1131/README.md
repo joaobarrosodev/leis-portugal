@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-06-30 | Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho, de 14 de junho de 2017 |
+| 2019-01-01 | REGULAMENTO DELEGADO (UE) 2018/990 |

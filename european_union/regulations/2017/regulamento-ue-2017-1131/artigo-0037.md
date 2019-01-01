@@ -14,13 +14,13 @@ b) Os indicadores de carteira, como o valor total dos ativos, o VL, a MMP, a DMP
 
 c) Os resultados dos testes de esforço e, se for caso disso, a proposta de plano de ação;
 
-d) Informação sobre os ativos detidos na carteira do FMM, incluindo: i) as características de cada ativo, como o nome, o país, a categoria do emitente, o risco ou a maturidade e o resultado do procedimento de avaliação interna do crédito, ii) o tipo de ativo, incluindo os dados da contraparte em caso de derivados, acordos de recompra ou acordos de revenda;
+d) Informação sobre os ativos detidos na carteira do FMM, incluindo:
 
 i) as características de cada ativo, como o nome, o país, a categoria do emitente, o risco ou a maturidade e o resultado do procedimento de avaliação interna do crédito,
 
 ii) o tipo de ativo, incluindo os dados da contraparte em caso de derivados, acordos de recompra ou acordos de revenda;
 
-e) Informação sobre os passivos do FMM, incluindo: i) o país onde o investidor está estabelecido, ii) a categoria do investidor, iii) a atividade de subscrição e resgate.
+e) Informação sobre os passivos do FMM, incluindo:
 
 i) o país onde o investidor está estabelecido,
 

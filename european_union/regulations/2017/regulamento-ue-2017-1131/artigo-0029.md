@@ -8,7 +8,7 @@
 
 a) O ativo do FMM é avaliado à cotação de compra ou de venda mais prudente, a não ser que seja possível encerrar a posição no ativo ao preço médio de mercado;
 
-b) Apenas podem ser utilizados dados de boa qualidade; tais dados são avaliados com base nos seguintes elementos cumulativos: i) o número e a qualidade das contrapartes, ii) o volume de vendas e o volume de negócios do ativo do FMM no mercado, iii) o tamanho da emissão e a proporção da emissão que o FMM prevê comprar ou vender.
+b) Apenas podem ser utilizados dados de boa qualidade; tais dados são avaliados com base nos seguintes elementos cumulativos:
 
 i) o número e a qualidade das contrapartes,
 

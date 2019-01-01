@@ -4,7 +4,7 @@
 
 a) Pertençam a uma das categorias de instrumentos do mercado monetário mencionadas no artigo 50.º, n.º 1, alíneas a), b), c) ou h), da Diretiva 2009/65/CE;
 
-b) Apresentem uma das seguintes características alternativas: i) vencimento legal aquando da emissão igual ou inferior a 397 dias, ii) maturidade residual igual ou inferior a 397 dias;
+b) Apresentem uma das seguintes características alternativas:
 
 i) vencimento legal aquando da emissão igual ou inferior a 397 dias,
 

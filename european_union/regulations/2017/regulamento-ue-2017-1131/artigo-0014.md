@@ -6,7 +6,7 @@ a) O acordo de recompra é utilizado temporariamente, por um período não super
 
 b) A contraparte que recebe os ativos transferidos pelo FMM a título de garantia nos termos do acordo de recompra está proibida de vender, investir, constituir penhor ou transferir de qualquer outra forma esses ativos, sem a aprovação prévia do FMM;
 
-c) O dinheiro recebido pelo FMM no âmbito do acordo de recompra pode ser: i) aplicado em depósitos nos termos do artigo 50.º, n.º 1, alínea f), da Diretiva 2009/65/CE, ou ii) investido nos ativos referidos no artigo 15.º, n.º 6, mas não pode ser investido de qualquer outra forma nos ativos elegíveis a que se refere o artigo 9.º, nem transferido ou reutilizado de qualquer outra forma;
+c) O dinheiro recebido pelo FMM no âmbito do acordo de recompra pode ser:
 
 i) aplicado em depósitos nos termos do artigo 50.º, n.º 1, alínea f), da Diretiva 2009/65/CE, ou
 
