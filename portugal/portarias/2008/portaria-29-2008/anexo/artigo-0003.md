@@ -12,4 +12,6 @@ c) Uma cópia digital e outra em papel da tese defendida ou dos trabalhos de inv
 
 3 - A entidade competente para o registo pode solicitar uma tradução devidamente certificada, de acordo com as exigências legais em vigor, dos documentos referidos na alínea a) do n.º 1 e da folha de rosto da dissertação ou tese referidos nas alíneas b) e c) do mesmo número, quando estes documentos estejam escritos numa língua estrangeira que não o espanhol, francês e inglês.
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2017 - Diário da República n.º 142/2017, Série I de 2017-07-25](https://diariodarepublica.pt/dr/detalhe/portaria/227-2017-107745748), em vigor a partir de 2017-08-24
