@@ -17,3 +17,5 @@
 [Artigo 7.º — Protecção de dados](artigo-0007.md)
 
 [Artigo 8.º — Apresentação de certidão](artigo-0008.md)
+
+[Assinatura](assinatura.md)
