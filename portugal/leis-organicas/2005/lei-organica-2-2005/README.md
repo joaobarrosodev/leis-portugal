@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-01-10 | Lei Orgânica n.º 2/2005 |
 | 2018-04-20 | Lei Orgânica n.º 1/2018 |
+| 2019-01-01 | Lei n.º 71/2018 |
