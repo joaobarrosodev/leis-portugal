@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-03-27 | Decreto-Lei n.º 127/91 |
 | 1999-06-20 | Decreto-Lei n.º 214/99 |
 | 2007-02-19 | Decreto-Lei n.º 31/2007 |
+| 2019-01-01 | Decreto-Lei n.º 94/2018 |

@@ -4,7 +4,7 @@
 
 2 - A autorização de garantias e promessas de garantia do Estado é da competência do Ministro das Finanças.
 
-3 - As garantias e promessas de garantia do Estado são apresentadas pela seguradora ao Conselho de Garantias Financeiras à Exportação e ao Investimento para análise e proposta de decisão a submeter ao Ministro das Finanças.
+3 - As garantias e promessas de garantia do Estado são apresentadas pela seguradora à Direção-Geral do Tesouro e Finanças para análise, sujeição a parecer do Conselho de Garantias Financeiras à Exportação e ao Investimento, e proposta de decisão a submeter ao membro do Governo responsável pela área das Finanças.
 
 4 - A emissão de garantias e promessas de garantia é da competência da Direcção-Geral do Tesouro que, para o efeito, emite o respectivo documento, no qual consta, designadamente, a entidade que autorizou a garantia ou a promessa, o número da garantia ou da promessa, a identificação da seguradora, do segurado e do devedor, o montante garantido e o tipo de seguro garantido.
 
@@ -13,6 +13,8 @@
 6 - Compete a cada seguradora remeter à Direcção-Geral do Tesouro, a pedido desta última, a previsão, para o ano seguinte, das garantias do Estado a conceder e dos montantes das indemnizações decorrentes das operações garantidas.
 
 7 - Dentro dos limites impostos por lei ou por convenção internacional vigente na ordem interna portuguesa, o Estado pode igualmente garantir, total ou parcialmente, o seguro dos riscos de caução e de crédito decorrentes de factos geradores de sinistro não mencionados no n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 94/2018 - Diário da República n.º 219/2018, Série I de 2018-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2018-116967078), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 31/2007 - Diário da República n.º 32/2007, Série I de 2007-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2007-517996), em vigor a partir de 2007-02-19
 
