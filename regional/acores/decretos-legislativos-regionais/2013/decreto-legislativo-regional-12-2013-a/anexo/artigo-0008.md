@@ -18,4 +18,8 @@
 
 9 - Os alunos que tenham iniciado um curso profissional a partir de 2012/2013 estão abrangidos pelo disposto no presente Estatuto.
 
+10 - Sem prejuízo do previsto no n.º 5, o departamento governamental com competência em matéria de educação pode autorizar, a título excecional e casuístico, para os efeitos do presente diploma, mediante proposta fundamentada dos órgãos competentes das escolas profissionais, a frequência de cursos profissionais a formandos que tenham idade superior a vinte cinco anos, incluindo o período expresso no número anterior.
+
+> Alterado pelo/a Artigo 53.º do/a [Decreto Legislativo Regional n.º 1/2018/A - Diário da República n.º 2/2018, Série I de 2018-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2018-114440373), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 41.º do/a [Decreto Legislativo Regional n.º 1/2016/A - Diário da República n.º 5/2016, Série I de 2016-01-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2016-73070297), produz efeitos a partir de 2016-01-01
