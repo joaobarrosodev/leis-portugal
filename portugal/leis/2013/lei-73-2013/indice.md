@@ -26,6 +26,12 @@
 
 [Artigo 9.º — Princípio da equidade intergeracional](artigo-0009.md)
 
+[Artigo 9.º-A — Anualidade e plurianualidade](artigo-0009-a.md)
+
+[Artigo 9.º-B — Unidade e universalidade](artigo-0009-b.md)
+
+[Artigo 9.º-C — Não consignação](artigo-0009-c.md)
+
 [Artigo 10.º — Princípio da justa repartição dos recursos públicos entre o Estado e as autarquias locais](artigo-0010.md)
 
 [Artigo 11.º — Princípio da coordenação entre finanças locais e finanças do Estado](artigo-0011.md)
@@ -44,11 +50,11 @@
 
 [Artigo 16.º — Isenções e benefícios fiscais](artigo-0016.md)
 
-[Artigo 17.º — Liquidação e cobrança dos impostos](artigo-0017.md)
+[Artigo 17.º — Liquidação e cobrança de tributos e tarifas](artigo-0017.md)
 
 [Artigo 18.º — Derrama](artigo-0018.md)
 
-[Artigo 19.º — Informação a transmitir pela Autoridade Tributária e Aduaneira](artigo-0019.md)
+[Artigo 19.º — Informação a transmitir pela Autoridade Tributária e Aduaneira aos municípios](artigo-0019.md)
 
 [Artigo 20.º — Taxas dos municípios](artigo-0020.md)
 
@@ -56,9 +62,15 @@
 
 [Artigo 22.º — Cooperação técnica e financeira](artigo-0022.md)
 
+[Artigo 22.º-A — Outras formas de colaboração](artigo-0022-a.md)
+
+[Artigo 22.º-B — Formas de colaboração entre Regiões Autónomas e autarquias locais](artigo-0022-b.md)
+
 ### Capítulo II — Receitas das freguesias
 
 [Artigo 23.º — Receitas das freguesias](artigo-0023.md)
+
+[Artigo 23.º-A — Informação a transmitir pela Autoridade Tributária e Aduaneira às freguesias](artigo-0023-a.md)
 
 [Artigo 24.º — Taxas das freguesias](artigo-0024.md)
 
@@ -68,6 +80,8 @@
 
 [Artigo 26.º — Participação variável no IRS](artigo-0026.md)
 
+[Artigo 26.º-A — Participação dos municípios na receita do IVA](artigo-0026-a.md)
+
 [Artigo 27.º — Fundo de Equilíbrio Financeiro](artigo-0027.md)
 
 [Artigo 28.º — Fundo Geral Municipal](artigo-0028.md)
@@ -75,6 +89,8 @@
 [Artigo 29.º — Fundo de Coesão Municipal](artigo-0029.md)
 
 [Artigo 30.º — Fundo Social Municipal](artigo-0030.md)
+
+[Artigo 30.º-A — Fundo de Financiamento da Descentralização](artigo-0030-a.md)
 
 [Artigo 31.º — Transferências financeiras para os municípios](artigo-0031.md)
 
@@ -109,6 +125,10 @@
 [Artigo 45.º — Calendário orçamental](artigo-0045.md)
 
 [Artigo 46.º — Orçamento municipal](artigo-0046.md)
+
+[Artigo 46.º-A — Atraso na aprovação da proposta do orçamento](artigo-0046-a.md)
+
+[Artigo 46.º-B — Plano Plurianual de Investimentos](artigo-0046-b.md)
 
 [Artigo 47.º — Regulamentação](artigo-0047.md)
 
@@ -164,7 +184,7 @@
 
 ## Título III — Entidades intermunicipais
 
-[Artigo 68.º — Receitas](artigo-0068.md)
+[Artigo 68.º — Receitas e despesas](artigo-0068.md)
 
 [Artigo 69.º — Transferências do Orçamento do Estado](artigo-0069.md)
 
@@ -192,6 +212,18 @@
 
 [Artigo 80.º — Verificação das contas](artigo-0080.md)
 
+[Artigo 80.º-A — Responsabilidade financeira](artigo-0080-a.md)
+
+[Artigo 80.º-B — Financiamento das novas competências das autarquias locais e das entidades intermunicipais](artigo-0080-b.md)
+
+[Artigo 80.º-C — Financiamento de novas competências das autarquias locais compreendidas nas Regiões Autónomas](artigo-0080-c.md)
+
+[Artigo 80.º-D — Receita e dívida decorrente do processo de transferência de competências](artigo-0080-d.md)
+
+[Artigo 80.º-E — Anexos à Lei do Orçamento do Estado](artigo-0080-e.md)
+
+[Artigo 80.º-F — Cessão de posição contratual](artigo-0080-f.md)
+
 ## Título V — Disposições finais e transitórias
 
 [Artigo 81.º — Receitas próprias](artigo-0081.md)
@@ -213,6 +245,10 @@
 [Artigo 89.º — Transferências para as entidades intermunicipais](artigo-0089.md)
 
 [Artigo 90.º — Plataforma de transparência](artigo-0090.md)
+
+[Artigo 90.º-A — Assunção pelas autarquias locais de despesa referente à contrapartida nacional de projetos cofinanciados por fundos europeus](artigo-0090-a.md)
+
+[Artigo 90.º-B — Coimas](artigo-0090-b.md)
 
 [Artigo 91.º — Norma revogatória](artigo-0091.md)
 
