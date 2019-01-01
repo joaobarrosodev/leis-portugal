@@ -19,3 +19,7 @@ b) Os valores devidos pelo trabalhador correspondentes à retenção na fonte do
 7 - O disposto nos números anteriores não exime o empregador da responsabilidade pelo cumprimento das respetivas obrigações fiscais e contributivas de segurança social.
 
 8 - O Fundo só assegura o pagamento dos créditos quando o pagamento lhe seja requerido até um ano a partir do dia seguinte àquele em que cessou o contrato de trabalho.
+
+9 - O prazo previsto no número anterior suspende-se com a propositura de ação de insolvência, a apresentação do requerimento no processo especial de revitalização e com a apresentação do requerimento de utilização do procedimento extrajudicial de recuperação de empresas, até 30 dias após o trânsito em julgado da decisão prevista na alínea a) do n.º 1 do artigo 1.º ou da data da decisão nas restantes situações.
+
+> Alterado pelo/a Artigo 322.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
