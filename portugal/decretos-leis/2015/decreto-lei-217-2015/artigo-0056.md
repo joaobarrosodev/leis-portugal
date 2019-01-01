@@ -1,6 +1,6 @@
 ###### Artigo 56.º — Funções da entidade reguladora
 
-1 - Sem prejuízo do disposto no n.º 6 do artigo 46.º, os candidatos podem recorrer para a AMT caso considerem ter sido tratados de forma injusta ou discriminatória ou de algum outro modo lesados, nomeadamente de decisões tomadas pelo gestor de infraestrutura ou, se for esse o caso, pela empresa ferroviária ou pelo operador da instalação de serviço no que se refere:
+1 - Sem prejuízo do disposto no n.º 8 do artigo 46.º, os candidatos podem dirigir-se à AMT caso considerem ter sido tratados de forma injusta ou discriminatória ou de outra forma lesados, nomeadamente para recorrer de decisões tomadas pelo gestor de infraestrutura ou, se for esse o caso, pelas empresas ferroviárias ou pelos operadores das instalações de serviço, no que se refere:
 
 a) Ao diretório de rede nas suas versões provisória e final;
 
@@ -14,11 +14,17 @@ e) Ao nível ou à estrutura das taxas de utilização da infraestrutura que tê
 
 f) Às disposições em matéria de acesso, nos termos dos artigos 10.º a 13.º;
 
-g) Ao acesso aos serviços e à sua tarifação, nos termos do artigo 13.º
+g) Ao acesso aos serviços e à sua tarifação, nos termos do artigo 13.º;
 
-2 - Sem prejuízo das atribuições da Autoridade da Concorrência, a AMT é competente para acompanhar a situação da concorrência nos mercados de serviços ferroviários e para controlar, oficiosamente e em especial, o disposto no número anterior, a fim de evitar a discriminação de candidatos.
+h) À gestão do tráfego;
 
-3 - Compete à AMT verificar, em especial, se os diretórios de rede contêm cláusulas discriminatórias ou concedem ao gestor de infraestrutura poderes discricionários que possam ser usados para discriminar candidatos.
+i) Ao planeamento da renovação e à manutenção programada ou não programada;
+
+j) Ao cumprimento dos requisitos, incluindo os relativos a conflitos de interesse, previstos nos artigos 7.º, 7.º-A, 7.º-B, 7.º-C e 7.º-D.
+
+2 - A AMT é competente para acompanhar a situação da concorrência nos mercados de serviços ferroviários, nomeadamente nos mercados dos serviços de transporte de passageiros de alta velocidade, e as atividades do gestor de infraestrutura quanto ao disposto no número anterior, sem prejuízo das atribuições da Autoridade da Concorrência e da adequada articulação com esta.
+
+3 - Em especial, compete à AMT verificar oficiosamente se os candidatos são tratados de forma injusta ou discriminatória ou de outra forma lesados, nos termos do disposto n.º 1, e se os diretórios de rede contêm cláusulas discriminatórias ou concedem ao gestor de infraestrutura poderes que possam ser usados para discriminar candidatos.
 
 4 - A AMT deve cooperar com o IMT, I. P., relativamente às matérias de segurança ferroviária e de acesso à atividade de transporte ferroviário.
 
@@ -54,8 +60,16 @@ b) O IMT, I. P., apresente recomendações à AMT sobre questões que afetem a s
 
 18 - As decisões da AMT devem ser publicitadas no seu sítio na Internet.
 
-19 - A AMT é competente para efetuar ou mandar efetuar auditorias ao gestor de infraestrutura, aos operadores de instalações de serviço e, se for caso disso, às empresas ferroviárias, a fim de verificar o cumprimento das disposições relativas à separação das contas prevista no artigo 6.º
+19 - A AMT é competente para efetuar ou mandar efetuar auditorias ao gestor de infraestrutura, aos operadores das instalações de serviço e às empresas ferroviárias, a fim de averiguar o cumprimento das obrigações de separação das contas previstas no artigo 6.º e das disposições sobre a transferência financeira estabelecidas no artigo 7.º-D.
 
 20 - Para efeitos do disposto no número anterior, a AMT pode solicitar todas as informações pertinentes referidas nos n.os 1 e 2 do artigo 6.º e no artigo 13.º, e apresentem, na totalidade ou em parte, as informações contabilísticas previstas no anexo VIII ao presente decreto-lei, com o grau de detalhe suficiente considerado necessário e proporcionado.
 
-21 - Sem prejuízo da competência de outras entidades responsáveis pelas questões relativas aos auxílios estatais, a AMT pode também utilizar as contas relacionadas com estas questões para tirar as conclusões que considere pertinentes, que comunica àquelas entidades.
+21 - No exercício da sua competência de controlo anual das compensações concedidas às entidades que asseguram os serviços de interesse económico geral nos setores regulados, no âmbito dos seus poderes de supervisão, e sem prejuízo da competência de outras entidades responsáveis pelo controlo dos auxílios estatais, a AMT pode solicitar todas as informações pertinentes, podendo consultar os documentos de prestação de contas das empresas ferroviárias, do gestor de infraestrutura e dos operadores das instalações de serviços, nomeadamente as rubricas relacionadas com auxílios estatais, para tirar as conclusões que considere pertinentes, que comunica àquelas entidades.
+
+22 - Os fluxos financeiros a que se refere o n.º 1 do artigo 7.º-D estão sujeitos à fiscalização da AMT.
+
+23 - Cabe à AMT verificar os acordos de cooperação previstos no n.º 6 do artigo 7.º-C.
+
+24 - A AMT deve definir as regras e princípios subjacentes à tomada das decisões para as quais seja competente ao abrigo do presente decreto-lei, através de regulamento ou deliberação.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01.

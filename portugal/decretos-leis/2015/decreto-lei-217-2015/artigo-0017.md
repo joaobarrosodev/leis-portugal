@@ -8,18 +8,12 @@
 
 4 - As licenças de prestação de serviços de transporte ferroviário são emitidas por tipo e pelo prazo previsto no n.º 3 do artigo 23.º
 
-5 - Existem, designadamente, os seguintes tipos de licença:
+5 - Existem dois tipos de licença:
 
-a) Licença de serviço de transporte ferroviário de passageiros urbano e suburbano;
+a) Licença de serviço de transporte ferroviário de passageiros;
 
-b) Licença de serviço de transporte ferroviário de passageiros regional;
+b) Licença de serviço de transporte ferroviário de mercadorias.
 
-c) Licença de serviço de transporte ferroviário de passageiros nacional;
+6 - (Revogado).
 
-d) Licença de serviços de transporte ferroviário de passageiros internacional;
-
-e) Licença de serviço de transporte ferroviário de mercadorias nacional;
-
-f) Licença de serviço de transporte ferroviário de mercadorias internacional.
-
-6 - A licença de serviço de transporte ferroviário de passageiros ou de mercadorias permite, respetivamente, a prestação dos restantes tipos de serviço de passageiros ou de mercadorias, respetivamente.
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

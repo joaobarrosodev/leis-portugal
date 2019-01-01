@@ -4,9 +4,9 @@
 
 ### Capítulo I — Disposições gerais
 
-[Artigo 1.º — Objeto e âmbito de aplicação](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º — Exclusão do âmbito de aplicação](artigo-0002.md)
+[Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
@@ -22,7 +22,19 @@
 
 [Artigo 6.º — Separação das contas](artigo-0006.md)
 
-[Artigo 7.º — Independência das funções essenciais do gestor de infraestrutura](artigo-0007.md)
+[Artigo 7.º — Independência do gestor de infraestrutura](artigo-0007.md)
+
+[Artigo 7.º-A — Independência das funções essenciais](artigo-0007-a.md)
+
+[Artigo 7.º-B — Imparcialidade do gestor de infraestrutura em matéria de gestão do tráfego e planeamento da manutenção](artigo-0007-b.md)
+
+[Artigo 7.º-C — Externalização e partilha das funções do gestor de infraestrutura](artigo-0007-c.md)
+
+[Artigo 7.º-D — Transparência financeira](artigo-0007-d.md)
+
+[Artigo 7.º-E — Mecanismos de coordenação](artigo-0007-e.md)
+
+[Artigo 7.º-F — Rede Europeia de Gestores de Infraestrutura](artigo-0007-f.md)
 
 #### Secção III — Saneamento financeiro
 
@@ -34,11 +46,17 @@
 
 [Artigo 10.º — Condições de acesso à infraestrutura ferroviária](artigo-0010.md)
 
-[Artigo 11.º — Limitação do direito de acesso e do direito de embarcar e desembarcar passageiros](artigo-0011.md)
+[Artigo 11.º — Limitação do direito de acesso](artigo-0011.md)
+
+[Artigo 11.º-A — Acesso e utilização de infraestrutura](artigo-0011-a.md)
+
+[Artigo 11.º-B — Serviços de transporte de passageiros de alta velocidade](artigo-0011-b.md)
 
 [Artigo 12.º — Taxas aplicáveis às empresas ferroviárias que prestam serviços de passageiros](artigo-0012.md)
 
 [Artigo 13.º — Condições de acesso aos serviços](artigo-0013.md)
+
+[Artigo 13.º-A — Sistemas comuns de informação e de bilhética única](artigo-0013-a.md)
 
 #### Secção V — Acordos transfronteiriços
 
@@ -82,7 +100,7 @@
 
 [Artigo 26.º — Utilização eficaz da capacidade da infraestrutura](artigo-0026.md)
 
-[Artigo 27.º — Especificações da rede](artigo-0027.md)
+[Artigo 27.º — Diretórios de rede](artigo-0027.md)
 
 [Artigo 28.º — Acordos entre empresas ferroviárias e gestores de infraestrutura](artigo-0028.md)
 
@@ -172,6 +190,8 @@
 
 [Artigo 66.º — Entrada em vigor](artigo-0066.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se referem os artigos 3.º, 10.º, 13.º e 31.º)](anexo-ii/anexo.md)
@@ -184,6 +204,6 @@
 
 [Anexo VI — (a que se referem os artigos 32.º, 35.º e 63.º)](anexo-vi/anexo.md)
 
-[Anexo VII — (a que se referem os artigo 43.º e 44.º)](anexo-vii/anexo.md)
+[Anexo VII — Calendário do processo de repartição](anexo-vii/anexo.md)
 
 [Anexo VIII — (a que se refere o artigo 56.º)](anexo-viii/anexo.md)

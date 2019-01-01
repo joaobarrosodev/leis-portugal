@@ -18,14 +18,16 @@ b) Definir os segmentos de mercado que não estejam a ser explorados num dado mo
 
 7 - No que se refere a projetos de investimento específicos a realizar no futuro ou a projetos de investimento específicos concluídos após 31 de dezembro de 1988, o gestor de infraestrutura pode fixar ou manter taxas mais elevadas com base nos custos a longo prazo desses projetos, se estes aumentarem a eficácia ou a relação custo-eficácia, ou ambas, e se não puderem ser ou ter sido realizados de outro modo, podendo essas disposições sobre tarifação incluir acordos sobre a partilha dos riscos associados aos novos investimentos.
 
-8 - As taxas de infraestrutura para a utilização dos corredores ferroviários definidos na Decisão n.º 2009/561/CE, da Comissão, de 22 de julho de 2009, devem ser diferenciadas para incentivar o equipamento das composições com ETCS conforme a versão adotada pela Decisão n.º 2008/386/CE, da Comissão, de 23 de abril de 2008, e com as versões posteriores, não devendo essa diferenciação ter repercussões no montante global das receitas do gestor de infraestrutura.
+8 - As tarifas de utilização da infraestrutura para a utilização dos corredores ferroviários definidos no Regulamento (UE) 2016/919, da Comissão, de 27 de maio de 2016, podem ser diferenciadas para incentivar o equipamento dos comboios com o Sistema Europeu de Controlo de Comboios (ETCS), em conformidade com a versão adotada pela Decisão 2008/386/CE, da Comissão, de 23 de abril de 2008, e com as versões posteriores, não devendo essa diferenciação acarretar o aumento do montante global das receitas do gestor de infraestrutura.
 
-9 - Não obstante o disposto no número anterior, a diferenciação não se aplica às linhas especificadas na Decisão n.º 2009/561/CE, da Comissão, de 22 de julho de 2009, quando utilizadas por comboios equipados com ETCS.
+9 - A diferenciação prevista no número anterior não se aplica às linhas especificadas no Regulamento (UE) 2016/919, da Comissão, de 27 de maio de 2016, quando utilizadas por comboios equipados com ETCS.
 
-10 - A diferenciação prevista no n.º 8 é também aplicável a linhas ferroviárias não especificadas na Decisão n.º 2009/561/CE, da Comissão, de 22 de julho de 2009.
+10 - A diferenciação prevista no n.º 8 é também aplicável a linhas ferroviárias não especificadas no Regulamento (UE) 2016/919, da Comissão, de 27 de maio de 2016.
 
 11 - A fim de evitar discriminações, as taxas médias e marginais para as utilizações equivalentes da infraestrutura de um dado gestor de infraestrutura devem ser comparáveis e, no mesmo segmento de mercado, os serviços comparáveis estão sujeitos às mesmas taxas.
 
 12 - Sem violar o sigilo comercial, o gestor de infraestrutura deve demonstrar, nos diretórios de rede, que o regime de tarifação preenche os requisitos previstos no número anterior.
 
 13 - Se o gestor de infraestrutura pretender alterar elementos essenciais do regime de tarifação, previstos nos n.os 1 a 5, deve torná-los públicos, pelo menos, três meses antes do termo do prazo de publicação dos diretórios de rede previsto no n.º 6 do artigo 27.º
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

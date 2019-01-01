@@ -6,8 +6,10 @@
 
 3 - Caso uma parte da infraestrutura tenha sido declarada congestionada, o gestor de infraestrutura faz a análise da capacidade, nos termos do artigo 50.º, exceto se já estiver a ser aplicado um plano de reforço da capacidade, nos termos do artigo 51.º
 
-4 - Caso as taxas previstas no n.º 4 do artigo 31.º não sejam aplicadas ou não produzam resultados satisfatórios e uma infraestrutura tenha sido declarada congestionada, o gestor de infraestrutura dá prioridade ao transporte ferroviário em regime de serviço público, em especial o realizado ao abrigo de contrato de concessão de serviço público.
+4 - Caso a componente das taxas prevista no n.º 4 do artigo 31.º não seja aplicada ou não produza resultados satisfatórios e uma infraestrutura seja declarada congestionada, o gestor de infraestrutura pode recorrer a critérios de prioridade para repartição da capacidade de infraestrutura, nos termos do número seguinte.
 
-5 - Nas condições previstas no número anterior, o gestor de infraestrutura pode, na repartição da capacidade, recorrer a critérios de prioridade que considerem a importância de um determinado serviço para a comunidade e que salvaguardem a importância dos serviços de transporte de mercadorias, em particular, dos internacionais.
+5 - Nas situações previstas no número anterior, o gestor de infraestrutura dá prioridade aos serviços sujeitos a obrigações de serviço público e aos serviços com maior importância para a comunidade e de interesse económico geral, particularmente os serviços de transporte de mercadorias internacionais.
 
 6 - Os procedimentos e critérios a adotar caso uma parte da infraestrutura esteja congestionada, devem constar dos diretórios de rede previstos no artigo 27.º
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

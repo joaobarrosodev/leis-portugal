@@ -17,3 +17,7 @@ e) As pessoas ou empresas condenadas, por decisão definitiva ou sentença trans
 f) As pessoas ou empresas condenadas, por decisão definitiva ou sentença transitada em julgado, em matéria laboral, pela prática de contraordenação muito grave, nos dois anos anteriores ao pedido de licença;
 
 g) As pessoas ou empresas condenadas por infração de legislação aduaneira, por decisão definitiva ou sentença transitada em julgado, nos cinco anos anteriores à apresentação do pedido de licença, quando as mesmas pretendam efetuar transportes de mercadorias transfronteiriços sujeitos àquela legislação.
+
+h) As pessoas ou empresas condenadas, por decisão definitiva ou sentença transitada em julgado, por infração grave a obrigações decorrentes de convenções coletivas de trabalho vinculativas.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

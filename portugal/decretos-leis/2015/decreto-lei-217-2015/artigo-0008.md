@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Financiamento do gestor de infraestrutura
 
-1 - Tendo em conta o disposto nos artigos 93.º, 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia (TFUE), pode ser concedido ao gestor de infraestrutura um financiamento proporcional às funções referidas na alínea m) do artigo 3.º, à dimensão da infraestrutura e às necessidades financeiras, designadamente para cobrir novos investimentos, podendo esses financiamentos ser concedidos por meios distintos do financiamento direto pelo Estado, devendo, em qualquer caso, serem cumpridos os requisitos previstos nos n.os 4 e 5.
+1 - Tendo em conta o disposto nos artigos 93.º, 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia (TFUE), pode ser concedido ao gestor de infraestrutura um financiamento proporcional às funções referidas na alínea r) do artigo 3.º, à dimensão da infraestrutura e às necessidades financeiras, designadamente para cobrir novos investimentos, podendo esses financiamentos ser concedidos por meios distintos do financiamento direto pelo Estado, devendo, em qualquer caso, serem cumpridos os requisitos previstos nos n.os 4 e 5.
 
 2 - No âmbito da política geral definida pela União Europeia, e tendo em conta o desenvolvimento da infraestrutura e o financiamento referido no número anterior, o gestor de infraestrutura deve adotar um programa de atividades que inclua planos de investimento e de financiamento, devendo esse programa ser concebido de modo a garantir uma utilização, um fornecimento e um desenvolvimento ótimos e eficazes da infraestrutura, sem deixar de assegurar o equilíbrio financeiro e de disponibilizar meios para a prossecução deste objetivo.
 
@@ -13,3 +13,5 @@ a) As receitas provenientes da cobrança das taxas de utilização da infraestru
 b) Os custos incorridos com a construção, o financiamento, a gestão, a manutenção, a conservação e a disponibilização da infraestrutura.
 
 5 - Sem prejuízo do eventual objetivo a longo prazo de cobertura pelo utilizador dos custos de infraestrutura de todos os modos de transporte com base numa concorrência intermodal equitativa e não discriminatória, sempre que o transporte ferroviário esteja em condições de concorrer com outros modos de transporte, no quadro da tarifação prevista nos artigos 31.º e 32.º, a AMT pode exigir que o gestor de infraestrutura equilibre as suas contas sem beneficiar de financiamento público.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

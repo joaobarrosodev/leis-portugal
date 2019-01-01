@@ -1,6 +1,6 @@
-###### Artigo 27.º — Especificações da rede
+###### Artigo 27.º — Diretórios de rede
 
-1 - Após consulta às partes interessadas, o gestor de infraestrutura deve elaborar e publicar os diretórios de rede, que podem ser obtidos contra o pagamento de uma taxa não superior ao seu custo de publicação.
+1 - Após consulta às partes interessadas, o gestor de infraestrutura deve elaborar e publicar os diretórios de rede, sujeitos a validação da AMT, que podem ser obtidos contra o pagamento de uma taxa não superior ao seu custo de publicação.
 
 2 - Os diretórios de rede devem ser publicados, pelo menos, em duas línguas oficiais da União Europeia, devendo o seu conteúdo ser disponibilizado gratuitamente, em formato eletrónico, no sítio na Internet do gestor de infraestrutura, e deve ser acessível através de um sítio na Internet comum, criado pelos gestores de infraestrutura no âmbito da sua cooperação, nos termos dos artigos 37.º e 40.º
 
@@ -13,3 +13,5 @@
 6 - Os diretórios de rede devem ser publicados, o mais tardar, quatro meses antes do termo do prazo de apresentação dos pedidos de capacidade de infraestrutura.
 
 7 - O conteúdo dos diretórios de rede consta do anexo IV ao presente decreto-lei, do qual faz parte integrante.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

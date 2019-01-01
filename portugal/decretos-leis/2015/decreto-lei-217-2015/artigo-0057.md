@@ -8,7 +8,7 @@
 
 4 - No caso de queixas ou de inquéritos iniciados oficiosamente sobre questões de acesso ou de tarifação respeitantes a canais horários internacionais, bem como no quadro do acompanhamento da concorrência no mercado dos serviços internacionais de transporte ferroviário, a AMT deve consultar as demais entidades reguladoras dos Estados-Membros a que o canal horário internacional em causa diga respeito.
 
-5 - A AMT pode, nos termos e para efeitos do disposto no número anterior, solicitar informações às demais entidades reguladoras, sendo que essas informações só podem ser utilizadas para o tratamento das queixas ou para a realização dos inquéritos.
+5 - Sempre que um assunto relacionado com um serviço internacional exigir uma decisão de duas ou mais entidades reguladoras, a AMT deve colaborar com as suas congéneres na preparação das respetivas decisões, desempenhando as suas funções nos termos do disposto no artigo anterior.
 
 6 - A AMT deve, nos termos e para efeitos do disposto no n.º 4, fornecer todas as informações solicitadas por outras entidades reguladoras da União Europeia.
 
@@ -16,4 +16,8 @@
 
 8 - A AMT deve assegurar que os representantes associados dos gestores de infraestrutura referidos no artigo 40.º prestem todas as informações necessárias para o tratamento das queixas ou para a realização dos inquéritos referidos no n.º 3, as quais são solicitadas pela entidade reguladora do Estado-Membro em que o representante associado se encontra estabelecido, sendo que essa entidade reguladora pode enviar as informações relativas ao canal horário internacional em causa às demais entidades reguladoras.
 
-9 - A AMT deve definir os princípios e as práticas subjacentes à tomada das decisões para as quais seja competente ao abrigo do presente decreto-lei.
+9 - (Revogado).
+
+10 - Dos princípios e das práticas referidas no n.º 24 do artigo anterior devem constar as disposições para a resolução dos litígios que possam surgir no âmbito do disposto no n.º 5.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01

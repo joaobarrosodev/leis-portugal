@@ -12,12 +12,14 @@
 
 6 - Os direitos e as obrigações do gestor de infraestrutura e dos candidatos estão definidos no respetivo contrato, no presente decreto-lei ou em legislação específica em vigor.
 
-7 - Sempre que um candidato solicite capacidade de infraestrutura para explorar um serviço internacional de passageiros, deve informar o gestor de infraestrutura e a AMT.
+7 - Sempre que um candidato solicite capacidade de infraestrutura para explorar um serviço de transporte passageiros em que o direito de acesso à infraestrutura ferroviária seja limitado nos termos do artigo 11.º, deve informar o gestor de infraestrutura e a AMT no prazo mínimo de 18 meses antes da entrada em vigor do horário de serviço a que a solicitação de capacidade se refere.
 
-8 - A fim de poderem avaliar se o objetivo de um serviço internacional é o transporte de passageiros num itinerário entre estações situadas em Estados-Membros diferentes, bem como avaliar qual é o impacto económico potencial nos contratos de serviço público existentes, a AMT deve assegurar que são informadas:
+8 - A fim de poderem avaliar qual é o impacto económico potencial nos contratos de serviço público existentes, a AMT deve assegurar que são informadas, em prazo não superior a 10 dias após a solicitação de capacidade referida no número anterior:
 
 a) Todas as autoridades competentes que tenham adjudicado um serviço de transporte ferroviário de passageiros nesse itinerário definido num contrato de serviço público;
 
 b) Todas as outras autoridades competentes interessadas que tenham o direito de limitar o acesso ao abrigo do artigo 11.º;
 
-c) Todas as empresas ferroviárias que executam o contrato de serviço público no itinerário desse serviço de transporte internacional de passageiros.
+c) Todas as empresas ferroviárias que executam um contrato de serviço público no itinerário desse serviço de transporte de passageiros.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 124-A/2018 - Diário da República n.º 251/2018, 1º Suplemento, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-a-2018-117537589), em vigor a partir de 2019-01-01
