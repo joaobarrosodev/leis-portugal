@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-12-15 | leis-portugal (ato por identificar) |
 | 2016-12-24 | DIRETIVA (UE) 2016/2370 |
 | 2017-12-04 | DECISÃO DELEGADA (UE) 2017/2075 |
+| 2019-01-01 | leis-portugal (ato por identificar) |

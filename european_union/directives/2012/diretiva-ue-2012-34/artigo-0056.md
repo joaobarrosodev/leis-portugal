@@ -1,6 +1,8 @@
 ###### Artigo 56.º — Funções da entidade reguladora
 
-1. Sem prejuízo do artigo 46.º, n.º 6, os candidatos têm o direito de recorrer para a entidade reguladora caso considerem ter sido tratados de forma injusta ou discriminatória ou de algum outro modo lesados, nomeadamente de decisões tomadas pelo gestor de infraestrutura ou, se for esse o caso, pela empresa ferroviária ou pelo operador da instalação de serviço no que se refere:
+1.
+
+Sem prejuízo do artigo 46.º, n.º 6, os candidatos têm o direito de recorrer para a entidade reguladora caso considerem ter sido tratados de forma injusta ou discriminatória ou de algum outro modo lesados, nomeadamente de decisões tomadas pelo gestor de infraestrutura ou, se for esse o caso, pela empresa ferroviária ou pelo operador da instalação de serviço no que se refere:
 
 a) Às especificações da rede nas suas versões provisória e final;
 
@@ -24,7 +26,7 @@ j) Ao cumprimento dos requisitos, incluindo os que dizem respeito a conflitos de
 
 2. Sem prejuízo da competência das autoridades nacionais responsáveis pela concorrência para assegurar a concorrência nos mercados de serviços ferroviários, a entidade reguladora é competente para acompanhar a situação da concorrência nos mercados de serviços ferroviários, nomeadamente nos mercados dos serviços de passageiros de alta velocidade, e as atividades dos gestores de infraestrutura no que respeita ao n.º 1, alíneas a) a j). Em particular, a entidade reguladora verifica o cumprimento do n.º 1, alíneas a) a j), por sua própria iniciativa, a fim de prevenir a discriminação dos candidatos. A entidade reguladora verifica, em particular, se as especificações da rede contêm cláusulas discriminatórias ou concedem ao gestor de infraestrutura poderes discricionários que possam ser usados para discriminar candidatos.
 
-3. A entidade reguladora deve cooperar também de perto com a autoridade nacional de segurança nos termos da Diretiva 2008/57/CE do Parlamento Europeu e do Conselho, de 17 de junho de 2008, relativa à interoperabilidade do sistema ferroviário na Comunidade ([^8^](http://publications.europa.eu/resource/cellar/629b3f80-57d6-4843-85a0-92c3d9a58b94.0015.02/DOC_1#E0008)), e com a autoridade responsável pela concessão das licenças nos termos da presente diretiva.
+3. A entidade reguladora deve cooperar também de perto com a autoridade nacional de segurança nos termos da Diretiva 2008/57/CE do Parlamento Europeu e do Conselho, de 17 de junho de 2008, relativa à interoperabilidade do sistema ferroviário na Comunidade ([^10^](http://publications.europa.eu/resource/cellar/17aff1f0-35ff-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0010)), e com a autoridade responsável pela concessão das licenças nos termos da presente diretiva.
 
 Os Estados-Membros asseguram que estas autoridades desenvolvam em conjunto um quadro de partilha de informações e de cooperação destinado a evitar efeitos adversos na concorrência ou na segurança do mercado ferroviário. Este quadro inclui um mecanismo para a entidade reguladora apresentar recomendações às autoridades nacionais responsáveis pela segurança e pela concessão de licenças sobre questões que possam afetar a concorrência no mercado ferroviário, e para a autoridade nacional responsável pela segurança apresentar recomendações à entidade reguladora e à autoridade responsável pela concessão de licenças sobre questões que possam afetar a segurança. Sem prejuízo da independência de cada autoridade no âmbito das respetivas competências, a autoridade relevante examina essas recomendações antes de adotar as suas decisões. Se a autoridade relevante decidir não seguir essas recomendações, deve justificá-lo nas suas decisões.
 

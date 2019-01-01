@@ -60,9 +60,13 @@
 
 [Artigo 11.º — Limitação do direito de acesso e do direito de embarcar e desembarcar passageiros](artigo-0011.md)
 
+[Artigo 11.º-A — Serviços de passageiros de alta velocidade](artigo-0011-a.md)
+
 [Artigo 12.º — Taxas aplicáveis às empresas ferroviárias que prestam serviços de passageiros](artigo-0012.md)
 
 [Artigo 13.º — Condições de acesso aos serviços](artigo-0013.md)
+
+[Artigo 13.º-A — Sistemas comuns de informação e de bilhética única](artigo-0013-a.md)
 
 ## SECÇÃO 5
 
