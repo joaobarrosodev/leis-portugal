@@ -10,7 +10,7 @@ c) Prédios urbanos - de 0,3 % a 0,45 %.
 
 2 - Tratando-se de prédios constituídos por parte rústica e urbana, aplica-se ao valor patrimonial tributário de cada parte a respectiva taxa.
 
-3 - As taxas previstas nas alíneas b) e c) do n.º 1 são elevadas, anualmente, ao triplo nos casos de prédios urbanos que se encontrem devolutos há mais de um ano e de prédios em ruínas, considerando-se devolutos ou em ruínas, os prédios como tal definidos em diploma próprio.
+3 - As taxas previstas nas alíneas b) e c) do n.º 1 são elevadas, anualmente, ao triplo nos casos de prédios urbanos que se encontrem devolutos há mais de um ano, e de prédios em ruínas, considerando-se devolutos ou em ruínas, os prédios como tal definidos em diploma próprio, exceto quanto aos prédios abrangidos pela alínea b) do n.º 2 do artigo 11.º
 
 4 - Para os prédios que sejam propriedade de entidades que tenham domicílio fiscal em país, território ou região sujeito a regime fiscal claramente mais favorável, constantes de lista aprovada por portaria do Ministro das Finanças, a taxa do imposto é de 7,5 %.
 
@@ -47,6 +47,8 @@ c) Não terem sido neles praticadas as operações silvícolas mínimas necessá
 17 - O disposto no n.º 4 não se aplica aos prédios que sejam propriedade de pessoas singulares.
 
 18 - Os municípios abrangidos por programa de apoio à economia local, ao abrigo da Lei n.º 43/2012, de 28 de agosto, ou programa de ajustamento municipal, ao abrigo da Lei n.º 53/2014, de 25 de agosto, alterada pela Lei n.º 69/2015, de 16 de julho, podem determinar que a taxa máxima do imposto municipal prevista na alínea c) do n.º 1, seja de 0,5 /prct., com fundamento na sua indispensabilidade para cumprir os objetivos definidos nos respetivos planos ou programas.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
