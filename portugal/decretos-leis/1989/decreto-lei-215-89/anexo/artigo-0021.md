@@ -12,9 +12,9 @@ c) (euro) 300 por sujeito passivo com idade superior a 50 anos.
 
 3 - As importâncias pagas pelos fundos de poupança-reforma, mesmo nos casos de reembolso por morte do participante, ficam sujeitas a tributação nos seguintes termos:
 
-a) De acordo com as regras aplicáveis aos rendimentos da categoria H de IRS, incluindo as relativas a retenções na fonte, quando a sua percepção ocorra sob a forma de prestações regulares e periódicas;
+a) De acordo com as regras aplicáveis aos rendimentos da categoria H de IRS, incluindo as relativas a retenções na fonte, quando a sua perceção ocorra sob a forma de prestações regulares e periódicas não referidas na alínea b);
 
-b) De acordo com as regras aplicáveis aos rendimentos da categoria E de IRS, incluindo as relativas a retenções na fonte, em caso de reembolso total ou parcial, devendo, todavia, observar-se o seguinte:
+b) De acordo com as regras aplicáveis aos rendimentos da categoria E de IRS, incluindo as relativas a retenções na fonte, em caso de reembolso total ou parcial, incluindo os que sejam efetuados com natureza prestacional, durante um período não superior a dez anos, devendo, todavia, observar-se o seguinte:
 
 1) A matéria colectável é constituída por dois quintos do rendimento;
 
@@ -35,6 +35,8 @@ c) De acordo com as regras estabelecidas nas alíneas anteriores, nos casos em q
 9 - Para efeitos do n.º 2, considera-se a idade do sujeito passivo à data de 1 de Janeiro do ano em que efectue a aplicação.
 
 10 - Não são dedutíveis à colecta do IRS, nos termos do n.º 2, os valores aplicados pelos sujeitos passivos após a data da passagem à reforma.
+
+> Alterado pelo/a Artigo 291.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 144.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
 

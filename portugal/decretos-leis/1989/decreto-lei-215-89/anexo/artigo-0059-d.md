@@ -30,11 +30,15 @@ b) Pela soma do número de anos ou fração a que respeitem os gastos imputados 
 
 13 - O montante máximo da majoração prevista no número anterior não pode exceder o equivalente a 8/1000 do volume de negócios referente ao exercício em que são realizadas as contribuições.
 
-14 - O disposto nos n.os 12 e 13 é aplicável aos sujeitos de IRS e de IRC que preencham, cumulativamente, as seguintes condições:
+14 - Aos sujeitos passivos de IRS ou IRC abrangidos pelas regras decorrentes do regime simplificado é igualmente aplicável uma dedução ao rendimento tributável ou à matéria coletável, respetivamente, obtidos após a aplicação dos respetivos coeficientes e até à sua concorrência, de um montante equivalente à majoração prevista nos n.os 12 e 13.
+
+15 - O disposto nos n.os 12, 13 e 14 é aplicável aos sujeitos de IRS e de IRC que preencham, cumulativamente, as seguintes condições
 
 a) O seu lucro tributável não seja determinado por métodos indiretos;
 
 b) A respetiva produção silvícola ou florestal esteja submetida a um plano de gestão florestal elaborado, aprovado e executado nos termos do Decreto-Lei n.º 16/2009, de 14 de janeiro, alterado pelos Decretos-Leis n.os 114/2010, de 22 de outubro, e 27/2014, de 18 de fevereiro.
+
+> Alterado pelo/a Artigo 291.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

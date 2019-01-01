@@ -1,6 +1,8 @@
 ###### Artigo 64.º — Imposto sobre o valor acrescentado - Transmissões de bens e prestações de serviços a título gratuito
 
-Não estão sujeitas a IVA as transmissões de bens e as prestações de serviços efectuadas, a título gratuito, pelas entidades a quem sejam concedidos donativos abrangidos pelo presente diploma, em benefício directo das pessoas singulares ou colectivas que os atribuam, quando o correspondente valor não ultrapassar, no seu conjunto, 5 % do montante do donativo recebido.
+Não estão sujeitas a IVA as transmissões de bens e as prestações de serviços efetuadas, a título gratuito, pelas entidades a quem sejam concedidos donativos abrangidos pelo presente Estatuto, em benefício direto das pessoas singulares ou coletivas que os atribuam, quando o correspondente valor não ultrapassar, no seu conjunto, 10 % do montante do donativo recebido.
+
+> Alterado pelo/a Artigo 291.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 108/2008 - Diário da República n.º 122/2008, Série I de 2008-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2008-456221), em vigor a partir de 2008-07-01
 
