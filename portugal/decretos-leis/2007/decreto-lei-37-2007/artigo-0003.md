@@ -6,6 +6,10 @@
 
 da sua natureza.
 
-3 - Podem integrar o SNCP, na qualidade de entidades compradoras voluntárias, entidades da administração autónoma, do setor empresarial público, as instituições de ensino superior públicas previstas na Lei n.º 62/2007, de 10 de setembro, independentemente da sua natureza, mediante a celebração de contrato de adesão com a ANCP
+3 - Podem integrar o SNCP, na qualidade de entidades compradoras voluntárias, os serviços e entidades públicas não referidos no número anterior, incluindo a Presidência da República, a Assembleia da República, a Procuradoria-Geral da República, os tribunais, as entidades administrativas independentes com funções de regulação, as entidades do setor público empresarial e as instituições de ensino superior públicas previstas na Lei n.º 62/2007, de 10 de setembro, independentemente da sua natureza.
+
+4 - A adesão das entidades voluntárias ao SNCP faz-se mediante a celebração de contrato com a ESPAP, I. P.
+
+> Alterado pelo/a Artigo 338.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a [Decreto-Lei n.º 25/2017 - Diário da República n.º 45/2017, Série I de 2017-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/25-2017-106549661), em vigor a partir de 2017-03-04
