@@ -12,7 +12,7 @@ O artigo 6.º, n.º 3, daquela diretiva aplica-se, com as necessárias adaptaç�
 
 A lista das pessoas às quais as notações, perspetivas de notação e informações conexas são comunicadas antes da sua divulgação deve ser limitada às pessoas designadas para esse fim por cada entidade objeto de notação.
 
-3. Caso emitam notações de risco de instrumentos financeiros estruturados, as agências de notação de risco devem assegurar que as categorias de notação de risco atribuídas a esses instrumentos sejam claramente diferenciadas por meio de um símbolo adicional que as distinga das categorias de notação utilizadas para outras entidades, instrumentos financeiros ou obrigações financeiras.
+3. Caso emitam notações de risco de [**►M5**](http://publications.europa.eu/resource/celex/32017R2402) instrumentos de titularização**◄**, as agências de notação de risco devem assegurar que as categorias de notação de risco atribuídas a esses instrumentos sejam claramente diferenciadas por meio de um símbolo adicional que as distinga das categorias de notação utilizadas para outras entidades, instrumentos financeiros ou obrigações financeiras.
 
 4. As agências de notação de risco devem divulgar as políticas e procedimentos que aplicam em relação a notações de risco não solicitadas.
 

@@ -38,9 +38,7 @@
 
 [Artigo 8.º-A — Notações soberanas](artigo-0008-a.md)
 
-[Artigo 8.º-B — Informações relativas a instrumentos financeiros estruturados](artigo-0008-b.md)
-
-[Artigo 8.º-C — Dupla notação de risco de instrumentos financeiros estruturados](artigo-0008-c.md)
+[Artigo 8.º-C — Dupla notação de risco de ►M5 instrumentos de titularização◄](artigo-0008-c.md)
 
 [Artigo 8.º-D — Recurso a múltiplas agências de notação de risco](artigo-0008-d.md)
 
@@ -106,7 +104,7 @@
 
 [Artigo 25.º — Audição dos interessados](artigo-0025.md)
 
-[Artigo 25.º-A — Autoridades setoriais competentes responsáveis pela supervisão e aplicação do artigo 4.º, n.º 1, e dos artigos 5.º-A, 8.º-B, 8.º-C e 8.º-D.](artigo-0025-a.md)
+[Artigo 25.º-A — Autoridades setoriais competentes responsáveis pela supervisão e aplicação do artigo 4.º, n.º 1, e dos artigos 5.º-A, ►M5 —————◄ 8.º-C e 8.º-D.](artigo-0025-a.md)
 
 ## CAPÍTULO III
 
@@ -204,7 +202,7 @@
 
 [I. Obrigações gerais](anexo-i/i-obrigacoes-gerais.md)
 
-[II. Obrigações adicionais relativas às notações de risco de instrumentos financeiros estruturados](anexo-i/ii-obrigacoes-adicionais-relativas-as-notacoes-de-risco-de-i.md)
+[II. Obrigações adicionais relativas às notações de risco de ►M5 instrumentos de titularização◄](anexo-i/ii-obrigacoes-adicionais-relativas-as-notacoes-de-risco-de-m.md)
 
 [III. Obrigações adicionais relativas às notações soberanas](anexo-i/iii-obrigacoes-adicionais-relativas-as-notacoes-soberanas.md)
 
@@ -242,72 +240,42 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0001)) Parecer emitido em 13 de Maio de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 193 de 18.7.1983, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0002)) JO C 115 de 20.5.2009, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Abril de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 27 de Julho de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 335 de 17.12.2009, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0004)) JO L 96 de 12.4.2003, p. 16.
+> ([^4^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 302 de 17.11.2009, p. 32.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0005)) JO L 177 de 30.6.2006, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 174 de 1.7.2011, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0006)) JO L 177 de 30.6.2006, p. 201.
+> ([^6^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 201 de 27.7.2012, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0007)) JO L 375 de 31.12.1985, p. 3. Directiva revogada com efeitos a partir de 1 de Julho de 2011 pela Directiva 2009/65/CE do Parlamento Europeu e do Conselho (Ver página 32 do presente Jornal Oficial).
+> ([^7^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 339 de 24.12.2003, p. 73.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0008)) JO L 235 de 23.9.2003, p. 10.
+> ([^8^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Directiva 2006/73/CE da Comissão, de 10 de Agosto de 2006, que aplica a Directiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da actividade das empresas de investimento e aos conceitos definidos para efeitos da referida directiva (JO L 241 de 2.9.2006, p. 26).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0009)) JO L 345 de 31.12.2003, p. 64.
+> ([^9^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 309 de 25.11.2005, p. 15.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0010)) JO L 149 de 30.4.2004, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0011)) JO C 59 de 11.3.2006, p. 2.
+> ([^11^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 331 de 15.12.2010, p. 12.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0012)) JO L 25 de 29.1.2009, p. 18.
+> ([^12^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 331 de 15.12.2010, p. 48.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0013)) JO L 52 de 25.2.2005, p. 51.
+> ([^13^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 331 de 15.12.2010, p. 1.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0014)) JO L 281 de 23.11.1995, p. 31.
+> ([^14^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO 17 de 6.10.1958, p. 385.
 
-> ([^15^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0015)) JO L 184 de 17.7.1999, p. 23.
+> ([^15^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^16^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0016)) JO L 193 de 18.7.1983, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0016)) JO L 191 de 13.7.2001, p. 45.
 
-> ([^17^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0017)) JO L 145 de 30.4.2004, p. 1.
+> ([^17^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0017)) Directiva 2004/72/CE da Comissão, de 29 de Abril de 2004, relativa às modalidades de aplicação da Directiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efectuadas por pessoas com responsabilidades directivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
 
-> ([^18^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0018)) JO L 335 de 17.12.2009, p. 1.
+> ([^18^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0018)) JO L 390 de 31.12.2004, p. 38.
 
-> ([^19^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0019)) JO L 302 de 17.11.2009, p. 32.
+> ([^19^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0019)) JO L 222 de 14.8.1978, p. 11.
 
-> ([^20^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0020)) JO L 174 de 1.7.2011, p. 1.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0021)) JO L 201 de 27.7.2012, p. 1.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0022)) JO L 339 de 24.12.2003, p. 73.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0023)) Directiva 2006/73/CE da Comissão, de 10 de Agosto de 2006, que aplica a Directiva 2004/39/CE do Parlamento Europeu e do Conselho no que diz respeito aos requisitos em matéria de organização e às condições de exercício da actividade das empresas de investimento e aos conceitos definidos para efeitos da referida directiva (JO L 241 de 2.9.2006, p. 26).
-
-> ([^24^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0024)) JO L 309 de 25.11.2005, p. 15.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0025)) JO L 331 de 15.12.2010, p. 84.
-
-> ([^26^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0026)) JO L 331 de 15.12.2010, p. 12.
-
-> ([^27^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0027)) JO L 331 de 15.12.2010, p. 48.
-
-> ([^28^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0028)) JO L 331 de 15.12.2010, p. 1.
-
-> ([^29^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0029)) JO 17 de 6.10.1958, p. 385.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0030)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0031)) JO L 191 de 13.7.2001, p. 45.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0032)) Directiva 2004/72/CE da Comissão, de 29 de Abril de 2004, relativa às modalidades de aplicação da Directiva 2003/6/CE do Parlamento Europeu e do Conselho no que diz respeito às práticas de mercado aceites, à definição da informação privilegiada em relação aos instrumentos derivados sobre mercadorias, à elaboração de listas de iniciados, à notificação das operações efectuadas por pessoas com responsabilidades directivas e à notificação das operações suspeitas (JO L 162 de 30.4.2004, p. 70).
-
-> ([^33^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0033)) JO L 390 de 31.12.2004, p. 38.
-
-> ([^34^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0034)) JO L 222 de 14.8.1978, p. 11.
-
-> ([^35^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#src.E0035)) JO L 142 de 30.4.2004, p. 12.
+> ([^20^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#src.E0020)) JO L 142 de 30.4.2004, p. 12.

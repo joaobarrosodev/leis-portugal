@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Relatórios
 
-4. A Comissão avalia, após obter o parecer técnico da ESMA, a situação no mercado da prestação de serviços de notação de risco para instrumentos financeiros estruturados, em particular o mercado da notação de risco de retitularizações. Até 1 de julho de 2016, na sequência dessa revisão, a Comissão apresenta ao Parlamento Europeu e ao Conselho, acompanhado de propostas legislativas, se for caso disso, um relatório em que deve avaliar, nomeadamente:
+4. A Comissão avalia, após obter o parecer técnico da ESMA, a situação no mercado da prestação de serviços de notação de risco para [**►M5**](http://publications.europa.eu/resource/celex/32017R2402) instrumentos de titularização**◄**, em particular o mercado da notação de risco de retitularizações. Até 1 de julho de 2016, na sequência dessa revisão, a Comissão apresenta ao Parlamento Europeu e ao Conselho, acompanhado de propostas legislativas, se for caso disso, um relatório em que deve avaliar, nomeadamente:
 
 a) A disponibilidade de um leque de escolha suficientemente alargado para satisfazer os requisitos estabelecidos nos artigos 6.º-B e 8.º-C;
 

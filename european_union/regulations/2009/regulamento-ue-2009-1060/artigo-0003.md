@@ -20,11 +20,11 @@ h) «Categoria de notação», um símbolo de notação, como uma letra ou um s�
 
 i) «Terceiro relacionado», o originador, intermediário, patrocinador, a entidade de gestão (*servicer*) ou qualquer outra parte que interage com uma agência de notação de risco em nome de uma entidade objecto de notação, incluindo qualquer pessoa directa ou indirectamente ligada a essa entidade por uma relação de controlo;
 
-j) «Controlo», a relação entre uma empresa-mãe e uma filial, descrita no artigo 1.º da Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^16^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0016)), ou uma relação estreita entre uma pessoa singular ou colectiva e uma empresa;
+j) «Controlo», a relação entre uma empresa-mãe e uma filial, descrita no artigo 1.º da Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, relativa às contas consolidadas ([^1^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0001)), ou uma relação estreita entre uma pessoa singular ou colectiva e uma empresa;
 
-k) «Instrumentos financeiros», os instrumentos referidos na secção C do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^17^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0017));
+k) «Instrumentos financeiros», os instrumentos referidos na secção C do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^2^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0002));
 
-l) «Instrumento financeiro estruturado», um instrumento financeiro ou outro activo resultante de uma operação ou mecanismo de titularização referido no ponto 36 do artigo 4.º da Directiva 2006/48/CE;
+l) «Instrumento de titularização», um instrumento financeiro ou outro ativo resultante de uma operação ou mecanismo de titularização a que se refere o artigo 2.º, n.º 1, do Regulamento (UE) 2017/2402 [Regulamento Titularização];
 
 m) «Grupo de agências de notação de risco», um grupo de empresas estabelecidas na [**►M3**](http://publications.europa.eu/resource/celex/32013R0462) União**◄** composto por uma empresa-mãe e as suas filiais, na acepção dos artigos 1.º e 2.º da Directiva 83/349/CEE, bem como por empresas ligadas entre si por uma relação na acepção do n.º 1 do artigo 12.º da mesma directiva e cuja actividade inclui a emissão de notações de risco. Para efeitos da alínea a) do n.º 3 do artigo 4.º, os grupos de agências de notação de risco podem compreender igualmente agências de notação de risco estabelecidas em países terceiros;
 
@@ -38,19 +38,19 @@ p-A) «Instituição de crédito», uma instituição de crédito na aceção do
 
 p-B) «Empresa de investimento», uma empresa de investimento na aceção do artigo 4.º, n.º 1, ponto 1, da Diretiva 2004/39/CE;
 
-p-C) «Empresa de seguros», uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e de resseguros e ao seu exercício (Solvência II) ([^18^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0018));
+p-C) «Empresa de seguros», uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e de resseguros e ao seu exercício (Solvência II) ([^3^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 p-D) «Empresa de resseguros», uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
 p-E) «Instituição de realização de planos de pensões profissionais», uma instituição de realização de planos de pensões profissionais na aceção do artigo 6.º, alínea a), da Diretiva 2003/41/CE;
 
-p-F) «Sociedade gestora», uma sociedade gestora na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) ([^19^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0019));
+p-F) «Sociedade gestora», uma sociedade gestora na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) ([^4^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0004));
 
 p-G) «Sociedade de investimento», uma sociedade de investimento autorizada nos termos da Diretiva 2009/65/CE;
 
-p-H) «Gestor de fundos de investimento alternativos», um GFIA na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos ([^20^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0020));
+p-H) «Gestor de fundos de investimento alternativos», um GFIA na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos ([^5^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0005));
 
-p-I) «Contraparte central», uma CCP na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados OTC, às contrapartes centrais e aos repositórios de transações ([^21^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0021)), autorizada nos termos do artigo 14.º do mesmo regulamento;
+p-I) «Contraparte central», uma CCP na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, de 4 de julho de 2012, relativo aos derivados OTC, às contrapartes centrais e aos repositórios de transações ([^6^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0006)), autorizada nos termos do artigo 14.º do mesmo regulamento;
 
 p-J) «Prospeto», um prospeto publicado nos termos da Diretiva 2003/71/CE e do Regulamento (CE) n.º 809/2004;
 
@@ -84,10 +84,10 @@ a-A) «Retitularização», uma retitularização na aceção do artigo 4.º, po
 
 2. Para efeitos da alínea a) do n.º 1, não se consideram notações de risco:
 
-a) As recomendações na acepção do ponto 3 do artigo 1.º da Directiva 2003/125/CE da Comissão ([^22^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0022));
+a) As recomendações na acepção do ponto 3 do artigo 1.º da Directiva 2003/125/CE da Comissão ([^7^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0007));
 
-b) Os estudos de investimento na acepção do n.º 1 do artigo 24.º da Directiva 2006/73/CE ([^23^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0023)), bem como outras formas de recomendações genéricas, como «comprar», «vender» ou «conservar», relacionadas com transacções em instrumentos financeiros ou obrigações financeiras;
+b) Os estudos de investimento na acepção do n.º 1 do artigo 24.º da Directiva 2006/73/CE ([^8^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0008)), bem como outras formas de recomendações genéricas, como «comprar», «vender» ou «conservar», relacionadas com transacções em instrumentos financeiros ou obrigações financeiras;
 
 c) Os pareceres relativos ao valor de um instrumento financeiro ou de uma obrigação financeira.
 
-3. Para efeitos do presente regulamento, o termo «acionista» abrange os beneficiários efetivos na aceção do artigo 3.º, ponto 6, da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo ([^24^](http://publications.europa.eu/resource/cellar/c65bfa0f-5666-4ab2-abd5-cfcaffd4ea64.0015.02/DOC_1#E0024)).
+3. Para efeitos do presente regulamento, o termo «acionista» abrange os beneficiários efetivos na aceção do artigo 3.º, ponto 6, da Diretiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo ([^9^](http://publications.europa.eu/resource/cellar/4c271f6d-3b52-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0009)).

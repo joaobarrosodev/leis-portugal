@@ -20,7 +20,7 @@
 
 7. As agências de notação de risco violam o artigo 10.º, n.º 2, em conjugação com o Anexo I, Secção D, Parte I, ponto 3, se não informarem a entidade objeto de notação durante o seu horário de expediente e com uma antecedência mínima de um dia útil completo antes da publicação da notação de risco ou da perspetiva de notação.
 
-8. As agências de notação de risco violam o n.º 3 do artigo 10.º se não assegurarem que as categorias de notação atribuídas a instrumentos financeiros estruturados sejam claramente diferenciadas mediante a utilização de um símbolo adicional para as distinguir das notações de risco utilizadas para quaisquer outras entidades, instrumentos financeiros ou obrigações financeiras.
+8. As agências de notação de risco violam o n.º 3 do artigo 10.º se não assegurarem que as categorias de notação atribuídas a [**►M5**](http://publications.europa.eu/resource/celex/32017R2402) instrumentos de titularização**◄** sejam claramente diferenciadas mediante a utilização de um símbolo adicional para as distinguir das notações de risco utilizadas para quaisquer outras entidades, instrumentos financeiros ou obrigações financeiras.
 
 9. As agências de notação de risco violam o n.º 4 do artigo 10.º se não divulgarem as políticas e procedimentos que aplicam em relação às notações de risco não solicitadas.
 

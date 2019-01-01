@@ -1,6 +1,6 @@
-###### Artigo 8.º-C — Dupla notação de risco de instrumentos financeiros estruturados
+###### Artigo 8.º-C — Dupla notação de risco de [►M5](http://publications.europa.eu/resource/celex/32017R2402) instrumentos de titularização◄
 
-1. Caso um emitente ou um terceiro com ele relacionado pretenda solicitar a notação de risco de um instrumento financeiro estruturado, deve contratar para o efeito pelo menos duas agências de notação de risco, que fornecerão notações de risco independentemente uma da outra.
+1. Caso um emitente ou um terceiro com ele relacionado pretenda solicitar a notação de risco de um [**►M5**](http://publications.europa.eu/resource/celex/32017R2402) instrumento de titularização**◄**, deve contratar para o efeito pelo menos duas agências de notação de risco, que fornecerão notações de risco independentemente uma da outra.
 
 2. Os emitentes ou terceiros com eles relacionados referidos no n.º 1 devem assegurar que as agências de notação de risco contratadas satisfaçam as seguintes condições:
 

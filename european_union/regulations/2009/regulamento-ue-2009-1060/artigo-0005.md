@@ -32,7 +32,7 @@ O enquadramento legal e de supervisão de um país terceiro pode ser considerado
 
 a) As agências de notação de risco do país terceiro em causa estarem sujeitas a autorização ou registo e a supervisão e controlo de cumprimento eficazes de forma permanente;
 
-b) As agências de notação de risco do país terceiro em causa estarem sujeitas a regras juridicamente vinculativas equivalentes às estabelecidas nos Artigos 6.º a 12.º e no Anexo I, com exceção dos artigos 6.º-A, 6.º-B, 8.º-A, 8.º-B, 8.º-C e 11.º-A, ponto 3, alínea b-A) e do Anexo I, Secção B, pontos 3-A e 3-B; e
+b) As agências de notação de risco do país terceiro em causa estarem sujeitas a regras juridicamente vinculativas equivalentes às estabelecidas nos Artigos 6.º a 12.º e no Anexo I, com exceção dos artigos 6.º-A, 6.º-B, 8.º-A, [**►M5**](http://publications.europa.eu/resource/celex/32017R2402) —————**◄** 8.º-C e 11.º-A, ponto 3, alínea b-A) e do Anexo I, Secção B, pontos 3-A e 3-B; e
 
 c) O regime regulamentar em vigor no país terceiro em causa proibir a interferência das autoridades de supervisão e outras autoridades públicas do país em causa no conteúdo e nas metodologias de notação de risco.
 

@@ -8,9 +8,9 @@
 
 3. As agências de notação de risco devem utilizar metodologias de notação rigorosas, sistemáticas e contínuas e sujeitas a aprovação com base na experiência passada, nomeadamente através de verificações *a posteriori*.
 
-4. Caso uma agência de notação de risco utilize uma notação já existente produzida por outra agência de notação de risco em relação a activos subjacentes ou instrumentos financeiros estruturados, não pode recusar-se a emitir uma notação de risco a uma entidade ou instrumento financeiro pelo facto de parte dessa entidade ou instrumento financeiro já ter sido objecto de notação por outra agência.
+4. Caso uma agência de notação de risco utilize uma notação já existente produzida por outra agência de notação de risco em relação a activos subjacentes ou [**►M5**](http://publications.europa.eu/resource/celex/32017R2402) instrumentos de titularização**◄**, não pode recusar-se a emitir uma notação de risco a uma entidade ou instrumento financeiro pelo facto de parte dessa entidade ou instrumento financeiro já ter sido objecto de notação por outra agência.
 
-As agências de notação de risco devem conservar registos de todos os casos em que o seu processo de notação resulte numa avaliação divergente das notações de risco existentes produzidas por outra agência de notação de risco e respeitantes a activos ou instrumentos financeiros estruturados subjacentes, fornecendo a justificação dessa avaliação divergente.
+As agências de notação de risco devem conservar registos de todos os casos em que o seu processo de notação resulte numa avaliação divergente das notações de risco existentes produzidas por outra agência de notação de risco e respeitantes a activos ou [**►M5**](http://publications.europa.eu/resource/celex/32017R2402) instrumentos de titularização**◄** subjacentes, fornecendo a justificação dessa avaliação divergente.
 
 5. As agências de notação de risco devem monitorizar as notações de risco e rever as suas notações de risco e metodologias de forma permanente e pelo menos uma vez por ano, em particular quando ocorram alterações relevantes que possam ter impacto numa notação de risco. As agências de notação de risco devem definir mecanismos internos para o acompanhamento do impacto da evolução das condições macroeconómicas ou dos mercados financeiros sobre as notações de risco.
 
