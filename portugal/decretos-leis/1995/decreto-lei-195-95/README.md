@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1995-07-28 | Decreto-Lei n.º 195/95 |
+| 2019-01-01 | Lei n.º 71/2018 |

@@ -16,4 +16,8 @@
 
 [Artigo 7.º — Diligências probatórias](artigo-0007.md)
 
+[Artigo 7.º-A — Regulamentação](artigo-0007-a.md)
+
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
+
+[Assinatura](assinatura.md)
