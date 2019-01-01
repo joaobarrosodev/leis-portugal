@@ -14,10 +14,12 @@ iii) Do dia em que o consumidor ou um terceiro por ele indicado, que não seja o
 
 c) Do dia da celebração do contrato, no caso dos contratos de fornecimento de água, gás ou eletricidade, que não estejam à venda em volume ou quantidade limitados, de aquecimento urbano ou de conteúdos digitais que não sejam fornecidos num suporte material.
 
-2 - Se o fornecedor de bens ou prestador de serviços não cumprir o dever de informação pré-contratual determinado na alínea j) do n.º 1 do artigo 4.º, o prazo para o exercício do direito de livre resolução é de 12 meses a contar da data do termo do prazo inicial a que se refere o número anterior.
+2 - Se o fornecedor de bens ou prestador de serviços não cumprir o dever de informação pré-contratual determinado na alínea l) do n.º 1 do artigo 4.º, o prazo para o exercício do direito de livre resolução é de 12 meses a contar da data do termo do prazo inicial a que se refere o número anterior.
 
-3 - Se, no decurso do prazo previsto no número anterior, o fornecedor de bens ou prestador de serviços cumprir o dever de informação pré-contratual a que se refere a alínea j) do n.º 1 do artigo 4.º, o consumidor dispõe de 14 dias para resolver o contrato a partir da data de receção dessa informação.
+3 - Se, no decurso do prazo previsto no número anterior, o fornecedor de bens ou prestador de serviços cumprir o dever de informação pré-contratual a que se refere a alínea l) do n.º 1 do artigo 4.º, o consumidor dispõe de 14 dias para resolver o contrato a partir da data de receção dessa informação.
 
 4 - O disposto no n.º 1 não impede a fixação, entre as partes, de prazo mais alargado para o exercício do direito de livre resolução.
 
 5 - O disposto no presente artigo não dispensa o cumprimento das regras legais relativas ao dever de ligação à rede pública de abastecimento de água e à utilização de captações de água para consumo humano, nos termos do disposto no Decreto-Lei n.º 194/2009, de 20 de agosto, alterado pelo Decreto-Lei n.º 92/2010, de 26 de julho, e no Decreto-Lei n.º 226-A/2007, de 31 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 78/2018 - Diário da República n.º 198/2018, Série I de 2018-10-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2018-116673878), em vigor a partir de 2019-01-01
