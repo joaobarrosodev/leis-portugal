@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-02-26 | Decreto Legislativo Regional n.º 4/2008/A |
 | 2013-01-01 | Decreto Legislativo Regional n.º 2/2013/A |
 | 2016-01-01 | Decreto Legislativo Regional n.º 1/2016/A |
+| 2019-01-01 | Decreto Legislativo Regional n.º 1/2019/A |
