@@ -13,3 +13,5 @@
 6 - Das deliberações do conselho científico não caberá recurso, excepto se fundado na preterição de formalidades legais.
 
 7 - O recurso a que se refere o número anterior será interposto para o reitor da universidade ou, se se tratar de conselho científico de estabelecimento de ensino superior não integrado em universidade, ou não universitário, para o Ministro da Educação.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01

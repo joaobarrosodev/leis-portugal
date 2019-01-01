@@ -4,11 +4,15 @@
 
 ### Capítulo I — Âmbito e efeitos
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
+
 [Artigo 1.º — (Âmbito)](artigo-0001.md)
 
 [Artigo 2.º — (Efeitos)](artigo-0002.md)
 
 ### Capítulo II — Equivalência ao grau de doutor
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
 
 [Artigo 3.º — (Âmbito e competência)](artigo-0003.md)
 
@@ -19,6 +23,8 @@
 [Artigo 6.º — (Deliberação)](artigo-0006.md)
 
 ### Capítulo III — Equivalência ao grau de mestre
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
 
 [Artigo 7.º — (Âmbito e competência)](artigo-0007.md)
 
@@ -38,6 +44,8 @@
 
 ### Capítulo V — Reconhecimento de habilitações
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
+
 [Artigo 14.º — (Âmbito)](artigo-0014.md)
 
 [Artigo 15.º — (Efeitos)](artigo-0015.md)
@@ -50,6 +58,8 @@
 
 ### Capítulo VI — Equivalência de disciplinas
 
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
+
 [Artigo 19.º — (Âmbito e competência)](artigo-0019.md)
 
 [Artigo 20.º — (Documentos para a instrução do pedido)](artigo-0020.md)
@@ -59,6 +69,8 @@
 [Artigo 22.º — (Equivalência final)](artigo-0022.md)
 
 ### Capítulo VII — Disposições gerais
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
 
 [Artigo 23.º — (Requerimento)](artigo-0023.md)
 
@@ -91,6 +103,8 @@
 [Artigo 36.º — (Direcção-Geral do Ensino Superior)](artigo-0036.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
 
 [Artigo 37.º — (Disposição revogatória)](artigo-0037.md)
 

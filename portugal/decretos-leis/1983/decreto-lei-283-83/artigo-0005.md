@@ -15,3 +15,5 @@ b) Por 3 a 5 vogais, professores de disciplinas da área científica onde se ins
 5 - A deliberação a que se refere o n.º 2 do presente artigo deve ser tomada e comunicada à reitoria no prazo de 30 dias contados a partir da recepção do processo.
 
 6 - O júri será nomeado por despacho do reitor, a publicar na 2.ª série do Diário da República até ao 30.º dia após a recepção da proposta formulada nos termos legais.
+
+> Revogado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 66/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2018-116068880), em vigor a partir de 2019-01-01
