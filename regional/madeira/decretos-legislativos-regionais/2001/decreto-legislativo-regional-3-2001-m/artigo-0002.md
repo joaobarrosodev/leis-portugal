@@ -10,6 +10,8 @@
 
 4 - Na determinação do critério de residência dos sujeitos passivos de imposto em cada uma das circunscrições do território nacional é aplicável o disposto no artigo 17.º do CIRS.
 
+> Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 26/2018/M - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2018-117537584), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 16.º do/a [Decreto Legislativo Regional n.º 2/2018/M - Diário da República n.º 6/2018, Série I de 2018-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2018-114484244), em vigor a partir de 2018-01-10, produz efeitos a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 17.º do/a [Decreto Legislativo Regional n.º 42-A/2016/M - Diário da República n.º 250/2016, 1º Suplemento, Série I de 2016-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/42-a-2016-105657288), em vigor a partir de 2016-12-31, produz efeitos a partir de 2017-01-01
