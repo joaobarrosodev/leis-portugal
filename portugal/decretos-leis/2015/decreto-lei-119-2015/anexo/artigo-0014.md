@@ -16,6 +16,12 @@ iii) Exerça funções de administração ou fiscalização em sociedades ou ins
 
 d) Pronunciar-se sobre quaisquer questões que lhe sejam submetidas por força do presente Regulamento ou por iniciativa da direção.
 
+e) Designar a comissão de remunerações referida nos artigos 8.º, 15.º e 19.º
+
 2 - Na eventualidade de destituição do membro da direção, deve o conselho geral, no prazo de 30 dias e sob proposta da direção, designar o substituto, observando o disposto no n.º 1 do artigo 5.º, e as condições previstas no n.º 2 do artigo 6.º
 
 3 - Quando a natureza do assunto o justifique, pode o conselho geral deliberar que a matéria sujeita à sua apreciação seja previamente submetida às assembleias dos advogados e dos associados da Câmara dos Solicitadores.
+
+4 - A comissão de remunerações prevista na alínea e) do n.º 1 é constituída por três membros que em anteriores mandatos tenham integrado o conselho geral, a direção e o conselho de fiscalização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2018-117471257), em vigor a partir de 2019-01-01

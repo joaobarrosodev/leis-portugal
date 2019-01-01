@@ -1,6 +1,6 @@
 ###### Artigo 80.º — Escalões contributivos
 
-1 - Os escalões referidos no artigo anterior são os que constam da tabela seguinte:
+1 - Os escalões contributivos produzem efeitos de 1 de janeiro a 31 de dezembro de cada ano e são os que constam da tabela seguinte:
 
 (ver documento original)
 
@@ -12,7 +12,7 @@ b) O 2.º escalão até ao fim do primeiro ano civil após a inscrição como ad
 
 c) O 3.º escalão até ao fim do segundo ano civil após a inscrição como advogado ou associado da Câmara dos Solicitadores;
 
-d) O 4.º escalão até ao fim do terceiro ano civil após a inscrição como advogado ou associado da Câmara dos Solicitadores e para os beneficiários extraordinários;
+d) O 4.º escalão até ao fim do terceiro ano civil após a inscrição como advogado ou associado da Ordem dos Solicitadores e Agentes de Execução, para os beneficiários extraordinários e, quando aplicável, para os beneficiários titulares de pensão de reforma;
 
 e) O 5.º escalão, nos restantes casos, salvo se já tiver vigorado escalão superior no ano anterior, caso em que continua a ser este.
 
@@ -20,7 +20,7 @@ e) O 5.º escalão, nos restantes casos, salvo se já tiver vigorado escalão su
 
 4 - Os beneficiários devem, no prazo de 30 dias a contar da notificação da Caixa subsequente à respetiva inscrição, declarar o escalão de remuneração convencional escolhido para base de incidência das contribuições, com observância dos escalões mínimos estabelecidos no n.º 2.
 
-5 - Os beneficiários extraordinários devem, no prazo de 30 dias a contar da notificação da Caixa com essa finalidade, declarar o escalão de remunerações convencionais escolhido, do 4.º ao 18.º escalões.
+5 - Os beneficiários extraordinários e os beneficiários titulares de pensão de reforma que nos termos do disposto no artigo 79.º procedam ao pagamento de contribuições devem, no prazo de 30 dias a contar da respetiva situação, declarar à Caixa o escalão de remuneração convencional escolhido, com observância dos escalões mínimos estabelecidos no n.º 2.
 
 6 - Quando os beneficiários não indiquem, nos termos e prazo referidos no número anterior, o escalão da remuneração convencional é fixado de acordo com as regras do n.º 2.
 
@@ -29,3 +29,5 @@ e) O 5.º escalão, nos restantes casos, salvo se já tiver vigorado escalão su
 8 - Os beneficiários que pretendam alterar o escalão contributivo devem declarar à Caixa até 30 de novembro, para produção de efeitos a 1 de janeiro do ano seguinte, ou no prazo de 30 dias a contar do levantamento da suspensão, reinscrição ou outra mudança de situação, o escalão de remuneração convencional escolhido para base de incidência das suas contribuições.
 
 9 - Quando nas situações dos n.os 4, 5 e 7 se verifique a inobservância dos escalões mínimos estabelecidos no n.º 2, é fixado oficiosamente o escalão mínimo aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 116/2018 - Diário da República n.º 246/2018, Série I de 2018-12-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2018-117471257), em vigor a partir de 2019-01-01

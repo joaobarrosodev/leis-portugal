@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -118,6 +120,8 @@
 
 [Artigo 41.º — Pensão de reforma](anexo/artigo-0041.md)
 
+[Artigo 41.º-A — Melhoria da pensão de reforma](anexo/artigo-0041-a.md)
+
 [Artigo 42.º — Pensão bonificada](anexo/artigo-0042.md)
 
 [Artigo 43.º — Registo das contribuições](anexo/artigo-0043.md)
@@ -210,9 +214,15 @@
 
 [Artigo 79.º — Contribuições](anexo/artigo-0079.md)
 
+[Artigo 79.º-A — Atualização do indexante contributivo](anexo/artigo-0079-a.md)
+
 [Artigo 80.º — Escalões contributivos](anexo/artigo-0080.md)
 
 [Artigo 81.º — Pagamento das contribuições](anexo/artigo-0081.md)
+
+[Artigo 81.º-A — Suspensão temporária da obrigação do pagamento de contribuições](anexo/artigo-0081-a.md)
+
+[Artigo 81.º-B — Redução temporária do escalão contributivo](anexo/artigo-0081-b.md)
 
 ### Capítulo VI — Penalidades
 
