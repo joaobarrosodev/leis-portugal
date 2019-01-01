@@ -1,4 +1,4 @@
-### Países beneficiários ([^9^](http://publications.europa.eu/resource/cellar/13bede29-533c-4770-b257-3189327befef.0015.02/DOC_1#E0011))do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)
+### Países beneficiários ([^9^](http://publications.europa.eu/resource/cellar/dbccf269-1ff9-11e9-8d04-01aa75ed71a1.0019.03/DOC_2#E0011))do regime especial para os países menos avançados a que se refere o artigo 1.º, n.º 2, alínea c)
 
 | Coluna A | : | código alfabético de acordo com a nomenclatura de países e territórios para as estatísticas do comércio externo da União |
 | --- | --- | --- |
@@ -6,102 +6,55 @@
 | Coluna B | : | nome |
 | --- | --- | --- |
 
-A B
-
-AF Afeganistão
-
-AO Angola
-
-BD Bangladeche
-
-BF Burquina Faso
-
-BI Burundi
-
-BJ Benim
-
-BT Butão
-
-CD Congo (República Democrática do)
-
-CF República Centro-Africana
-
-DJ Jibuti
-
-ER Eritreia
-
-ET Etiópia
-
-GM Gâmbia
-
-GN Guiné
-
-GQ Guiné Equatorial
-
-GW Guiné-Bissau
-
-HT Haiti
-
-KH Camboja
-
-KI Quiribáti
-
-KM Ilhas Comores
-
-LA República Democrática Popular do Laos
-
-LR Libéria
-
-LS Lesoto
-
-MG Madagáscar
-
-ML Mali
-
-MM Mianmar/Burma
-
-MR Mauritânia
-
-MW Maláui
-
-MZ Moçambique
-
-NE Níger
-
-NP Nepal
-
-RW Ruanda
-
-SB Ilhas Salomão
-
-SD Sudão
-
-SL Serra Leoa
-
-SN Senegal
-
-SO Somália
-
-SS Sudão do Sul
-
-ST São Tomé e Príncipe
-
-TD Chade
-
-TG Togo
-
-TL Timor Leste
-
-TV República de Tuvalu
-
-TZ Tanzânia
-
-UG Uganda
-
-VU Vanuatu
-
-WS Samoa
-
-YE Iémen
-
-ZM Zâmbia
+| A | B |
+| --- | --- |
+| AF | Afeganistão |
+| AO | Angola |
+| BD | Bangladeche |
+| BF | Burquina Faso |
+| BI | Burundi |
+| BJ | Benim |
+| BT | Butão |
+| CD | Congo (República Democrática do) |
+| CF | República Centro-Africana |
+| DJ | Jibuti |
+| ER | Eritreia |
+| ET | Etiópia |
+| GM | Gâmbia |
+| GN | Guiné |
+| GQ | Guiné Equatorial |
+| GW | Guiné-Bissau |
+| HT | Haiti |
+| KH | Camboja |
+| KI | Quiribáti |
+| KM | Ilhas Comores |
+| LA | República Democrática Popular do Laos |
+| LR | Libéria |
+| LS | Lesoto |
+| MG | Madagáscar |
+| ML | Mali |
+| MM | Mianmar/Burma |
+| MR | Mauritânia |
+| MW | Maláui |
+| MZ | Moçambique |
+| NE | Níger |
+| NP | Nepal |
+| RW | Ruanda |
+| SB | Ilhas Salomão |
+| SD | Sudão |
+| SL | Serra Leoa |
+| SN | Senegal |
+| SO | Somália |
+| SS | Sudão do Sul |
+| ST | São Tomé e Príncipe |
+| TD | Chade |
+| TG | Togo |
+| TL | Timor Leste |
+| TV | República de Tuvalu |
+| TZ | Tanzânia |
+| UG | Uganda |
+| VU | Vanuatu |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1979) ————— |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32013R1421) |  |
+| YE | Iémen |
+| ZM | Zâmbia |
