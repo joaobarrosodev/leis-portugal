@@ -14,4 +14,6 @@
 
 7 - O CEAGP é regulamentado por portaria do membro do Governo responsável pela área da Administração Pública.
 
+> Revogado pelo/a Artigo 330.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 25/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/25-2017-107094720), em vigor a partir de 2017-06-01

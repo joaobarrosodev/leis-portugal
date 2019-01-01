@@ -202,6 +202,8 @@
 
 [Artigo 39.º — Curso de Estudos Avançados em Gestão Pública](anexo/artigo-0039.md)
 
+[Artigo 39.º-A — Programa de capacitação avançada para trabalhadores em funções públicas](anexo/artigo-0039-a.md)
+
 ### Capítulo II — Forma, período experimental e invalidades
 
 #### Secção I — Forma
