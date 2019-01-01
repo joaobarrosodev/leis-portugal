@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1994-02-13 | Decreto-Lei n.º 38/94 |
 | 1994-03-31 | Declaração de Rectificação n.º 39/94 |
 | 2007-05-01 | Decreto-Lei n.º 141/2007 |
+| 2019-01-01 | Lei n.º 71/2018 |
