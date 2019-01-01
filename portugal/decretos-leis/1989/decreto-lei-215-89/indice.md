@@ -116,7 +116,7 @@
 
 [Artigo 23.º — Fundos de capital de risco](anexo/artigo-0023.md)
 
-[Artigo 24.º — Fundos de investimento imobiliário em recursos florestais](anexo/artigo-0024.md)
+[Artigo 24.º — Organismos de investimento coletivo em recursos florestais](anexo/artigo-0024.md)
 
 [Artigo 25.º — Aplicações a prazo](anexo/artigo-0025.md)
 
@@ -184,7 +184,7 @@
 
 [Artigo 41.º-A — Remuneração convencional do capital social](anexo/artigo-0041-a.md)
 
-[Artigo 41.º-B — Benefícios fiscais relativos à instalação de empresas em territórios do interior](anexo/artigo-0041-b.md)
+[Artigo 41.º-B — Benefícios fiscais aplicáveis aos territórios do Interior e às Regiões Autónomas](anexo/artigo-0041-b.md)
 
 [Artigo 42.º — Eliminação da dupla tributação económica dos lucros distribuídos por sociedades residentes nos países africanos de língua oficial portuguesa e na República Democrática de Timor-Leste.](anexo/artigo-0042.md)
 
@@ -259,6 +259,8 @@
 [Artigo 59.º-H — Produção cinematográfica e audiovisual](anexo/artigo-0059-h.md)
 
 [Artigo 59.º-I — Prédios ou parte de prédios afetos a lojas com história](anexo/artigo-0059-i.md)
+
+[Artigo 59.º-J — Embarcações eletrossolares ou exclusivamente elétricas](anexo/artigo-0059-j.md)
 
 ### Capítulo IX — Benefícios fiscais à reestruturação empresarial
 
