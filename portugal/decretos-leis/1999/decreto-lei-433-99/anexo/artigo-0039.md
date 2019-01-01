@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Perfeição das notificações
 
-1 - As notificações efectuadas nos termos do n.º 3 do artigo anterior presumem-se feitas no 3.º dia posterior ao do registo ou no 1.º dia útil seguinte a esse, quando esse dia não seja útil.
+1 - As notificações efetuadas nos termos do n.º 3 do artigo 38.º presumem-se feitas no 3.º dia posterior ao do registo ou no 1.º dia útil seguinte a esse, quando esse dia não seja útil.
 
 2 - A presunção do número anterior só pode ser ilidida pelo notificado quando não lhe seja imputável o facto de a notificação ocorrer em data posterior à presumida, devendo para o efeito a administração tributária ou o tribunal, com base em requerimento do interessado, requerer aos correios informação sobre a data efectiva da recepção.
 
@@ -25,6 +25,8 @@
 12 - O acto de notificação será nulo no caso de falta de indicação do autor do acto e, no caso de este o ter praticado no uso de delegação ou subdelegação de competências, da qualidade em que decidiu, do seu sentido e da sua data.
 
 13 - O presente artigo não prejudica a aplicação do disposto no n.º 6 do artigo 45.º da Lei Geral Tributária.
+
+> Alterado pelo/a Artigo 296.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 93/2017 - Diário da República n.º 147/2017, Série I de 2017-08-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2017-107791615), em vigor a partir de 2017-07-01
 

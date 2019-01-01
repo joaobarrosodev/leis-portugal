@@ -10,7 +10,7 @@
 
 5 - No caso de a garantia apresentada se tornar insuficiente, a mesma deve ser reforçada nos termos das normas previstas neste artigo.
 
-6 - A garantia é prestada pelo valor da dívida exequenda, juros de mora contados até ao termo do prazo de pagamento voluntário ou à data do pedido, quando posterior, com o limite de cinco anos, e custas na totalidade, acrescida de 25 % da soma daqueles valores, sem prejuízo do disposto no n.º 13 do artigo 169.º
+6 - A garantia é prestada pelo valor da dívida exequenda, juros de mora contados até ao termo do prazo de pagamento voluntário ou à data do pedido, quando posterior, com o limite de cinco anos, e custas na totalidade, acrescida de 25 % da soma daqueles valores, exceto no caso dos planos prestacionais onde a garantia é prestada pelo valor da dívida exequenda, juros de mora contados até ao termo do prazo do plano de pagamento concedido e custas na totalidade, sem prejuízo do disposto no n.º 13 do artigo 169.º
 
 7 - As garantias referidas no nº 1 serão constituídas para cobrir todo o período de tempo que foi concedido para efectuar o pagamento, acrescido de três meses, e serão apresentadas no prazo de 15 dias a contar da notificação que autorizar as prestações, salvo no caso de garantia que pela sua natureza justifique a ampliação do prazo até 30 dias, prorrogáveis por mais 30, em caso de circunstâncias excepcionais.
 
@@ -31,6 +31,8 @@
 15 - Os n.os 13 e 14 são correspondentemente aplicáveis, com as necessárias adaptações, aos planos de pagamentos em prestações aprovados ao abrigo do n.º 7 do artigo 196.º
 
 > Nota: [Artigo 154.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) A alteração efetuada a este artigo pela Lei 64-B/2011, de 30 de dezembro, tem aplicação imediata em todos os processos de execução fiscal que se encontrem pendentes a partir da sua entrada em vigor (01-01-2012).
+
+> Alterado pelo/a Artigo 296.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 100/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/100-2017-108063581), em vigor a partir de 2017-08-29
 

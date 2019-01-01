@@ -1,6 +1,6 @@
 ###### Artigo 169.º — Suspensão da execução. Garantias
 
-1 - A A execução fica suspensa até à decisão do pleito em caso de reclamação graciosa, a impugnação judicial ou recurso judicial que tenham por objecto a legalidade da dívida exequenda, bem como durante os procedimentos de resolução de diferendos no quadro da Convenção de Arbitragem n.º 90/436/CEE, de 23 de Julho, relativa à eliminação da dupla tributação em caso de correcção de lucros entre empresas associadas de diferentes Estados membros, desde que tenha sido constituída garantia nos termos do artigo 195.º ou prestada nos termos do artigo 199.º ou a penhora garanta a totalidade da quantia exequenda e do acrescido, o que será informado no processo pelo funcionário competente.
+1 - A execução fica suspensa até à decisão do pleito em caso de reclamação graciosa, a impugnação judicial ou recurso judicial que tenham por objeto a legalidade da dívida exequenda, bem como durante os procedimentos de resolução de diferendos no quadro da Convenção de Arbitragem 90/436/CEE, de 23 de julho, relativa à eliminação da dupla tributação em caso de correção de lucros entre empresas associadas de diferentes Estados-Membros, ou de convenção para evitar a dupla tributação, desde que tenha sido constituída garantia nos termos do artigo 195.º ou prestada nos termos do artigo 199.º ou a penhora garanta a totalidade da quantia exequenda e do acrescido, o que deve ser informado no processo pelo funcionário competente.
 
 2 - A execução fica igualmente suspensa, desde que, após o termo do prazo de pagamento voluntário, seja prestada garantia antes da apresentação do meio gracioso ou judicial correspondente, acompanhada de requerimento em que conste a natureza da dívida, o período a que respeita e a entidade que praticou o acto, bem como a indicação da intenção de apresentar meio gracioso ou judicial para discussão da legalidade ou da exigibilidade da dívida exequenda.
 
@@ -27,6 +27,8 @@
 13 - O valor da garantia é o que consta da citação, nos casos em que seja apresentada nos 30 dias posteriores à citação.
 
 > Nota: [Artigo 154.º, Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769) A alteração efetuada a este artigo pela Lei 64-B/2011, de 30 de dezembro, tem aplicação imediata em todos os processos de execução fiscal que se encontrem pendentes a partir da sua entrada em vigor (01-01-2012).
+
+> Alterado pelo/a Artigo 296.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01
 

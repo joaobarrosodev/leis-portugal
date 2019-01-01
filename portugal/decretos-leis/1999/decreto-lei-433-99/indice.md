@@ -122,6 +122,8 @@
 
 [Artigo 38.º — Avisos e notificações por via postal ou telecomunicações endereçadas](anexo/artigo-0038.md)
 
+[Artigo 38.º-A — Notificações e citações eletrónicas no Portal das Finanças](anexo/artigo-0038-a.md)
+
 [Artigo 39.º — Perfeição das notificações](anexo/artigo-0039.md)
 
 [Artigo 40.º — Notificações aos mandatários](anexo/artigo-0040.md)

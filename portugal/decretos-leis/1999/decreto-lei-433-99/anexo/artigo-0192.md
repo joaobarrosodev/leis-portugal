@@ -12,9 +12,13 @@
 
 6 - Expedida carta precatória para citação e verificada a ausência em parte incerta, compete à entidade deprecante ordenar a citação edital, se for caso disso.
 
-7 - As citações editais serão feitas por éditos afixados no órgão da execução fiscal da área da última residência do citando.
+7 - A citação edital é feita por afixação de edital, seguida da publicação de anúncio no Portal das Finanças em acesso público.
 
-8 - Sendo as citações feitas nos termos e local do número anterior, constam dos éditos, conforme o caso, a natureza dos bens penhorados, o prazo do pagamento e de oposição e a data e o local designados para a venda, sendo os mesmos afixados à porta da última residência ou sede do citando e podem ser publicados em dois números seguidos de um dos jornais mais lidos nesse local ou no Portal das Finanças.
+8 - O edital é afixado na porta da casa da última residência ou sede que o citando teve no País.
+
+9 - Sendo as citações feitas nos termos e locais dos números anteriores, constam dos éditos, conforme o caso, a natureza dos bens penhorados, o prazo do pagamento e de oposição e a data e o local designado para a venda.
+
+> Alterado pelo/a Artigo 296.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
