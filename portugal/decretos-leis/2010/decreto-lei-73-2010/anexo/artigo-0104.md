@@ -14,9 +14,9 @@ e) Tabaco para cachimbo de água - 50 %.
 
 2 - O imposto resultante da aplicação do número anterior não pode ser inferior a:
 
-a) Charutos - (euro) 405,60 por milheiro;
+a) Charutos - 410,87 (euro) por milheiro;
 
-b) Cigarrilhas - (euro) 60,84 por milheiro.
+b) Cigarrilhas - 61,63 (euro) por milheiro.
 
 3 -  (Revogado.)
 
@@ -27,6 +27,8 @@ b) Cigarrilhas - (euro) 60,84 por milheiro.
 6 - (Revogado.)
 
 7 -  (Revogado.)
+
+> Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 247.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

@@ -14,6 +14,10 @@ b) 'Passageiros que viajem para um país ou território terceiro', qualquer pass
 
 5 - (revogado.)
 
+6 - Para efeitos da isenção prevista no n.º 1, tratando-se de travessia marítima, considera-se que constitui destino final um porto situado num país ou território terceiro em que ocorra a escala do navio, com a saída e permanência temporária dos passageiros nesse porto, ainda que posteriormente possam ocorrer escalas em portos situados no território aduaneiro da União Europeia.
+
+> Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 215.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532)
 
 > Aditado pelo/a Artigo 208.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

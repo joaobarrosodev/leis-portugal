@@ -4,11 +4,13 @@
 
 2 - As taxas do imposto aplicáveis nas ilhas dos Açores são inferiores às taxas aplicáveis na ilha de São Miguel, a fim de compensar os sobrecustos de transporte e armazenagem entre São Miguel ou o continente e as respectivas ilhas.
 
-3 - Os sobrecustos referidos no número anterior são determinados semestralmente pelo Governo Regional.
+3 - Os sobrecustos referidos no número anterior são determinados pelo Governo Regional.
 
 4 - Para efeitos do disposto no presente artigo, os valores das taxas unitárias do imposto aplicáveis na ilha de São Miguel aos produtos a seguir indicados são fixados por resolução do Conselho do Governo Regional, podendo ser alterados dentro dos seguintes intervalos:
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

@@ -1,9 +1,11 @@
 ###### Artigo 115.º — Regras especiais aplicáveis às folhas de tabaco destinadas a venda ao público, ao rapé, ao tabaco de mascar, ao tabaco aquecido e ao líquido contendo nicotina
 
-1 - À circulação de folhas de tabaco destinadas a venda ao público, de rapé, de tabaco de mascar, de tabaco aquecido e de líquido contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos, não são aplicáveis os regimes previstos nos artigos 35.º e 60.º, ficando os referidos produtos sujeitos à disciplina geral dos bens em circulação.
+1 - À circulação de folhas de tabaco destinadas a venda ao público, de rapé, de tabaco de mascar, de tabaco aquecido e de líquido contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos são aplicáveis, com as devidas adaptações, os regimes previstos nos artigos 35.º e 60.º
 
-2 - Sem prejuízo do disposto no número anterior, as folhas de tabaco destinadas à venda ao público, o rapé, o tabaco de mascar, o tabaco aquecido e o líquido contendo nicotina, em recipientes utilizados para carga e recarga de cigarros eletrónicos, podem ser colocados num entreposto fiscal em regime de suspensão do imposto, desde que cumpridos os condicionalismos previstos no presente Código e em legislação avulsa relativos à constituição e funcionamento do entreposto fiscal.
+2 - Os produtos de tabaco referidos no número anterior, procedentes de outro Estado-Membro e que não se destinem a entreposto fiscal, devem ser declarados para introdução no consumo, junto da estância aduaneira competente, no momento da sua receção em território nacional.
 
-3 - À saída do entreposto fiscal os produtos referidos no número anterior que se destinem a território nacional têm, obrigatoriamente, de ser introduzidos no consumo, mediante o processamento de uma DIC.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Aditado pelo/a Artigo 208.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01

@@ -212,7 +212,7 @@
 
 [Artigo 80.º — Pequenas cervejeiras](anexo/artigo-0080.md)
 
-[Artigo 81.º — Pequenos produtores de vinho](anexo/artigo-0081.md)
+[Artigo 81.º — Pequenos produtores de vinho e de sidra](anexo/artigo-0081.md)
 
 [Artigo 82.º — Produção](anexo/artigo-0082.md)
 
