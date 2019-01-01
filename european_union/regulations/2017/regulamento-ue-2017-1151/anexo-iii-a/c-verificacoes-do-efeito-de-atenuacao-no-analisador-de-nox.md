@@ -1,3 +1,0 @@
-### c) Verificações do efeito de atenuação no analisador de NOX
-
-Os dois gases a considerar para os analisadores CLD (e HCLD) são o CO2 e o vapor de água. A resposta do efeito de atenuação desses gases é proporcional às concentrações gasosas. O efeito de atenuação às concentrações mais elevadas esperadas durante o ensaio deve ser determinado através de um ensaio. Se os analisadores CLD e HCLD usarem algoritmos de compensação do efeito de atenuação que utilizem instrumentos de medição de H2O ou CO2, avalia-se o efeito de atenuação com estes analisadores em funcionamento e aplicando os algoritmos de compensação.

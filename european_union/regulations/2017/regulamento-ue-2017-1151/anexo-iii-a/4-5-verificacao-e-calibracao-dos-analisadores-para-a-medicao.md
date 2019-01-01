@@ -1,3 +1,0 @@
-### 4.5. Verificação e calibração dos analisadores para a medição das emissões gasosas
-
-A regulação da calibração e do zero dos analisadores devem ser efetuadas com gases de calibração que cumpram os requisitos do ponto 5 do apêndice 2. Os gases de calibração devem ser selecionados de modo a corresponder à gama de concentrações de poluentes prevista durante o ensaio RDE. Para minimizar a deriva do analisador, deve realizar-se a calibração do zero e da sensibilidade dos analisadores a uma temperatura ambiente que se assemelhe, tanto quanto possível, à temperatura a que os equipamentos de ensaio estarão submetidos durante o percurso.

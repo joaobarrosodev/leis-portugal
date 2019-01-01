@@ -1,3 +1,0 @@
-### 2. Procedimento de ensaio
-
-O veículo de ensaio deve ser capaz de impedir ou permitir o processo de regeneração, desde que essa operação não tenha efeitos sobre as calibrações originais do motor. A prevenção da regeneração só é permitida durante a carga do sistema de regeneração e durante os ciclos de pré-condicionamento. Não é permitida durante a medição das emissões durante a fase de regeneração. O ensaio de emissões é realizado com a unidade de controlo do fabricante do equipamento de origem na sua configuração original. A pedido do fabricante, e com o acordo da entidade homologadora, pode ser utilizada uma «unidade de controlo do motor» que não tenha efeitos sobre as calibrações originais do motor durante a determinação de Ki.

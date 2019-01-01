@@ -1,3 +1,0 @@
-### 3.4.2. Contrapressão admissível
-
-A instalação e o funcionamento das sondas de recolha do PEMS não devem diminuir indevidamente a pressão à saída do escape de um modo que possa influenciar a representatividade das medições. Em consequência, recomenda-se que seja instalada uma única sonda de recolha no mesmo plano. Se for tecnicamente viável, qualquer extensão destinada a facilitar a recolha de amostras ou a ligação com o medidor do caudal mássico dos gases de escape deve possuir uma secção transversal igual ou maior do que a do tubo de escape. Se as sondas de recolha de amostras obstruírem uma importante área da secção transversal do tubo de escape, a medição da contrapressão pode ser solicitada pela entidade homologadora.

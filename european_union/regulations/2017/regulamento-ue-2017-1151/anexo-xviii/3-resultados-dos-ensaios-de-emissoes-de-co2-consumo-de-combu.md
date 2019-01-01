@@ -1,3 +1,0 @@
-### 3. Resultados dos ensaios de emissões de CO2, consumo de combustível e de energia elétrica e de autonomia elétrica
-
-Número do ato regulamentar de base e do último ato regulamentar de alteração aplicável à homologação: …

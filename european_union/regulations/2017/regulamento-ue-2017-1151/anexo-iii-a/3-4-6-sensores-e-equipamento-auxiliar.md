@@ -1,3 +1,0 @@
-### 3.4.6. Sensores e equipamento auxiliar
-
-Os sensores de velocidade do veículo, os sensores de temperatura do fluido de arrefecimento termopares ou qualquer outro dispositivo que não façam parte do veículo devem ser instalados para medir o parâmetro em causa de uma forma exata, fiável e representativa, sem no entanto interferir com o funcionamento do veículo e o funcionamento de outros analisadores, medidores de caudais, sensores e sinais. Os sensores e equipamento auxiliar devem ser alimentados independentemente do veículo. É permitido alimentar com a bateria do veículo qualquer tipo de iluminação de segurança das instalações de componentes PEMS fora da cabina do veículo.

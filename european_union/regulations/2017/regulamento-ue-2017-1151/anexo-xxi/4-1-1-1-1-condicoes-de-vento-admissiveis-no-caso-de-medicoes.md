@@ -1,3 +1,0 @@
-### 4.1.1.1.1. Condições de vento admissíveis no caso de medições anemométricas estacionárias
-
-As medições anemométricas estacionárias são utilizadas apenas quando a velocidade do vento durante um período de 5 segundos for, em média, inferior a 5 m/s e velocidades de pico do vento inferiores a 8 m/s durante menos de 2 segundos. Além disso, a componente da velocidade do vento perpendicular à pista de ensaio deve ser inferior a 2 m/s. Quaisquer correções relativas ao vento são calculadas nos termos do ponto 4.5.3 do presente anexo. A correção do vento pode ser omitida caso a média aritmética mais baixa da velocidade do vento seja igual ou inferior a 2 m/s.

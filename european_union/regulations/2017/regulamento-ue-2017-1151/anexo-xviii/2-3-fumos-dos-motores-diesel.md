@@ -1,3 +1,0 @@
-### 2.3. Fumos dos motores diesel
-
-Indicar o último ato regulamentar de alteração aplicável à homologação. No caso de o ato regulamentar ter duas ou mais fases de aplicação, indicar também a fase de aplicação: …

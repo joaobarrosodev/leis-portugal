@@ -1,5 +1,0 @@
-### 3.2.2. Condições de realização dos ensaios
-
-O ensaio de validação deve ser efetuado num banco dinamométrico, tanto quanto possível, em condições de homologação de acordo com os requisitos do anexo 4-A do Regulamento n.º 83 da UNECE, série 07 de alterações, ou de qualquer outro método de medição adequado. Recomenda-se que o ensaio de validação seja efetuado com o ciclo de ensaios de veículos ligeiros harmonizado a nível mundial [*Worldwide harmonized Light vehicles Test Cycle* (WLTC)], conforme especificado no anexo 1 ao Regulamento Técnico Global n.º 15 da UNECE. A temperatura ambiente deve estar compreendida na gama prescrita no ponto 5.2 do presente anexo.
-
-Recomenda-se que o caudal de escape extraído pelo PEMS durante o ensaio de validação seja novamente injetado no sistema CVS. Se tal não for possível, os resultados do CVS devem ser corrigidos quanto à massa de gases de escape extraídos. Se o caudal mássico dos gases de escape for validado com um medidor do caudal mássico dos gases de escape, recomenda-se a verificação cruzada entre as medições do caudal mássico e os dados obtidos através de um sensor ou da ECU.

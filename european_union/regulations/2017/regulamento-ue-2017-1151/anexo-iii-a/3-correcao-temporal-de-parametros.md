@@ -1,3 +1,0 @@
-### 3. CORREÇÃO TEMPORAL DE PARÂMETROS
-
-Para garantir o cálculo correto das emissões específicas da distância, os vestígios registados da concentração de componentes, o caudal mássico dos gases de escape, a velocidade do veículo e outros dados do veículo devem ser corrigidos em função do tempo. A fim de facilitar a correção, os dados que são objeto de alinhamento temporal devem ser inscritos num único dispositivo de registo de dados ou marcados com um carimbo temporal sincronizado de acordo com o ponto 5.1 do apêndice 1. A correção temporal e o alinhamento dos parâmetros devem ser efetuados de acordo com a sequência descrita nos pontos 3.1 a 3.3.

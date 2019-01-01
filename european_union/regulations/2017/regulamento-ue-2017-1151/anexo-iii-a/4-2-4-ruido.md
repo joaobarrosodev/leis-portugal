@@ -1,3 +1,0 @@
-### 4.2.4. Ruído
-
-O ruído, definido como duas vezes o valor quadrático médio de 10 desvios-padrão, calculado a partir das respostas ao zero medidas a uma frequência de registo constante de pelo menos 1,0 Hz durante um período de 30 segundos, não deve exceder 2 % da escala completa. Cada um dos 10 períodos de medição deve ser intercalado com um intervalo de 30 segundos em que o analisador está exposto a um gás de regulação da sensibilidade adequado. Antes de cada período de recolha de amostras e de cada período de regulação da sensibilidade deve ser previsto um período de tempo suficiente para purgar o analisador e as linhas de recolha de amostras.

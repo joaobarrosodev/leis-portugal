@@ -1,5 +1,0 @@
-### 3.4.1. Requisitos gerais
-
-3.4.1.1. Deve calibrar-se o sistema CVS utilizando um medidor de caudais exato e um dispositivo limitador de caudal, e respeitando os intervalos indicados no quadro A5/4. Mede-se o caudal no sistema a diversos valores de pressão, bem como os parâmetros de regulação do sistema, determinando-se em seguida a relação destes últimos com os caudais. O dispositivo de medição de caudais (p. ex., Venturi calibrado, elemento de fluxo laminar (LFE), medidor com turbina calibrado) deve ser do tipo dinâmico e adequado aos caudais elevados que ocorrem ao usar um sistema de recolha a volume constante. O dispositivo deve ter uma precisão comprovada e ser conforme a uma norma nacional ou internacional oficial.
-
-3.4.1.2. Os pontos seguintes apresentam uma descrição dos métodos aplicáveis para a calibração das unidades PDP, CFV, SSV e UFM, baseados no emprego de um medidor de caudais laminar que ofereça a precisão requerida, com uma verificação estatística da validade da calibração.

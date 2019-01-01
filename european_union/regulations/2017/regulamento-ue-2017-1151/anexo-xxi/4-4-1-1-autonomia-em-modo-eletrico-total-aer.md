@@ -1,3 +1,0 @@
-### 4.4.1.1. Autonomia em modo elétrico total AER
-
-A autonomia em modo elétrico total AER para os OVC-HEV deve ser determinada a partir do ensaio do tipo 1 em modo de perda de carga descrito no ponto 3.2.4.3 do presente subanexo enquanto parte da sequência de ensaio da opção 1, e referido no ponto 3.2.6.1 do presente subanexo enquanto parte da sequência de ensaio da opção 3, executando o ciclo de ensaio WLTP aplicável em conformidade com o ponto 1.4.2.1 do presente subanexo. A AER é definida como a distância percorrida desde o início do ensaio do tipo 1 em modo de perda de carga até ao instante em que o motor de combustão começa a consumir combustível.

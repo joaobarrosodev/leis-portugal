@@ -1,7 +1,0 @@
-### 1.2.3.1. Generalidades
-
-O veículo de ensaio deve ser conforme em todos os seus componentes com a série de produção, ou, se o veículo for diferente do veículo de série, é necessário incluir uma descrição completa do veículo em todos os relatórios de ensaio pertinentes. Na seleção do veículo de ensaio, o fabricante e a entidade homologadora devem anuir quanto ao modelo de veículo representativo para efeitos da família de interpolação.
-
-Para a medição das emissões, deve ser aplicada a resistência ao avanço em estrada tal como determinada com o veículo de ensaio H. No caso de uma matriz de resistência ao avanço em estrada, para a medição das emissões, deve ser aplicada a resistência ao avanço em estrada calculada do veículo HM de acordo com o ponto 5.1 do subanexo 4.
-
-Se, a pedido do fabricante, for utilizado o método de interpolação (ver ponto 3.2.3.2 do subanexo 7), deve ser efetuada uma medição adicional das emissões com a resistência ao avanço em estrada conforme determinado no veículo de ensaio L. Os ensaios em veículos H e L devem ser efetuados com o mesmo veículo e devem ser ensaiados com relações de transmissão finais no prazo mais curto da família de interpolação. No caso de uma matriz de resistência ao avanço em estrada, deve ser efetuada uma medição adicional das emissões com a resistência ao avanço em estrada calculada do veículo LM de acordo com o ponto 5.1 do subanexo 4.
