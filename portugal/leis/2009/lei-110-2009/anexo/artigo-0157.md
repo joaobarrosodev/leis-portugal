@@ -2,7 +2,7 @@
 
 1 - Os trabalhadores independentes estão isentos da obrigação de contribuir:
 
-a) Relativamente ao rendimento relevante mensal médio apurado trimestralmente de montante inferior a 4 vezes o valor do IAS, quando acumulem atividade independente com atividade profissional por conta de outrem, desde que se verifiquem cumulativamente as seguintes condições:
+a) Relativamente ao rendimento relevante mensal médio apurado trimestral ou anualmente, consoante os casos, de montante inferior a quatro vezes o valor do IAS, quando acumulem atividade independente com atividade profissional por conta de outrem, desde que se verifiquem cumulativamente as seguintes condições:
 
 i) O exercício da atividade independente e a outra atividade sejam prestados a entidades empregadoras distintas e que não tenham entre si uma relação de domínio ou de grupo;
 
@@ -19,6 +19,8 @@ d) Quando, em janeiro do ano seguinte àquele a que corresponde, se tenha verifi
 2 - O reconhecimento da isenção, prevista no número anterior, é oficioso sempre que as condições que a determinam sejam do conhecimento directo da instituição de segurança social competente, dependendo da apresentação de requerimento do interessado nos demais casos.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 333.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2018 - Diário da República n.º 6/2018, Série I de 2018-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2018-114484243), em vigor a partir de 2018-01-10, produz efeitos a partir de 2019-01-01
 
