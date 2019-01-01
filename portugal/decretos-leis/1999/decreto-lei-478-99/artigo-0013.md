@@ -23,3 +23,5 @@ iii) Não enviem o calendário dos cursos, respectiva actualização e o relató
 d) Será aplicada coima, cujo montante mínimo será de 100000$00 e máximo de 500000$00, ao coordenador técnico-pedagógico que não dê cumprimento ao disposto no n.º 2 do artigo 5.º do presente diploma.
 
 2 - A negligência e a tentativa são puníveis.
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 93/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2018-116950304), em vigor a partir de 2019-01-01

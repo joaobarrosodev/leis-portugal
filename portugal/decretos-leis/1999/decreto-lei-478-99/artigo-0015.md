@@ -9,3 +9,5 @@
 4 - Sem prejuízo do disposto no n.º 1 do presente artigo, as entidades que pretendam manter a credenciação como entidades formadoras devem satisfazer todos os requisitos legais exigidos no presente diploma, no prazo máximo de 180 dias a contar da data da entrada em vigor do presente diploma.
 
 5 - No prazo referido no número anterior, as entidades credenciadas há mais de dois anos deverão proceder ao pedido de renovação da respectiva credenciação.
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 93/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2018-116950304), em vigor a partir de 2019-01-01

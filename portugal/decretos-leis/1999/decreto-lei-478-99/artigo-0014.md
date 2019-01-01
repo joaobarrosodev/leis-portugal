@@ -25,3 +25,5 @@ v) Não procedam à devolução dos impressos não utilizados para a emissão de
 2 - A suspensão da autorização poderá ser aplicada aos coordenadores técnico-pedagógicos que não cumpram com o n.º 2 do artigo 5.º do presente diploma.
 
 3 - Nos casos referidos nos números anteriores, são sempre ouvidas as entidades formadoras, devendo, no caso previsto no número anterior, ser ouvido o coordenador técnico-pedagógico.
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 93/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2018-116950304), em vigor a partir de 2019-01-01

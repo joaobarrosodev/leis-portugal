@@ -19,3 +19,5 @@ e) Formadores em número suficiente e com formação técnica, profissional e pe
 4 - Após análise e em caso de aprovação do processo de candidatura, o IMP procederá à credenciação da entidade formadora requerente para ministrar os cursos aprovados, nas instalações e embarcações constantes do processo de candidatura.
 
 5 - As embarcações referidas no número anterior deverão ter inscritas no costado em ambos os bordos e a meio navio as palavras «BARCO ESCOLA», a preto sobre fundo branco, inscritas num rectângulo de 0,1 m x 0,9 m para embarcações com comprimento inferior a 6 m e de 0,2 m x 1,8 m para as restantes embarcações.
+
+> Revogado pelo/a Artigo 62.º do/a [Decreto-Lei n.º 93/2018 - Diário da República n.º 218/2018, Série I de 2018-11-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/93-2018-116950304), em vigor a partir de 2019-01-01
