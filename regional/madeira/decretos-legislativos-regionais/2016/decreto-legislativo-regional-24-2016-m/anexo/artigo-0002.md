@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Âmbito objetivo
 
-1 - Até 31 de dezembro de 2020, podem ser concedidos benefícios fiscais, em regime contratual, com um período de vigência até 10 anos a contar da conclusão do projeto de investimento, aos projetos de investimento, tal como são caracterizados no presente capítulo, cujas aplicações relevantes sejam de montante igual ou superior a 1.500.000,00 euros, no caso de investimentos realizados na Ilha da Madeira e de 500.000,00 euros no caso de investimentos realizados na Ilha do Porto Santo.
+1 - Até 31 de dezembro de 2020, podem ser concedidos benefícios fiscais, em regime contratual, com um período de vigência até 10 anos a contar da conclusão do projeto de investimento, aos projetos de investimento, tal como são caracterizados no presente capítulo, cujas aplicações relevantes sejam de montante igual ou superior a 750 000,00 euros, no caso de investimentos realizados na Ilha da Madeira e de 250 000,00 euros no caso de investimentos realizados na Ilha do Porto Santo.
 
 2 - Os benefícios fiscais em regime contratual poderão ainda ser concedidos a projetos de investimento de valor igual ou superior a 500.000,00 euros, em função da sua localização e objetivos específicos, devidamente fundamentados e definidos por decreto regulamentar regional.
 
@@ -29,3 +29,5 @@ j) Atividades de centros de serviços partilhados;
 k) Serviços administrativos de apoio à gestão e às empresas.
 
 4 - Por portaria dos membros do Governo responsáveis pelas áreas das finanças e da economia são definidos os códigos de atividade económica (CAE) correspondentes às atividades referidas no número anterior.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto Legislativo Regional n.º 26/2018/M - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2018-117537584), em vigor a partir de 2019-01-01
