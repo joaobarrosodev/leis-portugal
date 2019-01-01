@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Competências
 
-Compete ao Conselho:
+1 - Compete à Direção-Geral do Tesouro e Finanças:
 
 a) Propor os princípios orientadores da política de concessão de garantias pessoais pelo Estado às operações de crédito ou de seguro, à exportação ou ao investimento português no estrangeiro, bem como de crédito de ajuda e submetê-los à aprovação conjunta do Ministro das Finanças e, respectivamente, do ministro responsável pela área da economia e do ministro responsável pelos negócios estrangeiros;
 
@@ -14,4 +14,6 @@ e) Pronunciar-se sobre qualquer assunto que lhe seja colocado no âmbito dos apo
 
 f) Promover a divulgação dos instrumentos de apoio ao crédito e ao seguro às exportações e ao investimento português no estrangeiro na sua área de actuação junto das instituições financeiras e das associações representativas das empresas.
 
-2 - Compete ainda ao Conselho submeter à aprovação do Ministro das Finanças a proposta de orçamento anual bem como o relatório anual de actividades.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 94/2018 - Diário da República n.º 219/2018, Série I de 2018-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2018-116967078), em vigor a partir de 2019-01-01

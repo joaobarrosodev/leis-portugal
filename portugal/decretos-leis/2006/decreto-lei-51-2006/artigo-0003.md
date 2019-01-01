@@ -13,3 +13,5 @@ d) Duas individualidades de reconhecida competência e experiência nas matéria
 2 - As entidades representadas no Conselho designam um representante efectivo e os suplentes que considerem necessários para assegurar a substituição nas suas faltas ou impedimentos.
 
 3 - O presidente é substituído, nas suas faltas ou impedimentos, sucessivamente, pelos representantes do ministro responsável pela área da economia e do ministro responsável pelos negócios estrangeiros.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 94/2018 - Diário da República n.º 219/2018, Série I de 2018-11-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/94-2018-116967078), em vigor a partir de 2019-01-01
