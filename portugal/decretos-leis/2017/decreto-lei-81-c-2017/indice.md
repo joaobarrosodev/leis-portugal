@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo I — Regime jurídico que estabelece os requisitos de acesso e de exercício da atividade de intermediário de crédito e da prestação de serviços de consultoria
 
 ## Título I — Disposições gerais
