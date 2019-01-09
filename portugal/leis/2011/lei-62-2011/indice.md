@@ -4,7 +4,7 @@
 
 [Artigo 1.º — Objecto](artigo-0001.md)
 
-[Artigo 2.º — Arbitragem necessária](artigo-0002.md)
+[Artigo 2.º — Arbitragem voluntária](artigo-0002.md)
 
 [Artigo 3.º — Instauração do processo](artigo-0003.md)
 
@@ -19,3 +19,5 @@
 [Artigo 8.º — Autorização de preços do medicamento](artigo-0008.md)
 
 [Artigo 9.º — Disposições transitórias](artigo-0009.md)
+
+[Assinatura](assinatura.md)
