@@ -14,6 +14,8 @@ b) Se a anestesia é incompatível com o objetivo do procedimento.
 
 5 - Nos casos em que se verifique o desrespeito da proibição constante do número anterior, deve ser apresentada uma justificação científica, acompanhada pela especificação do regime anestésico ou analgésico.
 
-6 - Um animal que possa vir a manifestar dor após cessar o efeito da anestesia deve receber um tratamento analgésico preventivo e pós-operatório, ou ser tratado por outros métodos adequados para aliviar a dor, desde que compatíveis com o objetivo do procedimento.
+6 - Um animal que possa vir a sofrer dores após cessar o efeito da anestesia deve receber um tratamento analgésico preventivo e pós-operatório, ou ser tratado por outros métodos adequados para aliviar a dor, desde que sejam compatíveis com o objetivo do procedimento.
 
 7 - Logo que seja atingido o objetivo do procedimento, devem ser tomadas, de imediato, as medidas adequadas para minimizar o sofrimento do animal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2019 - Diário da República n.º 7/2019, Série I de 2019-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2019-117663336), em vigor a partir de 2019-01-11

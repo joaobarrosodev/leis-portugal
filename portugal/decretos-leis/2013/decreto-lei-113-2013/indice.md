@@ -94,6 +94,8 @@
 
 [Artigo 41.º — Cuidados a prestar aos animais e alojamento](artigo-0041.md)
 
+[Artigo 41.º-A — Inspeções](artigo-0041-a.md)
+
 #### Secção II — Requisitos relativos aos projetos
 
 [Artigo 42.º — Autorização de projetos](artigo-0042.md)
@@ -149,6 +151,8 @@
 [Artigo 64.º — Disposições transitórias](artigo-0064.md)
 
 [Artigo 65.º — Norma revogatória](artigo-0065.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Lista dos animais a que se referem a alínea d) do artigo 3.º e o n.º 1 do artigo 10.º](anexo-i/anexo.md)
 

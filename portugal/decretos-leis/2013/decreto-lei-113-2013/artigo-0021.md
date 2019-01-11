@@ -12,11 +12,17 @@ c) O número de identificação fiscal ou de pessoa coletiva do criador, fornece
 
 d) O número e espécies de animais criadas, fornecidas ou utilizadas, conforme o caso;
 
-e) A identificação da pessoa ou pessoas responsáveis pela supervisão do bem-estar e pelos cuidados a prestar aos animais, em conformidade com o disposto no artigo 32.º;
+e) A identificação da pessoa ou pessoas responsáveis pela supervisão do bem-estar e pelos cuidados a prestar aos animais, em conformidade com o disposto na alínea a) do n.º 1 do artigo 32.º;
 
-f) A identificação do médico veterinário responsável, em conformidade com o disposto no artigo 33.º;
+f) A identificação da pessoa ou pessoas que assegurem que o pessoal que se ocupa dos animais tenha acesso a informação específica sobre as espécies alojadas no estabelecimento, em conformidade com o disposto na alínea b) do n.º 1 do artigo 32.º;
 
-g) A referência à criação e composição do órgão responsável pelo bem-estar dos animais.
+g) A identificação da pessoa ou pessoas responsáveis por assegurar que o pessoal tem as qualificações adequadas, beneficia de formação contínua e está sujeito a supervisão até demonstrar possuir a competência necessária, em conformidade com o disposto na alínea c) do n.º 1 do artigo 32.º;
+
+h) A identificação do médico veterinário ou do perito qualificado para aconselhamento em matéria de bem-estar e tratamento dos animais, em conformidade com o disposto no artigo 33.º;
+
+i) A indicação da criação e da composição do órgão responsável pelo bem-estar dos animais, em conformidade com o disposto no artigo 34.º;
+
+j) A identificação da pessoa responsável por assegurar o cumprimento das disposições previstas no presente decreto-lei.
 
 3 - O pedido de permissão administrativa de funcionamento é acompanhado dos seguintes elementos:
 
@@ -43,3 +49,5 @@ j) Declaração de aceitação da pessoa ou pessoas responsáveis pelo bem-estar
 k) Declaração de aceitação do médico veterinário responsável.
 
 4 - O pedido de permissão administrativa de funcionamento deve ser efetuado, preferencialmente, por via eletrónica, através do balcão único eletrónico dos serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2019 - Diário da República n.º 7/2019, Série I de 2019-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2019-117663336), em vigor a partir de 2019-01-11

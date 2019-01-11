@@ -14,6 +14,8 @@ e) Os animais são transportados em condições adequadas.
 
 2 - Para efeito do disposto no número anterior, a aplicação das normas relativas aos cuidados e ao alojamento previstas no anexo V ao presente decreto-lei é efetuada a partir das datas previstas no referido anexo.
 
-3 - Por motivos científicos ou relacionados com o bem-estar ou a saúde dos animais, o diretor-geral de Alimentação e Veterinária pode, mediante despacho, fixar exceções aos requisitos previstos na alínea a) do n.º 1 ou no n.º 2.
+3 - Por motivos científicos ou relacionados com o bem-estar ou a saúde dos animais, o diretor-geral de Alimentação e Veterinária pode conceder isenções dos requisitos previstos na alínea a) do n.º 1 ou no n.º 2.
 
-4 - O despacho referido no número anterior é publicado na 2.ª série do Diário da República e publicitado no sítio na Internet da DGAV.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 1/2019 - Diário da República n.º 7/2019, Série I de 2019-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2019-117663336), em vigor a partir de 2019-01-11

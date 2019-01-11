@@ -2,6 +2,8 @@
 
 1 - O diretor-geral de Alimentação e Veterinária profere decisão no prazo de 15 dias, a contar da remessa do processo a que se refere o n.º 5 do artigo anterior.
 
-2 - Caso não seja proferida decisão no prazo de 60 dias, contados da data de receção do pedido de permissão de funcionamento devidamente instruído, há lugar a deferimento tácito, independentemente da realização de visita de controlo.
+2 - (Revogado).
 
-3 - Em caso de deferimento tácito, o documento comprovativo de receção do pedido de permissão de funcionamento, acompanhado do comprovativo de pagamento das taxas devidas, vale como comprovativo de permissão de funcionamento.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 1/2019 - Diário da República n.º 7/2019, Série I de 2019-01-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/1-2019-117663336), em vigor a partir de 2019-01-11
