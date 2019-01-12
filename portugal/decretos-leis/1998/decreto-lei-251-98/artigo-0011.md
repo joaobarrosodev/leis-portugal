@@ -2,4 +2,6 @@
 
 1 - A homologação e a aferição dos taxímetros é efectuada pelas entidades reconhecidas para efeitos de controlo metrológico dos aparelhos de medição de tempo e distância.
 
-2 - Os taxímetros devem ser colocados na metade superior do tablier ou em cima deste, em local bem visível pelos passageiros, não podendo ser aferidos os que não respeitem esta condição.
+2 - Os taxímetros devem ser colocados na metade superior do tablier ou em cima deste, ou no espelho retrovisor, em local bem visível pelos passageiros, não podendo ser sujeitos a controlo metrológico legal os que não respeitem esta condição.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 3/2019 - Diário da República n.º 8/2019, Série I de 2019-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2019-117726477), em vigor a partir de 2019-01-12

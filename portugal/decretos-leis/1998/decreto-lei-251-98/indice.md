@@ -44,7 +44,7 @@
 
 [Artigo 17.º — Prestação obrigatória de serviços](artigo-0017.md)
 
-[Artigo 18.º — Abandono do exercício da actividade](artigo-0018.md)
+[Artigo 18.º — Suspensão e abandono do exercício da atividade](artigo-0018.md)
 
 [Artigo 19.º — Transporte de bagagens e de animais](artigo-0019.md)
 

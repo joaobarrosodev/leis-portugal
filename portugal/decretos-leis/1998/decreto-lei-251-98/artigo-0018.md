@@ -1,8 +1,18 @@
-###### Artigo 18.º — Abandono do exercício da actividade
+###### Artigo 18.º — Suspensão e abandono do exercício da atividade
 
-1 - Salvo no caso fortuito ou de força maior, bem como de exercício de cargos sociais ou políticos, considera-se que há abandono de exercício da actividade sempre que os táxis não estejam à disposição do público durante 30 dias consecutivos ou 60 interpolados dentro do período de um ano.
+1 - O exercício da atividade de transportes em táxi pode ser suspenso mediante mera comunicação prévia aos municípios emissores da licença, por um período de até 365 dias consecutivos.
 
-2 - Sempre que haja abandono de exercício da actividade caduca o direito à licença do táxi.
+2 - A retoma da atividade de transportes em táxi decorrente da suspensão deve ser comunicada pelo detentor da licença de táxi à câmara municipal responsável.
+
+3 - Uma vez comunicada a suspensão do exercício da atividade de transportes em táxi, não pode haver nova suspensão num período de 365 dias consecutivos, contados a partir do último dia de suspensão.
+
+4 - As câmaras municipais podem opor-se à suspensão do exercício da atividade quando tiverem fixado um contingente inferior a sete táxis por concelho, no prazo de 10 dias úteis.
+
+5 - Presume-se que há abandono quando tiverem decorrido 365 dias consecutivos desde a emissão do último recibo comprovativo do valor total do serviço prestado, nos termos impostos pelo «sistema de tarifário» ou quando o taxímetro do veículo afeto à atividade de transportes em táxi não tenha registos de deslocações nesse período.
+
+6 - O abandono do exercício da atividade determina a caducidade do direito à licença do táxi.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 3/2019 - Diário da República n.º 8/2019, Série I de 2019-01-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2019-117726477), em vigor a partir de 2019-01-12
 
 > Alterado pelo/a [Lei n.º 167/99 - Diário da República n.º 219/1999, Série I-A de 1999-09-18](https://diariodarepublica.pt/dr/detalhe/lei/167-1999-569879), em vigor a partir de 1999-09-23
 
