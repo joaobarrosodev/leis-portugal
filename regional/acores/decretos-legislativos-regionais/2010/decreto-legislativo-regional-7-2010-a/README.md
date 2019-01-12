@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-03-05 | Decreto Legislativo Regional n.º 7/2010/A |
 | 2012-06-02 | Decreto Legislativo Regional n.º 25/2012/A |
 | 2013-05-25 | Decreto Legislativo Regional n.º 4/2013/A |
+| 2019-01-12 | Declaração de Retificação n.º 1/2019/A e mais 1 ato |
