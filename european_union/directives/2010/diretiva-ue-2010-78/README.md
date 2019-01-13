@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-12-15 | Directiva 2010/78/UE do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010 |
 | 2011-01-04 | leis-portugal (ato por identificar) |
+| 2019-01-13 | DIRETIVA 2013/36/UE e mais 3 atos |

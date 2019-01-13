@@ -50,7 +50,7 @@ iii) O segundo parágrafo é suprimido;
 
 b) É aditado o seguinte número:
 
-«9. A fim de assegurar condições uniformes de aplicação do presente artigo e de ter em conta a evolução técnica dos mercados financeiros, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada “ESMA”), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^30^](http://publications.europa.eu/resource/cellar/849c695c-17d9-4ac5-b148-d90528697ffa.0018.03/DOC_2#E0030)), pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para efeitos de notificação ao emitente das informações exigidas nos termos do n.º 1 do presente artigo ou para apresentação de informações nos termos do n.º 3 do artigo 19.º.
+«9. A fim de assegurar condições uniformes de aplicação do presente artigo e de ter em conta a evolução técnica dos mercados financeiros, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada “ESMA”), criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/82eaee08-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0012)), pode elaborar projectos de normas técnicas de execução destinadas a criar formulários, modelos e procedimentos normalizados para efeitos de notificação ao emitente das informações exigidas nos termos do n.º 1 do presente artigo ou para apresentação de informações nos termos do n.º 3 do artigo 19.º.
 
 É atribuída à Comissão competência para adoptar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1095/2010.
 
@@ -164,7 +164,7 @@ a) São inseridos os seguintes números:
 
 b) No n.º 3, o primeiro período passa a ter a seguinte redacção:
 
-«3. O n.º 1 não impede as autoridades competentes de trocarem informações confidenciais com outras autoridades competentes, com a ESMA e com o Comité Europeu do Risco Sistémico (ESRB) criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico ([^31^](http://publications.europa.eu/resource/cellar/849c695c-17d9-4ac5-b148-d90528697ffa.0018.03/DOC_2#E0031)), ou de lhes transmitirem informações.
+«3. O n.º 1 não impede as autoridades competentes de trocarem informações confidenciais com outras autoridades competentes, com a ESMA e com o Comité Europeu do Risco Sistémico (ESRB) criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico ([^*9^](http://publications.europa.eu/resource/cellar/82eaee08-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0013)), ou de lhes transmitirem informações.
 
 c) O n.º 4 passa a ter a seguinte redacção:
 

@@ -4,7 +4,7 @@ A Directiva 2006/49/CE é alterada do seguinte modo:
 
 1. Ao artigo 18.º é aditado o seguinte número:
 
-«5. A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) (a seguir designada “EBA”) criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/849c695c-17d9-4ac5-b148-d90528697ffa.0018.03/DOC_2#E0038)), pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar a metodologia de avaliação ao abrigo da qual as autoridades competentes autorizam as instituições a utilizar modelos internos para efeitos de cálculo dos requisitos de fundos próprios nos termos da presente directiva.
+«5. A Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) (a seguir designada “EBA”) criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^*13^](http://publications.europa.eu/resource/cellar/82eaee08-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0020)), pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar a metodologia de avaliação ao abrigo da qual as autoridades competentes autorizam as instituições a utilizar modelos internos para efeitos de cálculo dos requisitos de fundos próprios nos termos da presente directiva.
 
 É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
