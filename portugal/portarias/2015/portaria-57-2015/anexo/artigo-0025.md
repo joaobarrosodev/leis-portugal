@@ -18,7 +18,7 @@ d) Florestação de terras agrícolas, no âmbito dos programas de desenvolvimen
 
 e) Com as seguintes culturas fixadoras de azoto, desde que cultivadas em parcelas com IQFP 1 e 2, sem prejuízo da legislação aplicável às zonas vulneráveis a nitratos do Continente, onde prevalecem as obrigações definidas nos respetivos programas de ação:
 
-i) Tremocilha (Lupinus spp), fava (Vicia faba), feijão (Phaseolus spp), amendoim (Arachis spp), grão-de-bico (Cicer spp), ervilha (Pisum spp), tremoço (Lupinus spp), luzerna (Medicago spp), serradela (Ornithopus spp), ervilhaca (Vicia spp), trevo (Trifolium spp) e soja (Glycine max), incluindo misturas destas espécies;
+i) Tremocilha (Lupinus spp.), fava (Vicia faba), feijão (Phaseolus spp.), feijão-frade (Vigna unguiculata), amendoim (Arachis spp.), grão-de-bico (Cicer spp.), ervilha (Pisum spp.), tremoço (Lupinus spp.), luzerna (Medicago spp.), serradela (Ornithopus spp.), ervilhaca (Vicia spp.), trevo (Trifolium spp.) e soja (Glycine max), incluindo misturas entre estas espécies;
 
 ii) Misturas das espécies referidas na subalínea anterior com outras culturas, desde que estas últimas representem uma percentagem inferior a 50 %.
 
@@ -41,6 +41,8 @@ b) Culturas fixadoras de azoto, desde o início da sementeira até ao final da c
 8 - Não estão abrangidas pelo disposto no n.º 6 as substâncias de base aprovadas a nível comunitário para utilização na proteção fitossanitária das culturas, constantes de lista publicitada no sítio de Internet da Direção-Geral de Agricultura e Veterinária.
 
 9 - São excluídas do pagamento ao prémio por perda de rendimento as subparcelas a que se refere a alínea d) do n.º 1 do presente artigo que sejam utilizadas para efeitos de cumprimento da prática de superfície de interesse ecológico.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 12/2019 - Diário da República n.º 9/2019, Série I de 2019-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/12-2019-117754021), em vigor a partir de 2019-01-15, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 35/2018 - Diário da República n.º 18/2018, Série I de 2018-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/35-2018-114561768), em vigor a partir de 2018-01-26, produz efeitos a partir de 2018-01-01
 

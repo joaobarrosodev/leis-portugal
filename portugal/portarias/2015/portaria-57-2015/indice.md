@@ -110,6 +110,8 @@
 
 > Aditado pelo/a Artigo 4.º do/a [Portaria n.º 321/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/321-2016-105371773), em vigor a partir de 2016-12-17, produz efeitos a partir de 2017-01-01
 
+[Artigo 34.º-D — Criação de condições artificiais](anexo/artigo-0034-d.md)
+
 [Artigo 35.º — Disposição transitória](anexo/artigo-0035.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 4.º)](anexo-i/anexo.md)
