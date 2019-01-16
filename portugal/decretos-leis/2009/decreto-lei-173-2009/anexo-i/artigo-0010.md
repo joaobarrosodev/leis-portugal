@@ -18,4 +18,10 @@ d) Que são excluídas as superfícies sem cepas existentes no interior daquele 
 
 5 - Experimentalmente, e sem perda do direito à DO, o IVDP, I. P., pode autorizar práticas culturais que constituam um avanço dentro da técnica vitivinícola e, comprovadamente, não prejudiquem a qualidade das uvas e dos vinhos produzidos.
 
-6 - A rega da vinha só pode ser efectuada em condições excepcionais e apenas para obstar a situações extremas de défice hídrico, reconhecidas pelo IVDP, I. P., que possam pôr em causa o normal desenvolvimento fisiológico da videira.
+6 - A rega da vinha só é admitida para obstar a situações de défice hídrico que possam provocar desequilíbrios na composição e qualidade da uva e pôr em causa o normal desenvolvimento fisiológico da videira e desde que:
+
+a) A vinha se encontre em região na qual o IVDP, I. P., tenha autorizado a rega, identificada no respetivo portal, e desde que observados os requisitos aí estabelecidos; ou
+
+b) O viticultor informe o IVDP, I. P., na sua área reservada no portal daquele instituto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2019 - Diário da República n.º 10/2019, Série I de 2019-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2019-117821809), em vigor a partir de 2019-01-16
