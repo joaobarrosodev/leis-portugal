@@ -143,3 +143,5 @@
 [Artigo 58.º — Execução orçamental](artigo-0058.md)
 
 [Artigo 59.º — Entrada em vigor](artigo-0059.md)
+
+[Assinatura](assinatura.md)
