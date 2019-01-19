@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DE FUNCIONAMENTO DO SISTEMA INTEGRADO DE REGISTO ELETRÓNICO DE RESÍDUOS
 
 [Artigo 1.º — Inscrição](anexo/artigo-0001.md)

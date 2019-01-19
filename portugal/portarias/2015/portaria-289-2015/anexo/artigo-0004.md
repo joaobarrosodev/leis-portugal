@@ -8,4 +8,10 @@ a) Os Mapas Integrados de Registo de Resíduos (MIRR) que são preenchidos anual
 
 b) Os Mapas de Registo de Resíduos Urbanos (MRRU) que são preenchidos mensalmente, até ao termo do mês seguinte a que dizem respeito, salvo autorização concedida pela APA, I. P., enquanto ANR, que não prejudique os prazos para pagamento da taxa de gestão de resíduos.
 
-3 - A obrigação legal de preenchimento dos mapas de registo referidos no n.º 2 apenas se considera cumprida se os mesmos forem submetidos até à data de fecho do registo.
+3 - Para efeitos do cumprimento do disposto na alínea a) do número anterior, as pessoas singulares ou coletivas que procedem ao tratamento de resíduos a título profissional asseguram o registo de dados relativos à gestão de resíduos, no ato da receção dos mesmos.
+
+4 - A APA, I. P. assegura que a informação recolhida ao abrigo da Portaria n.º 145/2017, de 26 de abril, é integrada automaticamente no MIRR.
+
+5 - A obrigação legal de preenchimento dos mapas de registo referidos no n.º 2 apenas se considera cumprida se os mesmos forem submetidos até à data de fecho do registo.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 28/2019 - Diário da República n.º 13/2019, Série I de 2019-01-18](https://diariodarepublica.pt/dr/detalhe/portaria/28-2019-117919464), em vigor a partir de 2019-01-19
