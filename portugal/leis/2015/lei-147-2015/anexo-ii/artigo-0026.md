@@ -13,3 +13,7 @@ b) Quando a sanção seja uma admoestação ou quando tenha havido suspensão da
 c) Quando a ilicitude do facto ou a culpa do arguido sejam diminutas e a contraordenação não tenha lesado significativamente ou colocado em perigo aos interesses dos tomadores de seguros, segurados ou beneficiários de contratos de seguros, dos portadores ou subscritores de operações de capitalização, ou dos associados, participantes ou beneficiários de fundos de pensões;
 
 d) Quando a ASF considere que a divulgação da decisão possa por em causa a estabilidade do sistema financeiro ou comprometer investigação criminal em curso, ou causar danos concretos, a pessoas ou entidades envolvidas, manifestamente desproporcionados em relação à gravidade dos factos imputados.
+
+4 - As divulgações mencionadas nos números anteriores, quando realizadas no respetivo sítio na Internet da ASF, não podem ser indexadas a motores de busca.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

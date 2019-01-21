@@ -6,4 +6,6 @@
 
 3 - A suspensão não abrange as custas.
 
-4 - Se decorrer o período de suspensão sem que o arguido tenha sido condenado por crime previsto na legislação aplicável às entidades sujeitas à supervisão da ASF ou por contraordenação constante do mesmo diploma em que está prevista a contraordenação que deu origem à sanção suspensa, cujo processamento seja da competência da ASF e sem ter violado as obrigações que lhe tenham sido impostas, fica a condenação sem efeito, procedendo-se, no caso contrário, à sua execução imediata.
+4 - Se decorrer o período de suspensão sem que o arguido tenha sido condenado por crime previsto na legislação aplicável às entidades sujeitas à supervisão da ASF ou por contraordenação constante do mesmo diploma em que está prevista a contraordenação que deu origem à sanção suspensa, cujo processamento seja da competência da ASF e tendo cumprido as injunções que lhe tenham sido impostas, considera-se extinta a sanção cuja execução tinha sido suspensa, procedendo-se, caso contrário, à sua execução imediata, incluindo a parte suspensa.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

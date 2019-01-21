@@ -68,6 +68,8 @@
 
 [Artigo 33.º — Remissões](artigo-0033.md)
 
+[Artigo 33.º-A — Supervisão](artigo-0033-a.md)
+
 [Artigo 34.º — Norma revogatória](artigo-0034.md)
 
 [Artigo 35.º — Regulamentação em vigor](artigo-0035.md)
@@ -1034,6 +1036,8 @@
 
 [Artigo 7.º — Âmbito de aplicação](anexo-ii/artigo-0007.md)
 
+[Artigo 7.º-A — Direção do procedimento](anexo-ii/artigo-0007-a.md)
+
 [Artigo 8.º — Recolha de elementos](anexo-ii/artigo-0008.md)
 
 [Artigo 9.º — Medidas cautelares](anexo-ii/artigo-0009.md)
@@ -1052,7 +1056,7 @@
 
 [Artigo 16.º — Notificações](anexo-ii/artigo-0016.md)
 
-[Artigo 17.º — Testemunhas e peritos](anexo-ii/artigo-0017.md)
+[Artigo 17.º — Testemunhas, peritos e demais intervenientes processuais](anexo-ii/artigo-0017.md)
 
 [Artigo 18.º — Revelia](anexo-ii/artigo-0018.md)
 
