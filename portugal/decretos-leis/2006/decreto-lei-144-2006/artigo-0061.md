@@ -19,3 +19,5 @@ f) Bancos centrais, outras entidades de vocação semelhante enquanto autoridade
 3 - As informações fornecidas no âmbito dos números anteriores, por autoridade competente de outro Estado membro da União Europeia, só podem ser divulgadas com o seu acordo explícito e, se for caso disso, exclusivamente para os fins relativamente aos quais tenham dado o seu acordo, devendo ser-lhes comunicada a identidade e o mandato preciso das entidades às quais devem ser transmitidas essas informações.
 
 4 - A troca de informações necessárias ao exercício da supervisão da actividade de mediação de seguros ou de resseguros com autoridades competentes de países não membros da União Europeia ou com as autoridades ou organismos destes países, definidos nas alíneas b), c) e e) do n.º 1 e no n.º 2, está sujeita às garantias de sigilo profissional referidas no número anterior e no artigo 63.º
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

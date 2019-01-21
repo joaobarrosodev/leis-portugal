@@ -15,3 +15,5 @@
 7 - Presume-se, para todos os efeitos legais, que as quantias depositadas em conta «clientes» não constituem património próprio do mediador de seguros, devendo, em caso de insolvência do mediador, ser afectas, preferencialmente, ao pagamento dos créditos dos tomadores de seguros, segurados ou beneficiários.
 
 8 - O Instituto de Seguros de Portugal, no quadro dos princípios previstos nos números anteriores, define por norma regulamentar as regras a que devem obedecer as contas «clientes».
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

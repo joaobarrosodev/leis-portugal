@@ -21,3 +21,5 @@ b) Em alternativa às condições referidas no artigo 12.º, é relevante para a
 6 - Considera-se que as pessoas singulares que, à data da entrada em vigor do presente decreto-lei, se encontrem autorizadas a exercer a actividade de mediação de seguros nos termos do Decreto-Lei n.º 388/91, de 10 de Outubro, dispõem de qualificação adequada para efeito de inscrição no registo em categoria ou em função diferente da que resulta da aplicação do número anterior, enquanto se mantiverem registadas.
 
 7 - Cabe ao Instituto de Seguros de Portugal, no quadro dos princípios definidos no presente capítulo e no respeito pelos direitos adquiridos, definir, por norma regulamentar, as restantes matérias necessárias ao enquadramento nas novas categorias de mediadores, das pessoas singulares ou colectivas autorizadas a exercer actividade de mediação de seguros nos termos do Decreto-Lei n.º 388/91, de 10 de Outubro.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

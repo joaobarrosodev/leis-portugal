@@ -11,3 +11,5 @@ c) Demonstrar que dispõe, ou que irá dispor à data do início da actividade, 
 2 - O Instituto de Seguros de Portugal define, em norma regulamentar, o conteúdo mínimo do contrato referido na alínea a) do número anterior.
 
 3 - A eficácia de qualquer contrato celebrado nos termos da alínea a) do n.º 1 fica condicionada à efectiva inscrição do agente de seguros no registo junto do Instituto de Seguros de Portugal.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

@@ -11,3 +11,5 @@ ii) Em complemento da sua actividade profissional, sempre que o seguro seja aces
 b) Agente de seguros - categoria em que a pessoa exerce a actividade de mediação de seguros em nome e por conta de uma ou mais empresas de seguros ou de outro mediador de seguros, nos termos do ou dos contratos que celebre com essas entidades;
 
 c) Corretor de seguros - categoria em que a pessoa exerce a actividade de mediação de seguros de forma independente face às empresas de seguros, baseando a sua actividade numa análise imparcial de um número suficiente de contratos de seguro disponíveis no mercado que lhe permita aconselhar o cliente tendo em conta as suas necessidades específicas.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

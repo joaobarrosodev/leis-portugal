@@ -13,3 +13,5 @@
 6 - A invalidade e a ineficácia jurídicas dos actos em que se funde a relação entre a pessoa singular e a pessoa colectiva não obstam a que seja aplicado o disposto no número anterior.
 
 7 - Não obsta à responsabilidade dos agentes que representem outrem a circunstância de a ilicitude ou o grau de ilicitude depender de certas qualidades ou relações especiais do agente e estas só se verificarem na pessoa do representado, ou de requerer que o agente pratique o acto no seu próprio interesse, tendo o representante actuado no interesse do representado.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

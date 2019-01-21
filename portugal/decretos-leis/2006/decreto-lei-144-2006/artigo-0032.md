@@ -37,3 +37,5 @@ d) Se no contrato intervêm outros mediadores de seguros, identificando-os.
 5 - Antes da celebração de qualquer contrato de seguro, qualquer mediador de seguros deve, tendo em conta especialmente as informações fornecidas pelo cliente e a complexidade do contrato de seguro proposto, especificar, no mínimo, as respectivas exigências e necessidades e as razões que nortearam os conselhos dados quanto a um determinado produto.
 
 6 - Os mediadores de seguros estão dispensados de prestar as informações previstas no presente artigo quando desenvolvam actividade de mediação referente à cobertura de grandes riscos.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

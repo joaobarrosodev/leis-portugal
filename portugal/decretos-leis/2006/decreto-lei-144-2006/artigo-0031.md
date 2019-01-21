@@ -15,3 +15,5 @@ e) Prestar ao tomador do seguro todos os esclarecimentos relativos ao contrato d
 f) Não fazer uso de outra profissão ou cargo que exerça para condicionar a liberdade negocial do cliente;
 
 g) Não impor a obrigatoriedade de celebração de um contrato de seguro com uma determinada empresa de seguros como condição de acesso do cliente a outro bem ou serviço fornecido.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

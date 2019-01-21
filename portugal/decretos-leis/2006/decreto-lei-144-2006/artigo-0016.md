@@ -11,3 +11,5 @@
 5 - A notificação referida no número anterior deve ser feita no prazo máximo de cinco dias após a recepção do pedido de registo.
 
 6 - Cabe ao Instituto de Seguros de Portugal estabelecer, por norma regulamentar, os documentos que devem instruir o processo para efeitos de comprovação das condições de acesso e os elementos relativos ao candidato que a empresa de seguros lhe deve transmitir para efeitos de inscrição no registo.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

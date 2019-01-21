@@ -13,3 +13,5 @@ c) Às pessoas que exercem a actividade de mediação de seguros ou de resseguro
 d) Aos detentores de participações qualificadas em mediador de seguros ou de resseguros, quanto à contra-ordenação prevista na alínea e) do artigo 78.º
 
 3 - Para efeitos do presente capítulo, a referência a empresa de seguros deve considerar-se como sendo também aplicável a sociedade gestora de fundos de pensões.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

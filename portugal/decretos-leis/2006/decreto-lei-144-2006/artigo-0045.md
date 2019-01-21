@@ -17,3 +17,5 @@ b) O mediador tenha cedido a sua posição contratual com o acordo da empresa de
 6 - O ónus da prova da existência de justa causa na cessação cabe à parte que faz cessar o contrato.
 
 7 - Sem prejuízo de outras situações livremente previstas no contrato, considera-se justa causa o comportamento da contraparte que, pela sua gravidade e consequências, torne imediata e praticamente impossível a subsistência da relação contratual.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

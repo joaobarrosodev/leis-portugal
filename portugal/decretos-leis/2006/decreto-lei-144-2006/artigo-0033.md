@@ -13,3 +13,5 @@ c) Numa língua oficial do Estado membro do compromisso ou em qualquer outra lí
 3 - Em derrogação ao disposto na alínea a) do n.º 1, as informações referidas no artigo anterior podem ser prestadas oralmente, se o cliente o solicitar ou quando seja necessária uma cobertura imediata, devendo, no entanto, imediatamente após a celebração do contrato de seguro, ser fornecidas em papel ou outro suporte duradouro.
 
 4 - No caso de venda por telefone ou por qualquer outro meio de comunicação a distância, as informações referidas no artigo anterior devem cumprir o regime jurídico relativo à comercialização a distância de serviços financeiros, devendo, ainda, imediatamente após a celebração do contrato de seguro, ser fornecidas em papel ou outro suporte duradouro.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

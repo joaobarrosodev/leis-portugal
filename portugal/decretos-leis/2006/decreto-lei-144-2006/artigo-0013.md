@@ -9,3 +9,5 @@ b) Ter sido declarada, por sentença nacional ou estrangeira transitada em julga
 c) Ter sido condenada, no País ou no estrangeiro, pela prática de infracções às regras legais ou regulamentares que regem a actividade de mediação de seguros ou de resseguros, bem como as actividades das empresas de seguros ou das sociedades gestoras de fundos de pensões, das instituições de crédito, sociedades financeiras ou instituições financeiras e o mercado de valores mobiliários, quando a gravidade ou a reiteração dessas infracções o justifique.
 
 2 - Presume-se cumprir a condição de idoneidade a pessoa que se encontre já registada junto de autoridade de supervisão do sector financeiro quando esse registo esteja sujeito a condições de idoneidade.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

@@ -23,3 +23,5 @@ b) No caso do mediador de seguros ligado, a ou as empresas de seguros com as qua
 5 - Se, por qualquer motivo, for suspensa ou cancelada a inscrição no registo, o mediador de seguros ou de resseguros deve, de imediato, devolver o respectivo certificado de registo ao Instituto de Seguros de Portugal.
 
 6 - Salvo se relativas a actividades não relacionadas com a mediação de seguros, em toda a publicidade e documentação comercial do mediador de seguros ou de resseguros devem constar as informações previstas nas alíneas a) a c) do n.º 2 e, no caso do mediador de seguros, também as referidas no n.º 3.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

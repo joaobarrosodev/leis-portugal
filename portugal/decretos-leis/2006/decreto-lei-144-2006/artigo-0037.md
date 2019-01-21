@@ -21,3 +21,5 @@ h) Comunicar de imediato ao Instituto de Seguros de Portugal qualquer facto que 
 i) Prestar ao Instituto de Seguros de Portugal, nos prazos fixados, todos os esclarecimentos e informações relativos à actividade de mediação de seguros necessários ao desempenho das suas funções de supervisão;
 
 j) Comunicar anualmente ao Instituto de Seguros de Portugal a identificação dos mediadores com quem colabora e as remunerações pagas pela prestação de serviços de mediação, nos termos definidos em norma regulamentar emitida por aquele Instituto.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

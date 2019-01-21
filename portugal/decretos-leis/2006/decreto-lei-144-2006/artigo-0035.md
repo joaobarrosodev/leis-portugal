@@ -17,3 +17,5 @@ i) Mesmo quando tal não resulte já do tipo de sociedade, do contrato de socied
 ii) Enviar anualmente ao Instituto de Seguros de Portugal, até 15 dias após a aprovação das contas, em relação à actividade exercida no ano imediatamente anterior, o relatório e contas anuais, o parecer do órgão de fiscalização e o documento de certificação legal de contas emitido pelo revisor legal de contas e todos os demais elementos definidos em norma regulamentar do Instituto de Seguros de Portugal;
 
 iii) Publicar os documentos de prestação de contas nos termos definidos em norma regulamentar do Instituto de Seguros de Portugal.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

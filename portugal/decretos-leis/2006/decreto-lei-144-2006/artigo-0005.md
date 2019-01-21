@@ -39,3 +39,5 @@ p) «Autoridades competentes» as autoridades designadas em cada Estado membro d
 q) «Participação qualificada» a participação prevista no n.º 2 do artigo 3.º do Decreto-Lei n.º 94-B/98, de 17 de Abril;
 
 r) «Suporte duradouro» qualquer instrumento que permita ao cliente armazenar informações que lhe sejam dirigidas pessoalmente, de tal forma que possam ser consultadas posteriormente durante um período adequado aos fins dessas informações, e que permita a reprodução exacta das informações armazenadas.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

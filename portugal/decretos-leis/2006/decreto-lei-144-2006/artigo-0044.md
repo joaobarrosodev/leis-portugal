@@ -18,4 +18,6 @@ b) Aos tomadores de seguros, dos elementos referidos no n.º 1 do artigo 32.º q
 
 7 - Na falta de fixação pelas partes, no contrato que titula a transmissão da carteira, de outra data para a respectiva produção de efeitos, estes produzem-se, relativamente a cada contrato que integre a carteira, na sua data aniversária ou, nos contratos renováveis, na data da sua renovação, devendo, em qualquer dos casos, essa data ser incluída nas comunicações previstas nos n.os 2 e 6.
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 359/2007 - Diário da República n.º 211/2007, Série I de 2007-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/359-2007-629411), em vigor a partir de 2007-11-03

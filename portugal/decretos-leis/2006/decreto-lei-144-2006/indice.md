@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -18,7 +20,11 @@
 
 ### Capítulo II — Condições de acesso à actividade de mediação de seguros ou de resseguros
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 7.º — Entidades habilitadas a exercer actividade de mediação de seguros ou de resseguros](artigo-0007.md)
 
@@ -27,6 +33,8 @@
 [Artigo 9.º — Âmbito da actividade](artigo-0009.md)
 
 #### Secção II — Condições comuns de acesso
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 10.º — Pessoas singulares](artigo-0010.md)
 
@@ -39,6 +47,8 @@
 [Artigo 14.º — Incompatibilidades](artigo-0014.md)
 
 #### Secção III — Condições específicas de acesso
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 15.º — Condições específicas de acesso à categoria de mediador de seguros ligado](artigo-0015.md)
 
@@ -56,11 +66,15 @@
 
 #### Secção IV — Mediadores de seguros ou de resseguros registados em outros Estados membros da União Europeia
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 [Artigo 22.º — Início de actividade no território português](artigo-0022.md)
 
 [Artigo 23.º — Condições de exercício da actividade](artigo-0023.md)
 
 #### Secção V — Exercício da actividade no território de outros Estados membros por mediador de seguros ou de resseguros registado em Portugal
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 24.º — Informação](artigo-0024.md)
 
@@ -72,7 +86,11 @@
 
 ### Capítulo III — Condições de exercício
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 #### Secção I — Direitos e deveres
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 28.º — Direitos do mediador de seguros](artigo-0028.md)
 
@@ -98,6 +116,8 @@
 
 #### Secção II — Do exercício da actividade
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 [Artigo 39.º — Intervenção de vários mediadores no contrato de seguro](artigo-0039.md)
 
 [Artigo 40.º — Direito a escolha ou recusa de mediador](artigo-0040.md)
@@ -110,13 +130,19 @@
 
 #### Secção III — Das carteiras de seguros
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 [Artigo 44.º — Transmissão de carteira de mediador de seguros](artigo-0044.md)
 
 [Artigo 45.º — Cessação dos contratos com as empresas de seguros](artigo-0045.md)
 
 ### Capítulo IV — Registo
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 46.º — Autoridade responsável pelo registo](artigo-0046.md)
 
@@ -125,6 +151,8 @@
 [Artigo 48.º — Acesso à informação](artigo-0048.md)
 
 #### Secção II — Alterações
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 49.º — Comunicação de alterações](artigo-0049.md)
 
@@ -140,6 +168,8 @@
 
 #### Secção III — Suspensão e cancelamento
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 [Artigo 55.º — Suspensão do registo](artigo-0055.md)
 
 [Artigo 56.º — Cancelamento do registo](artigo-0056.md)
@@ -147,6 +177,8 @@
 [Artigo 57.º — Efeitos da suspensão e do cancelamento](artigo-0057.md)
 
 ### Capítulo V — Supervisão
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 58.º — Poderes](artigo-0058.md)
 
@@ -172,7 +204,11 @@
 
 ### Capítulo VI — Sanções
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 68.º — Âmbito](artigo-0068.md)
 
@@ -192,6 +228,8 @@
 
 #### Secção II — Ilícitos em especial
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 [Artigo 76.º — Contra-ordenações leves](artigo-0076.md)
 
 [Artigo 77.º — Contra-ordenações graves](artigo-0077.md)
@@ -203,6 +241,8 @@
 [Artigo 80.º — Sanções acessórias](artigo-0080.md)
 
 #### Secção III — Processo
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 81.º — Competência](artigo-0081.md)
 
@@ -230,6 +270,8 @@
 
 #### Secção IV — Impugnação judicial
 
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
+
 [Artigo 93.º — Impugnação judicial](artigo-0093.md)
 
 [Artigo 94.º — Tribunal competente](artigo-0094.md)
@@ -239,6 +281,8 @@
 [Artigo 96.º — Intervenção do Instituto de Seguros de Portugal na fase contenciosa](artigo-0096.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
 
 [Artigo 97.º — Actualização](artigo-0097.md)
 

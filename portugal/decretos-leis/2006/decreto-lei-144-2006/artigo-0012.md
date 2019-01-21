@@ -21,3 +21,5 @@ b) Pessoa directamente envolvida na actividade de mediação de seguros ou de re
 c) Trabalhador de empresa de seguros ou de empresa de resseguros, desde que directamente envolvido nas operações descritas nas alíneas c) e d) do artigo 5.º;
 
 d) Membro do órgão de administração de mediador de seguros ou de mediador de resseguros, responsável pela actividade de mediação.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01

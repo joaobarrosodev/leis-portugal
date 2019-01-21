@@ -21,3 +21,5 @@ g) No caso do corretor de seguros, se não cumprir o dever de dispersão de cart
 3 - Para além do disposto no número anterior, cabe ao Instituto de Seguros de Portugal dar à decisão de revogação a publicidade adequada e adoptar as providências para o imediato encerramento dos estabelecimentos do mediador.
 
 4 - No caso de o mediador de seguros ou de resseguros exercer a sua actividade no território de outro Estado ou Estados membros da União Europeia, o Instituto de Seguros de Portugal informa do cancelamento da inscrição no registo as respectivas autoridades competentes.
+
+> Revogado pelo/a Artigo 15.º do/a [Lei n.º 7/2019 - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/lei/7-2019-117821873), em vigor a partir de 2019-01-21, produz efeitos a partir de 2018-10-01
