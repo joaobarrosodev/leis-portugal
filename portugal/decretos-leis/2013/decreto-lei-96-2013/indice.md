@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
-[Artigo 3.º-A — Arborizações e rearborizações com espécies do género Eucalyptus s. p.](artigo-0003-a.md)
+[Artigo 3.º-A — Arborizações e rearborizações com espécies do género Eucalyptus spp.](artigo-0003-a.md)
 
 [Artigo 3.º-B — Projetos de compensação](artigo-0003-b.md)
 
@@ -30,11 +30,15 @@
 
 [Artigo 12.º — Rede Nacional de Áreas Protegidas e Rede Natura 2000](artigo-0012.md)
 
+[Artigo 12.º-A — Arranque de plantas ilegais](artigo-0012-a.md)
+
 [Artigo 13.º — Reconstituição da situação](artigo-0013.md)
 
 [Artigo 14.º — Programa de recuperação](artigo-0014.md)
 
 [Artigo 14.º-A — Embargo](artigo-0014-a.md)
+
+[Artigo 14.º-B — Obrigação de quem executa](artigo-0014-b.md)
 
 [Artigo 15.º — Contraordenações](artigo-0015.md)
 
