@@ -1,20 +1,20 @@
 ###### Artigo 28.º — Queima de sobrantes e realização de fogueiras
 
-1 - Em todos os espaços rurais, durante o período crítico, não é permitido:
+1 - Nos espaços rurais, durante o período crítico ou quando o índice de risco de incêndio seja de níveis muito elevado ou máximo:
 
-a) Realizar fogueiras para recreio ou lazer e para confecção de alimentos, bem como utilizar equipamentos de queima e de combustão destinados à iluminação ou à confecção de alimentos;
+a) Não é permitido realizar fogueiras para recreio ou lazer, com exceção das fogueiras tradicionais no âmbito de festas populares, no interior de aglomerados populacionais, após autorização da autarquia local, nos termos do artigo anterior;
 
-b) Queimar matos cortados e amontoados e qualquer tipo de sobrantes de exploração.
+b) Apenas é permitida a utilização do fogo para confeção de alimentos, bem como a utilização de equipamentos de queima e de combustão destinados à iluminação ou à confeção de alimentos, nos locais expressamente previstos para o efeito, nomeadamente nos parques de lazer e recreio e outros quando devidamente infraestruturados e identificados como tal;
 
-2 - Em todos os espaços rurais, fora do período crítico e desde que se verifique o índice de risco de incêndio de níveis muito elevado e máximo, mantêm-se as restrições referidas no número anterior.
+c) A queima de matos cortados e amontoados e qualquer tipo de sobrantes de exploração, bem como a que decorra de exigências fitossanitárias de cumprimento obrigatório, está sujeita a autorização da autarquia local, nos termos do artigo anterior, devendo esta definir o acompanhamento necessário para a sua concretização, tendo em conta o risco do período e da zona em causa.
 
-3 - Exceptua-se do disposto na alínea a) do n.º 1 e no número anterior, quando em espaços não inseridos em zonas críticas, a confecção de alimentos desde que realizada nos locais expressamente previstos para o efeito, nomeadamente nos parques de lazer e recreio e outros quando devidamente infra-estruturados e identificados como tal.
+2 - Fora do período crítico e quando o índice de risco de incêndio não seja de níveis muito elevado ou máximo, a queima de matos cortados e amontoados e qualquer tipo de sobrantes de exploração, bem como a que decorra de exigências fitossanitárias de cumprimento obrigatório, está sujeita a mera comunicação prévia à autarquia local, nos termos do artigo anterior.
 
-4 - Exceptua-se do disposto na alínea b) do n.º 1 e no n.º 2 a queima de sobrantes de exploração decorrente de exigências fitossanitárias de cumprimento obrigatório, a qual deverá ser realizada com a presença de uma unidade de um corpo de bombeiros ou uma equipa de sapadores florestais.
+3 - Devem progressivamente procurar-se soluções alternativas à eliminação por queima de resíduos vegetais, com forte envolvimento local e setorial, nomeadamente a sua trituração ou incorporação para melhoramento da estrutura e qualidade do solo, aproveitamento para biomassa, compostagem, produção energética, ou outras formas que conduzam a alternativas de utilização racional destes produtos.
 
-5 - Excetuam-se do disposto nos n.os 1 e 2 as atividades desenvolvidas por membros das organizações definidas no n.º 3 do artigo 3.º da Lei n.º 23/2006, de 23 de junho.
+4 - Durante o período crítico ou quando o índice do risco de incêndio seja de níveis muito elevado ou máximo, a queima de matos cortados e amontoados e qualquer tipo de sobrantes de exploração, sem autorização e sem o acompanhamento definido pela autarquia local, deve ser considerada uso de fogo intencional.
 
-6 - É proibido o abandono de queima de sobrantes em espaços rurais e dentro de aglomerados populacionais em qualquer altura do ano.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2019-118051707), em vigor a partir de 2019-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 

@@ -38,7 +38,11 @@ l) Avaliar os planos de fogo controlado que lhe forem apresentados pelas entidad
 
 m) Emitir, quando solicitado, parecer sobre os programas nacionais de defesa da floresta.
 
-n) Aprovar a delimitação das áreas identificadas em sede do planeamento municipal com potencial para a prática de fogo de gestão de combustível.
+n) Emitir os pareceres previstos no artigo 16.º, nomeadamente sobre as medidas de minimização do perigo de incêndio, incluindo as medidas relativas à contenção de possíveis fontes de ignição de incêndios nas edificações e nos respetivos acessos, bem como à defesa e resistência das edificações à passagem do fogo;
+
+o) Aprovar a delimitação das áreas identificadas em sede do planeamento municipal com potencial para a prática de fogo de gestão de combustível.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2019-118051707), em vigor a partir de 2019-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 76/2017 - Diário da República n.º 158/2017, Série I de 2017-08-17](https://diariodarepublica.pt/dr/detalhe/lei/76-2017-108010872), em vigor a partir de 2017-08-18
 

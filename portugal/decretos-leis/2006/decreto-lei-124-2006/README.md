@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-05-24 | Decreto-Lei n.º 83/2014 |
 | 2017-08-18 | Declaração de Retificação n.º 27/2017 e mais 1 ato |
 | 2018-02-15 | Decreto-Lei n.º 10/2018 |
+| 2019-01-22 | Decreto-Lei n.º 14/2019 |
