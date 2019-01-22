@@ -8,6 +8,18 @@
 
 4 - As normas constantes no PROF vinculam directamente todas as entidades públicas.
 
-5 - Os Planos Diretores Municipais devem adaptar as suas disposições ao conteúdo dos PROF, com os quais devam ser compatíveis, nos termos do disposto no artigo 121.º do Decreto-Lei n.º 80/2015, de 14 de maio, envolvendo, obrigatoriamente, a atualização das respetivas plantas.
+5 - Os PROF vinculam ainda, direta e imediatamente, os particulares relativamente:
+
+a) À elaboração dos planos de gestão florestal;
+
+b) Às normas de intervenção nos espaços florestais;
+
+c) Aos limites de área a ocupar por eucalipto.
+
+6 - Ficam excluídas do disposto no número anterior as normas com incidência territorial urbanística.
+
+7 - Os Planos Diretores Municipais devem adaptar as suas disposições ao conteúdo dos PROF, com os quais devam ser compatíveis, nos termos do disposto no artigo 121.º do Decreto-Lei n.º 80/2015, de 14 de maio, envolvendo, obrigatoriamente, a atualização das respetivas plantas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 11/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2019-118051704), em vigor a partir de 2019-01-22
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 65/2017 - Diário da República n.º 113/2017, Série I de 2017-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/65-2017-107507170), em vigor a partir de 2017-06-13
