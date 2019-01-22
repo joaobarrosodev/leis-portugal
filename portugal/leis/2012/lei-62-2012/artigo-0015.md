@@ -19,3 +19,5 @@
 9 - O disposto nos n.os 5 a 8 é aplicável, com as necessárias adaptações, aos titulares de outros direitos reais ou de arrendamento atendíveis sobre o prédio que façam prova dos respetivos direitos.
 
 10 - O ónus de não transmissão ou oneração dos prédios sem dono conhecido que não estejam a ser utilizados para fins agrícolas, florestais e silvopastoris, previsto no n.º 2, está sujeito a registo predial.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 15/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2019-118051708), em vigor a partir de 2019-01-22

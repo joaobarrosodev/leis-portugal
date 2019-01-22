@@ -23,3 +23,5 @@ b) Que não estejam a ser utilizados para fins agrícolas, florestais ou silvopa
 9 - Sem prejuízo do disposto no número anterior, existindo um contrato de arrendamento com terceiro no momento da prova da propriedade do prédio pelo proprietário, este assume a posição de locador, não podendo tal contrato ser unilateralmente extinto fora dos casos contratual ou legalmente previstos.
 
 10 - O disposto nos n.os 8 e 9 é aplicável, com as necessárias adaptações, aos titulares de outros direitos reais ou de arrendamento atendíveis sobre o prédio que façam prova dos respetivos direitos.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 15/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2019-118051708), em vigor a partir de 2019-01-22
