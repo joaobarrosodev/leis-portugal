@@ -11,3 +11,5 @@ b) Os beneficiários abrangidos pelos regulamentos especiais de segurança socia
 c) Outros grupos de beneficiários não abrangidos pelo Centro Nacional de Pensões e pela Caixa Geral de Aposentações, IP.
 
 3 - A presente portaria procede, ainda, à atualização da parcela correspondente à atualização extraordinária das pensões atribuídas pelo sistema de segurança social e das pensões do regime de proteção social convergente atribuídas pela CGA.
+
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01

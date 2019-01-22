@@ -1,3 +1,5 @@
 ###### Artigo 29.º — Norma revogatória
 
 É revogada a Portaria n.º 98/2017, de 7 de março.
+
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01

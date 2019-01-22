@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Capítulo II](capitulo-ii.md)
@@ -34,6 +36,8 @@
 
 ### Capítulo III — Atualização das pensões de outros regimes de segurança social
 
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01
+
 [Artigo 14.º — Atualização das pensões do regime especial das atividades agrícolas](artigo-0014.md)
 
 [Artigo 15.º](artigo-0015.md)
@@ -50,6 +54,8 @@
 
 ### Capítulo IV — Atualização da parcela contributiva, dos montantes adicionais e das prestações complementares
 
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01
+
 [Artigo 21.º — Atualização da parcela contributiva das pensões para efeito de cúmulo](artigo-0021.md)
 
 [Artigo 22.º — Montantes adicionais das pensões](artigo-0022.md)
@@ -64,14 +70,20 @@
 
 ### Capítulo V — Pensões resultantes de doença profissional
 
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01
+
 [Artigo 27.º — Atualização das pensões resultantes de doença profissional](artigo-0027.md)
 
 [Artigo 28.º — Pensões unificadas](artigo-0028.md)
 
 ### Capítulo VI — Disposições Finais
 
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01
+
 [Artigo 29.º — Norma revogatória](artigo-0029.md)
 
 [Artigo 30.º — Produção de efeitos](artigo-0030.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Coeficientes de atualização de pensões para efeitos de cúmulo a que se refere o artigo 21.º](anexo-i/anexo.md)

@@ -1,3 +1,5 @@
 ###### Artigo 19.º — Atualização das pensões de regimes equiparados ao regime não contributivo
 
 O quantitativo mensal das pensões e prestações equivalentes, de nula ou reduzida base contributiva a cargo do Centro Nacional de Pensões, designadamente as respeitantes à extinta Caixa de Previdência do Pessoal da Casa Agrícola Santos Jorge, à Associação de Socorros Mútuos na Inabilidade, à extinta Caixa de Previdência da Marinha Mercante Nacional (antigas associações), ao extinto Grémio dos Industriais de Fósforos, à extinta Caixa de Previdência da Câmara dos Despachantes Oficiais, não abrangidos pelo Despacho n.º 40/SESS/91, de 24 de abril, bem como às pensões atribuídas por aplicação dos regulamentos especiais da Caixa de Previdência dos Profissionais de Espetáculos, é fixado em (euro) 207,01, sem prejuízo de valores superiores em curso.
+
+> Revogado pelo/a Artigo 29.º do/a [Portaria n.º 25/2019 - Diário da República n.º 12/2019, Série I de 2019-01-17](https://diariodarepublica.pt/dr/detalhe/portaria/25-2019-117942338), em vigor a partir de 2019-01-22, produz efeitos a partir de 2019-01-01
