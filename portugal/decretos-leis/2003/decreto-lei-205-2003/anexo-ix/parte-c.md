@@ -20,13 +20,13 @@ ii) São também admissíveis povoamentos em plena produção cuja área de cobe
 
 iii) Excepcionalmente aceita-se a admissão provisória de povoamentos cujas densidades estejam compreendidas entre 200 e 350 árvores por hectare se posteriormente o povoamento for submetido a um desbaste selectivo adequado à idade da população;
 
-b) Com o objectivo de garantir uma fecundação cruzada suficiente para evitar fenómenos de consanguinidade os povoamentos devem ter uma área mínima de 5 ha.
+b) Com o objetivo de garantir uma fecundação cruzada suficiente para evitar fenómenos de consanguinidade os povoamentos devem ter uma área mínima de 2 ha.
 
 6 - Homogeneidade da produção de fruto - a percentagem mínima admissível de indivíduos de qualidade compatível com as exigências para a produção de fruto é de 50%.
 
 7 - Forma da copa - os povoamentos devem ser constituídos por árvores com copas equilibradas, bem desenvolvidas e desafogadas, manifestando pleno vigor.
 
-8 - Produção de fruto - a produtividade do povoamento deve em qualquer circunstância ser superior à produtividade que se considera como média para as suas regiões de proveniência. Dado o carácter periódico da produção de fruto, a avaliação deste parâmetro deve ser feita em anos intermédios do ciclo de produção. Para o efeito adoptam-se os seguintes valores médios por ciclo de produção:
+8 - Produção de fruto - a produtividade do povoamento deve em qualquer circunstância ser superior à produtividade que se considera como média para as suas regiões de proveniência. Dado o caráter periódico da produção de fruto, a avaliação deste parâmetro deve ser feita em anos intermédios do ciclo de produção. Para o efeito adotam-se os seguintes valores médios por ciclo de produção:
 
 Região I - 60 pinhas/árvore/ano;
 
@@ -34,12 +34,16 @@ Região II - 60 pinhas/árvore/ano;
 
 Região III - 60 pinhas/árvore/ano;
 
-Região IV - 300 pinhas/árvore/ano;
+Região IV - 150 pinhas/árvore/ano;
 
-Região V - 500 pinhas/árvore/ano;
+Região V - 250 pinhas/árvore/ano;
 
-Região VI - 60 pinhas/árvore/ano.
+Região VI - 60 pinhas/árvore/ano;
+
+Região VII - 60 pinhas/árvore/ano.
 
 9 - Regiões marginais e submarginais - boas condições relativamente ao estado sanitário, características da copa, vigor e boa produção de fruto para a região devem ser tidas como suficientes para a admissão de povoamentos.
 
 10 - Estado sanitário - os povoamentos devem apresentar de uma forma geral bom estado sanitário, traduzido pela ausência de sintomas de pragas e doenças.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 13/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2019-118051706), em vigor a partir de 2019-01-22

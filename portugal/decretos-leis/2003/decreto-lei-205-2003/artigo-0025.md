@@ -2,8 +2,10 @@
 
 1 - Só podem ser importados de países terceiros MFR sobre os quais a União Europeia, através do Conselho, tenha emitido decisão reconhecendo que os MFR produzidos nesses países oferecem garantias equivalentes em todos os aspectos às do material produzido na Comunidade.
 
-2 - Na ausência de decisão nos termos do número anterior, o Ministro da Agricultura, Desenvolvimento Rural e Pescas pode autorizar a importação de MFR de países terceiros das categorias referentes aos tipos de material de base e às espécies referidas na Decisão da Comissão n.º <a href="eurlex.asp?ano=2003&id=303D0122" title="Link para Decisão da Comunidade Europeia">2003/122/CE</a>, de 21 de Fevereiro.
+2 - Na ausência de decisão nos termos do número anterior, o membro do Governo responsável pela área das florestas pode autorizar a importação de MFR de países terceiros das categorias referentes aos tipos de material de base e às espécies referidas na Decisão de Execução (UE) n.º 2015/321, da Comissão, de 26 de fevereiro de 2015.
 
 3 - Os MFR importados ao abrigo do n.º 2 são sempre acompanhados de certificado principal ou de certificado oficial emitido no país de origem, bem como de todas as provas documentais que atestem a origem, natureza, identificação e demais características desses materiais, as quais são facultadas pelo fornecedor do país exportador e devem ser conservadas em poder do fornecedor importador durante cinco anos.
 
-4 - Todas as importações de MFR serão declaradas à DGF pelo fornecedor importador, no prazo de dois dias a contar da entrada do material em território nacional, em impresso de modelo a aprovar por aquele organismo.
+4 - Todas as importações de MFR são declaradas ao organismo oficial pelo fornecedor importador, no prazo de cinco dias a contar da entrada do material em território nacional, em modelo de formulário a aprovar por aquele organismo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2019-118051706), em vigor a partir de 2019-01-22

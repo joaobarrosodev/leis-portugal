@@ -52,7 +52,7 @@
 
 [Artigo 16.º — Requisitos de comercialização de MFR das espécies previstas no anexo I](artigo-0016.md)
 
-[Artigo 17.º — Requisitos de comercialização ao utilizador final de MFR de sobreiro, pinheiro-bravo, pinheiro-manso e eucalipto-glóbulo](artigo-0017.md)
+[Artigo 17.º — Requisitos específicos de comercialização de MFR, para o território nacional, de sobreiro, pinheiro-bravo, pinheiro-manso e eucalipto-glóbulo](artigo-0017.md)
 
 [Artigo 18.º — Requisitos de comercialização de MFR reproduzidos vegetativamente e híbridos artificiais](artigo-0018.md)
 
@@ -78,9 +78,9 @@
 
 ### Capítulo IV — Do licenciamento e da actividade de fornecedor
 
-[Artigo 27.º — Licenciamento de fornecedor](artigo-0027.md)
+[Artigo 27.º — Condições para o licenciamento de fornecedor](artigo-0027.md)
 
-[Artigo 28.º — Licenças](artigo-0028.md)
+[Artigo 28.º — Licenças de fornecedor](artigo-0028.md)
 
 [Artigo 29.º — Revogação da licença de fornecedor](artigo-0029.md)
 
@@ -112,6 +112,12 @@
 
 [Artigo 40.º — Deveres de informação e cooperação](artigo-0040.md)
 
+[Artigo 40.º-A — Sistema de informação](artigo-0040-a.md)
+
+[Artigo 40.º-B — Confidencialidade](artigo-0040-b.md)
+
+[Artigo 40.º-C — Produção e divulgação de informação integrada](artigo-0040-c.md)
+
 ### Capítulo VI — Taxas
 
 [Artigo 41.º — Taxas](artigo-0041.md)
@@ -124,9 +130,9 @@
 
 [Artigo 43.º — Sanções acessórias](artigo-0043.md)
 
-[Artigo 44.º — Procedimento contra-ordenacional](artigo-0044.md)
+[Artigo 44.º — Competências de fiscalização e contraordenacional](artigo-0044.md)
 
-[Artigo 45.º — Afectação das coimas](artigo-0045.md)
+[Artigo 45.º — Destino das coimas](artigo-0045.md)
 
 #### Secção II — Fiscalização
 
@@ -148,6 +154,14 @@
 
 [Artigo 53.º — Anexos](artigo-0053.md)
 
+[Artigo 54.º — Regulamentação](artigo-0054.md)
+
+[Artigo 55.º — Norma revogatória](artigo-0055.md)
+
+[Artigo 56.º — Entrada em vigor](artigo-0056.md)
+
+[Assinatura](assinatura.md)
+
 [Anexo I — Lista das espécies florestais e híbridos artificiais, a que se refere o artigo 2.º](anexo-i/anexo.md)
 
 [Anexo II — Exigências mínimas para a aprovação de materiais de base destinados à produção de materiais florestais de reprodução a certificar como «fonte identificada».](anexo-ii/anexo.md)
@@ -162,16 +176,32 @@
 
 ## Anexo VII
 
+[Parte A — Exigências a satisfazer pelos lotes de frutos e sementes das espécies constantes do anexo I](anexo-vii/parte-a.md)
+
+[Parte B — Exigências a satisfazer pelas partes de plantas das espécies e híbridos artificiais constantes do anexo I](anexo-vii/parte-b.md)
+
 [Parte C — Exigências relativas às normas de qualidade exterior para as Populus spp. propagadas por estacas caulinares ou estacas enraizadas](anexo-vii/parte-c.md)
 
 [Parte D — Exigências a satisfazer pelas plantas para arborização de espécies e híbridos artificiais constantes do anexo I](anexo-vii/parte-d.md)
 
+[Parte E — Exigências a satisfazer pelas plantas para arborização destinadas à comercialização ao utilizador final em regiões de clima mediterrânico](anexo-vii/parte-e.md)
+
 ## Anexo VIII
+
+[Parte A — Modelo de certificado principal de identidade de materiais florestais de reprodução derivados de bosquetes ou povoamentos (emitido nos termos da Directiva n.º 1999/105/CE)](anexo-viii/parte-a.md)
+
+[Parte B — Modelo de certificado principal de identidade de materiais florestais de reprodução derivados de pomares de semente ou progenitores familiares. (emitido nos termos da Directiva n.º 1999/105/CE)](anexo-viii/parte-b.md)
 
 [Parte C — Modelo de certificado principal de identidade de materiais florestais de reprodução derivados de clones ou misturas clonais (emitido nos termos da Directiva n.º 1999/105/CE)](anexo-viii/parte-c.md)
 
 ## Anexo IX
 
+[Parte A — Exigências mínimas para aprovação de materiais de base destinados à produção de materiais florestais de reprodução a certificar como «Seleccionados» de sobreiro (Quercus suber L.)](anexo-ix/parte-a.md)
+
+[Parte B — Exigências mínimas para aprovação de materiais de base destinados à produção de materiais florestais de reprodução a certificar como «Seleccionados» de pinheiro-bravo (Pinus pinaster Ait.)](anexo-ix/parte-b.md)
+
 [Parte C — Exigências mínimas para aprovação de materiais de base destinados à produção de materiais florestais de reprodução a certificar como «Seleccionados» de pinheiro-manso (Pinus pinea L.)](anexo-ix/parte-c.md)
 
 [Parte D — Exigências mínimas para aprovação de materiais de base destinados à produção de materiais florestais de reprodução a certificar como «Seleccionados» de eucalipto-glóbulo (Eucalytus globulus labill.)](anexo-ix/parte-d.md)
+
+[Anexo X — Condições técnicas a preencher pelos fornecedores de materiais florestais de reprodução para efeitos da aplicação do disposto no n.º 2 do artigo 35.º](anexo-x/anexo.md)

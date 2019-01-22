@@ -1,8 +1,10 @@
 ###### Artigo 7.º — Aprovação de material de base constituído por organismos geneticamente modificados
 
-1 - Os materiais de base que, nos termos do Decreto-Lei n.º 72/2003, de 10 de Abril, consistam em organismos geneticamente modificados (OGM) só podem ser aprovados quando, demonstradamente, sejam seguros para a saúde humana e para o ambiente.
+1 - Os materiais de base que consistem em organismos geneticamente modificados só podem ser aprovados se a sua libertação deliberada no ambiente estiver autorizada em conformidade com a Diretiva n.º 2001/18/CE, do Parlamento Europeu e do Conselho, de 12 de março de 2001, relativa à libertação deliberada no ambiente de OGM, ou em conformidade com o Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de setembro de 2003, relativo aos géneros alimentícios e alimentos para animais geneticamente modificados.
 
-2 - Os materiais de base que consistam em OGM só podem ser aprovados desde que se verifiquem os seguintes pressupostos:
+2 - No caso dos materiais de base cuja produção se destine a ser utilizado em géneros alimentícios abrangidos pelo artigo 3.º, ou em alimentos para animais abrangidos pelo artigo 15.º, ambos do Regulamento (CE) n.º 1829/2003, do Parlamento Europeu e do Conselho, de 22 de setembro de 2003, esse material deve ter sido aprovado em conformidade com o disposto no referido regulamento.
+
+3 - Os materiais de base que consistam em OGM só podem ser aprovados desde que se verifiquem os seguintes pressupostos:
 
 a) Serem sujeitos a avaliação dos riscos ambientais a efectuar em conformidade com os princípios estabelecidos na Directiva n.º <a href="eurlex.asp?ano=2001&id=301L0018" title="Link para Directiva da Comunidade Europeia">2001/18/CE</a>, do Parlamento Europeu e do Conselho, de 12 de Março;
 
@@ -10,4 +12,6 @@ b) Estarem em conformidade com as disposições da directiva referida na alínea
 
 c) Ser autorizada a sua libertação para colocação no mercado pela autoridade competente.
 
-3 - Ao registo e à utilização de materiais de base aprovados que consistam em OGM e se destinem à produção de MFR é directamente aplicável o disposto no presente diploma.
+4 - Ao registo e à utilização de materiais de base aprovados que consistam em OGM e se destinem à produção de MFR é directamente aplicável o disposto no presente diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2019-118051706), em vigor a partir de 2019-01-22

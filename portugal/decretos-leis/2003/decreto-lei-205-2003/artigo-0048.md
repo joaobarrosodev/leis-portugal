@@ -9,3 +9,5 @@ b) No caso de testes de avaliação genética, quando se refiram a espécies ou 
 2 - Os testes referidos no número anterior devem ter demonstrado que o MFR derivado dos materiais de base tem qualidade superior.
 
 3 - Até 31 de Dezembro de 2012 podem ainda ser aprovados materiais de base destinados à produção de MFR da categoria «Material testado», com base nos resultados provisórios da avaliação genética ou dos testes comparativos referidos no anexo V, contando que seja de presumir que, quando os testes correspondentes se hajam completado, os materiais de base satisfarão os pressupostos de aprovação estabelecidos nos artigos 5.º a 7.º
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 13/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2019-118051706), em vigor a partir de 2019-01-22

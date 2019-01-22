@@ -1,10 +1,10 @@
 ###### Artigo 10.º — Registo Nacional dos Materiais de Base
 
-1 - Os materiais de base aprovados nos termos deste diploma estão obrigatoriamente sujeitos a inscrição no RNMB.
+1 - Os materiais de base aprovados nos termos do presente diploma estão obrigatoriamente sujeitos à inscrição no RNMB.
 
-2 - Compete à DGF a organização, manutenção e actualização do RNMB das espécies e híbridos artificiais listados no anexo I.
+2 - Compete ao organismo oficial a aprovação e a inscrição do material de base, bem como a organização, manutenção e atualização do RNMB das espécies e híbridos artificiais listados no anexo I e ainda das espécies florestais não abrangidas pelo anexo I, sempre que aplicável.
 
-3 - Os pareceres para aprovação do material de base ou alterações relativas ao material de base já inscrito no RNMB são fornecidos pelas DRA à DGF.
+3 - Os materiais de base das espécies florestais não abrangidos pelo anexo I estão sujeitos a um registo simplificado a integrar no RNMB, cuja informação consta do número seguinte, com as devidas adaptações.
 
 4 - Estão sujeitas a registo todas as indicações relativas a cada unidade de aprovação, juntamente com a respectiva referência de registo e, designadamente:
 
@@ -14,19 +14,19 @@ b) A categoria;
 
 c) A área;
 
-d) A localização, com indicação da latitude e longitude ou da amplitude latitudinal e longitudinal, para as categorias «Material de fonte identificada» e «Material seleccionado» e com a posição geográfica exacta para as categorias «Material qualificado» e «Material testado»;
+d) A localização, com a indicação da coordenada geográfica para as categorias 'Material de fonte identificada', 'Material selecionado', 'Material qualificado' e para o 'Material testado';
 
 e) A altitude ou amplitude altitudinal;
 
-f) O nome ou denominação do detentor e demais elementos de identificação;
+f) Identificação do produtor ou do detentor do material de base, com menção do nome ou denominação social, a residência ou sede, o número de identificação fiscal e os contactos telefónico e de correio eletrónico;
 
-g) O objectivo;
+g) O objetivo a que se destina o material de base;
 
-h) A região de proveniência ou referência de registo;
+h) A região de proveniência ou a referência ao registo no RNMB;
 
-i) O tipo de material de base;
+i) O tipo de material de base: bosquete, povoamento, pomar de sementes, progenitores familiares, clone, mistura clonal;
 
-j) A origem;
+j) A origem: se o material de base é autóctone, não autóctone ou se a origem é desconhecida. Para os materiais de base não autóctones a origem deve, quando conhecida, ser sempre indicada;
 
 l) A indicação de «geneticamente modificado», quando aplicável;
 
@@ -34,4 +34,6 @@ m) Quaisquer alterações relevantes aos dados sujeitos a registo.
 
 5 - O registo tem validade ilimitada, salvo quando a aprovação do material de base for concedida por prazo determinado ou revogada nos termos do n.º 6 do artigo 5.º, casos em que é cancelado findo o respectivo termo ou, em caso de revogação, logo que a respectiva decisão administrativa se torne definitiva.
 
-6 - A DGF procede à publicitação da listagem actualizada dos dados relevantes relativos aos materiais de base inscritos no RNMB.
+6 - A lista dos registos de materiais de base aprovados é disponibilizada no sítio da Internet do organismo oficial de controlo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2019-118051706), em vigor a partir de 2019-01-22

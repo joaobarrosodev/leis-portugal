@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Unidades de sementes e partes de plantas
 
-1 - As unidades de sementes só podem ser comercializadas em embalagens seladas, salvo quando já semeadas em contentores.
+1 - As unidades de sementes só podem ser comercializadas em embalagens seladas.
 
 2 - É livre a escolha do dispositivo de selagem a utilizar, contando que a embalagem não seja facilmente deteriorável ou corrompível, nem possível a sua reutilização após abertura.
 
@@ -12,8 +12,10 @@ a) Nome do fornecedor responsável pela colheita e número da respectiva licenç
 
 b) Designação da espécie, através dos correspondentes nomes botânico e comum;
 
-c) Número de identificação do material de base no CNMB;
+c) Número de identificação do material de base no RNMB;
 
-d) Data de início e de conclusão da colheita ou da sementeira.
+d) Data de início e de conclusão da colheita.
 
-5 - No caso de partes de plantas, após a sua colheita, devem as mesmas ser acondicionadas e comercializadas devidamente seladas, nos termos do indicado no n.º 2, e terem aposta uma ou duas etiquetas (quando aplicável) contendo a informação indicada no n.º 4.
+5 - No caso de partes de plantas, após a colheita, as mesmas devem ser acondicionadas e comercializadas devidamente seladas, nos termos do n.º 2, e terem aposta uma ou duas etiquetas quando aplicável, contendo a informação referida no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 13/2019 - Diário da República n.º 14/2019, Série I de 2019-01-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2019-118051706), em vigor a partir de 2019-01-22
