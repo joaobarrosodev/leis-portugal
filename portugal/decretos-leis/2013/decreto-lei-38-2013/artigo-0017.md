@@ -2,21 +2,11 @@
 
 1 - A partir de 1 de janeiro de 2013, as licenças de emissão que não sejam atribuídas a título gratuito ficam sujeitas a venda em leilão.
 
-2 - As regras do funcionamento dos leilões de licenças de emissão referentes ao calendário, administração e outros aspetos são definidas através do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</a>, da Comissão, de 12 de novembro de 2010, e de legislação própria aplicável.
+2 - As regras do funcionamento dos leilões de licenças de emissão referentes ao calendário, administração e outros aspetos são definidas através do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia!�1031/2010</a>, da Comissão, de 12 de novembro de 2010, e de legislação própria aplicável.
 
 3 - As receitas geradas pelos leilões das licenças de emissão constituem receita do Fundo Ambiental e devem ser utilizadas na seguinte proporção:
 
-a) As receitas de leilão provenientes da venda no ano X de um número de licenças de emissão equivalente ao valor da média móvel de 80% das emissões verificadas nos quatro anos anteriores no conjunto de instalações identificadas no anexo IV ao presente diploma, do qual faz parte integrante, devem ser utilizadas para promover as energias renováveis através da compensação de parte do sobrecusto total da produção em regime especial a partir de fontes de energia renovável em cada ano, até ao limite de 100% desse sobrecusto, incluindo o sobrecusto da produção da cogeração renovável na sua fração renovável, sem prejuízo da aplicação das seguintes regras:
-
-i) Em 2013, o valor da média móvel relevante para efeitos do disposto na alínea a) corresponde à média de 80% das emissões verificadas no conjunto de instalações identificadas no anexo IV, entre 2008 e 2011;
-
-ii) O número de licenças de emissão resultante da aplicação da média móvel prevista na alínea a) tem como limite máximo o número correspondente a 80% do total de licenças colocadas a leilão por Portugal;
-
-iii) O diferencial do valor de receitas resultante da aplicação do limite referido na subalínea anterior e o valor que resultaria da aplicação da média móvel prevista na alínea a) sem esse limite deve ser compensado nos anos subsequentes em que o valor das receitas de leilão a utilizar na compensação de parte do sobrecusto total da produção em regime especial a partir de fontes de energia renovável seja inferior ao valor da venda em leilão de um montante de licenças de emissão equivalente ao valor da média móvel dos quatro anos anteriores da representatividade das emissões das instalações identificadas no anexo IV, no total das emissões nacionais no âmbito do CELE;
-
-iv) Em 2017 e 2021, o valor da média móvel referida na alínea a) deve ser objeto de um ajustamento em função das emissões reais verificadas no conjunto de instalações identificadas no anexo IV, entre 2013-2016 e 2017-2020, respetivamente, procedendo-se ao eventual acerto do valor das receitas até então utilizadas para os fins previstos na alínea a);
-
-v) O disposto nas subalíneas anteriores é objeto de regulamentação na portaria referida no n.º 5;
+a) 60 % das receitas de leilão de licenças de emissão devem ser utilizadas para promover as energias renováveis através da compensação de parte do sobrecusto total da produção em regime especial a partir de fontes de energia renovável em cada ano, até ao limite de 100 % desse sobrecusto, incluindo o sobrecusto da produção da cogeração renovável na sua fração renovável.
 
 b) As receitas não utilizadas para os fins previstos na alínea anterior são utilizadas, na totalidade, para os objetivos estabelecidos no artigo 3.º do Decreto-Lei n.º 42-A/2016, de 12 de agosto, sem prejuízo do disposto na alínea seguinte;
 
@@ -26,6 +16,10 @@ c) 6 % das receitas não utilizadas para os fins previstos na alínea a) são re
 
 5 - A operacionalização do regime previsto no presente artigo, nomeadamente no tocante à definição do plano anual de utilização das receitas e do modo de articulação do Fundo Ambiental com outros organismos na alocação e utilização dessas receitas, consta de portaria dos membros do Governo responsáveis pelas áreas das finanças, da economia e do ambiente.
 
-6 - Os montantes das receitas referidas nas alíneas a) e b) do n.º 3 que não sejam utilizados num determinado ano transitam para os anos seguintes, acrescendo aos montantes disponíveis para as utilizações referidas nessas alíneas, salvo no caso de decisão em contrário aprovada nos termos do número anterior.
+6 - No caso de se verificar uma diferença relevante, para efeitos da alínea a) do n.º 3, entre as receitas efetivas e as receitas estimadas no plano anual referido no número anterior, pode ser autorizada, em dezembro de cada ano, por despacho dos membros do Governo responsáveis pelas áreas das finanças e do ambiente, a transferência para o Sistema Elétrico Nacional do valor diferencial entre as referidas receitas.
+
+7 - Os montantes das receitas referidas nas alíneas a) e b) do n.º 3 que não sejam utilizados num determinado ano transitam para os anos seguintes, acrescendo aos montantes disponíveis para as utilizações referidas nessas alíneas, salvo no caso de decisão em contrário aprovada nos termos do n.º 5.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2019 - Diário da República n.º 13/2019, Série I de 2019-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457), em vigor a partir de 2019-01-23, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01
