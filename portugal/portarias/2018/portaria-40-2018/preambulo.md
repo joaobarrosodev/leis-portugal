@@ -13,3 +13,5 @@ Assim:
 Manda o Governo, pelo Secretário de Estado dos Assuntos Fiscais, nos termos do artigo 8.º do Decreto-Lei n.º 442-A/88, de 30 de novembro, o seguinte:
 
 > Nota: [Artigo 2.º, Portaria n.º 30-A/2019 - Diário da República n.º 16/2019, 1º Suplemento, Série I de 2019-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/30-a-2019-118320435) São revogadas as anteriores instruções de preenchimento da Declaração Mensal de Remunerações, aprovadas pela Portaria n.º 40/2018, de 31 de janeiro.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 30-A/2019 - Diário da República n.º 16/2019, 1º Suplemento, Série I de 2019-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/30-a-2019-118320435), em vigor a partir de 2019-01-24
