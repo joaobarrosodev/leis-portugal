@@ -104,20 +104,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0001)) Parecer emitido em 11 de Dezembro de 2007 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/4b7cb59f-4676-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0002)) JO L 157 de 10.6.1992, p. 10.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0003)) Ver parte A do anexo II.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0004)) JO L 169 de 10.7.2000, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0005)) JO L 106 de 17.4.2001, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0006)) JO L 268 de 18.10.2003, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0008)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/4a5a9d55-45b8-4927-abd9-89f47a678eb0.0015.02/DOC_1#src.E0009)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
+> ([^2^](http://publications.europa.eu/resource/cellar/4b7cb59f-4676-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
