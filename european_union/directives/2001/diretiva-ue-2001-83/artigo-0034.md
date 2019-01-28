@@ -17,3 +17,5 @@ Se a Comissão considerar que as observações escritas apresentadas por um Esta
 A Comissão toma as disposições necessárias à execução do presente número nos termos do n.º 2 do artigo 121.º
 
 3. A decisão referida no n.º 1 tem por destinatários todos os Estados-Membros e é comunicada para informação ao titular da autorização de introdução no mercado ou ao requerente. Os Estados-Membros envolvidos e o Estado-Membro de referência concedem ou revogam a autorização de introdução no mercado ou alteram os termos dessa autorização que possam ser necessários por forma a darem cumprimento ao disposto na decisão, no prazo de 30 dias após a sua notificação, e fazendo referência à decisão. Do facto devem informar a Comissão e a Agência.
+
+Caso o procedimento iniciado ao abrigo do artigo 31.º abranja medicamentos autorizados nos termos do Regulamento (CE) n.º 726/2004 ao abrigo do artigo 31.º, n.º 2, terceiro parágrafo, da presente diretiva, a Comissão adota, se for caso disso, uma decisão para alterar, suspender ou revogar a autorização de introdução no mercado ou para indeferir a renovação da autorização de introdução no mercado em causa.

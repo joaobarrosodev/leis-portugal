@@ -12,7 +12,7 @@ Para efeitos da presente directiva, entende-se por:
 
 4) «Medicamento imunológico»: Qualquer medicamento que consista em vacinas, toxinas, soros ou alergénios: a) Vacinas, toxinas ou soros, abrangendo: i) os agentes utilizados com vista a provocar uma imunidade activa tais como a vacina anticolérica, a BCG, a vacina antipoliomielítica, a vacina antivariólica, ii) os agentes utilizados com vista a diagnosticar o grau de imunidade, compreendendo nomeadamente a tuberculina, assim como a tuberculina PPD, as toxinas utilizadas para os testes de *Schick* e de *Dick*, a brucelina, iii) os agentes utilizados com vista a provocar uma imunidade passiva tais como a antitoxina diftérica, a globulina antivariólica, a globulina antilinfocitária; b) Produtos alergénios tal como qualquer medicamento destinado a identificar ou induzir uma alteração adquirida específica na resposta imunológica a um agente alergénio.
 
-4-A) *«Medicamento de terapia avançada»*: Produto definido no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^20^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0020)).
+4-A) *«Medicamento de terapia avançada»*: Produto definido no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^1^](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0001)).
 
 5) «Medicamento homeopático»: Qualquer medicamento obtido a partir de substâncias denominadas *stocks* homeopáticos, em conformidade com um processo de fabrico homeopático descrito na Farmacopeia Europeia ou, na falta de tal descrição, nas farmacopeias actualmente utilizadas de modo oficial nos Estados-Membros. Os medicamentos homeopáticos podem conter vários princípios.
 
@@ -60,7 +60,9 @@ Para efeitos da presente directiva, entende-se por:
 
 26) «Folheto informativo»: A literatura com informações destinadas ao utilizador, que acompanha o medicamento.
 
-27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^21^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0021)).
+26-A) «Alteração» ou «Alteração dos termos de uma autorização de introdução no mercado»: Uma alteração do conteúdo das informações e dos documentos referidos: a) No artigo 8.º, n.º 3, e nos artigos 9.º a 11.º da presente diretiva e no seu anexo I, no artigo 6.º, n.º 2, do Regulamento (CE) n.º 726/2004 e no artigo 7.º do Regulamento (CE) n.º 1394/2007; e b) Nos termos da decisão que concede a autorização de introdução no mercado de um medicamento para uso humano, incluindo o resumo das características do medicamento e todas as condições, obrigações ou restrições que afetem a autorização de introdução no mercado, ou alterações da rotulagem ou do folheto informativo relacionadas com as alterações do resumo das características do medicamento.
+
+27) «Agência»: A Agência Europeia de Medicamentos, criada pelo Regulamento (CE) n.º 726/2004 ([^2^](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0002)).
 
 28) «Risco associado ao uso do medicamento»: — Qualquer risco para a saúde dos doentes ou a saúde pública relacionado com a qualidade, a segurança e a eficácia do medicamento; — Qualquer risco de efeitos indesejados sobre o ambiente.
 

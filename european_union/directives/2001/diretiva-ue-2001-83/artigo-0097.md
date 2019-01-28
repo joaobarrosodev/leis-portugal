@@ -10,7 +10,7 @@
 
 — a proibir tal publicidade ou dar início aos procedimentos adequados para ordenar a proibição da publicidade enganosa quando ela não tenha ainda sido levada ao conhecimento do público, mas quando a sua publicação esteja eminente,
 
-2. mesmo na ausência de prova de ter havido uma perda ou prejuízo real ou de uma intenção ou negligência da parte do anunciante.
+mesmo na ausência de prova de ter havido uma perda ou prejuízo real ou de uma intenção ou negligência da parte do anunciante.
 
 3. Os Estados-Membros devem prever que as medidas referidas no n.º 2 possam ser tomadas no âmbito de um processo acelerado quer com efeito provisório, quer com efeito definitivo.
 

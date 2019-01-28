@@ -1,6 +1,6 @@
 ###### Artigo 85.º-C
 
-1. Sem prejuízo da legislação nacional que proíbe a oferta para venda à distância de medicamentos ao público através de serviços da sociedade da informação, os Estados-Membros asseguram que os medicamentos sejam oferecidos para venda à distância através de serviços da sociedade da informação, tal como definidos na Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^30^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0030)), nas seguintes condições:
+1. Sem prejuízo da legislação nacional que proíbe a oferta para venda à distância de medicamentos ao público através de serviços da sociedade da informação, os Estados-Membros asseguram que os medicamentos sejam oferecidos para venda à distância através de serviços da sociedade da informação, tal como definidos na Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^12^](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0012)), nas seguintes condições:
 
 a) A pessoa singular ou colectiva que oferece medicamentos para venda à distância é autorizada ou habilitada a dispensar medicamentos ao público, inclusivamente à distância, nos termos da legislação nacional do Estado-Membro em que essa pessoa se encontra estabelecida;
 
@@ -16,7 +16,7 @@ iv) se aplicável, a classificação, nos termos do título VI, dos medicamentos
 
 c) Os medicamentos cumpram a legislação nacional do Estado-Membro de destino, nos termos do n.º 1 do artigo 6.º;
 
-d) Sem prejuízo das obrigações de informação previstas na Directiva 2000/31/CE do Parlamento Europeu e do Conselho, de 8 de Junho de 2000, relativa a certos aspectos legais dos serviços da sociedade de informação, em especial do comércio electrónico, no mercado interno (Directiva sobre o comércio electrónico) ([^31^](http://publications.europa.eu/resource/cellar/9d00f2d1-2698-4471-9d6d-2e7588b94d63.0018.03/DOC_1#E0031)), o sítio na Internet que oferece medicamentos para venda deve conter, pelo menos:
+d) Sem prejuízo das obrigações de informação previstas na Directiva 2000/31/CE do Parlamento Europeu e do Conselho, de 8 de Junho de 2000, relativa a certos aspectos legais dos serviços da sociedade de informação, em especial do comércio electrónico, no mercado interno (Directiva sobre o comércio electrónico) ([^13^](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0013)), o sítio na Internet que oferece medicamentos para venda deve conter, pelo menos:
 
 i) os dados de contacto da autoridade competente ou da autoridade notificada por força da alínea b),
 

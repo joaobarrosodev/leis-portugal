@@ -1,6 +1,6 @@
 ###### Artigo 107.ºJ
 
-1. Na sequência da recepção das informações referidas no n.º 1 do artigo 107.º-I, a Agência publica um aviso anunciando o início do procedimento no portal europeu sobre medicamentos criado na Web. Paralelamente os Estados-Membros podem anunciar publicamente o início do procedimento nos seus portais nacionais sobre medicamentos.
+1. Na sequência da recepção das informações referidas [**►M12**](http://publications.europa.eu/resource/celex/32012L0026) nos n.^os^ 1 e 1-A do artigo 107.º -I**◄**, a Agência publica um aviso anunciando o início do procedimento no portal europeu sobre medicamentos criado na Web. Paralelamente os Estados-Membros podem anunciar publicamente o início do procedimento nos seus portais nacionais sobre medicamentos.
 
 O aviso especifica o assunto submetido à Agência nos termos do artigo 107.º-I e os medicamentos, e, se necessário, as substâncias activas em causa. Além disso, deve conter informações sobre o direito dos titulares da autorização de introdução no mercado, dos profissionais de saúde e do público em matéria de comunicação à Agência de informação relevante para o procedimento, indicando o modo de apresentação dessa informação.
 
