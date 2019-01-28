@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-12-27 | Regulamento (CE) n. o 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006 |
 | 2007-01-26 | REGULAMENTO (CE) N.O 1902/2006 |
+| 2019-01-28 | REGULAMENTO (EU) 2019/5 |

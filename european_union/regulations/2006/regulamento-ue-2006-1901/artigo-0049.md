@@ -6,6 +6,6 @@ Os Estados-Membros devem informar a Comissão das disposições em causa até 26
 
 2. Os Estados-Membros informam imediatamente a Comissão de qualquer litígio por infracção ao presente regulamento.
 
-3. A pedido da Agência, a Comissão pode aplicar sanções pecuniárias em caso de inobservância do disposto no presente regulamento ou das medidas de execução aprovadas por força deste, no que diz respeito aos medicamentos autorizados nos termos do procedimento previsto no Regulamento (CE) n.º 726/2004. As medidas que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, relativas aos montantes máximos e às condições e regras de cobrança dessas sanções, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 51.º.
+3. A Comissão pode, no que diz respeito aos medicamentos autorizados nos termos do Regulamento (CE) n.º 726/2004, aplicar, nos termos do procedimento previsto no artigo 84.º-A daquele regulamento, sanções pecuniárias, na forma de coimas ou de sanções pecuniárias compulsórias, por incumprimento das obrigações estabelecidas no presente regulamento constantes do anexo II do Regulamento (CE) n.º 726/2004.
 
 4. A Comissão torna públicos os nomes de quem infrinja as disposições do presente regulamento ou das suas normas de execução, bem como o montante e o motivo da aplicação das coimas aplicadas.

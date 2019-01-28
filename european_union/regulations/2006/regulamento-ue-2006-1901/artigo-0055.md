@@ -24,7 +24,7 @@ h) Um Conselho de Administração, que exerce as responsabilidades estabelecidas
 
 2) Ao n.º 1 do artigo 57.º é aditada a seguinte alínea:
 
-«t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^13^](http://publications.europa.eu/resource/cellar/f02fd0de-82a9-42d8-9cd1-723176bb5ce0.0018.03/DOC_1#E0013)).
+«t) Tomar as decisões referidas no n.º 1 do artigo 7.º do Regulamento (CE) n.º 1901/2006 do Parlamento Europeu e do Conselho, de 12 de Dezembro de 2006, relativo a medicamentos para uso pediátrico ([^*4^](http://publications.europa.eu/resource/cellar/48d24bd5-4c10-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0005)).
 
 3) É inserido o seguinte artigo:
 
