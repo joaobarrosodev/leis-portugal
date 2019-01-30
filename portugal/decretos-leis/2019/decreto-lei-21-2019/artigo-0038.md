@@ -1,0 +1,9 @@
+###### Artigo 38.º — Alojamento
+
+1 - A gestão e o funcionamento das modalidades de colocação junto de famílias de acolhimento e alojamento facultado por entidades privadas, mediante estabelecimento de acordos de cooperação, são da competência das câmaras municipais da área do agrupamento de escolas ou escolas não agrupadas em que os beneficiários se encontram matriculados.
+
+2 - Os acordos de cooperação referidos no número anterior estabelecem os direitos e obrigações das partes, bem como os termos do financiamento, definindo quais os instrumentos financeiros utilizáveis.
+
+3 - Os critérios de concessão destas modalidades de apoio ao alojamento são definidos pelo diploma referido no artigo 34.º
+
+> Nota: [Declaração de Retificação n.º 11/2024 - Diário da República n.º 34/2024, Série I de 2024-02-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2024-852857951) As alterações ao presente artigo, introduzidas pelo Decreto-Lei n.º 125/2023, de 26 de dezembro, produzem efeitos a 01-01-2023.
