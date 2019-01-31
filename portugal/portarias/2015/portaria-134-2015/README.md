@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-04-19 | Portaria n.º 105-A/2018 |
 | 2018-08-29 | Declaração de Retificação n.º 30/2018 e mais 1 ato |
 | 2018-11-27 | Portaria n.º 303/2018 |
+| 2019-01-31 | Declaração de Retificação n.º 9/2019 e mais 1 ato |
