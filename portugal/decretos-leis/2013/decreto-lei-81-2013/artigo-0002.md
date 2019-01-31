@@ -34,7 +34,7 @@ l) «Efluentes pecuários» o estrume e chorume;
 
 m) «Encabeçamento» a relação entre o conjunto de animais das diferentes espécies existentes numa exploração, expressa em cabeças normais, em face da superfície agrícola da exploração utilizada no pastoreio ou na alimentação do efetivo pecuário, expressa por hectare (ha);
 
-n) «Entidade coordenadora» a direção regional de agricultura e pescas territorialmente competente, a quem compete a coordenação do processo de controlo prévio da instalação, da alteração e do desenvolvimento das atividades pecuárias, nos termos previstos no presente decreto-lei;
+n) «Entidade coordenadora» a direção regional de agricultura e pescas territorialmente competente, a quem compete a coordenação do processo de controlo prévio da instalação, da alteração e do desenvolvimento das atividades pecuárias e a câmara municipal em relação às explorações classe 3, nos termos previstos no presente decreto-lei;
 
 o) «Entreposto pecuário» a instalação onde animais são agrupados, com o objetivo de constituição de lotes para abate ou para exploração em vida, sendo detidos por um comerciante;
 
@@ -73,5 +73,7 @@ ee) «Sistema de gestão de segurança e saúde do trabalho» o sistema que poss
 ff) «Titular» a pessoa singular ou coletiva habilitada ao exercício de uma atividade pecuária, ou atividade complementar às atividades pecuárias, por um título bastante;
 
 gg) «Título de exploração» o documento que habilita ao exercício de atividade pecuária uma exploração, entreposto, centro de agrupamento ou uma unidade autónoma de gestão de efluentes pecuários, sujeita ao regime de declaração prévia ou de registo, previstos no NREAP.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 85/2015 - Diário da República n.º 98/2015, Série I de 2015-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-2015-67250270), em vigor a partir de 2015-05-22

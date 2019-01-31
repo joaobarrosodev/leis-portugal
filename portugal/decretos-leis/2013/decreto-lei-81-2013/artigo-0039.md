@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Controlo e fiscalização
 
-1 - Sem prejuízo das competências atribuídas por lei a outras entidades no âmbito da fiscalização, em especial as atribuídas à Autoridade de Segurança Alimentar e Económica (ASAE), o controlo do cumprimento das normas do NREAP compete em especial às DRAP.
+1 - Sem prejuízo das competências de fiscalização atribuídas por lei a outras entidades, em especial as atribuídas à Autoridade de Segurança Alimentar e Económica (ASAE), o controlo do cumprimento das normas do NREAP compete em especial às DRAP, exceto no que respeita à classe 3, em que tal competência pertence aos órgãos do município em cujo território a exploração se situe.
 
 2 - Qualquer das entidades públicas com competências previstas no artigo 9.º deve informar as restantes da intenção de proceder a uma ação de controlo com vista à realização de ação conjunta.
 
@@ -11,3 +11,5 @@
 5 - Quando qualquer das entidades competentes detetar o incumprimento das normas constantes no presente decreto-lei e portarias complementares, que sejam da sua competência, deve notificar o produtor e informar a respetiva entidade coordenadora, estabelecendo um prazo para a correção das irregularidades verificadas.
 
 6 - Caso as situações referidas no número anterior não sejam regularizadas no prazo estabelecido, a entidade competente deve notificar a entidade coordenadora para determinar a suspensão da atividade, no todo ou em parte, que foi considerada em incumprimento.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
