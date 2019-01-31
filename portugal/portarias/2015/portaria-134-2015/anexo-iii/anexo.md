@@ -4,6 +4,8 @@
 
 «Restabelecimento da floresta afetada por agentes bióticos e abióticos ou por acontecimentos catastróficos»
 
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 42-B/2019 - Diário da República n.º 21/2019, 1º Suplemento, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/42-b-2019-118894327), em vigor a partir de 2019-01-31
+
 > Retificado pelo/a [Declaração de Retificação n.º 30/2018 - Diário da República n.º 172/2018, Série I de 2018-09-06](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-2018-116341228), em vigor a partir de 2018-08-29
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 237-B/2018 - Diário da República n.º 165/2018, 1º Suplemento, Série I de 2018-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/237-b-2018-116236989), em vigor a partir de 2018-08-29
