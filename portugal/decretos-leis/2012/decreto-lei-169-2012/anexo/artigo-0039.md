@@ -10,9 +10,9 @@ c) «Alteração substancial» que implique um aumento do risco do estabelecimen
 
 d) Alteração, que careça por si mesma, de alvará para operação de gestão de resíduos perigosos;
 
-e) Alteração que implique a atribuição do número de controlo veterinário ou número de identificação individual, consoante se trate de operador no setor dos géneros alimentícios ou subprodutos de origem animal ou do setor dos alimentos para animais, respetivamente, de acordo com a legislação aplicável.
+e) [Revogada.]
 
-2 - (Revogado).
+2 - (Revogado.)
 
 3 - Fica sujeita a procedimento sem vistoria prévia, a alteração de estabelecimento industrial:
 
@@ -33,6 +33,8 @@ f) De qualquer tipo, que implique a alteração do título de emissões para o a
 5 - O âmbito dos procedimentos de alteração de estabelecimento referidos nos números anteriores e das respetivas avaliações técnicas limita-se aos elementos e partes da instalação industrial que possam ser afetados pela alteração, exceto se o requerente pedir a antecipação do reexame global das condições de exploração, sendo os respetivos elementos instrutórios definidos na portaria referida no n.º 1 do artigo 21.º
 
 6 - O procedimento de alteração do estabelecimento industrial implica a atualização do título digital correspondente.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 37.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
 

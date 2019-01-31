@@ -94,9 +94,11 @@
 
 [Artigo 19.º — Projeto de instalação, fornecimento e produção de energia](anexo/artigo-0019.md)
 
-[Artigo 19.º-A — Articulação com regimes ambientais](anexo/artigo-0019-a.md)
+[Artigo 19.º-A — Articulação com os regimes ambientais](anexo/artigo-0019-a.md)
 
 [Artigo 19.º-B — Venda ao público em estabelecimentos industriais](anexo/artigo-0019-b.md)
+
+[Artigo 19.º-C — Articulação com o regime da segurança dos alimentos](anexo/artigo-0019-c.md)
 
 #### Secção II — Procedimento de instalação e exploração com realização de vistoria prévia
 

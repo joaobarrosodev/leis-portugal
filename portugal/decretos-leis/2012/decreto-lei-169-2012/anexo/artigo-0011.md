@@ -12,15 +12,15 @@ c) Regime jurídico de prevenção de acidentes graves que envolvam substâncias
 
 d) Realização de operação de gestão de resíduos que careça de vistoria prévia ao início da exploração, à luz do regime de prevenção, produção e gestão de resíduos;
 
-e) Exploração de atividade agroalimentar que utilize matéria-prima de origem animal não transformada, de atividade que envolva a manipulação de subprodutos de origem animal ou de atividade de fabrico de alimentos para animais que careça de atribuição de número de controlo veterinário ou de número de identificação individual, nos termos da legislação aplicável.
+e) [Revogada.]
 
 3 - São incluídos no tipo 2 os estabelecimentos industriais não incluídos no tipo 1, desde que abrangidos por pelo menos um dos seguintes regimes jurídicos ou circunstâncias:
 
-a) [Revogada];
+a) [Revogada.]
 
-b) [Revogada];
+b) [Revogada.]
 
-c) [Revogada];
+c) [Revogada.]
 
 d) Regime do comércio europeu de licenças de emissão de gases com efeitos de estufa (CELE);
 
@@ -31,5 +31,7 @@ e) Necessidade de obtenção de alvará para realização de operação de gest�
 5 - Sempre que num estabelecimento industrial se verifiquem circunstâncias a que correspondam tipos diferentes, o estabelecimento é incluído no tipo mais exigente.
 
 6 - A alteração superveniente de alguma das circunstâncias previstas no n.º 3, que determine a inclusão do estabelecimento industrial como tipo 2 só determina um novo processo de licenciamento quando as mesmas perdurarem por um período superior a seis meses.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 73/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/73-2015-67185041), em vigor a partir de 2015-06-01
