@@ -2,7 +2,7 @@
 
 1 - A participação de cães e gatos em concursos e exposições está sujeita às normas sanitárias emitidas pela DGV.
 
-2 - A realização de concursos e exposições carece de autorização da DRA da área da realização da mesma, após parecer da respectiva câmara municipal.
+2 - A realização de concursos e exposições carece de autorização da DRA da área da realização da mesma, após parecer da respectiva 2 - A realização de concursos e exposições é autorizada pela câmara municipal da área de onde aqueles se realizem.
 
 3 - A autorização prévia a que se refere o número anterior deve ser solicitada pela organização da exposição com a antecedência mínima de 15 dias na câmara municipal da área da realização da exposição, mediante requerimento dirigido ao director regional de agricultura respectivo para efeitos do disposto no número anterior, acompanhado dos seguintes documentos:
 
@@ -41,3 +41,5 @@ c) Examinar a documentação sanitária dos animais;
 d) Prestar a assistência médico-veterinária que se revelar necessária durante o evento;
 
 e) Proceder às observações que entenderem necessárias para a defesa sanitária da exposição ou concurso.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
