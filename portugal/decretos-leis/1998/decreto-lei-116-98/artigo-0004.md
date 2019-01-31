@@ -1,9 +1,11 @@
 ###### Artigo 4.º
 
-1 - Os médicos veterinários municipais dependem, hierárquica e disciplinarmente, do presidente da câmara da respectiva área da sua intervenção.
+1 - Os médicos veterinários municipais dependem, funcional, hierárquica e disciplinarmente, do presidente da câmara municipal ou do vereador, dirigente ou trabalhador com competências delegadas.
 
-2 - As relações funcionais dos médicos veterinários com o MADRP são asseguradas através das direcções regionais de agricultura e da articulação destas com a DGV e a DGFCQA, consoante a natureza das respectivas atribuições.
+2 - (Revogada).
 
-3 - Entre os médicos veterinários municipais e os serviços mencionados no número anterior será estabelecido um programa de contactos regulares, sem prejuízo da possibilidade de convocação extraordinária por motivo urgente.
+3 - (Revogada).
 
-4 - Em caso de concorrência de obrigações, prevalece o serviço municipal.
+4 - O relacionamento do Estado com os municípios nos termos do n.º 1 depende de prévia autorização do presidente da câmara municipal ou do vereador, dirigente ou trabalhador com competências delegadas, que se considera tacitamente deferida no prazo de 10 dias e está sujeito ao pagamento de taxas a fixar pelos municípios nos termos da Lei n.º 53-E/2006, de 29 de dezembro, na sua redação atual, que aprova o regime geral das taxas das autarquias locais.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31, produz efeitos a partir de 2019-01-01
