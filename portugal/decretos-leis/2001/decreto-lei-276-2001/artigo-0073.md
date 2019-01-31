@@ -1,10 +1,10 @@
 ###### Artigo 73.º — Taxas
 
-1 - Pelos atos e serviços relativos a procedimentos previstos no presente diploma são devidas taxas, a fixar por portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da agricultura.
+1 - Pelos atos e serviços relativos a procedimentos previstos no presente diploma são devidas taxas a fixar pelo órgão deliberativo do município.
 
-2 - As taxas a que se refere o número anterior constituem receitas próprias da DGAV.
+2 - As taxas a que se referem o número anterior constituem receitas próprias do município.
 
-3 - (Revogado).
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 260/2012 - Diário da República n.º 240/2012, Série I de 2012-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/260-2012-190815), em vigor a partir de 2012-12-17
 
