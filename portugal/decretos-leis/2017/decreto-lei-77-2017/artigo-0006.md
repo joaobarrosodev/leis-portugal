@@ -36,4 +36,6 @@ h) A constituição da sociedade não pode ser anulada com fundamento em falta d
 
 4 - A alteração referida no número anterior inicia a produção dos seus efeitos no primeiro dia do período de tributação que se inicie após a data do registo das alterações ao contrato de sociedade referidas no número anterior junto da Conservatória do Registo Comercial.
 
-5 - O n.º 1 do artigo 8.º não se aplica às reservas e resultados transitados da sociedade convertida em SIMFE existentes à data de registo das alterações ao contrato de sociedade junto da Conservatória do Registo Comercial.
+5 - O n.º 1 do artigo 10.º não se aplica às reservas e resultados transitados da sociedade convertida em SIMFE existentes à data de registo das alterações ao contrato de sociedade junto da Conservatória do Registo Comercial.
+
+> Retificado pelo/a [Declaração de Retificação n.º 22/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-2017-108052023), em vigor a partir de 2017-07-01

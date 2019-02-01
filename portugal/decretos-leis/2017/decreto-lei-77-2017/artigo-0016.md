@@ -28,7 +28,7 @@ Artigo 17.º
 
 1 - [...].
 
-2 - A nota informativa de papel comercial não admitido à negociação em mercado regulamentado deve incluir, além da informação relativa à emissão ou ao programa de emissão e sobre a situação jurídica e financeira do emitente anterior à emissão do instrumento de mercado monetário, um parecer elaborado por intermediário financeiro, pelo patrocinador da emissão ou por revisor oficial de contas, em qualquer caso, desde que não sujeito a instruções do emitente, tendo por objeto a verificação das informações ali contidas, nos termos da alínea c) do n.º 6 do artigo 172.º do Regime Geral dos Organismos de Investimento Coletivo.
+2 - A nota informativa de papel comercial não admitido à negociação em mercado regulamentado deve incluir, além da informação relativa à emissão ou ao programa de emissão e sobre a situação jurídica e financeira do emitente anterior à emissão do instrumento de mercado monetário, um parecer elaborado por intermediário financeiro, pelo patrocinador da emissão ou por revisor oficial de contas, em qualquer caso, desde que não sujeito a instruções do emitente, tendo por objeto a verificação das informações ali contidas, quando o papel comercial se destine a ser adquirido por entidades sujeitas ao disposto na alínea c) do n.º 6 do artigo 172.º do Regime Geral dos Organismos de Investimento Coletivo.
 
 3 - [...].
 
@@ -43,3 +43,5 @@ Artigo 17.º
 8 - [...].
 
 9 - [...].»
+
+> Retificado pelo/a [Declaração de Retificação n.º 22/2017 - Diário da República n.º 164/2017, Série I de 2017-08-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/22-2017-108052023), em vigor a partir de 2017-07-01

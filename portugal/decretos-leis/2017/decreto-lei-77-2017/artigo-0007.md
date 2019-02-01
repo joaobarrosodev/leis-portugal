@@ -60,6 +60,8 @@ b) Cancelar o registo.
 
 10 - Constitui causa de caducidade de registo a extinção da SIMFE.
 
-11 - As alterações aos elementos que integram o pedido de registo devem ser comunicadas à CMVM no prazo de 15 dias, devendo as alterações ou reconduções dos membros dos órgãos de administração e de fiscalização e as alterações relativas aos titulares de participações qualificadas ser instruídas com os elementos constantes das alíneas f), g), j) e k) do n.º 3.
+11 - As alterações aos elementos que integram o pedido de registo devem ser comunicadas à CMVM no prazo de 15 dias, devendo as alterações ou reconduções dos membros dos órgãos de administração e de fiscalização ser instruídas com os elementos constantes das alíneas g), j) e k) do n.º 3.
 
 12 - Para efeitos da instrução do requerimento de registo, assim como das comunicações supervenientes, não é exigível a apresentação de documentos que estejam atualizados junto da CMVM ou que esta possa obter em publicações oficiais.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
