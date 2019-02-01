@@ -890,6 +890,8 @@
 
 [Artigo 294.º — Caducidade do contrato de trabalho em funções públicas a termo incerto](anexo/artigo-0294.md)
 
+[Artigo 294.º-A — Exercício de funções públicas por trabalhador reformado ou aposentado por idade de 70 anos](anexo/artigo-0294-a.md)
+
 ##### Subsecção II — Extinção por acordo
 
 [Artigo 295.º — Acordo de cessação do vínculo de emprego público](anexo/artigo-0295.md)
