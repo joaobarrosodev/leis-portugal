@@ -18,4 +18,8 @@ e) Local onde o produto será guardado e respectivas condições de segurança e
 
 4 - No caso do cultivo de cânhamo para fins industriais, das variedades de Cannabis sativa L, incluídas no anexo B do Regulamento (CEE) n.º 1164/89, da Comissão, de 28 de Abril, na redacção que lhe foi dada pelo Regulamento (CEE) n.º 2814/98, da Comissão, de 22 de Dezembro, as funções de controlo serão efectuadas pelo Instituto Nacional de Intervenção e Garantia Agrícola conjuntamente com a Polícia Judiciária, em termos a definir por despacho conjunto dos Ministros da Justiça e da Agricultura, do Desenvolvimento Rural e das Pescas.
 
+5 - O titular da autorização para o cultivo deve manter registos atualizados de todas as entradas e saídas das espécies vegetais incluídas nas tabelas i e ii, que garantam a rastreabilidade do produto resultante da atividade e o cumprimento do disposto nos artigos 31.º e seguintes.
+
+> Alterado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 8/2019 - Diário da República n.º 10/2019, Série I de 2019-01-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/8-2019-117821810), em vigor a partir de 2019-02-01
+
 > Alterado pelo/a [Decreto Regulamentar n.º 23/99 - Diário da República n.º 247/1999, Série I-B de 1999-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/23-1999-667750), em vigor a partir de 1999-10-27

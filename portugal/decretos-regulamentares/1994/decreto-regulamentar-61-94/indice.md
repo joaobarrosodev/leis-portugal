@@ -20,6 +20,8 @@
 
 [Artigo 6.º — Pedidos de autorização ou de manutenção de autorização](artigo-0006.md)
 
+[Artigo 6.º-A — Requisitos](artigo-0006-a.md)
+
 [Artigo 7.º — Requisitos subjectivos](artigo-0007.md)
 
 [Artigo 8.º — Despachos de autorização, manutenção ou indeferimento](artigo-0008.md)
@@ -91,6 +93,8 @@
 [Artigo 35.º — Participação de subtracções ou extravios](artigo-0035.md)
 
 [Artigo 36.º — Medidas técnicas de protecção](artigo-0036.md)
+
+[Artigo 36.º-A — Medidas de segurança](artigo-0036-a.md)
 
 #### Secção VII — Publicidade, embalagens e rótulos
 

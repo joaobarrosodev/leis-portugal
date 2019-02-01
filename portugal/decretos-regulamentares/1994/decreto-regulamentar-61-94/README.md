@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-10-27 | Decreto Regulamentar n.º 23/99 |
 | 2004-05-05 | Decreto Regulamentar n.º 19/2004 |
 | 2009-11-11 | Decreto Regulamentar n.º 28/2009 |
+| 2019-02-01 | Decreto-Lei n.º 8/2019 |
