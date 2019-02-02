@@ -51,3 +51,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-01-01 | Declaração de Retificação n.º 6/2018 e mais 1 ato |
 | 2018-08-13 | Lei n.º 39/2018 |
 | 2019-01-01 | Lei n.º 71/2018 |
+| 2019-02-02 | Lei n.º 9/2019 |
