@@ -77,3 +77,5 @@
 [Artigo 33.º — Norma transitória material](artigo-0033.md)
 
 [Artigo 34.º — Revogação](artigo-0034.md)
+
+[Assinatura](assinatura.md)
