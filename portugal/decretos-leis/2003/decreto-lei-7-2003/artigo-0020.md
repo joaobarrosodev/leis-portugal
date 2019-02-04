@@ -7,3 +7,5 @@
 3 - O Ministério da Educação e as câmaras municipais reavaliam obrigatoriamente de cinco em cinco anos a necessidade de revisão da carta educativa.
 
 4 - À revisão da carta educativa são aplicáveis os procedimentos previstos para a respectiva aprovação.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

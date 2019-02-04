@@ -9,3 +9,5 @@
 4 - A carta educativa deve incidir, igualmente, sobre a concretização da acção social escolar no município, nos termos das modalidades estabelecidas na lei e de acordo com as competências dos municípios, do Ministério da Educação e demais entidades.
 
 5 - A carta educativa deve prever os termos da contratualização entre os municípios e o Ministério da Educação, ou outras entidades, relativamente à prossecução pelo município de competências na área das actividades complementares de acção educativa e do desenvolvimento do desporto escolar, de acordo com tipologias contratuais e custos padronizados, a fixar em protocolo a celebrar entre o Ministério da Educação e a Associação Nacional dos Municípios Portugueses.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

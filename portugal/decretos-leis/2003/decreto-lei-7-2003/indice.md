@@ -4,11 +4,15 @@
 
 ### Capítulo I — Âmbito
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Designações](artigo-0002.md)
 
 ### Capítulo II — Conselho municipal de educação
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 [Artigo 3.º — Objectivo](artigo-0003.md)
 
@@ -26,6 +30,8 @@
 
 ### Capítulo III — Carta educativa
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 10.º — Conceito](artigo-0010.md)
 
 [Artigo 11.º — Objectivos](artigo-0011.md)
@@ -38,6 +44,8 @@
 
 ### Capítulo IV — Ordenamento da rede educativa
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 15.º — Princípios gerais](artigo-0015.md)
 
 [Artigo 16.º — Objectivos](artigo-0016.md)
@@ -45,6 +53,8 @@
 [Artigo 17.º — Parâmetros técnicos](artigo-0017.md)
 
 ### Capítulo V — Elaboração da carta educativa
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 [Artigo 18.º — Conteúdo](artigo-0018.md)
 
@@ -56,9 +66,13 @@
 
 ### Capítulo VI — Construção, apetrechamento e manutenção de estabelecimentos de educação e ensino
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 22.º — Competências](artigo-0022.md)
 
 ### Capítulo VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 [Artigo 23.º — Conselhos municipais de educação](artigo-0023.md)
 

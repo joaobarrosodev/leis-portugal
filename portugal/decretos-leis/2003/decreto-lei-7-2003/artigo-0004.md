@@ -24,4 +24,6 @@ i) Participação no processo de elaboração e de atualização do Plano Estrat
 
 3 - Para o exercício das competências do conselho municipal de educação devem os seus membros disponibilizar a informação de que disponham relativa aos assuntos a tratar, cabendo, ainda, ao representante do Ministério da Educação apresentar, em cada reunião, um relatório sintético sobre o funcionamento do sistema educativo, designadamente sobre os aspectos referidos no número anterior.
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 72/2015 - Diário da República n.º 90/2015, Série I de 2015-05-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/72-2015-67185040), em vigor a partir de 2015-05-12

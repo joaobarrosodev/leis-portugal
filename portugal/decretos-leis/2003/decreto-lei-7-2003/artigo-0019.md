@@ -11,3 +11,5 @@
 5 - Na elaboração da carta educativa as câmaras municipais e o Ministério da Educação devem articular estreitamente as suas intervenções, de forma a garantir os princípios, objectivos e parâmetros técnicos estatuídos no presente diploma quanto ao ordenamento da rede educativa, bem como a eficácia dos programas e projectos supramunicipais ou de interesse supramunicipal.
 
 6 - As cartas educativas são custeadas, em partes iguais, pelas câmaras municipais e pelo Ministério da Educação, que definem previamente os respectivos custos e metodologia de elaboração.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

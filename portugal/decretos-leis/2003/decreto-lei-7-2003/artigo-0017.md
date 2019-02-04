@@ -13,3 +13,5 @@ d) Dimensão padrão dos estabelecimentos de educação pré-escolar e de ensino
 e) Dimensão padrão e características dos quadros de pessoal, docente e não docente, de cada estabelecimento de educação pré-escolar e de ensino ou agrupamento de escolas, tendo em atenção a especificidade das ofertas educativas.
 
 2 - A fixação dos parâmetros técnicos do ordenamento da rede educativa é da competência do Ministério da Educação.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
