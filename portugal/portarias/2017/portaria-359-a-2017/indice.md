@@ -26,6 +26,8 @@
 
 [Artigo 12.º](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regulamento do Fundo para o Serviço Público de Transportes
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)
