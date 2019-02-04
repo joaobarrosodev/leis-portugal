@@ -21,3 +21,5 @@ f) As consequências resultantes do incumprimento de qualquer das partes contrat
 4 - Nos casos em que o município não realize despesa elegível de montante pelo menos igual às transferências financeiras consignadas a um fim específico, efectuadas nos termos do presente decreto-lei, no ano subsequente é deduzida à verba a que teria direito ao abrigo do fundo social municipal a diferença entre a receita de este e a despesa correspondente.
 
 5 - Nos casos em que o município não assegure o exercício das atribuições transferidas nos termos do presente decreto-lei, pode o Ministério da Educação assegurar, a título supletivo, as referidas competências.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

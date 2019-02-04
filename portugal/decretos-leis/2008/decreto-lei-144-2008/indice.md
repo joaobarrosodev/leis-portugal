@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Princípio geral](artigo-0003.md)
 
 ### Capítulo II — Transferência de competências
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 [Artigo 4.º — Pessoal não docente](artigo-0004.md)
 
@@ -30,6 +34,8 @@
 
 ### Capítulo III — Execução
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 12.º — Contratos de execução](artigo-0012.md)
 
 [Artigo 13.º — Escolas básicas e secundárias](artigo-0013.md)
@@ -37,6 +43,8 @@
 [Artigo 14.º — Residências para estudantes](artigo-0014.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 [Artigo 15.º — Âmbito de aplicação](artigo-0015.md)
 

@@ -15,3 +15,5 @@ d) Poder disciplinar.
 3 - Em matéria de avaliação do desempenho do pessoal não docente, cabem igualmente à câmara municipal as competências de homologação e de decisão de recursos.
 
 4 - As competências referidas nos números anteriores podem ser objecto de delegação nos órgãos de direcção, administração e gestão dos agrupamentos de escolas e escolas não agrupadas.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
