@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 1.º — Âmbito do diploma](artigo-0001.md)
 
 [Artigo 2.º — Conselho consultivo de acção social escolar](artigo-0002.md)
@@ -16,6 +18,8 @@
 
 ### Capítulo II — Refeitórios escolares
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 6.º — Objectivo e âmbito](artigo-0006.md)
 
 [Artigo 7.º — Gestão dos refeitórios](artigo-0007.md)
@@ -26,6 +30,8 @@
 
 ### Capítulo III — Alojamento em agregado familiar
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 [Artigo 10.º — Conceito e objectivo](artigo-0010.md)
 
 [Artigo 11.º — Selecção dos candidatos](artigo-0011.md)
@@ -33,6 +39,8 @@
 [Artigo 12.º — Comparticipação](artigo-0012.md)
 
 ### Capítulo IV — Auxílios económicos
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 [Artigo 13.º — Conceito, objectivo e âmbito](artigo-0013.md)
 
@@ -47,6 +55,8 @@
 [Artigo 18.º — Subsídio para equipamento contra a chuva e o frio](artigo-0018.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
 
 [Artigo 19.º — Cantinas escolares](artigo-0019.md)
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1984-12-28 | Decreto-Lei n.º 399-A/84 |
 | 2003-01-20 | Decreto-Lei n.º 7/2003 |
+| 2019-02-04 | Decreto-Lei n.º 21/2019 |
