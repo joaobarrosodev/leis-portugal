@@ -13,3 +13,5 @@ c) Horário escolar previsto para o ano lectivo a que o plano diz respeito.
 3 - O plano de transporte escolar, a aprovar até 15 de Abril pela câmara municipal, incluirá, obrigatoriamente: a área abrangida, representada de preferência em planta à escala de 1:25000, contendo todos os itinerários dos meios de transporte colectivo de passageiros; a numeração e classificação oficiais, ou designação toponímica, das vias de comunicação a percorrer; a distribuição geográfica dos estabelecimentos de ensino, devidamente assinalados; a procura quantificada por locais de origem, assinalando, de forma especial, os que estiverem situados a distância superior a 3 km dos transportes colectivos.
 
 4 - Por razões de ordem conjuntural, o plano de transportes escolares poderá ser objecto de ajustamentos no decurso do ano lectivo a que respeita.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

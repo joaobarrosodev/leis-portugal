@@ -9,3 +9,5 @@ b) Solicitar a intervenção dos serviços técnicos competentes, designadamente
 c) Apreciar os planos de transportes escolares sob o ponto de vista técnico-pedagógico, por forma a serem accionados os mecanismos necessários à compatibilização daqueles com a capacidade de acolhimento e funcionamento dos estabelecimentos de ensino;
 
 d) Participar na elaboração das portarias referidas no n.º 4 do artigo 3.º e no n.º 3 do artigo 13.º
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

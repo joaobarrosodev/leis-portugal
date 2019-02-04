@@ -7,3 +7,5 @@
 3 - A adjudicação dos circuitos especiais será efectuada até 31 de Maio.
 
 4 - Os veículos utilizados na realização dos circuitos especiais deverão estar identificados nos termos da Portaria n.º 324/82, de 25 de Março, com a redacção que lhe foi dada pela Portaria n.º 475/83, de 22 de Abril.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

@@ -5,3 +5,5 @@
 2 - Até ao dia 15 de Junho as câmaras municipais enviarão às entidades referidas no número anterior declaração comprovativa da adjudicação de circuitos especiais.
 
 3 - Sempre que se verifiquem reajustamentos ao plano de transporte escolar, devem os mesmos ser dados a conhecer às entidades acima referidas no prazo de 30 dias.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01

@@ -6,4 +6,6 @@
 
 3 - O presente decreto-lei regula, ainda, as condições de atribuição de um passe escolar aos alunos não abrangidos pelo artigo 2.º, designado por 'passe 4_18@escola.tp'.
 
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 186/2008 - Diário da República n.º 182/2008, Série I de 2008-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/186-2008-452234), em vigor a partir de 2008-09-24, produz efeitos a partir de 2009-09-01

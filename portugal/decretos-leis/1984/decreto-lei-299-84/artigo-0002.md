@@ -11,3 +11,5 @@ a) Os alunos que hajam sido obrigatoriamente deslocados de cursos diurnos para a
 b) Os alunos que hajam sido matriculados compulsivamente em estabelecimentos de ensino situados fora das áreas das suas residências;
 
 c) Os alunos do ensino básico que residam em áreas servidas por transportes suburbanos nas regiões de Lisboa e Porto.
+
+> Revogado pelo/a Artigo 70.º do/a [Decreto-Lei n.º 21/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2019-118748848), em vigor a partir de 2019-02-04, produz efeitos a partir de 2019-01-01
