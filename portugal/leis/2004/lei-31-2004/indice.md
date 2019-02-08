@@ -58,7 +58,15 @@
 
 [Artigo 16.º — Crimes de guerra contra outros direitos](anexo/artigo-0016.md)
 
-#### Secção III — Outros crimes
+#### Secção III — Crime de agressão internacional
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 11/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/lei/11-2019-119236547), em vigor a partir de 2019-02-08
+
+[Artigo 16.º-A — Crime de agressão](anexo/artigo-0016-a.md)
+
+#### Secção IV — Outros crimes
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 11/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/lei/11-2019-119236547), em vigor a partir de 2019-02-08
 
 [Artigo 17.º — Incitamento à guerra](anexo/artigo-0017.md)
 
