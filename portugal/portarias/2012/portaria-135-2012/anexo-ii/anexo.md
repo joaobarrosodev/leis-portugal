@@ -2,239 +2,251 @@
 
 Aveiro
 
-Casa da Criança de Albergaria-a-Velha.
+Casa da Criança de Albergaria-a-Velha
 
-Centro Infantil de Aveiro.
+Centro Infantil de Aveiro
 
-Centro Infantil de Cortegaça.
+Centro Infantil de Cortegaça
 
-Centro Infantil de Espinho II.
+Centro Infantil de Espinho II
 
-Centro Infantil de Ílhavo.
+Centro Infantil de Ílhavo
 
-Centro Infantil de Lourosa.
+Centro Infantil de Lourosa
 
-Centro Infantil de Santa Maria da Feira.
+Centro Infantil de Santa Maria da Feira
 
-Centro Infantil de Santa Maria de Lamas.
+Centro Infantil de Santa Maria de Lamas
 
-Centro Infantil de São João da Madeira.
+Centro Infantil de São João da Madeira
 
 Beja
 
-Casa Pia de Beja (Centro Infantil Coronel Sousa Tavares).
+Casa Pia de Beja (Centro Infantil Coronel Sousa Tavares)
 
 Braga
 
-Centro Infantil de Barcelos.
+Centro Infantil de Barcelos
 
-Centro Infantil de Delães.
+Centro Infantil de Delães
 
-Centro Infantil de Fafe.
+Centro Infantil de Fafe
 
-Centro Infantil de Guimarães.
+Centro Infantil de Guimarães
 
-Centro Infantil de Pevidém.
+Centro Infantil de Pevidém
 
-Centro Social de Bairro.
+Centro Social de Bairro
 
-Centro Social de Pousada de Saramagos.
+Centro Social de Pousada de Saramagos
+
+Centro da Apúlia (antiga Colónia de Férias da Apúlia)
 
 Bragança
 
-Centro de Educação Especial de Bragança.
+Centro de Educação Especial de Bragança
 
-Centro Infantil de Bragança.
+Centro Infantil de Bragança
 
-Lar de São Francisco.
+Lar de São Francisco
 
 Castelo Branco
 
-Casa de Acolhimento de Jovens de Castelo Branco.
+Casa de Acolhimento de Jovens de Castelo Branco
 
-Centro Infantil de Alcains.
+Centro Infantil de Alcains
 
-Centro Infantil de Castelo Branco I.
+Centro Infantil de Castelo Branco I
 
-Centro Infantil de Castelo Branco II.
+Centro Infantil de Castelo Branco II
 
-Centro Infantil da Covilhã III - Bolinha de Neve.
+Centro Infantil da Covilhã III - Bolinha de Neve
 
-Centro Infantil de Teixoso - O Meu Cantinho.
+Centro Infantil de Teixoso - O Meu Cantinho
 
-Centro Infantil de Tortosendo - Capuchinho Vermelho.
+Centro Infantil de Tortosendo - Capuchinho Vermelho
 
-Lar de Infância e Juventude Especializado Casa da Tapada da Renda - Louriçal do Campo.
+Centro Infantil de Cebolais de Cima (Pré-escolar)
 
 Coimbra
 
-Centro Acolhimento Temporário do Loreto (Instituto de Cegos do Loreto).
+Centro de Acolhimento do Loreto (antigo Centro de Acolhimento Temporário do Loreto - Instituto de Cegos do Loreto)
 
-Centro Infantil de Coimbra.
+Centro Infantil de Coimbra
 
-Centro Infantil de Miranda do Corvo.
+Centro Infantil de Miranda do Corvo
 
-Centro de Apoio à Terceira Idade de São Martinho do Bispo - CATI.
+Centro de Apoio à Terceira Idade de São Martinho do Bispo - CATI
 
-Centro de Reabilitação de Paralisia Cerebral de Coimbra.
+Centro de Reabilitação de Paralisia Cerebral de Coimbra
+
+Centro de Montes Claros (antigo Centro Infantil de Montes Claros)
 
 Évora
 
-Casa de Acolhimento dos Pinheiros.
+Casa de Acolhimento dos Pinheiros
 
 Faro
 
-Centro de Bem Estar Infantil de Nossa Senhora de Fátima.
+Centro de Bem Estar Infantil de Nossa Senhora de Fátima
 
-Creche e Jardim-de-Infância de Albufeira O Búzio.
+Creche e Jardim-de-Infância de Albufeira O Búzio
 
-Jardim-de-Infância de Cabanas A Boneca.
+Jardim-de-Infância de Santa Luzia O Girassol
 
-Jardim-de-Infância de Santa Luzia O Girassol.
+Jardim-de-Infância de Sagres A Alvorada
 
-Jardim-de-Infância de Sagres A Alvorada.
-
-Jardim-de-Infância de Tavira O Pinóquio.
+Jardim-de-Infância de Tavira O Pinóquio
 
 Guarda
 
-Infantário Favo de Mel - Manteigas.
+Infantário Favo de Mel - Manteigas
 
-Lar Feminino da Guarda.
+Centro de Acolhimento da Guarda (antigo Lar Feminino da Guarda)
 
 Leiria
 
-Centro Infantil da Nazaré O Balancé.
+Centro Infantil da Nazaré O Balancé
 
-Centro Infantil de Peniche O Traquinas.
+Centro Infantil de Peniche O Traquinas
 
-Centro Infantil da Marinha Grande/ATL Arco-Íris.
+Centro Infantil da Marinha Grande/ATL Arco-Íris
 
-Internato Masculino de Leiria.
+Centro de Acolhimento de Leiria (antigo Internato Masculino de Leiria)
 
-Lar Residencial de Alcobaça.
+Lar Residencial de Alcobaça
 
 Lisboa
 
-Casa da Luz.
+Casa da Luz
 
-Centro de Apoio Social do Pisão.
+Centro de Apoio Social do Pisão
 
-Centro de Acolhimento Temporário de Tercena.
+Centro de Acolhimento Temporário de Tercena
 
-Centro de Acolhimento Temporário Francisca Lindoso/Centro Infantil da Madorna (Instituto da Sagrada Família).
+Centro Infantil da Madorna (antigo Centro de Acolhimento Temporário Francisca Lindoso/Centro Infantil da Madorna - Instituto da Sagrada Família)
 
-Centro de Apoio a Jovens Deficientes (CAO Luz).
+Centro de Apoio a Jovens Deficientes (CAO Luz)
 
-Centro Infantil A-da-Beja.
+Centro Infantil A-da-Beja
 
-Centro Infantil da Parede.
+Centro Infantil da Parede
 
-Centro Infantil de Alvalade I.
+Centro Infantil de Alvalade I
 
-Centro Infantil de Alvalade II.
+Centro Infantil de Alvalade II
 
-Centro Infantil de Odivelas.
+Centro Infantil de Odivelas
 
-Centro Infantil Olivais Sul.
+Centro Infantil Olivais Sul
 
-Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian.
+Centro de Reabilitação de Paralisia Cerebral Calouste Gulbenkian
 
-Lar de Santa Tecla.
+Centro da Praia Azul (antiga Colónia de Férias da Praia Azul)
 
-Lar de Odivelas.
+Lar de Santa Tecla
 
-Lar Madre Teresa de Saldanha.
+Lar de Odivelas
 
-Mansão de Santa Maria de Marvila.
+Lar Madre Teresa de Saldanha
+
+Mansão de Santa Maria de Marvila
 
 Portalegre
 
-Centro Infantil de Santa Eulália.
+Centro Infantil de Santa Eulália
 
-Internato Distrital de N.ª Sr.ª da Conceição.
+Cento de N.ª Sr.ª da Conceição (antigo Internato Distrital de N.ª Sr.ª da Conceição)
 
-Internato Distrital de Santo António.
+Centro de Santo António (antigo Internato Distrital de Santo António)
 
-Centro Infantil de Santo António das Areias.
+Centro Infantil de Santo António das Areias
 
 Porto
 
-Associação dos Pescadores Aposentados de Matosinhos (Casa dos Pescadores).
+Associação dos Pescadores Aposentados de Matosinhos (Casa dos Pescadores)
 
-Casa da Amizade - Centro de Apoio aos Sem-Abrigo.
+Casa da Amizade (antiga Casa da Amizade - Centro de Apoio aos Sem-Abrigo)
 
-Centro de Educação Especial do Dr. Leonardo Coimbra.
+Centro de Educação Especial do Dr. Leonardo Coimbra
 
-Centro de Reabilitação de Paralisia Cerebral do Porto.
+Centro de Reabilitação de Paralisia Cerebral do Porto
 
-Centro Infantil A Minha Janela.
+Centro Infantil A Minha Janela
 
-Centro Infantil de Crestuma.
+Centro Infantil de Crestuma
 
-Centro Infantil de São Mamede de Infesta.
+Centro Infantil de São Mamede de Infesta
 
-Centro Infantil de Matosinhos.
+Centro Infantil de Matosinhos
 
-Centro Infantil de Santo Tirso.
+Centro Infantil de Santo Tirso
 
-Centro Infantil de Valbom.
+Centro Infantil de Valbom
 
-Centro Infantil do Bougado/Trofa.
+Centro Infantil do Bougado/Trofa
 
-Colónia de Férias da Praia da Árvore.
+Centro da Praia da Árvore (antiga Colónia de Férias da Praia da Árvore)
 
-Jardim-de-Infância Monsenhor Pires Quesado.
+Jardim-de-Infância Monsenhor Pires Quesado
 
-Lar Monte dos Burgos.
+Lar Monte dos Burgos
 
-Serviços de Assistência e Organização de Maria (SAOM).
+Lar de São Miguel
+
+Serviços de Assistência e Organização de Maria (SAOM)
 
 Santarém
 
-Lar de Idosos de S. Domingos.
+Lar de Idosos de S. Domingos
 
 Setúbal
 
-Centro de Bem Estar da Baixa da Banheira.
+Centro de Bem Estar da Baixa da Banheira
 
-Centro de Bem Estar Social do Laranjeiro.
+Centro de Bem Estar Social do Laranjeiro
 
-Centro de Santo André O Moinho.
+Centro de Santo André O Moinho
 
-Centro Infantil da Costa da Caparica.
+Centro Infantil da Costa da Caparica
 
-Centro Infantil da Trafaria.
+Centro Infantil da Trafaria
 
-Centro Infantil de Alcácer do Sal.
+Centro Infantil de Alcácer do Sal
 
-Centro Infantil de Sines - A Conchinha.
+Centro Infantil de Sines - A Conchinha
 
-Centro Infantil do Barreiro - O Caracol.
+Centro Infantil do Barreiro - O Caracol
 
-Centro Infantil do Lavradio - O Barquinho.
+Centro Infantil do Lavradio - O Barquinho
 
-Centro Infantil do Lousal.
+Centro Infantil do Lousal
 
-Centro Infantil Setúbal I - O Ninho.
+Centro Infantil Setúbal I - O Ninho
 
-Centro Infantil Setúbal II - O Comboio.
+Centro Infantil Setúbal II - O Comboio
 
-Infantário e Jardim-de-Infância da Romeira.
+Infantário e Jardim-de-Infância da Romeira
 
-Centro de Apoio à Terceira Idade - CATI.
+Centro de Apoio à Terceira Idade - CATI
+
+Viana do Castelo
+
+Centro do Cabedelo (antigo Centro Infantil do Cabedelo)
 
 Vila Real
 
-Escola de Ensino Especial de Vila Real.
+Escola de Ensino Especial de Vila Real
 
 Viseu
 
-Infantário do Caramulo.
+Infantário do Caramulo
 
-Internato Vítor Fontes.
+Internato Vítor Fontes
 
 Lar de S. José
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 46/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/46-2019-119236550), em vigor a partir de 2019-02-08
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09
 

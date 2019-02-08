@@ -6,7 +6,7 @@
 
 a) Gerir as prestações do sistema de segurança social e dos seus subsistemas;
 
-b) Proceder ao reconhecimento de direitos, à atribuição e pagamento de prestações, exceto as que se referem nos artigos 11.º e 21.º, bem como de subsídios, retribuições e comparticipações;
+b) Proceder ao reconhecimento de direitos, à atribuição e pagamento de prestações, exceto as que se referem no artigo 20.º, bem como de subsídios, retribuições e comparticipações, nos termos a definir por deliberação do conselho diretivo;
 
 c) Assegurar a aplicação dos instrumentos internacionais em matéria de segurança social, nos termos a definir por deliberação do conselho diretivo;
 
@@ -45,5 +45,7 @@ s) Promover, nos termos das orientações do conselho diretivo, a modernização
 t) Exercer as demais competências que lhe sejam atribuídas pelo conselho diretivo.
 
 3 - As competências referidas no número anterior são exercidas pelos diretores de segurança social dos centros distritais, por delegação de competências do conselho diretivo, com a faculdade de as poderem subdelegar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/46-2019-119236550), em vigor a partir de 2019-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

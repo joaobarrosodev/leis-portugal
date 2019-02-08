@@ -12,10 +12,10 @@ Centro de Reabilitação da Areosa
 
 Centro de Reabilitação de Granja
 
-Lar de São Miguel
-
 Centro de Educação Especial de António Cândido
 
 Centro de Reabilitação de Condessa de Lobão
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 46/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/46-2019-119236550), em vigor a partir de 2019-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 160/2016 - Diário da República n.º 111/2016, Série I de 2016-06-09](https://diariodarepublica.pt/dr/detalhe/portaria/160-2016-74661191), em vigor a partir de 2016-06-14

@@ -46,7 +46,9 @@ b) Unidade de Coordenação Internacional;
 
 c) Unidade de Apoio a Programas;
 
-d) Unidade Técnica de Arquitetura e Engenharia.
+d) Unidade Técnica de Arquitetura e Engenharia;
+
+e) Unidade de Gestão e Acompanhamento da Rede Nacional de Cuidados Continuados Integrados.
 
 9 - Os serviços desconcentrados, designados por centros distritais, são organizados por distrito e, dentro de cada um, e por deliberação do conselho diretivo a publicar no Diário da República, por áreas funcionais, de administração geral e de apoio especializado, podendo a sua atividade desenvolver-se ainda através de serviços locais.
 
@@ -56,12 +58,14 @@ d) Unidade Técnica de Arquitetura e Engenharia.
 
 12 - As unidades a que se refere o n.º 8 podem integrar núcleos, setores e equipas, a constituir mediante deliberação do conselho diretivo, a publicar no Diário da República, podendo desenvolver a sua atividade de forma deslocalizada, sendo os mesmos considerados para efeitos dos limites estabelecidos nos n.os 11 e 13, consoante aplicável.
 
-13 - A organização interna do ISS, I. P., pode ainda estruturar-se em sectores e equipas, a constituir mediante deliberação do conselho diretivo, a publicar no Diário da República, não podendo o número total de sectores e equipas ser superior, respetivamente, a 100 e 249.
+13 - A organização interna do ISS, I. P. pode ainda estruturar-se em setores e equipas, a constituir mediante deliberação do conselho diretivo, a publicar no Diário da República, não podendo o n.º total de setores e equipas ser superior, respetivamente, a 111 e 270.
 
 14 - Para o desenvolvimento de objetivos específicos de natureza multidisciplinar e temporária, e desde que a totalidade de núcleos, sectores e equipas criados no ISS, I. P., se mantenha aquém dos limites definidos nos números anteriores, podem ser constituídas por deliberação do conselho diretivo, a publicar no Diário da República, equipas de projeto, até ao limite máximo de 10, não podendo, em momento algum, serem ultrapassadas as dotações das referidas unidades orgânicas.
 
 15 - Para efeitos do disposto no número anterior, podem também ser considerados os cargos de diretor de estabelecimento não providos.
 
 16 - A deliberação do conselho diretivo deve definir para cada equipa de projeto os objetivos, o período de duração e os recursos humanos a afetar, bem como designar o respetivo coordenador e o seu estatuto remuneratório, de acordo com o disposto no artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/46-2019-119236550), em vigor a partir de 2019-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

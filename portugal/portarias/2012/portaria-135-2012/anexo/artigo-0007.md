@@ -36,7 +36,7 @@ o) Apoiar tecnicamente os centros distritais no acompanhamento aos núcleos loca
 
 p) Garantir o atendimento e encaminhamento dos cidadãos em situação de emergência social, designadamente através da Linha Nacional de Emergência Social (LNES);
 
-q) Colaborar na implementação, acompanhamento e avaliação de programas de apoio à inserção e desenvolvimento social, visando resposta às problemáticas específicas, nomeadamente toxicodependência, imigração, minorias étnicas, violência doméstica, tráfico de seres humanos e pessoas sem-abrigo;
+q) Colaborar na implementação, acompanhamento e avaliação de programas de apoio à inserção e desenvolvimento social, visando resposta às problemáticas específicas, nomeadamente toxicodependência, imigração, minorias étnicas, violência doméstica, tráfico de seres humanos e pessoas em situação de sem-abrigo;
 
 r) Apoiar a operacionalização do Sistema Nacional de Intervenção Precoce na Infância;
 
@@ -56,7 +56,7 @@ y) Apoiar tecnicamente o Conselho Diretivo no exercício das funções de autori
 
 z) Colaborar na definição, implementação e avaliação de estratégias para promoção da autonomia, bem como assegurar a conceção, uniformização e avaliação da execução de medidas e políticas dirigidas às pessoas idosas, pessoas dependentes e ou em situação de deficiência;
 
-aa) Desenvolver, em articulação com os serviços competentes do Ministério da Saúde, a rede de cuidados continuados integrados;
+aa) (Revogada.)
 
 bb) (Revogada.)
 
@@ -69,5 +69,7 @@ ee) (Revogada.)
 ff) (Revogada.)
 
 gg) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/46-2019-119236550), em vigor a partir de 2019-02-08
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 102/2017 - Diário da República n.º 48/2017, Série I de 2017-03-08](https://diariodarepublica.pt/dr/detalhe/portaria/102-2017-106572628), em vigor a partir de 2017-03-09, produz efeitos a partir de 2017-03-01

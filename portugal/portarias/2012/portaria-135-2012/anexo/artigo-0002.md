@@ -24,7 +24,7 @@ e) Diretor de estabelecimento tipo E - 25 %.
 
 7 - As despesas de representação dos cargos de direção intermédia de 3.º grau do ISS, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo do ISS, I. P., nos termos do número anterior.
 
-8 - O número máximo de diretores dos estabelecimentos integrados sob gestão direta do ISS, I. P., fixado no anexo i, pode ser alterado pelo conselho diretivo em função da mudança, por qualquer motivo, do tipo de gestão dos estabelecimentos integrados do ISS, I. P., não podendo o número total ser superior a 40.
+8 - O número máximo de diretores dos estabelecimentos integrados sob gestão direta do ISS, I. P., fixado no anexo I, pode ser alterado pelo conselho diretivo em função da mudança, por qualquer motivo, do tipo de gestão dos estabelecimentos integrados do ISS, I. P., não podendo o número total ser superior a 8.
 
 9 - Os sectores são dirigidos por chefes de sector, cargos de direção intermédia de 4.º grau.
 
@@ -47,3 +47,5 @@ b) Coordenador de Serviço Local de Média Dimensão - 20 %;
 c) Coordenador de Serviço Local de Pequena Dimensão - 17 %.
 
 14 - As despesas de representação dos cargos de direção intermédia de 6.º grau do ISS, I. P., são determinadas em percentagem das despesas de representação do vogal do conselho diretivo do ISS, I. P., nos termos do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2019 - Diário da República n.º 27/2019, Série I de 2019-02-07](https://diariodarepublica.pt/dr/detalhe/portaria/46-2019-119236550), em vigor a partir de 2019-02-08

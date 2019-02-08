@@ -66,6 +66,8 @@
 
 [Artigo 16.º-D — Unidade Técnica de Arquitetura e Engenharia](anexo/artigo-0016-d.md)
 
+[Artigo 16.º-E — Unidade de Gestão e Acompanhamento da Rede Nacional de Cuidados Continuados Integrados](anexo/artigo-0016-e.md)
+
 ### Capítulo III — Serviços desconcentrados
 
 [Artigo 17.º — Centros distritais do ISS, I. P.](anexo/artigo-0017.md)
