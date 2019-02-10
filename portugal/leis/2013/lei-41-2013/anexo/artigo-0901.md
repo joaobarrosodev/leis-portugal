@@ -1,9 +1,5 @@
-###### Artigo 901.º — Conteúdo da sentença
+###### Artigo 901.º — Recursos
 
-1 - A sentença que decretar, definitiva ou provisoriamente, a interdição ou a inabilitação, consoante o grau de incapacidade do requerido e independentemente de se ter pedido uma ou outra, fixa, sempre que seja possível, a data do começo da incapacidade e confirma ou designa o tutor e o protutor ou o curador e, se for necessário, o subcurador, convocando o conselho de família, quando deva ser ouvido.
+Da decisão relativa à medida de acompanhamento cabe recurso de apelação, tendo legitimidade o requerente, o acompanhado e, como assistente, o acompanhante.
 
-2 - No caso de inabilitação, a sentença especifica os atos que devem ser autorizados ou praticados pelo curador.
-
-3 - Se a interdição ou inabilitação for decretada em apelação, a nomeação do tutor e protutor ou do curador e subcurador faz-se na 1.ª instância, quando baixe o processo.
-
-4 - Na decisão da matéria de facto, deve o juiz oficiosamente tomar em consideração todos os factos provados, mesmo que não alegados pelas partes.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10

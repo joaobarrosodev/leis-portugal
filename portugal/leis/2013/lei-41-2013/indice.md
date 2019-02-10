@@ -68,7 +68,7 @@
 
 [Artigo 18.º — Desacordo entre os pais na representação do menor](anexo/artigo-0018.md)
 
-[Artigo 19.º — Capacidade judiciária dos inabilitados](anexo/artigo-0019.md)
+[Artigo 19.º — Capacidade judiciária dos maiores acompanhados](anexo/artigo-0019.md)
 
 [Artigo 20.º — Representação das pessoas impossibilitadas de receber a citação](anexo/artigo-0020.md)
 
@@ -2134,35 +2134,37 @@
 
 [Artigo 890.º — Cessação da curadoria noutros casos](anexo/artigo-0890.md)
 
-## Título III — Das interdições e inabilitações
+## Título III — Do acompanhamento de maiores
 
-[Artigo 891.º — Petição inicial](anexo/artigo-0891.md)
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
-[Artigo 892.º — Publicidade da ação](anexo/artigo-0892.md)
+[Artigo 891.º — Natureza do processo e medidas cautelares](anexo/artigo-0891.md)
 
-[Artigo 893.º — Citação](anexo/artigo-0893.md)
+[Artigo 892.º — Requerimento inicial](anexo/artigo-0892.md)
 
-[Artigo 894.º — Representação do requerido](anexo/artigo-0894.md)
+[Artigo 893.º — Publicidade](anexo/artigo-0893.md)
 
-[Artigo 895.º — Articulados](anexo/artigo-0895.md)
+[Artigo 894.º — Comunicações e ordens](anexo/artigo-0894.md)
 
-[Artigo 896.º — Prova preliminar](anexo/artigo-0896.md)
+[Artigo 895.º — Citação e representação do beneficiário](anexo/artigo-0895.md)
 
-[Artigo 897.º — Interrogatório](anexo/artigo-0897.md)
+[Artigo 896.º — Resposta](anexo/artigo-0896.md)
 
-[Artigo 898.º — Exame pericial](anexo/artigo-0898.md)
+[Artigo 897.º — Poderes instrutórios](anexo/artigo-0897.md)
 
-[Artigo 899.º — Termos posteriores ao interrogatório e exame](anexo/artigo-0899.md)
+[Artigo 898.º — Audição pessoal](anexo/artigo-0898.md)
 
-[Artigo 900.º — Providências provisórias](anexo/artigo-0900.md)
+[Artigo 899.º — Relatório pericial](anexo/artigo-0899.md)
 
-[Artigo 901.º — Conteúdo da sentença](anexo/artigo-0901.md)
+[Artigo 900.º — Decisão](anexo/artigo-0900.md)
 
-[Artigo 902.º — Recurso de apelação](anexo/artigo-0902.md)
+[Artigo 901.º — Recursos](anexo/artigo-0901.md)
 
-[Artigo 903.º — Efeitos do trânsito em julgado da decisão](anexo/artigo-0903.md)
+[Artigo 902.º — Efeitos](anexo/artigo-0902.md)
 
-[Artigo 904.º — Seguimento da ação mesmo depois da morte do requerido](anexo/artigo-0904.md)
+[Artigo 903.º — Valor dos atos do acompanhado](anexo/artigo-0903.md)
+
+[Artigo 904.º — Termo e alteração do acompanhamento](anexo/artigo-0904.md)
 
 [Artigo 905.º — Levantamento da interdição ou inabilitação](anexo/artigo-0905.md)
 
@@ -2268,11 +2270,11 @@
 
 ### Capítulo II — Contas dos representantes legais de incapazes e do depositário judicial
 
-[Artigo 948.º — Prestação espontânea de contas do tutor ou curador](anexo/artigo-0948.md)
+[Artigo 948.º — Prestação espontânea de contas do tutor ou acompanhante](anexo/artigo-0948.md)
 
 [Artigo 949.º — Prestação forçada de contas](anexo/artigo-0949.md)
 
-[Artigo 950.º — Prestação de contas, no caso de cessação da incapacidade ou de falecimento do incapaz](anexo/artigo-0950.md)
+[Artigo 950.º — Prestação de contas, no caso de emancipação, maioridade, cessação do acompanhamento ou de falecimento](anexo/artigo-0950.md)
 
 [Artigo 951.º — Outros casos](anexo/artigo-0951.md)
 
@@ -2426,7 +2428,7 @@
 
 [Artigo 1015.º — Aceitação ou rejeição de liberalidades em favor de incapazes](anexo/artigo-1015.md)
 
-[Artigo 1016.º](anexo/artigo-1016.md)
+[Artigo 1016.º — Alienação ou oneração dos bens do ausente e confirmação ou ratificação dos atos praticados pelo representante do menor ou do maior acompanhado](anexo/artigo-1016.md)
 
 ### Capítulo VII — Conselho de família
 

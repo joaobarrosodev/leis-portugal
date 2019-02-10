@@ -1,9 +1,5 @@
-###### Artigo 903.º — Efeitos do trânsito em julgado da decisão
+###### Artigo 903.º — Valor dos atos do acompanhado
 
-1 - Passada em julgado a decisão final, observa-se o seguinte:
+Transitada a decisão, pode o acompanhante requerer a anulação dos atos praticados após as comunicações referidas no artigo 894.º, quando estejam abrangidos pelas medidas de acompanhamento.
 
-a) Se tiver sido decretada a interdição, ou a inabilitação nos termos do artigo 154.º do Código Civil, são relacionados no próprio processo os bens do interdito ou do inabilitado;
-
-b) Se não tiver sido decretada a interdição nem a inabilitação, é dado conhecimento do facto por editais afixados nos mesmos locais e por anúncio publicado no mesmo jornal em que tenha sido dada publicidade à instauração da ação.
-
-2 - O tutor ou curador pode requerer, após o trânsito da sentença, a anulação, nos termos da lei civil, dos atos praticados pelo requerido a partir da publicação do anúncio referido no artigo 892.º; autuado por apenso o requerimento, são citadas as pessoas diretamente interessadas e seguem-se os termos do processo comum declarativo.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10

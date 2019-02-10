@@ -36,4 +36,6 @@ f) A aplicação desta impenhorabilidade cessa pelo período de dois anos a cont
 
 g) Para o exercício da competência prevista neste artigo, a AT pode utilizar toda a informação relevante para o efeito disponível nas suas bases de dados.
 
+> Retificado pelo/a [Declaração de Retificação n.º 6/2018 - Diário da República n.º 40/2018, Série I de 2018-02-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2018-114766028), em vigor a partir de 2018-01-01
+
 > Alterado pelo/a Artigo 289.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01

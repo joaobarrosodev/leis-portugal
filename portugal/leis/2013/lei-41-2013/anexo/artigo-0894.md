@@ -1,5 +1,5 @@
-###### Artigo 894.º — Representação do requerido
+###### Artigo 894.º — Comunicações e ordens
 
-1 - Se a citação não puder efetuar-se, em virtude de o requerido se encontrar impossibilitado de a receber, ou se ele, apesar de regularmente citado, não tiver constituído mandatário no prazo de contestação, o juiz designa, como curador provisório, a pessoa a quem provavelmente competirá a tutela ou a curatela, que não seja o requerente, a qual é citada para contestar em representação do requerido; não o fazendo, aplica-se o disposto no artigo 21.º.
+Quando o interesse do beneficiário o justifique, o tribunal pode dirigir comunicações e ordens a instituições de crédito, a intermediários financeiros, a conservatórias do registo civil, predial ou comercial, a administrações de sociedades ou a quaisquer outras entidades.
 
-2 - Se for constituído mandatário judicial pelo requerido ou pelo respetivo curador provisório, o Ministério Público, quando não seja o requerente, apenas tem intervenção acessória no processo.
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
