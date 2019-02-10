@@ -8,7 +8,7 @@ b) Aos titulares dos órgãos de Governo das Regiões Autónomas;
 
 c) Aos Magistrados do Ministério Público, às autoridades policiais, às forças de segurança e seus agentes;
 
-d) Aos menores e aos declarados incapazes nos termos da lei civil;
+d) Aos menores e aos maiores acompanhados, dependentes de representação ou de autorização prévia para a prática de atos patrimoniais;
 
 e) Àqueles que, voluntária ou judicialmente, estejam impedidos de jogar;
 
@@ -21,3 +21,5 @@ h) A qualquer pessoa que tenha ou possa ter acesso aos sistemas informáticos do
 i) A quaisquer pessoas, tais como os dirigentes desportivos, os técnicos desportivos, os treinadores, os praticantes desportivos, profissionais e amadores, os juízes, os árbitros, os empresários desportivos e os responsáveis das entidades organizadoras das competições e provas desportivas e das competições e corridas de cavalos objeto de aposta, quando, direta ou indiretamente, tenham ou possam ter qualquer intervenção no resultado dos eventos;
 
 j) Aos trabalhadores da entidade de controlo, inspeção e regulação que exerçam tais competências, sem prejuízo do disposto no n.º 4 do artigo 47.º.
+
+> Alterado pelo/a Artigo 17.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
