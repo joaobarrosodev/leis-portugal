@@ -10,7 +10,7 @@ c) Se o conservador tiver fundadas dúvidas acerca da identidade dos contraentes
 
 d) Se no momento da celebração for oponível ao casamento algum impedimento dirimente;
 
-e) Se, tratando-se de casamento legalmente celebrado sem precedência do processo respectivo, existir no momento da celebração o impedimento de falta de idade nupcial, de interdição ou inabilitação por anomalia psíquica, reconhecida por sentença com trânsito em julgado, ou o impedimento de casamento civil anterior não dissolvido, desde que, em qualquer dos casos, o impedimento ainda subsista.
+e) Se, tratando-se de casamento legalmente celebrado sem precedência do processo respetivo, existir no momento da celebração o impedimento de falta de idade nupcial, de acompanhamento, quando a sentença respetiva assim o determine, ou o impedimento de casamento civil anterior não dissolvido, desde que, em qualquer dos casos, o impedimento ainda subsista.
 
 2 - Nos casos a que se referem as alíneas b) e c) do número anterior, o conservador deve remeter ao pároco o duplicado ou a certidão, sempre que possível por via electrónica, para que se complete ou esclareça o documento em termos de a transcrição se efectuar, sempre que possível, dentro dos sete dias ulteriores à celebração do casamento.
 
@@ -19,5 +19,7 @@ e) Se, tratando-se de casamento legalmente celebrado sem precedência do process
 4 - A morte de um ou de ambos os cônjuges não obsta à transcrição.
 
 5 - A recusa da transcrição deve ser notificada aos nubentes, pessoalmente ou por carta registada.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 324/2007 - Diário da República n.º 188/2007, Série I de 2007-09-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/324-2007-642527), em vigor a partir de 2007-09-29

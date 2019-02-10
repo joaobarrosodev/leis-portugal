@@ -16,7 +16,7 @@ f) A regulação do exercício do poder paternal, sua alteração e cessação;
 
 g) A inibição ou suspensão do exercício do poder paternal e as providências limitativas desse poder;
 
-h) A interdição e inabilitação definitivas, a tutela de menores ou interditos, a administração de bens de menores e a curadoria de inabilitados;
+h) O acompanhamento de maiores e a tutela e administração de bens;
 
 i) O apadrinhamento civil e a sua revogação;
 
@@ -37,6 +37,8 @@ q) Os que determinem a modificação ou extinção de qualquer dos factos indica
 2 - Os factos respeitantes a estrangeiros só estão sujeitos a registo obrigatório quando ocorram em território português.
 
 3 - Quando os sujeitos da relação jurídica de filiação, adoção ou apadrinhamento civil estejam casados ou unidos de facto com pessoa do mesmo sexo, os assentos, averbamentos ou novos assentos de nascimento no registo civil são efetuados de forma idêntica à prevista nas leis em vigor para casais de sexo diferente.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 2/2016 - Diário da República n.º 41/2016, Série I de 2016-02-29](https://diariodarepublica.pt/dr/detalhe/lei/2-2016-73740375), em vigor a partir de 2016-03-01
 

@@ -10,7 +10,7 @@ c) A morte presumida de qualquer dos cônjuges;
 
 d) A sanação in radice do casamento católico nulo;
 
-e) A sanação da anulabilidade do casamento celebrado por menor não núbil, por interdito ou inabilitado por anomalia psíquica ou sem a intervenção das testemunhas exigidas;
+e) A sanação da anulabilidade do casamento celebrado por menor não núbil, por maior acompanhado, nos casos em que o acompanhamento constitua um impedimento, ou sem a intervenção das testemunhas exigidas;
 
 f) A separação de pessoas e bens, a reconciliação dos cônjuges separados e a simples separação judicial de bens;
 
@@ -21,6 +21,8 @@ h) As alterações ao regime de bens convencionado ou legalmente fixado.
 i) A mudança de sexo de qualquer dos cônjuges e a correspondente mudança de nome próprio, desde que haja consentimento do outro cônjuge, prestado por declaração perante o oficial do registo civil ou através de documento autêntico ou autenticado.
 
 2 - (Revogado).
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 7/2011 - Diário da República n.º 52/2011, Série I de 2011-03-15](https://diariodarepublica.pt/dr/detalhe/lei/7-2011-278187), em vigor a partir de 2011-03-20
 
