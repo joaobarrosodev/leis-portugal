@@ -22,4 +22,6 @@ i) Receber apoio no exercício dos direitos de reclamação e queixa.
 
 2 - A realização de intervenção psicocirúrgica exige, além do prévio consentimento escrito, o parecer escrito favorável de dois médicos psiquiatras designados pelo Conselho Nacional de Saúde Mental.
 
-3 - Os direitos referidos nas alíneas c), d) e e) do n.º 1 são exercidos pelos representantes legais quando os doentes sejam menores de 14 anos ou não possuam o discernimento necessário para avaliar o sentido e alcance do consentimento.
+3 - Os direitos referidos nas alíneas c), d) e e) do n.º 1 são exercidos pelos representantes legais quando os doentes sejam menores de 14 anos ou maiores acompanhados e a sentença de acompanhamento não faculte o exercício direto de direitos pessoais.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
