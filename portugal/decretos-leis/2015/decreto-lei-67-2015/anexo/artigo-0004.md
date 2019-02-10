@@ -8,7 +8,7 @@ b) Aos titulares dos órgãos de Governo das Regiões Autónomas;
 
 c) Aos magistrados do Ministério Público, às autoridades policiais, às forças de segurança e seus agentes;
 
-d) Aos menores e aos declarados incapazes nos termos da lei civil;
+d) Aos maiores acompanhados dependentes de representação ou de autorização prévia para a prática de atos patrimoniais;
 
 e) Àqueles que, voluntária ou judicialmente, estejam impedidos de jogar;
 
@@ -33,6 +33,8 @@ b) Ter participação, direta ou indireta, nos resultados das apostas.
 4 - São proibidas as apostas desportivas em quaisquer eventos, provas ou competições desportivas de escalões de formação, nestes se compreendendo todos os anteriores ao da categoria sénior, como tal definido pela respetiva federação desportiva dotada do estatuto de utilidade pública desportiva.
 
 5 - São proibidas as apostas desportivas em eventos em que participem sociedades desportivas que não cumpram as obrigações legalmente definidas de transparência da respetiva titularidade, enquanto durar tal incumprimento
+
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 101/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/101-2017-108063582), em vigor a partir de 2017-09-02
 
