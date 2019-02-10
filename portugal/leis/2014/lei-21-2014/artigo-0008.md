@@ -4,7 +4,7 @@
 
 2 - A realização de estudos clínicos com maiores que, antes do início da sua incapacidade, não tenham dado nem recusado o consentimento informado só é possível quando:
 
-a) For obtido o consentimento informado do respetivo representante legal, nos termos do número seguinte, o qual deve refletir a vontade presumível do participante;
+a) For obtido o consentimento informado do acompanhante com poderes de representação especial, nos termos do número seguinte, o qual deve refletir a vontade presumível do participante;
 
 b) A pessoa incapaz de dar o consentimento informado tiver recebido informações adequadas à sua capacidade de compreensão sobre o estudo clínico e os respetivos riscos e benefícios;
 
@@ -23,3 +23,5 @@ c) O estudo clínico com intervenção, tiver sido concebido para prevenir a doe
 5 - O estudo clínico com intervenção não pode ser realizado em incapaz de prestar consentimento informado que se encontre em acolhimento institucional, nos termos da respetiva legislação, salvo se da não realização do estudo resultar um potencial prejuízo ou desvantagem para o mesmo.
 
 6 - Nas circunstâncias referidas no número anterior, o consentimento informado será prestado em articulação com o médico assistente.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10
