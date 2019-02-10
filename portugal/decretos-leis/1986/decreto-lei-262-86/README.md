@@ -52,3 +52,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-04 | Lei n.º 15/2017 |
 | 2017-07-01 | Decreto-Lei n.º 79/2017 |
 | 2017-08-02 | Decreto-Lei n.º 89/2017 |
+| 2019-02-10 | Lei n.º 49/2018 |

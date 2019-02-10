@@ -234,7 +234,7 @@
 
 #### Secção II — Aumento do capital
 
-[Artigo 87.º — (Requisitos da deliberação)](anexo/artigo-0087.md)
+[Artigo 87.º — Requisitos da deliberação ou decisão](anexo/artigo-0087.md)
 
 [Artigo 88.º — (Eficácia interna do aumento de capital)](anexo/artigo-0088.md)
 

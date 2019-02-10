@@ -4,7 +4,7 @@
 
 a) Quando lhe seja imputável violação grave das suas obrigações para com a sociedade, designadamente da proibição de concorrência prescrita pelo artigo 180.º, ou quando for destituído da gerência com fundamento em justa causa que consista em facto culposo susceptível de causar prejuízo à sociedade;
 
-b) Em caso de interdição, inabilitação, declaração de falência ou de insolvência;
+b) Em caso de acompanhamento de maior, quando assim resulte da decisão judicial de acompanhamento, ou ocorrendo declaração de insolvência;
 
 c) Quando, sendo o sócio de indústria, se impossibilite de prestar à sociedade os serviços a que ficou obrigado.
 
@@ -14,6 +14,8 @@ c) Quando, sendo o sócio de indústria, se impossibilite de prestar à sociedad
 
 4 - O sócio excluído tem direito ao valor da sua parte social, calculado nos termos previstos no artigo 105.º, n.º 2, com referência ao momento da deliberação de exclusão.
 
-5 - Se por força do disposto no artigo 188.º não puder a parte social ser liquidada, o sócio retoma o direito aos lucros e à quota de liquidação até lhe ser efectuado o pagamento.
+5 - Se por força do disposto no artigo 188.º não puder a parte social ser liquidada, o sócio retoma o direito aos lucros e à quota de liquidação até lhe ser efetuado o pagamento.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 49/2018 - Diário da República n.º 156/2018, Série I de 2018-08-14](https://diariodarepublica.pt/dr/detalhe/lei/49-2018-116043536), em vigor a partir de 2019-02-10.
 
 > Rectificado pelo/a [Declaração - Diário da República n.º 276/1986, Suplemento n.º 1, Série I de 1986-11-29](https://diariodarepublica.pt/dr/detalhe/declaracao/1986-578311), em vigor a partir de 1986-11-29
