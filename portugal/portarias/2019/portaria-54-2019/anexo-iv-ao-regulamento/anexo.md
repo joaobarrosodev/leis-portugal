@@ -1,0 +1,5 @@
+## Anexo IV AO REGULAMENTO — (a que se refere o artigo 46.º do Anexo A da portaria)
+
+Limites máximos de área a ocupar por eucalipto para efeitos de aplicaçãodo Decreto-Lei n.º 96/2013, de 19 de julho, na sua redação atual
+
+(ver documento original)
