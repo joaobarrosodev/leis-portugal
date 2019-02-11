@@ -1,0 +1,3 @@
+## Anexo A — (a que se refere o artigo 1.º da portaria)
+
+REGULAMENTO DO PROGRAMA REGIONAL DE ORDENAMENTO FLORESTAL DO CENTRO LITORAL
