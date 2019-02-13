@@ -22,4 +22,6 @@ c) Número de pessoas do agregado familiar portadoras de deficiência com grau c
 
 8 - Sem prejuízo do disposto nos n.os 5 e 7, as declarações aí previstas não podem, em caso algum, revelar dados relativos à situação tributária protegidos pelo dever de confidencialidade estabelecido na Lei Geral Tributária, designadamente através da discriminação dos rendimentos pelos respetivos titulares.
 
-9 - Os modelos dos pedidos e das declarações previstos nos n.os 5 e 7 são aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, das autarquias locais e da habitação.
+9 - (Revogado).
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
