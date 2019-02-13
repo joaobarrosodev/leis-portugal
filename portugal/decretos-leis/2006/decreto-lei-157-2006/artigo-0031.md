@@ -10,4 +10,6 @@
 
 5 - Encontrando-se o edifício constituído em propriedade horizontal, o arrendatário pode substituir-se ao senhorio na execução de obras nas partes comuns, determinadas pela assembleia de condóminos ou impostas nos termos previstos no artigo 89.º do regime jurídico da urbanização e da edificação, aprovado pelo Decreto-Lei n.º 555/99, de 16 de dezembro, e no artigo 55.º do regime jurídico da reabilitação urbana, aprovado pelo Decreto-Lei n.º 307/2009, de 23 de outubro.
 
+> Revogado pelo/a Artigo 12.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 30/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/30-2012-175304), em vigor a partir de 2012-11-12

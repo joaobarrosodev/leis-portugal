@@ -8,11 +8,13 @@ b) Seja necessária por força da degradação do prédio, a atestar pelo munic�
 
 c) Resulte de plano de ordenamento do território aplicável, nomeadamente de plano de pormenor de reabilitação urbana.
 
-2 - Nas situações previstas no número anterior, o senhorio está obrigado ao pagamento da indemnização prevista na alínea a) do n.º 1 do artigo anterior, sem prejuízo do disposto no número seguinte.
+2 - Nas situações previstas no número anterior, aplica-se, com as devidas adaptações, o disposto no artigo anterior, sem prejuízo do disposto nos números seguintes.
 
-3 - Nas situações previstas nas alíneas a) e b) do n.º 1, o senhorio não está obrigado ao pagamento da indemnização prevista no número anterior, quando a ordem ou a necessidade de demolição não resulte de ação ou omissão culposa da sua parte.
+3 - No caso previsto na alínea c) do n.º 1, o proprietário pode pedir à entidade responsável pela execução do plano o ressarcimento dos custos suportados com o realojamento ou indemnização dos arrendatários.
 
 4 - À denúncia para demolição de imóveis onde se encontrem instalados estabelecimentos ou entidades de interesse histórico e cultural ou social local é aplicável o disposto nos números anteriores e no artigo seguinte.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
 
 > Alterado pelo/a Artigo 10.º do/a [Lei n.º 42/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/42-2017-107514239), em vigor a partir de 2017-06-24
 

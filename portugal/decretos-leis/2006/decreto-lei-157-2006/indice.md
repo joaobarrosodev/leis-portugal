@@ -18,6 +18,8 @@
 
 [Artigo 5.º — Vicissitudes contratuais em caso de remodelação, restauro ou demolição do locado](artigo-0005.md)
 
+[Artigo 5.º-A — Vicissitudes contratuais em caso de demolição ou obras de remodelação ou restauro profundos](artigo-0005-a.md)
+
 [Artigo 6.º — Denúncia para remodelação ou restauro](artigo-0006.md)
 
 [Artigo 7.º — Denúncia para demolição](artigo-0007.md)
@@ -30,7 +32,11 @@
 
 [Artigo 9.º-A — Direito de preferência em caso de novo arrendamento](artigo-0009-a.md)
 
+[Artigo 9.º-B — Suspensão](artigo-0009-b.md)
+
 [Artigo 10.º — Efectivação da suspensão](artigo-0010.md)
+
+[Artigo 10.º-A — Efetivação da suspensão](artigo-0010-a.md)
 
 [Artigo 11.º — Edificação em prédio rústico](artigo-0011.md)
 
@@ -60,6 +66,18 @@
 
 [Artigo 22.º — Obras por iniciativa de outras entidades](artigo-0022.md)
 
+##### Subsecção III — Execução de obras pelo arrendatário
+
+> Aditado pelo/a Artigo 9.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
+
+[Artigo 22.º-A — Âmbito](artigo-0022-a.md)
+
+[Artigo 22.º-B — Execução de intimação](artigo-0022-b.md)
+
+[Artigo 22.º-C — Comunicações ao senhorio](artigo-0022-c.md)
+
+[Artigo 22.º-D — Compensação](artigo-0022-d.md)
+
 #### Secção III — Regime especial transitório
 
 ##### Subsecção I — Disposições gerais
@@ -73,6 +91,8 @@
 [Artigo 25.º — Denúncia do contrato com arrendatário com idade igual ou superior a 65 anos ou com deficiência com grau de incapacidade igual ou superior a 60 %](artigo-0025.md)
 
 [Artigo 26.º — Suspensão do contrato para remodelação ou restauro](artigo-0026.md)
+
+[Artigo 26.º-A — Suspensão da execução do contrato para remodelação ou restauro profundos](artigo-0026-a.md)
 
 [Artigo 27.º — Actualização da renda](artigo-0027.md)
 
