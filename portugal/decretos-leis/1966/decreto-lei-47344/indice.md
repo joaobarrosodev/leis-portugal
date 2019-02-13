@@ -2660,6 +2660,8 @@
 
 [Artigo 1067.º — Fim do contrato](anexo/artigo-1067.md)
 
+[Artigo 1067.º-A — Não discriminação no acesso ao arrendamento](anexo/artigo-1067-a.md)
+
 [Artigo 1068.º — Comunicabilidade](anexo/artigo-1068.md)
 
 ##### Subsecção II — Celebração
@@ -2827,6 +2829,8 @@
 [Artigo 1109.º — Locação de estabelecimento](anexo/artigo-1109.md)
 
 [Artigo 1110.º — Duração, denúncia ou oposição à renovação](anexo/artigo-1110.md)
+
+[Artigo 1110.º-A — Disposições especiais relativas à denúncia e oposição da renovação pelo senhorio](anexo/artigo-1110-a.md)
 
 [Artigo 1111.º — Obras](anexo/artigo-1111.md)
 

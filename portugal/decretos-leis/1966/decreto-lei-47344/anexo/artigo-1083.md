@@ -20,6 +20,10 @@ e) A cessão, total ou parcial, temporária ou permanente e onerosa ou gratuita,
 
 5 - É fundamento de resolução pelo arrendatário, designadamente, a não realização pelo senhorio de obras que a este caibam, quando tal omissão comprometa a habitabilidade do locado e, em geral, a aptidão deste para o uso previsto no contrato.
 
+6 - No caso previsto no n.º 4, o senhorio apenas pode resolver o contrato se tiver informado o arrendatário, por carta registada com aviso de receção, após o terceiro atraso no pagamento da renda, de que é sua intenção pôr fim ao arrendamento naqueles termos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
+
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 43/2017 - Diário da República n.º 114/2017, Série I de 2017-06-14](https://diariodarepublica.pt/dr/detalhe/lei/43-2017-107514240), em vigor a partir de 2017-06-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
