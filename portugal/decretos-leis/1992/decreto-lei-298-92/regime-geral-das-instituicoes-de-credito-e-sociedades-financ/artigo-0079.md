@@ -14,11 +14,15 @@ d) Ao Fundo de Garantia de Depósitos, ao Sistema de Indemnização aos Investid
 
 e) Às autoridades judiciárias, no âmbito de um processo penal;
 
-f) À administração tributária, no âmbito das suas atribuições;
+f) Às comissões parlamentares de inquérito da Assembleia da República, no estritamente necessário ao cumprimento do respetivo objeto, o qual inclua especificamente a investigação ou exame das ações das autoridades responsáveis pela supervisão das instituições de crédito ou pela legislação relativa a essa supervisão;
 
-g) Quando exista outra disposição legal que expressamente limite o dever de segredo.
+g) À administração tributária, no âmbito das suas atribuições;
+
+h) Quando exista outra disposição legal que expressamente limite o dever de segredo.
 
 3 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/15-2019-119397717), em vigor a partir de 2019-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2017 - Diário da República n.º 227/2017, Série I de 2017-11-24](https://diariodarepublica.pt/dr/detalhe/lei/109-2017-114248651), em vigor a partir de 2017-11-25
 

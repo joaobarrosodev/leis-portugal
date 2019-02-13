@@ -10,7 +10,7 @@ c) Pessoas encarregadas do controlo legal das contas e auditores externos de ins
 
 d) Autoridades de supervisão e de resolução dos Estados membros da União Europeia, quanto às informações necessárias ao exercício, respetivamente, das funções de supervisão e resolução de instituições de crédito e instituições financeiras;
 
-e) [Revogada.]
+e) [Revogada];
 
 f) Bancos centrais do Sistema Europeu de Bancos Centrais e outros organismos com uma função similar na sua qualidade de autoridades monetárias, caso as informações sejam relevantes para o exercício das respetivas tarefas legais, nomeadamente a aplicação da política monetária e a correspondente provisão de liquidez, a fiscalização dos sistemas de pagamento, compensação e liquidação e a salvaguarda da estabilidade do sistema financeiro;
 
@@ -38,7 +38,11 @@ d) A Autoridade Europeia dos Seguros e Pensões Complementares de Reforma, criad
 
 e) O membro do Governo responsável pela área das finanças, quando a troca dessas informações esteja relacionada com a aplicação de medidas de resolução, bem como quando respeite a uma decisão ou matéria que exija, nos termos da lei, a notificação ou consulta daquele membro do Governo ou possa implicar a utilização de fundos públicos;
 
-f) A administração tributária, no âmbito das suas atribuições.
+f) A administração tributária, no âmbito das suas atribuições;
+
+g) As comissões parlamentares de inquérito da Assembleia da República, no estritamente necessário ao cumprimento do respetivo objeto;
+
+h) A Assembleia da República nos estritos termos previstos em regime legal especial de transparência e escrutínio de operações de capitalização, resolução, nacionalização ou liquidação de instituições de crédito com recurso, direto ou indireto, a fundos públicos.
 
 3 - O Banco de Portugal pode trocar informações, no âmbito de acordos de cooperação que haja celebrado, com autoridades de supervisão de Estados que não sejam membros da União Europeia, em regime de reciprocidade, quanto às informações necessárias à supervisão, em base individual ou consolidada, das instituições de crédito com sede em Portugal e das instituições de natureza equivalente com sede naqueles Estados.
 
@@ -58,9 +62,13 @@ d) No âmbito de ações judiciais que tenham por objeto decisões tomadas pelo 
 
 e) Para efeitos da política monetária e do funcionamento ou supervisão dos sistemas de pagamento;
 
-f) Para assegurar o funcionamento correto dos sistemas de compensação em caso de incumprimento, ainda que potencial, por parte dos intervenientes nesse mercado.
+f) Para assegurar o funcionamento correto dos sistemas de compensação em caso de incumprimento, ainda que potencial, por parte dos intervenientes nesse mercado;
+
+g) No âmbito de inquéritos parlamentares cujo objeto inclua especificamente a investigação ou exame das ações das autoridades responsáveis pela supervisão das instituições de crédito ou pela legislação relativa a essa supervisão.
 
 7 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado-Membro da União Europeia ou de países não membros com o consentimento expresso dessas entidades e, se for o caso, exclusivamente para os efeitos autorizados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/15-2019-119397717), em vigor a partir de 2019-02-13
 
 > Alterado pelo/a Artigo 304.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
