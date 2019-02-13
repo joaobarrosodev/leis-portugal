@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-03-31 | Decreto Legislativo Regional n.º 8/2015/A |
 | 2017-04-18 | Decreto Legislativo Regional n.º 3/2017/A |
 | 2018-01-08 | Decreto Legislativo Regional n.º 1/2018/A |
+| 2019-02-13 | Decreto Legislativo Regional n.º 6/2019/A |
