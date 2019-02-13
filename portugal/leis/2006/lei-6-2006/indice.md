@@ -38,7 +38,17 @@
 
 [Artigo 13.º — Legitimidade](artigo-0013.md)
 
-#### Secção III — Despejo
+#### Secção III — Assédio no arrendamento
+
+> Aditado pelo/a Artigo 2.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714), em vigor a partir de 2019-02-13
+
+[Artigo 13.º-A — Proibição de assédio](artigo-0013-a.md)
+
+[Artigo 13.º-B — Intimação para tomar providências](artigo-0013-b.md)
+
+#### Secção IV — Resolução de litígios
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714)
 
 ##### Subsecção I — Ações judiciais
 
@@ -92,11 +102,15 @@
 
 [Artigo 15.º-S — Disposições finais](artigo-0015-s.md)
 
-#### Secção IV — Justo impedimento
+#### Secção V — Justo impedimento
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714)
 
 [Artigo 16.º — Invocação de justo impedimento](artigo-0016.md)
 
-#### Secção V — Consignação em depósito
+#### Secção VI — Consignação em depósito
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714)
 
 [Artigo 17.º — Depósito das rendas](artigo-0017.md)
 
@@ -112,7 +126,9 @@
 
 [Artigo 23.º — Falsidade da declaração](artigo-0023.md)
 
-#### Secção VI — Determinação da renda
+#### Secção VII — Determinação da renda
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714)
 
 [Artigo 24.º — Coeficiente de actualização](artigo-0024.md)
 
