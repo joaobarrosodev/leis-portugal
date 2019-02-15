@@ -22,4 +22,8 @@ b) Ao Secretariado do órgão de coordenação a que se refere o n.º 3 do artig
 
 7 - Para efeitos da aplicação das regras e procedimentos de cooperação administrativa introduzidos pelo presente decreto-lei no âmbito da troca automática obrigatória de informações com jurisdições não integrantes da União Europeia, nos termos do n.º 3, a expressão «Estado-Membro» deve entender-se, salvo disposição em contrário, como substituída por «jurisdição participante» que tenha adotado a Norma Comum de Comunicação.
 
+8 - Os procedimentos de identificação de contas e de diligência devida e os requisitos gerais de comunicação à Autoridade Tributária e Aduaneira estabelecidos no Decreto-Lei n.º 61/2013, de 10 de maio, e respetivo anexo, devem ser aplicados, com as necessárias adaptações, pelas instituições financeiras reportantes em relação a titulares ou beneficiários de contas financeiras que sejam residentes em território nacional, em conformidade com o disposto no artigo 10.º-A
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/lei/17-2019-119556787), em vigor a partir de 2019-02-15
+
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 98/2017 - Diário da República n.º 163/2017, Série I de 2017-08-24](https://diariodarepublica.pt/dr/detalhe/lei/98-2017-108051987), em vigor a partir de 2017-08-25, produz efeitos a partir de 2017-01-01

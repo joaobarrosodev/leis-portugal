@@ -28,6 +28,8 @@
 
 [Artigo 10.º — Alteração ao Regime Complementar do Procedimento de Inspeção Tributária e Aduaneira](artigo-0010.md)
 
+[Artigo 10.º-A — Regime de comunicação obrigatória de informações relativas a contas financeiras cujos titulares ou beneficiários sejam residentes em território nacional](artigo-0010-a.md)
+
 ### Capítulo IV — Disposições finais
 
 [Artigo 11.º — Fontes auxiliares à interpretação das normas](artigo-0011.md)

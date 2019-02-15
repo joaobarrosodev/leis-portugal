@@ -6,6 +6,8 @@ a) Aprova a regulamentação complementar prevista no artigo 16.º do Regime de 
 
 b) Transpõe para a ordem jurídica interna a Diretiva 2014/107/UE do Conselho, de 9 de dezembro de 2014, que altera a Diretiva 2011/16/UE no que respeita à troca automática de informações obrigatória no domínio da fiscalidade.
 
+c) Estabelece o regime de comunicação obrigatória de informações financeiras relativas a contas financeiras cujos titulares ou beneficiários sejam residentes em território nacional.
+
 2 - Para efeitos do disposto no número anterior, o presente decreto-lei:
 
 a) Regulamenta as regras, procedimentos e prazos complementares necessários à implementação do RCIF;
@@ -19,3 +21,7 @@ d) Introduz um mecanismo de troca automática e recíproca de informações fina
 e) Altera o Regime Geral das Infrações Tributárias, aprovado pela Lei n.º 15/2001, de 5 de junho, definindo o quadro sancionatório a aplicar em caso de incumprimento, omissões ou inexatidões nos procedimentos de comunicação e diligência devida e demais obrigações que são impostas às instituições financeiras reportantes;
 
 f) Altera o Regime Complementar do Procedimento de Inspeção Tributária e Aduaneira, aprovado pelo Decreto-Lei n.º 413/98, de 31 de dezembro, alterado pelas Leis n.os 32-B/2002, de 30 de dezembro, 50/2005, de 30 de agosto, e 53-A/2006, de 29 de dezembro, pelo Decreto-Lei n.º 6/2013, de 17 de janeiro, pela Lei n.º 75-A/2014, de 30 de setembro, e pelo Decreto-Lei n.º 36/2016, de 1 de julho, dotando a AT dos poderes adequados à verificação do cumprimento das obrigações previstas para as instituições financeiras reportantes.
+
+g) Estabelece um regime de comunicação obrigatória de informações relativas a contas financeiras cujos titulares ou beneficiários sejam residentes em território nacional que sejam qualificáveis como sujeitas a comunicação, em condições equivalentes às previstas nas alíneas c) e d).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/lei/17-2019-119556787), em vigor a partir de 2019-02-15
