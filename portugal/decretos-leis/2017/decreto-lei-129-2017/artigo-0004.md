@@ -6,7 +6,7 @@ a) O princípio da universalidade, que implica que cada uma e todas as pessoas c
 
 b) O princípio da autodeterminação, que preconiza o direito da pessoa com deficiência a viver de forma independente e o direito a decidir sobre a definição e condução da sua própria vida;
 
-c) O princípio da individualização, que implica um planeamento individualizado com pessoa com deficiência, devendo os apoios ser decididos caso a caso, de acordo com as suas necessidades específicas, interesses e preferências;
+c) O princípio da individualização, que implica um planeamento individualizado com a pessoa com deficiência, devendo os apoios ser decididos caso a caso, de acordo com as suas necessidades específicas, interesses e preferências;
 
 d) O princípio da funcionalidade dos apoios, que implica que estes tenham em conta o contexto de vida da pessoa com deficiência, devendo ser os necessários e suficientes para promover a sua autonomia e a plena participação nos diversos contextos de vida;
 
@@ -17,3 +17,5 @@ f) O princípio da cidadania, que implica que a pessoa com deficiência tem dire
 g) O princípio da participação, que implica o direito das pessoas com deficiência de participarem de forma plena e efetiva na sociedade em condições de igualdade com os demais cidadãos e cidadãs;
 
 h) O princípio da igualdade de oportunidades, que implica que os diversos sistemas da sociedade e do meio envolvente, tais como serviços, atividades, informação e documentação, se tornam acessíveis a todos e em especial, às pessoas com deficiência.
+
+> Retificado pelo/a [Declaração de Retificação n.º 40/2017 - Diário da República n.º 226/2017, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2017-114233330), em vigor a partir de 2017-10-10

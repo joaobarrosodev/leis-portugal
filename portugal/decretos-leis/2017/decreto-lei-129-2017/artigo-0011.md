@@ -4,7 +4,7 @@
 
 a) Ser tratada com dignidade, respeito e correção;
 
-b) Ver salvaguardado o seu conforto, bem-estar e segurança, em total respeito pelas condições determinadas pelo próprio, e respeitada a sua integridade psicológica, psicossocial, física, ética e moral;
+b) Ver salvaguardado o seu conforto, bem-estar e segurança, em total respeito pelas condições determinadas pela própria, e respeitada a sua integridade psicológica, psicossocial, física, ética e moral;
 
 c) Ver garantida a confidencialidade dos elementos e informações constantes do seu processo individual;
 
@@ -33,3 +33,5 @@ b) Não utilizar a assistência pessoal para fins estranhos aos estabelecidos no
 c) Prestar toda a colaboração necessária ao desempenho das funções do/a assistente pessoal;
 
 d) Monitorizar e avaliar o desempenho do/a assistente pessoal.
+
+> Retificado pelo/a [Declaração de Retificação n.º 40/2017 - Diário da República n.º 226/2017, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2017-114233330), em vigor a partir de 2017-10-10

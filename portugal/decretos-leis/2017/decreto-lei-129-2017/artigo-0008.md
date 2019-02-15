@@ -22,8 +22,10 @@ i) A data e assinatura dos/as participantes na respetiva elaboração;
 
 j) Compromisso ético celebrado entre o/a assistente pessoal e a pessoa destinatária de assistência pessoal;
 
-k) Declaração sob compromisso de honra do/a assistente pessoal, do cumprimento da condição estabelecida no n.º 3 do artigo 15.º;
+k) Declaração sob compromisso de honra do/a assistente pessoal, do cumprimento da condição estabelecida no n.º 4 do artigo 15.º;
 
 l) Declaração sob compromisso de honra da pessoa destinatária de assistência pessoal do cumprimento das regras estabelecidas no artigo 38.º
 
 2 - A pessoa com deficiência ou incapacidade destinatária da assistência pessoal pode determinar alterações ao plano individualizado de assistência pessoal inicialmente estabelecido, as quais devem dele constar expressamente.
+
+> Retificado pelo/a [Declaração de Retificação n.º 40/2017 - Diário da República n.º 226/2017, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2017-114233330), em vigor a partir de 2017-10-10

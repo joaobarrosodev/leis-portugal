@@ -8,7 +8,7 @@ b) Tipo de organização e regras de funcionamento;
 
 c) Identificação da equipa do CAVI;
 
-d) Indicação de direitos e deveres das pessoas destinatárias assistência pessoal;
+d) Indicação de direitos e deveres das pessoas destinatárias de assistência pessoal;
 
 e) Definição do perfil das pessoas destinatárias de assistência pessoal;
 
@@ -21,3 +21,5 @@ h) Horário de funcionamento e de atendimento;
 i) Sistema de reclamações ou sugestões por parte das pessoas destinatárias.
 
 2 - O regulamento interno deve ser dado a conhecer ao/à destinatário/a da assistência pessoal de forma acessível e compreensível, bem como ao/à assistente pessoal.
+
+> Retificado pelo/a [Declaração de Retificação n.º 40/2017 - Diário da República n.º 226/2017, Série I de 2017-11-23](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2017-114233330), em vigor a partir de 2017-10-10
