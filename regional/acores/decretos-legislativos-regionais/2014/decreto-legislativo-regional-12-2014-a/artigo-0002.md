@@ -6,7 +6,7 @@ a) Subsistema de Incentivos para o Fomento da Base Económica de Exportação;
 
 b) Subsistema de Incentivos para a Internacionalização;
 
-c) Subsistema de Incentivos para o Urbanismo Sustentável Integrado;
+c) (Revogada);
 
 d) Subsistema de Incentivos para a Qualificação e Inovação;
 
@@ -22,7 +22,7 @@ a) Fomento da Base Económica de Exportação - alargamento da base económica d
 
 b) Internacionalização - impulsionamento da penetração e do posicionamento das empresas regionais nos mercados exteriores à Região, mediante compensação dos custos adicionais decorrentes da sua condição ultraperiférica;
 
-c) Urbanismo Sustentável Integrado - reposicionamento das atividades empresariais, dos centros urbanos, assim como a revitalização de serviços públicos integrados em áreas limitadas, nas vertentes da eficiência energética, qualidade ambiental, redes de comunicação, mobilidade, transportes e atratividade turística;
+c) (Revogada).
 
 d) Qualificação e Inovação - promoção da inovação junto das empresas regionais pela via da produção de novos ou melhorados bens e serviços, de novos processos de produção, de novos modelos organizacionais ou de estratégias de marketing, que aumentem a capacidade de criação de valor acrescentado das empresas regionais e o reforço da orientação para os mercados exteriores à Região;
 
@@ -31,3 +31,5 @@ e) Empreendedorismo Qualificado e Criativo - estímulo ao aparecimento de novos 
 f) Desenvolvimento Local - incentivo à realização de projetos de investimento de modernização dos estabelecimentos existentes, dinamização do mercado interno e expansão da capacidade produtiva das empresas regionais;
 
 g) Eficiência Empresarial - promoção da melhoria das condições gerais de competitividade das empresas regionais, no seu todo ou a nível de um setor ou grupo de setores, incentivando a realização de projetos que se desenvolvam nas tipologias de ações coletivas de eficiência empresarial ou constituição de clusters.
+
+> Alterado pelo/a Artigo 50.º do/a [Decreto Legislativo Regional n.º 1/2018/A - Diário da República n.º 2/2018, Série I de 2018-01-03](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2018-114440373), em vigor a partir de 2018-01-01

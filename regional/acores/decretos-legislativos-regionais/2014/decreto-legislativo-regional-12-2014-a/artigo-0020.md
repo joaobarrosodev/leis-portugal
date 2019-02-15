@@ -6,8 +6,22 @@
 
 a) O diretor regional com competência em matéria de apoio ao investimento e competitividade, que preside;
 
-b) Dois representantes da Câmara do Comércio e Indústria dos Açores;
+b) Diretor regional com competência em matéria de emprego e qualificação profissional;
 
-c) Um representante da SDEA, EPER.
+c) Diretor regional com competência em matéria de turismo;
+
+d) Diretor regional com competência em matéria de ciência e tecnologia;
+
+e) Diretor regional com competência em matéria de energia;
+
+f) Um representante da Sociedade de Desenvolvimento Empresarial dos Açores (SDEA), EPER;
+
+g) Dois representantes da Câmara do Comércio e Indústria dos Açores;
+
+h) Um representante da Associação dos Industriais de Construção Civil e Obras Públicas dos Açores;
+
+i) Um representante de cada uma das centrais sindicais.
 
 3 - A Comissão de Acompanhamento reúne, ordinariamente, com periodicidade semestral, podendo reunir, extraordinariamente, mediante pedido de qualquer dos seus elementos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2019/A - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2019-117821874), em vigor a partir de 2019-02-15

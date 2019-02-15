@@ -22,7 +22,7 @@ i) Preparar o contrato de concessão de incentivos ou o termo de aceitação;
 
 j) Analisar os pedidos de pagamento de incentivo na vertente documental, contabilística e financeira;
 
-k) Acompanhar a execução dos projetos, bem como promover a verificação física dos investimentos;
+k) Acompanhar a execução dos projetos, promover a verificação física dos investimentos, assim como acompanhar a efetiva criação, preenchimento e manutenção dos postos de trabalho previstos no projeto/atividade, incluindo a verificação dos respetivos contratos de trabalho;
 
 l) Elaborar as propostas de pagamento;
 
@@ -39,5 +39,7 @@ q) Efetuar a gestão dos reembolsos do incentivo reembolsável ou, quando aplic�
 2 - No decorrer da avaliação das candidaturas, podem ser solicitados ao promotor esclarecimentos complementares, a prestar no prazo máximo de dez dias úteis, decorrido o qual, a ausência de resposta significa a desistência da candidatura.
 
 3 - Os prazos previstos nas alíneas e) e g) do n.º 1 suspendem-se sempre que, nos termos do número anterior, sejam solicitados esclarecimentos complementares.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 2/2019/A - Diário da República n.º 11/2019, Série I de 2019-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2019-117821874), em vigor a partir de 2019-02-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 9/2016/A - Diário da República n.º 96/2016, Série I de 2016-05-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2016-74454667), em vigor a partir de 2016-05-19
