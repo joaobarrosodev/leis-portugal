@@ -2,7 +2,7 @@
 
 1 - A quota de sarda (Scomber scombrus) atribuída a Portugal nos termos da regulamentação europeia aplicável é repartida, anualmente, do seguinte modo:
 
-a) 12,5% é atribuída à frota do largo licenciada para operar no Atlântico Norte;
+a) 12,5 % é atribuída à frota do largo licenciada para operar no Atlântico Norte, nos termos do despacho anual de repartição de quotas;
 
 b) 65 % é atribuída às embarcações autorizadas a operar com arrasto, com malhagem 65-69 mm e/ou 70 mm, na zona VIIIc do CIEM, ao abrigo do Acordo Luso-Espanhol, nos termos do artigo seguinte;
 
@@ -17,5 +17,7 @@ d) 6 % é atribuída à frota local e costeira licenciada para operar apenas nas
 4 - Sem prejuízo dos números anteriores, a captura desta espécie fora das águas sob jurisdição nacional por embarcações não abrangidas pela alínea b) do n.º 1 e pelo n.º 3 fica limitada a capturas acessórias até 5 % do total do pescado a bordo.
 
 5 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 62/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/portaria/62-2019-119556797), em vigor a partir de 2019-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 322/2016 - Diário da República n.º 240/2016, Série I de 2016-12-16](https://diariodarepublica.pt/dr/detalhe/portaria/322-2016-105371774), em vigor a partir de 2016-12-17
