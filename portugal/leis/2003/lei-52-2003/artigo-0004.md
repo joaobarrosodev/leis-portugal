@@ -12,19 +12,21 @@
 
 6 - Quem, por qualquer meio, recrutar outrem para a prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 2 a 5 anos.
 
-7 - Quem, por qualquer meio, treinar ou instruir outrem sobre o fabrico ou a utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou sobre outros métodos e técnicas específicos para a prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 2 a 5 anos.
+7 - Quem, por qualquer meio, treinar ou instruir outrem, receber de outrem ou adquirir por si próprio treino, instrução ou conhecimentos, sobre o fabrico ou a utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou sobre outros métodos e técnicas específicos para a prática dos factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão de 2 a 5 anos.
 
 8 - Quem, em reunião pública, através de meio de comunicação social, por divulgação de escrito ou outro meio de reprodução técnica, recompensar ou louvar outra pessoa, grupo, organização ou associação pela prática dos factos previstos no n.º 1 do artigo 2.º, de forma adequada a criar perigo da prática de outro crime da mesma espécie, é punido com pena de prisão até 3 anos ou com pena de multa até 360 dias.
 
 9 - Quando os factos previstos no número anterior forem praticados por meios de comunicação eletrónica, acessíveis por Internet, o agente é punido com pena de prisão até 4 anos ou com pena de multa até 480 dias.
 
-10 - Quem, por qualquer meio, viajar ou tentar viajar para um território diferente do seu Estado de residência ou nacionalidade, com vista ao treino, apoio logístico ou instrução de outrem para a prática de factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão até 5 anos.
+10 - Quem, por qualquer meio, viajar ou tentar viajar para um território diferente do seu Estado de residência ou nacionalidade, com vista a dar, receber ou adquirir por si próprio apoio logístico, treino, instrução ou conhecimentos, sobre o fabrico ou a utilização de explosivos, armas de fogo ou outras armas e substâncias nocivas ou perigosas, ou sobre outros métodos e técnicas específicas para a prática de factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão até 5 anos.
 
 11 - Quem, por qualquer meio, viajar ou tentar viajar para um território diferente do seu Estado de residência ou nacionalidade, com vista à adesão a uma organização terrorista ou ao cometimento de factos previstos no n.º 1 do artigo 2.º, com a intenção nele referida, é punido com pena de prisão até 5 anos.
 
-12 - Quem organizar, financiar ou facilitar a viagem ou tentativa de viagem previstas nos números anteriores, é punido com pena de prisão até 4 anos.
+12 - Quem organizar ou facilitar a viagem ou tentativa de viagem previstas nos números anteriores, é punido com pena de prisão até 4 anos.
 
 13 - A pena pode ser especialmente atenuada ou não ter lugar a punição se o agente abandonar voluntariamente a sua actividade, afastar ou fizer diminuir consideravelmente o perigo por ela provocado, impedir que o resultado que a lei quer evitar se verifique, ou auxiliar concretamente na recolha das provas decisivas para a identificação ou a captura de outros responsáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 16/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/lei/16-2019-119556786), em vigor a partir de 2019-02-15
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 60/2015 - Diário da República n.º 121/2015, Série I de 2015-06-24](https://diariodarepublica.pt/dr/detalhe/lei/60-2015-67579527), em vigor a partir de 2015-06-25
 
