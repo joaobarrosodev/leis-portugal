@@ -19,5 +19,3 @@ e) Livro de registo de mercadorias, matérias-primas e de consumo, de produtos f
 4 - A Direcção-Geral dos Impostos pode em qualquer altura obrigar os sujeitos passivos referidos nos n.os 2 e 3 a adoptar os livros mencionados no n.º 1.
 
 5 - Os livros a que se referem os n.os 2 e 3 do artigo 116.º do Código do IRS substituem os livros referidos no presente artigo.
-
-> Nota: [Artigo 18.º, Decreto-Lei n.º 49/2025 - Diário da República n.º 61/2025, Série I de 2025-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2025-912653926) A alteração ao presente artigo, é aplicável às operações, passivas e ativas, realizadas a partir de 1 de julho de 2025.

@@ -8,4 +8,6 @@ a) No estabelecimento escolhido para a centralização devem manter-se os regist
 
 b) Devem existir registos dos movimentos de cada estabelecimento, incluindo os efectuados entre si.
 
-3 - O estabelecimento escolhido para a centralização deve ser o indicado para efeitos do IRS ou IRC.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16

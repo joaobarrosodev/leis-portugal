@@ -126,6 +126,8 @@
 
 [Artigo 35.º — Apresentação das declarações](anexo-iv/artigo-0035.md)
 
+[Artigo 35.º-A — Delimitação de competências em matéria de faturação](anexo-iv/artigo-0035-a.md)
+
 [Artigo 36.º — Prazo de emissão e formalidades das faturas](anexo-iv/artigo-0036.md)
 
 [Artigo 37.º — Repercussão do imposto](anexo-iv/artigo-0037.md)
