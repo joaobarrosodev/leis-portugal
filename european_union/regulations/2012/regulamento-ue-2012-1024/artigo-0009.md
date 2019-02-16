@@ -6,7 +6,7 @@
 
 3. Cada interveniente no IMI concede e revoga, se for caso disso, os devidos direitos de acesso aos respetivos utilizadores do IMI no domínio do mercado interno para o qual é competente.
 
-4. A Comissão e os Estados-Membros criam os meios adequados para garantir que os utilizadores do IMI sejam autorizados a aceder aos dados pessoais tratados no IMI unicamente com base no princípio da necessidade de tomar conhecimento e no domínio ou domínios do mercado interno para os quais lhes foram concedidos direitos de acesso nos termos do n.º 3.
+4. Os Estados-Membros, a Comissão e os órgãos e organismos da União devem criar os meios adequados para assegurar que os utilizadores do IMI só sejam autorizados a aceder aos dados pessoais tratados no IMI com base no princípio da necessidade de conhecer, e no domínio ou domínios do mercado interno para os quais lhes tenham sido concedidos direitos de acesso nos termos do n.º 3.
 
 5. É proibido utilizar dados pessoais tratados no IMI para um fim específico de uma forma que seja incompatível com esse fim inicial, salvo se explicitamente previsto na legislação nacional, de acordo com o direito da União.
 

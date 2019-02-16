@@ -92,26 +92,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0001)) JO L 18 de 21.1.1997, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0001)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0002)) JO L 178 de 17.7.2000, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0003)) JO L 178 de 17.7.2000, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0003)) JO L 364 de 9.12.2004, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0004)) JO L 364 de 9.12.2004, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0004)) JO L 376 de 27.12.2006, p. 36.
+> ([^4^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0005)) JO L 376 de 27.12.2006, p. 36.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0005)) JO L 255 de 30.9.2005, p. 22.
+> ([^5^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0006)) JO L 255 de 30.9.2005, p. 22.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0006)) JO L 88 de 4.4.2011, p. 45.
+> ([^6^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0007)) JO L 88 de 4.4.2011, p. 45.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0007)) JO L 316 de 29.11.2011, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0008)) JO L 316 de 29.11.2011, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0008)) JO L 331 de 15.12.2001, p. 79.
+> ([^8^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0009)) JO L 331 de 15.12.2001, p. 79.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0009)) JO L 18 de 21.1.1997, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0010)) JO L 18 de 21.1.1997, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0010)) JO L 159 de 28.5.2014, p. 11.
+> ([^10^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0011)) JO L 159 de 28.5.2014, p. 11.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0011)) JO L 159 de 28.5.2014, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0012)) JO L 159 de 28.5.2014, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/4c55f451-259e-420a-95bc-770e3c492725.0015.02/DOC_1#src.E0012)) JO L 252 de 16.9.2016, p. 53.
+> ([^12^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0013)) JO L 200 de 26.7.2016, p. 1.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0014)) JO L 252 de 16.9.2016, p. 53.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0015)) JO L 119 de 4.5.2016, p. 1.
+
+> ([^15^](http://publications.europa.eu/resource/cellar/b399f1da-6ce2-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#src.E0016)) JO L 295 de 21.11.2018, p. 39.

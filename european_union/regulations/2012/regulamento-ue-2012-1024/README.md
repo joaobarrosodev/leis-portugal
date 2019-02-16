@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-17 | DIRETIVA 2013/55/UE |
 | 2014-06-17 | DIRETIVA 2014/60/UE e mais 1 ato |
 | 2017-01-01 | REGULAMENTO (UE) 2016/1628 |
+| 2019-02-16 | REGULAMENTO (UE) 2016/1191 e mais 1 ato |

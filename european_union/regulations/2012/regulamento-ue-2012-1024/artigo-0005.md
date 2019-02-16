@@ -4,9 +4,9 @@ Para efeitos do presente regulamento, são aplicáveis as definições constante
 
 Além disso, aplicam-se também as definições seguintes:
 
-a) «IMI», a ferramenta eletrónica fornecida pela Comissão para facilitar a cooperação administrativa entre as autoridades competentes dos Estados-Membros e entre estas e a Comissão;
+a) «IMI», a ferramenta eletrónica fornecida pela Comissão para facilitar a cooperação administrativa entre os intervenientes no IMI;
 
-b) «Cooperação administrativa», a colaboração entre as autoridades competentes dos Estados-Membros ou entre estas e a Comissão, através do intercâmbio e do tratamento de informações, incluindo notificações e alertas, ou da prestação de assistência mútua, nomeadamente para a resolução de problemas, tendo em vista uma melhor aplicação do direito da União;
+b) «Cooperação administrativa», a colaboração entre os intervenientes no IMI através do intercâmbio e do tratamento de informações para efeitos de uma melhor aplicação do direito da União;
 
 c) «Domínio do mercado interno», um domínio legislativo ou funcional do mercado interno, na aceção do artigo 26.º, n.º 2, do TFUE, no âmbito do qual o IMI é utilizado nos termos do artigo 3.º do presente regulamento;
 
@@ -16,7 +16,7 @@ e) «Coordenador do IMI», um organismo designado por um Estado-Membro para dese
 
 f) «Autoridade competente», um organismo estabelecido a nível nacional, regional ou local, registado no IMI, com responsabilidades específicas em matéria de aplicação da legislação nacional ou dos atos da União cuja lista consta do anexo em um ou mais domínios do mercado interno;
 
-g) «Intervenientes no IMI», as autoridades competentes, os coordenadores do IMI e a Comissão;
+g) «Intervenientes no IMI», as autoridades competentes, os coordenadores do IMI, a Comissão e os órgãos e organismos da União;
 
 h) «Utilizador do IMI», uma pessoa singular que trabalhe sob a autoridade de um interveniente no IMI e que esteja registada no IMI em nome deste último;
 
