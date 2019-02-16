@@ -22,15 +22,17 @@ b) Outro, que igualmente acompanha os bens, à inspeção tributária, sendo rec
 
 c) O terceiro, ao remetente dos bens.
 
-6 - Sem prejuízo do disposto no artigo 52.º do Código do IVA, devem ser mantidos em arquivo, até ao final do 2.º ano seguinte ao da emissão, os exemplares dos documentos de transporte destinados ao remetente e ao destinatário, bem como os destinados à inspecção tributária que não tenham sido recolhidos pelos serviços competentes.
+6 - Sem prejuízo do disposto no artigo 52.º do Código do IVA, devem ser mantidos em arquivo, até ao final do 4.º ano seguinte ao da sua emissão, os exemplares dos documentos de transporte destinados ao remetente e ao destinatário, bem como os destinados à inspeção tributária que não tenham sido recolhidos pelos serviços competentes.
 
-7 - Nos casos referidos nas alíneas a) a d) do n.º 1 do artigo anterior, consideram-se exibidos os documentos comunicados à AT desde que apresentado o código atribuído de acordo com o n.º 7 do mesmo artigo.
+7 - Nos casos referidos nas alíneas a), b) e d) do n.º 1 do artigo anterior, consideram-se exibidos os documentos comunicados à AT desde que apresentado o código atribuído de acordo com o n.º 7 do mesmo artigo.
 
 8 - Sempre que exigidos os documentos de transporte ou de aquisição relativos aos bens encontrados nos locais referidos na alínea a) do n.º 2 do artigo 2.º, cujo transporte ou circulação tenha estado sujeita à disciplina do presente diploma, e o sujeito passivo ou detentor dos bens alegue que o documento exigido não está disponível no local, por este ser diferente da sua sede ou domicílio fiscal ou do local de centralização da escrita, notificar-se-á aquele para no prazo de cinco dias úteis proceder à sua apresentação, sob pena da aplicação da respectiva penalidade.
 
 9 - Relativamente aos bens sujeitos a fácil deterioração, o documento exigido no número anterior deve ser exibido de imediato.
 
 10 - Se for ultrapassado o prazo estabelecido no n.º 6, considera-se exibido o documento exigido nos termos do n.º 8 caso os bens em causa se encontrem devidamente registados no inventário final referente ao último exercício económico.
+
+> Alterado pelo/a Artigo 40.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
 
 > Alterado pelo/a Artigo 202.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

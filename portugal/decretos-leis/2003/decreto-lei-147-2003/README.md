@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-01-01 | Lei n.º 66-B/2012 e mais 1 ato |
 | 2014-01-01 | Lei n.º 83-C/2013 |
 | 2015-01-01 | Lei n.º 82-B/2014 |
+| 2019-02-16 | Decreto-Lei n.º 28/2019 |
