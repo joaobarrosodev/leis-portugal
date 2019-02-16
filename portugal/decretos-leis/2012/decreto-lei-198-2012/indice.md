@@ -12,6 +12,8 @@
 
 [Artigo 4.º — Aditamento ao Estatuto dos Benefícios Fiscais](artigo-0004.md)
 
+[Artigo 4.º-A — Incentivo não fiscal](artigo-0004-a.md)
+
 [Artigo 5.º — Conservação dos dados pessoais comunicados](artigo-0005.md)
 
 [Artigo 6.º — Confidencialidade e segurança da informação](artigo-0006.md)
