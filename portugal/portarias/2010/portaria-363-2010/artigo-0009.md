@@ -18,6 +18,8 @@ b) Registar os documentos numa série específica, em base de dados, no rolo int
 
 2 - Os documentos emitidos, em modo de treino, pelos equipamentos ou programas de faturação não certificados, devem conter menção expressa de tal facto.
 
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 340/2013 - Diário da República n.º 227/2013, Série I de 2013-11-22](https://diariodarepublica.pt/dr/detalhe/portaria/340-2013-503842), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 160/2013 - Diário da República n.º 79/2013, Série I de 2013-04-23](https://diariodarepublica.pt/dr/detalhe/portaria/160-2013-260384), em vigor a partir de 2013-04-28
