@@ -52,6 +52,8 @@ e) O modelo de dados e dicionário permitindo identificar o conteúdo das estrut
 
 7 - Nos casos em que, ao longo do período legalmente previsto de conservação da informação, tenham sido usados diferentes sistemas ou diferentes versões do mesmo sistema, a documentação prevista no número anterior deverá estar disponível, para cada sistema ou versão, nas mesmas condições de acessibilidade e legibilidade.
 
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
+
 > Alterado pelo/a Artigo 189.º do/a [Lei n.º 83-C/2013 - Diário da República n.º 253/2013, 1º Suplemento, Série I de 2013-12-31](https://diariodarepublica.pt/dr/detalhe/lei/83-c-2013-164404), em vigor a partir de 2014-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01
