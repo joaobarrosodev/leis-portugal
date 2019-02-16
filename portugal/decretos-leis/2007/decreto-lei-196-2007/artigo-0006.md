@@ -15,3 +15,5 @@ c) Cópia dos dados para suporte lógico de arquivamento.
 4 - Em qualquer das acções mencionadas no número anterior, o sujeito passivo apoia a administração tributária no exercício do direito de acesso à informação, designadamente através da instrução sobre os procedimentos a adoptar para aceder ao sistema informático de apoio à facturação e para consultar os dados arquivados.
 
 5 - Nos casos em que se mostre exigível, para efeitos do cumprimento do regime de bens em circulação objecto de transacções entre sujeitos passivos de IVA, aprovado pelo Decreto-Lei n.º 147/2003, de 11 de Julho, alterado pelo Decreto-Lei n.º 238/2000, de 20 de Dezembro, deve ser garantida a reprodução em suporte de papel das facturas ou documentos equivalentes emitidos por via electrónica.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16

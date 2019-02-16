@@ -9,3 +9,5 @@ b) A execução de funcionalidades destinadas a prevenir a criação indevida e 
 c) A recuperação dos dados em caso de incidente;
 
 d) A reprodução de cópias legíveis e inteligíveis dos dados registados.
+
+> Revogado pelo/a Artigo 44.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
