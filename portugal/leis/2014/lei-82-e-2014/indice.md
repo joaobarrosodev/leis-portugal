@@ -404,7 +404,7 @@
 
 [Artigo 117.º — Obrigações contabilísticas](anexo/artigo-0117.md)
 
-[Artigo 118.º — Centralização, arquivo e escrituração](anexo/artigo-0118.md)
+[Artigo 118.º — Faturação e arquivo](anexo/artigo-0118.md)
 
 [Artigo 119.º — Comunicação de rendimentos e retenções](anexo/artigo-0119.md)
 

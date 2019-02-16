@@ -1,5 +1,7 @@
-###### Artigo 118.º — Centralização, arquivo e escrituração
+###### Artigo 118.º — Faturação e arquivo
 
-1 - Os sujeitos passivos são obrigados a centralizar a contabilidade ou a escrituração referidas nos artigos anteriores no seu domicílio fiscal ou em estabelecimento estável ou instalação situados em território português, devendo neste último caso indicar, na declaração de início ou na declaração de alterações, a sua localização.
+1 - Sem prejuízo das obrigações previstas no presente Código, os sujeitos passivos titulares de rendimentos da categoria B estão sujeitos às obrigações de faturação, de emissão de recibo e de arquivo nos termos previstos no Código do IVA e no Decreto-Lei n.º 28/2019, de 15 de fevereiro.
 
-2 - Os sujeitos passivos são obrigados a conservar em boa ordem os livros, registos contabilísticos e respetivos documentos de suporte durante 12 anos.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 38.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
