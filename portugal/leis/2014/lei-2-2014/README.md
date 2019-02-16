@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-03-03 | Lei n.º 8/2018 |
 | 2018-06-20 | Decreto-Lei n.º 45/2018 |
 | 2019-01-01 | Declaração de Retificação n.º 6/2019 e mais 1 ato |
+| 2019-02-16 | Decreto-Lei n.º 28/2019 |

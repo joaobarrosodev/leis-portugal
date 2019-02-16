@@ -408,7 +408,7 @@
 
 [Artigo 124.º — Regime simplificado de escrituração](anexo/artigo-0124.md)
 
-[Artigo 125.º — Centralização da contabilidade ou da escrituração](anexo/artigo-0125.md)
+[Artigo 125.º — Faturação e arquivo](anexo/artigo-0125.md)
 
 [Artigo 126.º — Representação de entidades não residentes](anexo/artigo-0126.md)
 

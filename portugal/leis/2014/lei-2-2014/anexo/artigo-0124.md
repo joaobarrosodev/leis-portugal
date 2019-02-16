@@ -14,4 +14,6 @@ c) Registo de inventário, em 31 de dezembro, dos bens suscetíveis de gerarem g
 
 4 - (Revogado.)
 
-5 - É aplicável à escrituração referida no n.º 1 e, bem assim, à contabilidade organizada nos termos do n.º 2 o disposto nos n.os 2 a 6 do artigo anterior.
+5 - É aplicável à escrituração referida no n.º 1 e, bem assim, à contabilidade organizada nos termos do n.º 2 o disposto nos n.os 2 e 3 do artigo anterior e no Decreto-Lei n.º 28/2019, de 15 de fevereiro.
+
+> Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
