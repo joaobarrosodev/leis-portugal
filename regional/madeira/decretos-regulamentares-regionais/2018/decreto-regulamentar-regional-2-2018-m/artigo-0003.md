@@ -14,7 +14,7 @@ e) Aprovar ou submeter à aprovação do Conselho de Governo, conforme a lei vig
 
 f) Autorizar ou submeter à autorização do Conselho do Governo a adjudicação e a celebração de quaisquer contratos no âmbito do regime jurídico vigente para a contratação pública;
 
-g) Instaurar processos de contraordenação do setor ou setores afetos à Secretaria Regional dos Equipamentos e Infraestruturas;
+g) Instaurar e decidir nos processos de contraordenação do setor ou setores afetos à Secretaria Regional dos Equipamentos e Infraestruturas;
 
 h) Elaborar e assinar portarias, despachos, circulares e instruções em matéria da sua competência;
 
@@ -29,3 +29,5 @@ j) Exercer as demais competências que lhe sejam cometidas por lei ou que lhe se
 4 - O Secretário Regional poderá delegar, com faculdade de subdelegação, nos termos da lei, no Chefe do Gabinete, no pessoal afeto ao seu gabinete ou nos responsáveis pelos diversos departamentos, as competências que julgar convenientes.
 
 5 - O Secretário Regional poderá, igualmente, avocar as competências dos responsáveis pelos organismos e serviços da SREI.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 1/2019/M - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2019-119622099), em vigor a partir de 2019-02-16

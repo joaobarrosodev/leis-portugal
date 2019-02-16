@@ -56,6 +56,8 @@
 
 [Artigo 20.º — Entrada em vigor e produção de efeitos](artigo-0020.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Cargos de direção superior da administração direta](anexo-i/anexo.md)
 
 [Anexo II](anexo-ii/anexo.md)

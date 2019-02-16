@@ -1,12 +1,12 @@
 ###### Artigo 7.º — Gabinete do Secretário Regional
 
-1 - O Gabinete do Secretário Regional, abreviadamente designado por Gabinete, tem por missão coadjuvar o membro do Governo no exercício das suas funções, assegurando o planeamento e o apoio técnico, estratégico, financeiro, administrativo e logístico necessários ao exercício das suas competências.
+1 - O Gabinete do Secretário Regional, abreviadamente designado por Gabinete, tem por missão coadjuvar o membro do Governo no exercício das suas funções, assegurando o planeamento e o apoio técnico, estratégico, jurídico, financeiro, administrativo e logístico, bem como no domínio da gestão dos recursos humanos, necessários ao exercício das suas competências.
 
-2 - O Gabinete é composto por um Chefe do Gabinete, dois adjuntos e dois secretários pessoais, de acordo com o disposto no n.º 2 do artigo 11.º do Decreto Regulamentar Regional n.º 13/2017/M, de 7 de novembro, a designar por despacho do Secretário Regional, compreendendo ainda a unidade orgânica que funciona sob a sua direta dependência.
+2 - O Gabinete é composto por um Chefe do Gabinete, dois adjuntos e dois secretários pessoais, de acordo com o disposto no n.º 2 do artigo 11.º do Decreto Regulamentar Regional n.º 13/2017/M, de 7 de novembro, a designar por despacho do Secretário Regional, compreendendo ainda as unidades orgânicas que funcionam sob a sua direta dependência.
 
 3 - São atribuições do Gabinete:
 
-a) Prestar apoio técnico, estratégico, financeiro, administrativo e logístico ao Secretário Regional;
+a) Prestar apoio técnico, estratégico, jurídico, financeiro, administrativo e logístico, bem como no domínio da gestão dos recursos humanos, ao Secretário Regional;
 
 b) Garantir o funcionamento harmonioso e concertado dos órgãos e serviços que integram a SREI;
 
@@ -23,3 +23,5 @@ g) Exercer as demais funções que lhe sejam cometidas e ou delegadas pelo Secre
 4 - O Gabinete é coordenado e dirigido pelo Chefe do Gabinete, que representa o Secretário Regional, exceto nos atos de caráter oficial, e que exerce ainda as competências delegadas por despacho do Secretário Regional.
 
 5 - Nas suas ausências e impedimentos, o Chefe do Gabinete é substituído por um Adjunto ou por outro membro do Gabinete designado, para o efeito, pelo Secretário Regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 1/2019/M - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2019-119622099), em vigor a partir de 2019-02-16
