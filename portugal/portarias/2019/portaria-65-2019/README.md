@@ -1,0 +1,16 @@
+# Portaria n.º 65/2019
+
+Revê o regime de habitação de custos controlados
+
+- Identificador: `pt:dre:119847709:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/portaria/2019-119847719)
+- Registo no leis-portugal: `data/portugal/portarias/2019/portaria-65-2019.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2019-02-19 | Portaria n.º 65/2019 |
