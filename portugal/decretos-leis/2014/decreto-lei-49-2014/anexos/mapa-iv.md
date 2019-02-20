@@ -20,11 +20,11 @@ Tribunal da Relação competente: Évora.
 
 Juízes: 2.
 
-Sede: Lisboa
+Sede: Lisboa.
 
 Tribunal da Relação competente: Lisboa.
 
-Área de competência territorial: comarcas dos Açores, Lisboa, Lisboa Norte, Lisboa Oeste, Madeira e estabelecimentos prisionais de Alcoentre, das Caldas da Rainha e de Vale de Judeus.
+Área de competência: comarcas de Lisboa, Lisboa Norte, Lisboa Oeste, Madeira e estabelecimentos prisionais de Alcoentre, das Caldas da Rainha e de Vale de Judeus.
 
 Juízes: 7.
 
@@ -35,6 +35,14 @@ Tribunal da Relação competente: Porto.
 Área de competência territorial: comarcas de Aveiro, Braga, Bragança, Porto, Porto Este, Viana do Castelo e Vila Real.
 
 Juízes: 4.
+
+Sede: Ponta Delgada.
+
+Tribunal da Relação competente: Lisboa.
+
+Área de competência territorial: comarca dos Açores, estabelecimento prisional de Angra do Heroísmo, estabelecimento prisional regional de Ponta Delgada e cadeia de apoio da Horta.
+
+Juízes: 1.
 
 Tribunal Marítimo
 
@@ -75,3 +83,5 @@ Tribunal da Relação competente: Lisboa.
 Área de competência territorial: território nacional.
 
 Juízes: 2.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 19/2019 - Diário da República n.º 35/2019, Série I de 2019-02-19](https://diariodarepublica.pt/dr/detalhe/lei/19-2019-119847701), em vigor a partir de 2019-02-20
