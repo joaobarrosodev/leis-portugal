@@ -26,7 +26,7 @@ b) Recursos das decisões das autoridades administrativas em processo de contrao
 
 5 - Compete aos juízos de proximidade:
 
-a) Assegurar a realização, de acordo com o regime constante dos n.os 3 e 4 do artigo 82.º, das audiências de julgamento dos processos de natureza criminal da competência do tribunal singular;
+a) Assegurar a realização das audiências de julgamento, de acordo com o regime constante dos n.os 3, 4 e 5 do artigo 82.º;
 
 b) Assegurar a realização das demais audiências de julgamento ou outras diligências processuais que sejam determinadas pelo juiz competente, nomeadamente quando daí resultem vantagens para a aquisição da prova ou as condições de acessibilidade dificultem gravemente a deslocação dos intervenientes processuais.
 
@@ -39,5 +39,7 @@ b) Proceder à receção de papéis, documentos e articulados destinados a proce
 c) Operacionalizar e acompanhar as diligências de audição com recurso a equipamento tecnológico que permita a comunicação, por meio visual e sonoro, em tempo real;
 
 d) Praticar os atos que venham a ser determinados pelos órgãos de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2019 - Diário da República n.º 35/2019, Série I de 2019-02-19](https://diariodarepublica.pt/dr/detalhe/lei/19-2019-119847701), em vigor a partir de 2019-02-20
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 40-A/2016 - Diário da República n.º 244/2016, 1º Suplemento, Série I de 2016-12-22](https://diariodarepublica.pt/dr/detalhe/lei/40-a-2016-105599333), em vigor a partir de 2017-01-01

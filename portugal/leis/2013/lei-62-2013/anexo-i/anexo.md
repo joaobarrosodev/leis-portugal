@@ -28,7 +28,7 @@ Tribunal da Relação de Lisboa
 
 Comarcas: Açores, Lisboa, Lisboa Norte, Lisboa Oeste e Madeira.
 
-Tribunais de competência territorial alargada: Tribunal da Propriedade Intelectual, Tribunal da Concorrência, Regulação e Supervisão, Tribunal Marítimo, Tribunal de Execução das Penas de Lisboa e Tribunal Central de Instrução Criminal.
+Tribunais de competência territorial alargada: Tribunal da Propriedade Intelectual, Tribunal da Concorrência, Regulação e Supervisão, Tribunal Marítimo, Tribunal de Execução das Penas dos Açores, Tribunal de Execução das Penas de Lisboa e Tribunal Central de Instrução Criminal.
 
 Tribunal da Relação de Évora
 
@@ -37,3 +37,5 @@ Tribunal da Relação de Évora
 Comarcas: Beja, Évora, Faro, Portalegre, Santarém e Setúbal.
 
 Tribunais de competência territorial alargada: Tribunal de Execução das Penas de Évora.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2019 - Diário da República n.º 35/2019, Série I de 2019-02-19](https://diariodarepublica.pt/dr/detalhe/lei/19-2019-119847701), em vigor a partir de 2019-02-20
