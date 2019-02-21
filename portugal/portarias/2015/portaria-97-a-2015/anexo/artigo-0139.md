@@ -1,6 +1,6 @@
 ###### Artigo 139.º — Ações elegíveis
 
-1 - No âmbito da presente secção são elegíveis as seguintes ações:
+1 - No âmbito da presente secção são elegíveis, designadamente as seguintes ações:
 
 a) Ações de formação de técnicos, docentes e outros profissionais que atuam junto das CPCJ;
 
@@ -15,5 +15,7 @@ ii) Estágios dos profissionais da saúde noutras entidades congéneres, desde q
 iii) Formação dirigida a prestadores de cuidados a pessoas com demência.
 
 2 - Na conclusão das ações formativas devem as entidades formadoras emitir o diploma de qualificação ou os certificados previstos no artigo 7.º do Decreto-Lei n.º 396/2007, de 31 de dezembro, e assegurar o respetivo registo na caderneta individual de competências prevista no artigo 8.º do mesmo diploma.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2015-03-31

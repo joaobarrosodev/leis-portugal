@@ -20,13 +20,15 @@ e) Rede local de intervenção social, para apoio das ações previstas no n.º 
 
 f) Contratos Locais de Desenvolvimento Social, para apoio a ações previstas no artigo 211.º, que podem ter a duração máxima de 48 meses.
 
-5 - No momento da submissão da candidatura, o beneficiário submete eletronicamente o termo de responsabilidade, devidamente autenticado nos termos previstos no artigo 11.º do Decreto-Lei n.º 159/2014, de 27 de outubro, alterado pelo Decreto-Lei n.º 215/2015, de 6 de outubro.
+5 - No momento da submissão da candidatura, o beneficiário submete eletronicamente o termo de responsabilidade, devidamente autenticado nos termos previstos no artigo 11.º do Decreto-Lei n.º 159/2014, de 27 de outubro.
 
-6 - A apresentação de candidaturas pode ser feita por convite, em casos excecionais, devidamente justificados, mediante deliberação da Comissão Interministerial de Coordenação (CIC Portugal 2020) ou da CIC especializada da Inclusão Social e Emprego por delegação daquela.
+6 - A apresentação de candidaturas pode ser feita por convite, em casos excecionais, devidamente justificados, mediante aprovação da Comissão Interministerial de Coordenação (CIC Portugal 2020) ou da CIC especializada da Inclusão Social e Emprego por delegação daquela.
 
 7 - Os projetos e ações no domínio das competências do Estado delegáveis em municípios e entidades intermunicipais, incluindo as intervenções no património transferido ou a transferir para o exercício dessas competências, podem ser objeto de uma diferenciação positiva na definição do plano de abertura de concursos e, em caso de igualdade de classificação final, na sua prevalência.
 
 8 - Os capítulos seguintes podem prever disposições específicas em matéria de modalidades e procedimentos para apresentação de candidaturas em função da natureza das tipologias de operações em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 235/2018 - Diário da República n.º 162/2018, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-2018-116154044), em vigor a partir de 2018-08-24
 

@@ -9,3 +9,5 @@ b) Com a propriedade intelectual e industrial dos resultados da operação;
 c) Com a promoção e divulgação da operação, incluindo formação e informação dos recursos humanos na entidade beneficiária;
 
 d) Com pessoal técnico do beneficiário dedicado às atividades da operação.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

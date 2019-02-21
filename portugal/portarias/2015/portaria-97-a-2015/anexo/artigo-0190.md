@@ -12,8 +12,10 @@ d) Elaboração e execução do PIIP, em função das necessidades de contexto f
 
 e) Ações de apoio às famílias nos acessos e recursos dos sistemas da Segurança Social, Saúde e Educação;
 
-f) Ações de formação contínua dos docentes, técnicos e outros profissionais com vista ao reforço da rede de equipas locais de intervenção precoce na infância, potenciador da criação de mecanismos articulados de suporte social em cada comunidade;
+f) Ações de formação dos docentes, técnicos e outros profissionais com vista ao reforço da rede de equipas locais de intervenção precoce na infância, potenciador da criação de mecanismos articulados de suporte social em cada comunidade;
 
 g) Ações para assegurar os processos de transição adequados para outros programas, serviços ou contextos educativos de cada criança;
 
 h) Ações de sensibilização de pais e qualificação de pessoal das instituições, com o objetivo de prevenir o risco, junto das amas, creches familiares, creches e estabelecimentos de educação pré-escolar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

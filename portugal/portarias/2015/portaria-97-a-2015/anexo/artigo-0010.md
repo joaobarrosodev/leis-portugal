@@ -10,6 +10,8 @@ c) A realização do procedimento de audiência dos interessados, em cumprimento
 
 2 - (Revogado.)
 
-3 - Em caso de aprovação da candidatura, o termo de aceitação deve ser submetido eletronicamente, no prazo máximo de 30 dias úteis contados desde a data da receção da notificação da decisão de aprovação, devidamente autenticado nos termos previstos no artigo 11.º do Decreto-Lei n.º 159/2014, de 27 de outubro, alterado pelo Decreto-Lei n.º 215/2015, de 6 de outubro.
+3 - Em caso de aprovação da candidatura, o termo de aceitação deve ser submetido eletronicamente, no prazo máximo de 30 dias úteis contados desde a data da receção da notificação da decisão de aprovação, devidamente autenticado nos termos previstos no artigo 11.º do Decreto-Lei n.º 159/2014, de 27 de outubro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 41/2018 - Diário da República n.º 23/2018, Série I de 2018-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/41-2018-114618020), em vigor a partir de 2018-02-02, produz efeitos a partir de 2015-03-31

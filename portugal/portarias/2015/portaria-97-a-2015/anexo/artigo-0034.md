@@ -5,3 +5,5 @@
 2 - O limite elegível dos encargos com a contratação do desempregado é definido no diploma normativo enquadrador da política pública.
 
 3 - A concessão dos apoios fica condicionada à declaração da entidade empregadora de manutenção do posto de trabalho, da mãe ou do pai, findo o período de ausência.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

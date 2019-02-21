@@ -16,6 +16,8 @@
 
 [Artigo 5.º — Taxas de financiamento das despesas elegíveis](anexo/artigo-0005.md)
 
+[Artigo 5.º-A — Forma dos apoios](anexo/artigo-0005-a.md)
+
 [Artigo 6.º — Despesas elegíveis](anexo/artigo-0006.md)
 
 [Artigo 7.º — Indicadores de resultado](anexo/artigo-0007.md)
@@ -78,6 +80,8 @@
 
 #### Secção IV — Programa de incentivo à empregabilidade parcial de pais
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
 [Artigo 31.º — Objetivos](anexo/artigo-0031.md)
 
 [Artigo 32.º — Ações elegíveis](anexo/artigo-0032.md)
@@ -108,6 +112,8 @@
 
 #### Secção VII — Desenvolvimento e modernização das instituições
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
 [Artigo 43.º — Objetivos](anexo/artigo-0043.md)
 
 [Artigo 44.º — Ações elegíveis](anexo/artigo-0044.md)
@@ -120,6 +126,8 @@
 
 #### Secção VIII — Desenvolvimento de estruturas de apoio ao emprego
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
 [Artigo 48.º — Objetivos](anexo/artigo-0048.md)
 
 [Artigo 49.º — Ações elegíveis](anexo/artigo-0049.md)
@@ -130,6 +138,8 @@
 
 #### Secção IX — Mobilidade laboral no espaço europeu
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
 [Artigo 52.º — Objetivos](anexo/artigo-0052.md)
 
 [Artigo 53.º — Ações elegíveis](anexo/artigo-0053.md)
@@ -139,6 +149,8 @@
 [Artigo 55.º — Despesas elegíveis](anexo/artigo-0055.md)
 
 #### Secção X — Investimento na infraestrutura do serviço público de emprego
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 [Artigo 56.º — Objetivos](anexo/artigo-0056.md)
 
@@ -188,7 +200,7 @@
 
 [Artigo 75.º — Beneficiários](anexo/artigo-0075.md)
 
-[Artigo 76.º — Forma, montantes e limites dos apoios](anexo/artigo-0076.md)
+[Artigo 76.º — Montantes e limites dos apoios](anexo/artigo-0076.md)
 
 [Artigo 77.º — Despesas elegíveis](anexo/artigo-0077.md)
 
@@ -255,6 +267,8 @@
 [Artigo 101.º — Beneficiários](anexo/artigo-0101.md)
 
 #### Secção V — Cheque-formação
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 [Artigo 102.º — Objetivos específicos](anexo/artigo-0102.md)
 
@@ -402,6 +416,50 @@
 
 [Artigo 158.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0158-a.md)
 
+#### Secção III-A — Bolsas de ensino superior para alunos carenciados
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
+[Artigo 158.º-B — Objetivos](anexo/artigo-0158-b.md)
+
+[Artigo 158.º-C — Ações elegíveis](anexo/artigo-0158-c.md)
+
+[Artigo 158.º-D — Grupo-alvo](anexo/artigo-0158-d.md)
+
+[Artigo 158.º-E — Beneficiários](anexo/artigo-0158-e.md)
+
+[Artigo 158.º-F — Despesas elegíveis](anexo/artigo-0158-f.md)
+
+#### Secção III-B — Bolsas de mobilidade instituídas pelo Programa +Superior
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
+[Artigo 158.º-G — Objetivos](anexo/artigo-0158-g.md)
+
+[Artigo 158.º-H — Ações elegíveis](anexo/artigo-0158-h.md)
+
+[Artigo 158.º-I — Grupo-alvo](anexo/artigo-0158-i.md)
+
+[Artigo 158.º-J — Beneficiários](anexo/artigo-0158-j.md)
+
+[Artigo 158.º-K — Despesas elegíveis](anexo/artigo-0158-k.md)
+
+#### Secção III-C — Ações que favoreçam a melhoria do sucesso educativo, a inclusão social e a resposta a necessidades especiais de educação em territórios críticos
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-20
+
+[Artigo 158.º-L — Objetivos](anexo/artigo-0158-l.md)
+
+[Artigo 158.º-M — Ações elegíveis](anexo/artigo-0158-m.md)
+
+[Artigo 158.º-N — Grupo-alvo](anexo/artigo-0158-n.md)
+
+[Artigo 158.º-O — Beneficiários](anexo/artigo-0158-o.md)
+
+[Artigo 158.º-P — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0158-p.md)
+
+[Artigo 158.º-Q — Despesas elegíveis](anexo/artigo-0158-q.md)
+
 #### Secção IV — Projeto de mediadores municipais interculturais
 
 [Artigo 159.º — Objetivos](anexo/artigo-0159.md)
@@ -431,6 +489,22 @@
 [Artigo 167.º — Beneficiários](anexo/artigo-0167.md)
 
 [Artigo 167.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0167-a.md)
+
+#### Secção VII — Inserção de pessoas em situação de sem-abrigo
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
+[Artigo 167.º-B — Objetivos](anexo/artigo-0167-b.md)
+
+[Artigo 167.º-C — Ações elegíveis](anexo/artigo-0167-c.md)
+
+[Artigo 167.º-D — Grupo-alvo](anexo/artigo-0167-d.md)
+
+[Artigo 167.º-E — Beneficiários](anexo/artigo-0167-e.md)
+
+[Artigo 167.º-F — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0167-f.md)
+
+[Artigo 167.º-G — Despesas elegíveis](anexo/artigo-0167-g.md)
 
 ### Capítulo VI — Serviços e respostas
 
@@ -468,6 +542,8 @@
 
 #### Secção IV — Suporte ao doente em casa ou na comunidade através do uso de tecnologias
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
 [Artigo 180.º — Objetivos](anexo/artigo-0180.md)
 
 [Artigo 181.º — Ações elegíveis](anexo/artigo-0181.md)
@@ -485,6 +561,8 @@
 [Artigo 185.º-A — Modalidades e procedimentos para apresentação de candidaturas](anexo/artigo-0185-a.md)
 
 #### Secção VI — Cuidados especializados
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 [Artigo 186.º — Objetivos](anexo/artigo-0186.md)
 
@@ -510,13 +588,17 @@
 
 #### Secção IX — Qualificação do apoio institucional a crianças e jovens
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
 [Artigo 195.º — Objetivos](anexo/artigo-0195.md)
 
 [Artigo 196.º — Ações elegíveis](anexo/artigo-0196.md)
 
 [Artigo 197.º — Beneficiários](anexo/artigo-0197.md)
 
-#### Secção X — Centros Nacionais de Apoio ao Imigrante
+#### Secção X — Centros Nacionais de Apoio à Integração de Migrantes
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 [Artigo 198.º — Objetivos](anexo/artigo-0198.md)
 
@@ -584,6 +666,16 @@
 
 [Artigo 221.º — Beneficiários](anexo/artigo-0221.md)
 
+#### Secção VI — Formação-ação para entidades da economia social
+
+> Aditado pelo/a Artigo 3.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
+[Artigo 221.º-A — Objetivos](anexo/artigo-0221-a.md)
+
+[Artigo 221.º-B — Ações elegíveis](anexo/artigo-0221-b.md)
+
+[Artigo 221.º-C — Beneficiários](anexo/artigo-0221-c.md)
+
 ### Capítulo VIII — Inovação social
 
 #### Secção I — Disposições específicas
@@ -624,7 +716,9 @@
 
 [Artigo 237.º — Modalidades e procedimentos de apresentação de candidaturas](anexo/artigo-0237.md)
 
-#### Secção IV — Títulos de Impacto social
+#### Secção IV — Títulos de Impacto Social
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 [Artigo 238.º — Objetivos](anexo/artigo-0238.md)
 

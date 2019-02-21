@@ -8,13 +8,13 @@ b) Participantes empregados 6 meses depois de terminada a participação num est
 
 c) Participantes empregados 6 meses depois de terminada a participação num estágio profissional da administração local;
 
-d) Participantes jovens empregados 6 meses depois de terminada a participação nas ações de apoio à contratação;
+d) (Revogada.)
 
-e) Participantes jovens empregados 6 meses depois de terminada a participação num estágio profissional;
+e) (Revogada.)
 
 f) Entidades apoiadas com planos para a igualdade implementados com avaliação efetuada;
 
-g) Proporção de inscrições para emprego, registo de ofertas e candidaturas a medidas de emprego realizadas online;
+g) (Revogada.)
 
 h) Associados inquiridos que reconhecem a melhoria do desempenho dos parceiros sociais.
 
@@ -45,3 +45,5 @@ k) Participantes com emprego, 6 meses depois de terminada a sua participação;
 l) Participantes que trabalham por conta própria, 6 meses depois de terminada a sua participação.
 
 3 - Os resultados a contratualizar com os beneficiários no âmbito das tipologias de operações previstas nos POR devem ainda considerar o contributo das operações candidatas para o indicador de resultado "Participantes empregados, 6 meses depois de terminada a participação em ações de trabalho socialmente necessário".
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

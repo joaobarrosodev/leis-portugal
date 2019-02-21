@@ -7,3 +7,5 @@
 3 - No âmbito da análise de cada pedido de pagamento é avaliada a elegibilidade material e financeira da despesa, tendo em conta a regularidade dos procedimentos de contratação pública e dos documentos que comprovem a realização da despesa e o pagamento efetivo aos fornecedores.
 
 4 - O pagamento do apoio ao beneficiário, caso existam condições para o efeito, é efetuado pela Agência, I. P., nos termos previstos no artigo 25.º do Decreto-Lei n.º 159/2014, de 27 de outubro, através de transferência para a conta bancária, indicada pelo beneficiário, destinada ao recebimento dos respetivos fundos.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

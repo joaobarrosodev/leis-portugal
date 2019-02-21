@@ -17,3 +17,5 @@ e) Formação em línguas;
 f) Informação e aconselhamento, incluindo publicação de instrumentos informativos;
 
 g) Organização de eventos, como feiras de emprego ou seminários para empregadores e entidades parceiras no apoio à mobilidade.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

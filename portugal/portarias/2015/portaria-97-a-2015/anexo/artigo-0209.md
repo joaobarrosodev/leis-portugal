@@ -2,14 +2,16 @@
 
 Os resultados a contratualizar com os beneficiários, no âmbito do presente capítulo, devem considerar o contributo das pertinentes operações candidatas para os seguintes indicadores de resultado, conforme previsto em cada um dos PO:
 
-a) Participantes nas ações de CLDS que se encontram abrangidos por medidas ativas de emprego ou formação profissional;
+a) Projetos concluídos direcionados a populações /territórios desfavorecidos;
 
-b) Participantes do Programa Escolhas entre os 6 e os 24 anos que completaram com sucesso o ano escolar ou foram reintegrados na escola, formação ou emprego;
+b) (Revogada.)
 
-c) Entidades que aderiram a iniciativas de voluntariado face às entidades acreditadas na bolsa de voluntariado;
+c) (Revogada.)
 
 d) Associados inquiridos que reconhecem a melhoria do desempenho das organizações da economia social membros do CNES;
 
-e) Soluções inovadoras desenvolvidas no âmbito de projetos de inovação e experimentação social e de CLDS aprovados;
+e) (Revogada.)
 
-f) Projetos de inovação e experimentação social apoiados.
+f) Projetos de inovação e experimentação social concluídos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

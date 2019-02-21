@@ -29,3 +29,5 @@ iv) Os extratos contabilísticos que evidenciem o registo individualizado das de
 i) Autorizar a autoridade de gestão a proceder à divulgação dos apoios concedidos à operação, nos termos dos regulamentos aplicáveis.
 
 2 - Para efeito do disposto na alínea h) do número anterior, considera-se que a data de conclusão da operação ocorre quando todos os trabalhos se encontrem terminados e entregues ao beneficiário e seja comprovada a respetiva funcionalidade, devendo ainda a totalidade da despesa correspondente estar integralmente paga pelo beneficiário.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

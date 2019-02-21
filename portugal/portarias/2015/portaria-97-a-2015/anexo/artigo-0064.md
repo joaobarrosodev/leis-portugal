@@ -13,3 +13,5 @@ b) A execução da operação aprovada não tiver tido início no prazo máximo 
 c) A exploração ou utilização para outro fim, locação, alienação ou, por qualquer modo, oneração, no todo ou em parte, dos empreendimentos comparticipados e dos bens de equipamento adquiridos para realização da operação aprovada, exceto em casos devidamente fundamentados e autorizado pela autoridade de gestão.
 
 4 - A revogação do apoio à operação implica a resolução do termo de aceitação de comparticipação financeira e a restituição do apoio recebido, nos termos previstos no artigo 26.º do Decreto-Lei n.º 159/2014, de 27 de outubro.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

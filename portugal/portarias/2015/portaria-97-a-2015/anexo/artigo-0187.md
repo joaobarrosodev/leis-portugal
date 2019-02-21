@@ -11,3 +11,5 @@ c) De capacitação de técnicos e famílias nestas áreas;
 d) De sensibilização de crianças e jovens para a lógica preventiva da prática de estilos de vida saudável;
 
 e) De capacitação e formação na prevenção de situações de demências ou em cuidados específicos em prematuros.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

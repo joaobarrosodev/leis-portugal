@@ -20,7 +20,11 @@ iii) Reduzir a pobreza, a exclusão social e o desemprego em territórios urbano
 
 iv) Fomentar abordagens locais inovadoras de desenvolvimento social e promover estratégias locais de inclusão ativa.
 
-2 - As operações previstas na alínea e) do número anterior são apresentadas pelas entidades beneficiárias, a título individual ou em parceria, nos termos do disposto no artigo 7.º do Regulamento Que Estabelece Normas Comuns sobre o Fundo Social Europeu, aprovado pela Portaria n.º 60-A/2015, de 2 de março, alterado pelas Portarias n.os 242/2015, de 13 de agosto, 122/2016, de 4 de maio, e 129/2017, de 5 de abril.
+f) Formação-ação para entidades da economia social, na PI 9.5, dos eixos prioritários do POISE.
+
+2 - As operações previstas na alínea e) do número anterior são apresentadas pelas entidades beneficiárias, a título individual ou em parceria, nos termos do disposto no artigo 7.º do Regulamento Que Estabelece Normas Comuns sobre o Fundo Social Europeu, aprovado pela Portaria n.º 60-A/2015, de 2 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 235/2018 - Diário da República n.º 162/2018, Série I de 2018-08-23](https://diariodarepublica.pt/dr/detalhe/portaria/235-2018-116154044), em vigor a partir de 2018-08-24
 

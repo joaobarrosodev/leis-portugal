@@ -19,3 +19,5 @@ f) Formação que responda ao plano pessoal de qualificação definido na sequê
 3 - Não pode ser atribuído cheque-formação quando as ofertas em concreto já sejam objeto de cofinanciamento público.
 
 4 - Na conclusão das ações formativas devem as entidades formadoras emitir o diploma de qualificação ou os certificados previstos no artigo 7.º do Decreto-Lei n.º 396/2007, de 31 de dezembro, e assegurar o respetivo registo na caderneta individual de competências previsto no artigo 8.º do mesmo diploma.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

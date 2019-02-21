@@ -8,4 +8,6 @@
 
 4 - Às operações de reduzida dimensão aplica-se o disposto no artigo 4.º da Portaria n.º 60-A/2015, de 2 de março.
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-C/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-c-2015-67552511), em vigor a partir de 2015-06-20, produz efeitos a partir de 2015-03-31

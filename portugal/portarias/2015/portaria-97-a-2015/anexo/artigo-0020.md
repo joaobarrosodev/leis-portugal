@@ -4,7 +4,7 @@
 
 a) Norte, Centro e Alentejo, no âmbito das tipologias de operações previstas no eixo prioritário 1 do PO ISE;
 
-b) Norte, Centro, Lisboa, Alentejo, Algarve e Regiões Autónomas dos Açores e da Madeira, no âmbito das tipologias de operações previstas no eixo prioritário 2 do PO ISE, durante o período de elegibilidade da IEJ;
+b) Norte, Centro, Lisboa, Alentejo, Algarve e Regiões Autónomas dos Açores e da Madeira, no âmbito das tipologias de operações previstas no eixo prioritário 2 do PO ISE, durante o período em que forem elegíveis à IEJ;
 
 c) Norte, no âmbito das tipologias de operações previstas nos eixos prioritários 6 e 7 do POR Norte;
 
@@ -17,3 +17,5 @@ f) Alentejo, no âmbito das tipologias de operações previstas nos eixos priori
 g) Algarve, no âmbito das tipologias de operações previstas nos eixos prioritários 5 e 6 do POR Algarve.
 
 2 - A elegibilidade geográfica é determinada pelo local onde decorrem as ações ou pelo local de residência dos destinatários, no caso das ações realizadas fora do território nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21

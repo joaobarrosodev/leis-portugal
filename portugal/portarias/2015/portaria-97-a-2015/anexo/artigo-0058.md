@@ -15,3 +15,5 @@ e) Apresentem um plano de comunicação a desenvolver no decurso da implementaç
 f) Cumpram as orientações e as normas técnicas aplicáveis à tipologia da operação, tal como definidas pelas entidades competentes.
 
 2 - Nos avisos para apresentação de candidaturas podem ser definidos outros critérios de elegibilidade e exigidos outros documentos adicionais aos previstos no número anterior.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
