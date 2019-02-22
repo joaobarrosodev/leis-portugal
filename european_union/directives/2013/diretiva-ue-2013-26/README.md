@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-06-10 | Diretiva 2013/26/UE da Comissão, de 8 de fevereiro de 2013 |
+| 2019-02-22 | REGULAMENTO (UE) N. o 609/2013 |
