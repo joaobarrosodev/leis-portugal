@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objeto
+
+1 - A presente lei regula a transferência, pelas transportadoras aéreas, dos dados dos registos de identificação dos passageiros (dados PNR) dos voos provenientes de um Estado-Membro da União Europeia ou de um país terceiro ou com destino a um Estado-Membro da União Europeia ou a um país terceiro, bem como o tratamento desses dados, nomeadamente a sua recolha, utilização e conservação, e o respetivo intercâmbio com os Estados-Membros da União Europeia, transpondo para a ordem jurídica interna a Diretiva (UE) 2016/681 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativa à utilização dos dados dos registos de passageiros para efeitos de prevenção, deteção, investigação e repressão das infrações terroristas e da criminalidade grave, e procede à terceira alteração à Lei n.º 53/2008, de 29 de agosto, que aprova a Lei de Segurança Interna.
+
+2 - Os dados PNR recolhidos nos termos da presente lei só podem ser tratados para fins de prevenção, deteção, investigação e repressão das infrações terroristas e da criminalidade grave, nos termos previstos nas alíneas a), b) e c) do n.º 2 do artigo 5.º
