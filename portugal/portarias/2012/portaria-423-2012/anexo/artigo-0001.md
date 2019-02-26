@@ -10,7 +10,7 @@ b) O Departamento de Recursos Humanos;
 
 c) O Departamento de Metodologia e Sistemas de informação;
 
-d) O Departamento de Recolha de informação;
+d) Departamento de Recolha e Gestão de Dados;
 
 e) O Departamento de Estatísticas Demográficas e Sociais;
 
@@ -27,3 +27,7 @@ g) O Departamento de Contas Nacionais.
 6 - O INE, IP compreende ainda, ao nível desconcentrado, delegações no Porto, Coimbra, Évora e Faro, unidades orgânicas de 2º nível, funcionalmente dependentes do conselho diretivo.
 
 7 - Junto do conselho diretivo funciona ainda o Secretariado do Conselho Superior de Estatística.
+
+8 - O INE, I. P., dispõe de um encarregado de proteção de dados, designado pelo conselho diretivo, que coordena a matéria relativa aos dados pessoais e ao qual é aplicável o disposto no n.º 3 do artigo 11.º considerando a natureza e complexidade das respetivas funções.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 68/2019 - Diário da República n.º 39/2019, Série I de 2019-02-25](https://diariodarepublica.pt/dr/detalhe/portaria/68-2019-120108011), em vigor a partir de 2019-02-26

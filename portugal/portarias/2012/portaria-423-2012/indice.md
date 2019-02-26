@@ -26,7 +26,7 @@
 
 [Artigo 6.º — Departamento de Metodologia e de Sistemas de Informação](anexo/artigo-0006.md)
 
-[Artigo 7.º — Departamento de Recolha de Informação](anexo/artigo-0007.md)
+[Artigo 7.º — Departamento de Recolha e Gestão de Dados](anexo/artigo-0007.md)
 
 [Artigo 8.º — Departamento de Estatísticas Demográficas e Sociais](anexo/artigo-0008.md)
 
