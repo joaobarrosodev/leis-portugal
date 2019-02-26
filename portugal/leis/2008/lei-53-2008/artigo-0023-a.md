@@ -28,7 +28,7 @@ i) Programar e implementar ações destinadas à formação contínua dos trabal
 
 5 - As/Os Coordenadoras/es de Gabinete, cargos de direção intermédia de 1.º grau, são nomeados por despacho dos membros do Governo responsáveis pelas áreas da administração interna e da justiça, sob proposta da/o Secretária/o-Geral do Sistema de Segurança Interna, e exercem funções em comissão de serviço pelo período de três anos.
 
-6 - O PUC-CPI reúne, sob a mesma gestão, o Gabinete Nacional Sirene, o Gabinete Nacional da Interpol, a Unidade Nacional da Europol, a coordenação dos oficiais de ligação nacionais e estrangeiros, a coordenação dos Centros de Cooperação Policial e Aduaneira e os pontos de contacto decorrentes das Decisões Prüm.
+6 - O PUC-CPI reúne, sob a mesma gestão, o Gabinete Nacional Sirene, o Gabinete Nacional da Interpol, a Unidade Nacional da Europol, a coordenação dos oficiais de ligação nacionais e estrangeiros, a coordenação dos Centros de Cooperação Policial e Aduaneira, os pontos de contacto decorrentes das Decisões Prüm e o Gabinete de Informações de Passageiros.
 
 7 - O PUC-CPI funciona ininterruptamente, em regime de turnos e é coordenado, rotativamente, por cada um/a dos/as Coordenadores/as de Gabinete, do Gabinete de Gestão, o qual é denominado Coordenador-Geral e responsável pelo encaminhamento dos pedidos nacionais, pela decisão de distribuição dos pedidos ou informações recebidas do exterior e pela validação das respostas nacionais emitidas.
 
@@ -41,5 +41,7 @@ i) Programar e implementar ações destinadas à formação contínua dos trabal
 11 - A orgânica do PUC-CPI é estabelecida em diploma próprio.
 
 12 - Os lugares de direção intermédia de 1.º grau constam do anexo à presente lei, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 21/2019 - Diário da República n.º 39/2019, Série I de 2019-02-25](https://diariodarepublica.pt/dr/detalhe/lei/21-2019-120108010), em vigor a partir de 2019-02-26
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 49/2017 - Diário da República n.º 100/2017, Série I de 2017-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/49-2017-107061863), em vigor a partir de 2017-05-25
