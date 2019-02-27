@@ -62,7 +62,7 @@
 
 [Artigo 21.º — Protecção social](artigo-0021.md)
 
-[Artigo 21.º-A — Prazo de garantia das prestações de desemprego](artigo-0021-a.md)
+[Artigo 21.º-A — Prestações de desemprego](artigo-0021-a.md)
 
 [Artigo 21.º-B — Subsídio de reconversão profissional](artigo-0021-b.md)
 
