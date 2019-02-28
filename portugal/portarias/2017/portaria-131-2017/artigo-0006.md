@@ -25,3 +25,7 @@ d) O estagiário, ainda que justificadamente, atinja o número de 15 dias de fal
 e) Decorrido o prazo de duração do estágio acrescido de seis meses, nele se incluindo os períodos de tempo de suspensão a que se refere o n.º 3.
 
 6 - O regulamento previsto no n.º 1 do artigo 23.º define os termos em que o destinatário pode integrar outro projeto de estágio, quando o estágio cesse antes do seu termo.
+
+7 - Em caso de cessação do contrato de estágio nos primeiros 30 dias de execução do projeto, o estagiário pode ser substituído, nos termos definidos no regulamento previsto no n.º 1 do artigo 23.º
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 70/2019 - Diário da República n.º 41/2019, Série I de 2019-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/70-2019-120310625), em vigor a partir de 2019-02-28

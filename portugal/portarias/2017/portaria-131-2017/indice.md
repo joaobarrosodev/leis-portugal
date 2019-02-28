@@ -56,4 +56,6 @@
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadro Nacional de Qualificações](anexo/anexo.md)
