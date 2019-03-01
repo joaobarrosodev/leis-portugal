@@ -28,6 +28,8 @@ l) A duração média dos procedimentos de RAL;
 
 m) Os relatórios anuais de atividade, tal como previsto na alínea h) do n.º 1 do artigo 6.º
 
+n) O cumprimento das obrigações de qualidade de serviço previstas nos protocolos a que se refere o artigo 4.º-B e no regulamento harmonizado.
+
 2 - Dos relatórios a que se refere a alínea m) do número anterior devem constar as seguintes informações, relativas a litígios nacionais e transfronteiriços:
 
 a) O número de litígios recebidos e os tipos de reclamações a que se referem;
@@ -47,3 +49,5 @@ g) A taxa de cumprimento dos resultados dos procedimentos de RAL, se conhecida;
 h) A avaliação da satisfação dos consumidores e fornecedores de bens ou prestadores de serviços utilizadores da entidade de RAL;
 
 i) A cooperação entre entidades de RAL no âmbito de redes de entidades de RAL que facilitem a resolução de litígios transfronteiriços, se aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 14/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/14-2019-119397716), em vigor a partir de 2019-03-01
