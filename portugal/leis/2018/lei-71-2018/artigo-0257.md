@@ -142,7 +142,7 @@ Artigo 51.º
 
 1 - (Anterior corpo do artigo.)
 
-2 - Os imóveis que tenham beneficiado de apoio não reembolsável concedido pelo Estado ou outras entidades públicas para a aquisição, construção, reconstrução ou realização de obras de conservação de valor superior a 30 % do valor patrimonial tributário do imóvel para efeitos de IMI sejam vendidos antes de decorridos 10 anos sobre a data da sua aquisição, da assinatura da declaração comprovativa da receção da obra ou do pagamento da última despesa relativa ao apoio público não reembolsável que, nos termos legais ou regulamentares, não estejam sujeitos a ónus ou regimes especiais que limitem ou condicionem a respetiva alienação, apenas são considerados na parte que exceda o valor do apoio não reembolsável recebido.
+2 - Os encargos e as despesas referidos na alínea a) do número anterior relativos a imóveis que tenham beneficiado de apoio não reembolsável, concedido pelo Estado ou outras entidades públicas para a aquisição, construção, reconstrução ou realização de obras de conservação de valor superior a 30 % do valor patrimonial tributário do imóvel para efeitos de IMI e sejam vendidos antes de decorridos 10 anos sobre a data da sua aquisição, da assinatura da declaração comprovativa da receção da obra ou do pagamento da última despesa relativa ao apoio público não reembolsável que, nos termos legais ou regulamentares, não estejam sujeitos a ónus ou regimes especiais que limitem ou condicionem a respetiva alienação, apenas são considerados na parte que exceda o valor do apoio não reembolsável recebido.
 
 Artigo 57.º
 
@@ -369,3 +369,5 @@ d) ...
 12 - ...
 
 13 - ...»
+
+> Alterado pelo/a [Declaração de Retificação n.º 6/2019](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2019-120454102), publicado em 2019-03-01.

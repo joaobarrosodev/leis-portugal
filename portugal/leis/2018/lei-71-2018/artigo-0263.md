@@ -40,7 +40,7 @@ Artigo 40.º
 
 6 - A provisão deve ser aplicada na cobertura dos encargos a que se destina até ao fim do terceiro período de tributação seguinte ao do encerramento da exploração, podendo este período ser prorrogado, até ao máximo de cinco períodos de tributação, mediante comunicação prévia à Autoridade Tributária e Aduaneira, devendo as razões que o justificam integrar o processo de documentação fiscal a que se refere o artigo 130.º
 
-7 - A parte da provisão não aplicada nos fins para que a provisão foi constituída é considerada como rendimento do terceiro período de tributação seguinte ao do encerramento da exploração ou do último período de tributação em que seja autorizada a utilização da provisão nos termos do número anterior.
+7 - A parte da provisão não aplicada nos fins para que a provisão foi constituída é considerada como rendimento do terceiro período de tributação seguinte ao do encerramento da exploração ou do último período de tributação em que seja comunicada a utilização da provisão nos termos do número anterior.
 
 Artigo 45.º-A
 
@@ -131,3 +131,5 @@ Artigo 120.º
 10 - ...
 
 11 - ...»
+
+> Alterado pelo/a [Declaração de Retificação n.º 6/2019](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2019-120454102), publicado em 2019-03-01.

@@ -14,4 +14,6 @@ d) Ciclos de estudos conducentes ao diploma de técnico superior profissional.
 
 3 - O disposto no n.º 1 não é aplicável à fixação de propinas para estudantes abrangidos pelo regime de estudante internacional definido pelo Decreto-Lei n.º 36/2014, de 10 de março, na sua redação atual.
 
-4 - Para efeitos da aplicação da alínea g) do artigo 4.º do Regulamento de Atribuição de Bolsas de Estudo a Estudantes do Ensino Superior, aprovado pelo Despacho n.º 8442-A/2012, de 22 de junho, na sua redação atual, no ano letivo 2019/2020, o valor da propina máxima a ter em consideração é o valor fixado no ano letivo 2018/2019.
+4 - Para efeitos da aplicação da alínea g) do artigo 5.º do Regulamento de Atribuição de Bolsas de Estudo a Estudantes do Ensino Superior, aprovado pelo Despacho n.º 8442-A/2012, de 22 de junho, na sua redação atual, no ano letivo 2019/2020, o valor da propina máxima a ter em consideração é o valor fixado no ano letivo 2018/2019.
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2019](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2019-120454102), publicado em 2019-03-01.
