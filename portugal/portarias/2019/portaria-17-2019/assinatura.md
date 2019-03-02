@@ -1,0 +1,1 @@
+O Secretário de Estado do Orçamento, João Rodrigo Reis Carvalho Leão. - A Secretária de Estado da Segurança Social, Cláudia Sofia de Almeida Gaspar Joaquim. - A Secretária de Estado da Saúde, Raquel de Almeida Ferreira Duarte Bessa de Melo.
