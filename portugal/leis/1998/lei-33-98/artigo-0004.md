@@ -1,6 +1,6 @@
-###### Artigo 4.º — Competências
+###### Artigo 4.º — Competências do conselho
 
-1 - Para a prossecução dos objectivos previstos no artigo 3.º, compete aos conselhos dar parecer sobre:
+1 - Para a prossecução dos objetivos previstos no artigo 3.º, compete ao conselho emitir parecer sobre:
 
 a) A evolução dos níveis de criminalidade na área do município;
 
@@ -10,11 +10,11 @@ c) Os índices de segurança e o ordenamento social no âmbito do município;
 
 d) Os resultados da actividade municipal de protecção civil e de combate aos incêndios;
 
-e) As condições materiais e os meios humanos empregues nas actividades sociais de apoio aos tempos livres, particularmente dos jovens em idade escolar;
+e) As condições materiais e os meios humanos empregados nas atividades sociais de apoio aos tempos livres, particularmente dos jovens em idade escolar;
 
 f) A situação sócio-económica municipal;
 
-g) O acompanhamento e apoio das acções dirigidas, em particular, à prevenção da toxicodependência e à análise da incidência social do tráfico de droga;
+g) O acompanhamento e apoio das ações dirigidas, em particular, à prevenção e controlo da delinquência juvenil, à prevenção da toxicodependência e à análise da incidência social do tráfico de droga;
 
 h) O levantamento das situações sociais que, pela sua particular vulnerabilidade, se revelem de maior potencialidade criminógena e mais carecidas de apoio à inserção.
 
@@ -24,8 +24,14 @@ j) Os resultados da sinistralidade rodoviária municipal;
 
 k) As propostas de Plano Municipal de Segurança Rodoviária.
 
+l) Os Programas de Policiamento de Proximidade;
+
+m) Os Contratos Locais de Segurança.
+
 2 - Os pareceres referidos no número anterior têm a periodicidade que for definida em regulamento de cada conselho, a aprovar nos termos do artigo 6.º
 
-3 - Os pareceres referidos no n.º 1 são apreciados pela assembleia municipal e pela câmara municipal, com conhecimento das autoridades de segurança com competência no território do município.
+3 - Os pareceres referidos no n.º 1 são apreciados pela assembleia municipal, sob proposta da câmara municipal, com conhecimento das forças de segurança com competência no município.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2019 - Diário da República n.º 44/2019, Série I de 2019-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2019-120454166), em vigor a partir de 2019-03-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/106-2015-70095692), em vigor a partir de 2015-08-26

@@ -1,31 +1,33 @@
-###### Artigo 5.º — Composição
+###### Artigo 5.º — Composição do conselho restrito
 
-1 - Integram cada conselho:
+1 - Integram o conselho restrito:
 
 a) O presidente da câmara municipal;
 
-b) O vereador do pelouro, quando este não seja assegurado pelo próprio presidente da câmara;
+b) O vereador responsável pelo acompanhamento das questões de segurança, ou outro vereador indicado pelo presidente da câmara, caso seja este o responsável por esta área;
 
-c) O presidente da assembleia municipal;
+c) Os comandantes das forças de segurança com competência na área territorial do município;
 
-d) Os presidentes das juntas de freguesia, em número a fixar pela assembleia municipal;
+d) O comandante da polícia municipal, quando este serviço de polícia exista;
 
-e) Um representante do Ministério Público da comarca;
+e) (Revogada.)
 
-f) Os comandantes das forças de segurança presentes no território do município, bem como dos serviços de protecção civil e dos bombeiros;
+f) (Revogada.)
 
-g) Um representante do Projecto VIDA;
+g) (Revogada.)
 
-h) Os responsáveis na área do município pelos organismos de assistência social, em número a definir no regulamento de cada conselho;
+h) (Revogada.)
 
-i) Os responsáveis das associações económicas, patronais e sindicais, em número a definir no regulamento de cada conselho;
+i) (Revogada.)
 
-j) Um conjunto de cidadãos de reconhecida idoneidade, designados pela assembleia municipal, em número a definir no regulamento de cada conselho, no máximo de 20.
+j) (Revogada.)
 
-k) Entidades e organizações que intervenham no âmbito da violência doméstica;
+k) (Revogada.)
 
-l) Os responsáveis, da área do município, por organizações no âmbito da segurança rodoviária.
+l) (Revogado.)
 
-2 - O conselho é presidido pelo presidente da câmara municipal.
+2 - O conselho restrito pode convidar a participar nas suas reuniões entidades e personalidades cuja intervenção considere relevante em função da matéria.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2019 - Diário da República n.º 44/2019, Série I de 2019-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2019-120454166), em vigor a partir de 2019-03-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2015 - Diário da República n.º 165/2015, Série I de 2015-08-25](https://diariodarepublica.pt/dr/detalhe/lei/106-2015-70095692), em vigor a partir de 2015-08-26
