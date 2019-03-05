@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DOS PROGRAMAS DE APOIO ÀS ARTES
 
 ### Capítulo I — Disposições genéricas

@@ -16,4 +16,6 @@ ii) Para as artes plásticas, fomentar, preservar, valorizar e promover as suas 
 
 iii) Para os novos media, fomentar, valorizar e promover projetos artísticos que tenham na sua génese o recurso a meios digitais e eletrónicos, nas suas diversas manifestações;
 
-c) Para o cruzamento disciplinar, fomentar, preservar, valorizar e promover as múltiplas práticas de reflexão e relação entre disciplinas artísticas, que evidenciem uma dimensão transversal, inovadora e experimental, tanto ao nível da criação, concebendo-se obras que envolvam a intersecção de diversas disciplinas artísticas ou a sua relação com outras áreas do conhecimento, como em termos da programação, organizando-se propostas que impliquem, clara e predominantemente, uma abordagem multidisciplinar dos projetos.
+c) Para o cruzamento disciplinar, fomentar, preservar, valorizar e promover as múltiplas práticas de reflexão, relação e interseção entre disciplinas artísticas ou com outras áreas do conhecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

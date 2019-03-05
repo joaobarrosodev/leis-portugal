@@ -11,3 +11,7 @@
 5 - Os elementos diferenciadores para instrução das candidaturas ao programa em parceria e as orientações para a sua apreciação são estabelecidos no acordo de parceria e no aviso de abertura, quando aplicável.
 
 6 - O acordo de parceria previsto no n.º 1 é publicitado no Balcão Artes.
+
+7 - Sempre que os apoios tenham carácter plurianual a sua contratação deve ocorrer até três meses antes do início das atividades a apoiar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

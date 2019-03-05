@@ -39,3 +39,7 @@ e) Outros elementos considerados relevantes.
 4 - Para efeito do disposto no presente regulamento, as entidades candidatas ao programa de apoio sustentado devem enquadrar a sua atividade em apenas uma candidatura e, em caso de concessão do apoio, o respetivo contrato constitui o único instrumento de regulação para o período a que se destina, salvo o disposto no artigo 12.º
 
 5 - Sempre que seja opção das entidades inscrever em candidatura uma coprodução com outras entidades também candidatas a um programa de apoio, a respetiva inscrição deve ser acompanhada de uma declaração de repartição detalhada de responsabilidades, incluindo financeiras, das entidades envolvidas, devidamente assinada pelas mesmas.
+
+6 - No programa de apoio sustentado as entidades devem apresentar o plano de atividades e orçamento detalhado respeitante ao primeiro ano de atividades, e em relação a cada um dos anos seguintes, deve ser entregue uma síntese dos dados solicitados, de acordo com o formulário disponibilizado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

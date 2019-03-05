@@ -5,3 +5,7 @@
 2 - A DGARTES notifica o interessado da decisão de apreciação da candidatura no prazo máximo de 30 dias úteis.
 
 3 - No caso dos apoios previstos na alínea b) do n.º 2 do artigo 11.º do Decreto-Lei n.º 103/2017, de 24 de agosto, o procedimento simplificado apenas pode ser utilizado se o valor do apoio a atribuir não exceder o montante de (euro) 5000.
+
+4 - O prazo previsto na alínea b) no n.º 1 do artigo 18.º não é aplicável a esta forma de atribuição do apoio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01

@@ -8,7 +8,7 @@ i) Conceção, execução e apresentação de obras;
 
 ii) Residências artísticas;
 
-iii) Interpretação de repertório, nomeadamente na área da música;
+iii) Interpretação, nomeadamente na área da música;
 
 b) Programação: a gestão da oferta cultural em determinado espaço e tempo, de forma regular ou pontual, como ciclos, mostras, festivais, e que pode integrar:
 
@@ -45,3 +45,5 @@ ii) Apoio à tradução de obras estrangeiras;
 g) Investigação: o processo de construção do conhecimento humano capaz de gerar novas propostas, no campo das diversas disciplinas artísticas, nomeadamente o conjunto de atividades desenvolvidas com esse fim;
 
 h) Formação: as ações de valorização e qualificação dos profissionais das artes, no território nacional ou internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-B/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-b-2019-120446620), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01
