@@ -20,8 +20,12 @@ c) O calendário de reuniões.
 
 7 - O parecer final é elaborado em modelo fornecido pela DGARTES, no prazo de 30 dias úteis após a entrega do relatório final de atividades e contas por parte das entidades beneficiárias, abarcando vários aspetos do seu funcionamento, nomeadamente a execução do programa de atividades e respetiva gestão e execução financeira, e balizando a sua análise nas características que presidiram à atribuição do apoio e do contrato celebrado.
 
-8 - O parecer final previsto no número anterior é aprovado em plenário, de âmbito regional, pelos membros da comissão de avaliação.
+8 - O parecer previsto no número anterior pode ser objeto de pronúncia por parte das entidades beneficiárias, no prazo de 10 dias úteis.
 
-9 - No caso do programa de apoio a projetos o acompanhamento é presencial nos termos do n.º 5, cabendo igualmente às comissões a análise e a verificação do cumprimento dos objetivos culturais e artísticos que presidiram à atribuição do apoio.
+9 - O parecer final é aprovado em plenário, de âmbito regional, pelos membros da comissão de avaliação, no prazo de 10 dias úteis.
 
-10 - Compete ao presidente de cada comissão, ou a quem o represente, reportar à DGARTES o resultado dos trabalhos desenvolvidos e submeter o parecer final, referente a cada entidade beneficiária, no Balcão Artes.
+10 - No caso do programa de apoio a projetos o acompanhamento é presencial nos termos do n.º 5, cabendo igualmente às comissões a análise e a verificação do cumprimento dos objetivos culturais e artísticos que presidiram à atribuição do apoio.
+
+11 - Compete ao presidente de cada comissão, ou a quem o represente, reportar à DGARTES o resultado dos trabalhos desenvolvidos e disponibilizar o parecer final, referente a cada entidade beneficiária, no Balcão Artes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 71-A/2019 - Diário da República n.º 42/2019, 1º Suplemento, Série I de 2019-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/71-a-2019-120446619), em vigor a partir de 2019-03-05, produz efeitos a partir de 2019-03-01
