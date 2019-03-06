@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Secretárias e secretários de Estado
 
-1 - O Primeiro-Ministro é coadjuvado no exercício das suas funções pelo Secretário de Estado dos Assuntos Parlamentares e pela Secretária de Estado Adjunta do Primeiro-Ministro.
+1 - O Primeiro-Ministro é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto e dos Assuntos Parlamentares.
 
 2 - O Ministro dos Negócios Estrangeiros é coadjuvado no exercício das suas funções pela Secretária de Estado dos Assuntos Europeus, pela Secretária de Estado dos Negócios Estrangeiros e da Cooperação, pelo Secretário de Estado das Comunidades Portuguesas e pelo Secretário de Estado da Internacionalização.
 
@@ -26,15 +26,17 @@
 
 13 - A Ministra da Saúde é coadjuvada no exercício das suas funções pelo Secretário de Estado Adjunto e da Saúde e pela Secretária de Estado da Saúde.
 
-14 - O Ministro do Planeamento e das Infraestruturas é coadjuvado no exercício das suas funções pelo Secretário de Estado do Desenvolvimento e Coesão e pelo Secretário de Estado das Infraestruturas.
+14 - O Ministro do Planeamento é coadjuvado no exercício das suas funções pela Secretária de Estado do Desenvolvimento Regional.
 
-15 - [Revogado].
+15 - O Ministro das Infraestruturas e da Habitação é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto e das Comunicações, pelo Secretário de Estado das Infraestruturas e pela Secretária de Estado da Habitação.
 
-16 - O Ministro do Ambiente e da Transição Energética é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto e da Mobilidade, pelo Secretário de Estado do Ambiente, pela Secretária de Estado do Ordenamento do Território e da Conservação da Natureza, pela Secretária de Estado da Habitação e pelo Secretário de Estado da Energia.
+16 - O Ministro do Ambiente e da Transição Energética é coadjuvado no exercício das suas funções pelo Secretário de Estado Adjunto e da Mobilidade, pelo Secretário de Estado do Ambiente, pela Secretária de Estado do Ordenamento do Território e da Conservação da Natureza e pelo Secretário de Estado da Energia.
 
 17 - O Ministro da Agricultura, Florestas e Desenvolvimento Rural é coadjuvado no exercício das suas funções pelo Secretário de Estado da Agricultura e Alimentação e pelo Secretário de Estado das Florestas e do Desenvolvimento Rural.
 
 18 - A Ministra do Mar é coadjuvada no exercício das suas funções pelo Secretário de Estado das Pescas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2019 - Diário da República n.º 43/2019, Série I de 2019-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2019-120454103), em vigor a partir de 2019-03-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14
 

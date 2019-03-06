@@ -24,11 +24,11 @@ b) As direções regionais de agricultura e pescas.
 
 5 - A Ministra do Mar, conjuntamente com o Ministro da Administração Interna, com o Ministro do Ambiente e da Transição Energética e com o Ministro da Agricultura, Florestas e Desenvolvimento Rural, exerce a direção sobre a Inspeção-Geral da Agricultura, do Mar, do Ambiente e do Ordenamento do Território, no que diz respeito às suas áreas de competência.
 
-6 - A Ministra do Mar, conjuntamente com o Ministro da Agricultura, Florestas e Desenvolvimento Rural, exerce a superintendência e tutela do Instituto de Financiamento da Agricultura e Pescas, I.P., e em coordenação com o Ministro das Finanças e com o Ministro do Planeamento e das Infraestruturas.
+6 - A Ministra do Mar, conjuntamente com o Ministro da Agricultura, Florestas e Desenvolvimento Rural, exerce a superintendência e tutela do Instituto de Financiamento da Agricultura e Pescas, I. P., e em coordenação com o Ministro das Finanças e o Ministro do Planeamento.
 
 7 - Nos termos do disposto no número anterior, a Ministra do Mar exerce a superintendência e tutela em matéria de mar e respetivos fundos europeus, conjuntamente com o Ministro da Agricultura, Florestas e Desenvolvimento Rural, que exerce a superintendência e tutela em matéria de agricultura, florestas, desenvolvimento rural e respetivos fundos europeus.
 
-8 - Sem prejuízo dos poderes legalmente conferidos ao Conselho de Ministros e ao Ministro das Finanças, a Ministra do Mar exerce a superintendência e tutela sobre as administrações portuárias, em coordenação com o Ministro do Planeamento e das Infraestruturas.
+8 - Sem prejuízo dos poderes legalmente conferidos ao Conselho de Ministros e ao Ministro das Finanças, a Ministra do Mar exerce a superintendência e tutela sobre as administrações portuárias, em coordenação com o Ministro das Infraestruturas e da Habitação.
 
 9 - Compete à Ministra do Mar, sem prejuízo dos poderes legalmente conferidos ao Conselho de Ministros e ao Ministro das Finanças, a superintendência e tutela da Docapesca - Portos e Lotas, S.A..
 
@@ -44,7 +44,9 @@ b) As direções regionais de agricultura e pescas.
 
 15 - Compete à Ministra do Mar definir as orientações estratégicas para o Observatório para o Atlântico, em coordenação com o Ministro da Ciência, Tecnologia e Ensino Superior, o Ministro Adjunto e da Economia e o Ministro do Ambiente e da Transição Energética.
 
-16 - A Ministra do Mar exerce ainda os poderes que lhe são conferidos pelo n.º 4 do artigo 12.º, pelo n.º 5 do artigo 15.º, e pela alínea d) do n.º 2 do artigo 24.º
+16 - A Ministra do Mar exerce ainda os poderes que lhe são conferidos pelo n.º 4 do artigo 12.º, pelo n.º 5 do artigo 15.º e pela alínea c) do n.º 2 do artigo 24.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2019 - Diário da República n.º 43/2019, Série I de 2019-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2019-120454103), em vigor a partir de 2019-03-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14
 

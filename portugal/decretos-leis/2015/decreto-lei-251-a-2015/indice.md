@@ -54,7 +54,9 @@
 
 [Artigo 23.º — Saúde](artigo-0023.md)
 
-[Artigo 24.º — Planeamento e Infraestruturas](artigo-0024.md)
+[Artigo 24.º — Planeamento](artigo-0024.md)
+
+[Artigo 24.º-A — Infraestruturas e Habitação](artigo-0024-a.md)
 
 [Artigo 25.º — Economia](artigo-0025.md)
 
@@ -76,7 +78,7 @@
 
 [Artigo 33.º — Atos de incidência orçamental](artigo-0033.md)
 
-[Artigo 34.º](artigo-0034.md)
+[Artigo 34.º — Gabinetes dos Secretários de Estado Adjunto e dos Assuntos Parlamentares e da Presidência do Conselho de Ministros](artigo-0034.md)
 
 [Artigo 35.º — Audição dos órgãos de governo próprio das Regiões Autónomas](artigo-0035.md)
 

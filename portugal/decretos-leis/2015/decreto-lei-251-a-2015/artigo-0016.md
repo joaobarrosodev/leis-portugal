@@ -12,7 +12,9 @@
 
 6 - O Ministro da Administração Interna exerce a tutela sobre o Instituto Superior de Ciências Policiais e de Segurança Interna, em coordenação com o Ministro da Ciência, Tecnologia e Ensino Superior no que respeita às matérias de ensino e investigação.
 
-7 - O Ministro da Administração Interna exerce ainda os poderes que lhe são conferidos pelo n.º 7 do artigo 14.º, pelo n.º 6 do artigo 15.º, pela alínea d) do n.º 2 e pelo n.º 6 do artigo 24.º, pelo n.º 4 do artigo 26.º, pelo n.º 4 do artigo 27.º e pelo n.º 5 do artigo 28.º
+7 - O Ministro da Administração Interna exerce ainda os poderes que lhe são conferidos pelo n.º 7 do artigo 14.º, pelo n.º 6 do artigo 15.º, pelo n.º 6 do artigo 24.º, pela alínea c) do n.º 2 do artigo 24.º-A, pelo n.º 4 do artigo 26.º, pelo n.º 4 do artigo 27.º e pelo n.º 5 do artigo 28.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2019 - Diário da República n.º 43/2019, Série I de 2019-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2019-120454103), em vigor a partir de 2019-03-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14
 

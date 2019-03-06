@@ -24,6 +24,8 @@ b) O Centro Cultural e Científico de Macau, I.P..
 
 10 - São órgãos consultivos do Ministro da Ciência, Tecnologia e Ensino Superior o Conselho Nacional de Educação, órgão independente com funções consultivas comuns ao Ministro da Educação, o Conselho Coordenador do Ensino Superior e o Conselho Nacional de Ciência e Tecnologia.
 
-11 - O Ministro da Ciência, Tecnologia e Ensino Superior exerce ainda os poderes que lhe são conferidos pelos n.os 3 e 5 do artigo 15.º, pelo n.º 3 do artigo 16.º, pelo n.º 3 do artigo 17.º, pelo n.º 9 do artigo 18.º, pelo n.º 3 do artigo anterior, pela alínea b) do n.º 2 do artigo 24.º, e pelos n.os 10, 11 e 15 do artigo 28.º
+11 - O Ministro da Ciência, Tecnologia e Ensino Superior exerce ainda os poderes que lhe são conferidos pelos n.os 3 e 5 do artigo 15.º, pelo n.º 6 do artigo 16.º, pelo n.º 3 do artigo 17.º, pelo n.º 9 do artigo 18.º, pelo n.º 3 do artigo anterior, pela alínea a) do n.º 2 do artigo 24.º-A e pelos n.os 10, 11 e 15 do artigo 28.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 31/2019 - Diário da República n.º 43/2019, Série I de 2019-03-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-2019-120454103), em vigor a partir de 2019-03-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14
