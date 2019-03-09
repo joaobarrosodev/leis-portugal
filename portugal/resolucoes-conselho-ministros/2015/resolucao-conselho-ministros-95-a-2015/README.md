@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-03-29 | Resolução do Conselho de Ministros n.º 44/2017 |
 | 2017-11-18 | Resolução do Conselho de Ministros n.º 171/2017 |
 | 2018-11-14 | Decreto-Lei n.º 90/2018 |
+| 2019-03-09 | Resolução do Conselho de Ministros n.º 49/2019 |

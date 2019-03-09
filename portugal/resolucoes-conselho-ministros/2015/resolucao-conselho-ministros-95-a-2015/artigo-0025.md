@@ -4,4 +4,6 @@
 
 2 - A apresentação deve ser obrigatoriamente feita através da através de meios eletrónicos da rede informática do Governo, a determinar pelo Secretário de Estado da Presidência do Conselho de Ministros, sob pena de rejeição imediata e sua devolução ao gabinete ministerial proponente.
 
-3 - Em cumprimento das prioridades políticas fixadas pelo Primeiro-Ministro, a Ministra da Presidência e da Modernização Administrativa, o Ministro Adjunto e o Secretário de Estado da Presidência do Conselho de Ministros podem solicitar o envio de anteprojetos, sempre que a natureza das iniciativas legislativas o justifique.
+3 - Em cumprimento das prioridades políticas fixadas pelo Primeiro-Ministro, a Ministra da Presidência e da Modernização Administrativa, o Ministro Adjunto e da Economia e o Secretário de Estado da Presidência do Conselho de Ministros podem solicitar o envio de anteprojetos, sempre que a natureza das iniciativas legislativas o justifique.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 49/2019 - Diário da República n.º 44/2019, Série I de 2019-03-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/49-2019-120454170), em vigor a partir de 2019-03-09, produz efeitos a partir de 2019-03-05

@@ -4,13 +4,13 @@
 
 2 - Participam nas Reuniões de Secretárias/os de Estado:
 
-a) O Secretário de Estado dos Assuntos Parlamentares;
+a) O Secretário de Estado Adjunto e dos Assuntos Parlamentares;
 
-b) A Secretária de Estado Adjunta do Primeiro-Ministro;
+b) (Revogada)
 
 c) Uma/um- secretária/o de Estado em representação de cada ministra/o.
 
-d) Revogada;
+d) (Revogada)
 
 3 - Podem também participar nas Reuniões de Secretárias/os de Estado outras/os secretárias/os de Estado que, pela natureza da matéria agendada, devam estar presentes.
 
@@ -22,9 +22,11 @@ b) Um membro do Gabinete da Ministra da Presidência e da Modernização Adminis
 
 c) Um membro do Gabinete do Secretário de Estado da Presidência do Conselho de Ministros.
 
-5 - O Secretário de Estado dos Assuntos Parlamentares, a Secretária de Estado Adjunta do Primeiro-Ministro e o Secretário de Estado da Presidência do Conselho de Ministros são substituídos, nas suas ausências ou impedimentos, pelas/os respetivas/os chefes dos gabinetes.
+5 - O Secretário de Estado Adjunto e dos Assuntos Parlamentares e o Secretário de Estado da Presidência do Conselho de Ministros são substituídos, nas suas ausências ou impedimentos, pelas/os respetivas/os chefes dos gabinetes.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610) As alterações introduzidas pelo decreto-lei n.º 90/2018, de 9 de novembro produzem efeitos a partir da data da nomeação dos membros do Governo a que respeitam, considerando-se ratificados todos os atos entretanto praticados.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 49/2019 - Diário da República n.º 44/2019, Série I de 2019-03-04](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/49-2019-120454170), em vigor a partir de 2019-03-09, produz efeitos a partir de 2019-03-05
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 90/2018 - Diário da República n.º 216/2018, Série I de 2018-11-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2018-116923610), em vigor a partir de 2018-11-14
 
