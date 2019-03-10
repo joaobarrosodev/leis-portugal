@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-05-26 | leis-portugal (ato por identificar) |
+| 2019-03-10 | REGULAMENTO (UE) 2019/268 |

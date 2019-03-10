@@ -26,7 +26,7 @@
 
 [2.2. Protocolo de amostragem](anexo/2-2-protocolo-de-amostragem.md)
 
-[2.2.1. Amostragem pelo operador da empresa do sector alimentar](anexo/2-2-1-amostragem-pelo-operador-da-empresa-do-sector-alimenta.md)
+[2.2.1. Amostragem pelo operador da empresa do setor alimentar](anexo/2-2-1-amostragem-pelo-operador-da-empresa-do-setor-alimentar.md)
 
 [2.2.2. Amostragem pela autoridade competente](anexo/2-2-2-amostragem-pela-autoridade-competente.md)
 
@@ -58,22 +58,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0001)) JO L 325 de 12.12.2003, p. 1.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0002)) JO L 211 de 1.8.2006, p. 4.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0003)) JO L 325 de 12.12.2003, p. 31.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0004)) *The EFSA Journal* 2010; 8(1): 1496.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0005)) *The EFSA Journal* 2010; 8(4): 1546.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0006)) *The EFSA Journal* 2010; 8(10): 1826.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0007)) JO L 61 de 11.3.2010, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0008)) JO L 155 de 18.6.2009, p. 30.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0009)) JO L 309 de 25.11.2010, p. 18.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/d0071336-fb2a-49ef-bc5d-83ac738ca6b7.0015.02/DOC_1#src.E0010)) JO L 153 de 14.6.2007, p. 26.
+> ([^1^](http://publications.europa.eu/resource/cellar/304651cb-6cc6-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 153 de 14.6.2007, p. 26.
