@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-03-11 | Regulamento (UE) n. o 200/2010 da Comissão, de 10 de Março de 2010 |
 | 2011-05-29 | REGULAMENTO (UE) N. o 517/2011 |
+| 2019-03-10 | REGULAMENTO (UE) 2019/268 |

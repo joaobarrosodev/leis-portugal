@@ -57,15 +57,3 @@
 [3.5. Armazenagem das estirpes](anexo/3-5-armazenagem-das-estirpes.md)
 
 [4. RESULTADOS E RELATÓRIOS](anexo/4-resultados-e-relatorios.md)
-
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/285e85d6-a7ba-49bf-899a-33ae47121e6b.0018.03/DOC_2#src.E0001)) JO L 325 de 12.12.2003, p. 1.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/285e85d6-a7ba-49bf-899a-33ae47121e6b.0018.03/DOC_2#src.E0002)) JO L 170 de 1.7.2005, p. 12.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/285e85d6-a7ba-49bf-899a-33ae47121e6b.0018.03/DOC_2#src.E0003)) JO L 325 de 12.12.2003, p. 31.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/285e85d6-a7ba-49bf-899a-33ae47121e6b.0018.03/DOC_2#src.E0004)) *The EFSA Journal* (2009) 1036, p. 1-68.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/285e85d6-a7ba-49bf-899a-33ae47121e6b.0018.03/DOC_2#src.E0005)) JO L 317 de 3.12.2009, p. 36.
