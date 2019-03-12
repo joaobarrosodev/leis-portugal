@@ -14,7 +14,7 @@ c) Medidas destinadas à modernização, consolidação da competitividade, inte
 
 d) Requisitos definidos pelos Estados-Membros para aplicar o artigo 11.º, n.º 3, da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho;
 
-e) Requisitos definidos pelos Estados-Membros para execução do artigo 55.º do Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0018))e, em especial, a conformidade com os princípios gerais da proteção integrada referidos no artigo 14.º da Diretiva 2009/128/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0019));
+e) Requisitos definidos pelos Estados-Membros para execução do artigo 55.º do Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0018))e, em especial, a conformidade com os princípios gerais da proteção integrada referidos no artigo 14.º da Diretiva 2009/128/CE do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0019));
 
 f) Se aplicáveis, as normas de segurança no trabalho ou as normas de segurança relacionadas com a exploração agrícola;
 

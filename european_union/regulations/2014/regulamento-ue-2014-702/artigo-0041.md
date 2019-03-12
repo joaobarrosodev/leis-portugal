@@ -16,9 +16,11 @@ b) Ser idênticos às medidas de desenvolvimento rural subjacentes previstas no 
 
 4. Os investimentos devem ser conformes com a legislação da União e com a legislação nacional do Estado-Membro em causa, em matéria de proteção do ambiente. Para os investimentos que exigem uma avaliação de impacto ambiental nos termos da Diretiva 2011/92/UE, o auxílio deve ser sujeito à condição de que essa avaliação tenha sido realizada e que o desenvolvimento do projeto de investimento em causa tenha sido autorizado, antes da data de concessão do auxílio individual.
 
+O primeiro parágrafo não é aplicável aos auxílios concedidos sob a forma de instrumentos financeiros.
+
 5. Nos territórios dos Açores, Madeira, ilhas Canárias, ilhas menores do mar Egeu e departamentos franceses ultramarinos, podem igualmente ser concedidos auxílios a empresas que não sejam PME.
 
-6. Os auxílios abrangem as seguintes despesas elegíveis:
+6. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Salvo nos casos em que o apoio é concedido sob a forma de instrumentos financeiros, os auxílios devem cobrir as seguintes despesas elegíveis:**◄**
 
 a) Construção, aquisição, incluindo a locação financeira, ou melhoramento de bens imóveis, e os terrenos, exceto os terrenos para construção, são elegíveis até um limite não superior a 10 % das despesas totais elegíveis da operação em causa;
 
@@ -30,7 +32,7 @@ d) Aquisição ou desenvolvimento de programas informáticos e aquisição de pa
 
 e) Os custos de estabelecimento de planos de gestão florestal e seus instrumentos equivalentes.
 
-7. Os custos, distintos dos referidos no n.º 6, alíneas a) e b), relacionados com contratos de locação, como a margem do locador, juros de refinanciamento, despesas gerais, prémios de seguro, não são considerados custos elegíveis.
+7. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Salvo nos casos em que o apoio é concedido sob a forma de instrumentos financeiros, os custos, distintos dos referidos no n.º 6, alíneas a) e b), decorrentes de contratos de locação, como a margem do locador, juros de refinanciamento, despesas gerais, prémios de seguro, não devem ser considerados elegíveis.**◄**
 
 O capital de exploração não deve ser considerado despesa elegível.
 
@@ -38,11 +40,13 @@ O capital de exploração não deve ser considerado despesa elegível.
 
 9. Os investimentos destinados à utilização da madeira como matéria-prima ou fonte de energia são limitados a todas as operações de exploração anteriores à transformação industrial.
 
-Os investimentos em infraestruturas para energias renováveis que consumam ou produzam energia devem cumprir normas mínimas de eficiência energética, caso essas normas existam a nível nacional.
+Salvo nos casos em que o apoio é concedido sob a forma de instrumentos financeiros, são aplicáveis as seguintes condições:
 
-Os investimentos em instalações cuja finalidade principal seja a produção de eletricidade a partir de biomassa só são elegíveis para auxílio se for utilizada uma percentagem mínima de energia térmica, a determinar pelos Estados-Membros.
+a) Os investimentos em infraestruturas para energias renováveis que consumam ou produzam energia devem cumprir normas mínimas de eficiência energética, caso essas normas existam a nível nacional;
 
-Os auxílios a projetos de investimento em bioenergia devem limitar-se aos que cumpram os critérios de sustentabilidade aplicáveis estabelecidos na legislação da União, nomeadamente no artigo 17.º, n.^os^ 2 a 6, da Diretiva 2009/28/CE.
+b) Os investimentos em instalações cuja finalidade principal seja a produção de eletricidade a partir de biomassa só são elegíveis para auxílio se for utilizada uma percentagem mínima de energia térmica, a determinar pelos Estados-Membros;
+
+c) Os auxílios a projetos de investimento em bioenergia devem limitar-se aos que cumpram os critérios de sustentabilidade aplicáveis, estabelecidos na legislação da União, nomeadamente no artigo 17.º, n.^os^ 2 a 6, da Diretiva 2009/28/CE.
 
 10. Em relação aos proprietários de florestas que ultrapassem um determinado limiar, a fixar pelos Estados-Membros, o auxílio está sujeito à apresentação das informações pertinentes relativas a um plano de gestão florestal ou instrumento equivalente compatível com uma gestão sustentável das florestas, como definido na Segunda Conferência Ministerial sobre a Proteção das Florestas na Europa de 1993.
 

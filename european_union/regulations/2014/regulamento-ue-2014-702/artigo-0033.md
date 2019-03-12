@@ -14,11 +14,11 @@ b) Ser idênticos às medidas de desenvolvimento rural subjacentes previstas no 
 
 3. A base jurídica dos auxílios deve especificar que os mesmos não serão executados antes da aprovação do programa de desenvolvimento rural pertinente por parte da Comissão.
 
-4. Os auxílios para sistemas agroflorestais incluem os custos de implantação e um prémio anual por hectare.
+4. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Os auxílios para sistemas agroflorestais incluem os custos de implantação, regeneração ou renovação e um prémio anual por hectare.**◄**
 
 Os auxílios aos sistemas agroflorestais podem abranger as operações de investimento.
 
-5. Os auxílios para sistemas agroflorestais relacionados com operações de investimento devem cobrir as seguintes despesas elegíveis:
+5. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Salvo nos casos em que o apoio é concedido sob a forma de instrumentos financeiros, os auxílios para sistemas agroflorestais relacionados com operações de investimento devem cobrir as seguintes despesas elegíveis:**◄**
 
 a) Construção, aquisição, incluindo a locação financeira, ou melhoramento de bens imóveis, e os terrenos, exceto os terrenos para construção, são elegíveis até um limite não superior a 10 % das despesas totais elegíveis da operação em causa;
 
@@ -34,25 +34,27 @@ O capital de exploração não deve ser considerado despesa elegível.
 
 6. As operações de investimento devem ser conformes com a legislação da União e com a legislação nacional do Estado-Membro em causa, em matéria de proteção do ambiente. Para as operações de investimento que exigem uma avaliação de impacto ambiental nos termos da Diretiva 2011/92/UE, o auxílio deve ser sujeito à condição de que essa avaliação tenha sido realizada e que o desenvolvimento do projeto de investimento em causa tenha sido autorizado, antes da data de concessão do auxílio individual.
 
-7. São elegíveis os seguintes custos de implantação:
+O primeiro parágrafo não é aplicável aos auxílios concedidos sob a forma de instrumentos financeiros.
 
-a) Os custos de implantação do sistema agroflorestal de plantação de árvores, incluindo os custos do material de plantação, a plantação, a armazenagem e tratamento de plântulas com os devidos materiais de prevenção e de proteção;
+7. São elegíveis os seguintes custos de implantação, regeneração ou renovação de sistemas agroflorestais:
 
-b) Os custos de implantação de sistemas agroflorestais, convertendo as florestas ou outras terras arborizadas, incluindo os custos relativos ao abate de árvores, desbaste e poda e proteção contra efetivos de pastoreio;
+a) Custos de plantação de árvores, incluindo os custos do material de plantação, a plantação, a armazenagem e tratamento de plântulas com os devidos materiais de prevenção e de proteção;
 
-c) Outras despesas diretamente relacionadas com a implantação de um sistema agroflorestal, tais como custos de estudos de viabilidade, organigrama, análise, preparação e proteção dos solos;
+b) Custos de conversão das florestas ou de outras terras arborizadas, incluindo os custos relativos ao abate de árvores, desbaste e poda e proteção contra efetivos de pastoreio;
 
-d) Os custos do sistema silvopastoral, nomeadamente as pastagens, os custos de irrigação e das instalações de proteção;
+c) Outras despesas diretamente relacionadas com a implantação, regeneração ou renovação de um sistema agroflorestal, tais como custos de estudos de viabilidade, organigrama, análise, preparação e proteção dos solos;
 
-e) Os custos dos tratamentos necessários ligados à implantação de um sistema agroflorestal, incluindo irrigação e corte;
+d) Custos do sistema silvopastoral, nomeadamente as pastagens, os custos de irrigação e das instalações de proteção;
 
-f) Os custos de replantação, durante o primeiro ano subsequente à implantação de um sistema agroflorestal.
+e) Custos dos tratamentos inerentes à implantação, regeneração ou renovação de um sistema agroflorestal, incluindo irrigação e corte;
+
+f) Custos de replantação, durante o primeiro ano subsequente à implantação, regeneração ou renovação de um sistema agroflorestal.
 
 8. O prémio anual por hectare cobre os custos de manutenção do sistema agroflorestal, por um período máximo de 5 anos a contar da data de concessão do auxílio.
 
 Os custos elegíveis de manutenção podem dizer respeito às bandas de árvores implantadas, limpeza de mato, poda e desbaste e ações de proteção e investimentos tais como vedações ou tubos de proteção individual.
 
-9. Os Estados-Membros determinam o número máximo de árvores a plantar por hectare, tendo em conta:
+9. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Os Estados-Membros determinam o número mínimo e máximo de árvores por hectare, tendo em conta:**◄**
 
 a) As condições edafoclimáticas locais e ambientais;
 
@@ -64,6 +66,6 @@ c) A necessidade de garantir a utilização sustentável das terras para fins ag
 
 11. A intensidade máxima de auxílio é limitada a:
 
-a) 80 % das despesas elegíveis para projetos de investimento e custos de implantação a que se refere os n.^os^ 5 e 7; e
+a) 80 % das despesas elegíveis para projetos de investimento e custos de implantação, regeneração ou renovação a que se referem os n.^os^ 5 e 7; e
 
 b) 100 % do prémio anual referido no n.º 8.

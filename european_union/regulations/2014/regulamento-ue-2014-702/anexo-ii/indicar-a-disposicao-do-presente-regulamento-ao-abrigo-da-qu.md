@@ -1,6 +1,6 @@
 ### Indicar a disposição do presente regulamento ao abrigo da qual a medida de auxílio é aplicada.
 
-| **Objetivos principais** [(^1^)](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0032) | **Intensidade máxima de auxílios em%** | **Montante máximo do auxílio em moeda nacional (em montantes totais)** |
+| **Objetivos principais** [(^1^)](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0032) | **Intensidade máxima de auxílios em%** | **Montante máximo do auxílio em moeda nacional (em montantes totais)** |
 | --- | --- | --- |
 | &#x2610; **Auxílios aos investimentos em ativos corpóreos ou incorpóreos nas empresas agrícolas ligadas à produção agrícola primária (artigo 14.º)** |  |  |
 | &#x2610; **Auxílios ao emparcelamento agrícola (artigo 15.º)** |  |  |

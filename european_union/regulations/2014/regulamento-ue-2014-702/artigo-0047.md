@@ -12,9 +12,11 @@ ii) como financiamento nacional suplementar aos auxílios referidos na subalíne
 
 b) Ser idênticos às medidas de desenvolvimento rural subjacentes previstas no programa de desenvolvimento rural a que se refere a alínea a).
 
-3. Os auxílios destinam-se a ações de formação profissional e de aquisição de competências, incluindo cursos de formação, seminários e sessões de orientação, atividades de demonstração e ações de informação.
+3. Os auxílios destinam-se a ações de formação profissional e de aquisição de competências, incluindo cursos de formação, seminários e sessões de orientação, atividades de demonstração e ações de informação. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) A infraestrutura instalada como resultado da demonstração pode ser utilizada após a conclusão da operação.**◄**
 
 Os auxílios às atividades de demonstração podem incluir os custos de investimento pertinentes
+
+Os auxílios a projetos de demonstração concedidos sob a forma de instrumentos financeiros podem cobrir outras despesas elegíveis para além das referidas no n.º 4, alínea b), desde que essas despesas sejam plenamente elegíveis ao abrigo do Regulamento (UE) n.º 1305/2013.
 
 4. Os auxílios abrangem as seguintes despesas elegíveis:
 

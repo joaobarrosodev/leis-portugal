@@ -18,9 +18,11 @@ b) Ser idênticos às medidas de desenvolvimento rural subjacentes previstas no 
 
 5. Os investimentos devem ser conformes com a legislação da União e com a legislação nacional do Estado-Membro em causa, em matéria de proteção do ambiente. Para os investimentos que exigem uma avaliação de impacto ambiental nos termos da Diretiva 2011/92/UE, o auxílio deve ser sujeito à condição de que essa avaliação tenha sido realizada e que o desenvolvimento do projeto de investimento em causa tenha sido autorizado, antes da data de concessão do auxílio individual.
 
+O primeiro parágrafo não é aplicável aos auxílios concedidos sob a forma de instrumentos financeiros.
+
 6. Os auxílios cobrem investimentos em ativos corpóreos e incorpóreos.
 
-7. Os auxílios abrangem as seguintes despesas elegíveis:
+7. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Salvo nos casos em que o apoio é concedido sob a forma de instrumentos financeiros, os auxílios devem cobrir as seguintes despesas elegíveis:**◄**
 
 a) Construção, aquisição, incluindo a locação financeira, ou melhoramento de bens imóveis, sendo os terrenos elegíveis até 10 %, no máximo, das despesas totais elegíveis da operação em causa;
 
@@ -30,7 +32,7 @@ c) Os custos gerais relacionados com as despesas indicadas nas alíneas (a) e (b
 
 d) Aquisição ou desenvolvimento de programas informáticos e aquisição de patentes, licenças, direitos de autor e marcas comerciais;
 
-8. Os custos, distintos dos referidos no n.º 7, alíneas a) e b), relacionados com contratos de locação, como a margem do locador, juros de refinanciamento, despesas gerais, prémios de seguro, não são considerados custos elegíveis.
+8. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Salvo nos casos em que o apoio é concedido sob a forma de instrumentos financeiros, os custos, distintos dos referidos no n.º 7, alíneas a) e b), decorrentes de contratos de locação, como a margem do locador, juros de refinanciamento, despesas gerais, prémios de seguro, não devem ser considerados elegíveis.**◄**
 
 O capital de exploração não deve ser considerado despesa elegível.
 

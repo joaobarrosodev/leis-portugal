@@ -36,9 +36,9 @@ d) Aos auxílios condicionados à utilização de produtos nacionais em detrimen
 
 5. Com exceção do artigo 30.º, o presente regulamento não é aplicável:
 
-a) Aos regimes de auxílios que não excluam expressamente o pagamento de auxílios individuais a empresas sujeitas a uma injunção de recuperação ainda pendente, na sequência de uma decisão anterior da Comissão que declare o auxílio ilegal e incompatível com o mercado interno;
+a) Aos regimes de auxílios que não excluam expressamente o pagamento de auxílios individuais a empresas sujeitas a uma injunção de recuperação ainda pendente, na sequência de uma decisão anterior da Comissão que declare o auxílio concedido pelo mesmo Estado-Membro ilegal e incompatível com o mercado interno;
 
-b) Aos auxílios *ad hoc* a favor de empresas sujeitas a uma injunção de recuperação ainda pendente, na sequência de uma decisão anterior da Comissão que declare o auxílio ilegal e incompatível com o mercado interno.
+b) Aos auxílios *ad hoc* a empresas a que se refere a alínea a).
 
 6. O presente regulamento não é aplicável aos auxílios a empresas em dificuldade, com as seguintes exceções:
 

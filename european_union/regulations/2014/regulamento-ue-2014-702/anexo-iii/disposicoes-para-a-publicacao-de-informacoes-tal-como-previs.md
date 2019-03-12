@@ -4,23 +4,23 @@ Os Estados-Membros devem organizar os seus sítios web, exaustivos, sobre auxíl
 
 Devem ser publicadas as seguintes informações sobre a concessão de cada auxílio, tal como previsto no artigo 9.º, n.º 2, alínea c):
 
-a. Referência do número de identificação do auxílio ([^23^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0033));
+a. Referência do número de identificação do auxílio ([^23^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0033));
 
 b. Nome do beneficiário;
 
 c. Tipo de empresa (PME/grandes empresas) na data de concessão do auxílio;
 
-d. Região em que o beneficiário está localizado, ao nível II da NUTS ([^24^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0034));
+d. Região em que o beneficiário está localizado, ao nível II da NUTS ([^24^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0034));
 
-e. Setor de atividade ao nível de grupo da NACE ([^25^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0035));
+e. Setor de atividade ao nível de grupo da NACE ([^25^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0035));
 
-f. Elemento de auxílio, expresso em montante total na moeda nacional ([^26^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0036));
+f. Elemento de auxílio, expresso em montante total na moeda nacional ([^26^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0036));
 
-g. Instrumento de auxílio ([^27^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0037)) (Subvenção/Bonificação de juros, Empréstimo/Adiantamentos reembolsáveis/Subvenção reembolsável, Garantia, Benefício fiscal ou isenção fiscal, Financiamento de risco, Outro (especificar)]
+g. Instrumento de auxílio ([^27^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0037)) (Subvenção/Bonificação de juros, Empréstimo/Adiantamentos reembolsáveis/Subvenção reembolsável, Garantia, Benefício fiscal ou isenção fiscal, Financiamento de risco, Outro (especificar)]
 
 h. Data da concessão do auxílio;
 
-i. Objetivo do auxílio ([^28^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0038));
+i. Objetivo do auxílio ([^28^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0038));
 
 j. Entidade que concede o auxílio;
 

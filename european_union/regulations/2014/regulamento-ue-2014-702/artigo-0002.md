@@ -8,7 +8,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 3) «Setor agrícola», todas as empresas que se dedicam à produção agrícola primária, à transformação ou à comercialização de produtos agrícolas;
 
-4) «Produto agrícola», um produto enumerado no anexo I do Tratado, com exceção dos produtos da pesca e da aquicultura constantes do anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0001));
+4) «Produto agrícola», um produto enumerado no anexo I do Tratado, com exceção dos produtos da pesca e da aquicultura constantes do anexo I do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 5) «Produção agrícola primária», a produção de produtos da terra oriundos da agricultura e da criação animal, enumerados no anexo I do Tratado, sem qualquer outra operação que altere a sua natureza;
 
@@ -34,7 +34,7 @@ b) Concessão de auxílios a beneficiários individuais com base num regime de a
 
 14) «Empresa em dificuldade», uma empresa relativamente à qual se verifica, pelo menos, uma das seguintes circunstâncias:
 
-a) No caso de uma sociedade de responsabilidade limitada (distinta de uma PME que existe há menos de três anos), quando mais de metade do seu capital social tiver desaparecido devido a perdas acumuladas. Tal é o caso quando a dedução das perdas acumuladas das reservas (e todos os outros elementos geralmente considerados como uma parte dos fundos próprios da empresa) conduz a um montante cumulado negativo que excede metade do capital social subscrito. Para efeitos da presente disposição, entende-se, em especial, por «sociedade de responsabilidade limitada», os tipos de sociedade mencionadas no anexo I da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0002)), e o «capital social» inclui, quando relevante, qualquer prémio de emissão;
+a) No caso de uma sociedade de responsabilidade limitada (distinta de uma PME que existe há menos de três anos), quando mais de metade do seu capital social tiver desaparecido devido a perdas acumuladas. Tal é o caso quando a dedução das perdas acumuladas das reservas (e todos os outros elementos geralmente considerados como uma parte dos fundos próprios da empresa) conduz a um montante cumulado negativo que excede metade do capital social subscrito. Para efeitos da presente disposição, entende-se, em especial, por «sociedade de responsabilidade limitada», os tipos de sociedade mencionadas no anexo I da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0002)), e o «capital social» inclui, quando relevante, qualquer prémio de emissão;
 
 b) No caso de uma sociedade em que, pelo menos, alguns sócios têm responsabilidade ilimitada relativamente às dívidas da empresa (distinta de uma PME que existe há menos de três anos), se mais de metade do seu capital, conforme indicado na contabilidade da sociedade, tiver desaparecido devido às perdas acumuladas; para efeitos desta disposição, «sociedade em que pelo menos alguns sócios têm responsabilidade ilimitada relativamente às dívidas da sociedade» refere-se, em especial, às formas de empresas mencionadas no anexo II da Diretiva 2013/34/UE;
 
@@ -58,7 +58,7 @@ b) A produção média trienal baseada no período anterior de cinco anos, com e
 
 17) «Outros acontecimentos climáticos adversos», condições meteorológicas desfavoráveis que não preencham as condições do artigo 2.º, n.º 16, do presente regulamento;
 
-18) «Parasitas das plantas», organismos prejudiciais definidos no artigo 2.º, n.º 1, alínea e), da Diretiva 2000/29/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0003));
+18) «Parasitas das plantas», organismos prejudiciais definidos no artigo 2.º, n.º 1, alínea e), da Diretiva 2000/29/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 19) «Acontecimento catastrófico», um acontecimento imprevisto, biótico ou abiótico, induzido pela atividade humana, que perturba gravemente os sistemas de produção agrícola e as estruturas florestais, provocando, a prazo, prejuízos económicos importantes para o setor florestal;
 
@@ -94,7 +94,7 @@ b) A produção média trienal baseada no período anterior de cinco anos, com e
 
 35) «Regiões ultraperiféricas», as regiões referidas no artigo 349.º, primeiro parágrafo, do Tratado;
 
-36) «Ilhas menores do mar Egeu», as ilhas menores referidas no artigo 1.º, n.º 2, do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0004))^;^
+36) «Ilhas menores do mar Egeu», as ilhas menores referidas no artigo 1.º, n.º 2, do Regulamento (UE) n.º 229/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0004))^;^
 
 37) «Regiões menos desenvolvidas», regiões cujo produto interno bruto (PIB) *per capita* é inferior a 75 % do PIB médio da UE-27;
 
@@ -104,9 +104,9 @@ b) A produção média trienal baseada no período anterior de cinco anos, com e
 
 40) «Infraestruturas», trabalhos empreendidos pessoalmente pelo agricultor ou pelos seus trabalhadores, que criam um ativo;
 
-41) «Biocombustíveis a partir de alimentos», os biocombustíveis produzidos a partir de cereais e outras culturas ricas em amido e culturas açucareiras e oleaginosas, tal como definidos na proposta de diretiva do Parlamento Europeu e do Conselho que altera a Diretiva 98/70/CE relativa à qualidade da gasolina e do combustível para motores diesel e a Diretiva 2009/28/CE relativa à promoção da utilização de energia proveniente de fontes renováveis ([^5^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0005));
+41) «Biocombustíveis a partir de alimentos», os biocombustíveis produzidos a partir de cereais e outras culturas ricas em amido e culturas açucareiras e oleaginosas, tal como definidos na proposta de diretiva do Parlamento Europeu e do Conselho que altera a Diretiva 98/70/CE relativa à qualidade da gasolina e do combustível para motores diesel e a Diretiva 2009/28/CE relativa à promoção da utilização de energia proveniente de fontes renováveis ([^5^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0005));
 
-42) «Agricultor ativo», agricultor ativo na aceção do artigo 9.º do Regulamento (UE) n.º 1307/2013 ([^6^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0006)) do Parlamento Europeu e do Conselho;
+42) «Agricultor ativo», agricultor ativo na aceção do artigo 9.º do Regulamento (UE) n.º 1307/2013 ([^6^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0006)) do Parlamento Europeu e do Conselho;
 
 43) «Agrupamento e organização de produtores», um grupo ou organização criado com os seguintes objetivos:
 
@@ -124,7 +124,7 @@ d) Outras atividades que possam ser realizadas por agrupamentos ou organizaçõe
 
 46) «Membro do agregado familiar da exploração agrícola», pessoa singular ou coletiva ou grupo de pessoas singulares ou coletivas, independentemente do estatuto jurídico concedido ao grupo e aos seus membros pelo direito nacional, com exceção dos trabalhadores agrícolas;
 
-47) «Custos dos testes de deteção da encefalopatia espongiforme transmissível (EET) e encefalopatia espongiforme bovina (EEB)», todos os custos, incluindo os custos dos conjuntos de teste e de colheita, transporte, teste, armazenagem e destruição das amostras necessárias para a amostragem e os testes laboratoriais efetuados em conformidade com o anexo X, capítulo C, do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0007));
+47) «Custos dos testes de deteção da encefalopatia espongiforme transmissível (EET) e encefalopatia espongiforme bovina (EEB)», todos os custos, incluindo os custos dos conjuntos de teste e de colheita, transporte, teste, armazenagem e destruição das amostras necessárias para a amostragem e os testes laboratoriais efetuados em conformidade com o anexo X, capítulo C, do Regulamento (CE) n.º 999/2001 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0007));
 
 48) «Livro genealógico», qualquer livro, registo, ficheiro ou programa informático:
 
@@ -154,10 +154,10 @@ b) No qual estão inscritos ou registados animais de uma dada raça, com referê
 
 59) «Zonas escassamente povoadas», zonas aceites pela Comissão como tal nas decisões individuais sobre os mapas dos auxílios com finalidade regional para o período de 1 de julho de 2014 a 31 de dezembro de 2020;
 
-60) «Zona NUTS 3», uma região especificada ao nível 3 da Nomenclatura Comum das Unidades Territoriais Estatísticas em conformidade com o Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0008));
+60) «Zona NUTS 3», uma região especificada ao nível 3 da Nomenclatura Comum das Unidades Territoriais Estatísticas em conformidade com o Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0008));
 
 61) «Zonas C» não pré-definidas, regiões que um Estado-Membro, por iniciativa própria, designa como regiões «C», desde que demonstre que essas regiões preenchem determinados critérios socioeconómicos e que são designadas num mapa aprovado dos auxílios com finalidade regional para o período compreendido entre 1 de julho de 2014 e 31 de dezembro de 2020, em aplicação do disposto no artigo 107.º, n.º 3, alínea c), do Tratado;
 
 62) «Antigas zonas A», as zonas designadas como zonas «a» num mapa aprovado dos auxílios com finalidade regional para o período de 1 de janeiro de 2011 a 30 de junho de 2014;
 
-63) «Géneros alimentícios», alimentos que não são produtos agrícolas e estão enumerados no anexo I do Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0009)).
+63) «Géneros alimentícios», alimentos que não são produtos agrícolas e estão enumerados no anexo I do Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0009)).

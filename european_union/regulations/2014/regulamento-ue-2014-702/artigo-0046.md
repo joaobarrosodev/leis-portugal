@@ -16,7 +16,7 @@ b) Ser idênticos às medidas de desenvolvimento rural subjacentes previstas no 
 
 4. O aconselhamento pode abranger questões associadas ao desempenho económico e ambiental do beneficiário.
 
-5. Os auxílios não devem implicar pagamentos diretos aos beneficiários. Os auxílios serão pagos ao fornecedor de serviços de aconselhamento.
+5. Os auxílios não devem implicar pagamentos diretos aos beneficiários. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Os auxílios devem ser pagos ao prestador dos serviços de aconselhamento ou à autoridade de gestão a que se refere o artigo 65.º, n.º 2, alínea a), do Regulamento (UE) n.º 1305/2013.**◄**
 
 6. Os prestadores dos serviços de aconselhamento devem dispor de recursos adequados, em termos de pessoal qualificado e com formação regular, bem como de experiência e fiabilidade nos domínios em que se propõem intervir.
 

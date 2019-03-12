@@ -12,6 +12,8 @@ O aconselhamento pode incidir igualmente sobre questões associadas ao desempenh
 
 Os organismos selecionados para prestar serviços de aconselhamento devem dispor de recursos adequados, em termos de pessoal qualificado e com formação regular, bem como de experiência e fiabilidade nos domínios em que se propõem intervir.
 
+Os auxílios cofinanciados pelo Feader ou concedidos como financiamento nacional adicional a tais auxílios podem ser pagos à autoridade de gestão a que se refere o artigo 65.º, n.º 2, alínea a), do Regulamento (UE) n.º 1305/2013.
+
 5. Ao prestarem serviços de aconselhamento, os fornecedores devem cumprir as obrigações de confidencialidade referidas no artigo 13.º, n.º 2, do Regulamento (UE) n.º 1306/2013.
 
 6. Sempre que justificado e adequado, o aconselhamento pode ser parcialmente prestado em grupo, tendo em conta a situação de cada beneficiário dos serviços de aconselhamento.

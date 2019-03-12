@@ -26,7 +26,7 @@ Os auxílios à florestação e à criação de zonas arborizadas podem cobrir o
 
 Os auxílios à florestação de terrenos que sejam propriedade das autoridades públicas ou destinados às árvores de crescimento rápido abrangem apenas os custos de criação da área florestal.
 
-8. Os auxílios à florestação e à criação de zonas arborizadas relacionados com operações de investimento devem cobrir as seguintes despesas elegíveis:
+8. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Salvo nos casos em que o apoio é concedido sob a forma de instrumentos financeiros, os auxílios à florestação e à criação de zonas arborizadas relacionados com operações de investimento devem cobrir as seguintes despesas elegíveis:**◄**
 
 a) Construção, aquisição, incluindo a locação financeira, ou melhoramento de bens imóveis, e os terrenos, exceto os terrenos para construção, são elegíveis até um limite não superior a 10 % das despesas totais elegíveis da operação em causa;
 
@@ -41,6 +41,8 @@ e) Os custos de estabelecimento de planos de gestão florestal ou de instrumento
 O capital de exploração não deve ser considerado despesa elegível.
 
 9. As operações de investimento devem ser conformes com a legislação da União e com a legislação nacional do Estado-Membro em causa, em matéria de proteção do ambiente. Para as operações de investimento que exigem uma avaliação de impacto ambiental nos termos da Diretiva 2011/92/UE, o auxílio deve ser sujeito à condição de que essa avaliação tenha sido realizada e que o desenvolvimento do projeto de investimento em causa tenha sido autorizado, antes da data de concessão do auxílio individual.
+
+O primeiro parágrafo não é aplicável aos auxílios concedidos sob a forma de instrumentos financeiros.
 
 10. São elegíveis os seguintes custos de implantação:
 

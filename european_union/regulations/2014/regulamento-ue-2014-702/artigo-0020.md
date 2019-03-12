@@ -16,11 +16,11 @@ i) Parte II, título II, capítulo I, secção 2, do Regulamento (UE) n.º 1308/
 
 ii) Regulamento (UE) n.º 1151/2012;
 
-iii) Regulamento (CE) n.º 834/2007 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0014));
+iii) Regulamento (CE) n.º 834/2007 do Conselho ([^14^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0014));
 
-iv) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0015));
+iv) Regulamento (CE) n.º 110/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0015));
 
-v) Regulamento (CE) n.º 251/2014 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0016))
+v) Regulamento (CE) n.º 251/2014 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0016))
 
 b) Regimes de qualidade para produtos agrícolas, incluindo sistemas de certificação, em relação aos quais os Estados-Membros reconhecem a conformidade com os seguintes critérios:
 
@@ -38,7 +38,7 @@ iii) o regime de qualidade deve prever cadernos de especificações obrigatório
 
 iv) o regime de qualidade deve ser transparente e assegurar a total rastreabilidade dos produtos agrícolas;
 
-c) Sistemas voluntários de certificação dos produtos agrícolas reconhecidos pelos Estados-Membros como conformes com as disposições previstas na Comunicação da Comissão — Orientações da UE sobre as melhores práticas para o funcionamento dos sistemas voluntários de certificação dos produtos agrícolas e géneros alimentícios ([^17^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0017)).
+c) Sistemas voluntários de certificação dos produtos agrícolas reconhecidos pelos Estados-Membros como conformes com as disposições previstas na Comunicação da Comissão — Orientações da UE sobre as melhores práticas para o funcionamento dos sistemas voluntários de certificação dos produtos agrícolas e géneros alimentícios ([^17^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0017)).
 
 3. Os auxílios referidos no n.º 1, alínea a), devem ser concedidos aos produtores de produtos agrícolas sob a forma de um incentivo financeiro anual, cujo nível é determinado segundo o nível dos custos fixos decorrentes da participação nos regimes de qualidade.
 

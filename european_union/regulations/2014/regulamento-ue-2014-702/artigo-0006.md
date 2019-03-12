@@ -52,4 +52,6 @@ g) Os auxílios destinados a remediar os danos causados por uma calamidade natur
 
 h) Auxílios à investigação e desenvolvimento nos setores agrícola e florestal, se estiverem preenchidas as condições previstas no artigo 31.º;
 
-i) Auxílios para a reparação dos danos causados às florestas pelos incêndios, catástrofes naturais, fenómenos climáticos adversos, parasitas das plantas, doenças dos animais, bem como acontecimentos catastróficos e acontecimentos relacionados com as alterações climáticas, em conformidade com o artigo 34.º, n.º 5, se estiverem preenchidas as condições estabelecidas no artigo 34.º.
+i) Auxílios para a reparação dos danos causados às florestas pelos incêndios, catástrofes naturais, fenómenos climáticos adversos, parasitas das plantas, doenças dos animais, bem como acontecimentos catastróficos e acontecimentos relacionados com as alterações climáticas, em conformidade com o artigo 34.º, n.º 5, se estiverem preenchidas as condições estabelecidas no artigo 34.º;
+
+j) Auxílios à primeira participação de agricultores ativos em regimes de qualidade do algodão e dos géneros alimentícios, sempre que as condições previstas no artigo 48.º estejam cumpridas.

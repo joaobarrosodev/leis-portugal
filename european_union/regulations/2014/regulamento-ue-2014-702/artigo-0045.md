@@ -34,7 +34,9 @@ b) Indicação de etapas e metas para o desenvolvimento de novas atividades do b
 
 c) Dados pormenorizados sobre as ações necessárias para o desenvolvimento das atividades do beneficiário tais como investimentos, formação, aconselhamento.
 
-7. O auxílio deve ser pago em, pelo menos, duas parcelas, ao longo de um período máximo de cinco anos.
+O plano de atividades terá uma duração máxima de cinco anos.
+
+7. [**►M2**](http://publications.europa.eu/resource/celex/32019R0289) Os auxílios devem ser pagos em, pelo menos, duas frações.**◄**
 
 As frações podem ser degressivas.
 

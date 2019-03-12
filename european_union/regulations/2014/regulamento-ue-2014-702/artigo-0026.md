@@ -18,7 +18,7 @@ O programa e as medidas, a que se refere a alínea b), devem incluir uma descri�
 
 3. Os auxílios não devem dizer respeito a medidas em relação às quais a legislação da União preveja que as despesas correspondentes devem ser suportadas pelo beneficiário, a menos que as despesas com essas medidas sejam inteiramente compensadas por encargos obrigatórios a pagar pelos beneficiários.
 
-4. No que respeita às doenças dos animais, os auxílios só são concedidos para as doenças mencionadas na lista de doenças dos animais estabelecida pelo Gabinete Internacional das Epizootias e que figura nos anexos I e II do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0020)).
+4. No que respeita às doenças dos animais, os auxílios só são concedidos para as doenças mencionadas na lista de doenças dos animais estabelecida pelo Gabinete Internacional das Epizootias e que figura nos anexos I e II do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0020)).
 
 5. Os auxílios devem ser pagos diretamente à empresa em causa ou a um agrupamento ou organização de produtores do qual a empresa seja membro.
 

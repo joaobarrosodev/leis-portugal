@@ -6,7 +6,7 @@
 
 A definição de pequenas explorações agrícolas pelos Estados-Membros deve ser a incluída e aprovada pela Comissão nos respetivos programas de desenvolvimento rural.
 
-Os Estados-Membros definem os limites máximo e mínimo de acesso aos auxílios a favor da instalação de jovens agricultores e do desenvolvimento de pequenas explorações agrícolas em termos de potencial de produção da exploração agrícola, medida em produção padrão, tal como definido no artigo 5.º do Regulamento (CE) n.º 1242/2008 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/a3d8216c-4a1f-4d6c-b5cc-a5b6cf8df4e3.0015.02/DOC_1#E0013)), ou equivalente. O limiar inferior para o acesso ao auxílio à instalação de jovens agricultores deve ser superior ao limiar mais elevado para acesso ao auxílio ao desenvolvimento de pequenas explorações.
+Os Estados-Membros definem os limites máximo e mínimo de acesso aos auxílios a favor da instalação de jovens agricultores e do desenvolvimento de pequenas explorações agrícolas em termos de potencial de produção da exploração agrícola, medida em produção padrão, tal como definido no artigo 5.º do Regulamento (CE) n.º 1242/2008 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/e005c875-70ce-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0013)), ou equivalente. O limiar inferior para o acesso ao auxílio à instalação de jovens agricultores deve ser superior ao limiar mais elevado para acesso ao auxílio ao desenvolvimento de pequenas explorações.
 
 Os auxílios devem limitar-se às micro e pequenas empresas.
 

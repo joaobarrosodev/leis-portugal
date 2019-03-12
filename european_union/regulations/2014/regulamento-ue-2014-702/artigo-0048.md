@@ -1,6 +1,6 @@
 ###### Artigo 48.º — Auxílios à primeira participação de agricultores ativos em regimes de qualidade do algodão e dos géneros alimentícios
 
-1. Os auxílios à primeira participação em regimes de qualidade do algodão e dos géneros alimentícios de agricultores e agrupamentos de produtores que são, por conseguinte PME, são compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, alínea c), do Tratado e estão isentos da obrigação de notificação prevista no artigo 108.º, n.º 3, do Tratado se satisfizerem as condições previstas nos n.^os^ 2 a 7 do presente artigo e no capítulo I.
+1. Os auxílios à primeira participação ou à participação nos cinco anos anteriores em regimes de qualidade do algodão e dos géneros alimentícios de agricultores e agrupamentos de produtores que operam enquanto PME são compatíveis com o mercado interno, na aceção do artigo 107.º, n.º 3, alínea c), do Tratado, e estão isentos da obrigação de notificação prevista no artigo 108.º, n.º 3, do Tratado se satisfizerem as condições previstas nos n.^os^ 2 a 7 do presente artigo e no capítulo I do presente regulamento.
 
 2. Os auxílios devem:
 
@@ -39,5 +39,7 @@ c) Sistemas voluntários de certificação dos géneros alimentícios cuja confo
 5. Os auxílios são concedidos sob a forma de um incentivo financeiro anual, cujo nível é determinado de acordo com o nível dos custos fixos decorrentes da participação nos regimes de qualidade.
 
 6. Os auxílios são concedidos por um período máximo de cinco anos.
+
+Se a participação inicial no regime de qualidade tiver começado antes da apresentação do pedido de apoio, o período máximo de cinco anos será reduzido pelo número de anos decorridos entre a participação inicial e o momento do pedido de apoio.
 
 7. Os auxílios são limitados a 3 000 EUR por beneficiário e por ano.
