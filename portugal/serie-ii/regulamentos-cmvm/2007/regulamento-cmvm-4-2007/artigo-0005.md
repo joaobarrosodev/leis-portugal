@@ -13,3 +13,7 @@ a) As entidades gestoras comunicam imediatamente o facto à CMVM, bem como as me
 b) A CMVM pode exigir nomeadamente que seja concretizada uma entrada de fundos, designadamente de accionistas, mediante aumento de capital ou prestações suplementares.
 
 5 - Para efeitos do presente artigo, os fundos próprios são calculados de acordo com o Anexo II ao presente Regulamento.
+
+6 - Os n.ºs 2 a 5 do presente artigo não se aplicam às entidades gestoras de sistema de negociação multilateral ou organizado.
+
+> Alterado pelo/a Artigo 2.º do/a [Regulamento da CMVM n.º 1/2019 - Diário da República n.º 50/2019, Série II de 2019-03-12](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2019-120847155), em vigor a partir de 2019-03-13.

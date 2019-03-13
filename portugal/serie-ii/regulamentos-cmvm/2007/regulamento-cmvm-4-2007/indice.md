@@ -89,3 +89,5 @@
 [B - Participação qualificada entre 20 % e 50 %](anexo-v/b-participacao-qualificada-entre-20-e-50.md)
 
 [Anexo VI — Declaração](anexo-vi/anexo.md)
+
+[Anexo VII — Questionário e incompatibilidade dos membros do órgão de fiscalização de entidade gestora de sistema de negociação multilateral ou organizado](anexo-vii/anexo.md)

@@ -26,7 +26,7 @@ c) A constituição de usufruto e penhor sobre participação social;
 
 d) Acordo pelo qual o titular das acções se obriga a exercer os direitos de voto em determinado sentido;
 
-e) A aquisição e alienação de imóveis.
+e) [Revogada.]
 
 3 - As informações a que se refere o número anterior são comunicadas à CMVM:
 
@@ -35,6 +35,8 @@ a) Imediatamente, no caso da alínea a) e b);
 b) No prazo de oito dias, nos restantes casos.
 
 4 - Os factos referidos na alínea b) do n.º 2, designadamente as sanções contraordenacionais e penais, são comunicadas pelo destinatário da sanção, no prazo de três dias a contar do conhecimento da decisão, mesmo que não definitiva ou transitada em julgado, salvo se entretanto a entidade gestora já tiver procedido a essa comunicação.
+
+> Alterado pelo/a Artigo 5.º do/a [Regulamento da CMVM n.º 1/2019 - Diário da República n.º 50/2019, Série II de 2019-03-12](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2019-120847155), em vigor a partir de 2019-03-13.
 
 > Alterado pelo/a Artigo 15.º do/a [Regulamento da CMVM n.º 1/2015 - Diário da República n.º 63/2015, Série II de 2015-03-31](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2015-66888326), em vigor a partir de 2015-04-30.
 

@@ -166,17 +166,7 @@ b) Informação.
 
 8 - Menções finais
 
-Os dados solicitados no presente questionário destinam-se à apreciação da idoneidade e qualificação profissional como membro do órgão de administração/fiscalização.
-
-O/A abaixo assinado(a) declara, sob compromisso de honra, que as informações acima prestadas correspondem à verdade, não tendo omitido quaisquer factos que possam relevar para o seu registo ou avaliação de idoneidade.
-
-Mais declara que está consciente de que a prestação de falsas declarações constitui fundamento para a recusa, cancelamento do registo ou oposição à sua designação como membro de órgão de administração ou fiscalização, sem prejuízo da eventual aplicação de eventuais sanções penais ou contra-ordenacionais.
-
-Compromete-se ainda a comunicar à CMVM, no prazo de quinze dias a contar da sua verificação, todos os factos susceptíveis de modificar alguma das respostas dadas ao presente questionário.
-
-... [Data e local.]
-
-... [Assinatura.]
+(Revogado.)
 
 9 - Identificação da entidade (preenchimento obrigatório):
 
@@ -233,5 +223,7 @@ Indique (i) a informação solicitada no caso de ter respondido afirmativamente 
 8 - Menções finais
 
 A fotocópia simples do documento de identificação pode ser substituída por reconhecimento da assinatura.
+
+> Alterado pelo/a Artigo 5.º do/a [Regulamento da CMVM n.º 1/2019 - Diário da República n.º 50/2019, Série II de 2019-03-12](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2019-120847155), em vigor a partir de 2019-03-13.
 
 > Alterado pelo/a Artigo 9.º do/a [Regulamento da CMVM n.º 1/2011 - Diário da República n.º 63/2011, Série II de 2011-03-30](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/1-2011-3464264), em vigor a partir de 2011-03-31.
