@@ -56,6 +56,8 @@
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Despesas elegíveis e não elegíveis relativas ao «Desenvolvimento do regadio eficiente»](anexo-i/anexo.md)
 
 [Anexo II — Lista de indicadores de realização e de resultado de cada uma das prioridades de investimento](anexo-ii/anexo.md)

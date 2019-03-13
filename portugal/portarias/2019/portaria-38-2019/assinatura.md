@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 11 de janeiro de 2019. - O Ministro da Agricultura, Florestas e Desenvolvimento Rural, Luís Manuel Capoulas Santos, em 16 de janeiro de 2019.
