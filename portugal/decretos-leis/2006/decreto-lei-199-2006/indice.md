@@ -46,6 +46,8 @@
 
 [Artigo 8.º — Liquidação judicial](artigo-0008.md)
 
+[Artigo 8.º-A — Graduação dos créditos comuns emergentes de instrumentos de dívida](artigo-0008-a.md)
+
 [Artigo 9.º — Tramitação subsequente](artigo-0009.md)
 
 [Artigo 10.º — Liquidatário ou comissão liquidatária](artigo-0010.md)
