@@ -8,6 +8,8 @@
 
 4 - A lista dos árbitros que compõem o Centro de Arbitragem Administrativa é elaborada nos termos do presente decreto-lei e dos Estatutos e Regulamento do Centro de Arbitragem Administrativa.
 
-5 - Os magistrados jubilados podem exercer funções de árbitro em matéria tributária, devendo, para o efeito, fazer uma declaração de renúncia à condição de jubilados ou solicitar a suspensão temporária dessa condição, por um período mínimo de um ano, renovável, aplicando-se em tais casos o regime geral da aposentação pública.
+5 - Os magistrados jubilados podem exercer funções de árbitro em matéria tributária, devendo, para o efeito, fazer uma declaração de renúncia à condição de jubilados, aplicando-se em tal caso o regime geral da aposentação pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2019 - Diário da República n.º 51/2019, Série I de 2019-03-13](https://diariodarepublica.pt/dr/detalhe/lei/24-2019-120837265), em vigor a partir de 2019-03-14
 
 > Alterado pelo/a Artigo 14.º do/a [Lei n.º 20/2012 - Diário da República n.º 93/2012, Série I de 2012-05-14](https://diariodarepublica.pt/dr/detalhe/lei/20-2012-552023), em vigor a partir de 2012-05-15
