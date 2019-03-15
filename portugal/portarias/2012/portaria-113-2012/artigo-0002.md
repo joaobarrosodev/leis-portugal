@@ -33,3 +33,5 @@ n) Gerir e coordenar a atividade formativa do INA, fornecendo informação sobre
 o) Exercer as demais competências previstas no artigo 30.º do Decreto-Lei n.º 50/98, de 11 de março, que não estejam cometidas a outra unidade orgânica.
 
 > Nota: [Despacho n.º 8537/2016 - Diário da República n.º 125/2016, Série II de 2016-07-01](https://diariodarepublica.pt/dr/detalhe/despacho/8537-2016-74838247) É extinta a Divisão de Gestão da Formação (DGF), a que se refere o ponto n.º 1 do Despacho n.º 8005/2012, publicado no Diário da República, 2.ª série, n.º 113, de 12 de junho, da Direção de Serviços de Formação e Inovação na Aprendizagem, a que se refere o artigo 2.º da Portaria n.º 113/2012, de 27 de abril.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 78/2019 - Diário da República n.º 52/2019, Série I de 2019-03-14](https://diariodarepublica.pt/dr/detalhe/portaria/78-2019-120944157), em vigor a partir de 2019-03-15

@@ -41,3 +41,5 @@ r) Apoiar os programas de formação do INA nas vertentes de e-learning e blende
 s) Assegurar o planeamento e a otimização das infraestruturas de comunicações, garantindo o seu bom desempenho e padrões de qualidade;
 
 t) Gerir a infraestrutura tecnológica das páginas Internet e intranet, o data center, o parque informático e audiovisual do INA, bem como a infraestrutura das redes de dados e voz.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 78/2019 - Diário da República n.º 52/2019, Série I de 2019-03-14](https://diariodarepublica.pt/dr/detalhe/portaria/78-2019-120944157), em vigor a partir de 2019-03-15

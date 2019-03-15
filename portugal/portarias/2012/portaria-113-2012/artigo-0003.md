@@ -37,3 +37,5 @@ p) Dinamizar e fomentar a colocação de trabalhadores em situação de mobilida
 q) Monitorizar e acompanhar os processos de colocação de pessoal em mobilidade designadamente identificando necessidades formativas do trabalhador a colocar ou agilizando a permuta de trabalhadores entre serviços;
 
 r) Exercer as demais competências conferidas por lei à entidade gestora da mobilidade.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 78/2019 - Diário da República n.º 52/2019, Série I de 2019-03-14](https://diariodarepublica.pt/dr/detalhe/portaria/78-2019-120944157), em vigor a partir de 2019-03-15

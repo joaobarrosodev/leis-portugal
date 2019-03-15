@@ -13,3 +13,5 @@ d) Direção de Serviços de Desenvolvimento Organizacional e Sistemas de Inform
 e) Direção de Serviços de Gestão de Recursos Internos.
 
 2 - As unidades referidas no número anterior são dirigidas por diretores de serviços, cargos de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 78/2019 - Diário da República n.º 52/2019, Série I de 2019-03-14](https://diariodarepublica.pt/dr/detalhe/portaria/78-2019-120944157), em vigor a partir de 2019-03-15

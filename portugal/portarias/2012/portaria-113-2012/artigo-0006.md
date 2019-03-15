@@ -43,3 +43,5 @@ s) Proceder ao controlo da execução dos serviços de limpeza e segurança das 
 t) Assegurar a gestão dos serviços de restauração;
 
 u) Coordenar a gestão do parque de viaturas do INA, de acordo com as disposições legais em vigor.
+
+> Revogado pelo/a Artigo 8.º do/a [Portaria n.º 78/2019 - Diário da República n.º 52/2019, Série I de 2019-03-14](https://diariodarepublica.pt/dr/detalhe/portaria/78-2019-120944157), em vigor a partir de 2019-03-15
