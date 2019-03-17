@@ -62,7 +62,7 @@
 
 [Artigo 25.º — Embarcações](artigo-0025.md)
 
-[Artigo 26.º — Área de actuação](artigo-0026.md)
+[Artigo 26.º — Área de atuação](artigo-0026.md)
 
 [Artigo 27.º — Período hábil de pesca](artigo-0027.md)
 
