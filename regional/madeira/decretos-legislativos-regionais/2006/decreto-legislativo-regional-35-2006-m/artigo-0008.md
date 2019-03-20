@@ -6,6 +6,8 @@
 
 3 - Consideram-se em situação de insuficiência económica, para efeitos do presente diploma, os doentes que integrem agregado familiar cujo rendimento médio mensal seja igual ou inferior a 1,5 vezes o valor do indexante de apoios sociais (IAS), a comprovar nos moldes a definir em portaria conjunta dos membros do Governo Regional com a tutela da saúde e das finanças.
 
-4 - O regulamento referido no n.º 2 pode prever situações clínicas em que o direito ao transporte não urgente é garantido independentemente da insuficiência económica, bem como prever a comparticipação do transporte através de automóvel ligeiro em regime de aluguer (táxi).
+4 - O regulamento referido no n.º 2 pode prever situações clínicas em que o direito ao transporte não urgente é garantido independentemente da insuficiência económica, bem como prever a comparticipação do transporte através de outro tipo de veículos, nomeadamente, transporte coletivo de passageiros, veículo próprio, bem como automóvel ligeiro em regime de aluguer (táxi).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 2/2019/M - Diário da República n.º 55/2019, Série I de 2019-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2019-121260109), em vigor a partir de 2019-03-20
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 13/2012/M - Diário da República n.º 130/2012, Série I de 2012-07-06](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2012-178483), em vigor a partir de 2012-07-07
