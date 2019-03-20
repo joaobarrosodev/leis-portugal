@@ -20,7 +20,7 @@ d) Obter informações pormenorizadas sobre a situação das associações mutua
 
 e) Proceder à verificação da conformidade das associações mutualistas com as exigências em matéria de provisões técnicas, dos requisitos de capital, da avaliação dos elementos do ativo e do passivo, das regras de investimento e dos fundos próprios por referência às disposições legais, regulamentares e administrativas em vigor para o setor segurador, salvaguardadas as regras previstas no Código;
 
-f) Analisar o sistema de governação e os riscos a que as associações mutualistas estão ou podem vir a estar expostas e a sua capacidade para avaliar esses riscos, por referência às disposições legais, regulamentares e administrativas em vigor para o setor segurador;
+f) Analisar o sistema de governação, designadamente verificando a adequação e assegurando o registo das pessoas que dirigem efetivamente as associações mutualistas, as fiscalizam ou são responsáveis por funções-chave, incluindo o cumprimento dos requisitos de idoneidade, qualificação profissional, independência, disponibilidade e capacidade, bem como os riscos a que as associações mutualistas estão ou podem vir a estar expostas e a sua capacidade para avaliar esses riscos, por referência às disposições legais, regulamentares e administrativas em vigor para o setor segurador;
 
 g) Verificar a atuação das associações mutualistas no seu relacionamento com os subscritores de modalidades de benefícios de segurança social, por referência às disposições legais, regulamentares e administrativas em vigor para o setor segurador;
 
@@ -37,3 +37,5 @@ l) Propor a decisão conjunta dos membros do Governo responsáveis pelas áreas 
 6 - A ASF define, por norma regulamentar, o âmbito, a natureza e o formato da informação referida nas diversas alíneas do número anterior.
 
 > Nota: [Artigo 3.º, Decreto-Lei n.º 37/2019 - Diário da República n.º 53/2019, Série I de 2019-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2019-121081282) A redação dada pelo presente decreto-lei à alínea f) do n.º 5 do artigo 6.º do Decreto-Lei n.º 59/2018, de 2 de agosto, tem natureza interpretativa.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2019 - Diário da República n.º 53/2019, Série I de 2019-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2019-121081282), em vigor a partir de 2019-03-20
