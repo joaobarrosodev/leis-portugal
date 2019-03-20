@@ -2,7 +2,7 @@
 
 1 - Para a prossecução da sua missão, as atribuições da AT-RAM abrangem os seguintes domínios:
 
-a) Execução das orientações da política fiscal regional nos termos definidos pelo secretário regional da tutela;
+a) Execução das orientações da política fiscal regional nos termos definidos pelo Vice-Presidente;
 
 b) Fiscalização tributária;
 
@@ -12,19 +12,19 @@ d) Procedimentos graciosos, instrução criminal e contencioso fiscal;
 
 e) Informação e investigação tributária;
 
-f) Acompanhamento e coordenação do exercício das atividades desenvolvidas na Zona Franca da Madeira.
+f) (Revogada.)
 
 2 - A AT-RAM tem as seguintes atribuições:
 
-a) Coadjuvar o secretário regional da tutela na proposta, definição e desempenho da política fiscal regional;
+a) Coadjuvar o Vice-Presidente na proposta, definição e desempenho da política fiscal regional;
 
 b) Assegurar e coordenar um sistema de planeamento e controlo da política fiscal regional;
 
 c) Apoiar a atividade dos diversos serviços e organismos cuja área de competência se relacione com a AT-RAM;
 
-d) Estudar e propor medidas fiscais de caráter normativo no âmbito das competências atribuídas ao secretário regional da tutela, que decorram da lei e da demais legislação em vigor;
+d) Estudar e propor medidas fiscais de carácter normativo no âmbito das competências atribuídas ao Vice-Presidente, que decorram da lei e da demais legislação em vigor.
 
-e) Coadjuvar o secretário regional da tutela, no acompanhamento e coordenação do exercício das atividades desenvolvidas na Zona Franca da Madeira, nomeadamente no procedimento administrativo relativo aos processos de pedidos de licenças remetidos pela concessionária da Zona Franca da Madeira.
+e) (Revogada.)
 
 3 - Incumbe em especial à AT-RAM e relativamente às receitas fiscais próprias da Região Autónoma da Madeira:
 
@@ -57,3 +57,5 @@ m) Realizar e promover a investigação técnica no domínio tributário, tendo 
 4 - Incumbe em especial à AT-RAM, relativamente aos impostos especiais sobre o consumo de produtos petrolíferos e energéticos, álcool e bebidas alcoólicas e tabacos manufaturados, assegurar, no âmbito do artigo primeiro e segundo deste diploma, a administração dos referidos impostos na Região, excetuando as competências expressamente atribuídas por lei à Autoridade Tributária e Aduaneira (AT) previstas no artigo 2.º do Decreto-Lei n.º 118/2011, de 15 de dezembro, e dos artigos 35.º e 37.º da Portaria n.º 320-A/2011, de 30 de dezembro, e demais legislação aplicável, exercidas no território da Região Autónoma da Madeira através das delegações aduaneiras do Aeroporto da Madeira, Porto Santo e Zona Franca e ainda pela Alfândega do Funchal.
 
 5 - No desempenho das suas atividades, a AT-RAM atua em coordenação institucional com a AT e coopera com outros serviços públicos que intervenham na área fiscal e ainda com outras administrações tributárias.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2019/M - Diário da República n.º 55/2019, Série I de 2019-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2019-121260111), em vigor a partir de 2019-03-20

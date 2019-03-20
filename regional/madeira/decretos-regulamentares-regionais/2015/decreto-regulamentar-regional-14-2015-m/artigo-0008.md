@@ -17,3 +17,5 @@ e) Coordenar as equipas multidisciplinares de vistoria às unidades industriais 
 f) Executar tudo o mais que lhe for expressamente cometido ou decorra do normal desempenho das suas atribuições.
 
 3 - O GZF funciona na direta dependência do diretor regional.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 3/2019/M - Diário da República n.º 55/2019, Série I de 2019-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2019-121260111), em vigor a partir de 2019-03-20

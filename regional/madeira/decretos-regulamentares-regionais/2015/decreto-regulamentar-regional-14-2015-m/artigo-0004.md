@@ -4,7 +4,7 @@
 
 2 - Sem prejuízo das competências que lhe forem conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao diretor regional, no âmbito da orientação e gestão da AT-RAM:
 
-a) Colaborar na elaboração de políticas públicas nacionais e regionais em matéria tributária, preparando e apresentando ao secretário regional da tutela a informação necessária para o efeito;
+a) Colaborar na elaboração de políticas públicas nacionais e regionais em matéria tributária, preparando e apresentando ao Vice-Presidente a informação necessária para o efeito;
 
 b) Promover a correta execução da política e das leis tributárias;
 
@@ -20,18 +20,20 @@ g) Propor os meios de financiamento necessários à prossecução da política f
 
 h) Exercer, por inerência ou em representação da AT-RAM, o desempenho de funções em conselhos consultivos, comissões de fiscalização ou outros órgãos colegiais, no âmbito das atribuições da AT-RAM;
 
-i) Transmitir instruções de caráter geral e obrigatório a todos os contribuintes da Região Autónoma da Madeira e serviços regionais sobre matérias da sua competência, obtida a concordância do Secretário Regional;
+i) Transmitir instruções de carácter geral e obrigatório a todos os contribuintes da Região Autónoma da Madeira e serviços regionais sobre matérias da sua competência, obtida a concordância do Vice-Presidente;
 
 j) Coordenar o sistema de informação fiscal regional;
 
 k) Exercer as competências que lhe forem conferidas pelo Estatuto do Pessoal Dirigente e as conferidas por lei ou que nele forem delegadas.
 
-3 - Ao Diretor Regional incumbe ainda exercer as competências que, por força da aplicação dos códigos e demais legislação tributária, lhe forem cometidas, ou as que nele forem delegadas pelo secretário regional da tutela.
+3 - Ao Diretor Regional incumbe ainda exercer as competências que, por força da aplicação dos códigos e demais legislação tributária, lhe forem cometidas, ou as que nele forem delegadas pelo Vice-Presidente.
 
-4 - [Revogado.]
+4 - (Revogado.)
 
 5 - O Diretor Regional pode, nos termos da lei, delegar ou subdelegar competências em titulares de cargos de direção e de chefia.
 
 6 - O Diretor Regional é substituído, nas suas ausências, faltas e impedimentos, por um titular de cargo de direção intermédia de 1.º grau a designar e na falta deste por um titular de cargo de direção intermédia de 2.º grau a designar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2019/M - Diário da República n.º 55/2019, Série I de 2019-03-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2019-121260111), em vigor a partir de 2019-03-20
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 4/2017/M - Diário da República n.º 50/2017, Série I de 2017-03-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2017-106579666), em vigor a partir de 2017-03-11, produz efeitos a partir de 2017-03-01
