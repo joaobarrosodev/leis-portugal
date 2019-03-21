@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1997-06-06 | Portaria n.º 371/97 |
 | 2006-06-21 | Portaria n.º 982/2006 (2.ª série) - 2.ª Série |
 | 2006-07-15 | Portaria n.º 696/2006 |
+| 2019-03-21 | Portaria n.º 65/2019 |
