@@ -18,19 +18,9 @@ g) Planeamento das operações de resposta no âmbito do Mecanismo da União, no
 
 h) Apoio às atividades de preparação a que se refere o artigo 13.º;
 
-i) Constituição da CERE, a que se refere o artigo 11.º de acordo com o n.º 2 do presente artigo.
+i) Constituição da [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**, a que se refere o artigo 11.º de acordo com o n.º 2 do presente artigo.
 
-j) Identificação de lacunas a nível da CERE, nos termos do artigo 12.º, apoiando os Estados-Membros na resolução de tais lacunas cofinanciando novas capacidades de resposta até um máximo de 20 % dos custos elegíveis, desde que: i) a necessidade de novas capacidades seja confirmada pelas avaliações de risco; ii) o processo de identificação das lacunas previsto no artigo 12.º demonstre que as referidas capacidades não se encontram ao dispor dos Estados-Membros; iii) essas capacidades sejam desenvolvidas pelos Estados-Membros quer individualmente quer em associação com outros; iv) essas capacidades sejam integradas na reserva voluntária comum por um período mínimo de dois anos; e v) tal cofinanciamento apresente uma boa relação custo-eficácia. Nos casos em que tal se justifique, será dada prioridade aos agrupamentos de Estados-Membros constituídos para colaborar a nível dos riscos que tenham em comum;
-
-i) a necessidade de novas capacidades seja confirmada pelas avaliações de risco;
-
-ii) o processo de identificação das lacunas previsto no artigo 12.º demonstre que as referidas capacidades não se encontram ao dispor dos Estados-Membros;
-
-iii) essas capacidades sejam desenvolvidas pelos Estados-Membros quer individualmente quer em associação com outros;
-
-iv) essas capacidades sejam integradas na reserva voluntária comum por um período mínimo de dois anos; e
-
-v) tal cofinanciamento apresente uma boa relação custo-eficácia.
+j) Criação, gestão e manutenção das capacidades rescEU, nos termos do artigo 12.º;
 
 k) Garantia da disponibilidade do apoio logístico às equipas de peritos a que se refere o artigo 17.º, n.º 1;
 
@@ -40,18 +30,24 @@ m) Apoio à prestação de consultoria no domínio das medidas de prevenção e 
 
 2. A elegibilidade para a assistência financeira para a ação a que se refere o n.º 1, alínea i), fica limitada:
 
-a) Aos custos incorridos a nível da União para criar e gerir a CERE, bem como os processos associados previstos no artigo 11.º.
+a) Aos custos incorridos a nível da União para criar e gerir a [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**, bem como os processos associados previstos no artigo 11.º.
 
-b) Aos custos decorrentes dos cursos de formação, exercícios e seminários obrigatórios necessários à certificação das capacidades de resposta dos Estados-Membros para efeitos da CERE ("custos de certificação"). Os custos de certificação podem consistir em custos por unidade ou em montantes fixos determinados pelo tipo de capacidade disponibilizada, podendo cobrir a totalidade dos custos elegíveis;
+b) Aos custos decorrentes dos cursos de formação, exercícios e seminários obrigatórios necessários à certificação das capacidades de resposta dos Estados-Membros para efeitos da [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄** ("custos de certificação"). Os custos de certificação podem consistir em custos por unidade ou em montantes fixos determinados pelo tipo de capacidade disponibilizada, podendo cobrir a totalidade dos custos elegíveis; e
 
-c) Aos custos não recorrentes necessários à adaptação das capacidades de resposta dos Estados-Membros para que estas passem de uma utilização exclusivamente nacional para um estado de prontidão e disponibilidade que permita a sua mobilização no âmbito da CERE, em conformidade com os requisitos de qualidade da reserva voluntária comum de capacidades e com as recomendações formuladas no processo de certificação ("custos de adaptação"). Estes custos de adaptação poderão ser abrangidos os custos associados à interoperabilidade dos módulos e outras capacidades de resposta, à autonomia, autossuficiência, transportabilidade, embalagem, e outros custos comparáveis, bem como os custos da constituição de capacidades multinacionais de resposta (por exemplo, seminários, ações de formação, desenvolvimento de metodologias, normas e procedimentos comuns e atividades comparáveis), desde que decorram especificamente da participação das capacidades na reserva voluntária. Não serão abrangidos os custos associados ao equipamento e aos recursos humanos necessários para a criação inicial das capacidades de resposta ou à sua manutenção ou utilização corrente. Estes custos de adaptação poderão consistir em custos por unidade ou em montantes fixos determinados pelo tipo de capacidade disponibilizada, podendo cobrir a totalidade dos custos elegíveis, desde que não excedam 30 % dos custos médios de constituição da capacidade; e
+c) Aos custos necessários à adaptação ou reparação das capacidades de resposta para colocá-las num estado de prontidão e disponibilidade que permita a sua mobilização no âmbito da Reserva Europeia de Proteção Civil, em conformidade com os respetivos requisitos de qualidade e, se pertinente, com as recomendações formuladas no processo de certificação ("custos de adaptação"). Estes custos podem abranger os custos associados à operabilidade e interoperabilidade dos módulos e outras capacidades de resposta, à autonomia, à autossuficiência, à transportabilidade e à embalagem, bem como outros custos necessários, desde que decorram especificamente da participação das capacidades na Reserva Europeia de Proteção Civil.
 
-d) Aos custos do estabelecimento e da gestão de contratos-quadro, acordos-quadro de parceria ou de acordos comparáveis destinados a suprir insuficiências temporárias em situações de catástrofe extraordinária, tendo em conta uma abordagem "multirriscos".
+i) 75 % dos custos elegíveis em caso de adaptação, desde que esse montante não exceda 50 % do custo médio do desenvolvimento da capacidade; e
 
-O financiamento ao abrigo da alínea d) do presente n.º:
+ii) 75 % dos custos elegíveis em caso de reparação.
 
-i) pode abranger os custos ou taxas incorridas com a conceção, preparação, negociação, celebração e gestão dos contratos ou acordos, bem como os custos decorrentes da conceção de procedimentos operacionais harmonizados e dos exercícios destinados a assegurar a utilização eficaz dos meios da proteção civil. Tal financiamento pode também abranger um máximo de 40 % dos custos necessários para assegurar o rápido acesso a esses meios,
+3. A assistência financeira à ação referida no n.º 1, alínea j), cobre os custos necessários para assegurar a disponibilidade e a faculdade de mobilização das capacidades rescEU no âmbito do Mecanismo da União em conformidade com o segundo parágrafo do presente número.
 
-ii) não abrange os custos da aquisição ou constituição de novas capacidades de resposta, nem os custos decorrentes da operação de tais capacidades adicionais em situação de catástrofe. Os custos da operação das referidas capacidades adicionais em situação de catástrofe são suportados pelos Estados-Membros que solicitam a assistência,
+A Comissão assegura que a assistência financeira referida no presente número corresponde no mínimo a 80 %, e no máximo a 90 %, do custo total estimado necessário para assegurar a disponibilidade e a faculdade de mobilização das capacidades rescEU no âmbito do Mecanismo da União. O montante remanescente é suportado pelos Estados-Membros nos quais as capacidades rescEU estão baseadas. O custo total estimado para cada tipo de capacidade da rescEU é definido por meio de atos de execução adotados nos termos do artigo 32.º, n.º 1, alínea g). Os custos totais estimados são calculados tendo em conta as categorias de custos elegíveis constantes do anexo I-A.
 
-iii) não será superior a 10 % do enquadramento financeiro estabelecido no artigo 19.º, n.º 1. Se o limite de 10 % for alcançado antes do fim do período de programação e disso houver necessidade para assegurar o bom funcionamento do Mecanismo da União, esse limite de 10 % poderá, por via de atos de execução, ser excedido até ao limite de 5 pontos percentuais. Esses atos de execução devem ser adotados nos termos do procedimento de exame referido no artigo 33., n.º 2;
+A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 30.º, a fim de alterar o anexo I-A relativo às categorias de custos elegíveis.
+
+A assistência financeira referida no presente número pode ser executada por meio de programas de trabalho plurianuais. No caso das ações com duração superior a um ano, as autorizações orçamentais podem ser repartidas em prestações anuais.
+
+4. No caso das capacidades criadas para fazer face a riscos com pouca probabilidade de ocorrência mas grande impacto, definidas por meio de atos de execução adotados nos termos do artigo 32.º, n.º 1, alínea h-A), a assistência financeira da União cobre todos os custos necessários para assegurar a disponibilidade e a faculdade de mobilização.
+
+5. Os custos a que se refere o n.º 3 podem consistir em custos por unidade, montantes fixos ou taxas fixas determinados por categoria ou tipo de capacidade, consoante o caso.

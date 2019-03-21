@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-20 | Decisão n. ° 1313/2013/UE do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013 |
+| 2019-03-21 | M1 e mais 1 ato |

@@ -6,15 +6,19 @@ a) Alcançar um elevado nível de proteção contra as catástrofes através da 
 
 b) Elevar o grau de preparação, a nível dos Estados-Membros e da União, para dar resposta às situações de catástrofe;
 
-c) Contribuir para a rapidez e a eficácia da resposta em caso de ocorrência ou de eminência de ocorrência de catástrofes; e
+c) Contribuir para a rapidez e a eficácia da resposta em caso de ocorrência ou de iminência de ocorrência de catástrofes, nomeadamente tomando medidas destinadas a atenuar as consequências imediatas de catástrofes;
 
-d) Aumentar a sensibilização do público e a sua preparação para situações de catástrofe.
+d) Aumentar a sensibilização do público e a sua preparação para situações de catástrofe;
+
+e) Aumentar a disponibilidade e a aplicação de conhecimentos científicos sobre catástrofes; e
+
+f) Intensificar as atividades de cooperação e coordenação a nível transfronteiriço e entre os Estados-Membros propensos ao mesmo tipo de catástrofes.
 
 2. São utilizados indicadores, consoante as necessidades, para proceder ao acompanhamento, à avaliação e à análise da aplicação da presente decisão. Esses indicadores são:
 
-a) Os progressos realizados na execução do quadro de prevenção de catástrofes, medidos em função do número de Estados-Membros que tenham apresentado à Comissão uma síntese das respetivas avaliações de risco e uma avaliação da sua capacidade de gestão de riscos, a que se refere o artigo 6.º;
+a) Os progressos realizados na execução do quadro de prevenção de catástrofes, medidos em função do número de Estados-Membros que tenham apresentado à Comissão as informações a que se refere o artigo 6.º, n.º 1, alínea d);
 
-b) Os progressos realizados em termos de aumento do grau de preparação para catástrofes, medidos em função do número de capacidades de resposta integradas na reserva comum voluntária relativamente aos objetivos de capacidade referidos no artigo 11.º e ao número de módulos registados no SCCIE;
+b) Os progressos realizados em termos de aumento do grau de preparação para catástrofes, medidos em função do número de capacidades de resposta integradas na [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄** relativamente aos objetivos de capacidade referidos no artigo 11.º e ao número de módulos registados no SCCIE;
 
 c) Os progressos realizados em termos de aperfeiçoamento da resposta às catástrofes, medidos em função da rapidez das intervenções efetuadas ao abrigo do Mecanismo da União e da medida em que a assistência prestada contribui para suprir as necessidades no terreno; e
 

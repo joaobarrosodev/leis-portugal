@@ -6,7 +6,7 @@ Os Estados-Membros identificam previamente os módulos, outras capacidades de re
 
 2. Os módulos devem ser constituídos por recursos de um ou mais Estados-Membros e:
 
-a) Ser capazes de desempenhar missões predefinidas nos domínios de intervenção, em conformidade com as diretrizes definidas internacionalmente e, como tal, estar aptos para: i) ser enviados num prazo muito curto em resposta a um pedido de assistência através do CCRE, e ii) trabalhar de forma autossuficiente e autónoma durante um determinado período;
+a) Ser capazes de desempenhar missões predefinidas nos domínios de intervenção, em conformidade com as diretrizes definidas internacionalmente e, como tal, estar aptos para:
 
 i) ser enviados num prazo muito curto em resposta a um pedido de assistência através do CCRE, e
 
@@ -26,7 +26,7 @@ e) Ser capazes de colaborar com outros organismos da União e/ou com instituiç�
 
 As outras capacidades de resposta acima referidas podem consistir em recursos provenientes de um ou mais Estados-Membros e, consoante os casos devem:
 
-a) Ser capazes de desempenhar missões nos domínios de intervenção, em conformidade com as diretrizes definidas internacionalmente e, como tal, estar aptas para: i) ser enviadas num prazo muito curto em resposta a um pedido de assistência através do CCRE, e ii) trabalhar de forma autossuficiente e autónoma durante um determinado período;
+a) Ser capazes de desempenhar missões nos domínios de intervenção, em conformidade com as diretrizes definidas internacionalmente e, como tal, estar aptas para:
 
 i) ser enviadas num prazo muito curto em resposta a um pedido de assistência através do CCRE, e
 

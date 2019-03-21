@@ -1,0 +1,23 @@
+##### Reserva Europeia de Proteção Civil
+
+1. É criada uma Reserva Europeia de Proteção Civil, constituída por uma reserva de capacidades de resposta previamente afetadas a título voluntário pelos Estados-Membros e composta por módulos, outras capacidades de resposta e categorias diversas de peritos.
+
+1-A. A assistência prestada por um Estado-Membro através da Reserva Europeia de Proteção Civil é complementar das capacidades existentes no Estado-Membro requerente, sem prejuízo da responsabilidade primordial que cabe aos Estados-Membros no domínio da prevenção de catástrofes e da resposta a dar-lhes no seu território.
+
+2. Com base nos riscos identificados e nas capacidades e lacunas gerais, a Comissão define, através de atos de execução adotados nos termos do artigo 32.º, n.º 1, alínea f), os tipos e o volume das principais capacidades de resposta necessárias à Reserva Europeia de Proteção Civil ("objetivos de capacidade").
+
+A Comissão, em cooperação com os Estados-Membros, acompanha os progressos registados em termos de consecução dos objetivos de capacidade estabelecidos nos atos de execução referidos no primeiro parágrafo do presente número, e identifica as lacunas potencialmente significativas em termos de capacidade de resposta existentes a nível da Reserva Europeia de Proteção Civil. Caso tenham sido identificadas lacunas potencialmente significativas, a Comissão verifica se os Estados-Membros que não integram a Reserva Europeia de Proteção Civil dispõem das capacidades necessárias. A Comissão exorta os Estados-Membros a colmatarem as lacunas na Reserva Europeia de Proteção Civil significativas de capacidade de resposta existentes na Reserva, podendo prestar-lhes apoio nos termos do disposto no artigo 20.º, no artigo 21.º, n.º 1, alínea i), e no artigo 21.º, n.º 2.
+
+3. A Comissão define os requisitos de qualidade aplicáveis às capacidades de resposta que os Estados-Membros afetam à [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**. Os requisitos de qualidade devem basear-se nas normas internacionais estabelecidas existentes. Os Estados-Membros são responsáveis por garantir a qualidade das respetivas capacidades de resposta.
+
+4. A Comissão estabelece e gere um processo de certificação e registo das capacidades que os Estados-Membros colocam à disposição da [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**.
+
+5. Os Estados-Membros identificam e registam, a título voluntário, as capacidades que afetam à [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**. O registo dos módulos multinacionais disponibilizados por dois ou mais Estados-Membros é efetuado conjuntamente por todos os Estados-Membros envolvidos.
+
+6. As capacidades de resposta que os Estados-Membros colocam à disposição da [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄** permanecem disponíveis para atender em qualquer momento às necessidades nacionais.
+
+7. As capacidades de resposta que os Estados-Membros colocam à disposição da [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄** estão disponíveis para operações de resposta no âmbito do Mecanismo da União, na sequência de um pedido de assistência apresentado por intermédio do CCRE. A decisão definitiva sobre a sua mobilização é tomada pelos Estados-Membros que tenham registado as capacidades de resposta em causa. Quando, em virtude de uma situação de emergência nacional, em caso de força maior ou em casos excecionais, haja motivos ponderosos que impeçam um Estado-Membro de disponibilizar as referidas capacidades de resposta para fazer face a uma determinada catástrofe, esse Estado-Membro informa a Comissão o mais rapidamente possível desse facto, reportando-se ao presente artigo.
+
+8. Em caso de mobilização, as capacidades de resposta dos Estados-Membros permanecem sob o comando e o controlo dos Estados-Membros, podendo ser retiradas, em consulta com a Comissão, quando, em virtude de uma situação de emergência nacional, em caso de força maior ou em casos excecionais, haja motivos ponderosos que impeçam um Estado-Membro de manter disponíveis essas capacidades de resposta. A coordenação entre as diferentes capacidades de resposta é facilitada, se necessário, pela Comissão através do CCRE, nos termos dos artigos 15.º e 16.º.
+
+9. Os Estados-Membros e a Comissão asseguram uma sensibilização do público adequada para as intervenções que impliquem a [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**.

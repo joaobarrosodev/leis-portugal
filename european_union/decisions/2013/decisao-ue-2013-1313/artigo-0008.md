@@ -8,7 +8,7 @@ b) Gerir o SCCIE para permitir a comunicação e o intercâmbio de informações
 
 c) Contribuir para o desenvolvimento e a melhor integração dos sistemas transnacionais de deteção, alerta e alerta precoce de interesse comum a nível europeu, a fim de possibilitar uma resposta rápida e de promover a interligação entre os sistemas nacionais de alerta e alerta precoce e a sua articulação com o CCRE e o SCCIE. Estes sistemas têm em conta e utilizam como base as fontes e os sistemas de informação, vigilância e deteção existentes e futuros;
 
-d) Estabelecer e gerir a capacidade de mobilização e envio de equipas de peritos responsáveis por: i) avaliar as necessidades que possam eventualmente ser supridas através do Mecanismo da União no Estado que solicita assistência, ii) facilitar, sempre que necessário, a coordenação no terreno das intervenções de assistência em resposta a catástrofes e assegurar a ligação com as autoridades competentes do Estado que solicita a assistência, iii) apoiar o Estado requerente com conhecimentos especializados sobre ações de prevenção, preparação e resposta;
+d) Estabelecer e gerir a capacidade de mobilização e envio de equipas de peritos responsáveis por:
 
 i) avaliar as necessidades que possam eventualmente ser supridas através do Mecanismo da União no Estado que solicita assistência,
 

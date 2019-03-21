@@ -10,4 +10,4 @@
 
 5. O Mecanismo da União não prejudica as obrigações decorrentes da legislação aplicável da União nos termos do Tratado que institui a Comunidade Europeia da Energia Atómica ou dos acordos internacionais em vigor.
 
-6. A presente decisão não se aplica às ações realizadas ao abrigo do Regulamento (CE) n.º 1257/96, do Regulamento (CE) n.º 1406/2002, do Regulamento (CE) n.º 1717/2006, da Decisão n.º 1082/2013/UE, do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/600ee81c-6c06-11e3-9afb-01aa75ed71a1.0019.03/DOC_1#ntr14-L_2013347PT.01092401-E0014), ou da legislação da União relativa aos programas de ação nos domínios da saúde, assuntos internos e justiça.
+6. A presente decisão não se aplica às ações realizadas ao abrigo do Regulamento (CE) n.º 1257/96, do Regulamento (CE) n.º 1406/2002, do Regulamento (CE) n.º 1717/2006, da Decisão n.º 1082/2013/UE, do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/bf1e9344-5b64-11e9-9c52-01aa75ed71a1.0019.03/DOC_1#E0001)), ou da legislação da União relativa aos programas de ação nos domínios da saúde, assuntos internos e justiça.

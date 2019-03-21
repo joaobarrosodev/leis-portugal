@@ -1,10 +1,8 @@
 ###### Artigo 19.º — Recursos orçamentais
 
-1. O enquadramento financeiro para a execução do Mecanismo da União para o período compreendido entre 2014 e 2020 é de 368 428 000 EUR, nos preços correntes.
+1. O enquadramento financeiro para a execução do Mecanismo da União no período de 2014 a 2020 é de 574 028 000 EUR, a preços correntes.
 
-EUR 223 776 000, nos preços correntes, provêm da rubrica 3 "Segurança e Cidadania" do quadro financeiro plurianual e EUR 144 652 000, nos preços correntes, provêm da rubrica 4 "A Europa Global".
-
-As dotações anuais são autorizadas pelo Parlamento Europeu e pelo Conselho, nos limites do quadro financeiro plurianual.
+425 172 000 EUR, a preços correntes, provêm da rubrica 3, "Segurança e Cidadania", do quadro financeiro plurianual e 148 856 000 EUR, a preços correntes, provêm da rubrica 4, "A Europa Global".
 
 2. As dotações resultantes de reembolsos efetuados pelos beneficiários relativamente a ações de resposta a catástrofes constituem receitas afetadas na aceção do artigo 18.º, n.º 2, do Regulamento (UE, Euratom) n.º 966/2012.
 

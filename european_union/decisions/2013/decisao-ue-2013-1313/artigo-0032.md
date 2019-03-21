@@ -12,11 +12,15 @@ d) A identificação dos módulos, bem como de outras capacidades de resposta e 
 
 e) As exigências operacionais do funcionamento e da interoperabilidade dos módulos, nos termos do artigo 9.º, n.º 2, incluindo as respetivas missões, capacidades, principais componentes, autossuficiência e envio;
 
-f) Os objetivos de capacidade, os requisitos de qualidade e de interoperabilidade, bem como os processos de certificação e registo necessários ao funcionamento da CERE, nos termos do artigo 11.º, e bem assim as modalidades financeiras previstas no artigo 21.º, n.º 2;
+f) Os objetivos de capacidade, os requisitos de qualidade e de interoperabilidade, bem como os processos de certificação e registo necessários ao funcionamento da [**►M2**](http://publications.europa.eu/resource/celex/32019D0420) Reserva Europeia de Proteção Civil**◄**, nos termos do artigo 11.º, e bem assim as modalidades financeiras previstas no artigo 21.º, n.º 2;
 
-g) A identificação e eliminação de lacunas a nível da CERE, nos termos do artigo 12.º;
+g) A criação, gestão e manutenção da rescEU prevista no artigo 12.º, incluindo os critérios de tomada de decisões de mobilização, os procedimentos operacionais, bem como os custos a que se refere o artigo 21.º, n.º 3;
 
-h) A organização do programa de formação e do programa de exercícios e do programa de lições aprendidas, nos termos do artigo 13.º; e
+h) A criação e organização da Rede Europeia de Conhecimentos sobre Proteção Civil previstas no artigo 13.º;
+
+h-A) As categorias de riscos com baixa probabilidade de ocorrência mas de elevado impacto e as correspondentes capacidades de as gerir, tal como referido no artigo 21.º, n.º 4;
+
+h-B) Os critérios e procedimentos de reconhecimento da dedicação de longa data e dos contributos extraordinários para a proteção civil da União referidos no artigo 20.º, alínea a); e
 
 i) A organização do apoio ao transporte dos meios de assistência, nos termos dos artigos 18.º e 23.º;
 

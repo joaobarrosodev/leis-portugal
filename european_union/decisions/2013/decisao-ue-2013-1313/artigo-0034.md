@@ -2,12 +2,6 @@
 
 1. As ações que beneficiem de assistência financeira são objeto de avaliações regulares que permitam acompanhar a sua execução.
 
-2. A Comissão procede à avaliação da execução da presente decisão e apresenta ao Parlamento Europeu e ao Conselho:
+2. De dois em dois anos, a Comissão informa o Parlamento Europeu e o Conselho sobre as operações e os progressos realizados no âmbito dos artigos 11.º e 12.º. O relatório deve conter informações sobre os progressos realizados em termos de consecução dos objetivos de capacidade e sobre as lacunas ainda existentes, tal como referido no artigo 11.º, n.º 2, tendo em conta a criação de capacidades rescEU em conformidade com o artigo 12.º. O relatório traça igualmente uma panorâmica da evolução orçamental e dos custos relativos às capacidades de resposta, e uma avaliação da necessidade de reforço dessas capacidades.
 
-a) Um relatório intercalar de avaliação dos resultados obtidos e dos aspetos qualitativos e quantitativos da execução da presente decisão, até 30 de junho de 2017;
-
-b) Uma comunicação sobre a aplicação continuada da presente decisão, até 31 de dezembro de 2018; e
-
-c) Um relatório de avaliação ex-post, até 31 de dezembro de 2021.
-
-O relatório intercalar de avaliação e a comunicação a que se referem as alíneas a) e e b) são acompanhados, se necessário, de propostas de alteração à presente decisão.
+3. A Comissão avalia a forma como é aplicada a presente decisão, apresentando uma comunicação sobre a eficácia, a eficiência em termos de custos e a execução continuada da presente decisão, nomeadamente do artigo 6.º, n.º 4, e das capacidades rescEU ao Parlamento Europeu e ao Conselho, até 31 de dezembro de 2023 e, posteriormente, de cinco em cinco anos. Essa comunicação é acompanhada, se for caso disso, de propostas de alteração da presente decisão.

@@ -2,7 +2,7 @@
 
 1. A fim de realizar os objetivos e as ações de prevenção, a Comissão:
 
-a) Toma medidas para melhorar a base de conhecimentos sobre os riscos de catástrofe e facilitar a partilha de conhecimentos, de melhores práticas e de informações, nomeadamente entre os Estados-Membros expostos aos riscos comuns;
+a) Toma medidas para melhorar a base de conhecimentos sobre os riscos de catástrofe, e para facilitar e promover mais a cooperação e a partilha de conhecimentos, dos resultados da investigação e da inovação científica, de boas práticas e de informações, inclusive entre os Estados-Membros expostos a riscos comuns;
 
 b) Apoia e promove a avaliação e a cartografia de risco pelos Estados-Membros, partilhando boas práticas e facilita o acesso aos conhecimentos específicos e especializados sobre questões de interesse comum;
 
@@ -12,13 +12,13 @@ d) Incentiva o intercâmbio de boas práticas a nível da preparação dos siste
 
 e) Promove e apoia o planeamento e a execução das atividades de gestão de riscos dos Estados-Membros, partilhando boas práticas e facilita o acesso aos conhecimentos específicos e especializados sobre questões de interesse comum;
 
-f) Compila e divulga as informações disponibilizadas pelos Estados-Membros, organiza um intercâmbio de experiências relacionadas com a avaliação da capacidade de gestão de riscos, elabora, em colaboração com os Estados-Membros, até 22 de dezembro de 2014, diretrizes referentes ao conteúdo, à metodologia e à estrutura das referidas avaliações e facilita a partilha de boas práticas a nível do planeamento da prevenção e preparação, nomeadamente mediante a realização de avaliações voluntárias pelos pares;
+f) Compila e divulga as informações disponibilizadas pelos Estados-Membros, organiza um intercâmbio de experiências relacionadas com a avaliação da capacidade de gestão do risco e facilita a partilha de boas práticas a nível do planeamento da prevenção e preparação, nomeadamente mediante a realização de avaliações voluntárias pelos pares;
 
 g) Apresenta regularmente relatório ao Parlamento Europeu e ao Conselho sobre a execução do artigo 6.º, nos prazos fixados na alínea c) do referido artigo;
 
 h) Promove a utilização dos vários fundos da União que possam conceder apoio à prevenção sustentável de catástrofes e incentiva os Estados-Membros e as regiões a explorarem essas oportunidades de financiamento;
 
-i) Salienta a importância da prevenção de riscos e apoia os Estados-Membros nas suas ações de sensibilização, informação e educação do público;
+i) Salienta a importância da prevenção de riscos, apoia os Estados-Membros nas suas ações de sensibilização, informação e educação do público, e ajuda-os a prestar ao público informações sobre os sistemas de alerta dando orientações sobre esses sistemas, inclusive à escala transfronteiriça;
 
 j) Promove a tomada de medidas de prevenção nos Estados-Membros e nos países terceiros referidos no artigo 28.º, partilhando boas práticas e facilita o acesso aos conhecimentos específicos e especializados sobre questões de interesse comum; e
 

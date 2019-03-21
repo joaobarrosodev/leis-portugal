@@ -1,11 +1,29 @@
-###### Artigo 6.º — Gestão de riscos
+###### Artigo 6.º — Gestão do risco
 
-A fim de promover uma abordagem eficaz e coerente da prevenção e preparação de catástrofes mediante a partilha de informações não sensíveis, designadamente informações cuja divulgação não seja lesiva dos interesses essenciais dos Estados-Membros em matéria de segurança, e das melhores práticas no âmbito do Mecanismo da União, os Estados-Membros:
+1. A fim de promover uma abordagem eficaz e coerente da prevenção e preparação de catástrofes mediante a partilha de informações não sensíveis, designadamente informações cuja divulgação não seja lesiva dos interesses essenciais dos Estados-Membros em matéria de segurança, e de promover o intercâmbio das melhores práticas no âmbito do Mecanismo da União, os Estados-Membros:
 
-a) Realizam avaliações de riscos a nível nacional ou ao nível subnacional adequado e disponibilizam à Comissão uma síntese dos elementos relevantes dessas mesmas avaliações até 22 de dezembro de 2015 e, posteriormente, de três em três anos;
+a) Continuam a realizar avaliações de risco a nível nacional ou ao nível subnacional adequado;
 
-b) Elaboram e aperfeiçoam os respetivos planos de gestão de riscos de catástrofe a nível nacional ou ao nível subnacional adequado;
+b) Continuam a desenvolver a avaliação da capacidade de gestão do risco a nível nacional ou ao nível subnacional adequado;
 
-c) Fornecem à Comissão, a intervalos de três anos a contar da conclusão das diretrizes relevantes a que se refere o artigo 5.º, n.º 1, alínea f), ou a cada ocorrência de alterações importantes, a avaliação da respetiva capacidade de gestão de riscos a nível nacional ou ao nível subnacional adequado; e
+c) Continuam a elaborar e a aperfeiçoar os planos de gestão do risco de catástrofe a nível nacional ou ao nível subnacional adequado;
 
-d) Participam, numa base voluntária, em avaliações realizadas pelos pares das avaliações da capacidade de gestão de riscos.
+d) Fornecem à Comissão uma síntese dos elementos relevantes das avaliações a que se referem as alíneas a) e b), centrando-se nos riscos mais importantes. No que respeita aos riscos mais importantes com impactos transfronteiriços e, sempre que adequado, aos riscos com pouca probabilidade de ocorrência mas grande impacto, os Estados-Membros definem medidas prioritárias de prevenção e preparação. A referida síntese é apresentada à Comissão até 31 de dezembro de 2020 e, em seguida, de três em três anos e sempre que haja alterações importantes;
+
+e) Participam, numa base voluntária, em avaliações realizadas pelos pares das avaliações da capacidade de gestão do risco.
+
+2. A Comissão, em cooperação com os Estados-Membros, pode também instituir mecanismos de consulta específicos para melhorar o planeamento e a coordenação adequados da prevenção e preparação entre os Estados-Membros propensos a catástrofes de tipos semelhantes, inclusive quando se trata de riscos com impacto transfronteiriço e com pouca probabilidade de ocorrência mas grande impacto identificados nos termos do n.º 1, alínea d).
+
+3. Até 22 de dezembro de 2019, a Comissão continuará a elaborar, juntamente com os Estados-Membros, orientações respeitantes à apresentação da síntese a que se refere o n.º 1, alínea d).
+
+4. Se um Estado-Membro solicitar frequentemente, através do Mecanismo da União, o mesmo tipo de assistência para o mesmo tipo de catástrofe, a Comissão pode, depois de analisar atentamente as razões e as circunstâncias da ativação, e no intuito de ajudar os Estados-Membros envolvidos a reforçarem o seu nível de prevenção e preparação:
+
+a) Solicitar que esse Estado-Membro forneça informações adicionais sobre as medidas específicas de prevenção e preparação relacionadas com o risco correspondente a esse tipo de catástrofes; e
+
+b) Se for caso disso e com base nas informações fornecidas:
+
+i) propor o destacamento no terreno de uma equipa de peritos que preste aconselhamento sobre as medidas de prevenção e preparação; ou
+
+ii) formular recomendações destinadas a reforçar o nível de prevenção e preparação no Estado-Membro em causa. A Comissão e esse Estado-Membro mantêm-se informados de quaisquer medidas tomadas por força dessas recomendações.
+
+Caso um Estado-Membro solicite, através do Mecanismo da União, o mesmo tipo de assistência para o mesmo tipo de catástrofe três vezes ao longo de três anos consecutivos, aplica-se o disposto nas alíneas a) e b), a não ser que, analisadas atentamente as razões e as circunstâncias das ativações frequentes, se conclua que tal não é necessário.

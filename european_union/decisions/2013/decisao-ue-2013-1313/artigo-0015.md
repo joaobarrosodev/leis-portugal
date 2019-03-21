@@ -1,6 +1,6 @@
 ###### Artigo 15.º — Resposta a catástrofes na União
 
-1. Em caso de ocorrência ou de iminência de ocorrência de uma catástrofe no território da União, os Estados-Membros afetados podem pedir assistência através do CCRE. O pedido deve ser tão específico quanto possível.
+1. Em caso de ocorrência ou de iminência de ocorrência de uma catástrofe no território da União, os Estados-Membros afetados podem pedir assistência através do CCRE. O pedido deve ser tão específico quanto possível. O pedido de assistência prescreve após um período máximo de 90 dias, a menos que sejam apresentados ao CCRE novos elementos que justifiquem a necessidade de assistência continuada ou adicional.
 
 2. Em situações excecionais de risco acrescido, os Estados-Membros podem também pedir assistência sob a forma de um pré-posicionamento e temporário de capacidades de resposta.
 
