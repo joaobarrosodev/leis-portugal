@@ -12,4 +12,8 @@ c) Os critérios observados na escolha das acções de fiscalização e de inspe
 
 d) O número de queixas apresentadas em matérias relacionadas com a violação da legislação da igualdade de oportunidades entre mulheres e homens no trabalho, no emprego e na formação profissional, sua distribuição geográfica e por sector de actividade, assim como as áreas sobre que incidem.
 
+e) Informação sobre a implementação da lei que aprova medidas de promoção da igualdade remuneratória entre mulheres e homens por trabalho igual ou de igual valor.
+
 3 - O plenário da Assembleia da República aprecia o relatório previsto no n.º 1 em sessão a realizar com a presença obrigatória do Governo.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 60/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/60-2018-116130014), em vigor a partir de 2019-03-22
