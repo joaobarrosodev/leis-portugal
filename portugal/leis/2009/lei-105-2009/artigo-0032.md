@@ -8,7 +8,7 @@
 
 4 - A informação que, de acordo com a portaria referida no n.º 2, seja prestada de modo individualizado deve ser previamente dada a conhecer aos trabalhadores em causa, os quais podem suscitar a correcção de irregularidades, no prazo de 15 dias.
 
-5 - O empregador deve proporcionar o conhecimento da informação aos trabalhadores da empresa e enviá-la, em prazo constante da portaria a que se refere o n.º 2, às seguintes entidades:
+5 - O empregador deve disponibilizar a informação aos trabalhadores da empresa e enviá-la, em prazo constante da portaria a que se refere o n.º 2, às seguintes entidades:
 
 a) O serviço com competência inspectiva do ministério responsável pela área laboral;
 
@@ -20,8 +20,10 @@ c) As associações de empregadores representadas na Comissão Permanente de Con
 
 7 - O serviço a que se refere a alínea a) do n.º 5 deve remeter a informação ao serviço do mesmo ministério competente para proceder ao apuramento estatístico da informação no quadro do sistema estatístico nacional e em articulação com o Instituto Nacional de Estatística, I. P.
 
-8 - A informação prestada aos representantes dos empregadores ou dos trabalhadores, com excepção das remunerações em relação aos sindicatos, e ao serviço competente para proceder ao apuramento estatístico deve ser expurgada de elementos nominativos.
+8 - A informação prestada aos representantes dos empregadores ou dos trabalhadores, com exceção das remunerações em relação aos sindicatos e ao serviço competente para proceder ao apuramento estatístico, deve ser expurgada de elementos nominativos, excluindo o sexo.
 
 9 - O empregador deve conservar a informação enviada durante cinco anos.
 
 10 - Constitui contra-ordenação muito grave a violação do disposto no n.º 8, na parte respeitante ao empregador, contra-ordenação grave a violação do disposto no n.º 5 e contra-ordenação leve a violação do disposto nos n.os 3, 4 e 9.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 60/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/lei/60-2018-116130014), em vigor a partir de 2019-03-22

@@ -93,3 +93,5 @@
 [Artigo 36.º — Aditamento à Lei n.º 4/2008, de 7 de Fevereiro](artigo-0036.md)
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
+
+[Assinatura](assinatura.md)
