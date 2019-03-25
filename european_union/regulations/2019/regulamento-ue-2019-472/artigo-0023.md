@@ -1,0 +1,21 @@
+###### Artigo 23.º — Entrada em vigor
+
+O presente regulamento entra em vigor no dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*.
+
+O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
+
+Feito em Bruxelas, em 19 de março de 2019.
+
+***Pelo Parlamento Europeu***
+
+***O Presidente***
+
+**A. TAJANI**
+
+***Pelo Conselho***
+
+***O Presidente***
+
+**G. CIAMBA**
+
+---
