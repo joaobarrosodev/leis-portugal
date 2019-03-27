@@ -8,7 +8,7 @@ b) Obrigações assumidas pela entidade responsável pela execução do programa
 
 c) Entidades eventualmente associadas à gestão do programa, seus poderes e suas responsabilidades;
 
-d) Prazo de execução do programa;
+d) Início e termo de execução do programa;
 
 e) Custo previsto do programa e definição das responsabilidades de financiamento;
 
@@ -25,3 +25,5 @@ j) Condições de revisão do contrato e, sendo caso disso, a respectiva fórmul
 2 - A comparticipação financeira não deve ficar dependente de elementos ou factores não determinados no próprio contrato, mas, se for estabelecida com base numa percentagem do custo do programa, entende-se que o seu montante é o que resulta da aplicação dessa percentagem à estimativa contratual do mesmo custo.
 
 3 - Quando a comparticipação financeira tiver por objecto apenas a fase de projecto ou de arranque de uma obra ou de um plano de actividade, o contrato deve definir as obrigações assumidas pela entidade beneficiária em relação à promoção das fases subsequentes da mesma obra ou plano, bem como consequências do respectivo incumprimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 41/2019 - Diário da República n.º 60/2019, Série I de 2019-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2019-121579605), em vigor a partir de 2019-03-27

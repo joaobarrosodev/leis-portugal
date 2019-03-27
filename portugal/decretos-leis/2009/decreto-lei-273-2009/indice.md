@@ -60,7 +60,7 @@
 
 ### Capítulo III — Publicitação dos apoios
 
-[Artigo 27.º — Publicação dos contratos](artigo-0027.md)
+[Artigo 27.º — Publicitação dos contratos](artigo-0027.md)
 
 ### Capítulo IV — Contencioso dos contratos
 
