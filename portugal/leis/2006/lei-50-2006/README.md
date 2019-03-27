@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-09-05 | leis-portugal (ato por identificar) |
 | 2015-10-27 | Lei n.º 114/2015 |
 | 2017-01-01 | Decreto-Lei n.º 42-A/2016 |
+| 2019-03-27 | Lei n.º 25/2019 |
