@@ -24,7 +24,7 @@ d) Criar um enquadramento para que as fundações políticas nacionais, o setor 
 
 5) «Parlamento regional» ou «assembleia regional», um organismo cujos membros sejam quer titulares de um mandato eleitoral regional, quer politicamente responsáveis perante uma assembleia eleita;
 
-6) «Financiamento pelo orçamento geral da União Europeia», uma subvenção concedida em conformidade com o disposto na Parte I, Título VI, ou uma contribuição atribuída de acordo com a Parte II, Título VIII, do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#E0001)) («Regulamento Financeiro»);
+6) «Financiamento pelo orçamento geral da União Europeia», uma subvenção concedida em conformidade com o disposto na Parte I, Título VI, ou uma contribuição atribuída de acordo com a Parte II, Título VIII, do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)) («Regulamento Financeiro»);
 
 7) «Donativos», ofertas pecuniárias, ofertas em espécie, o fornecimento abaixo do valor de mercado de bens, serviços (incluindo empréstimos) ou trabalhos, e/ou qualquer transação que constitua uma vantagem económica para o partido político europeu ou a fundação política europeia em causa, com exceção das contribuições dos membros e das atividades políticas habituais praticadas numa base voluntária por pessoas singulares;
 

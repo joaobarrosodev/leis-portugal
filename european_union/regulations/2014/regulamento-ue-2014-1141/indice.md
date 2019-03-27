@@ -30,6 +30,8 @@
 
 [Artigo 10.º — Verificação do cumprimento das condições e dos requisitos do registo](artigo-0010.md)
 
+[Artigo 10.º-A — Procedimento de verificação de violações das regras em matéria de proteção de dados pessoais](artigo-0010-a.md)
+
 [Artigo 11.º — Comité composto por personalidades independentes](artigo-0011.md)
 
 ## CAPÍTULO III
@@ -118,16 +120,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#src.E0001)) Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 (JO L 298 de 26.10.2012, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo às disposições financeiras aplicáveis ao orçamento geral da União e que revoga o Regulamento (CE, Euratom) n.º 1605/2002 (JO L 298 de 26.10.2012, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#src.E0002)) Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho, de 29 de fevereiro de 1968, que estabelece o Estatuto das Comunidades Europeias e do Regime aplicável aos outros agentes das Comunidades, e institui medidas especiais temporariamente aplicáveis aos funcionários das Comunidades Comissão (JO L 56 de 4.3.1968, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho, de 29 de fevereiro de 1968, que estabelece o Estatuto das Comunidades Europeias e do Regime aplicável aos outros agentes das Comunidades, e institui medidas especiais temporariamente aplicáveis aos funcionários das Comunidades Comissão (JO L 56 de 4.3.1968, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#src.E0003)) Regulamento n.º 1 do Conselho, de 15 de abril de 1958, que estabelece o regime linguístico da Comunidade Económica Europeia (JO 17 de 6.10.1958, p. 385/58).
+> ([^3^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento n.º 1 do Conselho, de 15 de abril de 1958, que estabelece o regime linguístico da Comunidade Económica Europeia (JO 17 de 6.10.1958, p. 385/58).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#src.E0004)) JO L 278 de 8.10.1976, p. 5.
+> ([^4^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#src.E0005)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 278 de 8.10.1976, p. 5.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#src.E0006)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade (JO L 243 de 11.9.2002, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#src.E0007)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).
+> ([^7^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
+
+> ([^8^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Regulamento (Euratom, CE) n.º 2185/96 do Conselho, de 11 de novembro de 1996, relativo às inspeções e verificações no local efetuadas pela Comissão para proteger os interesses financeiros das Comunidades Europeias contra a fraude e outras irregularidades (JO L 292 de 15.11.1996, p. 2).

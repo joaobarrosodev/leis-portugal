@@ -1,0 +1,11 @@
+###### Artigo 10.º-A — Procedimento de verificação de violações das regras em matéria de proteção de dados pessoais
+
+1. Um partido político europeu ou uma fundação política europeia não pode influenciar ou tentar influenciar de forma deliberada os resultados das eleições para o Parlamento Europeu, aproveitando-se de uma violação cometida por uma pessoa singular ou coletiva das regras aplicáveis em matéria de proteção de dados pessoais.
+
+2. Se a Autoridade for informada de uma decisão de uma autoridade nacional de controlo na aceção do artigo 4.º, ponto 21, do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0004)) que constate que uma pessoa singular ou coletiva violou as regras aplicáveis em matéria de proteção de dados pessoais e se resultar dessa decisão ou se, de outro modo, houver motivos razoáveis para crer que a violação está associada a atividades políticas de um partido político europeu ou de uma fundação política europeia no contexto das eleições para o Parlamento Europeu, a Autoridade deve remeter a questão para o comité composto por personalidades independentes instituído pelo artigo 11.º do presente regulamento. A Autoridade pode, se necessário, estabelecer contacto com a autoridade nacional de controlo em causa.
+
+3. O comité a que se refere o n.º 2 emite um parecer indicando se o partido político europeu ou a fundação política europeia em causa influenciou ou tentou influenciar de forma deliberada o resultado das eleições para o Parlamento Europeu, aproveitando-se dessa violação. A Autoridade solicita o parecer sem demora injustificada e, no máximo, um mês após ser informada da decisão da autoridade nacional de controlo. A autoridade fixa um prazo curto e razoável para o comité emitir o seu parecer. O comité cumpre esse prazo.
+
+4. Tendo em conta o parecer do comité, a Autoridade decide, nos termos do artigo 27.º, n.º 2, alínea a), subalínea vii), se impõe sanções financeiras ao partido político europeu ou à fundação política europeia em causa. A decisão da Autoridade deve ser devidamente fundamentada, em particular no que se refere ao parecer do comité, e deve ser publicada rapidamente.
+
+5. O procedimento previsto no presente artigo não prejudica o procedimento previsto no artigo 10.º.

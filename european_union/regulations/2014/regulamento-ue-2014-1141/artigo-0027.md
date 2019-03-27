@@ -26,6 +26,8 @@ v) se um partido político europeu ou uma fundação política europeia tiver si
 
 vi) nos casos em que um partido político europeu ou uma fundação política europeia em causa omitiu ou forneceu intencionalmente a dado momento informações incorretas ou enganadoras, ou em que os organismos que, ao abrigo do presente regulamento, estão autorizados a realizar auditorias ou verificações aos beneficiários de financiamento a partir do orçamento geral da União Europeia detetaram incorreções nas demonstrações financeiras anuais que sejam consideradas omissões ou distorções de factos de acordo com as normas internacionais de contabilidade, nos termos do artigo 2.º do Regulamento (CE) n.º 1606/2002;
 
+vii) se, nos termos do procedimento de verificação previsto no artigo 10.º-A, se considerar que um partido político europeu ou uma fundação política europeia influenciou ou tentou influenciar de forma deliberada o resultado das eleições para o Parlamento Europeu, aproveitando-se de uma violação das regras aplicáveis em matéria de proteção de dados pessoais;
+
 b) Infrações quantificáveis:
 
 i) se um partido político europeu ou uma fundação política europeia tiverem aceitado donativos e contribuições não autorizados nos termos do artigo 20.º, n.º 1 ou n.º 5, exceto se estiverem preenchidas as condições previstas no artigo 20.º, n.º 6,
@@ -67,3 +69,5 @@ Para efeitos de aplicação das percentagens supramencionadas, cada donativo ou 
 5. Em caso de concurso de infrações no âmbito do presente regulamento por um partido político europeu ou uma fundação política europeia, só a sanção prevista para a infração mais grave será aplicável, salvo disposição em contrário no n.º 4, alínea a).
 
 6. As sanções previstas no presente regulamento estão sujeitas a um prazo de prescrição de cinco anos a contar da data em que a infração foi cometida ou, tratando-se de infrações continuadas ou repetidas, da data em que cessaram.
+
+7. Caso uma decisão da autoridade nacional de controlo a que se refere o artigo 10.º-A tenha sido revogada ou tenha sido dado provimento a um recurso contra essa decisão, e desde que todas as vias de recurso nacionais tenham sido esgotadas, a Autoridade analisa todas as sanções impostas nos termos do n.º 2, alínea a), subalínea vii), a pedido do partido político europeu ou da fundação política europeia em causa.

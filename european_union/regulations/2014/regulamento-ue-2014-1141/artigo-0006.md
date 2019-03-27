@@ -22,21 +22,23 @@ Se o diretor da Autoridade deixar de preencher as condições exigidas para o de
 
 O diretor da Autoridade é independente no exercício das suas funções. Sempre que aja em nome da Autoridade, o diretor não solicita nem aceita instruções de qualquer instituição, governo ou outro organismo, serviço ou agência. O diretor da Autoridade deve abster-se de qualquer ato incompatível com a natureza das suas funções.
 
-O Parlamento Europeu, o Conselho e a Comissão devem, no que respeita ao diretor, exercer em conjunto os poderes conferidos à autoridade investida do poder de nomeação pelo Estatuto dos funcionários (e pelo Regime aplicável aos outros agentes da União) estabelecido pelo Regulamento do Conselho (CEE, Euratom, CECA) n.º 259/68 ([^2^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#E0002)). Sem prejuízo das decisões sobre a nomeação e destituição, as três instituições podem decidir confiar o exercício de algumas ou de todas as demais competências conferidas à autoridade investida do poder de nomeação a qualquer uma delas.
+O Parlamento Europeu, o Conselho e a Comissão devem, no que respeita ao diretor, exercer em conjunto os poderes conferidos à autoridade investida do poder de nomeação pelo Estatuto dos funcionários (e pelo Regime aplicável aos outros agentes da União) estabelecido pelo Regulamento do Conselho (CEE, Euratom, CECA) n.º 259/68 ([^2^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0002)). Sem prejuízo das decisões sobre a nomeação e destituição, as três instituições podem decidir confiar o exercício de algumas ou de todas as demais competências conferidas à autoridade investida do poder de nomeação a qualquer uma delas.
 
 A autoridade investida do poder de nomeação pode atribuir ao diretor outras tarefas, desde que estas não sejam incompatíveis com o volume de trabalho decorrente das suas funções como diretor da Autoridade e não sejam suscetíveis de criar conflitos de interesses ou de prejudicar a total independência do diretor.
 
 4. A Autoridade deve localizar-se fisicamente no Parlamento Europeu, que deve disponibilizar-lhe os necessários gabinetes e estruturas de apoio administrativo.
 
-5. O diretor da Autoridade é assistido por pessoal de uma ou várias instituições da União. Quando ao serviço da Autoridade, esse pessoal está exclusivamente subordinado ao diretor da Autoridade.
+5. O diretor da Autoridade é assistido por pessoal, relativamente ao qual exerce os poderes conferidos à autoridade investida do poder de nomeação pelo Estatuto dos Funcionários da União Europeia e os poderes conferidos à autoridade competente para celebrar contratos de trabalho com outros agentes pelo Regime Aplicável aos Outros Agentes, estabelecidos no Regulamento (CEE, Euratom, CECA) n.º 259/68 do Conselho («poderes da autoridade investida do poder de nomeação»). A Autoridade pode recorrer a outros peritos nacionais destacados ou a pessoal externo, nos vários domínios da sua esfera de competência.
 
-A seleção dos funcionários não deve ser suscetível de originar um conflito de interesses entre as suas funções na Autoridade e outras funções oficiais, devendo estes abster-se de qualquer ato incompatível com a natureza das suas funções.
+O Estatuto dos Funcionários e o Regime Aplicável aos Outros Agentes, bem como as normas de execução dessas disposições, adotadas de comum acordo pelas instituições da União, são aplicáveis ao pessoal da Autoridade.
+
+A seleção do pessoal não pode ser suscetível de originar um conflito de interesses entre as suas funções no seio da Autoridade e outras funções oficiais; o pessoal deve abster-se de qualquer ato incompatível com a natureza das suas funções.
 
 6. A Autoridade deve celebrar acordos com o Parlamento Europeu e, se for caso disso, com outras instituições sobre as disposições administrativas necessárias para lhe permitir desempenhar as suas funções, nomeadamente acordos em matéria de pessoal, serviços e apoio prestado ao abrigo dos n.^os^ 4, 5 e 8.
 
 7. As dotações relativas às despesas da Autoridade serão atribuídas a partir de um título específico da secção do orçamento geral da União Europeia relativa ao Parlamento Europeu. As dotações serão suficientes para garantir o funcionamento pleno e independente da Autoridade. O diretor deve apresentar ao Parlamento Europeu um projeto de plano orçamental para a Autoridade, que é depois tornado público. O Parlamento Europeu delega os poderes de gestor orçamental no que diz respeito às referidas dotações no diretor da Autoridade.
 
-8. O Regulamento n.º 1 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9719258c-b9e7-4bfb-a3fa-40050ca621c7.0016.02/DOC_1#E0003)) é aplicável à Autoridade.
+8. O Regulamento n.º 1 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/4a3d7e63-a278-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0003)) é aplicável à Autoridade.
 
 Os serviços de tradução necessários ao funcionamento da Autoridade e do registo são assegurados pelo Centro de Tradução dos Organismos da União Europeia.
 

@@ -8,7 +8,7 @@
 
 Se a Autoridade tiver conhecimento de factos que possam suscitar dúvidas quanto ao cumprimento das condições estabelecidas no artigo 3.º, n.º 1, alínea c), e n.º 2, alínea c), por um partido político europeu ou uma fundação política europeia específicos, deverá informar o Parlamento Europeu, o Conselho e a Comissão, de modo a permitir que qualquer um deles apresente um pedido de verificação, em consonância com o primeiro parágrafo. Sem prejuízo do disposto no primeiro parágrafo, o Parlamento Europeu, o Conselho e a Comissão devem indicar a sua intenção no prazo de dois meses a contar da receção dessa informação.
 
-Os procedimentos previstos no primeiro e segundo parágrafos não devem ser iniciados nos dois meses que antecedem as eleições para o Parlamento Europeu.
+Os procedimentos previstos no primeiro e segundo parágrafos não podem ser iniciados nos dois meses que antecedem as eleições para o Parlamento Europeu. Esse prazo não se aplica ao procedimento estabelecido no artigo 10.º-A.
 
 Tendo em conta o parecer do comité, a Autoridade deve decidir se cancela o registo do partido político europeu ou da fundação política europeia em causa. A decisão da Autoridade deve ser devidamente fundamentada.
 
