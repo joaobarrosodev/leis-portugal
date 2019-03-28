@@ -6,10 +6,12 @@
 
 a) Envio para o endereço de correio eletrónico geral da CMVM (cmvm@cmvm.pt), ou para o endereço de correio eletrónico criado para o efeito;
 
-b) Envio por via postal para a morada da sede da CMVM ou das suas delegações;
+b) Envio por via postal para a morada da CMVM;
 
-c) Apresentação presencial por escrito ou reduzida a escrito na sede da CMVM ou nas suas delegações;
+c) Apresentação presencial por escrito ou reduzida a escrito na CMVM;
 
-d) Apresentação por via telefónica, caso em que se pode assegurar a gravação dos pedidos formulados mediante prévio assentimento do interessado.
+d) (Revogada.)
 
-3 - No caso das reclamações os pedidos podem também ser apresentados através do preenchimento de formulário disponível no sítio eletrónico da CMVM.
+3 - No caso das reclamações os pedidos são, em regra, apresentados através do preenchimento de formulário disponível no sítio eletrónico da CMVM.
+
+> Alterado pelo/a Artigo 2.º do/a [Regulamento da CMVM n.º 3/2019 - Diário da República n.º 61/2019, Série II de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/3-2019-121620063), em vigor a partir de 2019-03-28

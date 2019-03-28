@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-07-18 | Regulamento da CMVM n.º 2/2016 |
+| 2019-03-28 | Regulamento da CMVM n.º 3/2019 - 2.ª Série |
