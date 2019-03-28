@@ -24,6 +24,8 @@ c) As acções que provoquem alterações dos níveis de ruído e poluição son
 
 5 - Os limites territoriais da área protegida de gestão de recursos do Castelo Branco estão representados no anexo ii pela sigla FAI11.
 
-6 - A área protegida de gestão de recursos do Castelo Branco integra no seu âmbito os objectivos e limites territoriais definidos para o SIC Morro do Castelo Branco e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
+6 - A área protegida de gestão de recursos do Castelo Branco integra no seu âmbito os objetivos e limites territoriais definidos para a ZEC Morro de Castelo Branco e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
 
 7 - A área protegida de gestão de recursos do Castelo Branco integra no seu âmbito as zonas de reserva integral de captura de lapas definidas no n.º 8 do artigo 4.º do Decreto Regulamentar Regional n.º 14/93/A, de 31 de Julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2019/A - Diário da República n.º 61/2019, Série I de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), em vigor a partir de 2019-03-28

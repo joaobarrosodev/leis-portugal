@@ -32,4 +32,6 @@ h) A instalação de parques eólicos, de campos de golfe, de oleodutos, de tele
 
 5 - Os limites territoriais da Reserva Natural da Caldeira do Faial estão representados no anexo ii pela sigla FAI02.
 
-6 - A Reserva Natural da Caldeira do Faial integra no seu âmbito os objectivos e limites territoriais definidos para o SIC Caldeira e Capelinhos e a zona de protecção especial, doravante designada por ZPE Caldeira e Capelinhos e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
+6 - A Reserva Natural da Caldeira do Faial integra no seu âmbito os objetivos e limites territoriais definidos para a ZEC Caldeira e Capelinhos e a zona de proteção especial, doravante designada por ZPE Caldeira e Capelinhos e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2019/A - Diário da República n.º 61/2019, Série I de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), em vigor a partir de 2019-03-28

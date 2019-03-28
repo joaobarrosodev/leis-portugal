@@ -12,8 +12,10 @@ b) A alteração do coberto vegetal através da realização de cortes rasos de 
 
 4 - Os limites territoriais da Reserva Natural do Morro do Castelo Branco estão representados no anexo ii pela sigla FAI03.
 
-5 - A Reserva Natural do Morro do Castelo Branco integra no seu âmbito os objectivos e limites territoriais definidos para o SIC Morro de Castelo Branco e observa, cumulativamente com o regime definido pelo presente diploma, o regime estabelecido pelo Plano Sectorial da Rede Natura 2000.
+5 - A Reserva Natural do Morro de Castelo Branco integra no seu âmbito os objetivos e limites territoriais definidos para a ZEC Morro de Castelo Branco e observa, cumulativamente com o regime definido pelo presente diploma, o regime estabelecido pelo Plano Sectorial da Rede Natura 2000.
 
 6 - A Reserva Natural do Morro do Castelo Branco integra no seu âmbito as zonas de reserva integral de captura de lapas definida no n.º 8 do artigo 4.º do Decreto Regulamentar Regional n.º 14/93/A, de 31 de Julho.
 
 7 - Dentro dos limites territoriais da Reserva Natural do Morro do Castelo Branco incluem-se áreas que preenchem os critérios de classificação da BirdLife International como Important Bird Area, doravante designado por IBA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2019/A - Diário da República n.º 61/2019, Série I de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), em vigor a partir de 2019-03-28

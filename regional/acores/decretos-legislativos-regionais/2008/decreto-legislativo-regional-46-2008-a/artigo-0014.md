@@ -8,8 +8,10 @@
 
 4 - Os limites territoriais da área protegida para a gestão de habitats ou espécies do Varadouro - Castelo Branco estão representados no anexo ii pela sigla FAI06.
 
-5 - A área protegida para a gestão de habitats ou espécies do Varadouro - Castelo Branco integra no seu âmbito os objectivos e limites territoriais definidos para o SIC Morro de Castelo Branco e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
+5 - A área protegida para a gestão de habitats ou espécies do Varadouro - Castelo Branco integra no seu âmbito os objetivos e limites territoriais definidos para a ZEC Morro de Castelo Branco e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
 
 6 - A área protegida para a gestão de habitats ou espécies do Varadouro - Castelo Branco integra no seu âmbito as zonas de reserva integral de captura de lapas definida no n.º 8 do artigo 4.º do Decreto Regulamentar Regional n.º 14/93/A, de 31 de Julho.
 
 7 - Dentro dos limites territoriais da área protegida para a gestão de habitats ou espécies do Varadouro - Castelo Branco incluem-se áreas que preenchem os critérios de classificação da BirdLife International como IBA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2019/A - Diário da República n.º 61/2019, Série I de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), em vigor a partir de 2019-03-28

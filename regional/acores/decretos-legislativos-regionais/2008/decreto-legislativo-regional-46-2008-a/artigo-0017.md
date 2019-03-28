@@ -6,6 +6,8 @@
 
 3 - A área de paisagem protegida do Monte da Guia integra no seu âmbito a Reserva Natural das Caldeirinhas, a que se refere o artigo 8.º do presente diploma, e observa, cumulativamente, o regime nesse artigo quanto a actos e actividades interditos ou condicionados e sujeitos a parecer prévio, de carácter vinculativo, do serviço com competência em matéria de ambiente, com o disposto no regime definido pelo Decreto Regulamentar Regional n.º 13/84/A, de 31 de Março.
 
-4 - A área de paisagem protegida do Monte da Guia integra no seu âmbito os objectivos e limites territoriais definidos para o SIC Monte da Guia e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
+4 - A área de paisagem protegida do Monte da Guia integra no seu âmbito os objetivos e limites territoriais definidos para a ZEC Monte da Guia e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
 
 5 - A área de paisagem protegida do Monte da Guia integra no seu âmbito as zonas de reserva integral de captura de lapas definidas no n.º 8 do artigo 4.º do Decreto Regulamentar Regional n.º 14/93/A, de 31 de Julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2019/A - Diário da República n.º 61/2019, Série I de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), em vigor a partir de 2019-03-28

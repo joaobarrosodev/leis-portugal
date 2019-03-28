@@ -26,6 +26,14 @@
 
 [Artigo 10.º — Reserva Natural do Morro do Castelo Branco](artigo-0010.md)
 
+#### Secção I-A — Monumento natural
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 7/2019/A - Diário da República n.º 61/2019, Série I de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), em vigor a partir de 2019-03-28
+
+[Artigo 10.º-A — Monumento natural](artigo-0010-a.md)
+
+[Artigo 10.º-B — Monumento Natural do Vulcão dos Capelinhos](artigo-0010-b.md)
+
 #### Secção II — Áreas protegidas para a gestão de habitats ou espécies
 
 [Artigo 11.º — Áreas protegidas para a gestão de habitats ou espécies](artigo-0011.md)
@@ -66,9 +74,9 @@
 
 [Artigo 26.º — Órgãos e serviços](artigo-0026.md)
 
-[Artigo 27.º — Conselho de gestão](artigo-0027.md)
+[Artigo 27.º — Diretor](artigo-0027.md)
 
-[Artigo 28.º — Competências do conselho de gestão](artigo-0028.md)
+[Artigo 28.º — Competências do diretor](artigo-0028.md)
 
 [Artigo 29.º — Conselho consultivo](artigo-0029.md)
 
@@ -78,13 +86,13 @@
 
 [Artigo 31.º — Instrumento de gestão](artigo-0031.md)
 
-[Artigo 32.º — Plano de ordenamento de área protegida](artigo-0032.md)
+[Artigo 32.º — Plano de gestão do Parque Natural](artigo-0032.md)
 
 [Artigo 33.º — Prazo de elaboração](artigo-0033.md)
 
 ### Capítulo V — Disposições finais e transitórias
 
-[Artigo 34.º — Classificação e reclassificação de novas áreas protegidas](artigo-0034.md)
+[Artigo 34.º — Classificação e reclassificação de áreas protegidas](artigo-0034.md)
 
 [Artigo 35.º — Regime transitório](artigo-0035.md)
 
@@ -92,8 +100,10 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Limites do Parque Natural da Ilha do Faial](anexo-i/anexo.md)
 
-[Anexo II — Cartas](anexo-ii/anexo.md)
+[Anexo II — Carta do Parque Natural da Ilha do Faial](anexo-ii/anexo.md)
 
 [Anexo III — (a que se refere o n.º 2 do artigo 3.º)](anexo-iii/anexo.md)

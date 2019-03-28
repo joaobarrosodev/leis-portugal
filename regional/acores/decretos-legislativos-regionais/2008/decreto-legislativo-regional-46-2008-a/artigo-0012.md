@@ -58,6 +58,8 @@ s) A instalação, afixação, inscrição ou pintura mural de mensagens de publ
 
 4 - Os limites territoriais da área protegida para a gestão de habitats ou espécies do Cabeço do Fogo estão representados no anexo ii pela sigla FAI04.
 
-5 - A área protegida para a gestão de habitats ou espécies do Cabeço do Fogo integra no seu âmbito os objectivos e limites territoriais definidos para o SIC Caldeira e Capelinhos e a ZPE Caldeira e Capelinhos e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
+5 - A área protegida para a gestão de habitats ou espécies do Cabeço do Fogo integra no seu âmbito os objetivos e limites territoriais definidos para a ZEC Caldeira e Capelinhos e a ZPE Caldeira e Capelinhos e observa, cumulativamente com o regime definido pelo presente diploma, o estabelecido pelo Plano Sectorial da Rede Natura 2000.
 
 6 - Dentro dos limites territoriais da área protegida para a gestão de habitats ou espécies do Cabeço do Fogo incluem-se áreas que preenchem os critérios de classificação da BirdLife International como IBA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 7/2019/A - Diário da República n.º 61/2019, Série I de 2019-03-27](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2019-121579662), em vigor a partir de 2019-03-28
