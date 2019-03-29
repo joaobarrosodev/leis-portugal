@@ -30,7 +30,7 @@ j) O disposto no artigo 13.º da presente portaria;
 
 k) O disposto no artigo 16.º da presente portaria;
 
-5 - Aplicam-se a partir do dia 2 de abril de 2019:
+5 - Aplicam-se a partir do dia 11 de setembro de 2019:
 
 a) O disposto na alínea m) do n.º 6 do artigo 1.º, nos artigos 6.º, 8.º, 10.º e 15.º-A, no n.º 4 do artigo 27.º e nos n.os 2 e 5 do artigo 27.º-A da Portaria n.º 280/2013, de 29 de agosto, na redação dada pela presente portaria;
 
@@ -43,3 +43,5 @@ d) O disposto nos artigos 1.º e 3.º da Portaria n.º 246/2016, de 7 de setembr
 6 - O disposto na Portaria n.º 209/2017, de 13 de julho, aplica-se ao Supremo Tribunal de Justiça, ao Supremo Tribunal Administrativo, aos tribunais da Relação e aos tribunais centrais administrativos a partir de 11 de dezembro.
 
 7 - O disposto na Portaria n.º 178/2017, de 30 de maio, na redação dada pela presente portaria, aplica-se ao Supremo Tribunal Administrativo e aos tribunais centrais administrativos a partir de 11 de dezembro de 2018.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 93/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/93-2019-121665682), em vigor a partir de 2019-03-29
