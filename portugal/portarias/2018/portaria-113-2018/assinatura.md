@@ -1,0 +1,1 @@
+O Ministro da Educação, Tiago Brandão Rodrigues, em 18 de abril de 2018. - O Ministro da Saúde, Adalberto Campos Fernandes, em 24 de abril de 2018. - O Ministro da Agricultura, Florestas e Desenvolvimento Rural, Luís Manuel Capoulas Santos, em 24 de abril de 2018.

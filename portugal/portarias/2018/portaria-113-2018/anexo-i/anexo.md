@@ -1,10 +1,8 @@
-## Anexo I
-
-Lista de produtos elegíveis no âmbito da ajuda à distribuição de fruta e produtos hortícolas e bananas
+## Anexo I — Lista de produtos elegíveis no âmbito da ajuda à distribuição de fruta e produtos hortícolas e bananas
 
 [a que se refere a alínea a) do n.º 1 do artigo 6.º]
 
-Produtos elegíveis no âmbito da ajuda à distribuição de fruta e produtos hortícolas e bananas
+Produtos elegíveis no âmbito da ajuda à distribuição de fruta e produtos hortícolas e bananas:
 
 Maçã
 
@@ -26,6 +24,14 @@ Ameixa
 
 Pêssego
 
+Anona
+
+Quivi
+
+Dióspiro
+
 Cenoura
 
-Tomate (incluindo variedade cereja ou equivalente)
+Tomate (incluindo variedade cereja ou equivalente).
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 94/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/94-2019-121665683), em vigor a partir de 2019-03-29, produz efeitos a partir de 2018-05-01

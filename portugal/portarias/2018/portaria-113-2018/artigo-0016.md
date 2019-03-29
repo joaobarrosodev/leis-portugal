@@ -22,6 +22,8 @@ h) Cumprir os normativos legais em matéria de contratação pública relativame
 
 3 - As entidades referidas na alínea b) do n.º 1 do artigo 9.º devem ainda comunicar ao IFAP, I. P., até 15 de setembro de cada ano letivo, os agrupamentos e escolas que pretendem abranger no regime escolar.
 
-4 - Até 31 de outubro de cada ano letivo, as entidades aprovadas devem confirmar ao IFAP, I. P., o número de alunos inscritos e comunicar a proposta de calendarização semanal das distribuições, para o ano letivo em questão, bem como, quando aplicável, as medidas escolares a implementar.
+4 - Até 31 de outubro de cada ano letivo, as entidades aprovadas devem confirmar junto do IFAP, I. P., os estabelecimentos de ensino abrangidos e a respetiva proposta de calendarização semanal das distribuições, para o ano letivo em questão, bem como, quando aplicável, as medidas escolares a implementar.
 
 5 - O disposto nos n.os 1 e 2 é aplicável, com as necessárias adaptações, às entidades requerentes das ajudas à monitorização, avaliação e publicidade.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 94/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/portaria/94-2019-121665683), em vigor a partir de 2019-03-29, produz efeitos a partir de 2018-05-01

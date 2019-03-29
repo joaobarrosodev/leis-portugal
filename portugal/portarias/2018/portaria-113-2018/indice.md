@@ -64,8 +64,10 @@
 
 [Artigo 25.º — Entrada em vigor e produção de efeitos](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo S
 
-[Anexo I](anexo-i/anexo.md)
+[Anexo I — Lista de produtos elegíveis no âmbito da ajuda à distribuição de fruta e produtos hortícolas e bananas](anexo-i/anexo.md)
 
 [Anexo II — Entidades requerentes da ajuda à distribuição](anexo-ii/anexo.md)
