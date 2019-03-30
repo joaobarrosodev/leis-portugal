@@ -41,3 +41,5 @@ b) Ordenar a cessação de atividades, a imobilização de equipamentos ou o enc
 c) Solicitar a colaboração das autoridades policiais para impor o cumprimento das normas e determinações que por razões de segurança devam ter execução imediata, no âmbito de atos de gestão pública;
 
 d) Aplicar as demais sanções previstas na lei.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 43/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), em vigor a partir de 2019-03-30

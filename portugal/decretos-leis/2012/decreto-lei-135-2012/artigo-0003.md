@@ -68,4 +68,6 @@ ae) Assegurar a gestão do Centro Nacional de Reprodução do Lince Ibérico, do
 
 3 - O Fundo Florestal Permanente e o Conselho Florestal Nacional funcionam junto do ICNF, I. P., regendo-se por legislação própria.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 43/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), em vigor a partir de 2019-03-30
+
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01

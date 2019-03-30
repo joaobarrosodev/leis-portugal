@@ -25,3 +25,5 @@ i) Quaisquer outras receitas que por lei, contrato ou outro título lhe sejam at
 3 - Os saldos das receitas referidas no número anterior, verificados no final de cada ano, transitam para o ano seguinte, nos termos previstos no decreto-lei de execução orçamental anual.
 
 4 - As quantias cobradas pelo ICNF, I. P., são fixadas e periodicamente atualizadas por despacho dos membros do Governo responsáveis pelas áreas das finanças, das florestas e da conservação da natureza, tendo em atenção os meios humanos e materiais mobilizados em cada caso, podendo ainda ser tidos em conta os custos indiretos de funcionamento.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto-Lei n.º 43/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2019-121712773), em vigor a partir de 2019-03-30
