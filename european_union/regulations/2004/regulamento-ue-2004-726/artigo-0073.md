@@ -1,6 +1,6 @@
 ###### Artigo 73.º
 
-O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^24^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#E0024)) é aplicável aos documentos detidos pela Agência.
+O Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^9^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0009)) é aplicável aos documentos detidos pela Agência.
 
 A Agência criará um registo em conformidade com o disposto no n.º 4 do artigo 2.º do Regulamento (CE) n.º 1049/2001 visando a disponibilização de todos os documentos acessíveis ao público por força do presente regulamento.
 

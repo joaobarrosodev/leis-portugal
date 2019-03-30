@@ -46,7 +46,9 @@
 
 [Artigo 14.º](artigo-0014.md)
 
-[Artigo 14.ºA](artigo-0014-a.md)
+[Artigo 14.º-A](artigo-0014-a.md)
+
+[Artigo 14.ºA](artigo-0014-a-2.md)
 
 [Artigo 14.º-B](artigo-0014-b.md)
 
@@ -58,6 +60,10 @@
 
 [Artigo 16.º](artigo-0016.md)
 
+[Artigo 16.º-A](artigo-0016-a.md)
+
+[Artigo 16.º-B](artigo-0016-b.md)
+
 [Artigo 17.º](artigo-0017.md)
 
 [Artigo 18.º](artigo-0018.md)
@@ -65,6 +71,8 @@
 [Artigo 19.º](artigo-0019.md)
 
 [Artigo 20.º](artigo-0020.md)
+
+[Artigo 20.º-A](artigo-0020-a.md)
 
 ## Capítulo 3
 
@@ -220,6 +228,8 @@
 
 [Artigo 71.º](artigo-0071.md)
 
+[Artigo 71.º-A](artigo-0071-a.md)
+
 [Artigo 72.º](artigo-0072.md)
 
 [Artigo 73.º](artigo-0073.md)
@@ -252,19 +262,19 @@
 
 [Artigo 84.º](artigo-0084.md)
 
+[Artigo 84.º-A](artigo-0084-a.md)
+
 [Artigo 85.º](artigo-0085.md)
 
 [Artigo 86.º](artigo-0086.md)
+
+[Artigo 86.º-A](artigo-0086-a.md)
 
 [Artigo 87.º](artigo-0087.md)
 
 [Artigo 87.ºA](artigo-0087-a.md)
 
-[Artigo 87.ºB](artigo-0087-b.md)
-
-[Artigo 87.ºC](artigo-0087-c.md)
-
-[Artigo 87.ºD](artigo-0087-d.md)
+[Artigo 87.º-B](artigo-0087-b.md)
 
 [Artigo 88.º](artigo-0088.md)
 
@@ -272,60 +282,36 @@
 
 [Artigo 90.º](artigo-0090.md)
 
-## ANEXO
+## ANEXO I
 
-[MEDICAMENTOS A AUTORIZAR PELA COMUNIDADE](anexo/medicamentos-a-autorizar-pela-comunidade.md)
+[MEDICAMENTOS A AUTORIZAR PELA ►M8 UNIÃO◄](anexo-i/medicamentos-a-autorizar-pela-m8-uniao.md)
+
+## ANEXO II
+
+[LISTA DAS OBRIGAÇÕES REFERIDAS NO ARTIGO 84.º-A](anexo-ii/lista-das-obrigacoes-referidas-no-artigo-84-o-a.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0001)) JO C 75 E de 26.3.2002, p. 189, e JO C … (ainda não publicado).
+> ([^1^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 117 de 8.5.1990, p. 15. Directiva revogada pela Directiva 2001/18/CE, embora continue a produzir alguns efeitos jurídicos.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0002)) JO C 61 de 14.3.2003, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo [**►M8**](http://publications.europa.eu/resource/celex/32019R0005) da União**◄** para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (JO L 224 de 18.8.1990, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1029/2003 da Comissão (JO L 149 de 17.6.2003, p. 15).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Outubro de 2002 (JO C 300 E de 11.12.2003, p. 308), posição comum do Conselho de 29 de Setembro de 2003 (JO C 297 E de 9.12.2003, p. 1), posição do Parlamento Europeu de 17 de Dezembro de 2003 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 11 de Março de 2004.
+> ([^3^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 125 de 23.5.1996, p. 10. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0004)) JO L 214 de 24.8.1993, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1647/2003 (JO L 245 de 29.9.2003, p. 19).
+> ([^4^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 152 de 16.6.2009, p. 11.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0005)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pela Directiva 2004/27/CE (ver p. 34 do presente Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 378 de 27.12.2006, p. 1
 
-> ([^6^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0006)) JO L 311 de 28.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/28/CE (ver p. 58 do presente Jornal Oficial).
+> ([^6^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014, (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE e que revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0007)) JO L 15 de 17.1.1987, p. 38. Directiva revogada pela Directiva 93/41/CEE (JO L 214 de 24.8.1993, p. 40).
+> ([^7^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento Delegado (UE) n.º 1271/2013 da Comissão, de 30 de setembro de 2013, que institui o regulamento financeiro quadro dos organismos referidos no artigo 208.º do Regulamento (UE, Euratom) n.º 966/2012 do Parlamento Europeu e do Conselho (JO L 328 de 7.12.2013, p. 42).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0008)) Directiva 96/22/CE do Conselho, de 29 de Abril de 1996, relativa à proibição de utilização de certas substâncias com efeitos hormonais ou tireostáticos e de substâncias β-agonistas em produção animal (JO L 125 de 23.5.1996, p. 3).
+> ([^8^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 136 de 31.5.1999, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0009)) JO L 121 de 1.5.2001, p. 34.
+> ([^9^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0010)) JO C 172 de 18.6.1999, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0011)) JO L 18 de 22.1.2000, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0012)) JO C 218 de 31.7.2000, p. 10.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0013)) JO L 106 de 17.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1830/2003 do Parlamento Europeu e do Conselho (JO L 268 de 18.10.2003, p. 24).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0014)) JO L 184 de 17.7.1999, p. 23 (Rectificação no JO L 269 de 19.10.1999, p. 45).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0015)) JO L 245 de 29.9.2003, p. 19.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0016)) JO L 117 de 8.5.1990, p. 15. Directiva revogada pela Directiva 2001/18/CE, embora continue a produzir alguns efeitos jurídicos.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0017)) Regulamento (CEE) n.º 2377/90 do Conselho, de 26 de Junho de 1990, que prevê um processo comunitário para o estabelecimento de limites máximos de resíduos de medicamentos veterinários nos alimentos de origem animal (JO L 224 de 18.8.1990, p. 1). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1029/2003 da Comissão (JO L 149 de 17.6.2003, p. 15).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0018)) JO L 125 de 23.5.1996, p. 10. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003 (JO L 122 de 16.5.2003, p. 1).
-
-> ([^19^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0019)) JO L 152 de 16.6.2009, p. 11.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0020)) JO L 378 de 27.12.2006, p. 1
-
-> ([^21^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0021)) Regulamento (CE, Euratom) n.º 1065/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias (JO L 248 de 16.9.2002, p. 1).
-
-> ([^22^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0022)) JO L 357 de 31.12.2002, p. 72.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0023)) JO L 136 de 31.5.1999, p. 1.
-
-> ([^24^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0024)) JO L 145 de 31.5.2001, p. 43.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0025)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de Janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
-
-> ([^26^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#src.E0026)) JO L 324 de 10.12.2007, p. 121.
+> ([^12^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 324 de 10.12.2007, p. 121.

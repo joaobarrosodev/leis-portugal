@@ -8,7 +8,7 @@ b) O resumo das características do medicamento proposto pelo requerente deve se
 
 c) A rotulagem ou o folheto informativo do medicamento não satisfazem o disposto no Título V da Directiva 2001/83/CE;
 
-d) A autorização deve ser concedida sujeita às condições previstas nos n.^os^ 7 e 8 do artigo 14.º
+d) A autorização deve ser concedida sujeita às condições previstas no artigo 14.º, n.º 8, e no artigo 14.º-A.
 
 2. No prazo de 15 dias a contar da recepção do parecer referido no n.º 1, o requerente pode comunicar à Agência, por escrito, a sua intenção de requerer a revisão do parecer. Nesse caso, deve apresentar à Agência a fundamentação pormenorizada do requerimento de revisão no prazo de 60 dias a contar da data de recepção do parecer.
 

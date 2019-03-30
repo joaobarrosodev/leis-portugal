@@ -1,6 +1,6 @@
 ###### Artigo 14.º
 
-1. Sem prejuízo dos n.^os^ 4, 5 e 7, a autorização de introdução no mercado é válida por cinco anos.
+1. Sem prejuízo dos n.^os^ 4 e 5 do presente artigo e do artigo 14.º-A, a autorização de introdução no mercado é válida por cinco anos.
 
 2. A autorização de introdução no mercado pode ser renovada ao fim de cinco anos com base numa reavaliação pela Agência da relação risco-benefício.
 
@@ -8,17 +8,11 @@ Para o efeito, o titular da autorização de introdução no mercado fornece à 
 
 3. Uma vez renovada, a autorização de introdução no mercado é válida por um período ilimitado, a menos que a Comissão, por motivos justificados relacionados com a farmacovigilância, nomeadamente a exposição de um número insuficiente de doentes ao medicamento em causa, decida prever uma renovação suplementar de cinco anos, de acordo com o n.º 2.
 
-4. Caducará a autorização que, nos três anos a seguir à sua concessão, não seja seguida da comercialização efectiva do medicamento para uso humano no mercado da Comunidade.
+4. Caducará a autorização que, nos três anos a seguir à sua concessão, não seja seguida da comercialização efectiva do medicamento para uso humano no mercado da [**►M8**](http://publications.europa.eu/resource/celex/32019R0005) União**◄**.
 
 5. Quando um medicamento autorizado, anteriormente introduzido no mercado, deixar de se encontrar efectivamente no mercado durante três anos consecutivos, a autorização concedida para esse medicamento caduca.
 
 6. Em circunstâncias excepcionais e por razões de saúde pública, a Comissão pode conceder derrogações dos n.^os^ 4 e 5. Essas derrogações devem ser devidamente fundamentadas.
-
-7. Após consulta ao requerente, pode ser concedida uma autorização sujeita a certas obrigações específicas, que a Agência reavalia anualmente. A lista destas obrigações deve ser posta à disposição do público.
-
-Em derrogação do n.º 1, a autorização é válida pelo período de um ano, renovável.
-
-A Comissão aprova o regulamento que fixa as disposições relativas à concessão dessa autorização. Essa medida, que tem por objecto alterar elementos não essenciais do presente regulamento, completando-o, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 87.º.
 
 8. Em circunstâncias excepcionais e após consulta ao requerente, pode ser concedida uma autorização de introdução no mercado sob determinadas condições, designadamente relativas à segurança do medicamento, à comunicação às autoridades competentes de todos os incidentes associados à sua utilização e às medidas a tomar. A autorização de introdução no mercado só pode ser concedida se o requerente puder demonstrar que é incapaz de fornecer dados completos sobre a eficácia e a segurança do medicamento em condições normais de utilização, por razões objectivas e comprováveis, e deve assentar num dos motivos referidos no anexo I da Directiva 2001/83/CE. A manutenção da autorização de introdução no mercado fica subordinada à reavaliação anual dessas condições.
 

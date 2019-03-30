@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-07-02 | REGULAMENTO (UE) N. o 1235/2010 |
 | 2012-12-04 | REGULAMENTO (UE) N. o 1027/2012 |
 | 2013-06-05 | leis-portugal (ato por identificar) |
+| 2019-03-30 | REGULAMENTO (UE) 2018/1718 e mais 1 ato |

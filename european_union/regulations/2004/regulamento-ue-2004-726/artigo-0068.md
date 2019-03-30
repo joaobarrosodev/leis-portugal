@@ -1,23 +1,25 @@
 ###### Artigo 68.º
 
-1. O director executivo executa o orçamento da Agência.
+1. O diretor executivo executa o orçamento da Agência em conformidade com o Regulamento (UE) 2018/1046 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0006)) (o “Regulamento Financeiro”).
 
-2. Até ao dia 1 de Março ao exercício encerrado, o contabilista da Agência comunica ao contabilista da Comissão as contas provisórias acompanhadas do relatório sobre a gestão orçamental e financeira do exercício. O contabilista da Comissão consolida as contas provisórias das instituições e dos organismos descentralizados, nos termos do disposto no artigo 128.º do Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^21^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#E0021)).
+2. Até 1 de março do exercício n+1, o contabilista da Agência envia as contas provisórias do exercício n ao contabilista da Comissão e ao Tribunal de Contas.
 
-3. Até ao dia 31 de Março seguinte ao exercício encerrado, o contabilista da Comissão transmite ao Tribunal de Contas as contas provisórias da Agência, acompanhadas do relatório sobre a gestão orçamental e financeira do exercício. O relatório sobre a gestão orçamental e financeira do exercício é igualmente transmitido ao Parlamento Europeu e ao Conselho.
+3. Até 31 de março do exercício n+1, o diretor executivo envia ao Parlamento Europeu, ao Conselho, à Comissão e ao Tribunal de Contas o relatório de gestão orçamental e financeira do exercício n.
 
-4. Após recepção das observações formuladas pelo Tribunal de Contas relativamente às contas provisórias da Agência, nos termos do disposto no artigo 129.º do Regulamento Financeiro geral, o director executivo elabora as contas definitivas da Agência sob sua própria responsabilidade, e transmite-as, para parecer, ao Conselho de Administração.
+4. Até 31 de março do exercício n+1, o contabilista da Comissão envia ao Tribunal de Contas as contas provisórias do exercício n da Agência, consolidadas com as contas provisórias da Comissão.
 
-5. O Conselho de Administração da Agência emite parecer sobre as contas definitivas da Agência.
+Após receção das observações formuladas pelo Tribunal de Contas relativamente às contas provisórias da Agência nos termos do disposto no artigo 246.º do Regulamento Financeiro, o contabilista da Agência elabora as contas definitivas da Agência e o diretor executivo transmite-as, para parecer, ao Conselho de Administração.
 
-6. O director executivo da Agência transmite ao Parlamento Europeu, ao Conselho, à Comissão e ao Tribunal de Contas as contas definitivas acompanhadas do parecer do Conselho de Administração, até ao dia 1 de Julho seguinte ao exercício encerrado.
+5. O Conselho de Administração emite parecer sobre as contas definitivas da Agência para o exercício n.
 
-7. As contas definitivas são publicadas.
+6. Até 1 de julho do exercício n+1, o contabilista da Agência envia ao Parlamento Europeu, ao Conselho, ao Tribunal de Contas e ao contabilista da Comissão as contas definitivas acompanhadas do parecer do Conselho de Administração.
 
-8. O director executivo da Agência envia ao Tribunal de Contas uma resposta às observações deste último, até 30 de Setembro. Envia também essa resposta ao Conselho de Administração.
+7. As contas definitivas do exercício n são publicadas no *Jornal Oficial da União Europeia* até 15 de novembro do exercício n+1.
 
-9. O director executivo apresenta ao Parlamento Europeu, a pedido deste, qualquer informação necessária ao bom desenrolar do processo de quitação relativamente ao exercício em causa, como previsto no n.º 3 do artigo 146.º do Regulamento Financeiro geral.
+8. O diretor executivo envia ao Tribunal de Contas uma resposta às suas observações até 30 de setembro do exercício n+1. O diretor executivo envia igualmente essa resposta ao Conselho de Administração.
 
-10. Antes de 30 de Abril do ano N + 2, o Parlamento Europeu, sob recomendação do Conselho deliberando por maioria qualificada, dá quitação ao director executivo da execução do orçamento do exercício N.
+9. O diretor executivo apresenta ao Parlamento Europeu, a pedido deste, qualquer informação necessária ao bom desenrolar do processo de quitação relativamente ao exercício em causa, nos termos do artigo 261.º, n.º 3, do Regulamento Financeiro.
 
-11. Após consulta à Comissão, o Conselho de Administração aprova a regulamentação financeira aplicável à Agência. Esta regulamentação só pode divergir do Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 19 de Novembro de 2002, que institui o Regulamento-Quadro dos organismos referidos no artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^22^](http://publications.europa.eu/resource/cellar/55f8a22a-3c04-44a1-82de-a37e1366c009.0018.03/DOC_1#E0022)), se as exigências específicas do funcionamento da Agência o impuserem e desde que a Comissão dê previamente o seu acordo.
+10. Sob recomendação do Conselho, antes de 15 de maio do exercício n+2, o Parlamento Europeu dá quitação ao diretor executivo pela execução do orçamento do exercício n.
+
+11. Após consulta à Comissão, o Conselho de Administração aprova a regulamentação financeira aplicável à Agência. Esta regulamentação só pode divergir do Regulamento Delegado (UE) n.º 1271/2013 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/4157b026-5239-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0007)) se as exigências específicas do funcionamento da agência o impuserem e desde que a Comissão dê previamente o seu acordo.

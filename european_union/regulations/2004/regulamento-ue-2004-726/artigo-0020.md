@@ -1,6 +1,6 @@
 ###### Artigo 20.º
 
-1. Quando as autoridades responsáveis pela fiscalização ou as autoridades competentes de qualquer outro Estado-Membro considerarem que o fabricante ou o importador estabelecido no território da Comunidade deixou de cumprir as obrigações que lhe incumbem nos termos do Título IV da Directiva 2001/83/CE, informam imediatamente o Comité dos Medicamentos para Uso Humano e a Comissão, apresentando uma fundamentação pormenorizada e indicando as medidas que propõem.
+1. Quando as autoridades responsáveis pela fiscalização ou as autoridades competentes de qualquer outro Estado-Membro considerarem que o fabricante ou o importador estabelecido no território da [**►M8**](http://publications.europa.eu/resource/celex/32019R0005) União**◄** deixou de cumprir as obrigações que lhe incumbem nos termos do Título IV da Directiva 2001/83/CE, informam imediatamente o Comité dos Medicamentos para Uso Humano e a Comissão, apresentando uma fundamentação pormenorizada e indicando as medidas que propõem.
 
 O mesmo se aplica quando um Estado-Membro ou a Comissão considerarem que deve ser aplicada ao medicamento em questão uma das medidas previstas nos Títulos IX e XI da Directiva 2001/83/CE ou quando o referido Comité tiver emitido parecer nesse sentido, em conformidade com o artigo 5.º do presente regulamento.
 

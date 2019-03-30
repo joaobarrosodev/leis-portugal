@@ -11,5 +11,3 @@ Nomeadamente, o titular da autorização de introdução no mercado deve comunic
 3a. A fim de poder avaliar continuamente a relação risco-benefício, a Agência pode pedir em qualquer altura ao titular da autorização de introdução no mercado para enviar dados que demonstrem que essa relação se mantém favorável. O titular da autorização de introdução no mercado deve responder cabal e prontamente a esses pedidos.
 
 A Agência pode pedir em qualquer altura ao titular da autorização de introdução no mercado que apresente uma cópia do dossiê principal do sistema de farmacovigilância. O titular da autorização de introdução no mercado deve apresentar a referida cópia no prazo máximo de sete dias a contar da receção do pedido.
-
-4. A Comissão, após consulta à Agência, aprova as disposições adequadas para a análise das alterações introduzidas nas autorizações de introdução no mercado, sob a forma de regulamento. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 87.º.

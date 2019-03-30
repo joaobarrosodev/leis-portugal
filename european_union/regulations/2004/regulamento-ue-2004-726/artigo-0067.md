@@ -4,9 +4,23 @@
 
 2. O orçamento da Agência deve respeitar o equilíbrio entre receitas e despesas.
 
-3. As receitas da Agência são constituídas pela contribuição da União e pelas taxas pagas pelas empresas pela obtenção e manutenção de autorizações de introdução no mercado da União e por outros serviços prestados pela Agência, ou pelo Grupo de Coordenação para efeitos da execução das tarefas que lhe incumbem por força dos artigos 107.º-C, 107.º-E, 107.º-G, 107.º-K e 107.º-Q da Directiva 2001/83/CE.
+3. As receitas da agência são constituídas:
 
-Se necessário, o Parlamento Europeu e o Conselho ( a seguir denominados «autoridade orçamental») procedem ao reexame do nível das contribuições comunitárias, com base numa avaliação das necessidades e tendo em conta o montante das taxas.
+a) Pela contribuição da União;
+
+b) Pela contribuição dos países terceiros que participam no trabalho da Agência, com os quais a União tenha celebrado acordos internacionais para o efeito;
+
+c) Pelas taxas pagas pelas empresas:
+
+i) Pela obtenção e manutenção de autorizações de introdução no mercado da União de medicamentos para uso humano e medicamentos veterinários e por outros serviços prestados pela Agência, tal como previsto no presente regulamento e no Regulamento (UE) 2019/6, e
+
+ii) Por serviços prestados pelo Grupo de Coordenação para efeitos da execução das tarefas que lhe incumbem por força dos artigos 107.º-C, 107.º-E, 107.º-G, 107.º-K e 107.º-Q da Diretiva 2001/83/CE;
+
+d) Pelos emolumentos cobrados por quaisquer outros serviços prestados pela Agência;
+
+e) Por financiamento da União sob a forma de subvenções à participação em projetos de investigação e assistência, em conformidade com as regras financeiras da Agência referidas no artigo 68.º, n.º 11, e as disposições dos instrumentos de apoio às políticas da União.
+
+Se necessário, o Parlamento Europeu e o Conselho (“autoridade orçamental”) procedem ao reexame do nível da contribuição da União, a que se refere o primeiro parágrafo, alínea a), com base numa avaliação das necessidades e tendo em conta o montante das taxas referidas no primeiro parágrafo, alínea c).
 
 4. As actividades ligadas à farmacovigilância, ao funcionamento das redes de comunicação e à fiscalização do mercado realizam-se sob o controlo permanente do conselho de administração, a fim de garantir a independência da Agência. Tal não obsta a que a Agência cobre taxas aos titulares de autorizações de introdução no mercado pela realização destas actividades pela Agência, desde que a sua independência seja rigorosamente salvaguardada.
 
