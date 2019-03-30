@@ -1,12 +1,16 @@
 ###### Artigo 3.º — Requisitos da entidade empregadora
 
-1 - Pode candidatar-se à medida o empresário em nome individual ou a pessoa coletiva de natureza jurídica privada, com ou sem fins lucrativos, que preencha os requisitos previstos na presente portaria.
+1 - Pode candidatar-se à medida a pessoa singular ou coletiva de natureza jurídica privada, com ou sem fins lucrativos, que preencha os requisitos previstos na presente portaria.
 
 2 - Pode ainda candidatar-se à medida a entidade que iniciou:
 
 a) Processo especial de revitalização previsto no Código da Insolvência e da Recuperação de Empresas (CIRE), aprovado pelo Decreto-Lei n.º 53/2004, de 18 de março, na sua atual redação, devendo entregar ao IEFP, I. P., prova bastante da decisão a que se refere a alínea a) do n.º 3 do artigo 17.º-C do CIRE;
 
-b) Processo no Sistema de Recuperação de Empresas por Via Extrajudicial, criado pelo Decreto-Lei n.º 178/2012, de 3 de agosto, alterado pelo Decreto-Lei n.º 26/2015, de 6 de fevereiro, devendo entregar ao IEFP, I. P., prova bastante do despacho a que se refere a alínea c) do n.º 1 do artigo 6.º do referido diploma.
+b) Regime Extrajudicial de Recuperação de Empresas (RERE), aprovado pela Lei n.º 8/2018, de 2 de março, ou processo no Sistema de Recuperação de Empresas por Via Extrajudicial, criado pelo Decreto-Lei n.º 178/2012, de 3 de agosto, alterado pelo Decreto-Lei n.º 26/2015, de 6 de fevereiro, em curso antes da entrada em vigor do RERE, devendo entregar ao IEFP, I. P., respetivamente:
+
+i) Certidão do registo comercial comprovativa de depósito do protocolo de negociação na Conservatória do Registo Comercial, previsto no n.º 1 do artigo 6.º do RERE; ou
+
+ii) Prova bastante do despacho a que se refere a alínea c) do n.º 1 do artigo 6.º do Decreto-Lei n.º 178/2012, de 3 de agosto, alterado pelo Decreto-Lei n.º 26/2015, de 6 de fevereiro.
 
 3 - A entidade empregadora deve reunir os seguintes requisitos:
 
@@ -27,3 +31,5 @@ g) Não ter pagamentos de salários em atraso, com exceção das situações pre
 h) Não ter sido condenada em processo-crime ou contraordenacional por violação de legislação de trabalho, nomeadamente sobre discriminação no trabalho e no acesso ao emprego, nos últimos três anos, salvo se da sanção aplicada no âmbito desse processo resultar prazo superior, caso em que se aplica este último.
 
 4 - A observância dos requisitos previstos no número anterior é exigida no momento do registo da oferta de emprego e durante o período de duração das obrigações decorrentes da concessão do apoio financeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 95/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/95-2019-121735775), em vigor a partir de 2019-03-30

@@ -26,17 +26,21 @@ viii) Ex-recluso e aquele que cumpra ou tenha cumprido penas ou medidas judiciai
 
 ix) Toxicodependente em processo de recuperação.
 
+x) Pessoa que não tenha registos na segurança social como trabalhador por conta de outrem nem como trabalhador independente nos últimos 12 meses consecutivos que precedem a data do registo da oferta de emprego.
+
 c) Se encontre inscrito há pelo menos dois meses consecutivos, quando se trate de pessoa:
 
 i) Com idade igual ou inferior a 29 anos;
 
 ii) Com idade igual ou superior a 45 anos;
 
-iii) Que não tenha registos na segurança social como trabalhador por conta de outrem nem como trabalhador independente nos últimos 12 meses consecutivos que precedem a data do registo da oferta de emprego.
+iii) (Revogado.)
 
-d) Pertença a outro público específico a definir por despacho do membro do Governo responsável pela área do emprego, em função das prioridades da política pública;
+d) Pertença a outro público específico a definir em regulamentação própria ou por despacho do membro do Governo responsável pela área do emprego, em função das prioridades da política pública;
 
 e) Quando, independentemente do tempo de inscrição, tenha concluído há menos de 12 meses estágio financiado pelo IEFP, I. P., no âmbito de projetos reconhecidos como de interesse estratégico, incluindo os projetos apresentados conjuntamente por entidades promotoras e centros de interface tecnológico.
+
+f) Pessoa que tenha prestado serviço efetivo em Regime de Contrato, Regime de Contrato Especial ou Regime de Voluntariado nas Forças Armadas e que se encontre nas condições previstas no n.º 2 do artigo 22.º do Decreto-Lei n.º 76/2018, de 11 de outubro.
 
 3 - Sem prejuízo do disposto nos números anteriores, é equiparada a desempregado a pessoa inscrita no IEFP, I. P., na qualidade de trabalhador com contrato de trabalho suspenso com fundamento no não pagamento pontual da retribuição.
 
@@ -50,8 +54,10 @@ b) Os contratos de trabalho celebrados a termo certo de duração igual ou super
 
 6 - Não são elegíveis os contratos de trabalho celebrados:
 
-a) Entre entidade empregadora ou entidade pertencente ao mesmo grupo empresarial e desempregado que a esta esteve vinculado por contrato de trabalho imediatamente antes de ser colocado na situação de desemprego, exceto quando a situação de desemprego tenha ocorrido há mais de 24 meses;
+a) Entre entidade empregadora ou entidade pertencente ao mesmo grupo empresarial e desempregado que a esta esteve vinculado por contrato de trabalho imediatamente antes de ser colocado na situação de desemprego, exceto quando a situação de desemprego tenha ocorrido há mais de 24 meses ou quando o contrato de trabalho tenha sido celebrado ao abrigo do regime para jovens em férias escolares, previsto no Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social;
 
 b) Com desempregado que tenha frequentado um estágio financiado pelo IEFP, I. P., na mesma entidade ou entidade pertencente ao mesmo grupo empresarial nos 24 meses anteriores, salvo o disposto na alínea e) do n.º 2.
 
 > Nota: [Artigo 2.º, Portaria n.º 95/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/95-2019-121735775) As alterações produzidas pela Portaria n.º 95/2019, aplicam-se também aos projetos em execução.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 95/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/95-2019-121735775), em vigor a partir de 2019-03-30

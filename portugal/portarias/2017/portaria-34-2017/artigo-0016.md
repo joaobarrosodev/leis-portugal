@@ -6,4 +6,6 @@ a) Medidas que prevejam a dispensa parcial ou isenção total do pagamento de co
 
 b) Outros apoios diretos ao emprego aplicáveis ao mesmo posto de trabalho.
 
-2 - O previsto no número anterior pode ser excecionado por despacho do membro do Governo responsável pela área do emprego.
+2 - O previsto no número anterior pode ser excecionado por despacho do membro do Governo responsável pela área do emprego, ou quando previsto em regulamentação própria.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 95/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/95-2019-121735775), em vigor a partir de 2019-03-30

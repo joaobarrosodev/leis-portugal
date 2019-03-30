@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Procedimento de candidatura
 
-1 - A candidatura é efetuada no portal do IEFP, I. P., www.netemprego.gov.pt, através da sinalização de oferta de emprego que reúna os requisitos para concessão do apoio financeiro e na qual conste manifestação expressa de submeter uma candidatura.
+1 - A candidatura é efetuada no portal eletrónico do IEFP, I. P., através da sinalização de oferta de emprego que reúna os requisitos para concessão do apoio financeiro e na qual conste manifestação expressa de submeter uma candidatura.
 
 2 - Para efeitos do disposto no número anterior, apenas pode ser sinalizada a oferta de emprego registada após o encerramento do anterior período de candidatura, nos termos previstos no n.º 1 do artigo 12.º
 
@@ -12,7 +12,7 @@
 
 6 - A entidade empregadora que celebre contrato de trabalho em data anterior à decisão de concessão do apoio financeiro, nos termos do disposto no n.º 2 do artigo 4.º, assume os efeitos decorrentes do eventual indeferimento da mesma.
 
-7 - O IEFP, I. P., decide a candidatura no prazo máximo de 30 dias úteis, contados a partir da data de encerramento do período de candidatura, após verificação dos requisitos de concessão do apoio e aplicação da matriz referida no n.º 3 do artigo 5.º e dentro da dotação orçamental existente.
+7 - O IEFP, I. P., decide a candidatura no prazo máximo de 20 dias úteis, contados a partir da data da sua apresentação, após verificação dos requisitos de concessão do apoio e aplicação da matriz referida no n.º 3 do artigo 5.º e dentro da dotação orçamental existente.
 
 8 - Após a notificação da decisão de concessão do apoio financeiro, a entidade empregadora deve apresentar ao IEFP, I. P.:
 
@@ -29,3 +29,5 @@ c) Cópia dos restantes contratos apoiados, no prazo de 30 dias úteis.
 11 - Para efeitos do disposto no n.º 1, cada oferta de emprego é sinalizada apenas para uma candidatura, mediante manifestação expressa da entidade empregadora.
 
 12 - As candidaturas que reúnam os requisitos previstos na presente portaria e que não tenham sido aprovadas num dado período de candidatura podem ser aceites em períodos de candidatura subsequentes, em termos a definir por deliberação do conselho diretivo do IEFP, I. P.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 95/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/portaria/95-2019-121735775), em vigor a partir de 2019-03-30
