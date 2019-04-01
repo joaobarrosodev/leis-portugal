@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-07-12 | Decreto-Lei n.º 92/96 |
 | 1998-09-22 | Decreto-Lei n.º 286/98 |
+| 2019-04-01 | Decreto-Lei n.º 35/2019 |
