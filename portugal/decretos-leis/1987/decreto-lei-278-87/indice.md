@@ -54,9 +54,13 @@
 
 ### Capítulo V — Da fiscalização e da responsabilidade contra-ordenacional
 
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
 
 #### Secção I — Princípios gerais
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 [Artigo 16.º — Legislação subsidiária](artigo-0016.md)
 
@@ -94,6 +98,8 @@
 
 #### Secção II — Das contra-ordenações em especial
 
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
+
 [Artigo 24.º — Pesca exercida por embarcações estrangeiras](artigo-0024.md)
 
 [Artigo 25.º — Registo da actividade da pesca](artigo-0025.md)
@@ -105,6 +111,8 @@
 [Artigo 26.º-B — Denúncia](artigo-0026-b.md)
 
 #### Secção III — Do processo
+
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
 
 [Artigo 27.º — Entidades competentes para a investigação e instrução](artigo-0027.md)
 

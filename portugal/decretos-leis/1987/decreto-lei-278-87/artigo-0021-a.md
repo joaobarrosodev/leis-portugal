@@ -110,6 +110,8 @@ n) (Revogada).
 
 7 - Se o mesmo facto constituir simultaneamente crime e contra-ordenação, será o agente punido a título de crime, sem prejuízo das sanções acessórias previstas para a contra-ordenação.
 
+> Revogado pelo/a Artigo 42.º do/a [Decreto-Lei n.º 35/2019 - Diário da República n.º 49/2019, Série I de 2019-03-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2019-120696372), em vigor a partir de 2019-04-01
+
 > Alterado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 383/98 - Diário da República n.º 275/1998, Série I-A de 1998-11-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/383-1998-217326), em vigor a partir de 1998-12-02
