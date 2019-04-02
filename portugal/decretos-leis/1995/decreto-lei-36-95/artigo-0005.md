@@ -9,3 +9,5 @@
 4 - As informações referidas nos artigos 2.º, 3.º e 4.º incluirão a indicação das autoridades encarregadas de aplicar as medidas referidas nesses artigos.
 
 5 - Sobre a informação a prestar nos termos do artigo 2.º e do n.º 1 do artigo 4.º deverá ser ouvida a Comissão Nacional de Protecção contra Radiações.
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
