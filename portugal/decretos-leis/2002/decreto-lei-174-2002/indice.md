@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
+
 [Artigo 1.º — Âmbito e objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Princípios gerais de intervenção](artigo-0003.md)
 
 ### Capítulo II — Preparação da intervenção
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
 [Artigo 4.º — Autoridade técnica de intervenção](artigo-0004.md)
 
@@ -34,6 +38,8 @@
 
 ### Capítulo III — Execução das intervenções
 
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
+
 [Artigo 13.º — Notificação e avaliação](artigo-0013.md)
 
 [Artigo 14.º — Execução geral da intervenção](artigo-0014.md)
@@ -43,6 +49,8 @@
 [Artigo 16.º — Níveis de exposição profissional de emergência](artigo-0016.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
 

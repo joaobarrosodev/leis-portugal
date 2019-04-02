@@ -15,3 +15,5 @@ e) A exposição dos indivíduos que realizem uma intervenção está sujeita a 
 f) Nos casos de exposição prolongada na sequência de uma emergência radiológica ou do exercício de uma prática anterior ou antiga, os limites de dose, estabelecidos na respectiva legislação em vigor para os trabalhadores expostos, devem, em princípio, ser apropriados para os trabalhadores envolvidos na intervenção;
 
 g) A estimativa e a medida de doses devem ser efectuadas segundo procedimentos de boa prática, a aprovar nos planos de emergência.
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02

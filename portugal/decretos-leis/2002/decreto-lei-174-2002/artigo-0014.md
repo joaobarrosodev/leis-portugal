@@ -19,3 +19,5 @@ c) A execução das intervenções adequadas, tendo em conta as características
 d) A regulamentação do acesso ou da utilização dos terrenos ou edifícios situados na área delimitada;
 
 e) A avaliação e o registo das consequências da emergência radiológica e da eficácia da intervenção.
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02

@@ -43,3 +43,5 @@ s) Radiação ionizante - transferência de energia sob a forma de partículas o
 t) Substância radioactiva - qualquer substância que contenha um ou mais radionuclidos cuja actividade ou concentração não possa ser menosprezada do ponto de vista da protecção contra as radiações;
 
 u) Titular - pessoa singular ou colectiva juridicamente responsável pela instalação.
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02

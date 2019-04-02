@@ -20,4 +20,6 @@ d) O seu envio ao Serviço Nacional de Protecção Civil.
 
 6 - Os planos de emergência externos são aprovados nos termos da legislação específica em vigor.
 
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 84/2017 - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/lei/84-2017-108021179), em vigor a partir de 2017-08-19
