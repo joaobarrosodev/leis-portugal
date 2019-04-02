@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1979-03-20 | Lei n.º 10/79 |
 | 1980-07-14 | Decreto-Lei n.º 212/80 |
 | 1991-03-07 | Decreto-Lei n.º 97/91 |
+| 2019-04-02 | Decreto-Lei n.º 45/2019 |

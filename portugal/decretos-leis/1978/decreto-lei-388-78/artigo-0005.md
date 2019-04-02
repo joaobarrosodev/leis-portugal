@@ -6,13 +6,15 @@ a) 13% sobre o valor dos prémios dos seguros contra fogo e de transporte de mer
 
 b) 6% sobre o valor dos prémios de seguros agrícolas e pecuários.
 
-2 - As entidades seguradoras devem cobrar as percentagens previstas nas alíneas a) e b) do número anterior conjuntamente com os respectivos prémios de seguros.
+2 - (revogado);
 
-3 - No decurso do segundo mês a seguir àquele em que se efectuar a cobrança, as entidades seguradoras depositarão, sem qualquer dedução, o quantitativo mensal em conta especial da Caixa Geral de Depósitos à ordem do Instituto de Seguros de Portugal.
+3 - (revogado)
 
-4 - Nos 10 dias subsequentes ao termo do prazo previsto no número anterior, o Instituto de Seguros de Portugal transferirá para o SNB as quantias depositadas nos termos do mesmo número e enviará duplicado das guias de depósitos e relação das cobranças efectuadas.
+4 - (revogado)
 
-5 - O Instituto de Seguros de Portugal fornecerá ao SNB, até 31 de Março e 30 de Setembro de cada ano, em relação aos semestres imediatamente anteriores, findos em 31 de Dezembro e 30 de Junho, nota discriminada das importâncias cobradas relativamente a cada município.
+5 - (revogado)
+
+> Alterado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 45/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), em vigor a partir de 2019-04-02
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 97/91 - Diário da República n.º 51/1991, Série I-A de 1991-03-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-1991-468019), em vigor a partir de 1991-03-07
 
