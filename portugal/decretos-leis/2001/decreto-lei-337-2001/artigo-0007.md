@@ -1,9 +1,11 @@
-###### Artigo 7.º — Condições de aprovação da instalação de irradiação
+###### Artigo 7.º — Licença
 
-1 - A aprovação da instalação de irradiação é concedida:
+1 - A operação de instalações de irradiação constitui uma prática sujeita a licença pela autoridade nacional competente para a proteção radiológica, nos termos da legislação em vigor, devendo estas cumprir os seguintes requisitos específicos adicionais:
 
-a) Se a instalação satisfizer o Código de Prática Internacional recomendado pela Comissão Conjunta do Codex Alimentarius FAO/OMS (ref. FAO/OMS/CAC/vol. XV, ed.1), para a exploração de instalações de irradiação utilizadas para o tratamento de alimentos;
+a) Satisfazer o Código de Prática Internacional recomendado pela Comissão Conjunta do Codex Alimentarius FAO/OMS (ref. FAO/OMS/CAC/vol. xv, ed. 1), para a exploração de instalações de irradiação utilizadas para o tratamento de alimentos;
 
-b) Se dispuser de um técnico responsável pela observância de todas as condições necessárias à aplicação do processo.
+b) Dispor de um técnico responsável pela observância de todas as condições necessárias à aplicação do processo.
 
-2 - A Direcção-Geral da Saúde, após a aprovação, atribui um número de referência oficial às instalações aprovadas, podendo essa aprovação ser revogada ou alterada, caso as condições inicialmente aprovadas pelo ITN se modifiquem.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 201.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02

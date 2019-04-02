@@ -14,7 +14,7 @@
 
 [Artigo 6.º — Entidade competente para aprovar as instalações de irradiação](artigo-0006.md)
 
-[Artigo 7.º — Condições de aprovação da instalação de irradiação](artigo-0007.md)
+[Artigo 7.º — Licença](artigo-0007.md)
 
 [Artigo 8.º — Métodos de análise](artigo-0008.md)
 
@@ -33,6 +33,8 @@
 [Artigo 15.º — Proibição de comercialização](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Condições de autorização para a irradiação de alimentos](anexo-i/anexo.md)
 
