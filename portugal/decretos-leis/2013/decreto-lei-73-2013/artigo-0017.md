@@ -11,3 +11,5 @@
 5 - O comandante operacional nacional é equiparado, para efeitos remuneratórios, a cargo de direção superior de 2.º grau.
 
 6 - O 2.º comandante operacional nacional aufere, como remuneração, 95% da remuneração do comandante operacional nacional e os adjuntos de operações nacionais são equiparados, para efeitos remuneratórios, a cargo de direção intermédia de 1.º grau.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 45/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), em vigor a partir de 2019-04-02

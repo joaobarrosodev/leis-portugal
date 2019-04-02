@@ -17,3 +17,5 @@ Por último, por forma a garantir um controlo mais rigoroso das atividades da AN
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Decreto-Lei n.º 45/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967) Até à entrada em funcionamento das estruturas operacionais referidas no artigo 38.º do Decreto-Lei n.º 45/2019, de 1 de abril mantêm-se as previstas nos artigos 18.º e 20.º do Decreto-Lei n.º 73/2013, de 31 de maio, na sua redação atual, aplicando-se-lhe o regime aí previsto, com as necessárias adaptações. Até à aprovação da portaria a que se refere o artigo 21.º da Lei n.º 4/2004, de 15 de janeiro, na sua redação atual, mantém-se a estrutura nuclear estabelecida no âmbito do Decreto-Lei n.º 73/2013, de 31 de maio, na sua redação atual.

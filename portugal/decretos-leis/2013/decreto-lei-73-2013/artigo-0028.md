@@ -7,3 +7,5 @@
 3 - Os trabalhadores são remunerados pelo nível 42 da tabela remuneratória única.
 
 4 - Os trabalhadores exercem funções em regime de isenção de horário de trabalho, não lhes sendo devida qualquer remuneração adicional.
+
+> Revogado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 45/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/45-2019-121748967), em vigor a partir de 2019-04-02
