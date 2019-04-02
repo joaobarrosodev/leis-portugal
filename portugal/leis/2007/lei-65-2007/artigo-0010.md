@@ -1,55 +1,63 @@
 ###### Artigo 10.º — Competências dos serviços municipais de protecção civil
 
-1 - Compete ao SMPC assegurar o funcionamento de todos os organismos municipais de protecção civil, bem como centralizar, tratar e divulgar toda a informação recebida relativa à protecção civil municipal.
+1 - Compete ao SMPC executar as atividades de proteção civil de âmbito municipal, bem como centralizar, tratar e divulgar toda a informação recebida nesta matéria.
 
-2 - No âmbito dos seus poderes de planeamento e operações, dispõe o SMPC das seguintes competências:
+2 - Nos domínios da prevenção e avaliação de riscos e vulnerabilidades, compete ao SMPC:
 
-a) Acompanhar a elaboração e actualizar o plano municipal de emergência e os planos especiais, quando estes existam;
+a) Realizar estudos técnicos com vista à identificação e avaliação dos riscos que possam afetar o município, em função da magnitude estimada e do local previsível da sua ocorrência, promovendo a sua cartografia, de modo a prevenir, a avaliar e minimizar os efeitos das suas consequências previsíveis;
 
-b) Assegurar a funcionalidade e a eficácia da estrutura do SMPC;
+b) Propor medidas de segurança face aos riscos inventariados;
 
-c) Inventariar e actualizar permanentemente os registos dos meios e dos recursos existentes no concelho, com interesse para o SMPC;
+c) Operacionalizar e acionar sistemas de alerta e aviso de âmbito municipal;
 
-d) Realizar estudos técnicos com vista à identificação, análise e consequências dos riscos naturais, tecnológicos e sociais que possam afectar o município, em função da magnitude estimada e do local previsível da sua ocorrência, promovendo a sua cartografia, de modo a prevenir, quando possível, a sua manifestação e a avaliar e minimizar os efeitos das suas consequências previsíveis;
+d) Assegurar a pesquisa, análise, seleção e difusão da documentação com importância para a proteção civil.
 
-e) Manter informação actualizada sobre acidentes graves e catástrofes ocorridas no município, bem como sobre elementos relativos às condições de ocorrência, às medidas adoptadas para fazer face às respectivas consequências e às conclusões sobre o êxito ou insucesso das acções empreendidas em cada caso;
+e) [Revogada.]
 
-f) Planear o apoio logístico a prestar às vítimas e às forças de socorro em situação de emergência;
+f) [Revogada.]
 
-g) Levantar, organizar e gerir os centros de alojamento a accionar em situação de emergência;
+g) [Revogada.]
 
-h) Elaborar planos prévios de intervenção e preparar e propor a execução de exercícios e simulacros que contribuam para uma actuação eficaz de todas as entidades intervenientes nas acções de protecção civil;
+h) [Revogada.]
 
-i) Estudar as questões de que vier a ser incumbido, propondo as soluções que considere mais adequadas.
+i) [Revogada.]
 
-3 - Nos domínios da prevenção e segurança, o SMPC é competente para:
+3 - Nos domínios do planeamento e apoio às operações, compete ao SMPC:
 
-a) Propor medidas de segurança face aos riscos inventariados;
+a) Elaborar planos prévios de intervenção de âmbito municipal;
 
-b) Colaborar na elaboração e execução de treinos e simulacros;
+b) Preparar e executar exercícios e simulacros que contribuam para uma atuação eficaz de todas as entidades intervenientes nas ações de proteção civil;
 
-c) Elaborar projectos de regulamentação de prevenção e segurança;
+c) Manter informação atualizada sobre acidentes graves e catástrofes ocorridas no município, bem como sobre elementos relativos às condições de ocorrência e à respetiva resposta;
 
 d) Realizar acções de sensibilização para questões de segurança, preparando e organizando as populações face aos riscos e cenários previsíveis;
 
-e) Promover campanhas de informação sobre medidas preventivas, dirigidas a segmentos específicos da população alvo, ou sobre riscos específicos em cenários prováveis previamente definidos;
+e) [Revogada.]
 
 f) Fomentar o voluntariado em protecção civil;
 
-g) Estudar as questões de que vier a ser incumbido, propondo as soluções que entenda mais adequadas.
+g)  [Revogada.]
 
-4 - No que se refere à matéria da informação pública, o SMPC dispõe dos seguintes poderes:
+4 - Nos domínios da logística e comunicações, compete ao SMPC:
 
-a) Assegurar a pesquisa, análise, selecção e difusão da documentação com importância para a protecção civil;
+a) Inventariar e atualizar permanentemente os registos dos meios e dos recursos existentes no concelho, com interesse para as operações de proteção e socorro;
 
-b) Divulgar a missão e estrutura do SMPC;
+b) Planear o apoio logístico a prestar às vítimas e às forças de socorro e apoiar logisticamente a sustentação das operações de proteção e socorro;
 
-c) Recolher a informação pública emanada das comissões e gabinetes que integram o SMPC destinada à divulgação pública relativa a medidas preventivas ou situações de catástrofe;
+c) Levantar, organizar e gerir os centros de alojamento a acionar em caso de acidente grave ou catástrofe;
 
-d) Promover e incentivar acções de divulgação sobre protecção civil junto dos munícipes com vista à adopção de medidas de autoprotecção;
+d) Planear e gerir os equipamentos de telecomunicações e outros recursos tecnológicos do SMPC;
 
-e) Indicar, na iminência de acidentes graves ou catástrofes, as orientações, medidas preventivas e procedimentos a ter pela população para fazer face à situação;
+e) Manter operativa, em permanência, a ligação rádio à rede estratégica de proteção civil (REPC);
 
-f) Dar seguimento a outros procedimentos, por determinação do presidente da câmara municipal ou vereador com competências delegadas.
+f) Assegurar o funcionamento da sala municipal de operações e gestão de emergências nos termos do artigo 16.º-A.
 
-5 - No âmbito florestal, as competências do SMPC podem ser exercidas pelo gabinete técnico florestal.
+5 - Nos domínios da sensibilização e informação pública, compete ao SMPC:
+
+a) Realizar ações de sensibilização e divulgação sobre a atividade de proteção civil;
+
+b) Promover campanhas de informação junto dos munícipes sobre medidas preventivas e condutas de autoproteção face aos riscos existentes e cenários previsíveis;
+
+c) Difundir, na iminência ou ocorrência de acidentes graves ou catástrofes, as orientações e procedimentos a ter pela população para fazer face à situação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2019-121748966), em vigor a partir de 2019-04-02

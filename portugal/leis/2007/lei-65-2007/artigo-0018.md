@@ -1,27 +1,17 @@
-###### Artigo 18.º — Plano municipal de emergência
+###### Artigo 18.º — Planos municipais de emergência de proteção civil
 
-1 - O plano municipal de emergência é elaborado com as directivas emanadas da Comissão Nacional de Protecção Civil, nomeadamente:
+1 - Em cada município tem de existir um plano municipal de emergência de proteção civil destinado a enfrentar a generalidade das situações de emergência que se admitem no respetivo território.
 
-a) A tipificação dos riscos;
+2 - Nos municípios em que tal se justifique, em complemento do plano municipal de emergência de proteção civil, deverão ser elaborados planos municipais especiais de emergência adequados à frequência e magnitude dos riscos específicos.
 
-b) As medidas de prevenção a adoptar;
+3 - Os planos municipais de emergência de proteção civil são elaborados de acordo com os critérios e normas técnicas fixados por resolução da Comissão Nacional de Proteção Civil (CNPC).
 
-c) A identificação dos meios e recursos mobilizáveis, em situação de acidente grave ou catástrofe;
+4 - Os planos municipais de emergência de proteção civil devem ser objeto de exercícios frequentes com vista a testar a sua operacionalidade, nos termos fixados na resolução referida no número anterior.
 
-d) A definição das responsabilidades que incubem aos organismos, serviços e estruturas, públicas ou privadas, com competências no domínio da protecção civil municipal;
+5 - Os agentes de proteção civil, bem como as entidades e as instituições a envolver nas operações de proteção e socorro, colaboram na elaboração, na operacionalização e na execução dos planos municipais de emergência de proteção civil.
 
-e) Os critérios de mobilização e mecanismos de coordenação dos meios e recursos, públicos ou privados utilizáveis;
+6 - [Revogado.]
 
-f) A estrutura operacional que há-de garantir a unidade de direcção e o controlo permanente da situação.
+7 - [Revogado.]
 
-2 - Os planos de emergência estão sujeitos a uma actualização periódica e devem ser objecto de exercícios frequentes com vista a testar a sua operacionalidade.
-
-3 - Os agentes de protecção civil colaboram na elaboração e na execução dos planos de emergência.
-
-4 - O plano municipal de emergência inclui obrigatoriamente uma carta de risco e um plano prévio de intervenção de cada tipo de risco existente no município, decorrendo a escala da carta de risco e o detalhe do plano prévio de intervenção da natureza do fenómeno e devendo ser adequados às suas frequência e magnitude, bem como à gravidade e extensão dos seus efeitos previsíveis.
-
-5 - Para além de um plano municipal de emergência geral, podem ser elaborados planos especiais, sobre riscos especiais, destinados a servir finalidades específicas, tais como o plano municipal de defesa da floresta contra incêndios e planos de emergência dos estabelecimentos de ensino.
-
-6 - No caso das áreas de risco homogéneas prolongadas pelo território de mais de um município contíguos, podem ser elaborados planos especiais supramunicipais.
-
-7 - Nos municípios em que tal se justifique, podem ser elaborados planos especiais sobre riscos específicos, designadamente relativos a inundações, incêndios de diferente natureza, acidentes biológicos ou químicos, movimentações em massa ou a sismos.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2019-121748966), em vigor a partir de 2019-04-02

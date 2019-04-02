@@ -18,10 +18,12 @@ b) Análise permanente das vulnerabilidades municipais perante situações de ri
 
 c) Informação e formação das populações do município, visando a sua sensibilização em matéria de autoprotecção e de colaboração com as autoridades;
 
-d) Planeamento de soluções de emergência, visando a busca, o salvamento, a prestação de socorro e de assistência, bem como a evacuação, alojamento e abastecimento das populações presentes no município;
+d) Planeamento de soluções de emergência, visando a busca, o salvamento a prestação de socorro e de assistência, bem como a evacuação, alojamento e abastecimento das populações presentes no município, incluindo a realização de simulacros;
 
 e) Inventariação dos recursos e meios disponíveis e dos mais facilmente mobilizáveis, ao nível municipal;
 
 f) Estudo e divulgação de formas adequadas de protecção dos edifícios em geral, de monumentos e de outros bens culturais, de infra-estruturas, do património arquivístico, de instalações de serviços essenciais, bem como do ambiente e dos recursos naturais existentes no município;
 
 g) Previsão e planeamento de acções atinentes à eventualidade de isolamento de áreas afectadas por riscos no território municipal.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2019-121748966), em vigor a partir de 2019-04-02

@@ -1,3 +1,11 @@
 ###### Artigo 8.º — Unidades locais
 
-Em função da localização específica de determinados riscos, a comissão municipal de protecção civil pode determinar a existência de unidades locais de protecção civil de âmbito de freguesia, a respectiva constituição e tarefas.
+1 - Em função dos riscos existentes na respetiva área geográfica, as juntas de freguesia podem deliberar a existência de unidades locais de proteção civil (ULPC), fixando a respetiva constituição e tarefas, mediante parecer vinculativo das CMPC respetivas.
+
+2 - A ULPC é presidida pelo presidente da junta de freguesia.
+
+3 - Sem prejuízo de outras tarefas fixadas nos termos do n.º 1, compete à ULPC apoiar a junta de freguesia na concretização das ações fixadas no artigo 7.º
+
+4 - As freguesias limítrofes podem agrupar-se para a constituição de ULPC, sendo designado presidente um dos presidentes das juntas de freguesia que a constituem.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2019-121748966), em vigor a partir de 2019-04-02

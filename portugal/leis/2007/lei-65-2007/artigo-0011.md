@@ -1,9 +1,11 @@
 ###### Artigo 11.º — Coordenação e colaboração institucional
 
-1 - Os diversos organismos que integram o serviço municipal de protecção civil devem estabelecer entre si relações de colaboração institucional, no sentido de aumentar a eficácia e efectividade das medidas tomadas.
+1 - Os diversos agentes de proteção civil com responsabilidade de atuação na área do município e entidades com especial dever de colaboração devem estabelecer entre si relações de coordenação institucional, no sentido de aumentar a eficácia e efetividade das medidas tomadas.
 
-2 - Tal articulação e colaboração não deve pôr em causa a responsabilidade última do presidente da câmara municipal, devendo ser articuladas com as competências que, nesta matéria, cabem à comissão municipal de protecção civil.
+2 - Tal colaboração não deve pôr em causa a responsabilidade última do presidente da câmara municipal, devendo ser articulada com as competências que, nesta matéria, cabem ao centro de coordenação operacional municipal (CCOM).
 
-3 - A coordenação institucional é assegurada, a nível municipal, pela CMPC, que integra representantes das entidades, cuja intervenção se justifica em função de cada ocorrência em concreto.
+3 - [Revogado.]
 
-4 - No âmbito da coordenação institucional, a CMPC é responsável pela gestão da participação operacional de cada força ou serviço nas operações de socorro a desencadear.
+4 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2019-121748966), em vigor a partir de 2019-04-02

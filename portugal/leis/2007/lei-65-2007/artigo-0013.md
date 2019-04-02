@@ -1,11 +1,13 @@
-###### Artigo 13.º — Comandante operacional municipal
+###### Artigo 13.º — Centro de coordenação operacional municipal
 
-1 - Em cada município há um comandante operacional municipal (COM).
+1 - Em cada município há um CCOM.
 
-2 - O COM depende hierárquica e funcionalmente do presidente da câmara municipal, a quem compete a sua nomeação.
+2 - A composição, atribuições e funcionamento dos CCOM são definidos no Decreto-Lei n.º 134/2006, de 25 de julho, na sua redação atual, que cria o Sistema Integrado de Operações de Proteção e Socorro (SIOPS).
 
-3 - O COM actua exclusivamente no âmbito territorial do respectivo município.
+3 - [Revogado.]
 
-4 - O COM é nomeado de entre o universo de recrutamento que a lei define para os comandantes operacionais distritais.
+4 - [Revogado.]
 
-5 - Nos municípios com corpos de bombeiros profissionais ou mistos criados pelas respectivas câmaras municipais, o comandante desse corpo é, por inerência, o COM.
+5 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2019 - Diário da República n.º 64/2019, Série I de 2019-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2019-121748966), em vigor a partir de 2019-04-02
