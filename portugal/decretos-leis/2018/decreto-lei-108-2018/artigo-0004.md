@@ -146,7 +146,7 @@ bj) «Nível de isenção», o valor expresso em termos de concentração de ati
 
 bk) «Nível de liberação», o valor expresso em termos de concentração de atividade, estabelecido pela autoridade competente ou pela legislação nacional, que os materiais resultantes das práticas sujeitas a comunicação prévia, licença ou registo não podem exceder para poderem ser libertos de controlo regulador;
 
-bl) «Nível de referência», o nível da dose efetiva, ou da dose equivalente ou da concentração de atividade acima do qual, numa situação de exposição de emergência ou numa situação de exposição existente, se considera inadequado permitir a exposição dos membros do público como consequência dessa situação de exposição, ainda que não se trate de um limite que não possa ser ultrapassado;
+bl) «Nível de referência», o nível da dose efetiva, ou da dose equivalente ou da concentração de atividade, expressos em termos de dose residual, acima do qual, numa situação de exposição de emergência ou numa situação de exposição existente, se considera inadequado permitir a exposição dos membros do público como consequência dessa situação de exposição, ainda que não se trate de um limite que não possa ser ultrapassado;
 
 bm) «Níveis de referência de diagnóstico», os níveis de dose nas práticas médicas de radiodiagnóstico ou de radiologia de intervenção, ou, no caso de radiofármacos, os níveis de atividade para exames típicos em grupos de pacientes de tamanho padrão, ou em fantômas padrão para tipos de equipamento de definição alargada;
 
@@ -225,3 +225,5 @@ cw) «Veículo espacial», um veículo tripulado concebido para funcionar a uma 
 cx) «Zona controlada», uma área submetida a regulamentação especial para efeitos de proteção contra radiações ionizantes ou para evitar a disseminação da contaminação radioativa e cujo acesso é controlado;
 
 cy) «Zona vigiada», área em que, por virtude das condições de trabalho existentes, seja provável que a exposição a que os trabalhadores estão sujeitos durante um ano possa ultrapassar uma décima dos limites de dose fixados no presente decreto-lei, mas que não ultrapasse as três décimas dos limites de dose fixados no presente decreto-lei.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2019 - Diário da República n.º 22/2019, Série I de 2019-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2019-118885996), em vigor a partir de 2019-04-02

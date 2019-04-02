@@ -506,14 +506,16 @@
 
 [Artigo 207.º — Entrada em vigor e produção de efeitos](artigo-0207.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se refere a alínea as) do artigo 4.º]](anexo-i/anexo.md)
-
-[Anexo IV — (a que se refere o n.º 1 do artigo 45.º)](anexo-iii/anexo.md)
-
-[Anexo VI — (a que se refere o n.º 3 do artigo 122.º)](anexo-iv/anexo.md)
 
 [Anexo II — (a que se refere o n.º 4 do artigo 123.º)](anexo-v/anexo.md)
 
 [Anexo III — (a que se refere o n.º 1 do artigo 155.º)](anexo-vii/anexo.md)
 
+[Anexo IV — (a que se refere o n.º 1 do artigo 45.º)](anexo-iii/anexo.md)
+
 [Anexo V — (a que se referem o n.º 3 do artigo 130.º e o n.º 2 do artigo 131.º)](anexo-vi/anexo.md)
+
+[Anexo VI — (a que se refere o n.º 3 do artigo 122.º)](anexo-iv/anexo.md)

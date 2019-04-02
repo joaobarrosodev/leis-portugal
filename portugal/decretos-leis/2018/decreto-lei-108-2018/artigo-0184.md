@@ -8,7 +8,7 @@ a) O abandono de fontes de radiação e de resíduos radioativos, nos termos pre
 
 b) A descarga não autorizada de efluentes radioativos gasosos ou líquidos nas águas superficiais, subterrâneas, de transição, costeiras e marinhas, nos sistemas de drenagem de águas residuais e no solo, nos termos previstos no n.º 2 do artigo 9.º;
 
-c) A descarga não autorizada de produtos biológicos radioativos no estado sólido ou líquido, nos termos previstos no n.º 1 do artigo 9.º;
+c) A descarga não autorizada de produtos biológicos radioativos no estado sólido ou líquido, nos termos previstos no n.º 3 do artigo 9.º;
 
 d) A adição deliberada de substâncias radioativas na produção de géneros alimentícios, alimentos para animais, cosméticos, brinquedos e adornos pessoais, bem como a importação ou exportação de produtos nessas condições, nos termos previstos no n.º 1 do artigo 17.º;
 
@@ -26,9 +26,9 @@ j) O incumprimento pelo titular dos deveres previstos no artigo 24.º;
 
 k) A inexistência ou a não implementação de um Plano de Emergência Interno, nos termos do n.º 1 do artigo 27.º;
 
-l) A diluição deliberada de materiais radioativos com intenção de fazer cessar o controlo regulador, nos termos do n.º 3 do artigo 28.º;
+l) A diluição deliberada de materiais radioativos com intenção de fazer cessar o controlo regulador, nos termos do n.º 4 do artigo 28.º;
 
-m) A violação das obrigações previstas nos n.os 1, 2 e 4 do artigo 29.º;
+m) A violação das obrigações previstas nos n.os 1, 2 e 3 do artigo 29.º;
 
 n) O início da prática antes da obtenção do registo ou da licença, nos termos do n.º 2 do artigo 31.º;
 
@@ -64,7 +64,7 @@ c) A violação da obrigação estabelecida no n.º 1 do artigo 19.º;
 
 d) A falta da prestação de comunicação prévia pelo titular das práticas previstas no artigo 21.º;
 
-e) A violação das obrigações previstas nos n.os 1, 2 e 3 do artigo 27.º;
+e) A violação das obrigações previstas nos n.os 1 e 2 do artigo 27.º;
 
 f) A alteração do titular da licença sem apresentação de um novo pedido de licença, nos termos do n.º 4 do artigo 40.º;
 
@@ -104,11 +104,11 @@ w) A falta de implementação de programas de garantia da qualidade e de avalia�
 
 x) A violação dos procedimentos previstos nos n.os 3, 4, 5 e 6 do artigo 102.º;
 
-y) A violação dos procedimentos de elaboração dos planos de emergência externos previstos nos n.os 7 e 8 do artigo 124.º;
+y) A violação dos procedimentos de elaboração dos planos de emergência externos previstos nos n.os 7 e 8 do artigo 123.º;
 
 z) A violação do dever de preparação para situações de emergência previsto no n.º 1 do artigo 125.º;
 
-aa) A violação da obrigação prevista no n.º 1 do artigo 140.º;
+aa) A violação das obrigações prevista no n.º 1 do artigo 139.º e no n.º 2 do artigo 140.º;
 
 ab) A violação dos deveres de proteção nos locais de trabalho relativos à exposição ao radão, referidos no n.º 1 do artigo 148.º;
 
@@ -134,7 +134,7 @@ h) A falta de informação e formação prevista no n.º 2 do artigo 55.º aos t
 
 i) A violação da obrigação da comunicação, pelos responsáveis das instalações de reciclagem de sucata metálica, prevista no n.º 1 do artigo 57.º;
 
-j) A violação das obrigações de registo e comunicação dos resultados da monitorização individual previstos nos n.os 1, 4 e 6 do artigo 75.º;
+j) A violação das obrigações de registo e comunicação dos resultados da monitorização individual previstos nos n.os 1, 2, 4 e 5 do artigo 75.º;
 
 k) A violação da obrigação prevista no n.º 6 do artigo 78.º;
 
@@ -163,3 +163,5 @@ t) A utilização de equipamento em violação dos requisitos específicos previ
 7 - As infrações ao presente decreto-lei são comunicadas ao Ministério Público quando existam indícios de as mesmas poderem ser alvo de procedimento criminal.
 
 8 - Relativamente às infrações muito graves e graves previstas no artigo anterior, pode a IGAMAOT simultaneamente com a coima, determinar a aplicação das sanções acessórias que se mostrem adequadas, nos termos previstos na Lei n.º 50/2006, de 29 de agosto, na sua redação atual.
+
+> Retificado pelo/a [Declaração de Retificação n.º 4/2019 - Diário da República n.º 22/2019, Série I de 2019-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/4-2019-118885996), em vigor a partir de 2019-04-02
