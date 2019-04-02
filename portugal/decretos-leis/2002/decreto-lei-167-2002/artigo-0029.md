@@ -13,3 +13,5 @@ d) A lista nominativa dos formadores;
 e) Os destinatários do programa de formação e os pré-requisitos de acesso.
 
 2 - Após a autorização do programa, qualquer modificação pretendida, quer a propósito do próprio programa de formação, quer da organização das sessões ou das provas de controlo de conhecimentos ou dos outros requisitos referidos no número anterior, deverá ser comunicada pela entidade à Direcção-Geral da Saúde, com todos os elementos de informação.
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02

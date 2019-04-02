@@ -4,6 +4,8 @@
 
 ### Capítulo I — Introdução
 
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -11,6 +13,8 @@
 [Artigo 3.º — Definições](artigo-0003.md)
 
 ### Capítulo II — Disposições gerais
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
 [Artigo 4.º — Inicio da actividade](artigo-0004.md)
 
@@ -46,9 +50,13 @@
 
 ### Capítulo III — Critérios mínimos de aceitabilidade das instalações e equipamentos radiológicos
 
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
+
 [Artigo 18.º — Legislação aplicável](artigo-0018.md)
 
 ### Capítulo IV — Dosimetria
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
 [Artigo 19.º — Requisitos específicos](artigo-0019.md)
 
@@ -70,6 +78,8 @@
 
 ### Capítulo V — Formação
 
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
+
 [Artigo 28.º — Valência de formação](artigo-0028.md)
 
 [Artigo 29.º — Requisitos específicos](artigo-0029.md)
@@ -83,6 +93,8 @@
 [Artigo 33.º — Certificado](artigo-0033.md)
 
 ### Capítulo VI — Sanções
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
 
 [Artigo 34.º — Contra-ordenações](artigo-0034.md)
 

@@ -341,3 +341,5 @@ Em cada opção nos domínios médico e industrial, é fundamental formular reco
 Estes pontos devem representar cerca de metade do tempo de ensino opcional e comportar exercícios de cálculo de radioprotecção.
 
 Os elementos de programa apresentados nas opções B e D são análogos para os dois domínios (médico e industrial) mas devem ser tratados de maneira específica.
+
+> Revogado pelo/a Artigo 206.º do/a [Decreto-Lei n.º 108/2018 - Diário da República n.º 232/2018, Série I de 2018-12-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2018-117202785), em vigor a partir de 2019-04-02
