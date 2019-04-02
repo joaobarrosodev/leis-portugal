@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-04-29 | Lei n.º 48/2009 |
 | 2012-11-26 | Declaração de Retificação n.º 3/2013 e mais 2 atos |
 | 2017-06-03 | Lei n.º 38/2017 |
+| 2019-04-02 | Decreto-Lei n.º 45/2019 |
