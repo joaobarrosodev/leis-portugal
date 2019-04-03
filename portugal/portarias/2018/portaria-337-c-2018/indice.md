@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor e produção de efeitos](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Atos e técnicas termais](anexo-ii/anexo.md)
