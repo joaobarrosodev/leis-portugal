@@ -17,3 +17,5 @@ Preço do bilhete de um beneficiário adulto ou criança - Preço do bilhete pag
 7 - Sempre que numa viagem de ida e volta, uma das datas esteja compreendida no intervalo dos períodos não apoiados nos termos do número anterior, há lugar ao pagamento do subsídio social de mobilidade em apenas 50 % do montante estipulado para uma viagem de ida e volta.
 
 > Nota: [Artigo 15.º, Decreto Regulamentar Regional n.º 4/2019/M - Diário da República n.º 65/2019, Série I de 2019-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2019-121854641) O limite constante dos n.os 3 e 4 do presente artigo, deve ser sempre aferido por comparação entre as tarifas normais, praticadas pelos operadores de transporte, aplicáveis a um passageiro residente no Porto Santo e a um passageiro residente na Madeira e não em função do preço do bilhete efetivamente pago, quando inferior à tarifa normal.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Regulamentar Regional n.º 4/2019/M - Diário da República n.º 65/2019, Série I de 2019-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2019-121854641), em vigor a partir de 2019-04-03

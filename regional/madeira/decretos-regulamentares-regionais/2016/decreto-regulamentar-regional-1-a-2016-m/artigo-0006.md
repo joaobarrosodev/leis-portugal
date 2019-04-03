@@ -8,6 +8,8 @@
 
 4 - A forma de pagamento do subsídio social de mobilidade e, quando necessário, os documentos exigidos para o efeito, serão definidos por portaria conjunta dos Secretários Regionais das Finanças e da Administração Pública e da Economia, Turismo e Cultura, referida no n.º 2 do artigo 4.º.
 
+> Revogado pelo/a Artigo 17.º do/a [Decreto Regulamentar Regional n.º 4/2019/M - Diário da República n.º 65/2019, Série I de 2019-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2019-121854641), em vigor a partir de 2019-04-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 8-A/2016/M - Diário da República n.º 40/2016, 1º Suplemento, Série I de 2016-02-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-a-2016-73723309), em vigor a partir de 2016-02-27, produz efeitos a partir de 2016-02-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 7-A/2016/M - Diário da República n.º 28/2016, 1º Suplemento, Série I de 2016-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-a-2016-73467032), em vigor a partir de 2016-02-11

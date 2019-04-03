@@ -23,3 +23,5 @@ i) No caso previsto na subalínea ii) da alínea f) do artigo 2.º, documento do
 2 - A apresentação do cartão de cidadão dispensa o beneficiário da apresentação do documento referido na alínea c) do número anterior.
 
 3 - Os residentes equiparados referidos na alínea f) do artigo 2.º devem, para além da documentação exigida nos números um e dois, apresentar o original e entregar cópia da declaração emitida pela entidade pública ou privada onde exercem funções, comprovativa da sua situação profissional.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Regulamentar Regional n.º 4/2019/M - Diário da República n.º 65/2019, Série I de 2019-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2019-121854641), em vigor a partir de 2019-04-03

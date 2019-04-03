@@ -25,3 +25,5 @@ i) Os trabalhadores nacionais ou de qualquer outro Estado membro da União Europ
 ii) Os menores de idade que não tenham residência habitual na ilha da Madeira, desde que um dos progenitores tenha residência habitual nesta ilha;
 
 g) «Residência habitual», o local onde uma pessoa singular reside, pelo menos, 185 dias em cada ano civil, em consequência de vínculos pessoais e profissionais.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Regulamentar Regional n.º 4/2019/M - Diário da República n.º 65/2019, Série I de 2019-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2019-121854641), em vigor a partir de 2019-04-03
