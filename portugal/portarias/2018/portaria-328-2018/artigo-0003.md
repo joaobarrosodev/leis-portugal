@@ -12,30 +12,14 @@ d) Não ser consideradas empresas em reestruturação;
 
 e) Identificar na candidatura as áreas técnicas de qualificação preferencialmente pretendidas no âmbito do programa «Tech Visa», de acordo com o Catálogo Nacional de Qualificações;
 
-f) Possuir uma situação líquida positiva, evidenciada na última Informação Empresarial Simplificada (IES) disponível;
+f) No caso de empresas constituídas há mais de três anos, possuir uma situação líquida positiva, evidenciada na última Informação Empresarial Simplificada (IES) disponível;
 
 g) Desenvolver uma atividade de produção de bens e serviços internacionalizáveis;
 
-h) Comprovar a base tecnológica e inovadora através do cumprimento de, pelo menos, dois dos seguintes requisitos:
-
-i) Ser uma «startup» criada há pelo menos 2 anos que desenvolva a sua atividade em setores de alta ou média-alta tecnologia, ou de forte intensidade de conhecimento;
-
-ii) Possuir mais de 15 % de trabalhadores altamente qualificados ((maior ou igual que) Nível VI);
-
-iii) Ter um crescimento médio anual do volume de negócios superior a 20 % nos últimos 3 anos;
-
-iv) Ter angariado investimento de capital de risco, através da entrada de fundos de «Venture Capital» ou «Business Angels» nos últimos 3 anos;
-
-v) Ter projetos de investimento aprovados nos últimos 3 anos, no Portugal 2020 ou no programa a criar no âmbito do Quadro Financeiro Plurianual da União Europeia a vigorar até 2027, nas áreas da Inovação Produtiva, Empreendedorismo Qualificado e Criativo ou I&D Empresas, não sendo considerados para este efeito os projetos de regime simplificado (vales);
-
-vi) Possuir uma candidatura aprovada pelo Sistema de Incentivos Fiscais à I&D Empresarial (SIFIDE), num dos últimos 3 anos;
-
-vii) Ter um projeto aprovado nos últimos 3 anos no âmbito dos Programas Quadro de Inovação da União Europeia, nomeadamente, no Horizon 2020 ou no futuro Horizon Europe;
-
-i) Obter uma avaliação positiva da candidatura nos seguintes critérios de avaliação:
+h) Obter uma avaliação positiva da candidatura nos seguintes critérios de avaliação:
 
 i) Potencial de mercado;
 
-ii) Grau de inovação tecnológica;
+ii) Orientação para os mercados externos.
 
-iii) Orientação para os mercados externos.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 99/2019 - Diário da República n.º 67/2019, Série I de 2019-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/99-2019-121987031), em vigor a partir de 2019-04-05

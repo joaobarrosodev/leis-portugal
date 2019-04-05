@@ -14,12 +14,14 @@ d) Ter idade não inferior a 18 anos.
 
 a) Exercer atividade altamente qualificada demonstrada através do cumprimento de um dos seguintes requisitos:
 
-i) Possuir um nível de qualificação mínima de nível V de acordo com o ISCED-2011;
+i) Possuir um nível de qualificação mínima de nível 6 de acordo com o ISCED-2011;
 
-ii) No caso de trabalhadores com um nível de qualificação IV, curso técnico superior profissional, de acordo com o ISCED-2011, devem demonstrar possuir competências técnicas especializadas de carácter excecional, obtidas através de experiência mínima de 5 anos;
+ii) No caso de trabalhadores com um nível de qualificação 5, curso técnico superior profissional, de acordo com o ISCED-2011, devem demonstrar possuir competências técnicas especializadas de carácter excecional, obtidas através de experiência mínima de 5 anos.
 
 iii) Contrato de trabalho ou promessa de contrato de trabalho com duração mínima de 12 meses;
 
 b) Ter um vencimento anual mínimo equivalente a 2,5 vezes o Indexante de Apoios Sociais;
 
-c) Possuir domínio da língua portuguesa ou inglesa adequada às funções a desempenhar.
+c) Possuir domínio da língua portuguesa, inglesa, francesa ou espanhola adequado às funções a desempenhar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 99/2019 - Diário da República n.º 67/2019, Série I de 2019-04-04](https://diariodarepublica.pt/dr/detalhe/portaria/99-2019-121987031), em vigor a partir de 2019-04-05
