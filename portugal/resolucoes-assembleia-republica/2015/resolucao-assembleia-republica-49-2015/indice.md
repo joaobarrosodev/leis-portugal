@@ -14,11 +14,15 @@
 
 [Artigo 5.º — Confidencialidade](artigo-0005.md)
 
+[Artigo 5.º-A — Publicidade](artigo-0005-a.md)
+
 ### Capítulo II — Da avaliação
 
 #### Secção I — Disposições gerais
 
 [Artigo 6.º — Tipos de avaliação](artigo-0006.md)
+
+[Artigo 6.º-A — Suprimento da avaliação](artigo-0006-a.md)
 
 [Artigo 7.º — Relatórios](artigo-0007.md)
 
@@ -34,6 +38,8 @@
 
 [Artigo 12.º — Conselho Coordenador de Avaliação](artigo-0012.md)
 
+[Artigo 12.º-A — Comissão Paritária](artigo-0012-a.md)
+
 [Artigo 13.º — Secretário-Geral](artigo-0013.md)
 
 #### Secção III — Avaliações ordinária e extraordinária
@@ -42,9 +48,11 @@
 
 [Artigo 15.º — Avaliação extraordinária](artigo-0015.md)
 
-[Artigo 16.º — Menções qualitativas e quantitativas](artigo-0016.md)
+[Artigo 16.º — Resultado global da avaliação](artigo-0016.md)
 
-[Artigo 17.º — Efeitos do mérito excecional](artigo-0017.md)
+[Artigo 16.º-A — Medidas decorrentes das avaliações](artigo-0016-a.md)
+
+[Artigo 17.º — Efeitos da menção de mérito excecional](artigo-0017.md)
 
 #### Secção IV — Avaliação de dirigentes
 
@@ -68,7 +76,11 @@
 
 [Artigo 25.º — Revisão](artigo-0025.md)
 
+[Artigo 25.º-A — Revisão do Regulamento](artigo-0025-a.md)
+
 [Artigo 26.º — Revogação](artigo-0026.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Relatório de Avaliação Ordinária](anexo-i/anexo.md)
 
