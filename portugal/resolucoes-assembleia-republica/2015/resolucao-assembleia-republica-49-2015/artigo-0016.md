@@ -1,19 +1,29 @@
-###### Artigo 16.º — Menções qualitativas e quantitativas
+###### Artigo 16.º — Resultado global da avaliação
 
-1 - O resultado global das avaliações ordinária e extraordinária corresponde às seguintes menções qualitativas e quantitativas:
+1 - O resultado global das avaliações ordinária e extraordinária é fixado entre 1 e 10 valores, correspondendo às seguintes menções qualitativas:
 
-a) Muito Bom, de 9 a 10 pontos;
+a) De 9 a 10 valores, Muito Bom;
 
-b) Bom, de 6 a 8,9 pontos;
+b) De 6 a 8,9 valores, Bom;
 
-c) Suficiente, de 4 a 5,9 pontos;
+c) De 4,6 a 5,9 valores, Suficiente;
 
-d) Insuficiente, de 1 a 3,9 pontos.
+d) De 1 a 4,5 valores, Insuficiente.
 
-2 - A menção quantitativa é apurada através da aplicação de fórmula constante do respetivo relatório de avaliação.
+2 - O resultado global é apurado através da aplicação de fórmula constante do respetivo relatório de avaliação, sendo expresso até às centésimas.
 
-3 - Nos casos de avaliação de Muito Bom, pode o avaliador ou o CCA propor a atribuição de uma menção de mérito excecional, acompanhada de uma proposta concreta de reconhecimento de tal mérito, bem como uma proposta de valorização profissional, tendo em consideração os limites orçamentais da Assembleia da República, conforme proposta ao Conselho de Administração.
+3 - (Revogado.)
 
-4 - Sem prejuízo do disposto no Estatuto dos Funcionários Parlamentares nesta matéria, a atribuição da menção de Insuficiente deve contemplar medidas concretas de acompanhamento, que podem passar pela definição de um plano de formação específico, tendo em vista a melhoria do desempenho pessoal.
+4 - (Revogado.)
 
-5 - Aos avaliados que obtenham, nos termos do disposto no artigo 29.º do Estatuto dos Funcionários Parlamentares, o somatório de oito pontos, no máximo de quatro anos consecutivos, aplica-se o disposto no n.º 3 do presente artigo.
+5 - (Revogado.)
+
+6 - As avaliações iguais ou superiores a 9 valores devem corresponder ao cumprimento integral dos objetivos estabelecidos para o período de avaliação em causa e seja demonstrável um desempenho relevante.
+
+7 - As avaliações entre 6 e 8,9 valores devem corresponder ao cumprimento da maioria dos objetivos estabelecidos para o período de avaliação em causa e seja demonstrável um desempenho adequado, responsável e diligente.
+
+8 - As avaliações entre 4,6 e 5,9 valores devem corresponder ao cumprimento de alguns objetivos estabelecidos para o período de avaliação em causa e o desempenho seja adequado.
+
+9 - As avaliações iguais ou inferiores a 4,5 valores devem corresponder ao não cumprimento da maioria dos objetivos estabelecidos para o período de avaliação em causa e a um desempenho inadequado, deficiente ou desinteressado.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 52/2019 - Diário da República n.º 68/2019, Série I de 2019-04-05](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2019-122031278), em vigor a partir de 2019-04-06

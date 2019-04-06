@@ -4,26 +4,32 @@
 
 a) Nos casos de falta, ausência ou impedimento do avaliador;
 
-b) Sempre que não estejam preenchidas as condições estatuídas no n.º 2 do artigo 10.º;
+b) Sempre que não estejam preenchidas as condições previstas nos n.os 2 a 4 do artigo 10.º e nos casos previstos no n.º 5 do artigo 10.º;
 
-c) Quando a especificidade das funções exercidas impeça o respetivo superior hierárquico de um conhecimento efetivo e constante sobre o exercício das funções e tarefas a avaliar;
+c) Quando a especificidade das funções ou a forma como sejam exercidas impeçam o respetivo superior hierárquico de um conhecimento efetivo e constante sobre o exercício das funções e tarefas a avaliar;
 
-d) Relativamente a funcionários parlamentares e trabalhadores com funções de coordenação e que dependam diretamente do Secretário-Geral.
+d) (Revogada.)
 
-2 - A avaliação extraordinária compete ao CCA e efetua-se com base em autoavaliação e em ponderação curricular, dando lugar ao preenchimento de relatório próprio.
+e) Nos casos em que o funcionário parlamentar esteja a desempenhar funções fora da Assembleia da República, em condições que não permitam ser avaliado.
 
-3 - A análise curricular a realizar assenta na ponderação, no período relevante para a avaliação, entre outros elementos que possam ser considerados, das habilitações académicas e profissionais, da experiência profissional e do compromisso para com o serviço, conforme caracterizados no respetivo relatório de avaliação anexo ao presente Regulamento.
+2 - A avaliação extraordinária é determinada pelo CCA e realizada por avaliador ou avaliadores por aquele designados na reunião que estabeleça os critérios prévios ao processo de avaliação a que se refere o n.º 1 do artigo 8.º
 
-4 - A proposta de avaliação é realizada por avaliador ou avaliadores, para o efeito designados pelo CCA na reunião que estabeleça os critérios prévios ao processo de avaliação a que alude o n.º 1 do artigo 8.º
+3 - A avaliação extraordinária efetua-se com base em autoavaliação e em ponderação curricular.
 
-5 - Para os efeitos do número anterior, a unidade orgânica responsável pela gestão dos recursos humanos notifica, até ao final do mês de fevereiro de cada ano, os funcionários e trabalhadores suscetíveis de avaliação extraordinária, solicitando-lhes o envio, até ao dia 15 do mês seguinte, dos elementos necessários à avaliação, designadamente:
+4 - A análise curricular a realizar assenta na ponderação, entre outros elementos que possam ser considerados, das habilitações técnico-profissionais e das competências comportamentais e funcionais, conforme caracterizados no respetivo relatório de avaliação anexo ao presente Regulamento.
 
-a) Relatório de avaliação, com preenchimento dos dados de identificação pessoal, das tarefas e funções desempenhadas no período sob avaliação e do questionário de autoavaliação;
+5 - A unidade orgânica responsável pela gestão dos recursos humanos notifica, até ao final do mês de fevereiro de cada ano, os funcionários parlamentares e demais trabalhadores suscetíveis de avaliação extraordinária, solicitando-lhes o envio, até 15 de março seguinte, dos elementos necessários à avaliação, designadamente:
 
-b) Curriculum vitae detalhado, assinado e datado, do qual deve constar, obrigatoriamente, a indicação dos elementos referidos no n.º 3;
+a) Relatório de avaliação, com preenchimento dos dados de identificação pessoal, do trabalho desempenhado no período sob avaliação e do questionário de autoavaliação;
 
-c) Outra documentação relevante que permita fundamentar a avaliação, podendo juntar-se declaração passada pela entidade onde foram exercidas funções no período sob avaliação.
+b) Curriculum vitae detalhado, assinado e datado, do qual deverá constar, obrigatoriamente, a indicação dos elementos referidos no n.º 4;
 
-6 - O avaliado toma conhecimento da proposta de avaliação por aposição da respetiva assinatura sobre o relatório produzido.
+c) Outra documentação relevante que permita fundamentar a avaliação, devendo, sempre que possível, juntar-se declaração passada pela entidade onde foram exercidas funções no período sob avaliação.
 
-7 - As propostas de avaliação, constantes dos relatórios de avaliação devidamente preenchidos, são remetidas ao Secretário-Geral até 15 de abril.
+6 - A unidade orgânica responsável pela gestão dos recursos humanos fornece aos avaliadores os elementos solicitados e necessários para realizar a avaliação extraordinária.
+
+7 - O avaliado toma conhecimento da proposta de avaliação por aposição da respetiva assinatura sobre o relatório produzido.
+
+8 - As propostas de avaliação, constantes dos relatórios de avaliação devidamente preenchidos, são remetidas ao Secretário-Geral até 30 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 52/2019 - Diário da República n.º 68/2019, Série I de 2019-04-05](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2019-122031278), em vigor a partir de 2019-04-06

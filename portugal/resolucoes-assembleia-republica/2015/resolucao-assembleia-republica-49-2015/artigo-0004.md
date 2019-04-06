@@ -14,4 +14,6 @@ e) Identificar insuficiências no quadro das competências, instituindo vias de 
 
 f) Possibilitar a autoavaliação e incrementar o autodesenvolvimento;
 
-g) Instituir formas de reconhecimento do desempenho excelente e de desenvolvimento de competências no caso de insuficiente desempenho.
+g) Reconhecer o desempenho excecional e desenvolver competências no caso de desempenho insuficiente.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 52/2019 - Diário da República n.º 68/2019, Série I de 2019-04-05](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2019-122031278), em vigor a partir de 2019-04-06

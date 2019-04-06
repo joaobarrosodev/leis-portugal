@@ -1,17 +1,19 @@
 ###### Artigo 12.º — Conselho Coordenador de Avaliação
 
-1 - O Conselho Coordenador de Avaliação é composto pelo Secretário-Geral, que preside, pelos adjuntos do Secretário-Geral, pelos diretores de serviços, pelos dirigentes que reportam diretamente ao Secretário-Geral, pelo responsável pela área de Recursos Humanos e pelo representante do Sindicato dos Funcionários Parlamentares.
+1 - O Conselho Coordenador de Avaliação é composto pelo Secretário-Geral, que preside, pelos adjuntos do Secretário-Geral, pelos diretores, pelo responsável pela área de recursos humanos e pelo representante do Sindicato dos Funcionários Parlamentares.
 
 2 - Compete ao CCA:
 
 a) Garantir a seletividade da GEDAR através da fixação anual de critérios prévios à avaliação;
 
-b) Emitir parecer favorável relativamente às avaliações de Muito Bom ou de Insuficiente e quanto às avaliações de Inadequado atribuídas aos dirigentes;
+b) Emitir parecer favorável relativamente às avaliações iguais ou superiores a 9 valores ou iguais ou inferiores a 4,5 valores e quanto às avaliações de Inadequado atribuídas aos dirigentes;
 
-c) Aprovar as avaliações extraordinárias, designando, para tal, os respetivos avaliadores;
+c) Determinar os avaliados que reúnem condições para a avaliação extraordinária, designando, para tal, os respetivos avaliadores;
 
-d) Aprovar ou propor, consoante o caso, medidas de reconhecimento e compensação pelo desempenho a que corresponda a atribuição da menção de mérito excecional, bem como as consideradas adequadas ao acompanhamento e correção do desempenho insuficiente;
+d) Aprovar ou propor, consoante o caso, medidas de reconhecimento e compensação pelo desempenho, nos termos do artigo 16.º-A;
 
-e) Dar parecer, nos casos previstos nas alíneas b) e c), sobre as reclamações dos despachos de homologação das avaliações.
+e) Designar novo avaliador no caso de não homologação da avaliação pelo Secretário-Geral.
 
 3 - As deliberações que devam ser adotadas no âmbito do número anterior e que envolvam a apreciação de comportamentos ou de qualidades pessoais são tomadas por escrutínio secreto, devendo a respetiva fundamentação, quando exigida, ser produzida pelo Secretário-Geral em função da discussão anteriormente verificada.
+
+> Alterado pelo/a Artigo 2.º do/a [Resolução da Assembleia da República n.º 52/2019 - Diário da República n.º 68/2019, Série I de 2019-04-05](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/52-2019-122031278), em vigor a partir de 2019-04-06
