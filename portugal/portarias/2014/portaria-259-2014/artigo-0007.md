@@ -30,9 +30,11 @@ b) Subsistindo o empate, em função da mais elevada classificação final obtid
 
 c) (Revogada.)
 
-d) Subsistindo o empate, em função da mais elevada classificação final obtida no grau académico imediatamente inferior;
+d) (Revogada.)
 
 e) Subsistindo o empate, em função da data mais antiga e ordem de submissão da candidatura.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 103/2019 - Diário da República n.º 70/2019, Série I de 2019-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/103-2019-122050355), em vigor a partir de 2019-04-10
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 151/2018 - Diário da República n.º 101/2018, Série I de 2018-05-25](https://diariodarepublica.pt/dr/detalhe/portaria/151-2018-115392186), em vigor a partir de 2018-05-26
 
