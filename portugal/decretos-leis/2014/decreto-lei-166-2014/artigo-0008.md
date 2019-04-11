@@ -1,9 +1,15 @@
-###### Artigo 8.º — Recrutamento e seleção
+###### Artigo 8.º — Seleção de estagiários
 
-1 - O procedimento de recrutamento e seleção dos candidatos é da responsabilidade da entidade promotora do estágio.
+1 - O procedimento de seleção dos candidatos é da responsabilidade da entidade promotora do estágio.
 
-2 - Na seleção dos candidatos são aplicados os métodos da avaliação curricular e da entrevista individual.
+2 - O prazo para a conclusão do procedimento de seleção é fixado em quatro meses, contados a partir da data da publicitação do aviso de abertura.
 
-3 - Os termos da avaliação curricular referida no número anterior são estabelecidos na portaria prevista no artigo 22.º, cabendo à entidade promotora a respetiva parametrização e a definição da fórmula da avaliação curricular.
+3 - O prazo previsto no número anterior pode ser prorrogado, uma única vez, por um período não superior a 30 dias úteis, mediante despacho do membro do Governo responsável pela área da administração local, com possibilidade de delegação.
 
-4 - A entidade promotora pode, no âmbito do procedimento concursal publicitado, dar preferência aos candidatos residentes na área do município.
+4 - Na seleção dos candidatos são aplicados os métodos da avaliação curricular e da entrevista individual.
+
+5 - Os termos da avaliação curricular referida no número anterior são estabelecidos na portaria prevista no artigo 22.º, cabendo à entidade promotora a respetiva parametrização e a definição da fórmula da avaliação curricular.
+
+6 - A entidade promotora pode, no âmbito do procedimento concursal publicitado, dar preferência aos candidatos residentes na área do município.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2019 - Diário da República n.º 71/2019, Série I de 2019-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2019-122059234), em vigor a partir de 2019-04-11

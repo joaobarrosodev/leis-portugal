@@ -12,4 +12,8 @@ c) Efetuar o acompanhamento técnico e pedagógico do estagiário, supervisionan
 
 d) Efetuar o controlo da pontualidade e da assiduidade dos estagiários, dando conhecimento do resultado desse controlo à entidade responsável pelo processamento e pagamento dos valores pecuniários devidos aos estagiários.
 
-3 - Para efeitos do disposto na alínea d) do número anterior, é aplicável ao estagiário, com as devidas adaptações, o regime de faltas e de descanso diário e semanal previsto na Lei Geral do Trabalho em Funções Públicas, aprovada pela Lei n.º 35/2014, de 20 de junho.
+e) Dar conhecimento ao estagiário, por escrito, do plano individual de estágio, na data de celebração do contrato, e de todas as alterações que ocorram no decurso do estágio.
+
+3 - Para efeitos do disposto na alínea d) do número anterior, é aplicável ao estagiário, com as devidas adaptações, o regime de faltas e de descanso diário e semanal previsto na Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 46/2019 - Diário da República n.º 71/2019, Série I de 2019-04-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/46-2019-122059234), em vigor a partir de 2019-04-11

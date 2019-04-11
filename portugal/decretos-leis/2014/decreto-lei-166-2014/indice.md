@@ -20,7 +20,7 @@
 
 [Artigo 7.º — Candidaturas à frequência dos estágios](artigo-0007.md)
 
-[Artigo 8.º — Recrutamento e seleção](artigo-0008.md)
+[Artigo 8.º — Seleção de estagiários](artigo-0008.md)
 
 ### Capítulo III — Desenvolvimento do estágio
 
@@ -59,3 +59,5 @@
 [Artigo 22.º — Regulamentação](artigo-0022.md)
 
 [Artigo 23.º — Norma revogatória](artigo-0023.md)
+
+[Assinatura](assinatura.md)
