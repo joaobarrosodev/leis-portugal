@@ -38,7 +38,7 @@ e) Taxa de juro.
 
 5. O derivado deve ser identificado no campo 6 do quadro 2 do anexo utilizando um dos seguintes elementos, quando existam:
 
-a) Um código ISO 6166 de Número Internacional de Identificação de Títulos (ISIN) ou um Código Alternativo de Identificação de Instrumentos (AII), conforme aplicável, até à data de aplicação do ato delegado adotado pela Comissão nos termos do artigo 27.º, n.º 3, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/1580721b-ec8c-404c-8a04-615ac7a0d576.0015.02/DOC_1#E0001)).
+a) Um código ISO 6166 de Número Internacional de Identificação de Títulos (ISIN) ou um Código Alternativo de Identificação de Instrumentos (AII), conforme aplicável, até à data de aplicação do ato delegado adotado pela Comissão nos termos do artigo 27.º, n.º 3, do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/163045ec-a7cc-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)).
 
 b) Um ISIN a partir da data de aplicação do ato delegado adotado pela Comissão nos termos do artigo 27.º, n.º 3, do Regulamento (UE) n.º 600/2014.
 
@@ -58,24 +58,4 @@ e) Data de exercício ou de vencimento de um contrato de derivados especificada 
 
 f) O preço de exercício de uma opção, especificado com um máximo de 19 dígitos, com um máximo e cinco casas decimais e sem zeros à esquerda ou à direita. Como separador decimal deve ser utilizado um ponto final. Não são admitidos valores negativos. Se o instrumento for um futuro, o campo correspondente ao preço de exercício deve ser preenchido com um zero.
 
-7. Os derivados devem ser classificados no campo 4 do quadro 2 do anexo utilizando um código ISO 10692 da Classificação de Instrumentos Financeiros (CFI) para produtos identificados através de um código ISO 6166 ISIN ou de um código AII.
-
-8. Os derivados relativamente aos quais não esteja disponível um código ISO 6166 ISIN ou um código AII devem ser classificados através de um código atribuído. Esse código deve ser:
-
-a) Unívoco;
-
-b) Neutro;
-
-c) Fiável;
-
-d) De fonte aberta;
-
-e) Redimensionável;
-
-f) Acessível;
-
-g) Disponível a um custo razoável;
-
-h) Sujeito a um quadro de governação adequado.
-
-9. Até que o código a que se refere o n.º 8 seja aprovado pela ESMA, os derivados relativamente aos quais não esteja disponível um código ISO 6166 ISIN ou um código AII serão classificados utilizando um código ISO 10692 CFI.
+7. [**►M2**](http://publications.europa.eu/resource/celex/32019R0363) Os derivados devem ser classificados no campo 4 do quadro 2 do anexo utilizando um código ISO 10692 da Classificação de Instrumentos Financeiros (CFI).**◄**

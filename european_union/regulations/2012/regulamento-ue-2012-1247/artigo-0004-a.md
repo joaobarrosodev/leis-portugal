@@ -1,6 +1,6 @@
 ###### Artigo 4.º-A — Identificador de transação único
 
-1. Um relatório deve ser identificado através de um identificador de transação único global aprovado pela ESMA ou, na sua ausência, de um identificador de transação único acordado pelas contrapartes.
+1. Um relatório deve ser identificado através de um identificador de transação único acordado pelas contrapartes.
 
 2. Nos casos em que as contrapartes não cheguem a acordo sobre a entidade responsável por gerar o identificador de transação único a afetar ao relatório, as contrapartes devem determinar a entidade responsável por gerar um identificador de transação único em conformidade com as seguintes disposições:
 
