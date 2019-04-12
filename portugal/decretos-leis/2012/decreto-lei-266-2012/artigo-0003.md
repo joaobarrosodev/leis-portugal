@@ -56,6 +56,8 @@ vi) Promover e estimular processos de concentração empresarial em setores de a
 
 vii) Definir a estratégia para o conjunto de empresas participadas do IAPMEI, I.P.,assegurando a sua adequação às políticas públicas no âmbito da promoção da competitividade e do crescimento empresarial, bem como gerir e otimizar estrategicamente os instrumentos de natureza financeira ou outra.
 
+viii) Análise da situação económica e financeira das empresas no âmbito do Mecanismo de Alerta Precoce;
+
 f)Nos domínios do desenvolvimento de políticas públicas:
 
 i) Colaborar com os serviços, organismos e demais entidades competentes da Administração Pública na preparação de legislação relativa à regulação e regulamentação da atividade empresarial, nomeadamente a que tenha impacte nas PME;
@@ -97,5 +99,7 @@ j) No domínio das relações internacionais relativo à indústria e inovação
 i) Assegurar a participação do ME no quadro dos assuntos europeus no âmbito das suas competências, designadamente nos processos de transposição das diretivas e de execução de regulamentos, bem como dos processos de pré-contencioso e contencioso da União Europeia;
 
 ii) Propor e desenvolver atividades no âmbito da cooperação internacional, europeia e bilateral, designadamente com os países de língua oficial portuguesa, em articulação com os órgãos e serviços do Ministério dos Negócios Estrangeiros, no âmbito das suas competências.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 47/2019 - Diário da República n.º 72/2019, Série I de 2019-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2019-122074191), em vigor a partir de 2019-04-12
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 82/2014 - Diário da República n.º 96/2014, Série I de 2014-05-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2014-25343697), em vigor a partir de 2014-05-21
