@@ -12,4 +12,8 @@ d) Realização de operações de política monetária e de crédito intradiári
 
 e) Compilação estatística.
 
+f) Análise da situação económica e financeira das empresas.
+
 2 - A difusão da informação não prejudica a observância do dever de segredo bancário que protege a identificação individualizada de pessoas ou instituições e das respectivas operações.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 47/2019 - Diário da República n.º 72/2019, Série I de 2019-04-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/47-2019-122074191), em vigor a partir de 2019-04-12

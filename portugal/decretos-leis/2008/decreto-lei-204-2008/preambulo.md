@@ -19,5 +19,3 @@ Foi ouvida a Comissão Nacional de Protecção de Dados e o Banco de Portugal.
 Assim:
 
 No uso da autorização legislativa concedida pela Lei n.º 15/2008, de 18 de Março, e nos termos das alíneas a) e b) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 12.º, Decreto-Lei n.º 103/2025 - Diário da República n.º 175/2025, Série I de 2025-09-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/103-2025-935004232) Apesar de revogado, a regulamentação adotada ao abrigo do presente decreto-lei mantém-se em vigor até à entrada em vigor da regulamentação necessária à execução do regime da Central de Responsabilidades de Crédito, que consta do anexo ii do Decreto-Lei n.º 103/2025, de 11 de setembro.
