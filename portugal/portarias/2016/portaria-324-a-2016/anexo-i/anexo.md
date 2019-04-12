@@ -2,7 +2,7 @@
 
 [a que se refere a subalínea ii) da alínea a) do n.º 2 do artigo 7.º]
 
-a) «Condicionalidade», que abrange os requisitos legais de gestão e as normas em matéria de boas condições agrícolas e ambientais, em conformidade o despacho normativo n.º 6/2015, de 9 de fevereiro, alterada pelo despacho normativo n.º 16/2015, de 25 de agosto, em aplicação do artigo 93.º e o anexo II do Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro;
+a) 'Condicionalidade', que abrange os requisitos legais de gestão e as normas em matéria de boas condições agrícolas e ambientais, em conformidade o despacho normativo n.º 6/2015, de 20 de fevereiro, alterada pelo despacho normativo n.º 16/2015, de 25 de agosto, em aplicação do artigo 93.º e o anexo II do Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro;
 
 b) «Segurança no trabalho», que abrange as normas definidas na legislação comunitária e nacional relevante aplicável;
 
@@ -19,3 +19,5 @@ g) «Medidas ao nível da exploração agrícola ou florestal», previstas no pr
 h) «Primeira instalação de jovens agricultores», designadamente no que respeita às obrigações inerentes ao cumprimento do plano empresarial;
 
 i) «Requisitos mínimos das medidas agroambientais», estabelecidos no direito nacional a que se referem o n.º 3 do artigo 28.º e o n.º 2 do artigo 29.º do Regulamento (UE) n.º 1305/2013, designadamente o requisito legal de gestão constante do despacho normativo n.º 6/2015, de 20 de fevereiro, definidos no anexo III da Portaria n.º 151/2016, de 25 de maio.
+
+> Alterado pelo/a [Portaria n.º 109/2019 - Diário da República n.º 72/2019, Série I de 2019-04-11](https://diariodarepublica.pt/dr/detalhe/portaria/109-2019-122074197), em vigor a partir de 2019-04-12

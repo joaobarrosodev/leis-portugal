@@ -12,7 +12,9 @@
 
 6 - O incumprimento, à data da apresentação do último pedido de pagamento, de um ou mais dos critérios de seleção contratualmente fixados como condicionantes de verificação obrigatória, determina a redução dos pagamentos efetuados ou a pagar em 25 %, incluindo a perda de majoração associada, quando aplicável.
 
-7 - A não comprovação do início da execução física da operação no prazo previsto na alínea o) do n.º 1 do artigo 16.º ou no n.º 2 do artigo 16.º, quando aplicável, constitui fundamento suscetível de determinar a revogação do apoio à operação.
+7 - A não comprovação do início da execução física da operação no prazo previsto na alínea m) do n.º 1 do artigo 9.º ou no n.º 2 do artigo 9.º, quando aplicável, constitui fundamento suscetível de determinar a revogação do apoio à operação.
+
+> Retificado pelo/a [Declaração de Retificação n.º 40/2018 - Diário da República n.º 239/2018, Série I de 2018-12-12](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-2018-117343947), em vigor a partir de 2018-11-27
 
 > Alterado pelo/a Artigo 21.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 

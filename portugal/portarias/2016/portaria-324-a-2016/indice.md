@@ -88,6 +88,6 @@
 
 [Anexo III — Despesas elegíveis e não elegíveis](anexo-iii/anexo.md)
 
-[Anexo IV — Modelo de declaração](anexo-iv/anexo.md)
+[Anexo IV — Tabela normalizada de custos unitários](anexo-iv/anexo.md)
 
 [Anexo V — Reduções e exclusões](anexo-v/anexo.md)

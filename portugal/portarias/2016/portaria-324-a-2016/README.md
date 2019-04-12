@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-11-11 | Portaria n.º 343/2017 |
 | 2018-04-03 | Portaria n.º 92/2018 |
 | 2018-11-27 | Declaração de Retificação n.º 40/2018 e mais 1 ato |
+| 2019-04-12 | Portaria n.º 109/2019 |
