@@ -246,7 +246,7 @@
 
 ### Lista de associações ou organizações profissionais que preenchem as condições do n.º 2 do artigo 3.º
 
-[IRLANDA (^33^)](anexo-i/irlanda-33.md)
+[IRLANDA (^11^)](anexo-i/irlanda-11.md)
 
 [REINO UNIDO](anexo-i/reino-unido.md)
 
@@ -320,7 +320,7 @@
 
 [5.3.3. Títulos de formação de dentistas especialistas](anexo-v/5-3-3-titulos-de-formacao-de-dentistas-especialistas.md)
 
-### V. 4. VETERINÁRIO
+### V.4. VETERINÁRIO
 
 [5.4.1. Programa de estudos para os veterinários](anexo-v/5-4-1-programa-de-estudos-para-os-veterinarios.md)
 
@@ -330,7 +330,7 @@
 
 [5.5.1. Programa de estudos para as parteiras (Vias de formação I e II)](anexo-v/5-5-1-programa-de-estudos-para-as-parteiras-vias-de-formacao.md)
 
-[5.5.2 Títulos de formação de parteira](anexo-v/5-5-2-titulos-de-formacao-de-parteira.md)
+[5.5.2. Títulos de formação de parteira](anexo-v/5-5-2-titulos-de-formacao-de-parteira.md)
 
 ### V.6. FARMACÊUTICO
 
@@ -358,71 +358,27 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0001)) JO C 181 E de 30.7.2002, p. 183.
+> ([^1^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0002)) JO C 61 de 14.3.2003, p. 67.
+> ([^2^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 201 de 31.7.2002, p. 37.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 11 de Fevereiro de 2004 (JO C 97 E de 22.4.2004, p. 230), posição comum do Conselho de 21 de Dezembro de 2004 (JO C 58 E de 8.3.2005, p. 1) e posição do Parlamento Europeu de 11 de Maio de 2005 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 6 de Junho de 2005.
+> ([^3^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0004)) JO L 178 de 17.7.2000, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0005)) JO L 19 de 24.1.1989, p. 16. Directiva alterada pela Directiva 2001/19/CE do Parlamento Europeu e do Conselho (JO L 206 de 31.7.2001, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO C 111 de 6.5.2008, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0006)) JO L 209 de 24.7.1992, p. 25. Directiva com a última redacção que lhe foi dada pela Decisão 2004/108/CE da Comissão (JO L 32 de 5.2.2004, p. 15).
+> ([^6^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 376 de 27.12.2006, p. 36.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0007)) JO L 201 de 31.7.1999, p. 77.
+> ([^7^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0008)) JO L 176 de 15.7.1977, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^8^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 274 de 20.10.2009, p. 36.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0009)) JO L 176 de 15.7.1977, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
+> ([^9^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 53 de 26.2.2011, p. 66.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0010)) JO L 233 de 24.8.1978, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
+> ([^10^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 79 de 20.3.2007, p. 38.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0011)) JO L 233 de 24.8.1978, p. 10. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0012)) JO L 362 de 23.12.1978, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0013)) JO L 362 de 23.12.1978, p. 7. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0014)) JO L 33 de 11.2.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0015)) JO L 33 de 11.2.1980, p. 8. Directiva com a última redacção que lhe foi dada pela Directiva 2001/19/CE.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0016)) JO L 223 de 21.8.1985, p. 15. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0017)) JO L 253 de 24.9.1985, p. 34. Directiva com a redacção que lhe foi dada pela Directiva 2001/19/CE.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0018)) JO L 253 de 24.9.1985, p. 37. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0019)) JO L 165 de 7.7.1993, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) N.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
-
-> ([^20^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0020)) JO L 184 de 17.7.1999, p. 23 (rectificação: JO L 269 de 19.10.1999, p. 45).
-
-> ([^21^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0021)) JO L 78 de 26.3.1977, p. 17. Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0022)) JO L 77 de 14.3.1998, p. 36. Directiva alterada pelo Acto de Adesão de 2003.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0023)) JO L 281 de 23.11.1995, p. 31.
-
-> ([^24^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0024)) JO L 201 de 31.7.2002, p. 37.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0025)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^26^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0026)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
-
-> ([^27^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0027)) JO C 111 de 6.5.2008, p. 1.
-
-> ([^28^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0028)) JO L 376 de 27.12.2006, p. 36.
-
-> ([^29^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0029)) JO L 13 de 19.1.2000, p. 12.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0030)) JO L 274 de 20.10.2009, p. 36.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0031)) JO L 53 de 26.2.2011, p. 66.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0032)) JO L 79 de 20.3.2007, p. 38.
-
-> ([^33^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0033)) Os nacionais da Irlanda são também membros das seguintes associações ou organizações do Reino Unido:
+> ([^11^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Os nacionais da Irlanda são também membros das seguintes associações ou organizações do Reino Unido:
 
 > Institute of Chartered Accountants in England and Wales
 
@@ -442,4 +398,4 @@
 
 > Chartered Institute of Building.
 
-> ([^34^](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#src.E0034)) Somente para efeitos da actividade de verificação de contas.
+> ([^12^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Somente para efeitos da actividade de verificação de contas.

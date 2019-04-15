@@ -5,7 +5,7 @@
 | België/Belgique/Belgie | Bijzondere beroepstitel van geneesheer-specialist/Titre professionnel particulier de médecin spécialiste | Minister bevoegd voor Volksgezondheid/Ministre de la Santé publique | 20.12.1976 |
 | България | Свидетелство за призната специалност | Университет | 1.1.2007 |
 | Česká republika | Diplom o specializaci | Ministerstvo zdravotnictví | 1.5.2004 |
-| Danmark | Bevis for tilladelse til at betegne sig som speciallæge | Sundhedsstyrelsen | 20.12.1976 |
+| Danmark | Bevis for tilladelse til at betegne sig som speciallæge | Sundhedsstyrelsen Styrelsen for Patientsikkerhed | 20.12.1976 |
 | Deutschland | Fachärztliche Anerkennung | Landesärztekammer | 20.12.1976 |
 | Eesti | Residentuuri lõpetamist tõendav tunnistus Residentuuri lõputunnistus eriarstiabi erialal | Tartu Ülikool | 1.5.2004 |
 | Ελλάς | Τίτλος Ιατρικής Ειδικότητας | 1. Περιφέρεια 2. Νομαρχιακή Αυτοδιοίκηση 3. Νομαρχία | 1.1.1981 |
@@ -23,10 +23,10 @@
 | Magyarország | Szakorvosi bizonyítvány | Nemzeti Vizsgabizottság | 1.5.2004 |
 | Malta | Ċertifikat ta' Speċjalista Mediku | Kumitat ta' Approvazzjoni dwar Speċjalisti | 1.5.2004 |
 | Nederland | Bewijs van inschrijving in een Specialistenregister | — Medische Specialisten Registratie Commissie (MSRC) van de Koninklijke Nederlandsche Maatschappij tot bevordering der Geneeskunst — Sociaal-Geneeskundigen Registratie Commissie (SGRC) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst | 20.12.1976 |
-| Diploma geneeskundig specialist | — Registratiecommissie Geneeskundig Specialisten (RGS) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst [(^1^)](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#E0040) |  |  |
+| Diploma geneeskundig specialist | — Registratiecommissie Geneeskundig Specialisten (RGS) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst [(^1^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0021) |  |  |
 | Österreich | Facharztdiplom | Österreichische Ärztekammer | 1.1.1994 |
 | Polska | Dyplom uzyskania tytułu specjalisty | Centrum Egzaminów Medycznych | 1.5.2004 |
-| Portugal | Título de especialista | Ordem dos Médicos | 1.1.1986 |
+| Portugal | Titulo de especialista | Ordem dos Médicos | 1.1.1986 |
 | România | Certificat de medic specialist | Ministerul Sănătății | 1.1.2007 |
 | Slovenija | Potrdilo o opravljenem specialističnem izpitu | 1. Ministrstvo za zdravje 2. Zdravniška zbornica Slovenije | 1.5.2004 |
 | Slovensko | Diplom o špecializácii | 1. Slovenská zdravotnícka univerzita 2. Univerzita Komenského v Bratislave 3. Univerzita Pavla Jozefa Šafárika v Košiciach | 1.5.2004 |

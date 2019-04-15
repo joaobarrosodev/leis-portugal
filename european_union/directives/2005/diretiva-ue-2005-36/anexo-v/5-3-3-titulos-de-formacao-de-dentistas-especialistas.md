@@ -2,15 +2,15 @@
 
 | País | Título de formação | Organismo que concede o título de formação | Data de referência |
 | --- | --- | --- | --- |
-| België/ Belgique/ Belgien |  |  |  |
+| België/Belgique/Belgien |  |  |  |
 | България | Свидетелство за призната специалност по «Орална хирургия» | Факултет по дентална медицина към Медицински университет | 1.1.2007 |
 | Česká republika | Diplom o specializaci (v oboru orální a maxilofaciální chirurgie) | 1. Institut postgraduálního vzdělávání ve zdravotnictví 2. Ministerstvo zdravotnictví | 19.7.2007 |
-| Danmark | Bevis for tilladelse til at betegne sig som specialtandlæge i tand-, mund- og kæbekirurgi | Sundhedsstyrelsen | 28.1.1980 |
+| Danmark | Bevis for tilladelse til at betegne sig som specialtandlæge i tand-, mund- og kæbekirurgi | Sundhedsstyrelsen Styrelsen for Patientsikkerhed | 28.1.1980 |
 | Deutschland | Fachzahnärztliche Anerkennung für Oralchirurgie/Mundchirurgie | Landeszahnärztekammer | 28.1.1980 |
 | Eesti |  |  |  |
-| Ελλάς | Τίτλoς Οδovτιατρικής ειδικότητας της Γvαθoχειρoυργικής (até 31 de dezembro de 2002) | — Περιφέρεια — Νoμαρχιακή Αυτoδιoίκηση — Νoμαρχία | 1.1.2003 |
+| Ελλάς | Τίτλος Οδοντιατρικής ειδικότητας της Γναθοχειρουργικής (up to 31.12.2002) | — Περιφέρεια — Νομαρχιακή Αυτοδιοίκηση — Νομαρχία | 1.1.2003 |
 | España |  |  |  |
-| France |  |  |  |
+| France | Diplôme d'études spécialisées de chirurgie orale | Universités | 31.03.2011 |
 | Hrvatska |  |  |  |
 | Ireland | Certificate of specialist dentist in oral surgery | Competent authority recognised for this purpose by the competent minister | 28.1.1980 |
 | Italia | Diploma di specialista in Chirurgia Orale | Università | 21.5.2005 |
@@ -26,20 +26,20 @@
 | Portugal | Título de Especialista em Cirurgia Oral | Ordem dos Médicos Dentistas (OMD) | 4.6.2008 |
 | România | Certificatul de specialist în Chirurgie dento-alveolară | Ministerul Sănătății | 17.12.2008 |
 | Slovenija | Potrdilo o opravljenem specialističnem izpitu iz oralne kirurgije | 1. Ministrstvo za zdravje 2. Zdravniška zbornica Slovenije | 1.5.2004 |
-| Slovensko | Diplom o špecializácii v špecializačnom odbore maxilofaciálna chirurgia | — Slovenská zdravotnícka univerzita — Univerzita Pavla Jozefa Šafárika v Košiciach | 17.12.2008 |
-| Suomi/Finland | Erikoishammaslääkärin tutkinto, suu-ja leukakirurgia / Specialtandläkarexamen, oral och maxillofacial kirurgi | Yliopisto | 1.1.1994 |
+| Slovensko | Diplom o špecializácii v špecializačnom odbore maxilofaciálna chirurgia | Univerzita | 17.12.2008 |
+| Suomi/Finland | Erikoishammaslääkärin tutkinto, suu-ja leukakirurgia/Specialtandläkarexamen, oral och maxillofacial kirurgi | Yliopisto | 1.1.1994 |
 | Sverige | Bevis om specialistkompetens i oral kirurgi | Socialstyrelsen | 1.1.1994 |
 | United Kingdom | Certificate of completion of specialist training in oral surgery | Competent authority recognised for this purpose | 28.1.1980 |
 
 | País | Título de formação | Organismo que concede o título de formação | Data de referência |
 | --- | --- | --- | --- |
-| België/ Belgique/ Belgien | Titre professionnel particulier de dentiste spécialiste en orthodontie/ Bijzondere beroepstitel van tandarts specialist in de orthodontie | Ministre de la Santé publique/ Minister bevoegd voor Volksgezondheid | 27.1.2005 |
+| België/Belgique/Belgien | Titre professionnel particulier de dentiste spécialiste en orthodontie/Bijzondere beroepstitel van tandarts specialist in de orthodontie | Ministre de la Santé publique/Minister bevoegd voor Volksgezondheid | 27.1.2005 |
 | България | Свидетелство за призната специалност по «Ортодонтия» | Факултет по дентална медицина към Медицински университет | 1.1.2007 |
 | Česká republika | Diplom o specializaci (v oboru ortodoncie) | 1. Institut postgraduálního vzdělávání ve zdravotnictví 2. Ministerstvo zdravotnictví | 19.7.2007 |
-| Danmark | Bevis for tilladelse til at betegne sig som specialtandlæge i ortodonti | Sundhedsstyrelsen | 28.1.1980 |
+| Danmark | Bevis for tilladelse til at betegne sig som specialtandlæge i ortodonti | Sundhedsstyrelsen Styrelsen for Patientsikkerhed | 28.1.1980 |
 | Deutschland | Fachzahnärztliche Anerkennung für Kieferorthopädie | Landeszahnärztekammer | 28.1.1980 |
 | Eesti | Residentuuri lõputunnistus ortodontia erialal Ortodontia residentuuri lõpetamist tõendav tunnistus | Tartu Ülikool | 1.5.2004 |
-| Ελλάς | Τίτλoς Οδovτιατρικής ειδικότητας της Ορθoδovτικής | — Περιφέρεια — Νoμαρχιακή Αυτoδιoίκηση — Νoμαρχία | 1.1.1981 |
+| Ελλάς | Τίτλος Οδοντιατρικής ειδικότητας της Ορθοδοντικής | — Περιφέρεια — Νομαρχιακή Αυτοδιοίκηση — Νομαρχία | 1.1.1981 |
 | España |  |  |  |
 | France | Titre de spécialiste en orthodontie | Conseil National de l'Ordre des chirurgiens dentistes | 28.1.1980 |
 | Hrvatska |  |  |  |
@@ -57,7 +57,7 @@
 | Portugal | Título de Especialista em Ortodontia | Ordem dos Médicos Dentistas (OMD) | 4.6.2008 |
 | România | Certificatul de specialist în Ortodonție și Ortopedie dento-facială | Ministerul Sănătății | 17.12.2008 |
 | Slovenija | Potrdilo o opravljenem specialističnem izpitu iz čeljustne in zobne ortopedije | 1. Ministrstvo za zdravje 2. Zdravniška zbornica Slovenije | 1.5.2004 |
-| Slovensko | Diplom o špecializácii v špecializačnom odbore čeľustná ortopédia | Slovenská zdravotnícka univerzita | 17.12.2008 |
-| Suomi/Finland | Erikoishammaslääkärin tutkinto, hampaiston oikomishoito/ Specialtand-läkarexamen, tandreglering | Yliopisto | 1.1.1994 |
+| Slovensko | Diplom o špecializácii v špecializačnom odbore čeľustná ortopédia | Univerzita | 17.12.2008 |
+| Suomi/Finland | Erikoishammaslääkärin tutkinto, hampaiston oikomishoito/Specialtand-läkarexamen, tandreglering | Yliopisto | 1.1.1994 |
 | Sverige | Bevis om specialistkompetens i ortodonti | Socialstyrelsen | 1.1.1994 |
-| United Kingdom | Certificate of Completion of specialist training in orthodontics | Competent authority recognised for this purpose | 28.1.1980 |
+| United Kingdom | Certificate of Completion of specialist training in orthodontics | Competent authority recognised for this purpose | 28.1.1980. |

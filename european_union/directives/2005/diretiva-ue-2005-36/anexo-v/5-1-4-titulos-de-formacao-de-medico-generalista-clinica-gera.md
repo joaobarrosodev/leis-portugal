@@ -8,7 +8,7 @@
 | Danmark | Bevis for tilladelse til at betegne sig som speciallæge i almen medicin | Alment praktiserende læge/Speciallæge i almen medicin | 31.12.1994 |
 | Deutschland | Zeugnis über die spezifische Ausbildung in der Allgemeinmedizin | Facharzt/Fachärztin für Allgemeinmedizin | 31.12.1994 |
 | Eesti | Residentuuri lõpetamist tõendav tunnistus Diplom peremeditsiini erialal | Perearst | 1.5.2004 |
-| Ελλάδα | Τίτλος ιατρικής ειδικότητας γενικής ιατρικής | Iατρός με ειδικότητα γενικής ιατρικής | 31.12.1994 |
+| Ελλάς | Τίτλος ιατρικής ειδικότητας γενικής ιατρικής | Ιατρός με ειδικότητα γενικής ιατρικής | 31.12.1994 |
 | España | Título de especialista en medicina familiar y comunitaria | Especialista en medicina familiar y comunitaria | 31.12.1994 |
 | France | Diplômes d'études spécialisées de médecine générale accompagnés du diplôme d'Etat de docteur en médecine | Médecin qualifié en médecine générale | 31.12.1994 |
 | Hrvatska | Diploma o specijalističkom usavršavanju | specijalist obiteljske medicine | 1.7.2013 |
@@ -20,9 +20,9 @@
 | 2. Rezidentūros pažymėjimas (šeimos gydytojo profesinė kvalifikacija) | Šeimos gydytojas |  |  |
 | Luxembourg | Diplôme de formation spécifique en medicine générale | Médecin généraliste | 31.12.1994 |
 | Magyarország | Háziorvostan szakorvosa bizonyítvány | Háziorvostan szakorvosa | 1.5.2004 |
-| Malta | Tabib tal-familja | Mediċina tal-familja | 1.5.2004 |
+| Malta | Ċertifikat ta' Speċjalista Mediku fil-Mediċina tal-Familja | Tabib Speċjalista fil-Mediċina tal-Familja | 1.5.2004 |
 | Nederland | Certificaat van inschrijving in een specialistenregister van huisartsen | Huisarts, Verpleeghuisarts en arts voor verstandelijk gehandicapte Registratie Commissie (HVRC) | 31.12.1994 |
-| Diploma geneeskundig specialist | Registratiecommissie Geneeskundig Specialisten (RGS) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst [(^1^)](http://publications.europa.eu/resource/cellar/6b487d16-d149-4f67-b318-5709d9a8c3f2.0015.02/DOC_1#E0090) |  |  |
+| Diploma geneeskundig specialist | Registratiecommissie Geneeskundig Specialisten (RGS) van de Koninklijke Nederlandsche Maatschappij tot Bevordering der Geneeskunst [(^1^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0101) |  |  |
 | Österreich | Diplom über die besondere Ausbildung in der Allgemeinmedizin | Arzt für Allgemeinmedizin | 31.12.1994 |
 | Polska | Dyplom uzyskania tytułu specjalisty w dziedzinie medycyny rodzinnej | Specjalista w dziedzinie medycyny rodzinnej | 1.5.2004 |
 | Portugal | Título de especialista em medicina geral e familiar | Especialista em medicina geral e familiar | 31.12.1994 |
