@@ -27,3 +27,5 @@ b) Conservar os elementos previstos na alínea a) durante 20 anos;
 c) Enviar à DGE, no prazo de 45 dias após o fim de cada ano civil e nas datas referidas nos n.os 2 e 3 do artigo 7.º, uma declaração que especifique os tipos de motor e as famílias de motores, juntamente com os respectivos números de identificação dos motores que pretende produzir a partir da respectiva data.
 
 6 - Para efeitos de controlo dos números de identificação, a pedido da DGE, o fabricante deve apresentar todas as informações necessárias relacionadas com os seus clientes, acompanhadas dos números de identificação dos motores produzidos, nos termos da alínea a) do n.º 5.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

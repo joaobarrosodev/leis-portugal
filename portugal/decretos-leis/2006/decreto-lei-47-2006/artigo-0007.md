@@ -15,3 +15,5 @@ c) 1 de Agosto de 2007, no que diz respeito às classes de motores SH:1, SH:2 e 
 d) 1 de Agosto de 2008, no que diz respeito à classe de motores SH:3.
 
 4 - Os poluentes gasosos emitidos pelos motores de ignição comandada são medidos através dos métodos de ensaio descritos no anexo V do presente diploma, do qual faz parte integrante, utilizando-se para o efeito o combustível de referência especificado no anexo IV do presente diploma, do qual faz parte integrante.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

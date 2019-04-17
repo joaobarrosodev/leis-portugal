@@ -39,3 +39,5 @@ f) Enviar às autoridades de homologação dos outros Estados membros, no prazo 
 g) Notificar as autoridades de homologação dos outros Estados membros das medidas tomadas ao abrigo do n.º 4 do artigo 10.º
 
 5 - Cabe à DGE o acompanhamento da aplicação global deste diploma, nomeadamente no que se refere à sua adaptação ao progresso técnico, em cooperação com os outros organismos nacionais envolvidos e com a Comissão Europeia.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

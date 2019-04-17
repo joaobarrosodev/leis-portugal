@@ -312,4 +312,6 @@ Coletor de partículas.
 
 7.2 - Se os motores de uma família possuírem outras características variáveis que possam ser consideradas como afetando as emissões de escape, essas características devem também ser identificadas e tidas em conta na seleção do motor precursor.
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 28/2014 - Diário da República n.º 37/2014, Série I de 2014-02-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2014-572626), em vigor a partir de 2014-02-22

@@ -469,3 +469,5 @@ Válvula de esfera B V (facultativa). - A válvula de esfera deve ter um diâmet
 Nota. - Se a temperatura ambiente na vizinhança de PSP, PTT, SDT e FH for inferior a 293 K (20ºC), devem-se tomar precauções para evitar perdas de partículas nas paredes frias dessas peças. Assim, recomenda-se aquecer e ou isolar essas peças dentro dos limites dados nas descrições respectivas. Recomenda-se também que a temperatura à superfície do filtro durante a recolha não seja inferior a 293 K (20ºC).
 
 A cargas de motor elevadas, as peças acima indicadas podem ser arrefecidas por um meio não agressivo, tal como um ventilador de circulação, desde que a temperatura do fluido de arrefecimento não seja inferior a 293 K (20ºC).
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

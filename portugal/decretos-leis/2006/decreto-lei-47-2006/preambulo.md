@@ -13,3 +13,5 @@ O presente diploma transpõe para a ordem jurídica interna a Directiva n.º <a 
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
+
+> Nota: [Artigo 16.º, Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905) É revogado o Decreto-Lei n.º 47/2006, de 27 de fevereiro, sem prejuízo do disposto na alínea d) do n.º 3 do artigo 3.º e dos n.os 1 a 3 do artigo 14.º do Decreto-Lei n.º 50/2019. de 16 de abril.
