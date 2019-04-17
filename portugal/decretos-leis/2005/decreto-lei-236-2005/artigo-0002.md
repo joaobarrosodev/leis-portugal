@@ -43,3 +43,5 @@ e) Embarcações militares;
 f) Embarcações de pesca inscritas no registo comunitário de embarcações de pesca;
 
 g) Navios de mar, incluindo rebocadores e empurradores marítimos que operem, ou tenham a sua base em águas flúvio-marítimas ou, temporariamente, em vias navegáveis interiores, na condição de possuírem um certificado de navegação ou segurança válido, definido no n.º 1.10 do anexo I ao presente decreto-lei.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

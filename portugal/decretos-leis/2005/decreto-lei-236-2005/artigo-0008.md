@@ -11,3 +11,5 @@ b) 31 de Dezembro de 2009 para os motores com potência superior ou igual a 75 k
 c) 31 de Dezembro de 2010 para os motores com potência superior ou igual a 37 kW mas inferior a 75 kW, denominada por categoria J;
 
 d) 31 de Dezembro de 2009 para os motores com potência superior ou igual a 19 kW mas inferior a 37 kW, denominada por categoria K.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

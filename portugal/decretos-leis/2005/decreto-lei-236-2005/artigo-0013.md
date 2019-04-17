@@ -6,4 +6,6 @@
 
 3 - Os motores de ignição por compressão destinados a uma utilização diferente da propulsão de automotoras ferroviárias e embarcações de navegação interior podem ser colocados no mercado ao abrigo do regime flexível de acordo com o procedimento descrito no anexo xii do presente decreto-lei desde que satisfaçam os requisitos exigíveis previstos no artigo 7.º
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 258/2012 - Diário da República n.º 232/2012, Série I de 2012-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2012-190627), em vigor a partir de 2012-12-01

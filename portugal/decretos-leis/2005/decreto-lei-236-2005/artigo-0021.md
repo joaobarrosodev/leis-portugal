@@ -31,3 +31,5 @@ b) Ter sido armazenados na Comunidade Europeia dentro do prazo aplicável.
 6 - O regime de isenção previsto nos n.os 2, 3 e 4 fica limitado a um período de 12 meses a contar da data em que os motores foram sujeitos a este regime.
 
 7 - A DGE emitirá para cada motor isento, nos termos dos n.os 2 e seguintes, um certificado de conformidade em que se faz uma anotação especial relativa à isenção.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

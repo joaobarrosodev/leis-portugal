@@ -49,3 +49,5 @@ c) Informar o fabricante de equipamentos de origem da decisão relativa ao pedid
 6 - A DGE deve reconhecer que as homologações e, quando aplicável, as marcas de homologação correspondentes, referidas no anexo XI ao presente decreto-lei, são conformes com o presente decreto-lei.
 
 7 - Cabe à DGE o acompanhamento da aplicação global deste decreto-lei, nomeadamente no que se refere à sua adaptação ao progresso técnico, em cooperação com os outros organismos nacionais envolvidos e com a Comissão Europeia.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

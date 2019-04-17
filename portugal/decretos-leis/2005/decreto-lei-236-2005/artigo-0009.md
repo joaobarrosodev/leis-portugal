@@ -25,3 +25,5 @@ d) 31 de Dezembro de 2011 para os motores com potência superior ou igual a 37 k
 a) 31 de Dezembro de 2012 para os motores com potência superior ou igual 130 kW mas inferior ou igual a 560 kW, denominada por categoria Q;
 
 b) 30 de Setembro de 2013 para os motores com potência superior ou igual a 56 kW mas inferior a 130 kW, denominada por categoria R.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

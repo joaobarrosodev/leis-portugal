@@ -38,4 +38,6 @@ a) Solicitar à autoridade de homologação a autorização para a utilização 
 
 b) Cumprir as disposições previstas no n.º 1 do anexo XII ao presente decreto-lei.
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 258/2012 - Diário da República n.º 232/2012, Série I de 2012-11-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/258-2012-190627), em vigor a partir de 2012-12-01

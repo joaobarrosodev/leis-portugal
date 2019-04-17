@@ -11,3 +11,5 @@ c) 31 de Dezembro de 2005 para os motores de cilindrada igual ou superior a 1,2 
 d) 31 de Dezembro de 2006 para os motores de cilindrada igual ou superior a 2,5 l mas inferior a 5 l por cilindro, denominada por categoria V1:4;
 
 e) 31 de Dezembro de 2007 para os motores de cilindrada igual ou superior a 5 l por cilindro, denominada por categoria V2.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

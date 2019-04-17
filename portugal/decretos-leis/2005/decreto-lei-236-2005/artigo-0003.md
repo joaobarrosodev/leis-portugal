@@ -39,3 +39,5 @@ r) «Regime flexível» o procedimento que permite a um fabricante de motores, d
 s) «Serviço técnico» a organização ou organizações e organismo ou organismos designados como laboratórios de ensaios para efectuar os ensaios ou inspecções em nome da autoridade de homologação;
 
 t) «Tipo de motor» a categoria de motores que não diferem no tocante às características essenciais dos motores referidas no apêndice 1 do anexo II ao presente decreto-lei.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

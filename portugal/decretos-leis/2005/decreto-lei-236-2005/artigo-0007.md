@@ -5,3 +5,5 @@
 2 - A determinação dos valores limites de emissões poluentes e partículas dos motores é realizada segundo o método de ensaio previsto no anexo III a este decreto-lei e medido pelos métodos descritos no anexo V a este decreto-lei.
 
 3 - O combustível de referência para os ensaios referidos no n.º 2 é o indicado no anexo IV a este decreto-lei.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 50/2019 - Diário da República n.º 75/2019, Série I de 2019-04-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/50-2019-122110905), em vigor a partir de 2019-04-17

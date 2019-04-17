@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-03-31 | Decreto-Lei n.º 46/2011 |
 | 2012-12-01 | Decreto-Lei n.º 258/2012 |
 | 2014-02-22 | Decreto-Lei n.º 28/2014 |
+| 2019-04-17 | Decreto-Lei n.º 50/2019 |
