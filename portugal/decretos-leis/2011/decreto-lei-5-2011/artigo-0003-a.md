@@ -10,4 +10,8 @@
 
 5 - O desconto à tarifa referido no número anterior é apurado mediante somatório de 0,3 % por cada período de seis meses iniciado entre 31 de dezembro de 2016 e a data de emissão da licença de exploração da respetiva central.
 
+5 - O desconto à tarifa referido no número anterior é apurado mediante o somatório de 0,3 % por cada período de seis meses iniciado entre 31 de dezembro de 2016 e a data em que a licença de exploração inicia a produção de efeitos ou, quando existam, a data da autorização para exploração em regime experimental ou da autorização provisória de exploração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2019 - Diário da República n.º 73/2019, Série I de 2019-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2019-122086329), em vigor a partir de 2019-04-17, produz efeitos a partir de 2018-12-31
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 166/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2015-70064732), em vigor a partir de 2015-08-26

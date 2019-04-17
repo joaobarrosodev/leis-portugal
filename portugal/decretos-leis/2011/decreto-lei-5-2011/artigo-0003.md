@@ -6,9 +6,9 @@
 
 a) Estejam em funcionamento no momento de entrada em vigor do presente decreto-lei;
 
-b) Entrem em exploração até 31 de dezembro de 2018; ou
+b) Entrem em exploração até 31 de dezembro de 2019; ou
 
-c) Entrem em exploração até 31 de dezembro de 2019, quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável.
+c) Entrem em exploração até 31 de dezembro de 2020, quando o estabelecimento da central dependa de prévia avaliação de impacte ambiental ou avaliação de incidências ambientais, nos termos da legislação aplicável.
 
 3 - Às centrais dedicadas de biomassa referidas na alínea a) do número anterior o coeficiente previsto no n.º 1 aplica-se a partir de 1 de Janeiro de 2013.
 
@@ -27,6 +27,10 @@ d) Licença de produção válida, tendo sida requerida pelo promotor até 31 de
 e) Constituição de caução adicional à ordem da DGEG, no valor de (euro) 5.000 por cada MW de capacidade de injeção constante na licença de produção.
 
 6 - A caução referida na alínea e) do número anterior é devolvida ao requerente, a seu pedido, nos três meses subsequentes à emissão da licença de exploração.
+
+7 - Para efeitos do disposto no presente decreto-lei, entende-se por data de entrada em exploração a data em que se inicia a produção de efeitos da licença de exploração ou, quando exista, a data da autorização para exploração em regime experimental ou da autorização provisória de exploração.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 48/2019 - Diário da República n.º 73/2019, Série I de 2019-04-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2019-122086329), em vigor a partir de 2019-04-17, produz efeitos a partir de 2018-12-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 166/2015 - Diário da República n.º 163/2015, Série I de 2015-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/166-2015-70064732), em vigor a partir de 2015-08-26
 
