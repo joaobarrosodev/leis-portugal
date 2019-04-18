@@ -10,7 +10,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 4. «Beneficiário», a pessoa singular ou colectiva que é a destinatária prevista dos fundos objecto de uma operação de pagamento;
 
-5. «Prestador de serviços de pagamento», qualquer das categorias de pessoas colectivas referidas no n.º 1 do artigo 1.º da Directiva 2007/64/CE e as pessoas singulares ou colectivas referidas no artigo 26.º dessa directiva, com excepção das instituições enumeradas no artigo 2.º da Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^6^](http://publications.europa.eu/resource/cellar/c7790d0a-c332-4dd2-8257-b2576cb6b9dd.0019.03/DOC_1#E0006)), que beneficiem da renúncia de um Estado-Membro exercida ao abrigo do n.º 3 do artigo 2.º da Directiva 2007/64/CE;
+5. «Prestador de serviços de pagamento», qualquer das categorias de pessoas colectivas referidas no n.º 1 do artigo 1.º da Directiva 2007/64/CE e as pessoas singulares ou colectivas referidas no artigo 26.º dessa directiva, com excepção das instituições enumeradas no artigo 2.º da Directiva 2006/48/CE do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativa ao acesso à actividade das instituições de crédito e ao seu exercício ([^1^](http://publications.europa.eu/resource/cellar/eed4e6b3-a264-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), que beneficiem da renúncia de um Estado-Membro exercida ao abrigo do n.º 3 do artigo 2.º da Directiva 2007/64/CE;
 
 6. «Utilizador de serviços de pagamento», a pessoa singular ou colectiva que utiliza um serviço de pagamento na qualidade de ordenante ou de beneficiário ou em ambas as qualidades;
 
@@ -20,11 +20,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 9. «Encargo», o montante cobrado por um prestador de serviços de pagamento ao utilizador do serviço de pagamento e directa ou indirectamente associado à operação de pagamento;
 
-10. «Fundos», notas de banco e moedas, moeda escritural e moeda eletrónica, na aceção do artigo 2.º, n.º 2, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial ([^7^](http://publications.europa.eu/resource/cellar/c7790d0a-c332-4dd2-8257-b2576cb6b9dd.0019.03/DOC_1#E0007));
+10. «Fundos», notas de banco e moedas, moeda escritural e moeda eletrónica, na aceção do artigo 2.º, n.º 2, da Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial ([^2^](http://publications.europa.eu/resource/cellar/eed4e6b3-a264-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0002));
 
 11. «Consumidor», uma pessoa singular que age com objectivos alheios às suas actividades comerciais ou profissionais;
 
-12. «Microempresa», uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa na acepção do artigo 1.º e dos n.^os^ 1 e 3 do artigo 2.º do anexo à Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^8^](http://publications.europa.eu/resource/cellar/c7790d0a-c332-4dd2-8257-b2576cb6b9dd.0019.03/DOC_1#E0008));
+12. «Microempresa», uma empresa que, no momento da celebração do contrato de prestação de serviços de pagamento, seja uma empresa na acepção do artigo 1.º e dos n.^os^ 1 e 3 do artigo 2.º do anexo à Recomendação 2003/361/CE da Comissão, de 6 de Maio de 2003, relativa à definição de micro, pequenas e médias empresas ([^3^](http://publications.europa.eu/resource/cellar/eed4e6b3-a264-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0003));
 
 13. «Taxa de intercâmbio», uma taxa paga entre os prestadores de serviços de pagamento do ordenante e do beneficiário por cada transacção de débito directo;
 
