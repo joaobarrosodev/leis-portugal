@@ -2,7 +2,7 @@
 
 1. Podem ser disponibilizados no mercado, matriculados, ou entrar em circulação, dentro dos limites relativos às pequenas séries e do prazo fixado no n.^os^ 2 e 4, os veículos conformes com o modelo de veículo cuja homologação UE tenha caducado por força do artigo 32.º.
 
-O primeiro parágrafo é aplicável, no território da União, apenas a veículos abrangidos por uma homologação UE válida aquando da sua produção, mas cuja disponibilização no mercado, matrícula ou entrada em circulação não se verificaram antes de essa homologação UE ter caducado.
+O primeiro parágrafo é aplicável, no território da União, apenas a veículos abrangidos por uma homologação UE válida aquando da sua produção, mas cuja matrícula ou entrada em circulação não se tenha verificado antes de essa homologação UE ter caducado.
 
 2. O n.º 1 é aplicável no caso dos veículos completos durante um período de 24 meses a contar da data em que o certificado de homologação UE tenha caducado e, no caso dos veículos completados, durante um período de 30 meses a contar da mesma data.
 

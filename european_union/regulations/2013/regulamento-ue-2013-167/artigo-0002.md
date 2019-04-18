@@ -10,7 +10,7 @@ b) Reboques (categoria R); e
 
 c) Equipamentos rebocados intermutáveis (categoria S).
 
-2. O presente regulamento não se aplica às máquinas intermutáveis inteiramente transportadas ou que não se podem articular em torno de um eixo vertical durante a circulação rodoviária.
+2. O presente regulamento não se aplica ao equipamento intermutável inteiramente transportado ou que não se pode articular em torno de um eixo vertical durante a circulação rodoviária.
 
 3. Em relação aos veículos seguintes, o fabricante pode escolher entre requerer a homologação nos termos do presente regulamento ou cumprir os requisitos nacionais aplicáveis:
 

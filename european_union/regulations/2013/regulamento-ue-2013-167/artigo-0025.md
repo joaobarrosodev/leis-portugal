@@ -4,7 +4,7 @@
 
 a) O dossiê de fabrico referido no artigo 24.º, n.º 10;
 
-b) Os resultados dos ensaios;
+b) A ficha de resultados dos ensaios;
 
 c) Os nomes e assinaturas das pessoas autorizadas a assinar certificados de conformidade e uma declaração relativa às respetivas funções na empresa;
 

@@ -48,7 +48,7 @@ u) Lagartas;
 
 v) Acoplamentos mecânicos, incluindo proteção contra erros de adaptação.
 
-3. Os componentes de veículos, cujos riscos de natureza elétrica sejam abrangidos pelos atos delegados ou de execução adotados por força do presente regulamento, não estão sujeitos à Diretiva 2006/95/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à harmonização das legislações dos Estados-Membros no domínio do material elétrico destinado a ser utilizado dentro de certos limites de tensão ([^1^](http://publications.europa.eu/resource/cellar/b96b5ba4-1fa5-4bba-8b50-a4e419e619dd.0015.02/DOC_1#E0001)).
+3. Os componentes de veículos, cujos riscos de natureza elétrica sejam abrangidos pelos atos delegados ou de execução adotados por força do presente regulamento, não estão sujeitos à Diretiva 2006/95/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à harmonização das legislações dos Estados-Membros no domínio do material elétrico destinado a ser utilizado dentro de certos limites de tensão ([^1^](http://publications.europa.eu/resource/cellar/03457697-7298-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0001)).
 
 4. Os requisitos referidos nos n.^os^ 1 e 2 aplicam-se a veículos e a sistemas, componentes e unidades técnicas a destinados a esses veículos, desde que sejam aplicáveis nos termos do Anexo I.
 

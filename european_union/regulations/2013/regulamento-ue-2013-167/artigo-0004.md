@@ -8,9 +8,9 @@ a) «a» para os tratores com rodas concebidos para uma velocidade inferior ou i
 
 b) «b» para os tratores com rodas concebidos para uma velocidade superior a 40 km/h;
 
-2) «Categoria T1», abrange tratores com rodas, em que a via mínima do eixo mais próximo do condutor é igual ou superior a 1 150 mm, cuja massa sem carga em ordem de marcha é superior a 600 kg e cuja distância ao solo é inferior ou igual a 1 000 mm;
+2) «Categoria T1», abrange tratores com rodas, cuja via mínima do eixo mais próximo do condutor é igual ou superior a 1 150 mm, cuja massa sem carga em ordem de marcha é superior a 600 kg e cuja distância ao solo é inferior ou igual a 1 000 mm; no caso de tratores com lugar de condução reversível (banco e volante reversíveis) o eixo mais próximo do condutor é o eixo equipado com os pneus de maior diâmetro;
 
-3) «Categoria T2», abrange tratores com rodas, cuja via mínima é inferior a 1 150 mm, cuja massa sem carga em ordem de marcha é superior a 600 kg e cuja distância ao solo é inferior ou igual a 600 mm; se o valor do quociente entre a altura do centro de gravidade do trator (medida em relação ao solo) e a média das vias mínimas de cada eixo for superior a 0,90, a velocidade máxima por construção deve ser limitada a 30 km/h;
+3) «Categoria T2», abrange tratores com rodas, cuja via mínima é inferior a 1 150 mm, cuja massa sem carga em ordem de marcha é superior a 600 kg e cuja distância ao solo é inferior ou igual a 600 mm; se o valor do quociente entre a altura do centro de gravidade do trator (determinada nos termos da norma ISO 789-6:1982 e medida em relação ao solo) e a média das vias mínimas de cada eixo for superior a 0,90, a velocidade máxima por construção deve ser limitada a 30 km/h;
 
 4) «Categoria T3», abrange tratores com rodas cuja massa sem carga em ordem de marcha é inferior ou igual a 600 kg;
 
