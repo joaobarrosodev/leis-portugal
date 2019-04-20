@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1985-02-11 | Decreto-Lei n.º 40/85 |
 | 1985-03-30 | Declaração |
+| 2019-04-20 | Decreto-Lei n.º 49/2019 |
