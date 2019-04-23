@@ -342,10 +342,10 @@
 
 [MAPA II](anexos/mapa-ii.md)
 
-[MAPA III](anexos/parte-mapa-iii.md)
+[MAPA III — Tribunais judiciais de primeira instância](anexos/parte-mapa-iii.md)
 
-[MAPA IV](anexos/mapa-iv.md)
+[MAPA IV — Tribunais de competência territorial alargada](anexos/mapa-iv.md)
 
-[MAPA V](anexos/mapa-v.md)
+[MAPA V — Quadro de magistrados do Ministério Público](anexos/mapa-v.md)
 
 [MAPA VI](anexos/mapa-vi.md)
