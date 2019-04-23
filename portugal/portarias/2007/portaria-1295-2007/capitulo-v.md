@@ -34,6 +34,8 @@ b) Estampilha especial, aprovada pela presente portaria, respeitante ao ano econ
 
 32.º O modelo de estampilha referido no n.º 2 da presente portaria só poderá ser utilizado nas embalagens de produtos de tabaco manufacturado introduzidas no consumo a partir de 1 de Janeiro de 2008.
 
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 119/2019 - Diário da República n.º 78/2019, Série I de 2019-04-22](https://diariodarepublica.pt/dr/detalhe/portaria/119-2019-122145254), em vigor a partir de 2019-04-23
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 33/2018 - Diário da República n.º 17/2018, Série I de 2018-01-24](https://diariodarepublica.pt/dr/detalhe/portaria/33-2018-114561722), em vigor a partir de 2018-01-25
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 329/2015 - Diário da República n.º 194/2015, Série I de 2015-10-05](https://diariodarepublica.pt/dr/detalhe/portaria/329-2015-70423760), em vigor a partir de 2015-10-10, produz efeitos a partir de 2016-01-01
