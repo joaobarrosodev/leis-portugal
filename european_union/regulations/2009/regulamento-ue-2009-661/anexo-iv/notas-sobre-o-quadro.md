@@ -8,14 +8,24 @@ Em certos casos, um regulamento da UNECE incluído no quadro prevê nas suas dis
 
 (ª) Os Regulamentos UNECE n.^os^ 1, 8 e 20 não são aplicáveis à homologação CE de veículos novos.
 
-(^b^) É exigida a instalação de um sistema de controlo eletrónico da estabilidade, em conformidade com o artigo 12.º, n.º 1, do Regulamento (CE) n.º 661/2009. Por conseguinte, é obrigatória a aplicação do anexo 21 do Regulamento UNECE n.º 13 para efeitos da homologação CE de novos modelos de veículos, bem como para a matrícula, venda e entrada em circulação de veículos novos. Aplicar-se-ão, todavia, as datas de execução no que respeita aos sistemas de controlo eletrónico da estabilidade mencionadas no artigo 13.º, n.^os^ 1, 4 e 5, e no anexo V do presente regulamento em vez das datas mencionadas naquele regulamento da UNECE.
+(^b^) É exigida a instalação de um sistema de controlo eletrónico da estabilidade, em conformidade com o artigo 12.º, n.º 1 e n.º 2, do Regulamento (CE) n.º 661/2009.
 
-(^c^) É exigida a instalação de um sistema de controlo eletrónico da estabilidade, em conformidade com o artigo 12.º, n.º 1, do Regulamento (CE) n.º 661/2009. É, por conseguinte, obrigatória a aplicação do anexo 9, parte A, do Regulamento UNECE n.º 13-H para efeitos da homologação CE de novos modelos de veículos, bem como para a matrícula, venda e entrada em circulação de veículos novos. Aplicar-se-ão, todavia, as datas de execução no que respeita aos sistemas de controlo eletrónico da estabilidade mencionadas no artigo 13.º, n.^os^ 1 e 5, do presente regulamento em vez das datas mencionadas naquele regulamento da UNECE.
+(^c^) É exigida a instalação de um sistema de controlo eletrónico da estabilidade, em conformidade com o artigo 12.º, n.º 1 e n.º 2, do Regulamento (CE) n.º 661/2009.
 
 (^d^) Não é exigido um avisador de cinto de segurança para uma posição de condutor equipada com um cinto de tipo S ou cinto-arnês.
 
 (^e^) Não é obrigatório o cumprimento da parte II do Regulamento UNECE n.º 34.
 
-(^f^) Se o fabricante do veículo declarar que um veículo é adequado para rebocar cargas (ponto 2.11.5 do anexo I da Diretiva 2007/46/CE), o dispositivo mecânico de engate montado no veículo não deve ocultar (parcialmente) qualquer componente da iluminação (por exemplo, luz de nevoeiro da retaguarda) nem o espaço para montagem e fixação da chapa de matrícula da retaguarda, a menos que o dispositivo mecânico de engate instalado possa ser retirado ou recolocado sem recurso a quaisquer ferramentas, incluindo chaves de desengate.
+(^f^) Se o fabricante do veículo declarar que um veículo é adequado para rebocar cargas (ponto 2.11.5 do anexo I da Diretiva 2007/46/CE) e uma parte de um dispositivo de engate mecânico, montado ou não no tipo de veículo a motor, pode ocultar (parcialmente) qualquer componente da iluminação e/ou o espaço para a montagem e a fixação da chapa de matrícula da retaguarda, aplica-se o seguinte:
+
+— as instruções de utilização do veículo a motor (por exemplo, manual do proprietário, manual do veículo) devem especificar claramente que não é permitida a instalação de um dispositivo de engate mecânico que não possa ser facilmente retirado ou reposicionado;
+
+— as instruções também devem especificar claramente que, quando instalado, um dispositivo de engate mecânico tem de ser sempre retirado ou reposicionado quando não está em serviço; bem como
+
+— no caso de homologação de um sistema de veículo nos termos do Regulamento n.º 55 da ONU, deve garantir-se que as disposições relativas à retirada, ao reposicionamento e/ou à localização alternativa são também plenamente cumpridas no que diz respeito à instalação dos dispositivos de iluminação e ao espaço para a montagem e a fixação da chapa de matrícula da retaguarda.
 
 (^g^) Refere-se apenas aos dispositivos de limitação da velocidade (DLV) e à instalação obrigatória de DLV em veículos das categorias M2, M3, N2 e N3.
+
+(^h^) Uma homologação internacional universal de veículos completos emitida nos termos do Regulamento n.º 0 da ONU (JO L 135 de 31.5.2018, p. 1), que inclua a homologação ao abrigo dos regulamentos da ONU constante do quadro e fazendo referência a esta nota, deve ser considerada equivalente a uma homologação CE concedida nos termos do presente regulamento.
+
+(^i^) Em conformidade com o artigo 9.º, n.º 2, do Regulamento (CE) n.º 661/2009, o sistema de controlo da pressão dos pneus é obrigatório para os veículos da categoria M1. O Regulamento n.º 141 da ONU é aplicável à homologação dos veículos da categoria M1 até uma massa máxima de 3 500 kg. O Regulamento n.º 141 da ONU pode aplicar, a título facultativo, a homologação de veículos da categoria N1 que não estejam equipados com rodas duplas num eixo.

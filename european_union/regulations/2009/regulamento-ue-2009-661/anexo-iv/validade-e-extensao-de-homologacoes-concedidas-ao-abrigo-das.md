@@ -16,7 +16,9 @@ Em conformidade com o artigo 13.º, n.º 14, do presente regulamento, podem util
 | 34 | Prevenção dos riscos de incêndio (reservatórios de combustível líquido) | Diretiva 70/221/CEE | JO L 76 de 6.4.1970, p. 23. | M, N, O (^f^) |
 | 39 | Aparelho indicador de velocidade e sua instalação | Diretiva 75/443/CEE | JO L 196 de 26.7.1975, p. 1. | M, N (^g^) |
 | 43 | Vidraças de segurança | Diretiva 92/22/CEE | JO L 129 de 14.5.1992, p. 11. | M, N, O, componente |
-| 46 | Dispositivos para visão indireta e respetiva instalação | Diretiva 2003/97/CE | JO L 25 de 29.1.2004, p. 1. | M, N, componente |
+| [▼M4](http://publications.europa.eu/resource/celex/32016R1004) |  |  |  |  |
+| 46 | Dispositivos para visão indireta e respetiva instalação | Diretiva 2003/97/CE | JO L 25 de 29.1.2004, p. 1. | M, N1, componente |
+| [▼M3](http://publications.europa.eu/resource/celex/32015R0166) |  |  |  |  |
 | 48 | Instalação de dispositivos de iluminação e de sinalização luminosa dos veículos a motor | Diretiva 76/756/CEE | JO L 262 de 27.9.1976, p. 1. | M, N, O |
 | 55 | Componentes dos engates mecânicos de combinações de veículos | Diretiva 94/20/CE | JO L 195 de 29.7.1994, p. 1. | M, N, O, componente |
 | 58 | Dispositivos de proteção à retaguarda contra o encaixe (RUPD) e respetiva instalação; proteção à retaguarda contra o encaixe (RUP) | Diretiva 70/221/CEE | JO L 76 de 6.4.1970, p. 23. | M, N, O, UT |
@@ -28,6 +30,7 @@ Em conformidade com o artigo 13.º, n.º 14, do presente regulamento, podem util
 | 93 | Dispositivos de proteção à frente contra o encaixe (FUPD) e respetiva instalação; proteção à frente contra o encaixe (FUP) | Diretiva 2000/40/CE | JO L 203 de 10.8.2000, p. 9. | N2, N3, UT |
 | 97 | Sistema de alarme para veículos (SAV) | Diretiva 74/61/CEE | JO L 38 de 11.2.1974, p. 22. | M1,N1, componente, UT |
 | 116 | Proteção de veículos a motor contra a utilização não autorizada | Diretiva 74/61/CEE | JO L 38 de 11.2.1974, p. 22. | M1, N1, componente, UT |
-| 118 | Comportamento ao fogo dos materiais utilizados na construção do interior de certas categorias de veículos a motor | Diretiva 95/28/CE | JO L 281 de 23.11.1995, p. 1. | M3, componente |
+| [▼M4](http://publications.europa.eu/resource/celex/32016R1004) ————— |  |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32015R0166) |  |  |  |  |
 | 122 | Sistemas de aquecimento de veículos | Diretiva 2001/56/CE | JO L 292 de 9.11.2001, p. 21. | M, N, O, componente |
 | 125 | Campo de visão para a frente | Diretiva 77/649/CEE | JO L 267 de 19.10.1977, p. 1. | M1 |

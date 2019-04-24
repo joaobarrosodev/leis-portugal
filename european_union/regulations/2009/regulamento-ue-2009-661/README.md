@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-05-01 | REGULAMENTO (UE) N. o 407/2011 |
 | 2012-07-11 | REGULAMENTO (UE) N. o 523/2012 |
 | 2015-02-24 | REGULAMENTO (UE) 2015/166 |
+| 2019-04-24 | REGULAMENTO (UE) 2016/1004 e mais 1 ato |
