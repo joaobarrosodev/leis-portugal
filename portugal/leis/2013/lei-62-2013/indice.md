@@ -378,9 +378,11 @@
 
 [Artigo 130.º — Competência](artigo-0130.md)
 
-#### Secção VIII — Execução de decisões relativas a multas, custas e indemnizações
+#### Secção VIII — Execução de decisões relativas a multas penais e indemnizações
 
-[Artigo 131.º — Execução por multas, custas e indemnizações](artigo-0131.md)
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/lei/27-2019-121665678), em vigor a partir de 2019-04-27
+
+[Artigo 131.º — Execução por multas penais e indemnizações](artigo-0131.md)
 
 #### Secção IX — Tribunal singular, coletivo e do júri
 
