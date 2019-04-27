@@ -18,9 +18,13 @@ d) Os valores pagos a título de honorários de agente de execução.
 
 5 - O valor referido na alínea c) do n.º 3 é reduzido ao valor indicado na alínea d) do n.º 2 do artigo anterior quando este último seja inferior àquele, não havendo lugar ao pagamento do mesmo quando não tenha sido constituído mandatário ou agente de execução.
 
-6 - Se a parte vencida for o Ministério Público ou gozar do benefício de apoio judiciário na modalidade de dispensa de taxa de justiça e demais encargos com o processo, o reembolso das taxas de justiça pagas pelo vencedor é suportado pelo Instituto de Gestão Financeira e das Infra-Estruturas da Justiça, I. P.
+6 - Se a parte vencida for o Ministério Público ou gozar do benefício de apoio judiciário na modalidade de dispensa de taxa de justiça e demais encargos com o processo, o reembolso das taxas de justiça pagas pelo vencedor é suportado pelo Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.
+
+7 - Se a parte vencedora gozar do benefício de apoio judiciário na modalidade de dispensa de taxa de justiça e demais encargos com o processo, as custas de parte pagas pelo vencido revertem a favor do Instituto de Gestão Financeira e Equipamentos da Justiça, I. P.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 27/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/lei/27-2019-121665678), em vigor a partir de 2019-04-27.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-09-01.
 

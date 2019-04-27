@@ -144,6 +144,8 @@
 
 [Artigo 26.º — Regime](anexo-iii/artigo-0026.md)
 
+[Artigo 26.º-A — Reclamação da nota justificativa](anexo-iii/artigo-0026-a.md)
+
 ### Capítulo V — Multas
 
 [Artigo 27.º — Disposições gerais](anexo-iii/artigo-0027.md)

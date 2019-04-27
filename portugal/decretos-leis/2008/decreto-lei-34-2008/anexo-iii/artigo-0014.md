@@ -20,9 +20,11 @@ b) Nas entregas em suporte de papel, o interessado proceder à entrega do docume
 
 8 - Se o interessado não pretender apresentar o documento comprovativo em juízo, requer ao Instituto de Gestão Financeira e das Infra-Estruturas da Justiça, I. P., no prazo de seis meses após a emissão, a sua devolução, mediante entrega do original ou documento de igual valor, sob pena de reversão para o referido Instituto.
 
-9 - Nas situações em que deva ser pago o remanescente nos termos do n.º 7 do artigo 6.º e o responsável pelo impulso processual não seja condenado a final, o mesmo deve ser notificado para efectuar o referido pagamento, no prazo de 10 dias a contar da notificação da decisão que ponha termo ao processo.
+9 - Nas situações em que deva ser pago o remanescente nos termos do n.º 7 do artigo 6.º, o responsável pelo impulso processual que não seja condenado a final fica dispensado do referido pagamento, o qual é imputado à parte vencida e considerado na conta a final.
 
 > Nota: [Artigo 5.º, Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545) A alteração ao presente artigo é aplicável a todos os processos iniciados após 1 de setembro de 2013 e aos processos pendentes nessa data.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 27/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/lei/27-2019-121665678), em vigor a partir de 2019-04-27.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 126/2013 - Diário da República n.º 167/2013, Série I de 2013-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-2013-499545), em vigor a partir de 2013-09-01.
 
