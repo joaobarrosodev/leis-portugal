@@ -1,6 +1,8 @@
 ###### Artigo 469.º — Promoção da execução
 
-Compete ao Ministério Público promover a execução das penas e das medidas de segurança e, bem assim, a execução por custas, indemnização e mais quantias devidas ao Estado ou a pessoas que lhe incumba representar judicialmente.
+Compete ao Ministério Público promover a execução das penas e das medidas de segurança e, bem assim, a execução por indemnização e mais quantias devidas ao Estado ou a pessoas que lhe incumba representar judicialmente.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 27/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/lei/27-2019-121665678), em vigor a partir de 2019-04-27
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/98 - Diário da República n.º 195/1998, Série I-A de 1998-08-25](https://diariodarepublica.pt/dr/detalhe/lei/59-1998-448110), em vigor a partir de 1999-01-01
 
