@@ -228,9 +228,9 @@
 
 [Artigo 86.º — Execução de sentença proferida por tribunais superiores](anexo/artigo-0086.md)
 
-[Artigo 87.º — Execução por custas, multas e indemnizações](anexo/artigo-0087.md)
+[Artigo 87.º — Execução pelas indemnizações](anexo/artigo-0087.md)
 
-[Artigo 88.º — Execução por custas, multas e indemnizações derivadas de condenação em tribunais superiores](anexo/artigo-0088.md)
+[Artigo 88.º — Execução pelas indemnizações derivadas de condenação em tribunais superiores](anexo/artigo-0088.md)
 
 [Artigo 89.º — Regra geral de competência em matéria de execuções](anexo/artigo-0089.md)
 
