@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-10-02 | Lei n.º 33/2010 |
 | 2013-03-23 | Lei n.º 21/2013 |
 | 2017-11-21 | Lei n.º 94/2017 |
+| 2019-04-27 | Lei n.º 27/2019 |

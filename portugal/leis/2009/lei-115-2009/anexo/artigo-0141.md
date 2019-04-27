@@ -26,6 +26,8 @@ l) Dar parecer sobre a concessão do indulto e promover a respectiva revogação
 
 m) Suscitar a resolução do conflito de competência;
 
-n) Instaurar a execução por custas;
+n) (Revogada);
 
 o) Instaurar os procedimentos, promover e realizar as demais diligências previstas no presente Código.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 27/2019 - Diário da República n.º 62/2019, Série I de 2019-03-28](https://diariodarepublica.pt/dr/detalhe/lei/27-2019-121665678), em vigor a partir de 2019-04-27
