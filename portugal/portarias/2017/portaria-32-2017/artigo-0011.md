@@ -12,4 +12,6 @@ d) Uma estância aduaneira de saída, no caso de exportação.
 
 2 - Nos casos previstos no número anterior, a circulação de bebidas não alcoólicas deve efetuar-se ao abrigo do documento previsto no n.º 2 do artigo 87.º-E do CIEC, o qual deve mencionar expressamente que o imposto não se encontra pago.
 
-3 - A circulação de bebidas não alcoólicas com fins comerciais, previamente introduzidas no consumo, entre as Regiões Autónomas dos Açores e da Madeira e o continente deve ser comunicada à estância aduaneira em cuja jurisdição se inicie o transporte para efeitos da consignação prevista no artigo 213.º da Lei do Orçamento do Estado para 2017.
+3 - Tratando-se de operadores económicos autorizados a expedir, em regime de suspensão de imposto, para além de bebidas não alcoólicas, outros produtos sujeitos a impostos especiais de consumo, a circulação para os destinos previstos nas alíneas a), b) e d) no n.º 1 pode igualmente efetuar-se ao abrigo do documento administrativo eletrónico previsto no artigo 36.º do Código dos Impostos Especiais de Consumo.
+
+> Alterado pelo/a Artigo 9.º do/a [Portaria n.º 122/2019 - Diário da República n.º 82/2019, Série I de 2019-04-29](https://diariodarepublica.pt/dr/detalhe/portaria/122-2019-122178225), em vigor a partir de 2019-04-30, produz efeitos a partir de 2019-01-01
