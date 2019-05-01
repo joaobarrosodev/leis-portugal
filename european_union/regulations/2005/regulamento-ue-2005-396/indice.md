@@ -198,8 +198,6 @@
 
 > Metabolito 490M1 = ácido 2-metoxi-imino-2-[2-(o-toliloximetil)fenil]acético. Metabolito 490M9 = ácido 2-[2-(4-hidroxi-2-metilfenoximetil)fenil]-2-metoxi-iminoacético
 
-> Lambda-cialotrina - código 1000000 exceto 1040000: lambda-cialotrina, incluindo outras misturas de isómeros constituintes (soma dos isómeros)
-
 > Milbemectina — código 0500000: milbemectina
 
 > Tiofanato-metilo — código 1000000: carbendazime e tiofanato-metilo, expressos em carbendazime

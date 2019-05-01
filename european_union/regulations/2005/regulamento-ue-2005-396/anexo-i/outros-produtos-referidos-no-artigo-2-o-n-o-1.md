@@ -1,6 +1,6 @@
 ### Outros produtos referidos no artigo 2.º, n.º 1
 
-| **Referências à parte A** |  | **Número de código** | **Outros produtos aos quais se aplicam os mesmos LMR** [(^1^)](http://publications.europa.eu/resource/cellar/e17c97e5-f7cf-11e8-9982-01aa75ed71a1.0019.03/DOC_1#E0018) |  |  |  |
+| **Referências à parte A** |  | **Número de código** | **Outros produtos aos quais se aplicam os mesmos LMR** [(^1^)](http://publications.europa.eu/resource/cellar/f4e36404-9e3c-11e9-9d01-01aa75ed71a1.0013.03/DOC_1#E0018) |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- |
 | **Categoria** | **Número de código** | **Produto principal do grupo ou subgrupo** **ou** **nome do grupo ou subgrupo** |  | **Nomes comuns/sinónimos** | **Nomes científicos** |  |
 | (1) | (2) | (3) |  | (4) | (5) | (6) |
@@ -352,7 +352,7 @@
 |  | 0243020-005 | Couves-da-sibéria | *Brassica napus* var. *pabularia* |  |  |  |
 |  | 0243020-006 | Couves-portuguesas | *Brassica oleracea* convar. *costata* |  |  |  |
 |  | 0243020-007 | Couve-palmeira/Repolho-verde | *Brassica oleracea* var. *palmifolia* |  |  |  |
-|  | 0243020-008 | Folhas de rabanete [(^3^)](http://publications.europa.eu/resource/cellar/e17c97e5-f7cf-11e8-9982-01aa75ed71a1.0019.03/DOC_1#E0020) | *Raphanus sativus*, grupo dos rabanetes |  |  |  |
+|  | 0243020-008 | Folhas de rabanete [(^3^)](http://publications.europa.eu/resource/cellar/f4e36404-9e3c-11e9-9d01-01aa75ed71a1.0013.03/DOC_1#E0020) | *Raphanus sativus*, grupo dos rabanetes |  |  |  |
 | 0251010 | Alfaces-de-cordeiro |  | 0251010-001 | «Italian corn salad» | *Valerianella eriocarpa* |  |
 | 0251020 | Alfaces |  | 0251020-001 | Alfaces-frisadas | *Lactuca sativa*, grupo das frisadas |  |
 |  | 0251020-002 | Alfaces-de-corte | *Lactuca sativa*, grupo das alfaces-de-corte |  |  |  |
@@ -564,7 +564,7 @@
 |  | 0290000-005 | Ascophyllum nodosum | *Ascophyllum nodosum* |  |  |  |
 |  | 0290000-990 | Outras algas |  |  |  |  |
 |  | 0290000-991 | Outros organismos procariotas |  |  |  |  |
-| 0300000 | 0300010 | Feijões |  | 0300010-001 | Espécies enumeradas com os números de código 0260010 -XXX, sementes secas, exceto soja/edamame [(^2^)](http://publications.europa.eu/resource/cellar/e17c97e5-f7cf-11e8-9982-01aa75ed71a1.0019.03/DOC_1#E0019) |  |
+| 0300000 | 0300010 | Feijões |  | 0300010-001 | Espécies enumeradas com os números de código 0260010 -XXX, sementes secas, exceto soja/edamame [(^2^)](http://publications.europa.eu/resource/cellar/f4e36404-9e3c-11e9-9d01-01aa75ed71a1.0013.03/DOC_1#E0019) |  |
 | 0300030 | Ervilhas |  | 0300030-001 | Espécies enumeradas com os números de código 0260030 -XXX, sementes secas, exceto vagens de moringa/acácia-branca |  |  |
 | 0400000 | 0401060 | Sementes de colza |  | 0401060-001 | Sementes de rabanete | *Raphanus sativus* convar. *oleifer* |
 |  | 0401060-002 | Sementes de nabo-colza | *Brassica rapa* subsp. *oleifera* |  |  |  |

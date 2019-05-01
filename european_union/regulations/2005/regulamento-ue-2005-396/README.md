@@ -43,3 +43,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-02-07 | REGULAMENTO (UE) 2017/978 DA COMISSÃO de 9 de junho de 2017 e mais 5 atos |
 | 2018-06-26 | REGULAMENTO (UE) 2018/685 DA COMISSÃO de 3 de maio de 2018 e mais 2 atos |
 | 2018-08-08 | REGULAMENTO (UE) 2018/78 e mais 1 ato |
+| 2019-05-01 | REGULAMENTO (UE) 2018/686 DA COMISSÃO de 4 de maio de 2018 e mais 7 atos |
