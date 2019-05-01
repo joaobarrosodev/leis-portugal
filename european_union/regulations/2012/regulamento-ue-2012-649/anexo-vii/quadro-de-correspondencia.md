@@ -1,4 +1,4 @@
-## ANEXO VII
+### Quadro de correspondência
 
 Regulamento (CE) n.º 689/2008 Presente Regulamento
 

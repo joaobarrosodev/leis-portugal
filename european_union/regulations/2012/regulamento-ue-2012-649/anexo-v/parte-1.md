@@ -1,6 +1,6 @@
 #### PARTE 1
 
-Poluentes orgânicos persistentes referidos nos Anexos A e B da Convenção de Estocolmo sobre poluentes orgânicos persistentes ([^15^](http://publications.europa.eu/resource/cellar/f7aa5618-fba6-45d0-ab06-9a4c65577563.0015.02/DOC_1#E0031)), nos termos da mesma Convenção
+Poluentes orgânicos persistentes referidos nos Anexos A e B da Convenção de Estocolmo sobre poluentes orgânicos persistentes ([^15^](http://publications.europa.eu/resource/cellar/80f5fa89-8305-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#E0031)), nos termos da mesma Convenção
 
 | Descrição do(s) produto(s) químico(s)/artigo(s) sujeitos a proibição de exportação | Dados adicionais, se relevantes (por exemplo, denominação química, n.º CE, n.º CAS, etc.) |  |
 | --- | --- | --- |
@@ -9,6 +9,9 @@ Poluentes orgânicos persistentes referidos nos Anexos A e B da Convenção de E
 |  | Clordecona | N.º CE 205-601-3, N.º CAS 143-50-0, Código NC 2914 70 00 |
 |  | Dieldrina | N.º CE 200-484-5, N.º CAS 60-57-1, Código NC 2910 40 00 |
 |  | DDT (1,1,1-tricloro2,2-bis(p-clorofenil)etano | N.º CE 200-024-3, N.º CAS 50-29-3, Código NC 2903 62 00 |
+| [▼M5](http://publications.europa.eu/resource/celex/32019R1701) |  |  |
+|  | Endossulfão | N.º CE 204-079-4, N.º CAS 115-29-7, Código NC 2920 30 00 |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |
 |  | Endrina | N.º CE 200-775-7, N.º CAS 72-20-8, Código NC 2910 90 00 |
 |  | Éter heptabromodifenílico C12H3Br7O | N.º CE 273-031-2, N.º CAS 68928-80-3 e outros, Código NC 2909 30 38 |
 | [▼M3](http://publications.europa.eu/resource/celex/32018R0172) |  |  |
@@ -34,6 +37,8 @@ Poluentes orgânicos persistentes referidos nos Anexos A e B da Convenção de E
 |  | Bifenilos policlorados (PCB) | N.º CE 215-648-1 e outros, N.º CAS 1336-36-3 e outros, Código NC 2903 69 90 |
 | [▼M3](http://publications.europa.eu/resource/celex/32018R0172) |  |  |
 |  | Naftalenos policlorados | N.º CE 274-864-4 N.º CAS 70776-03-3 e outros Código NC 3824 99 93 |
+| [▼M4](http://publications.europa.eu/resource/celex/32019R0330) |  |  |
+|  | Parafinas cloradas de cadeia curta | N.º CE 287-476-5 N.º CAS 85535-84-8 Código NC 3824 99 92 |
 | [▼B](http://publications.europa.eu/resource/celex/32012R0649) |  |  |
 |  | Éter tetrabromodifenílico C12H6Br4O | N.º CE 254-787-2 e outros, N.º CAS 40088-47-9 e outros, Código NC 2909 30 38 |
 |  | Toxafeno (canfecloro) | N.º CE 232-283-3, N.º CAS 8001-35-2, Código NC 3808 50 00 |

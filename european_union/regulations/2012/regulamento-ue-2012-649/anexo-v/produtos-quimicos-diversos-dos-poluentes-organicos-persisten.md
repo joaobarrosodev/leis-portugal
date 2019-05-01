@@ -1,0 +1,8 @@
+#### Produtos químicos diversos dos poluentes orgânicos persistentes referidos nos anexos A e B da Convenção de Estocolmo sobre poluentes orgânicos persistentes, nos termos da mesma Convenção
+
+| N.º | Descrição do(s) produto(s) químico(s)/artigo(s) sujeitos a proibição de exportação | Dados adicionais, se relevantes (por exemplo, denominação química, n.º CE, n.º CAS, etc.) |
+| --- | --- | --- |
+| 1 | Sabões cosméticos com mercúrio | Códigos NC 3401 11 00, 3401 19 00, 3401 20 10, 3401 20 90, 3401 30 00 |
+| 2 | Mercúrio metálico e misturas de mercúrio metálico com outras substâncias, incluindo ligas de mercúrio, com teor ponderal de mercúrio de, pelo menos, 95 % | NR CAS 7439-97-6 N.º CE 231-106-7 Código NC 2805 40 |
+| 3 | Os seguintes compostos de mercúrio, com exceção dos compostos exportados para fins de investigação laboratorial ou de análises laboratoriais: — Minério de cinábrio; — Cloreto de mercúrio(I) (Hg2Cl2); — Óxido de mercúrio(II) (HgO); — Sulfureto de mercúrio (HGS). | NR CAS 10112-91-1, 21908-53-2, 1344-48-5 N.^os^ CE 233-307-5, 244-654-7, 215-696-3 Códigos NC ex 2852 10 00, ex 2852 90 00 |
+| 4 | Todas as misturas de mercúrio metálico com outras substâncias, incluindo ligas de mercúrio, não abrangidas pela entrada 2, e todos os compostos de mercúrio não abrangidos pela entrada 3, se a finalidade da exportação do composto ou mistura em causa for a recuperação de mercúrio metálico | Incluindo: Sulfato de mercúrio(I) (Hg2SO4, NR CAS 7783-36-0), tiocianato de mercúrio(II) (Hg(SCN)2, NR CAS 592-85-8), iodeto de mercúrio(I) (Hg2I2, NR CAS 15385-57-6) Códigos NC ex 2852 10 00, ex 2852 90 00 |
