@@ -14,4 +14,6 @@ ii) O transporte coletivo de crianças, de acordo com a Lei n.º 13/2006, de 17 
 
 iii) Os serviços de transporte ocasionais e regulares especializados, de acordo com o Decreto-Lei n.º 3/2001, de 10 de janeiro, alterado pelo Decreto-Lei n.º 90/2002, de 11 de abril;
 
-iv) O serviço de transporte regular fluvial, de acordo com o Decreto-Lei n.º 16/2014, de 3 de fevereiro.
+iv) Revogada.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 58/2019 - Diário da República n.º 83/2019, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2019-122195231), em vigor a partir de 2019-05-01
