@@ -32,4 +32,6 @@ f) Menção de que o candidato declara serem verdadeiros os factos constantes da
 
 5 - Quando estiver expressamente prevista na publicitação a possibilidade de apresentação da candidatura por via electrónica, a validação electrónica deve ser feita por submissão do formulário disponibilizado para esse efeito, acompanhado do respectivo currículo sempre que este seja exigido, devendo o candidato guardar o comprovativo.
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 145-A/2011 - Diário da República n.º 68/2011, 1º Suplemento, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), em vigor a partir de 2011-04-07

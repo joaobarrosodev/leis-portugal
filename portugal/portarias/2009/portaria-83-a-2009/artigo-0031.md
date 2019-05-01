@@ -19,3 +19,5 @@ d) Da data da publicação do aviso na 2.ª série do Diário da República.
 5 - As alegações a apresentar pelos candidatos e a deliberação a proferir sobre as mesmas podem ter por suporte um formulário tipo, caso em que é de utilização obrigatória.
 
 6 - Os candidatos excluídos são notificados nos termos do n.º 3 do artigo anterior.
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01

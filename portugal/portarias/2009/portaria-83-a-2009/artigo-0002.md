@@ -14,4 +14,6 @@ e) 'Perfil de competências' o elenco de competências e dos comportamentos que 
 
 f) 'Posição remuneratória de referência' a posição remuneratória de determinada carreira e ou categoria que, havendo lugar à negociação do posicionamento remuneratório, o dirigente máximo do órgão ou serviço pondera vir a oferecer aos trabalhadores a recrutar, determinada em função das disponibilidades orçamentais, sem prejuízo da possibilidade de, fundamentadamente, poder vir a oferecer posição diferente, nos termos e com observância dos limites legalmente definidos, em especial no artigo 55.º da LVCR.
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 145-A/2011 - Diário da República n.º 68/2011, 1º Suplemento, Série I de 2011-04-06](https://diariodarepublica.pt/dr/detalhe/portaria/145-a-2011-515400), em vigor a partir de 2011-04-07

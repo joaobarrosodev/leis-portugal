@@ -4,11 +4,15 @@
 
 ### Capítulo I — Objecto e definições
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Disposições gerais e comuns
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
 
 [Artigo 3.º — Modalidades do procedimento concursal](artigo-0003.md)
 
@@ -44,11 +48,17 @@
 
 ### Capítulo III — Procedimento concursal comum
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 #### Secção I — Publicitação do procedimento
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
 
 [Artigo 19.º — Publicitação do procedimento](artigo-0019.md)
 
 #### Secção II — Júri
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
 
 [Artigo 20.º — Designação do júri](artigo-0020.md)
 
@@ -62,6 +72,8 @@
 
 #### Secção III — Candidatura
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 [Artigo 25.º — Requisitos de admissão](artigo-0025.md)
 
 [Artigo 26.º — Prazo de candidatura](artigo-0026.md)
@@ -74,6 +86,8 @@
 
 #### Secção IV — Exclusão e notificação de candidatos
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 [Artigo 30.º — Exclusão e notificação](artigo-0030.md)
 
 [Artigo 31.º — Pronúncia dos interessados](artigo-0031.md)
@@ -81,6 +95,8 @@
 [Artigo 32.º — Início da utilização dos métodos de selecção](artigo-0032.md)
 
 #### Secção V — Resultados, ordenação final e recrutamento dos candidatos
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
 
 [Artigo 33.º — Publicitação dos resultados dos métodos de selecção](artigo-0033.md)
 
@@ -96,15 +112,23 @@
 
 #### Secção VI — Garantias
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 [Artigo 39.º — Impugnação administrativa](artigo-0039.md)
 
 ### Capítulo IV — Procedimento concursal para constituição de reservas de recrutamento
 
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
+
 #### Secção I — Em órgão ou serviço
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
 
 [Artigo 40.º — Reservas de recrutamento em órgão ou serviço](artigo-0040.md)
 
 #### Secção II — Em entidade centralizada
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
 
 [Artigo 41.º — Âmbito](artigo-0041.md)
 
@@ -123,6 +147,8 @@
 [Artigo 48.º — Cessação do procedimento](artigo-0048.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 49.º do/a [Portaria n.º 125-A/2019 - Diário da República n.º 83/2019, 1º Suplemento, Série I de 2019-04-30](https://diariodarepublica.pt/dr/detalhe/portaria/125-a-2019-122202602), em vigor a partir de 2019-05-01
 
 [Artigo 49.º — Restituição e destruição de documentos](artigo-0049.md)
 
