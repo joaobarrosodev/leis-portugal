@@ -34,6 +34,8 @@
 
 [Artigo 15.º — Execução de dívidas à segurança social](artigo-0015.md)
 
+[Artigo 15.º-A — Poderes de autoridade](artigo-0015-a.md)
+
 [Artigo 16.º — Norma transitória](artigo-0016.md)
 
 [Artigo 17.º — Norma revogatória](artigo-0017.md)

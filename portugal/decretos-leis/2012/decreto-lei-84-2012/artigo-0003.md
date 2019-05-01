@@ -28,6 +28,8 @@ d) Assegurar a instauração e instrução de processos de execução de dívida
 
 e) Decidir, nos termos da lei, a posição a assumir pela segurança social no âmbito dos processos judiciais e extrajudiciais de regularização de dívida.
 
+f) Exercer a ação fiscalizadora relativamente ao cumprimento das obrigações dos devedores com dívida à segurança social em execução fiscal e no âmbito dos respetivos processos, visando a recolha da prova necessária à instrução dos mesmos.
+
 4 - São atribuições do IGFSS, I. P., na área do património imobiliário:
 
 a) Assegurar a gestão e administração dos bens e direitos de que seja titular e que constituem o património imobiliário da segurança social;
@@ -57,5 +59,7 @@ h) Assegurar, em articulação com o Gabinete de Estratégia e Planeamento do Mi
 6 - São atribuições do IGFSS, I. P., no âmbito do sistema de controlo interno da administração financeira do Estado, assegurar a verificação, acompanhamento, avaliação e informação, nos domínios orçamental, económico e patrimonial das atividades dos organismos que integram o sistema de segurança social.
 
 7 - A composição e limites das aplicações de capital efetuadas pelo IGFSS, I. P., são fixados por portaria dos membros do Governo responsáveis pelas áreas das finanças e da segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2019 - Diário da República n.º 81/2019, Série I de 2019-04-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2019-122168904), em vigor a partir de 2019-05-01
 
 > Alterado pelo/a Artigo 162.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
