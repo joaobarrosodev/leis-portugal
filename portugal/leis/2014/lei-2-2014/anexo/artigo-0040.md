@@ -20,6 +20,8 @@ b) Tratando-se de diminuição dos encargos estimados ou de aumento do número d
 
 6 - A provisão deve ser aplicada na cobertura dos encargos a que se destina até ao fim do terceiro período de tributação seguinte ao do encerramento da exploração, podendo este período ser prorrogado, até ao máximo de cinco períodos de tributação, mediante comunicação prévia à Autoridade Tributária e Aduaneira, devendo as razões que o justificam integrar o processo de documentação fiscal a que se refere o artigo 130.º
 
-7 - A parte da provisão não aplicada nos fins para que a provisão foi constituída é considerada como rendimento do terceiro período de tributação seguinte ao do encerramento da exploração ou do último período de tributação em que seja autorizada a utilização da provisão nos termos do número anterior.
+7 - A parte da provisão não aplicada nos fins para que a provisão foi constituída é considerada como rendimento do terceiro período de tributação seguinte ao do encerramento da exploração ou do último período de tributação em que seja comunicada a utilização da provisão nos termos do número anterior.
+
+> Retificado pelo/a [Declaração de Retificação n.º 6/2019 - Diário da República n.º 43/2019, Série I de 2019-03-01](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/6-2019-120454102), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

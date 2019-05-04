@@ -6,6 +6,8 @@ a) Os lucros imputáveis a esse estabelecimento estável estejam sujeitos e não
 
 b) Esse estabelecimento estável não esteja localizado em país, território ou região sujeito a um regime fiscal claramente mais favorável constante de lista aprovada por portaria do membro do Governo responsável pela área das finanças.
 
+c) O imposto sobre os lucros efetivamente pago não seja inferior a 50 % do imposto que seria devido nos termos deste Código, exceto quando se verifique a condição prevista no n.º 7 do artigo 66.º
+
 2 - Para efeitos do disposto no presente artigo, o conceito de estabelecimento estável é o que resulta da aplicação de convenção para evitar a dupla tributação celebrada por Portugal ou, na sua ausência, da aplicação do disposto no artigo 5.º
 
 3 - No caso do exercício da opção prevista no n.º 1, o lucro tributável do sujeito passivo deve refletir as operações com os respetivos estabelecimentos estáveis situados fora do território português e ser corrigido dos gastos correspondentes aos rendimentos imputáveis a esses estabelecimentos estáveis ou aos ativos a estes afetos, por forma a corresponder ao que seria obtido caso estes fossem empresas separadas e independentes.
@@ -16,7 +18,7 @@ b) Esse estabelecimento estável não esteja localizado em país, território ou
 
 6 - A opção prevista no n.º 1 deve abranger, pelo menos, todos os estabelecimentos estáveis situados na mesma jurisdição e ser mantida por um período mínimo de três anos, a contar da data em que se inicia a sua aplicação.
 
-7 - Na desafetação de elementos patrimoniais de um estabelecimento estável situado fora do território português, considera-se valor de realização o respetivo valor de mercado.
+7 - (Revogado.)
 
 8 - No caso de exercício da opção prevista no n.º 1, não é aplicável aos lucros e prejuízos imputáveis a estabelecimento estável situado fora do território português o disposto no n.º 2 do artigo 74.º e no artigo 91.º ou outro método de eliminação da dupla tributação internacional ao abrigo de convenção para evitar a dupla tributação celebrada por Portugal.
 
@@ -31,6 +33,8 @@ b) Em caso de transformação do estabelecimento estável em sociedade, não é 
 11 - Em caso de afetação de elementos patrimoniais de uma entidade residente a um seu estabelecimento estável situado noutro Estado membro da União Europeia ou do Espaço Económico Europeu que esteja vinculado a cooperação administrativa no domínio do intercâmbio de informações e da assistência à cobrança equivalente à estabelecida na União Europeia, relativamente ao qual tenha sido exercida a opção prevista no n.º 1, é aplicável, com as necessárias adaptações, o disposto nos n.os 2 a 9 do artigo 83.º
 
 12 - Para efeitos da determinação do lucro tributável imputável a cada estabelecimento estável, o sujeito passivo deve adotar critérios de imputação proporcional adequados e devidamente justificados para a repartição dos gastos, perdas ou variações patrimoniais negativas que estejam relacionados quer com operações imputáveis, ou elementos patrimoniais afetos, a um estabelecimento estável, quer com outras operações ou elementos patrimoniais do sujeito passivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2019 - Diário da República n.º 85/2019, Série I de 2019-05-03](https://diariodarepublica.pt/dr/detalhe/lei/32-2019-122217198), em vigor a partir de 2019-05-04
 
 > Alterado pelo/a Artigo 231.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 
