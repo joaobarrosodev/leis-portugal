@@ -10,4 +10,4 @@ Em derrogação ao disposto no primeiro parágrafo, a quantidade do contingente 
 
 A importação no âmbito do contingente pautal está isenta de direitos aduaneiros.
 
-3. O Regulamento (CE) n.º 376/2008 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#E0002)) e os Regulamentos (CE) n.º 1342/2003 e (CE) n.º 1301/2006 são aplicáveis, salvo disposição contrária prevista no presente regulamento.
+3. O Regulamento (CE) n.º 376/2008 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/4d9a2f4e-ad5b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0002)) e os Regulamentos (CE) n.º 1342/2003 e (CE) n.º 1301/2006 são aplicáveis, salvo disposição contrária prevista no presente regulamento.

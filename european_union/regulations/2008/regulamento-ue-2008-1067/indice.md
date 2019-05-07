@@ -28,10 +28,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 642/2010 da Comissão, de 20 de julho de 2010, que estabelece as normas de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita aos direitos de importação no setor dos cereais (JO L 187 de 21.7.2010, p. 5).
+> ([^1^](http://publications.europa.eu/resource/cellar/4d9a2f4e-ad5b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) n.º 642/2010 da Comissão, de 20 de julho de 2010, que estabelece as normas de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita aos direitos de importação no setor dos cereais (JO L 187 de 21.7.2010, p. 5).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0002)) JO L 114 de 26.4.2008, p. 3.
+> ([^2^](http://publications.europa.eu/resource/cellar/4d9a2f4e-ad5b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 114 de 26.4.2008, p. 3.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0003)) JO L 253 de 11.10.1993, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/4d9a2f4e-ad5b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 253 de 11.10.1993, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5b078e92-13b8-42b5-899f-7a166a2cb9dc.0015.02/DOC_1#src.E0004)) JO L 11 de 14.1.2017, p. 23.
+> ([^4^](http://publications.europa.eu/resource/cellar/4d9a2f4e-ad5b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 11 de 14.1.2017, p. 23.
