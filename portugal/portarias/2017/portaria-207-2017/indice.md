@@ -98,6 +98,102 @@
 
 > Republicado pelo/a Anexo III do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01
 
+[Tabela I — Tabela Nacional Grupos de Diagnóstico Homogéneo](anexo-iii/tabela-i.md)
+
+[Tabela II — GDH Médicos de Ambulatório - Procedimentos Contemplados](anexo-iii/tabela-ii.md)
+
+[Tabela III — Artigo 9.º, a) - Procedimentos](anexo-iii/tabela-iii.md)
+
+[Tabela IV — Artigo 9.º, b) - Procedimentos](anexo-iii/tabela-iv.md)
+
+[Tabela V — Artigo 9.º, c) - GDH e Procedimentos](anexo-iii/tabela-v.md)
+
+[Tabela VI — Artigo 9.º, alínea d) - Procedimentos](anexo-iii/tabela-vi.md)
+
+[Tabela VII — Artigo 9.º, alínea e) - Procedimentos](anexo-iii/tabela-vii.md)
+
+[Tabela VIII — Artigo 9.º, alínea g) - Procedimentos](anexo-iii/tabela-viii.md)
+
+[Tabela IX — Artigo 9.º, h) - GDH e Procedimentos](anexo-iii/tabela-ix.md)
+
+[Tabela X — Tabela Procedimentos e diagnósticos da mama exceto mastectomia, decorrentes e neoplasia maligna](anexo-iii/tabela-x.md)
+
 ## Anexo IV — Tabelas de Meios Complementares de Diagnóstico e Terapêutica
 
 > Republicado pelo/a Anexo IV do/a [Portaria n.º 254/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/portaria/254-2018-116353279), em vigor a partir de 2018-09-08, produz efeitos a partir de 2018-09-01
+
+[Tabela de Anatomia Patológica](anexo-iv/tabela-de-anatomia-patologica.md)
+
+[Tabela de Anestesiologia](anexo-iv/tabela-de-anestesiologia.md)
+
+[Tabela de Cardiologia](anexo-iv/tabela-de-cardiologia.md)
+
+[Tabela de Cirurgia Maxilo-Facial](anexo-iv/tabela-de-cirurgia-maxilo-facial.md)
+
+[Tabela de Crioconservação e Cultura de Tecidos](anexo-iv/tabela-de-crioconservacao-e-cultura-de-tecidos.md)
+
+[Tabela de Dermatologia](anexo-iv/tabela-de-dermatologia.md)
+
+[Tabela de Estomatologia](anexo-iv/tabela-de-estomatologia.md)
+
+[Tabela de Estudos do Sono](anexo-iv/tabela-de-estudos-do-sono.md)
+
+[Tabela de Gastrenterologia](anexo-iv/tabela-de-gastrenterologia.md)
+
+[Tabela de Genética](anexo-iv/tabela-de-genetica.md)
+
+[Tabela de Ginecologia](anexo-iv/tabela-de-ginecologia.md)
+
+[Tabela de Imunoalergologia](anexo-iv/tabela-de-imunoalergologia.md)
+
+[Tabela de Imuno-hemoterapia/Medicina Transfusional](anexo-iv/tabela-de-imuno-hemoterapia-medicina-transfusional.md)
+
+[Tabela de Medicina da Dor](anexo-iv/tabela-de-medicina-da-dor.md)
+
+[Tabela de Medicina Física e de Reabilitação](anexo-iv/tabela-de-medicina-fisica-e-de-reabilitacao.md)
+
+[Tabela de Medicina Nuclear](anexo-iv/tabela-de-medicina-nuclear.md)
+
+[Tabela de Medicina da Reprodução](anexo-iv/tabela-de-medicina-da-reproducao.md)
+
+[Tabela de Nefrologia](anexo-iv/tabela-de-nefrologia.md)
+
+[Tabela de Neurofisiologia, Neurologia e outros Procedimentos de Disciplinas Neurológicas](anexo-iv/tabela-de-neurofisiologia-neurologia-e-outros-procedimentos.md)
+
+[Tabela de Obstetrícia](anexo-iv/tabela-de-obstetricia.md)
+
+[Tabela de Oftalmologia](anexo-iv/tabela-de-oftalmologia.md)
+
+[Tabela de Oncologia Médica](anexo-iv/tabela-de-oncologia-medica.md)
+
+[Tabela de Ortopedia](anexo-iv/tabela-de-ortopedia.md)
+
+[Tabela de Otorrinolaringologia](anexo-iv/tabela-de-otorrinolaringologia.md)
+
+[Tabela de Patologia Clínica - Bioquímica](anexo-iv/tabela-de-patologia-clinica-bioquimica.md)
+
+[Tabela de Patologia Clínica - Hematologia e Hemostase](anexo-iv/tabela-de-patologia-clinica-hematologia-e-hemostase.md)
+
+[Tabela de Patologia Clínica - Imunologia](anexo-iv/tabela-de-patologia-clinica-imunologia.md)
+
+[Tabela de Patologia Clínica - Microbiologia](anexo-iv/tabela-de-patologia-clinica-microbiologia.md)
+
+[Tabela de Pneumologia](anexo-iv/tabela-de-pneumologia.md)
+
+[Tabela de Procedimentos de Neurodesenvolvimento](anexo-iv/tabela-de-procedimentos-de-neurodesenvolvimento.md)
+
+[Tabela de Radiologia](anexo-iv/tabela-de-radiologia.md)
+
+[Tabela de Radioncologia](anexo-iv/tabela-de-radioncologia.md)
+
+[Tabela de Reumatologia](anexo-iv/tabela-de-reumatologia.md)
+
+[Tabela de Saúde Mental](anexo-iv/tabela-de-saude-mental.md)
+
+[Tabela de Serviços e Técnicas Gerais](anexo-iv/tabela-de-servicos-e-tecnicas-gerais.md)
+
+[Tabela de Transplantação de Tecidos e Órgãos](anexo-iv/tabela-de-transplantacao-de-tecidos-e-orgaos.md)
+
+[Tabela de produtos e serviços prestados pelo IPST, I. P.](anexo-iv/tabela-de-produtos-e-servicos-prestados-pelo-ipst-i-p.md)
+
+[Tabela de Urologia](anexo-iv/tabela-de-urologia.md)
