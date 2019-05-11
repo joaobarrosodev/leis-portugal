@@ -18,7 +18,7 @@ g) «Parque de receção e triagem e material lenhoso, incluindo biomassa flores
 
 h) «PME» a micro, pequena ou média empresa que satisfaça os critérios estabelecidos no anexo i do Regulamento (UE) n.º 702/2014 da Comissão, de 25 de junho, que declara certas categorias de auxílios no setor agrícola e florestal e nas zonas rurais compatíveis com o mercado comum, em aplicação dos artigos 107.º e 108.º do Tratado de Funcionamento da União Europeia, adiante designado Tratado;
 
-i) «Primeira transformação de cortiça» as operações associadas aos processos de colheita, extração, estabilização e cozedura, trituração, granulação, ou pulverização da cortiça;
+i) 'Primeira transformação de cortiça' as operações associadas aos processos de estabilização e cozedura, trituração, granulação, ou pulverização da cortiça;
 
 j) «Primeira transformação da madeira», compreende as atividades de serração dos toros de madeira, o aplainamento, o corte e a secagem, a impregnação e o tratamento químico da madeira com agentes de conservação ou de outros produtos;
 
@@ -31,5 +31,7 @@ m) 'Primeira transformação de biomassa florestal residual', o processo primár
 n) «Transformação de produtos florestais identificados como agrícolas no anexo i do Tratado» qualquer operação realizada sobre produto florestal identificado como agrícola no anexo i do Tratado de que resulte um produto que continua a ser um produto identificado como agrícola no anexo i do Tratado;
 
 o) «Zona de produção suberícola» a zona de distribuição do sobreiro definida no anexo i da presente portaria, da qual faz parte integrante.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 139/2019 - Diário da República n.º 90/2019, Série I de 2019-05-10](https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884), em vigor a partir de 2019-05-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 61-A/2018 - Diário da República n.º 42/2018, 1º Suplemento, Série I de 2018-02-28](https://diariodarepublica.pt/dr/detalhe/portaria/61-a-2018-114787303), em vigor a partir de 2018-03-01

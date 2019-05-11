@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-02-13 | Portaria n.º 46/2018 |
 | 2018-03-01 | Portaria n.º 61-A/2018 |
 | 2018-11-27 | Portaria n.º 303/2018 |
+| 2019-05-11 | Portaria n.º 139/2019 |

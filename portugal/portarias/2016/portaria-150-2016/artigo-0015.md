@@ -10,4 +10,8 @@ c) Candidaturas cujas operações incidam em territórios de baixa densidade def
 
 d) Candidaturas cujas operações integrem processos inovadores de carácter ambiental, de segurança ou prevenção de riscos.
 
-2 - A hierarquização dos critérios constantes do número anterior, bem como os respetivos fatores, fórmulas, ponderação e critérios de desempate, são definidos pela autoridade de gestão e divulgados no portal do PDR 2020, em www.pdr-2020.pt, no respetivo anúncio do período de apresentação de candidaturas.
+2 - Os critérios de seleção são avaliados com base em informação disponível à data de submissão da candidatura, podendo o aviso de abertura definir momento distinto.
+
+3 - A hierarquização dos critérios constantes dos números anteriores bem como os respetivos fatores, fórmulas, ponderação e critérios de desempate são definidos pela autoridade de gestão e divulgados no portal do PDR 2020, em www.pdr-2020.pt, no respetivo anúncio do período de apresentação de candidaturas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 139/2019 - Diário da República n.º 90/2019, Série I de 2019-05-10](https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884), em vigor a partir de 2019-05-11

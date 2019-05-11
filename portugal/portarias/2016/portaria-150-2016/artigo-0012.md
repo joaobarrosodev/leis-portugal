@@ -6,7 +6,7 @@ a) Encontrarem-se legalmente constituídos;
 
 b) Cumprirem as condições legais necessárias ao exercício da respetiva atividade, diretamente relacionadas com a natureza do investimento;
 
-c) Terem a situação tributária e contributiva regularizada perante a administração fiscal e a segurança social, sem prejuízo do disposto no n.º 4;
+c) Terem a situação tributária e contributiva regularizada perante a administração fiscal e a segurança social, sem prejuízo do disposto no n.º 2;
 
 d) Terem a situação regularizada em matéria de reposições no âmbito do financiamento do FEADER e do FEAGA, ou terem constituído garantia a favor do Instituto de Financiamento da Agricultura e Pescas, I. P. (IFAP, I. P.);
 
@@ -25,3 +25,5 @@ h) Obrigarem-se a que o montante dos suprimentos ou empréstimos dos sócios ou 
 4 - O indicador previsto na alínea g) do n.º 1 pode ser comprovado com informação mais recente, desde que se reporte a uma data anterior à da apresentação da candidatura, devendo para o efeito serem apresentados os respetivos balanços e demonstrações de resultados devidamente certificados por um revisor oficial de contas.
 
 5 - A condição prevista na alínea g) do n.º 1 não se aplica aos candidatos que, até à data de apresentação da candidatura, não tenham desenvolvido qualquer atividade, desde que suportem com capitais próprios pelo menos 25 % do custo total do investimento elegível.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 139/2019 - Diário da República n.º 90/2019, Série I de 2019-05-10](https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884), em vigor a partir de 2019-05-11

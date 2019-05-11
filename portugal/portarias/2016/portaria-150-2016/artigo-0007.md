@@ -12,7 +12,7 @@ d) Tenham início após a data de apresentação da candidatura, sem prejuízo d
 
 e) Assegurem, quando aplicável, as fontes de financiamento de capital alheio;
 
-f) Evidenciem viabilidade económica e financeira, medida através do valor atualizado líquido (VAL), tendo a atualização como referência a taxa de refinanciamento (REFI) do Banco Central Europeu em vigor à data de submissão da candidatura;
+f) Evidenciem viabilidade económica e financeira, medida através do valor atualizado líquido (VAL), tendo a atualização como referência a taxa de refinanciamento (REFI) do Banco Central Europeu em vigor à data da abertura do período de apresentação das candidaturas;
 
 g) Apresentem coerência técnica, económica e financeira;
 
@@ -25,3 +25,5 @@ h) Cumpram as disposições legais aplicáveis aos investimentos propostos, desi
 a) Intervenção de natureza ambiental;
 
 b) Eficiência energética.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 139/2019 - Diário da República n.º 90/2019, Série I de 2019-05-10](https://diariodarepublica.pt/dr/detalhe/portaria/139-2019-122279884), em vigor a partir de 2019-05-11
