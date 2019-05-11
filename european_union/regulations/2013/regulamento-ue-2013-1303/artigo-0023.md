@@ -6,15 +6,15 @@ Este pedido pode ser feito para os seguintes fins:
 
 a) Apoiar a execução de uma recomendação relevante específica por país adotada nos termos do artigo 121.º, n.º 2, do TFUE e de uma recomendação relevante do Conselho adotada nos termos do artigo 148.º, n.º 4, do Tratado, dirigidas ao Estado-Membro em causa;
 
-b) Apoiar a execução de recomendações relevantes do Conselho dirigidas ao Estado-Membro em causa, adotadas nos termos dos artigos 7.º, n.º 2, ou 8.º, n.º 2, do Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0014)), desde que estas alterações sejam consideradas necessárias para ajudar a corrigir os desequilíbrios macroeconómicos; ou
+b) Apoiar a execução de recomendações relevantes do Conselho dirigidas ao Estado-Membro em causa, adotadas nos termos dos artigos 7.º, n.º 2, ou 8.º, n.º 2, do Regulamento (UE) n.º 1176/2011 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/2f1e1725-ca7b-11e9-992f-01aa75ed71a1.0020.03/DOC_1#E0014)), desde que estas alterações sejam consideradas necessárias para ajudar a corrigir os desequilíbrios macroeconómicos; ou
 
 c) Maximizar o impacto dos FEEI disponíveis no crescimento e na competitividade, se um Estado-Membro cumprir uma das seguintes condições:
 
-i) a assistência financeira da União é disponibilizada nos termos do Regulamento (UE) n.º 407/2010 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0015));
+i) a assistência financeira da União é disponibilizada nos termos do Regulamento (UE) n.º 407/2010 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/2f1e1725-ca7b-11e9-992f-01aa75ed71a1.0020.03/DOC_1#E0015));
 
-ii) a assistência financeira da União é disponibilizada nos termos do Regulamento (UE) n.º 332/2002 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0016));
+ii) a assistência financeira da União é disponibilizada nos termos do Regulamento (UE) n.º 332/2002 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/2f1e1725-ca7b-11e9-992f-01aa75ed71a1.0020.03/DOC_1#E0016));
 
-iii) a assistência financeira é disponibilizada para efeitos do lançamento de um programa de ajustamento macroeconómico nos termos do Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0017)) ou de tomada de uma decisão do Conselho nos termos do artigo 136.º, n.º 1, do TFUE.
+iii) a assistência financeira é disponibilizada para efeitos do lançamento de um programa de ajustamento macroeconómico nos termos do Regulamento (UE) n.º 472/2013 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/2f1e1725-ca7b-11e9-992f-01aa75ed71a1.0020.03/DOC_1#E0017)) ou de tomada de uma decisão do Conselho nos termos do artigo 136.º, n.º 1, do TFUE.
 
 Para efeitos do segundo parágrafo, alínea c), cada uma destas condições considera-se preenchida desde que a referida assistência financeira tenha sido disponibilizada ao Estado-Membro antes ou após 21 de dezembro de 2013 e continue disponível.
 
@@ -74,7 +74,7 @@ c) 50 % das autorizações relativas ao exercício do ano seguinte para os FEEI 
 
 12. Sem prejuízo das regras de anulação de autorizações estabelecidas nos artigos 86.º a 88.º, a Comissão anula sem demora a suspensão das autorizações nos seguintes casos:
 
-a) Se o procedimento de défice excessivo for suspenso nos termos do artigo 9.º do Regulamento (CE) n.º 1467/97 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0018)), ou o Conselho tiver decidido, nos termos do artigo 126.º, n.º 12, do TFUE, revogar a decisão sobre a existência de um défice excessivo;
+a) Se o procedimento de défice excessivo for suspenso nos termos do artigo 9.º do Regulamento (CE) n.º 1467/97 do Conselho ([^18^](http://publications.europa.eu/resource/cellar/2f1e1725-ca7b-11e9-992f-01aa75ed71a1.0020.03/DOC_1#E0018)), ou o Conselho tiver decidido, nos termos do artigo 126.º, n.º 12, do TFUE, revogar a decisão sobre a existência de um défice excessivo;
 
 b) Se o Conselho aprovar o plano de medidas corretivas apresentado pelo Estado-Membro em causa, nos termos do artigo 8.º, n.º 2, do Regulamento (UE) n.º 1176/2011 ou se o procedimento de défice excessivo for suspenso, nos termos do artigo 10.º, n.º 5, desse regulamento, ou o Conselho encerrar o procedimento de défice excessivo, nos termos do artigo 11.º desse regulamento;
 

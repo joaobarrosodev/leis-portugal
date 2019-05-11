@@ -38,7 +38,7 @@ A taxa de cofinanciamento máxima nos termos do primeiro parágrafo, alíneas b)
 
 8. Pode ser estabelecido um eixo prioritário separado, com uma taxa de cofinanciamento até 95 %, no âmbito de um programa operacional, para apoiar operações que preencham todas as seguintes condições:
 
-a) As operações são selecionadas pelas autoridades de gestão em resposta a catástrofes naturais de grandes proporções ou catástrofes naturais regionais importantes, na aceção do artigo 2.º, n.^os^ 2 e 3.º do Regulamento (CE) n.º 2012/2002 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0025));
+a) As operações são selecionadas pelas autoridades de gestão em resposta a catástrofes naturais de grandes proporções ou catástrofes naturais regionais importantes, na aceção do artigo 2.º, n.^os^ 2 e 3.º do Regulamento (CE) n.º 2012/2002 do Conselho ([^25^](http://publications.europa.eu/resource/cellar/2f1e1725-ca7b-11e9-992f-01aa75ed71a1.0020.03/DOC_1#E0025));
 
 b) As operações visam a reconstrução em resposta à catástrofe natural; e
 

@@ -2,7 +2,7 @@
 
 1. Para efeitos do presente artigo e do anexo X, entende-se por:
 
-1. «Formação bruta de capital fixo», as aquisições líquidas de cessões, efetuadas por produtores residentes, de ativos fixos durante um determinado período e ainda determinados acréscimos ao valor de ativos não produzidos obtidos através da atividade produtiva de unidades de produção ou institucionais, na aceção do Regulamento (CE) n.º 2223/96 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/9d05553d-e83c-4028-a22e-654a437d878f.0016.02/DOC_1#E0024));
+1. «Formação bruta de capital fixo», as aquisições líquidas de cessões, efetuadas por produtores residentes, de ativos fixos durante um determinado período e ainda determinados acréscimos ao valor de ativos não produzidos obtidos através da atividade produtiva de unidades de produção ou institucionais, na aceção do Regulamento (CE) n.º 2223/96 do Conselho ([^24^](http://publications.europa.eu/resource/cellar/2f1e1725-ca7b-11e9-992f-01aa75ed71a1.0020.03/DOC_1#E0024));
 
 2. «Ativos fixos», todos os ativos corpóreos ou incorpóreos resultantes de processos de produção, que são por sua vez utilizados, de forma repetida ou continuada, em processos de produção por um período superior a um ano;
 
