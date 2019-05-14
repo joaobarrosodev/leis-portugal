@@ -1,0 +1,3 @@
+###### Artigo 4.º — Funcionamento de concessões de apoio balnear
+
+Até à publicação, em 2020, da portaria que procede à identificação das águas balneares e à definição da respetiva época balnear, e apenas para efeitos da estrita aplicação do disposto no n.º 9 do artigo 5.º do Decreto-Lei n.º 135/2009, de 3 de junho, com a redação que lhe foi conferida pelo Decreto-Lei n.º 121/2014, de 7 de agosto, no que se refere ao significado do período fora da época balnear e no quadro da exploração e funcionamento das concessões de apoio balnear, considera-se que a nível nacional a época balnear decorre de 1 de maio até 15 de outubro.
