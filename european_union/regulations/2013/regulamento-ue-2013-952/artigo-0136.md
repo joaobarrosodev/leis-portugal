@@ -1,3 +1,7 @@
-###### Artigo 136.º — Serviços aéreos e marítimos intra-União
+###### Artigo 136.º — Mercadorias que tenham saído temporariamente do território aduaneiro da União por via marítima ou aérea
 
-Os artigos 127.º a 130.º e 133.º, o artigo 135.º, n.º 1, e os artigos 137.º, 139.º a 141.º e 144.º a 149.º não são aplicáveis às mercadorias não-UE nem às mercadorias a que se refere o artigo 155.º, se tiverem saído temporariamente do território aduaneiro da União, circulando entre dois pontos desse território por via marítima ou aérea, e se o transporte tiver sido efetuado por linha direta, sem escala fora do território aduaneiro da União.
+1. Os artigos 127.º a 130.º e o artigo 133.º não se aplicam nos casos em que as mercadorias não-UE são introduzidas no território aduaneiro da União depois de terem saído temporariamente desse território por via marítima ou por via aérea, e o transporte foi efetuado por linha direta, sem escala fora do território aduaneiro da União.
+
+2. Os artigos 127.º a 130.º e o artigo 133.º não se aplicam nos casos em que as mercadorias UE cujo estatuto deve ser provado nos termos do artigo 153.º, n.º 2, são introduzidas no território aduaneiro da União depois de terem saído temporariamente desse território por via marítima ou por via aérea, e o transporte foi efetuado por linha direta, sem escala fora do território aduaneiro da União.
+
+3. Os artigos 127.º a 130.º e os artigos 133.º, 139.º e 140.º não se aplicam nos casos em que as mercadorias UE que circulam sem alteração do seu estatuto aduaneiro, nos termos do artigo 155.º, n.º 2, são introduzidas no território aduaneiro da União depois de terem saído temporariamente desse território por via marítima ou por via aérea, e o transporte foi efetuado por linha direta, sem escala fora do território aduaneiro da União.

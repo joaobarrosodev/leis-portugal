@@ -26,7 +26,7 @@ b) Sempre que deixar de ser compatível com o Acordo sobre as Regras de Origem e
 
 a) Sempre que deixarem de ser compatíveis com a interpretação de uma das nomenclaturas referidas no artigo 56.º, n.º 2, alíneas a) e b), por força:
 
-i) Das notas explicativas referidas no artigo 9.º, n.º 1, alínea a), segundo travessão, do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^1^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#E0001)), com efeitos a partir da data da respetiva publicação no *Jornal Oficial da União Europeia*;
+i) Das notas explicativas referidas no artigo 9.º, n.º 1, alínea a), segundo travessão, do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^1^](http://publications.europa.eu/resource/cellar/eb9b929e-a980-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), com efeitos a partir da data da respetiva publicação no *Jornal Oficial da União Europeia*;
 
 ii) De um acórdão do Tribunal de Justiça da União Europeia, com efeitos a partir da data de publicação da parte decisória do acórdão no *Jornal Oficial da União Europeia*;
 
@@ -40,7 +40,7 @@ a) Sempre que deixarem de ser compatíveis com um acórdão do Tribunal de Justi
 
 b) Noutros casos específicos.
 
-9. Sempre que o n.º 1, alínea b), ou os n.^os^ 2, 7 ou 8 forem aplicáveis, uma decisão IPV ou IVO ainda pode ser utilizada relativamente a contratos vinculativos baseados nessa decisão, celebrados antes do seu termo de validade ou da sua revogação. Essa utilização prolongada não se aplica nos casos em que uma decisão IVO é tomada para a exportação de mercadorias.
+9. Sempre que uma decisão IPV ou uma decisão IVO deixar de ser válida, nos termos do n.º 1, alínea b), ou do n.º 2, ou for revogada nos termos dos n.^os^ 5, 7 ou 8, a decisão IPV ou IVO ainda pode ser utilizada relativamente a contratos vinculativos baseados nessa decisão, celebrados antes do seu termo de validade ou da sua revogação. Essa utilização prolongada não se aplica nos casos em que uma decisão IVO é tomada para a exportação de mercadorias.
 
 A utilização prolongada referida no primeiro parágrafo não pode exceder seis meses a contar da data em que a decisão IPV ou IVO deixa de ser válida ou é revogada. No entanto, uma medida prevista no artigo 57.º, n.º 4, ou no artigo 67.º, pode excluir essa utilização prolongada ou estabelecer um período mais curto. No caso de produtos para os quais é apresentado um certificado de importação ou de exportação na altura do cumprimento das formalidades aduaneiras, esse período de seis meses é substituído pelo prazo de validade do certificado.
 

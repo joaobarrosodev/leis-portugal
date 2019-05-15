@@ -8,8 +8,8 @@ a) Terem informado a pessoa que entregou a declaração de que tencionam verific
 
 b) Terem determinado que os elementos contidos na declaração são incorretos.
 
-2. Se as mercadorias em relação às quais foi entregue uma declaração de depósito temporário não forem apresentadas à alfândega, as autoridades aduaneiras anulam essa declaração nos seguintes casos:
+2. Se as mercadorias em relação às quais foi entregue uma declaração de depósito temporário não forem apresentadas à alfândega, as autoridades aduaneiras anulam sem demora essa declaração nos seguintes casos:
 
-a) A pedido do declarante;
+a) A pedido do declarante; ou
 
-b) No prazo de 30 dias a contar da data de entrega da declaração.
+b) Decorridos 30 dias a contar da entrega da declaração.

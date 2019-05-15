@@ -10,8 +10,8 @@ b) As autoridades aduaneiras terem determinado que os elementos contidos na decl
 
 c) As mercadorias terem sido apresentadas à alfândega.
 
-2. Se as mercadorias em relação às quais foi entregue uma declaração sumária de entrada não forem introduzidas no território aduaneiro da União, as autoridades aduaneiras anulam essa declaração nos seguintes casos:
+2. Se as mercadorias em relação às quais foi entregue uma declaração sumária de entrada não forem introduzidas no território aduaneiro da União, as autoridades aduaneiras anulam sem demora essa declaração nos seguintes casos:
 
-a) A pedido do declarante;
+a) A pedido do declarante; ou
 
-b) No prazo de 200 dias a contar da data de entrega da declaração.
+b) Decorridos 200 dias a contar da entrega da declaração.

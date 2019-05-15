@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-10-10 | Regulamento (UE) n. ° 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013 |
 | 2013-10-30 | leis-portugal (ato por identificar) |
+| 2019-05-15 | REGULAMENTO (EU) 2016/2339 e mais 2 atos |

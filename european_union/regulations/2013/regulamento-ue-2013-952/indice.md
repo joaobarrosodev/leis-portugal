@@ -408,7 +408,7 @@
 
 [Artigo 135.º — Encaminhamento até ao local adequado](artigo-0135.md)
 
-[Artigo 136.º — Serviços aéreos e marítimos intra-União](artigo-0136.md)
+[Artigo 136.º — Mercadorias que tenham saído temporariamente do território aduaneiro da União por via marítima ou aérea](artigo-0136.md)
 
 [Artigo 137.º — Encaminhamento em circunstâncias especiais](artigo-0137.md)
 
@@ -798,6 +798,8 @@
 
 [Artigo 260.º — Mercadorias reparadas gratuitamente](artigo-0260.md)
 
+[Artigo 260.º-A — Mercadorias reparadas ou alteradas no âmbito de acordos internacionais](artigo-0260-a.md)
+
 [Artigo 261.º — Sistema de trocas comerciais padrão](artigo-0261.md)
 
 [Artigo 262.º — Importação antecipada de produtos de substituição](artigo-0262.md)
@@ -868,7 +870,9 @@
 
 ### Desenvolvimento de sistemas eletrónicos
 
-[Artigo 278.º — Disposições transitórias](artigo-0278.md)
+[Artigo 278.º — Medidas transitórias](artigo-0278.md)
+
+[Artigo 278.º-A — Obrigações de apresentação de relatórios](artigo-0278-a.md)
 
 [Artigo 279.º — Delegação de poderes](artigo-0279.md)
 
@@ -906,12 +910,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#src.E0001)) JO L 256 de 7.9.1987, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/eb9b929e-a980-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 256 de 7.9.1987, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#src.E0002)) JO L 124 de 8.6.1971, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/eb9b929e-a980-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0002)) JO L 124 de 8.6.1971, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#src.E0003)) JO L 324 de 10.12.2009, p. 23.
+> ([^3^](http://publications.europa.eu/resource/cellar/eb9b929e-a980-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0003)) JO L 324 de 10.12.2009, p. 23.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#src.E0004)) JO L 152 de 16.6.2009, p. 23.
+> ([^4^](http://publications.europa.eu/resource/cellar/eb9b929e-a980-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0004)) JO L 152 de 16.6.2009, p. 23.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/fde836e6-b255-403e-93eb-526b3ffb8571.0016.02/DOC_2#src.E0005)) JO L 82 de 22.3.1997, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/eb9b929e-a980-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 82 de 22.3.1997, p. 1.

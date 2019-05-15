@@ -10,8 +10,8 @@ b) Terem verificado que um ou vários dos elementos da notificação de reexport
 
 c) Já terem autorizado o levantamento das mercadorias para saída.
 
-2. Se as mercadorias para as quais tiver sido entregue uma notificação de reexportação não forem retiradas do território aduaneiro da União, as autoridades aduaneiras anulam essa notificação em qualquer dos seguintes casos:
+2. Se as mercadorias para as quais tiver sido entregue uma notificação de reexportação não forem retiradas do território aduaneiro da União, as autoridades aduaneiras anulam sem demora essa notificação em qualquer dos seguintes casos:
 
-a) A pedido do declarante;
+a) A pedido do declarante; ou
 
-b) No prazo de 150 dias a contar da data de entrega da notificação.
+b) Decorridos 150 dias a contar da entrega da notificação.

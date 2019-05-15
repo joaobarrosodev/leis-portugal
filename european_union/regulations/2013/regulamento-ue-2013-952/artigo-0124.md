@@ -18,7 +18,7 @@ g) Caso o desaparecimento das mercadorias ou o incumprimento das obrigações de
 
 h) Caso a dívida aduaneira tenha sido constituída por força dos artigos 79.º ou 82.º e estejam preenchidas as seguintes condições:
 
-i) o incumprimento que deu origem à constituição da dívida aduaneira não teve qualquer efeito significativo sobre o correto funcionamento do regime aduaneiro em questão e não constituiu uma tentativa de fraude,
+i) o incumprimento que deu origem à constituição da dívida aduaneira não teve qualquer efeito significativo sobre o correto funcionamento do depósito temporário ou do regime aduaneiro em questão e não constituiu uma tentativa de fraude;
 
 ii) as formalidades necessárias à regularização da situação das mercadorias são posteriormente cumpridas;
 
