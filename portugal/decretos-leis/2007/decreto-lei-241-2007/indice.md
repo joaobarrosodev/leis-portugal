@@ -22,13 +22,17 @@
 
 [Artigo 6.º — Regalias no âmbito da educação](artigo-0006.md)
 
+[Artigo 6.º-A — Benefícios no âmbito dos municípios](artigo-0006-a.md)
+
+[Artigo 6.º-B — Outros benefícios](artigo-0006-b.md)
+
 [Artigo 7.º — Patrocínio judiciário](artigo-0007.md)
 
 [Artigo 8.º — Pensão de preço de sangue](artigo-0008.md)
 
 [Artigo 9.º — Acidentes em serviço e doenças profissionais](artigo-0009.md)
 
-[Artigo 10.º — Aumento de tempo de serviço para efeitos de aposentação](artigo-0010.md)
+[Artigo 10.º — Bonificação de tempo de serviço para efeitos de pensão](artigo-0010.md)
 
 [Artigo 11.º — Bonificação de pensões](artigo-0011.md)
 
