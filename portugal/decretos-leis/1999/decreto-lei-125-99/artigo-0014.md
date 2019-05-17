@@ -37,3 +37,5 @@ g) Bolsas, que, sempre que tenham por objecto a execução de projectos de inves
 11 - A prestação laboral efectuada nos termos dos n.os 1 e 6 pode ser feita a tempo parcial.
 
 12 - Os poderes de autorização conferidos por este artigo aos Ministros da Ciência e da Tecnologia e da tutela podem ser delegados nos dirigentes dos organismos envolvidos.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17

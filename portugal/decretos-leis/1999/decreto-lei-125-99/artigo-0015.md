@@ -13,3 +13,5 @@ c) Competência dos respectivos órgãos máximos para autorizar despesas com aq
 3 - As regras constantes das alíneas a), b) e c) do n.º 1 aplicam-se aos procedimentos iniciados após a entrada em vigor do presente diploma.
 
 4 - Aos laboratórios do Estado poderá aplicar-se, com as necessárias adaptações, o disposto no estatuto das empresas públicas, designadamente em matéria de gestão financeira e patrimonial, sendo as condições concretas de aplicação desse regime e o modo de transição para o mesmo objecto, em cada caso, de decreto-lei.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Âmbito e espécies
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Espécies](artigo-0002.md)
@@ -20,7 +22,11 @@
 
 ### Capítulo II — Princípios
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
+
 #### Secção I — Princípios da investigação científica e desenvolvimento tecnológico
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
 
 [Artigo 8.º — Liberdade de investigação](artigo-0008.md)
 
@@ -29,6 +35,8 @@
 [Artigo 10.º — Boa prática científica](artigo-0010.md)
 
 #### Secção II — Princípios aplicáveis às instituições científicas e de desenvolvimento tecnológico
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
 
 [Artigo 11.º — Enumeração](artigo-0011.md)
 
@@ -50,6 +58,8 @@
 
 ### Capítulo III — Organização
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
+
 [Artigo 20.º — Estrutura](artigo-0020.md)
 
 [Artigo 21.º — Direcção](artigo-0021.md)
@@ -68,6 +78,8 @@
 
 ### Capítulo IV — Avaliação externa
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
+
 [Artigo 28.º — Âmbito e natureza](artigo-0028.md)
 
 [Artigo 28.º-A — Avaliações de alto nível](artigo-0028-a.md)
@@ -75,6 +87,8 @@
 [Artigo 29.º — Factores de avaliação](artigo-0029.md)
 
 ### Capítulo V — Disposições finais
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
 
 [Artigo 30.º — Optimização do financiamento público das instituições](artigo-0030.md)
 

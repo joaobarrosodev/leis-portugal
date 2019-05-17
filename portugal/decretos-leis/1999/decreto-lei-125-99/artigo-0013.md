@@ -13,3 +13,5 @@ d) Mantendo permanentemente actualizada informação pública, designadamente na
 e) Facilitando o acesso do público às respectivas biblioteca e mediateca.
 
 2 - Todas as entidades referidas no número anterior deverão orçamentar verbas destinadas à difusão da cultura científica e tecnológica.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17

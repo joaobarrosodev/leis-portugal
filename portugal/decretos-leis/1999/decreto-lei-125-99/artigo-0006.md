@@ -18,4 +18,6 @@ c) O compromisso do laboratório associado de respeitar os princípios consignad
 
 6 - Transcorrido metade do período de vigência do estatuto de laboratório associado, será realizada uma avaliação global do desempenho da instituição beneficiária na prossecução dos objectivos a que se vinculou, podendo essa avaliação implicar o cancelamento do estatuto nos termos referidos no número anterior ou a alteração dos termos do contrato celebrado com o Estado nos termos do n.º 3.
 
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 10-AI/99 - Diário da República n.º 126/1999, Suplemento n.º 2, Série I-A de 1999-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/10-ai-1999-692260), em vigor a partir de 1999-04-25

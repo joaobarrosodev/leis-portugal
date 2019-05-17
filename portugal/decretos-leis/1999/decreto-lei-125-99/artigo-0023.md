@@ -5,3 +5,5 @@
 2 - Compete ao conselho científico aprovar o seu regulamento interno e emitir parecer sobre o orçamento, o plano e o relatório anual de actividades da instituição.
 
 3 - A lei orgânica, os estatutos da instituição ou o regulamento interno do conselho científico deverão assegurar que este órgão funcione de forma eficiente, podendo, em atenção ao número de membros que o compõem, prever-se, designadamente, o seu funcionamento em secções ou a existência de uma comissão coordenadora do conselho científico.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17

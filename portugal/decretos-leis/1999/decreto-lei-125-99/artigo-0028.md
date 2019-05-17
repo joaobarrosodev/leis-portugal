@@ -15,3 +15,5 @@ b) A avaliação periódica das instituições.
 5 - As instituições de investigação e desenvolvimento têm o direito de recorrer dos relatórios de avaliação periódica a que estão sujeitas.
 
 6 - Sem prejuízo de eventuais avaliações externas promovidas pelas respectivas tutelas, cabe ao Ministério da Ciência e da Tecnologia assegurar que as instituições de investigação e desenvolvimento são objecto de um sistema coerente de avaliação periódica e independente, realizado no respeito pelo princípio da colaboração das instituições avaliadas.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17

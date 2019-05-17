@@ -11,3 +11,5 @@
 5 - A composição das unidades de acompanhamento dos laboratórios do Estado carece de homologação da respectiva tutela.
 
 6 - Nos laboratórios do Estado e nos laboratórios associados em que sejam dominantes as actividades de desenvolvimento tecnológico de apoio às empresas poderão as respectivas leis orgânicas prever ainda outros mecanismos de participação de entidades empresariais.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17

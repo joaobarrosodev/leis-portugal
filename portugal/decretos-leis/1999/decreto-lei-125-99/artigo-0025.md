@@ -17,3 +17,5 @@ e) Exercer as demais competências que lhe sejam atribuídas por lei e pronuncia
 3 - Os laboratórios associados que, nos termos da lei ou dos respectivos estatutos, disponham de um órgão fiscalizador das respectivas contas ficam dispensados da criação da comissão de fiscalização prevista neste artigo.
 
 4 - As instituições públicas de investigação que não revistam a forma de laboratório do Estado nem gozem do estatuto de laboratório associado deverão, sempre que o montante do respectivo financiamento o justifique, sujeitar a sua contabilidade a verificação segundo o modelo adequado à respectiva dimensão e natureza.
+
+> Revogado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 63/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/63-2019-122317422), em vigor a partir de 2019-05-17
