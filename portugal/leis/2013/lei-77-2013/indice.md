@@ -78,7 +78,7 @@
 
 [Artigo 30.º — Taxa de acompanhamento, fiscalização e disciplina](artigo-0030.md)
 
-[Artigo 31.º — Cobrança coerciva de taxas](artigo-0031.md)
+[Artigo 31.º — Cobrança coerciva de taxas e coimas](artigo-0031.md)
 
 ### Capítulo IV — Recursos humanos
 
@@ -97,3 +97,5 @@
 [Artigo 37.º — Norma revogatória](artigo-0037.md)
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
+
+[Assinatura](assinatura.md)
