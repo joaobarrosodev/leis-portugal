@@ -58,7 +58,7 @@
 
 [Artigo 22.º — Remuneração do administrador judicial](artigo-0022.md)
 
-[Artigo 23.º](artigo-0023.md)
+[Artigo 23.º — Remuneração do administrador judicial nomeado por iniciativa do juiz](artigo-0023.md)
 
 [Artigo 24.º — Remuneração do administrador da insolvência nomeado ou substituído pela assembleia de credores](artigo-0024.md)
 
@@ -66,11 +66,15 @@
 
 [Artigo 26.º — Remuneração pela elaboração do plano de insolvência](artigo-0026.md)
 
+[Artigo 26.º-A — Remuneração do administrador judicial com funções de apreciação de créditos reclamados entre devedores do mesmo grupo](artigo-0026-a.md)
+
 [Artigo 27.º — Remuneração do administrador judicial provisório no processo de insolvência](artigo-0027.md)
 
 [Artigo 28.º — Remuneração do fiduciário](artigo-0028.md)
 
-[Artigo 29.º — Pagamento da remuneração do administrador da insolvência](artigo-0029.md)
+[Artigo 28.º-A — Remuneração do administrador judicial provisório em processo de suprimento judicial da deliberação de conversão de créditos em capital](artigo-0028-a.md)
+
+[Artigo 29.º — Pagamento da remuneração do administrador judicial](artigo-0029.md)
 
 [Artigo 30.º](artigo-0030.md)
 

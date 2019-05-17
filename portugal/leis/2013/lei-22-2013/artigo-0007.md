@@ -24,6 +24,8 @@ i) Qualquer outro documento que o candidato considere relevante para instruir a 
 
 3 - Compete à entidade responsável pelo acompanhamento, fiscalização e disciplina dos administradores judiciais determinar o momento de realização do estágio e fixar o número de candidatos ao estágio a ministrar em cada processo de recrutamento de administradores judiciais, devendo para o efeito atender às necessidades efetivas de recursos humanos para o exercício da atividade.
 
-4 - A entidade responsável pelo acompanhamento, fiscalização e disciplina dos administradores judiciais fixa, por regulamento, os critérios a observar na seleção dos candidatos ao estágio, sendo o referido regulamento publicado no Portal Citius, em simultâneo com o anúncio de abertura do processo de recrutamento, com, pelo menos, 30 dias de antecedência face à data do início do estágio.
+4 - A entidade responsável pelo acompanhamento, fiscalização e disciplina dos administradores judiciais fixa, por regulamento, os critérios a observar na seleção dos candidatos ao estágio, sendo o referido regulamento publicado na Área de Serviços Digitais dos Tribunais, acessível no endereço eletrónico https://tribunais.org.pt, em simultâneo com o anúncio de abertura do processo de recrutamento, com, pelo menos, 30 dias de antecedência face à data do início do estágio.
 
 5 - O candidato ao estágio, bem como o administrador judicial que venha a ser admitido para o exercício da atividade, deve manter atualizada a informação prestada à entidade responsável pelo acompanhamento, fiscalização e disciplina da sua atividade no momento da sua candidatura, devendo, contudo, ser anualmente atualizada a informação a que se refere a alínea f) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 52/2019 - Diário da República n.º 76/2019, Série I de 2019-04-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2019-122124253), em vigor a partir de 2019-05-17
