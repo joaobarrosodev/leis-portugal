@@ -1,8 +1,8 @@
 ###### Artigo 11.º — Instrução e emissão de cartões de acesso
 
-1 - Com fundamento no n.º 5.º da Portaria n.º 117-A/2008, de 8 de Fevereiro, e nos n.os 5.º e 9.º da Portaria n.º 361-A/2008, de 12 de Maio, são aprovadas as seguintes taxas aplicáveis por serviços prestados no âmbito da instrução de processos para emissão e operacionalização de cartões de acesso ao abastecimento de gasóleo colorido e marcado, destinado aos sectores agrícola e florestal, no âmbito das referidas portarias:
+1 - Com fundamento no n.º 5.º da Portaria n.º 117-A/2008, de 8 de fevereiro, alterada pelas Portarias n.os 762/2010, de 20 de agosto, e 206/2014, de 8 de outubro, e nos n.os 5.º e 9.º da Portaria n.º 361-A/2008, de 12 de maio, são aprovadas as seguintes taxas aplicáveis por serviços prestados no âmbito da instrução de processos para emissão e operacionalização de cartões de acesso ao abastecimento de gasóleo colorido e marcado, destinado aos sectores agrícola e florestal, no âmbito das referidas portarias:
 
-Tabela
+TABELA
 
 (ver documento original)
 
@@ -11,3 +11,5 @@ Tabela
 3 - Concluídos os necessários procedimentos, são emitidos os cartões, competindo às entidades receptoras dos pedidos proceder à sua entrega aos requerentes.
 
 4 - Os montantes cobrados são repartidos em 60 % para a DRAP que efectuou a cobrança e 40 % para a DGADR.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 150/2019 - Diário da República n.º 95/2019, Série I de 2019-05-17](https://diariodarepublica.pt/dr/detalhe/portaria/150-2019-122332762), em vigor a partir de 2019-05-18
