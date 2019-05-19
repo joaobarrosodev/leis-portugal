@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1995-05-25 | Decreto-Lei n.º 105/95 |
 | 2007-01-01 | Lei n.º 53-A/2006 |
 | 2012-05-23 | Decreto-Lei n.º 108/2012 |
+| 2019-05-19 | Decreto-Lei n.º 61/2019 |
