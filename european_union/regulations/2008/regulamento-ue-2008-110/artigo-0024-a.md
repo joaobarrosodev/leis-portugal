@@ -1,0 +1,3 @@
+###### Artigo 24.º-A — Derrogação dos requisitos de quantidades nominais da Diretiva 2007/45/CE
+
+Em derrogação do artigo 3.º da Diretiva 2007/45/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0005)), e da sexta linha do ponto 1 do anexo dessa diretiva, o xochu ([^6^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0006)) de destilação única produzido por alambique e engarrafado no Japão pode ser colocado no mercado da União nas quantidades nominais de 720 ml e de 1 800 ml.
