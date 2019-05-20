@@ -6,8 +6,10 @@ a) Julgado de Paz do Agrupamento dos Concelhos de Alcochete, Barreiro, Moita e M
 
 b) Julgado de Paz do Agrupamento dos Concelhos de Alvaiázere, Ansião, Figueiró dos Vinhos, Pedrógão Grande e Penela;
 
-c) Julgado de Paz do Agrupamento dos Concelhos de Câmara de Lobos e Funchal;
+c) (Revogada);
 
 d) Julgado de Paz do Concelho de Loures;
 
 e) Julgado de Paz do Agrupamento dos Concelhos de Odemira e Sines.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 62/2019 - Diário da República n.º 93/2019, Série I de 2019-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2019-122305208), em vigor a partir de 2019-05-20
