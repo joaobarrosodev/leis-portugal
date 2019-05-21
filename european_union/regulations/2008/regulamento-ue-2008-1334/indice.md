@@ -76,17 +76,7 @@
 
 [Artigo 25.º — Introdução da lista de substâncias aromatizantes na lista comunitária de aromas e materiais de base e regime transitório](artigo-0025.md)
 
-[Artigo 26.º — Alteração ao Regulamento (CEE) n.º 1601/91](artigo-0026.md)
-
-[Artigo 27.º — Alteração ao Regulamento (CE) n.º 2232/96](artigo-0027.md)
-
 [Artigo 28.º — Alteração ao Regulamento (CE) n.º 110/2008](artigo-0028.md)
-
-[Artigo 29.º — Alteração à Directiva 2000/13/CE](artigo-0029.md)
-
-## «ANEXO III
-
-[DESIGNAÇÃO DOS AROMAS NA LISTA DE INGREDIENTES](designacao-dos-aromas-na-lista-de-ingredientes.md)
 
 [Artigo 30.º — Entrada em vigor](artigo-0030.md)
 
@@ -112,7 +102,7 @@
 
 #### PARTE E
 
-#### Outros aromas
+[Outros aromas](anexo-i/outros-aromas.md)
 
 #### PARTE F
 
@@ -148,10 +138,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
+> ([^1^](http://publications.europa.eu/resource/cellar/ece3c042-a974-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 186 de 30.6.1989, p. 21.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#src.E0002)) JO L 354 de 31.12.2008, p. 34.»;
-
-> ([^*2^](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;
-
-> ([^*3^](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#src.E0004)) JO L 354 de 31.12.2008, p. 34.».
+> ([^*1^](http://publications.europa.eu/resource/cellar/ece3c042-a974-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 354 de 31.12.2008, p. 34.»;

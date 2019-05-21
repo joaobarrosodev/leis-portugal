@@ -31,12 +31,12 @@ Coluna 7 (Restrições de utilização): a utilização das substâncias aromati
 | 10 | Ovos e ovoprodutos |
 | 11 | Açúcares, xaropes, mel e edulcorantes de mesa |
 | 12 | Sais, especiarias, sopas, molhos, saladas e produtos proteicos |
-| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#E0005) |
+| 13 | Géneros alimentícios destinados a uma alimentação especial, tal como definidos na Diretiva 2009/39/CE [(^1^)](http://publications.europa.eu/resource/cellar/ece3c042-a974-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0005) |
 | 14.1 | Bebidas não-alcoólicas |
 | 14.2 | Bebidas alcoólicas, incluindo os sucedâneos sem álcool ou de baixo teor alcoólico |
 | 15 | Aperitivos e salgadinhos prontos a comer |
 | 16 | Sobremesas, exceto produtos abrangidos pelas categorias 1, 3 e 4 |
-| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/d1385651-6941-40a4-85be-5d65ddb42970.0015.02/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
+| 17 | Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE do Parlamento Europeu e do Conselho [(^2^)](http://publications.europa.eu/resource/cellar/ece3c042-a974-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0006), exceto suplementos alimentares destinados a lactentes e crianças jovens |
 | 18 | Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, exceto géneros alimentícios destinados a lactentes e crianças jovens |
 | (^1^)JO L 124 de 20.5.2009, p. 21. (^2^)JO L 183 de 12.7.2002, p. 51. |  |
 
@@ -77,9 +77,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 01.008 | Mirceno | 123-35-3 | 1327 | 2197 | No mínimo 90 %; componentes secundários: hidorcarbonetos terpénicos C15H24 (por exemplo, valenceno); a pureza mínima pode incluir vestígios de limoneno, de alfa e beta-pineno e de outros terpenos comuns C10H16. |  | 4 | AESA |
 | 01.009 | Canfeno | 79-92-5 | 1323 | 2227 | No mínimo 80 %; componentes secundários: 15-19 % de hidorcarbonetos terpénicos C15H24 (por exemplo, valenceno) |  | 2 | AESA |
 | 01.010 | 1-Isopropenil-4-metilbenzeno | 1195-32-0 | 1333 | 2260 |  |  |  | AESA |
-| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 01.016 | 1,4(8),12-Bisabolatrieno | 495-62-5 | 1336 | 10979 |  |  |  | AESA |
 | 01.017 | Valenceno | 4630-07-3 | 1337 | 11030 | No mínimo 94 %; componentes secundários: 1-4 % de outros sesquiterpenos C15H24 |  | 2 | AESA |
 | 01.018 | beta-Ocimeno | 13877-91-3 | 1338 | 11015 | No mínimo 80 %; componente secundário: 15-17 % de cis-beta-ocimeno |  | 4 | AESA |
@@ -159,9 +159,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.057 | Undecan-1-ol | 112-42-5 | 106 | 751 |  |  |  | CMPAA |
 | 02.058 | (Z)-Nerol | 106-25-2 | 1224 | 2018 |  |  |  | AESA |
 | 02.059 | DL-Isoborneol | 124-76-5 | 1386 | 2020 | No mínimo 92 %; componente secundário: 3-5 % de borneol |  |  | AESA |
-| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
 | 02.060 | p-Menta-1,8-dien-7-ol | 536-59-4 | 974 | 2024 |  | Nas categorias 1, 3, 4.2, 5 (exceto categoria 5.3), 6, 7, 14.1, 14.2 e 16 | 1 | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.061 | Di-hidrocarveol | 619-01-2 | 378 | 2025 |  |  |  | CMPAA |
 | 02.062 | Carveol | 99-48-9 | 381 | 2027 |  |  |  | CMPAA |
 | 02.063 | D-Neomentol | 2216-52-6 | 428 | 2028 |  |  |  | CMPAA |
@@ -189,13 +189,13 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.088 | Pentan-2-ol | 6032-29-7 | 280 | 11696 |  |  |  | CMPAA |
 | 02.089 | Hexan-3-ol | 623-37-0 | 282 | 11775 |  |  |  | CMPAA |
 | 02.090 | Non-2(trans)-en-1-ol | 31502-14-4 | 1365 | 10292 |  |  | 2 | AESA |
-| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
 | 02.091 | Mirtenol | 515-00-4 | 981 | 10285 |  | Nas categorias 1, 3, 5, 6, 14.1, 14.2, 15 e 16 | 1 | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.092 | Desidrodi-hidroionol | 57069-86-0 | 397 | 10195 | No mínimo 70 %; componente secundário: 25-27 % de tetra-hidroionona |  |  | CMPAA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.093 | (Z)-Non-6-en-1-ol | 35854-86-5 | 324 | 10294 |  |  |  | CMPAA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.094 | Oct-3-en-1-ol | 20125-84-2 | 321 | 10296 |  |  |  | CMPAA |
 | 02.095 | 2-Etilfencol | 18368-91-7 | 440 | 10208 |  |  |  | CMPAA |
 | 02.096 | 1-Terpinenol | 586-82-3 | 373 | 10252 |  |  |  | CMPAA |
@@ -212,9 +212,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.107 | Di-hidro-beta-ionol | 3293-47-8 | 395 |  |  |  |  | CMPAA |
 | 02.108 | 4-Fenil-2-metilbutan-2-ol | 103-05-9 | 1477 | 10281 |  |  |  | AESA |
 | 02.109 | 3-Metilbut-2-en-1-ol | 556-82-1 | 1200 | 11795 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.110 | 2,6-Dimetil-hept-6-en-1-ol | 36806-46-9 | 348 |  | No mínimo 90 %; componente secundário: 5-10 % de 2,6-dimetil-5-hepten-1-ol |  |  | CMPAA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.111 | 3-Metilbutan-2-ol | 598-75-4 | 300 |  |  |  |  | CMPAA |
 | 02.112 | Non-2(cis)-en-1-ol | 41453-56-9 | 1369 | 10292 |  |  | 2 | AESA |
 | 02.113 | Oct-5(cis)-en-1-ol | 64275-73-6 | 322 |  | No mínimo 90 %; componente secundário: 7-9 % de trans-5-octen-1-ol |  |  | CMPAA |
@@ -223,8 +223,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.119 | Cedrenol | 28231-03-0 |  | 10189 |  |  |  | AESA |
 | 02.120 | (+)-Cedrol | 77-53-2 |  | 10190 |  |  |  | AESA |
 | 02.121 | Butan-2-ol | 78-92-2 |  | 11735 |  |  |  | CCAH/CdE |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.123 | 2-Metilbut-3-en-2-ol | 115-18-4 |  | 11794 |  |  |  | AESA |
 | 02.124 | 6-Metil-hept-5-en-2-ol | 1569-60-4 |  | 10264 |  |  |  | AESA |
 | 02.125 | Undec-10-en-1-ol | 112-43-6 |  | 10319 |  |  |  | AESA |
@@ -239,32 +239,32 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.136 | Dec-1-en-3-ol | 51100-54-0 | 1153 |  |  |  | 1 | AESA |
 | 02.137 | Dec-2-en-1-ol | 22104-80-9 | 1794 | 11750 |  |  | 2 | AESA |
 | 02.138 | Dec-9-en-1-ol | 13019-22-2 |  |  |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 02.139 | Deca-2,4-dien-1-ol | 18409-21-7 | 1189 | 11748 |  | Restrições de utilização como substância aromatizante: Na categoria 2 — não mais de 1,5 mg/kg, Na categoria 3 — não mais de 5 mg/kg, Na categoria 5 — não mais de 9 mg/kg, Na categoria 7 — não mais de 15 mg/kg, Na categoria 8 — não mais de 5 mg/kg, Na categoria 12 — não mais de 3 mg/kg, Na categoria 14.1 — não mais de 2 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 16 — não mais de 2 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.140 | 1,2-Di-hidrolinalol | 2270-57-7 |  |  |  |  |  | AESA |
 | 02.141 | 2-(6,6-Dimetilbiciclo[3.1.1]hept-2-en-2-il)etan-1-ol | 128-50-7 | 986 |  |  |  |  | AESA |
 | 02.142 | 3,3-Dimetilbutan-2-ol | 464-07-3 |  |  |  |  |  | AESA |
 | 02.144 | 2,6-Dimetiloct-7-en-2-ol | 18479-58-8 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.145 | 2,6-Dimetilocta-1,5,7-trien-3-ol | 29414-56-0 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.146 | (E)-3,7-Dimetilocta-1,5,7-trien-3-ol | 53834-70-1 |  | 10202 | No mínimo 93 %; componentes secundários: 2-3 % de linalol, 1-2 % de óxido de linalol e até 1 % de óxido de nerol |  | 4 | AESA |
 | 02.147 | 3,6-Dimetiloctan-3-ol | 151-19-9 |  |  |  |  |  | AESA |
 | 02.148 | Dodecan-2-ol | 10203-28-8 |  | 11760 |  |  |  | AESA |
 | 02.149 | (-)-alfa-Elemol | 639-99-6 |  | 10205 |  |  |  | AESA |
 | 02.150 | (E,E)-Geranil-linalol | 1113-21-9 |  |  |  |  |  | AESA |
 | 02.152 | Hept-3-en-1-ol | 10606-47-0 |  | 10219 |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 02.153 | Hepta-2,4-dien-1-ol | 33467-79-7 | 1784 |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 35 mg/kg, Na categoria 2 — não mais de 25 mg/kg, Na categoria 3 — não mais de 30 mg/kg, Na categoria 4.2 — não mais de 50 mg/kg, Na categoria 5 — não mais de 50 mg/kg, Na categoria 6 — não mais de 25 mg/kg, Na categoria 7 — não mais de 50 mg/kg, Na categoria 8 — não mais de 10 mg/kg, Na categoria 9 — não mais de 10 mg/kg, Na categoria 12 — não mais de 100 mg/kg, Na categoria 14.1 — não mais de 25 mg/kg, Na categoria 15 — não mais de 50 mg/kg, Na categoria 16 — não mais de 25 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.154 | Heptadecan-1-ol | 1454-85-9 |  |  |  |  |  | AESA |
 | 02.155 | 1-Hepten-3-ol | 4938-52-7 | 1842 | 10218 |  |  | 1 | AESA |
 | 02.156 | Hex-2(cis)-en-1-ol | 928-94-9 | 1374 | 69 | No mínimo 92 %; componente secundário: 3-4 % de hex-2(trans)-en-1-ol |  | 2 | AESA |
 | 02.159 | Hex-3-en-1-ol | 544-12-7 | 315 | 750 |  |  |  | CCAH/CdE |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 02.162 | Hexa-2,4-dien-1-ol | 111-28-4 | 1174 |  |  | Restrições de utilização como substância aromatizante: Na categoria 3 — não mais de 4 mg/kg, Na categoria 4.2 — não mais de 2 mg/kg, Na categoria 5 — não mais de 2 mg/kg, Na categoria 12 — não mais de 4 mg/kg, Na categoria 14.1 — não mais de 4 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 1 mg/kg, Na categoria 16 — não mais de 2 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.164 | Álcool 4-hidroxi-3,5-dimetoxibenzílico | 530-56-3 |  |  |  |  |  | AESA |
 | 02.165 | Álcool 4-hidroxibenzílico | 623-05-2 | 955 |  |  |  |  | AESA |
 | 02.166 | 2-(4-Hidroxifenil)etan-1-ol | 501-94-0 |  | 10226 |  |  |  | AESA |
@@ -285,16 +285,16 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.184 | 3-Metilpentan-3-ol | 77-74-7 |  | 10277 |  |  |  | AESA |
 | 02.186 | Mirtanol | 514-99-8 |  |  |  |  |  | AESA |
 | 02.187 | Non-1-en-3-ol | 21964-44-3 |  | 10291 |  |  | 1 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 02.188 | Nona-2,4-dien-1-ol | 62488-56-6 | 1183 | 11802 | No mínimo 92 %; componente secundário: 3-4 % de 2-nonen-1-ol. | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 2 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 5 mg/kg, Na categoria 4.2 — não mais de 5 mg/kg, Na categoria 5 — não mais de 10 mg/kg, Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 14,5 mg/kg, Na categoria 8 — não mais de 5 mg/kg, Na categoria 12 — não mais de 10 mg/kg, Na categoria 14.1 — não mais de 2 mg/kg, Na categoria 14.2 — não mais de 5 mg/kg, Na categoria 15 — não mais de 5 mg/kg, Na categoria 16 — não mais de 2,5 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.189 | (Z,Z)-Nona-3,6-dien-1-ol | 76649-25-7 | 1283 | 10289 |  |  |  | AESA |
 | 02.190 | Nonan-3-ol | 624-51-1 |  | 10290 |  |  |  | AESA |
 | 02.192 | Oct-2-en-1-ol | 22104-78-5 |  |  |  |  | 2 | AESA |
 | 02.193 | Oct-2-en-4-ol | 4798-61-2 | 1141 |  |  |  | 1 | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.194 | Octa-1,5-dien-3-ol | 83861-74-9 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.195 | Octa-(3Z,5E)-dien-1-ol | 70664-96-9 |  |  |  |  |  | AESA |
 | 02.196 | Octadecan-1-ol | 112-92-5 |  |  |  |  |  | AESA |
 | 02.197 | 1,2,3,4,4a,5,6,7-Octa-hidro-2,5,5-trimetilnaftalen-2-ol | 41199-19-3 |  | 10173 |  |  |  | AESA |
@@ -308,21 +308,21 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.207 | Álcool tujílico | 21653-20-3 | 1865 |  |  |  |  | AESA |
 | 02.209 | 3,3,5-Trimetilciclo-hexan-1-ol | 116-02-9 | 1099 |  |  |  |  | AESA |
 | 02.210 | Undec-2-en-1-ol | 37617-03-1 | 1384 |  |  |  | 2 | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.211 | Undeca-1,5-dien-3-ol | 56722-23-7 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.213 | Álcool vanilílico | 498-00-0 | 886 | 690 |  |  |  | AESA |
-| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.216 | 12-beta-Santalen-14-ol | 77-42-9 |  | 74 |  |  | 2 | AESA |
 | 02.217 | 12-alfa-Santalen-14-ol | 115-71-9 |  | 74 |  |  | 2 | AESA |
 | 02.219 | 2,6-Dimetil-2-heptanol | 13254-34-7 |  |  |  |  |  | AESA |
 | 02.222 | 3-Pentenol-1 | 39161-19-8 |  | 10298 |  |  |  | AESA |
 | 02.224 | 3-(1-Mentoxi)propano-1,2-diol | 87061-04-9 | 1408 |  |  |  |  | AESA |
 | 02.226 | [S-(cis)]-3,7,11-Trimetil-1,6,10-dodecatrien-3-ol | 142-50-7 |  | 67 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.229 | (-)-3,7-Dimetil-6-octen-1-ol | 7540-51-4 |  |  | No mínimo 90 % de isómero *cis*; componentes secundários: 2-6 % de álcoois C10 di-insaturados e saturados, 2-4 % de acetato de citronelilo e 2-3 % de citronelal |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.230 | Terpineol | 8000-41-7 |  |  | Soma dos isómeros: 91-99 %. Contribuição relativa de cada isómero: 55-75 % alfa, 16-23 % gama, 1-10 % cis-beta, 1-13 % trans-beta, 0-1 % delta |  |  | AESA |
 | 02.231 | trans-2, cis-6-Nonadien-1-ol | 28069-72-9 |  |  |  |  | 2 | AESA |
 | 02.234 | (Z)-Non-3-en-1-ol | 10340-23-5 |  | 10293 |  |  |  | AESA |
@@ -335,9 +335,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 02.249 | (4Z)-Hepten-1-ol | 6191-71-5 | 1280 |  |  |  |  | AESA |
 | 02.250 | 2,4,8-Trimetil-7-nonen-2-ol | 437770-28-0 | 1644 |  |  |  |  | AESA |
 | 02.251 | 2,4,8-Trimetil-3,7-nonadien-2-ol | 479547-57-4 | 1645 |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 02.252 | 4,8-Dimetil-3,7-nonadien-2-ol | 67845-50-5 | 1841 |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 02.253 | 2,4-Dimetil-4-nonanol | 74356-31-3 | 1850 |  |  |  |  | AESA |
 | 02.254 | (1R,2S,5S)-3-Mentoxi-2-metilpropano-1,2-diol | 195863-84-4 | 1411 |  |  |  |  | AESA |
 | 02.255 | (Z)-4-Hepten-2-ol | 66642-85-1 |  |  | No mínimo 91 %; componentes secundários: (E)-4-hepten-2-ol (4-5 %), 2-heptanol (até 1 %), trans-3-hepten-2-ol (até 1 %) cis-3-hepten-2-ol (até 1 %). |  |  | AESA |
@@ -463,14 +463,14 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.023 | 2,6-Dimetiloctanal | 7779-07-9 | 273 | 112 |  |  |  | CMPAA |
 | 05.024 | 2-Metiloctanal | 7786-29-0 | 270 | 113 |  |  |  | CMPAA |
 | 05.025 | Nonanal | 124-19-6 | 101 | 114 | No mínimo 92 %; componente secundário: 4-8 % de 2-metiloctanal |  |  | CMPAA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 05.026 | o-Tolualdeído | 529-20-4 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.027 | Tolualdeído | 1334-78-7 | 866 | 115 | No mínimo 95 % (soma dos isómeros *o*, *m*, e *p*) |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 05.028 | m-Tolualdeído | 620-23-5 |  |  |  |  |  | EFSA |
 | 05.029 | p-Tolualdeído | 104-87-0 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.030 | Fenilacetaldeído | 122-78-1 | 1002 | 116 |  |  |  | AESA |
 | 05.031 | Heptanal | 111-71-7 | 95 | 117 | No mínimo 92 %; componente secundário: 4-7 % de 2-metil-hexanal |  |  | AESA |
 | 05.032 | Tetradecanal | 124-25-4 | 112 | 118 | No mínimo 85 %; componentes secundários: 10-12 % de dodecanal, hexadecanal e octadecanal |  |  | CMPAA |
@@ -497,24 +497,24 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.053 | 2,4,6-Trimetil-1,3,5-trioxano | 123-63-7 |  | 594 |  |  |  | CCAH/CdE |
 | 05.055 | Salicilaldeído | 90-02-8 | 897 | 605 |  |  |  | AESA |
 | 05.056 | 4-Etoxibenzaldeído | 10031-82-0 | 879 | 626 |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.057 | Hexa-2(trans),4(trans)-dienal | 142-83-6 | 1175 | 640 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 10 mg/kg, Na categoria 3 — não mais de 10 mg/kg, Na categoria 4.2 — não mais de 15 mg/kg, Na categoria 5 — não mais de 20 mg/kg, Na categoria 6 — não mais de 0,05 mg/kg, Na categoria 7 — não mais de 15 mg/kg, Na categoria 8 — não mais de 15 mg/kg, Na categoria 9 — não mais de 20 mg/kg, Na categoria 11 — não mais de 50 mg/kg, Na categoria 12 — não mais de 4 mg/kg, Na categoria 14.1 — não mais de 15 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 16 — não mais de 10 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.058 | Nona-2(trans),6(cis)-dienal | 557-48-2 | 1186 | 659 | No mínimo 92 %; componente secundário: 4-7 % de (E,E)-2,6-nonadienal |  | 2 | AESA |
 | 05.059 | Non-6(cis)-enal | 2277-19-2 | 325 | 661 | No mínimo 90 %; componente secundário: 6-9 % de trans-6-nonenal |  |  | CMPAA |
 | 05.060 | Oct-2-enal | 2363-89-5 | 1363 | 663 | No mínimo 92 %; componentes secundários: 3-4 % de ácido 2-octenóico e de octanoato de etilo |  | 2 | AESA |
 | 05.061 | Oct-6-enal | 63826-25-5 |  | 664 |  |  |  | AESA |
 | 05.062 | 2-Fenilcrotonaldeído | 4411-89-6 | 1474 | 670 |  |  | 2 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.064 | Trideca-2(trans),4(cis),7(cis)-trienal | 13552-96-0 | 1198 | 685 | No mínimo 71 %; componentes secundários: 14 % de 4-cis-7-cis-tridecadienol; 6 % de 3-cis-7-cis-tridecadienol; 5 % de 2-trans-7-cis-tridecadienal; 3 % de 2-trans-4-trans-7-cis-tridecatrienal. | Restrições de utilização como substância aromatizante: Na categoria 2 — não mais de 1 mg/kg, Na categoria 8 — não mais de 2 mg/kg, Na categoria 9 — não mais de 1 mg/kg, Na categoria 12 — não mais de 1 mg/kg, Na categoria 15 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.066 | 4-Etoxi-3-metoxibenzaldeído | 120-25-2 |  | 703 |  |  |  | AESA |
 | 05.068 | 4-Etilbenzaldeído | 4748-78-1 | 865 | 705 |  |  |  | AESA |
 | 05.069 | 2-Metilpentanal | 123-15-9 | 260 | 706 |  |  |  | CMPAA |
 | 05.070 | 2-Heptenal | 2463-63-0 | 1360 | 730 |  |  | 2 | CCAH/CdE |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.071 | Nona-2,4-dienal | 6750-03-4 | 1185 | 732 | No mínimo 89 %; componentes secundários: 5-6 % de 2,4-nonadien-1-ol e 1-2 % de 2-nonen-1-ol. | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1,5 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 4.2 — não mais de 1 mg/kg, Na categoria 5 — não mais de 5 mg/kg, Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 5 mg/kg, Na categoria 8 — não mais de 5 mg/kg, Na categoria 9 — não mais de 5 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 1 mg/kg, Na categoria 12 — não mais de 10 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 5 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.072 | trans-2-Nonenal | 18829-56-6 |  | 733 | No mínimo 92 %; componente secundário: 3-4 % de ácido 2-nonenóico |  | 2 | CdE |
 | 05.073 | Hex-2(trans)-enal | 6728-26-3 | 1353 | 748 | No mínimo 92 %; componente secundário: 3-4 % de ácido 2-hexenóico |  | 2 | CdE |
 | 05.074 | 2,6-Dimetil-hept-5-enal | 106-72-9 | 349 | 2006 | No mínimo 85 %; componentes secundários: 9-10 % de 6-metil-5-hepten-2-ona; 1-2 % de 2,6-dimetil-6-heptenal |  |  | CMPAA |
@@ -524,15 +524,15 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.078 | Tridec-2-enal | 7774-82-5 | 1359 | 2011 | No mínimo 92 %; componentes secundários: 3-4 % de ácido 2-tridecenóico |  | 2 | AESA |
 | 05.079 | Citronelil-oxiacetaldeído | 7492-67-3 | 592 | 2012 | No mínimo 75 %; componentes secundários: 20-21 % de geraniloxiacetaldeído; 1-2 % de citronelol |  |  | AESA |
 | 05.080 | 3-Fenilpropanal | 104-53-0 | 645 | 2013 |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.081 | 2,4-Decadienal | 2363-88-4 | 3135 | 2120 | No mínimo 89 %; componentes secundários: mistura de (cis, cis)-, (cis, trans)- e (trans, cis)-2,4-decadienais (soma de todos os isómeros 95 %); acetona e isopropanol. | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1,5 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 1,5 mg/kg, Na categoria 4.2 — não mais de 5 mg/kg, Na categoria 5 — não mais de 5 mg/kg (exceto na categoria 5.3 — não mais de 10 mg/kg), Na categoria 6 — não mais de 5 mg/kg, Na categoria 7 — não mais de 5 mg/kg, Na categoria 8 — não mais de 10 mg/kg, Na categoria 9 — não mais de 3 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 7,5 mg/kg, Na categoria 12 — não mais de 10 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 20 mg/kg, Na categoria 16 — não mais de 1,5 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.082 | (Z,Z)-3,6-Dodecadienal | 13553-09-8 |  | 2121 |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.084 | Hepta-2,4-dienal | 4313-03-5 | 1179 | 729 | No mínimo 92 %; componentes secundários: 2-4 % de (E,Z)-2,4-heptadienal e 2-4 % de ácido 2,4-heptadienoico. | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 5 mg/kg, Na categoria 2 — não mais de 10 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 4.2 — não mais de 1 mg/kg, Na categoria 5 — não mais de 5 mg/kg, Na categoria 6 — não mais de 0,5 mg/kg, Na categoria 7 — não mais de 10 mg/kg, Na categoria 8 — não mais de 6 mg/kg, Na categoria 9 — não mais de 6 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 1 mg/kg, Na categoria 12 — não mais de 2 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 3 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 05.085 | (*Z*)-Hept-4-enal | 6728-31-0 | 320 | 2124 | No mínimo 93 % de hept-4-enal na conformação *Z*; componente secundário: 2-5 % de hept-4-enal na conformação *E* |  |  | CMPAA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.090 | 2-Metilpent-2-enal | 623-36-9 | 1209 | 2129 | No mínimo 92 %; componentes secundários: 1,5-2,5 % de propionaldeído e 3,5-4,5 % de ácido propiónico |  | 1 | AESA |
 | 05.091 | 2-Hidroxi-4-metilbenzaldeído | 698-27-1 | 898 | 2130 |  |  |  | AESA |
 | 05.094 | 3-(4-Isopropilfenil)propionaldeído | 7775-00-0 | 680 | 2261 | 85-90 % do isómero *p* e 5-10 % do isómero *o* |  |  | AESA |
@@ -542,20 +542,20 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.098 | p-Ment-1-en-9-al | 29548-14-9 | 971 | 10347 |  |  |  | AESA |
 | 05.099 | 5-Metil-2-fenil-hex-2-enal | 21834-92-4 | 1472 | 10365 |  |  | 2 | AESA |
 | 05.100 | 4-Metil-2-fenilpent-2-enal | 26643-91-4 | 1473 | 10366 |  |  | 2 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.101 | Penta-2,4-dienal | 764-40-9 | 1173 | 11695 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 5 — não mais de 1 mg/kg, Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 1 mg/kg, Na categoria 8 — não mais de 1 mg/kg, Na categoria 12 — não mais de 1 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.102 | Pent-2-enal | 764-39-6 | 1364 | 10375 |  |  | 2 | AESA |
 | 05.103 | 3-Fenilpent-4-enal | 939-21-9 | 679 | 10378 |  |  |  | AESA |
 | 05.104 | 2,6,6-Trimetilciclo-hexa-1,3-dieno-1-carbaldeído | 116-26-7 | 977 | 10383 |  |  |  | AESA |
 | 05.105 | 2-Butilbut-2-enal | 25409-08-9 | 1214 | 10324 |  |  | 1 | AESA |
-| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
 | 05.106 | Mirtenal | 564-94-3 | 980 | 10379 |  | Nas categorias 1, 2, 3, 4.2, 5, 6, 7, 8, 9, 10, 11, 12, 14.1, 14.2, 15 e 16 | 1 | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.107 | 2-Isopropil-5-metil-hex-2-enal | 35158-25-9 | 1215 | 10361 |  |  | 1 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.108 | Undeca-2,4-dienal | 13162-46-4 | 1195 | 10385 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 4.2 — não mais de 1 mg/kg, Na categoria 5 — não mais de 1 mg/kg (exceto na categoria 5.3 — não mais de 10 mg/kg), Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 5 mg/kg, Na categoria 8 — não mais de 3 mg/kg, Na categoria 9 — não mais de 3 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 1 mg/kg, Na categoria 12 — não mais de 1 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 3 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.109 | 2-Undecenal | 2463-77-6 | 1366 | 11827 |  |  | 2 | AESA |
 | 05.110 | 2,4-Dimetilbenzaldeído | 15764-16-6 | 869 |  |  |  |  | AESA |
 | 05.111 | Octa-2(trans),6(trans)-dienal | 56767-18-1 | 1182 | 10371 |  |  | 2 | AESA |
@@ -564,34 +564,34 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.114 | 4-Metilpent-2-enal | 5362-56-1 | 1208 | 10364 |  |  | 2 | AESA |
 | 05.115 | 2-Fenilpent-4-enal | 24401-36-3 | 1476 | 10377 |  |  |  | AESA |
 | 05.116 | 3,5,5-Trimetil-hexanal | 5435-64-3 | 269 | 10384 |  |  |  | CMPAA |
-| [▼M8](http://publications.europa.eu/resource/celex/32015R1760) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32015R1760) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.118 | 4-Metoxicinamaldeído | 1963-36-6 | 687 | 11919 |  |  |  | AESA |
 | 05.119 | (1R)2,2,3-Trimetilciclopent-3-en-1-il-acetaldeído | 4501-58-0 | 967 | 10325 |  |  |  | AESA |
 | 05.120 | Dodeca-2,6-dienal | 21662-13-5 | 1197 |  |  |  | 2 | AESA |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.122 | p-Metilcinamaldeído | 1504-75-2 | 682 | 10352 |  |  |  | AESA |
 | 05.123 | (1R,2R,5S)5-Isopropenil-2-metilciclopentanocarboxaldeído | 55253-28-6 | 968 |  |  |  |  | AESA |
 | 05.124 | 3-Metilcrotonaldeído | 107-86-8 | 1202 | 10354 |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.125 | Dodeca-2,4-dienal | 21662-16-8 | 1196 | 11758 | No mínimo 85 %; componente secundário: 11-12 % de isómero 2-trans-4-cis. | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 4.2 — não mais de 1 mg/kg, Na categoria 5 — não mais de 1 mg/kg (exceto na categoria 5.3 — não mais de 10 mg/kg), Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 3 mg/kg, Na categoria 8 — não mais de 3 mg/kg, Na categoria 9 — não mais de 3 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 1 mg/kg, Na categoria 12 — não mais de 1 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 3 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.126 | 2-Metiloct-2-enal | 49576-57-0 | 1217 | 10363 |  |  | 1 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.127 | Octa-2(trans),4(trans)-dienal | 30361-28-5 | 1181 | 11805 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 5 — não mais de 10 mg/kg, Na categoria 6 — não mais de 5 mg/kg, Na categoria 7 — não mais de 2 mg/kg, Na categoria 8 — não mais de 2 mg/kg, Na categoria 12 — não mais de 2 mg/kg, Na categoria 14.1 — não mais de 3 mg/kg, Na categoria 15 — não mais de 1 mg/kg, Na categoria 16 — não mais de 2 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.128 | Oct-5(cis)-enal | 41547-22-2 | 323 |  | No mínimo 85 %; componente secundário: 10-15 % de trans-5-octenal |  |  | CMPAA |
 | 05.129 | 2-Metoxibenzaldeído | 135-02-4 |  | 10350 |  |  |  | AESA |
 | 05.134 | 2-Metil-3-tolilpropionaldeído (mistura *o, m, p*) |  |  | 587 | No mínimo 95 % (soma dos isómeros: *p*-80 %; *o*-10 %; *m*-5 %) |  |  | CdE |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 05.137 | Dec-4(*cis*)-enal | 21662-09-9 |  |  | No mínimo 90 %; componente secundário: pelo menos 5 % do isómero *trans* |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.139 | Dec-9-enal | 39770-05-3 | 1286 |  |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.140 | Deca-2(trans),4(trans)-dienal | 25152-84-5 | 1190 | 2120 | No mínimo 89 %; componentes secundários: 3-4 % de mistura de (cis, cis)-, (cis, trans)- e (trans, cis)-2,4-decadienais; 3-4 % de acetona e vestígios de isopropanol. | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1,5 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 1,5 mg/kg, Na categoria 4.2 — não mais de 5 mg/kg, Na categoria 5 — não mais de 5 mg/kg (exceto na categoria 5.3 — não mais de 10 mg/kg), Na categoria 6 — não mais de 5 mg/kg, Na categoria 7 — não mais de 5 mg/kg, Na categoria 8 — não mais de 10 mg/kg, Na categoria 9 — não mais de 3 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 7,5 mg/kg, Na categoria 12 — não mais de 10 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 20 mg/kg, Na categoria 16 — não mais de 1,5 mg/kg. | 1 | AESA |
 | 05.141 | Deca-2,4,7-trienal | 51325-37-2 | 1786 |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1 mg/kg, Na categoria 2 — não mais de 1 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 4.2 — não mais de 1 mg/kg, Na categoria 5 — não mais de 1 mg/kg, Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 1 mg/kg, Na categoria 8 — não mais de 1 mg/kg, Na categoria 9 — não mais de 1 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 1 mg/kg, Na categoria 12 — não mais de 1 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 1 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.142 | 3,4-Di-hidroxibenzaldeído | 139-85-5 |  | 10328 |  |  |  | AESA |
 | 05.143 | 2,5-Dimetil-2-vinil-hex-4-enal | 56134-05-5 |  |  |  |  |  | AESA |
 | 05.144 | Dodeca-2(trans)-enal | 20407-84-5 |  |  | No mínimo 93 %; componente secundário: 2-3 % de ácido 2-dodecenóico |  | 2 | AESA |
@@ -615,32 +615,32 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 05.170 | Neral | 106-26-3 |  |  |  |  | 1 | AESA |
 | 05.171 | Non-2-enal | 2463-53-8 | 1362 | 733 | No mínimo 92 %; componente secundário: 3-4 % de ácido 2-nonenóico |  | 2 | AESA |
 | 05.172 | Nona-2(trans),6(trans)-dienal | 17587-33-6 | 1187 |  |  |  | 2 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.173 | Nona-2,4,6-trienal | 57018-53-8 | 1785 |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 15 mg/kg, Na categoria 2 — não mais de 10 mg/kg, Na categoria 3 — não mais de 15 mg/kg, Na categoria 4.2 — não mais de 15 mg/kg, Na categoria 5 — não mais de 20 mg/kg, Na categoria 6 — não mais de 10 mg/kg, Na categoria 7 — não mais de 25 mg/kg, Na categoria 8 — não mais de 5 mg/kg, Na categoria 9 — não mais de 5 mg/kg, Na categoria 12 — não mais de 25 mg/kg, Na categoria 14.1 — não mais de 10 mg/kg, Na categoria 15 — não mais de 15 mg/kg, Na categoria 16 — não mais de 15 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.174 | Pent-4-enal | 2100-17-6 | 1619 |  |  |  |  | AESA |
 | 05.175 | 2-Fenilpent-2-enal | 3491-63-2 |  |  |  |  | 2 | AESA |
 | 05.179 | (E)-Tetradec-2-enal | 51534-36-2 | 1803 |  |  |  | 2 | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 05.182 | 2,6,6-Trimetilciclo-hex-2-eno-1-carboxaldeído | 432-24-6 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.183 | 4-(2,6,6-Trimetilciclo-hexenil)-2-metilbutanal | 73398-85-3 |  |  |  |  |  | AESA |
 | 05.184 | Undec-2(trans)-enal | 53448-07-0 |  |  |  |  | 2 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.186 | 2,4-Octadienal | 5577-44-6 |  | 11805 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 5 — não mais de 10 mg/kg, Na categoria 6 — não mais de 5 mg/kg, Na categoria 7 — não mais de 2 mg/kg, Na categoria 8 — não mais de 2 mg/kg, Na categoria 12 — não mais de 2 mg/kg, Na categoria 14.1 — não mais de 3 mg/kg, Na categoria 15 — não mais de 1 mg/kg, Na categoria 16 — não mais de 2 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.188 | trans-3,7-Dimetilocta-2,6-dienal | 141-27-5 |  |  |  |  | 1 | AESA |
 | 05.189 | 2-Hexenal | 505-57-7 |  |  | No mínimo 92 %; componente secundário: 3-4 % de ácido 2-hexenóico |  | 2 | AESA |
 | 05.190 | trans-2-Octenal | 2548-87-0 |  |  | No mínimo 92 %; componentes secundários: 3-4 % de ácido 2-octenóico e de octanoato de etilo |  | 2 | AESA |
 | 05.191 | trans-2-Decenal | 3913-81-3 |  |  | No mínimo 92 %; componente secundário: 3-4 % de ácido 2-decenóico |  | 2 | AESA |
 | 05.192 | 3-Hexenal | 4440-65-7 | 1271 |  | No mínimo 80 % (soma dos isómeros *cis* e *trans*); componente secundário: 18-20 % de trans-2-hexenal |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.194 | trans-2,trans-4-Nonadienal | 5910-87-2 |  | 732 | No mínimo 89 %; componentes secundários: pelo menos 5 % de 2,4-nonadien-1-ol e 2-nonen-1-ol e outros isómeros do 2,4-nonadienal. | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1,5 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 4.2 — não mais de 1 mg/kg, Na categoria 5 — não mais de 5 mg/kg, Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 5 mg/kg, Na categoria 8 — não mais de 5 mg/kg, Na categoria 9 — não mais de 5 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 1 mg/kg, Na categoria 12 — não mais de 10 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 5 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.195 | trans-2-Tridecenal | 7069-41-2 |  |  | No mínimo 92 %; componentes secundários: 2-5 % de ácido 2-tridecenóico e 3-5 % de cis-2-tridecenal |  | 2 | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 05.196 | trans-2,trans-4-Undecadienal | 30361-29-6 |  | 10385 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 1 mg/kg, Na categoria 2 — não mais de 5 mg/kg, Na categoria 3 — não mais de 1 mg/kg, Na categoria 4.2 — não mais de 1 mg/kg, Na categoria 5 — não mais de 1 mg/kg (exceto na categoria 5.3 — não mais de 10 mg/kg), Na categoria 6 — não mais de 1 mg/kg, Na categoria 7 — não mais de 5 mg/kg, Na categoria 8 — não mais de 3 mg/kg, Na categoria 9 — não mais de 3 mg/kg, Na categoria 10 — não mais de 1 mg/kg, Na categoria 11 — não mais de 1 mg/kg, Na categoria 12 — não mais de 1 mg/kg, Na categoria 14.1 — não mais de 1 mg/kg, Na categoria 14.2 — não mais de 1 mg/kg, Na categoria 15 — não mais de 3 mg/kg, Na categoria 16 — não mais de 1 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 05.198 | 2-Metil-4-(2,6,6-trimetil-2-ciclo-hexen-1-il)-3-butenal | 58102-02-6 |  |  |  |  |  | AESA |
 | 05.203 | 9-Octadecenal | 5090-41-5 | 1641 |  |  |  |  | AESA |
 | 05.208 | Z-8-Tetradecenal | 169054-69-7 | 1640 |  |  |  |  | AESA |
@@ -806,9 +806,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.036 | alfa-Isometilionona | 127-51-5 | 404 | 169 |  |  | 2 | CMPAA |
 | 07.038 | 4-Metoxiacetofenona | 100-06-1 | 810 | 570 |  |  |  | AESA |
 | 07.040 | 1-Fenilpropan-1-ona | 93-55-0 | 824 | 599 |  |  |  | AESA |
-| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
 | 07.041 | beta-Isometilionona | 79-89-0 |  | 650 | Mistura de isómeros E/Z [50-70 % (E) e 30-50 % (Z)] |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.042 | 4-Isopropilacetofenona | 645-13-6 | 808 | 651 |  |  |  | AESA |
 | 07.044 | Pent-3-en-2-ona | 625-33-2 | 1124 | 666 |  |  | 1 | AESA |
 | 07.045 | 2,2,6-Trimetilciclo-hexanona | 2408-37-9 | 1108 | 686 |  |  |  | AESA |
@@ -860,13 +860,13 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.096 | Hexan-3-ona | 589-38-8 | 281 | 11097 |  |  |  | CMPAA |
 | 07.097 | 3-(Hidroximetil)octan-2-ona | 59191-78-5 | 1839 | 11113 | No mínimo 90 %; componente secundário: 7 % de 3-metileno-2-octanona |  |  | AESA |
 | 07.098 | 3-Metilciclo-hex-2-en-1-ona | 1193-18-6 | 1107 | 11134 |  |  |  | AESA |
-| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
 | 07.099 | 6-Metil-hepta-3,5-dien-2-ona | 1604-28-0 | 1134 | 11143 | Mistura de estereoisómeros E/Z: 60-90 % (E) |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.100 | 5-Metil-hex-5-en-2-ona | 3240-09-3 | 1119 | 11150 |  |  |  | AESA |
-| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
 | 07.101 | 4-Metilpent-3-en-2-ona | 141-79-7 | 1131 | 11853 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.102 | Pent-1-en-3-ona | 1629-58-9 | 1147 | 11179 |  |  | 1 | AESA |
 | 07.103 | Tridecan-2-ona | 593-08-8 | 298 | 11194 |  |  |  | CMPAA |
 | 07.104 | Hept-2-en-4-ona | 4643-25-8 | 1126 | 11093 |  |  | 1 | AESA |
@@ -889,7 +889,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.124 | 2-Hidroxiacetofenona | 118-93-4 | 727 | 11784 |  |  |  | AESA |
 | 07.125 | 3-Hidroxipentan-2-ona | 3142-66-3 | 409 | 11115 |  |  |  | CMPAA |
 | 07.126 | 3,5,5-Trimetilciclo-hex-2-en-1-ona | 78-59-1 | 1112 | 11918 |  |  |  | AESA |
-| 07.127 | p-Menta-1,4(8)-dien-3-ona | 491-09-8 | 757 | 11189 |  |  | 2 | AESA |
+| [▼M22](http://publications.europa.eu/resource/celex/32018R1649) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.128 | Di-hidrocarvona | 7764-50-3 | 377 | 11703 | No mínimo 77 %; componentes secundários: 10-15 % de di-hidrocarveol; 5-6 % de carvona; 2-3 % de carveol |  |  | CMPAA |
 | 07.129 | 3-Metil-5-propilciclo-hex-2-en-1-ona | 3720-16-9 | 1113 |  |  |  |  | AESA |
 | 07.130 | delta-Damascona | 57378-68-4 | 386 |  |  |  | 2 | CMPAA/ AESA |
@@ -939,35 +940,35 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.187 | Non-2-en-4-ona | 32064-72-5 |  | 11162 |  |  | 1 | AESA |
 | 07.188 | Non-3-en-2-ona | 14309-57-0 | 1136 | 11163 |  |  | 1 | AESA |
 | 07.189 | Nonan-4-ona | 4485-09-0 |  | 11161 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 07.190 | Octa-1,5-dien-3-ona | 65213-86-7 | 1848 |  | Mistura de estereoisómeros: 60-90 % da conformação *E* e 10-40 % da conformação *Z* |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.193 | 1-Fenilbutan-1-ona | 495-40-9 |  |  |  |  |  | AESA |
 | 07.194 | 4-Fenilbutan-2-ona | 2550-26-7 |  | 11182 |  |  |  | AESA |
 | 07.195 | 1-Fenilpropan-2-ona | 103-79-7 |  | 11042 |  |  |  | AESA |
 | 07.196 | Pin-2-en-4-ona | 80-57-9 | 1870 | 11186 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 07.198 | Pseudo-ionona | 141-10-6 |  | 11191 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.199 | Tetradecan-2-ona | 2345-27-9 |  | 11192 |  |  |  | AESA |
 | 07.200 | 4-(2,5,6,6-Tretrametil-1-ciclo-hexenil)but-3-en-2-ona | 79-70-9 |  |  |  |  | 2 | AESA |
 | 07.201 | Tridec-12-en-2-ona | 60437-21-0 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 07.202 | 2,6,6-Trimetilciclo-hex-2-en-1-ona | 20013-73-4 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.203 | 3,3,5-Trimetilciclo-hexan-1-ona | 873-94-9 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 07.204 | 3,3,6-Trimetil-hepta-1,5-dien-4-ona | 546-49-6 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.205 | 6,10,14-Trimetilpentadecan-2-ona | 502-69-2 |  | 11205 |  |  |  | AESA |
 | 07.206 | 4-(2,3,6-Trimetilfenil)but-3-en-2-ona | 56681-06-2 |  |  |  |  | 2 | AESA |
 | 07.210 | 1-Nonen-3-ona | 24415-26-7 |  |  |  |  | 1 | AESA |
 | 07.214 | alfa-Metilnaftilcetona | 941-98-0 |  |  |  |  |  | AESA |
 | 07.215 | D-Cânfora | 464-49-3 | 1395 | 140 |  | Na categoria 1 – não mais de 16 mg/kg Nas categorias 2 e 8 – não mais de 50 mg/kg Na categoria 3 – não mais de 20 mg/kg Nas categorias 5, 6, 7, 12 e 15 – não mais de 100 mg/kg Na categoria 14.1 – não mais de 50 mg/l Na categoria 14.2 – não mais de 50 mg/l (exceto em *Schwedenbitter*: não mais de 850 mg/l) |  | AESA |
 | 07.219 | trans-3-Metil-2-(2-pentenil)-2-ciclopenten-1-ona | 6261-18-3 |  |  |  |  | 2 | AESA |
-| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
 | 07.224 | trans-1-(2,6,6-Trimetil-1-ciclo-hexen-1-il)but-2-en-1-ona | 23726-91-2 |  |  | No mínimo 90 %; componentes secundários: 2-4 % de alfa-damascona e 2-4 % de delta-damascona |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.225 | cis-1-(2,6,6-Trimetil-2-ciclo-hexen-1-il)but-2-en-1-ona | 23726-94-5 |  |  | No mínimo 92 %; componente secundário: 4 % do isómero *trans* |  | 2 | AESA |
 | 07.226 | trans-1-(2,6,6-Trimetil-2-ciclo-hexen-1-il)but-2-en-1-ona | 24720-09-0 |  |  |  |  | 2 | AESA |
 | 07.231 | alfa-Damascenona | 35044-63-4 |  |  |  |  | 2 | AESA |
@@ -983,9 +984,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 07.248 | Octano-2,3-diona | 585-25-1 |  |  |  |  |  | AESA |
 | 07.249 | Undecan-6-ona | 927-49-1 | 1155 |  |  |  |  | AESA |
 | 07.254 | 2-Metoxi-acetofenona | 579-74-8 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 07.255 | L-Piperitona | 4573-50-6 | 1856 |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 07.256 | (E) & (Z)-4,8-Dimetil-3,7-nonadien-2-ona | 817-88-9 | 1137 |  | No mínimo 94 %; componente secundário: 3-4 % de 4,8-dimetil-3,7-nonadien-2-ol |  | 1 | AESA |
 | 07.257 | 2-(3,7-Dimetil-2,6-octadienil)ciclopentanona | 68133-79-9 | 1117 |  |  |  |  | AESA |
 | 07.258 | 6-Metil-3-hepten-2-ona | 2009-74-7 |  |  |  |  | 1 | AESA |
@@ -996,9 +997,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 08.001 | Ácido fórmico | 64-18-6 | 79 | 1 |  |  |  | CMPAA |
 | 08.002 | Ácido acético | 64-19-7 | 81 | 2 |  |  |  | CMPAA |
 | 08.003 | Ácido propiónico | 79-09-4 | 84 | 3 |  |  |  | CMPAA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 08.004 | Ácido láctico | 50-21-5 | 930 | 4 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 08.005 | Ácido butírico | 107-92-6 | 87 | 5 |  |  |  | CMPAA |
 | 08.006 | Ácido 2-metilpropiónico | 79-31-2 | 253 | 6 |  |  |  | CMPAA |
 | 08.007 | Ácido valérico | 109-52-4 | 90 | 7 |  |  |  | CMPAA |
@@ -1121,9 +1122,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.013 | Acetato de linalilo | 115-95-7 | 359 | 203 |  |  |  | CMPAA |
 | 09.014 | Acetato de benzilo | 140-11-4 | 23 | 204 |  |  |  | AESA |
 | 09.015 | Acetato de alfa-terpinilo | 80-26-2 | 368 | 205 |  |  |  | CCAH/CdE |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.016 | Acetato de mentilo | 16409-45-3 | 431 | 206 |  |  |  | CMPAA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.017 | Acetato de DL-bornilo | 76-49-3 | 1387 | 207 |  |  |  | AESA |
 | 09.018 | Acetato de cinamilo | 103-54-8 | 650 | 208 |  |  |  | AESA |
 | 09.019 | Acetato de p-anisilo | 104-21-2 | 873 | 209 |  |  |  | AESA |
@@ -1237,10 +1238,10 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.128 | Propionato de geranilo | 105-90-8 | 62 | 409 | No mínimo 92 %; componentes secundários: 3-4 % de geraniol e 1-2 % de nerol |  |  | CMPAA |
 | 09.129 | Propionato de citronelilo | 141-14-0 | 61 | 410 | No mínimo 90 %; componente secundário: 5-8 % de citronelol |  |  | CMPAA |
 | 09.130 | Propionato de linalilo | 144-39-8 | 360 | 411 | No mínimo 94 %; componente secundário: 2-5 % de linalol |  |  | CMPAA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.131 | Propionato de DL-isobornilo | 2756-56-1 | 1391 | 412 |  |  |  | EFSA |
 | 09.132 | Propionato de benzilo | 122-63-4 | 842 | 413 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.133 | Propionato de cinamilo | 103-56-0 | 651 | 414 |  |  |  | AESA |
 | 09.134 | Propionato de metilo | 554-12-1 | 141 | 415 |  |  |  | CMPAA |
 | 09.135 | Propionato de pentilo | 624-54-4 |  | 416 |  |  |  | CCAH/CdE |
@@ -1343,24 +1344,24 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.263 | Tripropionato de glicerilo | 139-45-7 | 921 | 10657 |  |  |  | AESA |
 | 09.264 | Butirato de sec-butan-3-onilo | 84642-61-5 | 407 | 10525 |  |  |  | CMPAA |
 | 09.265 | Oct-4-enoato de etilo | 34495-71-1 | 338 | 10619 |  |  |  | CMPAA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.266 | 2-Butenoato de hexilo | 19089-92-0 | 1807 | 10688 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.267 | Hex-3-enoato de metilo | 2396-78-3 | 334 | 10801 |  |  |  | CMPAA |
 | 09.268 | Oct-4(cis)-enoato de metilo | 21063-71-8 | 337 | 10834 |  |  |  | CMPAA |
 | 09.269 | Acetato de fenquilo | 13851-11-1 | 1399 | 11769 |  |  |  | AESA |
 | 09.270 | Butirato de hex-3-enilo | 16491-36-4 | 157 | 11859 |  |  |  | CMPAA |
 | 09.271 | Hexanoato de hex-3-enilo | 31501-11-8 | 165 | 11779 |  |  |  | CMPAA |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.273 | Crotonato de isobutilo | 589-66-2 | 1206 | 10706 |  |  |  | AESA |
 | 09.274 | Undecanoato de etilo | 627-90-7 | 36 | 10633 |  |  |  | CMPAA |
 | 09.275 | Acetato de hept-3(trans)-enilo | 1576-77-8 | 135 | 10662 |  |  |  | CMPAA |
 | 09.276 | Acetato de oct-2-enilo | 3913-80-2 | 1367 | 11906 |  |  | 2 | AESA |
 | 09.277 | Butirato de oct-2(trans)-enilo | 84642-60-4 | 1368 | 11907 |  |  | 2 | AESA |
-| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
 | 09.278 | Acetato de p-menta-1,8-dien-7-ilo | 15111-96-3 | 975 | 10742 |  | Nas categorias 1, 3, 5, 6, 7, 8, 14.1, 14,2 e 16 | 1 | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.280 | Diacetato de nonano-1,4-diilo | 67715-81-5 | 609 | 11927 | No mínimo 92 %; componente secundário: 5-8 % de monoacetato |  |  | CMPAA |
 | 09.281 | Acetato de oct-1-en-3-ilo | 2442-10-6 | 1836 | 11716 |  |  | 1 | AESA |
 | 09.282 | Butirato de oct-1-en-3-ilo | 16491-54-6 | 1837 |  |  |  | 1 | AESA |
@@ -1379,9 +1380,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.299 | Oct-2(trans)-enoato de metilo | 7367-81-9 | 1811 | 11800 | No mínimo 90 %; componente secundário: 5-6 % de trans-3-octenoato de metilo |  |  | AESA |
 | 09.300 | (E,E)-Hexa-2,4-dienoato de etilo | 689-89-4 | 1177 |  |  |  |  | AESA |
 | 09.301 | Octanoato de p-tolilo | 59558-23-5 | 703 |  |  |  |  | AESA |
-| [▼M14](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
+| [▼M16](http://publications.europa.eu/resource/celex/32016R1244) |  |  |  |  |  |  |  |  |
 | 09.302 | Acetato de mirtenilo | 1079-01-2 | 982 | 10887 |  | Nas categorias 1, 3, 4.2, 5, 6, 7, 14.1 e 14.2 | 1 | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.303 | Isovalerato de hept-2-enilo | 253596-70-2 | 1799 | 10664 |  |  | 2 | AESA |
 | 09.304 | Isovalerato de sec-heptilo | 238757-71-6 |  | 10806 |  |  |  | AESA |
 | 09.305 | Acetato de beta-ionilo | 22030-19-9 | 1409 | 10702 | No mínimo 92 %; componentes secundários: 2-5 % de ácido acético e 1-2 % de beta-ionol |  | 2 | AESA |
@@ -1610,9 +1611,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.559 | 2-Metilcrotonato de hex-3(cis)-enilo | 67883-79-8 | 1277 |  |  |  |  | AESA |
 | 09.560 | Anisato de hex-3(cis)-enilo | 121432-33-5 |  |  |  |  |  | AESA |
 | 09.561 | Antranilato de hex-3(cis)-enilo | 65405-76-7 | 1538 | 10676 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.562 | Formato de *trans*-3-hexenilo | 56922-80-6 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.563 | Isobutirato de hex-3(cis)-enilo | 41519-23-7 | 1275 | 11783 |  |  |  | AESA |
 | 09.564 | Propionato de hex-3(cis)-enilo | 33467-74-2 | 1274 | 10683 |  |  |  | AESA |
 | 09.565 | 2-Oxopropionato de (3Z)-hexenilo | 68133-76-6 | 1846 | 10684 |  |  |  | AESA |
@@ -1623,14 +1624,14 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.570 | Salicilato de (Z)-hex-3-enilo | 65405-77-8 |  | 10685 |  |  |  | AESA |
 | 09.571 | Valerato de (3Z)-hexenilo | 35852-46-1 | 1278 | 10686 |  |  |  | AESA |
 | 09.572 | Acetato de hex-(4Z)-enilo | 42125-17-7 |  |  |  |  |  | AESA |
-| [▼M15](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
+| [▼M17](http://publications.europa.eu/resource/celex/32017R0378) |  |  |  |  |  |  |  |  |
 | 09.573 | Acetato de hexa-2,4-dienilo | 1516-17-2 | 1780 | 10675 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 25 mg/kg, Na categoria 3 — não mais de 20 mg/kg, Na categoria 4.2 — não mais de 25 mg/kg, Na categoria 5 — não mais de 25 mg/kg, Na categoria 6 — não mais de 10 mg/kg, Na categoria 7 — não mais de 25 mg/kg, Na categoria 12 — não mais de 10 mg/kg, Na categoria 14.1 — não mais de 20 mg/kg, Na categoria 14.2 — não mais de 20 mg/kg, Na categoria 15 — não mais de 25 mg/kg, Na categoria 16 — não mais de 25 mg/kg. | 1 | AESA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.574 | Acetato de hexadec-1-ilo | 629-70-9 |  |  |  |  |  | AESA |
 | 09.575 | Heptanoato de (3Z)-hexenilo | 61444-39-1 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.578 | (*E*)-But-2-enoato de hexilo | 1617-25-0 |  | 10688 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.579 | Dodecanoato de hexilo | 34316-64-8 |  |  |  |  |  | AESA |
 | 09.580 | Lactato de hexilo | 20279-51-0 |  |  |  |  |  | AESA |
 | 09.581 | Salicilato de hexilo | 6259-76-3 |  | 10695 |  |  |  | AESA |
@@ -1646,9 +1647,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.592 | Octadecanoato de isobutilo | 646-13-9 |  |  |  |  |  | AESA |
 | 09.593 | Octanoato de isobutilo | 5461-06-3 |  | 10714 |  |  |  | AESA |
 | 09.594 | Tetradecanoato de isobutilo | 25263-97-2 |  | 10712 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.596 | (Z)-But-2-enoato de isopentilo | 10482-55-0 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.598 | Decanoato de isopentilo | 2306-91-4 |  |  |  |  |  | AESA |
 | 09.599 | Heptanoato de isopentilo | 109-25-1 |  | 10719 |  |  |  | AESA |
 | 09.600 | Hexadecanoato de isopentilo | 81974-61-0 |  | 10723 |  |  |  | AESA |
@@ -1831,8 +1832,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.806 | Benzoato de (Z)-hex-3-enilo | 25152-85-6 | 858 | 11778 | 93-97 % de benzoato de cis-hexenilo; 1-2 % de benzoato de trans-3-hexenilo |  |  | AESA |
 | 09.807 | Salicilato de o-tolilo | 617-01-6 | 907 |  |  |  |  | AESA |
 | 09.808 | Acetato de guailo | 134-28-1 |  | 10659 |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.811 | Isobutirato de vanilina | 20665-85-4 | 891 |  |  |  |  | AESA |
 | 09.812 | Tribenzoato de glicerilo | 614-33-5 | 861 | 10656 |  |  |  | AESA |
 | 09.813 | Dodecanoato de propilo | 3681-78-5 |  |  |  |  |  | AESA |
@@ -1842,8 +1843,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.818 | Acetato de 3,7,11-trimetildodeca-2,6,10-trienilo | 29548-30-9 | 1831 |  |  |  |  | AESA |
 | 09.819 | Acetato de 3,5,5-trimetil-hexilo | 58430-94-7 |  |  |  |  |  | AESA |
 | 09.820 | Acetato de undecilo | 1731-81-3 |  | 10906 |  |  |  | AESA |
-| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.822 | Acetato de isopropenilo | 108-22-5 | 1835 |  |  |  |  | AESA |
 | 09.824 | 2-Acetilbutirato de etilo | 607-97-6 |  |  |  |  |  | AESA |
 | 09.825 | Benzoato de pentilo | 2049-96-9 |  | 2307 |  |  |  | AESA |
@@ -1865,13 +1866,13 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.848 | Acetato de (-)-bornilo | 5655-61-8 | 1864 |  |  |  |  | AESA |
 | 09.850 | trans-2-Hexenoato de etilo | 27829-72-7 | 1808 | 631 |  |  |  | AESA |
 | 09.852 | 2-Hidroxibenzoato de 2-metilbutilo | 51115-63-0 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.854 | 2-Metilbutanoato de *cis*-3-hexenilo | 53398-85-9 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.855 | Hexanoato de (3E)-hexenilo | 56922-82-8 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.858 | 2-Metil-2-butenoato de fenilmetilo | 67674-41-3 |  |  | Mistura de estereoisómeros: 60-90 % da conformação *E* e 10-40 % da conformação *Z* |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.862 | 3-Acetoxioctanoato de etilo | 85554-66-1 |  |  |  |  |  | AESA |
 | 09.865 | (9Z)-Octadecenoato de hexilo | 20290-84-0 |  |  |  |  |  | AESA |
 | 09.866 | Valerato de alilo | 6321-45-5 |  |  |  |  | 2 | AESA |
@@ -1880,9 +1881,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.872 | Dodecanoato de citronelilo | 72934-07-7 |  |  |  |  |  | AESA |
 | 09.874 | Malato de di(2-metilbutilo) | 253596-99-5 |  |  |  |  |  | AESA |
 | 09.878 | Isovalerato de eugenilo | 61114-24-7 | 1532 |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.880 | Butanoato de (Z)-hept-4-en-2-ilo | 94088-12-7 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.884 | 2-Etilbutirato de hex-3-enilo | 233666-04-1 |  |  |  |  |  | AESA |
 | 09.885 | Hexadecanoato de hex-3-enilo | 233666-03-0 |  |  |  |  |  | AESA |
 | 09.888 | 2-Metilbutirato de isobornilo | 94200-10-9 | 1869 |  |  |  |  | AESA |
@@ -1891,8 +1892,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.895 | 2-Metilpropionato de 4-metoxibenzilo | 71172-26-4 |  |  |  |  |  | AESA |
 | 09.897 | Butirato de 3-metilbut-3-en-1-ilo | 54702-13-5 |  |  |  |  |  | AESA |
 | 09.898 | Hexanoato de 3-metilbut-3-en-1-ilo | 53655-22-4 |  |  |  |  |  | AESA |
-| [▼M12](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M14](http://publications.europa.eu/resource/celex/32016R0637) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.916 | 3-Hidroxioctanoato de etilo | 7367-90-0 |  | 10603 |  |  |  | AESA |
 | 09.917 | Acetato de 4-pentenilo | 1576-85-8 | 1270 |  |  |  |  | AESA |
 | 09.918 | Acetato de cis-4-decenilo | 67452-27-1 | 1288 |  |  |  |  | AESA |
@@ -1907,14 +1908,16 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 09.928 | Acetato de (3E)-hexenilo | 3681-82-1 |  |  |  |  |  | AESA |
 | 09.929 | Glutarato de L-monomentilo | 220621-22-7 |  |  |  |  |  | AESA |
 | 09.930 | 2-Metileno-5-(1-metiletenil)acetato de ciclo-hexilo | 71660-03-2 | 1098 |  |  |  |  | AESA |
-| 09.931 | Acetato de 2,6-dimetil-2,5,7-octatrien-1-ol | 999999-91-4 | 1226 |  |  |  | 2 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 09.931 | Acetato de 2,6-dimetil- 2,5,7-octatrien-1-ol | 999999-91-4 | 1226 |  |  |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.932 | Propionato de (5Z)-octenilo | 196109-18-9 | 1282 |  | No mínimo 93 %; componentes secundários: 2-3 % de propionato de (E)-5-octenilo e 0,5-1 % de (Z)-5-octenol |  |  | AESA |
 | 09.933 | Isobutirato de etilvanilina | 188417-26-7 | 953 |  |  |  |  | AESA |
 | 09.934 | (5Z)-Octenoato de metilo | 41654-15-3 | 1630 |  |  |  |  | AESA |
 | 09.935 | Glutarato de dimentilo | 406179-71-3 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 09.936 | Acetato de 4,8-dimetil-3,7-nonadien-2-ilo | 91418-25-6 | 1847 |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 09.937 | (3Z)-Hexenoato de metilo | 13894-62-7 | 1624 |  |  |  |  | AESA |
 | 09.938 | Acetato de 6-metil-5-hepten-2-ilo | 19162-00-6 | 1838 |  |  |  |  | AESA |
 | 09.939 | (3Z)-Hexenoato de etilo | 64187-83-3 | 1626 |  |  |  |  | AESA |
@@ -1989,7 +1992,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 10.060 | 2-Deceno-1,4-lactona | 2518-53-8 |  |  |  |  | 2 | AESA |
 | 10.061 | (cis)-5-Hexenildi-hidro-5-metilfuran-2(3H)-ona | 70851-61-5 | 1159 |  |  |  |  | AESA |
 | 10.063 | Hexadec-9-eno-1,16 lactona | 28645-51-4 | 1991 |  |  |  |  | AESA |
-| 10.066 | Furan-2(5H)-ona |  |  |  |  |  | 2 | AESA |
+| [▼M24](http://publications.europa.eu/resource/celex/32019R0799) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 10.068 | Pentadecano-1,14-lactona | 32539-85-8 |  |  |  |  |  | AESA |
 | 10.069 | 3-Metil-gama-decalactona | 67663-01-8 | 1158 |  | No mínimo 94 % (soma dos isómeros *cis* e *trans*); componente secundário: 1-2 % de heptan-1-ol |  |  | AESA |
 | 10.070 | 4-Metil-5-hexen-1,4-olida | 1073-11-6 | 1157 |  |  |  |  | AESA |
@@ -2004,7 +2008,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 11.005 | sec-Butilamina | 13952-84-6 | 1584 | 707 |  |  |  | AESA |
 | 11.006 | Fenetilamina | 64-04-0 | 1589 | 708 |  |  |  | AESA |
 | 11.007 | 2-(4-Hidroxifenil)etilamina | 51-67-2 | 1590 | 709 |  |  |  | AESA |
-| 11.008 | 2-Aminoacetofenona | 551-93-9 |  | 2041 |  |  | 4 | AESA |
+| [▼M22](http://publications.europa.eu/resource/celex/32018R1649) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 11.009 | Trimetilamina | 75-50-3 | 1610 | 10497 |  |  |  | AESA |
 | 11.015 | Etilamina | 75-04-7 | 1579 | 10477 |  |  |  | AESA |
 | 11.016 | Hexilamina | 111-26-2 | 1588 | 10478 |  |  |  | AESA |
@@ -2065,7 +2070,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 12.049 | 3-Metilbutano-2-tiol | 2084-18-6 | 517 | 11510 |  |  |  | CMPAA |
 | 12.052 | Sulfureto de di-(3-oxobutilo) | 40790-04-3 | 502 | 11441 |  |  |  | CMPAA |
 | 12.053 | 3-(Metiltio)propionato de etilo | 13327-56-5 | 476 | 11476 |  |  |  | CMPAA |
-| 12.054 | 2-(Etiltio)fenol | 4500-58-7 | 529 | 11666 |  |  |  | CMPAA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 12.054 | 2-Etiltiofenol | 4500-58-7 | 529 | 11666 |  |  |  | CMPAA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.055 | 4-Mercaptobutan-2-ona | 34619-12-0 | 559 | 11498 |  |  |  | CMPAA |
 | 12.056 | 3-(Metiltio)butanal | 16630-52-7 | 467 | 11687 |  |  |  | CMPAA |
 | 12.057 | 4-(Metiltio)butan-2-ona | 34047-39-7 | 497 | 11688 |  |  |  | CMPAA |
@@ -2086,9 +2093,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 12.072 | Butano-1,2-ditiol | 16128-68-0 | 537 | 11909 |  |  |  | CMPAA |
 | 12.073 | Butano-1,3-ditiol | 24330-52-7 | 538 | 11910 |  |  |  | CMPAA |
 | 12.074 | Polissulfuretos de dialilo | 72869-75-1 | 588 | 11912 |  |  | 4 | CMPAA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 12.075 | Dissulfureto de metilo e prop-1-enilo | 5905-47-5 | 569 | 11712 | No mínimo 90 %; componentes secundários: 3-4 % de dissulfureto de dimetilo e 3-4 % de dissulfureto de di-1-propenilo |  |  | CMPAA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.076 | Propano-1,3-ditiol | 109-80-8 | 535 | 11929 |  |  |  | CMPAA |
 | 12.077 | Sulfureto de benzilo e metilo | 766-92-7 | 460 |  |  |  |  | AESA |
 | 12.078 | 4-(Metiltio)butan-1-ol | 20582-85-8 | 462 |  |  |  |  | CMPAA |
@@ -2099,9 +2106,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 12.083 | 3-Mercaptopropionato de etilo | 5466-06-8 | 553 |  |  |  |  | CMPAA |
 | 12.084 | 4-(Metiltio)butirato de etilo | 22014-48-8 | 477 |  |  |  |  | CMPAA |
 | 12.085 | p-Ment-1-eno-8-tiol | 71159-90-5 | 523 |  |  |  | 2 | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 12.086 | 2-Metilbutanotioato de S-metilo | 42075-45-6 | 486 |  |  |  |  | CMPAA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.087 | 2-(Metiltiometil)-3-fenilpropenal | 65887-08-3 | 505 |  |  |  |  | CMPAA |
 | 12.088 | Sulfureto de dialilo | 592-88-1 | 458 | 11846 |  |  |  | AESA |
 | 12.089 | 3-(Metiltio)butirato de etilo |  | 480 | 11475 |  |  |  | CMPAA |
@@ -2118,12 +2125,12 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 12.109 | Dissulfureto de diisopropilo | 4253-89-8 | 567 | 11455 |  |  |  | CMPAA |
 | 12.111 | Dissulfureto de dibutilo | 629-45-8 |  |  |  |  |  | AESA |
 | 12.113 | Sulfureto de dietilo | 352-93-2 | 454 | 11450 |  |  |  | CMPAA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.117 | Sulfureto de dipentilo | 872-10-6 |  |  |  |  |  | AESA |
 | 12.118 | 2,4-Ditiapentano | 1618-26-4 | 533 |  |  |  |  | CMPAA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.121 | 2-(Metilditio)propionato de etilo | 23747-43-5 | 581 | 11471 |  |  |  | CMPAA |
 | 12.122 | 2-(Metiltio)acetato de etilo | 4455-13-4 | 475 |  |  |  |  | CMPAA |
 | 12.124 | Sulfureto de etilo e butilo | 638-46-0 |  |  |  |  |  | AESA |
@@ -2154,8 +2161,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 12.156 | Hexanotioato de S-metilo | 20756-86-9 | 489 | 11515 |  |  |  | CMPAA |
 | 12.157 | Isopentanotioato de S-metilo | 23747-45-7 | 487 | 11506 |  |  |  | CMPAA |
 | 12.158 | 3-Metil-2-butenilsulfureto de metilo | 5897-45-0 |  |  |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.161 | Dissulfureto de fenilo e metilo | 14173-25-2 | 576 | 11532 |  |  |  | CMPAA |
 | 12.162 | Sulfureto de fenilo e metilo | 100-68-5 | 459 | 11533 |  |  |  | AESA |
 | 12.163 | Sulfureto de metilo e prop-1-enilo | 10152-77-9 |  | 11538 |  |  |  | AESA |
@@ -2214,19 +2221,19 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 12.253 | Dissulfureto de amilmetilo | 72437-68-4 | 1697 |  |  |  |  | AESA |
 | 12.254 | Dissulfureto de butiletilo | 63986-03-8 | 1698 |  | No mínimo 90 %; componentes secundários: 2-3 % de dissulfureto de dietilo e 5-6 % de dissulfureto de dibutilo |  |  | AESA |
 | 12.255 | 3-Mercaptobutirato de etilo | 156472-94-5 | 1294 |  |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.257 | 4-(Acetiltio)butirato de etilo | 104228-51-5 | 1295 |  |  |  |  | AESA |
 | 12.259 | 1-Mercapto-p-mentan-3-ona | 29725-66-4 | 1673 |  | No mínimo 89 %; componentes secundários: 8-9 % de piperitona e 1-2 % de alfa-terpineol |  | 2 | AESA |
 | 12.264 | 4,2-Tiopentanona | 92585-08-5 | 1670 |  |  |  |  | AESA |
 | 12.265 | (E)-2-Metil-1-metiltio-2-buteno | 89534-74-7 | 1683 |  |  |  |  | AESA |
-| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.267 | 2-Mercaptopropionato de propilo | 19788-50-2 | 1667 |  |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 12.273 | 3-(Metiltio)heptanal | 51755-70-5 | 1692 |  | No mínimo 92 %; componente secundário: 5-7 % de (E)-hept-2-enal |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 12.274 | Mistura de 3,6-dietil-1,2,4,5-tetratiano e 3,5-dietil-1,2,4-tritiolano em triglicéridos de óleos vegetais | 54644-28-9, 54717-12-3 | 1687 |  | 0,18 % de 3,6-dietil-1,2,4,5-tetratiano isómero I+II; 0,05 % de 3,5-dietil-1,2,4-tritiolano isómero I; 0,1 % de 3,5-dietil-1,2,4-tritiolano isómero II; 99 % de triglicéridos de óleos vegetais |  |  | AESA |
 | 12.275 | Tio-hexanoato de alilo | 156420-69-8 | 1681 |  |  |  |  | AESA |
 | 12.276 | (S)-1-Metoxi-3-heptanotiol | 400052-49-5 | 1671 |  |  |  |  | AESA |
@@ -2281,10 +2288,10 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 13.025 | 2-Furoato de pentilo | 1334-82-3 | 748 | 2109 |  |  |  | AESA |
 | 13.026 | 2-Furanometanotiol | 98-02-2 | 1072 | 2202 |  |  |  | AESA |
 | 13.027 | 2-Pentil-5 ou 6-ceto-1,4-dioxano | 65504-96-3 | 1485 | 2205 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 13.028 | 2-Butil-5 ou 6-ceto-1,4-dioxano | 65504-95-2 | 1484 | 2206 |  |  |  | EFSA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.031 | 2-Benzofuranocarboxaldeído | 4265-16-1 | 751 | 2247 |  |  |  | AESA |
 | 13.032 | Sulfureto de furfurilo e isopropilo | 1883-78-9 | 1077 | 2248 |  |  |  | AESA |
 | 13.033 | Acetotioato de S-furfurilo | 13678-68-7 | 1074 | 2250 |  |  |  | AESA |
@@ -2304,19 +2311,21 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 13.049 | Propionato de tetra-hidrofurfurilo | 637-65-0 | 1445 | 11843 |  |  |  | AESA |
 | 13.050 | Dissulfureto de difurfurilo | 4437-20-1 | 1081 | 11480 |  |  |  | AESA |
 | 13.051 | Tioformato de S-furfurilo | 59020-90-5 | 1073 | 11770 |  |  |  | AESA |
-| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.053 | Sulfureto de metilo e furfurilo | 1438-91-1 | 1076 | 11482 |  |  |  | AESA |
 | 13.054 | 2-Acetilfurano | 1192-62-7 | 1503 |  |  |  | 4 | AESA |
 | 13.055 | 2-Metilfurano-3-tiol | 28588-74-1 | 1060 | 11678 |  |  |  | AESA |
-| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.057 | Isovalerato de furfurilo | 13678-60-9 | 743 | 10642 |  |  |  | AESA |
-| 13.058 | 3-(5-Metil-2-furil)-butanal | 31704-80-0 | 1500 | 10355 |  |  | 4 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 13.058 | 3-(5-Metil-2-furil)-butanal | 31704-80-0 | 1500 | 10355 |  |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.059 | 2-Pentilfurano | 3777-69-3 | 1491 | 10966 |  |  | 3 | AESA |
 | 13.060 | Cinamato de tetra-hidrofurfurilo | 65505-25-1 | 1447 | 11821 |  |  |  | AESA |
-| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.062 | Propionato de furfurilo | 623-19-8 | 740 | 10646 |  |  |  | AESA |
 | 13.063 | Propanotioato de S-furfurilo | 59020-85-8 | 1075 | 11484 |  |  |  | AESA |
 | 13.064 | Dissulfureto de metil-furfurilo | 57500-00-2 | 1078 | 11513 |  |  |  | AESA |
@@ -2345,8 +2354,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 13.089 | 2,5-Dimetil-4-metoxifuran-3(2H)-ona | 4077-47-8 | 1451 |  |  |  | 2 | AESA |
 | 13.090 | 2,2-Dimetil-5-(1-metilprop-1-enil)tetra-hidrofurano | 7416-35-5 | 1452 | 10937 |  |  |  | AESA |
 | 13.091 | 4,5-Dimetil-2-etiloxazole | 53833-30-0 | 1555 |  |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.093 | 3-(2-Furfuriltio)propionato de etilo | 94278-27-0 | 1088 |  |  |  |  | AESA |
 | 13.094 | 2,6,6-Trimetil-2-viniltetra-hidropirano | 7392-19-0 | 1236 | 10976 |  |  |  | AESA |
 | 13.095 | 2,5-Dietiltetra-hidrofurano | 41239-48-9 | 1453 | 11882 |  |  |  | AESA |
@@ -2369,8 +2378,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 13.119 | 2,5-Dimetilfuran-3(2H)-ona | 14400-67-0 |  | 11066 |  |  | 2 | AESA |
 | 13.120 | 2,5-Dimetiltetra-hidrofurano | 1003-38-9 |  |  |  |  |  | AESA |
 | 13.122 | 2-Furoato de etilo | 614-99-3 |  | 10588 |  |  |  | AESA |
-| [▼M7](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M9](http://publications.europa.eu/resource/celex/32015R1102) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.124 | Sulfureto de etilo e furfurilo | 2024-70-6 |  |  |  |  |  | AESA |
 | 13.125 | 2-Etil-5-metilfurano | 1703-52-2 |  | 10942 |  |  | 3 | AESA |
 | 13.127 | 2-Metilbutirato de furfurilo | 13678-61-0 |  | 10643 |  |  |  | AESA |
@@ -2407,17 +2416,17 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 13.166 | Acetato de tetra-hidrofurfurilo | 637-64-9 | 1442 | 2069 |  |  |  | AESA |
 | 13.167 | Fenilacetato de (tetra-hidrofuril)metilo | 5421-00-1 |  |  |  |  |  | AESA |
 | 13.169 | Trimetiloxazole | 20662-84-4 | 1553 | 11424 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 13.170 | 2S-*cis*-Tetra-hidro-4-metil-2-(2-metil-1-propenil)-2H-pirano | 3033-23-6 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
-| 13.175 | 4-Acetil-2,5-dimetilfuran-3(2H)-ona |  |  |  |  |  | 2 | AESA |
+| [▼M22](http://publications.europa.eu/resource/celex/32018R1649) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.176 | Butirato de furaneílo | 114099-96-6 | 1519 |  |  |  | 1 | AESA |
 | 13.178 | 3-[(2-Furfuril)ditio]-2-metil-furano | 109537-55-5 | 1524 |  |  |  |  | AESA |
 | 13.185 | 3-[(2-Furfuril)ditio]-2-butanona | 159113-17-4 |  |  |  |  |  | AESA |
 | 13.189 | Acetato do óxido de linalol (5) | 56469-39-7 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 13.190 | 3-((2-Metil-3-furil)tio)-2-butanona | 61295-44-1 | 1525 |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 13.193 | 2,5-Dimetiltetra-hidro-3-furantiol | 26486-21-5 | 1091 |  |  |  | 4 | AESA |
 | 13.194 | Tioacetato de 2,5-dimetiltetra-hidro-3-furilo | 252736-39-3 | 1092 |  |  |  | 4 | AESA |
 | 13.195 | 2-Isobutil-4,5-dimetiloxazole | 26131-91-9 | 1556 |  |  |  |  | AESA |
@@ -2456,9 +2465,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 14.037 | 6,7-Di-hidro-5-metil-5H-ciclopentapirazina | 23747-48-0 | 781 | 2314 |  |  |  | AESA |
 | 14.038 | 2-Acetilpiridina | 1122-62-9 | 1309 | 2315 |  |  |  | AESA |
 | 14.039 | 3-Acetilpiridina | 350-03-8 | 1316 | 2316 |  |  |  | AESA |
-| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 14.041 | Pirrole | 109-97-7 | 1314 | 2318 |  |  |  | CMPAA/EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.042 | 6-Metilquinolina | 91-62-3 | 1302 | 2339 |  |  | 4 | AESA |
 | 14.043 | 2-Isobutil-3-metoxipirazina | 24683-00-9 | 792 | 11338 |  |  |  | AESA |
 | 14.044 | 2-Isobutil-3-metilpirazina | 13925-06-9 | 773 |  |  |  |  | AESA |
@@ -2480,25 +2489,25 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 14.064 | Pirrolidina | 123-75-1 | 1609 | 10491 |  |  |  | AESA |
 | 14.065 | 2,6-Dimetilpiridina | 108-48-5 | 1317 | 11381 |  |  |  | AESA |
 | 14.066 | 5-Etil-2-metilpiridina | 104-90-5 | 1318 | 11385 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 14.067 | 2-Etoxi-3-metilpirazina | 32737-14-7 | 793 | 11921 | No mínimo 82 % de 2-etoxi-3-metilpirazina; componentes secundários: 15 % de 2–etoxi-5-metilpirazina (n.º CAS 67845-34-5) ou 2-etoxi-6-metilpirazina (n.º CAS 53163-97-6) |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.068 | 2-Propionilpirrole | 1073-26-3 | 1319 | 11942 |  |  | 2 | AESA |
 | 14.069 | Ciclo-hexilmetilpirazina | 28217-92-7 | 783 |  |  |  |  | AESA |
 | 14.070 | 4-Acetil-2-metilpirimidina | 67860-38-2 | 1565 |  |  |  |  | AESA |
 | 14.071 | Nicotinato de metilo | 93-60-7 | 1320 |  |  |  |  | AESA |
 | 14.072 | 2-(3-Fenilpropil)piridina | 2110-18-1 | 1321 |  |  |  |  | AESA |
 | 14.077 | 2-Etil-(3,5 ou 6)-metoxipirazina (85 %) e 2-metil-(3,5 ou 6)-metoxipirazina (13 %) | 2-Et-3-MeO: 25680-58-4, 2-Et-5-MeO: 68039-50-9, 2-Et-6-MeO: 67845-38-9, 2-Me-3-MeO: 2847-30-5, 2-Me-5-MeO: 2882-22-6, 2-Me-6-MeO: 2882-21-5 | 789 | 11329 |  |  |  | AESA |
-| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.080 | 2-Acetil-1-pirrolina | 99583-29-6 | 1604 |  |  |  |  | AESA |
 | 14.081 | 5-Acetil-2,3-dimetilpirazina | 54300-10-6 |  |  |  |  |  | AESA |
 | 14.082 | 2-Acetil-3-metilpirazina | 23787-80-6 | 950 | 11296 |  |  |  | AESA |
 | 14.083 | 2-Acetil-5-etilpirazina | 43108-58-3 |  |  |  |  |  | AESA |
 | 14.084 | 2-Acetil-5-metilpirazina | 22047-27-4 |  | 11297 |  |  |  | AESA |
-| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 14.085 | 2-Acetil-5-metilpirrole | 6982-72-5 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.086 | 2-Acetil-6-etilpirazina | 34413-34-8 |  | 11295 |  |  |  | AESA |
 | 14.087 | 2-Acetil-6-metilpirazina | 22047-26-3 |  | 11298 |  |  |  | AESA |
 | 14.088 | 1-Acetilindole | 576-15-8 |  |  |  |  |  | AESA |
@@ -2550,32 +2559,34 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 14.142 | Propilpirazina | 18138-03-9 | 763 | 11362 |  |  |  | AESA |
 | 14.143 | 3-Propilpiridina | 4673-31-8 |  | 11419 |  |  |  | AESA |
 | 14.144 | Pirazina | 290-37-9 | 951 | 11363 |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.148 | 5,6,7,8-Tetra-hidro-5-metilquinoxalina | 52517-54-1 |  |  |  |  |  | AESA |
 | 14.150 | 2,4,6-Trimetilpiridina | 108-75-8 |  |  |  |  |  | AESA |
 | 14.152 | Sulfato de quinino | 804-63-7 |  |  |  | Nas categorias 14.1 e 14.2 – não mais de 100 mg/kg Nas bebidas espirituosas, tal como definidas no Regulamento (CE) n.º 110/2008, não mais de 250 mg/kg Individualmente ou em combinação com os n.^os^ FL 14.011 e/ou 14.155, expressos numa base de quinino |  | AESA |
 | 14.155 | Monocloridrato de quinino di-hidratado | 6119-47-7 |  |  |  | Nas categorias 14.1 e 14.2 – não mais de 100 mg/kg Nas bebidas espirituosas, tal como definidas no Regulamento (CE) n.º 110/2008, não mais de 250 mg/kg Individualmente ou em combinação com os n.^os^ FL 14.011 e/ou 14.152, expressos numa base de quinino |  | AESA |
 | 14.161 | 6,7-Di-hidro-2,5-dimetil-5H-ciclopentapirazina | 38917-61-2 |  | 11310 |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.164 | 2-Propilpiridina | 622-39-9 | 1322 |  |  |  |  | AESA |
 | 14.167 | 1-Pirrolina | 5724-81-2 | 1603 |  |  |  |  | AESA |
-| [▼M11](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M13](http://publications.europa.eu/resource/celex/32016R0178) ————— |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 14.170 | 5-Etil-2,3-dimetilpirazina | 15707-34-3 |  |  |  |  |  | AESA |
 | 15.001 | 2-Mercaptotiofeno | 7774-74-5 | 1052 | 478 |  |  |  | AESA |
 | 15.002 | 2-Metil-5-metoxitiazole | 38205-64-0 | 1057 | 736 |  |  |  | AESA |
-| 15.004 | 5-Metil-2-tiofenocarbaldeído | 13679-70-4 | 1050 | 2203 |  |  | 2 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 15.004 | 5-Metil-2-tiofenocarbaldeído | 13679-70-4 | 1050 | 2203 |  |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.005 | 2,4-Dimetil-5-viniltiazole | 65505-18-2 | 1039 | 2237 |  |  | 2 | AESA |
 | 15.006 | 2,5-Di-hidroxi-2,5-dimetil-1,4-ditiano | 55704-78-4 | 562 | 2322 |  |  |  | CMPAA |
 | 15.007 | Espiro(2,4-ditia-1-metil-8-oxabiciclo[3.3.0]octano-3,3′-(1′-oxa-2′-metil)-ciclopentano) e espiro(2,4-ditia-6-metil-7-oxabiciclo[3.3.0]octano-3,3′(1′-oxa-2′-metil)-ciclopentano) | 38325-25-6 | 1296 | 2325 |  |  | 1 | CdE/CMPAA/AESA |
 | 15.008 | Dissulfureto de 2-tienilo | 6911-51-9 | 1053 | 2333 |  |  |  | AESA |
 | 15.009 | Tritioacetona | 828-26-2 | 543 | 2334 |  |  |  | CMPAA |
-| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 15.010 | 2-Acetil-2-tiazolina | 29926-41-8 | 1759 | 2335 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.011 | 5-Acetil-2,4-dimetiltiazole | 38205-60-6 | 1055 | 2336 |  |  |  | AESA |
 | 15.012 | 4,5-Di-hidrotiofen-3(2H)-ona | 1003-04-9 | 498 | 2337 |  |  |  | CMPAA |
 | 15.013 | 2-Isobutiltiazole | 18640-74-9 | 1034 | 11618 |  |  |  | AESA |
@@ -2589,8 +2600,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.021 | 2-Etoxitiazole | 15679-19-3 | 1056 | 11611 |  |  |  | AESA |
 | 15.022 | 2-(sec-Butil)tiazole | 18277-27-5 | 1033 | 11598 |  |  |  | AESA |
 | 15.023 | 4,5-Di-hidro-2-metiltiofen-3(2H)-ona | 13679-85-1 | 499 | 11601 |  |  |  | CMPAA |
-| [▼M2](http://publications.europa.eu/resource/celex/32013R0545) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M3](http://publications.europa.eu/resource/celex/32013R0545) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.025 | 3,5-Dimetil-1,2,4-tritiolano | 23654-92-4 | 573 | 11883 |  |  |  | CMPAA |
 | 15.026 | 2-Isopropil-4-metiltiazole | 15679-13-7 | 1037 |  |  |  |  | AESA |
 | 15.027 | 2-Propioniltiazole | 43039-98-1 | 1042 |  |  |  |  | AESA |
@@ -2603,83 +2614,91 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 15.036 | 3-Metil-1,2,4-tritiano | 43040-01-3 | 574 |  |  |  |  | CMPAA |
 | 15.038 | 2-Acetil-4-metiltiazole | 7533-07-5 |  | 11589 |  |  |  | AESA |
 | 15.039 | 2-Acetil-5-metiltiazole | 59303-17-2 |  |  |  |  |  | AESA |
-| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
 | 15.040 | 2-Acetiltiofeno | 88-15-3 |  | 11728 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.044 | 2-Butiltiazole | 37645-61-7 |  | 11597 |  |  |  | AESA |
-| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
 | 15.045 | 2-Butiltiofeno | 1455-20-5 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.047 | 3,5-Diisobutil-1,2,4-tritiolano | 92900-67-9 |  |  |  |  |  | AESA |
 | 15.048 | 3,5-Diisopropil-1,2,4-tritiolano | 54934-99-5 |  |  |  |  |  | AESA |
 | 15.049 | 3,5-Dietil-1,2,4-tritiolano | 54644-28-9 | 1686 |  |  |  |  | AESA |
 | 15.050 | 2,5-Dietil-4-metiltiazole | 41981-71-9 |  |  |  |  |  | AESA |
 | 15.051 | 2,5-Dietil-4-propiltiazole | 4276-68-0 |  |  |  |  |  | AESA |
 | 15.052 | 2,5-Dietiltiazole | 15729-76-7 |  |  |  |  |  | AESA |
-| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 15.054 | Di-hidro-2,4,6-trietil-1,3,5(4H)-ditiazina | 54717-17-8 |  |  | Mistura de diastereómeros ((R/R), (R/S), (S/R) & (S/S)) |  |  | EFSA |
 | 15.055 | [2S-(2a,4a,8ab)] 2,4-Dimetil(4H)pirrolidino[1,2e]1,3,5-ditiazina | 116505-60-3 | 1763 |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.056 | 3,6-Dimetil-1,2,4,5-tetratiano | 67411-27-2 |  |  |  |  |  | AESA |
-| 15.057 | 4,6-Dimetil-2-(1-metiletil)di-hidro-1,3,5-ditiazina | 104691-40-9 |  |  | No mínimo 44 % de isopropil-4,6-dimetil- e 27 % de 4-isopropil-2,6-dimetil-; componentes secundários: pelo menos 24 % de 2,4,6-trimetildi-hidro-1,3,5-ditiazina; 6-metil-2,4-diisopropil-1,3,5-ditiazina; 4-metil-2,6-diisopropil-1,3,5-ditiazina; 2,4,6-triisopropil-di-hidro-1,3,5-ditiazina |  | 3 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 15.057 | 4,6-Dimetil-2-(1-metiletil)di-hidro-1,3,5-ditiazina | 104691-40-9 |  |  | No mínimo 44 % de isopropil-4,6-dimetil- e 27 % de 4-isopropil-2,6-dimetil-; componentes secundários: pelo menos 24 % de 2,4,6-trimetildi-hidro-1,3,5-ditiazina; 6-metil-2,4-diisopropil-1,3,5-ditiazina; 4-metil-2,6-diisopropil-1,3,5-ditiazina; 2,4,6-triisopropil-di-hidro-1,3,5- ditiazina |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.058 | 4,5-Dimetil-2-etiltiazole | 873-64-3 |  |  |  |  |  | AESA |
 | 15.060 | 2,4-Dimetil-3-tiazolina | 60755-05-7 |  |  |  |  | 2 | AESA |
 | 15.061 | 2,5-Dimetil-4-etiltiazole | 32272-57-4 |  |  |  |  |  | AESA |
 | 15.062 | 2,4-Dimetiltiazole | 541-58-2 |  | 11605 |  |  |  | AESA |
 | 15.063 | 2,5-Dimetiltiazole | 4175-66-0 | 1758 |  |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.066 | 1,4-Ditiano | 505-29-3 | 456 |  |  |  |  | CMPAA |
 | 15.067 | 4-Etil-2-metiltiazole | 32272-48-3 |  |  |  |  |  | AESA |
 | 15.068 | 5-Etil-2-metiltiazole | 19961-52-5 |  |  |  |  |  | AESA |
 | 15.069 | 4-Etil-5-metiltiazole | 52414-91-2 |  |  |  |  |  | AESA |
 | 15.071 | 2-Etiltiazole | 15679-09-1 |  |  |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
 | 15.074 | 5-Etiltiofeno-2-carbaldeído | 36880-33-8 |  |  |  |  |  | EFSA |
 | 15.076 | 2-Hexiltiofeno | 18794-77-9 | 1764 | 11616 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.078 | 2-Isobutil-4,5-dimetiltiazole | 53498-32-1 |  | 11617 |  |  |  | AESA |
-| 15.079 | 2-Isobutildi-hidro-4,6-dimetil-1,3,5-ditiazina | 101517-87-7 |  |  | No mínimo 64 % de 2-isobutil-4,6-dimetil- e 18 % de 4-isobutil-2,6-dimetil-; componentes secundários: pelo menos 13 % de 2,4,6-trimetil-1,3,5-ditiazina; 2,4-diisobutil-6-metil-1,3,5-ditiazina; 2,6-dimetil-4-butyldi-hidro-1,3,5-ditiazina; 1,3,5-tiadiazina substituída |  | 3 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 15.079 | 2-Isobutildi-hidro-4,6-dimetil-1,3,5-ditiazina | 101517-87-7 |  |  | No mínimo 64 % de 2-isobutil-4,6-dimetil- e 18 % de 4-isobutil-2,6-dimetil-; componentes secundários: pelo menos 13 % de 2,4,6-trimetil-1,3,5-ditiazina; 2,4-diisobutil-6-metil-1,3,5-ditiazina; 2,6-dimetil-4-butildi-hidro-1,3,5-ditiazina; 1,3,5-tiadiazina substituída |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.080 | 2-Isopropil-4,5-dimetiltiazole | 53498-30-9 |  |  |  |  |  | AESA |
 | 15.081 | Lentionina | 292-46-6 |  | 11619 |  |  |  | AESA |
 | 15.082 | 3-Mercaptotiofeno | 7774-73-4 |  |  |  |  |  | AESA |
 | 15.083 | 3-Metil-1,2,4-tritiolano | 51647-38-2 |  |  |  |  |  | AESA |
 | 15.084 | 5-Metil-2-pentiltiazole | 86290-21-3 |  |  |  |  |  | AESA |
 | 15.085 | 4-Metil-2-propioniltiazole | 13679-83-9 |  | 11622 |  |  |  | AESA |
-| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 15.086 | 2-Metil-2-tiazolina | 2346-00-1 |  |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.087 | 2-Metil-3-mercaptotiofeno | 2527-76-6 |  |  |  |  |  | AESA |
 | 15.089 | 2-Metiltiazole | 3581-87-1 |  | 11626 |  |  |  | AESA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M13](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M15](http://publications.europa.eu/resource/celex/32016R0692) |  |  |  |  |  |  |  |  |
 | 15.093 | 2-Octiltiofeno | 880-36-4 |  |  |  |  |  | EFSA |
 | 15.096 | 2-Pentiltiofeno | 4861-58-9 | 2106 | 11634 |  |  |  | EFSA |
 | 15.097 | 2-Propioniltiofeno | 13679-75-9 |  | 11635 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.098 | 2-Propiltiazole | 17626-75-4 |  |  |  |  |  | AESA |
 | 15.103 | 1,2,4,5-Tetratiano | 291-22-5 |  |  |  |  |  | AESA |
 | 15.108 | 2-Tiofenometanotiol | 6258-63-5 |  |  |  |  |  | AESA |
-| 15.109 | 2,4,6-Trimetildi-hidro-1,3,5(4H)-ditiazina | 638-17-5 | 1049 | 11649 |  |  | 3 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 15.109 | 2,4,6-Trimetildi-hidro- 1,3,5(4H)-ditiazina | 638-17-5 | 1049 | 11649 |  |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.110 | 2,4,6-Trimetil-1,3,5-tritiano | 2765-04-0 |  |  |  |  |  | AESA |
 | 15.111 | 1,2,4-Tritiolano | 289-16-7 |  |  |  |  |  | AESA |
-| 15.113 | 5,6-Di-hidro-2,4,6-tris(2-metilpropil)4H-1,3,5-ditiazina | 74595-94-1 | 1048 |  |  |  | 3 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 15.113 | 5,6-Di-hidro-2,4,6-tris(2- metilpropil)4H-1,3,5-ditiazina | 74595-94-1 | 1048 |  |  |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.115 | 2-Isobutil-4-metiltiazole | 61323-24-8 |  |  |  |  |  | AESA |
 | 15.116 | 2-Acetil-4-etiltiazole | 233665-91-3 |  |  |  |  |  | AESA |
 | 15.118 | 4-Butiltiazole | 53833-33-3 |  |  |  |  |  | AESA |
 | 15.119 | 2-Isobutil-3-tiazolina | 39800-92-5 |  |  |  |  | 2 | AESA |
 | 15.126 | 3-(Metiltio)-metiltiofeno | 61675-72-7 | 1765 |  |  |  |  | AESA |
-| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 15.128 | 2-Propionil-2-tiazolina | 29926-42-9 | 1760 |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 15.130 | 5-Etil-4-metil-2-(2-metilpropil)-tiazolina | 83418-53-5 | 1761 |  |  |  | 2 | AESA |
 | 15.131 | 5-Etil-4-metil-2-(2-butil)-tiazolina | 83418-54-6 | 1762 |  |  |  | 2 | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 15.134 | 2,5-Di-hidroxi-1,4-ditiano | 40018-26-6 | 550 |  | Mistura de diastereómeros: 25-30 % de (2S,5S e 2R,5R) e 70-75 % de (2S,5R e 2R,5S) |  |  | EFSA |
-| [▼M5](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32014R1098) |  |  |  |  |  |  |  |  |
 | 15.135 | Etil-tialdina | 54717-14-5 |  |  | No mínimo 90 %; componentes secundários: menos de 5 % de 3,5-dietil-1,2,4-tritiolano, menos de 2 % de tialdina, menos de 3 % de outras impurezas |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.001 | Isovalerato de amónio | 7563-33-9 | 1203 | 464 |  |  |  | AESA |
 | 16.002 | Sulfureto de diamónio | 12135-76-1 |  | 482 |  |  |  | AESA |
 | 16.006 | N-Nonanoíl-4-hidroxi-3-metoxibenzilamida | 2444-46-4 | 1599 | 590 |  |  |  | AESA |
@@ -2688,11 +2707,15 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.012 | Ácido glicirrízico | 1405-86-3 |  | 2221 |  | Nas categorias 1 e 3 – não mais de 375 mg/kg Na categoria 5 – não mais de 1 500 mg/kg Na categoria 5.3 – não mais de 5 000 mg/kg Na categoria 7 – não mais de 200 mg/kg Na categoria 8 – não mais de 25 mg/kg Na categoria 9 – não mais de 20 mg/kg Na categoria 14.1 – não mais de 50 mg/kg Na categoria 14.2 – não mais de 550 mg/kg |  | AESA |
 | 16.013 | N-Etil-2-isopropil-5-metilciclo-hexanocarboxamida | 39711-79-0 | 1601 | 2298 |  |  |  | AESA |
 | 16.015 | Metilfenilglicidato de etilo | 77-83-8 | 1577 | 6002 |  |  |  | AESA |
-| 16.016 | Cafeína | 58-08-2 |  | 11741 |  | Restrições de utilização como substância aromatizante: Na categoria 1 – não mais de 70 mg/kg Na categoria 3 – não mais de 70 mg/kg Na categoria 5 – não mais de 100 mg/kg Na categoria 14.1 – não mais de 150 mg/kg | 1 | AESA |
+| [▼M21](http://publications.europa.eu/resource/celex/32018R1482) |  |  |  |  |  |  |  |  |
+| 16.016 | Cafeína | 58-08-2 |  | 11741 |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 70 mg/kg Na categoria 3 — não mais de 70 mg/kg Na categoria 5 — não mais de 100 mg/kg Na categoria 14.1 — não mais de 150 mg/kg |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.018 | 3-Fenil-2,3-epoxipropionato de etilo | 121-39-1 | 1576 | 11844 |  |  |  | AESA |
 | 16.027 | Cloridrato de tiamina | 67-03-8 | 1030 | 10493 |  |  |  | AESA |
 | 16.030 | 2-Metil-4-propil-1,3-oxatiano | 67715-80-4 | 464 | 11540 |  |  |  | CMPAA |
-| 16.032 | Teobromina | 83-67-0 |  |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 – não mais de 70 mg/kg Na categoria 14.1 – não mais de 100 mg/kg | 1 | AESA |
+| [▼M21](http://publications.europa.eu/resource/celex/32018R1482) |  |  |  |  |  |  |  |  |
+| 16.032 | Teobromina | 83-67-0 |  |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 70 mg/kg Na categoria 14.1 — não mais de 100 mg/kg |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.039 | 2-(1'-Etoxi)etoxipropanoato de potássio |  | 933 |  |  |  |  | AESA |
 | 16.040 | 2,3-Epoxi-3-metil-3-p-tolilpropionato de etilo | 74367-97-8 | 1578 | 11707 |  |  |  | AESA |
 | 16.041 | 2-(4-Metoxifenoxi)propionato de sódio | 13794-15-5 | 1029 |  |  |  |  | AESA |
@@ -2707,8 +2730,8 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.060 | Ácido glicirrízico, amoniado | 53956-04-0 |  | 2221 |  | Na categoria 1 – não mais de 40 mg/kg Na categoria 3 – não mais de 90 mg/kg Na categoria 5 – não mais de 1 500 mg/kg Na categoria 5.3 – não mais de 5 000 mg/kg Na categoria 6 – não mais de 45 mg/kg Nas categorias 7 e 13 – não mais de 60 mg/kg Na categoria 9 – não mais de 300 mg/kg Na categoria 11 – não mais de 100 mg/kg Na categoria 12 – não mais de 50 mg/kg Nas categorias 14.1 e 14.2 – não mais de 200 mg/kg Na categoria 15 – não mais de 150 mg/kg |  | AESA |
 | 16.061 | Neo-hesperidina di-hidrocalcona | 20702-77-6 |  |  |  | Restrições de utilização como substância aromatizante: Nas categorias 1, 3, 4.2, 6, 8, 9, 10, 12 e 14 – não mais de 3 mg/kg Nas categorias 2, 5 e 7 – não mais de 4 mg/kg Na categoria 15 – não mais de 5 mg/kg |  | AESA |
 | 16.062 | trans-2-Metil-4-propil-1,3-oxatiano | 59324-17-3 |  |  |  |  |  | AESA |
-| [▼M16](http://publications.europa.eu/resource/celex/32017R1250) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M18](http://publications.europa.eu/resource/celex/32017R1250) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.073 | Diacetato de sódio | 126-96-5 |  |  |  |  |  | AESA |
 | 16.075 | Etilvanilina-beta-D-glucopiranósido | 122397-96-0 | 892 |  |  |  |  | AESA |
 | 16.080 | Ácido tânico | 72401-53-7 |  | 746 |  |  |  | CCAH/CdE |
@@ -2717,13 +2740,15 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.087 | Diantramida B | 579-93-1 | 1552 |  |  |  |  | AESA |
 | 16.088 | Éter L-mentílico e metílico | 1565-76-0 | 1415 |  |  |  |  | AESA |
 | 16.089 | Citrato férrico de amónio | 1185-57-5 |  |  |  |  |  | AESA |
-| 16.090 | 3-(3,4-Dimetoxifenil)-N-[2-(3,4-dimetoxifenil)-etil]-acrilamida | 69444-90-2 | 1777 |  |  |  | 3 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 16.090 | 3-(3,4-Dimetoxifenil)-N- [2-(3,4-dimetoxifenil)- etil]-acrilamida | 69444-90-2 | 1777 |  |  |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.091 | Isobutil-deca-(2E,4E)-dienamida | 18836-52-7 | 1598 |  |  |  | 4 | AESA |
 | 16.092 | (1R,2S,5R)-N,N-Dimetilmentilsuccinamida | 544714-08-1 | 1602 |  |  |  |  | AESA |
-| [▼M6](http://publications.europa.eu/resource/celex/32015R0648) ————— |  |  |  |  |  |  |  |  |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M8](http://publications.europa.eu/resource/celex/32015R0648) ————— |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 16.095 | N-[(2E)-3,7-Dimetil-2,6-octadien-1-il]-ciclopropanocarboxamida | 744251-93-2 | 1779 |  |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.096 | Lactato ferroso | 5905-52-2 |  |  |  |  |  | AESA |
 | 16.097 | Hesperetina | 520-33-2 |  |  |  |  |  | AESA |
 | 16.098 | N-(1-Propilbutil)-1,3-benzodioxole-5-carboxamida | 745047-51-2 | 1767 |  |  |  |  | AESA |
@@ -2737,7 +2762,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.107 | 2-Hidroxi-N-[2-(4-hidroxifenil)etil]-propionamida | 781674-18-8 |  |  |  |  |  | AESA |
 | 16.109 | 3-(4-Hidroxifenil)-1-(2,4,6-tri-hidroxifenil)propan-1-ona | 60-82-2 |  |  |  |  |  | AESA |
 | 16.110 | Naringina di-hidrocalcona | 18916-17-1 |  |  |  |  |  | AESA |
-| 16.111 | Éster de etilo da N-[[(1R,2S,5R)-5-metil-2-(1-metiletil)ciclo-hexil]carbonil]-glicina | 68489-14-5 | 1776 |  |  |  | 1 | AESA |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 16.111 | Éster de etilo da N- [[(1R,2S,5R)-5-metil-2- (1-metiletil)ciclo-hexil]carbonil]-glicina | 68489-14-5 | 1776 |  |  |  |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.112 | Trilobatina | 4192-90-9 |  |  |  |  |  | AESA |
 | 16.113 | Rebaudiósido A | 58543-16-1 |  |  |  | Restrições de utilização como substância aromatizante: Nas categorias 1, 3, 4.2, 5, 6, 12, 14.1 e 14.2 – não mais de 10 mg/kg |  | AESA |
 | 16.114 | 2-Pentil-4-propil-1,3-oxatiano | 59323-81-8 |  |  |  |  |  | AESA |
@@ -2745,18 +2772,20 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 16.116 | 4-Amino-5,6-dimetiltieno[2,3-d]pirimidin-2(1H)-ona | 121746-18-7 |  |  |  |  |  | AESA |
 | 16.117 | N-p-Benzenoacetonitrilo-mentanocarboxamida | 852379-28-3 | 2009 |  |  |  | 1 | AESA |
 | 16.118 | N-(2-(Piridin-2-il)etil)-3-p-mentanocarboxamida | 847565-09-7 | 2008 |  |  |  | 3 | AESA |
-| 16.119 | N-(2-Metilciclo-hexil)-2,3,4,5,6-pentafluorobenzamida | 1003050-32-5 |  |  |  |  | 4 | AESA |
+| [▼M23](http://publications.europa.eu/resource/celex/32019R0036) |  |  |  |  |  |  |  |  |
+| 16.119 | *N*-(2-Metilciclo-hexil)-2,3,4,5,6-pentafluorobenzamida | 1003050-32-5 | 2081 |  | Mistura de diaestereómeros *cis* e *trans*: — 60-80 % de *trans*, consistindo em 50 % de (1*S*,2*S*) e 50 % de (1*R*,2*R*), e — 20-40 % de *cis*, consistindo em 50 % de (1*R*,2*S*) e 50 % de (1*S*,2*R*). | Restrições de utilização como substância aromatizante: na categoria 1 — não mais de 1 mg/kg; na categoria 12 — não mais de 6 mg/kg; Na categoria 14.1.4. — não mais de 3 mg/kg. |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.120 | Cloridrato de 4-amino-5,6-dimetiltieno[2,3-d]pirimidin-2(1H)-ona | 1033366-59-4 |  |  |  |  |  | AESA |
 | 16.121 | Espilantol | 25394-57-4 |  |  | Mistura de isómeros de (2E,6Z,8E)-N-(2-metilpropil)-2,6,8-decatrienamida: 74 % de (2E,6Z,8E)-, 17 % de (2E,6E,8E)-, 6 % de (2E,6E,8Z)-, 1 % de (2Z,6Z,8E)-, 0,5% de (2E,6E,8E)-, 1 % de (2Z,6Z,8Z)-, 1,5% de outros isómeros |  | 3 | AESA |
 | 16.122 | 4-Metil-2-propil-1,3-oxatiano | 1064678-08-5 |  |  |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 16.123 | (1R,2S,5R)-N-(4-Metoxifenil)-5-metil-2-(1-metiletil)ciclo-hexanocarboxamida | 68489-09-8 |  |  |  |  |  | EFSA |
-| [▼M4](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M5](http://publications.europa.eu/resource/celex/32014R0246) ————— |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 16.125 | (2S,5R)-N-[4-(2-Amino-2-oxoetil)fenil]-5-metil-2-(propan-2-il)ciclo-hexanocarboxamida | 1119711-29-3 |  |  |  |  | 1 | AESA |
-| [▼M10](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
+| [▼M12](http://publications.europa.eu/resource/celex/32016R0055) |  |  |  |  |  |  |  |  |
 | 16.126 | 3-[(4-Amino-2,2-dioxido-1H-2,1,3-benzotiadiazin-5-il)oxi]-2,2-dimetil-N-propilpropanamida | 1093200-92-0 | 2082 |  |  | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 3 mg/kg. Na categoria 3 — não mais de 5 mg/kg. Na categoria 5 — não mais de 15 mg/kg. Na categoria 5,3 — não mais de 30 mg/kg. Na categoria 5.4 — não mais de 10 mg/kg. Na categoria 6,3 — não mais de 15 mg/kg. Na categoria 7 — não mais de 10 mg/kg. Na categoria 12 — não mais de 10 mg/kg. Na categoria 14,1 — não mais de 5 mg/kg. Na categoria 16, excluindo os produtos abrangidos pelas categorias 1, 3 e 4 — não mais de 5 mg/kg. |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 17.001 | beta-Alanina | 107-95-9 | 1418 |  |  |  |  | AESA |
 | 17.002 | L-Alanina | 56-41-7 |  | 11729 |  |  |  | AESA |
 | 17.003 | L-Arginina | 74-79-3 | 1438 | 11890 |  |  |  | AESA |
@@ -2768,9 +2797,9 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 17.012 | L-Leucina | 61-90-5 | 1423 | 10482 |  |  |  | AESA |
 | 17.013 | D,L-Lisina | 70-54-2 |  | 11947 |  |  |  | AESA |
 | 17.014 | D,L-Metionina | 59-51-8 | 1424 | 569 |  |  |  | AESA |
-| [▼M3](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0985) |  |  |  |  |  |  |  |  |
 | 17.015 | Cloreto de DL-metilmetionina-sulfónio | 3493-12-7 | 1427 | 761 |  |  |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
 | 17.017 | D,L-Fenilalanina | 150-30-1 | 1432 | 10488 |  |  |  | AESA |
 | 17.018 | L-Fenilalanina | 63-91-2 | 1428 | 10488 |  |  |  | AESA |
 | 17.019 | L-Prolina | 147-85-3 | 1425 | 10490 |  |  |  | AESA |
@@ -2789,6 +2818,6 @@ b) Num género alimentício destinado a ser utilizado apenas na preparação de 
 | 17.035 | Ácido 4-aminobutírico | 56-12-2 | 1771 |  |  |  |  | AESA |
 | 17.036 | S-Alil-L-cisteína | 21593-77-1 | 1710 |  |  |  |  | AESA |
 | 17.037 | L-Metionilglicina | 14486-03-4 |  |  |  |  | 1 | AESA |
-| [▼M9](http://publications.europa.eu/resource/celex/32016R0054) |  |  |  |  |  |  |  |  |
-| 17.038 | Gama-glutamil-valil-glicina | 338837-70-6 |  | 2123 | 5-oxo-L-prolil-L-valil-glicina (PCA-Val-Gly) e L-alfa-glutamil-L-valil-glicina menos de 0,7 %, L-gama-glutamil-L-valil-L-valil-glicina menos de 2,0 %, Tolueno não detetável (l.d. 10 | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 50 mg/kg Nas categorias 2 e 5 — não mais de 60 mg/kg Na categoria 6.3, cereais para pequeno-almoço — não mais de 160 mg/kg Na categoria 7.2 — não mais de 60 mg/kg Na categoria 8 — não mais de 45 mg/kg Na categoria 12 — não mais de 160 mg/kg Na categoria 14.1 — não mais de 15 mg/kg Na categoria 15 — não mais de 160 mg/kg |  | EFSA |
-| [▼M1](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |
+| [▼M19](http://publications.europa.eu/resource/celex/32018R0678) |  |  |  |  |  |  |  |  |
+| 17.038 | Gama-glutamil-valil-glicina | 38837-70-6 | 2123 |  | 5-oxo-L-prolil-L-valil-glicina (PCA-Val- Gly) e L-alfa-glutamil-L-valil-glicina menos de 0,7 %, L-gama-glutamil-L-valil-L- valil-glicina menos de 2,0 %, Tolueno não detetável (l.d. 10 mg/kg) | Restrições de utilização como substância aromatizante: Na categoria 1 — não mais de 50 mg/kg Nas categorias 2 e 5 — não mais de 60 mg/kg Na categoria 6.3, cereais para pequeno- almoço — não mais de 160 mg/kg Na categoria 7.2 — não mais de 60 mg/kg Na categoria 8 — não mais de 45 mg/kg Na categoria 12 — não mais de 160 mg/kg Na categoria 14.1 — não mais de 15 mg/kg Na categoria 15 — não mais de 160 mg/kg |  | EFSA |
+| [▼M2](http://publications.europa.eu/resource/celex/32012R0872) |  |  |  |  |  |  |  |  |

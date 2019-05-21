@@ -29,3 +29,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-08-18 | REGULAMENTO (UE) 2016/1244 |
 | 2017-03-24 | REGULAMENTO (UE) 2017/378 DA COMISSÃO de 3 de março de 2017 |
 | 2017-07-13 | REGULAMENTO (UE) 2017/1250 |
+| 2019-05-21 | REGULAMENTO (UE) N. o 1169/2011 e mais 7 atos |
