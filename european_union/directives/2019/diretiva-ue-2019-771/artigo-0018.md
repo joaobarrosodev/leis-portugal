@@ -1,0 +1,3 @@
+###### Artigo 18.º — Direito de regresso
+
+Caso o vendedor seja responsável perante o consumidor por uma falta de conformidade resultante de um ato ou omissão, nomeadamente a não disponibilização de atualizações de bens com elementos digitais nos termos do artigo 7.º, n.º 3, de uma pessoa em estádios anteriores da cadeia contratual, o vendedor deve beneficiar do direito a agir contra a pessoa ou pessoas responsáveis na cadeia contratual. A pessoa responsável contra a qual o fornecedor pode exercer o direito de regresso, bem como as ações pertinentes e as condições de exercício, são determinadas pelo direito nacional.
