@@ -1,0 +1,5 @@
+###### Artigo 52.º — Auditorias pela Autoridade Europeia para a Proteção de Dados
+
+A Autoridade Europeia para a Proteção de Dados deve garantir a realização de uma auditoria às operações de tratamento de dados pessoais pela eu-LISA, pela unidade central do ETIAS e pela Europol para efeitos do presente regulamento, em conformidade com as normas internacionais de auditoria aplicáveis, pelo menos de quatro em quatro anos. Deve ser enviado um relatório dessa auditoria ao Parlamento Europeu, ao Conselho, à eu-LISA, à Comissão, aos Estados-Membros e à agência da União em causa. Deve ser dada à eu-LISA, à unidade central do ETIAS e à Europol a oportunidade de efetuar comentários antes da adoção dos relatórios.
+
+A eu-LISA, a unidade central do ETIAS e a Europol fornecem as informações solicitadas pela Autoridade Europeia para a Proteção de Dados, concedem à Autoridade Europeia para a Proteção de Dados o acesso a todos os documentos e aos seus registos referidos nos artigos 10.º, 16.º, 24.º e 36.º, e permitem à Autoridade Europeia para a Proteção de Dados o acesso permanente a todas as suas instalações.
