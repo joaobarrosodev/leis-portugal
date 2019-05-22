@@ -13,3 +13,9 @@ d) Adquirido para revenda por pessoas singulares ou colectivas, nas mesmas condi
 e) Que seja a residência em território nacional de emigrante português, tal como definido no artigo 3.º do Decreto-Lei n.º 323/95, de 29 de Novembro, considerando-se como tal a sua residência fiscal, na falta de outra indicação;
 
 f) Que seja a residência em território nacional de cidadão português que desempenhe no estrangeiro funções ou comissões de carácter público ao serviço do Estado Português, de organizações internacionais, ou funções de reconhecido interesse público, bem como dos seus respectivos acompanhantes autorizados.
+
+g) Integrado em empreendimento turístico ou inscrito como estabelecimento de alojamento local;
+
+h) Cujos consumos previstos na alínea c) do n.º 2 do artigo 2.º não sejam atingidos devido a impedimento objetivo de utilização do imóvel, designadamente em virtude de disputa judicial quanto à respetiva posse, devido à verificação de qualquer dos fundamentos previstos no n.º 2 do artigo 1072.º do Código Civil ou por motivos de formação, saúde, prestação de cuidados permanentes enquanto cuidador informal ou permanência em equipamento social, desde que devidamente comprovados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 67/2019 - Diário da República n.º 97/2019, Série I de 2019-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2019-122349221), em vigor a partir de 2019-05-22
