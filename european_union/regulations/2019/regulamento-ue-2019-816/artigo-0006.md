@@ -1,0 +1,5 @@
+###### Artigo 6.º — Imagens faciais
+
+1. Até à entrada em vigor do ato delegado previsto no n.º 2, as imagens faciais podem ser utilizadas exclusivamente para confirmar a identidade do nacional de país terceiro que tenha sido identificado em resultado de uma pesquisa alfanumérica ou de uma pesquisa com recurso a dados dactiloscópicos.
+
+2. A Comissão fica habilitada a adotar atos delegados em conformidade com o artigo 37.º que completem o presente regulamento no que respeita à utilização de imagens faciais para efeitos da identificação de cidadãos de países terceiros, a fim de identificar o Estado-Membro ou Estados-Membros que possuem informações sobre condenações anteriores no que respeita a essas pessoas quando se tornar tecnicamente possível. Antes de exercer esta competência delegada, a Comissão, tendo em conta a necessidade e a proporcionalidade, bem como a evolução técnica no domínio do *software* de reconhecimento facial, avalia a disponibilidade e o estado de desenvolvimento da tecnologia necessária.
