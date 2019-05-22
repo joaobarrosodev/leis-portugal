@@ -406,6 +406,8 @@
 
 [Artigo 112.º-A — Prédios de sujeitos passivos com dependentes a cargo](anexo-i/artigo-0112-a.md)
 
+[Artigo 112.º-B — Prédios devolutos localizados em zonas de pressão urbanística](anexo-i/artigo-0112-b.md)
+
 ### Capítulo XI — Liquidação
 
 [Artigo 113.º — Competência e prazo da liquidação](anexo-i/artigo-0113.md)
