@@ -4,12 +4,14 @@
 
 2 - O despacho referido na segunda parte do número anterior deve fundar-se em factos ou circunstâncias concretas que façam presumir que a publicidade causaria grave dano à dignidade das pessoas, à moral pública ou ao normal decurso do acto e deve ser revogado logo que cessarem os motivos que lhe deram causa.
 
-3 - Em caso de processo por crime de tráfico de pessoas ou contra a liberdade e autodeterminação sexual, os actos processuais decorrem, em regra, com exclusão da publicidade.
+3 - Em caso de processo por crime de tráfico de pessoas ou contra a liberdade e autodeterminação sexual, ou que envolva arguidos menores, os atos processuais decorrem, em regra, com exclusão da publicidade.
 
 4 - Decorrendo o acto com exclusão da publicidade, apenas podem assistir as pessoas que nele tiveram de intervir, bem como outras que o juiz admitir por razões atendíveis, nomeadamente de ordem profissional ou científica.
 
 5 - A exclusão da publicidade não abrange, em caso algum, a leitura da sentença.
 
 6 - Não implica restrição ou exclusão da publicidade, para efeito do disposto nos números anteriores, a proibição, pelo juiz, da assistência de menor de 18 anos ou de quem, pelo seu comportamento, puser em causa a dignidade ou a disciplina do acto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 33/2019 - Diário da República n.º 98/2019, Série I de 2019-05-22](https://diariodarepublica.pt/dr/detalhe/lei/33-2019-122373680), em vigor a partir de 2019-05-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15

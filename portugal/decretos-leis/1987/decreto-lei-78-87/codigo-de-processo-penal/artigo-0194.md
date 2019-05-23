@@ -28,6 +28,10 @@ d) A referência aos factos concretos que preenchem os pressupostos de aplicaç�
 
 10 - No caso de prisão preventiva, o despacho é comunicado de imediato ao defensor e, sempre que o arguido o pretenda, a parente ou a pessoa da sua confiança.
 
+11 - Sendo o arguido menor, o despacho referido no n.º 1 é comunicado, de imediato, aos titulares das responsabilidades parentais, ao seu representante legal ou à pessoa que tiver a sua guarda de facto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 33/2019 - Diário da República n.º 98/2019, Série I de 2019-05-22](https://diariodarepublica.pt/dr/detalhe/lei/33-2019-122373680), em vigor a partir de 2019-05-23
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2013 - Diário da República n.º 37/2013, Série I de 2013-02-21](https://diariodarepublica.pt/dr/detalhe/lei/20-2013-258493), em vigor a partir de 2013-03-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/2010 - Diário da República n.º 168/2010, Série I de 2010-08-30](https://diariodarepublica.pt/dr/detalhe/lei/26-2010-343929), em vigor a partir de 2010-10-29

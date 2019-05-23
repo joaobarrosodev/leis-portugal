@@ -2,4 +2,8 @@
 
 1 - Qualquer pessoa que nisso revelar interesse legítimo pode pedir que seja admitida a consultar auto de um processo que se não encontre em segredo de justiça e que lhe seja fornecida, à sua custa, cópia, extracto ou certidão de auto ou de parte dele. Sobre o pedido decide, por despacho, a autoridade judiciária que presidir à fase em que se encontra o processo ou que nele tiver proferido a última decisão.
 
-2 - A permissão de consulta de auto e de obtenção de cópia, extracto ou certidão realiza-se sem prejuízo da proibição, que no caso se verificar, de narração dos actos processuais ou de reprodução dos seus termos através dos meios de comunicação social.
+2 - Excetuam-se do disposto no número anterior os autos de interrogatório ou outras diligências processuais nas quais participe arguido menor.
+
+3 - A permissão de consulta de auto e de obtenção de cópia, extracto ou certidão realiza-se sem prejuízo da proibição, que no caso se verificar, de narração dos actos processuais ou de reprodução dos seus termos através dos meios de comunicação social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 33/2019 - Diário da República n.º 98/2019, Série I de 2019-05-22](https://diariodarepublica.pt/dr/detalhe/lei/33-2019-122373680), em vigor a partir de 2019-05-23

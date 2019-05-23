@@ -18,7 +18,9 @@ e) A indicação dos peritos e consultores técnicos a serem ouvidos em julgamen
 
 f) A indicação de outras provas a produzir ou a requerer;
 
-g) A data e assinatura.
+g) A indicação do relatório social ou de informação dos serviços de reinserção social, quando o arguido seja menor, salvo quando não se mostre ainda junto e seja prescindível em função do superior interesse do menor;
+
+h) A data e assinatura.
 
 4 - Em caso de conexão de processos, é deduzida uma só acusação.
 
@@ -29,6 +31,8 @@ g) A data e assinatura.
 7 - O limite do número de testemunhas previsto na alínea d) do n.º 3 apenas pode ser ultrapassado desde que tal se afigure necessário para a descoberta da verdade material, designadamente quando tiver sido praticado algum dos crimes referidos no n.º 2 do artigo 215.º ou se o processo se revelar de excecional complexidade, devido ao número de arguidos ou ofendidos ou ao caráter altamente organizado do crime, enunciando-se no respetivo requerimento os factos sobre os quais as testemunhas irão depor e o motivo pelo qual têm conhecimento direto dos mesmos.
 
 8 - O requerimento referido no número anterior é indeferido caso se verifiquem as circunstâncias previstas nas alíneas b), c) e d) do n.º 4 do artigo 340.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 33/2019 - Diário da República n.º 98/2019, Série I de 2019-05-22](https://diariodarepublica.pt/dr/detalhe/lei/33-2019-122373680), em vigor a partir de 2019-05-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 27/2015 - Diário da República n.º 72/2015, Série I de 2015-04-14](https://diariodarepublica.pt/dr/detalhe/lei/27-2015-66970760), em vigor a partir de 2015-05-14
 
