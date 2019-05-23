@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem garantir que os clientes elegíveis incluam:
 
-a) Até 1 de Julho de 2004, os clientes elegíveis a que se refere o artigo 18.º da Directiva 98/30/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a regras comuns para o mercado do gás natural [([^19])](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntr19-L_2009211PT.01009401-E0021). Os Estados-Membros devem publicar, até 31 de Janeiro de cada ano, os critérios de definição desses clientes elegíveis;
+a) Até 1 de Julho de 2004, os clientes elegíveis a que se refere o artigo 18.º da Directiva 98/30/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a regras comuns para o mercado do gás natural ([^8^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0010)). Os Estados-Membros devem publicar, até 31 de Janeiro de cada ano, os critérios de definição desses clientes elegíveis;
 
 b) A partir de 1 de Julho de 2004, todos os clientes não domésticos;
 

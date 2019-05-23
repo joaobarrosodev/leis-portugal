@@ -6,7 +6,7 @@ a) Os activos necessários à actividade de transporte de gás, incluindo a rede
 
 b) O pessoal necessário à actividade de transporte de gás, incluindo o desempenho de todas as funções empresariais, é empregado pelo operador da rede de transporte;
 
-c) É proibida a subcontratação de pessoal e a prestação de serviços entre partes da empresa verticalmente integrada. O operador da rede de transporte pode, todavia, prestar serviços à empresa verticalmente integrada desde que: i) a prestação destes serviços não discrimine utilizadores, seja acessível a todos os utilizadores nos mesmos termos e condições e não restrinja, distorça ou entrave a concorrência a nível da produção ou da comercialização e ii) os termos e condições da prestação destes serviços sejam aprovados pela entidade reguladora;
+c) É proibida a subcontratação de pessoal e a prestação de serviços entre partes da empresa verticalmente integrada. O operador da rede de transporte pode, todavia, prestar serviços à empresa verticalmente integrada desde que:
 
 i) a prestação destes serviços não discrimine utilizadores, seja acessível a todos os utilizadores nos mesmos termos e condições e não restrinja, distorça ou entrave a concorrência a nível da produção ou da comercialização e
 
@@ -32,7 +32,7 @@ g) Criação de empresas comuns adequadas, nomeadamente dotadas de um ou mais op
 
 h) Todos os serviços empresariais, incluindo serviços jurídicos, contabilísticos e informáticos.
 
-3. Os operadores de redes de transporte devem estar organizados na forma jurídica a que se refere o artigo 1.º da Directiva 68/151/CEE do Conselho [([^17])](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntr17-L_2009211PT.01009401-E0018).
+3. Os operadores de redes de transporte devem estar organizados na forma jurídica a que se refere o artigo 1.º da Directiva 68/151/CEE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0007)).
 
 4. O operador da rede de transporte não deve dar azo a qualquer confusão, no que se refere à sua identidade empresarial, comunicação, marca e instalações, quanto à identidade distinta da empresa verticalmente integrada ou de qualquer parte da mesma.
 

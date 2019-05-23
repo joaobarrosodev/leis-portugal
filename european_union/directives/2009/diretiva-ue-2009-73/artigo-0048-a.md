@@ -1,0 +1,3 @@
+###### Artigo 48.º-A — Acordos técnicos relativos à exploração das condutas de transporte
+
+A presente diretiva não afeta a liberdade de os operadores de redes de transporte ou de outros operadores económicos manterem em vigor ou celebrarem acordos técnicos em matérias relativas à exploração das condutas de transporte entre um Estado-Membro e um país terceiro, na medida em que tais acordos sejam compatíveis com o direito da União e com as decisões das entidades reguladoras nacionais dos Estados-Membros em causa. Tais acordos devem ser comunicados às entidades reguladoras dos Estados-Membros em causa.

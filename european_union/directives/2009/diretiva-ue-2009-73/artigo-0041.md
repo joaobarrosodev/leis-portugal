@@ -6,7 +6,7 @@ a) Estabelecer ou aprovar, mediante critérios transparentes, tarifas regulament
 
 b) Assegurar que os operadores das redes de transporte e distribuição e, se for o caso, os proprietários das redes, bem como as empresas de gás natural, cumpram as obrigações que lhes incumbem por força da presente directiva e de outra legislação comunitária aplicável, inclusive no que respeita a questões transfronteiriças;
 
-c) Cooperar com as entidades reguladoras desses Estados-Membros e com a Agência em questões transfronteiriças;
+c) Cooperar com a entidade ou entidades reguladoras desses Estados-Membros e com a Agência em questões transfronteiriças. No caso de infraestruturas com início e término em país terceiro, a entidade reguladora do Estado-Membro em que estiver localizado o primeiro ponto de interligação com a rede dos Estados-Membros pode cooperar com as autoridades competentes do país terceiro, depois de consultar as entidades reguladoras de outros Estados-Membros em causa, com vista a, no que se refere a essa infraestrutura, aplicar de forma coerente a presente diretiva no território dos Estados-Membros;
 
 d) Cumprir e aplicar as decisões relevantes e juridicamente vinculativas da Agência e da Comissão;
 

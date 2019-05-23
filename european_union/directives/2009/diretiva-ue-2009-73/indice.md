@@ -18,8 +18,6 @@
 
 [Artigo 4.º — Procedimento de autorização](artigo-0004.md)
 
-[Artigo 5.º — Monitorização da segurança do abastecimento](artigo-0005.md)
-
 [Artigo 6.º — Solidariedade regional](artigo-0006.md)
 
 [Artigo 7.º — Promoção da cooperação regional](artigo-0007.md)
@@ -138,7 +136,13 @@
 
 [Artigo 48.º — Derrogações relacionadas com compromissos assumidos no âmbito de contratos take-or-pay](artigo-0048.md)
 
+[Artigo 48.º-A — Acordos técnicos relativos à exploração das condutas de transporte](artigo-0048-a.md)
+
 [Artigo 49.º — Mercados emergentes e isolados](artigo-0049.md)
+
+[Artigo 49.º-A — Derrogações às disposições relativas às condutas de transporte com início e término em países terceiros](artigo-0049-a.md)
+
+[Artigo 49.º-B — Procedimento de habilitação](artigo-0049-b.md)
 
 [Artigo 50.º — Processo de revisão](artigo-0050.md)
 
@@ -154,46 +158,42 @@
 
 [Artigo 56.º — Destinatários](artigo-0056.md)
 
+## ANEXO I
+
+[MEDIDAS DE PROTECÇÃO DOS CONSUMIDORES](anexo-i/medidas-de-proteccao-dos-consumidores.md)
+
+## ANEXO II
+
+[QUADRO DE CORRESPONDÊNCIA](anexo-ii/quadro-de-correspondencia.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc1-L_2009211PT.01009401-E0001) [JO C 211 de 19.8.2008, p. 23](http://publications.europa.eu/resource/oj/JOC_2008_211_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) O título da Directiva 83/349/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc2-L_2009211PT.01009401-E0002) [JO C 172 de 5.7.2008, p. 55](http://publications.europa.eu/resource/oj/JOC_2008_172_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 193 de 18.7.1983, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc3-L_2009211PT.01009401-E0003) Parecer do Parlamento Europeu de 9 de Julho de 2008 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 9 de Janeiro de 2009 ([JO C 70 E de 24.3.2009, p. 37](http://publications.europa.eu/resource/oj/JOC_2009_070_E_TOC)), posição do Parlamento Europeu de 22 de Abril de 2009. (Ainda não publicado no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 145 de 30.4.2004, p. 1.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc4-L_2009211PT.01009401-E0004) [JO L 176 de 15.7.2003, p. 57](http://publications.europa.eu/resource/oj/JOL_2003_176_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 127 de 29.4.2004, p. 92.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc5-L_2009211PT.01009401-E0005) [JO C 175 E de 10.7.2008, p. 206](http://publications.europa.eu/resource/oj/JOC_2008_175_E_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc6-L_2009211PT.01009401-E0006) [JO L 24 de 29.1.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_024_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Ver página 55 do presente Jornal Oficial.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc7-L_2009211PT.01009401-E0007) Ver página 1 do presente Jornal Oficial.
+> ([^6^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Primeira Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 65 de 14.3.1968, p. 8).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc8-L_2009211PT.01009401-E0008) [JO L 25 de 29.1.2009, p. 18](http://publications.europa.eu/resource/oj/JOL_2009_025_R_TOC).
+> ([^*2^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) O título da Directiva 78/660/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc9-L_2009211PT.01009401-E0009) Ver página 36 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc10-L_2009211PT.01009401-E0010) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 204 de 21.7.1998, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc11-L_2009211PT.01009401-E0011) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Decisão (UE) 2017/684 do Parlamento Europeu e do Conselho, de 5 de abril de 2017, que cria um sistema de intercâmbio de informações sobre acordos intergovernamentais e instrumentos não vinculativos entre Estados-Membros e países terceiros no domínio da energia e que revoga a Decisão n.º 994/2012/UE (JO L 99 de 12.4.2017, p. 1).
 
-> [(^*1^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc*1-L_2009211PT.01009401-E0012) O título da Directiva 83/349/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
+> ([^10^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Regulamento (UE) 2018/1999 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2018, relativo à Governação da União da Energia e da Ação Climática, que altera os Regulamentos (CE) n.º 663/2009 e (CE) n.º 715/2009 do Parlamento Europeu e do Conselho, as Diretivas 94/22/CE, 98/70/CE, 2009/31/CE, 2009/73/CE, 2010/31/UE, 2012/27/UE e 2013/30/UE do Parlamento Europeu e do Conselho, as Diretivas 2009/119/CE e (UE) 2015/652 do Conselho, e revoga o Regulamento (UE) n.º 525/2013 do Parlamento Europeu e do Conselho (JO L 328 de 21.12.2018, p. 1).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc12-L_2009211PT.01009401-E0013) [JO L 193 de 18.7.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_193_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0013)) 1 JO L 144 de 4.6.1997, p. 19.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc13-L_2009211PT.01009401-E0014) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 95 de 21.4.1993, p. 29.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc14-L_2009211PT.01009401-E0015) [JO L 127 de 29.4.2004, p. 92](http://publications.europa.eu/resource/oj/JOL_2004_127_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc15-L_2009211PT.01009401-E0016) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc16-L_2009211PT.01009401-E0017) Ver página 55 do presente Jornal Oficial.
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc17-L_2009211PT.01009401-E0018) Primeira Directiva 68/151/CEE do Conselho, de 9 de Março de 1968, tendente a coordenar as garantias que, para protecção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na acepção do segundo parágrafo do artigo 58.º do Tratado, a fim de tornar equivalentes essas garantias em toda a Comunidade ([JO L 65 de 14.3.1968, p. 8](http://publications.europa.eu/resource/oj/JOL_1968_065_R_TOC)).
-
-> [(^*2^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc*2-L_2009211PT.01009401-E0019) O título da Directiva 78/660/CEE foi adaptado para ter em conta a nova numeração dos artigos do Tratado que institui a Comunidade Europeia, nos termos do artigo 12.º do Tratado de Amesterdão; inicialmente o título remetia para a alínea g) do n.º 3 do artigo 54.º.
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc18-L_2009211PT.01009401-E0020) [JO L 222 de 14.8.1978, p. 11](http://publications.europa.eu/resource/oj/JOL_1978_222_R_TOC).
-
-> [(^19^)](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntc19-L_2009211PT.01009401-E0021) [JO L 204 de 21.7.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 115 de 17.4.1998, p. 31.

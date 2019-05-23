@@ -34,7 +34,7 @@ Para efeitos da presente directiva, entende-se por:
 
 16. «Rede interligada», um conjunto de redes ligadas entre si;
 
-17. «Interligação», uma conduta de transporte que atravessa ou transpõe uma fronteira entre Estados-Membros com a única finalidade de ligar as respectivas redes de transporte nacionais;
+17. «Interligação», uma conduta de transporte que atravessa ou transpõe uma fronteira entre Estados-Membros com a finalidade de ligar as redes de transporte nacionais desses Estados-Membros ou uma conduta de transporte entre um Estado-Membro e um país terceiro até ao território dos Estados-Membros ou ao mar territorial desse Estado-Membro;
 
 18. «Conduta directa», um gasoduto de gás natural não integrado na rede interligada;
 
@@ -44,7 +44,7 @@ Para efeitos da presente directiva, entende-se por:
 
 21. «Empresa horizontalmente integrada», uma empresa que exerce, pelo menos, uma das seguintes actividades: produção, transporte, distribuição, comercialização ou armazenamento de gás natural, e ainda uma actividade não ligada ao sector do gás;
 
-22. «Empresa coligada», uma empresa filial, na acepção do artigo 41.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada na alínea g) do n.º 2 do artigo 44.º do Tratado e relativa às contas consolidadas [([^*1])](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntr*1-L_2009211PT.01009401-E0012) [([^12])](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntr12-L_2009211PT.01009401-E0013) e/ou uma empresa associada, na acepção do n.º 1 do artigo 33.º da mesma directiva, e/ou uma empresa que pertença aos mesmos accionistas;
+22. «Empresa coligada», uma empresa filial, na acepção do artigo 41.º da Sétima Directiva 83/349/CEE do Conselho, de 13 de Junho de 1983, baseada na alínea g) do n.º 2 do artigo 44.º do Tratado e relativa às contas consolidadas ([^*1^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)) ([^1^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0002)) e/ou uma empresa associada, na acepção do n.º 1 do artigo 33.º da mesma directiva, e/ou uma empresa que pertença aos mesmos accionistas;
 
 23. «Utilizador da rede», a pessoa singular ou colectiva que abastece a rede ou é por ela abastecida;
 
@@ -70,9 +70,9 @@ Para efeitos da presente directiva, entende-se por:
 
 34. «Contrato de fornecimento de gás», um contrato de fornecimento de gás natural, mas não incluindo derivados de gás;
 
-35. «Derivado de gás», um dos instrumentos financeiros especificados na secção C, pontos 5, 6 ou 7, do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros [([^13])](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntr13-L_2009211PT.01009401-E0014), relacionado com o gás natural;
+35. «Derivado de gás», um dos instrumentos financeiros especificados na secção C, pontos 5, 6 ou 7, do anexo I da Directiva 2004/39/CE do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros ([^2^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0003)), relacionado com o gás natural;
 
-36. «Controlo», os direitos, contratos ou outros meios que, individual ou conjuntamente, e tendo em conta as circunstâncias de facto ou de direito envolvidas, conferem a possibilidade de exercer influência determinante sobre uma empresa, em especial mediante: a) Direitos de propriedade, de uso ou de fruição sobre a totalidade ou uma parte dos activos de uma empresa; b) Direitos ou contratos que conferem influência determinante na composição, na votação ou nas decisões dos órgãos de uma empresa.
+36. «Controlo», os direitos, contratos ou outros meios que, individual ou conjuntamente, e tendo em conta as circunstâncias de facto ou de direito envolvidas, conferem a possibilidade de exercer influência determinante sobre uma empresa, em especial mediante:
 
 a) Direitos de propriedade, de uso ou de fruição sobre a totalidade ou uma parte dos activos de uma empresa;
 

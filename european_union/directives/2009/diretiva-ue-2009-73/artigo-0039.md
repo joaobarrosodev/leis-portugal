@@ -10,7 +10,7 @@
 
 a) Sejam juridicamente distintas e funcionalmente independentes de qualquer outra entidade pública ou privada,
 
-b) Assegurem que o seu pessoal e as pessoas responsáveis pela sua gestão: i) agem de forma independente de qualquer interesse de mercado e ii) não solicitam nem recebem instruções directas de qualquer entidade governamental ou outra, pública ou privada, no desempenho das funções reguladoras. Este requisito não prejudica a estreita cooperação, quando adequado, com outras autoridades nacionais competentes nem as orientações políticas gerais emanadas do governo não relacionadas com as obrigações e competências nos termos do artigo 41.º.
+b) Assegurem que o seu pessoal e as pessoas responsáveis pela sua gestão:
 
 i) agem de forma independente de qualquer interesse de mercado e
 

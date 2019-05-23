@@ -1,6 +1,10 @@
 ###### Artigo 14.º — Operadores de rede independentes
 
-1. Se, em 3 de Setembro de 2009, a rede de transporte pertencer a uma empresa verticalmente integrada, os Estados-Membros podem decidir não aplicar o disposto no n.º 1 do artigo 9.º e designar um operador de rede independente, mediante proposta do proprietário da rede de transporte. Tal designação está sujeita à aprovação da Comissão.
+1. Se, em 3 de setembro de 2009, a rede de transporte pertencia a uma empresa verticalmente integrada, um Estado-Membro pode decidir não aplicar o disposto no artigo 9.º, n.º 1, e designar um operador de rede independente, mediante proposta do proprietário da rede de transporte.
+
+No que se refere às secções das redes de transporte que liguem um Estado-Membro a um país terceiro e se situem entre a fronteira desse Estado-Membro e o primeiro ponto de ligação com a rede desse Estado-Membro, se, em 23 de maio de 2019, a rede de transporte pertencer a uma empresa verticalmente integrada, esse Estado-Membro pode decidir não aplicar o disposto no artigo 9.º, n.º 1, e designar um operador de rede independente, mediante proposta do proprietário da rede de transporte.
+
+A designação de um operador de rede independente está sujeita à aprovação da Comissão.
 
 2. O Estado-Membro só pode aprovar e designar um operador de rede independente se:
 

@@ -10,15 +10,23 @@ c) A infra-estrutura deve ser propriedade de uma pessoa singular ou colectiva se
 
 d) Têm de ser cobradas taxas de utilização aos utilizadores dessa infra-estrutura; e
 
-e) A derrogação não prejudica a concorrência nem o bom funcionamento do mercado interno do gás natural ou o funcionamento eficiente do sistema regulado a que está ligada a infra-estrutura.
+e) A derrogação não prejudica a concorrência nos mercados pertinentes que são suscetíveis de serem afetados pelo investimento, nem o bom funcionamento do mercado interno do gás natural, o funcionamento eficiente dos sistemas regulados em questão nem a segurança do abastecimento de gás natural na União.
 
 2. O n.º 1 aplica-se igualmente aos aumentos significativos de capacidade nas infra-estruturas existentes e às alterações dessas infra-estruturas que permitam o desenvolvimento de novas fontes de fornecimento de gás.
 
 3. A entidade reguladora a que se refere o capítulo VIII pode decidir, caso a caso, sobre a derrogação referida nos n.^os^ 1 e 2.
 
+Antes da adoção da decisão sobre a derrogação, a entidade reguladora nacional ou, consoante o caso, outra entidade competente desse Estado-Membro, consulta:
+
+a) As entidades reguladoras nacionais dos Estados-Membros cujos mercados sejam suscetíveis de ser afetados pela nova infraestrutura; e
+
+b) As autoridades competentes dos países terceiros, se a infraestrutura em questão estiver ligada à rede da União e se encontrar sob a jurisdição de um Estado-Membro e tiver origem ou termo num ou mais países terceiros.
+
+Se as entidades dos países terceiros que foram consultadas não reagirem à consulta num prazo razoável ou até ao termo de um prazo fixado que não seja superior a três meses, a entidade reguladora nacional em causa pode adotar a decisão necessária.
+
 4. Se a infra-estrutura em questão estiver localizada no território de mais de um Estado-Membro, a Agência pode apresentar um parecer consultivo às entidades reguladoras, o qual pode constituir uma base para a sua decisão, no prazo de dois meses a contar da data de recepção do pedido de isenção à última das entidades reguladoras em causa.
 
-Caso todas as entidades reguladoras em causa tenham chegado a acordo sobre o pedido de isenção no prazo de seis meses a contar da data de recepção deste pela última entidade reguladora, aquelas devem informar a Agência dessa decisão.
+Caso todas as entidades reguladoras em causa tenham chegado a acordo sobre o pedido de isenção no prazo de seis meses a contar da data de receção deste pela última entidade reguladora, aquelas devem informar a Agência dessa decisão. Se a infraestrutura em questão for uma conduta de transporte entre um Estado-Membro e um país terceiro, antes da adoção da decisão sobre a isenção, a entidade reguladora nacional, ou consoante o caso outra entidade competente do Estado-Membro em que estiver localizado o primeiro ponto de interligação com a rede dos Estados-Membros, pode consultar a autoridade competente desse país terceiro, com vista a assegurar que, no que diz respeito à infraestrutura em questão, a presente diretiva seja aplicada de forma coerente no território e, se for o caso, no mar territorial desse Estado-Membro. Se a entidade do país terceiro consultada não reagir à consulta num prazo razoável ou até ao termo de um prazo fixado que não seja superior a três meses, a entidade reguladora nacional em causa pode adotar a decisão necessária.
 
 A Agência exerce as funções atribuídas pelo presente artigo às entidades reguladoras dos Estados-Membros em causa:
 

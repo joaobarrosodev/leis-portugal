@@ -10,7 +10,7 @@ A entidade reguladora deve igualmente notificar sem demora a Comissão de quaisq
 
 a) A entidade em causa cumpre os requisitos do artigo 9.º; e
 
-b) Para a entidade reguladora ou para outra entidade competente designada pelo Estado-Membro, a concessão da certificação não põe em risco a segurança do abastecimento energético do Estado-Membro e da Comunidade. Na apreciação desta questão, a entidade reguladora ou outra entidade competente assim designada deve ter em conta: i) os direitos e obrigações da Comunidade em relação a esse país terceiro à luz do direito internacional, e designadamente dos acordos celebrados com um ou mais países terceiros em que a Comunidade seja parte e em que seja tratada a problemática da segurança do abastecimento energético, ii) os direitos e obrigações do Estado-Membro em relação a esse país terceiro decorrentes de acordos celebrados com ele, na medida em que estejam em conformidade com o direito comunitário, e iii) outros factos e circunstâncias específicos do caso e do país terceiro em causa.
+b) Para a entidade reguladora ou para outra entidade competente designada pelo Estado-Membro, a concessão da certificação não põe em risco a segurança do abastecimento energético do Estado-Membro e da Comunidade. Na apreciação desta questão, a entidade reguladora ou outra entidade competente assim designada deve ter em conta:
 
 i) os direitos e obrigações da Comunidade em relação a esse país terceiro à luz do direito internacional, e designadamente dos acordos celebrados com um ou mais países terceiros em que a Comunidade seja parte e em que seja tratada a problemática da segurança do abastecimento energético,
 

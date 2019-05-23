@@ -4,7 +4,7 @@
 
 2. Esta cooperação deve abranger as situações conducentes ou susceptíveis de conduzir, a curto prazo, a uma grave ruptura de abastecimento, com incidência num Estado-Membro, devendo incluir:
 
-a) A coordenação das medidas de emergência nacionais referidas no artigo 8.º da Directiva 2004/67/CE do Conselho, de 26 de Abril de 2004, relativa a medidas destinadas a garantir a segurança do abastecimento em gás natural [([^14])](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntr14-L_2009211PT.01009401-E0015);
+a) A coordenação das medidas de emergência nacionais referidas no artigo 8.º da Directiva 2004/67/CE do Conselho, de 26 de Abril de 2004, relativa a medidas destinadas a garantir a segurança do abastecimento em gás natural ([^3^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0004));
 
 b) Identificação e, se necessário, desenvolvimento ou modernização de interligações de electricidade e gás natural; e
 

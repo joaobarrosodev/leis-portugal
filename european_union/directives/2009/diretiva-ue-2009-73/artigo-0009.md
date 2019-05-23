@@ -4,7 +4,7 @@
 
 a) Cada empresa proprietária de uma rede de transporte actue como operador da rede de transporte;
 
-b) A mesma pessoa ou as mesmas pessoas não sejam autorizadas: i) a, directa ou indirectamente, exercer controlo sobre uma empresa que exerça qualquer das actividades de produção ou comercialização nem a, directa ou indirectamente, exercer controlo ou exercer direitos sobre um operador de rede de transporte ou uma rede de transporte, ou ii) a, directa ou indirectamente, exercer controlo sobre um operador de rede de transporte ou uma rede de transporte nem a, directa ou indirectamente, exercer controlo ou exercer direitos sobre uma empresa que exerça qualquer das actividades de produção ou comercialização;
+b) A mesma pessoa ou as mesmas pessoas não sejam autorizadas:
 
 i) a, directa ou indirectamente, exercer controlo sobre uma empresa que exerça qualquer das actividades de produção ou comercialização nem a, directa ou indirectamente, exercer controlo ou exercer direitos sobre um operador de rede de transporte ou uma rede de transporte, ou
 
@@ -22,7 +22,7 @@ b) O poder de designar membros dos órgãos de administração ou de fiscalizaç
 
 c) A detenção da maioria do capital social.
 
-3. Para efeitos da alínea b) do n.º 1, o conceito de «empresa que exerça actividades de produção ou comercialização» abrange «empresa que exerça actividades de produção e comercialização» na acepção da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade [([^16])](http://publications.europa.eu/resource/cellar/a0b2dee3-1ab4-4204-92e7-cb494cce6130.0018.02/DOC_1#ntr16-L_2009211PT.01009401-E0017) e os termos «operador de rede de transporte» e «rede de transporte» abrangem «operador de rede de transporte» e «rede de transporte» na acepção daquela Directiva.
+3. Para efeitos da alínea b) do n.º 1, o conceito de «empresa que exerça actividades de produção ou comercialização» abrange «empresa que exerça actividades de produção e comercialização» na acepção da Directiva 2009/72/CE do Parlamento Europeu e do Conselho, de 13 de Julho de 2009, que estabelece regras comuns para o mercado interno da electricidade ([^5^](http://publications.europa.eu/resource/cellar/280bf995-a7c5-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0006)) e os termos «operador de rede de transporte» e «rede de transporte» abrangem «operador de rede de transporte» e «rede de transporte» na acepção daquela Directiva.
 
 4. Os Estados-Membros podem permitir derrogações ao disposto nas alíneas b) e c) do n.º 1 até 3 de Março de 2013, na condição de os operadores de redes de transporte não fazerem parte de empresas verticalmente integradas.
 
@@ -32,7 +32,7 @@ c) A detenção da maioria do capital social.
 
 7. Os Estados-Membros asseguram que as informações comercialmente sensíveis referidas no n.º 1 do artigo 16.º, na posse de um operador de rede de transporte que tenha feito parte de uma empresa verticalmente integrada e do seu pessoal, não sejam transferidas para empresas que exerçam actividades de produção ou comercialização.
 
-8. Se, em 3 de Setembro de 2009, a rede de transporte pertencer a uma empresa verticalmente integrada, um Estado-Membro pode decidir não aplicar o disposto no n.º 1.
+8. Se, em 3 de setembro de 2009, a rede de transporte pertencia a uma empresa verticalmente integrada, um Estado-Membro pode decidir não aplicar o disposto no n.º 1. No que se refere às secções das redes de transporte que liguem um Estado-Membro a um país terceiro e se situem entre a fronteira desse Estado-Membro e o primeiro ponto de ligação com a rede desse Estado-Membro, se, em 23 de maio de 2019, a rede de transporte pertencer a uma empresa verticalmente integrada, um Estado-Membro pode decidir não aplicar o disposto no n.º 1.
 
 Nesse caso, o Estado-Membro em causa deve:
 
@@ -40,7 +40,9 @@ a) Designar um operador de rede independente nos termos do artigo 14.º, ou
 
 b) Cumprir o disposto no capítulo IV.
 
-9. Se, em 3 de Setembro de 2009, a rede de transporte pertencer a uma empresa verticalmente integrada e existirem disposições que garantam uma maior independência efectiva do operador da rede de transporte do que as previstas no capítulo IV, o Estado-Membro pode decidir não aplicar o disposto no n.º 1.
+9. Se, em 3 de setembro de 2009, a rede de transporte pertencia a uma empresa verticalmente integrada e existirem disposições que garantam uma maior independência efetiva do operador da rede de transporte do que as disposições do capítulo IV, um Estado-Membro pode decidir não aplicar o disposto no n.º 1 do presente artigo.
+
+No que se refere às secções das redes de transporte que liguem um Estado-Membro a um país terceiro e se situem entre a fronteira desse Estado-Membro e o primeiro ponto de ligação com a rede desse Estado-Membro, se, em 23 de maio de 2019, a rede de transporte pertencer a uma empresa verticalmente integrada e existirem disposições que garantam uma maior independência efetiva do operador da rede de transporte do que as disposições do capítulo IV, esse Estado-Membro pode decidir não aplicar o disposto no n.º 1 do presente artigo.
 
 10. Antes de uma empresa ser aprovada e designada como operador de rede de transporte ao abrigo do n.º 9, deve ser certificada de acordo com os procedimentos estipulados nos n.^os^ 4 a 6 do artigo 10.º da presente directiva e no artigo 3.º do Regulamento (CE) n.º 715/2009, ao abrigo dos quais a Comissão verifica se existem disposições que garantam uma maior independência efectiva do operador da rede de transporte do que as previstas no capítulo IV.
 
