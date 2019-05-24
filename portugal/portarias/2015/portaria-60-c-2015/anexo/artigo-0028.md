@@ -10,7 +10,7 @@ c) Reforçar o acesso e a qualidade dos mecanismos de promoção de competência
 
 d) Promover a inclusão, o sucesso e a prevenção do abandono escolar;
 
-e) Consolidar e melhorar o funcionamento da rede de Centros para a Qualificação e o Ensino Profissional (CQEP);
+e) Consolidar e melhorar o funcionamento da rede de Centros Qualifica (CQ);
 
 f) Melhorar o sucesso e a qualidade dos resultados da aprendizagem, bem como das ofertas que compõem o sistema de educação e formação;
 
@@ -33,3 +33,5 @@ n) Apoiar projetos de divulgação, de forma apelativa e criativa, do conhecimen
 o) Aumentar a taxa de cobertura da educação pré-escolar;
 
 p) Desenvolver ações de inovação social para experimentação e teste de novas respostas para os principais desafios do sistema, nomeadamente o abandono escolar precoce e o insucesso escolar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 159/2019 - Diário da República n.º 99/2019, Série I de 2019-05-23](https://diariodarepublica.pt/dr/detalhe/portaria/159-2019-122376531), em vigor a partir de 2019-05-24

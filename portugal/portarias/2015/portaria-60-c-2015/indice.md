@@ -28,6 +28,8 @@
 
 [Artigo 10.º — Redução e revogação do apoio](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Início da operação](anexo/artigo-0010-a.md)
+
 ## Parte II — Regime de acesso aos apoios concedidos no âmbito do financiamento Fundo Social Europeu
 
 ## Título I — Educação e formação de jovens e adultos
@@ -56,7 +58,7 @@
 
 [Artigo 21.º — Tipologias de operações](anexo/artigo-0021.md)
 
-[Artigo 22.º — Critérios de elegibilidade das operações](anexo/artigo-0022.md)
+[Artigo 22.º — Critérios de elegibilidade das operações e dos destinatários](anexo/artigo-0022.md)
 
 [Artigo 23.º — Tipologia de beneficiários](anexo/artigo-0023.md)
 
