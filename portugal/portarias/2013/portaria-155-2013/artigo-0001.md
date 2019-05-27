@@ -1,6 +1,8 @@
 ###### Artigo 1.º — Objeto
 
-A presente portaria regulamenta a concessão de apoios financeiros destinados ao incentivo à gestão da atividade das associações e federações de jovens, inserida no plano estratégico de iniciativas de promoção da empregabilidade juvenil, no âmbito da medida Estágios Emprego, através do programa Incentivo ao Desenvolvimento Associativo (IDA).
+A presente portaria regulamenta a concessão de apoios financeiros destinados ao incentivo à gestão da atividade do Conselho Nacional de Juventude (CNJ) e das associações de jovens e suas federações, no âmbito da medida Estágios Profissionais e da medida Emprego Jovem Ativo, através do programa Incentivo ao Desenvolvimento Associativo (IDA).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 160/2019 - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/portaria/160-2019-122393534), em vigor a partir de 2019-05-27
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 249/2014 - Diário da República n.º 230/2014, Série I de 2014-11-27](https://diariodarepublica.pt/dr/detalhe/portaria/249-2014-59077886), em vigor a partir de 2014-11-28
 
