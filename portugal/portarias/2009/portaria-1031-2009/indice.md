@@ -9,3 +9,5 @@
 [Artigo 3.º — Prova de ingresso da área de Matemática](artigo-0003.md)
 
 [Artigo 4.º — Aplicação](artigo-0004.md)
+
+[Assinatura](assinatura.md)
