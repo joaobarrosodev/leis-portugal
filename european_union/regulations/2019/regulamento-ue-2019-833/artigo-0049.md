@@ -1,0 +1,3 @@
+###### Artigo 49.º — Confidencialidade
+
+Além das obrigações estabelecidas nos artigos 112.º e 113.º do Regulamento (CE) n.º 1224/2009, os Estados-Membros devem assegurar o tratamento confidencial das comunicações e mensagens eletrónicas transmitidas à NAFO e recebidas desta organização nos termos do artigo 4.º, n.º 2, alínea a), do artigo 4.º, n.º 6, do artigo 5.º, n.º 3, alínea c), do artigo 10.º, n.º 2, do artigo 15.º, n.º 4, do artigo 22.º, n.^os^ 1, 5 e 6, do artigo 23.º, n.º 6, do artigo 25.º, n.º 8, do artigo 26.º, n.º 9, do artigo 27.º, n.^os^ 3, 5, 6, 7 e 15, do artigo 29.º, n.^os^ 1 e 2, do artigo 34.º, n.º 2, do artigo 36.º, n.º 4, do artigo 37.º, n.º 1 e do artigo 39.º, n.º 8.

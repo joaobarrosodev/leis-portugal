@@ -1,0 +1,7 @@
+###### Artigo 1.º — Âmbito de aplicação
+
+1. Salvo disposição em contrário, o presente regulamento aplica-se aos navios de pesca da União utilizados ou destinados a ser utilizados para o exercício de atividades de pesca comercial dirigida a recursos haliêuticos na Área de Regulamentação da NAFO, definida no anexo I da Convenção, bem como às atividades de navios de países terceiros ao abrigo da Convenção em águas ou território da União.
+
+2. O presente regulamento aplica-se sem prejuízo das obrigações estabelecidas nos regulamentos aplicáveis ao setor das pescas, em especial o Regulamento (UE) 2017/2403 do Parlamento Europeu e do Conselho [([^11])](http://publications.europa.eu/resource/cellar/8ebb1b13-810f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntr11-L_2019141PT.01000101-E0011) e os Regulamentos (CE) n.º 1005/2008 [([^12])](http://publications.europa.eu/resource/cellar/8ebb1b13-810f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntr12-L_2019141PT.01000101-E0012) e (CE) n.º 1224/2009 do Conselho [([^13])](http://publications.europa.eu/resource/cellar/8ebb1b13-810f-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#ntr13-L_2019141PT.01000101-E0013).
+
+3. Salvo disposição em contrário do presente regulamento, não se aplicam aos navios de investigação da União as medidas de conservação e de gestão relativas à captura de peixe, em especial as relacionadas com a malhagem, os limites de tamanho, as zonas encerradas e os períodos de defeso.
