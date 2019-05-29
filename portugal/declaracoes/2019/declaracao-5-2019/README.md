@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-05-24 | Declaração n.º 5/2019 |
+| 2019-05-29 | Declaração de Retificação n.º 23/2019 |
