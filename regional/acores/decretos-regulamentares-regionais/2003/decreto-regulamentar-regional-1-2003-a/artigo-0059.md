@@ -11,3 +11,5 @@
 5 - O auto previsto no número anterior identificará os intervenientes e será por estes assinado.
 
 6 - Caso se verifique a existência de situações desconformes ou de incumprimento, será elaborado relatório detalhado, por forma a serem apurados os desvios e desencadeados os procedimentos sancionatórios a que houver lugar.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29

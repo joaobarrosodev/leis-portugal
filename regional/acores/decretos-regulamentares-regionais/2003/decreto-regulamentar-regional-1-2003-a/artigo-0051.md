@@ -8,4 +8,6 @@
 
 4 - Sem prejuízo do disposto nos números anteriores, mediante a alegação de motivos ponderosos por parte do beneficiário, pode o serviço instrutor adiantar a parte do valor respeitante à primeira fase da obra.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 7/2004/A - Diário da República n.º 73/2004, Série I-B de 2004-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2004-210650), em vigor a partir de 2004-03-27

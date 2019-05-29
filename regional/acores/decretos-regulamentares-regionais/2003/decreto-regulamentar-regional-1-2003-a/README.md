@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-02-15 | Decreto Regulamentar Regional n.º 2/2008/A |
 | 2008-07-10 | Decreto Regulamentar Regional n.º 17/2008/A |
 | 2011-04-18 | Decreto Regulamentar Regional n.º 10/2011/A |
+| 2019-05-29 | Decreto Legislativo Regional n.º 11/2019/A |

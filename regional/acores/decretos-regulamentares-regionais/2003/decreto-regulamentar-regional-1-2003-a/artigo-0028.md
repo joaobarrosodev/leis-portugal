@@ -11,3 +11,5 @@
 5 - Salvo a situação prevista no número anterior, o serviço receptor utilizará o meio mais eficaz para a feitura da notificação em causa.
 
 6 - O prazo para correcção formal do requerimento e da documentação de candidatura é de 10 dias, findos os quais a secção administrativa do serviço receptor devolverá ao requerente toda a documentação entregue.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29

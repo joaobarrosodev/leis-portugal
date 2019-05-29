@@ -19,3 +19,5 @@ e) A produção de estudos e pareceres, nomeadamente nos âmbitos social, econó
 f) A solicitação de esclarecimentos e provas.
 
 4 - O serviço instrutor promoverá o preenchimento de uma folha de cotas onde se registe, com indicação de datas e intervenientes, todos os actos e diligências solicitados e praticados ao longo da respectiva instrução.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29

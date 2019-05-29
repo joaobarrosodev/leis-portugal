@@ -15,3 +15,5 @@ b) Nos cinco dias seguintes ao da comunicação supramencionada, nos restantes c
 5 - A interrupção dos trabalhos suspende o prazo previsto na alínea c) do n.º 1 do artigo 17.º do diploma ora regulamentado.
 
 6 - Caso a interrupção dos trabalhos se prolongue por um período superior a 30 dias, o serviço instrutor procederá à reanálise do processo, podendo cancelar os apoios por incapacidade superveniente.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29

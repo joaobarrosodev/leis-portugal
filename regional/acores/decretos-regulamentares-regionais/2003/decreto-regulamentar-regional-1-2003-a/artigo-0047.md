@@ -21,3 +21,5 @@ b) Por força do sentido de decisão referido no número anterior, pode suceder 
 3 - Nos casos referidos na alínea b) do número anterior, os candidatos serão notificados dos motivos sumários que conduziram ao adiamento da decisão do processo e ser-lhes-á solicitada periodicamente informação sobre se pretendem manter a respectiva candidatura.
 
 4 - Aquando da resposta à solicitação referida no número anterior, o candidato poderá juntar novos elementos ou solicitar novas diligências.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29

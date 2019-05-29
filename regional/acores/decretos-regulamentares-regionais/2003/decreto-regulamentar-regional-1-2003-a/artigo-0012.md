@@ -6,4 +6,6 @@
 
 3 - Relativamente às candidaturas referidas no n.º 1, somente serão elegíveis aquelas cujos rendimentos dos agregados familiares dos respectivos proprietários se enquadrem nas classes I e II, constantes do anexo II do diploma ora regulamentado.
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 2/2008/A - Diário da República n.º 32/2008, Série I de 2008-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2008-248025), em vigor a partir de 2008-02-15

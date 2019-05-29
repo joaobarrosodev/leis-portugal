@@ -4,6 +4,8 @@
 
 ### Capítulo I — Âmbito
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -14,9 +16,15 @@
 
 ### Capítulo II — Condições de acesso
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 #### Secção I — Candidatos
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 ##### Subsecção I — Primeiras candidaturas
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
 
 [Artigo 5.º — Elegibilidade](artigo-0005.md)
 
@@ -32,6 +40,8 @@
 
 ##### Subsecção II — Recandidaturas
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 [Artigo 11.º — Elegibilidade](artigo-0011.md)
 
 [Artigo 12.º — Aquisição de habitações à administração local](artigo-0012.md)
@@ -44,17 +54,25 @@
 
 #### Secção II — Habitações
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 [Artigo 16.º — Elegibilidade das habitações](artigo-0016.md)
 
 [Artigo 17.º — Dependências não habitáveis](artigo-0017.md)
 
 ### Capítulo III — Apoios
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 #### Secção I — Regime geral
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
 
 [Artigo 18.º — Montante](artigo-0018.md)
 
 #### Secção II — Situações especiais
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
 
 [Artigo 19.º — Limites máximos de comparticipação](artigo-0019.md)
 
@@ -70,7 +88,11 @@
 
 ### Capítulo IV — Instrução
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 #### Secção I — Preliminares
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
 
 [Artigo 25.º — Início do procedimento](artigo-0025.md)
 
@@ -83,6 +105,8 @@
 [Artigo 29.º — Registo, numeração e classificação](artigo-0029.md)
 
 #### Secção II — Da instrução
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
 
 [Artigo 30.º — Conteúdo e finalidade](artigo-0030.md)
 
@@ -112,6 +136,8 @@
 
 ### Capítulo V — Decisão
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 [Artigo 43.º — Indeferimento](artigo-0043.md)
 
 [Artigo 44.º — Proposta de deferimento](artigo-0044.md)
@@ -130,7 +156,11 @@
 
 ### Capítulo VI — Concretização dos apoios
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 #### Secção I — Generalidades
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
 
 [Artigo 51.º — Regime](artigo-0051.md)
 
@@ -152,6 +182,8 @@
 
 ### Capítulo VII — Protocolos e projectos
 
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
+
 [Artigo 60.º — Admissibilidade](artigo-0060.md)
 
 [Artigo 61.º — Conteúdo](artigo-0061.md)
@@ -159,6 +191,8 @@
 [Artigo 62.º — Forma](artigo-0062.md)
 
 ### Capítulo VIII — Disposições finais
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
 
 [Artigo 63.º — Prazos](artigo-0063.md)
 

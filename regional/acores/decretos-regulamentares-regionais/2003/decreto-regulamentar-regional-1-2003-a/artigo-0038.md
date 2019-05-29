@@ -27,3 +27,5 @@ i) Referência à necessidade de elaboração de projecto, sempre que tal se afi
 j) Proposta de realização de diligências complementares, sempre que a situação no terreno exija uma perícia técnica de maior complexidade ou de natureza diferente, ou venha a revelar-se diversa da que resulta dos dados contidos no processo.
 
 4 - Sempre que as obras a efectuar não impliquem a realização de projecto, o relatório discriminará o modo de realização das mesmas e identificará as respectivas fases críticas.
+
+> Revogado pelo/a Artigo 30.º do/a [Decreto Legislativo Regional n.º 11/2019/A - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2019-122393535), em vigor a partir de 2019-05-29
