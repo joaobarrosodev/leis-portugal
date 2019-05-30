@@ -1,27 +1,33 @@
 ###### Artigo 5.º — Preço solidário
 
-O preço solidário do GPL é determinado em (euro)/kg, antes de impostos, dos gases liquefeitos de petróleo engarrafado para o mês «m», de acordo com a seguinte fórmula:
+1 - O preço solidário do GPL é determinado em (euro)/kg, no primeiro dia de cada mês, de acordo com a seguinte fórmula:
 
-P(índice m) = {C(índice m) + F(índice m-2)/e(índice m-1) + Spread}/1000
+(Cotação + Frete + Descarga e Armazenagem + Reservas Estratégicas + Enchimento) + spread + ISP) x (1 + IVA)
 
 Na qual:
 
-P(índice m) = Preço no mês «m»
+Cotação (GPL Butano) - cotação diária de GPL Butano, considerando o preço CIF ARA em USD/t, posteriormente convertido para (euro)/kg.
 
-m = mês atual
+Cotação (GPL Propano) - cotação diária de GPL Propano, considerando o preço CIF ARA em USD/t, posteriormente convertido para (euro)/kg.
 
-C(índice m):
+Frete - Custo adicional do transporte específico do produto petrolífero para Lisboa em USD/t, considerando navios de 1.800 toneladas, posteriormente convertido para (euro)/kg.
 
-C but, m = 20 % da cotação do butano FOB Mar do Norte Argus North Sea Index, publicado por Argus no «Argus International LPG») e 80 % da cotação do butano FOB Argélia (Algerian Postings-Butane FOB Algeria CP, publicado por Platt's em «LPGASWIRE»), correspondentes ao mês «m», em dólares por tonelada.
+Descarga e Armazenagem - Custos com operações logísticas de receção de petróleo bruto ou produtos derivados de petróleo ((euro)/t) e respetiva armazenagem ((euro)/t) durante 15 dias consecutivos, convertidos para (euro)/kg.
 
-C prop, m = 20 % da cotação do propano FOB Mar do Norte (Argus North Sea Index, publicado por Argus no «Argus International LPG») e 80 % da cotação do propano FOB Argélia (Algerian Postings-Propane FOB Bethouia CP, publicado por Platt's no «LPGASWIRE»), correspondentes ao mês «m», em dólares por tonelada.
+Reservas Estratégicas - Custos para a parte das reservas de segurança constituída e controlada diretamente pela entidade central de armazenagem, a ENSE, sendo apresentado em (euro)/kg.
 
-F(índice m-2) = 80 % do transporte médio da rota Algéria-Med e 20 % do transporte médio da rota North Sea-Med, correspondentes ao mês «m-2», ambos publicados por Poten and Partners no «LPG in World Markets», em dólares por tonelada.
+Enchimento - Custo com o enchimento de garrafas ((euro)/t), aplicado ao GPL Butano e GPL Propano, para garrafas de 13 kg e 11 kg, respetivamente. Estes custos podem variar consoante a estação de enchimento utilizada, sendo apresentados em (euro)/kg.
 
-e(índice m-1) = Média do cambio dólar/euro mensal publicado pelo Banco Central Europeu correspondente ao mês «m-1».
+ISP - Impostos sobre todos os produtos petrolíferos e energéticos, se forem consumidos ou vendidos para uso carburante ou combustível, apresentado em (euro)/kg.
+
+IVA - Imposto sobre valor acrescentado, apresentado em percentagem.
 
 Os valores de spread equivalem a:
 
-Butano: 670 (euro)/t
+Butano: 410 (euro)/t.
 
-Propano: 745 (euro)/t
+Propano: 495 (euro)/t.
+
+2 - O preço solidário do GPL é calculado pela Entidade Nacional para o Setor Energético, E. P. E. (ENSE, E. P. E.) e publicado na sua página eletrónica oficial.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 167/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/167-2019-122434538), em vigor a partir de 2019-05-30
