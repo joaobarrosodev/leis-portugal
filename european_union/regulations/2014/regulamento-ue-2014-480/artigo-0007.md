@@ -2,9 +2,9 @@
 
 Critérios para a seleção dos organismos de execução dos instrumentos financeiros
 
-[Artigo 38.º, n.º 4, terceiro parágrafo, do Regulamento (UE) n.º 1303/2013]
+[Artigo 38.º, n.º 4, terceiro parágrafo, e artigo 39.º-A, n.º 7, do Regulamento (UE) n.º 1303/2013]
 
-1. Ao selecionar um organismo para execução de um instrumento financeiro, em conformidade com o artigo 38.º, n.º 4, alínea a), e o artigo 38.º, n.º 4, alínea b), subalínea ii) e subalínea iii), do Regulamento (UE) n.º 1303/2013, a autoridade de gestão deve certificar-se de que este organismo preenche os seguintes requisitos mínimos:
+1. Ao selecionar um organismo para execução de um instrumento financeiro, em conformidade com o artigo 38.º, n.º 4, alínea a), com o artigo 38.º, n.º 4, alínea b), subalínea iii), com o artigo 38.º, n.º 4, alínea c), e com o artigo 39.º-A, n.º 5, do Regulamento (UE) n.º 1303/2013, a autoridade de gestão deve certificar-se de que este organismo preenche os seguintes requisitos mínimos:
 
 a) Direito a efetuar as tarefas de execução pertinentes ao abrigo do direito da União e nacional;
 
@@ -32,4 +32,6 @@ e) Capacidade de demonstrar um aumento do nível de atividade em comparação co
 
 f) Medidas propostas para evitar os conflitos de interesses, nos casos em que o organismo de execução dote o instrumento financeiro com recursos financeiros próprios ou assuma alguma outra forma de partilha de risco.
 
-3. Sempre que um organismo responsável pela implementação de um fundo de fundos, incluindo o BEI, confie as respetivas tarefas de execução a um intermediário financeiro, deve assegurar que este cumpre os requisitos e critérios referidos nos n.^os^ 1 e 2.
+3. Sempre que um organismo responsável pela implementação de um fundo de fundos, incluindo o BEI e uma instituição financeira internacionais de que um Estado-Membro seja acionista, confie as respetivas tarefas de execução a um intermediário financeiro, deve assegurar que este cumpre os requisitos e critérios referidos nos n.^os^ 1 e 2.
+
+4. Sem prejuízo do disposto no n.º 3, sempre que o organismo de execução de um instrumento financeiro nos termos do artigo 39.º-A, n.º 5, do Regulamento (UE) n.º 1303/2013 seja o BEI ou uma instituição financeira internacional de que um Estado-Membro seja acionista, não se aplicam os n.^os^ 1 e 2.

@@ -12,11 +12,17 @@ a) A operação foi selecionada em conformidade com os critérios de seleção d
 
 b) As despesas declaradas à Comissão correspondem aos registos contabilísticos e os documentos justificativos comprovam um registo de auditoria adequado, tal como previsto no artigo 25.º do presente regulamento;
 
-c) No que diz respeito às despesas declaradas à Comissão determinadas em conformidade com o artigo 67.º, n.º 1, alíneas b) e c), e o artigo 109.º do Regulamento (UE) n.º 1303/2013, e o artigo 14.º, n.º 1, do Regulamento (UE) n.º 1304/2013, as realizações e aos resultados subjacentes aos pagamentos efetuados ao beneficiário foram obtidos, os dados sobre os participantes ou outros registos relativos às realizações e aos resultados são coerentes com as informações apresentadas à Comissão, e a documentação comprovativa exigida demonstra um registo de auditoria adequado, tal como definido no artigo 25.º do presente regulamento.
+c) No que diz respeito às despesas declaradas à Comissão determinadas em conformidade com o artigo 67.º, n.º 1, alíneas b) e c), e o artigo 109.º do Regulamento (UE) n.º 1303/2013, e o artigo 14.º, n.º 1, do Regulamento (UE) n.º 1304/2013, as realizações e aos resultados subjacentes aos pagamentos efetuados ao beneficiário foram obtidos, os dados sobre os participantes ou outros registos relativos às realizações e aos resultados são coerentes com as informações apresentadas à Comissão, e a documentação comprovativa exigida demonstra um registo de auditoria adequado, tal como definido no artigo 25.º do presente regulamento;
+
+d) Que os dados relativos aos indicadores e aos objetivos intermédios são fiáveis.
+
+Apenas os seguintes aspetos constantes da alínea a) são aplicáveis às operações sujeitas ao financiamento não associado aos custos referidos no artigo 67.º, n.º 1, primeiro parágrafo, alínea e), do Regulamento (UE) n.º 1303/2013: que a operação foi executada em conformidade com a decisão de aprovação e preenchia todas as condições aplicáveis no momento da auditoria no que respeita à sua funcionalidade, utilização e objetivos a atingir.
 
 As auditorias devem igualmente verificar que a contribuição pública foi paga ao beneficiário, em conformidade com o artigo 132.º, n.º 1, do Regulamento (UE) n.º 1303/2013.
 
 3. As auditorias de operações incluirão, se for caso disso, verificação no local da execução física da operação.
+
+Para operações sujeitas à forma de apoio referida no artigo 67.º, n.º 1, primeiro parágrafo, alínea e), do Regulamento (UE) n.º 1303/2013, as auditorias às operações devem verificar se foram cumpridas as condições de reembolso das despesas ao beneficiário.
 
 4. As auditorias de operações devem verificar que as despesas correspondentes registadas pela autoridade de certificação no seu sistema de contabilidade são exatas e completas e proceder à reconciliação do registo de auditoria em todos os níveis.
 

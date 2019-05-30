@@ -4,9 +4,9 @@
 
 | Domínios de dados | Indicação dos fundos para os quais não é necessário apresentar dados |
 | --- | --- |
-| Dados sobre o beneficiário [(^1^)](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0020) [(^2^)](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0021) |  |
+| Dados sobre o beneficiário [(^1^)](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0018) [(^2^)](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0019) |  |
 | 1. Nome ou identificador único de cada beneficiário |  |
-| 2. Informação indicando se o beneficiário é um organismo de direito público ou privado |  |
+| 2. [**►M2**](http://publications.europa.eu/resource/celex/32019R0886) Informação indicando se o beneficiário é um organismo de direito público ou um organismo de direito privado ou uma pessoa singular**◄** |  |
 | 3. Informação indicando se o IVA aplicável à despesa incorrida pelo beneficiário é ou não recuperável ao abrigo da legislação nacional sobre o IVA |  |
 | 4. Contactos do beneficiário |  |
 | Dados sobre a operação |  |
@@ -42,7 +42,7 @@
 | 32. Unidade de medida de cada indicador de realizações |  |
 | 33. Valor-alvo do indicador de realizações, se for caso disso, por sexo |  |
 | 34. Nível alcançado por cada indicador de realizações por ano civil e, se for caso disso, por sexo |  |
-| 35. Nome e identificador único de cada um dos indicadores comuns de resultados e indicadores específicos dos programas, [(^3^)](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0022) que sejam relevantes para a operação ou, quando exigido pelas regras específicas dos Fundos, nome e identificador único de cada indicador comum de resultados e, se for caso disso, por sexo |  |
+| 35. Nome e identificador único de cada um dos indicadores comuns de resultados e indicadores específicos dos programas, [(^3^)](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0020) que sejam relevantes para a operação ou, quando exigido pelas regras específicas dos Fundos, nome e identificador único de cada indicador comum de resultados e, se for caso disso, por sexo |  |
 | 36. Unidade de medida de cada indicador de resultados |  |
 | 37. Valor de referência de cada indicador de resultados fornecido | Não aplicável ao FSE |
 | 38. Valor-alvo do indicador de resultados fornecido e, se for caso disso, por sexo | Não aplicável ao FEDER e ao Fundo de Coesão |
@@ -55,7 +55,7 @@
 | Dados sobre os pedidos de pagamento do beneficiário (na moeda aplicável à operação) |  |
 | 44. Data de receção de cada pedido de pagamento do beneficiário |  |
 | 45. Data de cada pagamento ao beneficiário com base no pedido de pagamento |  |
-| 46. Montante da despesa elegível no pedido de pagamento que constitui a base de cada pagamento ao beneficiário |  |
+| 46. [**►M2**](http://publications.europa.eu/resource/celex/32019R0886) Montante das despesas elegíveis no pedido de pagamento que constitui a base de cada pagamento ao beneficiário, acompanhado, para operações sujeitas à forma de apoio referida no artigo 67.º, n.º 1, primeiro parágrafo, alínea e), do Regulamento (UE) n.º 1303/2013, de uma referência à condição de financiamento correspondente preenchida**◄** |  |
 | 47. Montante da despesa pública, como definida no artigo 2.º, n.º 15, do Regulamento (UE) n.º 1303/2013, correspondente à despesa elegível que constitui a base de cada pagamento |  |
 | 48. Montante de cada pagamento ao beneficiário com base no pedido de pagamento |  |
 | 49. Receita líquida gerada pela operação durante a sua execução que não foi tida em conta no documento sobre as condições de apoio e que foi deduzida da despesa elegível |  |
@@ -65,7 +65,7 @@
 | Dados sobre a despesa declarada no pedido de pagamento do beneficiário com base nos custos reais (na moeda aplicável à operação) |  |
 | 53. Despesa elegível declarada à Comissão, estabelecida com base nos custos efetivamente incorridos e pagos, juntamente com as contribuições em espécie e as amortizações, se for caso disso |  |
 | 54. Despesa pública, como definida no artigo 2.º, n.º 15, do Regulamento (UE) n.º 1303/2013, correspondente à despesa elegível declarada à Comissão, estabelecida com base nos custos efetivamente reembolsados e pagos, juntamente com as contribuições em espécie e as amortizações, se for caso disso |  |
-| 55. Tipo de contrato (empreitada de obras públicas/prestação de serviços/fornecimento de bens), se a adjudicação do contrato está sujeita às disposições da Diretiva 2004/17/CE [(^4^)](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0023) ou da Diretiva 2004/18/CE [(^5^)](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0024) ou da Diretiva 2014/23/UE do Parlamento Europeu e do Conselho [(^6^)](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0025) |  |
+| 55. Tipo de contrato (empreitada de obras públicas/prestação de serviços/fornecimento de bens), se a adjudicação do contrato está sujeita às disposições da Diretiva 2004/17/CE [(^4^)](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0021) ou da Diretiva 2004/18/CE [(^5^)](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0022) ou da Diretiva 2014/23/UE do Parlamento Europeu e do Conselho [(^6^)](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0023) |  |
 | 56. Montante do contrato, se a adjudicação do contrato está sujeita às disposições da Diretiva 2004/17/CE ou da Diretiva 2004/18/CE ou da Diretiva 2014/23/UE |  |
 | 57. Despesa elegível incorrida e paga com base num contrato, se o contrato está sujeito às disposições da Diretiva 2004/17/CE ou da Diretiva 2004/18/CE ou da Diretiva 2014/23/UE |  |
 | 58. Procedimento de adjudicação utilizado, se a adjudicação do contrato está sujeita às disposições da Diretiva 2004/17/CE ou da Diretiva 2004/18/CE ou da Diretiva 2014/23/UE |  |
@@ -95,15 +95,15 @@
 | 78. Total da despesa elegível correspondente ao apoio público incobrável |  |
 | Dados sobre os pedidos de pagamento apresentados à Comissão (em EUR) |  |
 | 79. Data de entrega de cada pedido de pagamento, incluindo a despesa elegível da operação |  |
-| 80. Montante total da despesa elegível incorrida pelo beneficiário e paga ao implementar a operação, incluído em cada pedido de pagamento |  |
+| 80. [**►M2**](http://publications.europa.eu/resource/celex/32019R0886) Montante total da despesa elegível incorrida pelo beneficiário e paga ao implementar a operação, incluído em cada pedido de pagamento, acompanhado, para operações sujeitas à forma de apoio referida no artigo 67.º, n.º 1, primeiro parágrafo, alínea e), do Regulamento (UE) n.º 1303/2013, de uma referência à condição de financiamento correspondente preenchida**◄** |  |
 | 81. Montante total da despesa pública, como definida no artigo 2.º, n.º 15, do Regulamento (UE) n.º 1303/2013, da operação, incluído em cada pedido de pagamento |  |
 | 82. Se a operação for um instrumento financeiro, montante total das contribuições do programa pagas aos instrumentos financeiros, incluído em cada pedido de pagamento |  |
 | 83. Se a operação for um instrumento financeiro, montante total da despesa pública, como definida no artigo 2.º, n.º 15, do Regulamento (UE) n.º 1303/2013, correspondente ao montante total das contribuições do programa alocadas aos instrumentos financeiros, incluído em cada pedido de pagamento |  |
 | 84. Se a operação for um instrumento financeiro, montante total das contribuições do programa efetivamente pagas como despesa elegível na aceção do artigo 42.º, n.º 1, alíneas a), b) e d), do Regulamento (UE) n.º 1303/2013, incluído em cada pedido de pagamento |  |
 | 85. Se a operação for um instrumento financeiro, montante total da despesa pública correspondente ao montante total das contribuições do programa efetivamente pagas como despesa elegível, na aceção do artigo 42.º, n.º 1, alíneas a), b) e d), do Regulamento (UE) n.º 1303/2013, incluído em cada pedido de pagamento |  |
 | 86. No caso de auxílios estatais em que seja aplicável o artigo 131.º, n.º 5, do Regulamento (UE) n.º 1303/2013, montante pago ao beneficiário no âmbito da operação a título de adiantamento, incluído em cada pedido de pagamento |  |
-| 87. No caso de auxílios estatais em que seja aplicável o artigo 131.º, n.º 5, do Regulamento (UE) n.º 1303/2013, montante do adiantamento incluído num pedido de pagamento que tenha sido coberto por despesa paga pelo beneficiário no prazo de três anos a contar do pagamento do adiantamento |  |
-| 88. No caso de auxílios estatais em que seja aplicável o artigo 131.º, n.º 5, do Regulamento (UE) n.º 1303/2013, montante pago ao beneficiário no âmbito da operação a título de adiantamento, incluído num pedido de pagamento que não tenha sido coberto por despesa paga pelo beneficiário e relativamente ao qual tenha expirado o prazo de três anos |  |
+| 87. [**►M2**](http://publications.europa.eu/resource/celex/32019R0886) No caso de auxílios estatais em que seja aplicável o artigo 131.º, n.º 5, do Regulamento (UE) n.º 1303/2013, o montante do adiantamento incluído num pedido de pagamento que, no prazo de três anos a contar do pagamento do adiantamento, tenha sido coberto pelas despesas pagas pelo beneficiário ou, no caso de os Estados-Membros terem decidido que o beneficiário é o organismo que concede o auxílio, nos termos do artigo 2.º, n.º 10, alínea a), pelo organismo que recebe o auxílio**◄** |  |
+| 88. [**►M2**](http://publications.europa.eu/resource/celex/32019R0886) No caso de auxílios estatais em que seja aplicável o artigo 131.º, n.º 5, do Regulamento (UE) n.º 1303/2013, o montante pago ao beneficiário no âmbito da operação ou, caso os Estados-Membros tenham decidido que o beneficiário é o organismo que concede o auxílio, nos termos do artigo 2.º, n.º 10, alínea a), ao organismo que recebe o auxílio, como um adiantamento incluído num pedido de pagamento que não tenha sido coberto pelas despesas pagas pelo beneficiário e em relação às quais o período de três anos não tenha ainda decorrido**◄** |  |
 | 89. Montante da despesa elegível incluído em cada pedido de pagamento com base no artigo 14.º, n.º 1, do Regulamento (UE) n.º 1304/2013 | Não aplicável ao FEDER, ao Fundo de Coesão e ao FEAMP |
 | 90. Montante da despesa pública, como definida no artigo 2.º, n.º 15, do Regulamento (UE) n.º 1303/2013, incluído em cada pedido de pagamento com base no artigo 14.º, n.º 1, do Regulamento (UE) n.º 1304/2013 | Não aplicável ao FEDER, ao Fundo de Coesão e ao FEAMP |
 | Dados sobre as contas apresentadas à Comissão nos termos do artigo 138.º do Regulamento (UE) n.º 1303/2013 (em EUR) |  |

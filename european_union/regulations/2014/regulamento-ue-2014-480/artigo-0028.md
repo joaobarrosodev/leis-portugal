@@ -22,13 +22,11 @@ ii) O uso da teoria das probabilidades para avaliar os resultados da amostra, in
 
 7. Se a despesa total relativa a uma unidade de amostragem para o exercício contabilístico for um montante negativo será excluída da população supramencionada no n.º 3 e auditada em separado. A autoridade de auditoria pode também retirar uma amostra desta população separada.
 
-8. Quando se aplicam as condições de controlo proporcional previstas no artigo 148.º, n.º 1, do Regulamento (UE) n.º 1303/2013, a autoridade de auditoria pode excluir os elementos referidos no mesmo artigo da população a amostrar. Se a operação em causa já tiver sido selecionada na amostra, a autoridade de auditoria deve substituí-la utilizando uma seleção aleatória adequada.
+8. Quando se aplicam as condições de controlo proporcional previstas no artigo 148.º, n.º 1, do Regulamento (UE) n.º 1303/2013, a autoridade de auditoria pode excluir os elementos referidos no mesmo artigo da população a amostrar ou mantê-los na população a amostrar e substituí-los se selecionados. A decisão de recorrer à exclusão ou à substituição de unidades de amostragem deve ser tomada pela autoridade de auditoria com base na sua apreciação profissional.
 
 9. Todas as despesas declaradas à Comissão da amostra são objeto de auditoria.
 
-Quando as unidades de amostragem selecionadas incluem um grande número de faturas ou pedidos de pagamento subjacentes, a autoridade de auditoria pode auditá-los por subamostragem, utilizando para a seleção das faturas ou dos pedidos de pagamento subjacentes os mesmos parâmetros de amostragem que foram utilizados para selecionar as unidades de amostragem da amostra principal.
-
-Nesse caso, as amostras de dimensão adequada serão calculadas no interior de cada unidade a auditar mas, em todos os casos, não serão inferiores a 30 faturas ou pedidos de pagamento subjacentes para cada unidade de amostragem.
+Contudo, em função das características da unidade de amostragem, a autoridade de auditoria pode decidir aplicar a subamostragem. A metodologia de seleção das unidades de subamostragem deve seguir os princípios que permitem a projeção ao nível da unidade de amostragem.
 
 10. A autoridade de auditoria pode estratificar uma população dividindo-a em subpopulações, correspondendo cada uma a um grupo de unidades de amostragem com características similares, nomeadamente em termos de risco ou margem de erro prevista ou cuja população inclui operações de contribuições financeiras de um programa operacional destinadas a instrumentos financeiros ou outros elementos de elevado valor.
 

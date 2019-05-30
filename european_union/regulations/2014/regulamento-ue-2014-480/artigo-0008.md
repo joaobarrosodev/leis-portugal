@@ -2,7 +2,7 @@
 
 Regras específicas sobre garantias prestadas por instrumentos financeiros
 
-[Artigo 38.º, n.º 4, terceiro parágrafo, do Regulamento (UE) n.º 1303/2013]
+[Artigo 38.º, n.º 4, terceiro parágrafo, e artigo 39.º-A, n.º 7, do Regulamento (UE) n.º 1303/2013]
 
 Sempre que os instrumentos financeiros concedam garantias, devem ser cumpridos os seguintes requisitos:
 

@@ -1,16 +1,16 @@
 ###### Artigo 9.º
 
-Gestão e controlo de instrumentos financeiros criados a nível nacional, regional, transnacional ou transfronteiriço
+Gestão e controlo dos instrumentos financeiros referidos no artigo 38.º, n.º 1, alíneas b) e c), do Regulamento (UE) n.º 1303/2013
 
 [Artigo 40.º, n.º 4, do Regulamento (UE) n.º 1303/2013]
 
-1. Para as operações que envolvam o apoio dos programas a instrumentos financeiros criados a nível nacional, regional, transnacional ou transfronteiriço, como referido no artigo 38.º, n.º 1, alínea b), do Regulamento (UE) n.º 1303/2013, a autoridade de gestão deve assegurar que:
+1. Para as operações que envolvam o apoio dos programas a instrumentos financeiros referidos no artigo 38.º, n.º 1, alíneas b) e c), do Regulamento (UE) n.º 1303/2013, a autoridade de gestão deve assegurar que:
 
 a) A operação está em conformidade com a legislação aplicável, o programa em causa e o respetivo acordo de financiamento, tanto durante o processo de seleção e de avaliação da operação como durante a criação e execução do instrumento financeiro;
 
 b) Os acordos de financiamento contêm disposições sobre os requisitos e o registo de auditoria, em conformidade com o ponto 1, alínea e), do anexo IV do Regulamento (UE) n.º 1303/2013;
 
-c) As verificações de gestão são realizadas ao longo de todo o período de programação e durante a criação e execução dos instrumentos financeiros, em conformidade com o artigo 125.º, n.º 4, do Regulamento (UE) n.º 1303/2013, para o FEDER, o FSE, o Fundo de Coesão e o FEAMP, e em conformidade com o artigo 58.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 1305/2013, para o FEADER;
+c) As verificações de gestão são realizadas ao longo de todo o período de programação e durante a criação e execução dos instrumentos financeiros, em conformidade com o artigo 125.º, n.º 4, do Regulamento (UE) n.º 1303/2013, para o FEDER, o FSE, o Fundo de Coesão e o FEAMP, e em conformidade com o artigo 58.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 1306/2013, para o FEADER;
 
 d) Os documentos justificativos da elegibilidade das despesas declaradas devem ser:
 
@@ -22,11 +22,11 @@ e) Os documentos comprovativos que permitem verificar o cumprimento do direito d
 
 i) documentos sobre a criação do instrumento financeiro,
 
-ii) documentos identificando os montantes da contribuição de cada programa e eixo prioritário para o instrumento financeiro, das despesas elegíveis ao abrigo dos programas e dos juros e outras receitas geradas pelo apoio dos FEEI, e da reutilização dos recursos atribuíveis aos FEEI em conformidade com os artigos 43.º e 44.º do Regulamento (UE) n.º 1303/2013,
+ii) documentos identificando os montantes da contribuição de cada programa e eixo prioritário para o instrumento financeiro, das despesas elegíveis ao abrigo dos programas e dos juros e outras receitas geradas pelo apoio dos FEEI, e da reutilização dos recursos atribuíveis aos FEEI em conformidade com os artigos 43.º, 43.º-A e 44.º do Regulamento (UE) n.º 1303/2013,
 
 iii) documentos sobre o funcionamento do instrumento financeiro, incluindo os relativos a monitorização, comunicação de informações e verificações,
 
-iv) documentos que demonstrem o cumprimento dos artigos 43.º, 44.º e 45.º do Regulamento (UE) n.º 1303/2013,
+iv) documentos que demonstrem o cumprimento dos artigos 43.º, 43.º-A, 44.º e 45.º do Regulamento (UE) n.º 1303/2013,
 
 v) documentos relativos à retirada de contribuições do programa e à liquidação do instrumento financeiro,
 
@@ -48,14 +48,4 @@ xiii) registos separados ou de códigos contabilísticos da contribuição do pr
 
 2. Para as operações que envolvam o apoio dos programas para instrumentos financeiros no âmbito do FEDER, do FSE, do Fundo de Coesão e do FEAMP, as autoridades de auditoria devem garantir que os instrumentos financeiros são objeto de auditoria ao longo de todo o período de programação até ao encerramento, tanto no âmbito das auditorias aos sistemas como às operações, em conformidade com o artigo 127.º, n.º 1, do Regulamento (EU) n.º 1303/2013.
 
-No caso de operações que envolvam o apoio dos programas para instrumentos financeiros ao abrigo do FEADER, os organismos de auditoria devem garantir que os instrumentos financeiros são auditados durante todo o período de programação até ao encerramento no âmbito das auditorias aos sistemas e às operações, em conformidade com o artigo 59.º do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0005)).
-
-3. Sempre que as ações de execução dos instrumentos financeiros forem atribuídas ao BEI, em conformidade com o artigo 38.º, n.º 4, alínea b), subalínea i), do Regulamento (UE) n.º 1303/2013:
-
-a) A autoridade de gestão deve mandatar uma empresa que agirá no âmbito de um quadro comum estabelecido pela Comissão para verificação das operações no local, na aceção do artigo 125.º, n.º 5, alínea b), do Regulamento (UE) n.º 1303/2013;
-
-b) A autoridade de auditoria deve mandatar uma empresa que procederá no âmbito de um quadro comum estabelecido pela Comissão para realizar as auditorias da operação.
-
-A autoridade de auditoria deve basear o seu parecer de auditoria nas informações fornecidas pela empresa mandatada.
-
-4. Na ausência do quadro comum estabelecido pela Comissão referido no n.º 3, a autoridade de gestão apresentará uma proposta de metodologia para a realização de verificações no local e a autoridade de auditoria apresentará uma proposta de metodologia de auditorias para aprovação pela Comissão.
+No caso de operações que envolvam o apoio dos programas para instrumentos financeiros ao abrigo do FEADER, os organismos de auditoria devem garantir que os instrumentos financeiros são auditados durante todo o período de programação até ao encerramento no âmbito das auditorias aos sistemas e às operações, em conformidade com o artigo 9.º, n.º 1, do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0003)).

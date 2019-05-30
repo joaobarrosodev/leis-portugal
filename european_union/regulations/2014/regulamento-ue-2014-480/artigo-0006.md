@@ -2,7 +2,7 @@
 
 Regras específicas sobre o papel, as responsabilidades e a responsabilização dos organismos de execução dos instrumentos financeiros
 
-[Artigo 38.º, n.º 4, terceiro parágrafo, do Regulamento (UE) n.º 1303/2013]
+[Artigo 38.º, n.º 4, terceiro parágrafo, e artigo 39.º-A, n.º 7, do Regulamento (UE) n.º 1303/2013]
 
 1. Os organismos de execução dos instrumentos financeiros devem desempenhar as suas tarefas em conformidade com a legislação aplicável e agir com o grau de profissionalismo, eficiência, transparência e diligência esperada de um organismo profissional com experiência neste domínio. Devem garantir que:
 
@@ -12,13 +12,13 @@ b) os beneficiários finais devem ser informados de que o financiamento é conce
 
 i) no artigo 115.º do Regulamento (UE) n.º 1303/2013, para o FEDER, o FSE e o Fundo de Coesão,
 
-ii) no artigo 66.º, n.º 1, alínea c), subalínea i), do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0003)) para o FEADER,
+ii) no artigo 66.º, n.º 1, alínea c), subalínea i), do Regulamento (UE) n.º 1305/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)) para o FEADER,
 
-iii) no artigo 97.º, n.º 1, alínea b), do Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/90a9b600-9b2c-4f1e-8ec9-36d472c17cf9.0015.02/DOC_1#E0004)) para o FEAMP.
+iii) no artigo 97.º, n.º 1, alínea b), do Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/366e13ef-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0002)) para o FEAMP.
 
 c) Os instrumentos financeiros oferecem apoio de modo proporcional e e com um efeito mínimo de distorção da concorrência;
 
-d) A remuneração preferencial de investidores privados ou públicos que operam de acordo com o princípio da economia de mercado, tal como referido no artigo 37.º, n.º 2, alínea c), e no artigo 44.º, n.º 1, alínea b), do Regulamento (UE) n.º 1303/2013, é proporcional aos riscos assumidos por estes investidores e limitada ao mínimo necessário para atrair tais investidores, e deve ser assegurada através de termos e condições e garantias processuais.
+d) O tratamento diferenciado de investidores que operam de acordo com o princípio da economia de mercado e do BEI, no caso de garantia da UE ao abrigo do Regulamento (UE) 2015/2017, tal como referido no artigo 37.º, n.º 2, alínea c), e no artigo 43.º-A do Regulamento (UE) n.º 1303/2013, é proporcional aos riscos assumidos por estes investidores e limitado ao mínimo necessário para atrair tais investidores, e deve ser assegurado através de termos e condições e garantias processuais.
 
 2. Uma vez que a responsabilidade financeira da autoridade de gestão perante os organismos de execução dos instrumentos financeiros ou os beneficiários finais destes últimos bem como a sua responsabilidade no que se refere a qualquer outro crédito ou obrigação do instrumento financeiro não podem ser superiores ao montante autorizado pela autoridade de gestão para o instrumento financeiro, ao abrigo dos acordos de financiamento relevantes, os organismos de execução dos instrumentos financeiros devem assegurar-se de que não apresentarão pedidos à autoridade de gestão superiores ao montante autorizado para o instrumento financeiro.
 

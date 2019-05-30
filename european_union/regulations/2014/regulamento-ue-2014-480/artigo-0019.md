@@ -19,5 +19,3 @@ a) Condições macroeconómicas específicas ao Estado-Membro e tendências e co
 b) Natureza do investidor ou da estrutura de execução, tais como as parcerias público-privadas; ou
 
 c) A natureza do setor em causa.
-
-6. A fim de estabelecer taxas de desconto financeiro específicas, os Estados-Membros devem fazer uma estimativa da rentabilidade média de longo prazo de um cabaz de investimentos sem risco alternativo, nacional ou internacional, que considerem mais pertinente. As informações sobre as diferentes taxas de desconto financeiro devem ser disponibilizadas aos beneficiários.
