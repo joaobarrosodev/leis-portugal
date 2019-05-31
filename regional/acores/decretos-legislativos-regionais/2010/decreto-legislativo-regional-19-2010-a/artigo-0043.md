@@ -4,9 +4,9 @@
 
 a) Representar o Conselho;
 
-b) Dar posse aos vogais;
+b) Dar posse aos membros;
 
-c) Estabelecer a ordem de trabalhos, convocar e presidir às reuniões do CRADS;
+c) Estabelecer a agenda, convocar e presidir às reuniões do CRADS;
 
 d) Apresentar a proposta de plano anual de actividades, acompanhado da correspondente estimativa orçamental;
 
@@ -16,11 +16,11 @@ f) Orientar as acções do Conselho e solicitar ao plenário parecer sobre maté
 
 g) Remeter ao Conselho, por sua iniciativa ou a solicitação do departamento governamental competente, os planos e projectos relacionados com matérias ambientais;
 
-h) Constituir grupos de trabalho, determinar o respectivo mandato e prazos para a elaboração das informações ou pareceres e definir os procedimentos logísticos e os encargos financeiros que lhe estiverem associados;
+h) Constituir grupos de trabalho e determinar o respetivo mandato e prazos para a elaboração da tarefa, designando os respetivos relatores coordenadores, de entre os membros do CRADS;
 
-i) Designar os relatores-coordenadores, nomeados de entre os membros do Conselho, para apresentar em plenário o resultado dos grupos de trabalho;
+i) (Revogada.)
 
-j) Submeter à aprovação do plenário as conclusões dos trabalhos produzidos no âmbito dos grupos de trabalho referidos na alínea anterior;
+j) (Revogada.)
 
 k) Convidar a participar nas reuniões do Conselho ou dos grupos de trabalho, sem direito a voto, quaisquer entidades públicas ou privadas ou outras personalidades cuja presença seja considerada útil;
 
@@ -32,4 +32,6 @@ n) Nomear, mediante despacho, o secretário-geral do CRADS;
 
 o) Exercer quaisquer outros poderes que lhe sejam atribuídos por lei.
 
-2 - Nas suas ausências e impedimentos, o presidente é substituído por um membro do seu gabinete ou por um director regional.
+2 - Nas suas ausências e impedimentos, o presidente é substituído pelo dirigente máximo do serviço da administração regional autónoma competente em matéria de ambiente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 12/2019/A - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2019-122446608), em vigor a partir de 2019-05-31

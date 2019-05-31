@@ -98,25 +98,27 @@
 
 [Artigo 40.º — Alterações climáticas](artigo-0040.md)
 
+[Artigo 40.º-A — Energia](artigo-0040-a.md)
+
 [Artigo 41.º — Composição do CRADS](artigo-0041.md)
 
 [Artigo 42.º — Mandato](artigo-0042.md)
 
 [Artigo 43.º — Presidente](artigo-0043.md)
 
-[Artigo 44.º — Competências dos vogais](artigo-0044.md)
+[Artigo 44.º — Membros e convidados](artigo-0044.md)
 
-[Artigo 45.º — Direitos dos vogais](artigo-0045.md)
+[Artigo 45.º — Participação dos cidadãos](artigo-0045.md)
 
 [Artigo 46.º — Secretário-geral](artigo-0046.md)
 
 [Artigo 47.º — Funcionamento](artigo-0047.md)
 
-[Artigo 48.º — Forma de deliberação](artigo-0048.md)
+[Artigo 48.º — Quórum e deliberações](artigo-0048.md)
 
 [Artigo 49.º — Actas](artigo-0049.md)
 
-[Artigo 50.º — Grupos de trabalho e comissões](artigo-0050.md)
+[Artigo 50.º — Grupos de trabalho](artigo-0050.md)
 
 [Artigo 51.º — Apoio logístico e administrativo](artigo-0051.md)
 
@@ -131,3 +133,5 @@
 [Artigo 55.º — Norma revogatória](artigo-0055.md)
 
 [Artigo 56.º — Entrada em vigor](artigo-0056.md)
+
+[Assinatura](assinatura.md)
