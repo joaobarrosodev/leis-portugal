@@ -1,35 +1,35 @@
 ###### Artigo 9.º — Conteúdo funcional da categoria de enfermeiro
 
-1 - O conteúdo funcional da categoria de enfermeiro é inerente às respectivas qualificações e competências em enfermagem, compreendendo plena autonomia técnico-científica, nomeadamente, quanto a:
+1 - O conteúdo funcional da categoria de enfermeiro, desenvolvido com plena autonomia técnico-científica, é inerente às respetivas qualificações e competências em enfermagem e tem como foco o indivíduo, a família e a comunidade, ao longo de todo o seu ciclo de vida.
 
-a) Identificar, planear e avaliar os cuidados de enfermagem e efectuar os respectivos registos, bem como participar nas actividades de planeamento e programação do trabalho de equipa a executar na respectiva organização interna;
+2 - Ao enfermeiro incumbe, designadamente:
 
-b) Realizar intervenções de enfermagem requeridas pelo indivíduo, família e comunidade, no âmbito da promoção de saúde, da prevenção da doença, do tratamento, da reabilitação e da adaptação funcional;
+a) Identificar necessidades de cuidados de enfermagem no âmbito da promoção de saúde, da prevenção da doença, do tratamento, da reabilitação e readaptação funcional e da paliação;
 
-c) Prestar cuidados de enfermagem aos doentes, utentes ou grupos populacionais sob a sua responsabilidade;
+b) Planear os cuidados de enfermagem, tendo em conta as necessidades de cuidados identificadas, estabelecendo prioridades de acordo com os recursos disponíveis;
 
-d) Participar e promover acções que visem articular as diferentes redes e níveis de cuidados de saúde;
+c) Prestar cuidados de enfermagem ao longo do ciclo de vida e nos três níveis de prevenção, documentando apropriadamente todas as intervenções e informações relevantes para a garantia da continuidade e qualidade dos cuidados e para a avaliação da sua eficiência;
 
-e) Assessorar as instituições, serviços e unidades, nos termos da respectiva organização interna;
+d) Avaliar os cuidados de enfermagem, ajustando-os sempre que necessário;
 
-f) Desenvolver métodos de trabalho com vista à melhor utilização dos meios, promovendo a circulação de informação, bem como a qualidade e a eficiência;
+e) Registar e produzir informação relativa ao exercício profissional, incluindo a relevante para os sistemas de informação;
 
-g) Recolher, registar e efectuar tratamento e análise de informação relativa ao exercício das suas funções, incluindo aquela que seja relevante para os sistemas de informação institucionais na área da saúde;
+f) Avaliar as suas intervenções, contribuindo para o desenvolvimento de uma prática baseada na evidência, tendo em vista a eficiência e qualidade dos cuidados de enfermagem, a autonomia e a valorização profissional;
 
-h) Promover programas e projectos de investigação, nacionais ou internacionais, bem como participar em equipas e ou orientá-las;
+g) Participar nos processos de decisão próprios da sua atividade integrando as equipas multidisciplinares;
 
-i) Colaborar no processo de desenvolvimento de competências de estudantes de enfermagem, bem como de enfermeiros em contexto académico ou profissional;
+h) Promover e participar em ações que visem articular as diferentes redes e níveis de cuidados de saúde;
 
-j) Integrar júris de concursos ou outras actividades de avaliação, dentro da sua área de competência;
+i) Participar em processos formativos, contribuindo para a sua valorização profissional e para a valorização profissional dos seus pares;
 
-l) Planear, coordenar e desenvolver intervenções no seu domínio de especialização;
+j) Colaborar no processo de formação de estudantes de enfermagem;
 
-m) Identificar necessidades logísticas e promover a melhor utilização dos recursos adequando-os aos cuidados de enfermagem a prestar;
+k) Coordenar e supervisionar enfermeiros em contexto de integração profissional;
 
-n) Desenvolver e colaborar na formação realizada na respectiva organização interna;
+l) Supervisionar, quando adequado, a formação de outros perfis profissionais;
 
-o) Orientar os enfermeiros, nomeadamente nas equipas multiprofissionais, no que concerne à definição e utilização de indicadores;
+m) Participar e colaborar em projetos de investigação;
 
-p) Orientar as actividades de formação de estudantes de enfermagem, bem como de enfermeiros em contexto académico ou profissional.
+n) Integrar júris de procedimentos concursais para recrutamento.
 
-2 - O desenvolvimento do conteúdo funcional previsto nas alíneas j) a p) do número anterior cabe, apenas, aos enfermeiros detentores do título de enfermeiro especialista.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 71/2019 - Diário da República n.º 101/2019, Série I de 2019-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2019-122403266), em vigor a partir de 2019-06-01

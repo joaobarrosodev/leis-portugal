@@ -37,3 +37,5 @@ q) Participar nos processos de contratualização inerentes aos serviços e, ou,
 r) Elaborar o plano de acção e relatório anual referentes à actividade de enfermagem do departamento ou conjunto de serviços ou unidades e participar na elaboração de planos de acção e respectivos relatórios globais do departamento ou conjunto de serviços ou unidades.
 
 2 - O desenvolvimento do conteúdo funcional previsto nas alíneas e) a r) do número anterior cabe, apenas, aos titulares dos órgãos de estrutura intermédia das organizações do Serviço Nacional de Saúde.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 71/2019 - Diário da República n.º 101/2019, Série I de 2019-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2019-122403266), em vigor a partir de 2019-06-01
