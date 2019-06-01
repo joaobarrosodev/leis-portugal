@@ -6,8 +6,10 @@ a) Serviços de cozinha, mesa e limpeza: elaboração de ementas e confeção de
 
 b) Serviços de jardinagem: execução de serviços de jardinagem, cultivo e conservação de flores, árvores, arbustos, relvados ou outras plantas, em parques ou jardins afetos às missões ou postos consulares e suas residências oficiais;
 
-c) Serviço de motorista: condução de veículos ligeiros ao serviço da missão diplomática ou posto consular, de acordo com as instruções recebidas do chefe de missão ou do posto consular, tendo em atenção a segurança dos utilizadores e das mercadorias, tratamento, limpeza, manutenção e revisão periódica das viaturas, participação superior de quaisquer avarias, acidentes ou qualquer situação do quotidiano que possa vir a colocar em risco a segurança ou o bom estado dos veículos afetos ao SPE, transporte e entrega de notas verbais, de correspondência, também de cariz confidencial, de encomendas oficiais, cargas e descargas de bagagens ou outros bens cujo transporte lhe seja determinado e apoio externo ao secretariado de chancelaria ou ao pessoal de residência, designadamente correio e compras de economato, e execução de outras funções diversificadas de apoio administrativo indispensáveis ao funcionamento da missão diplomática ou do posto consular;
+c) Revogada;
 
 d) Serviço de guarda: vigilância diurna ou noturna das instalações da missão diplomática ou posto consular e sua residência oficial, zelando pela segurança de pessoas e bens, controlo de acesso às instalações da missão diplomática ou posto consular e respetiva residência oficial, quando exista.
 
 2 - Aos trabalhadores que exercem funções nas residências oficiais do Estado incumbe ainda executar outras atividades relacionadas com as descritas no número anterior ou outras tarefas domésticas, nomeadamente vigilância e assistência a crianças e convidados do chefe de missão ou posto consular.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 74/2019 - Diário da República n.º 102/2019, Série I de 2019-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2019-122419058), em vigor a partir de 2019-06-01

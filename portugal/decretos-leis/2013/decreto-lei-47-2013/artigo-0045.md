@@ -12,6 +12,8 @@
 
 6 - Transitam para a carreira de assistente de residência os atuais trabalhadores:
 
-a) Titulares das categorias de motorista de ligeiros e de auxiliar de serviço de níveis 1 e 2 da carreira de pessoal auxiliar;
+a) Titulares da categoria de auxiliar de serviço de níveis 1 e 2 da carreira de pessoal auxiliar;
 
 b) Titulares das categorias de guarda e jardineiro da carreira de pessoal operário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 74/2019 - Diário da República n.º 102/2019, Série I de 2019-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/74-2019-122419058), em vigor a partir de 2019-06-01
