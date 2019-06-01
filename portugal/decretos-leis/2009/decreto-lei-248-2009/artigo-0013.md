@@ -6,4 +6,6 @@
 
 3 - Na sequência de procedimento concursal para recrutamento de trabalhadores necessários à ocupação de postos de trabalho na carreira especial de enfermagem, a determinação do posicionamento remuneratório do candidato realiza-se nos termos do artigo 55.º da Lei n.º 12-A/2008, de 27 de Fevereiro.
 
-4 - Até à aprovação da portaria prevista no n.º 2, aplica-se o regime previsto no capítulo iv do Decreto-Lei n.º 437/91, de 8 de Novembro.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 71/2019 - Diário da República n.º 101/2019, Série I de 2019-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2019-122403266), em vigor a partir de 2019-06-01

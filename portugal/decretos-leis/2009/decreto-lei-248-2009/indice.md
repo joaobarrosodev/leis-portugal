@@ -28,6 +28,10 @@
 
 [Artigo 10.º — Conteúdo funcional da categoria de enfermeiro principal](artigo-0010.md)
 
+[Artigo 10.º-A — Conteúdo funcional da categoria de enfermeiro especialista](artigo-0010-a.md)
+
+[Artigo 10.º-B — Conteúdo funcional da categoria de enfermeiro gestor](artigo-0010-b.md)
+
 [Artigo 11.º — Grau de complexidade funcional](artigo-0011.md)
 
 [Artigo 12.º — Condições de admissão](artigo-0012.md)
@@ -42,7 +46,13 @@
 
 [Artigo 17.º — Duração e organização do tempo de trabalho](artigo-0017.md)
 
-[Artigo 18.º — Funções de direcção e chefia](artigo-0018.md)
+[Artigo 18.º — Funções de direção](artigo-0018.md)
+
+[Artigo 18.º-A — Seleção dos trabalhadores enfermeiros para o exercício de funções de direção](artigo-0018-a.md)
+
+[Artigo 18.º-B — Competências do enfermeiro com funções de direção](artigo-0018-b.md)
+
+[Artigo 18.º-C — Remuneração das funções de direção](artigo-0018-c.md)
 
 [Artigo 19.º — Período experimental](artigo-0019.md)
 

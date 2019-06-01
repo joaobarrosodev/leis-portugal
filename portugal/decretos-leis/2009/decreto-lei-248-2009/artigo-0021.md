@@ -2,4 +2,6 @@
 
 1 - A avaliação de desempenho dos trabalhadores que integrem a carreira especial de enfermagem rege-se por sistema adaptado do Sistema Integrado de Gestão e Avaliação de Desempenho na Administração Pública (SIADAP), a estabelecer em diploma próprio.
 
-2 - Sem prejuízo do disposto do número anterior, até à entrada em vigor do sistema adaptado, a avaliação de desempenho do pessoal integrado na carreira especial de enfermagem efectua-se ao abrigo do disposto no Decreto-Lei n.º 437/91, de 8 de Novembro.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 71/2019 - Diário da República n.º 101/2019, Série I de 2019-05-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2019-122403266), em vigor a partir de 2019-06-01
