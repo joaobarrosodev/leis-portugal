@@ -31,3 +31,5 @@ m) Gerir o cadastro dos caçadores e pescadores, promover os atos administrativo
 n) Verificar o cumprimento cabal das obrigações a que estão sujeitas as entidades gestoras de zonas de caça e concessões de pesca, nos termos legalmente previstos;
 
 o) Assegurar a elaboração de planos de gestão de recursos e de estudos de caráter técnico-científico.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 166/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/166-2019-122434537), em vigor a partir de 2019-06-01

@@ -21,3 +21,5 @@ h) Propor a classificação, revisão e desclassificação de áreas da Rede Nat
 i) Promover o desenvolvimento do Sistema de Informação do Património Natural (SIPNAT) e do Sistema Nacional de Informação dos Recursos Florestais (SNIRF), bem como o inventário e o cadastro nacional dos valores naturais classificados, entre outros sistemas de informação e instrumentos que lhe sejam legalmente cometidos;
 
 j) Assegurar a participação e emitir pareceres em processos de avaliação ambiental, nos termos previstos na legislação aplicável.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 166/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/166-2019-122434537), em vigor a partir de 2019-06-01

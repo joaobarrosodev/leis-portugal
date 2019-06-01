@@ -12,6 +12,8 @@
 
 ## Anexo — Estatutos do Instituto da Conservação da Natureza e das Florestas, I. P.
 
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 166/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/166-2019-122434537), em vigor a partir de 2019-06-01
+
 [Artigo 1.º — Estrutura dos serviços](anexo/artigo-0001.md)
 
 [Artigo 2.º — Cargos dirigentes intermédios](anexo/artigo-0002.md)

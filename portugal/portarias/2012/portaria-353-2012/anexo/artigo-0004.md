@@ -15,3 +15,5 @@ e) Elaborar e propor concursos e convites para atribuição de apoios financeiro
 f) Acompanhar e controlar a execução dos projetos e ações aprovados;
 
 g) Zelar, no âmbito das suas atribuições e em articulação com a unidade orgânica respetiva, pela existência e funcionamento de um sistema de informação autónomo relativo à receção das candidaturas, aprovação e execução.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 166/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/166-2019-122434537), em vigor a partir de 2019-06-01

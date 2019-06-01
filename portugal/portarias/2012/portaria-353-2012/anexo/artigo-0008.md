@@ -21,3 +21,5 @@ h) Assegurar a gestão das atividades e infraestruturas enquadradas na rede flor
 i) Promover a melhoria dos materiais florestais de reprodução e assegurar as funções de organismo oficial de controlo de produção e comercialização desses materiais;
 
 j) Assegurar as funções do ICNF, I. P., enquanto autoridade competente no âmbito do regulamento que fixa as obrigações dos operadores que colocam no mercado madeira e produtos da madeira e do regulamento relativo ao regime de licenciamento para a importação da madeira.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 166/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/166-2019-122434537), em vigor a partir de 2019-06-01

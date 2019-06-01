@@ -23,3 +23,5 @@ i) Assegurar o planeamento, o controlo e a avaliação das atividades, com base 
 j) Elaborar relatórios periódicos de controlo de gestão que possibilitem a análise do desempenho do ICNF, I. P.;
 
 k) Assegurar as atividades de regulamentação, organização e classificação, manutenção, disponibilização e conservação do arquivo do ICNF, I. P., no âmbito das suas competências, bem como assegurar o serviço de expediente e emitir declarações, certidões e autenticação de documentos.
+
+> Revogado pelo/a Artigo 2.º do/a [Portaria n.º 166/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/166-2019-122434537), em vigor a partir de 2019-06-01
