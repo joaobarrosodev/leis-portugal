@@ -26,6 +26,8 @@ Secretário-director dos serviços onde se inserem os serviços de apoio ao CCSN
 
 6 - Os vogais que não residam em Lisboa têm também direito a abono de transporte e a ajudas de custo, estas calculadas pela categoria mais elevada da respectiva tabela.
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 212/80 - Diário da República n.º 156/1980, Série I de 1980-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/212-1980-471881), em vigor a partir de 1980-07-14
 
 > Alterado pelo/a [Lei n.º 10/79 - Diário da República n.º 66/1979, Série I de 1979-03-20](https://diariodarepublica.pt/dr/detalhe/lei/10-1979-383426), em vigor a partir de 1979-03-20
