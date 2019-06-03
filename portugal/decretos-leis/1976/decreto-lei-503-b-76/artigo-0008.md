@@ -6,4 +6,6 @@
 
 3. Enquanto a nova declaração modelo n.º 2 não for adaptada para utilização pelas instituições de crédito e sociedades de seguros, é aplicável a estes contribuintes o disposto no número anterior.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
+
 > Retificado pelo/a [Declaração - Diário da República n.º 183/1976, Série I de 1976-08-06](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-429993), produz efeitos a partir de 1976-06-30

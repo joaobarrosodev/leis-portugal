@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1976-06-30 | Decreto-Lei n.º 503-B/76 |
 | 1976-08-06 | Declaração |
+| 2019-06-03 | Lei n.º 36/2019 |

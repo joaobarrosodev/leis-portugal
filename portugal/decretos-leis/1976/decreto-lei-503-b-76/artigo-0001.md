@@ -524,4 +524,6 @@ Art. 162.º As sociedades com sede no estrangeiro ou nos territórios sob admini
 
 Art. 164.º As repartições de finanças deverão devolver sempre, com recibo, um dos exemplares das declarações, notas ou relações que lhes forem remetidas em duplicado, salvo tratando-se da declaração modelo n.º 2, caso em que será devolvido o original do conhecimento modelo n.º 10 ou o recibo modelo n.º 11, conforme o caso.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
+
 > Retificado pelo/a [Declaração - Diário da República n.º 183/1976, Série I de 1976-08-06](https://diariodarepublica.pt/dr/detalhe/declaracao/1976-429993), produz efeitos a partir de 1976-06-30
