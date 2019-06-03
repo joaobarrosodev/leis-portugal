@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1978-09-13 | Decreto-Lei n.º 286/78 |
 | 1978-10-09 | Declaração |
+| 2019-06-03 | Lei n.º 36/2019 |
