@@ -20,4 +20,6 @@
 
 10. A ordem, nos boletins de voto, do CDS, nos círculos em que concorrer às eleições, será aquela que nos sorteios já realizados haja cabido à frente CDS-PDC.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
+
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 72/1975, 4º Suplemento, Série I de 1975-03-26](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-366824), em vigor a partir de 1975-03-26
