@@ -1,3 +1,5 @@
 ###### Artigo 8.º — (Competência dos juízos criminais)
 
 Compete aos juízos criminais a pronúncia, o julgamento e os termos subsequentes nas causas crime a que corresponda processo de querela ou em que tenha de intervir o tribunal colectivo.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03

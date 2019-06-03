@@ -23,3 +23,5 @@ Distrito Judicial de Évora
 Sede em Évora
 
 Comarcas: Abrantes, Albufeira, Alcácer do Sal, Almodôvar, Arraiolos, Avis, Beja, Benavente, Cartaxo, Castelo de Vide, Coruche, Cuba, Elvas, Estremoz, Évora, Faro, Ferreira do Alentejo, Fronteira, Grândola, Lagos, Loulé, Mação, Mértola, Monchique, Montemor-o-Novo, Moura, Nisa, Odemira, Olhão, Ourique, Ponte de Sor, Portalegre, Portel, Portimão, Redondo, Reguengos de Monsaraz, Santarém, Santiago do Cacém, Serpa, Setúbal, Silves, Tavira, Vila Real de Santo António e Vila Viçosa.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03

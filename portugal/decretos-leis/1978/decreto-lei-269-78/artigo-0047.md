@@ -13,3 +13,5 @@ d) O pessoal das 2.ª e 3.ª Secções do extinto 12.º Juízo Cível transita, 
 e) O pessoal do extinto 13.º Juízo Cível transita para o 17.º Juízo Cível;
 
 f) Os chefes de secretaria dos extintos 11.º e 12.º Juízos Cíveis são colocados, respectivamente, nas secretarias dos 2.º e 3.º Juízos do Tribunal de Família, mantendo a referida categoria até provimento do lugar por secretário judicial.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03

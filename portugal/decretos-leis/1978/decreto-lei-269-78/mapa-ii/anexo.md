@@ -3688,4 +3688,6 @@ Alcofra, Cambra, Campia, Carvalhal de Vermilhas, Fataunços, Figueiredo das Dona
 
 (nota a) Comarca de ingresso.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
+
 > Retificado pelo/a [Declaração - Diário da República n.º 229/1978, Série I de 1978-10-04](https://diariodarepublica.pt/dr/detalhe/declaracao/1978-329039), em vigor a partir de 1978-10-04

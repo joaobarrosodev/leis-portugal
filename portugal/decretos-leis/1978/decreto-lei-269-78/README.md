@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1979-12-30 | Decreto-Lei n.º 519-X/79 |
 | 1980-09-08 | Decreto-Lei n.º 348/80 |
 | 1982-09-16 | Decreto-Lei n.º 373/82 |
+| 2019-06-03 | Lei n.º 36/2019 |
