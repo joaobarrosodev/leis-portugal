@@ -7,3 +7,5 @@
 3. Da deliberação da junta médica de verificação de invalidez cabe sempre recurso.
 
 4. Sempre que se verifique junta médica de recurso na sequência de situações abrangidas pelo n.º 2, deverá da mesma fazer parte o médico do trabalho cujo parecer foi determinante para a declaração de incapacidade.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03

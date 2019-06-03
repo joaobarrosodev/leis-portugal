@@ -13,3 +13,5 @@ b) Pelos descendentes em linha recta e equiparados, menores de 18 anos ou incapa
 c) Pelos ascendentes e afins em linha recta e equiparados, sem direito a pensão, que vivam com o desalojado em economia conjunta e na sua dependência económica.
 
 4. Estão excluídos do âmbito deste regime os trabalhadores dos serviços públicos ou administrativos, já aposentados ou que pertençam ao quadro geral de adidos.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
