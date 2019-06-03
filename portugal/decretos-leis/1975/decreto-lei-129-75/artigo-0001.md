@@ -122,4 +122,6 @@ Peso bruto superior a 7000 kg, por cada tonelada, arredondada até às décimas,
 
 § 4.º No caso de tractores não agrícolas e de veículos de carga autorizados a transitarem com reboques, o peso bruto a considerar para o cálculo do imposto de compensação compreenderá, além do peso bruto do veículo tractor, o peso bruto que este estiver autorizado a rebocar.
 
+> Revogado pelo/a Artigo 4.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
+
 > Retificado pelo/a [Rectificação - Diário do Governo n.º 126/1975, 3º Suplemento, Série I de 1975-06-02](https://diariodarepublica.pt/dr/detalhe/rectificacao/1975-443139), em vigor a partir de 1975-06-02
