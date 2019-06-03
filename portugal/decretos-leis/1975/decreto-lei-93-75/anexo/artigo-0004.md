@@ -12,4 +12,6 @@ Sul - linha que margina imediatamente a norte a via n.º R-53, entre o ponto sit
 
 Poente - linha definida pela perpendicular à via n.º R-53 que passa por um ponto 50 m a poente do Largo da Senhora das Salvas e situado no eixo da Rua do Forte, segue-o até encontrar o prolongamento das traseiras dos edifícios com fachada N. E. do Largo da Senhora das Salvas, segue o citado prolongamento, contorna as traseiras dos prédios de fachada S. E. do mesmo largo, continuando depois pela Estrada aos Estaleiros e seu prolongamento S. E.-N. W. até encontrar o limite de segurança sul dos oleodutos.
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03
+
 > Alterado pelo/a Artigo único do/a [Decreto-Lei n.º 458/77 - Diário da República n.º 256/1977, Série I de 1977-11-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/458-1977-277975), em vigor a partir de 1977-11-10
