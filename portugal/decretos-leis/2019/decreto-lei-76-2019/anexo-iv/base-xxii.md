@@ -1,0 +1,3 @@
+###### Base XXII — Auditoria
+
+O operador da rede de distribuição fica sujeito a auditoria da DGEG e da ERSE, em função das suas competências.
