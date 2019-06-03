@@ -17,3 +17,5 @@ Ele irá permitir não só uma diversificação do ensino superior, mas também 
 A opção agora tornada, além de económica e socialmente correcta, tornará viável a existência de um novo tipo de diplomados, de formação vincadamente prática, especializada e profissionalizante, com muito elevada probabilidade de aceitação no mercado do trabalho, tanto no sector público, como no privado.
 
 Usando da autorização conferida pela Lei n.º 71/77, de 27 de Setembro, o Governo decreta, nos termos da alínea b) do n.º 1 do artigo 201.º da Constituição, o seguinte:
+
+> Revogado pelo/a Artigo 9.º do/a [Lei n.º 36/2019 - Diário da República n.º 103/2019, Série I de 2019-05-29](https://diariodarepublica.pt/dr/detalhe/lei/36-2019-122434535), em vigor a partir de 2019-06-03.

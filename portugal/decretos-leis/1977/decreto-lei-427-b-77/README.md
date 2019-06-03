@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1978-08-02 | leis-portugal (ato por identificar) |
+| 2019-06-03 | Lei n.º 36/2019 |
