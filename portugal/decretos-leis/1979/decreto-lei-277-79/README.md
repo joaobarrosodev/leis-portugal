@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1979-08-09 | Decreto-Lei n.º 277/79 |
 | 1979-09-10 | Declaração |
+| 2019-06-03 | Lei n.º 36/2019 |
