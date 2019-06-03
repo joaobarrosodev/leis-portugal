@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1977-05-13 | Decreto-Lei n.º 192/77 |
 | 1982-02-02 | Decreto-Lei n.º 20/82 |
+| 2019-06-03 | Lei n.º 36/2019 |
