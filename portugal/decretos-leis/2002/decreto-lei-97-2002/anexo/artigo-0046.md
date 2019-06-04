@@ -66,11 +66,13 @@ b) Os membros do conselho tarifário devem ser pessoas singulares e representar 
 
 6 - A designação dos membros do conselho tarifário é da competência das entidades representadas, sem prejuízo do disposto no número seguinte, devendo ser efetuada entre os 30 dias anteriores e os 30 dias subsequentes ao termo do mandato dos membros cessantes.
 
-7 - Nos casos previstos nas alíneas d), h), j), k), m), n), q), p), r), s) e t) do n.º 1 e no n.º 2, a designação dos representantes é feita em reunião de interessados convocada pelo presidente do conselho de administração da ERSE através de anúncio publicado no sítio da ERSE e num jornal de âmbito nacional, com a antecedência mínima de 15 dias relativamente à data da reunião.
+7 - Nos casos previstos nas alíneas d), h), j), k), m), n), q), p), r), s), t) e u) do n.º 1 e no n.º 2, a designação dos representantes é feita em reunião de interessados convocada pelo presidente do conselho de administração da ERSE através de anúncio publicado no sítio da ERSE e num jornal de âmbito nacional, com a antecedência mínima de 15 dias relativamente à data da reunião.
 
 8 - No caso de correspondência, os membros do conselho tarifário podem ser os mesmos do conselho consultivo.
 
 9 - A designação dos membros do conselho tarifário é feita por um período de três anos, renovável, sem prejuízo de os referidos membros poderem ser substituídos a qualquer momento pelas entidades que os designam.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57-A/2018 - Diário da República n.º 134/2018, 1º Suplemento, Série I de 2018-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2018-115698415), em vigor a partir de 2018-07-14
 

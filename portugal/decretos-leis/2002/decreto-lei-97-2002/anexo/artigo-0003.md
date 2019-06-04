@@ -54,9 +54,9 @@ x) Acompanhar e fiscalizar o cumprimento das condições da certificação do op
 
 y) Assegurar a eficiência e a racionalidade da atividade de gestão de operações da rede de mobilidade elétrica em termos objetivos, transparentes, não discriminatórios e concorrenciais, designadamente, protegendo os direitos e interesses dos utilizadores de veículos elétricos e velando pelo cumprimento, pelos agentes do sector, das obrigações estabelecidas na lei e nos regulamentos aplicáveis.
 
-z) Emitir parecer prévio vinculativo relativamente à existência de capacidade de receção e às condições de ligação à rede, bem como a respetiva cativação, a solicitação da Direção-Geral de Energia e Geologia (DGEG), para efeitos de atribuição de licença de produção de energia elétrica;
+z) [Revogada];
 
-aa) Promover e organizar o sorteio a que se refere o n.º 4 do artigo 33.º-F do Decreto-Lei n.º 172/2006, de 23 de agosto, na sua redação atual.
+aa) [Revogada].
 
 3 - No âmbito da regulação dos Sistema Petrolífero Nacional (SPN), nomeadamente dos setores do GPL, dos combustíveis derivados do petróleo e dos biocombustíveis, são atribuições da ERSE:
 
@@ -117,6 +117,8 @@ g) Quando notificada pelo responsável pela conformidade sobre as propostas de d
 h) Efetuar inspeções, incluindo inspeções não anunciadas, nas instalações da empresa verticalmente integrada e do operador da rede de transporte;
 
 i) Atribuir todas as funções, ou funções específicas do operador da rede de transporte, a um operador de rede independente nos termos da lei, em caso de incumprimento reiterado por parte do operador da rede de transporte das obrigações que lhe incumbem nos termos da lei, em especial em caso de comportamento discriminatório persistente a favor da empresa verticalmente integrada.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 57-A/2018 - Diário da República n.º 134/2018, 1º Suplemento, Série I de 2018-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/57-a-2018-115698415), em vigor a partir de 2018-07-14
 
