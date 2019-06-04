@@ -8,4 +8,6 @@ a) O disposto na alínea b) do n.º 3 do artigo 9.º não é aplicável, procede
 
 b) O prazo para a emissão de decisão ou projeto de decisão pela entidade licenciadora previsto no artigo 11.º tem o seu início na data de notificação, à entidade licenciadora, da decisão favorável ou condicionalmente favorável emitida ao abrigo do artigo 33.º-T ou na data indicada no n.º 3 do mesmo artigo.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

@@ -1,4 +1,4 @@
-###### Artigo 20.º-B — Licença de exploração
+###### Artigo 21.º-B — Licença de exploração
 
 1 - O titular da licença de produção só pode iniciar a exploração industrial de cada um dos grupos geradores que compõem o centro eletroprodutor após obtenção da respetiva licença de exploração, a emitir pela entidade licenciadora, na sequência da realização de vistoria, nos termos do artigo 21.º
 

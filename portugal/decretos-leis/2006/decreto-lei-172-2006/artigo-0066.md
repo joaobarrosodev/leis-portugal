@@ -6,6 +6,8 @@
 
 3 - Sempre que os princípios definidos no artigo 61.º do Decreto-Lei n.º 29/2006, de 15 de Fevereiro, sejam postos em causa por alterações de titulares da concessão de distribuição em BT, a ERSE pode estabelecer os mecanismos de regulação necessários à reposição daqueles princípios.
 
-4 - O défice tarifário acumulado é recuperado nas tarifas, no prazo de 10 anos a contar de 31 de Dezembro de 2007, sendo os respectivos montantes repartidos em prestações constantes durante o período de recuperação.
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 237-B/2006 - Diário da República n.º 241/2006, Suplemento n.º 1, Série I de 2006-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/237-b-2006-499179), em vigor a partir de 2006-12-19

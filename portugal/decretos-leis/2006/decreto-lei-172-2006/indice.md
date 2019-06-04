@@ -10,13 +10,21 @@
 
 [Artigo 3.º — Princípios gerais](artigo-0003.md)
 
-### Capítulo II — Produção de electricidade em regime ordinário
+### Capítulo II — Produção de eletricidade
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 #### Secção I — Disposição geral
 
 [Artigo 4.º — Condição de exercício](artigo-0004.md)
 
+[Artigo 4.º-A — Regime remuneratório](artigo-0004-a.md)
+
 [Artigo 5.º — Articulação com o licenciamento das instalações eléctricas](artigo-0005.md)
+
+[Artigo 5.º-A — Atribuição de reserva de capacidade de injeção na RESP](artigo-0005-a.md)
+
+[Artigo 5.º-B — Procedimento concorrencial](artigo-0005-b.md)
 
 #### Secção II — Critérios de atribuição de licença de produção
 
@@ -32,7 +40,13 @@
 
 [Artigo 9.º — Verificação da conformidade da instrução do pedido](artigo-0009.md)
 
-[Artigo 10.º — Informação do operador da rede pública e de outras entidades](artigo-0010.md)
+[Artigo 10.º — Consulta ao operador da rede pública](artigo-0010.md)
+
+[Artigo 10.º-A — Avaliação de incidências ambientais](artigo-0010-a.md)
+
+[Artigo 10.º-B — Procedimento de avaliação de incidências ambientais](artigo-0010-b.md)
+
+[Artigo 10.º-C — Decisão do procedimento de avaliação de incidências ambientais](artigo-0010-c.md)
 
 [Artigo 11.º — Decisão do pedido de atribuição de licença de produção](artigo-0011.md)
 
@@ -46,9 +60,15 @@
 
 [Artigo 16.º — Encargos com os investimentos](artigo-0016.md)
 
+[Artigo 16.º-A — Encargos de ligação às redes](artigo-0016-a.md)
+
 [Artigo 17.º — Princípios aplicáveis à recepção de electricidade pela rede pública](artigo-0017.md)
 
-#### Secção IV — Regime da licença de produção de electricidade em regime ordinário
+[Artigo 17.º-A — Acesso e funcionamento das redes](artigo-0017-a.md)
+
+#### Secção IV — Regime da licença de produção de eletricidade
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 [Artigo 18.º — Duração da licença de produção](artigo-0018.md)
 
@@ -58,7 +78,7 @@
 
 [Artigo 20.º-A — Autorização para exploração em regime experimental](artigo-0020-a.md)
 
-[Artigo 20.º-B — Licença de exploração](artigo-0021-b.md)
+[Artigo 21.º-B — Licença de exploração](artigo-0021-b.md)
 
 [Artigo 21.º — Vistorias](artigo-0021.md)
 
@@ -74,7 +94,19 @@
 
 [Artigo 27.º — Arquivo do processo de licenciamento](artigo-0027.md)
 
-#### Secção V — Responsabilidade e fiscalização
+[Artigo 27.º-A — Tramitação do procedimento através de plataforma eletrónica](artigo-0027-a.md)
+
+#### Secção V — Registo prévio
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
+
+[Artigo 27.º-B — Registo prévio](artigo-0027-b.md)
+
+[Artigo 27.º-C — Certificado de exploração](artigo-0027-c.md)
+
+[Artigo 27.º-D — Regime remuneratório](artigo-0027-d.md)
+
+#### Secção VI — Responsabilidade e fiscalização
 
 [Artigo 28.º — Responsabilidade civil e criminal](artigo-0028.md)
 
@@ -84,7 +116,7 @@
 
 [Artigo 31.º — Fiscalização técnica](artigo-0031.md)
 
-#### Secção VI — Garantia do abastecimento e situações especiais
+#### Secção VII — Garantia do abastecimento e situações especiais
 
 [Artigo 32.º — Segurança do abastecimento](artigo-0032.md)
 
@@ -98,6 +130,8 @@
 
 [Artigo 33.º-C — Verificação da disponibilidade](artigo-0033-c.md)
 
+[Artigo 33.º-D — Equipamentos e regras técnicas de medição](artigo-0033-d.md)
+
 ### Capítulo III — Produção de eletricidade em regime especial
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-01
@@ -105,8 +139,6 @@
 #### Secção I — Disposições gerais
 
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
-
-[Artigo 33.º-D — Condições de exercício](artigo-0033-d.md)
 
 [Artigo 33.º-E — Controlo prévio](artigo-0033-e.md)
 
@@ -266,9 +298,21 @@
 
 [Artigo 57.º — Operadores de mercado](artigo-0057.md)
 
-#### Secção VI — Operador logístico de mudança de comercializador
+#### Secção VI — Gestão de riscos e garantias no SEN
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 [Artigo 58.º — Definição](artigo-0058.md)
+
+[Artigo 58.º-A — Princípios de gestão de risco no SEN](artigo-0058-a.md)
+
+[Artigo 58.º-B — Gestor de garantias](artigo-0058-b.md)
+
+[Artigo 58.º-C — Princípios a que deve obedecer o gestor de garantias](artigo-0058-c.md)
+
+[Artigo 58.º-D — Regulamentação](artigo-0058-d.md)
+
+[Artigo 58.º-E — Regulação da atividade e sujeição ao regime sancionatório](artigo-0058-e.md)
 
 ### Capítulo VI — Regulamentação
 
@@ -334,7 +378,7 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I — (a que se refere a alínea c) do n.º 3 do artigo 8.º) Elementos do projecto de centro electroprodutor em regime ordinário e outros elementos instrutórios do pedido](anexo-i/anexo.md)
+[Anexo I — (a que se refere o artigo 8.º)](anexo-i/anexo.md)
 
 [Anexo II — Elementos do projeto de centro eletroprodutor a partir de fontes de energia renováveis](anexo-ii/anexo.md)
 

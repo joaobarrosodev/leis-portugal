@@ -10,4 +10,6 @@ b) A desnecessidade de emissão de parecer ou deliberação de aprovação por p
 
 3 - Nos casos de projetos a localizar em áreas delimitadas como REN, a emissão de DIncA ou DIA favorável ou condicionalmente favorável implica a dispensa de comunicação prévia e da autorização previstas nos artigos 22.º e 23.º do Decreto-Lei n.º 166/2008, de 22 de agosto.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

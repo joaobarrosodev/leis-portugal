@@ -8,4 +8,6 @@
 
 4 - Quando, por razões relacionadas com a segurança e fiabilidade das redes ou com a segurança do abastecimento, sejam impostas limitações significativas ao transporte e distribuição da eletricidade proveniente de energias renováveis, tais limitações devem ser reportadas de forma imediata à DGEG e à ERSE pelo operador da rede com a indicação das medidas corretivas a adotar.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07

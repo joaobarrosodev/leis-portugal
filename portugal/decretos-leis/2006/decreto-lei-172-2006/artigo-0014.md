@@ -7,3 +7,5 @@
 3 - Apreciadas as respostas dos requerentes, a entidade licenciadora profere decisão sobre os pedidos, atribuindo ou indeferindo a atribuição da licença.
 
 4 - Se algum dos requerentes seleccionados rejeitar o projecto de decisão de atribuição da licença ou não se pronunciar sobre a sua aceitação dentro do prazo fixado nos termos do n.º 2, o pedido é indeferido e são recuperados os requerentes excluídos, sucessivamente e por ordem da classificação obtida, começando-se pelo último método de selecção utilizado, até completo preenchimento da posição tornada vaga.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04

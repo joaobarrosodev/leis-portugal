@@ -1,9 +1,11 @@
-###### Artigo 10.º — Informação do operador da rede pública e de outras entidades
+###### Artigo 10.º — Consulta ao operador da rede pública
 
-1 - Sem prejuízo de outras situações legalmente previstas ou dos casos em que a entidade licenciadora considere ser necessário solicitar informação a outras entidades, o operador da rede pública a que se liga o centro electroprodutor a licenciar deve ser solicitado a pronunciar-se sobre o pedido.
+1 - A entidade licenciadora pode, em qualquer fase do procedimento para atribuição da licença de produção, solicitar a pronúncia do operador de rede ou do gestor global do SEN, sobre as condições e regime de injeção aplicável ao centro eletroprodutor.
 
-2 - O prazo para a emissão de informação ou de parecer solicitado referida no número anterior é de 30 dias contados a partir da data da recepção do pedido formulado pela entidade licenciadora.
+2 - O prazo para a emissão de informação ou de parecer solicitado nos termos do número anterior é de 20 dias contados a partir da data da receção do pedido formulado pela entidade licenciadora.
 
-3 - A entidade consultada dispõe de 10 dias após a recepção do pedido para pedir esclarecimentos ou informações complementares, caso em que o prazo referido no número anterior se suspende até à resposta da entidade licenciadora.
+3 - A entidade consultada dispõe de 10 dias após a receção do pedido para pedir esclarecimentos ou informações complementares, caso em que o prazo referido no número anterior se suspende até à resposta da entidade licenciadora.
 
-4 - As informações ou os pareceres prestados nos termos do presente artigo devem ser objectivos, fundamentados e conclusivos.
+4 - A entidade licenciadora dá conhecimento ao requerente das diligências referidas nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04

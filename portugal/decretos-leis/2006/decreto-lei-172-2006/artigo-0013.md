@@ -23,3 +23,5 @@
 11 - Se não for possível hierarquizar dois ou mais ofertantes, a sessão pública prossegue, realizando-se a selecção do pedido de atribuição de licença de produção por sorteio.
 
 12 - As irregularidades relativas à sessão pública, à oferta, à sua apreciação e aceitação e ao sorteio são arguidas e decididas no próprio acto.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04

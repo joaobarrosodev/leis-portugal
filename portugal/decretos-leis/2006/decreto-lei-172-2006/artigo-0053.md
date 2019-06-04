@@ -20,17 +20,19 @@ f) Cumprir todas as disposições legais e regulamentares aplicáveis ao exercí
 
 4 - Nas situações previstas nas alíneas c) e d) do número anterior, o comercializador de último recurso aplica as tarifas reguladas ou as tarifas transitórias legalmente estabelecidas e, após a extinção destas, o preço equivalente à soma das parcelas relevantes da tarifa que serve de base ao cálculo da tarifa social de fornecimento de eletricidade, nos termos do Decreto-Lei n.º 138-A/2010, de 28 de dezembro.
 
-5 - Verificando-se a situação prevista na alínea d) do n.º 3, os comercializadores devem notificar a ocorrência ao comercializador de último recurso, o qual, recebida a notificação, envia uma carta registada aos clientes abrangidos, dando conhecimento de que é a entidade responsável pelo fornecimento de eletricidade durante um período máximo de dois meses, devendo os clientes até ao final desse período contratualizar com um comercializador registado o fornecimento de eletricidade.
+5 - Verificando-se a situação prevista na alínea d) do n.º 3, o comercializador de último recurso, após receção da notificação da DGEG, envia uma carta registada aos clientes abrangidos, dando conhecimento de que é a entidade responsável pelo fornecimento de eletricidade durante um período máximo de dois meses, devendo os clientes até ao final desse período contratualizar com um comercializador registado o fornecimento de eletricidade.
 
 6 - Se se verificar ausência de alternativa de comercializadores registados decorrido o período previsto no número anterior, é aplicável o disposto na alínea c) do n.º 3.
 
 7 - O comercializador de último recurso deve observar os seguintes critérios de independência:
 
-a) Os administradores e os quadros de gestão do comercializador de último recurso não podem integrar os órgãos sociais ou participar nas estruturas de empresas que exerçam quaisquer outras atividades do SEN, sem prejuízo do estabelecido no n.º 8 do artigo 36.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro;
+a) Os administradores e os quadros de gestão do comercializador de último recurso não podem integrar os órgãos sociais ou participar nas estruturas de empresas que exerçam quaisquer outras atividades do SEN, sem prejuízo do estabelecido no n.º 8 do artigo 36.º do Decreto-Lei n.º 29/2006, de 15 de fevereiro, na sua redação atual;
 
 b) Cada comercializador de último recurso deve dispor de um código de boa conduta que assegure princípios de independência funcional da gestão e proceder à sua publicitação.
 
 8 - O comercializador de último recurso está sujeito à regulação da ERSE, nos termos do Regulamento de Relações Comerciais, do Regulamento da Qualidade de Serviço, do Regulamento Tarifário, do Regulamento de Acesso às Redes e às Interligações e da demais regulamentação aplicável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
 

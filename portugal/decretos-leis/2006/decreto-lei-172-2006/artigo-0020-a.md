@@ -8,11 +8,13 @@ a) Do programa de testes a realizar e sua duração, subscrito pelo técnico ou 
 
 b) De parecer do operador da rede a que se liga o centro eletroprodutor com indicação de que estão reunidas as condições de ligação e injeção de energia na rede necessárias para tal efeito;
 
-c) De declaração, sob compromisso de honra do titular da licença de produção, de que o centro eletroprodutor se encontra instalado em conformidade com os termos da respetiva licença e da regulamentação aplicável e em condições técnicas e de segurança para a realização do programa referido na alínea a).
+c) De declaração, sob compromisso de honra do titular da licença de produção, de que o centro eletroprodutor se encontra instalado em conformidade com os termos da respetiva licença e da regulamentação aplicável e em condições técnicas e de segurança para a realização do programa referido na alínea a);
+
+d) De parecer favorável do gestor global do SEN.
 
 3 - O pedido é liminarmente indeferido se não tiver sido instruído com os elementos previstos nos números anteriores.
 
-4 - A DGEG pode determinar a realização de vistoria, mediante notificação escrita remetida ao requerente no prazo máximo de 20 dias após o pedido de autorização para exploração em regime experimental.
+4 - A DGEG pode determinar a realização de vistoria, mediante notificação escrita remetida ao requerente no prazo máximo de 10 dias após o pedido de autorização para exploração em regime experimental.
 
 5 - O disposto no artigo 21.º aplica-se à vistoria realizada ao abrigo do número anterior, com as devidas adaptações.
 
@@ -21,5 +23,7 @@ c) De declaração, sob compromisso de honra do titular da licença de produçã
 7 - A autorização define o período de tempo autorizado para a realização de testes, ensaios e a exploração em regime experimental, sendo nela fixadas as condições a que fica sujeita.
 
 8 - O pedido considera-se tacitamente deferido se o mesmo não for objeto de decisão expressa no prazo previsto no n.º 6, desde que o operador da rede se tenha pronunciado favoravelmente sobre a existência de condições de ligação à rede para início da exploração em regime experimental.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 76/2019 - Diário da República n.º 106/2019, Série I de 2019-06-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/76-2019-122476954), em vigor a partir de 2019-06-04
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 215-B/2012 - Diário da República n.º 194/2012, 1º Suplemento, Série I de 2012-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-b-2012-588861), em vigor a partir de 2012-11-07
