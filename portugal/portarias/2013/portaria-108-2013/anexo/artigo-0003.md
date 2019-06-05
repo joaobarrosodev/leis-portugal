@@ -38,4 +38,6 @@ f) Praticar os atos necessários no âmbito das atribuições da APA, I.P., e en
 
 g) Assegurar a coordenação, preparar e submeter os registos, relatórios e comunicações nacionais para efeitos do cumprimento das obrigações comunitárias e internacionais, em matéria de alterações climáticas;
 
-h) Assegurar o apoio técnico aos projetos do Fundo Português de Carbono.
+h) Assegurar o apoio técnico aos projetos do Fundo Ambiental.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 170/2019 - Diário da República n.º 105/2019, Série I de 2019-05-31](https://diariodarepublica.pt/dr/detalhe/portaria/170-2019-122465019), em vigor a partir de 2019-06-05, produz efeitos a partir de 2019-04-02

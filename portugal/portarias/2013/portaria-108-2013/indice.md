@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DA AGÊNCIA PORTUGUESA DO AMBIENTE, I.P.
 
 [Artigo 1.º — Estrutura](anexo/artigo-0001.md)
@@ -41,3 +43,5 @@
 [Artigo 15.º — Departamento de Tecnologias e Sistemas de Informação](anexo/artigo-0015.md)
 
 [Artigo 16.º — Administrações de Região Hidrográfica](anexo/artigo-0016.md)
+
+[Artigo 17.º — Departamento de Emergências e Proteção Radiológica](anexo/artigo-0017.md)
