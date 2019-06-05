@@ -110,54 +110,30 @@
 
 ## ANEXO IV
 
+### SECÇÃO 1
+
 [Indicadores de risco harmonizados](anexo-iv/indicadores-de-risco-harmonizados.md)
+
+### SECÇÃO 2
+
+[Indicador de risco harmonizado 1: indicador de risco harmonizado com base no perigo, baseado nas quantidades de substâncias ativas colocadas no mercado em produtos fitofarmacêuticos ao abrigo do Regulamento (CE) n.º 1107/2009](anexo-iv/indicador-de-risco-harmonizado-1-indicador-de-risco-harmoniz.md)
+
+### SECÇÃO 3
+
+[Indicador de risco harmonizado 2: indicador de risco harmonizado baseado no número de autorizações concedidas ao abrigo do artigo 53.º do Regulamento (CE) n.º 1107/2009](anexo-iv/indicador-de-risco-harmonizado-2-indicador-de-risco-harmoniz.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0001)) JO C 161 de 13.7.2007, p. 48.
+> ([^1^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 24.4.1998, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0002)) JO C 146 de 30.6.2007, p. 48.
+> ([^2^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 230 de 19.8.1991, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 23 de Outubro de 2007 (JO C 263 E de 16.10.2008, p. 158), posição comum do Conselho de 19 de Maio de 2008 (JO C 254 E de 7.10.2008, p. 1) e posição do Parlamento Europeu de 13 de Janeiro de 2009 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 24 de Setembro de 2009.
+> ([^3^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 200 de 30.7.1999, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0004)) JO L 242 de 10.9.2002, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 189 de 20.7.2007, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0005)) JO L 103 de 25.4.1979, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0006)) JO L 206 de 22.7.1992, p. 7.
+> ([^6^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0007)) JO L 327 de 22.12.2000, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0008)) JO L 70 de 16.3.2005, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0009)) Ver página 1 do presente Jornal Oficial.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0010)) JO L 277 de 21.10.2005, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0011)) JO L 156 de 25.6.2003, p. 17.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0012)) JO L 131 de 5.5.1998, p. 11.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0013)) JO L 158 de 30.4.2004, p. 50.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0014)) JO L 157 de 9.6.2006, p. 24.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0015)) JO L 114 de 27.4.2006, p. 9.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0016)) JO L 377 de 31.12.1991, p. 20.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0017)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0018)) JO C 321 de 31.12.2003, p. 1.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0019)) JO L 123 de 24.4.1998, p. 1.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0020)) JO L 230 de 19.8.1991, p. 1.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0021)) JO L 200 de 30.7.1999, p. 1.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0022)) JO L 189 de 20.7.2007, p. 1.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0023)) JO L 204 de 21.7.1998, p. 37.
-
-> ([^24^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#src.E0024)) JO L 31 de 1.2.2002, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento de Execução (UE) n.º 540/2011 da Comissão, de 25 de maio de 2011, que dá execução ao Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho no que diz respeito à lista de substâncias activas aprovadas (JO L 153 de 11.6.2011, p. 1).

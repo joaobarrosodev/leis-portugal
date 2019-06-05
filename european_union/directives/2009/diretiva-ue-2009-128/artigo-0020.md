@@ -1,6 +1,6 @@
 ###### Artigo 20.º — Normalização
 
-1. As normas referidas no n.º 4 do artigo 8.º da presente directiva são estabelecidas nos termos do procedimento previsto no n.º 3 do artigo 6.º da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e dos serviços da sociedade de informação ([^23^](http://publications.europa.eu/resource/cellar/a12fc0c4-c30e-49ea-8b3d-d45210223e1e.0015.02/DOC_1#E0023)).
+1. As normas referidas no n.º 4 do artigo 8.º da presente directiva são estabelecidas nos termos do procedimento previsto no n.º 3 do artigo 6.º da Directiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de Junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e dos serviços da sociedade de informação ([^5^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0005)).
 
 O pedido de elaboração dessas normas pode ser formulado em concertação com o comité referido no n.º 1 do artigo 21.º
 
