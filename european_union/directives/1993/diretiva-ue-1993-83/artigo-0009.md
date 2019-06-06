@@ -1,0 +1,7 @@
+###### Artigo 9.º — Exercício do direito de retransmissão por cabo
+
+1. Os Estados-membros garantirão que o direito dos titulares de direitos de autor e de direitos conexos de autorizar ou proibir a um operador por cabo uma retransmissão por cabo apenas possa ser exercido através de entidades de gestão.
+
+2. Sempre que o titular de direitos não tiver transferido a gestão dos seus direitos para uma entidade de gestão, considera-se que a entidade que gere direitos da mesma categoria se encontra mandatada para gerir os seus direitos. Sempre que os direitos dessa categoria forem geridos por mais do que uma entidade de gestão, o titular dos direitos de autor poderá decidir qual dessas entidades deve gerir os seus direitos. O titular dos direitos referido no presente número terá os mesmos direitos e obrigações, resultantes do contrato entre o operador por cabo e a entidade de gestão que se considera mandatada para gerir os seus direitos, que os titulares dos direitos que mandataram essa entidade de gestão e pode reivindicá-los dentro de um prazo, a fixar pelo Estado-membro interessado, que não deve ser inferior a três anos a contar da data da retransmissão por cabo que inclui a sua obra ou outra prestação protegida.
+
+3. Um Estado-membro pode estabelecer que, quando um titular de direitos autorizar no seu território a emissão primária de uma obra ou de outra prestação protegida, se considera que esse titular de direitos aceita não exercer os seus direitos de retransmissão por cabo numa base individual mas nos termos do disposto na presente directiva.
