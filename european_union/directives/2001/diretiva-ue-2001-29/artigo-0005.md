@@ -14,7 +14,7 @@ a) Em relação à reprodução em papel ou suporte semelhante, realizada atrav�
 
 b) Em relação às reproduções em qualquer meio efectuadas por uma pessoa singular para uso privado e sem fins comerciais directos ou indirectos, desde que os titulares dos direitos obtenham uma compensação equitativa que tome em conta a aplicação ou a não aplicação de medidas de carácter tecnológico, referidas no artigo 6.º, à obra ou outro material em causa;
 
-c) Em relação a actos específicos de reprodução praticados por bibliotecas, estabelecimentos de ensino ou museus acessíveis ao público, ou por arquivos, que não tenham por objectivo a obtenção de uma vantagem económica ou comercial, directa ou indirecta;
+c) Em relação a atos específicos de reprodução praticados por bibliotecas, estabelecimentos de ensino ou museus acessíveis ao público, ou por arquivos, que não tenham por objetivo a obtenção de uma vantagem económica ou comercial, direta ou indireta, sem prejuízo das exceções ou limitações previstas na Diretiva (UE) 2019/790 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/fb245c7e-86d9-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 d) Em relação a gravações efémeras de obras realizadas por organismos de radiodifusão pelos seus próprios meios e para as suas próprias emissões; poderá ser permitida a conservação destas reproduções em arquivos oficiais por se revestirem de carácter excepcional de documentário;
 
@@ -22,9 +22,9 @@ e) Em relação às reproduções de transmissões radiofónicas, por instituiç
 
 3. Os Estados-Membros podem prever excepções ou limitações aos direitos previstos nos artigos 2.º e 3.º nos seguintes casos:
 
-a) Utilização unicamente com fins de ilustração para efeitos de ensino ou investigação científica, desde que seja indicada, excepto quando tal se revele impossível, a fonte, incluindo o nome do autor e, na medida justificada pelo objectivo não comercial que se pretende atingir;
+a) Utilização unicamente com fins de ilustração didática ou investigação científica, desde que seja indicada, exceto quando tal se revele impossível, a fonte, incluindo o nome do autor e, na medida justificada pelo objetivo não comercial que se pretende atingir, sem prejuízo das exceções e limitações previstas na Diretiva (UE) 2019/790;
 
-b) Utilização a favor de pessoas portadoras de deficiências que esteja diretamente relacionada com essas deficiências e que apresente caráter não comercial, na medida exigida por cada deficiência específica, sem prejuízo das obrigações dos Estados-Membros decorrentes da Diretiva (UE) 2017/1564 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b01e43a8-4d9e-48e6-be73-8564f0fe5a2f.0015.02/DOC_1#E0001));
+b) Utilização a favor de pessoas portadoras de deficiências que esteja diretamente relacionada com essas deficiências e que apresente caráter não comercial, na medida exigida por cada deficiência específica, sem prejuízo das obrigações dos Estados-Membros decorrentes da Diretiva (UE) 2017/1564 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/fb245c7e-86d9-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 c) Reprodução pela imprensa, comunicação ao público ou colocação à disposição de artigos publicados sobre temas de actualidade económica, política ou religiosa ou de obras radiodifundidas ou outros materiais da mesma natureza, caso tal utilização não seja expressamente reservada e desde que se indique a fonte, incluindo o nome do autor, ou utilização de obras ou outros materiais no âmbito de relatos de acontecimentos de actualidade, na medida justificada pelas necessidades de informação desde que seja indicada a fonte, incluindo o nome do autor, excepto quando tal se revele impossível;
 

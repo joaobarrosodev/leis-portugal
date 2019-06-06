@@ -14,4 +14,10 @@ b) Organizar consultas sobre todas as questões decorrentes da aplicação da pr
 
 c) Facilitar o intercâmbio de informações sobre a evolução pertinente em matéria de legislação e de jurisprudência, bem como no domínio económico, social, cultural e tecnológico;
 
-d) Funcionar como um fórum de avaliação do mercado digital das obras e dos outros objectos, incluindo a cópia privada e a utilização de medidas técnicas.
+d) Funcionar como um fórum de avaliação do mercado digital das obras e dos outros objectos, incluindo a cópia privada e a utilização de medidas técnicas;
+
+e) Examinar o impacto da transposição da Diretiva (UE) 2019/790 no funcionamento do mercado interno e realçar eventuais dificuldades de transposição;
+
+f) Facilitar o intercâmbio de informações sobre a evolução pertinente registada a nível da legislação e jurisprudência, bem como sobre a aplicação prática das medidas tomadas pelos Estados-Membros para aplicar a Diretiva (UE) 2019/790;
+
+g) Analisar quaisquer outras questões decorrentes da aplicação da Diretiva (UE) 2019/790.

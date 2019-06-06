@@ -50,6 +50,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b01e43a8-4d9e-48e6-be73-8564f0fe5a2f.0015.02/DOC_1#src.E0001)) Diretiva (UE) 2017/1564 do Parlamento Europeu e do Conselho, de 13 de setembro de 2017, relativa a determinadas utilizações permitidas de determinadas obras e outro material protegidos por direito de autor e direitos conexos em benefício das pessoas cegas, com deficiência visual ou com outras dificuldades de acesso a textos impressos e que altera a Diretiva 2001/29/CE relativa à harmonização de certos aspetos do direito de autor e dos direitos conexos na sociedade da informação (JO L 242 de 20.9.2017, p. 6).
+> ([^1^](http://publications.europa.eu/resource/cellar/fb245c7e-86d9-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva (UE) 2019/790 do Parlamento Europeu e do Conselho, de 17 de abril de 2019, relativa aos direitos de autor e direitos conexos no mercado único digital e que altera as Diretivas 96/9/CE e 2001/29/CE (JO L 130 de 17.5.2019, p. 92).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/b01e43a8-4d9e-48e6-be73-8564f0fe5a2f.0015.02/DOC_1#src.E0002)) JO L 167 de 22.6.2001, p. 10.»
+> ([^2^](http://publications.europa.eu/resource/cellar/fb245c7e-86d9-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Diretiva (UE) 2017/1564 do Parlamento Europeu e do Conselho, de 13 de setembro de 2017, relativa a determinadas utilizações permitidas de determinadas obras e outro material protegidos por direito de autor e direitos conexos em benefício das pessoas cegas, com deficiência visual ou com outras dificuldades de acesso a textos impressos e que altera a Diretiva 2001/29/CE relativa à harmonização de certos aspetos do direito de autor e dos direitos conexos na sociedade da informação (JO L 242 de 20.9.2017, p. 6).
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/fb245c7e-86d9-11e9-9f05-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 167 de 22.6.2001, p. 10.»
