@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1996-03-27 | Directiva 96/9/CE do Parlamento Europeu e do Conselho, de 11 de Março de 1996 |
+| 2019-06-06 | DIRETIVA (UE) 2019/790 |
