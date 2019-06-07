@@ -1,0 +1,3 @@
+###### Artigo 5.º — Práticas enológicas aplicáveis às categorias de vinhos espumantes
+
+Para além das práticas enológicas e restrições de aplicação geral estabelecidas no Regulamento (UE) n.º 1308/2013 e no anexo I do presente regulamento, as práticas enológicas específicas autorizadas e as restrições, incluindo o enriquecimento, a acidificação e a desacidificação, relativas aos vinhos espumantes, aos vinhos espumantes de qualidade e aos vinhos espumantes de qualidade aromáticos referidos no anexo VII, parte II, pontos 4), 5) e 6), do Regulamento (UE) n.º 1308/2013 são enumeradas no anexo II do presente regulamento.

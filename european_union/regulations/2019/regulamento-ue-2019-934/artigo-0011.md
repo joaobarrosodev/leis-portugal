@@ -1,0 +1,3 @@
+###### Artigo 11.º — Condições gerais relativas às operações de enriquecimento e às operações de acidificação e desacidificação dos produtos, excluído vinho
+
+Os tratamentos autorizados referidas no anexo VIII, parte I, secção D, ponto 1, do Regulamento (UE) n.º 1308/2013 devem ser efetuados de uma só vez. Todavia, os Estados-Membros podem autorizar que alguns desses tratamentos se efetuem em várias fases, se tal prática assegurar uma melhor vinificação dos produtos. Nesse caso, os limites previstos no anexo VIII do Regulamento (UE) n.º 1308/2013 são aplicáveis à operação em causa no seu conjunto.
