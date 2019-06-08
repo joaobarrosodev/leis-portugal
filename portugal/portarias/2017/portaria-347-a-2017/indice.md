@@ -140,4 +140,6 @@
 
 [Artigo 55.º — Entrada em vigor e produção de efeitos](artigo-0055.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 2.º)](anexo-i/anexo.md)
