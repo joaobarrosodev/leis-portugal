@@ -38,28 +38,6 @@
 
 [Artigo 14.º — Língua utilizada na designação, apresentação e rotulagem das bebidas espirituosas](artigo-0014.md)
 
-## CAPÍTULO III
-
-### INDICAÇÕES GEOGRÁFICAS
-
-[Artigo 15.º — Indicações geográficas](artigo-0015.md)
-
-[Artigo 16.º — Protecção das indicações geográficas](artigo-0016.md)
-
-[Artigo 17.º — Registo das indicações geográficas](artigo-0017.md)
-
-[Artigo 18.º — Cancelamento de uma indicação geográfica](artigo-0018.md)
-
-[Artigo 19.º — Indicações geográficas homónimas](artigo-0019.md)
-
-[Artigo 20.º — Indicações geográficas estabelecidas](artigo-0020.md)
-
-[Artigo 21.º — Alteração da ficha técnica](artigo-0021.md)
-
-[Artigo 22.º — Verificação do cumprimento das especificações constantes da ficha técnica](artigo-0022.md)
-
-[Artigo 23.º — Relação entre marcas e indicações geográficas](artigo-0023.md)
-
 ## CAPÍTULO IV
 
 ### DISPOSIÇÕES GERAIS, TRANSITÓRIAS E FINAIS
@@ -192,30 +170,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 354 de 31.12.2008, p. 34.
+> ([^1^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 354 de 31.12.2008, p. 34.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 165 de 30.4.2004, p. 1. Rectificação no JO L 191 de 28.5.2004, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 do Conselho.
+> ([^2^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Diretiva 2007/45/CE do Parlamento Europeu e do Conselho, de 5 de setembro de 2007, que estabelece as regras relativas às quantidades nominais dos produtos pré-embalados, revoga as Diretivas 75/106/CEE e 80/232/CEE do Conselho e altera a Diretiva 76/211/CEE do Conselho (JO L 247 de 21.9.2007, p. 17).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 40 de 11.2.1989, p. 1. Directiva alterada pela Decisão 92/10/CEE do Conselho (JO L 6 de 11.1.1992, p. 35).
+> ([^3^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0006)) A que se refere o anexo 2-D do Acordo entre a União Europeia e o Japão para uma Parceria Económica.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 11 de 14.1.1994, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1891/2006 (JO L 386 de 29.12.2006, p. 14).
+> ([^4^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (CEE) n.º 2009/92 da Comissão, de 20 de Julho de 1992, que determina os métodos de análise comunitários do álcool etílico de origem agrícola utilizado na elaboração das bebidas espirituosas, dos vinhos aromatizados, das bebidas espirituosas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (JO L 203 de 21.7.1992, p. 10).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Diretiva 2007/45/CE do Parlamento Europeu e do Conselho, de 5 de setembro de 2007, que estabelece as regras relativas às quantidades nominais dos produtos pré-embalados, revoga as Diretivas 75/106/CEE e 80/232/CEE do Conselho e altera a Diretiva 76/211/CEE do Conselho (JO L 247 de 21.9.2007, p. 17).
+> ([^5^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (CE) n.º 1267/94 da Comissão, de 1 de Junho de 1994, que aplica os acordos entre a União Europeia e países terceiros relativos ao reconhecimento mútuo de determinadas bebidas espirituosas (JO L 138 de 2.6.1994, p. 7). Regulamento alterado pelo Regulamento (CE) n.º 1434/97 (JO L 196 de 24.7.1997, p. 56).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) A que se refere o anexo 2-D do Acordo entre a União Europeia e o Japão para uma Parceria Económica.
+> ([^6^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Regulamento (CE) n.º 2870/2000 da Comissão, de 19 de Dezembro de 2000, que estabelece métodos de análise comunitários de referência aplicáveis no sector das bebidas espirituosas (JO L 333 de 29.12.2000, p. 20). Regulamento alterado pelo Regulamento (CE) n.º 2091/2002 (JO L 322 de 27.11.2002, p. 11).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (CEE) n.º 2009/92 da Comissão, de 20 de Julho de 1992, que determina os métodos de análise comunitários do álcool etílico de origem agrícola utilizado na elaboração das bebidas espirituosas, dos vinhos aromatizados, das bebidas espirituosas à base de vinho e dos cocktails aromatizados de produtos vitivinícolas (JO L 203 de 21.7.1992, p. 10).
+> ([^7^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 10 de 12.1.2002, p. 53.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (CE) n.º 1267/94 da Comissão, de 1 de Junho de 1994, que aplica os acordos entre a União Europeia e países terceiros relativos ao reconhecimento mútuo de determinadas bebidas espirituosas (JO L 138 de 2.6.1994, p. 7). Regulamento alterado pelo Regulamento (CE) n.º 1434/97 (JO L 196 de 24.7.1997, p. 56).
+> ([^8^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 10 de 12.1.2002, p. 47.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Regulamento (CE) n.º 2870/2000 da Comissão, de 19 de Dezembro de 2000, que estabelece métodos de análise comunitários de referência aplicáveis no sector das bebidas espirituosas (JO L 333 de 29.12.2000, p. 20). Regulamento alterado pelo Regulamento (CE) n.º 2091/2002 (JO L 322 de 27.11.2002, p. 11).
+> ([^9^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 10 de 12.1.2002, p. 53.
+> ([^10^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 330 de 5.12.1998, p. 32. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 10 de 12.1.2002, p. 47.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 229 de 30.8.1980, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 330 de 5.12.1998, p. 32. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 237 de 10.9.1994, p. 13. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.
+> ([^11^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 237 de 10.9.1994, p. 13. Directiva alterada pelo Regulamento (CE) n.º 1882/2003.

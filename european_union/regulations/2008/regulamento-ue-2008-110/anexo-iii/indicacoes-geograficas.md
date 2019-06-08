@@ -14,7 +14,7 @@
 | *Ron de Guatemala* | Guatemala |  |
 | 2. Whisky/Whiskey |  |  |
 |  | *Scotch Whisky* | Reino Unido (Escócia) |
-| *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0015) | Irlanda |  |
+| *Irish Whiskey/Uisce Beatha Eireannach/Irish Whisky* [(^1^)](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0015) | Irlanda |  |
 | *Whisky breton/Whisky de Bretagne* | França |  |
 | *Whisky alsacien/Whisky d'Alsace* | França |  |
 | 3. Aguardentes de cereais |  |  |
@@ -85,7 +85,7 @@
 | *Grappa veneta/Grappa del Veneto* | Itália |  |
 | *Südtiroler Grappa/Grappa dell'Alto Adige* | Itália |  |
 | *Grappa siciliana/Grappa di Sicilia* | Itália |  |
-| [**►M16**](http://publications.europa.eu/resource/celex/32019R0674) *Grappa di Marsala* **◄** | [**►M16**](http://publications.europa.eu/resource/celex/32019R0674) Itália**◄** |  |
+| [**►M16**](http://publications.europa.eu/resource/celex/32019R0674) **◄** | [**►M16**](http://publications.europa.eu/resource/celex/32019R0674) Itália**◄** |  |
 | *[**►M11**](http://publications.europa.eu/resource/celex/32018R1098) Τσικουδιά/Tsikoudia/Τσίπουρο/Tsipouro**◄*** | Grécia |  |
 | *Τσικουδιά Κρήτης/Tsikoudia de Creta* | Grécia |  |
 | *Τσίπουρο Μακεδονίας/Tsipouro* da Macedónia | Grécia |  |
@@ -144,7 +144,7 @@
 | *Hrvatska loza* | Croácia |  |
 | *Hrvatska stara šljivovica* | Croácia |  |
 | *Slavonska šljivovica* | Croácia |  |
-| *Pisco* [(^2^)](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0016) | Peru |  |
+| *Pisco* [(^2^)](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0016) | Peru |  |
 | 10. Aguardentes de sidra e de perada |  |  |
 |  | *Calvados* | França |
 | *Calvados Pays d'Auge* | França |  |
@@ -154,7 +154,7 @@
 | *Eau-de-vie de poiré de Normandie* | França |  |
 | *Eau-de-vie de cidre du Maine* | França |  |
 | *Aguardiente de sidra de Asturias* | Espanha |  |
-| *Somerset Cider Brandy* [(^3^)](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0017) | Reino Unido |  |
+| *Somerset Cider Brandy* [(^3^)](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0017) | Reino Unido |  |
 | 15. Vodka |  |  |
 |  | *Svensk Vodka/Swedish Vodka* | Suécia |
 | *Suomalainen Vodka/Finsk Vodka/Vodka of Finland* | Finlândia |  |
@@ -203,15 +203,15 @@
 | [**►M16**](http://publications.europa.eu/resource/celex/32019R0674) **◄** | [**►M16**](http://publications.europa.eu/resource/celex/32019R0674) Eslovénia**◄** |  |
 | 31. Vodka Aromatizado |  |  |
 |  | Vodka à base de ervas da planície da Podláquia do Norte aromatizado com extrato de «erva de bisonte»*/Wódka ziołowa z Niziny Północnopodlaskiej aromatyzowana ekstraktem z trawy żubrowej* | Polónia |
-| *Polska Wódka/Polish Vodka* [(^4^)](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0018) | Polónia |  |
-| *Originali lietuviška degtinė/Original Lithuanian vodka* [(^4^)](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0018) | Lituânia |  |
+| *Polska Wódka/Polish Vodka* [(^4^)](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0018) | Polónia |  |
+| *Originali lietuviška degtinė/Original Lithuanian vodka* [(^4^)](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0018) | Lituânia |  |
 | 32. Licor |  |  |
 |  | *Berliner Kümmel* | Alemanha |
 | *Hamburger Kümmel* | Alemanha |  |
 | *Münchener Kümmel* | Alemanha |  |
 | *Chiemseer Klosterlikör* | Alemanha |  |
 | *Bayerischer Kräuterlikör* | Alemanha |  |
-| *Irish Cream* [(^5^)](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0019) | Irlanda |  |
+| *Irish Cream* [(^5^)](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0019) | Irlanda |  |
 | *Palo de Mallorca* | Espanha |  |
 | *Mirto di Sardegna* | Itália |  |
 | *Liquore di limone di Sorrento* | Itália |  |
@@ -266,7 +266,7 @@
 | *Ronmiel de Canarias* | Espanha |  |
 | *Genièvre aux fruits/Vruchtenjenever/Jenever met vruchten/Fruchtgenever* | Bélgica, Países Baixos, Alemanha (Estados Federados da Renânia do Norte-Vestefália e da Baixa Saxónia) |  |
 | *Domači rum* | Eslovénia |  |
-| *Irish Poteen/Irish Poitín* | [**►M11**](http://publications.europa.eu/resource/celex/32018R1098) Irlanda [(^1^)](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0020) **◄** |  |
+| *Irish Poteen/Irish Poitín* | [**►M11**](http://publications.europa.eu/resource/celex/32018R1098) Irlanda [(^1^)](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0020) **◄** |  |
 | *Trauktinė* | Lituânia |  |
 | *Trauktinė Palanga* | Lituânia |  |
 | *Trauktinė Dainava* | Lituânia |  |

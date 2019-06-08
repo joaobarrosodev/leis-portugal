@@ -18,7 +18,7 @@ a) Ser obtidas a partir de qualquer matéria-prima agrícola constante do anexo 
 
 b) Ser objecto de adição de álcool tal como definido no ponto 5 do anexo I do presente regulamento;
 
-c) Contém substâncias aromatizantes, tal como definidas na alínea b) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho de, 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros de alimentícios ([^1^](http://publications.europa.eu/resource/cellar/8aa239d7-ad35-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)) e preparações aromatizantes, tal como definidas na alínea d) do n.º 2 do artigo 3.º do referido regulamento;
+c) Contém substâncias aromatizantes, tal como definidas na alínea b) do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho de, 16 de Dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros de alimentícios ([^1^](http://publications.europa.eu/resource/cellar/5c3561d3-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0001)) e preparações aromatizantes, tal como definidas na alínea d) do n.º 2 do artigo 3.º do referido regulamento;
 
 d) Conter uma coloração tal como definida no ponto 10 do anexo I do presente regulamento;
 
