@@ -131,3 +131,5 @@
 [Artigo 50.º — Avaliação](artigo-0050.md)
 
 [Artigo 51.º — Entrada em vigor e produção de efeitos](artigo-0051.md)
+
+[Assinatura](assinatura.md)

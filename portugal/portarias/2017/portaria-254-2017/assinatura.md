@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 8 de agosto de 2017. - O Ministro do Trabalho, Solidariedade e Segurança Social, José António Fonseca Vieira da Silva, em 9 de agosto de 2017. - O Ministro da Agricultura, Florestas e Desenvolvimento Rural, Luís Manuel Capoulas Santos, em 9 de agosto de 2017.
