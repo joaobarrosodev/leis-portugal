@@ -12,6 +12,6 @@ c) Cumprimento de requisitos e normas aplicáveis no âmbito da condicionalidade
 
 3. Os resultados das verificações administrativas e no local devem ser apreciados para determinar se os eventuais problemas detetados representam, de um modo geral, um risco para outras operações semelhantes, outros beneficiários ou outros organismos. A avaliação deve identificar igualmente as causas dessas situações, os exames complementares que possam ser necessários e as medidas corretivas e preventivas necessárias.
 
-4. A autoridade competente deve efetuar controlos físicos no local, caso a fotointerpretação das ortoimagens (aéreas ou de satélite) não proporcione resultados que permitam retirar conclusões definitivas, que a autoridade competente considere satisfatórias, sobre a elegibilidade ou a dimensão correta da superfície objeto das verificações administrativas ou no local.
+4. A autoridade competente deve efetuar inspeções físicas no terreno sempre que a fotointerpretação de ortoimagens aéreas ou de satélite ou outros elementos de prova pertinentes, incluindo os fornecidos pelo beneficiário a pedido da autoridade competente, não apresentem resultados que permitam retirar conclusões definitivas, a contento da autoridade competente, sobre a elegibilidade ou, se for caso disso, a dimensão correta das superfícies objeto de controlos administrativos ou no local.
 
 5. O presente capítulo aplica-se a todas as verificações realizadas nos termos do presente regulamento, sem prejuízo das normas específicas dos títulos IV e V. No entanto, o n.º 3 não se aplica ao título V.

@@ -4,4 +4,4 @@
 
 2. Noutros casos, e quando se justifique, a avaliação deve ser efetuada pelos meios adequados, definidos pela autoridade de controlo competente, que assegurem uma precisão pelo menos equivalente à exigida relativamente às avaliações oficiais segundo as normas nacionais.
 
-3. Quando se justifique, as verificações no local podem ser efetuados por meio de técnicas de teledeteção.
+3. Se for caso disso, os controlos no local podem ser efetuados recorrendo a técnicas de teledeteção ou a dados dos satélites Sentinels do Programa Copernicus ou outros com valor pelo menos equivalente.

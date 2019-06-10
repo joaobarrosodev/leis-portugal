@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Aplicação de reduções, indeferimentos, retiradas e sanções
 
-Se um incumprimento objeto da aplicação de sanções, por força do título IV, capítulo II, do Regulamento Delegado (UE) n.º 640/2014 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/09e6fafc-d910-470b-845e-39941492c41e.0015.02/DOC_1#E0001)), estiver sujeito também a retiradas ou sanções, por força do título II, capítulos III e IV, ou do título III do referido regulamento:
+Se um incumprimento objeto da aplicação de sanções, por força do título IV, capítulo II, do Regulamento Delegado (UE) n.º 640/2014 da Comissão ([^1^](http://publications.europa.eu/resource/cellar/8da9168f-b86f-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)), estiver sujeito também a retiradas ou sanções, por força do título II, capítulos III e IV, ou do título III do referido regulamento:
 
 a) As reduções, indeferimentos, retiradas ou sanções previstas no título II, capítulos III e IV, ou no título III do Regulamento Delegado (UE) n.º 640/2014 aplicam-se aos regimes de pagamento direto ou às medidas de desenvolvimento rural no âmbito do sistema integrado;
 

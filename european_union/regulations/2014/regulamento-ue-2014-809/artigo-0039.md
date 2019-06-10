@@ -1,6 +1,6 @@
 ###### Artigo 39.º — Verificação das condições de elegibilidade
 
-1. A elegibilidade das parcelas agrícolas é verificada por meios apropriados. Essa verificação deve incluir igualmente uma verificação da cultura, se for caso disso. Para o efeito, deve ser pedida, se necessário, a apresentação de provas suplementares.
+1. A elegibilidade das parcelas agrícolas deve ser verificada por todos os meios apropriados, incluindo os elementos de prova fornecidos pelo beneficiário a pedido da autoridade competente. Essa verificação deve ainda incluir, se for caso disso, uma verificação da cultura. Para o efeito, se necessário, deve ser pedida a apresentação de provas suplementares.
 
 2. Em relação aos prados permanentes suscetíveis de servir de pasto e que fazem parte das práticas locais estabelecidas quando a erva e outras forrageiras herbáceas não sejam tradicionalmente predominantes nas zonas de pastagem, se for caso disso, o coeficiente de redução, em conformidade com disposto no artigo 32.º, n.º 5, do Regulamento (UE) n.º 1307/2013, pode ser aplicado à superfície elegível, medida em conformidade com o artigo 38.º do presente regulamento. Em caso de utilização em comum de superfícies, as autoridades competentes procedem à sua repartição entre os beneficiários interessados proporcionalmente à utilização ou ao direito de utilização dessas superfícies.
 

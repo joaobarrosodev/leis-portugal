@@ -2,7 +2,7 @@
 
 1. Se for caso disso, os controlos administrativos devem incluir controlos cruzados dos seguintes aspetos:
 
-a) Direitos ao pagamento e parcelas declarados, a fim de evitar a concessão múltipla da mesma ajuda ou do mesmo apoio a título do mesmo ano civil ou campanha, e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» enunciados no anexo I do Regulamento (UE) n.º 1307/2013 e no anexo VI do Regulamento (CE) n.º 73/2009 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/09e6fafc-d910-470b-845e-39941492c41e.0015.02/DOC_1#E0006)), e medidas de apoio «superfícies» definidas no artigo 2.º, n.º 21, segundo parágrafo, do Regulamento Delegado (UE) n.º 640/2014;
+a) Direitos ao pagamento e parcelas declarados, a fim de evitar a concessão múltipla da mesma ajuda ou do mesmo apoio a título do mesmo ano civil ou campanha, e prevenir a cumulação indevida de ajudas concedidas a título de regimes de ajuda «superfícies» enunciados no anexo I do Regulamento (UE) n.º 1307/2013 e no anexo VI do Regulamento (CE) n.º 73/2009 do Conselho ([^7^](http://publications.europa.eu/resource/cellar/8da9168f-b86f-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0007)), e medidas de apoio «superfícies» definidas no artigo 2.º, n.º 21, segundo parágrafo, do Regulamento Delegado (UE) n.º 640/2014;
 
 b) Direitos ao pagamento, para verificar a sua existência e a elegibilidade para a ajuda;
 
@@ -17,6 +17,8 @@ f) Declaração do beneficiário no pedido único sobre a sua filiação numa or
 g) Conformidade com os critérios de aprovação das organizações interprofissionais e a lista dos seus membros, no mínimo, de cinco em cinco anos.
 
 Para os efeitos da alínea c), se o sistema integrado previr formulários para pedidos de ajuda geoespacial, os controlos cruzados devem incidir na intersecção geográfica da superfície declarada digitalizada com o sistema de identificação das parcelas agrícolas. Além disso, devem ser realizados controlos cruzados para evitar a duplicação de pedidos para a mesma superfície.
+
+Os dados relativos aos pedidos ou aos requerentes que sejam considerados inadmissíveis ou inelegíveis para pagamento, a que se refere o artigo 34.º, n.º 1, devem ser utilizados para efeitos do primeiro parágrafo, alíneas a), c) e e), do presente número.
 
 2. A comunicação de casos de incumprimento detetados por controlos cruzados deve ser seguida dos procedimentos administrativos adequados e, se for caso disso, de um controlo no local.
 
