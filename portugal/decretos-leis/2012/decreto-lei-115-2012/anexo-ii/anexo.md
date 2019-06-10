@@ -82,4 +82,10 @@ nn) Convento de Jesus, em Setúbal.
 
 oo) Igreja Matriz de Setúbal.
 
+pp) Antigo Paço Episcopal de Évora, também designado por edifício do Museu Nacional Frei Manuel do Cenáculo.
+
+qq) Forte de Sacavém ou Reduto do Monte Cintra, em Sacavém.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 78/2019 - Diário da República n.º 108/2019, Série I de 2019-06-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/78-2019-122498959), em vigor a partir de 2019-06-10
+
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 205/2012 - Diário da República n.º 169/2012, Série I de 2012-08-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2012-174824), em vigor a partir de 2012-09-05
