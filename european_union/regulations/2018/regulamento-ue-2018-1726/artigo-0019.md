@@ -1,4 +1,6 @@
-###### Artigo 19.º — Funções do Conselho de Administração
+###### Artigo 19.º
+
+Funções do Conselho de Administração
 
 1. O Conselho de Administração:
 
@@ -62,13 +64,15 @@ cc) Nomeia um responsável pela proteção de dados, nos termos do Regulamento (
 
 dd) Adota as regras de execução para a aplicação do Regulamento (CE) n.º 1049/2001;
 
-ee) Adota os relatórios sobre a conceção do SES, nos termos do artigo 72.º, n.º 2, do Regulamento (UE) 2017/2226, e os relatórios sobre a conceção do ETIAS, nos termos do artigo 92.º, n.º 2, do Regulamento (UE) 2018/1240.
+ee) Adota os relatórios sobre o desenvolvimento do SES, nos termos do artigo 72.º, n.º 2, do Regulamento (UE) 2017/2226, os relatórios sobre o desenvolvimento do ETIAS, nos termos do artigo 92.º, n.º 2, do Regulamento (UE) 2018/1240, e os relatórios sobre o desenvolvimento do ECRIS-TCN e sobre a aplicação de referência do ECRIS, nos termos do artigo 36.º, n.º 3, do Regulamento (UE) 2019/816;
 
-ff) Adota os relatórios sobre o funcionamento técnico do SIS II nos termos do artigo 50.º, n.º 4, do Regulamento (CE) n.º 1987/2006 e do artigo 66.º, n.º 4, da Decisão 2007/533/JAI, respetivamente, do VIS, nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI, do SES, nos termos do artigo 72.º, n.º 4, do Regulamento (UE) 2017/2226, e do ETIAS nos termos do artigo 92.º, n.º 4, do Regulamento (UE) 2018/1240;
+e-ea) Adota relatórios sobre o ponto da situação do desenvolvimento dos componentes de interoperabilidade, nos termos do artigo 78.º, n.º 2, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 2 do Regulamento (UE) 2019/818;
+
+ff) Adota relatórios sobre o funcionamento técnico do SIS, nos termos do artigo 60.º, n.º 7, do Regulamento (UE) 2018/1861 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/0eb4c36f-b876-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0007)) e do artigo 74.º, n.º 8, do Regulamento (UE) 2018/1862 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/0eb4c36f-b876-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0008)), do VIS, nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 767/2008 e do artigo 17.º, n.º 3, da Decisão 2008/633/JAI, do SES, nos termos do artigo 72.º, n.º 4, do Regulamento (UE) 2017/2226, do ETIAS, nos termos do artigo 92.º, n.º 4, do Regulamento (UE) 2018/1240 relativo ao ECRIS-TCN e à aplicação de referência ECRIS, nos termos do artigo 36.º, n.º 8, do Regulamento (UE) 2019/816 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/0eb4c36f-b876-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0009)) e dos componentes de interoperabilidade, nos termos do artigo 78.º, n.º 3, do Regulamento (UE) 2019/817 e do artigo 74.º, n.º 3 do Regulamento (UE) 2019/818;
 
 gg) Adota o relatório anual sobre as atividades do Sistema Central do Eurodac, nos termos do artigo 40.º, n.º 1, do Regulamento (UE) n.º 603/2013;
 
-hh) Adota observações formais sobre os relatórios da Autoridade Europeia para a Proteção de Dados em matéria de auditoria, nos termos do artigo 45.º, n.º 2, do Regulamento (CE) n.º 1987/2006, do artigo 42.º, n.º 2, do Regulamento (CE) n.º 767/2008, do artigo 31.º, n.º 2, do Regulamento (UE) n.º 603/2013, do artigo 56.º, n.º 2, do Regulamento (UE) 2017/2226 e do artigo 67.º do Regulamento (UE) 2018/1240, e assegura o adequado seguimento dessas auditorias;
+hh) Adota observações formais sobre os relatórios da Autoridade Europeia para a Proteção de Dados em matéria de auditoria, nos termos do artigo 56.º, n.º 2, do Regulamento (UE) 2018/1861, do artigo 42.º, n.º 2, do Regulamento (CE) n.º 767/2008, do artigo 31.º, n.º 2, do Regulamento (UE) n.º 603/2013, do artigo 56.º, n.º 2, do Regulamento (UE) 2017/226, do artigo 67.º do Regulamento (UE) 2018/1240, do artigo 29.º, n.º 2, do Regulamento (UE) 2019/816 e do artigo 52.º dos Regulamentos (UE) 2019/817 e (UE) 2019/818, e assegura que seja dado o adequado seguimento a essas auditorias;
 
 ii) Publica estatísticas relacionadas com o SIS II, nos termos do artigo 50.º, n.º 3, do Regulamento (CE) n.º 1987/2006 e do artigo 66.º, n.º 3, da Decisão 2007/533/JAI, respetivamente;
 
@@ -78,7 +82,9 @@ kk) Publica estatísticas relacionadas com o SES, nos termos do artigo 63.º do 
 
 ll) Publica estatísticas relacionadas com o ETIAS, nos termos do artigo 84.º do Regulamento (UE) 2018/1240;
 
-mm) Assegura a publicação anual da lista das autoridades competentes autorizadas a consultar diretamente os dados introduzidos no SIS II, nos termos do artigo 31.º, n.º 8, do Regulamento (CE) n.º 1987/2006 e do artigo 46.º, n.º 8, da Decisão 2007/533/JAI, juntamente com a lista dos serviços dos sistemas nacionais do SIS II (serviços N.SIS II) e dos gabinetes Sirene, nos termos do artigo 7.º, n.º 3, do Regulamento (CE) n.º 1987/2006 e do artigo 7.º, n.º 3, da Decisão 2007/533/JAI, respetivamente, bem como da lista das autoridades competentes nos termos do artigo 65.º, n.º 2, do Regulamento (UE) 2017/2226 e da lista das autoridades competentes nos termos do artigo 87.º, n.º 2, do Regulamento (UE) 2018/1240;
+ll-A) Apresenta à Comissão estatísticas relacionadas com o ECRIS-TCN e a aplicação de referência do ECRIS, nos termos do artigo 32.º, n.º 3, segundo parágrafo, do Regulamento (UE) 2019/816;
+
+mm) Assegura a publicação anual da lista das autoridades competentes autorizadas a consultar diretamente os dados no SIS, nos termos do artigo 41.º, n.º 8, do Regulamento (UE) 2018/1861 e do artigo 56.º, n.º 7, do Regulamento (UE) 2018/1862, juntamente com a lista dos gabinetes dos sistemas nacionais do SIS (N.SIS) e dos gabinetes SIRENE, em conformidade com o artigo 7.º, n.º 3, do Regulamento (UE) 2018/1861 e o artigo 7.º, n.º 3, do Regulamento (UE) 2018/1862, respetivamente, bem como a lista de autoridades competentes, nos termos do artigo 65.º, n.º 2, do Regulamento (UE) 2017/2226, a lista de autoridades competentes nos termos do artigo 87.º, n.º 2, do Regulamento (UE) 2018/1240, a lista de autoridades centrais nos termos do artigo 34.º, n.º 2, do Regulamento (UE) 2019/816 e a lista de autoridades nos termos do artigo 71.º, n.º 1, do Regulamento (UE) 2019/817 e do artigo 67.º, n.º 1 do Regulamento (UE) 2019/818;
 
 nn) Assegura a publicação anual da lista das unidades, nos termos do artigo 27.º, n.º 2, do Regulamento (UE) n.º 603/2013;
 

@@ -1,4 +1,6 @@
-###### Artigo 27.º — Grupos consultivos
+###### Artigo 27.º
+
+Grupos consultivos
 
 1. Prestam ao Conselho de Administração aconselhamento especializado respeitante aos sistemas informáticos de grande escala, em particular no contexto da elaboração do programa de trabalho anual e do relatório anual de atividades, os seguintes grupos consultivos:
 
@@ -10,6 +12,10 @@ c) Grupo Consultivo do Eurodac;
 
 d) Grupo Consultivo do SES-ETIAS;
 
+da) Grupo Consultivo do ECRIS-TCN;
+
+d-B) Grupo Consultivo da Interoperabilidade;
+
 e) Qualquer outro grupo consultivo respeitante a um sistema informático de grande escala, se previsto no ato jurídico da União aplicável que rege a criação, o desenvolvimento, o funcionamento e a utilização desse sistema informático de grande escala.
 
 2. Cada Estado-Membro vinculado, nos termos do direito da União, por qualquer ato jurídico da União que reja a criação, o desenvolvimento, o funcionamento e a utilização de um sistema informático de grande escala específico, assim como a Comissão, nomeia, por um período de quatro anos renovável, um membro para o grupo consultivo respeitante a esse sistema informático de grande escala.
@@ -18,7 +24,15 @@ Se, ao abrigo do artigo 4.º do Protocolo n.º 22, a Dinamarca decidir proceder 
 
 Cada país associado à aplicação, à execução e ao desenvolvimento do acervo de Schengen e às medidas relativas a Dublim e ao Eurodac que participe num determinado sistema informático de grande escala, nomeia um membro para o grupo consultivo respeitante a esse sistema informático de grande escala.
 
-3. A Europol, a Eurojust e a Agência Europeia da Guarda de Fronteiras e Costeira podem, cada uma, nomear um representante para o Grupo Consultivo do SIS II. A Europol pode nomear também um representante para os Grupos Consultivos do VIS, do Eurodac e do SES-ETIAS. A Agência Europeia da Guarda de Fronteiras e Costeira pode nomear também um representante para o Grupo Consultivo do SES-ETIAS.
+3. A Europol, a Eurojust e a Agência Europeia da Guarda de Fronteiras e Costeira podem, cada uma, nomear um representante para o Grupo Consultivo do SIS II.
+
+A Europol pode nomear também um representante para os Grupos Consultivos do VIS e do Eurodac e do SES-ETIAS.
+
+A Agência Europeia da Guarda de Fronteiras e Costeira pode nomear também um representante para o Grupo Consultivo do SES-ETIAS.
+
+A Eurojust, a Europol e a Procuradoria Europeia podem nomear também um representante para o Grupo Consultivo do ECRIS-TCN.
+
+A Europol, a Eurojust e a Agência Europeia da Guarda de Fronteiras e Costeira podem, cada uma, nomear um representante para o Grupo Consultivo da Interoperabilidade.
 
 4. Os membros, efetivos e suplentes, do Conselho de Administração não podem ser membros de um grupo consultivo. O diretor-executivo, ou o seu representante, pode estar presente, com o estatuto de observador, em todas as reuniões dos grupos consultivos.
 

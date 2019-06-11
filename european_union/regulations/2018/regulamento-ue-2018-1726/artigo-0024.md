@@ -1,4 +1,6 @@
-###### Artigo 24.º — Competências do diretor-executivo
+###### Artigo 24.º
+
+Competências do diretor-executivo
 
 1. O diretor-executivo gere a Agência. O diretor-executivo assiste o Conselho de Administração e responde perante este. Quando convidado a fazê-lo, o diretor-executivo informa o Parlamento Europeu do seu desempenho. O Conselho pode convidar o diretor-executivo a informá-lo do seu desempenho.
 
@@ -34,13 +36,13 @@ m) A elaboração do projeto de mapa previsional das receitas e despesas da Agê
 
 n) A execução do orçamento da Agência;
 
-o) A criação e a aplicação de um sistema eficaz de acompanhamento e avaliações regulares: i) de sistemas informáticos de grande escala, inclusivamente de estatísticas, e ii) da Agência, nomeadamente da eficácia e da eficiência no cumprimento dos seus objetivos;
+o) A criação e a aplicação de um sistema eficaz de acompanhamento e avaliações regulares:
 
 i) de sistemas informáticos de grande escala, inclusivamente de estatísticas, e
 
 ii) da Agência, nomeadamente da eficácia e da eficiência no cumprimento dos seus objetivos;
 
-p) A criação das normas de confidencialidade, sem prejuízo do disposto no artigo 17.º do Estatuto dos Funcionários, em cumprimento do disposto no artigo 17.º do Regulamento (CE) n.º 1987/2006, no artigo 17.º da Decisão 2007/533/JAI, no artigo 26.º, n.º 9, do Regulamento (CE) n.º 767/2008 e no artigo 4.º, n.º 4, do Regulamento (UE) n.º 603/2013, no artigo 37.º, n.º 4, do Regulamento (UE) 2017/2226 e no artigo 74.º, n.º 2, do Regulamento (UE) 2018/1240;
+p) Sem prejuízo do disposto no artigo 17.º do Estatuto dos Funcionários, o estabelecimento das normas de confidencialidade, em cumprimento do disposto no artigo 17.º do Regulamento (CE) n.º 1987/2006, no artigo 17.º da Decisão 2007/533/JAI, no artigo 26.º, n.º 9, do Regulamento (CE) n.º 767/2008 e no artigo 4.º, n.º 4, do Regulamento (UE) n.º 603/2013; no artigo 37.º, n.º 4, do Regulamento (UE) 2017/2226, no artigo 74.º, n.º 2, do Regulamento (UE) 2018/1240, no artigo 11.º, n.º 16, do Regulamento (UE) 2019/816 e no artigo 55.º, n.º 2, dos Regulamentos (UE) 2019/817 e (UE) 2019/818;
 
 q) A negociação e, após aprovação pelo Conselho de Administração, a assinatura de um acordo relativo à sede da Agência, assim como de acordos sobre as instalações técnicas e de salvaguarda, com os Estados-Membros de acolhimento;
 

@@ -1,6 +1,8 @@
-###### Artigo 14.º — Acompanhamento de atividades de investigação
+###### Artigo 14.º
 
-1. A Agência acompanha a evolução das atividades de investigação pertinentes para a gestão operacional do SIS II, do VIS, do Eurodac, do SES, do ETIAS, da DubliNet e de outros sistemas informáticos de grande escala, a que se refere o artigo 1.º, n.º 5.
+Acompanhamento de atividades de investigação
+
+1. A Agência acompanha a evolução das atividades de investigação pertinentes para a gestão operacional do SIS II, do VIS, do Eurodac, do SES, do ETIAS, da DubliNet, do ECRIS-TCN e de outros sistemas informáticos de grande escala referidos no artigo 1.º, n.º 5.
 
 2. A Agência pode contribuir para a execução das partes do Programa-Quadro de Investigação e Inovação da União Europeia relacionadas com os sistemas informáticos de grande escala no domínio da liberdade, da segurança e da justiça. Para esse efeito, e sempre que a Comissão tenha delegado as respetivas competências na Agência, esta desempenha as seguintes atribuições:
 

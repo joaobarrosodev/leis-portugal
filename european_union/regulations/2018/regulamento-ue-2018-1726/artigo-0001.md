@@ -1,4 +1,6 @@
-###### Artigo 1.º — Objeto
+###### Artigo 1.º
+
+Objeto
 
 1. É criada uma Agência da União Europeia para a Gestão Operacional de Sistemas Informáticos de Grande Escala no Espaço de Liberdade, Segurança e Justiça («Agência»).
 
@@ -6,7 +8,7 @@
 
 3. A Agência é responsável pela gestão operacional do Sistema de Informação de Schengen (SIS II), do Sistema de Informação sobre Vistos (VIS) e do Eurodac.
 
-4. A Agência é responsável pela conceção, pelo desenvolvimento ou pela gestão operacional do Sistema de Entrada/Saída (SES), da DubliNet e do Sistema Europeu de Informação e Autorização de Viagem (ETIAS).
+4. A Agência é responsável pela preparação, pelo desenvolvimento e pela gestão operacional do Sistema de Entrada/Saída (SES), da DubliNet, do Sistema Europeu de Informação e Autorização de Viagem (ETIAS), do ECRIS-TCN e da aplicação de referência do ECRIS.
 
 5. À Agência pode ser igualmente conferida a responsabilidade pela conceção, pelo desenvolvimento ou pela gestão operacional de outros sistemas informáticos de grande escala no espaço de liberdade, segurança e justiça, para além dos referidos nos n.^os^ 3 e 4 do presente artigo, incluindo sistemas já existentes, mas apenas se tal estiver previsto nos atos jurídicos aplicáveis da União que regem esses sistemas, com base nos artigos 67.º a 89.º do TFUE, tendo em conta, se for caso disso, a evolução das atividades de investigação a que se refere o artigo 14.º do presente regulamento, assim como os resultados de projetos-piloto e as provas de conceito a que se refere o artigo 15.º do presente regulamento.
 
