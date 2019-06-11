@@ -27,19 +27,3 @@ c) O artigo 77.º, ponto 6, é aplicável a partir de 28 de dezembro de 2020.
 6. A decisão da Comissão a que se refere o n.º 2 é publicada no *Jornal Oficial da União Europeia*.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável nos Estados-Membros em conformidade com os Tratados.
-
-Feito em Bruxelas, em 28 de novembro de 2018.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**A. TAJANI**
-
-***Pelo Conselho***
-
-***A Presidente***
-
-**K. EDTSTADLER**
-
----

@@ -2,7 +2,7 @@
 
 1. A pedido da autoridade competente do Estado-Membro autor da indicação, são introduzidas no SIS indicações relativas às seguintes categorias de pessoas:
 
-a) Pessoas desaparecidas que devam ser colocadas sob proteção: i) para sua própria proteção, ii) para prevenir uma ameaça à ordem ou à segurança públicas;
+a) Pessoas desaparecidas que devam ser colocadas sob proteção:
 
 i) para sua própria proteção,
 
@@ -12,7 +12,7 @@ b) Pessoas desaparecidas que não precisem de ser colocadas sob proteção;
 
 c) Crianças que corram risco de rapto por um dos progenitores, um familiar ou um tutor e devam ser impedidas de viajar;
 
-d) Crianças que devam ser impedidas de viajar devido a um risco concreto e manifesto de serem retiradas do território de um Estado-Membro ou de deixarem esse território e de i) serem vítimas de tráfico de seres humanos ou de casamento forçado, mutilação genital feminina ou outras formas de violência de género, ii) serem vítimas de infrações terroristas ou serem envolvidas em tais infrações, ou iii) serem recrutadas ou alistadas por grupos armados ou serem levadas a participar ativamente em hostilidades;
+d) Crianças que devam ser impedidas de viajar devido a um risco concreto e manifesto de serem retiradas do território de um Estado-Membro ou de deixarem esse território e de
 
 i) serem vítimas de tráfico de seres humanos ou de casamento forçado, mutilação genital feminina ou outras formas de violência de género,
 

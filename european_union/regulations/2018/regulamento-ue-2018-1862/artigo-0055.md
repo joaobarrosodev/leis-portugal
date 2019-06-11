@@ -4,7 +4,7 @@
 
 2. As indicações relativas a pessoas desaparecidas ou pessoas vulneráveis que devam ser impedidas de viajar, nos termos do artigo 32.º, são suprimidas de acordo com as seguintes regras:
 
-a) Em relação a crianças desaparecidas e crianças que corram risco de rapto, a indicação é suprimida: i) aquando da resolução do caso, designadamente quando a criança for localizada ou repatriada ou quando as autoridades competentes do Estado-Membro de execução tomarem uma decisão sobre a guarda da criança, ii) quando expirar a indicação, nos termos do artigo 53.º, ou iii) por decisão da autoridade competente do Estado-Membro autor da indicação;
+a) Em relação a crianças desaparecidas e crianças que corram risco de rapto, a indicação é suprimida:
 
 i) aquando da resolução do caso, designadamente quando a criança for localizada ou repatriada ou quando as autoridades competentes do Estado-Membro de execução tomarem uma decisão sobre a guarda da criança,
 
@@ -12,7 +12,7 @@ ii) quando expirar a indicação, nos termos do artigo 53.º, ou
 
 iii) por decisão da autoridade competente do Estado-Membro autor da indicação;
 
-b) Em relação a adultos desaparecidos, quando não for solicitada qualquer medida de proteção, a indicação é suprimida: i) aquando da execução da medida a tomar, caso o paradeiro tenha sido confirmado pelo Estado-Membro de execução, ii) quando expirar a indicação, nos termos do artigo 53.º, ou iii) por decisão da autoridade competente do Estado-Membro autor da indicação;
+b) Em relação a adultos desaparecidos, quando não for solicitada qualquer medida de proteção, a indicação é suprimida:
 
 i) aquando da execução da medida a tomar, caso o paradeiro tenha sido confirmado pelo Estado-Membro de execução,
 
@@ -20,7 +20,7 @@ ii) quando expirar a indicação, nos termos do artigo 53.º, ou
 
 iii) por decisão da autoridade competente do Estado-Membro autor da indicação;
 
-c) Em relação a adultos desaparecidos, quando forem solicitadas medidas de proteção, a indicação é suprimida: i) aquando da execução da medida a tomar, caso a pessoa tenha sido colocada sob proteção, ii) quando expirar a indicação, nos termos do artigo 53.º, ou iii) por decisão da autoridade competente do Estado-Membro autor da indicação;
+c) Em relação a adultos desaparecidos, quando forem solicitadas medidas de proteção, a indicação é suprimida:
 
 i) aquando da execução da medida a tomar, caso a pessoa tenha sido colocada sob proteção,
 
@@ -28,7 +28,7 @@ ii) quando expirar a indicação, nos termos do artigo 53.º, ou
 
 iii) por decisão da autoridade competente do Estado-Membro autor da indicação;
 
-d) Em relação a pessoas vulneráveis que, sendo maiores, devam ser impedidas de viajar para sua própria proteção e a crianças que devam ser impedidas de viajar, a indicação é suprimida: i) aquando da execução da medida a tomar, por exemplo a colocação da pessoa sob proteção, ii) quando expirar a indicação, nos termos do artigo 53.º, ou iii) por decisão da autoridade competente do Estado-Membro autor da indicação.
+d) Em relação a pessoas vulneráveis que, sendo maiores, devam ser impedidas de viajar para sua própria proteção e a crianças que devam ser impedidas de viajar, a indicação é suprimida:
 
 i) aquando da execução da medida a tomar, por exemplo a colocação da pessoa sob proteção,
 

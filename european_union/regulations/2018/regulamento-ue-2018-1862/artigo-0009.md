@@ -6,6 +6,6 @@
 
 3. Os utilizadores finais recebem os dados necessários ao desempenho das suas funções, em especial, e sempre que necessário, todos os dados disponíveis que permitam identificar o titular dos dados e tomar as medidas solicitadas.
 
-4. Os Estados-Membros e a eu-LISA realizam periodicamente testes para verificar a conformidade técnica das cópias nacionais a que se refere o n.º 2. Os resultados desses testes são tidos em conta no âmbito do mecanismo criado pelo Regulamento (UE) n.º 1053/2013 do Conselho [([^37])](http://publications.europa.eu/resource/cellar/75ca2f4f-f9ed-11e8-a96d-01aa75ed71a1.0019.03/DOC_1#ntr37-L_2018312PT.01005601-E0037).
+4. Os Estados-Membros e a eu-LISA realizam periodicamente testes para verificar a conformidade técnica das cópias nacionais a que se refere o n.º 2. Os resultados desses testes são tidos em conta no âmbito do mecanismo criado pelo Regulamento (UE) n.º 1053/2013 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0004)).
 
 5. A Comissão adota atos de execução para estabelecer e desenvolver as normas, protocolos e procedimentos técnicos comuns a que se refere o n.º 1 do presente artigo. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 76.º, n.º 2.

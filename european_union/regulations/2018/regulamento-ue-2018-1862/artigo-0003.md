@@ -4,7 +4,7 @@ Para efeitos do presente regulamento, entende-se por:
 
 1) «Indicação», um conjunto de dados introduzidos no SIS para permitir que as autoridades competentes procedam à identificação de uma pessoa ou de um objeto com vista à tomada de medidas específicas;
 
-2) «Informações suplementares», as informações não incluídas nas indicações armazenadas no SIS, mas ligadas a elas, cujo intercâmbio deve ser efetuado através dos Gabinetes SIRENE: a) para permitir que os Estados-Membros se consultem ou informem mutuamente quando introduzirem indicações, b) na sequência de uma resposta positiva tendo em vista tomar as medidas adequadas, c) quando não for possível tomar as medidas necessárias, d) para efeitos da qualidade dos dados do SIS, e) para efeitos da compatibilidade e prioridade das indicações, f) para efeitos do exercício dos direitos de acesso;
+2) «Informações suplementares», as informações não incluídas nas indicações armazenadas no SIS, mas ligadas a elas, cujo intercâmbio deve ser efetuado através dos Gabinetes SIRENE:
 
 a) para permitir que os Estados-Membros se consultem ou informem mutuamente quando introduzirem indicações,
 
@@ -24,7 +24,7 @@ f) para efeitos do exercício dos direitos de acesso;
 
 5) «Tratamento de dados pessoais», uma operação ou um conjunto de operações efetuadas sobre dados pessoais ou sobre conjuntos de dados pessoais, por meios automatizados ou não automatizados, tais como a recolha, a inscrição, o registo, a organização, a estruturação, o armazenamento, a adaptação ou alteração, a recuperação, a consulta, a utilização, a divulgação por transmissão, difusão ou outra forma de disponibilização, a comparação ou interconexão, a limitação, o apagamento ou a destruição;
 
-6) «Correspondência», a ocorrência dos seguintes passos: a) é realizada uma consulta no SIS por um utilizador final, b) a consulta revela uma indicação introduzida no SIS por outro Estado-Membro, e c) os dados relativos à indicação no SIS correspondem aos dados da consulta;
+6) «Correspondência», a ocorrência dos seguintes passos:
 
 a) é realizada uma consulta no SIS por um utilizador final,
 
@@ -32,9 +32,9 @@ b) a consulta revela uma indicação introduzida no SIS por outro Estado-Membro,
 
 c) os dados relativos à indicação no SIS correspondem aos dados da consulta;
 
-7) «Resposta positiva», qualquer correspondência que preenche os seguintes critérios: a) foi confirmada: i) pelo utilizador final, ou ii) pela autoridade competente em conformidade com os procedimentos nacionais, caso a correspondência em causa se tenha baseado na comparação de dados biométricos, e b) são necessárias outras medidas;
+7) «Resposta positiva», qualquer correspondência que preenche os seguintes critérios:
 
-a) foi confirmada: i) pelo utilizador final, ou ii) pela autoridade competente em conformidade com os procedimentos nacionais, caso a correspondência em causa se tenha baseado na comparação de dados biométricos, e
+a) foi confirmada:
 
 i) pelo utilizador final, ou
 
@@ -58,6 +58,14 @@ b) são necessárias outras medidas;
 
 15) «Perfil de ADN», um código alfanumérico que representa um conjunto de características de identificação da região não codificante de uma amostra de ADN humano analisada, a saber, a estrutura molecular específica presente nos diversos segmentos (loci) de ADN;
 
-16) «Infrações terroristas», as infrações definidas no direito nacional a que se referem os artigos 3.º a 14.º da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho [([^35])](http://publications.europa.eu/resource/cellar/75ca2f4f-f9ed-11e8-a96d-01aa75ed71a1.0019.03/DOC_1#ntr35-L_2018312PT.01005601-E0035), ou que são equivalentes a uma dessas infrações no caso dos Estados-Membros que não estão vinculados pela referida diretiva;
+16) «Infrações terroristas», as infrações definidas no direito nacional a que se referem os artigos 3.º a 14.º da Diretiva (UE) 2017/541 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), ou que são equivalentes a uma dessas infrações no caso dos Estados-Membros que não estão vinculados pela referida diretiva;
 
-17) «Ameaça para a saúde pública», uma ameaça para a saúde pública na aceção do artigo 2.º, ponto 21, do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho [([^36])](http://publications.europa.eu/resource/cellar/75ca2f4f-f9ed-11e8-a96d-01aa75ed71a1.0019.03/DOC_1#ntr36-L_2018312PT.01005601-E0036).
+17) «Ameaça para a saúde pública», uma ameaça para a saúde pública na aceção do artigo 2.º, ponto 21, do Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0002));
+
+18) «ESP», o portal europeu de pesquisa criado pelo artigo 6.º, n.º 1.º, Regulamento (UE) 2019/818 ([^3^](http://publications.europa.eu/resource/cellar/c9f580c0-a3d2-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0003));
+
+19) «serviço partilhado BMS», o serviço partilhado de correspondências biométricas criado pelo artigo 12.º, n.º 1, do Regulamento (UE) 2019/818;
+
+20) «CIR», o repositório comum de dados de identificação criado pelo artigo 17.º, n.º 1, do Regulamento (UE) 2019/818;
+
+21) «MID», o detetor de identidades múltiplas criado pelo artigo 25.º, n.º 1, do Regulamento (UE) 2019/818.

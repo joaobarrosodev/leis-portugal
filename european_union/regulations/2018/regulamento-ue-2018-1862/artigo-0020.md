@@ -28,7 +28,7 @@ h) Género;
 
 i) Todas as nacionalidades que a pessoa tem;
 
-j) Se a pessoa em causa: i) está armada; ii) é violenta; iii) fugiu ou escapou; iv) apresenta um risco de suicídio; v) constitui uma ameaça para a saúde pública; ou vi) está envolvida numa das atividades referidas nos artigos 3.º a 14.º da Diretiva (UE) 2017/541;
+j) Se a pessoa em causa:
 
 i) está armada;
 
