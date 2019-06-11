@@ -1,0 +1,11 @@
+###### Artigo 51.º — Procedimento de acesso ao sistema central do ETIAS para fins de aplicação da lei
+
+1. Uma unidade operacional referida no artigo 50.º, n.º 3, apresenta a um ponto central de acesso referido no artigo 50.º, n.º 2, um pedido fundamentado, por via eletrónica ou por escrito, para consulta de um conjunto específico de dados armazenados no sistema central ETIAS. Quando for solicitada a consulta de dados referida no artigo 17.º, n.º 2, alínea i), e no artigo 17.º, n.º 4.º, alíneas a) a c), o pedido eletrónico ou por escrito fundamentado inclui uma justificação da necessidade de consultar esses dados específicos.
+
+2. Após a receção de um pedido de acesso, o ponto central de acesso verifica se se encontram preenchidas as condições de acesso a que se refere o artigo 52.º, e se o pedido de consulta dos dados referidos no artigo 17.º, n.º 2, alínea i), e no artigo 17.º, n.º 4.º, alíneas a) a c) é justificado.
+
+3. Se as condições de acesso a que se refere o artigo 52.º estiverem preenchidas, esse ponto central de acesso procede ao tratamento dos pedidos. Os dados armazenados no sistema central ETIAS consultados pelo ponto central de acesso são transmitidos às unidades operacionais a que se refere o artigo 50.º, n.º 3, sem comprometer a segurança dos dados.
+
+4. Em casos de urgência, quando seja necessário prevenir um perigo iminente para a vida de uma pessoa associado a uma infração terrorista ou outra infração penal grave, o ponto central de acesso referido no artigo 50.º, n.º 2, trata imediatamente o pedido e só verifica posteriormente se estão preenchidas todas as condições referidas no artigo 52.º, nomeadamente se existiu de facto um caso de urgência. A verificação *ex post* é efetuada sem demora indevida, e em todo o caso no prazo máximo de sete dias úteis, após o tratamento do pedido.
+
+Se a verificação *ex post* determinar que não houve fundamento para a consulta ou para o acesso aos dados registados no sistema central ETIAS, todas as autoridades que tiveram acesso aos referidos dados apagam os dados obtidos a partir do sistema central ETIAS e informam do apagamento o ponto central de acesso pertinente do Estado-Membro ao qual o pedido de apagamento foi apresentado.

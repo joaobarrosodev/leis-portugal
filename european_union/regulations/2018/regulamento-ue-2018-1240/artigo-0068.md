@@ -1,0 +1,9 @@
+###### Artigo 68.º — Cooperação entre as autoridades nacionais de controlo e a Autoridade Europeia para a Proteção de Dados
+
+1. As autoridades de controlo e a Autoridade Europeia para a Proteção de Dados, agindo no âmbito das respetivas competências, cooperam ativamente no quadro das suas responsabilidades. As referidas autoridades asseguram a supervisão coordenada do ETIAS e das infraestruturas de fronteira nacionais.
+
+2. As autoridades de controlo e a Autoridade Europeia para a Proteção de Dados trocam entre si informações relevantes, assistem-se mutuamente na realização de auditorias e inspeções, examinam as eventuais dificuldades de interpretação ou de aplicação do presente regulamento, analisam os problemas relacionados com o exercício do controlo independente ou o exercício dos direitos pelos titulares de dados, elaboram propostas harmonizadas de soluções conjuntas para eventuais problemas e promovem a sensibilização em matéria de direitos de proteção de dados, na medida do necessário.
+
+3. Para efeitos do n.º 2, as autoridades de controlo e a Autoridade Europeia para a Proteção de Dados reúnem-se pelo menos duas vezes por ano no âmbito do Comité Europeu para a Proteção de Dados criado pelo Regulamento (UE) 2016/679. O Comité suporta os custos associados a essas reuniões e organiza as mesmas. O regulamento interno é adotado na primeira reunião. Outros métodos de trabalho são adotados de comum acordo, na medida do necessário.
+
+4. O relatório de atividades conjunto é transmitido pelo Comité Europeu para a Proteção de Dados, de dois em dois anos, ao Parlamento Europeu, ao Conselho, à Comissão, à Agência Europeia da Guarda de Fronteiras e Costeira e à eu-LISA. Esse relatório inclui um capítulo relativo a cada Estado-Membro, elaborado pelas autoridades de controlo desse Estado-Membro.

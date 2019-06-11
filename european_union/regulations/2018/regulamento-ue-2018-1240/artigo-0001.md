@@ -1,0 +1,7 @@
+###### Artigo 1.º — Objeto
+
+1. O presente regulamento cria um Sistema Europeu de Informação e Autorização de Viagem (ETIAS) para os nacionais de países terceiros isentos da obrigação de visto para transporem as fronteiras externas (a seguir designada por «obrigação de visto»), que permite determinar se a presença desses nacionais de países terceiros no território dos Estados-Membros pode representar um risco de segurança ou de imigração ilegal, ou um elevado risco de epidemia. Para esse efeito, é introduzida uma autorização de viagem, bem como as condições e os procedimentos para a sua emissão ou recusa.
+
+2. O presente regulamento estabelece as condições segundo as quais as autoridades designadas dos Estados-Membros e a Europol podem consultar os dados armazenados no sistema central ETIAS para efeitos de prevenção, deteção e investigação de infrações terroristas ou outras infrações penais graves abrangidas pelo seu âmbito de competência.
+
+3. Através do armazenamento dos dados de identificação e dos dados dos documentos de viagem no repositório comum de dados de identificação (CIR) estabelecido pelo artigo 17.º, n.º 1, do Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/9655ca4f-c4ff-11e9-9d01-01aa75ed71a1.0020.03/DOC_2#E0001)), o ETIAS contribui para facilitar e apoiar a identificação correta das pessoas registadas no ETIAS, nas condições e com o objetivo do artigo 20.º desse regulamento.
