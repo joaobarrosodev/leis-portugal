@@ -10,4 +10,6 @@ c) Impressões digitais, conforme referido no ponto 6 do artigo 9.º;
 
 d) Ligações para outros pedidos a que se referem os n.^os^ 3 e 4 do artigo 8.º
 
+1-A. O CIR contém os dados referidos no artigo 9.º, n.º 4, alíneas a) a c), no artigo 9.º, n.º s5 e 6, sendo os restantes dados VIS armazenados no sistema central do VIS.
+
 2. As mensagens transmitidas pela infra-estrutura do VIS, referida no artigo 16.º, no n.º 2 do artigo 24.º e no n.º 2 do artigo 25.º, não são registadas no VIS, sem prejuízo do registo das operações de tratamento de dados nos termos do artigo 34.º

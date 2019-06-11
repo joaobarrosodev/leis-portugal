@@ -25,3 +25,5 @@ a) Força maior;
 b) Razões humanitárias;
 
 d) Razões pessoais imperiosas.
+
+3. A autoridade responsável pelos vistos que tomou a decisão de prorrogar o prazo de validade, a duração da estada de um visto emitido, ou ambos, extrai e exporta de imediato do VIS para o SES os dados enumerados no artigo 19.º, n.º 1, do Regulamento (UE) 2017/2226.

@@ -18,7 +18,9 @@ b) Aquisição e renovação;
 
 c) Questões contratuais.
 
-4. Durante um período transitório antes de a autoridade de gestão assumiras suas responsabilidades, a Comissão é responsável pela gestão operacional do VIS. A Comissão pode delegar essa gestão, assim como as tarefas relacionadas com a execução do orçamento, nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^23^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#E0023)), em organismos nacionais do sector público de dois Estados-Membros diferentes.
+3-A. A partir de 30 de junho de 2018, a autoridade de gestão é responsável pelas tarefas referidas no n.º 3.
+
+4. Durante um período transitório antes de a autoridade de gestão assumiras suas responsabilidades, a Comissão é responsável pela gestão operacional do VIS. A Comissão pode delegar essa gestão, assim como as tarefas relacionadas com a execução do orçamento, nos termos do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^10^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0010)), em organismos nacionais do sector público de dois Estados-Membros diferentes.
 
 5. Cada organismo nacional do sector público a que se refere o n.º 4 deve obedecer aos seguintes critérios de selecção:
 
@@ -38,4 +40,4 @@ e) Trabalhar num ambiente administrativo que lhe permita desempenhar as suas fun
 
 8. A gestão operacional do VIS engloba todas as tarefas necessárias para assegurar o funcionamento do VIS, 24 horas por dia e sete dias por semana, em conformidade com o presente regulamento, em especial o trabalho de manutenção e as adaptações técnicas necessárias para garantir que o sistema funcione a um nível satisfatório de qualidade operacional, em particular no que respeita ao tempo requerido para efeitos de interrogação da base de dados central pelos postos consulares, o que deveria ter uma duração tão breve quanto possível.
 
-9. Sem prejuízo do artigo 17.º do Estatuto dos Funcionários das Comunidades Europeias, estabelecido pelo Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^24^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#E0024)), a autoridade de gestão deve aplicar regras de sigilo profissional adequadas ou outras obrigações de confidencialidade equivalentes a todo o seu pessoal que tenha de trabalhar com dados do VIS. Este dever mantém-se depois de essas pessoas cessarem funções ou o vínculo, ou após a cessação das suas actividades.
+9. Sem prejuízo do artigo 17.º do Estatuto dos Funcionários das Comunidades Europeias, estabelecido pelo Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^11^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0011)), a autoridade de gestão deve aplicar regras de sigilo profissional adequadas ou outras obrigações de confidencialidade equivalentes a todo o seu pessoal que tenha de trabalhar com dados do VIS. Este dever mantém-se depois de essas pessoas cessarem funções ou o vínculo, ou após a cessação das suas actividades.

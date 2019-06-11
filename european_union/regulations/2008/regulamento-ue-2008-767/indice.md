@@ -26,7 +26,9 @@
 
 [Artigo 8.º — Procedimentos para a introdução de dados aquando da apresentação de um pedido](artigo-0008.md)
 
-[Artigo 9.º — ►M1 Dados a introduzir aquando do pedido◄](artigo-0009.md)
+[Artigo 9.º](artigo-0009.md)
+
+[Dados a introduzir aquando do pedido](dados-a-introduzir-aquando-do-pedido.md)
 
 [Artigo 10.º — Dados a acrescentar no caso de um visto emitido](artigo-0010.md)
 
@@ -48,9 +50,15 @@
 
 ### ACESSO AOS DADOS POR OUTRAS AUTORIDADES
 
-[Artigo 18.º — Acesso aos dados para efeitos de verificação nos pontos de passagem das fronteiras externas](artigo-0018.md)
+[Artigo 17.º-A — Interoperabilidade com o SES](artigo-0017-a.md)
+
+[Artigo 18.º — Acesso aos dados para efeitos de verificação nas fronteiras em que é executado o SES](artigo-0018.md)
+
+[Artigo 18.º-A — Extração de dados do VIS para efeitos de criação ou atualização no SES de um registo de entrada/saída ou de um registo de recusa de entrada de um titular de visto](artigo-0018-a.md)
 
 [Artigo 19.º — Acesso aos dados para efeitos de verificação no território dos Estados-Membros](artigo-0019.md)
+
+[Artigo 19.º-A — Utilização do VIS antes da criação no SES de processos individuais de nacionais de países terceiros isentos de visto](artigo-0019-a.md)
 
 [Artigo 20.º — Acesso aos dados para efeitos de identificação](artigo-0020.md)
 
@@ -138,52 +146,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0001)) Parecer do Parlamento Europeu de 7 de Junho de 2007 (JO C 125 E de 22.5.2008, p. 118) e decisão do Conselho de 23 de Junho de 2008.
+> ([^1^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, relativo à criação de um regime de interoperabilidade entre os sistemas de informação da UE no domínio das fronteiras e vistos e que altera os Regulamentos (CE) n.º 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 e (UE) 2018/1861 do Parlamento Europeu e do Conselho, e as Decisões 2004/512/CE e 2008/633/JAI do Conselho (JO L 135 de 22.5.2019, p. 27).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0002)) JO L 213 de 15.6.2004, p. 5.
+> ([^2^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Ver página 129 do presente Jornal Oficial.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0003)) JO L 50 de 25.2.2003, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0003)) JO L 243 de 15.9.2009, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0004)) JO L 123 de 9.5.2002, p. 50.
+> ([^4^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0004)) JO L 64 de 7.3.2003, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0005)) JO L 164 de 14.7.1995, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 81 de 21.3.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1932/2006 (JO L 405 de 30.12.2006, p. 23; rectificação no JO L 29 de 3.2.2007, p. 10).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0006)) JO C 326 de 22.12.2005, p. 1. Instruções com a última redacção que lhes foi dada pela Decisão 2006/684/CE do Conselho (JO L 280 de 12.10.2006, p. 29).
+> ([^6^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0006)) JO L 53 de 23.2.2002, p. 4.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0007)) JO L 239 de 22.9.2000, p. 19. Convenção com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1987/2006 do Parlamento Europeu e do Conselho (JO L 381 de 28.12.2006, p. 4).
+> ([^7^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Diretiva 2004/38/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa ao direito de livre circulação e residência dos cidadãos da União e dos membros das suas famílias no território dos Estados-Membros, que altera o Regulamento (CEE) n.º 1612/68 e que revoga as Diretivas 64/221/CEE, 68/360/CEE, 72/194/CEE, 73/148/CEE, 75/34/CEE, 75/35/CEE, 90/364/CEE, 90/365/CEE e 93/96/CEE (JO L 158 de 30.4.2004, p. 77).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0008)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Regulamento (UE) 2017/2226 do Parlamento Europeu e do Conselho, de 30 de novembro de 2017, que estabelece o Sistema de Entrada/Saída (SES) para registo dos dados das entradas e saídas e dos dados das recusas de entrada dos nacionais de países terceiros aquando da passagem das fronteiras externas dos Estados-Membros, e que determina as condições de acesso ao SES para efeitos de aplicação da lei, e que altera a Convenção de Aplicação do Acordo de Schengen e os Regulamentos (CE) n.º 767/2008 e (UE) n.º 1077/2011 (JO L 327 de 9.12.2017, p. 20)
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0009)) JO L 8 de 12.1.2001, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho, de 9 de março de 2016, que estabelece o código da União relativo ao regime de passagem de pessoas nas fronteiras (Código das Fronteiras Schengen) (JO L 77 de 23.3.2016, p. 1).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0010)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^10^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0010)) JO L 248 de 16.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0011)) JO L 176 de 10.7.1999, p. 36.
+> ([^11^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0011)) JO L 56 de 4.3.1968, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 337/2007 (JO L 90 de 30.3.2007, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0012)) JO L 176 de 10.7.1999, p. 31.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0013)) JO L 176 de 10.7.1999, p. 53.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0014)) JO L 131 de 1.6.2000, p. 43.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0015)) JO L 395 de 31.12.2004, p. 70.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0016)) JO L 64 de 7.3.2002, p. 20.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0017)) Decisão 2004/860/CE do Conselho, de 25 de Outubro de 2004, respeitante à assinatura, em nome da Comunidade Europeia, e à aplicação provisória de certas disposições do Acordo entre a União Europeia, a Comunidade Europeia e a Confederação Suíça relativo à associação da Confederação Suíça à execução, à aplicação e ao desenvolvimento do acervo de Schengen (JO L 370 de 17.12.2004, p. 78).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0018)) Ver página 129 do presente Jornal Oficial.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0019)) JO L 243 de 15.9.2009, p. 1.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0020)) JO L 64 de 7.3.2003, p. 1.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0021)) JO L 81 de 21.3.2001, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1932/2006 (JO L 405 de 30.12.2006, p. 23; rectificação no JO L 29 de 3.2.2007, p. 10).
-
-> ([^22^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0022)) JO L 53 de 23.2.2002, p. 4.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0023)) JO L 248 de 16.9.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1525/2007 (JO L 343 de 27.12.2007, p. 9).
-
-> ([^24^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0024)) JO L 56 de 4.3.1968, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 337/2007 (JO L 90 de 30.3.2007, p. 1).
-
-> ([^25^](http://publications.europa.eu/resource/cellar/9792d6b8-d9ae-4abb-962f-29c313a1f951.0019.03/DOC_1#src.E0025)) JO L 381 de 28.12.2006, p. 4.
+> ([^12^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0012)) JO L 381 de 28.12.2006, p. 4.

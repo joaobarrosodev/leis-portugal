@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Objecto e âmbito de aplicação
 
 O presente regulamento define o objectivo e as funcionalidades do Sistema de Informação sobre Vistos (VIS), estabelecido pelo artigo 1.º da Decisão 2004/512/CE, bem como as responsabilidades a ele aferentes. Precisa as condições e os procedimentos de intercâmbio de dados entre os Estados-Membros sobre os pedidos de vistos de curta duração e as decisões relativas aos mesmos, incluindo a decisão de anular, revogar ou prorrogar o visto, a fim de facilitar o exame destes pedidos e as decisões relativas aos mesmos.
+
+Através do armazenamento dos dados de identificação, dos dados dos documentos de viagem e dos dados biométricos no repositório comum de dados de identificação (CIR) estabelecido pelo artigo 17.º, n.º 1, do Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c3ef5d66-aef7-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), o VIS contribui para facilitar e apoiar a identificação correta das pessoas registadas no VIS nas condições e para o estabelecido no artigo 20.º desse regulamento.

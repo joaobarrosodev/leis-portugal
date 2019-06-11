@@ -1,0 +1,3 @@
+###### Artigo 18.º-A — Extração de dados do VIS para efeitos de criação ou atualização no SES de um registo de entrada/saída ou de um registo de recusa de entrada de um titular de visto
+
+Exclusivamente para efeitos da criação ou atualização no SES de um registo de entrada/saída ou de um registo de recusa de entrada de um titular de visto, em conformidade com o artigo 14.º, n.º 2, e com os artigos 16.º e 18.º do Regulamento (UE) 2017/2226, a autoridade competente para a realização de controlos nas fronteiras em que é executado o SES é autorizada a extrair do VIS e a importar para o SES os dados armazenados no VIS e enumerados no artigo 16.º, n.º 2, alíneas c) a f), desse regulamento.
