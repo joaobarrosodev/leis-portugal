@@ -2,7 +2,7 @@
 
 1. Os dados referidos no artigo 16.º, n.º 1, alíneas a), b) e c), n.º 2, alíneas a) e b), n.º 3, alíneas a) e b), e no artigo 17.º, n.º 1, alínea a), podem ser transferidos por uma autoridade designada para um Estado-Membro que ainda não executa o SES e para um Estado-Membro ao qual o presente regulamento não é aplicável, em casos individuais, mas apenas se estiverem reunidas todas as seguintes condições:
 
-a) Verifica-se um caso de urgência excecional, em que exista: i) um perigo iminente associado a uma infração terrorista; ou ii) uma infração penal grave;
+a) Verifica-se um caso de urgência excecional, em que exista:
 
 i) um perigo iminente associado a uma infração terrorista; ou
 

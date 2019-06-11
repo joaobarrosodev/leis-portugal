@@ -8,11 +8,11 @@
 
 3) «Autoridade responsável pelas fronteiras», o guarda de fronteira encarregado, nos termos do direito nacional, de efetuar controlos de fronteira na aceção do artigo 2.º, ponto 11, do Regulamento (UE) 2016/399;
 
-4) «Autoridade de imigração», a autoridade competente responsável, nos termos do direito nacional, por um ou vários dos seguintes factos: a) Controlar, no interior do território dos Estados-Membros, se estão preenchidas as condições de entrada ou de estada no território dos Estados-Membros; b) Analisar as condições e tomar decisões relacionadas com a residência de nacionais de países terceiros no território dos Estados-Membros, desde que essa autoridade não seja um «órgão de decisão» na aceção do artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho [([^35])](http://publications.europa.eu/resource/cellar/1eb206d6-dc74-11e7-a506-01aa75ed71a1.0019.03/DOC_1#ntr35-L_2017327PT.01002001-E0035), e, se for caso disso, prestar aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho [([^36])](http://publications.europa.eu/resource/cellar/1eb206d6-dc74-11e7-a506-01aa75ed71a1.0019.03/DOC_1#ntr36-L_2017327PT.01002001-E0036); c) Pelo regresso dos nacionais de países terceiros a um país terceiro de origem ou de trânsito;
+4) «Autoridade de imigração», a autoridade competente responsável, nos termos do direito nacional, por um ou vários dos seguintes factos:
 
 a) Controlar, no interior do território dos Estados-Membros, se estão preenchidas as condições de entrada ou de estada no território dos Estados-Membros;
 
-b) Analisar as condições e tomar decisões relacionadas com a residência de nacionais de países terceiros no território dos Estados-Membros, desde que essa autoridade não seja um «órgão de decisão» na aceção do artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho [([^35])](http://publications.europa.eu/resource/cellar/1eb206d6-dc74-11e7-a506-01aa75ed71a1.0019.03/DOC_1#ntr35-L_2017327PT.01002001-E0035), e, se for caso disso, prestar aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho [([^36])](http://publications.europa.eu/resource/cellar/1eb206d6-dc74-11e7-a506-01aa75ed71a1.0019.03/DOC_1#ntr36-L_2017327PT.01002001-E0036);
+b) Analisar as condições e tomar decisões relacionadas com a residência de nacionais de países terceiros no território dos Estados-Membros, desde que essa autoridade não seja um «órgão de decisão» na aceção do artigo 2.º, alínea f), da Diretiva 2013/32/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0005)), e, se for caso disso, prestar aconselhamento em conformidade com o Regulamento (CE) n.º 377/2004 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0006));
 
 c) Pelo regresso dos nacionais de países terceiros a um país terceiro de origem ou de trânsito;
 
@@ -24,7 +24,7 @@ c) Pelo regresso dos nacionais de países terceiros a um país terceiro de orige
 
 8) «Estada de curta duração», uma estada no território dos Estados-Membros de duração não superior a 90 dias em qualquer período de 180 dias, a que se refere o artigo 6.º, n.º 1, do Regulamento (UE) 2016/399;
 
-9) «Visto de curta duração», um visto na aceção do artigo 2.º, ponto 2, alínea a), do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho [([^37])](http://publications.europa.eu/resource/cellar/1eb206d6-dc74-11e7-a506-01aa75ed71a1.0019.03/DOC_1#ntr37-L_2017327PT.01002001-E0037);
+9) «Visto de curta duração», um visto na aceção do artigo 2.º, ponto 2, alínea a), do Regulamento (CE) n.º 810/2009 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0007));
 
 10) «Visto nacional de curta duração», uma autorização emitida por um Estado-Membro que não aplica integralmente o acervo de Schengen para uma estada prevista no território desse Estado-Membro com uma duração não superior a 90 dias em qualquer período de 180 dias;
 
@@ -50,7 +50,9 @@ c) Pelo regresso dos nacionais de países terceiros a um país terceiro de orige
 
 21) «Autoridades de controlo», a autoridade de controlo criada nos termos do artigo 51.º, n.º 1, do Regulamento (UE) 2016/679 e a autoridade de controlo criada nos termos do artigo 41.º, n.º 1, da Diretiva (UE) 2016/680;
 
-22) «Dados do SES», todos os dados armazenados no Sistema Central do SES, em conformidade com o artigo 14.º e com os artigos 16.º a 20.º;
+22) «Dados VIS», todos os dados armazenados no sistema central do VIS e no CIR em conformidade com os artigos 15.º a 20.º;
+
+22-A) «Dados de identificação», os dados a que se refere o artigo 16.º, n.º 1, alínea a), bem como os dados relevantes referidos nos artigos 17.º, n.º 1, e 18.º, n.º 1;
 
 23) «Aplicação da lei», a prevenção, deteção ou investigação de infrações terroristas ou outras infrações penais graves;
 
@@ -68,7 +70,11 @@ c) Pelo regresso dos nacionais de países terceiros a um país terceiro de orige
 
 30) «Taxa de identificação de falsos positivos», a percentagem de correspondências apuradas durante a pesquisa biométrica que não pertencem ao viajante controlado;
 
-31) «Taxa de identificação de falsos negativos», a percentagem de correspondências não apuradas durante a pesquisa biométrica, mesmo no caso de os dados biométricos do viajante terem sido registados.
+31) «Taxa de identificação de falsos negativos», a percentagem de correspondências não apuradas durante a pesquisa biométrica, mesmo no caso de os dados biométricos do viajante terem sido registados;
+
+32) «ESP», o portal europeu de pesquisa criado pelo artigo 6.º, n.º 1, do Regulamento (UE) 2019/817;
+
+33) «CIR», o repositório comum de dados de identificação na aceção do artigo 17.º, n.º 1, do Regulamento (UE) 2019/817.
 
 2. Os termos definidos no artigo 4.º do Regulamento (UE) 2016/679 têm o mesmo significado no presente regulamento desde que o tratamento de dados pessoais seja efetuado pelas autoridades dos Estados-Membros para os fins previstos no artigo 6.º, n.º 1, do presente regulamento.
 

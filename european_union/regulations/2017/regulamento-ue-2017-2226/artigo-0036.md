@@ -1,6 +1,6 @@
 ###### Artigo 36.º — Adoção de atos de execução pela Comissão antes do desenvolvimento
 
-A Comissão adota os atos de execução necessários para o desenvolvimento e a execução técnica do Sistema Central do SES, das IUN, da infraestrutura de comunicação, do serviço Web referido no artigo 13.º e do repositório de dados referido no artigo 63.º, n.º 2, em especial medidas sobre:
+A Comissão adota os atos de execução necessários para o desenvolvimento e a execução técnica [**►M2**](http://publications.europa.eu/resource/celex/32019R0817) do sistema central do SES e do CIR**◄**, das IUN, da infraestrutura de comunicação, do serviço Web referido no artigo 13.º e do repositório de dados referido no artigo 63.º, n.º 2, em especial medidas sobre:
 
 a) As especificações relativas à qualidade, resolução e utilização das impressões digitais para efeitos de verificação e identificação biométricas no SES;
 

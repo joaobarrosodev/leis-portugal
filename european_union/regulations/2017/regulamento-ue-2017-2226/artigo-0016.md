@@ -16,13 +16,13 @@ a) A data e a hora da entrada;
 
 b) O ponto de passagem de fronteira de entrada e a autoridade que autorizou a entrada;
 
-c) Quando aplicável, o estatuto do nacional de país terceiro, indicando que se trata de um nacional de país terceiro que: i) é um membro da família de um cidadão da União a quem se aplica a Diretiva 2004/38/CE, ou de um nacional de país terceiro que beneficia de um direito de livre circulação equivalente ao dos cidadãos da União, ao abrigo de um acordo entre a União e os seus Estados-Membros, por um lado, e um país terceiro, por outro; e ii) não é titular de um cartão de residência nos termos da Diretiva 2004/38/CE nem de um título de residência previsto no Regulamento (CE) n.º 1030/2002;
+c) Quando aplicável, o estatuto do nacional de país terceiro, indicando que se trata de um nacional de país terceiro que:
 
-i) é um membro da família de um cidadão da União a quem se aplica a Diretiva 2004/38/CE, ou de um nacional de país terceiro que beneficia de um direito de livre circulação equivalente ao dos cidadãos da União, ao abrigo de um acordo entre a União e os seus Estados-Membros, por um lado, e um país terceiro, por outro; e
+i) é um [**►C1**](http://publications.europa.eu/resource/celex/32017R2226R%2801%29) membro da família de um cidadão da União, a quem se aplica a Diretiva 2004/38/CE**◄**, ou de um nacional de país terceiro que beneficia de um direito de livre circulação equivalente ao dos cidadãos da União, ao abrigo de um acordo entre a União e os seus Estados-Membros, por um lado, e um país terceiro, por outro; e
 
 ii) não é titular de um cartão de residência nos termos da Diretiva 2004/38/CE nem de um título de residência previsto no Regulamento (CE) n.º 1030/2002;
 
-d) O número da vinheta de visto de curta duração, incluindo o código de três letras do Estado-Membro de emissão, o tipo de visto de curta duração, a data do termo da duração máxima de estada autorizada pelo visto de curta duração, que tem de ser atualizada em cada entrada, e a data do termo do período de validade do visto de curta duração, se for caso disso;
+d) Se for caso disso, o número da vinheta de visto de curta duração, incluindo o código de três letras do Estado-Membro de emissão, o tipo de visto de curta duração, a data do termo da duração máxima de estada autorizada pelo visto de curta duração, que tem de ser atualizada em cada entrada, e a data do termo do período de validade do visto de curta duração;
 
 e) Aquando da primeira entrada com base no visto de curta duração, o número de entradas e a duração da estada autorizada pelo visto de curta duração, tal como indicado na vinheta do visto de curta duração;
 

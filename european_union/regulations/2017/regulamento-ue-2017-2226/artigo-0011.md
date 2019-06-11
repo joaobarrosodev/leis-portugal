@@ -4,7 +4,7 @@
 
 A calculadora automática não é aplicável aos nacionais de países terceiros:
 
-a) Que sejam membros da família de um cidadão da União a quem se aplique a Diretiva 2004/38/CE, ou de um nacional de país terceiro que beneficie de um direito de livre circulação equivalente ao dos cidadãos da União, ao abrigo de um acordo entre a União e os seus Estados-Membros, por um lado, e um país terceiro, por outro; e
+a) Que sejam [**►C1**](http://publications.europa.eu/resource/celex/32017R2226R%2801%29) membros da família de um cidadão da União, a quem se aplica a Diretiva 2004/38/CE**◄**, ou de um nacional de país terceiro que beneficie de um direito de livre circulação equivalente ao dos cidadãos da União, ao abrigo de um acordo entre a União e os seus Estados-Membros, por um lado, e um país terceiro, por outro; e
 
 b) Que não sejam titulares de um cartão de residência nos termos da Diretiva 2004/38/CE nem de um título de residência previsto no Regulamento (CE) n.º 1030/2002.
 

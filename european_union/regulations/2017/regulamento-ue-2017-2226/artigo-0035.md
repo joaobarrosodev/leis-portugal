@@ -16,8 +16,8 @@ a) Estado-Membro cuja nacionalidade a pessoa tiver adquirido; ou
 
 b) Estado-Membro que emitiu o título ou cartão de residência ou o visto de longa duração.
 
-Se tiver adquirido a nacionalidade de Andorra, Mónaco ou São Marinho, ou se estiver na posse de um passaporte emitido pelo Estado da Cidade do Vaticano, o nacional de país terceiro informa desse facto as autoridades competentes do próximo Estado-Membro em que entrar. Esse Estado-Membro apaga sem demora os dados do interessado do SES. O nacional de país terceiro em causa tem acesso a um recurso efetivo para garantir que esses dados são apagados.
+Se tiver adquirido a nacionalidade de Andorra, Mónaco ou São Marinho, [**►C1**](http://publications.europa.eu/resource/celex/32017R2226R%2801%29) ou se estiver na posse de um passaporte emitido pelo Estado da Cidade do Vaticano ou pela Santa Sé, o nacional de país terceiro informa**◄** desse facto as autoridades competentes do próximo Estado-Membro em que entrar. Esse Estado-Membro apaga sem demora os dados do interessado do SES. O nacional de país terceiro em causa tem acesso a um recurso efetivo para garantir que esses dados são apagados.
 
-7. O Sistema Central do SES informa imediatamente todos os Estados-Membros do apagamento dos dados do SES e, se for caso disso, da lista de pessoas identificadas referida no artigo 12.º, n.º 3.
+7. O sistema central do SES e o CIR informam imediatamente todos os Estados-Membros do apagamento dos dados do SES e do CIR e, se for caso disso, retiram-nos da lista de pessoas identificadas referida no artigo 12.º, n.º 3.
 
 8. No caso de outro Estado-Membro, que não seja o Estado-Membro responsável, ter retificado, completado ou apagado dados nos termos do presente regulamento, esse Estado-Membro torna-se o Estado-Membro responsável pelas retificações, completamento ou apagamento. O SES regista todas as retificações, completamento e apagamentos de dados.

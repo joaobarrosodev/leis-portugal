@@ -24,7 +24,7 @@ c) Foi proferida uma decisão de regresso, adotada nos termos da Diretiva 2008/1
 
 6. Em derrogação do n.º 5 do presente artigo, os dados referidos no artigo 16.º, n.º 1, alíneas a), b) e c), n.º 2, alíneas a) e b), e n.º 3, alíneas a) e b), e no artigo 17.º, n.º 1, alínea a), podem ser transferidos pela autoridade designada para um país terceiro, em casos individuais, mas apenas se estiverem reunidas todas as seguintes condições:
 
-a) Verifica-se um caso de urgência excecional, em que exista: i) um perigo iminente associado a uma infração terrorista; ou ii) um perigo iminente para a vida de uma pessoa e esse perigo esteja associado a uma infração penal grave;
+a) Verifica-se um caso de urgência excecional, em que exista:
 
 i) um perigo iminente associado a uma infração terrorista; ou
 

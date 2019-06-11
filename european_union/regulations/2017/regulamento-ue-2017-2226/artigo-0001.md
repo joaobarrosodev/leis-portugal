@@ -11,3 +11,5 @@ c) A geração de indicações destinadas aos Estados-Membros quando a estada au
 d) O registo e armazenamento da data, da hora e do local da recusa de entrada dos nacionais de países terceiros para os quais tenha sido recusada uma estada de curta duração, bem como da autoridade do Estado-Membro que lhes recusou a entrada e dos motivos da recusa.
 
 2. Para efeitos de prevenção, deteção e investigação de infrações terroristas ou outras infrações penais graves, o presente regulamento estabelece igualmente as condições de acesso ao SES, para consulta, por parte das autoridades designadas dos Estados-Membros e do Europol.
+
+3. Através do armazenamento dos dados de identificação, dos dados dos documentos de viagem e dos dados biométricos no repositório comum de dados de identificação (CIR) estabelecido pelo artigo 17.º, n.º 1, do Regulamento (UE) 2019/817 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c52a5d7b-b86b-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), o SES contribui para facilitar e apoiar a identificação correta das pessoas registadas no SES, nas condições e com o objetivo do artigo 20.º desse regulamento.

@@ -18,7 +18,9 @@ g) Informar os nacionais de países terceiros sobre a duração da sua estada au
 
 h) Recolher dados estatísticos sobre as entradas e saídas, as recusas de entrada e as ultrapassagens do período de estada autorizada por nacionais de países terceiros, a fim de melhorar a avaliação do risco de ultrapassagem do período de estada autorizada e apoiar uma política migratória da União baseada em dados comprovados;
 
-i) Lutar contra a fraude de identidade e a utilização fraudulenta de documentos de viagem.
+i) Lutar contra a fraude de identidade e a utilização fraudulenta de documentos de viagem;
+
+j) Garantir a identificação correta das pessoas.
 
 2. Ao conceder acesso às autoridades designadas em conformidade com as condições estabelecidas no presente regulamento, os objetivos do SES são:
 

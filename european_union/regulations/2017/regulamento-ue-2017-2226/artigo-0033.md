@@ -8,6 +8,8 @@ b) A consulta é necessária e proporcionada num caso específico;
 
 c) Existem provas ou motivos razoáveis para considerar que a consulta dos dados do SES contribuirá para a prevenção, deteção ou investigação de qualquer das infrações penais em causa, em particular se houver a suspeita fundada de que o suspeito, autor ou vítima de uma infração terrorista ou outra infração penal grave se enquadra numa das categorias abrangidas pelo presente regulamento.
 
+1-A. Nos casos em que a Europol lançar uma consulta ao CIR em conformidade com o artigo 22.º do Regulamento (UE) 2019/817, pode ter acesso ao SES para consulta quando as condições estabelecidas no presente artigo forem satisfeitas e quando a resposta recebida, tal como referido no artigo 22.º, n.º 2, do Regulamento (UE) 2019/817 revelar que os dados estão armazenados no SES.
+
 2. O acesso ao SES enquanto ferramenta para identificar um suspeito desconhecido, um autor desconhecido, ou uma vítima presumível desconhecida, de uma infração terrorista ou outra infração penal grave é autorizado quando estiverem preenchidas as condições enunciadas no n.º 1 e a consulta, com caráter prioritário, dos dados armazenados nas bases de dados que sejam técnica e legalmente acessíveis à Europol não tiver permitido identificar a pessoa em causa.
 
 Um pedido de consulta do VIS sobre o mesmo titular dos dados pode ser apresentado paralelamente a um pedido de consulta do SES, em conformidade com as condições estabelecidas na Decisão 2008/633/JAI.

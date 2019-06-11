@@ -14,7 +14,7 @@ d) Os Estados-Membros concluíram as notificações à Comissão, como referido 
 
 a) Pelos Estados-Membros que aplicam integralmente o acervo de Schengen; e
 
-b) Pelos Estados-Membros que ainda não aplicam integralmente o acervo de Schengen, mas relativamente aos quais se encontram reunidas todas as condições seguintes: i) a verificação em conformidade com os procedimentos de avaliação Schengen aplicáveis foi concluída com êxito; ii) as disposições do acervo de Schengen respeitantes ao SIS entraram em vigor, em conformidade com o Ato de Adesão pertinente; e iii) as disposições do acervo de Schengen respeitantes ao VIS necessárias para a execução do SES conforme definido no presente regulamento entraram em vigor, em conformidade com o Ato de Adesão pertinente.
+b) Pelos Estados-Membros que ainda não aplicam integralmente o acervo de Schengen, mas relativamente aos quais se encontram reunidas todas as condições seguintes:
 
 i) a verificação em conformidade com os procedimentos de avaliação Schengen aplicáveis foi concluída com êxito;
 
