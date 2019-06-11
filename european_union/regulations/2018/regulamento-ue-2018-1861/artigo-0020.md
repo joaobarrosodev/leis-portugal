@@ -22,7 +22,7 @@ h) Género;
 
 i) Todas as nacionalidade(s) que a pessoa tem;
 
-j) Se a pessoa em causa: i) está armada, ii) é violenta, iii) fugiu ou escapou, iv) apresenta um risco de suicídio, v) constitui uma ameaça para a saúde pública, ou vi) está envolvida numa das atividades referidas nos artigos 3.º a 14.º da Diretiva (UE) 2017/541;
+j) Se a pessoa em causa:
 
 i) está armada,
 
@@ -48,7 +48,7 @@ o) Ligações a outras indicações nos termos do artigo 48.º;
 
 p) Se a pessoa em causa é um membro da família de um cidadão da União ou outra pessoa que seja titular do direito de livre circulação, a que se refere o artigo 26.º;
 
-q) Se a decisão de recusa de entrada e de permanência tem por base: i) uma condenação anterior, a que se refere o artigo 24.º, n.º 2, alínea a), ii) uma ameaça grave para a segurança, a que se refere o artigo 24.º, n.º 2, alínea b), iii) a evasão ao direito da União ou nacional sobre entrada e permanência, a que se refere o artigo 24.º, n.º 2, alínea c), iv) uma proibição de entrada, a que se refere o artigo 24.º, n.º 1, alínea b), ou v) uma medida restritiva, a que se refere o artigo 25.º;
+q) Se a decisão de recusa de entrada e de permanência tem por base:
 
 i) uma condenação anterior, a que se refere o artigo 24.º, n.º 2, alínea a),
 

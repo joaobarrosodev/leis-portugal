@@ -2,15 +2,17 @@
 
 1. O SIS é composto por:
 
-a) Um sistema central (SIS Central) constituído por: i) uma função de apoio técnico (CS-SIS) que contém uma base de dados («base de dados do SIS»), e que inclui um CS.SIS de salvaguarda, ii) uma interface nacional uniforme (NI-SIS);
+a) Um sistema central (SIS Central) constituído por:
 
 i) uma função de apoio técnico (CS-SIS) que contém uma base de dados («base de dados do SIS»), e que inclui um CS.SIS de salvaguarda,
 
 ii) uma interface nacional uniforme (NI-SIS);
 
-b) Um sistema nacional (N.SIS) em cada Estado-Membro, constituído pelos sistemas de dados nacionais que comunicam com o SIS Central, e que inclui, pelo menos, um N.SIS de salvaguarda nacional ou partilhado; e
+b) Um sistema nacional (N.SIS) em cada Estado-Membro, constituído pelos sistemas de dados nacionais que comunicam com o SIS Central, e que inclui, pelo menos, um N.SIS de salvaguarda nacional ou partilhado;
 
-c) Uma infraestrutura de comunicação entre o CS-SIS, o CS-SIS de salvaguarda e a NI-SIS («infraestrutura de comunicação») que proporciona uma rede virtual cifrada dedicada aos dados do SIS e ao intercâmbio de dados entre os Gabinetes SIRENE a que se refere o artigo 7.º, n.º 2.
+c) Uma infraestrutura de comunicação entre o CS-SIS, o CS-SIS de salvaguarda e a NI-SIS («infraestrutura de comunicação») que proporciona uma rede virtual cifrada dedicada aos dados do SIS e ao intercâmbio de dados entre os Gabinetes SIRENE a que se refere o artigo 7.º, n.º 2; e
+
+d) Uma infraestrutura de comunicação segura entre o CS-SIS e as infraestruturas centrais do ESP, do BMS e do MID.
 
 Um N.SIS nos termos da alínea b) pode conter um ficheiro de dados («cópia nacional») que contenha uma cópia integral ou parcial da base de dados do SIS. Dois ou mais Estados-Membros podem estabelecer num dos seus N.SIS uma cópia partilhada que pode ser usada conjuntamente por esses Estados-Membros. Essa cópia partilhada é considerada a cópia nacional de cada um desses Estados-Membros.
 
@@ -37,3 +39,7 @@ b) A sincronização e a coerência entre as cópias nacionais e a base de dados
 c) As operações de inicialização e restauro das cópias nacionais.
 
 7. O CS-SIS assegura uma disponibilidade ininterrupta.
+
+8. Sem prejuízo do disposto nos n.^os^ 1 a 5, os dados do SIS podem também ser consultados através do ESP.
+
+9. Sem prejuízo do disposto nos n.^os^ 1 a 5, os dados do SIS podem também ser transmitidos pela infraestrutura de comunicação segura definida no n.º 1, alínea d). Essas transmissões devem cingir-se aos dados necessários para os efeitos referidos no Regulamento (UE) 2019/817.
