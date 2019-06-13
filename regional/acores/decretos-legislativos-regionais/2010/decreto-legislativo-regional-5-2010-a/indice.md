@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Condições de acesso dos promotores](artigo-0003.md)
 
+[Artigo 3.º-A — Documentos comprovativos](artigo-0003-a.md)
+
 [Artigo 4.º — Condições de acesso dos projectos](artigo-0004.md)
 
 [Artigo 5.º — Acumulação e incentivos](artigo-0005.md)
@@ -27,6 +29,8 @@
 [Artigo 12.º — Pagamento do incentivo](artigo-0012.md)
 
 [Artigo 13.º — Obrigações dos promotores](artigo-0013.md)
+
+[Artigo 13.º-A — Incumprimento das obrigações por parte dos promotores](artigo-0013-a.md)
 
 [Artigo 14.º — Revogação](artigo-0014.md)
 

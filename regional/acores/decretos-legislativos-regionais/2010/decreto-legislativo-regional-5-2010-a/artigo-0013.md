@@ -10,7 +10,7 @@ c) Manter as condições legais necessárias ao exercício da respectiva activid
 
 d) Manter em funcionamento os equipamentos comparticipados por um período mínimo de seis anos contados a partir da data de conclusão do investimento;
 
-e) Cumprir, no caso da microprodução de energia elétrica com interligação à rede pública de transporte e distribuição de eletricidade, as condições técnicas e legais para ligação àquela rede.
+e) Cumprir, no caso da produção de energia elétrica com interligação à rede pública de transporte e distribuição de eletricidade, as condições técnicas e legais para ligação àquela rede.
 
 2 - Para além das obrigações referidas no número anterior, os promotores a que se refere a alínea a) do n.º 2 do artigo 2.º devem:
 
@@ -21,5 +21,7 @@ b) Manter a contabilidade organizada de acordo com o definido na legislação ap
 c) Manter devidamente organizados, durante seis anos, todos os documentos suscetíveis de comprovar as declarações prestadas na candidatura, assim como os originais dos documentos conducentes ao pagamento do incentivo;
 
 d) Publicitar os apoios recebidos nos termos regulamentares.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 14/2019/A - Diário da República n.º 112/2019, Série I de 2019-06-12](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/14-2019-122549969), em vigor a partir de 2019-06-13
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 27/2012/A - Diário da República n.º 120/2012, Série I de 2012-06-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/27-2012-178506), em vigor a partir de 2012-06-23
