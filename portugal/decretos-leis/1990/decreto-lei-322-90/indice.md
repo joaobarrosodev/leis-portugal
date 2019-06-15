@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Presunção de morte](artigo-0006.md)
 
+[Artigo 6.º-A — Responsabilidade civil de terceiro](artigo-0006-a.md)
+
 #### Secção II — Da titularidade das prestações
 
 [Artigo 7.º — Titulares do direito às prestações](artigo-0007.md)
@@ -114,7 +116,7 @@
 
 ##### Subsecção II — Período de concessão
 
-[Artigo 38.º — Período de concessão das pensões aos cônjuges e ex-cônjuges](artigo-0038.md)
+[Artigo 38.º — Período de concessão das pensões aos cônjuges, ex-cônjuges e unidos de facto](artigo-0038.md)
 
 [Artigo 39.º — Período de concessão das pensões aos descendentes](artigo-0039.md)
 

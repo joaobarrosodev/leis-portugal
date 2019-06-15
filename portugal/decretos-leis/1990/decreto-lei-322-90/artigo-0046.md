@@ -1,5 +1,7 @@
 ###### Artigo 46.º — Instituições competentes
 
-1 - A gestão das prestações compete ao Centro Nacional de Pensões e aos centros regionais de segurança social, nos termos das competências próprias destes organismos, fixadas por despacho do Ministro do Emprego e da Segurança Social.
+1 - A gestão das pensões previstas neste decreto-lei e a aplicação da respetiva legislação compete ao Instituto da Segurança Social, I. P., através do Centro Nacional de Pensões e dos centros distritais.
 
-2 - A atribuição da pensão provisória de sobrevivência é da competência dos centros regionais de segurança social.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15

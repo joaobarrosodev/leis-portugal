@@ -1,9 +1,7 @@
 ###### Artigo 17.º — Pensões provisórias
 
-A atribuição provisória das pensões de sobrevivência depende de os respectivos titulares reunirem, para além das condições prescritas para atribuição das pensões, os seguintes requisitos:
+1 - Pode ser atribuída pensão provisória de sobrevivência tendo em vista impedir situações temporárias de desproteção.
 
-a) Não exercerem actividade profissional remunerada;
+2 - A atribuição da pensão provisória de sobrevivência depende de o requerente satisfazer, à data do requerimento, as condições de atribuição da pensão de sobrevivência.
 
-b) Não estarem a receber qualquer quantia a título de pré-reforma ou de situação equivalente;
-
-c) Não estarem a receber quaisquer pensões.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15

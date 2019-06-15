@@ -2,6 +2,8 @@
 
 1 - A protecção por morte dos beneficiários activos ou pensionistas é realizada mediante a atribuição das prestações pecuniárias denominadas pensões de sobrevivência e subsídio por morte.
 
-2 - Quando os pensionistas de sobrevivência se encontrem na situação de dependência, nos termos do presente diploma, há lugar à atribuição do subsídio por assistência de terceira pessoa.
+2 - (Revogado.)
 
-3 - Nas situações especiais caracterizadas neste diploma podem ser atribuídas pensões provisórias de sobrevivência.
+3 - Podem ainda ser atribuídas pensões provisórias de sobrevivência, nas situações previstas no presente diploma.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15
