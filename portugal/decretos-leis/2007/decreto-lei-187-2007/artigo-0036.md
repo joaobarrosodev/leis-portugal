@@ -6,7 +6,7 @@
 
 3 - A taxa global de redução é o produto da taxa mensal de 0,5% pelo número de meses de antecipação considerados para o efeito.
 
-4 - O número de meses de antecipação é apurado entre a data da apresentação do requerimento da pensão antecipada ou, quando aplicável, entre a data indicada pelo beneficiário no requerimento apresentado com efeitos diferidos, e a idade normal de acesso à pensão de velhice em vigor.
+4 - O número de meses de antecipação é apurado entre a data da apresentação do requerimento da pensão antecipada ou, quando aplicável, entre a data indicada pelo beneficiário no requerimento apresentado com efeitos diferidos, e a idade pessoal de acesso à pensão de velhice do beneficiário, ou a idade normal de acesso à pensão de velhice em vigor.
 
 5 - [Revogado].
 
@@ -17,6 +17,8 @@
 8 - O montante da pensão antecipada atribuída ao abrigo dos regimes especiais previstos nas alíneas c), d) e e) do n.º 1 do artigo 20.º é calculado nos termos gerais, com as particularidades previstas na lei especial que se lhes aplique.
 
 > Nota: [Artigo 1.º, Decreto-Lei n.º 85-A/2012 - Diário da República n.º 69/2012, 1º Suplemento, Série I de 2012-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-a-2012-204462) Determinada a suspensão, nos termos do artigo 1.º do Decreto-Lei 85-A/2012, de 05 de abril, da vigência das normas constantes dos n.ºs 1,2,3,4 e 5 do presente artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935), em vigor a partir de 2019-01-01, produz efeitos a partir de 2019-01-01
 

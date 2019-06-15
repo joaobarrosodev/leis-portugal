@@ -6,9 +6,13 @@
 
 3 - A flexibilização da idade de pensão de velhice pode verificar-se no âmbito do regime da pensão unificada.
 
-4 - O deferimento da pensão depende de prévia informação ao beneficiário, por parte da entidade gestora das pensões do regime geral, do montante da pensão a atribuir e da subsequente manifestação expressa de vontade do beneficiário em manter a decisão de aceder à pensão antecipada.
+4 - A pensão é deferida se, no prazo de 30 dias após a comunicação, por parte da entidade gestora das pensões, do montante da pensão a atribuir, o beneficiário não manifestar de forma expressa a desistência do requerimento de acesso à pensão antecipada.
+
+5 - Em caso de concordância por parte do beneficiário, expressamente manifestada no requerimento, fica dispensado o período de espera previsto no número anterior.
 
 > Nota: [Artigo 1.º, Decreto-Lei n.º 85-A/2012 - Diário da República n.º 69/2012, 1º Suplemento, Série I de 2012-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/85-a-2012-204462) Determinada a suspensão, nos termos do artigo 1.º do Decreto-Lei 85-A/2012, de 05 de abril, da vigência da norma constante do n.º 2 do presente artigo.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935), em vigor a partir de 2019-01-01, produz efeitos a partir de 2019-01-01
 

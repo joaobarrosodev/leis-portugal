@@ -220,7 +220,7 @@
 
 [Artigo 78.º — Declaração de exercício de actividade profissional dos pensionistas de invalidez relativa](artigo-0078.md)
 
-[Artigo 79.º — Declaração de exercício de actividade profissional dos pensionistas de velhice antecipada](artigo-0079.md)
+[Artigo 79.º — Exercício de atividade profissional dos pensionistas de velhice antecipada](artigo-0079.md)
 
 [Artigo 80.º — Declaração de titularidade de pensão dos requerentes de pensão de invalidez e de velhice](artigo-0080.md)
 

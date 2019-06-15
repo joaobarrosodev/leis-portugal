@@ -32,11 +32,13 @@ e) Regime de antecipação da pensão de velhice nas situações de desemprego i
 
 7 - Para efeitos do número anterior, os beneficiários devem apresentar declaração que comprove a prestação de trabalho ou da atividade, emitida pelo empregador, pelo prestador do serviço, ou pela entidade beneficiária da atividade prestada, consoante os casos.
 
-8 - A idade pessoal de acesso à pensão de velhice é a que resulta da redução, por relação à idade normal de acesso à pensão em vigor, de 4 meses por cada ano civil que exceda os 40 anos de carreira contributiva com registo de remunerações relevantes para cálculo da pensão, não podendo a redução resultar no acesso à pensão de velhice antes dos 60 anos de idade.
+8 - A idade pessoal de acesso à pensão de velhice é a que resulta da redução, por relação à idade normal de acesso à pensão em vigor, de 4 meses por cada ano civil que exceda os 40 anos de carreira contributiva com registo de remunerações relevantes para cálculo da pensão, que o beneficiário possua à data da apresentação do requerimento da pensão ou na data indicada por este no requerimento com efeitos diferidos, não podendo a redução resultar no acesso à pensão de velhice antes dos 60 anos de idade.
 
 9 - A idade normal de acesso à pensão, determinada nos termos dos números anteriores, consta de portaria do membro do Governo responsável pela área da solidariedade e da segurança social, a publicar no segundo ano civil imediatamente anterior.
 
 > Nota: [Artigo 8.º, Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935) O regime de flexibilização da idade de pensão de velhice, previsto na alínea a) do n.º 1 do artigo 20.º produz efeitos nos seguintes termos: a) A partir de 1 de janeiro de 2019, aplica-se aos beneficiários com idade igual ou superior a 63 anos e cujas pensões tenham início a partir daquela data; b) A partir de 1 de outubro de 2019, aplicam-se aos beneficiários cujas pensões tenham início a partir daquela data. 3 - Até à produção de efeitos prevista na alínea b) do número anterior, os beneficiários com idade inferior a 63 anos mantêm a possibilidade de acesso à pensão de velhice através do regime de flexibilização da idade de pensão de velhice em vigor em 31 de dezembro de 2018, sendo a pensão calculada nos termos desse regime.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 119/2018 - Diário da República n.º 249/2018, Série I de 2018-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2018-117503935), em vigor a partir de 2019-01-01, produz efeitos a partir de 2019-01-01
 
