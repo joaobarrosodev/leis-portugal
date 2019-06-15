@@ -1,13 +1,15 @@
 ###### Artigo 2.º — Conceito de prestações indevidas
 
-1 - Consideram-se prestações indevidas as que sejam concedidas sem observância das disposições legais em vigor.
+1 - Consideram-se prestações indevidas as que sejam concedidas sem observância das disposições legais em vigor, designadamente:
 
-2 - São prestações indevidas, designadamente, as que forem concedidas:
+a) As que sejam concedidas sem observância das condições legais de atribuição, ainda que a comprovação da respetiva inobservância resulte de decisão judicial posterior;
 
-a) Sem a observância das condições determinantes da sua atribuição, ainda que a comprovação da respectiva inobservância resulte de posterior decisão judicial;
+b) As que sejam concedidas e pagas em valor superior ao que resulta das regras legais de apuramento do seu valor, e apenas quanto ao excesso;
 
-b) Em valor superior ao que resulta das regras de cálculo legalmente estabelecidas e na medida do excesso;
+c) As prestações continuadas atribuídas após deixarem de se verificar as condições de atribuição ou ter cessado o período de concessão.
 
-c) Após terem cessado as respectivas condições de atribuição.
+2 - (Revogado.)
 
-3 - Para os efeitos deste diploma são equiparadas a prestações indevidas as que, embora correctamente concedidas, são recebidas por terceiro que para tal não tenha legitimidade.
+3 - Para os efeitos do presente decreto-lei, são equiparadas a prestações indevidas as que tenham sido recebidas por terceiro que para tal não tenha legitimidade, designadamente, após a morte do beneficiário, os cotitulares da conta bancária onde as prestações foram creditadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15

@@ -12,6 +12,10 @@
 
 [Artigo 4.º — Responsáveis pela restituição](artigo-0004.md)
 
+[Artigo 4.º-A — Comunicações e prazos](artigo-0004-a.md)
+
+[Artigo 4.º-B — Estorno de valores pagos após o óbito do beneficiário](artigo-0004-b.md)
+
 [Artigo 5.º — Procedimento administrativo](artigo-0005.md)
 
 [Artigo 6.º — Formas de restituição](artigo-0006.md)

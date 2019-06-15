@@ -4,8 +4,12 @@
 
 2 - Dentro do prazo estabelecido no número anterior, o devedor pode solicitar, em requerimento fundamentado, o pagamento em prestações mensais dos benefícios indevidamente recebidos.
 
-3 - Sendo inequivocamente atendíveis os motivos invocados pelo devedor, pode a instituição autorizar a restituição parcelada desde que a mesma se efetue no prazo máximo de 120 meses.
+3 - Sendo inequivocamente atendíveis os motivos invocados pelo devedor, pode ser autorizada a restituição parcelada, desde que a mesma se efetue no prazo máximo de 150 meses, a aplicar em função do valor da dívida, a fixar por despacho do membro do Governo responsável pela área da segurança social.
 
-4 - A falta de pagamento de uma das prestações mensais determina o vencimento imediato das restantes e a aplicação dos artigos seguintes.
+4 - A autorização para pagamento parcelado deverá englobar a totalidade da dívida de prestações que não tenha sido objeto de participação para cobrança coerciva.
+
+5 -  A falta de pagamento de uma das prestações mensais determina o vencimento imediato das restantes e a aplicação dos artigos seguintes.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 79/2019 - Diário da República n.º 113/2019, Série I de 2019-06-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2019-122572388), em vigor a partir de 2019-06-15
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 133/2012 - Diário da República n.º 123/2012, Série I de 2012-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/133-2012-178491), em vigor a partir de 2012-07-01
