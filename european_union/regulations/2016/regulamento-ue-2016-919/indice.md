@@ -10,8 +10,6 @@
 
 [Artigo 4.º — Projetos em fase avançada de desenvolvimento](artigo-0004.md)
 
-[Artigo 5.º — Notificação de informações sobre a verificação do ETCS e do GSM-R de via](artigo-0005.md)
-
 [Artigo 6.º — Aplicação](artigo-0006.md)
 
 [Artigo 7.º — Disponibilidade de produtos ETCS de bordo conformes com a versão de base 3 das especificações](artigo-0007.md)
@@ -22,7 +20,9 @@
 
 [Artigo 10.º — Correções de erros](artigo-0010.md)
 
-[Artigo 11.º — Alteração da ETI «Material circulante — locomotivas e material circulante de passageiros»](artigo-0011.md)
+[Artigo 11.º — Fatores de mudança do ERTMS](artigo-0011.md)
+
+[Artigo 11.º-A — Compatibilidade com o ERTMS e revisão futura](artigo-0011-a.md)
 
 [Artigo 12.º — Revogação](artigo-0012.md)
 
@@ -48,7 +48,7 @@
 
 [2.2. Domínio de aplicação](anexo/2-2-dominio-de-aplicacao.md)
 
-[2.3. Níveis de aplicação (ETCS)](anexo/2-3-niveis-de-aplicacao-etcs.md)
+[2.3. Níveis de implementação de via (ETCS)](anexo/2-3-niveis-de-implementacao-de-via-etcs.md)
 
 ### 3. REQUISITOS ESSENCIAIS APLICÁVEIS AOS SUBSISTEMAS DE CONTROLO-COMANDO E SINALIZAÇÃO
 
@@ -72,7 +72,7 @@
 
 [3.2.5.1.2 Compatibilidade eletromagnética no interior do sistema ferroviário](anexo/3-2-5-1-2-compatibilidade-eletromagnetica-no-interior-do-sis.md)
 
-[3.2.5.2. Compatibilidade do controlo-comando e sinalização](anexo/3-2-5-2-compatibilidade-do-controlo-comando-e-sinalizacao.md)
+[3.2.6. Acessibilidade](anexo/3-2-6-acessibilidade.md)
 
 ### 4. CARACTERIZAÇÃO DOS SUBSISTEMAS
 
@@ -150,11 +150,17 @@
 
 [4.2.16. Construção do equipamento usado nos subsistemas CCS](anexo/4-2-16-construcao-do-equipamento-usado-nos-subsistemas-ccs.md)
 
+[4.2.17. Compatibilidade do ETCS e do sistema via rádio](anexo/4-2-17-compatibilidade-do-etcs-e-do-sistema-via-radio.md)
+
+[4.2.17.1. Compatibilidade do sistema ETCS](anexo/4-2-17-1-compatibilidade-do-sistema-etcs.md)
+
+[4.2.17.2. Compatibilidade do Sistema via Rádio](anexo/4-2-17-2-compatibilidade-do-sistema-via-radio.md)
+
 ### 4.3. Especificações funcionais e técnicas das interfaces com os outros subsistemas
 
-[4.3.1. Interface com o subsistema exploração e gestão do tráfego](anexo/4-3-1-interface-com-o-subsistema-exploracao-e-gestao-do-traf.md)
+[4.3.1. Interface com o subsistema «exploração e gestão do tráfego»](anexo/4-3-1-interface-com-o-subsistema-exploracao-e-gestao-do-traf.md)
 
-[4.3.2. Interface com o subsistema material circulante](anexo/4-3-2-interface-com-o-subsistema-material-circulante.md)
+[4.3.2. Interface com o subsistema «material circulante»](anexo/4-3-2-interface-com-o-subsistema-material-circulante.md)
 
 [4.3.3. Interfaces com o subsistema infraestrutura](anexo/4-3-3-interfaces-com-o-subsistema-infraestrutura.md)
 
@@ -173,6 +179,8 @@
 [4.7. Condições de saúde e de segurança](anexo/4-7-condicoes-de-saude-e-de-seguranca.md)
 
 [4.8. Registos](anexo/4-8-registos.md)
+
+[4.9. Controlo de compatibilidade de itinerários previamente à utilização dos veículos autorizados](anexo/4-9-controlo-de-compatibilidade-de-itinerarios-previamente-a.md)
 
 ### 5. COMPONENTES DE INTEROPERABILIDADE
 
@@ -196,15 +204,19 @@
 
 [6.1.1.2. Requisitos essenciais cumpridos pelas normas nacionais](anexo/6-1-1-2-requisitos-essenciais-cumpridos-pelas-normas-naciona.md)
 
-[6.1.1.3. Não cumprimento de todos os requisitos da presente ETI](anexo/6-1-1-3-nao-cumprimento-de-todos-os-requisitos-da-presente-e.md)
+[6.1.1.3. Disposições em caso de cumprimento parcial dos requisitos da ETI](anexo/6-1-1-3-disposicoes-em-caso-de-cumprimento-parcial-dos-requi.md)
 
 ### 6.1.2. Princípios aplicáveis aos ensaios do ETCS e do GSM-R
 
-[6.1.2.1. Objetivo](anexo/6-1-2-1-objetivo.md)
+[6.1.2.1. Princípio](anexo/6-1-2-1-principio.md)
 
 [6.1.2.2. Cenários de ensaio operacionais](anexo/6-1-2-2-cenarios-de-ensaio-operacionais.md)
 
-[6.1.2.3. Requisitos](anexo/6-1-2-3-requisitos.md)
+[6.1.2.3. Requisitos para os cenários de ensaio operacionais](anexo/6-1-2-3-requisitos-para-os-cenarios-de-ensaio-operacionais.md)
+
+[6.1.2.4. Requisitos para o sistema de compatibilidade do ETCS](anexo/6-1-2-4-requisitos-para-o-sistema-de-compatibilidade-do-etcs.md)
+
+[6.1.2.5. Requisitos para a compatibilidade do sistema via rádio](anexo/6-1-2-5-requisitos-para-a-compatibilidade-do-sistema-via-rad.md)
 
 ### 6.2. Componentes de interoperabilidade
 
@@ -220,10 +232,6 @@
 
 [6.2.4.2. Módulo de transmissão específica (STM)](anexo/6-2-4-2-modulo-de-transmissao-especifica-stm.md)
 
-[6.2.5. Ensaios complementares](anexo/6-2-5-ensaios-complementares.md)
-
-[6.2.6. Teor da declaração CE de conformidade](anexo/6-2-6-teor-da-declaracao-ce-de-conformidade.md)
-
 ### 6.3. Subsistemas de controlo-comando e sinalização
 
 [6.3.1. Procedimentos de avaliação dos subsistemas de controlo-comando e sinalização](anexo/6-3-1-procedimentos-de-avaliacao-dos-subsistemas-de-controlo.md)
@@ -237,6 +245,8 @@
 [6.3.2.3. Condições de utilização dos módulos para os subsistemas de bordo e de via](anexo/6-3-2-3-condicoes-de-utilizacao-dos-modulos-para-os-subsiste.md)
 
 [6.3.3. Requisitos de avaliação aplicáveis aos subsistemas de bordo](anexo/6-3-3-requisitos-de-avaliacao-aplicaveis-aos-subsistemas-de.md)
+
+[6.3.3.1. Verificações de compatibilidade do ETCS e do sistema via rádio](anexo/6-3-3-1-verificacoes-de-compatibilidade-do-etcs-e-do-sistema.md)
 
 [6.3.4. Requisitos de avaliação aplicáveis aos subsistemas de via](anexo/6-3-4-requisitos-de-avaliacao-aplicaveis-aos-subsistemas-de.md)
 
@@ -256,7 +266,7 @@
 
 [6.4.4. Declaração de verificação intermédia](anexo/6-4-4-declaracao-de-verificacao-intermedia.md)
 
-[6.5. Ensaios de compatibilidade e gestão de erros](anexo/6-5-ensaios-de-compatibilidade-e-gestao-de-erros.md)
+[6.5. Gestão de erros](anexo/6-5-gestao-de-erros.md)
 
 ### 7. APLICAÇÃO DA ETI CONTROLO-COMANDO E SINALIZAÇÃO
 
@@ -265,6 +275,24 @@
 ### 7.2. Regras geralmente aplicáveis
 
 [7.2.1. Adaptação ou renovação total ou parcial dos subsistemas de controlo-comando](anexo/7-2-1-adaptacao-ou-renovacao-total-ou-parcial-dos-subsistema.md)
+
+[7.2.1a. Alterações ao subsistema de bordo existente](anexo/7-2-1a-alteracoes-ao-subsistema-de-bordo-existente.md)
+
+[7.2.1a.1. Regras para gerir as alterações nos subsistemas CCS de bordo](anexo/7-2-1a-1-regras-para-gerir-as-alteracoes-nos-subsistemas-ccs.md)
+
+[7.2.1a.2. Condições para uma alteração da funcionalidade ETCS de bordo que não afete as características básicas do projeto](anexo/7-2-1a-2-condicoes-para-uma-alteracao-da-funcionalidade-etcs.md)
+
+[7.2.1a.3. Condições para uma alteração nas funções de comunicação móvel de bordo dos comboios que não afetam as características básicas de projeto](anexo/7-2-1a-3-condicoes-para-uma-alteracao-nas-funcoes-de-comunic.md)
+
+[7.2.1b. Alterações a um subsistema de bordo existente](anexo/7-2-1b-alteracoes-a-um-subsistema-de-bordo-existente.md)
+
+[7.2.1b.1. Regras para gerir alterações nos subsistemas CCS de via](anexo/7-2-1b-1-regras-para-gerir-alteracoes-nos-subsistemas-ccs-de.md)
+
+[7.2.1b.2. Condições que, caso não se encontrem preenchidas, requerem uma nova autorização de entrada em serviço para uma alteração na funcionalidade ETCS de via](anexo/7-2-1b-2-condicoes-que-caso-nao-se-encontrem-preenchidas-req.md)
+
+[7.2.1b.3. Condições que, caso não se encontrem preenchidas, requerem uma nova autorização de entrada em serviço para uma alteração das funções de comunicação móvel de via para os caminhos-de-ferro](anexo/7-2-1b-3-condicoes-que-caso-nao-se-encontrem-preenchidas-req.md)
+
+[7.2.1b.4. Impacto sobre a compatibilidade técnica entre as partes de bordo e de via dos subsistemas CCS](anexo/7-2-1b-4-impacto-sobre-a-compatibilidade-tecnica-entre-as-pa.md)
 
 [7.2.2. Sistemas antigos](anexo/7-2-2-sistemas-antigos.md)
 
@@ -286,15 +314,21 @@
 
 [7.4.1. Instalações de via](anexo/7-4-1-instalacoes-de-via.md)
 
+[7.4.1.1. Rede de alta velocidade](anexo/7-4-1-1-rede-de-alta-velocidade.md)
+
 ### 7.4.2. Instalações de bordo
 
 [7.4.2.1. Veículos novos](anexo/7-4-2-1-veiculos-novos.md)
 
 [7.4.2.2. Adaptação e renovação de veículos existentes](anexo/7-4-2-2-adaptacao-e-renovacao-de-veiculos-existentes.md)
 
+[7.4.2.3. Aplicação dos requisitos da ETI aos novos veículos durante a fase de transição](anexo/7-4-2-3-aplicacao-dos-requisitos-da-eti-aos-novos-veiculos-d.md)
+
 [7.4.3. Requisitos nacionais](anexo/7-4-3-requisitos-nacionais.md)
 
 [7.4.4. Planos nacionais de aplicação](anexo/7-4-4-planos-nacionais-de-aplicacao.md)
+
+[7.4a. Regras de implementação para a verificação da compatibilidade do ETCS e sistema via rádio](anexo/7-4a-regras-de-implementacao-para-a-verificacao-da-compatibi.md)
 
 [7.5. Regras de execução específicas para os sistemas de deteção de comboios](anexo/7-5-regras-de-execucao-especificas-para-os-sistemas-de-detec.md)
 
@@ -314,11 +348,17 @@
 
 [7.6.2.5. Lituânia, Letónia e Estónia](anexo/7-6-2-5-lituania-letonia-e-estonia.md)
 
-[7.6.2.6. Suécia](anexo/7-6-2-6-suecia.md)
+[7.6.2.6 Suécia](anexo/7-6-2-6-suecia.md)
 
 [7.6.2.7. Luxemburgo](anexo/7-6-2-7-luxemburgo.md)
 
 [7.6.2.8. Alemanha](anexo/7-6-2-8-alemanha.md)
+
+[7.6.2.9. Itália](anexo/7-6-2-9-italia.md)
+
+[7.6.2.10. República Checa](anexo/7-6-2-10-republica-checa.md)
+
+[7.6.2.11. Países Baixos](anexo/7-6-2-11-paises-baixos.md)
 
 ## ANEXO A
 
@@ -338,30 +378,4 @@
 
 [ANEXO G](anexo-g/anexo.md)
 
-## Notas
-
-> ([^1^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0001)) Diretiva 2004/49/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Diretiva 95/18/CE do Conselho relativa às licenças das empresas de transporte ferroviário e a Diretiva 2001/14/CE relativa à repartição de capacidade da infraestrutura ferroviária, à aplicação de taxas de utilização da infraestrutura ferroviária e à certificação da segurança (diretiva relativa à segurança ferroviária) (JO L 164 de 30.4.2004, p. 44).
-
-> ([^2^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0002)) Os modos degradados são modos de exploração concebidos para fazer face a eventuais falhas. Foram tidos em conta aquando da conceção dos subsistemas de controlo-comando e sinalização.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0003)) Nalguns dos documentos a que é feita referência na presente ETI, o termo «ERTMS» (sistema europeu de gestão do tráfego ferroviário) é usado para indicar um sistema que inclui o ETCS e o GSM-R e o termo «ETCS» é indicado como «ERTMS/ETCS».
-
-> ([^4^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0004)) Regulamento de Execução (UE) n.º 402/2013 da Comissão, de 30 de abril de 2013, relativo a um método comum de segurança para a determinação e a avaliação dos riscos e que revoga o Regulamento (CE) n.º 352/2009 (JO L 121 de 3.5.2013, p. 8).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0016)) Decisão de Execução 2011/665/UE da Comissão, de 4 de outubro de 2011, relativa ao registo europeu dos tipos de veículos ferroviários autorizados (JO L 264 de 8.10.2011, p. 32).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0017)) Decisão de Execução 2011/633/UE da Comissão, de 15 de setembro de 2011, relativa às especificações comuns do registo da infraestrutura ferroviária (JO L 256 de 1.10.2011, p. 1).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0018)) Por operador, entende-se o utilizador do sistema.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0019)) A verificação de que um componente de interoperabilidade é utilizado de forma adequada faz parte da verificação global dos subsistemas de controlo-comando e sinalização de bordo e de via, conforme especificado nos pontos 6.3.3 e 6.3.4.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0020)) Decisão 2010/713/UE da Comissão, de 9 de novembro de 2010, relativa aos módulos para os procedimentos de avaliação da conformidade ou da aptidão para utilização e de verificação CE a utilizar no âmbito das especificações técnicas de interoperabilidade adoptadas ao abrigo da Diretiva 2008/57/CE do Parlamento Europeu e do Conselho (JO L 319 de 4.12.2010, p. 1).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0021)) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 (JO L 218 de 13.8.2008, p. 30).
-
-> ([^11^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0023)) Os procedimentos descritos no presente capítulo não prejudicam a possibilidade de agrupar componentes.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0024)) Regulamento (CE) n.º 881/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que institui a Agência Ferroviária Europeia («regulamento relativo à Agência»), (JO L 164 de 21.6.2004, p. 1).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#src.E0025)) Por exemplo, no caso de a viabilidade do conceito de STM externo não poder ser tecnicamente assegurada ou de eventuais questões relacionadas com os direitos de propriedade intelectual dos sistemas de classe B impedirem o desenvolvimento em tempo útil de um produto STM.
+[Notas](anexo-g/notas.md)

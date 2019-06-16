@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-06-15 | leis-portugal (ato por identificar) |
+| 2019-06-16 | REGULAMENTO DE EXECUÇÃO (UE) 2019/776 |

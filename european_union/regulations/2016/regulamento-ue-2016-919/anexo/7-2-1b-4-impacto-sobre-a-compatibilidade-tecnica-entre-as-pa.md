@@ -1,0 +1,5 @@
+### 7.2.1b.4. Impacto sobre a compatibilidade técnica entre as partes de bordo e de via dos subsistemas CCS
+
+Os gestores da infraestrutura devem assegurar que as alterações a um subsistema existente de via permitem a continuação da operação dos subsistemas de bordo conformes com a ETI ([^28^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0040)), em funcionamento nas linhas abrangidas pelas alterações.
+
+Este requisito não é aplicável quando as alterações se devem à aplicação de novo nível na via, em conformidade com os requisitos definidos na secção 7.2.6, pontos 1 e 3, ou a uma aplicação incompatível do conjunto de especificações referido no anexo A da presente ETI, se a alteração tiver sido anunciada com, pelo menos, 3 anos de antecedência, a menos que tenha sido acordado um prazo inferior entre o gestor de infraestrutura e a empresa ferroviária que explora essas vias ([^29^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0041)).

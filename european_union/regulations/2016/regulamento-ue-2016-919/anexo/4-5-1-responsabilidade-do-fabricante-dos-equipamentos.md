@@ -2,7 +2,7 @@
 
 O fabricante dos equipamentos incorporados no subsistema deve especificar:
 
-1. Todos os requisitos e procedimentos de manutenção (incluindo a monitorização do estado dos equipamentos, o diagnóstico de ocorrências, os métodos e ferramentas de ensaio, bem como as qualificações profissionais) necessários para satisfazer os requisitos essenciais e os valores mencionados nos requisitos obrigatórios da presente ETI ao longo de todo o ciclo de vida do equipamento (transporte e armazenagem antes da instalação, funcionamento normal, avarias, operações de reparação, verificações e intervenções de manutenção, desativação, etc.);
+1. Todos os requisitos e procedimentos de manutenção (incluindo a monitorização do estado dos equipamentos, o diagnóstico de ocorrências, os métodos e ferramentas de ensaio, bem como as qualificações profissionais) necessários para satisfazer os requisitos essenciais e os valores mencionados nos requisitos obrigatórios da presente ETI ao longo de todo o ciclo de vida do equipamento (transporte e armazenagem antes da instalação, funcionamento normal, avarias, operações de reparação, verificações e intervenções de manutenção, desativação, etc.). [**►M1**](http://publications.europa.eu/resource/celex/32019R0776) Para as correções dos erros do equipamento, ver o ponto 6.5;**◄**
 
 2. Os riscos para a saúde e a segurança que possam afetar o público e o pessoal de manutenção;
 

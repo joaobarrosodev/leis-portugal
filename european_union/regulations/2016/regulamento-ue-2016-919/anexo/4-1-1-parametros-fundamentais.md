@@ -32,4 +32,6 @@ Em conformidade com os requisitos essenciais aplicáveis, os subsistemas de cont
 
 15. Visibilidade dos objetos de controlo-comando e sinalização instalados na via (ponto 4.2.15);
 
-16. Construção do equipamento usado nos subsistemas CCS (ponto 4.2.16).
+16. Construção do equipamento usado nos subsistemas CCS ( [**►M1**](http://publications.europa.eu/resource/celex/32019R0776) ponto 4.2.16**◄**);
+
+17. ETCS e compatibilidade do sistema via rádio (ponto 4.2.17).

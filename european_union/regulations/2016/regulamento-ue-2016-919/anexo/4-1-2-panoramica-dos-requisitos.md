@@ -8,7 +8,7 @@ A presente ETI assenta no princípio de que os subsistemas de controlo-comando e
 
 1. As funções, interfaces e desempenhos do subsistema de controlo-comando e sinalização de bordo são normalizados de modo a garantir que todos os comboios reagem de forma previsível aos dados recebidos da via;
 
-2. Em relação ao subsistema de controlo-comando e sinalização de via, as comunicações entre a via e o comboio e entre o comboio e a via são totalmente normalizadas na presente ETI. As especificações referidas nos pontos abaixo permitem que a funcionalidade de controlo-comando e sinalização de via seja aplicada de forma flexível, a fim de otimizar a sua integração no sistema ferroviário. Esta flexibilidade deve ser explorada sem limitar o movimento de subsistemas de bordo conformes com a ETI.
+2. Em relação ao subsistema de controlo-comando e sinalização de via, as comunicações entre a via e o comboio e entre o comboio e a via são totalmente normalizadas na presente ETI. As especificações referidas nos pontos abaixo permitem que a funcionalidade de controlo-comando e sinalização de via seja aplicada de forma flexível, a fim de otimizar a sua integração no sistema ferroviário. Esta flexibilidade deve ser explorada sem [**►M1**](http://publications.europa.eu/resource/celex/32019R0776) limitar o movimento de veículos com subsistemas de bordo conformes com a ETI.**◄**
 
 As funções de controlo-comando e sinalização estão classificadas em categorias que indicam se são opcionais (O) ou obrigatórias (M). As categorias são definidas nas especificações a que se refere o anexo A e estes textos também indicam a forma como as funções são classificadas.
 

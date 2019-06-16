@@ -6,7 +6,7 @@ Os sistemas de via (por exemplo, os sistemas de encravamento ou de controlo das 
 
 A presente ETI apenas especifica os requisitos aplicáveis à interface com o material circulante na medida do necessário para assegurar a compatibilidade entre o material circulante conforme com a ETI e o sistema de controlo-comando e sinalização de via.
 
-A implementação de um sistema de deteção de comboios que satisfaz os requisitos da ETI para os subsistemas de controlo-comando e sinalização pode ser efetuada independentemente da instalação do ETCS ou do GSM-R, mas pode estar dependente dos sistemas de proteção de comboios de classe B ou dos requisitos especiais aplicáveis, por exemplo, ao equipamento das passagens de nível.
+Pode proceder-se à implementação de um sistema de deteção de comboios que cumpra os requisitos da presente ETI independentemente da instalação do ETCS ou do GSM-R.
 
 Os requisitos da presente ETI aplicáveis aos sistemas de deteção de comboios devem ser cumpridos nos seguintes casos:
 

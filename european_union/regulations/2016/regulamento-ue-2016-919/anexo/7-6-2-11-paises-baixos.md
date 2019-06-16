@@ -1,0 +1,5 @@
+### 7.6.2.11. Países Baixos
+
+| Caso específico | Categoria | Notas |
+| --- | --- | --- |
+| 4.2.10. — Sistemas de deteção de comboios instalados na via Índice 77, ponto 3.2.2.6: Gama de frequências: 65-85 Hz (limite ATBEG) Atual limite de interferência [média quadrática]: 0,5 A Método de avaliação: filtros passa-banda Parâmetros de avaliação: — Características do filtro passa-banda — Frequência central 75 Hz 3 dB-Largura de banda: 20 Hz 20 dB-Largura de banda: 40 Hz — Cálculo da média quadrática: — Tempo de integração: 5 s Sobreposição de tempos: 80 % O transitório inferior a 1s que só ultrapasse o limite ATBEG e não o limite GRS pode ser ignorado. Gama de frequências: 65-85 Hz (limite GRS TC) Atual limite de interferência [média quadrática]: 1,7 A Método de avaliação: filtros passa-banda Parâmetros de avaliação: — Características do filtro passa-banda — Frequência central 75 Hz 3 dB-Largura de banda: 20 Hz 20 dB-Largura de banda: 40 Hz — Cálculo da média quadrática: — Tempo de integração: 1.8 s Sobreposição de tempos: 80 % | T3 | Estes casos específicos são necessários no contexto do sistema ATBEG de classe B. |

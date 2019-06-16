@@ -1,6 +1,6 @@
 ### 3.1. Generalidades
 
-Nos termos da Diretiva 2008/57/CE, os subsistemas e componentes de interoperabilidade, incluindo as interfaces, devem satisfazer os requisitos essenciais enunciados em termos gerais no anexo III da diretiva.
+Nos termos da [**►M1**](http://publications.europa.eu/resource/celex/32019R0776) Diretiva (UE) 2016/797**◄**, os subsistemas e componentes de interoperabilidade, incluindo as interfaces, devem satisfazer os requisitos essenciais enunciados em termos gerais no anexo III da diretiva.
 
 Os requisitos essenciais são os seguintes:
 
@@ -12,7 +12,9 @@ Os requisitos essenciais são os seguintes:
 
 4. Proteção do ambiente;
 
-5. Compatibilidade técnica.
+5. Compatibilidade técnica;
+
+6. Acessibilidade.
 
 Os requisitos essenciais aplicáveis aos sistemas de classe A são descritos a seguir.
 

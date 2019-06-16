@@ -2,4 +2,4 @@
 
 No que se refere ao ponto 4.2 do Módulo SB (exame do tipo), é exigida uma reapreciação do projeto.
 
-Quanto ao ponto 4.2 do Módulo SH1 (Sistema de gestão da qualidade total e exame do projeto), é exigido um ensaio do tipo.
+Quanto ao ponto 4.2 do Módulo SH1 (Sistema de gestão da qualidade total e exame do projeto), é exigido um ensaio adicional do tipo.

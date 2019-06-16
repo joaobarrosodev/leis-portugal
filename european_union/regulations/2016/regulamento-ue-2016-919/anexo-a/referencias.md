@@ -1,14 +1,14 @@
 ### Referências
 
-Para cada referência feita nos parâmetros fundamentais (capítulo 4 da presente ETI), o quadro abaixo indica as especificações obrigatórias correspondentes, através do índice no quadro 2 (partes A 2.1, A 2.2 e A 2.3).
+Para cada referência feita nos parâmetros fundamentais (capítulo 4 da presente ETI), o quadro abaixo indica as especificações obrigatórias correspondentes, através do índice no quadro A 2 (quadro A 2.1, quadro A 2.2 e quadro A 2.3).
 
 Referência no capítulo 4 Número do índice (ver quadro A2)
 
-**4,1**
+**4.1**
 
-4.1a 1, 4
+4.1 a Suprimido intencionalmente
 
-4.1b 32
+4.1 b Suprimido intencionalmente
 
 4.1c 3
 
@@ -18,17 +18,17 @@ Referência no capítulo 4 Número do índice (ver quadro A2)
 
 **4.2.2**
 
-4.2.2.a 14
+4.2.2 a 14
 
-4.2.2.b 1, 4, 13, 15, 60
+4.2.2 b 1, 4, 13, 15, 60
 
-4.2.2.c 31, 37 b, c, d
+4.2.2 c 31, 37 b, c, d
 
-4.2.2.d 18, 20
+4.2.2 d 18, 20
 
-4.2.2.e 6
+4.2.2 e 6
 
-4.2.2.f 7, 81, 82
+4.2.2 f 7, 81, 82
 
 **4.2.3**
 
@@ -36,7 +36,7 @@ Referência no capítulo 4 Número do índice (ver quadro A2)
 
 4.2.3 b 1, 4, 13, 15, 60
 
-4.2.3 c 31, 37 b, c, d
+4.2.3 c Suprimido intencionalmente
 
 4.2.3 d 18, 21
 
@@ -68,7 +68,7 @@ Referência no capítulo 4 Número do índice (ver quadro A2)
 
 4.2.5 b 10, 39, 40
 
-4.2.5c 19, 20
+4.2.5 c 19, 20
 
 4.2.5 d 9, 43
 
@@ -86,7 +86,7 @@ Referência no capítulo 4 Número do índice (ver quadro A2)
 
 4.2.6 e 20
 
-4.2.6 f 44
+4.2.6 f Suprimido intencionalmente
 
 **4.2.7**
 

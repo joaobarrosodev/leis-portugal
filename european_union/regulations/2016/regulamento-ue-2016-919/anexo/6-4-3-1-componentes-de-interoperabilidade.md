@@ -1,6 +1,6 @@
 ### 6.4.3.1. Componentes de interoperabilidade
 
-Se um componente de interoperabilidade não implementar todas as funções, níveis de desempenho e interfaces conforme previsto na presente ETI, só pode ser emitido um certificado CE de conformidade se as funções, interfaces ou níveis de desempenho não implementados não forem necessários para integrar o componente de interoperabilidade num subsistema para a utilização indicada pelo requerente, por exemplo ([^11^](http://publications.europa.eu/resource/cellar/f9d6b588-6757-45a5-b6bc-63752269639f.0015.02/DOC_1#E0023)),
+Se um componente de interoperabilidade não implementar todas as funções, níveis de desempenho e interfaces conforme previsto na presente ETI, só pode ser emitido um certificado CE de conformidade se as funções, interfaces ou níveis de desempenho não implementados não forem necessários para integrar o componente de interoperabilidade num subsistema para a utilização indicada pelo requerente, por exemplo ([^16^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0028)),
 
 1) a interface ETCS de bordo com o STM, se o componente de interoperabilidade se destinar a ser instalado em veículos nos quais não seja necessário qualquer STM externo,
 

@@ -9,7 +9,7 @@
 | 2. | Definição e domínio de aplicação do subsistema |
 | 2.1. | Introdução |
 | 2.2. | Domínio de aplicação |
-| 2.3. | Níveis de aplicação (ETCS) |
+| 2.3. | Níveis de implementação de via (ETCS) |
 | 3. | Requisitos essenciais aplicáveis aos subsistemas de controlo-comando e sinalização |
 | 3.1. | Generalidades |
 | 3.2. | Aspetos específicos dos subsistemas de controlo-comando e sinalização |
@@ -21,7 +21,7 @@
 | 3.2.5.1. | Compatibilidade em matéria de engenharia |
 | 3.2.5.1.1 | Condições físicas ambientais |
 | 3.2.5.1.2 | Compatibilidade eletromagnética no interior do sistema ferroviário |
-| 3.2.5.2. | Compatibilidade do controlo-comando e sinalização |
+| 3.2.6. | Acessibilidade |
 | 4. | Caracterização dos subsistemas |
 | 4.1. | Introdução |
 | 4.1.1. | Parâmetros fundamentais |
@@ -60,6 +60,9 @@
 | 4.2.14. | Interface com o registo de dados para fins regulamentares |
 | 4.2.15. | Visibilidade dos objetos de controlo-comando e sinalização instalados na via |
 | 4.2.16. | Construção do equipamento usado nos subsistemas CCS |
+| 4.2.17. | Compatibilidade do ETCS e do sistema via rádio |
+| 4.2.17.1. | Compatibilidade do sistema ETCS |
+| 4.2.17.2. | Compatibilidade do Sistema via Rádio |
 | 4.3. | Especificações funcionais e técnicas das interfaces com os outros subsistemas |
 | 4.3.1. | Interface com o subsistema «exploração e gestão do tráfego» |
 | 4.3.2. | Interface com o subsistema «material circulante» |
@@ -72,6 +75,7 @@
 | 4.6. | Qualificações profissionais |
 | 4.7. | Condições de saúde e de segurança |
 | 4.8. | Registos |
+| 4.9. | Controlo de compatibilidade de itinerários previamente à utilização dos veículos autorizados |
 | 5. | Componentes de interoperabilidade |
 | 5.1. | Definição |
 | 5.2. | Lista de componentes de interoperabilidade |
@@ -83,11 +87,13 @@
 | 6.1.1. | Princípios gerais |
 | 6.1.1.1. | Conformidade com os parâmetros fundamentais |
 | 6.1.1.2. | Requisitos essenciais cumpridos pelas normas nacionais |
-| 6.1.1.3. | Não cumprimento de todos os requisitos da presente ETI |
+| 6.1.1.3. | Disposições em caso de cumprimento parcial dos requisitos da ETI |
 | 6.1.2. | Princípios aplicáveis aos ensaios do ETCS e do GSM-R |
-| 6.1.2.1. | Objetivo |
+| 6.1.2.1. | Princípio |
 | 6.1.2.2. | Cenários de ensaio operacionais |
-| 6.1.2.3. | Requisitos |
+| 6.1.2.3. | Requisitos para os cenários de ensaio operacionais |
+| 6.1.2.4. | Requisitos para o sistema de compatibilidade do ETCS |
+| 6.1.2.5. | Requisitos para a compatibilidade do sistema via rádio |
 | 6.2. | Componentes de interoperabilidade |
 | 6.2.1. | Procedimentos de avaliação dos componentes de interoperabilidade do subsistema de controlo-comando e sinalização |
 | 6.2.2. | Módulos para os componentes de interoperabilidade do subsistema de controlo-comando e sinalização |
@@ -95,8 +101,6 @@
 | 6.2.4. | Questões especiais |
 | 6.2.4.1. | Ensaios obrigatórios para o ETCS de bordo |
 | 6.2.4.2. | Módulo de transmissão específica (STM) |
-| 6.2.5. | Ensaios complementares |
-| 6.2.6. | Teor da declaração CE de conformidade |
 | 6.3. | Subsistemas de controlo-comando e sinalização |
 | 6.3.1. | Procedimentos de avaliação dos subsistemas de controlo-comando e sinalização |
 | 6.3.2. | Módulos para os subsistemas de controlo-comando e sinalização |
@@ -104,6 +108,7 @@
 | 6.3.2.2. | Subsistema de via |
 | 6.3.2.3. | Condições de utilização dos módulos para os subsistemas de bordo e de via |
 | 6.3.3. | Requisitos de avaliação aplicáveis aos subsistemas de bordo |
+| 6.3.3.1. | Verificações de compatibilidade do ETCS e do sistema via rádio |
 | 6.3.4. | Requisitos de avaliação aplicáveis aos subsistemas de via |
 | 6.4. | Disposições em caso de cumprimento parcial dos requisitos da ETI |
 | 6.4.1. | Avaliação de partes dos subsistemas de controlo-comando e sinalização |
@@ -113,11 +118,20 @@
 | 6.4.3.2. | Subsistemas |
 | 6.4.3.3. | Teor dos certificados |
 | 6.4.4. | Declaração de verificação intermédia |
-| 6.5. | Ensaios de compatibilidade e gestão de erros |
+| 6.5. | Gestão de erros |
 | 7. | Aplicação da ETI Controlo-Comando e Sinalização |
 | 7.1. | Introdução |
 | 7.2. | Regras geralmente aplicáveis |
 | 7.2.1. | Adaptação ou renovação total ou parcial dos subsistemas de controlo-comando |
+| 7.2.1a. | Alterações ao subsistema de bordo existente |
+| 7.2.1a.1. | Regras para gerir as alterações nos subsistemas CCS de bordo |
+| 7.2.1a.2. | Condições para uma alteração da funcionalidade ETCS de bordo que não afete as características básicas do projeto |
+| 7.2.1a.3. | Condições para uma alteração nas funções de comunicação móvel de bordo dos comboios que não afetam as características básicas de projeto |
+| 7.2.1b. | Alterações a um subsistema de bordo existente |
+| 7.2.1b.1. | Regras para gerir alterações nos subsistemas CCS de via |
+| 7.2.1b.2. | Condições que, caso não se encontrem preenchidas, requerem uma nova autorização de entrada em serviço para uma alteração na funcionalidade ETCS de via |
+| 7.2.1b.3. | Condições que, caso não se encontrem preenchidas, requerem uma nova autorização de entrada em serviço para uma alteração das funções de comunicação móvel de via para os caminhos-de-ferro |
+| 7.2.1b.4. | Impacto sobre a compatibilidade técnica entre as partes de bordo e de via dos subsistemas CCS |
 | 7.2.2. | Sistemas antigos |
 | 7.2.3. | Disponibilidade dos módulos de transmissão específica |
 | 7.2.4. | Equipamentos adicionais de classe B numa linha equipada com classe A |
@@ -128,11 +142,14 @@
 | 7.3.2. | Instalações de bordo |
 | 7.4. | Regras de execução específicas do ETCS |
 | 7.4.1. | Instalações de via |
+| 7.4.1.1. | Rede de alta velocidade |
 | 7.4.2. | Instalações de bordo |
 | 7.4.2.1. | Veículos novos |
 | 7.4.2.2. | Adaptação e renovação de veículos existentes |
+| 7.4.2.3. | Aplicação dos requisitos da ETI aos novos veículos durante a fase de transição |
 | 7.4.3. | Requisitos nacionais |
 | 7.4.4. | Planos nacionais de aplicação |
+| 7.4a. | Regras de implementação para a verificação da compatibilidade do ETCS e sistema via rádio |
 | 7.5. | Regras de execução específicas para os sistemas de deteção de comboios |
 | 7.6. | Casos específicos |
 | 7.6.1. | Introdução |
@@ -145,6 +162,9 @@
 | 7.6.2.6. | Suécia |
 | 7.6.2.7. | Luxemburgo |
 | 7.6.2.8. | Alemanha |
+| 7.6.2.9. | Itália |
+| 7.6.2.10. | República Checa |
+| 7.6.2.11. | Países Baixos |
 |  | Anexo A |
 |  | Anexo B |
 |  | Anexo C |

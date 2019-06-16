@@ -1,0 +1,5 @@
+### 7.6.2.10. República Checa
+
+| Caso específico | Categoria | Notas |
+| --- | --- | --- |
+| 4.2.10. — Sistemas de deteção de comboios instalados na via Índice 77, pontos 3.2.2.4 e 3.2.2.6: Gama de frequências: 70,5 - 79,5 Hz Atual limite de interferência [média quadrática]: 1 A Método de avaliação: filtros passa-banda Parâmetros de avaliação: — Características do filtro passa-banda: — Frequências centrais: 73, 75, 77 Hz (banda contínua) 3 dB-Largura de banda: 5 Hz Butterworth, ordem 2*4 — Cálculo da média quadrática: — Tempo de integração: 0,5 s Sobreposição de tempos: mín. 75 % Gama de frequências: 271,5 – 278,5 Hz Atual limite de interferência [média quadrática]: 0,5 A Método de avaliação: filtros passa-banda Parâmetros de avaliação: — Características do filtro passa-banda: — Frequências centrais: 274, 276 Hz (banda contínua) 3 dB-Largura de banda: 5 Hz Butterworth, ordem 2*4 — Cálculo da média quadrática: — Tempo de integração: 0,5 s Sobreposição de tempos: mín. 75 % | T3 | Este caso específico é necessário enquanto forem utilizados circuitos de via do tipo EFCP. |
