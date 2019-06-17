@@ -1,0 +1,1 @@
+A Secretária de Estado da Defesa Nacional, Ana Isabel dos Santos Figueiredo Pinto, em 9 de maio de 2019. - O Secretário de Estado do Ambiente, João Albino Rainho Ataíde das Neves, em 10 de maio de 2019.
