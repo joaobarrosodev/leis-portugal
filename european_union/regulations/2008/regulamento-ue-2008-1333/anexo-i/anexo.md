@@ -48,7 +48,7 @@ Classes funcionais de aditivos presentes em produtos alimentares e de aditivos p
 
 23. «Sequestrantes»: substâncias que formam complexos químicos com iões metálicos.
 
-24. «Estabilizadores»: substâncias que tornam possível a manutenção do estado físico-químico dos géneros alimentícios. Os estabilizadores incluem as substâncias que permitem a manutenção de uma dispersão homogénea de duas ou mais substâncias imiscíveis nos géneros alimentícios, as substâncias que estabilizam, retêm ou intensificam a cor natural dos géneros alimentícios e as substâncias que aumentam a capacidade de aglomeração do género alimentício, incluindo a formação de ligações cruzadas entre proteínas que permitem a aglomeração dos elementos alimentares para a formação de um género alimentício reconstituído.
+24. «Estabilizadores»: substâncias que tornam possível a manutenção do estado físico-químico dos géneros alimentícios. Os estabilizadores incluem as substâncias que permitem a manutenção de uma dispersão homogénea de duas ou mais substâncias imiscíveis nos géneros alimentícios, as substâncias que estabilizam, retêm ou intensificam a cor dos géneros alimentícios e as substâncias que aumentam a capacidade de aglomeração do género alimentício, incluindo a formação de ligações cruzadas entre proteínas que permitem a aglomeração dos elementos alimentares para a formação de um género alimentício reconstituído.
 
 25. «Espessantes»: substâncias que aumentam a viscosidade dos géneros alimentícios.
 

@@ -555,6 +555,8 @@
 | E 445 | Ésteres de glicerol de colofónia | 50 |  | Unicamente no tratamento da superfície de citrinos |  |
 | [▼M25](http://publications.europa.eu/resource/celex/32013R0510) |  |  |  |  |  |
 | E 464 | Hidroxipropilmetilcelulose | 10 |  | Unicamente para citrinos, melões e romãs, a fim de: — repetir todos ou alguns elementos informativos obrigatórios exigidos pela legislação da União e/ou pelo direito nacional, — e/ou — indicar voluntariamente a marca comercial, método de produção, o código PLU, o código QR e/ou o código de barras Período de aplicação: A partir de 24 de junho de 2013. |  |
+| [▼M84](http://publications.europa.eu/resource/celex/32019R0801) |  |  |  |  |  |
+| E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente no tratamento da superfície de citrinos, melões, ananases, bananas, papaias, mangas, abacates e romãs |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) | Unicamente no tratamento da superfície de frutos frescos |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32012R1147) |  |  |  |  |  |
@@ -676,7 +678,9 @@
 | E 220-228 | Dióxido de enxofre – sulfitos | 100 | (3) | Excepto azeitonas e pimentos amarelos em salmoura |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 500 | (3) | Unicamente pimentos amarelos em salmoura |  |
 | E 579 | Gluconato ferroso | 150 | (56) | Unicamente azeitonas escurecidas por oxidação |  |
-| E 585 | Lactato ferroso | 150 | (56) | Unicamente azeitonas escurecidas por oxidação |  |
+| [▼M85](http://publications.europa.eu/resource/celex/32019R0891) |  |  |  |  |  |
+| E 585 | Lactato ferroso | 150 | (56) | Unicamente o cogumelo *Albatrellus ovinus* utilizado como ingrediente alimentar em pâtés de fígado suecos e azeitonas escurecidas por oxidação |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 950 | Acessulfame K | 200 |  | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
 | E 951 | Aspartame | 300 |  | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
 | E 954 | Sacarina e seus sais de Na, K e Ca | 160 | (52) | Unicamente conservas agridoces de fruta e de produtos hortícolas |  |
@@ -760,7 +764,9 @@
 | E 512 | Cloreto estanoso | 25 | (55) | Unicamente espargos brancos |  |
 | E 575 | Glucono-delta-lactona | *quantum satis* |  |  |  |
 | E 579 | Gluconato ferroso | 150 | (56) | Unicamente azeitonas escurecidas por oxidação |  |
-| E 585 | Lactato ferroso | 150 | (56) | Unicamente azeitonas escurecidas por oxidação |  |
+| [▼M85](http://publications.europa.eu/resource/celex/32019R0891) |  |  |  |  |  |
+| E 585 | Lactato ferroso | 150 | (56) | Unicamente o cogumelo *Albatrellus ovinus* utilizado como ingrediente alimentar em pâtés de fígado suecos e azeitonas escurecidas por oxidação |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  |  |  |
 | E 950 | Acessulfame K | 350 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
 | E 951 | Aspartame | 1 000 |  | Unicamente fruta com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -2012,6 +2018,8 @@
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente *pasturmas* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 15 |  | Unicamente *sobrasada* |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32019R0800) |  |  |  |  |  |
+| E 120 | Ácido carmínico, carmina | 50 |  | Unicamente as seguintes especialidades tradicionais de carne de vaca e de miudezas de carne de porco salgadas: *groin de porc à la créole, queue de porc à la créole, pied de porc à la créole* e *paleron de bœuf à la créole.* Estes produtos são consumidos após dessalga e cozedura. |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 |  | Unicamente enchidos Período de aplicação: até 31 de julho de 2014 |  |
 | E 120 | Cochonilha, ácido carmínico, carminas | 100 | (66) | Unicamente enchidos Período de aplicação: a partir de 1 de agosto de 2014 |  |

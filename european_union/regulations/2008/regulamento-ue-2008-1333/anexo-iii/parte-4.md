@@ -13,7 +13,7 @@
 | [▼M81](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |
 | E 310 | Galato de propilo | Óleos essenciais | 1 000 mg/kg (galato de propilo, TBHQ e BHA, estremes ou em combinação) em óleos essenciais |
 | E 319 | *terc*-Butil-hidroquinona (TBHQ) |  |  |
-| E 320 | Butil-hidroxianisole (BHA) | Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0042) (galato de propilo) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0042) (TBHQ e BHA, estremes ou em combinação) em aromas |
+| E 320 | Butil-hidroxianisole (BHA) | Aromas que não óleos essenciais | 100 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/d2d0104a-ba33-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0042) (galato de propilo) 200 mg/kg [(^1^)](http://publications.europa.eu/resource/cellar/d2d0104a-ba33-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0042) (TBHQ e BHA, estremes ou em combinação) em aromas |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
 | E 338 – E 452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos (quadro 6 da parte 6) | Todos os aromas | 40 000 mg/kg (estremes ou em combinação, expresso em P2O5) em aromas |
 | E 392 | Extractos de [**►C3**](http://publications.europa.eu/resource/celex/32011R1130R%2802%29) alecrim**◄** | Todos os aromas | 1 000 mg/kg (expresso como a soma de carnosol e de ácido carnósico) em aromas |
@@ -30,7 +30,7 @@
 | Emulsões de óleos aromatizantes utilizadas na categoria 15: Aperitivos e salgadinhos prontos a comer | 440 mg/kg no género alimentício final |  |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
 | E 425 | *Konjac* | Todos os aromas | *quantum satis* |
-| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/388f3074-ee81-11e8-b690-01aa75ed71a1.0019.03/DOC_2#E0043) | 10 000 mg/kg em aromas |
+| E 432 – E 436 | Polissorbatos (quadro 4 da parte 6) | Todos os aromas, com excepção dos aromas à base de soluções aquosas de fumo e à base de oleorresinas de especiarias [(^2^)](http://publications.europa.eu/resource/cellar/d2d0104a-ba33-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0043) | 10 000 mg/kg em aromas |
 | Géneros alimentícios que contenham aromas à base de soluções aquosas de fumo e aromas à base de oleorresinas de especiarias | 1 000 mg/kg no género alimentício final |  |  |
 | E 459 | Beta-ciclodextrina | Aromas encapsulados em: |  |
 | — chás aromatizados e bebidas instantâneas em pó aromatizadas | 500 mg/l no género alimentício final |  |  |
