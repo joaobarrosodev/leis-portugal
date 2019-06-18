@@ -1,4 +1,4 @@
-###### Artigo 11.º — Pressupostos, requisitos e condições proibidas
+###### Artigo 11.º — Pressupostos, requisitos e condições proibidas e sujeitas a avaliação
 
 1 - Os pressupostos, os requisitos ou as condições para o acesso e o exercício de uma actividade de serviços não podem:
 
@@ -53,3 +53,19 @@ g) Afectar ou limitar a utilização de equipamento e material necessários ao s
 h) Impor limites discriminatórios aos destinatários dos serviços no que respeita à concessão de auxílios financeiros pelo facto do prestador de serviços não se encontrar estabelecido em território nacional ou em razão do local onde o serviço seja prestado;
 
 i) Obrigar o destinatário dos serviços a obter uma permissão administrativa ou a apresentar uma declaração ou uma comunicação prévia para aceder a determinada actividade de serviços.
+
+3 - Os requisitos identificados nas alíneas i) a q) do n.º 1 e nas alíneas a) a i) do número anterior podem excecionalmente, por razões justificadas de interesse público, ser impostos a prestadores de serviços estabelecidos em território nacional, ou a prestadores legalmente estabelecidos noutros Estados-membros que se desloquem a Portugal em regime de livre prestação de serviços, e desde que observem cumulativamente os seguintes princípios:
+
+a) Não discriminação - os requisitos não podem ser, direta ou indiretamente, discriminatórios em razão da nacionalidade, ou tratando-se de pessoas coletivas, do local da sede;
+
+b) Necessidade - os requisitos devem ser justificados por uma razão imperiosa de interesse público:
+
+i) Para efeitos de liberdade de estabelecimento, as razões de interesse público são as elencadas no n.º 8 do artigo 4.º da Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno;
+
+ii) Para efeitos de livre prestação de serviços, consideram-se razões de interesse público as relativas exclusivamente à ordem pública, segurança pública, saúde pública e proteção do ambiente;
+
+c) Proporcionalidade - os requisitos devem ser adequados a garantir a prossecução do objetivo visado, não indo além do necessário para atingir este objetivo e não sendo possível obter o mesmo resultado através de outras medidas menos restritivas.
+
+4 - A Direção-Geral das Atividades Económicas (DGAE) é a entidade responsável pela notificação à Comissão Europeia prevista no n.º 7 do artigo 15.º e no n.º 5 do artigo 39.º da Diretiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 80/2019 - Diário da República n.º 114/2019, Série I de 2019-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2019-122592082), em vigor a partir de 2019-06-18

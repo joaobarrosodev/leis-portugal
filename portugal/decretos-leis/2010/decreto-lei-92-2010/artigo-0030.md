@@ -8,7 +8,7 @@ b) O estabelecimento de uma permissão administrativa, nos termos da alínea d) 
 
 c) O afastamento da regra do deferimento tácito previsto no artigo 108.º do CPA ou a atribuição dos efeitos positivos ao silêncio, nos termos da alínea b) do n.º 2 do artigo 9.º;
 
-d) A possibilidade de estabelecimento de alguma das condições previstas nas alíneas i) a q) do n.º 1 do artigo 11.º;
+d) Revogada;
 
 e) A possibilidade de fixação de restrições em matéria de publicidade comercial, sem prejuízo do disposto no artigo 14.º;
 
@@ -16,4 +16,6 @@ f) A possibilidade de fixação de um prazo de duração determinada ou de um n�
 
 g) A possibilidade de impor uma permissão administrativa específica para cada estabelecimento ou limitar territorialmente a permissão administrativa, excepcionando o n.º 1 do artigo 17.º
 
-2 - Podem ser impostas algumas das condições elencadas no n.º 2 do artigo 11.º aos prestadores de serviços estabelecidos noutro Estado membro, desde que fundamentadas em imperiosas razões de interesse público exclusivamente relativas à ordem pública, segurança pública, saúde pública e protecção do ambiente e observados os princípios da não discriminação e da proporcionalidade.
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 80/2019 - Diário da República n.º 114/2019, Série I de 2019-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2019-122592082), em vigor a partir de 2019-06-18

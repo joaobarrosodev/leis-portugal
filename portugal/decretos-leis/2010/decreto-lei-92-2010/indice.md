@@ -20,7 +20,9 @@
 
 [Artigo 7.º — Documentos](artigo-0007.md)
 
-### Capítulo III — Permissões administrativas para acesso ou exercício de actividades de serviços
+### Capítulo III — Permissões administrativas e outros requisitos para acesso ou exercício de atividades de serviços
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 80/2019 - Diário da República n.º 114/2019, Série I de 2019-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/80-2019-122592082), em vigor a partir de 2019-06-18
 
 [Artigo 8.º — Permissões administrativas](artigo-0008.md)
 
@@ -28,7 +30,7 @@
 
 [Artigo 10.º — Igualdade e não discriminação de prestadores de serviços](artigo-0010.md)
 
-[Artigo 11.º — Pressupostos, requisitos e condições proibidas](artigo-0011.md)
+[Artigo 11.º — Pressupostos, requisitos e condições proibidas e sujeitas a avaliação](artigo-0011.md)
 
 [Artigo 12.º — Excepções à livre prestação de serviços](artigo-0012.md)
 
@@ -46,17 +48,17 @@
 
 ### Capítulo IV — Direitos dos destinatários dos serviços
 
-[Artigo 19.º — Não discriminação dos destinatários](artigo-0019.md)
+[Artigo 19.º — Não discriminação dos destinatários e dos clientes](artigo-0019.md)
 
 [Artigo 20.º — Informações sobre os prestadores e respectivos serviços](artigo-0020.md)
 
-[Artigo 21.º — Assistência aos destinatários dos serviços](artigo-0021.md)
+[Artigo 21.º — Assistência aos destinatários e clientes](artigo-0021.md)
 
 [Artigo 22.º — Pedidos de informação e reclamações](artigo-0022.md)
 
 ### Capítulo V — Fiscalização e regime contra-ordenacional
 
-[Artigo 23.º — Fiscalização](artigo-0023.md)
+[Artigo 23.º — Fiscalização e monitorização](artigo-0023.md)
 
 [Artigo 24.º — Contra-ordenações](artigo-0024.md)
 
@@ -121,5 +123,7 @@
 [Artigo 44.º — Aplicação da lei no tempo e direito transitório sobre o balcão único e a desmaterialização de actos e procedimentos](artigo-0044.md)
 
 [Artigo 45.º — Entrada em vigor](artigo-0045.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Lista exemplificativa de actividades de serviços a que se refere o n.º 1 do artigo 3.º](anexo/anexo.md)
