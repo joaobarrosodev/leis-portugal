@@ -6,4 +6,8 @@
 
 3 - O pagamento, pela Direção-Geral do Tesouro e Finanças, em execução da garantia referida no número anterior, é efetuado após certificação, pela Inspeção-Geral de Finanças, dos montantes em dívida, e confirmada a regularização da situação tributária e contributiva dos participantes.
 
-4 - No caso de acionamento da garantia em virtude de incumprimento pelo fundo de recuperação de créditos, o Estado fica sub-rogado nos direitos que assistam ao mesmo até ao seu integral ressarcimento.
+4 - O procedimento a que se refere o número anterior pode ser efetuado após o pagamento, pela Direção-Geral do Tesouro e Finanças, devendo a entidade gestora do fundo devolver ao Estado as verbas que não venham a ser certificadas e confirmadas pela Inspeção-Geral de Finanças.
+
+5 - No caso de acionamento da garantia em virtude de incumprimento pelo fundo de recuperação de créditos, o Estado fica sub-rogado nos direitos que assistam ao mesmo até ao seu integral ressarcimento.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 186-A/2019 - Diário da República n.º 115/2019, 1º Suplemento, Série I de 2019-06-18](https://diariodarepublica.pt/dr/detalhe/portaria/186-a-2019-122606839), em vigor a partir de 2019-06-19
