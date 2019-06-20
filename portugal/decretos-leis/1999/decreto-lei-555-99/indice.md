@@ -258,6 +258,8 @@
 
 [Artigo 90.º — Vistoria prévia](artigo-0090.md)
 
+[Artigo 90.º-A — Obras determinadas pela câmara municipal](artigo-0090-a.md)
+
 [Artigo 91.º — Obras coercivas](artigo-0091.md)
 
 [Artigo 92.º — Despejo administrativo](artigo-0092.md)
@@ -311,6 +313,8 @@
 [Artigo 108.º — Despesas realizadas com a execução coerciva](artigo-0108.md)
 
 [Artigo 108.º-A — Intervenção da CCDR](artigo-0108-a.md)
+
+[Artigo 108.º-B — Arrendamento forçado](artigo-0108-b.md)
 
 [Artigo 109.º — Cessação da utilização](artigo-0109.md)
 
