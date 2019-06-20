@@ -18,6 +18,8 @@ g) Os registos realizados oficiosamente nos termos do artigo 67.º-A do Código 
 
 h) (Revogada.)
 
+i) Os registos realizados oficiosamente nos termos do artigo 10.º-A e do n.º 4 do artigo 67.º do Código do Registo Comercial.
+
 2 - São ainda gratuitos os seguintes actos:
 
 a) Rectificação de actos de registo ou documentos, resultante de erro ou inexactidão proveniente de deficiência dos títulos emitidos pelos serviços dos registos e do notariado;
@@ -35,6 +37,8 @@ f) (Revogada.)
 g) (Revogada.)
 
 h) (Revogada.)
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 24/2019 - Diário da República n.º 23/2019, Série I de 2019-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2019-118950630), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 

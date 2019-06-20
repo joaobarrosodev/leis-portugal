@@ -14,6 +14,8 @@ e) Averbamentos do acto declarativo de utilidade pública, nos casos de expropri
 
 f) (Revogado.)
 
+g) A inscrição e respetivos averbamentos relativos à intimação municipal para a execução de obras coercivas ou de demolição pelo proprietário de prédio urbano ou fração autónoma, bem como ao arrendamento forçado efetuado ao abrigo do Regime Jurídico da Urbanização e Edificação ou do Regime Jurídico da Reabilitação Urbana.
+
 2 - São ainda gratuitos os seguintes actos:
 
 a) Rectificação de actos de registo ou documentos, resultante de erro ou inexactidão proveniente de deficiência dos títulos emitidos pelos serviços dos registos e do notariado;
@@ -23,6 +25,8 @@ b) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de
 c) Certidões, fotocópias, informações e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas;
 
 d) A recusa e a desistência de atos de registo quando o facto já se encontrar registado.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 66/2019 - Diário da República n.º 97/2019, Série I de 2019-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220), em vigor a partir de 2019-06-20
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
