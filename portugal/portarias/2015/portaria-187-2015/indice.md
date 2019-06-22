@@ -36,7 +36,7 @@
 
 [Artigo 8.º — Vagas](anexo/artigo-0008.md)
 
-[Artigo 9.º — Local de apresentação de candidatura](anexo/artigo-0009.md)
+[Artigo 9.º — Apresentação da candidatura](anexo/artigo-0009.md)
 
 [Artigo 10.º — Legitimidade para apresentação de candidatura](anexo/artigo-0010.md)
 
