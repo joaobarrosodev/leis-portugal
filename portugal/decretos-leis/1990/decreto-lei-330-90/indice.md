@@ -62,6 +62,10 @@
 
 [Artigo 20.º — Publicidade em estabelecimentos de ensino ou destinada a menores](anexo/artigo-0020.md)
 
+[Artigo 20.º-A — Restrições a publicidade a produtos que contenham elevado valor energético, teor de sal, açúcar, ácidos gordos saturados e ácidos gordos transformados](anexo/artigo-0020-a.md)
+
+[Artigo 20.º-B — Produtos que contenham elevado valor energético, teor de sal, açúcar, ácidos gordos saturados e ácidos gordos transformados](anexo/artigo-0020-b.md)
+
 [Artigo 21.º — Jogos e apostas](anexo/artigo-0021.md)
 
 [Artigo 22.º — Cursos](anexo/artigo-0022.md)
