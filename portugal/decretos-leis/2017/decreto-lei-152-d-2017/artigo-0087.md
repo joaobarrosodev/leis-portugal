@@ -16,7 +16,7 @@ a) Os VFV não disponham de matrícula ou outros elementos identificativos, e te
 
 b) Exista uma declaração do destinatário a explicitar o motivo da utilização, assegurando que o VFV não é utilizado para outros fins, designadamente para circulação na via pública, bem como data da respetiva devolução.
 
-7 - Os operadores de desmantelamento ficam obrigados a realizar as operações descritas no n.º 2.2 do anexo XIX imediatamente após a receção de VFV, não excedendo o prazo de um ano.
+7 - Os operadores de desmantelamento ficam obrigados a realizar as operações descritas no n.º 2.2 do anexo xix.
 
 8 - Os operadores de fragmentação ficam obrigados a cumprir os requisitos técnicos mínimos constantes do n.º 3 do anexo XIX do presente decreto-lei.
 
@@ -31,3 +31,5 @@ c) A aceitação de VFV para efeitos de fragmentação que não tenham sido prev
 d) A fragmentação de VFV e seus componentes em equipamentos que não garantam uma adequada separação dos materiais metálicos e não metálicos, a partir de 1 de janeiro de 2018;
 
 e) A comercialização de peças usadas integradas em VFV para reutilização que não sejam provenientes de operadores de desmantelamento licenciados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 41/2019 - Diário da República n.º 117/2019, Série I de 2019-06-21](https://diariodarepublica.pt/dr/detalhe/lei/41-2019-122627506), em vigor a partir de 2019-06-22
