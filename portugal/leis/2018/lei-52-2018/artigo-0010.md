@@ -14,7 +14,7 @@ a) O levantamento das possíveis fontes de contaminação e disseminação, reco
 
 b) A consulta dos Planos previstos no artigo 6.º no que respeita às fontes de contaminação e disseminação identificadas na alínea anterior e a identificação dos fatores de risco para efeitos de seleção dos pontos de amostragem;
 
-c) A colheita de amostras de água e, sempre que se justifique, de biofilmes, que deve ser realizada por laboratórios acreditados para o efeito pelo IPAC, I. P., ou em caso de ausência, por técnicos de saúde ambiental, engenheiros sanitaristas ou técnicos de colheita de amostras certificados para o efeito por entidade acreditada pelo IPAC, I. P.;
+c) A colheita de amostras de água e, sempre que se justifique, de biofilmes, deve ser realizada por técnicos de saúde ambiental das Unidades de Saúde Pública, ou em caso de insuficiência do número destes técnicos, por laboratórios acreditados para o efeito pelo IPAC, I. P.;
 
 d) O envio das amostras, devidamente acondicionadas e identificadas, para laboratório acreditado nos termos do n.º 2 do artigo 7.º, para pesquisa e quantificação de Legionella.
 
@@ -27,3 +27,5 @@ d) O envio das amostras, devidamente acondicionadas e identificadas, para labora
 7 - Na sequência do relatório previsto no número anterior, a autoridade de saúde local deve assegurar a implementação de eventuais medidas adicionais necessárias para minimizar o risco de contaminação e disseminação de Legionella, prevenindo o aparecimento de novos casos.
 
 8 - A autoridade de saúde local articula-se, sempre que seja considerado necessário, com a autoridade de saúde regional e nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40/2019 - Diário da República n.º 117/2019, Série I de 2019-06-21](https://diariodarepublica.pt/dr/detalhe/lei/40-2019-122627505), em vigor a partir de 2019-06-22
