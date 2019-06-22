@@ -38,7 +38,13 @@
 
 [Artigo 15.º — Outros direitos](artigo-0015.md)
 
-[Artigo 16.º — Deslocações](artigo-0016.md)
+[Artigo 16.º — Subsídios](artigo-0016.md)
+
+[Artigo 16.º-A — Ajudas de custo](artigo-0016-a.md)
+
+[Artigo 16.º-B — Residência efetiva](artigo-0016-b.md)
+
+[Artigo 16.º-C — Seguros e assistência](artigo-0016-c.md)
 
 [Artigo 17.º — Utilização de serviços postais e de comunicações](artigo-0017.md)
 
@@ -68,17 +74,17 @@
 
 [Artigo 27.º-A — Comissão parlamentar competente em matéria de aplicação do Estatuto dos Deputados](artigo-0027-a.md)
 
-[Artigo 28.º — Comissão Parlamentar de Ética](artigo-0028.md)
-
 ### Capítulo V — Disposições finais e transitórias
 
-[Artigo 29.º — Antigos Deputados](artigo-0029.md)
+[Artigo 28.º — Antigos Deputados](artigo-0028.md)
 
-[Artigo 30.º — Encargos](artigo-0030.md)
+[Artigo 29.º — Deputado honorário](artigo-0029.md)
 
 ### Capítulo VI — Disposições finais e tansitórias
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 24/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/24-1995-434632)
+
+[Artigo 30.º — Encargos](artigo-0030.md)
 
 [Artigo 31.º — Encargos](artigo-0031.md)
 

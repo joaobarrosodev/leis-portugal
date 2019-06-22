@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-07-09 | Lei n.º 24/2003 |
 | 2005-10-15 | Lei n.º 52-A/2005 |
 | 2009-04-06 | Lei n.º 16/2009 |
+| 2019-06-22 | Lei n.º 44/2019 |
