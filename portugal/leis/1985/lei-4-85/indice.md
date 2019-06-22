@@ -10,7 +10,7 @@
 
 [Artigo 2.º — (Vencimentos e remunerações dos titulares de cargos políticos)](artigo-0002.md)
 
-[Artigo 3.º — (Ajudas de custo)](artigo-0003.md)
+[Artigo 3.º — Ajudas de custo](artigo-0003.md)
 
 [Artigo 4.º — (Viaturas oficiais)](artigo-0004.md)
 
@@ -48,7 +48,7 @@
 
 [Artigo 16.º — (Remunerações dos deputados)](artigo-0016.md)
 
-[Artigo 17.º — (Ajudas de custo)](artigo-0017.md)
+[Artigo 17.º — Outros subsídios](artigo-0017.md)
 
 [Artigo 18.º — (Senhas das comissões)](artigo-0018.md)
 

@@ -16,8 +16,6 @@
 
 8 - Os titulares dos cargos referidos no n.º 1 do artigo 24.º que exerçam funções em regime de acumulação auferirão um máximo de 50% do montante referido no n.º 1.
 
-> Revogado pelo/a Artigo 6.º do/a [Lei n.º 52-A/2005 - Diário da República n.º 194/2005, 1º Suplemento, Série I-A de 2005-10-10](https://diariodarepublica.pt/dr/detalhe/lei/52-a-2005-485267), em vigor a partir de 2005-10-15
-
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2001 - Diário da República n.º 46/2001, Série I-A de 2001-02-23](https://diariodarepublica.pt/dr/detalhe/lei/3-2001-386237), em vigor a partir de 2001-02-24
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 26/95 - Diário da República n.º 190/1995, Série I-A de 1995-08-18](https://diariodarepublica.pt/dr/detalhe/lei/26-1995-434629), em vigor a partir de 1995-10-27
