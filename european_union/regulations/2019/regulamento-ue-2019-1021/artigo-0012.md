@@ -1,0 +1,3 @@
+###### Artigo 12.º — Assistência técnica
+
+Nos termos dos artigos 12.º e 13.º da Convenção, a Comissão e os Estados-Membros devem cooperar na prestação de assistência técnica e financeira atempada e adequada, incluindo a países em desenvolvimento e com economias em transição, a fim de os assistirem, a seu pedido, de acordo com os recursos disponíveis e tendo em conta as suas necessidades particulares, no desenvolvimento e reforço da sua capacidade de pleno cumprimento das suas obrigações decorrentes da Convenção. Esse apoio também pode ser canalizado através dos centros regionais identificados na Convenção e de organizações não governamentais ou da Agência.

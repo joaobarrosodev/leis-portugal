@@ -1,0 +1,5 @@
+###### Artigo 1.º — Finalidade e objeto
+
+Tendo em conta, em particular, o princípio da precaução, o presente regulamento visa proteger a saúde humana e o ambiente dos POP, mediante a proibição ou a eliminação gradual, o mais rapidamente possível, ou a restrição do fabrico, da colocação no mercado e da utilização de substâncias cobertas pela Convenção de Estocolmo sobre Poluentes Orgânicos Persistentes (a seguir designada «Convenção») ou pelo Protocolo à Convenção de 1979 sobre Poluição Atmosférica Transfronteiriça a Longa Distância relativo a Poluentes Orgânicos Persistentes (a seguir designado «Protocolo»), bem como a minimização, com vista à eliminação, quando exequível, no mais breve trecho, das libertações dessas substâncias e mediante a adoção de disposições em matéria de resíduos que consistam em qualquer dessas substâncias, que as contenham ou que estejam por elas contaminados.
+
+Se adequado, os Estados-Membros podem aplicar requisitos mais rigorosos do que os estabelecidos no presente regulamento, nos termos do TFUE.

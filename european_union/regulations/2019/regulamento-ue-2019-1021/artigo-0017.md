@@ -1,0 +1,3 @@
+###### Artigo 17.º — Formatos e aplicações informáticas para a publicação ou notificação de informações
+
+A Agência, em cooperação com os Estados-Membros, especifica os formatos e as aplicações informáticas a utilizar pelos Estados-Membros para a publicação ou a notificação de dados nos termos do presente regulamento, e disponibiliza-os gratuitamente no seu sítio Web. Em relação aos conjuntos e aos serviços de dados geográficos, os Estados-Membros e a Agência concebem os formatos de acordo com o prescrito na Diretiva 2007/2/CE. Os Estados-Membros e as outras partes abrangidas pelo presente regulamento utilizam esses formatos e essas aplicações informáticas na gestão de dados ou no intercâmbio destes com a Agência.

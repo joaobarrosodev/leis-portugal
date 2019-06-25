@@ -1,0 +1,9 @@
+###### Artigo 6.º — Redução, minimização e eliminação das libertações
+
+1. No prazo de dois anos a contar da data de entrada em vigor do presente regulamento ou do Regulamento (CE) n.º 850/2004, consoante o que ocorrer primeiro, os Estados-Membros devem elaborar inventários de libertações das substâncias enumeradas no anexo III no ar, na água e no solo, de acordo com as suas obrigações decorrentes da Convenção e do Protocolo, devendo, posteriormente, manter esses inventários.
+
+2. Os Estados-Membros devem comunicar à Comissão, à Agência e aos restantes Estados-Membros, como parte dos planos de implementação nacionais elaborados nos termos do artigo 9.º, os seus planos de ação relativos a medidas destinadas à identificação, caracterização e minimização, tendo em vista a eliminação, quando seja viável e tão rapidamente quanto possível, de todas as libertações de substâncias enumeradas no anexo III, registadas nos inventários elaborados de acordo com as suas obrigações decorrentes da Convenção.
+
+Esses planos de ação devem incluir medidas de promoção do desenvolvimento e, se for adequado, devem impor a utilização de substâncias, misturas, artigos e processos alternativos para evitar a formação e libertação de substâncias enumeradas no anexo III.
+
+3. Ao apreciarem propostas de construção de novas instalações ou de alteração significativa das instalações existentes que utilizam processos que libertam substâncias químicas enumeradas no anexo III, sem prejuízo da Diretiva 2010/75/UE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/700ca9c1-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#E0002)), os Estados-Membros devem considerar prioritariamente processos, técnicas ou práticas alternativas de utilidade equivalente, mas que evitem a formação e a libertação das substâncias enumeradas no anexo III.
