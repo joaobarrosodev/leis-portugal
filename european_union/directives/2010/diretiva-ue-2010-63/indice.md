@@ -144,13 +144,13 @@
 
 [Artigo 53.º — Objecções aos actos delegados](artigo-0053.md)
 
-[Artigo 54.º — Comunicação de informações](artigo-0054.md)
+[Artigo 54.º](artigo-0054.md)
+
+[Informações sobre a aplicação e apresentação de dados estatísticos](informacoes-sobre-a-aplicacao-e-apresentacao-de-dados-estati.md)
 
 [Artigo 55.º — Cláusulas de salvaguarda](artigo-0055.md)
 
 [Artigo 56.º — Comité](artigo-0056.md)
-
-[Artigo 57.º — Relatórios da Comissão](artigo-0057.md)
 
 [Artigo 58.º — Revisão](artigo-0058.md)
 
@@ -292,34 +292,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0001)) JO C 277 de 17.11.2009, p. 51.
+> ([^1^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 262 de 27.9.1976, p. 169. Directiva reformulada pelo Regulamento (CE) n.º 1223/2009 do Parlamento Europeu e do Conselho, de 30 de Novembro de 2009, relativo aos produtos cosméticos (JO L 342 de 22.12.2009, p. 59), que é aplicável a partir de 11 de Julho de 2013.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0002)) Posição do Parlamento Europeu de 5 de Maio de 2009 (JO C 212 E de 5.8.2010, p. 170), posição do Conselho de 13 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e posição do Parlamento Europeu de 8 de Setembro de 2010 (ainda não publicada no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 61 de 3.3.1997, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0003)) JO L 358 de 18.12.1986, p. 1.
+> ([^*1^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 276 de 20.10.2010, p. 33».
 
-> ([^4^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0004)) JO L 222 de 24.8.1999, p. 29.
+> ([^3^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Directiva 98/58/CE do Conselho, de 20 de Julho de 1998, relativa à protecção dos animais nas explorações pecuárias (JO L 221 de 8.8.1998, p. 23).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0005)) JO L 197 de 30.7.2007, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0020)) Directiva 91/629/CEE do Conselho, de 19 de Novembro de 1991, relativa às normas mínimas de protecção dos vitelos (JO L 340 de 11.12.1991, p. 28).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^5^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0021)) Directiva 91/630/CEE do Conselho, de 19 de Novembro de 1991, relativa às normas mínimas de protecção de suínos (JO L 340 de 11.12.1991, p. 33).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0007)) JO L 300 de 14.11.2009, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0024)) Directiva 1999/74/CE do Conselho, de 19 de Julho de 1999, que estabelece as normas mínimas relativas à protecção das galinhas poedeiras (JO L 203 de 3.8.1999, p. 53).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0008)) JO L 262 de 27.9.1976, p. 169. Directiva reformulada pelo Regulamento (CE) n.º 1223/2009 do Parlamento Europeu e do Conselho, de 30 de Novembro de 2009, relativo aos produtos cosméticos (JO L 342 de 22.12.2009, p. 59), que é aplicável a partir de 11 de Julho de 2013.
+> ([^7^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0025)) Directiva 2007/43/CE do Conselho, de 28 de Junho de 2007, relativa ao estabelecimento de regras mínimas para a protecção dos frangos de carne (JO L 182 de 12.7.2007, p. 19).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0009)) JO L 61 de 3.3.1997, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0010)) JO L 276 de 20.10.2010, p. 33».
-
-> ([^11^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0015)) Directiva 98/58/CE do Conselho, de 20 de Julho de 1998, relativa à protecção dos animais nas explorações pecuárias (JO L 221 de 8.8.1998, p. 23).
-
-> ([^12^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0027)) Directiva 91/629/CEE do Conselho, de 19 de Novembro de 1991, relativa às normas mínimas de protecção dos vitelos (JO L 340 de 11.12.1991, p. 28).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0028)) Directiva 91/630/CEE do Conselho, de 19 de Novembro de 1991, relativa às normas mínimas de protecção de suínos (JO L 340 de 11.12.1991, p. 33).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0031)) Directiva 1999/74/CE do Conselho, de 19 de Julho de 1999, que estabelece as normas mínimas relativas à protecção das galinhas poedeiras (JO L 203 de 3.8.1999, p. 53).
-
-> ([^15^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0032)) Directiva 2007/43/CE do Conselho, de 28 de Junho de 2007, relativa ao estabelecimento de regras mínimas para a protecção dos frangos de carne (JO L 182 de 12.7.2007, p. 19).
-
-> ([^16^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#src.E0051)) JO L 303 de 18.11.2009, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0044)) JO L 303 de 18.11.2009, p. 1.

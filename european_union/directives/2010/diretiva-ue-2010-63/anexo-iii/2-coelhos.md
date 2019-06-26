@@ -1,6 +1,6 @@
 ### 2. Coelhos
 
-Em trabalhos de investigação em agricultura, quando o objectivo do projecto exija que os animais sejam mantidos em condições semelhantes às dos animais de criação explorados para fins comerciais, a manutenção dos animais obedece, no mínimo, às normas estabelecidas na Directiva 98/58/CE ([^11^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#E0015)).
+Em trabalhos de investigação em agricultura, quando o objectivo do projecto exija que os animais sejam mantidos em condições semelhantes às dos animais de criação explorados para fins comerciais, a manutenção dos animais obedece, no mínimo, às normas estabelecidas na Directiva 98/58/CE ([^3^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#E0008)).
 
 O compartimento de alojamento dispõe de uma plataforma sobreelevada. Essa plataforma tem que permitir ao animal deitar-se, sentar-se e mover-se facilmente por debaixo dela, mas não pode cobrir mais de 40 % do espaço do pavimento. Se por razões científicas ou veterinárias não puder ser utilizada uma plataforma sobreelevada, a dimensão do compartimento é 33 % maior para um coelho alojado individualmente e 60 % maior para dois coelhos. Quando uma plataforma sobreelevada for colocada ao dispor de coelhos com menos de 10 semanas de idade, a dimensão dessa plataforma é, no mínimo, de 55 cm por 25 cm e a altura a partir do pavimento permite que os animais a consigam utilizar.
 

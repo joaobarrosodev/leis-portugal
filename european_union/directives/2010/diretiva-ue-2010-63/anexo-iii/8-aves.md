@@ -1,6 +1,6 @@
 ### 8. Aves
 
-Em trabalhos de investigação em agricultura, quando o objectivo do projecto exija que os animais sejam mantidos em condições semelhantes às dos animais de criação explorados para fins comerciais, a manutenção dos animais obedece, no mínimo, às normas estabelecidas nas Directivas 98/58/CE, 1999/74/CE ([^14^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#E0031)) e 2007/43/CE ([^15^](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#E0032)).
+Em trabalhos de investigação em agricultura, quando o objectivo do projecto exija que os animais sejam mantidos em condições semelhantes às dos animais de criação explorados para fins comerciais, a manutenção dos animais obedece, no mínimo, às normas estabelecidas nas Directivas 98/58/CE, 1999/74/CE ([^6^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#E0024)) e 2007/43/CE ([^7^](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#E0025)).
 
 Nos casos em que não seja possível respeitar as dimensões mínimas dos compartimentos por razões científicas, a duração do confinamento é justificada pelo investigador em consulta com o pessoal veterinário. Em tais circunstâncias, as aves podem ser alojadas em compartimentos mais pequenos que disponham de um enriquecimento adequado e de uma superfície mínima de pavimento de 0,75 m^2^.
 
@@ -35,24 +35,24 @@ Todos os lados do compartimento têm, pelo menos, 1,50 m de comprimento. Nos cas
 
 Nos casos em que não seja possível respeitar as dimensões mínimas dos compartimentos por razões científicas, a duração do confinamento é justificada pelo investigador em consulta com o pessoal veterinário. Em tais circunstâncias, as aves podem ser alojadas em compartimentos mais pequenos que disponham de um enriquecimento adequado e de uma superfície mínima de pavimento de 0,75 m^2^. Esses compartimentos podem ser utilizados para alojar pequenos grupos de aves de acordo com os espaços disponíveis indicados no Quadro 8.4.
 
-| Peso corporal (g) | Dimensão mínima do compartimento (m^2^) | Área por ave (m^2^) [(^1^)](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#E0033) | Altura mínima (cm) | Comprimento mínimo do espaço de comedouro por ave (cm) | Data a que se refere o n.º 2 do artigo 33.º |
+| Peso corporal (g) | Dimensão mínima do compartimento (m^2^) | Área por ave (m^2^) [(^1^)](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#E0026) | Altura mínima (cm) | Comprimento mínimo do espaço de comedouro por ave (cm) | Data a que se refere o n.º 2 do artigo 33.º |
 | --- | --- | --- | --- | --- | --- |
 | *Patos* |  | 1 de Janeiro de 2017 |  |  |  |
 | até 300 | 2,00 | 0,10 | 50 | 10 |  |
-| mais de 300 até 1 200 [(^2^)](http://publications.europa.eu/resource/cellar/03219e5a-3d72-463b-b307-050e4e727b26.0006.03/DOC_2#E0034) | 2,00 | 0,20 | 200 | 10 |  |
+| mais de 300 até 1 200 [(^2^)](http://publications.europa.eu/resource/cellar/4f43b574-ca81-11e9-992f-01aa75ed71a1.0019.03/DOC_1#E0027) | 2,00 | 0,20 | 200 | 10 |  |
 | mais de 1 200 até 3 500 | 2,00 | 0,25 | 200 | 15 |  |
 | mais de 3 500 | 2,00 | 0,50 | 200 | 15 |  |
 | *Gansos* |  |  |  |  |  |
 | até 500 | 2,00 | 0,20 | 200 | 10 |  |
 | mais de 500 até 2 000 | 2,00 | 0,33 | 200 | 15 |  |
 | mais de 2 000 | 2,00 | 0,50 | 200 | 15 |  |
-| (^1^)Deve incluir um reservatório com uma área mínima de 0,5 m^2^ por compartimento de 2 m^2^ com uma profundidade mínima de 30 cm. O reservatório pode ocupar um máximo de 50 % da dimensão mínima do compartimento. (^2^)As aves ainda sem penas podem ser alojadas em compartimentos com uma altura mínima de 75 cm. |  |  |  |  |  |
+| (^*1^)Deve incluir um reservatório com uma área mínima de 0,5 m^2^ por compartimento de 2 m^2^ com uma profundidade mínima de 30 cm. O reservatório pode ocupar um máximo de 50 % da dimensão mínima do compartimento. (^*2^)As aves ainda sem penas podem ser alojadas em compartimentos com uma altura mínima de 75 cm. |  |  |  |  |  |
 
 |  | Área (m^2^) | Profundidade (cm) |
 | --- | --- | --- |
 | Patos | 0,5 | 30 |
 | Gansos | 0,5 | entre 10 e 30 |
-| (^1^)Dimensão dos reservatórios por compartimento de 2 m^2^. O reservatório pode ocupar um máximo de 50 % da dimensão mínima do compartimento. |  |  |
+| (^*1^)Dimensão dos reservatórios por compartimento de 2 m^2^. O reservatório pode ocupar um máximo de 50 % da dimensão mínima do compartimento. |  |  |
 
 Os compartimentos são longos e estreitos (por exemplo 2 m por 1 m) em vez de quadrados, a fim de permitir que as aves realizem voos curtos.
 
