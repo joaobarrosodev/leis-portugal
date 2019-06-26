@@ -1,19 +1,7 @@
-###### Artigo 18.º — Relatório e revisão
+###### Artigo 18.º — Informações sobre a aplicação e base factual
 
-1. O mais tardar em de 30 de Abril de 2013, os Estados-Membros devem apresentar relatórios à Comissão sobre a experiência obtida com a aplicação da presente directiva. Esses relatórios devem incluir as informações e os dados constantes do Anexo VI.
+1. A Comissão recolhe informações dos Estados-Membros, que tenham sido divulgadas nos termos da Diretiva 2003/4/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/73014a75-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)) e desde que disponíveis, sobre a experiência adquirida com a aplicação da presente diretiva. Essas informações abrangem os dados previstos no anexo VI da presente diretiva e são recolhidas até 30 de abril de 2022 e, posteriormente, de cinco em cinco anos.
 
-2. Nessa base e antes de 30 de Abril de 2014, a Comissão deve apresentar um relatório ao Parlamento Europeu e ao Conselho, acompanhado das eventuais propostas de alteração adequadas.
+2. Com base nas informações a que se refere o n.º 1, a Comissão procede a uma avaliação da presente diretiva e publica-a antes de 30 de abril de 2023 e, posteriormente, de cinco em cinco anos.
 
-3. O relatório referido no n.º 2 deve incluir uma revisão:
-
-a) Da aplicação:
-
-— dos n.^os^ 2 e 4 do artigo 4.º relativamente à exclusão do âmbito de aplicação da presente directiva da poluição abrangida pelos instrumentos internacionais enumerados nos Anexos IV e V, e
-
-— do n.º 3 do artigo 4.º relativamente ao direito de os operadores limitarem a sua responsabilidade em conformidade com as convenções internacionais a que se refere o n.º 3 do artigo 4.º.
-
-b) Da aplicação da presente directiva aos danos ambientais causados por organismos geneticamente modificados (OGM), especialmente à luz da experiência adquirida no âmbito das instâncias e das Convenções internacionais pertinentes, como a Convenção sobre a Diversidade Biológica e o Protocolo de Cartagena sobre Biossegurança, bem como dos resultados de incidentes com danos ambientais causados por OGM;
-
-c) Da aplicação da presente directiva às espécies e habitats naturais protegidos;
-
-d) Dos instrumentos que reúnam as condições para ser incorporados nos Anexos III, IV e V.
+3. Até 31 de dezembro de 2020, a Comissão elabora orientações que preveem uma definição comum para o conceito de «danos ambientais», na aceção do artigo 2.º.
