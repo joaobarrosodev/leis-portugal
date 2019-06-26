@@ -1,4 +1,4 @@
-## ANEXO VII
+### TABELA DE CORRESPONDÊNCIA
 
 Directiva 79/409/CEE Presente directiva
 

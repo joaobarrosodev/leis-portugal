@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-01-26 | Directiva 2009/147/CE do Parlamento Europeu e do Conselho, de 30 de Novembro de 2009 |
 | 2013-07-01 | DIRETIVA 2013/17/UE DO CONSELHO de 13 de maio de 2013 |
+| 2019-06-26 | REGULAMENTO (UE) 2019/1010 |

@@ -34,6 +34,8 @@
 
 [Artigo 16.º](artigo-0016.md)
 
+[Artigo 16.º-A — Procedimento de comité](artigo-0016-a.md)
+
 [Artigo 17.º](artigo-0017.md)
 
 [Artigo 18.º](artigo-0018.md)
@@ -240,18 +242,12 @@
 
 [PARTE B](anexo-vi/parte-b.md)
 
-[ANEXO VII](anexo-vii/anexo.md)
+## ANEXO VII
+
+[TABELA DE CORRESPONDÊNCIA](anexo-vii/tabela-de-correspondencia.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0001)) Parecer emitido em 10 de Junho de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/4a5070d3-ca79-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 92/43/CEE do Conselho, de 21 de maio de 1992, relativa à preservação dos habitats naturais e da fauna e da flora selvagens (JO L 206 de 22.7.1992, p. 7).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 26 de Novembro de 2009.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0003)) JO L 103 de 25.4.1979, p. 1.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0004)) Ver partes A e B do anexo VI.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0005)) JO L 242 de 10.9.2002, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/a592e30f-6d1c-414e-bc36-72e26f4d523b.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23.
+> ([^2^](http://publications.europa.eu/resource/cellar/4a5070d3-ca79-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).
