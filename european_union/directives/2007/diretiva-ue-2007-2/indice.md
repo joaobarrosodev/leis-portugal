@@ -82,30 +82,22 @@
 
 [Artigo 26.º](artigo-0026.md)
 
+## ANEXO I
+
+[CATEGORIAS TEMÁTICAS DE DADOS GEOGRÁFICOS A QUE SE REFEREM A ALÍNEA A) DO ARTIGO 6.º, O N.º 1 DO ARTIGO 8.º E A ALÍNEA A) DO ARTIGO 9.º](anexo-i/categorias-tematicas-de-dados-geograficos-a-que-se-referem-a.md)
+
+## ANEXO II
+
+[CATEGORIAS TEMÁTICAS DE DADOS GEOGRÁFICOS A QUE SE REFEREM A ALÍNEA A) DO ARTIGO 6.º, O N.º 1 DO ARTIGO 8.º E A ALÍNEA B) DO ARTIGO 9.º](anexo-ii/categorias-tematicas-de-dados-geograficos-a-que-se-referem-a.md)
+
+## ANEXO III
+
+[CATEGORIAS TEMÁTICAS DE DADOS GEOGRÁFICOS A QUE SE REFEREM A ALÍNEA B) DO ARTIGO 6.º E A ALÍNEA B) DO ARTIGO 9.º](anexo-iii/categorias-tematicas-de-dados-geograficos-a-que-se-referem-a.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc1-L_2007108PT.01000101-E0001) [JO C 221 de 8.9.2005, p. 33](http://publications.europa.eu/resource/oj/JOC_2005_221_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/fd736d46-b769-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1791/2006 (JO L 363 de 20.12.2006, p. 1).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc2-L_2007108PT.01000101-E0002) Parecer do Parlamento Europeu de 7 de Junho de 2005 ([JO C 124 E de 25.5.2006, p. 116](http://publications.europa.eu/resource/oj/JOC_2006_124_E_TOC)), posição comum do Conselho de 23 de Janeiro de 2006 ([JO C 126 E de 30.5.2006, p. 16](http://publications.europa.eu/resource/oj/JOC_2006_126_E_TOC)) e posição do Parlamento Europeu de 13 de Junho de 2006 (ainda não publicada em Jornal Oficial). Decisão do Conselho de 29 de Janeiro de 2007 e resolução legislativa do Parlamento Europeu de 13 de Fevereiro de 2007 (ainda não publicada em Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/fd736d46-b769-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 327 de 22.12.2000, p. 1. Directiva com a última redacção que lhe foi dada pela Decisão n.º 2455/2001/CE (JO L 331 de 15.12.2001, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc3-L_2007108PT.01000101-E0003) [JO L 242 de 10.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_242_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc4-L_2007108PT.01000101-E0004) [JO L 41 de 14.2.2003, p. 26](http://publications.europa.eu/resource/oj/JOL_2003_041_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc5-L_2007108PT.01000101-E0005) [JO L 345 de 31.12.2003, p. 90](http://publications.europa.eu/resource/oj/JOL_2003_345_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc6-L_2007108PT.01000101-E0006) [JO L 138 de 28.5.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_138_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc7-L_2007108PT.01000101-E0007) [JO L 192 de 28.7.2000, p. 36](http://publications.europa.eu/resource/oj/JOL_2000_192_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc8-L_2007108PT.01000101-E0008) [JO L 324 de 11.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_324_R_TOC). Regulamento alterado pelo Regulamento (CE) n.º 788/2004 ([JO L 138 de 30.4.2004, p. 17](http://publications.europa.eu/resource/oj/JOL_2004_138_R_TOC)).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc9-L_2007108PT.01000101-E0009) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC). Directiva alterada pelo Regulamento (CE) n.º 1882/2003 ([JO L 284 de 31.10.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_284_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc10-L_2007108PT.01000101-E0010) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC). Directiva com a última redacção que lhe foi dada pelo Acto de Adesão de 2003.
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc11-L_2007108PT.01000101-E0011) [JO L 120 de 11.5.1990, p. 1](http://publications.europa.eu/resource/oj/JOL_1990_120_R_TOC). Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1641/2003 do Parlamento Europeu e do Conselho ([JO L 245 de 29.9.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_245_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc12-L_2007108PT.01000101-E0012) [JO C 321 de 31.12.2003, p. 1](http://publications.europa.eu/resource/oj/JOC_2003_321_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/1521e39a-a206-41fb-afb0-ac8973511bf8.0018.02/DOC_1#ntc13-L_2007108PT.01000101-E0013) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC). Decisão alterada pela Decisão 2006/512/CE ([JO L 200 de 22.7.2006, p. 11](http://publications.europa.eu/resource/oj/JOL_2006_200_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/fd736d46-b769-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 257 de 10.10.1996, p. 26. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 166/2006 do Parlamento Europeu e do Conselho (JO L 33 de 4.2.2006, p. 1).

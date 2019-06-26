@@ -18,7 +18,7 @@ Para os efeitos da presente directiva, entende-se por:
 
 8. «Geoportal Inspire»: um sítio internet, ou equivalente, que dá acesso aos serviços referidos no n.º 1 do artigo 11.º;
 
-9. «Autoridade pública»: a) Um governo ou outros órgãos da administração pública nacional, regional ou local, incluindo órgãos consultivos; b) Qualquer pessoa singular ou colectiva que exerça funções administrativas públicas nos termos da lei nacional, incluindo deveres, actividades ou serviços específicos relacionados com o ambiente; e c) Qualquer pessoa singular ou colectiva que tenha responsabilidades ou exerça funções públicas, ou que preste serviços públicos relacionados com o ambiente, sob o controlo de um órgão ou de uma pessoa abrangida pelas alíneas a) ou b). Os Estados-Membros podem prever que, sempre que órgãos ou instituições actuarem no exercício de poderes judiciais ou legislativos, não são considerados autoridade pública para os efeitos da presente directiva.
+9. «Autoridade pública»:
 
 a) Um governo ou outros órgãos da administração pública nacional, regional ou local, incluindo órgãos consultivos;
 

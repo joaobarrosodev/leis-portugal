@@ -6,7 +6,7 @@ a) Estarem relacionados com uma zona sobre a qual um Estado-Membro tenha e/ou ex
 
 b) Estarem disponíveis em formato electrónico;
 
-c) Serem mantidos por uma das seguintes entidades ou por conta da mesma: i) uma autoridade pública, tendo sido fornecidos ou recebidos por uma autoridade pública, ou sendo geridos ou actualizados por essa autoridade e abrangidos no âmbito das respectivas atribuições públicas; ii) um terceiro ao qual a rede tenha sido disponibilizada nos termos do artigo 12.º
+c) Serem mantidos por uma das seguintes entidades ou por conta da mesma:
 
 i) uma autoridade pública, tendo sido fornecidos ou recebidos por uma autoridade pública, ou sendo geridos ou actualizados por essa autoridade e abrangidos no âmbito das respectivas atribuições públicas;
 

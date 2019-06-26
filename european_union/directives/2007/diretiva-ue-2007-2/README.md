@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-04-25 | Directiva 2007/2/CE do Parlamento Europeu e do Conselho, de 14 de Março de 2007 |
+| 2019-06-26 | REGULAMENTO (UE) 2019/1010 |
