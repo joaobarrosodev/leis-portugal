@@ -8,7 +8,7 @@ b) Transferências para fora do local de resíduos perigosos cuja quantidade ten
 
 c) Transferências para fora do local de qualquer dos poluentes especificados no anexo II presentes nas águas residuais destinadas a tratamento, para os quais tenha sido excedido o limiar especificado na coluna 1 b) do anexo II.
 
-O operador de cada estabelecimento que realize uma ou mais das actividades especificadas no anexo I excedendo os limiares de capacidade aplicáveis especificados no mesmo anexo deve comunicar à autoridade competente os dados para a identificação do estabelecimento, em conformidade com o anexo III, a menos que a autoridade competente disponha já dos mesmos.
+O operador de cada estabelecimento que realize uma ou mais das atividades especificadas no anexo I para além dos limiares de capacidade aplicáveis especificados no mesmo anexo, comunica, por via eletrónica, à autoridade competente os dados para a identificação do estabelecimento, em conformidade com o formato a que se refere o artigo 7.º, n.º 2, a menos que a autoridade competente disponha já dos mesmos.
 
 No caso dos dados que, conforme indicado, se basearam em medições ou cálculos, deve ser comunicado o método analítico e/ou o método de cálculo utilizado.
 
