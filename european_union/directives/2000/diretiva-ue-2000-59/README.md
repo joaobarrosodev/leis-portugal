@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-15 | DIRECTIVA 2002/84/CE e mais 1 ato |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2015-12-09 | DIRETIVA (UE) 2015/2087 |
+| 2019-06-27 | leis-portugal (ato por identificar) |
