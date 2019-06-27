@@ -186,8 +186,6 @@ e) 400 mg por litro nos seguintes casos:
 
 — Σητεία (Siteía),
 
-— e vinhos doces originários da Grécia, produzidos a partir de uvas sobreamadurecidas e uvas passas, com direito a uma das seguintes indicações geográficas protegidas:
-
 — Άγιο Όρος (Monte Atos — Monte Sagrado Atos — Montanha Sagrada Atos — Άγιο Όρος Άθως),
 
 — Αιγαίο Πέλαγος (Mar Egeu — Aigaio Pelagos),

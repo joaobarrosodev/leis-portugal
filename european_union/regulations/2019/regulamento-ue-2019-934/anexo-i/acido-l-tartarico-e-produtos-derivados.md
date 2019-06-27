@@ -2,10 +2,6 @@
 
 1. A utilização de ácido tartárico para desacidificação, prevista no quadro II, ponto 1.1, do presente anexo, só é admitida no caso dos produtos:
 
-provenientes das castas *elbling* e *riesling*; e
-
-provenientes de uvas colhidas nas seguintes regiões vitícolas da parte setentrional da zona vitícola A:
-
 — Ahr,
 
 — Rheingau,
