@@ -48,26 +48,20 @@
 
 [Artigo 12.º](artigo-0012.md)
 
+[Artigo 12.º-A](artigo-0012-a.md)
+
 [Artigo 13.º](artigo-0013.md)
 
 [Artigo 14.º](artigo-0014.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0001)) JO C 207 de 18.7.1996, p. 13 e JO C 259 de 26.8.1997, p. 6.
+> ([^1^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 177 de 30.6.2006, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0002)) Parecer emitido em 21 de Novembro de 1996.
+> ([^2^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 145 de 30.4.2004, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0003)) JO C 56 de 24.2.1997, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 168 de 27.6.2002, p. 43.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 9 de Abril de 1997 (JO C 132 de 28.4.1997, p. 74), posição comum do Conselho de 13 de Outubro de 1997 (JO C 375 de 10.12.1997, p. 34), e decisão do Parlamento Europeu de 29 de Janeiro de 1998, (JO C 56 de 23.2.1998). Decisão do Conselho de 27 de Abril de 1998.
+> ([^4^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 331 de 15.12.2010, p. 84.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0005)) JO L 177 de 30.6.2006, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0006)) JO L 145 de 30.4.2004, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0007)) JO L 168 de 27.6.2002, p. 43.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0008)) JO L 331 de 15.12.2010, p. 84.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/a5718ce6-702d-4183-96b3-95756573775f.0015.02/DOC_1#src.E0009)) JO L 146 de 10.6.2009, p 37
+> ([^5^](http://publications.europa.eu/resource/cellar/77da79e6-ad56-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 146 de 10.6.2009, p 37
