@@ -1,4 +1,4 @@
-###### Artigo 9.º — Despesas elegíveis
+###### Artigo 9.º — Taxas, montantes e limites dos apoios
 
 1 - Consideram-se elegíveis as despesas referentes a pessoal e à aquisição de bens e serviços em Portugal, nos seguintes termos:
 
@@ -32,8 +32,12 @@ d) De outros autores, tais como autores de obras preexistentes e compositores mu
 
 e) Dos atores principais.
 
-5 - A remuneração do produtor enquanto pessoa coletiva é atestada pela sua inscrição nas contas do projeto, ou, quando se trate de produção estrangeira mediante recurso a produtor executivo, através de recibo relativo ao pagamento da remuneração em causa pelo produtor estrangeiro.
+5 - No caso de projetos cujas atividades de produção em Portugal não incluam filmagens, o limite previsto no número anterior é de 20 % da despesa total em Portugal e o sublimite por alínea é de 5 %.
 
-6 - Adicionalmente, são consideradas despesas elegíveis as despesas de produção relativas a atividades de produção realizadas em Portugal, mas contratadas com prestadores de serviços estabelecidos em outros Estados da União Europeia ou do Espaço Económico Europeu, até ao limite de 20 % da despesa elegível em Portugal.
+6 - A remuneração do produtor enquanto pessoa coletiva é atestada pela sua inscrição nas contas do projeto, ou, quando se trate de produção estrangeira mediante recurso a produtor executivo, através de recibo relativo ao pagamento da remuneração em causa pelo produtor estrangeiro.
 
-7 - O ICA, I. P. pode adotar especificações adicionais em matéria de despesas elegíveis, nos termos do seu regulamento relativo às despesas elegíveis e à prestação de contas.
+7 - Adicionalmente, são consideradas despesas elegíveis as despesas de produção relativas a atividades de produção realizadas em Portugal, mas contratadas com prestadores de serviços estabelecidos em outros Estados da União Europeia ou do Espaço Económico Europeu, até ao limite de 20 % da despesa elegível em Portugal.
+
+8 - O ICA, I. P. pode adotar especificações adicionais em matéria de despesas elegíveis, nos termos do seu regulamento relativo às despesas elegíveis e à prestação de contas.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

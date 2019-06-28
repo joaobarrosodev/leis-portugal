@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Prospeção e promoção](artigo-0004.md)
 
+[Artigo 4.º-A — Portugal Film Commission](artigo-0004-a.md)
+
 [Artigo 5.º — Confidencialidade](artigo-0005.md)
 
 [Artigo 6.º — Avaliação](artigo-0006.md)
@@ -40,9 +42,9 @@
 
 ### Capítulo III — Apoio financeiro
 
-[Artigo 8.º — Taxas, montantes e limites dos apoios](anexo-i/artigo-0008.md)
+[Artigo 8.º — Taxas, montantes e limites de apoio](anexo-i/artigo-0008.md)
 
-[Artigo 9.º — Despesas elegíveis](anexo-i/artigo-0009.md)
+[Artigo 9.º — Taxas, montantes e limites dos apoios](anexo-i/artigo-0009.md)
 
 [Artigo 10.º — Base de cálculo](anexo-i/artigo-0010.md)
 

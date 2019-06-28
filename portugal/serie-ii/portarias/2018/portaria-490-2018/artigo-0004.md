@@ -8,10 +8,12 @@
 
 4 - Se o projeto vier a ser produzido e a recorrer ao Incentivo à produção, o apoio dado à prospeção vai ser incorporado nas contas finais do projeto, para efeitos de cálculo da intensidade do apoio público.
 
-5 - O Fundo financia ou cofinancia ações de promoção do Incentivo, dos recursos e empresas e da indústria cinematográfica nacional, nomeadamente através da participação em mercados e outros eventos.
+5 - [Revogado.]
 
-6 - As ações referidas no número anterior enquadram-se em planos anuais ou plurianuais de promoção e nos planos de atividades do Fundo, aprovados pelo órgão de gestão do Fundo, mediante parecer do Conselho Consultivo.
+6 - [Revogado.]
 
-7 - Nos casos em que uma ação promocional no âmbito de um mercado ou outro evento implique uma presença com expositor, sempre que possível, este é organizado na forma de stand aberto aos profissionais, empresas e projetos nacionais presentes no mercado ou evento em causa.
+7 - [Revogado.]
 
-8 - Salvo decisão justificada em contrário, as medidas de apoio à prospeção e de promoção, assim como outras despesas que, neste âmbito, e que, pela sua natureza e objetivos, venham a ser legalmente imputadas ao Fundo, têm como limite máximo 5 % do orçamento do Incentivo.
+8 - O apoio às ações referidas nos números anteriores tem como limite máximo 2,5 % do orçamento do Incentivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

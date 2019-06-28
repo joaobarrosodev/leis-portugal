@@ -25,3 +25,7 @@ c) Obras de ficção, animação ou documentário, unitárias ou na forma de sé
 a) Obras cinematográficas ou audiovisuais de conteúdo ou orientação essencialmente noticioso ou de propaganda política, religiosa ou outra, bem como filmes pornográficos ou obras que, em abuso da liberdade de expressão, veiculem mensagens de racismo, xenofobia, violência ou intolerância política e religiosa, ou outros valores e atitudes manifestamente contrários aos direitos e liberdades fundamentais, consagrados na Constituição da República Portuguesa e no direito internacional, ou de algum modo promovam intencionalmente tais valores ou atitudes;
 
 b) Quaisquer tipos de obras relativamente às quais não se verifiquem as condições de lacuna estrutural de mercado e de efeito de incentivo que autorizam o apoio público nos termos da legislação aplicável da União Europeia, em particular o Regulamento (UE) n.º 651/2014 da Comissão Europeia, de 16 de junho de 2014.
+
+5 - Não são admissíveis as candidaturas de projetos de obras televisivas ou multimédia quando uma obra cinematográfica produzida pelo mesmo produtor, com título e/conteúdo-base idêntico, tenha sido admitida ao benefício do Incentivo, ou vice-versa.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

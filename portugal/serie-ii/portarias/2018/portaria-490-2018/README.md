@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-09-28 | Portaria n.º 490/2018 |
+| 2019-06-28 | Portaria n.º 198/2019 |

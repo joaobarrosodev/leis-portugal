@@ -43,3 +43,7 @@ iv) Explicações adicionais, técnicas ou artísticas, relevantes para a avalia
 5 - No caso de produções estrangeiras, os beneficiários estão dispensados da apresentação dos documentos a que se referem as subalíneas ii) e iii) da alínea a) do número anterior.
 
 6 - Verificando-se a falta de documentos ou a necessidade de esclarecimentos adicionais, o ICA, I. P., notifica o requerente para resposta no prazo máximo de dez dias úteis.
+
+7 - O prazo de antecipação do requerimento em relação ao início da realização das despesas de produção elegíveis deve ocorrer no prazo de 6 meses a contar da data da apresentação do requerimento a que se refere o n.º 1, prorrogável por decisão conjunta do T.P. e I.C.A., por motivos supervenientes e devidamente justificados.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28

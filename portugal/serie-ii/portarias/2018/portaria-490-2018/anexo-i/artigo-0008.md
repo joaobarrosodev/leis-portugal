@@ -1,4 +1,4 @@
-###### Artigo 8.º — Taxas, montantes e limites dos apoios
+###### Artigo 8.º — Taxas, montantes e limites de apoio
 
 1 - A taxa geral aplicável às despesas elegíveis para apuramento do montante de incentivo é de 25 %.
 
@@ -29,3 +29,7 @@ b) Exposição mediática do projeto em meios de comunicação social internacio
 c) Contributo do projeto para a realização dos objetivos definidos na Estratégia para o Turismo 2027 (ET 2027).
 
 9 - O Fundo comunica e divulga publicamente, através do site do ICA, I. P., o momento a partir do qual o disposto no n.º 7 passa a ser aplicável.
+
+10 - Os projetos aos quais seja aplicado o procedimento previsto nos n.os 7 e 8 do presente artigo e não sejam deferidos, só podem voltar a candidatar-se ao incentivo uma vez submetidos a modificações significativas, em especial no que se refere aos fatores que tenham determinado o seu indeferimento.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 198/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/portaria/198-2019-122728689), em vigor a partir de 2019-06-28
