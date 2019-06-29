@@ -15,3 +15,7 @@
 7 - Nos exames para a obtenção de qualquer carta de patrão, o avaliador deve ter formação de operador geral no sistema GMDSS ou ser apoiado por um elemento que tenha essa formação.
 
 8 - O resultado dos exames é registado no SNEM, devendo a DGRM, no prazo de cinco dias, emitir a correspondente carta eletrónica de navegador de recreio.
+
+9 - Os presidentes de júri não vinculados à DGRM têm direito a uma remuneração suportada pelo orçamento desta entidade, a fixar por despacho dos membros do Governo responsáveis pelas áreas das finanças e do mar.
+
+> Alterado pelo/a Artigo 187.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

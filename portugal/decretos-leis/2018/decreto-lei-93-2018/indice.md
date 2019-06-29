@@ -170,4 +170,6 @@
 
 [Artigo 65.º — Entrada em vigor](artigo-0065.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 5 do artigo 5.º)](anexo/anexo.md)
