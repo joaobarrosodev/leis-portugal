@@ -40,6 +40,10 @@ a) Resultados positivos; e
 
 b) Uma taxa média de rendibilidade anual superior à remuneração média das Obrigações do Tesouro emitidas a 10 anos, acrescida de um spread de 200 pontos base.
 
-10 - A participação do Fundo no capital de outros fundos apenas pode ser realizada quando estes últimos tiverem uma política de investimento que preveja que a participação nas operações de coinvestimento referidas no n.º 2 é realizada apenas de forma minoritária.
+10 - (Revogado).
 
 11 - Os fundos participados pelo Fundo devem limitar a sua participação em projetos e operações a um valor inferior a 50 % do capital total e direitos de voto.
+
+12 - O limite imposto no número anterior não é aplicável aos fundos participados por fundos de fundos quando o cumprimento da estratégia de investimento e dos objetivos do Fundo for prosseguido mediante o investimento em fundos de fundos.
+
+> Alterado pelo/a Artigo 186.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

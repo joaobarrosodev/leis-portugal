@@ -43,3 +43,5 @@
 [Artigo 20.º — Aplicação de resultados](artigo-0020.md)
 
 [Artigo 21.º — Extinção](artigo-0021.md)
+
+[Assinatura](assinatura.md)
