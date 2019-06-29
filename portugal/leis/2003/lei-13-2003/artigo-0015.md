@@ -14,7 +14,7 @@
 
 a) Rendimento de trabalho dependente, o correspondente à média da totalidade das remunerações registadas nos três meses anteriores ao da data do facto determinante da proteção ou da apresentação do requerimento, consoante o caso, não sendo considerados os rendimentos perdidos pela ocorrência do evento, quer do titular, quer de qualquer dos elementos do seu agregado familiar, com exceção das situações previstas no número seguinte;
 
-b) Rendimentos empresariais e profissionais, o rendimento a que se refere o artigo 7.º do Decreto-Lei n.º 70/2010, de 16 de junho, alterado pela Lei n.º 15/2011, de 3 de maio, e pelos Decretos-Leis n.os 113/2011, de 29 de novembro, e 133/2012, de 27 de junho, mensualizado, não podendo, no entanto, ser inferior à base de incidência contributiva para o regime geral de segurança social dos trabalhadores independentes, correspondendo a 50 % do indexante dos apoios sociais (IAS) nas situações de início de atividade sem enquadramento no respetivo regime.
+b) Rendimentos empresariais e profissionais, o rendimento a que se refere o artigo 7.º do Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual, mensualizado.
 
 7 - Sempre que no mês anterior existam rendimentos de trabalho, prestações substitutivas de rendimentos de trabalho ou pensões, os rendimentos a considerar correspondem à soma do valor das prestações com o rendimento de trabalho.
 
@@ -33,6 +33,8 @@ b) Rendimentos empresariais e profissionais, o rendimento a que se refere o arti
 14 - Os montantes das remunerações auferidas no mês anterior ao da apresentação do requerimento que se reportem a atividades exercidas em período anterior não são considerados no cálculo da prestação.
 
 15 - Para efeitos de determinação dos rendimentos e consequente cálculo do montante da prestação de rendimento social de inserção, é ainda considerado o valor do complemento da prestação social para a inclusão.
+
+> Alterado pelo/a Artigo 168.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
 
