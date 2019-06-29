@@ -17,3 +17,5 @@ f) À segunda alteração ao Decreto-Lei n.º 135/2012, de 29 de junho, alterado
 g) À primeira alteração ao Decreto-Lei n.º 38/2013, de 15 de março, que regula o regime de comércio de licenças de emissão de gases com efeito de estufa a partir de 2013, concluindo a transposição da Diretiva n.º 2009/29/CE, do Parlamento Europeu e do Conselho, de 23 de abril de 2009, a fim de melhorar e alargar o regime comunitário de comércio de licenças de emissão de gases com efeito de estufa;
 
 h) À extinção do Fundo Português de Carbono, do Fundo de Intervenção Ambiental, do Fundo de Proteção dos Recursos Hídricos e do Fundo para a Conservação da Natureza e da Biodiversidade, criados pelo Decreto-Lei n.º 71/2006, de 24 de março, pelo artigo 69.º da Lei n.º 50/2006, de 29 de agosto, pelo Decreto-Lei n.º 172/2009, de 3 de agosto, e pelo Decreto-Lei n.º 171/2009, de 3 de agosto, respetivamente.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583).

@@ -52,8 +52,12 @@
 
 [Artigo 21.º — Receitas da taxa de gestão de resíduos entre 2010-2014](artigo-0021.md)
 
+[Artigo 21.º-A](artigo-0021-a.md)
+
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 2 do artigo 9.º)](anexo/anexo.md)
