@@ -58,6 +58,8 @@
 
 [Artigo 20.º — Avaliação das ações de formação](artigo-0020.md)
 
+[Artigo 20.º-A — Avaliação externa](artigo-0020-a.md)
+
 [Artigo 21.º — Sistema de informação, monitorização e avaliação](artigo-0021.md)
 
 ### Capítulo VI — Conselho científico-pedagógico de formação contínua
@@ -91,3 +93,5 @@
 [Artigo 32.º — Disposições finais e transitórias](artigo-0032.md)
 
 [Artigo 33.º — Norma revogatória](artigo-0033.md)
+
+[Assinatura](assinatura.md)
