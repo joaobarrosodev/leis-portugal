@@ -4,6 +4,8 @@
 
 2 - A certificação das entidades formadoras é realizada pelo serviço competente do ministério responsável pela área da formação profissional envolvendo a participação dos parceiros sociais e outras entidades representativas do setor, nos termos de portaria dos membros do Governo responsáveis pelas áreas da educação e da formação profissional.
 
-3 - A certificação está sujeita a taxas nos termos de portaria conjunta dos membros do Governo responsáveis pelas área das finanças e da formação profissional.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 207.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14/2017 - Diário da República n.º 19/2017, Série I de 2017-01-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-2017-105808927), em vigor a partir de 2017-01-27

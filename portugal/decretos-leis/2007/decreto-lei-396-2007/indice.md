@@ -52,6 +52,8 @@
 
 [Artigo 20.º — Princípios para a qualidade do Sistema Nacional de Qualificações](artigo-0020.md)
 
+[Artigo 20.º-A — Taxas](artigo-0020-a.md)
+
 ### Capítulo V — Disposições finais e transitórias
 
 [Artigo 21.º — Prioridades e outras situações de financiamento da formação](artigo-0021.md)
