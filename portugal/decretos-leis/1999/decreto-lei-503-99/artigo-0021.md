@@ -8,10 +8,14 @@
 
 4 - Compete à entidade empregadora ao serviço da qual ocorreu o acidente requerer à ADSE a realização do exame da junta médica e suportar os respectivos encargos, incluindo os relativos à eventual participação do médico indicado pelo sinistrado.
 
-5 - Se o sinistrado não indicar à ADSE o médico da sua escolha, no prazo de 10 dias úteis contado da notificação da data da realização da junta médica, este será substituído por um médico designado pela ADSE.
+5 - Se o sinistrado não indicar à ADSE o médico da sua escolha no prazo de 10 dias úteis contados da notificação da data da realização da junta médica, esta é unicamente composta pelos dois médicos indicados pela ADSE.
 
 6 - Os hospitais, estabelecimentos de saúde ou quaisquer outras entidades devem prestar à junta médica a informação que lhes seja solicitada e fornecer-lhes os elementos de natureza clínica relativos aos trabalhadores sinistrados.
 
 7 - As decisões da junta médica são notificadas ao sinistrado e à respectiva entidade empregadora.
+
+8 - Compete ao sinistrado assegurar a comparência à junta médica do médico por si indicado, não constituindo a falta deste motivo para adiamento da junta médica, salvo em casos excecionais devidamente comprovados.
+
+> Alterado pelo/a Artigo 165.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 
 > Alterado pelo/a Artigo 154.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
