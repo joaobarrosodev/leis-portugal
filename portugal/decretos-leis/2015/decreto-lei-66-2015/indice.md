@@ -242,6 +242,8 @@
 
 [Artigo 92.º — Taxas](anexo-i/artigo-0092.md)
 
+[Artigo 92.º-A — Afetação a despesa](anexo-i/artigo-0092-a.md)
+
 [Artigo 93.º — Tratamento de dados pessoais](anexo-i/artigo-0093.md)
 
 [Anexo II — (a que se refere o artigo 9.º)](anexo-ii/anexo.md)
