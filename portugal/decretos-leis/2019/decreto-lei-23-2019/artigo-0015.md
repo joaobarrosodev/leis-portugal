@@ -28,4 +28,8 @@ j) Pagamento de rendas e de outros encargos, quando a eles haja lugar.
 
 4 - A posição contratual do Ministério da Saúde nos contratos de prestação de serviços de apoio logístico transfere-se para os municípios, nos termos do disposto no auto referido no artigo 20.º
 
-5 - O montante das verbas a que se refere o n.º 2 é atualizado, anualmente, com base na última taxa de inflação anual apurada e publicada pelo Instituto Nacional de Estatística, I. P. (INE, I. P.).
+5 - A transferência para os municípios das competências de gestão e execução de serviços de apoio logístico das unidades funcionais dos ACES que integram o SNS, previstas na alínea e) do n.º 1, incluem a transferência da propriedade das respetivas viaturas.
+
+6 - O montante das verbas a que se refere o n.º 2 é atualizado, anualmente, com base na última taxa de inflação anual apurada e publicada pelo Instituto Nacional de Estatística, I. P. (INE, I. P.).
+
+> Alterado pelo/a Artigo 191.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

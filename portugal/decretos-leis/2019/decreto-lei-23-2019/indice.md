@@ -22,7 +22,7 @@
 
 [Artigo 10.º — Comissão de acompanhamento e monitorização](artigo-0010.md)
 
-[Artigo 11.º — Titularidade de instalações e equipamentos afetos aos cuidados de saúde](artigo-0011.md)
+[Artigo 11.º — Titularidade de viaturas, instalações e equipamentos afetos aos cuidados de saúde](artigo-0011.md)
 
 [Artigo 12.º — Construção, manutenção, conservação e equipamento de estabelecimentos de saúde](artigo-0012.md)
 
@@ -57,6 +57,8 @@
 [Artigo 27.º — Disposições transitórias](artigo-0027.md)
 
 [Artigo 28.º — Produção de efeitos](artigo-0028.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 3 do artigo 11.º)](anexo-i/anexo.md)
 
