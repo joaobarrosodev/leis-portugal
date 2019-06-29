@@ -1,10 +1,6 @@
 ###### Artigo 76.º — Meios de prova específicos do subsídio social de desemprego e do subsídio de desemprego parcial
 
-1 - Para atribuição do subsídio social de desemprego constituem prova das respectivas condições:
-
-a) Declaração da composição do agregado familiar;
-
-b) Documentos fiscais, cópias dos recibos das retribuições auferidas ou outros meios comprovativos dos rendimentos do agregado familiar.
+1 - Revogado;
 
 2 - Para atribuição do subsídio de desemprego parcial constituem prova das respectivas condições:
 
@@ -25,6 +21,8 @@ b) Prova dos rendimentos da actividade profissional exercida.
 8 - Os rendimentos do agregado familiar são, periodicamente, objeto de reavaliação oficiosa, tendo em conta a informação disponível no sistema de segurança social, bem como através de interconexão de dados entre as bases de dados da segurança social e da administração fiscal, nos termos previstos no Decreto-Lei n.º 92/2004, de 20 de abril.
 
 9 - O disposto nos números anteriores não prejudica a obrigação de apresentação de quaisquer outros meios de prova quando solicitados pelos serviços ou instituições de segurança social.
+
+> Alterado pelo/a Artigo 207.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 13/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2013-256986), em vigor a partir de 2013-02-01
 

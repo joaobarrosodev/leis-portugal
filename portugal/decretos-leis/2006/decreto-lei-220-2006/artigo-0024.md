@@ -6,7 +6,11 @@
 
 3 - (Revogado).
 
-4 - Nas situações em que o beneficiário esteja a receber subsídio de desemprego parcial e o contrato de trabalho a tempo parcial cesse após o termo do período de concessão daquele subsídio sem que tenha sido adquirido novo direito a prestações de desemprego, mantém-se o acesso ao subsídio social de desemprego subsequente desde que se encontre preenchida a condição de recursos.
+4 - Para efeitos do n.º 2, sem prejuízo do disposto no Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual, são considerados os rendimentos mensais mais recentes.
+
+5 - Nas situações em que o beneficiário esteja a receber subsídio de desemprego parcial e o contrato de trabalho a tempo parcial cesse após o termo do período de concessão daquele subsídio sem que tenha sido adquirido novo direito a prestações de desemprego, mantém-se o acesso ao subsídio social de desemprego subsequente desde que se encontre preenchida a condição de recursos.
+
+> Alterado pelo/a Artigo 170.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01
 
