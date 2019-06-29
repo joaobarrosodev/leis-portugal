@@ -34,6 +34,10 @@ c) Comunica a declaração de insolvência ao Banco de Portugal para que este pr
 
 11 - Sem prejuízo do disposto no n.º 9, a publicação regulada no n.º1 do artigo 28.º do Regulamento (UE) n.º 2015/848 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, é determinada oficiosamente pelos competentes serviços de registo se o devedor for titular de estabelecimento situado em Portugal.
 
+12 - O registo previsto no n.º 2 deve ainda conter os factos referidos no n.º 2 do artigo 24.º do Regulamento (UE) 2015/848, do Parlamento Europeu e do Conselho, de 20 de maio de 2015.
+
+> Alterado pelo/a Artigo 169.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 79/2017 - Diário da República n.º 125/2017, Série I de 2017-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/79-2017-107596684), em vigor a partir de 2017-07-01
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 185/2009 - Diário da República n.º 155/2009, Série I de 2009-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/185-2009-493506), em vigor a partir de 2009-08-17

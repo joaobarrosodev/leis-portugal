@@ -10,4 +10,6 @@ b) As indemnizações devidas por factos ilícitos dolosos praticados pelo deved
 
 c) Os créditos por multas, coimas e outras sanções pecuniárias por crimes ou contra-ordenações;
 
-d) Os créditos tributários.
+d) Os créditos tributários e da segurança social.
+
+> Alterado pelo/a Artigo 169.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
