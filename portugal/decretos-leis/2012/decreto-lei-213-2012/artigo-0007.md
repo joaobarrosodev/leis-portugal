@@ -2,6 +2,8 @@
 
 O ISS, I. P., pode autorizar o pagamento diferido do montante de contribuições a regularizar em situações não resultantes de incumprimento, nos seguintes casos:
 
-a) Motivos de complexidade técnica imputáveis aos serviços que determinem que a comunicação relativa à fixação definitiva da base de incidência contributiva dos trabalhadores independentes seja efetuada em momento posterior ao previsto no n.º 5 do artigo 163.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social;
+a) Motivos de complexidade técnica imputáveis aos serviços que determinem que a comunicação relativa à produção de efeitos do enquadramento no início ou reinício de atividade, ou aos elementos da obrigação contributiva dos trabalhadores independentes seja efetuada em momento posterior ao previsto no Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social;
 
 b) Situações de catástrofe, de calamidade pública ou de fenómenos de gravidade económica ou social, nomeadamente de aleatoriedades climáticas, em que seja previsto o cumprimento diferido da obrigação contributiva.
+
+> Alterado pelo/a Artigo 176.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

@@ -1,11 +1,13 @@
 ###### Artigo 3.º — Condições de acesso
 
-1 - A autorização para celebração dos acordos previstos nos artigos anteriores encontra-se sujeita à verificação das seguintes condições:
+1 - A autorização para a celebração dos acordos previstos no artigo anterior depende de a dívida objeto de acordo não estar participada para cobrança coerciva.
 
-a) A dívida objeto de acordo não estar participada para cobrança coerciva;
+2 - A autorização para a celebração dos acordos previstos no n.º 1 do artigo anterior encontra-se ainda sujeita à condição de o contribuinte não ter dívida de contribuições ou quotizações em cobrança coerciva, judicial ou extrajudicial de conciliação.
 
-b) O contribuinte não ter, à data do requerimento, dívida de contribuições ou quotizações em cobrança coerciva, judicial ou extrajudicial de conciliação.
+3 - Os acordos de regularização voluntária previstos no n.º 1 do artigo anterior só podem ser autorizados pelo ISS, I. P., a cada entidade contribuinte, uma vez em cada período de três anos, contados a partir da data em que se tenha verificado o seu termo ou resolução.
 
-2 - Os acordos de regularização voluntária só podem ser autorizados pelo ISS, I. P., a cada entidade contribuinte, uma vez em cada período de 12 meses, contado a partir da data em que se tenha verificado o seu termo ou resolução.
+4 - A autorização para a celebração dos acordos previstos no n.º 2 do artigo anterior depende ainda de o contribuinte ter a situação contributiva regularizada.
+
+> Alterado pelo/a Artigo 176.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 35-C/2016 - Diário da República n.º 124/2016, 1º Suplemento, Série I de 2016-06-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-c-2016-74843539), em vigor a partir de 2016-07-01
