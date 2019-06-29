@@ -2,7 +2,7 @@
 
 1 - A aposentação depende necessariamente de requerimento do interessado nos casos previstos no n.º 1 do artigo 37.º e no artigo 40.º
 
-2 - A aposentação pode ser requerida pelo subscritor nas hipóteses previstas na alínea a) do n.º 2 do artigo 37.º
+2 - A aposentação pode ser requerida pelo subscritor nas hipóteses previstas na alínea a) do n.º 3 do artigo 37.º
 
 3 - No caso do n.º 1 do presente artigo, o requerimento de aposentação não terá seguimento sem o prévio pagamento das quotas correspondentes ao tempo mínimo de 5 anos de serviço, quando este for indispensável para a aposentação.
 
@@ -15,6 +15,8 @@
 7 - Sem prejuízo do disposto no número anterior, se, até à data do despacho, ocorrer uma alteração ao regime legal que seja mais favorável ao subscritor, pode este solicitar à CGA que seja este o regime a considerar na sua aposentação.
 
 8 - Se o despacho do pedido de aposentação não for proferido até à data indicada pelo subscritor como sendo aquela em que pretende aposentar-se, pode este solicitar à CGA que a situação a considerar na sua aposentação seja a existente à data desse despacho.
+
+> Alterado pelo/a Artigo 162.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 238/2009 - Diário da República n.º 180/2009, Série I de 2009-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/238-2009-490254), em vigor a partir de 2009-09-21
 
