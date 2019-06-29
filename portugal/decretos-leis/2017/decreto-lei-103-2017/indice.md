@@ -46,7 +46,7 @@
 
 [Artigo 18.º — Comissões de avaliação](artigo-0018.md)
 
-[Artigo 19.º — Remuneração dos membros das comissões de apreciação e de avaliação](artigo-0019.md)
+[Artigo 19.º — Comissões de apreciação e de avaliação dos apoios financeiros do Estado às artes](artigo-0019.md)
 
 [Artigo 20.º — Relatório de avaliação global](artigo-0020.md)
 
@@ -75,3 +75,5 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)
