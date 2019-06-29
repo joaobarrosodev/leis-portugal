@@ -1,6 +1,6 @@
 ###### Artigo 7.º — Simplificação de procedimentos
 
-1 - Os processos relativos à concessão empréstimos e subvenções, realização de outras operações de crédito ativas, assunção de passivos ou responsabilidades e concessão de garantias a favor de outras entidades, a realizar pelos Fundos criados pelos Decretos-Leis n.os 225/2015, de 9 de outubro, 226/2015, de 9 de outubro, e 86-C/2016, de 29 de dezembro, e que careçam de apreciação pelo membro do Governo responsável pela área das finanças são analisados no prazo máximo de 10 dias após a apresentação do pedido.
+1 - Os processos relativos à concessão empréstimos e subvenções, realização de outras operações de crédito ativas, assunção de passivos ou responsabilidades e concessão de garantias a favor de outras entidades, a realizar pelos Fundos criados pelos Decretos-Leis n.os 225/2015, de 9 de outubro, 226/2015, de 9 de outubro, 86-C/2016, de 29 de dezembro, e 68/2018, de 17 de agosto, e que careçam de apreciação pelo membro do Governo responsável pela área das finanças são analisados no prazo máximo de 10 dias após a apresentação do pedido.
 
 2 - Sem prejuízo da previsão no decreto-lei de execução orçamental de um regime simplificado de prestação de informação relativamente aos Fundos a que se refere o número anterior, os mesmos regem-se por um regime especial de controlo da execução orçamental, nos seguintes termos:
 
@@ -35,3 +35,5 @@ b) Os compromissos plurianuais tenham sido inscritos na base de dados central, d
 c) Os saldos de gerência sejam aplicados em ativos financeiros como contrapartida nacional de fundos europeus de acordo com as fontes de financiamento dos saldos de gerência e a finalidade a que se refere a alínea a).
 
 4 - O disposto no número anterior não dispensa, nos casos aplicáveis, o cumprimento do dever de solicitar à DGO informação prévia sobre o cabimento dos empréstimos e outras operações ativas a conceder e o dever de prestar à DGO informação destinada a garantir o controlo do limite para a concessão de empréstimos e outras operações ativas previsto na Lei do Orçamento do Estado.
+
+> Alterado pelo/a Artigo 185.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
