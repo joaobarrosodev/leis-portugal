@@ -94,6 +94,8 @@
 
 [Artigo 34.º — Despesas de anos anteriores](artigo-0034.md)
 
+[Artigo 34.º-A — Correção de diferenças sem materialidade](artigo-0034-a.md)
+
 #### Secção V — Restituições
 
 [Artigo 35.º — Restituições ou reembolsos](artigo-0035.md)
