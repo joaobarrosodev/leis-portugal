@@ -23,3 +23,5 @@ e) O Sistema de Certificação de Atributos Profissionais, nos termos do n.º 5 
 6 - A autenticação dos contabilistas certificados efetua-se exclusivamente no sítio na Internet da área das finanças, no qual lhes é disponibilizado o acesso ao RCBE, nos termos a definir em protocolo a celebrar entre a AT e o IRN, I. P.
 
 7 - Os funcionários dos serviços da justiça autenticam-se através da Active Directory da justiça.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 200/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/portaria/200-2019-122747585), em vigor a partir de 2019-06-29
