@@ -5,3 +5,7 @@
 2 - Até à entrada em vigor da portaria referida no artigo 51.º, para o financiamento das competências de conservação e manutenção de escolas dos 2.º e 3.º ciclos do ensino básico e do ensino secundário, previstas no n.º 5 do artigo 32.º, bem como das residências escolares, previstas no n.º 2 do artigo 37.º, é transferida anualmente para cada município, a verba de vinte mil euros por cada estabelecimento ou residência.
 
 3 - Até à entrada em vigor da portaria referida no artigo 51.º as competências de equipamento de escolas dos 2.º e 3.º ciclos do ensino básico e do ensino secundário previstas nos n.os 1 e 2 do artigo 32.º, bem como das residências escolares previstas no n.º 2 do artigo 37.º são exercidas pelo departamento governamental com competências na área da educação.
+
+4 - Até à entrada em vigor da portaria referida no n.º 1 do artigo 68.º, as condições de acesso ao transporte escolar previstas na alínea a) do n.º 1 do artigo 20.º, são circunscritas aos alunos do ensino básico, mantendo-se em vigor as regras fixadas pela Portaria n.º 138/2009, de 3 de fevereiro, na sua redação atual, para os alunos do ensino secundário.
+
+> Alterado pelo/a Artigo 189.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

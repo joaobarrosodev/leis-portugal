@@ -200,6 +200,8 @@
 
 [Artigo 76.º — Produção de efeitos](artigo-0076.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 5 do artigo 32.º)](anexo-i/anexo.md)
 
 [Anexo II — Rede pública de residências escolares do ensino básico e secundário](anexo-ii/anexo.md)

@@ -56,4 +56,6 @@ p) Um representante do conselho municipal da juventude.
 
 5 - De acordo com a especificidade das matérias a discutir no conselho municipal de educação, pode este deliberar que sejam convidadas a estar presentes nas suas reuniões personalidades de reconhecido mérito na área de saber em análise.
 
-6 - O presidente da câmara municipal preside a ambas as comissões do conselho municipal de educação, sendo substituído, nas suas ausências e impedimentos, pelo vereador responsável pela educação.
+6 - Nas ausências e impedimentos do presidente da câmara municipal, o vereador responsável pela educação preside ao conselho municipal de educação.
+
+> Alterado pelo/a Artigo 189.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

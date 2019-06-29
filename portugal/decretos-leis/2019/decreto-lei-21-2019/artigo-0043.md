@@ -6,7 +6,7 @@
 
 3 - A transição referida no n.º 1 implica a sucessão na posição jurídica entre os empregadores públicos, de origem e de destino, envolvidos, mantendo-se inalterados, quanto às restantes matérias, os contratos de trabalho em funções públicas, designadamente quanto à situação jurídico-funcional que os trabalhadores detêm à data da transição.
 
-4 - Os trabalhadores que transitam para os mapas de pessoal das câmaras municipais nos termos do n.º 1 continuam a exercer funções no estabelecimento de educação ou ensino em que o fazem à data da entrada em vigor do presente decreto-lei, salvo quando manifestem o seu acordo em exercer funções em estabelecimento diferente, ou quando o estabelecimento em causa encerre, caso em que são recolocados em estabelecimento do mesmo agrupamento de escolas.
+4 - Os trabalhadores que transitam para os mapas de pessoal das câmaras municipais nos termos do n.º 1 continuam a exercer funções nos agrupamentos de escolas ou escolas não agrupadas em que o fazem à data da entrada em vigor do presente decreto-lei, salvo quando manifestem o seu acordo em exercer funções em agrupamento ou escola não agrupada diferente, ou quando aquele encerre.
 
 5 - A reafetação por opção, prevista no número anterior, carece de concordância expressa do diretor do agrupamento de escolas ou escola não agrupada em que o pessoal presta serviço.
 
@@ -21,3 +21,5 @@
 10 - Os processos individuais dos trabalhadores são entregues pelo serviço de origem nos serviços da câmara municipal de destino no prazo de 90 dias após a publicação referida no n.º 7.
 
 11 - Os trabalhadores a que se refere o presente artigo continuam a beneficiar do regime da Direção-Geral de Proteção Social aos Trabalhadores em Funções Pública (ADSE) e de reembolso das despesas com o Serviço Nacional de Saúde (SNS) vigente nos respetivos lugares de origem.
+
+> Alterado pelo/a Artigo 189.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

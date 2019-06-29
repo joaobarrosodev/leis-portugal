@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Exercício das competências
 
-1 - Salvo indicação em contrário, todas as competências previstas no presente decreto-lei são exercidas pela câmara municipal.
+1 - Salvo indicação em contrário, todas as competências previstas no presente decreto-lei são exercidas pela câmara municipal, com faculdade de delegação no diretor do agrupamento de escolas ou escola não agrupada.
 
 2 - No exercício das competências previstas no presente decreto-lei, os órgãos dos municípios e das entidades intermunicipais, devem respeitar:
 
@@ -17,3 +17,5 @@ e) A salvaguarda da autonomia pedagógica no exercício da atividade docente;
 f) A gestão pública da rede de estabelecimentos públicos de ensino, existentes ou a criar, através dos órgãos próprios dos agrupamentos de escolas e escolas não agrupadas.
 
 3 - A contratualização ou cedência, a qualquer título, da criação e gestão de oferta pública da educação pré-escolar e dos ensinos básico e secundário a entidades de natureza privada, cooperativa, solidária ou afim, cabe exclusivamente aos departamentos governamentais com competência na matéria.
+
+> Alterado pelo/a Artigo 189.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
