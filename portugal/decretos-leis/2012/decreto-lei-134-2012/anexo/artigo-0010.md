@@ -4,13 +4,13 @@
 
 a) O presidente da CNC;
 
-b) Catorze representantes dos preparadores da informação financeira;
+b) 15 representantes dos preparadores da informação financeira;
 
 c) Dois representantes dos revisores oficiais de contas;
 
 d) Dois representantes das escolas superiores que lecionam contabilidade;
 
-e) Doze representantes dos utilizadores da informação financeira;
+e) 13 representantes dos utilizadores da informação financeira;
 
 f) Cinco personalidades de reconhecido mérito em matérias contabilísticas.
 
@@ -45,6 +45,8 @@ ii) Instituto de Gestão Financeira da Segurança Social;
 iii) Região Autónoma da Madeira;
 
 iv) Região Autónoma dos Açores;
+
+v) Um representante da Unidade de Implementação da nova Lei de Enquadramento Orçamental, designado pelo membro do Governo responsável pela área das finanças.
 
 d) Por parte das entidades do setor não lucrativo, um membro designado nos termos do n.º 6, de entre:
 
@@ -84,6 +86,8 @@ viii) Um membro da Direção-Geral das Autarquias Locais;
 
 ix) Um membro do Instituto Nacional de Estatística;
 
+x) Um representante da Unidade de Implementação da nova Lei de Enquadramento Orçamental, designado pelo membro do Governo responsável pela área das finanças.
+
 b) Como representantes dos prestamistas, um membro de cada uma das seguintes instituições:
 
 i) Associação Portuguesa de Bancos;
@@ -97,3 +101,5 @@ ii) Associação Portuguesa de Seguradores.
 8 - Para efeitos da designação referida no n.º 4, cada escola não pode apresentar, em cada mandato, a candidatura de mais de um representante.
 
 9 - Cada membro do conselho geral não pode representar mais de uma entidade.
+
+> Alterado pelo/a Artigo 175.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

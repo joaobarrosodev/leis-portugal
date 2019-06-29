@@ -20,6 +20,8 @@ vii) Um dos representantes das escolas superiores que lecionam contabilidade;
 
 viii) Uma das personalidades de reconhecido mérito em matérias contabilísticas;
 
+ix) Um dos representantes da Unidade de Implementação da nova Lei de Enquadramento Orçamental;
+
 b) O Comité de Normalização Contabilística Público (CNCP) é composto por:
 
 i) Um dos representantes da Inspeção-Geral de Finanças;
@@ -45,3 +47,5 @@ viii) Uma das personalidades de reconhecido mérito em matérias contabilística
 4 - A comissão executiva funciona em plenário sempre que convocada pelo presidente da CNC ou quando os coordenadores dos comités o solicitem.
 
 5 - Para efeitos de coordenação dos trabalhos dos comités, o presidente da CNC reúne, pelo menos mensalmente, com os respetivos coordenadores.
+
+> Alterado pelo/a Artigo 175.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
