@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1991-07-06 | Decreto Regulamentar n.º 36/91 |
 | 2008-01-08 | Decreto-Lei n.º 377/2007 |
 | 2018-05-16 | Decreto-Lei n.º 33/2018 |
+| 2019-06-29 | Decreto-Lei n.º 84/2019 |
