@@ -10,8 +10,12 @@ c) Quanto às associações humanitárias de bombeiros e aos municípios, pelo d
 
 d) Quanto à Santa Casa da Misericórdia de Lisboa e às instituições particulares de solidariedade social, pelo dirigente máximo da administração central direta do Estado que exerça os poderes de inspeção, auditoria e fiscalização ou outra entidade que exerça a tutela nos termos legais.
 
-2 - A Autoridade Tributária e Aduaneira pode proceder à correção do benefício apurado, por iniciativa própria ou com base em correção do pedido de restituição por iniciativa do beneficiário, determinando o montante a restituir ou a pagar, sendo o valor a pagar deduzido das restituições subsequentes no prazo de 90 dias e emitida liquidação adicional do remanescente.
+2 - No que respeita às instituições particulares de solidariedade social, a confirmação da elegibilidade dos pedidos de restituição a que se refere a alínea d) do número anterior, é efetuada pelo Instituto da Segurança Social, I. P., mediante validação da natureza jurídica das mencionadas instituições.
 
-3 - A restituição fica suspensa enquanto a entidade requerente não tiver a sua situação tributária regularizada.
+3 - A Autoridade Tributária e Aduaneira pode proceder à correção do benefício apurado, por iniciativa própria ou com base em correção do pedido de restituição por iniciativa do beneficiário, determinando o montante a restituir ou a pagar, sendo o valor a pagar deduzido das restituições subsequentes no prazo de 90 dias e emitida liquidação adicional do remanescente.
 
-4 - As restituições autorizadas e não suspensas são pagas exclusivamente por transferência bancária para o IBAN (número internacional de conta bancária) que conste da base de dados da Autoridade Tributária e Aduaneira.
+4 - A restituição fica suspensa enquanto a entidade requerente não tiver a sua situação tributária regularizada.
+
+5 - As restituições autorizadas e não suspensas são pagas exclusivamente por transferência bancária para o IBAN (número internacional de conta bancária) que conste da base de dados da Autoridade Tributária e Aduaneira.
+
+> Alterado pelo/a Artigo 181.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
