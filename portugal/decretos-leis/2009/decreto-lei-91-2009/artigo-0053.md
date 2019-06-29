@@ -4,6 +4,10 @@
 
 2 - (Revogado.)
 
-3 - O valor das prestações de desemprego, a suspender nas situações de reconhecimento de direito aos subsídios sociais, não releva para efeitos de apuramento da condição de recursos.
+3 - Para efeitos do n.º 1, sem prejuízo do disposto no Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual, são considerados os rendimentos mensais mais recentes.
+
+4 - O valor das prestações de desemprego, a suspender nas situações de reconhecimento de direito aos subsídios sociais, não releva para efeitos de apuramento da condição de recursos.
+
+> Alterado pelo/a Artigo 172.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 70/2010 - Diário da República n.º 115/2010, Série I de 2010-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2010-335683), em vigor a partir de 2010-08-01
