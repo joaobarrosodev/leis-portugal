@@ -88,11 +88,15 @@
 
 ### Capítulo VIII — Unidade Técnica de Acompanhamento de Projetos
 
+#### Secção I — Natureza, missão e atribuições
+
 [Artigo 34.º — Natureza](artigo-0034.md)
 
 [Artigo 35.º — Missão e atribuições](artigo-0035.md)
 
 [Artigo 36.º — Apoio técnico e gestão de contratos](artigo-0036.md)
+
+#### Secção II — Coordenador da Unidade Técnica
 
 [Artigo 37.º — Designação](artigo-0037.md)
 
@@ -100,7 +104,11 @@
 
 [Artigo 39.º — Competências do Coordenador](artigo-0039.md)
 
+#### Secção III — Consultores da Unidade Técnica
+
 [Artigo 40.º — Consultores](artigo-0040.md)
+
+#### Secção IV — Funcionamento da Unidade Técnica
 
 [Artigo 41.º — Planos e relatórios de atividades](artigo-0041.md)
 
@@ -121,3 +129,5 @@
 [Artigo 48.º — Aplicação no tempo](artigo-0048.md)
 
 [Artigo 49.º — Entrada em vigor](artigo-0049.md)
+
+[Assinatura](assinatura.md)

@@ -14,7 +14,7 @@ d) As empresas públicas;
 
 e) Outras entidades constituídas pelas entidades a que se referem as alíneas anteriores com vista à satisfação de necessidades de interesse geral.
 
-3 - O presente diploma é igualmente aplicável a todas as parcerias em que o equivalente ao parceiro não público seja uma empresa pública, uma cooperativa ou uma instituição privada sem fins lucrativos.
+3 - O presente diploma é igualmente aplicável a todas as parcerias em que o equivalente ao parceiro não público seja uma cooperativa ou uma instituição privada sem fins lucrativos.
 
 4 - Constituem, entre outros, instrumentos de regulação jurídica das relações de colaboração entre entes públicos e entes privados:
 
@@ -42,4 +42,6 @@ c) As concessões atribuídas pelo Estado, através de diploma legal, a entidade
 
 7 - Sem prejuízo do disposto nos n.os 2 a 4 do presente artigo e do regime previsto no Código dos Contratos Públicos, o lançamento e a contratação de parceria abrangida pelo disposto no n.º 5 deve observar o regime previsto nos artigos 4.º, 5.º, 6.º e 7.º do presente diploma.
 
-> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à segunda alteração ao Decreto-Lei n.º 111/2012, de 23 de maio, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, são repristinadas os n.ºs 1,3,4,7 e as alíneas), d) e e) do n.º5 do presente artigo.
+8 - Aos contratos de aquisição, sustentação, apoio logístico, manutenção e suporte aos sistemas de armas ou outros equipamentos militares celebrados ao abrigo do regime previsto no Decreto-Lei n.º 104/2011, de 6 de outubro, não se aplica o regime previsto no presente diploma.
+
+> Alterado pelo/a Artigo 174.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
