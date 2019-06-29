@@ -225,3 +225,5 @@
 [Artigo 86.º — Aplicação no tempo](artigo-0086.md)
 
 [Artigo 87.º — Entrada em vigor](artigo-0087.md)
+
+[Assinatura](assinatura.md)

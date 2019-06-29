@@ -4,4 +4,6 @@
 
 2 - Quando concluídas as soluções habitacionais objeto de um acordo de financiamento, o IHRU, I. P., elabora um relatório final de avaliação sobre o mesmo cujo resultado deve ser considerado no âmbito da decisão sobre novas candidaturas ao 1.º Direito por parte do mesmo promotor.
 
-3 - No caso de solução habitacional promovida por uma das entidades referidas no artigo 26.º com dispensa de acordo de financiamento ao abrigo da faculdade prevista no n.º 3 do artigo anterior, o promotor não tem de apresentar relatórios, mas deve prestar ao IHRU, I. P., todos os esclarecimentos que este lhe solicite para efeito de elaboração do relatório do referido no número anterior.
+3 - No caso de solução habitacional promovida por uma das entidades referidas no artigo 26.º com dispensa de acordo de financiamento ao abrigo da faculdade prevista no n.º 3 do artigo 65.º, o promotor não tem de apresentar relatórios, mas deve prestar ao IHRU, I. P., todos os esclarecimentos que este lhe solicite para efeito de elaboração do relatório do referido no número anterior.
+
+> Retificado pelo/a [Declaração de Retificação n.º 25/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2018-115879181), produz efeitos a partir de 2018-06-05

@@ -14,4 +14,6 @@ c) Agrupados sob a forma de associação de moradores ou de cooperativa de habit
 
 a) A aquisição de terrenos, se incluídas, e a construção ou aquisição de prédios habitacionais se destinem a assegurar uma habitação adequada noutro local às pessoas e agregados identificados em levantamento efetuado pelo município competente e esteja assegurada a demolição de todas as construções não licenciadas aquando da respetiva desocupação; ou
 
-b) A intervenção de reabilitação se insira em processo de legalização das construções que faculte aos respetivos moradores o acesso a uma habitação adequada, podendo aplicar-se, em caso de expropriação pelo município, o financiamento a que se refere o artigo 36.º
+b) A intervenção de reabilitação se insira em processo de legalização das construções que faculte aos respetivos moradores o acesso a uma habitação adequada, podendo aplicar-se ao caso de expropriação pelo município o financiamento a que se refere o artigo 36.º
+
+> Retificado pelo/a [Declaração de Retificação n.º 25/2018 - Diário da República n.º 148/2018, Série I de 2018-08-02](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-2018-115879181), produz efeitos a partir de 2018-06-05
