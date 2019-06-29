@@ -6,14 +6,18 @@
 
 3 - Nas situações de início, interrupção, suspensão ou cessação de contrato de trabalho a tempo completo é declarado o número efectivo de dias de trabalho prestado a que correspondeu remuneração.
 
-4 - Nas situações de trabalho a tempo parcial, de contrato de muito curta duração e de contrato intermitente com prestação horária de trabalho, é declarado um dia de trabalho por cada conjunto de seis horas.
+4 - Nas situações de prestação de trabalho que não corresponda a tempo completo, nos termos do n.º 2, designadamente de trabalho a tempo parcial, de contrato de muito curta duração e de contrato intermitente com prestação horária de trabalho, é declarado um dia de trabalho por cada conjunto de seis horas.
 
 5 - Nos casos em que o número de horas de trabalho, excedente de múltiplos de seis, for igual a três ou inferior, é declarado meio dia de trabalho e, nos restantes casos, mais um dia, com o limite máximo de 30 dias em cada mês.
 
-6 - Sem prejuízo do disposto nos números anteriores, nas situações em que o período normal de trabalho a tempo completo do setor de atividade seja de 35 horas semanais ou inferior, a prestação de trabalho a tempo parcial, de contrato de muito curta duração e de contrato intermitente com prestação horária de trabalho é declarada nos seguintes termos:
+6 - Sem prejuízo do disposto nos números anteriores, nas situações em que o período normal de trabalho a tempo completo do setor de atividade seja de 35 horas semanais ou inferior, os tempos de trabalho são declarados nos seguintes termos:
 
-a) Um dia de trabalho por cada conjunto de cinco horas;
+a) 30 dias de trabalho, nos casos em que a atividade corresponda a um mínimo de cinco horas de trabalho diário e se reporte a todos os dias do mês;
 
-b) Meio dia de trabalho nos casos em que o número de horas de trabalho, excedente de múltiplos de cinco, for igual a dois e meio ou inferior e, nos restantes casos, mais um dia, com o limite máximo de 30 dias em cada mês.
+b) Um dia de trabalho por cada conjunto de cinco horas, nos casos em que a atividade não seja prestada a tempo completo, designadamente de trabalho a tempo parcial, de contrato de muito curta duração e de contrato intermitente com prestação horária de trabalho;
+
+c) Meio dia de trabalho, nos casos previstos na alínea anterior em que o número de horas de trabalho, excedente de múltiplos de cinco, for igual a dois e meio ou inferior e, nos restantes casos, mais um dia, com o limite máximo de 30 dias em cada mês.
+
+> Alterado pelo/a Artigo 193.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2018 - Diário da República n.º 125/2018, Série I de 2018-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2018-115620692), em vigor a partir de 2018-07-03, produz efeitos a partir de 2019-01-01
