@@ -14,8 +14,10 @@ e) Aprovar, sob proposta da entidade gestora, os regulamentos que se revelem nec
 
 f) Designar, sob proposta da entidade gestora, o revisor oficial de contas, aprovando os termos e condições da respetiva contratação;
 
-g) Aprovar, sob proposta do comité de investimento, os investimentos previstos no artigo 3.º que envolvam um valor superior a (euro) 500 000, de participação do FIS ou que perfaçam esse valor por sociedade sob a forma comercial beneficiária.
+g) Aprovar, sob proposta do comité de investimento, os investimentos previstos no artigo 3.º que envolvam um valor superior a (euro) 2 500 000,00 de participação do FIS ou que perfaçam esse valor por sociedade sob a forma comercial beneficiária.
 
-2 - As deliberações constantes das alíneas a), b), c) e d) do número anterior dependem de autorização prévia dos membros do Governo responsáveis pelas áreas da presidência e modernização administrativa, das finanças, do trabalho, solidariedade e segurança social e do desenvolvimento e coesão.
+2 - As deliberações constantes das alíneas a), b), c) e d) do número anterior dependem de autorização prévia dos membros do Governo responsáveis pelas áreas das finanças, do trabalho, solidariedade e segurança social e do planeamento.
 
 3 - O representante do programa operacional financiador e o representante da EMPIS não têm direito de voto nas deliberações referidas na alínea g) do n.º 1.
+
+> Alterado pelo/a Artigo 183.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

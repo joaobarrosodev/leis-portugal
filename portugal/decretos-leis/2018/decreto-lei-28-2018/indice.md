@@ -53,3 +53,5 @@
 [Artigo 25.º — Extinção](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor](artigo-0026.md)
+
+[Assinatura](assinatura.md)

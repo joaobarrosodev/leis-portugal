@@ -42,7 +42,7 @@ s) Remeter à Inspeção-Geral de Finanças (IGF), até 31 de maio de cada ano, 
 
 t) Submeter ao conselho geral, até 30 de junho de cada ano, os relatórios e contas da atividade do FIS relativos ao exercício anterior, acompanhados do parecer da IGF e do relatório do revisor oficial de contas;
 
-u) Apresentar aos membros do Governo responsáveis pelas áreas da presidência e da modernização administrativa, das finanças, do trabalho, solidariedade e segurança social e do desenvolvimento e da coesão os relatórios e contas aprovados em conselho geral, no prazo máximo de 30 dias a contar da data da sua aprovação;
+u) Apresentar aos membros do Governo responsáveis pelas áreas das finanças, do trabalho, solidariedade e segurança social e do planeamento os relatórios e contas aprovados em conselho geral, no prazo máximo de 30 dias a contar da data da sua aprovação;
 
 v) Convocar as reuniões do comité de investimento e elaborar as respetivas atas, bem como prestar aos seus membros o apoio técnico que estes possam necessitar para o exercício das respetivas funções;
 
@@ -59,3 +59,5 @@ aa) Garantir que o sistema de informação mencionado na alínea anterior deve a
 2 - No âmbito do processo de acompanhamento referido na alínea z) do número anterior, deve ser organizado um dossier com todos os documentos suscetíveis de comprovar as informações e declarações prestadas, bem como todos os documentos comprovativos da realização das aplicações efetuadas, que deverá ser consultável a qualquer momento pelos organismos intervenientes no financiamento do FIS, e que deve ser mantido até três anos após a data de encerramento dos respetivos programas operacionais financiadores.
 
 3 - A entidade gestora pode subcontratar a prestação de serviços de natureza técnica para o cumprimento das suas competências, mediante autorização do conselho geral.
+
+> Alterado pelo/a Artigo 183.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
