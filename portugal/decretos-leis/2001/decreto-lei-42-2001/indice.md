@@ -8,9 +8,9 @@
 
 [Artigo 3.º — Competência para a instauração e instrução do processo](artigo-0003.md)
 
-[Artigo 4.º — Órgãos de execução](artigo-0004.md)
-
 [Artigo 3.º-A — Competência para a instauração e instrução do processo](artigo-0003-a.md)
+
+[Artigo 4.º — Órgãos de execução](artigo-0004.md)
 
 [Artigo 5.º — Competência dos tribunais administrativos e tributários](artigo-0005.md)
 
@@ -36,7 +36,9 @@
 
 [Artigo 13.º-B — Dispensa de garantia](artigo-0013-b.md)
 
-[Artigo 14.º — Caução](artigo-0014.md)
+[Artigo 14.º — Garantias](artigo-0014.md)
+
+[Artigo 14.º-A — Suspensão do processo de execução](artigo-0014-a.md)
 
 [Artigo 15.º — Sigilo](artigo-0015.md)
 
