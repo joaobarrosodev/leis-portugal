@@ -12,6 +12,10 @@
 
 6 - Sem prejuízo da competência para certificação de fotocópias atribuída por lei a outras entidades, para efeitos de registo comercial online de actos sobre sociedades comerciais ou civis sob forma comercial os respectivos gerentes, administradores e secretários podem, quando os promovam, certificar a conformidade dos documentos electrónicos por si entregues, através do sítio na Internet, com os documentos originais, em suporte de papel.
 
+7 - As comunicações recebidas através do sistema de interconexão dos registos da União Europeia dispensam a apresentação de prova documental adicional dos factos nelas contidos.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 24/2019 - Diário da República n.º 23/2019, Série I de 2019-02-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-2019-118950630), em vigor a partir de 2019-07-01
+
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 247-B/2008 - Diário da República n.º 251/2008, 1º Suplemento, Série I de 2008-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/247-b-2008-487360), em vigor a partir de 2008-12-31
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21

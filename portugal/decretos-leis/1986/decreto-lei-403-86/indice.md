@@ -42,6 +42,8 @@
 
 [Artigo 10.º — Outros factos sujeitos a registo](anexo/artigo-0010.md)
 
+[Artigo 10.º-A — Representações permanentes de sociedades com sede em país da União Europeia](anexo/artigo-0010-a.md)
+
 [Artigo 11.º — Presunções derivadas do registo](anexo/artigo-0011.md)
 
 [Artigo 12.º — Prioridade do registo](anexo/artigo-0012.md)
@@ -150,9 +152,9 @@
 
 ### Capítulo IV — Actos de registo
 
-[Artigo 53.º-A — Formas de registo](anexo/artigo-0053-a.md)
-
 [Artigo 54.º — Prazo e ordem dos registos](anexo/artigo-0054.md)
+
+[Artigo 53.º-A — Formas de registo](anexo/artigo-0053-a.md)
 
 [Artigo 55.º — Âmbito e data do registo](anexo/artigo-0055.md)
 
@@ -186,6 +188,8 @@
 
 [Artigo 67.º-A — Registo da fusão](anexo/artigo-0067-a.md)
 
+[Artigo 68.º-B — Sociedades comerciais com representações permanentes sediadas noutro Estado-Membro](anexo/artigo-0067-b.md)
+
 [Artigo 68.º — Alteração das inscrições](anexo/artigo-0068.md)
 
 [Artigo 69.º — Factos a averbar](anexo/artigo-0069.md)
@@ -197,6 +201,8 @@
 [Artigo 72.º — Modalidades das publicações](anexo/artigo-0072.md)
 
 [Artigo 72.º-A — Comunicações obrigatórias](anexo/artigo-0072-a.md)
+
+[Artigo 72.º-B — Disponibilização oficiosa de informação](anexo/artigo-0072-b.md)
 
 ### Capítulo V — Publicidade e prova do registo
 
