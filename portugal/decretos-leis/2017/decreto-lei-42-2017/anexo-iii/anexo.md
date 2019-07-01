@@ -305,3 +305,5 @@ O certificado oficial mencionado no n.º 9 do artigo 38.º só pode ser emitido 
 Se durante as inspeções oficiais de campo, se verificar que a cultura está isenta de Avena fatua e, se uma amostra de pelo menos 1 kg, retirada do lote, se apresentar isenta de Avena fatua quando sujeita a um exame oficial; ou
 
 Se quando sujeita a um exame oficial, uma amostra de pelo menos 3 kg retirada do lote, estiver isenta de Avena fatua.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01
