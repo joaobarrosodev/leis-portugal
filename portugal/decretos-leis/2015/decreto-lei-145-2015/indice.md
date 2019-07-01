@@ -49,3 +49,5 @@
 [Artigo 23.º — Norma transitória](artigo-0023.md)
 
 [Artigo 24.º — Norma revogatória](artigo-0024.md)
+
+[Assinatura](assinatura.md)
