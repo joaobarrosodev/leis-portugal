@@ -30,6 +30,12 @@ i) Outros elementos identificadores da entidade sujeita a registo cuja menção 
 
 6 - A informação referida no número anterior é eliminada após comunicação do Registo Central de Beneficiário Efetivo de que cessou a situação de incumprimento.
 
+7 - A matrícula das sociedades comerciais por quotas, anónimas, em comandita por ações, sucursais financeiras exteriores e das representações permanentes de sociedades comerciais de responsabilidade limitada com sede em Estado-Membro da União Europeia deve conter o número único de identificação (EUID), previsto no artigo 4.º do Decreto-Lei n.º 24/2019, de 1 de fevereiro, o qual permite a respetiva identificação inequívoca nas comunicações efetuadas através do sistema de interconexão dos registos da União Europeia.
+
+8 - O EUID é composto pelo código PTIRNMJ, seguido do NIPC das pessoas coletivas identificadas no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 80/2019 - Diário da República n.º 54/2019, Série I de 2019-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/80-2019-121131617), em vigor a partir de 2019-07-01
+
 > Alterado pelo/a Artigo 12.º do/a [Portaria n.º 233/2018 - Diário da República n.º 160/2018, Série I de 2018-08-21](https://diariodarepublica.pt/dr/detalhe/portaria/233-2018-116130016), em vigor a partir de 2018-10-01
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29

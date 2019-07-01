@@ -14,7 +14,7 @@ e) Na de contrato de agrupamento complementar de empresas e na de agrupamento eu
 
 f) Na de constituição de estabelecimento individual de responsabilidade limitada, o nome, a residência e a nacionalidade do titular, a sede, a data do início da actividade, o prazo de duração, quando determinado, o objecto e o capital;
 
-g) Na de criação de representação permanente, a identificação da pessoa colectiva representada, por referência à firma, nacionalidade, sede, objecto e capital, e ainda a firma, o local de representação, o capital afecto, quando exigível, e a data de encerramento do exercício social;
+g) Na criação de representação permanente, a identificação da pessoa coletiva representada, por referência à firma, nacionalidade, sede, objeto e capital, e número único de identificação (EUID) quando aplicável, e ainda a firma, o local de representação, o capital afeto quando exigível, e a data de encerramento do exercício social;
 
 h) Na de entrada de novos membros do agrupamento complementar de empresas, a data da deliberação;
 
@@ -63,6 +63,8 @@ af) Na de exoneração do passivo restante do comerciante individual, a data do 
 ag) Na de encerramento do processo de insolvência, a data da respectiva decisão judicial e a razão determinante do encerramento e, no caso de encerramento por homologação de plano de insolvência cuja execução fique sujeita a fiscalização, a menção deste último condicionalismo e, se for o caso, dos actos cuja prática depende do consentimento do administrador da insolvência e do limite quantitativo dentro do qual é lícita a concessão de prioridade a novos créditos.
 
 ah) Na de constituição de entidades resultantes de fusão, cisão ou cisão/fusão, a menção desta circunstância, bem como o número de identificação de pessoa colectiva das entidades fundidas ou cindidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 80/2019 - Diário da República n.º 54/2019, Série I de 2019-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/80-2019-121131617), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 1256/2009 - Diário da República n.º 199/2009, Série I de 2009-10-14](https://diariodarepublica.pt/dr/detalhe/portaria/1256-2009-491444), em vigor a partir de 2009-10-29
 
