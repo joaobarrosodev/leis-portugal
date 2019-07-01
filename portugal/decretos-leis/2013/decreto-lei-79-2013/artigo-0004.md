@@ -4,9 +4,11 @@
 
 2 - Para efeitos do disposto no número anterior, compete à APA, I. P.:
 
-a) Apreciar as propostas, de revisão e de alteração, apresentadas pela Comissão Europeia, da lista de substâncias sujeitas a restrição constante dos anexos ii, iii e iv da Diretiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011;
+a) Apreciar as propostas, de revisão e de alteração, apresentadas pela Comissão Europeia, da lista de substâncias sujeitas a restrição constante do anexo ii da Diretiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011;
 
-b) Assegurar a representação nacional nos comités e grupos de trabalho constituídos junto da Comissão Europeia, no âmbito da matéria objeto do presente decreto-lei.
+b) Apreciar as propostas, apresentadas pela Comissão Europeia, de adaptação ao progresso científico e técnico dos anexos iii e iv da Diretiva 2011/65/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011;
+
+c) Assegurar a representação nacional nos comités e grupos de trabalho constituídos junto da Comissão Europeia, no âmbito da matéria objeto do presente decreto-lei.
 
 3 - Para efeitos do disposto no n.º 1, compete à DGAE:
 
@@ -15,5 +17,7 @@ a) Cooperar com as autoridades de fiscalização de mercado, de modo a assegurar
 b) Assegurar o envio, às autoridades de fiscalização de mercado, da informação recolhida junto dos fabricantes, importadores e distribuidores, nos termos da alínea i) do n.º 1 do artigo 7.º, da alínea g) do n.º 1 do artigo 9.º e da alínea d) do n.º 1 do artigo 10.º
 
 4 - As competências referidas nos números anteriores são exercidas pela APA, I. P., e pela DGAE em articulação, entre si e com outras entidades competentes em razão da matéria, designadamente a Direção-Geral da Saúde (DGS), no domínio da promoção e proteção da saúde.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30/2016 - Diário da República n.º 120/2016, Série I de 2016-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2016-74788785), em vigor a partir de 2016-06-25

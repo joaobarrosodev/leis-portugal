@@ -40,7 +40,7 @@ r) «Instrumentos industriais de monitorização e controlo» os instrumentos de
 
 s) «Mandatário» uma pessoa singular ou coletiva estabelecida na União Europeia que tenha sido mandatada por escrito por um fabricante para agir em seu nome a fim de executar funções especificadas;
 
-t) «Máquinas móveis não rodoviárias destinadas exclusivamente a utilização profissional» máquinas que dispõem de uma fonte de alimentação a bordo cujo funcionamento necessita de mobilidade ou de movimento contínuo ou semicontínuo em funcionamento entre uma sucessão de locais de trabalho fixos e que se destinam a uma utilização exclusivamente profissional;
+t)  'Máquinas móveis não rodoviárias destinadas exclusivamente a utilização profissional' máquinas que dispõem de uma fonte de alimentação a bordo ou com tração e com uma fonte de alimentação externa cujo funcionamento necessita de mobilidade ou de movimento contínuo ou semicontínuo em funcionamento entre uma sucessão de locais de trabalho fixos e que se destinam a uma utilização exclusivamente profissional;
 
 u) «Marcação CE» a marcação através da qual o fabricante indica que um determinado equipamento elétrico ou eletrónico está em conformidade com os requisitos aplicáveis, previstos na legislação da União Europeia de harmonização que prevê a sua aposição;
 
@@ -57,5 +57,7 @@ z) «Recolha» qualquer medida destinada a obter o retorno de EEE que já tenha 
 aa) «Retirada» qualquer medida destinada a impedir a disponibilização no mercado de EEE no circuito comercial.
 
 2 - Para efeitos da definição constante da alínea j) do n.º 1 consideram-se dependentes os EEE que necessitam de correntes elétricas ou de campos eletromagnéticos para cumprir, pelo menos, uma função prevista.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30/2016 - Diário da República n.º 120/2016, Série I de 2016-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2016-74788785), em vigor a partir de 2016-06-25

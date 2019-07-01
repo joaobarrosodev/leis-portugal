@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo das contraordenações ambientais previstas no artigo anterior, constitui contraordenação, nos termos da lei geral aplicável, punível com coima de 1 250,00 EUR a 3 740,00 EUR ou de 2 500,00 EUR a 44 890,00 EUR, consoante o agente seja pessoa singular ou coletiva:
 
-a) A violação pelos operadores económicos dos deveres previstos nas alíneas b) a k) do n.º 1 do artigo 7.º, no n.º 3 do artigo 8.º, no n.º 1 do artigo 9.º e no n.º 1 do artigo 10.º;
+a) A violação pelos operadores económicos dos deveres previstos nas alíneas b) a k) do n.º 1 do artigo 7.º, no n.º 3 do artigo 8.º, nas alíneas b) a j) do n.º 1 do artigo 9.º e no n.º 1 do artigo 10.º;
 
 b) A violação dos deveres de tradução para língua portuguesa previstos no n.º 3 do artigo 7.º, no n.º 4 do artigo 8.º, no n.º 3 do artigo 9.º, no n.º 2 do artigo 10.º e no n.º 5 do artigo 13.º;
 
@@ -23,5 +23,7 @@ c) 10 % para a entidade autuante;
 d) 10 % para a DGAE.
 
 4 - Às infrações ao disposto nos artigos 14.º e 15.º aplicam-se as disposições do artigo 6.º do Decreto-Lei n.º 23/2011, de 11 de fevereiro.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 30/2016 - Diário da República n.º 120/2016, Série I de 2016-06-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2016-74788785), em vigor a partir de 2016-06-25
