@@ -80,9 +80,9 @@ III - Propriedades químicas
 
 Os brinquedos devem respeitar a legislação comunitária aplicável relativa a determinadas categorias de produtos ou a restrições a determinadas substâncias e misturas.
 
-2 - Os brinquedos que sejam, eles próprios, substâncias ou misturas devem igualmente respeitar o disposto na Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia!�67/548/CEE</`���, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas, na Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia!�1999/45/CE</`���, do Parlamento Europeu e do Conselho, de 31 de Maio, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!��1272/2008</`�, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas conforme o caso, relativos à classificação, embalagem e rotulagem de determinadas substâncias e misturas.
+2 - Os brinquedos que sejam, eles próprios, substâncias ou misturas devem igualmente respeitar o disposto na Directiva n.º 67/548/CEE, do Conselho, de 27 de Junho, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas, na Directiva n.º1999/45/CE, do Parlamento Europeu e do Conselho, de 31 de Maio, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas, e no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, relativo à classificação, rotulagem e embalagem de substâncias e misturas conforme o caso, relativos à classificação, embalagem e rotulagem de determinadas substâncias e misturas.
 
-3 - Sem prejuízo da aplicação das restrições previstas no segundo parágrafo do n.º 1, as substâncias classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), categoria 1A, 1B ou 2, nos termos do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!�1272/2008</`������������������, do Parlamento Europeu e do Conselho, de 16 de Dezembro, não devem ser utilizadas em brinquedos, na composição de componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta.
+3 - Sem prejuízo da aplicação das restrições previstas no segundo parágrafo do n.º 1, as substâncias classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), categoria 1A, 1B ou 2, nos termos do disposto no Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro, não devem ser utilizadas em brinquedos, na composição de componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta.
 
 4 - Em derrogação do número anterior, as substâncias ou misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução, das categorias referidas na secção 3 do apêndice B, podem ser utilizadas em brinquedos, em componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta, sob reserva de uma das seguintes condições:
 
@@ -90,7 +90,7 @@ a) A concentração das referidas substâncias e misturas é igual ou inferior �
 
 b) As referidas substâncias estão inacessíveis às crianças sob qualquer forma, incluindo por inalação, se o brinquedo for utilizado de acordo com o disposto no n.º 2 do artigo 13.º do presente decreto-lei;
 
-c) Foi aprovada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia!������2009/48/CE</`���, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
+c) Foi aprovada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
 
 Essa decisão pode ser tomada se estiverem cumpridas as seguintes condições:
 
@@ -98,9 +98,9 @@ i) A utilização da substância ou mistura foi avaliada pelo comité científic
 
 ii) Não existem substâncias ou misturas alternativas disponíveis, tal como comprovado na análise de alternativas realizada; e
 
-iii) A utilização da substância ou mistura em artigos para os consumidores não está proibida pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1970" title="Link para Regulamento da Comunidade Europeia!�1970/2006</`��, da Comissão, de 22 de Dezembro.
+iii) A utilização da substância ou mistura em artigos para os consumidores não está proibida pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1970" title="Link para Regulamento da Comunidade Europeia">1970/2006</a>, da Comissão, de 22 de Dezembro.
 
-A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia!������2009/48/CE</`���, do Parlamento Europeu e do Conselho, de 18 de Junho.
+A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho.
 
 5 - Em derrogação do n.º 3, as substâncias ou misturas classificadas como CMR, das categorias referidas na secção 4 do apêndice B, podem ser utilizadas em brinquedos, em componentes de brinquedos ou em partes de brinquedos de natureza microestrutural distinta desde que:
 
@@ -108,25 +108,25 @@ a) A concentração das referidas substâncias e misturas seja igual ou inferior
 
 b) As referidas substâncias sejam inacessíveis às crianças sob qualquer forma, incluindo por inalação, se o brinquedo for utilizado de acordo com o disposto no n.º 2 do artigo 13.º do presente decreto-lei; ou
 
-c) Tenha sido tomada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia!��2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
+c) Tenha sido tomada uma decisão, nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, que autoriza a presença da substância ou mistura e a sua utilização, as quais estão enumeradas no apêndice A.
 
 Essa decisão pode ser tomada se as seguintes condições forem satisfeitas:
 
 i) A utilização da substância ou mistura foi avaliada pelo comité científico competente, que a considerou aceitável, em particular no que diz respeito à exposição; e
 
-ii) A utilização da substância ou mistura em artigos para os consumidores não está proibida ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1970" title="Link para Regulamento da Comunidade Europeia">1970/2006</`���, da Comissão, de 22 de Dezembro.
+ii) A utilização da substância ou mistura em artigos para os consumidores não está proibida ao abrigo do Regulamento (CE) n.º <a href="eurlex.asp?ano=2006&id=306R1970" title="Link para Regulamento da Comunidade Europeia">1970/2006</a>, da Comissão, de 22 de Dezembro.
 
-A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia!��2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho.
+A Comissão encarrega o comité científico competente de reavaliar estas substâncias ou misturas, o mais rapidamente possível, sempre que surgirem dúvidas quanto à sua segurança e, no máximo, de cinco em cinco anos a partir da data da tomada de uma decisão nos termos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho.
 
 6 - Os n.os 3, 4 e 5 não se aplicam ao níquel presente no aço inoxidável.
 
-7 - Os n.os 3, 4 e 5 não se aplicam aos materiais conformes com os valores limite específicos estabelecidos no apêndice C, ou, até que esses valores tenham sido estabelecidos, mas não após 20 de Julho de 2017, aos materiais abrangidos pelas disposições relativas a materiais que entram em contacto com os alimentos, e os quais respeitam essas mesmas disposições, tal como definidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1935" title="Link para Regulamento da Comunidade Europeia!���1935/2004</`���, do Parlamento Europeu e do Conselho, de 27 de Outubro, e as medidas específicas conexas para materiais particulares.
+7 - Os n.os 3, 4 e 5 não se aplicam aos materiais conformes com os valores limite específicos estabelecidos no apêndice C, ou, até que esses valores tenham sido estabelecidos, mas não após 20 de Julho de 2017, aos materiais abrangidos pelas disposições relativas a materiais que entram em contacto com os alimentos, e os quais respeitam essas mesmas disposições, tal como definidas pelo Regulamento (CE) n.º <a href="eurlex.asp?ano=2004&id=304R1935" title="Link para Regulamento da Comunidade Europeia">1935/2004</a>, do Parlamento Europeu e do Conselho, de 27 de Outubro, e as medidas específicas conexas para materiais particulares.
 
 8 - Sem prejuízo da aplicação dos n.os 3 e 4, é proibida a utilização de nitrosaminas e substâncias nitrosáveis nos brinquedos que se destinam a serem usados por crianças com menos de 36 meses ou noutros brinquedos destinados a serem colocados na boca, se a migração das substâncias for igual ou superior a 0,05 mg/kg no caso das nitrosaminas e 1 mg/kg no caso das substâncias nitrosáveis.
 
 9 - A Comissão avalia sistemática e regularmente a presença de substâncias ou materiais perigosos nos brinquedos. Estas avaliações têm em conta os relatórios dos órgãos de fiscalização do mercado e as preocupações expressas pelos Estados membros e pelos intervenientes envolvidos.
 
-10 - Os brinquedos cosméticos, como os cosméticos para bonecas, devem respeitar os requisitos em matéria de composição e rotulagem previstos na Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0768" title="Link para Directiva da Comunidade Europeia!��76/768/CEE</`������������������, do Conselho, de 27 de Julho, relativa à aproximação das legislações dos Estados membros respeitantes aos produtos cosméticos.
+10 - Os brinquedos cosméticos, como os cosméticos para bonecas, devem respeitar os requisitos em matéria de composição e rotulagem previstos na Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0768" title="Link para Directiva da Comunidade Europeia">76/768/CEE</a>, do Conselho, de 27 de Julho, relativa à aproximação das legislações dos Estados membros respeitantes aos produtos cosméticos.
 
 11 - Os brinquedos não podem conter as seguintes fragrâncias alergénicas:
 
@@ -142,7 +142,7 @@ Os nomes das seguintes fragrâncias alergénicas devem ser elencados no brinqued
 
 i) Essas fragrâncias sejam claramente indicadas no rótulo da embalagem e esta contenha o aviso previsto no n.º 10 da parte B do anexo iii;
 
-ii) Se for esse o caso, os produtos elaborados pela criança de acordo com as instruções respeitem os requisitos da Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0768" title="Link para Directiva da Comunidade Europeia">76/768/CEE</`����, do Conselho, de 27 de Julho; e
+ii) Se for esse o caso, os produtos elaborados pela criança de acordo com as instruções respeitem os requisitos da Directiva n.º <a href="eurlex.asp?ano=1976&id=376L0768" title="Link para Directiva da Comunidade Europeia">76/768/CEE</a>, do Conselho, de 27 de Julho; e
 
 iii) Se for esse o caso, essas fragrâncias respeitem o disposto na legislação aplicável relativa aos géneros alimentícios.
 
@@ -200,7 +200,7 @@ APÊNDICE B
 
 Classificação de substâncias e misturas
 
-Em consequência do calendário de aplicação do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!������1272/2008</`��, do Parlamento Europeu e do Conselho, de 16 de Dezembro, existem formas equivalentes de referenciar uma determinada classificação que devem ser usadas em diferentes períodos de tempo.
+Em consequência do calendário de aplicação do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de Dezembro, existem formas equivalentes de referenciar uma determinada classificação que devem ser usadas em diferentes períodos de tempo.
 
 1 - Critérios de classificação de substâncias e misturas, para efeitos do n.º 2 da parte ii:
 
@@ -208,7 +208,7 @@ A - Critérios a aplicar entre 20 de Julho de 2011 e 31 de Maio de 2015:
 
 Substâncias:
 
-A substância preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!����1272/2008</`����, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
+A substância preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
 
 a) Classes de perigo 2.1 a 2.4, 2.6 e 2.7, 2.8 dos tipos A e B, 2.9, 2.10, 2.12, 2.13 das categorias 1 e 2, 2.14 das categorias 1 e 2, e 2.15 dos tipos A a F;
 
@@ -220,11 +220,11 @@ d) Classe de perigo 5.1.
 
 Misturas:
 
-A mistura é perigosa na acepção da Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia!���������67/548/CEE</`���, do Conselho, de 27 de Junho.
+A mistura é perigosa na acepção da Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho.
 
 B - Critérios aplicáveis a partir de 1 de Junho de 2015:
 
-A substância ou mistura preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!���1272/2008</`������, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
+A substância ou mistura preenche os critérios fixados para qualquer uma das seguintes classes de perigo ou categorias enunciadas no anexo i do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro:
 
 a) Classes de perigo 2.1 a 2.4, 2.6 e 2.7, 2.8 dos tipos A e B, 2.9, 2.10, 2.12 e 2.13 das categorias 1 e 2, 2.14 das categorias 1 e 2, e 2.15 dos tipos A a F;
 
@@ -236,45 +236,45 @@ d) Classe de perigo 5.1.
 
 2 - Actos comunitários que regem a utilização de determinadas substâncias, para efeitos da alínea a) do n.º 4 e da alínea a) do n.º 5 da parte iii:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas nos termos da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia!���1999/45/CE</`��, do Parlamento Europeu e do Conselho, de 31 de Maio.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas nos termos da Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio.
 
-A partir de 1 de Junho de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!�1272/2008</`��, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, as concentrações relevantes para a classificação de misturas que contenham as substâncias são aquelas estabelecidas de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 3 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 4 da parte iii:
 
 Substâncias:
 
-O disposto no n.º 4 da parte iii diz respeito a substâncias classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!���1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+O disposto no n.º 4 da parte iii diz respeito a substâncias classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 Misturas:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1 e 2, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia!�1999/45/CE</`������, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia!��67/548/CEE</`���������, do Conselho, de 27 de Junho, conforme aplicável.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1 e 2, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, conforme aplicável.
 
-A partir de 1 de Junho de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</`���, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, o disposto no n.º 4 da parte iii diz respeito a misturas classificadas como CMR de categoria 1A e 1B, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 4 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 5 da parte iii:
 
 Substâncias:
 
-O disposto no n.º 5 da parte iii diz respeito a substâncias classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!���1272/2008</`������, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+O disposto no n.º 5 da parte iii diz respeito a substâncias classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 Misturas:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 3, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia!��1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia!���67/548/CEE</`������, do Conselho, de 27 de Junho, consoante o caso.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 3, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, consoante o caso.
 
-A partir de 1 de Junho de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!�1272/2008</`��, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, o disposto no n.º 5 da parte iii diz respeito a misturas classificadas como CMR de categoria 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
-5 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</`����, do Parlamento Europeu e do Conselho, de 18 de Junho:
+5 - Categorias de substâncias e misturas classificadas como cancerígenas, mutagénicas ou tóxicas para a reprodução (CMR), para efeitos do n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho:
 
 Substâncias:
 
-O disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia!�2009/48/CE</`���, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a substâncias classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!������1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+O disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a substâncias classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 Misturas:
 
-Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</`��, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1, 2 e 3, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia!�1999/45/CE</`���, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia!������67/548/CEE</`�, do Conselho, de 27 de Junho, conforme aplicável.
+Entre 20 de Julho de 2011 e 31 de Maio de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1, 2 e 3, de acordo com a Directiva n.º <a href="eurlex.asp?ano=1999&id=399L0045" title="Link para Directiva da Comunidade Europeia">1999/45/CE</a>, do Parlamento Europeu e do Conselho, de 31 de Maio, e a Directiva n.º <a href="eurlex.asp?ano=1967&id=367L0548" title="Link para Directiva da Comunidade Europeia">67/548/CEE</a>, do Conselho, de 27 de Junho, conforme aplicável.
 
-A partir de 1 de Junho de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia!�2009/48/CE</`���, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia!�1272/2008</`�, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
+A partir de 1 de Junho de 2015, o disposto no n.º 3 do artigo 46.º da Directiva n.º <a href="eurlex.asp?ano=2009&id=309L0048" title="Link para Directiva da Comunidade Europeia">2009/48/CE</a>, do Parlamento Europeu e do Conselho, de 18 de Junho, diz respeito a misturas classificadas como CMR de categoria 1A, 1B e 2, de acordo com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1272" title="Link para Regulamento da Comunidade Europeia">1272/2008</a>, do Parlamento Europeu e do Conselho, de 16 de Dezembro.
 
 APÊNDICE C
 
@@ -288,11 +288,13 @@ Parlamento Europeu e do Conselho, de 18 de junho.
 
 (ver documento original)
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 104/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2015-67485180) O anexo II ao Decreto-Lei n.º 43/2011, de 24 de março, alterado pelo Decreto-Lei n.º 11/2013, de 25 de janeiro, passa a ter a redação constante do anexo ao decreto-lei n.º 104/2015.
-
 > Nota: [Artigo 4.º, Decreto-Lei n.º 104/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2015-67485180) As alterações introduzidas pelo decreto-lei n.º 114/2015, de 15 de junho ao anexo II ao Decreto-Lei n.º 43/2011, de 24 de março, alterado pelo Decreto-Lei n.º 11/2013, de 25 de janeiro, produzem efeitos: a) Relativamente ao apêndice A, a partir de 1 de julho de 2015; b) Relativamente ao apêndice C, a partir de 21 de dezembro de 2015.
 
+> Nota: [Artigo 3.º, Decreto-Lei n.º 104/2015 - Diário da República n.º 114/2015, Série I de 2015-06-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/104-2015-67485180) O anexo II ao Decreto-Lei n.º 43/2011, de 24 de março, alterado pelo Decreto-Lei n.º 11/2013, de 25 de janeiro, passa a ter a redação constante do anexo ao decreto-lei n.º 104/2015.
+
 > Nota: [Artigo 2.º, Decreto-Lei n.º 11/2013 - Diário da República n.º 18/2013, Série I de 2013-01-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2013-256987) O anexos II ao Decreto-Lei n.º 43/2011, de 24 de março, passa a ter a redação constante do anexo ao decreto-lei n.º 11/2013, de 25 de janeiro.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 59/2019 - Diário da República n.º 88/2019, Série I de 2019-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2019-122242530), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 137/2017 - Diário da República n.º 215/2017, Série I de 2017-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2017-114163923), em vigor a partir de 2017-11-09, produz efeitos a partir de 2018-07-01
 
