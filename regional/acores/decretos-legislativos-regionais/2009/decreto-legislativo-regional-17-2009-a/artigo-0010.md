@@ -24,4 +24,6 @@ b) A carreira de grau de complexidade funcional igual, superior ou inferior ao d
 
 7 - A mobilidade interna na categoria dos trabalhadores da administração local com relação jurídica de emprego público por tempo indeterminado, nos serviços e organismos da administração regional, poderá consolidar-se definitivamente nos quadros regionais de ilha, mediante despacho dos membros do Governo Regional responsáveis pelas finanças e pela Administração Pública.
 
-8 - A mobilidade interna a que se refere o número anterior poderá ter duração até três anos.
+8 - A mobilidade interna a que se refere o número anterior poderá ter duração até um ano com possibilidade de prorrogação.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto Legislativo Regional n.º 2/2014/A - Diário da República n.º 20/2014, Série I de 2014-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/2-2014-570685), produz efeitos a partir de 2014-01-01
