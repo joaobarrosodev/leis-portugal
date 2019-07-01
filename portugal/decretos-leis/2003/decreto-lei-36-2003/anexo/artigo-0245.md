@@ -15,3 +15,5 @@ a) Produtos e serviços que estejam inseridos na mesma classe da classificação
 b) Produtos e serviços que não estejam inseridos na mesma classe da classificação de Nice podem ser considerados afins.
 
 3 - Considera-se imitação ou usurpação parcial de marca o uso de certa denominação de fantasia que faça parte de marca alheia anteriormente registada.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

@@ -38,9 +38,15 @@
 
 ## Anexo — CÓDIGO DA PROPRIEDADE INDUSTRIAL
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ## Título I — Parte geral
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 1.º — Função da propriedade industrial](anexo/artigo-0001.md)
 
@@ -59,6 +65,8 @@
 [Artigo 8.º — Restabelecimento de direitos](anexo/artigo-0008.md)
 
 ### Capítulo II — Tramitação administrativa
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 9.º — Legitimidade para praticar actos](anexo/artigo-0009.md)
 
@@ -110,11 +118,15 @@
 
 ### Capítulo III — Transmissão e licenças
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 31.º — Transmissão](anexo/artigo-0031.md)
 
 [Artigo 32.º — Licenças contratuais](anexo/artigo-0032.md)
 
 ### Capítulo IV — Extinção dos direitos de propriedade industrial
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 33.º — Nulidade](anexo/artigo-0033.md)
 
@@ -130,7 +142,11 @@
 
 ### Capítulo V — Recurso
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ## SUBCAPÍTULO I — Recurso judicial
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 39.º — Decisões que admitem recurso](anexo/artigo-0039.md)
 
@@ -152,6 +168,8 @@
 
 ## SUBCAPÍTULO II — Recurso arbitral
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 48.º — Tribunal arbitral](anexo/artigo-0048.md)
 
 [Artigo 49.º — Compromisso arbitral](anexo/artigo-0049.md)
@@ -160,11 +178,19 @@
 
 ## Título II — Regimes jurídicos da propriedade industrial
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ### Capítulo I — Invenções
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 ## SUBCAPÍTULO I — Patentes
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 51.º — Objecto](anexo/artigo-0051.md)
 
@@ -188,7 +214,11 @@
 
 #### Secção II — Processo de patente
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ##### Subsecção I — Via nacional
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 61.º — Forma do pedido](anexo/artigo-0061.md)
 
@@ -226,6 +256,8 @@
 
 ##### Subsecção II — Via europeia
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 75.º — Âmbito](anexo/artigo-0075.md)
 
 [Artigo 76.º — Apresentação de pedidos de patente europeia](anexo/artigo-0076.md)
@@ -258,6 +290,8 @@
 
 ##### Subsecção III — Via tratado de cooperação em matéria de patentes
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 90.º — Definição e âmbito](anexo/artigo-0090.md)
 
 [Artigo 91.º — Apresentação dos pedidos internacionais](anexo/artigo-0091.md)
@@ -273,6 +307,8 @@
 [Artigo 96.º — Pedido internacional contendo invenções independentes](anexo/artigo-0096.md)
 
 #### Secção III — Efeitos da patente
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 97.º — Âmbito da protecção](anexo/artigo-0097.md)
 
@@ -292,6 +328,8 @@
 
 #### Secção IV — Condições de utilização
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 105.º — Perda e expropriação da patente](anexo/artigo-0105.md)
 
 [Artigo 106.º — Obrigatoriedade de exploração](anexo/artigo-0106.md)
@@ -310,11 +348,15 @@
 
 #### Secção V — Invalidade da patente
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 113.º — Nulidade](anexo/artigo-0113.md)
 
 [Artigo 114.º — Declaração de nulidade ou anulação parcial](anexo/artigo-0114.md)
 
 #### Secção VI — Certificado complementar de protecção para medicamentos e produtos fitofarmacêuticos
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 115.º — Pedido de certificado](anexo/artigo-0115.md)
 
@@ -324,7 +366,11 @@
 
 ## SUBCAPÍTULO II — Modelos de utilidade
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 117.º — Objecto](anexo/artigo-0117.md)
 
@@ -342,7 +388,11 @@
 
 #### Secção II — Processo de modelo de utilidade
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ##### Subsecção I — Via nacional
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 124.º — Forma do pedido](anexo/artigo-0124.md)
 
@@ -378,9 +428,13 @@
 
 ##### Subsecção II — Via tratado de cooperação em matéria de patentes
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 139.º — Disposições aplicáveis](anexo/artigo-0139.md)
 
 #### Secção III — Efeitos do modelo de utilidade
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 140.º — Âmbito da protecção](anexo/artigo-0140.md)
 
@@ -400,6 +454,8 @@
 
 #### Secção IV — Condições de utilização
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 148.º — Perda e expropriação do modelo de utilidade](anexo/artigo-0148.md)
 
 [Artigo 149.º — Obrigatoriedade de exploração](anexo/artigo-0149.md)
@@ -408,13 +464,19 @@
 
 #### Secção V — Invalidade do modelo de utilidade
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 151.º — Nulidade](anexo/artigo-0151.md)
 
 [Artigo 152.º — Declaração de nulidade ou anulação parcial](anexo/artigo-0152.md)
 
 ### Capítulo II — Topografias de produtos semicondutores
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 153.º — Definição de produto semicondutor](anexo/artigo-0153.md)
 
@@ -432,11 +494,15 @@
 
 #### Secção II — Processo de registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 160.º — Forma do pedido](anexo/artigo-0160.md)
 
 [Artigo 161.º — Motivos de recusa](anexo/artigo-0161.md)
 
 #### Secção III — Efeitos do registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 162.º — Duração](anexo/artigo-0162.md)
 
@@ -452,11 +518,15 @@
 
 #### Secção IV — Condições de utilização
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 168.º — Perda e expropriação do registo](anexo/artigo-0168.md)
 
 [Artigo 169.º — Licença de exploração obrigatória](anexo/artigo-0169.md)
 
 #### Secção V — Invalidade do registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 170.º — Nulidade](anexo/artigo-0170.md)
 
@@ -466,7 +536,11 @@
 
 ### Capítulo III — Desenhos ou modelos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 173.º — Definição de desenho ou modelo](anexo/artigo-0173.md)
 
@@ -491,6 +565,8 @@
 [Artigo 183.º — Direitos do criador](anexo/artigo-0183.md)
 
 #### Secção II — Processo de registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 184.º — Forma do pedido](anexo/artigo-0184.md)
 
@@ -526,6 +602,8 @@
 
 #### Secção III — Efeitos do registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 199.º — Âmbito da protecção](anexo/artigo-0199.md)
 
 [Artigo 200.º — Relação com os direitos de autor](anexo/artigo-0200.md)
@@ -546,6 +624,8 @@
 
 #### Secção IV — Invalidade do registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 208.º — Nulidade](anexo/artigo-0208.md)
 
 [Artigo 209.º — Anulabilidade](anexo/artigo-0209.md)
@@ -554,7 +634,11 @@
 
 #### Secção V — Protecção prévia
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 211.º — Objecto do pedido](anexo/artigo-0211.md)
 
@@ -564,9 +648,13 @@
 
 ##### Subsecção II — Processo do pedido de protecção
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 214.º — Forma do pedido](anexo/artigo-0214.md)
 
 ##### Subsecção III — Efeitos do pedido de protecção prévia
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 215.º — Duração](anexo/artigo-0215.md)
 
@@ -584,9 +672,15 @@
 
 ### Capítulo IV — Marcas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ##### Subsecção I — Marcas de produtos ou de serviços
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 222.º — Constituição da marca](anexo/artigo-0222.md)
 
@@ -602,6 +696,8 @@
 
 ##### Subsecção II — Marcas colectivas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 228.º — Definição](anexo/artigo-0228.md)
 
 [Artigo 229.º — Marca de associação](anexo/artigo-0229.md)
@@ -614,7 +710,11 @@
 
 #### Secção II — Processo de registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ##### Subsecção I — Registo nacional
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 233.º — Pedido](anexo/artigo-0233.md)
 
@@ -646,9 +746,13 @@
 
 ##### Subsecção II — Marca comunitária
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 247.º — Transformação em pedido de registo de marca nacional](anexo/artigo-0247.md)
 
 ##### Subsecção III — Registo internacional
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 248.º — Direito ao registo](anexo/artigo-0248.md)
 
@@ -666,6 +770,8 @@
 
 #### Secção III — Efeitos do registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 255.º — Duração](anexo/artigo-0255.md)
 
 [Artigo 256.º — Declaração de intenção de uso](anexo/artigo-0256.md)
@@ -682,6 +788,8 @@
 
 #### Secção IV — Transmissão e licenças
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 262.º — Transmissão](anexo/artigo-0262.md)
 
 [Artigo 263.º — Limitações à transmissão](anexo/artigo-0263.md)
@@ -689,6 +797,8 @@
 [Artigo 264.º — Licenças](anexo/artigo-0264.md)
 
 #### Secção V — Extinção do registo de marca ou de direitos dele derivados
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 265.º — Nulidade](anexo/artigo-0265.md)
 
@@ -704,7 +814,11 @@
 
 ### Capítulo V — Recompensas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 271.º — Objecto](anexo/artigo-0271.md)
 
@@ -713,6 +827,8 @@
 [Artigo 273.º — Propriedade](anexo/artigo-0273.md)
 
 #### Secção II — Processo de registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 274.º — Pedido](anexo/artigo-0274.md)
 
@@ -724,11 +840,15 @@
 
 #### Secção III — Uso e transmissão
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 278.º — Indicação de recompensas](anexo/artigo-0278.md)
 
 [Artigo 279.º — Transmissão](anexo/artigo-0279.md)
 
 #### Secção IV — Extinção do registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 280.º — Anulabilidade](anexo/artigo-0280.md)
 
@@ -736,7 +856,11 @@
 
 ### Capítulo VI — Nome e insígnia de estabelecimento
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 282.º — Direito ao registo](anexo/artigo-0282.md)
 
@@ -747,6 +871,8 @@
 [Artigo 285.º — Fundamentos de recusa](anexo/artigo-0285.md)
 
 #### Secção II — Processo de registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 286.º — Pedido](anexo/artigo-0286.md)
 
@@ -764,6 +890,8 @@
 
 #### Secção III — Dos efeitos do registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 293.º — Duração](anexo/artigo-0293.md)
 
 [Artigo 294.º — Indicação do nome ou da insígnia de estabelecimento](anexo/artigo-0294.md)
@@ -773,6 +901,8 @@
 [Artigo 296.º — Inalterabilidade do nome ou da insígnia de estabelecimento](anexo/artigo-0296.md)
 
 #### Secção IV — Transmissão, nulidade, anulabilidade e caducidade do registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 297.º — Transmissão](anexo/artigo-0297.md)
 
@@ -784,6 +914,8 @@
 
 ### Capítulo VII — Logótipos
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 301.º — Constituição dos logótipos](anexo/artigo-0301.md)
 
 [Artigo 302.º — Direito ao logótipo](anexo/artigo-0302.md)
@@ -794,6 +926,8 @@
 
 #### Secção I — Disposições gerais
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
 
 [Artigo 304.º-A — Constituição do logótipo](anexo/artigo-0304-a.md)
@@ -801,6 +935,8 @@
 [Artigo 304.º-B — Direito ao registo](anexo/artigo-0304-b.md)
 
 #### Secção II — Processo de registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
 
@@ -822,6 +958,8 @@
 
 #### Secção III — Dos efeitos do registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
 
 [Artigo 304.º-L — Duração](anexo/artigo-0304-l.md)
@@ -833,6 +971,8 @@
 [Artigo 304.º-O — Inalterabilidade do logótipo](anexo/artigo-0304-o.md)
 
 #### Secção IV — Transmissão, nulidade, anulabilidade e caducidade do registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 143/2008 - Diário da República n.º 143/2008, Série I de 2008-07-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2008-454571), em vigor a partir de 2008-10-01
 
@@ -846,7 +986,11 @@
 
 ### Capítulo VIII — Denominações de origem e indicações geográficas
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 305.º — Definição e propriedade](anexo/artigo-0305.md)
 
@@ -854,7 +998,11 @@
 
 #### Secção II — Processo de registo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ##### Subsecção I — Registo nacional
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 307.º — Pedido](anexo/artigo-0307.md)
 
@@ -862,9 +1010,13 @@
 
 ##### Subsecção II — Registo internacional
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 309.º — Registo internacional das denominações de origem](anexo/artigo-0309.md)
 
 #### Secção III — Efeitos, nulidade, anulabilidade e caducidade do registo
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 310.º — Duração](anexo/artigo-0310.md)
 
@@ -880,7 +1032,11 @@
 
 ## Título III — Infracções
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 316.º — Garantias da propriedade industrial](anexo/artigo-0316.md)
 
@@ -892,11 +1048,17 @@
 
 ### Capítulo II — Ilícitos criminais e contra-ordenacionais
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Disposição geral
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 320.º — Direito subsidiário](anexo/artigo-0320.md)
 
 #### Secção II — Ilícitos criminais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 321.º — Violação do exclusivo da patente, do modelo de utilidade ou da topografia de produtos semicondutores](anexo/artigo-0321.md)
 
@@ -920,6 +1082,8 @@
 
 #### Secção III — Ilícitos contra-ordenacionais
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 [Artigo 331.º — Concorrência desleal](anexo/artigo-0331.md)
 
 [Artigo 332.º — Invocação ou uso ilegal de recompensa](anexo/artigo-0332.md)
@@ -938,11 +1102,17 @@
 
 ### Capítulo III — Processo
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 #### Secção I — Medidas e procedimentos que visam garantir o respeito pelos direitos de propriedade industrial
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
@@ -951,6 +1121,8 @@
 [Artigo 338.º-B — Legitimidade](anexo/artigo-0338-b.md)
 
 ##### Subsecção II — Provas
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
@@ -966,11 +1138,15 @@
 
 ##### Subsecção III — Informações
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
 [Artigo 338.º-H — Obrigação de prestar informações](anexo/artigo-0338-h.md)
 
 ##### Subsecção IV — Procedimentos cautelares
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
@@ -980,11 +1156,15 @@
 
 ##### Subsecção V — Indemnização
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
 [Artigo 338.º-L — Indemnização por perdas e danos](anexo/artigo-0338-l.md)
 
 ##### Subsecção VI — Medidas decorrentes da decisão de mérito
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
@@ -994,11 +1174,15 @@
 
 ##### Subsecção VII — Medidas de publicidade
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
 [Artigo 338.º-O — Publicação das decisões judiciais](anexo/artigo-0338-o.md)
 
 ##### Subsecção VIII — Disposições subsidiárias
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 16/2008 - Diário da República n.º 64/2008, Série I de 2008-04-01](https://diariodarepublica.pt/dr/detalhe/lei/16-2008-246532), em vigor a partir de 2008-04-06
 
@@ -1009,6 +1193,8 @@
 [Artigo 340.º — Arresto](anexo/artigo-0340.md)
 
 #### Secção II — Processo penal e contra-ordenacional
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 341.º — Assistentes](anexo/artigo-0341.md)
 
@@ -1021,6 +1207,8 @@
 [Artigo 345.º — Destino do montante das coimas](anexo/artigo-0345.md)
 
 ## Título IV — Taxas
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 346.º — Fixação das taxas](anexo/artigo-0346.md)
 
@@ -1041,6 +1229,8 @@
 [Artigo 354.º — Direitos pertencentes ao Estado](anexo/artigo-0354.md)
 
 ## Título V — Boletim da Propriedade Industrial
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
 
 [Artigo 355.º — Boletim da Propriedade Industrial](anexo/artigo-0355.md)
 

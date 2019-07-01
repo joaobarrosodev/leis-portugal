@@ -15,3 +15,5 @@
 a) A venda, ou outra forma de comercialização, pelo titular da patente, ou com o seu consentimento, de material de reprodução vegetal a um agricultor, para fins de exploração agrícola, implica a permissão de o agricultor utilizar o produto da sua colheita para proceder, ele próprio, à reprodução ou multiplicação na sua exploração;
 
 b) A venda, ou outra forma de comercialização, pelo titular da patente, ou com o seu consentimento, de animais de criação ou de outro material de reprodução animal a um agricultor implica a permissão deste utilizar os animais protegidos para fins agrícolas, incluindo tal permissão a disponibilização do animal, ou de outro material de reprodução animal, para a prossecução da sua actividade agrícola, mas não a venda, tendo em vista uma actividade de reprodução com fins comerciais ou no âmbito da mesma.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

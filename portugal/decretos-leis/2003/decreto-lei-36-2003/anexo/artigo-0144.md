@@ -9,3 +9,5 @@
 4 - O titular do modelo de utilidade pode opor-se a todos os actos que constituam violação da sua invenção, mesmo que se fundem em outro modelo de utilidade com data de prioridade posterior, sem necessidade de impugnar os títulos ou pedir a anulação dos modelos de utilidade em que esse direito se funde.
 
 5 - Os direitos conferidos pelo modelo de utilidade não podem exceder o âmbito definido pelas reivindicações.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

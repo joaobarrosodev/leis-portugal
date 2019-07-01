@@ -17,3 +17,5 @@ b) Cuja reputação, determinada qualidade ou outra característica podem ser at
 4 - As denominações de origem e as indicações geográficas, quando registadas, constituem propriedade comum dos residentes ou estabelecidos na localidade, região ou território, de modo efectivo e sério e podem ser usadas indistintamente por aqueles que, na respectiva área, exploram qualquer ramo de produção característica, quando autorizados pelo titular do registo.
 
 5 - O exercício deste direito não depende da importância da exploração nem da natureza dos produtos, podendo, consequentemente, a denominação de origem ou a indicação geográfica aplicar-se a quaisquer produtos característicos e originários da localidade, região ou território, nas condições tradicionais e usuais, ou devidamente regulamentadas.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

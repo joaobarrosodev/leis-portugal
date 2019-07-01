@@ -29,3 +29,5 @@ b) A não utilizar qualquer amostra da matéria depositada ou de uma matéria de
 6 - Quando a matéria biológica depositada em conformidade com o disposto nos números anteriores deixar de estar disponível na instituição de depósito reconhecida, é permitido um novo depósito da matéria nas condições previstas no Tratado de Budapeste.
 
 7 - Qualquer novo depósito deve ser acompanhado de uma declaração assinada pelo depositante, certificando que a matéria biológica, objecto do novo depósito, é idêntica à inicialmente depositada.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

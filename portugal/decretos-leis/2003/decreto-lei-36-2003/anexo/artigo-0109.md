@@ -21,3 +21,5 @@ a) Se dirigiram, em vão, ao titular da patente ou de direito de obtenção vege
 b) A variedade vegetal, ou invenção, representa um progresso técnico importante, de interesse económico considerável, relativamente à invenção reivindicada na patente ou à variedade vegetal a proteger.
 
 9 - O disposto no presente artigo aplica-se, igualmente, sempre que uma das invenções esteja protegida por patente e a outra por modelo de utilidade.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

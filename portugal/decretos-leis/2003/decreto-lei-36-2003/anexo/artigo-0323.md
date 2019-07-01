@@ -13,3 +13,5 @@ d) Usar, contrafizer ou imitar marcas notórias cujos registos já tenham sido r
 e) Usar, ainda que em produtos ou serviços sem identidade ou afinidade, marcas que constituam tradução ou sejam iguais ou semelhantes a marcas anteriores cujo registo tenha sido requerido e que gozem de prestígio em Portugal, ou na Comunidade Europeia se forem comunitárias, sempre que o uso da marca posterior procure, sem justo motivo, tirar partido indevido do carácter distintivo ou do prestígio das anteriores ou possa prejudicá-las;
 
 f) Usar, nos seus produtos, serviços, estabelecimento ou empresa, uma marca registada pertencente a outrem.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

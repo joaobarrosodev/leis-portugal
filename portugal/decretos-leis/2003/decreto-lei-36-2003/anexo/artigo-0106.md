@@ -5,3 +5,5 @@
 2 - A exploração deve ter início no prazo de quatro anos a contar da data do pedido de patente, ou no prazo de três anos a contar da data da concessão, aplicando-se o prazo mais longo.
 
 3 - É possível gozar de direitos de patente sem discriminação quanto ao local da invenção, ao domínio tecnológico e ao facto de os produtos serem importados de qualquer país membro da União Europeia, ou da OMC, ou produzidos localmente.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

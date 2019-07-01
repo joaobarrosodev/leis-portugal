@@ -11,3 +11,5 @@
 5 - A vistoria também pode ser efectuada por iniciativa do Instituto Nacional da Propriedade Industrial, se se verificar que é indispensável para um perfeito esclarecimento do processo.
 
 6 - A recusa de cooperação, solicitada pelo Instituto Nacional da Propriedade Industrial aos intervenientes em qualquer processo, para esclarecimento da situação, é livremente apreciada aquando da decisão, sem prejuízo da inversão do ónus da prova quando o contra-interessado a tiver, culposamente, tornado impossível.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

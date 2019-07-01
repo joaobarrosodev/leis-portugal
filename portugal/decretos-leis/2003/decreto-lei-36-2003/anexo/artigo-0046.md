@@ -6,4 +6,6 @@
 
 3 - Do acórdão do Tribunal da Relação não cabe recurso para o Supremo Tribunal de Justiça, sem prejuízo dos casos em que este é sempre admissível.
 
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
+
 > Alterado pelo/a Artigo 11.º do/a [Lei n.º 46/2011 - Diário da República n.º 120/2011, Série I de 2011-06-24](https://diariodarepublica.pt/dr/detalhe/lei/46-2011-670368)

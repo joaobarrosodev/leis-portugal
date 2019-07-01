@@ -3,3 +3,5 @@
 1 - Se o pedido sofrer alterações durante a fase de exame, o aviso de concessão publicado no Boletim da Propriedade Industrial deve conter essa indicação.
 
 2 - As alterações introduzidas no pedido durante a fase de exame são comunicadas aos reclamantes, se os houver, para efeitos de recurso.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

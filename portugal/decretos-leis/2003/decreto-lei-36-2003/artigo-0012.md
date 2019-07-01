@@ -9,3 +9,5 @@
 4 - No acto de renovação dos registos de marcas, efectuados para as classes da tabela II a que se refere o artigo 1.º do Decreto de 1 de Março de 1901, devem ser indicados os produtos para os quais se deseja manter válido o registo e que serão classificados de harmonia com a tabela em vigor.
 
 5 - Os direitos resultantes de registos de marcas de base efectuados antes da entrada em vigor deste Código mantêm-se nos termos em que foram concedidos.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

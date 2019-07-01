@@ -7,3 +7,5 @@
 3 - Nos últimos seis meses do período a que se refere o número anterior, o titular pode apresentar um segundo e último pedido de prorrogação da duração da protecção por novo período de dois anos.
 
 4 - A duração do modelo de utilidade não pode exceder 10 anos a contar da data da apresentação do respectivo pedido.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

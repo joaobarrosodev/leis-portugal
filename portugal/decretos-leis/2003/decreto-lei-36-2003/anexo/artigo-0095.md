@@ -5,3 +5,5 @@
 2 - O Instituto Nacional da Propriedade Industrial procede à publicação, no Boletim da Propriedade Industrial, de um aviso com as indicações necessárias à identificação do pedido internacional.
 
 3 - A partir da data da publicação do aviso, qualquer pessoa pode tomar conhecimento do texto da tradução e obter reproduções da mesma.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01

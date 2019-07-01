@@ -9,3 +9,5 @@
 4 - A utilização anterior, ou os preparativos desta, baseados nas informações referidas na alínea a) do n.º 1 do artigo 57.º, não prejudicam a boa fé.
 
 5 - Nos casos previstos no n.º 1, o beneficiário tem o direito de prosseguir, ou iniciar, a utilização da invenção, na medida do conhecimento anterior, para os fins da própria empresa, mas só pode transmiti-lo conjuntamente com o estabelecimento comercial em que se procede à referida utilização.
+
+> Revogado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 110/2018 - Diário da República n.º 237/2018, Série I de 2018-12-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2018-117279933), em vigor a partir de 2019-07-01
