@@ -44,3 +44,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-03-03 | leis-portugal (ato por identificar) |
 | 2019-01-01 | leis-portugal (ato por identificar) |
 | 2019-02-16 | Decreto-Lei n.º 28/2019 |
+| 2019-07-01 | Decreto-Lei n.º 60/2019 |
