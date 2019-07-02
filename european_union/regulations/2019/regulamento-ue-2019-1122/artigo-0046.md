@@ -1,0 +1,5 @@
+###### Artigo 46.º — Introdução das tabelas nacionais de atribuição no Registo da União
+
+1. Os Estados-Membros notificam à Comissão as suas tabelas nacionais de atribuição para os períodos 2021-2025 e 2026-2030 até 31 de dezembro de 2020 e 31 de dezembro de 2025, respetivamente. Os Estados-Membros asseguram que as tabelas nacionais de atribuição incluem as informações previstas no anexo X.
+
+2. A Comissão dá instruções ao administrador central para introduzir a tabela nacional de atribuição no Registo da União se considerar que a mesma está em conformidade com a Diretiva 2003/87/CE, o Regulamento Delegado (UE) 2019/331 e as decisões adotadas pela Comissão ao abrigo do artigo 10.º-C da Diretiva 2003/87/CE. Caso contrário, rejeita a tabela nacional de atribuição num período razoável e informa sem demora o Estado-Membro em causa, indicando as razões e definindo os critérios a cumprir para que uma notificação subsequente seja aceite. O Estado-Membro apresenta à Comissão, no prazo de três meses, uma tabela nacional de atribuição revista.

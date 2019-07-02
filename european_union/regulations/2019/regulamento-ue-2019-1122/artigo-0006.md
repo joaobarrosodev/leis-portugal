@@ -1,0 +1,5 @@
+###### Artigo 6.º — Ligações de comunicação entre os registos e o DOUE
+
+1. O administrador central assegura que o Registo da União mantém uma ligação de comunicação com os registos dos sistemas de comércio de licenças de emissão de gases com efeito de estufa com os quais mantenha um acordo de ligação celebrado ao abrigo do artigo 25.º da Diretiva 2003/87/CE para efeitos de comunicação das transações que envolvam licenças de emissão.
+
+2. O administrador central assegura que o Registo da União mantém uma ligação de comunicação direta com o DOUE para efeitos de controlo e registo das transações que envolvam licenças de emissão e dos processos de gestão de contas previstos no título I, capítulo 3. Todas as transações que envolvam unidades de licenças de emissão têm lugar no âmbito do Registo da União e são registadas e controladas pelo DOUE. O administrador central pode estabelecer uma ligação de comunicação restrita entre o DOUE e o registo de um país terceiro que tenha assinado um tratado relativo à sua adesão à União.

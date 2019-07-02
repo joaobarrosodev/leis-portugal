@@ -1,0 +1,5 @@
+###### Artigo 79.º — Comunicação e disponibilidade de informações
+
+1. O administrador central faculta as informações enumeradas no anexo XIII aos destinatários nele definidos, de forma transparente e organizada. O administrador central toma todas as medidas razoáveis para disponibilizar as informações referidas no anexo XIII, com a frequência nele indicada. O administrador central não pode divulgar informações adicionais que constem do DOUE ou do Registo da União, exceto se tal for permitido ao abrigo do artigo 80.º.
+
+2. Os administradores nacionais podem também disponibilizar a parte das informações enumeradas no anexo XIII a que têm acesso nos termos do artigo 80.º aos destinatários definidos no anexo XIII e com a frequência nele indicada, de uma forma transparente e organizada num sítio acessível ao público através da Internet. Os administradores nacionais não podem divulgar informações adicionais que constem do Registo da União, exceto se tal for permitido ao abrigo do artigo 80.º.

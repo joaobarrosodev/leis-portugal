@@ -1,0 +1,3 @@
+###### Artigo 71.º — Deteção de discrepâncias
+
+No caso de processos completados através da ligação de comunicação direta entre o Registo da União e o DOUE referido no artigo 6.º, n.º 2, o administrador central assegura que o DOUE põe termo a quaisquer processos em que detete discrepâncias ao efetuar os controlos automáticos referidos no artigo 72.º, n.º 2, e informa do facto o Registo da União e o administrador das contas envolvidas na transação interrompida, enviando um código de resposta de controlo automático. O administrador central assegura que o Registo da União informa imediatamente os titulares das contas em causa de que o processo foi interrompido.

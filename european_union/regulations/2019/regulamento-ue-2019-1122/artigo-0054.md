@@ -1,0 +1,5 @@
+###### Artigo 54.º — Venda em leilão de licenças de emissão
+
+1. A Comissão dá atempadamente instruções ao administrador central para proceder à transferência, mediante pedido do Estado-Membro promotor do leilão, representado pelo leiloeiro por si designado em conformidade com o Regulamento (UE) n.º 1031/2010, de licenças de emissão gerais da conta de leilões da UE e/ou de licenças de emissão da aviação da conta de leilões da aviação da UE para a conta de garantia de entrega mediante leilão pertinente, em conformidade com as tabelas de leilões. O titular da conta de garantia de entrega mediante leilão em causa assegura a transferência das licenças de emissão leiloadas para os licitantes vencedores ou os seus legítimos sucessores, em conformidade com o Regulamento (UE) n.º 1031/2010.
+
+2. De acordo com o estabelecido no Regulamento (UE) n.º 1031/2010, pode ser solicitado ao representante autorizado de uma conta de garantia de entrega mediante leilão que proceda à transferência das licenças de emissão que não foram entregues, da conta de garantia de entrega mediante leilão para a conta de leilões da UE ou para a conta de leilões da aviação da UE, respetivamente.

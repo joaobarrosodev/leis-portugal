@@ -1,0 +1,11 @@
+###### Artigo 7.º — Administradores nacionais
+
+1. Cada Estado-Membro designa um administrador nacional. Nos termos do artigo 10.º, cada Estado-Membro acede e gere as suas próprias contas e as contas no Registo da União sob a sua jurisdição por intermédio do seu administrador nacional, tal como definido no anexo I.
+
+2. Os Estados-Membros e a Comissão asseguram a inexistência de conflitos de interesses entre os administradores nacionais, o administrador central e os titulares de contas.
+
+3. Cada Estado-Membro notifica à Comissão a identidade e os dados de contacto do seu administrador nacional, incluindo um número telefónico de emergência a utilizar em caso de incidente de segurança.
+
+4. A Comissão coordena a aplicação do presente regulamento com os administradores nacionais de cada Estado-Membro e com o administrador central. Em particular, a Comissão realiza as consultas necessárias, em conformidade com os Tratados, sobre questões e procedimentos relacionados com a gestão dos registos regidos pelo presente regulamento e com a aplicação deste. Os termos da cooperação, acordados entre o administrador central e os administradores nacionais, incluem procedimentos operacionais comuns para a aplicação do presente regulamento, procedimentos de gestão de alterações e de incidentes no Registo da União, especificações técnicas para o funcionamento e a fiabilidade do Registo da União e do DOUE e disposições relativas às funções dos responsáveis pelo tratamento de dados pessoais recolhidos nos termos do presente regulamento. Os termos da cooperação podem incluir as modalidades da consolidação das ligações de comunicação externa, a infraestrutura de tecnologias da informação e os procedimentos de acesso à conta de utilizador. A fim de assegurar a aplicação harmonizada do título I, capítulo 3, o administrador central apresenta aos administradores nacionais, de dois em dois anos, um relatório sobre as práticas pertinentes em vigor em cada Estado-Membro.
+
+5. O administrador central, as autoridades competentes e os administradores nacionais executam apenas os processos necessários para o exercício das respetivas funções, como definido na Diretiva 2003/87/CE e nas medidas adotadas ao abrigo das suas disposições.
