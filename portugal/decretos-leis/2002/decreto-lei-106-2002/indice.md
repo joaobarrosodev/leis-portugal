@@ -64,6 +64,8 @@
 
 [Artigo 28.º — Limites de idade para a passagem à aposentação](artigo-0028.md)
 
+[Artigo 28.º-A — Alteração de funções](artigo-0028-a.md)
+
 ### Capítulo IV — Estatuto remuneratório
 
 [Artigo 29.º — Escalas salariais](artigo-0029.md)
@@ -94,6 +96,10 @@
 
 [Artigo 41.º — Entrada em vigor](artigo-0041.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Conteúdo funcional](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 1 do artigo 29.º)](anexo-ii/anexo.md)
+
+[Anexo III — Conteúdo funcional](anexo-iii/anexo.md)

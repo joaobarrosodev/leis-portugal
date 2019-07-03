@@ -8,4 +8,6 @@
 
 4 - A desistência ou a exclusão da admissão a concurso ou da frequência do curso de promoção por duas vezes, quando não fundamentada ou por motivos imputáveis ao funcionário, impede a admissão a novo curso de promoção nos três anos subsequentes.
 
-5 - A duração, o conteúdo programático e o sistema de funcionamento e avaliação dos cursos de promoção são aprovados por despacho conjunto dos membros do Governo responsáveis pelas áreas da administração interna, da administração local e da Administração Pública, ouvidas a Associação Nacional de Municípios Portugueses e as organizações sindicais.
+5 - A duração, o conteúdo programático e o sistema de funcionamento e avaliação dos cursos de promoção são aprovados por despacho dos membros do Governo responsáveis pelas áreas da administração interna, da administração local, da Administração Pública e das florestas, ouvidas a Associação Nacional de Municípios Portugueses e as organizações sindicais.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 86/2019 - Diário da República n.º 124/2019, Série I de 2019-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2019-122857879), em vigor a partir de 2019-07-03

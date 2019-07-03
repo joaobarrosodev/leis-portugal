@@ -14,6 +14,8 @@
 
 7 - Os recrutas aprovados com classificação mínima de Bom são nomeados definitivamente nos lugares, respectivamente, de bombeiro sapador e de bombeiro de 3.ª classe.
 
-8 - O regulamento geral do estágio, contendo, designadamente, o sistema de funcionamento e a avaliação, é aprovado por despacho conjunto dos membros do Governo responsáveis pelas áreas da administração interna, da administração local e da Administração Pública, ouvidas a Associação Nacional de Municípios Portugueses e as organizações sindicais.
+8 - O regulamento geral do estágio, contendo, designadamente, o sistema de funcionamento e a avaliação, é aprovado por despacho dos membros do Governo responsáveis pelas áreas da administração interna, da administração local, da Administração Pública e das florestas, ouvidas a Associação Nacional de Municípios Portugueses e as organizações sindicais.
 
 9 - Através de regulamento interno, a aprovar pela câmara municipal, pode cada município concretizar as normas previstas no regulamento geral previsto no número anterior.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 86/2019 - Diário da República n.º 124/2019, Série I de 2019-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2019-122857879), em vigor a partir de 2019-07-03

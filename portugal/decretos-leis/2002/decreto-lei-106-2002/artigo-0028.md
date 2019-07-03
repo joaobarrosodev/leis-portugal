@@ -21,3 +21,5 @@ c) Bombeiro de 1.ª classe - 54 anos;
 d) Bombeiro de 2.ª classe e de 3.ª classe - 50 anos.
 
 3 - Os funcionários que atingirem os limites de idade fixados nos números anteriores sem terem completado 36 anos de serviço podem requerer a permanência no exercício efectivo de funções até completarem 36 anos de serviço, não podendo, porém, ultrapassar os 70 anos de idade.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 86/2019 - Diário da República n.º 124/2019, Série I de 2019-07-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/86-2019-122857879), em vigor a partir de 2019-07-03
