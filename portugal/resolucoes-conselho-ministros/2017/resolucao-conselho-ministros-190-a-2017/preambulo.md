@@ -109,3 +109,5 @@ n) Gabinete de Planeamento, Estratégia, Avaliação e Relações Internacionais
 10 - Determinar que compete à Agência Portuguesa do Ambiente, I. P., o apoio administrativo e logístico ao Grupo de Coordenação, e que a participação no mesmo não confere direito a remuneração ou a qualquer outra compensação.
 
 11 - Estabelecer que a presente resolução entra em vigor no dia seguinte ao da sua publicação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 108/2019 - Diário da República n.º 124/2019, Série I de 2019-07-02](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/108-2019-122857881), em vigor a partir de 2019-07-03.
