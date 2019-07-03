@@ -26,7 +26,11 @@ k) Aditivos de silagem: substâncias, incluindo enzimas ou microrganismos, desti
 
 l) Desnaturantes: substâncias que, quando utilizadas no fabrico de alimentos transformados para animais, permitem a identificação da origem de géneros alimentícios ou de matérias-primas para a alimentação animal específicos;
 
-m) Substâncias para a redução da contaminação dos alimentos para animais por micotoxinas: substâncias que podem inibir ou reduzir a absorção de micotoxinas, favorecer a sua excreção ou modificar o seu modo de acção.
+m) Substâncias para a redução da contaminação dos alimentos para animais por micotoxinas: substâncias que podem inibir ou reduzir a absorção de micotoxinas, favorecer a sua excreção ou modificar o seu modo de acção;
+
+n) Melhoradores das condições de higiene: substâncias ou, quando aplicável, microrganismos que alterem favoravelmente as características de higiene dos alimentos para animais, reduzindo uma contaminação microbiológica específica;
+
+o) Outros aditivos tecnológicos: substâncias ou, quando aplicável, microrganismos adicionados aos alimentos para fins tecnológicos que afetam favoravelmente as características dos alimentos para animais.
 
 2. Na categoria «aditivos organolépticos», incluem-se os seguintes grupos funcionais:
 
@@ -58,4 +62,6 @@ b) Estabilizadores da flora intestinal: microrganismos ou outras substâncias qu
 
 c) Substâncias que afectam favoravelmente o ambiente;
 
-d) Outros aditivos zootécnicos.
+d) Outros aditivos zootécnicos;
+
+e) Estabilizadores da condição fisiológica: substâncias ou, quando aplicável, microrganismos que, quando administrados a animais saudáveis, afetam favoravelmente a sua condição fisiológica, incluindo a sua resistência a fatores de *stress*.

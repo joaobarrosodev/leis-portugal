@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
 | 2010-09-01 | REGULAMENTO (CE) N. o 767/2009 |
 | 2015-03-23 | REGULAMENTO (UE) 2015/327 DA COMISSÃO de 2 de março de 2015 |
+| 2019-07-03 | REGULAMENTO (UE) 2015/2294 e mais 1 ato |
