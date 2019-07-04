@@ -64,8 +64,6 @@
 
 [Artigo 19.º — Disposições transitórias](artigo-0019.md)
 
-[Artigo 20.º — Alteração do Regulamento (CE) n.º 713/2009](artigo-0020.md)
-
 [Artigo 21.º — Alteração do Regulamento (CE) n.º 714/2009](artigo-0021.md)
 
 [Artigo 22.º — Alteração do Regulamento (CE) n.º 715/2009](artigo-0022.md)
@@ -178,28 +176,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0001)) Diretiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de junho de 2003, que estabelece regras comuns para o mercado interno de gás natural (JO L 176 de 15.7.2003, p. 57).
+> ([^1^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de junho de 2003, que estabelece regras comuns para o mercado interno de gás natural (JO L 176 de 15.7.2003, p. 57).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1228/2003 do Parlamento Europeu e do Conselho, de 26 de junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade (JO L 176 de 15.7.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (CE) n.º 1228/2003 do Parlamento Europeu e do Conselho, de 26 de junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade (JO L 176 de 15.7.2003, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0003)) JO L 162 de 22.6.2007, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 162 de 22.6.2007, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0004)) JO L 210 de 31.7.2006, p. 25
+> ([^4^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 210 de 31.7.2006, p. 25
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0005)) JO L 115 de 25.4.2013, p. 39.».
+> ([^*1^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 115 de 25.4.2013, p. 39.»;
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0006)) JO L 115 de 25.4.2013, p. 39.»;
+> ([^*2^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 55 de 28.2.2011, p. 13.».
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0007)) JO L 55 de 28.2.2011, p. 13.».
+> ([^*3^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 115 de 25.4.2013, p. 39.»;
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0008)) JO L 115 de 25.4.2013, p. 39.»;
+> ([^5^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Sob reserva e a contar da data de adesão da Croácia.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0009)) Sob reserva e a contar da data de adesão da Croácia.
+> ([^6^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Sem prejuízo e a contar da data de adesão da Croácia.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0010)) Sem prejuízo e a contar da data de adesão da Croácia.
+> ([^7^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 140 de 5.6.2009, p. 114.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0011)) JO L 140 de 5.6.2009, p. 114.
+> ([^8^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 295 de 12.11.2010, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0012)) JO L 295 de 12.11.2010, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/ece56b47-63c4-45f2-a096-848637ebcc47.0015.02/DOC_1#src.E0014)) Ver página 39 do presente Jornal Oficial.
+> ([^9^](http://publications.europa.eu/resource/cellar/193291c7-c028-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0014)) Ver página 39 do presente Jornal Oficial.
