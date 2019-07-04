@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-08-14 | Regulamento (CE) n. o 713/2009 do Parlamento Europeu e do Conselho, de 13 de Julho de 2009 |
 | 2013-06-01 | REGULAMENTO (UE) N. o 347/2013 |
+| 2019-07-04 | leis-portugal (ato por identificar) |
