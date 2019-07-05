@@ -1,0 +1,3 @@
+###### Artigo 7.º — Apoios em sede de políticas ativas
+
+Aos destinatários da presente medida, bem como aos elementos do seu agregado familiar, mediante inscrição como desempregado no IEFP, I. P., é garantido o acesso às respostas de política ativa de emprego e formação profissional, prevendo-se desde já a sua elegibilidade no âmbito das medidas Contrato-Emprego e Estágios Profissionais, nos termos dispostos na alínea d) do n.º 2 do artigo 6.º da Portaria n.º 34/2017, de 18 de janeiro, alterada pela Portaria n.º 95/2019, de 29 de março, e na alínea l) do n.º 1 do artigo 3.º da Portaria n.º 131/2017, de 7 de abril, retificada pela Declaração de Retificação n.º 15/2017, de 27 de abril, e alterada Portaria n.º 70/2019, de 27 de fevereiro.
