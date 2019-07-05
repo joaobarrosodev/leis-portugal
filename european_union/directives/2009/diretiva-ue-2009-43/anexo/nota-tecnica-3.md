@@ -1,4 +1,4 @@
-#### Nota técnica
+### Nota técnica
 
 *Um 'co-cristal explosivo' é um material sólido constituído por uma estrutura tridimensional ordenada de duas ou mais moléculas explosivas, sendo que pelo menos uma delas é especificada no ponto ML8.a.*
 
@@ -16,9 +16,9 @@ c. 260 segundos para "propergol" metalizado;
 
 3. "Propergóis" com uma constante de força superior a 1 200 kJ/kg;
 
-4. "Propergóis" que possam manter uma velocidade de combustão linear estável superior a 38 mm/s em condições padrão (medida sob a forma de um fio único inibido) de pressão – 6,89 MPa (68,9 bar) – e temperatura – 294 K (21°C);
+4. "Propergóis" que possam manter uma velocidade de combustão linear estável superior a 38 mm/s em condições padrão (medida sob a forma de um fio único inibido) de pressão – 6.89 MPa (68.9 bar) – e temperatura – 294 K (21 °C);
 
-5. "Propergóis" vazados de base dupla modificados com elastómeros (EMCBD) com extensibilidade sob tensão máxima superior a 5% a 233 K (-40 °C);
+5. "Propergóis" vazados de base dupla modificados com elastómeros (EMCBD) com extensibilidade sob tensão máxima superior a 5 % a 233 K (– 40 °C);
 
 6. Qualquer "propergol" que contenha substâncias referidas no ponto ML8.a.;
 
@@ -28,7 +28,9 @@ c. "Produtos pirotécnicos", combustíveis e substâncias com eles relacionadas 
 
 1. Combustíveis para "aeronaves" especialmente formulados para fins militares;
 
-*Nota* *Os combustíveis para "aeronaves" abrangidos pelo ponto ML8.c.1. são os produtos acabados e não os seus constituintes.*
+*Nota 1* *O ponto ML8.c.1 não abrange os seguintes combustíveis para "aeronaves": JP-4, JP-5, e JP-8.*
+
+*Nota 2* *Os combustíveis para "aeronaves" abrangidos pelo ponto ML8.c.1. são os produtos acabados e não os seus constituintes.*
 
 2. Alano (hidreto de alumínio) (CAS 7784-21-6);
 
@@ -46,7 +48,7 @@ b. Homólogos de boranos, como se segue:
 
 4. Hidrazina e seus derivados, como se segue (ver também os pontos ML8.d.8. e ML8.d.9. para os derivados oxidantes da hidrazina):
 
-a. Hidrazina (CAS 302-01-2) em concentrações iguais ou superiores a 70%;
+a. Hidrazina (CAS 302-01-2) em concentrações iguais ou superiores a 70 %;
 
 b. Monometil hidrazina (CAS 60-34-4);
 
@@ -56,7 +58,7 @@ d. Dimetil hidrazina assimétrica (CAS 57-14-7);
 
 *Nota* *O ponto ML8.c.4.a. não abrange as 'misturas' de hidrazina especialmente formuladas para fins de controlo da corrosão.*
 
-5. Combustíveis metálicos, 'misturas' de combustíveis ou 'misturas' "pirotécnicas", constituídos por partículas esféricas, atomizadas, esferoidais, em flocos ou trituradas, fabricados com materiais que contenham 99% ou mais de qualquer dos seguintes componentes:
+5. Combustíveis metálicos, 'misturas' de combustíveis ou 'misturas' "pirotécnicas", constituídos por partículas esféricas, atomizadas, esferoidais, em flocos ou trituradas, fabricados com materiais que contenham 99 % ou mais de qualquer dos seguintes componentes:
 
 a. Metais, como se segue, e suas 'misturas':
 
@@ -68,19 +70,19 @@ b. 'Misturas' que contenham um dos seguintes componentes:
 
 1. Zircónio (CAS 7440-67-7), magnésio (CAS 7439-95-4) ou suas ligas de granulometria inferior a 60 μm; ou
 
-2. Combustíveis de boro (CAS 7440-42-8) ou carboneto de boro (CAS 12069-32-8) com um grau de pureza igual ou superior a 85% e de granulometria inferior a 60 μm;
+2. Combustíveis de boro (CAS 7440-42-8) ou carboneto de boro (CAS 12069-32-8) com um grau de pureza igual ou superior a 85 % e de granulometria inferior a 60 μm;
 
 *Nota 1* *O ponto ML8.c.5. abrange os "explosivos" e combustíveis, quer os metais ou ligas se encontrem ou não encapsulados em alumínio, magnésio, zircónio ou berílio.*
 
 *Nota 2* *O ponto ML8.c.5.b. só se aplica aos combustíveis metálicos sob a forma de partículas quando misturados com outras substâncias para formar uma 'mistura' concebida para fins militares, tal como lamas de "propergóis" líquidos, "propergóis" sólidos ou 'misturas' "pirotécnicas".*
 
-*Nota 3* *O ponto ML8.c.5.b.2. não abrange o boro e o carboneto de boro enriquecidos com boro 10 (teor total de boro 10 igual ou superior a 20%).*
+*Nota 3* *O ponto ML8.c.5.b.2. não abrange o boro e o carboneto de boro enriquecidos com boro 10 (teor total de boro 10 igual ou superior a 20 %).*
 
 6. Materiais militares que contenham gelificantes para combustíveis hidrocarbonados especialmente formulados para emprego em lança-chamas ou em munições incendiárias, tais como estearatos metálicos (por exemplo, Octol (CAS 637-12-7)) ou palmitatos;
 
 7. Percloratos, cloratos e cromatos compostos com pós metálicos ou outros componentes combustíveis altamente energéticos;
 
-8. Pó esférico ou esferoidal de alumínio (CAS 7429-90-5), de granulometria igual ou inferior a 60 μm, e fabricado com materiais que contenham 99% de alumínio ou mais;
+8. Pó esférico ou esferoidal de alumínio (CAS 7429-90-5), de granulometria igual ou inferior a 60 μm, e fabricado com materiais que contenham 99 % de alumínio ou mais;
 
 9. Subhidreto de titânio (TiHn) de estequiometria equivalente a n = 0,65 a 1,68;
 
@@ -88,9 +90,9 @@ b. 'Misturas' que contenham um dos seguintes componentes:
 
 a. Combustíveis mistos que contêm combustíveis sólidos e líquidos, como a pasta de boro, com densidade de energia por massa igual ou superior a 40 MJ/kg;
 
-b. Outros combustíveis e aditivos para combustíveis de alta densidade de energia (ex. cubano, soluções iónicas, JP-7, JP-10), com densidade de energia por volume igual ou superior a 37,5 GJ/m^3^, à temperatura de 293 K (20°C) e à pressão de 1 atmosfera (101,325 kPa);
+b. Outros combustíveis e aditivos para combustíveis de alta densidade de energia (ex. cubano, soluções iónicas, JP-7, JP-10), com densidade de energia por volume igual ou superior a 37,5 GJ/m^3^, à temperatura de 293 K (20 °C) e à pressão de 1 atmosfera (101,325 kPa);
 
-*Nota* *O ponto ML8.c.10.b. não abrange os combustíveis JP-4, JP-8, os combustíveis fósseis refinados e biocombustíveis, nem os combustíveis destinados a motores aprovados para utilização na aviação civil.*
+*Nota* *O ponto ML8.c.10.b. não abrange os combustíveis fósseis refinados ou biocombustíveis, nem os combustíveis destinados a motores aprovados para utilização na aviação civil.*
 
 11. Materiais "pirotécnicos" e pirofóricos, tais como:
 
@@ -100,7 +102,7 @@ b. Misturas de magnésio, politetrafluoretileno (PTFE) e um copolímero de diflu
 
 12. Misturas de combustíveis, misturas "pirotécnicas" ou "materiais energéticos" que não estejam especificados no ponto ML8 e que tenham todas as seguintes características:
 
-a. Contendo mais de 0,5% de partículas dos seguintes elementos:
+a. Contendo mais de 0,5 % de partículas dos seguintes elementos:
 
 1. Alumínio;
 
@@ -116,7 +118,7 @@ a. Contendo mais de 0,5% de partículas dos seguintes elementos:
 
 b. Partículas especificadas no ponto ML8.c.12.a. de dimensão inferior a 200 nm em qualquer direção; e
 
-c. Partículas especificadas no ponto ML8.c.12.a. com teor de metal igual ou superior a 60%;
+c. Partículas especificadas no ponto ML8.c.12.a. com teor de metal igual ou superior a 60 %;
 
 d. Oxidantes a seguir indicados e suas 'misturas':
 
@@ -132,9 +134,9 @@ b. Oxigénio; ou
 
 c. Azoto;
 
-*Nota 1* *O ponto ML8.d.3. não abrange o trifluoreto de cloro (CAS 7790-91-2).*
+*Nota 1* *O ponto ML8.d.3 não abrange o trifluoreto de cloro (CAS 7790-91-2).*
 
-*Nota 2* *O ponto ML8.d.3. não abrange o trifluoreto de azoto (CAS 7783-54-2) no estado gasoso.*
+*Nota 2* *O ponto ML8.d.3 não abrange o trifluoreto de azoto (CAS 7783-54-2) no estado gasoso.*
 
 4. DNAD (1,3-dinitro-1,3-diazetidina) (CAS 78246-06-7);
 
@@ -152,7 +154,7 @@ c. Azoto;
 
 *Nota:* *O ponto ML8.d.10 não abrange o ácido nítrico fumante não inibido.*
 
-e. Agentes ligantes, plastizantes, monómeros e polímeros, como se segue:
+e. Agentes ligantes, plastizantes, monómeros e polímeros, como se segue: AMMO (azidometilmetiloxetano e seus polímeros):
 
 1. AMMO (azidometilmetiloxetano e seus polímeros) (CAS 90683-29-7) (ver também o ponto ML8.g.1. para os seus "precursores");
 
@@ -186,27 +188,29 @@ e. Grupos difluoroamino;
 
 11. GAP (polímero de glicidilazida) (CAS 143178-24-9) e seus derivados;
 
-12. PHBT (polibutadieno com um grupo hidroxi terminal) tendo uma funcionalidade hidroxi igual ou superior a 2,2 e inferior ou igual a 2,4, um valor hidroxi inferior a 0,77 meq/g, e uma viscosidade a 30°C inferior a 47 poise (CAS 69102-90-5);
+12. PHBT (polibutadieno com um grupo hidroxi terminal) tendo uma funcionalidade hidroxi igual ou superior a 2,2 e inferior ou igual a 2,4, um valor hidroxi inferior a 0,77 meq/g, e uma viscosidade a 30 °C inferior a 47 poise (CAS 69102-90-5);
 
 13. Poli(epiclorohidrina) com a função álcool de peso molecular inferior a 10 000, como se segue:
 
 a. Poli(epiclorohidrina diol);
 
-b. Poli(epiclorohidrina triol);
+b. Poli(epiclorohidrina triol)
 
 14. NENA (compostos de nitratoetilnitramina) (CAS 17096-47-8, 85068-73-1, 82486-83-7, 82486-82-6 e 85954-06-9);
 
 15. PGN (poly-GLYN, poliglicidilnitrato ou poli(nitratometil oxirano) (CAS 27814-48-8);
 
-16. Poli-NIMMO (poli nitratometilmetiloxetano), poli-NMMO ou poli (3-nitratometil, 3-metil oxetano) (CAS 84051-81-0);
+16. Poli-NIMMO (poli(nitratometilmetiloxetano), poli-NMMO ou poli(3-nitratometil, 3-metil oxetano)) (CAS 84051-81-0);
 
 17. Polinitro-ortocarbonatos;
 
 18. TVOPA (1,2,3-tris[1,2-bis(difluoroamino)etoxi] propano ou aduto de tris vinoxi-propano) (CAS 53159-39-0);
 
-19. 4,5 diazidometil-2-metil-1,2,3-triazol (iso– DAMTR);
+19. 4,5 diazidometil-2-metil-1,2,3-triazol (iso-DAMTR);
 
 20. PNO (Poli(3-nitrato oxetano));
+
+21. TMETN (trinitrato de trimetiloletano) (CAS 3032-55-1);
 
 f. "Aditivos", como se segue:
 
@@ -226,7 +230,7 @@ c. Ácidos ferrocenocarboxílicos e ésteres de ácido ferrocenocarboxílico;
 
 d. n-butil-ferroceno (CAS 31904-29-7);
 
-e. Outros derivados poliméricos do ferroceno obtidos por adição que não estejam especificados no ponto ML8.f.4;
+e. Outros derivados poliméricos do ferroceno obtidos por adição que não estejam especificados no ponto ML8.f.4.;
 
 f. Etilferroceno (CAS 1273-89-8);
 
@@ -246,9 +250,9 @@ m. Dibutilferroceno (CAS 1274-08-4);
 
 n. Dihexilferroceno (CAS 93894-59-8);
 
-o. Acetilferroceno (CAS 1271-55-2)/1,1’-diacetilferroceno (CAS 1273-94-5);
+o. Acetilferroceno (CAS 1271-55-2)/1,1′-diacetilferroceno (CAS 1273-94-5);
 
-5. Beta resorcilato de chumbo (CAS 20936-32-7);
+5. Beta-resorcilato de chumbo (CAS 20936-32-7) ou beta-resorcilato de cobre (CAS 70983-44-7);
 
 6. Citrato de chumbo (CAS 14450-60-3);
 
@@ -260,7 +264,7 @@ o. Acetilferroceno (CAS 1271-55-2)/1,1’-diacetilferroceno (CAS 1273-94-5);
 
 10. Estanato de chumbo (CAS 12036-31-6);
 
-11. MAPO (óxido de fosfina tris-1-(2-metil) aziridinil) (CAS 57-39-6); BOBBA 8 (óxido de fosfina bis (2-metil aziridinil) 2-(2-hidroxipropanoxi) propilamino); e outros derivados do MAPO;
+11. MAPO (óxido de fosfina tris-1-(2-metil)aziridinil) (CAS 57-39-6); BOBBA 8 (óxido de fosfina bis (2-metil aziridinil) 2-(2-hidroxipropanoxi) propilamino); e outros derivados do MAPO;
 
 12. Metil BAPO (óxido de fosfina bis(2-metil aziridinil) metilamino) (CAS 85068-72-0);
 
@@ -270,7 +274,7 @@ o. Acetilferroceno (CAS 1271-55-2)/1,1’-diacetilferroceno (CAS 1273-94-5);
 
 15. Agentes de ligação organo metálicos, como se segue:
 
-a. Neopentil [dialil] oxi, tri [dioctil] fosfato titanato (CAS 103850-22-2); também designado por titânio IV, 2,2[bis 2-propenolato-metil, butanolato, tris (dioctil) fosfato] (CAS 110438-25-0); ou LICA 12 (CAS 103850-22-2);
+a. Neopentil[dialil]oxi, tri[dioctil]fosfato titanato (CAS 103850-22-2); também designado por titânio IV, 2,2[bis 2-propenolato-metil, butanolato, tris(dioctil)fosfato] (CAS 110438-25-0); ou LICA 12 (CAS 103850-22-2);
 
 b. Titânio IV, [(2-propenolato-1) metil, n-propanolatometil] butanolato-1, tris[dioctil]pirofosfato ou KR3538;
 
@@ -290,11 +294,11 @@ b. Amidas de aziridina polivalentes com reforço isoftálico, trimésico, isocia
 
 *b.* *2,4,6-tris(2-etil-1-aziridinil)-1,3,5-triazina (HX-874) (CAS 18924-91-9);*
 
-*c.* *1,1'-trimetil-adipoílo-bis(2-etilaziridina) (HX-877) (CAS 7146-62-2).*
+*c.* *1,1′-trimetil-adipoílo-bis(2-etilaziridina) (HX-877) (CAS 71463-62-2).*
 
 18. Propilenoimina (2-metilaziridina) (CAS 75-55-8);
 
-19. Óxido férrico superfino (Fe2O3) (CAS 1317-60-8) com uma superfície específica superior a 250 m^2^/g e uma granulometria média igual ou inferior a 3,0 nm;
+19. Óxido férrico superfino (Fe2O3) (CAS 1317-60-8) com uma superfície específica superior a 250 m^2^/g e uma granulometria média igual ou inferior a 3.0 nm;
 
 20. TEPAN (tetraetileno pentaamina acrilonitrilo) (CAS 68412-45-3); cianoetil poliaminas e seus sais;
 
@@ -346,7 +350,7 @@ g. Tântalo;
 
 h. Tungsténio;
 
-i. Molibdénio; ou
+i. Molibdénio: ou
 
 j. Háfnio;
 

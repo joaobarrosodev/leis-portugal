@@ -1,14 +1,14 @@
-#### Notas técnicas
+### Notas técnicas
 
 *1.* *Os 'materiais reativos' são concebidos por forma a produzir uma reação exotérmica exclusivamente quando submetidos a taxas de corte elevadas e para serem utilizados como forros ou invólucros de ogivas.*
 
 *2.* *Os pós de 'materiais reativos' são produzidos, por exemplo, por um processo de moagem em moinho de bolas de alta energia.*
 
-*3.* *As configurações de "materiais reativos" são produzidas, por exemplo, por um processo de sinterização seletiva a laser.*
+*3.* *As configurações de 'materiais reativos' são produzidas, por exemplo, por um processo de sinterização seletiva a laser.*
 
 *Nota 1* *O ponto ML8 não abrange as seguintes substâncias, a não ser quando compostas ou misturadas com "materiais energéticos" mencionados no ponto ML8.a. ou pós metálicos referidos no ponto ML8.c.:*
 
-*a.* *Pierato de amónio (CAS 131-74-8);*
+*a.* *Picrato de amónio (CAS 131-74-8);*
 
 *b.* *Pólvora negra;*
 
@@ -52,7 +52,7 @@
 
 *v.* *2,4,6-trinitroresorcinol (ácido estífnico) (CAS 82-71-3);*
 
-*w.* *Dietildifenilureia (CAS 85-98-3); dimetildifenilureia (CAS 611-92-7); metiletildifenil ureia [Centralites];*
+*w.* *Dietildifenilureia (CAS 85-98-3); Dimetildifenilureia (CAS 611-92-7); metiletildifenil ureia [Centralites];*
 
 *x.* *N,N-difenilureia (difenilureia assimétrica) (CAS 603-54-3);*
 
@@ -64,18 +64,30 @@
 
 *bb.* *4-nitrodifenilamina (4-NDPA) (CAS 836-30-6);*
 
-*cc.* *2,2-dinitropropanol (CAS 918-52-5);*
+*cc.* *2,2-dinitropropil (CAS 918-52-5);*
 
 *dd.* *Nitroguanidina (CAS 556-88-7) (ver o ponto 1C011.d. da Lista de Produtos e Tecnologias de Dupla Utilização da UE).*
 
-*Nota 2* *O ponto ML8. não se aplica ao perclorato de amónio (ML8.d.2.), ao NTO (ML8.a.18.) nem ao catoceno (ML8.f.4.b.), que preencham todos os seguintes critérios:*
+*Nota 2* *O ponto ML8. não se aplica ao perclorato de amónio (ML8.d.2), ao NTO (ML8.a.18.) ou ao catoceno (ML8.f.4.b.) que preencham todos os seguintes critérios:*
 
 *a.* *Especialmente configurados e formulados para dispositivos de produção de gás para uso civil;*
 
 *b.* *Compostos ou misturados, com agentes ligantes ou plastizantes termoendurecidos não ativos, e de massa inferior a 250 g;*
 
-*c.* *Que tenham um máximo de 80% de perclorato de amónio (ML8.d.2.) na sua massa de material ativo;*
+*c.* *Que tenham um máximo de 80 % de perclorato de amónio (ML8.d.2.) na sua massa de material ativo;*
 
 *d.* *Que tenham no máximo 4 g de NTO (ML8.a.18.); e*
 
 *e.* *Que tenham no máximo 1 g de catoceno (ML8.f.4.b.).*
+
+ML9**Navios de guerra (de superfície ou submarinos), equipamento naval especializado, acessórios, componentes e outros navios de superfície, como se segue:**
+
+*N.B.* *Para os indicadores de rumo e equipamentos de navegação, ver ponto ML11.*
+
+a. Navios e componentes, como se segue:
+
+1. Navios (de superfície ou submarinos) especialmente concebidos ou modificados para fins militares, independentemente do seu estado atual de reparação ou operação, quer disponham ou não de sistemas de lançamento de armas ou blindagem, bem como cascos ou partes de cascos para tais navios, e seus componentes especialmente concebidos para uso militar;
+
+2. Navios de superfície para além dos especificados em ML9.a.1., com um dos seguintes elementos fixados ou integrados no navio:
+
+a. Armas automáticas especificadas em ML1, ou armas especificadas em ML2, ML4, ML12 ou ML19, ou 'suportes' ou pontos de fixação para armas de calibre igual ou superior a 12,7 mm;

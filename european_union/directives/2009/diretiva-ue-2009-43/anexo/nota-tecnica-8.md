@@ -14,12 +14,12 @@ j. Oficinas móveis especialmente concebidas ou 'modificadas' para reparação e
 
 k. Geradores de campanha especialmente concebidos ou 'modificados' para uso militar;
 
-l. Contentores especialmente concebidos ou 'modificados' para uso militar;
+l. Contentores intermodais ISO ou carroçarias amovíveis (ou seja, caixas móveis), especialmente concebidos ou alterados para uso militar;
 
 m. Transbordadores que não estejam abrangidos por outros pontos da Lista Militar Comum da União Europeia, pontes e pontões, especialmente concebidos para uso militar;
 
 n. Modelos de ensaio especialmente concebidos para o "desenvolvimento" dos artigos abrangidos pelos pontos ML4, ML6, ML9 ou ML10;
 
-o. Equipamento de proteção contra "laser" (ou seja, de proteção ocular e proteção de sensores) especialmente concebido para uso militar;
+o. Equipamento de proteção a "laser" (ou seja, de proteção ocular ou proteção de sensores) especialmente concebido para uso militar;
 
-p. "Pilhas de combustível" especialmente concebidas ou 'modificadas' para uso militar, com exceção das abrangidas por outros pontos da Lista Militar Comum da União Europeia;
+p. "Pilhas de combustível" especialmente concebidas ou 'modificadas' para uso militar, com exceção das abrangidas por outros pontos da Lista Militar Comum da União Europeia.

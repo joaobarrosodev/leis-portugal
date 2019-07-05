@@ -1,4 +1,4 @@
-#### Notas técnicas
+### Notas técnicas
 
 *1.* *Para efeitos do ponto ML8, excluindo o ponto ML8.c.11. ou o ponto ML8.c.12., entende-se por 'mistura' uma composição de duas ou mais substâncias em que pelo menos uma está incluída nos subpontos do ponto ML8.*
 
@@ -26,7 +26,7 @@ a. "Explosivos" a seguir indicados e suas 'misturas':
 
 9. DDPO (2,6-diamino-3,5-dinitropirazina-1-óxido, PZO) (CAS 194486-77-6);
 
-10. DIPAM (3,3'-diamino-2,2',4,4',6,6'-hexanitrobifenilo ou dipicramida) (CAS 17215-44-0);
+10. DIPAM (3,3′-diamino-2,2′,4,4′,6,6′-hexanitrobifenilo ou dipicramida) (CAS 17215-44-0);
 
 11. DNGU (DINGU ou dinitroglicolurilo) (CAS 55510-04-8);
 
@@ -110,7 +110,7 @@ b. ADHTDN (4-amino-3,5-dihidrazino-1,2,4-triazol dinitramida) (CAS 1614-08-0);
 
 c. ADNT (1-amino-3,5-dinitro-1,2,4-triazol);
 
-d. BDNTA ([bis-dinitrotriazol] amina);
+d. BDNTA ([bis-dinitrotriazol]amina);
 
 e. DBT (3,3′-dinitro-5,5-bi-1,2,4-triazol) (CAS 30003-46-4);
 
@@ -144,10 +144,12 @@ a. BTAT (Bis(2,2,2-trinitroetil)-3,6-diaminotetrazina);
 
 b. LAX-112 (3,6-diamino-1,2,4,5-tetrazina-1,4-dióxido);
 
-39. Material energético iónico com ponto de fusão entre os 343 K (70°C) e os 373 K (100°C) e uma velocidade de detonação superior a 6 800 m/s ou uma pressão de detonação superior a 18 GPa (180 kbar);
+39. Material energético iónico com ponto de fusão entre os 343 K (70 °C) e os 373 K (100 °C) e uma velocidade de detonação superior a 6 800 m/s ou uma pressão de detonação superior a 18 GPa (180 kbar);
 
 40. BTNEN (Bis(2,2,2-trinitroetil)-nitramina) (CAS 19836-28-3);
 
-41. FTDO (5,6-(3',4'-furazano)– 1,2,3,4-tetrazina-1,3-dióxido);
+41. FTDO (5,6-(3′,4′-furazano)-1,2,3,4-tetrazina-1,3-dióxido);
 
-*Nota* *O ponto ML8a. inclui 'co-cristais explosivos'.*
+42. EDNA (etilenodinitramina) (CAS 505-71-5);
+
+*Nota* *O ponto ML8a. inclui 'cocristais explosivos'.*

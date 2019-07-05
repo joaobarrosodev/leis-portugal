@@ -1,4 +1,4 @@
-#### Notas técnicas
+### Notas técnicas
 
 *1.* *'Proteção contra agentes QBRN' é um espaço interior autónomo que contém elementos como sistemas de sobrepressurização, isolamento ou ventilação, aberturas de ventilação limitadas com filtros QBRN e pontos de acesso reservado que incorporam trincos pneumáticos.*
 
@@ -16,15 +16,11 @@ d. Sistemas ativos anti-armas especificados em ML4.b., ML5.c. ou ML11.a. com uma
 
 b. Motores e sistemas de propulsão, como se segue, especialmente concebidos para uso militar e seus componentes, especialmente concebidos para uso militar:
 
-1. Motores diesel especialmente concebidos para submarinos e com todas as seguintes características:
-
-a. Potência igual ou superior a 1,12 MW (1 500 CV); e
-
-b. Velocidade de rotação igual ou superior a 700 rpm;
+1. Motores diesel especialmente concebidos para submarinos;
 
 2. Motores elétricos especialmente concebidos para submarinos que possuam todas as seguintes características:
 
-a. Potência superior a 0,75 MW (1 000 CV);
+a. Potência superior a 0.75 MW (1 000 CV);
 
 b. Inversão rápida;
 
@@ -34,8 +30,8 @@ d. Totalmente fechados;
 
 3. Motores diesel não magnéticos que possuam todas as seguintes características:
 
-a. potência igual ou superior a 37,3 kW (50 CV); e
+a. Potência igual ou superior a 37.3 kW (50 CV); e
 
-b. massa de material não magnético superior a 75% do total da sua massa;
+b. Massa de material não magnético superior a 75 % do total da sua massa;
 
 4. Sistemas de 'propulsão independente do ar atmosférico' (AIP) especialmente concebidos para submarinos;
