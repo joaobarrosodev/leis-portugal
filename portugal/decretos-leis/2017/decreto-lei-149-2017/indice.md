@@ -70,4 +70,6 @@
 
 [Artigo 29.º — Entrada em vigor](artigo-0029.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 27.º)](anexo/anexo.md)

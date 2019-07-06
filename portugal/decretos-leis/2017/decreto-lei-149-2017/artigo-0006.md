@@ -28,4 +28,6 @@ c) Atividades em instituições de ensino superior, designadamente as atividades
 
 11 - Todos os estudos, pareceres, projetos e serviços de consultoria, bem como quaisquer outros trabalhos especializados e decorrentes da representação judiciária e mandato forense que sejam realizados por consultores do JurisAPP são considerados como pertencendo ao Estado, não cabendo aos consultores qualquer remuneração acrescida ou outro direito, incluindo direitos de propriedade intelectual.
 
-12 - A remuneração do consultor principal corresponde ao nível remuneratório n.º 47 e a remuneração do consultor associado corresponde ao nível remuneratório n.º 39 da tabela remuneratória única dos trabalhadores que exercem funções públicas.
+12 - As remunerações do consultor sénior, do consultor coordenador, do consultor principal e do consultor associado correspondem, respetivamente, aos níveis remuneratórios n.os 79, 68, 47 e 39 da tabela remuneratória única dos trabalhadores que exercem funções públicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2019-122960394), em vigor a partir de 2019-07-06

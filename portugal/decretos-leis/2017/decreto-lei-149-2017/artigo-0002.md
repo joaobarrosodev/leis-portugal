@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Missão e atribuições
 
-1 - O JurisAPP tem por missão prestar consultoria, assessoria e aconselhamento jurídicos, bem como informação jurídica em matéria de contratação pública, procedimentos contraordenacionais e procedimentos disciplinares, aos membros do Governo, ficando, igualmente, responsável por assegurar a representação em juízo do Conselho de Ministros, do Primeiro-Ministro e de qualquer outro membro do Governo organicamente integrado na Presidência do Conselho de Ministros ou que beneficie dos respetivos serviços partilhados.
+1 - O JurisAPP tem por missão prestar consultoria, assessoria e aconselhamento jurídicos, bem como informação jurídica em matéria de contratação pública, procedimentos contraordenacionais e procedimentos disciplinares, aos membros do Governo, ficando, igualmente, responsável por assegurar a representação em juízo do Conselho de Ministros, do Primeiro-Ministro e de qualquer outro membro do Governo organicamente integrado na Presidência do Conselho de Ministros ou que beneficie dos respetivos serviços partilhados, incluindo nos processos que correm perante o Tribunal Constitucional e o Tribunal de Contas.
 
 2 - O JurisAPP prossegue as seguintes atribuições:
 
@@ -33,3 +33,5 @@ m) Exercer as demais atribuições que lhe sejam cometidas por lei ou por regula
 n) Gerir o DIGESTO - Sistema Integrado de Tratamento da Informação Jurídica, assegurando o tratamento da informação legislativa e jurídica de base e a PCMLEX.
 
 3 - Para efeitos do disposto na parte final da alínea a) do número anterior, os pedidos de intervenção do JurisAPP, apresentados por membros do Governo, pelos respetivos gabinetes ou por serviços e organismos integrados nas diversas áreas governativas, devem ser dirigidos ao membro do Governo responsável pela direção do JurisAPP.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 91/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/91-2019-122960394), em vigor a partir de 2019-07-06
