@@ -200,7 +200,7 @@
 
 [7. INCIDENTES E ACIDENTES DE FUNCIONAMENTO, INCÊNDIOS E ACIDENTES COM PESSOAS](anexo-vi/7-incidentes-e-acidentes-de-funcionamento-incendios-e-aciden.md)
 
-[8. TESTES LINGUÍSTICOS](anexo-vi/8-testes-linguisticos.md)
+[8. LÍNGUAS](anexo-vi/8-linguas.md)
 
 ## ANEXO VII
 
@@ -208,36 +208,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0001)) JO C 221 de 8.9.2005, p. 64.
+> ([^1^](http://publications.europa.eu/resource/cellar/939b6fae-b85c-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 75 de 15.3.2001, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2004/49/CE.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0002)) JO C 71 de 22.3.2005, p. 26.
+> ([^2^](http://publications.europa.eu/resource/cellar/939b6fae-b85c-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 164 de 30.4.2004, p. 1. Rectificação no JO L 220 de 21.6.2004, p. 3.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 28 de Setembro de 2005 (JO C 227 E de 21.9.2006, p. 464), posição comum do Conselho de 14 de Setembro de 2006 (JO C 289 E de 28.11.2006, p. 42), posição do Parlamento Europeu de 18 de Janeiro de 2007 (ainda não publicada no Jornal Oficial), resolução legislativa do Parlamento Europeu de 25 de Setembro de 2007 e decisão do Conselho de 26 de Setembro de 2007.
+> ([^3^](http://publications.europa.eu/resource/cellar/939b6fae-b85c-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 199 de 31.7.1985, p. 56.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0004)) JO L 164 de 30.4.2004, p. 44. Rectificação no JO L 220 de 21.6.2004, p. 16.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0005)) JO L 237 de 24.8.1991, p. 25. Directiva com a última redacção que lhe foi dada pela Directiva 2006/103/CE (JO L 363 de 20.12.2006, p. 344).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0006)) JO L 195 de 27.7.2005, p. 18.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0007)) JO L 235 de 17.9.1996, p. 6. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão (JO L 141 de 2.6.2007, p. 63).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0008)) JO L 110 de 20.4.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2007/32/CE da Comissão.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0009)) JO L 281 de 23.11.1995, p. 31. Directiva alterada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0010)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0011)) JO L 255 de 30.9.2005, p. 22. Directiva com a última redacção que lhe foi dada pela Directiva 2006/100/CE do Conselho (JO L 363 de 20.12.2006, p. 141).
-
-> ([^12^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0012)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
-
-> ([^13^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0013)) JO C 321 de 31.12.2003, p. 1.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0014)) JO L 75 de 15.3.2001, p. 29. Directiva com a última redacção que lhe foi dada pela Directiva 2004/49/CE.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0015)) JO L 164 de 30.4.2004, p. 1. Rectificação no JO L 220 de 21.6.2004, p. 3.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0016)) JO L 199 de 31.7.1985, p. 56.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/3ded71ee-c12b-44d6-b450-c5ae736c53e5.0015.02/DOC_1#src.E0017)) Quadro Europeu Comum de Referência para as Línguas: Aprendizagem, ensino, avaliação, 2001 (Edições ASA — ISBN 972-41-27 46-X). Igualmente disponível no sítio *web* do CEDEFOP: http://www.cedefop.europa.eu/
+> ([^4^](http://publications.europa.eu/resource/cellar/939b6fae-b85c-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Em conformidade com o artigo 9.º da Diretiva (UE) 2016/798 do Parlamento Europeu e do Conselho, de 11 de maio de 2014, relativa à segurança ferroviária.
