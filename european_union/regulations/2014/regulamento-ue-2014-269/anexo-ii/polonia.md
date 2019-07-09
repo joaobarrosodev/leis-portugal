@@ -1,3 +1,3 @@
 #### POLÓNIA
 
-http://www.msz.gov.pl
+https://www.gov.pl/web/dyplomacja

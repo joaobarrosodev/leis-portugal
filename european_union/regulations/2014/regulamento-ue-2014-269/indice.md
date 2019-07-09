@@ -42,7 +42,7 @@
 
 ## ANEXO I
 
-### Lista das pessoas singulares e coletivas, entidades e organismos referidos no artigo 2 º
+### Lista das pessoas singulares e coletivas, entidades e organismos referidos no artigo 2.º
 
 [Pessoas](anexo-i/pessoas.md)
 
@@ -86,7 +86,7 @@
 
 [HUNGRIA](anexo-ii/hungria.md)
 
-[MALTA:](anexo-ii/malta.md)
+[MALTA](anexo-ii/malta.md)
 
 [PAÍSES BAIXOS](anexo-ii/paises-baixos.md)
 
@@ -94,7 +94,7 @@
 
 [POLÓNIA](anexo-ii/polonia.md)
 
-[PORTUGAL:](anexo-ii/portugal.md)
+[PORTUGAL](anexo-ii/portugal.md)
 
 [ROMÉNIA](anexo-ii/romenia.md)
 
@@ -107,5 +107,3 @@
 [SUÉCIA](anexo-ii/suecia.md)
 
 [REINO UNIDO](anexo-ii/reino-unido.md)
-
-[Endereço da Comissão Europeia para o envio das notificações:](anexo-ii/endereco-da-comissao-europeia-para-o-envio-das-notificacoes.md)

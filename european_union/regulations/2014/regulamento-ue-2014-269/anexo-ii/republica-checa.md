@@ -1,3 +1,3 @@
 #### REPÚBLICA CHECA
 
-http://www.mfcr.cz/mezinarodnisankce
+www.financnianalytickyurad.cz/mezinarodni-sankce.html

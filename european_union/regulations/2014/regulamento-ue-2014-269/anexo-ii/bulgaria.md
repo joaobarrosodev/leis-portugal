@@ -1,3 +1,3 @@
 #### BULGÁRIA
 
-http://www.mfa.bg/en/pages/135/index.html
+https://www.mfa.bg/en/101

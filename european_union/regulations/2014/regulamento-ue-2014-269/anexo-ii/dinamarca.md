@@ -1,3 +1,3 @@
 #### DINAMARCA
 
-http://um.dk/da/politik-og-diplomati/retsorden/sanktioner/
+http://um.dk/da/Udenrigspolitik/folkeretten/sanktioner/

@@ -1,3 +1,3 @@
-#### MALTA:
+#### MALTA
 
-http://www.doi.gov.mt/EN/bodies/boards/sanctions_monitoring.asp
+https://foreignaffairs.gov.mt/en/Government/SMB/Pages/Sanctions-Monitoring-Board.aspx

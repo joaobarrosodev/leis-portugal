@@ -1,3 +1,3 @@
 #### LUXEMBURGO
 
-http://www.mae.lu/sanctions
+https://maee.gouvernement.lu/fr/directions-du-ministere/affaires-europeennes/mesures-restrictives.html
