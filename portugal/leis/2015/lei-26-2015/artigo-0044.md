@@ -4,7 +4,7 @@
 
 2 - A comissão de peritos é composta por três peritos, competindo a cada parte designar o seu perito e os peritos assim designados devem escolher o outro perito, que atua como presidente da comissão de peritos.
 
-3 - Se uma das partes não designar o perito que lhe compete ou os peritos designados pelas partes não acordarem na escolha do perito presidente é aplicável o disposto no n.º 2 do artigo 42.º enquanto se mantiver a falta de designação ou escolha.
+3 - [Revogado].
 
 4 - O funcionamento da comissão de peritos é objeto de enquadramento regulamentar, a aprovar por portaria dos membros do Governo responsáveis pelas áreas da cultura e da economia.
 
@@ -16,9 +16,9 @@ b) A fixação, através de um procedimento individual, de um tarifário aplicá
 
 6 - A decisão deve ser proferida no prazo máximo de seis meses a contar da data da constituição da comissão de peritos.
 
-7 - As decisões da comissão de peritos são tomadas tendo em conta o disposto nos n.os 3 a 5 do artigo 38.º
+7 - As decisões da comissão de peritos são tomadas tendo em conta o disposto nos n.os 2 e 3 do artigo 38.º
 
-8 - A comissão de peritos fixa, nos termos da portaria referida no n.º 4, o montante pecuniário a pagar aos seus membros, o qual é suportado, em montantes iguais, pelas partes.
+8 - A comissão de peritos fixa o montante pecuniário a pagar aos seus membros, o qual é suportado em montantes iguais, pelas partes.
 
 9 - As decisões da comissão de peritos integram os tarifários gerais da entidade de gestão coletiva, sendo objeto de depósito nos termos do artigo 41.º
 
@@ -26,6 +26,8 @@ b) A fixação, através de um procedimento individual, de um tarifário aplicá
 
 11 - Sem prejuízo do disposto no n.º 4, aplica-se o disposto na lei da arbitragem voluntária em tudo o que não estiver regulado na presente lei.
 
-12 - Os conflitos a que se refere o n.º 1 podem ser também submetidos a centros de arbitragem voluntária tecnicamente competentes em direito da propriedade intelectual.
+12 - Os conflitos a que se refere o n.º 1 podem ser, alternativamente, dirimidos nos termos da lei da arbitragem voluntária, sem prejuízo do disposto nos n.os 7 e 9 do presente artigo e no n.º 5 do artigo 60.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2019 - Diário da República n.º 126/2019, Série I de 2019-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2019-122920907), em vigor a partir de 2019-07-09
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24

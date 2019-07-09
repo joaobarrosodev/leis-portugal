@@ -1,31 +1,23 @@
 ###### Artigo 29.º — Função social e cultural
 
-1 - As entidades de gestão coletiva constituídas em Portugal devem afetar uma percentagem não inferior a 5 % do conjunto das receitas de direitos cobradas, a:
+1 - As entidades de gestão coletiva constituídas em Portugal devem afetar uma percentagem não inferior a 5 % das suas receitas a atividades sociais e de assistência aos seus associados ou cooperadores, a ações de formação destes, promoção das suas obras, prestações e produtos, de incentivo à criação cultural e artística, com prioridade ao investimento em novos talentos, ações de prevenção, identificação e cessação de infrações lesivas de direito de autor e direitos conexos, desde que as mesmas não tenham por finalidade a obtenção de uma remuneração ou compensação equitativa sujeita à gestão da respetiva entidade de gestão coletiva, e ainda à divulgação dos direitos compreendidos no objeto da sua gestão.
 
-a) Atividades sociais e de assistência aos seus associados ou cooperadores;
+2 - As entidades de gestão coletiva devem garantir aos titulares de direitos que sejam seus membros a aplicação de critérios justos, objetivos e não discriminatórios na utilização das verbas afetas à função social e cultural previstas no número anterior, e a adequação dessa utilização às suas necessidades e interesses.
 
-b) Ações de formação em matéria de direito de autor e direitos conexos ou em outras áreas necessárias no âmbito do desempenho das funções dos seus membros;
+3 - Os titulares de direitos que não sejam membros, mas sejam representados pela entidade de gestão coletiva, podem aceder às ações:
 
-c) Promoção de obras, prestações e produtos;
+a) Relativas à função cultural previstas nas alíneas b) a g) do n.º 1, de acordo com critérios de equidade, não discriminação e transparência, nos termos e condições aprovados pela assembleia geral, que devem ser publicitados no respetivo sítio na Internet;
 
-d) Ações de incentivo à criação cultural e artística, com prioridade ao investimento em novos talentos;
+b) Relativas a atividades sociais e de assistência previstas na alínea a) do n.º 1, por decisão do órgão deliberativo destas entidades, de acordo com critérios objetivos definidos nos respetivos estatutos ou regulamentos aprovados em assembleia geral.
 
-e) Ações de prevenção, identificação e cessação de infrações lesivas de direito de autor e direitos conexos, excluindo o financiamento das atividades de licenciamento da entidade de gestão coletiva em causa;
-
-f) Investigação, divulgação e promoção da matéria do direito de autor e direitos conexos;
-
-g) Internacionalização do mercado de obras e prestações de origem nacional e cooperação internacional com vista ao desenvolvimento da gestão coletiva de direitos ao nível supra nacional.
-
-2 - As entidades de gestão coletiva devem garantir aos titulares de direitos por ela representados a aplicação de critérios justos, objetivos e não discriminatórios na utilização das verbas afetas à função social e cultural, e a adequação dessa utilização às suas necessidades e interesses.
-
-3 - Os titulares de direitos que não sejam membros ou representados da entidade de gestão coletiva podem aceder às ações previstas no n.º 1, de acordo com critérios de equidade, não discriminação e transparência, nos termos e condições aprovados pela assembleia geral, que devem ser publicitados no respetivo sítio na Internet.
-
-4 - (Revogado.)
+4 - As entidades de gestão coletiva estabelecem nos seus regulamentos tarifas especiais reduzidas, a aplicar a pessoas coletivas de fins não lucrativos, quando as respetivas atividades se realizem em local cujo acesso não seja remunerado.
 
 5 - Anualmente, as entidades de gestão coletiva tornam pública a informação sobre as atividades desenvolvidas, tendo em conta os fins previstos no n.º 1.
 
 6 - O disposto no n.º 1 não se aplica nos primeiros quatro anos de existência das entidades de gestão coletiva, contados a partir da data do seu registo.
 
 7 - Os termos e condições de utilização das verbas afetas à função social e cultural prevista no presente artigo são aprovados por portaria do membro do Governo responsável pela área da cultura.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 89/2019 - Diário da República n.º 126/2019, Série I de 2019-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2019-122920907), em vigor a partir de 2019-07-09.
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 100/2017 - Diário da República n.º 162/2017, Série I de 2017-08-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/100-2017-108041479), em vigor a partir de 2017-08-24
