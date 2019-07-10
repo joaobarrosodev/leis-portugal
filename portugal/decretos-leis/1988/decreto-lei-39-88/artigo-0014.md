@@ -16,6 +16,8 @@
 
 8 - A negligência é punida, nos casos referidos nos n.os 1, 2 e 3 deste artigo.
 
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393), em vigor a partir de 2019-07-10
+
 > Alterado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 23/2014 - Diário da República n.º 32/2014, Série I de 2014-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/23-2014-572446), em vigor a partir de 2014-04-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 121/2004 - Diário da República n.º 119/2004, Série I-A de 2004-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2004-270808), em vigor a partir de 2004-06-01
