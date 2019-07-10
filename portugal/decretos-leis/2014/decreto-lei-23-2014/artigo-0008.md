@@ -14,12 +14,28 @@ e) Numeração sequencial e, quando aplicável, categoria do lugar.
 
 2 - Não podem, em qualquer circunstância, ser disponibilizados lugares em número superior à lotação autorizada do recinto.
 
-3 - A classificação etária dos espetáculos deve ser exibida em lugar visível nos acessos a cada recinto de espetáculo.
+3 - A classificação etária dos espetáculos de natureza artística ou dos divertimentos públicos deve estar disponível de forma visível no respetivo sítio na Internet, bem como na área de acesso ao recinto.
 
 4 - A classificação etária pode determinar a redução do número de lugares em função do tipo de espetáculo.
 
-5 - Nas situações em que a totalidade dos bilhetes for comercializada ou disponibilizada, os locais de venda de bilhetes nos recintos de espetáculos, em agências ou postos de venda e as plataformas de venda eletrónica de bilhetes exploradas por empresas estabelecidas em território nacional, devem conter expressamente a informação de «lotação esgotada».
+5 - O promotor deve assegurar, para efeitos de fiscalização, os elementos previstos no n.º 1, nas situações em que o acesso seja efetuado através de:
 
-6 - O promotor do espetáculo deve negar a entrada de menores quando existam dúvidas sobre a idade face à classificação etária atribuída, avaliada pelos critérios comuns de aparência, e não se verifique o disposto no número seguinte.
+a) Leitor de bilhetes de código de barras;
 
-7 - A idade dos menores é atestada pela apresentação de documento comprovativo da idade invocada ou suprida pela responsabilização dos pais ou de um adulto identificado que os acompanhe.
+b) Leitor de cartões;
+
+c) Leitor de cartões de proximidade;
+
+d) Mecanismo de dispensa de bilhetes de banda magnética;
+
+e) Meio não titulado através de bilhete.
+
+6 - O promotor do espetáculo de natureza artística ou de divertimento público deve negar a entrada de menores quando existam dúvidas sobre a idade face à classificação etária atribuída, avaliada pelos critérios comuns de aparência, salvo quando acompanhados dos pais ou de um adulto, devidamente identificado, que se responsabilize.
+
+7 - Para efeito do número anterior, a idade dos menores é atestada pela apresentação de documento comprovativo da idade invocada.
+
+8 - O promotor do espetáculo ou divertimento público deve assegurar que os portadores de bilhetes com necessidades especiais são, sempre que o solicitem, acompanhados no acesso ao seu lugar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393), em vigor a partir de 2019-07-10
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2014-25344038), produz efeitos a partir de 2014-04-15

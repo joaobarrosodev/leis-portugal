@@ -25,3 +25,5 @@ g) Suporte apresentado em película ou em qualquer outro formato que permita vis
 5 - A classificação prevista nos n.os 3 e 4 destina-se, apenas, ao espetáculo para o qual foi atribuída.
 
 6 - Qualquer alteração ao conteúdo da obra cinematográfica, incluindo montagem, dobragem ou legendagem, determina que a mesma seja submetida a novo procedimento de classificação etária.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

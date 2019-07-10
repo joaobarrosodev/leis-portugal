@@ -7,3 +7,5 @@
 3 - A ausência de decisão expressa no prazo de 20 dias úteis após a realização da primeira ou da segunda vistoria ou da data de apresentação do requerimento de nova vistoria converte automaticamente o DIR provisório em definitivo, permitindo que o recinto possa iniciar a sua atividade.
 
 4 - Pode ser decretado o encerramento do recinto no seguimento das vistorias referidas no presente artigo, aplicando-se nesse caso os termos do artigo 21.º
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

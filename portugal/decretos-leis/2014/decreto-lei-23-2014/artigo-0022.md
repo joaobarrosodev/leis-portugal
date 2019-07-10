@@ -9,3 +9,5 @@
 4 - Os programas televisivos objeto de autorregulação por força da legislação específica podem ser submetidos à comissão de classificação de acordo com os critérios e procedimentos previstos no presente decreto-lei, por iniciativa dos interessados.
 
 5 - Os cartazes ou quaisquer outros meios de publicidade de espetáculos de natureza artística e divertimentos públicos ou de videogramas devem conter a menção da classificação etária atribuída.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

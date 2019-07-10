@@ -15,3 +15,5 @@ d) Para maiores de 16 anos, a frequência de discotecas e similares.
 3 - O disposto no número anterior é igualmente aplicável quando no mesmo recinto ou local decorram, em simultâneo, espetáculos não classificados para o mesmo grupo etário e não seja possível delimitar a mobilidade dos espectadores nos espaços onde decorrem.
 
 4 - As classificações previstas no presente artigo podem ser alteradas para escalão diverso quando, por iniciativa da comissão de classificação ou por requerimento fundamentado do promotor ou ainda das autoridades policiais ou administrativas locais, se conclua que as características do espetáculo, do recinto ou do local o aconselham.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

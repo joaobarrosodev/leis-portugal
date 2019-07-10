@@ -15,3 +15,5 @@
 7 - A ausência de decisão expressa no prazo de 10 dias úteis após a realização da vistoria referida no número anterior ou da data de apresentação do projeto ou estudos determina a caducidade do embargo, sem prejuízo do disposto no número seguinte.
 
 8 - Sem prejuízo do disposto no n.º 5, a IGAC pode decretar o encerramento do recinto no seguimento da vistoria, aplicando-se nesse caso o disposto no artigo 21.º
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

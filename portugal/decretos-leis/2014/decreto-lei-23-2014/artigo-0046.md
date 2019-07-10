@@ -10,4 +10,6 @@ c) O Decreto-Lei n.º 315/95, de 28 de novembro, alterado pelo Decreto-Lei n.º 
 
 d) O artigo 59.º do Decreto-Lei n.º 227/2006, de 15 de novembro.
 
-2 - Até à entrada em vigor da portaria prevista no n.º 1 do artigo 35.º e à aprovação do despacho a que se refere o n.º 5 do artigo 33.º, mantêm-se em vigor o Decreto Regulamentar n.º 34/95, de 16 de dezembro, a Portaria n.º 238/2011, de 16 de junho, no que se refere às taxas previstas no presente decreto-lei, bem como o Despacho n.º 203/MEC/86, de 8 de novembro, que fixa a remuneração dos delegados municipais.
+2 - Até à entrada em vigor da portaria prevista no n.º 1 do artigo 35.º e à aprovação do despacho a que se refere o n.º 4 do artigo 33.º, mantêm-se em vigor o Decreto Regulamentar n.º 34/95, de 16 de dezembro, a Portaria n.º 238/2011, de 16 de junho, no que se refere às taxas previstas no presente decreto-lei, bem como o Despacho n.º 203/MEC/86, de 8 de novembro, que fixa a remuneração dos delegados municipais.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2014 - Diário da República n.º 73/2014, Série I de 2014-04-14](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2014-25344038), produz efeitos a partir de 2014-04-15

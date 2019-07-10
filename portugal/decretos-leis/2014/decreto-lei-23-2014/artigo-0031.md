@@ -19,3 +19,5 @@ b) Descrição das principais características da encenação e cenografia do es
 7 - Assiste à comissão de classificação a faculdade de efetuar o visionamento dos espetáculos teatrais e de ópera sempre que considere justificável e existam dúvidas sobre a classificação a atribuir.
 
 8 - O disposto nos números anteriores aplica-se, com as necessárias adaptações, aos festivais de teatro ou de ópera ou a qualquer conjunto organizado de espetáculos de natureza artística.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

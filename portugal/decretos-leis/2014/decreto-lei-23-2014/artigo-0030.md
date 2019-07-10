@@ -25,3 +25,5 @@ g) Utilização de título já existente, com diferente argumento, desde que exp
 5 - Após a classificação da obra, o título em português não pode sofrer alterações.
 
 6 - O disposto neste artigo não se aplica aos videogramas importados e, como tal, distribuídos e comercializados.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

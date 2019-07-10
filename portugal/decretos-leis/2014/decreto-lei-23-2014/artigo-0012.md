@@ -13,3 +13,5 @@
 6 - O parecer fixa a lotação máxima de espectadores em função das diversas atividades de espetáculos a que o recinto se destina, discriminada por categoria de lugares.
 
 7 - Concluída a operação urbanística, o interessado requer à câmara municipal a autorização de utilização do imóvel, nos termos previstos no RJUE.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

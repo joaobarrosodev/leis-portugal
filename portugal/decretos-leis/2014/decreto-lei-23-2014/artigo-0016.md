@@ -31,3 +31,5 @@ i) Apólice de seguro de responsabilidade civil e de acidentes pessoais ou garan
 6 - A atribuição de DIR provisório ou definitivo é condição para o legal funcionamento do recinto em causa.
 
 7 - O DIR, provisório ou definitivo, deve estar afixado de forma visível no acesso ao recinto.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

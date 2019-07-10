@@ -30,9 +30,15 @@
 
 [Artigo 10.º — Espectadores](artigo-0010.md)
 
-### Capítulo III — Dos recintos fixos de espetáculos de natureza artística
+### Capítulo III — Exposições artísticas
 
-### Capítulo IV — Classificação de espetáculos de natureza artística e de divertimentos públicos
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393), em vigor a partir de 2019-07-10
+
+[Artigo 10.º-A — Divulgação de exposições artísticas](artigo-0010-a.md)
+
+### Capítulo IV — Dos recintos fixos de espetáculos de natureza artística
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393), em vigor a partir de 2019-07-10
 
 [Artigo 11.º — Regime aplicável](artigo-0011.md)
 
@@ -56,7 +62,11 @@
 
 [Artigo 21.º — Encerramento do recinto](artigo-0021.md)
 
-### Capítulo V — Delegados municipais da IGAC
+### Capítulo V — Distribuição, autorização e classificação etária de espetáculos de natureza artística e de divertimentos
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393), em vigor a partir de 2019-07-10
+
+[Artigo 21.º-A — Distribuição, autorização e disponibilização](artigo-0021-a.md)
 
 [Artigo 22.º — Classificação etária](artigo-0022.md)
 
@@ -72,7 +82,9 @@
 
 [Artigo 28.º — Classificação de obras cinematográficas](artigo-0028.md)
 
-[Artigo 29.º — Classificação de videogramas](artigo-0029.md)
+[Artigo 29.º — Distribuição e classificação de videogramas](artigo-0029.md)
+
+[Artigo 29.º-A — Colocação à disposição do público](artigo-0029-a.md)
 
 [Artigo 30.º — Título da obra cinematográfica ou audiovisual](artigo-0030.md)
 
@@ -115,3 +127,5 @@
 [Artigo 46.º — Norma revogatória](artigo-0046.md)
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)

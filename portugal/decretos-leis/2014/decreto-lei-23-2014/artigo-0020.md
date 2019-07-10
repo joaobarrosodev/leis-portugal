@@ -13,3 +13,5 @@
 6 - Até ao termo do prazo a fixar nos termos do número anterior, a entidade responsável pela exploração do recinto remete à IGAC um termo de responsabilidade assinado por técnico legalmente habilitado que comprove a realização das alterações determinadas, caso contrário pode ser determinado o encerramento do recinto nos termos do artigo seguinte.
 
 7 - A IGAC remete, à autoridade competente, o relatório de inspeção, se detetar alguma infração ou desconformidade com os regulamentos técnicos aplicáveis.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393)

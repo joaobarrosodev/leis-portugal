@@ -1,4 +1,4 @@
-###### Artigo 29.º — Classificação de videogramas
+###### Artigo 29.º — Distribuição e classificação de videogramas
 
 1 - O requerimento para a classificação de videogramas apresentado pelos titulares dos direitos de exploração do videograma destinado a exibição pública ou a distribuição, deve ser acompanhado de um exemplar, e instruído com os seguintes elementos:
 
@@ -25,3 +25,25 @@ g) Projeto de capa do videograma a distribuir.
 5 - O processo apenas se considera instruído na data da receção do último dos documentos ou elementos em falta.
 
 6 - A classificação de videogramas, cujo conteúdo tenha sido previamente classificado mantém, oficiosamente, a mesma classificação.
+
+7 - A capa do videograma deve conter a classificação etária e o título.
+
+8 - Tratando-se de videograma com a classificação «pornográfico», a capa só deve conter a classificação etária, o título e a identificação do distribuidor.
+
+9 - A distribuição de videojogos abrangidos pelo disposto no n.º 3 do artigo 23.º, bem como a autorização para exibição pública de videograma, dependem de autorização prévia da IGAC.
+
+10 - Para efeitos do número anterior, e sem prejuízo do n.º 1, o pedido de autorização prévia para distribuição de videojogos depende da apresentação dos seguintes elementos:
+
+a) Período de distribuição;
+
+b) Classificação etária proposta;
+
+c) Número de videojogos a distribuir.
+
+11 - A classificação etária deve constar dos meios publicitários ou destinados à informação de distribuição de videogramas.
+
+12 - O videograma cuja distribuição não esteja autorizada pela IGAC não deve ser disponibilizado ou exibido publicamente, sob qualquer meio ou forma.
+
+13 - Os videogramas, em suporte material, distribuídos ou exibidos publicamente, sem autorização da IGAC, são apreendidos e perdidos a favor do Estado sem direito a indemnização.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2019 - Diário da República n.º 127/2019, Série I de 2019-07-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2019-122960393), em vigor a partir de 2019-07-10
