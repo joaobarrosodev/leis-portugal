@@ -1,6 +1,6 @@
 ###### Artigo 35.º — Apresentação de candidaturas, análise e seleção
 
-1 - As candidaturas podem ser apresentadas em períodos predefinidos, ou, excecionalmente e mediante autorização dos membros do governo responsáveis pela coordenação política do FEAC, em período contínuo.
+1 - As candidaturas podem ser apresentadas em períodos predefinidos ou em período contínuo.
 
 2 - Os prazos para apresentação de candidaturas são fixados por despacho da autoridade de gestão e divulgados no sítio da internet do POAPMC e no portal do Portugal 2020.
 
@@ -13,5 +13,7 @@
 6 - O previsto no número anterior não prejudica a aplicação das situações previstas nas restantes alíneas do artigo 124.º do Código do Procedimento Administrativo (CPA), aprovado pelo Decreto-Lei n.º 4/2015, de 7 de janeiro, quando aplicáveis.
 
 7 - No regulamento específico do POAPMC são definidas regras complementares ao previsto no presente artigo, designadamente no que se refere à metodologia de aplicação dos critérios de seleção.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/217-2019-123025742), em vigor a partir de 2019-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

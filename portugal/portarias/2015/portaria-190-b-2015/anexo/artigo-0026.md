@@ -10,13 +10,11 @@
 
 5 - A regulamentação específica do POAPMC fixa, para as candidaturas em parceria, regras complementares ao disposto no presente artigo.
 
-6 - As candidaturas podem ser anuais ou plurianais, não podendo exceder, neste último caso, 36 meses.
+6 - As candidaturas podem ser anuais ou plurianuais, podendo, neste último caso, o seu limite máximo ser definido em regulamento específico.
 
-7 - A execução da candidatura pode ter um prazo superior ao previsto no número anterior, em casos excecionais devidamente fundamentados e expressamente aprovados pela autoridade de gestão.
+7 - Em casos excecionais, devidamente fundamentados e expressamente aprovados pela autoridade de gestão, a execução da candidatura pode ter um prazo superior ao que resulta do estabelecido no número anterior.
 
-CAPÍTULO VI
-
-Entidades beneficiárias e destinatários
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/217-2019-123025742), em vigor a partir de 2019-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 232/2018 - Diário da República n.º 159/2018, Série I de 2018-08-20](https://diariodarepublica.pt/dr/detalhe/portaria/232-2018-116108107), em vigor a partir de 2018-08-21
 

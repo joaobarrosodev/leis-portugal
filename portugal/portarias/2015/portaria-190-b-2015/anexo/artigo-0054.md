@@ -1,14 +1,16 @@
 ###### Artigo 54.º — Fundamentos para alteração da decisão de aprovação
 
-1 - Sem prejuízo do disposto no n.º 6 do artigo 36.º, a alteração à decisão de aprovação, nos termos previstos no artigo 47.º, apenas pode ocorrer nas seguintes situações:
+1 - Sem prejuízo do disposto no n.º 6 do artigo 36.º, a alteração à decisão de aprovação nos termos previstos no artigo 47.º, pode ocorrer, nomeadamente, nas seguintes situações:
 
 a) Necessidade de reprogramação de natureza física da candidatura aprovada, sem aumento do montante do financiamento elegível aprovado e sem substituição do respetivo objeto;
 
 b) A alteração do número de embalagens individuais a adquirir em número superior ou inferior a 25 % do número inicialmente aprovado;
 
-2 - Para efeitos do número anterior, carecem de decisão expressa da autoridade de gestão as seguintes alterações à decisão de aprovação:
+c) Necessidade de reprogramação do âmbito da candidatura aprovada, nomeadamente da tipologia de produtos a distribuir, que implica reprogramação de natureza financeira, designadamente o reforço financeiro da candidatura.
 
-a) A alteração do tipo de géneros alimentares e ou dos bens de primeira necessidade a adquirir;
+2 - Para efeitos do disposto no número anterior, carecem de decisão expressa da autoridade de gestão as seguintes alterações à decisão de aprovação:
+
+a) A alteração, introdução e/ou eliminação do tipo de géneros alimentares e/ou bens de primeira necessidade;
 
 b) A alteração do número de embalagens coletivas a adquirir em número superior ou inferior a 25 % do número inicialmente aprovado;
 
@@ -19,5 +21,7 @@ d) O reforço financeiro globalmente aprovado para a operação;
 e) O adiamento do início das atividades apoiadas por um período superior a 60 dias úteis, em relação à data prevista para o início da sua realização ou à data de devolução do termo de aceitação.
 
 3 - As alterações à decisão que resultem da ocorrência das situações previstas no n.º 1 mas não se enquadrem em nenhuma das alíneas do número anterior não carecem de decisão expressa da autoridade de gestão bastando a sua comunicação nos termos previstos no n.º 2 do artigo 47.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/217-2019-123025742), em vigor a partir de 2019-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

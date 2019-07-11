@@ -140,9 +140,9 @@
 
 [Artigo 60.º — Operações elegíveis](anexo/artigo-0060.md)
 
-[Artigo 61.º — Beneficiários](anexo/artigo-0061.md)
-
 [Artigo 60.º-A — Modalidade de acesso por convite](anexo/artigo-0060-a.md)
+
+[Artigo 61.º — Beneficiários](anexo/artigo-0061.md)
 
 [Artigo 62.º — Requisitos dos polos de receção](anexo/artigo-0062.md)
 

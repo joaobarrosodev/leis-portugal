@@ -20,4 +20,8 @@ b) As despesas com as medidas de acompanhamento.
 
 8 - Quando a prorrogação do prazo de entrega do saldo seja autorizada pela autoridade de gestão para além dos 45 dias úteis subsequentes à data de conclusão da operação, considera-se elegível a despesa realizada e paga até à nova data fixada.
 
+9 - Podem ser considerados prazos superiores aos previstos no n.º 7, desde que solicitado pela entidade beneficiária e autorizado pela autoridade de gestão.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/217-2019-123025742), em vigor a partir de 2019-07-11
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03

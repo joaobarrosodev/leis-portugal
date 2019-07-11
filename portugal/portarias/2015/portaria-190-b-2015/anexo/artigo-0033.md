@@ -26,7 +26,7 @@ d) As despesas das medidas de acompanhamento, realizadas, no âmbito de operaç�
 
 6 - As taxas referidas nas alíneas b), c) e d) do número anterior aplicam-se sobre valores de aquisição dos géneros alimentares ou dos bens de primeira necessidade.
 
-7 - A redução da despesa elegível associada à aquisição dos géneros alimentares ou dos bens de primeira necessidade prevista na alínea a) do n.º 5 determina, por consequência, a redução da despesa elegível que resulta da aplicação da taxa fixa referida nas alíneas b), c) e d) do mesmo número.
+7 - Quando a redução da despesa elegível associada à aquisição dos géneros alimentares ou dos bens de primeira necessidade, prevista na alínea a) do n.º 5, se dever ao incumprimento do direito aplicável, por parte do organismo responsável pela aquisição de alimentos e/ou pela assistência material de base, não dá origem à redução das despesas elegíveis que resultam da aplicação da taxa fixa referida nas alíneas c) e d) do mesmo número realizada pelos organismos aí referidos.
 
 8 - Não são elegíveis as seguintes despesas:
 
@@ -41,5 +41,9 @@ d) Os custos de bens em segunda mão.
 9 - A metodologia de organização dos custos elegíveis, nomeadamente a sua categorização por rubricas, para efeitos de apresentação da candidatura, pedidos de reembolso e saldo, são definidos no regulamento específico do POAPMC.
 
 10 - O regulamento específico e os avisos para apresentação de candidaturas, por concurso ou convite, podem concretizar e fixar regras mais restritivas de elegibilidade do que as previstas nos números anteriores, bem como definir a elegibilidade das despesas em função da tipologia das operações.
+
+> Nota: [Artigo 4.º, Portaria n.º 217/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/217-2019-123025742) O n.º 7 artigo 33.º produz efeitos à data de produção de efeitos do artigo 276.º ponto 4, alínea b) do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho de 18 de julho de 2018.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 217/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/217-2019-123025742), em vigor a partir de 2019-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 51/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/51-2017-106388651), em vigor a partir de 2017-02-03
