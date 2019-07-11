@@ -8,4 +8,6 @@
 
 4 - O disposto nos números anteriores não é aplicável à cedência, compra, venda, transporte, cultivo, criação e detenção em local confinado, quando praticados para fins científicos e educativos por entidades devidamente licenciadas, nos termos dos artigos seguintes, desde que cumpridas as particulares condições de segurança exigidas, atendendo ao risco específico de cada uma das espécies em causa.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
+
 > Alterado pelo/a Artigo 55.º do/a [Decreto-Lei n.º 205/2003 - Diário da República n.º 211/2003, Série I-A de 2003-09-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/205-2003-505211), em vigor a partir de 2003-10-12, produz efeitos a partir de 2003-10-12

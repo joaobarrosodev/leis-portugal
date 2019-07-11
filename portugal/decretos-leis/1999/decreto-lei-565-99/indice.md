@@ -4,11 +4,15 @@
 
 ### Capítulo I — Disposições introdutórias
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
 ### Capítulo II — Introdução intencional na Natureza
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
 
 [Artigo 3.º — Interdição](artigo-0003.md)
 
@@ -19,6 +23,8 @@
 [Artigo 6.º — Quarentena](artigo-0006.md)
 
 ### Capítulo III — Introdução acidental na Natureza
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
 
 [Artigo 7.º — Interdição](artigo-0007.md)
 
@@ -42,17 +48,23 @@
 
 ### Capítulo IV — Repovoamento, controlo e erradicação
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
+
 [Artigo 17.º — Repovoamento](artigo-0017.md)
 
 [Artigo 18.º — Controlo de espécies invasoras](artigo-0018.md)
 
 ### Capítulo V — Funções administrativas e científicas
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
+
 [Artigo 19.º — Competências](artigo-0019.md)
 
 [Artigo 20.º — Conselho consultivo](artigo-0020.md)
 
 ### Capítulo VI — Contra-ordenações
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
 
 [Artigo 21.º — Contra-ordenações e coimas](artigo-0021.md)
 
@@ -65,6 +77,8 @@
 [Artigo 25.º — Reposição da situação anterior](artigo-0025.md)
 
 ### Capítulo VII — Disposição final
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
 
 [Artigo 26.º — Regiões Autónomas](artigo-0026.md)
 

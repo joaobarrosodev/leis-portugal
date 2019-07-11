@@ -8,4 +8,6 @@
 
 4 - O disposto nos números anteriores não se aplica às espécies objecto de exploração agrícola, desde que incluídas nos catálogos comuns de variedades de espécies agrícolas e hortícolas, nem às espécies objecto de exploração zootécnica.
 
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
+
 > Alterado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 40/2017 - Diário da República n.º 67/2017, Série I de 2017-04-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2017-106824982), em vigor a partir de 2017-04-05

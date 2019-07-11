@@ -19,3 +19,5 @@ Ainda como prevenção de introduções acidentais os estabelecimentos que detê
 As infracções a estas proibições e condições constituem contra-ordenações puníveis com coimas que podem ir de 30000$00 a 750000$00, multiplicáveis até 12 vezes se praticadas por pessoas colectivas, e com sanções acessórias como a apreensão dos espécimes, a interdição do exercício da actividade, o encerramento do estabelecimento ou a suspensão de autorizações e licenças.
 
 Este extracto-resumo deve ser afixado pelos comerciantes de plantas ornamentais ou de animais de companhia em local bem visível do seu estabelecimento.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11

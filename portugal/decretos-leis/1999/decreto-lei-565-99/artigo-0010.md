@@ -11,3 +11,5 @@ b) Organizar e manter actualizado um registo dos espécimes das espécies não i
 c) Fazer a marcação dos espécimes de espécies da fauna não indígenas que detenham, nos termos da legislação aplicável ou da forma preconizada no licenciamento, de modo a poder ser identificada a sua origem em caso de evasão;
 
 d) Comunicar ao ICN, logo que detectada, a evasão ou disseminação acidental de qualquer espécime de uma espécie não indígena, para que possam ser avaliados os riscos de introdução e accionados, se necessário, mecanismos de controlo.
+
+> Revogado pelo/a Artigo 46.º do/a [Decreto-Lei n.º 92/2019 - Diário da República n.º 130/2019, Série I de 2019-07-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2019-123025739), em vigor a partir de 2019-07-11
