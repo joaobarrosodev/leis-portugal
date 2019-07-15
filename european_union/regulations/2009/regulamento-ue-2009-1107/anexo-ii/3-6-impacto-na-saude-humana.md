@@ -1,0 +1,39 @@
+### 3.6. Impacto na saúde humana
+
+3.6.1. Se necessário, são estabelecidos uma DDA, um NAEO e uma DAR. Ao estabelecer estes valores, deve ser garantida uma margem de segurança adequada de pelo menos 100, tendo em conta o tipo e a gravidade dos efeitos e a vulnerabilidade de grupos específicos da população. Sempre que o efeito crítico seja considerado particularmente relevante (como efeitos neurotóxicos para o desenvolvimento ou efeitos imunotóxicos), é tida em conta e aplicada, se necessário, uma margem de segurança acrescida.
+
+3.6.2. Uma substância activa, um protector de fitotoxicidade ou um agente sinérgico só são aprovados se, com base numa avaliação dos testes de genotoxicidade de nível mais elevado, realizados tendo em conta os requisitos em matéria de dados aplicáveis às substâncias activas, aos protectores de fitotoxicidade e aos agentes sinérgicos, bem como noutros dados e informações disponíveis, incluindo uma análise da literatura científica, revista pela Autoridade, não tiverem sido ou não tiverem de ser classificados, nos termos do disposto no Regulamento (CE) n.º 1272/2008, como mutagénicos da categoria 1A ou 1B.
+
+3.6.3. Uma substância activa, um protector de fitotoxicidade ou um agente sinérgico só são aprovados se, com base numa avaliação dos testes de carcinogenia realizados tendo em conta os requisitos em matéria de dados aplicáveis às substâncias activas, aos protectores de fitotoxicidade e aos agentes sinérgicos, bem como noutros dados e informações disponíveis, incluindo uma análise da literatura científica, revista pela Autoridade, não tiverem sido ou não tiverem de ser classificados, nos termos do disposto no Regulamento (CE) n.º 1272/2008, como cancerígenos da categoria 1A ou 1B, excepto se a exposição de seres humanos à referida substância activa, protector de fitotoxicidade ou agente sinérgico num produto fitofarmacêutico, nas condições realistas de utilização propostas, for desprezível, ou seja, se o produto for utilizado em sistemas fechados ou noutras condições que excluam o contacto com os seres humanos e se os resíduos da substância activa, do protector de fitotoxicidade ou do agente sinérgico em causa nos géneros alimentícios e nos alimentos para animais não excederem o valor por defeito estabelecido nos termos da alínea b) do n.º 1 do artigo 18.º do Regulamento (CE) n.º 396/2005.
+
+3.6.4. Uma substância activa, um protector de fitotoxicidade ou um agente sinérgico só são aprovados se, com base numa avaliação dos testes de toxicidade para a reprodução realizados tendo em conta os requisitos em matéria de dados aplicáveis às substâncias activas, aos protectores de fitotoxicidade e aos agentes sinérgicos, bem como noutros dados e informações disponíveis, incluindo uma análise da literatura científica, revista pela Autoridade, não tiverem sido ou não tiverem de ser classificados, nos termos do disposto no Regulamento (CE) n.º 1272/2008, como tóxicos para a reprodução da categoria 1A ou 1B, excepto se a exposição de seres humanos à referida substância activa, protector de fitotoxicidade ou agente sinérgico num produto fitofarmacêutico, nas condições realistas de utilização propostas, for desprezível, ou seja, se o produto for utilizado em sistemas fechados ou noutras condições que excluam o contacto com os seres humanos e se os resíduos da substância activa, do protector de fitotoxicidade ou do agente sinérgico em causa nos géneros alimentícios e nos alimentos para animais não excederem o valor por defeito estabelecido nos termos da alínea b) do n.º 1 do artigo 18.º do Regulamento (CE) n.º 396/2005.
+
+3.6.5. Uma substância activa, um protector de fitotoxicidade ou um agente sinérgico só são aprovados se, em resultado da avaliação com base nas orientações para a realização de testes acordadas a nível comunitário ou internacional ou noutros dados e informações disponíveis, incluindo uma análise da literatura científica, revista pela Autoridade, não se considerar que possuem propriedades desreguladoras do sistema endócrino susceptíveis de causar efeitos prejudiciais nos seres humanos, excepto se a exposição de seres humanos à referida substância activa, protector de fitotoxicidade ou agente sinérgico num produto fitofarmacêutico, nas condições realistas de utilização propostas, for desprezível, ou seja, se o produto for utilizado em sistemas fechados ou noutras condições que excluam o contacto com os seres humanos e se os resíduos da substância activa, do protector de fitotoxicidade ou do agente sinérgico em causa nos géneros alimentícios e nos alimentos para animais não excederem o valor por defeito estabelecido nos termos da alínea b) do n.º 1 do artigo 18.º do Regulamento (CE) n.º 396/2005.
+
+1) Mostram produzir um efeito adverso num organismo intacto ou na sua descendência, nomeadamente uma alteração da morfologia, da fisiologia, do crescimento, do desenvolvimento, da reprodução ou do tempo de vida de um organismo, sistema ou (sub)população que resulta numa diminuição da capacidade funcional, numa diminuição da capacidade de compensar um *stress* adicional ou num aumento da suscetibilidade a outras influências;
+
+2) Apresentam um modo de ação endócrino, ou seja, alteram a(s) função(ões) do sistema endócrino;
+
+3) O efeito adverso é uma consequência do modo de ação endócrino.
+
+1) Todos os dados científicos relevantes disponíveis (estudos *in vivo* ou sistemas de ensaio alternativos adequadamente validados preditivos de efeitos adversos no ser humano ou nos animais, bem como estudos *in vivo*, *in vitro* ou, se aplicável, *in silico* que forneçam informação sobre os modos de ação endócrinos):
+
+a) Dados científicos produzidos de acordo com protocolos de estudo acordados a nível internacional, em especial os que figuram nas comunicações da Comissão no âmbito do estabelecimento de requisitos em matéria de dados para as substâncias ativas e os produtos fitofarmacêuticos, em conformidade com o presente regulamento;
+
+b) Outros dados científicos selecionados mediante a aplicação de uma metodologia de revisão sistemática, em especial de acordo com orientações sobre dados da literatura que figuram nas comunicações da Comissão no âmbito do estabelecimento de requisitos em matéria de dados para as substâncias ativas e os produtos fitofarmacêuticos, em conformidade com o presente regulamento;
+
+2) Uma avaliação dos dados científicos relevantes disponíveis, com base numa abordagem de ponderação da suficiência da prova, a fim de determinar se os critérios estabelecidos no quinto parágrafo são cumpridos; ao aplicar a determinação com base na suficiência de prova, a avaliação das provas científicas deve, em particular, contemplar todos os fatores seguintes:
+
+a) Tanto os resultados positivos como os negativos;
+
+b) A relevância da conceção dos estudos, no que se refere à apreciação dos efeitos adversos e do modo de ação endócrino;
+
+c) A qualidade e a coerência dos dados, tendo em conta o padrão e a consistência dos resultados num mesmo estudo e entre estudos de conceção semelhante, assim como entre espécies diferentes;
+
+d) Os estudos sobre a via de exposição e os estudos toxicocinéticos e de metabolismo;
+
+e) O conceito de dose-limite, bem como as orientações internacionais sobre doses máximas recomendadas e sobre a apreciação dos efeitos de confundimento decorrentes da toxicidade excessiva;
+
+3) Utilizando uma abordagem de ponderação da suficiência da prova, o nexo entre o(s) efeito(s) adverso(s) e o modo de ação endócrino deve ser estabelecido com base na sua plausibilidade biológica, que deve ser determinada à luz dos conhecimentos científicos atuais e tendo em conta as orientações acordadas a nível internacional;
+
+4) Os efeitos adversos que são consequências secundárias não específicas de outros efeitos tóxicos não devem ser tomados em conta para a identificação da substância como desregulador endócrino.

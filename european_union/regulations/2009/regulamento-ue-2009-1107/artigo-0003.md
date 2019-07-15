@@ -32,13 +32,13 @@ Para efeitos do disposto no presente regulamento, entende-se por:
 
 15. «Microrganismos», qualquer entidade microbiológica, incluindo fungos inferiores e vírus, celular ou não celular, dotada de capacidade de replicação ou de transferência de material genético;
 
-16. «Organismos geneticamente modificados», os organismos cujo material genético foi modificado, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^2^](http://publications.europa.eu/resource/cellar/3079c46d-e072-11e8-b690-01aa75ed71a1.0019.03/DOC_1#E0002));
+16. «Organismos geneticamente modificados», os organismos cujo material genético foi modificado, na acepção do ponto 2 do artigo 2.º da Directiva 2001/18/CE do Parlamento Europeu e do Conselho, de 12 de Março de 2001, relativa à libertação deliberada no ambiente de organismos geneticamente modificados ([^2^](http://publications.europa.eu/resource/cellar/79cd9e98-15d4-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 17. «Zona», um grupo de Estados-Membros, tal como definido no anexo I;
 
 18. «Boas práticas fitossanitárias», práticas mediante as quais os tratamentos que envolvem a aplicação de produtos fitofarmacêuticos a determinados vegetais ou produtos vegetais, em conformidade com as condições das suas utilizações autorizadas, são seleccionados, doseados e distribuídos no tempo para assegurar uma eficácia aceitável com a quantidade mínima necessária, tendo devidamente em conta as condições locais e as possibilidades de controlo biológico e das culturas;
 
-19. «Boas práticas de laboratório», as práticas definidas no ponto 2.1 do anexo I da Directiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas ([^3^](http://publications.europa.eu/resource/cellar/3079c46d-e072-11e8-b690-01aa75ed71a1.0019.03/DOC_1#E0003));
+19. «Boas práticas de laboratório», as práticas definidas no ponto 2.1 do anexo I da Directiva 2004/10/CE do Parlamento Europeu e do Conselho, de 11 de Fevereiro de 2004, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à aplicação dos princípios de boas práticas de laboratório e ao controlo da sua aplicação nos ensaios sobre as substâncias químicas ([^3^](http://publications.europa.eu/resource/cellar/79cd9e98-15d4-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 20. «Boas práticas experimentais», as práticas que respeitam as orientações 181 e 152 da Organização Europeia para a Protecção das Plantas (OEPP);
 
@@ -70,4 +70,14 @@ b) São cultivados em grande escala, para satisfazer necessidades excepcionais e
 
 32. «Metabolito», qualquer metabolito ou produto de degradação de uma substância activa, protector de fitotoxicidade ou agente sinérgico formado nos organismos ou no ambiente.
 
-33. «Impureza», qualquer componente que não seja a substância activa pura nem uma variante pura da mesma presente no material técnico (nomeadamente os componentes provenientes do processo de fabrico ou da degradação durante o armazenamento).
+33. «Impureza», qualquer componente que não seja a substância activa pura nem uma variante pura da mesma presente no material técnico (nomeadamente os componentes provenientes do processo de fabrico ou da degradação durante o armazenamento);
+
+34. «Bioestimulante para plantas», um produto que estimula os processos de nutrição das plantas, independentemente do teor de nutrientes do produto, com o único objetivo de melhorar pelo menos uma das seguintes características das plantas ou da sua rizosfera:
+
+a) eficiência na utilização de nutrientes;
+
+b) tolerância ao stress abiótico;
+
+c) características de qualidade;
+
+d) disponibilidade dos nutrientes no solo ou na rizosfera.

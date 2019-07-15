@@ -4,7 +4,7 @@
 
 a) Proteger os vegetais ou os produtos vegetais contra todos os organismos nocivos ou prevenir a acção desses organismos, salvo se os produtos em causa se destinarem a ser utilizados principalmente por motivos de higiene e não para a protecção dos vegetais ou dos produtos vegetais;
 
-b) Influenciar os processos vitais dos vegetais — por exemplo, substâncias que influenciem o seu crescimento, mas que não sejam nutrientes;
+b) Influenciar os processos vitais dos vegetais – por exemplo, substâncias que influenciem o seu crescimento, mas que não sejam nutrientes ou bioestimulantes para plantas;
 
 c) Conservar os produtos vegetais, desde que as substâncias ou produtos em causa não sejam objecto de disposições comunitárias especiais em matéria de conservantes;
 
