@@ -10,7 +10,7 @@ ii) animais abatidos no âmbito de medidas de erradicação de EET,
 
 iii) animais não incluídos nas categorias dos animais de criação e dos animais selvagens, como, por exemplo, os animais de companhia, os animais de jardim zoológico e os animais de circo,
 
-iv) animais utilizados num procedimento ou procedimentos definidos no artigo 3.º da Directiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de Setembro de 2010, relativa à protecção dos animais utilizados para fins científicos ([^40^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#E0040)), nos casos em que a autoridade competente decida que esses animais ou quaisquer partes do seu corpo podem causar riscos graves de saúde para os seres humanos ou para outros animais, em resultado desse procedimento ou procedimentos, sem prejuízo do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1831/2003,
+iv) animais utilizados num procedimento ou procedimentos definidos no artigo 3.º da Directiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de Setembro de 2010, relativa à protecção dos animais utilizados para fins científicos ([^1^](http://publications.europa.eu/resource/cellar/ccc33843-c4ed-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)), nos casos em que a autoridade competente decida que esses animais ou quaisquer partes do seu corpo podem causar riscos graves de saúde para os seres humanos ou para outros animais, em resultado desse procedimento ou procedimentos, sem prejuízo do n.º 2 do artigo 3.º do Regulamento (CE) n.º 1831/2003,
 
 v) animais selvagens, quando se suspeite estarem infectados com doenças transmissíveis aos seres humanos ou aos animais;
 

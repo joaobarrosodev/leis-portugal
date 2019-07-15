@@ -204,6 +204,8 @@
 
 [Artigo 51.º — Disposições nacionais](artigo-0051.md)
 
+[Artigo 51.º-A — Exercício da delegação](artigo-0051-a.md)
+
 [Artigo 52.º — Procedimento de comité](artigo-0052.md)
 
 [Artigo 53.º — Sanções](artigo-0053.md)
@@ -220,82 +222,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0001)) JO C 100 de 30.4.2009, p. 133.
+> ([^1^](http://publications.europa.eu/resource/cellar/ccc33843-c4ed-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 276 de 20.10.2010, p. 33.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 24 de Abril de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 7 de Setembro de 2009.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0003)) JO L 273 de 10.10.2002, p. 1.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0004)) JO L 139 de 30.4.2004, p. 55.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0005)) JO L 147 de 31.5.2001, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0006)) JO L 312 de 22.11.2008, p. 3.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0007)) JO L 358 de 18.12.1986, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0008)) JO L 328 de 24.11.2006, p. 14.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0009)) JO L 182 de 16.7.1999, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0010)) JO L 62 de 15.3.1993, p. 69.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0011)) JO L 268 de 18.10.2003, p. 29.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0012)) JO L 224 de 18.8.1990, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0013)) JO L 125 de 23.5.1996, p. 3.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0014)) JO L 125 de 23.5.1996, p. 10.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0015)) JO L 109 de 6.5.2000, p. 29.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0016)) JO L 229 de 1.9.2009, p. 1.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0017)) JO L 31 de 1.2.2002, p. 1.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0018)) JO L 139 de 30.4.2004, p. 1.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0019)) JO L 35 de 8.2.2005, p. 1.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0020)) JO L 332 de 28.12.2000, p. 91.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0021)) JO L 189 de 20.7.2007, p. 1.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0022)) JO L 343 de 27.12.2007, p. 1.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0023)) JO L 165 de 30.4.2004, p. 1.
-
-> ([^24^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0024)) JO L 94 de 31.3.2004, p. 63.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0025)) JO L 395 de 30.12.1989, p. 13.
-
-> ([^26^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0026)) JO L 190 de 12.7.2006, p. 1.
-
-> ([^27^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0027)) JO L 39 de 16.2.1993, p. 1.
-
-> ([^28^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0028)) JO L 272 de 4.10.1997, p. 45.
-
-> ([^29^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0029)) JO L 226 de 6.9.2000, p. 3.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0030)) JO L 262 de 27.9.1976, p. 169.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0031)) JO L 311 de 28.11.2001, p. 67.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0032)) JO L 311 de 28.11.2001, p. 1.
-
-> ([^33^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0033)) JO L 189 de 20.7.1990, p. 17.
-
-> ([^34^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0034)) JO L 169 de 12.7.1993, p. 1.
-
-> ([^35^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0035)) JO L 331 de 7.12.1998, p. 1.
-
-> ([^36^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0036)) JO L 105 de 26.4.2003, p. 18.
-
-> ([^37^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0037)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^38^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0038)) Regulamento (CE) n.º 811/2003 relativo à proibição, no tocante ao peixe, da reciclagem intra-espécies, ao enterramento e à incineração de subprodutos animais (JO L 117 de 13.5.2003, p. 14); Decisão 2003/322/CE relativa à alimentação de certas aves necrófagas com determinadas matérias da categoria 1 (JO L 117 de 13.5.2003, p. 32); Decisão 2003/324/CE relativa a uma derrogação à proibição da reciclagem intra-espécies respeitante a animais destinados à produção de peles com pêlo (JO L 117 de 13.5.2003, p. 37); Regulamento (CE) n.º 92/2005 relativo às formas de eliminação ou às utilizações de subprodutos animais (JO L 19 de 21.1.2005, p. 27); Regulamento (CE) n.º 181/2006 relativo a fertilizantes orgânicos e a correctivos orgânicos do solo, com excepção do chorume (JO L 29 de 2.2.2006, p. 31); Regulamento (CE) n.º 1192/2006 relativo a listas de unidades aprovadas nos Estados-Membros (JO L 215 de 5.8.2006, p. 10); Regulamento (CE) n.º 2007/2006 relativo à importação e ao trânsito de determinados produtos intermédios derivados de matérias de categoria 3 (JO L 379 de 28.12.2006, p. 98).
-
-> ([^39^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0039)) JO L 275 de 25.8.2004, p. 17.
-
-> ([^40^](http://publications.europa.eu/resource/cellar/cd2b6c68-b889-46b0-8edc-5787397a0a40.0018.03/DOC_1#src.E0040)) JO L 276 de 20.10.2010, p. 33.
+> ([^2^](http://publications.europa.eu/resource/cellar/ccc33843-c4ed-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 123 de 12.5.2016, p. 1.

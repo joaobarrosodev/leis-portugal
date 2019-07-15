@@ -24,7 +24,7 @@ f) Compostadas ou transformadas em biogás:
 
 g) No caso de matérias provenientes de animais aquáticos, ensiladas, compostadas ou transformadas em biogás;
 
-h) No caso de conchas de moluscos, com excepção das referidas na alínea f) do n.º 2 do artigo 2.º, e de cascas de ovo utilizadas em condições determinadas pela autoridade competente que previnem riscos para a saúde pública e animal;
+h) No caso de conchas de moluscos ou carapaças de crustáceos, com exceção das referidas na alínea f) do n.º 2 do artigo 2.º, e de cascas de ovo utilizadas em condições determinadas pela autoridade competente que previnem riscos para a saúde pública e animal;
 
 i) Utilizadas como combustível com ou sem processamento prévio;
 

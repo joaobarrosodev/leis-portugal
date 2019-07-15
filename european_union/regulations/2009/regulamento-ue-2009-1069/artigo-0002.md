@@ -22,7 +22,7 @@ d) Oócitos, embriões e sémen destinados a reprodução;
 
 e) Leite cru, colostro e produtos derivados obtidos, mantidos, eliminados ou utilizados na exploração de origem;
 
-f) Conchas de moluscos aos quais foi removido o tecido mole e a carne;
+f) Conchas de moluscos e carapaças de crustáceos aos quais foi removido o tecido mole e a carne;
 
 g) Restos de cozinha e de mesa, excepto se:
 

@@ -42,7 +42,7 @@ j) Subprodutos animais de animais aquáticos provenientes de estabelecimentos ou
 
 k) As seguintes matérias provenientes de animais que não revelem quaisquer sinais de doença transmissível através dessas matérias aos seres humanos ou aos animais:
 
-i) conchas de moluscos com tecido mole ou carne,
+i) conchas de moluscos e carapaças de crustáceos com tecido mole ou carne,
 
 ii) os seguintes produtos provenientes de animais terrestres:
 
