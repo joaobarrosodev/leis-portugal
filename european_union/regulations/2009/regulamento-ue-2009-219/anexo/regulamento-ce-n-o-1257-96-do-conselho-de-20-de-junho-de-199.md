@@ -1,4 +1,4 @@
-#### Regulamento (CE) n.º 1257/96 do Conselho, de 20 de Junho de 1996, relativo à ajuda humanitária ([^1^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0001))
+#### Regulamento (CE) n.º 1257/96 do Conselho, de 20 de Junho de 1996, relativo à ajuda humanitária ([^1^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0001))
 
 No que se refere ao Regulamento (CE) n.º 1257/96, deverá ser atribuída competência à Comissão para aprovar as medidas de execução do referido regulamento. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 1257/96, completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

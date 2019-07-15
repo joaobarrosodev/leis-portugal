@@ -1,4 +1,4 @@
-### 7.11. Directiva 2005/65/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa ao reforço da segurança nos portos ([^43^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0061))
+### 7.11. Directiva 2005/65/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa ao reforço da segurança nos portos ([^38^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0061))
 
 No que se refere à Directiva 2005/65/CE, deverá ser atribuída competência à Comissão para adaptar os respectivos anexos. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2005/65/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

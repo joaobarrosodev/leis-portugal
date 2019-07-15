@@ -1,4 +1,4 @@
-### 4.1. Regulamento (CEE) n.º 3924/91 do Conselho, de 19 de Dezembro de 1991, relativo à criação de um inquérito comunitário sobre a produção industrial ([^18^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0024))
+### 4.1. Regulamento (CEE) n.º 3924/91 do Conselho, de 19 de Dezembro de 1991, relativo à criação de um inquérito comunitário sobre a produção industrial ([^17^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0024))
 
 No que se refere ao Regulamento (CEE) n.º 3924/91, deverá ser atribuída competência à Comissão para actualizar a lista dos produtos abrangida por esse regulamento. Deverá também ser-lhe atribuída competência para aprovar regras pormenorizadas de representatividade e de periodicidade para certos produtos, e para estabelecer as regras relativas ao conteúdo do inquérito e as medidas de execução, nomeadamente medidas de adaptação à evolução das técnicas de recolha das informações e de tratamento dos resultados. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CEE) n.º 3924/91, nomeadamente completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -42,7 +42,7 @@ Os Estados-Membros tratam os questionários devidamente preenchidos a que se ref
 
 Procedimento de comité
 
-1. A Comissão é assistida pelo Comité do Programa Estatístico, criado pela Decisão 89/382/CEE, Euratom do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0025)).
+1. A Comissão é assistida pelo Comité do Programa Estatístico, criado pela Decisão 89/382/CEE, Euratom do Conselho ([^*5^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0025)).
 
 2. Sempre que se faça referência ao presente número, são aplicáveis os artigos 4.º e 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
 

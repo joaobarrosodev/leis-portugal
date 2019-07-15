@@ -1,4 +1,4 @@
-### 3.9. Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos ([^17^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0022))
+### 3.9. Regulamento (CE) n.º 1013/2006 do Parlamento Europeu e do Conselho, de 14 de Junho de 2006, relativo a transferências de resíduos ([^16^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0022))
 
 No que se refere ao Regulamento (CE) n.º 1013/2006, deverá ser atribuída competência à Comissão para alterar os anexos tal como previsto no artigo 58.º e para aprovar certas medidas adicionais nos termos do artigo 59.º do mesmo regulamento. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais do Regulamento (CE) n.º 1013/2006, nomeadamente completando-o mediante o aditamento de novos elementos não essenciais, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
@@ -26,7 +26,7 @@ e) O anexo V deve ser alterado a fim de reflectir as alterações acordadas rela
 
 f) O anexo VIII deve ser alterado a fim de reflectir as convenções e acordos internacionais relevantes.
 
-2. O comité criado pela Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente ([^*4^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0023)) deve ser plenamente associado às deliberações no quadro da alteração do anexo IX.
+2. O comité criado pela Directiva 91/692/CEE do Conselho, de 23 de Dezembro de 1991, relativa à normalização e à racionalização dos relatórios sobre a aplicação de determinadas directivas respeitantes ao ambiente ([^*4^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0023)) deve ser plenamente associado às deliberações no quadro da alteração do anexo IX.
 
 3. O artigo 59.º passa a ter a seguinte redacção:
 

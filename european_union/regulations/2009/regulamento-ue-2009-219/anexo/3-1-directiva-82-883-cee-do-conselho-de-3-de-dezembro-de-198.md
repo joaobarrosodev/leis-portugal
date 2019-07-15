@@ -1,4 +1,4 @@
-### 3.1. Directiva 82/883/CEE do Conselho, de 3 de Dezembro de 1982, relativa às modalidades de vigilância e de controlo dos meios afectados por descargas provenientes da indústria de dióxido de titânio ([^10^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0014))
+### 3.1. Directiva 82/883/CEE do Conselho, de 3 de Dezembro de 1982, relativa às modalidades de vigilância e de controlo dos meios afectados por descargas provenientes da indústria de dióxido de titânio ([^10^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0014))
 
 No que se refere à Directiva 82/883/CEE, deverá ser atribuída competência à Comissão para adaptar os anexos ao progresso técnico e científico, no que se refere aos parâmetros enumerados na coluna «determinação facultativa» e aos métodos de medida de referência. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 82/883/CEE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 

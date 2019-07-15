@@ -1,4 +1,4 @@
-### 2.3. Directiva 2000/14/CE do Parlamento Europeu e do Conselho, de 8 de Maio de 2000, relativa à aproximação das legislações dos Estados-Membros em matéria de emissões sonoras para o ambiente dos equipamentos para utilização no exterior ([^3^](http://publications.europa.eu/resource/cellar/2bddb6ca-367f-4bc2-b35f-fd637f44f4a9.0015.02/DOC_1#E0004))
+### 2.3. Directiva 2000/14/CE do Parlamento Europeu e do Conselho, de 8 de Maio de 2000, relativa à aproximação das legislações dos Estados-Membros em matéria de emissões sonoras para o ambiente dos equipamentos para utilização no exterior ([^3^](http://publications.europa.eu/resource/cellar/ef5628d8-0194-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0004))
 
 No que se refere à Directiva 2000/14/CE, deverá ser atribuída competência à Comissão para aprovar medidas de execução para a adaptação do anexo III ao progresso técnico. Atendendo a que têm alcance geral e se destinam a alterar elementos não essenciais da Directiva 2000/14/CE, essas medidas devem ser aprovadas pelo procedimento de regulamentação com controlo previsto no artigo 5.º-A da Decisão 1999/468/CE.
 
