@@ -1,8 +1,8 @@
 ###### Artigo 41.º — Comissões distritais de cooperação
 
-1.º As comissões distritais de cooperação, adiante designadas por comissões distritais, têm composição paritária, sendo constituídas por três membros designados pela segurança social e por um membro designado por cada uma das seguintes entidades: Confederação Nacional das Instituições de Solidariedade, União das Misericórdias Portuguesas e União das Mutualidades Portuguesas.
+1 - As comissões distritais de cooperação, adiante designadas por comissões distritais, têm composição paritária, sendo constituídas por quatro membros designados pela segurança social e por um membro designado por cada uma das entidades representativas das instituições sociais, previstas no n.º 3 do artigo 13.º do Decreto-Lei n.º 120/2015, de 30 de junho, na sua redação atual.
 
-2.º Na impossibilidade de designação de um membro de uma das entidades referidas no número anterior, a comissão distrital é constituída apenas por dois membros designados pelo centro distrital do ISS, I. P. por forma a garantir-se a sua composição paritária.
+2 - Na impossibilidade de designação de um membro de uma ou mais de uma das entidades representativas das instituições sociais, a comissão distrital é constituída pelo mesmo número de membros designados pelo centro distrital do ISS, I. P., por forma a garantir-se a sua composição paritária.
 
 3.º As comissões distritais de cooperação funcionam junto dos serviços descentralizados do ISS, I. P., competindo-lhes:
 
@@ -17,3 +17,5 @@ c) Reportar à CNC as situações que, pela frequência da sua verificação ou 
 5.º A organização e funcionamento das comissões distritais constam de regulamento interno a aprovar pela CNC.
 
 6.º Sempre que se justifique, e após o parecer da CNC, as comissões distritais podem dar lugar a comissões que integrem mais do que um distrito.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218-D/2019 - Diário da República n.º 133/2019, 1º Suplemento, Série I de 2019-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/218-d-2019-123183032), em vigor a partir de 2019-07-16, produz efeitos a partir de 2019-07-01

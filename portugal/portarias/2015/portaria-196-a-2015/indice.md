@@ -84,6 +84,8 @@
 
 ### Capítulo V — Incumprimento e fiscalização
 
+[Artigo 33.º-A — Acompanhamento e apoio técnico](artigo-0033-a.md)
+
 #### Secção I — Incumprimento
 
 [Artigo 34.º — Consequências do incumprimento](artigo-0034.md)

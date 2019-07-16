@@ -19,3 +19,7 @@ b) Realizar obras de conservação nas instalações objeto do acordo de gestão
 3.º Nas situações previstas na alínea b) do artigo 21.º as obras de conservação do edificado são da responsabilidade da instituição, mediante prévia autorização escrita do ISS, I. P.
 
 4.º Findo o acordo de gestão, caso haja lugar ao reembolso do valor de obras realizadas, nos termos do número anterior, a instituição pode ser reembolsada nos termos legais aplicáveis.
+
+5 - Nas situações previstas na alínea b) do artigo 21.º pode ainda a instituição realizar obras de alteração, ampliação ou reabilitação do edificado, com prévia autorização, por escrito, do ISS, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218-D/2019 - Diário da República n.º 133/2019, 1º Suplemento, Série I de 2019-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/218-d-2019-123183032), em vigor a partir de 2019-07-16, produz efeitos a partir de 2019-07-01

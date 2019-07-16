@@ -4,9 +4,9 @@
 
 2.º A CNC tem composição paritária, sendo constituída por representantes das seguintes entidades:
 
-a) Três membros em representação do ministério que tutela a segurança social, designados pela Direção-Geral da Segurança Social, pelo Instituto da Segurança Social, e pelo Gabinete de Estratégia e Planeamento;
+a) Quatro representantes do ministério que tutela a segurança social designados, um pela Direção-Geral da Segurança Social, dois pelo Instituto da Segurança Social, I. P., e um pelo Gabinete de Estratégia e Planeamento;
 
-b) Três membros em representação do sector social e solidário, designados pela Confederação Nacional das Instituições de Solidariedade, pela União das Misericórdias Portuguesas e pela União das Mutualidades Portuguesas.
+b) Um representante de cada uma das entidades representativas das instituições sociais, previstas no n.º 3 do artigo 13.º do Decreto-Lei n.º 120/2015, de 30 de junho, na sua redação atual.
 
 3 - A CNC é coordenada pela Direção-Geral da Segurança Social.
 
@@ -25,5 +25,7 @@ d) Avaliar a operacionalização dos instrumentos e legislação sobre cooperaç
 e) Conhecer dos recursos para si interpostos, nas situações em que tal interposição haja lugar.
 
 6.º Com ligação estreita à CNC são ainda criadas comissões de cooperação distritais para acompanhamento e avaliação.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218-D/2019 - Diário da República n.º 133/2019, 1º Suplemento, Série I de 2019-07-15](https://diariodarepublica.pt/dr/detalhe/portaria/218-d-2019-123183032), em vigor a partir de 2019-07-16, produz efeitos a partir de 2019-07-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 296/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/portaria/296-2016-105263936), em vigor a partir de 2016-11-29
