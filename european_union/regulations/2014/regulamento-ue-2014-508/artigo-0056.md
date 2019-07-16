@@ -2,7 +2,7 @@
 
 1. A fim de promover a saúde e o bem-estar dos animais em empresas aquícolas, nomeadamente em termos de prevenção e biossegurança, o FEAMP pode apoiar:
 
-a) Os custos do controlo e erradicação de doenças na aquicultura, nos termos do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0018)), incluindo os custos operacionais necessários para cumprir as obrigações previstas num plano de erradicação;
+a) Os custos do controlo e erradicação de doenças na aquicultura, nos termos do Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/ce95a031-c321-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0019)), incluindo os custos operacionais necessários para cumprir as obrigações previstas num plano de erradicação;
 
 b) O estabelecimento de boas práticas gerais e específicas por espécie, ou de códigos de conduta relativos à biossegurança ou às necessidades de saúde e bem-estar animal na aquicultura;
 

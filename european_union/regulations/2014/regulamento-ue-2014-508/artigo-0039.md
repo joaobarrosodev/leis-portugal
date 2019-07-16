@@ -6,7 +6,7 @@
 
 3. Os Estados-Membros devem dar aos resultados das operações financiadas ao abrigo do presente artigo a publicidade adequada, nos termos do artigo 119.º.
 
-4. Os navios de pesca envolvidos em projetos financiados ao abrigo do presente artigo não podem representar mais de 5 % do total dos navios da frota nacional ou mais de 5 % da arqueação bruta da frota nacional, calculados aquando da apresentação do pedido. A pedido de um Estado-Membro, em circunstâncias devidamente justificadas e com base numa recomendação do Comité Científico, Técnico e Económico das Pescas (CCTEP), criado pela Decisão 2005/629/CE da Comissão ([^11^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0011)), a Comissão pode aprovar projetos que ultrapassem os limites fixados no presente número.
+4. Os navios de pesca envolvidos em projetos financiados ao abrigo do presente artigo não podem representar mais de 5 % do total dos navios da frota nacional ou mais de 5 % da arqueação bruta da frota nacional, calculados aquando da apresentação do pedido. A pedido de um Estado-Membro, em circunstâncias devidamente justificadas e com base numa recomendação do Comité Científico, Técnico e Económico das Pescas (CCTEP), criado pela Decisão 2005/629/CE da Comissão ([^12^](http://publications.europa.eu/resource/cellar/ce95a031-c321-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0012)), a Comissão pode aprovar projetos que ultrapassem os limites fixados no presente número.
 
 5. As operações não qualificadas como pesca para fins científicos nos termos do artigo 33.º do Regulamento (CE) n.º 1224/2009, consistentes na testagem de novas artes ou técnicas de pesca, são efetuadas nos limites das possibilidades de pesca atribuídas ao Estado-Membro em causa.
 

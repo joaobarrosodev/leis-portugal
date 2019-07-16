@@ -18,7 +18,7 @@
 
 7) «Pesca interior»: atividades de pesca efetuadas com fins comerciais em águas interiores por navios ou por outros engenhos, incluindo os utilizados para a pesca no gelo;
 
-8) «Gestão integrada das zonas costeiras»: estratégias e medidas como as descritas na Recomendação 2002/413/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0001));
+8) «Gestão integrada das zonas costeiras»: estratégias e medidas como as descritas na Recomendação 2002/413/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ce95a031-c321-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 9) «Governação marítima integrada»: a gestão coordenada de todas as políticas setoriais ao nível da União relativas aos oceanos, aos mares e às regiões costeiras;
 
@@ -30,6 +30,6 @@
 
 13) «Medida»: um conjunto de operações;
 
-14) «Pequena pesca costeira»: a pesca exercida por navios de pesca de comprimento de fora a fora inferior a 12 metros que não utilizam artes de pesca rebocadas constantes do Anexo I, quadro 3, do Regulamento (CE) n.º 26/2004 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/8b56139c-d570-4a04-872f-f4ae10912942.0015.02/DOC_1#E0002));
+14) «Pequena pesca costeira»: a pesca exercida por navios de pesca de comprimento de fora a fora inferior a 12 metros que não utilizam artes de pesca rebocadas constantes do Anexo I, quadro 3, do Regulamento (CE) n.º 26/2004 da Comissão ([^2^](http://publications.europa.eu/resource/cellar/ce95a031-c321-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 15) «Navios que operam exclusivamente em águas interiores»: navios que exercem atividades de pesca comercial em águas interiores, não incluídos no ficheiro da frota de pesca da União.

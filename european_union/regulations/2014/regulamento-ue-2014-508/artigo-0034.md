@@ -14,7 +14,9 @@ b) Pescadores que tenham trabalhado no mar durante pelo menos 90 dias por ano no
 
 3. Os pescadores em causa cessam efetivamente todas as atividades de pesca. Os beneficiários devem fornecer à autoridade competente a prova da cessação efetiva das atividades de pesca. A compensação é reembolsada *pro rata temporis* sempre que o pescador retome uma atividade de pesca num prazo inferior a dois anos a contar da data de apresentação do pedido de apoio.
 
-4. O apoio ao abrigo do presente artigo pode ser concedido até 31 de dezembro de 2017.
+4. O apoio ao abrigo do presente artigo pode ser concedido até 31 de dezembro de 2017, salvo nos casos em que as medidas de cessação permanente forem adotadas a fim de atingir os objetivos do plano plurianual para a conservação e a exploração sustentável das unidades populacionais demersais no mar Mediterrâneo Ocidental, estabelecidos pelo Regulamento (UE) 2019/1022 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/ce95a031-c321-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0010)).
+
+4-A. As despesas relacionadas com as medidas de cessação permanente adotadas a fim de atingir os objetivos do Regulamento (UE) 2019/1022 são elegíveis para apoio do FEAMP a partir da entrada em vigor do referido regulamento.
 
 5. O apoio ao abrigo do presente artigo só pode ser pago depois de a capacidade equivalente ter sido definitivamente retirada do registo da frota de pesca da União e de as licenças e autorizações de pesca terem sido também definitivamente retiradas. O beneficiário não pode registar um novo navio de pesca durante o prazo de cinco anos subsequente à receção do apoio. A redução de capacidade resultante da cessação definitiva das atividades de pesca com ajuda pública acarreta a redução definitiva equivalente dos limites máximos da capacidade de pesca definidos no Anexo II do Regulamento (UE) n.º 1380/2013.
 
