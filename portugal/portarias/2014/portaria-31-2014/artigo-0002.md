@@ -14,4 +14,8 @@ e) Estarem devidamente autorizadas para o exercício das atividades que desenvol
 
 f) Terem, pelo menos, 55% das atividades desenvolvidas no âmbito da ação social abrangidas por acordo de cooperação.
 
+g) Não terem plano de reestruturação com financiamento em curso nem terem sido beneficiárias, em candidatura imediatamente anterior, a este Fundo.
+
 2- O não cumprimento do disposto no número anterior determina a não aceitação da candidatura.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218-C/2019](https://diariodarepublica.pt/dr/detalhe/portaria/218-c-2019-123183031), publicado em 2019-07-15.

@@ -4,7 +4,7 @@
 
 2- A candidatura é instruída com documentos comprovativos do preenchimento das condições de acesso constantes do artigo 2.º, com o relatório de diagnóstico e proposta de plano de reestruturação aprovados pelo órgão de administração da entidade candidata.
 
-3- Para a elaboração do relatório de diagnóstico e do plano de reestruturação, o conselho de gestão, sob proposta da respetiva entidade representativa, nomeia um gestor de processo ao qual compete apoiar as entidades candidatas na sua preparação bem como acompanhar a aplicação do referido plano de reestruturação e do acordo de apoio financeiro, nas diversas fases e até conclusão dos mesmos.
+3 - (Revogado.)
 
 4- O relatório de diagnóstico, referido no n.º 2, integra, obrigatoriamente, os seguintes elementos:
 
@@ -43,3 +43,5 @@ d) A calendarização da implementação das alterações estruturais propostas.
 e) A definição de medidas complementares de controlo da execução orçamental e operacional que permitam acompanhar e monitorizar a respetiva reestruturação.
 
 7- O relatório de diagnóstico e o plano de reestruturação, previstos nos números anteriores, devem ser aprovados pelo órgão de administração da entidade candidata e, quando exigível, pela Assembleia Geral.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 218-C/2019](https://diariodarepublica.pt/dr/detalhe/portaria/218-c-2019-123183031), publicado em 2019-07-15.
