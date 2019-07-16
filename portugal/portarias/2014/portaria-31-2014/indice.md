@@ -8,7 +8,7 @@
 
 [Artigo 3.º — Formalização e instrução da candidatura](artigo-0003.md)
 
-[Artigo 4.º — Parecer](artigo-0004.md)
+[Artigo 4.º — Seleção de candidaturas](artigo-0004.md)
 
 [Artigo 5.º — Decisão](artigo-0005.md)
 
