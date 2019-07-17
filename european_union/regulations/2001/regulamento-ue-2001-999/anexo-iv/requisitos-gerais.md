@@ -58,9 +58,9 @@ d) Gorduras fundidas provenientes de ruminantes, com um nível máximo de impure
 
 1. A exportação de proteínas animais transformadas provenientes de ruminantes, ou de proteínas animais transformadas provenientes de ruminantes e de não ruminantes, é sujeita ao cumprimento das seguintes condições:
 
-a) As proteínas animais transformadas devem ser transportadas em contentores selados, diretamente da unidade de transformação onde são produzidas até ao ponto de saída do território da União, que deve ser de um posto de inspeção fronteiriço constante do anexo I da Decisão 2009/821/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/8f4072d8-d19b-4361-93ce-e923e8fd2ff7.0015.02/DOC_1#E0030)). Antes de sair do território da União, o operador responsável pela organização do transporte das proteínas animais transformadas deve informar a autoridade competente desse posto de inspeção fronteiriço da chegada da remessa ao ponto de saída;
+a) As proteínas animais transformadas devem ser transportadas em contentores selados, diretamente da unidade de transformação onde são produzidas até ao ponto de saída do território da União, que deve ser de um posto de inspeção fronteiriço constante do anexo I da Decisão 2009/821/CE da Comissão ([^24^](http://publications.europa.eu/resource/cellar/2934de96-c319-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0030)). Antes de sair do território da União, o operador responsável pela organização do transporte das proteínas animais transformadas deve informar a autoridade competente desse posto de inspeção fronteiriço da chegada da remessa ao ponto de saída;
 
-b) A remessa deve ser acompanhada de um documento comercial devidamente preenchido, apresentado de acordo com o modelo estabelecido no anexo VIII, capítulo III, ponto 6, do Regulamento (UE) n.º 142/2011 e emitido a partir do sistema informático veterinário integrado (TRACES) introduzido pela Decisão 2004/292/CE da Comissão ([^25^](http://publications.europa.eu/resource/cellar/8f4072d8-d19b-4361-93ce-e923e8fd2ff7.0015.02/DOC_1#E0031)). Nesse documento comercial, o posto de inspeção fronteiriço de saída deve ser indicado como ponto de saída na casa I.28;
+b) A remessa deve ser acompanhada de um documento comercial devidamente preenchido, apresentado de acordo com o modelo estabelecido no anexo VIII, capítulo III, ponto 6, do Regulamento (UE) n.º 142/2011 e emitido a partir do sistema informático veterinário integrado (TRACES) introduzido pela Decisão 2004/292/CE da Comissão ([^25^](http://publications.europa.eu/resource/cellar/2934de96-c319-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0031)). Nesse documento comercial, o posto de inspeção fronteiriço de saída deve ser indicado como ponto de saída na casa I.28;
 
 c) Quando a remessa chegar ao ponto de saída, a autoridade competente do posto de inspeção fronteiriço deve verificar o selo de cada um dos contentores apresentados no posto de inspeção fronteiriço.
 
@@ -68,9 +68,45 @@ d) A autoridade competente responsável pelo estabelecimento de origem deve efet
 
 2. Sem prejuízo do disposto no ponto 1, a exportação de produtos que contenham proteínas animais transformadas provenientes de ruminantes deve ser proibida.
 
-a) Tenham sido transformados em estabelecimentos de alimentos para animais de companhia aprovados em conformidade com o artigo 24.º do Regulamento (CE) n.º 1069/2009; e
+a) Aos alimentos transformados para animais de companhia que contenham proteínas animais transformadas provenientes de ruminantes, que:
 
-b) Sejam embalados e rotulados em conformidade com a legislação da União.
+i) tenham sido transformados em estabelecimentos ou instalações aprovados em conformidade com o artigo 24.º, n.º 1, alínea e), do Regulamento (CE) n.º 1069/2009, e
+
+ii) sejam embalados e rotulados em conformidade com a legislação da União.
+
+b) Aos fertilizantes orgânicos ou corretivos orgânicos do solo, tal como definidos no artigo 3.º, ponto 22, do Regulamento (CE) n.º 1069/2009, que contenham na sua composição proteínas animais transformadas derivadas provenientes de ruminantes ou uma mistura de proteínas animais transformadas de ruminantes e de não ruminantes, desde que:
+
+i) não contenham matérias da categoria 1 e produtos delas derivados ou matérias da categoria 2 e produtos delas derivados, exceto chorume, tal como definido no artigo 3.º, ponto 20, do Regulamento (CE) n.º 1069/2009, transformado em conformidade com as regras para a colocação no mercado de chorume transformado, estabelecidas no anexo XI, capítulo I, secção 2, alíneas a), b), d) e e), do Regulamento (UE) n.º 142/2011 da Comissão,
+
+ii) as proteínas animais transformadas contidas nos fertilizantes orgânicos ou nos corretivos orgânicos do solo cumpram os requisitos específicos descritos no anexo X, capítulo II, secção 1, do Regulamento (UE) n.º 142/2011,
+
+iii) os fertilizantes orgânicos ou os corretivos orgânicos do solo podem conter outras matérias da categoria 3 que tenham sido transformadas em conformidade com:
+
+— qualquer dos métodos de processamento 1 a 7 referidos no anexo IV, capítulo III, do Regulamento (UE) n.º 142/2011 ou
+
+— os requisitos estabelecidos no anexo V, capítulo III, secção 1, do Regulamento (UE) n.º 142/2011, no caso de composto ou de resíduos da digestão provenientes da transformação de subprodutos animais em biogás, ou
+
+— os requisitos específicos estabelecidos no anexo XIII do Regulamento (UE) n.º 142/2011, caso essas matérias possam ser utilizadas para fertilizantes orgânicos e corretivos orgânicos do solo em conformidade com esse regulamento,
+
+iv) tenham sido produzidos em estabelecimentos ou instalações aprovados em conformidade com o artigo 24.º, n.º 1, alínea f), do Regulamento (CE) n.º 1069/2009,
+
+v) sejam misturados com uma proporção suficiente de um componente, autorizado pela autoridade competente do Estado-Membro onde são produzidos os fertilizantes orgânicos ou os corretivos orgânicos do solo, que diminua a palatabilidade do produto para os animais ou seja de outro modo eficaz para impedir uma má utilização da mistura para efeitos de alimentação de animais. Este componente deve ser misturado com os fertilizantes orgânicos ou os corretivos orgânicos do solo na instalação que os fabrica ou numa instalação registada para esse fim em conformidade com o anexo XI, capítulo II, secção 1, ponto 2, do Regulamento (UE) n.º 142/2011.
+
+vi) tenham sido transformados para assegurar a descontaminação de agentes patogénicos, em conformidade com o anexo XI, capítulo II, secção 1, ponto 5, do Regulamento (UE) n.º 142/2011,
+
+vii) apresentem um rótulo, afixado na embalagem ou recipiente, ostentando a menção «fertilizantes orgânicos ou corretivos orgânicos do solo — não permitir o pastoreio ou a utilização de culturas como forragem durante pelo menos 21 após a aplicação»,
+
+viii) sejam exportados em conformidade com as seguintes condições:
+
+— devem ser transportados em contentores selados, diretamente da instalação que fabrica os fertilizantes orgânicos ou os corretivos orgânicos do solo ou da instalação registada onde o componente que diminui a palatabilidade do produto para os animais é adicionado, até ao ponto de saída do território da União, que deve ser um posto de controlo fronteiriço enumerado no anexo I da Decisão 2009/821/CE da Comissão. Antes da saída do território da União, o operador responsável pela organização do transporte dos fertilizantes orgânicos ou dos corretivos orgânicos do solo deve informar a autoridade competente desse posto de controlo fronteiriço da chegada da remessa ao ponto de saída,
+
+— a remessa deve ser acompanhada de um documento comercial devidamente preenchido, elaborado de acordo com o modelo estabelecido no anexo VIII, capítulo III, ponto 6, do Regulamento (UE) n.º 142/2011 e emitido a partir do sistema informático veterinário integrado (TRACES) introduzido pela Decisão 2004/292/CE da Comissão. Nesse documento comercial, o posto de controlo fronteiriço de saída deve ser indicado na casa I.28,
+
+— quando a remessa chegar ao ponto de saída, a autoridade competente do posto de controlo fronteiriço deve, com base no risco, verificar o selo dos contentores apresentados no posto de controlo fronteiriço. Se o selo for verificado e a verificação não for satisfatória, a remessa deve ser destruída ou reexpedida para o estabelecimento de origem, indicado na casa I.12 do documento comercial,
+
+— a autoridade competente do posto de controlo fronteiriço deve, através do sistema TRACES, informar a autoridade competente indicada na casa I.4 do documento comercial da chegada da remessa ao ponto de saída e, se for caso disso, dos resultados da verificação do selo e das eventuais medidas corretivas adotadas,
+
+— a autoridade competente responsável pela instalação de fabrico de origem ou pela instalação registada em que o componente que diminui a palatabilidade do produto para os animais é adicionado deve realizar controlos oficiais baseados no risco, a fim de verificar a conformidade com o primeiro e segundo travessões e verificar se, para cada remessa exportada de fertilizantes orgânicos e de corretivos orgânicos do solo que contenham na sua composição proteínas animais transformadas provenientes de ruminantes ou uma mistura de proteínas animais transformadas de ruminantes e de não ruminantes, foi recebida da autoridade competente do posto de controlo fronteiriço, através do sistema TRACES, a confirmação do controlo efetuado no ponto de saída.
 
 3. A exportação de proteínas animais transformadas provenientes de não ruminantes, ou de alimentos compostos para animais que contenham essas proteínas, é sujeita ao cumprimento das seguintes condições:
 
@@ -101,6 +137,16 @@ c) Às proteínas animais transformadas provenientes de insetos de criação, de
 d) Aos alimentos compostos para animais que não contenham outras proteínas animais transformadas além da farinha de peixe e às proteínas animais transformadas provenientes de insetos de criação, desde que sejam produzidos em conformidade com o presente anexo;
 
 e) Às proteínas animais transformadas provenientes de não ruminantes destinadas ao fabrico de alimentos para animais de companhia ou de fertilizantes orgânicos e corretivos orgânicos do solo no país terceiro de destino, desde que, antes da exportação, o exportador assegure que cada remessa de proteínas animais transformadas é analisada em conformidade com o método de análise constante do ponto 2.2 do anexo VI do Regulamento (CE) n.º 152/2009, a fim de comprovar a ausência de constituintes de origem ruminante.
+
+5. A exportação de fertilizantes orgânicos ou de corretivos orgânicos do solo que contenham na sua composição proteínas animais transformadas provenientes apenas de não ruminantes e que não contenham matérias de origem ruminante deve estar subordinada ao cumprimento das seguintes condições:
+
+a) Aplicam-se os requisitos estabelecidos no ponto 2, alínea b), subalíneas i), ii), iii), iv), v), vi) e vii) da presente secção. As condições estabelecidas no ponto 2, alínea b), subalíneas v) e vii), não são aplicáveis aos fertilizantes orgânicos nem aos corretivos orgânicos do solo em embalagens prontas para venda com um peso não superior a 50 kg para utilização pelo consumidor final;
+
+b) As proteínas animais transformadas provenientes de não ruminantes contidas nos fertilizantes orgânicos ou nos corretivos orgânicos do solo devem ser produzidas em unidades de transformação que preencham os requisitos do capítulo IV, secção D, alínea c), e que constem da lista prevista no capítulo V, secção A, ponto 1, alínea d);
+
+c) Os fertilizantes orgânicos ou os corretivos orgânicos do solo foram produzidos em estabelecimentos ou instalações exclusivamente dedicados à transformação de fertilizantes orgânicos ou de corretivos orgânicos do solo que não contenham matérias provenientes de ruminantes.
+
+d) Os fertilizantes orgânicos ou os corretivos orgânicos do solo são transportados para o ponto de saída do território da União em material de embalagem novo ou em contentores para transporte a granel que não sejam utilizados para o transporte de matérias de origem ruminante ou que tenham sido previamente limpos a fim de evitar a contaminação cruzada, em conformidade com um procedimento documentado previamente autorizado pela autoridade competente.
 
 1. Os controlos oficiais realizados pela autoridade competente a fim de verificar o cumprimento das regras estabelecidas no presente anexo devem incluir inspeções e colheita de amostras para análise de proteínas animais transformadas e de alimentos para animais, em conformidade com os métodos de análise para a determinação de constituintes de origem animal no quadro do controlo de alimentos para animais estabelecido no anexo VI do Regulamento (CE) n.º 152/2009.
 

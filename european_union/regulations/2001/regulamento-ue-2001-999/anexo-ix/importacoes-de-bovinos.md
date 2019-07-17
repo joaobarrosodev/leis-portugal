@@ -2,9 +2,9 @@
 
 As importações de bovinos a partir de um país ou região com um risco negligenciável de EEB devem ser sujeitas à apresentação de um certificado sanitário que ateste que:
 
-a) os animais nasceram e foram criados permanentemente num país ou região ou em países ou regiões classificados, em conformidade com a Decisão 2007/453/CE da Comissão ([^31^](http://publications.europa.eu/resource/cellar/8f4072d8-d19b-4361-93ce-e923e8fd2ff7.0015.02/DOC_1#E0037)), como países ou regiões apresentando um risco negligenciável de EEB;
+a) os animais nasceram e foram criados permanentemente num país ou região ou em países ou regiões classificados, em conformidade com a Decisão 2007/453/CE da Comissão ([^31^](http://publications.europa.eu/resource/cellar/2934de96-c319-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0037)), como países ou regiões apresentando um risco negligenciável de EEB;
 
-b) os animais estão identificados através de um sistema de identificação permanente que permite detetar a mãe e o efetivo de origem, e não foram expostos aos seguintes bovinos:
+b) os animais estão identificados através de um sistema de identificação permanente que permite detetar a mãe e o efetivo de origem, e não são nenhum dos seguintes bovinos:
 
 i) todos os casos de EEB,
 
@@ -22,7 +22,7 @@ As importações de bovinos de um país ou região com um risco controlado de EE
 
 a) o país ou região está classificado, em conformidade com a Decisão 2007/453/CE, como país ou região apresentando um risco controlado de EEB;
 
-b) os animais estão identificados através de um sistema de identificação permanente que permite detetar a mãe e o efetivo de origem, e não foram expostos aos seguintes bovinos:
+b) os animais estão identificados através de um sistema de identificação permanente que permite detetar a mãe e o efetivo de origem, e não são nenhum dos seguintes bovinos:
 
 i) todos os casos de EEB,
 
@@ -42,7 +42,7 @@ a) o país ou região está classificado em conformidade com a Decisão 2007/453
 
 b) a alimentação de ruminantes com farinhas de carne e de ossos ou torresmos provenientes de ruminantes, tal como definidos no Código Sanitário para os Animais Terrestres da OIE, foi proibida e essa proibição entrou efetivamente em vigor no país ou região;
 
-c) os animais estão identificados através de um sistema de identificação permanente que permite detetar a mãe e o efetivo de origem, e não foram expostos aos seguintes bovinos:
+c) os animais estão identificados através de um sistema de identificação permanente que permite detetar a mãe e o efetivo de origem, e não são nenhum dos seguintes bovinos:
 
 i) todos os casos de EEB,
 

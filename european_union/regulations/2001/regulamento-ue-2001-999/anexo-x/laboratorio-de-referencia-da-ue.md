@@ -1,18 +1,22 @@
 ### Laboratório de referência da UE
 
-1. O laboratório de referência da UE para as EET é:
+1. O laboratório de referência da UE para as EET é o consórcio entre o Istituto Zooprofilattico Sperimentale del Piemonte Liguria e Valle d'Aosta (IZSPLVA) e o Istituto Superiore di Sanità (ISS), liderado pelo IZSPLVA:
 
-The Animal Health and Veterinary Laboratories Agency
+Istituto Zooprofilattico Sperimentale del Piemonte, Liguria e Valle d'Aosta (IZSPLVA)
 
-Woodham Lane
+Via Bologna 148
 
-New Haw
+10154 Torino
 
-Addlestone
+Itália
 
-Surrey KT15 3NB
+Istituto Superiore di Sanità (ISS)
 
-Reino Unido
+Viale Regina Elena 299
+
+00161 Roma
+
+Itália
 
 2. São os seguintes os deveres e funções do laboratório de referência da UE:
 
