@@ -35,3 +35,7 @@ o) «Sobreenxertia», uma nova operação de enxertia, realizada numa planta enx
 p) «Subparcela», a porção contínua de terreno homogéneo com a mesma ocupação do solo existente numa mesma parcela, sendo os seus limites interiores ou coincidentes com essa parcela;
 
 q) «Vinha estreme», a parcela de vinha com um número de árvores dispersas, no seu interior, inferior ou igual a 20 por hectare.
+
+r) 'Sistema de suporte', a estrutura fixa de sustentação da vegetação, constituída por esteios e arames, em número variável, de acordo com o sistema de condução utilizado.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2019-07-17

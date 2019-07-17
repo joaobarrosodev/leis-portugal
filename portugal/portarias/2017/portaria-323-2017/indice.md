@@ -46,6 +46,8 @@
 
 [Artigo 22.º — Entrada em vigor e produção de efeitos](artigo-0022.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se referem a subalínea i) da alínea b) do n.º 4 do artigo 6.º e os n.os 2 e 4 do artigo 8.º]](anexo-i/anexo.md)
 
 [Anexo II — [a que se referem o n.º 1 do artigo 10.º e a alínea d) do n.º 3 do artigo 12.º]](anexo-ii/anexo.md)

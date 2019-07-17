@@ -1,6 +1,6 @@
 ## Anexo III — [a que se refere a alínea a) do n.º 1 do artigo 7.º]
 
-Valores unitários das ajudas para regiões de convergência
+Valores unitários das ajudas para regiões menos desenvolvidas e de transição
 
 1 - Melhoria das infraestruturas fundiárias:
 
@@ -38,6 +38,10 @@ ii) Em 10 % relativamente à opção pela manutenção da vinha velha;
 
 iii) Em 30 % no caso de utilização dos materiais em segunda mão utilizados no sistema de suporte.
 
+iv) Em 10 % no caso de plantação apenas com utilização de garfos em pé-franco;
+
+v) Em 10 % no caso do sistema de suporte se encontrar incompleto.
+
 2.2 - Nas candidaturas conjuntas, os valores constantes em «Instalação da vinha» são acrescidos em 10 %.
 
 3 - Sobreenxertia ou reenxertia: é atribuída uma ajuda de 2.400 euros/ha.
@@ -51,3 +55,5 @@ i) Sejam efetuadas em parcelas com um declive igual ou superior a 15 % em pelo m
 ii) Quando a parcela possua mais de 50 % da sua superfície com declive inferior a 15 %, a ajuda será calculada em função da respetiva repartição, «com» e «sem» alteração do perfil.
 
 6 - No caso da Região Demarcada do Douro, a alteração de perfil com terraceamento ou manutenção dos socalcos do Douro aplica-se à abertura sistemática dos terraços ou manutenção dos socalcos do Douro, em pelo menos 50 % da sua área total, entendendo-se por socalcos do Douro as plataformas horizontais ou inclinadas suportadas por muros em «pedra posta».
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2019-07-17

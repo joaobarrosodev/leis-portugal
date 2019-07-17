@@ -12,7 +12,7 @@ b) No caso de um ou mais proponentes de uma candidatura agrupada serem excluído
 
 c) Na impossibilidade de ser aplicado o referido no número anterior, conduzindo a que uma candidatura agrupada deixe de reunir as condições mínimas de elegibilidade, aplica-se o procedimento previsto no n.º 5 do artigo 10.º;
 
-d) Não são aceites alterações que impliquem a redução da pontuação atribuída à candidatura por aplicação dos critérios de prioridade constantes do anexo ii.
+d) (Revogada).
 
 4 - São consideradas alterações menores, que não implicam a submissão de pedido de alteração ao IFAP, I. P.:
 
@@ -23,3 +23,5 @@ b) A alteração dos porta-enxertos;
 c) A alteração do compasso, desde que tal não implique uma redução do valor do apoio;
 
 d) A alteração dos locais de investimento, desde que situados na mesma parcela de referência do iSIP.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2017-07-17

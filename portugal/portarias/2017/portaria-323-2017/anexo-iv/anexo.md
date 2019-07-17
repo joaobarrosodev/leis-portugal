@@ -1,6 +1,6 @@
 ## Anexo IV — [a que se refere a alínea a) do n.º 1 do artigo 7.º]
 
-Valores unitários das ajudas para regiões de competitividade regional e do emprego
+Valores unitários das ajudas para regiões mais desenvolvidas
 
 1 - Melhoria das infraestruturas fundiárias:
 
@@ -38,6 +38,10 @@ ii) Em 10 % relativamente à opção pela manutenção da vinha velha;
 
 iii) Em 30 % no caso de utilização dos materiais em segunda mão utilizados no sistema de suporte.
 
+iv) Em 10 % no caso de plantação apenas com utilização de garfos em pé-franco;
+
+v) Em 10 % no caso do sistema de suporte se encontrar incompleto.
+
 2.2 - Nas candidaturas conjuntas, os valores constantes em «Instalação da vinha» são acrescidos em 10 %.
 
 3 - Sobreenxertia ou reenxertia: é atribuída uma ajuda de 1.520 euros/ha.
@@ -49,3 +53,5 @@ iii) Em 30 % no caso de utilização dos materiais em segunda mão utilizados no
 i) Sejam efetuadas em parcelas com um declive igual ou superior a 15 % em pelo menos 50 % da sua área total; ou
 
 ii) Quando a parcela possua mais de 50 % da sua superfície com declive inferior a 15 %, a ajuda será calculada em função da respetiva repartição, «com» e «sem» alteração do perfil.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 220/2019 - Diário da República n.º 134/2019, Série I de 2019-07-16](https://diariodarepublica.pt/dr/detalhe/portaria/220-2019-123183041), em vigor a partir de 2019-07-17
