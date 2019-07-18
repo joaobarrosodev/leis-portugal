@@ -4,4 +4,6 @@ Sem prejuízo do disposto nos regimes de aplicação do PDR2020, no que se refer
 
 a) O valor unitário do bem ou serviço objeto de pagamento seja inferior a 250 euros;
 
-b) O valor total dos pagamentos em numerário não ultrapasse 10 % do valor total das despesas financiadas no âmbito da mesma candidatura ou projeto com o limite máximo de 3000 euros.
+b) O valor total dos pagamentos em numerário das despesas financiadas no âmbito da mesma candidatura ou projeto não ultrapasse o limite máximo de 3000 euros.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 223/2019 - Diário da República n.º 135/2019, Série I de 2019-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/223-2019-123234423), em vigor a partir de 2019-07-18
