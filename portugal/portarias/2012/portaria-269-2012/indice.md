@@ -23,3 +23,5 @@
 [Artigo 10.º — Disposição final](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
