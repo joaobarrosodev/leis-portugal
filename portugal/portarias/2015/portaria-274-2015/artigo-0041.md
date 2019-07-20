@@ -6,7 +6,7 @@
 
 3 - Apenas são aceites os pedidos de pagamento relativos a despesas pagas por transferência bancária, débito em conta ou cheque, comprovados por extrato bancário, nos termos previstos no termo de aceitação e nos números seguintes.
 
-4 - Pode ser apresentado um pedido de pagamento a título de adiantamento sobre o valor do investimento, no máximo até 50 % da despesa pública aprovada sujeita a reembolso de custos elegíveis efetivamente incorridos e pagos, mediante a constituição de garantia a favor do IFAP, I. P., correspondente a 100 % do montante do adiantamento.
+4 - Pode ser apresentado um pedido de pagamento a título de adiantamento sobre o valor do investimento, até 50 % da despesa pública aprovada, mediante a constituição de garantia a favor do IFAP, I. P., correspondente a 100 % do montante do adiantamento.
 
 5 - O pagamento é proporcional à realização do investimento elegível, devendo o montante da última prestação representar, pelo menos, 10 % da despesa total elegível da operação.
 
@@ -22,7 +22,9 @@
 
 10 - O disposto nos n.os 2, 3, 5 e 6 não é aplicável aos projetos com custos definidos exclusivamente através de tabelas normalizadas de custos unitários, podendo, nesse caso, ser apresentados até dois pedidos de pagamento por operação.
 
-11 - O disposto nos n.os 2 e 3 não é aplicável aos projetos ou parte de projetos com despesas definidas através de tabelas normalizadas de custos unitários.
+11 - O disposto nos n.os 2 e 3 não é aplicável aos projetos ou parte de projetos com custos definidos através de custos unitários.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900), em vigor a partir de 2019-07-20
 
 > Alterado pelo/a Artigo 10.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 

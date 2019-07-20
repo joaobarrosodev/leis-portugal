@@ -1,16 +1,10 @@
 ## Anexo XIII — Nível dos apoios
 
-(a que se refere o artigo 31.º)
-
-8.1.6, 'Melhoria do valor económico das florestas'
-
-I - Apoio ao investimento
-
 (ver documento original)
 
-II - Apoio à elaboração de PGF
+No caso de a candidatura incluir investimentos com níveis de apoio diferentes, o nível de apoio aplicável às despesas de elaboração e acompanhamento do projeto, elaboração do PGF e certificação da gestão florestal sustentável, corresponde à média ponderada dos níveis de apoio dos restantes investimentos.
 
-(ver documento original)
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900), em vigor a partir de 2019-07-20
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 42-A/2019 - Diário da República n.º 21/2019, 1º Suplemento, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/portaria/42-a-2019-118894326), em vigor a partir de 2019-01-31
 

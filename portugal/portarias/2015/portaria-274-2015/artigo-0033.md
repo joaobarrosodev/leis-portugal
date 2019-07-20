@@ -14,9 +14,9 @@ e) Manter a situação tributária e contributiva regularizada perante a adminis
 
 f) Manter um sistema de contabilidade organizada ou simplificada, nos termos da legislação em vigor;
 
-g) Manter a atividade e as condições legais necessárias ao exercício da mesma durante o período de cinco anos a contar da data de aceitação da concessão do apoio, ou até à data da conclusão da operação, se esta ultrapassar os cinco anos, quando aplicável;
+g) Manter a atividade e as condições legais necessárias ao exercício da mesma durante o período de cinco anos, ou de três anos quando estejam em causa investimentos de pequenas e médias empresas, em ambos os casos, a contar da data do pagamento final ao beneficiário;
 
-h) Não locar ou alienar os equipamentos, os povoamentos florestais e as instalações cofinanciadas, durante o período de cinco anos a contar da data de aceitação da concessão do apoio, ou até à data da conclusão da operação, se esta ultrapassar os cinco anos, sem prévia autorização da autoridade de gestão;
+h) Não locar ou alienar os equipamentos, os povoamentos florestais e as instalações cofinanciadas, durante o período de cinco anos, ou de três anos quando estejam em causa investimentos de pequenas e médias empresas, em ambos os casos, a contar da data do pagamento final ao beneficiário, sem prévia autorização da autoridade de gestão;
 
 i) Garantir que todos os pagamentos e recebimentos referentes à operação são efetuados através de conta bancária única, ainda que não exclusiva, do beneficiário, exceto em situações devidamente justificadas ou nas operações com despesas definidas através de tabelas normalizadas de custos unitários;
 
@@ -35,6 +35,8 @@ o) Comprovar o início da execução física da operação no prazo definido par
 2 - Em casos excecionais e devidamente justificados, o gestor pode autorizar a prorrogação do prazo estabelecido na alínea o) do número anterior.
 
 3 - Os beneficiários dos apoios às Operações 8.1.1 e 8.1.2 são obrigados a registar, em seu nome, as áreas de intervenção no Sistema de Identificação Parcelar (SIP).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900), em vigor a partir de 2019-07-20
 
 > Alterado pelo/a Artigo 10.º do/a [Portaria n.º 303/2018 - Diário da República n.º 227/2018, Série I de 2018-11-26](https://diariodarepublica.pt/dr/detalhe/portaria/303-2018-117114264), em vigor a partir de 2018-11-27
 
