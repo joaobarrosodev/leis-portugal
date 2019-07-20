@@ -36,4 +36,6 @@ f) Quantidade, valor unitário e valor global dos prémios a atribuir, anunciado
 
 10 - O Departamento de Jogos pode determinar que as extracções da Lotaria Nacional se realizem fora da sala de extracções ou em local diferente do inicialmente indicado, por aviso afixado nos locais e meios de estilo, e mediante divulgação através dos mediadores dos jogos sociais do Estado, dos órgãos de comunicação social, pela Internet e por quaisquer outros meios julgados adequados.
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 227-A/2019 - Diário da República n.º 137/2019, 1º Suplemento, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-a-2019-123324347), em vigor a partir de 2019-07-20
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 115/2013 - Diário da República n.º 58/2013, Série I de 2013-03-22](https://diariodarepublica.pt/dr/detalhe/portaria/115-2013-259402), em vigor a partir de 2013-03-23

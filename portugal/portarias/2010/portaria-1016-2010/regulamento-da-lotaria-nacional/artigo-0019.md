@@ -16,6 +16,8 @@
 
 8 - O Departamento de Jogos procede ao pagamento de prémios dos bilhetes ou fracções desmaterializados de montante igual ou superior a (euro) 5000 após a realização do acto de controlo do direito aos prémios pelo júri das extracções.
 
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 227-A/2019 - Diário da República n.º 137/2019, 1º Suplemento, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-a-2019-123324347), em vigor a partir de 2019-07-20
+
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 15/2014 - Diário da República n.º 16/2014, Série I de 2014-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/15-2014-571049), em vigor a partir de 2014-01-26

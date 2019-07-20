@@ -45,3 +45,5 @@ b) A cópia de segurança dos ditos suportes se encontre em lugar de segurança 
 17 - Para todos os efeitos entende-se como cópia de segurança dos registos existentes no sistema central os suportes informáticos obtidos a partir daquele, materializados em disco óptico, cassete, banda magnética ou outro em que se encontrem gravados os números vendidos dos bilhetes ou fracções correspondentes a cada sorteio.
 
 18 - Relativamente à aquisição de bilhetes ou fracções desmaterializados, a única prova de participação no sorteio são os registos informáticos do sistema central do Departamento de Jogos e as respectivas cópias de segurança.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 227-A/2019 - Diário da República n.º 137/2019, 1º Suplemento, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-a-2019-123324347), em vigor a partir de 2019-07-20

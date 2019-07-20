@@ -9,3 +9,5 @@
 a) Proceder aos registos dos números da Lotaria Nacional escolhidos pelos jogadores nos terminais de jogos, de acordo com o disposto no artigo 10.º;
 
 b) Depositar as importâncias recebidas dos jogadores com a venda, por seu intermédio, de bilhetes e fracções da Lotaria Nacional através dos terminais de jogos, depois de deduzida a remuneração a que têm direito e o valor dos prémios por si pagos.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 227-A/2019 - Diário da República n.º 137/2019, 1º Suplemento, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-a-2019-123324347), em vigor a partir de 2019-07-20
