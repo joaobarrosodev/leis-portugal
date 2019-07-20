@@ -10,6 +10,8 @@
 
 [Artigo 3.º — Definições](artigo-0003.md)
 
+[Artigo 3.º-A — Intervenções com escala territorial relevante](artigo-0003-a.md)
+
 [Artigo 4.º — Auxílios de Estado](artigo-0004.md)
 
 [Artigo 5.º — Cumulação dos Apoios](artigo-0005.md)

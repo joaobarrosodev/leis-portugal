@@ -14,4 +14,8 @@ i) Reabilitação de povoamentos florestais;
 
 ii) Reflorestação de áreas afetadas;
 
-iii) Recuperação de infraestruturas danificadas.
+iii) Recuperação de infraestruturas danificadas;
+
+c) Investimentos imateriais.
+
+> Alterado pelo/a [Portaria n.º 227/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-2019-123328902), em vigor a partir de 2019-07-20
