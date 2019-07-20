@@ -15,3 +15,5 @@
 7 - Os prémios de valor igual ou superior a (euro) 5.000 são pagos junto do Departamento de Jogos da Santa Casa da Misericórdia de Lisboa, mediante transferência para a conta bancária do portador do bilhete premiado, após a recolha e verificação da respetiva identificação, nos termos da legislação que regula as medidas de natureza preventiva e repressiva de combate ao branqueamento de vantagens de proveniência ilícita e de financiamento do terrorismo.
 
 8 - O Departamento de Jogos procede ao pagamento de prémios dos bilhetes ou frações desmaterializados de montante igual ou superior a (euro) 5000 após a realização do ato de controlo do direito aos prémios pelo júri das extrações.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 227-A/2019 - Diário da República n.º 137/2019, 1º Suplemento, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-a-2019-123324347), em vigor a partir de 2019-07-20

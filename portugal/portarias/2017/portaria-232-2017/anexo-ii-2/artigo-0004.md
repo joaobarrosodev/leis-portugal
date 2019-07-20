@@ -23,3 +23,5 @@ h) Números de código e de controlo.
 3 - O documento emitido através do terminal de jogos, nos termos do número anterior, é o único título válido para solicitar o pagamento do prémio e constitui a única prova de participação no sorteio.
 
 4 - Para todos os efeitos o documento emitido é identificado pelos números de controlo que nele figuram.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 227-A/2019 - Diário da República n.º 137/2019, 1º Suplemento, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-a-2019-123324347), em vigor a partir de 2019-07-20

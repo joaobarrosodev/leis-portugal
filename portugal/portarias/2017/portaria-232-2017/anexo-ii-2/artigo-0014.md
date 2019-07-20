@@ -103,3 +103,5 @@ s) O plano de prémios pode contemplar a criação de outros prémios.
 7 - Os conjuntos de bolas serão numerados, sendo sorteado em cada semana o conjunto a utilizar.
 
 8 - As operações da extração realizam-se em ato público e são presididas pelo júri das extrações, nos termos do artigo seguinte.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 227-A/2019 - Diário da República n.º 137/2019, 1º Suplemento, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/227-a-2019-123324347), em vigor a partir de 2019-07-20
