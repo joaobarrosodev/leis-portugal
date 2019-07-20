@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO TOTOLOTO
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
