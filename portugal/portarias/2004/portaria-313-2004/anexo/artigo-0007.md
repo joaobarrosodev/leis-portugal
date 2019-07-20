@@ -2,11 +2,11 @@
 
 1 - Devem os mediadores:
 
-a) Depositar as importâncias das apostas efetuadas nos jogos sociais do Estado por seu intermédio, depois de deduzida a remuneração a que têm direito e o valor dos prémios por si pagos;
+a) Depositar, nas datas ou nos prazos estabelecidos pelo DJSCML, as importâncias das apostas efetuadas nos jogos sociais do Estado por seu intermédio, depois de deduzida a remuneração a que têm direito e o valor dos prémios por si pagos;
 
 b) Ter conhecimento das disposições legais e regulamentares de cada um dos jogos explorados pelo DJSCML;
 
-c) Ter para distribuição gratuita e em local bem visível os bilhetes do Totoloto, Totobola e Totogolo ou outros cuja exploração venha a ser atribuída ao DJSCML;
+c) Ter, para distribuição gratuita e em local bem visível, os bilhetes para registo de apostas nos jogos de apostas mútuas e à cota e de outros cuja exploração venha a ser atribuída ao DJSCML;
 
 d) Ter para venda, em local bem visível, bilhetes ou fracções da Lotaria Nacional e da Lotaria Instantânea ou outros cuja exploração venha a ser atribuída ao DJSCML;
 
@@ -18,9 +18,9 @@ g) Prestar ao público os esclarecimentos necessários e inerentes às normas de
 
 h) Guardar sigilo sobre quaisquer informações, relacionadas com os jogadores, que venham a tomar conhecimento no exercício da atividade de mediação de jogos sociais do Estado;
 
-i) Informar o DJSCML da colocação dos bilhetes vendidos, por extração, quer da Lotaria Clássica, quer da Lotaria Popular, na semana anterior;
+i) Disponibilizar aos jogadores os planos e as listas oficiais de prémios da Lotaria Nacional, bem como toda a informação pública distribuída pelo DJSCML;
 
-j) Disponibilizar aos jogadores a impressão do registo no sítio www.jogossantacasa.pt e dos atos praticados no mesmo.
+j) (Revogada).
 
 2 - Constitui também obrigação dos mediadores afixar no estabelecimento onde exercem a actividade de mediação dos jogos da SCML, em local bem visível para o público:
 
@@ -28,7 +28,7 @@ a) O horário de funcionamento do estabelecimento;
 
 b) Os dias e horas limite de registo semanal de apostas, assim como da venda de bilhetes da Lotaria Nacional ou outros jogos que sejam atribuídos à SCML para serem explorados pelo DJSCML;
 
-c) Os cartazes de resultados dos concursos dos jogos de apostas mútuas imediatamente anteriores, os planos e a lista oficial de prémios da Lotaria Nacional, os cartazes informativos da Lotaria Instantânea e qualquer material referente a outros jogos atribuídos à SCML para serem explorados pelo DJSCML;
+c) Os cartazes de resultados dos concursos dos jogos de apostas mútuas imediatamente anteriores, os cartazes informativos da Lotaria Instantânea e qualquer material referente a outros jogos atribuídos à SCML para serem explorados pelo DJSCML;
 
 d) Todos os avisos, cartazes informativos e material publicitário que lhes forem enviados para afixação durante os respectivos prazos de validade.
 
@@ -36,9 +36,9 @@ d) Todos os avisos, cartazes informativos e material publicitário que lhes fore
 
 a) Qualquer alteração dos estatutos ou da constituição das respectivas gerências, administrações ou direcções;
 
-b) Insolvência;
+b) Pedido e declaração judicial de Insolvência;
 
-c) Mudança de ramo de actividade principal do estabelecimento onde se exerce a actividade de mediação dos jogos da SCML;
+c) Mudança de ramo de atividade principal do estabelecimento ou do local onde se exerce a atividade de mediação dos jogos da SCML;
 
 d) Trespasse, cessão de exploração, ou, em geral, qualquer mudança na titularidade ou na exploração do estabelecimento onde se exerce a actividade de mediação dos jogos da SCML, ainda que efectuada sem observância das disposições legais aplicáveis;
 
