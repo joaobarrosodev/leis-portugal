@@ -1,3 +1,0 @@
-### 2. ÂMBITO DA GARANTIA
-
-Devem ser fornecidas informações acerca das condições e âmbito da garantia. Sem prejuízo do carácter geral do que precede, estas informações devem incluir eventuais condições relativas à aplicação da garantia, na eventualidade de um incumprimento, ao abrigo das condições de emissão do título e das condições pertinentes de um seguro *mono-line* ou de um acordo *keepwell* concluído entre o emitente e o garante. Devem ser igualmente fornecidas informações acerca do eventual direito de veto do garante relativamente a alterações dos direitos do titular dos valores mobiliários, como sucede frequentemente no caso do seguro *mono-line*.

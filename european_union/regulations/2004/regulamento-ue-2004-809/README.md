@@ -23,3 +23,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-08-28 | REGULAMENTO DELEGADO (UE) N. o 759/2013 |
 | 2015-01-01 | REGULAMENTO DELEGADO (UE) 2015/1604 |
 | 2016-03-24 | REGULAMENTO DELEGADO (UE) 2016/301 |
+| 2019-07-21 | leis-portugal (ato por identificar) |

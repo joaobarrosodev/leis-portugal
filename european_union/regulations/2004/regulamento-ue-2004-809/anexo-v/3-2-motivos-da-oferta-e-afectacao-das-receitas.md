@@ -1,3 +1,0 @@
-### 3.2. Motivos da oferta e afectação das receitas
-
-Referir os motivos da oferta, se diferentes da obtenção de lucros e/ou da cobertura de determinados riscos. Se for caso disso, comunicar o montante total estimado dos custos da emissão/oferta e o montante líquido estimado das receitas. Tais despesas e receitas devem ser repartidos pelas principais utilizações previstas, apresentadas por ordem de prioridade. Se o emitente estiver consciente de que as receitas previstas não serão suficientes para financiar a totalidade das utilizações propostas, indicar o montante e as fontes das demais verbas necessárias.

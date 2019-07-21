@@ -1,5 +1,0 @@
-### 20.5. Informações financeiras intercalares e outras
-
-20.5.1. No caso de, desde a data dos últimos mapas financeiros auditados, o emitente ter publicado informações financeiras trimestrais ou semestrais, tais informações devem ser incluídas no prospecto. No caso de as informações financeiras trimestrais ou semestrais terem sido revistas ou auditadas, deve ser igualmente incluído um relatório de auditoria ou de revisão. Se as informações financeiras trimestrais ou semestrais não tiverem sido auditadas nem revistas, tal facto deve ser declarado.
-
-20.5.2. Se o prospecto for posterior, em mais de nove meses, ao termo do último exercício auditado, deve incluir informações financeiras intercalares, que podem não ter sido auditadas (facto que deve ser declarado), relativas, no mínimo, aos primeiros seis meses do exercício. As informações financeiras intercalares devem incluir comparações com o mesmo período do exercício anterior, podendo o requisito relativo a dados comparativos sobre a estrutura patrimonial ser satisfeito mediante a apresentação do balanço de final do exercício.

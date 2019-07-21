@@ -1,3 +1,0 @@
-### 2. FACTORES DE RISCO
-
-Devem ser divulgadas de forma proeminente, numa secção intitulada «Factores de risco», as informações relativas aos factores de risco significativos para os valores mobiliários propostos e/ou admitidos à negociação, a fim de permitir a avaliação dos riscos de mercado associados a estes valores mobiliários. Esta informação deverá incluir uma advertência dirigida aos investidores, chamando a atenção para o facto de poderem perder parte ou a totalidade do seu investimento e/ou, caso a responsabilidade dos investidores não se limitar ao valor do seu investimento, deverá incluir uma declaração correspondente, juntamente com uma descrição das circunstâncias em que ocorre esta responsabilidade adicional e o seu efeito financeiro previsível.

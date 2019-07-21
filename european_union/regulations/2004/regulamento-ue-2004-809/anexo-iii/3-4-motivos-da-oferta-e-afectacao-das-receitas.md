@@ -1,3 +1,0 @@
-### 3.4. Motivos da oferta e afectação das receitas
-
-Referir os motivos da oferta e, se for caso disso, o montante líquido estimado das receitas, repartido pelas principais utilizações previstas, apresentadas por ordem de prioridade. Se o emitente estiver consciente de que as receitas previstas não serão suficientes para financiar a totalidade das utilizações propostas, indicar o montante e as fontes das demais verbas necessárias. Devem ser fornecidos pormenores acerca da utilização das receitas, sobretudo se estas forem utilizadas na aquisição de activos, que não os inerentes à evolução normal das actividades, no financiamento da anunciada aquisição de outras empresas ou na amortização, redução ou liquidação de dívidas.

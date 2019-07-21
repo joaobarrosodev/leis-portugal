@@ -1,5 +1,0 @@
-### 23. INFORMAÇÕES DE TERCEIROS, DECLARAÇÕES DE PERITOS E DECLARAÇÕES DE EVENTUAIS INTERESSES
-
-23.1. No caso de uma declaração ou um relatório de uma pessoa que intervenha na qualidade de perito ser incluído no prospecto, deve ser indicado o nome, o endereço profissional, as qualificações e, se for caso disso, os interesses do perito em causa no emitente. Se a declaração ou o relatório tiverem sido elaborados a pedido do emitente, deve ser incluída uma declaração nesse sentido, que indique a forma que o documento assume e o contexto em que se inscreve, com a autorização da pessoa que tiver aprovado o conteúdo da parte em causa do prospecto.
-
-23.2. No caso de a informação ter sido obtida junto de terceiros, fornecer a confirmação de que a informação foi rigorosamente reproduzida e de que, tanto quanto seja do conhecimento do emitente e até onde este possa verificar com base em documentos publicados pelos terceiros em causa, não foram omitidos quaisquer factos cuja omissão possa tornar a informação menos rigorosa ou susceptível de induzir em erro. O emitente deve ainda identificar a fonte ou fontes da informação prestada.

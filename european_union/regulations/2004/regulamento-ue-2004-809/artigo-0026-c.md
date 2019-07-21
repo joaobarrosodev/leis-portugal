@@ -1,3 +1,0 @@
-###### Artigo 26.º-C — Requisitos proporcionados para as emissões de instituições de crédito referidas no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE
-
-As instituições de crédito que emitem valores mobiliários referidos no artigo 1.º, n.º 2, alínea j), da Diretiva 2003/71/CE que elaboram um prospeto em conformidade com o artigo 1.º, n.º 3, da Diretiva 2003/71/CE podem optar por incluir no seu prospeto informações financeiras históricas que cubram apenas o último exercício financeiro ou um período mais curto correspondente ao período de atividade do emitente, em conformidade com o anexo XXIX. Do presente regulamento.

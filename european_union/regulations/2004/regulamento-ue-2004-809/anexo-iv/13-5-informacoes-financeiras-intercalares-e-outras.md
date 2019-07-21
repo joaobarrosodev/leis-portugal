@@ -1,5 +1,0 @@
-### 13.5. Informações financeiras intercalares e outras
-
-13.5.1. No caso de, desde a data dos últimos mapas financeiros auditados, o emitente ter publicado informações financeiras trimestrais ou semestrais, tais informações devem ser incluídas no documento de registo. No caso de as informações financeiras trimestrais ou semestrais terem sido revistas ou auditadas, deve igualmente ser incluído um relatório de auditoria ou de revisão. Se as informações financeiras trimestrais ou semestrais não tiverem sido auditadas nem revistas, tal facto deve ser declarado.
-
-13.5.2. Se for posterior, em mais de nove meses, ao termo do último exercício auditado, o documento de registo deve incluir informações financeiras intercalares, relativas, no mínimo, aos primeiros seis meses do exercício. Se as informações financeiras intercalares não tiverem sido auditadas, tal facto deve ser declarado. As informações financeiras intercalares devem incluir comparações com o mesmo período do exercício anterior, podendo o requisito relativo a dados comparativos sobre a estrutura patrimonial ser satisfeito mediante a apresentação do balanço de final do exercício.
