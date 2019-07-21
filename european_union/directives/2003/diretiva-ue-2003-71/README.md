@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-05-23 | Diretiva 2014/51/UE |
 | 2017-07-20 | REGULAMENTO (UE) 2017/1129 |
 | 2018-07-21 | leis-portugal (ato por identificar) |
+| 2019-07-21 | leis-portugal (ato por identificar) |
