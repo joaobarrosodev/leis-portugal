@@ -40,7 +40,7 @@ d) Avaliar o pedido e a respectiva justificação.
 
 5. Um pedido de renovação de uma isenção deve ser apresentado até 18 meses antes da data de caducidade da isenção.
 
-[**►M35**](http://publications.europa.eu/resource/celex/32017L2102) —————**◄** A isenção existente permanece válida até a Comissão ter tomado uma decisão sobre a renovação do pedido.
+[**►M37**](http://publications.europa.eu/resource/celex/32017L2102) —————**◄** A isenção existente permanece válida até a Comissão ter tomado uma decisão sobre a renovação do pedido.
 
 6. No caso de o pedido de renovação de uma isenção ser indeferido ou de uma isenção ser revogada, a isenção expira num prazo mínimo de 12 meses e num prazo máximo de 18 meses a contar da data da decisão.
 
