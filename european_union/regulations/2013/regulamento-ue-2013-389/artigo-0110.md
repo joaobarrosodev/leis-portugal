@@ -2,7 +2,9 @@
 
 1. As informações, incluindo os depósitos de todas as contas, todas as operações efetuadas, o código de identificação de unidade único das licenças de emissão e o valor numérico único do número de série unitário das unidades de Quioto depositadas ou afetadas por uma operação, na posse do DOUE, do Registo da União e de qualquer outro registo PQ são consideradas confidenciais, exceto quando determinado em contrário pela legislação da União ou por disposições do direito nacional que tenham um objetivo legítimo compatível com o presente regulamento e sejam proporcionais.
 
-2. O administrador central ou de administrador nacional pode fornecer dados armazenados no Registo da União e no DOUE às seguintes entidades:
+2.
+
+O administrador central ou de administrador nacional pode fornecer dados armazenados no Registo da União e no DOUE às seguintes entidades:
 
 a) Autoridades de controlo da aplicação da lei e autoridades fiscais de um Estado-Membro;
 
@@ -12,7 +14,7 @@ c) Tribunal de Contas Europeu;
 
 d) Eurojust;
 
-e) Autoridades competentes referidas no artigo 11.º da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho [([^20])](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntr20-L_2013122PT.01000101-E0020) e no artigo 37.º, n.º 1, da Diretiva 2005/60/CE;
+e) Autoridades competentes referidas no artigo 11.º da Diretiva 2003/6/CE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#E0007)) e no artigo 37.º, n.º 1, da Diretiva 2005/60/CE;
 
 f) Autoridades de supervisão nacionais competentes;
 
@@ -24,7 +26,7 @@ g) Administradores nacionais dos Estados-Membros e autoridades competentes refer
 
 5. A pedido destas, o administrador central pode facultar o acesso a dados de operação, que não permitam a identificação direta de pessoas específicas, às entidades referidas no n.º 2 para fins de investigação de padrões de operação suspeitos. As entidades que disponham desse acesso podem comunicar os padrões de operação suspeitos a outras entidades enumeradas no n.º 2.
 
-6. A Europol deve obter acesso permanente em modo de leitura aos dados armazenados no Registo da União e no DOUE para fins do desempenho das suas funções nos termos da Decisão 2009/371/JAI do Conselho [([^21])](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntr21-L_2013122PT.01000101-E0021). A Europol deve manter a Comissão informada da utilização que fizer dos dados.
+6. A Europol deve obter acesso permanente em modo de leitura aos dados armazenados no Registo da União e no DOUE para fins do desempenho das suas funções nos termos da Decisão 2009/371/JAI do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#E0008)). A Europol deve manter a Comissão informada da utilização que fizer dos dados.
 
 7. Os administradores nacionais devem disponibilizar, por meios protegidos, a todos os outros administradores nacionais e ao administrador central, o nome e a identidade das pessoas a quem tenham recusado a abertura de uma conta, em conformidade com o artigo 22.º, n.º 2, alíneas a) a c), ou a quem tenham recusado designar um representante autorizado ou um representante autorizado adicional, em conformidade com o artigo 24.º, n.º 5, alíneas a) e b), bem como o nome e a identidade do titular das contas, do representante autorizado ou do representante autorizado adicional das contas às quais tenha sido suspenso o acesso em conformidade com o disposto no artigo 34.º, ou das contas que tenham sido encerradas nos termos do artigo 33.º. Os administradores nacionais devem informar as pessoas em causa.
 

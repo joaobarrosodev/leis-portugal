@@ -244,6 +244,8 @@
 
 [Artigo 73.º — Execução de transferências](artigo-0073.md)
 
+[Artigo 73.º-A — Transferência de RCE e URE trocadas no âmbito do RCLE da UE](artigo-0073-a.md)
+
 ## TÍTULO 4
 
 ### DISPOSIÇÕES ESPECÍFICAS PARA AS OPERAÇÕES CONTABILÍSTICAS NOS TERMOS DA DECISÃO N.º 406/2009
@@ -316,6 +318,8 @@
 
 [Artigo 99.º — Suspensão de processos](artigo-0099.md)
 
+[Artigo 99.º-A — Suspensão de acordos de ligação](artigo-0099-a.md)
+
 ## Secção 3
 
 ### Controlo automático, registo e finalização dos processos
@@ -370,46 +374,84 @@
 
 [Artigo 118.º — Entrada em vigor](artigo-0118.md)
 
+[ANEXO I](anexo-i/anexo.md)
+
+## ANEXO II
+
+### Termos e condições (artigo 11.º)
+
+[Pagamento de taxas](anexo-ii/pagamento-de-taxas.md)
+
+[Alteração dos termos e condições principais](anexo-ii/alteracao-dos-termos-e-condicoes-principais.md)
+
+[Resolução de litígios](anexo-ii/resolucao-de-litigios.md)
+
+[Responsabilidade](anexo-ii/responsabilidade.md)
+
+## ANEXO III
+
+[Informações a apresentar com os pedidos de abertura de conta (artigos 13.º, 14.º e 19.º)](anexo-iii/informacoes-a-apresentar-com-os-pedidos-de-abertura-de-conta.md)
+
+## ANEXO IV
+
+[Informações a fornecer para a abertura de uma conta de entrega de leilões, uma conta de depósito pessoal, uma conta de negociação ou uma conta de plataforma externa de negociação (artigos 15.º, 18.º e 20.º)](anexo-iv/informacoes-a-fornecer-para-a-abertura-de-uma-conta-de-entre.md)
+
+## ANEXO V
+
+[Informações adicionais a fornecer para a abertura de uma conta de verificador (artigo 21.º)](anexo-v/informacoes-adicionais-a-fornecer-para-a-abertura-de-uma-con.md)
+
+## ANEXO VI
+
+[Informações a fornecer para a abertura de uma conta de depósito de operador (artigo 16.º)](anexo-vi/informacoes-a-fornecer-para-a-abertura-de-uma-conta-de-depos.md)
+
+## ANEXO VII
+
+[Informações a fornecer para a abertura de uma conta de depósito de operador de aeronave (artigo 17.º)](anexo-vii/informacoes-a-fornecer-para-a-abertura-de-uma-conta-de-depos.md)
+
+## ANEXO VIII
+
+[Informações relativas aos representantes autorizados e aos representantes autorizados adicionais a fornecer ao administrador da conta (artigo 24.º)](anexo-viii/informacoes-relativas-aos-representantes-autorizados-e-aos-r.md)
+
+## ANEXO IX
+
+[Formatos para a apresentação de dados relativos a emissões anuais (artigo 35.º)](anexo-ix/formatos-para-a-apresentacao-de-dados-relativos-a-emissoes-a.md)
+
+## ANEXO X
+
+[Tabela nacional de atribuição para o período de 2013-2020 (artigo 51.º)](anexo-x/tabela-nacional-de-atribuicao-para-o-periodo-de-2013-2020-ar.md)
+
+## ANEXO XI
+
+[Tabela nacional de atribuição para a aviação para o período de 2013-2020 (artigo 54.º)](anexo-xi/tabela-nacional-de-atribuicao-para-a-aviacao-para-o-periodo.md)
+
+## ANEXO XII
+
+[Tabela nacional de direitos de crédito internacionais para o período de 2008-2020 (artigo 59.º)](anexo-xii/tabela-nacional-de-direitos-de-credito-internacionais-para-o.md)
+
+[ANEXO XIII](anexo-xiii/anexo.md)
+
+## ANEXO XIV
+
+### Requisitos de comunicação de informações aplicáveis ao administrador central (artigo 109.º)
+
+[I. INFORMAÇÕES NO REGISTO DA UNIÃO RELATIVAS AO REGIME DE COMÉRCIO DE LICENÇAS DE EMISSÃO DA UNIÃO](anexo-xiv/i-informacoes-no-registo-da-uniao-relativas-ao-regime-de-com.md)
+
+[II. INFORMAÇÕES RELATIVAS À CONTABILIDADE DAS OPERAÇÕES REALIZADAS AO ABRIGO DA DECISÃO N.º 406/2009/CE](anexo-xiv/ii-informacoes-relativas-a-contabilidade-das-operacoes-reali.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2013122PT.01000101-E0001) [JO L 275 de 25.10.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_275_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0001)) JO L 145 de 30.4.2004, p. 1.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2013122PT.01000101-E0002) [JO L 49 de 19.2.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_049_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0002)) JO L 181 de 12.7.2012, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2013122PT.01000101-E0003) [JO L 140 de 5.6.2009, p. 136](http://publications.europa.eu/resource/oj/JOL_2009_140_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0003)) JO L 309 de 25.11.2005, p. 15.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2013122PT.01000101-E0004) [JO L 270 de 14.10.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_270_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0004)) JO L 290 de 6.11.2010, p. 39.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2013122PT.01000101-E0005) [JO L 140 de 5.6.2009, p. 63](http://publications.europa.eu/resource/oj/JOL_2009_140_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0005)) JO L 87 de 31.3.2009, p. 109.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2013122PT.01000101-E0006) [JO L 302 de 18.11.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_302_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0006)) JO L 140 de 5.6.2009, p. 63.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2013122PT.01000101-E0007) [JO L 315 de 29.11.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_315_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0007)) JO L 96 de 12.4.2003, p. 16.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2013122PT.01000101-E0008) [JO L 130 de 17.5.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_130_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2013122PT.01000101-E0009) [JO L 316 de 16.11.2006, p. 12](http://publications.europa.eu/resource/oj/JOL_2006_316_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2013122PT.01000101-E0010) [JO L 41 de 14.2.2003, p. 26](http://publications.europa.eu/resource/oj/JOL_2003_041_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2013122PT.01000101-E0011) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2013122PT.01000101-E0012) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2013122PT.01000101-E0013) [JO L 270 de 14.10.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_270_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc14-L_2013122PT.01000101-E0014) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc15-L_2013122PT.01000101-E0015) [JO L 181 de 12.7.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_181_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc16-L_2013122PT.01000101-E0016) [JO L 309 de 25.11.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_309_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc17-L_2013122PT.01000101-E0017) [JO L 290 de 6.11.2010, p. 39](http://publications.europa.eu/resource/oj/JOL_2010_290_R_TOC).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc18-L_2013122PT.01000101-E0018) [JO L 87 de 31.3.2009, p. 109](http://publications.europa.eu/resource/oj/JOL_2009_087_R_TOC).
-
-> [(^19^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc19-L_2013122PT.01000101-E0019) [JO L 140 de 5.6.2009, p. 63](http://publications.europa.eu/resource/oj/JOL_2009_140_R_TOC).
-
-> [(^20^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc20-L_2013122PT.01000101-E0020) [JO L 96 de 12.4.2003, p. 16](http://publications.europa.eu/resource/oj/JOL_2003_096_R_TOC).
-
-> [(^21^)](http://publications.europa.eu/resource/cellar/661d99c8-b801-11e2-ab01-01aa75ed71a1.0018.03/DOC_1#ntc21-L_2013122PT.01000101-E0021) [JO L 121 de 15.5.2009, p. 37](http://publications.europa.eu/resource/oj/JOL_2009_121_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/c5b77641-ca75-11e9-992f-01aa75ed71a1.0019.03/DOC_3#src.E0008)) JO L 121 de 15.5.2009, p. 37.

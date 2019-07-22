@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-05-03 | Regulamento (UE) n. ° 389/2013 da Comissão, de 2 de maio de 2013 |
+| 2019-07-22 | REGULAMENTO DELEGADO (UE) 2015/1844 e mais 3 atos |
