@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-12-30 | Resolução do Conselho de Ministros n.º 84-Q/2016 |
+| 2019-07-22 | Resolução do Conselho de Ministros n.º 113/2019 |

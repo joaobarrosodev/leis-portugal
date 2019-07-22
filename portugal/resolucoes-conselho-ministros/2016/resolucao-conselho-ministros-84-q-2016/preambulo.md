@@ -20,19 +20,17 @@ Nos termos da alínea e) do n.º 1 do artigo 17.º e do n.º 1 do artigo 22.º d
 
 2 - Determinar que os encargos resultantes do disposto no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce IVA à taxa legal em vigor:
 
-a) 2017: (euro) 677 949,79;
+a) 2017: (euro) 677 949,80;
 
-b) 2018: (euro) 14 683 210,05;
+b) 2018: (euro) 15 031 090,33;
 
-c) 2019: (euro) 18 008 436,59;
+c) 2019: (euro) 29 604 368,87;
 
-d) 2020: (euro) 6 620 917,34;
+d) 2020: (euro) 5 997 360,32;
 
-e) 2021: (euro) 5 691 766,42;
+e) 2021: (euro) 3 967 292,24;
 
-f) 2022: (euro) 9 870 576,89;
-
-g) 2023: (euro) 3 516 799,90.
+f) 2022: (euro) 3 791 595,42.
 
 3 - Estabelecer que o montante fixado no número anterior para cada ano económico pode ser acrescido do saldo apurado no ano que antecede.
 
@@ -43,3 +41,5 @@ g) 2023: (euro) 3 516 799,90.
 6 - Delegar no conselho diretivo do Instituto da Segurança Social, I. P., a competência para a prática de todos os atos a realizar no âmbito da presente resolução.
 
 7 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 113/2019 - Diário da República n.º 135/2019, Série I de 2019-07-17](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/113-2019-123234417), em vigor a partir de 2019-07-22, produz efeitos a partir de 2019-06-27
