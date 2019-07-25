@@ -1,0 +1,5 @@
+###### Artigo 51.º — Resolução extrajudicial de litígios
+
+1. Devem ser estabelecidos procedimentos de resolução alternativa de litígios adequados, independentes, imparciais, transparentes e eficazes para a resolução de litígios entre os clientes de PEPP e os prestadores de PEPP ou os distribuidores de PEPP no que diz respeito aos direitos e obrigações decorrentes do presente regulamento, nos termos da Diretiva 2013/11/UE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/38019fb5-7ad3-11ea-aea8-01aa75ed71a1.0003.02/DOC_1#E0005)), recorrendo a órgãos competentes existentes, se necessário. Estes procedimentos de resolução alternativa de litígios aplicam-se, sendo-lhes efetivamente alargada a competência dos respetivos órgãos de resolução alternativa de litígios, aos prestadores de PEPP ou aos distribuidores de PEPP contra os quais tenham sido instaurados os processos.
+
+2. Os órgãos referidos no n.º 1 cooperam efetivamente na resolução de litígios transfronteiriços no que diz respeito aos direitos e obrigações decorrentes do presente regulamento.

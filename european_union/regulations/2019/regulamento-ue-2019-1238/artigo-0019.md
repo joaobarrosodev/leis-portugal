@@ -1,0 +1,7 @@
+###### Artigo 19.º — Subcontas do PEPP
+
+1. Caso ofereçam um serviço de portabilidade aos aforradores em PEPP nos termos do artigo 17.º, os prestadores de PEPP devem garantir que na abertura uma nova subconta numa conta de PEPP, esta corresponde aos requisitos e condições legais, tal como referidos nos artigos 47.º e 57.º, estabelecidos a nível nacional para o PEPP pelo novo Estado-Membro de residência do aforrador em PEPP. Todas as transações relativas a uma conta de PEPP devem ser introduzidas numa subconta correspondente. As contribuições efetuadas para a subconta ou levantadas da mesma podem estar sujeitas a cláusulas contratuais diferentes.
+
+2. Sem prejuízo do direito setorial aplicável, os prestadores de PEPP podem também assegurar o cumprimento dos requisitos referidos no n.º 1 mediante o estabelecimento de uma parceria com outro prestador de PEPP registado («parceiro»).
+
+Tendo em conta o âmbito das funções a desempenhar pelo parceiro, este último deve dispor das qualificações e capacidades para assumir as funções delegadas. O prestador de PEPP deve celebrar um acordo escrito com o parceiro. O acordo é juridicamente vinculativo e define claramente os direitos e as obrigações do prestador de PEPP e do parceiro. O acordo deve respeitar as regras e procedimentos de delegação e externalização estabelecidos pelo direito da União que lhes é aplicável, tal como referido no artigo 6.º, n.º 1. Não obstante esse acordo, o prestador de PEPP continua a ser o único responsável pelas obrigações que lhe incumbem ao abrigo do presente regulamento.
