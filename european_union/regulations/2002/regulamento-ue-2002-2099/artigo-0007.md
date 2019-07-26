@@ -1,3 +1,5 @@
-###### Artigo 7.º — Funções do COSS
+###### Artigo 7.º — Poderes do COSS e alterações
 
-O COSS exerce as funções que lhe estão conferidas por força da legislação comunitária em vigor. O n.º 2 do artigo 2.º pode ser alterado, pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 3.º, para efeitos da inclusão de uma referência aos actos comunitários que conferem competência de execução ao COSS, que tenham entrado em vigor após a aprovação do presente regulamento. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas nos termos do n.º 3 do artigo 3.º.
+O COSS exerce as funções que lhe são conferidas nos termos da legislação marítima da União em vigor.
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 7.º-A no que diz respeito a alterar o artigo 2.º, ponto 2, a fim de incluir uma referência aos atos da União que conferem poderes ao COSS e tenham entrado em vigor após a adoção do presente regulamento.
