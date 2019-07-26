@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2009-05-28 | Directiva 2009/15/CE do Parlamento Europeu e do Conselho, de 23 de Abril de 2009 |
 | 2014-12-21 | DIRETIVA DE EXECUÇÃO 2014/111/UE |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
