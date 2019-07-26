@@ -66,6 +66,8 @@
 
 [Artigo 20.º — Normalização](artigo-0020.md)
 
+[Artigo 20.º-A — Exercício da delegação](artigo-0020-a.md)
+
 [Artigo 21.º — Procedimento de comité](artigo-0021.md)
 
 [Artigo 23.º — Transposição](artigo-0023.md)
@@ -124,16 +126,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 24.4.1998, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 24.4.1998, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 230 de 19.8.1991, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 230 de 19.8.1991, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 200 de 30.7.1999, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 200 de 30.7.1999, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 189 de 20.7.2007, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 189 de 20.7.2007, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
+> ([^5^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 31 de 1.2.2002, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento de Execução (UE) n.º 540/2011 da Comissão, de 25 de maio de 2011, que dá execução ao Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho no que diz respeito à lista de substâncias activas aprovadas (JO L 153 de 11.6.2011, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 31 de 1.2.2002, p. 1.
+
+> ([^8^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento de Execução (UE) n.º 540/2011 da Comissão, de 25 de maio de 2011, que dá execução ao Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho no que diz respeito à lista de substâncias activas aprovadas (JO L 153 de 11.6.2011, p. 1).

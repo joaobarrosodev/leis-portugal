@@ -2,7 +2,7 @@
 
 1. São estabelecidos indicadores de risco harmonizados previstos no anexo IV. Todavia, os Estados-Membros podem continuar a utilizar os indicadores nacionais actuais ou adoptar outros indicadores apropriados para além dos indicadores harmonizados.
 
-As medidas que têm por objecto alterar elementos não essenciais da presente directiva, relativas à alteração do anexo IV, a fim de ter em conta o progresso científico e técnico, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 21.º
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 20.º-A no que diz respeito a alterar o anexo IV, a fim de ter em conta o progresso científico e técnico.
 
 2. Os Estados-Membros:
 

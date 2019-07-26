@@ -24,4 +24,4 @@ Para efeitos da presente directiva, entende-se por:
 
 a) Produto fitofarmacêutico na acepção do Regulamento (CE) n.º 1107/2009;
 
-b) Um produto biocida tal como definido na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação no mercado de produtos biocidas ([^1^](http://publications.europa.eu/resource/cellar/b90c462f-af04-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0001)).
+b) Um produto biocida tal como definido na Directiva 98/8/CE do Parlamento Europeu e do Conselho, de 16 de Fevereiro de 1998, relativa à colocação no mercado de produtos biocidas ([^1^](http://publications.europa.eu/resource/cellar/d67d7c71-e654-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001)).

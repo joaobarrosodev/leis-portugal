@@ -8,4 +8,4 @@ A formação tem por objectivo garantir que os utilizadores, distribuidores e co
 
 Os sistemas de certificação devem incluir requisitos e procedimentos para a emissão, renovação e retirada de certificados.
 
-3. As medidas que têm por objecto alterar elementos não essenciais da presente directiva, relativas à alteração do anexo I, a fim de ter em conta o progresso científico e técnico, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 21.º
+3. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 20.º-A no que diz respeito a alterar o anexo I, a fim de ter em conta o progresso científico e técnico.
