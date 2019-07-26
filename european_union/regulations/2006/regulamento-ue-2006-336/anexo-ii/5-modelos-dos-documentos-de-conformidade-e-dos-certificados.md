@@ -8,7 +8,7 @@ Em caso de derrogação nos termos do n.º 1 e, eventualmente, do n.º 2 do arti
 
 Certificado N.º
 
-Emitido nos termos das disposições [DA CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^14^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0015)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
+Emitido nos termos das disposições [DA CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^*4^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0009)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
 
 Sob a autoridade do Governo de …
 
@@ -64,7 +64,7 @@ Data de emissão …
 
 (selo ou carimbo da autoridade emissora, consoante o caso)
 
-CERTIFICA-SE que, na verificação periódica efectuada em conformidade com [a regra IX/6.1 da Convenção e o ponto 13.4 do Código ISM e] ([^15^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0016)) o artigo 6.º do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade, se comprovou que o sistema de gestão da segurança cumpre o disposto no Código ISM.
+CERTIFICA-SE que, na verificação periódica efectuada em conformidade com [a regra IX/6.1 da Convenção e o ponto 13.4 do Código ISM e] ([^*5^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0010)) o artigo 6.º do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade, se comprovou que o sistema de gestão da segurança cumpre o disposto no Código ISM.
 
 1.ª VERIFICAÇÃO ANUAL Assinado:… (assinatura do funcionário autorizado) Local: … Data: …
 
@@ -78,7 +78,7 @@ CERTIFICA-SE que, na verificação periódica efectuada em conformidade com [a r
 
 Certificado n.º
 
-Emitido nos termos das disposições [da CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^16^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0017)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
+Emitido nos termos das disposições [da CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^*6^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0011)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
 
 Sob a autoridade do Governo de …
 
@@ -94,7 +94,7 @@ Número ou letras do distintivo do navio: …
 
 Porto de registo: …
 
-Tipo de navio ([^17^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0018)): …
+Tipo de navio ([^*7^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0012)): …
 
 Arqueação bruta: …
 
@@ -124,21 +124,21 @@ Data de emissão …
 
 (selo ou carimbo da autoridade emissora, consoante o caso)
 
-CERTIFICA-SE que, na verificação periódica efectuada em conformidade com [a regra IX/6.1 da Convenção e o ponto 13.8 do Código ISM e] ([^18^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0019)) o artigo 6.º do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade, se comprovou que o sistema de gestão da segurança cumpre o disposto no Código ISM.
+CERTIFICA-SE que, na verificação periódica efectuada em conformidade com [a regra IX/6.1 da Convenção e o ponto 13.8 do Código ISM e] ([^*8^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0013)) o artigo 6.º do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade, se comprovou que o sistema de gestão da segurança cumpre o disposto no Código ISM.
 
 VERIFICAÇÃO INTERMÉDIA (a realizar entre o segundo e o terceiro aniversários) Assinado: … (assinatura do funcionário autorizado) Local: … Data: …
 
-VERIFICAÇÃO ADICIONAL ([^19^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0020)) Assinado: … (assinatura do funcionário autorizado) Local: … Data: …
+VERIFICAÇÃO ADICIONAL ([^*9^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0014)) Assinado: … (assinatura do funcionário autorizado) Local: … Data: …
 
-VERIFICAÇÃO ADICIONAL [(19)](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0020) Assinado: … (assinatura do funcionário autorizado) Local: … Data: …
+VERIFICAÇÃO ADICIONAL [(*9)](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0014) Assinado: … (assinatura do funcionário autorizado) Local: … Data: …
 
-VERIFICAÇÃO ADICIONAL [(19)](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0020) Assinado: … (assinatura do funcionário autorizado) Local: … Data: …
+VERIFICAÇÃO ADICIONAL [(*9)](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0014) Assinado: … (assinatura do funcionário autorizado) Local: … Data: …
 
 *(Selo oficial) (Estado)*
 
 Certificado n.º
 
-Emitido nos termos das disposições [da CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^20^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0021)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
+Emitido nos termos das disposições [da CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^*10^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0015)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
 
 Sob a autoridade do Governo de …
 
@@ -192,7 +192,7 @@ Data de emissão: …
 
 Certificado n.º
 
-Emitido nos termos das disposições [da CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^21^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0022)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
+Emitido nos termos das disposições [da CONVENÇÃO INTERNACIONAL PARA A SALVAGUARDA DA VIDA HUMANA NO MAR de 1974, na sua versão alterada, e] ([^*11^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0016)) do Regulamento (CE) n.º 336/2006 relativo à aplicação do Código ISM na Comunidade
 
 Sob a autoridade do Governo de …
 
@@ -208,7 +208,7 @@ Distintivo do navio em números ou letras: …
 
 Porto de registo: …
 
-Tipo de navio ([^22^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0023)): …
+Tipo de navio ([^*12^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0017)): …
 
 Arqueação bruta: …
 
@@ -218,9 +218,9 @@ Designação e endereço da companhia: …
 
 [ver ponto 1.1.2 da parte A do anexo I do Regulamento (CE) n.º 336/2006]
 
-CERTIFICA-SE que foi cumprido o disposto no ponto 14.4 da parte A do anexo I do Regulamento (CE) n.º 336/2006 e que o documento de conformidade/documento de conformidade provisório ([^23^](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0024)) da companhia é pertinente para este navio.
+CERTIFICA-SE que foi cumprido o disposto no ponto 14.4 da parte A do anexo I do Regulamento (CE) n.º 336/2006 e que o documento de conformidade/documento de conformidade provisório ([^*13^](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0018)) da companhia é pertinente para este navio.
 
-O presente certificado provisório de gestão da segurança é válido até …, na condição de o documento de conformidade/documento de conformidade provisório [(23)](http://publications.europa.eu/resource/cellar/b3ab666b-b886-4095-b4df-164469023281.0018.03/DOC_1#E0024) permanecer válido.
+O presente certificado provisório de gestão da segurança é válido até …, na condição de o documento de conformidade/documento de conformidade provisório [(*13)](http://publications.europa.eu/resource/cellar/65be4cd4-e660-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0018) permanecer válido.
 
 Emitido em …
 
