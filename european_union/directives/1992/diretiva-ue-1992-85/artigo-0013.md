@@ -1,5 +1,5 @@
-###### Artigo 13.º — Alteração dos anexos
+###### Artigo 13.º — Alteração do anexo I
 
-1. As adaptações de carácter exclusivamente técnico a introduzir no anexo I em função do progresso técnico, da evolução de regulamentações ou especificações internacionais e dos conhecimentos no domínio abrangido pela presente directiva serão adoptadas de acordo com o procedimento previsto no artigo 17.º da Directiva 89/391/CEE.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 13.º-A, no que diz respeito a introduzir alterações de caráter exclusivamente técnico no anexo I, a fim de ter em conta o progresso técnico, a evolução das regulamentações e especificações internacionais e os novos conhecimentos.
 
-2. O anexo II só poderá ser alterado nos termos do procedimento previsto no artigo 118.ºA do Tratado.
+Sempre que, em casos excecionais e devidamente justificados que comportam riscos iminentes, diretos e graves para a saúde e a segurança físicas dos trabalhadores e de outras pessoas, existam imperativos de urgência que exijam uma ação num prazo muito curto, aplica-se o procedimento previsto no artigo 13.º-B aos atos delegados adotados nos termos do presente artigo.

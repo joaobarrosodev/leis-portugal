@@ -34,7 +34,11 @@
 
 [Artigo 12.º — Defesa dos direitos](artigo-0012.md)
 
-[Artigo 13.º — Alteração dos anexos](artigo-0013.md)
+[Artigo 13.º — Alteração do anexo I](artigo-0013.md)
+
+[Artigo 13.º-A — Exercício da delegação](artigo-0013-a.md)
+
+[Artigo 13.º-B — Procedimento de urgência](artigo-0013-b.md)
 
 [Artigo 14.º — Disposições finais](artigo-0014.md)
 
@@ -82,20 +86,12 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO n.º C 281 de 9.11.1990, p. 3, e JO n.º C 25 de 1.2.1991, p. 9.
+> ([^1^](http://publications.europa.eu/resource/cellar/8c38efd9-e083-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0002)) JO n.º C 19 de 28.1.1991, p. 177; e JO n.º C 150 de 15.6.1992, p. 99.
+> ([^*1^](http://publications.europa.eu/resource/cellar/8c38efd9-e083-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Ver Directiva 80/836/Euratom (JO n.º L 246 de 17.9.1980, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0003)) JO n.º C 41 de 18.2.1991, p. 29.
+> ([^2^](http://publications.europa.eu/resource/cellar/8c38efd9-e083-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Diretiva 2000/54/CE do Parlamento Europeu e do Conselho, de 18 de setembro de 2000, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes biológicos durante o trabalho (sétima diretiva especial nos termos do n.º 1 do artigo 16.º da Diretiva 89/391/CEE) (JO L 262 de 17.10.2000, p. 21).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0004)) JO n.º L 185 de 9.7.1974, p. 15.
+> ([^3^](http://publications.europa.eu/resource/cellar/8c38efd9-e083-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0005)) JO n.º L 183 de 29.6.1989, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0006)) Ver Directiva 80/836/Euratom (JO n.º L 246 de 17.9.1980, p. 1).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0007)) Diretiva 2000/54/CE do Parlamento Europeu e do Conselho, de 18 de setembro de 2000, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes biológicos durante o trabalho (sétima diretiva especial nos termos do n.º 1 do artigo 16.º da Diretiva 89/391/CEE) (JO L 262 de 17.10.2000, p. 21).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0008)) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas, que altera e revoga as Diretivas 67/548/CEE e 1999/45/CE, e altera o Regulamento (CE) n.º 1907/2006 (JO L 353 de 31.12.2008, p. 1).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/dee9ad79-dd38-11e3-8cd4-01aa75ed71a1.0015.02/DOC_1#src.E0009)) Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho (sexta diretiva especial nos termos do n.º l do artigo 16.º da Diretiva 89/391/CEE do Conselho) (JO L 158 de 30.4.2004, p. 50).
+> ([^4^](http://publications.europa.eu/resource/cellar/8c38efd9-e083-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho (sexta diretiva especial nos termos do n.º l do artigo 16.º da Diretiva 89/391/CEE do Conselho) (JO L 158 de 30.4.2004, p. 50).

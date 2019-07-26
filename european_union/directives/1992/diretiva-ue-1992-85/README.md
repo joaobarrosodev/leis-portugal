@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1992-11-28 | Directiva 92/85/CEE do Conselho, de 19 de Outubro de 1992 |
 | 2007-06-27 | DIRECTIVA 2007/30/CE |
 | 2014-03-25 | DIRETIVA 2014/27/UE |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
