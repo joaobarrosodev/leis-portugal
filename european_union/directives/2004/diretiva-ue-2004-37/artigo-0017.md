@@ -1,5 +1,5 @@
-###### Artigo 17.º — Anexos
+###### Artigo 17.º — Alteração do anexo II
 
-1. Os anexos I e III só podem ser alterados nos termos do n.º 2 do artigo 137.º do Tratado.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 17.º-A no que diz respeito a introduzir alterações estritamente técnicas no anexo II, a fim de ter em conta o progresso técnico, a evolução das regulamentações e especificações internacionais e os novos conhecimentos no domínio dos agentes cancerígenos ou mutagénicos.
 
-2. As adaptações de carácter exclusivamente técnico a introduzir no anexo II em função do progresso técnico, da evolução da regulamentação ou das especificações internacionais e dos conhecimentos no domínio dos agentes cancerígenos ou mutagénicos são adoptadas nos termos do artigo 17.º da Directiva 89/391/CEE.
+Sempre que, em casos excecionais e devidamente justificados que comportam riscos iminentes, diretos e graves para a saúde e a segurança físicas dos trabalhadores e de outras pessoas, existam imperativos de urgência que exijam uma ação num prazo muito curto, aplica-se o procedimento previsto no artigo 17.º-B aos atos delegados adotados nos termos do presente artigo.
