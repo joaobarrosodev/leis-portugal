@@ -30,7 +30,11 @@
 
 ### DISPOSIÇÕES DIVERSAS
 
-[Artigo 9.º — Adaptação dos anexos](artigo-0009.md)
+[Artigo 9.º — Alteração dos anexos](artigo-0009.md)
+
+[Artigo 9.º-A — Exercício da delegação](artigo-0009-a.md)
+
+[Artigo 9.º-B — Procedimento de urgência](artigo-0009-b.md)
 
 [Artigo 10.º — Disposições finais](artigo-0010.md)
 
@@ -132,18 +136,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0001)) JO nº C 141 de 30.5.1988, p. 6, JO nº C 115 de 8.5.1989,p. 34 e JO nº C 284 de 10.11.1989, P. 8.
+> ([^1^](http://publications.europa.eu/resource/cellar/1ff7f1af-e420-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0002)) JO nº C 326 de 19.12.1988, p. 123 e JO nº C 256 de 9.10.1988, p. 51.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0003)) JO nº C 175 de 4.7.1988, p. 28.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0004)) JO nº C 28 de 3.2.1988,p. 3.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0005)) JO nº C 28 de 3.2.1988, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0006)) JO nº L 183 de 29.6.1989, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0007)) JO nº L 185 de 9.7.1974, p. 15.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#src.E0008)) JO nº L 229 de 7.9.1977, p. 12.
+> ([^2^](http://publications.europa.eu/resource/cellar/1ff7f1af-e420-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO nº L 229 de 7.9.1977, p. 12.

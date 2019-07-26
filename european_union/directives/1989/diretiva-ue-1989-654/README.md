@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1989-12-30 | Directiva 89/654/CEE do Conselho, de 30 de Novembro de 1989 |
 | 2007-06-27 | DIRECTIVA 2007/30/CE |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |

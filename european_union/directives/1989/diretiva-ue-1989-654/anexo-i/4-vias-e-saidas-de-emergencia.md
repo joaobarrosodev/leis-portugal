@@ -8,7 +8,7 @@
 
 4.4. As portas de emergência devem abrir-se para o exterior. As portas de emergência devem ser fechadas de modo a que possam ser abertas facilmente e de forma imediata por qualquer pessoa que tenha necessidade de as utilizar em caso de emergência. São proibidas as portas de correr e as portas rotativas quando utilizadas especificamente como portas de emergência.
 
-4.5. As vias e as saídas específicas de emergência devem ser objecto de uma sinalização conforme com as regras nacionais que transpõem a Directiva 77/576/CEE ([^8^](http://publications.europa.eu/resource/cellar/b54a904c-e695-4f44-b9a2-d8ed013c7b29.0019.03/DOC_1#E0008)). Essa sinalização deve ser afixada em locais apropriados e ser duradoura.
+4.5. As vias e as saídas específicas de emergência devem ser objecto de uma sinalização conforme com as regras nacionais que transpõem a Directiva 77/576/CEE ([^2^](http://publications.europa.eu/resource/cellar/1ff7f1af-e420-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002)). Essa sinalização deve ser afixada em locais apropriados e ser duradoura.
 
 4.6. As portas de emergência não devem estar fechadas à chave. As vias e saídas de emergência, assim como as vias de circulação e as portas que lhes dão acesso, não devem estar obstruídas com objectos, de forma a que possam ser utilizadas sem entraves em qualquer altura.
 
