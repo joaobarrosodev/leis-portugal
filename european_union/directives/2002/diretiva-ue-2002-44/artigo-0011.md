@@ -1,11 +1,5 @@
-###### Artigo 11.º
+###### Artigo 11.º — Alteração do anexo
 
-Alterações técnicas
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A no que diz respeito a introduzir alterações estritamente técnicas no anexo, a fim de ter em conta a harmonização e normalização técnica no domínio da conceção, construção, fabricação e realização de equipamentos e locais de trabalho, o progresso técnico, a evolução das normas ou especificações europeias harmonizadas e os novos conhecimentos em matéria de vibrações mecânicas.
 
-As alterações de natureza estritamente técnica a introduzir no anexo da presente directiva são aprovadas pela Comissão, em função:
-
-a) Da aprovação de directivas em matéria de harmonização técnica e de normalização no que se refere à concepção, construção, fabrico ou realização de equipamentos e/ou locais de trabalho;
-
-b) Do progresso técnico, da evolução das normas ou especificações europeias harmonizadas mais apropriadas e da evolução dos conhecimentos no domínio das vibrações mecânicas.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 12.º. Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 3 do artigo 12.º.
+Sempre que, em casos excecionais e devidamente justificados que comportam riscos iminentes, diretos e graves para a saúde e a segurança físicas dos trabalhadores e de outras pessoas, existam imperativos de urgência que exijam uma ação num prazo muito curto, aplica-se o procedimento previsto no artigo 11.º-B os atos delegados adotados nos termos do presente artigo.
