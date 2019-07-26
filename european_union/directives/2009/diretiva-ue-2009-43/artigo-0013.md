@@ -1,5 +1,5 @@
-###### Artigo 13.º — Adaptação do anexo
+###### Artigo 13.º — Alteração do anexo
 
-1. A Comissão actualiza a lista de produtos relacionados com a defesa que figura em anexo por forma a pô-la em estrita conformidade com a Lista Militar Comum da União Europeia.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 13.º-A no que diz respeito a alterar a lista de produtos relacionados com a defesa que consta do anexo a fim de a pôr em estrita conformidade com a Lista Militar Comum da União Europeia.
 
-2. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 14.º.
+Se imperativos de urgência assim o exigirem, aplica-se aos atos delegados adotados nos termos do presente número o procedimento previsto no artigo 13.º-B.

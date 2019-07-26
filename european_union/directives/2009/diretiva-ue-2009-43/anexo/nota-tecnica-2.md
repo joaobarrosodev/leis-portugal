@@ -24,33 +24,33 @@ b. Conferirem proteção balística de nível III ou superior (norma NIJ 0108.01
 
 *Nota 1* *O ponto ML6.a. inclui:*
 
-*a.* *Carros de combate e outros veículos militares armados e veículos militares equipados com suportes de armas ou equipamento de colocação de minas ou de lançamento de munições referidos no ponto ML4;*
+a. *Carros de combate e outros veículos militares armados e veículos militares equipados com suportes de armas ou equipamento de colocação de minas ou de lançamento de munições referidos no ponto ML4;*
 
-*b.* *Veículos blindados;*
+b. *Veículos blindados;*
 
-*c.* *Veículos anfíbios e veículos aptos à travessia de águas profundas;*
+c. *Veículos anfíbios e veículos aptos à travessia de águas profundas;*
 
-*d.* *Veículos de desempanagem e veículos de reboque ou transporte de sistemas de armas ou munições e equipamento conexo de movimentação de cargas.*
+d. *Veículos de desempanagem e veículos de reboque ou transporte de sistemas de armas ou munições e equipamento conexo de movimentação de cargas.*
 
 *Nota 2* *A modificação de um veículo terrestre para uso militar abrangido pelo ponto ML6.a. supõe uma alteração estrutural, elétrica ou mecânica, que inclua um ou mais componentes especialmente concebidos para uso militar. Esses componentes compreendem:*
 
-*a.* *Pneumáticos especialmente concebidos para serem à prova de bala;*
+a. *Pneumáticos especialmente concebidos para serem à prova de bala;*
 
-*b.* *Proteção blindada das partes vitais (por exemplo, reservatórios de combustível ou cabinas);*
+b. *Proteção blindada das partes vitais (por exemplo, reservatórios de combustível ou cabinas);*
 
-*c.* *Reforços especiais ou suportes de armamento;*
+c. *Reforços especiais ou suportes de armamento;*
 
-*d.* *Iluminação oculta.*
+d. *Iluminação oculta.*
 
 *Nota 3* *O ponto ML6 não abrange os veículos civis concebidos ou modificados para o transporte de dinheiro ou valores.*
 
 *Nota 4* *O ponto ML6 não abrange os veículos que preencham as seguintes condições:*
 
-*a.* *Terem sido fabricados antes de 1946;*
+a. *Terem sido fabricados antes de 1946;*
 
-*b.* *Não possuírem elementos especificados na Lista Militar Comum da UE e terem sido fabricados depois de 1945, exceto no que se refere às reproduções de componentes ou acessórios originais desse veículo; e*
+b. *Não possuírem elementos especificados na Lista Militar Comum da UE e terem sido fabricados depois de 1945, exceto no que se refere às reproduções de componentes ou acessórios originais desse veículo; e*
 
-*c.* *Não incluírem as armas especificadas nos pontos ML1, ML2 ou ML4, exceto se estiverem inoperacionais e forem incapazes de lançar um projétil.*
+c. *Não incluírem as armas especificadas nos pontos ML1, ML2 ou ML4, exceto se estiverem inoperacionais e forem incapazes de lançar um projétil.*
 
 ML7**Agentes químicos, "agentes biológicos", "agentes antimotim", materiais radioativos, equipamento conexo, componentes e materiais a seguir indicados:**
 
@@ -61,10 +61,6 @@ b. Agentes de guerra química (agentes Q), incluindo:
 1. Agentes Q neurotóxicos:
 
 a. Alquil (metil, etil, n-propil ou isopropil) -fosfonofluoridatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo), tais como:
-
-Sarim (GB) metilfosfonofluoridato de O-isopropilo (CAS 107-44-8); e
-
-Soman (GD):metilfosfonofluoridato de O-pinacolilo (CAS 96-64-0);
 
 b. N,N-dialquil (metil, etil, n-propil ou isopropil) fosforamidocianidatos de O-alquilo (igual ou inferior a C10, incluindo cicloalquilo), tais como:
 
@@ -162,9 +158,9 @@ f. Equipamentos de proteção e de descontaminação especialmente concebidos ou
 
 *Nota* *O ponto ML7.f.1. inclui:*
 
-*a.* *As unidades de ar condicionado especialmente concebidas ou modificadas para filtragem nuclear, biológica ou química;*
+a. *As unidades de ar condicionado especialmente concebidas ou modificadas para filtragem nuclear, biológica ou química;*
 
-*b.* *O vestuário de proteção.*
+b. *O vestuário de proteção.*
 
 *N.B.* *Para as máscaras antigás e para o equipamento de proteção e de descontaminação destinados a uso civil, ver também o ponto 1A004 da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
 
@@ -190,37 +186,37 @@ c. Culturas de células.
 
 *Nota 1* *Os pontos ML7.b. e ML7.d. não abrangem as seguintes substâncias:*
 
-*a.* *Cloreto de cianogénio (CAS 506-77-4). Ver o ponto 1C450.a.5. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
+a. *Cloreto de cianogénio (CAS 506-77-4). Ver o ponto 1C450.a.5. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
 
-*b.* *Ácido cianídrico (CAS 74-90-8);*
+b. *Ácido cianídrico (CAS 74-90-8);*
 
-*c.* *Cloro (CAS 7782-50-5);*
+c. *Cloro (CAS 7782-50-5);*
 
-*d.* *Cloreto de carbonilo (fosgénio) (CAS 75-44-5). Ver o ponto 1C450.a.4. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
+d. *Cloreto de carbonilo (fosgénio) (CAS 75-44-5). Ver o ponto 1C450.a.4. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia;*
 
-*e.* *Difosgénio (triclorometilcloroformato) (CAS 503-38-8);*
+e. *Difosgénio (triclorometilcloroformato) (CAS 503-38-8);*
 
-*f.* *Não se aplica desde 2004;*
+f. *Não se aplica desde 2004;*
 
-*g.* *Brometo de xililo, orto: (CAS 89-92-9), meta: (CAS 620-13-3), para: (CAS 104-81-4);*
+g. *Brometo de xililo, orto: (CAS 89-92-9), meta: (CAS 620-13-3), para: (CAS 104-81-4);*
 
-*h.* *Brometo de benzilo (CAS 100-39-0);*
+h. *Brometo de benzilo (CAS 100-39-0);*
 
-*i.* *Iodeto de benzilo (CAS 620-05-3);*
+i. *Iodeto de benzilo (CAS 620-05-3);*
 
-*j.* *Bromoacetona (CAS 598-31-2);*
+j. *Bromoacetona (CAS 598-31-2);*
 
-*k.* *Brometo de cianogénio (CAS 506-68-3);*
+k. *Brometo de cianogénio (CAS 506-68-3);*
 
-*l.* *Bromometiletilcetona (CAS 816-40-0);*
+l. *Bromometiletilcetona (CAS 816-40-0);*
 
-*m.* *Cloroacteona (CAS 78-95-5);*
+m. *Cloroacteona (CAS 78-95-5);*
 
-*n.* *Iodoacetato de etilo (CAS 623-48-3);*
+n. *Iodoacetato de etilo (CAS 623-48-3);*
 
-*o.* *Iodoacetona (CAS 3019-04-3);*
+o. *Iodoacetona (CAS 3019-04-3);*
 
-*p.* *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
+p. *Cloropicrina (CAS 76-06-2). Ver o ponto 1C450.a.7. da Lista de Produtos e Tecnologias de Dupla Utilização da União Europeia.*
 
 *Nota 2* *As culturas de células e os sistemas biológicas referidos nos pontos ML7.h. e ML7.i.2. constituem matéria exclusiva desses pontos, que não abrangem as células nem os sistemas biológicos destinados a utilização civil, por exemplo no âmbito agrícola, farmacêutico, médico, veterinário, ambiental, da gestão de resíduos ou da indústria alimentar.*
 

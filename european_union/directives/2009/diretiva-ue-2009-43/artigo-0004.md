@@ -14,15 +14,13 @@ d) A transferência estiver ligada à ajuda humanitária em caso de catástrofes
 
 e) A transferência for necessária para (ou após) uma reparação, manutenção, exposição ou demonstração.
 
-3. A pedido de um Estado-Membro ou por iniciativa própria, a Comissão pode alterar o n.º 2 por forma a incluir os casos em que:
+3. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 13.º-A, a pedido de um Estado-Membro ou por sua própria iniciativa, no que diz respeito a alterar o n.º 2 a fim de incluir os casos em que:
 
-a) A transferência ocorra em condições que não afectem a ordem pública ou a segurança pública;
+a) A transferência ocorra em condições que não afetem a ordem pública ou a segurança pública;
 
-b) A obrigação de obter uma autorização prévia seja incompatível com os compromissos internacionais dos EstadosMembros na sequência da aprovação da presente directiva; ou
+b) A obrigação de obter uma autorização prévia seja incompatível com os compromissos internacionais dos Estados-Membros na sequência da aprovação da presente diretiva;
 
-c) Tal seja necessário para a cooperação intergovernamental a que se refere o n.º 4 do artigo 1.º.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, completando-a, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 14.º.
+c) Tal seja necessário para a cooperação intergovernamental a que se refere o artigo 1.º, n.º 4.
 
 4. Os Estados-Membros asseguram que os fornecedores que desejem transferir produtos relacionados com a defesa a partir do seu território possam usar licenças de transferência gerais ou requerer a concessão de licenças de transferência globais ou individuais nos termos dos artigos 5.º, 6.º e 7.º.
 

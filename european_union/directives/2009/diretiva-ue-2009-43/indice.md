@@ -46,9 +46,11 @@
 
 ### ACTUALIZAÇÃO DA LISTA DE PRODUTOS RELACIONADOS COM A DEFESA
 
-[Artigo 13.º — Adaptação do anexo](artigo-0013.md)
+[Artigo 13.º — Alteração do anexo](artigo-0013.md)
 
-[Artigo 14.º — Procedimento de comité](artigo-0014.md)
+[Artigo 13.º-A — Exercício da delegação](artigo-0013-a.md)
+
+[Artigo 13.º-B — Procedimento de urgência](artigo-0013-b.md)
 
 ## CAPÍTULO VI
 
@@ -186,4 +188,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4443501e-aee0-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 302 de 19.10.1992, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/64075db8-e458-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#src.E0001)) JO L 302 de 19.10.1992, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/64075db8-e458-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#src.E0002)) JO L 123 de 12.5.2016, p. 1.
