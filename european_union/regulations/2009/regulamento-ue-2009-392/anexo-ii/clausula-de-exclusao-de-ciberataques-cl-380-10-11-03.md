@@ -1,0 +1,5 @@
+#### Cláusula de Exclusão de Ciberataques (cl. 380, 10/11/03)
+
+1. O presente seguro em caso algum cobre a responsabilidade por perdas e danos, nem as despesas directa ou indirectamente provocados ou agravados por ou resultantes da utilização ou exploração dolosas de qualquer computador, sistema informático, programa informático, código malévolo, vírus ou processo informáticos ou qualquer outro sistema electrónico.
+
+2. Caso a presente cláusula conste de apólices que cubram riscos de guerra, guerra civil, revolução, rebelião, insurreição ou confrontos civis delas decorrentes, ou qualquer acto hostil de ou contra uma potência beligerante, de terrorismo ou de qualquer pessoa que aja por motivos políticos, a cláusula 10.1 não pode ser invocada para excluir perdas (que de outro modo estivessem cobertas) decorrentes da utilização de qualquer computador, sistema informático, programa informático, ou qualquer outro sistema electrónico no sistema de lançamento e/ou orientação ou no mecanismo de disparo de qualquer arma ou míssil.

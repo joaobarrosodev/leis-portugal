@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-05-28 | Regulamento (CE) n. o 392/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
