@@ -1,0 +1,13 @@
+### TABELA DE CORRESPONDÊNCIA DAS REFERÊNCIAS A DETERMINADAS CATEGORIAS DE CARTAS DE CONDUÇÃO
+
+Referência na presente diretiva Referência na Diretiva 2006/126/CE
+
+C + E CE
+
+C1 + E C1E
+
+D + E DE
+
+D1 + E D1E
+
+---
