@@ -1,22 +1,56 @@
 ###### Artigo 10.º — Alteração e adaptação dos anexos II e III
 
-1. [**►M7**](http://publications.europa.eu/resource/celex/32009R0219) A Comissão pode adaptar ou actualizar as disposições dos anexos II e III, tendo em conta:**◄**
+1. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A no que diz respeito a alterar os anexos II e III. As alterações têm por objetivo assegurar e facilitar a concretização dos objetivos do presente regulamento, tendo em conta os fatores de risco relevantes, e devem ser justificadas com base:
 
-a) A elaboração de códigos de boas práticas;
+a) Na experiência adquirida pelos operadores das empresas do setor alimentar e/ou autoridades competentes, nomeadamente com a implementação de sistemas baseados no HACCP nos termos do artigo 5.º;
 
-b) A experiência adquirida com a aplicação de sistemas baseados nos princípios HACCP, nos termos do artigo 5.º do Regulamento (CE) n.º 852/2004;
+b) Na experiência adquirida pela Comissão, nomeadamente nos resultados das suas auditorias;
 
-c) A evolução tecnológica e as suas consequências práticas, bem como as expectativas do consumidor relativamente à composição dos alimentos;
+c) No progresso tecnológico e nas suas consequências práticas, bem como nas expectativas dos consumidores relativamente à composição dos alimentos;
 
-d) Os pareceres científicos, em especial novas avaliações dos riscos;
+d) Nos pareceres científicos, em especial novas avaliações dos riscos;
 
-e) Os critérios microbiológicos e de temperatua relativos aos géneros alimentícios;
+e) Nos critérios microbiológicos e de temperatura relativos aos géneros alimentícios.
 
-f) As alterações dos padrões de consumo.
+f) Nas alterações dos padrões de consumo.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º.
+As alterações referidas no primeiro parágrafo entendem-se como respeitantes:
 
-2. A Comissão pode conceder derrogações ao disposto nos anexos II e III, desde que não afectem o cumprimento dos objectivos do presente regulamento. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º.
+a) Aos requisitos em matéria de marcação de identificação dos produtos de origem animal;
+
+b) Aos objetivos dos procedimentos baseados nos princípios HACCP;
+
+c) Aos requisitos em matéria de informações sobre a cadeia alimentar;
+
+d) Aos requisitos de higiene específicos para as instalações, incluindo os meios de transporte, em que os produtos de origem animal são produzidos, manuseados, transformados, armazenados ou distribuídos;
+
+e) Aos requisitos de higiene específicos para as operações que envolvam a produção, manuseamento, transformação, armazenamento, transporte ou distribuição de produtos de origem animal;
+
+f) À previsão de regras para o transporte de carne não refrigerada;
+
+g) Ao estabelecimento de normas ou controlos sanitários, sempre que existam dados científicos que indiquem a sua necessidade para a proteção da saúde pública;
+
+h) A tornar o âmbito do capítulo IX da secção VII do anexo III extensivo a outros moluscos bivalves vivos para além dos pectinídeos;
+
+i) À especificação de critérios para determinar quando os dados epidemiológicos indicam que um pesqueiro não representa um risco sanitário quanto à presença de parasitas e, por conseguinte, quando a autoridade competente poderá autorizar os operadores das empresas do setor alimentar a não congelar produtos da pesca nos termos do anexo III, secção VIII, capítulo III, parte D;
+
+j) Ao estabelecimento de normas sanitárias adicionais para moluscos bivalves vivos, em cooperação com o laboratório de referência da União competente, incluindo:
+
+i) os valores-limite e os métodos de análise para outras biotoxinas marinhas,
+
+ii) as técnicas para a pesquisa de vírus e normas virológicas, e
+
+iii) os planos de amostragem e os métodos e tolerâncias analíticas a aplicar para verificação da observância das normas sanitárias.
+
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A a fim de completar o presente regulamento mediante a concessão de derrogações ao disposto nos anexos II e III, tendo em conta os fatores de risco relevantes, e desde que essas derrogações não afetem a concretização dos seguintes objetivos do presente regulamento:
+
+a) facilitar o cumprimento, por parte das pequenas empresas, dos requisitos estabelecidos nos anexos,
+
+b) permitir que continuem a ser utilizados métodos tradicionais em qualquer das fases da produção, transformação ou distribuição de géneros alimentícios,
+
+c) dar resposta às necessidades das empresas do setor alimentar situadas em regiões sujeitas a condicionalismos geográficos especiais,
+
+d) facilitar o trabalho de estabelecimentos que produzem matérias-primas destinadas à produção de produtos alimentares altamente refinados e que tenham sido submetidos a um tratamento que garanta a sua segurança.
 
 3. Desde que não comprometam a concretização dos objectivos do presente regulamento, os Estados-Membros podem adoptar medidas nacionais para adaptar os requisitos previstos no anexo III, nos termos dos n.º ^s^ 4 a 8 do presente artigo.
 

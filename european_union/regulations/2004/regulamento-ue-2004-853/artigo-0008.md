@@ -26,7 +26,7 @@ iii) A carne provém de um estabelecimento abrangido pela alínea d).
 
 f) No caso dos ovos, as remessas devem ser acompanhadas por um certificado que declare que as análises mencionadas na alínea b) foram realizadas com resultados negativos, ou que os ovos se destinam a ser utilizados da forma referida na alínea c).
 
-a) A Comissão pode actualizar os requisitos previstos nos n.^os^ 1 e 2 para ter em conta, designadamente as alterações nos programas de controlo dos Estados-Membros ou a definição de critérios microbiológicos nos termos do Regulamento (CE) n.º 852/2004. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º;
+[**►M21**](http://publications.europa.eu/resource/celex/32019R1243) a) A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A no que diz respeito a alterar os n.^os^ 1 e 2 do presente artigo a fim de atualizar os requisitos estabelecidos nesses números, tendo em conta as alterações nos programas de controlo dos Estados-Membros ou a definição de critérios microbiológicos nos termos do Regulamento (CE) n.º 852/2004;**◄**
 
 b) Pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 12.º, as regras previstas no n.º 2 do presente artigo em relação a qualquer dos géneros alimentícios mencionados no n.º 1 do presente artigo podem ser total ou parcialmente estendidas a qualquer Estado-Membro ou a qualquer região de um Estado-Membro que possua um programa de controlo reconhecido como equivalente ao aprovado para a Suécia e para a Finlândia relativamente aos géneros alimentícios de origem animal em causa.
 

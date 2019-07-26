@@ -18,26 +18,26 @@ a) Os operadores de empresas do sector alimentar devem dar início aos procedime
 
 i) no tocante ao leite cru de vaca:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 100 000 [(^1^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0020) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 100 000 [(^1^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0021) |
 | --- | --- |
-| Contagem de células somáticas (por ml) | ≤ 400 000 [(^2^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0021) |
+| Contagem de células somáticas (por ml) | ≤ 400 000 [(^2^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0022) |
 | (^*1^)Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. (^*2^)Média geométrica constatada ao longo de um período de três meses, com, pelo menos, uma colheita mensal, a não ser que a autoridade competente especifique outra metodologia para atender às variações sazonais nos níveis de produção. |  |
 
 ii) no tocante ao leite cru de outras espécies:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 1 500 000 [(^1^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0022) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 1 500 000 [(^1^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0023) |
 | --- | --- |
 | (^*1^)Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. |  |
 
 b) Todavia, se se pretender utilizar leite cru de espécies diferentes da vaca no fabrico de produtos feitos com leite cru por um processo que não inclua nenhum tratamento térmico, os operadores de empresas do sector alimentar devem tomar as medidas necessárias para assegurar que o leite cru utilizado obedece ao seguinte critério:
 
-| Contagem em placas a 30 ºC (por ml) | ≤ 500 000 [(^1^)](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0023) |
+| Contagem em placas a 30 ºC (por ml) | ≤ 500 000 [(^1^)](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0024) |
 | --- | --- |
 | (^*1^)Média geométrica constatada ao longo de um período de dois meses, com, pelo menos, duas colheitas mensais. |  |
 
 4. Sem prejuízo da Directiva 96/23/CE, os operadores de empresas do sector alimentar devem dar início aos procedimentos destinados a garantir que não é colocado leite cru no mercado:
 
-a) Cujo teor de resíduos de antibióticos ultrapasse os níveis autorizados para qualquer uma das substâncias referidas nos anexos I e III do Regulamento (CEE) n.º 2377/90 ([^15^](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0024)); ou
+a) Cujo teor de resíduos de antibióticos ultrapasse os níveis autorizados para qualquer uma das substâncias referidas nos anexos I e III do Regulamento (CEE) n.º 2377/90 ([^16^](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0025)); ou
 
 b) Quando o total combinado dos resíduos de todas as substâncias antibióticas ultrapasse qualquer valor máximo permitido.
 

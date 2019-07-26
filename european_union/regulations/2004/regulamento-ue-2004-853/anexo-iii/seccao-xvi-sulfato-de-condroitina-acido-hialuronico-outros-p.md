@@ -16,7 +16,7 @@ f) coalho;
 
 g) ictiocola;
 
-h) aminoácidos autorizados como aditivos alimentares em conformidade com o Regulamento (UE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/0f83e88e-3433-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0028));
+h) aminoácidos autorizados como aditivos alimentares em conformidade com o Regulamento (UE) n.º 1333/2008 do Parlamento Europeu e do Conselho ([^18^](http://publications.europa.eu/resource/cellar/c682ede6-000f-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#E0029));
 
 2. As matérias-primas usadas no fabrico dos produtos altamente refinados referidos no ponto 1 devem provir de:
 
