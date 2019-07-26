@@ -1,9 +1,5 @@
 ###### Artigo 27.º — Alterações
 
-1. As referências a instrumentos da Comunidade e da OMI constantes da presente directiva, as definições constantes do artigo 3.º da mesma e os anexos da presente directiva podem ser alterados a fim de serem alinhados pela legislação comunitária ou internacional que tenha sido aprovada ou alterada ou que tenha entrado em vigor, desde que dessas alterações não resulte um alargamento do âmbito de aplicação da presente directiva.
+1. No âmbito de aplicação da presente diretiva tal como definido no artigo 2.º, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 27.º-A no que diz respeito a alterar as referências aos instrumentos da União e da OMI na presente diretiva, as definições constantes do artigo 3.º e os anexos, a fim de os adaptar às disposições da União e do direito internacional que tenham sido adotadas ou alteradas ou que tenham entrado em vigor.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 28.º
-
-2. Os anexos I, III e IV podem ser alterados à luz da experiência adquirida com a aplicação da presente directiva, desde que dessas alterações não resulte um alargamento do âmbito de aplicação da presente directiva.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 28.º
+2. No âmbito de aplicação da presente diretiva tal como definido no artigo 2.º, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 27.º-A no que diz respeito a alterar os anexos I, III e IV a fim de os adaptar ao progresso técnico e à experiência adquirida com a aplicação da presente diretiva.

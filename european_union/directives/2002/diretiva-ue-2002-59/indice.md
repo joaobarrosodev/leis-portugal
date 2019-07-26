@@ -90,7 +90,7 @@
 
 [Artigo 27.º — Alterações](artigo-0027.md)
 
-[Artigo 28.º — Procedimento de comité](artigo-0028.md)
+[Artigo 27.º-A — Exercício da delegação](artigo-0027-a.md)
 
 [Artigo 29.º](artigo-0029.md)
 
@@ -138,23 +138,23 @@
 
 ## ANEXO III
 
-### MENSAGENS ELECTRÓNICAS E SAFESEANET
+### MENSAGENS ELETRÓNICAS E SISTEMA DE INTERCÂMBIO DE INFORMAÇÕES MARÍTIMAS DA UNIÃO (SAFESEANET)
 
-[1. Concepção geral e arquitectura](anexo-iii/1-concepcao-geral-e-arquitectura.md)
+[1. Conceção geral e arquitetura](anexo-iii/1-concecao-geral-e-arquitetura.md)
 
-### 2. Gestão, funcionamento, desenvolvimento e manutenção do SafeSeaNet
+### 2. Gestão, funcionamento, desenvolvimento e manutenção
 
 ### 2.1. Responsabilidades
 
-[2.1.1. Sistemas nacionais SafeSeaNet](anexo-iii/2-1-1-sistemas-nacionais-safeseanet.md)
+[2.1.1. Sistemas SafeSeaNet nacionais](anexo-iii/2-1-1-sistemas-safeseanet-nacionais.md)
 
-[2.1.2. Sistema central SafeSeaNet](anexo-iii/2-1-2-sistema-central-safeseanet.md)
+[2.1.2. Sistema SafeSeaNet central](anexo-iii/2-1-2-sistema-safeseanet-central.md)
 
 [2.2. Princípios de gestão](anexo-iii/2-2-principios-de-gestao.md)
 
-[2.3. Documento de controlo da interface e das funcionalidades e documentação técnica do SafeSeaNet](anexo-iii/2-3-documento-de-controlo-da-interface-e-das-funcionalidades.md)
+[2.3. Documento de controlo da interface e das funcionalidades e documentação técnica](anexo-iii/2-3-documento-de-controlo-da-interface-e-das-funcionalidades.md)
 
-[3. Intercâmbio de dados através do SafeSeaNet](anexo-iii/3-intercambio-de-dados-atraves-do-safeseanet.md)
+[3. Intercâmbio e partilha de dados](anexo-iii/3-intercambio-e-partilha-de-dados.md)
 
 [4. Segurança e direitos de acesso](anexo-iii/4-seguranca-e-direitos-de-acesso.md)
 
@@ -166,30 +166,22 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0001)) JO C 120 E de 24.4.2001, p. 67 e
+> ([^1^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 138 de 1.6.1999, p. 1.
 
-> JO C 362 E de 18.12.2001, p. 255.
+> ([^2^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/106/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 17).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0002)) JO C 221 de 7.8.2001, p. 54.
+> ([^3^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 131 de 28.5.2009, p. 128.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0003)) JO C 357 de 14.12.2001, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 14 de Junho de 2001 (JO C 53 E de 28.2.2002, p. 304), posição comum do Conselho de 19 de Dezembro de 2001 (JO C 58 E de 5.3.2002, p. 14) e decisão do Parlamento Europeu de 10 de Abril de 2002 (ainda não publicada no Jornal Oficial). Decisão do Conselho de 25 de Junho de 2002.
+> ([^5^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 163 de 25.6.2009, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0005)) JO L 247 de 5.10.1993, p. 19. Directiva com a última redacção que lhe foi dada pela Directiva 98/74/CE da Comissão (JO L 276 de 13.10.1998, p. 7).
+> ([^6^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (CE) n.o 1406/2002 do Parlamento Europeu e do Conselho, de 27 de junho de 2002, que institui a Agência Europeia da Segurança Marítima (JO L 208 de 5.8.2002, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0006)) JO C 271 de 7.10.1993, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Diretiva 2010/65/UE do Parlamento Europeu e do Conselho, de 20 de Outubro de 2010, relativa às formalidades de declaração exigidas aos navios à chegada e/ou à partida dos portos dos Estados-Membros e que revoga a Diretiva 2002/6/CE (JO L 283 de 29.10.2010, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
+> ([^8^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Diretiva 2000/59/CE do Parlamento Europeu e do Conselho, de 27 de novembro de 2000, relativa aos meios portuários de receção de resíduos gerados em navios e de resíduos da carga (JO L 332 de 28.12.2000, p. 81).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0008)) JO L 138 de 1.6.1999, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Diretiva 2005/35/CE do Parlamento Europeu e do Conselho, de 7 de setembro de 2005, relativa à poluição por navios e à introdução de sanções, incluindo sanções penais, por crimes de poluição (JO L 255 de 30.9.2005, p. 11).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0009)) JO L 157 de 7.7.1995, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2002/106/CE do Parlamento Europeu e do Conselho (JO L 19 de 22.1.2002, p. 17).
-
-> ([^10^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0010)) JO L 131 de 28.5.2009, p. 128
-
-> ([^11^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0011)) JO L 324 de 29.11.2002, p. 1
-
-> ([^12^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0012)) JO L 163 de 25.6.2009, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/2e2f223f-f1ed-49ee-809a-30d5624e8dea.0018.03/DOC_1#src.E0013)) JO L 208 de 5.8.2002, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/f27f4b93-e60e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Diretiva 2009/16/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2009, relativa à inspeção de navios pelo Estado do porto (JO L 131 de 28.5.2009, p. 57).

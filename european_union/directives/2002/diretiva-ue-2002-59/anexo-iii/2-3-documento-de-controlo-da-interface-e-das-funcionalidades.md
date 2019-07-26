@@ -1,17 +1,21 @@
-### 2.3. Documento de controlo da interface e das funcionalidades e documentação técnica do SafeSeaNet
+### 2.3. Documento de controlo da interface e das funcionalidades e documentação técnica
 
-A Comissão elaborará e manterá, em estreita cooperação com os Estados-Membros, um documento de controlo da interface e das funcionalidades (DCIF).
+A Comissão elaborará e manterá, em estreita cooperação com os Estados-Membros, o documento de controlo da interface e das funcionalidades (DCIF).
 
-O DCIF descreverá detalhadamente os requisitos de desempenho e os procedimentos aplicáveis aos elementos nacionais e centrais do SafeSeaNet, destinados a garantir o respeito da legislação comunitária aplicável.
+O DCIF descreverá detalhadamente os requisitos de desempenho e os procedimentos aplicáveis aos elementos nacionais e centrais do SafeSeaNet, destinados a garantir o respeito da legislação aplicável da União.
 
-O DCIF incluirá regras relativas:
+O DCIF incluirá regras para:
 
-— às orientações sobre os direitos de acesso para a gestão da qualidade dos dados,
+— as orientações sobre os direitos de acesso para a gestão da qualidade dos dados,
 
-— às especificações relativas à segurança da transmissão e do intercâmbio de dados, e
+— a integração dos dados, conforme previsto no ponto 3, e a sua distribuição por meio do sistema SafeSeaNet,
 
-— ao arquivamento das informações ao nível nacional e central.
+— os procedimentos operacionais da Agência e dos Estados-Membros para definição dos mecanismos de controlo da qualidade dos dados do SafeSeaNet,
 
-O DCIF indicará os meios de armazenamento e a disponibilidade das informações sobre produtos perigosos ou poluentes no que se refere aos serviços regulares aos quais tenha sido concedida uma isenção ao abrigo do artigo 15.º
+— as especificações de segurança da transmissão e intercâmbio de dados,
 
-A documentação técnica relativa ao SafeSeaNet, como as normas sobre o formato do intercâmbio de dados, os manuais dos utilizadores e as especificações relativas à segurança da rede, será elaborada e mantida pela Agência, em cooperação com os Estados-Membros.
+— o arquivamento das informações ao nível nacional e central.
+
+O DCIF indicará os meios de armazenamento e a disponibilidade das informações respeitantes às mercadorias perigosas ou poluentes no que se refere aos serviços regulares que beneficiam de isenção ao abrigo do artigo 15.º.
+
+A documentação técnica relativa ao SafeSeaNet, como as normas do formato do intercâmbio de dados, as especificações de interoperabilidade com outros sistemas e aplicações, os manuais dos utilizadores, as especificações de segurança da rede e as bases de dados de referência utilizadas para dar cumprimento às obrigações de notificação, será elaborada e atualizada pela Agência, em cooperação com os Estados-Membros.
