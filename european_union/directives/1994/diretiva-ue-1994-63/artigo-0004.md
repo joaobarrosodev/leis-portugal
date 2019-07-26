@@ -10,7 +10,7 @@ Os Estados-membros podem adoptar medidas técnicas para a redução das perdas d
 
 Os Estados-membros informarão os demais Estados-membros e a Comissão sobre as medidas existentes ou sobre cada uma das medidas que tencionem adoptar e as razões dessa adopção. A Comissão verificará a compatibilidade destas medidas com as disposições do Tratado e as do presente número.
 
-Todos os terminais que disponham de instalações de carga para camiões-cisterna devem estar equipados com pelo menos um pórtico que satisfaça as especificações relativas ao equipamento de carga pelo fundo constantes do anexo IV. A Comissão reaprecia periodicamente estas especificações e, se adequado, procederá à sua revisão. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 8.º.
+Todos os terminais que disponham de instalações de carga para camiões-cisterna devem estar equipados com o mais tardar um pórtico que satisfaça as especificações relativas ao equipamento de carga pelo fundo constantes do anexo IV. A Comissão reaprecia periodicamente estas especificações e fica habilitada a adotar atos delegados nos termos do artigo 7.º-A no que diz respeito a alterar o anexo IV à luz do resultado dessa reapreciação.
 
 2. O disposto no n.º 1 é aplicável:
 

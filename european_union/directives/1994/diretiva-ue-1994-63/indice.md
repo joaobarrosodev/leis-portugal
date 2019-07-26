@@ -14,9 +14,9 @@
 
 [Artigo 6.º — Carga das instalações de armazenamento das estações de serviço](artigo-0006.md)
 
-[Artigo 7.º](artigo-0007.md)
+[Artigo 7.º — Adaptação ao progresso técnico](artigo-0007.md)
 
-[Artigo 8.º — Comité](artigo-0008.md)
+[Artigo 7.º-A — Exercício da delegação](artigo-0007-a.md)
 
 [Artigo 9.º — Controlo periódico e elaboração dos relatórios](artigo-0009.md)
 
@@ -56,4 +56,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/497a1025-a071-4c37-a548-a8a4e2103e6e.0015.02/DOC_1#src.E0001)) JO n.º L 301 de 28.10.1982, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/f85ca396-e630-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO n.º L 301 de 28.10.1982, p. 1.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/f85ca396-e630-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 123 de 12.5.2016, p. 1.
