@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-05-28 | Regulamento (CE) n. o 391/2009 do Parlamento Europeu e do Conselho, de 23 de Abril de 2009 |
 | 2009-06-17 | leis-portugal (ato por identificar) |
 | 2015-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1355/2014 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
