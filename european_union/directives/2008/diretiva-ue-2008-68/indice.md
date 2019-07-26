@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Adaptações](artigo-0008.md)
 
+[Artigo 8.º-A — Exercício da delegação](artigo-0008-a.md)
+
 [Artigo 9.º — Procedimento de comité](artigo-0009.md)
 
 [Artigo 10.º — Transposição](artigo-0010.md)
@@ -64,4 +66,8 @@
 
 [III.2. Disposições transitórias adicionais](anexo-iii/iii-2-disposicoes-transitorias-adicionais.md)
 
-### III.3. Derrogações nacionais
+[III.3. Derrogações nacionais](anexo-iii/iii-3-derrogacoes-nacionais.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/bc6e2a28-eba8-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.

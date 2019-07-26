@@ -30,3 +30,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-03-07 | DIRETIVA (UE) 2018/217 DA COMISSÃO de 31 de janeiro de 2018 |
 | 2018-07-02 | DECISÃO DE EXECUÇÃO (UE) 2018/936 |
 | 2019-06-27 | DIRETIVA (UE) 2018/1846 e mais 1 ato |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
