@@ -8,10 +8,8 @@ b) Os procedimentos de transmissão e de publicação dos dados referidas no ane
 
 c) A lista de registos, declarações e certificados estabelecidos no anexo VII, quando, com base nas notificações dos Estados-Membros, tal se revele necessário.
 
-2. Pelo procedimento de regulamentação com controlo previsto no n.º 3 do artigo 67.º, a Comissão pode alterar os seguintes elementos não essenciais da presente directiva:
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 66.º-A que alterem:
 
-a) Os números de referência à nomenclatura CPV indicados nos anexos I e II, na medida em que não se altere o âmbito de aplicação material da presente directiva, e as modalidades de referência, nos anúncios, a posições específicas dessa nomenclatura dentro das categorias de serviços enumeradas nos ditos Anexos;
+a) Os números de referência à nomenclatura CPV indicados nos anexos I e II, na medida em que não se altere o âmbito de aplicação material da presente diretiva, e as modalidades de referência, nos anúncios, a posições específicas dessa nomenclatura dentro das categorias de serviços enumeradas nos ditos anexos;
 
-b) As modalidades e características técnicas dos dispositivos de recepção electrónica referidas nas alíneas a), f) e g) do anexo VIII.
-
-Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 4 do artigo 67.º.
+b) As modalidades e características técnicas dos dispositivos de receção eletrónica referidos no anexo VIII, alíneas a), f) e g).

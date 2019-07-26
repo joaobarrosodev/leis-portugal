@@ -98,6 +98,8 @@ relativa à coordenação dos processos de adjudicação de determinados contrat
 | TÍTULO V | **OBRIGAÇÕES ESTATÍSTICAS, COMPETÊNCIAS DE EXECUÇÃO E DISPOSIÇÕES FINAIS** |
 | *Artigo 65.º* | **Obrigações estatísticas** |
 | *Artigo 66.º* | **Conteúdo do relatório estatístico** |
+| *Artigo 66.º-A* | **Exercício da delegação** |
+| *Artigo 66.º-B* | **Procedimento de urgência** |
 | *Artigo 67.º* | **Procedimento de Comité** |
 | *Artigo 68.º* | **Revisão dos limiares** |
 | *Artigo 69.º* | **Modificações** |
@@ -107,7 +109,7 @@ relativa à coordenação dos processos de adjudicação de determinados contrat
 | *Artigo 73.º* | **Revisão e informação** |
 | *Artigo 74.º* | **Entrada em vigor** |
 | *Artigo 75.º* | **Destinatários** |
-|  | ANEXOS |
+| ANEXOS |  |
 | *Anexo I* | Serviços referidos nos artigos 2.º e 15.º |
 | *Anexo II* | Serviços referidos nos artigos 2.º e 16.º |
 | *Anexo III* | Definição de determinadas especificações técnicas referidas no artigo 18.º |
