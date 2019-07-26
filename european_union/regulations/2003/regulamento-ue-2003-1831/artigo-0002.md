@@ -6,7 +6,7 @@
 
 a) «Aditivos para a alimentação animal» designa substâncias, microrganismos ou preparados, que não sejam matérias para a alimentação animal nem pré-misturas, que sejam intencionalmente aditados aos alimentos para animais ou à água, nomeadamente a fim de desempenharem pelo menos uma das funções mencionadas no n.º 3 do artigo 5.º;
 
-b) «Matérias-primas para a alimentação animal» designa os produtos definidos na alínea a) do artigo 2.º da Directiva 96/25/CE do Conselho, de 29 de Abril de 1996, relativa à circulação de matérias-primas para alimentação animal ([^2^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0002));
+b) «Matérias-primas para a alimentação animal» designa os produtos definidos na alínea a) do artigo 2.º da Directiva 96/25/CE do Conselho, de 29 de Abril de 1996, relativa à circulação de matérias-primas para alimentação animal ([^2^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 c) «Alimentos compostos para animais» designa os produtos definidos na alínea b) do artigo 2.º da Directiva 79/373/CEE;
 
@@ -16,7 +16,7 @@ e) «Pré-misturas» designa misturas de aditivos para a alimentação animal ou
 
 f) «Ração diária»: a quantidade total dos alimentos, calculada para um teor de humidade de 12 %, necessária em média, por dia, a um animal de uma determinada espécie, classe de idade e rendimento para a satisfação de todas as suas necessidades;
 
-g) «Alimentos completos para animais» designa os produtos definidos na alínea c) do artigo 2.º da Directiva 1999/29/CE do Conselho, de 22 de Abril de 1999, relativa às substâncias e produtos indesejáveis nos alimentos para animais ([^3^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0003));
+g) «Alimentos completos para animais» designa os produtos definidos na alínea c) do artigo 2.º da Directiva 1999/29/CE do Conselho, de 22 de Abril de 1999, relativa às substâncias e produtos indesejáveis nos alimentos para animais ([^3^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 h) «Adjuvantes tecnológicos» designa qualquer substância não consumidas como alimento para animais em si, utilizada deliberadamente na transformação de alimentos para animais ou de matérias-primas para alimentação animal, a fim de alcançar um determinado objectivo tecnológico durante o seu tratamento ou transformação que possa resultar na presença, não intencional mas tecnologicamente inevitável, de resíduos das substâncias ou seus derivados no produto final, desde que esses resíduos não tenham efeitos adversos na saúde animal, na saúde humana ou no ambiente e não tenham quaisquer efeitos tecnológicos sobre o alimento para animais acabado;
 

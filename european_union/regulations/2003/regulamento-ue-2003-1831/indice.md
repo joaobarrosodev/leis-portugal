@@ -60,6 +60,8 @@
 
 [Artigo 21.º — Laboratórios de referência](artigo-0021.md)
 
+[Artigo 21.º-A — Exercício da delegação](artigo-0021-a.md)
+
 [Artigo 22.º — Comité](artigo-0022.md)
 
 [Artigo 23.º — Revogações](artigo-0023.md)
@@ -86,28 +88,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 311 de 28.11.2001, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 311 de 28.11.2001, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 125 de 23.5.1996, p. 35. Directiva com a última redacção que lhe foi dada pela Directiva 2001/46/CE do Parlamento Europeu e do Conselho (JO L 234 de 1.9.2001, p. 55).
+> ([^2^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 125 de 23.5.1996, p. 35. Directiva com a última redacção que lhe foi dada pela Directiva 2001/46/CE do Parlamento Europeu e do Conselho (JO L 234 de 1.9.2001, p. 55).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 115 de 4.5.1999, p. 32; Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
+> ([^3^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 115 de 4.5.1999, p. 32; Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 126 de 13.5.1983, p. 23.
+> ([^4^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 126 de 13.5.1983, p. 23.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Directiva 95/69/CE do Conselho, de 22 de Dezembro de 1995, que estabelece as condições e regras aplicáveis à aprovação e ao registo de certos estabelecimentos e intermediários que operam no sector da alimentação animal e que altera as Directivas 70/524/CEE, 74/63/CEE, 79/373/CEE e 82/471/CEE (JO L 332 de 30.12.1995, p. 15). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003).
+> ([^5^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Directiva 95/69/CE do Conselho, de 22 de Dezembro de 1995, que estabelece as condições e regras aplicáveis à aprovação e ao registo de certos estabelecimentos e intermediários que operam no sector da alimentação animal e que altera as Directivas 70/524/CEE, 74/63/CEE, 79/373/CEE e 82/471/CEE (JO L 332 de 30.12.1995, p. 15). Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 806/2003).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 224 de 18.8.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1490/2003 da Comissão (JO L 214 de 26.8.2003, p. 3).
+> ([^6^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 224 de 18.8.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1490/2003 da Comissão (JO L 214 de 26.8.2003, p. 3).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Ver página 24 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Ver página 24 do presente Jornal Oficial.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 125 de 23.5.1996, p. 10.
+> ([^8^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 125 de 23.5.1996, p. 10.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 35 de 8.2.2005, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 35 de 8.2.2005, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 229 de 1.9.2009, p. 1.
+> ([^10^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 229 de 1.9.2009, p. 1.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 145 de 31.5.2001, p. 43.
+> ([^11^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 59 de 5.3.2005, p. 8.
+> ([^12^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/84439d73-ba34-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 165 de 30.4.2004, p. 1. Rectificação: JO L 191 de 28.5.2004, p. 1..
+> ([^13^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 59 de 5.3.2005, p. 8.
+
+> ([^14^](http://publications.europa.eu/resource/cellar/a61c5427-fa51-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 165 de 30.4.2004, p. 1. Rectificação: JO L 191 de 28.5.2004, p. 1..

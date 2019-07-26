@@ -14,4 +14,4 @@ e) Coccidiostáticos e histomonostáticos.
 
 2. Nas categorias referidas no n.º 1, os aditivos para a alimentação animal são igualmente subdivididos num ou vários dos grupos funcionais referidos no anexo I, de acordo com a sua função ou funções principais, nos termos dos artigos 7.º, 8.º e 9.º
 
-3. Sempre que necessário, a Comissão pode estabelecer, em resultado do progresso tecnológico ou dos avanços científicos, novas categorias de aditivos e novos grupos funcionais. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, devem ser aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 22.º.
+3. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 21.º-A no que diz respeito a alterar o anexo I a fim de adaptar as categorias de aditivos e os grupos funcionais em resultado do progresso tecnológico ou dos avanços científicos.

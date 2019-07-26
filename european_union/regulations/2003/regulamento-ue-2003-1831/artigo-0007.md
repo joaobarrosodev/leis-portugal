@@ -38,7 +38,7 @@ Enquanto estas regras de execução não forem adoptadas, os pedidos são feitos
 
 Depois de consultada a Autoridade, podem ser definidas novas regras de execução do presente artigo.
 
-Podem ser definidas pela Comissão regras que permitam seguir procedimentos simplificados para a autorização de aditivos que tenham sido autorizados para utilização em géneros alimentícios. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 22.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 21.º-A a fim de completar o presente regulamento, especificando regras que permitam seguir procedimentos simplificados para a autorização de aditivos que tenham sido autorizados para utilização em géneros alimentícios.
 
 Outras regras de execução podem ser aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 22.º. Estas regras devem, se for caso disso, estabelecer uma distinção entre os requisitos aplicáveis aos aditivos destinados à alimentação dos animais produtores de alimentos e os requisitos aplicáveis aos outros animais, designadamente os animais de estimação.;
 
