@@ -34,6 +34,8 @@
 
 [Artigo 18.º — Alteração dos anexos](artigo-0018.md)
 
+[Artigo 18.º-A — Exercício da delegação](artigo-0018-a.md)
+
 [Artigo 19.º — Procedimento do comité](artigo-0019.md)
 
 [Artigo 20.º — Sanções](artigo-0020.md)
@@ -56,12 +58,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#src.E0001)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^1^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#src.E0001)) JO L 194 de 25.7.1975, p. 39. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#src.E0002)) JO L 135 de 30.5.1991, p. 40. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
+> ([^2^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#src.E0002)) JO L 135 de 30.5.1991, p. 40. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#src.E0003)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
+> ([^3^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#src.E0003)) Diretiva 2003/4/CE do Parlamento Europeu e do Conselho, de 28 de janeiro de 2003, relativa ao acesso do público às informações sobre ambiente e que revoga a Diretiva 90/313/CEE do Conselho (JO L 41 de 14.2.2003, p. 26).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#src.E0004)) JO L 145 de 31.5.2001, p. 43.
+> ([^4^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#src.E0004)) JO L 145 de 31.5.2001, p. 43.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#src.E0009)) As emissões de poluentes pertencentes a várias categorias serão comunicadas para cada uma dessas categorias.
+> ([^5^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#src.E0005)) JO L 123 de 12.5.2016, p. 1.
+
+> ([^*1^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#src.E0010)) As emissões de poluentes pertencentes a várias categorias serão comunicadas para cada uma dessas categorias.

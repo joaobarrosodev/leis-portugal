@@ -4,6 +4,4 @@
 
 2. A informação referida no n.º 1 deve ser organizada de modo a permitir que os utilizadores procurem e identifiquem as emissões de poluentes de fontes difusas segundo uma desagregação espacial adequada e incluir elementos sobre o tipo de metodologia utilizado para obter essa informação.
 
-3. Caso constate que não existem dados sobre emissões de fontes difusas, a Comissão tomará medidas para que comecem a ser comunicadas as emissões de poluentes pertinentes provenientes de uma ou várias fontes difusas, utilizando, se for o caso, metodologias aprovadas ao nível internacional.
-
-Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 19.º.
+3. Caso considere que não existem dados sobre emissões de fontes difusas, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 18.º-A a fim de completar o presente regulamento, dando início à comunicação das emissões de poluentes provenientes de uma ou várias fontes difusas, utilizando, se for caso disso, metodologias aprovadas ao nível internacional.

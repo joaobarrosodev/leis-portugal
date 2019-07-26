@@ -1,32 +1,32 @@
-### Poluentes ([^1^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0009))
+### Poluentes ([^1^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0010))
 
-| N.º | Número CAS | Poluente [(^1^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0010) | Limiares de emissão (coluna 1) |  |  |
+| N.º | Número CAS | Poluente [(^1^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0011) | Limiares de emissão (coluna 1) |  |  |
 | --- | --- | --- | --- | --- | --- |
 | para o ar (coluna 1a) kg/ano | para a água (coluna 1b) kg/ano | para o solo (coluna 1c) kg/ano |  |  |  |
-| 1 | 74-82-8 | Metano (CH4) | 100 000 | — [(^2^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0011) | — |
+| 1 | 74-82-8 | Metano (CH4) | 100 000 | — [(^2^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0012) | — |
 | 2 | 630-08-0 | Monóxido de carbono (CO) | 500 000 | — | — |
 | 3 | 124-38-9 | Dióxido de carbono (CO2) | 100 milhões | — | — |
-| 4 |  | Hidrofluorocarbonetos (HFCs) [(^3^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0012) | 100 | — | — |
+| 4 |  | Hidrofluorocarbonetos (HFCs) [(^3^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0013) | 100 | — | — |
 | 5 | 10024-97-2 | Óxido de azoto (N2O) | 10 000 | — | — |
 | 6 | 7664-41-7 | Amónia (NH3) | 10 000 | — | — |
 | 7 |  | Compostos orgânicos voláteis não-metânicos (COVNM) | 100 000 | — | — |
 | 8 |  | Óxidos de azoto (NOx/NO2) | 100 000 | — | — |
-| 9 |  | Perfluorocarbonetos (PFCs) [(^4^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0013) | 100 | — | — |
+| 9 |  | Perfluorocarbonetos (PFCs) [(^4^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0014) | 100 | — | — |
 | 10 | 2551-62-4 | Hexafluoreto de enxofre (SF6) | 50 | — | — |
 | 11 |  | Óxidos de enxofre (SOx/SO2) | 150 000 | — | — |
 | 12 |  | Azoto total | — | 50 000 | 50 000 |
 | 13 |  | Fósforo total | — | 5 000 | 5 000 |
-| 14 |  | Hidroclorofluorocarbonetos (HCFCs) [(^5^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0014) | 1 | — | — |
-| 15 |  | Clorofluorocarbonetos (CFCs) [(^6^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0015) | 1 | — | — |
-| 16 |  | Halons [(^7^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0016) | 1 | — | — |
-| 17 |  | Arsénio e seus compostos (expresso em As) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 20 | 5 | 5 |
-| 18 |  | Cádmio e seus compostos (expresso em Cd) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 10 | 5 | 5 |
-| 19 |  | Crómio e seus compostos (expresso em Cr) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 100 | 50 | 50 |
-| 20 |  | Cobre e seus compostos (expresso em Cu) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 100 | 50 | 50 |
-| 21 |  | Mercúrio e seus compostos (expresso em Hg) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 10 | 1 | 1 |
-| 22 |  | Níquel e seus compostos (expresso em Ni) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 50 | 20 | 20 |
-| 23 |  | Chumbo e seus compostos (expresso em Pb) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 200 | 20 | 20 |
-| 24 |  | Zinco e seus compostos (expresso em Zn) [(^8^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0017) | 200 | 100 | 100 |
+| 14 |  | Hidroclorofluorocarbonetos (HCFCs) [(^5^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0015) | 1 | — | — |
+| 15 |  | Clorofluorocarbonetos (CFCs) [(^6^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0016) | 1 | — | — |
+| 16 |  | Halons [(^7^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0017) | 1 | — | — |
+| 17 |  | Arsénio e seus compostos (expresso em As) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 20 | 5 | 5 |
+| 18 |  | Cádmio e seus compostos (expresso em Cd) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 10 | 5 | 5 |
+| 19 |  | Crómio e seus compostos (expresso em Cr) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 100 | 50 | 50 |
+| 20 |  | Cobre e seus compostos (expresso em Cu) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 100 | 50 | 50 |
+| 21 |  | Mercúrio e seus compostos (expresso em Hg) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 10 | 1 | 1 |
+| 22 |  | Níquel e seus compostos (expresso em Ni) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 50 | 20 | 20 |
+| 23 |  | Chumbo e seus compostos (expresso em Pb) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 200 | 20 | 20 |
+| 24 |  | Zinco e seus compostos (expresso em Zn) [(^8^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0018) | 200 | 100 | 100 |
 | 25 | 15972-60-8 | Alaclor | — | 1 | 1 |
 | 26 | 309-00-2 | Aldrine | 1 | 1 | 1 |
 | 27 | 1912-24-9 | Atrazina | — | 1 | 1 |
@@ -42,14 +42,14 @@
 | 37 | 330-54-1 | Diurão | — | 1 | 1 |
 | 38 | 115-29-7 | Endossulfão | — | 1 | 1 |
 | 39 | 72-20-8 | Endrina | 1 | 1 | 1 |
-| 40 |  | Compostos orgânicos halogenados (expressos em AOX) [(^9^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0018) | — | 1 000 | 1 000 |
+| 40 |  | Compostos orgânicos halogenados (expressos em AOX) [(^9^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0019) | — | 1 000 | 1 000 |
 | 41 | 76-44-8 | Heptacloro | 1 | 1 | 1 |
 | 42 | 118-74-1 | Hexaclorobenzeno (HCB) | 10 | 1 | 1 |
 | 43 | 87-68-3 | Hexaclorobutadieno (HCBD) | — | 1 | 1 |
 | 44 | 608-73-1 | 1,2,3,4,5,6-hexaclorociclo-hexano (HCH) | 10 | 1 | 1 |
 | 45 | 58-89-9 | Lindano | 1 | 1 | 1 |
 | 46 | 2385-85-5 | Mirex | 1 | 1 | 1 |
-| 47 |  | PCDD + PCDF (dioxinas + furanos) (expresso em Teq) [(^10^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0019) | 0,0001 | 0,0001 | 0,0001 |
+| 47 |  | PCDD + PCDF (dioxinas + furanos) (expresso em Teq) [(^10^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0020) | 0,0001 | 0,0001 | 0,0001 |
 | 48 | 608-93-5 | Pentaclorobenzeno | 1 | 1 | 1 |
 | 49 | 87-86-5 | Pentaclorofenol (PCF) | 10 | 1 | 1 |
 | 50 | 1336-36-3 | Bifenilos policlorados (PCB) | 0,1 | 0,1 | 0,1 |
@@ -64,23 +64,23 @@
 | 59 | 8001-35-2 | Toxafena | 1 | 1 | 1 |
 | 60 | 75-01-4 | Cloreto de vinilo | 1 000 | 10 | 10 |
 | 61 | 120-12-7 | Antraceno | 50 | 1 | 1 |
-| 62 | 71-43-2 | Benzeno | 1 000 | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) |
-| 63 |  | Éteres difenílicos bromados (PBDE) [(^12^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0021) | — | 1 | 1 |
+| 62 | 71-43-2 | Benzeno | 1 000 | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) |
+| 63 |  | Éteres difenílicos bromados (PBDE) [(^12^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0022) | — | 1 | 1 |
 | 64 |  | Nonilfenóis e nonilfenóis etoxilados (NF/NFE) | — | 1 | 1 |
-| 65 | 100-41-4 | Etilbenzeno | — | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) |
+| 65 | 100-41-4 | Etilbenzeno | — | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) |
 | 66 | 75-21-8 | Óxido de etileno | 1 000 | 10 | 10 |
 | 67 | 34123-59-6 | Isoproturão | — | 1 | 1 |
 | 68 | 91-20-3 | Naftaleno | 100 | 10 | 10 |
 | 69 |  | Compostos organoestânicos (expresso em Sn total) | — | 50 | 50 |
 | 70 | 117-81-7 | Ftalato de di-(2-etil-hexilo) (DEHP) | 10 | 1 | 1 |
-| 71 | 108-95-2 | Fenóis (expresso em C total) [(^13^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0022) | — | 20 | 20 |
-| 72 |  | Hidrocarbonetos aromáticos policíclicos (PAH) [(^14^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0023) | 50 | 5 | 5 |
-| 73 | 108-88-3 | Tolueno | — | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) |
-| 74 |  | Tributilestanho e seus compostos [(^15^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0024) | — | 1 | 1 |
-| 75 |  | Trifenilestanho e seus compostos [(^16^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0025) | — | 1 | 1 |
+| 71 | 108-95-2 | Fenóis (expresso em C total) [(^13^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0023) | — | 20 | 20 |
+| 72 |  | Hidrocarbonetos aromáticos policíclicos (PAH) [(^14^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0024) | 50 | 5 | 5 |
+| 73 | 108-88-3 | Tolueno | — | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) |
+| 74 |  | Tributilestanho e seus compostos [(^15^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0025) | — | 1 | 1 |
+| 75 |  | Trifenilestanho e seus compostos [(^16^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0026) | — | 1 | 1 |
 | 76 |  | Carbono orgânico total (COT) (expresso em C total ou CQO/3) | — | 50 000 | — |
 | 77 | 1582-09-8 | Trifluralina | — | 1 | 1 |
-| 78 | 1330-20-7 | Xilenos [(^17^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0026) | — | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0020) |
+| 78 | 1330-20-7 | Xilenos [(^17^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0027) | — | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) | 200 (expresso em BTEX) [(^11^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0021) |
 | 79 |  | Cloretos (expresso em Cl total) | — | 2 milhões | 2 milhões |
 | 80 |  | Cloro e seus compostos inorgânicos (expresso em HCl) | 10 000 | — | — |
 | 81 | 1332-21-4 | Amianto | 1 | 1 | 1 |

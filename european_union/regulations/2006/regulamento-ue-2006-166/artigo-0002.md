@@ -26,11 +26,11 @@ Para efeitos do presente regulamento, entende-se por:
 
 12. «Fontes difusas», as inúmeras fontes de menor dimensão ou dispersas das quais podem ser libertados poluentes para o solo, o ar ou a água, cujo impacto combinado nestes meios pode ser significativo e relativamente às quais é impossível, na prática, recolher dados individualizados;
 
-13. «Resíduo», substância ou objecto que corresponda à definição da alínea a) do artigo 1.º da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^1^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0001));
+13. «Resíduo», substância ou objecto que corresponda à definição da alínea a) do artigo 1.º da Directiva 75/442/CEE do Conselho, de 15 de Julho de 1975, relativa aos resíduos ([^1^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0001));
 
 14. «Resíduo perigoso», substância ou objecto definidos no n.º 4 do artigo 1.º da Directiva 91/689/CEE;
 
-15. «Águas residuais», as águas residuais urbanas, domésticas e industriais, como definidas nos n.^os^ 1, 2 e 3 do artigo 2.º da Directiva 91/271/CEE do Conselho, de 21 de Maio de 1991, relativa ao tratamento das águas residuais urbanas ([^2^](http://publications.europa.eu/resource/cellar/57818007-ca80-11e9-992f-01aa75ed71a1.0018.03/DOC_1#E0002)), e quaisquer outras águas usadas que, tendo em conta as substâncias ou objectos nelas contidos, sejam regulamentadas pelo direito comunitário;
+15. «Águas residuais», as águas residuais urbanas, domésticas e industriais, como definidas nos n.^os^ 1, 2 e 3 do artigo 2.º da Directiva 91/271/CEE do Conselho, de 21 de Maio de 1991, relativa ao tratamento das águas residuais urbanas ([^2^](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0002)), e quaisquer outras águas usadas que, tendo em conta as substâncias ou objectos nelas contidos, sejam regulamentadas pelo direito comunitário;
 
 16. «Eliminação», qualquer das operações previstas no anexo II-A da Directiva 75/442/CEE;
 
