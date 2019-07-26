@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Adaptação ao progresso técnico](artigo-0011.md)
 
+[Artigo 11.º-A — Exercício da delegação](artigo-0011-a.md)
+
 [Artigo 12.º — Comité](artigo-0012.md)
 
 [Artigo 13.º — Alteração da Directiva 1999/13/CE](artigo-0013.md)
@@ -46,14 +48,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/918180e2-3a9c-40f4-9b43-6986a35ce833.0018.03/DOC_1#src.E0001)) JO C 220 de 16.9.2003, p. 43.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/918180e2-3a9c-40f4-9b43-6986a35ce833.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 25 de Setembro de 2003 (ainda não publicado no Jornal Oficial), Posição Comum do Conselho de 7 de Janeiro de 2004 (JO C 79 E de 30.3.2004, p. 1.) e Posição do Parlamento Europeu de 30 de Março de 2004 (ainda não publicada no Jornal Oficial).
-
-> ([^3^](http://publications.europa.eu/resource/cellar/918180e2-3a9c-40f4-9b43-6986a35ce833.0018.03/DOC_1#src.E0003)) JO L 309 de 27.11.2001, p. 22.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/918180e2-3a9c-40f4-9b43-6986a35ce833.0018.03/DOC_1#src.E0004)) JO L 85 de 29.3.1999, p. 1. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
-
-> ([^5^](http://publications.europa.eu/resource/cellar/918180e2-3a9c-40f4-9b43-6986a35ce833.0018.03/DOC_1#src.E0005)) JO L 42 de 23.2.1970, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/3/CE do Parlamento Europeu e do Conselho (JO L 49 de 19.2.2004, p. 36).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/918180e2-3a9c-40f4-9b43-6986a35ce833.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p.23 (Rectificação: JO L 269 de 19.10.1999, p. 45).
+> ([^1^](http://publications.europa.eu/resource/cellar/a64edc50-ebd8-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.

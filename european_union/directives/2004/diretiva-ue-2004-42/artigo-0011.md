@@ -1,3 +1,3 @@
 ###### Artigo 11.º — Adaptação ao progresso técnico
 
-A Comissão adaptará o anexo III para ter em conta o progresso técnico. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 12.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 11.º-A a fim de alterar o anexo III para o adaptar ao progresso técnico.

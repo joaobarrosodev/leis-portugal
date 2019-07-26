@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2009-01-12 | DIRECTIVA 2008/112/CE |
 | 2010-12-10 | DIRECTIVA 2010/79/UE DA COMISSÃO de 19 de Novembro de 2010 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
