@@ -6,10 +6,8 @@
 
 — à troca de informações sobre a formação dos inspectores.
 
-2. A Comissão deve aprovar medidas de execução para os seguintes fins:
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 6.º-A que alterem:
 
-a) Adaptação da fórmula referida no n.º 2 do artigo 2.º;
+a) A fórmula constante do artigo 2.º, n.º 2;
 
-b) Adaptação do anexo I ao progresso técnico.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 7.º.
+b) O anexo I, tendo em conta o progresso técnico.

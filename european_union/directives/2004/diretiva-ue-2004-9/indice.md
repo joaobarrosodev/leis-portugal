@@ -14,6 +14,8 @@
 
 [Artigo 6.º](artigo-0006.md)
 
+[Artigo 6.º-A](artigo-0006-a.md)
+
 [Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º](artigo-0008.md)
@@ -26,7 +28,9 @@
 
 [ANEXO I](anexo-i/anexo.md)
 
-[PARTE A GUIA REVISTO PARA OS PROCEDIMENTOS DE VERIFICAÇÃO DO CUMPRIMENTO DAS BPL](anexo-i/parte-a-guia-revisto-para-os-procedimentos-de-verificacao-do.md)
+### PARTE A
+
+[GUIA REVISTO PARA OS PROCEDIMENTOS DE VERIFICAÇÃO DO CUMPRIMENTO DAS BPL](anexo-i/guia-revisto-para-os-procedimentos-de-verificacao-do-cumprim.md)
 
 [Definição de termos](anexo-i/definicao-de-termos.md)
 
@@ -42,7 +46,9 @@
 
 [Procedimentos de recurso](anexo-i/procedimentos-de-recurso.md)
 
-### PARTE B ORIENTAÇÕES PARA A REALIZAÇÃO DE INSPECÇÕES A INSTALAÇÕES DE ENSAIO E AUDITORIAS DE ESTUDOS
+### PARTE B
+
+### ORIENTAÇÕES PARA A REALIZAÇÃO DE INSPECÇÕES A INSTALAÇÕES DE ENSAIO E AUDITORIAS DE ESTUDOS
 
 [Introdução](anexo-i/introducao.md)
 
@@ -94,18 +100,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0001)) JO C 85 de 8.4.2003, p. 137.
+> ([^1^](http://publications.europa.eu/resource/cellar/8a917c63-eb97-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 1 de Julho de 2003 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 20 de Janeiro de 2004.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0003)) JO L 145 de 11.6.1988, p. 35. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
-
-> ([^4^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0004)) Ver página 44 do presente Jornal Oficial.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0005)) JO L 358 de 18.12.1986, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0006)) JO L 196 de 16.8.1967, p. 1. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 807/2003 (JO L 122 de 16.5.2003, p. 36).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/396a33ce-0d3d-4afc-a038-9fbf0ad1457a.0018.03/DOC_1#src.E0008)) JO 196 de 16.8.1967, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/8a917c63-eb97-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO 196 de 16.8.1967, p. 1.

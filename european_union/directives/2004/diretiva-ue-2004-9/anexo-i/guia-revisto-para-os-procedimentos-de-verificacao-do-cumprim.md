@@ -1,4 +1,4 @@
-### PARTE A GUIA REVISTO PARA OS PROCEDIMENTOS DE VERIFICAÇÃO DO CUMPRIMENTO DAS BPL
+### GUIA REVISTO PARA OS PROCEDIMENTOS DE VERIFICAÇÃO DO CUMPRIMENTO DAS BPL
 
 A fim de facilitar a aceitação mútua dos dados de ensaios realizados para apresentação às autoridades regulamentares dos países membros da OCDE, é essencial harmonizar os procedimentos adoptados para verificar o cumprimento das boas práticas de laboratório (BPL), além de assegurar que a sua qualidade e rigor são comparáveis. O objectivo da parte A do presente anexo consiste em fornecer aos Estados-Membros uma orientação prática e pormenorizada sobre a estrutura, mecanismos e procedimentos que devem adoptar sempre que elaborem programas nacionais destinados a verificar o cumprimento das BPL, de modo a que esses programas sejam internacionalmente reconhecidos.
 

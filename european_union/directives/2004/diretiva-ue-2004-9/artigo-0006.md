@@ -6,6 +6,4 @@ Se não for possível chegar a um acordo, os Estados-Membros informarão imediat
 
 2. A Comissão examina, logo que possível, as razões apresentadas pelos Estados-Membros no âmbito do comité previsto no n.º 1 do artigo 7.º, após o que adopta as medidas adequadas nos termos do n.º 2 do artigo 7.º A Comissão pode, para este efeito, solicitar o parecer de peritos das autoridades designadas pelos Estados-Membros.
 
-3. Se considerar necessário para regular os problemas referidos no n.º 1, a Comissão aprova alterações à presente directiva.
-
-Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 7.º.
+3. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 6.º-A no que diz respeito a alterar a diretiva a fim de resolver as questões referidas no n.º 1. As alterações ao anexo I não mudam a sua natureza, que consiste em prestar orientações para os procedimentos de verificação do cumprimento das BPL e para a condução de inspeções de instalações de ensaio e auditorias a estudos.
