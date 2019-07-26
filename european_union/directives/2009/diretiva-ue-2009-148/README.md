@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-16 | Directiva 2009/148/CE do Parlamento Europeu e do Conselho, de 30 de Novembro de 2009 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |

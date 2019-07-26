@@ -20,7 +20,7 @@ b) Local onde são efectuados os trabalhos;
 
 c) Métodos utilizados sempre que os trabalhos impliquem a manipulação de amianto ou de materiais que contenham amianto;
 
-d) Características dos equipamentos utilizados para fins: i) de protecção e descontaminação do pessoal encarregado dos trabalhos; ii) de protecção das outras pessoas que se encontrem no local dos trabalhos ou na sua proximidade.
+d) Características dos equipamentos utilizados para fins:
 
 i) de protecção e descontaminação do pessoal encarregado dos trabalhos;
 

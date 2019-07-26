@@ -18,8 +18,6 @@
 
 [Artigo 8.º](artigo-0008.md)
 
-[Artigo 9.º](artigo-0009.md)
-
 [Artigo 10.º](artigo-0010.md)
 
 [Artigo 11.º](artigo-0011.md)
@@ -38,6 +36,10 @@
 
 [Artigo 18.º](artigo-0018.md)
 
+[Artigo 18.º-A](artigo-0018-a.md)
+
+[Artigo 18.º-B](artigo-0018-b.md)
+
 [Artigo 19.º](artigo-0019.md)
 
 [Artigo 20.º](artigo-0020.md)
@@ -54,20 +56,32 @@
 
 [Artigo 26.º](artigo-0026.md)
 
+## ANEXO I
+
+[Recomendações práticas para a vigilância clínica dos trabalhadores referidos no segundo parágrafo do n.º 2 do artigo 18.º](anexo-i/recomendacoes-praticas-para-a-vigilancia-clinica-dos-trabalh.md)
+
+## ANEXO II
+
+### PARTE A
+
+### Directiva revogada com a lista das suas sucessivas alterações
+
+[(referidas no artigo 24.º)](anexo-ii/referidas-no-artigo-24-o.md)
+
+### PARTE B
+
+### Prazos de transposição para o direito nacional
+
+[(referidos no artigo 24.º)](anexo-ii/referidos-no-artigo-24-o.md)
+
+[ANEXO III](anexo-iii/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc1-L_2009330PT.01002801-E0001) Parecer de 10 de Junho de 2009 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Número de registo do Chemical Abstract Service (CAS).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc2-L_2009330PT.01002801-E0002) Parecer do Parlamento Europeu de 20 de Outubro de 2009 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 26 de Novembro de 2009.
+> ([^2^](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 377 de 31.12.1991, p. 20.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc3-L_2009330PT.01002801-E0003) [JO L 263 de 24.9.1983, p. 25](http://publications.europa.eu/resource/oj/JOL_1983_263_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) *Determinação da concentração de fibras em suspensão no ar. Método recomendado: a microscopia de contraste de fase (método de filtro de membrana)*. OMS, Genebra 1997 (ISBN 92 4 154496 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc4-L_2009330PT.01002801-E0004) Ver parte A do anexo II.
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc5-L_2009330PT.01002801-E0005) Número de registo do Chemical Abstract Service (CAS).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc6-L_2009330PT.01002801-E0006) [JO L 377 de 31.12.1991, p. 20](http://publications.europa.eu/resource/oj/JOL_1991_377_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc7-L_2009330PT.01002801-E0007) *Determinação da concentração de fibras em suspensão no ar. Método recomendado: a microscopia de contraste de fase (método de filtro de membrana)*. OMS, Genebra 1997 (ISBN 92 4 154496 1).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntc8-L_2009330PT.01002801-E0008) [JO L 183 de 29.6.1989, p. 1](http://publications.europa.eu/resource/oj/JOL_1989_183_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 123 de 12.5.2016, p. 1.

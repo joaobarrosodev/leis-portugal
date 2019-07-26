@@ -10,6 +10,6 @@
 
 5. A duração da amostragem deve ser de modo a que, por cada medição ou cálculo ponderado no tempo, seja possível determinar uma exposição representativa relativamente a um período de referência de 8 horas (um turno).
 
-6. A contagem das fibras é executada preferencialmente por microscópio de contraste de fase (PCM), em conformidade com o método recomendado pela Organização Mundial de Saúde (OMS) em 1997 [([^7])](http://publications.europa.eu/resource/cellar/111da08f-7983-434a-9f56-ea9f0bc23388.0018.02/DOC_1#ntr7-L_2009330PT.01002801-E0007), ou por qualquer outro método que dê resultados equivalentes.
+6. A contagem das fibras é executada preferencialmente por microscópio de contraste de fase (PCM), em conformidade com o método recomendado pela Organização Mundial de Saúde (OMS) em 1997 ([^3^](http://publications.europa.eu/resource/cellar/91b8451a-e62d-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003)), ou por qualquer outro método que dê resultados equivalentes.
 
 Para a medição do amianto na atmosfera, referida no n.º 1, são tidas em conta apenas as fibras que apresentem um comprimento superior a 5 micrómetros e uma largura inferior a 3 micrómetros e cuja relação comprimento/largura seja superior a 3:1.

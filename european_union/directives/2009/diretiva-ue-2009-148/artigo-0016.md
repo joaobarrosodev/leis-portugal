@@ -2,7 +2,7 @@
 
 1. Relativamente a qualquer das actividades referidas no n.º 1 do artigo 3.º, e sem prejuízo do n.º 3 do artigo 3.º, são adoptadas as medidas adequadas para que:
 
-a) Os locais em que se executem estas actividades: i) sejam claramente delimitados e assinalados por painéis; ii) só possam ser acessíveis aos trabalhadores que, por razões de trabalho ou em virtude das suas funções aí sejam obrigados a entrar, e não a quaisquer outros; iii) sejam locais onde é proibido fumar;
+a) Os locais em que se executem estas actividades:
 
 i) sejam claramente delimitados e assinalados por painéis;
 
