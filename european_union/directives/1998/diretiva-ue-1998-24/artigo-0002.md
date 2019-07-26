@@ -6,7 +6,7 @@ a) «Agente químico»: qualquer elemento ou composto químico, só ou em mistur
 
 b) «Agente químico perigoso»:
 
-i) qualquer agente químico que preencha os critérios para ser classificado como perigoso na acepção das classes de perigo físico e/ou para a saúde estabelecidas no Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^19^](http://publications.europa.eu/resource/cellar/174b97f6-05ca-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0019)), quer o agente químico esteja ou não classificado ao abrigo desse Regulamento,
+i) qualquer agente químico que preencha os critérios para ser classificado como perigoso na acepção das classes de perigo físico e/ou para a saúde estabelecidas no Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ac50d7eb-eb9e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0005)), quer o agente químico esteja ou não classificado ao abrigo desse Regulamento,
 
 iii) qualquer agente químico que, embora não preencha os critérios para ser classificado como perigoso nos termos da alínea b), subalínea i), do presente artigo, possa, devido às suas propriedades físico-químicas, químicas ou toxicológicas e à forma como é utilizado ou está presente no local de trabalho, apresentar riscos para a segurança e a saúde dos trabalhadores, incluindo qualquer agente químico que esteja sujeito a um valor-limite de exposição profissional por força do artigo 3.º
 

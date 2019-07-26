@@ -1,6 +1,6 @@
 ### a) Agentes químicos
 
-| N.º Einecs [(^1^)](http://publications.europa.eu/resource/cellar/174b97f6-05ca-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0032) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/174b97f6-05ca-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0033) | Nome do agente | Limite de concentração para isenção |
+| N.º Einecs [(^1^)](http://publications.europa.eu/resource/cellar/ac50d7eb-eb9e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0019) | N.º CAS [(^2^)](http://publications.europa.eu/resource/cellar/ac50d7eb-eb9e-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0020) | Nome do agente | Limite de concentração para isenção |
 | --- | --- | --- | --- |
 | 202-080-4 | 91-59-8 | 2-naftilamina e respectivos sais | 0,1 % p/p |
 | 202-177-1 | 92-67-1 | 4-aminodifenil e respectivos sais | 0,1 % p/p |

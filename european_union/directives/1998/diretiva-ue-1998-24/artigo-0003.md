@@ -4,7 +4,11 @@
 
 2. Com base na avaliação referida no n.º 1, a Comissão proporá objectivos europeus de protecção dos trabalhadores contra riscos químicos, sob a forma de valores-limite de exposição profissional indicativos, a estabelecer a nível comunitário, após consulta do Comité Consultivo para a Segurança, Higiene e Protecção da Saúde no Local de Trabalho.
 
-Estes valores-limite serão fixados ou revistos tendo em conta as técnicas de medição disponíveis, nos termos do artigo 17.º da Directiva 89/391/CEE. Os Estados-membros informarão as organizações de trabalhadores e patronais dos valores-limite de exposição profissional indicativos, fixados a nível comunitário.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.º-A a fim de completar a presente diretiva mediante o estabelecimento ou revisão dos valores-limite de exposição profissional indicativos mencionados no primeiro parágrafo do presente número, atendendo à existência de técnicas de medição.
+
+Os Estados-Membros informarão as organizações de trabalhadores e patronais dos valores-limite de exposição profissional indicativos, fixados a nível da União.
+
+Sempre que, em casos excecionais e devidamente justificados que comportam riscos iminentes, diretos e graves para a saúde e a segurança físicas dos trabalhadores e de outras pessoas, existam imperativos de urgência que exijam uma ação num prazo muito curto, aplica-se o procedimento previsto no artigo 12.º-B aos atos delegados adotados nos termos do presente artigo.
 
 3. Para qualquer agente químico relativamente ao qual esteja estabelecido um valor-limite de exposição profissional indicativo a nível comunitário, os Estados-membros estabelecerão um valor-limite de exposição profissional nacional, tendo em conta o valor-limite comunitário e determinando a sua natureza segundo a legislação e as práticas nacionais.
 

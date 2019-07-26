@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1998-05-05 | Directiva 98/24/CE do Conselho de 7 de Abril de 1998 |
 | 2007-06-28 | DIRECTIVA 2007/30/CE |
 | 2014-03-25 | DIRETIVA 2014/27/UE |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
