@@ -16,14 +16,10 @@ Tanto o Parlamento Europeu como qualquer Estado-Membro podem pedir à Autoridade
 
 5. Sempre que a Autoridade já tenha emitido um parecer científico sobre a questão específica alvo de um pedido, pode recusá-lo caso conclua que não existem novos elementos científicos que justifiquem que a questão seja reexaminada. Qualquer recusa deve ser justificada junto do(s) requerente(s).
 
-6. As normas de execução do presente artigo serão estabelecidas pela Comissão, após consulta à Autoridade. Essas normas especificarão nomeadamente:
+6. Tendo em vista a aplicação do presente artigo, a Comissão, após ter consultado a Autoridade, adota:
 
-a) O procedimento a aplicar pela Autoridade aos pedidos que lhe forem apresentados;
+a) Atos delegados, em conformidade com o artigo 57.º-A, a fim de completar o presente regulamento estabelecendo o procedimento a aplicar pela Autoridade aos pedidos de parecer científico;
 
-b) As directrizes para a avaliação científica de substâncias, produtos ou métodos sujeitos, nos termos da legislação comunitária, a um sistema de autorização prévia ou de inscrição numa lista positiva, em particular nos casos em que a legislação comunitária preveja, ou permita, a apresentação pelo requerente de um processo para esse efeito.
-
-A medida referida na alínea a), que tem por objecto alterar elementos não essenciais do presente regulamento, completando-o, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
-
-As directrizes referidas na alínea b) são aprovadas pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 58.º.
+b) Atos de execução que estabelecem as diretrizes para a avaliação científica de substâncias, produtos ou métodos sujeitos, nos termos da legislação da União, a um sistema de autorização prévia ou de inscrição numa lista positiva, em particular nos casos em que a legislação da União preveja, ou permita, a apresentação pelo requerente de um processo para esse efeito. Os referidos atos de execução são adotados pelo procedimento a que se refere o artigo 58.º, n.º 2.
 
 7. O regulamento interno da Autoridade especificará os requisitos em matéria de apresentação, fundamentação e publicação de pareceres científicos.

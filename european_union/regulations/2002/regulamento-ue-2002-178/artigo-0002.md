@@ -12,11 +12,11 @@ b) animais vivos, a menos que sejam preparados para colocação no mercado para 
 
 c) plantas, antes da colheita;
 
-d) medicamentos, na acepção das Directivas 65/65/CEE ([^21^](http://publications.europa.eu/resource/cellar/f4943ab4-cba7-4be3-9f7d-688ba52da3e9.0014.02/DOC_1#E0021)) e 92/73/CEE ([^22^](http://publications.europa.eu/resource/cellar/f4943ab4-cba7-4be3-9f7d-688ba52da3e9.0014.02/DOC_1#E0022)) do Conselho;
+d) medicamentos, na acepção das Directivas 65/65/CEE ([^1^](http://publications.europa.eu/resource/cellar/8d28edd7-e435-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0001)) e 92/73/CEE ([^2^](http://publications.europa.eu/resource/cellar/8d28edd7-e435-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002)) do Conselho;
 
-e) produtos cosméticos, na acepção da Directiva 76/768/CEE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/f4943ab4-cba7-4be3-9f7d-688ba52da3e9.0014.02/DOC_1#E0023));
+e) produtos cosméticos, na acepção da Directiva 76/768/CEE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/8d28edd7-e435-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003));
 
-f) tabaco e produtos do tabaco, na acepção da Directiva 89/622/CEE do Conselho ([^24^](http://publications.europa.eu/resource/cellar/f4943ab4-cba7-4be3-9f7d-688ba52da3e9.0014.02/DOC_1#E0024));
+f) tabaco e produtos do tabaco, na acepção da Directiva 89/622/CEE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8d28edd7-e435-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0004));
 
 g) estupefacientes ou substâncias psicotrópicas, na acepção da Convenção das Nações Unidas sobre Estupefacientes, de 1961, e da Convenção das Nações Unidas sobre Substâncias Psicotrópicas, de 1971;
 

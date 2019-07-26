@@ -4,7 +4,7 @@
 
 2. Sob proposta do Director Executivo, o Conselho de Administração elaborará uma lista, que será tornada pública, de organismos competentes designados pelos Estados-Membros que possam apoiar a Autoridade, quer individualmente quer em redes, no desempenho das suas atribuições. A Autoridade pode confiar a estes organismos determinadas tarefas, tais como trabalhos preparatórios para a formulação de pareceres científicos, assistência científica e técnica, recolha de dados e identificação de riscos emergentes. Algumas das tarefas referidas poderão beneficiar de apoio financeiro.
 
-3. A Comissão, após ter consultado a Autoridade, estabelece normas que estabelecem os critérios para a inclusão de institutos na lista de organismos competentes designados pelos Estados-Membros, regras para a definição de requisitos de qualidade harmonizados e as regras financeiras aplicáveis a qualquer apoio financeiro. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, nomeadamente completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
+3. [**►M7**](http://publications.europa.eu/resource/celex/32019R1243) A Comissão fica habilitada a adotar atos delegados nos termos do artigo 57.º-A a fim de completar o presente regulamento estabelecendo os critérios para a inclusão de institutos na lista de organismos competentes designados pelos Estados-Membros, as regras para a definição de requisitos de qualidade harmonizados e as regras financeiras aplicáveis a qualquer apoio financeiro.**◄**
 
 As normas de execução dos n.^os^ 1 e 2 serão estabelecidas pela Comissão, após consulta à Autoridade, pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 58.º.
 

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-03-25 | REGULAMENTO (CE) N. o 202/2008 |
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
 | 2014-06-30 | REGULAMENTO (UE) N. o 652/2014 |
+| 2019-07-26 | REGULAMENTO (UE) 2017/228 e mais 1 ato |

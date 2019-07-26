@@ -10,7 +10,7 @@ Caso seja necessário, nomeadamente para questões que não se insiram na esfera
 
 4. Os painéis científicos serão constituídos por cientistas independentes. Quando a Autoridade for instituída, serão criados os seguintes painéis científicos:
 
-a) o Painel dos aditivos alimentares e fontes de nutrientes adicionados a géneros alimentícios;
+a) Painel dos aditivos alimentares e dos aromatizantes;
 
 b) Painel dos aditivos e produtos ou substâncias utilizados nos alimentos para animais;
 
@@ -18,7 +18,7 @@ c) Painel dos produtos fitossanitários e respectivos resíduos;
 
 d) Painel dos organismos geneticamente modificados;
 
-e) Painel dos produtos dietéticos, nutrição e alergias;
+e) Painel da nutrição, dos novos alimentos e dos alergénios alimentares;
 
 f) Painel dos riscos biológicos;
 
@@ -28,9 +28,9 @@ h) Painel da saúde e bem-estar animal;
 
 i) Painel da fitossanidade;
 
-j) o Painel dos materiais em contacto com géneros alimentícios e das enzimas, aromatizantes e auxiliares tecnológicos.
+j) Painel dos materiais em contacto com géneros alimentícios e das enzimas e dos auxiliares tecnológicos.
 
-O número e as designações dos painéis científicos poderão ser adaptados pela Comissão em função da evolução científica e técnica, a pedido da Autoridade. As medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 58.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 57.º-A no que diz respeito a alterar o disposto no primeiro parágrafo no que respeita ao número e as designações dos painéis científicos, em função da evolução científica e técnica, a pedido da Autoridade.
 
 5. Os membros do Comité Científico que não pertençam a painéis científicos e os membros dos painéis científicos serão designados pelo Conselho de Administração, sob proposta do Director Executivo, para um mandato de três anos, renovável, no seguimento da publicação de um convite a manifestações de interesse no *Jornal Oficial das Comunidades Europeias*, nas publicações científicas mais importantes e no sítio Internet da Autoridade.
 
