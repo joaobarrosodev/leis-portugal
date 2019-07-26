@@ -12,7 +12,7 @@ b) «Produto derivado de óleos e gorduras», qualquer produto derivado direta o
 
 — dos aditivos para a alimentação animal;
 
-c) «Mistura de gorduras», o fabrico de alimentos compostos para animais ou, caso todos os componentes se incluam na mesma entrada da PARTE C do anexo do Regulamento (UE) n.º 68/2013 da Comissão ([^11^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#E0011)) e sejam derivados das mesmas espécies vegetais ou animais, de matérias-primas para alimentação animal através da mistura de óleos brutos, óleos refinados, gorduras animais, óleos recuperados junto dos operadores de empresas do setor alimentar abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 852/2004 ou seus produtos derivados destinado a produzir um óleo ou gordura misturada, à exceção de
+c) «Mistura de gorduras», o fabrico de alimentos compostos para animais ou, caso todos os componentes se incluam na mesma entrada da PARTE C do anexo do Regulamento (UE) n.º 68/2013 da Comissão ([^4^](http://publications.europa.eu/resource/cellar/59db32db-e615-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#E0004)) e sejam derivados das mesmas espécies vegetais ou animais, de matérias-primas para alimentação animal através da mistura de óleos brutos, óleos refinados, gorduras animais, óleos recuperados junto dos operadores de empresas do setor alimentar abrangidos pelo âmbito de aplicação do Regulamento (CE) n.º 852/2004 ou seus produtos derivados destinado a produzir um óleo ou gordura misturada, à exceção de
 
 — apenas o armazenamento de lotes consecutivos, e
 

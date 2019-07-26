@@ -1,5 +1,3 @@
-###### Artigo 28.º
+###### Artigo 28.º — Derrogações ao disposto nos anexos I, II e III
 
-Derrogações aos anexos I, II e III
-
-Por razões específicas, a Comissão pode conceder derrogações ao disposto nos anexos I, II e III, desde que estas não afectem a concretização dos objectivos do presente regulamento. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 31.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 30.º-A a fim de completar o presente regulamento mediante a concessão de derrogações ao disposto nos anexos I, II e III, por razões específicas, desde que essas derrogações não afetem a concretização dos objetivos do presente regulamento.

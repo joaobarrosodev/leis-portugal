@@ -1,6 +1,6 @@
 ### VIGILÂNCIA DAS DIOXINAS DE ÓLEOS, GORDURAS E PRODUTOS DERIVADOS
 
-1. Os operadores de empresas do setor dos alimentos para animais que colocam no mercado gorduras, óleos ou produtos derivados destinados à utilização em alimentos para animais, incluindo alimentos compostos para animais, devem analisar aqueles produtos em laboratórios acreditados para deteção da soma das dioxinas e dos PCB sob a forma de dioxina, em conformidade com o Regulamento (CE) n.º 152/2009 ([^14^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#E0014)).
+1. Os operadores de empresas do setor dos alimentos para animais que colocam no mercado gorduras, óleos ou produtos derivados destinados à utilização em alimentos para animais, incluindo alimentos compostos para animais, devem analisar aqueles produtos em laboratórios acreditados para deteção da soma das dioxinas e dos PCB sob a forma de dioxina, em conformidade com o Regulamento (CE) n.º 152/2009 ([^7^](http://publications.europa.eu/resource/cellar/59db32db-e615-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#E0007)).
 
 2. Para complementar o sistema HACCP dos operadores de empresas do setor dos alimentos para animais, as análises referidas no ponto 1 devem ser efetuadas, pelo menos, com as seguintes frequências (caso não exista especificação em contrário, o lote de produtos a analisar não deve ultrapassar 1 000 toneladas):
 
@@ -20,7 +20,7 @@ ii) devem ser analisados e documentados como parte do sistema HACCP os óleos á
 
 b) Operadores de empresas do setor dos alimentos para animais que produzem gordura animal, incluindo transformadores de gordura animal:
 
-i) uma análise representativa por 5 000 toneladas, com um mínimo de uma análise representativa por ano de gordura animal e produtos derivados pertencentes a matérias de categoria 3, tal como se refere no artigo 10.º do Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#E0015)), ou provenientes de um estabelecimento aprovado em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^16^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#E0016)).
+i) uma análise representativa por 5 000 toneladas, com um mínimo de uma análise representativa por ano de gordura animal e produtos derivados pertencentes a matérias de categoria 3, tal como se refere no artigo 10.º do Regulamento (CE) n.º 1069/2009 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/59db32db-e615-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#E0008)), ou provenientes de um estabelecimento aprovado em conformidade com o artigo 4.º do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/59db32db-e615-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#E0009)).
 
 c) Operadores de empresas do setor dos alimentos para animais que produzem óleo de peixe:
 
@@ -38,7 +38,7 @@ ii) 100 % dos lotes de produtos derivados de óleo de peixe que saem do estabele
 
 iii) uma análise representativa por 2 000 toneladas, no que se refere ao óleo de peixe não referido na subalínea i),
 
-iv) deve ser analisado e documentado como parte do sistema HACCP o óleo de peixe descontaminado por um tratamento aprovado oficialmente, conforme referido no anexo VIII do Regulamento (CE) n.º 767/2009 e no Regulamento (UE) 2015/786 da Comissão ([^17^](http://publications.europa.eu/resource/cellar/1b85cf87-084a-4e8a-b0af-73e5a30ddcd6.0015.02/DOC_1#E0017)).
+iv) deve ser analisado e documentado como parte do sistema HACCP o óleo de peixe descontaminado por um tratamento aprovado oficialmente, conforme referido no anexo VIII do Regulamento (CE) n.º 767/2009 e no Regulamento (UE) 2015/786 da Comissão ([^10^](http://publications.europa.eu/resource/cellar/59db32db-e615-11e9-9c4e-01aa75ed71a1.0019.03/DOC_2#E0010)).
 
 d) Indústria oleoquímica que coloca alimentos para animais no mercado:
 
@@ -101,6 +101,20 @@ i) 100 % dos lotes que entram no estabelecimento de óleo de coco bruto, gordura
 ii) devem ser analisados e documentados como parte do sistema HACCP os óleos ácidos de refinação química, os ácidos gordos brutos do fracionamento, os ácidos gordos puros destilados do fracionamento; os adjuvantes de filtração, a terra descolorante e as pastas de neutralização;
 
 iii) 1 % dos lotes relativamente aos alimentos compostos para animais que contenham produtos referidos nas subalíneas i) e ii).
+
+h) Importadores que colocam os seguintes alimentos para animais no mercado:
+
+i) 100 % dos lotes importados de óleo de coco bruto, gorduras animais, óleos de peixe, óleos e gorduras recuperados junto de operadores de empresas do setor alimentar, misturas de gorduras e óleos, tocoferóis extraídos de óleo vegetal e acetato de tocoferilo feito a partir desses tocoferóis e produtos derivados de óleos e gorduras, à exceção de:
+
+— glicerina,
+
+— lecitina,
+
+— gomas,
+
+— produtos referidos na subalínea ii);
+
+ii) devem ser analisados e documentados como parte do sistema HACCP os óleos ácidos de refinação química, ácidos gordos brutos do fracionamento, ácidos gordos puros destilados do fracionamento e pastas de neutralização.
 
 3. Caso se possa demonstrar que uma remessa homogénea é maior do que o tamanho máximo do lote, em conformidade com o n.º 2 e que tenha sido amostrada de uma forma representativa, os resultados da análise da amostra adequadamente colhida e selada serão, então, considerados aceitáveis.
 

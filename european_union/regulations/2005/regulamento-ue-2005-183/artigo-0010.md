@@ -12,4 +12,4 @@ c) Fabrico para colocação no mercado, ou produção para as necessidades exclu
 
 2. For exigida aprovação ao abrigo da legislação nacional do Estado-Membro em que o estabelecimento está situado;
 
-3. For exigida aprovação por regulamento aprovado pela Comissão. Essa medida, que tem por objecto alterar elementos não essenciais do presente regulamento, completando-o, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 31.º.
+3. A aprovação é exigida por um regulamento delegado, que a Comissão está habilitada a adotar nos termos do artigo 30.º-A a fim de completar o presente regulamento.

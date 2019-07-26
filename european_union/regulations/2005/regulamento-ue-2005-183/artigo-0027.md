@@ -16,4 +16,4 @@ e) A definição de objectivos para a segurança dos alimentos para animais;
 
 f) O desenvolvimento de requisitos relativos a operações específicas.
 
-Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 31.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 30.º-A no que diz respeito a alterar os anexos I, II e III.

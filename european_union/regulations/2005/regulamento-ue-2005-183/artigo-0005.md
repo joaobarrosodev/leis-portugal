@@ -18,7 +18,7 @@ a) Cumprir critérios microbiológicos específicos;
 
 b) Tomar as medidas ou adoptar os procedimentos necessários para alcançar objectivos específicos.
 
-A Comissão aprova os critérios e os objectivos referidos nas alíneas a) e b). Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 31.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 30.º-A a fim de completar o presente regulamento mediante a definição dos critérios e objetivos referidos no primeiro parágrafo, alíneas a) e b).
 
 4. Os operadores das empresas do sector dos alimentos para animais podem utilizar os guias previstos no capítulo III para os auxiliar no cumprimento das obrigações decorrentes do presente regulamento.
 
