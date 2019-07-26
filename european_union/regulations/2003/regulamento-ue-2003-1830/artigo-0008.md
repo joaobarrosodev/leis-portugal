@@ -1,9 +1,3 @@
-###### Artigo 8.º
+###### Artigo 8.º — Identificadores únicos
 
-Identificadores únicos
-
-A Comissão deve:
-
-a) Antes da aplicação dos artigos 1.º a 7.º, criar um sistema de desenvolvimento e atribuição de identificadores únicos aos OGM;
-
-b) Adaptar o sistema a que se refere a alínea a), se necessário.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 9.º-A a fim de completar o presente regulamento estabelecendo e adaptando um sistema de desenvolvimento e atribuição de identificadores únicos aos OGM, tendo em conta a evolução da situação nas instâncias internacionais.

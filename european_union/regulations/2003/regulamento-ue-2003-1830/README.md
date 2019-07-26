@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-10-18 | Regulamento (CE) n.° 1830/2003 do Parlamento Europeu e do Conselho, de 22 de Setembro de 2003 |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |

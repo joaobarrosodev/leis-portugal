@@ -14,9 +14,9 @@ Para efeitos do presente regulamento, entende-se por:
 
 6. «Consumidor final», o último consumidor que não utilize o produto como parte de qualquer operação ou actividade comercial.
 
-7. «Género alimentício», o género alimentício tal como definido no artigo 2.º do Regulamento (CE) n.º 178/2002 ([^9^](http://publications.europa.eu/resource/cellar/4f8a9d52-78bd-406e-bcaa-4a62d9803850.0018.03/DOC_1#E0009)).
+7. «Género alimentício», o género alimentício tal como definido no artigo 2.º do Regulamento (CE) n.º 178/2002 ([^2^](http://publications.europa.eu/resource/cellar/ac37d1d8-e440-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002)).
 
-8. «Ingrediente», um ingrediente na acepção do n.º 4 do artigo 6.º da Directiva 2000/13/CE ([^10^](http://publications.europa.eu/resource/cellar/4f8a9d52-78bd-406e-bcaa-4a62d9803850.0018.03/DOC_1#E0010)).
+8. «Ingrediente», um ingrediente na acepção do n.º 4 do artigo 6.º da Directiva 2000/13/CE ([^3^](http://publications.europa.eu/resource/cellar/ac37d1d8-e440-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003)).
 
 9. «Alimento para animais», o alimento para animais tal como definido no n.º 4 do artigo 3.º do Regulamento (CE) n.º 178/2002.
 
