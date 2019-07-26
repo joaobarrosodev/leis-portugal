@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-02-15 | Directiva 2003/10/CE do Parlamento Europeu e do Conselho, de 6 de Fevereiro de 2003 |
 | 2007-06-27 | DIRECTIVA 2007/30/CE |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
