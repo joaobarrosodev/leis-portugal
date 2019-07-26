@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1990-06-21 | Directiva 90/269/CEE do Conselho, de 29 de Maio de 1990 |
 | 2007-06-27 | leis-portugal (ato por identificar) |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |

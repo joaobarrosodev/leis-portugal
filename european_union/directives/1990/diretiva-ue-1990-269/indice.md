@@ -28,48 +28,40 @@
 
 ### DISPOSIÇÕES VÁRIAS
 
-[Artigo 8.º — Adaptação dos anexos](artigo-0008.md)
+[Artigo 8.º — Alteração dos anexos](artigo-0008.md)
+
+[Artigo 8.º-A — Exercício da delegação](artigo-0008-a.md)
+
+[Artigo 8.º-B — Procedimento de urgência](artigo-0008-b.md)
 
 [Artigo 9.º — Disposições finais](artigo-0009.md)
 
 [Artigo 10.º](artigo-0010.md)
 
-## ANEXO I ([^8^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#E0008))
+## ANEXO I ([^1^](http://publications.europa.eu/resource/cellar/6e1b33c5-e425-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002))
 
 ### ELEMENTOS DE REFERÊNCIA
 
 ### (N.º 2 do artigo 3.º, alíneas a) e b) do artigo 4.º e n.º 2 do artigo 6.º )
 
-[1. Características da carga](anexo-i-8/1-caracteristicas-da-carga.md)
+[1. Características da carga](anexo-i-1/1-caracteristicas-da-carga.md)
 
-[2. Esforço físico exigido](anexo-i-8/2-esforco-fisico-exigido.md)
+[2. Esforço físico exigido](anexo-i-1/2-esforco-fisico-exigido.md)
 
-[3. Condições de trabalho](anexo-i-8/3-condicoes-de-trabalho.md)
+[3. Condições de trabalho](anexo-i-1/3-condicoes-de-trabalho.md)
 
-[4. Exigências da actividade](anexo-i-8/4-exigencias-da-actividade.md)
+[4. Exigências da actividade](anexo-i-1/4-exigencias-da-actividade.md)
 
-## ANEXO II ([^9^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#E0009))
+## ANEXO II ([^2^](http://publications.europa.eu/resource/cellar/6e1b33c5-e425-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003))
 
 ### FACTORES INDIVIDUAIS DE RISCO
 
-[(Artigo 5.º e n.º 2 do artigo 6.º)](anexo-ii-9/artigo-5-o-e-n-o-2-do-artigo-6-o.md)
+[(Artigo 5.º e n.º 2 do artigo 6.º)](anexo-ii-2/artigo-5-o-e-n-o-2-do-artigo-6-o.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0001)) JO n.º C 117 de 4.5.1988, p. 8.
+> ([^1^](http://publications.europa.eu/resource/cellar/6e1b33c5-e425-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0002)) JO n.º C 326 de 19.12.1988 p. 137, e JO n.º C 96 de 17.4.1990, p. 82.
+> ([^*1^](http://publications.europa.eu/resource/cellar/6e1b33c5-e425-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Para uma análise multifactorial, podem ter-se simultaneamente em consideração os diversos elementos constantes dos anexos I e II.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0003)) JO n.º C 318 de 12.12.1988, p. 37.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0004)) JO n.º C 28 de 3.2.1988, p. 3.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0005)) JO n.º C 28 de 3.2.1988, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0006)) JO n.º L 183 de 29.6.1989, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0007)) JO n.º L 185 de 9.7.1974, p. 15.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0008)) Para uma análise multifactorial, podem ter-se simultaneamente em consideração os diversos elementos constantes dos anexos I e II.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/88b39521-aa37-4de3-83a5-08455daca624.0019.03/DOC_1#src.E0009)) Para uma análise multifactorial, podem ter-se simultaneamente em consideração os diversos elementos constantes dos anexos I e II.
+> ([^*2^](http://publications.europa.eu/resource/cellar/6e1b33c5-e425-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Para uma análise multifactorial, podem ter-se simultaneamente em consideração os diversos elementos constantes dos anexos I e II.
