@@ -1,5 +1,5 @@
-###### Artigo 8.º — Medidas de execução
+###### Artigo 8.º — Regras pormenorizadas
 
-1. Se necessário, a Comissão adopta medidas de execução a fim de estabelecer regras detalhadas relativas aos procedimentos referidos no presente artigo. Estas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 4 do artigo 15.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 14.º-A a fim de completar o presente regulamento mediante o estabelecimento de regras pormenorizadas no respeitante aos procedimentos referidos no presente capítulo, tendo na devida conta a necessidade de as decisões sobre a atualização da lista comunitária serem tomadas com celeridade.
 
-2. Ao decidir estas medidas, a Comissão deve ter na devida conta a necessidade de as decisões de actualização da lista comunitária serem tomadas com rapidez e, sempre que for apropriado, deve prever a possibilidade de aplicação de um procedimento de emergência.
+Se, em caso das medidas referidas no n.º 1, imperativos de urgência assim o exigirem, aplica-se aos atos delegados adotados nos termos do presente artigo o procedimento previsto no artigo 14.º-B.

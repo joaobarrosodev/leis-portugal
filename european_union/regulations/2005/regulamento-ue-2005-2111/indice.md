@@ -24,7 +24,7 @@
 
 [Artigo 7.º — Direito de defesa](artigo-0007.md)
 
-[Artigo 8.º — Medidas de execução](artigo-0008.md)
+[Artigo 8.º — Regras pormenorizadas](artigo-0008.md)
 
 [Artigo 9.º — Publicação](artigo-0009.md)
 
@@ -46,6 +46,10 @@
 
 [Artigo 14.º — Informação e alteração](artigo-0014.md)
 
+[Artigo 14.º-A — Exercício da delegação](artigo-0014-a.md)
+
+[Artigo 14.º-B — Procedimento de urgência](artigo-0014-b.md)
+
 [Artigo 15.º](artigo-0015.md)
 
 [Artigo 16.º — Revogação](artigo-0016.md)
@@ -55,3 +59,7 @@
 ## ANEXO
 
 [Critérios comuns para apreciação de uma proibição de operação por motivos de segurança ao nível comunitário](anexo/criterios-comuns-para-apreciacao-de-uma-proibicao-de-operaca.md)
+
+## Notas
+
+> ([^1^](http://publications.europa.eu/resource/cellar/fc673b43-eb77-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
