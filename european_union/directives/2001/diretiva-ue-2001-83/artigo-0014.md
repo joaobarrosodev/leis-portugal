@@ -8,7 +8,7 @@
 
 — grau de diluição que garanta a inocuidade do medicamento; em especial, o medicamento não pode conter nem mais de uma parte por 10 000 da tintura-mãe nem mais de 1/100 da mais pequena dose eventualmente utilizada em alopatia para as substâncias activas cuja presença num medicamento alopático acarrete a obrigação de apresentar uma receita médica.
 
-Se novos conhecimentos científicos o justificarem, a Comissão pode alterar o disposto no terceiro travessão do primeiro parágrafo. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 121.º
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 121.º-A no que diz respeito a alterar o disposto no terceiro travessão do primeiro parágrafo se novos conhecimentos científicos o justificarem.
 
 Os Estados-Membros estabelecerão a classificação em matéria de distribuição do medicamento, aquando do seu registo.
 

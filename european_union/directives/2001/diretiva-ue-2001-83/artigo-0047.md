@@ -1,6 +1,6 @@
 ###### Artigo 47.º
 
-Os princípios e directrizes de boas práticas de fabrico dos medicamentos referidos na alínea f) do artigo 46.º são aprovados através de uma directiva. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 2-A do artigo 121.º
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 121.º-A a fim de completar a presente diretiva, especificando os princípios e diretrizes de boas práticas de fabrico dos medicamentos referidos no artigo 46.º, alínea f).
 
 A Comissão publicará directrizes circunstanciadas conformes a esses princípios, que serão, se necessário, revistas para tomar em conta o progresso científico e técnico.
 

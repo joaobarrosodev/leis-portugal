@@ -6,7 +6,7 @@ A presente directiva não se aplica:
 
 2) Aos medicamentos preparados numa farmácia segundo as indicações de uma farmacopeia e destinados a serem directamente entregues aos pacientes abastecidos por essa farmácia (denominados em geral «fórmula oficinal»).
 
-3) Aos medicamentos destinados a ensaios de investigação e de desenvolvimento, sem prejuízo do disposto na Directiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano ([^3^](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0003)).
+3) Aos medicamentos destinados a ensaios de investigação e de desenvolvimento, sem prejuízo do disposto na Directiva 2001/20/CE do Parlamento Europeu e do Conselho, de 4 de Abril de 2001, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à aplicação de boas práticas clínicas na condução dos ensaios clínicos de medicamentos para uso humano ([^3^](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0003)).
 
 4) Aos produtos intermédios destinados a uma transformação posterior por um fabricante autorizado.
 

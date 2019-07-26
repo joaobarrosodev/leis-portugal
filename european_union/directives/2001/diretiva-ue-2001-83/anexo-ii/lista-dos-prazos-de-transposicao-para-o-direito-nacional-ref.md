@@ -9,18 +9,18 @@
 | Directiva 78/420/CEE | — |
 | Directiva 83/570/CEE | 31 de Outubro de 1985 |
 | Directiva 87/19/CEE | 1 de Julho de 1987 |
-| Directiva 87/21/CEE | 1 de Julho de 1987 1 de Janeiro de 1992 [(^1^)](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0033) |
+| Directiva 87/21/CEE | 1 de Julho de 1987 1 de Janeiro de 1992 [(^1^)](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0033) |
 | Directiva 89/341/CEE | 1 de Janeiro de 1992 |
 | Directiva 89/342/CEE | 1 de Janeiro de 1992 |
 | Directiva 89/343/CEE | 1 de Janeiro de 1992 |
 | Directiva 89/381/CEE | 1 de Janeiro de 1992 |
-| Directiva 91/507/CEE | 1 de Janeiro de 1992 [(^2^)](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0034) 1 de Janeiro de 1995 [(^3^)](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0035) |
+| Directiva 91/507/CEE | 1 de Janeiro de 1992 [(^2^)](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0034) 1 de Janeiro de 1995 [(^3^)](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0035) |
 | Directiva 92/25/CEE | 1 de Janeiro de 1993 |
 | Directiva 92/26/CEE | 1 de Janeiro de 1993 |
 | Directiva 92/27/CEE | 1 de Janeiro de 1993 |
 | Directiva 92/28/CEE | 1 de Janeiro de 1993 |
 | Directiva 92/73/CEE | 31 de Dezembro de 1993 |
-| Directiva 93/39/CEE | 1 de Janeiro de 1995 [(^4^)](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0036) 1 de Janeiro de 1998 [(^5^)](http://publications.europa.eu/resource/cellar/a5284d46-56d7-11e9-a8ed-01aa75ed71a1.0019.03/DOC_1#E0037) |
+| Directiva 93/39/CEE | 1 de Janeiro de 1995 [(^4^)](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0036) 1 de Janeiro de 1998 [(^5^)](http://publications.europa.eu/resource/cellar/3e960748-f12e-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0037) |
 | Directiva 1999/82/CE | 1 de Janeiro de 2000 |
 | Directiva 1999/83/CE | 1 de Março de 2000 |
 | Directiva 2000/38/CE | 5 de Dezembro de 2001 |
