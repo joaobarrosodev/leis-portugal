@@ -15,4 +15,4 @@
 
 Se, em qualquer momento, um seguro para cobertura de danos a terceiros devido a risco de actos de guerra ou terrorismo não estiver disponível para que a transportadora aérea ou operador de aeronave, numa base por acidente, a referida transportadora aérea ou operador de aeronave pode cumprir a sua obrigação subscrevendo um seguro numa base global. A Comissão acompanhará de perto a aplicação desta disposição a fim de garantir que esse montante global seja pelo menos equivalente ao montante correspondente fixado na tabela.
 
-2. Os valores referidos no presente artigo podem ser modificados, sempre que necessário, quando alterações dos acordos internacionais relevantes justificarem a necessidade de tal modificação. Essas medidas, que têm por objecto alterar elementos não essenciais do presente regulamento, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 9.º.
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 8.º-A no que diz respeito a alterar os valores referidos no n.º 1 do presente artigo nos casos em que as alterações dos acordos internacionais o justificam.

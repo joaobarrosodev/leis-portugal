@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2004-04-30 | Regulamento (CE) n.° 785/2004 do Parlamento Europeu e do Conselho, de 21 de Abril de 2004 |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2010-04-08 | REGULAMENTO (UE) N. o 285/2010 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |

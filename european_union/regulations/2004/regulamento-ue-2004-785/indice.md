@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Execução e sanções](artigo-0008.md)
 
+[Artigo 8.º-A — Exercício da delegação](artigo-0008-a.md)
+
 [Artigo 9.º — Procedimento de comité](artigo-0009.md)
 
 [Artigo 10.º — Relatório e cooperação](artigo-0010.md)
@@ -26,16 +28,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#src.E0001)) JO C 20 E de 28.1.2003, p. 193.
+> ([^1^](http://publications.europa.eu/resource/cellar/9a41b36d-e606-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#src.E0002)) JO C 95 de 23.4.2003, p. 16.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 13 de Maio de 2003 (ainda não publicado no Jornal Oficial), posição comum do Conselho de 5 de Dezembro de 2003 (JO C 54 E de 2.3.2004, p. 40), posição do Parlamento Europeu de 11 de Março de 2004 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 30 de Março de 2004.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#src.E0004)) JO L 194 de 18.7.2001, p. 38.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#src.E0005)) JO L 240 de 24.8.1992, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23 (rectificação na JO L 269 de 19.10.1999, p. 45).
-
-> ([^7^](http://publications.europa.eu/resource/cellar/68ebf20b-4878-4452-8052-ab817104147c.0018.03/DOC_1#src.E0007)) JO L 240 de 24.8.1992, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/9a41b36d-e606-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 240 de 24.8.1992, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
