@@ -1,18 +1,8 @@
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/23c6b700-1513-4560-9f02-788b362c2f75.0018.03/DOC_1#src.E0001)) JO n.º C 183 de 24. 7. 1990, p. 6; e
+> ([^1^](http://publications.europa.eu/resource/cellar/34825ec1-e077-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> JO n.º C 74 de 20. 3. 1991, p. 11.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/23c6b700-1513-4560-9f02-788b362c2f75.0018.03/DOC_1#src.E0002)) JO n.º C 48 de 25. 2. 1991, p. 154; e
-
-> JO n.º C 326 de 16. 12. 1991, p. 72.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/23c6b700-1513-4560-9f02-788b362c2f75.0018.03/DOC_1#src.E0003)) JO n.º C 332 de 31. 12. 1990, p. 165.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/23c6b700-1513-4560-9f02-788b362c2f75.0018.03/DOC_1#src.E0004)) JO n.º C 28 de 3. 2. 1988, p. 3.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/23c6b700-1513-4560-9f02-788b362c2f75.0018.03/DOC_1#src.E0005)) A categoria B é alargada aos navios que pratiquem a navegação ou a pesca marítimas em zonas limitadas a menos de 175 milhas marítimas do porto mais próximo com equipamento médico adequado e que se mantenham no raio de acção de uma evacuação sanitária por helicóptero.
+> ([^2^](http://publications.europa.eu/resource/cellar/34825ec1-e077-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) A categoria B é alargada aos navios que pratiquem a navegação ou a pesca marítimas em zonas limitadas a menos de 175 milhas marítimas do porto mais próximo com equipamento médico adequado e que se mantenham no raio de acção de uma evacuação sanitária por helicóptero.
 
 > Para tanto, cada Estado-membro comunicará informações actualizadas sobre as zonas e as condições em que os serviços de evacuação sanitária por helicóptero estejam sistematicamente assegurados:
 

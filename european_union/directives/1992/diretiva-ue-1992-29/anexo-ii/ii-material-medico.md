@@ -5,7 +5,7 @@
 |  | A | B | C |
 | 1. Material de reanimação |  |  |  |
 | — Aparelho de reanimação manual | × | × |  |
-| — Aparelho de oxigenoterapia com descompressor que permite utilizar o oxigénio industrial de bordo, ou reservatório de oxigénio | × | × [(^1^)](http://publications.europa.eu/resource/cellar/23c6b700-1513-4560-9f02-788b362c2f75.0018.03/DOC_1#E0006) |  |
+| — Aparelho de oxigenoterapia com descompressor que permite utilizar o oxigénio industrial de bordo, ou reservatório de oxigénio | × | × [(^1^)](http://publications.europa.eu/resource/cellar/34825ec1-e077-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003) |  |
 | — Aspirador mecânico para desobstrução das vias aéreas superiores | × | × |  |
 | — Cânula para reanimação boca-a-boca | × | × | × |
 | 2. Pensos e material de sutura |  |  |  |

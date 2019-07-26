@@ -16,7 +16,11 @@
 
 [Artigo 7.º — Controlo](artigo-0007.md)
 
-[Artigo 8.º](artigo-0008.md)
+[Artigo 8.º — Alteração dos anexos](artigo-0008.md)
+
+[Artigo 8.º-A — Exercício da delegação](artigo-0008-a.md)
+
+[Artigo 8.º-B — Procedimento de urgência](artigo-0008-b.md)
 
 [Artigo 9.º — Disposições finais](artigo-0009.md)
 

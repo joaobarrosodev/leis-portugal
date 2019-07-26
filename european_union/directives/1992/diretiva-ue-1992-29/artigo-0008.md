@@ -1,11 +1,5 @@
-###### Artigo 8.º
+###### Artigo 8.º — Alteração dos anexos
 
-Procedimento de comité
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 8.º-A no que diz respeito a introduzir alterações estritamente técnicas nos anexos, a fim de ter em conta o progresso técnico, a evolução das regulamentações e especificações internacionais e os novos conhecimentos no domínio da assistência médica a bordo dos navios.
 
-1. Para fazer adaptações estritamente técnicas dos anexos da presente directiva, em função do progresso técnico ou da evolução das regulamentações ou especificações internacionais e dos conhecimentos, a Comissão é assistida por um comité.
-
-Essas medidas que têm por objecto alterar elementos não essenciais da presente directiva são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2. Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 3.
-
-2. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1 a 4 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
-
-3. Sempre que se faça referência ao presente número, são aplicáveis os n.^os^ 1, 2, 4 e 6 do artigo 5.º-A e o artigo 7.º da Decisão 1999/468/CE, tendo-se em conta o disposto no seu artigo 8.º.
+Sempre que, em casos excecionais e devidamente justificados que comportam riscos iminentes, diretos e graves para a saúde e a segurança físicas dos trabalhadores e de outras pessoas, existam imperativos de urgência que exijam uma ação num prazo muito curto, aplica-se o procedimento previsto no artigo 8.º-B os atos delegados adotados nos termos do presente artigo.

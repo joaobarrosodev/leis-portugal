@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1992-04-30 | Directiva 92/29/CEE do Conselho, de 31 de Março de 1992 |
 | 2007-06-28 | leis-portugal (ato por identificar) |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
