@@ -1,0 +1,3 @@
+###### Artigo 5.º
+
+Sem prejuízo de outras sanções que possam ser aplicadas, quando tenham sido detectadas uma ou mais das infracções enumeradas nomeadamente no anexo II durante o transporte rodoviário de mercadorias perigosas, os veículos envolvidos podem ser imobilizados — no próprio local ou num local designado para esse fim pelas autoridades de controlo — e obrigados a tornar-se conformes antes de prosseguirem viagem, ou podem ser objecto de outras medidas apropriadas em função de ciurcunstâncias ou dos imperativos de segurança, incluido, se necessário, a recusa de entrada desses veículos na Comunidade.
