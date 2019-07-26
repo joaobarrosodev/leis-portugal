@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-06-21 | Directiva 90/270/CEE do Conselho, de 29 de Maio de 1990 |
+| 2019-07-26 | leis-portugal (ato por identificar) |
