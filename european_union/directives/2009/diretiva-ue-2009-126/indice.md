@@ -18,7 +18,7 @@
 
 [Artigo 8.º — Adaptações técnicas](artigo-0008.md)
 
-[Artigo 9.º — Procedimento de comité](artigo-0009.md)
+[Artigo 8.º-A — Exercício da delegação](artigo-0008-a.md)
 
 [Artigo 10.º — Transposição](artigo-0010.md)
 
@@ -28,24 +28,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0001)) Parecer de 13 de Maio de 2009 (ainda não publicado no Jornal Oficial).
-
-> ([^2^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 5 de Maio de 2009 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 24 de Setembro de 2009.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0003)) JO L 242 de 10.9.2002, p. 1.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0004)) JO L 179 de 17.7.2003, p. 3.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0005)) JO L 152 de 11.6.2008, p. 1.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0006)) JO L 309 de 27.11.2001, p. 22.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0007)) JO L 365 de 31.12.1994, p. 24.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0008)) JO L 350 de 28.12.1998, p. 58.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0009)) JO L 118 de 27.4.2001, p. 41.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0010)) JO C 321 de 31.12.2003, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/d5728aa7-e85d-4c6a-b601-14d32d94b40d.0015.02/DOC_1#src.E0011)) JO L 184 de 17.7.1999, p. 23.
+> ([^1^](http://publications.europa.eu/resource/cellar/2a936b3e-e605-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
