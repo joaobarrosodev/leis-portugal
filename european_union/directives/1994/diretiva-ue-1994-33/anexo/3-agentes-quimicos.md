@@ -1,6 +1,6 @@
 ### 3. Agentes químicos:
 
-a) Substâncias e misturas que preencham os critérios de classificação ao abrigo do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0007)) numa ou em várias das seguintes classes e categorias de perigo com uma ou várias das seguintes frases de perigo:
+a) Substâncias e misturas que preencham os critérios de classificação ao abrigo do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/da4b042e-e440-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0003)) numa ou em várias das seguintes classes e categorias de perigo com uma ou várias das seguintes frases de perigo:
 
 — toxicidade aguda, categoria 1, 2 ou 3 (H300, H310, H330, H301, H311, H331),
 
@@ -32,7 +32,7 @@ a) Substâncias e misturas que preencham os critérios de classificação ao abr
 
 — toxicidade reprodutiva, categoria 1A ou 1B (H360, H360F, H360FD, H360Fd, H360D, H360Df).
 
-d) As substâncias e misturas referidas no artigo 2.º, alínea a), subalínea ii) da Diretiva 2004/37/CE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/7fb9ddc2-05c9-11e4-831f-01aa75ed71a1.0017.03/DOC_1#E0008)).
+d) As substâncias e misturas referidas no artigo 2.º, alínea a), subalínea ii) da Diretiva 2004/37/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/da4b042e-e440-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0004)).
 
 e) Chumbo e seus compostos, na medida em que esses agentes sejam susceptíveis de ser absorvidos pelo organismo humano;
 

@@ -1,3 +1,3 @@
-###### Artigo 15º — Adaptação do anexo
+###### Artigo 15.º — Alteração do anexo
 
-As adaptações de natureza estritamente técnica do anexo em função do progresso técnico, da evolução das regulamentações ou especificações internacionais ou dos conhecimentos no domínio abrangido pela presente directiva serão adoptadas segundo o procedimento previsto no artigo 17º da Directiva 89/391/CEE.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 15.º-A no que diz respeito a introduzir alterações estritamente técnicas no anexo, a fim de ter em conta o progresso técnico, a evolução das regulamentações e especificações internacionais e os novos conhecimentos no domínio da proteção adequada dos jovens no trabalho.
