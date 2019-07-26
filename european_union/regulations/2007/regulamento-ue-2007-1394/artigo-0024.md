@@ -1,3 +1,3 @@
-###### Artigo 24.º — Adaptação dos anexos
+###### Artigo 24.º — Alteração dos anexos
 
-Após consulta da Agência e pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 26.º, a Comissão deve alterar os anexos I a IV, a fim de os adaptar à evolução científica e técnica.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 25.º-A no que diz respeito a alterar os anexos a fim de adaptá-los ao progresso técnico e científico, após consulta da Agência.

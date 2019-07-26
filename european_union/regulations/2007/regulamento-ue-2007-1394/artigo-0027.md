@@ -18,7 +18,7 @@ b) Na primeira frase do primeiro parágrafo do n.º 2, os termos «nas alíneas 
 
 a) É aditado o seguinte ponto:
 
-«1-A. Medicamentos de terapia avançada, tal como definidos no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^15^](http://publications.europa.eu/resource/cellar/a4d49a6a-fc37-4c04-9c9c-1ed7ac0ba1d0.0019.03/DOC_1#E0015)).
+«1-A. Medicamentos de terapia avançada, tal como definidos no artigo 2.º do Regulamento (CE) n.º 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007, relativo a medicamentos de terapia avançada ([^*1^](http://publications.europa.eu/resource/cellar/358c73fc-ebac-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0003)).
 
 b) O segundo parágrafo do ponto 3 do anexo passa ter a seguinte redacção:
 

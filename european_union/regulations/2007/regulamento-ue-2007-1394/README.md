@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-12-10 | Regulamento (CE) n.° 1394/2007 do Parlamento Europeu e do Conselho, de 13 de Novembro de 2007 |
 | 2007-12-30 | leis-portugal (ato por identificar) |
 | 2012-07-02 | REGULAMENTO (UE) N. o 1235/2010 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
