@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-11-25 | Directiva 2005/65/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005 |
 | 2009-04-20 | REGULAMENTO (CE) N. o 219/2009 |
+| 2019-07-26 | REGULAMENTO (UE) 2019/1243 |

@@ -28,9 +28,11 @@
 
 [Artigo 13.º — Aplicação e controlo da conformidade](artigo-0013.md)
 
-[Artigo 14.º — Adaptações](artigo-0014.md)
+[Artigo 14.º — Alteração dos anexos I a IV](artigo-0014.md)
 
-[Artigo 15.º — Procedimento de comité](artigo-0015.md)
+[Artigo 14.º-A — Exercício da delegação](artigo-0014-a.md)
+
+[Artigo 14.º-B — Procedimento de urgência](artigo-0014-b.md)
 
 [Artigo 16.º — Confidencialidade e divulgação de informações](artigo-0016.md)
 
@@ -62,14 +64,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0001)) JO C 120 de 20.5.2005, p. 8.
+> ([^1^](http://publications.europa.eu/resource/cellar/84556fb2-e432-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0002)) JO C 43 de 18.2.2005, p. 26.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0003)) Parecer do Parlamento Europeu de 10 de Maio de 2005 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 6 de Outubro de 2005.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0004)) JO L 129 de 29.4.2004, p. 6.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0005)) JO L 184 de 17.7.1999, p. 23 (rectificação no JO L 269 de 19.10.1999, p. 45).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/009045f0-043a-490d-9fcd-ce364cde2d49.0018.03/DOC_1#src.E0006)) JO L 317 de 3.12.2001, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão 2005/94/CE, Euratom (JO L 31 de 4.2.2005, p. 66).
+> ([^2^](http://publications.europa.eu/resource/cellar/84556fb2-e432-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 317 de 3.12.2001, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão 2005/94/CE, Euratom (JO L 31 de 4.2.2005, p. 66).

@@ -1,5 +1,5 @@
-###### Artigo 14.º — Adaptações
+###### Artigo 14.º — Alteração dos anexos I a IV
 
-A Comissão pode adaptar os anexos I a IV sem alargamento do âmbito de aplicação da directiva. Essas medidas, que têm por objecto alterar elementos não essenciais da presente directiva, são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 2 do artigo 15.º.
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 14.º-A no que diz respeito a alterar os anexos I a IV a fim de os adaptar à luz da experiência adquirida com a sua aplicação, sem alargar o âmbito de aplicação da presente diretiva.
 
-Por imperativos de urgência, a Comissão pode recorrer ao procedimento de urgência a que se refere o n.º 3 do artigo 15.º.
+Se, em caso de alterações necessárias para adaptar os anexos I a IV, imperativos de urgência assim o exigirem, aplica-se aos atos delegados adotados nos termos do presente artigo o procedimento previsto no artigo 14.º-B.
