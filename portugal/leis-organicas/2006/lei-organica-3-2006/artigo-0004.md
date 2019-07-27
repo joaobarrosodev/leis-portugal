@@ -1,9 +1,7 @@
-###### Artigo 4.º — Efeitos da não correcção das listas
+###### Artigo 4.º — Efeitos do incumprimento
 
-A não correcção das listas de candidatura nos prazos previstos na respectiva lei eleitoral determina:
+1 - A não correção da lista de candidatura no prazo previsto na respetiva lei eleitoral determina a rejeição de toda a lista.
 
-a) A afixação pública das listas com a indicação da sua desconformidade à presente lei;
+2 - No caso da eleição dos vogais das juntas de freguesia, é nula a deliberação da eleição de listas de candidatos que não cumpram os requisitos do artigo 2.º
 
-b) A sua divulgação através do sítio na Internet da Comissão Nacional de Eleições com a indicação referida na alínea anterior;
-
-c) A redução do montante de subvenções públicas para as campanhas eleitorais nos termos da presente lei.
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2019-121712770), em vigor a partir de 2019-07-27
