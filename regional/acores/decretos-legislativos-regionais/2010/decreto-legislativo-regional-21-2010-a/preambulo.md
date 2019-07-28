@@ -11,3 +11,5 @@ A necessidade de equilíbrio entre a fidelidade ao currículo nacional, a valori
 Foram ouvidas as associações sindicais do sector da educação.
 
 Assim, a Assembleia Legislativa da Região Autónoma dos Açores, no desenvolvimento da Lei de Bases do Sistema Educativo, aprovada pela Lei n.º 46/86, de 14 de Outubro, e nos termos das alíneas a) e c) do n.º 1 do artigo 227.º da Constituição da República Portuguesa e do n.º 1 do artigo 37.º do Estatuto Político-Administrativo da Região Autónoma dos Açores, decreta o seguinte:
+
+> Nota: [Artigo 22.º, Decreto Legislativo Regional n.º 16/2019/A - Diário da República n.º 139/2019, Série I de 2019-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2019-123407858) A revogação operada pelo decreto legislativo regional n.º 16/2019/A, de 23 de julho, produz efeitos a partir do ano letivo de: a) 2019/2020, no que respeita ao pré-escolar e aos 1.º, 5.º e 7.º anos de escolaridade; b) 2020/2021, no que respeita aos 2.º, 6.º e 8.º anos de escolaridade; c) 2021/2022, no que respeita aos 3.º e 9.º anos de escolaridade; d) 2022/2023, no que respeita ao 4.º ano de escolaridade.

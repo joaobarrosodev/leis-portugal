@@ -43,3 +43,5 @@ c) No 3.º ciclo a «Cidadania» corresponde a um espaço curricular privilegiad
 18 - Em todos os ciclos do ensino básico é obrigatória a oferta da disciplina de Educação Moral e Religiosa, sendo a sua frequência facultativa.
 
 19 - Nos 2.º e 3.º ciclos a Educação Moral e Religiosa é leccionada em regime opcional a outra disciplina ou área curricular não disciplinar a definir pela unidade orgânica.
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Legislativo Regional n.º 16/2019/A - Diário da República n.º 139/2019, Série I de 2019-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2019-123407858), em vigor a partir de 2019-07-28

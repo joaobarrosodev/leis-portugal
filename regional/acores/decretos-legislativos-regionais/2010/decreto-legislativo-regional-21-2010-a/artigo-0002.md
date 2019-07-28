@@ -34,4 +34,6 @@ h) As modalidades e os critérios de avaliação das aprendizagens.
 
 9 - A elaboração e actualização do processo educativo do aluno é da responsabilidade do educador/professor titular de turma ou do director de turma, nos 2.º e 3.º ciclos, e contém toda a informação sobre o aluno que possa contribuir para a construção de respostas educativas adequadas às suas características.
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto Legislativo Regional n.º 16/2019/A - Diário da República n.º 139/2019, Série I de 2019-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2019-123407858), em vigor a partir de 2019-07-28
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 25/2015/A - Diário da República n.º 246/2015, Série I de 2015-12-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/25-2015-72909748), em vigor a partir de 2015-12-18

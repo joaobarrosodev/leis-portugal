@@ -4,11 +4,15 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 23.º do/a [Decreto Legislativo Regional n.º 16/2019/A - Diário da República n.º 139/2019, Série I de 2019-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2019-123407858), em vigor a partir de 2019-07-28
+
 [Artigo 1.º — Objecto e âmbito](artigo-0001.md)
 
 [Artigo 2.º — Currículo regional da educação básica](artigo-0002.md)
 
 ### Capítulo II — Organização e gestão do currículo regional
+
+> Revogado pelo/a Artigo 23.º do/a [Decreto Legislativo Regional n.º 16/2019/A - Diário da República n.º 139/2019, Série I de 2019-07-23](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/16-2019-123407858), em vigor a partir de 2019-07-28
 
 [Artigo 3.º — Princípios orientadores](artigo-0003.md)
 
