@@ -27,3 +27,5 @@ c) Suspensão preventiva.
 10 - Se o processo for arquivado ou for aplicada uma pena que não prejudique a promoção ou acesso, o funcionário ou agente vai ocupar o seu lugar na lista de antiguidades.
 
 11 - O disposto nos n.os 9 e 10 é aplicável, com as necessárias adaptações, na pendência de processo criminal.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

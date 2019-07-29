@@ -15,3 +15,5 @@ d) Adoptar sempre procedimentos justos e ponderados, linguagem correcta e atitud
 e) Identificar-se prontamente, mediante exibição do cartão policial, sempre que isso lhes seja solicitado ou as circunstâncias do serviço o exijam, para certificar a sua qualidade, mesmo que se encontrem uniformizados;
 
 f) Usar de moderação e compreensão no trato com os subordinados, tanto em serviço como fora dele, procurando impor-se ao respeito e estima dos mesmos através de um comportamento justo.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

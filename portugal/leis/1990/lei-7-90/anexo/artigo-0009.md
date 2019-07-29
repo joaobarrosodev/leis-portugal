@@ -25,3 +25,5 @@ i) Não se intrometer no serviço de outros agentes ou autoridades, prestando-lh
 j) Não consentir que outrem se apodere das armas e equipamentos que lhes tiverem sido distribuídos ou estejam a seu cargo, entregando-os prontamente sempre que um superior hierárquico lho determine;
 
 k) Manter-se vigilantes e diligentes no seu local ou posto de serviço, por forma a contribuírem para a tranquilidade e segurança das pessoas, bens e instituições públicas ou privadas.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

@@ -9,3 +9,5 @@ b) A pena de aposentação compulsiva será substituída pela perda direito à p
 c) A pena de demissão será substituída pela perda do direito à pensão pelo período de quatro anos.
 
 2 - Aos funcionários e agentes na situação de licença ilimitada são aplicáveis as penas previstas nas alíneas a), b), f) e g) do n.º 1 do artigo 25.º
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

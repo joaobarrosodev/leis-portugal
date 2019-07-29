@@ -27,3 +27,5 @@ i) A acumulação de infracções.
 4 - A acumulação verifica-se quando duas ou mais infracções são praticadas na mesma ocasião ou quando nova falta é cometida antes de haver sido punida a anterior.
 
 5 - A reincidência verifica-se quando nova infracção é cometida antes de decorridos seis meses sobre o dia em que tiver findado o cumprimento da pena imposta por infracção anterior.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

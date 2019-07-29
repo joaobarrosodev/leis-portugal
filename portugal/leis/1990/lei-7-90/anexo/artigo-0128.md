@@ -28,6 +28,8 @@ Escalões de competência disciplinar
 
 (ver quadro no documento original)
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 > Alterado pelo/a Artigo 103.º do/a [Lei n.º 5/99 - Diário da República n.º 22/1999, Série I-A de 1999-01-27](https://diariodarepublica.pt/dr/detalhe/lei/5-1999-180022), em vigor a partir de 1999-02-26
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 255/95 - Diário da República n.º 227/1995, Série I-A de 1995-09-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/255-1995-575732), em vigor a partir de 1995-10-05

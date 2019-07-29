@@ -12,9 +12,15 @@
 
 ## Anexo — REGULAMENTO DISCIPLINAR DA POLÍCIA DE SEGURANÇA PÚBLICA
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 ## Título I — Princípios fundamentais
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 1.º — Âmbito de aplicação](anexo/artigo-0001.md)
 
@@ -27,6 +33,8 @@
 [Artigo 5.º — Bases da disciplina](anexo/artigo-0005.md)
 
 ### Capítulo II — Deveres gerais e especiais
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 6.º — Princípio fundamental](anexo/artigo-0006.md)
 
@@ -54,7 +62,11 @@
 
 ## Título II — Competência disciplinar
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 18.º — Titularidade dos poderes disciplinares](anexo/artigo-0018.md)
 
@@ -63,6 +75,8 @@
 [Artigo 20.º — Averiguação dos factos](anexo/artigo-0020.md)
 
 ### Capítulo II — Recompensas e seus efeitos
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 21.º — Recompensas](anexo/artigo-0021.md)
 
@@ -73,6 +87,8 @@
 [Artigo 24.º — Promoção por distinção](anexo/artigo-0024.md)
 
 ### Capítulo III — Penas disciplinares, sanções acessórias e seus efeitos
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 25.º — Penas disciplinares](anexo/artigo-0025.md)
 
@@ -90,6 +106,8 @@
 
 ### Capítulo IV — Classes de comportamento
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 32.º — Noção](anexo/artigo-0032.md)
 
 [Artigo 33.º — Classes de comportamento](anexo/artigo-0033.md)
@@ -98,7 +116,11 @@
 
 ## Título III — Responsabilidade disciplinar
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 35.º — Sujeição ao poder disciplinar](anexo/artigo-0035.md)
 
@@ -120,6 +142,8 @@
 
 #### Secção I — Penas que não inviabilizam a relação funcional
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 44.º — Repreensão](anexo/artigo-0044.md)
 
 [Artigo 45.º — Multa](anexo/artigo-0045.md)
@@ -127,6 +151,8 @@
 [Artigo 46.º — Suspensão](anexo/artigo-0046.md)
 
 #### Secção II — Penas que inviabilizam a relação funcional
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 47.º — Aposentação compulsiva e demissão](anexo/artigo-0047.md)
 
@@ -138,6 +164,8 @@
 
 ### Capítulo III — Circunstâncias dirimentes, atenuantes e agravantes
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 51.º — Circunstâncias dirimentes](anexo/artigo-0051.md)
 
 [Artigo 52.º — Circunstâncias atenuantes](anexo/artigo-0052.md)
@@ -145,6 +173,8 @@
 [Artigo 53.º — Circunstâncias agravantes](anexo/artigo-0053.md)
 
 ### Capítulo IV — Extinção da responsabilidade disciplinar
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 54.º — Causas de extinção](anexo/artigo-0054.md)
 
@@ -160,7 +190,11 @@
 
 ## Título IV — Do processo disciplinar
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 60.º — Conceito](anexo/artigo-0060.md)
 
@@ -180,6 +214,8 @@
 
 ### Capítulo II — Formas de processo. Disposições comuns
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 68.º — Processo comum e especial](anexo/artigo-0068.md)
 
 [Artigo 69.º — Processos especiais](anexo/artigo-0069.md)
@@ -196,7 +232,11 @@
 
 ### Capítulo III — Processo comum
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 #### Secção I — Instrução
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 75.º — Diligências](anexo/artigo-0075.md)
 
@@ -210,6 +250,8 @@
 
 #### Secção II — Da acusação
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 80.º — Acusação](anexo/artigo-0080.md)
 
 [Artigo 81.º — Notificação da acusação](anexo/artigo-0081.md)
@@ -217,6 +259,8 @@
 [Artigo 82.º — Incapacidade física ou mental](anexo/artigo-0082.md)
 
 #### Secção III — Da defesa
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 83.º — Defesa](anexo/artigo-0083.md)
 
@@ -228,6 +272,8 @@
 
 #### Secção IV — Decisão disciplinar
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 87.º — Relatório final do instrutor](anexo/artigo-0087.md)
 
 [Artigo 88.º — Decisão](anexo/artigo-0088.md)
@@ -236,7 +282,11 @@
 
 ### Capítulo IV — Dos recursos
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 #### Secção I — Recurso ordinário
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 90.º — Recurso](anexo/artigo-0090.md)
 
@@ -254,6 +304,8 @@
 
 #### Secção II — Recurso extraordinário
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 97.º — Definição do recurso](anexo/artigo-0097.md)
 
 [Artigo 98.º — Admissibilidade](anexo/artigo-0098.md)
@@ -270,6 +322,8 @@
 
 ### Capítulo V — Processo de averiguações
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 104.º — Conceito](anexo/artigo-0104.md)
 
 [Artigo 105.º — Trâmites](anexo/artigo-0105.md)
@@ -277,6 +331,8 @@
 [Artigo 106.º — Decisão](anexo/artigo-0106.md)
 
 ### Capítulo VI — Processos de inquérito e de sindicância
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 107.º — Inquérito](anexo/artigo-0107.md)
 
@@ -294,11 +350,15 @@
 
 ### Capítulo VII — Processo por falta de assiduidade
 
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
+
 [Artigo 114.º — Falta de assiduidade](anexo/artigo-0114.md)
 
 [Artigo 115.º — Processo](anexo/artigo-0115.md)
 
 ## Título V — Reabilitação
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 116.º — Noção](anexo/artigo-0116.md)
 
@@ -307,6 +367,8 @@
 [Artigo 118.º — Efeitos](anexo/artigo-0118.md)
 
 ## Título VI — Conselho Superior de Justiça e Disciplina
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 119.º — Definição](anexo/artigo-0119.md)
 
@@ -317,6 +379,8 @@
 [Artigo 122.º — Funcionamento](anexo/artigo-0122.md)
 
 ## Título VII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
 
 [Artigo 123.º — Obrigatoriedade de comparência a actos do processo](anexo/artigo-0123.md)
 

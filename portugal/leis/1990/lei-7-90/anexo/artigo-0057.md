@@ -9,3 +9,5 @@
 4 - O cumprimento da pena de suspensão, depois de iniciado, não se interrompe com o internamento do funcionário ou agente punido por motivo de doença em estabelecimento hospitalar ou em enfermaria da PSP.
 
 5 - A vacatura do lugar ou cargo resultante da aplicação das penas de aposentação compulsiva ou de demissão será publicada na 2.ª série do Diário da República.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

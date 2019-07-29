@@ -21,3 +21,5 @@ h) A boa informação de serviço do superior de que depende.
 2 - Considera-se que existe bom comportamento anterior quando o funcionário ou agente esteja na classe de comportamento exemplar ou na 1.ª classe sem castigos há mais de três anos.
 
 3 - Considera-se pouco tempo de serviço o período de dois anos após a tomada de posse ou o início efectivo de funções.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

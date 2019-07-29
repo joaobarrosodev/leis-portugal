@@ -9,3 +9,5 @@ a) Comunicar prontamente aos superiores hierárquicos os factos susceptíveis de
 b) Participar, prontamente e com verdade, aos superiores hierárquicos as faltas de serviço e quaisquer actos praticados pelos subordinados contra disposição expressa deste Regulamento;
 
 c) Sem prejuízo do direito de petição, apresentar as suas pretensões ou reclamações por intermédio de superior hierárquico, salvo em caso de recusa a recebê-las ou a dar-lhes o destino devido.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

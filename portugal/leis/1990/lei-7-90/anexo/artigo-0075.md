@@ -13,3 +13,5 @@
 6 - Quando o arguido seja acusado de incompetência profissional, poderá o instrutor convidá-lo a executar quaisquer trabalhos, segundo o programa traçado por dois peritos, que depois darão os seus laudos sobre as provas prestadas e a competência do arguido.
 
 7 - Os peritos a que se refere o número anterior serão indicados pela entidade que tiver mandado instaurar o processo, no caso de o arguido não usar a faculdade de indicar um, e os trabalhos a fazer por este serão da natureza dos que habitualmente competem a funcionários e agentes do mesmo serviço e categoria.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29

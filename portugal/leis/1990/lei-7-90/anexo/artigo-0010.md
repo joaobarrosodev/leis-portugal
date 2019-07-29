@@ -13,3 +13,5 @@ c) Cumprir, como estiver determinado, as penas regularmente aplicadas;
 d) Ser moderados na linguagem, não se referir a superior hierárquico por forma a denotar falta de respeito, nem consentir que subordinado seu o faça.
 
 e) Aceitar os artigos de uniforme, equipamento e armamento distribuídos nos termos regulamentares e receber os vencimentos, remunerações, percentagens e outros abonos legalmente atribuídos.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 37/2019 - Diário da República n.º 104/2019, Série I de 2019-05-30](https://diariodarepublica.pt/dr/detalhe/lei/37-2019-122446601), em vigor a partir de 2019-07-29
