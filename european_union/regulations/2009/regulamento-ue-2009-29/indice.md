@@ -52,11 +52,7 @@
 
 [4. Definição do serviço de verificação de microfone ATC (AMC)](anexo-ii/4-definicao-do-servico-de-verificacao-de-microfone-atc-amc.md)
 
-## ANEXO III
-
-### Disposições da ICAO a que se referem os artigos 3.º, 5.º, 6.º, 7.º, 8.º, 9.º e 13.º e o Anexo IV
-
-[Documentos da Eurocae a que se referem os artigos 3.º e 13.º e o Anexo II](anexo-iii/documentos-da-eurocae-a-que-se-referem-os-artigos-3-o-e-13-o.md)
+[ANEXO III](anexo-iii/anexo.md)
 
 ## ANEXO IV
 
@@ -86,16 +82,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/06527ef0-01e8-4742-a9b5-9c904fa9cd2b.0015.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 26.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/06527ef0-01e8-4742-a9b5-9c904fa9cd2b.0015.02/DOC_1#src.E0002)) JO L 96 de 31.3.2004, p. 1.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/06527ef0-01e8-4742-a9b5-9c904fa9cd2b.0015.02/DOC_1#src.E0003)) JO L 64 de 2.3.2007, p. 1.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/06527ef0-01e8-4742-a9b5-9c904fa9cd2b.0015.02/DOC_1#src.E0004)) JO L 96 de 31.3.2004, p. 20.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/06527ef0-01e8-4742-a9b5-9c904fa9cd2b.0015.02/DOC_1#src.E0005)) JO L 373 de 31.12.1991, p. 4.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/06527ef0-01e8-4742-a9b5-9c904fa9cd2b.0015.02/DOC_1#src.E0006)) JO L 79 de 19.3.2008, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/06527ef0-01e8-4742-a9b5-9c904fa9cd2b.0015.02/DOC_1#src.E0007)) JO L 186 de 7.7.2006, p. 27.
+> ([^1^](http://publications.europa.eu/resource/cellar/b9c38d23-d937-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 186 de 7.7.2006, p. 27.
