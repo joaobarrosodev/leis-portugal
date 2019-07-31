@@ -20,7 +20,7 @@
 
 [Artigo 5.º — Restrições à utilização de subprodutos animais e produtos derivados](artigo-0005.md)
 
-[Artigo 6.º — Eliminação por incineração e co-incineração](artigo-0006.md)
+[Artigo 6.º — Eliminação por incineração, eliminação ou recuperação por coincineração e utilização como combustível para combustão](artigo-0006.md)
 
 [Artigo 7.º — Deposição em aterros de certas matérias das categorias 1 e 3](artigo-0007.md)
 
@@ -66,6 +66,8 @@
 
 [Artigo 20.º — Requisitos relativos a determinados estabelecimentos e instalações registados que manuseiam subprodutos animais e produtos derivados](artigo-0020.md)
 
+[Artigo 20.º-A — Listas de estabelecimentos, instalações e operadores nos Estados-Membros](artigo-0020-a.md)
+
 ## CAPÍTULO VII
 
 ### COLOCAÇÃO NO MERCADO
@@ -92,6 +94,8 @@
 
 [Artigo 29.º — Requisitos específicos aplicáveis a determinadas deslocações de subprodutos animais entre os territórios da Federação da Rússia](artigo-0029.md)
 
+[Artigo 29.º-A — Requisitos específicos aplicáveis ao trânsito pela Croácia de subprodutos animais provenientes da Bósnia e Herzegovina e com destino a países terceiros](artigo-0029-a.md)
+
 [Artigo 30.º — Listas de estabelecimentos e instalações em países terceiros](artigo-0030.md)
 
 [Artigo 31.º — Modelos de certificados sanitários e declarações para importação e trânsito](artigo-0031.md)
@@ -116,108 +120,434 @@
 
 [Artigo 37.º](artigo-0037.md)
 
+## ANEXO I
+
+[DEFINIÇÕES REFERIDAS NO ARTIGO 2.º](anexo-i/definicoes-referidas-no-artigo-2-o.md)
+
+## ANEXO II
+
+### RESTRIÇÕES APLICÁVEIS À UTILIZAÇÃO DE SUBPRODUTOS ANIMAIS
+
+#### CAPÍTULO I
+
+[Reciclagem intra-espécies de animais destinados à produção de peles com pêlo](anexo-ii/reciclagem-intra-especies-de-animais-destinados-a-producao-d.md)
+
+#### CAPÍTULO II
+
+[Alimentação de animais de criação com erva](anexo-ii/alimentacao-de-animais-de-criacao-com-erva.md)
+
+## ANEXO III
+
+### ELIMINAÇÃO, RECUPERAÇÃO E UTILIZAÇÃO COMO COMBUSTÍVEL
+
+#### CAPÍTULO I
+
+[REQUISITOS GERAIS APLICÁVEIS À INCINERAÇÃO E À CO-INCINERAÇÃO](anexo-iii/requisitos-gerais-aplicaveis-a-incineracao-e-a-co-incineraca.md)
+
+#### CAPÍTULO II
+
+[INSTALAÇÕES DE INCINERAÇÃO E DE CO-INCINERAÇÃO DE CAPACIDADE ELEVADA](anexo-iii/instalacoes-de-incineracao-e-de-co-incineracao-de-capacidade.md)
+
+#### CAPÍTULO III
+
+[INSTALAÇÕES DE INCINERAÇÃO E DE CO-INCINERAÇÃO DE BAIXA CAPACIDADE](anexo-iii/instalacoes-de-incineracao-e-de-co-incineracao-de-baixa-capa.md)
+
+#### CAPÍTULO IV
+
+[REQUISITOS GERAIS RELATIVOS À UTILIZAÇÃO DE SUBPRODUTOS ANIMAIS E PRODUTOS DERIVADOS COMO COMBUSTÍVEL](anexo-iii/requisitos-gerais-relativos-a-utilizacao-de-subprodutos-anim.md)
+
+#### CAPÍTULO V
+
+[TIPOS DE INSTALAÇÕES E COMBUSTÍVEIS QUE PODEM SER UTILIZADOS PARA COMBUSTÃO E REQUISITOS ESPECÍFICOS PARA DETERMINADOS TIPOS DE INSTALAÇÕES](anexo-iii/tipos-de-instalacoes-e-combustiveis-que-podem-ser-utilizados.md)
+
+## ANEXO IV
+
+### PROCESSAMENTO
+
+#### CAPÍTULO I
+
+[REQUISITOS APLICÁVEIS A UNIDADES DE PROCESSAMENTO E CERTOS OUTROS TIPOS DE INSTALAÇÕES E ESTABELECIMENTOS](anexo-iv/requisitos-aplicaveis-a-unidades-de-processamento-e-certos-o.md)
+
+#### CAPÍTULO II
+
+[REQUISITOS DE HIGIENE E PROCESSAMENTO](anexo-iv/requisitos-de-higiene-e-processamento.md)
+
+#### CAPÍTULO III
+
+[MÉTODOS DE PROCESSAMENTO NORMALIZADOS](anexo-iv/metodos-de-processamento-normalizados.md)
+
+#### CAPÍTULO IV
+
+[MÉTODOS DE PROCESSAMENTO ALTERNATIVOS](anexo-iv/metodos-de-processamento-alternativos.md)
+
+## ANEXO V
+
+### TRANSFORMAÇÃO DE SUBPRODUTOS ANIMAIS E PRODUTOS DERIVADOS EM BIOGÁS E COMPOSTO
+
+#### CAPÍTULO I
+
+[REQUISITOS APLICÁVEIS ÀS INSTALAÇÕES](anexo-v/requisitos-aplicaveis-as-instalacoes.md)
+
+#### CAPÍTULO II
+
+[REQUISITOS DE HIGIENE APLICÁVEIS ÀS UNIDADES DE BIOGÁS E DE COMPOSTAGEM](anexo-v/requisitos-de-higiene-aplicaveis-as-unidades-de-biogas-e-de.md)
+
+#### CAPÍTULO III
+
+[PARÂMETROS DE TRANSFORMAÇÃO](anexo-v/parametros-de-transformacao.md)
+
+## ANEXO VI
+
+### REGRAS ESPECÍFICAS RELATIVAS À INVESTIGAÇÃO, ALIMENTAÇÃO ANIMAL, RECOLHA E ELIMINAÇÃO
+
+#### CAPÍTULO I
+
+[REGRAS ESPECIAIS RELATIVAS A AMOSTRAS PARA INVESTIGAÇÃO E OUTROS FINS](anexo-vi/regras-especiais-relativas-a-amostras-para-investigacao-e-ou.md)
+
+#### CAPÍTULO II
+
+[REGRAS ESPECIAIS APLICÁVEIS À ALIMENTAÇÃO ANIMAL](anexo-vi/regras-especiais-aplicaveis-a-alimentacao-animal.md)
+
+#### CAPÍTULO III
+
+[REGRAS ESPECIAIS APLICÁVEIS À RECOLHA E À ELIMINAÇÃO](anexo-vi/regras-especiais-aplicaveis-a-recolha-e-a-eliminacao.md)
+
+#### CAPÍTULO IV
+
+[ELIMINAÇÃO POR OUTROS MEIOS](anexo-vi/eliminacao-por-outros-meios.md)
+
+## ANEXO VII
+
+### MODELO NORMALIZADO PARA PEDIDOS DE RECURSO A MÉTODOS ALTERNATIVOS
+
+#### CAPÍTULO I
+
+[Regime linguístico](anexo-vii/regime-linguistico.md)
+
+#### CAPÍTULO II
+
+[Conteúdo dos pedidos](anexo-vii/conteudo-dos-pedidos.md)
+
+## ANEXO VIII
+
+### RECOLHA, TRANSPORTE E RASTREABILIDADE
+
+#### CAPÍTULO I
+
+[RECOLHA E TRANSPORTE](anexo-viii/recolha-e-transporte.md)
+
+#### CAPÍTULO II
+
+[IDENTIFICAÇÃO](anexo-viii/identificacao.md)
+
+#### CAPÍTULO III
+
+[DOCUMENTOS COMERCIAIS E CERTIFICADOS SANITÁRIOS](anexo-viii/documentos-comerciais-e-certificados-sanitarios.md)
+
+[Notas](anexo-viii/notas.md)
+
+#### CAPÍTULO IV
+
+[REGISTOS](anexo-viii/registos.md)
+
+#### CAPÍTULO V
+
+[MARCAÇÃO DE CERTOS PRODUTOS DERIVADOS](anexo-viii/marcacao-de-certos-produtos-derivados.md)
+
+#### CAPÍTULO VI
+
+[TRANSPORTE DE ANIMAIS DE COMPANHIA MORTOS](anexo-viii/transporte-de-animais-de-companhia-mortos.md)
+
+## ANEXO IX
+
+### REQUISITOS APLICÁVEIS A DETERMINADOS ESTABELECIMENTOS E INSTALAÇÕES APROVADOS E REGISTADOS
+
+#### CAPÍTULO I
+
+[FABRICO DE ALIMENTOS PARA ANIMAIS DE COMPANHIA](anexo-ix/fabrico-de-alimentos-para-animais-de-companhia.md)
+
+#### CAPÍTULO II
+
+[MANUSEAMENTO DE SUBPRODUTOS ANIMAIS APÓS A SUA RECOLHA](anexo-ix/manuseamento-de-subprodutos-animais-apos-a-sua-recolha.md)
+
+#### CAPÍTULO III
+
+[REQUISITOS APLICÁVEIS AO ARMAZENAMENTO DE PRODUTOS DERIVADOS](anexo-ix/requisitos-aplicaveis-ao-armazenamento-de-produtos-derivados.md)
+
+#### CAPÍTULO IV
+
+[OPERADORES REGISTADOS](anexo-ix/operadores-registados.md)
+
+#### CAPÍTULO V
+
+[MÉTODOS DE CONFINAMENTO](anexo-ix/metodos-de-confinamento.md)
+
+## ANEXO X
+
+### MATÉRIAS-PRIMAS PARA A ALIMENTAÇÃO ANIMAL
+
+#### CAPÍTULO I
+
+[REQUISITOS GERAIS APLICÁVEIS AO PROCESSAMENTO E COLOCAÇÃO NO MERCADO](anexo-x/requisitos-gerais-aplicaveis-ao-processamento-e-colocacao-no.md)
+
+#### CAPÍTULO II
+
+[REQUISITOS ESPECÍFICOS APLICÁVEIS A PROTEÍNAS ANIMAIS TRANSFORMADAS E A OUTROS PRODUTOS DERIVADOS](anexo-x/requisitos-especificos-aplicaveis-a-proteinas-animais-transf.md)
+
+#### CAPÍTULO III
+
+[REQUISITOS APLICÁVEIS A CERTOS TIPOS DE ALIMENTOS PARA PEIXES E A ISCO](anexo-x/requisitos-aplicaveis-a-certos-tipos-de-alimentos-para-peixe.md)
+
+## ANEXO XI
+
+### FERTILIZANTES ORGÂNICOS E CORRECTIVOS ORGÂNICOS DO SOLO
+
+#### CAPÍTULO I
+
+[REQUISITOS APLICÁVEIS AO CHORUME NÃO TRANSFORMADO, AO CHORUME TRANSFORMADO E AOS PRODUTOS DERIVADOS DE CHORUME TRANSFORMADO](anexo-xi/requisitos-aplicaveis-ao-chorume-nao-transformado-ao-chorume.md)
+
+#### CAPÍTULO II
+
+[REQUISITOS PARA DETERMINADOS FERTILIZANTES ORGÂNICOS E CORRECTIVOS ORGÂNICOS DO SOLO](anexo-xi/requisitos-para-determinados-fertilizantes-organicos-e-corre.md)
+
+## ANEXO XII
+
+[PRODUTOS INTERMÉDIOS](anexo-xii/produtos-intermedios.md)
+
+## ANEXO XIII
+
+### ALIMENTOS PARA ANIMAIS DE COMPANHIA E DETERMINADOS OUTROS PRODUTOS DERIVADOS
+
+#### CAPÍTULO I
+
+[Requisitos gerais](anexo-xiii/requisitos-gerais.md)
+
+#### CAPÍTULO II
+
+[Requisitos específicos aplicáveis aos alimentos para animais de companhia, incluindo os ossos de couro](anexo-xiii/requisitos-especificos-aplicaveis-aos-alimentos-para-animais.md)
+
+#### CAPÍTULO III
+
+[Requisitos específicos aplicáveis às vísceras organolépticas destinadas ao fabrico de alimentos para animais de companhia](anexo-xiii/requisitos-especificos-aplicaveis-as-visceras-organolepticas.md)
+
+#### CAPÍTULO IV
+
+[Requisitos específicos aplicáveis ao sangue e produtos derivados de sangue de equídeos](anexo-xiii/requisitos-especificos-aplicaveis-ao-sangue-e-produtos-deriv.md)
+
+#### CAPÍTULO V
+
+[Requisitos específicos aplicáveis aos couros e peles de ungulados e produtos derivados](anexo-xiii/requisitos-especificos-aplicaveis-aos-couros-e-peles-de-ungu.md)
+
+#### CAPÍTULO VI
+
+[Requisitos específicos aplicáveis a troféus de caça e outras preparações à base de animais](anexo-xiii/requisitos-especificos-aplicaveis-a-trofeus-de-caca-e-outras.md)
+
+#### CAPÍTULO VII
+
+[Requisitos específicos aplicáveis à lã, ao pêlo, às cerdas de suíno, às penas, partes de penas e penugem](anexo-xiii/requisitos-especificos-aplicaveis-a-la-ao-pelo-as-cerdas-de.md)
+
+#### CAPÍTULO VIII
+
+[Requisitos específicos aplicáveis às peles com pêlo](anexo-xiii/requisitos-especificos-aplicaveis-as-peles-com-pelo.md)
+
+#### CAPÍTULO IX
+
+[Requisitos específicos aplicáveis aos subprodutos apícolas](anexo-xiii/requisitos-especificos-aplicaveis-aos-subprodutos-apicolas.md)
+
+#### CAPÍTULO X
+
+[Requisitos específicos aplicáveis às gorduras fundidas provenientes de matérias das categorias 1 ou 2, destinadas a fins oleoquímicos](anexo-xiii/requisitos-especificos-aplicaveis-as-gorduras-fundidas-prove.md)
+
+#### CAPÍTULO XI
+
+[Requisitos específicos aplicáveis aos derivados de gorduras](anexo-xiii/requisitos-especificos-aplicaveis-aos-derivados-de-gorduras.md)
+
+#### CAPÍTULO XII
+
+[Requisitos específicos aplicáveis aos chifres e produtos à base de chifres, com exclusão da farinha de chifres, e aos cascos e produtos à base de cascos, com exclusão da farinha de cascos, destinados à produção de fertilizantes orgânicos ou correctivos orgânicos do solo](anexo-xiii/requisitos-especificos-aplicaveis-aos-chifres-e-produtos-a-b.md)
+
+#### CAPÍTULO XIII
+
+[Requisitos específicos aplicáveis ao óleo de peixe para a produção de medicamentos](anexo-xiii/requisitos-especificos-aplicaveis-ao-oleo-de-peixe-para-a-pr.md)
+
+## ANEXO XIV
+
+### IMPORTAÇÃO, EXPORTAÇÃO E TRÂNSITO
+
+#### CAPÍTULO I
+
+[REQUISITOS ESPECÍFICOS APLICÁVEIS À IMPORTAÇÃO E TRÂNSITO NA UNIÃO DE MATÉRIAS DE CATEGORIA 3 E PRODUTOS DERIVADOS PARA UTILIZAÇÕES NA CADEIA ALIMENTAR ANIMAL, EXCEPTO A ALIMENTAÇÃO DE ANIMAIS DE COMPANHIA E DE ANIMAIS DESTINADOS À PRODUÇÃO DE PELES COM PÊLO](anexo-xiv/requisitos-especificos-aplicaveis-a-importacao-e-transito-na.md)
+
+#### CAPÍTULO II
+
+[REQUISITOS ESPECÍFICOS APLICÁVEIS À IMPORTAÇÃO E TRÂNSITO NA UNIÃO DE SUBPRODUTOS ANIMAIS E PRODUTOS DERIVADOS PARA UTILIZAÇÕES FORA DA CADEIA ALIMENTAR DOS ANIMAIS DE CRIAÇÃO, EXCEPTO ANIMAIS DESTINADOS À PRODUÇÃO DE PELES COM PÊLO](anexo-xiv/requisitos-especificos-aplicaveis-a-importacao-e-transito-na-2.md)
+
+#### CAPÍTULO III
+
+[REGRAS ESPECIAIS PARA CERTAS AMOSTRAS](anexo-xiv/regras-especiais-para-certas-amostras.md)
+
+#### CAPÍTULO IV
+
+[REQUISITOS ESPECÍFICOS PARA DETERMINADAS DESLOCAÇÕES DE SUBPRODUTOS ANIMAIS](anexo-xiv/requisitos-especificos-para-determinadas-deslocacoes-de-subp.md)
+
+#### CAPÍTULO V
+
+[REGRAS PARA A EXPORTAÇÃO DE CERTOS PRODUTOS DERIVADOS](anexo-xiv/regras-para-a-exportacao-de-certos-produtos-derivados.md)
+
+## ANEXO XV
+
+[MODELOS DE CERTIFICADOS SANITÁRIOS](anexo-xv/modelos-de-certificados-sanitarios.md)
+
+[Notas](anexo-xv/notas.md)
+
+#### CAPÍTULO 1
+
+#### CAPÍTULO 1-A
+
+#### CAPÍTULO 2(A)
+
+#### CAPÍTULO 2(B)
+
+#### CAPÍTULO 3(A)
+
+#### CAPÍTULO 3(B)
+
+#### CAPÍTULO 3(C)
+
+#### CAPÍTULO 3(D)
+
+#### CAPÍTULO 3(E)
+
+#### CAPÍTULO 3(F)
+
+#### CAPÍTULO 4(A)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario.md)
+
+#### CAPÍTULO 4(B)
+
+#### CAPÍTULO 4(C)
+
+#### CAPÍTULO 4(D)
+
+#### CAPÍTULO 5(A)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-2.md)
+
+#### CAPÍTULO 5(B)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-3.md)
+
+#### CAPÍTULO 5(C)
+
+[Declaração oficial](anexo-xv/declaracao-oficial.md)
+
+#### CAPÍTULO 6(A)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-4.md)
+
+#### CAPÍTULO 6(B)
+
+#### CAPÍTULO 7(A)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-5.md)
+
+#### CAPÍTULO 7(B)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-6.md)
+
+#### CAPÍTULO 8
+
+#### CAPÍTULO 9
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-7.md)
+
+#### CAPÍTULO 10(A)
+
+#### CAPÍTULO 10(B)
+
+#### CAPÍTULO 11
+
+#### CAPÍTULO 12
+
+#### CAPÍTULO 13
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-8.md)
+
+#### CAPÍTULO 14(A)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-9.md)
+
+#### CAPÍTULO 14(B)
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-10.md)
+
+#### CAPÍTULO 15
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-11.md)
+
+#### CAPÍTULO 16
+
+#### Modelo de declaração
+
+#### CAPÍTULO 17
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-12.md)
+
+#### CAPÍTULO 18
+
+#### CAPÍTULO 19
+
+[Certificado sanitário](anexo-xv/certificado-sanitario-13.md)
+
+#### CAPÍTULO 20
+
+#### CAPÍTULO 21
+
+#### Modelo de declaração
+
+## ANEXO XVI
+
+### CONTROLOS OFICIAIS
+
+#### CAPÍTULO I
+
+[CONTROLOS OFICIAIS NAS UNIDADES DE PROCESSAMENTO](anexo-xvi/controlos-oficiais-nas-unidades-de-processamento.md)
+
+#### CAPÍTULO II
+
+[LISTAS DE ESTABELECIMENTOS, INSTALAÇÕES E OPERADORES REGISTADOS E APROVADOS](anexo-xvi/listas-de-estabelecimentos-instalacoes-e-operadores-registad.md)
+
+#### CAPÍTULO III
+
+[REQUISITOS ESPECÍFICOS APLICÁVEIS AOS CONTROLOS OFICIAIS](anexo-xvi/requisitos-especificos-aplicaveis-aos-controlos-oficiais.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc1-L_2011054PT.01000101-E0001) [JO L 300 de 14.11.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_300_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0001)) https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc2-L_2011054PT.01000101-E0002) [JO L 24 de 30.1.1998, p. 9](http://publications.europa.eu/resource/oj/JOL_1998_024_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc3-L_2011054PT.01000101-E0003) [JO L 229 de 1.9.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_229_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0003)) BS EN 12880:2000, Caracterização de lamas. Determinação do resíduo seco e do teor de água. Comité Europeu de Normalização.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc4-L_2011054PT.01000101-E0004) [JO L 332 de 28.12.2000, p. 91](http://publications.europa.eu/resource/oj/JOL_2000_332_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Método CEN EN 459-2:2002 CEN/TC 51 – Cimento e cal de construção Comité Europeu de Normalização.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc5-L_2011054PT.01000101-E0005) [JO L 182 de 16.7.1999, p. 1](http://publications.europa.eu/resource/oj/JOL_1999_182_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 135 de 30.5.1991, p. 40.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc6-L_2011054PT.01000101-E0006) [JO L 139 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0006)) CEN TC/102 - Esterilizadores para fins médicos - EN 285:2006 + A2:2009 - Esterilização – Esterilizadores a vapor – Grandes esterilizadores; referência publicada no JO C 293 de 2.12.2009, p. 39.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc7-L_2011054PT.01000101-E0007) [JO L 312 de 22.11.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_312_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc8-L_2011054PT.01000101-E0008) [JO L 273 de 10.10.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_273_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc9-L_2011054PT.01000101-E0009) [JO L 139 de 30.4.2004, p. 55](http://publications.europa.eu/resource/oj/JOL_2004_139_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc10-L_2011054PT.01000101-E0010) [JO L 147 de 31.5.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_147_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0010)) https://www.bic-code.org/identification-number/
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc11-L_2011054PT.01000101-E0011) [JO L 206 de 22.7.1992, p. 7](http://publications.europa.eu/resource/oj/JOL_1992_206_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Decisão da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc12-L_2011054PT.01000101-E0012) [JO L 20 de 26.1.2010, p. 7](http://publications.europa.eu/resource/oj/JOL_2010_020_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0012)) F0 é o efeito calculado de eliminação de esporos bacterianos. Um valor F0 igual a 3,00 significa que o ponto mais frio no produto foi suficientemente aquecido por forma a atingir o mesmo efeito de eliminação que se conseguiria a 121 °C (250 °F) em três minutos com aquecimento e arrefecimento instantâneos.
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc13-L_2011054PT.01000101-E0013) [JO 17 de 6.10.1958, p. 385/58](http://publications.europa.eu/resource/oj/JOP_1958_017_R_TOC).
+> ([^*2^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0013)) UHT = Tratamento a temperatura ultra-alta de 132 °C durante pelo menos um segundo.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc14-L_2011054PT.01000101-E0014) [JO L 35 de 8.2.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_035_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc15-L_2011054PT.01000101-E0015) [JO L 62 de 15.3.1993, p. 49](http://publications.europa.eu/resource/oj/JOL_1993_062_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc16-L_2011054PT.01000101-E0016) [JO L 94 de 31.3.2004, p. 63](http://publications.europa.eu/resource/oj/JOL_2004_094_R_TOC).
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc17-L_2011054PT.01000101-E0017) [JO 121 de 29.7.1964, p. 1977/64](http://publications.europa.eu/resource/oj/JOP_1964_121_R_TOC).
-
-> [(^18^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc18-L_2011054PT.01000101-E0018) [JO L 262 de 27.9.1976, p. 169](http://publications.europa.eu/resource/oj/JOL_1976_262_R_TOC).
-
-> [(^19^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc19-L_2011054PT.01000101-E0019) [JO L 125 de 23.5.1996, p. 3](http://publications.europa.eu/resource/oj/JOL_1996_125_R_TOC).
-
-> [(^20^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc20-L_2011054PT.01000101-E0020) [JO L 125 de 23.5.1996, p. 10](http://publications.europa.eu/resource/oj/JOL_1996_125_R_TOC).
-
-> [(^21^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc21-L_2011054PT.01000101-E0021) [JO L 343 de 22.12.2009, p. 74](http://publications.europa.eu/resource/oj/JOL_2009_343_R_TOC).
-
-> [(^22^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc22-L_2011054PT.01000101-E0022) [JO L 311 de 28.11.2001, p. 67](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
-
-> [(^23^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc23-L_2011054PT.01000101-E0023) [JO L 311 de 28.11.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_311_R_TOC).
-
-> [(^24^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc24-L_2011054PT.01000101-E0024) [JO L 169 de 12.7.1993, p. 1](http://publications.europa.eu/resource/oj/JOL_1993_169_R_TOC).
-
-> [(^25^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc25-L_2011054PT.01000101-E0025) [JO L 331 de 7.12.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_331_R_TOC).
-
-> [(^26^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc26-L_2011054PT.01000101-E0026) [JO L 189 de 20.7.1990, p. 17](http://publications.europa.eu/resource/oj/JOL_1990_189_R_TOC).
-
-> [(^27^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc27-L_2011054PT.01000101-E0027) [JO L 192 de 23.7.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_192_R_TOC).
-
-> [(^28^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc28-L_2011054PT.01000101-E0028) [JO L 18 de 23.1.2003, p. 11](http://publications.europa.eu/resource/oj/JOL_2003_018_R_TOC).
-
-> [(^29^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc29-L_2011054PT.01000101-E0029) [JO L 61 de 3.3.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_061_R_TOC).
-
-> [(^30^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc30-L_2011054PT.01000101-E0030) [JO L 268 de 14.9.1992, p. 54](http://publications.europa.eu/resource/oj/JOL_1992_268_R_TOC).
-
-> [(^31^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc31-L_2011054PT.01000101-E0031) [JO L 73 de 20.3.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_073_R_TOC).
-
-> [(^32^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc32-L_2011054PT.01000101-E0032) [JO L 73 de 11.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_073_R_TOC).
-
-> [(^33^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc33-L_2011054PT.01000101-E0033) [JO L 175 de 10.7.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_175_R_TOC).
-
-> [(^34^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc34-L_2011054PT.01000101-E0034) [JO L 320 de 18.11.2006, p. 53](http://publications.europa.eu/resource/oj/JOL_2006_320_R_TOC).
-
-> [(^35^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc35-L_2011054PT.01000101-E0035) [JO L 226 de 23.8.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_226_R_TOC).
-
-> [(^36^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc36-L_2011054PT.01000101-E0036) [JO L 39 de 10.2.2009, p. 12](http://publications.europa.eu/resource/oj/JOL_2009_039_R_TOC).
-
-> [(^37^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc37-L_2011054PT.01000101-E0037) [JO L 190 de 12.7.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_190_R_TOC).
-
-> [(^38^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc38-L_2011054PT.01000101-E0038) [JO L 296 de 12.11.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_296_R_TOC).
-
-> [(^39^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc39-L_2011054PT.01000101-E0039) [JO L 21 de 28.1.2004, p. 11](http://publications.europa.eu/resource/oj/JOL_2004_021_R_TOC).
-
-> [(^40^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc40-L_2011054PT.01000101-E0040) [JO L 13 de 16.1.1997, p. 28](http://publications.europa.eu/resource/oj/JOL_1997_013_R_TOC).
-
-> [(^41^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc41-L_2011054PT.01000101-E0041) [JO L 165 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_165_R_TOC).
-
-> [(^42^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc42-L_2011054PT.01000101-E0042) [JO L 117 de 13.5.2003, p. 14](http://publications.europa.eu/resource/oj/JOL_2003_117_R_TOC).
-
-> [(^43^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc43-L_2011054PT.01000101-E0043) [JO L 117 de 13.5.2003, p. 32](http://publications.europa.eu/resource/oj/JOL_2003_117_R_TOC).
-
-> [(^44^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc44-L_2011054PT.01000101-E0044) [JO L 117 de 13.5.2003, p. 37](http://publications.europa.eu/resource/oj/JOL_2003_117_R_TOC).
-
-> [(^45^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc45-L_2011054PT.01000101-E0045) [JO L 16 de 20.1.2005, p. 46](http://publications.europa.eu/resource/oj/JOL_2005_016_R_TOC).
-
-> [(^46^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc46-L_2011054PT.01000101-E0046) [JO L 19 de 21.1.2005, p. 27](http://publications.europa.eu/resource/oj/JOL_2005_019_R_TOC).
-
-> [(^47^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc47-L_2011054PT.01000101-E0047) [JO L 29 de 2.2.2006, p. 31](http://publications.europa.eu/resource/oj/JOL_2006_029_R_TOC).
-
-> [(^48^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc48-L_2011054PT.01000101-E0048) [JO L 215 de 5.8.2006, p. 10](http://publications.europa.eu/resource/oj/JOL_2006_215_R_TOC).
-
-> [(^49^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc49-L_2011054PT.01000101-E0049) [JO L 379 de 28.12.2006, p. 98](http://publications.europa.eu/resource/oj/JOL_2006_379_R_TOC).
-
-> [(^50^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc50-L_2011054PT.01000101-E0050) [JO L 162 de 30.4.2004, p. 62](http://publications.europa.eu/resource/oj/JOL_2004_162_R_TOC).
-
-> [(^51^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc51-L_2011054PT.01000101-E0051) [JO L 151 de 30.4.2004, p. 11](http://publications.europa.eu/resource/oj/JOL_2004_151_R_TOC).
-
-> [(^52^)](http://publications.europa.eu/resource/cellar/6bc4ac56-89ff-4461-8c01-68069ce763fa.0009.03/DOC_1#ntc52-L_2011054PT.01000101-E0052) [JO L 32 de 4.2.2006, p. 13](http://publications.europa.eu/resource/oj/JOL_2006_032_R_TOC).
+> ([^*3^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0014)) HTST = Pasteurização de curta duração a alta temperatura de 72 °C durante pelo menos 15 segundos ou efeito de pasteurização equivalente que conduza a uma reacção negativa no teste da fosfatase.

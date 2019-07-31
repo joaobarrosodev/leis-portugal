@@ -14,4 +14,12 @@ e) Lã e pêlo que cumpram os requisitos específicos relativos ao ponto final d
 
 f) Penas e penugem que cumpram os requisitos específicos relativos ao ponto final desses produtos, previstos no anexo XIII, capítulo VII, ponto C;
 
-g) Peles com pêlo que cumpram as condições do anexo XIII, capítulo VIII.
+g) Peles com pêlo que cumpram os requisitos específicos relativos ao ponto final desse produto, previstos no anexo XIII, capítulo VIII;
+
+h) Óleo de peixe para a produção de medicamentos que cumpra os requisitos específicos relativos ao ponto final desse produto, previstos no anexo XIII, capítulo XIII;
+
+i) Gasolina e combustíveis que cumpram os requisitos específicos aplicáveis aos produtos do processo catalítico multifaseado para a produção de combustíveis renováveis, previstos no anexo IV, capítulo IV, secção 3, ponto 2, alínea c);
+
+j) Produtos oleoquímicos derivados de gorduras animais fundidas e que satisfazem os requisitos enunciados no anexo XIII, capítulo XI;
+
+k) Gasóleo renovável, combustível para motores a jato renovável, propano renovável e gasolina renovável que cumpram os requisitos específicos aplicáveis aos produtos do hidrotratamento catalítico multifaseado para a produção de combustíveis renováveis previstos no anexo IV, capítulo IV, secção 3, ponto 2, alínea f).

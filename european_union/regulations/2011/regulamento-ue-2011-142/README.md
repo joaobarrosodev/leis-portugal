@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-02-26 | Regulamento (UE) n. ° 142/2011 da Comissão, de 25 de Fevereiro de 2011 |
+| 2019-07-31 | REGULAMENTO (UE) N. o 749/2011 e mais 16 atos |
