@@ -1,0 +1,7 @@
+###### Artigo 13.º-C — Disposições gerais relativas aos procedimentos em linha
+
+1. A presente diretiva não prejudica a aplicação das legislações nacionais que, de acordo com os sistemas e tradições jurídicas dos Estados-Membros, designem qualquer autoridade, pessoa ou órgão competente ao abrigo do direito nacional para tratar qualquer aspeto da constituição de sociedades em linha, com o registo de sucursais em linha e com a apresentação em linha de documentos e informações.
+
+2. A presente diretiva também não prejudica os procedimentos e requisitos previstos no direito nacional, incluindo os que dizem respeito aos procedimentos legais de elaboração dos atos constitutivos, desde que continuem a ser possíveis a constituição em linha de uma sociedade, conforme referida no artigo 13.º-G, o registo em linha de uma sucursal, conforme referido no artigo 28.º-A, e a apresentação em linha de documentos e informações, conforme referida nos artigos 13.º-J e 28.º-B.
+
+3. Os requisitos do direito nacional aplicável em matéria de autenticidade, exatidão, fiabilidade, credibilidade e forma jurídica adequada dos documentos ou das informações apresentadas não são afetados pela presente diretiva, desde que continuem a ser possíveis a constituição em linha de uma sociedade, conforme referida no artigo 13.º-G, o registo em linha de uma sucursal, conforme referido no artigo 28.º-A, e a apresentação em linha de documentos e informações, conforme referida nos artigos 13.º-J e 28.º-B.

@@ -1,0 +1,3 @@
+###### Artigo 152.º — Responsabilidade civil dos membros dos órgãos de administração ou de direção da sociedade cindida
+
+As legislações dos Estados-Membros regularão, pelo menos, a responsabilidade civil dos membros dos órgãos de administração ou de direção da sociedade cindida para com os acionistas desta sociedade, decorrente das irregularidades cometidas por membros desses órgãos na preparação e na realização da cisão, bem como a responsabilidade civil dos peritos encarregados de elaborar para essa sociedade o relatório previsto no artigo 142.º decorrente de irregularidades cometidas por esses peritos no exercício das suas funções.

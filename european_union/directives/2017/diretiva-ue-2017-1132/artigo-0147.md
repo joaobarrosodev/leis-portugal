@@ -1,0 +1,3 @@
+###### Artigo 147.º — Proteção dos portadores de títulos que não sejam ações, dotados de direitos especiais
+
+Os portadores de títulos que não sejam ações, dotados de direitos especiais, beneficiam, nas sociedades beneficiárias contra as quais estes títulos podem ser invocados, nos termos do projeto de cisão, de direitos, pelo menos, equivalentes àqueles de que beneficiavam na sociedade cindida, salvo se a modificação destes direitos tiver sido aprovada por uma assembleia dos portadores desses títulos, no caso de a lei nacional prever uma tal assembleia, ou pelos portadores destes títulos individualmente, ou ainda se estes portadores tiverem o direito de obter da sociedade beneficiária o resgate dos seus títulos.

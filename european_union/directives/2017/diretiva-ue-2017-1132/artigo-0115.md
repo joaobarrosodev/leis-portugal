@@ -1,0 +1,3 @@
+###### Artigo 115.º — Transferência do conjunto do património ativo e passivo de uma ou várias sociedades para outra sociedade titular de 90 % ou mais das respetivas ações
+
+Os Estados-Membros podem aplicar os artigos 113.º e 114.º a operações pelas quais uma ou várias sociedades se dissolvem sem liquidação e transferem o conjunto do seu património ativo e passivo para outra sociedade se 90 % ou mais, mas não a totalidade, das ações e dos outros títulos referidos no artigo 113.º da sociedade ou sociedades incorporadas pertencerem à sociedade incorporante e/ou a pessoas que detenham essas ações e esses títulos em nome próprio mas por conta desta sociedade.

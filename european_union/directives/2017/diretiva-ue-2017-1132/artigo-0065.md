@@ -1,0 +1,3 @@
+###### Artigo 65.º — Garantias adicionais em caso de operações com partes relacionadas
+
+Quando membros individuais do órgão de administração ou de direção da sociedade que seja parte numa operação prevista no artigo 64.º, n.º 1, da presente diretiva, ou do órgão de administração ou de direção de uma empresa-mãe na aceção do artigo 22.º da Diretiva 2013/34/UE, ou a própria empresa-mãe, ou pessoas agindo em nome próprio, mas por conta dos membros desses órgãos ou dessa empresa, forem contrapartes numa tal operação, os Estados-Membros devem assegurar, através de garantias adequadas, que essa operação não é contrária aos interesses da sociedade.

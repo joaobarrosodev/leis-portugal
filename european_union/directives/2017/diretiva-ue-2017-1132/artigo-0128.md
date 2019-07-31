@@ -1,0 +1,5 @@
+###### Artigo 128.º — Fiscalização da legalidade da fusão transfronteiriça
+
+1. Cada Estado-Membro designa o tribunal, o notário ou outra autoridade competente para fiscalizar a legalidade da fusão transfronteiriça no que diz respeito à parte do processo respeitante à finalização da fusão e, se for caso disso, à constituição de uma nova sociedade resultante da fusão transfronteiriça, quando a sociedade resultante da fusão estiver abrangida pela sua legislação nacional. Esta entidade verifica, em especial, se as sociedades objeto de fusão aprovaram, nos mesmos termos, o projeto comum de fusão transfronteiriça e, se for caso disso, se as disposições relativas à participação dos trabalhadores foram fixadas de acordo com o artigo 133.º.
+
+2. Para efeitos do n.º 1, cada sociedade objeto de fusão enviará, para o efeito, à entidade competente referida no n.º 1 o certificado previsto no artigo 127.º, n.º 2, no prazo de seis meses a contar da data da sua emissão, juntamente com o projeto comum de fusão transfronteiriça, aprovado pela assembleia geral mencionada no artigo 126.º.
