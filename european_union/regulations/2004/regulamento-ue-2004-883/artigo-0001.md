@@ -38,6 +38,8 @@ m) «Autoridade competente», em relação a cada Estado-Membro, o ministro, os 
 
 n) «Comissão Administrativa», a comissão referida no artigo 71.º;
 
+n-A) «Autoridade Europeia do Trabalho», a entidade instituída pelo Regulamento (UE) 2019/1149 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/296c9322-ca95-11e9-992f-01aa75ed71a1.0019.03/DOC_1#E0001)) a que se refere o artigo 74.º-A;
+
 o) «Regulamento de aplicação», o regulamento referido no artigo 89.º;
 
 p) «Instituição», em relação a cada Estado-Membro, o organismo ou a autoridade responsável pela aplicação da totalidade ou de parte da legislação;

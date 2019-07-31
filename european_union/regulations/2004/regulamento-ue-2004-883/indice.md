@@ -218,6 +218,8 @@
 
 [Artigo 74.º — Comissão de Contas](artigo-0074.md)
 
+[Artigo 74.º-A — Autoridade Europeia do Trabalho](artigo-0074-a.md)
+
 [Artigo 75.º — Comité Consultivo para a Coordenação dos Sistemas de Segurança Social](artigo-0075.md)
 
 ## TÍTULO V
@@ -692,12 +694,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0001)) JO L 124 de 20.5.2003, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/296c9322-ca95-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) 2019/1149 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que institui uma Autoridade Europeia do Trabalho, altera os Regulamentos (CE) n.º 883/2004, (UE) n.º 492/2011 e (UE) 2016/589 e revoga a Decisão (UE) 2016/344 (JO L 186 de 11.7.2019, p. 21).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0002)) JO L 160 de 20.6.1985, p. 7.
+> ([^2^](http://publications.europa.eu/resource/cellar/296c9322-ca95-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 124 de 20.5.2003, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0003)) JO L 1 de 3.1.1994, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/296c9322-ca95-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 160 de 20.6.1985, p. 7.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0004)) JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
+> ([^4^](http://publications.europa.eu/resource/cellar/296c9322-ca95-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 1 de 3.1.1994, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/32f828ff-ffe5-4c9f-88df-2a38e976cbf2.0015.02/DOC_1#src.E0005)) JO L 209 de 25.7.1998, p. 46.
+> ([^5^](http://publications.europa.eu/resource/cellar/296c9322-ca95-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 114 de 30.4.2002, p. 76. Acordo com a última redacção que lhe foi dada pela Decisão n.º 2/2003 do Comité UE-Suíça (JO L 187 de 26.7.2003, p. 55).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/296c9322-ca95-11e9-992f-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 209 de 25.7.1998, p. 46.
