@@ -1,7 +1,5 @@
 ## Anexo I — (a que se refere o artigo 2.º)
 
-«ANEXO I
-
 Lista de produtos relacionados com a defesa
 
 Nota 1. - Os termos entre "aspas" são termos definidos. Ver as 'Definições dos termos empregues na presente lista' no anexo à presente lista.
@@ -1669,6 +1667,8 @@ Notas técnicas
 2 - A 'assistência técnica' pode assumir formas como instruções, técnicas, formação, conhecimentos práticos e serviços de consultoria. A 'assistência técnica' pode incluir a transferência de 'dados técnicos'.
 
 ML10 - "Veículo aéreo não tripulado" ("UAV") - Qualquer "aeronave" capaz de iniciar um voo e de manter um voo e uma navegação controlados sem presença humana a bordo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 98/2019 - Diário da República n.º 144/2019, Série I de 2019-07-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/98-2019-123578707), em vigor a partir de 2019-07-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 9/2018 - Diário da República n.º 30/2018, Série I de 2018-02-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/9-2018-114682826), em vigor a partir de 2018-02-13
 
