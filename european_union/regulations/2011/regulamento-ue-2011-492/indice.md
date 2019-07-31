@@ -118,10 +118,16 @@
 
 [Artigo 42.º](artigo-0042.md)
 
-[ANEXO I](anexo-i/anexo.md)
+## ANEXO I
 
-[ANEXO II](anexo-ii/anexo.md)
+[REGULAMENTO REVOGADO COM A LISTA DAS SUCESSIVAS ALTERAÇÕES](anexo-i/regulamento-revogado-com-a-lista-das-sucessivas-alteracoes.md)
+
+## ANEXO II
+
+[Tabela de correspondência](anexo-ii/tabela-de-correspondencia.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/aa50387f-e74a-4ee2-8697-442e42eeb671.0016.02/DOC_1#src.E0001)) JO L 255 de 30.9.2005, p. 22.
+> ([^1^](http://publications.europa.eu/resource/cellar/562cecf5-db97-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 255 de 30.9.2005, p. 22.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/562cecf5-db97-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) 2019/1149 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que institui uma Autoridade Europeia do Trabalho, altera os Regulamentos (CE) n.º 883/2004, (UE) n.º 492/2011 e (UE) 2016/589 e revoga a Decisão (UE) 2016/344 (JO L 186 de 11.7.2019, p. 21).

@@ -1,4 +1,4 @@
-## ANEXO I
+### REGULAMENTO REVOGADO COM A LISTA DAS SUCESSIVAS ALTERAÇÕES
 
 Regulamento (CEE) n.º 1612/68 do Conselho (JO L 257 de 19.10.1968, p. 2).
 

@@ -1,4 +1,4 @@
-## ANEXO II
+### Tabela de correspondência
 
 Regulamento (CEE) n.º 1612/68 Presente regulamento
 
