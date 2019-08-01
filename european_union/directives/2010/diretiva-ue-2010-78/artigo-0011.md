@@ -4,7 +4,7 @@ A Directiva 2009/65/CE é alterada do seguinte modo:
 
 1. Ao artigo 5.º é aditado o seguinte número:
 
-«8. A fim de assegurar uma harmonização coerente do presente artigo, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada “ESMA”) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^*14^](http://publications.europa.eu/resource/cellar/82eaee08-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0021)) pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as informações a prestar às autoridades competentes no pedido de autorização de um OICVM.
+«8. A fim de assegurar uma harmonização coerente do presente artigo, a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados) (a seguir designada “ESMA”) criada pelo Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/c9cb10f2-dbb6-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0021)) pode elaborar projectos de normas técnicas de regulamentação destinadas a especificar as informações a prestar às autoridades competentes no pedido de autorização de um OICVM.
 
 É delegado na Comissão o poder de adoptar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
@@ -186,7 +186,7 @@ b) É aditado o seguinte número:
 
 a) Ao n.º 1 é aditado o seguinte parágrafo:
 
-«As autoridades nacionais competentes devem assegurar que, relativamente a todas as sociedades gestoras ou empresas de investimento cuja supervisão está a seu cargo, todas as informações obtidas nos termos do terceiro parágrafo sejam acessíveis à ESMA nos termos do artigo 35.º do Regulamento (UE) n.º 1095/2010 e ao Comité Europeu do Risco Sistémico (a seguir designado “ESRB”) criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico ([^*15^](http://publications.europa.eu/resource/cellar/82eaee08-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0022)) nos termos do artigo 15.º desse regulamento para efeitos de monitorização dos riscos sistémicos a nível da União.
+«As autoridades nacionais competentes devem assegurar que, relativamente a todas as sociedades gestoras ou empresas de investimento cuja supervisão está a seu cargo, todas as informações obtidas nos termos do terceiro parágrafo sejam acessíveis à ESMA nos termos do artigo 35.º do Regulamento (UE) n.º 1095/2010 e ao Comité Europeu do Risco Sistémico (a seguir designado “ESRB”) criado pelo Regulamento (UE) n.º 1092/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010, relativo à supervisão macroprudencial do sistema financeiro na União Europeia e que cria o Comité Europeu do Risco Sistémico ([^*9^](http://publications.europa.eu/resource/cellar/c9cb10f2-dbb6-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0022)) nos termos do artigo 15.º desse regulamento para efeitos de monitorização dos riscos sistémicos a nível da União.
 
 b) O n.º 4 passa a ter a seguinte redacção:
 
@@ -366,7 +366,7 @@ a) No n.º 2, o primeiro parágrafo passa a ter a seguinte redacção:
 
 b) Ao n.º 5 é aditada a seguinte alínea:
 
-«d) A ESMA, a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^*16^](http://publications.europa.eu/resource/cellar/82eaee08-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0023)), a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^*17^](http://publications.europa.eu/resource/cellar/82eaee08-b29b-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0024)) e o ESRB.
+«d) A ESMA, a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) criada pelo Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho ([^*10^](http://publications.europa.eu/resource/cellar/c9cb10f2-dbb6-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0023)), a Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma) criada pelo Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho ([^*11^](http://publications.europa.eu/resource/cellar/c9cb10f2-dbb6-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0024)) e o ESRB.
 
 34. O artigo 103.º é alterado do seguinte modo:
 
