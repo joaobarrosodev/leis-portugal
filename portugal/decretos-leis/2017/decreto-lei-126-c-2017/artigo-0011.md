@@ -2,7 +2,7 @@
 
 1 - Para além da remuneração da entidade gestora, o Fundo pode ainda suportar os seguintes encargos associados à sua administração:
 
-a) Remuneração dos membros do comité de investimento, do revisor oficial de contas e do auditor;
+a) Remuneração dos membros do comité de investimento estabelecida no n.º 3 do artigo 7.º, bem como do revisor oficial de contas e do auditor;
 
 b) Custos com os investimentos e desinvestimentos dos capitais, incluindo despesas associadas ao funcionamento do comité de investimento, à divulgação e comunicação do Fundo, a operações de análise e avaliação de empresas (due diligence) e à formalização das operações de investimento ou dos desinvestimentos;
 
@@ -10,4 +10,6 @@ c) Custos operacionais com a gestão, incluindo custos judiciais, com publicidad
 
 d) Custos com consultores legais, financeiros e fiscais, incluindo custos associados ao contencioso em que o Fundo seja parte.
 
-2 - Os encargos supra enumerados estão sujeitos a aprovação prévia dos membros do Governo responsáveis pelas áreas do desenvolvimento e coesão e da economia.
+2 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2019 - Diário da República n.º 145/2019, Série I de 2019-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2019-123610184), em vigor a partir de 2019-08-01

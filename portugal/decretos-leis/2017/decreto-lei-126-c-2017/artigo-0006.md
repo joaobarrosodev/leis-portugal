@@ -12,7 +12,7 @@ d) Um representante de cada um dos programas operacionais financiadores por via 
 
 e) Um representante da entidade gestora;
 
-f) Um representante da Agência para a Competitividade e Inovação, I. P.;
+f) Designar, sob proposta da entidade gestora, o revisor oficial de contas e o auditor, aprovando os termos e condições da respetiva contratação;
 
 g) Um representante da Agência para o Investimento e Comércio Externo de Portugal, E. P. E.
 
@@ -47,3 +47,5 @@ g) Aprovar, sob proposta do comité de investimento, as operações que envolvam
 9 - O conselho geral apenas pode deliberar validamente quando estiver presente ou representada a maioria dos seus membros, sendo as deliberações tomadas por maioria absoluta de votos expressos, cabendo ao presidente, ou a quem o substituir, voto de qualidade.
 
 10 - Qualquer membro pode fazer-se representar por outro membro do conselho geral, mediante carta dirigida ao presidente, válida apenas para a reunião a que respeita.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 99/2019 - Diário da República n.º 145/2019, Série I de 2019-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/99-2019-123610184), em vigor a partir de 2019-08-01
