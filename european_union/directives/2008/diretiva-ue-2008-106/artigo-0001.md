@@ -83,3 +83,11 @@ Para efeitos da presente directiva, entende-se por:
 41. «Marítimo qualificado da máquina», um marítimo da mestrança e marinhagem qualificado nos termos do disposto no capítulo III do Anexo I.
 
 42. «Marítimo eletrotécnico», um marítimo da mestrança e marinhagem qualificado nos termos do capítulo III do Anexo I.
+
+43. «Estado-Membro de acolhimento», o Estado-Membro junto do qual os marítimos solicitam a aceitação ou o reconhecimento dos seus certificados de competência, dos seus certificados de qualificação e das suas provas documentais.
+
+44. «Código IGF», o Código Internacional para a Segurança dos Navios que utilizam Gases ou outros Combustíveis com Baixo Ponto de Inflamação, conforme definido na regra SOLAS 74 II-1/2.29.
+
+45. «Código Polar», o Código Internacional para os Navios que Operam em Águas Polares, conforme definido na regra SOLAS 74 XIV/1.1.
+
+46. «Águas polares», águas do Ártico e/ou da Antártida, como definidas nas regras SOLAS 74 XIV/1.2 a XIV/1.4.

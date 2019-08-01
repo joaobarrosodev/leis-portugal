@@ -1,6 +1,6 @@
 ###### Artigo 25.º-A — Informações para fins estatísticos
 
-1. Os Estados-Membros comunicam à Comissão as informações enumeradas no Anexo V apenas para efeitos de análise estatística. Essas informações não podem ser utilizadas para fins administrativos, jurídicos ou de verificação, e destinam-se a utilização exclusiva dos Estados-Membros e da Comissão na elaboração de políticas.
+1. Os Estados-Membros comunicam à Comissão as informações referidas no anexo V para efeitos do artigo 20.º, n.º 8, e do artigo 21.º, n.º 2, e para serem utilizadas pelos Estados-Membros e pela Comissão na elaboração de políticas.
 
 2. Essas informações devem ser fornecidas pelos Estados-Membros à Comissão, anualmente e em formato eletrónico, e devem incluir as informações registadas até 31 de dezembro do ano anterior. Os Estados-Membros conservam todos os direitos de propriedade sobre as informações sob a forma de dados não tratados. As estatísticas elaboradas com base nessas informações são facultadas ao público em conformidade com as disposições em matéria de transparência e proteção das informações previstas no artigo 4.º do Regulamento (CE) n.º 1406/2002.
 

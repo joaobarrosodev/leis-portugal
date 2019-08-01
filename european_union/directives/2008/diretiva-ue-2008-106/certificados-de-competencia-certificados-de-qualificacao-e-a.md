@@ -34,7 +34,7 @@ d) Caducam logo que os certificados de competência ou os certificados de qualif
 
 9. Os Estados-Membros podem utilizar um modelo diferente do reproduzido na secção A/I-2 do Código NFCSQ desde que sejam prestadas, pelo menos, as informações exigidas em caracteres latinos e numeração árabe, tendo em conta as variantes permitidas pela referida secção.
 
-10. Sem prejuízo do disposto no n.º 7 do artigo 19.º, os certificados exigidos pela presente directiva devem estar disponíveis, na sua forma original, a bordo dos navios em que os seus titulares prestem serviço.
+10. Sem prejuízo do disposto no artigo 19.º, n.º 7, os certificados exigidos pela presente diretiva estão disponíveis, na sua forma original, a bordo dos navios em que os seus titulares prestem serviço, em cópia em papel ou em suporte digital, e a respetiva autenticidade e validade podem ser verificadas pelo procedimento previsto no n.º 12, alínea b), do presente artigo.
 
 11. Os candidatos à obtenção de certificados devem fornecer prova satisfatória:
 
@@ -56,4 +56,4 @@ a) Manter um registo ou registos de todos os certificados de competência, de to
 
 b) Disponibilizar informações sobre a situação dos certificados de competência, das autenticações e das dispensas aos outros Estados-Membros, ou a outras Partes na Convenção STCW, e às companhias que solicitem a verificação da autenticidade e validade dos certificados de competência e/ou dos certificados emitidos a comandantes e oficiais nos termos das regras V/1-1 e V/1-2 do Anexo I que lhes sejam apresentados por marítimos para efeitos de reconhecimento, ao abrigo da regra I/10 da Convenção STCW, ou para obtenção de emprego a bordo de um navio.
 
-13. A partir de 1 de janeiro de 2017, as informações a prestar nos termos do disposto no n.º 12, alínea b), devem ser disponibilizadas por via eletrónica.
+13. Sempre que entrarem em vigor alterações relevantes da Convenção STCW e da Parte A do Código STCW relativas aos certificados digitais dos marítimos, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 27.º-A, a fim de alterar a presente diretiva, através do alinhamento de todas as disposições relevantes por essas alterações da Convenção STCW e da Parte A do Código STCW para digitalizar os certificados e as autenticações dos marítimos.

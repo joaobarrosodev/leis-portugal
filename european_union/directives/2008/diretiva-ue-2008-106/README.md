@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-12-03 | Directiva 2008/106/CE do Parlamento Europeu e do Conselho, de 19 de Novembro de 2008 |
 | 2013-01-03 | DIRETIVA 2012/35/UE |
+| 2019-08-01 | DIRETIVA (UE) 2019/1159 |

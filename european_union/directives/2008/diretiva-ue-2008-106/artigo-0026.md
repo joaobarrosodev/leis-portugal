@@ -1,7 +1,3 @@
-###### Artigo 26.º — Relatórios
+###### Artigo 26.º — Relatório de avaliação
 
-1. Até 14 de Dezembro de 2008, a Comissão deve apresentar ao Parlamento Europeu e ao Conselho um relatório de avaliação com base numa análise e numa avaliação exaustivas das disposições da Convenção NFCSQ, da sua aplicação e dos conhecimentos adquiridos sobre a correlação entre a segurança e o nível de formação das tripulações.
-
-2. Até 20 de Outubro de 2010, a Comissão deve apresentar ao Parlamento Europeu e ao Conselho um relatório de avaliação elaborado com base nas informações obtidas ao abrigo do artigo 25.º
-
-No relatório, a Comissão deve analisar o cumprimento do disposto na presente directiva pelos Estados-Membros e, sempre que for necessário, apresentar propostas de medidas adicionais.
+Até 2 de agosto de 2024, a Comissão apresenta ao Parlamento Europeu e ao Conselho um relatório de avaliação, que inclui sugestões de ações de acompanhamento a tomar à luz dessa avaliação. Nesse relatório de avaliação, a Comissão analisa a aplicação do regime de reconhecimento mútuo dos certificados dos marítimos emitidos pelos Estados-Membros e a evolução em matéria de certificados digitais para marítimos a nível internacional. A Comissão avalia também a evolução da situação no que respeita a uma futura consideração dos Diplomas Europeus de Excelência Marítima, assente nas recomendações apresentadas pelos parceiros sociais.

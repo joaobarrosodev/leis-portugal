@@ -14,6 +14,8 @@
 
 [Artigo 5.º-A — Informações a prestar à Comissão](artigo-0005-a.md)
 
+[Artigo 5.º-B — Reconhecimento mútuo dos certificados dos marítimos emitidos pelos Estados-Membros](artigo-0005-b.md)
+
 [Artigo 6.º — Requisitos de formação](artigo-0006.md)
 
 [Artigo 7.º — Princípios que regulam as viagens costeiras](artigo-0007.md)
@@ -60,9 +62,9 @@
 
 [Artigo 25.º-A — Informações para fins estatísticos](artigo-0025-a.md)
 
-[Artigo 26.º — Relatórios](artigo-0026.md)
+[Artigo 26.º — Relatório de avaliação](artigo-0026.md)
 
-[Artigo 27.º](artigo-0027.md)
+[Artigo 27.º — Alteração](artigo-0027.md)
 
 [Artigo 27.º-A — Exercício da delegação](artigo-0027-a.md)
 
@@ -128,24 +130,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0001)) JO C 151 de 17.6.2008, p. 35.
+> ([^1^](http://publications.europa.eu/resource/cellar/d091619b-be6a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 324 de 29.11.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 17 de Junho de 2008 (ainda não publicado no Jornal Oficial) e Decisão do Conselho de 20 de Outubro de 2008.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0003)) JO L 136 de 18.5.2001, p. 17.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0004)) Ver parte A do anexo III.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0005)) JO L 255 de 30.9.2005, p. 22.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0006)) JO L 167 de 2.7.1999, p. 33.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0007)) JO L 208 de 5.8.2002, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0008)) JO L 157 de 7.7.1995, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0010)) JO L 324 de 29.11.2002, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/38a86df5-3692-4de2-acbe-b8cb23d1ad11.0018.03/DOC_1#src.E0011)) JO L 55 de 28.2.2011, p. 13.
+> ([^2^](http://publications.europa.eu/resource/cellar/d091619b-be6a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 55 de 28.2.2011, p. 13.
