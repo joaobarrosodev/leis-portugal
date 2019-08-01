@@ -1,23 +1,15 @@
-###### Artigo 5.º — Compra de veículos de transporte rodoviário não poluentes e energeticamente eficientes
+###### Artigo 5.º — Objetivos mínimos em matéria de contratação pública
 
-1. Os Estados-Membros asseguram que, a partir de 4 de Dezembro de 2010, todos os poderes públicos, entidades adjudicantes e operadores a que se refere o artigo 3.º, ao comprarem veículos de transporte rodoviário, tenham em conta os impactos operacionais energético e ambiental durante o tempo de vida referidos no n.º 2 e apliquem pelo menos uma das opções constantes do n.º 3.
+1. Os Estados-Membros devem assegurar que a contratação pública de veículos e serviços a que se refere o artigo 3.º, cumpre os objetivos mínimos em matéria de contratação pública para os veículos ligeiros não poluentes previstos no quadro 3 do anexo e, para os veículos pesados não poluentes previstos no quadro 4 do anexo. Esses objetivos são expressos como percentagens mínimas de veículos não poluentes no número total de veículos de transporte rodoviário abrangidos pelo conjunto de todos os contratos a que se refere o artigo 3.º, adjudicados entre 2 de agosto de 2021 e 31 de dezembro de 2025, para o primeiro período de referência, e entre 1 de janeiro de 2026 e 31 de dezembro de 2030, para o segundo período de referência.
 
-2. Os impactos energético e ambiental de exploração a considerar incluem pelo menos:
+2. Para efeitos do cálculo dos objetivos mínimos em matéria de contratação pública, a data a ter em conta é a data de conclusão do procedimento de contratação pública, mediante a atribuição do contrato.
 
-a) Consumo de energia;
+3. Os veículos que cumpram a definição de veículo não poluente na aceção do artigo 4.º, ponto 4, ou de veículo pesado com nível nulo de emissões na aceção do artigo 4.º, ponto 5, em resultado de adaptação podem ser contabilizados como veículos não poluentes ou veículos pesados com nível nulo de emissões, respetivamente, para efeitos de cumprimento dos objetivos mínimos em matéria de contratação pública.
 
-b) Emissões de CO2; e
+4. No caso dos contratos a que se refere o artigo 3.º, n.º 1, alínea a), o número de veículos de transporte rodoviário objeto de compra, aluguer, locação financeira ou locação-venda no âmbito de cada contrato deve ser tido em conta para efeitos da avaliação do cumprimento dos objetivos mínimos em matéria de contratação pública.
 
-c) Emissões de NOx, NMHC e partículas.
+5. No caso dos contratos a que se refere o artigo 3.º, n.º 1, alíneas b) e c), o número de veículos de transporte rodoviário utilizados para a prestação de serviços abrangidos por cada contrato deve ser tido em conta para efeitos da avaliação do cumprimento dos objetivos mínimos em matéria de contratação pública.
 
-Além dos impactos energético e ambiental de exploração referidos no primeiro parágrafo, os poderes públicos, entidades adjudicantes e operadores podem também ter em conta outros impactos ambientais.
+6. Caso não sejam adotados novos objetivos para o período após 1 de janeiro de 2030, os objetivos fixados para o segundo período de referência continuam a ser aplicáveis e são calculados nos termos dos n.ºs 1 a 5, para períodos subsequentes de cinco anos.
 
-3. Os requisitos dos n.ºs 1 e 2 devem ser cumpridos de acordo com as seguintes opções:
-
-a) Fixar especificações técnicas para o desempenho energético e ambiental na documentação de compra de veículos de transporte rodoviário relativas a cada um dos impactos considerados, bem como a quaisquer outros impactos ambientais; ou
-
-b) Ter em consideração os impactos energético e ambiental na decisão de compra, sendo que: — nos casos em que é aplicado um processo de concurso público, se utilizam os referidos impactos como critérios de adjudicação, e — nos casos em que os referidos impactos são quantificados monetariamente para serem tidos em conta na decisão de aquisição, se utiliza o método previsto no artigo 6.º.
-
-— nos casos em que é aplicado um processo de concurso público, se utilizam os referidos impactos como critérios de adjudicação, e
-
-— nos casos em que os referidos impactos são quantificados monetariamente para serem tidos em conta na decisão de aquisição, se utiliza o método previsto no artigo 6.º.
+7. Os Estados-Membros podem aplicar ou autorizar as suas autoridades adjudicantes ou entidades adjudicantes a aplicar objetivos nacionais superiores ou requisitos mais rigorosos do que os referidos no anexo.
