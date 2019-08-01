@@ -1,7 +1,5 @@
 ## ANEXO
 
-1-metilciclopropeno
-
 8-hidroxiquinolina
 
 aclonifena
