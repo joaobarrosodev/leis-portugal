@@ -1,5 +1,15 @@
 ###### Artigo 12.º — Mudança de fogo arrendado
 
-1 - Ocorrendo subocupação do fogo arrendado, como tal definida no regulamento previsto no artigo 5.º deste diploma, e não tendo o arrendatário concorrido a um fogo compatível com a dimensão do seu agregado familiar, pode ser-lhe determinada a mudança para outro de tipologia mais adequada, o qual deve situar-se na mesma localidade, excepto se o arrendatário anuir a outra localização, havendo lugar à alteração da renda contratual se a fixada para o novo fogo for inferior à anteriormente paga.
+1 - Ocorrendo subocupação do fogo arrendado, nos termos do n.º 2 do artigo 15.º da Lei n.º 81/2014, de 19 de dezembro, na sua redação atual, e não tendo o arrendatário concorrido a um fogo compatível com a dimensão do seu agregado familiar, pode ser-lhe determinada a mudança para outro de tipologia mais adequada, o qual deve situar-se na mesma localidade, exceto se o arrendatário manifestar concordância com outra localização, havendo lugar à alteração da renda contratual, que é calculada de acordo com o previsto no artigo 14.º do presente diploma.
 
-2 - A mudança de fogo prevista no número anterior é determinada por deliberação do conselho de direcção do IASFA e efectuada a expensas do Instituto, desde que o arrendatário apresente orçamento da mesma a aprovação prévia.
+2 - A mudança de fogo nos casos previstos no número anterior é determinada pelo conselho diretivo do IASFA e efetuada a expensas do IASFA.
+
+3 - Pode ser autorizada a mudança de fogo a requerimento do arrendatário nos casos de:
+
+a) Doença do arrendatário ou de familiar que com ele resida, que condicione permanentemente, de forma comprovada, a sua mobilidade ou capacidade de locomoção, desde que de tal mudança não advenha prejuízo, quer para o IASFA quer para eventuais concorrentes em concursos abertos;
+
+b) Sobreocupação do fogo, considerando a adequação de tipologia nos termos do n.º 2 do artigo 15.º da Lei n.º 81/2014, de 19 de dezembro, na sua redação atual, desde que de tal mudança não advenha prejuízo, quer para o IASFA quer para eventuais concorrentes em concursos abertos.
+
+4 - As mudanças referidas no número anterior são efetuadas a expensas do arrendatário, cabendo-lhe igualmente suportar o pagamento de quaisquer obras que se mostrem necessárias, desde que aprovadas previamente pelo conselho diretivo do IASFA.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2019-122728685), em vigor a partir de 2019-08-01

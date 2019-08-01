@@ -14,6 +14,8 @@
 
 [Artigo 4.º — Modalidades dos concursos](artigo-0004.md)
 
+[Artigo 4.º-A — Concursos para casas devolutas carecidas de obras](artigo-0004-a.md)
+
 [Artigo 5.º — Regulamentação](artigo-0005.md)
 
 ### Capítulo III — Arrendamento
@@ -38,11 +40,13 @@
 
 [Artigo 13.º — Conversão de habitação temporária em definitiva](artigo-0013.md)
 
-#### Secção III — Fixação e actualização das rendas
+#### Secção III — Fixação, atualização e revisão das rendas
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 83/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2019-122728685), em vigor a partir de 2019-08-01
 
 [Artigo 14.º — Fixação da renda contratual](artigo-0014.md)
 
-[Artigo 15.º — Actualização da renda](artigo-0015.md)
+[Artigo 15.º — Atualização e revisão da renda](artigo-0015.md)
 
 [Artigo 16.º — Pagamento das rendas](artigo-0016.md)
 
@@ -51,3 +55,5 @@
 [Artigo 17.º — Correcção extraordinária da renda](artigo-0017.md)
 
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
+
+[Assinatura](assinatura.md)

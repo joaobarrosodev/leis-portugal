@@ -15,3 +15,5 @@ d) Idade superior a 50 anos, ter sempre residido com o arrendatário e auferir m
 3 - As autorizações previstas no n.º 1 deste artigo são concedidas por um ano e renováveis por igual período, enquanto se comprove a manutenção de qualquer das situações ali referidas, salvo, nos casos previstos nas alíneas a), c) e d), quando tenha sido oferecida, sem aumento de encargos para os interessados, a possibilidade de internamento ou alojamento em estabelecimentos adequados.
 
 4 - A renovação da autorização não terá lugar se o interessado não fizer prova de que se mantêm as circunstâncias que determinaram a concessão da autorização até 30 dias antes do seu termo.
+
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 83/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2019-122728685), em vigor a partir de 2019-08-01

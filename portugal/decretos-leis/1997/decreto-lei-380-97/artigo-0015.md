@@ -1,7 +1,9 @@
-###### Artigo 15.º — Actualização da renda
+###### Artigo 15.º — Atualização e revisão da renda
 
-1 - O valor das rendas é automaticamente actualizado sempre que ocorram alterações na remuneração ou pensão e complemento de pensão, ilíquidos, do arrendatário e na respectiva proporção, com arredondamento para a centena de escudos imediatamente superior.
+1 - A atualização e revisão do valor da renda rege-se pelo disposto no artigo 23.º da Lei n.º 81/2014, de 19 de dezembro, na sua redação atual.
 
-2 - Da aplicação do previsto no número anterior não pode resultar a diminuição do valor da renda vigente no momento da alteração da remuneração ou pensão e complemento de pensão, ilíquidos, do arrendatário, excepto se aquele valor passar a exceder o limite previsto na parte final do n.º 1 do artigo 14.º, circunstância em que é reduzido para o referido limite, com arredondamento para a centena de escudos imediatamente inferior.
+2 - [Revogado.]
 
-3 - Em caso de actualização, a nova renda é devida a partir do mês imediatamente seguinte àquele em que ocorreu a alteração da remuneração ou pensão e complemento de pensão, ilíquidos, do arrendatário.
+3 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 83/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/83-2019-122728685), em vigor a partir de 2019-08-01
