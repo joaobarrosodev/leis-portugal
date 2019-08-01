@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
-[Anexo I](anexo-i/anexo.md)
+[Assinatura](assinatura.md)
+
+[Anexo I — Certificação de entidades formadoras, homologação de ações de cursos regulamentados no âmbito do Ministério da Agricultura, Florestas e Desenvolvimento Rural (MAFDR), emissão de certificados, de declarações e reconhecimento de competências, reconhecimento de formadores e integração na bolsa](anexo-i/anexo.md)
 
 [Anexo II — Prestação de serviços de formação profissional](anexo-ii/anexo.md)
