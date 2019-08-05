@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-10-31 | Portaria n.º 1135-B/2005 |
 | 2010-03-17 | Portaria n.º 165-A/2010 |
+| 2019-08-05 | Portaria n.º 241-A/2019 |
