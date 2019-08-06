@@ -72,7 +72,7 @@
 
 [Artigo 23.º — Alunos não colocados com matrícula válida no ano letivo anterior](anexo/artigo-0023.md)
 
-[Artigo 24.º — Cursos cuja acreditação seja revogada](anexo/artigo-0024.md)
+[Artigo 24.º — Situações especiais de mudança de par instituição/curso](anexo/artigo-0024.md)
 
 [Artigo 25.º — Regulamento](anexo/artigo-0025.md)
 
