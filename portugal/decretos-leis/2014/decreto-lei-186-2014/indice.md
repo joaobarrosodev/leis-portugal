@@ -16,6 +16,10 @@
 
 ### Capítulo II — Organização geral do Exército
 
+[Artigo 6.º — Estrutura orgânica](artigo-0006.md)
+
+[Artigo 7.º — Cargos de comando, direção ou chefia](artigo-0007.md)
+
 #### Secção I — Chefe do Estado-Maior do Exército
 
 [Artigo 8.º — Competência do Chefe do Estado-Maior do Exército](artigo-0008.md)
@@ -93,5 +97,7 @@
 [Artigo 35.º — Norma revogatória](artigo-0035.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o artigo 7.º)](anexo/anexo.md)
