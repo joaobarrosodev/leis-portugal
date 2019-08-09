@@ -84,6 +84,10 @@
 
 [Artigo 35.º — Serviços de apoio](artigo-0035.md)
 
+[Artigo 36.º — Impugnação judicial](artigo-0041.md)
+
+[Artigo 37.º — Decurso do processo judicial](artigo-0042.md)
+
 ### Capítulo IV — Regime sancionatório
 
 [Artigo 38.º — Acesso indevido a dados nominativos](artigo-0038.md)
@@ -91,10 +95,6 @@
 [Artigo 39.º — Contraordenações](artigo-0039.md)
 
 [Artigo 40.º — Aplicação das coimas](artigo-0040.md)
-
-[Artigo 36.º — Impugnação judicial](artigo-0041.md)
-
-[Artigo 37.º — Decurso do processo judicial](artigo-0042.md)
 
 [Artigo 41.º — Destino das receitas cobradas](artigo-0043.md)
 
@@ -115,3 +115,5 @@
 [Artigo 47.º — Norma revogatória](artigo-0049.md)
 
 [Artigo 48.º — Entrada em vigor e aplicação da lei no tempo](artigo-0050.md)
+
+[Assinatura](assinatura.md)
