@@ -9,3 +9,5 @@ b) O regime de incompatibilidades, de impedimentos, de suspeições e de perda d
 2 - O estatuto dos membros da CNPD garante a independência do exercício das suas funções.
 
 3 - A Comissão dispõe de quadro próprio para apoio técnico e administrativo, beneficiando os seus funcionários e agentes do estatuto e regalias do pessoal da Assembleia da República.
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

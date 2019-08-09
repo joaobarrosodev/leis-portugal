@@ -21,3 +21,5 @@ h) Forma e condições como os titulares dos dados podem ter conhecimento ou faz
 i) Transferências de dados previstas para países terceiros;
 
 j) Descrição geral que permita avaliar de forma preliminar a adequação das medidas tomadas para garantir a segurança do tratamento em aplicação dos artigos 14.º e 15.º
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

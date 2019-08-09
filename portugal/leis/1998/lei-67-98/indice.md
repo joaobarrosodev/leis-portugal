@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Princípio geral](artigo-0002.md)
@@ -14,7 +16,11 @@
 
 ### Capítulo II — Tratamento de dados pessoais
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 #### Secção I — Qualidade dos dados e legitimidade do seu tratamento
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 5.º — Qualidade dos dados](artigo-0005.md)
 
@@ -28,6 +34,8 @@
 
 #### Secção II — Direitos do titular dos dados
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 [Artigo 10.º — Direito de informação](artigo-0010.md)
 
 [Artigo 11.º — Direito de acesso](artigo-0011.md)
@@ -37,6 +45,8 @@
 [Artigo 13.º — Decisões individuais automatizadas](artigo-0013.md)
 
 #### Secção III — Segurança e confidencialidade do tratamento
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 14.º — Segurança do tratamento](artigo-0014.md)
 
@@ -48,11 +58,17 @@
 
 ### Capítulo III — Transferência de dados pessoais
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 #### Secção I — Transferência de dados pessoais na União Europeia
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 18.º — Princípio](artigo-0018.md)
 
 #### Secção II — Transferência de dados pessoais para fora da União Europeia
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 19.º — Princípios](artigo-0019.md)
 
@@ -60,7 +76,11 @@
 
 ### Capítulo IV — Comissão Nacional de Protecção de Dados
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 #### Secção I — Natureza, atribuições e competências
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 21.º — Natureza](artigo-0021.md)
 
@@ -72,11 +92,15 @@
 
 #### Secção II — Composição e funcionamento
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 [Artigo 25.º — Composição e mandato](artigo-0025.md)
 
 [Artigo 26.º — Funcionamento](artigo-0026.md)
 
 #### Secção III — Notificação
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 27.º — Obrigação de notificação à CNPD](artigo-0027.md)
 
@@ -90,17 +114,25 @@
 
 ### Capítulo V — Códigos de conduta
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 [Artigo 32.º — Códigos de conduta](artigo-0032.md)
 
 ### Capítulo VI — Tutela administrativa e jurisdicional
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 #### Secção I — Tutela administrativa e jurisdicional
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 33.º — Tutela administrativa e jurisdicional](artigo-0033.md)
 
 [Artigo 34.º — Responsabilidade civil](artigo-0034.md)
 
 #### Secção II — Contra-ordenações
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 35.º — Legislação subsidiária](artigo-0035.md)
 
@@ -120,6 +152,8 @@
 
 #### Secção III — Crimes
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 [Artigo 43.º — Não cumprimento de obrigações relativas a protecção de dados](artigo-0043.md)
 
 [Artigo 44.º — Acesso indevido](artigo-0044.md)
@@ -137,6 +171,8 @@
 [Artigo 49.º — Pena acessória](artigo-0049.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
 
 [Artigo 50.º — Disposição transitória](artigo-0050.md)
 

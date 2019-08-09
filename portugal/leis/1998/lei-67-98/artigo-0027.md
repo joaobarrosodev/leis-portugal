@@ -10,4 +10,6 @@
 
 5 - Os tratamentos não automatizados dos dados pessoais previstos no n.º 1 do artigo 7.º estão sujeitos a notificação quando tratados ao abrigo da alínea a) do n.º 3 do mesmo artigo.
 
+> Revogado pelo/a Artigo 66.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09
+
 > Rectificado pelo/a [Declaração de Rectificação n.º 22/98 - Diário da República n.º 276/1998, Série I-A de 1998-11-28](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-1998-210469), em vigor a partir de 1998-10-27
