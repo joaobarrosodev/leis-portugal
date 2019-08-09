@@ -2,10 +2,18 @@
 
 1 - A CNPD pode cobrar taxas:
 
-a) Pelo registo das notificações;
+a) Pela acreditação e certificação;
 
-b) Pelas autorizações concedidas ao abrigo do disposto no artigo 28.º da Lei n.º 67/98, de 26 de Outubro, ou outras autorizações legalmente previstas.
+b) Pela consulta prévia;
 
-2 - O montante das taxas, que deve ser proporcional à complexidade do pedido e ao serviço prestado é fixado pela CNPD e não pode ser superior a metade do salário mínimo nacional dos trabalhadores por conta de outrem.
+c) Pela emissão de autorizações;
+
+d) Pela apreciação de códigos de conduta;
+
+e) Nos demais casos previstos por lei.
+
+2 - O montante das taxas, que deve ser proporcional à complexidade do pedido e ao serviço prestado, é fixado em regulamento pela CNPD.
 
 3 - Em caso de comprovada insuficiência económica, o interessado poderá ficar isento, total ou parcialmente, do pagamento das taxas referidas no n.º 1, mediante deliberação da CNPD.
+
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

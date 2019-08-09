@@ -1,19 +1,25 @@
 ###### Artigo 22.º — Organização dos serviços de apoio
 
-1 - A CNPD dispõe de serviços de apoio próprios.
+1 - A CNPD dispõe de serviços de apoio próprios que compreendem unidades e núcleos.
 
-2 - Os serviços de apoio compreendem:
+2 - Os serviços de apoio são constituídos pelas seguintes unidades:
 
-a) Serviço Jurídico (SJ);
+a) Unidade de Direitos e Sanções;
 
-b) Serviço de Informação e Relações Internacionais (SIRI);
+b) Unidade de Inspeção;
 
-c) Serviço de Informática e Inspecção (SII);
+c) Unidade de Relações Públicas e Internacionais;
 
-d) Serviço de Apoio Administrativo e Financeiro (SAAF).
+d) Unidade de Informática;
 
-3 - Os serviços de apoio são dirigidos por um secretário, o qual tem direito à remuneração mais elevada de consultor-coordenador, bem como a um abono mensal para despesas de representação no valor de 8% da remuneração base.
+e) Unidade de Apoio Administrativo e Financeiro.
 
-4 - O secretário é nomeado por despacho do presidente, obtido parecer favorável da Comissão, com observância dos requisitos legais adequados ao desempenho das respectivas funções, escolhido preferencialmente de entre funcionários já pertencentes ao quadro da CNPD, habilitados com licenciatura e de reconhecida competência para o desempenho do lugar.
+3 - Compete à CNPD aprovar o regulamento de organização e funcionamento dos serviços de apoio, bem como o regulamento de avaliação dos trabalhadores.
 
-5 - A nomeação do secretário é feita em regime de comissão de serviço, por períodos de três anos.
+4 - Os serviços de apoio são dirigidos por um secretário, o qual tem direito à remuneração mais elevada de consultor-coordenador, bem como a um abono mensal para despesas de representação no valor de 8% da remuneração base.
+
+5 - O secretário é nomeado por despacho do presidente, obtido parecer favorável da Comissão, com observância dos requisitos legais adequados ao desempenho das respetivas funções, escolhido preferencialmente de entre funcionários já pertencentes ao mapa da CNPD, habilitados com licenciatura e de reconhecida competência para o desempenho do lugar.
+
+6 - A nomeação do secretário é feita em regime de comissão de serviço, por períodos de três anos.
+
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

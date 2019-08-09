@@ -6,6 +6,10 @@
 
 3 - São condições indispensáveis ao recrutamento de consultor a elevada competência profissional e experiência válida para o exercício da função, a avaliar com base nos respectivos curricula.
 
-4 - O prazo previsto no n.º 3 do artigo 27.º do Decreto-Lei n.º 427/89, de 7 de Dezembro, não é aplicável ao regime de requisição ou destacamento aos serviços de apoio à CNPD, podendo porém a comissão de serviço, destacamento ou requisição ser dada por finda por decisão do presidente, ouvida a Comissão, ou a pedido do interessado.
+4 - O prazo previsto no n.º 1 do artigo 97.º da Lei Geral do Trabalho em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, não é aplicável ao regime de mobilidade para os serviços de apoio à CNPD, podendo, porém, a mobilidade ser dada por finda por decisão do presidente, ouvida a Comissão, ou a pedido do interessado.
 
 5 - Quando a complexidade e ou especificidade dos assuntos o exigir pode o presidente autorizar a contratação de pessoal em regime de contrato de prestação de serviços.
+
+6 - Para o desempenho de funções nos serviços de apoio da CNPD no âmbito dos mecanismos de mobilidade, e sempre que se opere por iniciativa do trabalhador, é dispensado o acordo do serviço de origem.
+
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

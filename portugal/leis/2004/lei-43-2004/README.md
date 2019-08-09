@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2004-08-18 | Lei n.º 43/2004 |
 | 2011-01-01 | Lei n.º 55-A/2010 |
+| 2019-08-09 | Lei n.º 58/2019 |

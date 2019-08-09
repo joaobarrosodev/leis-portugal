@@ -1,17 +1,23 @@
-###### Artigo 26.º — Serviço de Informática e Inspecção
+###### Artigo 26.º — Unidade de Informática
 
-Compete ao SII garantir o normal funcionamento do sistema de informação da CNPD e disponibilizar o apoio técnico considerado necessário na área das tecnologias de informação, nomeadamente:
+1 - Compete à Unidade de Informática garantir o normal funcionamento das infraestruturas de informação e comunicação da CNPD e o apoio técnico necessário na área das tecnologias de informação, nomeadamente:
 
-a) Assegurar a gestão do sistema de informação, proporcionando o necessário ambiente operativo (suporte lógico e suporte físico) de acordo com as orientações da CNPD;
+a) Assegurar a gestão integrada e a manutenção do parque informático da CNPD e do respetivo sistema de comunicações;
 
-b) Garantir os meios técnicos necessários para a criação e manutenção do registo público previsto no artigo 31.º da Lei n.º 67/98, de 26 de Outubro;
+b) Assegurar o correto funcionamento da rede informática e dos sistemas de informação da CNPD;
 
-c) Propor e zelar pela aplicação de normas de segurança que garantam a fiabilidade, confidencialidade e durabilidade do sistema de informação;
+c) Proceder aos estudos técnicos necessários à aquisição de material informático e de comunicação;
 
-d) Apoiar a gestão do sítio da CNPD, garantindo, em particular, a sua manutenção técnica;
+d) Assegurar o apoio aos utilizadores dos sistemas de informação e comunicação, bem como fomentar junto dos mesmos boas práticas para uma utilização segura e adequada desses sistemas;
 
-e) Realizar acções de inspecção e de auditoria informática a sistemas de informação, no âmbito de processos em curso, com mandato de qualquer dos membros da CNPD;
+e) Assegurar a aplicação de normas de segurança que garantam a fiabilidade, confidencialidade e durabilidade dos sistemas de informação;
 
-f) Colaborar no apoio aos membros da CNPD na participação em actividades de organizações nacionais, comunitárias ou internacionais;
+f) Conceber a arquitetura global do sistema de informação da CNPD;
 
-g) Desempenhar quaisquer outras tarefas, no âmbito da utilização das tecnologias de informação e comunicação.
+g) Desenhar, desenvolver e operacionalizar as aplicações e as interfaces necessárias ao exercício da atividade da CNPD;
+
+h) Desenhar, desenvolver e operacionalizar o sítio da Internet da CNPD;
+
+i) Efetuar estudos sobre novas tecnologias com impacto no tratamento de dados pessoais.
+
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

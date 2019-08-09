@@ -1,15 +1,29 @@
-###### Artigo 24.º — Serviço Jurídico
+###### Artigo 24.º — Unidade de Direitos e Sanções
 
-Compete ao SJ assegurar o apoio técnico-jurídico, designadamente:
+Compete à Unidade de Direitos e Sanções assegurar o apoio técnico-jurídico, designadamente:
 
-a) Preparar pareceres sobre projectos legislativos;
+a) Instruir os processos de contraordenação, bem como outros processos abertos com base em participações ou denúncias;
 
-b) Instruir os processos de registo ou autorização de tratamento de dados pessoais e assegurar a respectiva tramitação;
+b) Preparar as peças processuais e representar a CNPD em processos judiciais, quando mandatados para o efeito;
 
-c) Instruir os processos de contra-ordenação, bem como os relativos a queixas, reclamações e petições;
+c) Preparar pareceres sobre projetos legislativos e regulamentares e sobre instrumentos jurídicos em preparação em instituições da União Europeia e internacionais;
 
-d) Colaborar na organização de colóquios, seminários e outras iniciativas de difusão das matérias de protecção da vida privada e dos dados pessoais;
+d) Analisar e preparar orientações sobre estudos de avaliação do impacto sobre a proteção de dados;
 
-e) Coadjuvar os membros da CNPD na participação em actividades de organizações comunitárias ou internacionais;
+e) Instruir e propor decisões sobre processos de autorização prévia nos casos previstos em lei;
 
-f) Desempenhar quaisquer outras tarefas de âmbito técnico-jurídico.
+f) Instruir e propor decisões sobre processos de acreditação e de revisão de acreditação e certificações;
+
+g) Analisar e preparar decisões em processos de notificação de violações de dados pessoais;
+
+h) Analisar e preparar decisões sobre códigos de conduta;
+
+i) Interagir com encarregados de proteção de dados;
+
+j) Colaborar na organização de colóquios, seminários e outras iniciativas de difusão de matérias de proteção de dados pessoais;
+
+k) Instruir e propor decisões relativas ao exercício de direitos pelos titulares dos dados pessoais;
+
+l) Desempenhar quaisquer outras tarefas de âmbito técnico-jurídico.
+
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

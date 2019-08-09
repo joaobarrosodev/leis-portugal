@@ -8,7 +8,7 @@ b) Superintender nos serviços de apoio;
 
 c) Convocar as sessões e fixar a ordem de trabalhos;
 
-d) Ouvida a Comissão, nomear o pessoal do quadro e autorizar transferências, requisições e destacamentos;
+d) Ouvida a Comissão, nomear o pessoal do mapa e autorizar transferências, requisições e destacamentos;
 
 e) Ouvida a Comissão, autorizar a contratação do pessoal referido no n.º 5 do artigo 30.º;
 
@@ -25,3 +25,5 @@ j) Submeter à aprovação da Comissão o plano de actividades;
 l) Em geral, assegurar o cumprimento das leis e a regularidade das deliberações.
 
 2 - O presidente é substituído, nas suas faltas e impedimentos, pelo vogal que a Comissão designar.
+
+> Alterado pelo/a Artigo 63.º do/a [Lei n.º 58/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/lei/58-2019-123815982), em vigor a partir de 2019-08-09

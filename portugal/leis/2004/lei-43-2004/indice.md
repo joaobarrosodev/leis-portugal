@@ -10,7 +10,7 @@
 
 ### Capítulo II — Membros da CNPD
 
-[Artigo 3.º — Designação e mandato](artigo-0003.md)
+[Artigo 3.º — Composição, designação e mandato dos membros](artigo-0003.md)
 
 [Artigo 4.º — Incapacidades e incompatibilidades](artigo-0004.md)
 
@@ -38,13 +38,15 @@
 
 [Artigo 15.º — Deliberações](artigo-0015.md)
 
-[Artigo 16.º — Publicidade das deliberações](artigo-0016.md)
+[Artigo 16.º — Publicidade](artigo-0016.md)
 
-[Artigo 17.º — Reclamações, queixas e petições](artigo-0017.md)
+[Artigo 17.º — Denúncias e participações](artigo-0017.md)
 
 [Artigo 18.º — Formalidades](artigo-0018.md)
 
 [Artigo 19.º — Competências e substituição do presidente](artigo-0019.md)
+
+[Artigo 19.º-A — Fiscal único](artigo-0019-a.md)
 
 ### Capítulo IV — Regime financeiro
 
@@ -58,13 +60,15 @@
 
 [Artigo 23.º — Competências do secretário](artigo-0023.md)
 
-[Artigo 24.º — Serviço Jurídico](artigo-0024.md)
+[Artigo 24.º — Unidade de Direitos e Sanções](artigo-0024.md)
 
-[Artigo 25.º — Serviço de Informação e Relações Internacionais](artigo-0025.md)
+[Artigo 24.º-A — Unidade de Inspeção](artigo-0024-a.md)
 
-[Artigo 26.º — Serviço de Informática e Inspecção](artigo-0026.md)
+[Artigo 25.º — Unidade de Relações Públicas e Internacionais](artigo-0025.md)
 
-[Artigo 27.º — Serviço de Apoio Administrativo e Financeiro](artigo-0027.md)
+[Artigo 26.º — Unidade de Informática](artigo-0026.md)
+
+[Artigo 27.º — Unidade de Apoio Administrativo e Financeiro](artigo-0027.md)
 
 [Artigo 28.º — Regime de pessoal](artigo-0028.md)
 
@@ -74,7 +78,7 @@
 
 [Artigo 30.º — Quadro de pessoal](artigo-0030.md)
 
-[Artigo 31.º — Funcionários e agentes](artigo-0031.md)
+[Artigo 31.º — Trabalhadores em funções públicas](artigo-0031.md)
 
 [Artigo 32.º — Remuneração base, recrutamento, promoção e progressão dos consultores](artigo-0032.md)
 
