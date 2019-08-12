@@ -6,20 +6,24 @@ a) Capacidade de autofinanciamento;
 
 b) Número de jovens a abranger nas actividades;
 
-c) Equilíbrio entre jovens de ambos os sexos e promoção de finalidades convergentes com a valorização da igualdade de género;
+c) Equilíbrio entre jovens de ambos os sexos;
 
-d) Cumprimento das actividades incluídas no plano de actividades apresentado ao IPJ em candidatura anterior;
+d) Prossecução de finalidades que promovam a igualdade entre mulheres e homens, o diálogo intercultural e a não discriminação nomeadamente em razão do sexo, origem racial e étnica, cor, nacionalidade, ascendência, território de origem, idade, deficiência, orientação sexual, identidade e expressão de género, características sexuais, e religião;
 
-e) Regularidade das actividades ao longo do ano;
+e) Cumprimento das actividades incluídas no plano de actividades apresentado ao IPJ em candidatura anterior;
 
-f) Impacte do projecto no meio, através da análise das modificações esperadas e sua importância;
+f) Regularidade das actividades ao longo do ano;
 
-g) Impacte do projecto na associação, através da análise das modificações esperadas e sua importância;
+g) Impacte do projecto no meio, através da análise das modificações esperadas e sua importância;
 
-h) Rácio entre despesas com recursos humanos e funcionamento com o custo total do projecto;
+h) Impacte do projecto na associação, através da análise das modificações esperadas e sua importância;
 
-i) Capacidade de estabelecer parcerias.
+i) Rácio entre despesas com recursos humanos e funcionamento com o custo total do projecto;
+
+j) Capacidade de estabelecer parcerias.
 
 2 - O IPJ pode, a todo o tempo, solicitar às associações beneficiárias dos apoios financeiros previstos na presente lei os documentos comprovativos e justificativos das actividades e iniciativas apoiadas.
 
-3 - O IPJ procede anualmente à publicação no Diário da República da lista dos apoios financeiros concedidos, nos termos da Lei n.º 26/94, de 19 de Agosto, bem como no seu sítio da Internet.
+3 - O IPDJ, I. P., procede anualmente à publicação no Diário da República da lista dos apoios financeiros concedidos, nos termos da Lei n.º 64/2013, de 27 de agosto, bem como no seu sítio na Internet.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 57/2019 - Diário da República n.º 150/2019, Série I de 2019-08-07](https://diariodarepublica.pt/dr/detalhe/lei/57-2019-123770987), em vigor a partir de 2019-08-12

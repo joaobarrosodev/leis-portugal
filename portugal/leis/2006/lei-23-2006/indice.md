@@ -10,6 +10,8 @@
 
 [Artigo 3.º — Associações juvenis](artigo-0003.md)
 
+[Artigo 3.º-A — Associações de caráter juvenil](artigo-0003-a.md)
+
 [Artigo 4.º — Associações de estudantes](artigo-0004.md)
 
 [Artigo 5.º — Federações de associações](artigo-0005.md)
@@ -54,6 +56,8 @@
 
 [Artigo 18.º — Participação na vida escolar](artigo-0018.md)
 
+[Artigo 18.º-A — Direito de informação](artigo-0018-a.md)
+
 ##### Subsecção III — Associações de estudantes do ensino superior
 
 [Artigo 19.º — Participação na definição da política educativa](artigo-0019.md)
@@ -78,7 +82,7 @@
 
 [Artigo 27.º — Dirigente funcionário público](artigo-0027.md)
 
-[Artigo 28.º](artigo-0028.md)
+[Artigo 28.º — Extensão do regime aos representantes estudantis nos órgãos de gestão do respetivo estabelecimento de ensino ou em federações de estudantes](artigo-0028.md)
 
 [Artigo 29.º — Cessação do estatuto](artigo-0029.md)
 
@@ -114,6 +118,8 @@
 
 [Artigo 43.º — Apoio logístico](artigo-0043.md)
 
+[Artigo 43.º-A — Apoio informativo](artigo-0043-a.md)
+
 [Artigo 44.º — Candidaturas aos programas de apoio](artigo-0044.md)
 
 [Artigo 45.º — Extensão dos programas de apoio a outras entidades](artigo-0045.md)
@@ -136,8 +142,12 @@
 
 [Artigo 52.º — Publicação](artigo-0052.md)
 
+[Artigo 52.º-A — Plano nacional de incentivo ao associativismo estudantil](artigo-0052-a.md)
+
 [Artigo 53.º — Regulamentação](artigo-0053.md)
 
 [Artigo 54.º — Norma revogatória](artigo-0054.md)
 
 [Artigo 55.º — Entrada em vigor](artigo-0055.md)
+
+[Assinatura](assinatura.md)
