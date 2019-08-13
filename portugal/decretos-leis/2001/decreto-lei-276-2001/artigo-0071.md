@@ -1,16 +1,16 @@
 ###### Artigo 71.º — Afectação do produto das coimas
 
-1 - Sem prejuízo do disposto no número seguinte, a afetação do produto das coimas faz-se da seguinte forma:
+A afetação do produto das coimas faz-se da seguinte forma:
 
-a) 10 % para a autoridade autuante;
+a) 10 /prct. para a autoridade autuante;
 
-b) 30 % para a autoridade instrutória;
+b) 30 /prct. para a autoridade instrutória;
 
 c) (Revogada.)
 
-d) 60 % para o Estado.
+d) 60 /prct. para o Estado.
 
-2 - O produto das coimas dos processos contraordenacionais instruídos pelo presidente da câmara municipal constitui receita do município, deduzida de 10 %, que serão afetos à entidade autuante se diferente deste.
+> Alterado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31
 

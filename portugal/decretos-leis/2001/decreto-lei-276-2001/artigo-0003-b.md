@@ -1,6 +1,6 @@
 ###### Artigo 3.º-B — Permissão administrativa
 
-1 - O pedido de permissão administrativa a que se refere a alínea b) do n.º 1 do artigo 3.º é dirigido ao presidente da câmara municipal da área do alojamento, e deve conter os seguintes elementos, quando aplicáveis:
+1 - O pedido de permissão administrativa a que se refere a alínea b) do n.º 1 do artigo 3.º é apresentado à DGAV e deve conter os seguintes elementos, quando aplicáveis:
 
 a) O nome ou a denominação social do interessado;
 
@@ -25,6 +25,8 @@ c) Descrição sumária dos alojamentos, com indicação do número de celas des
 3 - O pedido de permissão administrativa é apresentado por via eletrónica, através do balcão único eletrónico de serviços a que se refere o artigo 6.º do Decreto-Lei n.º 92/2010, de 26 de julho.
 
 4 - Quando, por motivo de indisponibilidade das plataformas eletrónicas, não for possível o cumprimento do disposto no número anterior, o pedido de permissão administrativa pode ser apresentado por qualquer outro meio previsto na lei.
+
+> Alterado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31
 

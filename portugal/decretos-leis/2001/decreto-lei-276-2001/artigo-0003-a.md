@@ -1,6 +1,6 @@
 ###### Artigo 3.º-A — Mera comunicação prévia
 
-1 - A mera comunicação prévia a que se refere a alínea a) do n.º 1 do artigo anterior é dirigida ao presidente da câmara municipal e deve conter os seguintes elementos, quando aplicáveis:
+1 - A mera comunicação prévia a que se refere a alínea a) do n.º 1 do artigo anterior é dirigida à DGAV e deve conter os seguintes elementos, quando aplicáveis:
 
 a) O nome ou a denominação social do interessado;
 
@@ -26,7 +26,7 @@ j) Declaração de responsabilidade, subscrita pelo interessado, relativa ao cum
 
 3 - Quando, por motivo de indisponibilidade das plataformas eletrónicas, não for possível o cumprimento do disposto no número anterior, a mera comunicação prévia pode ser efetuada por qualquer outro meio previsto na lei.
 
-4 - A câmara municipal transmite à DGAV, no prazo de 24 horas, da receção da comunicação prévia referida nos números anteriores, para efeitos de atribuição de número nacional de identificação e registo, no âmbito da base de dados de gestão dos animais de companhia.
+> Alterado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 20/2019 - Diário da República n.º 21/2019, Série I de 2019-01-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2019-118748847), em vigor a partir de 2019-01-31
 
