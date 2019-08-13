@@ -17,3 +17,5 @@ d) Um representante da Associação Nacional de Municípios Portugueses.
 4 - A Comissão de Acompanhamento é presidida pelo representante previsto na alínea a) do n.º 2.
 
 5 - O exercício de funções na Comissão de Acompanhamento não dá origem a qualquer remuneração adicional.
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13

@@ -4,9 +4,13 @@
 
 ### Capítulo I — Objeto
 
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 ### Capítulo II — Transferência de competências
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
 
 [Artigo 2.º — Transferência de competências no domínio da proteção e saúde animal de animais de companhia](artigo-0002.md)
 
@@ -18,11 +22,15 @@
 
 ### Capítulo III — Sistemas de informação
 
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
+
 [Artigo 6.º — Sistemas de informação](artigo-0006.md)
 
 [Artigo 7.º — Harmonização de procedimentos](artigo-0007.md)
 
 ### Capítulo IV — Alterações legislativas
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
 
 [Artigo 8.º — Alteração ao Decreto-Lei n.º 116/98, de 5 de maio](artigo-0008.md)
 
@@ -37,6 +45,8 @@
 [Artigo 13.º — Aditamento ao Sistema da Indústria Responsável, aprovado pelo Decreto-Lei n.º 169/2012, de 1 de agosto](artigo-0013.md)
 
 ### Capítulo V — Disposições complementares, transitórias e finais
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
 
 [Artigo 14.º — Delegação e subdelegação de competências](artigo-0014.md)
 

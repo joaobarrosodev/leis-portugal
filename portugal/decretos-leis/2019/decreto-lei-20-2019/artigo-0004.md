@@ -30,4 +30,6 @@ d) No artigo 46.º do Decreto-Lei n.º 81/2013, de 14 de junho, na sua redação
 
 4 - O produto das coimas dos processos contraordenacionais referidos no número anterior constitui receita do município.
 
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
+
 > Alterado pelo/a Artigo 188.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

@@ -11,3 +11,5 @@ Articulação com o regime da segurança dos alimentos
 2 - A mera comunicação prévia para exploração dos estabelecimentos previstos no número anterior integra o pedido de vistoria prévia a apresentar eletronicamente à entidade competente.
 
 3 - A aplicação do disposto no n.º 1 do artigo 34.º aos estabelecimentos sujeitos a aprovação nos termos do n.º 1 deve ser feita com as devidas adaptações, não podendo dar-se início à exploração sem cumprimento prévio dos respetivos requisitos.»
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13

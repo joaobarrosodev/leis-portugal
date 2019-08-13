@@ -113,3 +113,5 @@ Artigo 54.º
 1 - ...
 
 2 - A cobrança coerciva das dívidas provenientes da falta de pagamento das taxas a que se reporta o n.º 7 do artigo anterior realiza-se através do processo de execução fiscal, servindo de título executivo a certidão passada pelo presidente da câmara municipal ou pelo ou do vereador, dirigente ou trabalhador com competências delegadas.»
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13

@@ -21,3 +21,5 @@ a) Nos artigos 68.º e 69.º do Decreto-Lei n.º 276/2001, de 17 de outubro, na 
 b) No n.º 3 do artigo 14.º do Decreto-Lei n.º 314/2003, de 17 de dezembro.
 
 4 - O produto das coimas dos processos contraordenacionais referidos no número anterior constitui receita do município, deduzido de 10 %, que serão afetos à entidade autuante se diferente deste.
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13

@@ -13,3 +13,5 @@ c) Decreto-Lei n.º 314/2003, de 17 de dezembro, que aprova o Programa Nacional 
 d) Decreto-Lei n.º 81/2013, de 14 de junho, alterado pelos Decretos-Leis n.os 165/2014, de 5 de novembro, e 85/2015, de 21 de maio, que aprova o novo regime de exercício da atividade pecuária;
 
 e) Decreto-Lei n.º 169/2012, de 1 de agosto, alterado pelos Decretos-Leis n.os 165/2014, de 5 de novembro, 73/2015, de 11 de maio, e 39/2018, de 11 de junho, que cria o Sistema da Indústria Responsável (SIR), que regula o exercício da atividade industrial, a instalação e exploração de zonas empresariais responsáveis, bem como o processo de acreditação de entidades no âmbito deste sistema.
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13

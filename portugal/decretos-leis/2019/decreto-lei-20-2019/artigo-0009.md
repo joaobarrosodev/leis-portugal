@@ -165,3 +165,5 @@ Artigo 73.º
 1 - Pelos atos e serviços relativos a procedimentos previstos no presente diploma são devidas taxas a fixar pelo órgão deliberativo do município.
 
 2 - As taxas a que se referem o número anterior constituem receitas próprias do município.»
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13

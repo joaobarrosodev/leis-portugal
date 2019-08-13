@@ -26,4 +26,6 @@ Assim:
 
 Nos termos do n.º 1 do artigo 4.º da Lei n.º 50/2018, de 16 de agosto, e da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
 
+> Nota: [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984) A Resolução da Assembleia da República n.º 138/2019, de 8 de agosto, fez cessar a vigência do Decreto-Lei n.º 20/2019, de 30 de janeiro, a partir daquela data.
+
 > Nota: [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583) O presente decreto-lei produz efeitos à data da entrada em vigor da Lei do Orçamento do Estado, salvo se disposto em contrário nos artigos antecedentes, e até à entrada em vigor do decreto-lei de execução orçamental para 2020.

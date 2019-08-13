@@ -13,3 +13,5 @@
 6 - A prestação dos serviços mencionados no presente artigo está sujeita ao pagamento de taxas, a fixar pelos municípios nos termos da Lei n.º 53-E/2006, de 29 de dezembro, na sua redação atual, que aprova o regime geral das taxas das autarquias locais.
 
 7 - Mediante prévia autorização do presidente da câmara, os médicos veterinários municipais podem exercer funções em mais do que um município, sendo as despesas com a respetiva remuneração e outras prestações pecuniárias suportadas na proporção do tempo de trabalho prestado a cada município.
+
+> Revogado pelo/a [Resolução da Assembleia da República n.º 138/2019 - Diário da República n.º 151/2019, Série I de 2019-08-08](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/138-2019-123815984), em vigor a partir de 2019-08-13
