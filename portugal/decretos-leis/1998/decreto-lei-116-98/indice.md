@@ -4,7 +4,7 @@
 
 [Artigo 1.º](artigo-0001.md)
 
-[Artigo 2.º — 1 - O provimento dos lugares é feito nos termos da lei.](artigo-0002.md)
+[Artigo 2.º](artigo-0002.md)
 
 [Artigo 3.º](artigo-0003.md)
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-05-05 | Decreto-Lei n.º 116/98 |
 | 2019-01-31 | Decreto-Lei n.º 20/2019 |
+| 2019-08-13 | Resolução da Assembleia da República n.º 138/2019 |

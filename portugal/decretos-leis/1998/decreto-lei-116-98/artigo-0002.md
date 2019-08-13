@@ -1,4 +1,4 @@
-###### Artigo 2.º — 1 - O provimento dos lugares é feito nos termos da lei.
+###### Artigo 2.º
 
 1 - O provimento dos lugares é feito nos termos da lei.
 
