@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-12-17 | Decreto-Lei n.º 314/2003 |
 | 2019-01-31 | Decreto-Lei n.º 20/2019 |
+| 2019-08-13 | Resolução da Assembleia da República n.º 138/2019 |
