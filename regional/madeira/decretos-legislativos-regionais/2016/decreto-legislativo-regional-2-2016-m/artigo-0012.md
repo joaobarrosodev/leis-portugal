@@ -12,4 +12,8 @@ c) Controlar a legalidade dos atos administrativos e financeiros;
 
 d) Autorizar a constituição de um fundo de maneio e controlar a sua utilização;
 
-e) Exercer as demais competências relativas a despesas públicas.
+e) Exercer as demais competências relativas a despesas públicas;
+
+f) Regulamentar e conceder as contribuições financeiras a atribuir às organizações referidas no artigo 10.º, cuja dotação se encontra inscrita no orçamento do Conselho.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 9/2019/M - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2019-123930787), em vigor a partir de 2019-08-14
