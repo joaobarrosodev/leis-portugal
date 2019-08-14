@@ -40,7 +40,7 @@
 
 [Artigo 16.º — Receitas](artigo-0016.md)
 
-[Artigo 16.º-A](artigo-0016-a.md)
+[Artigo 16.º-A — Cobrança coerciva de dívidas](artigo-0016-a.md)
 
 [Artigo 17.º — Regime fiscal](artigo-0017.md)
 

@@ -10,9 +10,9 @@ c) Construção e exploração de aproveitamentos hidro e termo energéticos;
 
 d) Drenagem de águas residuais urbanas, incluindo a recolha de águas pluviais nas situações de coletores unitários, tratamento e envio de efluentes a destino final;
 
-e) Recolha seletiva e indiferenciada de resíduos, transferência e triagem de recicláveis;
+e) Recolha seletiva e indiferenciada de resíduos;
 
-f) Tratamento, valorização e envio a destino final de resíduos;
+f) Operações de valorização e eliminação de resíduos, nomeadamente transferência, triagem, valorização orgânica e energética, bem como outras formas de tratamento, e o envio ou deposição em destino final;
 
 g) Caracterização e quantificação de resíduos;
 
@@ -27,3 +27,5 @@ k) Promoção das ações necessárias a uma correta política de gestão dos re
 l) Controlo dos custos dos serviços através da racionalidade e eficácia dos meios utilizados nas suas diversas fases;
 
 m) Realização de acordos, protocolos, contratos e parcerias com outras entidades com interesses ou competências nos setores das águas e dos resíduos, incluindo o setor da energia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2019/M - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2019-123930788), em vigor a partir de 2019-08-14

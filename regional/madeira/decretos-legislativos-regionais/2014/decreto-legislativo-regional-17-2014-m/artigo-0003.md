@@ -12,10 +12,8 @@ c) Gestão de água para regadio em regime de alta e de baixa, incluindo captaç
 
 d) Gestão de águas residuais urbanas em regime de alta, incluindo tratamento e ou envio a destino final;
 
-e) Gestão de águas residuais urbanas em regime de baixa, incluindo drenagem de águas pluviais nas situações de partilha de coletores;
+e) Gestão de resíduos em regime de alta, incluindo as operações de valorização e eliminação de resíduos, nomeadamente transferência, triagem, valorização orgânica e energética, bem como outras formas de tratamento, e o envio ou deposição em destino final;
 
-f) Monitorização e controlo da qualidade da água;
+f) Gestão de resíduos em regime de baixa, incluindo recolha seletiva e indiferenciada.
 
-g) Gestão de resíduos em regime de alta, incluindo tratamento, triagem e valorização de resíduos sólidos com aproveitamento energético e envio a destino final;
-
-h) Gestão de resíduos em regime de baixa, incluindo recolha seletiva e indiferenciada e transferência de recicláveis.
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 10/2019/M - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2019-123930788), em vigor a partir de 2019-08-14
