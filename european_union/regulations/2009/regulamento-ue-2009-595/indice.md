@@ -12,6 +12,12 @@
 
 [Artigo 5.º — Requisitos e ensaios](artigo-0005.md)
 
+[Artigo 5.º-A — Requisitos específicos aplicáveis aos fabricantes no que respeita ao desempenho ambiental dos veículos das categorias M2, M3, N2, N3, O3 e O4](artigo-0005-a.md)
+
+[Artigo 5.º-B — Requisitos específicos aplicáveis aos Estados-Membros no que respeita ao desempenho ambiental dos veículos das categorias M2, M3, N2, N3, O3 e O4](artigo-0005-b.md)
+
+[Artigo 5.º-C — Medidas para determinar certos aspetos do desempenho ambiental dos veículos das categorias M2, M3, N2, N3, O3 e O4](artigo-0005-c.md)
+
 [Artigo 6.º — Acesso à informação](artigo-0006.md)
 
 [Artigo 7.º — Obrigações referentes aos sistemas que utilizam um reagente consumível](artigo-0007.md)
@@ -27,6 +33,8 @@
 [Artigo 12.º — Redefinição das especificações](artigo-0012.md)
 
 [Artigo 13.º — Procedimento de comité](artigo-0013.md)
+
+[Artigo 13.º-A — Procedimento de comité](artigo-0013-a.md)
 
 [Artigo 14.º — Execução](artigo-0014.md)
 
@@ -46,20 +54,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0001)) JO C 211 de 19.8.2008, p. 12.
+> ([^1^](http://publications.europa.eu/resource/cellar/36d1c55d-e62b-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece normas de desempenho em matéria de emissões de CO2 dos veículos pesados novos e que altera os Regulamentos (CE) n.º 595/2009 e (UE) 2018/956 do Parlamento Europeu e do Conselho e a Diretiva 96/53/CE do Conselho (JO L 198 de 25.7.2019, p. 202).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 16 de Dezembro de 2008 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 8 de Junho de 2009.
-
-> ([^3^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0003)) JO L 263 de 9.10.2007, p. 1.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0004)) JO L 242 de 10.9.2002, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0005)) JO L 375 de 31.12.1980, p. 46.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0006)) JO L 171 de 29.6.2007, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0007)) Directiva 2005/55/CE do Parlamento Europeu e do Conselho, de 28 de Setembro de 2005, relativa à aproximação das legislações dos Estados-Membros respeitantes às medidas a tomar contra a emissão de gases e partículas poluentes provenientes dos motores de ignição por compressão utilizados em veículos e a emissão de gases poluentes provenientes dos motores de ignição comandada alimentados a gás natural ou a gás de petróleo liquefeito utilizados em veículo (JO L 275 de 20.10.2005, p. 1).
-
-> ([^8^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0008)) Directiva 2005/78/CE da Comissão, de 14 de Novembro de 2005, que aplica a Directiva 2005/55/CE e altera os seus anexos I, II, III, IV e VI (JO L 313 de 29.11.2005, p. 1).
-
-> ([^9^](http://publications.europa.eu/resource/cellar/87ed8b50-8177-4741-82aa-8371f953d22e.0018.02/DOC_1#src.E0009)) JO L 184 de 17.7.1999, p. 23.
+> ([^2^](http://publications.europa.eu/resource/cellar/36d1c55d-e62b-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à homologação e à fiscalização do mercado dos veículos a motor e seus reboques e dos sistemas, componentes e unidades técnicas destinados a esses veículos, que altera os Regulamentos (CE) n.º 715/2007 e (CE) n.º 595/2009, e revoga a Diretiva 2007/46/CE (JO L 151 de 14.6.2018, p. 1).

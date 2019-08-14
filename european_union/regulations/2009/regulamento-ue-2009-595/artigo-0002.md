@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Âmbito de aplicação
 
-O presente regulamento aplica-se aos veículos a motor das categorias M1, M2, N1 e N2, tal como definidas no anexo II da Directiva 2007/46/CE, com uma massa de referência superior a 2 610 kg, e a todos os veículos a motor das categorias M3 e N3, tal como definidas nesse anexo.
+O presente regulamento aplica-se aos veículos a motor das categorias M1, M2, N1 e N2, tal como definidas no anexo II da Directiva 2007/46/CE, com uma massa de referência superior a 2 610 kg, e a todos os veículos a motor das categorias M3 e N3, tal como definidas nesse anexo. [**►M3**](http://publications.europa.eu/resource/celex/32019R1242) É igualmente aplicável, para efeitos dos artigos 5.º-A, 5.°-B e 5.°-C, aos veículos das categorias O3 e O4.**◄**
 
 O presente regulamento é aplicável sem prejuízo do n.º 2 do artigo 2.º do Regulamento (CE) n.º 715/2007.
 

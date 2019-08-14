@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-07-18 | Regulamento (CE) n. o 595/2009 do Parlamento Europeu e do Conselho, de 18 de Junho de 2009 |
 | 2011-07-15 | REGULAMENTO (UE) N. o 582/2011 |
 | 2014-01-01 | REGULAMENTO (UE) N. o 133/2014 |
+| 2019-08-14 | REGULAMENTO (UE) 2019/1242 |
