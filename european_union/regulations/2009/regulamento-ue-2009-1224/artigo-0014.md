@@ -22,7 +22,7 @@ g) Número de operações de pesca.
 
 4. Os capitães dos navios de pesca da União registam nos seus diários de pesca, para as espécies não sujeitas à obrigação de desembarque, todas as devoluções estimadas em mais de 50 kg de equivalente peso vivo em volume.
 
-Os capitães dos navios de pesca da União registam igualmente nos seus diários de pesca todas as devoluções estimadas em volume, para as espécies não sujeitas à obrigação de desembarque nos termos do artigo 15.º, n.^os^ 4 e 5, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#E0002)).
+Os capitães dos navios de pesca da União registam igualmente nos seus diários de pesca todas as devoluções estimadas em volume, para as espécies não sujeitas à obrigação de desembarque nos termos do artigo 15.º, n.^os^ 4 e 5, do Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0002)).
 
 5. Nas pescarias sujeitas a um regime [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** de gestão do esforço de pesca, os capitães dos navios de pesca [**►M5**](http://publications.europa.eu/resource/celex/32015R0812) da União**◄** registam e contabilizam nos seus diários de pesca o tempo passado numa zona indicando:
 

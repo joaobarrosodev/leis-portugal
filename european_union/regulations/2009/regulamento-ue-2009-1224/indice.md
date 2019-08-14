@@ -174,17 +174,15 @@
 
 [Artigo 50.º — Controlo das zonas de pesca restringida](artigo-0050.md)
 
-## Secção 3
+## Secção 4
 
-### Encerramento de pescarias em tempo real
+### Transformação a bordo e pescarias pelágicas
 
-[Artigo 51.º — Disposições gerais](artigo-0051.md)
+[Artigo 54.º-A — Transformação a bordo](artigo-0054-a.md)
 
-[Artigo 52.º — Capturas de desencadeamento em dois lanços de rede](artigo-0052.md)
+[Artigo 54.º-B — Restrições aplicáveis ao tratamento e à descarga das capturas dos navios de pesca pelágica](artigo-0054-b.md)
 
-[Artigo 53.º — Encerramento em tempo real pelos Estados-Membros](artigo-0053.md)
-
-[Artigo 54.º — Encerramento em tempo real pela Comissão](artigo-0054.md)
+[Artigo 54.º-C — Restrições aplicáveis à utilização de equipamento de calibragem automática](artigo-0054-c.md)
 
 ## CAPÍTULO V
 
@@ -446,30 +444,30 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 128 de 21.5.2005, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 128 de 21.5.2005, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à política comum das pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 22).
+> ([^2^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) n.º 1380/2013 do Parlamento Europeu e do Conselho, de 11 de dezembro de 2013, relativo à política comum das pescas, que altera os Regulamentos (CE) n.º 1954/2003 e (CE) n.º 1224/2009 do Conselho e revoga os Regulamentos (CE) n.º 2371/2002 e (CE) n.º 639/2004 do Conselho e a Decisão 2004/585/CE do Conselho (JO L 354 de 28.12.2013, p. 22).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (CE) n.º 199/2008 do Conselho, de 25 de fevereiro de 2008, relativo ao estabelecimento de um quadro comunitário para a recolha, gestão e utilização de dados no sector das pescas e para o apoio ao aconselhamento científico relacionado com a política comum das pescas (JO L 60 de 5.3.2008, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (CE) n.º 199/2008 do Conselho, de 25 de fevereiro de 2008, relativo ao estabelecimento de um quadro comunitário para a recolha, gestão e utilização de dados no sector das pescas e para o apoio ao aconselhamento científico relacionado com a política comum das pescas (JO L 60 de 5.3.2008, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de Dezembro de 2013, que estabelece a organização comum dos mercados dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho (JO L 354 de 28.12.2013, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho, de 11 de Dezembro de 2013, que estabelece a organização comum dos mercados dos produtos da pesca e da aquicultura, altera os Regulamentos (CE) n.º 1184/2006 e (CE) n.º 1224/2009 do Conselho e revoga o Regulamento (CE) n.º 104/2000 do Conselho (JO L 354 de 28.12.2013, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 347 de 11.12.2006, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 347 de 11.12.2006, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 150 de 30.4.2004, p. 1.
+> ([^6^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 150 de 30.4.2004, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 340 de 23.12.2005, p. 3.
+> ([^7^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 340 de 23.12.2005, p. 3.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 345 de 28.12.2005, p. 5.
+> ([^8^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 345 de 28.12.2005, p. 5.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 65 de 7.3.2006, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 65 de 7.3.2006, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 122 de 11.5.2007, p. 7.
+> ([^10^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 122 de 11.5.2007, p. 7.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 157 de 19.6.2007, p. 1.
+> ([^11^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0013)) JO L 157 de 19.6.2007, p. 1.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 248 de 22.9.2007, p. 1.
+> ([^12^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0014)) JO L 248 de 22.9.2007, p. 1.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 344 de 20.12.2008, p. 6.
+> ([^13^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO L 344 de 20.12.2008, p. 6.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#src.E0016)) JO L 348 de 24.12.2008, p. 20.
+> ([^14^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0016)) JO L 348 de 24.12.2008, p. 20.

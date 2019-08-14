@@ -24,7 +24,7 @@ e-A) Caso as quantidades referidas na alínea e) incluam peixe de tamanho inferi
 
 f) Nome e endereço dos fornecedores;
 
-g) As informações aos consumidores previstas no artigo 35.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/663fce74-935d-11e9-9369-01aa75ed71a1.0019.03/DOC_1#E0004));
+g) As informações aos consumidores previstas no artigo 35.º do Regulamento (UE) n.º 1379/2013 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/338e026d-e472-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0004));
 
 [**►C1**](http://publications.europa.eu/resource/celex/32009R1224R%2803%29) 6. Os Estados-Membros garantem que as informações enumeradas no n.º 5, alínea g)**◄** se encontrem à disposição do consumidor na fase de venda a retalho.
 
