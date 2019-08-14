@@ -1,0 +1,3 @@
+###### Artigo 10.º-J
+
+Até 8 de maio de 2020, a Comissão apresenta, se for caso disso, ao Parlamento Europeu e ao Conselho um relatório sobre a aplicação das alterações da presente diretiva introduzidas pela Diretiva (UE) 2015/719 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/1c5d9587-e9b8-11e9-9c4e-01aa75ed71a1.0019.03/DOC_10#E0009)), tendo nomeadamente em conta as características específicas de certos segmentos do mercado. Com base nos resultados desse relatório, a Comissão apresenta, se for caso disso, uma proposta legislativa devidamente acompanhada de uma avaliação de impacto. O relatório é disponibilizado pelo menos seis meses antes da apresentação de qualquer proposta legislativa.
