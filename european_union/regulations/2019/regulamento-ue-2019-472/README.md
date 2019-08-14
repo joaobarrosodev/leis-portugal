@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-03-25 | Regulamento (UE) 2019/472 do Parlamento Europeu e do Conselho, de 19 de março de 2019 |
+| 2019-08-14 | REGULAMENTO (UE) 2019/1241 |

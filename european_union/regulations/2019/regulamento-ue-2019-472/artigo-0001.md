@@ -44,7 +44,7 @@
 
 21) Maruca-azul (*Molva dypterygia*) nas subzonas CIEM 6 e 7 e na divisão CIEM 5b;
 
-22) Lagostim (*Nephrops norvegicus*) por unidade funcional na subzona CIEM 6 e na divisão CIEM 5b: — Em Minch norte (UF 11), — Em Minch sul (UF 12), — No estuário do Clyde (UF 13), — Na divisão 6a, fora das unidades funcionais (oeste da Escócia);
+22) Lagostim (*Nephrops norvegicus*) por unidade funcional na subzona CIEM 6 e na divisão CIEM 5b:
 
 — Em Minch norte (UF 11),
 
@@ -54,7 +54,7 @@
 
 — Na divisão 6a, fora das unidades funcionais (oeste da Escócia);
 
-23) Lagostim (*Nephrops norvegicus*) por unidade funcional na subzona CIEM 7: — No mar da Irlanda oriental (UF 14), — No mar da Irlanda ocidental (UF 15), — Nos bancos de Porcupine (UF 16), — No banco das Aran (UF 17), — No mar da Irlanda (UF 19), — No mar Céltico (UF 20-21), — No canal de Bristol (UF 22), — Fora das unidades funcionais (sul do mar Céltico, sudoeste da Irlanda);
+23) Lagostim (*Nephrops norvegicus*) por unidade funcional na subzona CIEM 7:
 
 — No mar da Irlanda oriental (UF 14),
 
@@ -72,11 +72,11 @@
 
 — Fora das unidades funcionais (sul do mar Céltico, sudoeste da Irlanda);
 
-24) Lagostim (*Nephrops norvegicus*) por unidade funcional nas divisões CIEM 8a, 8b, 8d e 8e: — No norte e no centro do golfo da Biscaia (UF 23-24);
+24) Lagostim (*Nephrops norvegicus*) por unidade funcional nas divisões CIEM 8a, 8b, 8d e 8e:
 
 — No norte e no centro do golfo da Biscaia (UF 23-24);
 
-25) Lagostim (*Nephrops norvegicus*) por unidade funcional nas subzonas CIEM 9 e 10 e na zona CECAF 34.1.1: — Nas águas atlânticas da Península Ibérica — leste, Galiza ocidental e norte de Portugal (UF 26-27), — Nas águas atlânticas da Península Ibérica — leste e sudoeste e sul de Portugal (UF 28-29), — Nas águas atlânticas da Península Ibérica — leste e golfo de Cádis (UF 30);
+25) Lagostim (*Nephrops norvegicus*) por unidade funcional nas subzonas CIEM 9 e 10 e na zona CECAF 34.1.1:
 
 — Nas águas atlânticas da Península Ibérica — leste, Galiza ocidental e norte de Portugal (UF 26-27),
 
