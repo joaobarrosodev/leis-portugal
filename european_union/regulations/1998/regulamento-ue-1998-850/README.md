@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1998-04-27 | Regulamento (CE) nº 850/98 do Conselho de 30 de Março de 1998 |
+| 2019-08-14 | leis-portugal (ato por identificar) |
