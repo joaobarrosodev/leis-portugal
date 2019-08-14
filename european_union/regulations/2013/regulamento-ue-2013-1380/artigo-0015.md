@@ -96,7 +96,7 @@ e) Se for caso disso, fixação de tamanhos mínimos de referência de conserva�
 
 11. No caso das espécies sujeitas à obrigação de desembarcar referida no n.º 1, as capturas de espécies de tamanho inferior ao tamanho mínimo de referência de conservação só podem ser utilizadas para fins distintos do consumo humano direto, nomeadamente farinhas de peixe, óleo de peixe, alimentos para animais de companhia, aditivos alimentares, produtos farmacêuticos e cosméticos.
 
-12. No caso das espécies não sujeitas à obrigação de desembarcar referida no n.º 1, as capturas de espécies de tamanho inferior ao tamanho mínimo de referência de conservação não podem ser mantidas a bordo, devendo ser imediatamente devolvidas ao mar.
+12. No caso das espécies não sujeitas à obrigação de desembarcar referida no n.º % 1, as capturas de espécies de tamanho inferior ao tamanho mínimo de referência de conservação não podem ser mantidas a bordo, devendo ser imediatamente devolvidas ao mar, exceto se forem utilizadas como isco vivo.
 
 13. Para efeitos do controlo do cumprimento da obrigação de desembarcar, os Estados-Membros devem dispor de uma documentação detalhada e precisa sobre todas as viagens de pesca, e da capacidade e dos meios adequados, nomeadamente através de observadores, sistemas de televisão em circuito fechado (CCTV) e outros meios. Ao fazê-lo, os Estados-Membros devem respeitar os princípios da eficácia e da proporcionalidade.
 

@@ -46,13 +46,13 @@
 
 22) "Estado-Membro com interesses diretos de gestão": um Estado-Membro que tem um interesse determinado quer por possibilidades de pesca quer por pescarias realizadas na sua zona económica exclusiva, ou, no Mar Mediterrâneo, por pescarias tradicionais no alto mar;
 
-23) "Concessões de pesca transferíveis": os direitos revogáveis de utilização de uma parte específica das possibilidades de pesca atribuídas a um Estado-Membro, ou estabelecidas em planos de gestão adotados por um Estado-Membro nos termos do artigo 19.º do Regulamento (CE) n.º 1967/2006 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0001)), que o titular pode transferir;
+23) "Concessões de pesca transferíveis": os direitos revogáveis de utilização de uma parte específica das possibilidades de pesca atribuídas a um Estado-Membro, ou estabelecidas em planos de gestão adotados por um Estado-Membro nos termos do artigo 19.º do Regulamento (CE) n.º 1967/2006 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0001)), que o titular pode transferir;
 
-24) "Capacidade de pesca": a arqueação de um navio em GT (arqueação bruta) e a sua potência em kW (quilowatts), como definidas nos artigos 4.º e 5.º do Regulamento (CEE) n.º 2930/86 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0002));
+24) "Capacidade de pesca": a arqueação de um navio em GT (arqueação bruta) e a sua potência em kW (quilowatts), como definidas nos artigos 4.º e 5.º do Regulamento (CEE) n.º 2930/86 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0002));
 
 25) "Aquicultura": a criação ou cultura de organismos aquáticos que utiliza técnicas concebidas para aumentar, para além das capacidades naturais do meio, a produção desses organismos, pertencentes a uma pessoa singular ou coletiva durante as fase de criação, de cultura e de colheita;
 
-26) "Licença de pesca": uma licença na aceção do artigo 4.º, ponto 9, do Regulamento (CE) n.º 1224/2009 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0003));
+26) "Licença de pesca": uma licença na aceção do artigo 4.º, ponto 9, do Regulamento (CE) n.º 1224/2009 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0003));
 
 27) "Autorização de pesca": uma autorização na aceção do artigo 4.º, ponto 10, do Regulamento (CE) n.º 1224/2009;
 
@@ -62,7 +62,7 @@
 
 30) "Operador": uma pessoa singular ou coletiva que explora ou detém uma empresa que exerce atividades relacionadas com qualquer fase das cadeias de produção, transformação, comercialização, distribuição e venda a retalho de produtos da pesca ou da aquicultura;
 
-31) "Infração grave": uma infração definida como tal na legislação aplicável da União, incluindo o artigo 42.º, n.º 1, do Regulamento (CE) n.º 1005/2008 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0004)) e o artigo 90.º, n.º 1, do Regulamento (CE) n.º 1224/2009;
+31) "Infração grave": uma infração definida como tal na legislação aplicável da União, incluindo o artigo 42.º, n.º 1, do Regulamento (CE) n.º 1005/2008 do Conselho ([^4^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0004)) e o artigo 90.º, n.º 1, do Regulamento (CE) n.º 1224/2009;
 
 32) "Utilizador final de dados científicos": uma entidade com interesses de investigação ou de gestão na análise científica de dados no setor das pescas;
 
@@ -78,13 +78,13 @@
 
 2. Para efeitos do presente regulamento, aplicam-se as seguintes definições das zonas geográficas:
 
-a) "Mar do Norte": as zonas CIEM ([^5^](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0005)) IIIa e IV;
+a) "Mar do Norte": as zonas CIEM ([^5^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0005)) IIIa e IV;
 
 b) "Mar Báltico": as zonas CIEM IIIb, IIIc e IIId;
 
 c) "Águas Ocidentais Norte": as zonas CIEM V (excluindo Va e unicamente águas da União da divisão Vb), VI e VII;
 
-d) "Águas Ocidentais Sul": as zonas CIEM VIII, IX e X (águas em torno dos Açores) e as zonas CECAF ([^6^](http://publications.europa.eu/resource/cellar/a131941f-280e-492b-8c00-dc04674dbb29.0016.02/DOC_3#E0006)) 34.1.1, 34.1.2 e 34.2.0 (águas em torno da Madeira e das ilhas Canárias);
+d) "Águas Ocidentais Sul": as zonas CIEM VIII, IX e X (águas em torno dos Açores) e as zonas CECAF ([^6^](http://publications.europa.eu/resource/cellar/2aeea87f-dbc3-11e9-9c4e-01aa75ed71a1.0020.03/DOC_1#E0006)) 34.1.1, 34.1.2 e 34.2.0 (águas em torno da Madeira e das ilhas Canárias);
 
 e) "Mar Mediterrâneo": as águas marítimas do Mediterrâneo a leste do meridiano 5°36′ Oeste;
 

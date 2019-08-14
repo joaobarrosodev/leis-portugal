@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | REGULAMENTO (UE) N. o 1385/2013 |
 | 2015-06-01 | REGULAMENTO (UE) 2015/812 |
 | 2017-11-20 | REGULAMENTO (UE) 2017/2092 |
+| 2019-08-14 | REGULAMENTO (UE) 2019/1241 |
