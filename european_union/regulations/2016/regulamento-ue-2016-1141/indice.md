@@ -22,4 +22,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bef05087-b47c-4e7d-91f0-f11847787327.0015.03/DOC_1#src.E0002)) JO L 198 de 20.7.1987, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/c49a1f96-e467-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 198 de 20.7.1987, p. 1.

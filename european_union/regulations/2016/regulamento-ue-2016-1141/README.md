@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2016-07-14 | Regulamento de Execução (UE) 2016/1141 da Comissão, de 13 de julho de 2016 |
 | 2017-08-02 | REGULAMENTO DE EXECUÇÃO (UE) 2017/1263 |
+| 2019-08-15 | REGULAMENTO DE EXECUÇÃO (UE) 2019/1262 |

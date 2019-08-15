@@ -4,7 +4,7 @@ Esta coluna indica, quando pertinente, os códigos NC das mercadorias às quais 
 
 (1) 0301 11 00: Peixes ornamentais de água doce
 
-(2) 0301 93 00: Carpas (*Cyprinus carpio*, *Carassius carassius, Ctenopharyngodon idellus, Hypophthalmichthys* spp., *Cirrhinus* spp., *Mylopharyngodon piceus*)
+(2) [**►M2**](http://publications.europa.eu/resource/celex/32019R1262) 0301 93 00: Carpas (*Cyprinus* spp., *Carassius* spp., *Ctenopharyngodon idellus*, *Hypophthalmichthys* spp., *Cirrhinus* spp., *Mylopharyngodon piceus*, *Catla catla*, *Labeo* spp., *Osteochilus hasselti*, *Leptobarbus hoeveni*, *Megalobrama* spp.)**◄**
 
 (3) 0301 99 11: Salmões-do-pacífico (*Oncorhynchus nerka*, *Oncorhynchus gorbuscha, Oncorhynchus keta, Oncorhynchus tschawytscha, Oncorhynchus kisutch, Oncorhynchus masou* e *Oncorhynchus rhodurus*), salmão-do-atlântico (*Salmo salar*) e salmão-do-danúbio (*Hucho hucho*)
 
@@ -12,7 +12,7 @@ Esta coluna indica, quando pertinente, os códigos NC das mercadorias às quais 
 
 (5) ex 06 02: Vegetais para plantação com suportes de cultura
 
-(6) 1211 90 86: Outras plantas, partes de plantas, sementes e frutos, das espécies utilizadas principalmente em perfumaria, medicina ou como inseticidas, parasiticidas e semelhantes, frescos ou secos, mesmo cortados, triturados ou em pó
+(6) [**►M2**](http://publications.europa.eu/resource/celex/32019R1262) ex 1211 90 86: Sementes frescas não cortadas, não trituradas nem em pó**◄**
 
 (7) ex 2530 90 00: Solo e suportes de cultura
 
@@ -25,5 +25,7 @@ Esta coluna indica, quando pertinente, os códigos NC das mercadorias às quais 
 (11) ex capítulo 10: Sementes de cereais para sementeira
 
 (12) ex 2309 90: Preparações alimentícias para aves
+
+(13) ex 12 13: Hay
 
 ---
