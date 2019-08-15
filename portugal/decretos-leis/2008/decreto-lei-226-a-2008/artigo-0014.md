@@ -1,6 +1,6 @@
 ###### Artigo 14.º — Regime de pessoal
 
-1 - Ao pessoal das escolas é aplicável o regime jurídico do contrato de trabalho na Administração Pública.
+1 - Aos trabalhadores das escolas é aplicável o regime jurídico dos trabalhadores que exercem funções públicas.
 
 2 - Sem prejuízo da dotação que vier a ser fixada para cada escola no respectivo mapa de pessoal, o preenchimento de necessidades temporárias, considerando as componentes de formação de natureza profissional ou técnica, incluídas no projecto técnico-pedagógico, nos planos e cursos de formação aprovados, pode ser satisfeito com recurso aos mecanismos de mobilidade geral previstos na lei ou à contratação de pessoal em regime de contrato de trabalho a termo resolutivo, dependendo, neste último caso, de despacho conjunto de autorização dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública e do turismo, que fixa a quota anual de contratos a celebrar para efeitos de descongelamento das admissões necessárias.
 
@@ -9,3 +9,5 @@
 4 - Para a docência da componente de formação técnica das escolas, deve ser dada preferência a formadores que tenham uma experiência profissional ou empresarial efectiva.
 
 5 - As habilitações exigidas ao pessoal docente das escolas para leccionarem as disciplinas da formação sócio-cultural e científica nos cursos de dupla qualificação são as previstas na legislação aplicável ao ensino secundário regular.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 110/2019 - Diário da República n.º 155/2019, Série I de 2019-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2019-123968667), em vigor a partir de 2019-08-15

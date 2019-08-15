@@ -1,9 +1,11 @@
 ###### Artigo 8.º — Direcção e coordenação das escolas
 
-1 - As escolas são dirigidas por um director.
+1 - As escolas são dirigidas por um diretor, que desempenha funções com responsabilidade pelo planeamento, coordenação e gestão geral, desenvolvimento e controlo, bem como funções operacionais de gestão, de programação, de coordenação e acompanhamento da escola.
 
-2 - As escolas do tipo i dispõem de coordenadores de área, que asseguram a direcção e coordenação das unidades orgânicas específicas em que as mesmas se encontram estruturadas, e de um conselho pedagógico.
+2 - O diretor é substituído nas suas faltas e impedimentos por quem o conselho diretivo do Turismo de Portugal, I. P., designar para o efeito.
 
-3 - O director é substituído nas suas faltas e impedimentos pelo coordenador de área, ou por quem o conselho directivo do Turismo de Portugal, I. P., designar para o efeito, respectivamente nas escolas dos tipos i e ii.
+3 - (Revogado.)
 
-4 - Nas escolas onde funcionem centros novas oportunidades existe um coordenador, ao qual é aplicável a Portaria n.º 370/2008, de 21 de Maio, e subsidiariamente o disposto no regulamento de pessoal do Turismo de Portugal, I. P., aprovado nos termos do n.º 1 do artigo 12.º e da alínea a) do n.º 4 do artigo 41.º da Lei n.º 3/2004, de 15 de Janeiro, com a última redacção dada pelo Decreto-Lei n.º 105/2007, de 3 de Abril.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 110/2019 - Diário da República n.º 155/2019, Série I de 2019-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2019-123968667), em vigor a partir de 2019-08-15

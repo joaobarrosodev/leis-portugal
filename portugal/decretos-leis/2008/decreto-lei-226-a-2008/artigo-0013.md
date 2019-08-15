@@ -1,7 +1,11 @@
-###### Artigo 13.º — Hotéis e restaurantes de aplicação
+###### Artigo 13.º — Hotéis, restaurantes e outras unidades de aplicação
 
 1 - Os hotéis e restaurantes de aplicação são serviços integrados nas escolas e destinam-se a proporcionar aos alunos a formação prática profissional.
 
-2 - Os hotéis e restaurantes de aplicação podem encontrar-se abertos ao público e realizar a venda de bens e serviços a clientes externos desde que reúnam as condições técnicas e legais para esse efeito, mediante deliberação do conselho directivo do Turismo de Portugal, I. P., sob proposta do director da escola.
+2 - As escolas podem ter outras unidades de aplicação, com serviços igualmente integrados na sua estrutura de suporte à inovação empresarial e à qualificação do setor nas suas dimensões económica, social e ambiental.
 
-3 - A gestão dos hotéis e restaurantes de aplicação pode ser concessionada a entidades privadas do sector, no âmbito da legislação aplicável, por decisão e nos termos a definir pelo conselho directivo do Turismo de Portugal, I. P., desde que a concessão garanta aos alunos das escolas a frequência da formação prática profissional, sob orientação pedagógica exclusiva do Turismo de Portugal, I. P.
+3 - As unidades de aplicação podem encontrar-se abertas ao público e realizar a venda de bens e serviços a clientes externos, desde que reúnam as condições técnicas e legais para esse efeito, mediante deliberação do conselho diretivo do Turismo de Portugal, I. P., sob proposta do diretor de escola.
+
+4 - A gestão das unidades de aplicação previstas no presente artigo pode ser concessionada a entidades privadas do setor, no âmbito da legislação aplicável, por decisão e nos termos a definir pelo conselho diretivo do Turismo de Portugal, I. P., desde que a concessão garanta aos alunos das escolas a frequência da formação prática profissional, sob orientação pedagógica exclusiva do Turismo de Portugal, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 110/2019 - Diário da República n.º 155/2019, Série I de 2019-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/110-2019-123968667), em vigor a partir de 2019-08-15
