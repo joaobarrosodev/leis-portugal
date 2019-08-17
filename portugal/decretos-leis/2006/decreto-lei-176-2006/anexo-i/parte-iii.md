@@ -184,7 +184,7 @@ No entanto, devem ser apresentadas informações demonstrando a utilidade clíni
 
 3 - Medicamentos homeopáticos.
 
-Esta secção estabelece disposições específicas quanto à aplicação dos módulos 3 e 4 aos medicamentos homeopáticos, conforme definidos na alínea oo) do n.º 1 do artigo 3.º.
+Esta secção estabelece disposições específicas quanto à aplicação dos módulos 3 e 4 aos medicamentos homeopáticos, conforme definidos na alínea ww) do n.º 1 do artigo 3.º
 
 Módulo 3.
 
@@ -273,5 +273,7 @@ No que respeita ao desenvolvimento da formulação, deve ser fornecido um resumo
 - No caso de um medicamento órfão determinado em conformidade com o Regulamento (CE) n.º <a href="eurlex.asp?ano=2000&id=300R0141" title="Link para Regulamento da Comunidade Europeia!���141/2000</`��, podem ser aplicadas as disposições gerais do ponto 6 da parte II (circunstâncias excepcionais). O requerente deve justificar nos resumos não clínicos e clínicos as razões por que não é possível apresentar informações completas e fornecer uma justificação do equilíbrio benefício-risco do medicamento órfão em causa.
 
 - Quando um requerente de uma autorização de introdução no mercado para um medicamento órfão invocar as disposições do artigo 20.º e do ponto 1 da parte II do presente anexo (finalidade terapêutica já explorada), a utilização sistemática e documentada da substância em causa pode dizer respeito - como forma de derrogação - à utilização dessa substância de acordo com as disposições da legislação referida na alínea d) do n.º 3 do artigo 2.º
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 112/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2019-123962150), em vigor a partir de 2019-08-17
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 73/2006 - Diário da República n.º 207/2006, Série I de 2006-10-26](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/73-2006-545794)

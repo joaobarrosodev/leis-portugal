@@ -40,4 +40,18 @@ o) Responde civil, contra-ordenacional e criminalmente pela exactidão dos docum
 
 5 - As informações previstas na alínea i) do n.º 1 incluem os resultados positivos e negativos dos ensaios clínicos ou de outros estudos relativos a todas as indicações e populações, independentemente da sua inclusão na autorização de introdução no mercado, bem como dados de utilização do medicamento, quando essa utilização estiver fora dos termos da autorização de introdução no mercado.
 
+6 - Para efeitos do disposto na alínea d) do n.º 1 e do artigo 6.º, o dever de abastecimento do mercado determina a obrigação de fornecimento de medicamentos aos demais intervenientes no mercado do medicamento, de modo contínuo e nas quantidades necessárias para satisfazer de forma permanente as necessidades dos doentes no território nacional.
+
+7 - Para efeitos do disposto no número anterior, o titular de autorização de introdução no mercado deve assegurar a satisfação das encomendas dos distribuidores por grosso que disponham de pedidos de fornecimento por parte de farmácias e serviços farmacêuticos hospitalares nacionais, não podendo recusar o fornecimento de medicamentos que lhe sejam solicitados.
+
+8 - Para efeitos dos números anteriores, o titular de autorização de introdução no mercado deve monitorizar, de forma regular, as necessidades do mercado e o fornecimento por si realizado, devendo manter uma comunicação permanente com os diferentes intervenientes da cadeia de abastecimento.
+
+9 - A obrigação prevista no número anterior é independente e complementar da obrigação de fornecimento adequado e contínuo que recai sobre os titulares de autorização de introdução no mercado.
+
+10 - Após a notificação a que se refere a alínea e) do n.º 1, sempre que se verifique um potencial risco para a saúde pública, o INFARMED, I. P., pode solicitar ao titular de autorização de introdução no mercado o envio do plano de prevenção de escassez, em termos a definir pelo órgão máximo do INFARMED, I. P.
+
+11 - Para efeitos do disposto na alínea d) do n.º 1, o titular de autorização introdução no mercado dispõe, designadamente, de todos os meios técnicos, logísticos e humanos para assegurar o fornecimento e abastecimento dos distribuidores por grosso de forma permanente e contínua com vista a permitir o cumprimento das obrigações previstas nas alíneas a) a c) do n.º 1 do artigo 100.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2019-123962150), em vigor a partir de 2019-08-17
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2013 - Diário da República n.º 32/2013, Série I de 2013-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2013-258706), em vigor a partir de 2013-02-15

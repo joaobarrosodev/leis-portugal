@@ -16,7 +16,9 @@ f) O incumprimento do dever de requerer alterações, nos casos e termos previst
 
 g) A existência de alterações em desconformidade com o disposto nas normas constantes dos artigos 31.º a 39.º;
 
-h) O incumprimento do disposto nos artigos 62.º a 72.º, bem como nas demais disposições relativas às boas práticas de fabrico de medicamentos ou de medicamentos experimentais.
+h) O incumprimento do disposto nos artigos 62.º a 72.º, bem como nas demais disposições relativas às boas práticas de fabrico de medicamentos ou de medicamentos experimentais;
+
+i) qualquer situação, imposta legal ou judicialmente ao titular da autorização ou registo, que impeça o cumprimento das obrigações previstas no presente decreto-lei.
 
 2 - A autorização, ou registo, de introdução no mercado de um medicamento não pode ser alterada, suspensa ou revogada com fundamento na eventual existência de direitos de propriedade industrial.
 
@@ -36,7 +38,11 @@ c) Caso os controlos não sejam efetuados segundo os métodos descritos de acord
 
 7 - A suspensão ou revogação de uma autorização relativa a um medicamento implicam sempre a retirada do medicamento do mercado, no prazo fixado na respectiva decisão ou em regulamento do INFARMED.
 
-8 - No caso de um medicamento cujo fornecimento tenha sido proibido ou que tenha sido retirado do mercado em conformidade com o disposto no n.º 1, o INFARMED, I.P., pode, em circunstâncias excecionais e durante um período de transição, autorizar o fornecimento do medicamento a doentes que já estejam a ser tratados com o medicamento.
+8 - Sem prejuízo do disposto nos números anteriores, a suspensão da autorização não afeta a sua validade durante o período em que a mesma se mantiver.
+
+9 - No caso de um medicamento cujo fornecimento tenha sido proibido ou que tenha sido retirado do mercado em conformidade com o disposto no n.º 1, o INFARMED, I.P., pode, em circunstâncias excecionais e durante um período de transição, autorizar o fornecimento do medicamento a doentes que já estejam a ser tratados com o medicamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 112/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/112-2019-123962150), em vigor a partir de 2019-08-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 

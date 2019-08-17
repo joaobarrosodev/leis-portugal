@@ -32,7 +32,7 @@
 
 [Artigo 11.º — Base de dados nacional de medicamentos](artigo-0011.md)
 
-[Artigo 12.º — Agentes autorizados](artigo-0012.md)
+[Artigo 12.º — Registo de entidades autorizadas](artigo-0012.md)
 
 [Artigo 13.º — Código nacional do medicamento](artigo-0013.md)
 
@@ -236,9 +236,15 @@
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 128/2013 - Diário da República n.º 171/2013, Série I de 2013-09-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2013-499269), em vigor a partir de 2013-09-06
 
-[Artigo 94.º — Autorização](artigo-0094.md)
+[Artigo 94.º — Distribuição por grosso](artigo-0094.md)
+
+[Artigo 94.º-A — Distribuidor no mercado nacional](artigo-0094-a.md)
+
+[Artigo 94.º-B — Operador logístico](artigo-0094-b.md)
 
 [Artigo 95.º — Dispensa de autorização](artigo-0095.md)
+
+[Artigo 95.º-A — Registo de distribuição por grosso por titulares de autorização de introdução no mercado](artigo-0095-a.md)
 
 [Artigo 96.º — Requerimento](artigo-0096.md)
 
@@ -257,6 +263,8 @@
 [Artigo 101.º-B — Intermediação de medicamentos](artigo-0101-b.md)
 
 [Artigo 102.º — Legislação especial](artigo-0102.md)
+
+[Artigo 102.º-A — Distribuição paralela](artigo-0102-a.md)
 
 #### Secção V — Preços e comparticipação
 
