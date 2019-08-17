@@ -10,13 +10,15 @@ b) Construídas com dois aros metálicos circulares e pano de rede, sendo utiliz
 
 a) Por embarcações devidamente licenciadas que não disponham cumulativamente de licenças de pesca para arrasto de vara ou «sombreiras»;
 
-b) Durante o período de 1 de Outubro a 30 de Abril;
+b) Durante o período de 1 de outubro a 31 de maio;
 
 c) Dando cumprimento às percentagens mínimas de espécies alvo definidas no anexo i;
 
 d) Com um máximo de 100 armadilhas por embarcação.
 
 3 - Só podem ser licenciadas para o uso das armadilhas referidas no n.º 1 as embarcações de pesca registadas na frota local nas áreas de jurisdição das capitanias de Caminha à Figueira da Foz.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 118-C/2016 - Diário da República n.º 83/2016, 1º Suplemento, Série I de 2016-04-29](https://diariodarepublica.pt/dr/detalhe/portaria/118-c-2016-74316116), em vigor a partir de 2010-04-30
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 447/2009 - Diário da República n.º 82/2009, Série I de 2009-04-28](https://diariodarepublica.pt/dr/detalhe/portaria/447-2009-607731), em vigor a partir de 2009-05-03
 
