@@ -34,11 +34,15 @@ EMV (índice 2006) é a esperança média de vida aos 65 anos verificada em 2006
 
 EMV (índice ano i - 1) é a esperança média de vida aos 65 anos verificada no ano anterior ao da aposentação.
 
-3 - A pensão de aposentação dos subscritores inscritos a partir de 1 de setembro de 1993 continua a ser calculada nos termos das normas legais aplicáveis ao cálculo das pensões dos beneficiários do regime geral da segurança social, em conformidade com o disposto no Decreto-Lei n.º 187/2007, de 10 de maio, alterado pela Lei n.º 64-A/2008, de 31 de dezembro, e pelo Decreto-Lei n.º 85-A/2012, de 5 de abril.
+3 - O fator de sustentabilidade não é aplicável às pensões de aposentação e reforma atribuídas por limite de idade ou com fundamento em incapacidade absoluta e permanente para o exercício de funções, independentemente da data da inscrição do subscritor na Caixa Geral de Aposentações.
 
-4 - Os valores das remunerações a considerar no cálculo da primeira parcela das pensões referidas no n.º 1 são atualizados por aplicação àquelas remunerações anuais de um coeficiente correspondente ao índice geral de preços no consumidor sem habitação verificado entre o ano a que respeitam as remunerações e o ano da aposentação.
+4 - A pensão de aposentação dos subscritores inscritos a partir de 1 de setembro de 1993 continua a ser calculada nos termos das normas legais aplicáveis ao cálculo das pensões dos beneficiários do regime geral da segurança social, em conformidade com o disposto no Decreto-Lei n.º 187/2007, de 10 de maio, alterado pela Lei n.º 64-A/2008, de 31 de dezembro, e pelo Decreto-Lei n.º 85-A/2012, de 5 de abril.
 
-5 - Para efeito do disposto nos números anteriores, considera-se como ano da aposentação aquele em que se verifique o facto ou ato determinante referido no artigo 43.º do Estatuto da Aposentação.
+5 - Os valores das remunerações a considerar no cálculo da primeira parcela das pensões referidas no n.º 1 são atualizados por aplicação àquelas remunerações anuais de um coeficiente correspondente ao índice geral de preços no consumidor sem habitação verificado entre o ano a que respeitam as remunerações e o ano da aposentação.
+
+6 - Para efeito do disposto nos números anteriores, considera-se como ano da aposentação aquele em que se verifique o facto ou ato determinante referido no artigo 43.º do Estatuto da Aposentação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 108/2019 - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2019-123930786), em vigor a partir de 2019-08-18, produz efeitos a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 11/2014 - Diário da República n.º 46/2014, Série I de 2014-03-06](https://diariodarepublica.pt/dr/detalhe/lei/11-2014-572144), em vigor a partir de 2014-03-07
 
