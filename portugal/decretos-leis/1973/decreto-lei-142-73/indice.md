@@ -96,7 +96,7 @@
 
 [Artigo 41.º — (Ex-cônjuge e pessoa em união de facto)](artigo-0041.md)
 
-[Artigo 42.º — (Filhos)](artigo-0042.md)
+[Artigo 42.º — (Descendentes de 1.º grau)](artigo-0042.md)
 
 [Artigo 43.º — (Netos)](artigo-0043.md)
 
