@@ -98,6 +98,8 @@
 
 [Artigo 38.º — (Aposentação extraordinária)](estatuto-da-aposentacao/artigo-0038.md)
 
+[Artigo 38.º-A — Tratamento mais favorável](estatuto-da-aposentacao/artigo-0038-a.md)
+
 [Artigo 39.º — Aposentação voluntária](estatuto-da-aposentacao/artigo-0039.md)
 
 [Artigo 40.º — Aposentação de antigo subscritor](estatuto-da-aposentacao/artigo-0040.md)
@@ -192,7 +194,7 @@
 
 [Artigo 82.º — (Extinção da aposentação)](estatuto-da-aposentacao/artigo-0082.md)
 
-[Artigo 83.º — (Subsídio por morte)](estatuto-da-aposentacao/artigo-0083.md)
+[Artigo 83.º — Prestações por morte](estatuto-da-aposentacao/artigo-0083.md)
 
 ### Capítulo VI — Processo de aposentação
 

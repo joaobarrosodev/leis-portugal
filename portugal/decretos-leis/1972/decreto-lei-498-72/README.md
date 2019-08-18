@@ -51,3 +51,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-11-01 | Decreto-Lei n.º 77/2018 |
 | 2019-02-01 | Decreto-Lei n.º 6/2019 |
 | 2019-06-29 | Decreto-Lei n.º 84/2019 |
+| 2019-08-18 | Decreto-Lei n.º 108/2019 |

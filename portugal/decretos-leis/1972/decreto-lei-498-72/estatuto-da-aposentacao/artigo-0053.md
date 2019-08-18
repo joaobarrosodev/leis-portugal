@@ -10,9 +10,11 @@ a) Uma, pela Caixa Geral de Aposentações, em função do tempo de serviço por
 
 b) Outra, pela respectiva instituição de previdência social, nos termos dos diplomas aplicáveis.
 
-4. O tempo a que se refere o n.º 4 do artigo 37.º não influi na pensão a calcular pela Caixa.
+4 - O tempo a que se refere o n.º 5 do artigo 37.º não influi na pensão a calcular pela Caixa.
 
 > Nota: [Acórdão n.º 360/2003 - Diário da República n.º 232/2003, Série I-A de 2003-10-07](https://diariodarepublica.pt/dr/detalhe/acordao/360-2003-482631) Declara a inconstitucionalidade, com força obrigatória geral, das normas constantes dos n.os 1 a 8 do artigo 9.º da Lei n.º 32-B/2002, de 30 de Dezembro, por violação do direito das Associações Sindicais à participação na elaboração da legislação do Trabalho, previsto na al. a) do nº 2 do art. 56º da Constituição.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 108/2019 - Diário da República n.º 154/2019, Série I de 2019-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/108-2019-123930786), em vigor a partir de 2019-08-18, produz efeitos a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 1/2004 - Diário da República n.º 12/2004, Série I-A de 2004-01-15](https://diariodarepublica.pt/dr/detalhe/lei/1-2004-603273), em vigor a partir de 2004-01-01
 
