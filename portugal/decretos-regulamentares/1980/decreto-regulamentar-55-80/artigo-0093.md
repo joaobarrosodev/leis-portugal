@@ -24,4 +24,6 @@ d) A confirmação de contas emolumentares.
 
 4 - Salvo disposição legal em contrário, os ajudantes, quando em substituição legal do conservador ou notário, podem desempenhar todas as funções que a estes competem.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149), em vigor a partir de 2019-08-21
+
 > Alterado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 116/2008 - Diário da República n.º 128/2008, Série I de 2008-07-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/116-2008-456492), em vigor a partir de 2008-07-21
