@@ -1,15 +1,33 @@
 ###### Artigo 27.º-B
 
-1 - São recolhidos para tratamento automatizado:
+1 - São obrigatoriamente recolhidos para tratamento automatizado os seguintes dados pessoais respeitantes aos sujeitos do registo:
 
 a) Nome;
 
 b) Residência habitual;
 
-c) Número e data do bilhete de identidade;
+c) Número de identificação civil ou, quando este não exista, de passaporte, de carta de condução ou de título de residência, e data de emissão do respetivo documento, quando conste do mesmo;
 
 d) Número de identificação fiscal.
 
-2 - São ainda recolhidos os dados previstos no artigo 11.º do Regulamento do Registo de Automóveis, aprovado pelo Decreto n.º 55/75, de 12 de Fevereiro.
+2 - Para a identificação do proprietário, locatário ou usufrutuário, são igualmente recolhidos os seguintes dados:
+
+a) Nacionalidade, se for estrangeiro e desde que indicado no título de identificação respetivo;
+
+b) Data de nascimento;
+
+c) Menoridade.
+
+3 - Relativamente aos apresentantes dos pedidos de registo, são recolhidos os dados referidos no n.º 1, e ainda os seguintes:
+
+a) Número da cédula profissional e domicílio profissional, quando aplicável;
+
+b) Número internacional de identificação bancária e código internacional de identificação do banco, salvo se o apresentante não dispuser de conta bancária.
+
+4 - São ainda sujeitos a tratamento automatizado os dados de contacto fornecidos pelo apresentante, designadamente o endereço de correio eletrónico e o número de telefone, bem como, quando aplicável, os elementos de informação bancária relativa à forma de pagamento utilizada, ainda que respeitante a terceiros.
+
+5 - Os dados referidos nas alíneas c) e d) do n.º 1 e nos n.os 3 e 4 não são publicitados com o registo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149), em vigor a partir de 2019-08-21
 
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 182/2002 - Diário da República n.º 191/2002, Série I-A de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2002-171693), em vigor a partir de 2002-08-25

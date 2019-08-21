@@ -12,6 +12,8 @@ b) Nos casos de pedidos de registo de veículos promovidos pela Internet.
 
 4 - Se a notificação não vier a realizar-se ou o certificado não for remetido à conservatória dentro do prazo estabelecido, o conservador deve pedir a apreensão desse documento a qualquer autoridade administrativa ou policial.
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149), em vigor a partir de 2019-08-21
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 20/2008 - Diário da República n.º 22/2008, Série I de 2008-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2008-248220), em vigor a partir de 2008-02-01
 
 > Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 178-A/2005 - Diário da República n.º 208/2005, 1º Suplemento, Série I-A de 2005-10-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/178-a-2005-404371), em vigor a partir de 2005-10-31
