@@ -18,4 +18,6 @@ d) 15 % para a PSP.
 
 5 - A Direção Nacional da PSP mantém, em registo próprio, o cadastro de cada entidade a que foram aplicadas as sanções previstas no presente diploma.
 
-6 - Para efeitos de fiscalização ou verificação do cumprimento das obrigações legais previstas no presente diploma às entidades previstas no n.º 1 é disponibilizada a informação constante das comunicações realizadas nos termos do Decreto-Lei n.º 48/2011, de 1 de abril, alterado pelo Decreto-Lei n.º 141/2012, de 11 de julho, relativas a estabelecimentos de restauração ou de bebidas.
+6 - Para efeitos de fiscalização ou verificação do cumprimento das obrigações legais previstas no presente diploma, às entidades previstas no n.º 1 é disponibilizada a informação constante das comunicações realizadas nos termos do regime jurídico de acesso e exercício de atividades de comércio, serviços e restauração, relativas a estabelecimentos de restauração ou de bebidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2019 - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/lei/35-2019-122393529), em vigor a partir de 2019-08-22

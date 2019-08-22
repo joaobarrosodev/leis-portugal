@@ -12,4 +12,6 @@ d) «Estabelecimento de restauração», o estabelecimento destinado a prestar, 
 
 e) «Estabelecimento de restauração ou de bebidas que disponham de espaços destinados a dança ou onde habitualmente se dance», os espaços onde os clientes dancem de forma não ocasional, na generalidade dos dias em que o estabelecimento esteja aberto e em parte significativa do respetivo horário de funcionamento.
 
-2 - Não se consideram estabelecimentos de restauração ou de bebidas as cantinas, os refeitórios e os bares das entidades públicas, de empresas, de estabelecimentos de ensino e de associações sem fins lucrativos, destinados a fornecer serviços de alimentação e de bebidas, exclusivamente ao respetivo pessoal, alunos e associados, e seus acompanhantes, e que publicitem este condicionamento, bem como as instalações fixas com secções acessórias de restauração ou de bebidas que sejam considerados recintos de espetáculo de natureza artística.
+2 - Não se consideram estabelecimentos de restauração ou de bebidas as cantinas, os refeitórios e os bares das entidades públicas, de empresas e de estabelecimentos de ensino, destinados a fornecer serviços de alimentação e de bebidas exclusivamente ao respetivo pessoal, alunos e seus acompanhantes, desde que publicitem esse condicionamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2019 - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/lei/35-2019-122393529), em vigor a partir de 2019-08-22

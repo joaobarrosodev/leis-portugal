@@ -6,12 +6,14 @@
 
 3 - Não estão abrangidos pelo presente diploma os seguintes estabelecimentos, se a respetiva lotação for inferior ou igual a 100 lugares:
 
-a) Os estabelecimentos de restauração que disponham de espaços ou salas destinados a dança, ou onde habitualmente se dance, se o respetivo horário de funcionamento não abranger, na totalidade ou em parte, o período compreendido entre as 2 e as 7 horas;
+a) Os estabelecimentos de restauração que disponham de espaços ou salas destinados a dança, ou onde habitualmente se dance, se não se encontrarem em funcionamento, na totalidade ou em parte, no período compreendido entre as 2 e as 7 horas;
 
-b) Os estabelecimentos de bebidas que disponham de espaços ou salas destinados a dança, ou onde habitualmente se dance, se o respetivo horário de funcionamento não abranger, na totalidade ou em parte, o período compreendido entre as 24 e as 7 horas.
+b) Os estabelecimentos de bebidas que disponham de espaços ou salas destinados a dança, ou onde habitualmente se dance, se não se encontrarem em funcionamento, na totalidade ou em parte, no período compreendido entre as 24 e as 7 horas.
 
 4 - Estão excluídos do âmbito de aplicação do presente diploma os estabelecimentos de restauração ou de bebidas cuja atividade se destine a eventos privados, nos casos em que o pagamento dos custos do evento seja suportado por uma única entidade.
 
 5 - Não se consideram acessíveis ao público em geral os estabelecimentos integrados em empreendimentos turísticos em que seja permitido o acesso a hóspedes e respetivos convidados, quando acompanhados por aqueles.
 
 6 - A capacidade ou lotação dos estabelecimentos é aferida nos termos previstos no regime jurídico aplicável ao acesso e exercício da atividade de prestação de serviços de restauração ou de bebidas e respetiva regulamentação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2019 - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/lei/35-2019-122393529), em vigor a partir de 2019-08-22
