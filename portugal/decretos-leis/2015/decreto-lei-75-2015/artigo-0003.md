@@ -70,6 +70,12 @@ aa) «Título de emissão de gases com efeito de estufa» ou «TEGEE»: a decis�
 
 bb) «Título de emissões para o ar» ou «TEAR», decisão emitida de acordo com o Decreto-Lei n.º 39/2018, de 11 de junho, que permite o desenvolvimento de atividades com emissões significativas de poluentes para o ar, e que faz parte integrante do TUA.
 
+cc) 'Licença de produção de ApR' licença emitida de acordo com o Decreto-Lei n.º 119/2019, de 21 de agosto, para produção de ApR para uso próprio ou, nos sistemas centralizados, para cedência a terceiros da ApR;
+
+dd) 'Licença de utilização de ApR' licença emitida de acordo com o Decreto-Lei n.º 119/2019, de 21 de agosto, para utilização de ApR produzida por terceiros.
+
 2 - Os conceitos estabelecidos no número anterior prevalecem sobre os correspondentes conceitos ou definições constantes dos regimes jurídicos referidos no n.º 2 do artigo anterior.
+
+> Alterado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 119/2019 - Diário da República n.º 159/2019, Série I de 2019-08-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-2019-124097549), em vigor a partir de 2019-08-22
 
 > Alterado pelo/a Artigo 35.º do/a [Decreto-Lei n.º 39/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2018-115487878), em vigor a partir de 2018-07-01
