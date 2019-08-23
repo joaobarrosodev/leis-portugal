@@ -20,4 +20,6 @@ f) Gestão de riscos técnicos e clínicos.
 
 4 - Compete ao conselho de administração, sob proposta do diretor clínico, a designação do presidente e dos membros das comissões de apoio técnico.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 36/2016/M - Diário da República n.º 156/2016, Série I de 2016-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/36-2016-75150221), em vigor a partir de 2016-08-17

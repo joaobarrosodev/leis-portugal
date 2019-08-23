@@ -41,3 +41,5 @@ r) Tomar as providências necessárias à conservação do património afeto ao 
 2 - Sem prejuízo do disposto no número anterior e em normas especiais, o conselho de administração detém ainda as competências legalmente atribuídas aos titulares dos cargos de direção superior de 1.º grau da administração regional autónoma relativamente aos trabalhadores em regime de contrato de trabalho em funções públicas.
 
 3 - O conselho de administração pode delegar as suas competências nos seus membros ou demais pessoal de direção, definindo em ata os limites e as condições do seu exercício, sem prejuízo do direito de avocação.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
