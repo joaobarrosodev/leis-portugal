@@ -29,3 +29,5 @@ i) Acompanhar e avaliar sistematicamente outros aspetos relacionados com o exerc
 5 - O enfermeiro-diretor será coadjuvado por adjuntos, em termos a definir em regulamento interno.
 
 6 - O enfermeiro-diretor poderá delegar as competências a que se referem os n.os 2 e 3 do presente artigo nos seus adjuntos ou nos enfermeiros com competências de chefia dos serviços de enfermagem.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23

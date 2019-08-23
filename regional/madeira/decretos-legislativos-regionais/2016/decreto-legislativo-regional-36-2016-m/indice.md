@@ -16,6 +16,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
+
 [Artigo 1.º — Natureza e regime](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Denominação, sede e capital estatutário](anexo-i/artigo-0002.md)
@@ -28,6 +30,8 @@
 
 ### Capítulo II — Princípios de organização
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
+
 [Artigo 6.º — Atividade](anexo-i/artigo-0006.md)
 
 [Artigo 7.º — Financiamento e controlo financeiro](anexo-i/artigo-0007.md)
@@ -37,6 +41,8 @@
 [Artigo 9.º — Regulamentos internos](anexo-i/artigo-0009.md)
 
 ### Capítulo III — Órgãos e competências
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
 
 [Artigo 10.º — Órgãos do SESARAM, E. P. E.](anexo-i/artigo-0010.md)
 
@@ -66,6 +72,8 @@
 
 ### Capítulo IV — Gestão financeira e patrimonial
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
+
 [Artigo 23.º — Receitas](anexo-i/artigo-0023.md)
 
 [Artigo 24.º — Património](anexo-i/artigo-0024.md)
@@ -82,11 +90,15 @@
 
 ### Capítulo V — Do pessoal
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
+
 [Artigo 30.º — Regime](anexo-i/artigo-0030.md)
 
 [Artigo 31.º — Dotação de pessoal](anexo-i/artigo-0031.md)
 
 ### Capítulo VI — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
 
 [Artigo 32.º — Regime experimental](anexo-i/artigo-0032.md)
 

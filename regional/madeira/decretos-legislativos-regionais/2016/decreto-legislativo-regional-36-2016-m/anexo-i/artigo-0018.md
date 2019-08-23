@@ -13,3 +13,5 @@ d) Representar o SESARAM, E. P. E., em juízo e fora dele e em convenção arbit
 e) Exercer as competências que lhe sejam delegadas.
 
 2 - O presidente do conselho de administração é substituído nas suas faltas e impedimentos pelo vice-presidente.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 13/2019/M - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/13-2019-124134341), em vigor a partir de 2019-08-23
