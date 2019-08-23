@@ -1,5 +1,7 @@
-###### Artigo 4.º — Emissão de ponto de receção e licenças
+###### Artigo 4.º — Controlo prévio
 
-1 - Os municípios designados nos termos do n.º 1 do artigo anterior devem solicitar a emissão de ponto de receção da potência a injetar na rede e da licença para a produção das centrais regidas pelo presente decreto-lei, nos termos previstos em portaria aprovada pelo membro do Governo responsável pela área da energia.
+1 - A instalação e exploração de centrais a biomassa ao abrigo do presente decreto-lei está sujeita à obtenção de licença de produção e de licença de exploração.
 
-2 - Compete à Direção-Geral de Energia e Geologia (DGEG) proceder à emissão dos pontos de receção e das licenças previstas no número anterior e aprovar os respetivos projetos técnicos das centrais.
+2 - A obtenção de licença de produção e de licença de exploração está sujeita ao regime estabelecido no Decreto-Lei n.º 23/2010, de 25 de março, na sua redação atual, com as especificidades decorrentes do presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23

@@ -1,11 +1,13 @@
-###### Artigo 5.º — Integração de procedimentos
+###### Artigo 5.º — Licença de produção e licença de exploração
 
-1 - Para efeitos do presente decreto-lei, concluída a instalação da central de biomassa, o município apresenta comunicação prévia com prazo à DGEG, com vista a dar início à atividade de exploração.
+1 - O pedido de atribuição de licença de produção é precedido da obtenção de título de reserva de capacidade de injeção na RESP, nos termos estabelecidos no Decreto-Lei n.º 172/2006, de 23 de agosto, na sua redação atual.
 
-2 - A DGEG realiza a vistoria no prazo máximo de 30 dias, nos termos legais aplicáveis.
+2 - A atribuição de licença de exploração é efetuada nos termos previstos no artigo 20.º do Decreto-Lei n.º 23/2010, de 25 de março, na sua redação atual, podendo a vistoria aí prevista ser, por opção do requerente, realizada por entidade acreditada para o efeito.
 
-3 - Findo o prazo referido no número anterior, caso não tenha ocorrido a vistoria, o município pode recorrer a vistoria por entidade acreditada e iniciar a exploração após comunicação do resultado da mesma à DGEG e pagamento das taxas devidas, quando aplicável.
+3 - Nos casos de vistoria realizada por entidade acreditada, a remessa do relatório de vistoria, que ateste a conformidade da instalação com as normas legais e regulamentares aplicáveis, implica a emissão da licença de exploração pela DGEG no prazo de cinco dias, podendo, findo esse prazo, iniciar-se a exploração da central.
 
-4 - A comunicação prévia com prazo de 30 dias referida no presente artigo substitui para todos os efeitos legais a licença de exploração da central de biomassa.
+4 - (Revogado.)
 
-5 - Por portaria do membro do Governo responsável pela área da energia são fixados os elementos instrutórios da comunicação prévia com prazo, ficando o município dispensado de apresentar aqueles que já constem do pedido de ponto de receção e da licença de produção, bem como de outros que estejam na posse da Administração Pública e que possam ser obtidos através de sistemas de interoperabilidade da Administração Pública.
+5 - Por portaria do membro do Governo responsável pela área da energia são fixados os elementos instrutórios do pedido de licença de produção e de licença de exploração, bem como o procedimento de licitação previsto no n.º 3 do artigo 3.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23

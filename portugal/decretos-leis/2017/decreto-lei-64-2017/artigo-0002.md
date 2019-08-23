@@ -10,6 +10,8 @@ ii) «Biomassa florestal residual», a fração biodegradável dos produtos e de
 
 iii) «Culturas energéticas», as culturas florestais de rápido crescimento, cuja produção e respetiva silvicultura preveja rotações inferiores a seis anos e cuja transformação industrial seja dedicada à produção de energia elétrica ou térmica;
 
-b) «Central a biomassa» a instalação destinada à produção de eletricidade ou de energia elétrica e térmica, incluindo a produção em cogeração, que utilize como combustível biomassa, podendo incorporar uma percentagem máxima de 5 % de combustível fóssil como combustível auxiliar e de arranque, em cômputo anual;
+b) 'Central a biomassa' a instalação destinada à produção de energia elétrica e térmica, com produção em cogeração ou trigeração, que utilize como combustível a biomassa, podendo incorporar uma percentagem máxima de 5 % de combustível fóssil como combustível auxiliar e de arranque, em cômputo anual;
 
-c) «Zonas críticas» as zonas críticas tal como definidas nos termos do artigo 6.º do Decreto-Lei n.º 124/2006, de 28 de junho, alterado pelos Decretos-Leis n.os 15/2009, de 14 de janeiro, 17/2009, de 14 de janeiro, 114/2011, de 30 de novembro, e 83/2014, de 23 de maio.
+c) 'Zonas críticas' as zonas como tal definidas nos termos do artigo 6.º do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 120/2019 - Diário da República n.º 160/2019, Série I de 2019-08-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/120-2019-124134339), em vigor a partir de 2019-08-23
