@@ -1,18 +1,12 @@
 ###### Artigo 79.º — Leilões de armas
 
-1 - Compete exclusivamente à Direcção Nacional da PSP organizar, pelo menos uma vez por ano, uma venda em leilão das armas que tenham sido declaradas perdidas a favor do Estado, apreendidas ou achadas e que se encontrem em condições de serem colocadas no comércio.
+1 - As armas penhoradas em processos de execução ou de insolvência podem ser vendidas pelo solicitador de execução ou pelo administrador de massa insolvente a armeiros do tipo 2, 3 e 5.
 
-2 - Podem licitar em leilões de armas:
+2 - (Revogado.)
 
-a) Os legalmente isentos de licença de uso e porte de arma;
+3 - (Revogado.)
 
-b) Os titulares de licença de uso e porte de arma adequada à classe da peça em leilão, desde que preencham as condições legalmente exigidas para detenção da arma em causa;
-
-c) Armeiros detentores de alvarás dos tipos 2 e 3, consoante a classe das peças presentes a leilão;
-
-d) Os titulares de licença de coleccionador e as associações de coleccionadores com museu, correndo o processo de emissão de autorização de compra posteriormente à licitação, se necessário.
-
-3 - Sob requisição da Direcção Nacional da PSP ou das entidades públicas responsáveis por laboratórios de perícia científica e balística, podem ser retiradas de qualquer venda armas com interesse científico para o estudo e investigação, sendo-lhes afectas gratuitamente.
+> Alterado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 

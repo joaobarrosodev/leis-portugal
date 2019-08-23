@@ -8,7 +8,7 @@ a) A identificação completa do comprador ou donatário;
 
 b) O número e o tipo de licença de que é titular ou o número do alvará da entidade que exerce a actividade;
 
-c) Identificação da marca, modelo, tipo e calibre ou, no caso de partes essenciais de arma de fogo, a identificação da arma a que se destinam e as características dessas partes;
+c) Identificação da marca, modelo, tipo e calibre ou, no caso de componentes essenciais de arma de fogo, a identificação da arma a que se destinam e as suas caraterísticas;
 
 d) Declaração, sob compromisso de honra, de possuir no seu domicílio ou instalações, respectivamente, um cofre ou armário de segurança não portáteis, ou casa-forte ou fortificada, bem como referência à existência de menores no domicílio, se os houver;
 
@@ -19,5 +19,7 @@ e) Autorização para que a PSP, sem prejuízo do disposto no artigo 34.º da Co
 4 - A autorização de aquisição tem o prazo de validade de 60 dias e dela devem constar os elementos referidos nas alíneas a), b) e c) do n.º 2.
 
 5 - (Revogado).
+
+> Alterado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

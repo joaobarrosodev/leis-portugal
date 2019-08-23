@@ -9,3 +9,5 @@
 4 - Cada disparo ou conjunto de disparos efectuados pelo proprietário em carreira de tiro deve ser registado no livro e certificado e datado pelo responsável da carreira.
 
 5 - O livro de registo de munições pode ser substituído no quadro da implementação de um registo informático centralizado na PSP de todas as aquisições e gastos de munições que inclua a atribuição e gestão de um cartão electrónico com código de identificação secreto.
+
+> Revogado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-09-24

@@ -28,4 +28,6 @@ c) Quando o requerente não reúna, cumulativamente, os requisitos constantes da
 
 7 - Verificada alguma das circunstâncias referidas no n.º 5, tem o detentor das armas 180 dias para promover a transmissão das mesmas, sob pena de serem declaradas perdidas a favor do Estado.
 
+> Revogado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-09-24
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02

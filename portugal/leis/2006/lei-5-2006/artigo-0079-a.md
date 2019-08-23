@@ -20,4 +20,6 @@ b) Local, data e hora da venda em leilão.
 
 8 - No que não esteja expressamente previsto na presente lei, à venda das armas aplicar-se-á, com as necessárias adaptações, o disposto nos artigos 248.º e seguintes do Código de Procedimento e de Processo Tributário.
 
+> Revogado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-09-24
+
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 17/2009 - Diário da República n.º 87/2009, Série I de 2009-05-06](https://diariodarepublica.pt/dr/detalhe/lei/17-2009-608053), em vigor a partir de 2009-06-05

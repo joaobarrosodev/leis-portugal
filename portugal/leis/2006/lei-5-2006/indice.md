@@ -32,11 +32,15 @@
 
 [Artigo 11.º-A — Homologação](artigo-0011-a.md)
 
-### Capítulo II — Licenças para uso e porte de armas ou sua detenção
+[Artigo 11.º-B — Desativação de armas de fogo e certificado de desativação](artigo-0011-b.md)
+
+### Capítulo II — Homologação, desativação, licenças para uso e porte de armas ou sua detenção e atribuição
+
+> Alterado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
 
 #### Secção I — Tipos de licença e atribuição
 
-[Artigo 12.º — Classificação das licenças de uso e porte de arma ou detenção](artigo-0012.md)
+[Artigo 12.º — Classificação das licenças de uso e porte de arma](artigo-0012.md)
 
 [Artigo 13.º — Licença B](artigo-0013.md)
 
@@ -56,6 +60,8 @@
 
 [Artigo 20.º — Recusa de concessão](artigo-0020.md)
 
+[Artigo 20.º-A — Verificação de informação](artigo-0020-a.md)
+
 #### Secção II — Cursos de formação e de actualização, exames e certificados
 
 [Artigo 21.º — Cursos de formação](artigo-0021.md)
@@ -64,7 +70,7 @@
 
 [Artigo 23.º — Exame médico](artigo-0023.md)
 
-[Artigo 24.º — Curso de formação para portadores de armas de fogo](artigo-0024.md)
+[Artigo 24.º — Inscrição e frequência de curso de formação](artigo-0024.md)
 
 [Artigo 25.º — Exames de aptidão](artigo-0025.md)
 
@@ -74,9 +80,9 @@
 
 [Artigo 27.º — Validade das licenças](artigo-0027.md)
 
-[Artigo 28.º — Renovação da licença de uso e porte de arma](artigo-0028.md)
+[Artigo 28.º — Renovação das licenças](artigo-0028.md)
 
-[Artigo 29.º — Caducidade e não renovação da licença](artigo-0029.md)
+[Artigo 29.º — Caducidade e não renovação das licenças](artigo-0029.md)
 
 ### Capítulo III — Aquisição de armas e munições
 
@@ -84,7 +90,7 @@
 
 [Artigo 30.º — Autorização de aquisição](artigo-0030.md)
 
-[Artigo 31.º — Declarações de compra e venda ou doação](artigo-0031.md)
+[Artigo 31.º — Elaboração e registo de declarações de compra e venda ou doação](artigo-0031.md)
 
 [Artigo 32.º — Limites de detenção](artigo-0032.md)
 
@@ -102,7 +108,9 @@
 
 [Artigo 37.º — Aquisição por sucessão mortis causa](artigo-0037.md)
 
-[Artigo 38.º — Cedência a título de empréstimo](artigo-0038.md)
+[Artigo 38.º — Cedência a título de empréstimo ou confiança](artigo-0038.md)
+
+[Artigo 38.º-A — Cedência por entidades gestoras de zonas de caça](artigo-0038-a.md)
 
 ### Capítulo IV — Normas de conduta de portadores de armas
 
@@ -111,6 +119,8 @@
 [Artigo 39.º — Obrigações gerais](artigo-0039.md)
 
 [Artigo 40.º — Segurança das armas](artigo-0040.md)
+
+[Artigo 40.º-A — Depósito de armas](artigo-0040-a.md)
 
 #### Secção II — Uso de armas de fogo, eléctricas e aerossóis de defesa
 
@@ -154,7 +164,7 @@
 
 [Artigo 54.º — Manifesto de armas](artigo-0054.md)
 
-[Artigo 55.º — Obrigações especiais dos armeiros na reparação de armas de fogo](artigo-0055.md)
+[Artigo 55.º — Obrigações especiais dos armeiros na reparação e desativação de armas de fogo](artigo-0055.md)
 
 ### Capítulo VI — Carreiras e campos de tiro
 
@@ -168,15 +178,27 @@
 
 [Artigo 58.º — Concessão de alvarás](artigo-0058.md)
 
-[Artigo 59.º — Cedência e cassação do alvará](artigo-0059.md)
+[Artigo 59.º — Cedência e cassação de alvarás e autorizações](artigo-0059.md)
 
-### Capítulo VII — Importação, exportação, transferência e cartão europeu de arma de fogo
+### Capítulo VII — Exportação, importação, transferência e cartão europeu de arma de fogo
 
-#### Secção I — Importação e exportação de armas e munições
+> Alterado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
 
-[Artigo 60.º — Autorização prévia à importação e exportação](artigo-0060.md)
+#### Secção I — Exportação e importação de armas e munições
 
-[Artigo 61.º — Procedimento para a concessão da autorização prévia](artigo-0061.md)
+> Alterado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
+
+[Artigo 60.º — Autorização prévia à exportação](artigo-0060.md)
+
+[Artigo 60.º-A — Procedimento para a concessão de autorização de exportação](artigo-0060-a.md)
+
+[Artigo 60.º-B — Recusa, anulação, suspensão, alteração ou revogação de autorização](artigo-0060-b.md)
+
+[Artigo 60.º-C — Período de conservação da informação](artigo-0060-c.md)
+
+[Artigo 60.º-D — Obrigações de transparência](artigo-0060-d.md)
+
+[Artigo 61.º — Procedimento para a concessão da autorização de importação](artigo-0061.md)
 
 [Artigo 62.º — Autorização prévia para a importação e exportação temporária](artigo-0062.md)
 
@@ -196,11 +218,17 @@
 
 [Artigo 68.º-A — Transferência temporária](artigo-0068-a.md)
 
+#### Secção III — Cooperação internacional e administrativa
+
+> Alterado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
+
 [Artigo 69.º — Comunicações](artigo-0069.md)
 
-#### Secção III — Cartão europeu de arma de fogo
+### Capítulo IV — Cartão europeu de arma de fogo
 
-[Artigo 70.º — Cartão europeu de arma de fogo](artigo-0070.md)
+> Aditado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
+
+[Artigo 70.º — Concessão de cartão europeu de arma de fogo](artigo-0070.md)
 
 [Artigo 71.º — Vistos](artigo-0071.md)
 
@@ -208,11 +236,11 @@
 
 #### Secção I — Marcação e registo
 
-[Artigo 72.º — Competência](artigo-0072.md)
+[Artigo 72.º — Cadastro de armas](artigo-0072.md)
 
 [Artigo 73.º — Manifesto](artigo-0073.md)
 
-[Artigo 74.º — Numeração e marcação](artigo-0074.md)
+[Artigo 74.º — Marcação única](artigo-0074.md)
 
 [Artigo 75.º — Factos sujeitos a registo](artigo-0075.md)
 
@@ -237,6 +265,8 @@
 [Artigo 83.º — Taxas devidas](artigo-0083.md)
 
 [Artigo 84.º — Delegação de competências](artigo-0084.md)
+
+[Artigo 84.º-A — Procedimentos](artigo-0084-a.md)
 
 [Artigo 85.º — Isenção](artigo-0085.md)
 
@@ -274,6 +304,8 @@
 
 [Artigo 97.º — Detenção ilegal de arma](artigo-0097.md)
 
+[Artigo 97.º-A — Transmissão ilegal de arma](artigo-0097-a.md)
+
 [Artigo 98.º — Violação geral das normas de conduta e obrigações dos portadores de armas](artigo-0098.md)
 
 [Artigo 99.º — Violação específica de normas de conduta e outras obrigações](artigo-0099.md)
@@ -295,6 +327,8 @@
 [Artigo 105.º — Regime subsidiário](artigo-0105.md)
 
 [Artigo 106.º — Competências e produto das coimas](artigo-0106.md)
+
+[Artigo 106.º-B — Pagamento das coimas por não residentes](artigo-0106-b.md)
 
 [Artigo 106.º-A — Exames técnicos](artigo-0106-a.md)
 
@@ -343,3 +377,9 @@
 [Assinatura](assinatura.md)
 
 [Anexo — Lista de munições obsoletas](anexo/anexo.md)
+
+[I - — Munições de percussão lateral](anexo/i.md)
+
+[II - — Munições de percussão central inglesas e norte-americanas com designação em polegadas (centésimos ou milésimos)](anexo/ii.md)
+
+[III - — Munições de percussão central europeias e outras com designação no sistema métrico](anexo/iii.md)

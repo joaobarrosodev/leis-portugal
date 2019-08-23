@@ -20,9 +20,11 @@ e) Obtenham aprovação em curso de formação técnica e cívica para o uso e p
 
 5 - O incidente corre por apenso ao processo principal, sendo instruído com requerimento fundamentado do requerente, que é obrigatoriamente ouvido pelo juiz do processo, que decide, produzida a necessária prova e após parecer do Ministério Público.
 
-6 - Os pedidos de concessão de licenças de uso e porte de arma da classe B1 são formulados através de requerimento do qual conste o nome completo do requerente, número do bilhete de identidade, data e local de emissão, data de nascimento, profissão, estado civil, naturalidade, nacionalidade e domicílio, bem como a justificação da pretensão.
+6 - Os pedidos de concessão de licenças de uso e porte de arma da classe B1 são formulados através de requerimento do qual conste nome completo do requerente, número e validade do documento de identificação, data de nascimento, profissão, estado civil, naturalidade, nacionalidade e domicílio, bem como a justificação da pretensão.
 
 7 - O requerimento referido no número anterior deve ser acompanhado do certificado de aprovação para o uso e porte de armas de fogo da classe B1.
+
+> Alterado pelo/a [Lei n.º 50/2019 - Diário da República n.º 140/2019, Série I de 2019-07-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2019-123436957), em vigor a partir de 2019-08-23
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 12/2011 - Diário da República n.º 81/2011, Série I de 2011-04-27](https://diariodarepublica.pt/dr/detalhe/lei/12-2011-287143), em vigor a partir de 2011-05-02
 
