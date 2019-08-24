@@ -1,0 +1,1 @@
+Pelo Ministro da Justiça, Eduardo Arménio do Nascimento Cabrita, Secretário de Estado Adjunto do Ministro da Justiça. - Pelo Ministro do Trabalho e da Solidariedade, José Manuel Simões de Almeida, Secretário de Estado da Solidariedade e da Segurança Social.
