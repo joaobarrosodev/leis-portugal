@@ -1,0 +1,1 @@
+Pelo Ministro de Estado e das Finanças, Luís Filipe Bruno da Costa de Morais Sarmento, Secretário de Estado do Orçamento, em substituição, em 3 de julho de 2012. - O Secretário de Estado da Cultura, Francisco José Viegas, em 2 de julho de 2012.

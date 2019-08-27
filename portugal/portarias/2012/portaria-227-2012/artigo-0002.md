@@ -59,3 +59,7 @@ aa) Elaborar parecer sobre o manifesto interesse público de projetos enquadráv
 2 - A DSBC da Direção Regional de Cultura do Norte exerce as competências previstas nas alíneas a) a r), z) e aa) do número anterior.
 
 3 - A DSBC da Direção Regional de Cultura do Alentejo exerce as competências previstas nas alíneas a) a r) e aa) do n.º 1.
+
+4 - A DSBC da Direção Regional de Cultura do Centro exerce as competências previstas nas alíneas a) a r) do n.º 1.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 262/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/262-2019-124171140), em vigor a partir de 2019-08-27
