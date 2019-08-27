@@ -20,6 +20,12 @@ h) Recolher e disponibilizar informação na área da museografia e da conserva�
 
 i) Orientar, enquadrar e apoiar, nomeadamente através de parcerias, ações de investigação e estágios profissionais nas diferentes áreas da museologia e da conservação e restauro de bens culturais móveis.
 
+j) Pronunciar-se sobre pedidos de expedição e exportação, temporária ou definitiva, de bens culturais móveis e acompanhar a importação e admissão de bens culturais móveis, nos termos da lei, tendo em vista a salvaguarda e valorização do património cultural móvel e a prevenção do tráfico ilícito de bens culturais;
+
+k) Pronunciar-se sobre propostas de aquisição de património cultural móvel e sobre o exercício do direito de preferência do Estado, em caso de venda ou dação em pagamento de bens culturais móveis;
+
+l) Acompanhar as matérias relativas à restituição de bens culturais móveis entre Estados da União Europeia ou de outros Estados em condições de reciprocidade e, nesse âmbito, pronunciar-se sobre pedidos de restituição, nos termos da lei.
+
 2 - São competências do DMCC, na área da museologia:
 
 a) Promover o estudo, a investigação e a divulgação das coleções dos museus dependentes, bem como assegurar a gestão de coleções e acompanhar os procedimentos relativos à incorporação de bens culturais móveis, incluindo os bens arqueológicos, nos museus da DGPC, designadamente no que se refere à execução da política de aquisições, à reorganização de coleções, à cedência de bens culturais móveis e à aceitação de depósitos, doações e legados;
@@ -65,3 +71,5 @@ a) Promover a investigação sobre materiais e técnicas de produção artístic
 b) Desenvolver e aplicar técnicas de datação e peritagem de obras de arte, bem como desenvolver e aplicar métodos de exame de área;
 
 c) Promover as parcerias necessárias ao cumprimento dos seus objetivos, designadamente com estabelecimentos de ensino superior, centros de investigação e laboratórios públicos e privados, nacionais ou estrangeiros, bem como assegurar apoio técnico e científico a outras entidades e a profissionais nas suas áreas de competência.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 263/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/263-2019-124171141), em vigor a partir de 2019-08-27

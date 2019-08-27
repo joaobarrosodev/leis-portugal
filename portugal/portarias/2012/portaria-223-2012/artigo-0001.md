@@ -10,42 +10,54 @@ c) O Departamento de Estudos, Projetos, Obras e Fiscalização;
 
 d) O Departamento de Planeamento, Gestão e Controlo.
 
+e) O Departamento de Apoio à Gestão de Museus, Monumentos e Palácios.
+
 2 - Integram a estrutura nuclear da DGPC os seguintes serviços dependentes:
 
-a) Museu Nacional de Arte Antiga;
+a) Convento de Cristo;
 
-b) Convento de Cristo;
+b) Mosteiro de Alcobaça;
 
-c) Mosteiro de Alcobaça;
+c) Mosteiro dos Jerónimos e Torre de Belém;
 
-d) Mosteiro dos Jerónimos e Torre de Belém;
+d) Mosteiro de Santa Maria da Vitória (Batalha);
 
-e) Mosteiro de Santa Maria da Vitória (Batalha);
+e) Panteão Nacional;
 
-f) Palácio Nacional da Ajuda;
+f) Palácio Nacional da Ajuda/Museu do Tesouro Real;
 
 g) Palácio Nacional de Mafra;
 
-h) Palácio Nacional de Queluz;
+h) Museu do Chiado/Museu Nacional de Arte Contemporânea/Casa - Museu Dr. Anastácio Gonçalves;
 
-i) Palácio Nacional de Sintra;
+i) Museu Nacional Grão Vasco;
 
-j) Museu do Chiado/Museu Nacional de Arte Contemporânea/Casa-Museu Dr. Anastácio Gonçalves;
+j) Museu Monográfico de Conímbriga-Museu Nacional;
 
-k) Museu Nacional de Arqueologia;
+k) Museu Nacional da Música;
 
-l) Museu Nacional do Azulejo;
+l) Museu Nacional de Arte Antiga;
 
-m) Museu Nacional dos Coches e anexo em Vila Viçosa;
+m) Museu Nacional de Arqueologia;
 
-n) Museu Nacional de Etnologia/Museu de Arte Popular;
+n) Museu Nacional do Azulejo;
 
-o) Museu Nacional de Machado de Castro;
+o) Museu Nacional dos Coches e anexo em Vila Viçosa;
 
-p) Museu Nacional de Soares dos Reis;
+p) Museu Nacional de Etnologia/Museu de Arte Popular;
 
-q) Museu Nacional do Teatro;
+q) Museu Nacional de Machado de Castro;
 
-r) Museu Nacional do Traje.
+r) Museu Nacional de Soares dos Reis;
+
+s) Museu Nacional do Teatro e da Dança;
+
+t) Museu Nacional do Traje;
+
+u) Museu Nacional Frei Manuel do Cenáculo, que tem como anexo a Igreja das Mercês;
+
+v) Museu Nacional da Resistência e da Liberdade.
 
 3 - Os departamentos e os serviços dependentes enunciados no número anterior são dirigidos, respetivamente, por diretores de serviços e diretores, cargos de direção intermédia do 1.º grau.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 263/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/263-2019-124171141), em vigor a partir de 2019-08-27

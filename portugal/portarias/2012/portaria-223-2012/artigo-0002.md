@@ -70,11 +70,11 @@ b) Organizar e manter atualizado o sistema de informação dos bens culturais m�
 
 c) Assegurar os serviços de inspeção de bens culturais móveis classificados e propor as medidas necessárias à salvaguarda de bens culturais móveis, classificados ou em vias de classificação, e adotar as providências previstas na lei, de forma a assegurar a sua adequada proteção e salvaguarda;
 
-d) Pronunciar-se sobre pedidos de expedição e exportação, temporária ou definitiva, de bens culturais móveis e acompanhar a importação e admissão de bens culturais móveis, nos termos da lei, tendo em vista a salvaguarda e valorização do património cultural móvel e a prevenção do tráfico ilícito de bens culturais;
+d) (Revogada);
 
-e) Pronunciar-se sobre propostas de aquisição de património cultural móvel e sobre o exercício do direito de preferência do Estado, em caso de venda ou dação em pagamento de bens culturais móveis;
+e) (Revogada);
 
-f) Acompanhar as matérias relativas à restituição de bens culturais móveis entre Estados da União Europeia ou de outros Estados em condições de reciprocidade e, nesse âmbito, pronunciar-se sobre pedidos de restituição, nos termos da lei.
+f) (Revogada).
 
 6 - São competências do DBC, na área dos bens imateriais:
 
@@ -89,3 +89,5 @@ d) Promover o registo gráfico, sonoro, audiovisual ou outro das realidades sem 
 e) Cooperar com centros de investigação, estabelecimentos de ensino superior, autarquias e particulares com vista ao registo e divulgação dos bens imateriais;
 
 f) Assegurar a articulação e o apoio técnico às DRC e a outras entidades públicas ou privadas em matéria de defesa e valorização dos bens imateriais representativos das comunidades, incluindo das minorias étnicas.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 263/2019 - Diário da República n.º 162/2019, Série I de 2019-08-26](https://diariodarepublica.pt/dr/detalhe/portaria/263-2019-124171141), em vigor a partir de 2019-08-27

@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Departamento de Planeamento, Gestão e Controlo](artigo-0005.md)
 
+[Artigo 5.º-A — Departamento de Apoio à Gestão de Museus, Monumentos e Palácios](artigo-0005-a.md)
+
 [Artigo 6.º — Serviços dependentes](artigo-0006.md)
 
 [Artigo 7.º — Estrutura flexível](artigo-0007.md)
@@ -19,3 +21,5 @@
 [Artigo 8.º — Norma revogatória](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)
