@@ -1,0 +1,5 @@
+###### Artigo 1.º — Objeto
+
+1 - A presente portaria atualiza os montantes do abono de família para crianças e jovens, do abono de família pré-natal e do subsídio de funeral, regulados pelo Decreto-Lei n.º 176/2003, de 2 de agosto, republicado pelo Decreto-Lei n.º 133/2012, de 27 de junho, e alterado pelo Decreto-Lei n.º 2/2016, de 6 de janeiro, e pelas Leis n.os 42/2016, de 28 de dezembro, e 114/2017, de 29 de dezembro.
+
+2 - A presente portaria atualiza, ainda, os montantes da bonificação por deficiência do abono de família para crianças e jovens e do subsídio por assistência de terceira pessoa, regulados pelo Decreto-Lei n.º 133-B/97, de 30 de maio, alterado pelos Decretos-Leis n.os 248/99, de 2 de julho, 341/99, de 25 de agosto, 250/2001, de 21 de setembro, e 176/2003, de 2 de agosto, pela Lei n.º 82-B/2014, de 31 de dezembro, e pelos Decretos-Leis n.os 25/2017, de 3 de março, e 126-A/2017, de 6 de outubro, e pelo Decreto-Lei n.º 160/80, de 27 de maio, alterado pelos Decretos-Leis n.os 133-C/97, de 30 de maio, 265/99, de 14 de julho, e 126-A/2017, de 6 de outubro.
