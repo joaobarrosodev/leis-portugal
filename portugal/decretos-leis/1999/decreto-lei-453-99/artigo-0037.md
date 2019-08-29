@@ -8,9 +8,13 @@ a) Definir o conteúdo mínimo do relatório de notação de risco previsto na a
 
 b) Estabelecer as condições em que pode ser concedida a aprovação de prospecto preliminar de uma oferta pública de subscrição de unidades de titularização de fundo em constituição, com base no qual a sociedade gestora pode desenvolver acções de prospecção e sensibilização do mercado, tendo em vista aferir a viabilidade e verificar as condições em que o fundo pode ser constituído e a oferta lançada;
 
-c) Definir a periodicidade e o conteúdo da informação a prestar pela sociedade gestora à CMVM e ao público;
+c) Definir a periodicidade, o modo e o conteúdo da informação a prestar à CMVM e ao público;
 
-d) Estabelecer regras relativas à liquidação e partilha dos fundos de titularização de créditos.
+d) Definir os motivos e demais requisitos para a prorrogação do prazo de alienação de imóveis que integrem o ativo do fundo em resultado de dação em pagamento ou da execução de garantias reais associadas aos ativos detidos;
+
+e) Estabelecer regras relativas à liquidação e partilha dos fundos de titularização de créditos.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 52/2006 - Diário da República n.º 53/2006, Série I-A de 2006-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/52-2006-667337), em vigor a partir de 2006-03-30
 

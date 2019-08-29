@@ -6,12 +6,14 @@
 
 3 - De entre outras circunstâncias atendíveis, considera-se indiciador de falta de idoneidade o facto de a pessoa ter sido:
 
-a) Condenada por crime de branqueamento de capitais, manipulação do mercado, abuso de informação, falsificação, furto, abuso de confiança, roubo, burla, extorsão, infidelidade, usura, frustração de créditos, falência dolosa ou não intencional, favorecimento de credores, receptação, apropriação ilegítima, corrupção ou emissão de cheques sem provisão;
+a) Condenada por crime de branqueamento de capitais, manipulação do mercado, abuso de informação, falsificação, furto, abuso de confiança, roubo, burla, extorsão, infidelidade, usura, frustração de créditos, insolvência dolosa, insolvência negligente, favorecimento de credores, recetação, apropriação ilegítima, corrupção ou emissão de cheques sem provisão;
 
-b) Declarada falida ou julgada responsável por falência de pessoa colectiva, nos termos previstos nos artigos 126.º-A e 126.º-B do Código dos Processos Especiais de Recuperação da Empresa e de Falência;
+b) Declarada insolvente ou julgada afetada pela qualificação da insolvência de pessoa coletiva como dolosa, nos termos previstos nos artigos 185.º a 191.º do Código da Insolvência e da Recuperação de Empresas, aprovado pelo Decreto-Lei n.º 53/2004, de 18 de março;
 
 c) Condenada em processo de contra-ordenação iniciado pela CMVM, pelo Banco de Portugal ou pelo Instituto de Seguros de Portugal;
 
 d) Afastada do exercício das suas funções por força de suspensão preventiva, total ou parcial, daquelas funções, nos termos da alínea a) do n.º 1 do artigo 412.º do Código dos Valores Mobiliários, e até que cesse essa suspensão.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

@@ -6,19 +6,21 @@
 
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
-[Artigo 2.º — Entidades cedentes](artigo-0002.md)
+[Artigo 2.º — Intervenientes na titularização](artigo-0002.md)
 
 [Artigo 3.º — Entidades cessionárias](artigo-0003.md)
 
-[Artigo 4.º — Créditos susceptíveis de titularização](artigo-0004.md)
+[Artigo 4.º — Riscos e créditos suscetíveis de titularização não STS](artigo-0004.md)
 
-[Artigo 5.º — Gestão dos créditos](artigo-0005.md)
+[Artigo 5.º — Gestão dos créditos quando não intervenha patrocinador](artigo-0005.md)
 
 [Artigo 6.º — Efeitos da cessão](artigo-0006.md)
 
-[Artigo 7.º — Forma do contrato de cessão de créditos](artigo-0007.md)
+[Artigo 7.º — Forma do contrato de cessão de créditos ou de transferência de riscos](artigo-0007.md)
 
-[Artigo 8.º — Tutela dos créditos](artigo-0008.md)
+[Artigo 8.º — Tutela dos ativos](artigo-0008.md)
+
+[Artigo 8.º-A — Supervisão](artigo-0008-a.md)
 
 ### Capítulo II — Fundos de titularização de créditos
 
@@ -60,13 +62,13 @@
 
 [Artigo 24.º — Funções do depositário](artigo-0024.md)
 
-[Artigo 25.º — Responsabilidade da sociedade gestora e do depositário](artigo-0025.md)
+[Artigo 25.º — Responsabilidade da sociedade gestora](artigo-0025.md)
 
 [Artigo 26.º — Despesas do fundo](artigo-0026.md)
 
 #### Secção IV — Constituição dos fundos de titularização e regulamento de gestão
 
-[Artigo 27.º — Autorização](artigo-0027.md)
+[Artigo 27.º — Registo e comunicação prévia](artigo-0027.md)
 
 [Artigo 28.º — Constituição](artigo-0028.md)
 
@@ -84,7 +86,7 @@
 
 [Artigo 34.º — Oferta pública de subscrição de unidades de titularização](artigo-0034.md)
 
-[Artigo 35.º — Negociação em bolsa](artigo-0035.md)
+[Artigo 35.º — Negociação](artigo-0035.md)
 
 #### Secção VI — Contas do fundo, informação e supervisão
 
@@ -172,7 +174,33 @@
 
 [Artigo 66.º — Supervisão e regulamentação](artigo-0066.md)
 
-### Capítulo IV — Disposições finais
+### Capítulo IV — Autoridades competentes
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
+
+[Artigo 66.º-A — Autoridades competentes para efeitos do Regulamento (UE) 2017/2402](artigo-0066-a.md)
+
+[Artigo 66.º-B — Autoridade competente para a verificação das condições do patrocinador de um programa de papel comercial garantido por ativos](artigo-0066-b.md)
+
+[Artigo 66.º-C — Autoridade competente para a autorização de terceiros](artigo-0066-c.md)
+
+### Capítulo V — Regime sancionatório
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
+
+[Artigo 66.º-D — Contraordenações](artigo-0066-d.md)
+
+[Artigo 66.º-E — Formas da infração](artigo-0066-e.md)
+
+[Artigo 66.º-F — Sanções acessórias](artigo-0066-f.md)
+
+[Artigo 66.º-G — Divulgação de decisões](artigo-0066-g.md)
+
+[Artigo 66.º-H — Direito subsidiário](artigo-0066-h.md)
+
+### Capítulo VI — Disposição final
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
 [Artigo 67.º — Actividade de intermediação em valores mobiliários](artigo-0067.md)
 
