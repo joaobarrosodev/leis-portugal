@@ -12,7 +12,7 @@ d) Instituições de investimento colectivo e respectivas sociedades gestoras;
 
 e) Fundos de pensões e respectivas sociedades gestoras;
 
-f) Outras instituições financeiras autorizadas ou reguladas, designadamente fundos de titularização de créditos, respectivas sociedades gestoras e demais sociedades financeiras previstas na lei, sociedades de titularização de créditos, sociedades de capital de risco, fundos de capital de risco e respectivas sociedades gestoras.
+f) Outras instituições financeiras autorizadas ou reguladas, designadamente entidades com objeto específico de titularização, respetivas sociedades gestoras, se aplicável, e demais sociedades financeiras previstas na lei, sociedades de capital de risco, fundos de capital de risco e respetivas sociedades gestoras;
 
 g) Instituições financeiras de Estados que não sejam membros da União Europeia que exerçam actividades semelhantes às referidas nas alíneas anteriores;
 
@@ -39,6 +39,8 @@ l) Pessoas a quem tenha sido conferido esse tratamento, nos termos do artigo 317
 4 - A CMVM pode, por regulamento, qualificar como investidores profissionais outras entidades dotadas de uma especial competência e experiência relativas a instrumentos financeiros, nomeadamente emitentes de valores mobiliários, definindo os indicadores económico-financeiros que permitem essa qualificação.
 
 5 - Para efeitos da qualificação da oferta e sem prejuízo da legislação aplicável em matéria da proteção de dados pessoais, os intermediários financeiros comunicam ao emitente, a pedido deste, a respetiva categorização dos seus clientes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

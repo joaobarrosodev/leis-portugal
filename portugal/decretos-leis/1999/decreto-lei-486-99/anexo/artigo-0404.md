@@ -10,7 +10,7 @@ c) Inibição do exercício de funções de administração, gestão, direção,
 
 d) Publicação pela CMVM, a expensas do infractor e em locais idóneos para o cumprimento das finalidades de prevenção geral do sistema jurídico e da protecção dos mercados de valores mobiliários ou de outros instrumentos financeiros, da sanção aplicada pela prática da contra-ordenação;
 
-e) Revogação da autorização ou cancelamento do registo necessários para o exercício de actividades de intermediação em valores mobiliários ou outros instrumentos financeiros.
+e) Revogação da autorização ou cancelamento do registo;
 
 f) Interdição temporária de negociar por conta própria em instrumentos financeiros;
 
@@ -27,5 +27,7 @@ b) A 12 meses, contados a partir da decisão condenatória definitiva, no caso d
 4 - A publicação referida na alínea d) do n.º 1 pode ser feita na íntegra ou por extracto, conforme for decido pela CMVM.
 
 5 - No caso de aplicação de sanção acessória prevista nas alíneas c), e) e g) do n.º 1, a CMVM ou o tribunal comunica a condenação à entidade que concedeu a autorização ou averbou o registo para execução dos efeitos da sanção.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2017 - Diário da República n.º 104/2017, Série I de 2017-05-30](https://diariodarepublica.pt/dr/detalhe/lei/28-2017-107094723), em vigor a partir de 2017-05-31

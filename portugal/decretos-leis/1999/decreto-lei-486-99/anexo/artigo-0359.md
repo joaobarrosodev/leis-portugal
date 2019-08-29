@@ -14,7 +14,7 @@ e) Fundos de garantia e sistemas de indemnização dos investidores e respectiva
 
 f) Auditores registados na CMVM;
 
-g) Sociedades de titularização de créditos;
+g) As entidades com objeto específico de titularização, cedentes, mutuantes iniciais, patrocinadores, gestores de créditos, entidades independentes e terceiros na titularização de créditos e outros ativos;
 
 h) Sociedades de capital de risco, sociedades de empreendedorismo social e sociedades de investimento alternativo especializado;
 
@@ -39,6 +39,8 @@ q) Outras pessoas que exerçam, a título principal ou acessório, actividades r
 2 - As pessoas ou entidades que exerçam atividades de caráter transnacional ficam sujeitas à supervisão da CMVM sempre que essas atividades tenham alguma conexão relevante com mercados regulamentados, sistemas de negociação multilateral ou organizado, operações ou instrumentos financeiros sujeitos à lei portuguesa.
 
 3 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

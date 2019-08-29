@@ -18,7 +18,7 @@ c) Nas contraordenações por uso ou transmissão de informação privilegiada e
 
 3 - As contraordenações previstas nos artigos seguintes respeitam tanto à violação de deveres consagrados neste Código e sua regulamentação, como à violação de deveres consagrados em outras leis, nacionais ou da União Europeia, e sua regulamentação, que digam respeito às seguintes matérias:
 
-a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, sociedades de titularização de créditos, notação de risco, elaboração, administração e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos e regime da informação e de publicidade relativa a qualquer destas matérias;
+a) Instrumentos financeiros, ofertas públicas relativas a valores mobiliários, formas organizadas de negociação de instrumentos financeiros, sistemas de liquidação e compensação, contraparte central, intermediação financeira, titularização de créditos, capital de risco, fundos de capital de risco ou entidades legalmente habilitadas a administrar fundos de capital de risco, notação de risco, elaboração, administração e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos e regime da informação e de publicidade relativa a qualquer destas matérias;
 
 b) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado, contrapartes centrais ou sociedades gestoras de participações sociais nestas entidades e prestadores de serviços de comunicação de dados;
 
@@ -31,6 +31,8 @@ c) Ao regime relativo ao abuso de mercado.
 6 - Sempre que uma lei ou um regulamento da CMVM alterar as condições ou termos de cumprimento de um dever constante de lei ou regulamento anterior, aplica-se a lei antiga aos factos ocorridos no âmbito da sua vigência e a lei nova aos factos posteriores, salvo se perante a identidade do facto houver lugar à aplicação do regime concretamente mais favorável.
 
 > Nota: [Artigo 30.º, Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/tipo/0) Na republicação do Código dos Valores Mobiliários, aprovada em anexo à Lei n.º 35/2018, de 20 de julho, são substituídas algumas expressões que constam do presente artigo, conforme previsto no artigo 30.º da referida lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
