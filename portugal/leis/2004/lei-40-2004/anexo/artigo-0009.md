@@ -20,7 +20,9 @@ h) Beneficiar de um período de descanso que não exceda os 22 dias úteis por a
 
 i) Receber, por parte das entidades financiadora e acolhedora, todos os esclarecimentos que solicite a respeito do seu estatuto;
 
-j) Todos os outros direitos que decorram da lei, do regulamento e ou do contrato de bolsa.
+j) Suspender o contrato de bolsa em caso de exercício transitório de outra função ou atividade remunerada, pública ou privada, incompatível com o regime de dedicação exclusiva previsto no artigo 5.º;
+
+k) Todos os outros direitos que decorram da lei, do regulamento e ou do contrato de bolsa.
 
 2 - Sem prejuízo do disposto nos números seguintes, os bolseiros que sejam titulares de um vínculo jurídico-laboral têm ainda direito à contagem do tempo durante o qual beneficiaram do presente Estatuto, para todos os efeitos legais, como tempo de serviço efetivo.
 
@@ -33,5 +35,7 @@ j) Todos os outros direitos que decorram da lei, do regulamento e ou do contrato
 6 - Na suspensão das atividades a que se referem as alíneas f) e g) do n.º 1 pode ser mantido o pagamento da bolsa pelo tempo correspondente, não havendo, nesse caso, lugar ao pagamento de outros subsídios aplicáveis nas eventualidades previstas naquelas disposições, nos termos legais gerais, reiniciando-se a contagem no 1.º dia útil de atividade do bolseiro após a interrupção.
 
 7 - As importâncias auferidas pelos bolseiros em razão da bolsa relevam para efeitos de candidatura que pressuponham a existência de rendimentos, designadamente para a obtenção de crédito à habitação própria e incentivos ao arrendamento para jovens, devendo, para este fim, a Fundação para a Ciência e a Tecnologia, I. P. passar comprovativo da condição de bolseiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 123/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/123-2019-124256707), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 202/2012 - Diário da República n.º 165/2012, Série I de 2012-08-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/202-2012-174557), em vigor a partir de 2012-08-28
