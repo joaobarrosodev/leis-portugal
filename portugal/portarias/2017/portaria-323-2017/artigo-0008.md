@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Elegibilidade dos investimentos
 
-1 - São elegíveis os investimentos iniciados a partir de 20 de fevereiro, salvo em situações devidamente autorizadas pelo IVV, I. P., nos termos a definir nas normas complementares a que se refere o n.º 2 do artigo 1.º
+1 - São elegíveis os investimentos iniciados a partir da data de submissão da candidatura, na condição de a mesma vir a ser aprovada.
 
 2 - As candidaturas devem respeitar as áreas mínimas definidas no anexo i, bem como as seguintes condições:
 
@@ -11,3 +11,5 @@ b) O material de propagação vegetativa, das categorias base, certificado e sta
 3 - Em situações excecionais devidamente fundamentadas e autorizadas pelo IVV, I. P., pode ser utilizado material vegetativo não classificado nos termos da alínea b) do número anterior, desde que proveniente de variedades autóctones.
 
 4 - As candidaturas apresentadas pelas entidades a que se refere a subalínea ii) e as candidaturas agrupadas referidas na subalínea iii), ambas da alínea b), do n.º 4 do artigo 6.º, não ficam sujeitas aos limites de área das parcelas definidos no anexo i.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 279/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/portaria/279-2019-124256713), em vigor a partir de 2019-08-29

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2017-07-17 | leis-portugal (ato por identificar) |
 | 2019-07-17 | Portaria n.º 220/2019 |
+| 2019-08-29 | Portaria n.º 279/2019 |
