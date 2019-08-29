@@ -1,8 +1,8 @@
-## Anexo III — Áreas sujeitas a autorização, nos termos do artigo 42.º, no caso de inexistência de delimitação municipal ao abrigo do Decreto-Lei n.º 93/90, de 19 de Março
+## Anexo III — Áreas sujeitas a autorização, nos termos do artigo 42.º, no caso de inexistência de delimitação municipal ao abrigo do Decreto-Lei n.º 93/90, de 19 de março
 
 a) Praias.
 
-b) Dunas litorais, primárias e secundárias.
+b) Dunas costeiras litorais, primárias e secundárias.
 
 c) Arribas e falésias, incluindo faixas de proteção com largura igual a 200 m, medidas a partir do rebordo superior e da base.
 
@@ -19,3 +19,5 @@ h) Lagos, lagoas e albufeiras, incluindo uma faixa terrestre de proteção com l
 i) As encostas com declive superior a 30 %, incluindo as que foram alteradas pela construção de terraços.
 
 j) Escarpas e abruptos de erosão com desnível superior a 15 m, incluindo faixas de proteção com largura igual a uma vez e meia a altura do desnível, medidas a partir do rebordo superior e da base.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 124/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2019-124256708), em vigor a partir de 2019-08-29

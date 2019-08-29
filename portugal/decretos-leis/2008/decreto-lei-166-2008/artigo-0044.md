@@ -4,6 +4,8 @@
 
 2 - Nas situações previstas no número anterior em que o procedimento de avaliação de impacte ambiental tenha ocorrido em fase de estudo prévio ou de anteprojeto, a comissão de coordenação e desenvolvimento regional pode estabelecer, quando necessário, os condicionamentos e as medidas de minimização de afetação das áreas integradas na REN previstas no n.º 2 do artigo 21.º
 
-3 - O estabelecimento dos condicionamentos e das medidas de minimização previstas no número anterior está sujeito a homologação pelo membro do Governo responsável pelas áreas do ambiente e do ordenamento do território, a qual deve ocorrer até ao limite do prazo estabelecido no n.º 7 do artigo 28.º do Decreto-Lei n.º 69/2000, de 3 de maio, na redação dada pelo Decreto-Lei n.º 197/2005, de 8 de novembro, considerando-se recusada a homologação caso aquele limite seja excedido.
+3 - O estabelecimento dos condicionamentos e das medidas de minimização previstas no número anterior está sujeito a homologação pelo membro do Governo responsável pelas áreas do ambiente e do ordenamento do território, a qual deve ocorrer até ao limite do prazo estabelecido no n.º 7 do artigo 21.º do Decreto-Lei n.º 151-B/2013, de 31 de outubro, na sua redação atual, considerando-se recusada a homologação caso aquele limite seja excedido.
 
 4 - Para efeitos do número anterior, a autoridade de avaliação de impacte ambiental envia os elementos relevantes do processo à comissão de coordenação e desenvolvimento regional competente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2019-124256708), em vigor a partir de 2019-08-29

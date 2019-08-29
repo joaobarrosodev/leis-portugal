@@ -40,7 +40,7 @@
 
 [Artigo 14.º — Delimitação da REN em simultâneo com a formação de planos especiais de ordenamento do território](artigo-0014.md)
 
-[Artigo 15.º — Delimitação da REN em simultâneo com a formação de planos municipais de ordenamento do território](artigo-0015.md)
+[Artigo 15.º — Delimitação da REN em simultâneo com a formação de planos territoriais de âmbito municipal e intermunicipal](artigo-0015.md)
 
 [Artigo 16.º — Alterações da delimitação da REN](artigo-0016.md)
 
@@ -134,6 +134,6 @@
 
 [Anexo II — Usos e ações compatíveis com os objetivos de proteção ecológica e ambiental e de prevenção e redução de riscos naturais de áreas integradas na REN](anexo-ii/anexo.md)
 
-[Anexo III — Áreas sujeitas a autorização, nos termos do artigo 42.º, no caso de inexistência de delimitação municipal ao abrigo do Decreto-Lei n.º 93/90, de 19 de Março](anexo-iii/anexo.md)
+[Anexo III — Áreas sujeitas a autorização, nos termos do artigo 42.º, no caso de inexistência de delimitação municipal ao abrigo do Decreto-Lei n.º 93/90, de 19 de março](anexo-iii/anexo.md)
 
-[Anexo IV — Correspondência das áreas definidas no Decreto-Lei n.º 93/90, de 19 de Março, com as novas categorias de áreas integradas na REN](anexo-iv/anexo.md)
+[Anexo IV — (a que se refere o artigo 43.º)](anexo-iv/anexo.md)

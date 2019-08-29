@@ -8,4 +8,8 @@
 
 4 - (Revogado.)
 
+5 - No âmbito da revisão de planos territoriais de âmbito municipal ou intermunicipal é obrigatória a adaptação da delimitação da REN às orientações estratégicas nacionais e regionais em vigor.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2019-124256708), em vigor a partir de 2019-08-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 239/2012 - Diário da República n.º 212/2012, Série I de 2012-11-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/239-2012-191514), em vigor a partir de 2012-12-01

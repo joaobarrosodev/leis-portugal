@@ -10,7 +10,7 @@ c) Vias de comunicação;
 
 d) Escavações e aterros;
 
-e) Destruição do revestimento vegetal, não incluindo as ações necessárias ao normal e regular desenvolvimento das operações culturais de aproveitamento agrícola do solo e das operações correntes de condução e exploração dos espaços florestais.
+e) Destruição do revestimento vegetal, não incluindo as ações necessárias ao normal e regular desenvolvimento das operações culturais de aproveitamento agrícola do solo, das operações correntes de condução e exploração dos espaços florestais e de ações extraordinárias de proteção fitossanitária previstas em legislação específica.
 
 2 - Excetuam-se do disposto no número anterior os usos e as ações que sejam compatíveis com os objetivos de proteção ecológica e ambiental e de prevenção e redução de riscos naturais de áreas integradas em REN.
 
@@ -22,7 +22,7 @@ b) Constem do anexo ii do presente decreto-lei, que dele faz parte integrante, n
 
 i) Isentos de qualquer tipo de procedimento; ou
 
-ii) Sujeitos à realização de uma mera comunicação prévia; ou
+ii) Sujeitos à realização de comunicação prévia;
 
 iii) (Revogada.)
 
@@ -31,6 +31,8 @@ iii) (Revogada.)
 5 - Para efeitos do disposto no número anterior, a análise das ações inerente aos projetos submetidos a autorização ou aprovação deve incorporar os princípios e objetivos da REN.
 
 6 - Compete aos membros do Governo responsáveis pelas áreas do ambiente, do ordenamento do território, da agricultura, do desenvolvimento rural, das pescas, da economia, das obras públicas e dos transportes aprovar, por portaria, as condições a observar para a viabilização dos usos e ações referidos nos n.os 2 e 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2019-124256708), em vigor a partir de 2019-08-29
 
 > Alterado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 96/2013 - Diário da República n.º 138/2013, Série I de 2013-07-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2013-498122), em vigor a partir de 2013-10-17
 
