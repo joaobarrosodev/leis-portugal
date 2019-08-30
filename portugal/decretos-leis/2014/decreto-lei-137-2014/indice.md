@@ -86,7 +86,7 @@
 
 [Secção III](seccao-iii.md)
 
-[Artigo 30.º](artigo-0030.md)
+[Artigo 30.º — Autoridades de gestão dos programas de desenvolvimento rural do Fundo Europeu Agrícola de Desenvolvimento Rural](artigo-0030.md)
 
 [Artigo 31.º — Competências da autoridade de gestão do programa de desenvolvimento rural para o continente do Fundo Europeu Agrícola de Desenvolvimento Rural](artigo-0031.md)
 
@@ -146,7 +146,7 @@
 
 [Artigo 52.º — Comissões de acompanhamento](artigo-0052.md)
 
-[Artigo 53.º](artigo-0053.md)
+[Artigo 53.º — Composição das comissões de acompanhamento dos programas operacionais temáticos e dos programas operacionais regionais do continente](artigo-0053.md)
 
 [Artigo 54.º — Competências das comissões de acompanhamento dos programas operacionais temáticos e dos programas operacionais regionais do continente](artigo-0054.md)
 

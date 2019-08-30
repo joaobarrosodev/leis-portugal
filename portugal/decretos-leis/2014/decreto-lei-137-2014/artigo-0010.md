@@ -34,8 +34,10 @@ n) Apreciar o parecer anual sobre o resultado da aplicação dos FEEI, emitido p
 
 o) Aprovar o plano de abertura de candidaturas a que se refere o n.º 5 do artigo 19.º, sem prejuízo do disposto na alínea m) do n.º 1 do artigo 31.º, quanto ao FEADER, e na alínea b) do n.º 1 do artigo 33.º, quanto ao FEAMP;
 
-p) Homologar as decisões de aprovação das autoridades de gestão, relativas às operações cujo custo total elegível seja superior a 25 milhões de euros;
+p) Homologar as decisões de aprovação das autoridades de gestão relativas às operações cujo custo total elegível seja superior a 25 milhões de euros, com exceção das decisões das autoridades de gestão dos PO e dos PDR das regiões autónomas;
 
 q) Elaborar e aprovar o respetivo regulamento interno.
 
 3 - As deliberações tomadas pela CIC Portugal 2020 no exercício da competência prevista na alínea c) do número anterior, são adotadas por portaria do membro do Governo responsável pela área do desenvolvimento regional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

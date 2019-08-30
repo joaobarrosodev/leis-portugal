@@ -12,7 +12,7 @@
 
 6 - O disposto no número anterior não prejudica a abertura de candidaturas quando se verifiquem situações de catástrofe, calamidade, ocorrências climatéricas ou ambientais extremas e adversas, ou ainda factos de natureza excecional e imprevisível, não imputáveis às entidades com responsabilidade na gestão dos fundos, atendíveis face às exigências de boa gestão do programa em causa.
 
-7 - Dos atos praticados pela autoridade de gestão não cabe recurso hierárquico.
+7 - Sem prejuízo do disposto no n.º 4 do artigo 30.º, no n.º 3 do artigo 32.º e no n.º 12 do presente artigo, dos atos praticados pela autoridade de gestão cabe recurso administrativo facultativo para o membro do Governo coordenador da CIC Portugal 2020, que, para efeitos de decisão, pode solicitar parecer ao membro do Governo responsável pela respetiva área governativa setorial.
 
 8 - As autoridades de gestão têm a natureza de estrutura de missão e são criadas por resolução do Conselho de Ministros, nos termos do disposto no artigo 28.º da Lei n.º 4/2004, de 15 de janeiro.
 
@@ -22,7 +22,7 @@
 
 a) Aos instrumentos de mobilidade geral previstos na Lei n.º 35/2014, de 20 de junho, que aprovou a Lei Geral do Trabalho em Funções Públicas (LTFP);
 
-b) À celebração de contrato de trabalho em funções públicas a termo resolutivo;
+b) À celebração, nos casos em que a sua necessidade seja devidamente reconhecida pelo membro do Governo coordenador da CIC Portugal 2020, de contrato de trabalho em funções públicas a termo resolutivo certo;
 
 c) À afetação de trabalhadores do mapa de pessoal dos programas operacionais dos fundos europeus da Agência, I. P.
 
@@ -33,5 +33,9 @@ a) Obter junto das entidades competentes informação sobre o estado de emissão
 b) Declarar que se considera haver concordância com a pretensão formulada pelo beneficiário, salvo disposição legal expressa em contrário, na ausência de emissão de parecer obrigatório não vinculativo dentro do prazo previsto na lei;
 
 c) Interpelar, na ausência de emissão de parecer obrigatório vinculativo dentro do prazo previsto na lei, o órgão competente para emitir aquele parecer, nos 10 dias úteis seguinte ao termo deste prazo, fixando novo prazo, que não pode exceder 20 dias úteis.
+
+12 - No caso dos PO e dos PDR das regiões autónomas, a competência para decidir o recurso administrativo previsto no n.º 7 é do membro do governo regional responsável pela respetiva área setorial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 34/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2018-115312062), em vigor a partir de 2018-05-16

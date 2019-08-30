@@ -5,3 +5,9 @@
 2 - As dotações referidas no número anterior, constam de mapa a incluir no relatório do Orçamento do Estado, evidenciando os montantes e as fontes de financiamento.
 
 3 - Quando os serviços da administração central, regional e autárquica, os institutos públicos que revistam a natureza de serviços personalizados, os fundos públicos, as associações públicas exclusivamente constituídas por pessoas coletivas de direito público, bem como as empresas públicas e outras entidades integradas no setor público empresarial, sejam entidades beneficiárias de fundos da política de coesão, suportam a contribuição pública nacional.
+
+4 - A contribuição pública nacional pode ainda ser assegurada por outras entidades públicas que não as beneficiárias dos fundos de política de coesão, mediante autorização do membro do Governo coordenador da CIC Portugal 2020 e do membro do Governo responsável pelo órgão ou serviço que assegura o financiamento da contrapartida pública nacional.
+
+5 - No caso dos instrumentos financeiros referidos no n.º 1 do artigo 7.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual, a satisfação da contribuição pública nacional pode ser assegurada por uma entidade pública distinta da entidade beneficiária, nos termos definidos na configuração do respetivo instrumento financeiro.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

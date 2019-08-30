@@ -20,4 +20,6 @@ d) Pelas áreas do ambiente e energia, em conjunto com os das áreas da administ
 
 4 - Os membros das comissões diretivas dos PO temáticos são livremente exonerados, por resolução do Conselho de Ministros.
 
-5 - A autoridade de gestão de cada PO temático responde perante a CIC Portugal 2020.
+5 - A autoridade de gestão de cada PO temático responde perante o membro do Governo coordenador da comissão especializada da CIC Portugal 2020 do respetivo domínio temático.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

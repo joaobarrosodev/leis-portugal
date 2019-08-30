@@ -34,7 +34,7 @@ o) Conceber e propor à CIC Portugal 2020, para aprovação, as orientações e 
 
 p) Elaborar e submeter à aprovação da CIC Portugal 2020, em articulação com a CCN e a CCF, a proposta de reafetação, a nível nacional, da reserva de desempenho, de acordo com uma avaliação do desempenho dos diferentes PO, a realizar em 2019, ponderando os respetivos indicadores de resultado;
 
-q) Criar e gerir uma bolsa de peritos externos, nos termos do artigo 22.º e das regras gerais de aplicação dos FEEI;
+q) (Revogada);
 
 r) Elaborar e submeter à aprovação da CIC Portugal 2020, em articulação com a CCN e a CCF, a proposta de reafetação, a nível nacional, das dotações disponíveis para sistemas de incentivos e para instrumentos financeiros, de acordo com a avaliação do desempenho e concretização dos indicadores de realização de ambos os sistemas, a ter lugar em 2019;
 
@@ -45,3 +45,5 @@ t) Participar na elaboração do plano global de avaliação do Portugal 2020 e 
 u) Participar no acompanhamento dos exercícios de avaliação do Portugal 2020 e dos respetivos programas;
 
 v) Exercer as funções de secretariado administrativo permanente da CIC Portugal 2020.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

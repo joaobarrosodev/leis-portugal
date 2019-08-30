@@ -30,10 +30,14 @@ c) Existência de regular situação contributiva e tributária dos beneficiári
 
 d) Inexistência de decisão de suspensão de pagamentos aos beneficiários ou de transferências às autoridades de gestão dos PO das regiões autónomas e aos organismos intermédios responsáveis pela gestão de sistemas de incentivos às empresas ou por mecanismos de engenharia financeira, com competências delegadas de transferência direta para os beneficiários;
 
-e) Garantia da regularidade da despesa realizada.
+e) Cumprimento dos planos de reembolso, quando existam, por parte dos beneficiários, fixados em financiamentos de natureza reembolsável no âmbito dos fundos da política de coesão ou de financiamentos de outra natureza, em que intervenha a Agência, I. P.;
+
+f) Garantia da regularidade da despesa realizada.
 
 5 - As eventuais situações de suspensão de pagamentos e as respetivas supressões de financiamento, devem ser comunicadas à Agência, I.P., pelas entidades competentes, nomeadamente as autoridades de gestão e os organismos intermédios responsáveis pela gestão de sistemas de incentivos às empresas ou por mecanismos de engenharia financeira, para as quais as competências de pagamento tenham sido delegadas em simultâneo com a respetiva decisão administrativa, acompanhadas da devida fundamentação.
 
 6 - A Agência, I.P., dá conhecimento às autoridades de gestão e, nos casos aplicáveis, ao organismo intermédio, dos pagamentos efetuados aos beneficiários e das transferências efetuadas para os organismos intermédios responsáveis pela gestão de sistemas de incentivos às empresas ou por mecanismos de engenharia financeira, para os quais as competências de pagamento tenham sido delegadas, bem como dos montantes por si recuperados, no âmbito do respetivo PO.
 
 7 - No decurso do processo de recuperação ficam suspensos os pagamentos ao beneficiário devedor no montante do valor em dívida, salvo nas situações em que é aprovado um plano faseado de reposição, caso em que o montante suspenso é reduzido na exata proporção do cumprimento do referido plano de reposição.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

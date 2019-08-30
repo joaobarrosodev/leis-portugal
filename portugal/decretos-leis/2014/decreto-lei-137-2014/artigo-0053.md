@@ -1,10 +1,8 @@
-###### Artigo 53.º
-
-Composição das comissões de acompanhamento dos programas operacionais temáticos e dos programas operacionais regionais do continente
+###### Artigo 53.º — Composição das comissões de acompanhamento dos programas operacionais temáticos e dos programas operacionais regionais do continente
 
 1 - É instituída uma comissão de acompanhamento para cada PO temático e regional do continente.
 
-2 - A composição das comissões de acompanhamento de cada PO temático e regional do continente é fixada por despacho dos membros do Governo competentes nos termos do n.º 3 do artigo 23.º, devendo integrar, em razão das matérias, representantes:
+2 - A composição das comissões de acompanhamento de cada PO temático e regional do continente é fixada por despacho dos membros do Governo competentes nos termos, respetivamente, do n.º 3 do artigo 23.º e dos n.os 4 e 5 do artigo 24.º, devendo integrar, em razão das matérias, representantes:
 
 a) Das respetivas autoridades de gestão, que presidem;
 
@@ -25,3 +23,5 @@ h) Das entidades públicas mais relevantes para o PO em questão;
 i) Da sociedade civil, incluindo do setor ambiental.
 
 3 - Nas comissões de acompanhamento dos PO regionais do continente têm ainda assento os presidentes das comunidades intermunicipais, das áreas metropolitanas e das associações empresariais cuja área de abrangência se insere na zona do programa respetivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

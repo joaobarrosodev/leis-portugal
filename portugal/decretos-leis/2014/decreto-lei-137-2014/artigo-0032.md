@@ -10,6 +10,8 @@ c) Secretariado técnico;
 
 2 - Os membros da comissão de gestão são, por inerência, os diretores das DRAP, que podem ser remunerados pelo exercício dessas funções, nos termos a fixar na resolução do Conselho de Ministros referida no n.º 8 do artigo 19.º
 
-3 - A autoridade de gestão é designada e responde perante o membro do Governo responsável pela área do mar.
+3 - A autoridade de gestão é designada e responde perante o membro do Governo responsável pela área do mar, a quem compete decidir dos respetivos recursos administrativos.
 
 4 - Os coordenadores regionais são designados pelos órgãos de governo próprio das regiões autónomas dos Açores e da Madeira.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

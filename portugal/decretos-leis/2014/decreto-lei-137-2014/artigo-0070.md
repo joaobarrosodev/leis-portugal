@@ -1,6 +1,6 @@
 ###### Artigo 70.º — Pagamentos e transferências para os fundos da política de coesão
 
-1 - A Agência, I.P., efetua pagamentos aos beneficiários e transferências para as autoridades de gestão dos PO das regiões autónomas, para os organismos intermédios com competências delegadas de pagamento aos beneficiários e para as entidades responsáveis pela aplicação de instrumentos financeiros.
+1 - A Agência, I. P., efetua pagamentos aos beneficiários e transferências para as autoridades de gestão dos PO das regiões autónomas, para os organismos intermédios com competências delegadas de pagamento aos beneficiários e para as entidades responsáveis pela aplicação de instrumentos financeiros, bem como, no caso das operações apoiadas pelo FSE, para o Instituto de Gestão Financeira da Segurança Social, I. P.
 
 2 - Os pagamentos e as transferências referidos no número anterior são executados com base em pedidos emitidos pelas autoridades de gestão.
 
@@ -13,3 +13,5 @@ b) O valor dos pagamentos efetuados pelas autoridades de gestão dos PO das regi
 c) As previsões de pagamento apresentadas pela autoridade de gestão dos PO das regiões autónomas ou pelos organismos intermédios, neste caso, validadas pela autoridade de gestão.
 
 4 - Os pedidos de transferência, a emitir pelas autoridades de gestão a favor dos organismos intermédios, devem ser apresentadas à Agência, I.P., com a periodicidade definida nos acordos a celebrar entre a Agência, I.P., a autoridade de gestão e os organismos intermédios.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

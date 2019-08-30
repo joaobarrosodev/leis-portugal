@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-09-12 | Decreto-Lei n.º 137/2014 |
 | 2018-05-16 | leis-portugal (ato por identificar) |
+| 2019-08-30 | Decreto-Lei n.º 127/2019 |
