@@ -8,7 +8,7 @@
 
 4 - As intervenções em espaço público ou em edifícios de acesso público devem garantir o respeito pelas condições de acessibilidade e mobilidade para todos.
 
-5 - Os critérios de seleção são, quando aplicável, estruturados numa avaliação de mérito absoluto, nos termos a fixar em regulamentação específica.
+5 - Os critérios de seleção são, quando aplicável, estruturados numa avaliação de mérito absoluto, nos termos a fixar em regulamentação específica ou nos avisos de apresentação de candidaturas.
 
 6 - Nos procedimentos concursais, além do mérito absoluto da operação, aplicado nos termos previstos no número anterior, os critérios de seleção são ainda estruturados numa avaliação de mérito relativo, que resulta da comparação do mérito da operação avaliada com o mérito das demais operações candidatas na mesma fase de decisão, com hierarquização final das candidaturas avaliadas.
 
@@ -19,3 +19,5 @@
 9 - As entidades referidas no n.º 1 podem solicitar a emissão de pareceres aos peritos externos independentes, nos termos previstos no artigo 22.º do Decreto-Lei n.º 137/2014, de 12 de setembro.
 
 10 - Concluída a análise das candidaturas e antes de ser adotada a decisão final, devem os candidatos ser ouvidos no procedimento, nos termos legais, designadamente quanto à eventual intenção de indeferimento e aos respetivos fundamentos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

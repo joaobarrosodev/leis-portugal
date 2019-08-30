@@ -5,3 +5,7 @@
 2 - Os resultados a alcançar numa operação integram os compromissos assumidos pelo beneficiário na aceitação da decisão de financiamento.
 
 3 - O grau de cumprimento e de incumprimento dos resultados acordados no âmbito de uma operação releva, nos termos a definir na regulamentação específica referida no artigo anterior, como critério de determinação do montante de apoio financeiro a conceder, na operação em causa e no momento do pagamento do saldo final, bem como fator de ponderação no procedimento de seleção de candidaturas subsequentes dos mesmos beneficiários, independentemente dos fundos e das tipologias das operações em causa.
+
+4 - Sem prejuízo do disposto nos números anteriores, os resultados e as realizações acordados podem ser revistos pela autoridade de gestão após a decisão de aprovação, mediante pedido do beneficiário, quando se verifiquem circunstâncias supervenientes à data de decisão de aprovação, inultrapassáveis e não imputáveis ao beneficiário, e desde que a operação continue a observar os critérios de seleção do respetivo concurso.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30

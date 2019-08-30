@@ -1,6 +1,6 @@
 ###### Artigo 25.º — Pagamentos e suspensão de pagamentos
 
-1 - Os pagamentos aos beneficiários, no âmbito dos fundos da política de coesão, são efetuados pela Agência, I. P., e pelos organismos intermédios com competências delegadas nessa matéria, com base em pedidos de pagamento apresentados pela respetiva autoridade de gestão, a título de adiantamento, de reembolso ou de saldo final, com base em procedimentos a definir pela Agência, I. P.
+1 - Os pagamentos aos beneficiários, no âmbito dos fundos da política de coesão, são efetuados pela Agência, I. P., e pelos organismos intermédios com competências delegadas nessa matéria, bem como, no caso das operações apoiadas pelo FSE, pelo Instituto de Gestão Financeira da Segurança Social, I. P., com base em pedidos de pagamento apresentados pela respetiva autoridade de gestão, a título de adiantamento, de reembolso ou de saldo final, com base em procedimentos a definir pela Agência, I. P.
 
 2 - Os pedidos de pagamento nos projetos cofinanciados pelos fundos da política de coesão são apresentados pelos beneficiários no Balcão Portugal 2020, sendo observado o seguinte nos procedimentos de reembolso:
 
@@ -63,5 +63,7 @@ f) Existência de dívidas a formandos, no âmbito dos financiamentos do FSE.
 11 - Os termos e as condições do processo de pagamento e de suspensão de pagamentos no âmbito do FEADER e do FEAMP são os previstos no Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, e no Regulamento n.º 508/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, respetivamente, bem como na demais legislação europeia e nacional aplicável.
 
 12 - Para os projetos cofinanciados pelo FSE, em situações excecionais, devidamente fundamentadas, pode ser fixado, por deliberação da CIC Portugal 2020, um sistema de financiamento específico.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 215/2015 - Diário da República n.º 195/2015, Série I de 2015-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/215-2015-70462181), em vigor a partir de 2015-10-07
