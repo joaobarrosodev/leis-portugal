@@ -52,6 +52,8 @@
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 6.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 7.º)](anexo-ii/anexo.md)
