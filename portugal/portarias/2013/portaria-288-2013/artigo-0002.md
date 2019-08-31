@@ -5,3 +5,5 @@
 2 - No prazo de 30 dias contados do final de cada semestre, a ERSE submete o Estudo à apreciação da Direção Geral de Energia e Geologia (DGEG), a qual dispõe de um prazo de 15 dias para se pronunciar sobre o mesmo.
 
 3 - No prazo de 15 dias contados do termo do prazo de pronúncia da DGEG previsto no número anterior, a ERSE envia o Estudo, acompanhado do parecer emitido pela DGEG, para o membro do Governo responsável pela área da energia.
+
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 282/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/portaria/282-2019-124324706), em vigor a partir de 2019-08-31

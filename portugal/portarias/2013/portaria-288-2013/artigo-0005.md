@@ -10,4 +10,6 @@
 
 5 - Decorridos 15 dias sobre o termo do prazo disponibilizado ao Conselho Tarifário para se pronunciar, a ERSE remete ao membro do Governo responsável pela área da energia o parecer do Conselho Tarifário, juntamente com a sua posição sobre o mesmo, aplicando-se o disposto no n.º 4 do artigo anterior.
 
+> Revogado pelo/a Artigo 7.º do/a [Portaria n.º 282/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/portaria/282-2019-124324706), em vigor a partir de 2019-08-31
+
 > Revogado pelo/a Artigo 3.º do/a [Portaria n.º 225/2015 - Diário da República n.º 147/2015, Série I de 2015-07-30](https://diariodarepublica.pt/dr/detalhe/portaria/225-2015-69905669), em vigor a partir de 2015-07-31

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2013-09-20 | Portaria n.º 288/2013 |
 | 2015-07-31 | Portaria n.º 225/2015 |
+| 2019-08-31 | Portaria n.º 282/2019 |
