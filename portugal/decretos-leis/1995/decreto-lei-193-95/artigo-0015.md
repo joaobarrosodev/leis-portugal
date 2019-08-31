@@ -1,24 +1,26 @@
-###### Artigo 15.º — Homologação da produção
+###### Artigo 15.º — Homologação da cartografia
 
-1 - Para fins de utilização pública, a produção cartográfica das entidades referidas nos n.os 1 e 2 do artigo 8.º encontra-se sujeita a homologação.
+1 - Para fins de utilização pública, a cartografia produzida por entidades que não os organismos e serviços públicos legalmente competentes encontra-se sujeita a homologação.
 
-2 - A homologação é requerida pela entidade produtora ou proprietária à DGT, quando se trate de cartografia topográfica e topográfica de imagem, ao IH, quando se trate de cartografia hidrográfica, e à entidade ou serviço público com competência na área em causa, quando se trate de cartografia temática, devendo esta entidade ou serviço público assegurar que a cartografia de base, topográfica e topográfica de imagem utilizada é oficial ou homologada.
+2 - Fica igualmente sujeita a homologação a cartografia topográfica atualizada pelos municípios e entidades intermunicipais, ao abrigo do n.º 11 do artigo 2.º
 
 3 - [Revogado].
 
 4 - [Revogado].
 
-5 - A homologação depende da verificação, por amostragem, do cumprimento das normas e especificações técnicas que sustentaram a produção da cartografia.
+5 - A homologação é requerida pela entidade produtora ou proprietária à DGT, ou às administrações regionais, se aplicável, quando se trate de cartografia topográfica vetorial ou cartografia topográfica de imagem, e ao IH, quando se trate de cartografia hidrográfica.
 
-6 - As regras de homologação da cartografia são aprovadas e publicitadas nos respetivos sítios na Internet:
+6 - No caso de cartografia temática, a homologação é requerida ao respetivo organismo ou serviço público responsável pelos temas subjacentes a essa cartografia, ao qual cabe verificar que a cartografia de base é oficial ou homologada.
 
-a) Pela DGT, no caso da cartografia topográfica e topográfica de imagem;
+7 - A homologação, decidida no prazo de 90 dias, depende da avaliação do cumprimento das normas e especificações técnicas aplicáveis e envolve o pagamento dos serviços realizados nos termos a definir por portaria do membro do Governo competente em razão da matéria ou das Regiões Autónomas.
 
-b) Pelo IH, no caso da cartografia hidrográfica;
+8 - As regras aplicáveis aos procedimentos de homologação são aprovadas e publicitadas nos sítios na Internet das entidades mencionadas nos n.os 5 e 6.
 
-c) Pelos organismos responsáveis pelo tema subjacente à cartografia, no caso de cartografia temática.
+9 - A recusa de homologação está sujeita a audiência prévia dos interessados, nos termos do Código do Procedimento Administrativo.
 
-7 - A DGT, o IH e os organismos responsáveis pelo tema subjacente à cartografia divulgam nos respetivos sítios na Internet a listagem com os resultados dos processos de homologação de produção cartográfica que lhes tenham sido submetidos.
+10 - Os organismos e serviços públicos competentes para os procedimentos de homologação divulgam trimestralmente, nos respetivos sítios na Internet, uma lista com o resultado dos processos de homologação de produção cartográfica que lhes tenham sido submetidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702), em vigor a partir de 2019-08-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2014 - Diário da República n.º 181/2014, Série I de 2014-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586), em vigor a partir de 2014-11-18
 

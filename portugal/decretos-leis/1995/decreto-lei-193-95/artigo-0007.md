@@ -1,16 +1,18 @@
 ###### Artigo 7.º — Funcionamento
 
-1 - Compete à DGT assegurar o apoio logístico e administrativo e suportar os encargos financeiros decorrentes do funcionamento do Conselho Coordenador de Cartografia.
+1 - Compete à DGT assegurar o apoio logístico e administrativo, suportar os encargos financeiros decorrentes do funcionamento e dar execução às deliberações do Conselho Coordenador de Cartografia.
 
-2 - O Conselho Coordenador de Cartografia é presidido pelo diretor-geral da DGT, sendo vice-presidentes os membros referidos nas alíneas b) e c) do n.º 1 do artigo anterior e vogais os referidos nas restantes alíneas.
+2 - A presidência do Conselho Coordenador de Cartografia é assegurada pela DGT, coadjuvada pelas entidades referidas nas alíneas b) e c) do n.º 1 do artigo anterior, na qualidade de vice-presidentes.
 
-3 - O Conselho reúne, pelo menos, semestralmente, por convocatória do respectivo presidente.
+3 - O Conselho Coordenador de Cartografia reúne ordinariamente com periodicidade semestral, na sede da DGT, por convocatória do respetivo presidente.
 
-4 - Nas reuniões do Conselho, e por iniciativa de qualquer dos seus membros, podem participar, sem direito a voto, técnicos dos organismos e serviços nele representados e especialistas de reconhecida competência.
+4 - Nas reuniões do Conselho Coordenador de Cartografia podem participar, sem direito a voto, técnicos dos organismos e serviços nele representados.
 
-5 - A execução das deliberações do Conselho Coordenador de Cartografia é assegurada por uma comissão permanente constituída pelos membros referidos nas alíneas a) e o) do n.º 1 do artigo anterior.
+5 - (Revogado.)
 
-6 - O estatuto remuneratório dos membros que integram a comissão permanente referida no número anterior é fixado por despacho dos membros do Governo responsáveis pelas áreas das finanças e do ordenamento do território.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702), em vigor a partir de 2019-08-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2014 - Diário da República n.º 181/2014, Série I de 2014-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586), em vigor a partir de 2014-11-18
 

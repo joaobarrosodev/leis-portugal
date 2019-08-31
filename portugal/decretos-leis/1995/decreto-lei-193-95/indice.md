@@ -32,9 +32,9 @@
 
 [Artigo 14.º — Protecção da produção](artigo-0014.md)
 
-[Artigo 15.º — Homologação da produção](artigo-0015.md)
+[Artigo 15.º — Homologação da cartografia](artigo-0015.md)
 
-[Artigo 15.º-A — Programas e planos territoriais](artigo-0015-a.md)
+[Artigo 15.º-A — Cartografia a utilizar nos programas e planos territoriais](artigo-0015-a.md)
 
 [Artigo 16.º — Fiscalização](artigo-0016.md)
 

@@ -1,46 +1,56 @@
 ###### Artigo 6.º — Composição
 
-1 - O Conselho Coordenador de Cartografia tem a seguinte composição:
+1 - O Conselho Coordenador de Cartografia é composto pelas seguintes entidades:
 
-a) Diretor-geral da DGT;
+a) Direção-Geral do Território;
 
-b) Diretor do IGeoE;
+b) Centro de Informação Geoespacial do Exército;
 
-c) Director-geral do Instituto Hidrográfico;
+c) Instituto Hidrográfico;
 
-d) Presidente do conselho diretivo do Instituto Nacional de Estatística, I. P.;
+d) Instituto Nacional de Estatística, I. P.;
 
-e) Presidente do conselho diretivo da Agência Portuguesa do Ambiente, I. P.;
+e) Agência Portuguesa do Ambiente, I. P.;
 
 f) [Revogada];
 
 g) [Revogada];
 
-h) Presidente do conselho diretivo do Instituto da Conservação da Natureza e das Florestas, I. P.;
+h) Instituto da Conservação da Natureza e das Florestas, I. P.;
 
-i) Presidente do conselho diretivo do Laboratório Nacional de Energia e Geologia;
+i) Laboratório Nacional de Energia e Geologia;
 
-j) Director-geral da Agricultura e Desenvolvimento Rural;
+j) Direção-Geral da Agricultura e Desenvolvimento Rural;
 
 l) [Revogada];
 
-m) Presidente do conselho diretivo do Instituto Nacional de Investigação Agrária e Veterinária, I. P.;
+m) (Revogada.)
 
-n) Presidente do conselho directivo do Instituto de Investigação Científica Tropical, I. P.;
+n) (Revogada.)
 
-o) Subdiretores-gerais da DGT;
+o) (Revogada.)
 
-p) Dirigente máximo do serviço regional responsável pelas atividades de cartografia na Região Autónoma da Madeira;
+p) Instituto de Financiamento da Agricultura e Pescas, I. P.;
 
-q) Dirigente máximo do serviço regional responsável pelas atividades de cartografia na Região Autónoma dos Açores;
+q) Instituto de Mobilidade e Transportes, I. P.;
 
-r) Um representante da Associação Nacional de Municípios Portugueses.
+r) Infraestruturas de Portugal, S. A.;
 
-s) Um representante das entidade intermunicipais, a designar pelas mesmas, através do conselho consultivo da Associação Nacional de Municípios Portugueses.
+s) Serviço regional responsável pelas atividades de cartografia na Região Autónoma da Madeira;
 
-2 - Cada membro do Conselho designa, de entre os responsáveis do organismo ou serviço que dirige, um suplente que o substitui nas suas faltas e impedimentos.
+t) Serviço regional responsável pelas atividades de cartografia na Região Autónoma dos Açores;
 
-3 - Por convite do presidente do Conselho Coordenador de Cartografia e sempre que tal se justifique em função da agenda de trabalhos, podem ainda participar no Conselho, sem direito a voto, as entidades referidas no n.º 2 do artigo 5.º ou outras entidades de reconhecido mérit
+u) Associação Nacional de Municípios Portugueses;
+
+v) Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos;
+
+x) Comissões de Coordenação e Desenvolvimento Regional.
+
+2 - Cada uma das entidades referidas no número anterior designa o seu representante de entre os titulares de cargos de direção superior ou equivalentes, exceto a entidade referida na alínea u), que designa dois, bem como os suplentes que os substituem nas suas faltas e impedimentos.
+
+3 - Por convite do presidente do Conselho Coordenador de Cartografia e sempre que tal se justifique em função da ordem do dia, podem ainda participar neste órgão, sem direito a voto, as entidades referidas no n.º 2 do artigo 5.º ou outras entidades de reconhecido mérito.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702), em vigor a partir de 2019-08-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2014 - Diário da República n.º 181/2014, Série I de 2014-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586), em vigor a partir de 2014-11-18
 

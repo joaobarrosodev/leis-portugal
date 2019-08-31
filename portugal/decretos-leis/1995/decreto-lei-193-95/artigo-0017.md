@@ -2,33 +2,43 @@
 
 1 - Sem prejuízo da eventual responsabilidade civil, disciplinar ou criminal, é punível como contra-ordenação:
 
-a) O incumprimento das normas e especificações técnicas a que se referem os n.os 4 a 6 do artigo 2.º;
+a) A produção e reprodução de cartografia para fins públicos que não obedeça às normas e especificações técnicas a que se reportam os n.os 4, 6 e 7 do artigo 2.º;
 
-b) O exercício de actividades no domínio da produção cartográfica com desrespeito do disposto nos n.os 1 e 2 do artigo 8.º;
+b) A produção de cartografia temática em violação do disposto no n.º 12 do artigo 2.º e no n.º 7 do artigo 3.º;
 
-c) A recusa, por qualquer meio, em facultar o acesso aos elementos previstos no n.º 7 do artigo anterior;
+c) O incumprimento do disposto no n.º 6 do artigo 3.º;
 
-d) O incumprimento do disposto nos n.os 5 e 6 do artigo anterior;
+d) O exercício de atividades no domínio da produção cartográfica com desrespeito pelo disposto no n.º 1 do artigo 8.º;
 
 e) O incumprimento da proibição referida no n.º 2 do artigo 14.º;
 
-2 - A contra-ordenação prevista na alínea a) do número anterior é punível com coima graduada de (euro) 300 até ao máximo de (euro) 2000, no caso de pessoa singular, e de (euro) 3000 até (euro) 20000, no caso de pessoa colectiva.
+f) A violação do disposto no n.º 1 do artigo 15.º;
 
-3 - As contra-ordenações previstas nas alíneas b), c) e d) do n.º 1 são puníveis com coima graduada de (euro) 200 até ao máximo de (euro) 1500, no caso de pessoa singular, e de (euro) 2000 até (euro) 15000, no caso de pessoa colectiva.
+g) O incumprimento do disposto nos n.os 1 a 6 e n.º 9 do artigo 15.º-A;
 
-4 - A contra-ordenação prevista na alínea e) do n.º 1 é punível com coima graduada de (euro) 600 e até ao máximo de (euro) 3740,98, no caso de pessoa singular, e de (euro) 5000 até ao máximo de (euro) 44890, no caso de pessoa colectiva.
+h) A recusa, por qualquer meio, em facultar o acesso aos elementos previstos no n.º 7 do artigo anterior;
+
+i) O incumprimento do disposto nos n.os 5 e 6 do artigo anterior;
+
+2 - A contraordenação prevista na alínea e) do número anterior é punível com coima de (euro) 600 e até ao máximo de (euro) 3 700, no caso de pessoa singular, e de (euro) 5 000 até (euro) 44 800, no caso de pessoa coletiva.
+
+3 - A contraordenação previstas nas alíneas a), b), d), f) e g) do n.º 1 é punível com coima de (euro) 300 até (euro) 2 000, e no caso de pessoa singular, e de (euro) 3 000 até (euro) 20 000, no caso de pessoa coletiva.
+
+4 - As contraordenações previstas nas alíneas c), h) e i) do n.º 1 são puníveis com coima de (euro) 200 até (euro) 1 500, no caso de pessoa singular, e de (euro) 2 000 até (euro) 15 000, no caso de pessoa coletiva.
 
 5 - A tentativa e a negligência são puníveis.
 
-6 - São competentes para determinar a instauração de processos de contra-ordenação, para designar instrutor e para aplicar as respectivas coimas, os dirigentes máximos dos organismos referidos no artigo 16.º
+6 - São competentes para determinar a instauração de processos de contraordenação, para designar instrutor e para aplicar as respetivas coimas, os dirigentes máximos dos organismos referidos no n.º 1 do artigo 16.º
 
-7 - As entidades e os serviços públicos têm o dever de comunicar aos organismos referidos no artigo 16.º a ocorrência de quaisquer eventos ou circunstâncias susceptíveis de se configurarem como contra-ordenação nos termos do n.º 1 do presente artigo, bem como o dever de colaborar no âmbito do respectivo processo.
+7 - As entidades e os serviços públicos têm o dever de comunicar aos organismos referidos no n.º 1 do artigo 16.º a ocorrência de quaisquer eventos ou circunstâncias suscetíveis de se configurarem como contraordenação, bem como o dever de colaborar no âmbito do respetivo processo.
 
 8 - O produto das coimas reverte:
 
 a) Em 60% para o Estado;
 
 b) Em 40% para a entidade que as aplicar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702), em vigor a partir de 2019-08-31
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2014 - Diário da República n.º 181/2014, Série I de 2014-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586), em vigor a partir de 2014-11-18
 

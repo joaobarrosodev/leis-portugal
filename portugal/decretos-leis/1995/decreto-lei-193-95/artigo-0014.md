@@ -6,4 +6,8 @@
 
 3 - O disposto no número anterior não se aplica à simples divulgação da existência de produtos cartográficos devidamente caracterizados.
 
+4 - Para efeitos do disposto nos n.os 10 a 13 do artigo 3.º, a autorização prevista no n.º 2 opera com a integração da cartografia na Base de Dados Nacional de Cartografia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 130/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/130-2019-124324702), em vigor a partir de 2019-08-31
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 141/2014 - Diário da República n.º 181/2014, Série I de 2014-09-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/141-2014-56941586), em vigor a partir de 2014-11-18
