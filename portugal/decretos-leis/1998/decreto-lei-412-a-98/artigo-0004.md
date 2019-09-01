@@ -14,4 +14,6 @@ c) Fiscal municipal de 2.ª classe, de entre indivíduos habilitados com o 12.º
 
 4 - O estagiário é remunerado pelo índice 165.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 114/2019 - Diário da República n.º 158/2019, Série I de 2019-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/114-2019-124044665), em vigor a partir de 2019-09-01
+
 > Alterado pelo/a Artigo do/a [Decreto-Lei n.º 207/2000 - Diário da República n.º 203/2000, Série I-A de 2000-09-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/207-2000-580789), em vigor a partir de 2000-09-07
