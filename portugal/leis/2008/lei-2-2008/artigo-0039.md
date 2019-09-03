@@ -22,6 +22,10 @@ viii) Medicina Legal e Ciências Forenses;
 
 ix) Investigação Criminal e Gestão do Inquérito;
 
+x) Direitos humanos;
+
+xi) Violência de género, nomeadamente violência doméstica.
+
 b) Componente profissional, nas seguintes áreas:
 
 i) Direito Civil, Direito Comercial e Direito Processual Civil;
@@ -33,3 +37,5 @@ iii) Direito Contra-ordenacional substantivo e processual;
 iv) Direito da Família e das Crianças;
 
 v) Direito substantivo e processual do Trabalho e Direito da Empresa.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 80/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/80-2019-124346831), em vigor a partir de 2019-09-03
