@@ -80,6 +80,8 @@
 
 [Artigo 29.º — Consequência do não pagamento da propina](artigo-0029.md)
 
+[Artigo 29.º-A — Plano de regularização de dívidas por propinas em atraso](artigo-0029-a.md)
+
 [Artigo 30.º — Sanções administrativas](artigo-0030.md)
 
 [Artigo 31.º — Reposição](artigo-0031.md)
