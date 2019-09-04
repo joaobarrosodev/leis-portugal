@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Procedimento de cessão a título definitivo
 
-1 - A cessão a título definitivo é determinada, caso a caso, por despacho conjunto dos Ministros da Defesa Nacional e das Finanças, que, para efeitos do disposto no n.º 3 do artigo 7.º do Decreto-Lei n.º 32/99, de 5 de Fevereiro, poderá dispensar a avaliação do imóvel.
+1 - (Revogado).
 
 2 - Na cessão a título definitivo podem ser fixadas limitações a futuras alienações do imóvel pelo cessionário.
 
@@ -9,3 +9,5 @@
 4 - A concretização da cessão faz-se mediante auto de cessão a título definitivo a outorgar pela Direcção-Geral de Infra-Estruturas e pela entidade cessionária.
 
 5 - A minuta do auto de cessão deverá ser previamente remetida à Direcção-Geral do Património, do Ministério das Finanças, no prazo de 10 dias úteis.
+
+> Alterado pelo/a Artigo 28.º do/a [Lei Orgânica n.º 3/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei-organica/3-2019-124392054), em vigor a partir de 2019-09-04

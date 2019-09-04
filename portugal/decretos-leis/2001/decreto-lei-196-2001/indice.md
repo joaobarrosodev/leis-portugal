@@ -83,3 +83,5 @@
 [Artigo 31.º — Servidões](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)

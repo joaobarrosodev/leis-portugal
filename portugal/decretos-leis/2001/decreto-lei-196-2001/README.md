@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-06-29 | Decreto-Lei n.º 196/2001 |
+| 2019-09-04 | Lei Orgânica n.º 3/2019 |
