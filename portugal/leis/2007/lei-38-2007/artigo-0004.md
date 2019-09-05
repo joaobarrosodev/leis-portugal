@@ -18,7 +18,15 @@ g) A eficiência de organização e de gestão;
 
 h) As instalações e o equipamento didáctico e científico;
 
-i) Os mecanismos de acção social.
+i) Os mecanismos de ação social e de combate ao abandono escolar;
+
+j) As condições de frequência dos trabalhadores estudantes;
+
+l) A garantia da integridade e liberdade académica;
+
+m) A vigilância contra a fraude académica;
+
+n) A proteção de todos os elementos da comunidade académica contra qualquer tipo de intolerância e discriminação.
 
 2 - São parâmetros de avaliação da qualidade relacionados com os resultados decorrentes da actividade dos estabelecimentos de ensino superior, designadamente:
 
@@ -51,3 +59,5 @@ n) A acção cultural, desportiva, artística e, designadamente, o contributo pa
 o) A captação de receitas próprias através da actividade desenvolvida;
 
 p) A informação sobre a instituição e sobre o ensino nela ministrado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 94/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/94-2019-124417107), em vigor a partir de 2019-09-05

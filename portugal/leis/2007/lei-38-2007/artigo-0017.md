@@ -12,4 +12,6 @@ c) Desenvolver e pôr em prática uma estratégia para a melhoria contínua da q
 
 a) Ser aprovados formalmente pelo órgão legal e estatutariamente competente do estabelecimento de ensino superior e divulgados publicamente;
 
-b) Assegurar a participação dos estudantes e de outros interessados no processo.
+b) Assegurar a participação dos estudantes nos órgãos de governo da instituição, bem como da associação de estudantes e de outros interessados no processo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 94/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/94-2019-124417107), em vigor a partir de 2019-09-05

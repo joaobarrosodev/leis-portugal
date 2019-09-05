@@ -4,4 +4,8 @@
 
 2 - A avaliação tem em especial consideração, na definição e aplicação dos parâmetros de desempenho, a diferença de objectivos entre o ensino universitário e o ensino politécnico.
 
-3 - A avaliação tem por referencial as boas práticas internacionais na matéria.
+3 - A avaliação tem por referencial as boas práticas internacionais na matéria e segue a convergência de normas de avaliação a nível europeu.
+
+4 - As instituições de ensino superior têm a responsabilidade primária pela qualidade e a sua garantia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 94/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/94-2019-124417107), em vigor a partir de 2019-09-05

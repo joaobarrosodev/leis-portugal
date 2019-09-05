@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-08-16 | Lei n.º 38/2007 |
+| 2019-09-05 | Lei n.º 94/2019 |
