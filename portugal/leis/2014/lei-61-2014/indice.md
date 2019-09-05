@@ -41,3 +41,5 @@
 [Artigo 13.º — Regras aplicáveis a estabelecimentos estáveis de entidades não residentes](anexo/artigo-0013.md)
 
 [Artigo 14.º — Regulamentação](anexo/artigo-0014.md)
+
+[Artigo 15.º — Relatório semestral](anexo/artigo-0015.md)
