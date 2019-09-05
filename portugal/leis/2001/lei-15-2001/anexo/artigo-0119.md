@@ -14,6 +14,10 @@
 
 7 - As omissões ou inexatidões relativas à declaração a que se referem os n.os 2 e 6 do artigo 63.º-A da lei geral tributária são puníveis com coima prevista no n.º 4 do artigo 116.º.
 
+8 - As omissões ou inexatidões relativas ao mapa plurianual das perdas por imparidade para risco específico de crédito a incluir no processo de documentação fiscal, a que se refere o artigo 130.º do Código do IRC, são puníveis com coima prevista no n.º 5 do artigo 116.º.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 98/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/98-2019-124417111), em vigor a partir de 2019-09-05
+
 > Alterado pelo/a Artigo 298.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 232.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
