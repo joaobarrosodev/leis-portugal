@@ -108,11 +108,11 @@
 
 [Artigo 28.º — Perdas por imparidade em inventários](anexo/artigo-0028.md)
 
-[Artigo 28.º-A — Perdas por imparidade em dívidas a receber](anexo/artigo-0028-a.md)
+[Artigo 28.º-A — Instituições de crédito e outras instituições financeiras](anexo/artigo-0028-a.md)
 
 [Artigo 28.º-B — Perdas por imparidade em créditos](anexo/artigo-0028-b.md)
 
-[Artigo 28.º-C — Empresas do setor bancário](anexo/artigo-0028-c.md)
+[Artigo 28.º-C — Instituições de crédito e outras instituições financeiras](anexo/artigo-0028-c.md)
 
 ##### Subsecção III — Depreciações, amortizações e perdas por imparidades em ativos não correntes
 
