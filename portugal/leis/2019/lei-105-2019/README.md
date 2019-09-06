@@ -1,0 +1,16 @@
+# Lei n.º 105/2019
+
+Primeira alteração ao Decreto-Lei n.º 134/2015, de 24 de julho, que regula a atribuição de um subsídio social de
+
+- Identificador: `pt:dre:124500719:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/lei/2019-124527481)
+- Registo no leis-portugal: `data/portugal/leis/2019/lei-105-2019.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2019-09-06 | Lei n.º 105/2019 |
