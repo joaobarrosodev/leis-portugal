@@ -21,3 +21,7 @@
 [Artigo 9.º — Revisão do PNPOT](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
+
+[Assinatura](assinatura.md)
+
+[Programa Nacional da Politica de Ordenamento do Território](programa-nacional-da-politica-de-ordenamento-do-territorio/anexo.md)

@@ -23,3 +23,5 @@ f) Reforçar a qualidade e a eficiência da gestão territorial, promovendo a pa
 5 - O quadro de referência a considerar na elaboração dos planos especiais de ordenamento do território encontra-se identificado no capítulo 3 e traduz-se num conjunto de medidas do programa das políticas que são sintetizadas no quadro iii, «Medidas prioritárias e instrumentos de gestão territorial», do programa de acção.
 
 6 - As propostas de concretização da estratégia de desenvolvimento e coesão territorial para as Regiões Autónomas dos Açores e da Madeira devem ser coerentes com os respectivos planos de desenvolvimento regionais (PRODESA e PDES).
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 99/2019 - Diário da República n.º 170/2019, Série I de 2019-09-05](https://diariodarepublica.pt/dr/detalhe/lei/99-2019-124457181), em vigor a partir de 2019-09-06

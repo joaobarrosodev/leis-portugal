@@ -31,3 +31,5 @@ i) O Plano Estratégico Nacional para o Desenvolvimento Rural 2007-2013;
 j) A Estratégia Nacional para as Florestas;
 
 l) O Programa de Acção Nacional de Combate à Desertificação - PANCD.
+
+> Revogado pelo/a Artigo 5.º do/a [Lei n.º 99/2019 - Diário da República n.º 170/2019, Série I de 2019-09-05](https://diariodarepublica.pt/dr/detalhe/lei/99-2019-124457181), em vigor a partir de 2019-09-06
