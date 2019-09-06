@@ -12,4 +12,8 @@ c) A formação complementar.
 
 3 - Os conteúdos, a duração dos cursos, bem como as qualificações profissionais mínimas do corpo docente, são definidos por portaria do membro do Governo responsável pela área da administração interna.
 
-4 - Qualquer publicidade no âmbito da formação de segurança privada contém obrigatoriamente a designação comercial da entidade formadora e o número da respetiva autorização.
+4 - Para efeitos do disposto na alínea b) do n.º 7 do artigo 22.º, apenas são reconhecidas as ações formativas ministradas em locais certificados, por formadores averbados e com observância dos conteúdos e duração definidos nos termos da portaria a que se refere o n.º 3.
+
+5 - Qualquer publicidade no âmbito da formação de segurança privada só pode ser feita por entidade autorizada e contém obrigatoriamente a designação comercial e o número da respetiva autorização.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

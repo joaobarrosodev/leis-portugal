@@ -6,12 +6,16 @@
 
 3 - Para efeitos do disposto no número anterior, considera-se incumprimento reiterado, designadamente:
 
-a) O incumprimento, durante três meses seguidos, dos deveres especiais previstos nas alíneas d), e) e f) do n.º 1 do artigo 37.º, quando aplicável;
+a) O incumprimento, durante três meses seguidos, dos deveres especiais previstos nas alíneas c), d) e e) do n.º 2 do artigo 37.º, quando aplicável;
 
 b) A inexistência ou insuficiência de meios humanos ou materiais ou de instalações operacionais ou de instalações adequadas, por um período superior a seis meses;
 
-c) A suspensão do alvará, da licença ou da autorização prevista no n.º 1, por um período superior a seis meses.
+c) A suspensão do alvará, da licença ou da autorização prevista no n.º 1, por um período superior a seis meses;
+
+d) A condenação, com trânsito em julgado, por três contraordenações muito graves de segurança privada, nos últimos cinco anos.
 
 4 - As decisões de suspensão e cancelamento de alvarás, licenças ou autorizações são notificadas aos membros permanentes do CSP.
 
-5 - Os alvarás, licenças e autorizações caducam com a declaração de insolvência da entidade de segurança privada.
+5 - Os alvarás, licenças e autorizações caducam automaticamente com a declaração de insolvência da entidade de segurança privada ou de autoproteção.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

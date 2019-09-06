@@ -6,7 +6,7 @@ a) Elaborar o respetivo regulamento de funcionamento interno;
 
 b) Elaborar um relatório anual sobre a atividade de segurança privada;
 
-c) Pronunciar-se sobre a concessão e cancelamento de alvarás e licenças, sempre que solicitado pelo membro do Governo responsável pela área da administração interna;
+c) Pronunciar-se sobre a concessão, suspensão e cancelamento de alvarás, licenças ou autorizações, sempre que solicitado pelo membro do Governo responsável pela área da administração interna;
 
 d) Pronunciar-se sobre a admissibilidade de novos meios de segurança;
 
@@ -15,3 +15,5 @@ e) Pronunciar-se e propor iniciativas legislativas em matéria de segurança pri
 f) Propor ao membro do Governo responsável pela área da administração interna orientações a adotar pelas entidades competentes na fiscalização da atividade de segurança privada;
 
 g) Emitir recomendações, no âmbito da atividade da segurança privada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

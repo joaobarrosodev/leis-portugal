@@ -1,29 +1,25 @@
-###### Artigo 7.º — Medidas de segurança obrigatórias
+###### Artigo 7.º — Medidas de segurança
 
-1 - As empresas ou entidades industriais, comerciais ou de serviços abrangidas pela presente lei adotam as medidas de segurança obrigatórias previstas no presente artigo, com a finalidade de prevenir a prática de crimes.
+1 - As empresas ou entidades industriais, comerciais ou de serviços que necessitem de efetuar o transporte de moedas, notas, fundos, títulos, metais preciosos ou obras de arte de valor superior a 15 000 (euro) são obrigadas a recorrer à autoridade pública ou a entidades autorizadas a prestar serviços de segurança privada previstos na alínea d) do n.º 1 do artigo 3.º
 
-2 - As obras de adaptação que seja necessário efetuar nos estabelecimentos, com vista à adoção das medidas de segurança obrigatórias, são comunicadas ao proprietário do espaço, o qual não pode opor-se à sua realização, salvo quando as mesmas se mostrem suscetíveis de provocar riscos estruturais ou de estabilidade no edifício.
+2 - As entidades cujas características ou serviços prestados possam ser considerados de risco para a segurança e ordem pública podem ser obrigadas a adotar medidas de segurança, por período limitado no tempo não superior a 180 dias, estabelecidos em despacho do membro do Governo responsável pela área da administração interna.
 
-3 - As medidas de segurança obrigatórias podem incluir:
+3 - Para efeitos do disposto no número anterior, o nível de risco é determinado em função de uma avaliação de ameaça realizada pelas forças de segurança tendo por base os fenómenos criminógenos que afetam determinada tipologia de atividade ou local.
 
-a) A criação de um departamento de segurança, independentemente da sua designação;
+4 - Os contratos de empreitada e de aquisição de bens ou serviços celebrados por organismos públicos responsáveis pela gestão de instalações classificadas como infraestruturas críticas ou pontos sensíveis, pelo Banco de Portugal e pela Imprensa Nacional-Casa da Moeda, S. A., devem ser acompanhados de medidas especiais de segurança quando ocorra qualquer das seguintes circunstâncias:
 
-b) A existência de um diretor, independentemente da sua designação, habilitado com a formação específica de diretor de segurança prevista na presente lei, ou formação equivalente que venha a ser reconhecida;
+a) Envolvam o acesso ou a intervenção em áreas de segurança;
 
-c) A obrigatoriedade de implementação de um serviço de vigilância dotado do pessoal de segurança privada habilitado nos termos da presente lei;
+b) Sejam relativos à produção, cunhagem e emissão de notas e moedas;
 
-d) A instalação de dispositivos de videovigilância e sistemas de segurança e proteção;
+c) Sejam relativos a material e equipamentos de segurança, à instalação e manutenção de dispositivos de videovigilância e de sistemas de segurança e proteção.
 
-e) A conexão dos sistemas de segurança a central de alarmes própria ou de entidade autorizada nos termos da presente lei;
+5 - Sem prejuízo do cumprimento das obrigações de publicitação legalmente aplicáveis ou para efeitos de inspeção, deve ser assegurado sigilo quanto aos elementos técnicos previstos nos contratos referidos no número anterior.
 
-f) A obrigatoriedade de recurso a pessoal de vigilância e de adoção de medidas de segurança física.
+6 - Sempre que possível, os procedimentos relativos aos contratos referidos no n.º 4 devem ser autonomizados daqueles que não exijam especiais medidas de segurança.
 
-4 - As empresas ou entidades industriais, comerciais ou de serviços que necessitem de efetuar o transporte de moeda, notas, fundos, títulos, metais preciosos ou obras de arte de valor são obrigadas a recorrer a entidades autorizadas a prestar os serviços de segurança privada previstos na alínea d) do n.º 1 do artigo 3.º, quando o valor em causa for superior a (euro) 15 000.
+7 - (Revogado.)
 
-5 - A obrigatoriedade referida no número anterior só é aplicável a instituições de crédito ou sociedades financeiras quando o valor em causa seja superior a (euro) 25 000.
+8 - (Revogado.)
 
-6 - O disposto nos n.os 4 e 5 não é aplicável se a empresa ou a entidade industrial, comercial ou de serviços estiver autorizada com a licença prevista na alínea d) do n.º 2 do artigo 15.º
-
-7 - As entidades cujas características ou serviços prestados possam ser considerados de risco para a segurança e ordem pública podem ser obrigadas a adotar um sistema de segurança específico que inclua vigilância humana, controlo de acessos e medidas de segurança física, por período limitado no tempo não superior a 60 dias, estabelecidos em portaria do membro do Governo responsável pela área da administração interna.
-
-8 - Para efeitos do disposto no número anterior é considerado de risco, nomeadamente, o estabelecimento em local em que exista razoável risco da ocorrência de facto qualificado pela lei como crime.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

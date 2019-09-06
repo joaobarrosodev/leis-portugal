@@ -1,19 +1,29 @@
 ###### Artigo 1.º — Objeto e âmbito
 
-1 - A presente lei estabelece o regime do exercício da atividade de segurança privada e as medidas de segurança a adotar por entidades públicas ou privadas com vista a prevenir a prática de crimes.
+1 - A presente lei estabelece o regime do exercício da atividade de segurança privada e da organização de serviços de autoproteção.
 
-2 - A atividade de segurança privada só pode ser exercida nos termos da presente lei e de regulamentação complementar e tem uma função subsidiária e complementar da atividade das forças e serviços de segurança pública do Estado.
+2 - A presente lei estabelece ainda as medidas de segurança a adotar por entidades, públicas ou privadas, com vista à proteção de pessoas e bens e à prevenção da prática de crimes.
 
-3 - Para efeitos da presente lei, considera-se atividade de segurança privada:
+3 - A segurança privada e a autoproteção só podem ser exercidas nos termos da presente lei e da sua regulamentação, e têm uma função complementar à atividade das forças e serviços de segurança do Estado.
 
-a) A prestação de serviços a terceiros por entidades privadas com vista à proteção de pessoas e bens, bem como à prevenção da prática de crimes;
+4 - Para efeitos da presente lei, e sem prejuízo das atribuições das forças de segurança, a proteção de pessoas e bens e a prevenção da prática de crimes pode ser exercida:
 
-b) A organização, por quaisquer entidades e em proveito próprio, de serviços de autoproteção, com vista à proteção de pessoas e bens, bem como à prevenção da prática de crimes.
+a) Por entidade privada que vise a prestação de serviços de segurança privada a terceiros, nos termos da presente lei e regulamentação complementar;
 
-4 - A atividade de formação profissional do pessoal de segurança privada é considerada atividade de segurança privada, sendo regulada nos termos da presente lei.
+b) Através da organização, em proveito próprio, de serviço de autoproteção.
 
-5 - Ficam excluídas do âmbito de aplicação da presente lei as atividades de porteiro de hotelaria e de porteiro de prédio urbano destinado a habitação ou a escritórios, cuja atividade seja regulada pelas câmaras municipais.
+5 - A atividade de formação profissional do pessoal de segurança privada e de consultoria de segurança são consideradas atividades de segurança privada, sendo reguladas nos termos da presente lei e regulamentação complementar.
 
-6 - As entidades que prestem serviços de portaria ou as profissões de porteiro cujo âmbito de serviços corresponda, ainda que parcialmente, aos serviços de segurança privada ou às funções da profissão de segurança privado estão sujeitas ao regime previsto na presente lei.
+6 - Ficam excluídas do âmbito de aplicação da presente lei:
+
+a) A atividade de porteiro de hotelaria;
+
+b) A atividade de porteiro de prédio urbano destinado a habitação ou a escritórios, cuja regulamentação é da competência das câmaras municipais;
+
+c) A gestão e monitorização de sistemas de segurança e a implementação de vigilância e controlo de acessos adotados em espaços para fins habitacionais.
 
 7 - O Banco de Portugal não está sujeito às medidas previstas na presente lei que se mostrem incompatíveis com as normas e recomendações adotadas no âmbito do Sistema Europeu de Bancos Centrais.
+
+8 - A presente lei não se aplica às iniciativas de cariz político, organizadas por partidos políticos ou outras entidades públicas, sindicatos ou associações sindicais, sendo as medidas de segurança e autoproteção diretamente articuladas com as forças e serviços de segurança.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

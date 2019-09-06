@@ -1,6 +1,6 @@
 ###### Artigo 18.º — Funções da profissão de segurança privado
 
-1 - O segurança privado exerce exclusivamente as funções do conteúdo funcional das especialidades para que se encontra autorizado e habilitado nos termos da presente lei.
+1 - O pessoal de vigilância apenas pode exercer as funções previstas para as especialidades a que se encontra habilitado com cartão profissional.
 
 2 - O vigilante exerce exclusivamente as seguintes funções:
 
@@ -16,13 +16,13 @@ e) Realizar revistas pessoais de prevenção e segurança, quando autorizadas ex
 
 3 - O segurança-porteiro exerce exclusivamente as seguintes funções:
 
-a) Vigiar e proteger pessoas e bens em estabelecimentos de restauração e bebidas com espaço de dança ou onde habitualmente se dance, obrigados a adotar sistemas de segurança nos termos de legislação especial;
+a) Vigiar e proteger pessoas e bens em estabelecimentos de restauração ou bebidas com espaço de dança ou onde habitualmente se dance;
 
 b) Controlar a entrada, a presença e a saída de pessoas dos estabelecimentos previstos na alínea anterior, com recurso aos meios previstos em legislação especial, visando detetar e impedir a introdução de objetos e substâncias proibidas ou suscetíveis de possibilitar atos de violência;
 
 c) Prevenir a prática de crimes em relação ao objeto da sua proteção;
 
-d) Orientar e prestar apoio aos utentes dos referidos espaços em situações de emergência, nomeadamente as que impliquem a evacuação do estabelecimento ou recinto.
+d) Orientar e prestar apoio aos utentes dos referidos espaços em situações de emergência, nomeadamente as que impliquem a evacuação do estabelecimento.
 
 4 - O vigilante de proteção e acompanhamento pessoal exerce exclusivamente as funções de proteção pessoal.
 
@@ -34,19 +34,19 @@ b) Controlar os acessos, incluindo detetar e impedir a introdução de objetos e
 
 c) Controlar os títulos de ingresso e o bom funcionamento dos equipamentos destinados a esse fim;
 
-d) Vigiar e acompanhar os espectadores nos diferentes setores do recinto, bem como prestar informações referentes à organização, infraestruturas e saídas de emergência;
+d) Vigiar e acompanhar os espetadores nos diferentes setores do recinto, bem como prestar informações referentes à organização, infraestruturas e saídas de emergência;
 
 e) Prevenir, acompanhar e controlar a ocorrência de incidentes, procedendo à sua imediata comunicação às forças de segurança;
 
-f) Orientar os espectadores em todas as situações de emergência, especialmente as que impliquem a evacuação do recinto;
+f) Orientar os espetadores em todas as situações de emergência, especialmente as que impliquem a evacuação do recinto;
 
-g) Acompanhar, para colaboração na segurança do jogo, grupos de adeptos que se desloquem a outro recinto desportivo;
+g) (Revogada.)
 
 h) Inspecionar as instalações, prévia e posteriormente a cada espetáculo desportivo, em conformidade com as normas e regulamentos de segurança;
 
-i) Impedir que os espectadores circulem, dentro do recinto, de um setor para outro;
+i) Impedir que os espetadores circulem, dentro do recinto, de um setor para outro;
 
-j) Evitar que, durante a realização do jogo, os espectadores se desloquem dos seus lugares de modo que, nomeadamente, impeçam ou obstruam as vias de acesso e de emergência.
+j) Evitar que, durante a realização do jogo, os espetadores se concentrem nas vias de acesso ou de emergência, impedindo o acesso ou obstruindo as mesmas.
 
 6 - O assistente de recinto de espetáculos exerce exclusivamente as seguintes funções:
 
@@ -56,11 +56,11 @@ b) Controlar os acessos, incluindo detetar e impedir a introdução de objetos e
 
 c) Controlar os títulos de ingresso e o bom funcionamento dos equipamentos destinados a esse fim;
 
-d) Vigiar e acompanhar os espectadores durante os espetáculos, bem como prestar informações referentes à organização, infraestruturas e saídas de emergência;
+d) Vigiar e acompanhar os espetadores durante os espetáculos, bem como prestar informações referentes à organização, infraestruturas e saídas de emergência;
 
 e) Prevenir, acompanhar e controlar a ocorrência de incidentes, procedendo à sua imediata comunicação às forças de segurança;
 
-f) Orientar os espectadores em todas as situações de emergência, especialmente as que impliquem a evacuação do recinto;
+f) Orientar os espetadores em todas as situações de emergência, especialmente as que impliquem a evacuação do recinto;
 
 g) Inspecionar as instalações, prévia e posteriormente a cada espetáculo, em conformidade com as normas e regulamentos de segurança.
 
@@ -90,4 +90,6 @@ i) Rastreio de produtos e outros fornecimentos de limpeza das transportadoras a�
 
 10 - O operador de central de alarmes desempenha especificamente as funções de operação de centrais de receção e monitorização de sinais de alarme e de videovigilância, efetuando o tratamento de alarmes, nomeadamente solicitando a intervenção das entidades adequadas em função do tipo de alarme.
 
-11 - O vigilante está habilitado a exercer as funções correspondentes à especialidade de operador de central de alarmes e o segurança-porteiro habilitado a exercer funções correspondentes às especialidades de vigilante e de operador de central de alarmes.
+11 - O vigilante está habilitado a exercer as funções correspondentes à especialidade de operador de central de alarmes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

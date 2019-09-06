@@ -1,10 +1,10 @@
-###### Artigo 44.º — Instrução do pedido de licença de autoproteção
+###### Artigo 44.º — Requerimento de licença de autoproteção
 
-1 - O pedido de atribuição de licença de autoproteção é formulado em requerimento dirigido ao membro do Governo responsável pela área da administração interna, acompanhado dos seguintes elementos:
+1 - O pedido de atribuição de licença de autoproteção é formulado em modelo próprio, disponibilizado em formato eletrónico, dirigido ao membro do Governo responsável pela área da administração interna, acompanhado dos seguintes elementos:
 
 a) Certidão de teor da descrição e de todas as inscrições em vigor, emitida pela Conservatória do Registo Comercial;
 
-b) Identificação dos responsáveis pelo serviço de autoproteção e documentos comprovativos de que satisfazem os requisitos exigidos no n.º 3 do artigo 22.º;
+b) Identificação do responsável do serviço de autoproteção e documentos comprovativos dos requisitos exigidos nos n.os 3 e 8, consoante o caso, do artigo 22.º;
 
 c) Identificação das instalações operacionais afetas ao serviço de autoproteção e instalações abrangidas pelos serviços de segurança privada requeridos;
 
@@ -12,4 +12,6 @@ d) Certidão comprovativa da inexistência de dívidas ao Estado e à segurança
 
 e) Modelo de uniforme a utilizar pelo pessoal de vigilância, no caso de pedido de autorização para a prestação dos serviços de segurança enunciados nas alíneas a), c) e d) do n.º 1 do artigo 3.º
 
-2 - O disposto nos n.os 2 a 4 do artigo anterior é aplicável com as necessárias adaptações.
+2 - É aplicável o disposto nos n.os 3 a 4 do artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

@@ -1,10 +1,10 @@
-###### Artigo 20.º — Diretor de segurança
+###### Artigo 20.º — Diretor de segurança e responsável de autoproteção
 
 1 - A profissão de diretor de segurança é regulada nos termos da presente lei.
 
-2 - Para efeitos do disposto na Lei n.º 9/2009, de 4 de março, alterada pela Lei n.º 41/2012, de 28 de agosto, a profissão de diretor de segurança é uma profissão regulamentada, sujeita à obtenção de título profissional e ao cumprimento dos demais requisitos previstos no artigo 22.º
+2 - Para efeitos do disposto na Lei n.º 9/2009, de 4 de março, na sua redação atual, a profissão de diretor de segurança é uma profissão regulamentada, sujeita à obtenção de título profissional e ao cumprimento dos demais requisitos previstos no artigo 22.º da presente lei.
 
-3 - Ao diretor de segurança compete, em geral:
+3 - Ao diretor de segurança e ao responsável pelo serviço de autoproteção compete, em geral:
 
 a) Planear, coordenar e controlar a execução dos serviços de segurança privada;
 
@@ -18,8 +18,10 @@ e) Zelar pelo cumprimento das normas aplicáveis ao exercício da atividade de s
 
 f) Realizar análises de risco, auditorias, inspeções e planos de segurança, bem como assessorar os corpos gerentes das entidades de segurança privada.
 
-4 - As funções de diretor de segurança não são acumuláveis com os cargos de administrador ou gerente de entidades previstas na presente lei.
+4 - As funções de diretor de segurança e de responsável pelo serviço de autoproteção devem ser exercidas em exclusivo numa única entidade titular de alvará ou licença, não sendo acumulável com os cargos de administrador ou gerente de qualquer empresa de segurança privada prevista na alínea a) do n.º 2 do artigo 4.º
 
-5 - As condições em que as entidades de segurança privada são obrigadas a dispor de diretor de segurança são fixadas por portaria do membro do Governo responsável pela área da administração interna.
+5 - As condições para o exercício da função do diretor de segurança e de responsável pelo serviço de autoproteção são fixadas por portaria do membro do Governo responsável pela área da administração interna.
 
-6 - O coordenador de segurança previsto na Lei n.º 39/2009, de 30 de julho, alterada pelo Decreto-Lei n.º 114/2011, de 30 de novembro, deve preencher, permanente e cumulativamente, os requisitos previstos nas alíneas a) a d), f) e g) do n.º 1 do artigo 22.º, bem como ter frequentado curso de formação definido por portaria dos membros do Governo responsáveis pelas áreas da administração interna e do desporto.
+6 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

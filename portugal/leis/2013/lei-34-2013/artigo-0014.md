@@ -4,7 +4,7 @@
 
 2 - De acordo com a classificação dos serviços prestados e os fins a que se destinam, o exercício da atividade de segurança privada compreende os seguintes tipos de alvarás:
 
-a) Alvará A, que autoriza a prestação dos serviços previstos nas alíneas a), e), f) e g) do n.º 1 do artigo 3.º;
+a) Alvará A, que autoriza a prestação dos serviços previstos nas alíneas a), e) e g) do n.º 1 e no n.º 2 do artigo 3.º;
 
 b) Alvará B, que autoriza a prestação dos serviços previstos nas alíneas b) e g) do n.º 1 do artigo 3.º;
 
@@ -12,6 +12,10 @@ c) Alvará C, que autoriza a prestação dos serviços previstos nas alíneas c)
 
 d) Alvará D, que autoriza a prestação dos serviços previstos nas alíneas d) e g) do n.º 1 do artigo 3.º
 
-3 - O alvará a que se refere a alínea c) do número anterior autoriza a empresa de segurança privada ao exercício das atividades de comércio, instalação, manutenção e assistência técnica de sistemas de segurança eletrónica de pessoas e bens, designadamente deteção de intrusão e roubo, controlo de acessos, videovigilância, centrais de receção de alarme e ou outros sistemas.
+3 - O alvará a que se refere a alínea a) do número anterior autoriza as empresas de segurança a prestar serviços de coordenação de segurança aos promotores de evento desportivos ou de espetáculos, nos termos previstos nos n.os 2 e 3 do artigo 9.º
 
-4 - O disposto no número anterior é extensível a equipamentos de extinção automática de incêndios, visando a integração de sistemas, sem prejuízo do cumprimento dos requisitos previstos em legislação especial.
+4 - O alvará a que se refere a alínea c) do n.º 2 autoriza a empresa de segurança privada ao exercício das atividades de comércio, instalação, manutenção e assistência técnica de sistemas de segurança eletrónica de pessoas e bens, designadamente deteção de intrusão e roubo, controlo de acessos, videovigilância, centrais de receção de alarme e ou outros sistemas, devendo para o efeito cumprir com os requisitos definidos nos termos do n.º 2 do artigo 4.º-A.
+
+5 - O disposto no número anterior é extensível a equipamentos de extinção automática de incêndios, visando a integração de sistemas, sem prejuízo do cumprimento dos requisitos previstos em legislação especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

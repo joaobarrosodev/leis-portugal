@@ -18,11 +18,11 @@ f) Data de emissão e de validade.
 
 a) Denominação da entidade autorizada;
 
-b) Sede social;
+b) Sede social e salas de formação autorizadas;
 
 c) Discriminação do tipo de formação autorizada;
 
-d) Identificação do responsável;
+d) Identificação do gestor de formação;
 
 e) Data de emissão e de validade.
 
@@ -32,13 +32,13 @@ a) Denominação da entidade autorizada;
 
 b) Sede social;
 
-c) Discriminação do tipo de formação autorizada;
+c) (Revogada.)
 
 d) Identificação dos administradores ou gerentes;
 
 e) Data de emissão e de validade.
 
-4 - As alterações aos elementos constantes do alvará, da licença ou da autorização fazem-se por meio de averbamento.
+4 - O averbamento de elementos constantes do alvará, da licença ou da autorização é formulado em modelo próprio, disponibilizado em formato eletrónico, dirigido ao membro do Governo responsável pela área da administração interna, acompanhado dos elementos e documentos previstos para o respetivo licenciamento.
 
 5 - A Direção Nacional da PSP emite o alvará, a licença ou a autorização, e respetivos averbamentos, publicitando-os na sua página oficial, e comunica os seus termos ao Comando-Geral da GNR e à Direção Nacional da PJ.
 
@@ -47,3 +47,5 @@ e) Data de emissão e de validade.
 7 - O alvará, a licença e a autorização são válidos pelo prazo de cinco anos, a contar da data da sua emissão, podendo ser renovados por iguais períodos, sem prejuízo da verificação permanente da manutenção dos requisitos e condições previstos na presente lei e em regulamentação complementar.
 
 8 - Os modelos e caraterísticas dos alvarás, licenças e autorizações constam de portaria a aprovar pelo membro do Governo responsável pela área da administração interna.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

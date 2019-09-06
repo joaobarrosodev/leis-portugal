@@ -2,7 +2,7 @@
 
 1 - O pessoal de vigilância exerce a profissão de segurança privado regulada nos termos da presente lei.
 
-2 - Para efeitos do disposto na Lei n.º 9/2009, de 4 de março, alterada pela Lei n.º 41/2012, de 28 de agosto, a profissão de segurança privado é uma profissão regulamentada, sujeita à obtenção de título profissional e ao cumprimento dos demais requisitos previstos no artigo 22.º
+2 - Para efeitos do disposto na Lei n.º 9/2009, de 4 de março, na sua redação atual, a profissão de segurança privado é uma profissão regulamentada, sujeita à obtenção de título profissional e ao cumprimento dos demais requisitos previstos no artigo 22.º
 
 3 - A profissão de segurança privado compreende as seguintes especialidades:
 
@@ -27,3 +27,5 @@ i) Operador de central de alarmes.
 4 - Para efeitos do disposto na presente lei, a função do operador de valores é equiparada a pessoal de vigilância, devendo preencher permanente e cumulativamente os requisitos previstos nas alíneas a) a d), f) e g) do n.º 1 do artigo 22.º
 
 5 - Sem prejuízo do disposto em legislação especial, os grupos profissionais ou profissões que exerçam ou compreendam as funções equivalentes às especialidades previstas no n.º 3, independentemente da sua designação ou categoria prevista em contrato coletivo de trabalho, ficam sujeitos ao regime estabelecido pela presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06

@@ -10,21 +10,27 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
-[Artigo 3.º — Serviços de segurança privada](artigo-0003.md)
+[Artigo 3.º — Serviços de segurança privada e de autoproteção](artigo-0003.md)
 
-[Artigo 4.º — Exercício da atividade de segurança privada](artigo-0004.md)
+[Artigo 4.º — Exercício da atividade de segurança privada e de autoproteção](artigo-0004.md)
+
+[Artigo 4.º-A — Registo prévio](artigo-0004-a.md)
 
 #### Secção II — Proibições e regras de conduta
 
 [Artigo 5.º — Proibições](artigo-0005.md)
 
+[Artigo 5.º-A — Práticas comerciais desleais](artigo-0005-a.md)
+
 [Artigo 6.º — Segredo profissional](artigo-0006.md)
+
+[Artigo 6.º-A — Regras de conduta](artigo-0006-a.md)
 
 ### Capítulo II — Medidas de segurança
 
-[Artigo 7.º — Medidas de segurança obrigatórias](artigo-0007.md)
+[Artigo 7.º — Medidas de segurança](artigo-0007.md)
 
-[Artigo 8.º — Obrigatoriedade de adoção de sistemas de segurança](artigo-0008.md)
+[Artigo 8.º — Obrigatoriedade de adoção de medidas e sistemas de segurança](artigo-0008.md)
 
 [Artigo 9.º — Espetáculos e divertimentos públicos e locais de diversão](artigo-0009.md)
 
@@ -58,7 +64,11 @@
 
 [Artigo 19.º — Revistas pessoais de prevenção e segurança](artigo-0019.md)
 
-[Artigo 20.º — Diretor de segurança](artigo-0020.md)
+[Artigo 19.º-A — Controlo de segurança](artigo-0019-a.md)
+
+[Artigo 20.º — Diretor de segurança e responsável de autoproteção](artigo-0020.md)
+
+[Artigo 20.º-A — Coordenador de segurança](artigo-0020-a.md)
 
 [Artigo 21.º — Contrato de trabalho](artigo-0021.md)
 
@@ -112,21 +122,21 @@
 
 [Artigo 42.º — Entidade competente para a instrução do processo](artigo-0042.md)
 
-[Artigo 43.º — Instrução do pedido de alvará](artigo-0043.md)
+[Artigo 43.º — Requerimento de alvará](artigo-0043.md)
 
-[Artigo 44.º — Instrução do pedido de licença de autoproteção](artigo-0044.md)
+[Artigo 44.º — Requerimento de licença de autoproteção](artigo-0044.md)
 
 [Artigo 45.º — Instrução do pedido de autorização de entidade consultora](artigo-0045.md)
 
-[Artigo 46.º — Instrução do pedido de autorização de entidade formadora](artigo-0046.md)
+[Artigo 46.º — Requerimento de autorização de entidade formadora](artigo-0046.md)
 
 [Artigo 47.º — Requisitos para a emissão de alvará](artigo-0047.md)
 
 [Artigo 48.º — Requisitos para a emissão de licença](artigo-0048.md)
 
-[Artigo 49.º — Requisitos para a emissão de autorização de entidade formadora](artigo-0049.md)
+[Artigo 49.º — Requisitos para a emissão de autorização de entidade consultora](artigo-0049.md)
 
-[Artigo 50.º — Requisitos para a emissão de autorização de entidade consultora](artigo-0050.md)
+[Artigo 50.º — Requisitos para a emissão de autorização de entidade formadora](artigo-0050.md)
 
 [Artigo 51.º — Especificações do alvará, da licença e da autorização](artigo-0051.md)
 
@@ -134,7 +144,11 @@
 
 [Artigo 53.º — Suspensão, cancelamento e caducidade de alvará, licença e autorização](artigo-0053.md)
 
+[Artigo 53.º-A — Medida de polícia](artigo-0053-a.md)
+
 [Artigo 54.º — Taxas](artigo-0054.md)
+
+[Artigo 54.º-A — Autoridade para as Condições do Trabalho](artigo-0054-a.md)
 
 ### Capítulo VII — Fiscalização
 
@@ -156,7 +170,15 @@
 
 [Artigo 60.º — Sanções acessórias](artigo-0060.md)
 
+[Artigo 60.º-A — Responsabilidade por facto ilícito ou pelo risco](artigo-0060-a.md)
+
+[Artigo 60.º-B — Responsabilidade por incumprimento de obrigações laborais ou contributivas](artigo-0060-b.md)
+
 [Artigo 61.º — Competência](artigo-0061.md)
+
+[Artigo 61.º-A — Livro de reclamações](artigo-0061-a.md)
+
+[Artigo 61.º-B — Equiparação](artigo-0061-b.md)
 
 [Artigo 62.º — Legislação aplicável](artigo-0062.md)
 

@@ -4,8 +4,12 @@
 
 2 - No âmbito do sistema informático referido no número anterior e com a finalidade de registo, controlo, licenciamento e fiscalização do exercício da atividade de segurança privada, é mantida pela Direção Nacional da PSP uma base de dados das entidades e pessoas que exerçam atividades reguladas na presente lei.
 
-3 - A base de dados e os dados pessoais registados objeto de tratamento informático são regulados por legislação especial e estão sujeitos às regras previstas na Lei da Proteção de Dados Pessoais.
+3 - Os processos de contraordenação instaurados no âmbito da presente lei e legislação complementar devem ser objeto de registo no sistema informático, o qual deve ser mantido atualizado.
 
-4 - O registo a que se refere o n.º 6 do artigo 61.º é integrado na base de dados prevista no n.º 2.
+4 - A base de dados e os dados pessoais registados objeto de tratamento informático são regulados por legislação especial e estão sujeitos às regras previstas na Lei da Proteção de Dados Pessoais.
 
-5 - A criação da base de dados prevista no n.º 2 deve ser notificada à Comissão Nacional de Proteção de Dados para ponderação da sua conformidade com os requisitos legais aplicáveis ao tratamento de dados pessoais.
+5 - O registo a que se refere o n.º 6 do artigo 61.º é integrado na base de dados prevista no n.º 2.
+
+6 - A criação da base de dados prevista no n.º 2 deve ser notificada à Comissão Nacional de Proteção de Dados para ponderação da sua conformidade com os requisitos legais aplicáveis ao tratamento de dados pessoais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2019 - Diário da República n.º 128/2019, Série I de 2019-07-08](https://diariodarepublica.pt/dr/detalhe/lei/46-2019-122996202), em vigor a partir de 2019-09-06
