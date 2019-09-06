@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — REGULAMENTO DO PROGRAMA DE ALARGAMENTO DA REDE DE EQUIPAMENTOS SOCIAIS](anexo/anexo.md)
 
 [Anexo — Modelo de contrato de comparticipação financeira](anexo-2/anexo.md)
