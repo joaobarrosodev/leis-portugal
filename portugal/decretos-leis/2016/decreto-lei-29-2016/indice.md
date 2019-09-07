@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Entrada em vigor](artigo-0010.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 7.º)](anexo-i/anexo.md)
 
 [Artigo 1.º — Composição do Conselho de Classes de Oficiais](anexo-i/artigo-0001.md)

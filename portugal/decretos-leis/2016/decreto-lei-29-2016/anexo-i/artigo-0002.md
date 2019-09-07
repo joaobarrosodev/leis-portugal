@@ -18,9 +18,9 @@ b) Membros eleitos:
 
 i) Sargentos-mores, dois de cada classe, se os houver;
 
-ii) Sargentos-chefes, dois de cada classe, se os houver;
+ii) Para efeitos de promoção a sargento-chefe, dois sargentos-mores, sendo um da classe dos sargentos a promover, se os houver, e três sargentos-chefes, sendo dois da classe dos sargentos a promover, se os houver;
 
-iii) Sargentos-ajudantes, dois de cada classe, se os houver.
+iii) Para efeitos de promoção a sargento-ajudante, um sargento-mor e um sargento-chefe da classe dos sargentos a promover, se os houver, e três sargentos-ajudantes, sendo dois da classe dos sargentos a promover, se os houver;
 
 2 - O CCS funciona por comissões, cada uma constituída por cinco membros por inerência e cinco membros eleitos:
 
@@ -53,3 +53,5 @@ d) Nos casos em que uma classe não disponha do número suficiente de sargentos 
 e) Toma parte nos trabalhos das comissões, como membro agregado, sem direito a voto nem intervenção no âmbito da apreciação dos militares, o oficial da repartição com atribuição de controlo dos efetivos, a nomear pelo Diretor de Pessoal, competindo-lhe assistir o presidente, para efeitos do conveniente tratamento processual;
 
 f) As funções de relator são desempenhadas, em cada comissão, pelo membro designado pelo presidente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 135/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/135-2019-124500725), em vigor a partir de 2019-09-07
