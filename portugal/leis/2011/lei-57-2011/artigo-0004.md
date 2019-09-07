@@ -17,3 +17,5 @@ e) Preparar e divulgar manuais de operação e de consulta do SIOE;
 f) Integrar informação do SIOE e proveniente de outras fontes relevantes para a produção de indicadores estatísticos sobre a organização e o emprego na Administração Pública.
 
 3 - A entidade gestora do SIOE pode criar as soluções electrónicas para o carregamento automático da informação a reportar pelas entidades previstas no artigo 2.º
+
+> Revogado pelo/a Artigo 23.º do/a [Lei n.º 104/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/104-2019-124500718), em vigor a partir de 2019-09-07

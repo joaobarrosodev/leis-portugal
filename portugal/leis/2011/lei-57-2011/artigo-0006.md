@@ -37,3 +37,5 @@ d) De 1 a 15 de Outubro, os dados reportados a 30 de Setembro.
 4 - Para além do carregamento dos dados relativos aos seus próprios efectivos, as secretarias-gerais procedem ao carregamento dos dados relativamente ao pessoal em situação de mobilidade especial que lhes esteja afecto, bem como ao pessoal em funções nos gabinetes dos respectivos membros do Governo.
 
 5 - O elenco de dados previsto no n.º 1 e as periodicidades de carregamento e actualização previstas nos n.os 2 e 3 podem ser alterados por despacho do membro do Governo responsável pela área da Administração Pública, mediante proposta da entidade gestora do SIOE.
+
+> Revogado pelo/a Artigo 23.º do/a [Lei n.º 104/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/104-2019-124500718), em vigor a partir de 2019-09-07

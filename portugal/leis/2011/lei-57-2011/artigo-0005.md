@@ -31,3 +31,5 @@ n) A informação sobre os respectivos recursos humanos a que se refere o artigo
 2 - O carregamento e a actualização dos dados previstos no número anterior são da responsabilidade das entidades públicas a que respeitam e devem ser efectuados no prazo máximo de um mês a contar do acto que cria ou extingue a entidade pública ou que altera aqueles dados, ou em simultâneo com os carregamentos e actualizações previstos no número seguinte, consoante o que primeiro ocorrer.
 
 3 - O elenco de dados previsto no n.º 1 e os prazos de carregamento e actualização previstos no n.º 2 podem ser alterados por despacho do membro do Governo responsável pela área da Administração Pública mediante proposta da entidade gestora do SIOE.
+
+> Revogado pelo/a Artigo 23.º do/a [Lei n.º 104/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/104-2019-124500718), em vigor a partir de 2019-09-07
