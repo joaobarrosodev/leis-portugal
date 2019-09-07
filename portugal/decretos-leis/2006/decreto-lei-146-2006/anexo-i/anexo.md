@@ -4,7 +4,7 @@
 
 1 - Definição do indicador de ruído diurno-entardecer-nocturno (L(índice den)) - o nível diurno-entardecer-nocturno L(índice den) em decibel [dB(A)] é definido pela seguinte fórmula:
 
-L(índice den) = 10 log (1/24) [12 * 10(elevado a L(índice d)/10) + 4 * 10(elevado a (L(índice e) + 5)/10) + 8 * 10(elevado a (L(índice n) + 10)/10)]
+L(índice den) = 10 log(1/24) [13 x 10(elevado a (L(índice d)/10)) + 3 x 10(elevado a ((L(índice e) + 5)/10)) + 8 x 10(elevado a ((L(índice n) + 10)/10))]
 
 em que:
 
@@ -71,3 +71,5 @@ Zonas tranquilas em campo aberto;
 O ruído tem fortes componentes tonais;
 
 O ruído tem características impulsivas.
+
+> Retificado pelo/a [Declaração de Rectificação n.º 57/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/57-2006-540393), produz efeitos a partir de 2006-08-05

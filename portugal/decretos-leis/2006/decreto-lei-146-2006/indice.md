@@ -22,6 +22,8 @@
 
 [Artigo 8.º — Conteúdo dos planos de acção](artigo-0008.md)
 
+[Artigo 8.º-A — Tramitação do procedimento de aprovação](artigo-0008-a.md)
+
 [Artigo 9.º — Elaboração e aprovação de mapas estratégicos de ruído](artigo-0009.md)
 
 [Artigo 10.º — Elaboração e aprovação dos planos de acção](artigo-0010.md)
@@ -40,6 +42,18 @@
 
 [Artigo 15.º — Envio de dados à Comissão Europeia](artigo-0015.md)
 
+### Capítulo V — Fiscalização e regime sancionatório
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 136-A/2019 - Diário da República n.º 171/2019, 1º Suplemento, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-a-2019-124532100), em vigor a partir de 2019-09-06
+
+[Artigo 15.º-A — Fiscalização](artigo-0015-a.md)
+
+[Artigo 15.º-B — Contraordenações ambientais](artigo-0015-b.md)
+
+[Artigo 15.º-C — Sanções acessórias e apreensão cautelar](artigo-0015-c.md)
+
+[Artigo 15.º-D — Competência instrutória e sancionatória](artigo-0015-d.md)
+
 ### Capítulo V — Disposições transitórias e finais
 
 [Artigo 16.º — Regiões Autónomas](artigo-0016.md)
@@ -47,6 +61,8 @@
 [Artigo 17.º — Regulamento Geral do Ruído](artigo-0017.md)
 
 [Artigo 18.º — Norma transitória](artigo-0018.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Indicadores de ruído](anexo-i/anexo.md)
 

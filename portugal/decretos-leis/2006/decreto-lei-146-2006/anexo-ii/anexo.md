@@ -2,34 +2,6 @@
 
 (a que se refere o artigo 6.º)
 
-1 - Introdução. - Os valores dos indicadores L(índice den) e L(índice n) podem ser determinados quer por metodologia de cálculo quer por medição (no ponto de avaliação). No caso de previsões, apenas é aplicável a metodologia de cálculo.
+(ver documento original)
 
-Nos n.os 2 e 3 do presente anexo apresentam-se os métodos provisórios de medição e de cálculo.
-
-2 - Métodos provisórios de cálculo dos indicadores L(índice den) e L(índice n):
-
-a) Os métodos provisórios de cálculo dos indicadores L(índice den) e L(índice n) são:
-
-1) Para o ruído industrial: NP 4361-2:2001, «Acústica - Atenuação do som na sua propagação ao ar livre. Parte 2: Método geral de cálculo».
-
-Os dados de emissão de ruído (dados de entrada) apropriados para este método podem ser obtidos a partir de medições, efectuadas de acordo com cada uma das seguintes normas:
-
-ISO 8297:1994, «Acoustics - Determination of sound power levels of multisource industrial plants for evaluation of sound pressure levels in the environment - Engineering method»;
-
-NP EN ISO 3744:1999, «Acústica - Determinação dos níveis de potência acústica emitidos pelas fontes de ruído a partir da pressão sonora - Método de perícia em condições que se aproximam do campo livre sobre um plano reflector»;
-
-EN ISO 3746:1995, «Acoustics - Determination of sound power levels of noise sources using an enveloping measurement surface over a reflecting plane»;
-
-2) Para o ruído das aeronaves: ECAC.CEAC Doc. 29, «Report on Standard Method of Computing Noise Contours around Civil Airports», 1997. Entre as diferentes abordagens quanto à concepção das rotas de voo, será utilizada a técnica de segmentação mencionada na secção 7.5 do Doc. 29 da ECAC.CEAC;
-
-3) Para o ruído do tráfego rodoviário: o método de cálculo francês NMPB-Routes-96 (SETRA-CERTU-LCPC-CSTB), publicado no «Arrêté, du 5 mai 1995 relatif au bruit des infrastructures routiéres, Journal Officiel, du 10 mai 1995, article 6», e na norma francesa XPS 31-133. No que se refere aos dados de entrada relativos à emissão, estes documentos remetem para o «Guide du bruit des transports terrestres, fascicule prévision des niveaux sonores, CETUR, 1980»;
-
-4) Para o ruído do tráfego ferroviário: o método de cálculo nacional Standaard-Rekenmethode II dos Países Baixos, publicado na «Reken - Meetvoorschrift Railverkeerslawaal'96, Ministerie Volkshulsvesting, Ruimtelljke Ordening en Milleubeheer, 20 de Novembro de 1996». Em alternativa, desde que seja demonstrada a obtenção de resultados equivalentes, pode ser utilizado outro método adaptado e validado ao material ferroviário e às condições de circulação em território nacional;
-
-b) Estes métodos têm de ser adaptados à definição dos indicadores L(índice den) e L(índice n).
-
-As orientações sobre estes métodos, bem como sobre os dados de emissões relacionados, constam da Recomendação da Comissão n.º <a href="eurlex.asp?ano=2003&id=303H0613" title="Link para Recomendação da Comunidade Europeia">2003/613/CE</a>, de 6 de Agosto.
-
-3 - O método provisório de medição dos indicadores L(índice den) e L(índice n) tem por base a definição dos indicadores e os procedimentos descritos da norma portuguesa NP 1730:1996, «Acústica - Descrição e medição de ruído ambiente», ou na versão actualizada correspondente.
-
-Os resultados de medição obtidos diante de uma fachada ou de outro elemento reflector devem ser corrigidos de molde a excluir a contribuição da reflexão dessa fachada ou elemento [regra geral, isso implica uma correcção de -3 dB(A) em caso de medição a menos de 3,5 m da referida fachada ou elemento].
+> Alterado pelo/a ANEXOS do/a [Decreto-Lei n.º 136-A/2019 - Diário da República n.º 171/2019, 1º Suplemento, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-a-2019-124532100), em vigor a partir de 2019-09-06
