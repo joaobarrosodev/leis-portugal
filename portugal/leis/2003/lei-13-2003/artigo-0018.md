@@ -32,9 +32,13 @@ i) Apoio domiciliário;
 
 j) Incentivos à criação de actividades por conta própria ou à criação do próprio emprego.
 
-7 - Nos casos em que se verifique a necessidade de rever as ações previstas no contrato de inserção ou de prever novas ações, o técnico gestor do processo deve programá-las com os signatários do contrato de inserção.
+7 - Para efeitos do disposto no número anterior, também é considerada medida de inserção o apoio à pessoa cuidada por parte do cuidador informal, principal e não principal.
 
-8 - As alterações a que se refere o número anterior são formalizadas sob a forma de adenda ao contrato de inserção, passando a fazer parte integrante deste.
+8 - Nos casos em que se verifique a necessidade de rever as ações previstas no contrato de inserção ou de prever novas ações, o técnico gestor do processo deve programá-las com os signatários do contrato de inserção.
+
+9 - As alterações a que se refere o número anterior são formalizadas sob a forma de adenda ao contrato de inserção, passando a fazer parte integrante deste.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 100/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/100-2019-124500714), em vigor a partir de 2019-09-07, produz efeitos a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 90/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2017-107773651), em vigor a partir de 2017-07-29
 
