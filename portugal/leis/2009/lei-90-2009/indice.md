@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Regime de protecção social convergente](artigo-0010.md)
 
+[Artigo 10.º-A — Cessação da pensão](artigo-0010-a.md)
+
 [Artigo 11.º — Comissão](artigo-0011.md)
 
 [Artigo 12.º — Produção de efeitos](artigo-0012.md)
