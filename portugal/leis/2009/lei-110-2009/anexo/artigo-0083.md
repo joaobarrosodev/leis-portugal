@@ -2,4 +2,6 @@
 
 1 - A taxa contributiva relativa aos trabalhadores em regime de trabalho de muito curta duração é de 26,1 % da responsabilidade das entidades empregadoras.
 
-2 - À taxa contributiva a cargo das entidades empregadoras dos trabalhadores em regime de trabalho sazonal de muito curta duração não se aplica o disposto no artigo 55.º
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

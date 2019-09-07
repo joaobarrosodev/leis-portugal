@@ -17,3 +17,5 @@ b) Substituição de trabalhador com incapacidade temporária para o trabalho, p
 6 - A declaração à instituição de segurança social competente, em pelo menos duas declarações de remunerações consecutivas, de que um determinado contrato de trabalho foi celebrado sem termo quando de facto foi celebrado a termo resolutivo determina a sua conversão em contrato de trabalho sem termo para todos os efeitos legais, designadamente os previstos no Código do Trabalho.
 
 7 - Sempre que a instituição de segurança social competente receba uma declaração de remunerações que em relação a um trabalhador declare pela primeira vez o contrato de trabalho como sendo sem termo, informa a entidade empregadora da consequência a que se refere o número anterior.
+
+> Revogado pelo/a Artigo 10.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

@@ -2,4 +2,6 @@
 
 1 - A taxa contributiva relativa a trabalhadores com deficiência é de 22,9 %, sendo, respectivamente, de 11,9 % e de 11 % para as entidades empregadoras e trabalhadores.
 
-2 - À taxa contributiva a cargo das entidades empregadoras dos trabalhadores com deficiência não se aplica o disposto no artigo 55.º
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

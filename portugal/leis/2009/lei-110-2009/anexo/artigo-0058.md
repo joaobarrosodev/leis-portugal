@@ -4,4 +4,6 @@
 
 2 - A coexistência de situações determinantes da redução das taxas contributivas respeitantes a um trabalhador não pode dar lugar à respectiva aplicação cumulativa, devendo ser-lhe oficiosamente aplicada a taxa mais favorável.
 
-3 - A taxa que se apresente mais favorável para a entidade empregadora é cumulável com a redução prevista no n.º 1 do artigo 55.º
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

@@ -18,6 +18,10 @@ c) Os agentes da cooperação que, reunindo as condições definidas no respecti
 
 d) Os praticantes desportivos de alto rendimento.
 
+e) Os cuidadores informais principais.
+
 3 - A definição dos requisitos específicos de enquadramento relativos a cada grupo de situações especiais é objecto de legislação própria.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 100/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/100-2019-124500714), em vigor a partir de 2019-09-07
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 23/2015 - Diário da República n.º 53/2015, Série I de 2015-03-17](https://diariodarepublica.pt/dr/detalhe/lei/23-2015-66773611), em vigor a partir de 2015-03-22

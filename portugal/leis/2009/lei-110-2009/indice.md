@@ -164,6 +164,8 @@
 
 [Artigo 55.º — Adequação da taxa contributiva à modalidade de contrato de trabalho](anexo/artigo-0055.md)
 
+[Artigo 55.º-A — Contribuição Adicional por Rotatividade Excessiva](anexo/artigo-0055-a.md)
+
 ##### Divisão II — Taxas contributivas mais favoráveis
 
 [Artigo 56.º — Fixação de taxas contributivas mais favoráveis](anexo/artigo-0056.md)
