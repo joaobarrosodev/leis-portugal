@@ -18,7 +18,7 @@
 
 [Artigo 6.º — Subsídio familiar a crianças e jovens](artigo-0006.md)
 
-[Artigo 7.º — Bonificação, por deficiência, do subsídio familiar a crianças e jovens](artigo-0007.md)
+[Artigo 7.º — Bonificação, por deficiência, do abono de família para crianças e jovens](artigo-0007.md)
 
 [Artigo 8.º — Subsídio por frequência de estabelecimento de educação especial](artigo-0008.md)
 
@@ -56,7 +56,7 @@
 
 [Artigo 20.º — Equiparação de cursos](artigo-0020.md)
 
-[Artigo 21.º — Caracterização da deficiência para efeitos de bonificação do subsídio familiar](artigo-0021.md)
+[Artigo 21.º — Caracterização da deficiência para efeitos de bonificação do abono de família](artigo-0021.md)
 
 ##### Subsecção II — Subsídio mensal vitalício
 

@@ -6,7 +6,11 @@ a) No âmbito da segurança social, através de certificação por equipas multi
 
 b) No âmbito do regime de proteção social da função pública, através de certificação pela junta médica da Caixa Geral de Aposentações, I. P., relativamente aos subsídios atribuídos pela CGA, ou por médico especialista na deficiência em causa, nos demais casos.
 
-2 - É dispensada a renovação anual da prova da deficiência sempre que esta, pelas suas características de amplitude e gravidade, seja considerada permanente.
+2 - Os critérios a ter em consideração na prova de deficiência referidos no número anterior são definidos por portaria dos membros do Governo responsáveis pelas áreas do trabalho, solidariedade e segurança social e da saúde.
+
+3 - É dispensada a renovação anual da prova da deficiência sempre que esta, pelas suas características de amplitude e gravidade, seja considerada permanente.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 136/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2019-124500726), em vigor a partir de 2019-09-07, produz efeitos a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 41.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
 
