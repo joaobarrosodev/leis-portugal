@@ -12,6 +12,8 @@ d) À residência;
 
 e) Ao início ou fim da atividade profissional;
 
-f) Ao início ou fim da frequência de resposta social, prevista na alínea a) do artigo 16.º
+f) Ao início ou fim da frequência de resposta social, prevista na alínea b) do artigo 16.º
 
 2 - O titular da prestação ou a pessoa prevista no artigo anterior estão obrigados a comunicar à entidade gestora competente da segurança social os períodos de ausência do território nacional, bem como os motivos justificativos da ausência, para efeitos do disposto na alínea c) do n.º 1 do artigo 27.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2019-124500726), em vigor a partir de 2019-09-07, produz efeitos a partir de 2019-10-01

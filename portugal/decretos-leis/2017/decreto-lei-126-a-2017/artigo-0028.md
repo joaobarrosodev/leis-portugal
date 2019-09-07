@@ -4,7 +4,7 @@
 
 a) Deixe de se verificar alguma das condições de atribuição que não dê lugar à suspensão;
 
-b) Alteração do grau de incapacidade para percentagem inferior aos valores previstos na alínea c) do n.º 1 e no n.º 2 do artigo 15.º;
+b) Alteração do grau de incapacidade para percentagem inferior aos valores previstos nos n.os 1 e 2 do artigo 15.º;
 
 c) Decorridos 180 dias após o início da suspensão sem que tenha sido suprida ou deixe de se verificar a causa da suspensão;
 
@@ -17,5 +17,7 @@ e) Por morte do titular.
 3 - Os efeitos da cessação reportam-se ao início do mês seguinte àquele em que ocorra a causa da cessação, sem prejuízo do disposto no número seguinte.
 
 4 - A cessação do direito à prestação decorrente da alteração do grau de incapacidade produz efeitos a partir do início do mês seguinte ao do termo do prazo previsto no artigo 32.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2019-124500726), em vigor a partir de 2019-09-07, produz efeitos a partir de 2019-10-01
 
 > Retificado pelo/a [Declaração de Retificação n.º 39/2017 - Diário da República n.º 224/2017, Série I de 2017-11-21](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/39-2017-114223835), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01

@@ -8,7 +8,7 @@
 
 4 - Os montantes das remunerações auferidas no segundo mês anterior ao da apresentação do requerimento que se reportem a atividades exercidas em período anterior, não são considerados no cálculo da prestação.
 
-5 - Os rendimentos empresariais e profissionais correspondem ao rendimento, mensualizado, não podendo, no entanto, ser inferior à base de incidência contributiva para o regime geral de segurança social dos trabalhadores independentes, correspondendo a 50 % do indexante dos apoios sociais (IAS) nas situações de início de atividade sem enquadramento no respetivo regime.
+5 - Os rendimentos empresariais e profissionais correspondem ao rendimento a que se refere o artigo 7.º do Decreto-Lei n.º 70/2010, de 16 de junho, na sua redação atual, mensualizado.
 
 6 - Os rendimentos de prestações sociais correspondem às prestações no âmbito das eventualidades de doença, desemprego e maternidade, paternidade e adoção.
 
@@ -19,3 +19,5 @@
 9 - Os rendimentos de capitais e prediais reportam-se ao ano civil anterior ao da data da apresentação do requerimento, desde que os meios de prova se encontrem disponíveis, e, quando tal não se verifique, reportam-se ao ano imediatamente anterior àquele, devendo ser mensualizados.
 
 10 - Sempre que a entidade gestora da prestação disponha de informação mais atualizada sobre rendimentos de trabalho dependente, rendimentos empresariais e profissionais, de pensões e de prestações no âmbito das eventualidades de doença, desemprego e maternidade, paternidade e adoção, podem ser estes os rendimentos a ter em conta.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2019-124500726), em vigor a partir de 2019-09-07, produz efeitos a partir de 2019-10-01

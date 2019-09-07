@@ -46,6 +46,8 @@
 
 [Artigo 19.º — Valor mensal da componente base](artigo-0019.md)
 
+[Artigo 19.º-A — Acréscimo da componente base por monoparentalidade](artigo-0019-a.md)
+
 [Artigo 20.º — Limiar de acumulação da componente base](artigo-0020.md)
 
 [Artigo 21.º — Valor de referência e limiar do complemento](artigo-0021.md)

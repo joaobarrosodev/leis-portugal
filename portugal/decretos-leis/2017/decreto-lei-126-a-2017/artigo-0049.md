@@ -18,4 +18,8 @@
 
 9 - Os titulares da bonificação por deficiência, bem como os titulares de pensão social de velhice, os titulares do complemento solidário para idosos e os titulares de pensão social de invalidez do regime especial de proteção na invalidez que requeiram a prestação, podem optar no requerimento inicial por manter as suas prestações, caso o valor da prestação social para a inclusão a que tenham direito seja de montante inferior.
 
+10 - A atribuição da prestação social para inclusão aos requerentes titulares de pensão social de velhice, ou de pensão social de invalidez do regime especial de proteção na invalidez, faz cessar o direito à atribuição destas pensões nos termos previstos nos respetivos regimes jurídicos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2019-124500726), em vigor a partir de 2019-09-07, produz efeitos a partir de 2019-10-01
+
 > Alterado pelo/a Artigo 166.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16
