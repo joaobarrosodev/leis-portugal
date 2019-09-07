@@ -6,15 +6,17 @@ a) «Bilhete», o documento válido que confere o direito ao transporte do benef
 
 b) «Custo elegível»:
 
-i) No caso do transporte aéreo, o preço do bilhete, podendo ser one-way (OW) ou round-trip (RT), expresso em euros, pago às transportadoras aéreas ou aos seus agentes pelo transporte do passageiro, desde que respeite a lugares em classe económica, excluindo económica sem restrições ou tarifa equivalente nos termos a especificar na portaria a que se refere o artigo 4.º, e corresponda ao somatório das tarifas aéreas, das taxas aeroportuárias e de eventuais encargos faturados ao passageiro que decorram de recomendações International Air Transport Association (IATA) ou de imposições legais, tais como a taxa de emissão de bilhete e a sobretaxa de combustível, excluindo os produtos e os serviços de natureza opcional, nomeadamente, bagagem de porão, quando esta tenha uma natureza opcional, excesso de bagagem, marcação de lugares, check-in, embarque prioritário, seguros de viagem, comissões bancárias, bem como outros encargos incorridos após o momento de aquisição do bilhete;
+i) No caso do transporte aéreo, o preço do bilhete, podendo ser one-way (OW) ou round-trip (RT), expresso em euros, pago às transportadoras aéreas ou aos seus agentes pelo transporte do passageiro, desde que respeite a lugares em classe económica ou equivalente e corresponda ao somatório das tarifas aéreas, das taxas aeroportuárias e de eventuais encargos faturados ao passageiro que decorram de recomendações da International Air Transport Association (IATA) ou de imposições legais, tais como a taxa de emissão de bilhete, a taxa para o acompanhamento de menores, uma bagagem de porão e a sobretaxa de combustível, excluindo os produtos e os serviços de natureza opcional, nomeadamente, excesso de bagagem, marcação de lugares, check-in, embarque prioritário, seguros de viagem, comissões bancárias, bem como outros encargos incorridos após o momento de aquisição do bilhete;
 
-ii) No caso do transporte marítimo, o preço do bilhete, podendo ser de ida (OW) ou de ida e volta (RT), expresso em euros, pago às transportadoras marítimas ou aos seus agentes pelo transporte do passageiro, desde que respeite a lugares em classe económica, excluindo os produtos e os serviços de natureza opcional, com as demais especificações que sejam estabelecidas na portaria a que se refere o artigo 4.º;
+ii) O valor máximo da taxa de emissão de bilhete, para efeitos de elegibilidade, é de (euro) 30,00;
+
+iii) No caso do transporte marítimo, o preço do bilhete, podendo ser de ida (OW) ou de ida e volta (RT), expresso em euros, pago às transportadoras marítimas ou aos seus agentes pelo transporte do passageiro, desde que respeite a lugares em classe económica, excluindo os produtos e os serviços de natureza opcional, com as demais especificações que sejam estabelecidas na portaria a que se refere o artigo 4.º;
 
 c) «Entidade prestadora do serviço de pagamento», a entidade, ou as entidades, designadas para a prestação do serviço de pagamento nos termos do artigo 5.º;
 
 d) «Estabelecimento de ensino», a escola, o colégio ou o estabelecimento de ensino superior que ministre cursos educacionais, vocacionais ou técnicos durante um ano escolar, excluindo-se os estabelecimentos comerciais, industriais, militares ou hospitalares, nos quais o estudante se encontre a realizar estágio, exceto se se tratar de um estágio curricular aprovado pelo estabelecimento de ensino no qual o estudante esteja matriculado;
 
-e) «Passageiros estudantes», os cidadãos que, à data da realização da viagem, tenham idade igual ou inferior a 26 anos, e se encontrem numa das seguintes situações:
+e) «Passageiros estudantes», os cidadãos que se encontrem numa das seguintes situações:
 
 i) Frequência efetiva de qualquer nível do ensino oficial ou equivalente na Região Autónoma da Madeira, incluindo cursos de pós-graduação, realização de mestrados ou doutoramentos, em instituições públicas, particulares ou cooperativas, com última residência no continente, na Região Autónoma dos Açores, noutro Estado-Membro da União Europeia ou em qualquer outro Estado com o qual Portugal ou a União Europeia tenham celebrado um acordo relativo à circulação de pessoas; ou
 
@@ -39,3 +41,5 @@ iii) Os trabalhadores nacionais ou de qualquer outro Estado-Membro da União Eur
 iv) Os menores de idade que não tenham residência habitual na Região Autónoma da Madeira, desde que um dos progenitores tenha residência habitual nesta Região;
 
 h) «Residência habitual», o local onde uma pessoa singular reside, pelo menos, 185 dias em cada ano civil, em consequência de vínculos pessoais e profissionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 105/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/105-2019-124500719), em vigor a partir de 2019-09-07

@@ -6,6 +6,8 @@ a) A estrutura tarifária e as respetivas condições de aplicação;
 
 b) A distribuição tarifária;
 
-c) Os encargos adicionais ao preço do bilhete, designadamente, a taxa de emissão de bilhete e a sobretaxa de combustível, no que se refere aos pressupostos comerciais e económicos subjacentes à fixação do preço dos referidos encargos.
+c) Os encargos adicionais ao preço do bilhete, designadamente, a taxa para o acompanhamento de menores, uma bagagem de porão, a sobretaxa de combustível, e a taxa de emissão de bilhete ou encargos administrativos, no que se refere aos pressupostos comerciais e económicos subjacentes à fixação do preço dos referidos encargos.
 
 2 - Sempre que se verifique uma alteração dos elementos referidos no número anterior, as transportadoras aéreas e marítimas devem notificar a ANAC e a AMT, respetivamente, com a antecedência de 24 horas, sobre a data de entrada em vigor da respetiva alteração.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 105/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/105-2019-124500719), em vigor a partir de 2019-09-07

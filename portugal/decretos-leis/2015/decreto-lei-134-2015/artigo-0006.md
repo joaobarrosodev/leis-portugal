@@ -1,15 +1,17 @@
 ###### Artigo 6.º — Condições de atribuição e pagamento
 
-1 - Para efeitos de atribuição do subsídio social de mobilidade, o beneficiário pode requerer, presencialmente, nos serviços competentes da entidade prestadora do serviço de pagamento, o respetivo reembolso, depois de comprovadamente ter realizado a viagem de ida ou a viagem de ida e volta, a que respeita o subsídio.
+1 - Para efeitos de atribuição do subsídio social de mobilidade, a companhia aérea e seus agentes devem requerer, nos serviços competentes da entidade prestadora do serviço de pagamento, o respetivo pagamento.
 
-2 - O pagamento do subsídio a que o beneficiário tenha direito, apenas pode ser concedido, mediante a apresentação dos documentos previstos no artigo seguinte, e no prazo previsto na portaria a que se refere o artigo 4.º
+2 - Nos casos em que o beneficiário tenha adquirido um bilhete de ida (OW) o cálculo do subsídio social de mobilidade fica indexado à metade do valor máximo para aplicação do subsídio.
 
-3 - Quando o beneficiário combine uma viagem de ida e uma viagem de volta, com dois bilhetes (OW), o pagamento do subsídio pode ser requerido, no prazo previsto no número anterior, quando tenha efetuado a viagem de ida, desde que o custo elegível do bilhete de ida seja superior ao custo máximo fixado para a viagem de ida e volta.
+3 - Quando o beneficiário viajar ao serviço ou por conta de uma pessoa coletiva ou singular, o pagamento deve ser solicitado à companhia aérea e seus agentes, por essa pessoa coletiva ou singular, desde que a fatura e o recibo ou as faturas-recibo sejam emitidos em nome desta e deles conste o nome do beneficiário, bem como o respetivo número de contribuinte, devendo o pedido ser acompanhado dos restantes documentos exigidos no artigo seguinte.
 
-4 - No caso referido no número anterior, para que o beneficiário, no regresso, seja reembolsado do montante remanescente do valor do subsídio social de mobilidade a que tem direito pela aquisição do bilhete de ida (OW) e do bilhete de regresso (OW), deve apresentar, à entidade prestadora do serviço de pagamento, as faturas e os recibos, ou as faturas-recibo, comprovativos da compra destes bilhetes e os respetivos cartões de embarque, bem como os restantes documentos exigidos no artigo seguinte.
+4 - O pagamento do subsídio social de mobilidade tem lugar no momento da apresentação do requerimento previsto no n.º 1, desde que verificadas as condições fixadas no presente decreto-lei.
 
-5 - Nos casos em que o beneficiário tenha adquirido um bilhete de ida (OW) com um bilhete de regresso (OW), o subsídio só é atribuído com referência a ambos os bilhetes, desde que entre a viagem de ida e a viagem de regresso não decorra um período superior a 12 meses.
+5 - A fatura recibo de pagamento entregue aos beneficiários contém a título informativo o valor do subsídio.
 
-6 - Quando o beneficiário viajar ao serviço ou por conta de uma pessoa coletiva ou singular, o reembolso pode ser solicitado à entidade prestadora do serviço de pagamento, por essa pessoa coletiva ou singular, desde que a fatura e o recibo ou as faturas-recibo, sejam emitidos em nome desta e deles conste o nome do beneficiário, bem como o respetivo número de contribuinte, devendo o pedido ser acompanhado dos cartões de embarque e dos restantes documentos exigidos no artigo seguinte.
+6 - (Revogado.)
 
-7 - O pagamento do subsídio social de mobilidade tem lugar no momento da apresentação do requerimento previsto no n.º 1, desde que verificadas as condições fixadas no presente decreto-lei.
+7 - (Renumerado como n.º 4.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 105/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/105-2019-124500719), em vigor a partir de 2019-09-07

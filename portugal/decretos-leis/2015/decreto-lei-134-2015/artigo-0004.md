@@ -1,11 +1,13 @@
 ###### Artigo 4.º — Subsídio social de mobilidade
 
-1 - A atribuição do subsídio social de mobilidade ao beneficiário implica o pagamento e a utilização efetiva do bilhete e corresponde ao pagamento de um valor variável.
+1 - A atribuição do subsídio social de mobilidade ao beneficiário implica a compra e a utilização efetiva do bilhete, e corresponde ao pagamento de um valor variável sem limite máximo.
 
-2 - O valor do subsídio social de mobilidade tem por referência o custo elegível e o valor máximo estabelecido em portaria dos membros do Governo responsáveis pelas áreas das finanças e dos transportes aéreo e marítimo.
+2 - O beneficiário paga, no ato da compra, nas viagens entre a Região Autónoma da Madeira e o continente, os máximos de 86 euros tratando-se de residentes e equiparados e de 65 euros tratando-se de estudantes, e, nas viagens entre a Região Autónoma da Madeira e a Região Autónoma dos Açores, os máximos de 119 euros, tratando-se de residentes e equiparados, e 89 euros tratando-se de estudantes.
 
-3 - O modo de proceder ao apuramento do valor do subsídio social de mobilidade é definido na portaria referida no número anterior, após audição prévia dos órgãos do governo próprio da Região Autónoma da Madeira.
+3 - Os cidadãos beneficiários que não tenham procedido à utilização efetiva do bilhete no prazo de um ano ficam em situação de incumprimento, sendo obrigados à devolução do valor do subsídio social de mobilidade ao Estado.
 
 4 - Podem ser aprovadas portarias autónomas e com critérios diferenciados para o transporte marítimo e para o transporte aéreo.
 
-5 - Não é atribuído subsídio social de mobilidade sempre que o custo elegível seja de montante igual ou inferior ao valor máximo estabelecido na portaria referida no n.º 2.
+5 - Não é atribuído subsídio social de mobilidade sempre que o custo elegível seja de montante igual ou inferior ao fixado no n.º 2.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 105/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/105-2019-124500719), em vigor a partir de 2019-09-07
