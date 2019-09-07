@@ -1,9 +1,21 @@
-###### Artigo 27.º — Categoria de encarregado operacional parlamentar
+###### Artigo 27.º — Encarregado Operacional Parlamentar
 
 1 - O exercício de funções na categoria de encarregado operacional parlamentar é feito em regime de comissão de serviço, por um período de cinco anos, renovável, de entre assistentes operacionais parlamentares com avaliação positiva de desempenho de funções na Assembleia da República nos últimos cinco anos.
 
-2 - O encarregado operacional parlamentar é remunerado pela posição remuneratória da categoria imediatamente superior àquela em que se encontra na categoria de assistente operacional parlamentar se esta for mais favorável.
+2 - O encarregado operacional parlamentar, para além das funções incluídas no conteúdo funcional da sua categoria de origem, tem ainda as seguintes funções:
 
-3 - Finda a comissão de serviço, o encarregado operacional parlamentar regressa à categoria de origem, relevando para efeitos do respectivo posicionamento remuneratório o tempo de exercício de funções na categoria de encarregado operacional parlamentar.
+a) Coordenação de outros assistentes operacionais parlamentares ou de tarefas realizadas na sua área de atividade por cujo resultado é responsável;
+
+b) Realização de tarefas de programação, organização e controlo dos trabalhos a executar, no âmbito da sua área de atividade, nos serviços onde se encontra colocado;
+
+c) Desenvolvimento de métodos de trabalho com vista à melhor utilização dos meios físicos e humanos;
+
+d) Colaboração na formação e no desenvolvimento profissional contínuo na área das respetivas competências de apoio à atividade parlamentar.
+
+3 - O encarregado operacional parlamentar é remunerado pela terceira posição da categoria de assistente operacional parlamentar principal.
+
+4 - Finda a comissão de serviço como encarregado operacional parlamentar, o funcionário parlamentar é reposicionado na categoria de origem, relevando para o efeito as avaliações de desempenho obtidas no exercício naquelas funções.
 
 > Nota: [Artigo 2.º, Lei n.º 103/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/103-2019-124500717) Produz efeitos com a entrada em vigor da lei do Orçamento do Estado subsequente à sua publicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 103/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/103-2019-124500717), em vigor a partir de 2019-09-07

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-05-20 | Lei n.º 23/2011 |
+| 2019-09-07 | Lei n.º 103/2019 |

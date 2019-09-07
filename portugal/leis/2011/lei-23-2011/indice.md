@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTO DOS FUNCIONÁRIOS PARLAMENTARES
 
 ### Capítulo I — Âmbito
@@ -74,7 +76,9 @@
 
 [Artigo 26.º — Carreira de assistente operacional parlamentar](anexo/artigo-0026.md)
 
-[Artigo 27.º — Categoria de encarregado operacional parlamentar](anexo/artigo-0027.md)
+[Artigo 26.º-A — Acesso à categoria de assistente operacional parlamentar principal](anexo/artigo-0026-a.md)
+
+[Artigo 27.º — Encarregado Operacional Parlamentar](anexo/artigo-0027.md)
 
 [Artigo 28.º — Coordenador do Centro de Apoio ao Canal Parlamento](anexo/artigo-0028.md)
 
