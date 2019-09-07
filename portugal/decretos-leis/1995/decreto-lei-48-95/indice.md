@@ -450,6 +450,8 @@
 
 [Artigo 144.º-A — Mutilação genital feminina](codigo-penal/artigo-0144-a.md)
 
+[Artigo 144.º-B — Tráfico de órgãos humanos](codigo-penal/artigo-0144-b.md)
+
 [Artigo 145.º — Ofensa à integridade física qualificada](codigo-penal/artigo-0145.md)
 
 [Artigo 146.º — Ofensa à integridade física privilegiada](codigo-penal/artigo-0146.md)
@@ -533,6 +535,10 @@
 [Artigo 176.º — Pornografia de menores](codigo-penal/artigo-0176.md)
 
 [Artigo 176.º-A — Aliciamento de menores para fins sexuais](codigo-penal/artigo-0176-a.md)
+
+#### Secção III — Disposições comuns
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/101-2019-124500715), em vigor a partir de 2019-10-01
 
 [Artigo 177.º — Agravação](codigo-penal/artigo-0177.md)
 

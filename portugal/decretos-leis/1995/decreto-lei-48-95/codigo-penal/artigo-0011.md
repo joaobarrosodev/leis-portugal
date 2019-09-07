@@ -2,7 +2,7 @@
 
 1 - Salvo o disposto no número seguinte e nos casos especialmente previstos na lei, só as pessoas singulares são susceptíveis de responsabilidade criminal.
 
-2 - As pessoas coletivas e entidades equiparadas, com exceção do Estado, de pessoas coletivas no exercício de prerrogativas de poder público e de organizações de direito internacional público, são responsáveis pelos crimes previstos nos artigos 152.º-A e 152.º-B, nos artigos 159.º e 160.º, nos artigos 163.º a 166.º sendo a vítima menor, e nos artigos 168.º, 169.º, 171.º a 176.º, 217.º a 222.º, 240.º, 256.º, 258.º, 262.º a 283.º, 285,º, 299.º, 335.º, 348.º, 353.º, 363.º, 367.º, 368.º-A e 372.º a 376.º, quando cometidos:
+2 - As pessoas coletivas e entidades equiparadas, com exceção do Estado, de pessoas coletivas no exercício de prerrogativas de poder público e de organizações de direito internacional público, são responsáveis pelos crimes previstos nos artigos 144.º-B, 152.º-A, 152.º-B, 159.º e 160.º, nos artigos 163.º a 166.º sendo a vítima menor, e nos artigos 168.º, 169.º, 171.º a 176.º, 217.º a 222.º, 240.º, 256.º, 258.º, 262.º a 283.º, 285,º 299.º, 335.º, 348.º, 353.º, 363.º, 367.º, 368.º-A e 372.º a 376.º, quando cometidos:
 
 a) Em seu nome e no interesse colectivo por pessoas que nelas ocupem uma posição de liderança; ou
 
@@ -35,6 +35,8 @@ c) Praticados anteriormente, quando a decisão definitiva de as aplicar tiver si
 10 - Sendo várias as pessoas responsáveis nos termos do número anterior, é solidária a sua responsabilidade.
 
 11 - Se as multas ou indemnizações forem aplicadas a uma entidade sem personalidade jurídica, responde por elas o património comum e, na sua falta ou insuficiência, solidariamente, o património de cada um dos associados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/102-2019-124500716), em vigor a partir de 2019-09-07
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 30/2015 - Diário da República n.º 78/2015, Série I de 2015-04-22](https://diariodarepublica.pt/dr/detalhe/lei/30-2015-67051302), em vigor a partir de 2015-04-27
 

@@ -1,8 +1,12 @@
 ###### Artigo 163.º — Coacção sexual
 
-1 - Quem, por meio de violência, ameaça grave, ou depois de, para esse fim, a ter tornado inconsciente ou posto na impossibilidade de resistir, constranger outra pessoa a sofrer ou a praticar, consigo ou com outrem, acto sexual de relevo é punido com pena de prisão de 1 a 8 anos.
+1 - Quem, sozinho ou acompanhado por outrem, constranger outra pessoa a praticar ato sexual de relevo é punido com pena de prisão até cinco anos.
 
-2 - Quem, por meio não compreendido no número anterior, constranger outra pessoa a sofrer ou a praticar ato sexual de relevo, consigo ou com outrem, é punido com pena de prisão até 5 anos.
+2 - Quem, por meio de violência, ameaça grave, ou depois de, para esse fim, a ter tornado inconsciente ou posto na impossibilidade de resistir, constranger outra pessoa a sofrer ou a praticar, consigo ou com outrem, acto sexual de relevo é punido com pena de prisão de 1 a 8 anos.
+
+3 - Para efeitos do disposto no n.º 1, entende-se como constrangimento qualquer meio, não previsto no número anterior, empregue para a prática de ato sexual de relevo contra a vontade cognoscível da vítima.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/101-2019-124500715), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 83/2015 - Diário da República n.º 151/2015, Série I de 2015-08-05](https://diariodarepublica.pt/dr/detalhe/lei/83-2015-69951093), em vigor a partir de 2015-09-04
 

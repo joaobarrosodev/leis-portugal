@@ -6,11 +6,13 @@ a) Estabelecimento onde se executem reacções criminais privativas da liberdade
 
 b) Hospital, hospício, asilo, clínica de convalescença ou de saúde, ou outro estabelecimento destinado a assistência ou tratamento; ou
 
-c) Estabelecimento de educação ou correcção;
+c) Estabelecimento de ensino, centro educativo ou casa de acolhimento residencial;
 
-praticar acto sexual de relevo com pessoa que aí se encontre internada e que de qualquer modo lhe esteja confiada ou se encontre ao seu cuidado é punido com pena de prisão de 6 meses a 5 anos.
+praticar ato sexual de relevo com pessoa que aí se encontre internada e que de qualquer modo lhe esteja confiada ou se encontre ao seu cuidado é punido com pena de prisão de seis meses a cinco anos.
 
 2 - Se o acto sexual de relevo consistir em cópula, coito anal, coito oral ou introdução vaginal ou anal de partes do corpo ou objectos, o agente é punido com pena de prisão de um a oito anos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/101-2019-124500715), em vigor a partir de 2010-10-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 59/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/59-2007-640142), em vigor a partir de 2007-09-15
 
