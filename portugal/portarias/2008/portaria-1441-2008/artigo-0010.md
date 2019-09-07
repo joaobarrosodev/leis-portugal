@@ -25,3 +25,5 @@ c) Apoio e suporte.
 6 - (Anterior n.º 4.)
 
 7 - (Anterior n.º 5.)»
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 292/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/292-2019-124500729), em vigor a partir de 2019-09-07

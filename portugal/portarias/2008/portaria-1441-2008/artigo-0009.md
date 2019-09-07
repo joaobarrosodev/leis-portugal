@@ -1,6 +1,6 @@
-###### Artigo 9.º — Regras de equiparação das Escolas
+###### Artigo 9.º — Tipologia de Escolas
 
-São desde já qualificadas como Escolas de tipo i e Escolas de tipo ii, as seguintes:
+São classificadas como Escolas de tipo I e Escolas de tipo II, as seguintes:
 
 a) Escolas de tipo i:
 
@@ -18,16 +18,16 @@ vi) Escola do Porto;
 
 vii) Escola do Douro - Lamego;
 
+viii) Escola de Setúbal.
+
 b) Escolas de tipo ii:
 
-i) Escola de Portimão e Escola de Vila Real de Santo António, integradas no agrupamento formativo da Escola do Algarve;
+i) Escola de Portimão;
 
-ii) Escola de Setúbal, integrada no agrupamento formativo da Escola de Lisboa;
+ii) Escola de Vila Real de Santo António;
 
-iii) Escola de Santarém, integrada no agrupamento formativo da Escola do Estoril;
+iii) Escola do Oeste;
 
-iv) Escola do Oeste e Escola do Fundão, integradas no agrupamento formativo da Escola de Coimbra;
+iv) Escola de Viana do Castelo.
 
-v) Escola de Santa Maria da Feira e Escola de Viana do Castelo, integradas no agrupamento formativo da Escola do Porto;
-
-vi) Escola de Mirandela, integrada no agrupamento formativo da Escola do Douro - Lamego.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/292-2019-124500729), em vigor a partir de 2019-09-07

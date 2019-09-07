@@ -17,3 +17,5 @@ f) Analisar, em primeira instância, questões de ordem disciplinar e contribuir
 g) Executar tarefas de âmbito administrativo que contribuam para o controlo e registo da assiduidade dos alunos.
 
 2 - O orientador educativo é designado pelo director da escola, de entre os formadores.
+
+> Revogado pelo/a Artigo 4.º do/a [Portaria n.º 292/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/292-2019-124500729), em vigor a partir de 2019-09-07

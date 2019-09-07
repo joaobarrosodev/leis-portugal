@@ -26,7 +26,7 @@ c) Assegurar a organização técnico-pedagógica da informação respeitante à
 
 d) Prestar informação relativa às actividades desenvolvidas, no âmbito da formação inicial.
 
-3 - Em matéria de formação contínua, compete, em especial, à área de formação:
+3 - Em matéria de formação contínua, incluindo a formação à medida, consultoria e assistência técnica compete, em especial, à área de formação:
 
 a) Elaborar diagnósticos de necessidades de formação contínua;
 
@@ -43,3 +43,5 @@ f) Assegurar a organização técnico-pedagógica da informação respeitante à
 g) Prestar informação relativa às actividades desenvolvidas, no âmbito da formação contínua e de consultoria técnico-pedagógica;
 
 h) Apoiar a acção de certificação profissional, no âmbito do acesso às profissões do sector, desenvolvida pela Direcção de Formação do Turismo de Portugal, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 292/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/portaria/292-2019-124500729), em vigor a partir de 2019-09-07
