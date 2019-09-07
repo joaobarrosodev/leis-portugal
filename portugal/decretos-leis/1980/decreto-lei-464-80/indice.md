@@ -22,6 +22,8 @@
 
 [Artigo 9.º — (Pensão reduzida)](artigo-0009.md)
 
+[Artigo 9.º-A — Cessação da pensão social](artigo-0009-a.md)
+
 ### Capítulo II — Disposições processuais
 
 [Artigo 10.º — (Organismos competentes)](artigo-0010.md)
