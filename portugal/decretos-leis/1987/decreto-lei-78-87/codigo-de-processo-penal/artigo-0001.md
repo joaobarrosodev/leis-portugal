@@ -24,7 +24,9 @@ j) 'Criminalidade violenta' as condutas que dolosamente se dirigirem contra a vi
 
 l) 'Criminalidade especialmente violenta' as condutas previstas na alínea anterior puníveis com pena de prisão de máximo igual ou superior a 8 anos;
 
-m) 'Criminalidade altamente organizada' as condutas que integrarem crimes de associação criminosa, tráfico de pessoas, tráfico de armas, tráfico de estupefacientes ou de substâncias psicotrópicas, corrupção, tráfico de influência, participação económica em negócio ou branqueamento.
+m) 'Criminalidade altamente organizada' as condutas que integrarem crimes de associação criminosa, tráfico de órgãos humanos, tráfico de pessoas, tráfico de armas, tráfico de estupefacientes ou de substâncias psicotrópicas, corrupção, tráfico de influência, participação económica em negócio ou branqueamento.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 102/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/102-2019-124500716), em vigor a partir de 2019-09-07
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 58/2015 - Diário da República n.º 120/2015, Série I de 2015-06-23](https://diariodarepublica.pt/dr/detalhe/lei/58-2015-67541739), em vigor a partir de 2015-06-24
 

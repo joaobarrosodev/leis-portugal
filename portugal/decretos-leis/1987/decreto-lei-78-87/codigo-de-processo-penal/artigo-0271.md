@@ -1,6 +1,6 @@
 ###### Artigo 271.º — (Declarações para memória futura)
 
-1 - Em caso de doença grave ou de deslocação para o estrangeiro de uma testemunha, que previsivelmente a impeça de ser ouvida em julgamento, bem como nos casos de vítima de crime de tráfico de pessoas ou contra a liberdade e autodeterminação sexual, o juiz de instrução, a requerimento do Ministério Público, do arguido, do assistente ou das partes civis, pode proceder à sua inquirição no decurso do inquérito, a fim de que o depoimento possa, se necessário, ser tomado em conta no julgamento.
+1 - Em caso de doença grave ou de deslocação para o estrangeiro de uma testemunha, que previsivelmente a impeça de ser ouvida em julgamento, bem como nos casos de vítima de crime de tráfico de órgãos humanos, tráfico de pessoas ou contra a liberdade e autodeterminação sexual, o juiz de instrução, a requerimento do Ministério Público, do arguido, do assistente ou das partes civis, pode proceder à sua inquirição no decurso do inquérito, a fim de que o depoimento possa, se necessário, ser tomado em conta no julgamento.
 
 2 - No caso de processo por crime contra a liberdade e autodeterminação sexual de menor, procede-se sempre à inquirição do ofendido no decurso do inquérito, desde que a vítima não seja ainda maior.
 
@@ -15,6 +15,8 @@
 7 - O disposto nos números anteriores é correspondentemente aplicável a declarações do assistente e das partes civis, de peritos e de consultores técnicos e a acareações.
 
 8 - A tomada de declarações nos termos dos números anteriores não prejudica a prestação de depoimento em audiência de julgamento, sempre que ela for possível e não puser em causa a saúde física ou psíquica de pessoa que o deva prestar.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 102/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/102-2019-124500716), em vigor a partir de 2019-09-07
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 48/2007 - Diário da República n.º 166/2007, Série I de 2007-08-29](https://diariodarepublica.pt/dr/detalhe/lei/48-2007-641082), em vigor a partir de 2007-09-15
 
