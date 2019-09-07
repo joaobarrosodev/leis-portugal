@@ -44,3 +44,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-01-01 | Lei n.º 71/2018 |
 | 2019-04-27 | Lei n.º 27/2019 |
 | 2019-05-23 | Lei n.º 33/2019 |
+| 2019-09-07 | Lei n.º 102/2019 e mais 1 ato |
