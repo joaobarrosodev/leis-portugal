@@ -24,4 +24,6 @@ c) Cópia do acordo de parceria.
 
 5 - Nos casos de operações de emparcelamento simples que integrem obras de melhoramento fundiário, a gestão das infraestruturas é da responsabilidade dos municípios.
 
-6 - O disposto no n.º 2 não se aplica às aquisições de prédio confinante.
+6 - O disposto no n.º 2 não se aplica às aquisições de prédio confinante ou de prédios contíguos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 89/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/89-2019-124392061), em vigor a partir de 2019-09-08

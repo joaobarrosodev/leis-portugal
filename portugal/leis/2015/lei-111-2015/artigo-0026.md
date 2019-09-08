@@ -8,10 +8,12 @@
 
 4 - Na impossibilidade de se estabelecer a equivalência em terreno podem ser efetuadas compensações pecuniárias com base no valor indemnizatório das parcelas, desde que haja acordo dos interessados e não seja afetada a unidade de cultura.
 
-5 - Entende-se por unidade de cultura a superfície mínima de um terreno rústico para que este possa ser gerido de uma forma sustentável, utilizando os meios e recursos normais e adequados à obtenção de um resultado satisfatório, atendendo às características desse terreno e às características geográficas, agrícolas e florestais da zona onde o mesmo se integra.
+5 - (Revogado).
 
 6 - Na ausência de acordo podem ser efetuadas compensações pecuniárias, desde que:
 
 a) As compensações pecuniárias não excedam mais de 20 % do valor indemnizatório das parcelas, acrescido do valor das benfeitorias;
 
 b) O valor das benfeitorias a compensar não atinja 20 % do valor indemnizatório das parcelas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 89/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/89-2019-124392061), em vigor a partir de 2019-09-08

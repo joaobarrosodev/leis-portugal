@@ -6,20 +6,34 @@
 
 a) As transmissões de prédios rústicos ocorridas em resultado de operações de emparcelamento rural realizadas ao abrigo da presente lei;
 
-b) A aquisição de prédio rústico confinante com prédio da mesma natureza, propriedade do adquirente, se a aquisição contribuir para melhorar a estrutura fundiária da exploração;
+b) A aquisição de prédio rústico confinante ou de prédios contíguos com prédio da mesma natureza, propriedade do adquirente, se a aquisição contribuir para melhorar a estrutura fundiária da exploração e desde que a operação de emparcelamento respeite os valores previstos na portaria que fixa a superfície máxima de redimensionamento;
 
 c) A compra ou permuta de prédios rústicos, a integrar na reserva de terras;
 
 d) As aquisições de prédios rústicos que excedam o quinhão ideal do adquirente em ato de partilha ou divisão de coisa comum que ponham termo à compropriedade e quando a unidade predial ou de exploração agrícola não possam fracionar-se sem inconveniente.
 
-3 - A isenção prevista na alínea b) do número anterior é reconhecida pelo chefe do serviço de finanças, a requerimento do interessado, apresentado nos termos e prazo previstos no n.º 1 do artigo 10.º do Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis, acompanhado de parecer do município territorialmente competente que a fundamente, o qual deve ser solicitado pelo interessado.
+3 - As operações de crédito concedido e utilizado para a realização das operações referidas no número anterior e os juros decorrentes dessas operações são isentas de imposto do selo.
 
-4 - São ainda isentos do Imposto Municipal sobre Imóveis, os prédios rústicos a que se refere a alínea c) do n.º 2, nos termos do n.º 1 do artigo 11.º do Código do Imposto Municipal sobre Imóveis.
+4 - As isenções previstas nas alíneas b) e d) do n.º 2 são requeridas pelos interessados e apresentadas nos termos e prazo previstos no n.º 1 do artigo 10.º do Código do Imposto Municipal sobre as Transmissões Onerosas de Imóveis.
 
-5 - A verificação e declaração das isenções previstas no n.º 2 dependem da apresentação dos documentos suscetíveis de demonstrar os pressupostos das mesmas, designadamente:
+5 - O reconhecimento das isenções previstas nas alíneas b) e d) do n.º 2, pelo serviço de finanças, depende da apresentação dos documentos suscetíveis de demonstrar os pressupostos das mesmas, designadamente:
 
-a) Documento comprovativo de que o requerente é titular do direito de propriedade de prédio rústico confinante do que pretende adquirir, nos casos previstos na alínea b) do n.º 2, dispensável sempre que esse facto possa ser verificado em face de elementos existentes no serviço de finanças;
+a) Documento comprovativo de que o requerente é titular do direito de propriedade de prédio rústico confinante ou contíguo dos que pretende adquirir, nos casos previstos na alínea b) do n.º 2;
 
-b) Parecer da DRAP territorialmente competente no sentido de que, nos casos previstos na alínea b) do n.º 2, a junção ou aquisição do prédio confinante contribui para melhorar a estrutura fundiária da exploração ou, nos casos previstos na alínea d) do n.º 2, que o fracionamento da unidade predial ou de exploração agrícola não acarreta inconvenientes.
+b) Documento comprovativo de que a junção ou aquisição dos prédios contribui para melhorar a estrutura fundiária da exploração, nos casos previstos na alínea b) do n.º 2;
 
-6 - Para efeitos do disposto no presente artigo, a definição de prédio rústico é a que consta do artigo 3.º do Código do Imposto Municipal sobre Imóveis.
+c) Parecer vinculativo da DRAP territorialmente competente que comprove que o fracionamento da unidade predial ou da exploração agrícola não acarreta inconvenientes, nos casos previstos na alínea d) do n.º 2.
+
+6 - O documento previsto na alínea b) do número anterior é da responsabilidade do município territorialmente competente.
+
+7 - São isentos do imposto municipal sobre imóveis, quando forem reconhecidas as isenções previstas no n.º 2:
+
+a) Os prédios rústicos a que se refere a alínea c) do n.º 2;
+
+b) O prédio rústico resultante do emparcelamento, da anexação ou em que se pôs termo à compropriedade, nas situações previstas nas alíneas a), b) e d) do n.º 2, pelo período de dez anos.
+
+8 - Os procedimentos de reclamação ao cadastro com origem na anexação de prédios contíguos, prevista no artigo anterior, são isentos de taxas ou emolumentos.
+
+9 - Para efeitos do disposto no presente artigo, a definição de prédio rústico é a que consta do artigo 3.º do Código do Imposto Municipal sobre Imóveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 89/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/89-2019-124392061), em vigor a partir de 2019-09-08
