@@ -28,6 +28,8 @@
 
 [Artigo 11.º — Perda de qualidade de sociedades de investimento e gestão imobiliária](artigo-0011.md)
 
+[Artigo 11.º-A — Regime fiscal das SIGI](artigo-0011-a.md)
+
 ### Capítulo III — Alterações legislativas
 
 [Artigo 12.º — Alteração ao Decreto-Lei n.º 77/2017, de 30 de junho](artigo-0012.md)
@@ -35,3 +37,5 @@
 ### Capítulo IV — Disposição final
 
 [Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Assinatura](assinatura.md)

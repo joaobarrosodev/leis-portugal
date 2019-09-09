@@ -4,15 +4,17 @@
 
 a) Deixem de cumprir qualquer dos requisitos constantes das alíneas a) a c) do artigo 3.º;
 
-b) Incumpram simultaneamente, por mais de seis meses, o disposto nos n.os 1, 2 e 3 do artigo 8.º;
+b) Incumpram simultaneamente, por mais de seis meses, o disposto nos n.os 1 e 2 do artigo 8.º;
 
-c) Incumpram, durante dois exercícios sociais consecutivos, o disposto em, pelo menos, uma das alíneas do n.º 1 ou nos n.os 2 e 3 do artigo 8.º;
+c) Incumpram, durante dois exercícios sociais consecutivos ou quaisquer dois por cada cinco exercícios sociais, o disposto em, pelo menos, uma das alíneas do n.º 1 ou no n.º 2 do artigo 8.º;
 
-d) Incumpram o disposto no n.º 4 do artigo 8.º;
+d) Incumpram o disposto no n.º 3 do artigo 8.º;
 
-e) Incumpram a obrigação de requerer a admissão das suas ações à negociação em mercado regulamentado ou a seleção para negociação em sistema de negociação multilateral, situados ou a funcionar em Estado membro da União Europeia ou do Espaço Económico Europeu, com a antecedência necessária para cumprimento do prazo referido no n.º 1 do artigo 9.º;
+e) Incumpram o disposto no n.º 4 do artigo 8.º;
 
-f) Deixem de cumprir o requisito de dispersão previsto do n.º 2 do artigo 9.º por mais de seis meses.
+f) Incumpram a obrigação de requerer a admissão das suas ações à negociação em mercado regulamentado ou a seleção para negociação em sistema de negociação multilateral, situados ou a funcionar em Estado membro da União Europeia ou do Espaço Económico Europeu, com a antecedência necessária para cumprimento do prazo referido no n.º 1 do artigo 9.º;
+
+g) Deixem de cumprir o requisito de dispersão previsto do n.º 2 do artigo 9.º por mais de seis meses.
 
 2 - A perda da qualidade de SIGI não prejudica a manutenção da natureza de sociedade aberta por parte da sociedade que a tenha adquirido.
 
@@ -21,3 +23,5 @@ f) Deixem de cumprir o requisito de dispersão previsto do n.º 2 do artigo 9.º
 4 - A perda da qualidade de SIGI impede que a mesma sociedade volte a adquirir a qualidade de SIGI nos três anos seguintes.
 
 5 - Os membros dos órgãos de administração e de fiscalização da SIGI respondem perante os acionistas, nos termos gerais, pelos danos que diretamente lhes causarem em resultado da perda pela sociedade da sua qualidade de SIGI.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 97/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/97-2019-124417110), em vigor a partir de 2019-09-09

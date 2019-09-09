@@ -1,10 +1,10 @@
 ###### Artigo 8.º — Composição do ativo e limites ao endividamento
 
-1 - O ativo da SIGI deve ser constituído maioritariamente por direitos de propriedade, direitos de superfície ou outros direitos de conteúdo equivalente sobre imóveis, para arrendamento ou para outras formas de exploração económica, respeitando os seguintes limites cumulativos:
+1 - O ativo da SIGI deve ser constituído maioritariamente por direitos de propriedade, direitos de superfície ou outros direitos de conteúdo equivalente sobre imóveis, para arrendamento, abrangendo formas contratuais atípicas que incluam prestações de serviços necessárias à utilização do imóvel, respeitando os seguintes limites cumulativos:
 
 a) O valor dos direitos sobre bens imóveis e participações referidos no n.º 1 do artigo anterior deve representar pelo menos 80 % do valor total do ativo da SIGI;
 
-b) O valor dos direitos sobre bens imóveis objeto de arrendamento ou de outras formas de exploração económica deve representar pelo menos 75 % do valor total do ativo da SIGI.
+b) O valor dos direitos sobre bens imóveis objeto de arrendamento, abrangendo formas contratuais atípicas que incluam prestações de serviços necessárias à utilização do imóvel, deve representar pelo menos 75 % do valor total do ativo da SIGI.
 
 2 - Os requisitos de composição do ativo referidos no número anterior devem verificar-se a todo o tempo a partir do segundo ano após a constituição da SIGI.
 
@@ -29,3 +29,7 @@ b) Sejam detidos em compropriedade com outras SIGI, desde que exista um acordo e
 10 - A metodologia e os critérios relevantes para a avaliação dos ativos das SIGI são adequadamente documentados e devem constar dos documentos de oferta pública e de admissão à negociação em mercado regulamentado das ações da SIGI e, se for o caso, dos documentos destinados à seleção para negociação em sistema de negociação multilateral.
 
 11 - O auditor encarregue da certificação legal das contas das SIGI verifica se a metodologia e os critérios referidos no número anterior se encontram cumpridos.
+
+12 - A administração da SIGI solicita uma avaliação dos ativos da SIGI, pelo menos a cada sete anos, a realizar por auditor externo independente registado junto da CMVM.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 97/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/97-2019-124417110), em vigor a partir de 2019-09-09
