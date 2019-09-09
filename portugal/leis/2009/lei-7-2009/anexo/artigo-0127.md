@@ -2,7 +2,7 @@
 
 1 - O empregador deve, nomeadamente:
 
-a) Respeitar e tratar o trabalhador com urbanidade e probidade;
+a) Respeitar e tratar o trabalhador com urbanidade e probidade, afastando quaisquer atos que possam afetar a dignidade do trabalhador, que sejam discriminatórios, lesivos, intimidatórios, hostis ou humilhantes para o trabalhador, nomeadamente assédio;
 
 b) Pagar pontualmente a retribuição, que deve ser justa e adequada ao trabalho;
 
@@ -37,6 +37,8 @@ l) Instaurar procedimento disciplinar sempre que tiver conhecimento de alegadas 
 6 - O empregador deve comunicar ao serviço com competência inspetiva do ministério responsável pela área laboral a adesão ao fundo de compensação do trabalho ou a mecanismo equivalente, previstos em legislação específica.
 
 7 - Constitui contraordenação grave a violação do disposto nas alíneas k) e l) do n.º 1 e contraordenação leve a violação do disposto na alínea j) do n.º 1 e nos n.os 5 e 6.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01
 

@@ -8,8 +8,10 @@
 
 4 - No caso previsto no n.º 2, considera-se que o trabalho é prestado à empresa que contrate o trabalhador em regime de contrato de trabalho sem termo.
 
-5 - No caso de o trabalhador ser cedido a utilizador por empresa de trabalho temporário licenciada sem que tenha celebrado contrato de trabalho temporário ou contrato de trabalho por tempo indeterminado para cedência temporária, considera-se que o trabalho é prestado a esta empresa em regime de contrato de trabalho sem termo.
+5 - No caso de o trabalhador ser cedido a utilizador por empresa de trabalho temporário licenciada sem que tenha celebrado contrato de trabalho temporário ou contrato de trabalho por tempo indeterminado para cedência temporária, considera-se que o trabalho é prestado à empresa utilizadora em regime de contrato de trabalho sem termo.
 
 6 - Em substituição do disposto no n.os 3, 4 ou 5, o trabalhador pode optar, nos 30 dias seguintes ao início da prestação de actividade, por uma indemnização nos termos do artigo 396.º
 
 7 - Constitui contra-ordenação muito grave, imputável à empresa de trabalho temporário e ao utilizador, a celebração de contrato de utilização de trabalho temporário por parte de empresa não titular de licença.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

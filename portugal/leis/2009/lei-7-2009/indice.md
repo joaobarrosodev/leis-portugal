@@ -130,13 +130,19 @@
 
 [Artigo 33.º — Parentalidade](anexo/artigo-0033.md)
 
+[Artigo 33.º-A — Referências](anexo/artigo-0033-a.md)
+
 [Artigo 34.º — Articulação com regime de protecção social](anexo/artigo-0034.md)
 
 [Artigo 35.º — Protecção na parentalidade](anexo/artigo-0035.md)
 
+[Artigo 35.º-A — Proibição de discriminação pelo exercício dos direitos de maternidade e paternidade](anexo/artigo-0035-a.md)
+
 [Artigo 36.º — Conceitos em matéria de protecção da parentalidade](anexo/artigo-0036.md)
 
 [Artigo 37.º — Licença em situação de risco clínico durante a gravidez](anexo/artigo-0037.md)
+
+[Artigo 37.º-A — Licença para deslocação a unidade hospitalar localizada fora da ilha de residência para realização de parto](anexo/artigo-0037-a.md)
 
 [Artigo 38.º — Licença por interrupção da gravidez](anexo/artigo-0038.md)
 
@@ -156,6 +162,8 @@
 
 [Artigo 46.º — Dispensa para consulta pré-natal](anexo/artigo-0046.md)
 
+[Artigo 46.º-A — Dispensa para consulta de procriação medicamente assistida](anexo/artigo-0046-a.md)
+
 [Artigo 47.º — Dispensa para amamentação ou aleitação](anexo/artigo-0047.md)
 
 [Artigo 48.º — Procedimento de dispensa para amamentação ou aleitação](anexo/artigo-0048.md)
@@ -168,7 +176,7 @@
 
 [Artigo 52.º — Licença para assistência a filho](anexo/artigo-0052.md)
 
-[Artigo 53.º — Licença para assistência a filho com deficiência ou doença crónica](anexo/artigo-0053.md)
+[Artigo 53.º — Licença para assistência a filho com deficiência, doença crónica ou doença oncológica](anexo/artigo-0053.md)
 
 [Artigo 54.º — Redução do tempo de trabalho para assistência a filho menor com deficiência ou doença crónica](anexo/artigo-0054.md)
 
@@ -238,9 +246,9 @@
 
 ##### Subsecção VII — Trabalhador com deficiência ou doença crónica
 
-[Artigo 85.º — Princípios gerais quanto ao emprego de trabalhador com deficiência ou doença crónica](anexo/artigo-0085.md)
+[Artigo 85.º — Princípios gerais quanto ao emprego de trabalhador com deficiência, doença crónica ou doença oncológica](anexo/artigo-0085.md)
 
-[Artigo 86.º — Medidas de acção positiva em favor de trabalhador com deficiência ou doença crónica](anexo/artigo-0086.md)
+[Artigo 86.º — Medidas de ação positiva em favor de trabalhador com deficiência ou doença crónica](anexo/artigo-0086.md)
 
 [Artigo 87.º — Dispensa de algumas formas de organização do tempo de trabalho de trabalhador com deficiência ou doença crónica](anexo/artigo-0087.md)
 
@@ -665,6 +673,8 @@
 [Artigo 251.º — Faltas por motivo de falecimento de cônjuge, parente ou afim](anexo/artigo-0251.md)
 
 [Artigo 252.º — Falta para assistência a membro do agregado familiar](anexo/artigo-0252.md)
+
+[Artigo 252.º-A — Falta para acompanhamento de grávida que se desloque a unidade hospitalar localizada fora da ilha de residência para realização de parto](anexo/artigo-0252-a.md)
 
 [Artigo 253.º — Comunicação de ausência](anexo/artigo-0253.md)
 
@@ -1300,6 +1310,8 @@
 
 [Artigo 501.º — Sobrevigência e caducidade de convenção colectiva](anexo/artigo-0501.md)
 
+[Artigo 501.º-A — Arbitragem para a suspensão do período de sobrevigência e mediação](anexo/artigo-0501-a.md)
+
 [Artigo 502.º — Cessação e suspensão da vigência de convenção coletiva](anexo/artigo-0502.md)
 
 [Artigo 503.º — Sucessão de convenções colectivas](anexo/artigo-0503.md)
@@ -1336,13 +1348,15 @@
 
 [Artigo 512.º — Competência do Conselho Económico e Social](anexo/artigo-0512.md)
 
-[Artigo 513.º — Regulamentação da arbitragem obrigatória e arbitragem necessária](anexo/artigo-0513.md)
+[Artigo 513.º — Regulamentação da arbitragem](anexo/artigo-0513.md)
 
 ### Capítulo V — Portaria de extensão
 
 [Artigo 514.º — Extensão de convenção colectiva ou decisão arbitral](anexo/artigo-0514.md)
 
 [Artigo 515.º — Subsidiariedade](anexo/artigo-0515.md)
+
+[Artigo 515.º-A — Efeitos da cessação de vigência de convenção ou decisão arbitral aplicada por portaria de extensão](anexo/artigo-0515-a.md)
 
 [Artigo 516.º — Competência e procedimento para emissão de portaria de extensão](anexo/artigo-0516.md)
 

@@ -1,10 +1,10 @@
 ###### Artigo 44.º — Licença por adopção
 
-1 - Em caso de adopção de menor de 15 anos, o candidato a adoptante tem direito à licença referida nos n.os 1 ou 2 do artigo 40.º
+1 - Em caso de adoção de menor de 15 anos, o candidato a adotante tem direito à licença referida nos n.os 1 a 3 do artigo 40.º
 
 2 - No caso de adopções múltiplas, o período de licença referido no número anterior é acrescido de 30 dias por cada adopção além da primeira.
 
-3 - Havendo dois candidatos a adoptantes, a licença deve ser gozada nos termos dos n.os 1 e 2 do artigo 40.º
+3 - Havendo dois candidatos a adotantes, a licença deve ser gozada nos termos dos n.os 1 a 3 do artigo 40.º
 
 4 - O candidato a adoptante não tem direito a licença em caso de adopção de filho do cônjuge ou de pessoa com quem viva em união de facto.
 
@@ -21,3 +21,5 @@
 10 - Caso a licença por adopção não seja partilhada, o candidato a adoptante que gozar a licença informa o respectivo empregador, nos prazos referidos no número anterior, da duração da licença e do início do respectivo período.
 
 11 - Constitui contra-ordenação muito grave a violação do disposto nos n.os 1 a 3, 5, 7 ou 8.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103), em vigor a partir de 2019-10-04

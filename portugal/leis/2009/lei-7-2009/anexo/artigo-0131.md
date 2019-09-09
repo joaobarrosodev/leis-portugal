@@ -10,7 +10,7 @@ c) Organizar a formação na empresa, estruturando planos de formação anuais o
 
 d) Reconhecer e valorizar a qualificação adquirida pelo trabalhador.
 
-2 - O trabalhador tem direito, em cada ano, a um número mínimo de trinta e cinco horas de formação contínua ou, sendo contratado a termo por período igual ou superior a três meses, um número mínimo de horas proporcional à duração do contrato nesse ano.
+2 - O trabalhador tem direito, em cada ano, a um número mínimo de quarenta horas de formação contínua ou, sendo contratado a termo por período igual ou superior a três meses, a um número mínimo de horas proporcional à duração do contrato nesse ano.
 
 3 - A formação referida no número anterior pode ser desenvolvida pelo empregador, por entidade formadora certificada para o efeito ou por estabelecimento de ensino reconhecido pelo ministério competente e dá lugar à emissão de certificado e a registo na Caderneta Individual de Competências nos termos do regime jurídico do Sistema Nacional de Qualificações.
 
@@ -27,3 +27,5 @@ d) Reconhecer e valorizar a qualificação adquirida pelo trabalhador.
 9 - O disposto na lei em matéria de formação contínua pode ser adaptado por convenção colectiva que tenha em conta as características do sector de actividade, a qualificação dos trabalhadores e a dimensão da empresa.
 
 10 - Constitui contra-ordenação grave a violação do disposto nos n.os 1, 2 ou 5.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

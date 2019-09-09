@@ -6,4 +6,6 @@
 
 3 - Constitui contraordenação grave a prática de horário de trabalho em violação do disposto neste artigo.
 
+> Revogado pelo/a Artigo 10.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23/2012 - Diário da República n.º 121/2012, Série I de 2012-06-25](https://diariodarepublica.pt/dr/detalhe/lei/23-2012-178501), em vigor a partir de 2012-08-01

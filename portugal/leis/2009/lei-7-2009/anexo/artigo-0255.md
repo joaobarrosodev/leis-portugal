@@ -10,8 +10,10 @@ b) Por motivo de acidente no trabalho, desde que o trabalhador tenha direito a q
 
 c) A prevista no artigo 252.º;
 
-d) As previstas na alínea j) do n.º 2 do artigo 249.º quando excedam 30 dias por ano;
+d) As previstas nas alíneas f) e k) do n.º 2 do artigo 249.º quando excedam 30 dias por ano;
 
 e) A autorizada ou aprovada pelo empregador.
 
 3 - A falta prevista no artigo 252.º é considerada como prestação efectiva de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103), em vigor a partir de 2019-10-04

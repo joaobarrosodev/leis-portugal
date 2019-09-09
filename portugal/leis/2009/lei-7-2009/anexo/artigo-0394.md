@@ -6,7 +6,7 @@
 
 a) Falta culposa de pagamento pontual da retribuição;
 
-b) Violação culposa de garantias legais ou convencionais do trabalhador;
+b) Violação culposa de garantias legais ou convencionais do trabalhador, designadamente a prática de assédio praticada pela entidade empregadora ou por outros trabalhadores;
 
 c) Aplicação de sanção abusiva;
 
@@ -29,6 +29,8 @@ d) Transmissão para o adquirente da posição do empregador no respetivo contra
 4 - A justa causa é apreciada nos termos do n.º 3 do artigo 351.º, com as necessárias adaptações.
 
 5 - Considera-se culposa a falta de pagamento pontual da retribuição que se prolongue por período de 60 dias, ou quando o empregador, a pedido do trabalhador, declare por escrito a previsão de não pagamento da retribuição em falta, até ao termo daquele prazo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 14/2018 - Diário da República n.º 55/2018, Série I de 2018-03-19](https://diariodarepublica.pt/dr/detalhe/lei/14-2018-114886221), em vigor a partir de 2018-03-20
 

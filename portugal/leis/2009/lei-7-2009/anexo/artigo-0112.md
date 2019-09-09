@@ -4,7 +4,13 @@
 
 a) 90 dias para a generalidade dos trabalhadores;
 
-b) 180 dias para os trabalhadores que exerçam cargos de complexidade técnica, elevado grau de responsabilidade ou que pressuponham uma especial qualificação, bem como os que desempenhem funções de confiança;
+b) 180 dias para trabalhadores que:
+
+i) Exerçam cargos de complexidade técnica, elevado grau de responsabilidade ou que pressuponham uma especial qualificação;
+
+ii) Desempenhem funções de confiança;
+
+iii) Estejam à procura de primeiro emprego e desempregados de longa duração;
 
 c) 240 dias para trabalhador que exerça cargo de direcção ou quadro superior.
 
@@ -16,10 +22,10 @@ b) 15 dias em caso de contrato a termo certo com duração inferior a seis meses
 
 3 - No contrato em comissão de serviço, a existência de período experimental depende de estipulação expressa no acordo, não podendo exceder 180 dias.
 
-4 - O período experimental, de acordo com qualquer dos números anteriores, é reduzido ou excluído, consoante a duração de anterior contrato a termo para a mesma actividade, ou de trabalho temporário executado no mesmo posto de trabalho, ou ainda de contrato de prestação de serviços para o mesmo objecto, com o mesmo empregador, tenha sido inferior ou igual ou superior à duração daquele.
+4 - O período experimental, de acordo com qualquer dos números anteriores, é reduzido ou excluído, consoante a duração de anterior contrato a termo para a mesma atividade, de contrato de trabalho temporário executado no mesmo posto de trabalho, de contrato de prestação de serviços para o mesmo objeto, ou ainda de estágio profissional para a mesma atividade, tenha sido inferior ou igual ou superior à duração daquele, desde que em qualquer dos casos sejam celebrados pelo mesmo empregador.
 
 5 - A duração do período experimental pode ser reduzida por instrumento de regulamentação colectiva de trabalho ou por acordo escrito entre partes.
 
 6 - A antiguidade do trabalhador conta-se desde o início do período experimental.
 
-> Nota: [Decreto Legislativo Regional n.º 23/2021/A - Diário da República n.º 141/2021, Série I de 2021-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/23-2021-168043800) Consulte o Decreto Legislativo Regional n.º 23/2021/A, de 22 de julho, que altera e republica o Decreto Legislativo Regional n.º 19/2006/A, de 2 de junho (adapta à Região Autónoma dos Açores o Código do Trabalho e a respetiva regulamentação)
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

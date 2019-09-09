@@ -24,7 +24,7 @@ h) Duração mínima dos períodos de repouso, incluindo a duração mínima do 
 
 i) Duração máxima do trabalho dos trabalhadores nocturnos;
 
-j) Forma de cumprimento e garantias da retribuição;
+j) Forma de cumprimento e garantias da retribuição, bem como pagamento de trabalho suplementar;
 
 l) Capítulo sobre prevenção e reparação de acidentes de trabalho e doenças profissionais e legislação que o regulamenta;
 
@@ -35,3 +35,5 @@ n) Direitos dos representantes eleitos dos trabalhadores.
 4 - As normas legais reguladoras de contrato de trabalho só podem ser afastadas por contrato individual que estabeleça condições mais favoráveis para o trabalhador, se delas não resultar o contrário.
 
 5 - Sempre que uma norma legal reguladora de contrato de trabalho determine que a mesma pode ser afastada por instrumento de regulamentação colectiva de trabalho entende-se que o não pode ser por contrato de trabalho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

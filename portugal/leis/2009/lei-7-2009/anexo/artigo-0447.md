@@ -20,4 +20,6 @@ b) Remete ao magistrado do Ministério Público no tribunal competente certidão
 
 8 - Caso a constituição ou os estatutos iniciais da associação sejam desconformes com a lei imperativa, o magistrado do Ministério Público no tribunal competente promove, no prazo de 15 dias a contar da recepção dos documentos a que se refere a alínea b) do n.º 4, a declaração judicial de extinção da associação ou, no caso de norma dos estatutos, a sua nulidade, se a matéria for regulada por lei imperativa ou se a regulamentação da mesma não for essencial ao funcionamento da associação.
 
-9 - Na situação referida no número anterior, o serviço competente do ministério responsável pela área laboral, em caso de extinção da associação, segue o procedimento previsto no n.º 3 do artigo 456.º ou, em caso de nulidade de norma dos estatutos, promove a publicação imediata de aviso no Boletim do Trabalho e Emprego.
+9 - Na situação referida no número anterior, o serviço competente do ministério responsável pela área laboral, em caso de extinção da associação, segue o procedimento previsto no n.º 4 do artigo 456.º ou, em caso de nulidade de norma dos estatutos, promove a publicação imediata de aviso no Boletim do Trabalho e Emprego.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

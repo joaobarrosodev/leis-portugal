@@ -4,10 +4,12 @@
 
 2 - O empregador deve comunicar, nos termos previstos em portaria do ministro responsável pela área laboral, ao serviço com competência inspectiva do ministério responsável pela área laboral os elementos a que se refere o número anterior.
 
-3 - O empregador deve comunicar, no prazo de cinco dias úteis, à entidade com competência na área da igualdade de oportunidades entre homens e mulheres o motivo da não renovação de contrato de trabalho a termo sempre que estiver em causa uma trabalhadora grávida, puérpera ou lactante.
+3 - O empregador deve comunicar à entidade com competência na área da igualdade de oportunidades entre homens e mulheres, com a antecedência mínima de cinco dias úteis à data do aviso prévio, o motivo da não renovação de contrato de trabalho a termo sempre que estiver em causa uma trabalhadora grávida, puérpera ou lactante ou um trabalhador no gozo de licença parental.
 
 4 - O empregador deve afixar informação relativa à existência de postos de trabalho permanentes que estejam disponíveis na empresa ou estabelecimento.
 
 5 - Constitui contraordenação leve a violação do disposto nos n.os 1, 2 e 4 e contraordenação grave a violação do disposto no n.º 3.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 90/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/90-2019-124417103), em vigor a partir de 2019-10-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 120/2015 - Diário da República n.º 170/2015, Série I de 2015-09-01](https://diariodarepublica.pt/dr/detalhe/lei/120-2015-70152047), em vigor a partir de 2015-09-06

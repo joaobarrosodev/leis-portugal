@@ -18,8 +18,10 @@
 
 9 - O disposto no número anterior não se aplica a trabalhador titular de contrato de trabalho por tempo indeterminado para cedência temporária, ao qual são aplicáveis as regras de abono de ajudas de custo por deslocação em serviço previstas na lei geral.
 
-10 - Sem prejuízo do disposto nos números anteriores, após 60 dias de prestação de trabalho, é aplicável ao trabalhador temporário o instrumento de regulamentação colectiva de trabalho aplicável a trabalhadores do utilizador que exerçam as mesmas funções.
+10 - Sem prejuízo do disposto nos números anteriores, é aplicável ao trabalhador temporário o instrumento de regulamentação coletiva de trabalho aplicável a trabalhadores do utilizador que exerçam as mesmas funções.
 
 11 - O utilizador deve informar o trabalhador temporário dos postos de trabalho disponíveis na empresa ou estabelecimento para funções idênticas às exercidas por este, com vista à sua candidatura.
 
 12 - Constitui contra-ordenação grave a violação do disposto no n.º 3 e o exercício de poder disciplinar por parte do utilizador ou a violação do disposto no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

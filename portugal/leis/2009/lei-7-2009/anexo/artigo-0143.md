@@ -10,6 +10,8 @@ b) Acréscimo excepcional da actividade da empresa, após a cessação do contra
 
 c) Actividade sazonal;
 
-d) Trabalhador anteriormente contratado ao abrigo do regime aplicável à contratação de trabalhador à procura de primeiro emprego.
+d) (Revogada).
 
 3 - Constitui contra-ordenação grave a violação do disposto no n.º 1.
+
+> Alterado pelo/a Artigo 10.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01

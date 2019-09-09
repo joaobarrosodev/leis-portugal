@@ -4,7 +4,7 @@
 
 a) Identificação, assinaturas, domicílio ou sede das partes e número e data do alvará da licença da empresa de trabalho temporário;
 
-b) Motivos que justificam a celebração do contrato, com menção concreta dos factos que os integram;
+b) Motivo que justifica a celebração do contrato, com menção concreta dos factos que o integram, tendo por base o motivo justificativo do recurso ao trabalho temporário por parte do utilizador indicado no contrato de utilização de trabalho temporário, sem prejuízo do disposto nos artigos 412.º e 413.º, com as necessárias adaptações;
 
 c) Actividade contratada;
 
@@ -24,4 +24,6 @@ h) Data da celebração.
 
 4 - Um exemplar do contrato fica com o trabalhador.
 
-5 - Constitui contra-ordenação leve, imputável à empresa de trabalho temporário, a violação do disposto na alínea a) ou qualquer das alíneas c) a f) do n.º 1 ou no n.º 4.
+5 - Constitui contraordenação grave, imputável à empresa de trabalho temporário, a violação do disposto nas alíneas a) a f) do n.º 1 ou no n.º 4.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
