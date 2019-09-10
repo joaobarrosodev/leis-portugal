@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-06-08 | Portaria n.º 413/99 |
+| 2019-09-10 | Portaria n.º 298-A/2019 |
