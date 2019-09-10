@@ -18,4 +18,6 @@ d) Assegurar que todos os seus membros produtores possuam registo no sistema de 
 
 5 - No caso de culturas anuais, quando o membro produtor não produza, por um período superior a um ano, o produto para o qual a organização foi reconhecida, perde o respetivo estatuto de produtor.
 
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 25/2016 - Diário da República n.º 30/2016, Série I de 2016-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/25-2016-73566367), em vigor a partir de 2016-02-13

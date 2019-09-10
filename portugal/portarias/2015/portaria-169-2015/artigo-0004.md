@@ -44,4 +44,6 @@ c) As regras de admissão de membros produtores e não produtores.
 
 7 - Para efeitos do disposto no n.º 2 do artigo 3.º, o estatuto das entidades referidas no n.º 1 desse artigo, deve prever, quando aplicável, a existência de regulamento interno a aprovar em assembleia geral de sócios ou associados, em deliberações tomadas pela maioria qualificada, fixada no estatuto.
 
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 25/2016 - Diário da República n.º 30/2016, Série I de 2016-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/25-2016-73566367), em vigor a partir de 2016-02-13

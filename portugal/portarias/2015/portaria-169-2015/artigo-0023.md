@@ -15,3 +15,5 @@ b) Até 31 de julho de cada ano o GPP elabora o relatório nacional de acompanha
 c) Até 15 de novembro de cada ano, o IFAP, I. P., remete à Comissão Europeia e ao GPP o relatório nacional relativo ao ano precedente em conformidade com o disposto na alínea b) do artigo 97.º do Regulamento de execução (UE) n.º 543/2011, da Comissão, de 15 de junho, assegurando igualmente a prestação da demais informação à Comissão Europeia, nos prazos fixados na regulamentação comunitária.
 
 2 - O IFAP, I. P., mantém atualizado no respetivo sítio na internet, em www.ifap.pt, a lista das organizações, agrupamentos e associações de organizações de produtores reconhecidas.
+
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10

@@ -26,4 +26,6 @@ h) O plano de normalização da produção referido no n.º 4 do artigo 3.º e a
 
 5 - Compete ao IFAP, I. P., em articulação com as DRAP e serviços competentes nas RA, e outros serviços do Ministério da Agricultura e do Mar, implementar e gerir a plataforma informática necessária ao registo das entidades reconhecidas e dos seus associados, dos elementos que constituem os respetivos processos de reconhecimento, dos elementos estatísticos, bem como da gestão da respetiva informação.
 
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 25/2016 - Diário da República n.º 30/2016, Série I de 2016-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/25-2016-73566367), em vigor a partir de 2016-02-13

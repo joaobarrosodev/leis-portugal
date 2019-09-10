@@ -52,4 +52,6 @@ e) Regras relativas a outros objetivos da organização de produtores, se aplic�
 
 11 - Não se aplicam os limites mínimos previstos no n.º 7, quando o plano de normalização da produção preveja, justificada e coerentemente, capacidades de armazenagem inferiores às aí exigidas ou, em função do processo de laboração e ou comercialização adotado, a desnecessidade da mesma.
 
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 25/2016 - Diário da República n.º 30/2016, Série I de 2016-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/25-2016-73566367), em vigor a partir de 2016-02-13

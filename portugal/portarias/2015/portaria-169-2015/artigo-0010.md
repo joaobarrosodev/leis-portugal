@@ -30,4 +30,6 @@ c) Multiplicação por dois do valor da respetiva produção, quando o número d
 
 10 - Para efeitos do disposto na alínea a) do n.º 3, as organizações ou agrupamentos de produtores devem identificar os organismos de controlo responsáveis pela certificação dos produtos em questão, bem como deter um sistema de contabilidade nos termos da alínea a) do n.º 1 do artigo 14.º que permita, além do aí exigido, a separação por produção certificada e produção não certificada.
 
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 25/2016 - Diário da República n.º 30/2016, Série I de 2016-02-12](https://diariodarepublica.pt/dr/detalhe/portaria/25-2016-73566367), em vigor a partir de 2016-02-13

@@ -29,3 +29,5 @@ e) A cessação do contrato por causas imputáveis ao adjudicatário.
 5 - No processo de seleção referido na alínea c) do n.º 1, a organização ou associação de organizações de produtores, deve tomar todas as medidas necessárias para evitar situações em que a execução imparcial e objetiva da ação seja comprometida por motivos relacionados com interesses económicos, relações familiares, ou qualquer outra forma de conflito de interesses.
 
 6 - As pessoas coletivas cujo reconhecimento como organização ou associação de organizações de produtores tenha sido revogado não podem ser entidades adjudicatárias para efeitos do disposto no presente artigo, durante os três anos subsequentes à perda do reconhecimento.
+
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10

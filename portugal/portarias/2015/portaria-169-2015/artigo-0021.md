@@ -9,3 +9,5 @@
 4 - Findo o prazo concedido no n.º 2 sem que a situação de incumprimento se encontre sanada, o reconhecimento é revogado pela DRAP ou o serviço competente nas RA, com efeitos à data em que as condições de reconhecimento deixaram de estar preenchidas ou, caso esta não seja apurada, à data em que o incumprimento foi conhecido.
 
 5 - A falta de envio da comunicação prevista no n.º 1 do artigo 22.º, no prazo estabelecido, determina a suspensão do reconhecimento pela DRAP ou o serviço competente nas RA, com efeitos a 1 de janeiro do ano seguinte ao ano a que se refere, só podendo ser solicitado o seu levantamento após entrega da referida comunicação.
+
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10

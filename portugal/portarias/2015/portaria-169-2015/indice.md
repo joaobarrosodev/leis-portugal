@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Objetivos](artigo-0002.md)
@@ -34,6 +36,8 @@
 
 ### Capítulo II — Procedimento
 
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
+
 [Artigo 15.º — Apresentação do pedido de reconhecimento](artigo-0015.md)
 
 [Artigo 16.º — Apresentação do pedido de externalização](artigo-0016.md)
@@ -55,6 +59,8 @@
 [Artigo 24.º — Regiões Autónomas](artigo-0024.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 35.º do/a [Portaria n.º 298/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/298-2019-124539914), em vigor a partir de 2019-09-10
 
 [Artigo 25.º — Disposições transitórias](artigo-0025.md)
 
