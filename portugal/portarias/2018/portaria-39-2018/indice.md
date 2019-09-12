@@ -9,3 +9,5 @@
 [Artigo 3.º — Chefes de Equipas Multidisciplinares](artigo-0003.md)
 
 [Artigo 4.º — Produção de efeitos](artigo-0004.md)
+
+[Assinatura](assinatura.md)
