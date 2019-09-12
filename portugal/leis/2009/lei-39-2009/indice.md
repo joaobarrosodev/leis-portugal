@@ -1,6 +1,6 @@
 # Lei n.º 39/2009
 
-[Diploma — Estabelece o regime jurídico do combate à violência, ao racismo, à xenofobia e à intolerância nos espectáculos desportivos, de forma a possibilitar a realização dos mesmos com segurança.](preambulo.md)
+[Diploma — Estabelece o regime jurídico da segurança e combate ao racismo, à xenofobia e à intolerância nos espetáculos desportivos](preambulo.md)
 
 ### Capítulo I — Disposições gerais
 
@@ -24,13 +24,15 @@
 
 [Artigo 8.º — Deveres dos promotores, organizadores e proprietários](artigo-0008.md)
 
-[Artigo 9.º — Acções de prevenção sócio-educativa](artigo-0009.md)
+[Artigo 9.º — Ações de prevenção socioeducativa](artigo-0009.md)
 
 #### Secção II — Da segurança
 
-[Artigo 10.º — Coordenador de segurança](artigo-0010.md)
+[Artigo 10.º — Segurança privada](artigo-0010.md)
 
-[Artigo 10.º-A — Ponto de contacto para a segurança](artigo-0010-a.md)
+[Artigo 10.º-A — Gestor de segurança](artigo-0010-a.md)
+
+[Artigo 10.º-B — Oficial de ligação aos adeptos](artigo-0010-b.md)
 
 [Artigo 11.º — Policiamento de espectáculos desportivos](artigo-0011.md)
 
@@ -46,9 +48,11 @@
 
 [Artigo 16.º — Deslocação e acesso a recintos](artigo-0016.md)
 
+[Artigo 16.º-A — Zona com condições especiais de acesso e permanência de adeptos](artigo-0016-a.md)
+
 #### Secção IV — Recinto desportivo
 
-[Artigo 17.º — Lugares sentados e separação física dos espectadores](artigo-0017.md)
+[Artigo 17.º — Lugares nos recintos desportivos e separação física dos adeptos](artigo-0017.md)
 
 [Artigo 18.º — Sistema de videovigilância](artigo-0018.md)
 
@@ -76,19 +80,21 @@
 
 [Artigo 28.º — Distribuição e venda irregulares de títulos de ingresso](artigo-0028.md)
 
-[Artigo 29.º — Dano qualificado no âmbito de espectáculo desportivo](artigo-0029.md)
+[Artigo 29.º — Dano qualificado no âmbito de espetáculo desportivo ou de acontecimento relacionado com o fenómeno desportivo](artigo-0029.md)
 
-[Artigo 30.º — Participação em rixa na deslocação para ou de espectáculo desportivo](artigo-0030.md)
+[Artigo 30.º — Participação em rixa na deslocação para ou de espetáculo desportivo ou em acontecimento relacionado com o fenómeno desportivo](artigo-0030.md)
 
 [Artigo 31.º — Arremesso de objectos ou de produtos líquidos](artigo-0031.md)
 
 [Artigo 32.º — Invasão da área do espectáculo desportivo](artigo-0032.md)
 
-[Artigo 33.º — Ofensas à integridade física atuando com a colaboração de outra pessoa](artigo-0033.md)
+[Artigo 33.º — Ofensas à integridade física](artigo-0033.md)
 
 [Artigo 34.º — Crimes contra agentes desportivos, responsáveis pela segurança e membros dos órgãos da comunicação social](artigo-0034.md)
 
 [Artigo 35.º — Pena acessória de interdição de acesso a recintos desportivos](artigo-0035.md)
+
+[Artigo 35.º-A — Contenção de adeptos considerados violentos](artigo-0035-a.md)
 
 [Artigo 36.º — Medida de coacção de interdição de acesso a recintos desportivos](artigo-0036.md)
 
@@ -112,7 +118,11 @@
 
 [Artigo 42.º — Sanções acessórias](artigo-0042.md)
 
-[Artigo 43.º — Instrução e aplicação de coimas e sanções acessórias](artigo-0043.md)
+[Artigo 43.º — Competência](artigo-0043.md)
+
+[Artigo 43.º-A — Processo sumaríssimo](artigo-0043-a.md)
+
+[Artigo 43.º-B — Publicitação das decisões](artigo-0043-b.md)
 
 [Artigo 44.º — Produto das coimas](artigo-0044.md)
 
@@ -121,6 +131,8 @@
 #### Secção III — Ilícitos disciplinares
 
 [Artigo 46.º — Sanções disciplinares por actos de violência](artigo-0046.md)
+
+[Artigo 46.º-A — Sanções disciplinares](artigo-0046-a.md)
 
 [Artigo 47.º — Outras sanções](artigo-0047.md)
 
@@ -133,6 +145,8 @@
 [Artigo 50.º — Prazos para a execução de determinadas medidas](artigo-0050.md)
 
 [Artigo 51.º — Incumprimento](artigo-0051.md)
+
+[Artigo 51.º-A — Partilha de informação](artigo-0051-a.md)
 
 [Artigo 52.º — Norma revogatória](artigo-0052.md)
 

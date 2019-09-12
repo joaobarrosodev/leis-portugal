@@ -2,20 +2,22 @@
 
 1 - Constitui contraordenação, punida com coima entre (euro) 250 e (euro) 3740, a prática do ato previsto na alínea c) do n.º 1 do artigo 39.º
 
-2 - Constitui contraordenação, punida com coima entre (euro) 500 e (euro) 5000, a prática dos atos previstos nas alíneas b), e) e f) do n.º 1 do artigo 39.º
+2 - Constitui contraordenação, punida com coima entre 750 (euro) e 5000 (euro), a prática dos atos previstos nas alíneas a), b), e), f), i) e k) do n.º 1 do artigo 39.º
 
-3 - Constitui contraordenação, punida com coima entre (euro) 750 e (euro) 10 000, a prática dos atos previstos nas alíneas a), d), g) e h) do n.º 1 do artigo 39.º
+3 - Constitui contraordenação, punida com coima entre 1000 (euro) e 10 000 (euro), a prática dos atos previstos nas alíneas d), g), h), j) e l) do n.º 1 do artigo 39.º
 
-4 - Constitui contraordenação, punida com coima entre (euro) 1000 e (euro) 50 000, a prática dos atos previstos na alínea j) do n.º 1 do artigo 39.º-A, bem como dos previstos no n.º 2 do mesmo artigo por referência ao disposto na referida alínea j) do n.º 1, assim como daqueles previstos na alínea c) do n.º 1 do artigo 39.º-B.
+4 - Constitui contraordenação, punida com coima entre 1500 (euro) e 50 000 (euro), a prática dos atos previstos nas alíneas k) e u) do n.º 1 do artigo 39.º-A, bem como dos previstos no n.º 2 do mesmo artigo por referência ao disposto na referida alínea k) do n.º 1.
 
-5 - Constitui contraordenação, punida com coima entre (euro) 1500 e (euro) 100 000, a prática dos atos previstos nas alíneas c), e), g) e h) do n.º 1 do artigo 39.º-A, dos previstos no n.º 2 do mesmo artigo por referência ao disposto na alínea h) do n.º 1, dos descritos na segunda parte do n.º 2 e no n.º 3 do mesmo artigo, bem como daqueles previstos nas alíneas b), d) e e) do n.º 1 e na alínea e) do n.º 2 do artigo 39.º-B.
+5 - Constitui contraordenação, punida com coima entre 2500 (euro) e 100 000 (euro), a prática dos atos previstos nas alíneas d), f), h), i) e t) do n.º 1 do artigo 39.º-A, no n.º 2 do mesmo artigo por referência ao disposto na alínea i) do n.º 1, na segunda parte do n.º 2 e no n.º 3 do mesmo artigo, bem como dos previstos nas alíneas b) do n.º 1 e e) do n.º 2 do artigo 39.º-B.
 
-6 - Constitui contraordenação, punida com coima entre (euro) 2500 e (euro) 200 000, a prática dos atos previstos nas alíneas a), b), d), f), i), k) e l) do n.º 1 do artigo 39.º-A, dos previstos no n.º 2 do mesmo artigo por referência ao disposto na alínea i) do n.º 1, bem como daqueles previstos na alínea a) do n.º 1 e nas alíneas a), b), c), d) e f) do n.º 2 do artigo 39.º-B.
+6 - Constitui contraordenação, punida com coima entre 5000 (euro) e 200 000 (euro), a prática dos atos previstos nas alíneas a), b), c), e), g), j), l), m), n), o), p), q), r), s) do n.º 1 do artigo 39.º-A, no n.º 2 do mesmo artigo por referência ao disposto na alínea j) do n.º 1, bem como dos previstos nas alíneas a), c), e) e f) do n.º 1 e a), b), c), d) e f) do n.º 2 do artigo 39.º-B.
 
 7 - Os agentes desportivos que, por qualquer forma, praticarem ou incitarem à prática dos atos a que se refere o n.º 1 do artigo 39.º são punidos com coimas elevadas, nos seus montantes mínimo e máximo, para o dobro do previsto nos números anteriores, respetivamente.
 
 8 - A tentativa é punível, sendo os limites mínimo e máximo da coima aplicável reduzidos de um terço.
 
 9 - A negligência é punível, sendo os limites mínimo e máximo da coima aplicável reduzidos a metade.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 113/2019 - Diário da República n.º 174/2019, Série I de 2019-09-11](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), em vigor a partir de 2019-09-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/lei/52-2013-498756), em vigor a partir de 2013-07-30

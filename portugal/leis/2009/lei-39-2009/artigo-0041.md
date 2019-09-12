@@ -6,7 +6,11 @@ a) Da gravidade da contraordenação;
 
 b) Da culpa do agente;
 
-c) No caso de o agente ser o promotor do espetáculo desportivo, do facto de ser detentor do estatuto de sociedade desportiva ou de pessoa coletiva sem fins lucrativos;
+c) No caso de o agente ser o promotor do espetáculo desportivo:
+
+i) Do facto de ser detentor do estatuto de sociedade desportiva ou de pessoa coletiva sem fins lucrativos;
+
+ii) Do facto de este estar inserido em competições de âmbito nacional ou regional.
 
 d) Da qualidade de encarregado de educação de praticante desportivo que se encontra a participar em competições de escalões juvenis e inferiores;
 
@@ -19,5 +23,7 @@ g) Dos antecedentes do agente na prática de infrações à presente lei;
 h) Da conduta anterior e posterior do agente e das exigências de prevenção.
 
 2 - (Revogado.).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 113/2019 - Diário da República n.º 174/2019, Série I de 2019-09-11](https://diariodarepublica.pt/dr/detalhe/lei/113-2019-124609256), em vigor a partir de 2019-09-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2013 - Diário da República n.º 142/2013, Série I de 2013-07-25](https://diariodarepublica.pt/dr/detalhe/lei/52-2013-498756), em vigor a partir de 2013-07-30
