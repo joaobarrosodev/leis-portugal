@@ -122,6 +122,8 @@
 
 [Artigo 46.º — Entrada em vigor](artigo-0046.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Ações elegíveis](anexo-i/anexo.md)
 
 [Anexo II — Condições de elegibilidade, compromissos específicos e condições de pagamento](anexo-ii/anexo.md)

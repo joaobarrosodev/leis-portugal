@@ -19,3 +19,9 @@ c) Ser substituídos por um novo programa operacional aprovado ao abrigo da pres
 a) A validação a que se refere a subalínea i) da alínea a) do n.º 4 do artigo 13.º deve ser emitida no prazo máximo de 10 dias úteis após a solicitação da organização de produtores, até 26 de novembro de 2018;
 
 b) Os pareceres prévios de comprovação referidos no n.º 4 do artigo 13.º devem ser emitidos no prazo máximo de 22 dias úteis após a solicitação da organização de produtores, até 28 de dezembro de 2018.
+
+6 - Excecionalmente, no ano de 2019, podem ser apresentados até 30 de novembro novos programas operacionais por organizações de produtores reconhecidas ao abrigo da Portaria n.º 298/2019, de 9 de setembro, devendo os mesmos ser aprovados pelas DRAP ou pelos serviços competentes das RA até 27 de dezembro, sem prejuízo do disposto no n.º 6 do artigo 29.º
+
+7 - Nos casos previstos no número anterior, são aplicáveis os prazos máximos previstos no n.º 5 do presente artigo, devendo a validação e os pareceres prévios de comprovação ser emitidos até 27 de dezembro de 2019.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 306/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/portaria/306-2019-124642995), em vigor a partir de 2019-09-13
