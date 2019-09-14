@@ -12,4 +12,4 @@
 
 6 - Nos casos previstos no número anterior, o diretor devolve o processo ao professor titular de turma ou ao diretor de turma, consoante o caso, para comunicação da decisão aos pais ou encarregados de educação.
 
-7 - Ao processo de identificação de necessidades de medidas de suporte à aprendizagem e à inclusão quando realizado por docente é aplicável o disposto no n.º 9 do artigo 12.º
+7 - Ao processo de identificação de necessidades de medidas de suporte à aprendizagem e à inclusão quando realizado por docente é aplicável o disposto no n.º 10 do artigo 12.º

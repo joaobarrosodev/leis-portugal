@@ -95,3 +95,5 @@
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
 
 [Artigo 41.º — Produção de efeitos](artigo-0041.md)
+
+[Assinatura](assinatura.md)
