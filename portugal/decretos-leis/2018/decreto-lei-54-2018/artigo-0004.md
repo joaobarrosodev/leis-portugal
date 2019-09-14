@@ -4,14 +4,16 @@
 
 2 - Nos termos do disposto no número anterior, os pais ou encarregados de educação têm direito a:
 
-a) Participar nas reuniões da equipa multidisciplinar;
+a) Participar na equipa multidisciplinar de apoio à educação inclusiva, na qualidade de elemento variável;
 
-b) Participar na elaboração e na avaliação do programa educativo individual;
+b) Participar na elaboração e na avaliação do relatório técnico-pedagógico, do programa educativo individual e do plano individual de transição, quando estes se apliquem;
 
-c) Solicitar a revisão do programa educativo individual;
+c) Solicitar a revisão do relatório técnico-pedagógico, do programa educativo individual e do plano individual de transição, quando estes se apliquem;
 
 d) Consultar o processo individual do seu filho ou educando;
 
 e) Ter acesso a informação adequada e clara relativa ao seu filho ou educando.
 
 3 - Quando, comprovadamente, os pais ou encarregados de educação não exerçam os seus poderes de participação cabe à escola desencadear as medidas apropriadas em função das necessidades educativas identificadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14

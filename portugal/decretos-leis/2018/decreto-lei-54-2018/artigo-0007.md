@@ -7,3 +7,7 @@
 3 - A definição de medidas a implementar é efetuada com base em evidências decorrentes da monitorização, da avaliação sistemáticas e da eficácia das medidas na resposta às necessidades de cada criança ou aluno.
 
 4 - A definição das medidas a que se refere o n.º 1 é realizada pelos docentes, ouvidos os pais ou encarregados de educação e outros técnicos que intervêm diretamente com o aluno, podendo ser adotadas em simultâneo medidas de diferentes níveis.
+
+5 - As medidas previstas nos artigos seguintes não prejudicam a consideração de outras que, entretanto, possam ser enquadradas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14

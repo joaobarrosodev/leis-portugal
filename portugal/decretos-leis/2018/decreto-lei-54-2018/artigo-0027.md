@@ -5,3 +5,7 @@
 2 - Têm prioridade na matrícula ou renovação de matrícula nas escolas de referência, no domínio da visão e para a educação bilingue, os alunos que necessitam destes recursos organizacionais.
 
 3 - Os alunos com programa educativo individual têm prioridade na matrícula ou renovação de matrícula na escola de preferência dos pais ou encarregados de educação.
+
+4 - Os alunos apoiados pelos centros de apoio de aprendizagem têm prioridade na renovação de matrícula, independentemente da sua área de residência.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14

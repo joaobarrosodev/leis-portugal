@@ -4,7 +4,7 @@ Para efeitos do presente decreto-lei entende-se por:
 
 a) «Acomodações curriculares», as medidas de gestão curricular que permitem o acesso ao currículo e às atividades de aprendizagem na sala de aula através da diversificação e da combinação adequada de vários métodos e estratégias de ensino, da utilização de diferentes modalidades e instrumentos de avaliação, da adaptação de materiais e recursos educativos e da remoção de barreiras na organização do espaço e do equipamento, planeadas para responder aos diferentes estilos de aprendizagem de cada aluno, promovendo o sucesso educativo;
 
-b) «Adaptações curriculares não significativas», as medidas de gestão curricular que não comprometem as aprendizagens previstas nos documentos curriculares, podendo incluir adaptações ao nível dos objetivos e dos conteúdos, através da alteração na sua priorização ou sequenciação, ou na introdução de objetivos específicos de nível intermédio que permitam atingir os objetivos globais e as aprendizagens essenciais, de modo a desenvolver as competências previstas no Perfil dos Alunos à Saída da Escolaridade Obrigatória;
+b) «Adaptações curriculares não significativas», as medidas de gestão curricular que não comprometem as aprendizagens previstas nos documentos curriculares, podendo incluir adaptações ao nível dos objetivos e dos conteúdos, através da alteração na sua priorização ou sequenciação, ou na introdução de objetivos específicos que permitam atingir os objetivos globais e as aprendizagens essenciais;
 
 c) «Adaptações curriculares significativas», as medidas de gestão curricular que têm impacto nas aprendizagens previstas nos documentos curriculares, requerendo a introdução de outras aprendizagens substitutivas e estabelecendo objetivos globais ao nível dos conhecimentos a adquirir e das competências a desenvolver, de modo a potenciar a autonomia, o desenvolvimento pessoal e o relacionamento interpessoal;
 
@@ -23,3 +23,5 @@ i) «Plano individual de transição», o plano concebido, três anos antes da i
 j) «Plano de saúde individual», o plano concebido pela equipa de saúde escolar, no âmbito do Programa Nacional de Saúde Escolar, para cada criança ou jovem com NSE, que integra os resultados da avaliação das condições de saúde na funcionalidade e identifica as medidas de saúde a implementar, visando melhorar o processo de aprendizagem;
 
 k) «Programa educativo individual», o programa concebido para cada aluno resultante de uma planificação centrada na sua pessoa, em que se identificam as medidas de suporte à aprendizagem que promovem o acesso e a participação em contextos inclusivos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14.

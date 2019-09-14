@@ -10,10 +10,12 @@ c) Inclusão, o direito de todas as crianças e alunos ao acesso e participaçã
 
 d) Personalização, o planeamento educativo centrado no aluno, de modo que as medidas sejam decididas casuisticamente de acordo com as suas necessidades, potencialidades, interesses e preferências, através de uma abordagem multinível;
 
-e) Flexibilidade, a gestão flexível do currículo, dos espaços e dos tempos escolares, de modo que a ação educativa nos seus métodos, tempos, instrumentos e atividades possa responder às singularidades de cada um;
+e) Flexibilidade, a gestão flexível do currículo, dos espaços e dos tempos escolares, de modo que a ação educativa nos seus métodos, tempos, instrumentos e atividades possa responder às especificidades de cada um;
 
 f) Autodeterminação, o respeito pela autonomia pessoal, tomando em consideração não apenas as necessidades do aluno mas também os seus interesses e preferências, a expressão da sua identidade cultural e linguística, criando oportunidades para o exercício do direito de participação na tomada de decisões;
 
 g) Envolvimento parental, o direito dos pais ou encarregados de educação à participação e à informação relativamente a todos os aspetos do processo educativo do seu educando;
 
 h) Interferência mínima, a intervenção técnica e educativa deve ser desenvolvida exclusivamente pelas entidades e instituições cuja ação se revele necessária à efetiva promoção do desenvolvimento pessoal e educativo das crianças ou alunos e no respeito pela sua vida privada e familiar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14

@@ -39,3 +39,7 @@ f) Os estabelecimentos de educação especial com acordo de cooperação com o M
 4 - O docente de educação especial, no âmbito da sua especialidade, apoia, de modo colaborativo e numa lógica de corresponsabilização, os demais docentes do aluno na definição de estratégias de diferenciação pedagógica, no reforço das aprendizagens e na identificação de múltiplos meios de motivação, representação e expressão.
 
 5 - Para cumprir os objetivos da inclusão, cooperam, de forma complementar e sempre que necessário, os recursos da comunidade, nomeadamente da educação, da formação profissional, do emprego, da segurança social, da saúde e da cultura.
+
+6 - Compete ao Governo garantir os meios necessários para habilitar todos os trabalhadores com a formação específica gratuita de apoio à aprendizagem e à inclusão.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14

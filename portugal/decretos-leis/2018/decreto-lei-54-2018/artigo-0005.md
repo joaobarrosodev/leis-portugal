@@ -6,4 +6,6 @@
 
 3 - As linhas de atuação para a inclusão devem integrar um contínuo de medidas universais, seletivas e adicionais que respondam à diversidade das necessidades de todos e de cada um dos alunos.
 
-4 - As escolas devem, ainda, definir indicadores destinados a avaliar a eficácia das medidas referidas no número anterior.
+4 - As escolas devem, ainda, através das equipas multidisciplinares, definir indicadores destinados a avaliar a eficácia das medidas referidas no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14

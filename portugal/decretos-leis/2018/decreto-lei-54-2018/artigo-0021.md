@@ -1,6 +1,6 @@
 ###### Artigo 21.º — Relatório técnico-pedagógico
 
-1 - O relatório técnico-pedagógico é o documento que fundamenta a mobilização de medidas seletivas e ou adicionais de suporte à aprendizagem e à inclusão.
+1 - O relatório técnico-pedagógico é o documento que fundamenta a mobilização de medidas seletivas e ou adicionais de suporte à aprendizagem e à inclusão, e acompanha a criança ou o aluno em caso de mudança de escola.
 
 2 - O relatório técnico-pedagógico contém:
 
@@ -31,3 +31,5 @@ f) A articulação com os recursos específicos de apoio à inclusão definidos 
 9 - A implementação das medidas previstas no relatório técnico-pedagógico depende da concordância dos pais ou encarregados de educação.
 
 10 - O coordenador da implementação das medidas propostas no relatório técnico-pedagógico é o educador de infância, o professor titular de turma ou o diretor de turma, consoante o caso.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14

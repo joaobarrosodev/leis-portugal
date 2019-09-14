@@ -30,4 +30,20 @@ e) Promover a criação de ambientes estruturados, ricos em comunicação e inte
 
 f) Apoiar a organização do processo de transição para a vida pós-escolar.
 
-7 - Compete ao diretor da escola definir o espaço de funcionamento do centro de apoio à aprendizagem numa lógica de rentabilização dos recursos existentes na escola.
+7 - Compete ao diretor da escola definir os espaços de funcionamento do centro de apoio à aprendizagem numa lógica de rentabilização dos recursos existentes na escola.
+
+8 - A escola estabelece, em sede de regulamento interno, quanto ao centro de apoio à aprendizagem e às suas funções e abrangência, entre outros, os seguintes aspetos:
+
+a) A sua constituição e coordenação;
+
+b) Os locais e horário de funcionamento;
+
+c) Os recursos humanos e materiais existentes;
+
+d) As formas de concretização dos objetivos específicos de acordo com os n.ºs 2 e 6;
+
+e) As formas de articulação com os recursos humanos e materiais, dos saberes e competências da escola, designadamente no que respeita ao apoio e à avaliação das aprendizagens.
+
+9 - Para efeitos do disposto no número anterior, pode ser elaborado um regimento próprio, do qual constem as formas de medição do impacto do centro de apoio à aprendizagem na inclusão e aprendizagem de todos os alunos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 116/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/116-2019-124680588), em vigor a partir de 2019-09-14.
