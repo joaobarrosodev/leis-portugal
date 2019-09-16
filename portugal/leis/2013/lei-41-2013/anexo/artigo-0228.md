@@ -17,3 +17,7 @@
 8 - No caso previsto no número anterior, se a impossibilidade se dever a ausência do citando e se, na ocasião, for indicado ao distribuidor do serviço postal novo endereço do citando, devolvido o expediente, a secretaria repete a citação, enviando nova carta registada com aviso de receção para tal endereço.
 
 9 - No caso previsto no n.º 7, se a impossibilidade se dever a ausência do citando em parte incerta, devolvido o expediente, a secretaria dá cumprimento ao disposto no n.º 1 do artigo 236.º e, se for apurado novo endereço, repete a citação, enviando nova carta registada com aviso de receção para tal endereço.
+
+10 - A assinatura do funcionário judicial responsável pela elaboração da citação pode ser substituída por indicação do código identificador da citação, bem como do endereço do sítio eletrónico do Ministério da Justiça no qual, através da inserção do código, é possível confirmar a autenticidade da citação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

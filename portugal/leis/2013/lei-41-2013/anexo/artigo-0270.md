@@ -1,4 +1,4 @@
-###### Artigo 270.º — Suspensão por falecimento da parte
+###### Artigo 270.º — Suspensão por falecimento ou extinção da parte
 
 1 - Junto ao processo documento que prove o falecimento ou a extinção de qualquer das partes, suspende-se imediatamente a instância, salvo se já tiver começado a audiência de discussão oral ou se o processo já estiver inscrito em tabela para julgamento. Neste caso a instância só se suspende depois de proferida a sentença ou o acórdão.
 
@@ -7,3 +7,7 @@
 3 - São nulos os atos praticados no processo posteriormente à data em que ocorreu o falecimento ou extinção que, nos termos do n.º 1, devia determinar a suspensão da instância, em relação aos quais fosse admissível o exercício do contraditório pela parte que faleceu ou se extinguiu.
 
 4 - A nulidade prevista no número anterior fica, porém, suprida se os atos praticados vierem a ser ratificados pelos sucessores da parte falecida ou extinta.
+
+5 - A informação relativa ao falecimento ou à extinção de qualquer das partes pode igualmente ser transmitida ao processo, de forma automática e eletrónica, pelas bases de dados dos registos civil e comercial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

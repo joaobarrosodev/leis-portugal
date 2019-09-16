@@ -44,6 +44,8 @@
 
 [Artigo 9.º — Dever de recíproca correção](anexo/artigo-0009.md)
 
+[Artigo 9.º-A — Princípio da utilização de linguagem simples e clara](anexo/artigo-0009-a.md)
+
 ## Título II — Das espécies de ações
 
 [Artigo 10.º — Espécies de ações, consoante o seu fim](anexo/artigo-0010.md)
@@ -198,6 +200,8 @@
 
 [Artigo 72.º — Divórcio e separação](anexo/artigo-0072.md)
 
+[Artigo 72.º-A — Matéria sucessória](anexo/artigo-0072-a.md)
+
 [Artigo 73.º — Ação de honorários](anexo/artigo-0073.md)
 
 [Artigo 74.º — Regulação e repartição de avaria grossa](anexo/artigo-0074.md)
@@ -342,7 +346,7 @@
 
 [Artigo 131.º — Forma dos atos](anexo/artigo-0131.md)
 
-[Artigo 132.º — Tramitação eletrónica](anexo/artigo-0132.md)
+[Artigo 132.º — Processo eletrónico](anexo/artigo-0132.md)
 
 [Artigo 133.º — Língua a empregar nos atos](anexo/artigo-0133.md)
 
@@ -370,7 +374,7 @@
 
 [Artigo 144.º — Apresentação a juízo dos atos processuais](anexo/artigo-0144.md)
 
-[Artigo 145.º — Comprovativo do pagamento de taxa de justiça](anexo/artigo-0145.md)
+[Artigo 145.º — Comprovação do pagamento de taxa de justiça](anexo/artigo-0145.md)
 
 [Artigo 146.º — Suprimento de deficiências formais de atos das partes](anexo/artigo-0146.md)
 
@@ -404,7 +408,7 @@
 
 [Artigo 159.º — Composição de autos e termos](anexo/artigo-0159.md)
 
-[Artigo 160.º — Assinatura dos autos e dos termos](anexo/artigo-0160.md)
+[Artigo 160.º — Elaboração dos atos da secretaria](anexo/artigo-0160.md)
 
 [Artigo 161.º — Rubrica das folhas do processo](anexo/artigo-0161.md)
 
@@ -416,15 +420,15 @@
 
 [Artigo 164.º — Limitações à publicidade do processo](anexo/artigo-0164.md)
 
-[Artigo 165.º — Confiança do processo](anexo/artigo-0165.md)
+[Artigo 165.º — Confiança do suporte físico do processo](anexo/artigo-0165.md)
 
-[Artigo 166.º — Falta de restituição do processo dentro do prazo](anexo/artigo-0166.md)
+[Artigo 166.º — Falta de restituição do suporte físico do processo dentro do prazo](anexo/artigo-0166.md)
 
 [Artigo 167.º — Direito ao exame em consequência de disposição legal ou despacho judicial](anexo/artigo-0167.md)
 
 [Artigo 168.º — Dúvidas e reclamações](anexo/artigo-0168.md)
 
-[Artigo 169.º — Registo da entrega dos autos](anexo/artigo-0169.md)
+[Artigo 169.º — Registo da entrega do suporte físico do processo](anexo/artigo-0169.md)
 
 [Artigo 170.º — Dever de passagem de certidões](anexo/artigo-0170.md)
 
@@ -594,7 +598,7 @@
 
 [Artigo 243.º — Formalidades da citação edital por incerteza das pessoas](anexo/artigo-0243.md)
 
-[Artigo 244.º — Junção, ao processo, do edital e anúncio](anexo/artigo-0244.md)
+[Artigo 244.º — Registo da afixação do edital e publicação do anúncio](anexo/artigo-0244.md)
 
 [Artigo 245.º — Dilação](anexo/artigo-0245.md)
 
@@ -662,7 +666,7 @@
 
 [Artigo 269.º — Causas](anexo/artigo-0269.md)
 
-[Artigo 270.º — Suspensão por falecimento da parte](anexo/artigo-0270.md)
+[Artigo 270.º — Suspensão por falecimento ou extinção da parte](anexo/artigo-0270.md)
 
 [Artigo 271.º — Suspensão por falecimento ou impedimento do mandatário](anexo/artigo-0271.md)
 
@@ -1672,7 +1676,9 @@
 
 [Artigo 696.º — Fundamentos do recurso](anexo/artigo-0696.md)
 
-[Artigo 697.º — Prazo para a interposição](anexo/artigo-0697.md)
+[Artigo 696.º-A — Responsabilidade civil do Estado](anexo/artigo-0696-a.md)
+
+[Artigo 697.º — Regime do recurso](anexo/artigo-0697.md)
 
 [Artigo 698.º — Instrução do requerimento](anexo/artigo-0698.md)
 
@@ -1681,6 +1687,8 @@
 [Artigo 700.º — Julgamento da revisão](anexo/artigo-0700.md)
 
 [Artigo 701.º — Termos a seguir quando a revisão é procedente](anexo/artigo-0701.md)
+
+[Artigo 701.º-A — Pedido de indemnização contra o Estado](anexo/artigo-0701-a.md)
 
 [Artigo 702.º — Prestação de caução](anexo/artigo-0702.md)
 
@@ -1862,7 +1870,7 @@
 
 [Artigo 778.º — Penhora de direitos ou expectativas de aquisição](anexo/artigo-0778.md)
 
-[Artigo 779.º — Penhora de rendas, abonos, vencimentos ou salários](anexo/artigo-0779.md)
+[Artigo 779.º — Penhora de rendas, abonos, vencimentos, salários ou rendimentos periódicos](anexo/artigo-0779.md)
 
 [Artigo 780.º — Penhora de depósitos bancários](anexo/artigo-0780.md)
 
@@ -2040,7 +2048,7 @@
 
 [Artigo 850.º — Renovação da execução extinta](anexo/artigo-0850.md)
 
-[Artigo 851.º — Anulação da execução, por falta ou nulidade de citação do executado](anexo/artigo-0851.md)
+[Artigo 851.º — Anulação da execução em caso de revelia](anexo/artigo-0851.md)
 
 #### Secção VIII — Recursos
 
@@ -2053,6 +2061,8 @@
 ### Capítulo II — Do processo sumário
 
 [Artigo 855.º — Tramitação inicial](anexo/artigo-0855.md)
+
+[Artigo 855.º-A — Execução respeitante a obrigação emergente de contrato com cláusulas contratuais gerais](anexo/artigo-0855-a.md)
 
 [Artigo 856.º — Oposição à execução e à penhora](anexo/artigo-0856.md)
 
@@ -2596,12 +2606,168 @@
 
 [Artigo 1081.º — Decisão](anexo/artigo-1081.md)
 
+## Título XVI — Do processo de inventário
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+### Capítulo I — Disposições gerais
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1082.º — Função do inventário](anexo/artigo-1082.md)
+
+[Artigo 1083.º — Repartição de competências](anexo/artigo-1083.md)
+
+[Artigo 1084.º — Disposições reguladoras](anexo/artigo-1084.md)
+
+[Artigo 1085.º — Legitimidade](anexo/artigo-1085.md)
+
+[Artigo 1086.º — Representação por curador especial](anexo/artigo-1086.md)
+
+[Artigo 1087.º — Intervenção principal](anexo/artigo-1087.md)
+
+[Artigo 1088.º — Titulares de encargos da herança](anexo/artigo-1088.md)
+
+[Artigo 1089.º — Habilitação de interessados](anexo/artigo-1089.md)
+
+[Artigo 1090.º — Patrocínio judiciário obrigatório](anexo/artigo-1090.md)
+
+[Artigo 1091.º — Incidentes](anexo/artigo-1091.md)
+
+[Artigo 1092.º — Suspensão da instância](anexo/artigo-1092.md)
+
+[Artigo 1093.º — Outras questões prejudiciais](anexo/artigo-1093.md)
+
+[Artigo 1094.º — Cumulação de inventários](anexo/artigo-1094.md)
+
+[Artigo 1095.º — Exercício do direito de preferência](anexo/artigo-1095.md)
+
+[Artigo 1096.º — Exequibilidade das certidões](anexo/artigo-1096.md)
+
+### Capítulo II — Inventário destinado a fazer cessar a comunhão hereditária
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+#### Secção I — Fase inicial
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1097.º — Requerimento inicial apresentado por cabeça de casal](anexo/artigo-1097.md)
+
+[Artigo 1098.º — Relação de bens](anexo/artigo-1098.md)
+
+[Artigo 1099.º — Requerimento inicial apresentado por outro interessado](anexo/artigo-1099.md)
+
+[Artigo 1100.º — Despacho liminar e citação](anexo/artigo-1100.md)
+
+[Artigo 1101.º — Bens que não se encontrem em poder do requerente](anexo/artigo-1101.md)
+
+[Artigo 1102.º — Citação do cabeça de casal](anexo/artigo-1102.md)
+
+[Artigo 1103.º — Substituição do cabeça de casal](anexo/artigo-1103.md)
+
+#### Secção II — Oposições e verificação do passivo
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1104.º — Oposição, impugnação e reclamação](anexo/artigo-1104.md)
+
+[Artigo 1105.º — Tramitação subsequente](anexo/artigo-1105.md)
+
+[Artigo 1106.º — Verificação do passivo](anexo/artigo-1106.md)
+
+[Artigo 1107.º — Deliberação dos legatários ou donatários sobre o passivo](anexo/artigo-1107.md)
+
+[Artigo 1108.º — Insolvência da herança](anexo/artigo-1108.md)
+
+#### Secção III — Audiência prévia de interessados
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1109.º — Audiência prévia](anexo/artigo-1109.md)
+
+#### Secção IV — Saneamento do processo e conferência de interessados
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1110.º — Saneamento do processo e marcação da conferência de interessados](anexo/artigo-1110.md)
+
+[Artigo 1111.º — Assuntos a submeter à conferência de interessados](anexo/artigo-1111.md)
+
+[Artigo 1112.º — Partilha parcial com exclusão de interessados](anexo/artigo-1112.md)
+
+[Artigo 1113.º — Licitações](anexo/artigo-1113.md)
+
+[Artigo 1114.º — Avaliação](anexo/artigo-1114.md)
+
+[Artigo 1115.º — Pedidos de adjudicação de bens](anexo/artigo-1115.md)
+
+[Artigo 1116.º — Oposição ao excesso de licitação](anexo/artigo-1116.md)
+
+[Artigo 1117.º — Composição igualitária de quinhões de não licitantes](anexo/artigo-1117.md)
+
+#### Secção V — Incidente de inoficiosidade
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1118.º — Requerimento de redução de legados ou doações inoficiosas](anexo/artigo-1118.md)
+
+[Artigo 1119.º — Consequências da inoficiosidade](anexo/artigo-1119.md)
+
+#### Secção VI — Mapa da partilha e sentença homologatória
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1120.º — Mapa da partilha](anexo/artigo-1120.md)
+
+[Artigo 1121.º — Tornas](anexo/artigo-1121.md)
+
+[Artigo 1122.º — Sentença homologatória da partilha](anexo/artigo-1122.md)
+
+[Artigo 1123.º — Regime dos recursos](anexo/artigo-1123.md)
+
+[Artigo 1124.º — Entrega de bens antes do trânsito da sentença homologatória](anexo/artigo-1124.md)
+
+[Artigo 1125.º — Nova partilha](anexo/artigo-1125.md)
+
+#### Secção VII — Incidentes posteriores à sentença homologatória
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1126.º — Emenda da partilha](anexo/artigo-1126.md)
+
+[Artigo 1127.º — Anulação da partilha](anexo/artigo-1127.md)
+
+[Artigo 1128.º — Composição do quinhão ao herdeiro preterido](anexo/artigo-1128.md)
+
+[Artigo 1129.º — Partilha adicional](anexo/artigo-1129.md)
+
+#### Secção VIII — Custas
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1130.º — Responsabilidade pelas custas](anexo/artigo-1130.md)
+
+### Capítulo III — Partilha de bens em casos especiais
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
+
+[Artigo 1131.º — Justificação de ausência](anexo/artigo-1131.md)
+
+[Artigo 1132.º — Novos interessados](anexo/artigo-1132.md)
+
+[Artigo 1133.º — Separação, divórcio, declaração de nulidade ou anulação de casamento](anexo/artigo-1133.md)
+
+[Artigo 1134.º — Responsabilidade pelas custas](anexo/artigo-1134.md)
+
+[Artigo 1135.º — Separação de bens em casos especiais](anexo/artigo-1135.md)
+
 ## Livro VI — Do tribunal arbitral necessário
 
-[Artigo 1082.º — Regime do julgamento arbitral necessário](anexo/artigo-1082.md)
+[Artigo 1136.º — Regime do julgamento arbitral necessário](anexo/artigo-1136.md)
 
-[Artigo 1083.º — Nomeação dos árbitros - Árbitro de desempate](anexo/artigo-1083.md)
+[Artigo 1137.º — Nomeação dos árbitros e árbitro de desempate](anexo/artigo-1137.md)
 
-[Artigo 1084.º — Substituição dos árbitros - Responsabilidade dos remissos](anexo/artigo-1084.md)
+[Artigo 1138.º — Substituição dos árbitros e responsabilidade dos remissos](anexo/artigo-1138.md)
 
-[Artigo 1085.º — Aplicação das disposições relativas ao tribunal arbitral voluntário](anexo/artigo-1085.md)
+[Artigo 1139.º — Aplicação das disposições relativas ao tribunal arbitral necessário](anexo/artigo-1139.md)

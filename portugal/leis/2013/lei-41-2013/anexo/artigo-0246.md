@@ -1,6 +1,6 @@
 ###### Artigo 246.º — Citação de pessoas coletivas
 
-1 - Em tudo o que não estiver especialmente regulado na presente subsecção, à citação de pessoas coletivas aplica-se o disposto na subsecção anterior, com as necessárias adaptações.
+1 - Em tudo o que não estiver especialmente regulado na presente subsecção, à citação de pessoas coletivas aplica-se o disposto nas subsecções anteriores, com as necessárias adaptações.
 
 2 - A carta referida no n.º 1 do artigo 228.º é endereçada para a sede da citanda inscrita no ficheiro central de pessoas coletivas do Registo Nacional de Pessoas Coletivas.
 
@@ -10,4 +10,6 @@
 
 5 - O disposto nos n.os 3 e 4 não se aplica às citandas cuja inscrição no ficheiro central de pessoas coletivas do Registo Nacional de Pessoas Coletivas não seja obrigatória.
 
-> Nota: [Artigo 16.º, Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368) As alterações introduzidas nos n.ºs 6 a 12 e a revogação dos n.ºs 2,3 e 4 do presente artigo produzem efeitos na data em que produzem efeitos as disposições do diploma a que se refere o n.º 1 do artigo 230.º-A do Código.
+6 - Quando a citação for efetuada por via eletrónica, nos termos do n.º 5 do artigo 219.º, não é aplicável a dilação a que se refere o artigo anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

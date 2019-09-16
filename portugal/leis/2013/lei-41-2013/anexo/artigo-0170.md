@@ -10,4 +10,8 @@
 
 5 - As certidões eletrónicas previstas no presente artigo são documentos autênticos, nos mesmos termos e para os mesmos efeitos que as certidões em papel.
 
+6 - Sempre que a emissão de certidão seja efetuada oficiosamente pelo tribunal, deve ser feita em formato eletrónico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2017 - Diário da República n.º 115/2017, Série I de 2017-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2017-107522250), em vigor a partir de 2017-06-17

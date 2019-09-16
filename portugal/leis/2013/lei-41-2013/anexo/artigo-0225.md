@@ -4,7 +4,7 @@
 
 2 - A citação pessoal é feita mediante:
 
-a) Transmissão eletrónica de dados, nos termos definidos na portaria prevista no n.º 1 do artigo 132.º;
+a) Via eletrónica, nos termos definidos na portaria prevista no n.º 2 do artigo 132.º;
 
 b) Entrega ao citando de carta registada com aviso de receção, seu depósito, nos termos do n.º 5 do artigo 229.º, ou certificação da recusa de recebimento, nos termos do n.º 3 do mesmo artigo;
 
@@ -18,4 +18,4 @@ c) Contacto pessoal do agente de execução ou do funcionário judicial com o ci
 
 6 - A citação edital tem lugar quando o citando se encontre ausente em parte incerta, nos termos dos artigos 236.º e 240.º ou, quando sejam incertas as pessoas a citar, ao abrigo do artigo 243.º.
 
-> Nota: [Artigo 16.º, Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368) A alteração introduzida ao n.º 4 do presente artigo produz efeitos na data em que produzem efeitos as disposições do diploma a que se refere o n.º 1 do artigo 230.º-A do Código.
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

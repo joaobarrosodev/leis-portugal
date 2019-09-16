@@ -2,7 +2,7 @@
 
 1 - A audiência final de ações, incidentes e procedimentos cautelares é sempre gravada, devendo apenas ser assinalados na ata o início e o termo de cada depoimento, informação, esclarecimento, requerimento e respetiva resposta, despacho, decisão e alegações orais.
 
-2 - A gravação é efetuada em sistema sonoro, sem prejuízo de outros meios audiovisuais ou de outros processos técnicos semelhantes de que o tribunal possa dispor.
+2 - A gravação é efetuada em sistema vídeo ou sonoro, sem prejuízo de outros meios audiovisuais ou de outros processos técnicos semelhantes de que o tribunal possa dispor, devendo todos os intervenientes no ato ser informados da sua realização.
 
 3 - A gravação deve ser disponibilizada às partes, no prazo de dois dias a contar do respetivo ato.
 
@@ -17,3 +17,5 @@
 8 - A redação da ata incumbe ao funcionário judicial, sob a direção do juiz.
 
 9 - Em caso de alegada desconformidade entre o teor do que foi ditado e o ocorrido, são feitas consignar as declarações relativas à discrepância, com indicação das retificações a efetuar, após o que o juiz profere, ouvidas as partes presentes, decisão definitiva, sustentando ou modificando a redação inicial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

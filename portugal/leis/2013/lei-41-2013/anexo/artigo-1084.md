@@ -1,5 +1,7 @@
-###### Artigo 1084.º — Substituição dos árbitros - Responsabilidade dos remissos
+###### Artigo 1084.º — Disposições reguladoras
 
-1 - Em todos os casos em que, por qualquer razão, cessem as funções de um árbitro, procede-se à nomeação de outro, nos termos previstos na Lei da Arbitragem Voluntária, cabendo a nomeação, sempre que possível, a quem tiver nomeado o árbitro anterior.
+1 - Ao inventário destinado a fazer cessar a comunhão hereditária aplica-se o disposto no capítulo II.
 
-2 - Se a decisão não for proferida dentro do prazo, este é prorrogado por acordo das partes ou decisão do juiz, respondendo pelo prejuízo havido e incorrendo em multa os árbitros que injustificadamente tenham dada causa à falta; havendo nova falta, os limites da multa são elevados ao dobro.
+2 - Ao inventário destinado à realização dos demais fins previstos no artigo 1082.º aplica-se o disposto no capítulo III, e, em tudo o que não estiver especificamente regulado, o regime definido para o inventário destinado a fazer cessar a comunhão hereditária.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01

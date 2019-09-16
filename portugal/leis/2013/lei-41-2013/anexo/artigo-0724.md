@@ -44,4 +44,6 @@ a) Na data do pagamento da quantia inicialmente devida ao agente de execução a
 
 b) Quando aplicável, na data do pagamento da retribuição prevista no n.º 8 do artigo 749.º, nos casos em que este ocorra após a data referida na alínea anterior.
 
-7 - Aplicam-se ao disposto no número anterior os n.os 5 e 6 do artigo 552.º, com as devidas adaptações.
+7 - Aplicam-se ao disposto no número anterior os n.os 9 e 10 do artigo 552.º, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

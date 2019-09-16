@@ -4,6 +4,8 @@
 
 2 - Excetuam-se do disposto no número anterior as citações e notificações, os registos de penhora e os atos que se destinem a evitar dano irreparável.
 
-3 - Os atos das partes que impliquem a receção pelas secretarias judiciais de quaisquer articulados, requerimentos ou documentos devem ser praticados durante as horas de expediente dos serviços.
+3 - Os atos das partes podem ser praticados por via eletrónica ou através de telecópia em qualquer dia e independentemente da hora da abertura e do encerramento dos tribunais.
 
-4 - As partes podem praticar os atos processuais por transmissão eletrónica de dados ou através de telecópia, em qualquer dia e independentemente da hora da abertura e do encerramento dos tribunais.
+4 - Os atos das partes praticados por forma presencial junto do tribunal, nomeadamente a entrega de quaisquer articulados, requerimentos ou documentos, devem ser praticados durante as horas de expediente dos serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

@@ -1,8 +1,8 @@
 ###### Artigo 249.º — Notificações às partes que não constituam mandatário
 
-1 - Se a parte não tiver constituído mandatário, as notificações são feitas por carta registada, dirigida para a sua residência ou sede ou para o domicílio escolhido para o efeito de as receber, presumindo-se feita no 3.º dia posterior ao do registo ou no 1.º dia útil seguinte a esse, quando o não seja.
+1 - Se a parte não tiver constituído mandatário, as notificações são efetuadas nos termos previstos no n.º 5 do artigo 219.º, quando aplicável, ou por carta registada, dirigida para a sua residência ou sede ou para o domicílio escolhido para o efeito de as receber, presumindo-se, nestes casos, feita no terceiro dia posterior ao do registo da carta ou no primeiro dia útil seguinte a esse, quando o não seja.
 
-2 - A notificação não deixa de produzir efeito pelo facto de o expediente ser devolvido, desde que a remessa tenha sido feita para a residência ou a sede da parte ou para o domicílio escolhido para o efeito de a receber; nesse caso, ou no de a carta não ter sido entregue por ausência do destinatário, juntar-se-á ao processo o sobrescrito, presumindo-se a notificação feita no dia a que se refere a parte final do número anterior.
+2 - A notificação efetuada por carta registada não deixa de produzir efeito pelo facto de o expediente ser devolvido, desde que a remessa tenha sido feita para a residência ou a sede da parte ou para o domicílio escolhido para o efeito de a receber; nesse caso, ou no de a carta não ter sido entregue por ausência do destinatário, juntar-se-á ao processo o sobrescrito, presumindo-se a notificação feita no dia a que se refere a parte final do número anterior.
 
 3 - Excetua-se o réu que se haja constituído em situação de revelia absoluta, que apenas passa a ser notificado após ter praticado qualquer ato de intervenção no processo, sem prejuízo do disposto no n.º 5.
 
@@ -10,4 +10,6 @@
 
 5 - As decisões finais são sempre notificadas desde que a residência ou sede da parte seja conhecida no processo.
 
-> Nota: [Artigo 16.º, Decreto-Lei n.º 87/2024 - Diário da República n.º 216/2024, Série I de 2024-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2024-895836368) A alteração introduzida ao n.º 2 do presente artigo produz efeitos na data em que produzem efeitos as disposições do diploma a que se refere o n.º 1 do artigo 230.º-A do Código.
+6 - Sem prejuízo do disposto nos n.os 3 e 4, a notificação considera-se ainda efetuada, em qualquer circunstância, quando o notificando proceda à consulta eletrónica do processo, nos termos previstos na portaria prevista no n.º 2 do artigo 132.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16

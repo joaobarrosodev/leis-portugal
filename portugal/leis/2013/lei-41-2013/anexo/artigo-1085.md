@@ -1,3 +1,17 @@
-###### Artigo 1085.º — Aplicação das disposições relativas ao tribunal arbitral voluntário
+###### Artigo 1085.º — Legitimidade
 
-Em tudo o que não vai especialmente regulado observa-se, na parte aplicável, o disposto na Lei da Arbitragem Voluntária.
+1 - Têm legitimidade para requerer que se proceda a inventário e para nele intervirem, como partes principais, em todos os atos e termos do processo:
+
+a) Os interessados diretos na partilha e o cônjuge meeiro ou, no caso da alínea b) do artigo 1082.º, os interessados na elaboração da relação dos bens;
+
+b) O Ministério Público, quando a herança seja deferida a menores, maiores acompanhados ou ausentes em parte incerta.
+
+2 - Podem intervir num processo de inventário pendente:
+
+a) Quando haja herdeiros legitimários, os legatários e os donatários, nos atos, termos e diligências suscetíveis de influir no cálculo ou determinação da legítima e de implicar eventual redução das respetivas liberalidades;
+
+b) Os credores da herança e os legatários, nas questões relativas à verificação e satisfação dos seus direitos;
+
+c) O Ministério Público, para o exercício das competências que lhe estão atribuídas na lei.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01

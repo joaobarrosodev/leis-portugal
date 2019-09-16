@@ -2,6 +2,8 @@
 
 1 - Os autos e termos lavrados na secretaria devem conter a menção dos elementos essenciais e da data e lugar da prática do ato a que respeitem.
 
-2 - Os atos de secretaria que não sejam praticados por meios eletrónicos, nos termos definidos na portaria prevista no n.º 1 do artigo 132.º, não devem conter espaços em branco que não sejam inutilizados, nem entrelinhas, rasuras ou emendas que não sejam devidamente ressalvadas.
+2 - (Revogado)
 
-3 - O processo será autuado de modo a facilitar a inclusão das peças que nele são sucessivamente incorporadas e a impedir o seu extravio, observando-se o disposto nos diplomas regulamentares.
+3 - (Revogado)
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 97/2019 - Diário da República n.º 142/2019, Série I de 2019-07-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/97-2019-123513819), em vigor a partir de 2019-09-16
