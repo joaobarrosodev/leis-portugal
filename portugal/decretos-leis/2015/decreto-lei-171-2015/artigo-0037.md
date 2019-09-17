@@ -4,8 +4,10 @@
 
 2 - Excetuam-se do disposto no número anterior as amostras históricas representativas do universo da informação e ainda as que, pela sua dimensão, complexidade e valor técnico-científico ou sociológico, devam ser preservadas.
 
-3 - A documentação recebida nos serviços de identificação criminal e nos demais postos de atendimento no âmbito do processo de emissão de certificados solicitada por pessoas singulares ou coletivas, ou precedendo a sua autorização, pode ser destruída após o decurso do prazo de validade dos certificados a que se referiam, com dispensa de qualquer formalidade.
+3 - A documentação recebida nos serviços de identificação criminal e nos demais postos de atendimento no âmbito do processo de emissão de códigos de acesso ao registo criminal ou ao registo de contumazes, ou de certificados, solicitada por pessoas singulares ou coletivas, ou precedendo a sua autorização, pode ser destruída após o decurso dos períodos de vigência dos códigos de acesso ou de validade dos certificados a que se refere, com dispensa de qualquer formalidade.
 
 4 - A documentação recebida nos serviços de identificação criminal no âmbito do exercício das suas competências que contenha informação de identificação criminal comprovativa de alterações da informação em registo, ou da respetiva veracidade, é arquivada com referência ao titular da informação a que se reporte e mantida durante o prazo de manutenção do respetivo registo, sendo destruída após a sua eliminação.
 
 5 - A restante documentação recebida nos serviços de identificação criminal pode ser destruída decorridos três anos após a respetiva receção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2019 - Diário da República n.º 158/2019, Série I de 2019-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2019-124044666), em vigor a partir de 2019-09-17

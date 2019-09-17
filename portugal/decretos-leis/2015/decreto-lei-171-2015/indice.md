@@ -40,7 +40,7 @@
 
 ### Capítulo V — Acesso à informação em registo
 
-[Artigo 15.º — Conhecimento da informação](artigo-0015.md)
+[Artigo 15.º — Concretização do acesso à informação](artigo-0015.md)
 
 [Artigo 16.º — Acesso à informação por entidades legalmente habilitadas](artigo-0016.md)
 
@@ -48,19 +48,23 @@
 
 [Artigo 18.º — Informação sobre contumácia](artigo-0018.md)
 
-[Artigo 19.º — Acesso à informação pelo próprio titular da informação ou por seu representante](artigo-0019.md)
+[Artigo 19.º — Acesso à informação pelo titular da informação ou por seu representante](artigo-0019.md)
 
-[Artigo 20.º — Apresentação pessoal do pedido](artigo-0020.md)
+[Artigo 19.º-A — Acesso à informação do registo de medidas tutelares educativas](artigo-0019-a.md)
 
-[Artigo 21.º — Requisitos do acesso à informação pelo próprio](artigo-0021.md)
+[Artigo 20.º — Apresentação pessoal do pedido de código de acesso](artigo-0020.md)
 
-[Artigo 22.º — Acesso à informação por representante do titular da informação](artigo-0022.md)
+[Artigo 21.º — Requisitos do pedido de código de acesso apresentado pelo próprio](artigo-0021.md)
+
+[Artigo 22.º — Pedido de código de acesso apresentado por representante](artigo-0022.md)
 
 [Artigo 23.º — Residentes do estrangeiro](artigo-0023.md)
 
-[Artigo 24.º — Requisitos do acesso à informação relativa a pessoa coletiva ou entidade equiparada](artigo-0024.md)
+[Artigo 24.º — Requisitos do pedido de código de acesso de pessoa coletiva ou entidade equiparada](artigo-0024.md)
 
-[Artigo 25.º — Requisitos do acesso à informação relativa a pessoa coletiva ou entidade equiparada por um terceiro autorizado](artigo-0025.md)
+[Artigo 25.º — Requisitos do pedido de código de acesso apresentado por um terceiro autorizado](artigo-0025.md)
+
+[Artigo 25.º-A — Cancelamento do código de acesso ao registo criminal ou ao registo de contumazes](artigo-0025-a.md)
 
 [Artigo 26.º — Acesso à informação do registo de contumazes por terceiros](artigo-0026.md)
 
@@ -70,7 +74,7 @@
 
 ### Capítulo VI — Direito de acesso aos dados em registo
 
-[Artigo 29.º — Certificado de acesso ao registo](artigo-0029.md)
+[Artigo 29.º — Certificado de acesso aos dados em registo](artigo-0029.md)
 
 ### Capítulo VII — Outras disposições reguladoras do sistema de informação
 

@@ -1,6 +1,6 @@
-###### Artigo 22.º — Acesso à informação por representante do titular da informação
+###### Artigo 22.º — Pedido de código de acesso apresentado por representante
 
-1 - Podem pedir a emissão de um certificado do registo criminal ou de um certificado de contumácia, em nome ou no interesse do próprio titular da informação:
+1 - Podem pedir um código de acesso ao registo criminal ou ao registo de contumazes em nome ou no interesse do próprio titular da informação:
 
 a) Os ascendentes de titular menor;
 
@@ -8,14 +8,16 @@ b) O tutor ou curador de titular incapaz;
 
 c) Qualquer terceiro expressamente autorizado por escrito para esse ato pelo titular.
 
-2 - Os requerentes mencionados nas alíneas a) e b) do número anterior devem provar a qualidade em que efetuam o pedido, comprovar os dados de identificação do titular da informação através da apresentação do seu cartão do cidadão ou bilhete de identidade, ou de outro documento de identificação idóneo para esse efeito, e indicar a finalidade a que se destina o certificado.
+2 - Os requerentes mencionados nas alíneas a) e b) do número anterior devem provar a qualidade em que efetuam o pedido, comprovar os dados de identificação do titular da informação através da apresentação do seu cartão do cidadão ou bilhete de identidade, ou de outro documento de identificação idóneo para esse efeito, indicar a finalidade a que se destina o acesso ao registo e o prazo escolhido para a vigência do código de acesso.
 
-3 - Um terceiro autorizado a efetuar o pedido de certificado pelo titular da informação deve apresentar declaração deste, assinada em conformidade com o documento que for apresentado, onde conste:
+3 - Um terceiro autorizado pelo titular da informação a efetuar o pedido de código de acesso ao registo criminal ou ao registo de contumazes deve apresentar declaração deste, assinada em conformidade com o documento que for apresentado, onde conste:
 
 a) O nome completo do titular da informação e o número do seu cartão do cidadão ou bilhete de identidade, ou de outro documento de identificação idóneo;
 
 b) O nome completo e o número do cartão do cidadão ou bilhete de identidade, ou de outro documento de identificação idóneo, da pessoa autorizada;
 
-c) A declaração de que autoriza o pedido de emissão de certificado, com menção da finalidade a que este se destina.
+c) A declaração de que autoriza o pedido de um código de acesso ao seu registo criminal ou ao seu registo de contumazes, com menção da finalidade a que se destina o acesso e do prazo de vigência do código de acesso.
 
 4 - Além da declaração mencionada no número anterior, o terceiro autorizado deve apresentar o seu documento de identificação mencionado na declaração de autorização, bem como o documento de identificação do titular da informação comprovativo do teor da sua assinatura e dos respetivos dados de identificação, ou a sua cópia certificada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 115/2019 - Diário da República n.º 158/2019, Série I de 2019-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/115-2019-124044666), em vigor a partir de 2019-09-17
