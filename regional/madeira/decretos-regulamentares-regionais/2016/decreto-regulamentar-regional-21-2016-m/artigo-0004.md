@@ -1,8 +1,8 @@
 ###### Artigo 4.º — Atribuições
 
-1 - São atribuições da DRE:
+1 - Na prossecução da sua missão, são atribuições da DRE:
 
-a) Apoiar a Secretaria Regional dos Assuntos Parlamentares e Europeus na formulação e concretização das políticas relativas às estradas regionais e acompanhar a execução das medidas delas decorrentes;
+a) Apoiar a Secretaria Regional dos Equipamentos e Infraestruturas na formulação e concretização das políticas relativas às estradas regionais e acompanhar a execução das medidas delas decorrentes;
 
 b) Estudar, propor a implementação de medidas e definir normas técnicas de atuação que contribuam para a realização dos seus objetivos, nomeadamente, para o desenvolvimento, modernização e qualidade das estradas regionais;
 
@@ -24,8 +24,10 @@ j) Programar, promover e executar as ações necessárias à formação dos recu
 
 k) Promover as ações necessárias relativas ao aproveitamento e desenvolvimento dos recursos patrimoniais e financeiros afetos aos serviços da DRE;
 
-l) Assegurar, na área da engenharia, o acompanhamento permanente da execução dos planos operacionais referentes às concessões rodoviárias;
+l) Promover e assegurar o apoio técnico ao Secretário Regional dos Equipamentos e Infraestruturas na definição das orientações na Concessionária de Estradas, VIAEXPRESSO da Madeira, S. A., e na VIALITORAL - Concessões Rodoviárias da Madeira, S. A., empresas participadas integradas no setor empresarial da Região Autónoma da Madeira;
 
 m) Utilizar e administrar os bens de domínio público ou privado da Região Autónoma da Madeira afetos a título permanente ou provisório, à sua atividade.
 
 2 - Para os efeitos da alínea j) do n.º 1 do presente artigo, podem ser celebrados protocolos, com vista à realização de ações de formação, sem prejuízo da competência própria da DRE para promover formação ao pessoal dos seus serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 7/2019/M - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2019-124793108), em vigor a partir de 2019-09-19

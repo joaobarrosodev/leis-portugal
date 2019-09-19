@@ -30,4 +30,6 @@
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Mapa de cargos dirigentes a que se refere o artigo 7.º](anexo-i/anexo.md)
