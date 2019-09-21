@@ -4,6 +4,8 @@
 
 ### Capítulo I — Objectivo e âmbito pessoal
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 [Artigo 1.º — Objectivo](artigo-0001.md)
 
 [Artigo 2.º — Âmbito pessoal](artigo-0002.md)
@@ -14,7 +16,11 @@
 
 ### Capítulo II — Âmbito material
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 #### Secção I — Disposições gerais e comuns
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
 
 [Artigo 5.º — Esquema de prestações](artigo-0005.md)
 
@@ -40,6 +46,8 @@
 
 #### Secção II — Prestação complementares de invalidez
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 [Artigo 16.º — Condições de atribuição](artigo-0016.md)
 
 [Artigo 17.º — Verificação da incapacidade](artigo-0017.md)
@@ -54,6 +62,8 @@
 
 #### Secção III — Prestações complementares de velhice
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 [Artigo 22.º — Condições de atribuição](artigo-0022.md)
 
 [Artigo 23.º — Montante das prestações](artigo-0023.md)
@@ -62,7 +72,11 @@
 
 #### Secção IV — Prestações complementares por morte
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 ##### Subsecção I — Subsídio de morte
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
 
 > Revogado pelo/a Artigo 5.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01
 
@@ -78,6 +92,8 @@
 
 ##### Subsecção II — Prestações complementares de sobrevivência
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 [Artigo 30.º — Prazo de garantia](artigo-0030.md)
 
 [Artigo 31.º — Titulares do direito](artigo-0031.md)
@@ -90,6 +106,8 @@
 
 #### Secção V — Prestações pecuniárias de apoio social
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 > Revogado pelo/a Artigo 5.º do/a [Portaria n.º 12/2017 - Diário da República n.º 6/2017, Série I de 2017-01-09](https://diariodarepublica.pt/dr/detalhe/portaria/12-2017-105726272), em vigor a partir de 2017-01-10, produz efeitos a partir de 2017-01-01
 
 [Artigo 35.º — Condições de atribuição](artigo-0035.md)
@@ -98,6 +116,8 @@
 
 #### Secção VI — Processamento das prestações
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 [Artigo 37.º — Requerimento](artigo-0037.md)
 
 [Artigo 38.º — Legitimidade para requerer](artigo-0038.md)
@@ -105,6 +125,8 @@
 [Artigo 39.º — Organização do processo](artigo-0039.md)
 
 ### Capítulo III — Gestão financeira
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
 
 [Artigo 40.º — Receitas do Fundo](artigo-0040.md)
 
@@ -121,6 +143,8 @@
 [Artigo 46.º — Avaliação da gestão](artigo-0046.md)
 
 ### Capítulo IV — Participação
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
 
 [Artigo 47.º — Conselho consultivo](artigo-0047.md)
 
@@ -141,6 +165,8 @@
 [Artigo 55.º — Representantes do Fundo nas comissões de apuramento dos casinos](artigo-0055.md)
 
 ### Capítulo IV — Disposições finais
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
 
 [Artigo 56.º — Revisão](artigo-0056.md)
 

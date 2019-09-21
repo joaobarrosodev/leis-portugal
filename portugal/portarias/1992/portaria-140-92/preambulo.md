@@ -1,3 +1,7 @@
+Portaria n.º 140/92
+
+de 4 de Março
+
 Em cumprimento do disposto nas alíneas a) e b) do n.º 1 do Despacho n.º 8/SESS/90, publicado no Diário da República, 2.ª série, n.º 53, de 5 de Março de 1990, foram elaborados os estudos de natureza actuarial, jurídica e social referentes à situação financeira do Fundo Especial de Segurança Social dos Profissionais de Banca dos Casinos.
 
 Na sequência das conclusões a que se chegou, foram inventariadas as alterações consideradas necessárias ou aconselháveis para a estabilização financeira do Fundo e a garantia dos direitos dos seus beneficiários, pensionistas e activos, sobretudo na perspectiva de médio e de longo prazos.
@@ -23,5 +27,3 @@ Assinada em 30 de Janeiro de 1992.
 O Secretário de Estado da Segurança Social, José Luís Campos Vieira de Castro.
 
 Regulamento do Fundo Especial de Segurança Social dos Profissionais de Banca dos Casinos
-
-> Retificado pelo/a [Declaração de Rectificação n.º 51/92 - Diário da República n.º 100/1992, 2º Suplemento, Série I-B de 1992-04-30](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/51-1992-515795), em vigor a partir de 1992-03-09

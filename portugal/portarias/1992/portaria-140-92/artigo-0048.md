@@ -20,6 +20,8 @@ g) Um elemento a designar pelos pensionistas.
 
 3 - O conselho consultivo terá um vice-presidente, escolhido pelo próprio conselho de entre os seus membros, o qual substituirá o presidente nas suas faltas e impedimentos.
 
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 324/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/324-2019-124879310), em vigor a partir de 2019-09-21, produz efeitos a partir de 2019-05-31
+
 > Alterado pelo/a [Portaria n.º 101/94 - Diário da República n.º 33/1994, Série I-B de 1994-02-09](https://diariodarepublica.pt/dr/detalhe/portaria/101-1994-522234), em vigor a partir de 1994-02-14
 
 > Alterado pelo/a [Portaria n.º 96/93 - Diário da República n.º 20/1993, Série I-B de 1993-01-25](https://diariodarepublica.pt/dr/detalhe/portaria/96-1993-602508), em vigor a partir de 1993-01-30
