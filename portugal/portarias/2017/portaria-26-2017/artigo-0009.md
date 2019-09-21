@@ -26,4 +26,8 @@ a) «Vinho Sem Álcool», a bebida que apresente um título alcoométrico volúm
 
 b) «Vinho Parcialmente Desalcoolizado», a bebida que tenha sido obtida exclusivamente a partir de vinhos submetidos a tratamentos específicos de desalcoolização e apresente um título alcoométrico volúmico adquirido superior a 0,5 % vol. e inferior ao título alcoométrico adquirido estabelecido para a categoria do produto em causa.
 
+3 - As menções obrigatórias, com exceção da marca, do lote e dos alergénios, devem ser inscritas no mesmo campo visual, no recipiente, de modo a poderem ser lidas simultaneamente, sem necessidade de o rodar, e devem apresentar-se em carateres indeléveis e distinguir-se claramente de outras indicações escritas.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 325/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/325-2019-124879311), em vigor a partir de 2019-09-21, produz efeitos a partir de 2017-01-14
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 130/2018 - Diário da República n.º 89/2018, Série I de 2018-05-09](https://diariodarepublica.pt/dr/detalhe/portaria/130-2018-115251292), em vigor a partir de 2018-05-10

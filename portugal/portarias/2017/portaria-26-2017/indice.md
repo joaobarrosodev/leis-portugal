@@ -36,7 +36,9 @@
 
 [Artigo 14.º — Designativos de Qualidade](artigo-0014.md)
 
-[Artigo 15.º — Menções específicas «Carcavelos», «Setúbal», «DoTejo» e «Moscatel do Douro»](artigo-0015.md)
+[Artigo 14.º-A — Indicação do envelhecimento](artigo-0014-a.md)
+
+[Artigo 15.º — Menções específicas para vinhos licorosos com DO](artigo-0015.md)
 
 [Artigo 16.º — Menções relativas a métodos de produção](artigo-0016.md)
 
@@ -67,3 +69,5 @@
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
 [Assinatura](assinatura.md)
+
+[Anexo — (a que se refere o artigo 14.º-A)](anexo/anexo.md)

@@ -51,3 +51,9 @@ a) «Três Estrelas/***» ou «Very Superior /VS», menção reservada para agua
 b) «Very Superior Old Pale/VSOP» ou «Reserva», menção reservada para aguardentes vínicas sujeitas a um envelhecimento não inferior a 4 anos;
 
 c) «Extra» ou «Extra Old/XO», menção reservada para aguardentes vínicas sujeitas a um envelhecimento não inferior a 5 anos.
+
+5 - As menções tradicionais previstas no n.º 4 do presente artigo, que constem de marcas registadas previamente à entrada em vigor da presente portaria, podem ser utilizadas nos casos em que a bebida espirituosa não beneficie de DO ou IG, desde que o tempo de envelhecimento não seja inferior a mais de um ano relativamente às regras nela estabelecidas.
+
+6 - O disposto no número anterior é aplicável aos casos em que menções tradicionais referidas no n.º 4 do presente artigo sejam utilizadas, comprovadamente, pelo menos, desde 1 de janeiro de 1996, quando associadas a uma determinada bebida espirituosa e marca registada.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 325/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/portaria/325-2019-124879311), em vigor a partir de 2019-09-21, produz efeitos a partir de 2017-01-14
