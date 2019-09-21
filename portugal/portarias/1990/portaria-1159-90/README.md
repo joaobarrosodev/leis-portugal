@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1990-11-27 | Portaria n.º 1159/90 |
+| 2019-09-21 | Portaria n.º 355/2004 e mais 1 ato |
