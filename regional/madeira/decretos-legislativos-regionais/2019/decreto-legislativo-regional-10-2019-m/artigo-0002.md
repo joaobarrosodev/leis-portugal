@@ -18,9 +18,13 @@ c) [...]
 
 d) [...]
 
-e) Gestão de resíduos em regime de alta, incluindo as operações de valorização e eliminação de resíduos, nomeadamente transferência, triagem, valorização orgânica e energética, bem como outras formas de tratamento, e o envio ou deposição em destino final;
+e) [...]
 
-f) Gestão de resíduos em regime de baixa, incluindo recolha seletiva e indiferenciada.
+f) [...]
+
+g) Gestão de resíduos em regime de alta, incluindo as operações de valorização e eliminação de resíduos, nomeadamente transferência, triagem, valorização orgânica e energética, bem como outras formas de tratamento, e o envio ou deposição em destino final;
+
+h) Gestão de resíduos em regime de baixa, incluindo recolha seletiva e indiferenciada.
 
 Artigo 4.º
 
@@ -123,3 +127,5 @@ w) [Anterior alínea u).]
 x) [Anterior alínea v).]
 
 2 - [...]»
+
+> Alterado pelo/a [Declaração de Retificação n.º 44/2019](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/44-2019-124917022), publicado em 2019-09-23.
