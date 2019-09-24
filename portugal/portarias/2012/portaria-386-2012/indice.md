@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — ESTATUTOS DO INSTITUTO NACIONAL DA PROPRIEDADE INDUSTRIAL, I. P.
 
 [Artigo 1.º — Estrutura](anexo/artigo-0001.md)
@@ -21,3 +23,5 @@
 [Artigo 5.º — Direção de Relações Externas e Assuntos Jurídicos](anexo/artigo-0005.md)
 
 [Artigo 6.º — Direção de Organização e Gestão](anexo/artigo-0006.md)
+
+[Artigo 7.º — Direção de Extinção de Direitos](anexo/artigo-0007.md)

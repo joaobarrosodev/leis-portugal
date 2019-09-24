@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-11-29 | Portaria n.º 386/2012 |
+| 2019-09-24 | Portaria n.º 326/2019 |
