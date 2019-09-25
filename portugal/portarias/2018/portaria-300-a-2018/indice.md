@@ -28,4 +28,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — (a que se refere o n.º 2 do artigo 3.º)](anexo-i/anexo.md)
+[Anexo I — (a que se refere o n.º 2 do artigo 3.º)](anexo-i/anexo.md)
+
+[Anexo II](anexo-ii/anexo.md)

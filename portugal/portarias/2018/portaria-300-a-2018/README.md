@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2018-11-22 | Portaria n.º 300-A/2018 |
 | 2018-11-23 | Declaração de Retificação n.º 38-A/2018 |
+| 2019-09-25 | Portaria n.º 328/2019 |
