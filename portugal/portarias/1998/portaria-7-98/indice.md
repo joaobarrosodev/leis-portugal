@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Celebração do contrato de arrendamento](artigo-0015.md)
 
-[Artigo 16.º — Fixação de renda](artigo-0016.md)
+[Artigo 16.º — Fixação de Renda](artigo-0016.md)
 
 [Anexo A](anexo-a/anexo.md)
 
