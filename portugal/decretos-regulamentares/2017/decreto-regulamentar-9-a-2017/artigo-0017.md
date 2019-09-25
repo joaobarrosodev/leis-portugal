@@ -1,11 +1,13 @@
-###### Artigo 17.º — Diligências prévias
+###### Artigo 17.º — Iniciativa oficiosa
 
-1 - Sempre que os prédios não estiverem descritos, ou estando, não tiverem registo de aquisição, de reconhecimento de direito de propriedade ou de mera posse em vigor, os titulares da inscrição matricial são notificados pela AT e no seu domicílio fiscal para, no prazo de 90 dias e através do BUPi:
+1 - Sempre que os prédios não estiverem descritos, ou, estando, não tiverem registo de aquisição, de reconhecimento de direito de propriedade ou de mera posse em vigor, os titulares da inscrição matricial são notificados pelo Centro de Coordenação Técnica no seu domicílio fiscal para, no prazo de 90 dias:
 
-a) Apresentar os documentos comprovativos do seu direito e, quando se trate de prédio inscrito na matriz não cadastral, obter a RGG do prédio; ou
+a) Promover o procedimento especial de registo nos termos do disposto no artigo seguinte e, quando se trate de prédio inscrito na matriz não cadastral, obter previamente a RGG do prédio; ou
 
 b) Declarar a quem pertence o prédio.
 
-2 - Se o notificado, no prazo indicado, não obtiver a RGG ou, tendo-a obtido, não apresentar os documentos comprovativos do seu direito, é efetuada nova notificação com o conteúdo previsto nas alíneas a) e b) do número anterior, na parte aplicável, para no prazo de 30 dias se pronunciar.
+2 - Se o notificado nada disser no prazo indicado, o Centro de Coordenação Técnica procede a nova notificação com o conteúdo previsto nas alíneas a) e b) do número anterior para, no prazo de 30 dias, se pronunciar, sob cominação de se iniciar o procedimento de reconhecimento de prédio sem dono conhecido previsto no Decreto-Lei n.º 15/2019, de 21 de janeiro.
 
 3 - Se o notificado declarar que não é o proprietário do prédio mas indicar a quem o mesmo pertence, nos termos da alínea b) do n.º 1, notifica-se a pessoa identificada.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2019-124879307), em vigor a partir de 2019-09-25, produz efeitos a partir de 2018-11-01

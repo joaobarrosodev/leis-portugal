@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-11-03 | Decreto Regulamentar n.º 9-A/2017 |
+| 2019-09-25 | Decreto Regulamentar n.º 4/2019 |

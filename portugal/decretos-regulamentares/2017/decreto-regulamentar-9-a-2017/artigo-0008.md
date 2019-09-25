@@ -12,6 +12,8 @@ c) A identificação de áreas geográficas de atuação do técnico para efeito
 
 d) A submissão de documento comprovativo das habilitações exigidas no n.º 2 do artigo 8.º da Lei n.º 78/2017, de 17 de agosto, emitido pela entidade competente.
 
-3 - O registo do técnico dá acesso a funcionalidades do BUPi, nomeadamente à ferramenta de RGG, à sua área reservada, que inclui, entre outros, todos os procedimentos por si efetuados e a consulta do respetivo estado, bem como a todas as poligonais das RGG existentes no BUPi.
+3 - Após a sua validação, o registo do técnico dá acesso a funcionalidades do BUPi, nomeadamente à ferramenta de RGG e à sua área reservada, que inclui, entre outros, todos os procedimentos por si efetuados e a consulta do respetivo estado, bem como todos os polígonos das RGG existentes no BUPi.
 
 4 - Nos casos de dispensa de técnico habilitado, a inscrição do responsável é feita pelo respetivo serviço, aplicando-se com as devidas adaptações os números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 4/2019 - Diário da República n.º 181/2019, Série I de 2019-09-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/4-2019-124879307), em vigor a partir de 2019-09-25, produz efeitos a partir de 2018-11-01
