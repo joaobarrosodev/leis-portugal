@@ -4,7 +4,9 @@
 
 Despesas elegíveis
 
-1 - Elaboração ou revisão de estudos e projetos e de ações de consultoria, designadamente jurídica, económica, arqueológica e ambiental, desde 1 de janeiro de 2014, bem como o acompanhamento, assistência técnica e fiscalização das obras, até ao limite de 5 % da despesa elegível total da operação.
+1.1 - Elaboração ou revisão de estudos e projetos e de ações de consultoria, designadamente jurídica, económica, arqueológica e ambiental, desde 1 de janeiro de 2014, até ao limite de 5 % da despesa elegível total da operação.
+
+1.2 - Acompanhamento, assistência técnica e fiscalização das obras, até ao limite de 5 % da despesa elegível total da operação.
 
 2 - Execução de obras, incluindo:
 
@@ -73,3 +75,5 @@ Despesas não elegíveis
 26 - As transações puramente financeiras são igualmente consideradas não elegíveis.
 
 27 - Trabalhos de «manutenção periódica» nem reparações. Entende-se por «manutenção periódica» as reparações pontuais de canais e condutas, incluindo a respetiva limpeza e revestimento, a substituição de equipamento hidráulico obsoleto (em fim de vida útil), a substituição de peças de motores e bombas, etc.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 327/2019 - Diário da República n.º 183/2019, Série I de 2019-09-24](https://diariodarepublica.pt/dr/detalhe/portaria/327-2019-124952001), em vigor a partir de 2019-09-25, produz efeitos a partir de 2019-01-30
