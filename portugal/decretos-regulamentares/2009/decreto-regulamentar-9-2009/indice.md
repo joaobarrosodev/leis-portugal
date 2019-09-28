@@ -17,3 +17,7 @@
 [Artigo 7.º — Regiões Autónomas](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
