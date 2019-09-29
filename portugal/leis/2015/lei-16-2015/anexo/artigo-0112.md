@@ -18,4 +18,6 @@ c) Se verifique que a entidade gestora não cumpre o disposto no presente Regime
 
 4 - A CMVM informa imediatamente as autoridades competentes dos Estados membros de acolhimento da entidade gestora das alterações em relação às quais não se oponha.
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

@@ -1,4 +1,4 @@
-###### Artigo 79.º-C — Abordagem baseada nos compromissos no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.
+###### Artigo 79.º-C — Abordagem baseada nos compromissos no âmbito da gestão de OICVM e de OIAVM
 
 1 - Quando é utilizada a abordagem baseada nos compromissos para o cálculo da exposição global, as entidades gestoras de OICVM e as entidades gestoras de OIAVM aplicam esta abordagem a todas as posições em instrumentos financeiros derivados, incluindo os instrumentos financeiros derivados incorporados utilizados tanto no âmbito da política de investimento de OICVM ou OIAVM, para efeitos de cobertura do risco, como para realização de objetivos de investimento.
 
@@ -11,5 +11,7 @@
 5 - Sempre que o uso de instrumentos financeiros derivados não gerar uma exposição adicional para os OICVM ou OIAVM, a exposição subjacente não tem de ser incluída no cálculo dos compromissos.
 
 6 - Quando é utilizada a abordagem baseada nos compromissos, os empréstimos de valores mobiliários contraídos por conta de OICVM ou OIAVM não têm de ser incluídos no cálculo da exposição global.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

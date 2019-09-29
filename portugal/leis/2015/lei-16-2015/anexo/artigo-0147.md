@@ -2,13 +2,13 @@
 
 1 - Sem prejuízo do disposto no n.º 1 do artigo 141.º, a entidade responsável pela gestão não pode realizar por conta dos organismos de investimento coletivo que gere quaisquer operações suscetíveis de gerarem conflitos de interesses com as seguintes entidades:
 
-a) Os promotores dos organismos de investimento coletivo sob forma societária;
+a) Os promotores das sociedades de investimento coletivo;
 
 b) A própria;
 
-c) O organismo de investimento coletivo sob forma societária heterogerido;
+c) A sociedade de investimento coletivo heterogerida;
 
-d) As entidades que detenham participações superiores a 10 % do capital social ou dos direitos de voto da própria ou de organismo de investimento coletivo sob forma societária heterogerido;
+d) As entidades que detenham participações superiores a 10 % do capital social ou dos direitos de voto da própria ou de sociedade de investimento coletivo heterogerida;
 
 e) As entidades que se encontrem em relação de domínio ou de grupo com a entidade responsável pela gestão, ou as entidades com quem aquelas se encontrem em relação de domínio ou de grupo;
 
@@ -89,5 +89,7 @@ b) À aprovação em assembleia de participantes, no caso de OIA de subscrição
 i) Por 75 % dos votos emitidos; e
 
 ii) Pela maioria dos votos emitidos correspondentes às unidades de participação dos participantes que não se encontrem numa das relações previstas no n.º 1.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

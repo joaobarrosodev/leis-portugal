@@ -8,13 +8,13 @@ b) Decisão da entidade responsável pela gestão, fundada no interesse dos part
 
 c) Deliberação da assembleia de participantes, no caso de OIA fechados, desde que tal possibilidade esteja prevista no regulamento de gestão ou quando, prevendo este a admissão à negociação em mercado regulamentado ou em sistema de negociação multilateral das unidades de participação, a referida admissão não se verifique no prazo de 12 meses a contar da data de constituição do organismo de investimento;
 
-d) Nas situações previstas no contrato de sociedade, no caso dos organismos de investimento coletivo sob forma societária;
+d) Nas situações previstas no contrato de sociedade, no caso das sociedades de investimento coletivo;
 
-e) Caducidade da autorização;
+e) [Revogada];
 
 f) Revogação da autorização;
 
-g) Cancelamento do registo, dissolução ou qualquer outro motivo que determine a impossibilidade de a entidade gestora continuar a exercer as suas funções se, nos 30 dias subsequentes ao facto, a CMVM declarar a impossibilidade de substituição da mesma.
+g) Revogação ou suspensão da autorização, dissolução ou qualquer outro motivo que determine a impossibilidade de a entidade gestora continuar a exercer as suas funções se, nos 30 dias subsequentes ao facto, a CMVM declarar a impossibilidade de substituição da mesma.
 
 2 - O facto que origina a dissolução é:
 
@@ -33,5 +33,7 @@ a) A publicação, nas situações previstas nas alíneas a) a e) do n.º 1;
 b) A notificação da decisão da CMVM, nas situações previstas nas alíneas f) e g) do n.º 1.
 
 4 - A dissolução determina a imediata suspensão da subscrição e do resgate das unidades de participação e a entrada imediata em liquidação.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -1,6 +1,6 @@
 ###### Artigo 194.º — Autorização de fusão ou cisão
 
-1 - A CMVM notifica a entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários de tipo alimentação da decisão relativa aos pedidos de autorização por este apresentados, no prazo de 15 dias a contar da entrega de todos os documentos referidos nas alíneas a) a c) do n.º 1 do artigo anterior, sendo aplicável o disposto no n.º 2 e na alínea a) do n.º 3 do artigo 21.º, com as necessárias adaptações.
+1 - A CMVM notifica a entidade responsável pela gestão do OICVM de tipo alimentação da decisão relativa aos pedidos de autorização por este apresentados, no prazo de 15 dias a contar da entrega de todos os documentos referidos nas alíneas a) a c) do n.º 1 do artigo anterior.
 
 2 - A entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários de tipo alimentação informa a entidade responsável pela gestão do organismo de tipo principal logo que receba a autorização da CMVM nos termos do número anterior.
 
@@ -21,3 +21,5 @@ b) O total ou parte da quantia referente ao resgate através de uma transferênc
 8 - Caso a entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários de tipo alimentação receba transferências em espécie, pode, em qualquer altura, converter em dinheiro qualquer parte dos ativos transferidos.
 
 9 - A CMVM apenas concede a autorização solicitada sob condição de que qualquer numerário detido ou recebido em conformidade com o n.º 7 pelo organismo de investimento coletivo em valores mobiliários de tipo alimentação só pode ser reinvestido para efeitos da sua gestão ordinária e eficiente, antes da data em que o mesmo comece a investir noutro organismo de tipo principal, ou em conformidade com os seus novos objetivos e política de investimento.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

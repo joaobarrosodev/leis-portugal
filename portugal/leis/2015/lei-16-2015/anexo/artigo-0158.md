@@ -22,11 +22,13 @@ b) Uma súmula da política de remuneração e a indicação de que os detalhes 
 
 9 - As medidas ou índices de rentabilidade e risco dos organismos de investimento coletivo comercializados em Portugal são calculados e divulgados, nos termos definidos em regulamento da CMVM.
 
-10 - O regulamento de gestão integra o prospeto nos termos definidos em regulamento da CMVM e o contrato de sociedade do organismo de investimento coletivo sob forma societária integra também o prospeto sob a forma de anexo.
+10 - O regulamento de gestão integra o prospeto nos termos definidos em regulamento da CMVM e o contrato de sociedade da sociedade de investimento coletivo integra também o prospeto sob a forma de anexo.
 
 11 - Os documentos referidos no número anterior podem não ser anexados ao prospeto, desde que o investidor seja informado de que os mesmos se encontram à sua disposição nos locais indicados nos documentos constitutivos e que os mesmos lhe podem ser enviados sem encargos mediante pedido.
 
 12 - O prospeto inclui ainda a informação prevista no artigo 14.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

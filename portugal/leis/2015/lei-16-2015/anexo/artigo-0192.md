@@ -1,6 +1,6 @@
 ###### Artigo 192.º — Autorização de liquidação
 
-1 - A CMVM notifica a entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários de tipo alimentação da decisão relativa aos pedidos de autorização por esta apresentados, no prazo de 15 dias a contar da entrega dos elementos referidos nas alíneas a) ou b) do n.º 1 do artigo anterior, sendo aplicável o disposto no n.º 2 e na alínea a) do n.º 3 do artigo 21.º, com as necessárias adaptações.
+1 - A CMVM notifica a entidade responsável pela gestão do OICVM de tipo alimentação da decisão relativa aos pedidos de autorização por esta apresentados, no prazo de 15 dias a contar da entrega dos elementos referidos nas alíneas a) ou b) do n.º 1 do artigo anterior.
 
 2 - A entidade responsável pela gestão do organismo de investimento coletivo em valores mobiliários de tipo alimentação informa a entidade responsável pela gestão do organismo de tipo principal logo que receba a aprovação da CMVM nos termos do número anterior.
 
@@ -17,3 +17,5 @@ ii) Parcial ou totalmente, através de uma transferência em espécie, sempre qu
 b) Qualquer numerário detido ou recebido em conformidade com o presente número só pode ser reinvestido para efeitos de gestão eficaz do numerário antes da data em que a entidade responsável pela gestão do organismo de tipo alimentação comece a investir noutro organismo de tipo principal ou em conformidade com os seus novos objetivos e política de investimento.
 
 5 - Caso se aplique a subalínea ii) da alínea a) do número anterior, o organismo de investimento coletivo em valores mobiliários de tipo alimentação pode, a todo o tempo, converter em dinheiro qualquer parte dos ativos transferidos em espécie.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

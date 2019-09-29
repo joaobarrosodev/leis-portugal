@@ -6,13 +6,13 @@
 
 a) Tratando-se de fundo de investimento, do pedido da entidade gestora para gerir o fundo de investimento;
 
-b) Tratando-se de organismo de investimento coletivo sob forma societária, da entidade gestora designada para a respetiva gestão, caso aplicável.
+b) Tratando-se de sociedade de investimento coletivo heterogerida, da entidade gestora designada para a respetiva gestão.
 
 3 - A aprovação dos documentos constitutivos rege-se pelo disposto nos n.os 5 e 7 do artigo 118.º do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
 
 4 - Concedida a autorização referida no n.º 1, o organismo de investimento coletivo considera-se constituído na data:
 
-a) Do registo comercial do respetivo contrato de sociedade, tratando-se de organismo de investimento coletivo sob forma societária; ou
+a) Do registo comercial do respetivo contrato de sociedade, tratando-se de sociedade de investimento coletivo; ou
 
 b) Da integração na sua carteira do montante correspondente à liquidação financeira:
 
@@ -23,5 +23,7 @@ ii) Do conjunto de subscrições efetuadas no período inicial de subscrição, 
 5 - A liquidação financeira das subscrições relativas a fundo de investimento fechado ocorre até ao dia útil seguinte ao termo do período de subscrição.
 
 6 - A data referida no n.º 4 é comunicada imediatamente à CMVM.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

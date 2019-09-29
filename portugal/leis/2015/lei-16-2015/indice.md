@@ -32,7 +32,7 @@
 
 [Artigo 4.º — Tipicidade](anexo/artigo-0004.md)
 
-[Artigo 5.º — Forma e estrutura](anexo/artigo-0005.md)
+[Artigo 5.º — Forma](anexo/artigo-0005.md)
 
 [Artigo 6.º — Denominação](anexo/artigo-0006.md)
 
@@ -65,6 +65,8 @@
 ### Capítulo II — Condições de acesso e de exercício da atividade
 
 [Artigo 19.º — Autorização e constituição](anexo/artigo-0019.md)
+
+[Artigo 19.º-A — Regime de autorização](anexo/artigo-0019-a.md)
 
 [Artigo 20.º — Instrução do pedido](anexo/artigo-0020.md)
 
@@ -134,7 +136,9 @@
 
 [Artigo 48.º — Reversão da liquidação](anexo/artigo-0048.md)
 
-### Capítulo IV — Organismos de investimento coletivo sob forma societária
+### Capítulo IV — Sociedades de investimento coletivo
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 [Artigo 49.º — Tipos](anexo/artigo-0049.md)
 
@@ -157,6 +161,16 @@
 [Artigo 58.º — Registo dos organismos de investimento coletivo sob forma societária autogeridos](anexo/artigo-0058.md)
 
 [Artigo 59.º — Competência da assembleia geral dos organismos de investimento coletivo sob forma societária de capital fixo](anexo/artigo-0059.md)
+
+[Artigo 59.º-A — Regime aplicável às sociedades de investimento coletivo](anexo/artigo-0059-a.md)
+
+[Artigo 59.º-B — Tipo de gestão](anexo/artigo-0059-b.md)
+
+[Artigo 59.º-C — Requisitos gerais das sociedades de investimento coletivo](anexo/artigo-0059-c.md)
+
+[Artigo 59.º-D — Sociedades de investimento coletivo heterogeridas](anexo/artigo-0059-d.md)
+
+[Artigo 59.º-E — Sociedades de investimento coletivo autogeridas](anexo/artigo-0059-e.md)
 
 ### Capítulo V — Organismos de investimento alternativo fechados
 
@@ -192,6 +206,82 @@
 
 [Artigo 71.º — Fundos próprios](anexo/artigo-0071.md)
 
+##### Subsecção I — Elegibilidade
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+[Artigo 71.º-A — Reserva de atividade e requisitos gerais](anexo/artigo-0071-a.md)
+
+[Artigo 71.º-B — Atividades permitidas](anexo/artigo-0071-b.md)
+
+[Artigo 71.º-C — Operações vedadas](anexo/artigo-0071-c.md)
+
+[Artigo 71.º-D — Regime aplicável à atividade de comercialização e às atividades adicionais e acessórias](anexo/artigo-0071-d.md)
+
+##### Subsecção II — Autorização
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+[Artigo 71.º-E — Autorização](anexo/artigo-0071-e.md)
+
+[Artigo 71.º-F — Instrução do pedido de autorização](anexo/artigo-0071-f.md)
+
+[Artigo 71.º-G — Prazo de decisão](anexo/artigo-0071-g.md)
+
+[Artigo 71.º-H — Concessão, recusa e limitação da autorização](anexo/artigo-0071-h.md)
+
+[Artigo 71.º-I — Revogação e suspensão da autorização](anexo/artigo-0071-i.md)
+
+[Artigo 71.º-J — Alterações subsequentes](anexo/artigo-0071-j.md)
+
+[Artigo 71.º-K — Fusão, cisão e dissolução](anexo/artigo-0071-k.md)
+
+#### Secção II-A — Requisitos prudenciais e supervisão prudencial
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+##### Subsecção I — Requisitos gerais e supervisão prudencial
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+[Artigo 71.º-L — Capital inicial](anexo/artigo-0071-l.md)
+
+[Artigo 71.º-M — Fundos próprios](anexo/artigo-0071-m.md)
+
+[Artigo 71.º-N — Requisitos adicionais](anexo/artigo-0071-n.md)
+
+[Artigo 71.º-O — Política de remuneração](anexo/artigo-0071-o.md)
+
+[Artigo 71.º-P — Supervisão prudencial](anexo/artigo-0071-p.md)
+
+[Artigo 71.º-Q — Medidas corretivas](anexo/artigo-0071-q.md)
+
+[Artigo 71.º-R — Exercício de atividades não autorizadas](anexo/artigo-0071-r.md)
+
+##### Subsecção II — Adequação dos membros do órgão de administração de SGOIC
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+[Artigo 71.º-S — Adequação dos membros dos órgãos de administração e fiscalização de SGOIC](anexo/artigo-0071-s.md)
+
+[Artigo 71.º-T — Apreciação pela CMVM](anexo/artigo-0071-t.md)
+
+[Artigo 71.º-U — Supervisão contínua e medidas corretivas](anexo/artigo-0071-u.md)
+
+##### Subsecção III — Adequação dos titulares de participações qualificadas em SGOIC
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+[Artigo 71.º-V — Adequação dos titulares de participações qualificadas em SGOIC](anexo/artigo-0071-v.md)
+
+[Artigo 71.º-W — Participações qualificadas em SGOIC autorizadas a gerir OICVM](anexo/artigo-0071-w.md)
+
+[Artigo 71.º-X — Participações qualificadas em SGOIC não autorizadas a gerir OICVM](anexo/artigo-0071-x.md)
+
+[Artigo 71.º-Y — Supervisão contínua e medidas corretivas](anexo/artigo-0071-y.md)
+
+[Artigo 71.º-Z — Acordos parassociais](anexo/artigo-0071-z.md)
+
 #### Secção III — Organização e exercício
 
 ##### Subsecção I — Disposições gerais
@@ -226,15 +316,15 @@
 
 [Artigo 79.º-A — Gestão da liquidez](anexo/artigo-0079-a.md)
 
-[Artigo 79.º-B — Cálculo da exposição global no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-b.md)
+[Artigo 79.º-B — Cálculo da exposição global no âmbito da gestão de OICVM e de OIAVM](anexo/artigo-0079-b.md)
 
-[Artigo 79.º-C — Abordagem baseada nos compromissos no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-c.md)
+[Artigo 79.º-C — Abordagem baseada nos compromissos no âmbito da gestão de OICVM e de OIAVM](anexo/artigo-0079-c.md)
 
-[Artigo 79.º-D — Risco de contraparte e concentração de emitentes no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-d.md)
+[Artigo 79.º-D — Risco de contraparte e concentração de emitentes no âmbito da gestão de OICVM e de OIAVM](anexo/artigo-0079-d.md)
 
-[Artigo 79.º-E — Procedimentos de cálculo do valor dos instrumentos financeiros derivados negociados no mercado de balcão no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-e.md)
+[Artigo 79.º-E — Procedimentos de cálculo do valor dos instrumentos financeiros derivados negociados no mercado de balcão no âmbito da gestão de OICVM e de OIAVM](anexo/artigo-0079-e.md)
 
-[Artigo 79.º-F — Relatório sobre os instrumentos financeiros derivados no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.](anexo/artigo-0079-f.md)
+[Artigo 79.º-F — Relatório sobre os instrumentos financeiros derivados no âmbito da gestão de OICVM e de OIAVM](anexo/artigo-0079-f.md)
 
 ##### Subsecção II — Organização interna
 
@@ -276,7 +366,9 @@
 
 [Artigo 88.º — Conservação de registos](anexo/artigo-0088.md)
 
-##### Subsecção III — Conflitos de interesses e operações proibidas
+##### Subsecção III — Conflitos de interesses
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 [Artigo 88.º-A — Conflitos de interesses no âmbito da gestão de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0088-a.md)
 
@@ -306,9 +398,15 @@
 
 [Artigo 95.º — Responsabilidade pela valorização](anexo/artigo-0095.md)
 
-#### Secção IV — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
+#### Secção IV — Países terceiros
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
+
+##### Subsecção I — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar OIA
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 [Artigo 96.º — Pedido de autorização e elementos de conexão a Portugal](anexo/artigo-0096.md)
 
@@ -324,7 +422,7 @@
 
 [Artigo 102.º — Recusa de autorização](anexo/artigo-0102.md)
 
-[Artigo 103.º — Caducidade, renúncia e revogação](anexo/artigo-0103.md)
+[Artigo 103.º — Revogação](anexo/artigo-0103.md)
 
 [Artigo 104.º — Procedimento relativo à dispensa do cumprimento de determinadas normas](anexo/artigo-0104.md)
 
@@ -338,11 +436,41 @@
 
 [Artigo 109.º — Litígios da entidade gestora de país terceiro autorizada em Portugal](anexo/artigo-0109.md)
 
+##### Subsecção II — Atividade na União Europeia de entidades gestoras de países terceiros autorizadas em Portugal
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+[Artigo 109.º-A — Direito de estabelecimento de sucursal e liberdade de prestação de serviços noutro Estado membro](anexo/artigo-0109-a.md)
+
+[Artigo 109.º-B — Colaboração na supervisão de entidades autorizadas em Portugal](anexo/artigo-0109-b.md)
+
+##### Subsecção III — Atividade em Portugal com conexão a países terceiros
+
+> Aditado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+[Artigo 109.º-C — Direito de estabelecimento e liberdade de prestação de serviços de entidades gestoras de países terceiros autorizadas noutros Estados membros](anexo/artigo-0109-c.md)
+
+[Artigo 109.º-D — Gestão de OIA de países terceiros não comercializados na União Europeia](anexo/artigo-0109-d.md)
+
+[Artigo 109.º-E — Direito aplicável à constituição e funcionamento de organismos de investimento coletivo](anexo/artigo-0109-e.md)
+
 #### Secção V — Entidades gestoras de países terceiros autorizadas em Portugal a gerir ou comercializar organismos de investimento alternativo
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 
 [Artigo 110.º — Direito de exercer a atividade noutro Estado membro](anexo/artigo-0110.md)
+
+[Artigo 110.º-A — Estabelecimento de sucursal relativa à gestão de OICVM](anexo/artigo-0110-a.md)
+
+[Artigo 110.º-B — Liberdade de prestação de serviços relativa à gestão de OICVM](anexo/artigo-0110-b.md)
+
+[Artigo 110.º-C — Estabelecimento de sucursal e liberdade de prestação de serviços relativos a OIA](anexo/artigo-0110-c.md)
+
+[Artigo 110.º-D — Alteração dos elementos comunicados relativos a OIA](anexo/artigo-0110-d.md)
+
+[Artigo 110.º-E — Direito aplicável à prestação transfronteiriça da atividade](anexo/artigo-0110-e.md)
 
 [Artigo 111.º — Direito de estabelecimento e liberdade de prestação de serviços de entidades gestoras de países terceiros autorizadas em Portugal](anexo/artigo-0111.md)
 
@@ -356,11 +484,17 @@
 
 [Artigo 114.º — Direito de estabelecimento e liberdade de prestação de serviços](anexo/artigo-0114.md)
 
+[Artigo 114.º-A — Estabelecimento de sucursal em Portugal relativa à gestão de OICVM](anexo/artigo-0114-a.md)
+
+[Artigo 114.º-B — Liberdade de prestação de serviços em Portugal relativa à gestão de OICVM](anexo/artigo-0114-b.md)
+
+[Artigo 114.º-C — Estabelecimento de sucursal e liberdade de prestação de serviços em Portugal relativos à gestão de OIA](anexo/artigo-0114-c.md)
+
 [Artigo 115.º — Direito aplicável à constituição e funcionamento de organismo de investimento coletivo](anexo/artigo-0115.md)
 
-[Artigo 116.º](anexo/artigo-0116.md)
+[Artigo 116.º — Instrução do pedido de gestão de organismo de investimento coletivo em valores mobiliários em Portugal](anexo/artigo-0116.md)
 
-[Artigo 117.º — Recusa de pedido de gestão de organismos de investimento coletivo em valores mobiliários em Portugal](anexo/artigo-0117.md)
+[Artigo 117.º — Recusa de pedido de gestão de OICVM em Portugal](anexo/artigo-0117.md)
 
 [Artigo 118.º — Informação para fins estatísticos](anexo/artigo-0118.md)
 
@@ -738,7 +872,7 @@
 
 [Artigo 245.º — Supervisão de atividade em Portugal de entidades gestoras da União Europeia de organismos de investimento coletivo em valores mobiliários](anexo/artigo-0245.md)
 
-[Artigo 246.º — Supervisão da atividade em Portugal de entidades gestoras de organismos de investimento alternativo](anexo/artigo-0246.md)
+[Artigo 246.º — Supervisão da atividade em Portugal de entidades gestoras de OIA](anexo/artigo-0246.md)
 
 [Artigo 247.º — Irregularidades da atividade em Portugal sujeita à supervisão do Estado membro de origem ou de referência](anexo/artigo-0247.md)
 
@@ -753,6 +887,8 @@
 [Artigo 251.º — Comunicação de irregularidades](anexo/artigo-0251.md)
 
 [Artigo 252.º — Cooperação e troca de informação](anexo/artigo-0252.md)
+
+[Artigo 252.º-A — Cooperação no âmbito da autorização de entidades responsáveis pela gestão](anexo/artigo-0252-a.md)
 
 [Artigo 253.º — Cooperação, dever de segredo e troca de informações](anexo/artigo-0253.md)
 
@@ -819,6 +955,8 @@
 [Anexo I — Política de Remuneração](anexo-i/anexo.md)
 
 ## Anexo II
+
+> Retificado pelo/a [Declaração de Retificação n.º 31/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2018-116345874), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 

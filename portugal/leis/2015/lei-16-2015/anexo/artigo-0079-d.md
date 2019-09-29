@@ -1,4 +1,4 @@
-###### Artigo 79.º-D — Risco de contraparte e concentração de emitentes no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.
+###### Artigo 79.º-D — Risco de contraparte e concentração de emitentes no âmbito da gestão de OICVM e de OIAVM
 
 1 - O risco de contraparte associado aos instrumentos financeiros derivados transacionados no mercado de balcão está sujeito aos limites estabelecidos no artigo 176.º
 
@@ -17,5 +17,7 @@
 8 - As entidades gestoras de OICVM e as entidades gestoras de OIAVM calculam os limites de concentração dos emitentes com base na exposição subjacente que resulte da utilização de instrumentos financeiros derivados de acordo com a abordagem baseada nos compromissos.
 
 9 - Relativamente à exposição resultante de transações de instrumentos financeiros derivados transacionados no mercado de balcão, os cálculos devem incluir qualquer exposição ao risco de contraparte dessas transações.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

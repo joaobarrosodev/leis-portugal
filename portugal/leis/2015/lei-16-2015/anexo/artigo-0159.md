@@ -8,7 +8,7 @@ a) A denominação do organismo de investimento coletivo, que não pode estar em
 
 b) A denominação e sede da entidade gestora, as condições da sua substituição e a identificação das funções e entidades efetivamente subcontratadas;
 
-c) No caso dos organismos de investimento coletivo sob forma societária heterogeridos, as funções que incumbem a estes e a articulação com a entidade gestora;
+c) No caso das sociedades de investimento coletivo heterogeridas, as funções que incumbem a estas e a articulação com a entidade gestora;
 
 d) A denominação e sede do depositário e as condições da sua substituição;
 
@@ -119,6 +119,8 @@ d) A existência e a competência de comités consultivos ou de investimentos e 
 e) Outros elementos exigidos pela CMVM que, tendo em conta as especificidades apresentadas pelo organismo de investimento, sejam considerados relevantes.
 
 5 - O regulamento de gestão de organismos de investimento alternativo de subscrição particular ou dirigido exclusivamente a investidores profissionais contém ainda a informação prevista no artigo 14.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

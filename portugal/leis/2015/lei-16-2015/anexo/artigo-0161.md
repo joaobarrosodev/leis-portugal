@@ -6,7 +6,7 @@
 
 a) O montante total das remunerações do exercício económico, subdividido em remunerações fixas e variáveis, pagas pela entidade responsável pela gestão aos seus colaboradores, o número de beneficiários e, se aplicável, os montantes pagos diretamente pelo próprio organismo de investimento coletivo, incluindo as comissões de desempenho pagas pelo organismo de investimento coletivo;
 
-b) O montante agregado da remuneração discriminado por categorias de colaboradores, incluindo os indicados na alínea b) do n.º 2 do artigo 78.º;
+b) O montante agregado da remuneração discriminado por categorias de colaboradores, incluindo os indicados na alínea b) do n.º 2 do artigo 71.º-O;
 
 c) No caso de se tratar de um OICVM:
 
@@ -49,6 +49,8 @@ g) O cumprimento dos deveres de registo relativos aos ativos não financeiros, q
 9 - O conteúdo e o formato do relatório e contas anual de organismo de investimento alternativo obedecem ao disposto no Regulamento Delegado (UE) n.º 231/2013 da Comissão Europeia, de 19 de dezembro de 2012.
 
 10 - O conteúdo dos relatórios e contas anuais e semestrais dos organismos de investimento coletivo obedece ainda ao disposto no artigo 13.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

@@ -8,7 +8,7 @@ a) Instrumentos financeiros líquidos;
 
 b) Instrumentos financeiros derivados, que só podem ser usados para fins de cobertura, nos termos da alínea e) do n.º 1 do artigo 172.º, dos n.os 2, 3 e 5 a 9 do artigo 173.º e do artigo 176.º;
 
-c) Bens móveis ou imóveis indispensáveis à prossecução direta das suas atividades, caso o organismo de investimento coletivo em valores mobiliários de tipo alimentação seja um organismo de investimento coletivo sob forma societária.
+c) Bens móveis ou imóveis indispensáveis à prossecução direta das suas atividades, caso o OICVM de tipo alimentação seja uma sociedade de investimento coletivo.
 
 3 - Para efeitos de conformidade com os n.os 5 a 9 do artigo 173.º e do artigo 176.º, o OICVM de tipo alimentação deve calcular a sua exposição global em relação a instrumentos financeiros derivados, combinando a sua própria exposição direta, nos termos da alínea b) do n.º 2, com:
 
@@ -31,5 +31,7 @@ a) A obrigação de obtenção de capitais junto do público, podendo todavia fa
 b) A secção III do capítulo II do título III e a alínea b) do n.º 1 do artigo 242.º, caso não obtenha capital junto do público num Estado membro diferente daquele em que está autorizado, mas aí possua um ou mais organismos de investimento coletivo em valores mobiliários de tipo alimentação.
 
 6 - Aos OIA de tipo principal e de tipo alimentação é aplicável o regime constante da presente secção com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

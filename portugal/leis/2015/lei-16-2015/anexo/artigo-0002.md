@@ -34,21 +34,17 @@ iii) Para efeitos da aplicação dos pontos 1.º) e 4.º) da subalínea i), dedu
 
 e) «Corretor principal», uma instituição de crédito, uma empresa de investimento ou qualquer entidade sujeita a regulação prudencial e supervisão contínua que preste serviços a investidores qualificados, nomeadamente financiando ou executando transações de instrumentos financeiros na qualidade de contraparte, e que também possa prestar outros serviços, como compensação e liquidação de negócios, serviços de guarda de instrumentos financeiros, empréstimo de títulos, tecnologia personalizada ou instalações de apoio operacional;
 
-f) «Documentos constitutivos»:
-
-i) Tratando-se de organismo de investimento coletivo de natureza contratual, o documento com informações fundamentais destinadas aos investidores, o prospeto e o regulamento de gestão;
-
-ii) Tratando-se de organismo de investimento coletivo de natureza societária, o documento com informações fundamentais destinadas aos investidores, o prospeto, o regulamento de gestão e o contrato de sociedade;
+f) «Documentos constitutivos», o documento com informações fundamentais destinadas aos investidores, o prospeto, o regulamento de gestão e, tratando-se de uma sociedade de investimento coletivo, também o contrato de sociedade;
 
 g) «Efeito de alavancagem», qualquer método pelo qual é aumentada a posição em risco de um organismo de investimento coletivo gerido através da contração de empréstimos em numerário ou em valores mobiliários, do recurso a posições sobre derivados ou por qualquer outro meio;
 
 h) «Empresa-mãe», a empresa que exerça controlo sobre outra empresa;
 
-i) «Entidades gestoras da União Europeia», as entidades autorizadas nos termos previstos na Diretiva n.º 2009/65/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, ou na Diretiva n.º 2011/61/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, e que gerem habitualmente organismos de investimento coletivo, incluindo os organismos de investimento coletivo sob forma societária autogeridos, com sede social noutro Estado membro;
+i) «Entidades gestoras da União Europeia», as entidades autorizadas nos termos previstos na Diretiva n.º 2009/65/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, ou na Diretiva n.º 2011/61/UE, do Parlamento Europeu e do Conselho, de 8 de junho de 2011, e que gerem habitualmente organismos de investimento coletivo, incluindo os organismos de investimento coletivo autogeridos, com sede social noutro Estado membro;
 
 j) «Entidades gestoras de países terceiros», as entidades que gerem habitualmente organismos de investimento alternativo, incluindo os organismos de investimento alternativo autogeridos, com sede social em Estados não pertencentes à União Europeia;
 
-k) «Entidades responsáveis pela gestão», as entidades gestoras previstas no artigo 65.º e os organismos de investimento coletivo sob forma societária autogeridos estabelecidos em Portugal, excluindo-se as instituições de crédito quando esteja em causa o exercício da atividade de gestão ou comercialização na União Europeia;
+k) «Entidades responsáveis pela gestão», as entidades gestoras previstas no n.º 1 do artigo 65.º e as sociedades de investimento coletivo autogeridas;
 
 l) «Estado em que se encontra estabelecido ou constituído»:
 
@@ -70,7 +66,7 @@ i) Gere organismos de investimento alternativo da União Europeia;
 
 ii) Comercializa unidades de participação de um organismo de investimento alternativo da União Europeia ou de um organismo de investimento alternativo de país terceiro; ou
 
-iii) Presta as atividades referidas no n.º 2 e na alínea b) do n.º 3 do artigo 68.º
+iii) Presta as atividades referidas no n.º 5 do artigo 71.º-B;
 
 o) «Estado membro de acolhimento de entidades gestoras de países terceiros», o Estado membro diverso do Estado membro de referência, no qual uma entidade gestora de país terceiro gere organismos de investimento alternativo da União Europeia ou comercializa unidades de participação de um organismo de investimento alternativo da União Europeia ou de um organismo de investimento alternativo de país terceiro;
 
@@ -144,7 +140,7 @@ iii) Tenham por qualquer outra forma uma exposição de pelo menos 85 % dos seus
 
 ee) «Organismos de investimento coletivo de tipo principal», os organismos no qual outro organismo de investimento coletivo investe ou no qual detém uma exposição nos termos da alínea anterior;
 
-ff) 'Participação qualificada', a participação assim definida no artigo 2.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro;
+ff) «Participação qualificada», uma participação direta ou indireta que represente pelo menos 10 % do capital ou dos direitos de voto da entidade participada ou que permita exercer uma influência significativa na gestão da mesma, sendo aplicáveis os critérios de cálculo e imputação previstos nos artigos 16.º, 20.º e 20.º-A do Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, na sua redação atual;
 
 gg) «Relação de grupo», a relação entre sociedades coligadas entre si nos termos em que o Código das Sociedades Comerciais caracteriza este tipo de relação, independentemente de as respetivas sedes se situarem em Portugal ou no estrangeiro;
 
@@ -178,7 +174,11 @@ ii) Colaboradores da entidade responsável pela gestão e quaisquer outras pesso
 
 iii) Pessoas singulares de entidades subcontratadas, que estejam diretamente envolvidas na prestação de serviços à entidade responsável pela gestão, com vista à prestação por esta entidade da atividade de gestão de organismos de investimento coletivo;
 
+qq) «SGOIC», as sociedades gestoras de organismos de investimento coletivo.
+
 2 - Todos os estabelecimentos criados em Portugal por uma entidade gestora da União Europeia são considerados uma única sucursal.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 

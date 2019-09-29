@@ -1,0 +1,7 @@
+###### Artigo 71.º-Z — Acordos parassociais
+
+1 - Os acordos parassociais relativos ao exercício do direito de voto celebrados entre os acionistas das SGOIC estão sujeitos a comunicação prévia à CMVM, sob pena de ineficácia.
+
+2 - A comunicação referida no número anterior é efetuada por qualquer das partes subscritoras do acordo.
+
+> Aditado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

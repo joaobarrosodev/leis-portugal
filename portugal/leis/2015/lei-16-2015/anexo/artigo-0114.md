@@ -1,18 +1,24 @@
 ###### Artigo 114.º — Direito de estabelecimento e liberdade de prestação de serviços
 
-1 - As entidades gestoras de OICVM autorizadas noutros Estados membros e sujeitas à supervisão das respetivas autoridades podem, recebida a notificação prevista no n.º 4 do artigo 199.º-L do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, exercer em Portugal as atividades abrangidas pela respetiva autorização, mediante o estabelecimento de uma sucursal, ou ao abrigo da liberdade de prestação de serviços.
+1 - As entidades gestoras de OICVM autorizadas noutros Estados membros e sujeitas à supervisão das respetivas autoridades podem exercer em Portugal, alternativa ou cumulativamente, mediante o estabelecimento de uma sucursal ou ao abrigo da liberdade de prestação de serviços, as atividades abrangidas pela respetiva autorização, incluindo:
 
-2 - As entidades gestoras referidas no número anterior podem ainda comercializar em Portugal as unidades de participação de um OICVM autorizado noutro Estado membro por si gerido, após receção da notificação referida no número anterior.
+a) As atividades relativas a OICVM;
 
-3 - As entidades gestoras da União Europeia e as entidades gestoras de país terceiro autorizadas noutros Estados-Membros podem, recebida a notificação prevista neste artigo ou no Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, quando aplicável, exercer em Portugal, mediante o estabelecimento de uma sucursal ou ao abrigo da liberdade de prestação de serviços:
+b) As atividades referidas no n.º 4 do artigo 71.º-B.
 
-a) As atividades relativas a OIA abrangidas pela respetiva autorização;
+2 - As entidades gestoras referidas no número anterior podem ainda comercializar em Portugal as unidades de participação de um OICVM autorizado noutro Estado membro por si gerido.
 
-b) As atividades referidas no n.º 2 e na alínea b) do n.º 3 do artigo 68.º abrangidas pela respetiva autorização.
+3 - As entidades gestoras de OIA autorizadas noutros Estados membros podem exercer em Portugal, alternativa ou cumulativamente, mediante o estabelecimento de uma sucursal ou ao abrigo da liberdade de prestação de serviços:
 
-4 - É condição de exercício em Portugal das atividades previstas no número anterior que a CMVM receba da autoridade competente do Estado membro de origem da entidade gestora da União Europeia ou do Estado membro de referência da entidade gestora de país terceiro uma notificação contendo os elementos previstos no n.º 2 do artigo 111.º
+a) As atividades relativas a OIA da União Europeia estabelecidos noutro Estado membro, desde que a entidade gestora esteja autorizada a gerir esse tipo de OIA;
 
-5 - Se a entidade gestora da União Europeia ou a entidade gestora de país terceiro autorizada noutro Estado membro pretender estabelecer uma sucursal em Portugal a notificação referida no número anterior deve conter ainda os elementos previstos no n.º 3 do artigo 111.º
+b) As atividades referidas no n.º 5 do artigo 71.º-B, abrangidas pela respetiva autorização.
+
+4 - [Revogado].
+
+5 - [Revogado].
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
 

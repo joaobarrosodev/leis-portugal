@@ -28,11 +28,11 @@ b) Haja deliberação favorável da assembleia de participantes, salvo se o regu
 
 a) No prazo de cinco dias úteis a contar da data do encerramento da liquidação que ocorre no momento do pagamento do produto da liquidação aos participantes;
 
-b) No caso dos organismos de investimento coletivo sob forma societária, na data do registo comercial do encerramento da liquidação.
+b) No caso das sociedades de investimento coletivo, na data do registo comercial do encerramento da liquidação.
 
 7 - O organismo de investimento coletivo considera-se extinto na data:
 
-a) Do registo comercial do encerramento da liquidação do organismo de investimento coletivo sob forma societária;
+a) Do registo comercial do encerramento da liquidação da sociedade de investimento coletivo;
 
 b) Da receção pela CMVM das contas da liquidação, nos restantes casos.
 
@@ -63,5 +63,7 @@ iii) Remeter à CMVM, com periodicidade semestral, até ao final dos meses de ju
 11 - A opção prevista no número anterior fica sujeita a comunicação prévia à CMVM, podendo esta, no caso de organismos de investimento coletivo que não sejam dirigidos exclusivamente a investidores profissionais nem de subscrição particular, deduzir oposição no prazo de 15 dias a contar da comunicação.
 
 12 - Se o organismo de investimento coletivo for parte em ações judiciais é aplicável, com as necessárias adaptações, o disposto no artigo 162.º do Código das Sociedades Comerciais.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

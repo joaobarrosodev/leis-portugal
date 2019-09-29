@@ -62,4 +62,6 @@ a) Caso tenham o mesmo ano contabilístico, no que respeita à elaboração dos 
 
 b) Caso não tenham o mesmo ano contabilístico, os mecanismos aplicáveis para que o organismo de investimento coletivo sob forma societária heterogerido possa obter da entidade gestora as informações necessárias para a elaboração atempada dos seus relatórios e contas, de modo a assegurar que o auditor esteja em condições de apresentar um relatório até à data de fecho do exercício contabilístico do organismo de investimento coletivo sob forma societária heterogerido.
 
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

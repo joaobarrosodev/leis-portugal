@@ -18,33 +18,15 @@ f) (Revogada.);
 
 3 - (Revogado).
 
-4 - O contrato com o depositário deve igualmente incluir os seguintes elementos relativos à troca de informações e deveres em matéria de confidencialidade e de branqueamento de capitais:
+4 - (Revogado).
 
-a) Uma lista de toda a informação que tem de ser partilhada entre as partes relacionada com a subscrição, o resgate ou reembolso e a aquisição, venda e extinção do registo de unidades de participação do organismo de investimento coletivo;
+5 - (Revogado).
 
-b) Os deveres de confidencialidade aplicáveis às partes;
+6 - (Revogado).
 
-c) Informação sobre os deveres e responsabilidades das partes em matéria de prevenção do branqueamento de capitais e do financiamento do terrorismo.
+7 - (Revogado).
 
-5 - Os deveres referidos na alínea b) do número anterior são estabelecidos de forma a não prejudicar o acesso do Banco de Portugal, da CMVM ou de autoridades competentes congéneres aos documentos e informações relevantes.
-
-6 - Se for prevista a possibilidade de subcontratação, o contrato com o depositário deve ainda incluir os seguintes elementos:
-
-a) Compromisso de ambas as partes no sentido de facultarem numa base regular dados sobre as entidades subcontratadas;
-
-b) Compromisso de, a pedido de uma das partes, a outra parte facultar informações sobre os critérios utilizados na escolha das entidades subcontratadas e sobre as medidas adotadas para controlar as atividades realizadas por estas;
-
-c) Declaração das partes explicitando que a responsabilidade é independente de haver subcontratação.
-
-7 - O contrato com o depositário deve ainda regular as seguintes matérias:
-
-a) A sua duração;
-
-b) As condições em que o contrato pode ser alterado ou cessado;
-
-c) Em caso de substituição de depositário, o procedimento pelo qual o anterior depositário transmite ao novo depositário as informações relevantes;
-
-d) Nos casos em que as partes aceitam utilizar meios eletrónicos para a transmissão de parte ou da totalidade das informações que trocam entre si, a forma como é mantido o registo dessas informações.
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
 

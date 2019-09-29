@@ -2,7 +2,11 @@
 
 1 - A avaliação dos imóveis deve ser realizada por, pelo menos, dois peritos avaliadores nas seguintes situações:
 
-a) Com uma periodicidade mínima de 12 meses, ou, no caso dos organismos de investimento imobiliário abertos, com a periodicidade correspondente à periodicidade do resgate, se esta for inferior àquela;
+a) Com uma periodicidade mínima de 12 meses, ou, no caso dos OII abertos, com uma periodicidade mínima:
+
+i) De seis meses; ou
+
+ii) Correspondente à periodicidade do resgate, se esta for superior a seis meses;
 
 b) Previamente à sua aquisição e alienação, não podendo a data de referência da avaliação do imóvel ser superior a seis meses relativamente à data do contrato em que é fixado o preço da transação;
 
@@ -41,5 +45,7 @@ b) As condições de divulgação dos relatórios de avaliação, bem como do se
 c) O montante significativo de obras de melhoramento, ampliação e requalificação de imóveis; e
 
 d) Regras específicas de valorização para os projetos de construção.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

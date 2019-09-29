@@ -2,7 +2,7 @@
 
 1 - A informação prestada ao abrigo do artigo anterior deve ser usada pela CMVM e pelo Banco de Portugal, enquanto autoridade macroprudencial, para avaliar até que ponto o recurso ao efeito de alavancagem está a contribuir para a acumulação de riscos sistémicos no sistema financeiro, de riscos de perturbação nos mercados ou de riscos para o crescimento a longo prazo da economia.
 
-2 - A CMVM disponibiliza as informações referidas no artigo anterior e a informação prestada para efeitos da instrução do procedimento de autorização e registo da entidade responsável pela gestão:
+2 - A CMVM disponibiliza as informações referidas no artigo anterior e a informação prestada para efeitos da instrução do procedimento de autorização da entidade responsável pela gestão:
 
 a) Ao Comité Europeu do Risco Sistémico;
 
@@ -18,11 +18,7 @@ c) Às autoridades competentes dos outros Estados membros interessados.
 
 6 - A CMVM remete ao Banco de Portugal a informação necessária para a avaliação referida no n.º 1, acompanhada de parecer quanto à necessidade de imposição de restrições previstas no número anterior.
 
-7 - O Banco de Portugal remete à CMVM:
-
-a) O seu parecer vinculativo quanto à necessidade de imposição de restrições previstas no n.º 5 e ao teor das mesmas;
-
-b) A informação necessária ao cumprimento do dever de colaboração previsto no n.º 2, quando estejam em causa entidades gestoras autorizadas pelo Banco de Portugal.
+7 - [Revogado].
 
 8 - A CMVM notifica a Autoridade Europeia dos Valores Mobiliários e dos Mercados, o Comité Europeu do Risco Sistémico e as autoridades competentes do Estado membro de origem do organismo de investimento alternativo em causa das restrições impostas ao abrigo do n.º 5.
 
@@ -35,3 +31,5 @@ b) Inclui pormenores da medida proposta, as razões da medida e a indicação da
 10 - Se a CMVM propuser ou adotar medidas contrárias à opinião da Autoridade Europeia dos Valores Mobiliários e dos Mercados, emitida na sequência da notificação prevista na alínea b) do número anterior ou com base nas informações disponibilizadas nos termos do n.º 2, informa essa Autoridade do facto, indicando as suas razões e solicitando à Autoridade Europeia dos Valores Mobiliários e dos Mercados notificação prévia caso esta decida publicar as razões apresentadas pela CMVM.
 
 11 - O disposto nos números anteriores não é aplicável à entidade responsável pela gestão que seja instituição de crédito.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

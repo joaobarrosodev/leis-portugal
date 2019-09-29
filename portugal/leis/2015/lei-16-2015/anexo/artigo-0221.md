@@ -18,7 +18,7 @@ g) Descrição das principais implicações legais da relação contratual acord
 
 h) Identificação da entidade responsável pela gestão, do depositário, do auditor e de qualquer outra entidade que preste serviços ao organismo de investimento alternativo, com uma descrição das respetivas obrigações e dos direitos dos investidores;
 
-i) Descrição da forma como a entidade responsável pela gestão cumpre os requisitos previstos no n.º 7 do artigo 71.º;
+i) Descrição da forma como a entidade responsável pela gestão cumpre os requisitos previstos no n.º 3 do artigo 71.º-M;
 
 j) Descrição das funções de gestão subcontratadas pela entidade responsável pela gestão do organismo de investimento alternativo e das funções de guarda subcontratadas pelo depositário, com identificação do subcontratado e dos conflitos de interesses eventualmente resultantes de tais subcontratações;
 
@@ -73,6 +73,8 @@ b) O valor total do efeito de alavancagem a que o organismo de investimento alte
 7 - A prestação de informação aos investidores ao abrigo dos n.os 5 e 6 obedece ao disposto no Regulamento Delegado (UE) n.º 231/2013 da Comissão Europeia, de 19 de dezembro de 2012.
 
 8 - A informação a divulgar nos termos dos n.os 1 e 4 anteriores inclui ainda os elementos previstos no artigo 14.º do Regulamento (UE) n.º 2015/2365, do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

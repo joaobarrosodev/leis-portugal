@@ -13,3 +13,5 @@ d) Adquirir, por conta própria, outros instrumentos financeiros de qualquer nat
 e) Adquirir imóveis para além do indispensável à prossecução direta da sua atividade e até à concorrência dos seus fundos próprios.
 
 2 - À entidade gestora que seja instituição de crédito não é aplicável o disposto no número anterior.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

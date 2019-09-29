@@ -1,4 +1,4 @@
-###### Artigo 79.º-B — Cálculo da exposição global no âmbito da gestão de organismos de investimento coletivo em valores mobiliários e de organismos de investimento alternativo em valores mobiliários.
+###### Artigo 79.º-B — Cálculo da exposição global no âmbito da gestão de OICVM e de OIAVM
 
 1 - As entidades gestoras de OICVM e as entidades gestoras de OIAVM calculam a exposição global a instrumentos financeiros derivados dos OICVM e de OIAVM por si geridos, de uma das seguintes formas:
 
@@ -15,5 +15,7 @@ b) Considerando o risco de mercado da carteira do OICVM ou OIAVM.
 5 - Sempre que um OICVM ou OIAVM utilizar técnicas e instrumentos para aumentar a alavancagem ou a exposição ao risco de mercado, incluindo acordos de recompra ou concessão de empréstimo de valores mobiliários, estas transações devem ser consideradas no cálculo da exposição global do OICVM ou OIAVM.
 
 6 - As entidades gestoras de OICVM e as entidades gestoras de OIAVM calculam a exposição global a instrumentos financeiros derivados na periodicidade prevista para a divulgação do valor das respetivas unidades de participação.
+
+> Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

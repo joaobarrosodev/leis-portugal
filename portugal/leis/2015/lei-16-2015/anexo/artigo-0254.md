@@ -1,6 +1,6 @@
 ###### Artigo 254.º — Regulamentação
 
-1 - Sem prejuízo das competências do Banco de Portugal, compete à CMVM regulamentar o disposto no presente Regime Geral, nomeadamente quanto às seguintes matérias:
+1 - Compete à CMVM regulamentar o disposto no presente Regime Geral, nomeadamente quanto às seguintes matérias:
 
 a) Da noção e condições de funcionamento de organismos de investimento coletivo, especificamente no que respeita a:
 
@@ -107,5 +107,7 @@ iv) Formalidades e prazos de dissolução e liquidação de organismos de invest
 v) Condições de suspensão da subscrição e do resgate de unidades de participação.
 
 2 - Na regulamentação prevista no número anterior, deve ter-se em conta a natureza, a dimensão e a complexidade das atividades exercidas.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

@@ -25,3 +25,5 @@ f) Regime de aquisição tendente ao domínio total.
 6 - Os organismos de investimento coletivo sob forma societária autorizados pela CMVM devem ter sede e administração central em Portugal.
 
 7 - Não é aplicável aos organismos de investimento coletivo sob forma societária o regime das sociedades abertas consagrado no Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro.
+
+> Revogado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

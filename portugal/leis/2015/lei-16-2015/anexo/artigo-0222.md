@@ -14,7 +14,7 @@ c) Perfil de risco atual do organismo de investimento alternativo e indicação 
 
 d) Principais categorias de ativos em que o organismo de investimento alternativo investiu; e
 
-e) Resultados dos testes de esforço realizados nos termos da alínea e) do n.º 3 do artigo 79.º
+e) Resultados dos testes de esforço realizados nos termos da alínea e) do n.º 1 do artigo 79.º
 
 3 - As entidades referidas no n.º 1 devem facultar à CMVM, a pedido desta, os seguintes documentos:
 
@@ -31,5 +31,7 @@ b) Uma lista pormenorizada de todos os organismos de investimento alternativo po
 7 - Caso tal seja necessário para o controlo eficaz do risco sistémico, a CMVM pode, periodicamente ou de modo aleatório, e sem prejuízo da competência do Banco de Portugal enquanto autoridade macroprudencial, requerer informações adicionais às entidades referidas no presente artigo, devendo informar a ESMA dos requisitos de informação adicionais.
 
 8 - A prestação de informação à CMVM nos termos dos n.os 1, 2 e 4 a 6 obedece ao disposto no Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

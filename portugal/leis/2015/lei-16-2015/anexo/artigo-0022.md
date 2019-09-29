@@ -1,22 +1,16 @@
 ###### Artigo 22.º — Recusa de autorização
 
-1 - A CMVM recusa a autorização quando:
+1 - A CMVM recusa a autorização de organismos de investimento coletivo que não sejam autogeridos quando:
 
 a) O conteúdo dos elementos que instruem o pedido é insuficiente;
 
-b) O organismo de investimento coletivo sob forma societária autogerido não demonstra ter capacidade para cumprir os deveres estabelecidos no presente Regime Geral;
+b) [Revogada];
 
 c) A entidade gestora da União Europeia não está autorizada a gerir organismos de investimento coletivo em valores mobiliários no Estado membro onde tem a sua sede estatutária;
 
 d) Esteja impedida a comercialização das unidades de participação do organismo de investimento coletivo em causa em Portugal, nomeadamente por força de uma disposição dos respetivos documentos constitutivos.
 
-2 - A CMVM recusa igualmente o pedido de autorização de organismo de investimento coletivo sob forma societária autogerido caso o efetivo exercício das funções de supervisão seja posto em causa por:
-
-a) Relações estreitas existentes entre o mesmo e outras pessoas singulares ou coletivas;
-
-b) Disposições legais, regulamentares ou administrativas de países terceiros que regem pessoas singulares ou coletivas com as quais mantenha tais relações; ou
-
-c) Dificuldades relacionadas com a aplicação das referidas disposições legais, regulamentares ou administrativas.
+2 - [Revogado];
 
 3 - A CMVM pode recusar a autorização para a comercialização de organismo de investimento alternativo junto de determinados segmentos específicos de investidores, caso não se encontrem reunidas as condições suficientes à sua adequada proteção, nomeadamente em termos de complexidade, liquidez dos ativos e risco do organismo de investimento alternativo.
 
@@ -25,5 +19,7 @@ c) Dificuldades relacionadas com a aplicação das referidas disposições legai
 5 - A CMVM pode recusar a aquisição de determinados tipos de ativos para o património de um organismo de investimento alternativo, sempre que a proteção dos investidores e do regular funcionamento do mercado o imponha.
 
 6 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

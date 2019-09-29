@@ -14,7 +14,7 @@ b) Haja acordo quanto à aplicação do critério fixado no número seguinte par
 
 c) Se verifiquem os requisitos mínimos de constituição de organismo de investimento alternativo fechado.
 
-5 - O valor da unidade de participação, cujo resgate seja pedido ao abrigo do disposto no n.º 2, corresponde ao do último dia do período inicialmente previsto para a duração do organismo de investimento alternativo fechado, confirmado por parecer do auditor do organismo de investimento.
+5 - O valor da unidade de participação, cujo resgate seja pedido ao abrigo do disposto no n.º 3, corresponde ao do último dia do período inicialmente previsto para a duração do OIA fechado, confirmado por parecer do auditor do organismo de investimento.
 
 6 - O n.º 2 do artigo 60.º é igualmente aplicável para efeitos do número anterior.
 
@@ -36,10 +36,14 @@ c) O pedido de admissão ou de seleção à negociação das unidades de partici
 
 12 - É objeto de comunicação à CMVM, instruída com toda a documentação a ela respeitante e com os documentos constitutivos alterados em conformidade, e imediatamente após a data da sua ocorrência ou notificação:
 
-a) A deliberação dos participantes referida na alínea a) do n.º 10;
+a) A deliberação dos participantes referida na alínea a) do n.º 9;
 
-b) A decisão do pedido referido na alínea c) do n.º 10.
+b) A decisão do pedido referido na alínea c) do n.º 9.
 
 13 - À liquidação financeira dos resgates das unidades de participação previstos no presente artigo aplica-se o disposto nos n.os 1 e 2 do artigo 45.º, com as devidas adaptações.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+> Retificado pelo/a [Declaração de Retificação n.º 31/2018 - Diário da República n.º 173/2018, Série I de 2018-09-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/31-2018-116345874), em vigor a partir de 2018-08-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01

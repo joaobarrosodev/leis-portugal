@@ -6,26 +6,24 @@
 
 a) Recusa o pedido de autorização da entidade gestora de país terceiro, em caso de inobservância dos critérios previstos nos n.os 1 e 2 do artigo 96.º, indicando as respetivas razões;
 
-b) Admite o pedido de autorização, em caso de observância dos referidos critérios e notifica:
-
-i) A Autoridade Europeia dos Valores Mobiliários e dos Mercados, solicitando que esta dê parecer sobre a avaliação efetuada; e
-
-ii) O Banco de Portugal, solicitando parecer sobre o cumprimento dos requisitos prudenciais aplicáveis, o qual deve pronunciar-se no prazo de dois meses.
+b) Admite o pedido de autorização, em caso de observância dos referidos critérios e notifica a Autoridade Europeia dos Valores Mobiliários e dos Mercados, solicitando que esta dê parecer sobre a avaliação efetuada.
 
 3 - Na sua notificação à Autoridade Europeia dos Valores Mobiliários a CMVM deve incluir a justificação dada pela entidade gestora de país terceiro para a sua avaliação relativa a Portugal, bem como informações sobre a estratégia de comercialização da entidade gestora de país terceiro.
 
-4 - Na sua notificação ao Banco de Portugal, a CMVM remete todos os elementos recebidos da entidade gestora de país terceiro.
+4 - [Revogado].
 
-5 - A decisão de autorização da CMVM depende de parecer favorável do Banco de Portugal previsto na subalínea ii) da alínea b) do n.º 2.
+5 - [Revogado].
 
-6 - Se a CMVM pretender conceder autorização contrariamente ao parecer da Autoridade Europeia dos Valores Mobiliários e dos Mercados referido na subalínea i) da alínea b) do n.º 2, a CMVM deve, com indicação das suas razões, informar:
+6 - Se a CMVM pretender conceder autorização contrariamente ao parecer da Autoridade Europeia dos Valores Mobiliários e dos Mercados referido na da alínea b) do n.º 2, a CMVM informa, com indicação das suas razões:
 
 a) A referida Autoridade Europeia desse facto;
 
-b) O Banco de Portugal; e
+b) [Revogada]; e
 
 c) Caso a entidade gestora de país terceiro pretenda comercializar unidades de participação de organismos de investimento alternativo por si geridos em outros Estados membros, as autoridades competentes destes e, se aplicável, as autoridades competentes dos Estados membros de origem dos organismos de investimento alternativo geridos pela entidade gestora de país terceiro em causa.
 
 7 - Caso a CMVM seja informada, por outra autoridade competente, da intenção desta de, contrariamente ao parecer da Autoridade Europeia dos Valores Mobiliários e dos Mercados, conceder uma autorização a uma entidade gestora de país terceiro para desenvolver a sua atividade na União Europeia e discorde da escolha do Estado membro de referência feita pela entidade gestora de país terceiro, pode submeter a questão à referida Autoridade, que pode fazer uso da competência que lhe é conferida pelo artigo 19.º do Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

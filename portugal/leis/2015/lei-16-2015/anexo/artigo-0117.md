@@ -1,4 +1,4 @@
-###### Artigo 117.º — Recusa de pedido de gestão de organismos de investimento coletivo em valores mobiliários em Portugal
+###### Artigo 117.º — Recusa de pedido de gestão de OICVM em Portugal
 
 1 - A CMVM apenas pode recusar o pedido da entidade gestora se esta:
 
@@ -8,8 +8,10 @@ b) Não estiver autorizada pelas autoridades competentes do seu Estado membro de
 
 c) Não apresentar a documentação referida no n.º 1 do artigo anterior.
 
-2 - Antes de recusar o pedido, a CMVM consulta o Banco de Portugal e as autoridades competentes do Estado membro de origem da entidade gestora.
+2 - Antes de recusar o pedido, a CMVM consulta as autoridades competentes do Estado membro de origem da entidade gestora.
 
 3 - São comunicados à Comissão Europeia o número e a natureza dos casos de recusa de pedidos nos termos do presente artigo.
 
 4 - À decisão prevista no n.º 1 é aplicável o disposto no artigo 21.º, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
