@@ -2,9 +2,9 @@
 
 1 - O imposto único de circulação incide sobre os veículos das categorias seguintes, matriculados ou registados em Portugal:
 
-a) Categoria A: Automóveis ligeiros de passageiros e automóveis ligeiros de utilização mista com peso bruto não superior a 2500 kg matriculados desde 1981 até à data da entrada em vigor do presente código;
+a) Categoria A: Automóveis ligeiros de passageiros e automóveis ligeiros de utilização mista com peso bruto não superior a 2 500 kg que tenham sido matriculados, pela primeira vez, no território nacional ou num Estado-Membro da União Europeia ou do Espaço Económico Europeu, desde 1981 até à data da entrada em vigor do presente código;
 
-b) Categoria B: Automóveis de passageiros referidos nas alíneas a) e d) do n.º 1 do artigo 2.º do Código do Imposto sobre Veículos e automóveis ligeiros de utilização mista com peso bruto não superior a 2500 kg, matriculados em data posterior à da entrada em vigor do presente código;
+b) Categoria B: Automóveis de passageiros referidos nas alíneas a) e d) do n.º 1 do artigo 2.º do Código do Imposto sobre Veículos e automóveis ligeiros de utilização mista com peso bruto não superior a 2 500 kg, cuja data da primeira matrícula, no território nacional ou num Estado-Membro da União Europeia ou do Espaço Económico Europeu, seja posterior à da entrada em vigor do presente código;
 
 c) Categoria C: Automóveis de mercadorias e automóveis de utilização mista com peso bruto superior a 2500 kg, afectos ao transporte particular de mercadorias, ao transporte por conta própria, ou ao aluguer sem condutor que possua essas finalidades;
 
@@ -21,6 +21,8 @@ g) Categoria G: Aeronaves de uso particular.
 3 - Presumem-se afectos ao transporte particular de mercadorias ou ao transporte por conta própria os veículos relativamente aos quais se não comprove a afectação ao transporte público de mercadorias ou ao transporte por conta de outrem.
 
 4 - Nos casos de veículos das categorias F e G, entende-se por uso particular o uso de uma embarcação ou de uma aeronave pelo seu proprietário ou por uma pessoa singular ou colectiva que a utilize, mediante aluguer ou a outro título, para fins não comerciais, designadamente para fins que não sejam o transporte de pessoas, de mercadorias ou a prestação de serviços, a título oneroso ou no interesse das autoridades públicas.
+
+> Alterado pelo/a Artigo 12.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 214.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
