@@ -6,9 +6,9 @@
 
 3 - Ao montante apurado nos termos do número anterior deduzem-se os pagamentos por conta calculados nos termos do artigo 105.º, efetuados no período de tributação anterior.
 
-4 - Para efeitos do disposto no n.º 2, o volume de negócios corresponde ao valor das vendas e dos serviços prestados geradores de rendimentos sujeitos e não isentos.
+4 - (Revogado)
 
-5 - No caso dos bancos, empresas de seguros e outras entidades do setor financeiro para as quais esteja prevista a aplicação de planos de contabilidade específicos, o volume de negócios é substituído pelos juros e rendimentos similares e comissões ou pelos prémios brutos emitidos e comissões de contratos de seguro e operações consideradas como contratos de investimento ou contratos de prestação de serviços, consoante a natureza da atividade exercida pelo sujeito passivo.
+5 - (Revogado)
 
 6 - Nos setores de revenda de combustíveis, de tabacos, de veículos sujeitos ao imposto automóvel e de álcool e bebidas alcoólicas podem não ser considerados, no cálculo do pagamento especial por conta, os impostos abaixo indicados, quando incluídos nos rendimentos:
 
@@ -57,6 +57,8 @@ e) Os sujeitos passivos que não efetuem o pagamento até ao final do terceiro m
 15 - A dispensa a que se refere a alínea e) do n.º 11 é válida por cada período de tributação, verificados os requisitos aí previstos, cabendo à Autoridade Tributária e Aduaneira a verificação da situação tributária do sujeito passivo.
 
 > Nota: [Artigo 197.º, Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672) O limite mínimo de pagamento especial por conta previsto no n.º 2 do artigo 106.º do Código do IRC é reduzido progressivamente até 2019, sendo substituído por um regime adequado de apuramento da matéria coletável, nos termos previstos no artigo 90.º, através da aplicação de coeficientes técnico-económicos por atividade económica a publicar em portaria.
+
+> Alterado pelo/a Artigo 25.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 263.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 

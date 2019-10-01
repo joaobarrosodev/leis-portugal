@@ -451,3 +451,5 @@
 [Artigo 141.º — Envio de documentos](anexo/artigo-0141.md)
 
 [Artigo 142.º — Classificação das atividades](anexo/artigo-0142.md)
+
+[Artigo 143.º — Volume de negócios](anexo/artigo-0143.md)
