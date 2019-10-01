@@ -10,4 +10,6 @@
 
 5 - A decisão judicial especificará os actos a praticar para integral cumprimento do dever referido no n.º 1.
 
-6 - O disposto no presente artigo aplica-se, com as adaptações necessárias, às providências cautelares a favor do contribuinte ou demais obrigados tributários, devendo o requerente invocar e provar o fundado receio de uma lesão irreparável do requerente a causar pela actuação da administração tributária e a providência requerida.
+6 - Revogado.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16

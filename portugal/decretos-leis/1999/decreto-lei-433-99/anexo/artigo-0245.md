@@ -6,7 +6,9 @@
 
 3 - Os credores referidos no número anterior podem reclamar da verificação e graduação de créditos nos termos e prazos previstos nos artigos 276.º e seguintes.
 
-4 - A reclamação referida no número anterior tem efeitos suspensivos, procedendo-se à sua remessa imediata ao tribunal tributário de 1.ª instância acompanhado de cópia autenticada do processo principal.
+4 - A reclamação referida no número anterior tem efeitos suspensivos, procedendo-se à sua remessa imediata, por via eletrónica, ao tribunal tributário de 1.ª instância, acompanhada do processo principal.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
 
 > Alterado pelo/a Artigo 126.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01
 

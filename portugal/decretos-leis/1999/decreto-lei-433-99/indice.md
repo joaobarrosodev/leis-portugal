@@ -44,7 +44,7 @@
 
 [Artigo 5.º — Mandato tributário](anexo/artigo-0005.md)
 
-[Artigo 6.º — Mandato judicial](anexo/artigo-0006.md)
+[Artigo 6.º — Patrocínio judiciário e representação em juízo](anexo/artigo-0006.md)
 
 [Artigo 7.º — Curador especial ou provisório](anexo/artigo-0007.md)
 
@@ -95,6 +95,8 @@
 ##### Subsecção II — Do expediente interno
 
 [Artigo 26.º — Recibos](anexo/artigo-0026.md)
+
+[Artigo 26.º-A — Distribuição](anexo/artigo-0026-a.md)
 
 [Artigo 27.º — Processos administrativos ou judiciais instaurados](anexo/artigo-0027.md)
 
@@ -320,7 +322,7 @@
 
 [Artigo 104.º — Cumulação de pedidos e coligação de autores](anexo/artigo-0104.md)
 
-[Artigo 105.º — Apensação](anexo/artigo-0105.md)
+[Artigo 105.º — Seleção de processos com andamento prioritário e apensação](anexo/artigo-0105.md)
 
 [Artigo 106.º — Indeferimento tácito](anexo/artigo-0106.md)
 
@@ -367,6 +369,8 @@
 #### Secção VI — Da sentença
 
 [Artigo 122.º — Conclusão dos autos. Sentença](anexo/artigo-0122.md)
+
+[Artigo 122.º-A — Julgamento em formação alargada e consulta prejudicial para o Supremo Tribunal Administrativo](anexo/artigo-0122-a.md)
 
 [Artigo 123.º — Sentença. Objecto](anexo/artigo-0123.md)
 
@@ -618,6 +622,8 @@
 
 [Artigo 206.º — Requisitos da petição](anexo/artigo-0206.md)
 
+[Artigo 206.º-A — Coligação de executados](anexo/artigo-0206-a.md)
+
 [Artigo 207.º — Local da apresentação da petição da oposição à execução](anexo/artigo-0207.md)
 
 [Artigo 208.º — Autuação da petição e remessa ao tribunal](anexo/artigo-0208.md)
@@ -782,7 +788,7 @@
 
 [Artigo 277.º — Prazo e apresentação da reclamação](anexo/artigo-0277.md)
 
-[Artigo 278.º — Subida da reclamação - Resposta da Fazenda Pública](anexo/artigo-0278.md)
+[Artigo 278.º — Regime da reclamação](anexo/artigo-0278.md)
 
 ## Título V — Dos recursos dos actos jurisdicionais
 
@@ -792,21 +798,21 @@
 
 [Artigo 281.º — Interposição, processamento e julgamento dos recursos](anexo/artigo-0281.md)
 
-[Artigo 282.º — Forma de interposição do recurso. Regras gerais. Deserção](anexo/artigo-0282.md)
+[Artigo 282.º — Interposição de recurso](anexo/artigo-0282.md)
 
-[Artigo 283.º — Alegações apresentadas simultaneamente com a interposição do recurso](anexo/artigo-0283.md)
+[Artigo 283.º — Prazo para interposição de recurso nos processos urgentes](anexo/artigo-0283.md)
 
-[Artigo 284.º — Oposição de acórdãos](anexo/artigo-0284.md)
+[Artigo 284.º — Recurso para uniformização de jurisprudência](anexo/artigo-0284.md)
 
-[Artigo 285.º — Recursos dos despachos interlocutórios na impugnação](anexo/artigo-0285.md)
+[Artigo 285.º — Recurso de revista](anexo/artigo-0285.md)
 
 [Artigo 286.º — Subida do recurso](anexo/artigo-0286.md)
 
 [Artigo 287.º — Distribuição do recurso](anexo/artigo-0287.md)
 
-[Artigo 288.º — Conclusão ao relator. Conhecimento de questões prévias](anexo/artigo-0288.md)
+[Artigo 288.º — Julgamento do recurso](anexo/artigo-0288.md)
 
-[Artigo 289.º — Vistos](anexo/artigo-0289.md)
+[Artigo 289.º — Julgamento ampliado do recurso](anexo/artigo-0289.md)
 
 [Artigo 290.º — Marcação do julgamento](anexo/artigo-0290.md)
 

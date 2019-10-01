@@ -1,4 +1,4 @@
-###### Artigo 278.º — Subida da reclamação - Resposta da Fazenda Pública
+###### Artigo 278.º — Regime da reclamação
 
 1 - O tribunal só conhecerá das reclamações quando, depois de realizadas a penhora e a venda, o processo lhe for remetido a final.
 
@@ -14,15 +14,19 @@ c) Incidência sobre bens que, não respondendo, nos termos de direito substanti
 
 d) Determinação da prestação de garantia indevida ou superior à devida;
 
-e) Erro na verificação ou graduação de créditos.
+e) Erro na verificação ou graduação de créditos;
+
+f) Falta de fundamentação da decisão relativa à apensação.
 
 4 - No caso previsto no número anterior, caso não se verificar a circunstância dos n.os 2 e 3 do artigo 277.º, o órgão da execução fiscal fará subir a reclamação no prazo de oito dias.
 
-5 - A cópia do processo executivo que acompanha a subida imediata da reclamação deve ser autenticada pela administração tributária.
+5 - Em caso de subida imediata, a administração tributária remete por via eletrónica a reclamação e o processo executivo que a acompanha.
 
-6 - A reclamação referida no presente artigo segue as regras dos processos urgentes, tendo a sua apreciação prioridade sobre quaisquer processos que devam ser apreciados no tribunal que não tenham esse carácter.
+6 - A reclamação referida no n.º 3 suspende os efeitos do ato reclamado e segue as regras dos processos urgentes.
 
 7 - Considera-se haver má fé, para efeitos de tributação em sanção pecuniária por esse motivo, a apresentação do pedido referido no n.º 3 do presente artigo sem qualquer fundamento razoável.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
 
 > Alterado pelo/a Artigo 222.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 

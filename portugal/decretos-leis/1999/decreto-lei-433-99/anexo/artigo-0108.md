@@ -4,7 +4,9 @@
 
 2 - Na petição indicar-se-á o valor do processo ou a forma como se pretende a sua determinação a efectuar pelos serviços competentes da administração tributária.
 
-3 - Com a petição, elaborada em triplicado, sendo uma cópia para arquivo e outra para o representante da Fazenda Pública, o impugnante oferecerá os documentos de que dispuser, arrolará testemunhas e requererá as demais provas que não dependam de ocorrências supervenientes.
+3 - Com a petição, o impugnante oferece os documentos de que dispuser, arrola testemunhas e requererá as demais provas que não dependam de ocorrências supervenientes.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
 
 > Alterado pelo/a Artigo 50.º do/a [Lei n.º 109-B/2001 - Diário da República n.º 298/2001, 2º Suplemento, Série I-A de 2001-12-27](https://diariodarepublica.pt/dr/detalhe/lei/109-b-2001-229157), em vigor a partir de 2002-01-01
 

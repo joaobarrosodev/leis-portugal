@@ -18,13 +18,15 @@
 
 9 - [Revogado.]
 
-10 - As notificações efetuadas para o domicílio fiscal eletrónico consideram-se efetuadas no quinto dia posterior ao registo de disponibilização daquelas no sistema de suporte ao serviço público de notificações eletrónicas associado à morada única digital ou na caixa postal eletrónica da pessoa a notificar.
+10 - As notificações efetuadas para o domicílio fiscal eletrónico consideram-se efetuadas no décimo quinto dia posterior ao registo de disponibilização daquelas, sendo que a contagem só se inicia no primeiro dia útil seguinte, no sistema de suporte ao serviço público de notificações eletrónicas associado à morada única digital ou na caixa postal eletrónica da pessoa a notificar.
 
 11 - A presunção do número anterior só pode ser ilidida pelo notificado quando, por facto que não lhe seja imputável, a notificação ocorrer em data posterior à presumida e nos casos em que se comprove que o contribuinte comunicou a alteração daquela nos termos do artigo 43.º
 
 12 - O acto de notificação será nulo no caso de falta de indicação do autor do acto e, no caso de este o ter praticado no uso de delegação ou subdelegação de competências, da qualidade em que decidiu, do seu sentido e da sua data.
 
 13 - O presente artigo não prejudica a aplicação do disposto no n.º 6 do artigo 45.º da Lei Geral Tributária.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 296.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
