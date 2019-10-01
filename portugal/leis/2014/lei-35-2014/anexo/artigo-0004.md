@@ -36,7 +36,9 @@ m) Greve e lock-out.
 
 5 - O regime do Código do Trabalho e legislação complementar, em matéria de acidentes de trabalho e doenças profissionais, é aplicável aos trabalhadores que exercem funções públicas nas entidades referidas nas alíneas b) e c) do n.º 1 do artigo 2.º
 
-6 - Para efeitos de fiscalização do cumprimento da legislação relativa à segurança e saúde no trabalho é aplicável o regime das contraordenações laborais previsto no Código do Trabalho e legislação complementar, com as adaptações a fixar em diploma próprio.
+6 - Para efeitos de fiscalização do cumprimento da legislação relativa à segurança e saúde no trabalho, é aplicável o regime das contraordenações laborais previsto no Código do Trabalho e legislação complementar, com as adaptações constantes do título IV da parte I da presente lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/79-2019-124346830), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 73/2017 - Diário da República n.º 157/2017, Série I de 2017-08-16](https://diariodarepublica.pt/dr/detalhe/lei/73-2017-108001409), em vigor a partir de 2017-10-01
 

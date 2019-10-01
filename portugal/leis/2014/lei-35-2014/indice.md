@@ -138,6 +138,24 @@
 
 [Artigo 16.º — Exercício do direito de participação](anexo/artigo-0016.md)
 
+## Título IV — Segurança e saúde no trabalho
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 79/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/79-2019-124346830), em vigor a partir de 2019-10-01
+
+[Artigo 16.º-A — Disposição geral](anexo/artigo-0016-a.md)
+
+[Artigo 16.º-B — Conceito](anexo/artigo-0016-b.md)
+
+[Artigo 16.º-C — Informação ao serviço de segurança e saúde no trabalho](anexo/artigo-0016-c.md)
+
+[Artigo 16.º-D — Serviços comuns](anexo/artigo-0016-d.md)
+
+[Artigo 16.º-E — Sujeito responsável pela contraordenação](anexo/artigo-0016-e.md)
+
+[Artigo 16.º-F — Valores das coimas e sanções acessórias](anexo/artigo-0016-f.md)
+
+[Artigo 16.º-G — Destino do produto das coimas](anexo/artigo-0016-g.md)
+
 ## Parte II — Vínculo de emprego público
 
 ## Título I — Trabalhador e empregador

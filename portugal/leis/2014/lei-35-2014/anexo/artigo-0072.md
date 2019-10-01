@@ -22,6 +22,14 @@ i) Explorar, com fins lucrativos, quaisquer cantinas, refeitórios, economatos o
 
 j) Fazer cessar o vínculo e readmitir o trabalhador, mesmo com o seu acordo, havendo o propósito de o prejudicar em direitos ou garantias decorrentes da antiguidade.
 
-2 - Os trabalhadores têm o direito de frequentar ações de formação e aperfeiçoamento necessárias ao seu desenvolvimento profissional.
+2 - Os trabalhadores têm o direito de frequentar ações de formação e aperfeiçoamento para o seu desenvolvimento profissional, incluindo as necessárias à renovação dos títulos profissionais obrigatórios para o desempenho das funções integradas no conteúdo funcional das respetivas carreiras.
+
+3 - Consideram-se incluídos no disposto do número anterior:
+
+a) O reembolso das despesas com formação obrigatória sempre que esta não seja diretamente assegurada pelo empregador público;
+
+b) Os encargos com a obtenção do título habilitante, quando posterior à constituição da relação jurídica de emprego público e suceda por causa ou no interesse da mesma.
 
 > Nota: [Artigo 3.º, Lei n.º 82/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/82-2019-124346833) A presente lei entra em vigor com o Orçamento do Estado subsequente à sua publicação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 82/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/82-2019-124346833)
