@@ -6,15 +6,17 @@ a) A reconciliação dos cônjuges separados;
 
 b) A separação e divórcio por mútuo consentimento, excepto nos casos em que os cônjuges não apresentam algum dos acordos a que se refere o n.º 1 do artigo 1775.º do Código Civil, em que algum dos acordos apresentados não é homologado ou nos casos resultantes de acordo obtido no âmbito de processo de separação ou divórcio sem consentimento do outro cônjuge;
 
-c) A declaração de dispensa de prazo internupcial.
+c) Revogada;
 
 2 - Os processos previstos nas alíneas a) e b) do número anterior podem ser instaurados em qualquer conservatória do registo civil.
 
-3 - A declaração de dispensa de prazo internupcial é efectuada pela conservatória de registo civil competente para a organização do processo preliminar de publicações para o casamento da requerente.
+3 - Revogado.
 
 4 - No âmbito das competências previstas no n.º 1 do presente artigo, os interessados apresentam o pedido mediante a entrega de requerimento na conservatória, fundamentando de facto e de direito, indicando as provas e juntando a prova documental.
 
 5 - O conservador verifica o preenchimento dos pressupostos legais, podendo determinar para esse efeito a prática de actos e a produção da prova eventualmente necessária, e declara, em seguida, a procedência do pedido.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 85/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/85-2019-124392057), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 61/2008 - Diário da República n.º 212/2008, Série I de 2008-10-31](https://diariodarepublica.pt/dr/detalhe/lei/61-2008-439097), em vigor a partir de 2008-11-30
 
