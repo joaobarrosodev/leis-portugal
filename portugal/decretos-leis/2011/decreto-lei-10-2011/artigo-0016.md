@@ -14,4 +14,6 @@ e) A livre apreciação dos factos e a livre determinação das diligências de 
 
 f) A cooperação e boa fé processual, aplicável aos árbitros, às partes e aos mandatários;
 
-g) A publicidade, assegurando-se a divulgação das decisões arbitrais devidamente expurgadas de quaisquer elementos susceptíveis de identificar a pessoa ou pessoas a que dizem respeito.
+g) A publicidade, assegurando-se a divulgação e publicação das decisões arbitrais, nos termos do artigo 185.º-B do Código de Processo nos Tribunais Administrativos, devidamente expurgadas de quaisquer elementos suscetíveis de identificar a pessoa ou pessoas a que dizem respeito.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
