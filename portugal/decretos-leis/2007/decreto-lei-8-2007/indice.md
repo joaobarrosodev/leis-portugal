@@ -26,6 +26,8 @@
 
 [Artigo 10.º — Base de dados das contas anuais](artigo-0010.md)
 
+[Artigo 10.º-A — Regulamentação prévia necessária à entrega do ficheiro SAF-T(PT), relativo à contabilidade](artigo-0010-a.md)
+
 ### Capítulo II — Alterações legislativas
 
 [Artigo 11.º — Alteração ao Código das Sociedades Comerciais](artigo-0011.md)

@@ -30,7 +30,13 @@ c) A declaração anual prevista nos n.os 1 e 2 do artigo 52.º do Código do Im
 
 5 - O cumprimento das obrigações legais referidas no n.º 1 e na alínea a) do n.º 2 fica dependente da submissão prévia do ficheiro normalizado de auditoria tributária, designado de SAF-T (PT), relativo à contabilidade, à Autoridade Tributária e Aduaneira e respetiva validação, sem a qual não é possível a entrega da IES/DA, nos termos a definir por portaria dos membros do Governo responsáveis pela área das finanças, pelo INE, I. P., e pelas áreas da justiça e da economia.
 
-6 - Para efeitos contraordenacionais, a obrigação de entrega da IES/DA constitui uma obrigação distinta da submissão e validação do ficheiro normalizado referido no número anterior.
+6 - No processo de submissão prévia a que se refere o número anterior, devem ser excluídos, previamente à submissão, os campos de dados do ficheiro normalizado de auditoria tributária, designado de SAF-T(PT), relativo à contabilidade, que sejam considerados de menor relevância ou de desproporcionalidade face ao âmbito e objeto do presente diploma, designadamente dados que possam por em causa deveres de sigilo a que, legal ou contratualmente, os sujeitos passivos se encontrem obrigados.
+
+7 - Para efeitos dos números anteriores e demais artigos do presente diploma, os campos de dados do ficheiro normalizado SAF-T(PT), relativo à contabilidade, e os procedimentos a adotar, são definidos por decreto-lei.
+
+8 - Para efeitos contraordenacionais, a obrigação de entrega da IES/DA constitui uma obrigação distinta da submissão e validação do ficheiro normalizado referido nos números anteriores.
+
+> Alterado pelo/a Artigo 21.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 87/2018 - Diário da República n.º 210/2018, Série I de 2018-10-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/87-2018-116826872), em vigor a partir de 2018-11-01
 
