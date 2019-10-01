@@ -12,6 +12,8 @@ d) A Portaria n.º 1179/95, de 26 de Setembro.
 
 2 - A revogação da Portaria n.º 1179/95, de 26 de Setembro, que aprovou o modelo de notificação da modalidade adoptada pelo empregador para a organização do serviço de segurança e de saúde no trabalho, produz efeitos a partir da entrada em vigor da portaria a que se refere o artigo 113.º
 
-3 - A revogação do Decreto-Lei n.º 441/91, de 14 de Novembro, que aprova o enquadramento nacional da segurança e saúde no trabalho, no que se refere ao sector público e aos trabalhadores que exercem funções públicas nos serviços da administração directa, indirecta, regional e local, bem como nos órgãos e serviços referidos no n.º 3 do artigo 3.º da Lei n.º 12-A/2008, de 27 de Fevereiro, produz efeitos a partir da data de entrada em vigor do diploma que regula a mesma matéria.
+3 - Revogado.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 79/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/79-2019-124346830), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a [Lei n.º 3/2014 - Diário da República n.º 19/2014, Série I de 2014-01-28](https://diariodarepublica.pt/dr/detalhe/lei/3-2014-571052)

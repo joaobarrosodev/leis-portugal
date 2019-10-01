@@ -100,6 +100,10 @@
 
 ### Capítulo V — Protecção do património genético
 
+#### Secção I — Disposições gerais
+
+[Artigo 41.º — Riscos para o património genético](artigo-0041.md)
+
 [Artigo 42.º — Avaliação de riscos susceptíveis de efeitos prejudiciais no património genético](artigo-0042.md)
 
 [Artigo 43.º — Deveres de informação específica](artigo-0043.md)
@@ -111,10 +115,6 @@
 [Artigo 46.º — Registo, arquivo e conservação de documentos](artigo-0046.md)
 
 [Artigo 47.º — Orientações práticas](artigo-0047.md)
-
-#### Secção I — Disposições gerais
-
-[Artigo 41.º — Riscos para o património genético](artigo-0041.md)
 
 ### Capítulo VI — Atividades proibidas ou condicionadas em geral
 

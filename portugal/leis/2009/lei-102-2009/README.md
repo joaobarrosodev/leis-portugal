@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-06-01 | Decreto-Lei n.º 88/2015 |
 | 2015-11-01 | Lei n.º 146/2015 |
 | 2016-09-22 | Lei n.º 28/2016 |
+| 2019-10-01 | Lei n.º 79/2019 |
