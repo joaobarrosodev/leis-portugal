@@ -6,9 +6,15 @@ Despesas elegíveis
 
 (ver documento original)
 
+Outras despesas elegíveis
+
+14 - É elegível uma despesa, na forma de custo simplificado, tendo em vista suportar os custos de deslocações aos mercados locais, nomeadamente os custos de transporte, portagens e alimentação, no valor de 60 euros por deslocação, conforme os limites definidos nos n.os 4 e 5 do artigo 34.º
+
 Despesas não elegíveis
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 338/2019 - Diário da República n.º 187/2019, Série I de 2019-09-30](https://diariodarepublica.pt/dr/detalhe/portaria/338-2019-125016448), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 133/2019 - Diário da República n.º 89/2019, Série I de 2019-05-09](https://diariodarepublica.pt/dr/detalhe/portaria/133-2019-122253266), em vigor a partir de 2019-05-10
 

@@ -26,4 +26,8 @@ j) Terem domicílio fiscal num dos concelhos abrangidos pela área geográfica c
 
 3 - Para efeitos do disposto na alínea h) do n.º 1, consideram-se pagamentos diretos os previstos nas alíneas a) a e) do n.º 1 do artigo 1.º da Portaria n.º 57/2015, de 27 de fevereiro, na sua atual redação, nas alíneas a) e b) do n.º 1 do artigo 4.º do Despacho normativo n.º 2/2015, de 20 de janeiro, na sua atual redação, e nas alíneas a) a c) do n.º 1 do artigo 3.º do Despacho normativo n.º 14/2014, de 29 de outubro, na sua atual redação.
 
+4 - O disposto na alínea h) do n.º 1, do presente artigo, não é aplicável às candidaturas com investimentos em explorações agrícolas abrangidas por fenómenos de seca.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 338/2019 - Diário da República n.º 187/2019, Série I de 2019-09-30](https://diariodarepublica.pt/dr/detalhe/portaria/338-2019-125016448), em vigor a partir de 2019-10-01
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 238/2017 - Diário da República n.º 145/2017, Série I de 2017-07-28](https://diariodarepublica.pt/dr/detalhe/portaria/238-2017-107773653), em vigor a partir de 2017-07-29
