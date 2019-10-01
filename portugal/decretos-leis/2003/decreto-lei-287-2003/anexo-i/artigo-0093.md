@@ -12,6 +12,14 @@
 
 6 - O titular do prédio, que seja um sujeito passivo abrangido pela obrigação prevista no n.º 9 do artigo 19.º da Lei Geral Tributária, apenas pode obter a caderneta predial, urbana e rústica de base não cadastral, referida no n.º 1, por via eletrónica no Portal das Finanças.
 
+7 - Os advogados e solicitadores podem, no exercício da sua profissão, ter acesso à informação constante das cadernetas prediais, sem que se lhes possa opor o regime da confidencialidade, nas seguintes condições:
+
+a) Quando se trate de matéria relacionada com o interesse efetivo dos respetivos clientes;
+
+b) Sujeição a deveres de confidencialidade relativamente à informação que consultam.
+
+> Alterado pelo/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
+
 > Alterado pelo/a Artigo 213.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
 > Alterado pelo/a Artigo 93.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
