@@ -1,6 +1,10 @@
 ###### Artigo 27.º — Pagamento do imposto apurado pelo sujeito passivo
 
-1 - Sem prejuízo do disposto no regime especial referido nos artigos 60.º e seguintes, os sujeitos passivos são obrigados a entregar o montante do imposto exigível, apurado nos termos dos artigos 19.º a 26.º e 78.º, no prazo previsto no artigo 41.º, nos locais de cobrança legalmente autorizados.
+1 - Sem prejuízo do disposto no regime especial referido nos artigos 60.º e seguintes, os sujeitos passivos são obrigados a entregar o montante do imposto exigível, apurado nos termos dos artigos 19.º a 26.º e 78.º, nos locais de cobrança legalmente autorizados, nos seguintes prazos:
+
+a) Até ao dia 15 do 2.º mês seguinte àquele a que respeitam as operações, no caso de sujeitos passivos abrangidos pela alínea a) do n.º 1 do artigo 41.º;
+
+b) Até ao dia 20 do 2.º mês seguinte ao trimestre do ano civil a que respeitam as operações, no caso de sujeitos passivos abrangidos pela alínea b) do n.º 1 do artigo 41.º
 
 2 - As pessoas referidas na alínea c) do n.º 1 do artigo 2.º, bem como as que pratiquem uma só operação tributável nas condições referidas na alínea a) da mesma disposição, devem entregar nos locais de cobrança legalmente autorizados o correspondente imposto nos prazos de, respetivamente, 15 dias a contar da emissão da fatura e até ao final do mês seguinte ao da conclusão da operação.
 
@@ -25,6 +29,8 @@ c) Pratiquem exclusivamente operações sujeitas e não isentas ou isentas com d
 d) Não beneficiem, à data em que a opção produza efeitos, de diferimento do pagamento do IVA relativo a anteriores importações.
 
 9 - A forma e prazo de exercício da opção prevista no número anterior são reguladas por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 200.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672)
 
