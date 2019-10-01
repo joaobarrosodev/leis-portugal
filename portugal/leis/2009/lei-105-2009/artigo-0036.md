@@ -19,3 +19,5 @@ d) Data de início do trabalho.
 2 - No caso previsto no número anterior, a duração total de contratos de trabalho a termo com a mesma entidade produtora ou organizadora dos espectáculos não pode exceder 60 dias de trabalho no ano civil.
 
 3 - Em caso de violação do disposto em qualquer dos números anteriores, o contrato considera-se celebrado pelo prazo de seis meses, contando-se nesse prazo a duração de contratos anteriores celebrados ao abrigo dos mesmos preceitos.»
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106)

@@ -82,7 +82,17 @@
 
 [Artigo 32.º — Prestação anual de informação sobre a actividade social da empresa](artigo-0032.md)
 
-### Capítulo IX — Disposições finais e transitórias
+### Capítulo IX — Referendo para a instituição de regime de banco de horas grupal
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
+
+[Artigo 32.º-A — Convocação, informações e questão a referendar](artigo-0032-a.md)
+
+[Artigo 32.º-B — Procedimento em caso de microempresa](artigo-0032-b.md)
+
+### Capítulo x
+
+> Aditado pelo/a Artigo 9.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
 
 [Artigo 33.º — Informação sobre prestadores de serviço](artigo-0033.md)
 

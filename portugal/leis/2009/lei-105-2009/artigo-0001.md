@@ -18,4 +18,8 @@ g) Suspensão de execuções quando o executado seja trabalhador com retribuiç�
 
 h) Informação periódica sobre a actividade social da empresa.
 
+i) Referendo para a instituição de regime de banco de horas grupal.
+
 2 - O regime a que se refere a alínea b) do número anterior transpõe parcialmente para a ordem jurídica interna a Directiva n.º <a href="eurlex.asp?ano=1994&id=394L0033" title="Link para Directiva da Comunidade Europeia">94/33/CE</a>, do Conselho, de 22 de Junho, relativa à protecção dos jovens no trabalho.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 93/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/93-2019-124417106), em vigor a partir de 2019-10-01
