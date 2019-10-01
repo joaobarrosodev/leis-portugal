@@ -152,9 +152,9 @@
 
 [Artigo 51.º — Compensação do imposto](anexo-i/artigo-0051.md)
 
-[Artigo 52.º — Declaração anual](anexo-i/artigo-0052.md)
-
 [Artigo 52.º-A — Declaração mensal de imposto do selo](anexo-i/artigo-0052-a.md)
+
+[Artigo 52.º — Declaração anual](anexo-i/artigo-0052.md)
 
 [Artigo 53.º — Obrigações contabilísticas](anexo-i/artigo-0053.md)
 
@@ -164,9 +164,9 @@
 
 [Artigo 56.º — Declaração anual das entidades públicas](anexo-i/artigo-0056.md)
 
-[Artigo 57.º — Obrigações dos tribunais](anexo-i/artigo-0057.md)
-
 [Artigo 56.º-A — Declaração mensal das entidades públicas](anexo-i/artigo-0056-a.md)
+
+[Artigo 57.º — Obrigações dos tribunais](anexo-i/artigo-0057.md)
 
 [Artigo 58.º — Títulos de crédito passados no estrangeiro](anexo-i/artigo-0058.md)
 
@@ -194,9 +194,9 @@
 
 [Artigo 69.º — Envio pelo correio](anexo-i/artigo-0069.md)
 
-[Artigo 70.º — Direito de preferência](anexo-i/artigo-0070.md)
-
 [Artigo 70.º-A — Desincentivo ao crédito ao consumo](anexo-i/artigo-0070-a.md)
+
+[Artigo 70.º — Direito de preferência](anexo-i/artigo-0070.md)
 
 [Anexo II — Tabela Geral do Imposto do Selo](anexo-ii/anexo.md)
 

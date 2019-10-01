@@ -47,3 +47,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-24 | Lei n.º 22/2017 |
 | 2018-01-01 | Lei n.º 114/2017 |
 | 2019-01-01 | Lei n.º 71/2018 |
+| 2019-10-01 | Lei n.º 119/2019 |
