@@ -306,7 +306,7 @@
 
 [Artigo 109.º — Dizeres das embalagens](anexo/artigo-0109.md)
 
-[Artigo 110.º — Sistema de selagem](anexo/artigo-0110.md)
+[Artigo 110.º — Marcação das embalagens](anexo/artigo-0110.md)
 
 [Artigo 111.º — Proibição de detenção e comercialização](anexo/artigo-0111.md)
 

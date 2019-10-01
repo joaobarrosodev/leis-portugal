@@ -16,9 +16,11 @@ f) A designação do tipo de produto;
 
 g) A mensagem com o aviso de saúde, nos termos da legislação aplicável.
 
-2 - Nas embalagens destinadas a exportação ou a provisões de bordo é dispensada a indicação do preço de venda ao público, devendo constar nessas embalagens, em local perfeitamente visível, a referência «exportação», salvo nas situações devidamente fundamentadas e autorizadas pelo director da alfândega.
+2 - Nas embalagens destinadas a exportação ou a provisões de bordo é dispensada a indicação do preço de venda ao público.
 
-3 - O fabricante tem a faculdade de fazer constar das embalagens, pacotes e volumes o código de barras do produto.
+3 - (Revogado.)
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 211.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

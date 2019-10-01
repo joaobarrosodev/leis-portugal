@@ -1,8 +1,8 @@
-###### Artigo 110.º — Sistema de selagem
+###### Artigo 110.º — Marcação das embalagens
 
-1 - As embalagens de venda ao público de tabaco manufacturado para consumo no território nacional devem ter aposta, antes da sua introdução no consumo e de modo a não permitir a reutilização, uma estampilha especial, cujo modelo e forma de aposição são regulamentados por portaria do membro do Governo responsável pela área das finanças.
+1 - As embalagens de venda ao público de tabaco manufaturado para consumo no território nacional devem ter aposta, antes da sua introdução no consumo, uma estampilha especial, cujo modelo, forma de aposição e controlo são regulamentados por portaria do membro do Governo responsável pela área das finanças, a qual é utilizada como elemento de segurança, sendo complementada por um identificador único, sempre que exigível, nos termos da legislação aplicável.
 
-2 - As formalidades a observar para a requisição, fornecimento e controlo das estampilhas especiais são regulamentadas por portaria do membro do Governo responsável pela área das finanças.
+2 - As formalidades a observar para a requisição e o fornecimento das estampilhas especiais e do identificador único, bem como os correspondentes preços unitários, são determinados por portaria do membro do Governo responsável pela área das finanças.
 
 3 - As embalagens de tabaco manufacturado para venda ao público devem ostentar a estampilha especial com as características definidas para o ano da respectiva comercialização, sendo proibida a comercialização de produtos que ostentem estampilhas diferentes, salvo nas situações e nos períodos consagrados na portaria prevista no número anterior.
 
@@ -15,5 +15,7 @@
 7 - Sempre que não haja preço de venda ao público homologado, a liquidação do imposto é feita com base no preço de venda ao público de marcas equiparáveis já comercializadas no mercado nacional.
 
 8 - A requisição de estampilhas especiais por operadores económicos sem estatuto IEC depende da constituição de uma garantia, cujo montante mínimo deve ser igual a 25 % do imposto exigível pelos produtos de tabaco correspondentes às estampilhas em causa.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 132.º do/a [Lei n.º 64-B/2011 - Diário da República n.º 250/2011, 1º Suplemento, Série I de 2011-12-30](https://diariodarepublica.pt/dr/detalhe/lei/64-b-2011-243769), em vigor a partir de 2012-01-01
