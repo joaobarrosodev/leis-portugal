@@ -1,8 +1,8 @@
 ###### Artigo 34.º-A — Isenção de garantia
 
-1 - As dívidas de imposto sobre o rendimento das pessoas singulares (IRS) e de imposto sobre o rendimento das pessoas coletivas (IRC) de valor inferior, respetivamente, a (euro) 5 000 e (euro) 10 000 podem ser pagas em prestações antes da instauração do processo executivo, com isenção de garantia, desde que o requerente não seja devedor de quaisquer tributos administrados pela Autoridade Tributária e Aduaneira, nos termos do presente artigo.
+1 - As dívidas de imposto sobre o rendimento das pessoas singulares (IRS) e de imposto sobre o rendimento das pessoas coletivas (IRC) de valor igual ou inferior, respetivamente, a (euro) 5 000 e (euro) 10 000 podem ser pagas em prestações, com isenção de garantia, desde que o requerente não seja devedor de quaisquer tributos administrados pela Autoridade Tributária e Aduaneira, nos termos do presente artigo.
 
-2 - Os pedidos de pagamento em prestações a que se refere o número anterior são apresentados preferencialmente por via electrónica, ou nos serviços de finanças da área onde o contribuinte tenha o seu domicílio fiscal, até 15 dias após o termo do prazo para o pagamento voluntário e devem conter a identificação do requerente e a natureza da dívida.
+2 - Os pedidos de pagamento em prestações a que se refere o número anterior são apresentados por via eletrónica até 15 dias após o termo do prazo para o pagamento voluntário e devem conter a identificação do requerente e a natureza da dívida.
 
 3 - No prazo de 15 dias após a sua recepção, os pedidos são deferidos pelo chefe do serviço de finanças uma vez verificado que o requerente não é devedor de quaisquer outros tributos administrados pela DGCI.
 
@@ -17,6 +17,8 @@
 7 - A falta de pagamento de qualquer das prestações nos termos dos números anteriores importa o vencimento imediato das seguintes e a instauração do processo de execução fiscal pelo valor em dívida.
 
 8 - O disposto do presente artigo não é aplicável às dívidas por falta de entrega dentro dos respectivos prazos legais de quaisquer retenções de imposto.
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 184.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 
