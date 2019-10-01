@@ -26,6 +26,8 @@
 
 [Artigo 9.º — Queixas e reclamações](artigo-0009.md)
 
+[Artigo 9.º-A — Questionário de satisfação serviços de saúde materna e obstetrícia](artigo-0009-a.md)
+
 [Artigo 10.º — Direito de associação](artigo-0010.md)
 
 [Artigo 11.º — Menores e incapazes](artigo-0011.md)
@@ -42,13 +44,31 @@
 
 [Artigo 15.º — Direitos e deveres do acompanhante](artigo-0015.md)
 
-#### Secção II — Acompanhamento da mulher grávida durante o parto
+#### Secção II — Regime de proteção na preconceção, na procriação medicamente assistida, na gravidez, no parto, no nascimento e no puerpério
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 110/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/110-2019-124539905), em vigor a partir de 2019-10-01
+
+[Artigo 15.º-A — Princípios](artigo-0015-a.md)
+
+[Artigo 15.º-B — Prestação de cuidados na preconceção](artigo-0015-b.md)
+
+[Artigo 15.º-C — Prestação de cuidados na assistência na gravidez](artigo-0015-c.md)
+
+[Artigo 15.º-D — Prestação de cuidados nos cursos de preparação para o parto e a parentalidade](artigo-0015-d.md)
+
+[Artigo 15.º-E — Prestação de cuidados para a elaboração do plano de nascimento](artigo-0015-e.md)
+
+[Artigo 15.º-F — Prestação de cuidados durante o trabalho de parto](artigo-0015-f.md)
+
+[Artigo 15.º-G — Prestação de cuidados durante o puerpério](artigo-0015-g.md)
+
+[Artigo 15.º-H — Alimentação de lactentes e de crianças pequenas](artigo-0015-h.md)
 
 [Artigo 16.º — Condições do acompanhamento](artigo-0016.md)
 
 [Artigo 17.º — Condições de exercício](artigo-0017.md)
 
-[Artigo 18.º — Cooperação entre o acompanhante e os serviços](artigo-0018.md)
+[Artigo 18.º — Cooperação entre serviços, o acompanhante e a mulher grávida ou puérpera](artigo-0018.md)
 
 #### Secção III — Acompanhamento em internamento hospitalar
 
@@ -76,6 +96,8 @@
 
 [Artigo 27.º-A — Sistema Integrado de Gestão do Acesso](artigo-0027-a.md)
 
+[Artigo 27.º-B — Acompanhamento e monitorização](artigo-0027-b.md)
+
 [Artigo 28.º — Reclamação](artigo-0028.md)
 
 [Artigo 29.º — Regime sancionatório](artigo-0029.md)
@@ -86,7 +108,9 @@
 
 [Artigo 31.º — Adaptação dos serviços de urgência do SNS ao direito de acompanhamento](artigo-0031.md)
 
-[Artigo 32.º — Adaptação dos estabelecimentos públicos de saúde ao direito de acompanhamento da mulher grávida](artigo-0032.md)
+[Artigo 32.º — Deveres dos serviços de saúde no acompanhamento da mulher grávida](artigo-0032.md)
+
+[Artigo 32.º-A — Adaptação dos serviços de obstetrícia e ginecologia do SNS](artigo-0032-a.md)
 
 [Artigo 33.º — Norma revogatória e produção de efeitos](artigo-0033.md)
 
