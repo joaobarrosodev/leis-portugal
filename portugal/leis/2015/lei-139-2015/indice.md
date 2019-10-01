@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — ESTATUTO DA ORDEM DOS CONTABILISTAS CERTIFICADOS](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -45,6 +47,10 @@
 [Artigo 11.º — Modos de exercício da atividade](anexo-i/artigo-0011.md)
 
 [Artigo 12.º — Contabilista certificado suplente](anexo-i/artigo-0012.md)
+
+[Artigo 12.º-A — Justo impedimento de curta duração](anexo-i/artigo-0012-a.md)
+
+[Artigo 12.º-B — Justo impedimento prolongado](anexo-i/artigo-0012-b.md)
 
 ### Capítulo III — Membros
 
@@ -309,6 +315,8 @@
 [Artigo 126.º — Disponibilização de informação](anexo-i/artigo-0126.md)
 
 [Artigo 127.º — Cooperação administrativa](anexo-i/artigo-0127.md)
+
+[Anexo II — CÓDIGO DEONTOLÓGICO DOS CONTABILISTAS CERTIFICADOS](anexo-ii/anexo.md)
 
 ### Capítulo I — Disposições gerais
 
