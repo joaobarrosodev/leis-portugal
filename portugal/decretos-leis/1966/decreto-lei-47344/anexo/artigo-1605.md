@@ -10,6 +10,8 @@
 
 5. O impedimento cessa ainda se o casamento se dissolver por morte de um dos cônjuges, estando estes separados judicialmente de pessoas e bens, quando já tenham decorrido, desde a data do trânsito em julgado da sentença, os prazos fixados nos números anteriores.
 
+> Revogado pelo/a Artigo 2.º do/a [Lei n.º 85/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/85-2019-124392057), em vigor a partir de 2019-10-01
+
 > Alterado pelo/a Artigo 48.º do/a [Decreto-Lei n.º 496/77 - Diário da República n.º 273/1977, 1º Suplemento, Série I de 1977-11-25](https://diariodarepublica.pt/dr/detalhe/decreto-lei/496-1977-300030), em vigor a partir de 1978-04-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 561/76 - Diário da República n.º 166/1976, Série I de 1976-07-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/561-1976-430593)
