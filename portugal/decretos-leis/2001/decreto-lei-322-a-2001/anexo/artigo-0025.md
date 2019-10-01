@@ -20,7 +20,7 @@
 
 1.6.2 - Tratando-se de registo subsequente - (euro) 30;
 
-1.7 - Pela menção de reserva de propriedade ou pelo seu cancelamento são devidos 50 % dos emolumentos previstos nos n.os 1.2, 1.3 e 1.6.2, respetivamente;
+1.7 - Pela reserva de propriedade ou pelo seu cancelamento são devidos 50/prct. dos emolumentos previstos nos n.os 1.2, 1.3 e 1.6.2, respetivamente;
 
 1.8 - Se o registo for requerido fora de prazo, é devido valor igual ao do emolumento;
 
@@ -33,6 +33,8 @@
 1.11.1 - Se o emolumento previsto para o ato de registo requerido for inferior ao valor previsto nos n.os 1.10 e 1.11, pela desistência ou pela recusa é devido o emolumento correspondente ao ato;
 
 1.12 - Pelo suprimento oficioso de deficiências que ocorra no âmbito dos n.os 2 e 3 do artigo 42.º-A do Decreto n.º 55/75, de 12 de fevereiro - (euro) 10.
+
+1.13 - No emolumento do ato principal está incluído o do registo de afetação do veículo ao regime de aluguer sem condutor, do registo do ónus de tributação residual e de intransmissibilidade, ou do registo de utilizador não proprietário, consoante o caso, quando tais atos devam ser realizados oficiosamente na dependência daquele.
 
 2 - Certidões, fotocópias, certificados de matrícula, informações:
 
@@ -125,6 +127,8 @@
 14 - Os montantes pecuniários a pagar em resultado da aplicação de reduções emolumentares previstas nesta tabela devem ser arredondados, por excesso ou por defeito, para a unidade decimal mais próxima. Caso os montantes pecuniários a pagar resultem num valor exatamente intermédio, o montante deve ser arredondado por excesso.
 
 14.1 - (Revogado.)
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 29.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 

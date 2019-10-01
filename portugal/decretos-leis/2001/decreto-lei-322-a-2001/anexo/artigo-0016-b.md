@@ -12,6 +12,10 @@ d) Averbamentos de actualização das inscrições, quanto à residência ou sed
 
 e) (Revogada.)
 
+f) A recusa e a desistência de atos de registo quando o facto já se encontrar registado;
+
+g) A desistência de ato que beneficie de gratuitidade ou de isenção emolumentar.
+
 2 - São ainda gratuitos os seguintes actos:
 
 a) Rectificação de actos de registo ou documentos resultante de inexactidão proveniente de deficiência dos títulos emitidos pelos serviços dos registos e do notariado;
@@ -19,6 +23,8 @@ a) Rectificação de actos de registo ou documentos resultante de inexactidão p
 b) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 de Março;
 
 c) Certidões, fotocópias, informações e comunicações que decorram do cumprimento de obrigações legais e que não devam entrar em regra de custas.
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 111/2019 - Diário da República n.º 156/2019, Série I de 2019-08-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/111-2019-123962149)
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 

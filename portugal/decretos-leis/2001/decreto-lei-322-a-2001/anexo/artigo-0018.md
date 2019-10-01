@@ -46,7 +46,7 @@ a) A organização do processo de casamento;
 
 b) (Revogado.)
 
-c) A declaração de dispensa de prazo internupcial;
+c) (Revogado.)
 
 d) A declaração de consentimento para casamento de menores;
 
@@ -253,6 +253,8 @@ c) (Revogado.)
 13.4 -  [Revogado];
 
 13.5 - [Revogado];
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 85/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/85-2019-124392057), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 
