@@ -1,6 +1,6 @@
 ###### Artigo 119.º — Comunicação de rendimentos e retenções
 
-1 - As entidades devedoras de rendimentos que estejam obrigadas a efetuar a retenção, total ou parcial, do imposto, bem como as entidades devedoras dos rendimentos previstos nos n.os 4), 5), 7), 9) e 10) da alínea b) do n.º 3 do artigo 2.º e dos rendimentos não sujeitos, total ou parcialmente, previstos nos artigos 2.º e 2.º-A e nos n.os 2, 4 e 5 do artigo 12.º, e ainda as entidades através das quais sejam processados os rendimentos sujeitos ao regime especial de tributação previsto no n.º 3 do artigo 72.º, são obrigadas a:
+1 - As entidades devedoras de rendimentos que estejam obrigadas a efetuar a retenção, total ou parcial, do imposto, bem como as entidades devedoras dos rendimentos previstos nos n.os 4), 5), 7), 9) e 10) da alínea b) do n.º 3 do artigo 2.º e dos rendimentos não sujeitos, total ou parcialmente, previstos nos artigos 2.º e 2.º-A e nos n.os 2, 4 e 5 do artigo 12.º, e ainda as entidades através das quais sejam processados os rendimentos sujeitos ao regime especial de tributação previsto no n.º 7 do artigo 72.º, são obrigadas a:
 
 a) Possuir registo atualizado das pessoas credoras desses rendimentos, ainda que não tenha havido lugar a retenção do imposto, do qual constem, nomeadamente, o nome, o número fiscal e respetivo código, bem como a data e valor de cada pagamento ou dos rendimentos em espécie que lhes tenham sido atribuídos;
 
@@ -57,5 +57,7 @@ b) Entregar à Autoridade Tributária e Aduaneira, até ao final do mês de feve
 c) Emitir a declaração prevista na alínea b) do n.º 1 nas condições previstas no n.º 3.
 
 13 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

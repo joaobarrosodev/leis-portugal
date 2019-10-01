@@ -20,10 +20,10 @@ b) Aufiram rendas temporárias e vitalícias que não se destinam ao pagamento d
 
 c) Aufiram rendimentos em espécie;
 
-d) Aufiram rendimentos de pensões de alimentos a que se refere o n.º 5 do artigo 72.º de valor superior a (euro) 4 104.
+d) Aufiram rendimentos de pensões de alimentos a que se refere o n.º 9 do artigo 72.º de valor superior a (euro) 4104.
 
 4 - A dispensa de apresentação de declaração não impede os sujeitos passivos de, querendo, apresentarem declaração de rendimentos nos termos gerais.
 
 5 - Nos casos em que os sujeitos passivos optem pela não entrega da declaração por reunirem as condições enumeradas nos números anteriores, a Autoridade Tributária e Aduaneira certifica, a pedido do sujeito passivo, sem qualquer encargo para este, o montante e a natureza dos rendimentos que lhe foram comunicados em cada ano, bem como o valor do imposto suportado relativamente aos mesmos.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 13/2025 - Diário da República n.º 46/2025, Série I de 2025-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/13-2025-909816057) A alteração introduzida no presente artigo é aplicável às declarações de rendimentos relativas aos anos de 2024 e seguintes, a entregar após dia 7 de março de 2025.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01

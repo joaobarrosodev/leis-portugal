@@ -8,12 +8,14 @@
 
 4 - Para efeitos do disposto nos n.os 5 a 9 do artigo 10.º, devem os sujeitos passivos:
 
-a) Mencionar a intenção de efetuar o reinvestimento na declaração do ano de realização, indicando na mesma e nas declarações dos dois anos seguintes, os investimentos efetuados;
+a) Mencionar a intenção de efetuar o reinvestimento na declaração do ano de realização, indicando na mesma e nas declarações dos três anos seguintes os investimentos efetuados;
 
 b) Comprovar, quando solicitado, a afetação do imóvel à sua habitação permanente ou do seu agregado familiar, quando o reinvestimento seja efetuado em imóvel situado no território de outro Estado membro da União Europeia ou do espaço económico europeu, através de declaração emitida por entidade oficial do outro Estado.
 
 5 - Sempre que as declarações não forem consideradas claras ou nelas se verifiquem faltas ou omissões, a Autoridade Tributária e Aduaneira notifica os sujeitos passivos ou os seus representantes para, por escrito, e no prazo que lhes for fixado, não inferior a 5 nem a superior a 15 dias, prestarem os esclarecimentos indispensáveis.
 
 6 - Sempre que, no mesmo ano, o sujeito passivo tenha, em Portugal, dois estatutos de residência, deve proceder à entrega de uma declaração de rendimentos relativa a cada um deles, sem prejuízo da possibilidade de dispensa, nos termos gerais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

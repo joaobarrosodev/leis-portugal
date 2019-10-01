@@ -16,6 +16,8 @@ e) As indemnizações devidas por renúncia onerosa a posições contratuais ou 
 
 3 - São igualmente considerados incrementos patrimoniais aqueles a que se refere o n.º 5 do artigo 89.º-A da lei geral tributária.
 
-4 - Os incrementos patrimoniais referidos nas alíneas b) e c) do n.º 1 do presente artigo constituem rendimento do ano em que são pagos ou colocados à disposição.
+4 - Os incrementos patrimoniais referidos nas alíneas b), c) e e) do n.º 1 constituem rendimento do ano em que são pagos ou colocados à disposição.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 3/2019 - Diário da República n.º 6/2019, Série I de 2019-01-09](https://diariodarepublica.pt/dr/detalhe/lei/3-2019-117658784), em vigor a partir de 2019-01-10

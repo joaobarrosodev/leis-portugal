@@ -10,7 +10,7 @@ b) Tratando-se de rendimentos das restantes categorias, cada contitular engloba 
 
 3 - Não são englobados para efeitos da sua tributação:
 
-a) Os rendimentos auferidos por sujeitos passivos não residentes em território português, sem prejuízo do disposto nos n.os 8 e 9 do artigo 72.º;
+a) Os rendimentos auferidos por sujeitos passivos não residentes em território português, sem prejuízo do disposto nos n.os 12 e 13 do artigo 72.º;
 
 b) Os rendimentos referidos nos artigos 71.º e 72.º auferidos por residentes em território português, sem prejuízo da opção pelo englobamento neles previsto.
 
@@ -33,5 +33,7 @@ a) Ser incluídos na declaração do agregado em que se integram, salvo o dispos
 b) Ser divididos em partes iguais a incluir, respetivamente, em cada uma das declarações dos sujeitos passivos, em caso de residência alternada estabelecida em acordo de regulação do exercício das responsabilidades parentais em vigor no último dia do ano a que o imposto respeita.
 
 9 - Para efeitos do disposto na alínea b) do número anterior, devem os sujeitos passivos, comunicar no Portal das Finanças, até 15 de fevereiro do ano seguinte àquele a que o imposto respeita, a existência de residência alternada prevista no referido acordo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2017 - Diário da República n.º 170/2017, Série I de 2017-09-04](https://diariodarepublica.pt/dr/detalhe/lei/106-2017-108092658), em vigor a partir de 2018-01-01
