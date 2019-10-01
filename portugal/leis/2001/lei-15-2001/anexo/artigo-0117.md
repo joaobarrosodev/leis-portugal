@@ -1,6 +1,6 @@
 ###### Artigo 117.º — Falta ou atraso na apresentação ou exibição de documentos ou de declarações e de comunicações
 
-1 - A falta ou atraso na apresentação ou a não exibição, imediata ou no prazo que a lei ou a administração tributária fixarem, de declarações ou documentos comprovativos dos factos, valores ou situações constantes das declarações, documentos de transporte ou outros que legalmente os possam substituir, comunicações, guias, registos, ainda que magnéticos, ou outros documentos e a não prestação de informações ou esclarecimentos que autonomamente devam ser legal ou administrativamente exigidos são puníveis com coima de (euro) 150 a (euro) 3750.
+1 - A falta ou atraso na apresentação ou a não exibição, imediata ou no prazo que a lei ou a administração tributária fixarem, de declarações ou documentos comprovativos dos factos, valores ou situações constantes das declarações, documentos de transporte ou outros que legalmente os possam substituir, comunicações, guias, registos, ainda que em formato digital, ou outros documentos e a não prestação de informações ou esclarecimentos que autonomamente devam ser legal ou administrativamente exigidos são puníveis com coima de (euro) 150 a (euro) 3 750.
 
 2 - A falta de apresentação, ou a apresentação fora do prazo legal, das declarações de início, alteração ou cessação de actividade, das declarações autónomas de cessação ou alteração dos pressupostos de benefícios fiscais e das declarações para inscrição em registos que a administração fiscal deva possuir de valores patrimoniais é punível com coima de (euro) 300 a (euro) 7500.
 
@@ -10,7 +10,7 @@
 
 5 - (Revogado).
 
-6 - A falta de apresentação da documentação respeitante à política adotada em matéria de preços de transferência, bem como a falta de apresentação, no prazo legalmente previsto, da declaração financeira e fiscal por país relativa às entidades de um grupo multinacional, é punível com coima de (euro) 500 a (euro) 10 000, acrescida de 5 % por cada dia de atraso no cumprimento da presente obrigação.
+6 - A falta de apresentação da documentação respeitante à política adotada em matéria de preços de transferência, bem como a falta de apresentação, no prazo legalmente previsto, da declaração de comunicação da identificação da entidade declarante ou da declaração financeira e fiscal por país relativa às entidades de um grupo multinacional, é punível com coima de (euro) 500 a (euro) 10 000, acrescida de 5 % por cada dia de atraso no cumprimento das presentes obrigações.
 
 7 - A falta de apresentação no prazo que a administração tributária fixar dos elementos referidos no n.º 9 do artigo 66.º do Código do IRC é punível com coima de (euro) 500 a (euro) 10 000.
 
@@ -19,6 +19,8 @@
 9 - Quando a infração prevista no n.º 1 diga respeito às comunicações exigidas nos artigos 3.º e 3.º-A do Decreto-Lei n.º 198/2012, de 24 de agosto, alterado pela Lei n.º 66-B/2012, de 31 de dezembro, e pelo Decreto-Lei n.º 71/2013, de 30 de maio, a mesma constitui contraordenação grave, punível com coima de (euro) 200 a (euro) 10 000.
 
 10 - A falta de apresentação ou apresentação fora do prazo legal da declaração de registo e da comunicação à administração tributária, da informação a que as instituições financeiras reportantes se encontram obrigadas a prestar por força do disposto no Decreto-Lei n.º 61/2013, de 10 de maio, ou no regime de comunicação obrigatória previsto no artigo 10.º-A do Decreto-Lei n.º 64/2016, de 11 de outubro, ambos na sua redação atual, no prazo que legalmente seja fixado, é punível com coima de 500 (euro) a 22 500 (euro).
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 5.º do/a [Lei n.º 17/2019 - Diário da República n.º 32/2019, Série I de 2019-02-14](https://diariodarepublica.pt/dr/detalhe/lei/17-2019-119556787), em vigor a partir de 2019-02-15
 
