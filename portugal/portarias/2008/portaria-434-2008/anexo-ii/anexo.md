@@ -6,9 +6,7 @@ b) Divisão Policial de Espinho, que integra as seguintes subunidades operaciona
 
 Comando Distrital de Beja
 
-Esquadra de Beja, Esquadra de Moura, Esquadra de Trânsito de Beja, Esquadra de Investigação Criminal de Beja e Esquadra de Intervenção e Fiscalização Policial de Beja.
-
-Comando Distrital de Braga
+Esquadra de Beja, Esquadra de Moura, Esquadra de Trânsito de Beja, Esquadra de Investigação Criminal de Beja, Esquadra de Intervenção e Fiscalização Policial de Beja e Esquadra de Segurança Aeroportuária de Beja.
 
 a) Divisão Policial de Braga, que integra as seguintes subunidades operacionais: 1.ª Esquadra de Braga, 2.ª Esquadra de Braga, Esquadra de Barcelos, Esquadra de Trânsito de Braga, Esquadra de Investigação Criminal de Braga e Esquadra de Intervenção e Fiscalização Policial de Braga.
 
@@ -89,5 +87,7 @@ Comando Distrital de Viseu
 a) Esquadra de Viseu, Esquadra de Trânsito de Viseu, Esquadra de Investigação Criminal de Viseu e Esquadra de Intervenção e Fiscalização Policial de Viseu.
 
 b) Divisão Policial de Lamego, que integra as seguintes subunidades operacionais: Esquadra de Lamego, Esquadra de Trânsito de Lamego, Esquadra de Investigação Criminal de Lamego e Esquadra de Intervenção e Fiscalização Policial de Lamego.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 340/2019 - Diário da República n.º 188/2019, Série I de 2019-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/340-2019-125028209), em vigor a partir de 2019-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 2/2009 - Diário da República n.º 1/2009, Série I de 2009-01-02](https://diariodarepublica.pt/dr/detalhe/portaria/2-2009-396944), em vigor a partir de 2009-10-02

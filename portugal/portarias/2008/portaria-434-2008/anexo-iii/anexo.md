@@ -16,7 +16,7 @@ g) Divisão de Trânsito de Lisboa, que integra as seguintes subunidades operaci
 
 h) Divisão de Investigação Criminal de Lisboa, que integra as seguintes subunidades operacionais: 1.ª Esquadra de Investigação Criminal, 2.ª Esquadra de Investigação Criminal, 3.ª Esquadra de Investigação Criminal, 4.ª Esquadra de Investigação Criminal, 5.ª Esquadra de Investigação Criminal, 6.ª Esquadra de Investigação Criminal, 7.ª Esquadra de Investigação Criminal e 8.ª Esquadra de Investigação Criminal.
 
-i) Divisão de Segurança Aeroportuária de Lisboa, que integra as seguintes subunidades operacionais: Esquadra de Comando da Divisão, Esquadra de Intervenção e Fiscalização Policial, Esquadra de Segurança Aeroportuária de Lisboa, Esquadra de Trânsito e Esquadra de Investigação Criminal.
+i) Divisão de Segurança Aeroportuária de Lisboa, que integra as seguintes subunidades operacionais: Esquadra de Comando da Divisão, Esquadra de Intervenção e Fiscalização Policial, Esquadra de Segurança Aeroportuária de Lisboa, Esquadra de Segurança Aeroportuária de Cascais, Esquadra de Trânsito e Esquadra de Investigação Criminal.
 
 j) Divisão de Segurança a Instalações de Lisboa, que integra as seguintes subunidades operacionais: 1.ª Esquadra de Segurança às Instalações Diplomáticas, 2.ª Esquadra de Segurança às Instalações Diplomáticas, 3.ª Esquadra de Segurança às Instalações Diplomáticas, Esquadra de Segurança e Controlo, Esquadra de Segurança à Assembleia da República, Esquadra de Segurança à Casa da Moeda, Esquadra de Segurança à Presidência do Conselho de Ministros, Esquadra de Segurança à Presidência da República e Esquadra de Segurança à Residência Oficial do Primeiro-Ministro.
 
@@ -63,6 +63,8 @@ l) Divisão Policial de Matosinhos, que integra as seguintes subunidades operaci
 m) Divisão Policial de Vila do Conde, que integra as seguintes subunidades operacionais: Esquadra da Póvoa de Varzim, Esquadra de Santo Tirso, Esquadra de Vila do Conde, Esquadra de Trânsito de Vila Conde e Esquadra de Intervenção e Fiscalização Policial de Vila do Conde.
 
 n) Divisão Policial de Vila Nova de Gaia, que integra as seguintes subunidades operacionais: Esquadra da Afurada, Esquadra de Canidelo, Esquadra de Oliveira do Douro, Esquadra de Valadares, Esquadra de Vila Nova de Gaia, Esquadra de Trânsito de Vila Nova de Gaia e Esquadra de Intervenção e Fiscalização Policial de Vila Nova de Gaia.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 340/2019 - Diário da República n.º 188/2019, Série I de 2019-10-01](https://diariodarepublica.pt/dr/detalhe/portaria/340-2019-125028209), em vigor a partir de 2019-10-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 1195/2009 - Diário da República n.º 195/2009, Série I de 2009-10-08](https://diariodarepublica.pt/dr/detalhe/portaria/1195-2009-491232), em vigor a partir de 2009-10-13
 
