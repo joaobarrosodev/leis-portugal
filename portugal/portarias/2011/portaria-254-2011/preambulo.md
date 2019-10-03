@@ -17,3 +17,5 @@ Perante a necessidade de dotar o Exército do instrumento legal adequado à apro
 Assim:
 
 Manda o Governo, pelo Ministro da Defesa Nacional, nos termos do artigo 1.º do Decreto-Lei n.º 249/95, de 21 de Setembro, o seguinte:
+
+> Nota: [Artigo 3.º, Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765) É fixado um período de transição de quatro anos, a contar da data da entrada em vigor da presente portaria, durante o qual é permitido o uso de artigos de uniforme e artigos complementares previstos no Regulamento aprovado pela Portaria n.º 254/2011, de 30 de junho. No caso de existir a necessidade de flexibilizar a gestão de algumas peças de fardamento específicas, o período de transição pode, na medida e nos casos estritamente necessários, ser alterado por despacho do CEME.

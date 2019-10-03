@@ -19,3 +19,5 @@ i) Formem um ângulo de 120º e, depois de colocadas, tenham o comprimento de 7 
 ii) Nas divisas dos sargentos-mores, sargentos-chefes e sargentos-ajudantes, o centro do Escudo Nacional fique a 15 cm da orla inferior da manga (anexo v - fig. 12);
 
 iii) As divisas dos restantes sargentos e praças sejam colocadas a 13 cm de distância da costura da orla superior da manga (anexo v - fig. 12A).
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

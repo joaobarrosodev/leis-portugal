@@ -19,3 +19,5 @@ g) A gola do capote dos oficiais generais é toda de pano vermelho;
 h) Os distintivos do posto são aplicados nas mangas.
 
 2 - Aplicação - uniformes n.os 1 e 2.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

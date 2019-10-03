@@ -17,3 +17,5 @@ e) Atrás tem uma costura a meio das costas, aberta desde um ponto entre 18 cm a
 f) Nos ombros tem pontes do lado das mangas e, de cada lado, um botão pequeno de tipo corrente, de cor verde, para fixação de platinas de 4 cm de largura, desmontáveis, de ida e volta, do mesmo tecido do impermeável, de forma a manter um intervalo de 1 cm entre a platina e a gola.
 
 2 - Aplicação - uniformes n.os 1 e 2.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

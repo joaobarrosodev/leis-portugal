@@ -23,3 +23,5 @@ i) Em cada ombro há uma platina fixa, cuja largura é de 5 cm junto à manga e 
 j) Sobre as platinas, os oficiais generais usam símbolo bordado a fio de ouro.
 
 2 - Aplicação - uniforme n.º 1.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

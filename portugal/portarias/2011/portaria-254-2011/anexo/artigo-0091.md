@@ -31,3 +31,5 @@ n) O capuz é fixado à base da gola por quatro molas de pressão e é composto 
 o) O forro amovível é fixado ao tecido exterior do capuz por quatro molas de pressão, uma ao alto e três na horizontal; tem platinas amovíveis com a largura de 4,5 cm junto à costura dos ombros e 5,5 cm junto à gola onde terminam em bico, que abotoam por meio de botão verde de tamanho médio.
 
 2 - Aplicação - uniformes n.os 2 e 3.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

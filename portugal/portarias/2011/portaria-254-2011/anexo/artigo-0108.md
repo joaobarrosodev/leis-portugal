@@ -13,3 +13,5 @@ d) Na extremidade inferior, tem colocada uma paleta em pele, fixada por cordão 
 e) O seu comprimento é de 60 cm, o diâmetro superior de 1,4 cm e o diâmetro inferior de 0,7 cm.
 
 2 - Aplicação - uniformes n.os 1 e 2, quando em actividade de equitação.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

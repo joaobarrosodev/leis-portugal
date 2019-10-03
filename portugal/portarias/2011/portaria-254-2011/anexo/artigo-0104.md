@@ -17,3 +17,5 @@ f) À frente, a orla inferior, os canhões, as costuras laterais, as costuras da
 g) Os distintivos dos postos são aplicados nas mangas, na parte superior dos canhões, entre a astracã e o galão de seda preta. Os dos oficiais generais são constituídos por estrelas assentes directamente no tecido, e os dos restantes oficiais por galões que dão a volta completa à manga, a qual tem também duas travincas pequenas.
 
 2 - Aplicação - uniforme n.º 1.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

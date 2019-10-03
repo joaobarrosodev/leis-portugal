@@ -25,3 +25,5 @@ j) O prego de furação é de metal de cor amarela e fica visível;
 l) Na parte cilíndrica de cor vermelha, leva o emblema do Exército.
 
 2 - Aplicação - uniforme de cerimónia para Banda do Exército.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

@@ -173,3 +173,5 @@ Segundo-cabo - nas mangas do uniforme n.º 1 (anexo v - fig. 24D), uma divisa pa
 p) Instruendos do curso de formação de oficiais (anexo v - fig. 25) - uma estrela do padrão n.º 3 assente na passadeira do ombro direito;
 
 q) Instruendos do curso de formação de sargentos (anexo v - fig. 26) - uma divisa de seda vermelha de padrão n.º 7, assente na passadeira do ombro direito, colocadas em diagonal, de fora para dentro e de diante para trás.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

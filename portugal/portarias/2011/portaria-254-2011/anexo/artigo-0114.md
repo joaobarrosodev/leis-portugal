@@ -9,3 +9,5 @@ b) Do padrão n.º 2 (anexo v - fig. 6B) - de cinco pontas com 1 cm de raio, de 
 c) Do padrão n.º 3 (anexo v - fig. 6C) - de seis pontas, bordadas a fio de ouro.
 
 2 - O uso de outros tipos de estrelas, bem como a cor e material de fabrico, são aprovados por despacho do CEME.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

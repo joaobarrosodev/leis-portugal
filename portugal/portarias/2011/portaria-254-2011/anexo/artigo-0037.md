@@ -13,3 +13,5 @@ d) Tem platinas fixas nos ombros, dois bolsos com portinholas na altura do peito
 e) As mangas são lisas, com punhos de canto direito, que abotoam com um botão.
 
 2 - Aplicação - uniforme n.º 1.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

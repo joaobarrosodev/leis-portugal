@@ -21,3 +21,5 @@ f) Praças - galões de seda vermelha dos padrões n.os 7 e 8;
 g) Instruendos do curso de formação de oficiais - estrelas do padrão n.º 3.
 
 h) Instruendos do curso de formação de sargentos - galão de seda vermelha do padrão n.º 7.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

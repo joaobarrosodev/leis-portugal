@@ -19,3 +19,5 @@ g) Uniforme de educação física (anexo i - quadro n.º 8);
 h) Uniformes especiais.
 
 2 - A descrição dos uniformes referidos nas alíneas a) a g) do número anterior bem como a aplicação dos artigos de uniforme e artigos complementares constam, respectivamente, dos quadros dos anexos i e ii ao presente Regulamento, de que são parte integrante.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

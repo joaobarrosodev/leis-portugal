@@ -27,3 +27,5 @@ l) Sobre a carcela, e de ambos os lados, é aplicado o emblema dourado da Banda 
 m) O casaco é forrado com pano branco constituído por fibra 70 % algodão e 30 % viscose.
 
 2 - Aplicação - uniforme de cerimónia para Banda do Exército.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

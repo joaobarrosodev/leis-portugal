@@ -13,3 +13,5 @@ d) No cós e até à altura do peito, existem casas onde vão abotoar os suspens
 e) O cós leva elástico em toda a largura;
 
 2 - Aplicação - uniforme n.º 1.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

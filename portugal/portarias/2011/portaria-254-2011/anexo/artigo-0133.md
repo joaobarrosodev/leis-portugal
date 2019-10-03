@@ -27,3 +27,5 @@ l) A banda é usada cruzada da direita para esquerda, não sendo permitido o uso
 m) Quando as medalhas e condecorações ou fitas que as representam não se contenham numa só linha, a ordem de precedência começa pela linha superior e de cima para baixo;
 
 n) Na colocação das diferentes medalhas e condecorações nacionais e estrangeiras, deve seguir-se a ordem de precedência da direita para a esquerda em cada linha horizontal, observando-se, quanto às estrangeiras, a ordem alfabética das respectivas nações.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

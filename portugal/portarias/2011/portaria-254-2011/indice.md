@@ -12,13 +12,21 @@
 
 ## Anexo
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 ### Capítulo I — Disposições preliminares e gerais
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 #### Secção I — Definições
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 1.º — Definições legais](anexo/artigo-0001.md)
 
 #### Secção II — Disposições gerais
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 2.º — Generalidades](anexo/artigo-0002.md)
 
@@ -30,11 +38,15 @@
 
 ### Capítulo II — Plano de uniformes
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 [Artigo 6.º — Tipos de uniformes](anexo/artigo-0006.md)
 
 [Artigo 7.º — Uniformes especiais](anexo/artigo-0007.md)
 
 ### Capítulo III — Descrição e aplicação dos artigos de uniforme
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 8.º — Boné do grande uniforme](anexo/artigo-0008.md)
 
@@ -170,6 +182,8 @@
 
 ### Capítulo IV — Descrição e aplicação dos artigos complementares
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 [Artigo 74.º — Abafo de pescoço](anexo/artigo-0074.md)
 
 [Artigo 75.º — Botas altas](anexo/artigo-0075.md)
@@ -244,7 +258,11 @@
 
 ### Capítulo V — Descrição e aplicação dos distintivos
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 #### Secção I — Generalidades
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 110.º — Exclusividade de uso](anexo/artigo-0110.md)
 
@@ -252,9 +270,13 @@
 
 ##### Subsecção I — Distintivos de categoria hierárquica
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 [Artigo 112.º — De categoria hierárquica](anexo/artigo-0112.md)
 
 ##### Subsecção II — Distintivos de postos
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 113.º — Tipos de distintivos de postos](anexo/artigo-0113.md)
 
@@ -280,23 +302,33 @@
 
 ##### Subsecção III — Distintivos de funções especiais
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 [Artigo 124.º — Funções especiais](anexo/artigo-0124.md)
 
 ##### Subsecção IV — Distintivos de quadros especiais
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 125.º — Quadros especiais](anexo/artigo-0125.md)
 
 ##### Subsecção V — Distintivos de cursos, qualificações e funções
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 [Artigo 126.º — Cursos, qualificações e funções](anexo/artigo-0126.md)
 
 ##### Subsecção VI — Distintivos de quadros, unidades, estabelecimentos e órgãos de colocação
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 127.º — Identificação do corpo, do quadro especial e do ramo](anexo/artigo-0127.md)
 
 [Artigo 128.º — Aplicação de emblemas](anexo/artigo-0128.md)
 
 ##### Subsecção VII — Distintivos de representação
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 129.º — Distintivos nacionais](anexo/artigo-0129.md)
 
@@ -309,6 +341,8 @@
 [Artigo 133.º — Uso de medalhas e condecorações](anexo/artigo-0133.md)
 
 ##### Subsecção VIII — Distintivos de outras condições
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 134.º — Tempo de serviço em campanha](anexo/artigo-0134.md)
 
@@ -338,6 +372,8 @@
 
 ### Capítulo VI — Validade dos artigos e dotações de fardamento
 
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
+
 [Artigo 147.º — Validade](anexo/artigo-0147.md)
 
 [Artigo 148.º — Responsabilidade pela conservação](anexo/artigo-0148.md)
@@ -355,6 +391,8 @@
 [Artigo 154.º — Artigos de fardamento nas U/E/O](anexo/artigo-0154.md)
 
 ### Capítulo VII — Disposições finais
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
 
 [Artigo 155.º — De uniformidade e fabrico](anexo/artigo-0155.md)
 

@@ -29,3 +29,5 @@ f) Em situações expressamente determinadas por entidades competentes ou previs
 8 - Os militares nas situações de reserva ou de reforma, na efectividade de serviço, usam os uniformes em vigor à data do seu regresso ao serviço.
 
 9 - Os militares nas situações de reserva ou de reforma, fora da efectividade de serviço, podem usar em cerimónias militares os uniformes em vigor à data em que transitaram para aquelas situações.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

@@ -23,3 +23,5 @@ i) Tem dois bolsos na traseira metidos com paletas rectangulares com 14,5 cm x 6
 j) Tem dois bolsos verticais junto à costura da perna; o do lado direito fecha através de um fecho com 16 cm e o bolso do lado direito é aberto.
 
 2 - Aplicação - uniforme n.º 3.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

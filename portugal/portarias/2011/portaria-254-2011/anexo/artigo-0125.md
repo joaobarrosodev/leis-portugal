@@ -25,3 +25,5 @@ Serviço de Saúde Militar - carmesim;
 Outros serviços e quadros - verde.
 
 3 - Os oficiais generais usam, na gola do uniforme n.º 1, carcelas de veludo vermelho contornadas a soutache dourada, sobre as quais assentam os respectivos emblemas bordados a fio de ouro (anexo v - fig. 28B).
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

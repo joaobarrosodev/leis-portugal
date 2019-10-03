@@ -13,3 +13,5 @@ d) A peça superior da copa é unida com costura longitudinal, sendo as abas lat
 e) No vértice da frente do lado esquerdo, tem o emblema do Exército, de tamanho pequeno.
 
 2 - Aplicação - uniforme n.º 2 (alunos da AM, ESE e militares RV/RC em formação até ao juramento de bandeira).
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

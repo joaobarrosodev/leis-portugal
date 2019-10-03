@@ -9,3 +9,5 @@
 4 - No exterior das U/E/O compete à Polícia do Exército zelar pelo cumprimento do presente Regulamento.
 
 5 - À cadeia de comando compete zelar pelo cumprimento do RUE, em conformidade com as disposições do Regulamento de Disciplina Militar (RDM) e outra legislação aplicável em vigor.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

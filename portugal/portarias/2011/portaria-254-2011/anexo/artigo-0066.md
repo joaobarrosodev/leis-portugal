@@ -15,3 +15,5 @@ e) O ajustamento é feito por meio de um cordão de cor branca, enfiado em bainh
 f) As ilhargas junto à orla das pernas levam um fecho de correr de 18 cm de comprimento.
 
 2 - Aplicação - uniforme de educação física.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

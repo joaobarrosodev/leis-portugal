@@ -31,3 +31,5 @@ i) O uso das boinas referidas na alínea anterior e respectivos emblemas, bem co
 j) Sem prejuízo do disposto no despacho a que se refere a alínea anterior, na boina é usado o emblema do Exército de formato grande, à excepção do Corpo de Oficiais Generais que usam na boina uma estrela do padrão n.º 1, de ouro fosco.
 
 2 - Aplicação - uniformes n.os 1, 2 e 3.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03

@@ -19,3 +19,5 @@ g) Em cada costura lateral, e a cerca de 2 cm abaixo do cós, tem uma abertura d
 h) Na orla inferior, dentro de um túnel a todo o comprimento da folha da frente, funciona um elástico; tal como o cós, este termina em duas presilhas que, através de botões de pressão, permitem o ajuste da parte inferior das calças.
 
 2 - Aplicação - uniforme n.º 2.
+
+> Revogado pelo/a Artigo 1.º do/a [Portaria n.º 345/2019 - Diário da República n.º 189/2019, Série I de 2019-10-02](https://diariodarepublica.pt/dr/detalhe/portaria/345-2019-125040765), em vigor a partir de 2019-10-03
