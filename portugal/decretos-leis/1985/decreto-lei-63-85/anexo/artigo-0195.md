@@ -12,4 +12,8 @@ c) Quem, estando autorizado a utilizar uma obra, prestação de artista, fonogra
 
 3 - Será punido com as penas previstas no artigo 197.º o autor que, tendo transmitido, total ou parcialmente, os respectivos direitos ou tendo autorizado a utilização da sua obra por qualquer dos modos previstos neste Código, a utilizar directa ou indirectamente com ofensa dos direitos atribuídos a outrem.
 
+4 - O disposto nos números anteriores não se aplica às situações de comunicação pública de fonogramas e videogramas editados comercialmente, puníveis como ilícito contraordenacional, nos termos dos n.os 3, 4 e 6 a 12 do artigo 205.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
+
 > Aditado pelo/a Artigo 93.º do/a [Lei n.º 45/85 - Diário da República n.º 214/1985, Série I de 1985-09-17](https://diariodarepublica.pt/dr/detalhe/lei/45-1985-177444), em vigor a partir de 1985-09-22

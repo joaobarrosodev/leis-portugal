@@ -20,7 +20,7 @@ g) A inserção de citações ou resumos de obras alheias, quaisquer que sejam o
 
 h) A inclusão de peças curtas ou fragmentos de obras alheias em obras próprias destinadas ao ensino;
 
-i) A reprodução, a comunicação pública e a colocação à disposição do público a favor de pessoas com deficiência de obra que esteja directamente relacionada e na medida estritamente exigida por essas específicas deficiências e desde que não tenham, directa ou indirectamente, fins lucrativos;
+i) A reprodução, a comunicação pública e a colocação à disposição do público a favor de pessoas com deficiência de obra que esteja diretamente relacionada e na medida estritamente exigida por essas específicas deficiências e desde que não tenham, direta ou indiretamente, fins lucrativos, sem prejuízo do disposto nos artigos 82.º-A, 82.º-B e 82.º-C;
 
 j) A execução e comunicação públicas de hinos ou de cantos patrióticos oficialmente adoptados e de obras de carácter exclusivamente religioso durante os actos de culto ou as práticas religiosas;
 
@@ -49,6 +49,8 @@ u) A reprodução e a colocação à disposição do público de obras órfãs, 
 4 - Os modos de exercício das utilizações previstas nos números anteriores não devem atingir a exploração normal da obra, nem causar prejuízo injustificado aos interesses legítimos do autor.
 
 5 - É nula toda e qualquer cláusula contratual que vise eliminar ou impedir o exercício normal pelos beneficiários das utilizações enunciadas nos n.os 1, 2 e 3 deste artigo, sem prejuízo da possibilidade de as partes acordarem livremente nas respectivas formas de exercício, designadamente no respeitante aos montantes das remunerações equitativas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2015 - Diário da República n.º 80/2015, Série I de 2015-04-24](https://diariodarepublica.pt/dr/detalhe/lei/32-2015-67072250), em vigor a partir de 2015-04-25
 

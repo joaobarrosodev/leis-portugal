@@ -212,7 +212,13 @@
 
 [Artigo 74.º — Registo da representação](anexo/artigo-0074.md)
 
-### Capítulo II — Da utilização livre
+### Capítulo II — Da utilização livre e permitida
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
+
+#### Secção i — Da utilização livre
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
 
 [Artigo 75.º — Âmbito](anexo/artigo-0075.md)
 
@@ -222,13 +228,23 @@
 
 [Artigo 78.º — (Publicação de obra não protegida)](anexo/artigo-0078.md)
 
-[Artigo 79.º — (Prelecções)](anexo/artigo-0079.md)
-
 [Artigo 80.º — (Processo Braille)](anexo/artigo-0080.md)
+
+[Artigo 79.º — (Prelecções)](anexo/artigo-0079.md)
 
 [Artigo 81.º — Outras utilizações](anexo/artigo-0081.md)
 
 [Artigo 82.º — Compensação pela fixação e reprodução](anexo/artigo-0082.md)
+
+#### Secção II — Da utilização permitida
+
+> Aditado pelo/a Artigo 7.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
+
+[Artigo 82.º-A — Definições](anexo/artigo-0082-a.md)
+
+[Artigo 82.º-B — Utilizações permitidas](anexo/artigo-0082-b.md)
+
+[Artigo 82.º-C — Entidades autorizadas](anexo/artigo-0082-c.md)
 
 ### Capítulo III — Das utilizações em especial
 
@@ -505,6 +521,8 @@
 [Artigo 205.º — Das contra-ordenações](anexo/artigo-0205.md)
 
 [Artigo 206.º — Competência para o processamento das contra-ordenações e aplicação das coimas](anexo/artigo-0206.md)
+
+[Artigo 206.º-A — Regras relativas ao procedimento contraordenacional](anexo/artigo-0206-a.md)
 
 [Artigo 207.º — (Efeito do recurso)](anexo/artigo-0207.md)
 

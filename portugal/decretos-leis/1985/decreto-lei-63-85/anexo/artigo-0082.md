@@ -6,6 +6,8 @@
 
 3 - O disposto no n.º 1 deste artigo não se aplica quando os aparelhos e suportes ali mencionados sejam adquiridos por organismos de comunicação áudio-visual ou produtores de fonogramas e videogramas exclusivamente para as suas próprias produções ou por organismos que os utilizem para fins exclusivos de auxílio a diminuídos físicos visuais ou auditivos.
 
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105)
+
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 49/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/lei/49-2015-67409481), em vigor a partir de 2015-07-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2004 - Diário da República n.º 199/2004, Série I-A de 2004-08-24](https://diariodarepublica.pt/dr/detalhe/lei/50-2004-479605), em vigor a partir de 2004-09-23, produz efeitos a partir de 2002-12-22

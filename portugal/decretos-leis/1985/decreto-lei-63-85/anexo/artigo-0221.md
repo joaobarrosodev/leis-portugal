@@ -1,6 +1,6 @@
 ###### Artigo 221.º — Limitações à protecção das medidas tecnológicas
 
-1 - As medidas eficazes de caráter tecnológico não podem constituir um obstáculo ao exercício normal pelos beneficiários das utilizações livres previstas no n.º 2 do artigo 75.º, no artigo 81.º, no n.º 4 do artigo 152.º e no n.º 1 do artigo 189.º
+1 - As medidas eficazes de caráter tecnológico não podem constituir um obstáculo ao exercício normal pelos beneficiários das utilizações livres e permitidas, previstas no n.º 2 do artigo 75.º, no artigo 81.º, no artigo 82.º-B, no n.º 4 do artigo 152.º e no n.º 1 do artigo 189.º
 
 2 - Está interdita a aplicação de medidas eficazes de caráter tecnológico a obras no domínio público, a novas edições de obras no domínio público e a obras editadas por entidades públicas ou com financiamento público.
 
@@ -15,6 +15,8 @@
 7 - O regulamento de funcionamento da Comissão de Mediação e Arbitragem assegura os princípios da igualdade processual das partes e do contraditório e define as regras relativas à fixação e pagamento dos encargos devidos a título de preparos e custas dos processos.
 
 8 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 92/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/92-2019-124417105), em vigor a partir de 2019-10-04
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 36/2017 - Diário da República n.º 107/2017, Série I de 2017-06-02](https://diariodarepublica.pt/dr/detalhe/lei/36-2017-107458719), em vigor a partir de 2017-06-03
 
