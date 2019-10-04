@@ -30,6 +30,8 @@
 
 [Artigo 9.º — Subsídio por risco clínico durante a gravidez](artigo-0009.md)
 
+[Artigo 9.º-A — Subsídio por necessidade de deslocação a unidade hospitalar localizada fora da ilha de residência da grávida para realização de parto](artigo-0009-a.md)
+
 [Artigo 10.º — Subsídio por interrupção da gravidez](artigo-0010.md)
 
 [Artigo 11.º — Subsídio parental](artigo-0011.md)
@@ -50,7 +52,7 @@
 
 [Artigo 19.º — Subsídio para assistência a filho](artigo-0019.md)
 
-[Artigo 20.º — Subsídio para assistência a filho com deficiência ou doença crónica](artigo-0020.md)
+[Artigo 20.º — Subsídio para assistência a filho com deficiência, doença crónica ou doença oncológica](artigo-0020.md)
 
 [Artigo 21.º — Subsídio para assistência a neto](artigo-0021.md)
 
@@ -76,13 +78,13 @@
 
 [Artigo 28.º — Remuneração de referência](artigo-0028.md)
 
-[Artigo 29.º — Montante dos subsídios por risco clínico durante a gravidez e por interrupção da gravidez](artigo-0029.md)
+[Artigo 29.º — Montante dos subsídios por risco clínico durante a gravidez, por deslocação a unidade hospitalar fora da ilha de residência da grávida e por interrupção da gravidez](artigo-0029.md)
 
 [Artigo 30.º — Montante do subsídio parental inicial](artigo-0030.md)
 
 [Artigo 31.º — Montante do subsídio parental exclusivo do pai](artigo-0031.md)
 
-[Artigo 32.º — Montante do acréscimo ao valor dos subsídios por nascimentos múltiplos](artigo-0032.md)
+[Artigo 32.º — Montante do acréscimo ao valor dos subsídios por nascimentos múltiplos, internamento hospitalar e prematuridade até às 33 semanas](artigo-0032.md)
 
 [Artigo 33.º — Montante do subsídio parental alargado](artigo-0033.md)
 
@@ -90,7 +92,7 @@
 
 [Artigo 35.º — Montante dos subsídios por riscos específicos e para assistência a filho](artigo-0035.md)
 
-[Artigo 36.º — Montante do subsídio para assistência a filho com deficiência ou doença crónica](artigo-0036.md)
+[Artigo 36.º — Montante do subsídio para assistência a filho com deficiência, doença crónica ou doença oncológica](artigo-0036.md)
 
 [Artigo 37.º — Montante do subsídio para assistência a neto](artigo-0037.md)
 
@@ -150,13 +152,13 @@
 
 #### Secção III — Montantes dos subsídios sociais
 
-[Artigo 56.º](artigo-0056.md)
+[Artigo 56.º — Montante dos subsídios sociais por risco clínico em caso de gravidez, por interrupção da gravidez e por riscos específicos](artigo-0056.md)
 
 [Artigo 57.º — Montante do subsídio social parental inicial](artigo-0057.md)
 
 [Artigo 58.º — Montante do subsídio social parental inicial exclusivo do pai](artigo-0058.md)
 
-[Artigo 59.º — Montante do acréscimo ao valor dos subsídios por nascimentos múltiplos](artigo-0059.md)
+[Artigo 59.º — Montante do acréscimo ao valor dos subsídios por nascimentos múltiplos, internamento hospitalar e prematuridade até às 33 semanas](artigo-0059.md)
 
 [Artigo 60.º — Montante do subsídio social por adopção](artigo-0060.md)
 
@@ -198,6 +200,8 @@
 
 [Artigo 71.º](artigo-0071.md)
 
+[Artigo 71.º-A — Meios de prova do acréscimo à licença parental por internamento hospitalar da criança e por prematuridade até às 33 semanas](artigo-0071-a.md)
+
 [Artigo 72.º — Meios de prova do subsídio parental inicial por impossibilidade do outro progenitor](artigo-0072.md)
 
 [Artigo 73.º — Meios de prova do subsídio por adopção](artigo-0073.md)
@@ -227,6 +231,8 @@
 [Artigo 83.º — Regime subsidiário](artigo-0083.md)
 
 [Artigo 84.º — Execução](artigo-0084.md)
+
+[Artigo 84.º-A — Referências](artigo-0084-a.md)
 
 [Artigo 85.º — Norma revogatória](artigo-0085.md)
 
