@@ -28,6 +28,8 @@
 
 [Artigo 9.º — Subsídio por risco clínico durante a gravidez](artigo-0009.md)
 
+[Artigo 9.º-A — Subsídio por necessidade de deslocação a unidade hospitalar localizada fora da ilha de residência da grávida para realização de parto](artigo-0009-a.md)
+
 [Artigo 10.º — Subsídio por interrupção da gravidez](artigo-0010.md)
 
 [Artigo 11.º — Subsídio parental inicial](artigo-0011.md)
@@ -48,7 +50,7 @@
 
 [Artigo 19.º — Subsídio para assistência a neto](artigo-0019.md)
 
-[Artigo 20.º — Subsídio para assistência a filho com deficiência ou doença crónica](artigo-0020.md)
+[Artigo 20.º — Subsídio para assistência a filho com deficiência, doença crónica ou doença oncológica](artigo-0020.md)
 
 ### Capítulo III — Cálculo e montante dos subsídios
 
@@ -103,6 +105,8 @@
 ### Capítulo VIII — Disposições transitórias e finais
 
 [Artigo 37.º — Regime subsidiário](artigo-0037.md)
+
+[Artigo 37.º-A — Referências](artigo-0037-a.md)
 
 [Artigo 38.º — Regime transitório](artigo-0038.md)
 
