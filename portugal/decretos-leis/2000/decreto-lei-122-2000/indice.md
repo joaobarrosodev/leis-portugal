@@ -55,3 +55,5 @@
 [Artigo 21.º — Aplicação no tempo](artigo-0021.md)
 
 [Artigo 22.º — Contratos](artigo-0022.md)
+
+[Assinatura](assinatura.md)
