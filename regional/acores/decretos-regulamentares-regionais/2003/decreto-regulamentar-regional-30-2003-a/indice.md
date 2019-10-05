@@ -34,4 +34,6 @@
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Quadro de pessoal do Conselho Regional de Concertação Estratégica](anexo/anexo.md)

@@ -5,3 +5,5 @@
 2 - O secretário-geral do CRCE é nomeado, por despacho do Presidente do Governo, de entre indivíduos licenciados, vinculados ou não à Administração Pública, que possuam aptidão e experiência profissional adequada ao exercício das respectivas funções, ouvido o plenário do CRCE.
 
 3 - O despacho de nomeação, devidamente fundamentado, é publicado juntamente com o currículo do nomeado.
+
+> Revogado pelo/a Artigo 17.º do/a [Decreto Regulamentar Regional n.º 8/2019/A - Diário da República n.º 191/2019, Série I de 2019-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2019-125069180), em vigor a partir de 2019-10-05
