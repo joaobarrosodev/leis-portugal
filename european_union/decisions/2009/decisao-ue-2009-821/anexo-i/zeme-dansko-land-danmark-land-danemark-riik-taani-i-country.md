@@ -3,6 +3,8 @@
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
 | [▼M17](http://publications.europa.eu/resource/celex/32015D0919) ————— |  |  |  |  |  |
+| [▼C2](http://publications.europa.eu/resource/celex/32018D0719R%2801%29) |  |  |  |  |  |
+| Aalborg | DK AAL 4 | A |  |  | O (14) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Aalborg 2 (Greenland Port) | DK AAL 1b | P |  | HC(2), NHC(2) |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) |  |  |  |  |  |
@@ -24,6 +26,7 @@
 | [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
 | København | DK CPH 1 | P |  | HC(1)(2), NHC-T(FR)(2), NHC-NT(2) |  |
 | [▼M16](http://publications.europa.eu/resource/celex/32014D0704) ————— |  |  |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
-| Skagen | DK SKA 1 | P |  | HC-(FR)(1)(2)(3), NHC(6) |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32019D1678) |  |  |  |  |  |
+| Skagen | DK SKA 1 | P | BIP | HC-(FR)(1)(2)(3), NHC(6) |  |
+| IC | NHC-NT(4)(6) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

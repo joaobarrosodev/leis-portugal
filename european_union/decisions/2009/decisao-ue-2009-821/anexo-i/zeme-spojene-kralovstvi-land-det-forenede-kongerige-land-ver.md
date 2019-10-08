@@ -21,9 +21,10 @@
 | Glasgow (*) | GB GLW 4 | A |  | HC-T(1)(2) (*), HC-NT(1)(2) (*), NHC-NT(2) (*) |  |
 | Grimsby–Immingham | GB GSY 1 | P | Centre 1 | HC-T(FR)(1) |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32010D0617) ————— |  |  |  |  |  |
-| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32019D0014) |  |  |  |  |  |
 | Heathrow | GB LHR 4 | A | Eurobip | HC(1)(2), NHC(2) |  |
 | Animal Reception Centre |  | U, E, O |  |  |  |
+| APH Ltd. | HC(1)(2) |  |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Hull (*) | GB HUL 1 | P |  | HC-T(1,3) (*), HC-NT (1,3) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

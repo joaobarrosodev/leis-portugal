@@ -15,7 +15,8 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Frankfurt/Main | DE FRA 4 | A |  | HC, NHC | U, E, O |
 | Hahn Airport | DE HNH 4 | A |  | HC(2), NHC(2) | O |
-| Hamburg Flughafen | DE HAM 4 | A |  | HC, NHC | O |
+| [▼M24](http://publications.europa.eu/resource/celex/32019D0014) |  |  |  |  |  |
+| Hamburg Flughafen | DE HAM 4 | A |  | HC(2), NHC-T(FR)(2), NHC-NT(2) | O |
 | [▼M17](http://publications.europa.eu/resource/celex/32015D0919) |  |  |  |  |  |
 | Hamburg Hafen | DE HAM 1 | P | Altenwerder Kirchtal | HC, NHC-T(FR), NHC-NT |  |
 | Reiherdamm | HC, NHC-T(FR), NHC-NT |  |  |  |  |

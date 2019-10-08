@@ -2,9 +2,9 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
-| Antwerpen Anvers | BE ANR 1 | P | GIP LO | HC(2), NHC |  |
-|  | Afrulog | HC(2), NHC |  |  |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32019D1678) |  |  |  |  |  |
+| Antwerpen Anvers | BE ANR 1 | P | GIP LO | HC(16), NHC |  |
+| Afrulog | HC(2), NHC |  |  |  |  |
 | [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
 | Charleroi Airport | BE CRL 4 | A |  |  | O(14) |
 | [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
@@ -18,6 +18,6 @@
 | [▼C1](http://publications.europa.eu/resource/celex/32009D0870R%2801%29) |  |  |  |  |  |
 | Oostende Ostende | BE OST 4 | A | IC-1 | HC(2) |  |
 | IC-2 |  | E |  |  |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
-| Zeebrugge | BE ZEE 1 | P |  | HC(2), NHC(2) |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32019D1678) |  |  |  |  |  |
+| Zeebrugge | BE ZEE 1 | P |  | HC(16), NHC(2) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

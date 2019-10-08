@@ -69,6 +69,8 @@
 | Trieste | IT TRS 1 | P | Hangar 69 | HC, NHC-NT, NHC-T(CH) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Venezia | IT VCE 4 | A |  | HC(2), NHC-T(CH)(2), NHC-NT(2) |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32019D1678) |  |  |  |  |  |
+| Verona | IT VRN 4 | A |  | HC(2) |  |
 | [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |
 | Venezia | IT VCE 1 | P |  | HC, NHC |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32015D1997) ————— |  |  |  |  |  |

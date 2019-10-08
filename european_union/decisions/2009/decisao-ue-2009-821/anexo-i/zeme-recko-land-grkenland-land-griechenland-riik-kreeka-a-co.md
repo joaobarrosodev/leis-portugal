@@ -12,8 +12,8 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Kakavia | GR KKV 3 | R |  | HC(2), NHC-NT |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) ————— |  |  |  |  |  |
-| [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
-| Neos Kafkassos | GR NKF 3 | R |  | HC, NHC-NT |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32019D0014) |  |  |  |  |  |
+| Neos Kafkassos | GR NKF 3 | R |  | HC, NHC-T(2), NHC-NT |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |
 | Peplos | GR PEP 3 | R |  | HC(2), NHC-NT | E (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |

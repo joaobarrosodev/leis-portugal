@@ -10,8 +10,8 @@
 | [▼M7](http://publications.europa.eu/resource/celex/32011D0707) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Lisboa | PT LIS 4 | A |  | HC(2), NHC-NT(2) | O |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Lisboa | PT LIS 1 | P | Liscont | HC(2), NHC |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32019D0014) |  |  |  |  |  |
+| Lisboa | PT LIS 1 | P | Liscont | HC(2) |  |
 | Xabregas | HC, NHC-T(FR), NHC-NT |  |  |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) ————— |  |  |  |  |  |
 | [▼M15](http://publications.europa.eu/resource/celex/32014D0187) |  |  |  |  |  |

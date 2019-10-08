@@ -34,6 +34,8 @@
 | Castellón | ES CAS 1 | P |  | HC, NHC |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Ciudad Real (*) | ES CQM 4 | A |  | HC(2) (*), NHC(2) (*) |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32019D1678) |  |  |  |  |  |
+| Ferrol | ES FRO 1 | P |  | HC(2) |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Gerona (*) | ES GRO 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
@@ -60,12 +62,14 @@
 | Protea Productos del Mar (*) | HC-T(FR)(3) (*) |  |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Palma de Mallorca (*) | ES PMI 4 | A |  | HC(2) (*), NHC(2) (*) | O (*) |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Santa Cruz de Tenerife | ES SCT 1 | P | Dársena | HC |  |
-| Dique | NHC | U, E, O |  |  |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32019D0014) |  |  |  |  |  |
+| Santa Cruz de Tenerife | ES SCT 1 | P | Dársena | HC, NHC-NT(2) |  |
+| Dique |  | U, E, O |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Santander (*) | ES SDR 4 | A |  | HC(2) (*), NHC(2) (*) |  |
-| Santander (*) | ES SDR 1 | P |  | HC (*), NHC (*) |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32019D1678) |  |  |  |  |  |
+| Santander | ES SDR 1 | P |  | NHC-NT |  |
+| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Santiago de Compostela (*) | ES SCQ 4 | A |  | HC(2) (*), NHC(2) (*) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | San Sebastián (*) | ES EAS 4 | A |  | HC(2) (*), NHC(2) (*) |  |
@@ -85,16 +89,16 @@
 | Valencia | ES VLC 1 | P |  | HC, NHC |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
 | Vigo (*) | ES VGO 4 | A |  | HC(2) (*), NHC(2) (*) |  |
-| [▼M22](http://publications.europa.eu/resource/celex/32018D0313) |  |  |  |  |  |
+| [▼M25](http://publications.europa.eu/resource/celex/32019D1678) |  |  |  |  |  |
 | Vigo | ES VGO 1 | P | T.C. Guixar | HC, NHC-T(FR), NHC-NT |  |
 | Frioya | HC-T(FR)(2)(3) |  |  |  |  |
 | Frigalsa | HC-T(FR)(3) |  |  |  |  |
 | Pescanova | HC-T(FR)(2)(3) |  |  |  |  |
-| Fandicosta (*) | HC-T(FR)(2)(3) (*) |  |  |  |  |
+| Fandicosta | HC-T(FR)(2)(3) |  |  |  |  |
 | Frig. Morrazo | HC-T(FR)(3) |  |  |  |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
 | Vilagarcía | ES VIL 1 | P | Vilagarcía | HC, NHC |  |
-| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
-| Vitoria (*) | ES VIT 4 | A |  | HC(2) (*), NHC-NT(2) (*), NHC-T(CH)(2) (*) | U (*), E (*), O (*) |
+| [▼M23](http://publications.europa.eu/resource/celex/32018D0719) |  |  |  |  |  |
+| Vitoria | ES VIT 4 | A |  | HC(2), NHC-NT(2) (*), NHC-T(CH)(2) (*) | U (*), E (*), O (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Zaragoza | ES ZAZ 4 | A |  | HC(2) |  |
