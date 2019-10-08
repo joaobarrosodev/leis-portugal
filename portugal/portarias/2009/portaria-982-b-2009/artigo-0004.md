@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Cartão de suporte
 
-1 - O cartão que serve de suporte ao «passe sub23@superior.tp» terá imagem comum para todo o País numa das faces, podendo esta imagem ser impressa no cartão ou em autocolante aposto em cartão de passe já existente.
+1 - (Revogado).
 
 2 - O cartão é requisitado pelo aluno junto do operador de transporte público de passageiros, o qual só poderá aceitar essa requisição mediante a entrega da declaração prevista no artigo anterior.
 
@@ -21,3 +21,5 @@
 10 - Os documentos de suporte referidos no número anterior são obrigatoriamente destruídos findo o prazo de cinco anos após a sua recolha.
 
 11 - É reconhecido ao titular dos dados constantes dos documentos de suporte referidos no n.º 9 o direito de acesso aos mesmos, nos termos da legislação aplicável à protecção de dados pessoais, bem como o direito de exigir a rectificação de quaisquer informações inexactas ou a inclusão de informações total ou parcialmente omissas.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 353/2019 - Diário da República n.º 192/2019, Série I de 2019-10-07](https://diariodarepublica.pt/dr/detalhe/portaria/353-2019-125074535), em vigor a partir de 2019-10-08
