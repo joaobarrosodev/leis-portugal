@@ -1,0 +1,1 @@
+O Secretário de Estado das Infraestruturas, Guilherme Waldemar Goulão dos Reis d'Oliveira Martins, em 25 de janeiro de 2018. - O Secretário de Estado Adjunto e do Ambiente, José Fernando Gomes Mendes, em 19 de janeiro de 2018.
