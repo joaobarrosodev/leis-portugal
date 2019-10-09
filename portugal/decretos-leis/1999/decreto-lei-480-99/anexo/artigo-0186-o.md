@@ -12,11 +12,13 @@
 
 6 - Finda a produção de prova, pode cada um dos mandatários fazer uma breve alegação oral.
 
-7 - A sentença, sucintamente fundamentada, é logo ditada para a ata.
+7 - A sentença é sucintamente fundamentada, regendo-se a sua gravação e transcrição para a ata pelo disposto no artigo 155.º do Código de Processo Civil.
 
 8 - A sentença que reconheça a existência de um contrato de trabalho fixa a data do início da relação laboral.
 
-9 - A decisão proferida é comunicada oficiosamente pelo tribunal à ACT e ao Instituto da Segurança Social, I. P., com vista à regularização das contribuições desde a data de início da relação laboral fixada nos termos do número anterior.
+9 - A decisão proferida é comunicada oficiosamente pelo tribunal ao trabalhador, à ACT e ao Instituto da Segurança Social, I. P., com vista à regularização das contribuições desde a data de início da relação laboral fixada nos termos do número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 55/2017 - Diário da República n.º 136/2017, Série I de 2017-07-17](https://diariodarepublica.pt/dr/detalhe/lei/55-2017-107693725), em vigor a partir de 2017-08-01
 

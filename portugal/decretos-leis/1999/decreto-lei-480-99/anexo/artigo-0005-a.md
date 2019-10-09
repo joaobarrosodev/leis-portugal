@@ -4,9 +4,11 @@ O Ministério Público tem legitimidade ativa nas seguintes ações e procedimen
 
 a) Acções relativas ao controlo da legalidade da constituição e dos estatutos de associações sindicais, associações de empregadores e comissões de trabalhadores;
 
-b) Acções de anulação e interpretação de cláusulas de convenções colectivas de trabalho nos termos do artigo 479.º do Código do Trabalho.
+b) Ações de anulação e interpretação de cláusulas de convenções coletivas de trabalho nos termos do Código do Trabalho;
 
 c) Ações de reconhecimento da existência de contrato de trabalho e procedimentos cautelares de suspensão de despedimento regulados no artigo 186.º-S.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 55/2017 - Diário da República n.º 136/2017, Série I de 2017-07-17](https://diariodarepublica.pt/dr/detalhe/lei/55-2017-107693725), em vigor a partir de 2017-08-01
 

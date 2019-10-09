@@ -12,4 +12,6 @@ b) Os créditos que sobre os mesmos bens gozem de garantia real, com registo ant
 
 4 - Os titulares dos créditos referidos na alínea b) do n.º 2 que registem a garantia real depois do registo da penhora podem reclamá-los, independentemente de citação, no prazo de 15 dias, contado da junção aos autos da certidão dos direitos, ónus ou encargos inscritos.
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902)
+
 > Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 38/2003 - Diário da República n.º 57/2003, Série I-A de 2003-03-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/38-2003-220944), em vigor a partir de 2003-09-15

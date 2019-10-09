@@ -10,6 +10,8 @@
 
 5 - O arquivamento a que se refere o número anterior é provisório durante um ano, sendo o processo reaberto se, nesse prazo, comparecer algum titular.
 
-6 - Expirado o prazo referido no número anterior e não tendo comparecido qualquer titular, o processo é reaberto para efectivação do direito previsto no n.º 6 do artigo 20.º da Lei n.º 100/97, de 13 de Setembro.
+6 - Expirado o prazo referido no número anterior e não tendo comparecido qualquer titular, o processo é reaberto para efetivação do direito previsto no artigo 63.º da Lei n.º 98/2009, de 4 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01

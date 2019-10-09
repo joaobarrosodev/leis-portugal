@@ -1,6 +1,6 @@
 ###### Artigo 54.º — Despacho liminar
 
-1 - Recebida a petição, se o juiz nela verificar deficiências ou obscuridades, deve convidar o autor a completá-la ou esclarecê-la, sem prejuízo do seu indeferimento nos termos do disposto no n.º 1 do artigo 234.º-A do Código de Processo Civil.
+1 - Recebida a petição, se o juiz nela verificar deficiências ou obscuridades, deve convidar o autor a completá-la ou esclarecê-la, sem prejuízo do seu indeferimento nos termos do disposto no n.º 1 do artigo 590.º do Código de Processo Civil.
 
 2 - Estando a acção em condições de prosseguir, o juiz designa uma audiência de partes, a realizar no prazo de 15 dias.
 
@@ -9,3 +9,5 @@
 4 - Com a citação é remetido ou entregue ao réu duplicado da petição inicial e cópia dos documentos que a acompanhem.
 
 5 - Se a falta à audiência for julgada injustificada, o faltoso fica sujeito às sanções previstas no Código de Processo Civil para a litigância de má fé.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09

@@ -8,8 +8,12 @@ b) Conhecer imediatamente do mérito da causa, sempre que o estado do processo p
 
 c) Considerar assentes os factos sobre que tenha havido acordo na tentativa de conciliação e nos articulados;
 
-d) Seleccionar a matéria de facto relevante para a decisão da causa, segundo as várias soluções plausíveis da questão de direito, que deva considerar-se controvertida;
+d) (Revogada.)
 
 e) Ordenar o desdobramento do processo, se for caso disso.
 
-2 - Seguidamente observam-se os termos do processo comum regulados nos artigos 63.º e seguintes, salvo o disposto nos artigos subsequentes.
+2 - Proferido despacho saneador, quando a ação houver de prosseguir, o juiz profere despacho destinado a identificar o objeto do litígio e a enunciar os temas da prova nos termos previstos no artigo 596.º do Código de Processo Civil.
+
+3 - Seguidamente observam-se os termos do processo comum regulados nos artigos 63.º e seguintes, salvo o disposto nos artigos subsequentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09

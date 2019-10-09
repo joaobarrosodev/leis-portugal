@@ -4,6 +4,8 @@
 
 2 - Os actos processuais praticados por uma das entidades rés aproveitam às outras; na medida em que derem origem a quaisquer obrigações ou as reconhecerem, tais actos são, no entanto, próprios da parte que os praticou.
 
-3 - São lícitos os acordos pelos quais a entidade patronal e a entidade seguradora atribuam a uma delas a intervenção no processo a partir da citação da última, sem prejuízo da questão da transferência da responsabilidade; o acordo é eficaz tanto no que beneficie como no que prejudique as partes.
+3 - São lícitos os acordos pelos quais a entidade empregadora e a entidade seguradora atribuam a uma delas a intervenção no processo a partir da citação da última, sem prejuízo da questão da transferência da responsabilidade; o acordo é eficaz tanto no que beneficie como no que prejudique as partes.
 
 4 - As sentenças e despachos proferidos constituem caso julgado contra todos os réus, independentemente da falta de intervenção de algum deles.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09

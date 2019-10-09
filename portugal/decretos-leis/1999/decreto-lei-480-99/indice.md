@@ -46,7 +46,7 @@
 
 ### Capítulo I — Competência internacional
 
-[Artigo 10.º — Competência internacional dos tribunais do trabalho](anexo/artigo-0010.md)
+[Artigo 10.º — Competência internacional dos juízos do trabalho](anexo/artigo-0010.md)
 
 [Artigo 11.º — Pactos privativos de jurisdição](anexo/artigo-0011.md)
 
@@ -54,7 +54,7 @@
 
 #### Secção I — Competência em razão da hierarquia
 
-[Artigo 12.º — Competência dos tribunais do trabalho como tribunais de recurso](anexo/artigo-0012.md)
+[Artigo 12.º — Competência dos juízos do trabalho como instância de recurso](anexo/artigo-0012.md)
 
 #### Secção II — Competência territorial
 
@@ -70,7 +70,9 @@
 
 [Artigo 18.º — Acções de liquidação e partilha de bens de instituições de previdência, de associações sindicais, de associações de empregadores ou de comissões de trabalhadores e outras em que sejam requeridas essas instituições, associações ou comissões.](anexo/artigo-0018.md)
 
-[Artigo 19.º — Nulidade dos pactos de desaforamento](anexo/artigo-0019.md)
+[Artigo 19.º — Nulidade dos pactos de desaforamento e conhecimento oficioso da incompetência em razão do território](anexo/artigo-0019.md)
+
+[Artigo 19.º-A — Competência na falta de juízo do trabalho](anexo/artigo-0019-a.md)
 
 ### Capítulo III — Extensão da competência
 
@@ -90,13 +92,13 @@
 
 [Artigo 24.º — Notificação da decisão final](anexo/artigo-0024.md)
 
-[Artigo 25.º — Citações, notificações e outras diligências em tribunal alheio](anexo/artigo-0025.md)
+[Artigo 25.º — Citações, notificações e outras diligências em juízo do trabalho alheio](anexo/artigo-0025.md)
 
 ### Capítulo III — Instância
 
 [Artigo 26.º — Processos com natureza urgente e oficiosa](anexo/artigo-0026.md)
 
-[Artigo 27.º — Poderes do juiz](anexo/artigo-0027.md)
+[Artigo 27.º — Dever de gestão processual](anexo/artigo-0027.md)
 
 [Artigo 27.º-A — Mediação](anexo/artigo-0027-a.md)
 
@@ -122,15 +124,19 @@
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
 
+[Artigo 33.º-A — Âmbito](anexo/artigo-0033-a.md)
+
 [Artigo 34.º — Requerimento](anexo/artigo-0034.md)
 
 [Artigo 35.º — Meios de prova](anexo/artigo-0035.md)
 
 [Artigo 36.º — Audiência final](anexo/artigo-0036.md)
 
+[Artigo 36.º-A — Articulação entre o procedimento cautelar e a ação de impugnação judicial da regularidade e licitude do despedimento](anexo/artigo-0036-a.md)
+
 [Artigo 37.º — Falta de comparência das partes](anexo/artigo-0037.md)
 
-[Artigo 38.º — Falta de apresentação do processo disciplinar](anexo/artigo-0038.md)
+[Artigo 38.º — Falta de apresentação do procedimento disciplinar ou dos documentos comprovativos do cumprimento das formalidades exigidas](anexo/artigo-0038.md)
 
 [Artigo 39.º — Decisão final](anexo/artigo-0039.md)
 
@@ -146,7 +152,9 @@
 
 [Artigo 43.º — Disposições aplicáveis](anexo/artigo-0043.md)
 
-##### Subsecção III — Protecção da segurança, higiene e saúde no trabalho
+##### Subsecção III — Proteção da segurança e saúde no trabalho
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 44.º — Âmbito e legitimidade](anexo/artigo-0044.md)
 
@@ -166,11 +174,13 @@
 
 [Artigo 50.º — Formas de processo executivo](anexo/artigo-0050.md)
 
-## Título IV — Processo de declaração
+## Título IV — Processo comum de declaração
 
-### Capítulo I — Processo comum
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
-#### Secção I — Tentativa de conciliação
+### Capítulo I — Tentativa de conciliação
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-12
 
 [Artigo 51.º — Tentativa de conciliação](anexo/artigo-0051.md)
 
@@ -178,7 +188,9 @@
 
 [Artigo 53.º — Elementos do auto de tentativa de conciliação](anexo/artigo-0053.md)
 
-#### Secção II — Articulados
+### Capítulo II — Articulados
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 54.º — Despacho liminar](anexo/artigo-0054.md)
 
@@ -196,13 +208,17 @@
 
 [Artigo 60.º-A — Oposição à reintegração do trabalhador](anexo/artigo-0060-a.md)
 
-#### Secção III — Saneamento do processo e audiência preliminar
+### Capítulo III — Gestão inicial do processo e audiência prévia
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 61.º — Suprimento de excepções dilatórias e convite ao aperfeiçoamento dos articulados](anexo/artigo-0061.md)
 
-[Artigo 62.º — Audiência preliminar](anexo/artigo-0062.md)
+[Artigo 62.º — Audiência prévia](anexo/artigo-0062.md)
 
-#### Secção IV — Instrução
+### Capítulo IV — Instrução
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 63.º — Indicação das provas](anexo/artigo-0063.md)
 
@@ -214,19 +230,23 @@
 
 [Artigo 67.º — Inquirição de testemunhas](anexo/artigo-0067.md)
 
-#### Secção V — Discussão e julgamento da causa
+### Capítulo V — Audiência final
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 68.º — Instrução, discussão e julgamento da causa](anexo/artigo-0068.md)
 
 [Artigo 69.º — Instrução, discussão e julgamento da causa por tribunal colectivo](anexo/artigo-0069.md)
 
-[Artigo 70.º — Tentativa obrigatória de conciliação e causas de adiamento da audiência](anexo/artigo-0070.md)
+[Artigo 70.º — Tentativa obrigatória de conciliação e demais atos a praticar na audiência](anexo/artigo-0070.md)
 
 [Artigo 71.º — Consequências da não comparência das partes em julgamento](anexo/artigo-0071.md)
 
 [Artigo 72.º — Discussão e julgamento da matéria de facto](anexo/artigo-0072.md)
 
-#### Secção VI — Sentença
+### Capítulo VI — Sentença
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 73.º — Sentença](anexo/artigo-0073.md)
 
@@ -242,7 +262,11 @@
 
 [Artigo 78.º — Caso julgado em situações especiais](anexo/artigo-0078.md)
 
-#### Secção VII — Recursos
+[Artigo 78.º-A — Comunicação da sentença em caso de assédio](anexo/artigo-0078-a.md)
+
+### Capítulo VII — Recursos
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 79.º — Decisões que admitem sempre recurso](anexo/artigo-0079.md)
 
@@ -252,7 +276,7 @@
 
 [Artigo 81.º — Modo de interposição dos recursos](anexo/artigo-0081.md)
 
-[Artigo 82.º — Admissão, indeferimento ou retenção de recurso](anexo/artigo-0082.md)
+[Artigo 82.º — Admissão ou indeferimento de recurso](anexo/artigo-0082.md)
 
 [Artigo 83.º — Efeito dos recursos](anexo/artigo-0083.md)
 
@@ -270,9 +294,13 @@
 
 ### Capítulo I — Título executivo
 
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902)
+
 [Artigo 88.º — Espécies de títulos executivos](anexo/artigo-0088.md)
 
 ### Capítulo II — Execução baseada em sentença de condenação em quantia certa
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902)
 
 [Artigo 89.º — Notificação para nomeação de bens à penhora](anexo/artigo-0089.md)
 
@@ -290,9 +318,17 @@
 
 [Artigo 96.º — Dispensa de publicação de anúncios](anexo/artigo-0096.md)
 
-### Capítulo III — Disposições finais
+### Capítulo III — Execução baseada em outros títulos
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902)
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
+
+[Artigo 97.º — Execução baseada em título diverso de sentença condenatória em quantia certa](anexo/artigo-0097.md)
+
+### Capítulo IV — Disposições finais
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
 
 [Artigo 98.º — Exclusão da reclamação de créditos](anexo/artigo-0098.md)
 
@@ -320,7 +356,7 @@
 
 [Artigo 98.º-I — Audiência de partes](anexo/artigo-0098-i.md)
 
-[Artigo 98.º-J — Articulado do empregador](anexo/artigo-0098-j.md)
+[Artigo 98.º-J — Articulado de motivação do despedimento](anexo/artigo-0098-j.md)
 
 [Artigo 98.º-L — Contestação](anexo/artigo-0098-l.md)
 
@@ -424,13 +460,13 @@
 
 [Artigo 133.º — Indicação das testemunhas](anexo/artigo-0133.md)
 
-[Artigo 134.º — Comparência de peritos na audiência de discussão e julgamento](anexo/artigo-0134.md)
+[Artigo 134.º — Comparência de peritos na audiência final](anexo/artigo-0134.md)
 
 [Artigo 135.º — Sentença final](anexo/artigo-0135.md)
 
 [Artigo 136.º — Falta de comparência e incumprimento](anexo/artigo-0136.md)
 
-[Artigo 137.º — Documentos a enviar ao Instituto de Seguros de Portugal](anexo/artigo-0137.md)
+[Artigo 137.º — Documentos a enviar à Autoridade de Supervisão de Seguros e Fundos de Pensões](anexo/artigo-0137.md)
 
 ##### Divisão IV — Fixação de incapacidade para o trabalho
 
@@ -494,7 +530,7 @@
 
 [Artigo 159.º — Diligências auxiliares](anexo/artigo-0159.md)
 
-[Artigo 160.º — Audiência preliminar](anexo/artigo-0160.md)
+[Artigo 160.º — Audiência prévia](anexo/artigo-0160.md)
 
 [Artigo 161.º — Termos subsequentes](anexo/artigo-0161.md)
 
@@ -588,7 +624,7 @@
 
 [Artigo 186.º-E — Termos posteriores](anexo/artigo-0186-e.md)
 
-[Artigo 186.º-F — Natureza urgente](anexo/artigo-0186-f.md)
+[Artigo 186.º-F — Regras especiais](anexo/artigo-0186-f.md)
 
 ### Capítulo VII — Igualdade e não discriminação em função do sexo
 
@@ -599,6 +635,8 @@
 [Artigo 186.º-H — Informação sobre decisões judiciais registadas](anexo/artigo-0186-h.md)
 
 [Artigo 186.º-I — Comunicação da decisão](anexo/artigo-0186-i.md)
+
+[Artigo 186.º-J — Remissão](anexo/artigo-0186-j.md)
 
 ### Capítulo VIII — Ação de reconhecimento da existência de contrato de trabalho
 
@@ -624,21 +662,9 @@
 
 ## Título VII — Processo de contra-ordenação
 
+> Revogado pelo/a Artigo 7.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01
-
-[Artigo 186.º-J — Remissão](anexo/artigo-0186-j.md)
-
-## Livro II — Do processo penal
-
-> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
-
-## Título I — Da acção
-
-> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
-
-### Capítulo I — Acção penal
-
-> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
 
 [Artigo 187.º — Natureza e exercício da acção penal](anexo/artigo-0187.md)
 
@@ -650,29 +676,13 @@
 
 [Artigo 191.º — Pessoa colectiva e sociedade](anexo/artigo-0191.md)
 
-### Capítulo II — Acção cível em processo penal
-
-> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
-
 [Artigo 192.º — Acção](anexo/artigo-0192.md)
 
 [Artigo 193.º — Interrupção e suspensão da prescrição de obrigações pecuniárias](anexo/artigo-0193.md)
 
 [Artigo 194.º — Prazo de cumprimento de obrigações pecuniárias](anexo/artigo-0194.md)
 
-## Título II — Do processo
-
-> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
-
-### Capítulo I — Distribuição
-
-> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
-
 [Artigo 195.º — Espécies](anexo/artigo-0195.md)
-
-### Capítulo II — Instrução e julgamento
-
-> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
 
 [Artigo 196.º — Pagamento voluntário](anexo/artigo-0196.md)
 
@@ -683,3 +693,11 @@
 [Artigo 199.º — Recurso](anexo/artigo-0199.md)
 
 [Artigo 200.º — Regime supletivo](anexo/artigo-0200.md)
+
+## Livro II — Do processo de contraordenação
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
+
+> Revogado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 295/2009 - Diário da República n.º 198/2009, Série I de 2009-10-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/295-2009-491731), em vigor a partir de 2010-01-01, produz efeitos a partir de 2010-01-01
+
+[Artigo 201.º — Remissão](anexo/artigo-0201.md)

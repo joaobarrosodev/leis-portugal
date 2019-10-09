@@ -1,7 +1,9 @@
 ###### Artigo 14.º — Acções emergentes de contrato de trabalho
 
-1 - As acções emergentes de contrato de trabalho intentadas por trabalhador contra a entidade patronal podem ser propostas no tribunal do lugar da prestação de trabalho ou do domicílio do autor.
+1 - As ações emergentes de contrato de trabalho intentadas por trabalhador contra a entidade empregadora podem ser propostas no juízo do trabalho do lugar da prestação de trabalho ou do domicílio do autor.
 
-2 - Em caso de coligação de autores é competente o tribunal do lugar da prestação de trabalho ou do domicílio de qualquer deles.
+2 - Em caso de coligação de autores é competente o juízo do trabalho do lugar da prestação de trabalho ou do domicílio de qualquer deles.
 
-3 - Sendo o trabalho prestado em mais de um lugar, podem as acções referidas no n.º 1 ser intentadas no tribunal de qualquer desses lugares.
+3 - Sendo o trabalho prestado em mais de um lugar, podem as ações referidas no n.º 1 ser intentadas no juízo do trabalho de qualquer desses lugares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 107/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/lei/107-2019-124539902), em vigor a partir de 2019-10-09
