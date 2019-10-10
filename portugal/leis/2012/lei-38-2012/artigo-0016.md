@@ -1,5 +1,9 @@
 ###### Artigo 16.º — Natureza e missão
 
-1 - A ADoP funciona junto do Instituto Português do Desporto e Juventude, I. P. (IPDJ, I. P.), e é a organização nacional antidopagem com funções no controlo e na luta contra a dopagem no desporto, nomeadamente enquanto entidade responsável pela adoção de regras com vista a desencadear, implementar ou aplicar qualquer fase do procedimento de controlo de dopagem.
+1 - A ADoP é a organização nacional antidopagem com funções no controlo e na luta contra a dopagem no desporto, enquanto entidade responsável pelo procedimento de controlo de dopagem, garantindo a prossecução do superior interesse público no âmbito da proteção da integridade desportiva e da saúde dos praticantes desportivos.
 
 2 - A ADoP colabora com os organismos nacionais e internacionais com responsabilidade na luta contra a dopagem no desporto.
+
+3 - A ADoP é um serviço central da administração direta do Estado, dotado de autonomia administrativa, na dependência do membro do Governo responsável pela área do desporto.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10

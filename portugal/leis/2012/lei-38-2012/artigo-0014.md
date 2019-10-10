@@ -10,8 +10,10 @@ c) Definição das sanções disciplinares aplicáveis aos responsáveis pela vi
 
 d) Definição das sanções disciplinares aplicáveis a todos os intervenientes no procedimento do controlo de dopagem que violem a obrigação de confidencialidade;
 
-e) Tramitação dos procedimentos de inquérito e disciplinar destinados a penalizar os agentes responsáveis pela violação das normas antidopagem, com indicação dos meios e instâncias de recurso, garantindo igualmente que a entidade responsável pela instrução do procedimento é distinta daquela à qual compete a decisão disciplinar;
+e) Revogada;
 
 f) Definição dos casos em que são penalizados os clubes ou sociedades anónimas desportivas, com fundamento na violação das normas antidopagem dos respetivos elementos, bem como a determinação das sanções aplicáveis.
 
-2 - Na aplicação das sanções a praticantes desportivos e ao seu pessoal de apoio, as federações desportivas devem ter em consideração todas as circunstâncias atenuantes e agravantes, de harmonia com as recomendações definidas no Código Mundial Antidopagem.
+2 - (Revogado)
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10

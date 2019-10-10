@@ -1,21 +1,23 @@
 ###### Artigo 22.º — Presidente
 
-1 - A ADoP é dirigida por um presidente equiparado, para todos os efeitos legais, a cargo de direção superior de 2.º grau.
+1 - A ADoP é dirigida por um presidente, cargo de direção superior de 1.º grau.
 
-2 - Compete ao presidente:
+2 - Sem prejuízo das competências que lhe forem conferidas por lei ou nele forem delegadas ou subdelegadas, compete ao presidente da ADoP:
 
 a) Representar a ADoP junto de quaisquer instituições ou organismos, nacionais ou internacionais;
 
-b) Dirigir, coordenar e orientar os serviços, bem como aprovar os regulamentos e normas de execução necessários ao seu bom funcionamento;
+b) (Revogada.)
 
-c) Aprovar e apresentar superiormente o plano e o relatório de atividades anuais da ADoP;
+c) (Revogada.)
 
-d) Submeter à aprovação das entidades competentes a proposta de orçamento anual da ADoP;
+d) (Revogada.)
 
-e) Decidir e propor a locação e aquisição de bens e serviços no âmbito das suas competências;
+e) (Revogada.)
 
 f) Aprovar, mediante parecer do diretor executivo, as recomendações e avisos que vinculam a ADoP;
 
-g) Gerir os recursos humanos e materiais afetos à ADoP;
+g) (Revogada.)
 
 h) Exercer os demais poderes que não estejam atribuídos a outros órgãos e serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10

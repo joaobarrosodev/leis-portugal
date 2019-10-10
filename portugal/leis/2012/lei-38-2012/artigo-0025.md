@@ -17,3 +17,5 @@ e) Executar os programas informativos e educativos relativos à luta contra a do
 a) O CNAD;
 
 b) A CAUT.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10

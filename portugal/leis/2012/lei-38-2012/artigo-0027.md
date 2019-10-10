@@ -1,49 +1,51 @@
-###### Artigo 27.º — Conselho Nacional Antidopagem
+###### Artigo 27.º — Conselho consultivo
 
-1 - O CNAD é o órgão consultivo da ADoP, competindo-lhe:
+1 - O conselho consultivo é o órgão de natureza consultiva da ADoP, competindo-lhe emitir pareceres não vinculativos sempre que para tal for solicitado pela ADoP.
 
-a) Emitir parecer prévio, vinculativo, quanto à aplicação por parte das federações desportivas de sanções, decorrentes da utilização, por parte dos praticantes desportivos, de substâncias específicas, como tal definidas na lista de substâncias e métodos proibidos;
+2 - O conselho consultivo é composto pelos seguintes elementos:
 
-b) Emitir parecer prévio, vinculativo, quanto à eliminação ou redução do período de suspensão, nos termos do artigo 67.º;
+a) O presidente da ADoP, que preside;
 
-c) (Revogada.)
+b) O diretor executivo da ADoP;
 
-d) Assegurar as demais funções que lhe sejam cometidas pela lei.
+c) Um representante designado pelo presidente do Instituto Português do Desporto e Juventude, I. P. (IPDJ, I. P.);
 
-2 - O CNAD é composto pelos seguintes elementos:
+d) Um representante indicado pelo Comité Olímpico de Portugal;
 
-a) Presidente da ADoP, que preside;
+e) Um representante indicado pelo Comité Paralímpico de Portugal;
 
-b) Diretor executivo;
+f) Um representante indicado pela Confederação do Desporto de Portugal;
 
-c) Um representante designado pelo presidente do IPDJ, I. P.;
+g) Um representante da Direção-Geral da Saúde;
 
-d) Diretor do Centro Nacional de Medicina Desportiva;
+h) Um representante do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.;
 
-e) Um perito, licenciado em Medicina, indicado pelo Comité Olímpico de Portugal;
+i) Um representante da Ordem dos Enfermeiros;
 
-f) Um perito, licenciado em Medicina, indicado pelo Comité Paralímpico de Portugal;
+j) Um representante da Ordem dos Farmacêuticos;
 
-g) Um perito, licenciado em Medicina, indicado pela Confederação do Desporto de Portugal;
+k) Um representante da Ordem dos Médicos
 
-h) Um representante da Direção-Geral da Saúde;
+l) Um representante do Serviço de Intervenção nos Comportamentos Aditivos e nas Dependências (SICAD);
 
-i) Um representante do INFARMED - Autoridade Nacional do Medicamento e Produtos de Saúde, I. P.;
+m) Um representante da Polícia Judiciária;
 
-j) Um representante da Ordem dos Enfermeiros e outro da Ordem dos Farmacêuticos;
+n) Um representante indicado pela Comissão de Atletas Olímpicos;
 
-k) Um representante do serviço de intervenção nos comportamentos aditivos e nas dependências;
+o) Um representante indicado pela Comissão de Atletas Paralímpicos;
 
-l) Um representante da Polícia Judiciária;
+p) Um representante designado pelos órgãos de governo próprio de cada Região Autónoma.
 
-m) Um ex-praticante desportivo de alto rendimento, a designar pelo membro do Governo responsável pela área do desporto;
+3 - O conselho consultivo reúne, ordinariamente, duas vezes por ano e, extraordinariamente, sempre que for convocado pelo seu presidente, por sua iniciativa ou a solicitação de um terço dos seus membros.
 
-n) Um representante designado pelos órgãos de governo próprio de cada Região Autónoma.
+4 - A ADoP, em reunião ordinária, dá a conhecer ao conselho consultivo o seu relatório anual de atividades e plano de desenvolvimento, a fim de garantir a sua divulgação e esclarecimento.
 
-3 - O CNAD reúne, ordinariamente, uma vez em cada três meses e, extraordinariamente, sempre que for convocado pelo presidente, por sua iniciativa ou a solicitação de um terço dos seus membros.
+5 - O presidente do conselho consultivo pode convidar a participar nas suas reuniões personalidades ou entidades públicas e/ou privadas com atividade relevante no domínio do desporto.
 
-4 - O CNAD pode solicitar o parecer de outros peritos nacionais ou internacionais, sempre que o julgue necessário.
+6 - O presidente do conselho consultivo pode solicitar pareceres a outros peritos ou entidades, nacionais ou internacionais, sempre que julgue necessário.
 
-5 - O mandato dos membros do CNAD tem a duração de três anos, renovável por iguais períodos.
+7 - Os membros do conselho consultivo não auferem qualquer remuneração, incluindo senhas de presença, nem ajudas de custo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

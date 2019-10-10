@@ -1,6 +1,6 @@
 ###### Artigo 33.º — Ações de controlo
 
-1 - A realização de ações de controlo processa-se de acordo com o que for definido pela ADoP e, designadamente, nos termos dos regulamentos a que se refere o artigo 12.º
+1 - A realização de ações de controlo processa-se de acordo com o que for definido pela ADoP, nos termos da presente lei e do Código Mundial Antidopagem.
 
 2 - Podem, ainda, ser realizadas ações de controlo de dopagem nos seguintes casos:
 
@@ -14,4 +14,8 @@ d) A solicitação de entidades promotoras de uma manifestação desportiva não
 
 3 - São realizadas ações de controlo de dopagem em relação a todos os praticantes desportivos que estejam integrados no grupo alvo de praticantes desportivos a submeter a controlo da ADoP, nomeadamente os integrados no regime de alto rendimento e os que façam parte de seleções nacionais.
 
-4 - As federações desportivas devem levar a cabo as diligências necessárias para que os resultados desportivos considerados como recordes nacionais não sejam homologados sem que os praticantes desportivos que os tenham obtido hajam sido submetidos ao controlo de dopagem na respetiva competição ou, em caso de justificada impossibilidade, dentro das vinte e quatro horas subsequentes.
+4 - (Revogado.)
+
+5 - Para efeitos do disposto no n.º 3, as federações desportivas devem, no prazo de sete dias úteis, informar a ADoP de alterações relativas aos praticantes desportivos inseridos no grupo alvo, de anulações e renovações de inscrição e de reinício da atividade desportiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10

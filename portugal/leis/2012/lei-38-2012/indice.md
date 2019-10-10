@@ -34,7 +34,15 @@
 
 [Artigo 15.º — Corresponsabilidade do pessoal de apoio do praticante desportivo](artigo-0015.md)
 
-### Capítulo II — Autoridade Antidopagem de Portugal
+[Artigo 15.º-A — Entidades nacionais antidopagem](artigo-0015-a.md)
+
+### Capítulo II — Entidades nacionais antidopagem
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
+
+#### Secção I — Autoridade Antidopagem de Portugal
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
 [Artigo 16.º — Natureza e missão](artigo-0016.md)
 
@@ -56,15 +64,41 @@
 
 [Artigo 25.º — Estrutura de Suporte ao Programa Antidopagem](artigo-0025.md)
 
-[Artigo 26.º — Gabinete Jurídico](artigo-0026.md)
+[Artigo 26.º — Divisão Jurídica](artigo-0026.md)
 
-[Artigo 27.º — Conselho Nacional Antidopagem](artigo-0027.md)
+[Artigo 27.º — Conselho consultivo](artigo-0027.md)
 
 [Artigo 28.º — Comissão de Autorização de Utilização Terapêutica](artigo-0028.md)
 
-[Artigo 29.º — Garantias dos membros do CNAD e da CAUT](artigo-0029.md)
+[Artigo 29.º — Compensação aos membros da CAUT](artigo-0029.md)
+
+[Artigo 29.º-A — Modelo de funcionamento](artigo-0029-a.md)
+
+[Artigo 29.º-B — Estrutura orçamental](artigo-0029-b.md)
+
+[Artigo 29.º-C — Custas](artigo-0029-c.md)
+
+[Artigo 29.º-D — Mapas de cargos de direção](artigo-0029-d.md)
 
 [Artigo 30.º — Programas pedagógicos](artigo-0030.md)
+
+#### Secção II — Laboratório de Análises de Dopagem
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
+
+[Artigo 30.º-A — Laboratório de Análises de Dopagem](artigo-0030-a.md)
+
+#### Secção III — Colégio Disciplinar Antidopagem
+
+> Aditado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
+
+[Artigo 30.º-B — Natureza e jurisdição](artigo-0030-b.md)
+
+[Artigo 30.º-C — Composição e funcionamento](artigo-0030-c.md)
+
+[Artigo 30.º-D — Estatuto dos membros do Colégio Disciplinar Antidopagem](artigo-0030-d.md)
+
+[Artigo 30.º-E — Remuneração dos membros do Colégio Disciplinar Antidopagem](artigo-0030-e.md)
 
 ### Capítulo III — Controlo da dopagem
 
@@ -87,6 +121,8 @@
 #### Secção I — Bases de dados e responsabilidade
 
 [Artigo 38.º — Bases de dados](artigo-0038.md)
+
+[Artigo 38.º-A — Responsável pelo tratamento de dados](artigo-0038-a.md)
 
 [Artigo 39.º — Responsabilidade no exercício de funções públicas](artigo-0039.md)
 
@@ -144,7 +180,13 @@
 
 [Artigo 58.º — Procedimento disciplinar](artigo-0058.md)
 
-[Artigo 59.º — Aplicação de sanções disciplinares](artigo-0059.md)
+[Artigo 58.º-A — Regras da tramitação processual](artigo-0058-a.md)
+
+[Artigo 58.º-B — Formas de notificação](artigo-0058-b.md)
+
+[Artigo 59.º — Competência na instrução dos procedimentos disciplinares](artigo-0059.md)
+
+[Artigo 59.º-A — Aplicação das sanções disciplinares](artigo-0059-a.md)
 
 [Artigo 60.º — Impugnação de sanções disciplinares](artigo-0060.md)
 
@@ -192,6 +234,8 @@
 
 [Artigo 80.º — Ligas profissionais](artigo-0080.md)
 
+[Artigo 79.º-A — Garantias](artigo-0079-a.md)
+
 [Artigo 81.º — Regulamentação](artigo-0081.md)
 
 [Artigo 82.º — Norma revogatória](artigo-0082.md)
@@ -199,3 +243,5 @@
 [Assinatura](assinatura.md)
 
 [Anexo — TABELA](anexo/anexo.md)
+
+[Anexo I — (a que se refere o artigo 29.º-D)](anexo-i/anexo.md)

@@ -4,4 +4,6 @@
 
 2 - Os regulamentos mencionados no número anterior são registados na Autoridade Antidopagem de Portugal (ADoP).
 
-3 - Até à criação e funcionamento do Tribunal Arbitral do Desporto, a impugnação das decisões de aplicação de coima ou de sanção disciplinar é feita para o tribunal administrativo competente.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10

@@ -10,10 +10,16 @@ d) A assistência, o encorajamento, o auxílio, a instigação, a conspiração,
 
 e) A associação a membro do pessoal de apoio que se encontre numa das situações previstas na alínea k) do n.º 2 do artigo 3.º
 
+f) A falta de informação por parte das federações desportivas, no prazo de sete dias úteis, de alterações relativas aos praticantes desportivos inseridos no grupo alvo, de anulações e renovações de inscrição e de reinício da atividade desportiva, prevista no n.º 5 do artigo 33.º;
+
+g) A não verificação e acompanhamento, por parte das federações desportivas, do cumprimento das sanções disciplinares ou suspensões preventivas aplicadas aos respetivos praticantes desportivos, incluindo nos casos de praticante desportivo sancionado ou suspenso noutra modalidade desportiva.
+
 2 - As equipas, clubes ou sociedades anónimas desportivas a que pertençam os praticantes desportivos que sejam punidos disciplinarmente e que disputem competições desportivas oficiais incorrem em contraordenação por cada praticante desportivo que cometa uma violação de uma norma antidopagem.
 
 3 - O disposto no número anterior não é aplicável no caso de a equipa, clube ou sociedade anónima desportiva provar que a conduta ou o comportamento do praticante desportivo foi de sua exclusiva responsabilidade.
 
 4 - A tentativa e a negligência são puníveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

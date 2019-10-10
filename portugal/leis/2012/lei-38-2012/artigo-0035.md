@@ -1,12 +1,12 @@
 ###### Artigo 35.º — Análise e notificação
 
-1 - Indiciada uma violação de normas antidopagem na análise da amostra A e não se verificando a existência de uma autorização de utilização terapêutica ou de um incumprimento de norma internacional da AMA que motive o resultado analítico positivo, a federação desportiva a que pertença o titular da mesma, a respetiva federação desportiva internacional e a AMA são notificadas pela ADoP, nas 24 horas seguintes, a qual previamente consulta o sistema ADAMS, ou qualquer outro sistema equivalente aprovado pela AMA, com a finalidade de verificar se existe violação anterior de normas antidopagem.
+1 - Indiciada uma violação de normas antidopagem na análise da amostra A, e não se verificando a existência de uma autorização de utilização terapêutica ou de um incumprimento de norma internacional da AMA que motive o resultado analítico positivo, a ADoP consulta o sistema ADAMS, ou qualquer outro sistema equivalente aprovado pela AMA, com a finalidade de verificar se existe violação anterior de normas antidopagem, e notifica, nas 24 horas seguintes, a federação desportiva a que pertence o titular da amostra, a respetiva federação desportiva internacional, a AMA e, tratando-se de praticante desportivo estrangeiro, com licença desportiva estrangeira ou com residência oficial no estrangeiro, a autoridade nacional antidopagem do respetivo país.
 
-2 - A federação desportiva notificada informa do facto o titular da amostra e o seu clube, nas vinte e quatro horas seguintes, mencionando expressamente:
+2 - A ADoP informa do facto o titular da amostra e o seu clube, nas 24 horas seguintes, mencionando expressamente:
 
 a) O resultado positivo da amostra A, bem como a norma antidopagem violada;
 
-b) A possibilidade de o praticante desportivo em causa requerer a realização da análise da amostra B, mediante a prestação de caução obrigatória antes da data prevista para a sua realização, junto do IPDJ, I. P., no valor dessa análise, ou, não sendo requerida, que isso implica a renúncia a este direito;
+b) A possibilidade de o praticante desportivo em causa requerer a realização da análise da amostra B, mediante prestação de caução obrigatória junto da ADoP, antes da data prevista para a sua realização e no valor dessa análise, ou, não sendo requerida, que isso implica a renúncia a este direito;
 
 c) O dia e a hora para a eventual realização da análise da amostra B, propostos pelo laboratório antidopagem que realizou a análise da amostra A;
 
@@ -27,5 +27,7 @@ e) O direito do praticante desportivo requerer cópias da documentação laborat
 8 - A análise dos resultados atípicos no passaporte biológico do praticante desportivo e dos resultados positivos neste mesmo passaporte tem lugar nos termos previstos na norma internacional para controlo e investigações e na norma internacional para laboratórios, ambas da AMA, devendo a ADoP, no momento em que considerar que existe uma violação de uma norma antidopagem, notificar o praticante desportivo, indicando a norma antidopagem violada e os fundamentos da violação.
 
 9 - Nos casos de violação da norma antidopagem prevista na alínea a) do n.º 2 do artigo 3.º, podem ser realizadas análises adicionais às amostras recolhidas, nos termos das normas internacionais aplicáveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

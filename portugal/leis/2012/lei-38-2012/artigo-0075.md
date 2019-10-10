@@ -2,4 +2,6 @@
 
 1 - Caso mais de um praticante desportivo de uma equipa, clube ou sociedade anónima desportiva tenha sido notificado da possibilidade de violação de uma norma antidopagem no âmbito de uma competição desportiva, a equipa, clube ou sociedade anónima desportiva deve ser sujeito a um controlo direcionado.
 
-2 - Se se apurar que mais de um praticante desportivo da mesma equipa, clube ou sociedade anónima desportiva incorreu na violação de uma norma antidopagem durante um evento desportivo, podem as entidades atrás mencionadas ser desclassificadas ou ficar sujeitas a outra medida disciplinar.
+2 - Nos casos em que se apurar que mais do que dois membros de uma mesma equipa, clube ou sociedade anónima desportiva incorreram na violação de uma norma antidopagem durante um evento desportivo, para além das medidas aplicadas pelo CDA aos atletas, deve a entidade responsável pela organização do evento desportivo determinar a imposição de medida disciplinar adequada à equipa, clube ou sociedade anónima desportiva, designadamente a desclassificação da competição ou do evento, a perda de pontos ou outra, nos termos previstos em cada regulamento federativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10

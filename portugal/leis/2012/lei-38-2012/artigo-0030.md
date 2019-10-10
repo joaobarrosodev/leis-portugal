@@ -18,4 +18,6 @@ g) Suplementos nutricionais;
 
 h) Violações de normas antidopagem e respetivas sanções.
 
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524)
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 93/2015 - Diário da República n.º 157/2015, Série I de 2015-08-13](https://diariodarepublica.pt/dr/detalhe/lei/93-2015-70007180), em vigor a partir de 2015-08-18

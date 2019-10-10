@@ -17,3 +17,5 @@ b) Assegurar as demais funções que lhe sejam cometidas pela lei.
 6 - A CAUT decide de acordo com os critérios e regras definidas na Norma Internacional de Autorização de Utilização Terapêutica da AMA.
 
 7 - O mandato dos membros da CAUT tem a duração de três anos, renovável por iguais períodos.
+
+> Alterado pelo/a Artigo 7.º do/a [Lei n.º 111/2019 - Diário da República n.º 173/2019, Série I de 2019-09-10](https://diariodarepublica.pt/dr/detalhe/lei/111-2019-124572524), em vigor a partir de 2019-10-10
