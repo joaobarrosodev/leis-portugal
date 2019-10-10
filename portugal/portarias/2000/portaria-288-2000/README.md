@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-05-25 | Portaria n.º 288/2000 |
 | 2018-06-13 | leis-portugal (ato por identificar) |
+| 2019-10-10 | Portaria n.º 364/2019 |
