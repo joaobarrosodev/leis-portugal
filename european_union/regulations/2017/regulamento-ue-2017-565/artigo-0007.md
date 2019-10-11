@@ -24,7 +24,7 @@ b) O período geralmente aceite no mercado para essa mercadoria, ativo ou direit
 
 Um contrato não deve ser considerado um contrato à vista se, independentemente das suas condições expressas, se verificar um entendimento entre as partes no sentido de a entrega do instrumento subjacente dever ser adiada e não ser realizada no período mencionado no n.º 2.
 
-3. Para efeitos do anexo I, secção C, ponto 10, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0004)), um contrato sobre instrumentos derivados que tenha um instrumento subjacente referido nessa secção ou no artigo 8.º do presente regulamento deve ser considerado como tendo as características de outros instrumentos financeiros derivados, se estiver satisfeita uma das seguintes condições:
+3. Para efeitos do anexo I, secção C, ponto 10, da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/ac71eb33-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0004)), um contrato sobre instrumentos derivados que tenha um instrumento subjacente referido nessa secção ou no artigo 8.º do presente regulamento deve ser considerado como tendo as características de outros instrumentos financeiros derivados, se estiver satisfeita uma das seguintes condições:
 
 a) O contrato é liquidado em numerário ou pode ser liquidado em numerário por opção de uma ou mais das partes, por uma razão diferente da insolvência ou de outro acontecimento que determina a rescisão;
 

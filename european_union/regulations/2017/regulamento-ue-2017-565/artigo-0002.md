@@ -24,7 +24,7 @@ b) Um filho ou enteado a cargo da pessoa relevante;
 
 c) Qualquer outro parente da pessoa relevante que tenha partilhado o mesmo lar que essa pessoa durante, pelo menos, um ano à data da transação pessoal em causa;
 
-4) «Operação de financiamento através de valores mobiliários», uma operação de financiamento através de valores mobiliários tal como definida no artigo 3.º, ponto 11, do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0002));
+4) «Operação de financiamento através de valores mobiliários», uma operação de financiamento através de valores mobiliários tal como definida no artigo 3.º, ponto 11, do Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/ac71eb33-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 5) «Remuneração», todas as formas de pagamentos ou benefícios financeiros ou não financeiros concedidos, direta ou indiretamente, por empresas a pessoas relevantes na prestação de serviços de investimento ou serviços auxiliares a clientes;
 

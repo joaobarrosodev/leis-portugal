@@ -14,7 +14,7 @@ c) Capacidade de transmissão ou transporte de mercadorias, inclusive por cabo, 
 
 d) Uma atribuição, crédito, autorização, direito ou ativo análogo diretamente relacionado com o fornecimento, a distribuição ou o consumo de energia com origem em fontes renováveis, exceto se o contrato já for abrangido pelo âmbito de aplicação do anexo I, secção C, da Diretiva 2014/65/UE;
 
-e) Uma variável geológica, ambiental ou uma outra variável física, exceto se o contrato disser respeito a quaisquer unidades reconhecidas para efeitos de cumprimento dos requisitos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0005));
+e) Uma variável geológica, ambiental ou uma outra variável física, exceto se o contrato disser respeito a quaisquer unidades reconhecidas para efeitos de cumprimento dos requisitos da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/ac71eb33-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0005));
 
 f) Qualquer outro ativo ou direito de natureza fungível, que não um direito a receber um serviço suscetível de ser transferido;
 

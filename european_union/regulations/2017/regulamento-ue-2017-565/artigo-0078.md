@@ -26,4 +26,8 @@ g) Exige que os emitentes cujos valores mobiliários sejam negociados nessa plat
 
 h) Assegura a divulgação ao público dos prospetos elaborados em conformidade com a Diretiva 2003/71/CE, dos documentos de admissão referidos na alínea c), dos relatórios financeiros a que se refere a alínea g) e das informações definidas no artigo 7.º, n.º 1, do Regulamento (UE) n.º 596/2014 publicamente divulgadas pelos emitentes cujos valores mobiliários são negociados na sua plataforma, através da sua publicação no seu sítio Web, ou fornecendo nesse sítio uma ligação direta para a página do sítio Web dos emitentes onde estão publicados esses documentos, relatórios e informações;
 
-i) Assegura que a informação regulamentar a que se refere a alínea h) e as ligações diretas continuam disponíveis no seu sítio web durante um período de, pelo menos, cinco anos.
+i) Assegura que a informação regulamentar a que se refere a alínea h) e as ligações diretas continuam disponíveis no seu sítio web durante um período de, pelo menos, cinco anos;
+
+j) Exige aos emitentes que solicitam a admissão das suas ações à negociação na sua plataforma pela primeira vez a disponibilização de um número mínimo das suas ações emitidas para negociação no MTF, de acordo com um limiar a fixar pelo operador do MTF que será expresso quer em valor absoluto quer em percentagem do capital social emitido total.
+
+O operador de um MTF pode isentar os emitentes sem instrumentos de capitais próprios negociados no MTF do requisito de publicação de relatórios financeiros semestrais a que se refere a alínea g) do primeiro parágrafo do presente número. Caso o operador de um MTF exerça a opção prevista no primeiro período do presente parágrafo, a autoridade competente não pode exigir, para efeitos da alínea g) do primeiro parágrafo, que os emitentes sem instrumentos de capitais próprios negociados no MTF sejam obrigados a publicar relatórios financeiros semestrais.

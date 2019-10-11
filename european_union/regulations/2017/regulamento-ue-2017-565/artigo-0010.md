@@ -8,7 +8,7 @@ b) Um meio de pagamento que:
 
 i) deve ser liquidado mediante entrega física por uma razão diferente da insolvência ou de outro acontecimento que determina a rescisão,
 
-ii) é celebrado por, pelo menos, uma pessoa que não seja uma contraparte financeira na aceção do artigo 2.º, n.º 8, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0006)),
+ii) é celebrado por, pelo menos, uma pessoa que não seja uma contraparte financeira na aceção do artigo 2.º, n.º 8, do Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/ac71eb33-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0006)),
 
 iii) é celebrado a fim de facilitar o pagamento de bens, serviços ou investimentos diretos identificáveis, e
 

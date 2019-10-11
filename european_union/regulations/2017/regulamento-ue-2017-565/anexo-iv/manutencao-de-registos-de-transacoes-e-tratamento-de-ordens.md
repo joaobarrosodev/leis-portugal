@@ -64,7 +64,7 @@
 
 32. Data e hora exata da apresentação da ordem ou da decisão de negociar. A hora exata deve ser determinada de acordo com a metodologia prevista nas normas relativas à sincronização dos relógios previstas no artigo 50.º, n.º 2, da Diretiva 2014/65/UE
 
-33. A data e hora exatas de qualquer mensagem que seja transmitida e recebida da plataforma de negociação em relação a quaisquer acontecimentos que afetem uma ordem A hora exata deve ser determinada de acordo com a metodologia prevista no Regulamento Delegado (UE) 2017/574 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/00644296-69ed-43cb-b77e-d06c81e0ac44.0015.02/DOC_1#E0018))
+33. A data e hora exatas de qualquer mensagem que seja transmitida e recebida da plataforma de negociação em relação a quaisquer acontecimentos que afetem uma ordem A hora exata deve ser determinada de acordo com a metodologia prevista no Regulamento Delegado (UE) 2017/574 da Comissão ([^15^](http://publications.europa.eu/resource/cellar/ac71eb33-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0018))
 
 34. A data e hora exata de qualquer mensagem que seja transmitida e recebida de outra empresa de investimento em relação a quaisquer acontecimentos que afetem uma ordem A hora exata deve ser determinada de acordo com a metodologia prevista nas normas relativas à sincronização dos relógios previstas no artigo 50.º, n.º 2, da Diretiva 2014/65/UE
 
