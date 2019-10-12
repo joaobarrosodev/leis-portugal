@@ -1,4 +1,4 @@
-###### Artigo 17.º — Causas de recusa de reconhecimento e de execução
+###### Artigo 17.º — Motivos de recusa de reconhecimento e de execução
 
 1 - A autoridade competente recusa o reconhecimento e a execução da sentença quando:
 
@@ -37,3 +37,5 @@ l) A sentença disser respeito a infrações penais que, segundo a lei interna, 
 3 - Qualquer decisão ao abrigo da alínea l) do n.º 1 que diga respeito a infrações cometidas, em parte, em Portugal ou em local considerado como tal, é tomada, caso a caso e em circunstâncias excecionais, pela autoridade competente, tendo em conta as circunstâncias específicas do caso e, em especial, o facto de a conduta em apreço se ter ou não verificado, em grande parte ou no essencial, no Estado de emissão.
 
 4 - Nos casos a que se referem as alíneas a), b), c), i), k) e l) do n.º 1, antes de decidir recusar o reconhecimento da sentença e executar a condenação, a autoridade competente deve consultar a autoridade competente do Estado de emissão, por qualquer meio adequado, e, se oportuno, deve solicitar-lhe que faculte sem demora quaisquer informações suplementares.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12

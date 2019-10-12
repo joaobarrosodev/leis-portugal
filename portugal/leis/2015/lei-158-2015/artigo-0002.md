@@ -32,4 +32,10 @@ g) «Pena suspensa», a pena de prisão ou outra medida privativa de liberdade c
 
 h) «Sanção alternativa», a sanção que, não sendo uma pena de prisão, outra medida privativa de liberdade ou uma sanção pecuniária, impõe deveres ou regras de conduta;
 
-i) «Sentença», uma decisão transitada em julgado ou uma ordem de um tribunal do Estado de emissão que determine que uma pessoa singular cometeu uma infração penal e que lhe aplique uma pena de prisão ou outra medida privativa de liberdade, uma pena suspensa ou uma sanção alternativa.
+i) 'Condenação condicional', a sentença em virtude da qual a aplicação de uma pena é suspensa condicionalmente, mediante a imposição de uma ou mais medidas de vigilância, ou por força da qual são impostas uma ou mais medidas de vigilância em substituição de uma pena de prisão ou medida privativa de liberdade;
+
+j) 'Sentença', uma decisão transitada em julgado ou uma ordem de um tribunal do Estado de emissão que determine que uma pessoa singular cometeu uma infração penal e que lhe aplique uma pena de prisão ou outra medida privativa de liberdade, se a liberdade condicional tiver sido concedida com base nessa sentença ou numa decisão subsequente relativa à liberdade condicional, uma pena suspensa, uma condenação condicional ou uma sanção alternativa.
+
+3 - As medidas de vigilância previstas na alínea i) do número anterior podem estar previstas na própria sentença ou ser determinadas numa decisão relativa à liberdade condicional tomada separadamente por uma autoridade competente.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12

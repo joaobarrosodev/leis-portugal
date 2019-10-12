@@ -40,9 +40,11 @@
 
 [Artigo 15.º — Lei de execução](artigo-0015.md)
 
-[Artigo 16.º — Reconhecimento da sentença e execução da condenação](artigo-0016.md)
+[Artigo 16.º — Reconhecimento da sentença](artigo-0016.md)
 
-[Artigo 17.º — Causas de recusa de reconhecimento e de execução](artigo-0017.md)
+[Artigo 16.º-A — Procedimento de reconhecimento](artigo-0016-a.md)
+
+[Artigo 17.º — Motivos de recusa de reconhecimento e de execução](artigo-0017.md)
 
 [Artigo 18.º — Reconhecimento e execução parciais](artigo-0018.md)
 
@@ -70,13 +72,15 @@
 
 [Artigo 27.º — Tipos de medidas de vigilância e de sanções alternativas](artigo-0027.md)
 
-### Capítulo II — Transmissão, por parte das autoridades portuguesas, de sentenças ou de decisões que apliquem sanções alternativas à pena de prisão e de sentenças ou de decisões relativas à liberdade condicional.
+### Capítulo II — Transmissão, por parte das autoridades portuguesas, de sentenças que apliquem sanções alternativas à pena de prisão e de decisões relativas à liberdade condicional
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12
 
 [Artigo 28.º — Autoridade portuguesa competente para a transmissão](artigo-0028.md)
 
-[Artigo 29.º — Critérios relativos à transmissão da sentença ou decisão que aplique sanções alternativas à pena de prisão e da sentença ou decisão relativa à liberdade condicional](artigo-0029.md)
+[Artigo 29.º — Critérios relativos à transmissão da sentença que aplique sanções alternativas à pena de prisão ou da decisão relativa à liberdade condicional](artigo-0029.md)
 
-[Artigo 30.º — Procedimento de transmissão da sentença ou decisão que aplique sanções alternativas à pena de prisão e a sentença ou decisão relativa à liberdade condicional](artigo-0030.md)
+[Artigo 30.º — Procedimento de transmissão da sentença que aplique sanções alternativas à pena de prisão ou da decisão relativa à liberdade condicional](artigo-0030.md)
 
 [Artigo 31.º — Consequências para o Estado de emissão](artigo-0031.md)
 
@@ -90,6 +94,8 @@
 
 [Artigo 35.º — Decisão de reconhecimento](artigo-0035.md)
 
+[Artigo 35.º-A — Procedimento de reconhecimento e execução](artigo-0035-a.md)
+
 [Artigo 36.º — Motivos de recusa do reconhecimento e da fiscalização](artigo-0036.md)
 
 [Artigo 37.º — Prazos](artigo-0037.md)
@@ -100,9 +106,9 @@
 
 [Artigo 40.º — Competência para tomar todas as decisões subsequentes e lei aplicável](artigo-0040.md)
 
-[Artigo 41.º — Deveres das autoridades interessadas em caso de competência do Estado de execução para as decisões subsequentes](artigo-0041.md)
+[Artigo 41.º](artigo-0041.md)
 
-[Artigo 42.º — Deveres das autoridades interessadas em caso de competência do Estado de emissão para as decisões subsequentes](artigo-0042.md)
+[Artigo 42.º](artigo-0042.md)
 
 [Artigo 43.º — Informações do Estado de execução em todos os casos](artigo-0043.md)
 
@@ -115,6 +121,8 @@
 [Artigo 46.º — Aplicação no tempo](artigo-0046.md)
 
 [Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 1 do artigo 8.º)](anexo-i/anexo.md)
 

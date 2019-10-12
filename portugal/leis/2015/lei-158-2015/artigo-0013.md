@@ -1,5 +1,7 @@
 ###### Artigo 13.º — Autoridade competente para o reconhecimento e execução
 
-1 - É competente para reconhecer em Portugal uma sentença em matéria penal que imponha penas de prisão ou outras medidas privativas de liberdade o tribunal da Relação da área da última residência em Portugal do condenado ou, se não for possível determiná-la, o de Lisboa.
+1 - É competente para reconhecer a sentença o tribunal da Relação da área da residência ou da última residência do condenado ou, se não for possível determiná-la, o de Lisboa.
 
-2 - É competente para executar em Portugal uma sentença em matéria penal que imponha penas de prisão ou outras medidas privativas de liberdade a secção de competência genérica da instância local ou, em caso de desdobramento, a secção criminal da instância local, por referência ao tribunal de 1.ª instância da comarca da área da última residência em Portugal do condenado ou, se não for possível determiná-la, o de Lisboa, sem prejuízo da competência do tribunal de execução de penas.
+2 - É competente para executar a sentença o juízo local com competência em matéria criminal da área da residência ou da última residência do condenado ou, se não for possível determiná-la, o de Lisboa, sem prejuízo da competência do tribunal de execução das penas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12

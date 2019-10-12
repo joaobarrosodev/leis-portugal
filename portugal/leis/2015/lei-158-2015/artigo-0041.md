@@ -1,4 +1,6 @@
-###### Artigo 41.º — Deveres das autoridades interessadas em caso de competência do Estado de execução para as decisões subsequentes
+###### Artigo 41.º
+
+Deveres das autoridades interessadas em caso de competência do Estado de execução para as decisões subsequentes
 
 1 - A autoridade portuguesa competente para a execução informa sem demora a autoridade competente do Estado de emissão, por qualquer meio que permita conservar registo escrito, de todas as decisões relacionadas com:
 

@@ -1,4 +1,4 @@
-###### Artigo 30.º — Procedimento de transmissão da sentença ou decisão que aplique sanções alternativas à pena de prisão e a sentença ou decisão relativa à liberdade condicional
+###### Artigo 30.º — Procedimento de transmissão da sentença que aplique sanções alternativas à pena de prisão ou da decisão relativa à liberdade condicional
 
 1 - Quando, em aplicação do artigo anterior, a autoridade portuguesa competente para a emissão transmitir a outro Estado membro uma sentença ou decisão que aplique sanções alternativas à pena de prisão e a sentença ou decisão relativa à liberdade condicional, esta deve ser acompanhada da certidão cujo formulário-tipo consta do anexo III à presente lei e da qual faz parte integrante.
 
@@ -15,3 +15,5 @@
 7 - A sentença, e, se for caso disso, a decisão relativa à liberdade condicional, acompanhada da certidão referida no n.º 1 só pode ser transmitida a um Estado de execução de cada vez.
 
 8 - Se a autoridade competente do Estado de execução não for conhecida da autoridade portuguesa competente, esta procede às averiguações necessárias, nomeadamente através dos pontos de contacto da Rede Judiciária Europeia.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12

@@ -1,4 +1,6 @@
-###### Artigo 42.º — Deveres das autoridades interessadas em caso de competência do Estado de emissão para as decisões subsequentes
+###### Artigo 42.º
+
+Deveres das autoridades interessadas em caso de competência do Estado de emissão para as decisões subsequentes
 
 1 - Se a autoridade competente do Estado de emissão for competente para as decisões subsequentes a que se refere o n.º 2 do artigo 40.º, a autoridade portuguesa competente para a execução notifica-a imediatamente de:
 

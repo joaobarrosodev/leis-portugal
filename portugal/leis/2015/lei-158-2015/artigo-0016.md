@@ -1,8 +1,8 @@
-###### Artigo 16.º — Reconhecimento da sentença e execução da condenação
+###### Artigo 16.º — Reconhecimento da sentença
 
-1 - Recebida a sentença, devidamente transmitida pela autoridade competente do Estado de emissão, a autoridade judiciária deve tomar imediatamente as medidas necessárias ao seu reconhecimento, sem prejuízo do disposto no artigo seguinte.
+1 - Recebida a sentença, devidamente transmitida pela autoridade competente do Estado de emissão e acompanhada da certidão emitida de acordo com modelo que consta do anexo i à presente lei, o Ministério Público promove o procedimento de reconhecimento, observando-se o disposto no artigo seguinte.
 
-2 - Quando a certidão não se encontre traduzida para o português, a decisão pode ser adiada até que a tradução, solicitada nos termos da alínea a) do n.º 1 do artigo seguinte, seja enviada à autoridade judiciária.
+2 - (Revogado.)
 
 3 - Caso a duração da condenação seja incompatível com a lei interna, a autoridade judiciária competente para o reconhecimento da sentença só pode adaptá-la se essa condenação exceder a pena máxima prevista para infrações semelhantes, não podendo a condenação adaptada ser inferior à pena máxima prevista na lei interna para infrações semelhantes.
 
@@ -11,3 +11,5 @@
 5 - A condenação adaptada não pode agravar, pela sua natureza ou duração, a condenação imposta no Estado de emissão.
 
 6 - Caso a autoridade que receba uma sentença acompanhada de certidão não tenha competência para a reconhecer e para tomar as medidas necessárias à sua execução, deve transmitir oficiosamente a sentença, acompanhada da certidão, à autoridade nacional competente e informar do facto a autoridade competente do Estado de emissão.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12
