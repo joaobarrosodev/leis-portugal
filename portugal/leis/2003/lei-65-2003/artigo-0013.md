@@ -6,6 +6,8 @@ a) Quando a infracção que motiva a emissão do mandado de detenção europeu f
 
 b) Quando a pessoa procurada para efeitos de procedimento penal for nacional ou residente no Estado membro de execução, a decisão de entrega pode ficar sujeita à condição de que a pessoa procurada, após ter sido ouvida, seja devolvida ao Estado membro de execução para nele cumprir a pena ou a medida de segurança privativas da liberdade a que foi condenada no Estado membro de emissão.
 
-2 - À situação prevista na alínea b) do número anterior é aplicável o disposto nos n.os 3 e 4 do artigo 12.º
+2 - À situação prevista na alínea b) do número anterior é correspondentemente aplicável o disposto na parte final do n.º 4 do artigo 12.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2015 - Diário da República n.º 85/2015, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/lei/35-2015-67123262), em vigor a partir de 2015-06-03

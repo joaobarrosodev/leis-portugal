@@ -34,9 +34,9 @@
 
 #### Secção I — Condições de execução
 
-[Artigo 11.º — Causas de recusa de execução do mandado de detenção europeu](artigo-0011.md)
+[Artigo 11.º — Motivos de não execução obrigatória do mandado de detenção europeu](artigo-0011.md)
 
-[Artigo 12.º — Causas de recusa facultativa de execução do mandado de detenção europeu](artigo-0012.md)
+[Artigo 12.º — Motivos de não execução facultativa do mandado de detenção europeu](artigo-0012.md)
 
 [Artigo 12.º-A — Decisões proferidas na sequência de um julgamento no qual o arguido não tenha estado presente](artigo-0012-a.md)
 

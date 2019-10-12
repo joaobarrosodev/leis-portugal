@@ -1,8 +1,8 @@
-###### Artigo 12.º — Causas de recusa facultativa de execução do mandado de detenção europeu
+###### Artigo 12.º — Motivos de não execução facultativa do mandado de detenção europeu
 
 1 - A execução do mandado de detenção europeu pode ser recusada quando:
 
-a) O facto que motiva a emissão do mandado de detenção europeu não constituir infracção punível de acordo com a lei portuguesa, desde que se trate de infracção não incluída no n.º 2 do artigo 2.º;
+a) (Revogada.)
 
 b) Estiver pendente em Portugal procedimento penal contra a pessoa procurada pelo facto que motiva a emissão do mandado de detenção europeu;
 
@@ -26,6 +26,8 @@ ii) Tenha sido praticada fora do território do Estado membro de emissão desde 
 
 3 - A recusa de execução nos termos da alínea g) do n.º 1 depende de decisão do tribunal da relação, no processo de execução do mandado de detenção europeu, a requerimento do Ministério Público, que declare a sentença exequível em Portugal, confirmando a pena aplicada.
 
-4 - A decisão a que se refere o número anterior é incluída na decisão de recusa de execução, sendo-lhe aplicável, com as devidas adaptações, o regime relativo à revisão e confirmação de sentenças condenatórias estrangeiras.
+4 - A decisão a que se refere o número anterior é incluída na decisão de recusa de execução, sendo-lhe aplicável, com as devidas adaptações, o regime relativo ao reconhecimento de sentenças penais que imponham penas de prisão ou medidas privativas da liberdade no âmbito da União Europeia, devendo a autoridade judiciária de execução, para este efeito, solicitar a transmissão da sentença.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 115/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/115-2019-124642986), em vigor a partir de 2019-10-12
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 35/2015 - Diário da República n.º 85/2015, Série I de 2015-05-04](https://diariodarepublica.pt/dr/detalhe/lei/35-2015-67123262), em vigor a partir de 2015-06-03
