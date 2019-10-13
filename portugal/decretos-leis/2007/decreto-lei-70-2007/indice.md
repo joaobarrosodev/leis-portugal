@@ -36,6 +36,8 @@
 
 [Artigo 17.º — Produto das coimas](artigo-0017.md)
 
+[Artigo 17.º-A — Regiões Autónomas](artigo-0017-a.md)
+
 [Artigo 18.º — Norma revogatória](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
