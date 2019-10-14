@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-11-26 | Despacho n.º 26951/2007 |
+| 2019-10-14 | Despacho n.º 9252/2019 |

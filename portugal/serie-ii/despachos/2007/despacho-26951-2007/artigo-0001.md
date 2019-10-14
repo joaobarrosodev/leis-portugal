@@ -6,16 +6,18 @@ a) Hospital Garcia de Orta, E. P. E.;
 
 b) Centro Hospitalar de Lisboa Ocidental, E. P. E.;
 
-c) Hospital de Santa Maria, E. P. E.;
+c) Centro Hospitalar Universitário de Lisboa Norte, E. P. E.;
 
-d) Hospital de Santo António, Centro Hospitalar do Porto, E. P. E.;
+d) Centro Hospitalar Universitário do Porto, E. P. E.;
 
-e) Hospital de São João, E. P. E.;
+e) Centro Hospitalar Universitário de São João, E. P. E.;
 
-f) Hospitais da Universidade de Coimbra;
+f) Centro Hospitalar e Universitário de Coimbra, E. P. E.;
 
-g) Hospital de Curry Cabral;
+g) Centro Hospitalar Universitário Lisboa Central, E. P. E.,
 
 h) Hospital da Cruz Vermelha Portuguesa.
 
 2 - A EVA é o organismo a quem cabe a emissão de parecer vinculativo em caso de dádiva e colheita em vida de órgãos ou tecidos não regeneráveis para fins terapêuticos ou de transplante.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho n.º 9252/2019](https://diariodarepublica.pt/dr/detalhe/despacho/9252-2019-125294981), publicado em 2019-10-14.
