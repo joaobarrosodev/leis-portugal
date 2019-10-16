@@ -31,3 +31,5 @@
 [Artigo 14.º — Execução, regulamentação e avaliação](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor e vigência](artigo-0015.md)
+
+[Assinatura](assinatura.md)
