@@ -1,8 +1,8 @@
 ###### Artigo 34.º — Direito de negociação colectiva e procedimento de negociação
 
-1 - É garantido ao pessoal da PSP com funções policiais o direito de negociação colectiva do seu estatuto jurídico-profissional.
+1 - É garantido aos polícias o direito de negociação coletiva do seu estatuto jurídico-profissional.
 
-2 - Considera-se negociação colectiva a apreciação e negociação entre as associações sindicais e a PSP das matérias relativas àquele estatuto, com vista a tentar atingir um acordo.
+2 - Considera-se negociação coletiva a apreciação e negociação, entre as associações sindicais e o Governo, das matérias relativas àquele estatuto, com vista a tentar atingir um acordo.
 
 3 - Ao direito de negociação colectiva previsto na presente lei aplica-se, relativamente à negociação geral, o previsto no regime de negociação colectiva e de participação dos trabalhadores da Administração Pública em regime de direito público.
 
@@ -11,3 +11,5 @@
 5 - O acordo sectorial, total ou parcial, que for obtido consta de documento autónomo subscrito pelas partes e obriga o Governo a adoptar as medidas legislativas ou administrativas adequadas ao seu integral e exacto cumprimento, no prazo máximo de 180 dias, sem prejuízo de outros prazos que sejam acordados, salvo nas matérias que careçam de autorização legislativa, caso em que os respectivos pedidos devem ser submetidos à Assembleia da República no prazo máximo de 45 dias.
 
 6 - A negociação colectiva garantida na presente lei compatibilizar-se-á com a negociação geral anual da função pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2019 - Diário da República n.º 136/2019, Série I de 2019-07-18](https://diariodarepublica.pt/dr/detalhe/lei/49-2019-123279812), em vigor a partir de 2019-10-16

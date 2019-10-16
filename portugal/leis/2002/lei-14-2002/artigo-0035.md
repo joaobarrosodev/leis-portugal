@@ -1,22 +1,22 @@
 ###### Artigo 35.º — Objecto de negociação colectiva
 
-São objecto de negociação colectiva as matérias relativas à fixação ou alteração:
+São objeto de negociação coletiva as matérias relativas à fixação ou alteração:
 
-a) Da estrutura da escala remuneratória e indiciária;
+a) Da tabela remuneratória, suas posições e níveis remuneratórios;
 
 b) Do regime dos suplementos remuneratórios;
 
-c) Das prestações da acção social e da acção social complementares específicas;
+c) Das prestações da ação social e da ação social complementares específicas;
 
-d) Dos princípios da constituição, modificação e extinção da relação de emprego;
+d) Dos princípios da constituição, modificação e extinção do vínculo de emprego;
 
-e) Das carreiras, incluindo as respectivas escalas salariais;
+e) Das carreiras, incluindo as respetivas posições e níveis remuneratórios e seus montantes;
 
 f) Da duração e horário de trabalho;
 
 g) Do regime de férias, faltas e licenças;
 
-h) Das condições de higiene, saúde e segurança no trabalho;
+h) Das condições de segurança, higiene e saúde no trabalho;
 
 i) Da formação e aperfeiçoamento profissional;
 
@@ -24,6 +24,8 @@ j) Dos princípios do estatuto disciplinar;
 
 l) Dos princípios do regime de mobilidade;
 
-m) Dos princípios do regime de recrutamento e selecção;
+m) Dos princípios do recrutamento e seleção;
 
-n) Do regime de classificação de serviço.
+n) Do sistema de avaliação do desempenho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 49/2019 - Diário da República n.º 136/2019, Série I de 2019-07-18](https://diariodarepublica.pt/dr/detalhe/lei/49-2019-123279812), em vigor a partir de 2019-10-16

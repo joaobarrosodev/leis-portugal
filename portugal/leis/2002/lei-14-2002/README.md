@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-02-19 | Lei n.º 14/2002 |
+| 2019-10-16 | Lei n.º 49/2019 |
