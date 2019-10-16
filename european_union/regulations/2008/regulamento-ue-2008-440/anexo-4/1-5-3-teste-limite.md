@@ -1,5 +1,0 @@
-### 1.5.3. Teste-limite
-
-O teste-limite é utilizado, essencialmente, em situações nas quais o analista tem informação indicativa do material de ensaio não ser provavelmente tóxico, ou seja, só apresenta toxicidade acima das doses limite regulamentadas. A informação sobre a toxicidade do material de ensaio pode ser obtida a partir de ensaios em compostos semelhantes ou de ensaios de misturas ou produtos semelhantes, tendo em consideração a identificação e percentagem dos componentes cuja relevância toxicológica é conhecida. Nos casos em que a informação sobre a sua toxicidade é limitada ou inexistente ou nos casos em que é previsível que o material a ensaiar seja tóxico, deve ser efectuado o estudo principal.
-
-Pode ser efectuado um teste-limite a uma dose de 2 000 mg/kg de peso corporal com seis animais (três animais por etapa). Excepcionalmente, pode ser efectuado um teste-limite a uma dose de 5 000 mg/kg de peso corporal com três animais (consultar o anexo 2). Caso ocorra mortalidade na sequência da administração da substância de ensaio, pode ser necessário efectuar ensaios posteriores com a dose inferior seguinte.

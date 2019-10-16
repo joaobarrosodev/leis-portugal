@@ -1,3 +1,0 @@
-### 2.2. INTERPRETAÇÃO DOS RESULTADOS
-
-Quando, na avaliação dos resultados dos ensaios com produtos químicos agrícolas, a diferença entre as taxas de respiração entre o tratamento com a menor concentração (isto é, correspondente à máxima concentração prevista para a situação real) e a respectiva amostra de controlo for igual ou inferior a 25 % em qualquer amostragem efectuada após o 28.º dia, o produto pode ser considerado como não tendo influência a longo prazo na transformação de carbono dos solos. Para ensaios envolvendo produtos químicos não agrícolas, os valores CE50, CE25 ou CE10 são utilizados como indicadores.

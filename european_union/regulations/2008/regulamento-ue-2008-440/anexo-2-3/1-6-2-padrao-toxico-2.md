@@ -1,3 +1,0 @@
-### 1.6.2. Padrão tóxico
-
-A série em ensaio deve incluir um padrão tóxico. Devem seleccionar-se pelo menos três doses deste padrão, de modo a abranger o valor previsto para a DL50. Para cada dose de ensaio, devem usar-se pelo menos três gaiolas, cada uma contendo dez abelhas. O padrão tóxico mais vulgarmente utilizado é o dimetoato. A DL50 por contacto às 24 horas descrita para este composto situa-se na gama de 0,10 a 0,30 μg s.a./abelha (2). No entanto, podem ser usados outros padrões tóxicos, desde que existam dados suficientes para verificar a resposta prevista à dose aplicada (por exemplo, paratião).

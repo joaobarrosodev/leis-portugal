@@ -1,3 +1,0 @@
-### 1.3. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-O ensaio UDS *in vivo* em células do fígado de mamíferos indica a ocorrência de uma síntese de reparação do ADN após excisão e remoção de uma sequência de ADN que continha uma região danificada por indução de substâncias químicas ou de agentes físicos. O ensaio baseia-se geralmente na incorporação de ^3^H-TdR no ADN de células do fígado com uma baixa proporção de células na fase S do ciclo celular. A incorporação de ^3^H-TdR é geralmente determinada por autoradiografia, uma vez que esta técnica não é tão sensível à interferência das células em fase S como, por exemplo, a contagem de cintilação em meio líquido.

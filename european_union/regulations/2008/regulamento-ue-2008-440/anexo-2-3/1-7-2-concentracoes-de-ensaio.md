@@ -1,5 +1,0 @@
-### 1.7.2. Concentrações de ensaio
-
-Normalmente, deverão ser utilizadas cinco concentrações da substância de ensaio espaçadas por um factor constante não superior a 3,2. Na escolha da gama de concentrações do ensaio, deve considerar-se a curva que relaciona a CL50 com o período de exposição no estudo de toxicidade aguda. Nalgumas circunstâncias, poderá ser apropriado utilizar menos de cinco concentrações (em testes-limite, por exemplo) e um intervalo de concentração mais estreito. Deve fornecer-se uma justificação quando se utilizam menos de cinco concentrações. As concentrações da substância superiores ao valor CL50 após 96 horas ou a 100 mg/l (a mais reduzida das duas), não necessitam de ser ensaiadas. As substâncias não devem ser ensaiadas acima do seu limite de solubilidade na água de ensaio.
-
-Quando se utiliza um agente solubilizante para facilitar a preparação de soluções de ensaio (ver ponto 1.6.6), a sua concentração final nos recipientes de ensaio não deve ser superior a 0,1 ml/l e deve ser a mesma em todos os recipientes de ensaio.

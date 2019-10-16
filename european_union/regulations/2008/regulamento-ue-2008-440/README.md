@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-05-31 | Regulamento (CE) n. o 440/2008 da Comissão, de 30 de Maio de 2008 |
 | 2014-03-22 | REGULAMENTO (CE) N. o 761/2009 e mais 3 atos |
+| 2019-10-16 | leis-portugal (ato por identificar) |

@@ -1,3 +1,0 @@
-### 1.5.2. Peso corporal e consumo de alimento/água dos animais progenitores
-
-Os animais progenitores (P e F1) devem ser pesados no primeiro dia de tratamento e, em seguida, pelo menos uma vez por semana. O peso das fêmeas progenitoras (P e F1) deve ser determinado, no mínimo, nos dias 0, 7, 14 e 20 ou 21 da gestação, durante a lactação (nos dias coincidentes com a pesagem das crias) e no dia do sacrifício. Estas observações devem ser registadas individualmente para cada animal adulto. Durante os períodos de pré-acasalamento e gestação, o consumo de alimento deve ser medido pelo menos semanalmente. Se a substância de ensaio for administrada na água, o consumo de água deve ser determinado pelo menos uma vez por semana.

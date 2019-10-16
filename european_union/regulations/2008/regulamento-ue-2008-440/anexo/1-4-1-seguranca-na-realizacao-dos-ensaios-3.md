@@ -1,3 +1,0 @@
-### 1.4.1. Segurança na realização dos ensaios (3)
-
-Por razões de segurança, antes de se efectuarem os ensaios principais submetem-se amostras muito pequenas (cerca de 10 mg) da substância a aquecimento em ambiente não confinado, com uma chama de gás, à acção de choque em qualquer aparelho conveniente e à acção de fricção recorrendo à utilização de um malhete contra uma bigorna ou recorrendo à utilização de qualquer máquina de fricção. O objectivo consiste em determinar se a substância é tão sensível e explosiva que os ensaios de sensibilidade prescritos, particularmente o ensaio de sensibilidade térmica, devam ser efectuados com precauções especiais de modo a evitar ferimentos no operador.

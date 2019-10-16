@@ -1,3 +1,0 @@
-### 1.8.2.6. Iluminação e temperatura
-
-O período de irradiação é, em geral, de 12 a 16 horas, devendo a temperatura, cuja variação não deve exceder ± 2 ºC, ser adequada às espécies em estudo (ver apêndice 2). Deve especificar-se o tipo e as características da iluminação e atender-se à eventual fotólise da substância em estudo nas condições de irradiação do ensaio. Devem utilizar-se fontes de iluminação adequadas, de modo a evitar a exposição dos animais a produtos de fotólise não naturais. Em alguns casos, pode afigurar-se adequado utilizar um filtro que elimine as radiações ultravioletas de comprimento de onda inferior a 290 nm.

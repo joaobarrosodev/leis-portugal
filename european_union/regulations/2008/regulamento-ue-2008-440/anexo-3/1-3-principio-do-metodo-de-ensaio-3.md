@@ -1,3 +1,0 @@
-### 1.3. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-Os animais são expostos à substância em estudo por uma via apropriada. Se for utilizada a medula, os animais são sacrificados passado o tempo necessário após a exposição, a medula é extraída e são feitas preparações coradas (1) (2) (3) (4) (5) (6) (7). Quando é utilizado o sangue periférico, o sangue é recolhido passado o tempo necessário após a exposição e são preparados esfregaços corados (4) (8) (9) (10). Nos estudos com sangue periférico, as amostras de célula devem ser colhidas tão cedo quanto possível após a última exposição à substância em estudo. As preparações são analisadas para a presença de micronúcleos.

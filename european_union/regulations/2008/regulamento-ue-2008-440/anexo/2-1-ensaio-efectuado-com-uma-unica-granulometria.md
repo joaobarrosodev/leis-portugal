@@ -1,3 +1,0 @@
-### 2.1. ENSAIO EFECTUADO COM UMA ÚNICA GRANULOMETRIA
-
-Devem apresentar-se os resultados relativos a cada recipiente, bem como os valores médios, expressos em unidades de massa por volume de solução (de modo geral, mg/l) ou de massa por massa de amostra de polímero (de modo geral, mg/g). Deve também fornecer-se a perda de massa da amostra, expressa no quociente entre a massa de soluto e a massa inicial da amostra, bem como os desvios-padrão relativos. Devem apresentar-se dados relativos à totalidade da substância (polímero + aditivos essenciais, etc.) e apenas ao polímero (após subtracção do teor de aditivos).

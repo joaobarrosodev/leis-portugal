@@ -1,3 +1,0 @@
-### 1.4.7.3. Segundo acasalamento
-
-Em determinadas circunstâncias, tais como situações em que se verifiquem alterações na dimensão da ninhada relacionadas com o tratamento ou em que se observe um efeito ambíguo no primeiro acasalamento, recomenda-se que os adultos P ou F1 acasalem de novo para produzir uma segunda ninhada. O segundo acasalamento de fêmeas ou machos que não tenham produzido ninhadas deverá ser feito com reprodutores comprovados do sexo oposto. Se numa das gerações for estritamente necessário produzir uma segunda ninhada, os animais devem acasalar novamente cerca de uma semana depois do desmame da última ninhada.

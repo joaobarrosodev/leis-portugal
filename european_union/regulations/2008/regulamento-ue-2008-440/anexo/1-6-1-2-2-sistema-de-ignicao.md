@@ -1,3 +1,0 @@
-### 1.6.1.2.2. Sistema de ignição
-
-O sistema de ignição é constituído por um cabo de níquel-crómio de 25 cm de comprimento e 0,6 mm de secção, com uma resistência de 3,85 ohm/m. O cabo é enrolado em forma de bobina por recurso a uma haste de 5 mm de secção, e ligado aos eléctrodos do obturador de ignição. A bobina deve apresentar uma das configurações que se ilustram na figura 3. A distância entre a extremidade inferior do recipiente e a superfície interior da bobina de ignição deve ser de 20 mm. Caso os eléctrodos não sejam ajustáveis, as extremidades do cabo de ignição entre a bobina e a base do recipiente devem ser isoladas por um elemento de cerâmica. O cabo é aquecido por acção de uma corrente contínua de intensidade mínima 10 A.

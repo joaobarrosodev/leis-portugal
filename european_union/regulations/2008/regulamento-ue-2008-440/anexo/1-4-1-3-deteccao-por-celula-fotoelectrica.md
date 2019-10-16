@@ -1,3 +1,0 @@
-### 1.4.1.3. Detecção por célula fotoeléctrica
-
-A amostra no tubo capilar é aquecida automaticamente num cilindro metálico. Dirige-se um feixe de luz através da substância, passando por uma abertura existente no cilindro, de modo a atingir uma célula fotoeléctrica calibrada com precisão. Quando da fusão, as propriedades ópticas da maior parte das substâncias variam de opacas para transparentes. A intensidade da luz que atinge a célula fotoeléctrica aumenta e envia um sinal de paragem para o indicador digital, que procede à leitura da temperatura de um termómetro de resistência de platina localizado na câmara de aquecimento. Este método não é adequado para algumas substâncias fortemente coradas.

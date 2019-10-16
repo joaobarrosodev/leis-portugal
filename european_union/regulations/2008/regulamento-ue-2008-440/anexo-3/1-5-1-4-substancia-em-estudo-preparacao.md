@@ -1,5 +1,0 @@
-### 1.5.1.4. Substância em estudo/preparação
-
-As substâncias sólidas devem ser dissolvidas ou suspensas em solventes ou veículos adequados e, se necessário, diluídas antes da exposição das bactérias. As substâncias líquidas podem ser adicionadas directamente aos sistemas em estudo e/ou diluídas antes de serem adicionadas às células. Devem ser utilizadas preparações frescas da substância em estudo, a menos que os dados de estabilidade demonstrem que o respectivo armazenamento não coloca problemas para o ensaio.
-
-O solvente/veículo não deve reagir com a substância em estudo, devendo ser compatível com a sobrevivência das células e com a actividade da mistura S9. Caso se utilizem solventes/veículos cujas propriedades não se encontrem totalmente elucidadas, devem fornecer-se dados que justifiquem a sua compatibilidade. Sempre que possível, recomenda-se a utilização de solventes/veículos aquosos. Quando forem realizados ensaios de substâncias instáveis na presença de água, os solventes orgânicos utilizados devem ser anidros.

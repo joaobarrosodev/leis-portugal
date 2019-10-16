@@ -1,7 +1,0 @@
-### 1.8.3.1. Selecção de solos
-
-Para a determinação da via de transformação, poderá utilizar-se um solo representativo. Nestes casos, recomenda-se a escolha de um solo areno-limoso, franco-limoso, limoso ou limo-arenoso [de acordo com a classificação da FAO e da USDA (18)] com um pH entre 5,5 - 8,0, um conteúdo de carbono orgânico entre 0,5 - 2,5 % e uma biomassa microbiana de, pelo menos, 1 % do carbono orgânico total (10).
-
-Para estudos de taxas de transformação, devem utilizar-se pelo menos mais três solos, que deverão ser representativos de uma gama de solos relevante e cujo teor em carbono orgânico, pH, argila e biomassa microbiana deverá variar (10).
-
-Todos os solos deverão ser caracterizados, pelo menos, em relação à sua textura ( % de areia, % de silte, % de argila) [de acordo com a classificação da FAO e da USDA (18)], pH, capacidade de troca catiónica, carbono orgânico, densidade aparente, características de retenção de água ([^41^](http://publications.europa.eu/resource/cellar/9f3af892-ee60-11e3-8cd4-01aa75ed71a1.0014.02/DOC_101#E0114)) e biomassa microbiana (apenas no caso de estudos aeróbios); no entanto, a disponibilidade de outras informações relativas às propriedades do solo poderá ser útil para a interpretação dos resultados. Com vista à determinação das características 4o solo, podem ser utilizados os métodos recomendados nas referências (19)(20)(21)(22)(23). A biomassa microbiana deverá ser determinada pelo método da respiração induzida pelo substrato (SIR) (25)(26) ou por métodos alternativos (20).

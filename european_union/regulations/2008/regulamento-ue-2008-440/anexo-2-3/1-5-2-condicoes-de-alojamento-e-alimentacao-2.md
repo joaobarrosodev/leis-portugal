@@ -1,5 +1,0 @@
-### 1.5.2. Condições de alojamento e alimentação
-
-Devem usar-se gaiolas bem ventiladas e fáceis de limpar. As gaiolas podem ser construídas com quaisquer materiais apropriados, tais como aço inoxidável, tela de arame ou plástico. Podem ainda ser usadas gaiolas de madeira descartáveis. As gaiolas usadas nos ensaios devem possuir dimensões adequadas ao número de abelhas a alojar, de modo a proporcionarem espaço suficiente. Por norma, cada gaiola deverá conter um grupo de dez abelhas.
-
-As abelhas devem ser mantidas no escuro, numa sala de ensaios, à temperatura de 25 ± 2 ºC. A humidade relativa, normalmente de cerca de 50-70 %, deverá ser registada ao longo do ensaio. Os procedimentos de manipulação, incluindo o tratamento e as observações, poderão ser efectuados com iluminação (natural). As abelhas são alimentadas com uma solução aquosa de sacarose a uma concentração de 500 g/l (50 % p/v), que deve ser fornecida *ad libitum* durante todo o ensaio por meio de um sistema de alimentação de abelhas. Para tal, pode utilizar-se um tubo de vidro com cerca de 50 mm de comprimento e 10 mm de largura e a extremidade aberta estreitada para cerca de 2 mm de diâmetro.

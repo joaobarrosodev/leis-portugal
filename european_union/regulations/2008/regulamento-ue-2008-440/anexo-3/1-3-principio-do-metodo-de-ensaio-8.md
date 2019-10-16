@@ -1,3 +1,0 @@
-### 1.3. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-A substância em estudo é administrada por via oral a galinhas domésticas, durante 28 dias. Os animais são observados pelo menos diariamente, registando-se a manifestação de quaisquer perturbações do comportamento, bem como de ataxia e paralisia, até 14 dias após a administração da última dose. As determinações bioquímicas, nomeadamente da inibição da esterase envolvida na neuropatia, são efectuadas com aves seleccionadas de modo aleatório em cada lote, em geral 24 e 48 horas após a administração da última dose. Duas semanas após esta última, procede-se ao abate dos restantes animais, seguido do exame histopatológico de determinados tecidos do sistema nervoso.

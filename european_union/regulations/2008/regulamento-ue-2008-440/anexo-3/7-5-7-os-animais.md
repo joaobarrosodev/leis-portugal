@@ -1,5 +1,0 @@
-### 7.5.7. Os animais
-
-O rato é a espécie escolhida por ter sido demonstrada a sensibilidade da pele desses animais às substâncias químicas utilizadas no ensaio (10). A linhagem e idade do rato (no momento da colheita da pele) assumem particular importância, devendo os folículos pilosos encontrar-se na fase de dormência, antes do crescimento da pilosidade adulta.
-
-Com uma pequena tosquiadora, cortam-se cuidadosamente os pêlos dorsais e dos flancos de ratos fêmeas ou machos jovens (linhagem Wistar ou comparável), com aproximadamente 22 dias de idade. Os animais são depois lavados, esfregando cuidadosamente, devendo a zona tosquiada da pele ser mergulhada numa solução antibiótica (contendo, por exemplo, estreptomicina, penicilina, cloranfenicol e anfotericina em concentrações suficientes para inibir o crescimento bacteriano). Os animais voltam a ser lavados com solução antibiótica no terceiro ou quarto dia após a primeira lavagem e são utilizados nos três dias seguintes à segunda lavagem, quando o *stratum corneum* tiver recuperado da tosquia.

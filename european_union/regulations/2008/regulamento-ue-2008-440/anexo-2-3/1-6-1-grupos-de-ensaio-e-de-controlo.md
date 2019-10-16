@@ -1,5 +1,0 @@
-### 1.6.1. Grupos de ensaio e de controlo
-
-O número de doses e de repetições usado no ensaio deverá satisfazer os requisitos estatísticos para a determinação das DL50, com limites de confiança de 95 %. De uma forma geral, é necessário usar cinco doses em série geométrica, com um factor não superior a 2,2 e cobrindo uma gama de concentrações que abranja a DL50. No entanto, o factor de diluição e o número de concentrações por dosagem deverão ser determinados em função do declive da curva de toxicidade (dose *versus* mortalidade) e tomando em consideração o método estatístico adoptado para a análise dos resultados. Um ensaio de determinação de gama de concentrações permitirá escolher as concentrações apropriadas para a dosagem.
-
-Cada concentração a testar deve ser aplicada em, pelo menos, três grupos idênticos, cada um constituído por 10 abelhas. Além da série em ensaio, devem ser testados pelo menos três grupos de controlo, formados por 10 abelhas cada um. Devem ainda ser incluídos os grupos de controlo apropriados para os solventes/veículos usados (ver ponto 1.5.4).

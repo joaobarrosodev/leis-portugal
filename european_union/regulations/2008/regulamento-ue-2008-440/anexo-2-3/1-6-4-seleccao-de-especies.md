@@ -1,3 +1,0 @@
-### 1.6.4. Selecção de espécies
-
-A espécie recomendada para o presente ensaio é a truta arco-íris *(Oncorhynchus mykiss),* uma vez que a maior parte da informação disponível foi obtida a partir de ensaios interlaboratoriais realizados com esta espécie (1) (3). Podem ser usadas outras espécies relativamente às quais exista documentação de referência embora o método de ensaio possa ter de ser adaptado de modo a proporcionar as condições de ensaio adequadas. Por exemplo, existem obras de referência relativas ao peixe-zebra *(Danio rerio)* (4) (5) e ao peixinho dos arrozais (*Oryzias latipes*) (6) (7) (8). Neste caso, o relatório deverá indicar o critério para a selecção das espécies e o método experimental.

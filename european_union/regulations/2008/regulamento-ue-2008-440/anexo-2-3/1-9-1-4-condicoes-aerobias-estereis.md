@@ -1,3 +1,0 @@
-### 1.9.1.4. Condições aeróbias estéreis
-
-Com vista à obtenção de informações relativas à relevância da transformação abiótica de uma substância de ensaio, as amostras de solo podem ser esterilizadas (para informações sobre métodos de esterilização, consultar as referências 16 e 29), tratadas com a substância de ensaio estéril (por exemplo, por adição da solução através de um filtro estéril) e arejadas com ar humidificado estéril, tal como descrito na secção 1.9.1.3. No caso de solos *paddy*, tanto o solo como a água devem ser esterilizados e a incubação deve ser efectuada tal como descrito na secção 1.9.1.6.

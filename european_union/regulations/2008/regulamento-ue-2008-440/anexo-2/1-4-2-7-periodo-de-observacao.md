@@ -1,3 +1,0 @@
-### 1.4.2.7. Período de observação
-
-A duração do período de observação deve ser suficiente para uma avaliação completa da magnitude e reversibilidade dos efeitos observados. No entanto, a experiência deve ser interrompida em qualquer altura se o animal apresentar sintomas continuados de dor intensa ou de se encontrar em situação de perigo (9). Para a determinação da reversibilidade dos efeitos, os animais devem ser examinados normalmente durante 21 dias após a administração da substância de ensaio. No caso de se observar reversibilidade antes do fim do período de 21 dias, deve interromper-se a experiência.

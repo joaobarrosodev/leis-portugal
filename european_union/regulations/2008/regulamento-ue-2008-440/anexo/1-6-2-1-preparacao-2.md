@@ -1,5 +1,0 @@
-### 1.6.2.1. Preparação
-
-Enche-se livremente com as substâncias pulverulentas ou granuladas um molde de 250 mm de comprimento com uma secção transversal triangular cuja altura interna é de 10 mm e cuja largura é de 20 mm. De ambos os lados do molde, segundo uma direcção longitudinal, faz-se a montagem de duas placas metálicas que constituem limitações laterais e as quais se projectam 2 mm para além da aresta superior da secção recta triangular (ver figura). Depois deixa-se cair o molde três vezes de uma altura de 2 cm sobre uma superfície sólida. Se necessário completa-se depois o enchimento do molde. Efectua-se depois a remoção das limitações laterais e retira-se o excesso de substância. Na parte superior do molde coloca-se uma placa não combustível, não porosa e de baixa condutividade térmica, inverte-se o aparelho e remove-se o molde.
-
-As substâncias pastosas são dispostas sobre uma placa não combustível, não porosa e de baixa condutividade térmica na forma de um cordão de 250 mm de comprimento possuindo uma secção transversal de aproximadamente 1 cm^2^.

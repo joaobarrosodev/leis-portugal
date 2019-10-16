@@ -1,3 +1,0 @@
-### 1.4.2.6. Ensaio de confirmação (ensaio in vivo de irritação ocular com animais adicionais)
-
-Se não for observado um efeito corrosivo no ensaio inicial, a resposta irritante ou negativa deve ser confirmada utilizando até dois animais adicionais. Se for observado no ensaio inicial um efeito francamente irritante, indicativo de um efeito possivelmente forte (irreversível) no ensaio de confirmação, recomenda-se que se efectue o ensaio de confirmação de uma forma sequencial num animal de cada vez, em vez de expor dois animais adicionais simultaneamente. Se o segundo animal apresentar efeitos corrosivos ou fortemente irritantes, não se deve continuar o ensaio. Pode ser necessária a utilização de animais adicionais para confirmar respostas de irritação fracas ou moderadas.

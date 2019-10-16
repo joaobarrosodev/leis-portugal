@@ -1,3 +1,0 @@
-### 1.9.4.3. Isotérmicas de dessorção
-
-As isotérmicas de dessorção de Freundlich são determinadas nos solos utilizados no ensaio das isotérmicas de adsorção. O ensaio de dessorção é efectuado em conformidade com o protocolo descrito na secção «Cinética de dessorção», com a única diferença de que a fase aquosa é analisada uma única vez, no estado de equilíbrio de dessorção. Calcula-se a quantidade de substância em estudo dessorvida, representando graficamente o teor de substância em estudo que permanece adsorvida no solo no estado de equilíbrio de dessorção em função da concentração de equilíbrio da substância em estudo na solução (ver a secção «Apresentação dos resultados» e o apêndice 5).

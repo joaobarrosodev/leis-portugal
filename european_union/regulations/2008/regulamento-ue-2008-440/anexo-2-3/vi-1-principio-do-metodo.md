@@ -1,3 +1,0 @@
-### VI.1. PRINCÍPIO DO MÉTODO
-
-Faz-se a inoculação da solução da substância química de ensaio em meio mineral, normalmente na concentração de 2-5 mg/l, utilizando um número relativamente pequeno de microorganismos provenientes de uma população mista e mantém-se em frascos fechados, completamente cheios, ao abrigo da luz e a uma temperatura constante. Acompanha-se a degradação pela análise do oxigénio dissolvido ao longo de um período de 28 dias. A quantidade de oxigénio consumido pela substância química de ensaio, corrigida em função do consumo paralelo do branco de inóculo, exprime-se em percentagem dos valores CTeO ou CQO.

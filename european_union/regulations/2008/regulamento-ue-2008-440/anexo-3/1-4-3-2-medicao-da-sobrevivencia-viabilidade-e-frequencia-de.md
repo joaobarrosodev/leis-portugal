@@ -1,7 +1,0 @@
-### 1.4.3.2. Medição da sobrevivência, viabilidade e frequência de mutação
-
-No fim do período de exposição, as células são lavadas e cultivadas para determinar a sobrevivência e para permitir a expressão fenotípica das mutações. A medição de citotoxicidade através da determinação da eficiência relativa de clonagem (sobrevivência) ou do crescimento total relativo das culturas é geralmente iniciada após o período de exposição.
-
-Para cada *locus* há um tempo mínimo definido para permitir uma expressão fenotípica quase óptima das mutações recentemente induzidas (o HPRT e o XPRT exigem pelo menos de seis a oito dias e o TK pelo menos dois dias). As células são cultivadas em meios com presença e ausência do agente selectivo para determinação, respectivamente, do número de mutações e da eficiência de clonagem. A medição da viabilidade (utilizada para calcular a frequência de mutação) é iniciada no fim do período de expressão através de cultura em placas com meio não selectivo.
-
-Se a substância em estudo der um resultado positivo no ensaio L5178Y TK^+/-^, deve ser realizada uma medição do tamanho das colónias em pelo menos uma das culturas de ensaio (a concentração máxima com resultado positivo) e nos controlos negativos e positivos. Se a substância em estudo der um resultado negativo no ensaio L5178Y^+/-^, deve ser realizada uma medição do tamanho das colónias nos controlos negativos e positivos. Nos estudos que utilizem TK6TK^+/-^ a medição do tamanho das colónias poderá também ser realizada.

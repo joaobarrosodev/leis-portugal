@@ -1,5 +1,0 @@
-### 1.4. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-O ensaio de troca entre cromátides do mesmo cromossoma (SCE) constitui um teste de curto prazo que se destina a detectar as trocas recíprocas de ADN entre as cromátides de um mesmo cromossoma em duplicação. As SCE representam a troca recíproca de produtos de replicação do ADN em *loci* aparentemente homólogos. O processo de troca implica provavelmente uma cisão e uma fusão do ADN, apesar de sabermos pouco acerca da sua base molecular. Para detectar as SCE é necessário poder marcar separadamente as cromátides do mesmo cromossoma; isto é possível pela incorporação da bromodesoxiuridina (BrdU) no ADN cromossómico durante dois ciclos celulares.
-
-As células de mamífero *in vitro* são expostas à substância a testar na presença e na ausência de um sistema exógeno de activação metabólica de mamífero, se for caso disso, e colocadas num meio de cultura contendo (BrdU) durante dois ciclos de replicação. Após tratamento com um inibidor do fuso (por exemplo, colchicina) a fim de acumular as células numa fase da mitose «metafase-*like*» (c-metafase) recolhem-se as células e fazem-se preparações de cromossomas.

@@ -1,3 +1,0 @@
-### 1.4.2.1. Solvente/veículo
-
-O solvente/veículo não deve reagir com a substância em estudo, devendo ser compatível com a sobrevivência das células e com a actividade da mistura S9. Caso se utilizem solventes/veículos cujas propriedades não se encontrem totalmente elucidadas, devem fornecer-se dados que justifiquem a sua compatibilidade. Sempre que possível, recomenda-se a utilização de solventes/veículos aquosos. Quando forem realizados ensaios de substâncias instáveis na presença de água, os solventes orgânicos utilizados devem ser anidros. A água poderá ser removida através de um filtro molecular.

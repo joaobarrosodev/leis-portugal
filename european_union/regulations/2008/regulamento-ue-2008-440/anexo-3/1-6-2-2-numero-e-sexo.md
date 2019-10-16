@@ -1,3 +1,0 @@
-### 1.6.2.2. Número e sexo
-
-Para cada grupo de ensaio serão utilizados pelo menos 10 animais (cinco fêmeas e cinco machos) com pele saudável. As fêmeas deverão ser nulíparas e não grávidas. Se for previsível sacrificar alguns animais durante a experiência, deve acrescentar-se ao número inicial o número de animais que se prevê vir a sacrificar. Para além destes, poderá haver um grupo-satélite de 10 animais (cinco animais de cada sexo) tratado com a dose mais elevada durante 28 dias e observado quanto à reversibilidade, persistência ou aparecimento tardio de efeitos tóxicos durante 14 dias após o tratamento. Utiliza-se também um grupo-satélite de 10 animais de controlo (cinco animais de cada sexo).

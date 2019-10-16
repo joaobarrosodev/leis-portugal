@@ -1,3 +1,0 @@
-### 1.4.1. Selecção das espécies animais
-
-A espécie não roedora normalmente utilizada é o cão, que deve ser de uma raça específica: utiliza-se frequentemente o *beagle.* Poderão também utilizar-se outras espécies, como, por exemplo, suínos ou mini-suínos. Não se recomendam primatas, cuja utilização deve ser justificada. Devem utilizar-se animais jovens e saudáveis, e, no caso do cão, a administração deve iniciar-se de preferência aos 4-6 meses, o mais tardar aos 9 meses de idade. No caso de o estudo preceder um estudo da toxicidade crónica a longo prazo, deve utilizar-se a mesma espécie/raça em ambos os casos.

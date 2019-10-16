@@ -1,3 +1,0 @@
-### 1.5.2. Grupos de ensaio e de controlo
-
-Em geral devem ser utilizados pelo menos três grupos de dose e um grupo de controlo, mas se pela avaliação de outros dados não forem previstos quaisquer efeitos a uma dose repetida de 1 000 mg/kg de peso corporal/dia pode ser efectuado um teste-limite. Caso não se encontrem disponíveis dados adequados, pode ser efectuado um estudo preliminar de avaliação da gama, de modo a permitir a determinação das doses a utilizar. Os animais do grupo de controlo devem ser tratados da mesma maneira que os animais dos grupos de ensaio, com excepção do tratamento com a substância de ensaio. Caso seja utilizado um excipiente, o grupo de controlo deverá receber o volume máximo de excipiente utilizado no ensaio.

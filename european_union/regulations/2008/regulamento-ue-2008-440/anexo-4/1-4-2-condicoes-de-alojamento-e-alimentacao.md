@@ -1,3 +1,0 @@
-### 1.4.2. Condições de alojamento e alimentação
-
-A temperatura do compartimento experimental dos animais deve ser 22ºC (± 3ºC). A humidade relativa deverá ser 50 %-60 %, embora sejam aceitáveis valores entre um mínimo de 30 % e um máximo que, de preferência, não deverá exceder 70 %, salvo durante os períodos de limpeza do compartimento. A iluminação deve ser artificial, com sequências de 12 horas de luz e 12 horas de escuridão. A alimentação pode basear-se em dietas de laboratório convencionais, com fornecimento ilimitado de água para beber. Os animais aos quais é administrada a mesma dose podem ser agrupados na mesma gaiola, desde que o número de animais em cada gaiola não impeça a observação clara de cada um deles.

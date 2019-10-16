@@ -1,3 +1,0 @@
-### 1.4. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-Mede-se a taxa respiratória das lamas activadas alimentadas com uma quantidade-padrão de águas residuais sintéticas após um tempo de contacto de 30 minutos ou de três horas, ou de ambos. Por outro lado, mede-se igualmente a taxa respiratória das mesmas lamas activadas em presença de diversas concentrações da substância de ensaio em condições idênticas. O efeito inibidor da substância de ensaio a uma determinada concentração é expresso como uma percentagem do valor médio das taxas respiratórias dos dois controlos. Calcula-se um valor de CE50 a partir das determinações feitas a diferentes concentrações.

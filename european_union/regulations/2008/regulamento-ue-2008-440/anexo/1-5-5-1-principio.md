@@ -1,3 +1,0 @@
-### 1.5.5.1. Princípio
-
-O método baseia-se na estimativa da massa da substância em estudo que flui para o exterior a partir de uma célula de Knudsen em cada unidade de tempo (8) sob a forma de vapor, através de um microorifício, em condições de ultravácuo. A massa de vapor efluente pode ser calculada através da determinação da massa perdida pela célula ou condensando o vapor a baixa temperatura e determinando a quantidade de substância que se volatilizou, por cromatografia. A pressão de vapor é calculada através da relação de Heinz-Knudsen (ver o ponto 1.5.4.1), com aplicação de factores de correcção que dependem dos parâmetros do aparelho (9). A gama recomendada é de 10^–10^ to 1 Pa (10)(11)(12)(13)(14).

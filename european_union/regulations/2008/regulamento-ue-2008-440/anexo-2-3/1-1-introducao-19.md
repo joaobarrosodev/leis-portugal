@@ -1,9 +1,0 @@
-### 1.1. INTRODUÇÃO
-
-O presente método baseia-se em ensaios específicos, bem como nos resultados de um seminário (*workshop*) para a selecção de solos, com vista ao desenvolvimento de um ensaio de adsorção (1) (2) (3) (4). O método tem também em conta as directrizes em vigor a nível nacional (5) (6) (7) (8) (9) (10) (11).
-
-Os estudos de adsorção/dessorção permitem obter informações essenciais sobre a mobilidade dos produtos químicos e sua distribuição nos diversos componentes da biosfera (edáfico, aquático e atmosférico) (12) (13) (14) (15) (16) (17) (18) (19) (20) (21). As informações recolhidas podem ser utilizadas na previsão ou estimativa, nomeadamente, da disponibilidade de uma substância química para degradação (22) (23), transformação e absorção pelos organismos vivos (24), do perfil de lixiviação pelos solos (16) (18) (19) (21) (25) (26) (27) (28), da volatilidade nos solos (21) (29) (30) e da transferência da superfície de solos para águas naturais (18) (31) (32). Os dados de adsorção podem ser utilizados para fins comparativos, bem como de modelização (19) (33) (34) (35).
-
-A distribuição de uma substância química entre o solo e uma fase aquosa constitui um processo complexo que depende de diversos factores, designadamente a natureza química da substância (12) (36) (37) (38) (39) (40), as características do solo (4) (12) (13) (14) (41) (42) (43) (44) (45) (46) (47) (48) (49) e factores climáticos tais como a pluviosidade, a temperatura, a exposição ao sol e os ventos. Deste modo, os numerosos fenómenos e mecanismos envolvidos no processo de adsorção de uma substância pelo solo não podem ser totalmente definidos por um modelo laboratorial simplificado do tipo descrito no presente método. Todavia, embora a presente contribuição não abranja todos os casos possíveis no domínio ambiental, fornece informações valiosas sobre o impacto ambiental da adsorção de uma substância.
-
-Ver também a introdução geral.

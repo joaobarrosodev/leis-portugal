@@ -1,3 +1,0 @@
-### 2.1. TRATAMENTO DOS RESULTADOS
-
-Devem apresentar-se os dados individuais. Além disso, todos os dados devem ser resumidos em forma tabular, indicando, para cada grupo de ensaio ou de controlo, o número de animais no início do ensaio, o número de animais encontrados mortos durante o ensaio ou sacrificados a fim de evitar dor, o momento de todas as mortes (espontâneas ou provocadas), o número de animais apresentando sintomas de toxicidade, uma descrição dos sintomas de toxicidade observados (incluindo o momento do aparecimento, a duração, o tipo e a gravidade), o número de animais que apresentam lesões, incluindo o tipo e a gravidade de tais lesões.

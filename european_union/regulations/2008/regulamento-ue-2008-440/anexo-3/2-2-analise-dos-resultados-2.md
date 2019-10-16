@@ -1,5 +1,0 @@
-### 2.2. ANÁLISE DOS RESULTADOS
-
-Os dados recolhidos no estudo de toxicidade sobre a reprodução em duas gerações, incluindo os relativos aos exames microscópicos e necropsias, deverão ser analisados em termos dos efeitos observados. A análise deverá considerar a relação (ou a ausência de relação) entre a dose da substância de ensaio e a presença ou ausência, incidência e gravidade de anomalias, incluindo lesões macroscópicas, órgãos identificados como alvos, alterações da fertilidade, anomalias clínicas, alterações da reprodução e procriação, alterações do peso corporal, efeitos na mortalidade e quaisquer outros efeitos tóxicos. A análise dos resultados do ensaio deve ainda ter em conta as propriedades físico-químicas da substância de ensaio, assim como informação toxicocinética, se disponível.
-
-Um ensaio de toxicidade sobre a reprodução bem elaborado deverá fornecer uma estimativa satisfatória do nível sem efeito e dar conhecimento dos efeitos adversos na reprodução, parturição, lactação e desenvolvimento pós-natal, incluindo o crescimento e o desenvolvimento sexual.

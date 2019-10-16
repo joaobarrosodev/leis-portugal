@@ -1,3 +1,0 @@
-### 1.6.4. Autópsia
-
-Todos os animais submetidos a experiência deverão ser submetidos a uma autópsia geral. Pelo menos o fígado, os rins, as glândulas supra-renais e os testículos deverão ser pesados ainda húmidos, tão cedo quanto possível após a dissecação para se evitar a perda de líquidos por evaporação. Todos os órgãos e tecidos, isto é, pele normal e tratada, fígado, rins, baço, testículos, glândulas supra-renais, coração e órgãos-alvo (isto é, os órgãos que apresentem lesões graves ou variações de volume) deverão ser conservados num meio adequado para eventual exame histopatológico futuro.

@@ -1,3 +1,0 @@
-### 1.4.2.1. Barra quente de Kofler
-
-O método da barra quente de Kofler utiliza duas peças metálicas de condutividade térmica diferente, aquecidas electricamente, sendo a barra concebida de tal modo que o gradiente de temperatura é quase linear segundo o seu comprimento. A temperatura da barra quente pode variar desde 283 até 573 K, existindo um dispositivo especial de leitura da temperatura constituído por um cursor com um ponteiro e uma escala, concebidos especificamente para a barra. No sentido de se determinar uma temperatura de fusão, espalha-se a substância em camada fina directamente sobre a superfície da barra quente. Decorridos alguns segundos surge uma linha que separa as fases fluida e sólida. Lê-se a temperatura nesta linha ajustando o ponteiro sobre ela.

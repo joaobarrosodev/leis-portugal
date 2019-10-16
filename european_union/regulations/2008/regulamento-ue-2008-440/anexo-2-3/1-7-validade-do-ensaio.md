@@ -1,9 +1,0 @@
-### 1.7. VALIDADE DO ENSAIO
-
-Um ensaio é considerado válido quando satisfaz os seguintes critérios de desempenho:
-
-— A biomassa das culturas de controlo deve ter aumentado exponencialmente num factor de pelo menos 16 durante as 72 horas do período de ensaio. Esse valor corresponde a uma taxa de crescimento específica de 0,92 dia^–1^. A taxa de crescimento das espécies mais frequentemente utilizadas é geralmente muito mais elevada (ver o apêndice 1). Este critério não poderá ser cumprido quando se utilizarem espécies de crescimento mais lento do que as espécies que constam do apêndice 1. Nesses casos, o período de ensaio deverá ser alargado para permitir um factor de crescimento mínimo de 16 nas culturas de controlo, devendo esse crescimento ser exponencial durante todo o período de ensaio. O período de ensaio poderá ser reduzido até ao mínimo de 48 horas, de modo a manter um crescimento exponencial não limitado durante todo o período de ensaio, desde que o factor mínimo de multiplicação por 16 seja atingido,
-
-— O coeficiente médio de variação das taxas de crescimento específico em cada secção do ensaio (dias 0-1, 1-2 e 2-3, no caso dos ensaios de 72 horas) nas culturas de controlo (ver no ponto 1.2 a definição de «coeficiente de variação») não deve exceder os 35 %. No que respeita ao cálculo das taxas de crescimento específico em cada secção do ensaio, ver o segundo parágrafo do ponto 2.2.1. Este critério é aplicável ao valor médio dos coeficientes de variação calculados para os replicados das culturas de controlo,
-
-— O coeficiente de variação das taxas médias de crescimento específico dos replicados das culturas de ensaio, durante todo o período de ensaio, não deve exceder 7 % nos ensaios com *Pseudokirchneriella subcapitata* e com *Desmodesmus* *subspicatus*. Em relação a outras espécies menos utilizadas, esse valor não deve exceder os 10 %.

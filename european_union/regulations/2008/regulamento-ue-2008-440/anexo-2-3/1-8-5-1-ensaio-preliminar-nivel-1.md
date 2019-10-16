@@ -1,3 +1,0 @@
-### 1.8.5.1. Ensaio preliminar (Nível 1)
-
-O ensaio preliminar é realizado a 50 ± 0,5 ºC e pH 4,0, 7,0 e 9,0. Se, após 5 dias, a extensão da hidrólise não exceder 10 % (t0,5 25 ºC > 1 ano), a substância em estudo é considerada hidroliticamente estável, não sendo necessário proceder a ensaios complementares. Se for conhecida a instabilidade da substância a temperaturas relevantes no plano ambiental ([^35^](http://publications.europa.eu/resource/cellar/9f3af892-ee60-11e3-8cd4-01aa75ed71a1.0014.02/DOC_101#E0088)), não é necessário realizar o ensaio preliminar. O método analítico deverá ser suficientemente preciso e sensível para detectar uma redução de 10 % da concentração inicial.

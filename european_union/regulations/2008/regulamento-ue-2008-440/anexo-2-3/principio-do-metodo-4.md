@@ -1,5 +1,0 @@
-#### PRINCÍPIO DO MÉTODO
-
-8. O produto químico em estudo, em geral na concentração de 20 mg C/l, que constitui a única fonte de carbono e energia, é incubado num tampão de sais minerais previamente inoculado com uma população mista de microrganismos. O ensaio é realizado em recipientes selados, com ar no espaço livre acima do líquido, que proporciona uma reserva de oxigénio para a biodegradação aeróbia. A libertação de CO2 resultante da biodegradação aeróbia total do produto químico em estudo é determinada pela medição do excesso de carbono inorgânico produzido nos recipientes de ensaio relativamente ao produzido em recipientes de ensaio em branco que contêm apenas o meio inoculado. A extensão da biodegradação é expressa em percentagem da produção máxima teórica de carbono inorgânico (CITe), com base na quantidade de produto químico em estudo, expressa em carbono orgânico, inicialmente adicionada.
-
-9. Pode também determinar-se (20) a remoção de COD e/ou o grau de biodegradação primária do produto químico em estudo.

@@ -1,3 +1,0 @@
-### 1.4.3.2. Número e sexo
-
-Para cada dose devem utilizar-se, pelo menos, 20 animais (10 machos e 10 fêmeas). Caso se preveja o sacrifício de alguns animais durante o ensaio, o referido número deve ser acrescido do número de animais a sacrificar. Com base em conhecimentos anteriores da substância em estudo ou de um análogo próximo, deverá considerar-se a possibilidade de incluir um lote extra de 10 animais (cinco de cada sexo) no grupo de controlo e no grupo a que irá ser administrada a dose máxima, a fim de se observar, após o período de ensaio, a reversibilidade ou persistência de eventuais efeitos tóxicos. A duração deste período de observação deverá ser correctamente estabelecida tendo em conta os efeitos a observar.

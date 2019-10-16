@@ -1,3 +1,0 @@
-### 1.4.1. Célula de difusão
-
-Uma célula de difusão é constituída por uma câmara dadora e uma câmara receptora, estando a pele colocada entre as duas câmaras (na figura 1 apresenta-se um exemplo de esquema típico deste dispositivo). A célula deve garantir uma boa vedação em torno da pele e permitir uma amostragem fácil e uma mistura eficaz da solução receptora em contacto com a face interna da pele, e um bom controlo da temperatura da célula e do seu conteúdo. Podem ser utilizadas células de difusão estáticas ou de fluxo. Normalmente, o compartimento dador é deixado descoberto durante a exposição a uma dose finita da preparação a ensaiar. Contudo, para aplicações infinitas e em certos casos de aplicações finitas, as câmaras dadoras podem ser fechadas.

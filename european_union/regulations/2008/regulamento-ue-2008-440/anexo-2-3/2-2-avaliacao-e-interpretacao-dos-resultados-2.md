@@ -1,3 +1,0 @@
-### 2.2. AVALIAÇÃO E INTERPRETAÇÃO DOS RESULTADOS
-
-A maioria das reacções de hidrólise apresenta uma cinética aparente de primeira ordem, pelo que os tempos de semitransformação são independentes da concentração (ver a equação 4 do apêndice 2). Tal facto permite, em geral, a extrapolação dos resultados laboratoriais determinados com concentrações de 10^-2^-10^-3^ M às condições ambientais (< 10^-6^ M) (10). Mabey e Mill (11) comunicaram vários exemplos de bom acordo entre as velocidades de hidrólise de diversas substâncias químicas determinadas em águas puras e naturais, a pH e temperaturas bem determinados.

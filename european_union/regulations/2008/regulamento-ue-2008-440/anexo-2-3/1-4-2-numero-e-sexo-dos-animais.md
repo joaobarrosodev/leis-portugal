@@ -1,3 +1,0 @@
-### 1.4.2. Número e sexo dos animais
-
-Deve utilizar-se um grupo de pelo menos quatro animais, todos do mesmo sexo, por cada preparação ensaiada e por cada um dos pontos terminais previstos. Cada grupo de animais será sacrificado após um intervalo diferente, por exemplo, no termo do período de exposição (geralmente, 6 ou 24 horas) e de subsequentes períodos equivalentes (48 e 72 horas, por exemplo). Caso existam dados comprovativos de diferenças substanciais entre machos e fêmeas, no que diz respeito à toxicidade cutânea, deve escolher-se o sexo mais sensível. Caso não existam tais dados, pode ser utilizado qualquer um dos sexos.

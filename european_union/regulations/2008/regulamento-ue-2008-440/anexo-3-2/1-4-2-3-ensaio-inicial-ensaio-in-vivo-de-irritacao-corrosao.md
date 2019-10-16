@@ -1,9 +1,0 @@
-### 1.4.2.3. Ensaio inicial (ensaio in vivo de irritação/corrosão dérmica utilizando um animal)
-
-Recomenda-se vivamente que o ensaio *in vivo* seja efectuado inicialmente utilizando apenas um animal, sobretudo quando se suspeita que a substância é potencialmente corrosiva. Tal procedimento está em conformidade com a estratégia de ensaio sequencial (ver anexo 1).
-
-No caso de uma substância ter sido considerada corrosiva com base numa análise de importância das provas, não são necessários ensaios adicionais em animais. Para a maior parte das substâncias que se suspeite serem corrosivas, não são normalmente necessários ensaios *in vivo* adicionais. No entanto, nos casos em que, devido a insuficiência de provas, se considere necessária a obtenção de dados adicionais, pode ser efectuado um número restrito de ensaios em animais utilizando a seguinte metodologia: aplicação sequencial de até três pensos de ensaio ao animal. O primeiro penso é removido após três minutos. Caso não se observe qualquer reacção grave na pele, aplica-se um segundo penso, que é removido ao fim de uma hora. Se nesta etapa as observações indicarem que se pode aumentar o tempo de exposição para quatro horas em condições não agressivas para o animal, aplica-se um terceiro penso, que é removido após quatro horas, sendo a resposta devidamente graduada.
-
-Caso seja observado um efeito corrosivo após qualquer das três exposições sequenciais, o ensaio é imediatamente finalizado. Caso não se observe qualquer efeito corrosivo após a remoção do último penso, o animal é observado durante 14 dias, excepto se desenvolver corrosão antes do final desse período.
-
-Nos casos em que a substância de ensaio não seja susceptível de provocar corrosão, mas que possa ser irritante, deve ser aplicado um único penso a um animal durante quatro horas.

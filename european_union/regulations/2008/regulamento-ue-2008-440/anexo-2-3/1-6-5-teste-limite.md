@@ -1,3 +1,0 @@
-### 1.6.5. Teste-limite
-
-Em determinadas circunstâncias (por exemplo, quando se prevê que a substância de ensaio apresente um baixo nível de toxicidade), pode efectuar-se um teste-limite, usando 100 μg s.a./abelha, de forma a certificar-se de que a DL50 é superior a este valor. Deve seguir-se um procedimento idêntico ao descrito acima, incluindo o uso de três grupos duplicados para a dose de ensaio, a realização dos controlos relevantes e a avaliação da quantidade de alimento tratado consumida, assim como o uso de um padrão tóxico. Se ocorrer mortalidade, deverá realizar-se um estudo completo. Todos os efeitos subletais, caso existam, deverão ser registados (ver ponto 1.6.4).

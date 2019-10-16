@@ -1,7 +1,0 @@
-### 1.5.3.4.1. Exame com baixa ampliação para avaliação da amostra
-
-A amostra deve ser inicialmente examinada com baixa ampliação para verificar se não existem aglomerados de fibras de grandes dimensões e para avaliar a densidade de fibras na amostra. Caso haja muita aglomeração, recomenda-se a preparação de uma nova amostra.
-
-Para fins de exactidão estatística, é necessário proceder à medição de um número mínimo de fibras, pelo que poderá parecer desejável dispor de maior densidade de fibras, na medida em que o exame de campos vazios leva tempo e não contribui em nada para a análise. No entanto, se o filtro estiver sobrecarregado, torna-se difícil medir o diâmetro de todas as fibras e as fibras de menor diâmetro podem ser escondidas por outras de maior diâmetro.
-
-Uma densidade de fibras superior a 150 fibras por milímetro linear poderá resultar numa sobreestimação do LWGMD. Por outro lado, a baixa concentração de fibras aumentará o tempo necessário para a análise, pelo que frequentemente é mais útil preparar uma nova amostra com uma densidade de fibras próxima da ideal do que persistir nas contagens de filtros em que a concentração de fibras é baixa. A densidade ideal das fibras deverá resultar, em média, em uma ou duas fibras que podem ser medidas por cada campo de visão, com uma ampliação de 5 000 x. A densidade ideal depende, contudo, do diâmetro das fibras, pelo que é necessário que o operador utilize a sua experiência e discernimento para decidir se a densidade de fibras está ou não próxima do ideal.

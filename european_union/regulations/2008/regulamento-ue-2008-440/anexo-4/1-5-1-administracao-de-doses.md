@@ -1,5 +1,0 @@
-### 1.5.1. Administração de doses
-
-A administração por sonda esofágica deve ser feita, de preferência, numa toma única, usando um tubo estomacal ou uma cânula de intubação apropriada. Nos casos raros em que não é possível a administração de uma toma única, a dose pode ser administrada em fracções menores ao longo de um período não superior a 24 horas.
-
-Os animais devem ser sujeitos a jejum antes da administração das doses (por exemplo, no caso de ratos, não deve dar-se comida durante a noite, mas deve manter-se o fornecimento de água; no caso de ratinhos, a comida deve ser suspensa durante 3-4 horas e deve ser mantido o fornecimento de água). Após o período de jejum, os animais devem ser pesados e deve ser administrada a substância de ensaio. Após a administração da substância, pode evitar dar-se comida durante 3-4 horas para ratos e 1-2 horas para ratinhos. Nos casos de administração fraccionada da dose durante um certo lapso de tempo, pode ser necessário dar comida e água aos animais, consoante a duração do período de administração.

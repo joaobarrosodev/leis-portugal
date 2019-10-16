@@ -1,5 +1,0 @@
-### 1.4.7.2. Acasalamento de F1
-
-Para o acasalamento da descendência F1 e produção da geração F2, devem seleccionar-se pelo menos um macho e uma fêmea de cada ninhada, em altura de desmame, para acasalamento com outras crias pertencentes ao mesmo nível de dose mas provenientes de ninhadas diferentes. A selecção das crias de cada ninhada deve ser feita de forma aleatória, desde que não se verifiquem diferenças significativas no peso corporal ou na aparência dos animais. Caso se observem essas diferenças, devem seleccionar-se os animais mais representativos de cada ninhada. Embora a forma mais correcta de selecção seja aquela que se baseia no peso corporal, em determinadas circunstâncias poderá ser mais conveniente recorrer à aparência. A descendência F1 só deve acasalar depois de ter atingido a maturidade sexual completa.
-
-Os casais sem descendência devem ser avaliados para determinar as causas da aparente esterilidade. Esta avaliação pode envolver novas tentativas de acasalamento com outros machos ou fêmeas comprovadamente aptos a procriar, o exame microscópico dos órgãos reprodutores e a observação dos ciclos do estro ou da espermatogénese.

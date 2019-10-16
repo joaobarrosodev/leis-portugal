@@ -1,3 +1,0 @@
-### 1.4.3.1. Animais a utilizar no ensaio
-
-Embora possa recorrer-se a outros roedores, como por exemplo o ratinho, o rato constitui a espécie preferida. Devem utilizar-se animais adultos, jovens e saudáveis, de estirpes correntes de laboratório. As fêmeas devem ser nulíparas e não grávidas. A administração da substância deve ter início logo que possível após o desmame e, em qualquer caso, antes de os animais completarem nove semanas de idade. No início do estudo, a variação de massa dos animais deve ser mínima, não excedendo ± 20 % da massa média de cada sexo. Caso o estudo preceda um estudo da toxicidade crónica a longo prazo, é conveniente utilizar em ambos os casos animais da mesma estirpe e proveniência.

@@ -1,3 +1,0 @@
-### 3.2. INTERPRETAÇÃO DOS RESULTADOS
-
-O valor da CE50 deve ser apenas considerado como uma indicação da toxicidade provável da substância de ensaio quer para o tratamento das águas residuais por lamas activadas quer para os microorganismos das águas residuais, uma vez que as complexas interacções que se verificam no ambiente não podem ser simuladas com precisão num ensaio de laboratório. Além disso, as substâncias de ensaio que podem ter um efeito inibidor na oxidação do amoníaco podem também produzir curvas de inibição atípicas. Por conseguinte, tais curvas devem ser cuidadosamente interpretadas.

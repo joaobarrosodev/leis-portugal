@@ -1,5 +1,0 @@
-### III.2.6. Realização do ensaio
-
-Ao longo do ensaio, determinar as concentrações de COD em cada frasco em duplicado, a intervalos de tempo conhecidos suficientemente frequentes que permitam determinar o início do período dos 10 dias e a remoção percentual no final do período dos 10 dias. Utilizar apenas o volume mínimo de suspensão de ensaio necessário para cada determinação.
-
-Antes da colheita de amostras, repor as perdas dos frascos por evaporação, adicionando água de diluição (ponto I.6.1) na quantidade requerida, se for necessário. Homogeneizar o meio de cultura antes de se retirar a amostra e garantir que o material aderente às paredes dos recipientes é dissolvido ou se mantém em suspensão antes da colheita de amostras. Filtrar através de membranas ou centrifugar (ver apêndice 2.4), imediatamente após a colheita de amostras. Analisar no mesmo dia as amostras filtradas ou centrifugadas ou, caso contrário, armazená-las à temperatura de 2-4ºC durante um período máximo de 48 horas, ou a uma temperatura inferior a — 18ºC no caso de um período mais longo.

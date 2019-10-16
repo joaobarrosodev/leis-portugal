@@ -1,5 +1,0 @@
-### 1.6.3.1. Aparelho (figura 5)
-
-O aparelho de fricção é constituído por uma placa de base de aço moldado sobre a qual se monta o dispositivo de fricção. Este é constituído por uma cavilha de porcelana fixa e por uma placa de porcelana móvel. A placa de porcelana é suportada por uma armação que desliza em duas guias. A armação é ligada a um motor eléctrico através de uma biela de ligação, um ressalto excêntrico e uma engrenagem adequada de tal modo que a placa de porcelana se move, uma vez apenas, para trás e para diante por baixo da cavilha de porcelana numa distância de 10 mm. A carga da cavilha de porcelana é de 120 a 360 newtons, por exemplo.
-
-As placas lisas de porcelana são feitas de porcelana branca (rugosidade de 9 a 32 μm) e possuem as dimensões de 25 mm (comprimento) × 25 mm (largura) × 5 mm (altura). A cavilha cilíndrica de porcelana é feita também de porcelana branca e tem 15 mm de comprimento, possui um diâmetro de 10 mm e na extremidade esférica rugosa possui superfícies com um raio de curvatura de 10 mm.

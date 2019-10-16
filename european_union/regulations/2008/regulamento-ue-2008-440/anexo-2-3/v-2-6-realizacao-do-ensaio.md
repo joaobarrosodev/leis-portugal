@@ -1,7 +1,0 @@
-### V.2.6. Realização do ensaio
-
-Deixar que os recipientes atinjam a temperatura desejada e inocular os recipientes adequados com as lamas activadas preparadas ou com outra fonte de inόculo, para se obter uma concentração de substâncias sólidas em suspensão não superior a 30 mg/l. Montar o equipamento, iniciar a agitação, verificar a estanquidade e começar a medir o consumo de oxigénio. Normalmente, não é necessária maior atenção do que efectuar as leituras necessárias e efectuar verificações diárias para se poder actuar no sentido de se manter a temperatura correcta e uma agitação adequada.
-
-Calcular o consumo de oxigénio a partir das leituras efectuadas a intervalos de tempo regulares e frequentes, utilizando os métodos fornecidos pelo fabricante do equipamento. No final da incubação, normalmente decorridos 28 dias, medir o valor do pH do conteúdo dos frascos, especialmente no caso de os consumos de oxigénio serem baixos ou superiores ao valor da CTeONH4 (para os compostos que contêm azoto).
-
-Se necessário, retirar amostras dos frascos do respirómetro, na fase inicial e na fase final, para análise do COD ou da substância química específica (ver apêndice 2.4). No momento da recolha da amostra inicial, garantir que se conhece o volume da suspensão de ensaio que permanece no frasco. Quando o oxigénio é consumido por uma substância de ensaio que contenha azoto, determinar o acréscimo da concentração de nitrito e de nitrato ao longo de 28 dias e calcular a correcção decorrente do oxigénio consumido por nitrificação (apêndice 5).

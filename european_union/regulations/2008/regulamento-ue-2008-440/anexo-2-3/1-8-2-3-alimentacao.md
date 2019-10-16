@@ -1,5 +1,0 @@
-### 1.8.2.3. Alimentação
-
-Os peixes devem ser nutridos com um alimento apropriado (apêndice 1), administrado a um ritmo suficiente para induzir uma taxa de crescimento aceitável. Deverão ser tomadas as precauções necessárias para evitar o crescimento de microorganismos e a turbidez da água. No caso da truta arco-íris, considera-se adequada uma quantidade diária correspondente a 4 % do seu peso corporal (3) (16) (17) (18). A ração diária pode ser dividida em duas porções iguais, que serão fornecidas aos peixes em duas tomas separadas por um intervalo mínimo de cinco horas. O cálculo da ração baseia-se no peso total inicial dos peixes em cada recipiente. No caso de se efectuar uma segunda pesagem dos peixes no 14.º dia de ensaio, poderá efectuar-se um novo cálculo da ração alimentar. Os peixes devem ser privados de alimento durante o período de 24 horas que antecede a pesagem.
-
-Os alimentos não consumidos e a matéria fecal devem ser removidos diariamente dos recipientes de ensaio, limpando-se cuidadosamente o fundo de cada tanque com um sistema de sucção.

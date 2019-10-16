@@ -1,7 +1,0 @@
-### 1.8.2.5. Alimentação
-
-Durante os períodos de aclimatação e de ensaio, os peixes são alimentados com uma dieta adequada, de teor total de lípidos e de proteínas conhecido, numa quantidade suficiente para mantê-los em condições saudáveis e manter constante a respectiva massa corporal. Os animais são alimentados diariamente, sendo a quantidade de alimentos fornecida de ordem de 1 a 2 % da massa corporal/dia, o que permite manter a concentração de lípidos da maioria das espécies a níveis relativamente constantes, durante o ensaio. A quantidade de alimentos deve ser reavaliada com uma frequência, por exemplo, semanal, de modo a manter constantes a massa corporal e o teor de lípidos. Para tal, pode estimar-se a massa dos peixes de cada célula de ensaio com base na massa do peixe retirado mais recentemente da mesma. Não devem pesar-se os peixes que permanecem nas células.
-
-Os alimentos remanescentes e as fezes são removidos diariamente das células de ensaio, 30 minutos a 1 hora após o fornecimento dos alimentos. As células devem manter-se tão limpas quanto possível ao longo do ensaio, de modo a que a concentração de matérias orgânicas seja mantida aos níveis mais reduzidos, uma vez que a presença de carbono orgânico pode limitar a biodisponibilidade da substância em estudo (1).
-
-Uma vez que muitos alimentos contêm ingredientes à base de peixe, deve averiguar-se a ocorrência da substância em estudo nos mesmos. Deve também pesquisar-se a ocorrência de pesticidas e metais pesados nos alimentos.

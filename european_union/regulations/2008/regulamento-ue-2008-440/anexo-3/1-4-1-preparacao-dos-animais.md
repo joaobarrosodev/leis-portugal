@@ -1,3 +1,0 @@
-### 1.4.1. Preparação dos animais
-
-Devem ser utilizados animais saudáveis que tenham sido aclimatados às condições laboratoriais durante pelo menos cinco dias e não tenham sido anteriormente submetidos a procedimentos experimentais. Os animais utilizados no estudo devem ser caracterizados quanto à espécie, estirpe, proveniência, sexo, peso e/ou idade. Os animais devem ser repartidos aleatoriamente pelos grupos de ensaio e de controlo. As gaiolas devem ser dispostas de modo a reduzir ao mínimo os eventuais efeitos devidos à respectiva colocação. Deve ser atribuído a cada animal um número de identificação diferente.

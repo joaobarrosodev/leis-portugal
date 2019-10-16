@@ -1,3 +1,0 @@
-### 1.6. PRINCIPIO DO MÉTODO DE ENSAIO
-
-As amostras de solo são tratadas com a substância de ensaio e incubadas no escuro em balões biométricos ou em sistemas de fluxo em condições laboratoriais controladas (com temperatura e humidade do solo constantes). A intervalos de tempo adequados, extraem-se amostras de solo que são analisadas relativamente à substância inicial e aos seus produtos de transformação. Os produtos voláteis são igualmente recolhidos para análise utilizando dispositivos de absorção adequados. A utilização de material marcado com ^i4^C permite a determinação das várias taxas de mineralização da substância de ensaio através da recolha do ^i4^CO2 libertado e o estabelecimento de um balanço de massa que inclui a formação de resíduos ligados ao solo.

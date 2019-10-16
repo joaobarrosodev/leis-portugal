@@ -1,5 +1,0 @@
-### 1.8.1.3. Número de animais
-
-Para ensaios semi-estáticos, deverão ser mantidos individualmente, pelo menos, 10 animais em cada concentração de ensaio e 10 animais nas séries de controlo.
-
-Para ensaios por escoamento, concluiu-se ser adequado dividir 40 animais por quatro grupos de 10 animais para cada concentração de ensaio (1). Pode ser utilizado um número menor de organismos de ensaio, sendo recomendado um mínimo de 20 animais para cada concentração, repartidos por duas ou mais repetições com igual número de animais (por exemplo, quatro repetições com cinco animais cada). Convém salientar que nos ensaios em que os animais são mantidos em grupos, não será possível expressar a produção de descendência em termos de número total de descendentes vivos produzidos por animal progenitor vivo no fim do ensaio se os animais progenitores morrerem. Nestes casos, a produção de descendência deve ser expressa em termos de «número total de descendentes vivos produzidos por progenitor presente no início do ensaio».

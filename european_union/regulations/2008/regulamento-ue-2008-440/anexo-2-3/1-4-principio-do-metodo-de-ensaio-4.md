@@ -1,5 +1,0 @@
-### 1.4. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-Colocam-se num recipiente de vidro de 1 a 4 litros de capacidade, munida de um agitador e de um arejador, uma solução aquosa de lamas activadas, substâncias nutritivas minerais e a substância de ensaio que constituem a única fonte de carbono. A mistura é agitada e arejada a uma temperatura de 20 a 25ºC, sob uma iluminação difusa ou numa câmara escura durante um período que pode ir até vinte e oito dias. Acompanha-se o processo de degradação determinando o valor do COD (ou da CQO) na solução filtrada, diariamente ou segundo uma outra periodicidade adequada. Após cada período, o COD (ou a CQO) eliminado é referido ao valor verificado três horas após o início do ensaio e expresso em percentagem de biodegradação; isto constitui a medida da taxa de degradação nesse momento. O resultado é representado graficamente em função do tempo, o que permite obter a curva de biodegradação.
-
-Se se utiliza um método analítico específico, podem-se medir as variações da concentração da molécula original atribuíveis à biodegradação (biodegradação primária).

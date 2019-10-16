@@ -1,3 +1,0 @@
-### 1.8.6. Procedimento semicontínuo (facultativo)
-
-Nos casos em que a fase de latência, até que seja possível medir uma degradação significativa da substância em estudo, seja longa poderá ser necessária uma incubação prolongada (diversos meses). Se essa característica já for conhecida de anteriores ensaios da substância, o ensaio poderá ser iniciado utilizando um procedimento semicontínuo, que permite a renovação periódica de parte da água ou da suspensão em estudo (ver o anexo 2). Se não for esse o caso, o ensaio normal, em modo descontínuo, poderá ser transformado num ensaio semicontínuo se não se observar nenhuma degradação da substância em estudo durante aproximadamente 60 dias de ensaio em descontínuo (ver o segundo parágrafo do ponto 1.8.8.3).

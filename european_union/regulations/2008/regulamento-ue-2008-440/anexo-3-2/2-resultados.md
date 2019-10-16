@@ -1,5 +1,0 @@
-### 2. RESULTADOS
-
-Os resultados deverão ser resumidos em quadros indicando-se para cada grupo de experiência o número de animais no início do teste, o momento da morte de cada animal, o número de animais que exibem outras manifestações de toxicidade, a descrição dos efeitos tóxicos e os resultados da autópsia. Os pesos de cada animal deverão ser determinados e registados imediatamente antes da administração da substância de ensaio, decorrida uma semana e no momento da morte; as variações de peso deverão ser calculadas e registadas quando o período de sobrevivência exceder um dia. Procede-se ao registo dos animais que tiverem que ser sacrificados devido à dor e à angústia provocados pela substância procedendo-se de igual modo para as mortes provocadas pela substância. O valor DL50 pode ser determinado por um método reconhecido.
-
-A avaliação dos resultados deverá incluir a relação, se existir, entre a exposição dos animais à substância de ensaio e a incidência e gravidade de todas as anormalidades, incluindo as anomalias de comportamento e clínicas, as lesões graves, as modificações do peso do corpo, a mortalidade e quaisquer outros efeitos toxicológicos.

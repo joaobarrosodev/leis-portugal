@@ -1,7 +1,0 @@
-### Método a): acidificação a pH < 3
-
-52. Antes de efetuar cada série de análises, o analisador de carbono inorgânico é calibrado utilizando uma substância com um teor-padrão de carbono inorgânico — por exemplo, mistura a 1 % (m/m) de CO2 em N2. Injeta-se ácido ortofosfórico concentrado (ponto 20) através do septo de cada frasco de amostra, de forma a reduzir o pH do meio para menos de 3 (adicionar, por exemplo, 1 ml a 107 ml de meio de ensaio). Os frascos são então recolocados no agitador. Após agitação durante uma hora à temperatura de ensaio, os frascos são removidos do agitador, colhendo-se alíquotas (por exemplo, 1 ml) de gás no espaço livre de cada frasco, que se injetam no analisador de carbono inorgânico. As concentrações de carbono inorgânico são registadas em mg C/l.
-
-53. O princípio deste método reside em que, após acidificação a pH < 3 e equilíbrio a 20 °C, a constante de partição do CO2 entre as fases gasosa e líquida nos frascos de ensaio, determinada em termos de concentração, ser de 1,0 (13). Este facto deve ser comprovado, para o sistema de ensaio, pelo menos uma vez, do seguinte modo:
-
-54. Caso se pretenda determinar a remoção do COD (apenas no caso de produtos químicos solúveis em água), devem colher-se amostras da fase líquida de frascos distintos (não acidificados), que são filtradas por uma membrana e injetadas no analisador de COD. Estes frascos podem ser utilizados para outras análises, consoante necessário, com o objetivo de determinar a biodegradação primária.

@@ -1,3 +1,0 @@
-### 1.5. CRITÉRIOS DE QUALIDADE
-
-Nenhum.

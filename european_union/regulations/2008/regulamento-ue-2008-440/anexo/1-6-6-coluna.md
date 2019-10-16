@@ -1,3 +1,0 @@
-### 1.6.6. Coluna
-
-Em função do tipo de amostra, os polímeros são analisados por recurso a uma única coluna ou a diversas colunas ligadas em série. Encontram-se disponíveis nos circuitos comerciais colunas de materiais porosos com propriedades (por exemplo, dimensões dos poros, limites de exclusão) bem definidas. A selecção do gel a utilizar, bem como do comprimento da coluna, depende das propriedades da amostra (volumes hidrodinâmicos, distribuição das massas moleculares) e das condições específicas de separação, nomeadamente o tipo de solvente utilizado, a temperatura e o caudal (1) (2) (3).

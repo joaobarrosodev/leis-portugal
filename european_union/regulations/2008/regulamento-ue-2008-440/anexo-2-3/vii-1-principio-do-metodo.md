@@ -1,3 +1,0 @@
-### VII.1. PRINCÍPIO DO MÉTODO
-
-Mede-se automaticamente a absorção de oxigénio por uma solução ou suspensão agitada, contendo a substância química de ensaio num meio mineral, inoculada com microorganismos inadaptados e especialmente desenvolvidos, durante um período de 28 dias, num respirómetro encerrado, ao abrigo da luz e à temperatura de 25 ± 1ºC. A absorção do dióxido de carbono libertado faz-se com cal sódica. Exprime-se a biodegradabilidade pela percentagem do consumo de oxigénio (corrigida em função do consumo do branco) em relação ao consumo teórico (CTeO). Calcula-se também a percentagem de biodegradabilidade primária, a partir de uma análise química específica complementar, efectuada no início e no fim da incubação, por exemplo, por análise do COD.

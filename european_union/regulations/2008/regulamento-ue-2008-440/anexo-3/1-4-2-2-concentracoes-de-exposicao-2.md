@@ -1,9 +1,0 @@
-### 1.4.2.2. Concentrações de exposição
-
-A citotoxidade, a solubilidade no sistema de ensaio e as alterações do pH ou da pressão osmótica constituem alguns dos critérios a ter em conta na determinação de concentração máxima.
-
-A citotoxidade deve ser determinada tanto na presença como na ausência de um sistema de activação metabólica na experiência principal, utilizando um indicador apropriado da integridade e crescimento das células, tal como a eficiência relativa de clonagem (sobrevivência) ou o crescimento relativo total. Poderá ser útil determinar a toxicidade e insolubilidade através de uma experiência preliminar.
-
-Devem ser utilizadas pelo menos quatro concentrações analisáveis. Quando existir citotoxicidade, essas concentrações devem abranger uma gama de toxicidade que varie da toxicidade máxima a quase nula; o que significa geralmente que as concentrações devem variar num factor de 2 a √10. Se a concentração máxima for definida por razões de citotoxicidade, a sobrevivência relativa (eficiência relativa de clonagem) ou o crescimento relativo total devem ser da ordem dos 10 %-20 % (mas não inferiores a 10 %). Para as substâncias com citotoxidade relativamente baixa, a concentração máxima do ensaio deve ser a mais baixa de 5 mg/ml, 5 μl/ml ou 0,01 M.
-
-Para substâncias relativamente insolúveis a dose máxima a utilizar deve ser igual ou superior ao limite de solubilidade nas condições de cultura. A insolubilidade no meio final a que as células são expostas deve ser demonstrada. Poderá ser útil avaliar a solubilidade no início e no fim do tratamento, uma vez que a mesma se pode alterar durante a exposição no sistema de ensaio devido à presença de células, de S9, de soro, etc. A insolubilidade pode ser detectada à vista desarmada. O precipitado não deve interferir com as contagens necessárias.

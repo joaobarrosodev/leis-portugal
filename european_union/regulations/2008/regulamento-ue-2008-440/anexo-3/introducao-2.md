@@ -1,5 +1,0 @@
-#### INTRODUÇÃO
-
-1. Este método é equivalente ao *Test Guideline* 412 (2009) da OCDE. O *Test Guideline* 412 (TG 412) inicial relativo à toxicidade subaguda por inalação foi adotado em 1981 (1). O presente método B.8 é equivalente ao método TG 412 revisto, tendo sido atualizado para refletir o estado da ciência e cumprir exigências atuais e futuras da regulamentação.
-
-2. O método permite caracterizar os efeitos adversos resultantes da exposição diária por inalação, durante 28 dias, ao produto químico em estudo. Os dados gerados pelos estudos de toxicidade subaguda por inalação durante 28 dias podem ser utilizados para quantificar riscos (caso não se lhes siga um estudo de toxicidade subcrónica por inalação a 90 dias — capítulo B.29 deste anexo). Os dados gerados pelo presente método também podem ser úteis para a escolha das concentrações a utilizar em estudos mais prolongados, por exemplo, o estudo da toxicidade subcrónica por inalação a 90 dias. O método não se destina especificamente ao ensaio de nanomateriais. No final do capítulo e no documento de orientações n.º 39 (2) são definidos alguns conceitos utilizados neste método.

@@ -1,9 +1,0 @@
-### 1.5.3.1. Número de animais e doses
-
-No Anexo 2 apresentam-se os procedimentos a seguir após o ensaio com a dose inicial. É necessário proceder de uma das três formas seguintes: terminar os ensaios e classificar a substância na classe de perigosidade apropriada, prosseguir os ensaios como uma dose fixa superior, ou prosseguir os ensaios com uma dose fixa inferior. No entanto, por uma questão de protecção dos animais, a dose que causou morte, no estudo de determinação de amplitude, não deve ser repetida no estudo principal (consultar Anexo 2). A experiência prévia é indicativa de que o resultado mais provável da dose inicial será a possibilidade de classificação da substância, o que toma desnecessários quaisquer ensaios adicionais.
-
-Será normalmente utilizado um total de cinco animais do mesmo sexo para cada dose investigada. O grupo de cinco animais será constituído por um animal do estudo prévio, ao qual foi administrada a dose seleccionada e de quatro outros animais (excepto, em casos raros, se a dose utilizada no estudo principal não tiver sido incluída no estudo de determinação de amplitude).
-
-O intervalo de tempo entre a aplicação de doses em cada nível é determinado pelo aparecimento, duração e gravidade dos sinais de toxicidade. O tratamento dos animais com a dose seguinte deve ser adiado até ser possível estabelecer com segurança a sobrevivência dos animais previamente tratados. Recomenda-se um período de 3 ou 4 dias entre a administração das doses para cada nível de dosagem, se necessário, de modo a permitir a detecção de efeitos tóxicos retardados. O intervalo de tempo pode ser ajustado se necessário, por exemplo, em caso de resposta inconclusiva.
-
-No caso de se considerar a utilização da dose fixa máxima de 5 000 mg/kg, deve proceder-se em conformidade com o procedimento descrito no Anexo 3. (Consultar igualmente a secção 1.6.2.)

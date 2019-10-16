@@ -1,3 +1,0 @@
-### 1.4.2.3.2. Ensaio de sólidos
-
-No caso de ensaio de substâncias sólidas, pastas ou substâncias em partículas, a quantidade usada deve ter um volume de 0,1 ml ou uma massa não superior a 100 mg. O material de ensaio deve ser pulverizado a um pó fino. O volume de material sólido deve ser medido após compactação suave, por exemplo, através de batidas do recipiente que o contém. Se ao tempo da primeira observação, 1 hora após o tratamento, a substância de ensaio sólida não tiver sido removida do olho do animal de ensaio através de mecanismos fisiológicos, o olho pode ser lavado com soro fisiológico ou água destilada.

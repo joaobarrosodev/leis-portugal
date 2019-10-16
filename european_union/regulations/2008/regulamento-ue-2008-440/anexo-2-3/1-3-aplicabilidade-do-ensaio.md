@@ -1,3 +1,0 @@
-### 1.3. APLICABILIDADE DO ENSAIO
-
-O presente método de ensaio será de aplicação mais fácil para substâncias hidrossolúveis que, nas condições de ensaio, permaneçam em solução na água. Para o ensaio de substâncias voláteis, fortemente adsorventes, coradas, com baixa hidrossolubilidade ou que possam afectar a disponibilidade de nutrientes ou de minerais no meio de ensaio, poderá ser necessário proceder a algumas alterações do procedimento descrito (p. ex.: utilização de sistemas fechados, condicionamento dos recipientes de ensaio). Para mais orientações sobre algumas alterações adequadas, consultar as referências bibliográficas (2), (3) e (4).

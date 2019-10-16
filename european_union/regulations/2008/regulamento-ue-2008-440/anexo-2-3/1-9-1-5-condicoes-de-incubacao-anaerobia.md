@@ -1,3 +1,0 @@
-### 1.9.1.5. Condições de incubação anaeróbia
-
-De modo a estabelecer e manter condições anaeróbias, o solo tratado com a substância de ensaio é inicialmente incubado em condições aeróbias durante 30 dias, uma semivida ou DT50 (escolher a opção mais curta), após o que é coberto de água (camada de água de 1-3 cm) e o sistema de incubação lavado com um gás inerte (por exemplo, azoto ou árgon) ([^44^](http://publications.europa.eu/resource/cellar/9f3af892-ee60-11e3-8cd4-01aa75ed71a1.0014.02/DOC_101#E0117)). O sistema de ensaio deve permitir a realização de medições de pH, concentração de oxigénio e potencial redox, e incluir dispositivos de retenção de produtos voláteis. O sistema de balões biométricos deve ser fechado de modo a evitar a entrada de ar por difusão.

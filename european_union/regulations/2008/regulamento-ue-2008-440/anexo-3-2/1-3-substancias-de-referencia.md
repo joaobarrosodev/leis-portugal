@@ -1,3 +1,0 @@
-### 1.3. SUBSTÂNCIAS DE REFERÊNCIA
-
-Nenhumas.

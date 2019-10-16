@@ -1,3 +1,0 @@
-### 1.4. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-A substância em estudo é administrada por via oral, numa única dose, a galinhas domésticas eventualmente protegidas de efeitos colinérgicos agudos. Os animais são observados durante 21 dias, registando-se a manifestação de quaisquer perturbações do comportamento, bem como de ataxia e paralisia. As determinações bioquímicas, nomeadamente da inibição da esterase envolvida na neuropatia, são efectuadas com aves seleccionadas de modo aleatório em cada lote, em geral 24 e 48 horas após a administração. 21 dias após a exposição, procede-se ao abate dos restantes animais, seguido do exame histopatológico de determinados tecidos do sistema nervoso.

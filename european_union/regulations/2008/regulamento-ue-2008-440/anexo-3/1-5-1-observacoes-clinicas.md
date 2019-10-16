@@ -1,3 +1,0 @@
-### 1.5.1. Observações clínicas
-
-Deve efectuar-se diariamente uma observação clínica geral; nos casos em que a dose é administrada por *gavage*, a escolha do momento da observação deve tomar em consideração o período de efeitos máximos previsto que se verifica após a administração da dose. Devem registar-se quaisquer modificações de comportamento, sinais de parto difícil ou prolongado e todos os sinais de toxicidade. Deverá efectuar-se uma inspecção adicional mais pormenorizada de cada animal pelo menos uma vez por semana, que por conveniência poderá coincidir com o momento da pesagem. Para além disso, cada animal deve ser observado duas vezes por dia (ou uma vez por dia durante o fim-de-semana, quando for conveniente) para avaliar morbidade e mortalidade.

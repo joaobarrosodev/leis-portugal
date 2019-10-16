@@ -1,5 +1,0 @@
-### 1.8.3. Determinação dos tempos de retenção tR
-
-As substâncias de referência devem ser seleccionadas de acordo com o procedimento descrito no ponto 1.3. Para determinar os respectivos tempos de retenção, podem ser injectadas misturadas desde que se tenha confirmado que o tempo de retenção de cada um dos padrões não é afectado pela presença dos outros padrões. A calibração deve ser efectuada a intervalos regulares, pelo menos duas vezes por dia, de modo a poder detectar quaisquer alterações inesperadas no comportamento da coluna. Para uma boa prática laboratorial, as injecções de calibração devem ser efectuadas antes e depois da injecção da substância de ensaio, de modo a confirmar se não houve alterações nos tempos de retenção. As substâncias de ensaio são injectadas separadamente, em quantidades o mais reduzidas possível (de modo a evitar a sobrecarga da coluna), e determinados os seus tempos de retenção.
-
-Para aumentar o grau de confiança das medições, as determinações devem ser feitas pelo menos em duplicado. Os valores de log Koc obtidos em cada medição devem manter-se numa gama de 0,25 unidades de logaritmo.

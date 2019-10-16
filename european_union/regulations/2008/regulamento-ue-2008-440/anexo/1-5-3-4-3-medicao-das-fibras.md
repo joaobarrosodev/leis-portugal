@@ -1,5 +1,0 @@
-### 1.5.3.4.3. Medição das fibras
-
-Recomenda-se que sejam medidas pelo menos 300 fibras. Cada fibra deve ser medida uma única vez no ponto de intersecção com o ponto ou linha traçados no ecrã (ou perto do ponto de intersecção se a parede exterior da fibra estiver escondida). Caso se encontrem fibras de secção irregular, deve ser feita uma medição que represente o diâmetro médio da fibra. Os pontos de medição na parede exterior da fibra devem ser cuidadosamente definidos antes da medição da distância que separa os dois pontos opostos. A medição pode ser efectuada em linha, no ecrã, ou *a posteriori*, em imagens armazenadas ou fotografias. Recomenda-se a utilização de sistemas semi-automáticos de medição em imagens que transferem os dados directamente para uma folha de cálculo, na medida em que permitem poupar tempo, eliminar os erros de transcrição e automatizar o processo de cálculo.
-
-As extremidades das fibras mais longas devem ser observadas a baixa ampliação para verificar se não estão a encaracolar de volta para o campo de visão, por forma a garantir que só sejam medidas uma única vez.

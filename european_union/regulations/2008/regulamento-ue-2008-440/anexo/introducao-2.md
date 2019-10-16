@@ -1,7 +1,0 @@
-#### INTRODUÇÃO
-
-1. Este método é equivalente ao *Test Guideline* TG 123 (2006) da OCDE. O método da agitação lenta permite determinar com exatidão valores de coeficiente de partição 1-octanol/água (POW) até log POW = 8,2 (1). É, portanto, um método experimental adequado para a determinação direta do POW de substâncias fortemente hidrofóbicas.
-
-2. Outros métodos de determinação do coeficiente de partição 1-octanol/água (POW) são o método dito "do frasco com agitação" (2) e o método de determinação do POW com base nos fenómenos de retenção em HPLC de inversão de fases (3). O método do frasco com agitação pode conduzir a resultados anómalos, devido à transferência de microgotículas de octanol para a fase aquosa. À medida que aumenta o valor de POW, a presença dessas gotículas na fase aquosa leva a que a concentração da substância em estudo nessa fase seja cada vez mais sobrestimada. A utilização desse método está, portanto, limitada a substâncias com POW inferior a 4. O segundo método utiliza valores consistentes de POW, determinados diretamente, para calibrar a relação entre os fenómenos de retenção em HPLC e os valores medidos de POW. Existia um projeto de orientações da OCDE para a determinação de coeficientes de partição 1-octanol/água de substâncias ionizáveis, que foi abandonado (4).
-
-3. O presente método foi desenvolvido nos Países Baixos. A precisão das metodologias descritas neste método foi validada e otimizada num estudo de validação interlaboratorial em que participaram 15 laboratórios (5).

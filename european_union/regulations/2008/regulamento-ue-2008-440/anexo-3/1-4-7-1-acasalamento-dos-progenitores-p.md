@@ -1,3 +1,0 @@
-### 1.4.7.1. Acasalamento dos progenitores (P)
-
-Para o acasalamento, cada fêmea deve ser colocada juntamente com um único macho pertencente ao mesmo nível de dosagem (acasalamento 1:1) até que ocorra cópula ou tenham decorrido duas semanas. As fêmeas devem ser examinadas diariamente para verificar a presença de esperma ou um rolhão vaginal. Considera-se o dia 0 de gravidez aquele em que se observa um rolhão vaginal e/ou esperma. Quando a tentativa de acasalamento for mal sucedida, poderá tentar-se um novo acasalamento das fêmeas com machos do mesmo grupo comprovadamente aptos a procriar. Os pares acasalados devem ser identificados nos dados do ensaio de forma inequívoca. Deve evitar-se o acasalamento entre irmãos.

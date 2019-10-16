@@ -1,5 +1,0 @@
-### 1.8.3. Determinações analíticas
-
-O oxigénio dissolvido e o pH são determinados no início e no fim do ensaio, nas testemunhas e no tratamento com maior concentração de substância ensaiada. A concentração de oxigénio dissolvido nos recipientes dos grupos-testemunha deve estar em conformidade com o critério de validade (ver ponto 1.6). A variação do pH em cada ensaio não deve, normalmente, exceder 1,5 unidades. A temperatura é normalmente medida nos recipientes-testemunha ou no ar ambiente, devendo, de preferência, ser registada continuamente durante o ensaio ou, no mínimo, no início e no fim do mesmo.
-
-A concentração de substância ensaiada deve ser medida, no mínimo, nos tratamentos com maior e menor concentração, no início e no fim do ensaio (4). Recomenda-se que os resultados se baseiem em concentrações medidas. No entanto, caso seja possível demonstrar que a concentração da substância a ensaiar na solução se manteve, durante o ensaio, no intervalo de ± 20 % do valor nominal ou do valor da concentração inicial medida, os resultados poderão basear-se em valores nominais ou nos valores iniciais medidos.

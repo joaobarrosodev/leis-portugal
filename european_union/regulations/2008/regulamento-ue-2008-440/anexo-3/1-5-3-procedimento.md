@@ -1,9 +1,0 @@
-### 1.5.3. Procedimento
-
-Para o método de incorporação em placas (1) (2) (3) (4) sem activação metabólica, utilizam-se geralmente 0,05 ml ou 0,1 ml da solução de ensaio, 0,1 ml de cultura bacteriana fresca (aproximadamente 10^8^ células viáveis) e 0,5 ml de tampão estéril, que são misturados com 2,0 ml de gelose de cobertura. Para o ensaio com activação metabólica, utilizam-se geralmente 0,5 ml de mistura de activação metabólica, que contém uma quantidade adequada de fracção pós-mitocondrial (entre 5 % a 30 % v/v na mistura de activação metabólica), misturada com a gelose de cobertura (2,0 ml), as bactérias e a substância em estudo/solução de ensaio. O conteúdo de cada tubo é misturado e deitado sobre uma placa de meio mínimo de gelose. A gelose de cobertura deve solidificar antes da incubação.
-
-No método com incubação prévia (2) (3) (5) (6), a substância em estudo/solução de ensaio é previamente incubada com a estirpe de ensaio (aproximadamente 10^8^ células viáveis) e o tampão estéril ou o sistema de activação metabólica (0,5 ml), geralmente durante 20 minutos ou mais a 30-37 ºC, antes de ser misturada com a gelose de cobertura e deitada sobre uma placa com meio mínimo de gelose. Normalmente, são utilizados 0,05 ou 0,1 ml da substância em estudo/solução de ensaio, 0,1 ml de cultura bacteriana e 0,5 ml da mistura S9 ou de tampão estéril, misturados com 2,0 ml de gelose de cobertura. Os tubos devem ser arejados durante a pré-incubação, utilizando o agitador.
-
-Para uma avaliação adequada da variação, devem ser utilizadas placas em triplicado para cada dose. A utilização de placas em duplicado é aceitável, desde que seja justificada cientificamente. A perda ocasional de uma placa não invalida necessariamente o ensaio.
-
-As substâncias gasosas ou voláteis devem ser ensaiadas por métodos apropriados, por exemplo em recipientes selados (12) (14) (15) (16).

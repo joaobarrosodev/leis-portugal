@@ -1,3 +1,0 @@
-### 1.4.4.2. Calorimetria de exploração diferencial (CED)
-
-Esta técnica regista a diferença entre a absorção de energia por uma substância e por um material de referência em função da temperatura, enquanto a substância e o material de referência são submetidos ao mesmo programa de temperatura controlada. Essa energia é a necessária para estabelecer uma diferença nula de temperatura entre a substância e o material de referência. Quando a amostra sofre uma transição que implica uma variação de entalpia, essa variação é indicada por um afastamento endotérmico (fusão) ou exotérmico (congelação), relativamente à linha de referência do registo de fluxo de calor.

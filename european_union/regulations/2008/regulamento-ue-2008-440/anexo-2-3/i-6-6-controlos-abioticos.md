@@ -1,3 +1,0 @@
-### I.6.6. Controlos abióticos
-
-Sempre que necessário, verificar a possível degradação abiótica da substância de ensaio, determinando a remoção do COD, o consumo de oxigénio ou a libertação de dióxido de carbono em controlos estéreis que não contenham inόculo. Esterilizar por filtração através de uma membrana (0,2 - 0,45 mícron) ou adicionando uma substância tóxica adequada numa concentração conveniente. Se é usada membrana de filtração, colhem-se as amostras assepticamente para que se mantenha a esterilidade. A menos que se tenha excluído previamente a adsorção da substância de ensaio, os testes para a medição da biodegradação por remoção do COD, especialmente com inόculo de lamas activas, deverão incluir um controlo abiótico, o qual é inoculado e contaminado.

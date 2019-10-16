@@ -1,3 +1,0 @@
-### 1.5.1.2. Equipamento
-
-A figura 2 mostra um aparelho de alta precisão que utiliza o princípio de Cottrell. O aparelho consiste num tubo com uma secção inferior para a ebulição, um condensador na parte intermédia e uma saída com flange na parte superior. A bomba de Cottrell é colocada na secção de ebulição, obtida através de uma resistência eléctrica. A temperatura é medida por um termopar coberto ou por um termómetro de resistência, inseridos através da flange, na parte superior. A saída é ligada a um sistema de regulação da pressão, composto por uma bomba de vácuo, um volume tampão, um manostato de admissão de azoto para a regulação da pressão e um manómetro.

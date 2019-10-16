@@ -1,7 +1,0 @@
-#### EXAMES
-
-31. Os animais devem ser examinados clinicamente antes, durante e depois do período de exposição. Consoante a resposta dos animais durante a exposição, pode ser conveniente aumentar a frequência dos exames. Se for difícil examinar os animais devido aos tubos de contenção utilizados, à reduzida iluminação das câmaras de corpo inteiro ou à opacidade da atmosfera, deve-se examiná-los cuidadosamente depois da exposição. Os exames realizados antes da exposição do dia seguinte podem apreciar a eventual reversibilidade ou intensificação dos efeitos tóxicos.
-
-32. Todos os exames devem ser registados, mantendo registos individuais para cada animal. Se forem eutanasiados animais ou forem encontrados animais mortos, deve registar-se o momento da morte com a maior exatidão possível.
-
-33. Os exames a efetuar aos animais engaiolados devem incidir, nomeadamente, nas alterações da pele e da pelagem, dos olhos e das mucosas, do aparelho respiratório, do sistema circulatório, do sistema nervoso, da atividade somatomotora e do comportamento. Deve estar-se atento a tremores, convulsões, salivação, diarreia, letargia, sono e coma. A medição da temperatura retal pode corroborar uma bradipneia reflexa ou uma hipo/hipertermia relacionadas com a exposição ou com o confinamento. Entre as avaliações suplementares que podem incluir-se no protocolo de estudo contam-se as de parâmetros cinéticos ou ao nível da biomonitorização, da função pulmonar, da retenção de matérias fracamente solúveis acumuladas no tecido pulmonar e de alterações comportamentais.

@@ -1,3 +1,0 @@
-### 1.8.5. Concentrações da substância em estudo
-
-A gama de concentrações na qual é provável a ocorrência de efeitos pode ser determinada com base nos resultados de ensaios de determinação da gama de concentrações a utilizar. Para o ensaio final e definitivo, devem ser seleccionadas pelo menos cinco concentrações, organizadas numa série geométrica com um factor que não exceda os 3,2. Para as substâncias em estudo que mostrem uma curva de resposta à concentração invariável, poderá justificar-se um factor mais elevado. As séries de concentrações deverão, de preferência, abranger uma gama que cause uma inibição de 5-75 % da taxa de crescimento das algas.

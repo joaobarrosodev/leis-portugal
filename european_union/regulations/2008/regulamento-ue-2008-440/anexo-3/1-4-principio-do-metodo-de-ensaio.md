@@ -1,3 +1,0 @@
-### 1.4. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-Os animais utilizados são inicialmente expostos à substância em estudo por injecção intradérmica e/ou aplicação epidérmica (exposição de indução). Após um período de repouso de 14 dias (período de indução), durante o qual poderá observar-se uma reacção imunitária, os animais são expostos a uma dose de desencadeamento. A extensão e o grau da reacção cutânea à exposição de desencadeamento nos animais do lote de ensaio é comparada com a reacção observada nos animais do lote de controlo, sujeitos a um produto inactivo na fase da indução e objecto da exposição de desencadeamento.

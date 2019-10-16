@@ -1,5 +1,0 @@
-### 1.6.4.3. Realização do ensaio
-
-Coloca-se 10 a 20 ml de água no funil de gotejamento do aparelho e coloca-se 10 g de substância no frasco cónico. Pode-se medir o volume de gás libertado recorrendo a meios adequados. Abre-se a torneira do funil de gotejamento para deixar entrar a água no frasco cónico e põe-se em funcionamento um cronómetro. Mede-se a libertação de gás em cada hora durante um período de sete horas. No caso da libertação de gás durante esse período ser errática ou no caso de no fim desse período a taxa de libertação de gás ser crescente, então dever-se-á continuar a efectuar medições durante cinco dias. Se em qualquer momento do período de medição a taxa de libertação de gás exceder 1 litro/kg por hora pode-se interromper o ensaio. Este ensaio deverá ser efectuado em triplicado.
-
-No caso de ser desconhecida a identidade do gás, deve-se proceder a uma análise desse gás. No caso de o gás conter componentes altamente inflamáveis e de não se saber se a mistura global é altamente inflamável, deve-se preparar uma mistura da mesma composição e ensaiar-se de acordo com o método A.11.

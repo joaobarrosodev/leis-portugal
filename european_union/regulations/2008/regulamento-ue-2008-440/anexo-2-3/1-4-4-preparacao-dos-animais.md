@@ -1,5 +1,0 @@
-### 1.4.4. Preparação dos animais
-
-Os animais são marcados de forma a poderem ser identificados individualmente e mantidos nas gaiolas pelo menos nos cinco dias anteriores ao início do estudo, para se aclimatarem às condições do laboratório.
-
-Após o período de aclimatação, e cerca de 24 horas antes da administração, os animais serão tosquiados na região dos ombros e do dorso. Uma vez que as propriedades de permeação da pele lesada e da pele intacta são diferentes, deve tomar-se cuidado para não lesar a pele. Após a tosquia, e cerca de 24 horas antes de aplicar a substância a ensaiar (ver ponto 1.4.7), a superfície da pele deve ser limpa com acetona, para retirar o sebo. Não é aconselhável lavar novamente com água e sabão, já que quaisquer resíduos de sabão poderão favorecer a absorção da substância ensaiada. A área deve ser suficiente para permitir uma estimativa fiável da quantidade de substância ensaiada que é absorvida por cm^2^ de pele — de preferência, 10 cm^2^, pelo menos, o que é praticável em ratos com peso vivo entre 200 e 250 g. Após a preparação, os animais voltam a ser colocados nas gaiolas de metabolismo.

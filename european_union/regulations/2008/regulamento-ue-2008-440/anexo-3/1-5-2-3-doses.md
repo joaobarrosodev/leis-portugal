@@ -1,5 +1,0 @@
-### 1.5.2.3. Doses
-
-Para estabelecer a dose a utilizar no ensaio, deve realizar-se um estudo prévio com um número adequado de aves e de doses, que poderá implicar a morte de alguns animais. Todavia, de modo a evitar a mortalidade devida a efeitos colinérgicos agudos, pode utilizar-se atropina ou outro agente protector que se saiba não interferir com as reacções neurotóxicas retardadas. Na estimativa da dose máxima não letal da substância em estudo podem utilizar-se diversos métodos de ensaio (ver o método B.1.*bis*).
-
-A dose de substância em estudo a utilizar no ensaio deve ser tão elevada quanto possível, em função dos resultados do estudo prévio de selecção, não excedendo 2 000 mg/kg de massa corporal. O número de animais mortos durante o ensaio não deve interferir com o número mínimo de animais a utilizar para as determinações bioquímicas e para o exame histopatológico a 21 dias (seis em ambos os casos). De modo a evitar a mortalidade devida a efeitos colinérgicos agudos, pode utilizar-se atropina ou outro agente protector que se saiba não interferir com as reacções neurotóxicas retardadas.

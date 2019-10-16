@@ -1,3 +1,0 @@
-### I.6.1. Água de diluição
-
-É usada água desionizada ou destilada, livre de substâncias tóxicas (por exemplo iões Cu^+^ ^+^) em concentrações inibidoras. Não deve conter mais do que 10 % do teor de carbono orgânico introduzido pela substância de ensaio. É necessária uma elevada pureza para a água de ensaio para evitar um elevado número de valores em branco. A contaminação pode resultar de impurezas inerentes e também de resinas de permuta iónica e do material lisado de bactérias e algas. Para cada série de ensaios utiliza-se apenas um lote de água, controlada previamente por análise do COD. Tal controlo não é necessário no teste do frasco fechado, mas o consumo de oxigénio da água deve ser baixo.

@@ -1,5 +1,0 @@
-### 1.1. INTRODUÇÃO
-
-As substâncias químicas podem afluir às águas de superfície por vias tais como a aplicação directa, a dispersão de pulverizados, a escorrência, a drenagem, a eliminação de resíduos, os efluentes industriais, domésticos e agrícolas e a deposição atmosférica, podendo ser transformados nas referidas águas por processos químicos (por exemplo hidrólise ou oxidação), fotoquímicos e/ou microbianos. A presente directriz descreve um método de ensaio laboratorial com o objectivo de avaliar as transformações por hidrólise abiótica de substâncias químicas em sistemas aquáticos com valores de pH correntes (pH 4 - 9) e baseia-se nas directrizes em vigor (1) (2) (3) (4) (5) (6) (7).
-
-O objectivo dos ensaios consiste em determinar (i) a velocidade de hidrólise da substância em estudo em função do pH e (ii) a identidade ou natureza, bem como as velocidades de formação e transformação, dos produtos de hidrólise a que os organismos possam ser expostos. Os estudos em causa podem ser necessários no caso de substâncias químicas directamente aplicadas na água ou que possam afectar o ambiente pelas outras vias atrás referidas.

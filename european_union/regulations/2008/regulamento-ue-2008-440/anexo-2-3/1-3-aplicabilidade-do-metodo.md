@@ -1,3 +1,0 @@
-### 1.3. APLICABILIDADE DO MÉTODO
-
-O método é aplicável, de forma geral, a substâncias químicas (marcadas ou não) para as quais exista um método analítico de precisão e sensibilidade suficientes. É aplicável a compostos ligeiramente voláteis e não voláteis de solubilidade suficiente em água, não devendo ser aplicado a substâncias altamente voláteis em meio aquoso (nomeadamente fumigantes e solventes orgânicos), dado que as mesmas não podem ser mantidas em solução nas condições experimentais do ensaio. A realização do ensaio com substâncias de solubilidade mínima em água poderá revelar-se difícil (8).

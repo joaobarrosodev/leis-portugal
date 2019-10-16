@@ -1,7 +1,0 @@
-### 2.1. TRATAMENTO DOS RESULTADOS
-
-É possível efectuar determinações mais precisas dos tempos de semitransformação ou dos parâmetros DT50 por recurso a cálculos com modelos cinéticos adequados. Devem comunicar-se, para cada pH e temperatura, os tempos de semitransformação e/ou os parâmetros DT50 (incluindo os limites de confiança), juntamente com uma descrição domodelo utilizado, a ordem cinética e o coeficiente de determinação (r^2^). Se adequado, os cálculos deverão também abranger os produtos de hidrólise.
-
-No caso do estudo de velocidades de reacção efectuados a temperaturas diferentes, as constantes de hidrólise de pseudoprimeira ordem (kobs) devem ser descritas em função da temperatura. Os cálculos deverão basear-se, por um lado, na decomposição de kobs em constantes de velocidade de hidrólise catalisada em meio ácido, neutro ou básico (kH, kneutro e kOH respectivamente) e, por outro, na equação de Arrhenius:
-
-em que Ai e Bi são as constantes de regressão decorrentes, respectivamente, do declive e da ordenada na origem da linha mais adequada obtida por regressão linear ln ki em função do inverso da temperatura absoluta, expressa em Kelvin (T). A aplicação da equação de Arrhenius à hidrólise catalisada em meio ácido, neutro e básico permite calcular as constantes de velocidade de pseudoprimeira ordem e, consequentemente, as meias vidas, para temperaturas às quais a determinação directa da constante de velocidade não é viável na prática (10).

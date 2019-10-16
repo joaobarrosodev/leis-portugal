@@ -1,3 +1,0 @@
-### 2.2.4. Estimação do ECx
-
-As estimativas do ECx (p. ex.: EC50) devem ser baseadas tanto na taxa média de crescimento específico (ErCx) como no rendimento (EyCx), devendo cada uma dessas medidas ser, por seu lado, baseada no número de frondes e numa variável de medição adicional (superfície total das frondes, peso seco ou peso fresco), já que certas substâncias afectam de forma diferente o número de frondes e outras variáveis de medição. Os parâmetros de toxicidade pretendidos são, portanto, quatro valores de ECx para cada um dos níveis de inibição x calculados: ErCx (número de frondes); ErCx (superfície total das frondes, peso seco ou peso fresco); EyCx (número de frondes); e EyCx (superfície total das frondes, peso seco ou peso fresco).

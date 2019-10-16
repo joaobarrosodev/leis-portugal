@@ -1,3 +1,0 @@
-### 1.9. ENSAIO-LIMITE
-
-Pode ser efectuado, utilizando os procedimentos descritos no presente método, um ensaio-limite com uma concentração de 100 mg/l da substância a ensaiar, ou até ao respectivo limite de solubilidade no meio de ensaio, se este for inferior, a fim de demonstrar que a CE50 é superior àquela concentração. O ensaio-limite deve ser efectuado com 20 dafnídeos (de preferência, divididos em quatro grupos de cinco), utilizando-se o mesmo número nos grupos-testemunha. Se houver alguma ocorrência de imobilização, deverá realizar-se um estudo completo. Qualquer comportamento anómalo deve ser registado.

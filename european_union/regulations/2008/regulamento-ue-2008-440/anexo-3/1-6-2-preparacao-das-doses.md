@@ -1,3 +1,0 @@
-### 1.6.2. Preparação das doses
-
-Se for usado um agente de transporte ou outro aditivo para facilitar a administração das doses, deverão ser tomadas em consideração as seguintes características: efeitos na absorção, distribuição, metabolismo e retenção ou excreção da substância de ensaio; efeitos nas propriedades químicas da substância de ensaio susceptíveis de alterar as suas características tóxicas; e efeitos no consumo de alimentos, na ingestão de água ou no estado nutricional dos animais. O agente de transporte não deverá apresentar toxicidade sobre o desenvolvimento nem exercer efeitos na reprodução.

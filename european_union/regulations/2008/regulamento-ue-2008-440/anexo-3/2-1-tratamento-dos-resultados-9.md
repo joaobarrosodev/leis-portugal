@@ -1,3 +1,0 @@
-### 2.1. TRATAMENTO DOS RESULTADOS
-
-Devem ser apresentados dados relativos a cada lâmina e a cada animal. Para além disso, todos os dados devem ser apresentados sob a forma de um quadro. As contagens de granulação nuclear líquida (NNG) devem ser calculadas para cada célula, para cada animal, para cada dose e para cada tempo de colheita subtraindo as contagens CG das contagens NG. Se forem contadas as «células em reparação», os critérios para definir essas células devem ser justificados e baseados em dados históricos ou dos controlos negativos realizados em paralelo com o ensaio. Os resultados numéricos podem ser avaliados através de métodos estatísticos. Os métodos estatísticos a utilizar eventualmente devem ser escolhidos e justificados antes da realização do estudo.

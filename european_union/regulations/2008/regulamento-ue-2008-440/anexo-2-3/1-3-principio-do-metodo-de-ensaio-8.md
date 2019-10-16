@@ -1,3 +1,0 @@
-### 1.3. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-O método baseia-se na exposição de abelhas domésticas *(Apis mellifera)* obreiras adultas a uma gama de doses da substância de ensaio dissolvida num veículo adequado e aplicada directamente no tórax (em gotículas). O ensaio tem a duração de 48 horas. Caso a taxa de mortalidade aumente entre 24 e 48 horas após a aplicação das doses, mantendo-se a mortalidade dos controlos num nível aceitável (ou seja, < 10 %), o ensaio deverá ser prolongado até um máximo de 96 horas. A mortalidade das abelhas é registada diariamente e comparada com valores de controlo. Os resultados deverão ser analisados de forma a calcular a DL50 às 24 horas e às 48 horas e, em caso de prolongamento do ensaio, às 72 horas e às 96 horas.

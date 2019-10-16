@@ -1,5 +1,0 @@
-### 2.1. TRATAMENTO DOS RESULTADOS
-
-Os dados respeitantes a cada animal devem ser apresentados num quadro. A unidade experimental é o animal. Para cada animal devem ser verificados o número de células com aberrações cromossómicas e o número de aberrações cromossómicas por célula. Os diferentes tipos de aberração cromossómica estrutural devem ser enumerados com os respectivos números e frequências para os grupos expostos à substância em estudo e de controlo. A ocorrência de lacunas é registada em separado e incluída no relatório, mas não é geralmente contabilizada para o cálculo da frequência total das aberrações.
-
-Se para além das mitoses também se observarem meioses, a relação entre o número de mitoses e de metafases I ou II das espermatogónias deve ser determinada num total de 100 células em divisão por animal, para medição da citotoxicidade em todos os animais expostos à substância em estudo e do controlo negativo, de forma a poder estabelecer se existem efeitos citotóxicos. Se só se observarem mitoses, o índice mitótico deve ser calculado utilizando pelo menos 1 000 células de cada animal.

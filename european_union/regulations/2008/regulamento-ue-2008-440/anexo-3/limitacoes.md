@@ -1,3 +1,0 @@
-#### LIMITAÇÕES
-
-9. Este método não se adapta a casos especiais, tais como fêmeas grávidas ou em lactação e progenituras, nem à avaliação de eventuais resíduos em animais destinados à alimentação humana expostos. Todavia, os dados provenientes de estudos pelo método B.36 podem fornecer informações suscetíveis de orientar a conceção de estudos específicos para esses casos. O presente método não se destina ao ensaio de nanomateriais. Um relatório do exame preliminar da aplicabilidade das *Test Guidelines* da OCDE aos nanomateriais (1) indica que a *Test Guideline 417* (equivalente ao presente método) pode não se aplicar a estes materiais.

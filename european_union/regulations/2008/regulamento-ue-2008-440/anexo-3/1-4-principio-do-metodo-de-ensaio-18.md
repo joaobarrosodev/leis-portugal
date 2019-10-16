@@ -1,3 +1,0 @@
-### 1.4. PRINCÍPIO DO MÉTODO DE ENSAIO
-
-A matéria em estudo é aplicada localmente num modelo tridimensional de pele humana que inclua, pelo menos, uma epiderme reconstruída, com um *stratum corneum* funcional. As matérias corrosivas são identificadas pela sua capacidade de diminuição da viabilidade celular [determinada, por exemplo, pelo ensaio de redução do MTT (15)] para valores inferiores a limites definidos após períodos de exposição especificados. O princípio do ensaio em modelos de pele humana baseia-se na hipótese de as substâncias químicas corrosivas conseguirem penetrar o *stratum corneum* por difusão ou erosão, revelando-se citotóxicas para as camadas celulares subjacentes.

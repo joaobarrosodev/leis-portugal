@@ -1,5 +1,0 @@
-### 1.4.3.3. Determinações bioquímicas
-
-Alguns dias após a administração da última dose, devem abater-se seis aves seleccionadas de modo aleatório dos lotes de ensaio e de controlo com o veículo, preparando-se os respectivos cérebros e espinais medulas com vista a determinar a inibição da actividade da esterase envolvida na neuropatia. Além disso, pode também revelar-se útil preparar, para o mesmo fim, tecidos provenientes dos nervos ciáticos. Em geral, abatem-se três animais do lote de controlo e de cada lote de ensaio 24 horas após a administração da última dose e três 48 horas após a mesma. Podem utilizar-se outros intervalos de abate, apresentando a respectiva justificação, caso os dados provenientes de ensaios de toxicidade aguda ou de outro tipo de estudos (nomeadamente de toxicocinética) mostrem que esses intervalos são mais adequados.
-
-Se for caso disso, podem também efectuar-se determinações de acetilcolinesterase com as amostras em causa. Todavia, a possível ocorrência *in vivo* de reactivação espontânea da mesma poderá levar a subestimar a capacidade de inibição da acetilcolinesterase da substância em estudo.

@@ -1,3 +1,0 @@
-### 1.9.1.6. Condições de incubação paddy
-
-De modo a estudar a transformação em solos de arrozais *paddy*, o solo é coberto com uma camada de água de 1-5 cm e a substância de ensaio é aplicada na fase aquosa (9). A profundidade mínima do solo recomendada é de 5 cm. O sistema é ventilado com ar, tal como descrito para as condições aeróbias. Os valores de pH, concentração de oxigénio e potencial redox da camada aquosa devem ser monitorizados e incluídos no relatório. O início dos estudos de transformação deve ser precedido de um período de pré-incubação de, pelo menos, duas semanas (ver secção 1.8.3.2).

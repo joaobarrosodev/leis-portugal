@@ -1,5 +1,0 @@
-### 1.8.1.2. Concentrações ensaiadas
-
-Pode ser realizado um ensaio prévio para determinação da gama de concentrações a utilizar no ensaio propriamente dito, excepto nos casos em que existam informações quanto à toxicidade da substância a ensaiar. Para o efeito, os dafnídeos devem ser expostos a concentrações da substância a ensaiar bastante espaçadas entre si. Devem ser expostos a cada concentração ensaiada cinco dafnídeos, durante 48 horas ou menos, não sendo necessárias repetições. O período de exposição pode ser encurtado (por exemplo, 24 horas ou menos) se for possível obter em menos tempo as informações necessárias à determinação da gama de concentrações a utilizar.
-
-Devem ser ensaiadas pelo menos cinco concentrações, numa progressão geométrica cuja razão não deve, de preferência, ser superior a 2,2. Deve fornecer-se uma justificação quando se utilizem menos de cinco concentrações. De preferência, a concentração máxima deveria resultar em 100 % de imobilização e a concentração mínima não ter efeitos observáveis.

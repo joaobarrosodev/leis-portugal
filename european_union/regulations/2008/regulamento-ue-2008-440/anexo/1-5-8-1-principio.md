@@ -1,3 +1,0 @@
-### 1.5.8.1. Princípio
-
-Este método utiliza uma sonda de viscosidade rotativa, na qual o elemento de medição é uma pequena esfera de aço que é suspensa num campo magnético e forçada a rodar por campos rotativos (26)(27)(28). A velocidade de rotação é medida por bobinas de captação. Quando a esfera atinge uma determinada velocidade de rotação, normalmente cerca de 400 rotações por segundo, interrompe-se o fornecimento de energia e dá-se uma desaceleração devida ao atrito com o gás. A diminuição da velocidade de rotação em função do tempo é medida. A pressão de vapor é deduzida a partir da desaceleração da esfera de aço, que depende da pressão. A gama recomendada é de 10^–4^ a 0,5 Pa.

@@ -1,3 +1,0 @@
-### 1.7.1. Recuperação
-
-A análise, pelo menos em duplicado, das soluções-tampão ou extractos das mesmas imediatamente após a adição da substância em estudo fornece uma primeira indicação da repetibilidade do método analítico e da uniformidade do procedimento de adição da substância. Nas fases posteriores dos ensaios, as recuperações decorrem dos balanços de massas (em caso de utilização de substâncias marcadas). As recuperações deverão situar-se entre 90 % e 110 %, para substâncias marcadas ou não (7). Caso seja tecnicamente difícil atingir este intervalo, é aceitável uma recuperação de 70 % no caso de substâncias não marcadas, devendo, contudo, apresentar-se uma justificação.

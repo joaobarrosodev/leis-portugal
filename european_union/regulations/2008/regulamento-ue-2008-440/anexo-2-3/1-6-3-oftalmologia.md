@@ -1,3 +1,0 @@
-### 1.6.3. Oftalmologia
-
-Para estudos de duração superior a 28 dias deve ser efectuado um exame oftalmológico, utilizando um oftalmoscópio ou um instrumento equivalente adequado, antes da administração da substância de ensaio e no final do estudo. Preferencialmente este exame deve ser feito a todos os animais ou, pelo menos, aos animais dos grupos de doses elevadas e dos grupos de controlo. Todos os animais devem ser examinados caso sejam detectadas alterações oculares ou caso os sintomas clínicos assim o indiquem. Para estudos de longo prazo, o exame oftalmológico deve também ser efectuado no final de 13 semanas. Não é necessário efectuar os exames oftalmológicos se existirem dados disponíveis de outros estudos com duração semelhante e com níveis de dose semelhantes.

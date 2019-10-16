@@ -1,3 +1,0 @@
-### 1.4.2.3. Doses
-
-Na selecção das doses devem ter-se em conta os resultados dos ensaios de neurotoxicidade retardada por administração aguda, bem como quaisquer outros dados disponíveis em matéria de toxicidade e cinética referentes à substância em causa. A dose mais elevada deve ser escolhida com o objectivo de induzir efeitos tóxicos, nomeadamente de neurotoxicidade retardada, evitando contudo a morte e o sofrimento intenso. Posteriormente, deve seleccionar-se uma sequência decrescente de doses, com o objectivo de evidenciar uma correlação entre a dose administrada e a reacção observada, bem como a ausência de efeitos nocivos associados à administração da dose mais reduzida.

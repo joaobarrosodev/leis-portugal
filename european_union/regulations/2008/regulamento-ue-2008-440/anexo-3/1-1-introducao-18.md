@@ -1,7 +1,0 @@
-### 1.1. INTRODUÇÃO
-
-Ao avaliarem-se as características tóxicas de uma substância química poderá proceder-se à determinação da toxicidade oral subcrónica utilizando doses repetidas depois de se ter obtido informação inicial sobre a toxicidade a partir de ensaios de toxicidade aguda ou de dose repetida com a duração de 28 dias. O estudo de 90 dias permite obter informação sobre os perigos para a saúde susceptíveis de decorrer de uma exposição repetida ao longo de um período de tempo prolongado, abrangendo a maturação e o crescimento após o desmame e prolongando-se pela vida adulta. O estudo permitirá obter informação sobre os principais efeitos tóxicos, identificar os órgãos-alvo e a possibilidade de acumulação, bem como fazer uma estimativa de um nível de exposição sem efeitos adversos observados a utilizar na selecção dos níveis de administração em estudos crónicos e na determinação de critérios de segurança para a exposição no caso de seres humanos.
-
-O método utilizado dá um maior destaque aos terminais neurológicos e permite formar uma ideia sobre os efeitos imunológicos e ao nível da reprodução. Deve salientar-se a necessidade de efectuar uma observação clínica pormenorizada dos animais, de modo a obter-se o máximo de informação possível. Este estudo deve permitir também identificar substâncias susceptíveis de causar efeitos neurotóxicos, imunológicos ou ao nível dos órgãos de reprodução, que poderão justificar uma investigação mais aprofundada.
-
-Ver também a parte B da Introdução Geral.

@@ -1,3 +1,0 @@
-### 1.5.7. Análise
-
-Devem ser analisadas pelo menos 100 células em metafase avançada de cada animal (ou seja, um mínimo de 500 metafases por grupo). Este número poderá ser menor quando se verificarem taxas elevadas de aberrações. Todas as lâminas, incluindo as dos controlos positivos e negativos, devem ser independentemente codificadas antes da análise microscópica. Uma vez que os procedimentos de preparação das lâminas dão frequentemente lugar à ruptura de uma certa proporção das células em metafase, com perda de cromossomas, as células contabilizadas devem conter um número de centrómeros igual a 2n ± 2.

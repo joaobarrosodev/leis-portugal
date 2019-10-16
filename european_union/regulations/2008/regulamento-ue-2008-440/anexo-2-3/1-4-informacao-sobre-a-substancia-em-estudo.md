@@ -1,7 +1,0 @@
-### 1.4. INFORMAÇÃO SOBRE A SUBSTÂNCIA EM ESTUDO
-
-Deve existir um método analítico que apresente uma sensibilidade adequada para a quantificação da substância no meio de ensaio.
-
-A informação sobre a substância em estudo que poderá ser útil para estabelecer as condições do ensaio inclui a sua fórmula estrutural, pureza, hidrossolubilidade, estabilidade à luz e em água, pKa, Kow, pressão de vapor e biodegradabilidade. A hidrossolubilidade e a pressão de vapor podem ser utilizadas para calcular a constante da Lei de Henry, o que permitirá verificar a probabilidade de perdas significativas da substância em estudo durante o período de ensaio. Dessa forma, poderá avaliar-se se é necessário adoptar medidas específicas para o controlo dessas perdas. Nos casos em que a informação sobre a solubilidade e a estabilidade da substância de ensaio for incerta, recomenda-se que as mesmas sejam avaliadas nas condições de ensaio, ou seja, com o mesmo meio de crescimento, temperatura e regime de iluminação que irá ser utilizado no ensaio.
-
-O controlo do pH do meio de ensaio é particularmente importante, nomeadamente no caso dos ensaios de metais ou de substâncias hidroliticamente instáveis, pelo que se recomenda, nesses casos, a adição de um tampão ao meio de crescimento (ver o primeiro parágrafo do ponto 1.7.4. Para mais orientações sobre o ensaio de substâncias cujas propriedades físico-químicas dificultam o ensaio, consultar a referência bibliográfica (11).

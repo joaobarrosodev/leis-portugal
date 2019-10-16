@@ -1,3 +1,0 @@
-### 1.7.1. Equipamento
-
-No que respeita ao equipamento, deve evitar-se a utilização de materiais que apresentem riscos de dissolução, absorção ou lixiviação, ou possam apresentar efeitos nocivos nos animais. Podem utilizar-se tanques em forma de paralelepípedo ou cilindro, de um material quimicamente inerte, com capacidade adequada à população. Deve evitar-se tanto quanto possível o uso de tubos de plástico flexível, recorrendo-se, de preferência, a tubos de teflon (R), aço inoxidável e/ou vidro. A experiência tem demonstrado que, no caso de substâncias com coeficientes de adsorção elevados, nomeadamente os piretróides sintéticos, pode ser necessário utilizar vidro silanizado. Em tais casos, o equipamento deve ser descartado após o uso.

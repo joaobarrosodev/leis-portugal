@@ -1,3 +1,0 @@
-### 1.4.1.2. Meios e condições de cultura
-
-Nas repicagens celulares de rotina e na execução do ensaio, devem utilizar-se meios de cultura e condições de incubação adequados; por exemplo, no caso das células Balb/c 3T3, recomenda-se a utilização de DMEM (*Dulbecco's Modified Eagle's Medium*), enriquecido com soro de bovino recém-nascido (10 %), glutamina (4 mM), penicilina (100 UI) e estreptomicina (100 μg/ml), e a incubação em atmosfera húmida a 37ºC, com 5 % a 7,5 % de CO2, dependendo do tampão (ver o segundo parágrafo do ponto 1.4.1.4). É particularmente importante que as condições de cultura celular permitam manter o ciclo celular dentro dos valores normais publicados das células ou linhagem celular utilizadas.

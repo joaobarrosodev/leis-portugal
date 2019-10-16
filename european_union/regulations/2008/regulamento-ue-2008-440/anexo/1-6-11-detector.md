@@ -1,3 +1,0 @@
-### 1.6.11. Detector
-
-A função do detector consiste no registo quantitativo da concentração da amostra eluída da coluna. De modo a evitar o alargamento dos picos, o volume da célula de detecção deve ser tão reduzido quanto possível, não devendo exceder 10 μl, excepto no caso dos detectores de difusão de radiações e de viscosidade. O método de detecção mais corrente consiste na refractometria diferencial. Todavia, se as propriedades específicas da amostra ou do solvente de eluição o justificarem, podem utilizar-se outros tipos de detectores, nomeadamente de radiação ultravioleta/visível, infravermelha e detectores de viscosidade.

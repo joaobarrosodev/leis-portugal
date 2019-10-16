@@ -1,3 +1,0 @@
-### 1.4.7. Calorimetria de exploração diferencial
-
-Esta técnica regista a diferença de absorção de energia existente entre uma substância e um material de referência, em função da temperatura, quando a substância e o material de referência são submetidos ao mesmo programa de temperatura controlada. Essa energia representa a energia necessária para estabelecer uma diferença nula de temperatura entre a substância e o material de referência. Quando a amostra sofre uma transição que implica uma alteração da entalpia, essa alteração é indicada por um afastamento endotérmico (ebulição), em relação à linha de referência do registo do fluxo do calor.

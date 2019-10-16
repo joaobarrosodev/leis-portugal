@@ -1,7 +1,0 @@
-### 1.5.2. Programação do tratamento
-
-As substâncias de ensaio são preferivelmente administradas numa única exposição, podendo igualmente ser administradas numa dose dividida, ou seja, duas exposições no mesmo dia, separadas por apenas algumas horas, para facilitar a administração de grandes volumes. Qualquer outro regime de administração terá de ser cientificamente justificado.
-
-Devem ser colhidas duas amostras separadas, após exposição durante um dia. Para os roedores, a primeira amostra deve ser colhida 1,5 ciclos celulares normais (que é normalmente de 12-18 horas) após a exposição. Dado que o tempo necessário para a absorção e metabolismo da substância em estudo, bem como o seu efeito sobre a cinética do ciclo celular, podem afectar o momento óptimo para a detecção de uma eventual aberração cromossómica, recomenda-se a recolha de uma segunda amostra 24 horas após a primeira. Se forem utilizados regimes de administração ao longo de mais de um dia, deve ser colhida uma amostra 1,5 ciclos celulares normais após a exposição final.
-
-Antes do sacrifício, os animais são injectados intraperitonealmente com uma dose apropriada de um agente de fixação da metafase (por exemplo, Colcemid^®^ ou colchicina). As amostras serão colhidas a intervalos regulares, correspondentes a aproximadamente 3-5 horas para os ratos e a 4-5 horas para os *hamsters* chineses, a partir desse momento. As células da medula são colhidas e analisadas para detecção de aberrações cromossómicas.

@@ -1,3 +1,0 @@
-### 1.8.4. Avaliação
-
-Os factores de capacidade k' são calculados a partir do tempo limite to e dos tempos de retenção tR das substâncias de referência seleccionadas, de acordo com a equação 4 (ver ponto 1.2) Os valores de log k' das substâncias de referência são em seguida representados graficamente em função dos respectivos valores de log Koc, obtidos nos ensaios em reactor descontínuo fornecidos nas tabelas 1 e 3 do apêndice. Através deste gráfico, o valor de log k' de uma substância de ensaio é então utilizado para determinar o seu valor de log Koc. Se os resultados obtidos revelarem que o valor de log Koc da substância de ensaio se encontra fora da curva de calibração, o ensaio deve ser repetido com outras substâncias de referência, mais adequadas.
