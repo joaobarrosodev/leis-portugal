@@ -6,7 +6,11 @@
 
 a) Os equipamentos abrangidos pelo Decreto-Lei n.º 192/2000, de 18 agosto, que aprovou o regime de livre circulação, colocação no mercado e colocação em serviço no território nacional dos equipamentos de rádio e equipamentos terminais de telecomunicações, bem como o regime da respetiva avaliação de conformidade e marcação, transpondo para a ordem jurídica interna a Diretiva n.º 1999/5/CE, do Parlamento Europeu e do Conselho, de 9 de março de 1999;
 
-b) Os produtos, peças e equipamentos aeronáuticos abrangidos pelo Regulamento (CE) n.º 216/2008, do Parlamento Europeu e do Conselho, de 20 de fevereiro de 2008, relativo a regras comuns no domínio da aviação civil e que cria a Agência Europeia para a Segurança da Aviação, e que revoga a Diretiva n.º 91/670/CEE, do Conselho, de 16 de dezembro de 1991, o Regulamento (CE) n.º 1592/2002, do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, e a Diretiva n.º 2004/36/CE, do Parlamento Europeu e do Conselho, de 21 de abril de 2004;
+b) Equipamento aeronáutico a seguir indicado quando esse equipamento se encontre abrangido pelo âmbito de aplicação do Regulamento (UE) 2018/1139 do Parlamento Europeu e do Conselho, de 4 de julho de 2018, e se destine exclusivamente a uma utilização aeronáutica:
+
+i) Aeronaves que não sejam aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado;
+
+ii) Aeronaves não tripuladas, bem como motores, hélices, peças e equipamento não instalado associado, cujos projetos tenham sido certificados nos termos do n.º 1 do artigo 56.º do referido regulamento e se destinem a operar apenas em frequências atribuídas de acordo com o Regulamento das Radiocomunicações da União Internacional das Telecomunicações para uso aeronáutico protegido;
 
 c) Os equipamentos de rádio utilizados por radioamadores, na aceção definida pelos regulamentos de rádio adotados no âmbito da Constituição da União Internacional das Telecomunicações e da Convenção da União Internacional das Telecomunicações, exceto se estiverem disponíveis no mercado;
 
@@ -23,3 +27,5 @@ e) Os conjuntos de avaliação fabricados por medida, destinados a profissionais
 4 - Sempre que, relativamente a um equipamento referido no n.º 1, os requisitos essenciais previstos no anexo I ao presente decreto-lei, do qual faz parte integrante, sejam total ou parcialmente definidos mais especificamente por outra legislação da União Europeia (UE) ou correspondente legislação nacional dela decorrente, o presente decreto-lei não é aplicável a esse equipamento, no que se refere a estes requisitos.
 
 5 - O presente decreto-lei não prejudica a aplicação da legislação da UE e da legislação nacional relativas à segurança do equipamento.
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
