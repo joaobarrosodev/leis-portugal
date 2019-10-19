@@ -100,6 +100,8 @@
 
 ## Parte A — Organismos prejudiciais cuja introdução e dispersão é proibida no interior do País e nos restantes Estados membros
 
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06
 
 [Secção I — Organismos prejudiciais não existentes na Comunidade e importantes para toda a Comunidade](anexo-i/seccao-i.md)
@@ -123,6 +125,8 @@
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 193/2006 - Diário da República n.º 186/2006, Série I de 2006-09-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/193-2006-541589), em vigor a partir de 2006-09-27
 
 ## Parte A — Organismos prejudiciais cuja introdução e dispersão é proibida no interior do País e nos restantes Estados membros desde que estejam presentes em determinados vegetais ou produtos vegetais
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
 
 [Secção I — Organismos prejudiciais não existentes na Comunidade e importantes para toda a Comunidade](anexo-ii/seccao-i.md)
 
@@ -160,6 +164,8 @@
 
 ## Parte A — Exigências específicas relativas aos vegetais, produtos vegetais e outros objectos e que deverão ser respeitadas para efeitos de introdução e circulação dos mesmos no interior do País e dos restantes Estados membros
 
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
+
 [Secção I — Vegetais, produtos vegetais e outros objectos originários de países terceiros](anexo-iv/seccao-i.md)
 
 [Secção II — Vegetais, produtos vegetais e outros objectos originários da Comunidade](anexo-iv/seccao-ii.md)
@@ -178,11 +184,15 @@
 
 ## Parte A — Vegetais, produtos vegetais e outros objectos originários da Comunidade
 
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
+
 [Secção I — Vegetais, produtos vegetais e outros objectos portadores potenciais de organismos prejudiciais importantes para toda a Comunidade e que devem ser acompanhados de passaporte fitossanitário.](anexo-v/seccao-i.md)
 
 [Secção II — Vegetais, produtos vegetais e outros objectos portadores potenciais de organismos prejudiciais importantes para determinadas zonas protegidas e que devem ser acompanhados de passaporte fitossanitário válido para a correspondente zona, quando da sua entrada ou circulação na mesma.](anexo-v/seccao-ii.md)
 
 ## Parte B — Vegetais, produtos vegetais e outros objectos, originários de países terceiros, que devem ser acompanhados de certificado fitossanitário e submetidos a inspecção fitossanitária, quando da sua introdução no País.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
 
 [Secção I — Vegetais, produtos vegetais e outros objectos portadores potenciais de organismos prejudiciais importantes para toda a Comunidade](anexo-v/seccao-i-2.md)
 

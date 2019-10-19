@@ -4,11 +4,11 @@ a) Insectos, ácaros e nemátodos em qualquer fase do seu desenvolvimento
 
 1 - Acleris spp. (não europeias).
 
-1.1 — Agrilus anxius Gory.
+1.1 - Agrilus anxius Gory.
 
-1.2 — Agrilus planipennis Fairmaire.
+1.2 - Agrilus planipennis Fairmaire.
 
-1.3 — Anthonomus eugenii Cano.
+1.3 - Anthonomus eugenii Cano.
 
 2 - Amauromyza maculosa (Malloch).
 
@@ -18,11 +18,13 @@ a) Insectos, ácaros e nemátodos em qualquer fase do seu desenvolvimento
 
 4.1 - Anoplophora glabripennis (Motschulsky).
 
+4.2 - Aromia bungii (Faldermann).
+
 5 -  [Revogado].
 
 6 - Arrhenodes minutus Drury.
 
-6.1 - Bactericera cockerelli (Sulc.).
+6.1 – Bactericera cockerelli (Sulc.)
 
 7 - Bemisia tabaci Genn. (populações não europeias) vector de vírus, tais como:
 
@@ -48,9 +50,11 @@ b) Draeculacephala minerva Ball;
 
 c) Graphocephala atropunctata (Signoret).
 
-9 - (Revogado).
+9 - Choristoneura spp. (não europeias).
 
 10 - Conotrachelus nenuphar (Herbst).
+
+10.0 – Dendrolimus sibiricus Tschetverikov.
 
 10.1 - Diabrotica barberi Smith & Lawrence.
 
@@ -58,15 +62,17 @@ c) Graphocephala atropunctata (Signoret).
 
 10.3 - Diabrotica undecimpunctata undecimpunctata Mannerheim.
 
-10.4 - Diabrotica virgifera Le Conte.
+10.4 - Diabrotica virgifera zeae Krysan & Smith.
 
-10.5 — Diaphorina citri Kuway.
+10.5 - Diaphorina citri Kuway.
+
+10.6 - Grapholita packardi Zeller.
 
 11 - Heliothis zea (Boddie).
 
 11.1 - Hirschmanniella spp. com excepção de Hirschmanniella gracilis (de Man) Luc & Goodey.
 
-11.2 — Keiferia lycopersicella (Walsingham).
+11.2 - Keiferia lycopersicella (Walsingham).
 
 12 - Liriomyza sativae Blanchard.
 
@@ -80,15 +86,19 @@ c) Graphocephala atropunctata (Signoret).
 
 16.1 - Naupactus leucoloma Boheman.
 
+16.2 - Neoleucinodes elegantalis (Guenée).
+
+16.3 - Oemona hirta (Fabricius).
+
 17 - Premnotrypes spp. (não europeias).
 
 18 - Pseudopithyophthorus minutissimus (Zimmermann).
 
 19 - Pseudopithyophthorus pruinosus (Eichhoff).
 
-19.1 — Rhynchophorus palmarum (L.).
+19.1 – Rhynchophorus palmarum (L).
 
-19.2 — Saperda candida Fabricius.
+19.2 – Saperda candida Fabricius.
 
 20 - Scaphoideus luteolus (Van Duzee).
 
@@ -148,7 +158,7 @@ x) Rhagoletis ribicola Doane;
 
 z) Rhagoletis suavis (Loew).
 
-25.1 — Thaumatotibia leucotreta (Meyrick)
+25.1 – Thaumatotibia leucotreta (Meyrick).
 
 26 - Xiphinema americanum Cobb sensu lato (populações não europeias).
 
@@ -156,25 +166,27 @@ z) Rhagoletis suavis (Loew).
 
 b) Bactérias
 
-0.1 — Candidatus Liberibacter spp., agente causal da
+0.1 - Candidatus Liberibacter spp., agente causal da doença de Huanglongbing dos citrinos/enverdecimento dos citrinos.
 
-doença de Huanglongbing dos citrinos/enverdecimento
-
-dos citrinos.
-
-1 — [Revogado].
+1 -  [Revogado].
 
 2 — Xanthomonas citri pv. aurantifolii.
 
-2.1 — Xanthomonas citri pv., citri.
+2.1 - Xanthomonas citri pv., citri.
 
-c) Fungos:
+c) Fungos
 
 1 - Ceratocystis fagacearum (Bretz) Hunt.
 
 2 - Chrysomyxa arctostaphyli Dietel.
 
 3 - Cronartium spp. (não europeias).
+
+3.1 - Elsinoë australis Bitanc. & Jenk.
+
+3.2 - Elsinoë citricola X.L. Fan, R.W. Barreto & Crous.
+
+3.3 - Elsinoë fawcettii Bitanc. & Jenk.
 
 4 - Endocronartium spp. (não europeias).
 
@@ -194,7 +206,7 @@ c) Fungos:
 
 12 - Phoma andina Turkensteen.
 
-12.1 — Phyllosticta citricarpa (McAlpine) Van der Aa.
+12.1 – Phylosticta citricarpa (McAlpine) Van der Aa.
 
 13 — Phyllosticta solitaria Ellis & Everhart.
 
@@ -220,7 +232,7 @@ c) Arracacha virus B, estirpe oca;
 
 d) Potato black ringspot virus;
 
-e)  [Revogado].
+e) [Revogada]
 
 f) Potato virus T;
 
@@ -279,6 +291,8 @@ g) Florida tomato virus.
 e) Vegetais parasitas
 
 1 - Arceuthobium spp. (não europeias).
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 137/2017 - Diário da República n.º 215/2017, Série I de 2017-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2017-114163923), em vigor a partir de 2017-11-09
 
