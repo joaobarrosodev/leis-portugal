@@ -7,7 +7,9 @@
 | E 102 | Tartarazina |
 | E 104 | Amarelo de quinoleína |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S |
-| E 120 | Cochonilha, ácido carmínico, carminas |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1472) |  |
+| E 120 | Ácido carmínico, carmina |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 122 | Azorubina, carmosina |
 | E 123 | Amarante |
 | E 124 | Ponceau 4R, vermelho cochonilha A |
@@ -19,7 +21,7 @@
 | E 140 | Clorofilas e clorofilinas |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas |
 | E 142 | Verde S |
-| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/d2d0104a-ba33-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0019) |
+| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/95c8f582-fa55-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#E0019) |
 | E 150b | Caramelo sulfítico cáustico |
 | E 150c | Caramelo de amónia |
 | E 150d | Caramelo sulfítico de amónia |
@@ -34,7 +36,7 @@
 | E 160d | Licopeno |
 | E 160e | Beta-apo-8′-carotenal (C 30) |
 | E 161b | Luteína |
-| E 161g | Cantaxantina [(^1^)](http://publications.europa.eu/resource/cellar/d2d0104a-ba33-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0020) |
+| E 161g | Cantaxantina [(^1^)](http://publications.europa.eu/resource/cellar/95c8f582-fa55-11e9-8c1f-01aa75ed71a1.0019.03/DOC_1#E0020) |
 | E 162 | Vermelho de beterraba, betanina |
 | E 163 | Antocianinas |
 | E 170 | Carbonato de cálcio |

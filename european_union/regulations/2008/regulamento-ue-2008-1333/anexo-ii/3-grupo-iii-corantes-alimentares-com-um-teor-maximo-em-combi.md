@@ -5,8 +5,9 @@
 | E 100 | Curcumina |
 | E 102 | Tartarazina |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |
+| [▼M81](http://publications.europa.eu/resource/celex/32018R1472) |  |
+| E 120 | Ácido carmínico, carmina |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
-| E 120 | Cochonilha, ácido carmínico, carminas |
 | E 122 | Azorubina, carmosina |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
