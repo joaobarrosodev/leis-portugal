@@ -16,12 +16,28 @@ e) A emissão de pareceres sobre medidas de autoproteção;
 
 f) [Revogada];
 
-g) O registo referido no n.º 3 do artigo 16.º;
+g) O registo referido no n.º 2 do artigo 15.º-A;
 
 h) O processo de registo de entidades que exerçam a atividade de comercialização de equipamentos e sistemas de SCIE, a sua instalação e manutenção;
 
 i) O registo referido no n.º 2 do artigo 30.º
 
-3 - As taxas correspondem ao custo efectivo dos serviços prestados.
+3 - Os serviços prestados pelos municípios, no âmbito do presente decreto-lei, estão sujeitos a taxas.
+
+4 - Para efeitos do disposto no número anterior, consideram-se serviços prestados pelos municípios, nomeadamente:
+
+a) A emissão de pareceres sobre as condições de SCIE;
+
+b) A realização de vistorias sobre as condições de SCIE;
+
+c) A realização de inspeções regulares sobre as condições de SCIE;
+
+d) A emissão de pareceres sobre medidas de autoproteção;
+
+5 - As taxas correspondem ao custo efectivo dos serviços prestados.
+
+6 - A cobrança coerciva das taxas provenientes da falta de pagamento das taxas faz-se através de processo de execução fiscal, servindo de título executivo a certidão passada pela entidade que prestar os serviços.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 123/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/lei/123-2019-125468543), em vigor a partir de 2019-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

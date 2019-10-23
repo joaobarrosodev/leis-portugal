@@ -12,12 +12,14 @@ a) Espaços em anfiteatro, onde a diferença de cotas pode corresponder à médi
 
 b) Plataformas de embarque afetas à utilização-tipo VIII.
 
-3 - A afetação dos espaços interiores de um edifício a locais de risco C, desde que os mesmos possuam volume superior a 600 m3, ou carga de incêndio modificada superior a 20 000 MJ, ou potência instalada dos seus equipamentos elétricos e eletromecânicos superior a 250 kW, ou alimentados a gás superior a 70 kW, ou serem locais de pintura ou aplicação de vernizes em oficinas, ou constituírem locais de produção, depósito, armazenagem ou manipulação de líquidos inflamáveis em quantidade superior a 100 l, atribui a esses espaços a classificação de locais de risco C agravado, devendo respeitar as seguintes regras:
+3 - A afetação dos espaços interiores de um edifício a locais de risco C, desde que os mesmos possuam volume superior a 600 m3, ou carga de incêndio modificada superior a 20 000 MJ, ou potência instalada dos seus equipamentos elétricos e eletromecânicos superior a 250 kW, ou alimentados a gás superior a 70 kW, ou constituam locais de produção, depósito, armazenagem ou manipulação de líquidos inflamáveis em quantidade superior a 100 l, atribui a esses espaços a classificação de locais de risco C agravado, devendo respeitar as seguintes regras:
 
 a) Situar-se, sempre que possível, ao nível do plano de referência e na periferia do edifício;
 
 b) Não comunicar diretamente com locais de risco D, E ou F, nem com vias verticais de evacuação que sirvam outros espaços do edifício.
 
 4 - A afetação dos espaços interiores de um edifício a locais de risco D e E deve assegurar que os mesmos se situem ao nível ou acima do piso de saída para local seguro no exterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 123/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/lei/123-2019-125468543), em vigor a partir de 2019-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

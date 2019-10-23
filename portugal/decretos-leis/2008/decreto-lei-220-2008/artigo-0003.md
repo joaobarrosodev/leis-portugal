@@ -24,12 +24,14 @@ a) Os estabelecimentos prisionais e os espaços classificados de acesso restrito
 
 b) Os paióis de munições ou de explosivos e as carreiras de tiro.
 
-3 - Estão apenas sujeitas ao regime de segurança em matéria de acessibilidade dos meios de socorro e de disponibilidade de água para combate a incêndio, aplicando-se nos demais aspetos os respetivos regimes específicos, as instalações que não disponham de legislação específica ou que dispondo de legislação específica a mesma não contemple as referidas matérias.
+3 - Estão ainda sujeitas ao regime jurídico de segurança contra incêndio em edifícios, em matéria de acessibilidade dos meios de socorro e de disponibilidade de água para combate a incêndio, os edifícios ou recintos que estejam fora do âmbito de aplicação do presente decreto-lei e legislação complementar, mas cuja legislação específica não contemple aquelas matérias.
 
 4 - Nos edifícios de habitação, excetuam-se do disposto no n.º 1, os espaços interiores de cada habitação, onde se aplicam as condições de segurança das instalações técnicas e demais exceções previstas no regulamento técnico.
 
 5 - Quando o cumprimento das normas de segurança contra incêndio nos imóveis classificados ou em vias de classificação se revele lesivo dos mesmos ou sejam de concretização manifestamente desproporcionada, são adotadas as medidas de autoproteção adequadas, após parecer da ANPC.
 
 6 - Às entidades responsáveis pelos edifícios e recintos referidos no n.º 2 incumbe promover a adoção das medidas de segurança mais adequadas a cada caso, ouvida a ANPC, sempre que entendido conveniente.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 123/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/lei/123-2019-125468543), em vigor a partir de 2019-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202)

@@ -40,6 +40,8 @@
 
 [Artigo 15.º — Condições técnicas de SCIE](artigo-0015.md)
 
+[Artigo 15.º-A — Projetos de SCIE e medidas de autoproteção](artigo-0015-a.md)
+
 [Artigo 16.º — Projetos de SCIE e medidas de autoproteção](artigo-0016.md)
 
 [Artigo 17.º — Operações urbanísticas](artigo-0017.md)

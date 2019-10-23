@@ -208,7 +208,7 @@ Normas: EN 13501-4; EN 1363-1, 2; ENV 1363-3; EN 1366-2, 8, 10; EN 12101-8
 
 (ver documento original)
 
-Aplicação: Barreiras anti-fumo
+Aplicação: Barreiras antifumo
 
 Normas: EN 13501-4; EN 1363-1, 2; EN 12101-1
 
@@ -225,5 +225,7 @@ Aplicação: Exaustores naturais de fumo e de calor
 Normas: EN 13501-4; EN 1363-1; EN 12101-2
 
 (ver documento original)
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 123/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/lei/123-2019-125468543), em vigor a partir de 2019-10-23
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

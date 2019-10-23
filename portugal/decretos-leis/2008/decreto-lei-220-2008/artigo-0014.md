@@ -2,12 +2,14 @@
 
 No caso de edifícios e recintos novos, quando, comprovadamente, as disposições do regulamento técnico referido no artigo 15.º sejam desadequadas face às grandes dimensões em altimetria ou planimetria ou às suas características de funcionamento, ou de exploração ou construtivas, tais edifícios e recintos ou as suas frações são classificados de perigosidade atípica e ficam sujeitos a soluções de SCIE que, cumulativamente:
 
-a) Sejam objeto de fundamentação adequada baseada em métodos de análise de risco que venham a ser reconhecidos pela ANPC ou em métodos de ensaio ou modelos de cálculo ou seja baseada em novas tecnologias ou em tecnologias não previstas no presente decreto-lei, cujo desempenho ao nível da SCIE seja devidamente justificado, no âmbito das disposições construtivas ou dos sistemas e equipamentos de segurança;
+a) Sejam devidamente fundamentadas pelo autor do projeto, com base em métodos de análise de risco que venham a ser reconhecidos pela ANEPC ou em métodos de ensaio ou em modelos de cálculo, ou com base em novas tecnologias ou em tecnologias não previstas na presente legislação, cujo desempenho ao nível da SCIE seja devidamente justificado, no âmbito das disposições construtivas ou dos sistemas e equipamentos de segurança;
 
-b) Revogada;
+b) (Revogada);
 
 c) Sejam explicitamente referidas como não conformes no termo de responsabilidade do autor do projecto;
 
-d) Sejam aprovadas pela ANPC.
+d) Sejam aprovadas pela ANEPC, ou pelos órgãos executivos dos municípios, quando da 1.ª categoria de risco.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 123/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/lei/123-2019-125468543), em vigor a partir de 2019-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23

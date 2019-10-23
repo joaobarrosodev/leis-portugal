@@ -20,7 +20,7 @@ ii) As atividades nele exercidas ou os produtos, materiais e equipamentos que co
 
 c) Local de risco C - local que apresenta riscos particulares agravados de eclosão e de desenvolvimento de incêndio devido, quer às atividades nele desenvolvidas, quer às características dos produtos, materiais ou equipamentos nele existentes, designadamente à carga de incêndio modificada, à potência útil e à quantidade de líquidos inflamáveis e, ainda, ao volume dos compartimentos. Sempre que o local de risco C se encontre numa das condições referidas no n.º 3 do artigo 11.º, designa-se como local de risco C agravado;
 
-d) Local de risco D - local de um estabelecimento com permanência de pessoas acamadas ou destinado a receber crianças com idade inferior a seis anos ou pessoas limitadas na mobilidade ou nas capacidades de perceção e reação a um alarme;
+d) Local de risco D - local de um estabelecimento com permanência de pessoas acamadas ou destinado a receber crianças com idade não superior a 3 anos ou pessoas limitadas na mobilidade ou nas capacidades de perceção e reação a um alarme;
 
 e) Local de risco E - local de um estabelecimento destinado a dormida, em que as pessoas não apresentem as limitações indicadas nos locais de risco D;
 
@@ -72,7 +72,7 @@ b) Enfermarias ou grupos de enfermarias e respetivas circulações horizontais e
 
 c) Salas de estar, de refeições e de outras atividades ou grupos dessas salas e respetivas circulações horizontais exclusivas, destinadas a pessoas idosas ou doentes em locais afetos à utilização-tipo V;
 
-d) Salas de dormida, de refeições e de outras atividades destinadas a crianças com idade inferior a 6 anos ou grupos dessas salas e respetivas circulações horizontais exclusivas, em locais afetos à utilização-tipo IV;
+d) Salas de dormida, de refeições e de outras atividades destinadas a crianças com idade não superior a 3 anos ou grupos dessas salas e respetivas circulações horizontais exclusivas, em locais afetos à utilização-tipo iv;
 
 e) Locais destinados ao ensino especial de deficientes.
 
@@ -101,5 +101,7 @@ e) Centros de processamento e armazenamento de dados informáticos de serviços 
 f) Postos de segurança, definidos no presente decreto-lei e portarias complementares;
 
 g) Centrais de bombagem para serviço de incêndio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 123/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/lei/123-2019-125468543), em vigor a partir de 2019-10-23
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 224/2015 - Diário da República n.º 198/2015, Série I de 2015-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/224-2015-70497202), em vigor a partir de 2015-11-23
