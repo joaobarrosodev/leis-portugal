@@ -5,3 +5,5 @@
 2 - O disposto no número anterior não se aplica às operações executadas exclusivamente com recurso a um procedimento de contratação pública, nem às operações abrangidas por regras de auxílios estatais.
 
 3 - De forma a garantir a equidade de tratamento dos beneficiários, o aviso de abertura da candidatura especifica obrigatoriamente as premissas a observar pela autoridade de gestão na aprovação do orçamento prévio e dos resultados a alcançar, de cuja concretização, devidamente demonstrada, depende o pagamento da operação aprovada.
+
+> Revogado pelo/a Artigo 3.º do/a [Portaria n.º 382/2019 - Diário da República n.º 204/2019, Série I de 2019-10-23](https://diariodarepublica.pt/dr/detalhe/portaria/382-2019-125603194), em vigor a partir de 2019-10-24
