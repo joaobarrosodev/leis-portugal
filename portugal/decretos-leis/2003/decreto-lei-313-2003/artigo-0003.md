@@ -11,3 +11,5 @@
 5 - Depois de identificado o animal, o médico veterinário deve preencher a ficha de registo, sem rasuras e em triplicado, e apor a etiqueta com o número de identificação alfanumérico do animal no respectivo boletim sanitário, bem como no original, duplicado e triplicado da ficha de registo.
 
 6 - O original e o duplicado da ficha de registo são entregues ao detentor do animal, permanecendo o triplicado na posse do médico veterinário que procedeu à identificação.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 82/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2019-122728684), em vigor a partir de 2019-10-25

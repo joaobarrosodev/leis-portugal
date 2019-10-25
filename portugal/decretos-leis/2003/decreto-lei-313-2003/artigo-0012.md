@@ -19,3 +19,5 @@ g) Proceder à identificação e registo no prazo de 30 dias a contar da introdu
 h) Fornecer à autoridade competente e às entidades fiscalizadoras, a pedido destas, todas as informações relativas à identificação, registo, origem, movimento, detenção e cedência de qualquer animal que detenha ou tenha detido;
 
 i) Comunicar à junta de freguesia da área da sua residência ou sede a posse de qualquer animal identificado que tenham encontrado na via pública ou em qualquer outro local.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 82/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2019-122728684), em vigor a partir de 2019-10-25

@@ -21,5 +21,3 @@ Foram ouvidos os órgãos de governo próprio das Regiões Autónomas, a Associa
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Alterado pelo/a [Lei n.º 49/2007 - Diário da República n.º 168/2007, Série I de 2007-08-31](https://diariodarepublica.pt/dr/detalhe/lei/49-2007-641156), em vigor a partir de 2007-09-05

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-12-17 | Decreto-Lei n.º 313/2003 |
 | 2007-09-05 | Lei n.º 49/2007 |
+| 2019-10-25 | Decreto-Lei n.º 82/2019 |

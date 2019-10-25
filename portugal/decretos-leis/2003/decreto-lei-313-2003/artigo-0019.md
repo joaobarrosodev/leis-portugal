@@ -15,3 +15,5 @@ d) A inobservância das regras previstas para a introdução no mercado e comerc
 e) A criação de obstáculos ou não permissão da verificação da identificação do animal.
 
 3 - A tentativa e a negligência são sempre punidas.
+
+> Revogado pelo/a Artigo 31.º do/a [Decreto-Lei n.º 82/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2019-122728684), em vigor a partir de 2019-10-25
