@@ -36,6 +36,10 @@ i) Apresentar-se ao veterinário municipal da área em que se encontra, o qual p
 
 ii) Sem prejuízo do disposto no n.º 3 do artigo 19.º, proceder à esterilização do animal ou animais, no prazo de 15 dias, remetendo o comprovativo daquela intervenção à direcção de serviços veterinários da respectiva área, no prazo máximo de 15 dias após a realização da mesma, a qual dá conhecimento ao médico veterinário do ponto de entrada.
 
+5 - Sem prejuízo do disposto nos n.os 1 e 2, os cães que sejam classificados como potencialmente perigosos, provenientes de um Estado-Membro ou de um país terceiro, tendo em vista a reprodução, devem ser registados no SIAC, no prazo de 10 dias após a entrada no território nacional em nome do titular que figure no Passaporte do Animal de Companhia ou no certificado sanitário respetivo.
+
+> Alterado pelo/a Artigo 28.º do/a [Decreto-Lei n.º 82/2019 - Diário da República n.º 121/2019, Série I de 2019-06-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2019-122728684), em vigor a partir de 2019-10-25
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 110/2015 - Diário da República n.º 166/2015, Série I de 2015-08-26](https://diariodarepublica.pt/dr/detalhe/lei/110-2015-70114079), em vigor a partir de 2015-10-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 46/2013 - Diário da República n.º 127/2013, Série I de 2013-07-04](https://diariodarepublica.pt/dr/detalhe/lei/46-2013-497605), em vigor a partir de 2013-08-03
