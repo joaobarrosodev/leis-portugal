@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-09-20 | Portaria n.º 325-A/2019 |
+| 2019-10-26 | Portaria n.º 387-A/2019 |

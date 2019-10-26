@@ -194,6 +194,8 @@
 
 [Artigo 80.º — Entrada em vigor](artigo-0080.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Dotação orçamental global do PAN 2020-2022](anexo-i/anexo.md)
 
 [Anexo II — Níveis de afetação do técnico - Ação 1.1, «Serviços de assistência técnica aos apicultores»](anexo-ii/anexo.md)
