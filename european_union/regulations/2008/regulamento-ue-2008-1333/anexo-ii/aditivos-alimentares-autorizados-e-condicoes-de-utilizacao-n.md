@@ -1755,7 +1755,6 @@
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 200-203 | Ácido sórbico – sorbatos | 2 000 | (1) (2) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 12 000 | (1) (4) |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
 | E 450 (ix) | Di-hidrogenodifosfato de magnésio | 12 000 | (4)(81) |  |  |

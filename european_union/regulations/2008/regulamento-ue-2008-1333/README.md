@@ -54,3 +54,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-10-29 | REGULAMENTO (UE) 2018/1461 e mais 2 atos |
 | 2019-06-18 | REGULAMENTO (UE) 2019/800 DA COMISSÃO de 17 de maio de 2019 e mais 2 atos |
 | 2019-10-23 | REGULAMENTO (UE) 2018/1472 |
+| 2019-10-28 | M87 |
