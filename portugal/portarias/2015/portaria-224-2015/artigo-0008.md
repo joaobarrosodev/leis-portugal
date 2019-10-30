@@ -1,25 +1,15 @@
 ###### Artigo 8.º — Prescrição excecional por via manual
 
-1 - A prescrição de medicamentos pode, excecionalmente, realizar-se por via manual nas seguintes situações:
+1 - A prescrição de medicamentos pode, excecionalmente, realizar-se por via manual nas situações de falência do sistema informático, de indisponibilidade da prescrição através de dispositivos móveis, ou nas situações de prescrição em que o utente não tenha a possibilidade de receber a prescrição desmaterializada ou de a materializar.
 
-a) Falência do sistema informático;
+2 - O Centro de Controlo e Monitorização do SNS procede ao registo dos prescritores que efetuam a prescrição excecional por via manual, comunicando, com uma regularidade trimestral, a listagem dos prescritores em causa à respetiva Ordem Profissional.
 
-b) Inadaptação fundamentada do prescritor, previamente confirmada e validada anualmente pela respetiva Ordem profissional;
+3 - A não verificação da situação de exceção não constitui motivo de recusa de pagamento da comparticipação do Estado à farmácia.
 
-c) Prescrição ao domicílio;
+4 - Os procedimentos a adotar nos casos previstos no n.º 1 são definidos e publicados pela SPMS, E. P. E., na sua página eletrónica.
 
-d) Outras situações até um máximo de 40 receitas médicas por mês.
+> Nota: [Artigo 3.º, Portaria n.º 390/2019 - Diário da República n.º 208/2019, Série I de 2019-10-29](https://diariodarepublica.pt/dr/detalhe/portaria/390-2019-125781753) A alteração introduzida pela presente portaria só é aplicável, aos prescritores que se encontrem devidamente referenciados pelas respetivas Ordens Profissionais como inadaptados aos sistemas de informação e prescrição eletrónica, a partir de 31 de março de 2020.
 
-2 - A exceção prevista na alínea c) do número anterior não é aplicável a locais de prescrição em lares de idosos.
-
-3 - Para efeitos do n.º 1, o prescritor deve assinalar, em local próprio da receita médica, a alínea aplicável.
-
-4 - A Ordem profissional do prescritor será notificada das irregularidades de prescrição sempre que sejam detetadas prescrições por via manual realizadas ao abrigo da alínea b) do n.º 1 sem a confirmação ali prevista.
-
-5 - A não verificação da situação de exceção não constitui motivo de recusa de pagamento da comparticipação do Estado à farmácia.
-
-6 - A SPMS, E. P. E., em conjunto com as Ordem profissionais, deve implementar medidas que permitam a eliminação progressiva da prescrição manual, nomeadamente, através do apoio de consultoria técnica e formação necessárias à adaptação dos prescritores aos softwares de prescrição.
-
-7 - As instituições do SNS devem garantir a adequada formação dos prescritores de forma a eliminar situações de inadaptação informática.
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 390/2019 - Diário da República n.º 208/2019, Série I de 2019-10-29](https://diariodarepublica.pt/dr/detalhe/portaria/390-2019-125781753), em vigor a partir de 2019-10-30
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 284-A/2016 - Diário da República n.º 212/2016, 1º Suplemento, Série I de 2016-11-04](https://diariodarepublica.pt/dr/detalhe/portaria/284-a-2016-75660778), em vigor a partir de 2016-11-05
