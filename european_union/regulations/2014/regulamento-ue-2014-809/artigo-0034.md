@@ -16,7 +16,9 @@ Para efeitos do artigo 31.º, os Estados-Membros devem assegurar a representativ
 
 Os beneficiários adicionais a submeter a controlos no local para efeitos do artigo 31.º, n.º 3, primeiro parágrafo, devem ser selecionados com base numa análise de risco.
 
-3. Para efeitos dos artigos 32.º e 33.º, devem ser selecionados aleatoriamente entre 20 % e 25 % do número mínimo de beneficiários a submeter a controlos no local e, se for aplicável o artigo 32.º, n.º 2-A, 100 % dos coletivos e entre 20 % e 25 % dos compromissos a submeter a controlos no local. Os restantes beneficiários e compromissos a submeter a controlos no local devem ser selecionados com base numa análise de risco.
+Se a autoridade competente decidir aplicar a opção prevista no artigo 40.º-A, n.º 4, ou no artigo 70.º-A, n.º 3, as conclusões dos controlos por monitorização no exercício anterior devem ser tidas em conta na análise de risco referida no segundo parágrafo, alínea d).
+
+3. [**►M8**](http://publications.europa.eu/resource/celex/32019R1804) Para efeitos dos artigos 32.º e 33.°, devem ser selecionados aleatoriamente entre 20% e 25% do número mínimo de beneficiários a submeter a controlos no local e, se for aplicável o artigo 32.º, n.º 2-A, 100% dos coletivos e entre 20% e 25% dos compromissos a submeter a controlos no local. Os restantes beneficiários e compromissos a submeter a controlos no local devem ser selecionados com base numa análise de risco. Se a autoridade competente decidir aplicar a opção prevista no artigo 40.º-A, n.º 4, ou no artigo 70.º-A, n.º 3, as conclusões dos controlos por monitorização no exercício anterior devem ser tidas em conta na análise de risco.**◄**
 
 Para efeitos dos artigos 32.º e 33.º, a parte aleatória da amostra pode ainda incluir os beneficiários já selecionados aleatoriamente em conformidade com o n.º 2, alíneas a), b) e c), ou os outros beneficiários selecionados aleatoriamente em conformidade com o artigo 26.º, n.º 4, segundo parágrafo, ou ambos. O número de tais beneficiários na amostra de controlo não pode exceder a proporção dos mesmos na população de controlo.
 
@@ -34,7 +36,7 @@ a) Determinando a pertinência de cada fator de risco;
 
 b) Comparando os resultados no que diz respeito à diferença entre a superfície declarada e a superfície determinada da amostra baseada no risco e da amostra selecionada aleatoriamente ou comparando os resultados no que diz respeito à diferença entre os animais declarados e os animais determinados da amostra baseada no risco e da amostra selecionada aleatoriamente;
 
-c) Tendo em conta a situação específica e, se for caso disso, a evolução dos fatores de risco relevantes no Estado-Membro»;
+c) Tendo em conta a situação específica e, se for caso disso, a evolução dos fatores de risco relevantes no Estado-Membro;
 
 d) Tendo em conta a natureza do incumprimento que determina um aumento da taxa de controlo, em conformidade com o artigo 35.º.
 

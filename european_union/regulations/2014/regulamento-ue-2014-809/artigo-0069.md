@@ -1,6 +1,6 @@
 ###### Artigo 69.º — Seleção da amostra de controlo
 
-1. A seleção da amostra de explorações para controlo, em conformidade com o artigo 68.º, deve basear-se, se for caso disso, numa análise de risco segundo a legislação aplicável ou numa análise de risco adequada aos requisitos ou normas. A análise de risco pode ser efetuada ao nível de uma exploração individual ou ao nível de categorias de explorações ou zonas geográficas.
+1. [**►M8**](http://publications.europa.eu/resource/celex/32019R1804) A seleção da amostra de explorações para controlo, em conformidade com o artigo 68.º, deve basear-se, se for caso disso, numa análise de risco segundo a legislação aplicável ou numa análise de risco adequada aos requisitos ou normas. A análise de risco pode ser efetuada ao nível de uma exploração individual ou ao nível de categorias de explorações ou zonas geográficas. Se a autoridade competente decidir aplicar a opção prevista no artigo 40.º-A, n.º 4, ou no artigo 70.º-A, n.º 3, do presente regulamento, as conclusões dos controlos por monitorização no exercício anterior devem ser tidas em conta na análise de risco.**◄**
 
 A análise de risco pode ter em conta um dos seguintes elementos, ou ambos:
 
