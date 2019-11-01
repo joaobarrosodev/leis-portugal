@@ -10,6 +10,10 @@
 
 5 - Nas situações em que o beneficiário esteja a receber subsídio de desemprego parcial e o contrato de trabalho a tempo parcial cesse após o termo do período de concessão daquele subsídio sem que tenha sido adquirido novo direito a prestações de desemprego, mantém-se o acesso ao subsídio social de desemprego subsequente desde que se encontre preenchida a condição de recursos.
 
+6 - Sem prejuízo da aplicação de outros prazos de garantia, os beneficiários podem aceder ao subsídio social de desemprego nos termos do n.º 4 do artigo 22.º uma vez em cada dois anos a contar da data de cessação do subsídio social de desemprego atribuído naqueles termos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 153/2019 - Diário da República n.º 200/2019, Série I de 2019-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/153-2019-125417313), em vigor a partir de 2019-11-01
+
 > Alterado pelo/a Artigo 170.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 64/2012 - Diário da República n.º 54/2012, Série I de 2012-03-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2012-553468), em vigor a partir de 2012-04-01
