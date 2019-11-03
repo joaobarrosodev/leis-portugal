@@ -33,3 +33,5 @@ d) Utilizar os serviços de acordo com as regras estabelecidas;
 e) Pagar os encargos que derivem da prestação dos cuidados de saúde, quando for caso disso.
 
 3 - Relativamente a menores e incapazes, a lei deve prever as condições em que os seus representantes legais podem exercer os direitos que lhes cabem, designadamente o de recusarem a assistência, com observância dos princípios constitucionalmente definidos.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03

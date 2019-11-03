@@ -9,3 +9,5 @@
 4 - Cada concelho constitui uma área de saúde, mas podem algumas localidades ser incluídas em áreas diferentes das dos concelhos a que pertençam quando se verifique que tal é indispensável para tornar mais rápida e cómoda a prestação dos cuidados de saúde.
 
 5 - As grandes aglomerações urbanas podem ter organização de saúde própria a estabelecer em lei, tomando em conta as respectivas condições demográficas e sanitárias.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03

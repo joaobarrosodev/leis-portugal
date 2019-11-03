@@ -19,3 +19,5 @@ e) Proceder à requisição de serviços, estabelecimentos e profissionais de sa
 4 - As funções de autoridade de saúde são independentes das de natureza operativa dos serviços de saúde e são desempenhadas por médicos, preferencialmente da carreira de saúde pública.
 
 5 - Das decisões das autoridades de saúde há sempre recurso hierárquico e contencioso nos termos da lei.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03

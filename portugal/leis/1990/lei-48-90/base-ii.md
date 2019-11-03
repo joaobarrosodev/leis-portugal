@@ -21,3 +21,5 @@ h) É incentivada a educação das populações para a saúde, estimulando nos i
 i) É estimulada a formação e a investigação para a saúde, devendo procurar-se envolver os serviços, os profissionais e a comunidade.
 
 2 - A política de saúde tem carácter evolutivo, adaptando-se permanentemente às condições da realidade nacional, às suas necessidades e aos seus recursos.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03

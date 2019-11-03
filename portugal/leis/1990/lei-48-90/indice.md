@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
+
 [Base I — Princípios gerais](base-i.md)
 
 [Base II — Política de saúde](base-ii.md)
@@ -27,6 +29,8 @@
 [Base XI — Defesa sanitária das fronteiras](base-xi.md)
 
 ### Capítulo II — Das entidades prestadoras dos cuidados de saúde em geral
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
 
 [Base XII — Sistema de saúde](base-xii.md)
 
@@ -53,6 +57,8 @@
 [Base XXIII — Outras actividades complementares](base-xxiii.md)
 
 ### Capítulo III — Do Serviço Nacional de Saúde
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
 
 [Base XXIV — Características](base-xxiv.md)
 
@@ -82,6 +88,8 @@
 
 ### Capítulo IV — Das iniciativas particulares de saúde
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
+
 [Base XXXVII — Apoio ao sector privado](base-xxxvii.md)
 
 [Base XXXVIII — Instituições particulares de solidariedade social com objectivos de saúde](base-xxxviii.md)
@@ -95,6 +103,8 @@
 [Base XLII — Seguros de saúde](base-xlii.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
 
 [Base XLIII — Regulamentação](base-xliii.md)
 

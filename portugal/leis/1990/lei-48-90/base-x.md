@@ -9,3 +9,5 @@
 4 - Em particular, Portugal defende o progressivo incremento da acção comunitária visando a melhoria da saúde pública, especialmente nas regiões menos favorecidas e no quadro do reforço da coesão económica e social fixado pelo Acto Único Europeu.
 
 5 - É estimulada a cooperação com outros países, no âmbito da saúde, em particular com os países africanos de língua oficial portuguesa.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03

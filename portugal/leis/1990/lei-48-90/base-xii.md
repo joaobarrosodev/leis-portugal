@@ -11,3 +11,5 @@
 5 - Tendencialmente, devem ser adoptadas as mesmas regras no pagamento de cuidados e no financiamento de unidades de saúde da rede nacional da prestação de cuidados de saúde.
 
 6 - O controlo de qualidade de toda a prestação de cuidados de saúde está sujeito ao mesmo nível de exigência.
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
