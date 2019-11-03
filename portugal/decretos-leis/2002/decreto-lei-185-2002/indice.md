@@ -4,6 +4,8 @@
 
 ### Capítulo I — Princípios gerais
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
+
 [Artigo 1.º — Âmbito](artigo-0001.md)
 
 [Artigo 2.º — Objecto](artigo-0002.md)
@@ -20,7 +22,11 @@
 
 ### Capítulo II — Contrato de gestão
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
 
 [Artigo 8.º — Objecto](artigo-0008.md)
 
@@ -37,6 +43,8 @@
 [Artigo 14.º — Programa do procedimento e caderno de encargos](artigo-0014.md)
 
 #### Secção II — Direitos e deveres dos contratantes
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
 
 [Artigo 15.º — Poderes da entidade pública contratante](artigo-0015.md)
 
@@ -58,11 +66,15 @@
 
 #### Secção III — Modificações do contrato
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
+
 [Artigo 24.º — Modificações objectivas](artigo-0024.md)
 
 [Artigo 25.º — Modificações subjectivas e subcontratação](artigo-0025.md)
 
 #### Secção IV — Não cumprimento e extinção
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
 
 [Artigo 26.º — Multas](artigo-0026.md)
 
@@ -82,6 +94,8 @@
 
 ### Capítulo III — Outros instrumentos contratuais
 
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
+
 [Artigo 34.º — Remissão](artigo-0034.md)
 
 [Artigo 35.º — Contrato de prestação de serviços](artigo-0035.md)
@@ -89,6 +103,8 @@
 [Artigo 36.º — Contrato de colaboração](artigo-0036.md)
 
 ### Capítulo IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 3.º do/a [Lei n.º 95/2019 - Diário da República n.º 169/2019, Série I de 2019-09-04](https://diariodarepublica.pt/dr/detalhe/lei/95-2019-124417108), em vigor a partir de 2019-11-03
 
 [Artigo 37.º — Actividade reguladora](artigo-0037.md)
 
