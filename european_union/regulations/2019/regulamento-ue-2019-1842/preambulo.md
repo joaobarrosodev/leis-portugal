@@ -1,0 +1,37 @@
+de 31 de outubro de 2019
+
+que estabelece normas de aplicação da Diretiva 2003/87/CE do Parlamento Europeu e do Conselho no respeitante a novas disposições relativas aos ajustamentos na atribuição de licenças de emissão a título gratuito devido a alterações do nível de atividade
+
+A COMISSÃO EUROPEIA,
+
+Tendo em conta o Tratado sobre o Funcionamento da União Europeia,
+
+Tendo em conta a Diretiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de outubro de 2003, relativa à criação de um sistema de comércio de licenças de emissão de gases com efeito de estufa na União e que altera a Diretiva 96/61/CE do Conselho [([^1])](http://publications.europa.eu/resource/cellar/9e6c8cd2-fecf-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntr1-L_2019282PT.01002001-E0001), nomeadamente o artigo 10.º-A, n.º 21,
+
+Considerando o seguinte:
+
+(1) A Diretiva 2003/87/CE cria um sistema de comércio de licenças de emissão de gases com efeito de estufa na União a fim de promover a redução das emissões desses gases em condições que ofereçam uma boa relação custo‑eficácia e sejam economicamente eficientes. No seu artigo 10.º-A, a diretiva prevê a atribuição transitória de licenças de emissão a título gratuito.
+
+(2) O Regulamento Delegado (UE) 2019/331 da Comissão [([^2])](http://publications.europa.eu/resource/cellar/9e6c8cd2-fecf-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntr2-L_2019282PT.01002001-E0002) estabelece as regras transitórias da União relativas à atribuição harmonizada de licenças de emissão a título gratuito nos termos do artigo 10.º-A da Diretiva 2003/87/CE durante o quarto período de comércio de licenças de emissão (2021 a 2030).
+
+(3) Em conformidade com o artigo 10.º-A, n.º 20, da Diretiva 2003/87/CE, a quantidade de licenças de emissão atribuídas a título gratuito às instalações cujas operações, avaliadas com base numa média móvel de dois anos, tenham aumentado ou diminuído mais de 15%, em comparação com os níveis históricos de atividade, deve ser ajustada de forma simétrica. Uma vez que, em conformidade com o artigo 10.º do Regulamento Delegado (UE) 2019/331, as instalações estão divididas em subinstalações, para ajustar quantidades de licenças de emissão atribuídas, devido a alterações de atividade, as alterações em causa devem ser comparadas com os níveis históricos de atividade a nível das subinstalações.
+
+(4) É necessário recolher dados de elevada qualidade e verificados de forma independente para se proceder aos ajustamentos de quantidades de licenças de emissão atribuídas a título gratuito. Deve assegurar-se coerência quanto à exatidão e à qualidade dos dados monitorizados e comunicados para determinar as quantidades de licenças de emissão a atribuir a título gratuito. Para esse efeito, devem ser estabelecidas normas específicas para a comunicação dos níveis de atividade das subinstalações, tendo em conta as disposições aplicáveis do Regulamento Delegado (UE) 2019/331. Os dados recolhidos junto dos operadores em conformidade com essas normas devem refletir as operações efetivas das subinstalações.
+
+(5) Os operadores devem comunicar anualmente os dados necessários. Esses dados devem ser monitorizados em conformidade com os requisitos de monitorização estabelecidos no artigo 8.º do Regulamento Delegado (UE) 2019/331.
+
+(6) Para assegurar coerência entre a verificação dos relatórios anuais sobre as emissões, nos termos do artigo 15.º da Diretiva 2003/87/CE, e os dados relativos ao nível de atividade, bem como para tirar proveito de eventuais sinergias, é conveniente utilizar o quadro jurídico estabelecido pelas medidas adotadas em conformidade com o Regulamento de Execução (UE) 2018/2067 da Comissão [([^3])](http://publications.europa.eu/resource/cellar/9e6c8cd2-fecf-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntr3-L_2019282PT.01002001-E0003).
+
+(7) A fim de evitar manipulações ou abusos do sistema de ajustamento das quantidades atribuídas, de evitar encargos administrativos desnecessários e de assegurar que as alterações das quantidades atribuídas são efetuadas de forma eficaz, não discriminatória e uniforme, devem aplicar-se novas disposições aos ajustamentos na atribuição de licenças de emissão a título gratuito a subinstalações se o nível de atividade tiver aumentado ou diminuído mais de 15%, em comparação com o nível histórico de atividade. O nível médio de atividade deve ser definido como a média aritmética dos níveis de atividade anuais de dois anos civis de funcionamento completos. O primeiro ano utilizado no cálculo do nível médio de atividade deve ser o primeiro ano de cada período de atribuição. Se, da comparação entre o nível histórico de atividade e o nível médio de atividade, resultar uma diferença superior a 15%, a quantidade de licenças de emissão atribuídas a título gratuito deve ser ajustada pela percentagem exata de variação do nível de atividade. Se ocorrer uma alteração subsequente do nível de atividade que não extravase do mesmo intervalo de cinco pontos percentuais, além de 15%, a quantidade atribuída deve ser mantida. Se uma alteração subsequente extravasar do intervalo de cinco pontos percentuais no qual se enquadrou o ajustamento anterior (por exemplo, 20-25%, 25-30%, etc.), o ajustamento deve então corresponder também exatamente à variação percentual do nível médio de atividade.
+
+(8) Para evitar encargos administrativos desnecessários, devem ser realizados ajustamentos se, das alterações do nível de atividade da subinstalação, resultar um ajustamento da quantidade de licenças de emissão atribuídas a título gratuito de 100 licenças ou mais.
+
+(9) A fim de evitar manipulações ou abusos do sistema e de assegurar que as alterações das quantidades atribuídas são efetuadas de forma eficaz, não discriminatória e uniforme, os novos operadores e as novas subinstalações devem ser tratados da mesma forma.
+
+(10) O artigo 10.º-A, n.º 1, da Diretiva 2003/87/CE exige que as medidas transitórias harmonizadas aplicáveis à atribuição de licenças de emissão a título gratuito criem incentivos à redução das emissões de gases com efeito de estufa e à adoção de técnicas energéticas eficientes. Para manter os incentivos à redução de emissões ao definirem-se novas disposições relativas ao ajustamento de quantidades de licenças de emissão atribuídas a título gratuito a subinstalações cujas operações tenham aumentado ou diminuído mais do que 15% em comparação com os níveis históricos de atividade, também devem ser tidas em conta alterações das operações das subinstalações que não digam respeito a níveis de atividade. Tal deve abranger melhorias da eficiência energética, alterações no fornecimento de calor, a intermutabilidade entre combustíveis e eletricidade, a produção de substâncias químicas de elevado valor, alterações na produção de cloreto de vinilo monomérico e a valorização energética de gases residuais. A fim de maximizar os incentivos à redução das emissões, estas alterações devem ser tidas em conta ao nível das subinstalações.
+
+(11) Para melhorar o alinhamento das alterações da produção com a atribuição de licenças de emissão a título gratuito, a partir do ano subsequente à cessação das operações, inclusive, devem deixar de ser emitidas licenças de emissão destinadas a subinstalações que comuniquem terem deixado de funcionar.
+
+(12) As medidas estabelecidas no presente regulamento estão em conformidade com o parecer do Comité das Alterações Climáticas,
+
+ADOTOU O PRESENTE REGULAMENTO:
