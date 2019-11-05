@@ -1,0 +1,7 @@
+###### Artigo 19.º — Colaboração com outros laboratórios
+
+1 - Os laboratórios nacionais de patologia clínica ou análises clínicas nacionais podem estabelecer acordos de colaboração entre si ou com laboratórios de patologia clínica ou análises clínicas licenciados de outro Estado membro do Espaço Económico Europeu, habilitados a exercer a atividade à luz das regras aplicáveis no mesmo, que preferencialmente disponham de um sistema da qualidade que assegure um nível de qualidade, no mínimo, equivalente ao seu, os quais devem ser transmitidos à entidade competente para o licenciamento.
+
+2 - Os laboratórios nacionais de patologia clínica ou análises clínicas nacionais podem, excecionalmente, estabelecer acordos com laboratórios de patologia clínica ou análises clínicas fora do Espaço Económico Europeu, desde que disponham de um sistema da qualidade que assegure um nível de qualidade, no mínimo, equivalente ao seu, os quais devem ser comunicados à entidade competente, devendo esta avaliar o acordo, ouvido o INSA, e comunicar ao laboratório a existência de eventuais irregularidades, no prazo de 10 dias úteis, contados da data da comunicação.
+
+3 - Salvos os casos permitidos pelo Manual de Boas Práticas Laboratoriais de Patologia Clínica/Análises Clínicas, os laboratórios nacionais de patologia clínica ou análises clínicas e seus postos de colheitas licenciados ao abrigo deste diploma não podem ser utilizados como postos de colheita de outros laboratórios.
