@@ -10,9 +10,9 @@ b) Outras pessoas coletivas de direito privado que tenham a sua sede e exerçam 
 
 a) Ter uma tiragem mínima de:
 
-i) 500 (quinhentos) exemplares, quando se trate da primeira obra editada pelo autor;
+i) Trezentos exemplares, quando se trate da primeira obra editada pelo autor;
 
-ii) 750 (setecentos e cinquenta) exemplares, quando se trate de autores já editados, e ser primeiras edições, ou reedições de títulos, cuja última edição tenha mais de cinco anos.
+ii) Quinhentos exemplares, quando se trate de autores já editados, e ser primeiras edições, ou reedições de títulos, cuja última edição tenha mais de cinco anos.
 
 b) Não constituir reimpressão;
 
@@ -22,13 +22,13 @@ c) Não constituir anuário, publicação periódica, separata ou número monogr
 
 a) Ter uma tiragem mínima de:
 
-i) 500 exemplares, quando se trate da primeira obra editada pelo autor ou grupo;
+i) Trezentos exemplares, quando se trate da primeira obra editada pelo autor ou grupo;
 
-ii) 750 exemplares quando se trate de autor ou grupo já editados.
+ii) Quinhentos exemplares quando se trate de autor ou grupo já editados.
 
 b) Ser primeiras edições ou reedições de títulos cuja última edição tenha mais de cinco anos.
 
-4 - Para efeitos dos n.os 2 e 3 o controlo de impressão e de cópia dos exemplares é efetuado presencialmente pela direção regional com competência em matéria de cultura.
+4 - (Revogado).
 
 5 - São excluídas as candidaturas cujas edições de obras culturais:
 
@@ -37,3 +37,5 @@ a) Digam respeito a obras que já tenham sido publicadas à data da entrega do p
 b) Se refiram a obras a publicar antes do final da conclusão do processo de candidatura e respetiva contratualização, relativo ao ano a que concorrem;
 
 c) Apresentem edições de autores que estão no domínio público, que não estejam incluídos no aviso de abertura, publicitado anualmente, na sequência do despacho do membro do Governo Regional com competência em matéria de cultura, até ao dia 31 de janeiro.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2019/A - Diário da República n.º 215/2019, Série I de 2019-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2019-125902660), em vigor a partir de 2019-11-09

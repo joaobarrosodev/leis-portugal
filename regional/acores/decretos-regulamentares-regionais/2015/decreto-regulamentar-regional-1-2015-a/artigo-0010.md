@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Comissão de apreciação
 
-1 - Para efeitos do disposto no n.º 2 do artigo 13.º do RJAAC, as comissões de apreciação são compostas por duas individualidades, oriundas do Conselho Regional de Cultura, uma individualidade externa e um elemento da direção regional com competência em matéria de cultura, sem direito a voto e que desempenhará as funções de relator.
+1 - Para efeitos do disposto no n.º 2 do artigo 13.º do RJAAC, as comissões de apreciação são compostas por três elementos externos à direção regional com competência em matéria de cultura e por um elemento desta, sem direito a voto e que desempenha as funções de relator.
 
 2 - Os elementos que constituem uma comissão podem integrar comissões de outros domínios, desde que o seu mérito seja também reconhecido nessas áreas.
 
@@ -21,3 +21,5 @@ b) Os totais da pontuação de cada candidatura, obtidos em cada critério e res
 8 - A ata da apreciação das candidaturas, por cada comissão de apreciação, e a proposta de montantes a atribuir a cada entidade beneficiária, são submetidas a homologação do membro do Governo Regional com competência em matéria de cultura.
 
 9 - Sem prejuízo do disposto no n.º 7 do artigo 14.º do RJAAC, a concessão dos apoios é publicitada no Portal do Governo Regional dos Açores e no Portal Cultura Açores.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2019/A - Diário da República n.º 215/2019, Série I de 2019-11-08](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2019-125902660), em vigor a partir de 2019-11-09

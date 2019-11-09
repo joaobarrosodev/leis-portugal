@@ -72,6 +72,8 @@
 
 [Artigo 27.º — Entrada em vigor](artigo-0027.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Formulário de candidatura](anexo-i/anexo.md)
 
 [Anexo II — Critérios e subcritérios de apreciação das candidaturas a apoios com os encargos previstos na alínea a) do artigo 2.º do RJAAC](anexo-ii/anexo.md)
