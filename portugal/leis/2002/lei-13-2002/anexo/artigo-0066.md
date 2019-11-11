@@ -4,11 +4,11 @@
 
 a) Juízes dos tribunais centrais administrativos com cinco anos de serviço nesses tribunais;
 
-b) Juízes dos tribunais de relação que tenham exercido funções na jurisdição administrativa e fiscal durante cinco anos;
+b) (Revogada.)
 
-c) Procuradores-gerais-adjuntos com 10 anos de serviço, 5 dos quais junto da jurisdição administrativa e fiscal, no Conselho Consultivo da Procuradoria-Geral da República ou em auditorias jurídicas;
+c) Procuradores-gerais-adjuntos com cinco anos de serviço nessa categoria, desde que tenham exercido funções durante 10 anos na jurisdição administrativa e fiscal, no Conselho Consultivo da Procuradoria-Geral da República ou como auditores jurídicos;
 
-d) Juristas com pelo menos 10 anos de comprovada experiência profissional na área do direito público, nomeadamente através do exercício de funções públicas, da advocacia, da docência no ensino superior ou da investigação, ou ao serviço da Administração Pública.
+d) Juristas de reconhecido mérito com pelo menos 20 anos de comprovada experiência profissional, na área do direito público, nomeadamente através do exercício de funções públicas, da advocacia, da docência no ensino superior ou da investigação, ou ao serviço da Administração Pública.
 
 2 - A graduação faz-se segundo o mérito relativo dos concorrentes de cada classe, tomando-se globalmente em conta a avaliação curricular, com prévia observância do disposto no número seguinte e, nomeadamente, tendo em consideração os seguintes factores:
 
@@ -47,6 +47,8 @@ v) Um advogado com funções no Conselho Superior da Ordem dos Advogados, cabend
 6 - O Conselho Superior dos Tribunais Administrativos e Fiscais solicita, a cada uma das universidades, institutos universitários e outras escolas universitárias, públicos e privados, que ministrem o curso de Direito, a indicação, no prazo de 20 dias úteis, do nome de um professor de Direito, com a categoria de professor catedrático, procedendo, subsequentemente, à escolha do vogal a que se refere a subalínea iv) da alínea b) do n.º 3, por votação, por voto secreto, de entre os indicados.
 
 7 - O concurso é aberto para cada uma das secções e tem a validade de um ano, prorrogável até seis meses.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2008 - Diário da República n.º 123/2008, Série I de 2008-06-27](https://diariodarepublica.pt/dr/detalhe/lei/26-2008-456254), em vigor a partir de 2008-09-01
 

@@ -2,9 +2,9 @@
 
 1 - O provimento de lugares no Supremo Tribunal Administrativo é efectuado por cada grupo de seis vagas em cada secção, pela ordem seguinte:
 
-a) Um juiz, de entre os referidos na alínea b) do artigo 65.º e na alínea b) do n.º 1 do artigo 66.º, preferindo os primeiros aos segundos;
+a) (Revogada.)
 
-b) Três juízes de entre os indicados na alínea a) do artigo 65.º e na alínea a) do n.º 1 do artigo 66.º, preferindo os primeiros aos segundos;
+b) Quatro juízes de entre os indicados na alínea a) do artigo 65.º e na alínea a) do n.º 1 do artigo 66.º, preferindo os primeiros aos segundos;
 
 c) Um magistrado, dos referidos na alínea c) do n.º 1 do artigo 66.º;
 
@@ -15,5 +15,7 @@ d) Um jurista, de entre os referidos na alínea d) do n.º 1 do artigo 66.º
 3 - O disposto no número anterior não é aplicável às vagas não preenchidas nos termos da alínea d) do n.º 1, que não podem ser preenchidas por outros candidatos.
 
 4 - O disposto nos n.os 3 a 5 do artigo 67.º do Estatuto dos Magistrados Judiciais é aplicável ao exercício de funções no Supremo Tribunal Administrativo.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 26/2008 - Diário da República n.º 123/2008, Série I de 2008-06-27](https://diariodarepublica.pt/dr/detalhe/lei/26-2008-456254), em vigor a partir de 2008-09-01

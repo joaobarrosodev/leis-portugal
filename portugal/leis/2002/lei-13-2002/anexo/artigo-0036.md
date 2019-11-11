@@ -38,11 +38,15 @@ r) Dar posse ao secretário do Tribunal;
 
 s) Elaborar um relatório anual sobre o estado dos serviços;
 
-t) Exercer as demais funções que lhe sejam atribuídas por lei.
+t) Conhecer dos conflitos de competência entre tribunais administrativos de círculo, tribunais tributários ou juízos de competência especializada, da área de jurisdição do respetivo tribunal central administrativo;
+
+u) Exercer as demais funções que lhe sejam atribuídas por lei.
 
 2 - O Presidente é apoiado administrativamente por um secretário pessoal, nos termos a fixar em diploma complementar.
 
 3 - O Presidente pode delegar nos vice-presidentes a competência para a prática de determinados actos ou sobre certas matérias e no secretário do Tribunal a competência para a correição dos processos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 107-D/2003 - Diário da República n.º 301/2003, 7º Suplemento, Série I-A de 2003-12-31](https://diariodarepublica.pt/dr/detalhe/lei/107-d-2003-673600), em vigor a partir de 2004-01-01
 

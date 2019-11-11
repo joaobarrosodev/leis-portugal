@@ -144,6 +144,8 @@
 
 [Artigo 44.º — Competência dos tribunais administrativos de círculo](anexo/artigo-0044.md)
 
+[Artigo 44.º-A — Competência dos juízos administrativos especializados](anexo/artigo-0044-a.md)
+
 ### Capítulo VI — Tribunais tributários
 
 [Artigo 45.º — Sede, área de jurisdição e instalação](anexo/artigo-0045.md)
@@ -156,7 +158,7 @@
 
 [Artigo 49.º — Competência dos tribunais tributários](anexo/artigo-0049.md)
 
-[Artigo 49.º-A — Competência das instâncias especializadas](anexo/artigo-0049-a.md)
+[Artigo 49.º-A — Competência dos juízos tributários especializados](anexo/artigo-0049-a.md)
 
 [Artigo 50.º — Competência territorial](anexo/artigo-0050.md)
 
@@ -165,6 +167,8 @@
 [Artigo 51.º — Funções](anexo/artigo-0051.md)
 
 [Artigo 52.º — Representação](anexo/artigo-0052.md)
+
+[Artigo 52.º-A — Magistrado do Ministério Público coordenador](anexo/artigo-0052-a.md)
 
 ### Capítulo VIII — Fazenda Pública
 
@@ -200,7 +204,7 @@
 
 [Artigo 62.º — Permuta](anexo/artigo-0062.md)
 
-[Artigo 63.º — Quadro complementar de juízes](anexo/artigo-0063.md)
+[Artigo 63.º — Quadro complementar de magistrados](anexo/artigo-0063.md)
 
 [Artigo 64.º — Posse](anexo/artigo-0064.md)
 
@@ -246,7 +250,7 @@
 
 [Artigo 81.º — Competência do secretário](anexo/artigo-0081.md)
 
-[Artigo 82.º — Inspectores](anexo/artigo-0082.md)
+[Artigo 82.º — Inspetores e secretários de inspeção](anexo/artigo-0082.md)
 
 [Artigo 83.º — Competência dos inspectores](anexo/artigo-0083.md)
 

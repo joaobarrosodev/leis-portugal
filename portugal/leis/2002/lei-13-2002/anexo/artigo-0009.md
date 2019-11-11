@@ -6,13 +6,23 @@
 
 3 - O desdobramento ou agregação previstos nos números anteriores são determinados por portaria do Ministro da Justiça, sob proposta do Conselho Superior dos Tribunais Administrativos e Fiscais.
 
-4 - Os presidentes dos tribunais administrativos de círculo são nomeados pelo Conselho Superior dos Tribunais Administrativos e Fiscais, para um mandato de três anos, que pode ser renovado por uma só vez, mediante avaliação favorável, resultante de auditoria sobre os termos em que foram exercidos os poderes de gestão do movimento processual do tribunal, a realizar por entidade externa, designada para o efeito pelo Conselho Superior dos Tribunais Administrativos e Fiscais.
+4 - Os tribunais administrativos de círculo, ainda que funcionem de modo agregado, podem ser desdobrados por decreto-lei, quando o volume ou a complexidade do serviço o justifiquem, em juízos de competência especializada, e estes podem funcionar em local diferente da sede, dentro da respetiva área de jurisdição.
 
-5 - A nomeação a que se refere o número anterior, para o exercício de funções de presidente dos tribunais administrativos de círculo com mais de três juízes, pressupõe habilitação prévia com curso de formação próprio ministrado pelo Centro de Estudos Judiciários, com identificação das respetivas áreas de competência, nos termos a definir por portaria do membro do Governo responsável pela área da justiça, que aprova o respetivo regulamento.
+5 - Podem ser criados os seguintes juízos de competência especializada administrativa:
 
-6 - No caso previsto no n.º 3, o tribunal administrativo e fiscal dispõe de um único presidente, designado pelo Conselho Superior dos Tribunais Administrativos e Fiscais.
+a) Juízo administrativo comum;
 
-7 - Mediante decreto-lei, podem ser criadas secções especializadas ou tribunais especializados.
+b) Juízo administrativo social;
+
+c) Juízo de contratos públicos;
+
+d) Juízo de urbanismo, ambiente e ordenamento do território.
+
+6 - Aos juízos de competência especializada administrativa pode ser atribuída, por decreto-lei, jurisdição alargada em função da complexidade e do volume de serviço.
+
+7 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03
 

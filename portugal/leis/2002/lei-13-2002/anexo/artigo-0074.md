@@ -24,6 +24,8 @@ i) Emitir os cartões de identidade dos juízes, de modelo idêntico aos dos ju�
 
 j) Propor ao Ministro da Justiça providências legislativas com vista ao aperfeiçoamento e à maior eficiência da jurisdição administrativa e fiscal;
 
+k) Fixar o número e o tipo de vagas, que podem ser mistas, nos juízos de competência especializada, dentro do quadro de cada tribunal;
+
 l) Emitir parecer sobre as iniciativas legislativas que se relacionem com a jurisdição administrativa e fiscal;
 
 m) Fixar, anualmente, com o apoio do departamento do Ministério da Justiça com competência no domínio da auditoria e modernização, o número máximo de processos a distribuir a cada magistrado e o prazo máximo admissível para os respectivos actos processuais cujo prazo não esteja estabelecido na lei;
@@ -43,6 +45,8 @@ a) Praticar actos de gestão corrente e aprovar inspecções;
 b) Nomear os juízes para uma das secções do Supremo Tribunal Administrativo e dos tribunais centrais administrativos;
 
 c) Ordenar inspecções extraordinárias, averiguações, inquéritos e sindicâncias.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03
 

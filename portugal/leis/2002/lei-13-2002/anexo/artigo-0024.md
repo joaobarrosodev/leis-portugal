@@ -34,11 +34,13 @@ f) Das acções de regresso, fundadas em responsabilidade por danos resultantes 
 
 g) Dos recursos dos acórdãos que aos tribunais centrais administrativos caiba proferir em primeiro grau de jurisdição;
 
-h) Dos conflitos de competência entre tribunais administrativos;
+h) (Revogada.)
 
 i) De outros processos cuja apreciação lhe seja deferida por lei.
 
 2 - Compete ainda à Secção de Contencioso Administrativo do Supremo Tribunal Administrativo conhecer dos recursos de revista sobre matéria de direito interpostos de acórdãos da Secção de Contencioso Administrativo dos tribunais centrais administrativos e de decisões dos tribunais administrativos de círculo, segundo o disposto na lei de processo.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 114/2019 - Diário da República n.º 175/2019, Série I de 2019-09-12](https://diariodarepublica.pt/dr/detalhe/lei/114-2019-124642985), em vigor a partir de 2019-11-11
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-10-03
 
