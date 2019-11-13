@@ -26,7 +26,63 @@
 
 ## ANEXO I
 
-[Classificação NUTS (Código — Nome)](anexo-i/classificacao-nuts-codigo.md)
+### Classificação NUTS (Código — Nome)
+
+[BÉLGICA](anexo-i/belgica.md)
+
+[BULGÁRIA](anexo-i/bulgaria.md)
+
+[CHÉQUIA](anexo-i/chequia.md)
+
+[DINAMARCA](anexo-i/dinamarca.md)
+
+[ALEMANHA](anexo-i/alemanha.md)
+
+[ESTÓNIA](anexo-i/estonia.md)
+
+[IRLANDA](anexo-i/irlanda.md)
+
+[GRÉCIA](anexo-i/grecia.md)
+
+[ESPANHA](anexo-i/espanha.md)
+
+[FRANÇA](anexo-i/franca.md)
+
+[CROÁCIA](anexo-i/croacia.md)
+
+[ITÁLIA](anexo-i/italia.md)
+
+[CHIPRE](anexo-i/chipre.md)
+
+[LETÓNIA](anexo-i/letonia.md)
+
+[LITUÂNIA](anexo-i/lituania.md)
+
+[LUXEMBURGO](anexo-i/luxemburgo.md)
+
+[HUNGRIA](anexo-i/hungria.md)
+
+[MALTA](anexo-i/malta.md)
+
+[PAÍSES BAIXOS](anexo-i/paises-baixos.md)
+
+[ÁUSTRIA](anexo-i/austria.md)
+
+[POLÓNIA](anexo-i/polonia.md)
+
+[PORTUGAL](anexo-i/portugal.md)
+
+[ROMÉNIA](anexo-i/romenia.md)
+
+[ESLOVÉNIA](anexo-i/eslovenia.md)
+
+[ESLOVÁQUIA](anexo-i/eslovaquia.md)
+
+[FINLÂNDIA](anexo-i/finlandia.md)
+
+[SUÉCIA](anexo-i/suecia.md)
+
+[REINO UNIDO](anexo-i/reino-unido.md)
 
 ## ANEXO II
 
@@ -38,4 +94,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c71efbc2-b319-4648-9fec-a775ac37ce48.0015.02/DOC_2#src.E0001)) Regulamento (UE) n.º 1089/2010 da Comissão, de 23 de novembro de 2010, que estabelece as disposições de execução da Diretiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos (JO L 323 de 8.12.2010, p. 11).
+> ([^1^](http://publications.europa.eu/resource/cellar/623dbad6-3079-11ea-af81-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1089/2010 da Comissão, de 23 de novembro de 2010, que estabelece as disposições de execução da Diretiva 2007/2/CE do Parlamento Europeu e do Conselho relativamente à interoperabilidade dos conjuntos e serviços de dados geográficos (JO L 323 de 8.12.2010, p. 11).
