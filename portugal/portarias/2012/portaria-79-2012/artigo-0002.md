@@ -27,3 +27,5 @@ k) Assegurar as operações de registo de assiduidade, pontualidade e plano de f
 l) Assegurar a execução das normas de segurança, higiene e saúde no trabalho;
 
 m) Ocupar-se de outras tarefas relacionadas com a gestão de recursos humanos de que for incumbida.
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 395/2019 - Diário da República n.º 218/2019, Série I de 2019-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/395-2019-126094284), em vigor a partir de 2019-11-14

@@ -21,3 +21,5 @@ h) Elaborar balancetes mensais e previsionais de execução orçamental de todos
 i) Instruir os processos relativos a despesas no âmbito dos orçamentos a cargo referidos na alínea c), proceder a liquidações e pagamentos, após verificação dos documentos de despesa;
 
 j) Promover a constituição, reconstituição e liquidação de fundos de maneio relativos a todos os orçamentos referidos na alínea c).
+
+> Revogado pelo/a Artigo 10.º do/a [Portaria n.º 395/2019 - Diário da República n.º 218/2019, Série I de 2019-11-13](https://diariodarepublica.pt/dr/detalhe/portaria/395-2019-126094284), em vigor a partir de 2019-11-14
