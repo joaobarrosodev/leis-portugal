@@ -18,4 +18,18 @@ d) Instalações eléctricas de suporte a equipamentos e sistemas de terra.
 
 5 - O cumprimento das obrigações previstas no presente artigo recai sobre o dono da obra.
 
+6 - Nos edifícios abrangidos pelo âmbito de aplicação da alínea f) do n.º 1 do artigo 2.º do decreto-lei que estabelece o regime aplicável à reabilitação de edifícios ou frações autónomas, apenas é obrigatória a instalação das seguintes infraestruturas de telecomunicações:
+
+a) Espaços para as tubagens da coluna montante do edifício;
+
+b) Redes de tubagem necessárias para a eventual instalação posterior de diversos equipamentos, cabos e outros dispositivos;
+
+c) Passagem aérea de topo e entrada de cabos subterrânea;
+
+d) Sistemas de cablagem em pares de cobre, cabo coaxial, para distribuição de sinais sonoros e televisivos do tipo A e em fibra ótica.
+
+7 - As tubagens referidas no número anterior devem garantir a ligação das redes e infraestruturas públicas de comunicações do exterior do edifício até ao interior do mesmo e, no caso das infraestruturas previstas nas alíneas b) e d), a uma das divisões secas de maior dimensão de cada fração.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto-Lei n.º 95/2019 - Diário da República n.º 136/2019, Série I de 2019-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2019-123279819), em vigor a partir de 2019-11-15
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 92/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/decreto-lei/92-2017-107785482), em vigor a partir de 2017-08-01
