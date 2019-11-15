@@ -8,4 +8,6 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo I](anexo-i/anexo.md)
+[Anexo I — (a que se refere o artigo 3.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o artigo 4.º)](anexo-ii/anexo.md)

@@ -2,7 +2,7 @@
 
 1 - A presente portaria define a metodologia de determinação da classe de desempenho energético para a tipologia de pré-certificados e certificados SCE, bem como os requisitos de comportamento térmico e de eficiência dos sistemas técnicos dos edifícios novos e edifícios sujeitos a intervenção.
 
-2 - O anexo constante da presente portaria e que dela faz parte integrante é aprovado nos termos do Decreto-Lei n.º 118/2013, de 20 de agosto, alterado pelo Decreto-Lei n.º 68-A/2015, de 30 de abril, pelo Decreto-Lei n.º 194/2015, de 14 de setembro, pelo Decreto-Lei n.º 251/2015, de 25 de novembro, pelo Decreto-Lei n.º 28/2016, de 23 de junho, e pela Lei n.º 52/2018, de 20 de agosto:
+2 - Os anexos constantes da presente portaria e que dela fazem parte integrante são aprovados nos termos do Decreto-Lei n.º 118/2013, de 20 de agosto, alterado pelo Decreto-Lei n.º 68-A/2015, de 30 de abril, pelo Decreto-Lei n.º 194/2015, de 14 de setembro, pelo Decreto-Lei n.º 251/2015, de 25 de novembro, pelo Decreto-Lei n.º 28/2016, de 23 de junho, pela Lei n.º 52/2018, de 20 de agosto e pelo Decreto-Lei n.º 95/2019, de 18 de julho:
 
 a) Para os efeitos do n.º 5 do artigo 15.º;
 
@@ -14,9 +14,13 @@ d) Para os efeitos do n.º 1, da alínea a) do n.º 2 e dos n.os 4 e 5 do artigo
 
 e) Para os efeitos dos n.os 1, 2, 3 e 4 do artigo 28.º;
 
-f) Para os efeitos do n.º 1, da alínea a) do n.º 2 e dos n.os 4 e 6 do artigo 29.º
+f) Para os efeitos do n.º 1, da alínea a) do n.º 2 e dos n.os 4 e 6 do artigo 29.º;
 
-3 - Todas as operações urbanísticas, incluindo as operações urbanísticas identificadas no n.º 2 do artigo 2.º do Decreto-Lei n.º 53/2014, de 8 de abril, com a redação dada pelo Decreto-Lei n.º 194/2015, de 14 de setembro, devem cumprir os requisitos de eficiência energética e de qualidade térmica estabelecidos nos termos da presente portaria, do Decreto-Lei n.º 118/2013, de 20 de agosto, alterado pelo Decreto-Lei n.º 68-A/2015, de 30 de abril, pelo Decreto-Lei n.º 194/2015, de 14 de setembro, pelo Decreto-Lei n.º 251/2015, de 25 de novembro, pelo Decreto-Lei n.º 28/2016, de 23 de junho, e pela Lei n.º 52/2018, de 20 de agosto, e demais regulamentos.
+g) Para os efeitos do artigo 29.º-A.
+
+3 - Todas as operações urbanísticas devem cumprir os requisitos de eficiência energética e de qualidade térmica estabelecidos nos termos da presente portaria, do Decreto-Lei n.º 118/2013, de 20 de agosto, alterado pelo Decreto-Lei n.º 68-A/2015, de 30 de abril, pelo Decreto-Lei n.º 194/2015, de 14 de setembro, pelo Decreto-Lei n.º 251/2015, de 25 de novembro, pelo Decreto-Lei n.º 28/2016, de 23 de junho, pela Lei n.º 52/2018, de 20 de agosto e pelo Decreto-Lei n.º 95/2019, de 18 de julho e demais regulamentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 297/2019 - Diário da República n.º 172/2019, Série I de 2019-09-09](https://diariodarepublica.pt/dr/detalhe/portaria/297-2019-124539913), em vigor a partir de 2019-11-15
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 98/2019 - Diário da República n.º 65/2019, Série I de 2019-04-02](https://diariodarepublica.pt/dr/detalhe/portaria/98-2019-121854639), em vigor a partir de 2019-04-03
 
