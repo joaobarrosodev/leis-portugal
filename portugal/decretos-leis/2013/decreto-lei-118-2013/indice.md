@@ -90,6 +90,8 @@
 
 [Artigo 29.º — Eficiência dos sistemas técnicos de edifícios sujeitos a intervenção](artigo-0029.md)
 
+[Artigo 29.º-A — Situações singulares em operações de reabilitação](artigo-0029-a.md)
+
 ##### Subsecção III — Edifícios existentes
 
 [Artigo 30.º — Comportamento térmico e eficiência dos sistemas técnicos](artigo-0030.md)
