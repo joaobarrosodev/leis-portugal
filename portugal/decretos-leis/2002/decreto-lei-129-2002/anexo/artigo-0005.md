@@ -64,6 +64,14 @@ c) O valor obtido para o nível de avaliação, L(índice Ar, nT), diminuído do
 
 7 - O ruído proveniente do funcionamento de equipamentos de carácter privativo, como sejam os sistemas de aquecimento, ventilação e ar condicionado, adstritos a uma determinada fracção habitacional, deve ser enquadrado no disposto no artigo 24.º do Regulamento Geral do Ruído.
 
-8 - Aos edifícios situados em zonas históricas que sejam objecto de acções de reabilitação, mantendo uma das vocações de uso previstas no presente artigo e a mesma identidade patrimonial, podem aplicar-se os requisitos constantes das alíneas b) a g) do n.º 1, com uma tolerância de 3 dB.
+8 - Às operações de reabilitação de edifícios ou frações autónomas, total ou predominantemente afetos ao uso habitacional, como tal definidas no decreto-lei que estabelece o regime aplicável à reabilitação de edifícios ou frações autónomas construídos ao abrigo do direito anterior, é aplicável o seguinte:
+
+a) Nas obras de alteração e nas obras de ampliação, relativamente à parte preexistente, são aplicáveis as normas técnicas estabelecidas em portaria do membro do Governo responsável pela área da reabilitação, quando estas se revelem mais adequados, em função dos princípios previstos no decreto-lei que estabelece o regime aplicável à reabilitação de edifícios ou frações autónomas;
+
+b) Nas obras de ampliação, relativamente à parte ampliada, e nas obras de reconstrução, é aplicável o disposto no presente artigo, salvo nos casos em que existam fortes condicionantes determinadas pela necessidade de coerência com o edifício preexistente, sendo, nesses casos, aplicável o disposto na portaria referida na alínea anterior.
+
+9 - A aplicação das normas técnicas, nos termos previstos no número anterior, é sempre fundamentada pelo projetista na memória descritiva e apreciada pela entidade competente para aprovação do projeto.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 95/2019 - Diário da República n.º 136/2019, Série I de 2019-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2019-123279819), em vigor a partir de 2019-11-15
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 96/2008 - Diário da República n.º 110/2008, Série I de 2008-06-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2008-449682), em vigor a partir de 2008-07-01
