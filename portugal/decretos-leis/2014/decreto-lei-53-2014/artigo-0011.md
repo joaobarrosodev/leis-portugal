@@ -7,3 +7,5 @@
 3 - Quando se trate de operação urbanística de reabilitação isenta de controlo prévio, o disposto no presente decreto-lei aplica-se ainda às obras pendentes à data da cessação da vigência do presente decreto-lei.
 
 4 - As operações realizadas ao abrigo do presente regime não são afetadas pela cessação de vigência do presente decreto-lei, enquanto os edifícios ou frações mantiverem um uso habitacional predominante.
+
+> Revogado pelo/a Artigo 18.º do/a [Decreto-Lei n.º 95/2019 - Diário da República n.º 136/2019, Série I de 2019-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2019-123279819), em vigor a partir de 2019-11-15

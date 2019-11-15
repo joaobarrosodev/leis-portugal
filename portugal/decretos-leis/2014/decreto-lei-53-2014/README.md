@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-12-01 | leis-portugal (ato por identificar) |
+| 2019-11-15 | Decreto-Lei n.º 95/2019 |
