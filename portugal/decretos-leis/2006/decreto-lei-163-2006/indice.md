@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Instalações, edifícios, estabelecimentos e espaços circundantes já existentes](artigo-0009.md)
 
+[Artigo 9.º-A — Intervenção em edifícios de habitação existentes](artigo-0009-a.md)
+
 [Artigo 10.º — Excepções](artigo-0010.md)
 
 [Artigo 11.º — Obras em execução ou em processo de licenciamento ou autorização](artigo-0011.md)

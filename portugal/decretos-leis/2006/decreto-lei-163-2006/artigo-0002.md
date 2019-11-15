@@ -40,6 +40,8 @@ r) Estabelecimentos hoteleiros, meios complementares de alojamento turístico, �
 
 s) Edifícios e centros de escritórios.
 
-3 - As normas técnicas sobre acessibilidades aplicam-se ainda aos edifícios habitacionais.
+3 - As normas técnicas sobre acessibilidades aplicam-se ainda aos edifícios habitacionais e predominantemente habitacionais, considerando-se estes aqueles em que pelo menos 50 % da sua área se destine a habitação e a usos complementares, designadamente estacionamento, arrecadação ou usos sociais.
 
 4 - As presentes normas aplicam-se sem prejuízo das contidas em regulamentação técnica específica mais exigente.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 95/2019 - Diário da República n.º 136/2019, Série I de 2019-07-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/95-2019-123279819), em vigor a partir de 2019-11-15
