@@ -84,7 +84,7 @@
 
 [Artigo 23.º — Regime aplicável](anexo/artigo-0023.md)
 
-[Artigo 24.º — Realização de atos processuais](anexo/artigo-0024.md)
+[Artigo 24.º — Processo eletrónico](anexo/artigo-0024.md)
 
 [Artigo 25.º — Citações e notificações](anexo/artigo-0025.md)
 
@@ -486,7 +486,7 @@
 
 [Artigo 153.º — Relator por vencimento](anexo/artigo-0153.md)
 
-[Artigo 154.º — Objecto](anexo/artigo-0154.md)
+[Artigo 154.º — Recurso de Revisão](anexo/artigo-0154.md)
 
 [Artigo 155.º — Legitimidade](anexo/artigo-0155.md)
 
@@ -566,7 +566,7 @@
 
 [Artigo 185.º — Limites da arbitragem](anexo/artigo-0185.md)
 
-[Artigo 185.º-A — Impugnação das decisões arbitrais](anexo/artigo-0185-a.md)
+[Artigo 185.º-A — Impugnação e recurso das decisões arbitrais](anexo/artigo-0185-a.md)
 
 [Artigo 185.º-B — Publicidade das decisões arbitrais](anexo/artigo-0185-b.md)
 
@@ -578,12 +578,12 @@
 
 > Alterado pelo/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756)
 
-[Artigo 188.º — Informação anual à Comissão das Comunidades Europeias](anexo/artigo-0188.md)
+[Artigo 188.º — Informação anual à Comissão Europeia](anexo/artigo-0188.md)
 
 [Artigo 189.º — Custas](anexo/artigo-0189.md)
 
 [Artigo 190.º — Prazo para os actos judiciais](anexo/artigo-0190.md)
 
-[Artigo 191.º — Recurso contencioso de anulação](anexo/artigo-0191.md)
+[Artigo 191.º — Recurso contencioso de anulação e ação administrativa especial](anexo/artigo-0191.md)
 
 [Artigo 192.º — Extensão da aplicabilidade](anexo/artigo-0192.md)

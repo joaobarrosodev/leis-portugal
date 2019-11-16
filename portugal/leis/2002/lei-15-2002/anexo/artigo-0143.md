@@ -8,13 +8,19 @@ a) Intimações para proteção de direitos, liberdades e garantias;
 
 b) Decisões respeitantes a processos cautelares e respetivos incidentes;
 
-c) Decisões proferidas por antecipação do juízo sobre a causa principal no âmbito de processos cautelares, nos termos do artigo 121.º
+c) Decisões respeitantes ao pedido de levantamento do efeito suspensivo automático, previsto no n.º 1 do artigo 103.º-A;
 
-3 - Quando a suspensão dos efeitos da sentença seja passível de originar situações de facto consumado ou a produção de prejuízos de difícil reparação para a parte vencedora ou para os interesses, públicos ou privados, por ela prosseguidos, o recorrente, no requerimento de interposição de recurso, pode requerer que ao recurso seja atribuído efeito meramente devolutivo.
+d) Decisões respeitantes ao pedido de adoção das medidas provisórias, a que se refere o artigo 103.º-B;
+
+e) Decisões proferidas no mesmo sentido da jurisprudência uniformizada pelo Supremo Tribunal Administrativo.
+
+3 - Quando a suspensão dos efeitos da sentença seja passível de originar situações de facto consumado ou a produção de prejuízos de difícil reparação para a parte vencedora ou para os interesses, públicos ou privados, por ela prosseguidos, pode ser requerido que ao recurso seja atribuído efeito meramente devolutivo.
 
 4 - Quando a atribuição de efeito meramente devolutivo ao recurso possa ser causadora de danos, o tribunal pode determinar a adoção de providências adequadas a evitar ou minorar esses danos e impor a prestação, pelo interessado, de garantia destinada a responder pelos mesmos.
 
 5 - A atribuição de efeito meramente devolutivo ao recurso é recusada quando os danos que dela resultariam se mostrem superiores àqueles que podem resultar da sua não atribuição, sem que a lesão possa ser evitada ou atenuada pela adoção de providências adequadas a evitar ou minorar esses danos.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 214-G/2015 - Diário da República n.º 193/2015, 3º Suplemento, Série I de 2015-10-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/214-g-2015-70423756), em vigor a partir de 2015-12-01
 
