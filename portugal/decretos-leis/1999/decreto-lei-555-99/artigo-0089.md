@@ -12,6 +12,4 @@
 
 6 - O registo referido no número anterior é cancelado através da exibição de certidão emitida pela câmara municipal que ateste a conclusão das obras ou o cumprimento da ordem de demolição, consoante o caso, ou pela junção da autorização de utilização emitida posteriormente.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2019 - Diário da República n.º 97/2019, Série I de 2019-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220), em vigor a partir de 2019-06-20.
-
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

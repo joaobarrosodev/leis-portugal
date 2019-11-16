@@ -21,5 +21,3 @@ c) Em violação das normas legais e regulamentares aplicáveis.
 7 - No caso de as obras estarem a ser executadas por pessoa coletiva, o embargo e o respetivo auto são ainda comunicados para a respetiva sede social ou representação em território nacional.
 
 8 - O embargo, assim como a sua cessação ou caducidade, é objeto de registo na conservatória do registo predial, mediante comunicação do despacho que o determinou, procedendo-se aos necessários averbamentos.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.

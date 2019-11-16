@@ -192,7 +192,7 @@
 
 [Artigo 68.º — Nulidades](artigo-0068.md)
 
-[Artigo 69.º — Participação, acção administrativa especial e declaração de nulidade](artigo-0069.md)
+[Artigo 69.º — Participação, ação administrativa e declaração de nulidade](artigo-0069.md)
 
 [Artigo 70.º — Responsabilidade civil da Administração](artigo-0070.md)
 
@@ -314,9 +314,9 @@
 
 [Artigo 108.º-A — Intervenção da CCDR](artigo-0108-a.md)
 
-[Artigo 108.º-B — Arrendamento forçado](artigo-0108-b.md)
-
 [Artigo 109.º — Cessação da utilização](artigo-0109.md)
+
+[Artigo 108.º-B — Arrendamento forçado](artigo-0108-b.md)
 
 ### Capítulo IV — Garantias dos particulares
 

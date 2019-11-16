@@ -7,5 +7,3 @@
 3 - Em alternativa à cobrança judicial da dívida em processo de execução fiscal, e em função de um juízo de proporcionalidade, a câmara municipal pode optar pelo arrendamento forçado, nos termos do presente decreto-lei, notificando o proprietário nos termos previstos no artigo anterior, devendo esta notificação conter ainda o local, o dia e a hora do ato de transmissão da posse.
 
 4 - O crédito referido no n.º 1 goza de privilégio imobiliário sobre o lote ou terrenos onde se situa a edificação, graduado a seguir aos créditos referidos na alínea b) do artigo 748.º do Código Civil.
-
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2019 - Diário da República n.º 97/2019, Série I de 2019-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220), em vigor a partir de 2019-06-20.

@@ -31,5 +31,3 @@ b) Apurada a conta final da empreitada, ou calculado o custo total da intervenç
 a) O valor das rendas é depositado em conta bancária aberta especificamente para o efeito, caso o proprietário não tenha procedido à indicação de conta bancária para o efeito;
 
 b) A câmara municipal pode ressarcir-se das despesas realizadas para fazer face aos encargos de gestão e manutenção do imóvel que comprovadamente realizar durante o período em que durar o arrendamento, sendo emitida certidão comprovativa para o efeito, pelos serviços municipais competentes.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 66/2019 - Diário da República n.º 97/2019, Série I de 2019-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220), em vigor a partir de 2019-06-20.

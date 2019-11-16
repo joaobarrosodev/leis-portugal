@@ -64,6 +64,12 @@ t) A deterioração dolosa da edificação pelo proprietário ou por terceiro ou
 
 11 - O produto da aplicação das coimas referidas no presente artigo reverte para o município, inclusive quando as mesmas sejam cobradas em juízo.
 
+12 - Após o decurso dos prazos do recurso de impugnação judicial e de pagamento voluntário da coima, segue-se o regime de execução de obrigações pecuniárias, previsto no artigo 179.º do Código de Procedimento Administrativo.
+
+> Nota: [Artigo 13.º, Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731) A alteração efetuada ao presente artigo aplica-se aos processos que deram entrada a partir de 1 de setembro de 2016 em que não tenha havido penhora.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 26/2010 - Diário da República n.º 62/2010, Série I de 2010-03-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2010-612626), em vigor a partir de 2010-06-28.
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 60/2007 - Diário da República n.º 170/2007, Série I de 2007-09-04](https://diariodarepublica.pt/dr/detalhe/lei/60-2007-640138), em vigor a partir de 2008-03-02.

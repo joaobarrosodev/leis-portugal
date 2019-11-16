@@ -24,6 +24,4 @@
 
 12 - O prazo referido no n.º 10 suspende-se, com o limite de 150 dias, pelo período em que decorrerem os procedimentos de contratação legalmente devidos relativos à intervenção, entre a decisão de contratar e o começo de execução do contrato ou, no caso das empreitadas, o início dos trabalhos.
 
-> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 66/2019 - Diário da República n.º 97/2019, Série I de 2019-05-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/66-2019-122349220), em vigor a partir de 2019-06-20.
-
 > Alterado pelo/a Artigo 14.º do/a [Decreto-Lei n.º 18/2008 - Diário da República n.º 20/2008, Série I de 2008-01-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2008-248178), em vigor a partir de 2008-07-30.

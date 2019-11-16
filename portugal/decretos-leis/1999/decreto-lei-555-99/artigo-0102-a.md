@@ -37,5 +37,3 @@ h) Plano de segurança e saúde.
 10 - Caso o requerente, tendo sido notificado para o pagamento das taxas devidas, não proceda ao respetivo pagamento, é promovido o procedimento de execução fiscal do montante liquidado.
 
 11 - A legalização oficiosa tem por único efeito o reconhecimento de que as obras promovidas cumprem os parâmetros urbanísticos previstos nos instrumentos de gestão territorial aplicáveis, sendo efetuada sob reserva de direitos de terceiros.
-
-> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 136/2014 - Diário da República n.º 173/2014, Série I de 2014-09-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/136-2014-56501680), em vigor a partir de 2015-01-07.
