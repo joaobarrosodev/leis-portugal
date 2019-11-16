@@ -14,9 +14,9 @@
 
 [Artigo 4.º — Tramitação processual](artigo-0004.md)
 
-[Artigo 5.º — Secretaria e unidades orgânicas](artigo-0005.md)
+[Artigo 5.º — Secretarias](artigo-0005.md)
 
-[Artigo 6.º — Secretário do tribunal](artigo-0006.md)
+[Artigo 6.º — Secretários de justiça](artigo-0006.md)
 
 ### Capítulo III — Disposições finais e transitórias
 

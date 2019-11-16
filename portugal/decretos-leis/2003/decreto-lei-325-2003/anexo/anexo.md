@@ -24,7 +24,7 @@ Braga:
 
 Sede: Braga.
 
-Municípios de Amares, Arcos de Valdevez, Barcelos, Braga, Cabeceiras de Basto, Caminha, Celorico de Basto, Esposende, Fafe, Felgueiras, Guimarães, Melgaço, Monção, Paredes de Coura, Ponte da Barca, Ponte de Lima, Póvoa de Lanhoso, Terras de Bouro, Valença, Viana do Castelo, Vieira do Minho, Vila Nova de Cerveira, Vila Nova de Famalicão, Vila Verde e Vizela.
+Municípios de Amares, Arcos de Valdevez, Barcelos, Braga, Cabeceiras de Basto, Caminha, Celorico de Basto, Esposende, Fafe, Guimarães, Melgaço, Monção, Paredes de Coura, Ponte da Barca, Ponte de Lima, Póvoa de Lanhoso, Terras de Bouro, Valença, Viana do Castelo, Vieira do Minho, Vila Nova de Cerveira, Vila Nova de Famalicão, Vila Verde e Vizela.
 
 Castelo Branco:
 
@@ -78,7 +78,7 @@ Penafiel:
 
 Sede: Penafiel.
 
-Municípios de Amarante, Baião, Castelo de Paiva, Lousada, Marco de Canaveses, Paços de Ferreira, Paredes, Penafiel, Santo Tirso, Trofa e Valongo.
+Municípios de Amarante, Baião, Castelo de Paiva, Felgueiras, Lousada, Marco de Canaveses, Paços de Ferreira, Paredes, Penafiel, Santo Tirso, Trofa e Valongo.
 
 Ponta Delgada:
 
@@ -107,5 +107,7 @@ Municípios de Armamar, Carregal do Sal, Castro Daire, Cinfães, Lamego, Mangual
 (nota 1) Após instalação do Tribunal Administrativo e Fiscal de Aveiro.
 
 (nota 2) Até à portaria de instalação do Tribunal Administrativo e Fiscal de Aveiro acumula as competências de jurisdição do Tribunal Administrativo e Fiscal de Viseu com as do Tribunal Administrativo e Fiscal de Aveiro.
+
+> Alterado pelo/a Anexo I do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 182/2007 - Diário da República n.º 89/2007, Série I de 2007-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/182-2007-520850), em vigor a partir de 2007-05-10
