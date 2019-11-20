@@ -36,21 +36,15 @@
 
 ## ANEXO II
 
-### DOTAÇÃO MÉDICA (LISTA NÃO EXAUSTIVA)
+### Dotação médica (lista não exaustiva) ()
 
-### [Alínea d) do artigo 1.º]
+[[Artigo 1.º, alínea d)]](anexo-ii/artigo-1-o-alinea-d.md)
 
 [I. MEDICAMENTOS](anexo-ii/i-medicamentos.md)
 
 [II. MATERIAL MÉDICO](anexo-ii/ii-material-medico.md)
 
-### III. ANTÍDOTOS
-
-[1. Medicamentos](anexo-ii/1-medicamentos.md)
-
-[2. Material médico](anexo-ii/2-material-medico.md)
-
-[Observação](anexo-ii/observacao.md)
+[III. ANTÍDOTOS](anexo-ii/iii-antidotos.md)
 
 ## ANEXO III
 
@@ -60,27 +54,33 @@
 
 ## ANEXO IV
 
-### QUADRO GERAL DESTINADO AO CONTROLO DAS DOTAÇÕES MÉDICAS DOS NAVIOS
+### Quadro Geral Destinado ao Controlo das Dotações Médicas dos Navios
 
-### [N.º 1, alínea c), do artigo 2.º e n.º 3 do artigo 3.º]
+### [Artigo 2.º, n.º 1, alínea c), e artigo 3.º, n.º 3]
 
-### SECÇÃO A. NAVIOS DA CATEGORIA A
+#### SECÇÃO A
+
+#### NAVIOS DA CATEGORIA A
 
 [I. Identificação do navio](anexo-iv/i-identificacao-do-navio.md)
 
-[II. Dotação médica](anexo-iv/ii-dotacao-medica.md)
+[II. Dotações médicas](anexo-iv/ii-dotacoes-medicas.md)
 
-### SECÇÃO B. NAVIOS DA CATEGORIA B
+#### SECÇÃO B
+
+#### NAVIOS DA CATEGORIA B
 
 [I. Identificação do navio](anexo-iv/i-identificacao-do-navio-2.md)
 
-[II. Dotação médica](anexo-iv/ii-dotacao-medica-2.md)
+[II. Dotações médicas](anexo-iv/ii-dotacoes-medicas-2.md)
 
-### SECÇÃO C. NAVIOS DA CATEGORIA C
+#### SECÇÃO C
+
+#### NAVIOS DA CATEGORIA C
 
 [I. Identificação do navio](anexo-iv/i-identificacao-do-navio-3.md)
 
-[II. Dotação médica](anexo-iv/ii-dotacao-medica-3.md)
+[II. Dotações médicas](anexo-iv/ii-dotacoes-medicas-3.md)
 
 ## ANEXO V
 

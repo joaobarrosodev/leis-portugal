@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-06-28 | leis-portugal (ato por identificar) |
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
+| 2019-11-20 | DIRETIVA (UE) 2019/1834 DA COMISSÃO de 24 de outubro de 2019 |
