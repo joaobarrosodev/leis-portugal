@@ -4,65 +4,65 @@
 
 2. Salvo disposição expressa em contrário no presente regulamento ou noutra legislação da União, o presente regulamento não é aplicável aos produtos biocidas nem aos artigos tratados no âmbito dos seguintes atos:
 
-a) Diretiva 90/167/CEE do Conselho, de 26 de março de 1990, que estabelece as condições de preparação, colocação no mercado e utilização dos alimentos medicamentosos para animais na Comunidade ([^1^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0001));
+a) Diretiva 90/167/CEE do Conselho, de 26 de março de 1990, que estabelece as condições de preparação, colocação no mercado e utilização dos alimentos medicamentosos para animais na Comunidade ([^1^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 b) Diretiva 90/385/CEE, Diretiva 93/42/CEE e Diretiva 98/79/CE;
 
-c) Diretiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários ([^2^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0002)), Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano ([^3^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0003)) e Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^4^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0004));
+c) Diretiva 2001/82/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos veterinários ([^2^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0002)), Diretiva 2001/83/CE do Parlamento Europeu e do Conselho, de 6 de novembro de 2001, que estabelece um código comunitário relativo aos medicamentos para uso humano ([^3^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0003)) e Regulamento (CE) n.º 726/2004 do Parlamento Europeu e do Conselho, de 31 de março de 2004, que estabelece procedimentos comunitários de autorização e de fiscalização de medicamentos para uso humano e veterinário e que institui uma Agência Europeia de Medicamentos ([^4^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0004));
 
 d) Regulamento (CE) n.º 1831/2003;
 
-e) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios ([^5^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0005)) e Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^6^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0006));
+e) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios ([^5^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0005)) e Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal ([^6^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0006));
 
 f) Regulamento (CE) n.º 1333/2008;
 
-g) Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^7^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0007));
+g) Regulamento (CE) n.º 1334/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo aos aromas e a determinados ingredientes alimentares com propriedades aromatizantes utilizados nos e sobre os géneros alimentícios ([^7^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0007));
 
-h) Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo à colocação no mercado e à utilização de alimentos para animais ([^8^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0008));
+h) Regulamento (CE) n.º 767/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, relativo à colocação no mercado e à utilização de alimentos para animais ([^8^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0008));
 
-i) Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado ([^9^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0009));
+i) Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, relativo à colocação dos produtos fitofarmacêuticos no mercado ([^9^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0009));
 
 j) Regulamento (CE) n.º 1223/2009;
 
-k) Diretiva 2009/48/CE do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à segurança dos brinquedos ([^10^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0010)).
+k) Diretiva 2009/48/CE do Parlamento Europeu e do Conselho, de 18 de junho de 2009, relativa à segurança dos brinquedos ([^10^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0010)).
 
 Não obstante o disposto no primeiro parágrafo, sempre que um produto biocida seja abrangido pelo âmbito de aplicação de um dos instrumentos atrás referidos e se destine a ser usado para fins não contemplados por esses instrumentos, o presente regulamento é igualmente aplicável a esse produto biocida se os fins a que se destina não forem objeto desses instrumentos.
 
 3. Salvo disposição expressa em contrário no presente regulamento ou noutra legislação da União, o presente regulamento em nada prejudica o disposto nos seguintes diplomas:
 
-a) Diretiva 67/548/CEE do Conselho, de 27 de junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^11^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0011));
+a) Diretiva 67/548/CEE do Conselho, de 27 de junho de 1967, relativa à aproximação das disposições legislativas, regulamentares e administrativas respeitantes à classificação, embalagem e rotulagem das substâncias perigosas ([^11^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0011));
 
-b) Diretiva 89/391/CEE do Conselho, de 12 de junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho ([^12^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0012));
+b) Diretiva 89/391/CEE do Conselho, de 12 de junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho ([^12^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0012));
 
-c) Diretiva 98/24/CE do Conselho, de 7 de abril de 1998, relativa à proteção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho ([^13^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0013));
+c) Diretiva 98/24/CE do Conselho, de 7 de abril de 1998, relativa à proteção da segurança e da saúde dos trabalhadores contra os riscos ligados à exposição a agentes químicos no trabalho ([^13^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0013));
 
-d) Diretiva 98/83/CE do Conselho, de 3 de novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^14^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0014));
+d) Diretiva 98/83/CE do Conselho, de 3 de novembro de 1998, relativa à qualidade da água destinada ao consumo humano ([^14^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0014));
 
-e) Diretiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^15^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0015));
+e) Diretiva 1999/45/CE do Parlamento Europeu e do Conselho, de 31 de maio de 1999, relativa à aproximação das disposições legislativas, regulamentares e administrativas dos Estados-Membros respeitantes à classificação, embalagem e rotulagem das preparações perigosas ([^15^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0015));
 
-f) Diretiva 2000/54/CE do Parlamento Europeu e do Conselho, de 18 de setembro de 2000, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes biológicos durante o trabalho ([^16^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0016));
+f) Diretiva 2000/54/CE do Parlamento Europeu e do Conselho, de 18 de setembro de 2000, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes biológicos durante o trabalho ([^16^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0016));
 
-g) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água ([^17^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0017));
+g) Diretiva 2000/60/CE do Parlamento Europeu e do Conselho, de 23 de outubro de 2000, que estabelece um quadro de ação comunitária no domínio da política da água ([^17^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0017));
 
-h) Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho ([^18^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0018));
+h) Diretiva 2004/37/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à proteção dos trabalhadores contra riscos ligados à exposição a agentes cancerígenos ou mutagénicos durante o trabalho ([^18^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0018));
 
-i) Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo a poluentes orgânicos persistentes ([^19^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0019));
+i) Regulamento (CE) n.º 850/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo a poluentes orgânicos persistentes ([^19^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0019));
 
 j) Regulamento (CE) n.º 1907/2006;
 
-k) Diretiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à publicidade enganosa e comparativa ([^20^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0020));
+k) Diretiva 2006/114/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à publicidade enganosa e comparativa ([^20^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0020));
 
-l) Regulamento (CE) n.º 689/2008 do Parlamento Europeu e do Conselho, de 17 de junho de 2008, relativo à exportação e importação de produtos químicos perigosos ([^21^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0021));
+l) Regulamento (CE) n.º 689/2008 do Parlamento Europeu e do Conselho, de 17 de junho de 2008, relativo à exportação e importação de produtos químicos perigosos ([^21^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0021));
 
-m) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^22^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0022));
+m) Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^22^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0022));
 
-n) Diretiva 2009/128/CE do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece um quadro de ação a nível comunitário para uma utilização sustentável dos pesticidas ([^23^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0023));
+n) Diretiva 2009/128/CE do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece um quadro de ação a nível comunitário para uma utilização sustentável dos pesticidas ([^23^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0023));
 
-o) Regulamento (CE) n.º 1005/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às substâncias que empobrecem a camada de ozono ([^24^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0024));
+o) Regulamento (CE) n.º 1005/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às substâncias que empobrecem a camada de ozono ([^24^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0024));
 
-p) Diretiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos ([^25^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0025));
+p) Diretiva 2010/63/UE do Parlamento Europeu e do Conselho, de 22 de setembro de 2010, relativa à proteção dos animais utilizados para fins científicos ([^25^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0025));
 
-q) Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais ([^26^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0026)).
+q) Diretiva 2010/75/UE do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, relativa às emissões industriais ([^26^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0026)).
 
 4. O artigo 69.º não é aplicável ao transporte de produtos biocidas por via ferroviária, rodoviária, fluvial, marítima ou aérea.
 

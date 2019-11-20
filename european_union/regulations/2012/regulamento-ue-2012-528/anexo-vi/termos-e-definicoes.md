@@ -8,7 +8,7 @@ Os subtítulos «Efeitos na saúde humana e animal», «Efeitos no ambiente», �
 
 «Efeitos nos organismos visados» corresponde ao critério ii): «não tem efeitos inaceitáveis nos organismos visados, em especial fenómenos de resistência ou resistência cruzada inaceitáveis, ou dor e sofrimento desnecessários nos vertebrados».
 
-«Efeitos na saúde humana e animal» corresponde ao critério iii): «não tem, por si mesmo nem em consequência dos seus resíduos, efeitos inaceitáveis, imediatos ou a prazo, na saúde humana, incluindo a dos grupos vulneráveis ([^42^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0048)), ou na saúde animal, diretamente ou através da água potável, dos géneros alimentícios, dos alimentos para animais ou do ar, ou através de quaisquer outros efeitos indiretos».
+«Efeitos na saúde humana e animal» corresponde ao critério iii): «não tem, por si mesmo nem em consequência dos seus resíduos, efeitos inaceitáveis, imediatos ou a prazo, na saúde humana, incluindo a dos grupos vulneráveis ([^42^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0056)), ou na saúde animal, diretamente ou através da água potável, dos géneros alimentícios, dos alimentos para animais ou do ar, ou através de quaisquer outros efeitos indiretos».
 
 «Efeitos no ambiente» corresponde ao critério iv): «não tem, por si mesmo nem em consequência dos seus resíduos, efeitos inaceitáveis no ambiente, tendo especialmente em conta o seguinte:
 

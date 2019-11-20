@@ -16,6 +16,21 @@
 | Categoria 4 – Substâncias de origem natural utilizadas tradicionalmente |  |  |  |
 | Óleo natural | Óleo de lavanda |  | CAS 8000-28-0 |
 | Óleo natural | Óleo de hortelã-pimenta |  | CAS 8006-90-4 |
+| [▼M4](http://publications.europa.eu/resource/celex/32019R1819) |  |  |  |
+| Não disponível | Vinagre [(^1^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0039) | Excluindo o vinagre que não constitua um género alimentício e o vinagre que contenha mais de 10% de ácido acético (quer constitua, quer não um género alimentício). | CAS 8028-52-2 |
+| [▼M5](http://publications.europa.eu/resource/celex/32019R1820) |  |  |  |
+| Não disponível | *Saccharomyces cerevisiae* (levedura) [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0040) | Excluindo a *Saccharomyces cerevisiae* que não constitua um género alimentício nem alimento para animais. | CAS 68876-77-7 |
+| [▼M6](http://publications.europa.eu/resource/celex/32019R1821) |  |  |  |
+| Não disponível | Ovo em pó [(^3^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0041) | Excluindo o ovo em pó que não constitua um género alimentício nem alimento para animais. |  |
+| [▼M7](http://publications.europa.eu/resource/celex/32019R1822) |  |  |  |
+| Não disponível | Mel [(^4^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0042) | Excluindo o mel que não constitua um género alimentício nem alimento para animais. | CAS 8028-66-8 |
+| [▼M8](http://publications.europa.eu/resource/celex/32019R1823) |  |  |  |
+| 200-333-3 | D-Frutose [(^5^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0043) | Excluindo a D-frutose que não constitua um género alimentício nem alimento para animais. | CAS 57-48-7 |
+| [▼M9](http://publications.europa.eu/resource/celex/32019R1824) |  |  |  |
+| Não disponível | Queijo [(^6^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0044) | Excluindo o queijo que não constitua um género alimentício nem alimento para animais. |  |
+| [▼M10](http://publications.europa.eu/resource/celex/32019R1825) |  |  |  |
+| Não disponível | Sumo de maçã concentrado [(^7^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0045) | Excluindo o sumo de maçã concentrado que não é abrangido pela definição constante do anexo I, parte I, ponto 2, da Diretiva 2001/112/CE do Conselho [(^8^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0046). |  |
+| [▼B](http://publications.europa.eu/resource/celex/32012R0528) |  |  |  |
 | Categoria 5 – Feromonas |  |  |  |
 | 222-226-0 | Oct-1-en3-ol |  |  |
 | Mistura | Feromona da traça da roupa |  |  |
@@ -32,3 +47,4 @@
 | 215-108-5 | Bentonite |  |  |
 | 203-376-6 | Citronelal |  |  |
 | 231-753-5 | Sulfato de ferro |  |  |
+| (^1^)A data de aprovação do vinagre em produtos do tipo 19 para efeitos do artigo 89.º, n.º 3, é 1 de junho de 2021. (^2^)A data de aprovação da *Saccharomyces cerevisiae* em produtos do tipo 19 para efeitos do artigo 89.º, n.º 3, é 1 de junho de 2021. (^3^)A data de aprovação do ovo em pó em produtos do tipo 19 para efeitos do artigo 89.º, n.º 3, é 1 de junho de 2021. (^4^)A data de aprovação do mel em produtos do tipo 19 para efeitos do artigo 89.º, n.º 3, é 1 de junho de 2021. (^5^)A data de aprovação da D-frutose em produtos do tipo 19 para efeitos do artigo 89.º, n.º 3, é 1 de junho de 2021. (^6^)A data de aprovação do queijo em produtos do tipo 19 para efeitos do artigo 89.º, n.º 3, é 1 de junho de 2021. (^7^)A data de aprovação do sumo de maçã concentrado em produtos do tipo 19 para efeitos do artigo 89.º, n.º 3, é 1 de junho de 2021. (^8^)Diretiva 2001/112/CE do Conselho, de 20 de dezembro de 2001, relativa aos sumos de frutos e a determinados produtos similares destinados à alimentação humana (JO L 10 de 12.1.2002, p. 58). |  |  |  |

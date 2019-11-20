@@ -10,7 +10,7 @@ Para favorecer uma transição harmoniosa da Diretiva 98/8/CE para o presente re
 
 a) substâncias ativas existentes que:
 
-i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
+i) foram avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007 ([^38^](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0038)) da Comissão, mas que ainda não foram aprovadas para o tipo de produto em causa; ou
 
 ii) estão a ser avaliadas ao abrigo do Regulamento (CE) n.º 1451/2007, mas que ainda não foram aprovadas para o tipo de produto em causa;
 

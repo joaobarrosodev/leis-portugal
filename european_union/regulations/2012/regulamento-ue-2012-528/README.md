@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-06-27 | Regulamento (UE) n. ° 528/2012 do Parlamento Europeu e do Conselho, de 22 de maio de 2012 |
 | 2013-09-23 | REGULAMENTO DELEGADO (UE) N. o 736/2013 e mais 1 ato |
 | 2014-04-25 | REGULAMENTO (UE) N. o 334/2014 |
+| 2019-11-20 | REGULAMENTO DELEGADO (UE) 2019/1819 e mais 6 atos |

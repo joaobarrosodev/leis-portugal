@@ -25,28 +25,28 @@ São também aplicáveis as condições relativas à não-exigência de determin
 | 2.11. Perfil analítico de pelo menos cinco lotes representativos (g/kg de substância ativa) incluindo informações sobre o teor das impurezas referidas em 2.10 |  |  |
 | 2.12. Origem da substância ativa natural ou do(s) precursor(es) da substância ativa (por exemplo extrato floral) |  |  |
 | 3. PROPRIEDADES FÍSICO-QUÍMICAS DA SUBSTÂNCIA ATIVA |  |  |
-| 3.1. Aspeto [(^1^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0042) |  |  |
+| 3.1. Aspeto [(^1^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0050) |  |  |
 | 3.1.1. Estado de agregação (a 20 °C e 101,3 kPa) |  |  |
 | 3.1.2. Estado físico (isto é, viscoso, cristalino, em pó) (a 20 °C e 101,3 kPa) |  |  |
 | 3.1.3. Cor (a 20 °C e 101,3 kPa) |  |  |
 | 3.1.4. Odor (a 20 °C e 101,3 kPa) |  |  |
-| 3.2. Ponto de fusão/congelação [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
+| 3.2. Ponto de fusão/congelação [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
 | 3.3. Acidez, alcalinidade |  |  |
-| 3.4. Ponto de ebulição [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
-| 3.5. Densidade relativa [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
-| 3.6. Dados dos espetros de absorção (ultravioleta/visível (UV/VIS), infravermelho (IV), ressonância magnética nuclear – RMN) e espetrometria de massa, extinção molar a comprimentos de onda adequados, se for caso disso [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
-| 3.7. Pressão de vapor [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
+| 3.4. Ponto de ebulição [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
+| 3.5. Densidade relativa [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
+| 3.6. Dados dos espetros de absorção (ultravioleta/visível (UV/VIS), infravermelho (IV), ressonância magnética nuclear – RMN) e espetrometria de massa, extinção molar a comprimentos de onda adequados, se for caso disso [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
+| 3.7. Pressão de vapor [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
 | 3.7.1. A constante da lei de Henry deve ser sempre indicada para sólidos e líquidos se puder ser calculada |  |  |
-| 3.8. Tensão superficial [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
-| 3.9. Hidrossolubilidade [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
-| 3.10. Coeficiente de partição n-octanol/água e sua dependência do pH [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
-| 3.11. Estabilidade térmica, identidade dos produtos de degradação [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) |  |  |
+| 3.8. Tensão superficial [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
+| 3.9. Hidrossolubilidade [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
+| 3.10. Coeficiente de partição n-octanol/água e sua dependência do pH [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
+| 3.11. Estabilidade térmica, identidade dos produtos de degradação [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) |  |  |
 | 3.12. Reatividade com os materiais do recipiente |  |  |
 | 3.13. Constante de dissociação | ADS |  |
 | 3.14. Granulometria |  |  |
 | 3.15. Viscosidade | ADS |  |
-| 3.16. Solubilidade em solventes orgânicos, incluindo efeitos da temperatura na solubilidade [(^2^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0043) | ADS |  |
-| 3.17. Estabilidade nos solventes orgânicos utilizados nos produtos biocidas e identidade dos produtos de degradação pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0042) | ADS |  |
+| 3.16. Solubilidade em solventes orgânicos, incluindo efeitos da temperatura na solubilidade [(^2^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0051) | ADS |  |
+| 3.17. Estabilidade nos solventes orgânicos utilizados nos produtos biocidas e identidade dos produtos de degradação pertinentes [(^1^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0050) | ADS |  |
 | 4. PERIGOS FÍSICOS E RESPETIVAS CARACTERÍSTICAS |  |  |
 | 4.1. Explosivos |  |  |
 | 4.2. Gases inflamáveis |  |  |
@@ -254,7 +254,7 @@ São também aplicáveis as condições relativas à não-exigência de determin
 | 11.7. Possibilidade de neutralização dos efeitos |  |  |
 | 11.8. Condições de descarga controlada, incluindo características de lixiviação aquando da eliminação |  |  |
 | 11.9. Condições de incineração controlada |  |  |
-| 11.10. Identificação de quaisquer substâncias abrangidas pela Lista I ou pela Lista II do Anexo da Diretiva 80/68/CEE do Conselho, de 17 de dezembro de 1979, relativa à proteção das águas subterrâneas contra a poluição causada por certas substâncias perigosas [(^3^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0044), pelos Anexos I e II da Diretiva 2006/118/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à proteção das águas subterrâneas contra a poluição e a deterioração [(^4^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0045), pelo Anexo I da Diretiva 2008/105/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativa a normas de qualidade ambiental no domínio da política da água [(^5^)](http://publications.europa.eu/resource/cellar/440f20d5-fe14-11e3-831f-01aa75ed71a1.0015.02/DOC_3#E0046), pela Parte B do Anexo I da Diretiva 98/83/CE ou pelos Anexos VIII e X da Diretiva 2000/60/CE |  |  |
+| 11.10. Identificação de quaisquer substâncias abrangidas pela Lista I ou pela Lista II do Anexo da Diretiva 80/68/CEE do Conselho, de 17 de dezembro de 1979, relativa à proteção das águas subterrâneas contra a poluição causada por certas substâncias perigosas [(^3^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0052), pelos Anexos I e II da Diretiva 2006/118/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa à proteção das águas subterrâneas contra a poluição e a deterioração [(^4^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0053), pelo Anexo I da Diretiva 2008/105/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008, relativa a normas de qualidade ambiental no domínio da política da água [(^5^)](http://publications.europa.eu/resource/cellar/ca4a72f3-20d9-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#E0054), pela Parte B do Anexo I da Diretiva 98/83/CE ou pelos Anexos VIII e X da Diretiva 2000/60/CE |  |  |
 | 12. CLASSIFICAÇÃO, ROTULAGEM E EMBALAGEM |  |  |
 | 12.1. Indicar a classificação e rotulagem existentes |  |  |
 | 12.2. Classificação de perigo da substância ou substâncias decorrente da aplicação do Regulamento (CE) n.º 1272/2008 |  |  |
