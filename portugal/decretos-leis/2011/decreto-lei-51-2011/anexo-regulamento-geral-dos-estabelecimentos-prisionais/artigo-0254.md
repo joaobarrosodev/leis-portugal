@@ -8,4 +8,6 @@
 
 4 - É também remetida cópia do plano terapêutico e de reabilitação a todas as entidades que intervêm na sua execução.
 
-5 - O disposto no presente artigo aplica-se, com as necessárias adaptações, à execução de internamento em unidades de saúde mental não prisionais.
+5 - [Revogado.]
+
+> Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 70/2019 - Diário da República n.º 100/2019, Série I de 2019-05-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/70-2019-122393532), em vigor a partir de 2019-11-20

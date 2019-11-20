@@ -624,9 +624,17 @@
 
 [Artigo 254.º — Plano terapêutico e de reabilitação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0254.md)
 
+[Artigo 254.º-A — Regimes](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0254-a.md)
+
+[Artigo 254.º-B — Licenças de saída](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0254-b.md)
+
 [Artigo 255.º — Meios especiais de segurança](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0255.md)
 
+[Artigo 255.º-A — Procedimento disciplinar](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0255-a.md)
+
 [Artigo 256.º — Formação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0256.md)
+
+[Artigo 256.º-A — Continuidade dos cuidados após a libertação](anexo-regulamento-geral-dos-estabelecimentos-prisionais/artigo-0256-a.md)
 
 ## Parte VI — Disposições finais
 
