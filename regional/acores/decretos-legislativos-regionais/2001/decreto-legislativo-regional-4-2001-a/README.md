@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2001-03-06 | Decreto Legislativo Regional n.º 4/2001/A |
+| 2019-11-23 | Decreto Legislativo Regional n.º 27/2019/A |
