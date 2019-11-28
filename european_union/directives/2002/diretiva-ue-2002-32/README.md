@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-12-27 | REGULAMENTO (UE) N. o 1275/2013 |
 | 2015-02-27 | REGULAMENTO (UE) 2015/186 |
 | 2019-07-26 | REGULAMENTO (UE) 2017/2229 e mais 1 ato |
+| 2019-11-28 | REGULAMENTO (UE) 2019/1869 |
