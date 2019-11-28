@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-05-24 | DECISÃO DE EXECUÇÃO (UE) 2017/888 |
 | 2017-11-22 | DECISÃO DE EXECUÇÃO (UE) 2017/2173 |
 | 2018-02-08 | DECISÃO DE EXECUÇÃO (UE) 2018/187 |
+| 2019-11-28 | DECISÃO DE EXECUÇÃO (UE) 2019/1970 |
