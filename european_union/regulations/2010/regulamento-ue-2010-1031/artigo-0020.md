@@ -2,13 +2,13 @@
 
 1. Antes de apresentarem as suas primeiras licitações directamente através de qualquer plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, as pessoas elegíveis nos termos do artigo 18.º, n.º 1 ou 2, apresentam à plataforma em questão uma candidatura de admissão a leilões.
 
-Quando uma plataforma de leilões organiza um mercado secundário, os membros ou participantes no mercado secundário organizado pela plataforma de leilões em causa que cumpram os requisitos estabelecidos no artigo 19.º, n.º 1, são admitidos a leilões sem necessidade de apresentação de candidatura ao abrigo do primeiro parágrafo do presente número.
+Os membros ou participantes no mercado secundário organizado pela plataforma de leilões em causa que cumpram os requisitos estabelecidos no artigo 19.º, n.º 1, são admitidos a licitar sem necessidade de apresentação de candidatura ao abrigo do primeiro parágrafo do presente número.
 
 2. A candidatura de admissão a leilões apresentada ao abrigo do n.º 1 é efetuada mediante a apresentação de um formulário de candidatura preenchido à plataforma de leilões. O formulário de candidatura e o seu acesso através da Internet são fornecidos e mantidos pela plataforma de leilões em questão.
 
 3. A candidatura de admissão a leilões deve ser acompanhada de cópias devidamente autenticadas de todos os documentos justificativos exigidos pela plataforma de leilões para demonstrar que o candidato cumpre os requisitos estabelecidos no artigo 19.º, n.^os^ 2 e 3. A candidatura de admissão a leilões deve incluir, no mínimo, os elementos enumerados no anexo II.
 
-4. A candidatura de admissão a leilões, incluindo os documentos justificativos, deve, mediante pedido, ser colocada à disposição para inspecção pelo supervisor de leilões, pelas autoridades nacionais competentes responsáveis pela aplicação da lei de um Estado-Membro que conduzam investigações nos termos do artigo 62.º, n.º 3, alínea e), bem como pelos organismos competentes da União que participem em investigações de âmbito transfronteiriço.
+4. A candidatura de admissão a leilões, incluindo os documentos justificativos, deve, mediante pedido, ser colocada à disposição para inspeção pelas autoridades nacionais competentes responsáveis pela aplicação da lei de um Estado-Membro que conduzam investigações nos termos do artigo 62.º, n.º 3, alínea e), bem como pelos organismos competentes da União que participem em investigações de âmbito transfronteiriço.
 
 5. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, pode recusar a admissão aos seus leilões se o candidato se recusar a cumprir qualquer dos seguintes requisitos:
 
@@ -21,8 +21,6 @@ c) Permitir investigações ou verificações, solicitadas pela plataforma de le
 d) Dar seguimento a pedidos da plataforma de leilões sobre informações exigidas a um candidato, aos clientes de um candidato ou aos clientes dos seus clientes, conforme previsto no artigo 18.º, n.º 4, para fins de verificação do cumprimento dos requisitos estabelecidos no artigo 19.º, n.º 3;
 
 e) Atender pedidos da plataforma de leilões sobre informações necessárias para verificação do cumprimento dos requisitos estabelecidos no artigo 19.º, n.º 2.
-
-6. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, aplica as medidas previstas no artigo 13.º, n.º 4, da Directiva 2005/60/CE no que se refere às suas transacções ou relações comerciais com pessoas politicamente expostas, independentemente do seu país de residência.
 
 7. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, exige que os candidatos à admissão aos seus leilões garantam que os clientes dos referidos candidatos dão seguimento a qualquer pedido efectuado nos termos do n.º 5 e que os clientes dos clientes dos candidatos, na acepção do artigo 18.º, n.º 4, procedem de igual modo.
 

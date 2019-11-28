@@ -10,7 +10,7 @@ c) Violem de forma intencional ou recorrente o presente regulamento, os termos e
 
 2. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, recusa a admissão aos seus leilões e revoga ou suspende uma admissão já concedida, em caso de suspeita de branqueamento de capitais, financiamento do terrorismo, actividade criminosa ou abuso de mercado em relação a um candidato, desde que seja improvável que tal recusa, revogação ou suspensão comprometa os esforços das autoridades nacionais competentes no sentido de instaurar acções ou deter os suspeitos de tais actividades.
 
-Nesse caso, a plataforma de leilões em questão deve informar a unidade de informação financeira (UIF) referida no artigo 21.º da Directiva 2005/60/CE, em conformidade com o estabelecido no artigo 55.º, n.º 2, do presente regulamento.
+Nesse caso, a plataforma de leilões em questão deve informar a unidade de informação financeira (UIF) referida no artigo 32.º da Diretiva (UE) 2015/849, em conformidade com o estabelecido no artigo 55.º, n.º 2, do presente regulamento.
 
 3. Uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, pode recusar a admissão aos seus leilões e revogar ou suspender uma admissão já concedida a pessoas que:
 

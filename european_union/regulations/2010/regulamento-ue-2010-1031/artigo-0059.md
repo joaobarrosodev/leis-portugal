@@ -2,15 +2,13 @@
 
 1. O presente artigo é aplicável a:
 
-a) Pessoas autorizadas a licitar nos termos do artigo 18.º, n.º 2;
-
-b) Empresas de investimento e instituições de crédito referidas no artigo 18.º, n.º 1, alíneas b) e c), autorizadas a licitar nos termos do artigo 18.º, n.º 3.
+a) Pessoas autorizadas a licitar nos termos do artigo 18.º, n.º 2.
 
 2. As pessoas referidas no n.º 1 aplicarão as seguintes regras de conduta na sua relação com os seus clientes:
 
 a) Devem aceitar as instruções dos seus clientes em condições comparáveis;
 
-b) Podem recusar-se a licitar em nome de um cliente, caso tenham motivos razoáveis para suspeitar de branqueamento de capitais, financiamento do terrorismo, actividade criminosa ou abuso de mercado, sob reserva da legislação nacional que transpõe os artigos 24.º e 28.º da Directiva 2005/60/CE;
+b) Devem recusar-se a licitar em nome de um cliente, caso tenham motivos razoáveis para suspeitar de branqueamento de capitais, financiamento do terrorismo, atividade criminosa ou abuso de mercado, sob reserva da legislação nacional que transpõe os artigos 35.º e 39.º da Diretiva (UE) 2015/849;
 
 c) Podem recusar-se a licitar em nome de um cliente, caso tenham motivos razoáveis para suspeitar de que este não tem capacidade financeira para pagar as licenças de emissão para as quais pretende licitar;
 
@@ -40,7 +38,7 @@ Uma eventual parte do depósito referido na alínea e) não utilizado para satis
 
 3. As pessoas referidas no n.º 1 devem aplicar as seguintes regras de conduta quando licitam por conta própria ou em nome dos seus clientes:
 
-a) Devem facultar quaisquer informações solicitadas por qualquer plataforma de leilões em que tenham sido admitidos a licitar ou pelo supervisor de leilões no desempenho das suas funções nos termos do presente regulamento;
+a) Devem facultar quaisquer informações solicitadas por qualquer plataforma de leilões em que tenham sido admitidas a licitar no desempenho das suas funções nos termos do presente regulamento;
 
 b) Devem actuar com integridade, diligência razoável, cuidado e empenho.
 
@@ -52,7 +50,7 @@ a) Gozarem de uma reputação suficientemente boa e tiverem experiência suficie
 
 b) Tiverem criado os processos e verificações necessários para gerir conflitos de interesses e servir os melhores interesses dos seus clientes;
 
-c) Cumprirem os requisitos da legislação nacional de transposição da Directiva 2005/60/CE;
+c) Cumprirem os requisitos da legislação nacional de transposição da Diretiva (UE) 2015/849;
 
 d) Cumprirem quaisquer outras medidas consideradas necessárias, tendo em conta a natureza dos serviços de leilão que oferecem e o nível de sofisticação dos clientes em questão em termos do seu perfil de investidor ou comercial, bem como a avaliação do risco potencial de branqueamento de capitais, financiamento do terrorismo ou actividade criminosa.
 

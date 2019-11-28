@@ -1,13 +1,1 @@
-###### Artigo 13.º — Calendário dos leilões individuais de licenças de emissão abrangidas pelo capítulo II da Directiva 2003/87/CE realizados pelas plataformas de leilões designadas nos termos do artigo 26.º, n. ^os^ 1 ou 2 do presente regulamento
-
-1. As plataformas de leilões designadas nos termos do artigo 26.º, n.^os^ 1 ou 2, do presente regulamento devem determinar e publicar os períodos de licitação, os volumes individuais e as datas dos leilões das licenças de emissão abrangidas pelo capítulo II da Directiva 2003/87/CE a leiloar em leilões individuais em 2012, até 30 de Setembro de 2011 ou o mais cedo possível a partir dessa data, após ter consultado previamente a Comissão e obtido o seu parecer sobre a matéria. As plataformas de leilões em questão devem ter na máxima consideração o parecer da Comissão.
-
-2. A partir de 2013, as plataformas de leilões designadas nos termos do artigo 26.º, n.^os^ 1 ou 2, do presente regulamento devem em princípio determinar e publicar os períodos de licitação, os volumes individuais e as datas dos leilões, bem como o produto leiloado e as datas de pagamento e entrega das licenças de emissão abrangidas pelo capítulo II da Diretiva 2003/87/CE a leiloar em cada ano civil em leilões individuais, até 30 de setembro do ano anterior, ou o mais cedo possível a partir dessa data, após ter consultado previamente a Comissão e obtido o seu parecer sobre a matéria. As plataformas de leilões em questão devem ter na máxima consideração o parecer da Comissão.
-
-As plataformas de leilões em questão podem ajustar os períodos de licitação, os volumes individuais e as datas dos leilões, bem como o produto a leiloar e as datas de pagamento e entrega das licenças de emissão abrangidas pelo capítulo II da Directiva 2003/87/CE a leiloar em leilões individuais no último ano de cada período de negociação, a fim de terem em conta as restantes licenças de emissão que permaneçam na reserva especial referida no artigo 3.º-F dessa mesma directiva.
-
-3. As plataformas de leilões designadas nos termos do artigo 26.º, n.^os^ 1 ou 2 do presente regulamento, devem basear as suas determinações e publicações, previstas nos n.^os^ 1 e 2, na decisão da Comissão adoptada nos termos do artigo 3.º-E, n.º 3, da Directiva 2003/87/CE.
-
-4. As disposições relativas ao calendário dos leilões individuais de licenças de emissão abrangidas pelo capítulo II da Directiva 2003/87/CE realizados por uma plataforma de leilões que não as designadas nos termos do artigo 26.º, n.^os^ 1 ou 2, do presente regulamento são determinadas e publicadas nos termos do artigo 32.º do presente regulamento.
-
-O artigo 32.º também é aplicável aos leilões realizados ao abrigo do disposto no artigo 30.º, n.º 7, segundo parágrafo, pela plataforma de leilões designada nos termos do artigo 26.º, n.^os^ 1 ou 2.
+###### Artigo 13.º

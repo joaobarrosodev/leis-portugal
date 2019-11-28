@@ -18,10 +18,12 @@ ii) a entrega das licenças de emissão leiloadas aos licitantes vencedores ou a
 
 iii) a gestão das garantias, incluindo a eventual constituição de margens, prestadas pelo leiloeiro ou pelos licitantes nos termos dos artigos 49.º e 50.º;
 
-f) A apresentação ao supervisor de leilões de todas as informações relativas à realização dos leilões necessárias para o desempenho das suas funções de supervisor de leilões, nos termos do artigo 53.º;
+f) A apresentação à Comissão de todas as informações relativas à realização dos leilões, nos termos do artigo 53.º;
 
-g) A [**►M1**](http://publications.europa.eu/resource/celex/32011R1210) vigilância**◄** dos leilões, a notificação de suspeitas de branqueamento de capitais, financiamento do terrorismo, actividade criminosa ou abuso de mercado, bem como a aplicação de eventuais medidas correctivas ou sanções necessárias, incluindo a disponibilização de um mecanismo de resolução extrajudicial de litígios, nos termos dos [**►M1**](http://publications.europa.eu/resource/celex/32011R1210) artigos 54.º a 59.º **◄** e do artigo 64.º, n.º 1.
+g) A vigilância dos leilões, a notificação de suspeitas de branqueamento de capitais, financiamento do terrorismo, atividade criminosa ou abuso de mercado, bem como a aplicação de eventuais medidas corretivas ou sanções necessárias, incluindo a disponibilização de um mecanismo de resolução extrajudicial de litígios, nos termos dos artigos 54.º a 59.º e do artigo 64.º, n.º 1;
+
+h) Comunicação de informações nos termos do artigo 36.º.
 
 2. No mínimo 20 dias de negociação antes do início do primeiro período de licitação gerido pela plataforma de leilões designada nos termos do artigo 26.º, n.º 1, a plataforma deve estar ligada, pelo menos, a um sistema de compensação ou de liquidação.
 
-3. No prazo de três meses a contar da data da sua designação, a plataforma de leilões deve apresentar a sua estratégia pormenorizada de saída à Comissão, que consultará o supervisor de leilões a seu respeito. No prazo de dois meses a contar da data da receção do parecer do supervisor de leilões nos termos do artigo 25.º, n.º 6, a plataforma de leilões procederá à revisão e, se for caso disso, à alteração, da sua estratégia de saída, tendo na máxima consideração o referido parecer.
+3. No prazo de três meses a contar da data da sua designação, a plataforma de leilões deve apresentar a sua estratégia pormenorizada de saída à Comissão.

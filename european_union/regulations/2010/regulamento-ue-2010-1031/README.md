@@ -19,3 +19,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-11-10 | REGULAMENTO (UE) N. o 1042/2012 |
 | 2013-11-15 | REGULAMENTO (UE) N. o 1143/2013 |
 | 2014-02-27 | REGULAMENTO (UE) N. o 176/2014 |
+| 2019-11-28 | REGULAMENTO (UE) 2017/1902 e mais 2 atos |

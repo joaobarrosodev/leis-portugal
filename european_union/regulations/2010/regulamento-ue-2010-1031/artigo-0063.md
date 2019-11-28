@@ -1,6 +1,6 @@
 ###### Artigo 63.º — Regime linguístico
 
-1. As informações escritas facultadas por qualquer plataforma de leilões ao abrigo do artigo 60.º, n.^os^ 1 e 3, ou pelo supervisor de leilões ao abrigo do artigo 60.º, n.º 2, ou do seu contrato de designação, não publicadas no *Jornal Oficial da União Europeia*, devem ser apresentadas numa das línguas usuais na esfera financeira internacional.
+1. As informações escritas facultadas por qualquer plataforma de leilões ao abrigo do artigo 60.º, n.^os^ 1 e 3, ou do seu contrato de designação, não publicadas no *Jornal Oficial da União Europeia*, devem ser apresentadas numa das línguas usuais na esfera financeira internacional.
 
 2. Qualquer Estado-Membro pode facultar, a expensas próprias, a tradução de toda a informação contemplada no n.º 1 de qualquer plataforma de leilões para a língua ou línguas oficiais desse Estado-Membro.
 

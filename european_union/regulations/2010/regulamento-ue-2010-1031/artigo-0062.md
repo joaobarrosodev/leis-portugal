@@ -20,9 +20,7 @@ ii) dar uma indicação quanto ao preço final de leilão antes de qualquer leil
 
 e) Informações prestadas por pessoas no âmbito do estabelecimento ou da manutenção da relação com os licitantes ou no âmbito da supervisão da referida relação nos termos dos artigos 19.º, 20.º e 21.º e 54.º;
 
-f) Os relatórios do supervisor de leilões elaborados nos termos do artigo 25.º, n.^os^ 1 a 6, excepto as partes contidas nas versões não confidenciais dos relatórios do supervisor de leilões publicados pela Comissão nos termos do artigo 60.º, n.º 2;
-
-g) Segredos comerciais transmitidos por pessoas que participam num processo concorrencial para designar uma plataforma de leilões ou o supervisor de leilões;
+g) Segredos comerciais transmitidos por pessoas que participam num processo concorrencial para designar uma plataforma de leilões;
 
 h) Informações sobre o algoritmo utilizado para a selecção aleatória das licitações empatadas, referido no artigo 7.º, n.º 2;
 
@@ -42,8 +40,6 @@ d) Seja tornada pública em execução de uma decisão do tribunal;
 
 e) [**►M1**](http://publications.europa.eu/resource/celex/32011R1210) Seja divulgada ou tornada pública**◄** no âmbito de qualquer investigação ou procedimento criminal, administrativo ou judicial realizado na União;
 
-f) Seja divulgada por qualquer plataforma de leilões ao supervisor de leilões com o objectivo de permitir ou ajudar o supervisor de leilões a desempenhar as suas funções ou a cumprir as suas obrigações relativas aos leilões;
-
 g) Seja compilada ou redigida antes da sua divulgação, pelo que não é provável que seja perceptível a informação relativa aos seguintes elementos:
 
 i) licitações ou instruções de licitação individuais,
@@ -56,8 +52,6 @@ iv) candidaturas individuais de admissão a leilões,
 
 v) relações individuais com os licitantes;
 
-h) Seja referida no n.º 1, alínea f), desde que seja divulgada ao público de forma ordenada e não discriminatória pelas autoridades nacionais competentes dos Estados-Membros no caso de informações abrangidas pelo artigo 25.º, n.º 2, alínea c), e pela Comissão, no caso das informações abrangidas pelo artigo 25.º, n.º 2;
-
 i) Seja referida no n.º 1, alínea g), desde que seja divulgada a pessoas que trabalhem para os Estados-Membros ou para a Comissão no âmbito do processo de concurso concorrencial referido no n.º 1, alínea g), que estão por sua vez vinculadas à obrigação de sigilo profissional, por força do seu contrato de trabalho;
 
 j) Seja tornada pública após o termo de um período de 30 meses, com início a partir de qualquer uma das seguintes datas, sob reserva de eventuais obrigações subsistentes de sigilo profissional ao abrigo do direito da União:
@@ -66,15 +60,13 @@ i) a data de início do período de licitação do leilão em que a informação
 
 ii) a data do fim da relação estabelecida com um licitante no que respeita à informação confidencial referida no n.º 1, alínea e),
 
-iii) a data do relatório do supervisor de leilões no que respeita à informação confidencial referida no n.º 1, alínea f),
-
 iv) a data de apresentação da informação no processo de concurso concorrencial no que respeita à informação confidencial referida no n.º 1, alínea g).
 
-4. As medidas necessárias para assegurar que a informação confidencial não seja revelada de forma ilícita e as consequências de qualquer tipo de revelação ilícita por parte de uma plataforma de leilões ou do supervisor de leilões, incluindo as pessoas contratadas para trabalhar para estes, devem estar estabelecidas nos seus contratos de designação.
+4. As medidas necessárias para assegurar que a informação confidencial não seja revelada de forma ilícita e as consequências de qualquer tipo de revelação ilícita por parte de uma plataforma de leilões, incluindo as pessoas contratadas para trabalhar para esta, devem estar estabelecidas no seu contrato de designação.
 
-5. A informação confidencial obtida por qualquer plataforma de leilões ou pelo supervisor de leilões, incluindo as pessoas contratadas para trabalhar para estes, deve ser utilizada exclusivamente para efeitos do desempenho das suas obrigações ou do exercício das suas funções relativas aos leilões.
+5. A informação confidencial obtida por qualquer plataforma de leilões, incluindo as pessoas contratadas para trabalhar para esta, deve ser utilizada exclusivamente para efeitos do desempenho das suas obrigações ou do exercício das suas funções relativas aos leilões.
 
-6. As disposições dos n.^os^ 1 a 5 não prejudicam o intercâmbio de informação confidencial entre a plataforma de leilões e o supervisor de leilões, nem entre qualquer destes e:
+6. [**►M8**](http://publications.europa.eu/resource/celex/32019R1868) As disposições dos n.^os^ 1 a 5 não obstam ao intercâmbio de informações confidenciais entre as plataformas de leilões e:**◄**
 
 a) As autoridades nacionais responsáveis pela supervisão de uma plataforma de leilões;
 
@@ -84,4 +76,4 @@ c) A Comissão.
 
 A informação confidencial trocada nos termos do presente número não deve ser divulgada a outras pessoas para além das referidas nas alíneas a), b) e c) contrariamente ao disposto no n.º 2.
 
-7. Qualquer pessoa que trabalhe ou tenha trabalhado para uma plataforma de leilões ou para o supervisor de leilões, no âmbito dos leilões, está obrigada a sigilo profissional, e deve garantir a protecção da informação confidencial nos termos do presente artigo.
+7. Qualquer pessoa que trabalhe ou tenha trabalhado para uma plataforma de leilões, no âmbito dos leilões, está obrigada a sigilo profissional, e deve garantir a proteção da informação confidencial nos termos do presente artigo.

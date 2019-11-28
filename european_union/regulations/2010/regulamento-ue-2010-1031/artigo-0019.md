@@ -1,6 +1,6 @@
 ###### Artigo 19.º — Requisitos de admissão a leilões
 
-1. Os membros ou participantes num mercado secundário organizado por uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, que sejam pessoas elegíveis nos termos do artigo 18.º, n.^os^ 1 e 2, são admitidos a licitação directa em leilões realizados por essa plataforma sem estar sujeitos a requisitos adicionais de admissão, desde que cumpram integralmente as seguintes condições:
+1. Os membros ou participantes no mercado secundário organizado por uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, e que sejam pessoas elegíveis nos termos do artigo 18.º, n.^os^ 1 ou 2, são admitidos a licitar diretamente em leilões realizados por essa plataforma de leilões sem estarem sujeitos a requisitos adicionais de admissão, desde que cumpram integralmente as seguintes condições:
 
 a) Os requisitos de admissão do membro ou do participante para a negociação de licenças de emissão no mercado secundário organizado pela plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, não são menos rigorosos do que os enumerados no n.º 2 do presente artigo;
 
@@ -23,8 +23,6 @@ f) Forneçam à plataforma de leilões em questão garantias no que diz respeito
 g) Tenham estabelecido ou estejam em condições de estabelecer, quando para tal solicitados, os processos internos, procedimentos e acordos contratuais necessários para cumprir a obrigação relativa à quantidade máxima de licitações imposta nos termos do artigo 57.º;
 
 h) Cumpram os requisitos estabelecidos no artigo 49.º, n.º 1.
-
-Quando uma plataforma de leilões designada nos termos do artigo 26.º, n.º 1, ou do artigo 30.º, n.º 1, não organiza um mercado secundário, as pessoas elegíveis nos termos do artigo 18.º, n.º 1 ou 2, são admitidas a licitação directa nos leilões realizados por essa plataforma desde que satisfaçam as condições estabelecidas nas alíneas a) a h) do presente número.
 
 3. As pessoas abrangidas pelo âmbito de aplicação do artigo 18.º, n.º 1, alíneas b) e c), ou do artigo 18.º, n.º 2, que apresentem licitações em nome dos seus clientes são responsáveis por garantir que estejam integralmente cumpridas todas as seguintes condições:
 
