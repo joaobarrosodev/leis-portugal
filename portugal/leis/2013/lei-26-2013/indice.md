@@ -191,3 +191,13 @@
 [Parte C](anexo-v/parte-c.md)
 
 [Parte D — Requisitos a observar no registo das aplicações aéreas](anexo-v/parte-d.md)
+
+## Anexo VI
+
+> Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 169/2019 - Diário da República n.º 230/2019, Série I de 2019-11-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/169-2019-126731019), em vigor a partir de 2019-11-30
+
+[Secção I — Indicadores de risco harmonizados](anexo-vi/seccao-i.md)
+
+[Secção II — Indicador de risco harmonizado 1: indicador de risco harmonizado com base no perigo, baseado nas quantidades de substâncias ativas colocadas no mercado em produtos fitofarmacêuticos ao abrigo do Regulamento (CE) n.º 1107/2009, do Parlamento Europeu e do Conselho, de 21 de outubro](anexo-vi/seccao-ii.md)
+
+[Secção III — Indicador de risco harmonizado 2: indicador de risco harmonizado baseado no número de autorizações concedidas ao abrigo do artigo 53.º do Regulamento (CE) n.º 1107/2009, do Parlamento Europeu e do Conselho, de 21 de outubro](anexo-vi/seccao-iii.md)
