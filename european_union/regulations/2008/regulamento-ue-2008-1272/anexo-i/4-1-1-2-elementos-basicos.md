@@ -1,0 +1,7 @@
+### 4.1.1.2. Elementos básicos
+
+4.1.1.2.0. [**►M12**](http://publications.europa.eu/resource/celex/32016R0918) A classe de perigo «Perigoso para o ambiente aquático» divide-se do seguinte modo: — perigo (agudo) de curto prazo para o ambiente aquático, — perigo (crónico) de longo prazo para o ambiente aquático.**◄**
+
+4.1.1.2.1. Os elementos básicos usados para classificar os perigos para o ambiente aquático são: — Toxicidade aguda em ambiente aquático, — Toxicidade crónica em ambiente aquático, — Bioacumulação potencial ou real, e — Degradação (biótica ou abiótica) de produtos químicos orgânicos.
+
+4.1.1.2.2. De preferência, devem obter-se dados pelos métodos de ensaio normalizados referidos no n.º 3 do artigo 8.º. Na prática, utilizar-se-ão também dados de outros métodos de ensaio normalizados, como métodos nacionais, quando forem considerados equivalentes. Se existirem dados válidos, obtidos através de ensaios não normalizados e de métodos sem ensaios, aqueles podem ser considerados na classificação, caso respeitem os requisitos especificados na secção 1 do anexo XI do Regulamento (CE) n.º 1907/2006. Regra geral, os dados da toxicidade para espécies de água doce e salgada serão considerados aptos a serem usados na classificação, caso os métodos de ensaios sejam equivalentes. Na ausência destes dados, a classificação deverá basear-se nos melhores dados disponíveis. Ver igualmente a parte 1.

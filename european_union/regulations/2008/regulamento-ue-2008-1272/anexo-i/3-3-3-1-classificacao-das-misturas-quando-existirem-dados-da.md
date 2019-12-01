@@ -1,0 +1,5 @@
+### 3.3.3.1. Classificação das misturas quando existirem dados da mistura completa
+
+3.3.3.1.1. A mistura deve ser classificada em função dos critérios aplicáveis às substâncias e tendo em conta a abordagem faseada para avaliar dados respeitantes a esta classe de perigo.
+
+3.3.3.1.2. Ao considerarem os ensaios das misturas, os classificadores são incentivados a utilizar uma abordagem faseada de ponderação da suficiência da prova, tal como incluída nos critérios de classificação de substâncias relativamente à corrosão cutânea, às lesões oculares graves/irritação ocular, a fim de ajudar a assegurar uma classificação precisa e de evitar ensaios desnecessários em animais. Na ausência de outras informações, considera-se que uma mistura provoca lesões oculares graves (categoria 1) se tiver um pH ≤ 2 ou ≥ 11,5. No entanto, se a reserva ácida/alcalina sugerir que a mistura pode não provocar lesões oculares graves, apesar do valor baixo ou alto de pH, tal necessita de ser confirmado por outros dados, de preferência provenientes de um ensaio *in vitro* validado e adequado.

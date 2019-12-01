@@ -8,7 +8,7 @@ O Regulamento (CE) n.º 1907/2006 é alterado do seguinte modo a partir da entra
 
 a) A alínea b) é substituída pelo seguinte texto:
 
-«b) Limites de concentração específicos fixados na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*3^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0032));
+«b) Limites de concentração específicos fixados na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008 do Parlamento Europeu e do Conselho, de 16 de Dezembro de 2008 relativo à classificação, rotulagem e embalagem de substâncias e misturas ([^*3^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0009));
 
 b-A) No caso das substâncias classificadas como perigosas para o ambiente aquático, e se tiver sido fixado um factor multiplicador (a seguir designado «factor-M») na parte 3 do anexo VI do Regulamento (CE) n.º 1272/2008, valor-limite constante do quadro 1.1 do anexo I desse regulamento, ajustado pelo método de cálculo previsto no ponto 4.1 do anexo I desse regulamento;
 
@@ -26,9 +26,7 @@ a) O n.º 8 passa a ter a seguinte redacção:
 
 b) É aditado o seguinte número:
 
-«10.
-
-Se as substâncias forem classificadas nos termos do Regulamento (CE) n.º 1272/2008 durante o período que medeia entre a sua entrada em vigor e 1 de Dezembro de 2010, essa classificação pode ser acrescentada à ficha de dados de segurança juntamente com a classificação em conformidade com a Directiva 67/548/CEE.
+«10. Se as substâncias forem classificadas nos termos do Regulamento (CE) n.º 1272/2008 durante o período que medeia entre a sua entrada em vigor e 1 de Dezembro de 2010, essa classificação pode ser acrescentada à ficha de dados de segurança juntamente com a classificação em conformidade com a Directiva 67/548/CEE.
 
 De 1 de Dezembro de 2010 até 1 de Junho de 2015, as fichas de dados de segurança das substâncias devem apresentar a classificação em conformidade tanto com a Directiva 67/548/CEE como com o Regulamento (CE) n.º 1272/2008;
 

@@ -6,7 +6,7 @@
 |  | ES | Explosivo en estado seco. |
 |  | CS | Výbušný v suchém stavu. |
 |  | DA | Eksplosiv i tør tilstand. |
-|  | DE | In trockenem Zustand explosionsgefährlich. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) In trockenem Zustand explosiv.**◄** |
 |  | ET | Plahvatusohtlik kuivana. |
 |  | EL | Εκρηκτικό σε ξηρή κατάσταση. |
 |  | EN | Explosive when dry. |
@@ -61,7 +61,7 @@
 | EUH 018 | Língua |  |
 | --- | --- | --- |
 |  | BG | При употреба може да се образува запалима/експлозивна паровъздушнa смес. |
-|  | ES | Al usarlo pueden formarse mezclas aire-vapor explosivas o inflamables. |
+|  | ES | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Al usarlo, pueden formarse mezclas aire-vapor explosivas o inflamables.**◄** |
 |  | CS | Při používání může vytvářet hořlavé nebo výbušné směsi par se vzduchem. |
 |  | DA | Ved brug kan brandbarlige dampe/eksplosive damp-luftblandinger dannes. |
 |  | DE | Kann bei Verwendung explosionsfähige/entzündbare Dampf/Luft-Gemische bilden. |

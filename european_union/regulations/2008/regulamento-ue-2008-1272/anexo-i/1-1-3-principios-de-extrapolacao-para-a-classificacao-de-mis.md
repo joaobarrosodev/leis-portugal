@@ -1,0 +1,3 @@
+### 1.1.3. Princípios de extrapolação para a classificação de misturas, caso não existam dados de ensaios respeitantes à mistura completa
+
+Se a própria mistura não tiver sido submetida a ensaios para determinação das suas propriedades perigosas, mas se existirem dados suficientes acerca de misturas semelhantes submetidas a ensaios e de substâncias perigosas individuais constituintes da mistura para caracterizar correctamente os perigos da mistura, esses dados devem ser usados em conformidade com os princípios de extrapolação referidos no n.º 4 do artigo 9.º para cada classe de perigo incluída nas Partes 3 e 4 do presente anexo, sob reserva de quaisquer disposições específicas aplicáveis às misturas incluídas em cada classe de perigo.

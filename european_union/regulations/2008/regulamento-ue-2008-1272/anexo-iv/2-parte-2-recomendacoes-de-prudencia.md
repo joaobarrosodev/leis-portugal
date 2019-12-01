@@ -92,14 +92,14 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 | P201 | Língua |  |
 | --- | --- | --- |
 |  | BG | Преди употреба се снабдете със специални инструкции. |
-|  | ES | Pedir instrucciones especiales antes del uso. |
+|  | ES | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Solicitar instrucciones especiales antes del uso.**◄** |
 |  | CS | Před použitím si obstarejte speciální instrukce. |
 |  | DA | Indhent særlige anvisninger før brug. |
 |  | DE | Vor Gebrauch besondere Anweisungen einholen. |
 |  | ET | Enne kasutamist tutvuda erijuhistega. |
 |  | EL | Εφοδιαστείτε με τις ειδικές οδηγίες πριν από τη χρήση. |
 |  | EN | Obtain special instructions before use. |
-|  | FR | Se procurer les instructions avant utilisation. |
+|  | FR | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Se procurer les instructions spéciales avant utilisation.**◄** |
 |  | GA | Faigh treoracha speisialta roimh úsáid. |
 | [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Prije uporabe pribaviti posebne upute. |
@@ -207,61 +207,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P220 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да се държи/съхранява далеч от облекло/…/горими материали |
-|  | ES | Mantener o almacenar alejado de la ropa/…/materiales combustibles. |
-|  | CS | Uchovávejte/skladujte odděleně od oděvů/…/hořlavých materiálů. |
-|  | DA | Må ikke anvendes/opbevares i nærheden af tøj/…/brændbare materialer. |
-|  | DE | Von Kleidung/…/brennbaren Materialien fernhalten/entfernt aufbewahren. |
-|  | ET | Hoida eemal rõivastest/…/süttivast materjalist. |
-|  | EL | Διατηρείται/Φυλάσσεται μακριά από ενδύματα/…/καύσιμα υλικά. |
-|  | EN | Keep/Store away from clothing/…/combustible materials. |
-|  | FR | Tenir/stocker à l’écart des vêtements/…/matières combustibles |
-|  | GA | Coimeád/Stóráil glan ar éadaí/…/ábhair indóite. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Čuvati/skladištiti odvojeno od odjeće/…/zapaljivih materijala. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Tenere/conservare lontano da indumenti/……./materiali combustibili. |
-|  | LV | Turēt/uzglabāt vietās, kur nav piekļuves drēbēm/…/uzliesmojošiem materiāliem. |
-|  | LT | Laikyti/sandėliuoti atokiau nuo drabužių/…/degių medžiagų. |
-|  | HU | Ruhától/…/éghető anyagtól távol tartandó/tárolandó. |
-|  | MT | Żomm/Aħżen ‘il bogħod mill-ħwejjeġ/…/materjali li jaqbdu. |
-|  | NL | Van kleding/…/brandbare stoffen verwijderd houden/bewaren. |
-|  | PL | Trzymać/przechowywać z dala od odzieży/…/materiałów zapalnych. |
-|  | PT | Manter/guardar afastado de roupa/…/matérias combustíveis. |
-|  | RO | A se păstra/depozita departe de îmbrăcăminte/…/materiale combustibile. |
-|  | SK | Uchovávajte/skladujte mimo odevov/…/horľavých materiálov. |
-|  | SL | Hraniti ločeno od oblačil/…/vnetljivih materialov. |
-|  | FI | Pidä/Varastoi erillään vaatetuksesta/…/syttyvistä materiaaleista. |
-|  | SV | Hålls/förvarad åtskilt från kläder/…/brännbara material. |
-
-| P221 | Língua |  |
-| --- | --- | --- |
-|  | BG | Вземете всички предпазни мерки за избягване на смесването с горими материали… |
-|  | ES | Tomar todas las precauciones necesarias para no mezclar con materias combustibles… |
-|  | CS | Proveďte preventivní opatření proti smíchání s hořlavými materiály… |
-|  | DA | Undgå at blande med brændbare materialer… |
-|  | DE | Mischen mit brennbaren Stoffen/… unbedingt verhindern. |
-|  | ET | Rakendada ettevaatusabinõusid, et vältida segunemist põlevainetega… |
-|  | EL | Λάβετε κάθε προφύλαξη ώστε να μην αναμειχθεί με καύσιμα… |
-|  | EN | Take any precaution to avoid mixing with combustibles… |
-|  | FR | Prendre toutes précautions pour éviter de mélanger avec des matières combustibles… |
-|  | GA | Déan gach réamhchúram chun meascadh le hábhair indóite a sheachaint… |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Poduzeti sve mjere opreza za sprječavanje miješanja sa zapaljivim… |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Prendere ogni precauzione per evitare di miscelare con sostanze combustibili…. |
-|  | LV | Nekādā gadījumā nemaisīt ar viegli uzliesmojošām vielām… |
-|  | LT | Imtis visų atsargumo priemonių, kad nebūtų sumaišyta su degiomis medžiagomis… |
-|  | HU | Minden óvintézkedést meg kell tenni, hogy ne keveredjen éghető anyagokkal. |
-|  | MT | Ħu kull prekawzjoni biex tevita li jitħallat mal-kombustibbli… |
-|  | NL | Vermenging met brandbare stoffen… absoluut vermijden. |
-|  | PL | Zastosować wszelkie środki ostrożności w celu uniknięcia mieszania z innymi materiałami zapalnymi … |
-|  | PT | Tomar todas as precauções para não misturar com combustíveis… |
-|  | RO | Luați toate măsurile de precauție pentru a evita amestecul cu combustibili… |
-|  | SK | Prijmite opatrenia na zabránenie zmiešania s horľavými materiálmi… |
-|  | SL | Preprečiti mešanje z vnetljivimi snovmi … |
-|  | FI | Varo sekoittamasta syttyvien materiaalien… kanssa. |
-|  | SV | Undvik att blanda med med brännbara ämnen… |
+|  | BG | Да се държи далеч от облекло и други горими материали. |
+|  | ES | Mantener alejado de la ropa y otros materiales combustibles. |
+|  | CS | Uchovávejte odděleně od oděvů a jiných hořlavých materiálů. |
+|  | DA | Holdes væk fra beklædningsgenstande og andre brændbare materialer. |
+|  | DE | Von Kleidung und anderen brennbaren Materialien fernhalten. |
+|  | ET | Hoida eemal rõivastest ja muust süttivast materjalist. |
+|  | EL | Να φυλάσσεται μακριά από ενδύματα και άλλα καύσιμα υλικά. |
+|  | EN | Keep away from clothing and other combustible materials. |
+|  | FR | Tenir à l'écart des vêtements et d'autres matières combustibles. |
+|  | GA | Coimeád glan ar éadaí agus ar ábhair indóite eile. |
+|  | HR | Čuvati odvojeno od odjeće i drugih zapaljivih materijala. |
+|  | IT | Tenere lontano da indumenti e altri materiali combustibili. |
+|  | LV | Nepieļaut saskari ar apģērbu un citiem uzliesmojošiem materiāliem. |
+|  | LT | Laikyti atokiau nuo drabužių bei kitų degiųjų medžiagų. |
+|  | HU | Ruhától és más éghető anyagoktól távol tartandó. |
+|  | MT | Żomm 'il bogħod mill-ħwejjeġ u materjali oħra li jaqbdu. |
+|  | NL | Verwijderd houden van kleding en andere brandbare materialen. |
+|  | PL | Trzymać z dala od odzieży i innych materiałów zapalnych. |
+|  | PT | Manter afastado da roupa e de outras matérias combustíveis. |
+|  | RO | A se păstra departe de îmbrăcăminte și de alte materiale combustibile. |
+|  | SK | Uchovávajte mimo odevov a iných horľavých materiálov. |
+|  | SL | Hraniti ločeno od oblačil in drugih vnetljivih materialov. |
+|  | FI | Pidä erillään vaatetuksesta ja muista syttyvistä materiaaleista. |
+|  | SV | Hålls åtskilt från kläder och andra brännbara material. |
 
 | P222 | Língua |  |
 | --- | --- | --- |
@@ -269,7 +238,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | No dejar que entre en contacto con el aire. |
 |  | CS | Zabraňte styku se vzduchem. |
 |  | DA | Undgå kontakt med luft. |
-|  | DE | Kontakt mit Luft nicht zulassen. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Keinen Kontakt mit Luft zulassen.**◄** |
 |  | ET | Hoida õhuga kokkupuute eest. |
 |  | EL | Να μην έρθει σε επαφή με τον αέρα. |
 |  | EN | Do not allow contact with air. |
@@ -352,32 +321,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P231 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да се използва под инертен газ. |
-|  | ES | Manipular en gas inerte. |
-|  | CS | Manipulace pod inertním plynem. |
-|  | DA | Håndteres under inaktiv gas. |
-|  | DE | Unter inertem Gas handhaben. |
-|  | ET | Käidelda inertgaasis. |
-|  | EL | Χειρισμός σε αδρανή ατμόσφαιρα. |
-|  | EN | Handle under inert gas. |
-|  | FR | Manipuler sous gaz inerte. |
-|  | GA | Láimhsigh faoi thriathghás. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Rukovati u inertnom plinu. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Manipolare in atmosfera di gas inerte. |
-|  | LV | Rīkoties tikai inertas gāzes apstākļos. |
-|  | LT | Tvarkyti inertinėse dujose. |
-|  | HU | Inert gázban használandó. |
-|  | MT | Immaniġġja taħt gass inerti. |
-|  | NL | Onder inert gas werken. |
-|  | PL | Używać w atmosferze obojętnego gazu. |
-|  | PT | Manusear em atmosfera de gás inerte. |
-|  | RO | A se manipula sub un gaz inert. |
-|  | SK | Manipulujte v prostredí s inertným plynom. |
-|  | SL | Hraniti v ustreznem inertnem plinu. |
-|  | FI | Käsittele inertissä kaasussa. |
-|  | SV | Hanteras under inert gas. |
+|  | BG | Да се използва и съхранява съдържанието под инертен газ /… |
+|  | ES | Manipular y almacenar el contenido en un medio de gas inerte / … |
+|  | CS | Manipulace a skladování pod inertním plynem /… |
+|  | DA | Håndteres og opbevares under inert gas/…. |
+|  | DE | Inhalt unter Inertem Gas/… handhaben und aufbewahren. |
+|  | ET | Sisu käidelda ja hoida inertgaasis/… |
+|  | EL | Ο χειρισμός και η αποθήκευση του υλικού να γίνεται υπό αδρανές αέριο /… |
+|  | EN | Handle and store contents under inert gas/… |
+|  | FR | Manipuler et stocker le contenu sous gaz inerte /… |
+|  | GA | Láimhsigh agus stóráil an t-ábhar faoi thriathghás /… |
+|  | HR | Rukovati i skladištiti u inertnom plinu / … |
+|  | IT | Manipolare e conservare in atmosfera di gas inerte/… |
+|  | LV | Saturu izmantot un glabāt tikai inertas gāzes vidē/… |
+|  | LT | Turinį tvarkyti ir laikyti inertinėse dujose /… |
+|  | HU | Tartalma inert gázban /… használandó és tárolandó. |
+|  | MT | Uża u aħżen il-kontenut taħt gass inerti /… |
+|  | NL | Inhoud onder inert gas /… gebruiken en bewaren. |
+|  | PL | Używać i przechowywać zawartość w atmosferze obojętnego gazu /… |
+|  | PT | Manusear e armazenar o conteúdo em atmosfera de gás inerte /…. |
+|  | RO | A se manipula și a se depozita conținutul sub un gaz inert/… |
+|  | SK | Manipulujte s obsahom a skladujte ho v prostredí s inertným plynom /… |
+|  | SL | Ravnati z vsebino in jo hraniti v inertnem plinu /… |
+|  | FI | Käsittele ja varastoi sisältö inertissä kaasussa/… |
+|  | SV | Hantera och förvara innehållet under inert gas/…. |
 
 | P232 | Língua |  |
 | --- | --- | --- |
@@ -440,31 +407,29 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 | P234 | Língua |  |
 | --- | --- | --- |
 |  | BG | Да се съхранява само в оригиналната опаковка. |
-|  | ES | Conservar únicamente en el recipiente original. |
-|  | CS | Uchovávejte pouze v původním obalu. |
-|  | DA | Opbevares kun i den originale beholder. |
-|  | DE | Nur im Originalbehälter aufbewahren. |
+|  | ES | Conservar únicamente en el embalaje original. |
+|  | CS | Uchovávejte pouze v původním balení. |
+|  | DA | Opbevares kun i originalemballagen. |
+|  | DE | Nur im in Originalverpackung aufbewahren. |
 |  | ET | Hoida üksnes originaalpakendis. |
-|  | EL | Να διατηρείται μόνο στον αρχικό περιέκτη. |
-|  | EN | Keep only in original container. |
-|  | FR | Conserver uniquement dans le récipient d’origine. |
-|  | GA | Coimeád sa choimeádán bunaidh amháin. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Čuvati samo u originalnom spremniku. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Conservare soltanto nel contenitore originale. |
-|  | LV | Turēt tikai oriģinālā iepakojumā. |
-|  | LT | Laikyti tik originalioje talpykloje. |
-|  | HU | Az eredeti edényben tartandó. |
-|  | MT | Żomm biss fil-kontenitur oriġinali. |
+|  | EL | Να διατηρείται μόνο στην αρχική συσκευασία. |
+|  | EN | Keep only in original packaging. |
+|  | FR | Conserver uniquement dans l'emballage d'origine. |
+|  | GA | Coimeád sa phacáistiú bunaidh amháin. |
+|  | HR | Čuvati samo u originalnom pakiranju. |
+|  | IT | Conservare soltanto nell'imballaggio originale. |
+|  | LV | Turēt tikai oriģināliepakojumā. |
+|  | LT | Laikyti tik originalioje pakuotėje. |
+|  | HU | Az eredeti csomagolásban tartandó. |
+|  | MT | Żomm biss fl-imballaġġ oriġinali. |
 |  | NL | Uitsluitend in de oorspronkelijke verpakking bewaren. |
-|  | PL | Przechowywać wyłącznie w oryginalnym pojemniku. |
-|  | PT | Conservar unicamente no recipiente de origem. |
-|  | RO | Păstrați numai în recipientul original. |
-|  | SK | Uchovávajte iba v pôvodnej nádobe. |
-|  | SL | Hraniti samo v originalni posodi. |
+|  | PL | Przechowywać wyłącznie w oryginalnym opakowaniu. |
+|  | PT | Mantenha sempre o produto na sua embalagem original. |
+|  | RO | A se păstra numai în ambalajul original. |
+|  | SK | Uchovávajte iba v pôvodnom balení. |
+|  | SL | Hraniti samo v originalni embalaži. |
 |  | FI | Säilytä alkuperäispakkauksessa. |
-|  | SV | Förvaras endast i originalbehållaren. |
+|  | SV | Förvaras endast i originalförpackningen. |
 
 | P235 | Língua |  |
 | --- | --- | --- |
@@ -497,117 +462,109 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P240 | Língua |  |
 | --- | --- | --- |
-|  | BG | Заземяване/еквипотенциална връзка на съда и приемателното устройство. |
-|  | ES | Conectar a tierra/enlace equipotencial del recipiente y del equipo de recepción. |
-|  | CS | Uzemněte obal a odběrové zařízení. |
+|  | BG | Заземяване и еквипотенциална връзка на съда и приемателното устройство. |
+|  | ES | Toma de tierra y enlace equipotencial del recipiente y del equipo receptor. |
+|  | CS | Uzemněte a upevněte obal a odběrové zařízení. |
 |  | DA | Beholder og modtageudstyr jordforbindes/potentialudlignes. |
 |  | DE | Behälter und zu befüllende Anlage erden. |
-|  | ET | Mahuti ja vastuvõtuseade maandada/ühendada. |
-|  | EL | Γείωση/ισοδυναμική σύνδεση του περιέκτη και του εξοπλισμού δέκτη. |
-|  | EN | Ground/bond container and receiving equipment. |
-|  | FR | Mise à la terre/liaison équipotentielle du récipient et du matériel de réception. |
+|  | ET | Mahuti ja vastuvõtuseade maandada ja ühendada. |
+|  | EL | Γείωση και ισοδυναμική σύνδεση του περιέκτη και του εξοπλισμού του δέκτη. |
+|  | EN | Ground and bond container and receiving equipment. |
+|  | FR | Mise à la terre et liaison équipotentielle du récipient et du matériel de réception. |
 |  | GA | Nasc an coimeádán agus an trealamh glactha leis an talamh. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Uzemljiti/učvrstiti spremnik i opremu za prihvat kemikalije. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Mettere a terra/massa il contenitore e il dispositivo ricevente. |
-|  | LV | Tvertnes un iekārtas saņemšanai ievietot zemē/sasaistīt |
-|  | LT | Įžeminti/įtvirtinti talpyklą ir priėmimo įrangą. |
-|  | HU | A tárolóedényt és a fogadóedényt le kell földelni/át kell kötni. |
-|  | MT | Poġġi ma’ l-art/waħħal il-kontenitur u t-tagħmir li jirċievi. |
+|  | HR | Uzemljiti i učvrstiti spremnik i opremu za prihvat kemikalije. |
+|  | IT | Mettere a terra e a massa il contenitore e il dispositivo ricevente. |
+|  | LV | Tvertnes un saņēmējiekārtas iezemēt un savienot. |
+|  | LT | Įžeminti ir įtvirtinti talpyklą ir priėmimo įrangą. |
+|  | HU | A tárolóedényt és a fogadóedényt le kell földelni és át kell kötni. |
+|  | MT | Poġġi mal-art u waħħal il-kontenitur u t-tagħmir riċevitur. |
 |  | NL | Opslag- en opvangreservoir aarden. |
-|  | PL | Uziemić/połączyć pojemnik i sprzęt odbiorczy. |
-|  | PT | Ligação à terra/equipotencial do recipiente e do equipamento receptor. |
-|  | RO | Legătură la pământ/conexiune echipotențială cu recipientul și cu echipamentul de recepție. |
-|  | SK | Uzemnite/upevnite nádobu a plniace zariadenie. |
-|  | SL | Ozemljiti posodo in opremo za sprejem tekočine. |
-|  | FI | Säiliö ja vastaanottavat laitteet on maadoitettava/yhdistettävä. |
-|  | SV | Jorda/potentialförbind behållare och mottagarutrustning. |
+|  | PL | Uziemić i połączyć pojemnik i sprzęt odbiorczy. |
+|  | PT | Ligação à terra/equipotencial do recipiente e do equipamento recetor. |
+|  | RO | Legătură la pământ și conexiune echipotențială cu recipientul și cu echipamentul de recepție. |
+|  | SK | Uzemnite a upevnite nádobu a plniace zariadenie. |
+|  | SL | Ozemljiti posodo in opremo za sprejem tekočine ter izenačiti potenciale. |
+|  | FI | Maadoita ja yhdistä säiliö ja vastaanottavat laitteet. |
+|  | SV | Jorda och potentialförbind behållare och mottagarutrustning. |
 
 | P241 | Língua |  |
 | --- | --- | --- |
-|  | BG | Използвайте електрическо/проветряващо/осветително/…/оборудване, обезопасено срещу експлозия |
-|  | ES | Utilizar un material eléctrico, de ventilación o de iluminación/…/antideflagrante. |
-|  | CS | Používejte elektrické/ventilační/osvětlovací/…/zařízení do výbušného prostředí. |
-|  | DA | Anvend eksplosionssikkert elektrisk/ventilations-/lys-/…/udstyr. |
-|  | DE | Explosionsgeschützte elektrische Betriebsmittel/Lüftungsanlagen/Beleuchtung/… verwenden. |
-|  | ET | Kasutada plahvatuskindlaid elektri-/ventilatsiooni-/valgustus-/…/seadmeid. |
-|  | EL | Να χρησιμοποιείται αντιεκρηκτικός ηλεκτρολογικός/εξαερισμού/φωτιστικός/…/εξοπλισμός. |
-|  | EN | Use explosion-proof electrical/ventilating/lighting/…/equipment. |
-|  | FR | Utiliser du matériel électrique/de ventilation/d’éclairage/…/antidéflagrant. |
-|  | GA | Bain úsáid as trealamh pléascdhíonach leictreach/aerála/soilsiúcháin/…. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Rabiti električnu/ventilacijsku/rasvjetnu/…/opremu koja neće izazvati eksploziju. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Utilizzare impianti elettrici/di ventilazione/d’illuminazione/…/a prova di esplosione. |
-|  | LV | Izmantot sprādziendrošas elektriskas/ar ventilāciju/izgaismotas/…/iekārtas |
-|  | LT | Naudoti sprogimui atsparią elektros/ventiliacijos/apšvietimo/…/įrangą. |
-|  | HU | Robbanásbiztos elektromos/szellőztető/világító/…/berendezés használandó. |
-|  | MT | Uża’ tagħmir elettriku/ta’ ventilazzjoni/ta' dawl/…/li jiflaħ għal splużjoni. |
-|  | NL | Explosieveilige elektrische/ventilatie-/verlichtings-/…apparatuur gebruiken. |
-|  | PL | Używać elektrycznego/wentylującego/oświetleniowego/…/. przeciwwybuchowego sprzętu. |
-|  | PT | Utilizar equipamento eléctrico/de ventilação/de iluminação/…/à prova de explosão. |
-|  | RO | Utilizați echipamente electrice/de ventilare/de iluminat/…/antideflagrante. |
-|  | SK | Používajte elektrické/ventilačné/osvetľovacie/…/zariadenie do výbušného prostredia. |
-|  | SL | Uporabiti električno/prezračevalno opremo, opremo za razsvetljavo/…/, odporno proti eksplozijam. |
-|  | FI | Käytä räjähdysturvallisia sähkö/ilmanvaihto/valaisin/…/laitteita. |
-|  | SV | Använd explosionssäker elektrisk/ventilations-/belysnings-/…/utrustning. |
+|  | BG | Използвайте [електрическо/ вентилационно/осветително/…] оборудване, обезопасено срещу експлозия. |
+|  | ES | Utilizar material [eléctrico / de ventilación/iluminación / …] antideflagrante. |
+|  | CS | Používejte [elektrické/ventilační/osvětlovací/…] zařízení do výbušného prostředí. |
+|  | DA | Anvend eksplosionssikkert [elektrisk/ventilations-/lys-/…] udstyr. |
+|  | DE | Explosionsgeschützte [elektrische/Lüftungs-/Beleuchtungs-/…] Geräte verwenden. |
+|  | ET | Kasutada plahvatuskindlaid [elektri-/ventilatsiooni-/valgustus-/…] seadmeid. |
+|  | EL | Να χρησιμοποιείται αντιεκρηκτικός εξοπλισμός [ηλεκτρολογικός /εξαερισμού/φωτιστικός/…]. |
+|  | EN | Use explosion-proof [electrical/ventilating/lighting/…] equipment. |
+|  | FR | Utiliser du matériel [électrique/de ventilation/d'éclairage/…] antidéflagrant. |
+|  | GA | Bain úsáid as trealamh pléascdhíonach [leictreach/ aerála/soilsiúcháin/…]. |
+|  | HR | Rabiti [električnu/ventilacijsku/rasvjetnu/…] opremu koja neće izazvati eksploziju. |
+|  | IT | Utilizzare impianti [elettrici/di ventilazione/d'illuminazione/…] a prova di esplosione. |
+|  | LV | Izmantot sprādziendrošas [elektriskās/ventilācijas/apgaismošanas/…] iekārtas. |
+|  | LT | Naudoti sprogimui atsparią [elektros/ventiliacijos/apšvietimo/…] įrangą. |
+|  | HU | Robbanásbiztos [elektromos/szellőztető/világító/…] berendezés használandó. |
+|  | MT | Uża' tagħmir [elettriku / ta' ventilazzjoni / ta' dawl/…] li jiflaħ għal splużjoni. |
+|  | NL | Explosieveilige [elektrische/ventilatie-/verlichtings-/…]apparatuur gebruiken. |
+|  | PL | Używać [elektrycznego/wentylującego/oświetleniowego/…/] przeciwwybuchowego sprzętu. |
+|  | PT | Utilizar equipamento [elétrico/de ventilação/de iluminação/…] à prova de explosão. |
+|  | RO | Utilizați echipamente [electrice/de ventilare/de iluminat/…] antideflagrante. |
+|  | SK | Používajte [elektrické/ventilačné/osvetľovacie/…] zariadenie do výbušného prostredia. |
+|  | SL | Uporabiti [električno opremo/prezračevalno opremo/ opremo za razsvetljavo/…], odporno proti eksplozijam. |
+|  | FI | Käytä räjähdysturvallisia [sähkö/ilmanvaihto/valaisin/…]laitteita. |
+|  | SV | Använd explosionssäker [elektrisk/ventilations-/belysnings-/…]utrustning. |
 
 | P242 | Língua |  |
 | --- | --- | --- |
-|  | BG | Използвайте само инструменти, които не предизвикват искри. |
-|  | ES | Utilizar únicamente herramientas que no produzcan chispas. |
-|  | CS | Používejte pouze nářadí z nejiskřícího kovu. |
-|  | DA | Anvend kun værktøj, som ikke frembringer gnister. |
-|  | DE | Nur funkenfreies Werkzeug verwenden. |
+|  | BG | Използвайте инструменти, които не предизвикват искри. |
+|  | ES | No utilizar herramientas que produzcan chispas. |
+|  | CS | Používejte nářadí z nejiskřícího kovu. |
+|  | DA | Anvend værktøj, som ikke frembringer gnister. |
+|  | DE | Funkenarmes Werkzeug verwenden. |
 |  | ET | Mitte kasutada seadmeid, mis võivad tekitada sädemeid. |
-|  | EL | Να χρησιμοποιούνται μόνο εργαλεία που δεν παράγουν σπινθήρες. |
-|  | EN | Use only non-sparking tools. |
-|  | FR | Ne pas utiliser d'outils produisant des étincelles. |
-|  | GA | Bain úsáid as uirlisí neamhspréachta amháin. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Rabiti samo neiskreći alat. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Utilizzare solo utensili antiscintillamento. |
+|  | EL | Να χρησιμοποιούνται μη σπινθηρογόνα εργαλεία. |
+|  | EN | Use non-sparking tools. |
+|  | FR | Utiliser des outils ne produisant pas d'étincelles. |
+|  | GA | Bain úsáid as uirlisí neamhspréachta. |
+|  | HR | Rabiti neiskreći alat. |
+|  | IT | Utilizzare utensili antiscintillamento. |
 |  | LV | Izmantot instrumentus, kas nerada dzirksteles. |
-|  | LT | Naudoti tik kibirkščių nekeliančius įrankius. |
+|  | LT | Naudoti kibirkščių nekeliančius įrankius. |
 |  | HU | Szikramentes eszközök használandók. |
-|  | MT | Uża’ biss għodda li ma jtajrux żnied. |
-|  | NL | Uitsluitend vonkvrij gereedschap gebruiken. |
-|  | PL | Używać wyłącznie nieiskrzących narzędzi. |
-|  | PT | Utilizar apenas ferramentas antichispa. |
+|  | MT | Uża għodda li ma ttajjarx żnied. |
+|  | NL | Vonkvrij gereedschap gebruiken. |
+|  | PL | Używać nieiskrzących narzędzi. |
+|  | PT | Utilizar ferramentas antichispa. |
 |  | RO | Nu utilizați unelte care produc scântei. |
-|  | SK | Používajte iba neiskriace prístroje. |
-|  | SL | Uporabiti le orodje, ki ne povzroča isker. |
-|  | FI | Käytä ainoastaan kipinöimättömiä työkaluja. |
-|  | SV | Använd endast verktyg som inte ger upphov till gnistor. |
+|  | SK | Používajte neiskriace prístroje. |
+|  | SL | Uporabiti orodje, ki ne povzroča isker. |
+|  | FI | Käytä kipinöimättömiä työkaluja. |
+|  | SV | Använd verktyg som inte ger upphov till gnistor. |
 
 | P243 | Língua |  |
 | --- | --- | --- |
-|  | BG | Вземете предпазни мерки срещу освобождаване на статично електричество. |
-|  | ES | Tomar medidas de precaución contra descargas electrostáticas. |
-|  | CS | Proveďte preventivní opatření proti výbojům statické elektřiny. |
+|  | BG | Предприемете действия за предотвратяване на освобождаването на статично електричество. |
+|  | ES | Tomar medidas de precaución contra las descargas electrostáticas. |
+|  | CS | Proveďte opatření proti výbojům statické elektřiny. |
 |  | DA | Træf foranstaltninger mod statisk elektricitet. |
-|  | DE | Maßnahmen gegen elektrostatische Aufladungen treffen. |
-|  | ET | Rakendada ettevaatusabinõusid staatilise elektri vastu. |
-|  | EL | Λάβετε προστατευτικά μέτρα έναντι ηλεκτροστατικών εκκενώσεων. |
-|  | EN | Take precautionary measures against static discharge. |
+|  | DE | Maßnahmen gegen elektrostatische Entladungen treffen. |
+|  | ET | Rakendada abinõusid staatilise elektri vältimiseks. |
+|  | EL | Λάβετε μέτρα για την αποτροπή ηλεκτροστατικών εκκενώσεων. |
+|  | EN | Take action to prevent static discharges. |
 |  | FR | Prendre des mesures de précaution contre les décharges électrostatiques. |
-|  | GA | Déan bearta réamhchúraim in aghaidh díluchtú statach. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Poduzeti mjere protiv pojave statičkog elektriciteta. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Prendere precauzioni contro le scariche elettrostatiche. |
+|  | GA | Déan bearta in aghaidh díluchtú statach. |
+|  | HR | Poduzeti mjere za sprečavanje statičkog elektriciteta. |
+|  | IT | Fare in modo di prevenire le scariche elettrostatiche. |
 |  | LV | Nodrošināties pret statiskās enerģijas izlādi. |
-|  | LT | Imtis atsargumo priemonių statinei iškrovai išvengti. |
+|  | LT | Imtis veiksmų statinei iškrovai išvengti. |
 |  | HU | Az elektrosztatikus kisülés megakadályozására óvintézkedéseket kell tenni. |
-|  | MT | Ħu miżuri ta’ prekawzjoni kontra l-ħruġ ta’ elettriku statiku. |
-|  | NL | Voorzorgsmaatregelen treffen tegen ontladingen van statische elektriciteit. |
-|  | PL | Przedsięwziąć środki ostrożności zapobiegające statycznemu rozładowaniu. |
-|  | PT | Evitar acumulação de cargas electrostáticas. |
+|  | MT | Ħu azzjoni biex tipprevjeni l-ħruġ ta' elettriku statiku. |
+|  | NL | Maatregelen treffen om ontladingen van statische elektriciteit te voorkomen. |
+|  | PL | Podjąć działania zapobiegające wyładowaniom elektrostatycznym. |
+|  | PT | Tomar medidas para evitar acumulação de cargas eletrostáticas. |
 |  | RO | Luați măsuri de precauție împotriva descărcărilor electrostatice. |
-|  | SK | Urobte preventívne opatrenia proti výbojom statickej elektriny. |
-|  | SL | Preprečiti statično naelektrenje. |
+|  | SK | Vykonajte opatrenia na zabránenie výbojom statickej elektriny. |
+|  | SL | Ukrepati za preprečitev statičnega naelektrenja. |
 |  | FI | Estä staattisen sähkön aiheuttama kipinöinti. |
 |  | SV | Vidta åtgärder mot statisk elektricitet. |
 
@@ -642,32 +599,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P250 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да не се подлага на стържене/удар/…/триене |
-|  | ES | Evitar la abrasión/el choque/…/la fricción. |
-|  | CS | Nevystavujte obrušování/nárazům/…/tření. |
-|  | DA | Må ikke udsættes for slibning/stød/…/gnidning. |
-|  | DE | Nicht schleifen/stoßen/…/reiben. |
-|  | ET | Hoida kriimustamise/põrutuse/…/hõõrdumise eest. |
-|  | EL | Να αποφεύγεται άλεση/κρούση/…/τριβή. |
-|  | EN | Do not subject to grinding/shock/…/friction. |
-|  | FR | Éviter les abrasions/les chocs/…/les frottements. |
-|  | GA | Ná nocht do mheilt/do thurraing/…/do fhrithchuimilt. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Ne izlagati mrvljenju/udarcima/…/trenju. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Evitare le abrasioni/gli urti/…./gli attriti. |
-|  | LV | Nepakļaut drupināšanai/triecienam/…/berzei |
+|  | BG | Да не се подлага на стържене/удар/триене… |
+|  | ES | Evitar abrasiones/choques/fricciones/…. |
+|  | CS | Nevystavujte obrušování/nárazům/tření/…. |
+|  | DA | Må ikke udsættes for slibning/stød/gnidning/…. |
+|  | DE | Nicht schleifen/stoßen/reiben/…. |
+|  | ET | Hoida kriimustamise/põrutuse/hõõrdumise/… eest. |
+|  | EL | Να αποφεύγεται άλεση/κρούση/τριβή/…. |
+|  | EN | Do not subject to grinding/shock/friction/…. |
+|  | FR | Éviter les abrasions/les chocs/les frottements/…. |
+|  | GA | Ná nocht do mheilt/do thurraing/do fhrithchuimilt/…. |
+|  | HR | Ne izlagati mrvljenju/udarcima/trenju/… |
+|  | IT | Evitare le abrasioni/gli urti/gli attriti/…. |
+|  | LV | Nepakļaut drupināšanai/triecienam/berzei/…. |
 |  | LT | Nešlifuoti/netrankyti/…/netrinti. |
-|  | HU | Tilos csiszolásnak/ütésnek/…/súrlódásnak kitenni. |
-|  | MT | Tissottoponihomx għal brix/xokk/…/frizzjoni. |
-|  | NL | Malen/schokken/…/wrijving vermijden. |
-|  | PL | Nie poddawać szlifowaniu/wstrząsom/…/tarciu. |
-|  | PT | Não submeter a trituração/choque/…/fricção. |
-|  | RO | A nu supune la abraziuni/șocuri/…/frecare. |
-|  | SK | Nevystavujte brúseniu/nárazu/…/treniu. |
-|  | SL | Ne izpostavljati drgnjenju/udarcem/…/trenju. |
-|  | FI | Suojele rasitukselta/iskuilta/…/hankaukselta. |
-|  | SV | Får inte utsättas för gnidning/stötar/…/friktion. |
+|  | HU | Tilos csiszolásnak/ütésnek/súrlódásnak/… kitenni. |
+|  | MT | Tissottoponix għal brix / xokk / frizzjoni /…. |
+|  | NL | Malen/schokken/wrijving/… vermijden. |
+|  | PL | Nie poddawać szlifowaniu/wstrząsom/tarciu/…. |
+|  | PT | Não submeter a trituração/choque/fricção/…. |
+|  | RO | A nu se supune la abraziuni/șocuri/frecare/…. |
+|  | SK | Nevystavujte brúseniu/nárazu/treniu/…. |
+|  | SL | Ne izpostavljati drgnjenju/udarcem/trenju/…. |
+|  | FI | Suojele rasitukselta/iskuilta/hankaukselta/…. |
+|  | SV | Får inte utsättas för malning/stötar/friktion/…. |
 
 | P251 | Língua |  |
 | --- | --- | --- |
@@ -787,32 +742,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P263 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да се избягва контакт по време на бременност/при кърмене. |
-|  | ES | Evitar el contacto durante el embarazo/la lactancia. |
-|  | CS | Zabraňte styku během těhotenství/kojení. |
+|  | BG | Да се избягва контакт по време на бременност и при кърмене. |
+|  | ES | Evitar todo contacto con la sustancia durante el embarazo y la lactancia. |
+|  | CS | Zabraňte styku během těhotenství a kojení. |
 |  | DA | Undgå kontakt under graviditet/amning. |
-|  | DE | Kontakt während der Schwangerschaft/und der Stillzeit vermeiden. |
-|  | ET | Vältida kokkupuudet raseduse/imetamise ajal. |
-|  | EL | Aποφεύγετε την επαφή στη διάρκεια της εγκυμοσύνης/γαλουχίας. |
-|  | EN | Avoid contact during pregnancy/while nursing. |
-|  | FR | Éviter tout contact avec la substance au cours de la grossesse/pendant l’allaitement. |
-|  | GA | Seachain teagmháil le linn toirchis/agus an chíoch á tabhairt. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Izbjegavati dodir tijekom trudnoće/dojenja. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Evitare il contatto durante la gravidanza/l’allattamento. |
-|  | LV | Izvairīties no saskares grūtniecības laikā/barojot bērnu ar krūti. |
+|  | DE | Berührung während Schwangerschaft und Stillzeit vermeiden. |
+|  | ET | Vältida kokkupuudet raseduse ja imetamise ajal. |
+|  | EL | Αποφεύγετε την επαφή στη διάρκεια της εγκυμοσύνης και της γαλουχίας. |
+|  | EN | Avoid contact during pregnancy and while nursing. |
+|  | FR | Éviter tout contact avec la substance au cours de la grossesse et pendant l'allaitement. |
+|  | GA | Seachain teagmháil le linn toirchis agus fad agus atá an chíoch á tabhairt. |
+|  | HR | Izbjegavati dodir tijekom trudnoće i dojenja. |
+|  | IT | Evitare il contatto durante la gravidanza e l'allattamento. |
+|  | LV | Izvairīties no saskares grūtniecības laikā un barojot bērnu ar krūti. |
 |  | LT | Vengti kontakto nėštumo metu/maitinant krūtimi. |
-|  | HU | A terhesség/szoptatás alatt kerülni kell az anyaggal való érintkezést. |
-|  | MT | Evita l-kuntatt waqt it-tqala/waqt it-treddigħ. |
+|  | HU | Terhesség és szoptatás alatt kerülni kell az anyaggal való érintkezést. |
+|  | MT | Evita l-kuntatt waqt it-tqala u t-treddigħ. |
 |  | NL | Bij zwangerschap of borstvoeding aanraking vermijden. |
-|  | PL | Unikać kontaktu w czasie ciąży/karmienia piersią. |
-|  | PT | Evitar o contacto durante a gravidez/o aleitamento. |
-|  | RO | Evitați contactul în timpul sarcinii/alăptării. |
+|  | PL | Unikać kontaktu w czasie ciąży i podczas karmienia piersią. |
+|  | PT | Evitar o contacto durante a gravidez e o aleitamento. |
+|  | RO | Evitați contactul în timpul sarcinii și alăptării. |
 |  | SK | Zabráňte kontaktu počas tehotenstva a dojčenia. |
-|  | SL | Preprečiti stik med nosečnostjo/dojenjem. |
-|  | FI | Vältä kosketusta raskauden tai imetyksen aikana. |
-|  | SV | Undvik kontakt under graviditet eller amning. |
+|  | SL | Preprečiti stik med nosečnostjo in dojenjem. |
+|  | FI | Vältä kosketusta raskauden ja imetyksen aikana. |
+|  | SV | Undvik kontakt under graviditet och amning. |
 
 | P264 | Língua |  |
 | --- | --- | --- |
@@ -851,8 +804,8 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | DA | Der må ikke spises, drikkes eller ryges under brugen af dette produkt. |
 |  | DE | Bei Gebrauch nicht essen, trinken oder rauchen. |
 |  | ET | Toote käitlemise ajal mitte süüa, juua ega suitsetada. |
-|  | EL | Μην τρώτε, πίνετεή καπνίζετε, όταν χρησιμοποιείτε αυτό το προϊόν. |
-|  | EN | Do no eat, drink or smoke when using this product. |
+|  | EL | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Μην τρώτε, πίνετε ή καπνίζετε, όταν χρησιμοποιείτε αυτό το προϊόν.**◄** |
+|  | EN | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Do not eat, drink or smoke when using this product.**◄** |
 |  | FR | Ne pas manger, boire ou fumer en manipulant ce produit. |
 |  | GA | Ná hith, ná hól agus ná caitear tobac agus an táirge seo á úsáid. |
 | [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
@@ -990,61 +943,57 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P282 | Língua |  |
 | --- | --- | --- |
-|  | BG | Носете предпазващи от студ ръкавици/маска за лице/защитни очила. |
-|  | ES | Llevar guantes que aíslen del frío/gafas/máscara. |
-|  | CS | Používejte ochranné rukavice proti chladu/obličejový štít/ochranné brýle. |
-|  | DA | Bær kuldeisolerende handsker/ansigtsskærm/øjenbeskyttelse. |
-|  | DE | Schutzhandschuhe/Gesichtsschild/Augenschutz mit Kälteisolierung tragen. |
-|  | ET | Kanda külmakaitsekindaid/kaitsemaski/kaitseprille. |
-|  | EL | Φοράτε μονωτικά γάντια προστασίας από το ψύχος/προστατευτική μάσκα/προστατευτικά γυαλιά. |
-|  | EN | Wear cold insulating gloves/face shield/eye protection. |
-|  | FR | Porter des gants isolants contre le froid/un équipement de protection du visage/des yeux. |
-|  | GA | Caith lámhainní inslithe fuachta/aghaidhsciath/cosaint súile. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Nositi zaštitne rukavice za hladnoću/zaštitu za lice/zaštitu za oči. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Utilizzare guanti termici/schermo facciale/Proteggere gli occhi. |
-|  | LV | Izmantot aizsargcimdus/sejas aizsargus/acu aizsargus ar aukstuma izolāciju. |
-|  | LT | Mūvėti nuo šalčio izoliuojančias pirštines/naudoti veido skydelį/akių apsaugos priemones. |
-|  | HU | Hidegszigetelő kesztyű/arcvédő/szemvédő használata kötelező. |
-|  | MT | Ilbies ingwanti kiesħa li ma jinfedx minnhom/ilqugħ għall-wiċċ/protezzjoni għall-għajnejn. |
-|  | NL | Koude-isolerende handschoenen/gelaatsbescherming/oogbescherming dragen. |
-|  | PL | Nosić rękawice izolujące od zimna/maski na twarz/ochronę oczu. |
-|  | PT | Usar luvas de protecção contra o frio/escudo facial/protecção ocular. |
-|  | RO | Purtați mănuși izolante împotriva frigului/echipament de protecție a feței/ochilor. |
-|  | SK | Používajte termostabilné rukavice/ochranný štít/ochranné okuliare. |
-|  | SL | Nositi hladne izolirne rokavice/zaščito za obraz/zaščito za oči. |
-|  | FI | Käytä kylmäeristäviä suojakäsineitä/kasvonsuojainta/silmiensuojainta. |
-|  | SV | Använd köldisolerande handskar/visir/ögonskydd. |
+|  | BG | Носете предпазващи от студ ръкавици, както и маска за лице или защитни очила. |
+|  | ES | Usar guantes aislantes contra el frío y equipo de protección para la cara o los ojos. |
+|  | CS | Používejte ochranné rukavice proti chladu a buď obličejový štít, nebo ochranné brýle. |
+|  | DA | Bær kuldeisolerende handsker og enten ansigtsskærm eller øjenbeskyttelse. |
+|  | DE | Schutzhandschuhe mit Kälteisolierung und zusätzlich Gesichtsschild oder Augenschutz tragen. |
+|  | ET | Kanda külmakaitsekindaid ning kaitsemaski või kaitseprille. |
+|  | EL | Να φοράτε μονωτικά γάντια και προστατευτικό κάλυμμα προσώπου ή εξοπλισμό προστασίας ματιών. |
+|  | EN | Wear cold insulating gloves and either face shield or eye protection. |
+|  | FR | Porter des gants isolants contre le froid et un équipement de protection du visage ou des yeux. |
+|  | GA | Caith lámhainní inslithe fuachta agus aghaidhsciath nó cosaint súile. |
+|  | HR | Nositi zaštitne rukavice za hladnoću i zaštitu za lice ili zaštitu za oči. |
+|  | IT | Utilizzare guanti termici e schermo facciale o protezione per gli occhi. |
+|  | LV | Izmantot aukstumizolējošus aizsargcimdus un sejas vai acu aizsargu. |
+|  | LT | Mūvėti nuo šalčio izoliuojančias pirštines ir naudoti veido skydelį arba akių apsaugos priemones. |
+|  | HU | Hidegszigetelő kesztyű és arcvédő vagy szemvédő használata kötelező. |
+|  | MT | Ilbes ingwanti kiesħa li ma jinfidx minnhom u jew ilqugħ għall-wiċċ jew protezzjoni għall-għajnejn. |
+|  | NL | Koude-isolerende handschoenen en hetzij gelaatsbescherming hetzij oogbescherming dragen. |
+|  | PL | Nosić rękawice izolujące od zimna oraz albo maski na twarz albo ochronę oczu. |
+|  | PT | Usar luvas de proteção contra o frio e escudo facial ou proteção ocular. |
+|  | RO | Purtați mănuși izolante împotriva frigului și echipament de protecție a feței sau a ochilor. |
+|  | SK | Používajte termostabilné rukavice a buď ochranný štít alebo ochranné okuliare. |
+|  | SL | Nositi izolirne rokavice za zaščito pred mrazom in zaščito za obraz oziroma zaščito za oči. |
+|  | FI | Käytä kylmäeristäviä suojakäsineitä ja joko kasvonsuojainta tai silmiensuojainta. |
+|  | SV | Använd köldisolerande handskar och antingen visir eller ögonskydd. |
 
 | P283 | Língua |  |
 | --- | --- | --- |
-|  | BG | Носете огнеупорно/огнезащитно облекло. |
-|  | ES | Llevar prendas ignífugas/resistentes al fuego/resistentes a las llamas. |
-|  | CS | Používejte ohnivzdorný/nehořlavý oděv. |
-|  | DA | Bær brandbestandig/brandhæmmende beklædning. |
-|  | DE | Schwer entflammbare/flammhemmende Kleidung tragen. |
-|  | ET | Kanda tule-/leegikindlat/tule levikut aeglustavat rõivastust. |
-|  | EL | Φοράτε αντιπυρικά/αλεξίφλογα πυράντοχα/βραδυφλεγή ενδύματα. |
-|  | EN | Wear fire/flame resistant/retardant clothing. |
-|  | FR | Porter des vêtements résistant au feu/aux flammes/ignifuges. |
-|  | GA | Caith éadaí dódhíonacha/lasairdhíonacha nó dómhoillitheacha/lasairmhoillitheacha. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Nositi otpornu na vatru/nezapaljivu odjeću. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
+|  | BG | Носете огнеупорно или огнезащитно облекло. |
+|  | ES | Llevar ropa resistente al fuego o retardante de las llamas. |
+|  | CS | Používejte ohnivzdorný oděv nebo oděv zpomalující hoření. |
+|  | DA | Bær brandbestandig eller brandhæmmende beklædning. |
+|  | DE | Schwer entflammbare oder flammhemmende Kleidung tragen. |
+|  | ET | Kanda tulekindlat või tule levikut aeglustavat rõivastust. |
+|  | EL | Να φοράτε αντιπυρικό ρουχισμό ή ρουχισμό με επιβραδυντικό φλόγας. |
+|  | EN | Wear fire resistant or flame retardant clothing. |
+|  | FR | Porter des vêtements résistant au feu ou à retard de flamme. |
+|  | GA | Caith éadaí dódhíonacha nó lasairmhoillitheacha. |
+|  | HR | Nositi odjeću otpornu na vatru ili nezapaljivu odjeću. |
 |  | IT | Indossare indumenti completamente ignifughi o in tessuti ritardanti di fiamma. |
-|  | LV | Izmantot aizsargapģērbu pret uguni/liesmām. |
-|  | LT | Dėvėti ugniai/liepsnai atsparius/antipireninius drabužius. |
-|  | HU | Tűz-/lángálló/-késleltető ruházat viselése kötelező. |
-|  | MT | Ilbies ħwejjeġ reżistenti għan-nar/fjammi. |
-|  | NL | Vuur/vlambestendige/brandwerende kleding dragen. |
-|  | PL | Nosić odzież ognioodporną/płomienioodporną/opóźniającą zapalenie. |
-|  | PT | Usar vestuário ignífugo/retardador de fogo/chamas. |
-|  | RO | Purtați îmbrăcăminte rezistentă la foc/flacără/ignifugă. |
-|  | SK | Noste ohňovzdorný odev/odev so zníženou horľavosťou. |
-|  | SL | Nositi negorljiva oblačila in oblačila, odporna proti ognju. |
-|  | FI | Käytä palosuojattua/paloturvallista vaatetusta. |
-|  | SV | Använd brand-/flamsäkra eller brand-/flamhämmande kläder. |
+|  | LV | Izmantot ugunsizturīgu vai liesmas aizturošu apģērbu. |
+|  | LT | Dėvėti ugniai atsparius arba antipireninius drabužius. |
+|  | HU | Tűzálló vagy lángkésleltető ruházat viselése kötelező. |
+|  | MT | Ilbes ħwejjeġ reżistenti għan-nar u retardanti tal-fjammi. |
+|  | NL | Vuurbestendige of vlamvertragende kleding dragen. |
+|  | PL | Nosić odzież ognioodporną lub opóźniającą zapalenie. |
+|  | PT | Usar vestuário ignífugo ou retardador de chamas. |
+|  | RO | Purtați îmbrăcăminte rezistentă la foc sau ignifugă. |
+|  | SK | Noste ohňovzdorný odev alebo odev so zníženou horľavosťou. |
+|  | SL | Nositi negorljiva oblačila ali oblačila, odporna proti ognju. |
+|  | FI | Käytä palosuojattua tai paloturvallista vaatetusta. |
+|  | SV | Använd brandsäkra eller flamhämmande kläder. |
 
 | P284 | Língua |  |
 | --- | --- | --- |
@@ -1077,61 +1026,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P231 + P232 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да се използва под инертен газ. Да се пази от влага. |
-|  | ES | Manipular en gas inerte. Proteger de la humedad. |
-|  | CS | Manipulace pod inertním plynem. Chraňte před vlhkem. |
-|  | DA | Anvendes under inaktiv gas. Beskyttes mod fugt. |
-|  | DE | Unter inertem Gas handhaben. Vor Feuchtigkeit schützen. |
-|  | ET | Käidelda inertgaasis. Hoida niiskuse eest. |
-|  | EL | Χειρισμός σε αδρανή ατμόσφαιρα. Προστατέψτε από την υγρασία. |
-|  | EN | Handle under inert gas. Protect from moisture. |
-|  | FR | Manipuler sous gaz inerte. Protéger de l’humidité. |
-|  | GA | Láimhsigh faoi thriathghás. Cosain ó thaise. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Rukovati u inertnom plinu. Zaštititi od vlage. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Manipolare in atmosfera di gas inerte. Tenere al riparo dall’umidità. |
-|  | LV | Izmantot tikai inertas gāzes apstākļos. Aizsargāt no mitruma. |
-|  | LT | Tvarkyti inertinėse dujose. Saugoti nuo drėgmės. |
-|  | HU | Inert gázban használandó. Nedvességtől védendő. |
-|  | MT | Uża’ taħt gass inerti. Ipproteġi mill-umdità. |
-|  | NL | Onder inert gas werken. Tegen vocht beschermen. |
-|  | PL | Używać w atmosferze obojętnego gazu Chronić przed wilgocią. |
-|  | PT | Manusear em atmosfera de gás inerte. Manter ao abrigo da humidade. |
-|  | RO | A se manipula sub un gaz inert. A se proteja de umiditate. |
-|  | SK | Manipulujte v prostredí s inertným plynom. Chráňte pred vlhkosťou. |
-|  | SL | Hraniti v ustreznem inertnem plinu. Zaščititi pred vlago. |
-|  | FI | Käsittele inertissä kaasussa. Suojaa kosteudelta. |
-|  | SV | Hanteras under inert gas. Skyddas från fukt. |
-
-| P235 + P410 | Língua |  |
-| --- | --- | --- |
-|  | BG | Да се държи на хладно. Да се пази от пряка слънчева светлина. |
-|  | ES | Conservar en un lugar fresco. Proteger de la luz del sol. |
-|  | CS | Uchovávejte v chladu. Chraňte před slunečním zářením. |
-|  | DA | Opbevares køligt. Beskyttes mod sollys. |
-|  | DE | Kühl halten. Vor Sonnenbestrahlung schützen. |
-|  | ET | Hoida jahedas. Hoida päikesevalguse eest. |
-|  | EL | Να διατηρείται δροσερό. Να προστατεύεται από τις ηλιακές ακτίνες. |
-|  | EN | Keep cool. Protect from sunlight. |
-|  | FR | Tenir au frais. Protéger du rayonnement solaire. |
-|  | GA | Coimeád fionnuar. Cosain ó sholas na gréine. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Održavati hladnim. Zaštititi od sunčevog svjetla. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Tenere in luogo fresco. Proteggere dai raggi solari. |
-|  | LV | Turēt vēsumā. Aizsargāt no saules gaismas. |
-|  | LT | Laikyti vėsioje vietoje. Saugoti nuo saulės šviesos. |
-|  | HU | Hűvös helyen tartandó. Napfénytől védendő. |
-|  | MT | Żomm frisk. Ipproteġi mir-raġġi tax-xemx. |
-|  | NL | Koel bewaren. Tegen zonlicht beschermen. |
-|  | PL | Przechowywać w chłodnym miejscu. Chronić przed światłem słonecznym. |
-|  | PT | Conservar em ambiente fresco. Manter ao abrigo da luz solar. |
-|  | RO | A se păstra la rece. A se proteja de lumina solară. |
-|  | SK | Uchovávajte v chlade. Chráňte pred slnečným žiarením. |
-|  | SL | Hraniti na hladnem. Zaščititi pred sončno svetlobo. |
-|  | FI | Säilytä viileässä. Suojaa auringonvalolta. |
-|  | SV | Förvaras svalt. Skyddas från solljus. |
+|  | BG | Да се използва и съхранява съдържанието под инертен газ/… Да се пази от влага. |
+|  | ES | Manipular y almacenar el contenido en un medio de gas inerte/…. Proteger de la humedad. |
+|  | CS | Manipulace a skladování pod inertním plynem /…. Chraňte před vlhkem. |
+|  | DA | Håndteres og opbevares under inert gas/…. Beskyt mod fugt. |
+|  | DE | Inhalt unter inertem Gas/… handhaben und aufbewahren. Vor Feuchtigkeit schützen. |
+|  | ET | Sisu käidelda ja hoida inertgaasis/…. Hoida niiskuse eest. |
+|  | EL | Ο χειρισμός και η αποθήκευση του υλικού να γίνεται υπό αδρανές αέριο/ …. Προστασία από την υγρασία. |
+|  | EN | Handle and store contents under inert gas/…. Protect from moisture. |
+|  | FR | Manipuler et stocker le contenu sous gaz inerte/… Protéger de l'humidité. |
+|  | GA | Láimhsigh agus stóráil an t-ábhar faoi thriathghás/…. Cosain ó thaise. |
+|  | HR | Rukovati i skladištiti u inertnom plinu / … Zaštititi od vlage. |
+|  | IT | Manipolare e conservare in atmosfera di gas inerte/…. Tenere al riparo dall'umidità. |
+|  | LV | Saturu izmantot un glabāt tikai inertas gāzes vidē/… Sargāt no mitruma. |
+|  | LT | Turinį tvarkyti ir laikyti inertinėse dujose/…Saugoti nuo drėgmės. |
+|  | HU | Tartalma inert gázban / … használandó és tárolandó. Nedvességtől védendő. |
+|  | MT | Uża u aħżen il-kontenut taħt gass inerti /…. Ipproteġi mill-umdità. |
+|  | NL | Inhoud onder inert gas/… gebruiken en bewaren. Tegen vocht beschermen. |
+|  | PL | Używać i przechowywać zawartość w atmosferze obojętnego gazu /…. Chronić przed wilgocią. |
+|  | PT | Manusear e armazenar o conteúdo em atmosfera de gás inerte/…. Manter ao abrigo da humidade. |
+|  | RO | A se manipula și a se depozita conținutul sub un gaz inert/…. A se proteja de umiditate. |
+|  | SK | Manipulujte s obsahom a skladujte ho v prostredí s inertným plynom/… Chráňte pred vlhkosťou. |
+|  | SL | Ravnati z vsebino in jo hraniti v ustreznem inertnem plinu/…. Zaščititi pred vlago. |
+|  | FI | Käsittele ja varastoi sisältö inertissä kaasussa /…. Suojaa kosteudelta. |
+|  | SV | Hantera och förvara innehållet under inert gas/…. Skyddas från fukt. |
 
 | P301 | Língua |  |
 | --- | --- | --- |
@@ -1284,7 +1202,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | EN CASO DE CONTACTO CON LA ROPA: |
 |  | CS | PŘI STYKU S ODĚVEM: |
 |  | DA | VED KONTAKT MED TØJET: |
-|  | DE | BEI KONTAMINIERTER KLEIDUNG: |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) BEI KONTAKT MIT DER KLEIDUNG:**◄** |
 |  | ET | RÕIVASTELE SATTUMISE KORRAL: |
 |  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΑ ΡΟΥΧΑ: |
 |  | EN | IF ON CLOTHING: |
@@ -1396,32 +1314,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P312 | Língua |  |
 | --- | --- | --- |
-|  | BG | При неразположение се обадете в ЦЕНТЪР ПО ТОКСИКОЛОГИЯ/на лекар/…/. |
-|  | ES | Llamar a un CENTRO DE TOXICOLOGĺA/médico/…/si la persona se encuentra mal. |
-|  | CS | Necítíte-li se dobře, volejte TOXIKOLOGICKÉ INFORMAČNÍ STŘEDISKO/lékaře/… |
-|  | DA | I tilfælde af ubehag, ring til en GIFTINFORMATION/læge/… |
-|  | DE | Bei Unwohlsein GIFTINFORMATIONSZENTRUM/Arzt/…/ anrufen. |
-|  | ET | Halva enesetunde korral võtta ühendust MÜRGISTUSTEABEKESKUSE/arstiga… |
-|  | EL | Καλέστε το ΚΕΝΤΡΟ ΔΗΛΗΤΗΡΙΑΣΕΩΝ/γιατρό/…εάν αισθανθείτε αδιαθεσία. |
-|  | EN | Call a POISON CENTER/doctor/…/if you feel unwell. |
-|  | FR | Appeler un CENTRE ANTIPOISON/un médecin/…/en cas de malaise. |
-|  | GA | Cuir glao ar IONAD NIMHE/ar dhoctúir/…mura mbraitheann tú go maith. |
-| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |
-|  | HR | U slučaju zdravstvenih tegoba nazvati CENTAR ZA KONTROLU OTROVANJA/liječnika/… |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |  |
-|  | IT | Contattare un CENTRO ANTIVELENI/un medico/…./in caso di malessere. |
-|  | LV | Sazinieties ar SAINDĒŠANĀS INFORMĀCIJAS CENTRU/ārstu/.., ja jums ir slikta pašsajūta. |
-|  | LT | Pasijutus blogai, skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ / kreiptis į gydytoją / …. |
+|  | BG | При неразположение се обадете в ЦЕНТЪР ПО ТОКСИКОЛОГИЯ/на лекар/… |
+|  | ES | Llamar a un CENTRO DE TOXICOLOGÍA / médico/… si la persona se encuentra mal. |
+|  | CS | Necítíte-li se dobře, volejte TOXIKOLOGICKÉ INFORMAČNÍ STŘEDISKO / lékaře /…. |
+|  | DA | Kontakt GIFTLINJEN/læge/… i tilfælde af ubehag. |
+|  | DE | Bei Unwohlsein GIFTINFORMATIONSZENTRUM/Arzt/… anrufen. |
+|  | ET | Halva enesetunde korral võtta ühendust MÜRGISTUSTEABEKESKUSEGA/arstiga/…. |
+|  | EL | Καλέστε το ΚΕΝΤΡΟ ΔΗΛΗΤΗΡΙΑΣΕΩΝ/γιατρό/…, αν αισθανθείτε αδιαθεσία. |
+|  | EN | Call a POISON CENTER/doctor/… if you feel unwell. |
+|  | FR | Appeler un CENTRE ANTIPOISON/un médecin/… en cas de malaise. |
+|  | GA | Cuir glao ar IONAD NIMHE/dochtúir/… má bhraitheann tú tinn. |
+|  | HR | U slučaju zdravstvenih tegoba nazvati CENTAR ZA KONTROLU OTROVANJA / liječnika / … |
+|  | IT | In caso di malessere, contattare un CENTRO ANTIVELENI/un medico/…. |
+|  | LV | Sazinieties ar SAINDĒŠANĀS INFORMĀCIJAS CENTRU/ārstu/…, ja jums ir slikta pašsajūta. |
+|  | LT | Pasijutus blogai, skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ / kreiptis į gydytoją / … |
 |  | HU | Rosszullét esetén forduljon TOXIKOLÓGIAI KÖZPONTHOZ/orvoshoz/…. |
-|  | MT | Sejjaħ ĊENTRU TAL-AVVELENAMENT/ tabib/…/ jekk ma tħossokx f'sikktek. |
+|  | MT | Ikkuntattja ĊENTRU TAL-AVVELENAMENT / tabib / … jekk tħossok ma tiflaħx. |
 |  | NL | Bij onwel voelen een ANTIGIFCENTRUM/arts/… raadplegen. |
-|  | PL | W przypadku złego samopoczucia skontaktować się z OŚRODKIEM ZATRUĆ/lekarzem/… |
-|  | PT | Caso sinta indisposição, contacte um CENTRO DE INFORMAÇÃO ANTIVENENOS/médico/… |
-|  | RO | Sunați la un CENTRU DE INFORMARE TOXICOLOGICĂ /un medic/…/dacă nu vă simțiți bine. |
-|  | SK | Pri zdravotných problémoch volajte TOXIKOLOGICKÉ INFORMAČNÉ CENTRUM/ lekára/… |
-|  | SL | Ob slabem počutju pokličite CENTER ZA ZASTRUPITVE/zdravnika/…/ |
-|  | FI | Ota yhteys MYRKYTYSTIETOKESKUKSEEN/lääkäriin/…/jos ilmenee pahoinvointia. |
-|  | SV | Vid obehag, kontakta GIFTINFORMATIONSCENTRALEN/läkare/… |
+|  | PL | W przypadku złego samopoczucia skontaktować się z OŚRODKIEM ZATRUĆ/ lekarzem/…. |
+|  | PT | Caso sinta indisposição, contacte um CENTRO DE INFORMAÇÃO ANTIVENENOS/médico/…. |
+|  | RO | Sunați la un CENTRU DE INFORMARE TOXICOLOGICĂ/un medic/… dacă nu vă simțiți bine. |
+|  | SK | Pri zdravotných problémoch volajte NÁRODNÉ TOXIKOLOGICKÉ INFORMAČNÉ CENTRUM/lekára/…. |
+|  | SL | Ob slabem počutju pokličite CENTER ZA ZASTRUPITVE/ zdravnika/…. |
+|  | FI | Ota yhteys MYRKYTYSTIETOKESKUKSEEN/lääkäriin/…, jos ilmenee pahoinvointia. |
+|  | SV | Vid obehag, kontakta GIFTINFORMATIONSCENTRALEN/läkare…. |
 
 | P313 | Língua |  |
 | --- | --- | --- |
@@ -1662,7 +1578,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | CS | Při podráždění kůže nebo vyrážce: |
 |  | DA | Ved hudirritation eller udslet: |
 |  | DE | Bei Hautreizung oder -ausschlag: |
-|  | ET | Nahaärrituse või _obe korral: |
+|  | ET | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Nahaärrituse või lööbe korral:**◄** |
 |  | EL | Εάν παρατηρηθεί ερεθισμός του δέρματος ή εμφανιστεί εξάνθημα: |
 |  | EN | If skin irritation or rash occurs: |
 |  | FR | En cas d’irritation ou d’éruption cutanée: |
@@ -1686,32 +1602,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P334 | Língua |  |
 | --- | --- | --- |
-|  | BG | Потопете в хладка вода/сложете мокри компреси. |
-|  | ES | Sumergir en agua fresca/aplicar compresas húmedas. |
-|  | CS | Ponořte do studené vody/zabalte do vlhkého obvazu. |
-|  | DA | Skyl under koldt vand/anvend våde omslag. |
-|  | DE | In kaltes Wasser tauchen/nassen Verband anlegen. |
-|  | ET | Hoida jahedas vees/panna peale niiske kompress. |
-|  | EL | Βυθίστε σε δροσερό νερό/τυλίξτε με βρεγμένους επιδέσμους. |
-|  | EN | Immerse in cool water/wrap in wet bandages. |
-|  | FR | Rincer à l’eau fraîche/poser une compresse humide. |
-|  | GA | Tum in uisce fionnuar/cuir bréid fliuch air. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Uroniti u hladnu vodu/omotati vlažnim zavojem. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Immergere in acqua fredda/avvolgere con un bendaggio umido. |
-|  | LV | Iegremdēt vēsā ūdenī/ietīt mitros apsējos. |
-|  | LT | Įmerkti į vėsų vandenį/apvynioti šlapiais tvarsčiais. |
-|  | HU | Hideg vízzel/nedves kötéssel kell hűteni. |
-|  | MT | Daħħal fl-ilma kiesaħ/kebbeb f’faxex imxarrbin. |
-|  | NL | In koud water onderdompelen/nat verband aanbrengen. |
-|  | PL | Zanurzyć w zimnej wodzie/owinąć mokrym bandażem. |
-|  | PT | Mergulhar em água fria/aplicar compressas húmidas. |
-|  | RO | Introduceți în apă rece/acoperiți cu o compresă umedă. |
-|  | SK | Ponorte do studenej vody/obviažte mokrými obväzmi. |
-|  | SL | Potopiti v hladno vodo/zaviti v mokre povoje. |
-|  | FI | Upota kylmään veteen/kääri märkiin siteisiin. |
-|  | SV | Skölj under kallt vatten/använd våta omslag. |
+|  | BG | Потопете в хладка вода [или сложете мокри компреси]. |
+|  | ES | Sumergir en agua fría [o envolver en vendas húmedas]. |
+|  | CS | Ponořte do studené vody [nebo zabalte do vlhkého obvazu]. |
+|  | DA | Hold under koldt vand [eller anvend våde omslag]. |
+|  | DE | In kaltes Wasser tauchen [oder nassen Verband anlegen]. |
+|  | ET | Hoida jahedas vees [või panna peale niiske kompress]. |
+|  | EL | Βυθίστε σε δροσερό νερό [ή τυλίξτε με βρεγμένους επιδέσμους]. |
+|  | EN | Immerse in cool water [or wrap in wet bandages]. |
+|  | FR | Rincer à l'eau fraîche [ou poser une compresse humide]. |
+|  | GA | Tum in uisce fionnuar [nó cuir bréid fliuch air]. |
+|  | HR | Uroniti u hladnu vodu [ili omotati vlažnim zavojem]. |
+|  | IT | Immergere in acqua fredda [o avvolgere con un bendaggio umido]. |
+|  | LV | Iegremdēt vēsā ūdenī [vai ietīt mitros apsējos]. |
+|  | LT | Įmerkti į vėsų vandenį [arba apvynioti šlapiais tvarsčiais]. |
+|  | HU | Hideg vízzel [vagy nedves kötéssel] kell hűteni. |
+|  | MT | Daħħal fl-ilma kiesaħ [jew kebbeb f'faxex imxarrbin]. |
+|  | NL | In koud water onderdompelen [of nat verband aanbrengen]. |
+|  | PL | Zanurzyć w zimnej wodzie [lub owinąć mokrym bandażem]. |
+|  | PT | Mergulhar em água fria [ou aplicar compressas húmidas]. |
+|  | RO | Introduceți în apă rece [sau acoperiți cu o compresă umedă]. |
+|  | SK | Ponorte do studenej vody [alebo obviažte mokrými obväzmi]. |
+|  | SL | Potopiti v hladno vodo [ali zaviti v mokre povoje]. |
+|  | FI | Upota kylmään veteen [tai kääri märkiin siteisiin]. |
+|  | SV | Skölj under kallt vatten [eller använd våta omslag]. |
 
 | P335 | Língua |  |
 | --- | --- | --- |
@@ -1875,7 +1789,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | In caso di sintomi respiratori: |
 |  | LV | Ja rodas elpošanas traucējumu simptomi: |
-|  | LT | Jeigu pasireiškia respiraciniai simptomai: |
+|  | LT | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Jeigu pasireiškia kvėpavimo sutrikimo simptomai:**◄** |
 |  | HU | Légzési problémák esetén: |
 |  | MT | Jekk tkun qed tbati minn sintomi respiratorji: |
 |  | NL | Bij ademhalingssymptomen: |
@@ -1947,32 +1861,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P353 | Língua |  |
 | --- | --- | --- |
-|  | BG | Облейте кожата с вода/вземете душ. |
-|  | ES | Aclararse la piel con agua/ducharse. |
-|  | CS | Opláchněte kůži vodou/osprchujte. |
-|  | DA | Skyl/brus huden med vand. |
-|  | DE | Haut mit Wasser abwaschen/duschen. |
-|  | ET | Loputada nahka veega/loputada duši all. |
-|  | EL | Ξεπλύνετε την επιδερμίδα με νερό/στο ντους. |
-|  | EN | Rinse skin with water/shower. |
-|  | FR | Rincer la peau à l’eau/se doucher. |
-|  | GA | Sruthlaítear an craiceann le huisce/glac cithfholcadh. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Isprati kožu vodom/tuširanjem. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Sciacquare la pelle/fare una doccia. |
-|  | LV | Noskalot ādu ar ūdeni/dušā. |
-|  | LT | Odą nuplauti vandeniu/čiurkšle. |
-|  | HU | A bőrt le kell öblíteni vízzel/zuhanyozás. |
-|  | MT | Laħlaħ il-ġilda bl-ilma/bix-xawer. |
-|  | NL | Huid met water afspoelen/afdouchen. |
-|  | PL | Spłukać skórę pod strumieniem wody/prysznicem. |
-|  | PT | Enxaguar a pele com água/tomar um duche. |
-|  | RO | Clătiți pielea cu apă/faceți duș. |
-|  | SK | Pokožku opláchnite vodou/sprchou. |
-|  | SL | Kožo izprati z vodo/prho. |
-|  | FI | Huuhdo/suihkuta iho vedellä. |
-|  | SV | Skölj huden med vatten/duscha. |
+|  | BG | Облейте кожата с вода [или вземете душ]. |
+|  | ES | Enjuagar la piel con agua [o ducharse]. |
+|  | CS | Opláchněte kůži vodou [nebo osprchujte]. |
+|  | DA | Skyl [eller brus] huden med vand. |
+|  | DE | Haut mit Wasser abwaschen [oder duschen]. |
+|  | ET | Loputada nahka veega [või loputada duši all]. |
+|  | EL | Ξεπλύνετε την επιδερμίδα με νερό [ή στο ντους]. |
+|  | EN | Rinse skin with water [or shower]. |
+|  | FR | Rincer la peau à l'eau [ou se doucher]. |
+|  | GA | Sruthlaítear an craiceann le huisce [nó glac cithfholcadh]. |
+|  | HR | Isprati kožu vodom [ili tuširanjem]. |
+|  | IT | Sciacquare la pelle [o fare una doccia]. |
+|  | LV | Noskalot ādu ar ūdeni [vai iet dušā]. |
+|  | LT | Odą nuplauti vandeniu [arba čiurkšle]. |
+|  | HU | A bőrt le kell öblíteni vízzel [vagy zuhanyozás]. |
+|  | MT | Laħlaħ il-ġilda bl-ilma [jew bix-xawer]. |
+|  | NL | Huid met water afspoelen [of afdouchen]. |
+|  | PL | Spłukać skórę pod strumieniem wody [lub prysznicem]. |
+|  | PT | Enxaguar a pele com água [ou tomar um duche]. |
+|  | RO | Clătiți pielea cu apă [sau faceți duș]. |
+|  | SK | Pokožku ihneď opláchnite vodou [alebo sprchou]. |
+|  | SL | Kožo izprati z vodo [ali prho]. |
+|  | FI | Huuhdo iho vedellä [tai suihkuta]. |
+|  | SV | Skölj huden med vatten [eller duscha]. |
 
 | P360 | Língua |  |
 | --- | --- | --- |
@@ -2179,32 +2091,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P372 | Língua |  |
 | --- | --- | --- |
-|  | BG | Опасност от експлозия при пожар. |
-|  | ES | Riesgo de explosión en caso de incendio. |
-|  | CS | Nebezpečí výbuchu v případě požáru. |
-|  | DA | Eksplosionsfare ved brand. |
-|  | DE | Explosionsgefahr bei Brand. |
-|  | ET | Tulekahju korral plahvatusoht. |
-|  | EL | Κίνδυνος έκρηξης σε περίπτωση πυρκαγιάς. |
-|  | EN | Explosion risk in case of fire. |
-|  | FR | Risque d’explosion en cas d’incendie. |
-|  | GA | Baol pléasctha i gcás dóiteáin. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Opasnost od eksplozije u slučaju požara. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Rischio di esplosione in caso di incendio. |
-|  | LV | Eksplozijas risks ugunsgrēka gadījumā: |
-|  | LT | Sprogimo pavojus gaisro atveju. |
-|  | HU | Tűz esetén robbanásveszély. |
-|  | MT | Riskju ta’ splużjoni f’każ ta’ nar. |
-|  | NL | Ontploffingsgevaar in geval van brand. |
-|  | PL | Ryzyko wybuchu w razie pożaru. |
-|  | PT | Risco de explosão em caso de incêndio. |
-|  | RO | Risc de explozie în caz de incendiu. |
-|  | SK | V prípade požiaru hrozí riziko výbuchu. |
-|  | SL | Nevarnost eksplozije ob požaru. |
-|  | FI | Tulipalon sattuessa räjähdysvaara. |
-|  | SV | Explosionsrisk vid brand. |
+|  | BG | Опасност от експлозия. |
+|  | ES | Riesgo de explosión. |
+|  | CS | Nebezpečí výbuchu. |
+|  | DA | Eksplosionsfare. |
+|  | DE | Explosionsgefahr. |
+|  | ET | Plahvatusoht. |
+|  | EL | Κίνδυνος έκρηξης. |
+|  | EN | Explosion risk. |
+|  | FR | Risque d'explosion. |
+|  | GA | Baol pléasctha. |
+|  | HR | Opasnost od eksplozije. |
+|  | IT | Rischio di esplosione. |
+|  | LV | Eksplozijas risks. |
+|  | LT | Sprogimo pavojus. |
+|  | HU | Robbanásveszély. |
+|  | MT | Riskju ta' splużjoni. |
+|  | NL | Ontploffingsgevaar. |
+|  | PL | Zagrożenie wybuchem. |
+|  | PT | Risco de explosão. |
+|  | RO | Risc de explozie. |
+|  | SK | Riziko výbuchu. |
+|  | SL | Nevarnost eksplozije. |
+|  | FI | Räjähdysvaara. |
+|  | SV | Explosionsrisk. |
 
 | P373 | Língua |  |
 | --- | --- | --- |
@@ -2234,35 +2144,6 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | SL | NE gasiti, ko ogenj doseže eksploziv. |
 |  | FI | Tulta EI SAA yrittää sammuttaa sen saavutettua räjähteet. |
 |  | SV | Försök INTE bekämpa branden när den når explosiva varor. |
-
-| P374 | Língua |  |
-| --- | --- | --- |
-|  | BG | Гасете пожара с обичайните предпазни мерки от разумно разстояние. |
-|  | ES | Luchar contra el incendio desde una distancia razonable, tomando las precauciones habituales. |
-|  | CS | Haste z přiměřené vzdálenosti a dodržujte běžná opatření. |
-|  | DA | Træf normale foranstaltninger mod brand og bekæmp den på en fornuftig afstand. |
-|  | DE | Brandbekämpfung mit üblichen Vorsichtsmaßnahmen aus angemessener Entfernung. |
-|  | ET | Kustutustöid teha tavaliste ettevaatusabinõudega ja mõistlikust kaugusest. |
-|  | EL | Προσπαθήστε να σβήσετε την πυρκαγιά λαμβάνοντας τις κατάλληλες προφυλάξεις και από εύλογη απόσταση. |
-|  | EN | Fight fire with normal precautions from a reasonable distance. |
-|  | FR | Combattre l’incendie à distance en prenant les précautions normales. |
-|  | GA | Déan na gnáth-réamhchúraimí chun an dóiteán a chomhrac gan a bheith níos gaire dó ná mar atá réasúnta. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Gasiti vatru uz odgovarajući oprez s primjerene udaljenosti. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Utilizzare i mezzi estinguenti con le precauzioni abituali a distanza ragionevole. |
-|  | LV | Dzēst ugunsgrēku, ņemot vērā parastos drošības nosacījumus un no saprātīga attāluma. |
-|  | LT | Gaisrą gesinti laikantis įprastinio atsargumo pakankamu atstumu. |
-|  | HU | Tűzoltás megfelelő távolságból a szokásos óvintézkedések betartásával. |
-|  | MT | Itfi n-nar bil-prekawzjonijiet normali minn distanza raġonevoli. |
-|  | NL | Met normale voorzorgen vanaf een redelijke afstand blussen. |
-|  | PL | Gasić pożar z rozsądnej odległości z zachowaniem zwykłych środków ostrożności. |
-|  | PT | Combater o incêndio tomando as precauções normais e a partir de uma distância razoável. |
-|  | RO | Stingeți incendiul de la o distanță rezonabilă, luând măsuri normale de precauție. |
-|  | SK | Požiar haste z primeranej vzdialenosti pri dodržiavaní bežných bezpečnostných opatrení. |
-|  | SL | Gasiti z običajno previdnostjo in s primerne razdalje. |
-|  | FI | Sammuta palo kohtuullisen välimatkan päästä tavanomaisin varotoimin. |
-|  | SV | Bekämpa branden på vanligt sätt på behörigt avstånd. |
 
 | P375 | Língua |  |
 | --- | --- | --- |
@@ -2411,32 +2292,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P381 | Língua |  |
 | --- | --- | --- |
-|  | BG | Премахнете всички източници на запалване, ако е безопасно. |
-|  | ES | Eliminar todas las fuentes de ignición si no hay peligro en hacerlo. |
-|  | CS | Odstraňte všechny zdroje zapálení, můžete-li tak učinit bez rizika. |
-|  | DA | Fjern alle antændelseskilder, hvis dette kan gøres sikkert. |
-|  | DE | Alle Zündquellen entfernen, wenn gefahrlos möglich. |
-|  | ET | Eemaldada kõik süüteallikad, kui seda on võimalik teha ohutult. |
-|  | EL | Απομακρύνετε τις πηγές ανάφλεξης, εάν αυτό μπορεί να γίνει χωρίς κίνδυνο. |
-|  | EN | Eliminate all ignition sources if safe to do so. |
-|  | FR | Éliminer toutes les sources d’ignition si cela est faisable sans danger. |
-|  | GA | Díothaigh gach foinse adhainte, má tá sé sábháilte é sin a dhéanamh. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Ukloniti sve izvore paljenja ukoliko je to moguće sigurno učiniti. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Eliminare ogni fonte di accensione se non c’è pericolo. |
-|  | LV | Novērst visus uzliesmošanas avotus, ja to var izdarīt droši. |
-|  | LT | Pašalinti visus uždegimo šaltinius, jeigu galima saugiai tai padaryti. |
-|  | HU | Meg kell szüntetni az összes gyújtóforrást, ha ez biztonságosan megtehető. |
-|  | MT | Elimina s-sorsi kollha li jqabbdu sakemm ma jkunx perikoluż li tagħmel dan. |
-|  | NL | Alle ontstekingsbronnen wegnemen als dat veilig gedaan kan worden. |
-|  | PL | Wyeliminować wszystkie źródła zapłonu, jeżeli jest to bezpieczne. |
-|  | PT | Eliminar todas as fontes de ignição se tal puder ser feito em segurança. |
-|  | RO | Eliminați toate sursele de aprindere, dacă acest lucru se poate face în siguranță. |
-|  | SK | Ak je to bezpečné, odstráňte všetky zdroje zapálenia. |
-|  | SL | Odstraniti vse vire vžiga, če je varno. |
-|  | FI | Poista kaikki sytytyslähteet, jos sen voi tehdä turvallisesti. |
-|  | SV | Avlägsna alla antändningskällor om det kan göras på ett säkert sätt. |
+|  | BG | В случай на изтичане премахнете всички източници на запалване. |
+|  | ES | En caso de fuga, eliminar todas las fuentes de ignición. |
+|  | CS | V případě úniku odstraňte všechny zdroje zapálení. |
+|  | DA | I tilfælde af lækage fjernes alle antændelseskilder. |
+|  | DE | Bei Undichtigkeit alle Zündquellen entfernen. |
+|  | ET | Lekke korral eemaldada kõik süüteallikad. |
+|  | EL | Σε περίπτωση διαρροής, εξαλείψτε όλες τις πηγές ανάφλεξης. |
+|  | EN | In case of leakage, eliminate all ignition sources. |
+|  | FR | En cas de fuite, éliminer toutes les sources d'ignition. |
+|  | GA | I gcás sceite, díothaigh gach foinse adhainte. |
+|  | HR | U slučaju istjecanja ukloniti sve izvore paljenja. |
+|  | IT | In caso di perdita, eliminare ogni fonte di accensione. |
+|  | LV | Noplūdes gadījumā novērst visus uzliesmošanas avotus. |
+|  | LT | Nuotėkio atveju, pašalinti visus uždegimo šaltinius. |
+|  | HU | Szivárgás esetén meg kell szüntetni az összes gyújtóforrást. |
+|  | MT | F'każ ta' tnixxija, elimina s-sorsi kollha li jqabbdu. |
+|  | NL | In geval van lekkage alle ontstekingsbronnen wegnemen. |
+|  | PL | W przypadku wycieku wyeliminować wszystkie źródła zapłonu. |
+|  | PT | Em caso de fuga, eliminar todas as fontes de ignição. |
+|  | RO | În caz de scurgeri, eliminați toate sursele de aprindere. |
+|  | SK | V prípade úniku odstráňte všetky zdroje zapálenia. |
+|  | SL | V primeru uhajanja odstraniti vse vire vžiga. |
+|  | FI | Vuototapauksessa poista kaikki sytytyslähteet. |
+|  | SV | Vid läckage, avlägsna alla antändningskällor. |
 
 | P390 | Língua |  |
 | --- | --- | --- |
@@ -2527,90 +2406,57 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P301 + P312 | Língua |  |
 | --- | --- | --- |
-|  | BG | ПРИ ПОГЛЪЩАНЕ: При неразположение се обадете в ЦЕНТЪР ПО ТОКСИКОЛОГИЯ/на лекар/… |
-|  | ES | EN CASO DE INGESTIÓN: Llamar a un CENTRO DE TOXICOLOGĺA/médico/…/si la persona se encuentra mal. |
-|  | CS | PŘI POŽITÍ: Necítíte-li se dobře, volejte TOXIKOLOGICKÉ INFORMAČNÍ STŘEDISKO/lékaře/… |
-|  | DA | I TILFÆLDE AF INDTAGELSE: I tilfælde af ubehag, ring til en GIFTINFORMATION/læge/…/ |
-|  | DE | BEI VERSCHLUCKEN: Bei Unwohlsein GIFTINFORMATIONSZENTRUM/Arzt/…/anrufen. |
-|  | ET | ALLANEELAMISE KORRAL: halva enesetunde korral võtta ühendust MÜRGISTUSTEABEKESKUSE/arstiga… |
-|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΚΑΤΑΠΟΣΗΣ: Καλέστε το ΚΕΝΤΡΟ ΔΗΛΗΤΗΡΙΑΣΕΩΝ/γιατρό/…/εάν αισθανθείτε αδιαθεσία. |
-|  | EN | IF SWALLOWED: Call a POISON CENTER/doctor/…/if you feel unwell. |
-|  | FR | EN CAS D’INGESTION: Appeler un CENTRE ANTIPOISON/un médecin/…/en cas de malaise. |
-|  | GA | MÁ SHLOGTAR: Cuir glao ar IONAD NIMHE/ar dhoctúir/… mura mbraitheann tú go maith. |
-| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |
-|  | HR | AKO SE PROGUTA: u slučaju zdravstvenih tegoba nazvati CENTAR ZA KONTROLU OTROVANJA/liječnika/… |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |  |
-|  | IT | IN CASO DI INGESTIONE: contattare un CENTRO ANTIVELENI/un medico/…/in caso di malessere. |
-|  | LV | NORĪŠANAS GADĪJUMĀ: Sazinieties ar SAINDĒŠANĀS INFORMĀCIJAS CENTRU/ārstu/.., ja jums ir slikta pašsajūta. |
+|  | BG | ПРИ ПОГЛЪЩАНЕ: при неразположение се обадете в ЦЕНТЪР ПО ТОКСИКОЛОГИЯ/на лекар/… |
+|  | ES | EN CASO DE INGESTIÓN: Llamar a un CENTRO DE TOXICOLOGÍA / médico /… si la persona se encuentra mal. |
+|  | CS | PŘI POŽITÍ: Necítíte-li se dobře, volejte TOXIKOLOGICKÉ INFORMAČNÍ STŘEDISKO / lékaře / …. |
+|  | DA | I TILFÆLDE AF INDTAGELSE: Kontakt GIFTLINJEN/læge/… i tilfælde af ubehag. |
+|  | DE | BEI VERSCHLUCKEN: Bei Unwohlsein GIFTINFORMATIONSZENTRUM/Arzt/… anrufen. |
+|  | ET | ALLANEELAMISE KORRAL: halva enesetunde korral võtta ühendust MÜRGISTUSTEABEKESKUSEGA/arstiga/…/. |
+|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΚΑΤΑΠΟΣΗΣ: Καλέστε το ΚΕΝΤΡΟ ΔΗΛΗΤΗΡΙΑΣΕΩΝ/γιατρό/…, αν αισθανθείτε αδιαθεσία. |
+|  | EN | IF SWALLOWED: Call a POISON CENTER/doctor/… if you feel unwell. |
+|  | FR | EN CAS D'INGESTION: Appeler un CENTRE ANTIPOISON/un médecin/…/ en cas de malaise. |
+|  | GA | MÁ SHLOGTAR: Cuir glao ar IONAD NIMHE/dochtúir/… má bhraitheann tú tinn. |
+|  | HR | AKO SE PROGUTA: u slučaju zdravstvenih tegoba nazvati CENTAR ZA KONTROLU OTROVANJA / liječnika / … |
+|  | IT | IN CASO DI INGESTIONE: in presenza di malessere, contattare un CENTRO ANTIVELENI/un medico/…. |
+|  | LV | NORĪŠANAS GADĪJUMĀ: Sazinieties ar SAINDĒŠANĀS INFORMĀCIJAS CENTRU/ ārstu/…, ja jums ir slikta pašsajūta. |
 |  | LT | PRARIJUS: pasijutus blogai, skambinti į APSINUODIJIMŲ KONTROLĖS IR INFORMACIJOS BIURĄ / kreiptis į gydytoją / … |
 |  | HU | LENYELÉS ESETÉN: Rosszullét esetén forduljon TOXIKOLÓGIAI KÖZPONTHOZ/orvoshoz/…. |
-|  | MT | JEKK JINBELA’: Sejjaħ ĊENTRU TAL-AVVELENAMENT/ tabib/…/ jekk ma tħossokx f'sikktek. |
+|  | MT | JEKK JINBELA': Ikkuntattja ĊENTRU TAL-AVVELENAMENT / tabib /… jekk tħossok ma tiflaħx. |
 |  | NL | NA INSLIKKEN: bij onwel voelen een ANTIGIFCENTRUM/arts/… raadplegen. |
-|  | PL | W PRZYPADKU POŁKNIĘCIA: W przypadku złego samopoczucia skontaktować się z OŚRODKIEM ZATRUĆ/lekarzem/… |
-|  | PT | EM CASO DE INGESTÃO: caso sinta indisposição, contacte um CENTRO DE INFORMAÇÃO ANTIVENENOS/médico/… |
-|  | RO | ÎN CAZ DE ÎNGHIȚIRE: sunați la un CENTRU DE INFORMARE TOXICOLOGICĂ /un medic/…/ dacă nu vă simțiți bine. |
-|  | SK | PO POŽITÍ: Pri zdravotných problémoch volajte TOXIKOLOGICKÉ INFORMAČNÉ CENTRUM/ lekára/… |
-|  | SL | PRI ZAUŽITJU: Ob slabem počutju pokličite CENTER ZA ZASTRUPITVE/zdravnika/…/. |
-|  | FI | JOS KEMIKAALIA ON NIELTY: Ota yhteys MYRKYTYSTIETOKESKUKSEEN/lääkäriin/…/jos ilmenee pahoinvointia. |
-|  | SV | VID FÖRTÄRING: Vid obehag, kontakta GIFTINFORMATIONSCENTRALEN/läkare/… |
-
-| P301 + P330 + P331 | Língua |  |
-| --- | --- | --- |
-|  | BG | ПРИ ПОГЛЪЩАНЕ: изплакнете устата. НЕ предизвиквайте повръщане. |
-|  | ES | EN CASO DE INGESTIÓN: Enjuagarse la boca. NO provocar el vómito. |
-|  | CS | PŘI POŽITÍ: Vypláchněte ústa. NEVYVOLÁVEJTE zvracení. |
-|  | DA | I TILFÆLDE AF INDTAGELSE: Skyl munden. Fremkald IKKE opkastning. |
-|  | DE | BEI VERSCHLUCKEN: Mund ausspülen. KEIN Erbrechen herbeiführen. |
-|  | ET | ALLANEELAMISE KORRAL: loputada suud. MITTE kutsuda esile oksendamist. |
-|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΚΑΤΑΠΟΣΗΣ: Ξεπλύνετε το στόμα. ΜΗΝ προκαλέσετε εμετό. |
-|  | EN | IF SWALLOWED: rinse mouth. Do NOT induce vomiting. |
-|  | FR | EN CAS D’INGESTION: rincer la bouche. NE PAS faire vomir. |
-|  | GA | MÁ SHLOGTAR: sruthlaítear an béal. NÁ déan urlacan a spreagadh. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | AKO SE PROGUTA: isprati usta. NE izazivati povraćanje. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | IN CASO DI INGESTIONE: sciacquare la bocca. NON provocare il vomito. |
-|  | LV | NORĪŠANAS GADĪJUMĀ: izskalot muti. NEIZRAISĪT vemšanu. |
-|  | LT | PRARIJUS: išskalauti burną. NESKATINTI vėmimo. |
-|  | HU | LENYELÉS ESETÉN: a szájat ki kell öblíteni. TILOS hánytatni. |
-|  | MT | JEKK JINBELA’: laħlaħ il-ħalq. TIPPROVOKAX ir-remettar. |
-|  | NL | NA INSLIKKEN: de mond spoelen — GEEN braken opwekken. |
-|  | PL | W PRZYPADKU POŁKNIĘCIA: wypłukać usta. NIE wywoływać wymiotów. |
-|  | PT | EM CASO DE INGESTÃO: enxaguar a boca. NÃO provocar o vómito. |
-|  | RO | ÎN CAZ DE ÎNGHIȚIRE: clătiți gura. NU provocați voma. |
-|  | SK | PO POŽITÍ: vypláchnite ústa. Nevyvolávajte zvracanie. |
-|  | SL | PRI ZAUŽITJU: izprati usta. NE izzvati bruhanja. |
-|  | FI | JOS KEMIKAALIA ON NIELTY: Huuhdo suu. EI saa oksennuttaa. |
-|  | SV | VID FÖRTÄRING: Skölj munnen. Framkalla INTE kräkning. |
+|  | PL | W PRZYPADKU POŁKNIĘCIA: W przypadku złego samopoczucia skontaktować się z OŚRODKIEM ZATRUĆ/ lekarzem/…. |
+|  | PT | EM CASO DE INGESTÃO: caso sinta indisposição, contacte um CENTRO DE INFORMAÇÃO ANTIVENENOS/médico/…. |
+|  | RO | ÎN CAZ DE ÎNGHIȚIRE: Sunați la un CENTRU DE INFORMARE TOXICOLOGICĂ/un medic/… dacă nu vă simțiți bine. |
+|  | SK | PO POŽITÍ: Pri zdravotných problémoch volajte NÁRODNÉ TOXIKOLOGICKÉ INFORMAČNÉ CENTRUM/lekára/…. |
+|  | SL | PRI ZAUŽITJU: Ob slabem počutju pokličite CENTER ZA ZASTRUPITVE/zdravnika/…. |
+|  | FI | JOS KEMIKAALIA ON NIELTY: Ota yhteys MYRKYTYSTIETOKESKUKSEEN/lääkäriin/…, jos ilmenee pahoinvointia. |
+|  | SV | VID FÖRTÄRING: Vid obehag, kontakta GIFTINFORMATIONSCENTRALEN/läkare…. |
 
 | P302 + P334 | Língua |  |
 | --- | --- | --- |
-|  | BG | ПРИ КОНТАКТ С КОЖАТА: Потопете в студена вода/сложете мокри компреси. |
-|  | ES | EN CASO DE CONTACTO CON LA PIEL: Sumergir en agua fresca/aplicar compresas húmedas. |
-|  | CS | PŘI STYKU S KŮŽÍ: Ponořte do studené vody/zabalte do vlhkého obvazu. |
-|  | DA | VED KONTAKT MED HUDEN: Skyl under koldt vand/anvend våde omslag. |
-|  | DE | BEI KONTAKT MIT DER HAUT: In kaltes Wasser tauchen/nassen Verband anlegen. |
-|  | ET | NAHALE SATTUMISE KORRAL: hoida jahedas vees/panna peale niiske kompress. |
-|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΟ ΔΕΡΜΑ: Πλύντε με άφθονο δροσερό νερό/τυλίξτε με βρεγμένους επιδέσμους. |
-|  | EN | IF ON SKIN: Immerse in cool water/wrap in wet bandages. |
-|  | FR | EN CAS DE CONTACT AVEC LA PEAU: rincer à l’eau fraîche/poser une compresse humide. |
-|  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN: Tum in uisce fionnuar/cuir bréid fliuch air. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | U SLUČAJU DODIRA S KOŽOM: uroniti u hladnu vodu/omotati vlažnim zavojem. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | IN CASO DI CONTATTO CON LA PELLE: immergere in acqua fredda/avvolgere con un bendaggio umido. |
-|  | LV | SASKARĒ AR ĀDU: iegremdēt vēsā ūdenī/ietīt mitros apsējos. |
-|  | LT | PATEKUS ANT ODOS: Įmerkti į vėsų vandenį/apvynioti šlapiais tvarsčiais. |
-|  | HU | HA BŐRRE KERÜL: Hideg vízzel/nedves kötéssel kell hűteni. |
-|  | MT | JEKK FUQ IL-ĠILDA: Daħħal fl-ilma frisk/kebbeb f’faxex imxarrbin. |
-|  | NL | BIJ CONTACT MET DE HUID: in koud water onderdompelen/nat verband aanbrengen. |
-|  | PL | W PRZYPADKU KONTAKTU ZE SKÓRĄ: Zanurzyć w zimnej wodzie/owinąć mokrym bandażem. |
-|  | PT | SE ENTRAR EM CONTACTO COM A PELE: mergulhar em água fria/aplicar compressas húmidas. |
-|  | RO | ÎN CAZ DE CONTACT CU PIELEA: introduceți în apă rece/acoperiți cu o compresă umedă. |
-|  | SK | PRI KONTAKTE S POKOŽKOU: Ponorte do studenej vody/obviažte mokrými obväzmi. |
-|  | SL | PRI STIKU S KOŽO: potopiti v hladno vodo/zaviti v mokre povoje. |
-|  | FI | JOS KEMIKAALIA JOUTUU IHOLLE: Upota kylmään veteen/kääri märkiin siteisiin. |
-|  | SV | VID HUDKONTAKT: Skölj under kallt vatten/använd våta omslag. |
+|  | BG | ПРИ КОНТАКТ С КОЖАТА: потопете в хладка вода или сложете мокри компреси. |
+|  | ES | EN CASO DE CONTACTO CON LA PIEL: Sumergir en agua fría o envolver en vendas húmedas. |
+|  | CS | PŘI STYKU S KŮŽÍ: Ponořte do studené vody nebo zabalte do vlhkého obvazu. |
+|  | DA | VED KONTAKT MED HUDEN: Hold under koldt vand eller anvend våde omslag. |
+|  | DE | BEI BERÜHRUNG MIT DER HAUT: In kaltes Wasser tauchen oder nassen Verband anlegen. |
+|  | ET | NAHALE SATTUMISE KORRAL: hoida jahedas vees või panna peale niiske kompress. |
+|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΟ ΔΕΡΜΑ: Βυθίστε σε δροσερό νερό ή τυλίξτε με βρεγμένους επιδέσμους. |
+|  | EN | IF ON SKIN: Immerse in cool water or wrap in wet bandages. |
+|  | FR | EN CAS DE CONTACT AVEC LA PEAU: Rincer à l'eau fraîche ou poser une compresse humide. |
+|  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN: Tum in uisce fionnuar nó cuir bréid fliuch air. |
+|  | HR | U SLUČAJU DODIRA S KOŽOM: uroniti u hladnu vodu ili omotati vlažnim zavojem. |
+|  | IT | IN CASO DI CONTATTO CON LA PELLE: immergere in acqua fredda o avvolgere con un bendaggio umido. |
+|  | LV | SASKARĒ AR ĀDU: Iegremdēt vēsā ūdenī vai ietīt mitros apsējos. |
+|  | LT | PATEKUS ANT ODOS: įmerkti į vėsų vandenį arba apvynioti šlapiais tvarsčiais. |
+|  | HU | HA BŐRRE KERÜL: Hideg vízzel vagy nedves kötéssel kell hűteni. |
+|  | MT | JEKK FUQ IL-ĠILDA: Daħħal fl-ilma frisk jew kebbeb f'faxex imxarrbin. |
+|  | NL | BIJ CONTACT MET DE HUID: in koud water onderdompelen of nat verband aanbrengen. |
+|  | PL | W PRZYPADKU KONTAKTU ZE SKÓRĄ: Zanurzyć w zimnej wodzie lub owinąć mokrym bandażem. |
+|  | PT | SE ENTRAR EM CONTACTO COM A PELE: mergulhar em água fria ou aplicar compressas húmidas. |
+|  | RO | ÎN CAZ DE CONTACT CU PIELEA: Introduceți în apă rece sau acoperiți cu o compresă umedă. |
+|  | SK | PRI KONTAKTE S POKOŽKOU: Ponorte do studenej vody alebo obviažte mokrými obväzmi. |
+|  | SL | PRI STIKU S KOŽO: Potopiti v hladno vodo ali zaviti v mokre povoje. |
+|  | FI | JOS KEMIKAALIA JOUTUU IHOLLE: Upota kylmään veteen tai kääri märkiin siteisiin. |
+|  | SV | VID HUDKONTAKT: Skölj under kallt vatten eller använd våta omslag. |
 
 | P302 + P352 | Língua |  |
 | --- | --- | --- |
@@ -2641,35 +2487,6 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | FI | JOS KEMIKAALIA JOUTUU IHOLLE: Pese runsaalla vedellä/… |
 |  | SV | VID HUDKONTAKT: Tvätta med mycket vatten/… |
 
-| P303 + P361 + P353 | Língua |  |
-| --- | --- | --- |
-|  | BG | ПРИ КОНТАКТ С КОЖАТА (или косата): Незабавно свалете цялото замърсено облекло. Облейте кожата с вода/вземете душ. |
-|  | ES | EN CASO DE CONTACTO CON LA PIEL (o el pelo): Quitar inmediatamente todas las prendas contaminadas. Aclararse la piel con agua/ducharse. |
-|  | CS | PŘI STYKU S KŮŽÍ (nebo s vlasy): Veškeré kontaminované části oděvu okamžitě svlékněte. Opláchněte kůži vodou/osprchujte. |
-|  | DA | VED KONTAKT MED HUDEN (eller håret): Alt tilsmudset tøj tages straks af. Skyl/brus huden med vand. |
-|  | DE | BEI BERÜHRUNG MIT DER HAUT (oder dem Haar): Alle kontaminierten Kleidungsstücke sofort ausziehen. Haut mit Wasser abwaschen/duschen. |
-|  | ET | NAHALE (või juustele) SATTUMISE KORRAL: võtta viivitamata kõik saastunud rõivad seljast. Loputada nahka veega / loputada duši all. |
-|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΟ ΔΕΡΜΑ (ή με τα μαλλιά): Βγάλτε αμέσως όλα τα μολυσμένα ρούχα. Ξεπλύντε την επιδερμίδα με νερό/στο ντους. |
-|  | EN | IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water/shower. |
-|  | FR | EN CAS DE CONTACT AVEC LA PEAU (ou les cheveux): Enlever immédiatement tous les vêtements contaminés. Rincer la peau à l’eau/Se doucher. |
-|  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN (nó le gruaig): Bain díot láithreach na héadaí éillithe go léir. Sruthlaigh an craiceann le huisce/glac cithfholcadh. |
-| [▼M8](http://publications.europa.eu/resource/celex/32014R0605) |  |  |
-|  | HR | U SLUČAJU DODIRA S KOŽOM (ili kosom): odmah skinuti svu zagađenu odjeću. Isprati kožu vodom/tuširanjem. |
-| [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |  |
-|  | IT | IN CASO DI CONTATTO CON LA PELLE (o con i capelli): togliere immediatamente tutti gli indumenti contaminati. Sciacquare la pelle/fare una doccia. |
-|  | LV | SASKARĒ AR ĀDU (vai matiem): nekavējoties novilkt visu piesārņoto apģērbu. Noskalot ādu ar ūdeni/dušā. |
-|  | LT | PATEKUS ANT ODOS (arba plaukų): nusivilkite visus užterštus drabužius. Nuplaukite odą vandeniu arba po dušu. |
-|  | HU | HA BŐRRE (vagy hajra) KERÜL: Az összes szennyezett ruhadarabot azonnal le kell vetni. A bőrt le kell öblíteni vízzel/zuhanyozás. |
-|  | MT | JEKK JIĠI FUQ IL-ĠILDA (jew fuq ix-xagħar) Neħħi minnufih il-ħwejjeg kontaminati kollha. Baħbaħ il-ġilda bl-ilma/taħt ix-xawer. |
-|  | NL | BIJ CONTACT MET DE HUID (of het haar): verontreinigde kleding onmiddellijk uittrekken. Huid met water afspoelen/afdouchen. |
-|  | PL | W PRZYPADKU KONTATKU ZE SKÓRĄ (lub z włosami): Natychmiast zdjąć całą zanieczyszczoną odzież. Spłukać skórę pod strumieniem wody/prysznicem. |
-|  | PT | SE ENTRAR EM CONTACTO COM A PELE (ou o cabelo): retirar imediatamente toda a roupa contaminada. Enxaguar a pele com água/tomar um duche. |
-|  | RO | ÎN CAZ DE CONTACT CU PIELEA (sau părul): scoateți imediat toată îmbrăcămintea contaminată. Clătiți pielea cu apă/faceți duș. |
-|  | SK | PRI KONTAKTE S POKOŽKOU (alebo vlasmi): Všetky kontaminované časti odevu okamžite vyzlečte. Pokožku opláchnite vodou/sprchou. |
-|  | SL | PRI STIKU S KOŽO (ali lasmi): Takoj sleči vsa kontaminirana oblačila. Izprati kožo z vodo/prho. |
-|  | FI | JOS KEMIKAALIA JOUTUU IHOLLE (tai hiuksiin): Riisu saastunut vaatetus välittömästi. Huuhdo/suihkuta iho vedellä. |
-|  | SV | VID HUDKONTAKT (även håret): Ta omedelbart av alla nedstänkta kläder. Skölj huden med vatten/duscha. |
-
 | P304 + P340 | Língua |  |
 | --- | --- | --- |
 |  | BG | ПРИ ВДИШВАНЕ: Изведете лицето на чист въздух и го поставете в позиция, улесняваща дишането. |
@@ -2698,35 +2515,6 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | SL | PRI VDIHAVANJU: Prenesti osebo na svež zrak in jo pustiti v udobnem položaju, ki olajša dihanje. |
 |  | FI | JOS KEMIKAALIA ON HENGITETTY: Siirrä henkilö raittiiseen ilmaan ja varmista vaivaton hengitys. |
 |  | SV | VID INANDNING: Flytta personen till frisk luft och se till att andningen underlättas. |
-
-| P305 + P351 + P338 | Língua |  |
-| --- | --- | --- |
-|  | BG | ПРИ КОНТАКТ С ОЧИТЕ: Промивайте внимателно с вода в продължение на няколко минути. Свалете контактните лещи, ако има такива и доколкото това е възможно. Продължавайте да промивате. |
-|  | ES | EN CASO DE CONTACTO CON LOS OJOS: Aclarar cuidadosamente con agua durante varios minutos. Quitar las lentes de contacto, si lleva y resulta fácil. Seguir aclarando. |
-|  | CS | PŘI ZASAŽENÍ OČÍ: Několik minut opatrně vyplachujte vodou. Vyjměte kontaktní čočky, jsou-li nasazeny a pokud je lze vyjmout snadno. Pokračujte ve vyplachování. |
-|  | DA | VED KONTAKT MED ØJNENE: Skyl forsigtigt med vand i flere minutter. Fjern eventuelle kontaktlinser, hvis dette kan gøres let. Fortsæt skylning. |
-|  | DE | BEI KONTAKT MIT DEN AUGEN: Einige Minuten lang behutsam mit Wasser spülen. Vorhandene Kontaktlinsen nach Möglichkeit entfernen. Weiter spülen. |
-|  | ET | SILMA SATTUMISE KORRAL: loputada mitme minuti jooksul ettevaatlikult veega. Eemaldada kontaktläätsed, kui neid kasutatakse ja kui neid on kerge eemaldada. Loputada veel kord. |
-|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΑ ΜΑΤΙΑ: Ξεπλύνετε προσεκτικά με νερό για αρκετά λεπτά. Εάν υπάρχουν φακοί επαφής, αφαιρέστε τους, εφόσον είναι εύκολο. Συνεχίστε να ξεπλένετε. |
-|  | EN | IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. |
-|  | FR | EN CAS DE CONTACT AVEC LES YEUX: rincer avec précaution à l’eau pendant plusieurs minutes. Enlever les lentilles de contact si la victime en porte et si elles peuvent être facilement enlevées. Continuer à rincer. |
-|  | GA | I gCÁS TEAGMHÁLA LEIS NA SÚILE: Sruthlaigh go cúramach le huisce ar feadh roinnt nóiméad. Tóg amach na tadhall-lionsaí, más ann dóibh agus más furasta. Lean den sruthlú. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | U SLUČAJU DODIRA S OČIMA: oprezno ispirati vodom nekoliko minuta. Ukloniti kontaktne leće ukoliko ih nosite i ako se one lako uklanjaju. Nastaviti ispiranje. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | IN CASO DI CONTATTO CON GLI OCCHI: sciacquare accuratamente per parecchi minuti. Togliere le eventuali lenti a contatto se è agevole farlo. Continuare a sciacquare. |
-|  | LV | SASKARĒ AR ACĪM: uzmanīgi izskalot ar ūdeni vairākas minūtes. Izņemt kontaktlēcas, ja tās ir ievietotas un ja to ir viegli izdarīt. Turpināt skalot. |
-|  | LT | PATEKUS Į AKIS: Kelias minutes atsargiai plauti vandeniu. Išimti kontaktinius lęšius, jeigu jie yra ir jeigu lengvai galima tai padaryti. Toliau plauti akis. |
-|  | HU | SZEMBE KERÜLÉS esetén: Több percig tartó óvatos öblítés vízzel. Adott esetben a kontaktlencsék eltávolítása, ha könnyen megoldható. Az öblítés folytatása. |
-|  | MT | JEKK JIDĦOL FL-GĦAJNEJN: Laħlaħ b'attenzjoni bl-ilma għal diversi minuti. Neħħi l-lentijiet tal-kuntatt, jekk ikun hemm u jkunu faċli biex tneħħihom. Kompli laħlaħ. |
-|  | NL | BIJ CONTACT MET DE OGEN: voorzichtig afspoelen met water gedurende een aantal minuten; contactlenzen verwijderen, indien mogelijk; blijven spoelen. |
-|  | PL | W PRZYPADKU DOSTANIA SIĘ DO OCZU: Ostrożnie płukać wodą przez kilka minut. Wyjąć soczewki kontaktowe, jeżeli są i można je łatwo usunąć. Nadal płukać. |
-|  | PT | SE ENTRAR EM CONTACTO COM OS OLHOS: enxaguar cuidadosamente com água durante vários minutos. Se usar lentes de contacto, retire-as, se tal lhe for possível. Continuar a enxaguar. |
-|  | RO | ÎN CAZ DE CONTACT CU OCHII: clătiți cu atenție cu apă timp de mai multe minute. Scoateți lentilele de contact, dacă este cazul și dacă acest lucru se poate face cu ușurință. Continuați să clătiți. |
-|  | SK | PO ZASIAHNUTÍ OČÍ: Niekoľko minút ich opatrne vyplachujte vodou. Ak používate kontaktné šošovky a ak je to možné, odstráňte ich. Pokračujte vo vyplachovaní. |
-|  | SL | PRI STIKU Z OČMI: previdno izpirajte z vodo nekaj minut. Odstranite kontaktne leče, če jih imate in če to lahko storite brez težav. Nadaljujte z izpiranjem. |
-|  | FI | JOS KEMIKAALIA JOUTUU SILMIIN: Huuhdo huolellisesti vedellä usean minuutin ajan. Poista piilolinssit, _edical voi tehdä helposti. Jatka huuhtomista. |
-|  | SV | VID KONTAKT MED ÖGONEN: Skölj försiktigt med vatten i flera minuter. Ta ur eventuella kontaktlinser om det går lätt. Fortsätt att skölja. |
 
 | P306 + P360 | Língua |  |
 | --- | --- | --- |
@@ -2873,34 +2661,32 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | FI | Jos ilmenee ihoärsytystä tai ihottumaa: Hakeudu lääkäriin. |
 |  | SV | Vid hudirritation eller utslag: Sök läkarhjälp. |
 
-| P335 + P334 | Língua |  |
+| P336 + P315 | Língua |  |
 | --- | --- | --- |
-|  | BG | Отстранете посипаните частици от кожата. Потопете в хладка вода/сложете мокри компреси. |
-|  | ES | Sacudir las partículas que se hayan depositado en la piel. Sumergir en agua fresca/aplicar compresas húmedas. |
-|  | CS | Volné částice odstraňte z kůže. Ponořte do studené vody/zabalte do vlhkého obvazu. |
-|  | DA | Børst løse partikler bort fra huden. Skyl under koldt vand/anvend våde omslag. |
-|  | DE | Lose Partikel von der Haut abbürsten. In kaltes Wasser tauchen/ nassen Verband anlegen. |
-|  | ET | Pühkida lahtised osakesed nahalt maha. Hoida jahedas vees / panna peale niiske kompress. |
-|  | EL | Αφαιρέστε προσεκτικά τα σωματίδια που έχουν μείνει στο δέρμα. Πλύντε με άφθονο δροσερό νερό/τυλίξτε με βρεγμένους επιδέσμους. |
-|  | EN | Brush off loose particles from skin. Immerse in cool water/wrap in wet bandages. |
-|  | FR | Enlever avec précaution les particules déposées sur la peau. Rincer à l’eau fraîche/poser une compresse humide. |
-|  | GA | Scuab cáithníní scaoilte den chraiceann. Tum in uisce fionnuar/cuir bréid fliuch air. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Izmesti zaostale čestice s kože. Uroniti u hladnu vodu/omotati vlažnim zavojem. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Rimuovere le particelle depositate sulla pelle. Immergere in acqua fredda/avvolgere con un bendaggio umido. |
-|  | LV | Noberziet brīvās daļiņas no ādas. Iegremdējiet vēsā ūdenī/ietiniet mitros apsējos. |
-|  | LT | Neprilipusias daleles nuvalyti nuo odos. Įmerkti į vėsų vandenį/apvynioti šlapiais tvarsčiais. |
-|  | HU | A bőrre tapadó szemcséket óvatosan le kell kefélni. Hideg vízzel/nedves kötéssel kell hűteni. |
-|  | MT | Farfar il-frak mhux imwaħħal minn mal-ġilda. Daħħal fl-ilma frisk/kebbeb f’faxex imxarrbin. |
-|  | NL | Losse deeltjes van de huid afvegen. In koud water onderdompelen/nat verband aanbrengen. |
-|  | PL | Nie związaną pozostałość strzepnąć ze skóry. Zanurzyć w zimnej wodzie/owinąć mokrym bandażem. |
-|  | PT | Sacudir da pele as partículas soltas. Mergulhar em água fria/aplicar compressas húmidas. |
-|  | RO | Îndepărtați particulele depuse pe piele. Introduceți în apă rece/acoperiți cu o compresă umedă. |
-|  | SK | Z pokožky oprášte sypké čiastočky. Ponorte do studenej vody/obviažte mokrými obväzmi. |
-|  | SL | S krtačo odstraniti razsute delce s kože. Potopiti v hladno vodo/zaviti v mokre povoje. |
-|  | FI | Poista irtohiukkaset iholta. Upota kylmään veteen/kääri märkiin siteisiin. |
-|  | SV | Borsta bort lösa partiklar från huden. Skölj under kallt vatten/använd våta omslag. |
+|  | BG | Размразете замръзналите части в хладка вода. Не разтривайте засегнатото място. Незабавно потърсете медицински съвет/помощ. |
+|  | ES | Descongelar las partes congeladas con agua tibia. No frotar la parte afectada. Buscar asistencia médica inmediata. |
+|  | CS | Omrzlá místa ošetřete vlažnou vodou. Postižené místo netřete. Okamžitě vyhledejte lékařskou pomoc/ošetření. |
+|  | DA | Opvarm forsigtigt af frostskadede legemsdele i lunkent vand. Gnid ikke det angrebne område. Søg omgående lægehjælp. |
+|  | DE | Vereiste Bereiche mit lauwarmem Wasser auftauen. Betroffenen Bereich nicht reiben. Sofort ärztlichen Rat einholen/ärztliche Hilfe hinzuziehen. |
+|  | ET | Sulatada külmunud piirkonnad leige veega. Kannatada saanud piirkonda mitte hõõruda. Pöörduda viivitamata arsti poole. |
+|  | EL | Ξεπαγώστε τα παγωμένα μέρη με χλιαρό νερό. Μην τρίβετε την περιοχή που πάγωσε. Συμβουλευθείτε/Επισκεφθείτε αμέσως γιατρό. |
+|  | EN | Thaw frosted parts with lukewarm water. Do not rub affected area. Get immediate medical advice/attention. |
+|  | FR | Dégeler les parties gelées avec de l'eau tiède. Ne pas frotter les zones touchées. Consulter immédiatement un médecin. |
+|  | GA | Leáigh codanna sioctha le huisce alabhog. Ná cuimil an réimse lena mbaineann. Faigh comhairle/cúram liachta láithreach. |
+|  | HR | Zamrznute dijelove odmrznuti mlakom vodom. Ne trljati oštećeno mjesto. Hitno zatražiti savjet/pomoć liječnika. |
+|  | IT | Sgelare le parti congelate usando acqua tiepida. Non sfregare la parte interessata. Consultare immediatamente un medico. |
+|  | LV | Atkausēt sasalušās daļas ar remdenu ūdeni. Skarto zonu neberzt. Nekavējoties lūgt palīdzību mediķiem. |
+|  | LT | Prišalusias daleles atitirpinti drungnu vandeniu. Netrinti paveiktos zonos. Nedelsiant kreiptis į gydytoją. |
+|  | HU | A fagyott részeket langyos vízzel fel kell melegíteni. Tilos az érintett terület dörzsölése. Azonnal orvosi ellátást kell kérni. |
+|  | MT | Ħoll il-partijiet kiesħa bl-ilma fietel. Togħrokx il-parti affettwata. Ikkonsulta tabib minnufih. |
+|  | NL | Bevroren lichaamsdelen met lauw water ontdooien. Niet wrijven. Onmiddellijk een arts raadplegen. |
+|  | PL | Rozmrozić oszronione obszary letnią wodą. Nie trzeć oszronionego obszaru. Natychmiast zasięgnąć porady/zgłosić się pod opiekę lekarza. |
+|  | PT | Derreter as zonas congeladas com água morna. Não friccionar a zona afetada. Consulte imediatamente um médico. |
+|  | RO | Dezghețați părțile degerate cu apă călduță. Nu frecați zona afectată. Consultați imediat medicul. |
+|  | SK | Zmrznuté časti ošetrite vlažnou vodou. Postihnuté miesto netrite. Okamžite vyhľadajte lekársku pomoc/starostlivosť. |
+|  | SL | Zamrznjene dele odtaliti z mlačno vodo. Ne drgniti prizadetega mesta. Takoj poiščite zdravniško pomoč/oskrbo. |
+|  | FI | Sulata jäätyneet alueet haalealla vedellä. Vahingoittunutta aluetta ei saa hangata. Hakeudu välittömästi lääkäriin. |
+|  | SV | Värm det köldskadade området med ljummet vatten. Gnid inte det skadade området. Sök omedelbart läkarhjälp. |
 
 | P337 + P313 | Língua |  |
 | --- | --- | --- |
@@ -3076,34 +2862,113 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | FI | Tulipalon sattuessa: Käytä palon sammuttamiseen… |
 |  | SV | Vid brand: Släck med… |
 
-| P370 + P380 | Língua |  |
+| P301 + P330 + P331 | Língua |  |
 | --- | --- | --- |
-|  | BG | При пожар: Евакуирайте зоната. |
-|  | ES | En caso de incendio: Evacuar la zona. |
-|  | CS | V případě požáru: Vykliďte prostor. |
-|  | DA | Ved brand: Evakuer området. |
-|  | DE | Bei Brand: Umgebung räumen. |
-|  | ET | Tulekahju korral: ala evakueerida. |
-|  | EL | Σε περίπτωση πυρκαγιάς: Εκκενώστε την περιοχή. |
-|  | EN | In case of fire: Evacuate area. |
-|  | FR | En cas d’incendie: évacuer la zone. |
-|  | GA | I gcás dóiteáin: Aslonnaigh gach duine as an limistéar. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | U slučaju požara: evakuirati područje. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Evacuare la zona in caso di incendio. |
-|  | LV | Ugunsgrēka gadījumā: evakuēt zonu. |
-|  | LT | Gaisro atveju: evakuoti zoną. |
-|  | HU | Tűz esetén: Ki kell üríteni a területet. |
-|  | MT | F’każ ta’ nar: Evakwa ż-żona. |
-|  | NL | In geval van brand: evacueren. |
-|  | PL | W przypadku pożaru: Ewakuować teren. |
-|  | PT | Em caso de incêndio: evacuar a zona. |
-|  | RO | În caz de incendiu: evacuați zona. |
-|  | SK | V prípade požiaru: priestory evakuujte. |
-|  | SL | Ob požaru: izprazniti območje. |
-|  | FI | Tulipalon sattuessa: Evakuoi alue. |
-|  | SV | Vid brand: Utrym området. |
+|  | BG | ПРИ ПОГЛЪЩАНЕ: изплакнете устата. НЕ предизвиквайте повръщане. |
+|  | ES | EN CASO DE INGESTIÓN: Enjuagar la boca. NO provocar el vómito. |
+|  | CS | PŘI POŽITÍ: Vypláchněte ústa. NEVYVOLÁVEJTE zvracení. |
+|  | DA | I TILFÆLDE AF INDTAGELSE: Skyl munden. Fremkald IKKE opkastning. |
+|  | DE | BEI VERSCHLUCKEN: Mund ausspülen. KEIN Erbrechen herbeiführen. |
+|  | ET | ALLANEELAMISE KORRAL: loputada suud. MITTE kutsuda esile oksendamist. |
+|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΚΑΤΑΠΟΣΗΣ: Ξεπλύνετε το στόμα. ΜΗΝ προκαλέσετε εμετό. |
+|  | EN | IF SWALLOWED: Rinse mouth. Do NOT induce vomiting. |
+|  | FR | EN CAS D'INGESTION: Rincer la bouche. NE PAS faire vomir. |
+|  | GA | MÁ SHLOGTAR: Sruthlaítear an béal. NÁ spreagtar urlacan. |
+|  | HR | AKO SE PROGUTA: isprati usta. NE izazivati povraćanje. |
+|  | IT | IN CASO DI INGESTIONE: sciacquare la bocca. NON provocare il vomito. |
+|  | LV | NORĪŠANAS GADĪJUMĀ: Izskalot muti. NEIZRAISĪT vemšanu. |
+|  | LT | PRARIJUS: išskalauti burną. NESKATINTI vėmimo. |
+|  | HU | LENYELÉS ESETÉN: A szájat ki kell öblíteni. TILOS hánytatni. |
+|  | MT | JEKK JINBELA': Laħlaħ il-ħalq. TIPPROVOKAX ir-remettar. |
+|  | NL | NA INSLIKKEN: de mond spoelen. GEEN braken opwekken. |
+|  | PL | W PRZYPADKU POŁKNIĘCIA: wypłukać usta. NIE wywoływać wymiotów. |
+|  | PT | EM CASO DE INGESTÃO: enxaguar a boca. NÃO provocar o vómito. |
+|  | RO | ÎN CAZ DE ÎNGHIȚIRE: Clătiți gura. NU provocați voma. |
+|  | SK | PO POŽITÍ: vypláchnite ústa. NEVYVOLÁVAJTE zvracanie. |
+|  | SL | PRI ZAUŽITJU: Izprati usta. Ne izzivati bruhanja. |
+|  | FI | JOS KEMIKAALIA ON NIELTY: Huuhdo suu. EI saa oksennuttaa. |
+|  | SV | VID FÖRTÄRING: Skölj munnen. Framkalla INTE kräkning. |
+
+| P302 + P335 + P334 | Língua |  |
+| --- | --- | --- |
+|  | BG | ПРИ КОНТАКТ С КОЖАТА: отстранете от кожата посипаните частици. Потопете в хладка вода [или сложете мокри компреси]. |
+|  | ES | EN CASO DE CONTACTO CON LA PIEL: Cepillar las partículas sueltas depositadas en la piel; sumergir en agua fría [o envolver en vendas húmedas]. |
+|  | CS | PŘI STYKU S KŮŽÍ: Volné částečky odstraňte z kůže. Ponořte do studené vody [nebo zabalte do vlhkého obvazu]. |
+|  | DA | VED KONTAKT MED HUDEN: Børst løse partikler bort fra huden. Hold under koldt vand [eller anvend våde omslag]. |
+|  | DE | BEI BERÜHRUNG MIT DER HAUT: Lose Partikel von der Haut abbürsten. In kaltes Wasser tauchen [oder nassen Verband anlegen]. |
+|  | ET | NAHALE SATTUMISE KORRAL: pühkida lahtised osakesed nahalt maha. Hoida jahedas vees [või panna peale niiske kompress]. |
+|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΟ ΔΕΡΜΑ: Αφαιρέστε προσεκτικά τα σωματίδια που έχουν μείνει στο δέρμα με μια βούρτσα. Βυθίστε σε δροσερό νερό [ή τυλίξτε με βρεγμένους επιδέσμους]. |
+|  | EN | IF ON SKIN: Brush off loose particles from skin. Immerse in cool water [or wrap in wet bandages]. |
+|  | FR | EN CAS DE CONTACT AVEC LA PEAU: Enlever avec précaution les particules déposées sur la peau. Rincer à l'eau fraîche [ou poser une compresse humide]. |
+|  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN: Glan cáithníní scaoilte den chraiceann. Tum in uisce fionnuar [nó cuir bréid fliuch air]. |
+|  | HR | U SLUČAJU DODIRA S KOŽOM: izmesti zaostale čestice s kože. Uroniti u hladnu vodu [ili omotati vlažnim zavojem]. |
+|  | IT | IN CASO DI CONTATTO CON LA PELLE: rimuovere le particelle depositate sulla pelle. Immergere in acqua fredda [o avvolgere con un bendaggio umido]. |
+|  | LV | SASKARĒ AR ĀDU: Noslaucīt brīvās daļiņas no ādas. Iegremdēt vēsā ūdenī [vai ietīt mitros apsējos]. |
+|  | LT | PATEKUS ANT ODOS: neprilipusias daleles nuvalyti nuo odos. Įmerkti į vėsų vandenį [arba apvynioti šlapiais tvarsčiais]. |
+|  | HU | HA BŐRRE KERÜL: A bőrre lazán tapadó szemcséket óvatosan le kell kefélni. Hideg vízzel [vagy nedves kötéssel] kell hűteni. |
+|  | MT | JEKK FUQ IL-ĠILDA: Farfar il-frak mhux imwaħħal minn mal-ġilda. Daħħal fl-ilma frisk [jew kebbeb f'faxex imxarrbin]. |
+|  | NL | BIJ CONTACT MET DE HUID: losse deeltjes van de huid afvegen. In koud water onderdompelen [of nat verband aanbrengen]. |
+|  | PL | W PRZYPADKU KONTAKTU ZE SKÓRĄ: Niezwiązaną pozostałość strzepnąć ze skóry. Zanurzyć w zimnej wodzie [lub owinąć mokrym bandażem]. |
+|  | PT | SE ENTRAR EM CONTACTO COM A PELE: sacudir da pele as partículas soltas. Mergulhar em água fria [ou aplicar compressas húmidas]. |
+|  | RO | ÎN CAZ DE CONTACT CU PIELEA: Îndepărtați particulele depuse pe piele. Introduceți în apă rece [sau acoperiți cu o compresă umedă]. |
+|  | SK | PRI KONTAKTE S POKOŽKOU: Z pokožky oprášte sypké čiastočky. Ponorte do studenej vody [alebo obviažte mokrými obväzmi]. |
+|  | SL | PRI STIKU S KOŽO: S krtačo odstraniti razsute delce s kože. Potopiti v hladno vodo [ali zaviti v mokre povoje]. |
+|  | FI | JOS KEMIKAALIA JOUTUU IHOLLE: Poista irtohiukkaset iholta. Upota kylmään veteen [tai kääri märkiin siteisiin]. |
+|  | SV | VID HUDKONTAKT: Borsta bort lösa partiklar från huden. Skölj under kallt vatten [eller använd våta omslag]. |
+
+| P303 + P361 + P353 | Língua |  |
+| --- | --- | --- |
+|  | BG | ПРИ КОНТАКТ С КОЖАТА (или косата): незабавно свалете цялото замърсено облекло. Облейте кожата с вода [или вземете душ]. |
+|  | ES | EN CASO DE CONTACTO CON LA PIEL (o el pelo): Quitar inmediatamente toda la ropa contaminada. Enjuagar la piel con agua [o ducharse]. |
+|  | CS | PŘI STYKU S KŮŽÍ (nebo s vlasy): Veškeré kontaminované části oděvu okamžitě svlékněte. Opláchněte kůži vodou [nebo osprchujte]. |
+|  | DA | VED KONTAKT MED HUDEN (eller håret): Tilsmudset tøj tages straks af/fjernes. Skyl [eller brus] huden med vand. |
+|  | DE | BEI BERÜHRUNG MIT DER HAUT (oder dem Haar): Alle kontaminierten Kleidungsstücke sofort ausziehen. Haut mit Wasser abwaschen [oder duschen]. |
+|  | ET | NAHALE (või juustele) SATTUMISE KORRAL: kõik saastunud rõivad viivitamata seljast võtta. Loputada nahka veega [või loputada duši all]. |
+|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΟ ΔΕΡΜΑ (ή με τα μαλλιά): Βγάλτε αμέσως όλα τα μολυσμένα ρούχα. Ξεπλύνετε την επιδερμίδα με νερό [ή στο ντους]. |
+|  | EN | IF ON SKIN (or hair): Take off immediately all contaminated clothing. Rinse skin with water [or shower]. |
+|  | FR | EN CAS DE CONTACT AVEC LA PEAU (ou les cheveux): Enlever immédiatement tous les vêtements contaminés. Rincer la peau à l'eau [ou se doucher]. |
+|  | GA | I gCÁS TEAGMHÁLA LEIS AN gCRAICEANN (nó le gruaig): Bain díot láithreach na héadaí éillithe go léir. Sruthlaítear an craiceann le huisce [nó glac cithfholcadh]. |
+|  | HR | U SLUČAJU DODIRA S KOŽOM (ili kosom): odmah skinuti svu zagađenu odjeću. Isprati kožu vodom [ili tuširanjem]. |
+|  | IT | IN CASO DI CONTATTO CON LA PELLE (o con i capelli): togliersi di dosso immediatamente tutti gli indumenti contaminati. Sciacquare la pelle [o fare una doccia]. |
+|  | LV | SASKARĒ AR ĀDU (vai matiem): Nekavējoties novilkt visu piesārņoto apģērbu. Noskalot ādu ar ūdeni [vai iet dušā]. |
+|  | LT | PATEKUS ANT ODOS (arba plaukų): nedelsiant nuvilkti visus užterštus drabužius. Odą nuplauti vandeniu [arba čiurkšle]. |
+|  | HU | HA BŐRRE (vagy hajra) KERÜL: Az összes szennyezett ruhadarabot azonnal le kell vetni. A bőrt le kell öblíteni vízzel [vagy zuhanyozás]. |
+|  | MT | JEKK FUQ IL-ĠILDA (jew ix-xagħar): Inża' minnufih l-ilbies kontaminat. Laħlaħ il-ġilda bl-ilma [jew bix-xawer]. |
+|  | NL | BIJ CONTACT MET DE HUID (of het haar): verontreinigde kleding onmiddellijk uittrekken. Huid met water afspoelen [of afdouchen]. |
+|  | PL | W PRZYPADKU KONTAKTU ZE SKÓRĄ (lub z włosami): Natychmiast zdjąć całą zanieczyszczoną odzież. Spłukać skórę pod strumieniem wody [lub prysznicem]. |
+|  | PT | SE ENTRAR EM CONTACTO COM A PELE (ou o cabelo): retirar imediatamente toda a roupa contaminada. Enxaguar a pele com água [ou tomar um duche]. |
+|  | RO | ÎN CAZ DE CONTACT CU PIELEA (sau cu părul): Scoateți imediat toată îmbrăcămintea contaminată. Clătiți pielea cu apă [sau faceți duș]. |
+|  | SK | PRI KONTAKTE S POKOŽKOU (alebo vlasmi): Vyzlečte všetky kontaminované časti odevu. Pokožku ihneď opláchnite vodou [alebo sprchou]. |
+|  | SL | PRI STIKU S KOŽO (ali lasmi): Takoj sleči vsa kontaminirana oblačila. Kožo izprati z vodo [ali prho]. |
+|  | FI | JOS KEMIKAALIA JOUTUU IHOLLE (tai hiuksiin): Riisu saastunut vaatetus välittömästi. Huuhdo iho vedellä [tai suihkuta]. |
+|  | SV | VID HUDKONTAKT (även håret): Ta omedelbart av alla nedstänkta kläder. Skölj huden med vatten [eller duscha]. |
+
+| P305 + P351 + P338 | Língua |  |
+| --- | --- | --- |
+|  | BG | ПРИ КОНТАКТ С ОЧИТЕ: промивайте внимателно с вода в продължение на няколко минути. Свалете контактните лещи, ако има такива и доколкото това е възможно. Продължете с изплакването. |
+|  | ES | EN CASO DE CONTACTO CON LOS OJOS: Enjuagar con agua cuidadosamente durante varios minutos. Quitar las lentes de contacto cuando estén presentes y pueda hacerse con facilidad. Proseguir con el lavado. |
+|  | CS | PŘI ZASAŽENÍ OČÍ: Několik minut opatrně vyplachujte vodou. Vyjměte kontaktní čočky, jsou-li nasazeny a pokud je lze vyjmout snadno. Pokračujte ve vyplachování. |
+|  | DA | VED KONTAKT MED ØJNENE: Skyl forsigtigt med vand i flere minutter. Fjern eventuelle kontaktlinser, hvis dette kan gøres let. Fortsæt skylning. |
+|  | DE | BEI KONTAKT MIT DEN AUGEN: Einige Minuten lang behutsam mit Wasser spülen. Eventuell vorhandene Kontaktlinsen nach Möglichkeit entfernen. Weiter spülen. |
+|  | ET | SILMA SATTUMISE KORRAL: loputada mitme minuti jooksul ettevaatlikult veega. Eemaldada kontaktläätsed, kui neid kasutatakse ja kui neid on kerge eemaldada. Loputada veel kord. |
+|  | EL | ΣΕ ΠΕΡΙΠΤΩΣΗ ΕΠΑΦΗΣ ΜΕ ΤΑ ΜΑΤΙΑ: Ξεπλύνετε προσεκτικά με νερό για αρκετά λεπτά. Αν υπάρχουν φακοί επαφής, αφαιρέστε τους, αν είναι εύκολο. Συνεχίστε να ξεπλένετε. |
+|  | EN | IF IN EYES: Rinse cautiously with water for several minutes. Remove contact lenses, if present and easy to do. Continue rinsing. |
+|  | FR | EN CAS DE CONTACT AVEC LES YEUX: Rincer avec précaution à l'eau pendant plusieurs minutes. Enlever les lentilles de contact si la victime en porte et si elles peuvent être facilement enlevées. Continuer à rincer. |
+|  | GA | I gCÁS TEAGMHÁLA LEIS NA SÚILE: Sruthlaítear go cúramach le huisce ar feadh roinnt nóiméad. Tóg amach na tadhall-lionsaí, más ann dóibh agus más furasta é sin a dhéanamh. Lean den sruthlú. |
+|  | HR | U SLUČAJU DODIRA S OČIMA: oprezno ispirati vodom nekoliko minuta. Ukloniti kontaktne leće ako ih nosite i ako se one lako uklanjaju. Nastaviti ispirati. |
+|  | IT | IN CASO DI CONTATTO CON GLI OCCHI: sciacquare accuratamente per parecchi minuti. Togliere le eventuali lenti a contatto se è agevole farlo. Continuare a sciacquare. |
+|  | LV | SASKARĒ AR ACĪM: Uzmanīgi izskalot ar ūdeni vairākas minūtes. Izņemt kontaktlēcas, ja tās ir ievietotas un ja to var vienkārši izdarīt. Turpināt skalot. |
+|  | LT | PATEKUS Į AKIS: atsargiai plauti vandeniu kelias minutes. Išimti kontaktinius lęšius, jeigu jie yra ir jeigu lengvai galima tai padaryti. Toliau plauti akis. |
+|  | HU | SZEMBE KERÜLÉS ESETÉN: Több percig tartó óvatos öblítés vízzel. Adott esetben a kontaktlencsék eltávolítása, ha könnyen megoldható. Az öblítés folytatása. |
+|  | MT | JEKK JIDĦOL FL-GĦAJNEJN: Laħlaħ b'attenzjoni bl-ilma għal diversi minuti. Neħħi l-lentijiet tal-kuntatt, jekk ikun hemm u jkunu faċli biex tneħħihom. Kompli laħlaħ. |
+|  | NL | BIJ CONTACT MET DE OGEN: voorzichtig afspoelen met water gedurende een aantal minuten; contactlenzen verwijderen, indien mogelijk; blijven spoelen. |
+|  | PL | W PRZYPADKU DOSTANIA SIĘ DO OCZU: Ostrożnie płukać wodą przez kilka minut. Wyjąć soczewki kontaktowe, jeżeli są i można je łatwo usunąć. Nadal płukać. |
+|  | PT | SE ENTRAR EM CONTACTO COM OS OLHOS: enxaguar cuidadosamente com água durante vários minutos. Se usar lentes de contacto, retire-as, se tal lhe for possível. Continue a enxaguar. |
+|  | RO | ÎN CAZ DE CONTACT CU OCHII: Clătiți cu atenție cu apă timp de mai multe minute. Scoateți lentilele de contact, dacă este cazul și dacă acest lucru se poate face cu ușurință. Continuați să clătiți. |
+|  | SK | PO ZASIAHNUTÍ OČÍ: Niekoľko minút ich opatrne vyplachujte vodou. Ak používate kontaktné šošovky a je to možné, odstráňte ich. Pokračujte vo vyplachovaní. |
+|  | SL | PRI STIKU Z OČMI: Previdno izpirati z vodo nekaj minut. Odstranite kontaktne leče, če jih imate in če to lahko storite brez težav. Nadaljujte z izpiranjem. |
+|  | FI | JOS KEMIKAALIA JOUTUU SILMIIN: Huuhdo huolellisesti vedellä usean minuutin ajan. Poista mahdolliset piilolinssit, jos sen voi tehdä helposti. Jatka huuhtomista. |
+|  | SV | VID KONTAKT MED ÖGONEN: Skölj försiktigt med vatten i flera minuter. Ta ur eventuella kontaktlinser om det går lätt. Fortsätt att skölja. |
 
 | P370 + P380 + P375 | Língua |  |
 | --- | --- | --- |
@@ -3163,34 +3028,86 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | FI | Jos tulipalo ja ainemäärät ovat suuret: Evakuoi alue. Sammuta palo etäältä räjähdysvaaran takia. |
 |  | SV | Vid större brand och stora mängder: Utrym området. Bekämpa branden på avstånd på grund av explosionsrisken. |
 
+| P370 + P372 + P380 + P373 | Língua |  |
+| --- | --- | --- |
+|  | BG | При пожар: опасност от експлозия. Евакуирайте зоната. НЕ се опитвайте да гасите пожара, ако огънят наближи експлозиви. |
+|  | ES | En caso de incendio: Riesgo de explosión. Evacuar la zona. NO combatir el incendio cuando este afecte a la carga. |
+|  | CS | V případě požáru: Nebezpečí výbuchu. Vykliďte prostor. Požár NEHASTE, dostane-li se k výbušninám. |
+|  | DA | Ved brand: Eksplosionsfare. Evakuer området. BEKÆMP IKKE branden, hvis denne når eksplosiverne. |
+|  | DE | Bei Brand: Explosionsgefahr. Umgebung räumen. KEINE Brandbekämpfung, wenn das Feuer explosive Stoffe/Gemische/Erzeugnisse erreicht. |
+|  | ET | Tulekahju korral: plahvatusoht. Ala evakueerida. Kui tuli jõuab lõhkeaineteni, MITTE teha kustutustöid. |
+|  | EL | Σε περίπτωση πυρκαγιάς: Κίνδυνος έκρηξης. Εκκενώστε την περιοχή. ΜΗΝ προσπαθείτε να σβήσετε την πυρκαγιά, όταν η φωτιά πλησιάζει σε εκρηκτικά. |
+|  | EN | In case of fire: Explosion risk. Evacuate area. DO NOT fight fire when fire reaches explosives. |
+|  | FR | En cas d'incendie: Risque d'explosion. Évacuer la zone. NE PAS combattre l'incendie lorsque le feu atteint les explosifs. |
+|  | GA | I gcás dóiteáin: Baol pléasctha. Aslonnaigh gach duine as an limistéar. NÁ DÉAN an dóiteán a chomhrac má shroicheann sé pléascáin. |
+|  | HR | U slučaju požara: opasnost od eksplozije. Evakuirati područje. NE gasiti vatru kada plamen zahvati eksplozive. |
+|  | IT | Rischio di esplosione in caso di incendio. Evacuare la zona. NON utilizzare mezzi estinguenti se l'incendio raggiunge materiali esplosivi. |
+|  | LV | Ugunsgrēka gadījumā: Eksplozijas risks. Evakuēt zonu. NECENSTIES dzēst ugunsgrēku, ja uguns piekļūst sprādzienbīstamām vielām. |
+|  | LT | Gaisro atveju: sprogimo pavojus. Evakuoti zoną. NEGESINTI gaisro, jeigu ugnis pasiekia sprogmenis. |
+|  | HU | Tűz esetén: Robbanásveszély. A területet ki kell üríteni. TILOS a tűz oltása, ha az robbanóanyagra átterjedt. |
+|  | MT | F'każ ta' nar: Riskju ta' splużjoni. Evakwa ż-żona. TIPPRUVAX TITFI n-nar meta n-nar jilħaq l-isplussivi. |
+|  | NL | In geval van brand: ontploffingsgevaar. Evacueren. NIET blussen wanneer het vuur de ontplofbare stoffen bereikt. |
+|  | PL | W przypadku pożaru: Zagrożenie wybuchem. Ewakuować teren. NIE gasić pożaru, jeżeli ogień dosięgnie materiały wybuchowe. |
+|  | PT | Em caso de incêndio: risco de explosão. Evacuar a zona. Se o fogo atingir os explosivos, NÃO tentar combatê-lo. |
+|  | RO | În caz de incendiu: Risc de explozie. Evacuați zona. NU încercați să stingeți incendiul atunci când focul a ajuns la explozivi. |
+|  | SK | V prípade požiaru: Riziko výbuchu. Priestory evakuujte. Požiar NEHASTE, ak sa oheň priblížil k výbušninám. |
+|  | SL | Ob požaru: Nevarnost eksplozije. Izprazniti območje. NE gasiti, ko ogenj doseže eksploziv. |
+|  | FI | Tulipalon sattuessa: Räjähdysvaara. Evakuoi alue. Tulta EI SAA yrittää sammuttaa sen saavutettua räjähteet. |
+|  | SV | Vid brand: Explosionsrisk. Utrym området. Försök INTE bekämpa branden när den når explosiva varor. |
+
+| P370 + P380 + P375[+ P378] | Língua |  |
+| --- | --- | --- |
+|  | BG | При пожар: евакуирайте зоната. Гасете пожара от разстояние поради опасност от експлозия. [Използвайте…, за да загасите]. |
+|  | ES | En caso de incendio: Evacuar la zona. Combatir el incendio a distancia, debido al riesgo de explosión. [Utilizar … en la extinción]. |
+|  | CS | V případě požáru: Vykliďte prostor. Kvůli nebezpečí výbuchu haste z dostatečné vzdálenosti. [K uhašení použijte …]. |
+|  | DA | Ved brand: Evakuer området. Bekæmp branden på afstand på grund af eksplosionsfare. [Anvend … til brandslukning]. |
+|  | DE | Bei Brand: Umgebung räumen. Wegen Explosionsgefahr Brand aus der Entfernung bekämpfen. [… zum Löschen verwenden.] |
+|  | ET | Tulekahju korral: ala evakueerida. Plahvatusohu tõttu teha kustutustöid eemalt. [Kustutamiseks kasutada ….]. |
+|  | EL | Σε περίπτωση πυρκαγιάς: Εκκενώστε την περιοχή. Προσπαθήστε να σβήσετε την πυρκαγιά από απόσταση, επειδή υπάρχει κίνδυνος έκρηξης [Χρησιμοποιήστε … για την κατάσβεση]. |
+|  | EN | In case of fire: Evacuate area. Fight fire remotely due to the risk of explosion. [Use … to extinguish]. |
+|  | FR | En cas d'incendie: Évacuer la zone. Combattre l'incendie à distance à cause du risque d'explosion. [Utiliser … pour l'extinction]. |
+|  | GA | I gcás dóiteáin: Aslonnaigh gach duine as an limistéar. Téigh i gcianghleic leis an dóiteán mar gheall ar an mbaol pléasctha. [Úsáid … le haghaidh múchta]. |
+|  | HR | U slučaju požara: evakuirati područje. Gasiti s veće udaljenosti zbog opasnosti od eksplozije. [Za gašenje rabiti…]. |
+|  | IT | In caso di incendio: evacuare la zona. Rischio di esplosione. Utilizzare i mezzi estinguenti a grande distanza. [Estinguere con…]. |
+|  | LV | Ugunsgrēka gadījumā: Evakuēt zonu. Dzēst uguni no attāluma eksplozijas riska dēļ. [Dzēšanai lietot …]. |
+|  | LT | Gaisro atveju: evakuoti zoną. Gaisrą gesinti iš toli dėl sprogimo pavojaus. [Gesinimui naudoti …]. |
+|  | HU | Tűz esetén: A területet ki kell üríteni. A tűz oltását robbanásveszély miatt távolból kell végezni. [Az oltáshoz … használandó]. |
+|  | MT | F'każ ta' nar: Evakwa ż-żona. Itfi n-nar mill-bogħod minħabba r-riskju ta' splużjoni. [Uża … biex titfi]. |
+|  | NL | In geval van brand: evacueren. Op afstand blussen in verband met ontploffingsgevaar. [Blussen met …]. |
+|  | PL | W przypadku pożaru: Ewakuować teren. Z powodu ryzyka wybuchu gasić pożar z odległości. [Użyć … do gaszenia]. |
+|  | PT | Em caso de incêndio: evacuar a zona. Combater o incêndio à distância, devido ao risco de explosão. [Para extinguir utilizar…]. |
+|  | RO | În caz de incendiu: Evacuați zona. Stingeți incendiul de la distanță din cauza pericolului de explozie. [Utilizați … pentru stingere]. |
+|  | SK | V prípade požiaru: Priestory evakuujte. Z dôvodu nebezpečenstva výbuchu požiar haste z diaľky. [Na hasenie použite…]. |
+|  | SL | Ob požaru: Izprazniti območje. Gasiti z večje razdalje zaradi nevarnosti eksplozije. [Za gašenje uporabiti …]. |
+|  | FI | Tulipalon sattuessa: Evakuoi alue. Sammuta palo etäältä räjähdysvaaran takia. [Käytä palon sammuttamiseen …]. |
+|  | SV | Vid brand: Utrym området. Bekämpa branden på avstånd på grund av explosionsrisken. [Släck med …]. |
+
 | P401 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да се съхранява… |
-|  | ES | Almacenar … |
-|  | CS | Skladujte … |
-|  | DA | Opbevares … |
-|  | DE | … aufbewahren. |
-|  | ET | Hoida … |
-|  | EL | Αποθηκεύεται … |
-|  | EN | Store … |
-|  | FR | Stocker … |
-|  | GA | Stóráil … |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Skladištiti … |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Conservare… |
-|  | LV | Glabāt… |
-|  | LT | Laikyti… |
-|  | HU | Tárolás: …. |
-|  | MT | Aħżen … |
-|  | NL | … bewaren. |
-|  | PL | Przechowywać … |
-|  | PT | Armazenar … |
-|  | RO | A se depozita… |
-|  | SK | Uchovávajte … |
-|  | SL | Hraniti … |
-|  | FI | Varastoi … |
-|  | SV | Förvaras … |
+|  | BG | Да се съхранява съгласно… |
+|  | ES | Almacenar conforme a …. |
+|  | CS | Skladujte v souladu s …. |
+|  | DA | Opbevares i overensstemmelse med …. |
+|  | DE | Aufbewahren gemäß …. |
+|  | ET | Hoida kooskõlas …. |
+|  | EL | Αποθηκεύεται σύμφωνα με…. |
+|  | EN | Store in accordance with…. |
+|  | FR | Stocker conformément à…. |
+|  | GA | Stóráil i gcomhréir le…. |
+|  | HR | Skladištiti u skladu s… |
+|  | IT | Conservare secondo…. |
+|  | LV | Glabāt saskaņā ar …. |
+|  | LT | Laikyti, vadovaujantis… |
+|  | HU | A … -nak/-nek megfelelően tárolandó. |
+|  | MT | Aħżen skont…. |
+|  | NL | Overeenkomstig … bewaren. |
+|  | PL | Przechowywać zgodnie z …. |
+|  | PT | Armazenar em conformidade com…. |
+|  | RO | A se depozita în conformitate cu…. |
+|  | SK | Skladujte v súlade s…. |
+|  | SL | Hraniti v skladu s/z…. |
+|  | FI | Varastoi … mukaisesti. |
+|  | SV | Förvaras enligt …. |
 
 | P402 | Língua |  |
 | --- | --- | --- |
@@ -3311,27 +3228,25 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 | P406 | Língua |  |
 | --- | --- | --- |
 |  | BG | Да се съхранява в устойчив на разяждане съд/… съд с устойчива вътрешна облицовка. |
-|  | ES | Almacenar en un recipiente resistente a la corrosión/… con revestimiento interior resistente. |
-|  | CS | Skladujte v obalu odolném proti korozi/… obalu s odolnou vnitřní vrstvou. |
-|  | DA | Opbevares i ætsningsbestandig/…beholder med modstandsdygtig indvendig belægning. |
-|  | DE | In korrosionsbeständigem/… Behälter mit korrosionsbeständiger Auskleidung aufbewahren. |
+|  | ES | Almacenar en un recipiente resistente a la corrosión /… en un recipiente con revestimiento interior resistente. |
+|  | CS | Skladujte v obalu odolném proti korozi/… s odolnou vnitřní vrstvou. |
+|  | DA | Opbevares i ætsningsbestandig/… beholder med modstandsdygtig foring. |
+|  | DE | In korrosionsbeständigem/… Behälter mit korrosionsbeständiger Innenauskleidung aufbewahren. |
 |  | ET | Hoida sööbekindlas/…sööbekindla sisevooderdisega mahutis. |
 |  | EL | Αποθηκεύεται σε ανθεκτικό στη διάβρωση/… περιέκτη με ανθεκτική εσωτερική επένδυση. |
-|  | EN | Store in corrosive resistant/… container with a resistant inner liner. |
-|  | FR | Stocker dans un récipient résistant à la corrosion/récipient en … avec doublure intérieure résistant à la corrosion. |
-|  | GA | Stóráil i gcoimeádán … frithchreimneach/… le líneáil frithchreimneach laistigh. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Skladištiti u spremniku otpornom na nagrizanje/… spremniku s otpornom unutarnjom oblogom. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
+|  | EN | Store in a corrosion resistant/… container with a resistant inner liner. |
+|  | FR | Stocker dans un récipient résistant à la corrosion/… avec doublure intérieure. |
+|  | GA | Stóráil i gcoimeádán/ … frithchreimneach le líneáil fhrithchreimneach laistigh. |
+|  | HR | Skladištiti u spremniku otpornom na nagrizanje / … s otpornom unutarnjom oblogom. |
 |  | IT | Conservare in recipiente resistente alla corrosione/… provvisto di rivestimento interno resistente. |
-|  | LV | Glabāt tvertnē, kas aizsargā pret koroziju/… tvertnes ar iekšējo pretkorozijas izolāciju. |
+|  | LV | Glabāt korozijizturīgā/… tvertnē ar iekšējo pretkorozijas izolāciju. |
 |  | LT | Laikyti korozijai atsparioje talpykloje/…, turinčioje atsparią vidinę dangą. |
 |  | HU | Saválló/saválló bélésű … edényben tárolandó. |
-|  | MT | Aħżen f'post reżistenti għall-korrużjoni/… kontenitur li huwa infurrat minn ġewwa b'materjal reżistenti. |
+|  | MT | Aħżen f'post reżistenti għall-korrużjoni /… kontenitur li huwa infurrat minn ġewwa b'materjal reżistenti. |
 |  | NL | In corrosiebestendige/… houder met corrosiebestendige binnenbekleding bewaren. |
-|  | PL | Przechowywać w pojemniku odpornym na korozję / … o odpornej powłoce wewnętrznej. |
+|  | PL | Przechowywać w pojemniku odpornym na korozję /… o odpornej powłoce wewnętrznej. |
 |  | PT | Armazenar num recipiente resistente à corrosão/… com um revestimento interior resistente. |
-|  | RO | Depozitați într-un recipient rezistent la coroziune/recipient din… cu dublură interioară rezistentă la coroziune. |
+|  | RO | A se depozita într-un recipient rezistent la coroziune/recipient din… cu dublură interioară rezistentă la coroziune. |
 |  | SK | Uchovávajte v nádobe odolnej proti korózii/… nádobe s odolnou vnútornou vrstvou. |
 |  | SL | Hraniti v posodi, odporni proti koroziji/…, z odporno notranjo oblogo. |
 |  | FI | Varastoi syöpymättömässä/… säiliössä, jossa on kestävä sisävuoraus. |
@@ -3339,32 +3254,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P407 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да се остави въздушно пространство между купчините/палетите. |
-|  | ES | Dejar una separación entre los bloques/los palés de carga. |
-|  | CS | Mezi stohy/paletami ponechte vzduchovou mezeru. |
-|  | DA | Obevares med luftmellemrum mellem stakkene/pallerne. |
-|  | DE | Luftspalt zwischen Stapeln/Paletten lassen. |
-|  | ET | Jätta virnade/kaubaaluste vahele õhuvahe. |
-|  | EL | Να υπάρχει κενό αέρος μεταξύ των σωρών/παλετών. |
-|  | EN | Maintain air gap between stacks/pallets. |
-|  | FR | Maintenir un intervalle d’air entre les piles/palettes. |
-|  | GA | Coimeád bearna aeir idir chruacha/phailléid. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Osigurati razmak između polica/paleta. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Mantenere uno spazio libero tra gli scaffali/i pallet. |
-|  | LV | Saglabāt gaisa spraugu starp krāvumiem/paletēm. |
-|  | LT | Palikti oro tarpą tarp eilių/palečių. |
-|  | HU | A rakatok/raklapok között térközt kell hagyni. |
-|  | MT | Ħalli l-arja tgħaddi bejn l-imniezel/il-palits. |
-|  | NL | Ruimte laten tussen stapels/pallets. |
-|  | PL | Zachować szczelinę powietrzną pomiędzy stosami/paletami. |
-|  | PT | Respeitar as distâncias mínimas entre pilhas/paletes. |
-|  | RO | Păstrați un spațiu gol între stive/paleți. |
-|  | SK | Medzi regálmi/paletami ponechajte vzduchovú medzeru. |
-|  | SL | Ohraniti zračno režo med skladi/paletami. |
-|  | FI | Jätä pinojen/kuormalavojen väliin ilmarako. |
-|  | SV | Se till att det finns luft mellan staplar/pallar. |
+|  | BG | Да се остави въздушно пространство между купчините или палетите. |
+|  | ES | Dejar un espacio de aire entre las pilas o bandejas. |
+|  | CS | Mezi stohy nebo paletami ponechte vzduchovou mezeru. |
+|  | DA | Opbevares med luftmellemrum mellem stakkene/pallerne. |
+|  | DE | Luftspalt zwischen Stapeln oder Paletten lassen. |
+|  | ET | Jätta virnade või kaubaaluste vahele õhuvahe. |
+|  | EL | Να υπάρχει κενό αέρος μεταξύ των σωρών ή παλετών. |
+|  | EN | Maintain air gap between stacks or pallets. |
+|  | FR | Maintenir un intervalle d'air entre les piles ou les palettes. |
+|  | GA | Coimeád bearna aeir idir cruacha nó idir pailléid. |
+|  | HR | Osigurati razmak između polica ili paleta. |
+|  | IT | Mantenere uno spazio libero tra gli scaffali o i pallet. |
+|  | LV | Saglabāt gaisa spraugu starp krāvumiem vai paletēm. |
+|  | LT | Palikti oro tarpą tarp eilių arba palečių. |
+|  | HU | A rakatok vagy raklapok között térközt kell hagyni. |
+|  | MT | Ħalli l-arja tgħaddi bejn l-imniezel jew il-palits. |
+|  | NL | Ruimte laten tussen stapels of pallets. |
+|  | PL | Zachować szczelinę powietrzną pomiędzy stosami lub paletami. |
+|  | PT | Respeitar as distâncias mínimas entre pilhas ou paletes. |
+|  | RO | Păstrați un spațiu gol între stive sau paleți. |
+|  | SK | Medzi regálmi alebo paletami ponechajte vzduchovú medzeru. |
+|  | SL | Ohraniti zračno režo med skladi ali paletami. |
+|  | FI | Jätä pinojen tai kuormalavojen väliin ilmarako. |
+|  | SV | Se till att det finns luft mellan staplar eller pallar. |
 
 | P410 | Língua |  |
 | --- | --- | --- |
@@ -3401,7 +3314,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | Almacenar a temperaturas no superiores a … ºC/…ºF. |
 |  | CS | Skladujte při teplotě nepřesahující … ºC/…ºF. |
 |  | DA | Opbevares ved en temperatur, som ikke overstiger … ºC/…ºF. |
-|  | DE | Bei Temperaturen von nicht mehr als … ºC/…aufbewahren. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Bei Temperaturen nicht über … ºC/…ºF aufbewahren.**◄** |
 |  | ET | Hoida temperatuuril mitte üle … ºC/… ºF. |
 |  | EL | Αποθηκεύεται σε θερμοκρασίες που δεν υπερβαίνουν τους … ºC/…ºF. |
 |  | EN | Store at temperatures not exceeding … ºC/…ºF. |
@@ -3430,7 +3343,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | No exponer a temperaturas superiores a 50 ºC/122ºF. |
 |  | CS | Nevystavujte teplotě přesahující 50 ºC/122 ºF. |
 |  | DA | Må ikke udsættes for en temperatur, som overstiger 50 ºC/122ºF. |
-|  | DE | Nicht Temperaturen von mehr als 50 ºC aussetzen. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Nicht Temperaturen über 50 ºC/122 ºF aussetzen.**◄** |
 |  | ET | Mitte hoida temperatuuril üle 50 ºC/122 ºF. |
 |  | EL | Να μην εκτίθεται σε θερμοκρασίες που υπερβαίνουν τους 50 ºC/122ºF. |
 |  | EN | Do not expose to temperatures exceeding 50 ºC/122ºF. |
@@ -3459,7 +3372,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | Almacenar las cantidades a granel superiores a … kg/… lbs a temperaturas no superiores a … ºC/…ºF. |
 |  | CS | Množství větší než … kg/… liber skladujte při teplotě nepřesahující … ºC/…ºF. |
 |  | DA | Bulkmængder på over … kg/…lbs opbevares ved en temperatur, som ikke overstiger … ºC/…ºF. |
-|  | DE | Schüttgut in Mengen von mehr als … kg bei Temperaturen von nicht mehr als … ºC aufbewahren |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Schüttgut in Mengen von mehr als … kg/… lbs bei Temperaturen nicht über … ºC/… ºF aufbewahren.**◄** |
 |  | ET | Kogust, mis on suurem kui … kg/… naela, hoida temperatuuril mitte üle … ºC/… ºF. |
 |  | EL | Οι σωροί χύδην με βάρος άνω των … kg/… lbs αποθηκεύονται σε θερμοκρασίες που δεν υπερβαίνουν τους … ºC/…ºF. |
 |  | EN | Store bulk masses greater than … kg/… lbs at temperatures not exceeding … ºC/…ºF. |
@@ -3484,61 +3397,30 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P420 | Língua |  |
 | --- | --- | --- |
-|  | BG | Да се съхранява на разстояние от други материали. |
-|  | ES | Almacenar alejado de otros materiales. |
-|  | CS | Skladujte odděleně od ostatních materiálů. |
-|  | DA | Må ikke opbevares i nærheden af andre materialer. |
-|  | DE | Von anderen Materialien entfernt aufbewahren. |
-|  | ET | Hoida eemal teistest materjalidest. |
-|  | EL | Αποθηκεύεται μακριά από άλλα υλικά. |
-|  | EN | Store away from other materials. |
-|  | FR | Stocker à l’écart des autres matières. |
-|  | GA | Stóráil glan ar ábhair eile. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Skladištiti odvojeno od drugih materijala. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Conservare lontano da altri materiali. |
-|  | LV | Glabāt atsevišķi no citiem materiāliem. |
-|  | LT | Laikyti atokiau nuo kitų medžiagų. |
-|  | HU | Más anyagoktól távol tárolandó. |
-|  | MT | Aħżen ‘l bogħod minn materjal ieħor. |
-|  | NL | Gescheiden van ander materiaal bewaren. |
-|  | PL | Przechowywać z dala od innych materiałów. |
-|  | PT | Armazenar afastado de outros materiais. |
-|  | RO | Depozitați departe de alte materiale. |
-|  | SK | Uchovávajte oddelene od iných materiálov. |
-|  | SL | Hraniti ločeno od drugih materialov. |
-|  | FI | Varastoi erillään muista materiaaleista. |
-|  | SV | Förvaras åtskilt från andra material. |
-
-| P422 | Língua |  |
-| --- | --- | --- |
-|  | BG | Съдържанието да се съхранява при… |
-|  | ES | Almacenar el contenido en … |
-|  | CS | Skladujte pod … |
-|  | DA | Indholdet skal opbevares under … |
-|  | DE | Inhalt in/unter … aufbewahren |
-|  | ET | Hoida sisu …. |
-|  | EL | Το περιεχόμενο αποθηκεύεται σε … |
-|  | EN | Store contents under … |
-|  | FR | Stocker le contenu sous … |
-|  | GA | Stóráil an t-ábhar faoi … |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Skladištiti uz ove uvjete … |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Conservare sotto… |
-|  | LV | Saturu uzglabāt zem… |
-|  | LT | Turinį laikyti … |
-|  | HU | Tartalma … -ban/-ben tárolandó. |
-|  | MT | Aħżen il-kontenut taħt … |
-|  | NL | Onder … bewaren. |
-|  | PL | Zawartość przechowywać w … |
-|  | PT | Armazenar o conteúdo em … |
-|  | RO | Depozitați conținutul sub … |
-|  | SK | Obsah uchovávajte v …. |
-|  | SL | Vsebino hraniti v … |
-|  | FI | Varastoi sisältö … |
-|  | SV | Förvara innehållet i… |
+|  | BG | Да се съхранява отделно. |
+|  | ES | Almacenar separadamente. |
+|  | CS | Skladujte odděleně. |
+|  | DA | Opbevares separat. |
+|  | DE | Getrennt aufbewahren. |
+|  | ET | Hoida eraldi. |
+|  | EL | Αποθηκεύεται χωριστά. |
+|  | EN | Store separately. |
+|  | FR | Stocker séparément. |
+|  | GA | Stóráil as féin. |
+|  | HR | Skladištiti odvojeno. |
+|  | IT | Conservare separatamente. |
+|  | LV | Glabāt atsevišķi. |
+|  | LT | Laikyti atskirai. |
+|  | HU | Elkülönítve tárolandó. |
+|  | MT | Aħżen separatament. |
+|  | NL | Gescheiden bewaren. |
+|  | PL | Przechowywać oddzielnie. |
+|  | PT | Armazenar separadamente. |
+|  | RO | A se depozita separat. |
+|  | SK | Skladujte jednotlivo. |
+|  | SL | Hraniti ločeno. |
+|  | FI | Varastoi erillään. |
+|  | SV | Förvaras separat. |
 
 | P402 + P404 | Língua |  |
 | --- | --- | --- |
@@ -3546,7 +3428,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | Almacenar en un lugar seco. Almacenar en un recipiente cerrado. |
 |  | CS | Skladujte na suchém místě. Skladujte v uzavřeném obalu. |
 |  | DA | Opbevares et tørt sted. Opbevares i en lukket beholder. |
-|  | DE | In einem geschlossenen Behälter an einem trockenen Ort aufbewahren. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) An einem trockenen Ort aufbewahren. In einem geschlossenen Behälter aufbewahren.**◄** |
 |  | ET | Hoida kuivas. Hoida suletud mahutis. |
 |  | EL | Αποθηκεύεται σε στεγνό μέρος. Φυλάσσεται σε κλειστό περιέκτη. |
 |  | EN | Store in a dry place. Store in a closed container. |
@@ -3575,7 +3457,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | Almacenar en un lugar bien ventilado. Mantener el recipiente cerrado herméticamente. |
 |  | CS | Skladujte na dobře větraném místě. Uchovávejte obal těsně uzavřený. |
 |  | DA | Opbevares på et godt ventileret sted. Hold beholderen tæt lukket. |
-|  | DE | Behälter dicht verschlossen an einem gut belüfteten Ort aufbewahren. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) An einem gut belüfteten Ort aufbewahren. Behälter dicht verschlossen halten.**◄** |
 |  | ET | Hoida hästi ventileeritavas kohas. Hoida mahuti tihedalt suletuna. |
 |  | EL | Αποθηκεύεται σε καλά αεριζόμενο χώρο. Ο περιέκτης διατηρείται ερμητικά κλειστός. |
 |  | EN | Store in a well-ventilated place. Keep container tightly closed. |
@@ -3604,7 +3486,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | Almacenar en un lugar bien ventilado. Mantener en lugar fresco. |
 |  | CS | Skladujte na dobře větraném místě. Uchovávejte v chladu. |
 |  | DA | Opbevares på et godt ventileret sted. Opbevares køligt. |
-|  | DE | Kühl an einem gut belüfteten Ort aufgewahren. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) An einem gut belüfteten Ort aufbewahren. Kühl halten.**◄** |
 |  | ET | Hoida hästi ventileeritavas kohas. Hoida jahedas. |
 |  | EL | Αποθηκεύεται σε καλά αεριζόμενο χώρο. Διατηρείται δροσερό. |
 |  | EN | Store in a well-ventilated place. Keep cool. |
@@ -3633,7 +3515,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | Proteger de la luz del sol. Almacenar en un lugar bien ventilado. |
 |  | CS | Chraňte před slunečním zářením. Skladujte na dobře větraném místě. |
 |  | DA | Beskyttes mod sollys. Opbevares på et godt ventileret sted. |
-|  | DE | Vor Sonnenbestrahlung geschützt an einem gut belüfteten Ort aufbewahren. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Vor Sonnenbestrahlung schützen. An einem gut belüfteten Ort aufbewahren.**◄** |
 |  | ET | Hoida päikesevalguse eest. Hoida hästi ventileeritavas kohas. |
 |  | EL | Να προστατεύεται από τις ηλιακές ακτίνες. Αποθηκεύεται σε καλά αεριζόμενο χώρο. |
 |  | EN | Protect from sunlight. Store in a well-ventilated place. |
@@ -3662,7 +3544,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | ES | Proteger de la luz del sol. No exponer a temperaturas superiores a 50 ºC/122ºF. |
 |  | CS | Chraňte před slunečním zářením. Nevystavujte teplotě přesahující 50 ºC/122ºF. |
 |  | DA | Beskyttes mod sollys. Må ikke udsættes for en temperatur, som overstiger 50 ºC/122ºF. |
-|  | DE | Vor Sonnenbestrahlung schützen und nicht Temperaturen von mehr als 50 ºC aussetzen. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Vor Sonnenbestrahlung schützen und nicht Temperaturen über 50 ºC/122 ºF aussetzen.**◄** |
 |  | ET | Hoida päikesevalguse eest. Mitte hoida temperatuuril üle 50 ºC/122 ºF. |
 |  | EL | Να προστατεύεται από τις ηλιακές ακτίνες. Να μην εκτίθεται σε θερμοκρασίες που υπερβαίνουν τους 50 ºC/122ºF. |
 |  | EN | Protect from sunlight. Do no expose to temperatures exceeding 50 ºC/122ºF. |
@@ -3685,35 +3567,6 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 |  | FI | Suojaa auringonvalolta. Ei saa altistaa yli 50 ºC/122 ºF lämpötiloille. |
 |  | SV | Skyddas från solljus. Får inte utsättas för temperaturer över 50 ºC/122 ºF. |
 
-| P411 + P235 | Língua |  |
-| --- | --- | --- |
-|  | BG | Да се съхранява при температури, не по-високи от … ºC/…ºF. Да се държи на хладно. |
-|  | ES | Almacenar a temperaturas no superiores a … ºC/…ºF. Mantener en lugar fresco. |
-|  | CS | Skladujte při teplotě nepřesahující … ºC/…ºF. Uchovávejte v chladu. |
-|  | DA | Opbevares ved en temperatur, som ikke overstiger … ºC/…ºF. Opbevares køligt. |
-|  | DE | Kühl und bei Temperaturen von nicht mehr als … ºC aufbewahren. |
-|  | ET | Hoida temperatuuril mitte üle … ºC/… ºF. Hoida jahedas. |
-|  | EL | Αποθηκεύεται σε θερμοκρασίες που δεν υπερβαίνουν τους … ºC/…ºF. Διατηρείται δροσερό. |
-|  | EN | Store at temperatures not exceeding … ºC/…ºF. Keep cool. |
-|  | FR | Stocker à une température ne dépassant pas … ºC/… ºF. Tenir au frais. |
-|  | GA | Stóráil ag teocht nach airde ná … ºC/…ºF. Coimeád fionnuar. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Skladištiti na temperaturi koja ne prelazi … ºC/… ºF. Održavati hladnim. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
-|  | IT | Conservare in luogo fresco a temperature non superiori a ….ºC/…ºF. |
-|  | LV | Glabāt temperatūrā, kas nepārsniedz … ºC/…ºF. Turēt vēsumā. |
-|  | LT | Laikyti ne aukštesnėje kaip … ºC/…ºF temperatūroje. Laikyti vėsioje vietoje. |
-|  | HU | A tárolási hőmérséklet legfeljebb … ºC/…ºF lehet. Hűvös helyen tartandó. |
-|  | MT | Aħżen f’temperaturi li ma jeċċedux … ºC/…ºF. Żomm frisk. |
-|  | NL | Bij maximaal … ºC/…ºF bewaren. Koel bewaren. |
-|  | PL | Przechowywać w temperaturze nieprzekraczającej … ºC/…ºF. Przechowywać w chłodnym miejscu. |
-|  | PT | Armazenar a uma temperatura não superior a … ºC/…ºF. Conservar em ambiente fresco. |
-|  | RO | A se depozita la temperaturi care să nu depășească … ºC/…ºF. A se păstra la rece. |
-|  | SK | Uchovávajte pri teplotách do … ºC/…ºF. Uchovávajte v chlade. |
-|  | SL | Hraniti pri temperaturi do … ºC/… ºF. Hraniti na hladnem. |
-|  | FI | Varastoi alle … ºC/…ºF lämpötilassa. Säilytä viileässä. |
-|  | SV | Förvaras vid högst … ºC/…ºF. Förvaras svalt. |
-
 | P501 | Língua |  |
 | --- | --- | --- |
 |  | BG | Съдържанието/съдът да се изхвърли в … |
@@ -3731,7 +3584,7 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Smaltire il prodotto/recipiente in … |
 |  | LV | Atbrīvoties no satura/tvertnes…. |
-|  | LT | Turinį/talpyklą išpilti (išmesti) į … |
+|  | LT | [**►C4**](http://publications.europa.eu/resource/celex/32008R1272R%2817%29) Turinį/talpyklą šalinti …**◄** |
 |  | HU | A tartalom/edény elhelyezése hulladékként: … |
 |  | MT | Armi l-kontenut/il-kontenitur fi … |
 |  | NL | Inhoud/verpakking afvoeren naar … |
@@ -3745,29 +3598,27 @@ Na presente parte apresentam-se as recomendações de prudência, a seleccionar 
 
 | P502 | Língua |  |
 | --- | --- | --- |
-|  | BG | Обърнете се към производителя/доставчика за информация относно възстановяването/рециклирането |
-|  | ES | Pedir información al fabricante o proveedor sobre su recuperación o reciclado |
-|  | CS | Informujte se u výrobce nebo dodavatele o regeneraci nebo recyklaci |
-|  | DA | Indhent oplysninger om genvinding/genanvendelse hos producenten/leverandøren |
-|  | DE | Informationen zur Wiederverwendung/Wiederverwertung beim Hersteller/Lieferanten erfragen |
-|  | ET | Hankida valmistajalt/tarnijalt teavet kemikaali taaskasutamise/ringlussevõtu kohta |
-|  | EL | Απευθυνθείτε στον παραγωγό/προμηθευτή για την ανάκτηση/ανακύκλωση |
-|  | EN | Refer to manufacturer/supplier for information on recovery/recycling |
-|  | FR | Se reporter au fabricant/fournisseur pour des informations concernant la récupération/le recyclage |
-|  | GA | Féach an fhaisnéis ón monaróir/soláthróir maidir le haisghabháil/athchúrsáil |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
-|  | HR | Pogledajte proizvođača/dobavljača zatražiti podatke o recikliranju/preradi |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
-|  | IT | Chiedere informazioni al produttore o fornitore per il recupero/riciclaggio |
-|  | LV | Informācija par rekuperāciju/pārstrādi saņemama pie ražotāja/piegādātāja |
-|  | LT | Kreiptis į gamintoją (tiekėją) informacijai apie šių medžiagų ar preparatų panaudojimą arba perdirbimą gauti |
-|  | HU | A gyártó/szállító határozza meg a hasznosításra és újrafeldolgozásra vonatkozó információkat |
-|  | MT | Irreferi għall-manifattur/fornitur rigward informazzjoni dwar l-irkupru/riċiklaġġ |
-|  | NL | Raadpleeg fabrikant/leverancier voor informatie over terugwinning/recycling |
-|  | PL | Przestrzegać wskazówek producenta lub dostawcy dotyczących odzysku lub wtórnego wykorzystania |
-|  | PT | Solicitar ao fabricante/fornecedor informações relativas à recuperação/reciclagem |
-|  | RO | Adresați-vă producătorului pentru informații privind recuperarea/reciclarea |
-|  | SK | Informujte sa u výrobcu alebo dodávateľa o regenerácii alebo recyklácii |
-|  | SL | Za podatke glede obnovitve/reciklaže se obrnite na proizvajalca/dobavitelja |
-|  | FI | Hanki valmistajalta/toimittajalta tietoja uudelleenkäytöstä/kierrätyksestä |
-|  | SV | Rådfråga tillverkare/leverantör om återvinning/återanvändning |
+|  | BG | Обърнете се към производителя или доставчика за информация относно оползотворяването или рециклирането. |
+|  | ES | Pedir información al fabricante o proveedor sobre la recuperación o el reciclado. |
+|  | CS | Informujte se u výrobce nebo dodavatele o regeneraci nebo recyklaci. |
+|  | DA | Indhent oplysninger om genindvinding/genanvendelse hos fabrikanten/leverandøren. |
+|  | DE | Informationen zur Wiederverwendung oder Wiederverwertung beim Hersteller oder Lieferanten erfragen. |
+|  | ET | Hankida valmistajalt või tarnijalt teavet kemikaali taaskasutamise või ringlussevõtu kohta. |
+|  | EL | Ανατρέξτε στον παρασκευαστή ή τον προμηθευτή για πληροφορίες όσον αφορά την ανάκτηση ή την ανακύκλωση. |
+|  | EN | Refer to manufacturer or supplier for information on recovery or recycling. |
+|  | FR | Consulter le fabricant ou le fournisseur pour des informations relatives à la récupération ou au recyclage. |
+|  | GA | Téigh i dteagmháil leis an monaróir nó leis an soláthróir chun faisnéis a fháil faoi aisghabháil nó athchúrsáil. |
+|  | HR | Za informacije o oporabi ili recikliranju obratiti se proizvođaču ili dobavljaču. |
+|  | IT | Chiedere informazioni al produttore o fornitore per il recupero o il riciclaggio. |
+|  | LV | Informācija par rekuperāciju vai pārstrādi saņemama pie ražotāja vai piegādātāja. |
+|  | LT | Kreiptis į gamintoją arba tiekėją dėl informacijos apie surinkimą arba recirkuliavimą. |
+|  | HU | A gyártó vagy a szállító határozza meg a hasznosításra vagy az újrafeldolgozásra vonatkozó információkat. |
+|  | MT | Irreferi għall-manifattur jew il-fornitur għal informazzjoni dwar l-irkupru jew ir-riċiklaġġ. |
+|  | NL | Raadpleeg fabrikant of leverancier voor informatie over terugwinning of recycling. |
+|  | PL | Przestrzegać wskazówek producenta lub dostawcy dotyczących odzysku lub wtórnego wykorzystania. |
+|  | PT | Solicitar ao fabricante ou fornecedor informações relativas à recuperação ou reciclagem. |
+|  | RO | Adresați-vă producătorului sau furnizorului pentru informații privind recuperarea/reciclarea. |
+|  | SK | Obráťte sa na výrobcu alebo dodávateľa s požiadavkou o informácie týkajúce sa obnovenia alebo recyklácie. |
+|  | SL | Za podatke glede predelave ali reciklaže se obrnite na proizvajalca ali dobavitelja. |
+|  | FI | Hanki valmistajalta tai toimittajalta tietoja uudelleenkäytöstä tai kierrätyksestä. |
+|  | SV | Rådfråga tillverkare eller leverantör om återvinning eller återanvändning. |

@@ -1,0 +1,5 @@
+### 3.2.3.1. Classificação das misturas quando existirem dados da mistura completa
+
+3.2.3.1.1. A mistura deve ser classificada em função dos critérios aplicáveis a substâncias, tendo em conta a abordagem faseada para avaliar dados respeitantes a esta classe de perigo.
+
+3.2.3.1.2. Ao considerarem os ensaios das misturas, os classificadores são incentivados a utilizar uma abordagem faseada de ponderação da suficiência da prova, tal como consta dos critérios de classificação de substâncias relativamente à corrosão e irritação cutâneas (pontos 3.2.1.2 e 3.2.2.2), a fim de assegurar uma classificação precisa e de evitar ensaios desnecessários em animais. Na ausência de outras informações, uma mistura é considerada corrosiva para a pele (categoria 1 de corrosão cutânea) se tiver um pH ≤ 2 ou um pH ≥ 11,5. No entanto, se a reserva ácida/alcalina indicar que a mistura pode não ser corrosiva, apesar do valor baixo ou alto de pH, tal necessita de ser confirmado por outros dados, de preferência provenientes de um ensaio *in vitro* validado e adequado.

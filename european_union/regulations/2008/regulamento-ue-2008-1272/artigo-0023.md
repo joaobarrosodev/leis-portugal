@@ -14,4 +14,4 @@ d) Metais maciços, ligas, misturas com polímeros e misturas com elastómeros;
 
 e) Explosivos, referidos no ponto 2.1 do anexo I, colocados no mercado com o objectivo de produzir um efeito explosivo ou pirotécnico;
 
-f) Substâncias ou misturas classificadas como corrosivas para os metais, mas não corrosivas para a pele e/ou olhos.
+f) Substâncias ou misturas classificadas como corrosivas para os metais, mas não classificadas como corrosão cutânea ou lesões oculares graves (Categoria 1).

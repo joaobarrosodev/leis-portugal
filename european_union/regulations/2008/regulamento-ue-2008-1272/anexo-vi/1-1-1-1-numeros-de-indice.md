@@ -1,0 +1,3 @@
+### 1.1.1.1. Números de índice
+
+As entradas da Parte 3 estão organizadas em função do número atómico do elemento mais característico das propriedades de cada substância. Dada a sua diversidade, os compostos orgânicos estão organizados por classes. O número de índice de cada substância é uma sequência numérica do tipo: ABC-RST-VW-Y. ABC corresponde ao número atómico do elemento mais característico ou do grupo orgânico mais característico da molécula. RST é o número de ordem da substância na série ABC. VW dá conta da forma na qual a substância é produzida ou colocada no mercado. Y é o algarismo de controlo, calculado segundo o método ISBN. Este número é indicado na coluna intitulada «Número de índice».

@@ -1,0 +1,3 @@
+### 3.5.5 Considerações suplementares de classificação
+
+É cada vez mais comummente aceite que o processo da tumorigénese induzida pela exposição a uma substância química nos seres humanos e nos animais envolve alterações genéticas, por exemplo nos proto-oncogenes e/ou nos genes supressores de tumores das células somáticas. Por conseguinte, a demonstração *in vivo* de propriedades mutagénicas de substâncias nas células somáticas e/ou nas células germinativas dos mamíferos pode ter implicações para a eventual classificação dessas substâncias como carcinogéneas (ver também «Carcinogenicidade», ponto 3.6.2.2.6).

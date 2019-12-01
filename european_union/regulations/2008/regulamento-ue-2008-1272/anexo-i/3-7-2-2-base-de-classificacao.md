@@ -1,0 +1,7 @@
+### 3.7.2.2. Base de classificação
+
+3.7.2.2.1. A classificação é feita com base nos critérios adequados, acima referidos, e numa ponderação total da suficiência da prova (ver 1.1.1). A classificação como tóxico reprodutivo destina-se a ser usada para substâncias que tenham uma propriedade intrínseca e específica para produzir um efeito adverso na reprodução, não devendo as substâncias ser assim classificadas se esse efeito se produzir unicamente como uma consequência secundária não específica dos outros efeitos tóxicos.
+
+3.7.2.2.2. Na avaliação dos efeitos tóxicos para o desenvolvimento dos descendentes, é importante considerar a eventual influência da toxicidade materna (ver 3.7.2.4).
+
+3.7.2.2.3. Para que as provas obtidas com seres humanos possam constituir a base principal para a classificação na categoria 1A, elas terão que demonstrar com fiabilidade efeitos adversos para a reprodução dos seres humanos. As provas utilizadas na classificação deveriam provir de estudos epidemiológicos correctamente realizados, os quais incluiriam a utilização de controlos adequados, uma avaliação equilibrada, devendo também ser tidos em conta o enviesamento ou outros factores susceptíveis de gerar confusões. Se os dados de estudos com seres humanos forem menos rigorosos, devem ser complementados com dados adequados de estudos de experiências com animais, devendo ser considerada a classificação na categoria 1B.

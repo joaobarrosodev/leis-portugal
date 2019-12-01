@@ -244,8 +244,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | FI | Syttyvä kaasu. |
 |  | SV | Brandfarlig gas. |
 
-| H222 | Língua | 2.3 – Aerossóis, categoria de perigo 1 |
+| [▼M4](http://publications.europa.eu/resource/celex/32013R0487) |  |  |
 | --- | --- | --- |
+| H222 | Língua | 2.3 – Aerossóis, categoria de perigo 1 |
 | [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | BG | Изключително запалим аерозол. |
 |  | ES | Aerosol extremadamente inflamable. |
@@ -674,7 +675,7 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | NL | In grote hoeveelheden vatbaar voor zelfverhitting; kan vlam vatten. |
 |  | PL | Substancja samonagrzewająca się w dużych ilościach; może się zapalić. |
 |  | PT | Susceptível de auto-aquecimento em grandes quantidades: risco de inflamação. |
-|  | RO | Se autoîncălzește, în cantități mari pericol de aprindere. |
+|  | RO | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Se autoîncălzește în cantități mari; pericol de aprindere.**◄** |
 |  | SK | Vo veľkých množstvách sa samovoľne zahrieva; môže sa vznietiť. |
 |  | SL | Samosegrevanje v velikih količinah; lahko povzroči požar. |
 |  | FI | Suurina määrinä itsestään kuumeneva; voi syttyä palamaan. |
@@ -857,10 +858,10 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 | H281 | Língua | 2.5 – Gases under pressure: Refrigerated liquefied gas |
 | --- | --- | --- |
 |  | BG | Съдържа охладен газ; може да причини криогенни изгаряния или наранявания. |
-|  | ES | Contiene un gas refrigerado; puede provocar quemaduras o lesiones criogénicas. |
+|  | ES | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Contiene gas refrigerado;**◄** puede provocar quemaduras o lesiones criogénicas. |
 |  | CS | Obsahuje zchlazený plyn; může způsobit omrzliny nebo poškození chladem. |
 |  | DA | Indeholder nedkølet gas, kan forårsage kuldeskader. |
-|  | DE | Enthält tiefkaltes Gas; kann Kälteverbrennungen oder -Verletzungen verursachen. |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Enthält tiefgekühltes Gas; kann Kälteverbrennungen oder -verletzungen verursachen.**◄** |
 |  | ET | Sisaldab külmutatud gaasi; võib põhjustada külmapõletusi või -kahjustusi. |
 |  | EL | Περιέχει αέριο υπό ψύξη· μπορεί να προκαλέσει εγκαύματα ψύχους ή τραυματισμούς. |
 |  | EN | Contains refrigerated gas; may cause cryogenic burns or injury. |
@@ -1115,21 +1116,19 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | FI | Haitallista joutuessaan iholle. |
 |  | SV | Skadligt vid hudkontakt. |
 
-| H314 | Língua | 3.2 – Skin corrosion/irritation, Hazard Category 1A, 1B, 1C |
+| H314 | Língua | 3.2 — Skin corrosion/irritation, Hazard Category 1, Sub-Categories 1A, 1B, 1C |
 | --- | --- | --- |
 |  | BG | Причинява тежки изгаряния на кожата и сериозно увреждане на очите. |
 |  | ES | Provoca quemaduras graves en la piel y lesiones oculares graves. |
 |  | CS | Způsobuje těžké poleptání kůže a poškození očí. |
-|  | DA | Forårsager svære forbrændinger af huden og øjenskader. |
+|  | DA | Forårsager svære ætsninger af huden og øjenskader. |
 |  | DE | Verursacht schwere Verätzungen der Haut und schwere Augenschäden. |
 |  | ET | Põhjustab rasket nahasöövitust ja silmakahjustusi. |
 |  | EL | Προκαλεί σοβαρά δερματικά εγκαύματα και οφθαλμικές βλάβες. |
 |  | EN | Causes severe skin burns and eye damage. |
-|  | FR | Provoque des brûlures de la peau et des lésions oculaires graves. |
+|  | FR | Provoque des brûlures de la peau et de graves lésions des yeux. |
 |  | GA | Ina chúis le dónna tromchúiseacha craicinn agus le damáiste don tsúil. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Uzrokuje teške opekline kože i ozljede oka. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca gravi ustioni cutanee e gravi lesioni oculari. |
 |  | LV | Izraisa smagus ādas apdegumus un acu bojājumus. |
 |  | LT | Smarkiai nudegina odą ir pažeidžia akis. |
@@ -1202,7 +1201,7 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | FI | Voi aiheuttaa allergisen ihoreaktion. |
 |  | SV | Kan orsaka allergisk hudreaktion. |
 
-| H318 | Língua | 3.3 – Serious eye damage/eye irritation, Hazard Category 1 |
+| H318 | Língua | 3.3 — Serious eye damage/eye irritation, Hazard Category 1 |
 | --- | --- | --- |
 |  | BG | Предизвиква сериозно увреждане на очите. |
 |  | ES | Provoca lesiones oculares graves. |
@@ -1212,11 +1211,9 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | ET | Põhjustab raskeid silmakahjustusi. |
 |  | EL | Προκαλεί σοβαρή οφθαλμική βλάβη. |
 |  | EN | Causes serious eye damage. |
-|  | FR | Provoque des lésions oculaires graves. |
+|  | FR | Provoque de graves lésions des yeux. |
 |  | GA | Ina chúis le damáiste tromchúiseach don tsúil. |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Uzrokuje teške ozljede oka. |
-| [▼B](http://publications.europa.eu/resource/celex/32008R1272) |  |  |
 |  | IT | Provoca gravi lesioni oculari. |
 |  | LV | Izraisa nopietnus acu bojājumus. |
 |  | LT | Smarkiai pažeidžia akis. |
@@ -1530,7 +1527,7 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | DE | Kann vermutlich Krebs erzeugen <*Expositionsweg angeben, sofern schlüssig belegt ist, dass diese Gefahr bei keinem anderen Expositionsweg besteht>*. |
 |  | ET | Arvatavasti põhjustab vähktõbe *<märkida kokkupuuteviis, kui on veenvalt tõestatud, et muud kokkupuuteviisid ei ole ohtlikud>*. |
 |  | EL | Ύποπτο για πρόκληση καρκίνου <*αναφέρεται η οδός έκθεσης αν έχει αποδειχθεί αδιαμφισβήτητα ότι δεν υπάρχει κίνδυνος από τις άλλες οδούς έκθεσης*>. |
-|  | EN | Suspected of causing cancer *<state route of exposure if it is conclusively proven that no other routs of exposure cause the hazard>*. |
+|  | EN | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Suspected of causing cancer <*state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard*>.**◄** |
 |  | FR | Susceptible de provoquer le cancer *<indiquer la voie d’exposition s’il est formellement prouvé qu’aucune autre voie d’exposition ne conduit au même danger>.* |
 |  | GA | Ceaptar go bhféadfadh sé a bheith ina chúis le hailse *<tabhair an bealach nochta má tá sé cruthaithe go cinntitheach nach bealach nochta ar bith eile is cúis leis an nguais>*. |
 | [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
@@ -1582,10 +1579,10 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 | H361 | Língua | 3.7 – Reproductive toxicity, Hazard Category 2 |
 | --- | --- | --- |
 |  | BG | Предполага се, че уврежда оплодителната способност или плода *< да се посочи конкретното въздействие, ако е известно > < да се посочи пътят на експозицията, ако е доказано убедително, че няма друг път на експозиция, който води до същата опасност >.* |
-|  | ES | Se sospecha que perjudica la fertilidad o daña al feto *<indíquese el efecto específico si se conoce> <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>*. |
+|  | ES | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Se sospecha que puede perjudicar la fertilidad o dañar el feto**◄** *<indíquese el efecto específico si se conoce> <indíquese la vía de exposición si se ha demostrado concluyentemente que el peligro no se produce por ninguna otra vía>*. |
 |  | CS | Podezření na poškození reprodukční schopnosti nebo plodu v těle matky *<uveďte specifický účinek, je-li znám> <uveďte cestu expozice, je-li přesvědčivě prokázáno, že ostatní cesty expozice nejsou nebezpečné>.* |
 |  | DA | Mistænkt for at skade forplantningsevnen eller det ufødte barn <*angiv specifik effekt, hvis kendt*> <*angiv eksponeringsvej, hvis det er endeligt påvist, at faren ikke kan frembringes ad nogen anden eksponeringsvej*>. |
-|  | DE | Kann vermutlich die Fruchtbarkeit beeinträchtigen oder das Kind im Mutterleib schädigen < *konkrete Wirkung angebe, n sofern bekannt >* <*Expositionsweg angeben, sofern schlüssig belegt ist, dass die Gefahr bei keinem anderen Expositionsweg besteht>* |
+|  | DE | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Kann vermutlich die Fruchtbarkeit beeinträchtigen oder das Kind im Mutterleib schädigen <*konkrete Wirkung angeben, sofern bekannt*>**◄** <*Expositionsweg angeben, sofern schlüssig belegt ist, dass die Gefahr bei keinem anderen Expositionsweg besteht>* |
 |  | ET | Arvatavasti kahjustab viljakust või loodet *<märkida spetsiifiline toime, kui see on teada> <märkida kokkupuuteviis, kui on veenvalt tõestatud, et muud kokkupuuteviisid ei ole ohtlikud>*. |
 |  | EL | Ύποπτο για πρόκληση βλάβης στη γονιμότητα ή στο έμβρυο <*αναφέρεται η ειδική επίπτωση εάν είναι γνωστή*> <*αναφέρεται η οδός έκθεσης αν έχει αποδειχθεί αδιαμφισβήτητα ότι δεν υπάρχει κίνδυνος από τις άλλες οδούς έκθεσης*>. |
 |  | EN | Suspected of damaging fertility or the unborn child *<state specific effect if known> <state route of exposure if it is conclusively proven that no other routes of exposure cause the hazard>*. |
@@ -1927,26 +1924,24 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | FI | Myrkyllistä nieltynä tai hengitettynä |
 |  | SV | Giftigt vid förtäring eller inandning |
 
-| H311 + H331 | Língua | 3.1 – Toxicidade aguda (via cutânea) e toxicidade aguda (via inalatória), categoria de perigo 3 |
+| H311 + H331 | Língua | 3.1 — Acute toxicity (dermal) and acute toxicity (inhalation), hazard category 3 |
 | --- | --- | --- |
 |  | BG | Токсичен при контакт с кожата или при вдишване |
 |  | ES | Tóxico en contacto con la piel o si se inhala |
 |  | CS | Toxický při styku s kůží a při vdechování |
-|  | DA | Livsfarlig ved hudkontakt eller indånding |
+|  | DA | Giftig ved hudkontakt eller indånding |
 |  | DE | Giftig bei Hautkontakt oder Einatmen |
 |  | ET | Nahale sattumisel või sissehingamisel mürgine |
 |  | EL | Τοξικό σε επαφή με το δέρμα ή σε περίπτωση εισπνοής |
 |  | EN | Toxic in contact with skin or if inhaled |
 |  | FR | Toxique par contact cutané ou par inhalation |
 |  | GA | Ábhar tocsaineach má theagmhaíonn leis an gcraiceann nó má ionanálaítear é |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Otrovno u dodiru s kožom ili ako se udiše |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Tossico a contatto con la pelle o se inalato |
 |  | LV | Toksisks saskarē ar ādu vai ja iekļūst elpceļos |
 |  | LT | Toksiška susilietus su oda arba įkvėpus |
 |  | HU | Bőrrel érintkezve vagy belélegezve mérgező |
-|  | MT | Tossika jekk tmiss mal-ġilda jew tittieħeb bin-nifs |
+|  | MT | Tossika jekk tmiss mal-ġilda jew tittieħeb bin- nifs |
 |  | NL | Giftig bij contact met de huid en bij inademing |
 |  | PL | Działa toksycznie w kontakcie ze skórą lub w następstwie wdychania |
 |  | PT | Tóxico em contacto com a pele ou por inalação |
@@ -1985,26 +1980,24 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | FI | Myrkyllistä nieltynä, joutuessaan iholle tai hengitettynä |
 |  | SV | Giftigt vid förtäring, hudkontakt eller inandning |
 
-| H302 + H312 | Língua | 3.1 – Toxicidade aguda (via oral) e toxicidade aguda (via cutânea), categoria de perigo 4 |
+| H302 + H312 | Língua | 3.1 — Acute toxicity (oral) and acute toxicity (dermal), hazard category 4 |
 | --- | --- | --- |
 |  | BG | Вреден при поглъщане или при контакт с кожата |
 |  | ES | Nocivo en caso de ingestión o en contacto con la piel |
 |  | CS | Zdraví škodlivý při požití a při styku s kůží |
-|  | DA | Livsfarlig ved indtagelse eller hudkontakt |
+|  | DA | Farlig ved indtagelse eller hudkontakt |
 |  | DE | Gesundheitsschädlich bei Verschlucken oder Hautkontakt |
 |  | ET | Allaneelamisel või nahale sattumisel kahjulik |
 |  | EL | Επιβλαβές σε περίπτωση κατάποσης ή σε επαφή με το δέρμα |
 |  | EN | Harmful if swallowed or in contact with skin |
-|  | FR | Nocif en cas d’ingestion ou de contact cutané |
+|  | FR | Nocif en cas d'ingestion ou de contact cutané |
 |  | GA | Ábhar dochrach má shlogtar é nó má theagmhaíonn leis an gcraiceann |
-| [▼M5](http://publications.europa.eu/resource/celex/32013R0517) |  |  |
 |  | HR | Štetno ako se proguta ili u dodiru s kožom |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R0286) |  |  |
 |  | IT | Nocivo se ingerito o a contatto con la pelle |
 |  | LV | Kaitīgs, ja norīts vai saskaras ar ādu |
 |  | LT | Kenksminga prarijus arba susilietus su oda |
 |  | HU | Lenyelve vagy bőrrel érintkezve ártalmas |
-|  | MT | Tagħmel ħsara jekk tinbela’ jew jekk tmiss mal-ġilda |
+|  | MT | Tagħmel ħsara jekk tinbela' jew jekk tmiss mal- ġilda |
 |  | NL | Schadelijk bij inslikken en bij contact met de huid |
 |  | PL | Działa szkodliwie po połknięciu lub w kontakcie ze skórą |
 |  | PT | Nocivo por ingestão ou contacto com a pele |
@@ -2195,7 +2188,7 @@ A fim de indicar a via de administração ou de exposição, podem usar-se as ad
 |  | CS | Škodlivý pro vodní organismy, s dlouhodobými účinky. |
 |  | DA | Skadelig for vandlevende organismer, med langvarige virkninger. |
 |  | DE | Schädlich für Wasserorganismen, mit langfristiger Wirkung. |
-|  | ET | Ohtlik veeorganismidele, pikaajaline toime. |
+|  | ET | [**►C3**](http://publications.europa.eu/resource/celex/32008R1272R%2811%29) Kahjulik veeorganismidele, pikaajaline toime.**◄** |
 |  | EL | Επιβλαβές για τους υδρόβιους οργανισμούς, με μακροχρόνιες επιπτώσεις. |
 |  | EN | Harmful to aquatic life with long lasting effects. |
 |  | FR | Nocif pour les organismes aquatiques, entraîne des effets néfastes à long terme. |

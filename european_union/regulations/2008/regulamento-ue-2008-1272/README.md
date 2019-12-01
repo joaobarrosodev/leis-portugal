@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-04-19 | REGULAMENTO (UE) N. o 286/2011 |
 | 2013-12-01 | REGULAMENTO (UE) N. o 618/2012 e mais 2 atos |
 | 2016-04-01 | REGULAMENTO (UE) N. o 487/2013 e mais 4 atos |
+| 2019-12-01 | REGULAMENTO (UE) 2015/1221 e mais 7 atos |

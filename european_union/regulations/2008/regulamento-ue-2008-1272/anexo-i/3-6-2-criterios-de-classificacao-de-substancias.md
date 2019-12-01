@@ -1,0 +1,13 @@
+### 3.6.2. Critérios de classificação de substâncias
+
+3.6.2.1. Para efeitos de classificação da carcinogenicidade, as substâncias são incluídas numa de duas categorias, com base na suficiência das provas e de considerações suplementares (ponderação da suficiência da prova). Em certos casos, pode justificar-se uma classificação em função da via de exposição, se existirem provas de que nenhuma outra via de exposição representa um perigo.
+
+| Categorias | Critérios |
+| --- | --- |
+| CATEGORIA 1: | Cancerígenos para o ser humano supostos ou conhecidos Para efeitos de carcinogenicidade, uma substância é classificada na categoria 1 com base em dados epidemiológicos e/ou animais. A classificação de uma substância pode distinguir-se ainda como: |
+| Categoria 1A: | categoria 1A, sabe-se que a substância é potencialmente cancerígena para o ser humano; sobretudo com base em provas obtidas com seres humanos, ou como |
+| Categoria 1B: | categoria 1B, supõe-se que a substância é potencialmente cancerígena para o ser humano; sobretudo com base em provas obtidas com animais. |
+|  | A classificação nas categorias 1A e 1B baseia-se na suficiência das provas e em considerações suplementares (ver 3.6.2.2). Essas provas podem provir de: — estudos com seres humanos que estabelecem uma relação causal entre a exposição humana a uma substância e o desenvolvimento de cancro (cancerígeno conhecido para o ser humano); ou — de experiências com animais relativamente às quais existem provas suficientes [()](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0035) para demonstrar a carcinogenicidade para os animais (cancerígeno suposto para o ser humano). |
+|  | Também os pareceres científicos, emitidos numa base casuística, podem garantir uma decisão de suposta carcinogenicidade para o ser humano a partir de estudos que demonstrem provas limitadas de carcinogenicidade em seres humanos, juntamente com provas limitadas de carcinogenicidade em animais submetidos a experiências. |
+| CATEGORIA 2: | Agentes suspeitos de serem cancerígenos para o ser humano A classificação de uma substância na categoria 2 faz-se com base em provas obtidas em estudos com seres humanos e/ou animais, mas que não são suficientemente convincentes para colocar a substância nas categorias 1A ou 1B, apoiando-se na suficiência das provas e em considerações suplementares (ver 3.6.2.2). Essas provas podem provir de provas limitadas de carcinogenicidade em estudos com seres humanos [()](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0035) ou de provas limitadas de carcinogenicidade em estudos com animais. |
+| (^1^) *Nota*: ver 3.6.2.2.4. |  |

@@ -2,9 +2,7 @@
 
 Objectivo e âmbito de aplicação
 
-1.
-
-O presente regulamento tem por objectivo garantir um nível elevado de protecção da saúde humana e do ambiente, bem como a livre circulação das substâncias, das misturas e dos artigos a que se refere o n.º 8 do artigo 4.º, mediante:
+1. O presente regulamento tem por objectivo garantir um nível elevado de protecção da saúde humana e do ambiente, bem como a livre circulação das substâncias, das misturas e dos artigos a que se refere o n.º 8 do artigo 4.º, mediante:
 
 a) A harmonização dos critérios de classificação de substâncias e misturas e das regras em matéria de rotulagem e embalagem de substâncias e misturas perigosas;
 
@@ -22,11 +20,9 @@ d) O estabelecimento de uma lista de substâncias com as respectivas classifica�
 
 e) O estabelecimento de um inventário da classificação e rotulagem das substâncias, composto por todas as notificações, apresentações e classificações e elementos de rotulagem harmonizados referidos nas alíneas c) e d).
 
-2.
+2. O presente regulamento não se aplica:
 
-O presente regulamento não se aplica:
-
-a) Às substâncias e misturas radioactivas abrangidas pelo âmbito de aplicação da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes ([^25^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0025));
+a) Às substâncias e misturas radioactivas abrangidas pelo âmbito de aplicação da Directiva 96/29/Euratom do Conselho, de 13 de Maio de 1996, que fixa as normas de segurança de base relativas à protecção sanitária da população e dos trabalhadores contra os perigos resultantes das radiações ionizantes ([^1^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0001));
 
 b) Às substâncias e misturas que sejam objecto de controlo aduaneiro, desde que não sejam objecto de qualquer tratamento ou transformação, e que se encontrem em armazenagem temporária, numa zona franca ou num entreposto franco tendo em vista a sua reexportação, ou em trânsito;
 
@@ -34,13 +30,11 @@ c) Às substâncias intermédias não isoladas;
 
 d) Às substâncias e misturas destinadas a actividades de investigação e desenvolvimento não colocadas no mercado, desde que sejam utilizadas em condições controladas de acordo com a legislação comunitária relativa ao ambiente e ao local de trabalho.
 
-3. Os resíduos, tal como definidos na Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos ([^26^](http://publications.europa.eu/resource/cellar/f6f9f521-c748-4879-8751-b0363abe2414.0015.02/DOC_91#E0026)), não constituem substâncias, misturas nem artigos na acepção do artigo 2.º do presente regulamento.
+3. Os resíduos, tal como definidos na Directiva 2006/12/CE do Parlamento Europeu e do Conselho, de 5 de Abril de 2006, relativa aos resíduos ([^2^](http://publications.europa.eu/resource/cellar/acd944a1-1b38-11ea-8c1f-01aa75ed71a1.0020.03/DOC_1#E0002)), não constituem substâncias, misturas nem artigos na acepção do artigo 2.º do presente regulamento.
 
 4. Os Estados-Membros podem prever derrogações do presente regulamento em casos específicos, no que se refere a determinadas substâncias ou misturas, quando necessário para os seus interesses em matéria de defesa.
 
-5.
-
-O presente regulamento não se aplica às seguintes substâncias e misturas na forma acabada e destinadas ao utilizador final:
+5. O presente regulamento não se aplica às seguintes substâncias e misturas na forma acabada e destinadas ao utilizador final:
 
 a) Medicamentos, tal como definidos na Directiva 2001/83/CE;
 

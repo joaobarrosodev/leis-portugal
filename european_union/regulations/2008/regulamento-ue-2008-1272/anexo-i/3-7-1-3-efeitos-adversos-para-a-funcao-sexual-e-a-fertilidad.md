@@ -1,0 +1,3 @@
+### 3.7.1.3 Efeitos adversos para a função sexual e a fertilidade
+
+Entre os efeitos adversos para a função sexual e a fertilidade incluem-se todos os efeitos de substâncias susceptíveis de interferir com a função sexual e a fertilidade. A título de exemplo, podem citar-se as alterações do sistema reprodutor feminino e masculino, efeitos adversos para o início da puberdade, produção e transporte de gâmetas, normalidade do ciclo reprodutivo, comportamento sexual, fertilidade, parto, resultado da gravidez, senescência reprodutiva prematura ou alterações noutras funções que dependem da integridade dos sistemas reprodutores.
