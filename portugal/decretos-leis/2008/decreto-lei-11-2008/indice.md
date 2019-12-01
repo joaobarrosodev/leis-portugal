@@ -113,3 +113,29 @@
 [Artigo 39.º — Conteúdo do contrato](artigo-0039.md)
 
 [Artigo 40.º — Anexos ao contrato](artigo-0040.md)
+
+[Artigo 41.º — Cessação do contrato](artigo-0041.md)
+
+[Artigo 42.º — Fiscalização](artigo-0042.md)
+
+#### Secção IV — Prestação de serviço
+
+[Artigo 43.º — Início e cessação da prestação](artigo-0043.md)
+
+[Artigo 44.º — Gratuitidade da prestação de serviço](artigo-0044.md)
+
+[Artigo 44.º-A — Deduções à coleta](artigo-0044-a.md)
+
+[Artigo 44.º-B — Direitos laborais](artigo-0044-b.md)
+
+[Artigo 44.º-C — Direito ao subsídio para a manutenção da criança ou jovem](artigo-0044-c.md)
+
+### Capítulo VIII — Disposições finais
+
+[Artigo 45.º — Adequação](artigo-0045.md)
+
+[Artigo 46.º — Norma revogatória](artigo-0046.md)
+
+[Artigo 47.º — Entrada em vigor](artigo-0047.md)
+
+[Assinatura](assinatura.md)

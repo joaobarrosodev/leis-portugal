@@ -29,3 +29,5 @@ m) Assegurar à criança ou jovem a frequência de estabelecimento de ensino ade
 2 - É obrigatória a inscrição do responsável pelo acolhimento familiar na respectiva repartição de finanças como trabalhador independente.
 
 3 - Constitui, ainda, obrigação da família de acolhimento em lar profissional a elaboração de relatórios e informações com a periodicidade acordada com a equipa técnica da instituição de enquadramento, para avaliação da situação da criança ou do jovem.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 139/2019 - Diário da República n.º 177/2019, Série I de 2019-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2019-124716448), em vigor a partir de 2019-12-01

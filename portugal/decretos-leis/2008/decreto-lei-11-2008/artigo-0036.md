@@ -15,3 +15,5 @@ c) Subsídio por frequência de estabelecimento de educação especial.
 4 - As famílias de acolhimento devem requerer, nos termos da legislação aplicável, aos serviços da segurança social competentes, a atribuição das prestações familiares devidas em função das crianças e jovens sempre que não tenham sido requeridas ou, caso já o tenham sido, o respectivo pagamento.
 
 5 - Para os efeitos do disposto no número anterior, as famílias de acolhimento podem solicitar às instituições de enquadramento o apoio que se mostrar necessário.
+
+> Revogado pelo/a Artigo 39.º do/a [Decreto-Lei n.º 139/2019 - Diário da República n.º 177/2019, Série I de 2019-09-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/139-2019-124716448), em vigor a partir de 2019-12-01
