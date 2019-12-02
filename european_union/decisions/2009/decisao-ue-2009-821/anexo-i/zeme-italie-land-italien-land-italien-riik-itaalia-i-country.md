@@ -11,15 +11,15 @@
 | Bergamo | IT BGO 4 | A |  | HC(2), NHC(2) |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32011D0394) |  |  |  |  |  |
 | Bologna-Borgo Panigale | IT BLQ 4 | A |  | HC(2), NHC(2) | O(14) |
-| [▼M18](http://publications.europa.eu/resource/celex/32015D1997) |  |  |  |  |  |
-| Cagliari | IT CAG 1 | P |  | HC, NHC(2) |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
+| Cagliari | IT CAG 1 | P |  | HC(16), NHC(2) |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) ————— |  |  |  |  |  |
 | [▼M11](http://publications.europa.eu/resource/celex/32013D0235) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32009D0870) |  |  |  |  |  |
 | Civitavecchia | IT CVV 1 | P |  | HC(2), NHC(2) |  |
-| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
-| Genova | IT GOA 1 | P | Calata Sanità (terminal Sech) | HC(2), NHC-NT(2) |  |
-| Nino Ronco (terminal Messina) | NHC-NT(2) |  |  |  |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
+| Génova | IT GOA 1 | P | Calata Sanità (terminal Sech) | HC(2), NHC-NT(2) |  |
+| Nino Ronco (terminal Messina) | NHC-NT(2)(*) |  |  |  |  |
 | Porto di Voltri (Voltri) | HC(2), NHC-NT(2) |  |  |  |  |
 | Ponte Paleocapa | NHC-NT(6) |  |  |  |  |
 | [▼M20](http://publications.europa.eu/resource/celex/32016D1917) ————— |  |  |  |  |  |
@@ -35,10 +35,12 @@
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Livorno-Pisa | IT PSA 4 | A |  | HC(2), NHC(2) |  |
 | [▼M18](http://publications.europa.eu/resource/celex/32015D1997) ————— |  |  |  |  |  |
-| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
 | Milano-Malpensa | IT MXP 4 | A | Magazzini aeroportuali ALHA | HC(2), NHC(2) |  |
 | ALHA Airport MXP SpA |  | U, E |  |  |  |
 | Cargo City MLE | HC(2) | O |  |  |  |
+| Cargo Beta - Trans | HC(2), NHC(2) |  |  |  |  |
+| [▼M20](http://publications.europa.eu/resource/celex/32016D1917) |  |  |  |  |  |
 | Napoli | IT NAP 1 | P | Molo Bausan | HC, NHC-NT |  |
 | Terminal Flavio Gioia SPA | HC(2), NHC(2) |  |  |  |  |
 | [▼M8](http://publications.europa.eu/resource/celex/32012D0197) |  |  |  |  |  |

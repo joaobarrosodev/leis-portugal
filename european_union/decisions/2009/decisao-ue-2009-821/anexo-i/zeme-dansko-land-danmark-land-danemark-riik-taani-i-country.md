@@ -13,10 +13,12 @@
 | Esbjerg | DK EBJ 1 | P | E D & F Man Terminals Denmark ApS | HC-NT(6), NHC-NT(4)(6)(11) |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Fredericia | DK FRC 1 | P |  | HC(1)(2), NHC(2), NHC-NT(11) |  |
-| Hanstholm | DK HAN 1 | P |  | HC-T(FR)(1)(3) |  |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
+| Hanstholm | DK HAN 1 | P |  | HC-T(FR)(1)(2)(3) |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
 | Hirtshals | DK HIR 1 | P |  | HC-T(FR)(1)(2) |  |
-| Billund | DK BLL 4 | A |  |  | U, E, O |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
+| Billund | DK BLL 4 | A |  |  | U(8), E, O |
 | [▼M5](http://publications.europa.eu/resource/celex/32011D0093) |  |  |  |  |  |
 | Kalundborg | DK KAL 1 | P |  | NHC-NT(6) |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |

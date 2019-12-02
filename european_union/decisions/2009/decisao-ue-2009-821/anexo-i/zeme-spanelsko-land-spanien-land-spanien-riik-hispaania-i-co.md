@@ -55,8 +55,8 @@
 | Alaire | HC-T(2) |  |  |  |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Málaga | ES AGP 4 | A |  | HC(2), NHC(2) | O |
-| [▼M11](http://publications.europa.eu/resource/celex/32013D0235) |  |  |  |  |  |
-| Málaga | ES AGP 1 | P |  | HC, NHC (*) | U (*), E (*), O |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
+| Málaga | ES AGP 1 | P |  | HC |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012D0762) |  |  |  |  |  |
 | Marín | ES MAR 1 | P |  | HC, NHC-T(FR), NHC-NT |  |
 | Protea Productos del Mar (*) | HC-T(FR)(3) (*) |  |  |  |  |

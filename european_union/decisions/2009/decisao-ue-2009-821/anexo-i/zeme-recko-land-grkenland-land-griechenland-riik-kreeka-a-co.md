@@ -2,7 +2,8 @@
 
 | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- |
-| Evzoni | GR EVZ 3 | R |  | HC, NHC-NT | U, E, O |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
+| Evzoni | GR EVZ 3 | R |  | HC, NHC-NT | O |
 | [▼M1](http://publications.europa.eu/resource/celex/32009D0822) |  |  |  |  |  |
 | Astakos | GR AST 1 | P |  | HC-T(FR)(2), HC-NT(2), NHC-NT |  |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
@@ -18,5 +19,7 @@
 | Peplos | GR PEP 3 | R |  | HC(2), NHC-NT | E (*) |
 | [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Pireas | GR PIR 1 | P |  | HC(2), NHC-NT |  |
-| Thessaloniki | GR SKG 4 | A |  | HC-T(CH)(2), NHC-NT | O |
+| [▼M26](http://publications.europa.eu/resource/celex/32019D2001) |  |  |  |  |  |
+| Salónica | GR SKG 4 | A |  | HC-T(CH)(2), HC-NT(2), NHC-NT | O |
+| [▼B](http://publications.europa.eu/resource/celex/32009D0821) |  |  |  |  |  |
 | Thessaloniki | GR SKG 1 | P |  | HC(2), NHC-NT |  |
