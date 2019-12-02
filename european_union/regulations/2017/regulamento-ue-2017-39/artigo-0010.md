@@ -42,13 +42,13 @@ e) O tipo de medida educativa de acompanhamento, se for caso disso.
 
 O relatório de controlo deve dividir-se nas seguintes partes:
 
-a) Uma parte geral, na qual são indicados, nomeadamente, os seguintes elementos: i) período abrangido, pedidos de ajuda objeto de controlo, quantidades de produtos para as quais a ajuda foi pedida, no caso dos pedidos de fornecimento e distribuição de produtos, estabelecimentos de ensino participantes, estimativa, baseada nos dados disponíveis, do número de crianças para as quais foi paga a ajuda e o montante em causa, ii) nomes dos responsáveis presentes;
+a) Uma parte geral, na qual são indicados, nomeadamente, os seguintes elementos:
 
 i) período abrangido, pedidos de ajuda objeto de controlo, quantidades de produtos para as quais a ajuda foi pedida, no caso dos pedidos de fornecimento e distribuição de produtos, estabelecimentos de ensino participantes, estimativa, baseada nos dados disponíveis, do número de crianças para as quais foi paga a ajuda e o montante em causa,
 
 ii) nomes dos responsáveis presentes;
 
-b) Uma parte na qual são descritos separadamente os controlos efetuados, indicando, nomeadamente, os seguintes elementos: i) documentos controlados, ii) natureza e extensão dos controlos efetuados, iii) observações e conclusões.
+b) Uma parte na qual são descritos separadamente os controlos efetuados, indicando, nomeadamente, os seguintes elementos:
 
 i) documentos controlados,
 

@@ -6,12 +6,4 @@ O presente regulamento é aplicável às ajudas para os anos letivos de 2017/201
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
 
-Feito em Bruxelas, em 3 de novembro de 2016.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**Jean-Claude JUNCKER**
-
 ---
