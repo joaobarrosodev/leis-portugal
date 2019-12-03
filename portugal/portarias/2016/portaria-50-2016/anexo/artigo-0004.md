@@ -62,4 +62,6 @@ d) As normas de saúde e de segurança previstas na legislação nacional e da U
 
 e) As estratégias de comercialização e empresariais.
 
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 400/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/400-2019-126774995), em vigor a partir de 2019-12-03, produz efeitos a partir de 2016-08-05
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 214/2016 - Diário da República n.º 149/2016, Série I de 2016-08-04](https://diariodarepublica.pt/dr/detalhe/portaria/214-2016-75099114), em vigor a partir de 2016-08-05, produz efeitos a partir de 2016-03-24

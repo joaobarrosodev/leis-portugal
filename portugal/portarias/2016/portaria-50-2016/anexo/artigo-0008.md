@@ -66,9 +66,9 @@ xx) Despesas com formação profissional diretamente relacionadas com os objetiv
 
 xxi) Construção de estruturas e aquisição e instalação de equipamentos diretamente relacionados com a diversificação do rendimento das empresas aquícolas no caso de operações enquadráveis na alínea c) do n.º 3 do artigo 4.º
 
-2 - O montante da despesa elegível prevista na subalínea xv) da alínea c) do número anterior não pode ultrapassar 20 % das despesas elegíveis previstas nas subalíneas i) a xiv) da alínea c) do número anterior.
+2 - O montante da despesa elegível prevista na subalínea xv) da alínea c) do número anterior não pode ultrapassar 20 % das despesas elegíveis previstas nas subalíneas i) a xiv) da alínea d) do número anterior.
 
-3 - O montante da despesa elegível prevista nas subalíneas xvi), xvii) e xviii) da alínea c) do n.º 1 não pode ultrapassar 8 % das despesas elegíveis previstas nas subalíneas i) a xiv) da alínea c) do n.º 1.
+3 - O montante da despesa elegível prevista nas subalíneas xvi), xvii) e xviii) da alínea c) do n.º 1 não pode ultrapassar 8 % das despesas elegíveis previstas nas subalíneas i) a xiv) da alínea d) do n.º 1.
 
 4 - Sem prejuízo das regras gerais constantes do artigo 15.º do Decreto-Lei n.º 159/2014, de 27 de outubro, são consideradas não elegíveis:
 
@@ -82,11 +82,11 @@ b) No âmbito de operações enquadradas no n.º 3 do artigo 4.º, as seguintes 
 
 i) Com a aquisição de telemóveis, material e mobiliário de escritório e sistemas ou equipamentos afetos a áreas não produtivas;
 
-ii) Em meios de transporte externos ao estabelecimento, exceto os referidos na subalínea xv) da alínea c) do n.º 1;
+ii) Em meios de transporte externos ao estabelecimento, exceto os referidos na subalínea xv) da alínea d) do n.º 1;
 
 iii) Encargos de funcionamento;
 
-iv) Com bens cuja amortização a legislação fiscal permita que seja efetuada num único ano;
+iv) Com bens cujo custo unitário seja igual ou inferior a mil euros, exceto quando façam parte integrante de um conjunto de elementos e não possam ser avaliados e utilizados individualmente;
 
 v) Com a aquisição de ovos, larvas, juvenis, ou progenitores;
 
@@ -95,3 +95,5 @@ vi) De pré-financiamento, constituição de processo de empréstimo e de fundos
 vii) Que visem o cumprimento de normas europeias em vigor, após a data em que as mesmas se tornem obrigatórias, com a exceção da instalação ou ampliação de estabelecimentos.
 
 5 - Sem prejuízo do disposto dos números anteriores, podem ser consideradas elegíveis outras despesas desde que imprescindíveis à realização dos objetivos subjacentes à operação e aprovadas pelo gestor.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 400/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/400-2019-126774995), em vigor a partir de 2019-12-03, produz efeitos a partir de 2016-08-05
