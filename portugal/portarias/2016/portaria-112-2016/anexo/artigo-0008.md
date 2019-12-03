@@ -20,7 +20,7 @@ h) Criação do site do Controlo;
 
 i) Programas de formação para inspetores e pessoal encarregado das tarefas de controlo e vigilância;
 
-j) Deslocações de inspetores ou outros peritos quando estes participem em ações de formação organizadas pela Agência Europeia de Controlo das Pescas;
+j) Deslocações de inspetores ou outros peritos quando estes participem em ações de formação ou reuniões no âmbito do controlo e inspeção da atividade da pesca;
 
 k) Ações de análise de custo benefício, relativamente às inspeções da atividade da pesca, bem como ao recurso a redes e programas informáticos;
 
@@ -31,3 +31,5 @@ m) Participação em ações de inspeção coordenadas pela Agência Europeia de
 n) Implementação do plano de ação relativo ao controlo, aprovado pela Comissão Europeia, incluindo os custos operacionais dele decorrentes.
 
 2 - Sem prejuízo do disposto dos números anteriores, podem ser consideradas elegíveis outras despesas, desde que imprescindíveis à realização dos objetivos subjacentes às operações e aprovadas pelo gestor.
+
+> Alterado pelo/a Artigo 8.º do/a [Portaria n.º 400/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/400-2019-126774995), em vigor a partir de 2019-12-03
