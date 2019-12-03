@@ -16,7 +16,7 @@ e) Valor das apostas;
 
 f) Números de código e de controlo;
 
-g) Códigos a que se referem as alíneas b) e c) do n.º 17 do artigo 10.º, quando aplicável;
+g) Códigos a que se referem as alíneas b) e c) do n.º 18 do artigo 10.º, quando aplicável;
 
 h) Dia e hora em que se efectuou o registo e validação no sistema central.
 
@@ -26,7 +26,7 @@ h) Dia e hora em que se efectuou o registo e validação no sistema central.
 
 5 - Quando, por qualquer motivo, o jogador não pague imediatamente as apostas efectuadas, as mesmas são anuladas pelo mediador, através da reintrodução do recibo no terminal que imprimirá na frente a palavra "ANULADO" ou "CANCELADO", o valor da aposta, data e hora, o qual será enviado ao Departamento de Jogos pelo mediador dos jogos sociais do Estado, não podendo em caso algum ser entregue ao jogador.
 
-6 - As apostas podem ser anuladas no terminal onde foram registadas nos vinte minutos posteriores ao registo ou até à hora de encerramento da aceitação de apostas para o concurso a que respeitam, conforme o que ocorrer primeiro, implicando a anulação das apostas no jogo EUROMILHÕES a consequente anulação das apostas que lhe estão associadas e a que se referem o n.º 1 do artigo 3.º e o n.º 17 do artigo 10.º
+6 - As apostas podem ser anuladas no terminal onde foram registadas nos vinte minutos posteriores ao registo ou até à hora de encerramento da aceitação de apostas para o concurso a que respeitam, conforme o que ocorrer primeiro, implicando a anulação das apostas no jogo EUROMILHÕES a consequente anulação das apostas que lhe estão associadas e a que se referem o n.º 1 do artigo 3.º e o n.º 18 do artigo 10.º
 
 7 - O sistema central anula igualmente as apostas registadas e validadas através do sistema de registo e validação informático quando se verificar que as mesmas foram efectuadas com violação do disposto no artigo 3.º, n.º 3, tendo o jogador direito à devolução do preço das apostas pagas.
 
@@ -34,11 +34,13 @@ h) Dia e hora em que se efectuou o registo e validação no sistema central.
 
 9 - Para as apostas realizadas através de outros canais da plataforma de acesso multicanal do Departamento de Jogos, nomeadamente o sítio da Internet www.jogossantacasa.pt, o cartão de jogador com o qual foi efectuada a aposta é o único documento válido para solicitar o pagamento dos prémios e constitui a única prova da participação nos concursos.
 
-10 - A participação nos concursos mediante registo e validação informáticos só é válida quando, cumulativamente:
+10 - A participação nos concursos mediante registo e validação informático só é válida quando, cumulativamente:
 
 a) As apostas tenham sido registadas validamente e não tenham sido anuladas nos suportes informáticos do sistema central, de acordo com os requisitos e procedimentos estabelecidos no presente Regulamento;
 
-b) A cópia de segurança dos ditos suportes tenha sido enviada pelo órgão de fiscalização denominado LOI (lottery operator independent), a que se refere o artigo 14.º do presente regulamento, e a mesma tenha sido rececionada e se encontre à guarda do auditor independente previsto no artigo 6.º, n.º 2 do Decreto-Lei n.º 210/2004, de 20 de agosto, antes da hora do começo do(s) sorteio(s), encontrando-se a mesma arquivada sob custódia do referido LOI.
+b) A primeira cópia de segurança dos ditos suportes se encontre em poder do júri dos concursos, e arquivada, sob sua custódia, em lugar de segurança, antes da hora do início do(s) sorteio(s);
+
+c) A segunda cópia de segurança tenha sido enviada pelo referido júri, e rececionada com sucesso, encontrando-se à guarda do auditor independente, previsto no n.º 2 do artigo 6.º do Decreto-Lei n.º 210/2004, de 20 de agosto, alterado pelos Decretos-Leis n.os 44/2011, de 24 de março, e 43/2016, de 16 de agosto, antes da hora do início do(s) sorteio(s).
 
 11 - Para todos os efeitos, entende-se como cópia de segurança dos registos existentes no sistema central os suportes informáticos obtidos a partir daquele, materializados em disco óptico, cassete, banda magnética ou outro em que se encontrem gravadas as apostas correspondentes a cada concurso.
 
@@ -47,6 +49,8 @@ b) A cópia de segurança dos ditos suportes tenha sido enviada pelo órgão de 
 13 - Os únicos títulos válidos para solicitação do pagamento dos prémios são exclusivamente os referidos nos números anteriores.
 
 14 - Se as apostas não puderem, por qualquer motivo, participar no concurso, cabe ao Departamento de Jogos decidir se os apostadores têm direito à devolução dos montantes que tiverem pago ou ao montante dos prémios a que teriam direito se as apostas tivessem validamente participado no concurso, ouvido o júri de reclamações.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 399/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/399-2019-126774994), em vigor a partir de 2019-12-03
 
 > Alterado pelo/a [Portaria n.º 228/2016 - Diário da República n.º 163/2016, Série I de 2016-08-25](https://diariodarepublica.pt/dr/detalhe/portaria/228-2016-75195060), em vigor a partir de 2016-09-24
 

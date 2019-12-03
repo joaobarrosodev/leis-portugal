@@ -46,7 +46,9 @@ d) Os prémios de valor igual ou superior a (euro) 5.000 são pagos através de 
 
 8 - O direito a prémios caduca decorridos 90 dias sobre a data do respetivo concurso.
 
-9 - Sempre que se realizem os sorteios adicionais referidos no n.º 17 do artigo 10.º, o direito a prémios do EUROMILHÕES e do sorteio adicional caduca decorridos 90 dias sobre a data da realização do respetivo sorteio adicional.
+9 - Sempre que se realizem os sorteios adicionais referidos no n.º 18 do artigo 10.º, o direito a prémios do EUROMILHÕES e do sorteio adicional caduca decorridos 90 dias sobre a data da realização do respetivo sorteio adicional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 399/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/399-2019-126774994), em vigor a partir de 2019-12-03
 
 > Alterado pelo/a Artigo 4.º do/a [Portaria n.º 232/2017 - Diário da República n.º 144/2017, Série I de 2017-07-27](https://diariodarepublica.pt/dr/detalhe/portaria/232-2017-107761912), em vigor a partir de 2017-07-28, produz efeitos a partir de 2017-08-04
 
