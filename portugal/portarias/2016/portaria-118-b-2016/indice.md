@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regulamento do Regime de Apoio à Execução da Política Marítima Integrada no Domínio da Vigilância Marítima Integrada](anexo/anexo.md)
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)
