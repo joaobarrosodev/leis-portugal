@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 1.º)](anexo/anexo.md)
 
 [Artigo 1.º — Âmbito](anexo/artigo-0001.md)
@@ -39,6 +41,8 @@
 [Artigo 15.º — Pagamento dos apoios](anexo/artigo-0015.md)
 
 [Artigo 16.º — Obrigações dos beneficiários](anexo/artigo-0016.md)
+
+[Artigo 16.º-A — Alterações às operações aprovadas](anexo/artigo-0016-a.md)
 
 [Artigo 17.º — Cobertura orçamental](anexo/artigo-0017.md)
 
