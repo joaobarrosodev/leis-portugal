@@ -1,7 +1,0 @@
-###### Artigo 63.º — Composição do conselho de administração
-
-1. Sem prejuízo do disposto no n.º 3, o conselho de administração é composto por um representante de cada Estado-Membro e por dois representantes da Comissão, todos eles com direito de voto. Para o efeito, cada Estado-Membro nomeia um membro efetivo do conselho de administração bem como um suplente que representará o membro efetivo na sua ausência. A Comissão nomeia dois membros efetivos e os respetivos suplentes. O mandato tem a duração de quatro anos e é renovável.
-
-2. Os membros do conselho de administração são nomeados com base no seu elevado grau de experiência e conhecimentos especializados no domínio da cooperação operacional em matéria de gestão das fronteiras e de regresso, das suas competências de gestão, administrativas e orçamentais. Os Estados-Membros e a Comissão procuram garantir um equilíbrio de género na representação no conselho de administração.
-
-3. Participarão na Agência os países associados à execução, à aplicação e ao desenvolvimento do acervo de Schengen. Cada um deles terá um representante e um suplente no conselho de administração. São aplicáveis as cláusulas estipuladas nas disposições dos respetivos acordos de associação que especificam a natureza e o alcance da participação destes países nos trabalhos da Agência, e definem com rigor as normas aplicáveis a essa participação, incluindo em matéria de contribuições financeiras e de pessoal.
