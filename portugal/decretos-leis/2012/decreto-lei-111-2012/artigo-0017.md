@@ -1,12 +1,12 @@
 ###### Artigo 17.º — Júri do procedimento
 
-1 - O procedimento para a formação de contrato de parceria é conduzido por um júri, designado por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças e do projeto em causa, nos termos da alínea c) do n.º 4 do artigo 14.º
+1 - O procedimento para a formação de contrato de parceria é, quando aplicável nos termos do regime previsto no Código dos Contratos Públicos, conduzido por um júri, designado por Resolução do Conselho de Ministros, nos termos da alínea c) do n.º 3 do artigo 14.º
 
 2 - O júri do procedimento é constituído por três ou cinco membros efetivos, um dos quais presidirá, e dois suplentes.
 
-3 - Um ou dois membros efetivos do júri, consoante seja constituído por três ou cinco membros, e um suplente, são indicados pelo membro do Governo responsável pela área do projeto em causa.
+3 - (Revogado.)
 
-4 - Um ou dois membros efetivos do júri, consoante seja constituído por três ou cinco membros, e um suplente, são indicados pelo Coordenador da Unidade Técnica.
+4 - Para efeitos do disposto no n.º 2, o Coordenador da Unidade Técnica indica dois ou três membros efetivos e um suplente, sendo os restantes indicados pelo membro do Governo responsável pela área do projeto em causa.
 
 5 - O presidente do júri é escolhido de entre os técnicos que desempenham funções na Unidade Técnica, podendo, para o efeito, ser designado o respetivo Coordenador.
 
@@ -14,8 +14,8 @@
 
 7 - O apoio administrativo e técnico ao júri é prestado pela Unidade Técnica, sem prejuízo do dever de colaboração dos serviços da entidade que procede ao lançamento da parceria no que diz respeito à análise e avaliação das soluções técnicas preconizadas nas propostas apresentadas pelos concorrentes.
 
-8 - O júri, no seu relatório, deve, designadamente, descrever o projeto e o seu modo de financiamento e proceder à avaliação quantitativa dos encargos previstos para o setor público, bem como da estimativa do impacte potencial dos riscos, direta ou indiretamente, afetos ao setor público, decorrentes do conteúdo e natureza de cada uma das propostas, tendo especialmente em conta o pressuposto referido na alínea a) do n.º 1 do artigo 6.º
+8 - O júri, no seu relatório, deve, designadamente, descrever o projeto e o seu modo de financiamento e proceder à avaliação quantitativa dos encargos previstos para o setor público, bem como da estimativa do impacte potencial dos riscos, direta ou indiretamente, afetos ao setor público, decorrentes do conteúdo e natureza de cada uma das propostas.
 
 9 - O júri deve verificar a conformidade do projeto de decisão com o disposto no n.º 1 do artigo 6.º e no artigo 7.º, bem como demonstrar a comportabilidade dos custos e riscos decorrentes da parceria em função da programação financeira plurianual.
 
-> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à segunda alteração ao Decreto-Lei n.º 111/2012, de 23 de maio, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, é repristinado os n.ºs 1,3,4 e 8 do presente artigo.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 170/2019 - Diário da República n.º 233/2019, Série I de 2019-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2019-126870686), em vigor a partir de 2019-12-05

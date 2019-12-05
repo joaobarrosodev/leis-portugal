@@ -5,3 +5,5 @@
 2 - Por despacho do membro do Governo responsável pela área das finanças, o Coordenador da Unidade Técnica pode ser designado como presidente da equipa de projeto.
 
 3 - A equipa de projeto deve ser constituída por cinco ou sete membros efetivos, consoante o membro do Governo responsável pela área do projeto em causa tenha indicado dois ou três membros efetivos, e por dois ou quatro suplentes, respetivamente.
+
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 170/2019 - Diário da República n.º 233/2019, Série I de 2019-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2019-126870686), em vigor a partir de 2019-12-05

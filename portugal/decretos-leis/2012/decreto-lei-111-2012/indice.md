@@ -8,6 +8,8 @@
 
 [Artigo 2.º — Definição e âmbito de aplicação](artigo-0002.md)
 
+[Artigo 2.º-A — Norma interpretativa](artigo-0002-a.md)
+
 [Artigo 3.º — Prevalência](artigo-0003.md)
 
 [Artigo 4.º — Fins](artigo-0004.md)
@@ -50,7 +52,7 @@
 
 [Artigo 19.º — Acompanhamento inicial](artigo-0019.md)
 
-[Artigo 20.º — Acréscimo e redução de encargos](artigo-0020.md)
+[Artigo 20.º — Determinação unilateral](artigo-0020.md)
 
 [Artigo 21.º — Distribuição de benefícios, reposição de equilíbrio financeiro e renegociação de contrato](artigo-0021.md)
 

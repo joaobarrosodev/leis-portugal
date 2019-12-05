@@ -1,6 +1,6 @@
 ###### Artigo 22.º — Comissão de negociação
 
-1 - À comissão de negociação aplica-se, com as necessárias adaptações, o regime previsto no artigo 10.º
+1 - À comissão de negociação aplica-se, com as necessárias adaptações, o regime previsto nos n.os 3 e 4 do artigo 9.º, no artigo 11.º e nos n.os 4 e 5 do artigo 12.º
 
 2 - Compete à comissão de negociação desenvolver as ações que se revelem necessárias à conclusão do processo negocial.
 
@@ -18,6 +18,6 @@ e) Elaborar o projeto de relatório a submeter à aprovação superior, devendo 
 
 f) Apresentar as minutas dos instrumentos jurídicos que se revelem necessárias à conclusão do processo negocial;
 
-g) Assegurar a manutenção do cumprimento do disposto no n.º 1 do artigo 6.º e no artigo 7.º
+g) Assegurar a manutenção do cumprimento do disposto nos artigos 6.º e 7.º
 
-> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à segunda alteração ao Decreto-Lei n.º 111/2012, de 23 de maio, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, é repristinado o n.º 1 e a alínea g) do n.º2 do presente artigo.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 170/2019 - Diário da República n.º 233/2019, Série I de 2019-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2019-126870686), em vigor a partir de 2019-12-05

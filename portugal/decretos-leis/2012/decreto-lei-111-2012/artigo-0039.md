@@ -12,7 +12,7 @@ c) Submeter à consideração do membro do Governo responsável pela área das f
 
 d) Informar o membro do Governo responsável pela área das finanças da situação económico-financeira dos contratos de parcerias e da sua evolução, identificando, nomeadamente, as situações suscetíveis de contribuir para um eventual agravamento do esforço financeiro do setor público;
 
-e) Designar as equipas de projeto para estudo, preparação e lançamento de parcerias, indicando os respetivos presidentes;
+e) Indicar membros para as equipas de projeto para estudo, preparação e lançamento de parcerias, indicando os respetivos presidentes, quando aplicável;
 
 f) Acompanhar os trabalhos das equipas de projeto e das comissões de negociação;
 
@@ -22,4 +22,4 @@ h) Tomar conhecimento e determinar as medidas adequadas, se for caso disso, sobr
 
 i) Exercer as competências que lhe sejam delegadas.
 
-> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à segunda alteração ao Decreto-Lei n.º 111/2012, de 23 de maio, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, é repristinada a alínea e)do n.º 2 do presente artigo.
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 170/2019 - Diário da República n.º 233/2019, Série I de 2019-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2019-126870686), em vigor a partir de 2019-12-05
