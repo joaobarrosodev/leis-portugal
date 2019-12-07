@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-07-24 | Regulamento (CE) n. o 606/2009 da Comissão, de 10 de Julho de 2009 |
+| 2019-12-07 | leis-portugal (ato por identificar) |
