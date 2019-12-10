@@ -9,19 +9,3 @@ Sem prejuízo do disposto no segundo parágrafo do presente artigo, os artigos 3
 Sem prejuízo do disposto no segundo parágrafo do presente artigo, o artigo 56.º é aplicável a partir de 3 de julho de 2016.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
-
-Feito em Estrasburgo, em 8 de junho de 2016.
-
-***Pelo Parlamento Europeu***
-
-***O Presidente***
-
-**M. SCHULZ**
-
-***Pelo Conselho***
-
-***O Presidente***
-
-**A.G. KOENDERS**
-
----

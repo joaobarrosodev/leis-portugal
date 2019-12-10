@@ -10,7 +10,7 @@ a) Adiar a publicação da decisão até que os motivos para esse adiamento deix
 
 b) Publicar a decisão anonimamente, em conformidade com o direito nacional, caso tal publicação anónima assegure a proteção efetiva dos dados pessoais em causa;
 
-c) Não publicar a decisão, caso considerem que a publicação nos termos das alíneas a) ou b) seria insuficiente para garantir: i) que a estabilidade dos mercados financeiros não seja ameaçada, ou ii) a proporcionalidade da publicação dessas decisões relativamente a medidas consideradas de natureza menor.
+c) Não publicar a decisão, caso considerem que a publicação nos termos das alíneas a) ou b) seria insuficiente para garantir:
 
 i) que a estabilidade dos mercados financeiros não seja ameaçada, ou
 

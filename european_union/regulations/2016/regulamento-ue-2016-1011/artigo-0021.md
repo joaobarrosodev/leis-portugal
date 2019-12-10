@@ -4,7 +4,7 @@
 
 a) Notificar imediatamente a sua autoridade competente; e
 
-b) No prazo de quatro semanas a contar dessa notificação, apresentar uma avaliação sobre a forma como o índice de referência: i) deve ser transferido para outro administrador, ou ii) deve deixar de ser elaborado, tendo em conta o procedimento previsto no artigo 28.º, n.º 1.
+b) No prazo de quatro semanas a contar dessa notificação, apresentar uma avaliação sobre a forma como o índice de referência:
 
 i) deve ser transferido para outro administrador, ou
 
@@ -30,6 +30,6 @@ c) O índice de referência deixe der ser crítico.
 
 Para efeitos do primeiro parágrafo, o prazo durante o qual a autoridade competente pode obrigar o administrador a continuar a publicar o índice de referência não pode exceder 12 meses.
 
-Até ao termo desse prazo, a autoridade competente deve rever a sua decisão de obrigar o administrador a continuar a publicar o índice de referência e, se necessário, pode prorrogar o prazo por um período adequado, que não pode exceder 12 meses. O prazo máximo de administração obrigatória não pode exceder 24 meses no total.
+Até ao termo desse prazo, a autoridade competente deve rever a sua decisão de obrigar o administrador a continuar a publicar o índice de referência. A autoridade competente pode, se necessário, prorrogar o prazo por um período adequado, que não pode exceder 12 meses. O prazo máximo de administração obrigatória não pode exceder cinco anos.
 
 4. Sem prejuízo do n.º 1, caso o administrador de um índice de referência crítico seja objeto de liquidação devido a um processo de insolvência, a autoridade competente deve avaliar se e como é que o índice de referência crítico pode ser transferido para outro administrador ou deixar de ser elaborado de forma ordenada, tendo em conta o procedimento previsto no artigo 28.º, n.º 1.

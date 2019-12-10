@@ -20,7 +20,7 @@ c) Determinar a forma e o prazo do fornecimento dos dados de cálculo, sem impor
 
 d) Exigir que o administrador altere a metodologia, o código de conduta a que se refere o artigo 15.º ou outras regras do índice de referência crítico.
 
-O prazo máximo para as contribuições obrigatórias nos termos das alíneas a) e b) do primeiro parágrafo não pode exceder 24 meses no total.
+O prazo máximo para as contribuições obrigatórias nos termos do primeiro parágrafo, alíneas a) e b), não pode exceder cinco anos.
 
 7. Para efeitos do n.º 6, as entidades supervisionadas que devem ser instadas a fornecer dados de cálculo são selecionadas pela autoridade competente do administrador, em estreita colaboração com as autoridades competentes das entidades supervisionadas, com base na dimensão da participação real e potencial da entidade supervisionada no mercado que o índice de referência pretende aferir.
 
@@ -28,7 +28,7 @@ O prazo máximo para as contribuições obrigatórias nos termos das alíneas a)
 
 9. Até ao termo do prazo referido no n.º 6, primeiro parágrafo, alínea a), a autoridade competente do administrador procede à revisão das medidas tomadas nos termos do n.º 6. A autoridade competente do administrador revoga qualquer dessas medidas se considerar que:
 
-a) É provável que os fornecedores continuem a fornecer dados de cálculo durante pelo menos um ano em caso de revogação da medida, o que deve ser demonstrado, pelo menos, por: i) um compromisso escrito assumido pelos fornecedores com o administrador e com as autoridades competentes de continuar a fornecer dados de cálculo para o índice de referência crítico durante pelo menos um ano em caso de revogação da medida, ii) um relatório escrito do administrador dirigido à autoridade competente que apresente provas da sua avaliação de que a viabilidade continuada do índice de referência crítico pode ser assegurada após a revogação da contribuição obrigatória;
+a) É provável que os fornecedores continuem a fornecer dados de cálculo durante pelo menos um ano em caso de revogação da medida, o que deve ser demonstrado, pelo menos, por:
 
 i) um compromisso escrito assumido pelos fornecedores com o administrador e com as autoridades competentes de continuar a fornecer dados de cálculo para o índice de referência crítico durante pelo menos um ano em caso de revogação da medida,
 
@@ -40,7 +40,7 @@ c) Está disponível um índice de referência substituto aceitável e que os ut
 
 d) Não é possível identificar fornecedores alternativos adequados e a cessação das contribuições das entidades supervisionadas relevantes fragilizaria de tal modo o índice de referência que exigiria a sua cessação.
 
-10. Caso a elaboração de um índice de referência crítico deva cessar, cada fornecedor supervisionado para esse índice de referência continua a fornecer dados de cálculo durante um prazo determinado pela autoridade competente, o qual não pode exceder o prazo máximo de 24 meses previsto no n.º 6, segundo parágrafo.
+10. Caso a elaboração de um índice de referência crítico deva cessar, cada fornecedor supervisionado para esse índice de referência continua a fornecer dados de cálculo durante um prazo determinado pela autoridade competente, o qual não pode exceder o prazo máximo de cinco anos previsto no n.º 6, segundo parágrafo.
 
 11. Caso um dos fornecedores deixe de cumprir os requisitos previstos no n.º 6, o administrador notifica a autoridade competente relevante logo que seja razoavelmente possível fazê-lo.
 

@@ -2,7 +2,7 @@
 
 1. A elaboração de um índice de referência deve ser regida pelos seguintes requisitos no que se refere aos seus dados de cálculo:
 
-a) Os dados de cálculo devem ser suficientes para representar, com precisão e fiabilidade, a realidade de mercado ou a realidade económica que o índice de referência pretende aferir. Os dados de cálculo devem ser dados de transações, se disponíveis e adequados. Caso os dados de transações não sejam suficientes ou adequados para representar, com precisão e fiabilidade, a realidade de mercado ou a realidade económica que o índice de referência pretende aferir, podem utilizar-se dados de cálculo que não sejam dados de transações, incluindo preços estimados, ofertas de preço e ofertas de preço comprometidas, ou outros valores;
+a) Os dados de cálculo devem ser suficientes para representar, com precisão e fiabilidade, a realidade de mercado ou a realidade económica que o índice de referência pretende aferir.
 
 b) Os dados de cálculo referidos na alínea a) devem ser verificáveis;
 

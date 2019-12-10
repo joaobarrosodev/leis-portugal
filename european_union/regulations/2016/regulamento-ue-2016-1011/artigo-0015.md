@@ -10,7 +10,7 @@ b) A identificação das pessoas que podem fornecer dados de cálculo ao adminis
 
 c) As políticas destinadas a assegurar que os fornecedores forneçam todos os dados de cálculo relevantes;
 
-d) Os sistemas e controlos que o fornecedor é obrigado a estabelecer, incluindo: i) os procedimentos para fornecer dados de cálculo, incluindo requisitos para o fornecedor especificar se os dados de cálculo são dados de transações e se estão em conformidade com os requisitos do administrador, ii) as políticas relativas ao exercício de poderes discricionários no fornecimento de dados de cálculo, iii) os requisitos relativos à validação dos dados de cálculo antes de estes serem fornecidos ao administrador, iv) as políticas de conservação dos registos, v) os requisitos de comunicação relativos a dados de cálculo suspeitos, vi) os requisitos relativos à gestão de conflitos de interesses.
+d) Os sistemas e controlos que o fornecedor é obrigado a estabelecer, incluindo:
 
 i) os procedimentos para fornecer dados de cálculo, incluindo requisitos para o fornecedor especificar se os dados de cálculo são dados de transações e se estão em conformidade com os requisitos do administrador,
 

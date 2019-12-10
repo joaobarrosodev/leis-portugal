@@ -16,7 +16,7 @@ Para efeitos de aplicação da alínea a), ao avaliar se a elaboração do índi
 
 4. Um índice de referência validado ou uma família de índices de referência validada devem ser considerados como um índice de referência ou uma família de índices de referência elaborados pelo administrador de validação ou por outra entidade supervisionada. O administrador de validação ou outra entidade supervisionada não devem utilizar a validação para evitar o cumprimento dos requisitos do presente regulamento.
 
-5. O administrador ou outra entidade supervisionada que procedeu à validação de um índice de referência ou de uma família de índices de referência elaborados num país terceiro ser ficar totalmente responsável por esse índice de referência ou por essa família de índices de referência e pelo cumprimento das obrigações estabelecidas no presente regulamento.
+5. O administrador ou outra entidade supervisionada que tenha procedido à validação de um índice de referência ou de uma família de índices de referência elaborados num país terceiro permanece totalmente responsável por esse índice de referência ou por essa família de índices de referência e pelo cumprimento das obrigações estabelecidas no presente regulamento.
 
 6. Caso a autoridade competente do administrador de validação ou outra entidade supervisionada tenha motivos bem fundamentados para considerar que as condições estabelecidas no n.º 1 do presente artigo deixaram de estar preenchidas, deve dispor de poderes para requerer ao administrador de validação ou a outra entidade supervisionada que suspenda a validação e deve informar a ESMA desse facto. O artigo 28.º é aplicável em caso de cessação da validação.
 

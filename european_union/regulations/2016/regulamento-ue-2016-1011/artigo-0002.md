@@ -16,7 +16,7 @@ e) À imprensa, aos outros meios de comunicação social e aos jornalistas, quan
 
 f) Às pessoas singulares ou coletivas que concedem ou prometem conceder um crédito no âmbito da sua atividade comercial, empresarial ou profissional, quando apenas publicam ou colocam à disposição do público as suas próprias taxas devedoras fixas ou variáveis, estabelecidas por decisões internas e aplicáveis apenas aos contratos por si celebrados, ou por uma empresa do mesmo grupo, com os seus respetivos clientes;
 
-g) Aos índices de referência de mercadorias baseados em informações transmitidas por fornecedores que sejam, na sua maioria, entidades não supervisionadas; e que preencham cumulativamente as seguintes condições: i) são referenciados por instrumentos financeiros cuja admissão à negociação tenha sido pedida numa única plataforma de negociação, na aceção do artigo 4.º, n.º 1, ponto 24, da Diretiva 2014/65/UE, ou que tenham sido negociados apenas numa dessas plataformas de negociação; ii) o valor nocional total dos instrumentos financeiros que os referenciam não excede 100 milhões de EUR;
+g) Aos índices de referência de mercadorias baseados em informações transmitidas por fornecedores que sejam, na sua maioria, entidades não supervisionadas; e que preencham cumulativamente as seguintes condições:
 
 i) são referenciados por instrumentos financeiros cuja admissão à negociação tenha sido pedida numa única plataforma de negociação, na aceção do artigo 4.º, n.º 1, ponto 24, da Diretiva 2014/65/UE, ou que tenham sido negociados apenas numa dessas plataformas de negociação;
 

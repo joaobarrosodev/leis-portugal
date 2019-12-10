@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-06-29 | Regulamento (UE) 2016/1011 do Parlamento Europeu e do Conselho, de 8 de junho de 2016 |
+| 2019-12-10 | REGULAMENTO (UE) 2019/2089 |
