@@ -1,7 +1,0 @@
-###### Artigo 5.º-A — Coordenação permanente
-
-1. A fim de exercer as suas funções em casos de urgência, a Eurojust estabelece uma coordenação permanente (CP), com capacidade para receber e tratar em qualquer altura os pedidos que lhe são apresentados. A CP deve ser contactável, através de um ponto de contacto CP único localizado na Eurojust, 24 horas por dia/7 dias por semana.
-
-2. A CP é constituída por um representante de cada Estado-Membro (representante CP), que pode ser o membro nacional, o seu adjunto ou um assistente autorizado a substituir o membro nacional. O representante CP deve poder agir 24 horas por dia/7 dias por semana.
-
-3. Sempre que seja necessário, em casos urgentes, executar um pedido de cooperação judiciária ou uma decisão nesta matéria, nomeadamente no que se refere aos instrumentos que aplicam o princípio do reconhecimento mútuo, num ou em vários Estados-Membros, a autoridade competente requerente ou emissora pode transmiti-lo à CP. O ponto de contacto CP transmite-o imediatamente ao representante CP do Estado-Membro de onde provém o pedido e, se expressamente solicitado pela autoridade transmissora ou emissora, aos representantes CP dos Estados-Membros em cujo território o pedido deva ser executado. Estes representantes CP actuam sem demora, para dar execução ao pedido no seu Estado-Membro, exercendo as funções e as competências que lhes são conferidas conforme se refere no artigo 6.º e nos artigos 9.º-A a 9.º-F.

@@ -1,3 +1,0 @@
-###### Artigo 8.º — Seguimento dos pedidos e pareceres da Eurojust
-
-Se decidirem não aceder ao pedido a que se refere a alínea a) do n.º 1 do artigo 6.º ou a alínea a) do n.º 1 do artigo 7.º, ou decidirem não seguir o parecer escrito a que se referem os n.^os^ 2 e 3 do artigo 7.º, as autoridades competentes do Estado-Membro em causa informam a Eurojust da sua decisão e das razões que a determinaram. Quando não for possível justificar a recusa de aceder a um pedido porque fazê-lo afectaria interesses essenciais de segurança nacional ou poria em risco a segurança de pessoas, as autoridades competentes dos Estados-Membros podem aduzir razões operacionais.

@@ -1,3 +1,0 @@
-###### Artigo 37.º — Regulamento Financeiro aplicável ao orçamento
-
-1. Após consulta à Comissão, o Colégio aprova por unanimidade a regulamentação financeira aplicável ao orçamento da Eurojust. Esta regulamentação só poderá divergir do disposto no Regulamento (CE, Euratom) n.º 2343/2002 da Comissão, de 19 de Novembro de 2002, que institui o Regulamento Financeiro-Quadro dos organismos referidos no artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^21^](http://publications.europa.eu/resource/cellar/7c677f7e-13ee-440a-ab8f-eb0c1440e7de.0018.03/DOC_1#E0022)), se as exigências específicas do funcionamento da Eurojust requererem e com o acordo prévio da Comissão.
