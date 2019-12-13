@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Prova](artigo-0004.md)
 
+[Artigo 4.º-A — Solicitadores no exercício do mandato forense](artigo-0004-a.md)
+
 [Artigo 5.º — Disposição final](artigo-0005.md)
 
 [Assinatura](assinatura.md)
