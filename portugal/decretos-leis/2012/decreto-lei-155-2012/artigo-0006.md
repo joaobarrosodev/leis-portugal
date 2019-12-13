@@ -2,12 +2,18 @@
 
 1 - O registo de marca, de recompensa, de logótipo ou de firma ou denominação social é nulo quando, na sua concessão, tenha sido infringido o disposto no artigo anterior.
 
-2 - A nulidade é invocável a todo o tempo pelo COP e pelo Ministério Público.
+2 - A nulidade é invocável a todo o tempo pelo Ministério Público e:
 
-3 - A nulidade tem de ser judicialmente declarada.
+a) Pelo COP, no que respeita às propriedades olímpicas e equiparadas;
 
-4 - Têm legitimidade para intentar a ação de declaração de nulidade o Ministério Público ou o COP, devendo ser citado o titular do direito registado contra quem a ação é intentada.
+b) Pelo CPP, no que respeita às propriedades paralímpicas e equiparadas.
 
-5 - Logo que transite em julgado, a secretaria do tribunal remete ao INPI, I. P., ou ao Registo Nacional de Pessoas Coletivas, sempre que possível por transmissão eletrónica de dados, cópia datilografada da decisão, ou em suporte considerado adequado, para efeitos de publicação do respetivo texto e correspondente aviso no Boletim da Propriedade Industrial, bem como do respetivo averbamento no título de registo ou inscrição no Ficheiro Nacional de Pessoas Coletivas.
+3 - A nulidade decorrente da infração ao disposto no n.º 1 do artigo anterior é declarada pelo INPI, I. P., sem prejuízo do disposto no artigo 34.º do Código da Propriedade Industrial, devendo ser notificados ou citados, para além do titular do direito registado, todos os que, à data da publicação do averbamento previsto na alínea d) do n.º 1 do artigo 29.º do Código da Propriedade Industrial, tenham requerido o averbamento de direitos derivados no INPI, I. P.
 
-6 - Sempre que sejam intentadas as ações referidas no presente artigo, o tribunal deve comunicar esse facto ao INPI, I. P., ou ao Registo Nacional de Pessoas Coletivas, se possível por transmissão eletrónica de dados, para efeito do respetivo averbamento ou inscrição.
+4 - A nulidade resultante da infração ao disposto no n.º 2 do artigo anterior tem de ser judicialmente declarada.
+
+5 - Têm legitimidade para intentar a ação de declaração de nulidade prevista no número anterior o Ministério Público e o COP ou o CPP, nos termos do n.º 2, devendo ser citado o titular do direito registado contra quem a ação é intentada.
+
+6 - As ações e decisões finais transitadas em julgado previstas no presente artigo, quando referentes a firmas e denominações, são comunicadas pelo tribunal ao Instituto dos Registos e Notariado, sempre que possível por transmissão eletrónica de dados, para efeitos do respetivo averbamento de registo ou inscrição no Ficheiro Central de Pessoas Coletivas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2019 - Diário da República n.º 239/2019, Série I de 2019-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2019-127145521), em vigor a partir de 2019-12-13

@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Propriedades olímpicas e equiparadas](artigo-0002.md)
 
+[Artigo 2.º-A — Propriedades paralímpicas e equiparadas](artigo-0002-a.md)
+
 [Artigo 3.º — Titular do direito](artigo-0003.md)
 
 [Artigo 4.º — Proibições](artigo-0004.md)
@@ -26,8 +28,10 @@
 
 [Artigo 12.º — Apreensão de objetos, materiais e instrumentos](artigo-0012.md)
 
-[Artigo 13.º — Garantia do respeito pelos direitos de propriedade industrial](artigo-0013.md)
+[Artigo 13.º — Garantia de respeito pelos direitos de propriedade industrial e pelos segredos comerciais](artigo-0013.md)
 
 [Artigo 14.º — Norma revogatória](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)

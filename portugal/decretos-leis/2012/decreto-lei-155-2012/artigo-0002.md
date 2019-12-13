@@ -12,6 +12,8 @@ d) Bandeira olímpica, a bandeira que representa o símbolo olímpico sobre fund
 
 e) Hino olímpico, a obra musical denominada «Hino Olímpico», composta por Spiro Samara.
 
-2 - São equiparadas às propriedades olímpicas as expressões «Jogos Olímpicos», «Jogos Paralímpicos», «Olimpíadas» e quaisquer outras semelhantes ou derivadas destas, bem como o logótipo oficial do Comité Olímpico de Portugal (COP), e outras denominações devidamente registadas no Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.)
+2 - São equiparadas às propriedades olímpicas as expressões 'Jogos Olímpicos', 'Olimpíadas' e quaisquer outras semelhantes ou derivadas destas, bem como o logótipo oficial do Comité Olímpico de Portugal (COP), e outros sinais distintivos ou desenhos ou modelos devidamente registados no Instituto Nacional da Propriedade Industrial, I. P. (INPI, I. P.)
 
-3 - As propriedades olímpicas previstas nos números anteriores constituem sinais com elevado valor simbólico, nos termos e para os efeitos previstos na alínea b) do n.º 4 do artigo 238.º do Código da Propriedade Industrial.
+3 - As propriedades olímpicas previstas nos números anteriores constituem sinais com elevado valor simbólico, nos termos e para os efeitos previstos na alínea b) do n.º 3 do artigo 231.º e na alínea b) do n.º 1 do artigo 192.º, ambos do Código da Propriedade Industrial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2019 - Diário da República n.º 239/2019, Série I de 2019-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2019-127145521), em vigor a partir de 2019-12-13

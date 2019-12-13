@@ -2,4 +2,6 @@
 
 1 - Para a ação prevista no artigo anterior é competente o Tribunal da Propriedade Intelectual.
 
-2 - Para os efeitos previstos nos artigos 80.º a 92.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=2002&id=302R0006" title="Link para Regulamento da Comunidade Europeia">6/2002</a>, do Conselho, de 12 de dezembro de 2001, e nos artigos 91.º a 101.º do Regulamento (CE) n.º <a href="eurlex.asp?ano=1994&id=394R0040" title="Link para Regulamento da Comunidade Europeia">40/94</a>, do Conselho, de 20 de dezembro de 1993, são territorialmente competentes o Tribunal da Propriedade Intelectual e o Tribunal da Relação de Lisboa, em primeira e segunda instâncias, respetivamente.
+2 - Para os efeitos previstos nos artigos 80.º a 92.º do Regulamento (CE) n.º 6/2002, do Conselho, de 12 de dezembro de 2001, e nos artigos 123.º a 133.º do Regulamento (UE) 2017/1001, do Parlamento Europeu e do Conselho, de 14 de junho de 2017, são territorialmente competentes o Tribunal da Propriedade Intelectual e o Tribunal da Relação de Lisboa, em primeira e segunda instâncias, respetivamente.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 171/2019 - Diário da República n.º 239/2019, Série I de 2019-12-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/171-2019-127145521), em vigor a partir de 2019-12-13
