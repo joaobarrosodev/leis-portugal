@@ -8,4 +8,4 @@ A fim de ter em conta os compromissos internacionais, ou os novos métodos ou ma
 
 3. O presente regulamento não prejudica a aplicação de outras disposições específicas da União relativas à colocação dos produtos no mercado, e em especial à organização comum de mercado única e à rotulagem de alimentos.
 
-4. A Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^21^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#E0021)) não se aplica aos regimes de qualidade estabelecidos no presente regulamento.
+4. A Diretiva 98/34/CE do Parlamento Europeu e do Conselho, de 22 de junho de 1998, relativa a um procedimento de informação no domínio das normas e regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([^1^](http://publications.europa.eu/resource/cellar/a50ada14-226e-11ea-af81-01aa75ed71a1.0020.03/DOC_1#E0001)) não se aplica aos regimes de qualidade estabelecidos no presente regulamento.

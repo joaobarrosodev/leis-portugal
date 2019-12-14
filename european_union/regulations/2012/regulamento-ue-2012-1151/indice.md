@@ -96,13 +96,13 @@
 
 [Artigo 35.º — Âmbito de aplicação](artigo-0035.md)
 
-[Artigo 36.º — Designação da autoridade competente](artigo-0036.md)
+[Artigo 36.º](artigo-0036.md)
+
+[Conteúdo dos controlos oficiais](conteudo-dos-controlos-oficiais.md)
 
 [Artigo 37.º — Verificação da conformidade com o caderno de especificações do produto](artigo-0037.md)
 
-[Artigo 38.º — Fiscalização da utilização da denominação no mercado](artigo-0038.md)
-
-[Artigo 39.º — Delegação nos organismos de controlo por parte das autoridades competentes](artigo-0039.md)
+[Artigo 39.º — Organismos delegados que realizam controlos em países terceiros](artigo-0039.md)
 
 [Artigo 40.º — Planeamento e comunicação das atividades de controlo](artigo-0040.md)
 
@@ -180,46 +180,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0001)) JO C 218 de 23.7.2011, p. 114.
+> ([^1^](http://publications.europa.eu/resource/cellar/a50ada14-226e-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 204 de 21.7.1998, p. 37.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0002)) JO C 192 de 1.7.2011, p. 28.
+> ([^2^](http://publications.europa.eu/resource/cellar/a50ada14-226e-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0002)) JO L 78 de 24.3.2009, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0003)) Posição do Parlamento Europeu de 13 de setembro de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 13 de novembro de 2012.
-
-> ([^4^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0004)) JO L 149 de 14.6.1991, p. 1.
-
-> ([^5^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0005)) JO L 10 de 12.1.2002, p. 47.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0006)) JO L 42 de 14.2.2006, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0007)) JO L 93 de 31.3.2006, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0008)) JO L 93 de 31.3.2006, p. 12.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0009)) JO L 299 de 16.11.2007, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0010)) JO L 189 de 20.7.2007, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0011)) JO L 39 de 13.2.2008, p. 16.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0012)) JO L 109 de 6.5.2000, p. 29.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0013)) JO L 208 de 24.7.1992, p. 1.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0014)) JO L 299 de 8.11.2008, p. 25.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0015)) JO L 160 de 26.6.1999, p. 80.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0016)) JO L 165 de 30.4.2004, p. 1.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0017)) JO L 218 de 13.8.2008, p. 30.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0018)) JO L 277 de 21.10.2005, p. 1.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0019)) JO L 209 de 11.8.2005, p. 1.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0020)) JO L 55 de 28.2.2011, p. 13.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0021)) JO L 204 de 21.7.1998, p. 37.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/a59c70be-8085-4571-9265-6b3b47fc2aab.0011.03/DOC_2#src.E0022)) JO L 78 de 24.3.2009, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/a50ada14-226e-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ( [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) JO L 95 de 7.4.2017, p. 1**◄**).

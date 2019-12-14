@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2012-12-14 | Regulamento (UE) n. ° 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012 |
 | 2013-01-03 | leis-portugal (ato por identificar) |
+| 2019-12-14 | REGULAMENTO (UE) 2017/625 |
