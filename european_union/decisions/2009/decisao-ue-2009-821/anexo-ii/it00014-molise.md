@@ -1,3 +1,0 @@
-### IT00014 MOLISE
-
-IT00314 A.S.R.E.M.

@@ -34,3 +34,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-03-02 | DECISÃO DE EXECUÇÃO (UE) 2018/313 |
 | 2019-10-08 | DECISÃO DE EXECUÇÃO (UE) 2018/719 e mais 2 atos |
 | 2019-12-02 | DECISÃO DE EXECUÇÃO (UE) 2019/2001 |
+| 2019-12-14 | leis-portugal (ato por identificar) |
