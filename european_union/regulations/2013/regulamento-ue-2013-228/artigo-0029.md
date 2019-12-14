@@ -4,7 +4,7 @@
 
 a) Do código NC 2401; e
 
-b) Das subposições: — 2401 10 Tabaco não manufaturado não destalado, — 2401 20 Tabaco não manufaturado, total ou parcialmente destalado, — ex 2401 20 Capas exteriores para charutos apresentados em suportes, em bobinas, destinadas ao fabrico de tabacos, — 2401 30 Desperdícios de tabaco, — ex 2402 10 Charutos inacabados sem invólucro, — ex 2403 10 Tabaco cortado (misturas definitivas de tabaco utilizadas no fabrico de cigarros, cigarrilhas e charutos), — ex 2403 91 Tabaco «homogeneizado» ou «reconstituído», mesmo em forma de folhas ou de bandas, — ex 2403 99 Tabaco expandido.
+b) Das subposições:
 
 — 2401 10 Tabaco não manufaturado não destalado,
 

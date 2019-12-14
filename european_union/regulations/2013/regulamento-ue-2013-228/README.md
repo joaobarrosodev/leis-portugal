@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2013-03-20 | Regulamento (UE) n. ° 228/2013 do Parlamento Europeu e do Conselho, de 13 de março de 2013 |
+| 2019-12-14 | REGULAMENTO (UE) 2016/2031 |

@@ -104,34 +104,24 @@
 
 [Artigo 37.º — Entrada em vigor](artigo-0037.md)
 
+[ANEXO](anexo/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc1-L_2013078PT.01002301-E0001) [JO C 107 de 6.4.2011, p. 33](http://publications.europa.eu/resource/oj/JOC_2011_107_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO L 155 de 18.6.2009, p. 30.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc2-L_2013078PT.01002301-E0002) Posição do Parlamento Europeu de 5 de fevereiro de 2013 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 25 de fevereiro de 2013.
+> ([^2^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0002)) JO L 256 de 7.9.1987, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc3-L_2013078PT.01002301-E0003) [JO L 42 de 14.2.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_042_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0003)) JO L 114 de 26.4.2008, p. 3.
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc4-L_2013078PT.01002301-E0004) [JO L 299 de 16.11.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_299_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0004)) JO L 316 de 2.12.2009, p. 65.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc5-L_2013078PT.01002301-E0005) [JO L 277 de 21.10.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_277_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0005)) JO L 214 de 4.8.2006, p. 7.
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc6-L_2013078PT.01002301-E0006) [JO L 30 de 31.1.2009, p. 16](http://publications.europa.eu/resource/oj/JOL_2009_030_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0006)) JO L 169 de 10.7.2000, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc7-L_2013078PT.01002301-E0007) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (UE) n.º 652/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece disposições para a gestão das despesas relacionadas com a cadeia alimentar, a saúde e o bem-estar animal, a fitossanidade e o material de reprodução vegetal, que altera as Diretivas 98/56/CE, 2000/29/CE e 2008/90/CE do Conselho, os Regulamentos (CE) n.º 178/2002, (CE) n.º 882/2004 e (CE) n.º 396/2005 do Parlamento Europeu e do Conselho, a Diretiva 2009/128/CE do Parlamento Europeu e do Conselho e o Regulamento (CE) n.º 1107/2009 do Parlamento Europeu e do Conselho e que revoga as Decisões 66/399/CEE, 76/894/CEE e 2009/470/CE do Conselho (JO L 189 de 27.6.2014, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc8-L_2013078PT.01002301-E0008) [JO L 155 de 18.6.2009, p. 30](http://publications.europa.eu/resource/oj/JOL_2009_155_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0008)) JO L 209 de 11.8.2005, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc9-L_2013078PT.01002301-E0009) [JO L 256 de 7.9.1987, p. 1](http://publications.europa.eu/resource/oj/JOL_1987_256_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc10-L_2013078PT.01002301-E0010) [JO L 114 de 26.4.2008, p. 3](http://publications.europa.eu/resource/oj/JOL_2008_114_R_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc11-L_2013078PT.01002301-E0011) [JO L 316 de 2.12.2009, p. 65](http://publications.europa.eu/resource/oj/JOL_2009_316_R_TOC).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc12-L_2013078PT.01002301-E0012) [JO L 214 de 4.8.2006, p. 7](http://publications.europa.eu/resource/oj/JOL_2006_214_R_TOC).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc13-L_2013078PT.01002301-E0013) [JO L 169 de 10.7.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_169_R_TOC).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc14-L_2013078PT.01002301-E0014) [JO L 209 de 11.8.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_209_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/37d6d3a5-916b-11e2-b5c3-01aa75ed71a1.0019.04/DOC_1#ntc15-L_2013078PT.01002301-E0015) [JO L 340 de 9.12.1976, p. 25](http://publications.europa.eu/resource/oj/JOL_1976_340_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/974e4c33-226a-11ea-af81-01aa75ed71a1.0020.03/DOC_1#src.E0009)) JO L 340 de 9.12.1976, p. 25.
