@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-06-05 | leis-portugal (ato por identificar) |
 | 2014-01-01 | REGULAMENTO (CE) N. o 806/2003 e mais 1 ato |
+| 2019-12-14 | REGULAMENTO (UE) 2017/625 |
