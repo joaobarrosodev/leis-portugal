@@ -10,9 +10,9 @@ b) A explorações em que apenas existam núcleos de reprodução;
 
 c) A centros de incubação;
 
-d) À produção extensiva em interior, à produção em semiliberdade, à produção tradicional ao ar livre, nem à produção em liberdade, referidas nas alíneas b), c), d) e e) do anexo IV do Regulamento (CEE) n.º 1538/91 da Comissão, de 5 de Junho de 1991, que estatui regras de execução do Regulamento (CEE) n.º 1906/90 que estabelece normas de comercialização para as aves de capoeira [([^10])](http://publications.europa.eu/resource/cellar/d6db5ca1-1935-47cc-82e2-e16d3f84f4ed.0018.03/DOC_1#ntr10-L_2007182PT.01001901-E0010), nem
+d) À produção extensiva em interior, à produção em semiliberdade, à produção tradicional ao ar livre, nem à produção em liberdade, referidas nas alíneas b), c), d) e e) do anexo IV do Regulamento (CEE) n.º 1538/91 da Comissão, de 5 de Junho de 1991, que estatui regras de execução do Regulamento (CEE) n.º 1906/90 que estabelece normas de comercialização para as aves de capoeira ([^1^](http://publications.europa.eu/resource/cellar/fa6a2e9f-27e8-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0001)), nem
 
-e) À criação de frangos com métodos biológicos, em conformidade com o Regulamento (CEE) n.º 2092/91 do Conselho, de 24 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios [([^11])](http://publications.europa.eu/resource/cellar/d6db5ca1-1935-47cc-82e2-e16d3f84f4ed.0018.03/DOC_1#ntr11-L_2007182PT.01001901-E0011).
+e) À criação de frangos com métodos biológicos, em conformidade com o Regulamento (CEE) n.º 2092/91 do Conselho, de 24 de Junho de 1991, relativo ao modo de produção biológico de produtos agrícolas e à sua indicação nos produtos agrícolas e nos géneros alimentícios ([^2^](http://publications.europa.eu/resource/cellar/fa6a2e9f-27e8-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0002)).
 
 2. A directiva aplica-se aos núcleos de criação nas explorações que dispõem de núcleos de reprodução e de núcleos de criação.
 

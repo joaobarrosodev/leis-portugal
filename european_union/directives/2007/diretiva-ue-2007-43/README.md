@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-07-12 | Directiva 2007/43/CE do Conselho, de 28 de Junho de 2007 |
+| 2019-12-14 | REGULAMENTO (UE) 2017/625 |

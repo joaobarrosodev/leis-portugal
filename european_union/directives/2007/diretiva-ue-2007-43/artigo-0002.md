@@ -6,9 +6,9 @@ a) «Proprietário»: a ou as pessoas, singulares ou colectivas, que têm a prop
 
 b) «Detentor»: qualquer pessoa singular ou colectiva que tem a responsabilidade ou o encargo de prover à manutenção dos frangos, por contrato ou obrigação legal, numa base permanente ou temporária;
 
-c) «Autoridade competente»: a autoridade central de um Estado-Membro competente para efectuar controlos do bem-estar dos animais e controlos veterinários e zootécnicos, ou qualquer outra autoridade a quem tenha sido atribuída essa competência, seja a nível regional ou local, ou a outro nível;
+c) «Autoridades competentes» as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/fa6a2e9f-27e8-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0003));
 
-d) «Veterinário oficial»: um veterinário habilitado, em conformidade com o anexo I, secção III, capítulo IV, título A do Regulamento (CE) n.º 854/2004, a actuar nessa qualidade e nomeado pela autoridade competente;
+d) «Veterinário oficial» um veterinário oficial na aceção do artigo 3.º, ponto 32, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**;
 
 e) «Frango de carne»: um animal da espécie *Gallus gallus* destinado à produção de carne;
 
