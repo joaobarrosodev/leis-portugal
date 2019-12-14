@@ -1,5 +1,0 @@
-###### Artigo 13.º
-
-De acordo com o procedimento previsto no artigo 23.º e com base nos planos previstos no segundo parágrafo, a Comissão adoptará as regras aplicáveis às importações de animais para abate destinados ao consumo local bem como animais de criação e de rendimento, em determinadas partes dos territórios a que se refere o anexo I da Directiva 90/675/CEE, para ter em conta as características naturais específicas destas e, nomeadamente, o seu afastamento relativamente à parte continental do território da Comunidade.
-
-Para esse efeito, os Estados-membros apresentarão à Comissão, em 31 de Dezembro de 1991, um plano que indique as modalidades de execução dos controlos a efectuar aquando da importação para essas regiões de animais provenientes de países terceiros. Esses planos deverão especificar os controlos que permitam evitar que os animais introduzidos nesses territórios ou os produtos deles provenientes não sejam em caso algum reexpedidos para o resto do território da Comunidade.
