@@ -1,11 +1,7 @@
-###### Artigo 6º
+###### Artigo 6.º
 
-1. Os Estados-membros assegurarão que a autoridade competente efectue inspecções a fim de garantir a observância da presente directiva. Essas inspecções podem ser efectuadas em simultâneo com controlos realizados para outros fins.
+2. Os Estados-Membros apresentam à Comissão, até 31 de agosto de cada ano, um relatório anual sobre as inspeções realizadas no ano anterior pela autoridade competente para verificar o cumprimento dos requisitos da presente diretiva. O relatório é acompanhado por uma análise das constatações de incumprimento mais graves e um plano de ação nacional destinado a evitar ou reduzir a sua ocorrência nos anos seguintes. A Comissão apresenta um resumo desses relatórios aos Estados-Membros.
 
-2. A contar de data a determinar nos termos do nº 3, os Estados-membros apresentarão à Comissão um relatório sobre as inspecções referidas no nº 1. A Comissão apresentará um resumo desses relatórios ao Comité veterinário permanente.
+3. Antes de 1 de Julho de 1999, e nos termos do artigo 9.º, a Comissão apresentará propostas destinadas a harmonizar:
 
-3. Antes de 1 de Julho de 1999, e nos termos do artigo 9º, a Comissão apresentará propostas destinadas a harmonizar:
-
-a) As inspecções necessárias ao abrigo do nº 1;
-
-b) A forma, o conteúdo e a frequência de apresentação dos relatórios referidos no nº 2.
+b) A forma, o conteúdo e a frequência de apresentação dos relatórios referidos no n.º 2.

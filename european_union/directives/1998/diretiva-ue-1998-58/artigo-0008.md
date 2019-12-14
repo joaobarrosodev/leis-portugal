@@ -8,6 +8,4 @@
 
 — a questão de se saber em que medida os objectivos da Comunidade em matéria de bem estar dos animais podem ser comprometidos pela concorrência de países terceiros que não aplicam normas equivalentes.
 
-2. O relatório referido no n.o 1 será acompanhado das propostas necessárias, a fim de eliminar distorções de concorrência.
-
-[▼M1](http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=CELEX:32003R0806:PT:NOT)
+2. O relatório referido no n.º 1 será acompanhado das propostas necessárias, a fim de eliminar distorções de concorrência.
