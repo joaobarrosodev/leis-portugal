@@ -1,0 +1,7 @@
+###### Artigo 32.º — Disposições transitórias para unidades comerciais
+
+1. Os operadores comerciais que mantenham unidades de espécimes de espécies exóticas invasoras adquiridos antes da sua inscrição na lista da União ficam autorizados, por um período máximo de dois anos após a inscrição da espécie nessa lista, a manter e transportar espécimes vivos, ou partes reprodutíveis dessas espécies, para venda ou doação destinadas aos estabelecimentos de investigação ou de conservação *ex situ* e às atividades medicinais referidas no artigo 8.º, desde que os espécimes sejam mantidos ou transportados em espaços confinados e sejam aplicadas as medidas apropriadas para que a sua reprodução ou fuga não seja possível, ou para abater ou eutanasiar esses espécimes a fim de escoar as suas unidades.
+
+2. A venda ou a cedência de espécimes vivos a utilizadores não comerciais é autorizada durante um ano após a inscrição da espécie na lista da União desde que os espécimes sejam mantidos e transportados em espaços confinados e sejam aplicadas as medidas apropriadas para que a sua reprodução ou fuga não seja possível.
+
+3. Caso tenha sido emitida uma licença nos termos do artigo 6.º do Regulamento (CE) n.º 708/2007 para uma espécie de aquicultura que seja posteriormente incluída na lista da União e a duração da licença exceder o período referido no n.º 1 do presente artigo, o Estado-Membro retira a licença ao abrigo do artigo 12.º do Regulamento (CE) n.º 708/2007 até ao termo do período referido no n.º 1 do presente artigo.
