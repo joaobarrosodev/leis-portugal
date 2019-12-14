@@ -24,7 +24,7 @@ b) Equídeos;
 
 9. «Animais aquáticos», os animais na acepção da alínea e) do n.º 1 do artigo 3.º da Directiva 2006/88/CE;
 
-10. «Autoridade competente», a autoridade central de um Estado-Membro competente para assegurar o respeito dos requisitos do presente regulamento ou qualquer autoridade em quem essa competência tenha sido delegada; inclui também, se for caso disso, a autoridade correspondente de um país terceiro;
+10. «Autoridades competentes», as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/00afcf80-27e4-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 11. «Operador», a pessoa singular ou colectiva que possua um subproduto animal ou produto derivado sob seu controlo real, incluindo transportadores, comerciantes e utilizadores;
 
@@ -34,7 +34,7 @@ b) Equídeos;
 
 14. «Colocação no mercado», qualquer operação que tenha por objectivo vender a terceiros, na Comunidade, subprodutos animais, ou produtos derivados, ou qualquer outra forma de fornecimento a terceiros, a título gratuito ou oneroso, ou de armazenamento com vista ao fornecimento a terceiros;
 
-15. «Trânsito», movimento através da Comunidade a partir do território de um país terceiro para o território de outro país terceiro, por via não marítima ou aérea;
+15. «Trânsito», o trânsito na aceção do artigo 3.º, ponto 44, do Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (EU) 2017/625**◄**;
 
 16. «Exportação», movimento da Comunidade para um país terceiro;
 
