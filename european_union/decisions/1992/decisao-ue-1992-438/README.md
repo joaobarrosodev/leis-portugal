@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1992-08-25 | eu:celex:31992D0438:por |
 | 2003-06-05 | leis-portugal (ato por identificar) |
 | 2009-06-18 | REGULAMENTO (CE) N. o 806/2003 e mais 2 atos |
+| 2019-12-14 | leis-portugal (ato por identificar) |
