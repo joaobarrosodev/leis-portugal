@@ -968,8 +968,6 @@
 
 [Artigo 280.º — Estados-Membros, zonas e compartimentos indemnes de doença existentes e programas de erradicação e vigilância existentes nos Estados-Membros](artigo-0280.md)
 
-[Artigo 281.º — Relação com atos relativos aos controlos oficiais](artigo-0281.md)
-
 [Artigo 282.º — Avaliação](artigo-0282.md)
 
 [Artigo 283.º — Entrada em vigor e aplicação](artigo-0283.md)
@@ -978,9 +976,9 @@
 
 ### ESPÉCIES DE ANIMAIS DE COMPANHIA
 
-[PARTE A](anexo-i/parte-a.md)
+#### PARTE A
 
-[PARTE B](anexo-i/parte-b.md)
+#### PARTE B
 
 ## ANEXO II
 
@@ -1080,22 +1078,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0001)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
+> ([^1^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0001)) Regulamento [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ( [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) JO L 95 de 7.4.2017, p. 1**◄**).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0002)) Regulamento (CE) n.º 338/97 do Conselho, de 9 de dezembro de 1996, relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio (JO L 61 de 3.3.1997, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0002)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0003)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
+> ([^3^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0003)) Regulamento (CE) n.º 338/97 do Conselho, de 9 de dezembro de 1996, relativo à proteção de espécies da fauna e da flora selvagens através do controlo do seu comércio (JO L 61 de 3.3.1997, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0004)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0004)) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados (JO L 281 de 23.11.1995, p. 31).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0005)) Decisão 2003/644/CE da Comissão, de 8 de setembro de 2003, que estabelece garantias complementares, em matéria de salmonelas, na expedição para a Finlândia e a Suécia de aves de capoeira de reprodução e de pintos do dia destinados a ser introduzidos em bandos de aves de capoeira de reprodução ou em bandos de aves de capoeira de rendimento (JO L 228 de 12.9.2003, p. 29).
+> ([^5^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0005)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0006)) Decisão 2004/235/CE da Comissão, de 1 de março de 2004, que estabelece garantias complementares exigíveis em matéria de salmonelas, aquando da expedição para a Finlândia e a Suécia de galinhas poedeiras (JO L 72 de 11.3.2004, p. 86).».
+> ([^*1^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0006)) Decisão 2003/644/CE da Comissão, de 8 de setembro de 2003, que estabelece garantias complementares, em matéria de salmonelas, na expedição para a Finlândia e a Suécia de aves de capoeira de reprodução e de pintos do dia destinados a ser introduzidos em bandos de aves de capoeira de reprodução ou em bandos de aves de capoeira de rendimento (JO L 228 de 12.9.2003, p. 29).
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0007)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+> ([^*2^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0007)) Decisão 2004/235/CE da Comissão, de 1 de março de 2004, que estabelece garantias complementares exigíveis em matéria de salmonelas, aquando da expedição para a Finlândia e a Suécia de galinhas poedeiras (JO L 72 de 11.3.2004, p. 86).».
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0008)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).».
+> ([^*3^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0008)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0009)) Diretiva 89/608/CEE do Conselho, de 21 de novembro de 1989, relativa à assistência mútua entre as autoridades administrativas dos Estados-Membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a boa aplicação das legislações veterinária e zootécnica (JO L 351 de 2.12.1989, p. 34).
-
-> ([^6^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#src.E0010)) Diretiva 96/93/CE do Conselho, de 17 de dezembro de 1996, relativa à certificação dos animais e dos produtos animais (JO L 13 de 16.1.1997, p. 28).
+> ([^*4^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#src.E0009)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).».

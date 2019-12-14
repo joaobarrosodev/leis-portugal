@@ -6,6 +6,8 @@ Essas doenças devem preencher os seguintes critérios:
 
 a) A doença em questão tem caráter endémico e está presente, em animais terrestres, na totalidade ou em parte do território da União, ou está presente em animais aquáticos e vários Estados-Membros ou zonas da União estão indemnes da doença; e
 
+b)
+
 i) Em animais terrestres, a doença em questão é moderada a altamente transmissível, principalmente por transmissão direta e indireta. A doença afeta principalmente uma única ou múltiplas espécies animais, habitualmente não causa uma elevada morbilidade, apresentando uma taxa de mortalidade negligenciável ou nula. Frequentemente, o seu efeito mais observado é a perda de produção,
 
 ii) Em animais aquáticos, a doença é moderada a altamente transmissível, principalmente por transmissão direta e indireta. A doença afeta uma única ou múltiplas espécies animais e pode causar uma elevada morbilidade e habitualmente uma reduzida mortalidade. Frequentemente, o seu efeito mais observado é a perda de produção.

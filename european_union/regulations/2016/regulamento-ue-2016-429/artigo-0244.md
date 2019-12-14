@@ -2,8 +2,10 @@
 
 1. A presente parte é aplicável à circulação sem caráter comercial de animais de companhia com destino a um Estado-Membro a partir de outro Estado-Membro ou de um país terceiro ou território.
 
-2. A presente parte é aplicável sem prejuízo:
+2.
 
-a) Do Regulamento (CE) n.º 338/97 do Conselho ([^2^](http://publications.europa.eu/resource/cellar/3d34c486-b51b-4103-8c71-0f95883b7ad6.0016.02/DOC_1#E0002));
+A presente parte é aplicável sem prejuízo:
+
+a) Do Regulamento (CE) n.º 338/97 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#E0003));
 
 b) De quaisquer medidas nacionais que os Estados-Membros adotem, publiquem e coloquem à disposição do público para restringir a circulação de determinadas espécies ou raças de animais de companhia com base em considerações diferentes das relacionadas com a saúde animal.

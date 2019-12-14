@@ -22,6 +22,6 @@ i) para outros animais, nos termos das regras previstas nos artigos 143.º a 151
 
 ii) para os produtos germinais, nos termos das regras previstas nos artigos 161.º e 162.º,
 
-iii) para produtos de origem animal, nos termos das regras previstas nos artigos 165.º e 168.º ou nos artigos 223.º e 224.º;
+iii) para produtos de origem animal, nos termos das regras previstas [**►C3**](http://publications.europa.eu/resource/celex/32016R0429R%2805%29) nos artigos 167.º e 168.º ou nos**◄** artigos 223.º e 224.º;
 
 e) A obrigação de notificar a circulação que incumbe aos operadores e às autoridades competentes, tendo em conta os requisitos previstos nos artigos 152.º, 153.º, 154.º, 163.º e 169.º, nos artigos 219.º a 221.º, e no artigo 225.º.

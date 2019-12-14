@@ -116,7 +116,7 @@ b) Produtos de origem animal;
 
 c) Subprodutos animais e produtos derivados;
 
-33) «Controlo oficial», qualquer forma de controlo efetuado por uma autoridade competente com o objetivo de verificar o cumprimento do presente regulamento;
+33) «Controlo oficial», qualquer forma de controlo efetuado nos termos do Regulamento [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/874f825e-2652-11ea-af81-01aa75ed71a1.0020.03/DOC_2#E0001));
 
 34) «Estatuto sanitário», o estatuto sanitário no que se refere às doenças listadas relevantes para uma determinada espécie listada no que diz respeito a:
 
@@ -198,14 +198,14 @@ c) Sujeitos a medidas de vigilância da saúde animal e de biossegurança;
 
 50) «Período de residência», o período mínimo necessário para assegurar que um animal que foi introduzido num estabelecimento não tem um estatuto sanitário inferior ao dos animais nesse estabelecimento;
 
-51) «TRACES», o sistema informático veterinário integrado com uma arquitetura única previsto nas Decisões 2003/24/CE e 2004/292/CE;
+51) «TRACES», um componente de sistema integrado no sistema de gestão da informação sobre os controlos oficiais (IMSOC) a que se referem os artigos 131.º a 136.º do Regulamento [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**;
 
 52) «Estabelecimento alimentar autorizado a manipular animais aquáticos para o controlo de doenças», qualquer empresa do setor alimentar aprovada em conformidade com o artigo 179.º;
 
-53) «Médico veterinário oficial», um médico veterinário autorizado pela autoridade competente e com qualificações adequadas ao desempenho de atividades oficiais nos termos do presente regulamento;
+53) «Veterinário oficial», um veterinário oficial na aceção do artigo 3.º, ponto 32, do Regulamento [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**;
 
 54) «Médico veterinário oficial num país terceiro ou território», um médico veterinário num país terceiro ou território que corresponde a um médico veterinário oficial referido no ponto 53;
 
-55) «Autoridade competente», a autoridade veterinária central de um Estado-Membro responsável pela organização dos controlos oficiais e de quaisquer outras atividades oficiais nos termos do presente regulamento ou qualquer outra autoridade na qual tenha sido delegada essa responsabilidade;
+55) «Autoridade competente», a autoridade veterinária central de um Estado-Membro responsável pela organização dos controlos oficiais e de quaisquer outras atividades oficiais nos termos do presente regulamento e do Regulamento [**►C2**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**, ou qualquer outra autoridade na qual tenha sido delegada essa responsabilidade;
 
 56) «Autoridade competente de um país terceiro ou território», a autoridade num país terceiro ou território que corresponde à autoridade competente referida no ponto 55.
