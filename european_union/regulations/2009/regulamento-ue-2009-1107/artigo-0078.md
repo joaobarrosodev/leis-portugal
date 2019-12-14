@@ -26,9 +26,7 @@ k) Regras de execução do artigo 54.º, em especial no que diz respeito às qua
 
 l) Regras detalhadas sobre adjuvantes, nos termos do n.º 2 do artigo 58.º;
 
-m) Um regulamento sobre os requisitos em matéria de rotulagem de produtos fitofarmacêuticos, nos termos do n.º 1 do artigo 65.º;
-
-n) Um regulamento sobre os controlos, nos termos do terceiro parágrafo do artigo 68.º
+m) Um regulamento sobre os requisitos em matéria de rotulagem de produtos fitofarmacêuticos, nos termos do n.º 1 do artigo 65.º.
 
 2. Quaisquer outras medidas necessárias para a execução do presente regulamento podem ser aprovadas pelo procedimento de regulamentação a que se refere o n.º 3 do artigo 79.º
 
