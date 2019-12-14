@@ -4,7 +4,7 @@
 
 a) Animais;
 
-b) Produtos de origem animal, produtos germinais e subprodutos animais;
+b) Produtos de origem animal, produtos germinais, subprodutos animais, feno e palha e géneros alimentícios que contenham simultaneamente produtos de origem vegetal e produtos transformados de origem animal («produtos compostos»);
 
 c) Vegetais, produtos vegetais e outros objetos, como referidos nas listas estabelecidas nos termos do artigo 72.º, n.º 1, e do artigo 74.º, n.º 1, do Regulamento (UE) 2016/2031;
 

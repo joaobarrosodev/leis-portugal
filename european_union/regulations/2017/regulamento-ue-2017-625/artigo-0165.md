@@ -4,7 +4,7 @@
 
 1) O artigo 2.º, n.º 6, passa a ter a seguinte redação:
 
-«6) “Autoridades competentes” as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*12^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0029)).
+«6) “Autoridades competentes” as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*12^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0029)).
 
 2) O artigo 10.º passa a ter a seguinte redação:
 
@@ -77,8 +77,6 @@ Esse sistema está ligado ao IMSOC e é compatível com o mesmo.»;
 16) No artigo 109.º, o n.º 1, passa a ter a seguinte redação:
 
 «A Diretiva 2000/29/CE é revogada, sem prejuízo do disposto no artigo 165.º, n.^os^ 2, 3 e 4 do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**.».
-
-2. Os artigos pertinentes da Diretiva 2000/29/CE continuam a ser aplicáveis em relação às matérias abrangidas pelo artigo 47.º, n.º 2, o artigo 48.º, o artigo 51.º, alíneas b), c) e d), o artigo 53.º, n.º 1, alínea a), o artigo 54.º, n.^os^ 1 e 3, e o artigo 58.º, alínea a), do presente regulamento em vez destas últimas disposições, até 14 de dezembro de 2022 ou uma data anterior, após a data de aplicação do presente regulamento, a determinar no ato delegado adotado nos termos do n.º 3 do presente artigo.
 
 3. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 144.º para alterar o presente regulamento no que diz respeito à data a que se refere o n.º 2 do presente artigo.
 

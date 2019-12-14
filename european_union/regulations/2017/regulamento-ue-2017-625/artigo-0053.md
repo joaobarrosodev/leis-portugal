@@ -16,7 +16,7 @@ ii) bagagens pessoais dos passageiros,
 
 iii) mercadorias encomendadas por vendas através de contratos à distância, inclusive por telefone ou através da Internet,
 
-iv) animais de companhia que reúnam as condições estabelecidas no artigo 5.º do Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0014));
+iv) animais de companhia que reúnam as condições estabelecidas no artigo 5.º do Regulamento (UE) n.º 576/2013 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0014));
 
 e) Os controlos documentais de remessas de vegetais, produtos vegetais e outros objetos referidos no artigo 47.º, n.º 1, alínea c), podem ser efetuados à distância do posto de controlo fronteiriço.
 

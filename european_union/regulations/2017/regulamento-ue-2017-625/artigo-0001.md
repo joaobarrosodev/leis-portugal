@@ -42,8 +42,8 @@ j) À utilização e à rotulagem das denominações de origem protegidas, das i
 
 a) Do Regulamento (UE) n.º 1308/2013; no entanto, o presente regulamento é aplicável a controlos efetuados nos termos do artigo 89.º do Regulamento (UE) n.º 1306/2013 caso tais controlos identifiquem possíveis práticas fraudulentas ou enganosas no que respeita às normas de comercialização a que se referem os artigos 73.º a 91.º do Regulamento (UE) n.º 1308/2013;
 
-b) Da Diretiva 2010/63/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0001));
+b) Da Diretiva 2010/63/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0001));
 
-c) Da Diretiva 2001/82/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0002)).
+c) Da Diretiva 2001/82/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0002)).
 
 5. Os artigos 4.º, 5.º, 6.º e 8.º, o artigo 12.º, n.^os^ 2 e 3, o artigo 15.º, os artigos 18.º a 27.º, os artigos 31.º a 34.º, os artigos 37.º a 42.º, o artigo 78.º, os artigos 86.º a 108.º, o artigo 112.º, alínea b), o artigo 130.º, os artigos 131.º a 141.º são igualmente aplicáveis a outras atividades oficiais realizadas pelas autoridades competentes nos termos do presente regulamento ou das regras referidas no n.º 2 do presente artigo.

@@ -6,7 +6,7 @@ O Regulamento (UE) n.º 652/2014 é alterado do seguinte modo:
 
 «1. A fim de cobrir os custos em que incorrerem na execução dos programas de trabalho aprovados pela Comissão, podem ser concedidas subvenções:
 
-a) Aos laboratórios de referência da União Europeia referidos no artigo 91.º do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*9^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0026)) e aos laboratórios de referência da União Europeia referidos no artigo 29.º do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^*10^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0027));
+a) Aos laboratórios de referência da União Europeia referidos no artigo 91.º do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*9^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0026)) e aos laboratórios de referência da União Europeia referidos no artigo 29.º do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^*10^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0027));
 
 b) Aos centros de referência da União Europeia para o bem-estar animal referidos no artigo 95.º do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**;
 

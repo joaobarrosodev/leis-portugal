@@ -2,7 +2,7 @@
 
 1. A Comissão adota atos delegados nos termos do artigo 144.º para completar o presente regulamento no que diz respeito a regras relativas à realização de controlos oficiais específicos e a medidas em caso de incumprimento, a fim de ter em conta as especificidades das seguintes categorias de animais e mercadorias ou as disposições e meios relativos ao seu transporte:
 
-a) Remessas de produtos da pesca frescos desembarcados diretamente de navios de pesca que arvorem pavilhão de um país terceiro em portos designados pelos Estados-Membros nos termos do artigo 5.º, n.º 1, do Regulamento (CE) n.º 1005/2008 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0016));
+a) Remessas de produtos da pesca frescos desembarcados diretamente de navios de pesca que arvorem pavilhão de um país terceiro em portos designados pelos Estados-Membros nos termos do artigo 5.º, n.º 1, do Regulamento (CE) n.º 1005/2008 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0016));
 
 b) Remessas de caça selvagem de pelo, não esfolada;
 

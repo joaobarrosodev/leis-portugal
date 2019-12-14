@@ -14,7 +14,7 @@ b) Qualquer outra autoridade à qual tenha sido conferida essa responsabilidade;
 
 c) Se for caso disso, as autoridades correspondentes de um país terceiro;
 
-4) «Autoridade de controlo da produção biológica», uma organização administrativa pública para a produção biológica e a rotulagem de produtos biológicos de um Estado-Membro à qual as autoridades competentes tenham atribuído, total ou parcialmente, as suas competências relacionadas com a aplicação do Regulamento (CE) n.º 834/2007 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0003)), incluindo, se adequado, a autoridade correspondente de um país terceiro ou que opere num país terceiro;
+4) «Autoridade de controlo da produção biológica», uma organização administrativa pública para a produção biológica e a rotulagem de produtos biológicos de um Estado-Membro à qual as autoridades competentes tenham atribuído, total ou parcialmente, as suas competências relacionadas com a aplicação do Regulamento (CE) n.º 834/2007 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0003)), incluindo, se adequado, a autoridade correspondente de um país terceiro ou que opere num país terceiro;
 
 5) «Organismo delegado», uma pessoa coletiva distinta na qual as autoridades competentes tenham delegado determinadas tarefas de controlo oficial ou determinadas tarefas relacionadas com outras atividades oficiais;
 
@@ -44,7 +44,7 @@ c) Se for caso disso, as autoridades correspondentes de um país terceiro;
 
 18) «Produtos fitofarmacêuticos», os produtos fitofarmacêuticos a que se refere o artigo 2.º, n.º 1, do Regulamento (CE) n.º 1107/2009;
 
-19) «Produtos de origem animal», os produtos de origem animal na aceção do anexo I, ponto 8.1, do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0004));
+19) «Produtos de origem animal», os produtos de origem animal na aceção do anexo I, ponto 8.1, do Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0004));
 
 20) «Produtos germinais», os produtos germinais na aceção do artigo 4.º, ponto 28, do Regulamento (UE) 2016/429;
 
@@ -104,7 +104,7 @@ a) A deslocação a partir de um país terceiro para outro país terceiro, na ac
 
 b) A deslocação a partir do «território da União» para outra parte do «território da União», na aceção do artigo 1.º, n.º 3, segundo parágrafo do Regulamento (UE) 2016/2031, passando pelo do território de um país terceiro, na aceção do artigo 1.º, n.º 3, primeiro parágrafo desse regulamento;
 
-45) «Fiscalização pelas autoridades aduaneiras», autoridades de fiscalização na aceção do artigo 5.º, ponto 27, do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0005));
+45) «Fiscalização pelas autoridades aduaneiras», autoridades de fiscalização na aceção do artigo 5.º, ponto 27, do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0005));
 
 46) «Controlo pelas autoridades aduaneiras», os controlos aduaneiros na aceção do artigo 5.º, ponto 3, do Regulamento (UE) n.º 952/2013;
 
@@ -114,6 +114,6 @@ b) A deslocação a partir do «território da União» para outra parte do «te
 
 49) «Auxiliar oficial», um representante das autoridades competentes formado de acordo com os requisitos estabelecidos nos termos do artigo 18.º e contratado para realizar determinadas tarefas de controlo oficial ou determinadas tarefas relacionadas com outras atividades oficiais;
 
-50) «Carnes e miudezas comestíveis», para efeitos do artigo 49.º, n.º 2, alínea a), do presente regulamento, os produtos enumerados no anexo I, parte II, secção I, capítulo 2, subcapítulos 0201 a 0208, do Regulamento (CEE) n.º 2658/87 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0006));
+50) «Carnes e miudezas comestíveis», para efeitos do artigo 49.º, n.º 2, alínea a), do presente regulamento, os produtos enumerados no anexo I, parte II, secção I, capítulo 2, subcapítulos 0201 a 0208, do Regulamento (CEE) n.º 2658/87 do Conselho ([^6^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0006));
 
 51) «Marca de salubridade», uma marca aplicada após terem sido realizados os controlos oficiais referidos no artigo 18.º, n.º 2, alíneas a) e c), e que atesta que a carne é própria para consumo humano.

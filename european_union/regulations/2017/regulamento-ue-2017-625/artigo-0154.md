@@ -6,7 +6,7 @@
 
 a) O ponto d) passa a ter a seguinte redação:
 
-«d) “Posto de controlo fronteiriço”, um posto de controlo fronteiriço na aceção do artigo 3.º, n.º 38.º, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0019)).
+«d) “Posto de controlo fronteiriço”, um posto de controlo fronteiriço na aceção do artigo 3.º, n.º 38.º, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0019)).
 
 b) O ponto f) passa a ter a seguinte redação:
 

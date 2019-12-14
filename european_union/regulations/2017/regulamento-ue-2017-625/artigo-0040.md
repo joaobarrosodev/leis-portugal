@@ -6,7 +6,7 @@ a) Os laboratórios:
 
 i) cuja única atividade consista na deteção de triquinas na carne,
 
-ii) que utilizem apenas os métodos de deteção de triquinas referidos no artigo 6.º do Regulamento de Execução (UE) 2015/1375 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0013)),
+ii) que utilizem apenas os métodos de deteção de triquinas referidos no artigo 6.º do Regulamento de Execução (UE) 2015/1375 da Comissão ([^13^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0013)),
 
 iii) que procedam à deteção de triquinas sob a supervisão das autoridades competentes ou de um laboratório oficial designado nos termos do artigo 37.º, n.º 1, e acreditado de acordo com a norma EN ISO/IEC 17025 para a utilização dos métodos referidos na subalínea ii), da presente alínea, e
 

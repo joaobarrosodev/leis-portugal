@@ -1,6 +1,6 @@
 ###### Artigo 135.º — Proteção de dados
 
-1. A Diretiva 95/46/CE e o Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0017)) são aplicáveis, na medida em que as informações tratadas por meio do IMSOC contiverem dados pessoais na aceção do artigo 2.º, alínea a), da Diretiva 95/46/CE e no artigo 2.º, alínea a), do Regulamento (CE) n.º 45/2001.
+1. A Diretiva 95/46/CE e o Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0017)) são aplicáveis, na medida em que as informações tratadas por meio do IMSOC contiverem dados pessoais na aceção do artigo 2.º, alínea a), da Diretiva 95/46/CE e no artigo 2.º, alínea a), do Regulamento (CE) n.º 45/2001.
 
 2. No que respeita às suas responsabilidades de transmitir as informações pertinentes ao IMSOC e ao tratamento de quaisquer dados pessoais que possam resultar dessa atividade, as autoridades competentes dos Estados-Membros são consideradas responsáveis pelo tratamento na aceção do artigo 2.º, alínea d), da Diretiva 95/46/CE.
 

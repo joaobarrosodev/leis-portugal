@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-04-07 | leis-portugal (ato por identificar) |
+| 2019-12-14 | REGULAMENTO DELEGADO (UE) 2019/478 e mais 1 ato |

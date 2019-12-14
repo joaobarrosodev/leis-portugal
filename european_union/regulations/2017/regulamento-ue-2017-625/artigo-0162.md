@@ -10,7 +10,7 @@ b) São suprimidos os n.^os^ 1 e 2;
 
 c) No n.º 3, o proémio passa a ter a seguinte redação:
 
-«3. Os controlos oficiais efetuados nos termos do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/eea243ff-e607-41c4-b851-2f0058b5580f.0016.02/DOC_1#E0025)) incluem:
+«3. Os controlos oficiais efetuados nos termos do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^*8^](http://publications.europa.eu/resource/cellar/362fdc30-307e-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0025)) incluem:
 
 2) O artigo 37.º é alterado do seguinte modo:
 
