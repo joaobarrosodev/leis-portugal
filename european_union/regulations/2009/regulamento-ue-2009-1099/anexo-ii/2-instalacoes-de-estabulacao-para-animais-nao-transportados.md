@@ -1,10 +1,10 @@
-### 2. Instalações de estabulação para animais não transportados em contentores
+#### 2. Instalações de estabulação para animais não transportados em contentores
 
 2.1. Os parques, corredores e pistas são concebidos e construídos de modo a permitir:
 
 a) Que os animais se desloquem livremente na direcção pretendida de acordo com as suas características comportamentais e sem distracção;
 
-b) Que os suínos ou os ovinos possam avançar lado a lado, excepto no caso das pistas que conduzam ao equipamento de imobilização.
+b) Que os porcos ou os ovinos possam avançar lado a lado, exceto no caso das pistas que conduzam ao equipamento de imobilização.
 
 2.2. As rampas e as pontes são equipadas com protecções laterais para assegurar que os animais não caiam.
 

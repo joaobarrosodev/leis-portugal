@@ -1,4 +1,4 @@
-### 1. Chegada, encaminhamento e manipulação dos animais
+#### 1. Chegada, encaminhamento e manipulação dos animais
 
 1.1. As condições de bem-estar de cada remessa de animais são avaliadas sistematicamente à chegada pelo responsável pelo bem-estar dos animais ou por uma pessoa sob a sua autoridade directa, a fim de identificar as prioridades e, em particular, determinar que animais apresentam necessidades de bem-estar específicas e quais as medidas a tomar.
 
@@ -42,7 +42,7 @@ d) Utilizar aguilhões ou outros instrumentos pontiagudos;
 
 e) Torcer, esmagar ou quebrar as caudas dos animais ou agarrar os olhos de qualquer animal.
 
-1.9. O uso de instrumentos destinados a administrar descargas eléctricas é evitado na medida do possível. Em todo o caso, esses instrumentos só podem ser utilizados em bovinos e suínos adultos que recusem mover-se e apenas se estes dispuserem de espaço suficiente para avançar. As descargas não devem durar mais do que um segundo, devendo ser devidamente espaçadas e aplicadas apenas nos músculos dos membros posteriores. As descargas não podem ser utilizadas de forma repetida se o animal não reagir.
+1.9. O uso de instrumentos destinados a administrar descargas eléctricas é evitado na medida do possível. [**►C2**](http://publications.europa.eu/resource/celex/32009R1099R%2808%29) Em todo o caso, esses instrumentos só podem ser utilizados em bovinos e porcos adultos que recusem mover-se e apenas se estes dispuserem de espaço suficiente para avançar.**◄** As descargas não devem durar mais do que um segundo, devendo ser devidamente espaçadas e aplicadas apenas nos músculos dos membros posteriores. As descargas não podem ser utilizadas de forma repetida se o animal não reagir.
 
 1.10. Os animais não devem ser presos pelos cornos, pelas armações, pelas argolas nasais nem pelas patas amarradas juntas. Sempre que os animais tenham de ser amarrados, as cordas, as amarras ou outros meios utilizados devem ser:
 

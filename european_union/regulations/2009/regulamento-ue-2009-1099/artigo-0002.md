@@ -34,6 +34,6 @@ o) «Aves de capoeira», as aves de criação, incluindo as aves que não são c
 
 p) «Imobilização», a aplicação, a um animal, de qualquer processo destinado a limitar os seus movimentos, poupando-lhe qualquer dor, medo ou agitação evitáveis, a fim de facilitar um atordoamento e occisão eficazes;
 
-q) «Autoridade competente», a autoridade central de um Estado-Membro competente para assegurar o cumprimento dos requisitos do presente regulamento ou qualquer outra autoridade em que essa autoridade central tenha delegado essa competência;
+q) «Autoridades competentes», as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/04b0cc21-27e9-11ea-af81-01aa75ed71a1.0019.03/DOC_2#E0001));
 
 r) «Mielotomia», laceração do tecido do sistema nervoso central e da espinal medula, com um instrumento comprido de forma cilíndrica introduzido na cavidade craniana.

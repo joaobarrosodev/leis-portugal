@@ -68,8 +68,6 @@
 
 ### INCUMPRIMENTO, SANÇÕES E COMPETÊNCIAS DE EXECUÇÃO
 
-[Artigo 22.º — Incumprimento](artigo-0022.md)
-
 [Artigo 23.º — Sanções](artigo-0023.md)
 
 [Artigo 24.º — Regras de execução](artigo-0024.md)
@@ -102,27 +100,7 @@
 
 #### CAPÍTULO II
 
-#### Requisitos específicos aplicáveis a certos métodos
-
-[1. Dispositivo de êmbolo retráctil não perfurante](anexo-i/1-dispositivo-de-embolo-retractil-nao-perfurante.md)
-
-[2. Maceração](anexo-i/2-maceracao.md)
-
-[3. Deslocação cervical e golpe percussor na cabeça](anexo-i/3-deslocacao-cervical-e-golpe-percussor-na-cabeca.md)
-
-[4. Atordoamento eléctrico (aplicação da corrente apenas à cabeça)](anexo-i/4-atordoamento-electrico-aplicacao-da-corrente-apenas-a-cabe.md)
-
-[5. Atordoamento (aplicação da corrente da cabeça ao corpo)](anexo-i/5-atordoamento-aplicacao-da-corrente-da-cabeca-ao-corpo.md)
-
-[6. Atordoamento de aves de capoeira em tanque de imersão](anexo-i/6-atordoamento-de-aves-de-capoeira-em-tanque-de-imersao.md)
-
-[7. Dióxido de carbono em concentração elevada](anexo-i/7-dioxido-de-carbono-em-concentracao-elevada.md)
-
-[8. Dióxido de carbono, gases inertes ou uma combinação destas misturas gasosas](anexo-i/8-dioxido-de-carbono-gases-inertes-ou-uma-combinacao-destas.md)
-
-[9. Monóxido de carbono (de fonte pura ou associado a outros gases)](anexo-i/9-monoxido-de-carbono-de-fonte-pura-ou-associado-a-outros-ga.md)
-
-[10. Atordoamento a baixa pressão atmosférica](anexo-i/10-atordoamento-a-baixa-pressao-atmosferica.md)
+[Requisitos específicos aplicáveis a certos métodos](anexo-i/requisitos-especificos-aplicaveis-a-certos-metodos.md)
 
 ## ANEXO II
 
@@ -140,7 +118,7 @@
 
 [5. Equipamento de atordoamento em tanque de imersão](anexo-ii/5-equipamento-de-atordoamento-em-tanque-de-imersao.md)
 
-[6. Equipamento de atordoamento por gás para suínos e aves de capoeira](anexo-ii/6-equipamento-de-atordoamento-por-gas-para-suinos-e-aves-de.md)
+[6. Equipamento de atordoamento por gás para porcos e aves de capoeira](anexo-ii/6-equipamento-de-atordoamento-por-gas-para-porcos-e-aves-de.md)
 
 [7. Atordoamento a baixa pressão atmosférica](anexo-ii/7-atordoamento-a-baixa-pressao-atmosferica.md)
 
@@ -164,4 +142,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/06332478-ca86-422a-8267-38f79d0cf092.0015.02/DOC_1#src.E0001)) JO L 299 de 16.11.2007, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/04b0cc21-27e9-11ea-af81-01aa75ed71a1.0019.03/DOC_2#src.E0001)) Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho, de 15 de março de 2017, relativo aos controlos oficiais e outras atividades oficiais que visam assegurar a aplicação da legislação em matéria de géneros alimentícios e alimentos para animais e das regras sobre saúde e bem-estar animal, fitossanidade e produtos fitofarmacêuticos, que altera os Regulamentos (CE) n.º 999/2001, (CE) n.º 396/2005, (CE) n.º 1069/2009, (CE) n.º 1107/2009, (UE) n.º 1151/2012, (UE) n.º 652/2014, (UE) 2016/429 e (UE) 2016/2031 do Parlamento Europeu e do Conselho, os Regulamentos (CE) n.º 1/2005 e (CE) n.º 1099/2009 do Conselho, e as Diretivas 98/58/CE, 1999/74/CE, 2007/43/CE, 2008/119/CE e 2008/120/CE do Conselho, e que revoga os Regulamentos (CE) n.º 854/2004 e (CE) n.º 882/2004 do Parlamento Europeu e do Conselho, as Diretivas 89/608/CEE, 89/662/CEE, 90/425/CEE, 91/496/CEE, 96/23/CE, 96/93/CE e 97/78/CE do Conselho e a Decisão 92/438/CEE do Conselho (Regulamento sobre os controlos oficiais) ( [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) JO L 95 de 7.4.2017, p. 1 **◄**).
+
+> ([^2^](http://publications.europa.eu/resource/cellar/04b0cc21-27e9-11ea-af81-01aa75ed71a1.0019.03/DOC_2#src.E0002)) JO L 299 de 16.11.2007, p. 1.

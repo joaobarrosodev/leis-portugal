@@ -1,4 +1,4 @@
-### 6. Equipamento de atordoamento por gás para suínos e aves de capoeira
+#### 6. Equipamento de atordoamento por gás para porcos e aves de capoeira
 
 6.1. Os atordoadores a gás, incluindo correias transportadoras, são concebidos e construídos de modo a:
 
