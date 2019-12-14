@@ -1,31 +1,9 @@
-**Directiva 89/608/CEE do Conselho, de 21 de Novembro de 1989, relativa à assistência mútua entre as autoridades administrativas dos Estados-Membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a boa aplicação das legislações veterinária e zootécnica** *Jornal Oficial nº L 351 de 02/12/1989 p. 0034 - 0037 Edição especial finlandesa: Capítulo 3 Fascículo 30 p. 0216 Edição especial sueca: Capítulo 3 Fascículo 30 p. 0216*
+> 01989L0608 — PT — 14.12.2019 — 002.001
 
-*****
+> Este texto constitui um instrumento de documentação e não tem qualquer efeito jurídico. As Instituições da União não assumem qualquer responsabilidade pelo respetivo conteúdo. As versões dos atos relevantes que fazem fé, incluindo os respetivos preâmbulos, são as publicadas no Jornal Oficial da União Europeia e encontram-se disponíveis no EUR-Lex. É possível aceder diretamente a esses textos oficiais através das ligações incluídas no presente documento
 
-DIRECTIVA DO CONSELHO
+[►B](http://publications.europa.eu/resource/celex/31989L0608) [DIRETIVA DO CONSELHO](http://publications.europa.eu/resource/celex/31989L0608) [de 21 de novembro de 1989](http://publications.europa.eu/resource/celex/31989L0608) [relativa à assistência mútua entre as autoridades administrativas dos Estados-Membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a boa aplicação da legislação veterinária](http://publications.europa.eu/resource/celex/31989L0608) [(89/608/CEE)](http://publications.europa.eu/resource/celex/31989L0608) (JO L 351, 2.12.1989, p.34)
 
-de 21 de Novembro de 1989
+**Revogada por:**
 
-relativa à assistência mútua entre as autoridades administrativas dos Estados-membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a boa aplicação das legislações veterinária e zootécnica
-
-(89/608/CEE)
-
-O CONSELHO DAS COMUNIDADES EUROPEIAS,
-
-Tendo em conta o Tratado que institui a Comunidade Económica Europeia e, nomeadamente, o seu artigo 43º,
-
-Tendo em conta a proposta da Comissão (1),
-
-Tendo em conta o parecer do Parlamento Europeu (2),
-
-Tendo em conta o parecer do Comité Económico e Social (3),
-
-Considerando que foi elaborada uma importante regulamentação no sector agrícola nos domínios veterinário e zootécnico;
-
-Considerando que o bom funcionamento da política agrícola comum e do mercado comum dos produtos agrícolas, bem como a perspectiva da supressão dos controlos veterinários nas fronteiras, tendo em vista a realização do mercado interno para os produtos sujeitos a tais controlos, tornam necessário o reforço da colaboração entre as autoridades encarregadas em cada Estado-membro da aplicação das regulamentações veterinária e zootécnica;
-
-Considerando que convém, por consequência, definir as regras segundo as quais as autoridades competentes dos Estados-membros devem prestar-se mutuamente assistência e colaborar com a Comissão, tendo em vista assegurar a boa aplicação das regulamentações veterinária e zootécnica, nomeadamente pela prevenção e investigação das infracções a essas regulamentações, bem como pela investigação de quaisquer procedimentos que sejam ou pareçam ser contrários a essas regulamentações;
-
-Considerando que é conveniente que a elaboração dessas regras se inspire, na medida do possível, nas disposições comunitárias estabelecidas pelo Regulamento (CEE) nº 1468/81 do Conselho, de 19 de Maio de 1981, relativo à assistência mútua entre as autoridades administrativas dos Estados-membros e à colaboração entre estas e a Comissão, tendo em vista assegurar a boa aplicação das regulamentações aduaneira ou agrícola (4), alterado pelo Regulamento (CEE) nº 945/87 (5); que, todavia, se deve ter igualmente em consideração a especificidade das regras sanitárias,
-
-ADOPTOU A PRESENTE DIRECTIVA:
+- [Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho de 15 de março de 2017](http://publications.europa.eu/resource/celex/32017R0625) — L 95 — 1 — 7.4.2017
