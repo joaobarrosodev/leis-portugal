@@ -1,0 +1,93 @@
+### Lista de vegetais, produtos vegetais ou outros objetos de risco elevado, na aceção do artigo 42.º, n.º 1, do Regulamento (UE) 2016/2031
+
+1. Vegetais para plantação, à exceção de sementes, material *in vitro* e vegetais lenhosos natural ou artificialmente ananicados para plantação, originários de todos os países terceiros e pertencentes aos seguintes géneros ou espécies:
+
+Código NC Descrição
+
+ex 06 02 *Acacia* Mill.
+
+ex 06 02 *Acer* L.
+
+ex 06 02 *Albizia* Durazz.
+
+ex 06 02 *Alnus* Mill.
+
+ex 06 02 *Annona* L.
+
+ex 06 02 *Bauhinia* L.
+
+ex 06 02 *Berberis* L.
+
+ex 06 02 *Betula* L.
+
+ex 06 02 *Caesalpinia* L.
+
+ex 06 02 *Cassia* L.
+
+ex 06 02 *Castanea* Mill.
+
+ex 06 02 *Cornus* L.
+
+ex 06 02 *Corylus* L.
+
+ex 06 02 *Crataegus* L.
+
+ex 06 02 *Diospyros* L.
+
+ex 06 02 *Fagus* L.
+
+ex 06 02 *Ficus carica* L.
+
+ex 06 02 *Fraxinus* L.
+
+ex 06 02 *Hamamelis* L.
+
+ex 06 02 *Jasminum* L.
+
+ex 06 02 *Juglans* L.
+
+ex 06 02 *Ligustrum* L.
+
+ex 06 02 *Lonicera* L.
+
+ex 06 02 *Malus* Mill.
+
+ex 06 02 *Nerium* L.
+
+ex 06 02 *Persea* Mill.
+
+ex 06 02 *Populus* L.
+
+ex 06 02 *Prunus* L.
+
+ex 06 02 *Quercus* L.
+
+ex 06 02 *Robinia* L.
+
+ex 06 02 *Salix* L.
+
+ex 06 02 *Sorbus* L.
+
+ex 06 02 *Taxus* L.
+
+ex 06 02 *Tilia* L.
+
+ex 06 02 *Ulmus* L.
+
+2. Vegetais de *Ullucus tuberosus* originários de todos os países terceiros.
+
+Código NC Descrição
+
+ex 0601 10 90 ex 0601 20 90 ex 0714 90 20 *Ullucus tuberosus* Loz.
+
+3. Frutos de *Momordica* L. originários de países terceiros ou zonas de países terceiros em que é conhecida a ocorrência de *Thrips palmi* Karny e que não dispõem de medidas de atenuação eficazes para essa praga.
+
+Código NC Descrição
+
+ex 0709 99 90 *Momordica* L.
+
+4. Madeira de *Ulmus* L. originária de países terceiros ou zonas de países terceiros em que é conhecida a ocorrência de *Saperda tridentata* Olivier.
+
+Código NC Descrição
+
+ex 4403 12 00 ex 4401 22 00 ex 4401 39 00 ex 4403 99 00 ex 4407 99 *Ulmus* L.
