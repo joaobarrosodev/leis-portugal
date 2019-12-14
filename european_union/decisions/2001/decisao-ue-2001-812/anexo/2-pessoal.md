@@ -1,5 +1,0 @@
-### 2. Pessoal
-
-1. Os postos de inspecção fronteiriços devem funcionar sob a responsabilidade de um veterinário oficial ou, no caso de produtos da pesca, do veterinário oficial ou do agente oficial referido na Decisão 93/352/CEE, que deve encontrar-se presente no posto de inspecção fronteiriço e nos centros de inspecção durante a realização das verificações nos produtos. Deve haver pessoal em número suficiente para efectuar todos os controlos necessários no posto de inspecção fronteiriço.
-
-2. O veterinário oficial pode ser assistido por indivíduos com formação especial, que, sob a sua autoridade, executem funções tais como: a) Verificação de documentos; b) Realização de controlos de identidade e exames físicos, recolha de amostras e realização de análises de carácter geral; c) Tarefas e procedimentos administrativos. O veterinário oficial é responsável pela decisão final. Deve manter-se um registo da formação seguida pelo pessoal do posto de inspecção fronteiriço em relação com os controlos veterinários.
