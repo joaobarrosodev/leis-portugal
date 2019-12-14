@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2004-01-28 | Regulamento (CE) n.° 136/2004 da Comissão, de 22 de Janeiro de 2004 |
+| 2019-12-14 | leis-portugal (ato por identificar) |
