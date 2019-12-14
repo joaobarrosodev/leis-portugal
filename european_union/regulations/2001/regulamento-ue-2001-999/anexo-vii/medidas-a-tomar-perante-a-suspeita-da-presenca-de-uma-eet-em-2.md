@@ -164,9 +164,9 @@ a) ovinos machos do genótipo ARR/ARR;
 
 b) ovinos fêmeas portadores de pelo menos um alelo ARR e não portadores de alelo VRQ.
 
-i) a raça criada na exploração é uma raça local em risco de abandono, em conformidade com artigo 7.º, n.^os^ 2 e 3, do Regulamento Delegado (UE) n.º 807/2014 da Comissão ([^28^](http://publications.europa.eu/resource/cellar/2934de96-c319-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0034)),
+i) a raça criada na exploração é uma raça local em risco de abandono, em conformidade com artigo 7.º, n.^os^ 2 e 3, do Regulamento Delegado (UE) n.º 807/2014 da Comissão ([^28^](http://publications.europa.eu/resource/cellar/103f3040-2286-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0034)),
 
-ii) a raça criada na exploração é abrangida por um programa de conservação realizado por uma organização ou associação de criadores, oficialmente aprovada em conformidade com o artigo 5.º da Diretiva 89/361/CEE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/2934de96-c319-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0035)), ou por um organismo oficial, e
+ii) a raça criada na exploração é abrangida por um programa de conservação realizado por uma organização ou associação de criadores, oficialmente aprovada em conformidade com o artigo 5.º da Diretiva 89/361/CEE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/103f3040-2286-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0035)), ou por um organismo oficial, e
 
 iii) a frequência do alelo ARR na raça criada na exploração é baixa;
 
