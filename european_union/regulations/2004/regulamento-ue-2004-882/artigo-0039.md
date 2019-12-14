@@ -1,5 +1,0 @@
-###### Artigo 39.º — Relações com os países terceiros
-
-1. Sempre que a autoridade competente de um Estado-Membro receba informações de um país terceiro que apontem para um incumprimento e/ou um risco para a saúde humana ou animal, deve transmiti-las às autoridades competentes dos outros Estados-Membros se considerar que estas podem estar interessadas nas mesmas, ou se estas as solicitarem. As referidas informações devem também ser comunicadas à Comissão sempre que se revistam de importância a nível comunitário.
-
-2. Se o país terceiro tiver assumido o compromisso jurídico de fornecer a assistência necessária para recolher provas do carácter irregular das operações que são, ou parecem ser, contrárias à legislação aplicável em matéria de alimentos para animais e de géneros alimentícios, as informações obtidas ao abrigo do presente regulamento podem ser comunicadas a esse país terceiro, com o consentimento das autoridades competentes que as prestaram, em conformidade com a legislação relativa à transmissão de dados pessoais a países terceiros.

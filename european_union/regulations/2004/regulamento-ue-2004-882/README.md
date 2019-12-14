@@ -31,3 +31,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-01-01 | REGULAMENTO (UE) 2017/2460 |
 | 2018-03-01 | REGULAMENTO (UE) 2018/192 |
 | 2018-07-01 | REGULAMENTO (UE) 2018/455 DA COMISSÃO de 16 de março de 2018 |
+| 2019-12-14 | leis-portugal (ato por identificar) |
