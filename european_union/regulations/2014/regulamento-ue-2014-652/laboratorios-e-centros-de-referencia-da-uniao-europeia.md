@@ -2,7 +2,7 @@
 
 1. A fim de cobrir os custos em que incorrerem na execução dos programas de trabalho aprovados pela Comissão, podem ser concedidas subvenções:
 
-a) Aos laboratórios de referência da União Europeia referidos no artigo 91.º do Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8b89fd82-3a4a-49f2-9503-28db4fc94935.0015.02/DOC_1#E0001)) e aos laboratórios de referência da União Europeia referidos no artigo 29.º do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/8b89fd82-3a4a-49f2-9503-28db4fc94935.0015.02/DOC_1#E0002));
+a) Aos laboratórios de referência da União Europeia referidos no artigo 91.º do Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/1e44d788-307b-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0002)) e aos laboratórios de referência da União Europeia referidos no artigo 29.º do Regulamento (UE) 2016/1012 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/1e44d788-307b-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0003));
 
 b) Aos centros de referência da União Europeia para o bem-estar animal referidos no artigo 95.º do Regulamento [**►C3**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄**;
 

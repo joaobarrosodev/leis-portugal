@@ -2,6 +2,8 @@
 
 Os custos a seguir mencionados, incorridos pelos Estados-Membros na execução dos programas de prospeção previstos no artigo 19.º, podem beneficiar de subvenções ao abrigo do referido artigo:
 
+-a) Custos de exames visuais;
+
 a) Custos de amostragem;
 
 b) Custos de testes, desde que se limitem a:

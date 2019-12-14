@@ -8,7 +8,7 @@ b) Custos de contratos de prestação de serviços com terceiros para execução
 
 c) Custos de compensação dos operadores ou proprietários afetados pelo tratamento, pela destruição e subsequente remoção de vegetais, produtos vegetais e outros objetos e pela limpeza e desinfeção de locais, terrenos, água, solo, suportes de cultura, instalações, maquinaria e equipamento;
 
-d) Custos de compensação dos proprietários afetados pelo valor dos vegetais, produtos vegetais ou outros objetos destruídos em conformidade com as medidas referidas no artigo 16.º da Diretiva 2000/29/CE, limitados ao valor de mercado desses vegetais, produtos vegetais e outros objetos, se não tivessem sido afetados por essas medidas; o valor residual, se existir, será deduzido da compensação; e
+d) Custos de compensação dos proprietários em causa pelo valor dos vegetais, produtos vegetais ou outros objetos destruídos em conformidade com as medidas referidas no artigo 16.º, limitados ao valor de mercado que esses vegetais, produtos vegetais e outros objetos teriam se não tivessem sido afetados por essas medidas; o valor residual, se existir, é deduzido da compensação; e
 
 e) Em casos excecionais e devidamente justificados, os custos incorridos na execução de outras medidas necessárias, para além das referidas nas alíneas a) a d), desde que essas medidas estejam estabelecidas na decisão de financiamento referida no artigo 36.º, n.º 4.
 

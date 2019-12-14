@@ -10,7 +10,7 @@ c) Que estabelecem requisitos de saúde animal;
 
 d) Que estabelecem requisitos de bem-estar animal;
 
-e) Relativas às medidas de proteção contra organismos prejudiciais aos vegetais e produtos vegetais, tal como definidos no artigo 2.º, n.º 1, alínea e), da Diretiva 2000/29/CE («pragas»);
+e) Relativas às medidas de proteção contra as pragas dos vegetais;
 
 f) Relativas à produção, com vista à colocação no mercado, e à colocação no mercado de material de reprodução vegetal;
 
