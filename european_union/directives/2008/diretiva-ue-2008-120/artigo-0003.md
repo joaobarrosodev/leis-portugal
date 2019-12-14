@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros asseguram que todas as explorações cumpram os seguintes requisitos:
 
-a) A superfície livre de pavimento disponível para cada leitão desmamado ou para cada suíno de criação criado em grupo, excluindo as marrãs após a cobrição e as porcas, deve ter pelo menos as seguintes dimensões: Peso vivo em kg m^2^ Até 10 0,15 De 10 a 20 0,20 De 20 a 30 0,30 De 30 a 50 0,40 De 50 a 85 0,55 De 85 a 110 0,65 Mais de 110 1,00
+a) A superfície livre de pavimento disponível para cada leitão desmamado ou para cada suíno de criação criado em grupo, excluindo as marrãs após a cobrição e as porcas, deve ter pelo menos as seguintes dimensões:
 
 Peso vivo em kg m^2^
 
@@ -26,9 +26,9 @@ b) A superfície livre de pavimento total disponível para cada marrã após a c
 
 a) Para marrãs após a cobrição e porcas prenhes: uma parte da área requerida na alínea b) do n.º 1, igual a pelo menos 0,95 m^2^ por marrã e pelo menos 1,3 m^2^ por porca, deve ser constituída por pavimento sólido contínuo do qual não mais de 15 % seja reservado às aberturas de drenagem;
 
-b) Quando forem utilizados pavimentos de grelha em betão para suínos mantidos em grupo, i) a largura máxima das aberturas deve ser de: — 11 mm para leitões, — 14 mm para leitões desmamados, — 18 mm para suínos de criação, — 20 mm para marrãs após a cobrição e para porcas; ii) a largura mínima das ripas deve ser de: — 50 mm para leitões e leitões desmamados, — 80 mm para suínos de criação, para marrãs após a cobrição e para porcas.
+b) Quando forem utilizados pavimentos de grelha em betão para suínos mantidos em grupo,
 
-i) a largura máxima das aberturas deve ser de: — 11 mm para leitões, — 14 mm para leitões desmamados, — 18 mm para suínos de criação, — 20 mm para marrãs após a cobrição e para porcas;
+i) a largura máxima das aberturas deve ser de:
 
 — 11 mm para leitões,
 
@@ -38,7 +38,7 @@ i) a largura máxima das aberturas deve ser de: — 11 mm para leitões, — 14 
 
 — 20 mm para marrãs após a cobrição e para porcas;
 
-ii) a largura mínima das ripas deve ser de: — 50 mm para leitões e leitões desmamados, — 80 mm para suínos de criação, para marrãs após a cobrição e para porcas.
+ii) a largura mínima das ripas deve ser de:
 
 — 50 mm para leitões e leitões desmamados,
 

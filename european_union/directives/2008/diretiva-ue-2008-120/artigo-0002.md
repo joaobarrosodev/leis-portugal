@@ -20,4 +20,4 @@ Para efeitos da presente directiva, são aplicáveis as seguintes definições:
 
 9. «Porco de criação»: um porco entre a idade de dez semanas e o abate ou a cobrição.
 
-10. «Autoridade competente»: a autoridade competente, na acepção do ponto 6 do artigo 2.º da Directiva 90/425/CEE do Conselho, de 26 de Junho de 1990, relativa aos controlos veterinários e zootécnicos aplicáveis ao comércio intracomunitário de certos animais vivos e produtos, na perspectiva da realização do mercado interno [([^7])](http://publications.europa.eu/resource/cellar/d6d1224d-0de3-4913-8ea0-8f6825b84275.0018.03/DOC_1#ntr7-L_2009047PT.01000501-E0007).
+10. «Autoridades competentes»: as autoridades competentes na aceção do artigo 3.º, ponto 3, do Regulamento [**►C1**](http://publications.europa.eu/resource/celex/32017R0625R%2801%29) (UE) 2017/625**◄** do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/ca7c56a9-27ed-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0001)).
