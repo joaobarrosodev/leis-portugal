@@ -1,5 +1,3 @@
 ###### Artigo 27.º — Amostragem
 
 1. Cada Estado-Membro colherá amostras em número e variedade suficiente para garantir que os resultados sejam representativos do mercado, tendo em conta os resultados de anteriores programas de controlo. Essa amostragem será realizada tão perto quanto razoável do ponto de distribuição e permitirá a tomada ulterior de eventuais medidas coercivas.
-
-2. As medidas que têm por objecto alterar elementos não essenciais do presente regulamento, completando-o, e determinam os métodos de amostragem necessários à realização dos controlos de resíduos de pesticidas em produtos diferentes dos previstos na Directiva 2002/63/CE ([^5^](http://publications.europa.eu/resource/cellar/10e33d93-09e5-11ea-8c1f-01aa75ed71a1.0009.03/DOC_1#E0005)) são aprovadas pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 45.º do presente regulamento.
