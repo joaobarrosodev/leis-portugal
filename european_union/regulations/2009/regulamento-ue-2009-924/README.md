@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-10-09 | Regulamento (CE) n. o 924/2009 do Parlamento Europeu e do Conselho, de 16 de Setembro de 2009 |
 | 2012-03-31 | REGULAMENTO (UE) N. o 260/2012 |
 | 2019-04-18 | REGULAMENTO (UE) 2019/518 |
+| 2019-12-15 | leis-portugal (ato por identificar) |
