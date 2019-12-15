@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2000-07-10 | Directiva 2000/29/CE do Conselho, de 8 de Maio de 2000 |
 | 2019-12-14 | M1 e mais 33 atos |
+| 2019-12-15 | leis-portugal (ato por identificar) |
