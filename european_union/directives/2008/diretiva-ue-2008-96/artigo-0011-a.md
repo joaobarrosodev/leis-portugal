@@ -1,0 +1,5 @@
+###### Artigo 11.º-A — Apresentação de relatórios
+
+1. Os Estados-Membros devem apresentar um relatório à Comissão, até 31 de outubro de 2025, sobre a classificação de segurança de toda a rede, avaliada nos termos do artigo 5.º. Se possível, o relatório deve basear-se numa metodologia comum. Se for caso disso, o relatório também deve abranger a lista de disposições das orientações nacionais atualizadas, incluindo, em especial, as melhorias em termos de progresso tecnológico e de proteção dos utentes da estrada vulneráveis. A partir de 31 de outubro de 2025, os referidos relatórios devem ser apresentados de cinco em cinco anos.
+
+2. A Comissão, com base numa análise dos relatórios nacionais a que se refere o n.º 1, elabora e apresenta ao Parlamento Europeu e ao Conselho, pela primeira vez em 31 de outubro de 2027 e subsequentemente de cinco em cinco anos, um relatório sobre a aplicação da presente diretiva, em especial no que respeita aos elementos referidos no n.º 1, bem como sobre eventuais medidas adicionais, designadamente uma revisão da presente diretiva e possíveis adaptações ao progresso técnico.
