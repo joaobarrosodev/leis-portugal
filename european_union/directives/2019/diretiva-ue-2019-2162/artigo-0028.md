@@ -1,0 +1,9 @@
+###### Artigo 28. — Alteração da Diretiva 2009/65/CE
+
+O artigo 52.º, n.º 4, da Diretiva 2009/65/CE é alterado do seguinte modo:
+
+1) O primeiro parágrafo passa a ter a seguinte redação: «4. Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho[([^*1])](http://publications.europa.eu/resource/cellar/63e9c933-2174-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#ntr*1-L_2019328PT.01002901-E0020). [(^*1^)](http://publications.europa.eu/resource/cellar/63e9c933-2174-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#ntc*1-L_2019328PT.01002901-E0020) Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à emissão de obrigações cobertas e à supervisão pública dessas obrigações e que altera as Diretivas 2009/65/CE e 2014/59/UE (JO L 328 de 18.12.2019, p. 29).»;"
+
+«4. Os Estados-Membros podem elevar o limite de 5% a que se refere o n.º 1, primeiro parágrafo, até um máximo de 25% nos casos em que as obrigações tenham sido emitidas antes de 8 de julho de 2022 e preencham os requisitos estabelecidos no presente número, conforme aplicável à data da sua emissão, ou em que as obrigações sejam abrangidas pela definição de obrigações cobertas do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho[([^*1])](http://publications.europa.eu/resource/cellar/63e9c933-2174-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#ntr*1-L_2019328PT.01002901-E0020).
+
+2) É suprimido o terceiro parágrafo.
