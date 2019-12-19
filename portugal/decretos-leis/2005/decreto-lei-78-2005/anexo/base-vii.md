@@ -4,7 +4,7 @@
 
 a) O concedente imponha alterações unilaterais ao contrato de concessão susceptíveis de gerar uma diminuição de rendimentos ou um aumento de gastos;
 
-b) Ocorra a situação prevista no n.º 6 da base viii;
+b) [Revogada];
 
 c) Ocorra a situação prevista na alínea b) do n.º 4 da base ix.
 
@@ -16,14 +16,16 @@ c) Ocorra a situação prevista na alínea b) do n.º 4 da base ix.
 
 5 - A reposição do equilíbrio financeiro da concessão prevista nos números anteriores deve ser efectuada por acordo entre as partes, devendo o pagamento do respectivo valor ser efectuado através de uma, ou mais, das seguintes modalidades:
 
-a) Havendo lugar à partilha de excedentes de receita nos termos previstos no contrato de concessão, pela não entrega ao concedente da quota-parte desses excedentes que a este caiba até ao montante do valor fixado para a reposição;
+a) Havendo pagamentos devidos pelo concessionário nos termos previstos no contrato de concessão, pela não entrega ao concedente dos mesmos até ao montante do valor fixado para a reposição;
 
-b) Havendo lugar ao pagamento previsto na base iii-A, pela não entrega ao concedente do valor a pagar até ao montante do valor fixado para a reposição;
+b) [Revogada];
 
 c) Pelo pagamento directo do concedente ao concessionário;
 
 d) Por qualquer outra modalidade.
 
 6 - Não há lugar à reposição do equilíbrio financeiro da concessão quando o valor susceptível de gerar uma diminuição de rendimentos ou um aumento de gastos seja inferior a (euro) 50 000.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 174-A/2019 - Diário da República n.º 243/2019, 1º Suplemento, Série I de 2019-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-a-2019-127380609), em vigor a partir de 2019-12-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 138-B/2010 - Diário da República n.º 250/2010, 1º Suplemento, Série I de 2010-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-b-2010-666881), em vigor a partir de 2010-12-29

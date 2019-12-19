@@ -1,8 +1,8 @@
-###### Base IX — Regime tarifário base
+###### Base IX — Atualização tarifária
 
-1 - Sem prejuízo do disposto no número seguinte, o concessionário pode fixar livremente o tarifário, mediante actualizações reportadas a 1 de Janeiro de cada ano, até um ponto percentual acima da taxa de inflação prevista no Orçamento do Estado para o ano em causa, nos termos e de acordo com a fórmula que venham a ser fixados no contrato de concessão.
+1 - O concessionário procede à atualização tarifária que vier a ser definida pela Área Metropolitana de Lisboa ou por outra autoridade de transportes que seja competente, em cada ano civil, aplicando-se a todos os seus títulos, tendo em conta o Regulamento n.º 278-A/2019, de 27 de março de 2019, a Portaria n.º 298/2018, de 19 de novembro, e o Regulamento n.º 430/2019, de 16 de maio.
 
-2 - Caso a inflação real seja diferente da prevista nos termos do número anterior, a respectiva diferença deve, a partir de 2011, ser considerada na actualização tarifária anual seguinte.
+2 - A atualização tarifária tem em consideração as tarifas previstas em anexo ao contrato de concessão ou as que se encontrem em vigor no momento da mesma.
 
 3 - Para efeitos da actualização tarifária prevista na presente base, o concessionário deve, fundamentadamente, informar o concedente, com uma antecedência não inferior a 30 dias relativamente à data da produção de efeitos, da actualização pretendida.
 

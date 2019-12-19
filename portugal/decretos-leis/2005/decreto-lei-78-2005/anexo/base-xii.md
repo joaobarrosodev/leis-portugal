@@ -4,7 +4,7 @@
 
 a) Contrato de utilização da infra-estrutura;
 
-b) Acordos de financiamento;
+b) Revogada;
 
 c) Contrato de exploração do serviço rodoviário;
 

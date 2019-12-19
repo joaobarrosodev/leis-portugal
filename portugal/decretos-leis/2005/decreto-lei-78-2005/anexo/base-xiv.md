@@ -6,7 +6,7 @@
 
 3 - As competências do Ministério das Finanças e da Administração Pública serão exercidas pela IGF e as do Ministério das Obras Públicas, Transportes e Comunicações serão, relativamente a aspectos técnicos e operacionais e nos termos expressamente previstos na legislação e no contrato de concessão, pelo Instituto Nacional de Transporte Ferroviário (INTF).
 
-4 - No âmbito das suas atribuições de fiscalização, o INTF fiscalizará, entre outros aspectos, a actividade do concessionário em tudo o que respeite à exploração, com vista à verificação, designadamente:
+4 - No âmbito das suas atribuições de fiscalização e de gestor do contrato, o IMT, I. P., fiscaliza, entre outros aspetos, a atividade do concessionário em tudo o que respeite à exploração, com vista à verificação, designadamente:
 
 a) Das condições de segurança, operacionalidade, eficiência, rapidez, comodidade, conforto e asseio do material circulante e dos demais meios de exploração ferroviária em geral;
 
@@ -17,3 +17,7 @@ c) Da disponibilidade, qualidade e quantidade dos recursos humanos e da sua prep
 d) Do livre acesso de todos os passageiros que utilizem o sistema aos serviços que integrem a exploração do mesmo, sem qualquer discriminação quanto às condições de acesso e realização, para além das impostas pelo regime tarifário;
 
 e) Do cumprimento de todas as normas legais, regulamentares e contratuais aplicáveis à exploração da concessão, bem como das imposições e directrizes impostas pelas autoridades competentes.
+
+5 - A concessão está, ainda, sujeita à regulação e supervisão da Autoridade da Mobilidade e dos Transportes, nos termos do Decreto-Lei n.º 78/2014, de 14 de maio, e do Decreto-Lei n.º 217/2015, de 7 de outubro, ambos na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 174-A/2019 - Diário da República n.º 243/2019, 1º Suplemento, Série I de 2019-12-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-a-2019-127380609), em vigor a partir de 2019-12-19

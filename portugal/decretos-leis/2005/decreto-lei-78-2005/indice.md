@@ -30,11 +30,15 @@
 
 [Base VI — Regime de riscos](anexo/base-vi.md)
 
+[Base VI-A — Procedimento de acerto](anexo/base-vi-a.md)
+
 [Base VII — Reposição do equilíbrio financeiro](anexo/base-vii.md)
 
 [Base VIII — Tarifas pela utilização da infra-estrutura e outros pagamentos](anexo/base-viii.md)
 
-[Base IX — Regime tarifário base](anexo/base-ix.md)
+[Base VIII-A — Energia de tração](anexo/base-viii-a.md)
+
+[Base IX — Atualização tarifária](anexo/base-ix.md)
 
 [Base IX-A — Regime tarifário facultativo](anexo/base-ix-a.md)
 
@@ -45,6 +49,8 @@
 [Base XII — Contratos acessórios](anexo/base-xii.md)
 
 [Base XIII — Material circulante](anexo/base-xiii.md)
+
+[Base XIII-A — Material circulante](anexo/base-xiii-a.md)
 
 [Base XIV — Fiscalização e monitorização](anexo/base-xiv.md)
 
