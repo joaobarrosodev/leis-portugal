@@ -8,6 +8,8 @@ b) Medicamentos não sujeitos a receita médica comparticipados.
 
 2 - (Revogado).
 
-3 - Ficam excluídos do disposto no n.º 1 os medicamentos sujeitos a receita médica restrita que sejam de uso exclusivamente hospitalar de acordo com a alínea a) do n.º 1 do artigo 118.º do Decreto-Lei n.º 176/2006, de 30 de agosto.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 7.º do/a [Portaria n.º 405-A/2019 - Diário da República n.º 244/2019, 1º Suplemento, Série I de 2019-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/405-a-2019-127442478), em vigor a partir de 2019-12-20
 
 > Alterado pelo/a Artigo 8.º do/a [Portaria n.º 154/2016 - Diário da República n.º 102/2016, Série I de 2016-05-27](https://diariodarepublica.pt/dr/detalhe/portaria/154-2016-74534746), em vigor a partir de 2016-06-26
