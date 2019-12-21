@@ -1,0 +1,7 @@
+### MED.B.050 Sistema musculoesquelético
+
+a) Os requerentes que não possuam uma altura na posição sentada, um comprimento de braços e pernas e força muscular suficientes para o exercício seguro dos privilégios da licença devem ser considerados inaptos. No entanto, se a altura na posição sentada, o comprimento de braços e pernas e a força muscular são suficientes para o exercício seguro dos privilégios em relação a um certo tipo de aeronave, o que pode ser demonstrado, se necessário, através de um teste médico de voo ou de simulador de voo, o requerente pode ser considerado apto e os seus privilégios devem ser limitados em conformidade.
+
+b) Os requerentes que não possuam um uso funcional satisfatório do sistema musculoesquelético que lhes permita exercer de forma segura os privilégios da licença devem ser considerados inaptos. No entanto, se o uso funcional do sistema musculoesquelético é satisfatório para o exercício seguro dos privilégios em relação a um certo tipo de aeronave, o que pode ser demonstrado, se necessário, através de um teste médico de voo ou de simulador de voo, o requerente pode ser considerado apto e os seus privilégios devem ser limitados em conformidade.
+
+c) Em caso de dúvida no contexto das avaliações referidas nas alíneas a) e b), os requerentes de um certificado médico de classe 1 devem ser remetidos para o avaliador médico da autoridade de licenciamento e os requerentes de um certificado médico de classe 2 devem ser avaliados em consulta com o avaliador médico da autoridade de licenciamento.

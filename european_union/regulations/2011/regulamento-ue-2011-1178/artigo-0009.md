@@ -1,6 +1,6 @@
 ###### Artigo 9.º — Crédito pela formação iniciada antes da aplicação do presente regulamento
 
-1. No que respeita à emissão de licenças Parte FCL em conformidade com o anexo I, será atribuído crédito total à formação iniciada antes da data de aplicação do presente regulamento em conformidade com os requisitos e procedimentos das Autoridades Comuns da Aviação, sob a supervisão regulamentar de um Estado-Membro recomendado para o reconhecimento mútuo no âmbito do sistema das Autoridades Comuns da Aviação relativamente aos JAR pertinentes, desde que a formação e as provas tenham sido completadas até 8 de Abril de 2016, o mais tardar.
+1. No que respeita à emissão de licenças Parte FCL em conformidade com o anexo I, será atribuído crédito total à formação iniciada antes da data de aplicação do presente regulamento em conformidade com os JAR e os procedimentos, sob a supervisão regulamentar de um Estado-Membro recomendado para o reconhecimento mútuo no âmbito do sistema das Autoridades Comuns da Aviação relativamente aos JAR pertinentes, desde que a formação e as provas tenham sido completadas até 8 de abril de 2016, o mais tardar, e a licença Parte FCL seja emitida até 1 de abril de 2020, o mais tardar.
 
 2. A formação iniciada antes da data de aplicação do presente regulamento em conformidade com o anexo 1 da Convenção de Chicago será creditada para efeitos da emissão de licenças Parte FCL com base num relatório de crédito elaborado pelo Estado-Membro em consulta com a Agência.
 

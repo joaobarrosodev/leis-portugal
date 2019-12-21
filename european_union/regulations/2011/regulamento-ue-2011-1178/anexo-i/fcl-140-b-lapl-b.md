@@ -1,0 +1,5 @@
+### FCL.140.B LAPL(B) — Requisitos em matéria de experiência recente
+
+a) Os titulares de uma LAPL(B) apenas podem exercer os privilégios da sua licença se tiverem realizado, nos últimos 24 meses, numa classe de balões, pelo menos: 1. Seis horas de voo como PIC, incluindo 10 descolagens e aterragens; e 2. Um voo de treino com um instrutor; 3. Além disso, se o piloto estiver qualificado para voar em mais do que uma classe de balões, para poder usar os seus privilégios numa outra classe deve ter realizado pelo menos três horas de voo na classe em causa nos últimos 24 meses, incluindo três descolagens e aterragens;
+
+b) Os titulares de uma LAPL(B) que não cumpram os requisitos previstos em (a) devem, antes de retomar o exercício dos seus privilégios: 1. Superar uma verificação de proficiência na classe adequada com um examinador; ou 2. Realizar o tempo de voo ou as descolagens e aterragens adicionais, voando em duplo comando ou a solo sob a supervisão de um instrutor, para cumprirem os requisitos previstos em a).

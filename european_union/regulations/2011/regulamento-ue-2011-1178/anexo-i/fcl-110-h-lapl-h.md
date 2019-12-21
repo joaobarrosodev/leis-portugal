@@ -1,0 +1,5 @@
+### FCL.110.H LAPL(H) — Requisitos de experiência e obtenção de créditos
+
+a) Os requerentes de uma LAPL(H) devem ter completado 40 horas de instrução de voo em helicópteros. Pelo menos 35 horas devem ter sido voadas no tipo de helicóptero que será utilizado para a prova de perícia. A instrução de voo deve incluir pelo menos: 1. 20 horas de instrução de voo em duplo comando; e 2. 10 horas de voo a solo sob supervisão, incluindo pelo menos cinco horas de voo de navegação a solo com pelo menos um voo de navegação de pelo menos 150 km (80 NM), durante o qual deve ser efectuada uma aterragem com paragem completa num aeródromo diferente do aeródromo de partida;
+
+b) Obtenção de créditos. Os requerentes com experiência prévia como PIC podem obter créditos correspondentes aos requisitos da alínea a). A quantidade de créditos é decidida pela DTO ou ATO onde o piloto realiza o curso de formação, com base numa prova de voo de entrada, mas não pode em caso algum: 1) Exceder o tempo de voo total como PIC; 2) Exceder 50 % das horas exigidas na alínea a); 3) Incluir os requisitos previstos na alínea a), ponto 2.

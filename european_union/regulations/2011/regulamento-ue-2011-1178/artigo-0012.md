@@ -4,36 +4,18 @@
 
 É aplicável a partir de 8 de Abril de 2012.
 
-2. Por derrogação ao n.º 1, os Estados-Membros podem decidir não aplicar até 8 de Abril de 2015 as seguintes disposições do anexo I:
+2-A. Por derrogação ao n.º 1, os Estados-Membros podem decidir não aplicar até 8 de abril de 2020:
 
-a) As disposições relativas às licenças de piloto de aeronaves de descolagem vertical, aeróstatos, balões e planadores;
+1) As seguintes disposições do anexo I relativas às licenças de piloto de planadores e balões;
 
-b) As disposições da subparte B;
+2) As disposições dos anexos VII e VIII a uma organização de formação que ministre formação apenas para obtenção de uma licença nacional elegível em conformidade com o artigo 4.º, n.º 3, do Regulamento (UE) n.º 1178/2011 para conversão numa licença Parte FCL de piloto de aeronaves ligeiras (LAPL) para planadores ou balões, numa licença Parte FCL de piloto de planador (SPL) ou numa licença Parte FCL de piloto de balão (BPL);
 
-c) As disposições dos pontos FCL.800, FCL.805, FCL.815 e FCL.820;
+3) As disposições da subparte B do anexo I.
 
-d) No caso dos helicópteros, as disposições da secção 8 da subparte J;
+4. Em derrogação do n.º 1, os Estados-Membros podem decidir não aplicar, até 20 de junho de 2020, as disposições do presente regulamento aos pilotos titulares de uma licença e do certificado médico conexo, emitidos por um país terceiro envolvido na operação não comercial das aeronaves especificadas no artigo 2.º, n.º 1, alínea b), subalíneas i) ou ii), do Regulamento (CE) n.º 2018/1139. Os Estados-Membros devem tornar públicas essas decisões.
 
-e) As disposições das secções 10 e 11 da subparte J.
+7. Sempre que um Estado-Membro aplique os requisitos dos n.^os^ 2-A e 4, deve notificar a Comissão e a Agência. Essa notificação deve descrever as razões de tal derrogação, assim como o programa de implementação com as ações previstas e o respetivo calendário.
 
-3. Por derrogação ao n.º 1, os Estados-Membros podem decidir não converter, até 8 de Abril de 2014, as licenças de avião e helicóptero não conformes com os JAR que tenham emitido.
-
-4. Por derrogação ao n.º 1, os Estados-Membros podem decidir não aplicar, até 8 de Abril de 2014, as disposições do presente regulamento aos pilotos titulares de uma licença e do certificado médico associado emitidos por um país terceiro envolvido na operação não comercial das aeronaves especificadas no artigo 4.º, n.º 1, alíneas b) ou c), do Regulamento (CE) n.º 216/2008.
-
-5. Por derrogação ao n.º 1, os Estados-Membros podem decidir não aplicar as disposições da secção 3 da subparte B do anexo IV até 8 de Abril de 2015.
-
-6. Por derrogação ao n.º 1, os Estados-Membros podem decidir não aplicar as disposições da subparte C do anexo IV até 8 Abril 2014.
-
-7. Sempre que um Estado-Membro aplique as disposições dos números 2 a 6, deve notificar a Comissão e a Agência. Essa notificação deve descrever as razões de tal derrogação, assim como o programa de implementação com as acções previstas e o respectivo calendário.
+8. Em derrogação ao disposto no n.º 1, subparte FCL.315.A, a segunda frase da alínea a) da subparte FCL.410.A e a alínea c) da subparte FCL.725.A do anexo I (Parte FCL) são aplicáveis a partir de 20 de dezembro de 2019.
 
 O presente regulamento é obrigatório em todos os seus elementos e directamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 3 de Novembro de 2011.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
----

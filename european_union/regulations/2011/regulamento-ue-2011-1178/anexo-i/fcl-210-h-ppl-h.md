@@ -1,0 +1,7 @@
+### FCL.210.H PPL(H) — Requisitos de experiência e atribuição de créditos
+
+a) Os requerentes de uma PPL(H) devem ter realizado pelo menos 4cinco horas de instrução de voo em helicópteros, cinco das quais podem ter sido realizadas num FNPT ou FFS, incluindo pelo menos: 1. 25 horas de instrução de voo em duplo comando; e 2. 10 horas de voo a solo sob supervisão, incluindo pelo menos cinco horas de voo de navegação a solo com pelo menos um voo de navegação de pelo menos 185 km (100 NM), com a realização de aterragens com paragem completa em dois aeródromos diferentes do aeródromo de partida. 3. 35 das 45 horas de instrução de voo devem ser realizadas no mesmo tipo de helicóptero que o utilizado para a prova de perícia;
+
+b) Requisitos específicos para um requerente titular de uma LAPL(H). Os requerentes de uma PPL(H) titulares de uma LAPL(H) têm de completar um curso de formação numa DTO ou numa ATO. O curso de formação incluirá pelo menos cinco horas de voo em duplo comando e pelo menos um voo de navegação a solo sob supervisão de pelo menos 185 km (100 NM), com a realização de aterragens com paragem completa em dois aeródromos diferentes do aeródromo de partida;
+
+c) Aos requerentes titulares de uma licença de piloto para outra categoria de aeronaves, com excepção de balões, será atribuído 10 % do tempo total de voo como PIC no mesmo tipo de aeronave até um máximo de seis horas. A quantidade de créditos atribuídos não pode incluir em caso algum os requisitos previstos em a)2.

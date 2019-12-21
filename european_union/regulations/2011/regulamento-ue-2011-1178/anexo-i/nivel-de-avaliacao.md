@@ -1,0 +1,3 @@
+#### NÍVEL DE AVALIAÇÃO
+
+12. O requerente de uma MPL deve ter demonstrado bom desempenho em todas as 9 unidades de competência especificadas no n.º 13 abaixo, no nível de competência avançado necessário para operar e interagir como co-piloto num avião multipiloto de turbina, em condições de voo à vista e por instrumentos. A avaliação deve confirmar que o controlo do avião ou das situações é sempre mantido, de modo a garantir o bom resultado de um procedimento ou de uma manobra. O requerente deve demonstrar consistentemente os conhecimentos, a perícia e as atitudes necessários para a operação segura do tipo de avião em causa, em conformidade com os critérios de performance da licença MPL.

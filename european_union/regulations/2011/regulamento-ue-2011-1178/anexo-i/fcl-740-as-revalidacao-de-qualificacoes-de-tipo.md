@@ -1,0 +1,5 @@
+### FCL.740.As Revalidação de qualificações de tipo — aeróstatos
+
+a) Revalidação. Para revalidar as qualificações de tipo para aeróstatos, o requerente deve: 1. Passar uma verificação de proficiência em conformidade com o Apêndice 9 da presente parte no tipo de aeróstato pertinente nos três meses imediatamente anteriores à data de expiração da qualificação; e 2. Completar pelo menos duas horas como piloto no tipo de aeróstato em causa durante o período de validade da qualificação. A duração da verificação de proficiência pode ser contabilizada nas duas horas. 3. A revalidação de uma IR(As), caso se seja titular de tal qualificação, pode ser combinada com uma verificação de proficiência para a revalidação de uma qualificação de classe ou de tipo;
+
+b) Um requerente que não obtenha aprovação em todas as secções de uma verificação de proficiência antes da data de expiração de uma qualificação de tipo não poderá usar os privilégios dessa qualificação enquanto não obtiver aprovação na verificação de proficiência.

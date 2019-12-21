@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-11-25 | Regulamento (UE) n. o 1178/2011 da Comissão, de 3 de Novembro de 2011 |
+| 2019-12-21 | REGULAMENTO (UE) N. o 290/2012 e mais 10 atos |

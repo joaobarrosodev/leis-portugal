@@ -1,0 +1,5 @@
+### FCL.135.A LAPL(A) — Extensão dos privilégios a outra classe ou variante de avião
+
+a) Os privilégios de uma LAPL(A) estarão limitados à classe e variante de aviões ou TMG em que a prova de perícia foi realizada. Esta restrição pode ser eliminada quando o piloto tiver completado numa outra classe: 1. Três horas de instrução de voo, incluindo: i) 10 descolagens e aterragens em duplo comando, e ii) 10 descolagens e aterragens a solo sob supervisão. 2. Uma prova de perícia para demonstrar um nível adequado de competências práticas na nova classe. Durante a prova de perícia, o requerente deve também demonstrar ao examinador um nível adequado de conhecimentos teóricos para a outra classe nas seguintes matérias: i) procedimentos operacionais, ii) performance e planeamento do voo, iii) conhecimentos gerais sobre a aeronave.
+
+b) Para alargar os privilégios a outra variante dentro de uma classe, o piloto deve ou realizar formação em diferenças ou de familiarização. A formação em diferenças deve ser registada na caderneta de voo do piloto ou num documento equivalente e ser assinada pelo instrutor.

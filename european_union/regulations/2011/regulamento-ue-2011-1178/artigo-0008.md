@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Condições para a aceitação das licenças de países terceiros
 
-1. Sem prejuízo do artigo 12.º do Regulamento (CE) n.º 216/2008 e caso não haja acordos concluídos entre a União e um país terceiro que abranjam as licenças de piloto, os Estados-Membros podem aceitar as licenças dos países terceiros e os certificados médicos associados emitidos por ou em nome de países terceiros, de acordo com as disposições do anexo III do presente regulamento.
+1. Sem prejuízo do artigo 12.º do Regulamento (CE) n.º 216/2008 e caso não haja acordos concluídos entre a União e um país terceiro que abranjam as licenças de piloto, os Estados-Membros podem aceitar as licenças, qualificações ou certificados dos países terceiros e os certificados médicos conexos emitidos por ou em nome de países terceiros, de acordo com as disposições do anexo III do presente regulamento.
 
 2. Os candidatos a licenças Parte FCL que já sejam titulares de pelo menos uma licença, qualificação ou certificado equivalentes emitidos por um país terceiro em conformidade com o anexo 1 da Convenção de Chicago devem cumprir todos os requisitos do anexo I do presente regulamento, com excepção dos requisitos relacionados com a duração do curso, o número de lições e o número de horas de treino específico, que podem ser reduzidos.
 

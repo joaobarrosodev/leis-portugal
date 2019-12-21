@@ -1,0 +1,51 @@
+### J. Curso integrado CPL – Helicópteros
+
+1. O objectivo de um curso integrado CPL(H) é treinar pilotos ao nível de proficiência necessário para a emissão de uma CPL(H).
+
+2. Um requerente que pretenda realizar um curso integrado CPL(H) deve completar todas as fases de instrução num curso de formação contínua organizado por uma ATO.
+
+3. Um requerente pode ser admitido numa formação como principiante (ab initio) ou como titular de uma PPL(H) emitida em conformidade com o anexo 1 da Convenção de Chicago. No caso de um titular de uma PPL(H), será creditada 50 % da experiência relevante, até um máximo de:
+
+a) 40 horas, das quais um máximo de 20 horas pode ser de instrução em duplo comando; ou
+
+b) 50 horas, das quais um máximo de 25 horas pode ser de instrução em duplo comando, caso tenha sido obtida uma qualificação de voo nocturno para helicópteros.
+
+4. O curso consistirá em:
+
+a) Instrução teórica ao nível de conhecimentos exigido para a CPL(H); e
+
+b) Treino de voo à vista e por instrumentos.
+
+5. Um requerente que reprove ou que não consiga realizar a totalidade do curso CPL(H) pode requerer à autoridade competente o exame teórico e a prova de perícia para uma licença com privilégios inferiores, caso estejam cumpridos os requisitos aplicáveis.
+
+6. Um curso aprovado de conhecimentos teóricos CPL(H) consistirá em pelo menos 350 horas de instrução, ou 200 horas caso o requerente seja titular de uma PPL.
+
+7. Um requerente deve demonstrar um nível de conhecimentos correspondente aos privilégios concedidos ao titular de uma CPL(H).
+
+8. O treino de voo consistirá num total de pelo menos 13cinco horas, incluídos todos os testes de progresso, das quais um máximo de cinco horas pode ser tempo de instrumentos em terra. No total das 13cinco horas, os requerentes devem efectuar pelo menos:
+
+a) 85 horas de instrução em duplo comando, das quais:
+
+i) até 75 horas de instrução de voo à vista, que podem incluir:
+
+1. 30 horas num FFS de helicóptero, nível C/D; ou
+
+2. 25 horas num FTD 2,3 de helicóptero; ou
+
+3. 20 horas num FNPT II/III de helicóptero; ou
+
+4. 20 horas num avião ou TMG.
+
+ii) um máximo de 10 horas pode ser de instrução de instrumentos, podendo incluir cinco horas em pelo menos um helicóptero FNPT I ou num avião.
+
+b) 50 horas como PIC, das quais 3cinco horas podem ser como SPIC. Deverão ser cumpridas pelo menos 14 horas de voo diurno a solo e uma hora de voo nocturno a solo;
+
+c) 10 horas de voo de navegação em duplo comando;
+
+d) 10 horas de voo de navegação como PIC, incluindo um voo de navegação VFR de pelo menos 185 km (100 NM), durante o qual devem ser efectuadas aterragens com paragem completa em dois aeródromos diferentes do aeródromo de partida;
+
+e) Deverão ser realizadas cinco horas de voo nocturno em helicópteros, das quais três horas de instrução em duplo comando, incluindo pelo menos uma hora de navegação e cinco circuitos nocturnos a solo. Cada circuito incluirá uma descolagem e uma aterragem;
+
+f) 10 horas de instrução de instrumentos em duplo comando, das quais pelo menos cinco horas num helicóptero.
+
+9. Após a conclusão do treino de voo, o requerente terá de realizar a prova de perícia para a CPL(H).

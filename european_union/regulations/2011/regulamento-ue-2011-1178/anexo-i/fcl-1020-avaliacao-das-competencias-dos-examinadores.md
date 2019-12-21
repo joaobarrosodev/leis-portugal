@@ -1,0 +1,3 @@
+### FCL.1020 Avaliação das competências dos examinadores
+
+Os requerentes de um certificado de examinador têm de demonstrar a sua competência a um inspector da autoridade competente ou a um examinador sénior especificamente autorizado para tal pela autoridade competente responsável pelo certificado de examinador através da condução de uma prova de perícia, de uma verificação de proficiência ou de uma avaliação de competência no papel de examinador para o qual pretendem obter privilégios, e que incluirá o «briefing», a condução da prova de perícia, verificação de proficiência ou avaliação de competência e a avaliação da pessoa que deve passar a prova, a verificação ou a avaliação, bem como o «debriefing» e o registo de dados na documentação.

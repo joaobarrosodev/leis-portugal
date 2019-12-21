@@ -1,0 +1,9 @@
+### FCL.925 Requisitos adicionais aplicáveis aos instrutores para a MPL
+
+a) Os instrutores que ministram formação para a MPL devem: 1. Ter concluído com sucesso um curso de formação para instrutor para a MPL numa ATO; e 2. Adicionalmente, para as fases básica, intermédia e avançada do curso de formação integrado da MPL: i) ter experiência em operações multipiloto, e ii) ter realizado formação inicial de gestão de recursos de tripulação com um operador de transporte aéreo comercial certificado de acordo com os requisitos de operações aéreas aplicáveis.
+
+b) Curso de formação de instrutores MPL 1. O curso de formação de instrutores MPL deve compreender pelo menos 14 horas de formação. Após a realização do curso de formação, o requerente terá de se submeter a uma avaliação das competências de instrutor e dos conhecimentos sobre a abordagem baseada na competência aplicada à formação. 2. A avaliação consistirá numa demonstração prática de instrução de voo na fase adequada do curso de formação MPL. Esta avaliação será conduzida por um examinador qualificado em conformidade com a subparte K. 3. Após a boa conclusão do curso de formação de MPL, a ATO emitirá ao requerente um certificado de qualificação de instrutor MPL.
+
+c) Para manter os privilégios, o instrutor terá de, nos 12 meses anteriores, ter realizado, no quadro de um curso de formação MPL: 1. Uma sessão em simulador de pelo menos três horas; ou 2. Um exercício aéreo de pelo menos uma hora que compreenda pelo menos duas descolagens e aterragens.
+
+d) Caso o instrutor não tenha cumprido os requisitos da alínea b), antes de exercer os privilégios para dar instrução de voo para a MPL, deve: 1. Seguir uma formação de refrescamento numa ATO para atingir o nível de competência necessário para passar a avaliação de competências de instrutor; e 2. Passar a avaliação de competências de instrutor estabelecida na alínea a)2.

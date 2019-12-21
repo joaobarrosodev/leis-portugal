@@ -1,0 +1,7 @@
+### FCL.125 LAPL — Prova de perícia
+
+a) Os requerentes de uma LAPL devem demonstrar através da realização de uma prova de perícia a sua aptidão para executarem, como PIC, numa categoria de aeronave adequada, os procedimentos e manobras pertinentes com a competência adequada aos privilégios concedidos;
+
+b) Os requerentes da prova de perícia devem ter recebido instrução de voo na mesma classe ou no mesmo tipo de aeronave a ser utilizada para a prova de perícia. Os privilégios serão limitados à classe ou ao tipo utilizado para a prova de perícia até serem averbadas extensões adicionais na licença, em conformidade com a presente subparte;
+
+c) *Critérios de aprovação* 1. A prova de perícia será dividida em diferentes secções, representando todas as diferentes fases de voo adequadas à categoria de aeronave pilotada. 2. A reprovação em qualquer item de uma secção fará com que o requerente reprove em toda a secção. Caso o requerente reprove apenas numa secção, terá de repetir apenas essa secção. A reprovação em mais de uma secção significa a reprovação do requerente em toda a prova. 3. Quando for necessária a repetição da prova em conformidade com o ponto 2, a reprovação em qualquer secção, incluindo aquelas em que foi obtida aprovação numa tentativa prévia, fará com que o requerente reprove em toda a prova. 4. A reprovação em todas as secções da prova em duas tentativas exige treino prático adicional.
