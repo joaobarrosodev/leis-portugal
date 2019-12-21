@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-10-29 | Directiva 2010/65/UE do Parlamento Europeu e do Conselho, de 20 de Outubro de 2010 |
 | 2019-06-27 | DIRETIVA (UE) 2019/883 |
+| 2019-12-21 | DIRETIVA (UE) 2017/2109 |

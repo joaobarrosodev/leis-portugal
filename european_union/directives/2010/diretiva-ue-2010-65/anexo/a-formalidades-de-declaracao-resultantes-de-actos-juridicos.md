@@ -13,3 +13,5 @@ Esta categoria de formalidades de declaração inclui as informações que devem
 5. Notificação de informações em matéria de segurança
 
 6. Declaração sumária de entrada
+
+7. Informações sobre as pessoas a bordo
