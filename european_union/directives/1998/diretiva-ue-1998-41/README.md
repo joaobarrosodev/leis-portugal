@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1998-07-02 | Directiva 98/41/CE do Conselho de 18 de Junho de 1998 |
 | 2008-12-11 | DIRECTIVA 2002/84/CE e mais 1 ato |
+| 2019-12-21 | DIRETIVA (UE) 2017/2109 |

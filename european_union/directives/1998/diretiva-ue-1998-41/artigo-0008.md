@@ -1,13 +1,7 @@
 ###### Artigo 8.º
 
-Todas as companhias que tenham assumido a responsabilidade pela exploração de um navio de passageiros devem, sempre que os artigos 4.º e 5.º o exijam:
+1. As companhias responsáveis pela exploração de um navio de passageiros devem designar, sempre que os artigos 4.º e 5.º da presente diretiva o exijam, um assentador de passageiros responsável pela declaração das informações referidas nessas disposições na plataforma única criada nos termos do artigo 5.º da Diretiva 2010/65/UE ou à autoridade designada através do sistema de identificação automática.
 
-— criar um sistema de registo de informações sobre passageiros. Esse sistema deve obedecer aos critérios previstos no artigo 11.º,
+2. Os dados pessoais recolhidos nos termos do artigo 5.º da presente diretiva não podem ser conservados pela companhia durante mais tempo do que o necessário para efeitos da presente diretiva, e, em qualquer caso, apenas até ao momento em que a viagem do navio em causa tenha sido completada de forma segura e os dados tenham sido declarados na plataforma única criada nos termos do artigo 5.º da Diretiva 2010/65/UE. Sem prejuízo de outras obrigações legais específicas requeridas pelo direito da União ou pelo direito nacional, inclusive para fins estatísticos, assim que as informações já não forem necessárias para este efeito, devem ser suprimidas automaticamente e sem demora injustificada.
 
-— designar um assentador de passageiros responsável pela conservação dessas informações e pela sua comunicação, em caso de emergência ou na sequência de um acidente.
-
-A companhia deve garantir que as informações exigidas pela presente directiva estejam facilmente disponíveis, a qualquer momento, podendo ser facultadas à autoridade designada para efeitos de busca e salvamento na eventualidade de uma emergência ou na sequência de um acidente.
-
-Os dados pessoais recolhidos ao abrigo do artigo 5.º não devem ser conservados mais do que o tempo necessário para efeitos da presente directiva.
-
-A companhia deve garantir que as informações específicas relativas às pessoas que declararam necessitar de cuidados ou assistência especiais em situações de emergência são devidamente registadas e comunicadas ao comandante do navio de passageiros antes da partida deste.
+3. As companhias devem garantir que as informações específicas relativas aos passageiros que tenham declarado necessitar de cuidados ou de assistência especiais em situações de emergência sejam devidamente registadas e comunicadas ao comandante do navio de passageiros antes da partida deste.

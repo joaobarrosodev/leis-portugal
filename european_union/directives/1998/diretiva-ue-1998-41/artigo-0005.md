@@ -1,15 +1,15 @@
-###### Artigo 5º
+###### Artigo 5.º
 
-1. Para todos os navios de passageiros que partam de um porto situado num Estado-membro para viagens numa distância superior a 20 milhas do ponto de partida devem ser registadas as seguintes informações:
+1. Caso um navio de passageiros que parta de um porto situado num Estado-Membro para fazer uma viagem cuja distância navegada desde o ponto de partida até ao porto de escala seguinte seja superior a 20 milhas, devem ser registadas as seguintes informações:
 
-- os apelidos das pessoas a bordo,
+— os apelidos das pessoas a bordo, os seus nomes próprios, o seu género, a sua nacionalidade, e as suas datas de nascimento,
 
-- os nomes próprios ou as suas iniciais,
+— elementos sobre cuidados ou assistência especiais eventualmente necessários em situações de emergência, quando comunicados voluntariamente pelos passageiros,
 
-- o sexo,
+— se o Estado-Membro assim o entender, um número de telefone de contacto em caso de emergência, quando comunicado voluntariamente pelos passageiros.
 
-- a indicação da categoria etária da pessoa (adulto, criança, bebé) ou a idade ou ano de nascimento,
+2. As informações a que se refere o n.º 1 devem ser recolhidas antes da partida do navio de passageiros, e declaradas na plataforma única criada nos termos do artigo 5.º da Diretiva 2010/65/UE após a partida do navio, no máximo 15 minutos após a partida.
 
-- elementos sobre a necessidade de cuidados ou assistência especiais em situações de emergência, quando comunicados voluntariamente pelos passageiros.
+3. Durante um período transitório de seis anos a partir de 20 de dezembro de 2017, os Estados-Membros podem continuar a permitir que as informações sejam comunicadas ao assentador de passageiros da companhia ou ao sistema da companhia instalado em terra para o mesmo efeito, em vez de exigirem que sejam declaradas na plataforma única.
 
-2. Estas informações devem ser recolhidas antes da partida e ser comunicadas ao assentador de passageiros da companhia ou a um sistema da companhia instalado em terra para o mesmo efeito, o mais tardar 30 minutos após a partida do navio.
+4. Sem prejuízo de outras obrigações legais necessárias para o cumprimento da legislação da União e da legislação nacional sobre a proteção de dados, os dados pessoais recolhidos para efeitos da presente diretiva não podem ser tratados nem utilizados para outros fins. Estes dados pessoais devem ser sempre tratados em conformidade com a legislação da União sobre a proteção de dados e a privacidade, e devem ser suprimidos automaticamente e sem demora injustificada assim que já não forem necessários.
