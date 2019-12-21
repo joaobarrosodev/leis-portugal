@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Inspecções inicial e aprofundada
 
-Os Estados-Membros asseguram que os navios que são seleccionados para inspecção em conformidade com o artigo 12.º sejam submetidos a uma inspecção inicial ou a uma inspecção aprofundada do seguinte modo:
+Os Estados-Membros asseguram que os navios selecionados para inspeção nos termos do artigo 12.º ou do artigo 14.º-A sejam submetidos a uma inspeção inicial ou a uma inspeção aprofundada, do seguinte modo:
 
 1. Em cada inspecção inicial de um navio, a autoridade competente assegura-se de que, no mínimo, o inspector:
 

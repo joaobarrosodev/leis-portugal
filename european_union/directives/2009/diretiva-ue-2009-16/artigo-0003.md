@@ -12,6 +12,8 @@ Os Estados-Membros que não têm portos marítimos e que podem verificar que do 
 
 Os Estados-Membros que não têm portos marítimos comunicam à Comissão, até à data da transposição da presente directiva, o número total de embarcações e o número total de navios que fizeram escala nos seus portos durante o período de três anos acima referido, e informam a Comissão de qualquer alteração subsequente desses números.
 
+A presente diretiva aplica-se igualmente às inspeções de navios ro-ro de passageiros e de embarcações de passageiros de alta velocidade realizadas fora de um porto ou fora de um ancoradouro durante um serviço regular, nos termos do artigo 14.º-A.
+
 2. Relativamente aos navios de arqueação bruta inferior a 500 GT, os Estados-Membros aplicam as disposições das convenções relevantes e, na medida em que nenhuma convenção seja aplicável, tomam as medidas necessárias para garantir que tais navios não representam um perigo manifesto para a segurança, a saúde ou o ambiente. Para efeitos do presente número, os Estados-Membros orientam-se pelo anexo 1 do MA de Paris.
 
 3. Na inspeção de navios que arvorem a bandeira de um Estado que não seja parte numa convenção, os Estados-Membros asseguram que o tratamento dado a esses navios e às suas tripulações não seja mais favorável do que o reservado aos navios que arvorem bandeira de um Estado que seja parte nessa convenção. Esses navios são submetidos a uma inspeção aprofundada, segundo os procedimentos estabelecidos pelo MA de Paris.

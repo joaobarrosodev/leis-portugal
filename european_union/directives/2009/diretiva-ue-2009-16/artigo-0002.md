@@ -68,6 +68,16 @@ k) A Convenção Internacional sobre a Responsabilidade Civil por Danos resultan
 
 23. «Certificado de trabalho marítimo», o certificado referido na Regra 5.1.3 da CTM 2006;
 
-24. «Declaração de conformidade do trabalho marítimo», a declaração referida na Regra 5.1.3 da CTM 2006.
+24. «Declaração de conformidade do trabalho marítimo», a declaração referida na Regra 5.1.3 da CTM 2006;
+
+25. «Navio ro-ro de passageiros», um navio equipado de forma a permitir o embarque e o desembarque diretos em marcha de veículos rodoviários ou ferroviários, e que transporta mais de 12 passageiros;
+
+26. «Embarcação de passageiros de alta velocidade», uma embarcação conforme definida na regra 1 do capítulo X da SOLAS 74, que transporta mais de 12 passageiros;
+
+27. «Serviço regular», uma série de travessias efetuadas por um navio ro-ro de passageiros ou por uma embarcação de passageiros de alta velocidade a fim de servir o tráfego entre dois ou mais portos, ou uma série de viagens de ou para o mesmo porto sem escalas intermédias:
+
+i) segundo um horário publicado, ou
+
+ii) com uma regularidade ou frequência tais que constituam uma série manifestamente sistemática.
 
 Todas as referências feitas na presente diretiva a convenções, códigos internacionais e resoluções, inclusive no respeitante a certificados e outros documentos, devem ser consideradas como sendo referências às versões atualizadas dessas convenções, códigos internacionais e resoluções.
