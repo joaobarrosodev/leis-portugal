@@ -1,3 +1,0 @@
-### 2. Informação sobre o carregamento e a estabilidade
-
-Verificar se estão instaladas e são utilizadas escalas de calado fiáveis, quando aplicável; se estão previstas medidas para assegurar que a carga do navio não seja excessiva e que a linha de carga de compartimentação apropriada não está submersa; se a avaliação do carregamento e da estabilidade é efectuada como exigido; se os veículos de mercadorias e outra carga são pesados quando necessário e os dados transmitidos ao navio para utilização na avaliação do carregamento e da estabilidade; se os planos para limitação de avarias estão afixados de forma permanente e se existem folhetos com as informações relativas à limitação de avarias à disposição dos oficiais do navio.

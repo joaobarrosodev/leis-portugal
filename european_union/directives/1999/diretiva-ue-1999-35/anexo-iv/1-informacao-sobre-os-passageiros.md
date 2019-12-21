@@ -1,3 +1,0 @@
-### 1. Informação sobre os passageiros
-
-Verificar os meios utilizados para assegurar que não é excedido o número de passageiros que o *ferry ro-ro* ou a embarcação de passageiros de alta velocidade (a seguir «navio») está certificado para transportar; se o sistema de registo das informações relativas aos passageiros satisfaz as regras estabelecidas e é eficaz; o modo como a informação sobre o número total de passageiros é transmitida ao comandante e, nos casos adequados, como os passageiros que efectuam uma travessia de ida e volta sem ir a terra são contabilizados no total para a viagem de regresso.
