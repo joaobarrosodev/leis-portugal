@@ -14,9 +14,11 @@ c) A exploração de outros bens compreendidos no estabelecimento industrial ou 
 
 d) A exploração de actividades comerciais e operacionais em estações de passageiros, cuja gestão lhe esteja atribuída;
 
-e) A locação ou outras formas de cedência de utilização ou de prestação de serviços relacionados com a utilização do material circulante;
+e) A exploração de atividades de fabrico e venda, bem como de serviços de manutenção, reparação, grande reparação e reabilitação, de material circulante ferroviário, incluindo todas as atividades complementares, como estudos e conceção de instalações oficinais, fabrico, reparação e manutenção de componentes eletrónicos de ferrovia e desenvolvimento de soluções informáticas;
 
-f) Outras actividades complementares ou subsidiárias do seu objecto principal, bem como de outros ramos de actividade comercial ou industrial dele acessórios que não prejudiquem a sua prossecução.
+f) A locação ou outras formas de cedência de utilização ou de prestação de serviços relacionados com a utilização do material circulante;
+
+g) Outras actividades complementares ou subsidiárias do seu objecto principal, bem como de outros ramos de actividade comercial ou industrial dele acessórios que não prejudiquem a sua prossecução.
 
 4 - No exercício do objecto definido no número anterior, a CP, E. P. E., pode:
 
@@ -25,3 +27,13 @@ a) Constituir sociedades ou adquirir partes de capital, nos termos da lei;
 b) Celebrar com outras empresas ou entidades os acordos que se revelem necessários ou convenientes para melhor satisfação das necessidades do público e das exigências do serviço de que está incumbida;
 
 c) Praticar todos os actos que se revelem necessários ou convenientes à prossecução do seu objecto.
+
+5 - ...
+
+6 - São objeto de contratos a celebrar entre a CP, E. P. E., e a Infraestruturas de Portugal, S. A., as condições de gestão e exploração:
+
+a) Das estações a que respeita a atividade referida na alínea d) do n.º 3;
+
+b) De instalações oficinais e de fabricação, manutenção ou reparação de material circulante, a que respeita a atividade referida na alínea e) do n.º 3, quando integrem a infraestrutura ferroviária cuja titularidade de gestão cabe à Infraestruturas de Portugal, S. A.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 174-B/2019 - Diário da República n.º 248/2019, 1º Suplemento, Série I de 2019-12-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/174-b-2019-127504232), em vigor a partir de 2019-12-27, produz efeitos a partir de 2019-12-27
