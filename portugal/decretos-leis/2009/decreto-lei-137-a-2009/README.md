@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-06-12 | Decreto-Lei n.º 137-A/2009 |
 | 2012-03-15 | Decreto-Lei n.º 59/2012 |
 | 2019-01-01 | Decreto-Lei n.º 124-A/2018 |
+| 2019-12-27 | Declaração de Retificação n.º 10/2020 e mais 1 ato |
