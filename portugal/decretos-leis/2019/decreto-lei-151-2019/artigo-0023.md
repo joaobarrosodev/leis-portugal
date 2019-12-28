@@ -5,3 +5,7 @@
 2 - O disposto no n.º 1 do artigo 18.º entra em vigor no dia seguinte ao da publicação do presente decreto-lei.
 
 3 - O n.º 3 do artigo 2.º, o n.º 6 do artigo 3.º e o n.º 2 do artigo 8.º entram em vigor no dia seguinte ao da publicação do presente decreto-lei, devendo nos instrumentos contratuais em causa estipular-se o início da respetiva vigência para a data de entrada em vigor do presente decreto-lei.
+
+4 - Sem prejuízo do disposto no presente artigo, se os instrumentos contratuais a que se refere o número anterior não reunirem na data referida no n.º 1 as condições de eficácia legalmente exigidas, designadamente o visto do Tribunal de Contas, o presente decreto-lei produz efeitos 30 dias após a obtenção deste visto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 175/2019 - Diário da República n.º 249/2019, Série I de 2019-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/175-2019-127582892), em vigor a partir de 2019-12-28
