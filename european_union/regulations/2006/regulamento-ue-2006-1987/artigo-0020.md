@@ -26,6 +26,8 @@ j) Autoridade que insere a indicação;
 
 k) Referência à decisão que originou a indicação;
 
+k-A) Tipo de infração;
+
 l) Conduta a adoptar;
 
 m) Ligação(ões) a outras indicações inseridas no SIS II nos termos do artigo 37.º.

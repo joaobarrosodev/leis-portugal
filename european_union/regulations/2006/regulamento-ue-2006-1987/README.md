@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-12-28 | Regulamento (CE) n. o 1987/2006 do Parlamento Europeu e do Conselho, de 20 de Dezembro de 2006 |
 | 2007-01-17 | leis-portugal (ato por identificar) |
+| 2019-12-28 | REGULAMENTO (UE) 2018/1726 e mais 1 ato |
