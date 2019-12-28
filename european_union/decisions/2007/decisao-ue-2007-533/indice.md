@@ -102,7 +102,7 @@
 
 ## CAPÍTULO VIII
 
-### [►C1](http://publications.europa.eu/resource/celex/32007D0533R%2801%29) INDICAÇÕES DE PESSOAS E OBJECTOS PARA EFEITOS DE CONTROLO DISCRETO OU DE CONTROLO ESPECÍFICO◄
+### INDICAÇÕES DE PESSOAS E OBJECTOS PARA EFEITOS DE CONTROLO DISCRETO OU DE CONTROLO ESPECÍFICO
 
 [Artigo 36.º — Objectivos das indicações e condições de inserção](artigo-0036.md)
 
@@ -125,6 +125,8 @@
 [Artigo 41.º — Acesso da Europol aos dados do SIS II](artigo-0041.md)
 
 [Artigo 42.º — Acesso da Eurojust aos dados do SIS II](artigo-0042.md)
+
+[Artigo 42.º-A — Acesso aos dados no SIS II pelas equipas europeias de guardas de fronteiras e costeiros, pelas equipas que participam na execução de funções relacionadas com o regresso e pelos membros das equipas de apoio à gestão dos fluxos migratórios](artigo-0042-a.md)
 
 [Artigo 43.º — Âmbito do acesso](artigo-0043.md)
 
@@ -202,42 +204,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0001)) Parecer emitido em 25 de Outubro de 2006 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 248 de 16.9.2002, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0002)) JO L 239 de 22.9.2000, p. 19. Convenção alterada pelo Regulamento (CE) n.º 1160/2005 do Parlamento Europeu e do Conselho (JO L 191 de 22.7.2005, p. 18).
+> ([^2^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 105 de 13.4.2006, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0003)) JO L 328 de 13.12.2001, p. 4.
+> ([^3^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) 2016/794 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, que cria a Agência da União Europeia para a Cooperação Policial (Europol) e que substitui e revoga as Decisões 2009/371/JAI, 2009/934/JAI, 2009/935/JAI, 2009/936/JAI e 2009/968/JAI do Conselho (JO L 135 de 24.5.2016, p. 53).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0004)) JO L 328 de 13.12.2001, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (UE) 2016/1624 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016, relativo à Guarda Europeia de Fronteiras e Costeira, que altera o Regulamento (UE) 2016/399 do Parlamento Europeu e do Conselho e revoga o Regulamento (CE) n.º 863/2007 do Parlamento Europeu e do Conselho, o Regulamento (CE) n.º 2007/2004 do Conselho e a Decisão 2005/267/CE do Conselho (JO L 251 de 16.9.2016, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0005)) JO L 381 de 28.12.2006, p. 4.
+> ([^5^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0006)) JO L 190 de 18.7.2002, p. 1.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0007)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0008)) JO L 12 de 17.1.2004, p. 47.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0009)) JO C 316 de 27.11.1995, p. 2.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0010)) JO L 63 de 6.3.2002, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0011)) JO L 131 de 1.6.2000, p. 43.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0012)) JO L 64 de 7.3.2002, p. 20.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0013)) JO L 176 de 10.7.1999, p. 36.
-
-> ([^14^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0014)) JO L 176 de 10.7.1999, p. 31.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0015)) JO L 176 de 10.7.1999, p. 53.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0016)) Decisão 2004/849/CE do Conselho, de 25 de Outubro de 2004, respeitante à assinatura, em nome da União Europeia, e à aplicação provisória de certas disposições do Acordo entre a União Europeia, a Comunidade Europeia e a Confederação Suíça relativo à associação da Confederação Suíça à execução, à aplicação e ao desenvolvimento do acervo de Schengen (JO L 368 de 15.12.2004, p. 26).
-
-> ([^17^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0017)) Decisão 2004/860/CE do Conselho, de 25 de Outubro de 2004, respeitante à assinatura, em nome da Comunidade Europeia, e à aplicação provisória de certas disposições do Acordo entre a União Europeia, a Comunidade Europeia e a Confederação Suíça relativo à associação da Confederação Suíça à execução, à aplicação e ao desenvolvimento do acervo de Schengen (JO L 370 de 17.12.2004, p. 78).
-
-> ([^18^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0018)) JO L 248 de 16.9.2002, p. 1.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0019)) JO L 105 de 13.4.2006, p. 1.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/cd6d4855-ee84-4442-a8e5-146b2e4b64df.0001.03/DOC_2#src.E0020)) JO L 239 de 22.9.2000, p. 439.
+> ([^6^](http://publications.europa.eu/resource/cellar/414fe1dd-436a-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 239 de 22.9.2000, p. 439.

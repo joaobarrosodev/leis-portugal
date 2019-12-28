@@ -1,3 +1,5 @@
 ###### Artigo 6.º — Sistemas nacionais
 
-Cada Estado-Membro é responsável pela criação, pelo funcionamento e pela manutenção do seu N.SIS II e pela conexão do seu N.SIS II ao NI-SIS.
+1. Cada Estado-Membro é responsável pela instalação, funcionamento, manutenção e desenvolvimento ulterior do respetivo N.SIS II e pela sua ligação à NI-SIS.
+
+2. Cada Estado-Membro é responsável por assegurar a disponibilidade ininterrupta dos dados do SIS II aos utilizadores finais.
