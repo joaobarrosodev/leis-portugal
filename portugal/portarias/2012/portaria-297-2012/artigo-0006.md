@@ -18,6 +18,8 @@ b) Apresentar um plano de formação que contemple formação não disponível n
 
 7 - Os percursos de formação podem integrar uma componente de formação prática em contexto de trabalho com uma duração até 50% do total da carga horária do percurso de formação desde que a duração total da formação não ultrapasse o limite de 600 horas, em condições a definir em sede de regulamento específico.
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 339/2016 - Diário da República n.º 249/2016, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/339-2016-105643545), em vigor a partir de 2019-12-30
+
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133), em vigor a partir de 2014-07-04
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873), em vigor a partir de 2013-07-13

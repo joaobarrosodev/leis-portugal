@@ -26,6 +26,8 @@ As candidaturas são analisadas e classificadas pelo IEFP,I.P., através da Dele
 
 4 - Após a aprovação da candidatura, é assinado o termo de aceitação pela entidade empregadora, nos termos do regulamento específico previsto no n.º 2 do artigo 19.º
 
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 339/2016 - Diário da República n.º 249/2016, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/339-2016-105643545), em vigor a partir de 2019-12-30
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 200/2015 - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/200-2015-69782193), em vigor a partir de 2015-07-11
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133), em vigor a partir de 2014-07-04

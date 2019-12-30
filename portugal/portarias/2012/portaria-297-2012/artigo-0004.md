@@ -13,3 +13,5 @@ d) Não se encontrar em situação de incumprimento no que respeita a apoios fin
 e) Dispor de contabilidade organizada de acordo com o previsto na lei.
 
 2 - A observância dos requisitos é exigida no momento da apresentação da candidatura e durante todo o período de duração do apoio financeiro.
+
+> Revogado pelo/a Artigo 20.º do/a [Portaria n.º 339/2016 - Diário da República n.º 249/2016, Série I de 2016-12-29](https://diariodarepublica.pt/dr/detalhe/portaria/339-2016-105643545), em vigor a partir de 2019-12-30

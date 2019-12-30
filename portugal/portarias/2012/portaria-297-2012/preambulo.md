@@ -24,6 +24,8 @@ Assim:
 
 Ao abrigo do disposto nas alíneas h) do artigo 2.º, d) do n.º 1 do artigo 3.º e c) e d) do artigo 12.º e no n.º 1 do artigo 17.º do Decreto-Lei n.º 132/99, de 21 de abril, manda o Governo, pelos Secretários de Estado do Emprego e do Turismo, o seguinte:
 
-> Nota: [Artigo 4.º, Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873) A presente Portaria aplica-se apenas às candidaturas apresentadas após a sua entrada em vigor.
+> Nota: [Artigo 2.º, Portaria n.º 200/2015 - Diário da República n.º 133/2015, Série I de 2015-07-10](https://diariodarepublica.pt/dr/detalhe/portaria/200-2015-69782193) A presente Portaria aplica -se apenas às candidaturas apresentadas após a sua entrada em vigor.
 
-> Republicado pelo/a Artigo 6.º do/a [Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873), em vigor a partir de 2013-07-13
+> Nota: [Artigo 3.º, Portaria n.º 136-A/2014 - Diário da República n.º 126/2014, 1º Suplemento, Série I de 2014-07-03](https://diariodarepublica.pt/dr/detalhe/portaria/136-a-2014-25345133) A presente Portaria aplica-se apenas às candidaturas apresentadas após a sua entrada em vigor.
+
+> Nota: [Artigo 4.º, Portaria n.º 227/2013 - Diário da República n.º 133/2013, Série I de 2013-07-12](https://diariodarepublica.pt/dr/detalhe/portaria/227-2013-497873) A presente Portaria aplica-se apenas às candidaturas apresentadas após a sua entrada em vigor.
