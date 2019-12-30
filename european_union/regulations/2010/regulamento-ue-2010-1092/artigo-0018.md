@@ -6,4 +6,4 @@
 
 3. Os destinatários dos alertas e recomendações tornados públicos pelo ESRB devem igualmente ter o direito de tornar públicas as suas opiniões e argumentos em resposta àqueles.
 
-4. Caso o Conselho Geral decida não publicar um alerta ou recomendação, o destinatário e, se for caso disso, o Conselho e as ESAs tomam todas as medidas necessárias para a protecção da sua natureza confidencial.
+4. Caso o Conselho Geral decida não publicar um alerta ou recomendação, os destinatários e, se for caso disso, o Parlamento Europeu, o Conselho e as ESAs tomam todas as medidas necessárias para proteger a confidencialidade desse alerta ou recomendação.

@@ -6,4 +6,4 @@ a) «Instituição financeira», qualquer empresa abrangida pela legislação re
 
 b) «Sistema financeiro», todas as instituições, mercados e produtos financeiros e infra-estruturas de mercado;
 
-c) «Risco sistémico», um risco de perturbação do sistema financeiro susceptível de ter consequências negativas graves no mercado interno e na economia real. Todos os tipos de intermediários, de mercados e de infra-estruturas financeiros podem ser, em determinada medida, potencialmente importantes a nível sistémico.
+c) «Risco sistémico», um risco de perturbação do sistema financeiro suscetível de ter consequências negativas graves na economia real da União ou de um ou mais dos seus Estados-Membros e no funcionamento do mercado interno. Todos os tipos de intermediários, de mercados e de infraestruturas financeiros podem ser, em determinada medida, potencialmente importantes a nível sistémico.

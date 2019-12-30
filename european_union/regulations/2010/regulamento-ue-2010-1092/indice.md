@@ -62,36 +62,16 @@
 
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc1-L_2010331PT.01000101-E0001) [JO C 270 de 11.11.2009, p. 1](http://publications.europa.eu/resource/oj/JOC_2009_270_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1096/2010 do Conselho, de 17 de novembro de 2010, que confere ao Banco Central Europeu atribuições específicas no que se refere ao funcionamento do Comité Europeu do Risco Sistémico (JO L 331 de 15.12.2010, p. 162).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc2-L_2010331PT.01000101-E0002) Parecer emitido em 22 de Janeiro de 2010 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Ver página 162 do presente Jornal Oficial.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc3-L_2010331PT.01000101-E0003) Posição do Parlamento Europeu de 22 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e Decisão do Conselho de 17 de Novembro de 2010.
+> ([^3^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao Banco Central Europeu atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc4-L_2010331PT.01000101-E0004) [JO C 40 de 7.2.2001, p. 453](http://publications.europa.eu/resource/oj/JOC_2001_040_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc5-L_2010331PT.01000101-E0005) [JO C 25 E de 29.1.2004, p. 394](http://publications.europa.eu/resource/oj/JOC_2004_025_E_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho 26 de junho de 2013 relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc6-L_2010331PT.01000101-E0006) [JO C 175 E de 10.7.2008, p. 392](http://publications.europa.eu/resource/oj/JOC_2008_175_E_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformes para a resolução de instituições de crédito e de certas empresas de investimento no quadro de um Mecanismo Único de Resolução e de um Fundo Único de Resolução bancária e que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc7-L_2010331PT.01000101-E0007) [JO C 8 E de 14.1.2010, p. 26](http://publications.europa.eu/resource/oj/JOC_2010_008_E_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc8-L_2010331PT.01000101-E0008) [JO C 9 E de 15.1.2010, p. 48](http://publications.europa.eu/resource/oj/JOC_2010_009_E_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc9-L_2010331PT.01000101-E0009) [JO C 184 E de 8.7.2010, p. 214](http://publications.europa.eu/resource/oj/JOC_2010_184_E_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc10-L_2010331PT.01000101-E0010) [JO C 184 E de 8.7.2010, p. 292](http://publications.europa.eu/resource/oj/JOC_2010_184_E_TOC).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc11-L_2010331PT.01000101-E0011) Ver página 12 do presente Jornal Oficial.
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc12-L_2010331PT.01000101-E0012) Ver página 48 do presente Jornal Oficial.
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc13-L_2010331PT.01000101-E0013) Ver página 84 do presente Jornal Oficial.
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc14-L_2010331PT.01000101-E0014) [JO L 87 de 31.3.2009, p. 164](http://publications.europa.eu/resource/oj/JOL_2009_087_R_TOC).
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc15-L_2010331PT.01000101-E0015) [JO L 318 de 27.11.1998, p. 8](http://publications.europa.eu/resource/oj/JOL_1998_318_R_TOC).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc16-L_2010331PT.01000101-E0016) Colect. 2006 página I-03771, ponto 44.
-
-> [(^17^)](http://publications.europa.eu/resource/cellar/c77cb24f-e594-4165-9b28-386bc317114a.0009.02/DOC_1#ntc17-L_2010331PT.01000101-E0017) Ver página 162 do presente Jornal Oficial.
+> ([^7^](http://publications.europa.eu/resource/cellar/1238d9a6-6de7-11ea-b735-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).

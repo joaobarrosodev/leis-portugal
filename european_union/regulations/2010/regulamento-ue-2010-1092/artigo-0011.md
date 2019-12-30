@@ -4,11 +4,11 @@
 
 a) O Presidente e o Primeiro Vice-Presidente do ESRB;
 
-b) O Vice-Presidente do BCE;
+b) O Membro da Comissão Executiva do BCE responsável pela estabilidade financeira e política macroprudencial;
 
-c) Outros quatro membros do Conselho Geral que são igualmente membros do Conselho Geral do BCE, respeitando a necessidade de uma representação equilibrada dos Estados-Membros em geral e entre aqueles cuja moeda é o euro e os restantes. São eleitos pelos e de entre os membros do Conselho Geral que são igualmente membros do Conselho Geral do BCE, por um período de três anos;
+c) Quatro Membros nacionais do Conselho Geral com direito de voto, respeitando a necessidade de uma representação equilibrada dos Estados-Membros entre aqueles que são Estados-Membros participantes na aceção do artigo 2.º, ponto 1, do Regulamento (UE) n.º 1024/2013 e os restantes. São eleitos pelos e de entre os membros nacionais do Conselho Geral com direito de voto por um período de três anos;
 
-d) Um membro da Comissão Europeia;
+d) Um Representante da Comissão;
 
 e) O Presidente da Autoridade Europeia de Supervisão (Autoridade Bancária Europeia);
 
@@ -24,4 +24,4 @@ j) O Presidente do Comité Técnico Consultivo.
 
 Em caso de vacatura de um lugar de membro eleito do Comité Director, o Conselho Geral procede à eleição de um novo membro.
 
-2. As reuniões do Comité Director são convocadas pelo Presidente do ESRB pelo menos trimestralmente, antes de cada reunião do Conselho Geral. O Presidente do ESRB pode também convocar reuniões *ad hoc*.
+2. O Presidente e o primeiro vice-presidente do ESRB organizam conjuntamente as reuniões do Comité Diretor pelo menos trimestralmente, antes de cada reunião do Conselho Geral. O presidente e o primeiro vice-presidente podem também organizar conjuntamente reuniões *ad hoc*.
