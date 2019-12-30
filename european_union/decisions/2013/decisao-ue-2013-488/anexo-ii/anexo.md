@@ -1,3 +1,0 @@
-### ANEXO II
-
-Segurança física

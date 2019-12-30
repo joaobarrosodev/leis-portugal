@@ -1,3 +1,0 @@
-### Apêndice A
-
-Definições

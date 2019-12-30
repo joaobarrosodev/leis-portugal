@@ -1,3 +1,0 @@
-### ANEXO V
-
-Segurança industrial
