@@ -46,6 +46,6 @@ t) Suspender a comercialização ou venda de instrumentos financeiros ou depósi
 
 u) Exigir a saída de uma pessoa singular do conselho de administração de uma empresa de investimento ou de um operador de mercado.
 
-Até [**►M2**](http://publications.europa.eu/resource/celex/32016L1034) 3 de julho de 2017**◄**, os Estados-Membros comunicam à Comissão e à ESMA as disposições legislativas, regulamentares e administrativas que transpõem os n.^os^ 1 e 2. Os Estados-Membros comunicam à Comissão e à ESMA, sem demora injustificada, qualquer alteração subsequente dessas regras.
+Até [**►M3**](http://publications.europa.eu/resource/celex/32016L1034) 3 de julho de 2017**◄**, os Estados-Membros comunicam à Comissão e à ESMA as disposições legislativas, regulamentares e administrativas que transpõem os n.^os^ 1 e 2. Os Estados-Membros comunicam à Comissão e à ESMA, sem demora injustificada, qualquer alteração subsequente dessas regras.
 
 Os Estados-Membros asseguram que existem mecanismos que garantam o pagamento de uma indemnização ou a tomada de outra medida corretiva, em conformidade com a legislação nacional, para compensar qualquer perda financeira ou outro dano sofrido em resultado da violação das disposições da presente diretiva ou do Regulamento (UE) n.º 600/2014.

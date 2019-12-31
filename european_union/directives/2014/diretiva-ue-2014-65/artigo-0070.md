@@ -4,7 +4,7 @@
 
 Os Estados-Membros podem decidir não definir regras em matéria de sanções administrativas para infrações que estejam sujeitas a sanções penais nos termos do seu direito nacional. Nesse caso, os Estados-Membros comunicam à Comissão as disposições do direito penal aplicáveis.
 
-Até [**►M2**](http://publications.europa.eu/resource/celex/32016L1034) 3 de julho de 2017**◄**, os Estados-Membros notificam à Comissão e à ESMA as disposições legislativas, regulamentares e administrativas que transpõem o presente artigo. Os Estados-Membros notificam à Comissão e à ESMA, sem demora injustificada, quaisquer alterações subsequentes dessas regras.
+Até [**►M3**](http://publications.europa.eu/resource/celex/32016L1034) 3 de julho de 2017**◄**, os Estados-Membros notificam à Comissão e à ESMA as disposições legislativas, regulamentares e administrativas que transpõem o presente artigo. Os Estados-Membros notificam à Comissão e à ESMA, sem demora injustificada, quaisquer alterações subsequentes dessas regras.
 
 2. Os Estados-Membros asseguram que, em caso de incumprimento das obrigações aplicáveis às empresas de investimento, aos operadores de mercado, aos prestadores de serviços de comunicação de dados, às instituições de crédito relativamente a serviços ou atividades de investimento e serviços auxiliares e às sucursais de empresas de países terceiros, podem ser aplicadas sanções e medidas, no respeito das condições definidas na legislação nacional nos domínios que não são harmonizados pela presente diretiva, aos membros dos órgãos de administração das empresas de investimento e dos operadores de mercado e a quaisquer outras pessoas singulares ou coletivas que, em conformidade com a legislação nacional, sejam responsáveis por uma infração.
 

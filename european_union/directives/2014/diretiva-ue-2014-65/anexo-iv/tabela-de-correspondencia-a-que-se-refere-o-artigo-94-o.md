@@ -1,4 +1,4 @@
-## ANEXO IV
+### Tabela de correspondência a que se refere o artigo 94.º
 
 | Diretiva 2004/39/CE | Diretiva 2014/65/UE | Regulamento (UE) n.º 600/2014 |
 | --- | --- | --- |
