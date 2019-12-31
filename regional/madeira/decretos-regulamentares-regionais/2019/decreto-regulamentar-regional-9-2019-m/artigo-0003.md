@@ -1,0 +1,23 @@
+###### Artigo 3.º — Atribuições
+
+Constituem atribuições da SREM:
+
+a) Promover a execução das políticas definidas para as áreas do comércio, serviços, metrologia, indústria, energia, fomento do empreendedorismo, da competitividade e da inovação empresarial, promoção e captação do investimento privado e da internacionalização empresarial, inspeção das atividades económicas, apoio às empresas, qualidade, transportes e mobilidade terrestre;
+
+b) Coordenar a definição das linhas estratégicas e a formulação dos sistemas e instrumentos regionais de dinamização e valorização do tecido empresarial, bem como promover a execução transversal das políticas definidas para as áreas da inovação, empreendedorismo e apoio às empresas;
+
+c) Definir e implementar políticas e instrumentos de incentivo e suporte ao desenvolvimento de projetos empresariais empreendedores, assim como contribuir para uma cultura empresarial de inovação, criatividade e aplicação prática de novos conhecimentos;
+
+d) Contribuir para o desenvolvimento do meio empresarial regional, gerindo e disponibilizando de forma integrada, coordenada e descentralizada os apoios diretos e indiretos ao investimento, financiamento, funcionamento e internacionalização, com o objetivo de fortalecer e valorizar as estruturas empresariais da Região Autónoma da Madeira, com particular incidência nas micro, pequenas e médias empresas;
+
+e) Promover e desenvolver, no âmbito das linhas estratégicas aplicáveis ao setor económico e dos respetivos planos de ação, medidas favoráveis à competitividade das empresas regionais, a nível nacional e internacional;
+
+f) Assegurar os meios indispensáveis ao funcionamento do Centro de Arbitragem de Conflitos de Consumo da Região Autónoma da Madeira;
+
+g) Contribuir para a formulação de linhas estratégicas que promovam o desenvolvimento sustentado, articulado e equilibrado dos setores da economia e empresas, comércio, serviços, metrologia, indústria, fomento do empreendedorismo, da competitividade e da inovação empresarial, promoção e captação do investimento privado e da internacionalização empresarial, inspeção das atividades económicas, apoio às empresas, qualidade, transportes e mobilidade terrestre;
+
+h) Promover a coordenação do setor dos transportes terrestres e a sua complementaridade nos seus diversos modos, bem como a sua competitividade e articulação com os demais setores, com a finalidade de melhorar a satisfação dos utentes e o desenvolvimento da Região Autónoma da Madeira;
+
+i) Promover a gestão e a modernização das infraestruturas de transportes terrestres;
+
+j) Promover a regulação e fiscalização dos setores tutelados.
