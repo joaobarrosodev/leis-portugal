@@ -1,4 +1,6 @@
-###### Artigo 7.º — O sumário do prospeto
+###### Artigo 7.º
+
+O sumário do prospeto
 
 1. O prospeto deve incluir um sumário que fornece a informação fundamental de que os investidores necessitam para compreender a natureza e os riscos do emitente, do garante e dos valores mobiliários que estão a ser oferecidos ou admitidos à negociação num mercado regulamentado e que deve ser lido em conjunto com as outras partes do prospeto para ajudar os investidores a decidirem se devem investir nesses valores mobiliários.
 
@@ -54,7 +56,7 @@ f) Se aplicável, a advertência relativa à compreensão exigida nos termos do 
 
 6. Da secção a que se refere o n.º 4, alínea b), devem constar as seguintes informações:
 
-a) Numa subsecção intitulada «Quem é o emitente dos valores mobiliários?», uma breve descrição do emitente dos valores mobiliários, incluindo pelo menos: i) o seu domicílio e forma jurídica, o seu LEI, a legislação ao abrigo da qual exerce a sua atividade e o seu país de registo, ii) as suas principais atividades, iii) os seus principais acionistas, inclusive se o emitente é direta ou indiretamente detido ou controlado e por quem, iv) a identidade dos seus principais administradores, v) a identidade dos seus revisores oficiais de contas;
+a) Numa subsecção intitulada «Quem é o emitente dos valores mobiliários?», uma breve descrição do emitente dos valores mobiliários, incluindo pelo menos:
 
 i) o seu domicílio e forma jurídica, o seu LEI, a legislação ao abrigo da qual exerce a sua atividade e o seu país de registo,
 
@@ -66,7 +68,7 @@ iv) a identidade dos seus principais administradores,
 
 v) a identidade dos seus revisores oficiais de contas;
 
-b) Numa subsecção intitulada «Quais são as informações financeiras fundamentais sobre o emitente?», uma seleção da informação financeira histórica fundamental apresentada para cada exercício do período coberto pela informação financeira histórica, e qualquer período financeiro intercalar subsequente, acompanhada de dados comparativos relativos ao mesmo período do exercício anterior. O requisito de apresentação de dados comparativos do balanço fica preenchido através da apresentação da informação relativa ao balanço no final do exercício. A informação financeira fundamental inclui, se aplicável: i) informação financeira pro forma, ii) uma curta descrição das eventuais reservas expressas no relatório de auditoria relativas à informação financeira histórica;
+b) Numa subsecção intitulada «Quais são as informações financeiras fundamentais sobre o emitente?», uma seleção da informação financeira histórica fundamental apresentada para cada exercício do período coberto pela informação financeira histórica, e qualquer período financeiro intercalar subsequente, acompanhada de dados comparativos relativos ao mesmo período do exercício anterior. O requisito de apresentação de dados comparativos do balanço fica preenchido através da apresentação da informação relativa ao balanço no final do exercício. A informação financeira fundamental inclui, se aplicável:
 
 i) informação financeira pro forma,
 
@@ -76,7 +78,7 @@ c) Numa subsecção intitulada «Quais são os principais riscos específicos do
 
 7. Da secção a que se refere o n.º 4, alínea c), devem constar as seguintes informações:
 
-a) Numa subsecção intitulada «Quais são as principais características dos valores mobiliários?», uma breve descrição dos valores mobiliários que estão a ser oferecidos ao público e/ou admitidos à negociação num mercado regulamentado, incluindo pelo menos: i) o seu tipo, categoria, e o ISIN, ii) se aplicável, a respetiva moeda, denominação, valor nominal, número de valores mobiliários emitidos e prazo dos mesmos, iii) os direitos inerentes aos valores mobiliários, iv) a prioridade relativa dos valores mobiliários na estrutura de capital do emitente em caso de insolvência, incluindo, se aplicável, informação sobre o nível de subordinação dos valores mobiliários e o potencial impacto no investimento em caso de resolução ao abrigo da Diretiva 2014/59/UE, v) eventuais restrições à livre transferência dos valores mobiliários, vi) se aplicável, a política de dividendos ou de distribuição de rendimentos;
+a) Numa subsecção intitulada «Quais são as principais características dos valores mobiliários?», uma breve descrição dos valores mobiliários que estão a ser oferecidos ao público e/ou admitidos à negociação num mercado regulamentado, incluindo pelo menos:
 
 i) o seu tipo, categoria, e o ISIN,
 
@@ -92,7 +94,7 @@ vi) se aplicável, a política de dividendos ou de distribuição de rendimentos
 
 b) Numa subsecção intitulada «Onde serão negociados os valores mobiliários?», uma indicação sobre se os valores mobiliários são ou serão objeto de um pedido de admissão à negociação num mercado regulamentado ou à negociação num MTF e a identidade de todos os mercados nos quais os valores mobiliários são ou vão ser negociados;
 
-c) Caso exista uma garantia associada aos valores mobiliários, numa subsecção intitulada «Existe uma garantia associada aos valores mobiliários?», as seguintes informações: i) uma breve descrição da natureza e âmbito da garantia, ii) uma breve descrição do garante, incluindo o seu LEI, iii) a informação financeira fundamental relevante para efeitos de avaliação da capacidade do garante para honrar os seus compromissos nos termos da garantia, e iv) uma breve descrição dos fatores de risco mais relevantes relativos ao garante contidos no prospeto nos termos do artigo 16.º, n.º 3, sem todavia exceder o número total de fatores de risco estabelecido no n.º 10;
+c) Caso exista uma garantia associada aos valores mobiliários, numa subsecção intitulada «Existe uma garantia associada aos valores mobiliários?», as seguintes informações:
 
 i) uma breve descrição da natureza e âmbito da garantia,
 
@@ -118,7 +120,7 @@ a) Numa subsecção intitulada «Em que condições e calendário posso investir
 
 b) Se for diferente do emitente, numa subsecção intitulada «Quem é o oferente e/ou a pessoa que solicita a admissão à negociação?», uma breve descrição do oferente dos valores mobiliários e/ou da pessoa que solicita a admissão à negociação num mercado regulamentado, incluindo o seu domicílio e forma jurídica, a legislação ao abrigo da qual exerce a sua atividade e o seu país de registo;
 
-c) Numa subsecção intitulada «Por que razão está a ser elaborado este prospeto?», uma breve descrição das razões da oferta ou da admissão à negociação num mercado regulamentado, bem como, se aplicável: i) a utilização e o montante líquido estimado das receitas, ii) a indicação de uma eventual sujeição da oferta a um contrato de colocação com indicação de eventual garantia, indicando qualquer parte não coberta, iii) a indicação dos conflitos de interesses mais relevantes relacionados com a oferta ou a admissão à negociação.
+c) Numa subsecção intitulada «Por que razão está a ser elaborado este prospeto?», uma breve descrição das razões da oferta ou da admissão à negociação num mercado regulamentado, bem como, se aplicável:
 
 i) a utilização e o montante líquido estimado das receitas,
 

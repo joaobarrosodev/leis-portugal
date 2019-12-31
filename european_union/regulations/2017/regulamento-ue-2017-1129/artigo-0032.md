@@ -1,4 +1,6 @@
-###### Artigo 32.º — Poderes das autoridades competentes
+###### Artigo 32.º
+
+Poderes das autoridades competentes
 
 1. Para o desempenho das suas funções ao abrigo do presente regulamento, as autoridades competentes dispõem, pelo menos, nos termos do direito nacional, dos seguintes poderes de supervisão e investigação:
 
@@ -20,7 +22,7 @@ h) Proibir a negociação num mercado regulamentado, num MTF ou num OTF caso se 
 
 i) Tornar público o facto de o emitente, o oferente ou a pessoa que solicita a admissão à negociação num mercado regulamentado não cumprir as suas obrigações;
 
-j) Suspender a verificação de um prospeto submetido para aprovação ou suspender ou restringir uma oferta de valores mobiliários ao público ou uma admissão à negociação num mercado regulamentado, caso a autoridade competente faça uso do poder de impor uma proibição ou restrição nos termos do artigo 42.º do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho [([^26])](http://publications.europa.eu/resource/cellar/1495c976-5d5a-11e7-954d-01aa75ed71a1.0019.03/DOC_1#ntr26-L_2017168PT.01001201-E0026), até que tenha cessado a proibição ou restrição;
+j) Suspender a verificação de um prospeto submetido para aprovação ou suspender ou restringir uma oferta de valores mobiliários ao público ou uma admissão à negociação num mercado regulamentado, caso a autoridade competente faça uso do poder de impor uma proibição ou restrição nos termos do artigo 42.º do Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0014)), até que tenha cessado a proibição ou restrição;
 
 k) Indeferir o pedido de aprovação de prospetos elaborados por determinado emitente, oferente ou pessoa que solicita a admissão à negociação num mercado regulamentado por um máximo de cinco anos, caso esse emitente, oferente ou pessoa que solicita a admissão à negociação num mercado regulamentado tenha infringido de forma grave e reiterada o presente regulamento;
 

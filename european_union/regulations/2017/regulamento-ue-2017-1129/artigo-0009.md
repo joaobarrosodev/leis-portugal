@@ -1,4 +1,6 @@
-###### Artigo 9.º — Documento de registo universal
+###### Artigo 9.º
+
+Documento de registo universal
 
 1. Os emitentes cujos valores mobiliários estejam admitidos à negociação num mercado regulamentado ou num MTF podem elaborar em cada exercício um documento de registo sob a forma de documento de registo universal descrevendo a organização da empresa e a sua atividade, situação financeira, resultados e perspetivas, governação e estrutura acionista.
 
@@ -12,7 +14,7 @@ O emitente indica no seu pedido à autoridade competente se o documento de regis
 
 Caso o emitente a que se refere o segundo parágrafo do presente número solicite a notificação do seu documento de registo universal por força do artigo 26.º, deve submeter o seu documento de registo universal para aprovação, incluindo eventuais alterações ao mesmo que tenham sido anteriormente notificadas.
 
-3. Os emitentes que, antes de 21 de julho de 2019, tenham feito aprovar um documento de registo, elaborado nos termos do anexo I do Regulamento (CE) n.º 809/2004 da Comissão [([^21])](http://publications.europa.eu/resource/cellar/1495c976-5d5a-11e7-954d-01aa75ed71a1.0019.03/DOC_1#ntr21-L_2017168PT.01001201-E0021), pela autoridade competente durante pelo menos dois exercícios financeiros consecutivos e tenham posteriormente notificado, de acordo com o artigo 12.º, n.º 3, da Diretiva 2003/71/CE, ou obtido a aprovação desse documento de registo todos os anos, podem apresentar um documento de registo universal sem aprovação prévia nos termos do n.º 2, segundo parágrafo, do presente artigo a partir de 21 de julho de 2019.
+3. Os emitentes que, antes de 21 de julho de 2019, tenham feito aprovar um documento de registo, elaborado nos termos do anexo I do Regulamento (CE) n.º 809/2004 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0007)), pela autoridade competente durante pelo menos dois exercícios financeiros consecutivos e tenham posteriormente notificado, de acordo com o artigo 12.º, n.º 3, da Diretiva 2003/71/CE, ou obtido a aprovação desse documento de registo todos os anos, podem apresentar um documento de registo universal sem aprovação prévia nos termos do n.º 2, segundo parágrafo, do presente artigo a partir de 21 de julho de 2019.
 
 4. Uma vez aprovado ou notificado sem aprovação prévia, o documento de registo universal, bem como as eventuais alterações ao mesmo a que se referem os n.^os^ 7 e 9 do presente artigo, são disponibilizados ao público sem demora injustificada de acordo com o artigo 21.º.
 

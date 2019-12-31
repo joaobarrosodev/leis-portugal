@@ -1,4 +1,6 @@
-###### Artigo 38.º — Sanções administrativas e outras medidas administrativas
+###### Artigo 38.º
+
+Sanções administrativas e outras medidas administrativas
 
 1. Sem prejuízo dos poderes de supervisão e investigação das autoridades competentes previstos no artigo 32.º, e do direito que assiste aos Estados-Membros de preverem e aplicarem sanções penais, os Estados-Membros habilitam as autoridades competentes, nos termos do direito nacional, com poderes para aplicar sanções administrativas e tomar medidas administrativas adequadas que sejam efetivas, proporcionadas e dissuasivas. Essas sanções administrativas e outras medidas administrativas são aplicáveis, pelo menos em caso de:
 
@@ -18,7 +20,7 @@ b) Um despacho que obrigue a pessoa singular ou coletiva responsável a cessar a
 
 c) Sanções pecuniárias administrativas máximas correspondentes pelo menos ao dobro do montante dos lucros obtidos ou das perdas evitadas em virtude da infração, caso possam ser determinados;
 
-d) No caso das pessoas coletivas, sanções pecuniárias administrativas máximas de pelo menos 5 000 000 EUR, ou, nos Estados-Membros cuja moeda não seja o euro, o contravalor na moeda nacional em 20 de julho de 2017, ou 3 % do volume de negócios anual total dessa pessoa coletiva de acordo com as últimas demonstrações financeiras disponíveis aprovadas pelo órgão de administração. Caso a pessoa coletiva seja uma empresa-mãe ou uma filial da empresa-mãe obrigada a elaborar demonstrações financeiras consolidadas nos termos da Diretiva 2013/34/UE, o volume de negócios anual total relevante é o volume de negócios anual total ou o tipo de rendimento correspondente nos termos do direito aplicável da União em matéria de contabilidade, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe;
+d) No caso das pessoas coletivas, sanções pecuniárias administrativas máximas de pelo menos 5 000 000 EUR, ou, nos Estados-Membros cuja moeda não seja o euro, o contravalor na moeda nacional em 20 de julho de 2017, ou 3 % do volume de negócios anual total dessa pessoa coletiva de acordo com as últimas demonstrações financeiras disponíveis aprovadas pelo órgão de administração.
 
 e) No caso das pessoas singulares, sanções pecuniárias administrativas máximas de pelo menos 700 000 EUR ou, nos Estados-Membros cuja moeda não seja o euro, o contravalor na moeda nacional em 20 de julho de 2017.
 

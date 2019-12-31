@@ -1,4 +1,6 @@
-###### Artigo 42.º — Publicação de decisões
+###### Artigo 42.º
+
+Publicação de decisões
 
 1. As decisões que determinem a aplicação de sanções administrativas ou outras medidas administrativas por infração ao presente regulamento são publicadas pelas autoridades competentes no seu sítio *web* oficial imediatamente após a pessoa sancionada ter sido informada da decisão. A publicação inclui, no mínimo, informações sobre o tipo e a natureza da infração e a identidade das pessoas responsáveis. Esta obrigação não é aplicável a decisões que imponham medidas de natureza investigativa.
 
@@ -8,7 +10,7 @@ a) Adiam a publicação da decisão de aplicar uma sanção ou medida até ao mo
 
 b) Publicam a decisão de aplicar uma sanção ou medida em regime de anonimato em termos consentâneos com o direito nacional, se tal publicação anónima garantir uma proteção efetiva dos dados pessoais em causa;
 
-c) Não publicam a decisão de aplicar uma sanção ou medida se as opções previstas nas alíneas a) e b) forem consideradas insuficientes para assegurar: i) que a estabilidade dos mercados financeiros não seja posta em causa, ii) a proporcionalidade da publicação dessas decisões relativamente a medidas consideradas de natureza menor.
+c) Não publicam a decisão de aplicar uma sanção ou medida se as opções previstas nas alíneas a) e b) forem consideradas insuficientes para assegurar:
 
 i) que a estabilidade dos mercados financeiros não seja posta em causa,
 

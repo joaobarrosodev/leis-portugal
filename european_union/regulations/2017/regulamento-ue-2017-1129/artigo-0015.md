@@ -1,4 +1,6 @@
-###### Artigo 15.º — Prospeto UE Crescimento
+###### Artigo 15.º
+
+Prospeto UE Crescimento
 
 1. As pessoas a seguir indicadas podem optar por elaborar um prospeto UE Crescimento ao abrigo do regime proporcionado de divulgação de informações estabelecido no presente artigo no caso de uma oferta de valores mobiliários ao público, desde que não tenham valores mobiliários admitidos à negociação num mercado regulamentado:
 
@@ -7,6 +9,12 @@ a) PME;
 b) Emitentes, com exceção das PME, cujos valores mobiliários são negociados ou serão negociados num mercado de PME em crescimento, desde que esses emitentes tenham uma capitalização bolsista média inferior a 500 000 000 EUR com base nas cotações finais dos três anos civis anteriores;
 
 c) Emitentes, com exceção dos referidos nas alíneas a) e b), caso a oferta de valores mobiliários ao público tenha um valor total na União não superior a 20 000 000 EUR, calculado ao longo de um período de 12 meses, e desde que tais emitentes não tenham valores mobiliários negociados num MTF e tenham um número médio de trabalhadores durante o anterior exercício não superior a 499;
+
+c-A) Emitentes, que não sejam PME, que façam uma oferta de ações ao público e, ao mesmo tempo, solicitem a admissão dessas ações à negociação num mercado de PME em crescimento, desde que tais emitentes não tenham ações já admitidas à negociação num mercado de PME em crescimento e que o valor combinado dos dois elementos a seguir indicados seja inferior a 200 000 000 de euros:
+
+i) o preço definitivo da oferta ou o preço máximo no caso a que se refere o artigo 17.º, n.º 1, alínea b), subalínea i),
+
+ii) o número total de ações em circulação imediatamente após a oferta de ações ao público, calculado com base no montante de ações oferecidas ao público, ou, no caso referido no artigo 17.º, n.º 1, alínea b), subalínea i), com base no montante máximo de ações oferecidas ao público;
 
 d) Oferentes de valores mobiliários emitidos pelos emitentes a que se referem as alíneas a) e b).
 

@@ -1,4 +1,6 @@
-###### Artigo 19.º — Inserção por remissão
+###### Artigo 19.º
+
+Inserção por remissão
 
 1. É permitida a inserção de informações num prospeto por remissão, caso tenham sido prévia ou simultaneamente publicadas por via eletrónica, redigidas numa língua que preencha os requisitos do artigo 27.º e caso constem de um dos seguintes documentos:
 
@@ -12,15 +14,15 @@ d) Informação financeira anual e intercalar;
 
 e) Relatórios de auditoria e demonstrações financeiras;
 
-f) Relatórios de gestão a que se refere o capítulo 5 da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho [([^22])](http://publications.europa.eu/resource/cellar/1495c976-5d5a-11e7-954d-01aa75ed71a1.0019.03/DOC_1#ntr22-L_2017168PT.01001201-E0022);
+f) Relatórios de gestão a que se refere o capítulo 5 da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0010));
 
 g) Declarações sobre o governo a que se refere o artigo 20.º da Diretiva 2013/34/UE;
 
 h) Relatórios sobre a determinação do valor de um ativo ou de uma sociedade;
 
-i) Relatórios de remunerações a que se refere o artigo 9.º-B da Diretiva 2007/36/CE do Parlamento Europeu e do Conselho [([^23])](http://publications.europa.eu/resource/cellar/1495c976-5d5a-11e7-954d-01aa75ed71a1.0019.03/DOC_1#ntr23-L_2017168PT.01001201-E0023);
+i) Relatórios de remunerações a que se refere o artigo 9.º-B da Diretiva 2007/36/CE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0011));
 
-j) Relatórios anuais ou qualquer divulgação de informações exigida nos termos dos artigos 22.º e 23.º da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho [([^24])](http://publications.europa.eu/resource/cellar/1495c976-5d5a-11e7-954d-01aa75ed71a1.0019.03/DOC_1#ntr24-L_2017168PT.01001201-E0024);
+j) Relatórios anuais ou qualquer divulgação de informações exigida nos termos dos artigos 22.º e 23.º da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/36c9bf38-4413-11ea-b81b-01aa75ed71a1.0020.03/DOC_1#E0012));
 
 k) Contrato de sociedade e estatutos.
 
