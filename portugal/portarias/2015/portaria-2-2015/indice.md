@@ -17,3 +17,5 @@
 [Artigo 7.º — Instruções e especificações técnicas](artigo-0007.md)
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
+
+[Assinatura](assinatura.md)
