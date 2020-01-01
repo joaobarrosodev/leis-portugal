@@ -1,7 +1,5 @@
 ###### Artigo 37.º — (Cessação de benefício referente ao subsídio de residência)
 
-1 - Cessa o benefício respeitante ao subsídio de residência quando o funcionário ou o seu cônjuge adquiram habitação própria na localidade onde o funcionário preste serviço.
+(Revogado.)
 
-2 - No caso da aquisição de habitação própria e quando haja isenção ou redução de sisa e isenção de contribuição predial, o subsídio manter-se-á pelo período de cinco anos.
-
-3 - Cessa o subsídio de residência se o funcionário não obtiver classificação nas duas provas de selecção seguintes à concessão do subsídio, salvo as provas de selecção para administrador tributário.
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.
