@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2001-12-28 | Portaria n.º 1456/2001 |
 | 2005-03-01 | Portaria n.º 209/2005 |
+| 2020-01-01 | Portaria n.º 342/2019 |

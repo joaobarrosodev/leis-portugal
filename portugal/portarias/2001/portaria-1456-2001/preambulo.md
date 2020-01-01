@@ -35,5 +35,3 @@ Ao abrigo do artigo 5.º da Lei n.º 78/2001, de 13 de Julho, manda o Governo, p
 9.º O julgado de paz reembolsa a parte vencedora no montante de (euro) 35 da entrega inicial.
 
 10.º A falta de realização pela parte declarada vencida da segunda parcela de (euro) 35 importa a aplicação e liquidação de uma sobretaxa de (euro) 10 por cada dia de atraso no efectivo cumprimento dessa obrigação, não podendo o montante global da mesma exceder, em qualquer caso, (euro) 140.
-
-> Alterado pelo/a [Portaria n.º 209/2005 - Diário da República n.º 39/2005, Série I-B de 2005-02-24](https://diariodarepublica.pt/dr/detalhe/portaria/209-2005-608024), em vigor a partir de 2005-03-01
