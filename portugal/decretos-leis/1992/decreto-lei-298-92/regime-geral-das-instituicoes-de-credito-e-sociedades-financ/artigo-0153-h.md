@@ -2,7 +2,7 @@
 
 1 - As instituições participantes entregam ao Fundo contribuições periódicas a fixar pelo Banco de Portugal nos termos da legislação aplicável.
 
-2 - O valor da contribuição periódica de cada instituição participante é proporcional ao montante do passivo dessa instituição, com exclusão dos fundos próprios, deduzido dos depósitos garantidos pelo Fundo de Garantia de Depósitos, dentro do limite previsto no artigo 166.º, ou dos depósitos garantidos pelo Fundo de Garantia do Crédito Agrícola Mútuo, dentro do limite previsto no artigo 12.º do Decreto-Lei n.º 345/98, de 9 de novembro, alterado pelos Decretos-Leis n.os 126/2008, de 21 de julho, 211-A/2008, de 3 de novembro, 162/2009, de 20 de julho, 119/2011, de 26 de dezembro, e 31-A/2012, de 10 de fevereiro, em relação a esses valores apurados para o conjunto das instituições participantes.
+2 - O valor da contribuição periódica de cada instituição participante é proporcional ao montante do passivo dessa instituição, com exclusão dos fundos próprios, deduzido dos depósitos garantidos pelo Fundo, dentro do limite previsto no artigo 166.º, em relação a esses valores apurados para o conjunto das instituições participantes.
 
 3 - O valor da contribuição periódica é ajustado em proporção do perfil de risco da instituição participante e tem em conta a fase do ciclo económico e o potencial impacto de contribuições pró-cíclicas na situação financeira da instituição.
 
@@ -13,6 +13,8 @@
 6 - Até ao limite de 30 % das contribuições periódicas, as instituições participantes podem ser dispensadas de efetuar o respetivo pagamento no prazo devido desde que assumam o compromisso de pagamento ao Fundo, irrevogável e garantido por penhor financeiro a favor do Fundo de ativos de baixo risco à livre disposição deste e que não estejam onerados por direitos de terceiros, em qualquer momento em que o Fundo o solicite, de parte ou da totalidade do montante da contribuição que não tiver sido paga em numerário.
 
 7 - O valor de compromissos irrevogáveis de pagamento a que se refere o número anterior não pode ultrapassar 30 % do montante total de recursos financeiros disponíveis em cada momento no Fundo.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

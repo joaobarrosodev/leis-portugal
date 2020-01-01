@@ -16,7 +16,7 @@ f) Liberalidades;
 
 g) Quaisquer outras receitas, rendimentos ou valores que provenham da sua atividade ou que por lei ou contrato lhe sejam atribuídos, incluindo os montantes recebidos da instituição de crédito objeto de resolução ou da instituição de transição.
 
-2 - Os recursos financeiros do Fundo devem ter como nível mínimo o montante correspondente a 1 % do valor resultante da soma do montante dos depósitos garantidos pelo Fundo de Garantia de Depósitos, dentro do limite previsto no artigo 166.º, de todas as instituições de crédito autorizadas em Portugal e do montante dos depósitos garantidos pelo Fundo de Garantia do Crédito Agrícola Mútuo, dentro do limite previsto no artigo 12.º do Decreto-Lei n.º 345/98, de 9 de novembro, alterado pelos Decretos-Leis n.os 126/2008, de 21 de julho, 211-A/2008, de 3 de novembro, 162/2009, de 20 de julho, 119/2011, de 26 de dezembro, e 31-A/2012, de 10 de fevereiro.
+2 - Os recursos financeiros do Fundo devem ter como nível mínimo o montante correspondente a 1 % do valor resultante da soma do montante dos depósitos garantidos pelo Fundo, dentro do limite previsto no artigo 166.º, de todas as instituições de crédito autorizadas em Portugal.
 
 3 - Se, depois de ser atingido o nível mínimo previsto no número anterior, os recursos financeiros do Fundo se tornarem inferiores a dois terços desse nível mínimo, o Banco de Portugal fixa o montante das contribuições periódicas de forma a atingir o referido nível mínimo num prazo de seis anos.
 
@@ -40,7 +40,9 @@ c) Os meios de financiamento previstos no n.º 5 não estejam imediatamente aces
 
 10 - Os empréstimos concedidos pelo Fundo nos termos do disposto no n.º 8 são tratados como um ativo do Fundo e podem ser contabilizados para o seu nível mínimo.
 
-11 - Os recursos provenientes das contribuições referidas nas alíneas b) e c) do n.º 1 só podem ser utilizados para os efeitos previstos no n.º 1 do artigo 145.º-AB, para reembolsar os empréstimos contraídos pelo Fundo para esses efeitos ou para conceder empréstimos a outros mecanismos de financiamento nos termos do disposto no n.º 8.
+11 - Os recursos provenientes das contribuições referidas nas alíneas b) e c) do n.º 1 só podem ser utilizados para os efeitos previstos no n.º 1 do artigo 145.º-AA, para reembolsar os empréstimos contraídos pelo Fundo para esses efeitos ou para conceder empréstimos a outros mecanismos de financiamento nos termos do disposto no n.º 8.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 

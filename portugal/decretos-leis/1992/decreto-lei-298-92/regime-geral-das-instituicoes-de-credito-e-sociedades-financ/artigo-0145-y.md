@@ -32,7 +32,7 @@ c) A necessidade de assegurar que, se o plano de resolução da instituição de
 
 d) A dimensão, o modelo de negócio, o modelo de financiamento e o perfil de risco da instituição de crédito;
 
-e) Em que medida o Fundo de Garantia de Depósitos ou o Fundo de Garantia do Crédito Agrícola Mútuo pode contribuir para o financiamento da resolução, nos termos do disposto no artigo 167.º-B e no artigo 15.º-B do Decreto-Lei n.º 345/98, de 9 de novembro, alterado pelos Decretos-Leis n.os 126/2008, de 21 de julho, 211-A/2008, de 3 de novembro, 162/2009, de 20 de julho, 119/2011, de 26 de dezembro, e 31-A/2012, de 10 de fevereiro;
+e) Em que medida o Fundo pode contribuir para o financiamento da resolução, nos termos do disposto no artigo 167.º-B;
 
 f) Em que medida a situação de insolvência da instituição de crédito levaria à verificação de graves consequências para a estabilidade financeira, nomeadamente devido ao risco de contágio com outras instituições de crédito ou com o sistema financeiro no seu todo;
 
@@ -51,5 +51,7 @@ b) Em caso de liquidação da instituição de crédito, o crédito resultante d
 10 - As determinações previstas nos n.os 1 e 8 são efetuadas no âmbito da elaboração dos planos de resolução e são reavaliadas quando os mesmos forem atualizados nos termos do disposto no n.º 6 do artigo 116.º-J e no n.º 14 do artigo 116.º-K, ou sempre que o Banco de Portugal considere necessário.
 
 11 - O Banco de Portugal comunica à Autoridade Bancária Europeia os requisitos mínimos de fundos próprios e créditos elegíveis, bem como, quando for o caso, os requisitos previstos no n.º 8 que tenham sido determinados para cada instituição de crédito.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
 
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

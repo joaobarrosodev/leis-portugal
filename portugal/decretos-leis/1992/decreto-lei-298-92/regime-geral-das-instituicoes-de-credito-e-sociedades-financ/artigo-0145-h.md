@@ -56,21 +56,23 @@ b) Determinar a contrapartida a pagar pela instituição de transição ou pelo 
 
 13 - As avaliações realizadas nos termos do disposto nos números anteriores integram a decisão de aplicar uma medida de resolução ou de exercer os poderes previstos no artigo 145.º-I, pelo que não podem ser autonomamente impugnadas.
 
-14 - Para efeitos do disposto na alínea c) do n.º 1 do artigo 145.º-D, imediatamente após a produção de efeitos da medida de resolução, o Banco de Portugal designa uma entidade independente, a expensas da instituição de crédito objeto de resolução, para, em prazo razoável a fixar por aquele, avaliar se, caso não tivesse sido aplicada a medida de resolução e a instituição de crédito objeto de resolução entrasse em liquidação no momento em que aquela foi aplicada, os acionistas e os credores da instituição de crédito objeto de resolução, bem como o Fundo de Garantia de Depósitos e o Fundo de Garantia do Crédito de Agrícola Mútuo, nos casos em que o Banco de Portugal determine a sua intervenção nos termos do disposto no n.º 1 do artigo 167.º-B ou nos termos do disposto no artigo 15.º-B do Decreto-Lei n.º 345/98, de 9 de novembro, alterado pelos Decretos-Leis n.os 126/2008, de 21 de julho, 211-A/2008, de 3 de novembro, 162/2009, de 20 de julho, 119/2011, de 26 de dezembro, e 31-A/2012, de 10 de fevereiro, respetivamente, suportariam um prejuízo inferior ao que suportaram em consequência da aplicação da medida de resolução, determinando essa avaliação:
+14 - Para efeitos do disposto na alínea c) do n.º 1 do artigo 145.º-D, imediatamente após a produção de efeitos da medida de resolução, o Banco de Portugal designa uma entidade independente, a expensas da instituição de crédito objeto de resolução, para, em prazo razoável a fixar por aquele, avaliar se, caso não tivesse sido aplicada a medida de resolução e a instituição de crédito objeto de resolução entrasse em liquidação no momento em que aquela foi aplicada, os acionistas e os credores da instituição de crédito objeto de resolução, bem como o Fundo, nos casos em que o Banco de Portugal determine a sua intervenção nos termos do disposto no n.º 1 do artigo 167.º-B, suportariam um prejuízo inferior ao que suportaram em consequência da aplicação da medida de resolução, determinando essa avaliação:
 
-a) Os prejuízos que os acionistas e os credores, bem como o Fundo de Garantia de Depósitos e o Fundo de Garantia do Crédito de Agrícola Mútuo, teriam suportado se a instituição de crédito objeto de resolução tivesse entrado em liquidação;
+a) Os prejuízos que os acionistas e os credores, bem como o Fundo, teriam suportado se a instituição de crédito objeto de resolução tivesse entrado em liquidação;
 
-b) Os prejuízos que os acionistas e os credores, bem como o Fundo de Garantia de Depósitos e o Fundo de Garantia do Crédito de Agrícola Mútuo, efetivamente suportaram em consequência da aplicação da medida de resolução à instituição de crédito objeto de resolução; e
+b) Os prejuízos que os acionistas e os credores, bem como o Fundo, efetivamente suportaram em consequência da aplicação da medida de resolução à instituição de crédito objeto de resolução; e
 
 c) A diferença entre os prejuízos a que se refere a alínea a) e os prejuízos suportados a que se refere a alínea anterior.
 
 15 - A avaliação prevista no número anterior deve pressupor que a medida de resolução não teria sido aplicada nem produzido efeitos e que a instituição de crédito objeto de resolução entraria em liquidação no momento em que foi aplicada a medida de resolução, não devendo ter também em conta, quando for o caso, a concessão de apoio financeiro público extraordinário à instituição de crédito objeto de resolução.
 
-16 - Caso a avaliação prevista no n.º 14 determine que os acionistas, os credores, o Fundo de Garantia de Depósitos ou o Fundo de Garantia do Crédito de Agrícola Mútuo suportaram um prejuízo superior ao que suportariam caso não tivesse sido aplicada a medida de resolução e a instituição de crédito objeto de resolução entrasse em liquidação no momento em que aquela foi aplicada, têm os mesmos direito a receber essa diferença do Fundo de Resolução, nos termos do disposto na alínea f) do n.º 1 do artigo 145.º-AA.
+16 - Caso a avaliação prevista no n.º 14 determine que os acionistas, os credores ou o Fundo suportaram um prejuízo superior ao que suportariam caso não tivesse sido aplicada a medida de resolução e a instituição de crédito objeto de resolução entrasse em liquidação no momento em que aquela foi aplicada, têm os mesmos direito a receber essa diferença do Fundo de Resolução, nos termos do disposto na alínea f) do n.º 1 do artigo 145.º-AA.
 
 17 - A avaliação prevista no n.º 1 ou a avaliação definitiva prevista na parte final do n.º 9 pode ser realizada pela mesma entidade independente que proceda à avaliação prevista no n.º 14, separada ou conjuntamente.
 
 18 - A entidade que realiza as avaliações previstas no n.º 1, na parte final do n.º 9 e no n.º 14 deve ser independente da instituição em causa, do Banco de Portugal e de qualquer autoridade pública.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
