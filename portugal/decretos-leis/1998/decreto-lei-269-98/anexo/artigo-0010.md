@@ -16,7 +16,7 @@ e) Formular o pedido, com discriminação do valor do capital, juros vencidos e 
 
 f) Indicar a taxa de justiça paga;
 
-g) Indicar, quando for o caso, que se trata de transacção comercial abrangida pelo Decreto-Lei n.º 32/2003, de 17 de Fevereiro.
+g) Indicar, quando for caso disso, que se trata de transação comercial abrangida pelo Decreto-Lei n.º 32/2003, de 17 de fevereiro, na sua redação atual, ou pelo Decreto-Lei n.º 62/2013, de 10 de maio;
 
 h) Indicar o seu domicílio;
 
@@ -28,7 +28,9 @@ l) Indicar o tribunal competente para apreciação dos autos se forem apresentad
 
 m) Indicar se pretende a notificação por solicitador de execução ou mandatário judicial e, em caso afirmativo, indicar o seu nome e o respectivo domicílio profissional;
 
-n) Assinar o requerimento.
+n) Indicar, tratando-se de contrato celebrado com consumidor, se o mesmo comporta cláusulas contratuais gerais, sob pena de ser considerado litigante de má-fé;
+
+o) Assinar o requerimento.
 
 3 - Durante o procedimento de injunção não é permitida a alteração dos elementos constantes do requerimento, designadamente o pedido formulado.
 
@@ -39,6 +41,8 @@ n) Assinar o requerimento.
 6 - A subscrição do requerimento por mandatário judicial não o exime da necessidade de preenchimento de todos os elementos relativos ao representado, nomeadamente a indicação do respectivo domicílio.
 
 7 - O disposto na alínea n) do n.º 2 não é aplicável quando o requerimento de injunção for apresentado por meios electrónicos, assegurando o sistema informático a identificação do requerente ou mandatário que procede à apresentação do requerimento.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 226/2008 - Diário da República n.º 226/2008, Série I de 2008-11-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/226-2008-439815), em vigor a partir de 2009-03-31
 

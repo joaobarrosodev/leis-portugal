@@ -60,6 +60,8 @@
 
 [Artigo 14.º — Aposição da fórmula executória](anexo/artigo-0014.md)
 
+[Artigo 14.º-A — Efeito cominatório da falta de dedução da oposição](anexo/artigo-0014-a.md)
+
 [Artigo 15.º — Oposição](anexo/artigo-0015.md)
 
 [Artigo 15.º-A — Desistência do pedido](anexo/artigo-0015-a.md)
