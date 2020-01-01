@@ -4,7 +4,7 @@
 
 1 - Para efeitos do disposto no n.º 3 do artigo 11.º, o equivalente de petróleo bruto do consumo interno é calculado:
 
-a) Através da soma do agregado dos fornecimentos internos brutos observados, definidos na secção 3.2.1 do anexo C do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1099" title="Link para Regulamento da Comunidade Europeia">1099/2008</a>, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, exclusivamente dos seguintes produtos, conforme definidos no ponto 4 do anexo B do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1099" title="Link para Regulamento da Comunidade Europeia">1099/2008</a>, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008:
+a) Através da soma do agregado dos fornecimentos internos brutos observados, definidos no ponto 3.2.2.11 do anexo C do Regulamento (CE) n.º 1099/2008, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008, exclusivamente dos seguintes produtos, conforme definidos na secção 3.4 do anexo A do Regulamento (CE) n.º 1099/2008, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008:
 
 i) Gasolina para motores;
 
@@ -23,3 +23,5 @@ vii) Fuelóleo (de baixo e de alto teor de enxofre) e;
 b) Mediante a aplicação de um coeficiente multiplicador de 1,2.
 
 2 - Excluem-se do cálculo estabelecido no número anterior as bancas marítimas internacionais.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 105/2019 - Diário da República n.º 152/2019, Série I de 2019-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2019-123855889), em vigor a partir de 2020-01-01

@@ -6,6 +6,8 @@
 
 3 - A importação líquida média diária é expressa em termos de equivalente de petróleo bruto e calculada de acordo com o anexo II ao presente decreto-lei.
 
-4 - Sem prejuízo do disposto no número anterior, as importações líquidas a considerar no período de 1 de janeiro a 31 de março de cada ano civil são as do penúltimo ano civil que precede o ano civil de referência.
+4 - Sem prejuízo do disposto no número anterior, as importações líquidas a considerar no período de 1 de janeiro a 30 de junho de cada ano civil são as do penúltimo ano civil que o precedeu.
 
 5 - Os operadores obrigados e a ENMC, E.P.E., estão sujeitos à obrigação de assegurar a constituição e manutenção de reservas de segurança de petróleo bruto e de produtos de petróleo, nos termos e proporções previstos no presente decreto-lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2019 - Diário da República n.º 152/2019, Série I de 2019-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2019-123855889), em vigor a partir de 2020-01-01

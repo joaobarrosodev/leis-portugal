@@ -1,6 +1,6 @@
 ###### Artigo 24.º — Obrigações de informação
 
-1- Os operadores obrigados devem enviar à ENMC, E.P.E., até ao dia 15 de cada mês, as seguintes informações referentes ao último dia do mês anterior:
+1 - Os operadores obrigados enviam à ENSE, E. P. E., até ao último dia útil de cada mês, as seguintes informações relativas às reservas a constituir no mês seguinte:
 
 a) Quantidades detidas em reservas, produto a produto;
 
@@ -10,10 +10,14 @@ c) Quantidades mantidas pelo próprio e quantidades contratadas com terceiros, i
 
 d) Quantidades delegadas em terceiros, identificando estes terceiros e o respetivo contrato;
 
-e) Quantidades mensalmente introduzidas no mercado nacional, diretamente ou por interposta entidade.
+e) [Revogada.]
 
-2 - Por decisão da ENMC, E.P.E., podem ser estabelecidas outras obrigações de prestação de informação pelos operadores obrigados que sejam necessárias à monitorização das reservas de segurança.
+2 - Os operadores obrigados devem submeter à ENSE, E. P. E., através do seu balcão único eletrónico, até ao dia 15 de cada mês, as quantidades introduzidas no mercado nacional no mês anterior, diretamente ou por interposta entidade.
 
-3 - Para além das obrigações previstas nos números anteriores, os operadores obrigados devem ainda prestar à ENMC, E.P.E., informação relativa aos níveis das reservas comerciais por si detidas, em termos idênticos aos previstos no n.º 1.
+3 - Por decisão da ENMC, E.P.E., podem ser estabelecidas outras obrigações de prestação de informação pelos operadores obrigados que sejam necessárias à monitorização das reservas de segurança.
 
-4 -As informações referidas nos n.os 1 e 3 devem ser disponibilizadas pela ENMC, E.P.E., à DGEG imediatamente após a respetiva receção.
+4 - Para além das obrigações previstas nos números anteriores, os operadores obrigados devem ainda prestar à ENMC, E.P.E., informação relativa aos níveis das reservas comerciais por si detidas, em termos idênticos aos previstos no n.º 1.
+
+5 - As informações referidas nos n.os 1 a 4 devem ser disponibilizadas pela ENSE, E. P. E., à DGEG, após a respetiva receção.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2019 - Diário da República n.º 152/2019, Série I de 2019-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2019-123855889), em vigor a partir de 2020-01-01

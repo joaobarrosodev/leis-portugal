@@ -20,8 +20,10 @@ h) «Operador obrigado», a entidade que introduza produtos de petróleo no merc
 
 i) «Reservas comerciais», as reservas de petróleo bruto e de produtos de petróleo detidas pelos operadores obrigados cuja manutenção não é imposta pelo presente decreto-lei;
 
-j) «Reservas de petróleo bruto e de produtos de petróleo», as quantidades de produtos energéticos previstos no ponto 3.1 do anexo C do Regulamento (CE) n.º <a href="eurlex.asp?ano=2008&id=308R1099" title="Link para Regulamento da Comunidade Europeia">1099/2008</a>, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008;
+j) 'Reservas de petróleo bruto e de produtos de petróleo', as quantidades de produtos energéticos previstos na secção 3.4 do anexo A do Regulamento (CE) n.º 1099/2008, do Parlamento Europeu e do Conselho, de 22 de outubro de 2008;
 
 k) «Reservas de segurança», as reservas de petróleo bruto e de produtos de petróleo armazenadas com o fim de serem introduzidas no mercado quando expressamente determinado pelo membro do Governo responsável pela área da energia, para fazer face a situações de perturbação grave do abastecimento;
 
 l) «Reservas estratégicas», a parte das reservas de segurança constituída e controlada diretamente pela entidade central de armazenagem nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 105/2019 - Diário da República n.º 152/2019, Série I de 2019-08-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/105-2019-123855889), em vigor a partir de 2020-01-01
