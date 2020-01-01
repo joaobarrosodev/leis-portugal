@@ -10,4 +10,6 @@ Os cargos relativos ao pessoal dirigente e a outro pessoal de direcção e chefi
 
 4) A substituição do pessoal da DGA processar-se-á nos termos indicados nos artigos seguintes;
 
-5) Para efeitos de assegurar a gestão corrente dos serviços nas faltas e impedimentos por períodos inferiores ao previsto no n.º 1 deste artigo, as funções cometidas ao funcionário ausente serão desempenhadas, em regra, pelo funcionário de mais elevada categoria e mais antigo, salvo se outro procedimento for achado mais conveniente pelo director-geral, nos serviços centrais, e pelos respectivos directores, nas alfândegas.
+5) (Revogado).
+
+> Alterado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), em vigor a partir de 2020-01-01

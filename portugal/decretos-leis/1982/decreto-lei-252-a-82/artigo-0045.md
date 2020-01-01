@@ -4,4 +4,6 @@
 
 2 - A contingentação do pessoal para os serviços centrais e para as diferentes alfândegas será estabelecida nos termos do número anterior, sob proposta do director-geral.
 
-3 - A distribuição do pessoal pelos serviços centrais e pelas alfândegas será estabelecida por despacho do director-geral.
+3 - (Revogado).
+
+> Alterado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), em vigor a partir de 2020-01-01

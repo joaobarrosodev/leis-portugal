@@ -13,3 +13,5 @@ c) Autorizados a ingressar ou transitar livremente nas gares de caminho de ferro
 3 - O disposto na alínea c) do n.º 2 do presente artigo é extensivo a todo o restante pessoal da DGA, quando em serviço.
 
 4 - Os funcionários aduaneiros usarão no desempenho de algumas das suas funções, nas condições a definir por portaria do Ministro de Estado e das Finanças e do Plano, sob proposta do director-geral, uniforme e distintivo identificativo da respectiva qualificação profissional.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), em vigor a partir de 2020-01-01

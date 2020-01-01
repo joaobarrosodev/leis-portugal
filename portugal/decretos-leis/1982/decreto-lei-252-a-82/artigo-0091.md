@@ -19,3 +19,5 @@ d) Cursos de aperfeiçoamento profissional.
 5 - Os cursos poderão ser professados por funcionários aduaneiros ou por indivíduos estranhos com especial competência nas matérias a tratar, sendo as respectivas remunerações fixadas, mediante proposta do director-geral, por despacho do Ministro de Estado e das Finanças e do Plano e do membro do Governo que tiver a seu cargo a função pública.
 
 6 - Os cursos de cuja aprovação dependa o provimento nos diferentes lugares do quadro serão regulamentados nos termos previstos no n.º 3 do artigo 50.º
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), em vigor a partir de 2020-01-01

@@ -15,3 +15,5 @@ e) A proceder, nos termos da lei, à selagem, retenção ou apreensão de mercad
 2 - Aqueles que, por qualquer forma, dificultarem ou se opuserem ao cabal desempenho das funções a que, por lei, os funcionários estejam obrigados, incorrem no crime de desobediência qualificada previsto na lei penal, além da responsabilidade disciplinar a que haja lugar.
 
 3 - Para efeitos do disposto no número anterior, os funcionários aduaneiros participarão, por intermédio dos serviços, ao Ministério Público a recusa de quaisquer informações ou elementos solicitados nas condições da alínea c) do n.º 1, bem como a falta injustificada de colaboração solicitada ao abrigo das alíneas a) e b) desse mesmo número.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), em vigor a partir de 2020-01-01

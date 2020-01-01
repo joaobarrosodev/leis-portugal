@@ -25,3 +25,5 @@ h) Velar pela conservação e guarda do material afecto às operações de verif
 3) Executar o serviço de revisão pessoal, de bagagem e de meios de transporte, nos termos definidos na lei e nos regulamentos;
 
 4) Desempenhar outras tarefas que, na esfera da sua competência, lhes sejam superiormente determinadas.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), em vigor a partir de 2020-01-01

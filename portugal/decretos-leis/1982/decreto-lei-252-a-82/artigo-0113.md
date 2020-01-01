@@ -13,3 +13,5 @@ Sem embargo de outras funções de carácter técnico que, pelas necessidades da
 5) Fazer as verificações para que forem nomeados, sem prejuízo do disposto na parte final do n.º 5 do artigo 111.º
 
 6) Orientar directamente a execução dos serviços de conferência de carga e descarga e de revisão pessoal, de bagagem e de meios de transporte.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), em vigor a partir de 2020-01-01
