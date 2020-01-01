@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1968-07-27 | Declaração |
 | 1975-12-25 | Decreto-Lei n.º 715/75 |
 | 1977-04-14 | Decreto-Lei n.º 143/77 |
+| 2020-01-01 | Decreto-Lei n.º 132/2019 |
