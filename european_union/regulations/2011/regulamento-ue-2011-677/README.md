@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-05-29 | REGULAMENTO DE EXECUÇÃO (UE) N. o 390/2013 |
 | 2014-10-03 | REGULAMENTO DE EXECUÇÃO (UE) N. o 970/2014 |
 | 2015-01-01 | leis-portugal (ato por identificar) |
+| 2020-01-01 | leis-portugal (ato por identificar) |
