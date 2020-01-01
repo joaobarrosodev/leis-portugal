@@ -10,6 +10,6 @@ c) Endereços electrónicos, incluindo os sítios *web*;
 
 d) Número de contribuinte nacional, se o tiver;
 
-e) Declaração em como a pessoa não está registada para efeitos do IVA no território da Comunidade.
+e) Declaração em como a pessoa não tem a sede da sua atividade económica no território da Comunidade nem dispõe aí de um estabelecimento estável.
 
 2. O sujeito passivo não estabelecido na Comunidade deve comunicar ao Estado-Membro de identificação quaisquer alterações das informações apresentadas.

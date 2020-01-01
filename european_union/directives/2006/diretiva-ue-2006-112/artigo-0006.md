@@ -10,7 +10,11 @@ c) Os territórios franceses referidos no artigo 349.º e no artigo 355.º, n.º
 
 d) Ilhas Åland;
 
-e) Ilhas Anglo-Normandas.
+e) Ilhas Anglo-Normandas;
+
+f) Campione d'Italia;
+
+g) Águas italianas do lago de Lugano.
 
 2. A presente directiva não é aplicável aos territórios adiante enumerados, que não fazem parte do território aduaneiro da Comunidade:
 
@@ -22,8 +26,4 @@ c) Ceuta;
 
 d) Melilha;
 
-e) Livigno;
-
-f) Campione d'Italia;
-
-g) Águas italianas do lago de Lugano.
+e) Livigno.

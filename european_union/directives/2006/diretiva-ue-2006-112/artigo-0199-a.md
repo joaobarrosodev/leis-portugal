@@ -1,8 +1,8 @@
 ###### Artigo 199.ºA
 
-1. [**►M12**](http://publications.europa.eu/resource/celex/32013L0043) Os Estados-Membros podem, até 31 de dezembro de 2018, e por um período mínimo de dois anos, estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
+1. [**►M18**](http://publications.europa.eu/resource/celex/32018L1695) Até 30 de junho de 2022, os Estados-Membros podem estabelecer que o devedor do imposto é o sujeito passivo ao qual tenha sido efetuada qualquer uma das seguintes entregas de bens ou prestações de serviços:**◄**
 
-a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^10^](http://publications.europa.eu/resource/cellar/f9685134-5a24-48ab-9914-e43bfddfa81a.0015.03/DOC_1#E0010)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
+a) Transferência de licenças de emissão de gases com efeito de estufa, na acepção do artigo 3.º da Directiva 2003/87/CE do Parlamento Europeu e do Conselho, de 13 de Outubro de 2003, relativa à criação de um regime de comércio de licenças de emissão de gases com efeito de estufa na Comunidade ([^7^](http://publications.europa.eu/resource/cellar/06f5b671-4367-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0007)), que sejam transferíveis nos termos do artigo 12.º dessa directiva;
 
 b) Transferência de outras unidades que possam ser utilizadas pelos operadores para cumprimento da mesma directiva;
 

@@ -10,7 +10,7 @@
 
 5) Transporte de pessoas e respectiva bagagem;
 
-6) Fornecimento de livros em todos os suportes físicos, mesmo os emprestados por bibliotecas (e incluindo as brochuras, desdobráveis e outros impressos do mesmo tipo, álbuns ou livros de ilustrações e álbuns para desenhar ou colorir para crianças, pautas de música impressas ou manuscritas, mapas e cartas hidrográficas ou outras do mesmo tipo), jornais e publicações periódicas, com excepção dos materiais total ou predominantemente destinados a publicidade;
+6) Fornecimento, incluindo o empréstimo por bibliotecas, de livros, jornais e publicações periódicas, em suporte físico ou por via eletrónica, ou ambos (incluindo brochuras, desdobráveis e outros impressos do mesmo tipo, álbuns ou livros de ilustrações e álbuns para desenhar ou colorir para crianças, pautas de música impressas ou manuscritas, mapas e cartas hidrográficas ou outras do mesmo tipo), com exceção das publicações total ou predominantemente destinadas a publicidade e das publicações que consistam total ou predominantemente em conteúdos vídeo ou música;
 
 7) Entradas em espectáculos, teatros, circos, feiras, parques de diversões, concertos, museus, jardins zoológicos, cinemas, exposições e outras manifestações e espaços culturais;
 

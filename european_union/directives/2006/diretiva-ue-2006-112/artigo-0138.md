@@ -1,6 +1,12 @@
 ###### Artigo 138.º
 
-1. Os Estados–Membros isentam as entregas de bens expedidos ou transportados, para fora do respectivo território mas na Comunidade, pelo vendedor, pelo adquirente ou por conta destes, efectuadas a outro sujeito passivo ou a uma pessoa colectiva que não seja sujeito passivo agindo como tal num Estado-Membro diferente do Estado de partida da expedição ou do transporte dos bens.
+1. Os Estados-Membros isentam as entregas de bens expedidos ou transportados, para fora do respetivo território mas na Comunidade, pelo vendedor, pelo adquirente ou por conta destes, se estiverem reunidas as seguintes condições:
+
+a) Os bens são fornecidos a outro sujeito passivo ou a uma pessoa coletiva que não seja sujeito passivo agindo nessa qualidade num Estado-Membro diferente do Estado de partida da expedição ou do transporte dos bens;
+
+b) O sujeito passivo ou a pessoa coletiva que não seja sujeito passivo a quem a entrega é efetuada está registado para efeitos do IVA num Estado-Membro diferente do Estado de partida da expedição ou do transporte dos bens e comunicou esse número de identificação IVA ao fornecedor.
+
+1-A. A isenção prevista no n.º 1 não se aplica caso o fornecedor não tenha cumprido a obrigação prevista nos artigos 262.º e 263.º relativa à apresentação de um mapa recapitulativo ou do mapa recapitulativo por ele apresentado não constem as informações corretas relativas a essa entrega exigidas no artigo 264.º, a menos que o fornecedor possa justificar devidamente essa falha a contento das autoridades competentes.
 
 2. Para além das entregas referidas no n.º 1, os Estados–Membros isentam as seguintes operações:
 

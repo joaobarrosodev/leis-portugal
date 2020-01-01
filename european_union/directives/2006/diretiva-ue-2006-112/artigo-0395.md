@@ -11,5 +11,3 @@ Logo que a Comissão disponha de todos os elementos de apreciação que consider
 3. Nos três meses seguintes ao envio da informação a que se refere o segundo parágrafo do n.º 2, a Comissão deve apresentar ao Conselho uma proposta adequada ou, se o pedido de derrogação suscitar objecções da sua parte, uma comunicação expondo as referidas objecções.
 
 4. Em qualquer caso, o procedimento estabelecido nos n.ºs 2 e 3 deve estar concluído no prazo de oito meses a contar da recepção do pedido pela Comissão.
-
-5. Por imperativos de urgência previstos no artigo 199.º-B, n.º 1, o procedimento estabelecido nos n.ºs 2 e 3 deve estar concluído no prazo de seis meses a contar da receção do pedido pela Comissão.

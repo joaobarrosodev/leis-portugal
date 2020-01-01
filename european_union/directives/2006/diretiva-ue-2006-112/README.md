@@ -31,3 +31,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-01 | Diretiva 2013/61/UE do Conselho de 17 de dezembro de 2013 |
 | 2015-01-01 | leis-portugal (ato por identificar) |
 | 2016-06-01 | DIRETIVA (UE) 2016/856 DO CONSELHO de 25 de maio de 2016 |
+| 2020-01-01 | DIRETIVA (UE) 2016/1065 DO CONSELHO de 27 de junho de 2016 e mais 8 atos |

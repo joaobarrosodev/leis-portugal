@@ -12,6 +12,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Capítulo 2 - | Aquisições intracomunitárias de bens |
 | Capítulo 3 - | Prestações de serviços |
 | Capítulo 4 - | Importações de bens |
+| Capítulo 5 - | Disposições comuns aos capítulos 1 e 3 |
 | TÍTULO V - | LUGAR DAS OPERAÇÕES TRIBUTÁVEIS |
 | Capítulo 1 - | Lugar das entregas de bens |
 | Secção 1 - | Entregas de bens sem transporte |
@@ -140,6 +141,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | TÍTULO XV - | DISPOSIÇÕES FINAIS |
 | Capítulo 1 - | Regime transitório de tributação das trocas comerciais entre Estados-Membros |
 | Capítulo 2 - | Medidas de transição aplicáveis no âmbito da adesão à União Europeia |
+| Capítulo 2-A - | Medidas transitórias para a aplicação da nova legislação |
 | Capítulo 3 - | Transposição e entrada em vigor |
 | ANEXO I - | LISTA DAS ACTIVIDADES A QUE SE REFERE O TERCEIRO PARÁGRAFO DO N.º 1 DO ARTIGO 13.º |
 | ANEXO II - | LISTA INDICATIVA DOS SERVIÇOS PRESTADOS POR VIA ELECTRÓNICA A QUE SE REFERE A ALÍNEA C) DO PRIMEIRO PARÁGRAFO DO ARTIGO 58.º |
@@ -153,7 +155,7 @@ relativa ao sistema comum do imposto sobre o valor acrescentado
 | Parte A - | Objectos de arte |
 | Parte B - | Objectos de colecção |
 | Parte C - | Antiguidades |
-| ANEXO X - | [**►A1**](http://publications.europa.eu/resource/celex/12012J) LISTA DAS OPERAÇÕES OBJECTO DAS DERROGAÇÕES PREVISTAS NOS ARTIGOS 370.º E 371.º E NOS ARTIGOS 375.º A 390.º-C**◄** |
+| ANEXO X - | [**►A1**](http://publications.europa.eu/resource/celex/12012J%2FACT) LISTA DAS OPERAÇÕES OBJECTO DAS DERROGAÇÕES PREVISTAS NOS ARTIGOS 370.º E 371.º E NOS ARTIGOS 375.º A 390.º-C**◄** |
 | Parte A - | Operações que os Estados-Membros podem continuar a tributar |
 | Parte B - | Operações que os Estados-Membros podem continuar a isentar |
 | ANEXO XI - |  |
