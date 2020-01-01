@@ -18,8 +18,12 @@ f) Um esboço histórico dos problemas suscitados;
 
 g) Apreciação das consequências da aprovação e dos previsíveis encargos com a respectiva aplicação;
 
-h) Referências a contributos de entidades que tenham interesse nas matérias a que respeitem, designadamente os pareceres por elas emitidos.
+h) O relatório da avaliação de impacto de género, elaborado nos termos do respetivo regime jurídico;
+
+i) Referências a contributos de entidades que tenham interesse nas matérias a que respeitem, designadamente os pareceres por elas emitidos.
 
 3 - Os serviços da Assembleia enviam a nota técnica à comissão parlamentar competente, no prazo de 15 dias a contar da data do despacho de admissibilidade do respectivo projecto ou da respectiva proposta de lei.
 
 4 - A nota técnica deve ser junta, como anexo, ao parecer a elaborar pela comissão parlamentar, e acompanhar a iniciativa legislativa ao longo de todo o processo legislativo.
+
+> Alterado pelo/a Artigo 1.º do/a [Regimento da Assembleia da República n.º 1/2018 - Diário da República n.º 15/2018, Série I de 2018-01-22](https://diariodarepublica.pt/dr/detalhe/regimento-assembleia-republica/1-2018-114555187)
