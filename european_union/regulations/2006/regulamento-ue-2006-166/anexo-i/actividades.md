@@ -3,7 +3,7 @@
 | N.º | Actividade | Limiar de capacidade |
 | --- | --- | --- |
 | 1. | Sector da energia |  |
-| a) | Refinarias de petróleo e de gás | * [(^1^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0006) |
+| a) | Refinarias de petróleo e de gás | * [(^1^)](http://publications.europa.eu/resource/cellar/f7824d46-32e6-11ea-ba6e-01aa75ed71a1.0018.03/DOC_2#E0006) |
 | b) | Instalações de gaseificação e liquefacção | * |
 | c) | Centrais térmicas e outras instalações de combustão | Com uma potência calorífica de pelo menos 50 MW |
 | d) | Coquerias | * |
@@ -41,12 +41,12 @@
 | f) | Instalações para o fabrico, à escala industrial, de explosivos e produtos pirotécnicos | * |
 | 5. | Gestão dos resíduos e das águas residuais |  |
 | a) | Instalações de valorização ou eliminação de resíduos perigosos | Que recebam 10 toneladas por dia |
-| b) | Instalações para incineração de resíduos não perigosos no âmbito da Directiva 2000/76/CE do Parlamento Europeu e do Conselho, de 4 de Dezembro de 2000, relativa à incineração de resíduos [(^2^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0007) | Com uma capacidade de 3 toneladas por hora |
+| b) | Instalações para incineração de resíduos não perigosos no âmbito da Directiva 2000/76/CE do Parlamento Europeu e do Conselho, de 4 de Dezembro de 2000, relativa à incineração de resíduos [(^2^)](http://publications.europa.eu/resource/cellar/f7824d46-32e6-11ea-ba6e-01aa75ed71a1.0018.03/DOC_2#E0007) | Com uma capacidade de 3 toneladas por hora |
 | c) | Instalações de eliminação de resíduos não perigosos | Com uma capacidade de 50 toneladas por dia |
-| d) | Aterros (excluindo os aterros de resíduos inertes que tenham sido encerrados antes de 16.7.2001 ou cuja fase de manutenção após encerramento exigida pelas autoridades competentes nos termos do artigo 13.º da Directiva 1999/31/CE do Conselho, de 26 de Abril de 1999, relativa aos aterros de resíduos [(^3^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0008), tenha terminado) | Que recebam 10 toneladas por dia ou com uma capacidade total de 25 000 toneladas |
+| d) | Aterros (excluindo os aterros de resíduos inertes que tenham sido encerrados antes de 16.7.2001 ou cuja fase de manutenção após encerramento exigida pelas autoridades competentes nos termos do artigo 13.º da Directiva 1999/31/CE do Conselho, de 26 de Abril de 1999, relativa aos aterros de resíduos [(^3^)](http://publications.europa.eu/resource/cellar/f7824d46-32e6-11ea-ba6e-01aa75ed71a1.0018.03/DOC_2#E0008), tenha terminado) | Que recebam 10 toneladas por dia ou com uma capacidade total de 25 000 toneladas |
 | e) | Instalações de eliminação ou reciclagem das carcaças e dos resíduos animais | Com uma capacidade de tratamento de 10 toneladas por dia |
 | f) | Estações de tratamento de águas residuais urbanas | Com uma capacidade de 100 000 equivalentes-população |
-| g) | Estações de tratamento de águas residuais exploradas de modo autónomo que sirvam uma ou mais actividades do presente anexo | Com uma capacidade de 10 000 m^3^ por dia [(^4^)](http://publications.europa.eu/resource/cellar/7829c423-0009-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#E0009) |
+| g) | Estações de tratamento de águas residuais exploradas de modo autónomo que sirvam uma ou mais actividades do presente anexo | Com uma capacidade de 10 000 m^3^ por dia [(^4^)](http://publications.europa.eu/resource/cellar/f7824d46-32e6-11ea-ba6e-01aa75ed71a1.0018.03/DOC_2#E0009) |
 | 6. | Produção e transformação de papel e madeira |  |
 | a) | Instalações industriais para a produção de pasta de papel a partir de madeira ou de matérias fibrosas similares | * |
 | b) | Instalações industriais para a produção de papel e cartão e outros produtos de madeira primários (como aglomerados de partículas, aglomerados de fibras, contraplacado) | Com uma capacidade de produção de 20 toneladas por dia |
@@ -66,4 +66,4 @@
 | c) | Instalações de tratamento superficial de substâncias, objectos ou produtos utilizando solventes orgânicos, nomeadamente (apresto, tipografia, revestimento, desengorduramento, impermeabilização, engomagem, pintura, limpeza ou impregnação) | Com uma capacidade de consumo de 150 kg por hora ou 200 toneladas por ano |
 | d) | Instalações para a produção de carbono (carvão sinterizado) ou electrografite por incineração ou grafitação | * |
 | e) | Estaleiros de construção naval e instalações para pintura ou decapagem de navios | Com capacidade para navios de 100 m de comprimento |
-| (^1^)O asterisco (*) indica que não se aplica qualquer limiar de capacidade (todos os estabelecimentos estão sujeitos à obrigação de comunicação de dados). (^2^)JO L 332 de 28.12.2000, p. 91. (^3^)JO L 182 de 16.7.1999, p. 1. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003. (^4^)O limiar de capacidade será revisto o mais tardar em 2010, à luz dos resultados do primeiro ciclo de notificação. |  |  |
+| (^1^) O asterisco (*) indica que não se aplica qualquer limiar de capacidade (todos os estabelecimentos estão sujeitos à obrigação de comunicação de dados). (^2^) JO L 332 de 28.12.2000, p. 91. (^3^) JO L 182 de 16.7.1999, p. 1. Directiva com a redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003. (^4^) O limiar de capacidade será revisto o mais tardar em 2010, à luz dos resultados do primeiro ciclo de notificação. |  |  |

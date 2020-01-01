@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-08-07 | REGULAMENTO (CE) N. o 596/2009 |
 | 2019-06-26 | REGULAMENTO (UE) 2019/1010 |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
+| 2020-01-01 | leis-portugal (ato por identificar) |
