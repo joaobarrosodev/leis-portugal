@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1988-01-15 | Decreto-Lei n.º 6/88 |
 | 1993-12-19 | Decreto-Lei n.º 408/93 |
 | 2005-09-04 | Lei n.º 50/2005 |
+| 2020-01-01 | Decreto-Lei n.º 132/2019 |
