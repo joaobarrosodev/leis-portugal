@@ -18,6 +18,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — Regime jurídico do processo de inventário
 
 ### Capítulo I — Disposições gerais
@@ -78,7 +80,9 @@
 
 [Artigo 26.º — Indicação do valor](anexo/artigo-0026.md)
 
-[Artigo 27.º — Relacionação dos bens que não se encontrem em poder do cabeça de casal](anexo/artigo-0027.md)
+[Artigo 26.º-A — Intervenção do juiz](anexo/artigo-0026-a.md)
+
+[Artigo 27.º — Relação de bens que não se encontrem em poder do requerente do inventário](anexo/artigo-0027.md)
 
 #### Secção II — Das citações e notificações
 
@@ -100,7 +104,7 @@
 
 #### Secção IV — Das respostas do cabeça de casal
 
-[Artigo 35.º — Respostas do cabeça de casal](anexo/artigo-0035.md)
+[Artigo 35.º — Sonegação de bens](anexo/artigo-0035.md)
 
 [Artigo 36.º — Insuficiência das provas para decidir das reclamações](anexo/artigo-0036.md)
 

@@ -16,4 +16,6 @@ b) Não tendo o falecido deixado bens em Portugal, é competente para a habilita
 
 6 - Em caso de inventário em consequência de separação, divórcio, declaração de nulidade ou anulação de casamento, é competente o cartório notarial sediado no município do lugar da casa de morada de família ou, na falta desta, o cartório notarial competente nos termos da alínea a) do número anterior.
 
-7 - Compete ao tribunal da comarca do cartório notarial onde o processo foi apresentado praticar os atos que, nos termos da presente lei, sejam da competência do juiz.
+7 - São aplicáveis ao notário, com as necessárias adaptações, as garantias de imparcialidade dispostas no Código de Processo Civil.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01

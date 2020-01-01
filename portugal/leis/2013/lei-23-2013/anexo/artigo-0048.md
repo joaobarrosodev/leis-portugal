@@ -1,6 +1,6 @@
 ###### Artigo 48.º — Assuntos a submeter à conferência preparatória
 
-1 - Na conferência podem os interessados deliberar, por maioria de dois terços dos titulares do direito à herança e independentemente da proporção de cada quota, que a composição dos quinhões se realize por algum dos modos seguintes:
+1 - Na conferência, os interessados podem deliberar, por unanimidade, que a composição dos quinhões se realize por algum dos modos seguintes:
 
 a) Designando as verbas que devem compor, no todo ou em parte, o quinhão de cada um deles e os valores por que devem ser adjudicados;
 
@@ -19,3 +19,5 @@ c) Acordando na venda total ou parcial dos bens da herança e na distribuição 
 6 - O inventário pode findar na conferência, por acordo dos interessados, sem prejuízo do disposto no artigo 5.º
 
 7 - Nos casos previstos no número anterior, ao acordo aplica-se, com as necessárias adaptações, o disposto no artigo 66.º
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 117/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/lei/117-2019-124680589), em vigor a partir de 2020-01-01
