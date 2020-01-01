@@ -10,7 +10,7 @@ c) Instituições de moeda eletrónica;
 
 d) Empresas de investimento e outras sociedades financeiras;
 
-e) Sociedades de investimento mobiliário e sociedades de investimento imobiliário autogeridas;
+e) Sociedades de investimento coletivo autogeridas e sociedades gestoras de organismos de investimento coletivo;
 
 f) Sociedades de capital de risco, investidores em capital de risco, sociedades de empreendedorismo social, sociedades gestoras de fundos de capital de risco, sociedades de investimento em capital de risco e sociedades de investimento alternativo especializado, autogeridas;
 
@@ -39,3 +39,5 @@ d) As entidades referidas no número anterior, ou outras de natureza equivalente
 a) Às entidades que prestem serviços postais;
 
 b) À Agência de Gestão da Tesouraria e da Dívida Pública, E. P. E. (IGCP, E. P. E).
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
