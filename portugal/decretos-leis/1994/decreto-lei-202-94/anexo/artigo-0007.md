@@ -7,3 +7,5 @@
 3 - As deliberações são tomadas por maioria de votos dos accionistas presentes ou representados na reunião da assembleia geral sempre que a lei ou os estatutos não exijam maior número.
 
 4 - A assembleia geral para eleição dos membros dos órgãos sociais não pode deliberar sem que estejam presentes ou representados accionistas cujas acções representem, pelo menos, 51% do capital social.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto-Lei n.º 151/2019 - Diário da República n.º 196/2019, Série I de 2019-10-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/151-2019-125234992), em vigor a partir de 2020-01-01
