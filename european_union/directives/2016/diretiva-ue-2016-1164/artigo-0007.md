@@ -10,7 +10,7 @@ Para efeitos do primeiro parágrafo, alínea b), não é tido em conta o estabel
 
 2. Caso uma entidade ou um estabelecimento estável sejam tratados como uma sociedade estrangeira controlada ao abrigo do n.º 1, o Estado-Membro do contribuinte inclui na base tributável:
 
-a) os rendimentos não distribuídos da entidade ou os rendimentos do estabelecimento estável provenientes das seguintes categorias: i) juros ou outros rendimentos gerados por ativos financeiros, ii) *royalties* ou outros rendimentos da propriedade intelectual, iii) dividendos e rendimentos provenientes da alienação de ações ou quotas, iv) rendimentos provenientes de locação financeira, v) rendimentos provenientes de atividades de seguros, bancárias e de outras atividades financeiras, vi) rendimentos provenientes de empresas de faturação que obtenham rendimentos de comércio e serviços provenientes de bens e serviços comprados e vendidos a empresas associadas, e que acrescentam pouco ou nenhum valor económico; A presente alínea não se aplica caso a sociedade estrangeira controlada exerça uma atividade económica substantiva com recurso a pessoal, equipamento, ativos e instalações, comprovada por factos e circunstâncias relevantes. Caso a sociedade estrangeira controlada seja residente ou esteja situada num país terceiro que não seja parte no Acordo EEE, os Estados-Membros podem decidir não aplicar o parágrafo anterior. ou
+a) os rendimentos não distribuídos da entidade ou os rendimentos do estabelecimento estável provenientes das seguintes categorias:
 
 i) juros ou outros rendimentos gerados por ativos financeiros,
 
@@ -24,7 +24,7 @@ v) rendimentos provenientes de atividades de seguros, bancárias e de outras ati
 
 vi) rendimentos provenientes de empresas de faturação que obtenham rendimentos de comércio e serviços provenientes de bens e serviços comprados e vendidos a empresas associadas, e que acrescentam pouco ou nenhum valor económico;
 
-b) os rendimentos não distribuídos da entidade ou do estabelecimento estável resultantes de montagens não genuínas postas em prática com a finalidade essencial de obter uma vantagem fiscal. Para efeitos da presente alínea, considera-se que uma montagem ou série de montagens não é genuína na medida em que nem a entidade nem o estabelecimento estável seriam detentores dos ativos que geram a totalidade ou parte dos seus rendimentos, nem teriam assumido os riscos a eles associados se não fossem controlados por uma sociedade na qual são exercidas as funções dos dirigentes, que são relevantes para esses ativos e riscos, e que são essenciais para gerar os rendimentos da sociedade controlada.
+b) os rendimentos não distribuídos da entidade ou do estabelecimento estável resultantes de montagens não genuínas postas em prática com a finalidade essencial de obter uma vantagem fiscal.
 
 3. Caso, nos termos da regulamentação de um Estado-Membro, a base tributável de um contribuinte seja calculada de acordo com o n.º 2, alínea a), o Estado-Membro pode optar por não tratar como uma sociedade estrangeira controlada ao abrigo do n.º 1 uma entidade ou um estabelecimento estável se um terço ou menos do rendimento obtido pela entidade ou pelo estabelecimento estável se inserir numa das categorias abrangidas pelo n.º 2, alínea a).
 

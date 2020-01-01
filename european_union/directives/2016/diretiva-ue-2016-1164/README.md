@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-07-19 | Diretiva (UE) 2016/1164 do Conselho, de 12 de julho de 2016 |
+| 2020-01-01 | DIRETIVA (UE) 2017/952 DO CONSELHO de 29 de maio de 2017 |

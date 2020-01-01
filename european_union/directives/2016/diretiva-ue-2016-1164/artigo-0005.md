@@ -20,7 +20,7 @@ c) o contribuinte transfere a sua residência fiscal para outro Estado-Membro ou
 
 d) o contribuinte transfere a atividade exercida pelo seu estabelecimento estável para outro Estado-Membro ou para um país terceiro que seja parte no Acordo EEE.
 
-O presente número é aplicável aos países terceiros que são partes no Acordo EEE se tiverem celebrado um acordo com o Estado-Membro do contribuinte ou com a União sobre assistência mútua em matéria de cobrança de créditos fiscais, equivalente à assistência mútua prevista na Diretiva 2010/24/UE do Conselho [([^14])](http://publications.europa.eu/resource/cellar/029ea67e-4d76-11e6-89bd-01aa75ed71a1.0018.03/DOC_1#ntr14-L_2016193PT.01000101-E0014).
+O presente número é aplicável aos países terceiros que são partes no Acordo EEE se tiverem celebrado um acordo com o Estado-Membro do contribuinte ou com a União sobre assistência mútua em matéria de cobrança de créditos fiscais, equivalente à assistência mútua prevista na Diretiva 2010/24/UE do Conselho ([^10^](http://publications.europa.eu/resource/cellar/a0a99951-4377-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0010)).
 
 3. Se o contribuinte diferir o pagamento nos termos do disposto no n.º 2, podem ser cobrados juros nos termos da legislação do Estado-Membro do contribuinte ou do estabelecimento estável, consoante o caso.
 

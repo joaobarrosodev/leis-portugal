@@ -1,0 +1,3 @@
+###### Artigo 9.º-B — Assimetrias de residência fiscal
+
+Na medida em que a dedução de pagamentos, despesas ou perdas de um contribuinte que seja residente para efeitos fiscais em duas ou mais jurisdições for dedutível da base tributável em ambas as jurisdições, o Estado-Membro do contribuinte recusa a dedução na medida em que a outra jurisdição permitir que a dupla dedução seja compensada com rendimento que não seja rendimento de dupla inclusão. Se ambas as jurisdições forem Estados-Membros, o Estado-Membro em que o contribuinte não é considerado residente de acordo com a convenção para evitar a dupla tributação entre os dois Estados-Membros em causa recusa a dedução.

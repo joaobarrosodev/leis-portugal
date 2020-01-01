@@ -34,13 +34,13 @@ Caso seja aplicável o primeiro parágrafo, alínea b), os rendimentos provenien
 
 5. Caso o contribuinte seja membro de um grupo consolidado para efeitos de contabilidade financeira, o contribuinte pode dispor de um dos seguintes direitos:
 
-a) plena dedução dos seus gastos excessivos com empréstimos obtidos, se puder demonstrar que o rácio entre o seu capital próprio e o total dos seus ativos é igual ou superior ao rácio equivalente do grupo e está sujeito às seguintes condições: i) o rácio entre o capital próprio do contribuinte e o total dos seus ativos é considerado igual ao rácio equivalente do grupo se o rácio entre o capital próprio do contribuinte e o total dos seus ativos for inferior em 2 pontos percentuais, no máximo, e ii) todos os elementos do ativo e do passivo são avaliados utilizando o mesmo método que nas demonstrações financeiras consolidadas a que se refere o n.º 8; ou
+a) plena dedução dos seus gastos excessivos com empréstimos obtidos, se puder demonstrar que o rácio entre o seu capital próprio e o total dos seus ativos é igual ou superior ao rácio equivalente do grupo e está sujeito às seguintes condições:
 
 i) o rácio entre o capital próprio do contribuinte e o total dos seus ativos é considerado igual ao rácio equivalente do grupo se o rácio entre o capital próprio do contribuinte e o total dos seus ativos for inferior em 2 pontos percentuais, no máximo, e
 
-ii) todos os elementos do ativo e do passivo são avaliados utilizando o mesmo método que nas demonstrações financeiras consolidadas a que se refere o n.º 8;
+ii) todos os elementos do ativo e do passivo são avaliados utilizando o mesmo método que nas demonstrações financeiras consolidadas elaboradas de acordo com as Normas Internacionais de Relato Financeiro ou o sistema de relato financeiro nacional de um Estado-Membro;
 
-b) dedução dos gastos excessivos com empréstimos obtidos num montante acima daquele que teria direito a deduzir nos termos do n.º 1. Este limite mais elevado para a dedutibilidade dos gastos excessivos com empréstimos obtidos refere-se ao grupo consolidado para efeitos de contabilidade financeira do qual o contribuinte é membro e é calculado em duas etapas: i) em primeiro lugar, o rácio do grupo é determinado dividindo os gastos excessivos com empréstimos do grupo obtidos junto de terceiros pelo EBITDA do grupo, e ii) em segundo lugar, o rácio do grupo é multiplicado pelo EBITDA do contribuinte calculado nos termos do n.º 2.
+b) dedução dos gastos excessivos com empréstimos obtidos num montante acima daquele que teria direito a deduzir nos termos do n.º 1. Este limite mais elevado para a dedutibilidade dos gastos excessivos com empréstimos obtidos refere-se ao grupo consolidado para efeitos de contabilidade financeira do qual o contribuinte é membro e é calculado em duas etapas:
 
 i) em primeiro lugar, o rácio do grupo é determinado dividindo os gastos excessivos com empréstimos do grupo obtidos junto de terceiros pelo EBITDA do grupo, e
 
@@ -56,4 +56,4 @@ c) reportar a exercícios posteriores, sem limite de tempo, os gastos excessivos
 
 7. Os Estados-Membros podem excluir as empresas financeiras do âmbito de aplicação dos n.^os^ 1 a 6, mesmo que estas façam parte de um grupo consolidado para efeitos de contabilidade financeira.
 
-8. Para efeitos do presente artigo, o grupo consolidado para efeitos de contabilidade financeira é constituído por todas as entidades que estão integralmente incluídas nas demonstrações financeiras consolidadas elaboradas de acordo com as Normas Internacionais de Relato Financeiro ou o sistema de relato financeiro nacional de um Estado-Membro. O contribuinte pode dispor do direito de utilizar demonstrações financeiras consolidadas preparadas ao abrigo de outras normas de contabilidade.
+8. Para efeitos dos n.^os^ 1 a 7, o contribuinte pode dispor do direito de utilizar demonstrações financeiras consolidadas elaboradas ao abrigo de outras normas de contabilidade que não as Normas Internacionais de Relato Financeiro ou o sistema de relato financeiro nacional de um Estado-Membro.
