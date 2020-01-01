@@ -1,21 +1,11 @@
 ###### Artigo 45.º — Composição
 
-1. O Conselho de Administração é composto pelo Presidente e por seis outros membros do Conselho de Supervisores, eleitos por e de entre os membros com direito a voto do Conselho de Supervisores.
+1. O Conselho de Administração é composto pelo Presidente e por seis membros do Conselho de Supervisores, eleitos por e de entre os membros com direito a voto do Conselho de Supervisores.
 
-Cada um dos membros do Conselho de Administração, com excepção do Presidente, terá um suplente, que o pode substituir nas suas faltas e impedimentos.
+Cada um dos membros do Conselho de Administração, com exceção do Presidente, tem um suplente, que o pode substituir em caso de impedimento.
 
-O mandato dos membros eleitos pelo Conselho de Supervisores é de dois anos e meio. Esse mandato pode ser renovado uma vez. A composição do Conselho de Administração deve ser equilibrada e proporcionada, devendo reflectir a União no seu conjunto. Os mandatos sobrepõem-se, aplicando-se um sistema de rotatividade adequado.
+2. O mandato dos membros eleitos pelo Conselho de Supervisores é de dois anos e meio. Esse mandato pode ser renovado uma vez. A composição do Conselho de Administração deve ser equilibrada em termos de género e proporcionada, devendo representar a União no seu conjunto. Os mandatos sobrepõem-se, aplicando-se um sistema de rotatividade adequado.
 
-2. O Conselho de Administração adopta as suas decisões por maioria dos membros presentes. Cada membro dispõe de um voto.
+3. O Presidente convoca as reuniões do Conselho de Administração, por sua própria iniciativa ou a pedido de pelo menos um terço dos seus membros, e preside às mesmas. O Conselho de Administração reúne-se antes de cada reunião do Conselho de Supervisores e com a frequência que o Conselho de Administração considere necessária. O Conselho de Administração reúne pelo menos cinco vezes por ano.
 
-O Director Executivo e um representante da Comissão participam nas reuniões do Conselho de Administração, sem direito a voto.
-
-O representante da Comissão tem direito de voto nas matérias a que se refere o artigo 63.º.
-
-O Conselho de Administração adopta e publica o seu regulamento interno.
-
-3. O Presidente convoca as reuniões do Conselho de Administração, por sua própria iniciativa ou a pedido de pelo menos um terço dos seus membros, e preside às mesmas.
-
-O Conselho de Administração reúne antes de cada reunião do Conselho de Supervisores e tantas vezes quantas o Conselho de Administração considere necessárias. O Conselho de Administração reúne pelo menos cinco vezes por ano.
-
-4. Os membros do Conselho de Administração podem, sob reserva do regulamento interno, ser assistidos por conselheiros ou por peritos. Os membros sem direito a voto, com excepção do Director Executivo, não podem participar nos debates do Conselho de Administração relativos a intervenientes individuais nos mercados financeiros.
+4. Os membros do Conselho de Administração podem, sob reserva do regulamento interno, ser assistidos por conselheiros ou por peritos. Os membros sem direito a voto, com exceção do Diretor Executivo, não podem participar nos debates do Conselho de Administração sobre intervenientes individuais no mercado financeiro.

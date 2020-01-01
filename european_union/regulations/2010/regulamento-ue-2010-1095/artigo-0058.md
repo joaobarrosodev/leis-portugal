@@ -1,14 +1,16 @@
 ###### Artigo 58.º — Composição e funcionamento
 
-1. A Câmara de Recurso é um organismo conjunto das ESAs.
+1. É criada a Câmara de Recurso das Autoridades Europeias de Supervisão.
 
-2. A Câmara de Recurso é composta por seis membros efectivos e seis suplentes, que devem ser figuras de renome com conhecimentos relevantes comprovados e experiência profissional, nomeadamente de supervisão, de nível suficientemente elevado nos domínios das actividades bancárias, dos seguros, das pensões complementares de reforma, dos mercados de valores mobiliários ou de outros serviços financeiros, com exclusão dos actuais funcionários das autoridades competentes ou de outras instituições nacionais ou da União Europeia envolvidas nas actividades da Autoridade. A Câmara de Recurso deve reunir conhecimentos jurídicos suficientes para prestar aconselhamento jurídico sobre a legalidade do exercício das competências da Autoridade.
+2. A Câmara de Recurso é composta por seis membros e seis suplentes, que devem ser figuras de renome com conhecimentos relevantes comprovados do direito da União e experiência profissional internacional, de nível suficientemente elevado nos domínios das atividades bancárias, dos seguros, das pensões complementares de reforma, dos mercados de valores mobiliários ou de outros serviços financeiros, com exclusão dos atuais funcionários das autoridades competentes ou de outras instituições nacionais ou instituições ou organismos da União envolvidas nas atividades da Autoridade, bem como dos membros do Grupo das Partes Interessadas do Setor Bancário. Os membros e os suplentes devem ser nacionais de um Estado-Membro e ter um conhecimento aprofundado de, pelo menos, duas línguas oficiais da União. A Câmara de Recurso deve reunir conhecimentos jurídicos suficientes para prestar aconselhamento jurídico sobre a legalidade, incluindo a proporcionalidade, do exercício das competências da Autoridade.
 
 A Câmara de Recurso nomeia o seu Presidente.
 
-3. Dois membros efectivos e dois suplentes são nomeados pelo Conselho de Administração da Autoridade, de entre uma lista restrita proposta pela Comissão, na sequência de um convite à manifestação de interesse a publicar no *Jornal Oficial da União Europeia* e após consulta do Conselho de Supervisores.
+3. Dois membros efetivos e dois suplentes são nomeados pelo Conselho de Administração da Autoridade, de entre uma lista restrita proposta pela Comissão, na sequência de um convite à manifestação de interesse a publicar no *Jornal Oficial da União Europeia* e após consulta do Conselho de Supervisores.
 
-Os restantes membros são nomeados nos termos dos Regulamentos (UE) n.º 1093/2010 e (UE) n.º 1094/2010.
+Após receção da lista restrita, o Parlamento Europeu pode convidar os candidatos a membros efetivos e suplentes a proferirem uma declaração perante o Parlamento Europeu e a responderem às perguntas dos seus deputados.
+
+O Parlamento Europeu pode convidar os membros da Câmara de Recurso a proferir uma declaração perante o Parlamento Europeu e a responder às perguntas dos seus deputados, sempre que solicitado, à exclusão de declarações, perguntas ou respostas relativas a processos individuais decididos por, ou pendentes, na Câmara de Recurso.
 
 4. A duração do mandato dos membros da Câmara de Recurso é de cinco anos. Esse mandato pode ser renovado uma vez.
 

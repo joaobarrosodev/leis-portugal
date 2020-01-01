@@ -2,13 +2,17 @@
 
 1. A Autoridade é representada por um Presidente, que deve ser um profissional independente a tempo inteiro.
 
-O Presidente é responsável pela preparação dos trabalhos do Conselho de Supervisores e preside às suas reuniões e às reuniões do Conselho de Administração.
+O Presidente é responsável pela preparação dos trabalhos do Conselho de Supervisores, incluindo a definição da ordem de trabalhos a adotar pelo Conselho de Supervisores, a convocação de reuniões e a apresentação de pontos para decisão, e preside às reuniões do Conselho de Supervisores.
 
-2. O Presidente é nomeado pelo Conselho de Supervisores, na sequência de concurso, com base no mérito, nas competências e no conhecimento dos mercados financeiros e dos seus intervenientes, bem como na experiência no domínio da supervisão e regulação financeiras.
+O Presidente é responsável por definir a ordem de trabalhos do Conselho de Administração, a adotar pelo Conselho de Administração, e preside às reuniões do Conselho de Administração.
 
-Antes de o candidato tomar posse, e até um mês após a selecção pelo Conselho de Supervisores, o Parlamento Europeu pode, depois de ter ouvido o candidato seleccionado pelo Conselho de Supervisores, opor-se à designação da pessoa seleccionada.
+O Presidente pode convidar o Conselho de Administração a ponderar a criação de um grupo de coordenação em conformidade com o artigo 45.º-B.
 
-O Conselho de Supervisores elege ainda, de entre os seus membros, um suplente que exerce as funções do Presidente na sua ausência. Este suplente não é eleito de entre os membros do Conselho de Administração.
+2. O Presidente é selecionado com base no mérito, nas competências e no conhecimento dos intervenientes nos mercados financeiros e dos mercados financeiros, bem como na experiência relevante no domínio da supervisão e regulação financeiras, na sequência de um processo de seleção aberto que deve respeitar os princípios que promovem a paridade entre homens e mulheres e ser publicado no *Jornal Oficial da União Europeia*. O Conselho de Supervisores, assistido pela Comissão, elabora uma lista restrita de candidatos qualificados para o cargo de Presidente. Com base na lista restrita, o Conselho adota uma decisão de nomeação do Presidente, após confirmação pelo Parlamento Europeu.
+
+Caso o Presidente deixe de preencher as condições a que se refere o artigo 49.º ou tenha sido considerado culpado de uma falta grave, o Conselho pode, sob proposta da Comissão aprovada pelo Parlamento Europeu, adotar uma decisão de exoneração das suas funções.
+
+O Conselho de Supervisores elege ainda, de entre os seus membros, um Vice-Presidente que exerce as funções do Presidente na sua ausência. Esse Vice-Presidente não é eleito de entre os membros do Conselho de Administração.
 
 3. O mandato do Presidente é de cinco anos e pode ser prorrogado uma vez.
 
@@ -18,8 +22,8 @@ a) Os resultados obtidos no primeiro mandato e o modo como foram alcançados;
 
 b) Os deveres e necessidades da Autoridade para os próximos anos.
 
-Tomando em consideração essa avaliação, o Conselho de Supervisores pode prorrogar uma vez o mandato do Presidente, sujeito a confirmação pelo Parlamento Europeu.
+Para efeitos da avaliação referida no primeiro parágrafo, as competências do Presidente são exercidas pelo Vice-Presidente.
 
-5. O Presidente só pode ser exonerado pelo Parlamento Europeu, na sequência de uma decisão do Conselho de Supervisores.
+O Conselho, sob proposta do Conselho de Supervisores, assistido pela Comissão e tomando em consideração a avaliação referida no primeiro parágrafo, pode prorrogar o mandado do Presidente uma vez.
 
-O Presidente não pode impedir que o Conselho de Supervisores discuta questões que lhe digam respeito, em especial quanto à eventual necessidade da sua exoneração, e não participa nas deliberações sobre essa questão.
+5. O Presidente só pode ser exonerado das suas funções por motivos graves. Só pode ser exonerado pelo Parlamento Europeu, com base numa decisão do Conselho adotada após consulta do Conselho de Supervisores.

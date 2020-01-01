@@ -1,8 +1,8 @@
 ###### Artigo 31.º — Função de coordenação
 
-A Autoridade deve preencher um papel de coordenação geral entre as autoridades competentes, em especial sempre que a evolução negativa da situação possa pôr em causa o bom funcionamento e a integridade dos mercados financeiros ou a estabilidade do sistema financeiro da União.
+1. A Autoridade assume um papel de coordenação geral entre as autoridades competentes, em especial nos casos em que a evolução negativa da situação possa pôr em causa o bom funcionamento e a integridade dos mercados financeiros ou a estabilidade do sistema financeiro da União.
 
-A Autoridade deve promover uma resposta coordenada da União, nomeadamente:
+2. A Autoridade deve promover uma resposta coordenada da União, nomeadamente:
 
 a) Facilitando o intercâmbio de informações entre autoridades competentes;
 
@@ -12,6 +12,10 @@ c) Sem prejuízo do artigo 19.º, desenvolvendo uma acção de mediação não v
 
 d) Notificando sem demora o ESRB de qualquer potencial situação de emergência;
 
-e) Tomando todas as medidas adequadas em caso de acontecimentos susceptíveis de pôr em causa o funcionamento dos mercados financeiros, a fim de facilitar a coordenação das acções empreendidas pelas autoridades competentes interessadas;
+e) Tomando as medidas adequadas em caso de acontecimentos suscetíveis de prejudicar o funcionamento dos mercados financeiros, a fim de coordenar as ações empreendidas pelas autoridades competentes interessadas;
+
+e-A) Tomar medidas adequadas para coordenar as ações empreendidas pelas autoridades competentes relevantes com vista a facilitar a entrada no mercado de intervenientes ou produtos com base na evolução tecnológica;
 
 f) Centralizando as informações recebidas das autoridades competentes nos termos dos artigos 21.º e 35.º em resultado das obrigações de apresentação de informações que incumbem aos intervenientes nos mercados financeiros que operam em mais do que um Estado-Membro. A Autoridade deve partilhar essas informações com as demais autoridades competentes interessadas.
+
+3. A fim de contribuir para o estabelecimento de uma abordagem comum europeia da evolução tecnológica, a Autoridade deve promover a convergência no domínio da supervisão, com o apoio, se for caso disso, do Comité para a proteção dos consumidores e a inovação financeira, facilitando a entrada no mercado de intervenientes ou produtos com base na evolução tecnológica, designadamente através do intercâmbio de informações e melhores práticas. Se for caso disso, a Autoridade pode adotar orientações ou recomendações em conformidade com o artigo 16.º.

@@ -1,12 +1,18 @@
 ###### Artigo 62.º — Orçamento da Autoridade
 
-1. As receitas da Autoridade, organismo europeu na acepção do artigo 185.º do Regulamento (CE, Euratom) n.º 1605/2002 do Conselho, de 25 de Junho de 2002, que institui o Regulamento Financeiro aplicável ao orçamento geral das Comunidades Europeias ([^48^](http://publications.europa.eu/resource/cellar/3f41e248-0847-11e4-a7d0-01aa75ed71a1.0014.02/DOC_1#E0048)) (a seguir designado por «Regulamento Financeiro») provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
+1. As receitas da Autoridade, organismo europeu nos termos do artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/8dd5d795-64a3-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0012)) (o «Regulamento Financeiro»), provêm, nomeadamente, de uma qualquer combinação das seguintes fontes:
 
 a) Contribuições obrigatórias das autoridades públicas nacionais responsáveis pela supervisão dos intervenientes nos mercados financeiros, prestadas de acordo com uma fórmula baseada na ponderação de votos prevista no n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias. Para efeitos do presente artigo, o n.º 3 do artigo 3.º do Protocolo (n.º 36) relativo às disposições transitórias continua aplicável depois da data-limite de 31 de Outubro de 2014 nele estabelecida;
 
 b) Uma subvenção da União, inscrita no orçamento geral da União Europeia (secção «Comissão»);
 
-c) Taxas pagas à Autoridade nos casos especificados nos instrumentos aplicáveis da legislação da União Europeia.
+c) Taxas pagas à Autoridade nos casos especificados nos instrumentos aplicáveis da legislação da União Europeia;
+
+d) As contribuições voluntárias dos Estados-Membros ou dos observadores;
+
+e) Encargos acordados por publicações, formação e quaisquer outros serviços prestados pela Autoridade caso tenham sido especificamente solicitados por uma ou mais autoridades competentes.
+
+As contribuições voluntárias dos Estados-Membros ou dos observadores não são aceites se tal colocar em causa a independência e imparcialidade da Autoridade. As contribuições voluntárias que constituam uma compensação pelo custo das atribuições delegadas por uma autoridade competente na Autoridade não são consideradas como colocando em causa a independência desta última.
 
 2. As despesas da Autoridade abrangem, pelo menos, as despesas de pessoal, as remunerações, e as despesas administrativas e as despesas com infra-estruturas, a formação profissional e as despesas de funcionamento.
 

@@ -1,9 +1,25 @@
-###### Artigo 41.º — Comités e painéis internos
+###### Artigo 41.º — Comités internos
 
-1. O Conselho de Supervisores pode criar comités ou painéis internos para o exercício de competências específicas que lhe estejam atribuídas e pode delegar nesses comités ou painéis, no Conselho de Administração ou no seu Presidente certas competências e decisões claramente definidas.
+1. O Conselho de Supervisores pode, por sua própria iniciativa ou a pedido do Presidente, criar comités internos para o exercício de competências específicas que lhe estejam atribuídas. Mediante pedido do Conselho de Administração ou do Presidente, o Conselho de Supervisores pode criar comités internos para o exercício de competências específicas que estejam atribuídas ao Conselho de Administração. O Conselho de Supervisores pode delegar nos comités internos, no Conselho de Administração ou no seu Presidente certas atribuições e decisões claramente definidas.
 
-2. Para os efeitos do artigo 19.º, o Conselho de Supervisores convoca um painel independente com a função de facilitar uma resolução imparcial dos diferendos, composto pelo Presidente e por dois dos seus membros que não sejam representantes das autoridades competentes em diferendo e que não tenham qualquer interesse no conflito nem ligações directas às autoridades competentes em causa.
+2. Para efeitos do artigo 17.º, o Presidente propõe a decisão de convocar um painel independente, a adotar pelo Conselho de Supervisores. O painel independente é composto pelo Presidente e por seis outros membros, a propor pelo Presidente após consulta do Conselho de Administração e na sequência de um convite aberto à participação. Os outros seis membros não podem ser representantes da autoridade competente que alegadamente violou o direito da União e não podem ter nenhum interesse na questão nem ligações diretas à autoridade competente em causa.
 
-3. Sem prejuízo do disposto no n.º 2 do artigo 19.º, o painel propõe uma decisão a submeter à aprovação final do Conselho de Supervisores, nos termos do terceiro parágrafo no n.º 1 do artigo 44.º.
+Cada membro do painel dispõe de um voto.
 
-4. O Conselho de Supervisores adopta o regulamento interno do painel a que se refere o n.º 2.
+As decisões do painel são tomadas quando pelo menos quatro membros votam a favor.
+
+3. Para efeitos do artigo 19.º, o Presidente propõe a decisão de convocar um painel independente, a adotar pelo Conselho de Supervisores. O painel independente é composto pelo Presidente e por seis outros membros, a propor pelo Presidente após consulta do Conselho de Administração e na sequência de um convite aberto à participação. Os outros seis membros não podem ser representantes da autoridade competente em diferendo e não podem ter qualquer interesse no conflito nem ligações diretas às autoridades competentes em causa.
+
+Cada membro do painel dispõe de um voto.
+
+As decisões do painel são tomadas quando pelo menos quatro membros votam a favor.
+
+4. Para efeitos da realização do inquérito previsto no artigo 22.º, n.º 4, primeiro parágrafo, o Presidente pode propor uma decisão para realizar um inquérito e uma decisão para convocar um painel independente, a aprovar pelo Conselho de Supervisores. O painel independente é composto pelo Presidente e por seis outros membros, a propor pelo Presidente após consulta do Conselho de Administração e na sequência de um convite aberto à participação.
+
+Cada membro do painel dispõe de um voto.
+
+As decisões do painel são tomadas quando pelo menos quatro membros votam a favor.
+
+5. Os painéis referidos nos n.^os^ 2 e 3 do presente artigo, ou o Presidente, propõem decisões nos termos do artigo 17.º ou do artigo 19.º, a submeter à adoção final do Conselho de Supervisores. Os painéis referidos no n.º 4 do presente artigo apresentam o resultado do inquérito conduzido ao abrigo do artigo 22.º, n.º 4, primeiro parágrafo, ao Conselho de Supervisores.
+
+6. O Conselho de Supervisores adota o regulamento interno dos painéis a que se refere o presente artigo.

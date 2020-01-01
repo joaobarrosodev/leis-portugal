@@ -4,8 +4,10 @@
 
 2. O Director Executivo, um representante da Comissão e o ESRB são convidados, na qualidade de observadores, para as reuniões do Comité Conjunto, bem como para as reuniões dos subcomités referidos no artigo 57.º.
 
-3. O Presidente do Comité Conjunto é nomeado anualmente, numa base rotativa, de entre os Presidentes das ESAs. O Presidente do Comité Conjunto é vice-presidente do ESRB.
+3. O Presidente do Comité Conjunto é nomeado anualmente, numa base rotativa, de entre os Presidentes das ESA. O Presidente do Comité Conjunto é o segundo vice-presidente do ESRB.
 
 4. O Comité Conjunto adopta e publica o seu regulamento interno, que pode prever a participação de outras entidades nas suas reuniões.
 
-O Comité Conjunto reúne pelo menos uma vez de dois em dois meses.
+O Comité Conjunto reúne-se pelo menos uma vez de três em três meses.
+
+5. O Presidente da Autoridade informa regularmente o Conselho de Supervisores sobre as posições tomadas nas reuniões do Comité Conjunto.

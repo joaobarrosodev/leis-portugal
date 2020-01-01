@@ -2,9 +2,9 @@
 
 1. Qualquer pessoa singular ou colectiva, incluindo as autoridades competentes, pode recorrer das decisões da Autoridade a que se referem os artigos 17.º, 18.º e 19.º ou de qualquer outra decisão adoptada pela Autoridade de acordo com os actos da União referidos no n.º 2 do artigo 1.º de que seja destinatária, ou de uma decisão que, embora formalmente dirigida a outra pessoa, lhe diga directa e individualmente respeito.
 
-2. O recurso, juntamente com a respectiva fundamentação, deve ser apresentado por escrito à Autoridade no prazo de dois meses a contar da data da notificação da decisão à pessoa em causa ou, na falta de notificação, a contar da data em que a Autoridade tiver publicado a sua decisão.
+2. O recurso, juntamente com a respetiva fundamentação, deve ser apresentado por escrito à Autoridade no prazo de três meses a contar da data da notificação da decisão à pessoa em causa ou, na falta de notificação, a contar da data em que a Autoridade tiver publicado a sua decisão.
 
-A Câmara de Recurso decide sobre o recurso no prazo de dois meses a contar da apresentação do mesmo.
+A Câmara de Recurso decide sobre o recurso no prazo de três meses a contar da apresentação do mesmo.
 
 3. Os recursos interpostos nos termos do n.º 1 não têm efeito suspensivo.
 

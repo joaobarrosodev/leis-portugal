@@ -4,16 +4,30 @@
 
 O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados reúne pelo menos quatro vezes por ano.
 
-2. O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados é composto por 30 membros que representam de forma equilibrada os intervenientes nos mercados financeiros que operam na União, os representantes dos seus trabalhadores e os consumidores, os utilizadores de serviços financeiros e os representantes das PME. Pelo menos cinco dos seus membros devem ser personalidades académicas independentes de alto nível. Dez dos seus membros representam os intervenientes nos mercados financeiros.
+2. O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados é composto por 30 membros. Esses membros são compostos por:
 
-3. Os membros do Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados são nomeados pelo Conselho de Supervisores sob proposta dos interessados relevantes. Ao tomar a sua decisão, o Conselho de Supervisores deve assegurar, na medida do possível, um adequado equilíbrio geográfico e entre homens e mulheres e a representação das partes interessadas de toda a União.
+a) 13 membros que representam de forma equilibrada os intervenientes nos mercados financeiros que operam na União
 
-4. A Autoridade fornece toda a informação necessária, sob reserva do sigilo profissional previsto no artigo 70.º, e garante um apoio de secretariado adequado ao Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados. Deve ser prevista uma compensação adequada para os membros do Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados que representem organizações sem fins lucrativos, exceptuando os representantes do sector. O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados pode criar grupos de trabalho sobre questões técnicas. Os membros do Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados têm um mandato de dois anos e meio, após o que tem lugar um novo processo de selecção.
+b) 13 membros que representam os representantes dos trabalhadores dos intervenientes nos mercados financeiros que operam na União, os consumidores, os utilizadores de serviços financeiros e os representantes das PME; e
+
+c) quatro dos seus membros que são personalidades académicas independentes de alto nível.
+
+3. Os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados são nomeados pelo Conselho de Supervisores, com base num processo de seleção público e transparente. Ao tomar a sua decisão, o Conselho de Supervisores deve assegurar, na medida do possível, uma representação adequada da diversidade do setor dos valores mobiliários e dos mercados, um adequado equilíbrio geográfico e entre homens e mulheres e a representação das partes interessadas de toda a União. Os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados são selecionados em função das suas qualificações, competências, conhecimentos pertinentes e experiência comprovada.
+
+3-A. O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados elege o seu presidente de entre os seus membros. O mandato do presidente tem uma duração de dois anos.
+
+O Parlamento Europeu pode convidar o presidente do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados a proferir uma declaração perante o Parlamento Europeu e a responder às perguntas dos seus deputados, sempre que solicitado.
+
+4. A Autoridade fornece toda a informação necessária, sob reserva do sigilo profissional previsto no artigo 70.º do presente regulamento, e garante um apoio de secretariado adequado ao Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados. Deve ser prevista uma compensação adequada para os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados que representem organizações sem fins lucrativos, excetuando os representantes do setor. Essa compensação deve ter em conta o trabalho preparatório e de seguimento dos membros e ser, pelo menos, equivalente às modalidades de reembolso das despesas dos funcionários fixadas no Título V, Capítulo 1, Secção 2, do Estatuto dos Funcionários da União Europeia e no Regime Aplicável aos Outros Agentes da União Europeia, estabelecido no Regulamento (CEE, Euratom, CECA) n.º 259/68 ([^11^](http://publications.europa.eu/resource/cellar/8dd5d795-64a3-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0011)) do Conselho (o «Estatuto»). O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados pode criar grupos de trabalho sobre questões técnicas. Os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados têm um mandato de quatro anos, após o qual tem lugar um novo processo de seleção.
 
 Os membros do Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados podem ser nomeados para dois mandatos consecutivos.
 
-5. O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados pode apresentar pareceres e aconselhar a Autoridade sobre quaisquer questões relacionadas com as suas atribuições, centrando-se, em particular, nas especificadas nos artigos 10.º a 16.º, 29.º, 30.º e 32.º.
+5. O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados pode aconselhar a Autoridade sobre quaisquer questões relacionadas com as suas atribuições, centrando-se, em particular, nas especificadas nos artigos 10.º a 16.º, 29.º, 30.º e 32.º.
+
+Caso os membros do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados não cheguem a acordo sobre um aconselhamento comum, um terço dos seus membros ou os membros que representam um grupo de interessados podem emitir um aconselhamento distinto.
+
+O Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados, o Grupo das Partes Interessadas do Setor Bancário, o Grupo de Interessados do Setor dos Seguros e Resseguros e o Grupo de Interessados do Setor das Pensões Complementares de Reforma podem emitir um aconselhamento conjunto sobre questões relacionadas com o trabalho das ESA nos termos do artigo 56.º do presente regulamento, relativo às posições e medidas comuns.
 
 6. O Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados adopta o seu regulamento interno por maioria de dois terços dos seus membros.
 
-7. A Autoridade torna públicos os pareceres e o aconselhamento do Grupo de Interessados do Sector dos Valores Mobiliários e dos Mercados, bem como os resultados das suas consultas.
+7. A Autoridade torna público o aconselhamento do Grupo de Interessados do Setor dos Valores Mobiliários e dos Mercados, o aconselhamento distinto dos respetivos membros, bem como os resultados das suas consultas e informações sobre a forma como o aconselhamento e os resultados das consultas foram tidos em conta.

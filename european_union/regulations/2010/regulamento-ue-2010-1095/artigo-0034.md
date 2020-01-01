@@ -1,5 +1,0 @@
-###### Artigo 34.º — Outras funções
-
-1. A Autoridade pode, a pedido do Parlamento Europeu, do Conselho ou da Comissão, ou por sua própria iniciativa, dar pareceres a essas instituições sobre todas as questões da sua esfera de competências.
-
-2. No que respeita à avaliação prudencial das fusões e aquisições abrangidas pela Directiva 2004/39/CE, na redacção que lhe foi dada pela Directiva 2007/44/CE, e que, nos termos dessa directiva, exijam uma consulta entre as autoridades competentes de dois ou mais Estados-Membros, a Autoridade pode, a pedido de uma das autoridades competentes em questão, emitir e tornar público um parecer relativo a uma avaliação prudencial, excepto no que se refere aos critérios previstos na alínea e) do artigo 10.º-B da Directiva 2004/39/CE. O parecer deve ser emitido rapidamente e, em qualquer caso, antes do termo do prazo de avaliação, nos termos da Directiva 2004/39/CE, na redacção que lhe foi dada pela Directiva 2007/44/CE. O artigo 35.º aplica-se aos domínios sobre os quais a Autoridade pode dar parecer.

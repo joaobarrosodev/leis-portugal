@@ -2,7 +2,7 @@
 
 1. Os membros da Câmara de Recurso são independentes na tomada de decisões, não podendo ser vinculados por quaisquer instruções. Não podem exercer nenhuma outra função na Autoridade, no seu Conselho de Administração ou no seu Conselho de Supervisores.
 
-2. Os membros da Câmara de Recurso não podem participar em processos de recurso em que tenham qualquer interesse pessoal ou em que tenham estado anteriormente envolvidos na qualidade de representantes de uma das partes, ou caso tenham participado na decisão que é objecto de recurso.
+2. Os membros da Câmara de Recurso e os membros do pessoal da Autoridade que prestem apoio operacional e de secretariado não podem participar em processos de recurso em que tenham qualquer interesse pessoal ou em que tenham estado anteriormente envolvidos na qualidade de representantes de uma das partes, ou caso tenham participado na tomada da decisão que é objeto do recurso.
 
 3. Se, por uma das razões referidas nos n.^os^ 1 ou 2, ou por qualquer outra razão, um membro da Câmara de Recurso considerar que outro membro não deve participar num processo de recurso, deve informar desse facto a Câmara de Recurso.
 

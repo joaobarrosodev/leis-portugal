@@ -1,0 +1,3 @@
+###### Artigo 31.º-B — Função de coordenação em relação a ordens, transações e atividades com efeitos transfronteiriços significativos
+
+Se uma autoridade competente tiver elementos de prova ou indícios claros de diferentes fontes para suspeitar que ordens, transações ou quaisquer outras atividades com efeitos transfronteiriços significativos ameaçam o funcionamento ordenado e a integridade dos mercados financeiros ou a estabilidade financeira na União, notifica imediatamente a Autoridade e apresenta as informações relevantes. A Autoridade pode emitir um parecer sobre o seguimento adequado, dirigido às autoridades competentes dos Estados-Membros em que tenha ocorrido a atividade suspeita.

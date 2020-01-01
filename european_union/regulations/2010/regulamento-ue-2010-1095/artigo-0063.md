@@ -1,15 +1,17 @@
 ###### Artigo 63.º — Elaboração do orçamento
 
-1. O Director Executivo elabora, até 15 de Fevereiro de cada ano, um projecto de mapa previsional das receitas e despesas para o exercício financeiro seguinte e envia-o ao Conselho de Administração e ao Conselho de Supervisores, acompanhado do quadro do pessoal. O Conselho de Supervisores elabora anualmente, com base no projecto de mapa previsional elaborado pelo Director Executivo e aprovado pelo Conselho de Administração, o mapa previsional das receitas e despesas da Autoridade para o exercício seguinte. Esse mapa, que inclui um projecto de quadro de pessoal, é transmitido pelo Conselho de Supervisores à Comissão até 31 de Março. O projecto elaborado pelo Director Executivo deve ser aprovado pelo Conselho de Administração antes da respectiva adopção.
+1. Anualmente, o Diretor Executivo elabora um projeto de documento único de programação provisória da Autoridade para os três exercícios seguintes, que estabelece as receitas e as despesas previstas, bem como informações sobre o pessoal, partindo dos seus programas anual e plurianual, e envia-o ao Conselho de Administração e ao Conselho de Supervisores, acompanhado do quadro de pessoal.
 
-2. O mapa previsional é transmitido pela Comissão ao Parlamento Europeu e ao Conselho (a seguir designados em conjunto por «autoridade orçamental»), juntamente com o projecto de orçamento da União Europeia.
+2. O Conselho de Supervisores adota, com base no projeto aprovado pelo Conselho de Administração, o projeto de documento único de programação para os três exercícios seguintes.
 
-3. Com base no mapa previsional, a Comissão inscreve no projecto de orçamento da União Europeia as previsões que considera necessárias no que respeita ao quadro de pessoal e o montante da subvenção a imputar ao Orçamento Geral da União Europeia nos termos dos artigos 313.º e 314.º do TFUE.
+3. O documento único de programação é transmitido pelo Conselho de Administração à Comissão, ao Parlamento Europeu, ao Conselho e ao Tribunal de Contas Europeu até 31 de janeiro.
 
-4. A autoridade orçamental adopta o quadro de pessoal da Autoridade. A autoridade orçamental autoriza as dotações a título da subvenção destinada à Autoridade.
+4. Tendo em conta o documento único de programação, a Comissão inscreve no projeto de orçamento da União as previsões que considera necessárias no que respeita ao quadro de pessoal e o montante da contribuição de equilíbrio a imputar ao orçamento geral da União nos termos dos artigos 313.º e 314.º do TFUE.
 
-5. O orçamento da Autoridade é aprovado pelo Conselho de Supervisores. Após a aprovação do Orçamento Geral da União Europeia, o orçamento da Autoridade é considerado definitivo. Se for caso disso, é adaptado em conformidade.
+5. O Parlamento Europeu e o Conselho adotam o quadro de pessoal da Autoridade. O Parlamento Europeu e o Conselho autorizam as dotações a título da contribuição de equilíbrio destinada à Autoridade.
 
-6. O Conselho de Administração notifica prontamente a autoridade orçamental da sua intenção de executar qualquer projecto que possa ter implicações financeiras significativas para o financiamento do seu orçamento, em especial projectos imobiliários como o arrendamento ou a aquisição de imóveis. Do facto informa a Comissão. Sempre que um ramo da autoridade orçamental tencione emitir um parecer, deve notificar a Autoridade, no prazo de duas semanas a contar da recepção da informação sobre o projecto, da sua intenção de emitir parecer. Na falta de resposta, a Autoridade pode proceder à operação projectada.
+6. O orçamento da Autoridade é aprovado pelo Conselho de Supervisores. Após a aprovação do orçamento geral da União, o orçamento da Autoridade é considerado definitivo. Se for caso disso, é adaptado em conformidade.
 
-7. No primeiro ano de funcionamento da Autoridade, que termina em 31 de Dezembro de 2011, o seu financiamento pela União fica sujeito ao acordo da autoridade orçamental, nos termos do ponto 47 do Acordo Interinstitucional sobre a disciplina orçamental e a boa gestão financeira.
+7. O Conselho de Administração notifica sem demora injustificada o Parlamento Europeu e o Conselho da sua intenção de executar qualquer projeto que possa ter implicações financeiras significativas para o financiamento do seu orçamento, em especial projetos imobiliários como o arrendamento ou a aquisição de imóveis.
+
+8. Sem prejuízo dos artigos 266.º e 267.º do Regulamento Financeiro, a autorização do Parlamento Europeu e do Conselho deve ser pedida para qualquer projeto que possa ter implicações financeiras significativas ou de longo prazo para o financiamento do orçamento da Autoridade, em especial projetos imobiliários como o arrendamento ou a aquisição de imóveis, incluindo cláusulas de rescisão.
