@@ -1,11 +1,19 @@
 ###### Artigo 53.º — Provimento do pessoal dirigente e de chefia
 
-1 - O provimento dos lugares do pessoal dirigente ou a este equiparado pelo presente diploma é feito nos termos da lei geral, sem prejuízo do disposto nos números seguintes.
+1 - (Revogado.)
 
-2 - Os lugares de director do Gabinete de Auditoria Interna, de director das Direcções das Alfândegas de Lisboa e do Porto e de director das Alfândegas do Funchal e de Ponta Delgada são providos de entre funcionários com categoria não inferior a reverificador.
+2 - (Revogado.)
 
-3 - O lugar de director de alfândega é provido de entre funcionários com categoria não inferior a primeiro-verificador superior.
+3 - (Revogado.)
 
-4 - O lugar de chefe de delegação é provido por despacho do director-geral, em comissão de serviço pelo período de um ano, renovável por igual período, de entre funcionários com categoria não inferior a primeiro-verificador superior, segundo-verificador superior com pelo menos dois anos de serviço efectivo ou técnico verificador especialista com reconhecida competência para o exercício das funções.
+4 - (Revogado.)
 
-5 - A comissão de serviço referida no número anterior considera-se automaticamente renovada se até 30 dias antes do seu termo não tiver sido manifestada, expressamente, pelo director-geral ou pelo funcionário a intenção de a fazer cessar.
+5 - (Revogado.)
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.
+
+> Revogado pelo/a [Decreto-Lei n.º 82/2007](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2007-520466), publicado em 2007-03-29, com efeitos a partir de 2007-04-01.
