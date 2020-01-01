@@ -10,7 +10,7 @@
 
 [Artigo 2.º — Sistema Europeu de Supervisão Financeira](artigo-0002.md)
 
-[Artigo 3.º — Responsabilização das Autoridades](artigo-0003.md)
+[Artigo 3.º — Responsabilidade das Autoridades](artigo-0003.md)
 
 [Artigo 4.º — Definições](artigo-0004.md)
 
@@ -28,6 +28,12 @@
 
 [Artigo 9.º — Atribuições relacionadas com a protecção dos consumidores e as actividades financeiras](artigo-0009.md)
 
+[Artigo 9.º-A — Tarefas especiais relacionadas com a prevenção e o combate ao branqueamento de capitais e ao financiamento do terrorismo](artigo-0009-a.md)
+
+[Artigo 9.º-B — Pedido de investigação relacionado com a prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo](artigo-0009-b.md)
+
+[Artigo 9.º-C — Cartas de não intervenção](artigo-0009-c.md)
+
 [Artigo 10.º — Normas técnicas de regulamentação](artigo-0010.md)
 
 [Artigo 11.º — Exercício da delegação](artigo-0011.md)
@@ -42,7 +48,13 @@
 
 [Artigo 16.º — Orientações e recomendações](artigo-0016.md)
 
+[Artigo 16.º-A — Pareceres](artigo-0016-a.md)
+
+[Artigo 16.º-B — Perguntas e respostas](artigo-0016-b.md)
+
 [Artigo 17.º — Violação da legislação da União](artigo-0017.md)
+
+[Artigo 17.º-A — Proteção dos informadores](artigo-0017-a.md)
 
 [Artigo 18.º — Acção em situações de emergência](artigo-0018.md)
 
@@ -54,7 +66,9 @@
 
 [Artigo 21.º — Colégios de autoridades de supervisão](artigo-0021.md)
 
-[Artigo 22.º — Disposições gerais](artigo-0022.md)
+[Artigo 22.º](artigo-0022.md)
+
+[Disposições gerais sobre risco sistémico](disposicoes-gerais-sobre-risco-sistemico.md)
 
 [Artigo 23.º — Identificação e medição do risco sistémico](artigo-0023.md)
 
@@ -70,15 +84,19 @@
 
 [Artigo 29.º — Cultura comum de supervisão](artigo-0029.md)
 
-[Artigo 30.º — Avaliação entre pares das autoridades competentes](artigo-0030.md)
+[Artigo 29.º-A — Prioridades estratégicas da União em matéria de supervisão](artigo-0029-a.md)
+
+[Artigo 30.º — Avaliações entre pares das autoridades competentes](artigo-0030.md)
 
 [Artigo 31.º — Função de coordenação](artigo-0031.md)
 
-[Artigo 32.º — Avaliação da evolução dos mercados](artigo-0032.md)
+[Artigo 31.º-A — Intercâmbio de informações sobre a idoneidade e competência](artigo-0031-a.md)
 
-[Artigo 33.º — Relações internacionais](artigo-0033.md)
+[Artigo 32.º](artigo-0032.md)
 
-[Artigo 34.º — Outras funções](artigo-0034.md)
+[Avaliação da evolução dos mercados, incluindo testes de esforço](avaliacao-da-evolucao-dos-mercados-incluindo-testes-de-esfor.md)
+
+[Artigo 33.º — Relações internacionais, incluindo a equivalência](artigo-0033.md)
 
 [Artigo 35.º — Recolha de informação](artigo-0035.md)
 
@@ -100,11 +118,13 @@
 
 [Artigo 40.º — Composição](artigo-0040.md)
 
-[Artigo 41.º — Comités e painéis internos](artigo-0041.md)
+[Artigo 41.º — Comités internos](artigo-0041.md)
 
-[Artigo 42.º — Independência](artigo-0042.md)
+[Artigo 42.º — Independência do Conselho de Supervisores](artigo-0042.md)
 
 [Artigo 43.º — Competências](artigo-0043.md)
+
+[Artigo 43.º-A — Transparência das decisões adotadas pelo Conselho de Supervisores](artigo-0043-a.md)
 
 [Artigo 44.º — Processo decisório](artigo-0044.md)
 
@@ -114,7 +134,11 @@
 
 [Artigo 45.º — Composição](artigo-0045.md)
 
-[Artigo 46.º — Independência](artigo-0046.md)
+[Artigo 45.º-A — Processo decisório](artigo-0045-a.md)
+
+[Artigo 45.º-B — Grupos de coordenação](artigo-0045-b.md)
+
+[Artigo 46.º — Independência do Conselho de Administração](artigo-0046.md)
 
 [Artigo 47.º — Competências](artigo-0047.md)
 
@@ -124,11 +148,11 @@
 
 [Artigo 48.º — Nomeação e competências](artigo-0048.md)
 
-[Artigo 49.º — Independência](artigo-0049.md)
+[Artigo 49.º](artigo-0049.md)
+
+[Independência do Presidente](independencia-do-presidente.md)
 
 [Artigo 49.º-A — Despesas](artigo-0049-a.md)
-
-[Artigo 50.º — Relatório](artigo-0050.md)
 
 ## SECÇÃO 4
 
@@ -172,6 +196,8 @@
 
 [Artigo 60.º — Recursos das decisões](artigo-0060.md)
 
+[Artigo 60.º-A — Atos ultra vires da Autoridade](artigo-0060-a.md)
+
 [Artigo 61.º — Recursos perante o Tribunal de Justiça da União Europeia](artigo-0061.md)
 
 ## CAPÍTULO VI
@@ -200,7 +226,7 @@
 
 [Artigo 70.º — Obrigação de sigilo profissional](artigo-0070.md)
 
-[Artigo 71.º — Protecção de dados](artigo-0071.md)
+[Artigo 71.º — Proteção de dados](artigo-0071.md)
 
 [Artigo 72.º — Acesso aos documentos](artigo-0072.md)
 
@@ -214,7 +240,7 @@
 
 ### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
 
-[Artigo 76.º — Acções preparatórias](artigo-0076.md)
+[Artigo 76.º — Relações com o Comité das Autoridades Europeias de Supervisão Bancária](artigo-0076.md)
 
 [Artigo 77.º — Disposições transitórias relativas ao pessoal](artigo-0077.md)
 
@@ -232,36 +258,60 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que revoga o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0001)) Diretiva 2008/48/CE do Parlamento Europeu e do Conselho, de 23 de abril de 2008, relativa a contratos de crédito aos consumidores e que revoga a Diretiva 87/102/CEE do Conselho (JO L 133 de 22.5.2008, p. 66).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
+> ([^2^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0002)) Regulamento (UE) n. ° 575/2013 do Parlamento Europeu e do Conselho 26 de junho de 2013 relativo aos requisitos prudenciais para as instituições de crédito e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173 de 12.6.2014, p. 149).
+> ([^3^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0003)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (UE) 2015/847 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativo às informações que acompanham as transferências de fundos e que revoga o Regulamento (CE) n.º 1781/2006 (JO L 141 de 5.6.2015, p. 1).
+> ([^4^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0004)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos, Texto relevante para efeitos do EEE (JO L 173 de 12.6.2014, p. 149).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera a Diretiva 2002/65/CE, 2009/110/CE, 2013/36/UE e do Regulamento (UE) n.º 1093/2010 e revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p 35.).
+> ([^5^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0005)) Diretiva 2014/92/UE do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativa à comparabilidade das comissões relacionadas com as contas de pagamento, à mudança de conta de pagamento e ao acesso a contas de pagamento com características básicas, Texto relevante para efeitos do EEE (JO L 257 de 28.8.2014, p. 214).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
+> ([^6^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0006)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
+> ([^7^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0007)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao Banco Central Europeu atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0008)) Ver página 48 do presente Jornal Oficial.
+> ([^8^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0008)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Ver página 84 do presente Jornal Oficial.
+> ([^9^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0009)) Regulamento (UE) 2015/847 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativo às informações que acompanham as transferências de fundos e que revoga o Regulamento (CE) n.º 1781/2006 (JO L 141 de 5.6.2015, p. 1)
 
-> ([^10^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (OJ L 173 de 12.6.2014, p. 149).
+> ([^10^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0010)) Regulamento (UE) n.º 1094/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Seguros e Pensões Complementares de Reforma), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/79/CE da Comissão (JO L 331 de 15.12.2010, p. 48).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho,de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (OJ L 173 de 12.6.2014, p. 190).
+> ([^11^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0011)) Regulamento (UE) n.º 1095/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/77/CE da Comissão (JO L 331 de 15.12.2010, p. 84).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformespara a resolução de instituições de crédito e de certas empresas de investimentono quadro de um Mecanismo Único de Resoluçãoe de um Fundo Único de Resolução bancáriae que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0012)) Ver página 48 do presente Jornal Oficial.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0013)) JO L 56 de 4.3.1968, p. 1.
+> ([^13^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0013)) Ver página 84 do presente Jornal Oficial.
 
-> ([^14^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0014)) JO L 248 de 16.9.2002, p. 1.
+> ([^14^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0014)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n. ° 1093/2010 e (UE) n. ° 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0015)) JO L 357 de 31.12.2002, p. 72.
+> ([^15^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0015)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformes para a resolução de instituições de crédito e de certas empresas de investimento no quadro de um Mecanismo Único de Resolução e de um Fundo Único de Resolução bancária e que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1)
 
-> ([^16^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0016)) JO L 317 de 3.12.2001, p. 1.
+> ([^16^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0016)) Diretiva 2014/17/UE do Parlamento Europeu e do Conselho, de 4 de fevereiro de 2014, relativa aos contratos de crédito aos consumidores para imóveis de habitação e que altera as Diretivas 2008/48/CE e 2013/36/UE e o Regulamento (UE) n. ° 1093/2010 (JO L 60 de 28.2.2014, p. 34).
 
-> ([^17^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#src.E0017)) JO 17 de 6.10.1958, p. 385.
+> ([^17^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0017)) Regulamento (UE) 2015/751 do Parlamento Europeu e do Conselho, de 29 de abril de 2015, relativo às taxas de intercâmbio aplicáveis a operações de pagamento baseadas em cartões (JO L 123 de 19.5.2015, p. 1).
+
+> ([^18^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0018)) Diretiva 2009/110/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial, que altera as Diretivas 2005/60/CE e 2006/48/CE e revoga a Diretiva 2000/46/CE (JO L 267 de 10.10.2009, p. 7).
+
+> ([^19^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0019)) Regulamento (UE) n.º 260/2012 do Parlamento Europeu e do Conselho, de 14 de março de 2012, que estabelece requisitos técnicos e de negócio para as transferências a crédito e os débitos diretos em euros e que altera o Regulamento (CE) n.º 924/2009 (JO L 94 de 30.3.2012, p. 22).
+
+> ([^20^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0020)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
+
+> ([^21^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0021)) Regulamento (UE) 2017/1939 do Conselho, de 12 de outubro de 2017, que dá execução a uma cooperação reforçada para a instituição da Procuradoria Europeia (JO L 283 de 31.10.2017, p. 1).
+
+> ([^22^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0022)) Diretiva (UE) 2019/1937 do Parlamento Europeu e do Conselho, de 23 de outubro de 2019, relativa à proteção das pessoas que denunciam violações do direito da União (JO L 305 de 26.11.2019, p. 17).
+
+> ([^23^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0023)) JO L 56 de 4.3.1968, p. 1.
+
+> ([^24^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0024)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
+
+> ([^25^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0025)) Regulamento Delegado (UE) 2019/715 da Comissão, de 18 de dezembro de 2018, que institui o regulamento financeiro-quadro dos organismos criados ao abrigo do TFUE e do Tratado Euratom e referidos no artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho (OJ L 122 de 10.5.2019, p. 1).
+
+> ([^26^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0026)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
+
+> ([^27^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0027)) Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 72 de 17.3.2015, p. 53).
+
+> ([^28^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0028)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
+
+> ([^29^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#src.E0029)) JO 17 de 6.10.1958, p. 385.

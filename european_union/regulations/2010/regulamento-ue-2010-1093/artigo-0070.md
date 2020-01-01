@@ -1,19 +1,17 @@
 ###### Artigo 70.º — Obrigação de sigilo profissional
 
-1. Os membros do Conselho de Supervisores e do Conselho de Administração, o Director Executivo e os membros do pessoal da Autoridade, incluindo os funcionários destacados pelos Estados-Membros numa base temporária, bem como quaisquer outras pessoas que desempenhem funções ao serviço da Autoridade numa base contratual, ficam sujeitos às obrigações de sigilo profissional decorrentes do artigo 339.º do TFUE e das disposições aplicáveis da legislação da União, mesmo após a cessação das suas funções.
-
-Aplica-se-lhes o artigo 16.º do Estatuto.
-
-Nos termos do Estatuto, após a cessação de funções os membros do pessoal continuam vinculados aos deveres de integridade e discrição no que respeita à aceitação de certas nomeações ou benefícios.
-
-Nem os Estados-Membros, nem as instituições ou organismos comunitários, nem qualquer outro organismo público ou privado podem procurar influenciar os membros do pessoal da Autoridade no desempenho das suas funções.
+1. Os membros do Conselho de Supervisores e todos os membros do pessoal da Autoridade, incluindo os funcionários destacados pelos Estados-Membros numa base temporária, bem como todas as outras pessoas que desempenhem funções ao serviço da Autoridade numa base contratual, ficam sujeitos às obrigações de sigilo profissional decorrentes do artigo 339.º do TFUE e das disposições aplicáveis da legislação da União, mesmo após a cessação das suas funções.
 
 2. Sem prejuízo dos casos do foro penal, as informações confidenciais recebidas pelas pessoas referidas no n.º 1 no exercício das suas funções não podem ser divulgadas a nenhuma pessoa ou autoridade, excepto de forma sumária ou agregada de modo a que não possam ser identificadas instituições financeiras individuais.
 
-Por outro lado, a obrigação estabelecida pelo n.º 1 e pelo primeiro parágrafo do presente número não obsta a que a Autoridade e as autoridades nacionais de supervisão possam utilizar as informações em causa para efeitos da aplicação dos actos referidos no n.º 2 do artigo 1.º e, nomeadamente, dos procedimentos legais necessários para a adopção de decisões.
+A obrigação estabelecida pelo n.º 1 do presente artigo e pelo primeiro parágrafo do presente número não obsta a que a Autoridade e as autoridades competentes possam utilizar as informações em causa para efeitos da aplicação dos atos legislativos referidos no artigo 1.º, n.º 2, e, nomeadamente, dos procedimentos legais necessários para a adoção de decisões.
 
-3. Os n.^os^ 1 e 2 não obstam a que a Autoridade troque informações com as autoridades nacionais de supervisão nos termos do presente regulamento e de outras normas da legislação da União aplicáveis às instituições financeiras.
+2-A. O Conselho de Administração e o Conselho de Supervisores asseguram que as pessoas que, direta ou indiretamente, de forma permanente ou ocasional, prestem qualquer serviço relacionado com as atribuições da Autoridade, incluindo funcionários e outras pessoas autorizadas pelo Conselho de Administração e pelo Conselho de Supervisores ou nomeadas pelas autoridades competentes para esse efeito, fiquem sujeitas a requisitos de sigilo profissional equivalentes aos requisitos previstos nos n.^os^ 1 e 2.
+
+Os mesmos requisitos de sigilo profissional são igualmente aplicáveis aos observadores que assistem às reuniões do Conselho de Administração e do Conselho de Supervisores que participem nas atividades da Autoridade.
+
+3. Os n.^os^ 1 e 2 não obstam a que a Autoridade troque informações com as autoridades competentes nos termos do presente regulamento e de outras normas da legislação da União aplicáveis às instituições financeiras.
 
 Essas informações estão sujeitas ao sigilo profissional previsto nos n.^os^ 1 e 2. A Autoridade estabelece no seu regulamento interno os mecanismos práticos de aplicação das regras de confidencialidade referidas nos n.^os^ 1 e 2.
 
-4. A Autoridade aplica a Decisão 2001/844/CE/CECA/Euratom da Comissão, de 29 de Novembro de 2001, que altera o seu Regulamento Interno ([^16^](http://publications.europa.eu/resource/cellar/90ef0354-5238-11e9-a8ed-01aa75ed71a1.0020.03/DOC_1#E0016)).
+4. A Autoridade aplica a Decisão (UE, Euratom) 2015/444 da Comissão ([^27^](http://publications.europa.eu/resource/cellar/6c50bf76-6494-11ea-b735-01aa75ed71a1.0018.03/DOC_1#E0027)).

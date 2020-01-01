@@ -5,5 +5,3 @@
 2. A Autoridade avalia a necessidade de criar um sistema coerente, sólido e credível de mecanismos de financiamento, com instrumentos de financiamento apropriados ligados a um conjunto de mecanismos coordenados de gestão de crises.
 
 A Autoridade contribui para o trabalho sobre as questões relativas às condições equitativas de concorrência e aos impactos cumulativos de eventuais regimes de taxas e contribuições a cargo das instituições financeiras que possam ser criados para garantir uma repartição justa dos encargos e incentivos destinados a conter o risco sistémico, como parte de um quadro de resolução coerente e credível.
-
-A revisão do presente regulamento prevista no artigo 81.º deve examinar em particular o possível reforço do papel da Autoridade num quadro de prevenção, gestão e resolução de crises e, se necessário, a criação de um Fundo Europeu de Resolução de Crises.

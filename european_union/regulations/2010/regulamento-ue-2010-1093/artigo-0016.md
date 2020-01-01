@@ -1,8 +1,12 @@
 ###### Artigo 16.º — Orientações e recomendações
 
-1. A fim de definir práticas de supervisão coerentes, eficientes e eficazes no âmbito do SESF e garantir uma aplicação comum, uniforme e coerente da legislação da União, a Autoridade emite orientações e recomendações dirigidas às autoridades competentes ou a instituições financeiras.
+1. A fim de definir práticas de supervisão coerentes, eficientes e eficazes no âmbito do SESF e garantir uma aplicação comum, uniforme e coerente do direito da União, a Autoridade emite orientações dirigidas a todas as autoridades competentes ou a todas as instituições financeiras e emite recomendações dirigidas a uma ou mais autoridades competentes ou a uma ou mais instituições financeiras.
 
-2. A Autoridade deve conduzir, se for caso disso, consultas públicas abertas sobre as orientações e recomendações e analisar os potenciais custos e benefícios que lhes estejam associados. Essas consultas e análises devem ser proporcionais ao âmbito, natureza e impacto das orientações e recomendações. A Autoridade solicita igualmente, se for caso disso, parecer ou aconselhamento ao Grupo das Partes Interessadas do Sector Bancário referido no artigo 37.º.
+As orientações e recomendações estão de acordo com as habilitações conferidas pelos atos legislativos a que se refere o artigo 1.º, n.º 2, ou no presente artigo.
+
+2. A Autoridade conduz, se for caso disso, consultas públicas abertas sobre as orientações e recomendações que formula e analisa os potenciais custos e benefícios da emissão dessas orientações e recomendações. Essas consultas e análises são proporcionais ao âmbito, natureza e impacto das orientações e recomendações. A Autoridade solicita igualmente, se for caso disso, aconselhamento ao Grupo das Partes Interessadas do Setor Bancário referido no artigo 37.º. Caso não conduza consultas públicas abertas ou não solicite aconselhamento ao Grupo das Partes Interessadas do Setor Bancário, a Autoridade fundamenta esta sua decisão.
+
+2-A. As orientações e recomendações não se limitam a referir meramente elementos de atos legislativos nem a reproduzi-los. Antes de emitir uma nova orientação ou recomendação, a Autoridade procede à revisão das orientações e recomendações existentes, a fim de evitar duplicações.
 
 3. As autoridades competentes e as instituições financeiras desenvolvem todos os esforços para dar cumprimento a essas orientações e recomendações.
 
@@ -12,4 +16,4 @@ A Autoridade torna público o facto de que uma autoridade competente não dá ou
 
 Se a orientação ou recomendação assim o exigir, as instituições financeiras apresentam relatórios claros e detalhados indicando se cumprem a orientação ou recomendação em causa.
 
-4. No relatório referido no n.º 5 do artigo 43.º, a Autoridade informa o Parlamento Europeu, o Conselho e a Comissão sobre as orientações e recomendações formuladas, especificando quais as autoridades competentes que não lhes deram cumprimento e indicando de que forma tenciona assegurar que as autoridades competentes sigam, no futuro, as suas recomendações e orientações.
+4. No relatório referido no artigo 43.º, n.º 5, a Autoridade informa o Parlamento Europeu, o Conselho e a Comissão sobre as orientações e recomendações emitidas.

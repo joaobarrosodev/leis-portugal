@@ -1,11 +1,13 @@
 ###### Artigo 39.º — Processo decisório
 
-1. Antes de adoptar uma decisão nos termos do presente regulamento, a Autoridade informa todos os destinatários identificados da sua intenção, fixando um prazo para que estes apresentem as suas observações sobre a questão, tomando inteiramente em consideração a sua urgência, complexidade e potenciais consequências. O mesmo se aplica, com as necessárias adaptações, às recomendações referidas no n.º 3 do artigo 17.º.
+1. A Autoridade age de acordo com os n.^os^ 2 a 6 do presente artigo, aquando da adoção de decisões ao abrigo dos artigos 17.º, 18.º e 19.º.
 
-2. As decisões da Autoridade devem ser fundamentadas.
+2. A Autoridade informa todos os destinatários de uma decisão da sua intenção de a adotar, na língua oficial do destinatário, fixando um prazo para que estes apresentem as suas observações sobre o objeto da decisão, tomando inteiramente em consideração a sua urgência, complexidade e potenciais consequências. O destinatário pode apresentar as suas observações na sua língua oficial. A disposição estabelecida na primeira frase aplica-se, com as necessárias adaptações, às recomendações referidas no artigo 17.º, n.º 3.
 
-3. Os destinatários das decisões da Autoridade devem ser informados das vias de recurso à sua disposição nos termos do presente regulamento.
+3. As decisões da Autoridade devem ser fundamentadas.
 
-4. Sempre que adopte uma decisão nos termos dos n.^os^ 3 ou 4 do artigo 18.º, a Autoridade reavalia-a a intervalos adequados.
+4. Os destinatários das decisões da Autoridade devem ser informados das vias de recurso à sua disposição nos termos do presente regulamento.
 
-5. As decisões adoptadas pela Autoridade nos termos dos artigos 17.º, 18.º e 19.º são divulgadas publicamente, indicando a identidade da autoridade competente ou instituição financeira envolvida e o principal teor da decisão, a menos que essa divulgação colida com os legítimos interesses das instituições financeiras em termos de protecção dos seus segredos comerciais ou possa pôr seriamente em causa o bom funcionamento e a integridade dos mercados financeiros ou a estabilidade da totalidade ou de parte do sistema financeiro da União.
+5. Sempre que adote uma decisão nos termos do artigo 18.º, n.^os^ 3 ou 4, a Autoridade reavalia-a a intervalos adequados.
+
+6. As decisões tomadas pela Autoridade nos termos dos artigos 17.º, 18.º ou 19.º são tornadas públicas. A publicação divulga a identidade da autoridade competente ou da instituição financeira envolvida e o principal teor da decisão, a menos que essa publicação ponha em causa o legítimo interesse dessas instituições financeiras ou a proteção dos seus segredos comerciais ou possa pôr seriamente em causa o bom funcionamento e a integridade dos mercados financeiros ou a estabilidade da totalidade ou de parte do sistema financeiro da União.

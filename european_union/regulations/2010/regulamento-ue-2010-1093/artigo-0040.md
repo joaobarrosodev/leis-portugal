@@ -2,7 +2,7 @@
 
 1. O Conselho de Supervisores é composto:
 
-a) Pelo Presidente, sem direito a voto;
+a) Pelo Presidente;
 
 b) Pelo mais alto dirigente da autoridade pública nacional competente para a supervisão das instituições de crédito em cada Estado Membro, que deve participar presencialmente nas reuniões pelo menos duas vezes por ano;
 
@@ -33,3 +33,5 @@ Para os efeitos da Diretiva 2014/59/UE, o presidente do Conselho Único de Resol
 7. O Conselho de Supervisores pode decidir convidar observadores para as suas reuniões.
 
 O Director Executivo pode participar nas reuniões do Conselho de Supervisores, sem direito a voto.
+
+8. Se a autoridade pública nacional a que se refere o n.º 1, alínea b), não for responsável pela execução das regras em matéria de proteção dos consumidores, o membro do Conselho de Supervisores referido nessa alínea pode decidir convidar um representante da autoridade de proteção dos consumidores do Estado-Membro, que não terá direito de voto. Caso a responsabilidade pela proteção dos consumidores seja partilhada por várias autoridades num Estado-Membro, essas autoridades devem chegar a acordo quanto a um representante comum.
