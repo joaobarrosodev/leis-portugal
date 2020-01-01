@@ -6,6 +6,6 @@
 
 Os mecanismos aprovados pela Comissão podem servir de base a uma licença FLEGT.
 
-3. Os produtos de madeira das espécies enumeradas nos anexos A, B e C do Regulamento (CE) n.º 338/97 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#E0003)), estão isentos do requisito estabelecido no n.º 1 do presente artigo.
+3. Os produtos de madeira das espécies enumeradas nos anexos A, B e C do Regulamento (CE) n.º 338/97 do Conselho ([^3^](http://publications.europa.eu/resource/cellar/52193511-32e3-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0003)), estão isentos do requisito estabelecido no n.º 1 do presente artigo.
 
 A Comissão reexamina essa isenção, tendo em conta a evolução do mercado e a experiência adquirida com a aplicação do presente regulamento, informa o Parlamento Europeu e o Conselho sobre as suas conclusões e, se necessário, apresenta propostas legislativas adequadas.

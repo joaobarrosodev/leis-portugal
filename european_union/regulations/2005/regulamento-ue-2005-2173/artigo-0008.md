@@ -1,13 +1,7 @@
 ###### Artigo 8.º
 
-1. Os Estados-Membros deverão apresentar, até 30 de Abril, um relatório anual relativo ao ano civil anterior, que inclua:
+1. Os Estados-Membros disponibilizam ao público e à Comissão, até 30 de abril de cada ano, informações sobre a aplicação do presente regulamento durante o ano civil anterior.
 
-a) As quantidades de produtos de madeira importadas pelo Estado-Membro ao abrigo do regime de licenciamento FLEGT, discriminadas por posição do SH enumerada nos anexos II e III, por país parceiro;
+2. A Comissão estabelece, por meio de atos de execução, o formato e o procedimento a seguir pelos Estados-Membros para disponibilizarem as informações a que se refere o n.º 1 do presente artigo. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 11.º, n.º 3.
 
-b) O número de licenças FLEGT recebidas, discriminado por posição do SH enumerada nos anexos II e III, por país parceiro;
-
-c) O número de casos e as quantidades de produtos de madeira envolvidos sempre que tiver sido aplicado o n.º 1 do artigo 6.º
-
-2. A Comissão estabelece o modelo do relatório anual, de modo a facilitar o controlo do regime de licenciamento FLEGT.
-
-3. A Comissão elabora, até 30 de Junho, um relatório anual de síntese baseado nas informações apresentadas pelos Estados-Membros nos respectivos relatórios anuais referentes ao ano civil anterior e divulga esse relatório de síntese de acordo com o Regulamento (CE) n.º 1049/2001 do Parlamento Europeu e do Conselho, de 30 de Maio de 2001, relativo ao acesso do público aos documentos do Parlamento Europeu, do Conselho e da Comissão ([^4^](http://publications.europa.eu/resource/cellar/bfab8489-8e4a-446d-a5e2-fbd361dc24c0.0015.02/DOC_1#E0004)).
+3. Com base nas informações referidas no n.º 1, os serviços da Comissão tornam pública, numa base anual, uma análise global à escala da União assente nos dados facultados pelos Estados-Membros.

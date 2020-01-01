@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-12-31 | Regulamento (CE) n. o 2173/2005 do Conselho, de 20 de Dezembro de 2005 |
 | 2014-06-30 | REGULAMENTO (UE) N. o 657/2014 |
 | 2016-11-15 | REGULAMENTO DELEGADO (UE) 2016/1387 |
+| 2020-01-01 | REGULAMENTO (UE) 2019/1010 |
