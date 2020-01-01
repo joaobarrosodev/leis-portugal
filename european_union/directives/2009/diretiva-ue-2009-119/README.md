@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-10-09 | Directiva 2009/119/CE do Conselho, de 14 de Setembro de 2009 |
+| 2020-01-01 | DIRETIVA DE EXECUÇÃO (UE) 2018/1581 e mais 1 ato |

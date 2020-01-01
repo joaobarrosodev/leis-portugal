@@ -56,24 +56,22 @@
 
 [Artigo 27.º — Destinatários](artigo-0027.md)
 
+## ANEXO I
+
+[MÉTODO DE CÁLCULO DO EQUIVALENTE DE PETRÓLEO BRUTO DAS IMPORTAÇÕES DE PRODUTOS PETROLÍFEROS](anexo-i/metodo-de-calculo-do-equivalente-de-petroleo-bruto-das-impor.md)
+
+## ANEXO II
+
+[MÉTODO DE CÁLCULO DO EQUIVALENTE DE PETRÓLEO BRUTO DO CONSUMO INTERNO](anexo-ii/metodo-de-calculo-do-equivalente-de-petroleo-bruto-do-consum.md)
+
+## ANEXO III
+
+[MÉTODOS APLICÁVEIS AO CÁLCULO DO NÍVEL DE RESERVAS MANTIDO](anexo-iii/metodos-aplicaveis-ao-calculo-do-nivel-de-reservas-mantido.md)
+
+## ANEXO IV
+
+[Regras para a elaboração e comunicação à Comissão dos resumos estatísticos relativos ao nível das reservas a manter em aplicação do artigo 3.º](anexo-iv/regras-para-a-elaboracao-e-comunicacao-a-comissao-dos-resumo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc1-L_2009265PT.01000901-E0001) Parecer de 22 de Abril de 2009 (ainda não publicado no Jornal Oficial).
-
-> [(^2^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc2-L_2009265PT.01000901-E0002) Parecer de 13 de Maio de 2009 (ainda não publicado no Jornal Oficial).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc3-L_2009265PT.01000901-E0003) [JO C 128 de 6.6.2009, p. 42](http://publications.europa.eu/resource/oj/JOC_2009_128_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc4-L_2009265PT.01000901-E0004) [JO L 217 de 8.8.2006, p. 8](http://publications.europa.eu/resource/oj/JOL_2006_217_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc5-L_2009265PT.01000901-E0005) [JO L 304 de 14.11.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_304_R_TOC).
-
-> [(^6^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc6-L_2009265PT.01000901-E0006) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
-
-> [(^7^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc7-L_2009265PT.01000901-E0007) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc8-L_2009265PT.01000901-E0008) [JO L 228 de 16.8.1973, p. 1](http://publications.europa.eu/resource/oj/JOL_1973_228_R_TOC).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc9-L_2009265PT.01000901-E0009) [JO L 308 de 23.12.1968, p. 19](http://publications.europa.eu/resource/oj/JOL_1968_308_R_TOC).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/b4c7129d-b59e-4679-89ac-1781ef8ac502.0018.02/DOC_1#ntc10-L_2009265PT.01000901-E0010) [JO L 184 de 17.7.1999, p. 23](http://publications.europa.eu/resource/oj/JOL_1999_184_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/4a4fee48-436d-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Com a redação que lhe foi dada pelo Regulamento (UE) 2017/2010 da Comissão, de 9 de novembro de 2017.

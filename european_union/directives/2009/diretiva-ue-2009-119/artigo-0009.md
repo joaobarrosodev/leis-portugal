@@ -4,7 +4,7 @@
 
 As reservas específicas são da propriedade do Estado-Membro ou da ECA por ele criada e são mantidas no território da Comunidade.
 
-2. As reservas específicas só podem ser constituídas por uma ou mais das seguintes categorias de produtos, definidas no ponto 4 do anexo B do Regulamento (CE) n.º 1099/2008:
+2. As reservas específicas só podem ser constituídas por uma ou mais das seguintes categorias de produtos, definidas no anexo A, secção 3.4, do Regulamento (CE) n.º 1099/2008:
 
 — Etano;
 
@@ -38,7 +38,7 @@ As reservas específicas são da propriedade do Estado-Membro ou da ECA por ele 
 
 Para cada uma das categorias escolhidas pelo Estado-Membro, as reservas específicas que este se compromete a manter devem corresponder a um número determinado de dias de consumo interno, medidas com base no seu equivalente de petróleo bruto, durante o ano de referência determinado de acordo com as regras estabelecidas no artigo 3.º
 
-Os equivalentes de petróleo bruto referidos nos primeiro e segundo parágrafos são calculados mediante a aplicação de um coeficiente multiplicador de 1,2 à soma do agregado dos «fornecimentos internos brutos observados», definido no ponto 3.2.1 do anexo C do Regulamento (CE) n.º 1099/2008, dos produtos incluídos nas categorias usadas ou em questão. As bancas marítimas internacionais não são incluídas no cálculo.
+Os equivalentes de petróleo bruto referidos nos primeiro e segundo parágrafos são calculados mediante a aplicação de um coeficiente multiplicador de 1,2 à soma do agregado de «fornecimentos internos brutos observados», definidos no anexo C, ponto 3.2.2.11, do Regulamento (CE) n.º 1099/2008, dos produtos incluídos nas categorias usadas ou em questão. As bancas marítimas internacionais não são incluídas no cálculo.
 
 4. Cada Estado-Membro que tiver decidido manter reservas específicas deve enviar à Comissão um aviso a publicar no *Jornal Oficial da União Europeia*, especificando o nível das reservas que se comprometeu a manter e a duração desse compromisso, que deve ser de pelo menos um ano. O nível mínimo notificado é uniformemente aplicado a todas as categorias de reservas específicas utilizadas pelo Estado-Membro.
 
