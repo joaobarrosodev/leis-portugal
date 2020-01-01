@@ -24,7 +24,7 @@
 
 — o território da República da Croácia,
 
-— o território da República Italiana, com exceção dos municípios de Livigno e Campione d’Italia e das águas nacionais do Lago de Lugano que se encontram entre a margem e a fronteira política da área situada entre Ponte Tresa e Porto Ceresio,
+— o território da República Italiana, com exceção do município de Livigno,
 
 — o território da República de Chipre, nos termos do disposto no Ato de Adesão de 2003,
 

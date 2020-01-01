@@ -26,7 +26,7 @@ b) Sempre que deixar de ser compatível com o Acordo sobre as Regras de Origem e
 
 a) Sempre que deixarem de ser compatíveis com a interpretação de uma das nomenclaturas referidas no artigo 56.º, n.º 2, alíneas a) e b), por força:
 
-i) Das notas explicativas referidas no artigo 9.º, n.º 1, alínea a), segundo travessão, do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^1^](http://publications.europa.eu/resource/cellar/eb9b929e-a980-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001)), com efeitos a partir da data da respetiva publicação no *Jornal Oficial da União Europeia*;
+i) Das notas explicativas referidas no artigo 9.º, n.º 1, alínea a), segundo travessão, do Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum ([^1^](http://publications.europa.eu/resource/cellar/ddb02417-4e80-11ea-aece-01aa75ed71a1.0020.03/DOC_1#E0001)), com efeitos a partir da data da respetiva publicação no *Jornal Oficial da União Europeia*;
 
 ii) De um acórdão do Tribunal de Justiça da União Europeia, com efeitos a partir da data de publicação da parte decisória do acórdão no *Jornal Oficial da União Europeia*;
 
