@@ -1,6 +1,8 @@
 ###### Artigo 3.º — Alteração ao quadro de pessoal
 
-O quadro de pessoal da Direcção-Geral das Alfândegas é alterado, no que respeita à carreira de secretário aduaneiro, de acordo com o mapa constante do anexo n.º 1 ao presente diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.
 
 Aníbal António Cavaco Silva - Miguel José Ribeiro Cadilhe.
 
