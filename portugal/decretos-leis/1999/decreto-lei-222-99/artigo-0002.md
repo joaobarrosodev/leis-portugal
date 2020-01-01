@@ -2,7 +2,7 @@
 
 1 - Para os efeitos do presente diploma, entende-se por:
 
-a) Empresas de investimento: as empresas como tal definidas no n.º 3 do artigo 199.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro, adiante designado por RGIC;
+a) Empresas de investimento: as empresas como tal definidas na alínea r) do artigo 2.º-A do Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, na sua redação atual, adiante designado por RGIC;
 
 b) Instrumentos financeiros: os indicados na secção B do anexo à Directiva n.º <a href="eurlex.asp?ano=1993&id=393L0022" title="Link para Directiva da Comunidade Europeia">93/22/CEE</a>, do Conselho, de 10 de Maio;
 
@@ -12,6 +12,8 @@ d) Investidor: qualquer pessoa que confiou fundos ou instrumentos financeiros a 
 
 e) Operação colectiva de investimento: uma operação de investimento efectuada por conta de duas ou mais pessoas, ou sobre a qual duas ou mais pessoas têm direitos que podem ser exercidos por uma ou mais de entre elas.
 
-2 - Ficam também sujeitas ao regime previsto no presente diploma para as empresas de investimento as sociedades gestoras de fundos de investimento mobiliário autorizadas a exercer a actividade de gestão discricionária e individualizada de carteiras por conta de outrem, com base em mandato conferido pelos investidores.
+2 - Ficam também sujeitas ao regime previsto no presente decreto-lei para as empresas de investimento as sociedades gestoras de organismos de investimento coletivo autorizadas a exercer a atividade de gestão discricionária e individualizada de carteiras por conta de outrem, com base em mandato conferido pelos investidores.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 252/2003 - Diário da República n.º 241/2003, Série I-A de 2003-10-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/252-2003-476110), em vigor a partir de 2004-01-01

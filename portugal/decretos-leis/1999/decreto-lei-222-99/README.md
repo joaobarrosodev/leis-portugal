@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-06-22 | Decreto-Lei n.º 222/99 |
 | 2004-01-01 | Decreto-Lei n.º 252/2003 |
 | 2009-07-21 | Decreto-Lei n.º 162/2009 |
+| 2020-01-01 | Decreto-Lei n.º 144/2019 |
