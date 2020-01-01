@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1999-12-17 | Decreto-Lei n.º 557/99 |
+| 2020-01-01 | Decreto-Lei n.º 237/2004 e mais 3 atos |

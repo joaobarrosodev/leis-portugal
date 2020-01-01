@@ -176,7 +176,7 @@
 
 [Artigo 58.º — Chefes e adjuntos de chefe de repartição de finanças](artigo-0058.md)
 
-[Artigo 59.º — Tesoureiros da Fazenda Pública](artigo-0059.md)
+[Artigo 59.º — Tesoureiros de finanças](artigo-0059.md)
 
 [SUBSECÇÃO V](subseccao-v.md)
 
