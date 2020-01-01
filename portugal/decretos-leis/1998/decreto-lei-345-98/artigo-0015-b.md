@@ -12,4 +12,6 @@ b) O montante dos prejuízos que os depositantes titulares de depósitos garanti
 
 4 - Caso os depósitos garantidos pelo Fundo, dentro do limite previsto no artigo 12.º, constituídos junto de uma instituição participante objeto de resolução sejam transferidos para outra entidade no âmbito da aplicação da medida de alienação da atividade ou da medida de transferência da atividade para uma instituição de transição, os titulares dos depósitos em causa não têm qualquer crédito sobre o Fundo no que respeita à parte dos seus depósitos junto da instituição participante objeto de resolução que não seja transferida, desde que o montante dos fundos transferidos seja igual ou superior ao limite previsto no artigo 12.º.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
+
 > Aditado pelo/a Artigo 7.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31

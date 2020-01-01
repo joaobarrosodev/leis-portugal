@@ -20,6 +20,8 @@ c) Na língua escolhida pelo depositante no momento da abertura da conta de dep�
 
 7 - O Fundo disponibiliza, no seu sítio na Internet, todas as informações que considere necessárias para os depositantes, nomeadamente as informações relativas ao montante, âmbito da cobertura e procedimento de reembolso dos depósitos.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
+
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15

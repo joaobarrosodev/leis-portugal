@@ -9,3 +9,5 @@
 4 - Quando a gravidade da situação o aconselhar, a assistência poderá ser condicionada à aceitação pela instituição participante assistida do acompanhamento da sua acção por delegado do Fundo com poderes para impedir a execução de qualquer das suas deliberações.
 
 5 - Nas mesmas circunstâncias, poderá ainda o Fundo requerer a convocação de reuniões da assembleia geral de qualquer instituição participante e nelas intervir para informação aos associados e proposição de medidas.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01

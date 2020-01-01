@@ -18,6 +18,8 @@ e) Quaisquer outras receitas, rendimentos ou valores que provenham da sua ativid
 
 4 - Até 31 de março de cada ano, o Banco de Portugal informa a Autoridade Bancária Europeia do montante dos depósitos constituídos em Portugal garantidos pelo Fundo, dentro do limite previsto no artigo 12.º, e do montante dos recursos financeiros disponíveis no Fundo em 31 de dezembro do ano anterior.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 106/2019 - Diário da República n.º 153/2019, Série I de 2019-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-2019-123891090), em vigor a partir de 2020-01-01
+
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 31-A/2012 - Diário da República n.º 30/2012, 1º Suplemento, Série I de 2012-02-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/31-a-2012-314946), em vigor a partir de 2012-02-15
