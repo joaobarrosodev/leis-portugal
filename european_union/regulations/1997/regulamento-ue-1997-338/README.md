@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-08-10 | Regulamento (UE) n. o 750/2013 |
 | 2014-12-20 | REGULAMENTO (UE) N. o 1320/2014 |
 | 2016-11-26 | REGULAMENTO (UE) 2016/2029 e mais 1 ato |
+| 2020-01-01 | M22 e mais 2 atos |

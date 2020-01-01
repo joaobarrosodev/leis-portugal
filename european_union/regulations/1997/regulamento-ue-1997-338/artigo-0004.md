@@ -14,6 +14,8 @@ ii) se efectua:
 
 — para outros fins que não prejudiquem a sobrevivência da espécie em causa;
 
+b)
+
 i) O requerente ter fornecido prova documental de que os espécimes foram obtidos nos termos da legislação relativa à protecção da espécie em questão, prova essa que, tratando-se da importação a partir de um país terceiro de espécimes de uma espécie inscrita nos anexos da Convenção, deve consistir numa licença de exportação ou de reexportação, ou respectiva cópia, emitida nos termos da Convenção por uma autoridade competente do país de exportação ou reexportação,
 
 ii) todavia, para a emissão de licenças de importação de espécies incluídas no anexo A nos termos do n.º 1, alínea a), do artigo 3.º, não são exigidas tais provas documentais, mas o original de qualquer licença de importação deste tipo será conservado pelas autoridades até o requerente ter apresentado uma licença de exportação ou um certificado de reexportação;

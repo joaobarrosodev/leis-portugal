@@ -12,6 +12,8 @@ c) A autoridade administrativa se ter certificado de que:
 
 i) todos os espécimes vivos serão preparados para o transporte e expedidos de modo a minimizar os riscos de ferimentos, doença ou maus tratos, e
 
+ii)
+
 — os espécimes de espécies não inscritas no anexo I da Convenção não se destinam a uma utilização principalmente comercial, ou
 
 — no caso de exportação para um Estado parte na Convenção de espécimes de espécies mencionadas no n.º 1, alínea a), do artigo 3.º do presente regulamento, foi emitida uma licença de importação;
