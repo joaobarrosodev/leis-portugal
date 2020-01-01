@@ -4,9 +4,9 @@ A Diretiva 89/665/CEE é alterada do seguinte modo:
 
 1) No artigo 1.º, o n.º 1 passa a ter a seguinte redação:
 
-«1. A presente diretiva é aplicável aos contratos a que se refere a Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^35^](http://publications.europa.eu/resource/cellar/e7b2559e-3c8e-483a-9765-06ac7afa5745.0015.02/DOC_1#E0035)), salvo se esses contratos se encontrarem excluídos nos termos dos artigos 7.º, 8.º, 9.º, 10.º, 11.º, 12.º, 15.º, 16.º, 17.º e 37.º dessa diretiva.
+«1. A presente diretiva é aplicável aos contratos a que se refere a Diretiva 2014/24/UE do Parlamento Europeu e do Conselho ([^*1^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0016)), salvo se esses contratos se encontrarem excluídos nos termos dos artigos 7.º, 8.º, 9.º, 10.º, 11.º, 12.º, 15.º, 16.º, 17.º e 37.º dessa diretiva.
 
-A presente diretiva aplica-se ainda às concessões adjudicadas por autoridades adjudicantes, referidas na Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^36^](http://publications.europa.eu/resource/cellar/e7b2559e-3c8e-483a-9765-06ac7afa5745.0015.02/DOC_1#E0036)), salvo se essas concessões se encontrem excluídas nos termos os artigos 10.º, 11.º, 12.º, 17.º e 25.º dessa diretiva.
+A presente diretiva aplica-se ainda às concessões adjudicadas por autoridades adjudicantes, referidas na Diretiva 2014/23/UE do Parlamento Europeu e do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/ea2f68d0-32e0-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0017)), salvo se essas concessões se encontrem excluídas nos termos os artigos 10.º, 11.º, 12.º, 17.º e 25.º dessa diretiva.
 
 Os contratos na aceção da presente diretiva incluem os contratos públicos, os acordos-quadro, as concessões de obras e de serviços e os sistemas de aquisição dinâmicos.
 
@@ -50,7 +50,7 @@ i) a alínea a) passa a ter a seguinte redação:
 
 «a) Se a entidade adjudicante tiver adjudicado um contrato sem publicação prévia de um anúncio de concurso no *Jornal Oficial da União Europeia* sem que tal seja permitido nos termos da Diretiva 2014/24/UE ou da Diretiva 2014/23/UE;»,
 
-ii) na alínea b) os termos «Diretiva 2004/18/CE» são substituídos por «Diretiva 2014/24/UE» ou « Diretiva 2014/23/UE»;
+ii) na alínea b) os termos «Diretiva 2004/18/CE» são substituídos por «Diretiva 2014/24/UE» ou «Diretiva 2014/23/UE»;
 
 b) No n.º 4, o primeiro travessão passa a ter a seguinte redação:
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2014-03-28 | leis-portugal (ato por identificar) |
 | 2016-01-01 | REGULAMENTO DELEGADO (UE) 2015/2172 |
+| 2020-01-01 | M2 e mais 1 ato |
