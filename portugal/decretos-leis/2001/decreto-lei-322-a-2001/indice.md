@@ -138,6 +138,8 @@
 
 [Artigo 27.º-B — Emolumentos do Registo Central do Beneficiário Efetivo](anexo/artigo-0027-b.md)
 
+[Artigo 27.º-C — Emolumentos do registo de fundações](anexo/artigo-0027-c.md)
+
 #### Secção X — Isenções ou reduções emolumentares
 
 [Artigo 28.º — Isenções ou reduções emolumentares](anexo/artigo-0028.md)
