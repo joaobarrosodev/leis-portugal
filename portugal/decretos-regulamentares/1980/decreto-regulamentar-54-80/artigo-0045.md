@@ -1,5 +1,3 @@
 ###### Artigo 45.º — (Promoções para categorias integradas em quadros circulares: promoção de técnicos economistas, técnicos juristas, técnicos, engenheiros e engenheiros técnicos)
 
-1 - As promoções para categorias integradas em quadros circulares previstos no mapa I anexo ao [Decreto Regulamentar n.º 12/79](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1979-382439), de 16 de Abril, produzirão efeitos a partir da data em que os funcionários perfaçam o tempo de serviço exigido nas adequadas disposições legais, sem prejuízo do visto do Tribunal de Contas e publicação dos despachos de provimento no Diário da República.
-
-2 - A promoção de técnicos economistas, técnicos juristas, técnicos, arquitectos, engenheiros civis, engenheiros agrónomos e engenheiros técnicos de 2.ª classe à categoria imediata far-se-á nos termos previstos no artigo 71.º do [Decreto Regulamentar n.º 12/79](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1979-382439), de 16 de Abril, desde que os funcionários reúnam os adequados requisitos previstos naquele diploma.
+(Revogado.)

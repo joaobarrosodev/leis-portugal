@@ -1,9 +1,3 @@
 ###### Artigo 46.º — (Primeiras provas de selecção para provimento de lugares dos quadros)
 
-1 - O Ministro das Finanças e do Plano poderá determinar, mediante proposta do director-geral, que às primeiras provas de selecção que se realizarem após a publicação do presente diploma para o provimento de lugares de ingresso das carreiras de técnico economista sejam concorrentes apenas os funcionários da Direcção-Geral com as habilitações exigidas, bem como os técnicos economistas contratados ao abrigo da [Portaria n.º 608/76](https://diariodarepublica.pt/dr/detalhe/portaria/608-1976-409556), de 15 de Outubro.
-
-2 - Os agentes referidos na parte final do número anterior que tenham, pelo menos, seis meses de serviço na Direcção-Geral serão submetidos unicamente à prova final a que se refere o artigo 47.º do [Decreto Regulamentar n.º 12/79](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1979-382439), de 16 de Abril, contando-se o período prestado na situação de contratados e a respectiva informação de serviço para efeitos do estágio a que se refere o n.º 4 do artigo 46.º do mesmo diploma.
-
-3 - O disposto no n.º 1 do presente artigo poderá aplicar-se às provas de selecção para provimento dos lugares de ingresso nas carreiras do pessoal técnico superior, de pessoal técnico, do pessoal técnico profissional e do pessoal administrativo previstas no [Decreto Regulamentar n.º 12/79](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/12-1979-382439), de 16 de Abril.
-
-4 - Às primeiras provas de selecção que se realizarem após a publicação do presente diploma para o provimento de lugares de técnico orientador podem concorrer peritos tributários de 1.ª classe, peritos de fiscalização tributária de 1.ª classe e peritos de contencioso tributário de 1.ª classe com, pelo menos, dois anos de serviço na categoria.
+(Revogado.)

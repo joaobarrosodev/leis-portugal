@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1980-09-30 | Decreto Regulamentar n.º 54/80 |
+| 2020-01-01 | Decreto Regulamentar n.º 29/99 e mais 2 atos |

@@ -100,7 +100,7 @@
 
 [Artigo 33.º — (Seguros contra acidentes)](artigo-0033.md)
 
-[Artigo 34.º — (Subsídio de residência)](artigo-0034.md)
+[Artigo 34.º — subsídio de residência](artigo-0034.md)
 
 [Artigo 35.º — (Montante do subsídio de residência)](artigo-0035.md)
 
