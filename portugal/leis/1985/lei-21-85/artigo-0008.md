@@ -1,10 +1,16 @@
 ###### Artigo 8.º — (Domicílio necessário)
 
-1 - Os magistrados judiciais têm domicílio necessário na sede do juízo onde exercem funções, podendo, todavia, residir em qualquer ponto da comarca, desde que não haja inconveniente para o exercício de funções.
+1 - Os magistrados judiciais têm domicílio necessário na área da comarca onde se encontram instalados os juízos da comarca ou as sedes dos tribunais de competência territorial alargada onde exercem funções, podendo, todavia, residir em qualquer local da comarca, desde que não haja prejuízo para o exercício de funções.
 
-2 - Quando as circunstâncias o justifiquem, e não haja prejuízo para o exercício das suas funções, os juízes de direito podem ser autorizados pelo Conselho Superior da Magistratura a residir em local diferente do previsto no número anterior.
+2 - Os magistrados judiciais do quadro complementar consideram-se domiciliados na sede do respetivo tribunal da Relação ou da respetiva comarca, em caso de desdobramento, podendo, todavia, residir em qualquer local da circunscrição judicial, desde que não haja prejuízo para o exercício de funções.
 
-3 - Os juízes do Supremo Tribunal de Justiça e das relações estão dispensados da obrigação de domicílio, salvo determinação em contrário do Conselho Superior da Magistratura, por motivo de serviço.
+3 - Quando as circunstâncias o justifiquem, e não haja prejuízo para o exercício das suas funções, os juízes de direito podem ser autorizados pelo Conselho Superior da Magistratura a residir em local diferente do previsto nos números anteriores.
+
+4 - Os magistrados judiciais do Supremo Tribunal de Justiça e dos tribunais da Relação estão isentos da obrigação de domicílio necessário.
+
+5 - Os magistrados judiciais abrangidos pelo presente Estatuto não podem indicar mais do que um domicílio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 162.º do/a [Lei n.º 52/2008 - Diário da República n.º 166/2008, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), em vigor a partir de 2009-01-02
 

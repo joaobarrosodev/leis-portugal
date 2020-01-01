@@ -1,3 +1,5 @@
-###### Artigo 97.º — (Atenuação especial da pena)
+###### Artigo 97.º — Demissão
 
-A pena pode ser especialmente atenuado, aplicando-se pena de escalão inferior, quando existam circunstâncias anteriores ou posteriores à infracção, ou contemporâneas dela, que diminuam acentuadamente a gravidade do facto ou a culpa do agente.
+A demissão consiste no afastamento definitivo do magistrado judicial, com cessação do vínculo à função.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

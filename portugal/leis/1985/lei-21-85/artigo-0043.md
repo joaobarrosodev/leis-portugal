@@ -1,14 +1,16 @@
 ###### Artigo 43.º — (Condições de transferência)
 
-1 - Os juízes de direito podem ser transferidos a seu pedido quando decorridos três anos sobre a data da deliberação que os tenha nomeado para o cargo anterior.
+1 - Os juízes de direito podem ser transferidos a seu pedido quando decorridos dois anos sobre a data da deliberação que os tenha nomeado para o cargo anterior.
 
-2 - Os juízes de direito não podem recusar a primeira colocação em lugares de acesso final após o exercício de funções em lugares de primeiro acesso.
+2 - Após o exercício de funções em juízos locais de competência genérica, os juízes de direito não podem recusar a primeira colocação em juízo diverso daquele.
 
-3 - Os juízes de direito com mais de três anos de serviço efectivo não podem requerer a sua colocação em lugares de primeiro acesso, se já colocados em lugares de acesso final.
+3 - Os juízes de direito com mais de três anos de serviço efetivo não podem requerer a sua colocação em lugares de juízo local de competência genérica, identificados pelo Conselho Superior da Magistratura como juízos de primeira nomeação, se já colocados em lugares de instância local de competência especializada ou em lugares de juízo central.
 
 4 - Sem prejuízo do disposto nos números anteriores, podem ser autorizadas, a título excepcional, permutas que não prejudiquem o serviço e direitos de terceiros, em igualdade de condições e de encargos, assegurando o Conselho Superior da Magistratura a enunciação dos critérios aplicáveis.
 
 5 - Não se aplica o prazo referido no n.º 1 nos casos de provimento em novos lugares criados.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 162.º do/a [Lei n.º 52/2008 - Diário da República n.º 166/2008, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), em vigor a partir de 2009-01-02
 

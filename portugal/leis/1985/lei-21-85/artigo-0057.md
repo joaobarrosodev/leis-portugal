@@ -1,12 +1,16 @@
-###### Artigo 57.º — (Prazo das comissões de serviço)
+###### Artigo 57.º — Competência para conferir posse
 
-1 - Na falta de disposição especial, as comissões ordinárias de serviço têm a duração de três anos e são renováveis por igual período, podendo excepcionalmente, em caso de relevante interesse público, ser renovadas por novo período, de igual duração.
+1 - Os magistrados judiciais tomam posse:
 
-2 - A comissão de serviço que se destine à prestação de serviços em instituições e organizações internacionais ou, no âmbito de convénio de cooperação, em país estrangeiro, que implique a residência do magistrado judicial nesse país tem o prazo que durar essa actividade.
+a) Perante o presidente do Supremo Tribunal de Justiça, no caso dos juízes conselheiros do Supremo Tribunal de Justiça e dos presidentes dos tribunais da Relação;
 
-3 - As comissões eventuais de serviço podem ser autorizadas por períodos até um ano, sendo renováveis até ao máximo de seis anos.
+b) Perante o presidente do Tribunal da Relação respetivo, no caso dos juízes desembargadores;
 
-4 - Não podem ser nomeados em comissão de serviço, antes que tenham decorrido três anos sobre a cessação do último período, os magistrados que tenham exercido funções em comissão de serviço durante seis anos consecutivos.
+c) Perante o presidente da comarca, no caso dos juízes de direito dos juízos ou tribunais nela sedeados.
+
+2 - Em casos justificados, o Conselho Superior da Magistratura pode autorizar ou determinar que a posse seja tomada perante magistrado judicial não referido no número anterior.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05
 

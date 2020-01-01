@@ -1,5 +1,5 @@
-###### Artigo 90.º — (Penas de aposentação compulsiva e de demissão)
+###### Artigo 90.º — Substituição de sanções disciplinares
 
-1 - A pena de aposentação compulsiva consiste na imposição da aposentação.
+Para os magistrados aposentados ou reformados, jubilados ou que, por qualquer outra razão, se encontrem fora da atividade, a multa e a suspensão de exercício são substituídas pela perda de pensão ou remuneração pelo tempo correspondente.
 
-2 - A pena de demissão consiste no afastamento definitivo do magistrado, com cessação de todos os vínculos com a função.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

@@ -1,6 +1,6 @@
 ###### Artigo 68.º — Aposentação ou reforma
 
-A pensão de aposentação ou reforma dos magistrados aposentados ou reformados é calculada com base na seguinte fórmula:
+1 - A pensão de aposentação ou reforma dos magistrados aposentados ou reformados é calculada com base na seguinte fórmula:
 
 R x T1/C
 
@@ -11,6 +11,10 @@ R é a remuneração mensal relevante nos termos do Estatuto da Aposentação, d
 T1 é a expressão em anos do número de meses de serviço, com o limite máximo de C; e
 
 C é o número constante do anexo iii.
+
+2 - O subsídio previsto nos n.os 2 e 3 do artigo 26.º-A integra a remuneração mensal relevante, pelo número de meses correspondente à quotização realizada para a Caixa Geral de Aposentações ou para a segurança social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 9/2011 - Diário da República n.º 72/2011, Série I de 2011-04-12](https://diariodarepublica.pt/dr/detalhe/lei/9-2011-276837), em vigor a partir de 2011-04-17
 

@@ -11,3 +11,5 @@
 5 - Se a matéria for de manifesta simplicidade, o relator pode submetê-la a apreciação com dispensa dos vistos.
 
 6 - A deliberação que adoptar os fundamentos e propostas, ou apenas os primeiros, do inspector judicial ou do instrutor do processo pode ser expressa por simples acórdão de concordância, com dispensa de relatório.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

@@ -1,3 +1,5 @@
-###### Artigo 96.º — (Medida de pena)
+###### Artigo 96.º — Aposentação ou reforma compulsiva
 
-Na determinação da medida da pena atende-se à gravidade do facto, à culpa do agente, à sua personalidade e às circunstâncias que deponham a seu favor ou contra ele.
+A aposentação ou reforma compulsiva consiste na imposição da aposentação ou da reforma.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

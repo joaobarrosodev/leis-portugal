@@ -1,13 +1,7 @@
-###### Artigo 95.º — (Penas de aposentação compulsiva a de demissão)
+###### Artigo 95.º — Suspensão de exercício
 
-1 - As penas de aposentação compulsiva e de demissão são aplicáveis quando o magistrado:
+1 - A suspensão de exercício consiste no afastamento completo do serviço durante o período da sanção.
 
-a) Revele definitiva incapacidade de adaptação às exigências da função;
+2 - A suspensão pode ser de 20 a 240 dias.
 
-b) Revele falta de honestidade ou tenha conduta imoral ou desonrosa;
-
-c) Revele inaptidão profissional;
-
-d) Tenha sido condenado por crime praticado com flagrante e grave abuso da função ou com manifesta e grave violação dos deveres a ela inerentes.
-
-2 - Ao abandono de lugar corresponde sempre a pena de demissão.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

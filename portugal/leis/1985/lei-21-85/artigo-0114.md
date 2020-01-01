@@ -1,7 +1,5 @@
-###### Artigo 114.º — (Prazo de instrução)
+###### Artigo 114.º — Impedimentos, suspeições, recusas e escusas do instrutor
 
-1 - A instrução do processo disciplinar deve ultimar-se no prazo de trinta dias.
+É aplicável ao procedimento disciplinar, com as necessárias adaptações, o regime de impedimentos, suspeições, recusas e escusas estabelecido para o processo penal.
 
-2 - O prazo referido no número anterior só pode ser excedido em caso justificado.
-
-3 - O instrutor deve dar conhecimento ao Conselho Superior da Magistratura e ao arguido da data em que iniciar a instrução do processo.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

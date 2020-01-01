@@ -1,5 +1,5 @@
-###### Artigo 174.º — (Resposta)
+###### Artigo 174.º — Providências cautelares
 
-1 - Quando o recurso deva prosseguir, o relator ordena o envio de cópias ao Conselho Superior da Magistratura, a fim de responder no prazo de dez dias.
+Às providências cautelares são aplicáveis as normas previstas no Código de Processo nos Tribunais Administrativos.
 
-2 - Com a resposta ou no prazo dela o Conselho Superior da Magistratura remete o processo ali organizado ao Supremo Tribunal de justiça, o qual é devolvido após o julgamento do recurso.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

@@ -1,7 +1,5 @@
-###### Artigo 98.º — (Reincidência)
+###### Artigo 98.º — Sanção de advertência
 
-1 - Verifica-se a reincidência quando a infracção for cometida antes de decorridos três anos sobre a data em que o magistrado cometeu a infracção anterior, pela qual tenha sido condenado em pena superior à de advertência já cumprida total ou parcialmente, desde que as circunstâncias do caso revelem ausência de eficácia preventiva da condenação anterior.
+A advertência é aplicável a infrações leves.
 
-2 - Se a pena aplicável for qualquer das previstas nas alíneas b), d) e e) do artigo 85.º, em caso de reincidência o seu limite mínimo será igual a um terço, um quarto ou dois terços do limite máximo, respectivamente.
-
-3 - Tratando-se de pena diversa das referidas no número anterior, pode ser aplicada pena de escalão imediatamente superior.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

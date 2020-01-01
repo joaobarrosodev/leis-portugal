@@ -10,6 +10,8 @@
 
 5 - Os direitos previstos no número anterior são conferidos até ao número de acções mencionado no n.º 2 e se as acções a frequentar não forem disponibilizadas por meios técnicos que permitam a sua frequência à distância.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
+
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 37/2009 - Diário da República n.º 138/2009, Série I de 2009-07-20](https://diariodarepublica.pt/dr/detalhe/lei/37-2009-492382), em vigor a partir de 2010-01-01
 
 > Aditado pelo/a Artigo 163.º do/a [Lei n.º 52/2008 - Diário da República n.º 166/2008, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), em vigor a partir de 2009-01-02

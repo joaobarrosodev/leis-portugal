@@ -1,5 +1,5 @@
-###### Artigo 94.º — (Penas de suspensão de exercício e de inactividade)
+###### Artigo 94.º — Transferência
 
-1 - As penas de suspensão de exercício e de inactividade são aplicáveis nos casos de negligência grave ou de grave desinteresse pelo cumprimento dos deveres profissionais ou quando o magistrado for condenado em pena de prisão, salvo se a condenação aplicar pena de demissão.
+A transferência consiste na colocação do magistrado judicial em cargo da mesma categoria fora da área de jurisdição do tribunal ou serviço em que anteriormente desempenhava o cargo.
 
-2 - O tempo de prisão cumprido é descontado na pena disciplinar.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

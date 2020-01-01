@@ -1,13 +1,11 @@
-###### Artigo 172.º — (Requisitos do requerimento)
+###### Artigo 172.º — Efeito
 
-1 - O requerimento deve conter a identificação do acto recorrido, os fundamentos de facto ou de direito, a indicação e o pedido de citação dos interessados que possam ser directamente prejudicados pela procedência do recurso, com menção das suas residências, quando conhecidas, e a formulação clara e precisa do pedido.
+1 - A propositura da ação administrativa não suspende a eficácia do ato impugnado, salvo quando seja requerida e decretada a competente providência cautelar.
 
-2 - O requerimento deve ser instruído com o Diário da República em que tiver sido publicado o acto recorrido ou, na falta de publicação, com documento comprovativo do referido acto e demais documentos probatórios.
+2 - Ao pedido de suspensão aplica-se o disposto nos artigos 112.º e seguintes do Código de Processo nos Tribunais Administrativos.
 
-3 - Quando o recurso for interposto de actos de indeferimento tácito, o requerimento é instruído com cópia da pretensão.
+3 - A suspensão da eficácia do ato não abrange a suspensão do exercício de funções.
 
-4 - Se, por motivo justificado, não tiver sido possível obter os documentos dentro do prazo legal, pode ser requerido prazo para a sua ulterior apresentação.
-
-5 - O requerimento deve ser acompanhado de duplicados destinados à entidade recorrida e aos interessados referidos no n.º 1.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

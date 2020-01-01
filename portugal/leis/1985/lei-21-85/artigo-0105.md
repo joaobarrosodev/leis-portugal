@@ -1,5 +1,5 @@
-###### Artigo 105.º — (Pena de inactividade)
+###### Artigo 105.º — Efeitos da aposentação ou reforma compulsiva
 
-1 - A pena de inactividade produz os efeitos referidos nos n.os 1 e 3 do artigo anterior, sendo elevado para dois anos o período de impossibilidade e promoção ou de acesso.
+A sanção de aposentação ou reforma compulsiva implica o imediato desligamento do serviço e a perda dos direitos conferidos pelo presente Estatuto, sem prejuízo do direito à pensão fixada na lei.
 
-2 - É aplicável à pena de inactividade o disposto no n.º 4 do artigo anterior.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

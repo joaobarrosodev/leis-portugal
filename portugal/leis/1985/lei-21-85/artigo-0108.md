@@ -1,7 +1,5 @@
-###### Artigo 108.º — (Promoção de magistrados arguidos)
+###### Artigo 108.º — Efeito da amnistia
 
-1 - Durante a pendência de processo criminal ou disciplinar o magistrado é graduado para promoção ou acesso, mas estes suspendem-se quanto a ele, reservando-se a respectiva vaga até decisão final.
+A amnistia não apaga os efeitos produzidos pela aplicação das sanções, devendo ser averbadas no competente processo individual.
 
-2 - Se o processo for arquivado, a decisão condenatória revogada ou aplicada uma pena que não prejudique a promoção ou acesso, o magistrado é promovido ou nomeado e vai ocupar o seu lugar na lista de antiguidade, com direito a receber as diferenças de remuneração.
-
-3 - Se o magistrado houver de ser preterido, completa-se o movimento em relação à vaga que lhe havia ficado reservada.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

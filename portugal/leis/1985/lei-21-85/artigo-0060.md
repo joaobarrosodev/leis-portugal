@@ -1,7 +1,5 @@
-###### Artigo 60.º — (Falta de posse)
+###### Artigo 60.º — Magistrados judiciais em comissão
 
-1 - Quando se tratar da primeira nomeação, a falta não justificada de posse dentro do prazo importa, sem dependência de qualquer formalidade, a anulação da nomeação e inabilita o faltoso para ser nomeado para o mesmo cargo durante dois anos.
+Os magistrados judiciais que sejam promovidos ou nomeados enquanto em comissão de serviço de natureza judicial ingressam na nova categoria, independentemente de posse, a partir da publicação da respetiva nomeação.
 
-2 - Nos demais casos, a falta não justificada de posse é equiparada a abandono de lugar.
-
-3 - A justificação deve ser requerida no prazo de dez dias a contar da cessação do facto que impossibilitou a posse no prazo.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

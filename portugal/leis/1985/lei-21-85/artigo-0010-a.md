@@ -6,7 +6,9 @@
 
 3 - É ainda aplicável aos magistrados judiciais, com as devidas adaptações, o disposto na lei geral sobre o regime de bolseiro, dentro e fora do País, quando se proponham realizar programas de trabalho e estudo, bem como frequentar cursos ou estágios de reconhecido interesse público.
 
-4 - O referido no número anterior será objecto de despacho do Ministro da Justiça, sob proposta do Conselho Superior da Magistratura, no qual se fixará a respectiva duração, condições e termos.
+4 - A atribuição do estatuto de bolseiro é objeto de deliberação do Conselho Superior da Magistratura, que fixa os respetivos termos, condições e duração.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 42/2005 - Diário da República n.º 165/2005, Série I-A de 2005-08-29](https://diariodarepublica.pt/dr/detalhe/lei/42-2005-245305), em vigor a partir de 2005-12-31
 

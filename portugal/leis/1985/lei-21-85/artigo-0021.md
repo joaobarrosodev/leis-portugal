@@ -1,10 +1,10 @@
-###### Artigo 21.º — (Distribuição de publicações oficiais)
+###### Artigo 21.º — Exercício da advocacia
 
-1 - Os juízes do Supremo Tribunal de Justiça e das Relações têm direito à distribuição gratuita do Boletim do Ministério da Justiça, da 1.ª série do Diário da República, do Boletim do Trabalho e Emprego e, a sua solicitação, da 2.ª série do Diário da República e das 1.ª e 2.ª séries do Diário da Assembleia da República, podendo optar pela versão impressa ou electrónica.
+1 - Os magistrados judiciais podem advogar em causa própria, do seu cônjuge ou descendente.
 
-2 - Os juízes de direito têm direito à distribuição gratuita do Boletim do Ministério da Justiça, às restantes publicações, podendo optar pela versão impressa ou electrónica.
+2 - Nos casos previstos no número anterior os magistrados podem praticar os atos processuais por qualquer meio, não estando vinculados à transmissão eletrónica de dados.
 
-3 - Os magistrados judiciais jubilados têm direito, a sua solicitação, à distribuição gratuita do Boletim do Ministério da Justiça.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 143/99 - Diário da República n.º 203/1999, Série I-A de 1999-08-31](https://diariodarepublica.pt/dr/detalhe/lei/143-1999-581977), em vigor a partir de 1999-09-05
 

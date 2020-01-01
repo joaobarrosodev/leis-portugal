@@ -2,9 +2,11 @@
 
 1 - Os juízes de direito são nomeados segundo a graduação obtida nos cursos e estágios de formação.
 
-2 - Os juízes são nomeados para o tribunal de comarca e, tratando-se de tribunal de 1.ª instância, são afectos a um dos juízos aí integrados.
+2 - Os juízes de direito são nomeados para o tribunal de comarca, sendo providos nos juízos locais de competência genérica.
 
-3 - Quando nomeados pela primeira vez, os juízes são integrados em lugares de primeiro acesso.
+3 - Os lugares a que se refere o número anterior são definidos pelo Conselho Superior da Magistratura, com a antecedência necessária a cada movimento judicial.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 162.º do/a [Lei n.º 52/2008 - Diário da República n.º 166/2008, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), em vigor a partir de 2009-01-02
 

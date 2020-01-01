@@ -1,11 +1,19 @@
-###### Artigo 167.º — (Prazo)
+###### Artigo 167.º — Natureza
 
-1 - Na falta de disposição especial, o prazo para a reclamação é de trinta dias.
+1 - As impugnações administrativas são necessárias quando a possibilidade de acesso aos meios de impugnação jurisdicional ou de condenação à prática do ato devido depende da sua prévia utilização.
 
-2 - O prazo para a decisão da reclamação é de três meses, não se suspendendo durante as férias judiciais.
+2 - Cabe impugnação administrativa necessária para o plenário do Conselho Superior da Magistratura de todos os atos ou omissões dos seguintes órgãos:
 
-3 - Se a decisão não for proferida no prazo do número anterior, presume-se indeferida para o efeito de o reclamante poder interpor o recurso facultado pelos artigos 168.º e seguintes.
+a) Conselho permanente, com exceção das deliberações da secção disciplinar que apliquem as sanções de advertência e multa, que admitem impugnação jurisdicional direta;
 
-4 - A não ser interposto ou admitido o recurso previsto no número anterior, o Conselho Superior da Magistratura não fica dispensado de proferir decisão, da qual pode ser levado recurso nos termos dos artigos 168.º e seguintes.
+b) Órgão deliberativo em matéria de gestão financeira e patrimonial do Conselho Superior da Magistratura;
+
+c) Presidente, vice-presidente e vogais do Conselho Superior da Magistratura;
+
+d) Presidentes dos tribunais da Relação e dos tribunais de 1.ª instância.
+
+3 - Cabe impugnação administrativa necessária para o presidente do Conselho Superior da Magistratura dos atos ou omissões do juiz secretário deste Conselho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Lei n.º 10/94 - Diário da República n.º 104/1994, Série I-A de 1994-05-05](https://diariodarepublica.pt/dr/detalhe/lei/10-1994-250378), em vigor a partir de 1994-05-10

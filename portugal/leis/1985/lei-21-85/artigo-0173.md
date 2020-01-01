@@ -1,7 +1,5 @@
-###### Artigo 173.º — (Questões prévias)
+###### Artigo 173.º — Tramitação
 
-1 - Distribuído o recurso, os autos vão com vista ao Ministério Público, por cinco dias, sendo em seguida conclusos ao relator.
+À ação administrativa regulada neste capítulo aplicam-se subsidiariamente as regras previstas no Código de Processo nos Tribunais Administrativos.
 
-2 - O relator pode convidar o recorrente a corrigir as deficiências do requerimento.
-
-3 - Quando o relator entender que se verifica extemporaneidade, ilegitimidade das partes ou manifesta ilegalidade do recurso, fará uma breve e fundamentada exposição e apresentará o processo na primeira sessão sem necessidade de vistos.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01

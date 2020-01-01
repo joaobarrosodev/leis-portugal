@@ -1,8 +1,14 @@
-###### Artigo 34.º — (Critérios e efeitos das classificações)
+###### Artigo 34.º — Primeira classificação
 
-1 - A classificação deve atender ao modo como os juízes de direito desempenham a função, ao volume, dificuldade e gestão do serviço a seu cargo, à capacidade de simplificação dos actos processuais, às condições de trabalho prestado, à sua preparação técnica, categoria intelectual, exercício de funções enquanto formador dos auditores de justiça, trabalhos jurídicos publicados e idoneidade.
+1 - Os juízes de direito são obrigatoriamente sujeitos, no final do primeiro ano de exercício efetivo de funções, a uma ação inspetiva que, tendo em consideração os critérios de classificação contidos no n.º 1 do artigo anterior, culmina com uma avaliação positiva ou negativa, propondo, no caso de avaliação negativa, medidas de correção.
 
-2 - A classificação de Medíocre implica a suspensão do exercício de funções do magistrado e a instauração de inquérito por inaptidão para esse exercício.
+2 - No caso de avaliação negativa com proposta de adoção de medidas corretivas, o Conselho Superior da Magistratura, decorrido que seja um ano sobre a notificação do relatório, ordena a realização de uma inspeção extraordinária.
+
+3 - Sem prejuízo do disposto nos números anteriores, a primeira notação a atribuir aos juízes de direito efetiva-se ao fim de três anos de exercício de funções.
+
+4 - No caso de falta de classificação não imputável ao juiz de direito, presume-se a de Bom.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 67/2019 - Diário da República n.º 163/2019, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/lei/67-2019-124220737), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 162.º do/a [Lei n.º 52/2008 - Diário da República n.º 166/2008, Série I de 2008-08-28](https://diariodarepublica.pt/dr/detalhe/lei/52-2008-453251), em vigor a partir de 2009-01-02
 
