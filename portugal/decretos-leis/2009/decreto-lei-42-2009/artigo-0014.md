@@ -21,3 +21,5 @@ c) Realizar acções de prevenção criminal e de detecção de pessoas desapare
 7 - A violação do disposto nos n.os 3 a 6, constitui contra-ordenação punida com coima de (euro) 250 a (euro) 2500, cuja aplicação é da competência do director nacional, que determina a unidade da PJ a quem compete a respectiva investigação.
 
 8 - A negligência é punível, sendo os limites mínimo e máximo da coima aplicável reduzidos a metade.
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01

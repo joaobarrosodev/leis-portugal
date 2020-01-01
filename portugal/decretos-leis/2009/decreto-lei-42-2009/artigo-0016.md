@@ -23,3 +23,5 @@ f) Assegurar a participação técnica e científica da PJ, em matéria de ciên
 5 - O LPC pode dispor, na dependência técnica e científica do seu director, de unidades flexíveis junto das unidades territoriais, nos termos previstos no n.º 2 do artigo 2.º
 
 6 - A existência, número e localização das delegações referidas no número anterior é definida em despacho do membro do Governo responsável pela área da justiça.
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01

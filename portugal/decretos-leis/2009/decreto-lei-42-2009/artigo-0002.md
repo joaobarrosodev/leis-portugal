@@ -94,6 +94,8 @@ c) Núcleos.
 
 7 - Por portaria conjunta dos membros do Governo responsáveis pelas áreas das finanças e da justiça, sob proposta do director nacional da PJ e com base em estudos de factores criminológicos, podem ser criadas outras unidades locais de investigação
 
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 81/2016 - Diário da República n.º 228/2016, Série I de 2016-11-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/81-2016-105263934), em vigor a partir de 2016-11-29
 
 > Rectificado pelo/a [Declaração de Rectificação n.º 22/2009 - Diário da República n.º 69/2009, Série I de 2009-04-08](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/22-2009-603568), em vigor a partir de 2009-02-13

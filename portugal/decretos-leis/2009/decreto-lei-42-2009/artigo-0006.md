@@ -31,3 +31,5 @@ h) Conceber, manter e desenvolver os sistemas de documentação;
 i) Garantir a operacionalidade, manutenção, actualização e promover e coordenar o acesso às aplicações e ficheiros informáticos de natureza documental, de acordo com as normas de segurança aplicáveis;
 
 j) Traduzir informação e documentação de suporte à investigação criminal e actuar no âmbito da interpretação.
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01

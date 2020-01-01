@@ -23,3 +23,5 @@ h) Crimes tributários de valor superior a (euro) 500 000;
 i) Crimes conexos com os referidos no n.º 1 e nas alíneas b) a e), g) e h).
 
 3 - Compete ainda à UNCC desenvolver as acções de prevenção anteriormente atribuídas pelo artigo 1.º da Lei n.º 36/94, de 29 de Setembro, à Direcção Central para o Combate à Corrupção, Fraudes e Infracções Económico Financeiras da Polícia Judiciária.
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
