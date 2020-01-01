@@ -16,13 +16,13 @@ iv) As sociedades de factoring;
 
 v) As sociedades de garantia mútua;
 
-vi) As sociedades gestoras de fundos de investimento;
+vi) [Revogada.]
 
 vii) As sociedades de desenvolvimento regional;
 
 viii) As agências de câmbios;
 
-ix) As sociedades gestoras de fundos de titularização de créditos;
+ix) [Revogada.]
 
 x) As sociedades financeiras de microcrédito;
 
@@ -46,11 +46,15 @@ l) Outras empresas que, correspondendo à definição de sociedade financeira, s
 
 2 - [Revogado.]
 
-3 - Para efeitos deste diploma, não se consideram sociedades financeiras as empresas de seguros, as sociedades gestoras de fundos de pensões e as sociedades de investimento mobiliário e imobiliário.
+3 - Para efeitos do presente diploma, não se consideram sociedades financeiras as empresas de seguros e as sociedades gestoras de fundos de pensões.
 
 4 - Rege-se por legislação especial a atividade das casas de penhores.
 
+5 - Não são sociedades financeiras as entidades reguladas no Regime Jurídico da Titularização de Créditos, aprovado pelo Decreto-Lei n.º 453/99, de 5 de novembro, na sua redação atual, no Regime Geral dos Organismos de Investimento Coletivo, aprovado em anexo à Lei n.º 16/2015, de 24 de fevereiro, na sua redação atual, e no Regime Jurídico do Capital de Risco, Empreendedorismo Social e Investimento Especializado, aprovado em anexo à Lei n.º 18/2015, de 4 de março, na sua redação atual.
+
 > Nota: [Artigo 5.º, Decreto-Lei n.º 89/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2015-67348941) A revogação do n.º 2 do presente artigo produz efeitos na data do registo definitivo dos novos estatutos da Finangeste.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 89/2015 - Diário da República n.º 104/2015, Série I de 2015-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/89-2015-67348941), em vigor a partir de 2015-06-03
 

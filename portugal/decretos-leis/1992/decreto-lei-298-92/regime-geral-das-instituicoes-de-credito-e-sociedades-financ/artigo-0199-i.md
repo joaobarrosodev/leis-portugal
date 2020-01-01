@@ -1,6 +1,6 @@
 ###### Artigo 199.º-I — Remissão
 
-1 - O disposto nos artigos 35.º-A, 42.º-A, 43.º-A, 102.º a 111.º, 116.º-AA e 116.º-AB é também aplicável às empresas de investimento, às sociedades gestoras de fundos de investimento mobiliário, às sociedades gestoras de fundos de investimento imobiliário e à tomada de participações nestas mesmas entidades.
+1 - O disposto nos artigos 35.º-A, 42.º-A, 43.º-A, 102.º a 111.º, 116.º-AA e 116.º-AB é também aplicável às empresas de investimento e à tomada de participações nestas mesmas entidades.
 
 2 - Sem prejuízo do disposto no n.º 1 do artigo 198.º, o disposto nos artigos 116.º-D a 116.º-Z e no título viii é aplicável às empresas de investimento que exerçam as atividades previstas nas alíneas c) ou f) do n.º 1 do artigo 199.º-A, com exceção do serviço de colocação sem garantia.
 
@@ -13,6 +13,8 @@
 6 - [Revogado.]
 
 7 - As empresas de investimento referidas nas alíneas a) a c) do n.º 1 do artigo 4.º-A com sede em Portugal podem prestar serviços de consultoria relativamente a depósitos estruturados, aplicando-se, com as necessárias adaptações, o disposto nos artigos 73.º a 77.º-D, 86.º-A, 86.º-B, 90.º-A, 90.º-C, 90.º-D e nos n.os 3 a 7 do artigo 115.º-A.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

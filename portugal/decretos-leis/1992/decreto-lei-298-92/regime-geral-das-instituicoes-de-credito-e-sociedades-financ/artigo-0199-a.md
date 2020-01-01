@@ -26,9 +26,11 @@ g) A gestão de sistemas de negociação multilateral ou organizado;
 
 5.º Agente vinculado: uma pessoa singular ou coletiva que, sob a responsabilidade total e incondicional de uma única instituição de crédito ou empresa de investimento em cujo nome atua, promove serviços de investimento e/ou serviços auxiliares de serviços de investimento junto de clientes ou clientes potenciais, recebe e transmite instruções ou ordens de clientes relativamente a serviços de investimento ou instrumentos financeiros, coloca instrumentos financeiros ou presta aconselhamento aos clientes ou clientes potenciais relativamente a esses instrumentos ou serviços financeiros;
 
-6.º 'Sociedade gestora de fundos de investimento mobiliário', a sociedade cuja atividade habitual consista na gestão de organismos de investimento coletivo;
+6.º [Revogado];
 
-7.º 'Sociedade gestora de fundos de investimento imobiliário', a sociedade cuja atividade habitual consista na gestão de organismos de investimento imobiliário.
+7.º [Revogado].
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

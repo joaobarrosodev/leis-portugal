@@ -26,7 +26,11 @@ d) Da prestação de serviços de pagamento, por instituições de pagamento e i
 
 e) Da prestação de serviços incluídos no objeto legal das agências de câmbio, por instituições de pagamento, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
 
-f) Da emissão de moeda eletrónica, por instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade.
+f) Da emissão de moeda eletrónica, por instituições de moeda eletrónica, de acordo com as normas legais e regulamentares que regem a respetiva atividade;
+
+g) Da concessão de crédito por organismos de investimento alternativo especializado de créditos, de acordo com as normas legais e regulamentares que regem a respetiva atividade.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 157/2014 - Diário da República n.º 206/2014, Série I de 2014-10-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/157-2014-58585556), em vigor a partir de 2014-11-23
 

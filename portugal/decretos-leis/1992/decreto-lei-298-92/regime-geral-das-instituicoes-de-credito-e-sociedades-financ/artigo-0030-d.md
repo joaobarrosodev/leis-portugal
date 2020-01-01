@@ -46,7 +46,9 @@ f) Factos praticados na qualidade de administrador, diretor ou gerente de qualqu
 
 8 - O Banco de Portugal consulta a base de dados de sanções da Autoridade Bancária Europeia para efeitos da avaliação de idoneidade.
 
-9 - Considera-se verificada a idoneidade dos membros dos órgãos de administração e fiscalização das instituições de crédito que se encontrem registados junto da Comissão do Mercado de Valores Mobiliários, da Autoridade de Supervisão de Seguros e Fundos de Pensões ou de autoridades de supervisão da União Europeia, quando esse registo esteja sujeito a exigências de controlo da idoneidade, a menos que factos supervenientes conduzam o Banco de Portugal a pronunciar-se em sentido contrário.
+9 - (Revogado.)
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 109/2017 - Diário da República n.º 227/2017, Série I de 2017-11-24](https://diariodarepublica.pt/dr/detalhe/lei/109-2017-114248651), em vigor a partir de 2017-11-25
 

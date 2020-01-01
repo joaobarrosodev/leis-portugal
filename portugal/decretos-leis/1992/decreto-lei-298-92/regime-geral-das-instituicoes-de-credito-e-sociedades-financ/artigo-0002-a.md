@@ -90,7 +90,7 @@ ii) As sociedades cuja atividade principal consista no exercício de uma ou mais
 
 iii) As instituições de pagamento;
 
-iv) As sociedades gestoras de fundos de investimento mobiliário e as sociedades gestoras de fundos de investimento imobiliário na aceção, respetivamente, dos pontos 6.º e 7.º do artigo 199.º -A;
+iv) [Revogada];
 
 aa) «Linhas de negócio estratégicas», as linhas de negócio e os serviços associados que representam o valor de uma instituição de crédito, ou do grupo do qual faça parte, nomeadamente em termos de resultados e de valor da marca;
 
@@ -145,6 +145,8 @@ jj) «Sociedades em relação de grupo», sociedades coligadas entre si nos term
 kk) «Sociedades financeiras», as empresas, com exceção das instituições de crédito, cuja atividade principal consista em exercer pelo menos uma das atividades permitidas aos bancos, com exceção da receção de depósitos ou outros fundos reembolsáveis do público, incluindo as empresas de investimento e as instituições financeiras referidas na subalínea ii) da alínea z);
 
 ll) «Sucursal», o estabelecimento de uma empresa desprovido de personalidade jurídica e que efetue diretamente, no todo ou em parte, operações inerentes à atividade da empresa de que faz parte.
+
+> Alterado pelo/a Artigo 16.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 23-A/2015 - Diário da República n.º 60/2015, 1º Suplemento, Série I de 2015-03-26](https://diariodarepublica.pt/dr/detalhe/lei/23-a-2015-66868336), em vigor a partir de 2015-03-31
 
