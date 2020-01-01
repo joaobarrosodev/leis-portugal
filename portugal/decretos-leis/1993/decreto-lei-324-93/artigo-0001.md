@@ -1,3 +1,5 @@
 ###### Artigo 1.º — Natureza
 
-A Direcção-Geral das Alfândegas, adiante designada abreviadamente DGA, é o departamento do Ministério das Finanças que tem por objectivos fundamentais estudar, propor, coordenar, executar e avaliar programas e medidas de política aduaneira, bem como os relativos ao regime fiscal dos impostos indirectos que lhe estão cometidos.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 360/99](https://diariodarepublica.pt/dr/detalhe/decreto-lei/360-1999-570293), publicado em 1999-09-16, com efeitos a partir de 2000-01-01.
