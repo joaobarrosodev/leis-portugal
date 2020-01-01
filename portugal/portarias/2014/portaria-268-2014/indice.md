@@ -25,3 +25,5 @@
 [Artigo 11.º — Designação da associação de direito privado que sucede à Casa do Douro](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)

@@ -15,3 +15,5 @@ e) Ter Estatutos que garantam princípios de equidade em direitos e deveres por 
 f) Ter a situação tributária e contributiva regularizada perante a administração fiscal e a segurança social.
 
 2- Para efeitos do disposto na alínea c) do número anterior, no caso de entidades constituídas por outras pessoas coletivas também compostas por viticultores com área de vinha explorada na RDD, a aferição do número de viticultores a considerar e da respetiva área de vinha explorada da RDD tem também em conta os associados de cada uma dessas pessoas coletivas.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 73/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824), em vigor a partir de 2020-01-01

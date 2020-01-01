@@ -13,3 +13,5 @@ Atento o manifesto interesse público em dotar a Região Demarcada do Douro (RDD
 Assim:
 
 Manda o Governo, pela Ministra da Agricultura e do Mar, ao abrigo do disposto no n.º 5 do artigo 2.º do Decreto-Lei n.º 152/2014, de 15 de outubro, o seguinte:
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 73/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824), em vigor a partir de 2020-01-01
