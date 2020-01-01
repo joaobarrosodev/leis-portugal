@@ -1,6 +1,6 @@
 #### CAPÍTULO 1
 
-| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [(^1^)](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#E0007) |
+| Ems | Da linha que une o antigo farol de Greetsiel ao molhe oeste da entrada do porto em Eemshaven em direção ao largo até à latitude 53° 30′ N e à longitude 6° 45′ E, ou seja, ligeiramente ao largo da zona de transbordo para os navios de carga seca no Alte Ems [(^1^)](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0007) |
 | --- | --- |
 | (^1^)No caso das embarcações registadas noutro porto, deve ter¬ se em conta o artigo 32.º do Tratado Ems-Dollart de 8 de abril de 1960 (BGBl. 1963 II, p. 602). |  |
 

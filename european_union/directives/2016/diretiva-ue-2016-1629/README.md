@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2016-09-16 | Diretiva (UE) 2016/1629 do Parlamento Europeu e do Conselho, de 14 de setembro de 2016 |
 | 2018-07-30 | DIRETIVA DELEGADA (UE) 2018/970 |
+| 2020-01-01 | REGULAMENTO DELEGADO (UE) 2019/1668 |

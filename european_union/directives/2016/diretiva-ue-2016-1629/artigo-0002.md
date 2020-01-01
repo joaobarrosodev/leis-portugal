@@ -28,6 +28,6 @@ ii) naveguem temporariamente em vias navegáveis interiores,
 
 — tratando-se de navios de mar não abrangidos pela Convenção SOLAS, pela Convenção Internacional das Linhas de Carga de 1966, nem pela Convenção Marpol, os certificados pertinentes e as marcas de bordo livre exigidos pela legislação dos seus Estados de bandeira;
 
-— tratando-se de embarcações de passageiros não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado relativo às regras e normas de segurança para as embarcações de passageiros emitido em conformidade com a Diretiva 2009/45/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/b6b495ac-a72a-4a87-bff5-9c942691465b.0015.02/DOC_2#E0001)); ou
+— tratando-se de embarcações de passageiros não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado relativo às regras e normas de segurança para as embarcações de passageiros emitido em conformidade com a Diretiva 2009/45/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/e0a0312e-32dc-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0001)); ou
 
 — tratando-se de embarcações de recreio não abrangidas por qualquer das convenções referidas no primeiro travessão, um certificado do Estado de bandeira que demonstre um nível adequado de segurança.
