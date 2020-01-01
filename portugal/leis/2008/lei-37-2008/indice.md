@@ -4,7 +4,11 @@
 
 ## Título I — Disposições gerais
 
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
+
 ### Capítulo I — Natureza, missão e atribuições
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 1.º — Natureza](artigo-0001.md)
 
@@ -28,6 +32,8 @@
 
 ### Capítulo II — Autoridades de polícia criminal
 
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
+
 [Artigo 11.º — Autoridades de polícia criminal](artigo-0011.md)
 
 [Artigo 12.º — Competências processuais](artigo-0012.md)
@@ -35,6 +41,8 @@
 [Artigo 13.º — Segredo de justiça e profissional](artigo-0013.md)
 
 ### Capítulo III — Direitos e deveres
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 14.º — Deveres especiais](artigo-0014.md)
 
@@ -52,13 +60,19 @@
 
 ## Título II — Estrutura, órgãos e serviços
 
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 21.º — Tipo de organização interna](artigo-0021.md)
 
 [Artigo 22.º — Estrutura](artigo-0022.md)
 
 ### Capítulo II — Órgãos e competências
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 23.º — Órgãos](artigo-0023.md)
 
@@ -69,6 +83,8 @@
 [Artigo 26.º — Conselho Superior da Polícia Judiciária](artigo-0026.md)
 
 ### Capítulo III — Serviços
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 27.º — Serviços da Direcção Nacional](artigo-0027.md)
 
@@ -81,6 +97,8 @@
 [Artigo 31.º — Unidades de suporte](artigo-0031.md)
 
 ### Capítulo IV — Direcção dos serviços
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 32.º — Directores das unidades nacionais](artigo-0032.md)
 
@@ -95,6 +113,8 @@
 [Artigo 37.º — Lugares de direcção](artigo-0037.md)
 
 ## Título III — Provimento
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 38.º — Regra geral](artigo-0038.md)
 
@@ -114,6 +134,8 @@
 
 ## Título IV — Disposições financeiras
 
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
+
 [Artigo 46.º — Receitas](artigo-0046.md)
 
 [Artigo 47.º — Despesas](artigo-0047.md)
@@ -121,6 +143,8 @@
 [Artigo 48.º — Despesas classificadas](artigo-0048.md)
 
 ## Título V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
 
 [Artigo 49.º — Direcção dos departamentos de investigação criminal](artigo-0049.md)
 

@@ -15,3 +15,5 @@ c) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou a ou
 4 - As quantias cobradas ao abrigo do disposto no número anterior são pagas à PJ de acordo com a tabela aprovada por portaria do membro do Governo responsável pela área da Justiça.
 
 5 - As receitas referidas nos n.os 2 e 3 são consignadas à realização de despesas da PJ durante a execução do orçamento do ano a que respeitam, podendo os saldos não utilizados transitar para o ano seguinte.
+
+> Revogado pelo/a Artigo 83.º do/a [Decreto-Lei n.º 137/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/137-2019-124680594), em vigor a partir de 2020-01-01
