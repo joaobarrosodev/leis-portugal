@@ -10,4 +10,6 @@ c) Quando existe um risco de perda de receitas fiscais no outro Estado-Membro.
 
 2. A troca de informações sem pedido prévio é automática, nos termos do artigo 14.º, ou espontânea, em conformidade com o artigo 15.º
 
-3. As informações são transmitidas através de formulários normalizados adoptados em conformidade com o procedimento previsto no n.º 2 do artigo 58.º
+3. As informações são transmitidas através de formulários normalizados, com exceção dos casos referidos no artigo 50.º ou em casos específicos, se as respetivas autoridades competentes considerarem mais adequado outro meio seguro e chegarem a acordo quanto à sua utilização.
+
+A Comissão adota, por meio de atos de execução, os formulários normalizados. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 58.º, n.º 2.

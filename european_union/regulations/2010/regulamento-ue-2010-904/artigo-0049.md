@@ -4,6 +4,8 @@
 
 2. Os Estados-Membros comunicam à Comissão todas as informações disponíveis relevantes para a aplicação do presente regulamento.
 
+2-A. Os Estados-Membros podem comunicar ao OLAF qualquer informação pertinente a fim de permitir que este pondere medidas adequadas em conformidade com o seu mandato. Se essa informação tiver sido recebida de outro Estado-Membro, este pode exigir que a transmissão de informações esteja sujeita ao seu acordo prévio.
+
 3. A lista dos dados estatísticos necessários para a avaliação do presente regulamento é fixada em conformidade com o procedimento previsto no n.º 2 do artigo 58.º. Os Estados-Membros comunicam esses dados à Comissão na medida em que se encontrem disponíveis e que a sua comunicação não seja susceptível de acarretar encargos administrativos injustificados.
 
 4. A fim de avaliar a eficácia do presente dispositivo de cooperação administrativa na luta contra a fraude e a evasão fiscal, os Estados-Membros podem comunicar à Comissão qualquer outra informação a que se refere o artigo 1.º

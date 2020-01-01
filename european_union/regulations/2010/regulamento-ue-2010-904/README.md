@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-10-12 | Regulamento (UE) n. ° 904/2010 do Conselho, de 7 de Outubro de 2010 |
 | 2013-07-01 | REGULAMENTO (UE) N. o 517/2013 |
+| 2020-01-01 | REGULAMENTO (UE) 2018/1541 e mais 1 ato |

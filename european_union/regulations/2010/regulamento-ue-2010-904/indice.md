@@ -72,6 +72,8 @@
 
 [Artigo 21.º](artigo-0021.md)
 
+[Artigo 21.º-A](artigo-0021-a.md)
+
 [Artigo 22.º](artigo-0022.md)
 
 [Artigo 23.º](artigo-0023.md)
@@ -90,7 +92,7 @@
 
 ## CAPÍTULO VII
 
-### PRESENÇA NOS SERVIÇOS ADMINISTRATIVOS E PARTICIPAÇÃO NOS INQUÉRITOS ADMINISTRATIVOS
+### PRESENÇA NOS SERVIÇOS ADMINISTRATIVOS E DURANTE OS INQUÉRITOS ADMINISTRATIVOS E OS INQUÉRITOS ADMINISTRATIVOS CONJUNTOS
 
 [Artigo 28.º](artigo-0028.md)
 
@@ -164,7 +166,7 @@
 
 ## CAPÍTULO XIII
 
-### RELAÇÕES COM A COMISSÃO
+### RELAÇÕES COM A COMISSÃO E DEMAIS INSTITUIÇÕES, ÓRGÃOS, ORGANISMOS E AGÊNCIAS DA UNIÃO
 
 [Artigo 49.º](artigo-0049.md)
 
@@ -206,28 +208,18 @@
 
 [Artigo 62.º](artigo-0062.md)
 
-[ANEXO I](anexo-i/anexo.md)
-
 [ANEXO II](anexo-ii/anexo.md)
 
 [ANEXO III](anexo-iii/anexo.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0001)) Parecer de 5 de Maio de 2010 (ainda não publicado no Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 393 de 30.12.2006, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0002)) Parecer de 17 de Fevereiro de 2010 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 150 de 10.6.2008, p. 28.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0003)) JO L 264 de 15.10.2003, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0004)) JO L 347 de 11.12.2006, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados (JO L 8 de 12.1.2001, p. 1).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0005)) JO L 44 de 20.2.2008, p. 23.
-
-> ([^6^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0006)) JO L 281 de 23.11.1995, p. 31.
-
-> ([^7^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^8^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0008)) JO L 393 de 30.12.2006, p. 1.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/a79195f5-7e9c-4e66-9690-ed8d8a6b0cb5.0018.02/DOC_1#src.E0009)) JO L 150 de 10.6.2008, p. 28.
+> ([^5^](http://publications.europa.eu/resource/cellar/2898c162-436c-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

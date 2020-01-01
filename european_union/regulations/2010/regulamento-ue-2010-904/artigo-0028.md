@@ -4,4 +4,12 @@
 
 2. Mediante acordo entre a autoridade requerente e a autoridade requerida e em conformidade com os termos fixados por esta última, os funcionários autorizados pela autoridade requerente podem estar presentes durante os inquéritos administrativos realizados no território do Estado-Membro requerido, tendo em vista a troca de informações a que se refere o artigo 1.º. A condução desses inquéritos administrativos é assegurada exclusivamente por funcionários da autoridade requerida. Os funcionários da autoridade requerente não devem exercer os poderes de controlo conferidos aos funcionários da autoridade requerida. No entanto, por intermediação dos funcionários da autoridade requerida e exclusivamente para efeitos de levar a cabo o inquérito administrativo, podem ter acesso às mesmas instalações e aos mesmos documentos.
 
-3. Os funcionários da autoridade requerente presentes noutro Estado-Membro nos termos dos n.^os^ 1 e 2 devem poder apresentar, a qualquer momento, um mandato escrito em que estejam indicadas a sua identidade e qualidade oficial.
+2-A. Mediante acordo entre as autoridades requerentes e a autoridade requerida e em conformidade com os termos fixados por esta última, os funcionários autorizados pelas autoridades requerentes podem participar nos inquéritos administrativos realizados no território do Estado-Membro requerido, tendo em vista a recolha e a troca de informações a que se refere o artigo 1.º. A condução desses inquéritos administrativos é assegurada conjuntamente por funcionários da autoridade requerente e da autoridade requerida, sob a orientação e de acordo com a legislação do Estado-Membro requerido. Os funcionários das autoridades requerentes têm acesso às mesmas instalações e aos mesmos documentos que os funcionários da autoridade requerida e, desde que a legislação do Estado-Membro requerido a tal autorize os seus funcionários, devem poder interrogar os sujeitos passivos.
+
+Se a legislação do Estado-Membro requerido o permitir, os funcionários dos Estados-Membros requerentes exercem os mesmos poderes de controlo que os conferidos aos funcionários do Estado-Membro requerido.
+
+Os funcionários das autoridades requerentes exercem esses poderes de controlo unicamente para efeitos de realização do inquérito administrativo.
+
+Mediante acordo entre as autoridades requerentes e a autoridade requerida e nos termos das modalidades fixadas por esta última, as autoridades participantes podem elaborar um relatório de inquérito comum.
+
+3. Os funcionários da autoridade requerente presentes noutro Estado-Membro nos termos dos n.^os^ 1, 2 e 2-A devem poder apresentar, a qualquer momento, um mandato escrito em que estejam indicadas a sua identidade e a sua qualidade oficial.
