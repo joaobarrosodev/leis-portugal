@@ -6,7 +6,7 @@ a) O imposto devido ou pago pela aquisição de bens e serviços a outros sujeit
 
 b) O imposto devido pela importação de bens;
 
-c) O imposto pago pelas aquisições de bens ou serviços abrangidas pelas alíneas e), h), i), j) e l) do n.º 1 do artigo 2.º;
+c) O imposto pago pelas aquisições de bens ou serviços abrangidas pelas alíneas e), h), i), j), l) e m) do n.º 1 do artigo 2.º;
 
 d) O imposto pago como destinatário de operações tributáveis efectuadas por sujeitos passivos estabelecidos no estrangeiro, quando estes não tenham no território nacional um representante legalmente acreditado e não tenham facturado o imposto;
 
@@ -31,6 +31,8 @@ c) Nos recibos emitidos a sujeitos passivos enquadrados no «regime de IVA de ca
 7 - Não pode deduzir-se o imposto relativo a bens imóveis afectos à empresa, na parte em que esses bens sejam destinados a uso próprio do titular da empresa, do seu pessoal ou, em geral, a fins alheios à mesma.
 
 8 - Nos casos em que a obrigação de liquidação e pagamento do imposto compete ao adquirente dos bens e serviços, apenas confere direito a dedução o imposto que for liquidado por força dessa obrigação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165/2019 - Diário da República n.º 209/2019, Série I de 2019-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2019-125815920), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 71/2013 - Diário da República n.º 104/2013, Série I de 2013-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/71-2013-513603), em vigor a partir de 2013-06-04, produz efeitos a partir de 2013-10-01
 

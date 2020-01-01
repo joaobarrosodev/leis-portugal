@@ -50,7 +50,7 @@ c) Conter a menção 'autofaturação'.
 
 12 - (Revogado.)
 
-13 - Nas situações previstas nas alíneas i), j) e l) do n.º 1 do artigo 2.º, bem como nas demais situações em que o destinatário ou adquirente for o devedor do imposto, as faturas emitidas pelo transmitente dos bens ou prestador dos serviços devem conter a expressão 'IVA - autoliquidação'.
+13 - Nas situações previstas nas alíneas i), j), l) e m) do n.º 1 do artigo 2.º, bem como nas demais situações em que o destinatário ou adquirente for o devedor do imposto, as faturas emitidas pelo transmitente dos bens ou prestador dos serviços devem conter a expressão 'IVA - autoliquidação'.
 
 14 - (Revogado.)
 
@@ -59,6 +59,8 @@ c) Conter a menção 'autofaturação'.
 16 - A indicação na fatura do número de identificação fiscal do adquirente ou destinatário não sujeito passivo é sempre obrigatória quando este o solicite.
 
 17 - A regulamentação do processamento e arquivo das faturas e documentos retificativos de faturas consta de legislação especial.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165/2019 - Diário da República n.º 209/2019, Série I de 2019-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2019-125815920), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
 

@@ -54,7 +54,7 @@ d) Da obrigação referida na alínea e), os sujeitos passivos com sede, estabel
 
 14 - Para cumprimento do disposto na alínea b) do n.º 1, as faturas podem ser elaboradas pelo próprio adquirente dos bens ou serviços ou por um terceiro, em nome e por conta do sujeito passivo.
 
-15 - Os sujeitos passivos referidos na alínea i) do n.º 1 do artigo 2.º são obrigados a emitir uma factura por cada aquisição de bens ou de serviços aí mencionados quando o respectivo transmitente ou prestador não seja um sujeito passivo, não se aplicando, nesse caso, os condicionalismos previstos no n.º 11 do artigo 36.º
+15 - Os sujeitos passivos referidos nas alíneas i) e m) do n.º 1 do artigo 2.º são obrigados a emitir uma fatura por cada aquisição de bens ou de serviços aí mencionados quando o respetivo transmitente ou prestador não seja um sujeito passivo ou se encontre sujeito a IVA pela prática de uma só operação tributável nos termos da alínea a) do n.º 1 do artigo 2.º, não se aplicando, nesses casos, os condicionalismos previstos no n.º 11 do artigo 36.º
 
 16 - Ficam dispensados de apresentar a declaração de informação contabilística e fiscal, os anexos e os mapas recapitulativos a que se referem as alíneas d), e) e f) do n.º 1, os sujeitos passivos que reúnam qualquer das seguintes condições:
 
@@ -79,6 +79,8 @@ c) Podem não ser incluídas as prestações de serviços que sejam isentas do i
 20 - A obrigação referida na alínea b) do n.º 1 pode ser cumprida mediante a emissão de outros documentos pelas pessoas coletivas de direito público, organismos sem finalidade lucrativa e instituições particulares de solidariedade social, relativamente às transmissões de bens e prestações de serviços isentas ao abrigo do artigo 9.º
 
 21 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 165/2019 - Diário da República n.º 209/2019, Série I de 2019-10-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/165-2019-125815920), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 36.º do/a [Decreto-Lei n.º 28/2019 - Diário da República n.º 33/2019, Série I de 2019-02-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-2019-119622094), em vigor a partir de 2019-02-16
 
