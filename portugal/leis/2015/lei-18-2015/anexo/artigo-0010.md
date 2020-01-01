@@ -6,7 +6,7 @@ a) A realização de operações não relacionadas com a prossecução do seu ob
 
 b) O investimento em valores mobiliários admitidos à negociação em mercado regulamentado que excedam 50 % do respetivo ativo;
 
-c) O investimento em capital de risco, por período de tempo, seguido ou interpolado, superior a 10 anos;
+c) (Revogada);
 
 d) A aquisição de direitos sobre bens imóveis, salvo dos necessários às suas instalações próprias no caso das sociedades de capital de risco e de investidores em capital de risco.
 
@@ -32,7 +32,7 @@ b) A prorrogação do tempo limite do investimento referido na alínea c) do n.�
 
 c) A manutenção em carteira pela sociedade de capital de risco dos ativos relativamente aos quais se verifique o incumprimento do limite estabelecido na alínea a) do n.º 2, por um período adicional de um ano.
 
-6 - Não se aplica o disposto na alínea c) do n.º 1 a participações em sociedades que tenham por objeto o desenvolvimento das atividades referidas no n.º 4 do artigo anterior, até ao limite de 10 % do ativo das sociedades de capital de risco e dos investidores em capital de risco.
+6 - (Revogado).
 
 7 - Os fundos de capital de risco que reúnam as características previstas no n.º 14 do artigo 7.º estão dispensados da observância do disposto nas alíneas a) e b) do n.º 2.
 
@@ -53,3 +53,5 @@ e) As que sejam integradas por membros dos órgãos sociais das entidades referi
 10 - Aplica-se, com as devidas adaptações, o disposto nos n.os 8 e 9 aos negócios efetuados pelas sociedades de capital de risco.
 
 11 - Compete à sociedade de capital de risco e à entidade gestora do fundo de capital de risco conhecer as circunstâncias e relações previstas nas alíneas a) e c) do n.º 2 e no n.º 8.
+
+> Alterado pelo/a Artigo 11.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

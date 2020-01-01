@@ -10,13 +10,13 @@ a) Certidão da Conservatória do Registo Comercial;
 
 b) A data de constituição e data prevista para o início da atividade;
 
-c) Os fundos de capital de risco e a carteira própria que a sociedade de capital de risco pretende gerir e respetivas estratégias de investimento, nos termos previstos no artigo 5.º do Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012;
+c) Os fundos de capital de risco e a carteira própria que a sociedade de capital de risco pretende gerir e respetivas estratégias de investimento, que incluam os elementos referidos nas alíneas do n.º 2 do artigo 5.º do Regulamento Delegado (UE) n.º 231/2013, da Comissão Europeia, de 19 de dezembro de 2012;
 
 d) Os estatutos;
 
 e) O lugar da sede e identificação de sucursais, agências, delegações ou outras formas locais de representação;
 
-f) O capital social subscrito e o capital social realizado;
+f) [Revogada];
 
 g) A identificação do sócio único ou dos titulares de participações qualificadas;
 
@@ -26,9 +26,9 @@ i) Regulamento interno, no caso de sociedade de capital de risco;
 
 j) Declaração de adequação e meios;
 
-k) Questionário e declaração de idoneidade de cada titular de participação qualificada e membro de órgão social, ou do sócio único, no caso dos investidores em capital de risco;
+k) Questionário e declaração de idoneidade de cada titular de participação qualificada e membro do órgão de administração e fiscalização, ou do sócio único, no caso dos investidores em capital de risco;
 
-l) Registo criminal e curriculum vitae dos titulares de participação qualificada e dos membros dos órgãos sociais, ou do sócio único, no caso dos investidores em capital de risco.
+l) Registo criminal e currículo dos titulares de participação qualificada e dos membros dos órgãos de administração e fiscalização, ou do sócio único, no caso dos investidores em capital de risco.
 
 4 - O pedido de registo dos fundos de capital de risco deve ser instruído com os seguintes elementos:
 
@@ -52,7 +52,7 @@ a) O pedido não tiver sido instruído com todos os documentos e elementos neces
 
 b) Tiverem sido prestadas falsas declarações;
 
-c) Não estiverem preenchidos os requisitos relativos à idoneidade dos membros dos órgãos sociais e dos titulares de participações qualificadas dos investidores em capital de risco e das sociedades de capital de risco.
+c) Não estiverem preenchidos os requisitos relativos à adequação dos membros dos órgãos de administração e fiscalização e dos titulares de participações qualificadas dos investidores em capital de risco e das sociedades de capital de risco.
 
 8 - Havendo fundamento para a recusa nos termos previstos no número anterior, a CMVM, antes de recusar o pedido, notifica os requerentes, dando-lhes o prazo máximo de 10 dias para suprirem a insuficiência do processo, quando apropriado, e para se pronunciarem quanto à apreciação da CMVM.
 
@@ -83,3 +83,7 @@ e) O fundo de capital de risco não se constituir no prazo de 12 meses a contar 
 16 - A comunicação referida no n.º 14 deixa de produzir efeitos nas situações previstas nas alíneas c) a e) do n.º 9.
 
 17 - As sociedades de capital de risco cujos ativos sob gestão não excedam os limiares previstos no n.º 2 do artigo 6.º podem optar por requerer a autorização prevista no título III, nos termos previstos no Regulamento de Execução (UE) n.º 447/2013 da Comissão, de 15 de maio, caso em que o regime previsto no referido título lhes será inteiramente aplicável.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

@@ -4,13 +4,15 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 2.º](artigo-0002.md)
+[Artigo 2.º — Aprovação do regime jurídico do capital de risco, do empreendedorismo social e do investimento especializado](artigo-0002.md)
 
 [Artigo 3.º — Disposições transitórias](artigo-0003.md)
 
 [Artigo 4.º — Norma revogatória](artigo-0004.md)
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
@@ -28,6 +30,14 @@
 
 [Artigo 5.º — Investimento alternativo especializado](anexo/artigo-0005.md)
 
+[Artigo 5.º-A — Autorização dos fundos de investimento de longo prazo da União Europeia com a designação 'ELTIF' sob forma societária autogeridos](anexo/artigo-0005-a.md)
+
+[Artigo 5.º-B — OIAE de créditos](anexo/artigo-0005-b.md)
+
+[Artigo 5.º-C — Operações proibidas](anexo/artigo-0005-c.md)
+
+[Artigo 5.º-D — Endividamento](anexo/artigo-0005-d.md)
+
 [Título II](anexo/titulo-ii.md)
 
 ### Capítulo I — Condições de acesso
@@ -36,7 +46,7 @@
 
 [Artigo 7.º — Registo e comunicação prévia](anexo/artigo-0007.md)
 
-[Artigo 8.º](anexo/artigo-0008.md)
+[Artigo 8.º — Administração, fiscalização e participações qualificadas](anexo/artigo-0008.md)
 
 [Artigo 9.º — Objeto social e operações autorizadas](anexo/artigo-0009.md)
 
@@ -132,11 +142,11 @@
 
 [Capítulo II](anexo/capitulo-ii.md)
 
-[Artigo 45.º](anexo/artigo-0045.md)
+[Artigo 45.º — Atividade das sociedades gestoras de fundos de capital de risco e sociedades de investimento em capital de risco](anexo/artigo-0045.md)
 
 [Artigo 46.º — Capital social e fundos próprios](anexo/artigo-0046.md)
 
-[Artigo 47.º — Idoneidade dos membros dos órgãos sociais e dos titulares de participações qualificadas](anexo/artigo-0047.md)
+[Artigo 47.º — Administração, fiscalização e participações qualificadas](anexo/artigo-0047.md)
 
 [Artigo 48.º — Autorização prévia](anexo/artigo-0048.md)
 
@@ -182,7 +192,11 @@
 
 [Artigo 65.º — Direitos e procedimentos aplicáveis](anexo/artigo-0065.md)
 
-## Título IV — Autoridade competente
+[Artigo 65.º-A — Regime jurídico dos gestores de fundos de capital de risco e de empreendedorismo social qualificados](anexo/artigo-0065-a.md)
+
+## Título IV — «Gestão e comercialização de fundos de capital de risco e de empreendedorismo social qualificados sob a designação EuVECA ou EuSEF»
+
+> Alterado pelo/a Artigo 9.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
 
 [Artigo 66.º — Registo para comercialização de EuVECA e EuSEF](anexo/artigo-0066.md)
 

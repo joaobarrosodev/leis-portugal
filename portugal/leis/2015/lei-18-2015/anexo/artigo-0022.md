@@ -6,4 +6,6 @@
 
 3 - A constituição de usufruto ou penhor sobre unidades de participação fica sujeita à forma exigida para a transmissão entre vivos das respetivas unidades de participação.
 
-4 - As unidades de participação em fundos de capital de risco devem ser nominativas.
+4 - As unidades de participação em fundos de capital de risco devem ser nominativas e escriturais.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

@@ -19,3 +19,7 @@ g) Fundos de empreendedorismo social, incluindo os fundos europeus de empreended
 h) Sociedades de investimento alternativo especializado; e
 
 i) Fundos de investimento alternativo especializado.
+
+j) Fundos de investimento de longo prazo da União Europeia com a designação 'ELTIF', autorizados nos termos do Regulamento (UE) 2015/760, do Parlamento Europeu e do Conselho, de 29 de abril de 2015.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

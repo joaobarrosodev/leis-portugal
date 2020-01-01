@@ -16,4 +16,6 @@ f) Tratar todos os participantes de organismos de investimento em capital de ris
 
 2 - Nenhum participante num organismo de investimento em capital de risco pode beneficiar de tratamento preferencial, exceto no caso de esse facto ser divulgado nos documentos constitutivos do organismo de investimento em capital de risco em causa.
 
-3 - As sociedades gestoras de fundos de capital de risco e as sociedades de investimento em capital de risco devem estabelecer políticas e práticas de remuneração, nos termos previstos no artigo 78.º do Regime Geral dos Organismos de Investimento Coletivo, aprovado pela Lei n.º 16/2015, de 24 de fevereiro.
+3 - As sociedades gestoras de fundos de capital de risco e as sociedades de investimento em capital de risco devem estabelecer políticas e práticas de remuneração, nos termos previstos no artigo 71.º-O do Regime Geral dos Organismos de Investimento Coletivo, aprovado em anexo à Lei n.º 16/2015, de 24 de fevereiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01

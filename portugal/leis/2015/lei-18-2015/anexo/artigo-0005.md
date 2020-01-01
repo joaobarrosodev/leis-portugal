@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Investimento alternativo especializado
 
-1 - Considera-se investimento alternativo especializado a aquisição por período de tempo limitado de ativos de qualquer natureza, não podendo cada ativo representar mais do que 30 % do respetivo valor líquido global.
+1 - Considera-se investimento alternativo especializado a aquisição de ativos de qualquer natureza, não podendo cada ativo representar mais do que 30 % do respetivo valor líquido global.
 
 2 - As sociedades de investimento alternativo especializado e os fundos de investimento alternativo especializado são organismos de investimento alternativo fechados que em conjunto se designam «organismos de investimento alternativo especializado».
 
@@ -18,20 +18,24 @@ c) Os limites máximos ou mínimos de investimento em função do valor líquido
 
 a) Sociedades de capital de risco;
 
-b) Entidades legalmente habilitadas a gerir organismos de investimento alternativo em valores mobiliários fechados nos termos e condições previstos no n.º 2 do artigo 65.º do Regime Geral dos Organismos de Investimento Coletivo, aprovado pela Lei n.º 16/2015, de 24 de fevereiro;
+b) [Revogada];
 
-c) Sociedades gestoras de fundos de investimento mobiliário; e
+c) Sociedades gestoras de organismos de investimento coletivo; e
 
 d) Sociedades gestoras de fundos de capital de risco.
 
-6 - Aos fundos de investimento alternativo especializado geridos pelas entidades referidas nas alíneas a) e b) do número anterior são aplicáveis as regras previstas para os fundos de capital de risco previstas no título II que não se refiram a proibições de investimento, com as especificidades previstas em regulamento da CMVM.
+6 - Aos fundos de investimento alternativo especializado geridos pelas entidades referidas na alínea a) do número anterior são aplicáveis as regras previstas para os fundos de capital de risco previstas no título II, salvo as previstas na alínea b) do n.º 1 e nas alíneas a) e b) do n.º 2 do artigo 10.º, com as especificidades previstas em regulamento da CMVM.
 
-7 - Os fundos de investimento alternativo especializado geridos pelas entidades referidas nas alíneas c) e d) do n.º 5 ficam sujeitos ao disposto no capítulo IV do título III.
+7 - Os fundos de investimento alternativo especializado geridos pelas entidades referidas nas alíneas c) e d) do n.º 5 ficam adicionalmente sujeitos ao disposto no capítulo IV do título III.
 
 8 - Às sociedades de investimento alternativo especializado são aplicáveis as regras previstas para as sociedades de investimento em capital de risco.
 
-9 - A denominação dos organismos de investimento alternativo especializado contém a expressão ou a abreviatura, respetivamente, «Sociedade de Investimento Alternativo Especializado» ou «SIAE» e «Fundo de Investimento Alternativo Especializado» ou «FIAE», ou outras que, através de regulamento da CMVM, estejam previstas para tipos de organismos de investimento alternativo especializado, as quais não podem ser usadas por outras entidades.
+9 - A denominação das sociedades de investimento alternativo especializado contém a expressão ou a abreviatura, respetivamente, 'Sociedade de Investimento Alternativo Especializado' ou 'SIAE', e a dos fundos de investimento alternativo especializado a expressão ou a abreviatura 'Fundo de Investimento Alternativo Especializado' ou 'FIAE', as quais não podem ser usadas por outras entidades.
 
-10 - A sociedade de investimento alternativo especializado que não seja autogerida pode ser gerida por sociedade gestora de fundos de investimento mobiliário, mediante contrato escrito.
+10 - As sociedades de investimento alternativo especializado heterogeridas podem ser geridas pelas entidades referidas nas alíneas c) e d) no n.º 5, mediante contrato escrito.
 
-11 - Só os organismos de investimento alternativo especializado podem integrar na sua denominação as expressões e abreviaturas referidas no n.º 9.
+11 - (Revogado.)
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

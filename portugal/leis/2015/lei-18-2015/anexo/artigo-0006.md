@@ -16,4 +16,6 @@ b) (euro) 500 000 000, quando as carteiras não incluam ativos adquiridos atrav�
 
 6 - Constitui fundamento de cancelamento de registo pela CMVM o não cumprimento do disposto no número anterior.
 
-7 - Para efeitos do disposto no presente título, a existência de uma participação qualificada e de relação de domínio e de grupo determina-se nos termos do Regime Geral dos Organismos de Investimento Coletivo, aprovado pela Lei n.º 16/2015, de 24 de fevereiro.
+7 - Para efeitos do cálculo dos limiares previstos no n.º 2 deve atender-se aos ativos geridos direta ou indiretamente através de sociedade à qual esteja ligada por uma gestão ou controlo comuns, ou por uma participação direta ou indireta significativa.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

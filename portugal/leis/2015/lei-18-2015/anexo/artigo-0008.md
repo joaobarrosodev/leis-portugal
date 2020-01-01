@@ -1,17 +1,13 @@
-###### Artigo 8.º
+###### Artigo 8.º — Administração, fiscalização e participações qualificadas
 
-Idoneidade dos membros dos órgãos sociais e dos titulares de participações qualificadas dos investidores em capital de risco e das sociedades de capital de risco
+1 - O sócio único do investidor em capital de risco, os membros dos órgãos de administração e fiscalização e os titulares de participações qualificadas de sociedades de capital de risco devem reunir condições que garantam a sua gestão sã e prudente, devendo cumprir requisitos de idoneidade e experiência.
 
-1 - O sócio único do investidor em capital de risco e os membros dos órgãos sociais e os titulares de participações qualificadas de sociedades de capital de risco devem reunir condições que garantam a sua gestão sã e prudente.
+2 - À apreciação e supervisão dos critérios de adequação referidos no n.º 1 é aplicável, com as devidas adaptações, o disposto nos artigos 71.º-T, 71.º-U e 71.º-Y do Regime Geral dos Organismos de Investimento Coletivo, aprovado em anexo à Lei n.º 16/2015, de 24 de fevereiro, na sua redação atual.
 
-2 - Na apreciação da idoneidade deve atender-se ao modo como a pessoa gere habitualmente os negócios ou exerce a profissão, em especial nos aspetos que revelem incapacidade para decidir de forma ponderada e criteriosa, ou tendência para não cumprir pontualmente as suas obrigações ou para ter comportamentos incompatíveis com a preservação da confiança do mercado.
+3 - (Revogado.)
 
-3 - Entre outras circunstâncias atendíveis, considera-se indiciador de falta de idoneidade o facto de o titular de participação qualificada ou o membro de órgão social ter sido:
+4 - (Revogado).
 
-a) Condenado em processo-crime, designadamente, pela prática de crimes contra o património, incluindo por burla, abuso de confiança e infidelidade, pelos crimes de corrupção, branqueamento de capitais, manipulação do mercado, abuso de informação ou crimes previstos no Código das Sociedades Comerciais;
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
-b) Identificado como pessoa afetada pela qualificação da insolvência como culposa, nos termos dos artigos 185.º a 191.º do Código da Insolvência e da Recuperação de Empresas;
-
-c) Condenado em processo de contraordenação intentado pela CMVM, Banco de Portugal ou Instituto de Seguros de Portugal.
-
-4 - Não é considerada idónea a pessoa que dolosamente preste declarações falsas ou inexatas sobre factos relevantes no âmbito da apreciação de idoneidade.
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

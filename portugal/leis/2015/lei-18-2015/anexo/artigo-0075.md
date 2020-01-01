@@ -70,7 +70,7 @@ g) A inobservância das regras relativas à organização interna;
 
 h) A não adoção de procedimentos de avaliação exigidos;
 
-i) O incumprimento de deveres relativos às matérias referidas no artigo 73.º não punidos como contraordenação muito grave.
+i) O incumprimento de deveres relativos às matérias referidas no artigo 74.º não punidos como contraordenação muito grave.
 
 3 - Cumulativamente com a coima e em função da gravidade da infração e da culpa do agente, podem ser aplicadas aos responsáveis por qualquer contraordenação, além das previstas no regime geral dos ilícitos de mera ordenação social, as seguintes sanções acessórias:
 
@@ -85,3 +85,5 @@ d) Publicação pela CMVM, a expensas do infrator e em locais idóneos para o cu
 e) Revogação da autorização ou cancelamento do registo necessários para o exercício de atividades de investimento em capital de risco, em empreendedorismo social ou alternativo especializado.
 
 4 - A publicação referida na alínea d) do número anterior pode ser feita na íntegra ou por extrato, conforme for decidido pela CMVM.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

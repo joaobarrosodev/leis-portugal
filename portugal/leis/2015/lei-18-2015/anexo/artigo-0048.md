@@ -1,10 +1,10 @@
 ###### Artigo 48.º — Autorização prévia
 
-1 - A constituição de sociedades gestoras de fundos de capital de risco e de sociedades de investimento em capital de risco depende de autorização prévia da CMVM.
+1 - O início da atividade de sociedades gestoras de fundos de capital de risco e a constituição de sociedades de investimento em capital de risco dependem de autorização prévia da CMVM.
 
 2 - O pedido de autorização é instruído com os seguintes elementos:
 
-a) Informações sobre as pessoas que dirigem efetivamente as atividades da sociedade e, em particular, sobre os membros dos órgãos sociais, incluindo questionário e declaração de idoneidade de cada membro, registo criminal e curriculum vitae;
+a) Informações sobre os titulares dos órgãos de administração e fiscalização da sociedade, incluindo questionário e declaração de idoneidade de cada membro, registo criminal e curriculum vitae;
 
 b) Informações sobre a identidade dos acionistas que detenham, direta ou indiretamente, participações qualificadas sejam eles pessoas singulares ou coletivas, bem como sobre o número de ações detidas, direitos de voto e a percentagem de capital correspondente, incluindo questionário e declaração de idoneidade de cada acionista, registo criminal e curriculum vitae;
 
@@ -30,12 +30,20 @@ e) As informações adicionais a que se refere o n.º 1 do artigo 221.º do Regi
 
 5 - A CMVM pode limitar o âmbito da autorização da atividade de gestão de organismos de investimento alternativo, nomeadamente no que respeita a estratégias de investimento.
 
-6 - O pedido de autorização é ainda instruído com os elementos referidos nas alíneas c), e) e f) do n.º 3 do artigo 7.º, com as adaptações necessárias caso a sociedade não esteja ainda constituída.
+6 - O pedido de autorização é ainda instruído com os elementos adicionais referidos nas alíneas a) a e) do n.º 3 do artigo 7.º, com as adaptações necessárias caso a sociedade não esteja ainda constituída.
 
 7 - A autorização depende de consulta prévia à autoridade competente do Estado membro relevante quando a sociedade seja:
 
-a) Uma filial de outra entidade gestora da União Europeia, de sociedade gestora de fundos de investimento mobiliários, de empresa de investimento, de instituição de crédito ou de empresa de seguros, autorizada nesse Estado membro;
+a) Uma filial de outra entidade gestora da União Europeia, de empresa de investimento, de instituição de crédito ou de empresa de seguros autorizada nesse Estado membro;
 
 b) Uma filial da empresa-mãe de uma entidade referida na alínea anterior;
 
-c) Uma sociedade sob o controlo das mesmas pessoas singulares ou coletivas que controlam uma outra entidade gestora da União Europeia, sociedade gestora de fundos de investimento mobiliários, empresa de investimento, instituição de crédito ou empresa de seguros, autorizada nesse Estado membro.
+c) Uma sociedade sob o controlo das mesmas pessoas singulares ou coletivas que controlam uma entidade referida na alínea a).
+
+8 - A CMVM comunica trimestralmente à Autoridade Europeia dos Valores Mobiliários e dos Mercados as autorizações concedidas ao abrigo do presente artigo, bem como a revogação dessas autorizações.
+
+9 - A CMVM pode concretizar e desenvolver por regulamento os elementos instrutórios referidos no presente artigo.
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)

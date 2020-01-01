@@ -2,7 +2,7 @@
 
 1 - Cada fundo de capital de risco é administrado por uma entidade gestora.
 
-2 - A gestão de fundos de capital de risco pode ser exercida por sociedades de capital de risco, por sociedades de desenvolvimento regional e por entidades legalmente habilitadas a gerir organismos de investimento alternativo fechados.
+2 - A gestão de fundos de capital de risco pode ser exercida por sociedades de capital de risco, por sociedades de desenvolvimento regional e por sociedades gestoras de organismos de investimento coletivo.
 
 3 - A regulamentação a que se refere o n.º 2 do artigo 67.º aplica-se a outras entidades que, em virtude de lei especial, estejam habilitadas a gerir fundos de capital de risco, exceto se estiverem submetidas a regime equivalente.
 
@@ -32,6 +32,12 @@ k) Prestar aos participantes, nomeadamente, nas respetivas assembleias, informa�
 
 5 - No exercício das competências referidas no número anterior, a entidade gestora cumpre e controla a observância das normas aplicáveis, do regulamento de gestão dos fundos de capital de risco e dos contratos celebrados no âmbito da atividade dos mesmos.
 
-6 - As entidades gestoras podem ser eleitas ou designadas e nomear membros para os órgãos sociais das sociedades em que o fundo de capital de risco por si gerido participe ou podem disponibilizar colaboradores para nelas prestarem serviços.
+6 - As entidades gestoras podem ser eleitas ou designadas e indicar pessoas para os órgãos sociais das sociedades em que o fundo de capital de risco por si gerido participe ou podem disponibilizar colaboradores para nelas prestarem serviços.
 
-7 - Os fundos de capital de risco geridos por sociedades gestoras de fundos de investimento mobiliário ficam sujeitos ao disposto no capítulo IV do título III.
+7 - Os fundos de capital de risco geridos por sociedades gestoras de organismos de investimento coletivo ficam sujeitos ao disposto no capítulo IV do título III.
+
+8 - As sociedades de desenvolvimento regional referidas no n.º 2 ficam sujeitas ao dever previsto no artigo 13.º
+
+> Alterado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
