@@ -1,9 +1,15 @@
-###### Artigo 4.º — Transparência nas políticas de preços e de condições de venda
+###### Artigo 4.º — Transparência e equilíbrio nas relações comerciais
 
-1 - Os produtores, fabricantes, importadores, distribuidores, embaladores e grossistas de bens e os prestadores de serviços são obrigados a facultar a qualquer revendedor ou utilizador tabelas de preços com as correspondentes condições de venda, quando solicitadas.
+1 - Os contratos e acordos entre empresas devem basear-se na existência de contrapartidas efetivas e proporcionais aplicáveis às suas transações comerciais de fornecimento de produtos ou de prestação de serviços.
 
-2 - As condições de venda devem referenciar, nomeadamente, os prazos de pagamento, as diferentes modalidades de descontos praticados e os respetivos escalões, sempre que não estejam abrangidos por segredo comercial.
+2 - Os produtores, fabricantes, importadores, distribuidores, embaladores e grossistas de bens e os prestadores de serviços são obrigados a possuir as tabelas de preços com as correspondentes condições de venda e facultá-las, quando solicitadas, a qualquer revendedor ou utilizador.
 
-3 - Devem ser reduzidas a escrito, sob pena de nulidade, quaisquer disposições sobre as condições em que uma empresa obtenha uma remuneração financeira ou de outra natureza dos seus fornecedores, como contrapartida da prestação de serviços específicos.
+3 - As condições de venda devem referenciar, nomeadamente, os prazos de pagamento, as diferentes modalidades de descontos praticados e os respetivos escalões, sempre que não estejam abrangidos por segredo comercial.
+
+4 - Devem ser reduzidas a escrito, sob pena de nulidade, quaisquer disposições sobre as condições em que uma empresa obtenha uma remuneração financeira ou de outra natureza dos seus fornecedores, como contrapartida da prestação de serviços específicos.
+
+5 - As tabelas de preços, condições de venda, contratos de fornecimento e quaisquer disposições reduzidas a escrito nos termos do número anterior devem ser mantidas em arquivo físico ou digital por um período de três anos e disponibilizadas à entidade fiscalizadora mediante solicitação.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 128/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2019-124283152), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 220/2015 - Diário da República n.º 197/2015, Série I de 2015-10-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/220-2015-70485721), em vigor a partir de 2015-12-08

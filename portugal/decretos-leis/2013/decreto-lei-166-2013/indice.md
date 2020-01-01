@@ -8,13 +8,15 @@
 
 [Artigo 3.º — Aplicação de preços ou de condições de venda discriminatórios](artigo-0003.md)
 
-[Artigo 4.º — Transparência nas políticas de preços e de condições de venda](artigo-0004.md)
+[Artigo 4.º — Transparência e equilíbrio nas relações comerciais](artigo-0004.md)
 
 [Artigo 5.º — Venda com prejuízo](artigo-0005.md)
 
 [Artigo 6.º — Recusa de venda de bens ou de prestação de serviços](artigo-0006.md)
 
 [Artigo 7.º — Práticas negociais abusivas](artigo-0007.md)
+
+[Artigo 7.º-A — Fiscalização, investigação e denúncia](artigo-0007-a.md)
 
 [Artigo 8.º — Medidas cautelares](artigo-0008.md)
 

@@ -29,3 +29,5 @@ j) A dificuldade anormal de venda ou a prestação por motivos de força maior, 
 k) A ocorrência de qualquer outra circunstância inerente às condições concretas da transação que, segundo os usos normais da respetiva atividade, tornaria a venda do bem ou a prestação do serviço anormalmente prejudicial para o vendedor ou para o comprador.
 
 4 - Incumbe ao vendedor a prova das causas justificativas a que se refere o número anterior.
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 128/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/128-2019-124283152), em vigor a partir de 2020-01-01
