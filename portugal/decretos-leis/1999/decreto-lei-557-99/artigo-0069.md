@@ -1,3 +1,5 @@
 ###### Artigo 69.º — Integração dos chefes e adjuntos dos chefes de finanças
 
-A integração dos chefes e adjuntos dos chefes de finanças nas respectivas escalas salariais faz-se de acordo com a regra prevista no artigo 67.º do presente diploma.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

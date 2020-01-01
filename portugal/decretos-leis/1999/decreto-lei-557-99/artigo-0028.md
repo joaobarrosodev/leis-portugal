@@ -1,5 +1,5 @@
 ###### Artigo 28.º — Categorias de acesso
 
-1 - O recrutamento para as categorias de acesso das carreiras do GAT faz-se mediante concurso interno de acesso limitado.
+(Revogado.)
 
-2 - Não podem ser admitidos ao concurso para as categorias de técnico de administração tributária assessor e de inspector tributário assessor os funcionários que não possuam os cursos superiores fixados no despacho a que se refere o n.º 5 do artigo seguinte.
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

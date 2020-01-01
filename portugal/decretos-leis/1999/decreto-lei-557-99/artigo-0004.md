@@ -1,5 +1,5 @@
 ###### Artigo 4.º — Equiparação de cargos
 
-1 - Os cargos de director de finanças de Lisboa e do Porto são equiparados a subdirector-geral.
+(Revogado.)
 
-2 - Os cargos de director de finanças e de director de finanças-adjunto são equiparados a director de serviços.
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

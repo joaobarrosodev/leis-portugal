@@ -1,3 +1,5 @@
 ###### Artigo 74.º — Contagem do tempo nas novas carreiras e categorias
 
-O tempo de serviço prestado nas carreiras, categorias e cargos antes da entrada em vigor do presente diploma é considerado para efeitos de promoção e antiguidade na carreira.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

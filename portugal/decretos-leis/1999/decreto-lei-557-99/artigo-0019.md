@@ -1,3 +1,5 @@
 ###### Artigo 19.º — Suspensão da comissão de serviço
 
-Aplica-se à suspensão da comissão de serviço do pessoal de chefia tributária o disposto sobre esta matéria no estatuto do pessoal dirigente.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

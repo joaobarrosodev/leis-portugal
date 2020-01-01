@@ -1,5 +1,5 @@
 ###### Artigo 12.º — Condicionalismos
 
-1 - Os cargos dirigentes serão exercidos em regime de substituição enquanto durar a vacatura do lugar ou a ausência ou impedimento do respectivo titular.
+(Revogado.)
 
-2 - A substituição só poderá ser autorizada quando se preveja que os condicionalismos previstos no número anterior persistam por mais de 60 dias, sem prejuízo de, em todos os casos, serem asseguradas as funções correspondentes aos referidos cargos pelo substituto legal.
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

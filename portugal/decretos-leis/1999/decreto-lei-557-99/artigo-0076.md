@@ -1,3 +1,5 @@
 ###### Artigo 76.º — Promoção
 
-Enquanto não for implementado o sistema de avaliação para efeitos de promoção do pessoal do GAT, os correspondentes concursos serão realizados com aplicação de regulamento provisório a aprovar pelo Ministro das Finanças.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

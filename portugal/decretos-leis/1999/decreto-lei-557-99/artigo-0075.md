@@ -1,3 +1,5 @@
 ###### Artigo 75.º — Subsídios
 
-Enquanto não for regulamentado o subsídio de residência e o suplemento especial para os funcionários das Regiões Autónomas, mantêm-se as disposições vigentes sobre o referido subsídio e os subsídios de residência e de isolamento atribuídos aos funcionários das Regiões Autónomas.
+(Revogado.)
+
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

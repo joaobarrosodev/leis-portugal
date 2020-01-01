@@ -1,7 +1,5 @@
 ###### Artigo 40.º — Deslocação
 
-1 - Os funcionários e agentes da DGCI podem ser deslocados, a seu pedido ou por conveniência de serviço, para o exercício de funções, a título transitório, em serviço diferente daquele em que se encontrem colocados.
+(Revogado.)
 
-2 - A deslocação por conveniência de serviço terá a duração máxima de um ano e confere o direito a ajudas de custo, nos termos da lei geral.
-
-3 - A deslocação a pedido dos funcionários e agentes não confere o direito a ajudas de custo.
+> Revogado pelo/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.
