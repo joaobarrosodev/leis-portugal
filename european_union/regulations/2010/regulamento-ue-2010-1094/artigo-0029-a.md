@@ -1,0 +1,5 @@
+###### Artigo 29.º-A — Prioridades estratégicas da União em matéria de supervisão
+
+Na sequência de um debate do Conselho de Supervisores e tendo em conta os contributos recebidos das autoridades competentes, o trabalho existente das instituições da União e as análises, os alertas e as recomendações do ESRB, a Autoridade, pelo menos de três em três anos até 31 de março, identifica até duas prioridades com relevância à escala da União, que devem refletir a evolução e as tendências futuras. As autoridades competentes têm em conta essas prioridades na elaboração dos seus programas de trabalho e notificam a Autoridade em conformidade. A Autoridade debate as atividades pertinentes das autoridades competentes no ano seguinte e elabora conclusões. A Autoridade debate o eventual seguimento a dar, que pode incluir orientações, recomendações às autoridades competentes e avaliações entre pares no respetivo domínio.
+
+As prioridades com relevância à escala da União identificadas pela Autoridade não impedem as autoridades competentes de aplicarem as suas boas práticas, de atuarem com base nas suas prioridades adicionais e tem em consideração as especificidades nacionais.

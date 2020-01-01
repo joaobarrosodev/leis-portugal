@@ -1,10 +1,10 @@
 ###### Artigo 81.º — Revisão
 
-1. Até 2 de Janeiro de 2014 e, em seguida, de três em três anos, a Comissão publica um relatório geral sobre a experiência adquirida com o funcionamento da Autoridade e com os procedimentos estabelecidos no presente regulamento. Esse relatório deve avaliar, nomeadamente:
+1. Até 31 de dezembro de 2020 e, em seguida, de três em três anos, a Comissão publica um relatório geral sobre a experiência adquirida com o funcionamento da Autoridade e com os procedimentos estabelecidos no presente regulamento. Esse relatório deve avaliar, nomeadamente:
 
-a) O grau de convergência das práticas de supervisão alcançado pelas autoridades competentes:
+a) A eficácia e o grau de convergência das práticas de supervisão alcançados pelas autoridades competentes:
 
-i) O grau de convergência da independência funcional das autoridades competentes e das normas correspondentes ao governo das empresas,
+i) a independência das autoridades competentes e o grau de convergência das normas correspondentes ao governo das sociedades;
 
 ii) O grau de imparcialidade, objectividade e autonomia da Autoridade;
 
@@ -16,7 +16,9 @@ d) O papel da Autoridade no que se refere ao risco sistémico;
 
 e) A aplicação da cláusula de salvaguarda definida no artigo 38.º;
 
-f) O desempenho do papel de mediação juridicamente vinculativo definido no artigo 19.º.
+f) O desempenho do papel de mediação juridicamente vinculativo definido no artigo 19.º;
+
+g) O funcionamento do Comité Conjunto.
 
 2. O relatório referido no n.º 1 deve também verificar:
 
@@ -35,6 +37,8 @@ f) Se são adequados os graus de responsabilização e de transparência no que 
 g) Se os recursos da Autoridade são adequados ao desempenho das suas funções;
 
 h) Se a localização da sede da Autoridade se deve manter ou se convém transferir as ESAs para uma sede única, a fim de melhorar a coordenação entre elas.
+
+2-A. Como parte do relatório geral referido no n.º 1 do presente artigo, a Comissão deve, após consultar todas as autoridades e partes interessadas pertinentes, realizar uma avaliação exaustiva da aplicação do artigo 9.º-A.
 
 3. Quanto à questão da supervisão directa das instituições ou infra-estruturas de alcance pan-europeu, e tendo em conta a evolução do mercado, a Comissão elabora um relatório anual sobre a pertinência de atribuir à Autoridade novas responsabilidades de supervisão neste domínio.
 

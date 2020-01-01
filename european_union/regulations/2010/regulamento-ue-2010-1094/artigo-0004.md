@@ -8,4 +8,4 @@ Para efeitos do presente regulamento, entende-se por:
 
 i) autoridades de supervisão na acepção da Directiva 2009/138/CE e autoridades competentes na acepção das Directivas 2003/41/CE e 2002/92/CE,
 
-ii) no que respeita às Directivas 2002/65/CE e 2005/60/CE, as autoridades competentes para assegurar o cumprimento, por parte das instituições financeiras na acepção do ponto 1, dos requisitos estabelecidos nessas directivas.
+ii) no que respeita à Diretiva 2002/65/CE, as autoridades e organismos competentes para assegurar o cumprimento dos requisitos estabelecidos nessas diretivas por parte das instituições financeiras.

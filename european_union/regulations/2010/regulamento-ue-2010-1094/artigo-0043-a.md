@@ -1,0 +1,3 @@
+###### Artigo 43.º-A — Transparência das decisões adotadas pelo Conselho de Supervisores
+
+Não obstante o artigo 70.º, num prazo de seis semanas de cada reunião do Conselho de Supervisores, a Autoridade fornece ao Parlamento Europeu pelo menos um registo completo e significativo dos trabalhos dessa reunião, que permita uma compreensão plena dos debates, incluindo uma lista anotada de decisões. Esse registo dos trabalhos não deve referir os debates no seio do Conselho de Supervisores relativos a instituições financeiras individuais, salvo disposição em contrário nos termos do artigo 75.º, n.º 3, ou dos atos legislativos referidos no artigo 1.º, n.º 2.

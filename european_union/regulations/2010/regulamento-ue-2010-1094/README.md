@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2010-12-15 | Regulamento (UE) n. o 1094/2010 do Parlamento Europeu e do Conselho, de 24 de Novembro de 2010 |
 | 2014-05-23 | Diretiva 2014/51/UE |
+| 2020-01-01 | REGULAMENTO (EU) 2019/2175 |

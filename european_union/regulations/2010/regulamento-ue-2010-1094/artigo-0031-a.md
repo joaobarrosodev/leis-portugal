@@ -1,0 +1,3 @@
+###### Artigo 31.º-A — Intercâmbio de informações sobre a idoneidade e competência
+
+A Autoridade estabelece, em conjunto com a Autoridade Europeia de Supervisão (Autoridade Bancária Europeia) e com a Autoridade Europeia de Supervisão (Autoridade Europeia dos Valores Mobiliários e dos Mercados), um sistema de intercâmbio de informação pertinente para a apreciação da idoneidade e competência dos titulares de participações qualificadas, dos diretores e dos titulares de funções essenciais nas instituições financeiras por parte das autoridades competentes, em conformidade com os atos legislativos referidos no artigo 1.º, n.º 2.

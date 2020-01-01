@@ -10,7 +10,7 @@
 
 [Artigo 2.º — Sistema Europeu de Supervisão Financeira](artigo-0002.md)
 
-[Artigo 3.º — Responsabilidade das Autoridades](artigo-0003.md)
+[Artigo 3.º — Responsabilização das Autoridades](artigo-0003.md)
 
 [Artigo 4.º — Definições](artigo-0004.md)
 
@@ -28,6 +28,8 @@
 
 [Artigo 9.º — Atribuições relacionadas com a protecção dos consumidores e as actividades financeiras](artigo-0009.md)
 
+[Artigo 9.º-A — Cartas de não intervenção](artigo-0009-a.md)
+
 [Artigo 10.º — Normas técnicas de regulamentação](artigo-0010.md)
 
 [Artigo 11.º — Exercício da delegação](artigo-0011.md)
@@ -42,7 +44,13 @@
 
 [Artigo 16.º — Orientações e recomendações](artigo-0016.md)
 
+[Artigo 16.º-A — Pareceres](artigo-0016-a.md)
+
+[Artigo 16.º-B — Perguntas e respostas](artigo-0016-b.md)
+
 [Artigo 17.º — Violação da legislação da União](artigo-0017.md)
+
+[Artigo 17.º-A — Proteção dos denunciantes](artigo-0017-a.md)
 
 [Artigo 18.º — Acção em situações de emergência](artigo-0018.md)
 
@@ -52,7 +60,9 @@
 
 [Artigo 21.º — Colégios de autoridades de supervisão](artigo-0021.md)
 
-[Artigo 22.º — Disposições gerais](artigo-0022.md)
+[Artigo 22.º](artigo-0022.md)
+
+[Disposições gerais aplicáveis aos riscos sistémicos](disposicoes-gerais-aplicaveis-aos-riscos-sistemicos.md)
 
 [Artigo 23.º — Identificação e medição do risco sistémico](artigo-0023.md)
 
@@ -68,15 +78,19 @@
 
 [Artigo 29.º — Cultura comum de supervisão](artigo-0029.md)
 
-[Artigo 30.º — Avaliação entre pares das autoridades competentes](artigo-0030.md)
+[Artigo 29.º-A — Prioridades estratégicas da União em matéria de supervisão](artigo-0029-a.md)
+
+[Artigo 30.º — Avaliações entre pares das autoridades competentes](artigo-0030.md)
 
 [Artigo 31.º — Função de coordenação](artigo-0031.md)
 
-[Artigo 32.º — Avaliação da evolução dos mercados](artigo-0032.md)
+[Artigo 31.º-A — Intercâmbio de informações sobre a idoneidade e competência](artigo-0031-a.md)
 
-[Artigo 33.º — Relações internacionais](artigo-0033.md)
+[Artigo 32.º](artigo-0032.md)
 
-[Artigo 34.º — Outras funções](artigo-0034.md)
+[Avaliação da evolução dos mercados, incluindo testes de esforço](avaliacao-da-evolucao-dos-mercados-incluindo-testes-de-esfor.md)
+
+[Artigo 33.º — Relações internacionais, incluindo a equivalência](artigo-0033.md)
 
 [Artigo 35.º — Recolha de informação](artigo-0035.md)
 
@@ -98,11 +112,13 @@
 
 [Artigo 40.º — Composição](artigo-0040.md)
 
-[Artigo 41.º — Comités e painéis internos](artigo-0041.md)
+[Artigo 41.º — Comités internos](artigo-0041.md)
 
-[Artigo 42.º — Independência](artigo-0042.md)
+[Artigo 42.º — Independência do Conselho de Supervisores](artigo-0042.md)
 
 [Artigo 43.º — Competências](artigo-0043.md)
+
+[Artigo 43.º-A — Transparência das decisões adotadas pelo Conselho de Supervisores](artigo-0043-a.md)
 
 [Artigo 44.º — Processo decisório](artigo-0044.md)
 
@@ -112,7 +128,11 @@
 
 [Artigo 45.º — Composição](artigo-0045.md)
 
-[Artigo 46.º — Independência](artigo-0046.md)
+[Artigo 45.º-A — Processo decisório](artigo-0045-a.md)
+
+[Artigo 45.º-B — Grupos de coordenação](artigo-0045-b.md)
+
+[Artigo 46.º — Independência do Conselho de Administração](artigo-0046.md)
 
 [Artigo 47.º — Competências](artigo-0047.md)
 
@@ -122,9 +142,11 @@
 
 [Artigo 48.º — Nomeação e competências](artigo-0048.md)
 
-[Artigo 49.º — Independência](artigo-0049.md)
+[Artigo 49.º](artigo-0049.md)
 
-[Artigo 50.º — Relatório](artigo-0050.md)
+[Independência do Presidente](independencia-do-presidente.md)
+
+[Artigo 49.º-A — Despesas](artigo-0049-a.md)
 
 ## SECÇÃO 4
 
@@ -166,6 +188,8 @@
 
 [Artigo 60.º — Recursos das decisões](artigo-0060.md)
 
+[Artigo 60.º-A — Atos ultra vires da Autoridade](artigo-0060-a.md)
+
 [Artigo 61.º — Recursos perante o Tribunal de Justiça da União Europeia](artigo-0061.md)
 
 ## CAPÍTULO VI
@@ -194,7 +218,7 @@
 
 [Artigo 70.º — Obrigação de sigilo profissional](artigo-0070.md)
 
-[Artigo 71.º — Protecção de dados](artigo-0071.md)
+[Artigo 71.º — Proteção de dados](artigo-0071.md)
 
 [Artigo 72.º — Acesso aos documentos](artigo-0072.md)
 
@@ -208,7 +232,7 @@
 
 ### DISPOSIÇÕES TRANSITÓRIAS E FINAIS
 
-[Artigo 76.º — Acções preparatórias](artigo-0076.md)
+[Artigo 76.º — Relações com o Comité das Autoridades Europeias de Supervisão dos Seguros e Pensões Complementares de Reforma (CAESSPCR)](artigo-0076.md)
 
 [Artigo 77.º — Disposições transitórias relativas ao pessoal](artigo-0077.md)
 
@@ -224,108 +248,32 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0001)) JO C 13 de 20.1.2010, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva (UE) 2016/97 do Parlamento Europeu e do Conselho, de 20 de janeiro de 2016, sobre a distribuição de seguros (JO L 26 de 2.2.2016, p. 19).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0002)) Parecer de 22 de Janeiro de 2010 (ainda não publicado no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0003)) Posição do Parlamento Europeu de 22 de Setembro de 2010 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 17 de Novembro de 2010.
+> ([^3^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Regulamento (UE) n.º 1093/2010 do Parlamento Europeu e do Conselho, de 24 de novembro de 2010, que cria uma Autoridade Europeia de Supervisão (Autoridade Bancária Europeia), altera a Decisão n.º 716/2009/CE e revoga a Decisão 2009/78/CE da Comissão (JO L 331 de 15.12.2010, p. 12).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0004)) JO C 40 de 7.2.2001, p. 453.
+> ([^4^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais ou de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0005)) JO C 25 E de 29.1.2004, p. 394.
+> ([^5^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Ver página 12 do presente Jornal Oficial.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0006)) JO C 175 E de 10.7.2008, p. 392.
+> ([^6^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Ver página 84 do presente Jornal Oficial.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0007)) JO C 8 E de 14.1.2010, p. 26.
+> ([^7^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à livre circulação desses dados e que revoga a Diretiva 95/46/CE (Regulamento Geral sobre a Proteção de Dados) (JO L 119 de 4.5.2016, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0008)) JO C 9 E de 15.1.2010, p. 48.
+> ([^8^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Diretiva (UE) 2019/1937 do Parlamento Europeu e do Conselho, de 23 de outubro de 2019, relativa à proteção das pessoas que denunciam violações do direito da União (JO L 305 de 26.11.2019, p. 17).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0009)) JO C 184 E de 8.7.2010, p. 214.
+> ([^9^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 56 de 4.3.1968, p. 1.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0010)) JO C 184 E de 8.7.2010, p. 292.
+> ([^10^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0011)) Ver página 1 do presente Jornal Oficial
+> ([^11^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Regulamento Delegado (UE) 2019/715 da Comissão, de 18 de dezembro de 2018, que institui o regulamento financeiro-quadro dos organismos criados ao abrigo do TFUE e do Tratado Euratom e referidos no artigo 70.º do Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho (JO L 122 de 10.5.2019, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0012)) JO L 25 de 29.1.2009, p. 23.
+> ([^12^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Regulamento (UE, Euratom) n.º 883/2013 do Parlamento Europeu e do Conselho, de 11 de setembro de 2013, relativo aos inquéritos efetuados pelo Organismo Europeu de Luta Antifraude (OLAF) e que revoga o Regulamento (CE) n.º 1073/1999 do Parlamento Europeu e do Conselho e o Regulamento (Euratom) n.º 1074/1999 do Conselho (JO L 248 de 18.9.2013, p. 1).
 
-> ([^13^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0013)) JO L 25 de 29.1.2009, p. 28.
+> ([^13^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0013)) Decisão (UE, Euratom) 2015/444 da Comissão, de 13 de março de 2015, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 72 de 17.3.2015, p. 53).
 
-> ([^14^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0014)) JO L 25 de 29.1.2009, p. 18.
+> ([^14^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0014)) Regulamento (UE) 2018/1725 do Parlamento Europeu e do Conselho, de 23 de outubro de 2018, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos e organismos da União e à livre circulação desses dados, e que revoga o Regulamento (CE) n.º 45/2001 e a Decisão n.º 1247/2002/CE (JO L 295 de 21.11.2018, p. 39).
 
-> ([^15^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0015)) Colect. 2006, página I-03771, ponto 44.
-
-> ([^16^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0016)) JO L 335 de 17.12.2009, p. 1.
-
-> ([^17^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0017)) JO L 9 de 15.1.2003, p. 3.
-
-> ([^18^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0018)) JO L 235 de 23.9.2003, p. 10.
-
-> ([^19^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0019)) JO L 35 de 11.2.2003, p. 1.
-
-> ([^20^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0020)) JO 56 de 4.4.1964, p. 878.
-
-> ([^21^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0021)) JO L 228 de 16.8.1973, p. 3.
-
-> ([^22^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0022)) JO L 228 de 16.8.1973, p. 20.
-
-> ([^23^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0023)) JO L 189 de 13.7.1976, p. 13.
-
-> ([^24^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0024)) JO L 151 de 7.6.1978, p. 25.
-
-> ([^25^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0025)) JO L 339 de 27.12.1984, p. 21.
-
-> ([^26^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0026)) JO L 185 de 4.7.1987, p. 77.
-
-> ([^27^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0027)) JO L 172 de 4.7.1988, p. 1.
-
-> ([^28^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0028)) JO L 228 de 11.8.1992, p. 1.
-
-> ([^29^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0029)) JO L 330 de 5.12.1998, p. 1.
-
-> ([^30^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0030)) JO L 110 de 20.4.2001, p. 28.
-
-> ([^31^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0031)) JO L 345 de 19.12.2002, p. 1.
-
-> ([^32^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0032)) JO L 323 de 9.12.2005, p. 1.
-
-> ([^33^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0033)) JO L 309 de 25.11.2005, p. 15.
-
-> ([^34^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0034)) JO L 271 de 9.10.2002, p. 16.
-
-> ([^35^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0035)) JO L 135 de 31.5.1994, p. 5.
-
-> ([^36^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0036)) JO L 84 de 26.3.1997, p. 22.
-
-> ([^37^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0037)) Directiva 2007/44/CE do Parlamento Europeu e do Conselho, de 5 de Setembro de 2007, que altera a Directiva 92/49/CE do Conselho e as Directivas 2002/83/CE, 2004/39/CE, 2005/68/CE e 2006/48/CE no que se refere a normas processuais e critérios para a avaliação prudencial das aquisições e dos aumentos de participações em entidades do sector financeiro (JO L 247 de 21.9.2007, p. 1).
-
-> ([^38^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0038)) JO L 87 de 31.3.2009, p. 164.
-
-> ([^39^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0039)) JO L 318 de 27.11.1998, p. 8.
-
-> ([^40^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0040)) JO C 139 de 14.6.2006, p. 1.
-
-> ([^41^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0041)) JO L 136 de 31.5.1999, p. 1.
-
-> ([^42^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0042)) JO L 136 de 31.5.1999, p. 15.
-
-> ([^43^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0043)) JO L 56 de 4.3.1968, p. 1.
-
-> ([^44^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0044)) JO L 281 de 23.11.1995, p. 31.
-
-> ([^45^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0045)) JO L 8 de 12.1.2001, p. 1.
-
-> ([^46^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0046)) JO L 145 de 31.5.2001, p. 43.
-
-> ([^47^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0047)) JO L 253 de 25.9.2009, p. 8.
-
-> ([^48^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0048)) Ver página 12 do presente Jornal Oficial.
-
-> ([^49^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0049)) Ver página 84 do presente Jornal Oficial.
-
-> ([^50^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0050)) JO L 248 de 16.9.2002, p. 1.
-
-> ([^51^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0051)) JO L 357 de 31.12.2002, p. 72.
-
-> ([^52^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0052)) JO L 317 de 3.12.2001, p. 1.
-
-> ([^53^](http://publications.europa.eu/resource/cellar/e209c3b2-083f-11e4-a7d0-01aa75ed71a1.0015.02/DOC_1#src.E0053)) JO 17 de 6.10.1958, p. 385.
+> ([^15^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0015)) JO 17 de 6.10.1958, p. 385.

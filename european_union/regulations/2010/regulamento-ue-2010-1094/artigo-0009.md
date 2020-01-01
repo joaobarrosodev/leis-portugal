@@ -2,24 +2,32 @@
 
 1. A Autoridade desempenha um papel de liderança na promoção da transparência, da simplicidade e da equidade no mercado no que se refere aos produtos e serviços financeiros destinados aos consumidores em todo o mercado interno, cabendo-lhe, nomeadamente:
 
-a) Observar, analisar e comunicar as tendências dos consumidores;
+a) Observar, analisar e comunicar as tendências dos consumidores, como a evolução dos custos e dos encargos dos serviços e produtos financeiros de retalho nos Estados-Membros;
+
+a-A) Realizar revisões temáticas aprofundadas da conduta do mercado, desenvolver um entendimento comum das práticas dos mercados a fim de identificar potenciais problemas e analisar o seu impacto;
+
+a-B) Desenvolver indicadores de risco a nível de retalho para a identificação oportuna de potenciais causas de prejuízos para os consumidores e os investidores;
 
 b) Rever e coordenar as iniciativas tomadas pelas autoridades competentes em matéria de literacia e educação no domínio financeiro;
 
 c) Desenvolver normas de formação para o sector; e
 
-d) Contribuir para o desenvolvimento de normas comuns de divulgação.
+d) Contribuir para o desenvolvimento de normas comuns de divulgação;
 
-2. A Autoridade controla as actividades financeiras novas e existentes e pode adoptar orientações e recomendações com vista a promover a segurança e solidez dos mercados e a convergência das práticas regulamentares.
+e) Contribuir para assegurar condições equitativas no mercado interno, para que os consumidores e outros utilizadores de serviços financeiros tenham um acesso equitativo a serviços e produtos financeiros; e
+
+f) Coordenar atividades de tipo «cliente-mistério» das autoridades competentes, se aplicável.
+
+2. A Autoridade monitoriza as atividades financeiras novas e existentes e pode adotar orientações e recomendações com vista a promover a segurança e solidez dos mercados e a convergência e eficácia das práticas regulamentares e de supervisão.
 
 3. A Autoridade pode igualmente formular alertas no caso de uma actividade financeira constituir uma séria ameaça para os objectivos referidos no n.º 6 do artigo 1.º.
 
-4. A Autoridade cria, como parte integrante da Autoridade, um Comité para a Inovação Financeira que reúne todas as autoridades nacionais de supervisão competentes, com vista a obter uma abordagem coordenada do tratamento regulamentar e de supervisão das actividades financeiras novas ou inovadoras e a prestar aconselhamento que a Autoridade faculta ao Parlamento Europeu, ao Conselho e à Comissão.
+4. A Autoridade cria, como parte integrante da Autoridade, um Comité para a proteção dos consumidores e a inovação financeira que reúne todas as autoridades competentes e autoridades responsáveis pela proteção dos consumidores interessadas com vista a reforçar a proteção dos consumidores e obter uma abordagem coordenada do tratamento regulamentar e de supervisão das atividades financeiras novas ou inovadoras e a prestar aconselhamento, que a Autoridade faculta ao Parlamento Europeu, ao Conselho e à Comissão. A Autoridade coopera estreitamente com o Comité Europeu para a Proteção de Dados criado pelo Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/d78e17fc-64a0-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0007)) para evitar duplicações, incoerências e incerteza jurídica em matéria de proteção de dados. A Autoridade pode também convidar autoridades nacionais responsáveis pela proteção de dados a participarem como observadores no Comité.
 
-5. A Autoridade pode proibir ou restringir temporariamente determinadas actividades financeiras que ameacem o funcionamento ordenado e a integridade dos mercados financeiros ou a estabilidade da totalidade ou de parte do sistema financeiro da União nos casos especificados e nas condições estabelecidas nos actos legislativos referidos no n.º 2 do artigo 1.º ou, se necessário, no caso de uma situação de emergência, nos termos e condições estabelecidos no artigo 18.º.
+5. A Autoridade pode proibir ou restringir temporariamente a comercialização, a distribuição ou a venda de determinados produtos, instrumentos ou atividades financeiras suscetíveis de acarretar sérios prejuízos financeiros para os clientes ou consumidores, ou que ameacem o funcionamento ordenado e a integridade dos mercados financeiros ou a estabilidade da totalidade ou de parte do sistema financeiro da União nos casos especificados e nas condições estabelecidas nos atos legislativos referidos no artigo 1.º, n.º 2, ou, se necessário, no caso de uma situação de emergência, nos termos e condições estabelecidos no artigo 18.º.
 
-A Autoridade reavalia a decisão a que se refere o primeiro parágrafo a intervalos adequados e, pelo menos, de três em três meses. Se não for renovada passado esse período de três meses, a decisão caduca automaticamente.
+A Autoridade reavalia a decisão a que se refere o primeiro parágrafo a intervalos adequados e, pelo menos, de seis em seis meses. Após um mínimo de duas renovações consecutivas, e com base numa análise adequada destinada a avaliar o impacto para o cliente ou consumidor, a Autoridade pode decidir a renovação da proibição por um ano.
 
-Os Estados-Membros podem solicitar à Autoridade que reconsidere a sua decisão. Nesse caso, a Autoridade decide, nos termos do segundo parágrafo do n.º 1 do artigo 44.º, se mantém a sua decisão.
+Os Estados-Membros podem solicitar à Autoridade que reconsidere a sua decisão. Nesse caso, a Autoridade decide, de acordo com o procedimento previsto no artigo 44.º, n.º 1, segundo parágrafo, se mantém a sua decisão.
 
-A Autoridade pode igualmente avaliar a necessidade de proibir ou restringir determinados tipos de actividades financeiras e, se necessário, informar a Comissão, a fim de facilitar a imposição de qualquer proibição ou restrição.
+A Autoridade pode igualmente avaliar a necessidade de proibir ou restringir determinados tipos de atividades ou práticas financeiras e, se necessário, informar a Comissão e as autoridades competentes, a fim de facilitar a adoção de qualquer proibição ou restrição.
