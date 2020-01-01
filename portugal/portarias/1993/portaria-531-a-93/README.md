@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-05-20 | Portaria n.º 531-A/93 |
+| 2020-01-01 | Decreto-Lei n.º 132/2019 e mais 11 atos |

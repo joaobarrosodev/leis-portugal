@@ -2,6 +2,6 @@
 
 [preambulo](preambulo.md)
 
-## ANEXO I — [(ver documento original)](https://files.diariodarepublica.pt/1s/1993/05/117b01/00020006.pdf)
+[ANEXO I — (ver documento original)](anexo-i/anexo.md)
 
 [ANEXO II — Conteúdos funcionais](anexo-ii/anexo.md)
