@@ -1,6 +1,6 @@
 ###### Artigo 37.º — Supervisão e prestação de informação
 
-1 - Compete à CMVM a fiscalização da actividade dos fundos, sem prejuízo das competências do Banco de Portugal em matéria de supervisão das sociedades gestoras.
+1 - Compete à CMVM a supervisão das sociedades gestoras e dos fundos.
 
 2 - A CMVM pode, por regulamento:
 
@@ -12,7 +12,15 @@ c) Definir a periodicidade, o modo e o conteúdo da informação a prestar à CM
 
 d) Definir os motivos e demais requisitos para a prorrogação do prazo de alienação de imóveis que integrem o ativo do fundo em resultado de dação em pagamento ou da execução de garantias reais associadas aos ativos detidos;
 
-e) Estabelecer regras relativas à liquidação e partilha dos fundos de titularização de créditos.
+e) Estabelecer regras relativas à liquidação e partilha dos fundos de titularização de créditos;
+
+f) Estabelecer requisitos prudenciais adicionais;
+
+g) Estabelecer deveres de informação e de reporte aplicáveis para efeitos de supervisão prudencial.
+
+3 - É aplicável, com as devidas adaptações, o disposto nos artigos 71.º-Q e 71.º-R do Regime Geral dos Organismos de Investimento Coletivo, aprovado em anexo à Lei n.º 16/2015, de 24 de fevereiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 

@@ -1,11 +1,9 @@
 ###### Artigo 43.º — Fundos próprios
 
-1 - Os fundos próprios das sociedades de titularização de créditos não podem ser inferiores às seguintes percentagens do valor líquido das obrigações titularizadas por si emitidas que se encontrem em circulação:
+1 - Às sociedades de titularização de créditos aplica-se o disposto no artigo 19.º
 
-a) Até (euro) 75000000 - 0,5%;
+2 - [Revogado].
 
-b) No excedente - 1(por mil).
-
-2 - A CMVM, por regulamento, fixará os elementos que podem integrar os fundos próprios das sociedades de titularização de créditos.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 82/2002 - Diário da República n.º 80/2002, Série I-A de 2002-04-05](https://diariodarepublica.pt/dr/detalhe/decreto-lei/82-2002-302958), em vigor a partir de 2002-04-10

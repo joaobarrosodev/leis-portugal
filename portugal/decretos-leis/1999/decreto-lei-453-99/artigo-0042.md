@@ -1,18 +1,12 @@
-###### Artigo 42.º — Idoneidade dos titulares de participações qualificadas
+###### Artigo 42.º — Adequação dos titulares de participações qualificadas
 
-1 - Os interessados em deter participação qualificada em sociedade de titularização de créditos devem reunir condições que garantam a gestão sã e prudente daquela sociedade.
+1 - É aplicável, com as devidas adaptações, às sociedades de titularização de créditos, o disposto no artigo 17.º-I.
 
-2 - Para os efeitos deste diploma, o conceito de participação qualificada é o definido no Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de Dezembro.
+2 - [Revogado].
 
-3 - Considera-se que as condições referidas no n.º 1 não existem quando se verifique alguma das seguintes circunstâncias:
+3 - [Revogado].
 
-a) Se o modo como a pessoa em causa gere habitualmente os seus negócios ou a natureza da sua actividade profissional revelarem propensão acentuada para a assunção de riscos excessivos;
-
-b) Se a situação económico-financeira da pessoa em causa for inadequada, em função da participação que se propõe deter;
-
-c) Se a CMVM tiver fundadas dúvidas sobre a licitude da proveniência dos fundos utilizados na aquisição da participação, ou sobre a verdadeira identidade do titular desses fundos;
-
-d) Tratando-se de pessoa singular, se se verificar relativamente a ela algum dos factos que indiciem falta de idoneidade nos termos do n.º 3 do artigo anterior.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2020-01-01
 
 > Retificado pelo/a [Declaração de Rectificação n.º 21-B/2002 - Diário da República n.º 125/2002, 4º Suplemento, Série I-A de 2002-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/21-b-2002-533808), produz efeitos a partir de 2002-04-10
 

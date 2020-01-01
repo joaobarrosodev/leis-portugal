@@ -44,7 +44,25 @@
 
 [Artigo 16.º — Sociedades gestoras](artigo-0016.md)
 
-[Artigo 17.º — Constituição](artigo-0017.md)
+[Artigo 17.º — Requisitos gerais](artigo-0017.md)
+
+[Artigo 17.º-A — Autorização](artigo-0017-a.md)
+
+[Artigo 17.º-B — Instrução do pedido de autorização](artigo-0017-b.md)
+
+[Artigo 17.º-C — Prazo de decisão](artigo-0017-c.md)
+
+[Artigo 17.º-D — Concessão e recusa de autorização](artigo-0017-d.md)
+
+[Artigo 17.º-E — Revogação e suspensão da autorização](artigo-0017-e.md)
+
+[Artigo 17.º-F — Alterações subsequentes](artigo-0017-f.md)
+
+[Artigo 17.º-G — Fusão, cisão e dissolução](artigo-0017-g.md)
+
+[Artigo 17.º-H — Adequação dos membros dos órgãos de administração e fiscalização](artigo-0017-h.md)
+
+[Artigo 17.º-I — Adequação dos titulares de participações qualificadas](artigo-0017-i.md)
 
 [Artigo 18.º — Funções da sociedade gestora](artigo-0018.md)
 
@@ -55,6 +73,12 @@
 [Artigo 21.º — Operações vedadas](artigo-0021.md)
 
 [Artigo 22.º — Substituição da sociedade gestora](artigo-0022.md)
+
+[Artigo 22.º-A — Regras de exercício](artigo-0022-a.md)
+
+[Artigo 22.º-B — Regras de organização](artigo-0022-b.md)
+
+[Artigo 22.º-C — Política de remuneração](artigo-0022-c.md)
 
 #### Secção III — Depositário
 
@@ -110,9 +134,9 @@
 
 [Artigo 40.º — Firma e capital social](artigo-0040.md)
 
-[Artigo 41.º — Idoneidade, disponibilidade e experiência profissional dos membros dos órgãos de administração e de fiscalização](artigo-0041.md)
+[Artigo 41.º — Adequação dos membros dos órgãos de administração e fiscalização](artigo-0041.md)
 
-[Artigo 42.º — Idoneidade dos titulares de participações qualificadas](artigo-0042.md)
+[Artigo 42.º — Adequação dos titulares de participações qualificadas](artigo-0042.md)
 
 [Artigo 43.º — Fundos próprios](artigo-0043.md)
 
@@ -120,7 +144,7 @@
 
 [Artigo 45.º — Transmissão de créditos](artigo-0045.md)
 
-[Artigo 46.º — Actividade](artigo-0046.md)
+[Artigo 46.º — Organização e exercício](artigo-0046.md)
 
 ##### Subsecção II — Autorização
 
