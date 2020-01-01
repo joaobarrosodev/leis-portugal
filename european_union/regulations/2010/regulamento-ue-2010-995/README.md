@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-11-12 | Regulamento (UE) n. ° 995/2010 do Parlamento Europeu e do Conselho, de 20 de Outubro de 2010 |
+| 2020-01-01 | REGULAMENTO (UE) 2019/1010 |

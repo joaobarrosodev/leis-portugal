@@ -2,11 +2,11 @@
 
 1. Os sistemas de diligência devida referidos no n.º 2 do artigo 4.º devem incluir os seguintes elementos:
 
-a) Medidas e procedimentos que proporcionem acesso às seguintes informações sobre o fornecimento pelo operador da madeira ou de produtos da madeira colocados no mercado: — uma descrição, incluindo a designação comercial e o tipo do produto, bem como o nome comum da espécie de árvore e, se for caso disso, o seu nome científico completo, — o país de extracção e, se for o caso: i) a região do país em que a madeira foi extraída, e ii) a concessão de extracção, — a quantidade (expressa em volume, peso ou número de unidades), — o nome e o endereço do fornecedor do operador, — o nome e o endereço do comerciante a que a madeira e os produtos da madeira foram fornecidos, — documentos ou outras informações que indiquem que a madeira e os produtos da madeira em causa cumprem a legislação aplicável;
+a) Medidas e procedimentos que proporcionem acesso às seguintes informações sobre o fornecimento pelo operador da madeira ou de produtos da madeira colocados no mercado:
 
 — uma descrição, incluindo a designação comercial e o tipo do produto, bem como o nome comum da espécie de árvore e, se for caso disso, o seu nome científico completo,
 
-— o país de extracção e, se for o caso: i) a região do país em que a madeira foi extraída, e ii) a concessão de extracção,
+— o país de extracção e, se for o caso:
 
 i) a região do país em que a madeira foi extraída, e
 
@@ -20,7 +20,7 @@ ii) a concessão de extracção,
 
 — documentos ou outras informações que indiquem que a madeira e os produtos da madeira em causa cumprem a legislação aplicável;
 
-b) Procedimentos de avaliação do risco que permitam ao operador analisar e avaliar o risco de colocação no mercado de madeira extraída ilegalmente ou de produtos da madeira dela derivados. Estes procedimentos devem ter em conta as informações constantes da alínea a), bem como critérios relevantes de avaliação do risco, nomeadamente: — a garantia de cumprimento da legislação aplicável, que pode incluir a certificação ou outros sistemas de verificação por terceiros que abranjam o cumprimento da legislação aplicável, — a prevalência de extracção madeireira ilegal de espécies de árvores específicas, — a prevalência de extracção ou de práticas madeireiras ilegais no país de extracção e/ou na região do país em que a madeira foi extraída, incluindo a consideração da prevalência de conflitos armados, — sanções impostas pelo Conselho de Segurança da ONU ou pelo Conselho da União Europeia à importação e exportação de madeira, — a complexidade da cadeia de abastecimento de madeira e de produtos da madeira;
+b) Procedimentos de avaliação do risco que permitam ao operador analisar e avaliar o risco de colocação no mercado de madeira extraída ilegalmente ou de produtos da madeira dela derivados.
 
 — a garantia de cumprimento da legislação aplicável, que pode incluir a certificação ou outros sistemas de verificação por terceiros que abranjam o cumprimento da legislação aplicável,
 
