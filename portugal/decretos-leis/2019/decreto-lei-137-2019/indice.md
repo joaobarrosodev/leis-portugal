@@ -216,6 +216,8 @@
 
 [Artigo 84.º — Entrada em vigor](artigo-0084.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o artigo 49.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o artigo 50.º)](anexo-ii/anexo.md)
