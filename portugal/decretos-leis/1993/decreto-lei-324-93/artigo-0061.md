@@ -1,3 +1,5 @@
 ###### Artigo 61.º — Residência oficial
 
-Os serviços onde os funcionários sejam deslocados ou deslocados temporariamente, nos termos dos artigos 55.º e 56.º, passam a constituir a sua residência oficial para efeitos de atribuição de ajudas de custo.
+(Revogado.)
+
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.

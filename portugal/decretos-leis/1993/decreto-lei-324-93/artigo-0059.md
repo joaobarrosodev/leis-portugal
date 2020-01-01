@@ -1,5 +1,5 @@
 ###### Artigo 59.º — Transporte de familiares
 
-1 - Os familiares dos funcionários têm, de igual modo, nos termos do artigo anterior, direito a transporte por conta do Estado, excepto nos casos referidos nas alíneas c) e d) do n.º 1 do mesmo artigo.
+(Revogado.)
 
-2 - Para efeitos do disposto no número anterior, consideram-se familiares o cônjuge e os parentes e afins na linha recta, bem como os irmãos menores, desde que vivam com o funcionário em comunhão de mesa e habitação e não tenham rendimentos suficientes.
+> Revogado pelo/a Artigo 50.º do/a [Decreto-Lei n.º 132/2019](https://diariodarepublica.pt/dr/detalhe/decreto-lei/132-2019-124324704), publicado em 2019-08-30.
