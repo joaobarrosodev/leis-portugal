@@ -1,4 +1,4 @@
-### I. Informações para publicação no Jornal Oficial da União Europeia ([^20^](http://publications.europa.eu/resource/cellar/77c2dd0d-a43f-4d86-a6f1-14f1f0e6a8c3.0015.02/DOC_1#E0021))
+### I. Informações para publicação no Jornal Oficial da União Europeia ([^20^](http://publications.europa.eu/resource/cellar/55edc85d-4376-11ea-b81b-01aa75ed71a1.0019.03/DOC_1#E0021))
 
 1. Nome, número de identificação (se previsto na legislação nacional), endereço postal, incluindo código NUTS, telefone, fax, correio eletrónico e endereço Internet da entidade adjudicante e, se for diferente, do serviço junto do qual podem ser obtidas informações complementares.
 

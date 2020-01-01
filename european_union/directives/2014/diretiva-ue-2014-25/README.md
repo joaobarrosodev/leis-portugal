@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-03-28 | Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014 |
 | 2016-01-01 | REGULAMENTO DELEGADO (UE) 2015/2171 |
 | 2018-01-01 | REGULAMENTO DELEGADO (UE) 2017/2364 |
+| 2020-01-01 | REGULAMENTO DELEGADO (UE) 2019/1829 |
