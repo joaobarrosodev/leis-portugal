@@ -9,7 +9,7 @@
 | Estónia | 42 % |
 | Grécia | 17 % |
 | Espanha | 13 % |
-| [▼A1](http://publications.europa.eu/resource/celex/12012J) |  |
+| [▼A1](http://publications.europa.eu/resource/celex/12012J%2FACT) |  |
 | Croácia | 26 % |
 | [▼M9](http://publications.europa.eu/resource/celex/32018L0410) ————— |  |
 | [▼M4](http://publications.europa.eu/resource/celex/32009L0029) |  |

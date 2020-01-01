@@ -1,6 +1,6 @@
 ###### Artigo 10.º — Leilão de licenças de emissão
 
-1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C da presente diretiva, e que não sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/48fe62a7-7c74-40a0-991f-9cffdfc443d5.0015.02/DOC_1#E0002)) (a «reserva de estabilização do mercado»), nem canceladas nos termos do artigo 12.º, n.º 4 da presente diretiva.
+1. A partir de 2019, os Estados-Membros procedem à venda em leilão de todas as licenças de emissão que não sejam atribuídas a título gratuito nos termos dos artigos 10.º-A e 10.º-C da presente diretiva, e que não sejam inseridas na reserva de estabilização do mercado criada pela Decisão (UE) 2015/1814 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/736b17b8-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0002)) (a «reserva de estabilização do mercado»), nem canceladas nos termos do artigo 12.º, n.º 4 da presente diretiva.
 
 A partir de 2021, e sem prejuízo de uma possível redução nos termos do artigo 10.º-A, n.º 5-A, a quota-parte de licenças de emissão a leiloar é de 57 %.
 
@@ -8,11 +8,9 @@ A partir de 2021, e sem prejuízo de uma possível redução nos termos do artig
 
 A quantidade total restante de licenças de emissão a leiloar pelos Estados-Membros é distribuída nos termos do n.º 2.
 
-1-A. Nos casos em que o volume de licenças de emissão a leiloar pelos Estados-Membros no último ano de cada período referido no [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) artigo 13.º **◄**, n.º 1, da presente diretiva, exceda em mais de 30 % o volume médio esperado de leilões para os dois primeiros anos do período seguinte, antes da aplicação do artigo 1.º, n.º 5, da Decisão (UE) 2015/1814, dois terços da diferença entre os volumes são deduzidos dos volumes de leilões no último ano do período e acrescentados, em parcelas iguais, aos volumes a leiloar pelos Estados-Membros nos dois primeiros anos do período seguinte.
+1-A. Nos casos em que o volume de licenças de emissão a leiloar pelos Estados-Membros no último ano de cada período referido no [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) artigo 13.º **◄**, da presente diretiva, exceda em mais de 30 % o volume médio esperado de leilões para os dois primeiros anos do período seguinte, antes da aplicação do artigo 1.º, n.º 5, da Decisão (UE) 2015/1814, dois terços da diferença entre os volumes são deduzidos dos volumes de leilões no último ano do período e acrescentados, em parcelas iguais, aos volumes a leiloar pelos Estados-Membros nos dois primeiros anos do período seguinte.
 
-2.
-
-A quantidade total de licenças de emissão para venda em leilão por cada Estado-Membro deve ter a seguinte composição:
+2. A quantidade total de licenças de emissão para venda em leilão por cada Estado-Membro deve ter a seguinte composição:
 
 a) [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) 90 %**◄** da quantidade total de licenças de emissão para venda em leilão são distribuídos entre os Estados-Membros em partes idênticas à quota-parte de emissões verificadas ao abrigo do [**►M9**](http://publications.europa.eu/resource/celex/32018L0410) CELE**◄** em 2005 ou a média do período de 2005 a 2007, consoante o valor mais elevado, do Estado-Membro em causa;
 
@@ -22,9 +20,7 @@ Para efeitos da alínea a), relativamente aos Estados-Membros que não participa
 
 Se necessário, as percentagens referidas na alínea b) são adaptadas proporcionalmente a fim de assegurar que a distribuição é de 10 %.
 
-3.
-
-Cabe aos Estados-Membros determinar a utilização das receitas geradas com as vendas em leilão das licenças de emissão. Pelo menos 50 % das receitas geradas com a venda em leilão das licenças de emissão referidas no n.º 2, incluindo todas as receitas das vendas em leilão referidas nas alíneas b) e c) do n.º 2, ou o valor financeiro equivalente, devem ser utilizados para um ou mais dos seguintes fins:
+3. Cabe aos Estados-Membros determinar a utilização das receitas geradas com as vendas em leilão das licenças de emissão. Pelo menos 50 % das receitas geradas com a venda em leilão das licenças de emissão referidas no n.º 2, incluindo todas as receitas das vendas em leilão referidas nas alíneas b) e c) do n.º 2, ou o valor financeiro equivalente, devem ser utilizados para um ou mais dos seguintes fins:
 
 a) Redução das emissões de gases com efeito de estufa, nomeadamente através da contribuição para o Fundo Mundial para a Eficiência Energética e as Energias Renováveis e para o Fundo de Adaptação tornado operacional pela Conferência de Poznan sobre as Alterações Climáticas (COP 14 e COP/MOP 4), adaptação aos efeitos das alterações climáticas e financiamento da investigação e desenvolvimento, bem como de projectos de demonstração para a redução das emissões e a adaptação às alterações climáticas, incluindo a participação em iniciativas no âmbito do Plano Estratégico Europeu para as Tecnologias Energéticas e das Plataformas Tecnológicas Europeias;
 
@@ -52,9 +48,7 @@ Considera-se que os Estados-Membros cumprem o disposto no presente número quand
 
 Os Estados-Membros informam a Comissão sobre a utilização das receitas e sobre as medidas aprovadas nos termos do presente número nos relatórios que apresentem ao abrigo da Decisão n.º 280/2004/CE.
 
-4.
-
-A Comissão fica habilitada a adotar atos delegados nos termos do artigo 23.º que completem a presente diretiva no que diz respeito ao calendário, à administração e a outros aspetos dos leilões, a fim de assegurar que estes se processam de forma aberta, transparente, harmonizada e não discriminatória. Para esse fim, o processo deve ser previsível, designadamente no que respeita ao calendário, à sequência dos leilões e aos volumes estimados de licenças de emissão a disponibilizar.
+4. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 23.º que completem a presente diretiva no que diz respeito ao calendário, à administração e a outros aspetos dos leilões, a fim de assegurar que estes se processam de forma aberta, transparente, harmonizada e não discriminatória. Para esse fim, o processo deve ser previsível, designadamente no que respeita ao calendário, à sequência dos leilões e aos volumes estimados de licenças de emissão a disponibilizar.
 
 Esses atos delegados asseguram que os leilões são realizados de forma a garantir que:
 
