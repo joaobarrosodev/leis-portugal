@@ -13,3 +13,5 @@ d) Remitir juros de créditos detidos.
 2 - Compete ao credor público, enquanto entidade detentora do crédito, optar por um ou mais instrumentos de recuperação de créditos previsto no número anterior, com vista à regularização das dívidas da Casa do Douro.
 
 3 - O disposto no n.º 1 prevalece sobre qualquer legislação especial.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 73/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824), em vigor a partir de 2020-01-01

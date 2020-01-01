@@ -9,3 +9,5 @@
 4 - A opção prevista no número anterior deve ser exercida individual e definitivamente, mediante declaração escrita do trabalhador.
 
 5 - A cessação do vínculo à Administração Pública dos trabalhadores que optarem pela celebração de um contrato individual de trabalho torna-se efetiva com a sua publicação na 2.ª série do Diário da República.
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 73/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824), em vigor a partir de 2020-01-01
