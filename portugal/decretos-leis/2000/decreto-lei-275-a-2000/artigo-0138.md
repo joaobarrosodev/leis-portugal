@@ -23,3 +23,5 @@ b) Nos casos de frequência obrigatória de cursos de formação inicial, pela c
 3 - Os estagiários são remunerados nos termos da tabela indiciária constante do anexo V ao presente diploma, sendo reconhecido aos que já são funcionários a faculdade de optar, a todo o tempo, pela remuneração correspondente à categoria de origem.
 
 4 - O tempo de estágio, quando seguido de provimento definitivo, é contado como prestado na carreira.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01

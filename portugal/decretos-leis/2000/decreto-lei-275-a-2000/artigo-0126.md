@@ -11,3 +11,5 @@
 5 - O estagiário a quem for aplicada a pena disciplinar de multa ou superior é excluído do estágio.
 
 6 - Os candidatos admitidos ao curso e os estagiários vinculam-se a permanecer em funções na Polícia Judiciária por um período mínimo de cinco anos após a conclusão da formação ou do estágio ou, em caso de abandono ou desistência injustificada, a indemnizar o Estado dos custos de formação, remunerações e gratificações que lhes forem imputados relativamente ao período de formação e de estágio.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01

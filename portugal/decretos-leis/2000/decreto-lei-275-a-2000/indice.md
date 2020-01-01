@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Competência](artigo-0002.md)
@@ -25,6 +27,8 @@
 [Artigo 10.º — Dever de comparência](artigo-0010.md)
 
 ### Capítulo II — Direitos e deveres
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 11.º — Autoridades de polícia criminal](artigo-0011.md)
 
@@ -48,7 +52,11 @@
 
 ### Capítulo III — Organização
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 20.º — Estrutura](artigo-0020.md)
 
@@ -64,7 +72,11 @@
 
 #### Secção II — Directoria Nacional
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 ##### Subsecção I — Composição e direcção
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 25.º — Composição](artigo-0025.md)
 
@@ -75,6 +87,8 @@
 [Artigo 28.º — Subdirectores nacionais-adjuntos](artigo-0028.md)
 
 ##### Subsecção II — Direcções centrais
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 29.º — Direcção e composição](artigo-0029.md)
 
@@ -90,6 +104,8 @@
 
 ##### Subsecção III — Departamentos centrais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 34.º — Direcção e composição](artigo-0034.md)
 
 [Artigo 35.º — Director de departamento central](artigo-0035.md)
@@ -101,6 +117,8 @@
 [Artigo 37.º-A — Departamento Central de Prevenção e Apoio Tecnológico](artigo-0037-a.md)
 
 ##### Subsecção IV — Departamentos de apoio
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 38.º — Direcção e composição](artigo-0038.md)
 
@@ -126,7 +144,11 @@
 
 ##### Subsecção V — Órgãos colegiais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 ##### Divisão I — Conselho Superior da Polícia Judiciária
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 49.º — Composição](artigo-0049.md)
 
@@ -140,6 +162,8 @@
 
 ##### Divisão II — Conselho de Coordenação Operacional
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 54.º — Composição](artigo-0054.md)
 
 [Artigo 55.º — Competência](artigo-0055.md)
@@ -148,9 +172,13 @@
 
 ##### Divisão III — Conselho administrativo
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 57.º — Conselho administrativo](artigo-0057.md)
 
 #### Secção III — Directorias
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 58.º — Direcção e composição](artigo-0058.md)
 
@@ -158,15 +186,23 @@
 
 #### Secção IV — Departamentos de investigação criminal
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 60.º — Direcção e composição](artigo-0060.md)
 
 [Artigo 61.º — Competência e articulação funcional](artigo-0061.md)
 
 ### Capítulo IV — Corpo Especial da Polícia Judiciária
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 #### Secção I — Estatuto e competências
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 ##### Subsecção I — Disposições gerais
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 62.º — Grupos de pessoal e carreiras](artigo-0062.md)
 
@@ -175,6 +211,8 @@
 [Artigo 64.º — Coadjuvação](artigo-0064.md)
 
 ##### Subsecção II — Pessoal de investigação criminal
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 65.º — Coordenador superior de investigação criminal](artigo-0065.md)
 
@@ -188,6 +226,8 @@
 
 ##### Subsecção III — Pessoal de chefia de apoio à investigação criminal
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 70.º — Chefe de área](artigo-0070.md)
 
 [Artigo 71.º — Chefe de sector](artigo-0071.md)
@@ -195,6 +235,8 @@
 [Artigo 72.º — Chefe de núcleo](artigo-0072.md)
 
 ##### Subsecção IV — Pessoal de apoio à investigação criminal
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 73.º — Especialista superior](artigo-0073.md)
 
@@ -207,6 +249,8 @@
 [Artigo 77.º — Segurança](artigo-0077.md)
 
 #### Secção II — Incompatibilidades, deveres e direitos
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 78.º — Acumulação de funções](artigo-0078.md)
 
@@ -250,13 +294,19 @@
 
 #### Secção III — Classificações
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 98.º — Classificação de serviço](artigo-0098.md)
 
 [Artigo 99.º — Classificações e efeitos](artigo-0099.md)
 
 ### Capítulo V — Provimentos
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 100.º — Concursos](artigo-0100.md)
 
@@ -284,7 +334,11 @@
 
 #### Secção II — Disposições especiais
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 ##### Subsecção I — Pessoal dirigente
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 112.º — Regra geral](artigo-0112.md)
 
@@ -299,6 +353,8 @@
 [Artigo 117.º — Directores de departamento](artigo-0117.md)
 
 ##### Subsecção II — Pessoal de investigação criminal
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 118.º — Carreira](artigo-0118.md)
 
@@ -322,6 +378,8 @@
 
 ##### Subsecção III — Pessoal de chefia de apoio à investigação criminal
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 128.º — Regra geral](artigo-0128.md)
 
 [Artigo 129.º — Chefe de área](artigo-0129.md)
@@ -331,6 +389,8 @@
 [Artigo 131.º — Chefe de núcleo](artigo-0131.md)
 
 ##### Subsecção IV — Pessoal de apoio à investigação criminal
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 132.º — Regra geral](artigo-0132.md)
 
@@ -354,9 +414,13 @@
 
 ##### Subsecção V — Pessoal operário e auxiliar
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 142.º — Pessoal operário e auxiliar](artigo-0142.md)
 
 #### Secção III — Movimentos
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 143.º — Colocação de pessoal](artigo-0143.md)
 
@@ -366,7 +430,11 @@
 
 ### Capítulo VI — Disponibilidade e aposentação
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 #### Secção I — Disponibilidade
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 146.º — Passagem à situação de disponibilidade](artigo-0146.md)
 
@@ -375,6 +443,8 @@
 [Artigo 147.º-A — Contingente em efectividade de serviço](artigo-0147-a.md)
 
 #### Secção II — Aposentação
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 148.º — Passagem à situação de aposentação](artigo-0148.md)
 
@@ -386,6 +456,8 @@
 
 ### Capítulo VII — Fiscalização e disciplina
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 [Artigo 151.º — Fiscalização](artigo-0151.md)
 
 [Artigo 152.º — Inquéritos, sindicâncias e processos disciplinares](artigo-0152.md)
@@ -393,6 +465,8 @@
 [Artigo 153.º — Regime disciplinar](artigo-0153.md)
 
 ### Capítulo VIII — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
 
 [Artigo 154.º — Pessoal dirigente e de chefia de apoio](artigo-0154.md)
 

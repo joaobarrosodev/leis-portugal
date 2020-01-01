@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-09-05 | Lei n.º 37/2008 |
 | 2009-02-13 | Decreto-Lei n.º 42/2009 |
 | 2011-01-01 | Lei n.º 55-A/2010 |
+| 2020-01-01 | Decreto-Lei n.º 138/2019 |

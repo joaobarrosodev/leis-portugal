@@ -12,4 +12,6 @@ b) De um trabalho versando um tema que estabeleça uma clara e nítida correlaç
 
 4 - O ingresso na carreira de especialista auxiliar faz-se de entre indivíduos aprovados em estágio habilitados com o 11.º ano ou equivalente e possuidores de carta de condução de veículos ligeiros.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 > Revogado pelo/a MAPA VIII do/a [Decreto-Lei n.º 121/2008 - Diário da República n.º 133/2008, Série I de 2008-07-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/121-2008-456561), em vigor a partir de 2009-01-01

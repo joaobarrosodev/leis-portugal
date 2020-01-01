@@ -13,3 +13,5 @@ a) Por ajuste directo, independentemente do valor e quando se trate de designaç
 b) Por concurso em função da estimativa do valor global dos serviços e quando se trate de prestação de serviços relativos a solicitações que venham a ocorrer durante certo período.
 
 5 - Os planos curriculares de formação e treino dos candidatos seleccionados, quando devam ter lugar, são aprovados pelo Ministro da Justiça, sob proposta do Instituto Superior de Polícia Judiciária e Ciências Criminais, ouvidos os respectivos órgãos pedagógicos.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01

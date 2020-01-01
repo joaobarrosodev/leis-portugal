@@ -31,3 +31,5 @@ b) Elaborar despachos, relatórios e pareceres;
 c) Participar em reuniões, comissões e grupos de trabalho, tendo em vista preparar a tomada de decisão superior sobre medidas de prevenção e investigação criminal ou de gestão que interessem à organização e funcionamento da Polícia Judiciária;
 
 d) Colaborar em acções de formação.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01

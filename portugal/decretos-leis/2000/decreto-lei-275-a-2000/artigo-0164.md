@@ -7,3 +7,5 @@
 3 - O tempo de serviço prestado na categoria e escalão actualmente detidos, ainda que em categoria extinta ou objecto de reclassificação, conta como globalmente prestado na carreira e escalão de transição.
 
 4 - O disposto no número anterior é aplicável aos casos em que a integração nas novas carreiras se tenha verificado, por concurso ou outro instrumento de mobilidade, em data anterior à da entrada em vigor do presente diploma.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01

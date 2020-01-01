@@ -9,3 +9,5 @@
 a) Do currículo profissional do candidato, sendo factor preferencial a anterior chefia de um departamento de investigação criminal durante pelo menos um ano e a frequência de uma acção de formação específica para chefias superiores;
 
 b) De um trabalho versando um tema que estabeleça uma clara e nítida correlação com a função de polícia criminal.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01

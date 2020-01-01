@@ -16,4 +16,6 @@
 
 8 - Quando tal se revelar apropriado, sob proposta do Ministro da Justiça, os oficiais de ligação poderão ser acreditados pelo Ministro dos Negócios Estrangeiros como adidos junto das embaixadas de Portugal no estrangeiro e utilizar a mala diplomática, com observância das regras em vigor para o uso da mesma.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 > Alterado pelo/a Artigo 182.º do/a [Lei n.º 55-A/2010 - Diário da República n.º 253/2010, 1º Suplemento, Série I de 2010-12-31](https://diariodarepublica.pt/dr/detalhe/lei/55-a-2010-344942), em vigor a partir de 2011-01-01

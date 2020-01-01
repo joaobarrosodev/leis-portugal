@@ -18,6 +18,8 @@ No decurso de revistas ou de buscas sejam apreendidos ao suspeito objectos que t
 
 3 - A todo o tempo, a autoridade judiciária titular da direcção do processo pode condicionar o exercício ou avocar as competências previstas no n.º 1, nos termos do n.º 7 do artigo 2.º da Lei n.º 21/2000, de 10 de Agosto.
 
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
+
 > Revogado pelo/a Artigo 58.º do/a [Lei n.º 37/2008 - Diário da República n.º 151/2008, Série I de 2008-08-06](https://diariodarepublica.pt/dr/detalhe/lei/37-2008-455412), em vigor a partir de 2008-09-05
 
 > Aditado pelo/a Artigo Único do/a [Lei n.º 103/2001 - Diário da República n.º 197/2001, Série I-A de 2001-08-25](https://diariodarepublica.pt/dr/detalhe/lei/103-2001-515632), em vigor a partir de 2001-08-30

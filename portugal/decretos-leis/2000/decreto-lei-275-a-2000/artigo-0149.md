@@ -9,3 +9,5 @@ b) A ajudas de custo e transportes quando chamados a participar em actos process
 2 - Os funcionários a que se refere o número anterior são titulares de cartão de identificação para reconhecimento da sua qualidade e dos direitos de que gozam, de modelo e nos termos aprovados por portaria dos Ministros das Finanças e da Justiça e do membro do Governo que tutela os transportes.
 
 3 - O disposto no presente artigo, com excepção do previsto na alínea a) do n.º 1, é aplicável aos restantes funcionários da Polícia Judiciária.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01

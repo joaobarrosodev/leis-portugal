@@ -15,3 +15,5 @@
 7 - O funcionário a quem tenha sido reconhecido o estatuto de equiparado a DFA e que seja promovido não ocupa vaga no quadro respectivo e fica na situação de supranumerário permanente, sendo a sua colocação determinada pelo director nacional, de harmonia com a sua capacidade física e as conveniências de serviço.
 
 8 - Sem prejuízo do disposto nos números precedentes e no artigo 147.º, são regulamentados por portaria do Ministro da Justiça os pressupostos, as condições e a periodicidade a observar no regime do controlo aleatório da situação individual dos funcionários relativamente à saúde física e psíquica ou em função de ocorrências funcionais do comportamento ou de eventos que devam suscitar apoio e que determinem o seu afastamento temporário das funções de investigação, do contacto com o público e a recolha das armas distribuídas.
+
+> Revogado pelo/a Artigo 105.º do/a [Decreto-Lei n.º 138/2019 - Diário da República n.º 176/2019, Série I de 2019-09-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/138-2019-124680595), em vigor a partir de 2020-01-01
