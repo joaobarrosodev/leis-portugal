@@ -30,7 +30,7 @@ i) Sociedades corretoras - (euro) 350000;
 
 j) Sociedades mediadoras do mercado monetário ou de câmbios - (euro) 50 000 ou (euro) 500 000, consoante operem exclusivamente no mercado monetário ou simultaneamente nos dois mercados;
 
-l) Sociedades gestoras de fundos de investimento mobiliário e sociedades gestoras de fundos de investimento imobiliário - (euro) 125 000;
+l) [Revogada.]
 
 m) [Revogada.]
 
@@ -55,19 +55,3 @@ v) Sociedades financeiras de crédito - (euro) 7 500 000;
 x) Caixas económicas anexas - (euro) 1 000 000.
 
 2.º A presente portaria entra imediatamente em vigor.
-
-> Alterado pelo/a [Portaria n.º 847/97 (2.ª Série) - Diário da República n.º 248/1997, Série II de 1997-10-25](https://diariodarepublica.pt/dr/detalhe/portaria/847-1997-2377009), em vigor a partir de 1997-10-30
-
-> Alterado pelo/a [Portaria n.º 102/2002 - Diário da República n.º 27/2002, Série I-B de 2002-02-01](https://diariodarepublica.pt/dr/detalhe/portaria/102-2002-276453), em vigor a partir de 2002-02-06
-
-> Alterado pelo/a [Portaria n.º 866/2002 - Diário da República n.º 169/2002, Série I-B de 2002-07-24](https://diariodarepublica.pt/dr/detalhe/portaria/866-2002-188490), em vigor a partir de 2002-07-29
-
-> Alterado pelo/a Artigo 49.º do/a [Decreto-Lei n.º 319/2002 - Diário da República n.º 300/2002, Série I-A de 2002-12-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/319-2002-391198), em vigor a partir de 2003-01-02
-
-> Alterado pelo/a [Portaria n.º 746/2009 - Diário da República n.º 134/2009, Série I de 2009-07-14](https://diariodarepublica.pt/dr/detalhe/portaria/746-2009-492411), produz efeitos a partir de 2009-06-17
-
-> Alterado pelo/a [Portaria n.º 312/2010 - Diário da República n.º 87/2010, Série II de 2010-05-05](https://diariodarepublica.pt/dr/detalhe/portaria/312-2010-2119020), em vigor a partir de 2010-05-06
-
-> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 335/2013 - Diário da República n.º 222/2013, Série I de 2013-11-15](https://diariodarepublica.pt/dr/detalhe/portaria/335-2013-504130), em vigor a partir de 2013-11-20
-
-> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 362/2015 - Diário da República n.º 202/2015, Série I de 2015-10-15](https://diariodarepublica.pt/dr/detalhe/portaria/362-2015-70693922), em vigor a partir de 2015-10-16
