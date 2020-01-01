@@ -1,6 +1,8 @@
 ###### Artigo 30.º — Documentos e indicações sujeitos a publicidade
 
-1. A obrigação de publicidade referida no artigo 29.º só abrange os seguintes atos e indicações:
+1.
+
+A obrigação de publicidade referida no artigo 29.º só abrange os seguintes atos e indicações:
 
 a) O endereço da sucursal;
 
@@ -16,6 +18,8 @@ e) A nomeação, a cessação de funções e a identidade das pessoas que têm o
 
 — enquanto representantes permanentes da sociedade quanto à atividade da sucursal, com a indicação da extensão dos respetivos poderes;
 
+f)
+
 — A dissolução da sociedade, a nomeação, a identidade e os poderes dos liquidatários, bem como o encerramento da liquidação, em conformidade com a publicidade feita pela sociedade, nos termos do artigo 14.º, alíneas h), j) e k),
 
 — um processo de insolvência, de concordata ou outro processo análogo de que a sociedade seja alvo;
@@ -24,7 +28,9 @@ g) Os documentos contabilísticos, nas condições indicadas no artigo 31.º;
 
 h) O encerramento da sucursal.
 
-2. O Estado-Membro em que a sucursal foi criada pode prever a publicidade, nos termos previstos no artigo 29.º:
+2.
+
+O Estado-Membro em que a sucursal foi criada pode prever a publicidade, nos termos previstos no artigo 29.º:
 
 a) De uma assinatura das pessoas referidas no n.º 1, alíneas e) e f), do presente artigo;
 

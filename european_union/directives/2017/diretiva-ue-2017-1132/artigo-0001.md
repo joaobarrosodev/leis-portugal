@@ -12,6 +12,6 @@ A presente diretiva estabelece medidas relativas ao seguinte:
 
 — fusão das sociedades anónimas;
 
-— fusões transfronteiriças das sociedades de responsabilidade limitada;
+— transformações transfronteiriças, fusões transfronteiriças e cisões transfronteiriças das sociedades de responsabilidade limitada,
 
 — cisões de sociedades anónimas.

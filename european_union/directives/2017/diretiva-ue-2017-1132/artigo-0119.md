@@ -14,4 +14,6 @@ a) Uma ou mais sociedades, sendo dissolvidas sem liquidação, transferem todos 
 
 b) Duas ou mais sociedades, sendo dissolvidas sem liquidação, transferem todos os seus ativos e passivos para uma sociedade que constituem — a nova sociedade — mediante a atribuição aos respetivos sócios de ações ou títulos representativos do capital social desta nova sociedade e, se aplicável, de uma quantia em dinheiro não superior a 10 % do valor nominal ou, na ausência de valor nominal, do valor contabilístico dessas ações ou títulos;
 
-c) Uma sociedade, sendo dissolvida sem liquidação, transfere todos os seus ativos e passivos para a sociedade detentora da totalidade das ações ou outros títulos representativos do seu capital social.
+c) Uma sociedade, sendo dissolvida sem liquidação, transfere todos os seus ativos e passivos para a sociedade detentora da totalidade das ações ou outros títulos representativos do seu capital social. [**►M3**](http://publications.europa.eu/resource/celex/32019L2121) títulos;**◄**
+
+d) Uma ou mais sociedades, ao serem dissolvidas sem liquidação, transferem todo o seu património ativo e passivo para outra sociedade já existente, a sociedade incorporante, sem a emissão de novas participações sociais por esta última, desde que uma pessoa detenha, direta ou indiretamente, a totalidade das participações sociais das sociedades objeto de fusão ou os sócios das sociedades objeto de fusão detenham os seus títulos e participações sociais na mesma proporção em todas as sociedades objeto de fusão.

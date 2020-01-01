@@ -22,6 +22,8 @@ h) A nomeação, a cessação de funções e a identidade das pessoas que têm o
 
 — enquanto representantes permanentes da sociedade para a atividade da sucursal.
 
+i)
+
 — A dissolução da sociedade e a nomeação, a identidade e os poderes dos liquidatários, bem como o encerramento da liquidação,
 
 — um processo de insolvência, de concordata ou outro processo análogo de que a sociedade seja alvo;

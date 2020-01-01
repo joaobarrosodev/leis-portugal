@@ -6,4 +6,20 @@
 
 3. O presente capítulo não é aplicável às fusões transfronteiriças que envolvam uma sociedade cujo objeto seja o investimento coletivo de capitais obtidos junto do público, cujo funcionamento esteja sujeito ao princípio da diversificação dos riscos e cujas participações sejam, a pedido dos acionistas, reembolsadas ou resgatadas, direta ou indiretamente, a partir dos elementos do ativo dessa sociedade. É equiparado a tais resgates ou reembolsos o facto de essa sociedade atuar por forma a que o valor em bolsa das suas unidades de participação não se desvie sensivelmente do seu valor líquido.
 
-4. Os Estados-Membros asseguram que o presente capítulo não se aplique à empresa ou às empresas que sejam objeto da aplicação dos instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE.
+4.
+
+Os Estados-Membros asseguram que o presente capítulo não se aplique às sociedades em qualquer das seguintes circunstâncias:
+
+a) A sociedade está em liquidação e começou a distribuir ativos aos seus sócios;
+
+b) A sociedade é objeto de instrumentos, poderes e mecanismos de resolução previstos no título IV da Diretiva 2014/59/UE.
+
+5.
+
+Os Estados-Membros podem decidir não aplicar o presente capítulo a sociedades:
+
+a) Sujeitas a processos de insolvência ou regimes de reestruturação preventiva;
+
+b) Sujeitas a processos de liquidação diferentes dos contemplados no n.º 4, alínea a); ou
+
+c) Sujeitas a medidas de prevenção de crises na aceção do artigo 2.º, n.º 1, ponto 101, da Diretiva 2014/59/UE.

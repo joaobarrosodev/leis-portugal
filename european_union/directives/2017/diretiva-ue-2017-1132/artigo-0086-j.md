@@ -1,0 +1,13 @@
+###### Artigo 86.º-J — Proteção dos credores
+
+1. Os Estados-Membros estabelecem um sistema adequado de proteção dos interesses dos credores relativamente aos créditos anteriores à publicação do projeto de transformação transfronteiriça que ainda não estejam vencidos à data da publicação.
+
+Os Estados Membros asseguram que os credores insatisfeitos com as garantias oferecidas no projeto de transformação transfronteiriça, tal como previsto no artigo 86.º-D, alínea f), possam requerer à autoridade administrativa ou judicial competente, no prazo de três meses a contar da publicação do projeto de transformação transfronteiriça a que se refere o artigo 86.º-G, a obtenção de garantias adequadas, desde que esses credores possam demonstrar, de maneira credível, que a transformação transfronteiriça compromete a satisfação dos seus créditos e que a sociedade não lhes forneceu garantias adequadas.
+
+Os Estados-Membros asseguram que as garantias estejam sujeitas à condição de a transformação transfronteiriça produzir efeitos, nos termos do artigo 86.º-Q.
+
+2. Os Estados-Membros podem determinar que o órgão de administração ou de direção da sociedade apresente uma declaração que reflita com exatidão a sua situação financeira corrente a uma data que não pode ser anterior a um mês a contar da data da publicação dessa declaração. Da declaração deve constar que, com base nas informações de que dispõe à data da declaração, e após ter efetuado diligências razoáveis, o órgão de administração ou de direção da sociedade não tem conhecimento de qualquer razão pela qual a sociedade possa ser incapaz de cumprir, após o início da produção de efeitos da transformação, as obrigações que sobre ela impendam, na data em que sejam exigíveis. A declaração deve ser publicada juntamente com o projeto de transformação transfronteiriça, nos termos do artigo 86.º-G.
+
+3. O disposto nos n.^os^ 1 e 2 não prejudica a aplicação do direito do Estado-Membro de partida em matéria de cumprimento ou de garantia das obrigações pecuniárias ou não pecuniárias devidas a organismos públicos.
+
+4. Os Estados-Membros asseguram que os credores cujos créditos sejam anteriores à data de publicação do projeto de transformação transfronteiriça também possam intentar uma ação contra a sociedade no Estado-Membro de partida, no prazo de dois anos a contar da data em que a transformação começou a produzir efeitos, sem prejuízo das regras em matéria de competência decorrentes do direito da União ou do direito nacional ou de um acordo contratual. A opção de intentar uma tal ação é complementar a outras regras relativas à escolha do foro aplicáveis por força do direito da União.

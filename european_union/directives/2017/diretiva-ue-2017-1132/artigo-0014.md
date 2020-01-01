@@ -16,7 +16,7 @@ ii) participam na administração, na vigilância ou na fiscalização da socied
 
 e) Uma vez por ano, pelo menos, o montante do capital subscrito, nos casos em que o ato constitutivo ou os estatutos mencionarem um capital autorizado, salvo se o aumento do capital subscrito acarretar uma alteração dos estatutos;
 
-f) Os documentos contabilísticos de cada exercício, que devem ser publicados em conformidade com as Diretivas 86/635/CEE ([^2^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0002)) e 91/674/CEE ([^3^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0003)) do Conselho e a Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0004));
+f) Os documentos contabilísticos de cada exercício, que devem ser publicados em conformidade com as Diretivas 86/635/CEE ([^2^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#E0002)) e 91/674/CEE ([^3^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#E0003)) do Conselho e a Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#E0004));
 
 g) Qualquer transferência da sede social;
 

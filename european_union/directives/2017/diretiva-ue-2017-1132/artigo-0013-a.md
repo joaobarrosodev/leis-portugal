@@ -2,7 +2,7 @@
 
 Para efeitos do presente capítulo, entende-se por:
 
-1) «Meio de identificação eletrónica», um meio de identificação eletrónica como definido no artigo 3.º, ponto 2), do Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#E0001));
+1) «Meio de identificação eletrónica», um meio de identificação eletrónica como definido no artigo 3.º, ponto 2), do Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#E0001));
 
 2) «Sistema de identificação eletrónica», um sistema de identificação eletrónica como definido no artigo 3.º, ponto 4), do Regulamento (UE) n.º 910/2014;
 

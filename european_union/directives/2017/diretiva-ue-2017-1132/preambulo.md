@@ -42,7 +42,9 @@ Secção 5 Regras relativas ao aumento e à redução do capital
 
 Secção 6 Normas de aplicação e de execução
 
-TÍTULO II FUSÃO E CISÃO DE SOCIEDADES DE RESPONSABILIDADE LIMITADA
+TÍTULO II TRANSFORMAÇÃO, FUSÃO E CISÃO DE SOCIEDADES DE RESPONSABILIDADE LIMITADA
+
+Capítulo -I Transformações transfronteiriças
 
 Capítulo I Fusão de sociedades anónimas
 
@@ -71,5 +73,7 @@ Secção 4 Cisões sujeitas ao controlo de uma autoridade judicial
 Secção 5 Outras operações equiparadas à cisão
 
 Secção 6 Normas de aplicação
+
+Capítulo IV Cisões transfronteiriças de sociedades de responsabilidade limitada
 
 TÍTULO III DISPOSIÇÕES FINAIS

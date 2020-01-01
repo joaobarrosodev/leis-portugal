@@ -276,7 +276,51 @@
 
 ## TÍTULO II
 
-### FUSÃO E CISÃO DE SOCIEDADES DE RESPONSABILIDADE LIMITADA
+### TRANSFORMAÇÃO, FUSÃO E CISÃO DE SOCIEDADES DE RESPONSABILIDADE LIMITADA
+
+## CAPÍTULO -I
+
+### Transformações transfronteiriças
+
+[Artigo 86.º-A — Âmbito de aplicação](artigo-0086-a.md)
+
+[Artigo 86.º-B — Definições](artigo-0086-b.md)
+
+[Artigo 86.º-C — Procedimentos e formalidades](artigo-0086-c.md)
+
+[Artigo 86.º-D — Projetos de transformações transfronteiriças](artigo-0086-d.md)
+
+[Artigo 86.º-E — Relatório do órgão de administração ou de direção destinado aos sócios e aos trabalhadores](artigo-0086-e.md)
+
+[Artigo 86.º-F — Relatório de perito independente](artigo-0086-f.md)
+
+[Artigo 86.º-G — Publicidade](artigo-0086-g.md)
+
+[Artigo 86.º-H — Aprovação pela assembleia geral](artigo-0086-h.md)
+
+[Artigo 86.º-I — Proteção dos sócios](artigo-0086-i.md)
+
+[Artigo 86.º-J — Proteção dos credores](artigo-0086-j.md)
+
+[Artigo 86.º-K — Informação e consulta dos trabalhadores](artigo-0086-k.md)
+
+[Artigo 86.º-L — Participação dos trabalhadores](artigo-0086-l.md)
+
+[Artigo 86.º-M — Certificado prévio à transformação](artigo-0086-m.md)
+
+[Artigo 86.º-N — Transmissão do certificado prévio à transformação](artigo-0086-n.md)
+
+[Artigo 86.º-O — Fiscalização da legalidade da transformação transfronteiriça pelo Estado-Membro de destino](artigo-0086-o.md)
+
+[Artigo 86.º-P — Registo](artigo-0086-p.md)
+
+[Artigo 86.º-Q — Data em que a transformação transfronteiriça produz efeitos](artigo-0086-q.md)
+
+[Artigo 86.º-R — Consequências de uma transformação transfronteiriça](artigo-0086-r.md)
+
+[Artigo 86.º-S — Peritos independentes](artigo-0086-s.md)
+
+[Artigo 86.º-T — Validade](artigo-0086-t.md)
 
 ## CAPÍTULO I
 
@@ -378,15 +422,23 @@
 
 [Artigo 122.º — Projetos comuns de fusões transfronteiriças](artigo-0122.md)
 
-[Artigo 123.º — Publicação](artigo-0123.md)
+[Artigo 123.º — Publicidade](artigo-0123.md)
 
-[Artigo 124.º — Relatório dos órgãos de direção ou de administração](artigo-0124.md)
+[Artigo 124.º — Relatório do órgão de administração ou de direção destinado aos sócios e aos trabalhadores](artigo-0124.md)
 
 [Artigo 125.º — Relatório de peritos independentes](artigo-0125.md)
 
 [Artigo 126.º — Aprovação pela assembleia geral](artigo-0126.md)
 
+[Artigo 126.º-A — Proteção dos sócios](artigo-0126-a.md)
+
+[Artigo 126.º-B — Proteção dos credores](artigo-0126-b.md)
+
+[Artigo 126.º-C — Informação e consulta dos trabalhadores](artigo-0126-c.md)
+
 [Artigo 127.º — Certificado prévio à fusão](artigo-0127.md)
+
+[Artigo 127.º-A — Transmissão do certificado prévio à fusão](artigo-0127-a.md)
 
 [Artigo 128.º — Fiscalização da legalidade da fusão transfronteiriça](artigo-0128.md)
 
@@ -399,6 +451,8 @@
 [Artigo 132.º — Formalidades simplificadas](artigo-0132.md)
 
 [Artigo 133.º — Participação dos trabalhadores](artigo-0133.md)
+
+[Artigo 133.º-A — Peritos independentes](artigo-0133-a.md)
 
 [Artigo 134.º — Validade](artigo-0134.md)
 
@@ -482,6 +536,52 @@
 
 [Artigo 160.º — Disposições transitórias](artigo-0160.md)
 
+## CAPÍTULO IV
+
+### Cisões transfronteiriças de sociedades de responsabilidade limitada
+
+[Artigo 160.º-A — Âmbito de aplicação](artigo-0160-a.md)
+
+[Artigo 160.º-B — Definições](artigo-0160-b.md)
+
+[Artigo 160.º-C — Procedimentos e formalidades](artigo-0160-c.md)
+
+[Artigo 160.º-D — Projetos de cisões transfronteiriças](artigo-0160-d.md)
+
+[Artigo 160.º-E — Relatório do órgão de administração ou de direção destinado aos sócios e aos trabalhadores](artigo-0160-e.md)
+
+[Artigo 160.º-F — Relatório de perito independente](artigo-0160-f.md)
+
+[Artigo 160.º-G — Publicidade](artigo-0160-g.md)
+
+[Artigo 160.º-H — Aprovação pela assembleia geral](artigo-0160-h.md)
+
+[Artigo 160.º-I — Proteção dos sócios](artigo-0160-i.md)
+
+[Artigo 160.º-J — Proteção dos credores](artigo-0160-j.md)
+
+[Artigo 160.º-K — Informação e consulta dos trabalhadores](artigo-0160-k.md)
+
+[Artigo 160.º-L — Participação dos trabalhadores](artigo-0160-l.md)
+
+[Artigo 160.º-M — Certificado prévio à cisão](artigo-0160-m.md)
+
+[Artigo 160.º-N — Transmissão do certificado prévio à cisão](artigo-0160-n.md)
+
+[Artigo 160.º-O — Fiscalização da legalidade da cisão transfronteiriça](artigo-0160-o.md)
+
+[Artigo 160.º-P — Registo](artigo-0160-p.md)
+
+[Artigo 160.º-Q — Data em que a cisão transfronteiriça produz efeitos](artigo-0160-q.md)
+
+[Artigo 160.º-R — Consequências de uma cisão transfronteiriça](artigo-0160-r.md)
+
+[Artigo 160.º-S — Formalidades simplificadas](artigo-0160-s.md)
+
+[Artigo 160.º-T — Peritos independentes](artigo-0160-t.md)
+
+[Artigo 160.º-U — Validade](artigo-0160-u.md)
+
 ## TÍTULO III
 
 ### DISPOSIÇÕES FINAIS
@@ -510,7 +610,7 @@
 
 ## ANEXO II
 
-[TIPOS DE SOCIEDADES REFERIDOS NO ARTIGO 7.º, N.º 1, NO ARTIGO 13.º, NO ARTIGO 29.º, N.º 1, NO ARTIGO 36.º, N.º 1, NO ARTIGO 67.º, N.º 1, E NO ARTIGO 119, N.º 1.º, ALÍNEA a)](anexo-ii/tipos-de-sociedades-referidos-no-artigo-7-o-n-o-1-no-artigo.md)
+[TIPOS DE SOCIEDADE REFERIDOS NO ARTIGO 7.º, N.º 1, NO ARTIGO 13.º, NO ARTIGO 29.º, N.º 1, NO ARTIGO 36.º, N.º 1, NO ARTIGO 67.º, N.º 1, NO ARTIGO 86.º-B, PONTOS 1 E 2, NO ARTIGO 119.º, N.º 1, ALÍNEA A), E NO ARTIGO 160.º-B, PONTO 1](anexo-ii/tipos-de-sociedade-referidos-no-artigo-7-o-n-o-1-no-artigo-1.md)
 
 ## ANEXO II-A
 
@@ -538,26 +638,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
+> ([^1^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0001)) Regulamento (UE) n.º 910/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à identificação eletrónica e aos serviços de confiança para as transações eletrónicas no mercado interno e que revoga a Diretiva 1999/93/CE (JO L 257 de 28.8.2014, p. 73).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0002)) Diretiva 86/635/CEE do Conselho, de 8 de dezembro de 1986, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras (JO L 372 de 31.12.1986, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Diretiva 91/674/CEE do Conselho, de 19 de dezembro de 1991, relativo às contas anuais e às contas consolidadas das empresas de seguros (JO L 374 de 31.12.1991, p. 7).
+> ([^3^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0003)) Diretiva 91/674/CEE do Conselho, de 19 de dezembro de 1991, relativo às contas anuais e às contas consolidadas das empresas de seguros (JO L 374 de 31.12.1991, p. 7).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
+> ([^4^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0004)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento de Execução (UE) 2015/884 da Comissão, de 8 de junho de 2015, que estabelece especificações técnicas e procedimentos necessários ao sistema de interconexão dos registos criado pela Diretiva 2009/101/CE do Parlamento Europeu e do Conselho (JO L 144 de 10.6.2015, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0005)) Regulamento de Execução (UE) 2015/884 da Comissão, de 8 de junho de 2015, que estabelece especificações técnicas e procedimentos necessários ao sistema de interconexão dos registos criado pela Diretiva 2009/101/CE do Parlamento Europeu e do Conselho (JO L 144 de 10.6.2015, p. 1).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Diretiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa à revisão legal das contas anuais e consolidadas, que altera as Diretivas 78/660/CEE e 83/349/CEE do Conselho e que revoga a Diretiva 84/253/CEE do Conselho (JO L 157 de 9.6.2006, p. 87).
+> ([^6^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0006)) Diretiva 2006/43/CE do Parlamento Europeu e do Conselho, de 17 de maio de 2006, relativa à revisão legal das contas anuais e consolidadas, que altera as Diretivas 78/660/CEE e 83/349/CEE do Conselho e que revoga a Diretiva 84/253/CEE do Conselho (JO L 157 de 9.6.2006, p. 87).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0007)) Diretiva 89/117/CEE do Conselho, de 13 de fevereiro de 1989, relativa às obrigações em matéria de publicidade dos documentos contabilísticos das sucursais, estabelecidas num Estado-Membro, de instituições de crédito e de instituições financeiras cuja sede social se situa fora desse Estado-Membro (JO L 44 de 16.2.1989, p. 40).
+> ([^7^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0007)) Diretiva 89/117/CEE do Conselho, de 13 de fevereiro de 1989, relativa às obrigações em matéria de publicidade dos documentos contabilísticos das sucursais, estabelecidas num Estado-Membro, de instituições de crédito e de instituições financeiras cuja sede social se situa fora desse Estado-Membro (JO L 44 de 16.2.1989, p. 40).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0009)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
+> ([^8^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0009)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
+> ([^9^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0010)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Diretiva (UE) 2019/1023 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, sobre os regimes de reestruturação preventiva, o perdão de dívidas e as inibições, e sobre as medidas destinadas a aumentar a eficiência dos processos relativos à reestruturação, à insolvência e ao perdão de dívidas, e que altera a Diretiva (UE) 2017/1132 (Diretiva sobre reestruturação e insolvência) (JO L 172 de 26.6.2019, p. 18).
+> ([^10^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0011)) Diretiva (UE) 2019/1023 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, sobre os regimes de reestruturação preventiva, o perdão de dívidas e as inibições, e sobre as medidas destinadas a aumentar a eficiência dos processos relativos à reestruturação, à insolvência e ao perdão de dívidas, e que altera a Diretiva (UE) 2017/1132 (Diretiva sobre reestruturação e insolvência) (JO L 172 de 26.6.2019, p. 18).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Segunda Diretiva 77/91/CEE do Conselho, de 13 de dezembro de 1976, tendente a coordenar as garantias que, para proteção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na aceção do segundo parágrafo do artigo 58.º do Tratado, no que respeita à constituição da sociedade anónima, bem como à conservação e às modificações do seu capital social, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 26 de 31.1.1977, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0012)) Segunda Diretiva 77/91/CEE do Conselho, de 13 de dezembro de 1976, tendente a coordenar as garantias que, para proteção dos interesses dos sócios e de terceiros, são exigidas nos Estados-Membros às sociedades, na aceção do segundo parágrafo do artigo 58.º do Tratado, no que respeita à constituição da sociedade anónima, bem como à conservação e às modificações do seu capital social, a fim de tornar equivalentes essas garantias em toda a Comunidade (JO L 26 de 31.1.1977, p. 1).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/52c286f1-b877-11e9-9d01-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Diretiva 2009/109/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, que altera as Diretivas 77/91/CEE, 78/855/CEE e 82/891/CEE do Conselho e a Diretiva 2005/56/CE no que respeita aos requisitos em matéria de relatórios e documentação em caso de fusões ou de cisões (JO L 259 de 2.10.2009, p.14).
+> ([^12^](http://publications.europa.eu/resource/cellar/8f69d413-649a-11ea-b735-01aa75ed71a1.0020.03/DOC_3#src.E0013)) Diretiva 2009/109/CE do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, que altera as Diretivas 77/91/CEE, 78/855/CEE e 82/891/CEE do Conselho e a Diretiva 2005/56/CE no que respeita aos requisitos em matéria de relatórios e documentação em caso de fusões ou de cisões (JO L 259 de 2.10.2009, p.14).
