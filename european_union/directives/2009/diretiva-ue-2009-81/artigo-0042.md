@@ -2,6 +2,8 @@
 
 1. A capacidade técnica dos operadores económicos pode, regra geral, ser comprovada por um ou mais dos meios a seguir indicados, de acordo com a natureza, a quantidade ou a importância e a finalidade das obras, dos produtos ou dos serviços:
 
+a)
+
 i) Apresentação da lista das obras executadas nos últimos cinco anos, acompanhada de certificados de boa execução das obras mais importantes. Esses certificados devem indicar o montante, a data e o local de execução das obras e referir se foram efectuadas segundo as regras da arte e devidamente concluídas; se necessário, os certificados serão enviados directamente à autoridade/entidade adjudicante pela autoridade competente;
 
 ii) Lista dos principais fornecimentos ou serviços efectuados, regra geral, durante os cinco últimos anos, com indicação dos montantes, datas e destinatários, públicos ou privados. Os fornecimentos e as prestações de serviços serão provados:

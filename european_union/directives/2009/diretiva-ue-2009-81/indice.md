@@ -294,7 +294,7 @@
 
 ## ANEXO VII
 
-### REGISTOS ([^9^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#E0014))
+### REGISTOS ([^9^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#E0014))
 
 ### PARTE A
 
@@ -314,24 +314,24 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) 98/733/JAI: Acção Comum de 21 de Dezembro de 1998 adoptada pelo Conselho com base no artigo K.3 do Tratado da União Europeia, relativa à incriminação da participação numa organização criminosa nos Estados-Membros da União Europeia (JO L 351 de 29.12.1998, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0001)) 98/733/JAI: Acção Comum de 21 de Dezembro de 1998 adoptada pelo Conselho com base no artigo K.3 do Tratado da União Europeia, relativa à incriminação da participação numa organização criminosa nos Estados-Membros da União Europeia (JO L 351 de 29.12.1998, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Acto do Conselho de 26 de Maio de 1997 que estabelece, com base no n.º 2, alínea c), do artigo K.3 do Tratado da União Europeia, a Convenção relativa à luta contra a corrupção em que estejam implicados funcionários das Comunidades Europeias ou dos Estados-Membros da União Europeia (JO C 195 de 25.6.1997, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0002)) Acto do Conselho de 26 de Maio de 1997 que estabelece, com base no n.º 2, alínea c), do artigo K.3 do Tratado da União Europeia, a Convenção relativa à luta contra a corrupção em que estejam implicados funcionários das Comunidades Europeias ou dos Estados-Membros da União Europeia (JO C 195 de 25.6.1997, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Decisão-quadro 2003/568/JAI, do Conselho, de 22 de Julho de 2003, relativa ao combate à corrupção no sector privado (JO L 192 de 31.7.2003, p. 54).
+> ([^3^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0003)) Decisão-quadro 2003/568/JAI, do Conselho, de 22 de Julho de 2003, relativa ao combate à corrupção no sector privado (JO L 192 de 31.7.2003, p. 54).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO C 316 de 27.11.1995, p. 49).
+> ([^4^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0004)) JO C 316 de 27.11.1995, p. 49).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Decisão-Quadro 2002/475/JAI do Conselho, de 13 de Junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
+> ([^5^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0005)) Decisão-Quadro 2002/475/JAI do Conselho, de 13 de Junho de 2002, relativa à luta contra o terrorismo (JO L 164 de 22.6.2002, p. 3).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
+> ([^6^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0006)) Directiva 2005/60/CE do Parlamento Europeu e do Conselho, de 26 de Outubro de 2005, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo (JO L 309 de 25.11.2005, p. 15).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 123 de 12.5.2016, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0007)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 185 de 16.8.1971, p. 15.
+> ([^8^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0008)) JO L 185 de 16.8.1971, p. 15.
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 217 de 20.8.2009, p. 76.»
+> ([^*1^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0009)) JO L 217 de 20.8.2009, p. 76.»
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 217 de 20.8.2009, p. 76.»
+> ([^*2^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0010)) JO L 217 de 20.8.2009, p. 76.»
 
-> ([^9^](http://publications.europa.eu/resource/cellar/6139aab1-dbc5-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0014)) Para efeitos do disposto no artigo 40.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional. O presente anexo tem carácter meramente indicativo e não afecta a compatibilidade destes registos com a legislação comunitária relativa à liberdade de estabelecimento e à liberdade de prestação de serviços.
+> ([^9^](http://publications.europa.eu/resource/cellar/a16fabf4-441a-11ea-b81b-01aa75ed71a1.0019.03/DOC_2#src.E0014)) Para efeitos do disposto no artigo 40.º, entende-se por «registos» os que figuram no presente anexo e os que os substituírem no caso de serem introduzidas modificações a nível nacional. O presente anexo tem carácter meramente indicativo e não afecta a compatibilidade destes registos com a legislação comunitária relativa à liberdade de estabelecimento e à liberdade de prestação de serviços.

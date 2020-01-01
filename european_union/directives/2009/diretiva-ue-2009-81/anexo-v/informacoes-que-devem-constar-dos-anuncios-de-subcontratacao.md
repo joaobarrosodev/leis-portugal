@@ -2,6 +2,8 @@
 
 1. Designação, endereço, número de fax e endereço electrónico do adjudicatário e, se for diferente, do serviço junto do qual podem ser obtidas informações complementares.
 
+2.
+
 a) Local de execução/realização das obras, local de entrega dos produtos ou local de prestação dos serviços;
 
 b) Natureza, quantidade e extensão dos trabalhos e natureza geral da obra. Número(s) de referência à nomenclatura CPV;
@@ -13,6 +15,8 @@ d) Categoria e descrição do serviço. Número(s) de referência à nomenclatur
 3. Qualquer prazo de execução imposto.
 
 4. Designação e endereço do organismo junto do qual pode solicitar-se as especificações e os documentos complementares.
+
+5.
 
 a) Data-limite de recepção dos pedidos de participação e/ou de recepção das propostas;
 

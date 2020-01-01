@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-01-01 | REGULAMENTO (UE) 2015/2340 |
 | 2018-01-01 | REGULAMENTO (UE) 2017/2367 |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
+| 2020-01-01 | REGULAMENTO DELEGADO (UE) 2019/1830 |

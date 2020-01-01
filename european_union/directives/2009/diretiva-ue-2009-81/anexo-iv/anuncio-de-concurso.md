@@ -6,6 +6,8 @@ Concursos limitados, procedimentos por negociação com publicação de anúncio
 
 2. Se for o caso, indicação de que se trata de um contrato reservado a oficinas protegidas ou cuja execução está reservada no quadro de programas de empregos protegidos.
 
+3.
+
 a) Processo de adjudicação escolhido;
 
 b) Se for o caso, justificação do recurso ao processo acelerado (nos concursos limitados e nos procedimentos por negociação);
@@ -17,6 +19,8 @@ d) Se for o caso, a realização de um leilão electrónico.
 4. Forma de contrato.
 
 5. Local de execução/realização das obras, local de entrega dos produtos ou local de prestação dos serviços.
+
+6.
 
 a) Contratos de empreitada:
 
@@ -38,11 +42,7 @@ c) Contratos de serviços:
 
 — Categoria e descrição do serviço. Número(s) de referência à nomenclatura CPV. Quantidade dos serviços a fornecer. Indicar, nomeadamente, as opções relativas a aquisições suplementares e, se conhecido, o calendário provisório dos recursos a tais opções, bem como o número de eventuais reconduções. No caso de contratos renováveis no decurso de um determinado período, apresentar igualmente, se conhecida, uma estimativa do calendário dos contratos posteriores relativos aos serviços a adquirir.
 
-— No caso de acordos-quadro, indicar igualmente o período previsto de duração do acordo-quadro, o valor total estimado das prestações para todo o período de duração do acordo-quadro, assim como, na medida do possível, o valor e a frequência dos contratos a adjudicar.
-
 — Indicar se a execução do serviço está reservada, por força de disposições legislativas, regulamentares ou administrativas, a uma profissão específica.
-
-— Referência das disposições legislativas, regulamentares e administrativas.
 
 — Indicar se as pessoas colectivas devem referir os nomes e as habilitações profissionais do pessoal responsável pela execução do serviço.
 
@@ -57,6 +57,8 @@ c) Contratos de serviços:
 11. Data-limite de conclusão da empreitada/do fornecimento/da prestação de serviços ou duração do contrato de empreitada/fornecimento/prestação de serviços. Na medida do possível, data-limite para o início das obras ou data-limite para o início ou a entrega dos fornecimentos ou da prestação de serviços.
 
 12. Se for o caso, condições especiais a que está submetida a execução do contrato.
+
+13.
 
 a) Data-limite de recepção dos pedidos de participação;
 
