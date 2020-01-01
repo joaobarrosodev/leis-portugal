@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2010-02-27 | DIRECTIVA 2010/12/UE DO CONSELHO de 16 de Fevereiro de 2010 |
 | 2013-07-01 | ►A1 |
 | 2014-01-01 | DIRETIVA 2013/61/UE DO CONSELHO de 17 de dezembro de 2013 |
+| 2020-01-01 | DIRETIVA (UE) 2019/475 e mais 1 ato |

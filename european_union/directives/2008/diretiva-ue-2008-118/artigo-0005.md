@@ -22,11 +22,7 @@ c) Ceuta;
 
 d) Melilha;
 
-e) Livigno;
-
-f) Campione d'Italia;
-
-g) Águas italianas do lago Lugano.
+e) Livigno.
 
 4. A Espanha pode notificar, por meio de uma declaração, que a presente directiva e as directivas referidas no artigo 1.º passem a aplicar-se às ilhas Canárias — sob reserva de medidas de adaptação à situação ultraperiférica desses territórios — para a totalidade ou parte dos produtos sujeitos a impostos especiais de consumo referidos no mesmo artigo, a partir do primeiro dia do segundo mês subsequente ao depósito dessa declaração.
 
