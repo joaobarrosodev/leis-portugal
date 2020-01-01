@@ -6,4 +6,8 @@
 
 3 - Os titulares dos órgãos da Casa do Douro respondem solidariamente pelos atos praticados.
 
-4 - A transferência para a associação de direito privado que suceder à Casa do Douro dos bens e saldos de gerência remanescentes do processo de regularização das dívidas, com exceção do imóvel que constitui a sede da Casa do Douro, é precedida de audição da respetiva comissão de fiscalização e está dependente da anuência expressa do membro desta comissão designado pelo membro do Governo responsável pela área das finanças.
+4 - (Revogado).
+
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 73/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/73-2019-124346824), em vigor a partir de 2020-01-01
+
+> Alterado pelo/a Artigo 15.º do/a [Lei n.º 19/2016 - Diário da República n.º 120/2016, Série I de 2016-06-24](https://diariodarepublica.pt/dr/detalhe/lei/19-2016-74788779), em vigor a partir de 2020-01-01
