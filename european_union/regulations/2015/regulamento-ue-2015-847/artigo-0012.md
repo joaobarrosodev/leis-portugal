@@ -1,0 +1,9 @@
+###### Artigo 12.º — Transferências de fundos em que são omissas as informações sobre o ordenante ou o beneficiário
+
+1. O prestador de serviços de pagamento intermediário institui procedimentos eficazes baseados nos riscos para determinar quando deverá executar, rejeitar ou suspender uma transferência de fundos que não seja acompanhada das informações exigidas sobre o ordenante e o beneficiário, e para tomar as medidas de acompanhamento adequadas.
+
+Caso tenha conhecimento, aquando da receção de transferências de fundos, de que são omissas ou incompletas as informações a que se refere o artigo 4.º, n.^os^ 1 ou 2, do artigo 5.º, n.º 1, ou do artigo 6.º, ou que não foram preenchidas por meio dos carateres ou dados convencionados em conformidade com as convenções do sistema de mensagens ou de pagamento e liquidação a que se refere o artigo 7.º, n.º 1, o prestador de serviços de pagamento intermediário rejeita a transferência, ou solicita as informações exigidas sobre o ordenante e o beneficiário, antes ou depois da transmissão da transferência de fundos, em função dos riscos.
+
+2. Quando, repetidamente, um prestador de serviços de pagamento não prestar as informações exigidas sobre o ordenante ou o beneficiário, o prestador de serviços de pagamento intermediário toma medidas que podem incluir inicialmente a emissão de avisos e a fixação de prazos, antes de rejeitar futuras transferências de fundos desse prestador de serviços de pagamento, ou restringir ou cessar as suas relações comerciais com esse prestador de serviços de pagamento.
+
+O prestador de serviços de pagamento intermediário comunica essa omissão e as medidas adotadas à autoridade competente responsável por fiscalizar o cumprimento das disposições em matéria de luta contra o branqueamento de capitais e o financiamento do terrorismo.
