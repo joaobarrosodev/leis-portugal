@@ -4,7 +4,7 @@
 
 Quando as autoridades adjudicantes exigirem a apresentação de certificados emitidos por um organismo de avaliação da conformidade específico, devem também aceitar os certificados de outros organismos de avaliação da conformidade equivalentes.
 
-Para efeitos do presente número, entende-se por «organismo de avaliação da conformidade» um organismo que exerça atividades de avaliação da conformidade, nomeadamente a calibração, ensaio, certificação e inspeção, acreditado em conformidade com o Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0010)).
+Para efeitos do presente número, entende-se por «organismo de avaliação da conformidade» um organismo que exerça atividades de avaliação da conformidade, nomeadamente a calibração, ensaio, certificação e inspeção, acreditado em conformidade com o Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0010)).
 
 2. As autoridades adjudicantes devem aceitar outros meios de prova adequados além dos enunciados no n.o 1, como a documentação técnica do fabricante, caso o operador económico em causa não tenha acesso aos certificados ou aos relatórios de ensaio referidos no n.o 1, nem qualquer possibilidade de os obter dentro dos prazos estabelecidos, desde que a falta de acesso não seja imputável ao próprio operador económico e desde que este prove que as obras, fornecimentos ou serviços por ele prestados cumprem os requisitos ou critérios indicados nas especificações técnicas, nos critérios de adjudicação ou nas condições de execução dos contratos.
 

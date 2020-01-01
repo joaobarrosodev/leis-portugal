@@ -2,7 +2,7 @@
 
 Em caso de divergências de interpretação entre a CPV e a NACE, é aplicável a nomenclatura CPV.
 
-| NACE Rev. 1 [(^1^)](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0022) | Código CPV |  |  |  |  |
+| NACE Rev. 1 [(^1^)](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0022) | Código CPV |  |  |  |  |
 | --- | --- | --- | --- | --- | --- |
 | SECÇÃO F | CONSTRUÇÃO |  |  |  |  |
 | Divisão | Grupo | Classe | Objeto | Notas |  |

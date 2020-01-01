@@ -4,13 +4,13 @@ A presente diretiva não se aplica aos contratos públicos de serviços destinad
 
 a) À aquisição ou locação, quaisquer que sejam as respetivas modalidades financeiras, de terrenos, edifícios existentes ou outros bens imóveis, ou relacionados com direitos sobre esses bens;
 
-b) À aquisição, desenvolvimento, produção ou coprodução de materiais de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, adjudicados por prestadores de serviços de comunicação social audiovisuais ou radiofónicos, ou aos contratos de tempo de antena ou de fornecimento de programas adjudicados a prestadores de serviços de comunicação social audiovisuais ou radiofónicos. Para efeitos da presente alínea, aplicam-se as definições de «serviços de comunicação social audiovisuais» e de «prestadores de serviços de comunicação social» previstas no artigo 1.o, n.o 1, respetivamente, alíneas a) e d), da Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0003)). Aplica-se a definição de «programa» prevista no artigo 1.o, n.o 1, alínea b), dessa diretiva, que inclui também os programas de rádio e os respetivos conteúdos. Além disso, para efeitos da presente alínea, «conteúdos dos programas» e «programas» têm o mesmo significado;
+b) À aquisição, desenvolvimento, produção ou coprodução de materiais de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, adjudicados por prestadores de serviços de comunicação social audiovisuais ou radiofónicos, ou aos contratos de tempo de antena ou de fornecimento de programas adjudicados a prestadores de serviços de comunicação social audiovisuais ou radiofónicos. Para efeitos da presente alínea, aplicam-se as definições de «serviços de comunicação social audiovisuais» e de «prestadores de serviços de comunicação social» previstas no artigo 1.o, n.o 1, respetivamente, alíneas a) e d), da Diretiva 2010/13/UE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0003)). Aplica-se a definição de «programa» prevista no artigo 1.o, n.o 1, alínea b), dessa diretiva, que inclui também os programas de rádio e os respetivos conteúdos. Além disso, para efeitos da presente alínea, «conteúdos dos programas» e «programas» têm o mesmo significado;
 
 c) Aos serviços de arbitragem e de conciliação;
 
 d) A qualquer dos seguintes serviços jurídicos:
 
-i) representação de um cliente por um advogado, na aceção do artigo 1.o da Diretiva 77/249/CEE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0004)):
+i) representação de um cliente por um advogado, na aceção do artigo 1.o da Diretiva 77/249/CEE do Conselho ([^4^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0004)):
 
 — numa arbitragem ou conciliação realizada num Estado-Membro ou num país terceiro ou perante uma instância internacional de arbitragem ou conciliação, ou
 
@@ -24,7 +24,7 @@ iv) serviços jurídicos prestados por administradores ou tutores nomeados, ou o
 
 v) outros serviços jurídicos que no Estado-Membro em causa estejam ligados, ainda que a título ocasional, ao exercício da autoridade pública;
 
-e) Aos serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0005)), bem como aos serviços prestados por bancos centrais e às operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade;
+e) Aos serviços financeiros ligados à emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros, na aceção da Diretiva 2004/39/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0005)), bem como aos serviços prestados por bancos centrais e às operações realizadas com o Fundo Europeu de Estabilidade Financeira e com o Mecanismo Europeu de Estabilidade;
 
 f) A empréstimos, relacionados ou não com a emissão, compra, venda e transferência de valores mobiliários ou outros instrumentos financeiros;
 

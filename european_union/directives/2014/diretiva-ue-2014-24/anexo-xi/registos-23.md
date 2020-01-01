@@ -1,4 +1,4 @@
-### REGISTOS ([^23^](http://publications.europa.eu/resource/cellar/f8a212ba-32a1-41c5-b4a0-7074bbdf318a.0015.02/DOC_1#E0024))
+### REGISTOS ([^23^](http://publications.europa.eu/resource/cellar/06b4c18a-32da-11ea-ba6e-01aa75ed71a1.0019.03/DOC_1#E0024))
 
 São os seguintes os registos profissionais e as declarações e certificados correspondentes para cada Estado-Membro:
 
