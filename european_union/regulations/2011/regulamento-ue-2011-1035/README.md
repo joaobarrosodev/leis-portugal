@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2011-10-18 | Regulamento de Execução (UE) n. o 1035/2011 da Comissão, de 17 de Outubro de 2011 |
 | 2014-05-23 | Regulamento de Execução (UE) n. o 923/2012 e mais 1 ato |
+| 2020-01-02 | leis-portugal (ato por identificar) |
