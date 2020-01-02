@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2008-05-31 | Regulamento (CE) n. o 482/2008 da Comissão, de 30 de Maio de 2008 |
 | 2011-11-07 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1035/2011 |
+| 2020-01-02 | leis-portugal (ato por identificar) |
