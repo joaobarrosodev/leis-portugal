@@ -6,4 +6,6 @@
 
 3 - O SRPC, IP-RAM, é dirigido por um conselho diretivo, composto por um Presidente, coadjuvado por um Vogal, equiparados, para todos os efeitos legais, a diretor e subdiretor regionais, respetivamente, cargos de direção superior de 1.º grau e de 2.º grau.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 1/2020/M - Diário da República n.º 1/2020, Série I de 2020-01-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/1-2020-127657050), em vigor a partir de 2020-01-03
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 12/2017/M - Diário da República n.º 204/2017, Série I de 2017-10-23](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/12-2017-114074573), em vigor a partir de 2017-10-24, produz efeitos a partir de 2017-07-27
