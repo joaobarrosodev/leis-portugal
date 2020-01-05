@@ -30,6 +30,10 @@
 
 [Artigo 14.º — Revogação da regulamentação anterior](artigo-0014.md)
 
+[Artigo 15.º — Entrada em vigor e eficácia](artigo-0015.md)
+
+[Assinatura](assinatura.md)
+
 [Anexo I — Profissões e categorias profissionais](anexo-i/anexo.md)
 
 [Anexo II — Retribuições mínimas](anexo-ii/anexo.md)

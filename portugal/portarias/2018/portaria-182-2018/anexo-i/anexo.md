@@ -64,7 +64,7 @@ Técnico de secretariado. - Executa as tarefas de secretariado necessárias ao f
 
 Telefonista. - Presta serviço numa central telefónica, transmitindo aos telefones internos as chamadas recebidas e estabelecendo ligações internas ou para o exterior. Responde, se necessário, a pedidos de informações telefónicas.
 
-As categorias que correspondem a esta profissão serão atribuídas de acordo com seguintes exigências: Manipulação de aparelhos de comutação com capacidade superior a 16 postos suplementares; Manipulação de aparelhos de comutação com capacidade igual ou inferior a 16 postos suplementares.
+As categorias que correspondem a esta profissão serão atribuídas de acordo com as seguintes exigências: Manipulação de aparelhos de comutação com capacidade superior a 16 postos suplementares; Manipulação de aparelhos de comutação com capacidade igual ou inferior a 16 postos suplementares.
 
 Tesoureiro. - Dirige a tesouraria em escritórios em que haja departamento próprio, tendo a responsabilidade dos valores de caixa que lhe estão confiados, verifica as diversas caixas e confere as respetivas existências, prepara os fundos para serem depositados nos bancos e toma as disposições necessárias para levantamentos, verifica periodicamente se o montante dos valores em caixa coincide com o que os livros indicam. Pode, por vezes, autorizar certas despesas e executar outras tarefas relacionadas com as operações financeiras.
 
@@ -73,3 +73,5 @@ Trabalhador de limpeza. - Executa o serviço de limpeza das instalações admini
 Tradutor. - Faz traduções e retroversões de e para línguas estrangeiras de livros, catálogos, artigos de revista e outros textos de carácter técnico.
 
 Vigilante. - No exercício de funções organizadas pela entidade empregadora, em proveito próprio e em regime de autoproteção, autorizada nos termos da legislação aplicável: vigia e protege pessoas e bens em locais de acesso vedado ou condicionado ao público; previne a prática de crimes; controla a entrada, a presença e a saída de pessoas e bens em locais de acesso vedado ou condicionado ao público; previne a prática de crimes em relação ao objeto da sua proteção; executa serviços de resposta e intervenção relativamente a alarmes que se produzam em centrais de receção e monitorização de alarmes; realiza revistas pessoais de prevenção e segurança, quando autorizadas expressamente por despacho do membro do Governo responsável pela área da administração interna, em locais de acesso vedado ou condicionado ao púbico, sujeitos a medidas de segurança reforçada.
+
+> Retificado pelo/a [Declaração de Retificação n.º 23/2018 - Diário da República n.º 131/2018, Série I de 2018-07-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2018-115674376), produz efeitos a partir de 2018-06-27

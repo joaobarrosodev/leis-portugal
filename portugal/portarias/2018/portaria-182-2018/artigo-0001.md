@@ -4,6 +4,6 @@
 
 2 - A presente portaria não é aplicável:
 
-a) Às relações de trabalho em sejam parte empregadores que exerçam atividade pela qual se possam filiar em associação de empregadores legalmente constituída;
+a) Às relações de trabalho em que sejam parte empregadores que exerçam atividade pela qual se possam filiar em associação de empregadores legalmente constituída;
 
 b) Às relações de trabalho abrangidas por instrumento de regulamentação coletiva de trabalho.

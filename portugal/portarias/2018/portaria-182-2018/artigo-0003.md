@@ -1,6 +1,6 @@
 ###### Artigo 3.º — Condições de admissão
 
-1 - A idade mínima de admissão de trabalhadores para desempenho de funções de caixa, cobrador e vigilante é 18 anos.
+1 - A idade mínima de admissão de trabalhadores para desempenho de funções de caixa, cobrador e vigilante é de 18 anos.
 
 2 - A posse de diploma ou certificado de qualificações obtido no âmbito do Sistema Nacional de Qualificações (SNQ) constitui fator de preferência na admissão para assistente administrativo, técnico administrativo, técnico de contabilidade e técnico de secretariado.
 
@@ -11,3 +11,5 @@
 5 - O empregador pode, no entanto, integrar em alguma das profissões referidas no número anterior trabalhador que não satisfaça os requisitos necessários desde que exerça atualmente as correspondentes funções e possua conhecimentos suficientes.
 
 6 - O trabalhador com deficiência ou doença crónica tem preferência na admissão para profissões que possa desempenhar, desde que observe os critérios de admissão exigidos e esteja em igualdade de condições.
+
+> Retificado pelo/a [Declaração de Retificação n.º 23/2018 - Diário da República n.º 131/2018, Série I de 2018-07-10](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2018-115674376), produz efeitos a partir de 2018-06-27

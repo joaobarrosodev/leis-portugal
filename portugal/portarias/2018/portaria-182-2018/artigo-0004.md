@@ -4,4 +4,4 @@
 
 2 - Para efeitos de promoção do trabalhador, o empregador deve ter em conta, nomeadamente, a competência profissional, as habilitações escolares, a formação profissional e a antiguidade na categoria e na empresa.
 
-3 - Após três anos numa das categorias de técnico, o empregador pondera a promoção do trabalhador, devendo, se for caso disso, justificar por que não o promove.
+3 - Após três anos numa das categorias de técnico, o empregador pondera a promoção do trabalhador, devendo, se for caso disso, justificar porque não o promove.
