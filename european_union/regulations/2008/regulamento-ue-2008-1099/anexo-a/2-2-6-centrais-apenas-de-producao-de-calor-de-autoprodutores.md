@@ -1,3 +1,0 @@
-### 2.2.6. CENTRAIS APENAS DE PRODUÇÃO DE CALOR DE AUTOPRODUTORES
-
-A parte proporcional dos combustíveis que corresponde à quantidade de calor vendido em unidades/centrais apenas de produção de calor por autoprodutores. A parte proporcional dos combustíveis utilizados na produção de calor que não foi vendido (calor autoconsumido) deve ser comunicada em conformidade com o setor específico de consumo de energia final, com base na classificação da NACE. O calor não vendido mas fornecido a outras entidades no âmbito de acordos não financeiros ou a entidades com propriedades diferentes deve ser comunicado com base no mesmo princípio que se aplica ao calor vendido.

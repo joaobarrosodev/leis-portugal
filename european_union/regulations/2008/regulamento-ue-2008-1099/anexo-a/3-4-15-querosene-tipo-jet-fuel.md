@@ -1,3 +1,0 @@
-### 3.4.15. QUEROSENE TIPO JET FUEL
-
-Destilado utilizado para unidades de turbinas de aviação. Tem as mesmas características de destilação, entre 150 °C e 300 °C (em geral, não acima de 250 °C), e o mesmo ponto de inflamação que o querosene. Além disso, tem especificações particulares (como o ponto de congelação) que são estabelecidas pela Associação Internacional do Transporte Aéreo (IATA). Inclui os compostos para mistura com o querosene. O querosene tipo Jet Fuel é um agregado de produto igual à soma de misturas de bioquerosene para aviação (bioquerosene para aviação em querosene tipo Jet Fuel) e querosene para aviação não bio.

@@ -1,3 +1,0 @@
-### 2.6.3.1. Serviços comerciais e públicos
-
-Quantidades de combustível consumidas por empresas e serviços administrativos dos setores público e privado. NACE Rev.2, divisões 33, 36, 37, 38, 39, 45, 46, 47, 52, 53, 55, 56, 58, 59, 60, 61, 62, 63, 64, 65, 66, 68, 69, 70, 71, 72, 73, 74, 75, 77, 78, 79, 80, 81, 82, 84 (exceto classe 84.22), 85, 86, 87, 88, 90, 91, 92, 93, 94, 95, 96 e 99. Os combustíveis utilizados para aquecimento e iluminação dos caminhos de ferro, das estações de autocarros, dos cais portuários e dos aeroportos devem ser comunicados nesta categoria, incluindo, igualmente, os combustíveis utilizados para todas as atividades não relacionadas com o transporte da NACE Rev.2, divisões 49, 50 e 51.

@@ -1,3 +1,0 @@
-### 2.2.5. UNIDADES DE PRODUÇÃO COMBINADA DE CALOR E ELETRICIDADE (PCCE) DE AUTOPRODUTORES
-
-Todas as quantidades de combustível utilizadas para produzir eletricidade e a parte proporcional dos combustíveis utilizados na produção de calor vendido em unidades de PCCE pelos autoprodutores. A parte proporcional dos combustíveis utilizados na produção de calor que não foi vendido (calor autoconsumido) deve ser comunicada em conformidade com o setor específico de consumo de energia final, com base na classificação da NACE. O calor não vendido mas fornecido a outras entidades no âmbito de acordos não financeiros ou a entidades com propriedades diferentes deve ser comunicado com base no mesmo princípio que se aplica ao calor vendido.

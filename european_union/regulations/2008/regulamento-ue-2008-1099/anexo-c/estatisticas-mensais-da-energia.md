@@ -2,7 +2,7 @@
 
 O presente anexo descreve o âmbito, as unidades, o período de referência, a frequência, o prazo e as formas de transmissão para a recolha mensal das estatísticas da energia.
 
-O anexo A clarifica os termos para os quais o presente anexo não fornece uma explicação específica.
+Clarificações dos termos para os quais o presente anexo não fornece uma explicação específica podem ser encontradas no anexo A.
 
 A todas as recolhas dos dados especificados no presente anexo aplicam-se as disposições seguintes:
 

@@ -1,3 +1,3 @@
-### 2.1. Produtos energéticos aplicáveis
+#### 2.1. Produtos energéticos aplicáveis
 
-O presente capítulo abrange a comunicação de eletricidade.
+O presente capítulo abrange a comunicação de petróleo bruto.

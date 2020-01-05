@@ -16,4 +16,6 @@ Apenas para efeitos de comunicação estatística, são aplicáveis as seguintes
 
 — A Espanha inclui as ilhas Canárias, as ilhas Baleares, Ceuta e Melilha.
 
+— A Suíça não inclui o Listenstaine.
+
 — Os Estados Unidos incluem os 50 Estados, o distrito de Colúmbia, as ilhas Virgens Americanas, Porto Rico e Guam.

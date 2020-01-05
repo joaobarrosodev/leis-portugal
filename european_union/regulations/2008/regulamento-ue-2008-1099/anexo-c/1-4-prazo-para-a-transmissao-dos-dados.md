@@ -1,3 +1,3 @@
-### 1.4. Prazo para a transmissão dos dados
+#### 1.4. Prazo para a transmissão dos dados
 
-No prazo de três meses civis após o mês de referência.
+No prazo de dois meses civis após o mês de referência.

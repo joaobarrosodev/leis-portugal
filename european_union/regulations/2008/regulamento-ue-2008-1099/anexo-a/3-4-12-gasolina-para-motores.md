@@ -1,3 +1,0 @@
-### 3.4.12. GASOLINA PARA MOTORES
-
-A gasolina para motores é constituída por uma mistura de hidrocarbonetos leves que destilam entre 35 °C e 215 °C. É utilizada como combustível para motores de ignição comandada de veículos terrestres. A gasolina para motores pode incluir aditivos, oxigenatos e incrementadores de octanas, incluindo compostos de chumbo. Inclui os compostos para mistura com gasolina para motores (excluindo aditivos/oxigenatos), como alquilatos, isomeratos, produtos reformados, gasolina de craqueamento destinada a utilização final em motores. A gasolina para motores é um agregado de produto igual à soma de misturas de biogasolina (biogasolina em gasolina para motores) e gasolina não bio.

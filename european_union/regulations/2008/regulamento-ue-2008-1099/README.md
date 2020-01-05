@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-11-14 | Regulamento (CE) n. o 1099/2008 do Parlamento Europeu e do Conselho, de 22 Outubro de 2008 , relativo às estatísticas |
 | 2010-10-20 | REGULAMENTO (UE) N. o 844/2010 |
 | 2017-11-30 | M2 e mais 2 atos |
+| 2020-01-05 | REGULAMENTO (UE) 2019/2146 |

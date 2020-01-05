@@ -1,3 +1,0 @@
-### 3.2.4.1. Stocks no território nacional
-
-*Stocks* nas seguintes localizações: reservatórios das refinarias, terminais graneleiros, reservatórios de alimentação dos oleodutos, batelões e navios-tanque petrolíferos de cabotagem (quando o porto de partida e o de destino são no mesmo país), petroleiros ancorados nos portos de países membros (se a sua carga for descarregada nesses portos), bancas de barcos de navegação interna. Exclui os*stocks* de petróleo contidos nos oleodutos, nos vagões-cisternas, nos camiões-cisternas, nas bancas dos navios de alto mar, nas estações do serviço, nos armazéns de retalho e nas bancas marítimas.

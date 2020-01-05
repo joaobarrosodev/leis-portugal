@@ -1,3 +1,0 @@
-### 3.5.3.2. Solar térmica
-
-Calor proveniente de radiação solar (luz solar) explorada para fins de energia útil. A título de exemplo, tal inclui centrais solares termoelétricas e sistemas ativos para a produção de água quente sanitária ou para aquecimento de espaços dos edifícios. Esta produção de energia é o calor disponível ao meio de transferência do calor, ou seja, a energia solar incidente menos as perdas óticas e as dos coletores. A energia solar captada por sistemas passivos para aquecimento, arrefecimento e iluminação de edifícios não deve ser incluída; apenas a energia solar em relação aos sistemas ativos deve ser incluída.

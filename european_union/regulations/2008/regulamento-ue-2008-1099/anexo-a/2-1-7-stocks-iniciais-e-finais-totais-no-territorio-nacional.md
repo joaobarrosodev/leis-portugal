@@ -1,3 +1,0 @@
-### 2.1.7. STOCKS INICIAIS E FINAIS TOTAIS NO TERRITÓRIO NACIONAL
-
-Todos os *stocks* no território nacional, incluindo os stocks detidos pelos poderes públicos, por grandes consumidores ou por organismos de armazenagem, *stocks* a bordo de navios de alto mar com destino ao país, *stocks* em áreas sob controlo aduaneiro e stocks detidos em nome de outrem, ao abrigo de acordos governamentais bilaterais ou não. «Iniciais» e «finais» referem-se, respetivamente, ao primeiro e ao último dia do período de referência. O *stock* inclui as quantidades mantidas em todos os tipos de instalações de armazenagem especiais, quer de superfície quer subterrâneos.

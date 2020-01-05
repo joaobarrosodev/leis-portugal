@@ -1,3 +1,0 @@
-### 3.4.23. COQUE DE PETRÓLEO
-
-Subproduto sólido preto, obtido principalmente através do craqueamento e da carbonização de matérias derivadas do petróleo, de resíduos da destilação em vácuo, de alcatrão e breus em processos como a coquefação diferida ou a coquefação fluida. É constituído principalmente por carbono (90 a 95 %) e tem um baixo teor de cinzas. É utilizado como matéria-prima nos fornos de coque para a indústria do aço, para aquecimento, para a fabricação de elétrodos e para a produção de substâncias químicas. As duas qualidades mais importantes são o «coque verde» e o «coque calcinado». Inclui o «coque de catálise» depositado no catalisador durante processos de refinação, que não é recuperável e é geralmente queimado como combustível de refinaria.

@@ -8,10 +8,10 @@ a) Período de referência: O período de referência dos dados declarados deve 
 
 b) Frequência: Os dados devem ser declarados todos os anos.
 
-c) Prazo para a transmissão dos dados: Os dados devem ser transmitidos até 30 de novembro do ano seguinte ao ano de referência.
+c) Prazo para a transmissão dos dados: Os dados devem ser enviados até 30 de novembro do ano seguinte ao ano de referência, salvo especificação em contrário.
 
 d) Formato de transmissão: O formato de transmissão deve respeitar uma norma de intercâmbio apropriada especificada pelo Eurostat.
 
-e) Método de transmissão: Os dados são transmitidos ou carregados por meios eletrónicos para o ponto único de entrada de dados no Eurostat.
+e) Método de transmissão: Os dados são enviados ou carregados por meios eletrónicos para o ponto único de entrada de dados no Eurostat.
 
 O anexo A clarifica os termos para os quais o presente anexo não fornece uma explicação específica.
