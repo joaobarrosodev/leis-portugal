@@ -6,7 +6,7 @@
 
 3. Os Estados-Membros asseguram que os acionistas, credores e terceiros afetados pela transferência de ações, outros instrumentos de propriedade, ativos, direitos ou passivos a que se refere o n.º 1 não estejam habilitados a evitar, impugnar ou anular a transferência nos termos de uma disposição do direito do Estado-Membro em que os ativos estão situados ou do direito que rege as ações, outros instrumentos de propriedade, direitos ou passivos.
 
-4. Caso uma autoridade de resolução de um Estado-Membro (Estado-Membro A) exerça os seus poderes de redução ou de conversão, nomeadamente em relação a instrumentos de capital nos termos do artigo 59.º, e os passivos elegíveis ou os instrumentos de capital relevantes da instituição objeto de resolução incluam:
+4. Caso uma autoridade de resolução de um Estado-Membro (Estado-Membro A) exerça os seus poderes de redução ou de conversão, nomeadamente em relação a instrumentos de capital nos termos do artigo 59.º, e os [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄** ou os instrumentos de capital relevantes da instituição objeto de resolução incluam:
 
 a) Instrumentos ou passivos regidos pelo direito de um Estado-Membro que não seja o Estado-Membro da autoridade de resolução que exerceu os poderes de redução ou de conversão (Estado-Membro B);
 

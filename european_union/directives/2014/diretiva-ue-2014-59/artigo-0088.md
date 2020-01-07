@@ -1,6 +1,6 @@
 ###### Artigo 88.º — Colégios de resolução
 
-1. As autoridades de resolução a nível do grupo estabelecem colégios de resolução para executar as tarefas referidas nos artigos 12.º, 13.º, 16.º, 18.º, 45.º, 91.º e 92.º, e, se adequado, para garantir a cooperação e a coordenação com as autoridades de resolução de países terceiros.
+1. [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) Sob reserva do artigo 89.º, as autoridades de resolução a nível do grupo estabelecem colégios de resolução para executar as tarefas referidas nos artigos 12.º, 13.º, 16.º, 18.º, 45.º a 45.º-H, 91.º e 92.º, e, se adequado, para garantir a cooperação e a coordenação com as autoridades de resolução de países terceiros.**◄**
 
 Os colégios de resolução devem, nomeadamente, garantir um enquadramento que permita que a autoridade de resolução a nível do grupo, as outras autoridades de resolução e, se aplicável, as autoridades competentes e as autoridades responsáveis pela supervisão em base consolidada envolvidos, executem as seguintes tarefas:
 
@@ -20,7 +20,7 @@ g) Coordenação da comunicação pública em relação às estratégias e regim
 
 h) Coordenação da utilização dos mecanismos de financiamento estabelecidos ao abrigo do Título VII;
 
-i) Definição dos requisitos mínimos para os grupos a nível consolidado e a nível das filiais, nos termos do artigo 45.º.
+i) Definição dos requisitos mínimos para os grupos a nível consolidado e a nível das filiais, nos termos [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) dos artigos 45.º a 45.º-H**◄**.
 
 Além disso, os colégios de resolução podem ser usados como um fórum para discutir questões relacionadas com a resolução de grupos transfronteiriços.
 

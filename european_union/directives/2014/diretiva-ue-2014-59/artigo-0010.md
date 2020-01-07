@@ -20,6 +20,10 @@ c) Assistência sob a forma de liquidez da parte de um banco central em condiç�
 
 Para efeitos de revisão ou atualização dos planos de resolução a que se refere o primeiro parágrafo, as instituições e as autoridades competentes devem comunicar imediatamente às autoridades de resolução qualquer alteração que exija a sua revisão ou atualização.
 
+A análise a que se refere o primeiro parágrafo do presente número é realizada após a execução das medidas de resolução ou após o exercício dos poderes a que se refere o artigo 59.º.
+
+Aquando da fixação dos prazos referidos no n.º 7, alíneas o) e p), do presente artigo, nas circunstâncias a que se refere o terceiro parágrafo do presente número, a autoridade de resolução tem em conta o prazo para o cumprimento do requisito a que se refere o artigo 104.º-B da Diretiva 2013/36/UE.
+
 7. Sem prejuízo do n.º 4, os planos de resolução devem prever opções para a aplicação dos instrumentos e dos poderes de resolução referidos no título IV à instituição. Os planos de resolução devem incluir, se adequado e possível, de forma quantificada:
 
 a) Uma síntese dos principais elementos do plano;
@@ -56,9 +60,9 @@ m) Uma análise do impacto do plano nos trabalhadores da instituição, incluind
 
 n) Um plano de comunicação com os meios de comunicação social e com o público;
 
-o) O requisito mínimo de fundos próprios e de passivos elegíveis exigido nos termos do artigo 45.º, n.º 1, e, se aplicável, o prazo para atingir esse nível;
+o) Os requisitos a que se referem os artigos 45.º-E e 45.º-F e o prazo para atingir esse nível, em conformidade com o artigo 45.º-M;
 
-p) Se for caso disso, o requisito mínimo de fundos próprios e de instrumentos contratuais de recapitalização interna nos termos do artigo 45.º, n.º 1, e, se aplicável, o prazo para atingir esse nível;
+p) Caso uma autoridade de resolução aplique o artigo 45.º-B, n.º 4, n.º 5 ou n.º 7, o calendário para a entidade de resolução assegurar o cumprimento em conformidade com o artigo 45.º-M;
 
 q) Uma descrição das operações e dos sistemas essenciais para manter os processos operacionais da instituição em funcionamento contínuo;
 

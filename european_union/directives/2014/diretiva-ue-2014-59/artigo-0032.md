@@ -4,7 +4,7 @@
 
 a) A determinação de que uma instituição está em situação ou em risco de insolvência foi efetuada pela autoridade competente, após consulta à autoridade de resolução ou, sob reserva das condições previstas no n.º 2, pela autoridade de resolução, após consulta à autoridade competente;
 
-b) Tendo em conta os prazos e outras circunstâncias relevantes, não existe nenhuma perspetiva razoável de que uma ação alternativa do setor privado, incluindo medidas tomadas por um SPI, ou uma ação de supervisão, incluindo medidas de intervenção precoce, de redução ou de conversão de instrumentos de capital relevantes, nos termos do artigo 59.º, n.º 2, realizadas em relação à instituição, impediriam a situação de insolvência da instituição num prazo razoável;
+b) Tendo em conta os prazos e outras circunstâncias relevantes, não existe nenhuma perspetiva razoável de que uma ação alternativa do setor privado, incluindo medidas tomadas por um SPI, ou uma ação de supervisão, incluindo medidas de intervenção precoce, ou de redução ou de conversão dos instrumentos de capital relevantes e dos passivos elegíveis nos termos do artigo 59.º, n.º 2, realizadas em relação à instituição, impediriam a situação de insolvência da instituição num prazo razoável;
 
 c) As medidas de resolução são necessárias para defesa do interesse público nos termos do n.º 5.
 

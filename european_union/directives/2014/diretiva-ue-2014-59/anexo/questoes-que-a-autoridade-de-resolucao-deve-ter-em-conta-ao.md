@@ -36,7 +36,7 @@ Na avaliação da resolubilidade de um grupo, as referências a uma instituiçã
 
 16) Em que medida a estrutura jurídica do grupo inibe a aplicação dos instrumentos de resolução em consequência do número de pessoas coletivas, da complexidade da estrutura do grupo ou da dificuldade em compatibilizar as linhas de negócio com as entidades do grupo.
 
-17) O montante e o tipo dos passivos elegíveis da instituição.
+17) O montante e o tipo dos [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄** da instituição.
 
 18) Caso a avaliação envolva uma companhia financeira mista, até que ponto a resolução de entidades do grupo que são instituições ou instituições financeiras poderá ter impacto negativo na parte não financeira do grupo.
 

@@ -6,7 +6,7 @@ a) Sob reserva do artigo 78.º, garantir que uma transferência produza efeitos 
 
 b) Suprimir os direitos a adquirir novas ações ou outros instrumentos da propriedade;
 
-c) Exigir que a autoridade relevante ponha termo ou suspenda a admissão à negociação num mercado regulamentado ou a cotação oficial de instrumentos financeiros por força da Diretiva 2001/34/CE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0009));
+c) Exigir que a autoridade relevante ponha termo ou suspenda a admissão à negociação num mercado regulamentado ou a cotação oficial de instrumentos financeiros por força da Diretiva 2001/34/CE do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0010));
 
 d) Assegurar que o destinatário seja tratado como se fosse a instituição objeto de resolução para efeitos dos direitos ou obrigações da instituição objeto de resolução, ou de medidas por esta tomadas, incluindo, sob reserva dos artigos 38.º a 40.º, direitos ou obrigações relativos à participação numa infraestrutura de mercado;
 

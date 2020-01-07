@@ -16,7 +16,13 @@ ii) a autoridade de resolução preste de qualquer outra forma proteção adequa
 
 A suspensão produz efeitos a partir da publicação do aviso por força do artigo 83.º, n.º 4, até a meia-noite do dia útil seguinte ao dessa publicação no Estado-Membro em que a filial da instituição objeto de resolução está estabelecida.
 
-3. As suspensões nos termos dos n.^os^ 1 ou 2 não são aplicáveis aos sistemas ou operadores de sistemas designados para efeitos da Diretiva 98/26/CE, às contrapartes centrais ou aos bancos centrais.
+3. As suspensões nos termos do n.º 1 ou do n.º 2 não são aplicáveis:
+
+a) Aos sistemas ou operadores de sistemas designados para efeitos da Diretiva 98/26/CE;
+
+b) Às contrapartes centrais autorizadas na União nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012 e às contrapartes centrais de países terceiros reconhecidas pela ESMA nos termos do artigo 25.º do Regulamento (UE) n.º 648/2012; ou
+
+c) Aos bancos centrais.
 
 4. Uma pessoa pode exercer um direito de rescisão ao abrigo de um contrato antes do final do período referido nos n.^os^ 1 ou 2 se a autoridade de resolução lhe comunicar que os direitos e responsabilidades abrangidos pelo contrato não são:
 

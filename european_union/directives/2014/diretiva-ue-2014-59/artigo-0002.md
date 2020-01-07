@@ -10,7 +10,9 @@
 
 4) «Instituição financeira», uma instituição financeira na aceção do artigo 4.º, n.º 1, ponto 26, do Regulamento (UE) n.º 575/2013;
 
-5) «Filial», uma filial na aceção do artigo 4.º, n.º 1, ponto 16, do Regulamento (UE) n.º 575/2013;
+5) «Filial», uma filial na aceção do artigo 4.º, n.º 1, ponto 16, do Regulamento (UE) n.º 575/2013, e, para efeitos da aplicação dos artigos 7.º, 12.º, 17.º, 18.º, 45.º a 45.º-M, 59.º a 62.º, 91.º e 92.º da presente diretiva aos grupos de resolução a que se refere o ponto 83-B, alínea b), do presente número, se e conforme adequado, as instituições de crédito associadas de modo permanente a um organismo central, o próprio organismo central, e as respetivas filiais, tendo em conta a forma como esses grupos de resolução cumprem o artigo 45.º-E, n.º 3, da presente diretiva;
+
+5-A) «Filial importante», uma filial importante na aceção do artigo 4.º, n.º 1, ponto 135, do Regulamento (UE) n.º 575/2013;
 
 6) «Empresa-mãe», uma empresa-mãe na aceção do artigo 4.º, n.º 1, ponto 15, alínea a), do Regulamento (UE) n.º 575/2013;
 
@@ -42,7 +44,7 @@
 
 20) «Poder de resolução», um poder referido nos artigos 63.º a 72.º;
 
-21) «Autoridade competente», uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, incluindo o Banco Central Europeu no que diz respeito às funções específicas que lhe são atribuídas pelo Regulamento (UE) n.º 1024/2013 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0001));
+21) «Autoridade competente», uma autoridade competente na aceção do artigo 4.º, n.º 1, ponto 40, do Regulamento (UE) n.º 575/2013, incluindo o Banco Central Europeu no que diz respeito às funções específicas que lhe são atribuídas pelo Regulamento (UE) n.º 1024/2013 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0001));
 
 22) «Ministérios competentes», os ministérios das finanças, ou outros ministérios dos Estados-Membros, responsáveis pelas decisões económicas, financeiras e orçamentais a nível nacional no âmbito das competências nacionais, designados nos termos do artigo 3.º, n.º 5;
 
@@ -146,11 +148,17 @@ ii) para efeitos do artigo 108.º, obrigações e outros títulos de dívida neg
 
 68) «Instrumentos de fundos próprios principais de nível 1», instrumentos de capital que cumprem as condições estabelecidas no artigo 28.º, n.^os^ 1 a 4, no artigo 29.º, n.^os^ 1 a 5, ou no artigo 31.º, n.º 1, do Regulamento (UE) n.º 575/2013;
 
+68-A) «Fundos próprios principais de nível 1», os fundos próprios principais de nível 1 calculados nos termos do artigo 50.º do Regulamento (UE) n.º 575/2013;
+
 69) «Instrumentos de fundos próprios adicionais de nível 1», instrumentos de capital que cumprem as condições estabelecidas no artigo 52.º, n.º 1, do Regulamento (UE) n.º 575/2013;
 
-70) «Montante agregado», o montante agregado no qual a autoridade de resolução considera que os passivos elegíveis devem ser reduzidos ou convertidos, nos termos do artigo 46.º, n.º 1;
+70) «Montante agregado», o montante agregado no qual a autoridade de resolução considera que os [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄** devem ser reduzidos ou convertidos, nos termos do artigo 46.º, n.º 1;
 
-71) «Passivos elegíveis», os passivos e os instrumentos de capital que não se qualifiquem como instrumentos de fundos próprios principais de nível 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, de uma instituição ou de uma entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d), não excluídos do âmbito de aplicação do instrumento de recapitalização interna por força do artigo 44.º, n.º 2;
+71) «Passivos incluídos no âmbito da recapitalização interna», os passivos e os instrumentos de capital que não se qualifiquem como instrumentos de fundos próprios principais de nível 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2 de uma instituição ou de uma entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d), e não excluídos do âmbito de aplicação do instrumento de recapitalização interna por força do artigo 44.º, n.º 2;
+
+71-A) «Passivos elegíveis», os passivos incluídos no âmbito da recapitalização interna que cumprem, consoante o caso, as condições do artigo 45.º-B ou do artigo 45.º-F, n.º 2, alínea a), da presente diretiva, e os instrumentos de fundos próprios de nível 2 que cumprem as condições do artigo 72.º-A, n.º 1, alínea b), do Regulamento (UE) n.º 575/2013;
+
+71-B) «Instrumentos elegíveis subordinados», os instrumentos que cumprem todas as condições referidas no artigo 72.º-A do Regulamento (UE) n.º 575/2013, com exceção do artigo 72.º-B, n.^os^ 3 a 5, desse regulamento;
 
 72) «Sistema de garantia de depósitos», um sistema de garantia de depósitos criado e oficialmente reconhecido por um Estado-Membro, nos termos do artigo 4.º da Diretiva 2014/49/UE;
 
@@ -176,6 +184,26 @@ ii) para efeitos do artigo 108.º, obrigações e outros títulos de dívida neg
 
 83) «Instituição objeto de resolução», uma instituição, uma instituição financeira, uma companhia financeira, uma companhia financeira mista, uma companhia mista, uma companhia financeira-mãe num Estado-Membro, uma companhia financeira-mãe na União, uma companhia financeira mista-mãe num Estado-Membro ou uma companhia financeira mista-mãe na União, em relação às quais são tomadas medidas de resolução;
 
+83-A) «Entidade de resolução»,
+
+a) uma pessoa coletiva estabelecida na União, que, em conformidade com o artigo 12.º, é identificada pela autoridade de resolução como uma entidade em relação à qual o plano de resolução prevê medidas de resolução, ou
+
+b) uma instituição que não faz parte de um grupo sujeito a supervisão em base consolidada nos termos dos artigos 111.º e 112.º da Diretiva 2013/36/UE, em relação à qual o plano de resolução elaborado nos termos do artigo 10.º da presente diretiva prevê medidas de resolução;
+
+83-B) «Grupo de resolução»,
+
+a) uma entidade de resolução e as suas filiais que não sejam:
+
+i) elas próprias entidades de resolução,
+
+ii) filiais de outras entidades de resolução, nem
+
+iii) entidades estabelecidas num país terceiro que não estejam incluídas no grupo de resolução em conformidade com o plano de resolução e respetivas filiais; ou
+
+b) instituições de crédito associadas de modo permanente a um organismo central e o próprio organismo central, quando pelo menos uma dessas instituições de crédito ou o organismo central for uma entidade de resolução, e respetivas filiais;
+
+83-C) «Instituição de importância sistémica global» ou «G-SII», uma G-SII na aceção do artigo 4.º, n.º 1, ponto 133, do Regulamento (UE) n.º 575/2013;
+
 84) «Filial na União», uma instituição, estabelecida num Estado-Membro, filial de uma instituição de um país terceiro ou de uma empresa-mãe num país terceiro;
 
 85) «Empresa-mãe na União», uma instituição-mãe na União, uma companhia financeira-mãe na União ou uma companhia financeira mista-mãe na União;
@@ -200,9 +228,9 @@ ii) para efeitos do artigo 108.º, obrigações e outros títulos de dívida neg
 
 95) «Depósitos elegíveis», depósitos elegíveis na aceção do artigo 2.º, n.º 1, ponto 4, da Diretiva 2014/49/UE;
 
-96) «Obrigação coberta», um instrumento tal como referido no artigo 52.º, n.º 4, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0002));
+96) «Obrigação coberta», uma obrigação coberta na aceção do artigo 3.º, ponto 1, da Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0002)) ou, no que diz respeito a um instrumento que tenha sido emitido antes de 8 de julho de 2022, uma obrigação referida no artigo 52.º, n.º 4, da Diretiva 2009/65/CE ([^3^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0003)), com a redação que lhe é dada à data da sua emissão;
 
-97) «Acordo de garantia financeira com transferência de titularidade», um acordo de garantia financeira com transferência de titularidade na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0003));
+97) «Acordo de garantia financeira com transferência de titularidade», um acordo de garantia financeira com transferência de titularidade na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0004));
 
 98) «Convenção de compensação e de novação» (*netting agreement*), um acordo ao abrigo do qual determinados créditos ou obrigações podem ser convertidos num único crédito líquido, incluindo convenções de compensação e de novação com vencimento antecipado (*close-out netting agreements*) nos termos dos quais, caso ocorra um acontecimento que desencadeia a execução (independentemente da forma como esteja definido e do lugar onde esteja definido), as obrigações das partes são antecipadas, passando a ser imediatamente devidas, ou são extintas e, em qualquer dos casos, são convertidas num único crédito líquido, ou por ele substituídas, incluindo a «cláusula de compensação com vencimento antecipado» (*close-out netting provisions*) na aceção do artigo 2.º, n.º 1, alínea n), subalínea i), da Diretiva 2002/47/CE e a «compensação» na aceção do artigo 2.º, alínea k), da Diretiva 98/26/CE;
 
@@ -248,12 +276,14 @@ f) Acordos-quadro respeitantes a todos os tipos de contratos ou acordos referido
 
 104) «Depositante», um depositante na aceção do artigo 2.º, n.º 1, ponto 6, da Diretiva 2014/49/UE;
 
-105) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0004));
+105) «Investidor», um investidor na aceção do artigo 1.º, ponto 4, da Diretiva 97/9/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0005));
 
 106) «Autoridade macroprudencial nacional designada», a autoridade encarregada de aplicar a política macroprudencial a que se refere a recomendação B1 da Recomendação do Comité Europeu do Risco Sistémico, de 22 de dezembro de 2011, sobre o mandato macroprudencial das autoridades nacionais (ESRB/2011/3);
 
-107) «Micro, pequenas e médias empresas», as micro, pequenas e médias empresas definidas em função do critério do volume de negócios anual referido no artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão ([^5^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0005));
+107) «Micro, pequenas e médias empresas», as micro, pequenas e médias empresas definidas em função do critério do volume de negócios anual referido no artigo 2.º, n.º 1, do anexo da Recomendação 2003/361/CE da Comissão ([^6^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0006));
 
-108) «Mercado regulamentado», um mercado regulamentado na aceção do artigo 4.º, n.º 1, ponto 21, da Diretiva 2014/65/UE.
+108) «Mercado regulamentado», um mercado regulamentado na aceção do artigo 4.º, n.º 1, ponto 21, da Diretiva 2014/65/UE;
+
+109) «Requisito combinado de reservas de fundos próprios», o requisito combinado de reservas de fundos próprios, tal como definido no artigo 128.º, ponto 6, da Diretiva 2013/36/UE.
 
 2. A Comissão fica habilitada a adotar atos delegados, nos termos do artigo 115.º, que especifiquem os critérios para a determinação das atividades, serviços e operações referidos no ponto 35 do primeiro parágrafo, no que diz respeito à definição de «funções críticas», e os critérios para a determinação das linhas de negócio e dos serviços associados referidos no ponto 36 do primeiro parágrafo, no que diz respeito à definição dos «linhas de negócio críticas».

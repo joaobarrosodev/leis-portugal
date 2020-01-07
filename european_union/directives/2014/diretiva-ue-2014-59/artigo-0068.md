@@ -10,7 +10,7 @@ b) Uma entidade de um grupo, que inclua disposições de incumprimento cruzado.
 
 2. Caso os procedimentos de resolução de países terceiros sejam reconhecidos ao abrigo do artigo 94.º, ou se uma autoridade de resolução de outro modo assim o decidir, esses procedimentos constituem, para efeitos do presente artigo, uma medida de gestão de crises.
 
-3. Desde que as obrigações substantivas previstas no contrato, incluindo as obrigações de pagamento e de entrega e a prestação de garantias, continuem a ser realizadas, uma medida de prevenção de crises ou uma medida de gestão de crises, incluindo a ocorrência de factos diretamente ligados à aplicação dessa medida, não permite, por si só, que alguém:
+3. [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) Desde que as obrigações substantivas previstas no contrato, incluindo as obrigações de pagamento e de entrega e a prestação de garantias, continuem a ser realizadas, uma medida de prevenção de crises, uma suspensão de obrigações nos termos do artigo 33.º-A ou uma medida de gestão de crises, incluindo a ocorrência de factos diretamente ligados à aplicação dessa medida, não permite, por si só, que alguém:**◄**
 
 a) Exerça direitos de rescisão, suspensão, modificação, compensação ou novação, inclusive em relação a um contrato celebrado por:
 
@@ -24,6 +24,6 @@ c) Afete os direitos contratuais da instituição ou da entidade a que se refere
 
 4. O presente artigo não afeta o direito de uma pessoa tomar as medidas a que se refere o n.º 3 caso esse direito derive de um facto que não seja a medida de prevenção de crises, a medida de gestão de crises ou a ocorrência de um facto diretamente ligado à aplicação dessa medida.
 
-5. Uma suspensão ou restrição nos termos dos artigos 69.º, 70.º ou 71.º não constitui incumprimento de uma obrigação contratual para efeitos dos n.^os^ 1 e 2 do presente artigo.
+5. Uma suspensão ou restrição nos termos do artigo 33.º-A, do artigo 69.º ou do artigo 70.º não constitui incumprimento de uma obrigação contratual para efeitos dos n.^os^ 1 e 3 do presente artigo e do artigo 71.º, n.º 1.
 
-6. As disposições do presente artigo são consideradas normas de aplicação imediata na aceção do artigo 9.º do Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0010)).
+6. As disposições do presente artigo são consideradas normas de aplicação imediata na aceção do artigo 9.º do Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0011)).

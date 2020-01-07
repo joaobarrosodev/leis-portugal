@@ -8,13 +8,13 @@ a) Depósitos cobertos;
 
 b) Passivos garantidos, incluindo as obrigações cobertas e os passivos sob a forma de instrumentos financeiros utilizados para efeitos de cobertura de risco que fazem parte integrante da garantia global (*cover pool*) e que, segundo a legislação nacional, estão garantidos de uma forma similar às obrigações cobertas;
 
-c) Passivos decorrentes da detenção, pela instituição ou entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), da presente diretiva, de ativos ou de dinheiro pertencentes a clientes, incluindo ativos ou dinheiro detidos em nome de OICVM, na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE, ou de FIA, na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#E0007)), desde que esses clientes estejam protegidos ao abrigo do regime de insolvência aplicável;
+c) Passivos decorrentes da detenção, pela instituição ou entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), da presente diretiva, de ativos ou de dinheiro pertencentes a clientes, incluindo ativos ou dinheiro detidos em nome de OICVM, na aceção do artigo 1.º, n.º 2, da Diretiva 2009/65/CE, ou de FIA, na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#E0008)), desde que esses clientes estejam protegidos ao abrigo do regime de insolvência aplicável;
 
 d) Passivos decorrentes de uma relação fiduciária entre a instituição ou a entidade referida no artigo 1.º, n.º 1, alíneas b), c) ou d), (na qualidade de agente fiduciário), e outra pessoa (na qualidade de beneficiário), desde que esse beneficiário esteja protegido ao abrigo do regime de insolvência aplicável ou do direito civil aplicável;
 
 e) Passivos perante instituições, com exceção das entidades que fazem parte do mesmo grupo, com um prazo de vencimento inicial inferior a sete dias;
 
-f) Passivos com um prazo de vencimento restante inferior a sete dias, devidos a sistemas ou a operadores de sistemas designados nos termos da Diretiva 98/26/CE ou aos seus participantes, e decorrentes da participação nesses sistemas;
+f) Passivos com um prazo de vencimento restante inferior a sete dias, devidos a sistemas ou a operadores de sistemas designados nos termos da Diretiva 98/26/CE ou aos seus participantes, e decorrentes da participação nesses sistemas, ou a CCP autorizadas na União, nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012, e a CCP de países terceiros reconhecidas pela ESMA, nos termos do artigo 25.º desse mesmo regulamento;
 
 g) Passivos perante as seguintes pessoas:
 
@@ -24,7 +24,9 @@ ii) credores comerciais, em consequência do fornecimento à instituição ou à
 
 iii) autoridades fiscais e de segurança social, desde que esses passivos sejam privilegiados ao abrigo do direito aplicável,
 
-iv) sistemas de garantia de depósitos decorrentes de contribuições devidas nos termos da Diretiva 2014/49/EU.
+iv) sistemas de garantia de depósitos decorrentes de contribuições devidas nos termos da Diretiva 2014/49/EU,
+
+h) Passivos perante as instituições ou entidades referidas no artigo 1.º, n.º 1, alíneas b), c) ou d), que façam parte do mesmo grupo de resolução sem serem elas próprias entidades de resolução, independentemente dos seus prazos de vencimento, exceto se esses passivos tiverem prioridade inferior em relação aos passivos ordinários não garantidos ao abrigo do direito nacional pertinente que rege os processos normais de insolvência aplicável na data de transposição da presente diretiva; nos casos em que essa exceção se aplica, a autoridade de resolução da filial pertinente que não seja uma entidade de resolução avalia se o montante dos elementos que cumprem o disposto no artigo 45.º-F, n.º 2, é suficiente para apoiar a execução da estratégia de resolução preferida.
 
 O primeiro parágrafo, alínea g), subalínea i), não se aplica à componente variável da remuneração dos responsáveis pela assunção de riscos significativos identificados no artigo 92.º, n.º 2, da Diretiva 2013/36/UE.
 
@@ -32,7 +34,7 @@ Os Estados-Membros asseguram que todos os ativos cobertos relacionados com a gar
 
 O primeiro parágrafo, alínea a), não impede que as autoridades de resolução, caso tal se justifique, exerçam esses poderes em relação a qualquer montante de um depósito que exceda o nível de cobertura previsto no artigo 6.º da Diretiva 2014/49/UE.
 
-Sem prejuízo das regras relativas aos grandes riscos previstas no Regulamento (UE) n.º 575/2013 e na Diretiva 2013/36/UE, os Estados-Membros asseguram que, a fim de garantir a resolubilidade das instituições e dos grupos, as autoridades de resolução limitem, nos termos do artigo 17.º, n.º 5, alínea b), da presente diretiva, a medida na qual as outras instituições detêm passivos elegíveis para um instrumento de recapitalização interna, com exceção dos passivos detidos por entidades que pertençam ao mesmo grupo.
+Sem prejuízo das regras relativas aos grandes riscos previstas no Regulamento (UE) n.º 575/2013 e na Diretiva 2013/36/UE, os Estados-Membros asseguram que, a fim de garantir a resolubilidade das instituições e dos grupos, as autoridades de resolução limitem, nos termos do artigo 17.º, n.º 5, alínea b), da presente diretiva, a medida na qual as outras instituições detêm [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄**, com exceção dos passivos detidos por entidades que pertençam ao mesmo grupo.
 
 3. Em circunstâncias excecionais, caso seja aplicado o instrumento de recapitalização interna, a autoridade de resolução pode excluir total ou parcialmente determinados passivos da aplicação dos poderes de redução ou de conversão, se:
 
@@ -44,17 +46,19 @@ c) A exclusão for estritamente necessária e proporcionada para evitar um cont�
 
 d) A aplicação do instrumento de recapitalização interna a esses passivos causaria uma destruição de valor tal que as perdas sofridas por outros credores seriam maiores do que se esses passivos fossem excluídos da recapitalização interna.
 
-Caso uma autoridade de resolução decida excluir total ou parcialmente um passivo elegível, ou uma classe de passivos elegíveis, ao abrigo do presente número, o nível da redução ou da conversão aplicado aos outros passivos elegíveis pode ser aumentado para ter em conta essas exclusões, desde que cumpra o princípio enunciado no artigo 34.º, n.º 1, alínea g).
+As autoridades de resolução avaliam cuidadosamente se os passivos perante as instituições ou entidades referidas no artigo 1.º, n.º 1, alínea b), alínea c) ou alínea d), que façam parte do mesmo grupo de resolução sem serem, elas próprias, entidades de resolução e que não estejam excluídos da aplicação dos poderes de redução ou de conversão, nos termos do n.º 2, alínea h), do presente artigo, devem ser excluídos ou parcialmente excluídos nos termos do primeiro parágrafo, alíneas a) a d), do presente número, a fim de assegurar a execução efetiva da estratégia de resolução.
 
-4. Caso uma autoridade de resolução decida excluir total ou parcialmente um passivo elegível, ou uma classe de passivos elegíveis, ao abrigo do presente artigo, e as perdas que teriam sido suportadas por esses passivos não tenham sido completamente transferidas para outros credores, o mecanismo de financiamento da resolução pode fazer uma contribuição para a instituição objeto de resolução, com um ou ambos os seguintes objetivos:
+Caso uma autoridade de resolução decida excluir total ou parcialmente um passivo ou uma classe de passivos incluídos no âmbito da recapitalização interna ao abrigo do presente número, o nível de redução ou de conversão aplicado a outros passivos incluídos no âmbito da recapitalização interna pode ser aumentado para ter em conta essas exclusões, desde que o nível de redução ou de conversão aplicado a outros passivos incluídos no âmbito da recapitalização interna cumpra o princípio estabelecido no artigo 34.º, n.º 1, alínea g).
 
-a) Cobrir as perdas que não tenham sido absorvidas pelos passivos elegíveis e restaurar o valor patrimonial líquido da instituição objeto de resolução para zero, nos termos do artigo 46.º, n.º 1, alínea a);
+4. Caso uma autoridade de resolução decida excluir total ou parcialmente um passivo ou uma classe de passivos incluídos no âmbito da recapitalização interna, ao abrigo do presente artigo, e as perdas que teriam sido suportadas por esses passivos não tenham sido completamente transferidas para outros credores, o mecanismo de financiamento da resolução pode fazer uma contribuição para a instituição objeto de resolução, com um ou ambos os seguintes objetivos:
+
+a) Cobrir as perdas que não tenham sido absorvidas pelos passivos incluídos no âmbito da recapitalização interna e restabelecer o valor patrimonial líquido da instituição objeto de resolução para zero, nos termos do artigo 46.º, n.º 1, alínea a);
 
 b) Adquirir ações ou outros instrumentos de propriedade ou de capital na instituição objeto de resolução, a fim de recapitalizar a instituição nos termos do artigo 46.º, n.º 1, alínea b).
 
 5. O mecanismo de financiamento da resolução só pode dar uma contribuição nos termos do n.º 4 se:
 
-a) Os acionistas e os titulares de outros instrumentos de propriedade, bem como os titulares de instrumentos de capital relevantes e de outros passivos elegíveis, tiverem dado, mediante redução, conversão ou por qualquer outro meio, uma contribuição para a absorção das perdas e para a recapitalização de montante não inferior a 8 % do total dos passivos, incluindo os fundos próprios, da instituição objeto de resolução, determinado aquando da tomada de medidas de resolução nos termos da avaliação prevista no artigo 36.º; e
+a) Os acionistas e os titulares de outros instrumentos de propriedade, bem como os titulares de instrumentos de capital relevantes e de outros [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄**, tiverem dado, mediante redução, conversão ou por qualquer outro meio, uma contribuição para a absorção das perdas e para a recapitalização de montante não inferior a 8 % do total dos passivos, incluindo os fundos próprios, da instituição objeto de resolução, determinado aquando da tomada de medidas de resolução nos termos da avaliação prevista no artigo 36.º; e
 
 b) A contribuição do mecanismo de financiamento da resolução não exceder 5 % do total dos passivos, incluindo os fundos próprios, da instituição objeto de resolução, determinado aquando da tomada de medidas de resolução nos termos da avaliação prevista no artigo 36.º.
 

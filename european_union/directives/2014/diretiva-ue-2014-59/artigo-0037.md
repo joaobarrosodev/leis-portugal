@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros asseguram que as autoridades de resolução disponham dos poderes necessários para aplicar os instrumentos de resolução às instituições ou às entidades a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d), que cumpram as condições aplicáveis para o desencadeamento da resolução.
 
-2. Caso uma autoridade de resolução decida aplicar um instrumento de resolução a uma instituição ou a uma entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d), e dessa medida de resolução resultem perdas a suportar pelos credores ou a conversão dos seus créditos, a autoridade de resolução exerce o poder de reduzir e de converter os instrumentos de capital, nos termos do artigo 59.º, imediatamente antes ou juntamente com a aplicação do instrumento de resolução.
+2. Caso uma autoridade de resolução decida aplicar um instrumento de resolução a uma instituição ou a uma entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d), e dessa medida de resolução resultem perdas a suportar pelos credores ou a conversão dos seus créditos, a autoridade de resolução exerce o poder de reduzir e de converter [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) os instrumentos de capital e os passivos elegíveis**◄** nos termos do artigo 59.º, imediatamente antes ou juntamente com a aplicação do instrumento de resolução.
 
 3. Os instrumentos de resolução a que se refere o n.º 1 são:
 
@@ -38,6 +38,6 @@ b) Sejam coerentes com os objetivos da resolução e com os princípios gerais q
 
 10. Na situação muito excecional de uma crise sistémica, a autoridade de resolução pode procurar fundos junto de fontes alternativas de financiamento através dos instrumentos de estabilização da governação previstos nos artigos 56.º a 58.º, desde que estejam satisfeitas as seguintes condições:
 
-a) Tenha sido efetuada uma contribuição para a absorção das perdas e recapitalização igual a um montante não inferior a 8 % do passivo total, incluindo os fundos próprios da instituição objeto de resolução, aferidos quando for tomada a medida de resolução nos termos da avaliação prevista no artigo 36.º, pelos acionistas, pelos titulares de outros instrumentos de propriedade e pelos titulares de instrumentos de capital relevantes e de outros passivos elegíveis, através da redução, da conversão ou de outro modo;
+a) Tenha sido efetuada uma contribuição para a absorção das perdas e recapitalização igual a um montante não inferior a 8 % do passivo total, incluindo os fundos próprios da instituição objeto de resolução, aferidos quando for tomada a medida de resolução nos termos da avaliação prevista no artigo 36.º, pelos acionistas, pelos titulares de outros instrumentos de propriedade e pelos titulares de instrumentos de capital relevantes e de outros [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄**, através da redução, da conversão ou de outro modo;
 
 b) O financiamento está dependente de uma aprovação prévia e definitiva nos termos do enquadramento da União para os auxílios estatais.

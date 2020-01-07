@@ -1,28 +1,36 @@
 ###### Artigo 12.º — Planos de resolução de grupo
 
-1. Os Estados-Membros asseguram que as autoridades de resolução a nível do grupo, juntamente com as autoridades de resolução das filiais e após consulta às autoridades de resolução das sucursais significativas, na medida em que tal seja relevante para essas sucursais, elaborem planos de resolução de grupo. Os planos de resolução de grupo devem incluir um plano para a resolução do grupo no seu todo liderado pela empresa-mãe na União, quer através da resolução a nível da empresa-mãe na União, quer através da separação e resolução das filiais. O plano de resolução de grupo deve identificar medidas para a resolução:
+1. Os Estados-Membros asseguram que as autoridades de resolução a nível do grupo, juntamente com as autoridades de resolução das filiais e após consulta às autoridades de resolução das sucursais significativas, na medida em que tal seja relevante para essas sucursais, elaborem planos de resolução de grupos. O plano de resolução de um grupo identifica as medidas a tomar em relação:
 
-a) Da empresa-mãe na União;
+a) À empresa-mãe na União;
 
-b) Das filiais que constituem parte do grupo, localizadas na União;
+b) Às filiais que fazem parte do grupo e estão estabelecidas na União;
 
-c) Das entidades referidas no artigo 1.º, n.º 1, alíneas c) e d); e
+c) Às entidades referidas no artigo 1.º, n.º 1, alíneas c) e d); e
 
-d) Sem prejuízo do título VI, das filiais que fazem parte do grupo, localizadas fora da União.
+d) Sob reserva do título VI, às filiais que fazem parte do grupo e estão estabelecidas fora da União.
+
+Em conformidade com as medidas a que se refere o primeiro parágrafo, o plano de resolução identifica, para cada grupo as entidades de resolução e os grupos de resolução.
 
 2. O plano de resolução de um grupo deve ser elaborado com base nas informações prestadas nos termos do artigo 11.º.
 
 3. O plano de resolução de um grupo deve:
 
-a) Definir as medidas de resolução a adotar relativamente às entidades do grupo, tanto através de medidas de resolução a aplicar às entidades a que se refere o artigo 1.º, n.º 1, alíneas b), c) e d), à empresa-mãe e às instituições filiais, como através de medidas de resolução coordenadas a aplicar às instituições filiais, nos cenários previstos no artigo 10.º, n.º 3;
+a) Definir as medidas de resolução a tomar relativamente às entidades de resolução nos cenários a que se refere o artigo 10.º, n.º 3, e as implicações de tais medidas de resolução relativamente as outras entidades do grupo a que se refere o artigo 1.º, n.º 1, alíneas b), c) e d), para a empresa-mãe e para as instituições filiais;
 
-b) Analisar em que medida os instrumentos e poderes de resolução podem ser aplicados e exercidos de forma coordenada a entidades do grupo estabelecidas na União, incluindo medidas para facilitar a aquisição por terceiros do conjunto do grupo, de linhas de negócio ou atividades separadas desenvolvidas por várias entidades do grupo ou por uma determinada entidade do grupo, bem como identificar qualquer potencial impedimento a uma resolução coordenada;
+a-A) Caso um grupo seja constituído por mais do que um grupo de resolução, definir as medidas de resolução a tomar relativamente às entidades de resolução de cada grupo de resolução e as implicações dessas medidas para ambos os casos seguintes:
+
+i) outras entidades do grupo que pertençam ao mesmo grupo de resolução;
+
+ii) outros grupos de resolução;
+
+b) Analisar em que medida podem os instrumentos de resolução ser aplicados, e os poderes de resolução ser exercidos, em relação a entidades de resolução estabelecidas na União de forma coordenada, incluindo medidas para facilitar a aquisição por terceiros do conjunto do grupo, de linhas de negócio ou atividades separadas desenvolvidas por várias entidades do grupo, ou de determinadas entidades do grupo ou grupos de resolução, bem como identificar qualquer potencial impedimento a uma resolução coordenada;
 
 c) Caso um grupo inclua entidades significativas constituídas em países terceiros, identificar mecanismos de cooperação e coordenação adequados com as autoridades relevantes desses países terceiros e as implicações da resolução na União;
 
 d) Identificar medidas, nomeadamente a separação jurídica e económica de funções ou linhas de negócio específicas, necessárias para facilitar a resolução do grupo quando estiverem reunidas as condições para a desencadear;
 
-e) Definir medidas suplementares, não previstas na presente diretiva, que a autoridade de resolução a nível do grupo tencione aplicar na resolução do grupo;
+e) Definir medidas suplementares, não previstas na presente diretiva, que as autoridades de resolução relevantes tencionem aplicar em relação às entidades no âmbito de cada grupo de resolução;
 
 f) Identificar de que modo as medidas de resolução poderão ser financiadas e, se isso for requerido do mecanismo de financiamento, estabelecer princípios para a partilha de responsabilidades por esse financiamento entre as fontes de financiamento em diferentes Estados-Membros. Os planos de resolução não devem pressupor nenhum dos seguintes elementos:
 

@@ -1,16 +1,20 @@
 ###### Artigo 62.º — Aplicação em base consolidada: procedimento de determinação
 
-1. Os Estados-Membros asseguram que, antes de proceder à determinação a que se refere o artigo 59.º, n.º 3, alíneas b), c), d) ou e), em relação a uma filial que emita instrumentos de capital relevantes reconhecidos para efeitos do cumprimento dos requisitos de fundos próprios em base individual e em base consolidada, as autoridades apropriadas cumpram os seguintes requisitos:
+1. Os Estados-Membros asseguram que, antes de proceder a uma das determinações a que se refere o artigo 59.º, n.º 3, alíneas b), c), d) ou e), em relação a uma filial que emita instrumentos de capital relevantes, ou passivos elegíveis referidos no artigo 59.º, n.º 1-A, para efeitos do cumprimento do requisito referido no artigo 45.º-F em base individual, ou instrumentos de capital relevantes reconhecidos para efeitos do cumprimento dos requisitos de fundos próprios em base individual ou em base consolidada, a autoridade apropriada cumpra os seguintes requisitos:
 
-a) Uma autoridade apropriada que esteja a ponderar proceder a uma das determinações a que se refere o artigo 59.º, n.º 3, alíneas b), c), d) ou e), notifica sem demora a autoridade responsável pela supervisão em base consolidada e, se diferente, a autoridade apropriada do Estado-Membro em que a autoridade responsável pela supervisão em base consolidada está situada;
+a) Quando estando a ponderar proceder a uma das determinações a que se refere o artigo 59.º, n.º 3, alínea b), alínea c), alínea d) ou alínea e), depois de consultar a autoridade de resolução da entidade de resolução relevante, notifica, no prazo de 24 horas a contar dessa consulta à autoridade de resolução:
 
-b) Uma autoridade apropriada que esteja a ponderar proceder a uma determinação a que se refere o artigo 59.º, n.º 3, alínea c), notifica sem demora a autoridade competente responsável por cada instituição ou entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c), ou d), que emitiu os instrumentos de capital relevantes em relação aos quais tenha de ser exercido o poder de redução ou de conversão se tiver procedido a essa determinação e, se diferente, as autoridades apropriadas nos Estados-Membros em que essas autoridades competentes e a autoridade responsável pela supervisão em base consolidada estão situadas.
+i) a autoridade responsável pela supervisão em base consolidada e, se for diferente, a autoridade apropriada do Estado-Membro em que a autoridade responsável pela supervisão em base consolidada está situada;
+
+ii) as autoridades de resolução de outras entidades dentro do mesmo grupo de resolução que, direta ou indiretamente, compraram passivos a que se refere o artigo 45.º-F, n.º 2, à entidade sujeita ao artigo 45.º-F, n.º 1;
+
+b) Quando estando a ponderar proceder à determinação a que se refere o artigo 59.º, n.º 3, alínea c), notifica sem demora a autoridade competente responsável por cada instituição ou entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c), ou d), que emitiu os instrumentos de capital relevantes em relação aos quais tenham de ser exercidos os poderes de redução ou de conversão se essa determinação vier a ser efetuada e, se forem diferentes, as autoridades apropriadas dos Estados-Membros em que essas autoridades competentes e a autoridade responsável pela supervisão em base consolidada estão situadas.
 
 2. Quando proceder a uma das determinações a que se refere o artigo 59.º, n.º 3, alíneas c), d) ou e), no caso de uma instituição ou de um grupo com atividades transfronteiriças, as autoridades apropriadas têm em conta o impacto potencial da resolução em todos os Estados-Membros nos quais a instituição ou o grupo exercem as suas atividades.
 
 3. A autoridade apropriada junta à notificação efetuada nos termos do n.º 1 uma explicação dos motivos pelos quais contempla a possibilidade de proceder à determinação em questão.
 
-4. Quando tiver sido efetuada uma notificação nos termos do n.º 1, a autoridade apropriada, após consulta das autoridades notificadas, avalia as seguintes questões:
+4. [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) Caso tenha sido efetuada uma notificação nos termos do n.º 1, a autoridade apropriada, após consultar as autoridades notificadas em conformidade com a alínea a), subalínea i), ou a alínea b) do referido número, avalia as seguintes questões:**◄**
 
 a) Existência ou não de uma medida alternativa ao exercício do poder de redução ou de conversão nos termos do artigo 59.º, n.º 3;
 

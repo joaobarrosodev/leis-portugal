@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-07-02 | leis-portugal (ato por identificar) |
 | 2017-07-20 | DIRETIVA (UE) 2017/1132 |
 | 2017-12-28 | DIRETIVA (UE) 2017/2399 |
+| 2020-01-07 | DIRETIVA (UE) 2019/879 e mais 1 ato |

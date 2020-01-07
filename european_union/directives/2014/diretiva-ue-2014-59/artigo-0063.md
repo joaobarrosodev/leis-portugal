@@ -10,9 +10,9 @@ c) Poderes para transferir ações e outros instrumentos de propriedade emitidos
 
 d) Poderes para transferir para outra entidade, com o consentimento dessa entidade, direitos, ativos e passivos de uma instituição objeto de resolução;
 
-e) Poderes para reduzir, incluindo até zero, o montante de capital ou o montante em dívida correspondente aos passivos elegíveis de uma instituição objeto de resolução;
+e) Poderes para reduzir, incluindo até zero, o montante de capital ou o montante em dívida correspondente aos [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄** de uma instituição objeto de resolução;
 
-f) Poderes para converter passivos elegíveis de uma instituição objeto de resolução em ações ordinárias ou outros instrumentos de propriedade dessa instituição ou entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d), de uma empresa-mãe relevante ou de uma instituição de transição para a qual são transferidos ativos, direitos ou passivos da instituição ou entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d);
+f) Poderes para converter [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄** de uma instituição objeto de resolução em ações ordinárias ou outros instrumentos de propriedade dessa instituição ou entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d), de uma empresa-mãe relevante ou de uma instituição de transição para a qual são transferidos ativos, direitos ou passivos da instituição ou entidade a que se refere o artigo 1.º, n.º 1, alíneas b), c) ou d);
 
 g) Poderes para extinguir os instrumentos de dívida emitidos por uma instituição objeto de resolução, com exceção dos passivos garantidos sujeitos ao disposto no artigo 44.º, n.º 2;
 
@@ -20,7 +20,7 @@ h) Poderes para reduzir, incluindo até zero, o montante nominal de ações ou o
 
 i) Poderes para exigir que uma instituição objeto de resolução ou uma instituição-mãe relevante emita novas ações, ou outros instrumentos de propriedade, ou outros instrumentos de capital, incluindo ações preferenciais e instrumentos convertíveis contingentes;
 
-j) Poderes para modificar ou alterar a data de vencimento de instrumentos de dívida e outros passivos elegíveis emitidos por uma instituição objeto de resolução ou para modificar o montante dos juros devidos ao abrigo de tais instrumentos e de outros passivos elegíveis, ou a data de vencimento dos juros, nomeadamente através da suspensão temporária de pagamentos, com exceção dos passivos garantidos sujeitos ao disposto no artigo 44.º, n.º 2;
+j) Poderes para modificar ou alterar a data de vencimento de instrumentos de dívida e outros [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄** emitidos por uma instituição objeto de resolução ou para modificar o montante dos juros devidos ao abrigo de tais instrumentos e de outros [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄**, ou a data de vencimento dos juros, nomeadamente através da suspensão temporária de pagamentos, com exceção dos passivos garantidos sujeitos ao disposto no artigo 44.º, n.º 2;
 
 k) Poderes para liquidar e rescindir contratos financeiros ou contratos de derivados para efeitos da aplicação do artigo 49.º;
 

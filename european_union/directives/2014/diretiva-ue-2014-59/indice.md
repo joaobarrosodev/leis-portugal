@@ -62,6 +62,8 @@
 
 [Artigo 16.º — Avaliação da resolubilidade para os grupos](artigo-0016.md)
 
+[Artigo 16.º-A — Poder para proibir determinadas distribuições](artigo-0016-a.md)
+
 [Artigo 17.º — Poderes para reduzir ou eliminar os impedimentos à resolubilidade](artigo-0017.md)
 
 [Artigo 18.º — Poderes para eliminar ou fazer face aos impedimentos à resolubilidade: tratamento de grupos](artigo-0018.md)
@@ -110,7 +112,13 @@
 
 [Artigo 32.º — Condições para desencadear a resolução](artigo-0032.md)
 
+[Artigo 32.º-A — Condições para desencadear a resolução de um organismo central e de instituições de crédito associadas de modo permanente a um organismo central](artigo-0032-a.md)
+
+[Artigo 32.º-B — Processos de insolvência em relação a instituições e entidades que não são sujeitas a uma medida de resolução](artigo-0032-b.md)
+
 [Artigo 33.º — Condições para desencadear a resolução em relação às instituições financeirase às companhias financeiras](artigo-0033.md)
+
+[Artigo 33.º-A — Poder para suspender determinadas obrigações](artigo-0033-a.md)
 
 [Artigo 34.º — Princípios gerais que regem a resolução](artigo-0034.md)
 
@@ -170,11 +178,39 @@
 
 [Artigo 44.º — Âmbito de aplicação do instrumento de recapitalização interna](artigo-0044.md)
 
+[Artigo 44.º-A — Venda de passivos elegíveis subordinados a clientes não profissionais](artigo-0044-a.md)
+
 ## Subsecção 2
 
 ### Requisito mínimo para os fundos próprios e para os passivos elegíveis
 
-[Artigo 45.º — Aplicação do requisito mínimo](artigo-0045.md)
+[Artigo 45.º — Aplicação e cálculo do requisito mínimo de fundos próprios e passivos elegíveis](artigo-0045.md)
+
+[Artigo 45.º-A — Isenção do requisito mínimo de fundos próprios e passivos elegíveis](artigo-0045-a.md)
+
+[Artigo 45.º-B — Passivos elegíveis para as entidades de resolução](artigo-0045-b.md)
+
+[Artigo 45.º-C — Determinação do requisito mínimo de fundos próprios e passivos elegíveis](artigo-0045-c.md)
+
+[Artigo 45.º-D — Determinação do requisito mínimo de fundos próprios e passivos elegíveis aplicável às entidades de resolução de G-SII e às filiais importantes da União de G-SII extra-UE](artigo-0045-d.md)
+
+[Artigo 45.º-E — Aplicação do requisito mínimo de fundos próprios e passivos elegíveis às entidades de resolução](artigo-0045-e.md)
+
+[Artigo 45.º-F — Aplicação do requisito mínimo de fundos próprios e passivos elegíveis a entidades que não sejam, elas próprias, entidades de resolução](artigo-0045-f.md)
+
+[Artigo 45.º-G — Dispensa para os organismos centrais e as instituições de crédito associadas de modo permanente a um organismo central](artigo-0045-g.md)
+
+[Artigo 45.º-H — Procedimento para determinar o requisito mínimo de fundos próprios e passivos elegíveis](artigo-0045-h.md)
+
+[Artigo 45.º-I — Reporte de supervisão e divulgação pública do requisito](artigo-0045-i.md)
+
+[Artigo 45.º-J — Comunicação de informações à EBA](artigo-0045-j.md)
+
+[Artigo 45.º-K — Incumprimento do requisito mínimo de fundos próprios e passivos elegíveis](artigo-0045-k.md)
+
+[Artigo 45.º-L — Relatórios](artigo-0045-l.md)
+
+[Artigo 45.º-M — Disposições transitórias e pós-resolução](artigo-0045-m.md)
 
 ## Subsecção 3
 
@@ -212,11 +248,15 @@
 
 ## CAPÍTULO V
 
-### Redução de instrumentos de capital
+### Redução ou conversão dos instrumentos de capital e dos passivos elegíveis
 
-[Artigo 59.º — Requisito de redução ou de conversão de instrumentos de capital](artigo-0059.md)
+[Artigo 59.º](artigo-0059.md)
 
-[Artigo 60.º — Disposições que regem a redução ou a conversão de instrumentos de capital](artigo-0060.md)
+[Requisito de redução ou de conversão dos instrumentos de capital relevantes e dos passivos elegíveis](requisito-de-reducao-ou-de-conversao-dos-instrumentos-de-cap.md)
+
+[Artigo 60.º](artigo-0060.md)
+
+[Disposições relativas à redução ou conversão dos instrumentos de capital relevantes e dos passivos elegíveis](disposicoes-relativas-a-reducao-ou-conversao-dos-instrumento.md)
 
 [Artigo 61.º — Autoridades responsáveis pela determinação](artigo-0061.md)
 
@@ -243,6 +283,8 @@
 [Artigo 70.º — Poderes para restringir a execução de penhoras de títulos](artigo-0070.md)
 
 [Artigo 71.º — Poderes para suspender temporariamente direitos de rescisão](artigo-0071.md)
+
+[Artigo 71.º-A — Reconhecimento contratual dos poderes de resolução de suspensão](artigo-0071-a.md)
 
 [Artigo 72.º — Exercício dos poderes de resolução](artigo-0072.md)
 
@@ -414,44 +456,46 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
+> ([^1^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0001)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0002)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
+> ([^2^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0002)) Diretiva (UE) 2019/2162 do Parlamento Europeu e do Conselho, de 27 de novembro de 2019, relativa à emissão de obrigações cobertas e à supervisão pública dessas obrigações e que altera as Diretivas 2009/65/CE e 2014/59/UE (JO L 328 de 18.12.2019, p. 29).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0003)) Diretiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de junho de 2002, relativa aos acordos de garantia financeira (JO L 168 de 27.6.2002, p. 43).
+> ([^3^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0003)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p.32).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0004)) Diretiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de março de 1997, relativa aos sistemas de indemnização dos investidores (JO L 84 de 26.3.1997, p. 22).
+> ([^4^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0004)) Diretiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de junho de 2002, relativa aos acordos de garantia financeira (JO L 168 de 27.6.2002, p. 43).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0005)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
+> ([^5^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0005)) Diretiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de março de 1997, relativa aos sistemas de indemnização dos investidores (JO L 84 de 26.3.1997, p. 22).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0006)) Diretiva 2001/23/CE do Conselho, de 12 de março de 2001, relativa à aproximação das legislações dos Estados-Membros respeitantes à manutenção dos direitos dos trabalhadores em caso de transferência de empresas ou de estabelecimentos, ou de partes de empresas ou de estabelecimentos (JO L 82 de 22.3.2001, p. 16).
+> ([^6^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0006)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0007)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0007)) Diretiva 2001/23/CE do Conselho, de 12 de março de 2001, relativa à aproximação das legislações dos Estados-Membros respeitantes à manutenção dos direitos dos trabalhadores em caso de transferência de empresas ou de estabelecimentos, ou de partes de empresas ou de estabelecimentos (JO L 82 de 22.3.2001, p. 16).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0008)) Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação e que altera a Diretiva 2001/34/CE (JO L 345 de 31.12.2003, p. 64).
+> ([^8^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0008)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0009)) Diretiva 2001/34/CE do Parlamento Europeu e do Conselho, de 28 de maio de 2001, relativa à admissão de valores mobiliários à cotação oficial de uma bolsa de valores e à informação a publicar sobre esses valores (JO L 184 de 6.7.2001, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0009)) Diretiva 2003/71/CE do Parlamento Europeu e do Conselho, de 4 de novembro de 2003, relativa ao prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação e que altera a Diretiva 2001/34/CE (JO L 345 de 31.12.2003, p. 64).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0010)) Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho, de 17 de junho de 2008, sobre a lei aplicável às obrigações contratuais (Roma I) (JO L 177 de 4.7.2008, p. 6).
+> ([^10^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0010)) Diretiva 2001/34/CE do Parlamento Europeu e do Conselho, de 28 de maio de 2001, relativa à admissão de valores mobiliários à cotação oficial de uma bolsa de valores e à informação a publicar sobre esses valores (JO L 184 de 6.7.2001, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0011)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
+> ([^11^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0011)) Regulamento (CE) n.º 593/2008 do Parlamento Europeu e do Conselho, de 17 de junho de 2008, sobre a lei aplicável às obrigações contratuais (Roma I) (JO L 177 de 4.7.2008, p. 6).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0012)) Diretiva (UE) 2017/2399 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a Diretiva 2014/59/UE do Parlamento Europeu e do Conselho no que respeita à posição dos instrumentos de dívida não garantidos na hierarquia da insolvência (JO L 345 de 27.12.2017, p. 96).
+> ([^12^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0012)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0014)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
+> ([^13^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0013)) Diretiva (UE) 2017/2399 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que altera a Diretiva 2014/59/UE do Parlamento Europeu e do Conselho no que respeita à posição dos instrumentos de dívida não garantidos na hierarquia da insolvência (JO L 345 de 27.12.2017, p. 96).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0015)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L173, de 12.6.2014, p. 190).».
+> ([^*1^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0015)) Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativo aos requisitos prudenciais para as instituições de crédito e para as empresas de investimento e que altera o Regulamento (UE) n.º 648/2012 (JO L 176 de 27.6.2013, p. 1).
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0016)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173, de 12.6.2014, p. 349).».
+> ([^*2^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0016)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L173, de 12.6.2014, p. 190).».
 
-> ([^*4^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0017)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».
+> ([^*3^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0017)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173, de 12.6.2014, p. 349).».
 
-> ([^*5^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0018)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».
+> ([^*4^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0018)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».
 
-> ([^*6^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0020)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».
+> ([^*5^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0019)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».
 
-> ([^*7^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0023)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173, de 12.6.2014, p. 149).
+> ([^*6^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0021)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».
 
-> ([^*8^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0024)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).»
+> ([^*7^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0024)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173, de 12.6.2014, p. 149).
 
-> ([^*9^](http://publications.europa.eu/resource/cellar/973e24d9-7b65-439e-afe5-d78c185eca4c.0015.02/DOC_1#src.E0025)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».
+> ([^*8^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0025)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).»
+
+> ([^*9^](http://publications.europa.eu/resource/cellar/84ea8cb9-53c8-11ea-aece-01aa75ed71a1.0018.03/DOC_4#src.E0026)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e resolução de instituições de crédito e empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE, e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173, de 12.6.2014, p. 190).».

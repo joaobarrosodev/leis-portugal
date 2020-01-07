@@ -8,7 +8,7 @@ b) Desde que, de acordo com a avaliação efetuada ao abrigo do artigo 36.º, a 
 
 i) instrumentos de capital relevantes emitidos pela instituição no exercício do poder referido no artigo 59.º, n.º 2, ou
 
-ii) passivos elegíveis emitidos pela instituição objeto de resolução no exercício do poder referido no artigo 63.º, n.º 1, alínea f).
+ii) [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄** emitidos pela instituição objeto de resolução no exercício do poder referido no artigo 63.º, n.º 1, alínea f).
 
 No que diz respeito ao primeiro parágrafo, alínea b), a conversão faz-se a uma taxa que dilua fortemente o valor das ações e dos outros instrumentos de propriedade existentes.
 

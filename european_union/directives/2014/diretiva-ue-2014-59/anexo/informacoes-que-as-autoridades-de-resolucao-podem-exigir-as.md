@@ -12,7 +12,7 @@ As autoridades de resolução podem exigir que as instituições apresentem, par
 
 5) Descrição pormenorizada dos componentes dos passivos da instituição e dos passivos de todas as suas entidades jurídicas, discriminados, no mínimo, por tipos e montantes de dívida a curto prazo e a longo prazo e de passivos garantidos, não garantidos e subordinados;
 
-6) Discriminação dos passivos da instituição que constituem passivos elegíveis;
+6) Discriminação dos passivos da instituição que constituem [**►M3**](http://publications.europa.eu/resource/celex/32019L0879) passivos incluídos no âmbito da recapitalização interna**◄**;
 
 7) Identificação dos processos necessários para determinar a favor de quem a instituição constituiu garantias, a pessoa que detém as garantias e a jurisdição em que as garantias estão localizadas;
 
