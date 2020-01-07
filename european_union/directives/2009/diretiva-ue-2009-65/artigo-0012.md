@@ -12,7 +12,7 @@ b) Esteja estruturada e organizada por forma a minimizar os riscos de os interes
 
 a) Não podem investir a totalidade ou parte da carteira de um investidor em unidades de participação de um organismo de investimento colectivo sob a sua gestão, salvo com o consentimento geral prévio do cliente;
 
-b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^5^](http://publications.europa.eu/resource/cellar/46376293-1e37-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0005)).
+b) Ficam sujeitas, no que se refere aos serviços previstos no n.º 3 do artigo 6.º, às disposições da Directiva 97/9/CE do Parlamento Europeu e do Conselho, de 3 de Março de 1997, relativa aos sistemas de indemnização dos investidores ([^5^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0005)).
 
 3. Sem prejuízo do disposto no artigo 116.º, a Comissão adopta, através de actos delegados [**►M4**](http://publications.europa.eu/resource/celex/32014L0091) nos termos do artigo 112.º -A**◄**, medidas destinadas a especificar os procedimentos e as regras referidos na alínea a) do segundo parágrafo do n.º 1 e as estruturas e requisitos organizativos necessários para minimizar os conflitos de interesses referidos na alínea b) do segundo parágrafo do n.º 1.
 

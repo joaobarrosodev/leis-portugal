@@ -22,7 +22,7 @@ e) Assegura que os rendimentos do OICVM sejam aplicados nos termos do direito na
 
 a) Abertas em nome do OICVM da sociedade gestora que atua por conta do OICVM ou do depositário que atua por conta do OICVM;
 
-b) Abertas junto de uma entidade a que se refere o artigo 18.º, n.º 1, alíneas a), b) e c), da Diretiva 2006/73/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/46376293-1e37-11e9-8d04-01aa75ed71a1.0019.03/DOC_1#E0010)); e
+b) Abertas junto de uma entidade a que se refere o artigo 18.º, n.º 1, alíneas a), b) e c), da Diretiva 2006/73/CE da Comissão ([^10^](http://publications.europa.eu/resource/cellar/ce02b69d-525a-11ea-aece-01aa75ed71a1.0019.03/DOC_1#E0010)); e
 
 c) Mantidas de acordo com os princípios estabelecidos no artigo 16.º da Diretiva 2006/73/CE.
 
