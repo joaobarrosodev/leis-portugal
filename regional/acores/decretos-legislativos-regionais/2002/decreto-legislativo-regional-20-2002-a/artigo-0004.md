@@ -12,4 +12,6 @@ d) Princípio da participação social através dos representantes institucionai
 
 e) Princípio da compatibilização dos planos regionais com o Orçamento e com os instrumentos de planeamento decorrentes da integração regional e nacional na União Europeia;
 
-f) Princípio da execução descentralizada dos planos regionais a nível da ilha e sectorial.
+f) Princípio da desagregação da programação, em termos espaciais, a nível de ilha e setorial.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 1/2020/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2020-127816253), publicado em 2020-01-08.

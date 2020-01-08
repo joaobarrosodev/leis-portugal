@@ -36,4 +36,6 @@ f) A especificação dos projectos e acções que compõem os diferentes program
 
 a) Nos relatórios trimestrais de execução financeira;
 
-b) No relatório anual de execução e avaliação material e financeira.
+b) No relatório anual de execução material e financeira.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 1/2020/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2020-127816253), publicado em 2020-01-08.

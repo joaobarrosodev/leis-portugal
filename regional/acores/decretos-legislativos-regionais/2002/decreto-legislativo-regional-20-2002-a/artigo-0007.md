@@ -12,4 +12,6 @@ b) Concretizar a estratégia e a programação aprovadas nos planos regionais;
 
 c) Coordenar a execução descentralizada dos planos;
 
-d) Assegurar a elaboração dos relatórios de execução e avaliação.
+d) Assegurar a elaboração dos relatórios de execução.
+
+> Alterado pelo/a [Decreto Legislativo Regional n.º 1/2020/A](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-2020-127816253), publicado em 2020-01-08.
