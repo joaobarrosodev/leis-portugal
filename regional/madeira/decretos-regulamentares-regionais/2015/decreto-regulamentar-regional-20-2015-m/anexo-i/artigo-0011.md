@@ -23,3 +23,5 @@ g) Coordenar as ações referentes à organização e à preservação do patrim
 h) Assegurar, a inovação e modernização dos serviços, a gestão e organização eficaz da informação, a redução da burocracia e o aumento da eficácia dos processos;
 
 i) Assegurar o normal funcionamento da SRE nas áreas que não sejam da competência específica de outros departamentos.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10

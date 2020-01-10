@@ -16,4 +16,6 @@
 
 8 - Em tudo aquilo que o presente diploma seja omisso relativamente ao sistema centralizado de gestão adotado pela SRE aplica-se o disposto no artigo 5.º-A do Decreto Legislativo Regional n.º 1/2009/M, de 12 de janeiro, com a redação dada pelo Decreto Legislativo Regional n.º 9/2010/M, de 4 de junho e alterado pelo n.º 26/2012/M, de 3 de setembro.
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2018/M - Diário da República n.º 24/2018, Série I de 2018-02-02](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2018-114627387), em vigor a partir de 2018-02-03

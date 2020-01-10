@@ -31,3 +31,5 @@ m) Exercer as demais competências que lhe forem atribuídas por lei.
 2 - Nas suas ausências e impedimentos, o diretor é substituído pelo diretor de serviços da Inspeção (DSI).
 
 3 - O diretor poderá delegar, nos termos da lei, no pessoal afeto à IRE as competências que entender por convenientes.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10

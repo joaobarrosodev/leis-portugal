@@ -13,3 +13,5 @@ b) Requisitar para exame, consulta e junção aos autos, livros, documentos, reg
 c) Recolher informações sobre as atividades inspecionadas e proceder a exames a quaisquer vestígios de infrações;
 
 d) Promover, nos termos legais aplicáveis, a selagem de quaisquer instalações, bem como a apreensão de documentos e objetos de prova em poder das entidades inspecionadas ou do seu pessoal, quando isso se mostre indispensável à realização da ação, para o que deve ser levantado o competente auto.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10

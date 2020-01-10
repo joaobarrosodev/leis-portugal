@@ -14,6 +14,8 @@
 
 ### Capítulo I — Natureza, Missão, Atribuições e Competências
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
+
 [Artigo 1.º — Natureza](anexo-i/artigo-0001.md)
 
 [Artigo 2.º — Missão](anexo-i/artigo-0002.md)
@@ -23,6 +25,8 @@
 [Artigo 4.º — Competências](anexo-i/artigo-0004.md)
 
 ### Capítulo II — Estrutura Orgânica
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
 
 [Artigo 5.º — Estrutura Geral](anexo-i/artigo-0005.md)
 
@@ -38,9 +42,15 @@
 
 ### Capítulo III — Dos Serviços
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
+
 #### Secção I — Serviços da administração direta
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
+
 ##### Subsecção I — Gabinete do Secretário Regional
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
 
 [Artigo 11.º — Missão e Competências](anexo-i/artigo-0011.md)
 
@@ -54,6 +64,8 @@
 
 ##### Subsecção II — Missão dos serviços
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
+
 [Artigo 16.º — Direção Regional de Educação](anexo-i/artigo-0016.md)
 
 [Artigo 17.º — Direção Regional de Planeamento, Recursos e Infraestruturas](anexo-i/artigo-0017.md)
@@ -65,6 +77,8 @@
 [Artigo 19.º-A — Direção Regional da Administração da Justiça](anexo-i/artigo-0019-a.md)
 
 ##### Subsecção III — Inspeção Regional de Educação
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
 
 [Artigo 20.º — Missão e atribuições](anexo-i/artigo-0020.md)
 
@@ -82,6 +96,8 @@
 
 ### Capítulo IV — Regime do Pessoal
 
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
+
 [Artigo 27.º — Carreiras e categorias](anexo-i/artigo-0027.md)
 
 [Artigo 28.º — Sistema Centralizado de Gestão](anexo-i/artigo-0028.md)
@@ -89,6 +105,8 @@
 [Artigo 29.º — Carreiras subsistentes](anexo-i/artigo-0029.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2020-127899796), em vigor a partir de 2020-01-10
 
 [Artigo 30.º — Extinção, criação e reestruturação de serviços](anexo-i/artigo-0030.md)
 
