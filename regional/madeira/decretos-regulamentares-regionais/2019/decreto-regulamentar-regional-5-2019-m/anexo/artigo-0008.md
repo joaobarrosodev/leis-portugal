@@ -12,14 +12,16 @@ d) Organizar e manter atualizados os registos biográficos do pessoal, e efetuar
 
 e) Instruir e dar seguimento aos processos de acidentes em serviço;
 
-f) Elaborar e propor um plano de formação dos docentes e não docentes, e coordenar e acompanhar a formação profissional do pessoal docente e não docente;
+f) Emitir parecer sobre o plano de formação profissional do pessoal não docente;
 
-g) Organizar ações de formação e seminários de curta duração, com o propósito de melhorar as competências dos trabalhadores do CEPAM e dos agentes educativos e culturais da Região Autónoma da Madeira (RAM);
+g) Coordenar e acompanhar o núcleo administrativo;
 
-h) Coordenar e acompanhar o núcleo administrativo;
+h) Exercer as demais funções que, dentro da sua área funcional, lhe sejam superiormente atribuídas;
 
-i) Exercer as demais funções que, dentro da sua área funcional, lhe sejam superiormente atribuídas.
+i) (Revogada).
 
 2 - A DRH é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
 
 3 - Na direta dependência da DRH funciona o Núcleo Administrativo (NA).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

@@ -22,4 +22,6 @@ h) Um representante da área das artes e espetáculos.
 
 3 - O presidente do CCE é designado por despacho do presidente do CEPAM.
 
-4 - O presidente do CEPAM, o DGR e os diretores de serviços da DSEA e da DSICEF podem participar nas reuniões, sem direito a voto.
+4 - O presidente do CEPAM, o DGR, o diretor pedagógico e os diretores de serviço da DSEA e da DSICEF podem participar nas reuniões, sem direito a voto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

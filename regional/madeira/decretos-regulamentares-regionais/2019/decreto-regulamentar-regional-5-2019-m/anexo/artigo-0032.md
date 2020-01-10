@@ -14,7 +14,7 @@ e) Definir critérios gerais nos domínios da informação e da orientação esc
 
 f) Promover a articulação e diversificação curricular, os apoios e complementos educativos e as modalidades especiais de educação escolar;
 
-g) Adotar os materiais escolares, ouvidos os grupos disciplinares;
+g) Adotar os materiais escolares, ouvidos os departamentos curriculares;
 
 h) Aprovar o desenvolvimento de experiências de inovação pedagógica e de formação, no âmbito da escola e em articulação com as instituições ou estabelecimentos do ensino superior vocacionados para a formação e a investigação;
 
@@ -23,3 +23,5 @@ i) Aprovar e apoiar iniciativas de índole formativa e cultural;
 j) Proceder ao acompanhamento e avaliação da execução das suas deliberações e recomendações;
 
 k) Incentivar as iniciativas dos alunos na comunidade escolar e garantir o apoio às mesmas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

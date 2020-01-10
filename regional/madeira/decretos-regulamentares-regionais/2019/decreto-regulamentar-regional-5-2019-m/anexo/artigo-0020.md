@@ -6,7 +6,7 @@ a) Supervisionar e dirigir as bibliotecas do CEPAM, zelando pelo cumprimento das
 
 b) Realizar e promover trabalhos de estudo e investigação, no âmbito da educação e formação no domínio das artes e organizar conferências e seminários de curta duração;
 
-c) Promover a edição de obras nos domínios da educação e formação na área das artes, que divulguem as atividades do CEPAM no plano regional, nacional e internacional;
+c) Promover a edição de obras nos domínios da educação e das artes, no plano regional, nacional e internacional;
 
 d) Realizar projetos pedagógicos de interesse científico-cultural para a RAM, em articulação com a DRE;
 
@@ -29,3 +29,5 @@ l) Exercer as demais funções que, dentro da sua área funcional, lhe sejam atr
 2 - A DSICEF é dirigida por um diretor de serviços, cargo de direção intermédia de 1.º grau.
 
 3 - Na direta dependência da DSICEF funcionam o Gabinete de Comunicações, Edições e Formação (GCEF) e o Gabinete de Investigação e Documentação (GID).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

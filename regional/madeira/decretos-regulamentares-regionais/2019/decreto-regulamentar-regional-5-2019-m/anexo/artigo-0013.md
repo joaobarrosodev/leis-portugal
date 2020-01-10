@@ -16,48 +16,54 @@ f) Elaborar o plano anual de escola e os relatórios periódicos e finais de exe
 
 g) Elaborar o regulamento interno da escola;
 
-h) Elaborar, em colaboração com o DRH, o plano e o relatório anual de formação, após audição do CP;
+h) Monitorizar a avaliação de conhecimentos dos formandos e alunos e realizar práticas de inovação pedagógica;
 
-i) Monitorizar a avaliação de conhecimentos dos formandos e alunos e realizar práticas de inovação pedagógica;
+i) Coordenar as atividades curriculares;
 
-j) Coordenar as atividades curriculares;
+j) Promover o cumprimento dos planos e programas de estudos;
 
-k) Promover o cumprimento dos planos e programas de estudos;
+k) Colaborar na elaboração e atualização de programas, da documentação técnico-didática e dos suportes pedagógicos necessários ao funcionamento das diferentes ações de formação;
 
-l) Colaborar na elaboração e atualização de programas, da documentação técnico-didática e dos suportes pedagógicos necessários ao funcionamento das diferentes ações de formação;
+l) Garantir a qualidade de ensino;
 
-m) Garantir a qualidade de ensino;
+m) Assegurar o cumprimento dos direitos e deveres dos professores, dos formadores, dos alunos e dos formandos;
 
-n) Assegurar o cumprimento dos direitos e deveres dos professores, dos formadores, dos alunos e dos formandos;
+n) Garantir as condições necessárias às candidaturas e processos de financiamento de projetos comunitários, designadamente do Fundo Social Europeu (FSE) e iniciativas comunitárias;
 
-o) Garantir as condições necessárias às candidaturas e processos de financiamento de projetos comunitários, designadamente do Fundo Social Europeu (FSE) e iniciativas comunitárias;
+o) Supervisionar os processos de admissão e seleção dos formandos e propor ao presidente do CEPAM a lista dos candidatos para homologação;
 
-p) Supervisionar os processos de admissão e seleção dos formandos e propor ao presidente do CEPAM a lista dos candidatos para homologação;
+p) Assegurar a coordenação e gestão do pessoal docente;
 
-q) Assegurar a coordenação e gestão do pessoal docente;
+q) Superintender na elaboração de horários e distribuição de serviço docente;
 
-r) Superintender na elaboração de horários e distribuição de serviço docente e não docente;
+r) Designar os tutores;
 
-s) Designar os tutores;
+s) Coordenar, em colaboração com o GIPE, a participação do CEPAM nos intercâmbios ou experiências de formação;
 
-t) Coordenar, em colaboração com o DGFP a participação do CEPAM nos intercâmbios ou experiências de formação nacionais e internacionais;
+t) Assegurar o cumprimento das deliberações tomadas pelo CP;
 
-u) Assegurar o cumprimento das deliberações tomadas pelo CP;
+u) Assegurar o cumprimento do presente diploma, do regime legal aplicável às escolas profissionais e demais regulamentação em vigor;
 
-v) Assegurar o cumprimento do presente diploma, do regime legal aplicável às escolas profissionais e demais regulamentação em vigor;
+v) Exercer as demais funções que, dentro da sua área funcional, lhe sejam atribuídas.
 
-w) Exercer as demais funções que, dentro da sua área funcional, lhe sejam atribuídas.
+w) (Revogada).
 
 2 - Na dependência do DP funcionam as seguintes estruturas, que colaboram com o CP e com o presidente do CEPAM:
 
-a) O departamento de ensino profissional;
+a) A área de alunos;
 
-b) O departamento de ensino artístico especializado;
+b) A coordenação de polos e núcleos;
 
-c) Outros departamentos artísticos que venham a ser criados em sede de regulamento interno;
+c) O departamento de ensino profissional;
 
-d) O serviço de psicologia e orientação profissional.
+d) O departamento de ensino artístico especializado;
 
-3 - As estruturas, a que se refere o número anterior, são coordenadas por trabalhadores designados pelo presidente do CEPAM.
+e) Outros departamentos artísticos que venham a ser criados em sede de regulamento interno;
 
-4 - As atribuições e tarefas das estruturas, a que se refere o n.º 2, constam do regulamento interno.
+f) O serviço de psicologia e orientação profissional.
+
+3 - As atribuições e tarefas das estruturas, a que se refere o n.º 2, bem como o modo de designação dos seus coordenadores, constam do regulamento interno.
+
+4 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

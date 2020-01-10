@@ -4,10 +4,14 @@
 
 a) Os coordenadores dos departamentos curriculares;
 
-b) O representante dos coordenadores dos núcleos;
+b) O representante dos coordenadores dos polos e núcleos;
 
-c) Os convidados que forem considerados oportunos, sem direito a voto.
+c) O representante do departamento do ensino profissional;
+
+d) Os convidados que forem considerados oportunos, sem direito a voto.
 
 2 - A forma de designação dos representantes das estruturas de gestão intermédia de cariz pedagógico a que se refere o número anterior, bem como a definição dos departamentos curriculares constam do regulamento interno.
 
 3 - O presidente do CEPAM e o diretor de serviços da DSEA podem participar nas reuniões sem direito a voto.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

@@ -38,7 +38,7 @@ q) Autorizar despesas inerentes à formação e progressão adequada dos seus al
 
 r) Estabelecer protocolos e celebrar acordos de cooperação com outras instituições ou escolas;
 
-s) Dar pareceres ao Gabinete do Ensino Superior do Gabinete do Secretário Regional de Educação sobre bolsas de estudo e outros pedidos de apoio nas áreas do ensino artístico sob a tutela do CEPAM;
+s) Dar pareceres ao Gabinete do Ensino Superior do Gabinete do Secretário Regional de Educação, Ciência e Tecnologia sobre bolsas de estudo e outros pedidos de apoio nas áreas do ensino artístico sob a tutela do CEPAM;
 
 t) Superintender pedagogicamente as atividades letivas do CEPAM;
 
@@ -46,8 +46,10 @@ u) Superintender as áreas curriculares de música, teatro e dança do CEPAM;
 
 v) Analisar os relatórios periódicos e finais de execução do plano anual de escola;
 
-w) Assegurar as relações com o Secretário Regional de Educação e com os demais organismos públicos.
+w) Assegurar as relações com o Secretário Regional de Educação, Ciência e Tecnologia e com os demais organismos públicos.
 
-2 - O presidente do CEPAM pode delegar competências nos diretores previstos no n.º 2 do artigo 5.º
+2 - O presidente do CEPAM pode, nos termos da lei, delegar as competências que julgar convenientes no pessoal afeto ao CEPAM.
 
-3 - O presidente do CEPAM é substituído, nas suas ausências e impedimentos, pelo DGR.
+3 - O presidente do CEPAM é substituído, nas suas ausências e impedimentos, pelo diretor pedagógico e, na ausência ou impedimento deste, pelo diretor de serviços mais antigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

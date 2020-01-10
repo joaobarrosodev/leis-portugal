@@ -18,7 +18,7 @@ g) Elaborar e manter atualizadas as previsões financeiras em concordância com 
 
 h) Arrecadar e escriturar as receitas, processar e liquidar, nos termos legais, as despesas inerentes ao exercício da atividade;
 
-i) Elaborar a conta de gerência, obter a aprovação do CA e submeter, dentro do prazo legal, à Secção Regional da Madeira do Tribunal de Contas;
+i) Elaborar a conta de gerência, obter a aprovação do CA e submeter, dentro do prazo legal, à Secção Regional da Madeira do Tribunal de Contas e demais entidades;
 
 j) Coordenar a obtenção e a sistematização dos contributos das diversas estruturas, necessárias à elaboração do relatório de execução do PIDDAR;
 
@@ -40,8 +40,12 @@ r) Assegurar a gestão dos serviços de cantinas, bares;
 
 s) Coordenar todas as funções administrativas do Núcleo de Controlo Orçamental;
 
-t) Exercer as demais funções que, dentro da sua área funcional, lhe sejam atribuídas.
+t) Executar os pedidos de reembolso e saldo, em articulação com o GIPE;
+
+u) Exercer as demais funções que, dentro da sua área funcional, lhe sejam atribuídas.
 
 2 - A DGFP é dirigida por um chefe de divisão, cargo de direção intermédia de 2.º grau.
 
 3 - Na direta dependência da DGFP funciona o Núcleo de Controlo Orçamental (NCO).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

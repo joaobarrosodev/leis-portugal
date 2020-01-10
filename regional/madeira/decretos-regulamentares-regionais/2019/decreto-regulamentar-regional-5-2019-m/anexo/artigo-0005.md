@@ -4,7 +4,7 @@
 
 2 - O presidente do CEPAM é apoiado por:
 
-a) O Diretor de Gestão de Recursos (DGR), equiparado, para todos os efeitos legais, a subdiretor regional, cargo de direção superior de 2.º grau;
+a) O diretor de Gestão de Recursos (DGR), equiparado, para todos os efeitos legais, a diretor de serviços, cargo de direção intermédia de 1.º grau;
 
 b) O diretor pedagógico (DP), equiparado, para todos os efeitos legais, a diretor de serviços, cargo de direção intermédia de 1.º grau.
 
@@ -19,3 +19,5 @@ e) O Gabinete de Inovação e Produção Artística (GIPA).
 a) Direção de Serviços de Expressões Artísticas (DSEA);
 
 b) Direção de Serviços de Investigação, Comunicação, Edições e Formação (DSICEF).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10

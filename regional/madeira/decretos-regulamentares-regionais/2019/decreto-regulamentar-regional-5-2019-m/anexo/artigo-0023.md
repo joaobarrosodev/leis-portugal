@@ -4,7 +4,7 @@
 
 a) A realização de formação adequada, em articulação com o DP e a DRH, com caráter de regularidade, aos trabalhadores, com vista à sua valorização e à melhoria da qualidade dos serviços prestados;
 
-b) Produzir conteúdos formativos e ações de formação de curta duração, com especial ênfase no domínio das artes, de forma a melhorar as competências dos agentes educativos e culturais da RAM;
+b) Produzir conteúdos formativos e ações de formação de curta duração, com especial ênfase no domínio das artes, de forma a melhorar as competências dos trabalhadores do CEPAM e dos agentes educativos e culturais da RAM;
 
 c) Organizar em parceria com instituições do ensino superior, cursos profissionais superiores e outros, na área das artes;
 
@@ -21,3 +21,5 @@ h) Apoiar o Núcleo de Estudos Artísticos nos projetos de investigação;
 i) Exercer as demais funções que, dentro da sua área funcional, lhe sejam atribuídas.
 
 2 - O NFRP é coordenado por um trabalhador a designar pelo presidente do CEPAM.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 3/2020/M - Diário da República n.º 6/2020, Série I de 2020-01-09](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/3-2020-127899797), em vigor a partir de 2020-01-10
