@@ -317,7 +317,9 @@
 | Suínos | 400 μg/kg 100 μg/kg 800 μg/kg 800 μg/kg | Músculo Pele e tecido adiposo Fígado Rim |  |  |  |  |
 | Aves de capoeira | 300 μg/kg 400 μg/kg 1 900 μg/kg 600 μg/kg | Músculo Pele e tecido adiposo Fígado Rim |  |  |  |  |
 | Todas as outras espécies destinadas à produção de alimentos | 300 μg/kg 100 μg/kg 800 μg/kg 600 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
-| Diflubenzurão | Diflubenzurão | Salmonídeos | 1 000 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
+| [▼M80](http://publications.europa.eu/resource/celex/32019R1881) |  |  |  |  |  |  |
+| Diflubenzurão | Diflubenzurão | *Salmonídeos* | 10 μg/kg | Músculo e pele em proporções naturais | NENHUMA ENTRADA | Agentes antiparasitários/Agentes contra os ectoparasitas |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | 3,5-Di-iodo-L-tirosina | NÃO SE APLICA | Todos os mamíferos destinados à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Di-hidroestreptomicina | Di-hidroestreptomicina | Todos os ruminantes, suínos, coelhos | 500 μg/kg 500 μg/kg 500 μg/kg 1 000 μg/kg | Músculo Tecido adiposo Fígado Rim | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
 | Todos os ruminantes | 200 μg/kg | Leite |  |  |  |  |
@@ -705,6 +707,10 @@
 | Orgoteína | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Ornitina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Orotato de magnésio | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
+| [▼M79](http://publications.europa.eu/resource/celex/32019R0238) |  |  |  |  |  |  |
+| Ovotransferrina | NÃO SE APLICA | Galinhas | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização por inalação | Agentes anti-infecciosos |
+| Todas as aves de capoeira à exceção de galinhas | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização por inalação Não utilizar em animais produtores de ovos |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Oxacilina | Oxacilina | Todas as espécies destinadas à produção de alimentos | 300 μg/kg 300 μg/kg 300 μg/kg 300 μg/kg 30 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o tecido adiposo, fígado e rim não se aplicam aos peixes de barbatana. Para suínos e aves de capoeira, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais». Não utilizar em animais produtores de ovos para consumo humano | Agentes anti-infecciosos/antibióticos |
 | Oxfendazole | Soma de resíduos extractáveis que podem ser oxidados em oxfendazole-sulfona | Todos os ruminantes, suínos, equídeos | 50 μg/kg 50 μg/kg 500 μg/kg 50 μg/kg | Músculo Tecido adiposo Fígado Rim | Para suínos, o LMR para o tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes antiparasitários/Agentes activos contra os endoparasitas |
 | Todos os ruminantes | 10 μg/kg | Leite |  |  |  |  |
@@ -726,7 +732,12 @@
 | Papaverina | NÃO SE APLICA | Bovinos | LMR não exigido | NÃO SE APLICA | Exclusivamente para vitelos recém-nascidos | NENHUMA ENTRADA |
 | Paracetamol | NÃO SE APLICA | Suínos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso oral | NENHUMA ENTRADA |
 | Parconazole | NÃO SE APLICA | Pintadas | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
-| Paromomicina | Paromomicina | Todas as espécies destinadas à produção de alimentos | 500 μg/kg 1 500 μg/kg 1 500 μg/kg | Músculo Fígado Rim | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o fígado e rim não se aplicam aos peixes de barbatana. Não utilizar em animais produtores de leite ou ovos para consumo humano. | Agentes anti-infecciosos/antibióticos |
+| [▼M78](http://publications.europa.eu/resource/celex/32018R1967) |  |  |  |  |  |  |
+| Paromomicina | Paromomicina | Todas as espécies destinadas à produção de alimentos | 500 μg/kg | Músculo | No tocante aos peixes de barbatana, o LMR para músculo refere-se a «músculo e pele em proporções naturais». Os LMR para o fígado e rim não se aplicam aos peixes de barbatana. Não utilizar em animais produtores de leite para consumo humano. | Agentes anti-infecciosos/antibióticos |
+| 1 500 μg/kg | Fígado |  |  |  |  |  |
+| 1 500 μg/kg | Rim |  |  |  |  |  |
+| 200 μg/kg | Ovos |  |  |  |  |  |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Peforrelina | NÃO SE APLICA | Suínos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | Penetamato | Benzilpenicilina | Todos os mamíferos destinados à produção de alimentos | 50 μg/kg 50 μg/kg 50 μg/kg 50 μg/kg 4 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante aos suínos, o LMR para tecido adiposo refere-se a «pele e tecido adiposo em proporções naturais» | Agentes anti-infecciosos/antibióticos |
 | Pepsina | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |

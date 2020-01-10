@@ -49,3 +49,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-06-03 | REGULAMENTO DE EXECUÇÃO (UE) 2018/523 |
 | 2018-07-16 | REGULAMENTO DE EXECUÇÃO (UE) 2018/721 e mais 1 ato |
 | 2018-09-29 | REGULAMENTO DE EXECUÇÃO (UE) 2018/1076 |
+| 2020-01-10 | REGULAMENTO DE EXECUÇÃO (UE) 2018/1967 e mais 2 atos |
