@@ -5,3 +5,5 @@
 2 - Havendo fundamento para a recusa, a secção de processos efetua a notificação da mesma por via eletrónica.
 
 3 - Sem prejuízo do benefício concedido ao autor nos termos do artigo 560.º do Código de Processo Civil, decorrido que seja o prazo para a reclamação da recusa, ou, havendo reclamação, após o trânsito em julgado da decisão que confirme o não recebimento, considera-se a peça recusada, ordenando o juiz a respetiva baixa na distribuição.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 4/2020 - Diário da República n.º 8/2020, Série I de 2020-01-13](https://diariodarepublica.pt/dr/detalhe/portaria/4-2020-127970107), em vigor a partir de 2020-01-14

@@ -10,6 +10,8 @@
 
 ### Capítulo II — Apresentação de peças processuais, documentos e processo instrutor por mandatários e representantes em juízo
 
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 4/2020 - Diário da República n.º 8/2020, Série I de 2020-01-13](https://diariodarepublica.pt/dr/detalhe/portaria/4-2020-127970107), em vigor a partir de 2020-01-14
+
 [Artigo 3.º — Apresentação de peças processuais, documentos e processo instrutor por via eletrónica](artigo-0003.md)
 
 [Artigo 4.º — Registo de utilizadores](artigo-0004.md)
@@ -25,6 +27,8 @@
 [Artigo 9.º — Pluralidade de mandatários ou representantes](artigo-0009.md)
 
 [Artigo 10.º — Dimensão da peça processual e dos documentos](artigo-0010.md)
+
+[Artigo 10.º-A — Prática de atos processuais por entidades públicas no âmbito do processo judicial tributário](artigo-0010-a.md)
 
 [Artigo 11.º — Requisitos da transmissão eletrónica de dados](artigo-0011.md)
 
@@ -66,6 +70,8 @@
 
 [Artigo 24.º-A — Consulta de processos pelas partes e por quem revele interesse atendível](artigo-0024-a.md)
 
+[Artigo 24.º-B — Consulta de processos por entidades públicas no âmbito do processo judicial tributário](artigo-0024-b.md)
+
 ### Capítulo VII — Organização de suporte físico
 
 [Artigo 25.º — Peças processuais e documentos em suporte físico](artigo-0025.md)
@@ -78,7 +84,15 @@
 
 [Artigo 27.º — Recursos](artigo-0027.md)
 
-### Capítulo X — Disposições transitórias e finais
+### Capítulo X — Registo de Sentenças e Acórdãos
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 4/2020 - Diário da República n.º 8/2020, Série I de 2020-01-13](https://diariodarepublica.pt/dr/detalhe/portaria/4-2020-127970107), em vigor a partir de 2020-01-14
+
+[Artigo 27.º-A — Registo de sentenças e acórdãos](artigo-0027-a.md)
+
+### Capítulo XI — Disposições transitórias e finais
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 4/2020 - Diário da República n.º 8/2020, Série I de 2020-01-13](https://diariodarepublica.pt/dr/detalhe/portaria/4-2020-127970107), em vigor a partir de 2020-01-14
 
 [Artigo 28.º — Aplicação no tempo](artigo-0028.md)
 
