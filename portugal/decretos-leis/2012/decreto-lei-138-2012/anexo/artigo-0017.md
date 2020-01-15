@@ -30,6 +30,10 @@ d) Condição de estudante em território nacional há, pelo menos, 185 dias.
 
 11 - A revalidação das cartas de condução de qualquer uma das categorias AM, A1, A2, A, B1, B e BE, determina a revalidação de qualquer das outras categorias, desde que o atestado médico emitido para efeitos de revalidação a elas faça menção.
 
+12 - Podem ser definidos mecanismos de revalidação automática das cartas de condução por portaria dos membros do Governo responsáveis pelas áreas da modernização administrativa e dos transportes.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 2/2020 - Diário da República n.º 9/2020, Série I de 2020-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2020-128071719), em vigor a partir de 2020-01-15
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 37/2014 - Diário da República n.º 52/2014, Série I de 2014-03-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2014-571913), em vigor a partir de 2014-03-19

@@ -30,7 +30,7 @@
 
 [Artigo 9.º — Validade dos títulos de condução anteriores](artigo-0009.md)
 
-[Artigo 10.º — Regime de emissão dos títulos de condução](artigo-0010.md)
+[Artigo 10.º — Regime de emissão, revalidação, substituição, segundas vias e trocas de títulos de condução nacionais e estrangeiros](artigo-0010.md)
 
 [Artigo 11.º — Veículos licenciados](artigo-0011.md)
 

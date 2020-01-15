@@ -6,7 +6,7 @@ a) Até ao termo de validade do título estrangeiro, se for emitido por Estado-m
 
 b) Findo o prazo fixado no n.º 4 do artigo anterior, se o título estrangeiro for vitalício e emitido por Estado-membro da União Europeia ou do espaço económico europeu, no prazo de dois anos;
 
-c) No prazo de 90 dias, contado da data de fixação de residência do seu titular em Portugal, se o título for um dos mencionados nas alíneas c) ou d) do n.º 1 do artigo 125.º do Código da Estrada.
+c) No prazo de dois anos a contar da data de fixação de residência do seu titular em Portugal, se o título for um dos mencionados nas alíneas c) ou d) do n.º 1 do artigo 125.º do Código da Estrada.
 
 2 - Só podem ser trocados os títulos de condução definitivos de modelo aprovado pelo respetivo país emissor, devendo o processo ser instruído com:
 
@@ -25,6 +25,8 @@ c) Declaração que ateste a validade do título de condução emitida pelo resp
 6 - Na carta de condução concedida por troca, bem como em qualquer revalidação ou substituição posterior, são registados o número do título estrangeiro que lhe deu origem e o respetivo Estado emissor.
 
 7 - Não obstante os averbamentos constantes do título estrangeiro, as disposições nacionais relativas a prazos de validade e de aptidão física, mental e psicológica dos condutores são exigidas para a emissão de carta de condução portuguesa por troca, substituição ou revalidação daquele título, sendo as condições de aptidão do condutor, verificadas antes da emissão do título nacional.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 2/2020 - Diário da República n.º 9/2020, Série I de 2020-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2020-128071719), em vigor a partir de 2020-01-15
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
 
