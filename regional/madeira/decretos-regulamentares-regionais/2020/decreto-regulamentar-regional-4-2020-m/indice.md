@@ -1,0 +1,41 @@
+# Decreto Regulamentar Regional n.º 4/2020/M
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Natureza, missão, atribuições e competências
+
+[Artigo 1.º — Natureza e missão](artigo-0001.md)
+
+[Artigo 2.º — Atribuições e competências](artigo-0002.md)
+
+### Capítulo II — Estrutura orgânica
+
+[Artigo 3.º — Estrutura geral](artigo-0003.md)
+
+### Capítulo III — Dos serviços da administração direta
+
+[Artigo 4.º — Missão e atribuições](artigo-0004.md)
+
+[Artigo 5.º — Organização interna do Gabinete do Presidente do Governo Regional](artigo-0005.md)
+
+[Artigo 6.º — Competências](artigo-0006.md)
+
+[Artigo 7.º — Missão e atribuições](artigo-0007.md)
+
+### Capítulo IV — Pessoal
+
+[Artigo 8.º — Regime de pessoal](artigo-0008.md)
+
+[Artigo 9.º — Carreira subsistente](artigo-0009.md)
+
+### Capítulo V — Disposições finais e transitórias
+
+[Artigo 10.º — Dotação de cargos de direção](artigo-0010.md)
+
+[Artigo 11.º — Diplomas orgânicos](artigo-0011.md)
+
+[Artigo 12.º — Norma revogatória](artigo-0012.md)
+
+[Artigo 13.º — Entrada em vigor](artigo-0013.md)
+
+[Anexo I — Mapa de cargos de direção superior e chefia da administração direta](anexo-i/anexo.md)
