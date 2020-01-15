@@ -4,7 +4,7 @@
 
 a) A recuperação, aquisição e montagem de cais ou estruturas flutuantes;
 
-b) A construção, recuperação e ampliação de cais, rampas de varagem, terraplenos, muros, enrocamentos e elementos prefabricados de proteção, bem como a execução de dragagens associadas;
+b) A construção, recuperação e ampliação de cais, rampas de varagem, terraplenos, muros, enrocamentos e elementos prefabricados de proteção, bem como a execução de dragagens que constituam parte do investimento;
 
 c) A aquisição e montagem de meios e equipamentos de movimentação e manuseamento dos produtos da pesca, de atracação, de varagem e de alagem das embarcações de pesca;
 
@@ -73,6 +73,8 @@ h) Encargos financeiros, à exceção dos previstos na alínea v) do n.º 1, ban
 i) Relacionadas com o comércio retalhista.
 
 6 - Sem prejuízo do disposto nos números anteriores, podem ser consideradas elegíveis outras despesas desde que imprescindíveis à realização dos objetivos subjacentes à operação e aprovadas pelo gestor.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 6/2020 - Diário da República n.º 9/2020, Série I de 2020-01-14](https://diariodarepublica.pt/dr/detalhe/portaria/6-2020-128071724), em vigor a partir de 2020-01-15, produz efeitos a partir de 2016-03-29
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 53/2017 - Diário da República n.º 24/2017, Série I de 2017-02-02](https://diariodarepublica.pt/dr/detalhe/portaria/53-2017-106388653), em vigor a partir de 2017-02-03
 
