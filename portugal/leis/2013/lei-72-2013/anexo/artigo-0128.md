@@ -22,12 +22,14 @@ a) Não for possível comprovar o requisito exigido no número anterior; ou
 
 b) Existam dúvidas justificadas sobre a autenticidade do título cuja troca é requerida.
 
-c) Não for requerida a troca do título estrangeiro no prazo estabelecido no n.º 4 do artigo 125.º;
+c) Não for requerida a troca do título estrangeiro no prazo de dois anos, contados a partir da data da fixação da residência em Portugal.
 
 d) Não for requerida dois anos após o termo do prazo fixado para a troca de título de condução vitalício emitido por Estado-membro da União Europeia ou do espaço económico europeu;
 
 e) Exista registo de prova prática realizada em território nacional, em data posterior à da obtenção do título estrangeiro, com resultado de reprovado.
 
 8 - A troca de título de condução estrangeiro é condicionada à aprovação do requerente a uma prova teórica componente do exame de condução quando exista registo de prova teórica realizada em território nacional, em data posterior à da obtenção do título estrangeiro, com resultado de reprovado.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 2/2020 - Diário da República n.º 9/2020, Série I de 2020-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2020-128071719), em vigor a partir de 2020-01-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 40/2016 - Diário da República n.º 145/2016, Série I de 2016-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/40-2016-75060359), em vigor a partir de 2016-07-30
