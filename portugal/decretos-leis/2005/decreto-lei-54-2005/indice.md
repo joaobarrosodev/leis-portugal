@@ -38,7 +38,9 @@
 
 [Artigo 9.º — Chapas de matrícula](anexo/artigo-0009.md)
 
-### Capítulo II — Emissão de chapas de matrícula dos modelos constantes dos anexos III e IV
+### Capítulo II — Emissão de chapas de matrícula dos modelos constantes dos anexos iii, iv e v
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 2/2020 - Diário da República n.º 9/2020, Série I de 2020-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2020-128071719), em vigor a partir de 2020-01-15
 
 [Artigo 10.º — Manipuladores](anexo/artigo-0010.md)
 
@@ -78,4 +80,8 @@
 
 [Anexo IV](anexo-iv/anexo.md)
 
-## Anexo V — (ver modelos no documento original)
+[Anexo V](anexo-v/anexo.md)
+
+## Anexo VI — (ver modelos no documento original)
+
+> Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 2/2020 - Diário da República n.º 9/2020, Série I de 2020-01-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/2-2020-128071719), em vigor a partir de 2020-01-15
