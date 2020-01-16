@@ -10,9 +10,9 @@ Sótãos sem pé-direito regulamentar para fins habitacionais;
 
 Áreas destinadas a estacionamento, quando localizado em cave;
 
-Áreas destinadas a arrecadações de apoio às diversas unidades de utilização do edifício e serviços técnicos, quando localizados em cave;
+Varandas descobertas;
 
-Varandas e terraços descobertos;
+Terraços descobertos;
 
 Espaços livres de uso público cobertos pela edificação;
 
@@ -45,3 +45,5 @@ o) «Parcela» o prédio correspondente a uma unidade cadastral não resultante 
 p) «Polígono de base» o perímetro que demarca a área na qual pode ser implantado o edifício, incluindo os pisos em cave;
 
 q) «Prédio» a unidade de propriedade fundiária, na titularidade de uma pessoa singular ou colectiva, ou em regime de compropriedade, podendo classificar-se como urbano, rústico ou misto e, eventualmente, a sujeitar a operação urbanística.
+
+> Alterado pelo/a [Aviso n.º 4532/2015](https://diariodarepublica.pt/dr/detalhe/aviso/4532-2015-67085354), publicado em 2015-04-27.

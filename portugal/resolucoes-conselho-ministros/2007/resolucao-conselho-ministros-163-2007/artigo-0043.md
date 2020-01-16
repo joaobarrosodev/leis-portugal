@@ -14,4 +14,6 @@ e) Construções destinadas a empreendimentos turísticos, recreativos ou de val
 
 2 - Em qualquer das situações referidas nos números anteriores, a cércea dos novos edifícios ou da ampliação de edifícios existentes não pode ser superior a 7 m, excepto a inerente a instalações técnicas especiais de prevenção a incêndios, de valorização energética e de aproveitamento de recursos florestais.
 
-3 - Admite-se o licenciamento de pedreiras e a ampliação de pedreiras existentes desde que cumpram o disposto nos n.os 7 e 8 do artigo 39.º
+3 - Admite-se o licenciamento de pedreiras e a ampliação de pedreiras existentes desde que cumpram o disposto nos n.os 8 e 9 do artigo 39.º
+
+> Alterado pelo/a [Aviso n.º 4532/2015](https://diariodarepublica.pt/dr/detalhe/aviso/4532-2015-67085354), publicado em 2015-04-27.

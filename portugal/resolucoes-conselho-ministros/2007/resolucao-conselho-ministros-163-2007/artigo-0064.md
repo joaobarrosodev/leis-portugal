@@ -40,11 +40,11 @@ b) Parâmetros - o índice médio de utilização é de 0,4;
 
 c) Forma de execução - a urbanização e a edificação processam-se no âmbito de unidades de execução por compensação ou cooperação ou operações de loteamento, eventualmente precedidas de plano de pormenor;
 
-4) UOP da expansão sudoeste da cidade:
+4) UOPG da expansão sudoeste da cidade:
 
-a) Objectivos:
+a) Objetivos:
 
-Abrange uma área com cerca de 20,70 ha e destina-se, predominantemente, a habitação colectiva, incluindo comércio e serviços complementares;
+Abrange uma área com cerca de 20,70 ha e destina-se, predominantemente, a habitação coletiva, incluindo comércio e serviços complementares;
 
 Pretende-se a consolidação da frente urbana da EN 15, garantindo, a partir desta, permeabilidade visual sobre a unidade em causa, e a mitigação do atravessamento pelo IC 35;
 
@@ -174,11 +174,11 @@ Abrange uma área com cerca de 101,90 ha e corresponde à área da freguesia de 
 
 Enquanto não estiver publicado o referido plano de urbanização, a ocupação, o uso e a transformação do solo regem-se pelo presente Regulamento;
 
-13) UOPG da expansão norte de Novelas:
+13) UOPG da Expansão Norte de Novelas:
 
 a) Objectivos:
 
-Abrange uma área com cerca de 9,30 ha e destina-se à expansão residencial de Novelas no sentido norte, até à fronteira com o concelho de Paredes;
+Abrange uma área com cerca de 7,10 ha e destina-se à expansão residencial de Novelas no sentido norte, até à fronteira com o concelho de Paredes;
 
 b) Parâmetros:
 
@@ -354,7 +354,7 @@ c) Forma de execução - a urbanização e a edificação são precedidas de ope
 
 27) UOPG de Abragão:
 
-Abrange uma área da ordem dos 103,40 ha e corresponde à área de Abragão a sujeitar a plano de urbanização;
+Abrange uma área da ordem dos 103,50 ha e corresponde à área de Abragão a sujeitar a plano de urbanização;
 
 Enquanto não estiver publicado o plano de urbanização, a ocupação, o uso e a transformação do solo regem-se pelo presente Regulamento;
 
@@ -419,3 +419,5 @@ O índice médio de utilização é de 0,25;
 A cedência para espaços verdes e equipamentos de utilização colectiva é, no mínimo, de 20 % da área total da UOPG;
 
 c) Forma de execução - a urbanização e a edificação devem ser precedidas por operações de loteamento, eventualmente enquadradas por plano de pormenor.
+
+> Alterado pelo/a [Aviso n.º 4532/2015](https://diariodarepublica.pt/dr/detalhe/aviso/4532-2015-67085354), publicado em 2015-04-27.
