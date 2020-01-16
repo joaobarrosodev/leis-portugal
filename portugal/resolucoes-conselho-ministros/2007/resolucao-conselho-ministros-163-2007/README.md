@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-10-12 | Resolução do Conselho de Ministros n.º 163/2007 |
+| 2020-01-16 | Aviso n.º 4364/2013 e mais 3 atos |

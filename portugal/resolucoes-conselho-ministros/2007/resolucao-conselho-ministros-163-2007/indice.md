@@ -200,6 +200,8 @@
 
 [Artigo 65.º — Alterações à legislação](artigo-0065.md)
 
+[Artigo 65.º-A — Regularização no âmbito do RERAE](artigo-0065-a.md)
+
 [Artigo 66.º — Acertos e rectificação de classes e categorias](artigo-0066.md)
 
 [Artigo 67.º — Entrada em vigor e revisão](artigo-0067.md)
