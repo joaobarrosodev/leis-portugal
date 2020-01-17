@@ -1,0 +1,5 @@
+###### Artigo 13.º — Direção Regional do Orçamento e Tesouro
+
+1 - A Direção Regional do Orçamento e Tesouro, abreviadamente designada por DROT, tem por missão exercer a atividade no âmbito da gestão financeira e orçamental dos serviços e organismos integrados no âmbito da administração pública regional, para efeitos de contas nacionais, verificar a regularidade, legalidade e economia na realização das despesas públicas, administrar a tesouraria do Governo Regional, executar a política regional no setor das finanças e controlar as ações necessárias ao domínio da atividade financeira da Região Autónoma da Madeira.
+
+2 - A DROT é dirigida por um diretor regional, cargo de direção superior de 1.º grau, coadjuvado por um subdiretor regional, cargo de direção superior de 2.º grau.
