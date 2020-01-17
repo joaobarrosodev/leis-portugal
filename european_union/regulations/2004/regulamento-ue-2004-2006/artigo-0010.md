@@ -1,7 +1,0 @@
-###### Artigo 10.º — Base de dados
-
-1. A Comissão manterá uma base de dados electrónica na qual armazenará e tratará as informações que receber nos termos dos artigos 7.º, 8.º e 9.º Essa base de dados apenas será disponibilizada para consulta pelas autoridades competentes. No que respeita às suas responsabilidades de notificar as informações a armazenar na base de dados e ao tratamento dos dados pessoais envolvidos, as autoridades competentes serão consideradas como «responsáveis pelo tratamento», na acepção da alínea d) do artigo 2.º da Directiva 95/46/CE. No que respeita às suas responsabilidades decorrentes do presente artigo e ao tratamento dos dados pessoais envolvidos, a Comissão será considerada como «responsável pelo tratamento», nos termos da alínea d) do artigo 2.º do Regulamento (CE) n.º 45/2001.
-
-2. Sempre que uma autoridade competente constatar posteriormente que uma infracção intracomunitária por si efectuada nos termos do artigo 7.º carece comprovadamente de fundamento, retirará a notificação e a Comissão removerá sem demora a informação da base de dados. Sempre que uma autoridade requerida notificar a Comissão nos termos do n.º 6 do artigo 8.º de que cessou uma infracção intracomunitária, os dados armazenados a ela relativos serão suprimidos cinco anos após a notificação.
-
-3. As medidas necessárias para a execução do presente artigo serão adoptadas nos termos do n.º 2 do artigo 19.º

@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-03-01 | REGULAMENTO (UE) N. o 181/2011 |
 | 2013-07-08 | DIRETIVA 2013/11/UE |
 | 2016-01-09 | REGULAMENTO (UE) N. o 524/2013 e mais 1 ato |
+| 2020-01-17 | leis-portugal (ato por identificar) |
