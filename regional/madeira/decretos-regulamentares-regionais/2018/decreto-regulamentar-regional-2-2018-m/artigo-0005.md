@@ -17,3 +17,5 @@ e) Laboratório Regional de Engenharia Civil.
 3 - Os serviços referidos nas alíneas b) a e) do n.º 1 são serviços executivos que garantem a prossecução das políticas referidas no artigo 1.º do presente diploma e são dirigidos por um diretor regional, cargo de direção superior de 1.º grau.
 
 4 - Mantêm-se as atribuições, a orgânica, o funcionamento e o pessoal de cada um dos órgãos e serviços executivos referidos no número anterior, constantes dos Decretos Regulamentares Regionais n.os 20/2016/M, de 25 de agosto, 4/2016/M, de 28 de janeiro, 21/2016/M, de 30 de setembro, e 17/2016/M, de 5 de julho, respetivamente, bem como os demais diplomas orgânicos dos mesmos decorrentes.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto Regulamentar Regional n.º 9/2020/M - Diário da República n.º 13/2020, Série I de 2020-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2020-128277509), em vigor a partir de 2020-01-21

@@ -1,3 +1,5 @@
 ###### Artigo 12.º — Laboratório Regional de Engenharia Civil
 
 O Laboratório Regional de Engenharia Civil tem por missão realizar, coordenar e promover a investigação científica e o desenvolvimento tecnológico, bem como outras atividades científicas e técnicas necessárias ao progresso e à boa prática da engenharia civil, exercendo a sua ação, fundamentalmente, nos domínios da construção e obras públicas, da habitação e urbanismo, do ambiente, da indústria dos materiais, componentes e outros produtos para a construção e em áreas afins, visando a sua atividade, no essencial, a qualidade e a segurança das obras, a proteção e a reabilitação do património natural e construído, bem como a modernização e inovação tecnológicas do setor da construção.
+
+> Revogado pelo/a Artigo 22.º do/a [Decreto Regulamentar Regional n.º 9/2020/M - Diário da República n.º 13/2020, Série I de 2020-01-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/9-2020-128277509), em vigor a partir de 2020-01-21
