@@ -1,0 +1,3 @@
+###### Artigo 1.º — Missão
+
+A Secretaria Regional de Agricultura e Desenvolvimento Rural, abreviadamente designada por SRA, é o departamento do Governo Regional que define e executa a política regional nos domínios da agricultura, pecuária, veterinária, desenvolvimento rural, viticultura, desenvolvimento rural, desenvolvimento local, assistência técnica ao agricultor, artesanato, bordado madeira, valorização e promoção das produções agropecuárias regionais, formação nas áreas da agricultura, da pecuária e do agroalimentar, gestão dos fundos comunitários agropecuários, sob uma perspetiva global e de desenvolvimento sustentável, bem como assegura o planeamento e a coordenação da aplicação dos fundos nacionais e da União Europeia aos mesmos.
