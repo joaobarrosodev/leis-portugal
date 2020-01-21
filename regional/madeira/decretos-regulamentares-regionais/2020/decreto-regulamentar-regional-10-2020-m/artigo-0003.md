@@ -1,0 +1,39 @@
+###### Artigo 3.º — Atribuições
+
+Na prossecução da sua missão, são atribuições da SRIC:
+
+a) Fomentar a cidadania e a responsabilidade social, visando a capacitação interventiva dos cidadãos, bem como o desenvolvimento, o progresso e a equidade social como geradores de valor e bem-estar;
+
+b) Assegurar as ações necessárias à definição, coordenação, execução e avaliação da política regional nos domínios da solidariedade e segurança social, combate à pobreza e à exclusão social;
+
+c) Promover o crescimento e a qualidade do emprego, através da implementação de programas e medidas ativas;
+
+d) Assegurar as ações necessárias à concretização de uma política de proximidade no domínio habitacional social, garantindo a implementação de programas e projetos de cariz social, na perspetiva da criação de melhores condições de habitabilidade para a população;
+
+e) Promover a valorização do trabalho, o diálogo e a concertação social, através de um adequado relacionamento institucional entre os parceiros sociais e os departamentos laborais, visando a criação de condições para a paz, estabilidade e justiça social;
+
+f) Orientar e superintender as relações coletivas de trabalho, as condições de trabalho, a higiene, segurança e saúde no trabalho, a política para a igualdade e a elaboração de estudos e de estatísticas laborais;
+
+g) Promover a inspeção das condições de trabalho, através da verificação do cumprimento das normas em matéria laboral, no âmbito das relações laborais privadas e, ainda, assegurar a observância da legislação relativa à segurança e saúde no trabalho, em todos os setores de atividade e nos serviços e organismos da administração pública regional e local, incluindo os institutos públicos, nas modalidades de serviços personalizados ou de fundos públicos;
+
+h) Assegurar a cooperação e o apoio às instituições da economia social;
+
+i) Promover e desenvolver as ações necessárias à proteção social da família, idosos, crianças e jovens em risco, bem como assegurar respostas integradas de caráter preventivo e de minimização dos efeitos de exclusão social;
+
+j) Assegurar o desenvolvimento funcional e integral de competências a pessoas com deficiência, numa perspetiva de inclusão, de reabilitação, de apoio psicossocial e familiar, propiciador de bem-estar, de saúde geral, de envelhecimento ativo e de qualidade;
+
+k) Assegurar as ações necessárias à definição, coordenação, execução e avaliação da política regional nos domínios da inclusão social, igualdade de género, igualdade perante o trabalho e do combate às discriminações;
+
+l) Promover e desenvolver as ações necessárias à defesa do consumidor, garantindo um elevado nível de proteção dos direitos e interesses dos consumidores;
+
+m) Assegurar as ações necessárias a uma política de promoção da natalidade e da família, da proteção da parentalidade e da promoção de medidas de compatibilização da vida profissional e familiar;
+
+n) Promover o voluntariado e o serviço à comunidade, como elemento essencial na cidadania ativa, através da dinamização de polos de desenvolvimento social;
+
+o) Assegurar a cooperação com entidades públicas e privadas, regionais, nacionais, europeias e internacionais nos domínios sob a sua tutela;
+
+p) Planear, conceber, gerir e monitorizar os programas e os projetos da sua responsabilidade, financiados ou cofinanciados por fundos ou instrumentos financeiros europeus no âmbito dos domínios sob a sua tutela;
+
+q) Promover a informação, sensibilização e formação nos domínios sob a sua tutela;
+
+r) Exercer as funções de direção, regulamentação, planeamento, financiamento, orientação, acompanhamento, avaliação, auditoria, inspeção e fiscalização, na execução do referido nas alíneas anteriores, nos termos da lei.
