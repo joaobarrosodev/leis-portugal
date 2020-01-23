@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-07-31 | Decreto Legislativo Regional n.º 28/99/A |
 | 2003-12-06 | Decreto Legislativo Regional n.º 41/2003/A |
 | 2010-01-05 | Decreto Legislativo Regional n.º 1/2010/A |
+| 2020-01-23 | Decreto Legislativo Regional n.º 4/2020/A |
