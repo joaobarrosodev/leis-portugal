@@ -5,3 +5,5 @@
 2 - O pagamento da taxa referida no artigo anterior deve ser efetuado no prazo de 5 dias após a geração da referência para pagamento, sob pena de rejeição liminar do pedido de registo
 
 3 - Quando, por motivos de indisponibilidade das plataformas eletrónicas, não for possível o cumprimento do disposto n.º 1, o requerente do registo deve proceder ao pagamento da taxa devida no prazo previsto no número anterior através de quaisquer outros meios de pagamento legalmente admissíveis.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 15/2020 - Diário da República n.º 16/2020, Série I de 2020-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/15-2020-128415686), em vigor a partir de 2020-01-24

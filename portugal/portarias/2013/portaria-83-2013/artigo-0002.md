@@ -7,3 +7,5 @@
 3 - A taxa prevista no n.º 1 pode ser atualizada anualmente de acordo com um coeficiente de atualização resultante da totalidade da variação do índice de preços no consumidor, no continente, sem habitação, correspondente aos últimos 12 meses, apurado e publicado pelo Instituto Nacional de Estatística, I. P. (INE, I.P.), sendo o respetivo valor arredondado para a dezena de euro imediatamente superior.
 
 4 - Para efeitos do disposto no número anterior, o valor da taxa é atualizado mediante aviso do aviso do diretor-geral da DGEG publicitado no sítio da Internet da DGEG.
+
+> Revogado pelo/a Artigo 5.º do/a [Portaria n.º 15/2020 - Diário da República n.º 16/2020, Série I de 2020-01-23](https://diariodarepublica.pt/dr/detalhe/portaria/15-2020-128415686), em vigor a partir de 2020-01-24
