@@ -121,3 +121,7 @@
 [Anexo III — Tabela de conversão em cabeças normais (CN)](anexo-iii/anexo.md)
 
 [Anexo IV — (a que se refere o n.º 6 do artigo 26.º)](anexo-iv/anexo.md)
+
+[Anexo V — Referenciais de formação excluída](anexo-v/anexo.md)
+
+[Anexo VI — Lista das espécies de plantas melíferas](anexo-vi/anexo.md)

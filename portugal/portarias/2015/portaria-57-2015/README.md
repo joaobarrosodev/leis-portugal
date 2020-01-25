@@ -21,3 +21,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-01-26 | Declaração de Retificação n.º 7/2018 e mais 1 ato |
 | 2018-07-25 | Portaria n.º 218/2018 |
 | 2019-01-15 | Portaria n.º 12/2019 |
+| 2020-01-25 | Portaria n.º 18/2020 |
