@@ -20,4 +20,6 @@ h) Habitação;
 
 i) Outros domínios respeitantes à promoção do desenvolvimento regional, incluindo infra-estruturas de apoio ao investimento produtivo e formação profissional.
 
-2 - A realização de projectos na área da ciência e tecnologia tem carácter excepcional, abrangendo aqueles que pela sua dimensão e natureza tenham relevância regional.
+2 - A realização de projetos na área da ciência e tecnologia tem caráter excecional, abrangendo aqueles que pela sua dimensão e natureza tenham relevância regional, integrando igualmente a colaboração entre a administração regional, as autarquias locais e o setor público empresarial local, para além dos contratos previstos no n.º 1, a concessão de apoios a programas de fomento à criação de emprego e do empreendedorismo, nos termos que decorrem das disposições legais e regulamentares que os prevejam.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 5/2020/A - Diário da República n.º 17/2020, Série I de 2020-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/5-2020-128470390), em vigor a partir de 2020-01-25
