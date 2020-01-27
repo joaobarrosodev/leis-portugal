@@ -6,6 +6,8 @@ Mapa II a que se refere o artigo 51.º
 
 (ver documento original)
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 35/2004/A - Diário da República n.º 214/2004, Série I-B de 2004-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/35-2004-620359), em vigor a partir de 2004-09-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 10/2001/A - Diário da República n.º 208/2001, Série I-B de 2001-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2001-629579), em vigor a partir de 2001-09-08

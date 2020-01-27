@@ -13,3 +13,5 @@ c) Coordenar a execução das operações de controlo para aplicação das medid
 d) Organizar os processos e confirmar todos os elementos necessários à concessão das ajudas nacionais e comunitárias;
 
 e) Sempre que necessário, colaborar com os técnicos auxiliares de controlo na execução das suas tarefas.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27

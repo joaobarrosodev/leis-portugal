@@ -27,3 +27,5 @@ j) Promover a qualidade dos produtos agro-pecuários até à primeira transforma
 l) Emitir certificados de qualidade e de genuinidade de produtos agro-alimentares e atribuir marcas de qualidade;
 
 m) Emitir pareceres relativos à qualidade e quantidade de produtos alimentares a importar para a Região e colaborar com os serviços regionais da Direcção-Geral das Alfândegas, em matéria de aperfeiçoamento activo e passivo, no respeitante aos produtos da sua área de actuação.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27

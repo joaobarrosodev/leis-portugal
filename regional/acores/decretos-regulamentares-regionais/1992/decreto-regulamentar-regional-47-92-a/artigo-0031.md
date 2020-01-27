@@ -15,3 +15,5 @@ e) Os empréstimos contraídos;
 f) As comparticipações, subsídios, donativos ou quaisquer bonificações concedidos por quaisquer entidades nacionais ou estrangeiras;
 
 g) Quaisquer outras receitas que lhe sejam atribuídas por lei, contrato ou a qualquer outro título.
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27

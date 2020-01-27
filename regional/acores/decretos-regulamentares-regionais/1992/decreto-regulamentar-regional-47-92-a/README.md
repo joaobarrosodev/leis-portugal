@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2001-09-08 | Decreto Regulamentar Regional n.º 10/2001/A |
 | 2004-09-11 | Decreto Regulamentar Regional n.º 35/2004/A |
 | 2019-04-11 | Decreto Regulamentar Regional n.º 6/2019/A |
+| 2020-01-27 | Decreto Legislativo Regional n.º 3/2020/A |

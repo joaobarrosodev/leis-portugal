@@ -18,4 +18,6 @@
 
 9 - Os auxiliares técnicos do Serviço de Classificação de Leite que venham exercendo funções de técnico auxiliar de laboratório e possuam o 9.º ano de escolaridade, ou equivalente, transitam para a carreira correspondente às funções exercidas, sendo integrados na categoria mais baixa da carreira em cujo desenvolvimento esteja incluído escalão a que corresponda remuneração igual ou, se não houver coincidência, remuneração imediatamente superior à auferida à data da entrada em vigor do presente diploma, ficando obrigados à frequência de um curso de formação adequado, de duração não inferior a 12 meses.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 5/94/A - Diário da República n.º 97/1994, Série I-B de 1994-04-27](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-1994-265702), em vigor a partir de 1994-05-02, produz efeitos a partir de 1992-11-28

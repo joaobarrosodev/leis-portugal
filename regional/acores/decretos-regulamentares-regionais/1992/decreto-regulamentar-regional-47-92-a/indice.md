@@ -4,13 +4,19 @@
 
 ### Capítulo I — Natureza e atribuições
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Atribuições e competências](artigo-0002.md)
 
 ### Capítulo II — Órgãos e serviços
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 #### Secção I — Estrutura geral
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
 
 [Artigo 3.º — Órgãos](artigo-0003.md)
 
@@ -18,7 +24,11 @@
 
 #### Secção II — Órgãos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 ##### Subsecção I — Direcção
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
 
 [Artigo 5.º — Composição](artigo-0005.md)
 
@@ -30,13 +40,19 @@
 
 ##### Subsecção II — Conselho consultivo
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 [Artigo 9.º — Composição](artigo-0009.md)
 
 [Artigo 10.º — Competências e funcionamento](artigo-0010.md)
 
 #### Secção III — Serviços
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 ##### Subsecção I — Serviços de concepção e apoio
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
 
 [Artigo 11.º — Repartição dos Serviços Administrativos (RSA)](artigo-0011.md)
 
@@ -54,6 +70,8 @@
 
 ##### Subsecção II — Serviços operativos
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 [Artigo 18.º — Direcção de Serviços de Mercados Agrícolas (DISMA)](artigo-0018.md)
 
 [Artigo 19.º — Competências](artigo-0019.md)
@@ -63,6 +81,8 @@
 [Artigo 21.º](artigo-0021.md)
 
 ##### Subsecção III — Serviços externos
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
 
 [Artigo 22.º — Matadouro de São Miguel (MSM)](artigo-0022.md)
 
@@ -82,6 +102,8 @@
 
 ### Capítulo III — Gestão financeira e patrimonial
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 [Artigo 30.º — Instrumentos de gestão](artigo-0030.md)
 
 [Artigo 31.º — Receitas próprias](artigo-0031.md)
@@ -91,6 +113,8 @@
 [Artigo 33.º — Despesas](artigo-0033.md)
 
 ### Capítulo IV — Pessoal
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
 
 [Artigo 34.º — Quadro de pessoal](artigo-0034.md)
 
@@ -127,6 +151,8 @@
 [Artigo 50.º — Identificação do pessoal](artigo-0050.md)
 
 ### Capítulo V — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
 
 [Artigo 51.º — Transição, reclassificação e reconversão de carreiras](artigo-0051.md)
 

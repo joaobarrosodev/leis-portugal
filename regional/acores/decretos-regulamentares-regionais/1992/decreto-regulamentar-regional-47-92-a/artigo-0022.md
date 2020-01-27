@@ -26,4 +26,6 @@ h) Desenvolver as acções necessárias ao cumprimento das normas sobre condiç�
 
 i) Assegurar o cumprimento das normas relativas ao bem-estar animal, transporte de animais e condições hígio-sanitárias de funcionamento dos estabelecimentos de abate, preparação, tratamento e armazenamento de produtos frescos de origem animal e respectivos subprodutos.
 
+> Revogado pelo/a Artigo 9.º do/a [Decreto Legislativo Regional n.º 3/2020/A - Diário da República n.º 15/2020, Série I de 2020-01-22](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/3-2020-128355821), em vigor a partir de 2020-01-27
+
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 10/2001/A - Diário da República n.º 208/2001, Série I-B de 2001-09-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/10-2001-629579), em vigor a partir de 2001-09-08
