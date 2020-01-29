@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2005-09-09 | Portaria n.º 808/2005 |
+| 2020-01-29 | Portaria n.º 21/2020 |

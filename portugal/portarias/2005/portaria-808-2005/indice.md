@@ -10,4 +10,6 @@
 
 [Artigo 4.º — Entrada em vigor](artigo-0004.md)
 
-## Anexo — (ver modelo no documento original)
+[Assinatura](assinatura.md)
+
+[Anexo — (ver modelo no documento original)](anexo/anexo.md)
