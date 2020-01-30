@@ -4,17 +4,19 @@
 
 a) Um representante do membro do Governo responsável pela área das Finanças;
 
-b) Um representante do membro do Governo responsável pela área do Trabalho da Solidariedade e Segurança Social;
+b) Um representante do membro do Governo responsável pela área da Administração Pública;
 
-c) Um representante do membro do Governo responsável pela área setorial em causa;
+c) Um representante do membro do Governo responsável pela área do Trabalho da Solidariedade e Segurança Social;
 
-d) Um representante do dirigente máximo do órgão ou serviço em que são exercidas as funções em avaliação;
+d) Um representante do membro do Governo responsável pela área setorial em causa;
 
-e) Um representante sindical indicado pela Frente Comum dos Sindicatos da Administração Pública;
+e) Um representante do dirigente máximo do órgão ou serviço em que são exercidas as funções em avaliação;
 
-f) Um representante sindical indicado pela Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+f) Um representante sindical indicado pela Frente Comum dos Sindicatos da Administração Pública;
 
-g) Um representante sindical indicado pela Frente Sindical.
+g) Um representante sindical indicado pela Federação de Sindicatos da Administração Pública e de Entidades com Fins Públicos;
+
+h) Um representante sindical indicado pela Frente Sindical.
 
 2 - Quando forem avaliadas funções exercidas em entidade do setor empresarial do Estado, a constituição das CAB tem as alterações seguintes:
 
@@ -29,5 +31,7 @@ b) Não integra um representante do dirigente máximo da entidade em causa, send
 5 - No ato de designação de cada um dos representantes referidos no número anterior são igualmente designados membros suplentes.
 
 6 - Em caso de necessidade, os membros efetivos e suplentes podem ser substituídos por outros mediante comunicação ao presidente da CAB.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 23/2020 - Diário da República n.º 20/2020, Série I de 2020-01-29](https://diariodarepublica.pt/dr/detalhe/portaria/23-2020-128597390), em vigor a partir de 2020-01-30
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 331/2017 - Diário da República n.º 212/2017, Série I de 2017-11-03](https://diariodarepublica.pt/dr/detalhe/portaria/331-2017-114145425), em vigor a partir de 2017-11-04
