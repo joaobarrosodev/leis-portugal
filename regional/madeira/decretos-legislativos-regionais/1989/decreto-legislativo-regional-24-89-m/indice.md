@@ -60,7 +60,7 @@
 
 [Artigo 19.º — Atribuições](artigo-0019.md)
 
-[Artigo 20.º — Funcionamento](artigo-0020.md)
+[Artigo 20.º — Funcionamento e exercício de funções](artigo-0020.md)
 
 [Artigo 21.º — Cessação de funções](artigo-0021.md)
 
