@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Documentos de habilitação](artigo-0007.md)
 
+[Artigo 7.º-A — Execução do contrato](artigo-0007-a.md)
+
 [Artigo 8.º — Escolha das entidades convidadas](artigo-0008.md)
 
 [Artigo 8.º-A — Gestor do Contrato](artigo-0008-a.md)
