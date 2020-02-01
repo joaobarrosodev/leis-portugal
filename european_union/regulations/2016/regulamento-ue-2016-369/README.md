@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-03-16 | Regulamento (UE) 2016/369 do Conselho, de 15 de março de 2016 |
+| 2020-02-01 | REGULAMENTO (UE) 2020/521 DO CONSELHO de 14 de abril de 2020 |
