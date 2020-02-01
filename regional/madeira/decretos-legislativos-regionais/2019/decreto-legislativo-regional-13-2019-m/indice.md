@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Entrada em vigor](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 1.º)](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais e princípios de organização

@@ -10,4 +10,8 @@ b) A opção pela manutenção do regime de proteção social dos trabalhadores 
 
 3 - Mantêm-se com caráter residual os quadros de pessoal aprovados pelas portarias conjuntas da Vice-Presidência do Governo Regional e das Secretarias Regionais do Plano e Finanças e dos Assuntos Sociais n.os 29-A/2004, de 27 de fevereiro, 56/2005, de 2 de junho, 123/2006, de 10 de outubro, e 133/2007, de 18 de dezembro, exclusivamente para efeitos de desenvolvimento da carreira dos trabalhadores em regime de funções públicas.
 
+4 - Para efeitos do número anterior são considerados desenvolvimentos de carreira as mudanças de posição remuneratória, promoção e mudança de nível e ainda outras alterações à situação jurídico-funcional dos trabalhadores, designadamente a mobilidade na categoria e intercarreiras, bem como, a respetiva consolidação das mesmas, nos termos em que se encontram previstas para os trabalhadores em funções públicas, operando-se aquelas por transição do próprio posto de trabalho ocupado pelo trabalhador, no mapa de pessoal aprovado pela portaria referida no número anterior e atualizando-se o mesmo em conformidade, mantendo, em qualquer caso, inalterado o número total de postos de trabalho ali previstos.
+
 112494237
+
+> Alterado pelo/a Artigo 64.º do/a [Decreto Legislativo Regional n.º 1-A/2020/M - Diário da República n.º 22/2020, 1º Suplemento, Série I de 2020-01-31](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/1-a-2020-128771582), em vigor a partir de 2020-02-01, produz efeitos a partir de 2020-01-01
