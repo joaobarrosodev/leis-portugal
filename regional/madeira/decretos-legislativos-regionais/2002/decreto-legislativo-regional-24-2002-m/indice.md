@@ -32,21 +32,23 @@
 
 [Artigo 12.º — Certificado de aval](artigo-0012.md)
 
-[Artigo 13.º — Utilização do crédito](artigo-0013.md)
+[Artigo 13.º — Utilização do financiamento](artigo-0013.md)
 
 [Artigo 14.º — Caducidade do aval](artigo-0014.md)
 
 ### CAPÍTULO IV — Das garantias da Região pela prestação de aval
 
-[Artigo 15.º — Comunicações dos beneficiários](artigo-0015.md)
+[Artigo 15.º — Obrigações dos beneficiários](artigo-0015.md)
 
-[Artigo 16.º — Comunicações dos credores](artigo-0016.md)
+[Artigo 16.º — Obrigações dos credores](artigo-0016.md)
 
-[Artigo 17.º — Fiscalização](artigo-0017.md)
+[Artigo 17.º — Fiscalização e acompanhamento](artigo-0017.md)
 
 [Artigo 18.º — Garantias da Região](artigo-0018.md)
 
 [Artigo 19.º — Taxa de aval](artigo-0019.md)
+
+[Artigo 19.º-A — Regime supletivo](artigo-0019-a.md)
 
 ### CAPÍTULO V — Disposições finais e transitórias
 

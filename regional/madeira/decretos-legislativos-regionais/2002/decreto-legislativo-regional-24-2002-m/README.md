@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2002-12-23 | Decreto Legislativo Regional n.º 24/2002/M |
+| 2020-02-01 | Decreto Legislativo Regional n.º 18/2003/M e mais 8 atos |
