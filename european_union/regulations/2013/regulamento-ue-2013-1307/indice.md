@@ -266,6 +266,10 @@
 
 [Disposições financeiras aplicáveis à Croácia, a que se referem os artigos 10.º e 19.º](anexo-vi/disposicoes-financeiras-aplicaveis-a-croacia-a-que-se-refere.md)
 
+## ANEXO VI-A
+
+[Montantes máximos referidos no artigo 14.º, n.º 2](anexo-vi-a/montantes-maximos-referidos-no-artigo-14-o-n-o-2.md)
+
 [ANEXO VII](anexo-vii/anexo.md)
 
 [ANEXO VIII](anexo-viii/anexo.md)
@@ -284,8 +288,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/e6a159c9-5515-47a2-9a7f-167231727f20.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de Dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1601/96, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (Ver página 671 do presente Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/35392298-648b-11ea-b735-01aa75ed71a1.0019.03/DOC_2#src.E0001)) Regulamento (UE) n.º 1308/2013 do Parlamento Europeu e do Conselho, de 17 de Dezembro de 2013, que estabelece uma organização comum dos mercados dos produtos agrícolas e que revoga os Regulamentos (CEE) n.º 922/72, (CEE) n.º 234/79, (CE) n.º 1601/96, (CE) n.º 1037/2001 e (CE) n.º 1234/2007 do Conselho (Ver página 671 do presente Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/e6a159c9-5515-47a2-9a7f-167231727f20.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1122/2009 da Comissão, de 30 de novembro de 2009, que estabelece regras de execução do Regulamento (CE) n.º 73/2009 do Conselho no que respeita à condicionalidade, à modulação e ao sistema integrado de gestão e de controlo, no âmbito dos regimes de apoio direto aos agricultores previstos no referido regulamento, bem como regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita à condicionalidade no âmbito do regime de apoio previsto para o setor vitivínicola (JO L 316 de 2.12.2009, p. 65).
+> ([^2^](http://publications.europa.eu/resource/cellar/35392298-648b-11ea-b735-01aa75ed71a1.0019.03/DOC_2#src.E0002)) Regulamento (CE) n.º 1122/2009 da Comissão, de 30 de novembro de 2009, que estabelece regras de execução do Regulamento (CE) n.º 73/2009 do Conselho no que respeita à condicionalidade, à modulação e ao sistema integrado de gestão e de controlo, no âmbito dos regimes de apoio direto aos agricultores previstos no referido regulamento, bem como regras de execução do Regulamento (CE) n.º 1234/2007 do Conselho no que respeita à condicionalidade no âmbito do regime de apoio previsto para o setor vitivínicola (JO L 316 de 2.12.2009, p. 65).
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/e6a159c9-5515-47a2-9a7f-167231727f20.0015.02/DOC_1#src.E0005)) Práticas sujeitas ao método de cálculo referido no artigo 43.º, n.º 12, alínea c)
+> ([^*1^](http://publications.europa.eu/resource/cellar/35392298-648b-11ea-b735-01aa75ed71a1.0019.03/DOC_2#src.E0005)) Práticas sujeitas ao método de cálculo referido no artigo 43.º, n.º 12, alínea c)

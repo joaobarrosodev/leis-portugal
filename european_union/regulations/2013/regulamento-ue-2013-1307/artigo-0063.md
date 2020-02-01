@@ -12,9 +12,9 @@ Caso a aplicação do primeiro parágrafo, alíneas a) e b), resulte num montant
 
 2. Em derrogação do n.º 1, os Estados-Membros podem decidir conceder aos agricultores participantes:
 
-[**►C1**](http://publications.europa.eu/resource/celex/32013R1307R%2801%29) a) Um montante igual ao valor total dos pagamentos diretos a atribuir ao agricultor**◄** todos os anos no âmbito dos Títulos III e IV; ou
+►C1 a) Um montante igual ao valor total dos pagamentos diretos a atribuir ao agricultor**◄** todos os anos no âmbito dos Títulos III e IV; ou
 
-[**►C1**](http://publications.europa.eu/resource/celex/32013R1307R%2801%29) b) Um montante igual ao valor total dos pagamentos diretos a atribuir ao agricultor**◄** em 2015 no âmbito dos Títulos III e IV, que os Estados-Membros podem ajustar em anos subsequentes a fim de ter em conta proporcionalmente as alterações do limite máximo nacional fixado no Anexo II.
+►C1 b) Um montante igual ao valor total dos pagamentos diretos a atribuir ao agricultor**◄** em 2015 no âmbito dos Títulos III e IV, que os Estados-Membros podem ajustar em anos subsequentes a fim de ter em conta proporcionalmente as alterações do limite máximo nacional fixado no Anexo II.
 
 O montante referido no primeiro parágrafo, alínea a) ou b), não pode ser superior a um montante fixado por esse Estado-Membro, o qual deve ser entre 500 EUR e 1 250 EUR.
 

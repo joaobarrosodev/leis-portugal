@@ -18,9 +18,9 @@ I. Práticas equivalentes à diversificação das culturas:
 
 — pelo menos quatro culturas
 
-3) Cobertura do solo durante o inverno ([^*1^](http://publications.europa.eu/resource/cellar/e6a159c9-5515-47a2-9a7f-167231727f20.0015.02/DOC_1#E0005))
+3) Cobertura do solo durante o inverno ([^*1^](http://publications.europa.eu/resource/cellar/35392298-648b-11ea-b735-01aa75ed71a1.0019.03/DOC_2#E0005))
 
-4) Culturas secundárias [(*1)](http://publications.europa.eu/resource/cellar/e6a159c9-5515-47a2-9a7f-167231727f20.0015.02/DOC_1#E0005)
+4) Culturas secundárias [(*1)](http://publications.europa.eu/resource/cellar/35392298-648b-11ea-b735-01aa75ed71a1.0019.03/DOC_2#E0005)
 
 II. Práticas equivalentes à manutenção de prados permanentes:
 
@@ -62,6 +62,6 @@ III. Práticas equivalentes às zonas de interesse ecológico:
 
 6) Manter solos aráveis turfosos ou húmidos cobertos de erva (sem utilização de fertilizantes e sem utilização de produtos fitofarmacêuticos)
 
-7) Produção em terras aráveis sem utilização de fertilizantes (fertilizantes minerais e estrume) e/ou produtos fitofarmacêuticos, sem irrigação e sem semear a mesma cultura durante dois anos consecutivos e num local fixo [(*1)](http://publications.europa.eu/resource/cellar/e6a159c9-5515-47a2-9a7f-167231727f20.0015.02/DOC_1#E0005)
+7) Produção em terras aráveis sem utilização de fertilizantes (fertilizantes minerais e estrume) e/ou produtos fitofarmacêuticos, sem irrigação e sem semear a mesma cultura durante dois anos consecutivos e num local fixo [(*1)](http://publications.europa.eu/resource/cellar/35392298-648b-11ea-b735-01aa75ed71a1.0019.03/DOC_2#E0005)
 
 8) Conversão de terras aráveis em prados permanentes de uso extensivo

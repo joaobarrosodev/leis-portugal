@@ -15,3 +15,5 @@ Caso um Estado-Membro decida conceder aos agricultores um pagamento redistributi
 6. Os Estados-Membros podem rever anualmente as suas decisões sobre a redução dos pagamentos nos termos do presente artigo, desde que essa revisão não conduza a uma redução dos montantes disponíveis para o desenvolvimento rural.
 
 Os Estados-Membros notificam a Comissão das decisões tomadas nos termos do presente artigo, e do produto estimado das reduções para os anos que vão até 2019, até 1 de agosto do ano que precede a aplicação dessas decisões, mas a última data possível para essa notificação é 1 de agosto de 2018.
+
+Em relação ao exercício de 2020, os Estados-Membros devem notificar à Comissão, até 31 de dezembro de 2019, as decisões tomadas em conformidade com o presente artigo e o produto estimado de eventuais reduções.

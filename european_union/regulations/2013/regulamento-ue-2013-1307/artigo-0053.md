@@ -34,14 +34,18 @@ podem decidir utilizar mais de 13 % do limite máximo nacional anual fixado no A
 
 5. Em derrogação das percentagens fixadas nos n.ºs 1 a 4, os Estados-Membros podem optar por utilizar até 3 milhões EUR por ano para financiamento de apoio associado.
 
-6. Os Estados-Membros podem rever, até 1 de agosto de qualquer ano, a decisão que tomaram ao abrigo do presente capítulo e decidir, com efeitos a partir do ano seguinte:
+6. Os Estados-Membros podem rever até 1 de agosto de um determinado ano as decisões tomadas nos termos do presente capítulo.
 
-a) Manter inalterada, aumentar ou diminuir a percentagem fixada ao abrigo dos n.^os^ 1, 2 e 3, dentro dos limites neles estabelecidos, se for caso disso, ou manter inalterada ou diminuir a percentagem fixada ao abrigo do n.º 4;
+Até 8 de fevereiro de 2020, os Estados-Membros podem rever também as decisões tomadas nos termos do presente capítulo na medida do necessário para as adaptarem à decisão sobre a flexibilidade entre pilares no ano civil de 2020, adotada nos termos do artigo 14.º.
+
+Mediante uma revisão efetuada ao abrigo dos primeiro e segundo parágrafos do presente número, os Estados-Membros podem decidir, com efeitos a partir do ano seguinte:
+
+a) Manter inalterada, aumentar ou diminuir a percentagem fixada nos termos dos n.^os^ 1, 2 e 3, dentro dos limites neles estabelecidos, se aplicáveis, ou manter inalterada ou diminuir a percentagem fixada nos termos do n.º 4;
 
 b) Alterar as condições de concessão do apoio;
 
 c) Cessar a concessão do apoio ao abrigo do presente capítulo.
 
-Os Estados-Membros notificam a Comissão dessas decisões até à data referida no primeiro parágrafo.
+Os Estados-Membros notificam a Comissão de qualquer decisão relativa a uma revisão nos termos do primeiro e do segundo parágrafos do presente número até às datas respetivas, indicadas nesses parágrafos. A notificação de uma decisão de revisão nos termos do segundo parágrafo do presente número deve indicar o nexo entre a revisão e a decisão sobre a flexibilidade entre pilares no ano civil de 2020, tomada nos termos do artigo 14.º.
 
 7. Com base na decisão tomada por cada Estado-Membro ao abrigo dos n.ºs 1 a 6 do presente artigo, a Comissão adota anualmente atos de execução que fixam os limites máximos correspondentes para o apoio associado. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 71.º, n.º 2.
