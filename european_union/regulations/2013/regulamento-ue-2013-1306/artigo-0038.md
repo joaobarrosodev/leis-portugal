@@ -4,7 +4,7 @@
 
 2. É automaticamente anulada a parte das autorizações orçamentais ainda em aberto na última data de elegibilidade relativamente a despesas nos termos do artigo 65.º, n.º 2, do Regulamento (UE) n.º 1303/2013, em relação à qual não tenha sido apresentada uma declaração de despesas no prazo de seis meses a contar dessa data.
 
-3. Em caso de processo judicial ou de recurso administrativo com efeito suspensivo, o prazo referido nos n.^os^ 1 ou 2, no termo do qual se procede à anulação automática, é interrompido, durante o período em que decorre o referido processo ou recurso administrativo, no que diz respeito ao montante correspondente às operações em causa, contanto que a Comissão receba do Estado-Membro informação fundamentada até 31 de dezembro do ano N + 3.
+3. Em caso de processo judicial ou de recurso administrativo com efeito suspensivo, o prazo referido nos n.^os^ 1 ou 2, no termo do qual se procede à anulação automática, é interrompido, durante o período em que decorre o referido processo ou recurso administrativo, no que diz respeito ao montante correspondente às operações em causa, desde que a Comissão receba informações fundamentadas do Estado-Membro até 31 de janeiro do ano N + 4.
 
 4. Não entram no cálculo dos montantes anulados automaticamente:
 

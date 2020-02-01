@@ -4,9 +4,13 @@
 
 Os pagamentos são efetuados no máximo em duas prestações dentro desse período.
 
-Não obstante os primeiro e segundo parágrafos, os Estados-Membros podem pagar, antes de 1 de dezembro mas não antes de 16 de outubro, adiantamentos até 50 %, no que diz respeito aos pagamentos diretos, e até 75 %, no que diz respeito ao apoio concedido no âmbito do desenvolvimento rural previsto no artigo 67.º, n.º 2.
+Não obstante o primeiro e o segundo parágrafos do presente número, os Estados-Membros podem:
 
-No que se refere ao apoio concedido no âmbito do desenvolvimento rural, como previsto no artigo 67.º, n.º 2, o presente número aplica-se aos pedidos de ajuda ou aos pedidos de pagamento apresentados a partir do exercício de 2018, exceto no que se refere ao pagamento de adiantamentos até 75 % previsto no terceiro parágrafo do presente número.
+a) Pagar, antes de 1 de dezembro, mas não antes de 16 de outubro, adiantamentos até 50 %, no que diz respeito aos pagamentos diretos;
+
+b) Pagar, antes de 1 de dezembro, adiantamentos até 75 %, no que diz respeito ao apoio concedido no âmbito do desenvolvimento rural previsto no artigo 67.º, n.º 2.
+
+No que se refere ao apoio concedido no âmbito do desenvolvimento rural, tal como referido no artigo 67.º, n.º 2, o primeiro e o segundo parágrafos do presente número aplicam-se aos pedidos de ajuda ou aos pedidos de pagamento apresentados a partir do exercício de 2019.
 
 2. Os pagamentos referidos no n.º 1 não podem ser efetuados antes da conclusão da verificação das condições de elegibilidade, a realizar pelos Estados-Membros nos termos do artigo 74.º.
 

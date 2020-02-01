@@ -4,7 +4,7 @@
 
 O organismo de certificação deve dispor da necessária especialização técnica. O organismo de certificação deve ser funcionalmente independente do organismo pagador e do organismo de coordenação em causa, bem como da autoridade de acreditação desse organismo.
 
-2. A Comissão adota atos de execução que estabelecem regras sobre as funções dos organismos de certificação, incluindo os controlos, e sobre os certificados e os relatórios, juntamente com os documentos que os acompanham, elaborados por esses organismos. [**►C1**](http://publications.europa.eu/resource/celex/32013R1306R%2801%29) Tendo em conta a necessidade de máxima eficiência, de testes das operações e de apreciações de auditoria profissionais, no contexto de uma abordagem integrada, os atos de execução estabelecem igualmente:**◄**
+2. A Comissão adota atos de execução que estabelecem regras sobre as funções dos organismos de certificação, incluindo os controlos, e sobre os certificados e os relatórios, juntamente com os documentos que os acompanham, elaborados por esses organismos. [**►C2**](http://publications.europa.eu/resource/celex/32013R1306R%2801%29) Tendo em conta a necessidade de máxima eficiência, de testes das operações e de apreciações de auditoria profissionais, no contexto de uma abordagem integrada, os atos de execução estabelecem igualmente:**◄**
 
 a) Os princípios de auditoria em que se baseiam os pareceres dos organismos de certificação, incluindo uma avaliação dos riscos, os controlos internos e o nível exigido da prova de auditoria;
 

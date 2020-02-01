@@ -1,12 +1,10 @@
 ###### Artigo 26.º — Disciplina financeira
 
-1. A fim de assegurar o respeito dos limites máximos anuais fixados no Regulamento (UE, Euratom) n.º 1311/2013 para o financiamento das despesas relacionadas com o mercado e dos pagamentos diretos, deve ser determinada uma taxa de ajustamento dos pagamentos diretos ("taxa de ajustamento") sempre que as previsões relativas ao financiamento das medidas financiadas no âmbito desse sublimite respeitantes a um dado exercício apontem para a superação dos limites máximos anuais aplicáveis.
+1. A fim de assegurar o respeito dos limites máximos anuais a que se refere o artigo 16.º para o financiamento das despesas relacionadas com o mercado, bem como com os pagamentos diretos, deve ser determinada uma taxa de ajustamento dos pagamentos diretos (a seguir designada «taxa de ajustamento») caso as previsões relativas ao financiamento das medidas financiadas no âmbito desse sublimite, respeitantes a um dado exercício, apontem para a superação dos limites máximos anuais aplicáveis.
 
-2. A Comissão deve apresentar uma proposta ao Parlamento Europeu e ao Conselho relativamente à taxa de ajustamento até 31 de março do ano civil a que essa taxa de ajustamento se aplica.
+3. A Comissão adota, até 30 de junho do ano civil a que a taxa de ajustamento se aplique, os atos de execução que fixam essa taxa de ajustamento. Os referidos atos de execução são adotados pelo procedimento consultivo a que se refere o artigo 116.º, n.º 2.
 
-3. Se, num dado ano, a taxa de ajustamento não tiver sido fixada pelo Parlamento Europeu e pelo Conselho até 30 de junho, a Comissão adota um ato de execução que fixe a taxa de ajustamento e informa imediatamente o Parlamento Europeu e o Conselho desse facto. Os referidos atos de execução são adotados pelo procedimento consultivo a que se refere o artigo 116.º, n.º 2.
-
-4. Até 1 de dezembro, a Comissão pode adotar, com base nos elementos novos de que disponha, atos de execução que adaptem a taxa de ajustamento fixada nos termos dos n.^os^ 2 ou 3. Os referidos atos de execução são adotados pelo procedimento consultivo a que se refere o artigo 116.º, n.º 2.
+4. A Comissão pode adotar, com base em novas informações, até 1 de dezembro do ano civil a que a taxa de ajustamento se aplique, atos de execução que adaptem a taxa de ajustamento fixada nos termos dos n.º 3. Os referidos atos de execução são adotados pelo procedimento consultivo a que se refere o artigo 116.º, n.º 2.
 
 5. Em derrogação do artigo 169.º, n.º 3, quarto parágrafo, do Regulamento (UE, Euratom) n.º 966/2012, os Estados-Membros reembolsam as dotações transitadas nos termos do artigo 169.º, n.º 3, do Regulamento (UE, Euratom) n.º 966/2012 aos destinatários finais que estejam sujeitos, no exercício para o qual as dotações sejam transitadas, à taxa de ajustamento.
 

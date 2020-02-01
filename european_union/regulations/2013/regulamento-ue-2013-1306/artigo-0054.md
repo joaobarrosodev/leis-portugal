@@ -14,7 +14,7 @@ a) Se o conjunto dos custos efetuados e dos custos previsíveis da recuperação
 
 i) o montante a recuperar do beneficiário no contexto de um pagamento individual para um regime de ajuda ou uma medida de apoio, não incluindo juros, não exceder 100 EUR, ou
 
-ii) o montante a recuperar do beneficiário no contexto de um pagamento individual para um regime de ajuda ou uma medida de apoio, não incluindo juros, se situar entre 100 EUR e 150 EUR e o Estado-Membro em causa aplicar um limite igual ou superior ao montante a recuperar nos termos da respetiva legislação nacional sobre a não recuperação de dívidas a nível nacional;
+ii) o montante a recuperar do beneficiário no contexto de um pagamento individual para um regime de ajuda ou uma medida de apoio, não incluindo os juros, se situar entre 100 EUR e 250 EUR, e o Estado-Membro em causa aplicar um limiar igual ou superior ao montante a recuperar nos termos da respetiva legislação nacional sobre a não recuperação de dívidas a nível nacional;
 
 b) Se a recuperação se revelar impossível devido à insolvência do devedor ou das pessoas juridicamente responsáveis pela irregularidade, verificada e aceite de acordo com o direito nacional do Estado-Membro em causa.
 
