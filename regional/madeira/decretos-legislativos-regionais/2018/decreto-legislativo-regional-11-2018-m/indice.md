@@ -60,6 +60,8 @@
 
 [Artigo 21.º — Cedência de interesse público a entidades do setor empresarial da Região Autónoma da Madeira e outras entidades](artigo-0021.md)
 
+[Artigo 21.º-A — Consolidação da cedência de interesse público](artigo-0021-a.md)
+
 ##### Subsecção III — Reorganizações de serviços e recursos humanos
 
 [Artigo 22.º — Reorganização de serviços](artigo-0022.md)
@@ -125,3 +127,5 @@
 [Artigo 43.º — Revogação](artigo-0043.md)
 
 [Artigo 44.º — Entrada em vigor e produção de efeitos](artigo-0044.md)
+
+[Assinatura](assinatura.md)
