@@ -26,9 +26,15 @@
 
 [Artigo 12.º — Conselho Coordenador](artigo-0012.md)
 
+[Artigo 12.º-A — Secretário-geral](artigo-0013.md)
+
 [Artigo 13.º — Sede e apoios](artigo-0014.md)
 
-[Artigo 14.º — Autonomia do Conselho](artigo-0015.md)
+[Artigo 14.º — Financiamento](artigo-0015.md)
+
+[Artigo 14.º-A — Direito a senhas de presença](artigo-0016.md)
+
+[Artigo 14.º-B — Regulamentos internos](artigo-0017.md)
 
 [Artigo 15.º — Regulamentação](artigo-0019.md)
 
