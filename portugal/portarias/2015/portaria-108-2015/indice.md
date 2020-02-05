@@ -37,3 +37,5 @@
 [Artigo 15.º — Controlo](artigo-0015.md)
 
 [Artigo 16.º — Entrada em vigor](artigo-0016.md)
+
+[Assinatura](assinatura.md)
