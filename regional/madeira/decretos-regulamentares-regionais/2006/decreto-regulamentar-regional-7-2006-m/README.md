@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2006-06-16 | Decreto Regulamentar Regional n.º 7/2006/M |
 | 2013-01-01 | Decreto Legislativo Regional n.º 39/2012/M |
+| 2020-02-07 | Decreto Regulamentar Regional n.º 13/2020/M |
