@@ -118,6 +118,9 @@
 | Coelhos | 150 μg/kg 150 μg/kg 150 μg/kg 150 μg/kg | Músculo Tecido adiposo Fígado Rim |  |  |  |  |
 | NÃO SE APLICA | Bovinos | LMR não exigido em nenhum tecido à excepção do leite | NÃO SE APLICA | Exclusivamente para uso intramamário em vacas em lactação |  |  |
 | *Balsamum peruvianum* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
+| [▼M81](http://publications.europa.eu/resource/celex/32020R0042) |  |  |  |  |  |  |
+| Bambermicina | NÃO SE APLICA | Coelhos | LMR não exigido | NÃO SE APLICA | Exclusivamente para utilização oral | Agentes anti-infeciosos/antibióticos |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Baquiloprim | Baquiloprim | Bovinos | 10 μg/kg 300 μg/kg 150 μg/kg 30 μg/kg | Tecido adiposo Fígado Rim Leite | NENHUMA ENTRADA | Agentes anti-infecciosos/Agentes quimioterapêuticos |
 | Suínos | 40 μg/kg 50 μg/kg 50 μg/kg | Pele e tecido adiposo Fígado Rim |  |  |  |  |
 | *Bellis perennis* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso em medicamentos veterinários homeopáticos preparados segundo farmacopeias homeopáticas, em concentrações correspondentes à tintura-mãe e respectivas diluições | NENHUMA ENTRADA |
@@ -205,6 +208,9 @@
 | Cetrimida | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
 | *Chrysanthemi cinerariifolii flos* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Exclusivamente para uso tópico | NENHUMA ENTRADA |
 | Cialotrina | Cialotrina (soma dos isómeros) | Bovinos | 500 μg/kg 50 μg/kg 50 μg/kg | Tecido adiposo Rim Leite | No tocante ao leite, devem ser respeitadas as disposições suplementares da Directiva 94/29/CE do Conselho | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
+| [▼M82](http://publications.europa.eu/resource/celex/32020R0043) |  |  |  |  |  |  |
+| Ciclesonida | A soma de ciclesonida e desisobutiril-ciclesonida, medida como desisobutiril-ciclesonida após hidrólise da ciclesonida para desisobutiril-ciclesonida | *Equídeos* | 0,6 μg/kg 4 μg/kg 0,6 μg/kg 0,6 μg/kg | Músculo Tecido adiposo Fígado Rim | Não utilizar em animais produtores de leite para consumo humano | Corticoides/Glucocorticoides |
+| [▼B](http://publications.europa.eu/resource/celex/32010R0037) |  |  |  |  |  |  |
 | Ciflutrina | Ciflutrina (soma dos isómeros) | Bovinos, caprinos | 10 μg/kg 50 μg/kg 10 μg/kg 10 μg/kg 20 μg/kg | Músculo Tecido adiposo Fígado Rim Leite | No tocante ao leite, devem ser respeitadas as disposições suplementares da Directiva 94/29/CE do Conselho | Agentes antiparasitários/Agentes activos contra os ectoparasitas |
 | *Cimicifugae racemosae rhizoma* | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | Não utilizar em animais produtores de leite para consumo humano | NENHUMA ENTRADA |
 | *Cinchonae cortex*, extractos padronizados e respectivas preparações | NÃO SE APLICA | Todas as espécies destinadas à produção de alimentos | LMR não exigido | NÃO SE APLICA | NENHUMA ENTRADA | NENHUMA ENTRADA |
