@@ -32,9 +32,7 @@ b) Em 2019, (euro) 1 980 000, dos quais (euro) 1 295 426 são assegurados pelo I
 
 c) Em 2020, (euro) 2 630 000, dos quais (euro) 1 673 075 são assegurados pelo IPDJ, I. P., e (euro) 956 925 são assegurados pelo INR, I. P.;
 
-d) Em 2021, (euro) 1 230 000, dos quais (euro) 709 098 são assegurados pelo IPDJ, I. P., e (euro) 520 902 são assegurados pelo INR, I. P;
-
-e) (Revogada.)
+d) Em 2021, (euro) 1 230 000, dos quais (euro) 709 098 são assegurados pelo IPDJ, I. P., e (euro) 520 902 são assegurados pelo INR, I. P.
 
 3 - Estabelecer que o encargo financeiro decorrente da presente resolução é satisfeito pelas verbas inscritas e a inscrever, pelos respetivos montantes, nos orçamentos do IPDJ, I. P., e do INR, I. P.
 
@@ -43,3 +41,5 @@ e) (Revogada.)
 5 - Delegar, com faculdade de subdelegação, nos membros do Governo responsáveis pelas áreas da educação e do trabalho, solidariedade e segurança social a competência para a prática de todos os atos a realizar no âmbito da presente resolução.
 
 6 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 6/2020 - Diário da República n.º 27/2020, Série I de 2020-02-07](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/6-2020-129088979), em vigor a partir de 2020-02-12, produz efeitos a partir de 2020-01-30
