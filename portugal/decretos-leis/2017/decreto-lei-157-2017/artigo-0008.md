@@ -6,6 +6,8 @@ a) A denominação de venda é constituída por «arroz», seguida da referênci
 
 b) O tipo comercial «Longo» da classe «Extra», pode completar a denominação de venda com a menção «Carolino» ou «Agulha», de acordo com as características fixadas no anexo iv ao presente decreto-lei e que dele faz parte integrante;
 
-c) Todo o arroz longo da categoria A e longo da categoria B que não corresponda às características do anexo iv ao presente decreto-lei só pode ser comercializado com referência à classe «Comum».
+c) O arroz longo da categoria A e longo da categoria B que não inclua as características do anexo iv só pode ser comercializado com a classe 'Comum', com exceção dos arrozes comummente referidos como especialidades de arroz, nomeadamente basmati, jasmim, risoto, sushi ou integral, bem como dos arrozes que tenham sido sujeitos a tratamentos tecnológicos.
 
 2 - Quando ao arroz, tendo cumprido os requisitos em termos de legislação alimentar, for aplicado um tratamento tecnológico, que não esteja definido no n.º 3 do artigo 2.º, a denominação de venda, no que concerne à menção do tratamento, será complementada com uma designação descritiva do mesmo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 3/2020 - Diário da República n.º 29/2020, Série I de 2020-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/3-2020-129113818), em vigor a partir de 2020-02-12
