@@ -1,6 +1,6 @@
-###### Artigo 3.º — Competências
+###### Artigo 3.º — Atribuições
 
-São competências do FRCT:
+1 - São atribuições do FRCT:
 
 a) Promover e participar na realização, acompanhamento, fiscalização e ou avaliação e na gestão de estudos, programas, projectos, acções de formação e meios de informação e divulgação de âmbito científico, melhoramento ou inovação tecnológicos, bem como da sociedade da informação e do conhecimento;
 
@@ -13,3 +13,7 @@ d) Promover e realizar seminários, conferências, colóquios e outras actividad
 e) Promover e realizar a edição de obras, revistas, monografias, estudos e outros trabalhos de natureza científica e tecnológica;
 
 f) Conceder subsídios especialmente previstos no plano de actividades ou que, para prover necessidades urgentes, se mostrem oportunos, de harmonia com os objectivos próprios do FRCT.
+
+2 - As atribuições do FRCT são prosseguidas em articulação e colaboração com os demais departamentos do Governo Regional nas respetivas áreas de atuação, bem como com outras entidades nacionais e internacionais, públicas ou privadas, Organizações Não Governamentais, com interesses comuns ou complementares aos do FRCT.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 6/2020/A - Diário da República n.º 29/2020, Série I de 2020-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2020-129113819), em vigor a partir de 2020-02-12

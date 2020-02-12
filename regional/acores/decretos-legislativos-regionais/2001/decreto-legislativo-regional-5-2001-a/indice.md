@@ -2,13 +2,15 @@
 
 [Diploma](preambulo.md)
 
-[Artigo 1.º — Objecto](artigo-0001.md)
+[Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Natureza](artigo-0002.md)
 
-[Artigo 3.º — Competências](artigo-0003.md)
+[Artigo 2.º-A — Sede e jurisdição territorial](artigo-0002-a.md)
 
-[Artigo 4.º — Órgãos e serviços](artigo-0004.md)
+[Artigo 3.º — Atribuições](artigo-0003.md)
+
+[Artigo 4.º — Órgãos](artigo-0004.md)
 
 [Artigo 5.º — Funcionamento](artigo-0005.md)
 
@@ -29,3 +31,5 @@
 [Artigo 13.º — Disposições finais](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor](artigo-0014.md)
+
+[Assinatura](assinatura.md)

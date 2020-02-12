@@ -6,7 +6,7 @@ a) As verbas inscritas no Orçamento da Região;
 
 b) As verbas dos fundos comunitários consignadas aos programas, projectos e acções da competência do FRCT;
 
-c) As receitas do Jornal Oficial;
+c) Revogada;
 
 d) As receitas de prestações de serviços, de avaliação, de acompanhamento e fiscalização de programas, projectos e estudos;
 
@@ -17,3 +17,5 @@ f) Os juros e rendimentos de capitais e bens que lhe sejam afectos;
 g) Os subsídios ou quaisquer outras receitas que lhe sejam entregues;
 
 h) Outros valores que por lei, contrato ou outro título lhe sejam atribuídos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 6/2020/A - Diário da República n.º 29/2020, Série I de 2020-02-11](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2020-129113819), em vigor a partir de 2020-02-12
