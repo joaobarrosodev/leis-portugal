@@ -62,6 +62,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/3750af58-8c70-43ee-b212-4758e375b170.0015.02/DOC_1#src.E0001)) JO L 359 de 4.12.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/3c4c7aaa-57ba-11ea-8b81-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 359 de 4.12.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/3750af58-8c70-43ee-b212-4758e375b170.0015.02/DOC_1#src.E0008)) *UN/ECE Trade Facilitation Recommendation n.º 3*, terceira edição, adoptada pelo Grupo de trabalho da CEE/ONU sobre a facilitação dos procedimentos do comércio internacional, Genebra, Janeiro de 1996, *ECE/TRADE/201*.
+> ([^2^](http://publications.europa.eu/resource/cellar/3c4c7aaa-57ba-11ea-8b81-01aa75ed71a1.0019.03/DOC_1#src.E0008)) *UN/ECE Trade Facilitation Recommendation n.º 3*, terceira edição, adoptada pelo Grupo de trabalho da CEE/ONU sobre a facilitação dos procedimentos do comércio internacional, Genebra, Janeiro de 1996, *ECE/TRADE/201*.

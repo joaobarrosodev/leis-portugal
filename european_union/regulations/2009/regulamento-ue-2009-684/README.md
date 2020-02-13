@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-04-06 | REGULAMENTO DE EXECUÇÃO (UE) 2016/379 |
 | 2018-02-15 | REGULAMENTO DE EXECUÇÃO (UE) 2018/503 |
 | 2018-09-15 | REGULAMENTO DE EXECUÇÃO (UE) 2018/550 |
+| 2020-02-13 | REGULAMENTO DE EXECUÇÃO (UE) 2019/2222 |
