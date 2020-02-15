@@ -25,3 +25,5 @@
 [Artigo 8.º — Alteração ao Decreto-Lei n.º 55/2006, de 15 de março](artigo-0008.md)
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
+
+[Assinatura](assinatura.md)

@@ -8,4 +8,8 @@ b) Pessoal da carreira de investigação e fiscalização do Serviço de Estrang
 
 c) Pessoal da carreira de investigação criminal, da carreira de segurança e pessoal das demais carreiras de apoio à investigação criminal responsável por funções de inspeção judiciária e recolha de prova da Polícia Judiciária;
 
-d) Pessoal do corpo da Guarda Prisional.
+d) Pessoal do corpo da Guarda Prisional;
+
+e) Funcionários e agentes integrados nos corpos especiais do Sistema de Informações da República Portuguesa, desde que contem, pelo menos, oito anos de serviço nestes organismos.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 5/2020 - Diário da República n.º 32/2020, Série I de 2020-02-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/5-2020-129208004), em vigor a partir de 2020-02-15
