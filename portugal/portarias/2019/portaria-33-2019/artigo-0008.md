@@ -13,3 +13,7 @@
 6 - Os dados recolhidos pela plataforma eletrónica podem ser utilizados pela Direção-Geral de Estatísticas da Educação e Ciência, mediante protocolo de interoperabilidade, para fins de análise e estatística.
 
 7 - O tratamento de dados e informação obedece ao regime legal aplicável à proteção de dados pessoais.
+
+8 - A alteração dos números de identificação pessoal constantes na certidão de registo de reconhecimento não determina a invalidade da mesma, competindo ao titular do grau ou diploma reconhecido comprovar junto das entidades que o solicitarem que o número em causa se encontrava válido à data da emissão da certidão de registo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 43/2020 - Diário da República n.º 32/2020, Série I de 2020-02-14](https://diariodarepublica.pt/dr/detalhe/portaria/43-2020-129208007), em vigor a partir de 2020-02-15
