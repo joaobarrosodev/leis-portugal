@@ -1,0 +1,5 @@
+### c) Categoria básica
+
+No caso das plantas-mãe básicas que tenham sido mantidas em instalações à prova de insetos, uma parte representativa de plantas-mãe básicas deve ser objeto de amostragem e análise de quinze em quinze anos no que se refere à presença de *Candidatus* Phytoplasma mali Seemüller & Schneider.
+
+No caso das plantas-mãe básicas que não tenham sido mantidas em instalações à prova de insetos, uma parte representativa de plantas-mãe básicas deve ser objeto de amostragem e análise de três em três anos no que se refere à presença de *Candidatus* Phytoplasma mali Seemüller & Schneider; uma parte representativa de plantas-mãe básicas deve ser objeto de amostragem e análise de quinze em quinze anos, com base numa avaliação do risco de infeção desses vegetais no que respeita à presença das RNQP enumeradas no anexo II com exceção de *Candidatus* Phytoplasma mali Seemüller & Schneider, de doenças similares a vírus e de viroides, e em caso de dúvidas quanto à presença das RNQP enumeradas no anexo I.

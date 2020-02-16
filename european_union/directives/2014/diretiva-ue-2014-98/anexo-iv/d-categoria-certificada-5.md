@@ -1,0 +1,3 @@
+### d) Categoria certificada
+
+No caso de plantas-mãe utilizadas para a produção de sementes («plantas-mãe de semente»), uma parte representativa dessas plantas-mãe de semente deve ser objeto de amostragem, de modo a que todos os vegetais sejam analisados num intervalo de quarenta anos, com base numa avaliação do risco de infeção desses vegetais no que respeita à presença das RNQP enumeradas nos anexos I e II. No caso de plantas-mãe que não as plantas-mãe de semente, uma parte representativa desses vegetais deve ser objeto de amostragem, de modo a que todos os vegetais sejam analisados num intervalo de trinta anos, com base numa avaliação do risco de infeção desses vegetais no que respeita à presença das RNQP enumeradas nos anexos I e II.

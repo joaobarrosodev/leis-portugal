@@ -1,0 +1,3 @@
+###### Artigo 32.º — Medidas transitórias
+
+Os Estados-Membros podem autorizar, até 31 de dezembro de 2022, a comercialização nos respetivos territórios de material de propagação e de fruteiras produzidos a partir de plantas-mãe pré-básicas, básicas e certificadas ou de material CAC existentes antes de 1 de janeiro de 2017que tenham sido oficialmente certificados ou que satisfaçam as condições para serem qualificados como material CAC antes de 31 de dezembro de 2022. Aquando da sua comercialização, o material de propagação e as fruteiras supracitados devem ser identificados mediante uma referência ao presente artigo no rótulo e um documento.

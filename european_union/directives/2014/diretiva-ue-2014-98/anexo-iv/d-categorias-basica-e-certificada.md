@@ -1,0 +1,13 @@
+### d) Categorias básica e certificada
+
+i) o material de propagação e as fruteiras das categorias básica e certificada devem ser produzidos em áreas conhecidas como isentas de *Citrus tristeza virus* (isolados da UE), *Spiroplasma citri* Saglio *et al.* e *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley, ou
+
+ii) no caso do material de propagação e de fruteiras das categorias básica e certificada que tenham sido cultivados em instalações à prova de insetos, não se observaram sintomas de *Spiroplasma citri* Saglio *et al*. ou *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley nesse material de propagação e fruteiras durante a última estação vegetativa completa, e o material foi objeto de amostragem aleatória e análise para deteção de *Citrus tristeza virus* (isolados da UE) antes da comercialização, ou
+
+iii) no caso do material de propagação e de fruteiras da categoria certificada que não tenham sido cultivados em instalações à prova de insetos, não se observaram sintomas de *Spiroplasma citri* Saglio *et al*. ou *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley nesse material de propagação e fruteiras durante a última estação vegetativa completa, e uma parte representativa do material foi objeto de amostragem e análise para deteção de *Citrus tristeza virus* (isolados da UE) antes da comercialização, ou
+
+iv) no caso do material de propagação e de fruteiras da categoria certificada que não tenham sido cultivados em instalações à prova de insetos:
+
+— não se observaram sintomas de *Plenodomus tracheiphilus* (Petri) Gruyter, Aveskamp & Verkley ou *Spiroplasma citri* Saglio *et al.* em mais de 2 % do material de propagação e fruteiras da categoria certificada no sítio de produção durante a última estação vegetativa completa, e esse material de propagação e fruteiras e quaisquer vegetais sintomáticos na vizinhança imediata foram eliminados e destruídos imediatamente, e
+
+— uma parte representativa do material de propagação e das fruteiras da categoria certificada foi objeto de amostragem e de análise para deteção de *Citrus tristeza virus* (isolados da UE) antes da comercialização e, no máximo, 2 % do material de propagação e fruteiras da categoria certificada no local de produção foram considerados positivos durante a última estação vegetativa completa. Esse material de propagação e fruteiras foram eliminados e destruídos imediatamente. O material de propagação e as fruteiras na vizinhança imediata foram objeto de amostragem aleatória e análise, e qualquer material de propagação e fruteiras considerados positivos foram eliminados e destruídos imediatamente.
