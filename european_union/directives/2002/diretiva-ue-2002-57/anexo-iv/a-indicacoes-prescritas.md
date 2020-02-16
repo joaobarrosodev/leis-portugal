@@ -28,21 +28,13 @@ a) *Relativamente às sementes de base e às sementes certificadas:*
 
 — para as sementes de base relativamente às quais o híbrido ou a linha pura a que pertencem as sementes tenha sido oficialmente aceite nos termos da Directiva 2002/53/CE:
 
-— o nome desse componente, pelo qual foi oficialmente aceite, com ou sem referência à variedade final, juntamente, no caso dos híbridos ou linhas puras destinados exclusivamente a servir de componentes para variedades finais, com o termo «componente»,
-
 — para as outras sementes de base:
 
-— o nome do componente a que pertencem as sementes de base, que pode ser indicado em forma de código, juntamente com uma referência à variedade final, com ou sem referência à sua função (masculina ou feminina) e acompanhados pelo termo «componente»,
-
 — para as sementes certificadas:
-
-— o nome da variedade a que pertencem as sementes acompanhado pelo termo «híbrido».
 
 12. No caso em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável desta reanálise poderão ser mencionados. Essas indicações poderão ser dadas através de uma vinheta adesiva oficial aposta sobre o rótulo oficial.
 
 aa) *Relativamente às sementes certificadas de uma associação varietal:*
-
-São aplicáveis as indicações prescritas na alínea a), com a excepção de que, em vez do nome da variedade, será indicado o nome da associação varietal («associação varietal» e o seu nome) e as percentagens, em peso, dos vários componentes, por variedade. A indicação do nome da associação varietal será suficiente se a percentagem, em peso, tiver sido notificada por escrito ao comprador, a seu pedido, e registada oficialmente.
 
 b) *Relativamente às sementes comerciais:*
 

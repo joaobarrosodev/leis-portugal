@@ -122,4 +122,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/ca257e51-1d2f-45d0-8bdc-c735e2868b9f.0015.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.
+> ([^1^](http://publications.europa.eu/resource/cellar/a53dfa95-62b0-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO 125 de 11.7.1966, p. 2289/66.
+
+> ([^2^](http://publications.europa.eu/resource/cellar/a53dfa95-62b0-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e que altera os Regulamentos (UE) n.º 228/2013, (UE) n.º 652/2014 e (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho e revoga as Diretivas 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE do Conselho (JO L 317 de 23.11.2016, p. 4).
