@@ -2,7 +2,9 @@
 
 1. Na acepção da presente directiva deve entender-se por:
 
-A. Cereais: As plantas das espécies seguintes destinadas à produção agrícola ou hortícola, com exclusão dos usos ornamentais:
+A. [▼M4](http://publications.europa.eu/resource/celex/31972L0418)
+
+Cereais: As plantas das espécies seguintes destinadas à produção agrícola ou hortícola, com exclusão dos usos ornamentais:
 
 | [▼M36](http://publications.europa.eu/resource/celex/32009L0074) |  |
 | --- | --- |
@@ -47,21 +49,25 @@ d) Híbrido duplo: primeira geração de um cruza mento entre dois híbridos sim
 
 e) Híbrido trilíneo: primeira geração de um cruzamento entre uma linha pura e um híbrido simples, definido pelo obtentor;
 
-f) Híbrido «Top Cross»: primeira geração de um cruzamento entre uma linha pura ou um híbrido simples e uma variedade de polinização livre, definido pelo obtentor;
+f) Híbrido«Top Cross»: primeira geração de um cruzamento entre uma linha pura ou um híbrido simples e uma variedade de polinização livre, definido pelo obtentor;
 
 g) Híbrido intervarietal: primeira geração de um cruzamento entre plantas de sementes de base de duas variedades de polinização livre definido pelo obtentor.
 
-C. Sementes de base (aveia, cevada, arroz, alpista, centeio, tritical, trigo, trigo duro e espelta, com exclusão dos respectivo híbridos): as sementes
+C. [▼M20](http://publications.europa.eu/resource/celex/31988L0380)
+
+Sementes de base (aveia, cevada, arroz, alpista, centeio, tritical, trigo, trigo duro e espelta, com exclusão dos respectivo híbridos): as sementes
 
 a) Produzidas sob responsabilidade do obtentor de acordo com as regras de selecção de manutenção no que respeita à variedade;
 
-b) Previstas para a produção de sementes, quer da categoria «sementes certificadas», quer das categorias «sementes certificadas da primeira geração» ou «sementes certificadas da segunda reprodução»;
+b) Previstas para a produção de sementes, quer da categoria«sementes certificadas», quer das categorias«sementes certificadas da primeira geração» ou«sementes certificadas da segunda reprodução»;
 
 c) Que, sob reserva do disposto na alínea a) o n.º 1 do artigo 4.º satisfazem as condições previstas nos Anexos I e II relativas s sementes de base, e
 
 d) Em relação às quais se tenha verificado, através de exame oficial ou, no caso das condições estipuladas no anexo II, através de exame oficial ou de exame realizado sob supervisão oficial, que satisfazem as condições estabelecidas nas alíneas a), b) e c).
 
-CB. Sementes de base (híbridos de aveia, de cevada, de arroz, de centeio, de trigo mole, de trigo duro, de trigo espelta e de triticale autogâmico):
+CB. [**►M31**](http://publications.europa.eu/resource/celex/31999L0054)
+
+Sementes de base (híbridos de aveia, de cevada, de arroz, de centeio, de trigo mole, de trigo duro, de trigo espelta e de triticale autogâmico):
 
 a) Destinadas produção de híbridos;
 
@@ -75,7 +81,7 @@ D. Sementes de base (milho) [**►M16**](http://publications.europa.eu/resource/
 
 a) Produzidas sob a responsabilidade de um obtentor de acordo com as regras da selecção de manutenção no que respeita variedade:
 
-b) Destinadas produção de sementes da categoria «sementes certificadas» dessa variedade, de híbridos «Top Cross» ou de híbridos intervarietais;
+b) Destinadas produção de sementes da categoria«sementes certificadas» dessa variedade, de híbridos«Top Cross» ou de híbridos intervarietais;
 
 c) Que, sob reserva do disposto no artigo 4.º satisfazem as condições previstas nos Anexos I e II relativos às sementes de base, e
 
@@ -89,13 +95,15 @@ b) Em relação às quais se tenha verificado, através de exame oficial ou, no 
 
 3. De híbridos simples: as sementes,
 
-a) Destinadas produção de híbridos duplos, híbridos trilíneos, ou híbridos «Top Cross»;
+a) Destinadas produção de híbridos duplos, híbridos trilíneos, ou híbridos«Top Cross»;
 
 b) Que, sob reserva do disposto no artigo 4.º, satisfazem as condições previstas nos Anexos I e II relativas às sementes de base e
 
 c) Em relação às quais se tenha verificado, através de exame oficial ou, no caso das condições estipuladas no anexo II, através de exame oficial ou de exame realizado sob supervisão oficial, que satisfazem as condições estabelecidas nas alíneas a) e b).
 
-E. Sementes certificadas (alpista, com excepção dos híbridos, centeio, sorgo, erva do Sudão, milho e híbridos de aveia, de cevada, de arroz, de trigo mole, de trigo duro, de espelta e de variedades autogâmicas de triticale): as sementes,
+E. [▼M20](http://publications.europa.eu/resource/celex/31988L0380)
+
+Sementes certificadas (alpista, com excepção dos híbridos, centeio, sorgo, erva do Sudão, milho e híbridos de aveia, de cevada, de arroz, de trigo mole, de trigo duro, de espelta e de variedades autogâmicas de triticale): as sementes,
 
 a) Que provêm directamente de sementes de base ou, a pedido do obtentor, de sementes de uma geração anterior às sementes de base que podem responder, e que corresponderam, aquando de um exame oficial, às condições previstas nos Anexos I e II para as sementes de base;
 
@@ -105,17 +113,21 @@ c) Que, sob reserva do disposto na alínea b) do n.º 1 do artigo 4.º e n.º 2 
 
 d) Em relação às quais se tenha verificado, através de exame oficial ou de exame realizado sob supervisão oficial, que satisfazem as condições estabelecidas nas alíneas a), b) e c).
 
-F. Sementes certificadas de primeira geração (aveia, cevada, arroz, tritical, trigo, trigo duro e espelta, com exclusão dos híbridos respectivos): as sementes
+F. [▼M20](http://publications.europa.eu/resource/celex/31988L0380)
+
+Sementes certificadas de primeira geração (aveia, cevada, arroz, tritical, trigo, trigo duro e espelta, com exclusão dos híbridos respectivos): as sementes
 
 a) Que provêm directamente de sementes de base ou, a pedido do obtentor, de sementes de uma geração anterior às sementes de base que corresponderam, aquando de um exame oficial, às condições previstas nos Anexos I e II para as sementes de base;
 
-b) Destinadas, quer à produção de sementes da categoria «sementes certificadas da segunda geração», quer a outra produção diferente da de sementes de cereais;
+b) Destinadas, quer à produção de sementes da categoria«sementes certificadas da segunda geração», quer a outra produção diferente da de sementes de cereais;
 
 c) Que satisfazem as condições previstas nos Anexos I e II relativos às sementes certificadas da primeira geração, e
 
 d) Em relação às quais se tenha verificado, através de exame oficial ou de exame realizado sob supervisão oficial, que satisfazem as condições estabelecidas nas alíneas a), b) e c).
 
-G. Sementes certificadas de segunda geração (aveia, cevada, arroz, tritical, trigo, trigo duro e espelta, com exclusão dos híbridos respectivos): as sementes
+G. [▼M20](http://publications.europa.eu/resource/celex/31988L0380)
+
+Sementes certificadas de segunda geração (aveia, cevada, arroz, tritical, trigo, trigo duro e espelta, com exclusão dos híbridos respectivos): as sementes
 
 a) Que provêm directamente das sementes de base, de sementes certificadas da primeira reprodução ou, a pedido do adquirente, de sementes de uma geração anterior às sementes de base que corresponderam, aquando de um exame oficial, às condições previstas nos Anexos I e II para as sementes de base;
 
@@ -151,7 +163,7 @@ b) Determinar que os exames oficiais relativos faculdade germinativa e pureza es
 
 c) Durante o período transitório de três anos no máximo após a entrada em vigor das disposições legislativas, regulamentares e administrativas para dar cumprimento às disposições da presente directiva e em derrogação do n.º 1, partes E, F e G, certificar como sementes certificadas sementes provenientes directamente de sementes oficialmente controladas num Estado-membro segundo o sistema actual e oferecendo as mesmas garantias que as dadas pelas sementes de base certificadas segundo os principios da presente directiva; esta disposição aplicável por analogia às sementes certificadas da primeira reprodução referidas na parte G do n.º 1.
 
-d) Ser autorizados, a pedido, segundo o processo previsto no artigo 21.º, a certificar oficialmente, o mais tardar até[**►M20**](http://publications.europa.eu/resource/celex/31988L0380) 30 de Junho de 1989**◄**, as sementes das espécies autogâmicas das categorias «sementes certificadas da primeira geração» ou «sementes certificadas da segunda geração:
+d) Ser autorizados, a pedido, segundo o processo previsto no artigo 21.º, a certificar oficialmente, o mais tardar até [**►M20**](http://publications.europa.eu/resource/celex/31988L0380) 30 de Junho de 1989**◄**, as sementes das espécies autogâmicas das categorias«sementes certificadas da primeira geração» ou «sementes certificadas da segunda geração:
 
 — quando, em vez de inspecção oficial de campo prescita no Anexo I, se procedeu a uma inspecção de campo controlada oficialmente por sondagens em pelo menos 20 % das culturas de cada espécie.
 
