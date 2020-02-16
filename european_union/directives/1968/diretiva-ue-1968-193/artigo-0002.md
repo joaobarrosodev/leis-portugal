@@ -96,14 +96,8 @@ c) Para actividades auxiliares, igualmente sob controlo de um Estado, por pessoa
 
 I. *Comercialização*:
 
-A venda, detenção com vista à venda, oferta de venda e qualquer cessão, fornecimento ou transferência de materiais de propagação a terceiros, com remuneração ou não, com vista a uma exploração comercial.
-
-Não são consideradas comercialização as trocas de materiais de propagação que não visem a exploração comercial da variedade, como, por exemplo, as seguintes operações:
-
 a) Fornecimento de materiais de propagação a organismos oficiais de investigação e de controlo;
 
 b) Fornecimento de materiais de propagação a prestadores de serviços, com vista à sua transformação ou ao acondicionamento, desde que o prestador não adquira um título sobre o material de propagação fornecido.
-
-As normas de execução das presentes disposições são fixadas nos termos do n.º 3 do artigo 17.º
 
 2. Os Estados-membros, depois da entrada em vigor das disposições legislativas, regulamentares e administrativas necessárias para darem cumprimento às disposições da presente directiva, podem, transitoriamente, determinar que os materiais de propagação utilizados no estabelecimento de videiras-mãe ou de estacas são equivalentes aos materiais de propagação certificados ou controlados de acordo com as disposições da presente directiva, se esses materiais de propagação, antes da sua utilização, ofereciam as mesmas garantias dos materiais de propagação certificados ou controlados de acordo com as disposições da presente directiva.

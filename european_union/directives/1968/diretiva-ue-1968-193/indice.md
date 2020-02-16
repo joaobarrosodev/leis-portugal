@@ -74,7 +74,35 @@
 
 ## ANEXO I
 
-[CONDIÇÕES RELATIVAS À CULTURA](anexo-i/condicoes-relativas-a-cultura.md)
+### CONDIÇÕES RELATIVAS À CULTURA
+
+[Secção 1: Identidade, pureza e condições de cultura](anexo-i/seccao-1-identidade-pureza-e-condicoes-de-cultura.md)
+
+[Secção 2: Requisitos sanitários para as vinhas-mãe destinadas à produção de todas as categorias de material de propagação e para os viveiros de todas as categorias](anexo-i/seccao-2-requisitos-sanitarios-para-as-vinhas-mae-destinadas.md)
+
+[Secção 3: Requisitos relativos ao solo e condições de produção para as vinhas-mãe destinadas à produção de todas as categorias de material de propagação e para os viveiros de todas as categorias de material de propagação](anexo-i/seccao-3-requisitos-relativos-ao-solo-e-condicoes-de-produca.md)
+
+[Secção 4: Requisitos aplicáveis ao sítio de produção, ao local de produção ou à área](anexo-i/seccao-4-requisitos-aplicaveis-ao-sitio-de-producao-ao-local.md)
+
+[Secção 5: Inspeções oficiais](anexo-i/seccao-5-inspecoes-oficiais.md)
+
+[Secção 6: Lista das RNQP para as quais a inspeção visual e, em caso de dúvidas, a amostragem e a análise são necessárias para determinar a respetiva presença nos termos da secção 2, ponto 2](anexo-i/seccao-6-lista-das-rnqp-para-as-quais-a-inspecao-visual-e-em.md)
+
+[Secção 7: Lista das RNQP para as quais a inspeção visual e, em casos específicos, a amostragem e a análise são necessárias para determinar a respetiva presença nos termos da secção 2, ponto 2, e da secção 8](anexo-i/seccao-7-lista-das-rnqp-para-as-quais-a-inspecao-visual-e-em.md)
+
+#### Secção 8: Requisitos relativos às medidas para as vinhas-mãe de Vitis L. e, se for caso disso, para os viveiros por categoria, nos termos da secção 2, ponto 2
+
+[1. Material de propagação inicial, material de propagação básico e material certificado](anexo-i/1-material-de-propagacao-inicial-material-de-propagacao-basi.md)
+
+[2. Material de propagação inicial](anexo-i/2-material-de-propagacao-inicial.md)
+
+[3. Material de propagação básico](anexo-i/3-material-de-propagacao-basico.md)
+
+[4. Material certificado](anexo-i/4-material-certificado.md)
+
+[5. Material de propagação inicial, material de propagação básico e material certificado](anexo-i/5-material-de-propagacao-inicial-material-de-propagacao-basi.md)
+
+[6. Materiais standard](anexo-i/6-materiais-standard.md)
 
 ## ANEXO II
 
@@ -148,22 +176,18 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0001)) JO n.º 156 de 15. 7. 1967, p. 30.
+> ([^1^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 179 de 17.7.1999, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0002)) JO L 179 de 17.7.1999, p. 1.
+> ([^2^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 106 de 17.4.2001, p. 1.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0003)) JO L 106 de 17.4.2001, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 268 de 18.10.2003, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0004)) JO L 268 de 18.10.2003, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 31 de 1.2.2002, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0005)) JO L 31 de 1.2.2002, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 4 de 8.1.1993, p. 22.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0006)) JO L 4 de 8.1.1993, p. 22.
+> ([^6^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 169 de 10.7.2000, p. 1.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0007)) JO L 169 de 10.7.2000, p. 1.
+> ([^7^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0008)) JO L 184 de 17.7.1999, p. 23.
-
-> ([^9^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0009)) JO n.º L 55 de 2. 3. 1968, p. 1.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/5c792086-472d-437e-b864-a23ef6f4a8e1.0018.03/DOC_1#src.E0011)) JO L 164 de 24.6.2005, p. 37.
+> ([^8^](http://publications.europa.eu/resource/cellar/f98aae55-68a1-11ea-b735-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO n.º L 55 de 2. 3. 1968, p. 1.

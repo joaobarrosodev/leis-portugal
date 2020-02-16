@@ -12,4 +12,4 @@ c) Os materiais que não cumpram os requisitos indicados no ponto III *infra*.
 
 3. Os sarmentos devem ter atingido um estádio satisfatório de maturidade da madeira.
 
-4. A presença de organismos nocivos que reduzam o valor de utilização dos materiais de propagação é tolerada apenas no mais baixo nível possível.
+4. O material de propagação deve estar praticamente isento de quaisquer pragas que reduzam a utilidade e a qualidade do material de propagação.
