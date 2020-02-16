@@ -4,7 +4,7 @@
 
 a) Condições de comercialização de sementes tratadas quimicamente;
 
-b) Condições de comercialização relacionadas com a conservação *in situ* e a utilização sustentável dos recursos genéticos vegetais, incluindo misturas de sementes de espécies que abranjam igualmente espécies enumeradas no artigo 1.º da Directiva 2002/53/CE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#E0006)) e estejam associadas a habitats específicos naturais e seminaturais e ameaçadas pela erosão genética;
+b) Condições de comercialização relacionadas com a conservação *in situ* e a utilização sustentável dos recursos genéticos vegetais, incluindo misturas de sementes de espécies que abranjam igualmente espécies enumeradas no artigo 1.º da Directiva 2002/53/CE do Conselho ([^6^](http://publications.europa.eu/resource/cellar/6269d1cd-a127-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#E0006)) e estejam associadas a habitats específicos naturais e seminaturais e ameaçadas pela erosão genética;
 
 c) Condições de comercialização das sementes próprias para a produção biológica.
 

@@ -86,7 +86,7 @@
 | Artigo 41.ºA, n.º 2, alínea i) | Artigo 48.º, n.º 2, alínea a) |
 | Artigo 41.ºA, n.º 2, alínea ii) | Artigo 48.º, n.º 2, alínea b) |
 | Artigo 42.º | Artigo 49.º |
-| — | Artigo 50.º [(^1^)](http://publications.europa.eu/resource/cellar/6b82d7f9-5192-4c35-8984-9d80bc25d28b.0015.02/DOC_1#E0010) |
+| — | Artigo 50.º [(^1^)](http://publications.europa.eu/resource/cellar/6269d1cd-a127-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#E0011) |
 | — | Artigo 51.º |
 | — | Artigo 52.º |
 | — | Artigo 53.º |
