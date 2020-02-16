@@ -35,7 +35,7 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 | [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
 |  | *Lolium multiflorum Lam.* | Azevém da Itália (incluindo o azevém Westerwold) |
 |  | *Lolium perenne L.* | Azevém inglês |
-|  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Lolium × boucheaanum Kunth* **◄** | Azevém híbrido |
+|  | [**►M38**](http://publications.europa.eu/resource/celex/32016L2109) *Lolium × hybridum* Hausskn**◄** | Azevém híbrido |
 | [▼M18](http://publications.europa.eu/resource/celex/31986L0155) |  |  |
 |  | *Phalaris aquatica L.* | Planta de Harding |
 | [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |  |
@@ -54,44 +54,59 @@ A. Plantas forrageiras: as plantas dos géneros e espécies seguintes:
 |  | A presente definição abrange igualmente os seguintes híbridos resultantes do cruzamento entre as espécies supracitadas: |  |
 | [▼M32](http://publications.europa.eu/resource/celex/32004L0055) |  |  |
 |  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *xFestulolium* Asch. & Graebn.**◄** | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) Híbridos resultantes do cruzamento de uma espécie do género *Festuca* com uma espécie do género *Lolium* **◄** |
-| [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
-| *b)* | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Fabaceae* (*Leguminosae*)**◄** | Leguminosas |
-| [▼M34](http://publications.europa.eu/resource/celex/32007L0072) |  |  |
-|  | *Galega orientalis* Lam. | Galega oriental |
-| [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
-|  | *Hedysarum coronarium L.* | [**►C2**](http://publications.europa.eu/resource/celex/31969L0063R%2804%29) Sula**◄** |
-|  | *Lotus corniculatus L.* | Cornichão |
-| [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
-|  | *Lupinus albus L.* | Tremoço branco |
-|  | *Lupinus angustifolius L.* | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) Tremoço-de-folha-estreita**◄** |
-|  | *Lupinus luteus L.* | Tremoço amarelo |
-| [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
-|  | *Medicago lupulina L.* | Luzerna lupulina |
-|  | *Medicago sativa L.* | Lucerna |
-| [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |  |
-|  | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) *Medicago × varia T. Martyn* **◄** | [**►M35**](http://publications.europa.eu/resource/celex/32009L0074) Luzerna-híbrida**◄** |
-|  | *Onobrychis viciifolia Scop.* | Sanfeno |
-|  | *Pisum sativum L. (partim)* | Ervilha forrageira |
-| [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
-|  | *Trifolium alexandrinum L.* | [**►C2**](http://publications.europa.eu/resource/celex/31969L0063R%2804%29) Bersic**◄** |
-|  | *Trifolium hybridum L.* | Trevo híbrido |
-|  | *Trifolium incarnatum L.* | Trevo encarnado |
-|  | *Trifolium pratense L.* | Trevo violeta |
-|  | *Trifolium repens L.* | Trevo branco |
-|  | *Trifolium resupinatum L.* | Trevo da Pérsia |
-| [▼M11](http://publications.europa.eu/resource/celex/31979L0641) |  |  |
-|  | *Trigonella foenum graecum L.* | Fenacho |
-|  | *Vicia faba L. (partim)* | Faveira |
-| [▼M2](http://publications.europa.eu/resource/celex/31971L0162) |  |  |
-|  | *Vicia pannonica Crantz* | [**►C3**](http://publications.europa.eu/resource/celex/31971L0162R%2805%29) Ervilhaca da Panónia**◄** |
-|  | *Vicia sativa L.* | Ervilhaca comum |
-|  | *Vicia villosa Roth* | [**►C3**](http://publications.europa.eu/resource/celex/31971L0162R%2805%29) Ervilhaca de caxos roxos**◄** |
+| [▼M38](http://publications.europa.eu/resource/celex/32016L2109) |  |  |
+| b) | *Fabaceae (Leguminosae)* | Leguminosas |
+|  | *Biserrula pelecinus* L. | Bisserula |
+|  | *Galega orientalis* Lam. | Galega-oriental |
+|  | *Hedysarum coronarium* L. | Sula |
+|  | *Lathyrus cicera* L. | Chícharo-bravo/Chícharo-miúdo |
+|  | *Lotus corniculatus* L. | Cornichão |
+|  | *Lupinus albus* L. | Tremoço-branco |
+|  | *Lupinus angustifolius* L. | Tremoço-de-folha-estreita |
+|  | *Lupinus luteus* L. | Tremocilha |
+|  | *Medicago doliata* Carmign. | Luzerna-doliata |
+|  | *Medicago italica* (Mill.) Fiori | Luzerna-de-flor-achatada |
+|  | *Medicago littoralis* Rohde ex Loisel. | Luzerna-do-litoral |
+|  | *Medicago lupulina* L. | Luzerna-preta |
+|  | *Medicago murex* Willd. | Luzerna-murex |
+|  | *Medicago polymorpha* L. | Carrapiço |
+|  | *Medicago rugosa* Desr. | Luzerna-rugosa |
+|  | *Medicago sativa* L. | Luzerna |
+|  | *Medicago scutellata* (L.) Mill. | Luzerna-escudelada |
+|  | *Medicago truncatula* Gaertn. | Luzerna-de-barril |
+|  | *Medicago × varia* T. Martyn Sand | Luzerna-híbrida |
+|  | *Onobrychis viciifolia* Scop. | Sanfeno |
+|  | *Ornithopus compressus* L. | Serradela-brava |
+|  | *Ornithopus sativus* Brot. | Serradela |
+|  | *Pisum sativum* L. (partim) | Ervilha-forrageira |
+|  | *Trifolium alexandrinum* L. | Bersim |
+|  | *Trifolium fragiferum* L. | Trevo-morango |
+|  | *Trifolium glanduliferum* Boiss. | Trevo-glandulífero |
+|  | *Trifolium hirtum* All. | Trevo-rosa |
+|  | *Trifolium hybridum* L. | Trevo-híbrido |
+|  | *Trifolium incarnatum* L. | Trevo-encarnado |
+|  | *Trifolium isthmocarpum* Brot. | Trevo-istmocarpo |
+|  | *Trifolium michelianum* Savi | Trevo-balansa |
+|  | *Trifolium pratense* L. | Trevo-violeta |
+|  | *Trifolium repens* L. | Trevo-branco |
+|  | *Trifolium resupinatum* L. | Trevo-da-pérsia |
+|  | *Trifolium squarrosum* L. | Trevo-squarroso |
+|  | *Trifolium subterraneum* L. | Trevo-subterrâneo |
+|  | *Trifolium vesiculosum* Savi | Trevo-vesiculoso |
+|  | *Trigonella foenum-graecum* L. | Feno-grego (fenacho) |
+|  | *Vicia benghalensis* L. | Ervilhaca-vermelha |
+|  | *Vicia faba* L. | Fava |
+|  | *Vicia pannonica* Crantz | Ervilhaca-da-panónia |
+|  | *Vicia sativa* L. | Ervilhaca-comum |
+|  | *Vicia villosa* Roth | Ervilhaca-de-cachos-roxos |
 | [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
 | *c)* | *Outras espécies* |  |
 |  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Brassica napus L. var. napobrassica (L.) Rchb.* **◄** | [**►C2**](http://publications.europa.eu/resource/celex/31969L0063R%2804%29) Rutabaga**◄** |
 |  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Brassica oleracea L. covar. acephala (DC) Alef. var. medullosa Thell. + var. viridis L.* **◄** | Couve forrageira |
 | [▼M22](http://publications.europa.eu/resource/celex/31988L0380) |  |  |
 |  | *Phacelia tanacetifolia Benth.* | Facélia |
+| [▼M38](http://publications.europa.eu/resource/celex/32016L2109) |  |  |
+|  | *Plantago lanceolata* L. | Língua-de-ovelha |
 | [▼M1](http://publications.europa.eu/resource/celex/31969L0063) |  |  |
 |  | [**►M19**](http://publications.europa.eu/resource/celex/31987L0120) *Raphanus sativus L. var. oleiformis Pers.* **◄** | [**►C2**](http://publications.europa.eu/resource/celex/31969L0063R%2804%29) Rabanete oeaginoso**◄** |
 | [▼B](http://publications.europa.eu/resource/celex/31966L0401) |  |  |
@@ -162,11 +177,11 @@ a) Pelas autoridades de um Estado, ou,
 
 b) Sob a responsabilidade de um Estado, por pessoas colectivas de direito público ou privado, ou,
 
-c) Em relação a actividades auxiliares igualmente sob controlo de um Estado, por pessoas singulares ajuramentadas, na condição de que as pessoas referidas nas alíneas b) e c) não usufruam, em proveito próprio, do resultado dessas disposições.
+c) Em relação a actividades auxiliares igualmente sob controlo de um Estado, por pessoas singulares ajuramentadas,
 
 F. Pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** A: as embalagens que contenham uma mistura de sementes que no sejam destinadas a ser utilizadas como plantas forrageiras, que no excedam um peso líquido de 2 kg com a exclusão, se for cado disso, dos pesticidas granuldos, das substâncias de revestimento ou de outros aditivos sólidos.
 
-G. Pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B: as embalagens que contenham[**►M28**](http://publications.europa.eu/resource/celex/31998L0095) sementes de base**◄**, sementes certificadas, sementes comercializadas ou — desde que se trate de pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** A — uma mistura de sementes que no excedam um peso liquido de 10 kg com a exclusão, se for caso disso, dos pesticidas granulados, das substâncias de revestimento ou de outros adivitos sólidos.
+G. Pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** B: as embalagens que contenham [**►M28**](http://publications.europa.eu/resource/celex/31998L0095) sementes de base**◄**, sementes certificadas, sementes comercializadas ou — desde que se trate de pequenas embalagens [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄** A — uma mistura de sementes que no excedam um peso liquido de 10 kg com a exclusão, se for caso disso, dos pesticidas granulados, das substâncias de revestimento ou de outros adivitos sólidos.
 
 1A. As alterações a introduzir na lista das espécies referidas na parte A do n.º 1, serão adoptadas em conformidade com o processo previsto no artigo 21.º
 

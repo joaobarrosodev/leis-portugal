@@ -22,6 +22,8 @@ para o tremoço amargo 4 %
 
 para *Lupinus* spp. que não o tremoço amargo 2 %
 
-7. Para *Vicia* spp., um teor máximo total de 6 %, em peso, de sementes de *Vicia pannonica, Vicia villosa* ou de espécies cultivadas semelhantes numa outra espécie correspondente não é considerado impureza.
+7. Para *Vicia* spp., um teor máximo total de 6 %, em peso, de sementes de *Vicia pannonica*, *Vicia villosa*, *Vicia benghalensis* ou de espécies cultivadas semelhantes numa outra espécie correspondente não é considerado impureza.
 
-8. A pureza específica mínima para *Vicia pannonica, Vicia sativa* e *Vicia villosa* é de 97 % em peso.
+8. A pureza específica mínima para *Vicia pannonica, Vicia sativa, Vicia villosa*, *Vicia benghalensis* é de 97,0 % em peso.
+
+9. A pureza específica mínima para *Lathyrus cicera* é de 90 % em peso. Um teor máximo total de 5 %, em peso de sementes de espécies cultivadas semelhantes não é considerado impureza.

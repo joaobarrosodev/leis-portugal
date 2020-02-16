@@ -92,7 +92,9 @@
 
 [III. SEMENTES COMERCIAIS](anexo-ii/iii-sementes-comerciais.md)
 
-[ANEXO III](anexo-iii/anexo.md)
+## ANEXO III
+
+[PESO DOS LOTES E DAS AMOSTRAS](anexo-iii/peso-dos-lotes-e-das-amostras.md)
 
 ## ANEXO IV
 
@@ -120,12 +122,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0001)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
+> ([^1^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 252 de 28.9.1994, p. 15. Decisão com a última redacção que lhe foi dada pela Decisão 2000/441/CE (JO L 176 de 15.7.2000, p. 50).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0002)) JO L 184 de 17.7.1999, p. 23.
+> ([^2^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 184 de 17.7.1999, p. 23.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0004)) JO n. L 225 de 12. 10. 1970, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) 2016/2031 do Parlamento Europeu e do Conselho, de 26 de outubro de 2016, relativo a medidas de proteção contra as pragas dos vegetais, e que altera os Regulamentos (UE) n.º 228/2013, (UE) n.º 652/2014 e (UE) n.º 1143/2014 do Parlamento Europeu e do Conselho e revoga as Diretivas 69/464/CEE, 74/647/CEE, 93/85/CEE, 98/57/CE, 2000/29/CE, 2006/91/CE e 2007/33/CE do Conselho (JO L 317 de 23.11.2016, p. 4).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0005)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO n. L 225 de 12. 10. 1970, p. 1.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)
+> ([^5^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Parecer emitido em 26. 7. 1975 (ainda não publicado no Jornal Oficial)

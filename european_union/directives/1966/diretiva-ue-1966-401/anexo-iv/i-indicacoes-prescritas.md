@@ -26,11 +26,13 @@ a) Para as sementes de base e as sementes certificadas:
 
 10. Para as sementes certificadas da segunda reprodução e das reproduções seguintes a partir de sementes de base: número de gerações a partir das sementes de base.
 
-11. Para las sementes de variedades de gramineas que não tenham sido submetidas a um exame do valor cultural e de utilização em conformidade com o nº 2, alínea a), do artigo 4º da Directiva 70/457/CEE do Conselho de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas ([^3^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#E0004)): «são destinadas a ser utilizadas como plantas forrageiras».
+11. Para las sementes de variedades de gramineas que não tenham sido submetidas a um exame do valor cultural e de utilização em conformidade com o nº 2, alínea a), do artigo 4º da Directiva 70/457/CEE do Conselho de 1970, relativa ao catálogo comum das variedades das espécies de plantas agrícolas ([^4^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#E0005)): «são destinadas a ser utilizadas como plantas forrageiras».
 
 12. Nos casos em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações poderão ser dadas através duma vinheta adesiva oficial aposta sobre o rótulo oficial.
 
-b) Para as sementes comerciais:
+b) [▼M6](http://publications.europa.eu/resource/celex/31975L0444)
+
+Para as sementes comerciais:
 
 1. «Regras e normas [**►M27**](http://publications.europa.eu/resource/celex/31996L0072) CE**◄**».
 
@@ -44,7 +46,7 @@ b) Para as sementes comerciais:
 
 4A. Mês e ano de empacotamento expressos pela indicação: «empacotamento …» (mês e ano)
 
-5. Espécie ([^4^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#E0005)) [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem indicação dos nomes dos autores, em carateres latinos**◄**
+5. Espécie ([^5^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#E0006)) [**►M22**](http://publications.europa.eu/resource/celex/31988L0380) indicada pelo menos pela sua designação botânica, que pode ser dada em forma abreviada e sem indicação dos nomes dos autores, em carateres latinos**◄**
 
 6. Região de produção.
 
@@ -54,7 +56,9 @@ b) Para as sementes comerciais:
 
 9. No com em que pelo menos a germinação tenha sido reanalisada, as palavras «reanalisada … (mês e ano)» e o serviço responsável por esta reanálise poderão ser mencionados. Essas indicações poderão ser dadas através de uma vinheta adesiva oficial aposta sobre o rótulo oficial.
 
-c) Para as misturas de sementes:
+c) [▼M6](http://publications.europa.eu/resource/celex/31975L0444)
+
+Para as misturas de sementes:
 
 1. «Misturas de sementes para … (utilização prevista)»
 

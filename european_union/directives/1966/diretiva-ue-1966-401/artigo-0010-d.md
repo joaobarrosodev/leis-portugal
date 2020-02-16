@@ -4,4 +4,4 @@
 
 2. As condições de aplicação da derrogação estabelecida no n.º 1 serão fixadas nos termos do n.º 2 do artigo 21.º
 
-Até que essas medidas sejam adoptadas, são aplicáveis as condições previstas no artigo 2.º da Decisão 94/650/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/255c63e5-2a33-45d6-992e-510b8b6ce29c.0014.02/DOC_1#E0001)).
+Até que essas medidas sejam adoptadas, são aplicáveis as condições previstas no artigo 2.º da Decisão 94/650/CE da Comissão ([^1^](http://publications.europa.eu/resource/cellar/c28daf05-7aa1-11ea-aea8-01aa75ed71a1.0019.02/DOC_1#E0001)).

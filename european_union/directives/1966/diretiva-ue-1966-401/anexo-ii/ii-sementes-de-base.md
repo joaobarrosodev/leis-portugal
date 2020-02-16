@@ -30,46 +30,68 @@ A. Quadro:
 | *Festuca pratensis* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
 | *Festuca rubra* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
 | *Festuca trachyphylla* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
-| *×Festulolium* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
+| *× Festulolium* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
 | *Lolium multiflorum* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
 | *Lolium perenne* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
-| *Lolium × boucheanum* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
+| *Lolium × hybridum* | 0,3 | 20 (a) | 2 | 5 | 5 |  | (j) |
 | *Phalaris aquatica* | 0,3 | 20 | 2 | 5 | 5 |  | (j) |
 | *Phleum nodosum* | 0,3 | 20 | 2 | 1 | 1 |  | (j) |
 | *Phleum pratense* | 0,3 | 20 | 2 | 1 | 1 |  | (j) |
-| *Poa annua* | 0,3 | 20 (b) | 1 | 1 | 1 |  | (f) (j) |
-| *Poa nemoralis* | 0,3 | 20 (b) | 1 | 1 | 1 |  | (f) (j) |
-| *Poa palustris* | 0,3 | 20 (b) | 1 | 1 | 1 |  | (f) (j) |
-| *Poa pratensis* | 0,3 | 20 (b) | 1 | 1 | 1 |  | (f) (j) |
-| *Poa trivialis* | 0,3 | 20 (b) | 1 | 1 | 1 |  | (f) (j) |
-| *Trisetum flavescens* | 0,3 | 20 (c) | 1 | 1 | 1 |  | (i) (j) |
+| *Poa annua* | 0,3 | 20 (b) | 1 | 1 | 1 |  | f) (j) |
+| *Poa nemoralis* | 0,3 | 20 (b) | 1 | 1 | 1 |  | f) (j) |
+| *Poa palustris* | 0,3 | 20 (b) | 1 | 1 | 1 |  | f) (j) |
+| *Poa pratensis* | 0,3 | 20 (b) | 1 | 1 | 1 |  | f) (j) |
+| *Poa trivialis* | 0,3 | 20 (b) | 1 | 1 | 1 |  | f) (j) |
+| *Trisetum flavescens* | 0,3 | 20 (c) | 1 | 1 | 1 |  | i) (j) |
 | ***Fabaceae (Leguminosae)*** |  |  |  |  |  |  |  |
+| *Biserrula pelecinus* | 0,3 | 20 | 5 |  |  |  |  |
 | *Galega orientalis* | 0,3 | 20 | 2 |  |  | 0 (e) | (j) |
 | *Hedysarum coronarium* | 0,3 | 20 | 2 |  |  | 0 (e) | (j) |
-| *Lotus corniculatus* | 0,3 | 20 | 3 |  |  | 0 (e) | (g) (j) |
-| *Lupinus albus* | 0,3 | 20 | 2 |  |  | 0 (d) | (h) (k) |
-| *Lupinus angustifolius* | 0,3 | 20 | 2 |  |  | 0 (d) | (h) (k) |
-| *Lupinus luteus* | 0,3 | 20 | 2 |  |  | 0 (d) | (h) (k) |
-| *Medicago lupulina* | 0,3 | 20 | 5 |  |  | 0 (e) | (j) |
+| *Lathyrus cicera* | 0,3 | 20 | 5 | — | — | 0 (d) |  |
+| *Lotus corniculatus* | 0,3 | 20 | 3 |  |  | 0 (e) | g) (j) |
+| *Lupinus albus* | 0,3 | 20 | 2 |  |  | 0 (d) | h) (k) |
+| *Lupinus angustifolius* | 0,3 | 20 | 2 |  |  | 0 (d) | h) (k) |
+| *Lupinus luteus* | 0,3 | 20 | 2 |  |  | 0 (d) | h) (k) |
+| *Medicago doliata* | 0,3 | 20 | 5 | — | — | 0 (e) |  |
+| *Medicago italica* | 0,3 | 20 | 5 | — | — | 0 (e) |  |
+| *Medicago littoralis* | 0,3 | 20 | 5 | — | — | 0 (e) |  |
+| *Medicago lupulina* | 0,3 | 20 | 5 | — | — | 0 (e) | (j) |
+| *Medicago murex* | 0,3 | 20 | 5 | — | — | 0 (e) |  |
+| *Medicago polymorpha* | 0,3 | 20 | 5 | — | — | — |  |
+| *Medicago rugosa* | 0,3 | 20 | 5 | — | — | — |  |
 | *Medicago sativa* | 0,3 | 20 | 3 |  |  | 0 (e) | (j) |
+| *Medicago scutellata* | 0,3 | 20 | 5 |  |  |  |  |
+| *Medicago truncatula* | 0,3 | 20 | 5 |  |  |  |  |
 | *Medicago × varia* | 0,3 | 20 | 3 |  |  | 0 (e) | (j) |
 | *Onobrychis viciifolia* | 0,3 | 20 | 2 |  |  | 0 (d) |  |
+| *Ornithopus compressus* | 0,3 | 20 | 5 |  |  |  |  |
+| *Ornithopus sativus* | 0,3 | 20 | 5 |  |  |  |  |
 | *Pisum sativum* | 0,3 | 20 | 2 |  |  | 0 (d) |  |
 | *Trifolium alexandrinum* | 0,3 | 20 | 3 |  |  | 0 (e) | (j) |
+| *Trifolium fragiferum* | 0,3 | 20 | 5 |  |  |  |  |
+| *Trifolium glanduliferum* | 0,3 | 20 | 5 |  |  |  |  |
+| *Trifolium hirtum* | 0,3 | 20 | 5 |  |  |  |  |
 | *Trifolium hybridum* | 0,3 | 20 | 3 |  |  | 0 (e) | (j) |
 | *Trifolium incarnatum* | 0,3 | 20 | 3 |  |  | 0 (e) | (j) |
+| *Trifolium isthmocarpum* | 0,3 | 20 | 5 | — | — | — | (j) |
+| *Trifolium michelianum* | 0,3 | 20 | 5 | — | — | — | — |
 | *Trifolium pratense* | 0,3 | 20 | 5 |  |  | 0 (e) | (j) |
 | *Trifolium repens* | 0,3 | 20 | 5 |  |  | 0 (e) | (j) |
 | *Trifolium resupinatum* | 0,3 | 20 | 3 |  |  | 0 (e) | (j) |
+| *Trifolium squarrosum* | 0,3 | 20 | 5 | — | — | — | — |
+| *Trifolium subterraneum* | 0,3 | 20 | 5 | — | — | — | (j) |
+| *Trifolium vesiculosum* | 0,3 | 20 | 5 | — | — | — | (j) |
 | *Trigonella foenum-graecum* | 0,3 | 20 | 2 |  |  | 0 (d) |  |
+| *Vicia benghalensis* | 0,3 | 20 | 5 | — | — | 0 (d) | — |
 | *Vicia faba* | 0,3 | 20 | 2 |  |  | 0 (d) |  |
 | *Vicia pannonica* | 0,3 | 20 | 2 |  |  | 0 (d) | (h) |
 | *Vicia sativa* | 0,3 | 20 | 2 |  |  | 0 (d) | (h) |
 | *Vicia villosa* | 0,3 | 20 | 2 |  |  | 0 (d) | (h) |
-| **Outras espécies** |  |  |  |  |  |  |  |
+| ***Outras espécies*** |  |  |  |  |  |  |  |
 | *Brassica napus* var. *napobrassica* | 0,3 | 20 | 2 |  |  |  | (j) |
 | *Brassica oleracea* convar. *acephala* (*acephala* var. *medullosa* + var. *viridis*) | 0,3 | 20 | 3 |  |  |  | (j) |
 | *Phacelia tanacetifolia* | 0,3 | 20 |  |  |  |  |  |
+| *Plantago lanceolata* | 0,3 | 20 | 3 |  |  |  |  |
 | *Raphanus sativus* var. *oleiformis* | 0,3 | 20 | 2 |  |  |  |  |
 
 B. Outras normas ou condições aplicáveis quando a elas é feita referência no quadro do ponto 2, parte A, da secção II do presente anexo:
