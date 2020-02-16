@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-02-07 | Diretiva de Execução 2014/21/UE da Comissão, de 6 de fevereiro de 2014 |
+| 2020-02-16 | DIRETIVA DE EXECUÇÃO (UE) 2020/177 |

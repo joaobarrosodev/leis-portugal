@@ -10,10 +10,18 @@ c) A percentagem em número de batatas com imperfeições exteriores, incluindo 
 
 d) A percentagem em número de batatas afetadas por sarna comum em mais de um terço da sua superfície não deve ultrapassar 5,0 % em massa;
 
-e) A percentagem em número de batatas afetadas por rizoctónia em mais de 10,0 % da sua superfície não deve ultrapassar 1,0 % em massa;
+e) Os tubérculos enrugados devido a desidratação excessiva ou desidratação causada pela sarna prateada não devem ultrapassar 0,5 % em massa,
 
-f) A percentagem em número de batatas afetadas pela sarna pulverulenta, em mais de 10,0 % da sua superfície, não deve ultrapassar 1,0 % em massa;
+f) Os lotes de batatas de semente de pré-base devem cumprir os seguintes requisitos relativos à presença de RNQP ou doenças causadas pelas respetivas RNQP tal como indicados no quadro:
 
-g) Os tubérculos enrugados devido a desidratação excessiva ou desidratação causada pela sarna prateada não devem ultrapassar 0,5 % em massa;
+RNQP ou sintomas causados por RNQP Limiar para a presença de RNQP nos lotes de batatas de semente de pré-base
 
-h) O número total de batatas referidas nas subalíneas b) a g) não deve ultrapassar 6,0 % em massa.
+*Candidatus* Liberibacter *solanacearum* Liefting *et al*. [LIBEPS] 0 %
+
+*Ditylenchus destructor* Thorne [DITYDE] 0 %
+
+Rizotónia que afeta os tubérculos em mais de 10 % da sua superfície, causada por *Thanatephorus cucumeris* (A.B. Frank) Donk [RHIZSO] 1,0 %
+
+Sarna pulverulenta que afeta os tubérculos em mais de 10 % da sua superfície, causada por *Spongospora subterranea* (Wallr.) Lagerh. [SPONSU] 1,0 %
+
+g) O número total de batatas referidas nas alíneas b) a f) não deve ultrapassar 6,0 % em massa.
