@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1993-10-07 | Directiva 93/61/CEE da Comissão, de 2 de Julho de 1993 |
+| 2020-02-16 | DIRETIVA DE EXECUÇÃO (UE) 2020/177 |

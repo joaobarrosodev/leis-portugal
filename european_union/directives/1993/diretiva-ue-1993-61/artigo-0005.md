@@ -1,4 +1,4 @@
-###### Artigo 5o
+###### Artigo 5.º
 
 1. Os materiais devem estar substancialmente isentos de quaisquer defeitos susceptíveis de prejudicar a sua qualidade enquanto materiais de propagação ou de plantação.
 
