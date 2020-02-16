@@ -1,10 +1,10 @@
 ### 1.3.1. Rastreio das pessoas que não sejam passageiros e dos objetos que transportam
 
-1.3.1.1. O rastreio das pessoas que não sejam passageiros deve ser efetuado por um dos seguintes meios: a) Revista manual; b) Pórticos de deteção de metais (PDM); c) Cães detetores de explosivos; d) Detetores de vestígios de explosivos (DVE); e) Scâneres de segurança que não utilizam radiações ionizantes; f) Detetores de vestígios de explosivos (DVE) em combinação com detetores manuais de metais (DMM).
+1.3.1.1. O rastreio das pessoas que não sejam passageiros deve ser efetuado por um dos seguintes meios: a) Revista manual; b) Pórticos de deteção de metais (PDM); c) Cães detetores de explosivos; d) Detetores de vestígios de explosivos (DVE); e) Scâneres de segurança que não utilizam radiações ionizantes; [▼M5](http://publications.europa.eu/resource/celex/32019R0103) f) Detetores de vestígios de explosivos (DVE) em combinação com detetores manuais de metais (DMM); [▼M5](http://publications.europa.eu/resource/celex/32019R0103) g) Detetores de metais no calçado (DMC); h) Detetores de explosivos no calçado (DEC). O equipamento DMC e o equipamento DEC só podem ser utilizados como meios complementares de rastreio. [▼B](http://publications.europa.eu/resource/celex/32015R1998)
 
 1.3.1.2. Os pontos 4.1.1.3 a 4.1.1.6 e 4.1.1.10 a 4.1.1.11 são aplicáveis ao rastreio de pessoas que não sejam passageiros.
 
-1.3.1.3. Os cães detetores de explosivos e os DVE só podem ser utilizados como meios complementares de rastreio de pessoas que não sejam passageiros ou de forma aleatória, em alternância com revistas manuais, PDM ou scâneres de segurança.
+1.3.1.3. Os cães detetores de explosivos, os DVE e os DVE em combinação com DEC só podem ser utilizados como meios complementares de rastreio de pessoas que não sejam passageiros ou, de forma aleatória, em alternância com revistas manuais, revistas manuais em combinação com DMC, PDM ou scâneres de segurança.
 
 1.3.1.4. O rastreio dos objetos transportados por pessoas que não sejam passageiros deve ser efetuado por um dos seguintes meios: a) Revista manual; b) Equipamento de raios X; c) Sistemas de deteção de explosivos (SDE); d) Cães detetores de explosivos; e) Detetores de vestígios de explosivos (DVE).
 

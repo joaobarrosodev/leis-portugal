@@ -13,5 +13,3 @@
 12.1.1.6. O PDM deve emitir um alarme visual e um alarme sonoro quando deteta objetos metálicos, conforme referido no ponto 12.1.1.1. Ambos os tipos de alarme devem ser percetíveis num raio de 2 metros.
 
 12.1.1.7. O alarme visual deve indicar a intensidade do sinal detetado pelo PDM.
-
-12.1.1.8. O PDM deve ser posicionado de modo a garantir que não é afetado por qualquer fonte de interferência.

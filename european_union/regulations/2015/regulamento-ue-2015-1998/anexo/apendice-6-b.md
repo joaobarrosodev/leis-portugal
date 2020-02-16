@@ -1,12 +1,12 @@
 #### APÊNDICE 6-B
 
-O presente guia contribuirá para avaliar as medidas de segurança tomadas em cumprimento dos critérios aplicáveis aos expedidores conhecidos, conforme previsto no Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#E0006)) e nos respetivos atos de execução. Deste modo, permitirá garantir o cumprimento dos requisitos necessários antes da organização de uma visita de validação oficial no terreno.
+O presente guia contribuirá para avaliar as medidas de segurança tomadas em cumprimento dos critérios aplicáveis aos expedidores conhecidos, conforme previsto no Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/a57176db-6496-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0007)) e nos respetivos atos de execução. Deste modo, permitirá garantir o cumprimento dos requisitos necessários antes da organização de uma visita de validação oficial no terreno.
 
 É importante que o validador possa contactar as pessoas adequadas durante a visita de validação (nomeadamente os responsáveis pela segurança e pelo recrutamento do pessoal). As avaliações do validador serão registadas numa lista de controlo UE. Uma vez preenchida a lista de controlo de validação, as informações nela contidas serão tratadas como informações classificadas.
 
 Importa notar que a lista de controlo UE inclui dois tipos de perguntas: 1) perguntas cuja resposta negativa implica automaticamente a impossibilidade de aceitação como expedidor conhecido e 2) perguntas que serão utilizadas para elaborar um quadro geral das disposições de segurança tomadas, de modo a permitir ao validador retirar uma conclusão global. As áreas em que será automaticamente registada uma «não aprovação» são identificadas a seguir pelos requisitos indicados a negrito. Em caso de «não aprovação» relativamente aos requisitos indicados a **negrito**, serão apresentadas as razões e formuladas recomendações sobre os ajustamentos necessários à aprovação.
 
-No caso dos titulares de certificados AEO referidos no artigo 14.º-A, n.º 1, alíneas b) ou c), do Regulamento (CEE) n.º 2454/93 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/e088f9fd-80fb-4b16-b0ab-047fb14ad4bc.0015.02/DOC_1#E0007)) (designados por certificados AEOF e AEOS) e se a instalação relativamente à qual é requerido o estatuto de expedidor conhecido tiver sido aprovada pelas autoridades aduaneiras numa data não anterior a 3 anos a contar da data em que foi requerido o estatuto de expedidor conhecido, é necessário preencher a parte 1 (Organização e responsabilidades), que deve ser devidamente assinada por um representante legal da empresa, bem como a declaração de compromisso da «Lista de controlo de validação para expedidores conhecidos» que consta do apêndice 6-C.
+No caso dos titulares de certificados AEO referidos no artigo 14.º-A, n.º 1, alíneas b) ou c), do Regulamento (CEE) n.º 2454/93 da Comissão ([^8^](http://publications.europa.eu/resource/cellar/a57176db-6496-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0008)) (designados por certificados AEOF e AEOS) e se a instalação relativamente à qual é requerido o estatuto de expedidor conhecido tiver sido aprovada pelas autoridades aduaneiras numa data não anterior a 3 anos a contar da data em que foi requerido o estatuto de expedidor conhecido, é necessário preencher a parte 1 (Organização e responsabilidades), que deve ser devidamente assinada por um representante legal da empresa, bem como a declaração de compromisso da «Lista de controlo de validação para expedidores conhecidos» que consta do apêndice 6-C.
 
 A carga deve ser originária da própria empresa, das instalações a inspecionar. Isto inclui o fabrico nas instalações e as operações de recolha e embalagem, em que os artigos não são identificáveis como carga aérea até serem selecionados para satisfazer uma encomenda (ver igualmente a nota).
 
@@ -46,11 +46,11 @@ Se as disposições relacionadas com o transporte para a recolha da carga aérea
 
 **O expedidor deve igualmente declarar que facultará a [nome da autoridade competente] os dados pertinentes o mais rapidamente possível, no prazo máximo de 10 dias úteis, caso:**
 
-**a)** **A responsabilidade global pela segurança seja atribuída a uma pessoa distinta da designada;**
+a) **A responsabilidade global pela segurança seja atribuída a uma pessoa distinta da designada;**
 
-**b)** **Se verifiquem quaisquer outras alterações das instalações ou dos procedimentos que possam ter um impacto significativo na segurança;**
+b) **Se verifiquem quaisquer outras alterações das instalações ou dos procedimentos que possam ter um impacto significativo na segurança;**
 
-**c)** **A empresa cesse a sua atividade, deixe de tratar carga aérea/correio aéreo ou de poder cumprir os requisitos impostos pela legislação da UE pertinente.**
+c) **A empresa cesse a sua atividade, deixe de tratar carga aérea/correio aéreo ou de poder cumprir os requisitos impostos pela legislação da UE pertinente.**
 
 **Por último, deve declarar que manterá as normas de segurança até à próxima visita de validação e/ou inspeção no terreno.**
 

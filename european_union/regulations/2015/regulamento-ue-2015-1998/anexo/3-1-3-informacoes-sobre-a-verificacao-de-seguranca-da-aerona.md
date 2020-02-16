@@ -11,3 +11,5 @@ Caso tenha sido realizada uma verificação de segurança da aeronave, as inform
 c) A data e hora em que foi realizada a verificação de segurança da aeronave; e
 
 d) O nome e a assinatura do responsável pela verificação de segurança da aeronave.
+
+O registo destas informações pode ser mantido em formato eletrónico.

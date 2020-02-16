@@ -6,4 +6,6 @@ Se dispuser de informações que indiquem que as normas de segurança aplicadas 
 
 Se dispuser de informações sobre ações, incluindo medidas compensatórias, que confirmem o restabelecimento da equivalência das normas de segurança pertinentes aplicadas pelo país terceiro ou por outro país ou território em causa, a Comissão deve notificar sem demora as autoridades competentes dos Estados-Membros.
 
+República da Sérvia
+
 Ainda não foram adotadas disposições.

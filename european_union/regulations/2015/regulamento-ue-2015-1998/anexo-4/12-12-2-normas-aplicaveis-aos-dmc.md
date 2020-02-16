@@ -6,4 +6,4 @@
 
 12.12.2.3. Todos os DMC utilizados no rastreio de passageiros devem cumprir a norma 2.
 
-12.12.2.4. Todos os DMC devem ser capazes de funcionar, com vista a apurar a causa de disparo dos alarmes produzidos nos PDM, a uma altura compreendida entre o solo e uma altura mínima de 35 cm acima deste.
+12.12.2.4. Todos os DMC devem ser capazes de apurar a causa de disparo dos alarmes produzidos nos PDM, na área entre a superfície de apoio do calçado e a uma altura mínima de 35 cm acima deste.
