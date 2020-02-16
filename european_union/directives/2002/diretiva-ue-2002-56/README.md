@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-07 | DIRETIVA DE EXECUÇÃO 2013/63/UE |
 | 2014-06-18 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 16 de junho de 2014 |
 | 2017-04-01 | DIRETIVA DE EXECUÇÃO (UE) 2016/317 |
+| 2020-02-16 | DECISÃO DE EXECUÇÃO (UE) 2019/119 e mais 1 ato |

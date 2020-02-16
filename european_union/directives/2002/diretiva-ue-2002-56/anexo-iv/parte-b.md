@@ -3,10 +3,10 @@
 | Directivas | Data-limite de transposição |
 | --- | --- |
 | 66/403/CEE | 1 de Julho de 1968 (artigo 13.º, n.º 1) |
-| 1 de Julho de 1969 (outras disposições) [(^1^)](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#E0003) [(^2^)](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#E0004) [(^3^)](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#E0005) |  |
-| 69/62/CEE | 1 de Julho de 1969 [(^1^)](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#E0003) |
+| 1 de Julho de 1969 (outras disposições) [(^1^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0003) [(^2^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0004) [(^3^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0005) |  |
+| 69/62/CEE | 1 de Julho de 1969 [(^1^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0003) |
 | 71/162/CEE | 1 de Julho de 1970 (artigo 4.º, n.º 3) |
-| 1 de Julho de 1972 [(^1^)](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#E0003) (artigo 4.º, n.º 1) |  |
+| 1 de Julho de 1972 [(^1^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0003) (artigo 4.º, n.º 1) |  |
 | 1 de Julho de 1971 (outras disposições) |  |
 | 72/274/CEE | 1 de Julho de 1972 (artigo 1.º) |
 | 1 de Janeiro de 1973 (artigo 2.º) |  |
@@ -35,7 +35,7 @@
 | 92/17/CEE |  |
 | 93/3/CEE | 28 de Fevereiro de 1993 |
 | 93/108/CE | 1 de Dezembro de 1993 |
-| 96/72/CE | 1 de Julho de 1997 [(^4^)](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#E0006) |
+| 96/72/CE | 1 de Julho de 1997 [(^4^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0006) |
 | 98/95/CE | 1 de Fevereiro de 2000 (rectificação no JO L 126 de 20.5.1999, p. 23) |
 | 98/96/CE | 1 de Fevereiro de 2000 |
 | (^1^)1 de Julho de 1973 para o n.º 1 do artigo 13.º, 1 de Julho de 1974 para as disposições relativas às sementes de base e 1 de Julho de 1976 para as restantes disposições para a Dinamarca, a Irlanda e o Reino Unido. (^2^)1 de Janeiro de 1986 para a Grécia, 1 de Março de 1986 para Espanha e 1 de Janeiro de 1991 para Portugal. (^3^) 1 de Janeiro de 1995 para a Áustria, Finlândia e Suécia. — o mais tardar até 31 de Dezembro de 1996, a Suécia poderá continuar a aplicar um limite de tolerância de 40 % em peso relativamente aos tubérculos cuja superfície tenha sido afectada em mais de ^1^/10 pela sarna vulgar da batata, no que se refere à comercialização de batatas de semente no seu território. Este limite de tolerância aplicar-se-á exclusivamente às batatas de semente produzidas em zonas da Suécia que tenham sido particularmente afectadas pela sarna vulgar da batata, — essas batatas de semente não serão introduzidas no território de outros Estados-Membros. Até ao termo do período acima referido, a Suécia adaptará a sua legislação nesta matéria, de modo a respeitar a parte aplicável do anexo II da directiva, — a partir da data de adesão, a Suécia aplicará as disposições da directiva que permitem que os materiais conformes à directiva sejam comercializados no seu território. (^4^)As existências de rótulos com a abreviatura «CEE» podem continuar a ser utilizadas até 31 de Dezembro de 2001. |  |

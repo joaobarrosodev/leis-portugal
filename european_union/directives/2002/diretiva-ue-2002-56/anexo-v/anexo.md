@@ -55,7 +55,7 @@
 | Artigo 20.ºA, n.º 2, alínea i) | Artigo 27.º, n.º 2, alínea a) |
 | Artigo 20.ºA, n.º 2, alínea ii) | Artigo 27.º, n.º 2, alínea b) |
 | Artigo 21.º | — |
-| — | Artigo 28.º [(^1^)](http://publications.europa.eu/resource/cellar/cfcb3043-de8c-4418-96c4-f1138250681e.0015.02/DOC_1#E0007) |
+| — | Artigo 28.º [(^1^)](http://publications.europa.eu/resource/cellar/6ebcb3fd-62b3-11ea-b735-01aa75ed71a1.0019.02/DOC_1#E0007) |
 | — | Artigo 29.º |
 | — | Artigo 30.º |
 | — | Artigo 31.º |
