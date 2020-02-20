@@ -4,13 +4,13 @@
 
 a) Gabinete de Estudos, Planeamento e Formação: 2 núcleos;
 
-b) Gabinete de Relações Internacionais, Cooperação e Relações Públicas (GRICRP): 1 núcleo;
+b) Gabinete de Relações Internacionais, Cooperação e Relações Públicas (GRICRP): 2 núcleos;
 
 c) Gabinete de Apoio às Direções Regionais: 1 núcleo;
 
 d) Gabinete de Recursos Humanos: 1 núcleo;
 
-e) Gabinete de Sistemas de Informação: 3 núcleos;
+e) Gabinete de Sistemas de Informação: 2 núcleos;
 
 f) Direção Central de Gestão e Administração: 4 núcleos;
 
@@ -27,3 +27,5 @@ k) Gabinete Jurídico: 1 núcleo;
 l) Gabinete de Asilo e Refugiados: 1 núcleo.
 
 2 - O núcleo do GRICRP funciona na dependência direta do Diretor Nacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 46/2020 - Diário da República n.º 35/2020, Série I de 2020-02-19](https://diariodarepublica.pt/dr/detalhe/portaria/46-2020-129341448), em vigor a partir de 2020-02-20
