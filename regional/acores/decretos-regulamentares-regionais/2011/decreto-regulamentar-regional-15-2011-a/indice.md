@@ -24,6 +24,8 @@
 
 [Artigo 11.º — Vigência](artigo-0011.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo
 
 ### Capítulo I — Natureza, missão e atribuições
@@ -175,3 +177,7 @@
 [Artigo 63.º — Apoio em processos judiciais](anexo/artigo-0063.md)
 
 [Anexo II — Quadro do pessoal dirigente, de direcção específica e de chefia da Secretaria Regional da Economia](anexo-ii/anexo.md)
+
+## Anexo III — Regime jurídico da carreira de técnico de operações aeroportuárias da Aerogare Civil das Lajes e regras de transição dos trabalhadores da carreira de assistente de operações aeroportuárias
+
+> Aditado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 7/2020/A - Diário da República n.º 35/2020, Série I de 2020-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/7-2020-129341449), em vigor a partir de 2020-02-20
