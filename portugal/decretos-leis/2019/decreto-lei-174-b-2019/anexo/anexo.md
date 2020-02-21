@@ -22,16 +22,8 @@ e) A exploração de atividades de fabrico e venda, bem como de serviços de man
 
 f) [Anterior alínea e).]
 
-g) [Anterior alínea f).]
-
-4 - ...
-
-5 - ...
-
-6 - São objeto de contratos a celebrar entre a CP, E. P. E., e a Infraestruturas de Portugal, S. A., as condições de gestão e exploração:
-
-a) Das estações a que respeita a atividade referida na alínea d) do n.º 3;
-
-b) De instalações oficinais e de fabricação, manutenção ou reparação de material circulante, a que respeita a atividade referida na alínea e) do n.º 3, quando integrem a infraestrutura ferroviária cuja titularidade de gestão cabe à Infraestruturas de Portugal, S. A.»
+g) [Anterior alínea f).]»
 
 112885849
+
+> Alterado pelo/a [Declaração de Retificação n.º 10/2020](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/10-2020-129475782), publicado em 2020-02-21.
