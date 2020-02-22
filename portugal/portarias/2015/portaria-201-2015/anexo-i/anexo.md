@@ -4,11 +4,11 @@
 
 Despesas elegíveis
 
-1 - Elaboração ou revisão de estudos e projetos e de ações de consultoria, designadamente jurídica, arqueológica e ambiental, desde 1 de janeiro de 2014 e com o limite de 5 % da despesa elegível total da operação, com as seguintes especificidades no caso de candidaturas que respeitem apenas a estudos ou projetos a que se refere o n.º 2 do artigo 6.º:
+1 - Elaboração ou revisão de estudos e projetos e de ações de consultoria, designadamente jurídica, arqueológica e ambiental, desde 1 de janeiro de 2014 e com o limite de 5 % da despesa elegível total da operação, com as seguintes especificidades:
 
-a) O estudo ou projeto não estar concluído à data da apresentação da candidatura;
+a) No caso de candidaturas que respeitem apenas a estudos ou projetos a que se refere o n.º 2 do artigo 6.º, e em que o estudo ou projeto não esteja concluído à data da apresentação da candidatura, o limite de 5 % não é aplicável;
 
-b) O limite de 5 % não é aplicável.
+b) No caso de candidaturas para a melhoria da segurança de barragens, apresentadas antes de 28 de março de 2018 e que nessa consequência tenham sido objeto de reclassificação da classe de risco, o limite de 5 % não é aplicável, até ao valor originalmente aprovado.
 
 2 - Execução de obras, incluindo:
 
@@ -63,5 +63,7 @@ Despesas não elegíveis
 18 - Aquisição de equipamentos em segunda mão;
 
 19 - Despesas com a constituição de cauções relativas aos adiantamentos de ajuda pública.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 47/2020 - Diário da República n.º 37/2020, Série I de 2020-02-21](https://diariodarepublica.pt/dr/detalhe/portaria/47-2020-129475783), em vigor a partir de 2020-02-22
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 189/2017 - Diário da República n.º 110/2017, Série I de 2017-06-07](https://diariodarepublica.pt/dr/detalhe/portaria/189-2017-107487177), em vigor a partir de 2017-06-08
