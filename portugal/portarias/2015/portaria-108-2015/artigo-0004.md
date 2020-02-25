@@ -24,4 +24,6 @@ j) Ações constantes dos planos de atividades das ELA ou das estruturas equival
 
 k) Outras ações que se revelem necessárias à preparação das atividades do próximo período de programação, incluindo a avaliação ex ante.
 
-2 - As operações que se enquadrem no número anterior devem ter enquadramento na dotação anual afeta à «Assistência Técnica».
+2 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 48/2020 - Diário da República n.º 38/2020, Série I de 2020-02-24](https://diariodarepublica.pt/dr/detalhe/portaria/48-2020-129529698), em vigor a partir de 2020-02-25
