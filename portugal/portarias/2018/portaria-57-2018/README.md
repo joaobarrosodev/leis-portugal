@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-02-26 | Portaria n.º 57/2018 |
+| 2020-03-03 | Declaração de Retificação n.º 55-A/2019 e mais 1 ato |

@@ -1,0 +1,1 @@
+O Ministro das Finanças, Mário José Gomes de Freitas Centeno, em 22 de fevereiro de 2018. - O Ministro do Planeamento e das Infraestruturas, Pedro Manuel Dias de Jesus Marques, em 21 de fevereiro de 2018.

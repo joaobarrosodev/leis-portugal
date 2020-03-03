@@ -34,6 +34,8 @@
 
 [Artigo 16.º — Produção de efeitos](artigo-0016.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo S
 
 [Anexo I — Perfil da Entidade adjudicante](anexo-i/anexo.md)
