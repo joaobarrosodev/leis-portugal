@@ -18,4 +18,6 @@ c) Uma entidade pública com experiência comprovada no setor.
 
 6 - A proposta da ANAC é remetida ao Governo no prazo máximo de 60 dias após início do procedimento, ouvidas as entidades gestoras aeroportuárias e os operadores aéreos dos aeroportos coordenados e facilitados indicados no artigo 3.º
 
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2020 - Diário da República n.º 44/2020, Série I de 2020-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2020-129793718), em vigor a partir de 2020-03-04
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24

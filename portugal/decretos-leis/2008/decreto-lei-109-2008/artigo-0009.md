@@ -4,7 +4,7 @@
 
 a) A atuação da entidade coordenadora de forma não independente ou de forma parcial ou discriminatória, contrariamente ao previsto no n.º 1 do artigo 5.º;
 
-b) A inexistência de independência funcional, em violação do disposto nos n.os 2, 4 e 5 do artigo 5.º;
+b) A inexistência de independência funcional, em violação do disposto nos n.os 2 e 4 do artigo 5.º;
 
 c) A inexistência de independência contabilística, em violação do disposto no n.º 3 do artigo 5.º e no artigo 6.º-B;
 
@@ -65,5 +65,7 @@ d) Alteração horária imprevista provocada por razões meteorológicas.
 8 - O gestor responsável deve, de imediato, dar conhecimento à ANAC, da fundamentação apresentada pelo operador aéreo, prevista no número anterior.
 
 9 - A entidade coordenadora e as entidades gestoras são competentes para fiscalizar e denunciar à ANAC os comportamentos previstos nos n.os 1 e 2, de que tenham conhecimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2020 - Diário da República n.º 44/2020, Série I de 2020-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2020-129793718), em vigor a partir de 2020-03-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24

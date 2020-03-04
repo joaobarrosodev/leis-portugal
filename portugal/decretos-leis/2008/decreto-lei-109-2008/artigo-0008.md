@@ -10,8 +10,10 @@
 
 5 - Compete ainda ao INAC, I. P., fiscalizar o cumprimento das condições e requisitos de independência previstos no artigo 5.º, podendo designar um auditor independente, que verifique a inexistência de fluxos financeiros entre a prestação de serviços de coordenação de faixas horárias e as restantes actividades.
 
-6 - Caso verifique que não estão cumpridos os requisitos de independência da entidade coordenadora, a ANAC deve elaborar parecer fundamentado sobre a inexistência ou a insuficiência de tais requisitos, a remeter, de imediato, ao membro do governo responsável pela área da aviação civil, para aplicação das cominações legal e contratualmente previstas.
+6 - Caso se verifique que não estão cumpridos os requisitos de independência da entidade coordenadora, a ANAC deve elaborar parecer fundamentado sobre a inexistência ou insuficiência de tais requisitos, a remeter, de imediato, ao membro do Governo responsável pela área da aviação civil, para aplicação das cominações legalmente previstas.
 
 7 - A entidade coordenadora, o gestor responsável e as entidades gestoras aeroportuárias devem comunicar à ANAC quaisquer factos de que tenham conhecimento que possam comportar violação dos artigos 5.º, 5.º-A e 6.º-B ou constituir contraordenação, nos termos do artigo 9.º
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 7/2020 - Diário da República n.º 44/2020, Série I de 2020-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2020-129793718), em vigor a partir de 2020-03-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24

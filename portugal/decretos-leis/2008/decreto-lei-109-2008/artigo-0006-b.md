@@ -16,8 +16,10 @@ e) Outras receitas que lhe sejam atribuídas por lei, por contrato ou por outro 
 
 3 - Constituem despesas da entidade coordenadora as que resultem de encargos decorrentes das atividades de coordenação da atribuição de faixas horárias ou de horários facilitados, ou de quaisquer outras atividades acessórias e indispensáveis para a prossecução dos objetivos previstos no presente decreto-lei, sem prejuízo do disposto no número seguinte.
 
-4 - A entidade coordenadora não pode recorrer à contratação de serviços a outras entidades, incluindo às suas associadas, que representem mais de 20 % dos seus gastos operacionais totais reconhecidos em cada exercício.
+4 - (Revogado).
 
 5 - No exercício das suas funções, a entidade coordenadora deve conservar as provas de que os gastos suportados estão diretamente relacionados com a referida atividade de facilitador e coordenador.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2020 - Diário da República n.º 44/2020, Série I de 2020-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2020-129793718), em vigor a partir de 2020-03-04
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24

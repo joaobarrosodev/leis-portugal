@@ -8,12 +8,8 @@
 
 4 - A independência funcional referida no n.º 2 é assegurada pela designação de um gestor responsável, que, com os necessários poderes para o efeito, exerce as suas funções de forma totalmente independente, respondendo diretamente perante a ANAC, em nome próprio e em nome da entidade coordenadora.
 
-5 - Os estatutos da entidade coordenadora devem prever:
+5 - (Revogado).
 
-a) Uma composição dos órgãos sociais que assegure a representação efetiva de todas as suas associadas para que nenhuma delas exerça, direta ou indiretamente, o controlo efetivo da entidade coordenadora;
-
-b) A independência do gestor responsável no exercício das suas funções;
-
-c) O direito de entrada na associação das entidades gestoras aeroportuárias dos aeroportos nacionais coordenados indicados no artigo 3.º e dos operadores aéreos que tenham, comprovadamente, um volume mínimo de 60 % do total de operações nesses aeroportos, de acordo com as estatísticas da ANAC referentes ao ano anterior ao do pedido de entrada.
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 7/2020 - Diário da República n.º 44/2020, Série I de 2020-03-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/7-2020-129793718), em vigor a partir de 2020-03-04
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 96/2018 - Diário da República n.º 226/2018, Série I de 2018-11-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/96-2018-117093980), em vigor a partir de 2018-11-24
