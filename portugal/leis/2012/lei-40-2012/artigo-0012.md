@@ -1,11 +1,15 @@
-###### Artigo 12.º — Treinador de desporto de grau II
+###### Artigo 12.º — Treinador de desporto de grau ii
 
-O grau ii confere ao seu titular competências para:
+1 - O grau ii corresponde ao nível intermédio na hierarquia de qualificação profissional do treinador de desporto.
 
-a) A condução do treino e orientação competitiva de praticantes nas etapas subsequentes de formação desportiva;
+2 - Ao treinador de desporto de grau ii compete:
 
-b) A coordenação e supervisão de uma equipa de treinadores de grau i ou ii, sendo responsável pela implementação de planos e ordenamentos estratégicos definidos por profissionais de grau superior;
+a) Orientar praticantes nas etapas iniciais e intermédias de desenvolvimento desportivo, no respeito pelo artigo 15.º;
 
-c) O exercício, de forma autónoma, de tarefas de conceção, planeamento, condução e avaliação do processo de treino e de participação competitiva;
+b) Coordenar equipas técnicas de profissionais em níveis de prática associados aos graus i e ii;
+
+c) Coadjuvar treinadores em níveis de prática associados ao grau iii;
 
 d) A coadjuvação de titulares de grau superior no planeamento, condução e avaliação do treino e participação competitiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/106-2019-124500720), em vigor a partir de 2020-03-04

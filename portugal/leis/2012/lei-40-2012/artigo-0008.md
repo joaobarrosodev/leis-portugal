@@ -1,7 +1,21 @@
-###### Artigo 8.º — Revogação e caducidade do título
+###### Artigo 8.º — Revogação e suspensão do título
 
 1 - O IPDJ, I. P., deve promover a revogação do título profissional quando se conclua pela falsidade de qualquer elemento comprovativo dos requisitos para a respetiva emissão, sem prejuízo de eventual condenação por ilícito contraordenacional.
 
-2 - O título profissional caduca sempre que o seu titular não frequente com aproveitamento, no período de cinco anos, ações de formação contínua, tal como definido por portaria do membro do Governo responsável pela área do desporto, ministradas por federação desportiva titular do estatuto de utilidade pública desportiva ou por entidade formadora certificada, nos termos do artigo 9.º, com referência, nomeadamente, à definição das ações de formação e das áreas temáticas, à correspondência das unidades de crédito com as horas de formação, ao número mínimo de unidades de crédito e ao procedimento para o reconhecimento das ações de formação.
+2 - A suspensão do título profissional pela não frequência de ações de formação é definida por portaria do membro do Governo responsável pela área do desporto.
 
-3 - A revalidação do título profissional, através de plataforma informática criada para o efeito, é automática logo que se verifique o cumprimento do requisito referido no número anterior, sem prejuízo de eventual condenação por ilícito contraordenacional.
+3 - A portaria referida no número anterior deve definir:
+
+a) As ações de formação e as áreas temáticas;
+
+b) As entidades formadoras elegíveis para a realização de ações de formação contínua;
+
+c) A correspondência das unidades de crédito com as horas de formação;
+
+d) O número mínimo de unidades de crédito;
+
+e) O procedimento para a creditação das ações de formação contínua.
+
+4 - A revalidação do título profissional, através de plataforma informática criada para o efeito, é automática logo que se verifique o cumprimento do requisito referido no n.º 2, salvo em caso de condenação por ilícito contraordenacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/106-2019-124500720), em vigor a partir de 2020-03-04

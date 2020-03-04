@@ -8,6 +8,8 @@
 
 [Artigo 2.º — Objetivos](artigo-0002.md)
 
+[Artigo 2.º-A — Exclusões](artigo-0002-a.md)
+
 [Artigo 3.º — Atividade de treinador de desporto](artigo-0003.md)
 
 [Artigo 4.º — Habilitação profissional](artigo-0004.md)
@@ -16,19 +18,25 @@
 
 ### Capítulo II — Regime de acesso ao título profissional de treinador de desporto
 
-[Artigo 6.º — Requisitos de obtenção do título profissional](artigo-0006.md)
+[Artigo 6.º — Acesso ao título profissional](artigo-0006.md)
 
 [Artigo 7.º — Emissão dos títulos profissionais](artigo-0007.md)
 
-[Artigo 8.º — Revogação e caducidade do título](artigo-0008.md)
+[Artigo 8.º — Revogação e suspensão do título](artigo-0008.md)
 
 [Artigo 9.º — Entidades formadoras e ações de formação](artigo-0009.md)
 
 [Artigo 10.º — Graus do título profissional](artigo-0010.md)
 
+[Artigo 10.º-A — Requisitos de acesso aos graus profissionais](artigo-0010-a.md)
+
+[Artigo 10.º-B — Praticantes de elevado nível](artigo-0010-b.md)
+
+[Artigo 10.º-C — Apoio às carreiras duais](artigo-0010-c.md)
+
 [Artigo 11.º — Treinador de desporto de grau I](artigo-0011.md)
 
-[Artigo 12.º — Treinador de desporto de grau II](artigo-0012.md)
+[Artigo 12.º — Treinador de desporto de grau ii](artigo-0012.md)
 
 [Artigo 13.º — Treinador de desporto de grau III](artigo-0013.md)
 
@@ -75,3 +83,5 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)

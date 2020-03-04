@@ -1,17 +1,29 @@
-###### Artigo 6.º — Requisitos de obtenção do título profissional
+###### Artigo 6.º — Acesso ao título profissional
 
-1 - Podem ter acesso ao título profissional de treinador de desporto de uma dada modalidade desportiva os candidatos que satisfaçam um dos seguintes requisitos:
+1 - Podem ter acesso ao título profissional de treinador de desporto de uma dada modalidade desportiva os candidatos que possuam um dos seguintes requisitos:
 
-a) Licenciatura na área do Desporto ou da Educação Física, tal como identificada pela Direção-Geral do Ensino Superior;
+a) Cursos técnicos superiores profissionais, cursos superiores que confiram grau académico ministrados por instituições de ensino superior, na área de formação de educação física ou desporto acreditados e/ou registados nos termos da lei;
 
-b) Qualificação na área do treino desportivo, no âmbito do Sistema Nacional de Qualificações, por via da formação ou através de competências profissionais adquiridas e desenvolvidas ao longo da vida reconhecidas, validadas e certificadas, nos termos do artigo 12.º do Decreto-Lei n.º 396/2007, de 31 de dezembro, e da respetiva regulamentação;
+b) Formação profissional na área do treino desportivo, designadamente no âmbito do Sistema Nacional de Qualificações;
 
-c) Qualificações profissionais reconhecidas nos termos da Lei n.º 9/2009, de 4 de março.
+c) Qualificações profissionais obtidas através do reconhecimento, validação e certificação de competências adquiridas e desenvolvidas ao longo da vida, designadamente no âmbito do Sistema Nacional de Qualificações;
 
-2 - O reconhecimento dos cursos previstos na alínea a) do número anterior, para efeitos de atribuição do título profissional, é da competência do IPDJ, I. P.
+d) Reconhecimento de competências profissionais e académicas;
 
-3 - A emissão do título profissional compete ao IPDJ, I. P., sendo o respetivo modelo definido por despacho do presidente do IPDJ, I. P., publicado no Diário da República.
+e) Qualificações profissionais reconhecidas nos termos da Lei n.º 9/2009, de 4 de março.
 
-4 - Para efeitos da alínea b) do n.º 1, os referenciais de formação na componente tecnológica para a obtenção de uma qualificação e os requisitos para homologação dos cursos conducentes à obtenção da mesma integram o Catálogo Nacional de Qualificações e são definidos por despacho do presidente do IPDJ, I. P., mediante parecer prévio favorável da Agência Nacional para a Qualificação e o Ensino Profissional, I. P., publicado no Diário da República, o qual deve definir os níveis de competências dos formadores e o perfil profissional, incluindo os objetivos das unidades e subunidades curriculares e conteúdos, as atividades, as competências de saída, as condições de acesso, as saídas profissionais, as unidades de formação e as cargas horárias.
+2 - O reconhecimento da formação prevista na alínea b) do n.º 1, incluindo a identificação dos referenciais de formação e respetivas qualificações, bem como os requisitos para homologação dos cursos, é da competência do IPDJ, I. P., sendo efetuado por despacho do presidente do conselho diretivo do IPDJ, I. P., precedido de parecer fundamentado da federação desportiva que regulamenta a respetiva modalidade, a emitir num prazo de 30 dias.
 
-5 - Os cursos para obtenção da qualificação referida no número anterior são ministrados por entidades formadoras certificadas no âmbito do Sistema Nacional de Qualificações nos termos do artigo 9.º ou por federações desportivas dotadas do estatuto de utilidade pública desportiva.
+3 - Os cursos para obtenção da qualificação referida no número anterior são ministrados por entidades formadoras certificadas no âmbito do Sistema Nacional de Qualificações nos termos do artigo 9.º ou por federações desportivas dotadas do estatuto de utilidade pública desportiva.
+
+4 - O reconhecimento dos cursos previstos na alínea a) do n.º 1, para efeitos de atribuição do título profissional, é da competência do IPDJ, I. P., sendo efetuado por despacho do presidente do conselho diretivo do IPDJ, I. P., precedido de parecer fundamentado da federação desportiva que regulamenta a respetiva modalidade, a emitir num prazo de 30 dias.
+
+5 - Para os efeitos da alínea c) do n.º 1, a identificação dos referenciais de reconhecimento, validação e certificação de competências profissionais, nomeadamente os constantes do Catálogo Nacional de Qualificações, para a obtenção de uma qualificação e os requisitos para o reconhecimento da mesma, são fixados por despacho do presidente do conselho diretivo do IPDJ, I. P.
+
+6 - Para os efeitos da alínea d) do n.º 1, as condições para a obtenção do título profissional, com fundamento no reconhecimento de competências profissionais, são fixadas por despacho do presidente do conselho diretivo do IPDJ, I. P.
+
+7 - O reconhecimento das qualificações previstas na alínea e) do n.º 1 é da competência do IPDJ, I. P., nos termos do definido na Lei n.º 9/2009, de 4 de março.
+
+8 - A emissão do título profissional compete ao IPDJ, I. P., sendo o respetivo modelo definido por despacho do presidente do IPDJ, I. P., publicado no Diário da República.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/106-2019-124500720), em vigor a partir de 2020-03-04

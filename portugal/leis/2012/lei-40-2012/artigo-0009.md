@@ -17,3 +17,9 @@ a) Identificação da ação a ministrar, com data de início, duração, horár
 b) Cópia ou acesso eletrónico pela entidade certificadora, aos conteúdos de formação da ação de formação, ou simples indicação dos mesmos, no caso de já terem sido anteriormente disponibilizados;
 
 c) Identificação dos formadores, acompanhada de curriculum vitae que evidencie a posse de competências adequadas às matérias que vão ministrar, salvo se já tiverem sido anteriormente disponibilizados.
+
+5 - O presente artigo aplica-se exclusivamente às ações de formação iniciais em cada um dos graus de formação de treinador.
+
+6 - O presente artigo não se aplica às entidades abrangidas pelo disposto no artigo 4.º da Portaria n.º 851/2010, de 6 de setembro.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 106/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/106-2019-124500720), em vigor a partir de 2020-03-04
