@@ -9,3 +9,5 @@ b) Para os restantes equipamentos deve ser apresentado o respectivo documento de
 c) No caso de o equipamento constituir propriedade de terceiros, deve ser apresentada uma declaração de cedência em conformidade;
 
 d) Para as áreas regadas por bombagem a gasóleo deve ser apresentada prova da respectiva titularidade, designadamente caderneta predial, contrato de arrendamento ou declaração de cedência.
+
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04

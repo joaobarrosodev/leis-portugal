@@ -4,6 +4,8 @@
 
 ## Título I — Disposições gerais
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 [Artigo 1.º](artigo-0001.md)
 
 [Artigo 2.º](artigo-0002.md)
@@ -32,7 +34,11 @@
 
 ## Título II — Isenções do ISP
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 ### Capítulo I — Isenção do ISP para utilização como matéria-prima
+
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
 
 [Artigo 14.º](artigo-0014.md)
 
@@ -64,6 +70,8 @@
 
 ### Capítulo II — Isenção do ISP para utilização na navegação comercial
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 [Artigo 28.º](artigo-0028.md)
 
 [Artigo 29.º](artigo-0029.md)
@@ -74,6 +82,8 @@
 
 #### Secção I — Embarcações previstas nas alíneas a), b), d) e e) do n.º 29.º da presente portaria
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 [Artigo 32.º](artigo-0032.md)
 
 [Artigo 33.º](artigo-0033.md)
@@ -83,6 +93,8 @@
 [Artigo 35.º](artigo-0035.md)
 
 #### Secção II — Embarcações previstas na alínea c) do n.º 29.º da presente portaria
+
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
 
 [Artigo 36.º](artigo-0036.md)
 
@@ -96,6 +108,8 @@
 
 ### Capítulo III — Isenção do ISP para utilização na produção de energia
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 [Artigo 40.º](artigo-0040.md)
 
 [Artigo 41.º](artigo-0041.md)
@@ -108,6 +122,8 @@
 
 ### Capítulo IV — Isenção do ISP para o gás utilizado em transportes públicos
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 [Artigo 45.º](artigo-0045.md)
 
 [Artigo 46.º](artigo-0046.md)
@@ -117,6 +133,8 @@
 [Artigo 48.º](artigo-0048.md)
 
 ### Capítulo V — Isenção do ISP para utilização no transporte por caminho de ferro
+
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
 
 [Artigo 49.º](artigo-0049.md)
 
@@ -132,7 +150,11 @@
 
 ## Título III — Taxas reduzidas de ISP
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 ### Capítulo I — Taxas reduzidas do ISP para utilização em equipamentos agrícolas e florestais
+
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
 
 [Artigo 55.º](artigo-0055.md)
 
@@ -154,6 +176,8 @@
 
 ### Capítulo II — Taxas reduzidas de ISP para utilização em motores fixos
 
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
+
 [Artigo 63.º](artigo-0063.md)
 
 [Artigo 64.º](artigo-0064.md)
@@ -161,6 +185,8 @@
 [Artigo 65.º](artigo-0065.md)
 
 ## Título IV — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 54.º do/a [Portaria n.º 50/2020 - Diário da República n.º 41/2020, Série I de 2020-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/50-2020-129643712), em vigor a partir de 2020-03-04
 
 [Artigo 66.º](artigo-0066.md)
 
