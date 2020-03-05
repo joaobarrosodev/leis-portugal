@@ -14,6 +14,6 @@
 
 [Artigo 6.º — Início de funcionamento do curso](artigo-0006.md)
 
-[Anexo — Escola Superior de Enfermagem de São João](anexo/anexo.md)
+[Anexo — Escola Superior de Enfermagem do Porto](anexo/anexo.md)
 
 [Assinatura](anexo/assinatura.md)

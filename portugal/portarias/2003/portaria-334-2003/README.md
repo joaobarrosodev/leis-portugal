@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2003-04-24 | Portaria n.º 334/2003 |
 | 2003-10-18 | leis-portugal (ato por identificar) |
+| 2020-03-05 | Portaria n.º 59/2020 |
