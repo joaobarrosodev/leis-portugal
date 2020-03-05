@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo A — (a que se refere o n.º 1 do artigo 1.º)](anexo-a/anexo.md)
 
 ### Capítulo I — Natureza, missão, atribuições e competências

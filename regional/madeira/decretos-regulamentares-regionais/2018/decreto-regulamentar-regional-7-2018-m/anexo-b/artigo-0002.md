@@ -15,3 +15,5 @@ e) Acompanhar a execução das políticas relativas à administração pública 
 f) Propor a adoção de medidas legislativas, regulamentares e/ou administrativas necessárias ao cumprimento da sua missão;
 
 g) Acompanhar a execução das linhas estratégicas adotadas pelo Governo Regional da Madeira nos setores da inspeção das atividades económicas.
+
+> Revogado pelo/a Artigo 8.º do/a [Decreto Regulamentar Regional n.º 17/2020/M - Diário da República n.º 45/2020, Série I de 2020-03-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/17-2020-129790955), em vigor a partir de 2020-03-05
