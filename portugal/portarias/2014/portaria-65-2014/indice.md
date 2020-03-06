@@ -108,11 +108,11 @@
 
 [Artigo 29.º-G — Duração da cobertura dos riscos](anexo/artigo-0029-g.md)
 
+[Artigo 29.º-H — Montante da indemnização](anexo/artigo-0029-h.md)
+
 ##### Subsecção V — Seguro Especial de Pera Rocha Oeste
 
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 132/2017 - Diário da República n.º 71/2017, Série I de 2017-04-10](https://diariodarepublica.pt/dr/detalhe/portaria/132-2017-106858892), em vigor a partir de 2017-04-11, produz efeitos a partir de 2017-01-01
-
-[Artigo 29.º-H — Montante da indemnização](anexo/artigo-0029-h.md)
 
 [Artigo 29.º-I — Âmbito e cultura abrangida](anexo/artigo-0029-i.md)
 
@@ -131,3 +131,5 @@
 [Artigo 32.º — Adesão à compensação de sinistralidade](anexo/artigo-0032.md)
 
 [Artigo 33.º — Contribuição das empresas de seguros](anexo/artigo-0033.md)
+
+[Artigo 34.º — Cessação da compensação de sinistralidade](anexo/artigo-0034.md)
