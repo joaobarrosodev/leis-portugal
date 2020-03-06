@@ -20,7 +20,11 @@
 
 [Artigo 9.º — Relatório e informações](artigo-0009.md)
 
+[Artigo 9.º-A — Exercício da delegação](artigo-0009-a.md)
+
 [Artigo 10.º — Execução](artigo-0010.md)
+
+[Artigo 10.º-A — Reexame](artigo-0010-a.md)
 
 [Artigo 11.º — Procedimento de comité](artigo-0011.md)
 
@@ -38,6 +42,10 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c9ed2d28-dc21-4e01-bcde-6d757175be1e.0015.02/DOC_1#src.E0001)) JO L 353 de 31.12.2008, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0001)) JO L 353 de 31.12.2008, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c9ed2d28-dc21-4e01-bcde-6d757175be1e.0015.02/DOC_1#src.E0002)) JO L 377 de 31.12.1991, p. 48.
+> ([^2^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0002)) Diretiva 2008/98/CE do Parlamento Europeu e do Conselho, de 19 de novembro de 2008, relativa aos resíduos e que revoga certas diretivas (JO L 312 de 22.11.2008, p. 3).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0004)) JO L 123 de 12.5.2016, p. 1.
+
+> ([^4^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#src.E0005)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

@@ -2,7 +2,7 @@
 
 1. Os Estados-Membros devem tomar as medidas necessárias para garantir que os produtores, em colaboração com os fabricantes de materiais e equipamentos, utilizem normas de codificação de componentes e materiais, em especial para facilitar a identificação dos componentes e materiais passíveis de reutilização e valorização.
 
-2. Devem ser estabelecidas as regras referidas no n.º 1. Ao propor essas regras, a Comissão deve ter em consideração o trabalho em curso neste domínio nas instâncias internacionais e dar a contribuição adequada para este trabalho. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º
+2. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 9.º-A, a fim de completar a presente diretiva estabelecendo as normas a que se refere o n.º 1. Ao preparar essas normas, a Comissão tem em consideração o trabalho em curso neste domínio nas instâncias internacionais. A Comissão contribui para esse trabalho consoante adequado.
 
 3. Os Estados-Membros devem tomar as medidas necessárias para garantir que os produtores forneçam informações de desmantelamento para cada tipo de novo veículo colocado no mercado no prazo de seis meses depois do veículo ser comercializado. Essas informações devem identificar, na medida do necessário para que as instalações de tratamento possam cumprir as disposições estabelecidas na presente directiva, os diferentes componentes e materiais e a localização de todas as substâncias perigosas dos veículos, nomeadamente para atingir os objectivos previstos no artigo 7.º
 

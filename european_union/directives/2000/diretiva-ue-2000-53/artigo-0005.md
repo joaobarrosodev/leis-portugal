@@ -22,6 +22,6 @@ Os Estados-Membros podem prever que a entrega dos veículos em fim de vida não 
 
 A Comissão deve acompanhar com regularidade a execução do primeiro parágrafo, a fim de garantir que este não provoque distorções no mercado e, se necessário, proporá ao Parlamento Europeu e ao Conselho as alterações adequadas.
 
-5. Os Estados-Membros devem tomar as medidas necessárias para garantir o reconhecimento e a aceitação mútuos, por parte das autoridades competentes, dos certificados de destruição emitidos noutros Estados-Membros, nos termos do n.º 3.
+5. Os Estados-Membros tomam as medidas necessárias para assegurar o reconhecimento e a aceitação mútuos, pelas autoridades competentes, dos certificados de destruição emitidos noutros Estados-Membros, nos termos do n.º 3 do presente artigo.
 
-Para esse efeito, devem ser estabelecidos os requisitos mínimos relativos ao certificado de destruição. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, completando-a, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 9.º-A, a fim de completar a presente diretiva estabelecendo requisitos mínimos aplicáveis ao certificado de destruição.

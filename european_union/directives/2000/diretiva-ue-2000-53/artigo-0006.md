@@ -1,6 +1,6 @@
 ###### Artigo 6.º — Tratamento
 
-1. Os Estados-Membros devem tomar as medidas necessárias para garantir que todos os veículos em fim de vida sejam armazenados (incluindo o armazenamento temporário) e tratados de acordo com os requisitos gerais previstos no artigo 4.º da Directiva 75/442/CEE e com os requisitos técnicos mínimos previstos no anexo I da presente directiva, sem prejuízo das regulamentações nacionais em matéria de saúde e ambiente.
+1. Os Estados-Membros tomam as medidas necessárias para assegurar que todos os veículos em fim de vida são armazenados (incluindo o armazenamento temporário) e tratados de acordo com a hierarquia dos resíduos e com os requisitos gerais estabelecidos no artigo 4.º da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/1af7847a-7378-11ea-a07e-01aa75ed71a1.0019.02/DOC_2#E0002)) e no respeito dos requisitos técnicos mínimos estabelecidos no anexo I da presente diretiva, sem prejuízo das regulamentações nacionais em matéria de saúde e ambiente.
 
 2. Os Estados-Membros devem tomar as medidas necessárias para garantir que qualquer estabelecimento ou empresa que efectue operações de tratamento obtenha uma autorização ou esteja inscrito junto das autoridades competentes, nos termos dos artigos 9.º, 10.º e 11.º da Directiva 75/442/CEE.
 
@@ -28,4 +28,4 @@ As operações de tratamento de despoluição dos veículos em fim de vida refer
 
 5. Os Estados-Membros devem incentivar os estabelecimentos e empresas que efectuam as operações de tratamento a utilizar sistemas de gestão ambiental devidamente certificados.
 
-6. O anexo I deve ser alterado de acordo com o progresso técnico e científico. Essa medida, que tem por objecto alterar elementos não essenciais da presente directiva, é aprovada pelo procedimento de regulamentação com controlo a que se refere o n.º 3 do artigo 11.º
+6. A Comissão fica habilitada a adotar atos delegados nos termos do artigo 9.º-A, que alterem o anexo I, a fim de o adaptar ao progresso técnico e científico.

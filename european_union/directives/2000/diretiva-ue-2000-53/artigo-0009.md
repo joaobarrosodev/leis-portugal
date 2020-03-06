@@ -1,12 +1,16 @@
 ###### Artigo 9.º — Relatório e informações
 
-1. De três em três anos, os Estados-Membros devem apresentar um relatório à Comissão sobre a execução da presente directiva. O relatório é redigido com base num questionário ou num esquema elaborado pela Comissão nos termos do artigo 6.º da Directiva 91/692/CEE ([^2^](http://publications.europa.eu/resource/cellar/c9ed2d28-dc21-4e01-bcde-6d757175be1e.0015.02/DOC_1#E0002)), com o objectivo de criar bases de dados sobre os veículos em fim de vida e o tratamento que lhes é dado. O relatório deve conter informações pertinentes sobre eventuais alterações estruturais das empresas dos sectores da distribuição, recolha, desmontagem, retalhamento, valorização e reciclagem que provoquem distorções de concorrência entre os Estados-Membros ou no interior dos mesmos. O questionário ou esquema deve ser enviado aos Estados-Membros seis meses antes do início do período abrangido pelo relatório. O relatório deve ser enviado à Comissão no prazo de nove meses a contar do final do período de três anos a que se referir.
+1-A. Os Estados-Membros comunicam à Comissão os dados relativos à aplicação do artigo 7.º, n.º 2, para cada ano civil.
 
-O primeiro relatório deve abranger um período de três anos a contar de 21 de Abril de 2002.
+Os dados são comunicados por via eletrónica no prazo de 18 meses a contar do final do ano de referência em relação ao qual foram recolhidos. Os dados são comunicados de acordo com o modelo estabelecido pela Comissão, em conformidade com o n.º 1-D do presente artigo.
 
-Com base nas informações acima referidas, a Comissão deve publicar um relatório sobre a execução da presente directiva no prazo de nove meses a contar da recepção dos relatórios dos Estados-Membros.
+O primeiro período de referência começa no primeiro ano civil completo após a adoção do ato de execução que estabelece o modelo do relatório em que os dados devem ser comunicados, em conformidade com o n.º 1-D do presente artigo, e abrange os dados relativos a esse período de referência.
 
-Os modelos relativos ao sistema de bases de dados são aprovados pelo procedimento de regulamentação a que se refere o n.º 2 do artigo 11.º
+1-B. Os dados comunicados pelos Estados-Membros nos termos do n.º 1-A são acompanhados de um relatório de controlo da qualidade.
+
+1-C. A Comissão analisa os dados comunicados nos termos do n.º 1-A e publica um relatório sobre os resultados dessa análise. O relatório avalia a organização da recolha de dados, as fontes dos dados e a metodologia utilizadas nos Estados-Membros, bem como a exaustividade, a fiabilidade, a atualidade e a coerência dos dados. Esta avaliação pode incluir recomendações específicas para melhorias. O relatório é elaborado após a data da primeira comunicação dos dados pelos Estados-Membros e, posteriormente, de quatro em quatro anos.
+
+1-D. A Comissão adota atos de execução que estabelecem o modelo de relatório em que os dados devem ser comunicados a que se refere o n.º 1-A do presente artigo. Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 11.º, n.º 2.
 
 2. Os Estados-Membros devem exigir sempre aos operadores económicos interessados a publicação de informações relativas:
 
