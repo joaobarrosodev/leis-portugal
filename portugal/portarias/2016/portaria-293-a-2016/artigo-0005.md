@@ -6,6 +6,12 @@
 
 3 - O aviso referido nos números anteriores estabelece o número de direitos de conversão do Estado suscetíveis de aquisição e a duração do respetivo período de exercício, que não deve ser inferior a 15 dias nem superior a 60 dias.
 
-4 - Em cada ano, a partir do final do quinto ano subsequente a cada Data de Referência e desde que o sujeito passivo tenha registado resultados líquidos positivos em cada um dos dois anos antecedentes, o sujeito passivo publica o aviso para exercício de direitos potestativos de aquisição referido nos números anteriores, em quantidade não inferior a 20 % dos direitos de conversão constituídos na Data de Referência respetiva e que no final desse quinto ano ainda não tenham sido adquiridos.
+4 - Os titulares de direitos potestativos que não tenham sido anteriormente abrangidos por períodos de exercício podem requerer ao órgão de administração do sujeito passivo a publicação imediata do aviso relativo a esses direitos potestativos, nos sessenta dias anteriores ao termo do prazo de três anos previsto no n.º 5 do artigo 11.º do regime especial, ou do prazo de um ano previsto no n.º 2 do artigo 8.º da Lei n.º 98/2019, de 4 de setembro, quando aplicável.
 
-5 - Sem prejuízo do disposto no número anterior, o sujeito passivo publica aviso para o exercício do direito potestativo de aquisição da totalidade dos direitos de conversão existentes, antes de decorridos 10 anos sobre a Data de Referência.
+5 - No prazo referido no número anterior, os titulares dos direitos de conversão podem requerer à administração do sujeito passivo a publicação imediata do aviso relativo aos direitos potestativos referidos no número anterior.
+
+6 - Para os efeitos do número anterior, no caso de a titularidade dos direitos de conversão pertencer ao Estado, cabe à Direção-Geral do Tesouro e Finanças o direito de requerer à administração do sujeito passivo a publicação do aviso para o exercício desses direitos potestativos de aquisição.
+
+7 - Nos casos previstos nos n.os 4 e 5, a duração do período de exercício prevista no n.º 3 não pode ser superior a 30 dias.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 60/2020 - Diário da República n.º 46/2020, Série I de 2020-03-05](https://diariodarepublica.pt/dr/detalhe/portaria/60-2020-129892689), em vigor a partir de 2020-03-06
