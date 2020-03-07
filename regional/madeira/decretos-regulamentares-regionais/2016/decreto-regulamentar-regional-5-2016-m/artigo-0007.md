@@ -1,3 +1,5 @@
 ###### Artigo 7.º — Transferência de competências, direitos e obrigações
 
 As competências, os direitos e as obrigações de que eram titulares os órgãos ou serviços da Direção Regional dos Recursos Humanos e da Administração Educativa (DRRHAE) e do Observatório do Sistema Educativo da Região Autónoma da Madeira (OSERAM), unidade nuclear prevista na alínea a) do n.º 1 do artigo 1.º da Portaria n.º 82/2012, de 22 de junho, alterada e republicada pela Portaria n.º 29/2014, de 27 de fevereiro, são automaticamente transferidos para os correspondentes novos órgãos ou serviços que os substituem, ou que os passam a integrar em razão da respetiva matéria de competências, sem dependência de quaisquer formalidades, mantendo-se, no entanto, as referidas competências, direitos e obrigações nos anteriores órgãos ou serviços até à data da entrada em vigor do diploma que vier a aprovar a respetiva orgânica.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 19/2020/M - Diário da República n.º 47/2020, Série I de 2020-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2020-129970436), em vigor a partir de 2020-03-07

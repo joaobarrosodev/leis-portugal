@@ -20,4 +20,6 @@ h) Monitorizar e avaliar a qualidade do desempenho organizacional resultante das
 
 i) Apoiar o desenvolvimento organizacional dos estabelecimentos de ensino, numa perspetiva de melhoria organizacional suportada pela coerência na ação planificadora, na articulação e intencionalidade colocadas na produção dos respetivos instrumentos de autonomia, administração e gestão, tendo em vista a obtenção de melhores resultados escolares dos alunos.
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 19/2020/M - Diário da República n.º 47/2020, Série I de 2020-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2020-129970436), em vigor a partir de 2020-03-07
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 5/2018/M - Diário da República n.º 42/2018, Série I de 2018-02-28](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/5-2018-114778990), em vigor a partir de 2018-03-01

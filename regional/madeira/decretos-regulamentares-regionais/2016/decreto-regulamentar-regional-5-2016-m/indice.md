@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e competências
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 19/2020/M - Diário da República n.º 47/2020, Série I de 2020-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2020-129970436), em vigor a partir de 2020-03-07
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Missão](artigo-0002.md)
@@ -14,11 +16,15 @@
 
 ### Capítulo II — Estrutura e funcionamento geral
 
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 19/2020/M - Diário da República n.º 47/2020, Série I de 2020-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2020-129970436), em vigor a partir de 2020-03-07
+
 [Artigo 5.º — Organização interna](artigo-0005.md)
 
 [Artigo 6.º — Cargos de direção](artigo-0006.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto Regulamentar Regional n.º 19/2020/M - Diário da República n.º 47/2020, Série I de 2020-03-06](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2020-129970436), em vigor a partir de 2020-03-07
 
 [Artigo 7.º — Transferência de competências, direitos e obrigações](artigo-0007.md)
 
