@@ -2,7 +2,7 @@
 
 Os limites indicados referem-se a cada unidade de amostra testada.
 
-Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^7^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#E0030)).
+Os resultados dos testes revelam a qualidade microbiológica do lote testado ([^9^](http://publications.europa.eu/resource/cellar/8264401a-68a2-11ea-b735-01aa75ed71a1.0018.02/DOC_1#E0033)).
 
 *L. monocytogenes* em alimentos prontos para consumo destinados a lactentes e a fins medicinais específicos:
 
@@ -44,15 +44,13 @@ Enterotoxinas estafilocócicas em produtos lácteos:
 
 — insatisfatória, se for detectada a presença de enterotoxinas em qualquer uma das unidades da amostra.
 
-*Enterobacter sakazakii* em fórmulas para lactentes desidratadas e alimentos dietéticos desidratados destinados a fins medicinais específicos para lactentes com menos de 6 meses:
+[**►M9**](http://publications.europa.eu/resource/celex/32019R0229) *Cronobacter* spp.**◄** em fórmulas para lactentes desidratadas e alimentos dietéticos desidratados destinados a fins medicinais específicos para lactentes com menos de 6 meses:
 
 — satisfatória, se todos os valores observados indicarem a ausência da bactéria,
 
 — insatisfatória, se for detectada a presença da bactéria em qualquer uma das unidades da amostra.
 
 Histamina em produtos da pesca:
-
-Histamina em produtos da pesca de espécies de peixes associadas a um elevado teor de histidina, exceto o molho de peixe produzido por fermentação de produtos da pesca:
 
 — satisfatória, se forem cumpridos os seguintes requisitos:
 
@@ -63,8 +61,6 @@ Histamina em produtos da pesca de espécies de peixes associadas a um elevado te
 3. nenhum dos valores observados excede o limite,
 
 — insatisfatória, se o valor médio observado exceder m ou mais do que c/n valores estiverem entre m e M ou se um ou mais dos valores observados for > M.
-
-Histamina em molho de peixe produzido por fermentação de produtos da pesca:
 
 — satisfatória, se o valor observado for ≤ ao limite,
 

@@ -78,6 +78,10 @@
 
 > () JO L 91 de 7.4.1999, p. 29.
 
-> ([^1^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#src.E0006)) Ver página 16 do presente Jornal Oficial.
+> ([^1^](http://publications.europa.eu/resource/cellar/8264401a-68a2-11ea-b735-01aa75ed71a1.0018.02/DOC_1#src.E0006)) Ver página 16 do presente Jornal Oficial.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/1a4a9f18-855e-4515-a109-10e46c8072b3.0014.02/DOC_1#src.E0030)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos princípios de análise dos perigos e de pontos de controlo críticos ou das boas práticas de higiene nos processos.
+> ([^2^](http://publications.europa.eu/resource/cellar/8264401a-68a2-11ea-b735-01aa75ed71a1.0018.02/DOC_1#src.E0007)) Regulamento (CE) n.º 178/2002 do Parlamento Europeu e do Conselho, de 28 de janeiro de 2002, que determina os princípios e normas gerais da legislação alimentar, cria a Autoridade Europeia para a Segurança dos Alimentos e estabelece procedimentos em matéria de segurança dos géneros alimentícios (JO L 31 de 1.2.2002, p. 1).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/8264401a-68a2-11ea-b735-01aa75ed71a1.0018.02/DOC_1#src.E0008)) Regulamento Delegado (UE) 2019/625 da Comissão, de 4 de março de 2019, que complementa o Regulamento (UE) 2017/625 do Parlamento Europeu e do Conselho no que se refere aos requisitos para a entrada na União de remessas de determinados animais e mercadorias destinados ao consumo humano (JO L 131 de 17.5.2019, p. 18).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/8264401a-68a2-11ea-b735-01aa75ed71a1.0018.02/DOC_1#src.E0033)) Os resultados dos testes podem também ser utilizados para verificar a eficácia dos princípios de análise dos perigos e de pontos de controlo críticos ou das boas práticas de higiene nos processos.

@@ -22,3 +22,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-06-01 | REGULAMENTO (UE) N. o 1019/2013 e mais 1 ato |
 | 2017-01-01 | REGULAMENTO (UE) 2015/2285 |
 | 2018-01-01 | REGULAMENTO (UE) 2017/1495 |
+| 2020-03-08 | REGULAMENTO (UE) 2019/229 e mais 1 ato |
