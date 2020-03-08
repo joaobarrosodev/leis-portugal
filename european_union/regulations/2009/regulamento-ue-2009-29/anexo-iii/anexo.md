@@ -20,4 +20,14 @@
 
 10. Eurocae ED-100 (setembro de 2000) e ED-100A (abril de 2005), (requisitos de interoperabilidade para as aplicações ATS que utilizam comunicações de dados ARINC 622).
 
-11. Eurocae ED-120 (requisitos de segurança e de desempenho aplicáveis aos serviços de ligações de dados de tráfego aéreo no espaço aéreo continental), publicado em maio de 2004, incluindo a alteração 1, publicada em abril de 2007, e a alteração 2, publicada em outubro de 2007.
+11. Eurocae ED-120 (requisitos de segurança e de desempenho aplicáveis aos serviços de ligações de dados de tráfego aéreo no espaço aéreo continental), publicado em maio de 2004, incluindo:
+
+a) Para os operadores:
+
+— a alteração 1, publicada em abril de 2007, e a alteração 2, publicada em outubro de 2007, ou
+
+— a alteração 1, publicada em abril de 2007, a alteração 2, publicada em outubro de 2007, e a alteração 3, publicada em setembro de 2019.
+
+b) Para os prestadores ATS:
+
+— a alteração 1, publicada em abril de 2007, a alteração 2, publicada em outubro de 2007, e a alteração 3, publicada em setembro de 2019.

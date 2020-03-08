@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-03-19 | REGULAMENTO DE EXECUÇÃO (UE) 2015/310 |
 | 2016-02-05 | M1 |
 | 2019-07-29 | REGULAMENTO DE EXECUÇÃO (UE) 2019/1170 |
+| 2020-03-08 | REGULAMENTO DE EXECUÇÃO (UE) 2020/208 |
