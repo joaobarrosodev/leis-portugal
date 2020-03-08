@@ -13,3 +13,5 @@ Ao abrigo do disposto nos artigos 4.º, n.º 2, alínea i), do Decreto-Lei n.º 
 Manda o Governo, pelo Ministro da Agricultura, do Desenvolvimento Rural a das Pescas, o seguinte:
 
 > Retificado pelo/a [Declaração de Rectificação n.º 3-C/2001 - Diário da República n.º 26/2001, 3º Suplemento, Série I-B de 2001-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-c-2001-274035), produz efeitos a partir de 2001-01-20
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 56/2020 - Diário da República n.º 44/2020, Série I de 2020-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/56-2020-129793722), em vigor a partir de 2020-03-08

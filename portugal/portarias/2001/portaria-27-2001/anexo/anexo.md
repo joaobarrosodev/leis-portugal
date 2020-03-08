@@ -22,6 +22,8 @@ Raias - da ponta do focinho até ao fim da barbatana caudal
 
 > Nota: [Declaração de Rectificação n.º 3-C/2001 - Diário da República n.º 26/2001, 3º Suplemento, Série I-B de 2001-01-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/3-c-2001-274035) Retifica o presente anexo, nos seguintes termos: Onde se lê «Badejo (Merlangius merlangius)» deve ler-se «Badejo (Merlangius merlangus)
 
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 56/2020 - Diário da República n.º 44/2020, Série I de 2020-03-03](https://diariodarepublica.pt/dr/detalhe/portaria/56-2020-129793722), em vigor a partir de 2020-03-08
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 170/2014 - Diário da República n.º 161/2014, Série I de 2014-08-22](https://diariodarepublica.pt/dr/detalhe/portaria/170-2014-56304799), em vigor a partir de 2014-08-23
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 82/2011 - Diário da República n.º 37/2011, Série I de 2011-02-22](https://diariodarepublica.pt/dr/detalhe/portaria/82-2011-279828), em vigor a partir de 2011-02-23
