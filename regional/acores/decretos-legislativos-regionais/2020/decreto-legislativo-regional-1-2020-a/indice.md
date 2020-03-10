@@ -165,3 +165,39 @@
 [Artigo 69.º — Período máximo especial de atribuição do FUNDOPESCA](artigo-0069.md)
 
 [Artigo 70.º — Alteração ao Decreto Legislativo Regional n.º 24/2019/A, de 12 de novembro](artigo-0070.md)
+
+[Artigo 71.º — Atualização da comparticipação diária atribuída aos doentes do Serviço Regional de Saúde deslocados e seus acompanhantes](artigo-0071.md)
+
+[Artigo 72.º — Implementação na Região do passe sub23@superior.tp](artigo-0072.md)
+
+[Artigo 73.º — Atualização do complemento para aquisição de medicamentos pelos idosos](artigo-0073.md)
+
+[Artigo 74.º — Campanha de formação, sensibilização e divulgação em suporte básico de vida (SBV)](artigo-0074.md)
+
+[Artigo 75.º — Atualização do complemento especial para doentes oncológicos - CEDO](artigo-0075.md)
+
+[Artigo 76.º — Financiamento de obrigações complementares específicas do serviço público de televisão na Região](artigo-0076.md)
+
+[Artigo 77.º — Formação em emergência médica e medicina de catástrofes dos clínicos de medicina geral e familiar das ilhas sem hospital](artigo-0077.md)
+
+[Artigo 78.º — Alteração do Programa Regional de Apoio à Comunicação Social Privada - PROMEDIA 2020](artigo-0078.md)
+
+[Artigo 79.º — Gestão dos tempos de espera para cirurgia no Serviço Regional de Saúde](artigo-0079.md)
+
+[Artigo 80.º — Terceira alteração ao Decreto Legislativo Regional n.º 20/2002/A, de 28 de maio - Sistema Regional de Planeamento dos Açores](artigo-0080.md)
+
+[Artigo 81.º — Programa de intercâmbio «Garajau»](artigo-0081.md)
+
+[Artigo 82.º — Proibição do uso de herbicidas baseados em glifosato](artigo-0082.md)
+
+[Artigo 83.º — Residência para doentes deslocados na ilha do Faial](artigo-0083.md)
+
+[Artigo 84.º — Norma transitória](artigo-0084.md)
+
+[Artigo 85.º — Execução orçamental](artigo-0085.md)
+
+[Artigo 86.º — Entrada em vigor](artigo-0086.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)
