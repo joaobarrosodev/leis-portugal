@@ -48,6 +48,8 @@
 
 [Artigo 9.º — Contraordenações](artigo-0009.md)
 
+[Artigo 9.º-A — Notificação](artigo-0009-a.md)
+
 [Artigo 10.º — Sanções acessórias](artigo-0010.md)
 
 [Artigo 11.º — Fiscalização e instrução dos processos de contraordenação](artigo-0011.md)
