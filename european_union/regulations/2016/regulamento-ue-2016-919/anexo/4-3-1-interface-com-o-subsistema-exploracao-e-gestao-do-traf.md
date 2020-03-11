@@ -2,7 +2,7 @@
 
 | Interface com a ETI «Exploração e gestão do tráfego» |  |  |  |
 | --- | --- | --- | --- |
-| Referência ETI CCS |  | Referência ETI «Exploração e gestão do tráfego» [(^1^)](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0009) |  |
+| Referência ETI CCS |  | Referência ETI «Exploração e gestão do tráfego» [(^1^)](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0009) |  |
 | Parâmetro | Ponto | Parâmetro | Ponto |
 | Regras de exploração (condições normais e degradadas) | 4.4 | Guia de Procedimentos Regras de exploração | 4.2.1.2.1 4.4 |
 | Visibilidade dos objetos de controlo-comando e sinalização instalados na via | 4.2.15 | Reconhecimento à distância da sinalização lateral e dos sinais indicadores de via | 4.2.2.8 |

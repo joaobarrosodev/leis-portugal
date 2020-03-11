@@ -10,7 +10,7 @@ Para avaliar os componentes de interoperabilidade no âmbito dos subsistemas de 
 
 Além disso, para verificar o componente de interoperabilidade do cartão SIM, o fabricante ou o seu mandatário podem optar pelo Módulo CA.
 
-Os módulos são apresentados em pormenor na Decisão 2010/713/UE ([^14^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0025)).
+Os módulos são apresentados em pormenor na Decisão 2010/713/UE ([^14^](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0025)).
 
 Clarificações para utilização de alguns dos módulos:
 

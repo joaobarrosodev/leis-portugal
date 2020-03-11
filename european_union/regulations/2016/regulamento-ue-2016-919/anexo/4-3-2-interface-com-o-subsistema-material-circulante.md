@@ -4,13 +4,13 @@
 | --- | --- | --- | --- | --- | --- |
 | Referência ETI CCS | Interface com a ETI «Material Circulante» |  |  |  |  |
 | Parâmetro | Ponto | Parâmetro |  | Ponto |  |
-| Compatibilidade com os sistemas de deteção de comboios instalados na via: projeto do veículo | 4.2.10 | Características do material circulante para ser compatível com os sistemas de deteção de comboios baseados nos circuitos da via | ETI MC AV [(^1^)](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0010) | Localização dos rodados | 4.2.7.9.2 |
+| Compatibilidade com os sistemas de deteção de comboios instalados na via: projeto do veículo | 4.2.10 | Características do material circulante para ser compatível com os sistemas de deteção de comboios baseados nos circuitos da via | ETI MC AV [(^1^)](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0010) | Localização dos rodados | 4.2.7.9.2 |
 | carga por eixo | 4.2.3.2 |  |  |  |  |
 | areeiros | 4.2.3.10 |  |  |  |  |
 | resistência elétrica entre as rodas | 4.2.3.3.1 |  |  |  |  |
-| ETI MC RC [(^2^)](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0011) | 4.2.3.3.1.1 |  |  |  |  |
-| ETI LOC/PASS [(^3^)](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0012) | 4.2.3.3.1.1 |  |  |  |  |
-| ETI Vagões [(^4^)](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0013) | 4.2.3.2 |  |  |  |  |
+| ETI MC RC [(^2^)](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0011) | 4.2.3.3.1.1 |  |  |  |  |
+| ETI LOC/PASS [(^3^)](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0012) | 4.2.3.3.1.1 |  |  |  |  |
+| ETI Vagões [(^4^)](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0013) | 4.2.3.2 |  |  |  |  |
 | Características do material circulante para ser compatível com os sistemas de deteção de comboios baseados nos contadores de eixos | ETI MC AV | Geometria dos rodados | 4.2.7.9.2 |  |  |
 | rodas | 4.2.7.9.3 |  |  |  |  |
 | ETI MC RC | 4.2.3.3.1.2 |  |  |  |  |

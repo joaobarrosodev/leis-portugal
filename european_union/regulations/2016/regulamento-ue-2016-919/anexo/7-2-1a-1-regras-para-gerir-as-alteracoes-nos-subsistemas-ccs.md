@@ -14,7 +14,7 @@
 
 *Nota*: A classificação das alterações indicadas nos pontos 5) e 6) da secção 7.2.1.a.1 *supra* é efetuada pela entidade que gere a alteração, sem prejuízo da autorização relativa à segurança, referida no artigo 21.º, n.º 12, alínea b), da Diretiva (UE) 2016/797.
 
-7. Todas as alterações devem permanecer conformes com as ETI aplicáveis ([^19^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0031)), independentemente da sua classificação.
+7. Todas as alterações devem permanecer conformes com as ETI aplicáveis ([^19^](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0031)), independentemente da sua classificação.
 
 | 1. Ponto ETI | 2. Características básicas correlatas do projeto | 3. Alterações que não tenham impacto nas características básicas do projeto, de acordo com o artigo 15.º, n.º 1, alínea b), do Regulamento (UE) 2018/545 | 4. Alterações com impacto na característica de base do projeto mas dentro da gama de parâmetros aceitável, classificada, por conseguinte, como artigo 15.º, n.º 1.º, alínea c), do Regulamento (UE) 2018/545 | 5. Alterações com impacto nas características de base do projeto e fora da gama de parâmetros aceitável, classificadas, por conseguinte, como artigo 15.º, n.º 1, alínea d), do Regulamento (UE) 2018/545 |
 | --- | --- | --- | --- | --- |

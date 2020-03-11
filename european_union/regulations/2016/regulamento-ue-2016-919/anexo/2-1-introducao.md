@@ -8,7 +8,7 @@ b) Controlo-comando e sinalização de bordo: «Todos os equipamentos de bordo n
 
 Os subsistemas de controlo-comando e sinalização apresentam as seguintes características:
 
-1. As funções essenciais para o controlo seguro do tráfego ferroviário, bem como para a sua exploração, incluindo as funções necessárias para os modos degradados ([^4^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0004));
+1. As funções essenciais para o controlo seguro do tráfego ferroviário, bem como para a sua exploração, incluindo as funções necessárias para os modos degradados ([^4^](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0004));
 
 2. As interfaces;
 

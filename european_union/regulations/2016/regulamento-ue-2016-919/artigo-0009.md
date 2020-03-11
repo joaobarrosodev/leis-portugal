@@ -16,4 +16,4 @@
 
 4. A Comissão analisa o processo e as medidas propostas pelo Estado-Membro e informa o comité a que se refere o [**►M1**](http://publications.europa.eu/resource/celex/32019R0776) artigo 51.º, n.º 1, da Diretiva (UE) 2016/797**◄** das suas conclusões. Caso a Comissão conceda uma derrogação, o Estado-Membro deve assegurar que o ERTMS seja instalado antes da primeira das duas datas mencionadas no n.º 2.
 
-5. Esta derrogação não deve impedir a aplicação dos [**►M1**](http://publications.europa.eu/resource/celex/32019R0776) artigo 2.º, n.º 1, do Regulamento de Execução (UE) 2017/6 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0003)) e à secção 7.4.1.1 do anexo do presente regulamento.**◄**
+5. Esta derrogação não deve impedir a aplicação dos [**►M1**](http://publications.europa.eu/resource/celex/32019R0776) artigo 2.º, n.º 1, do Regulamento de Execução (UE) 2017/6 da Comissão ([^3^](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0003)) e à secção 7.4.1.1 do anexo do presente regulamento.**◄**

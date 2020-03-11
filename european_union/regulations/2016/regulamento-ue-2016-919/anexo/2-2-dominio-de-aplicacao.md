@@ -1,6 +1,6 @@
 ### 2.2. Domínio de aplicação
 
-A ETI para o subsistema de controlo-comando e sinalização especifica apenas os requisitos necessários para garantir a interoperabilidade do sistema ferroviário da União e o cumprimento dos requisitos essenciais ([^5^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0005)).
+A ETI para o subsistema de controlo-comando e sinalização especifica apenas os requisitos necessários para garantir a interoperabilidade do sistema ferroviário da União e o cumprimento dos requisitos essenciais ([^5^](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0005)).
 
 Os subsistemas de controlo-comando e sinalização incluem as seguintes partes:
 
@@ -12,7 +12,7 @@ Os subsistemas de controlo-comando e sinalização incluem as seguintes partes:
 
 4. Deteção de comboios.
 
-O sistema de proteção de comboios de classe A é o ETCS ([^6^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0006)) e o sistema de rádio de classe A é o GSM-R.
+O sistema de proteção de comboios de classe A é o ETCS ([^6^](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0006)) e o sistema de rádio de classe A é o GSM-R.
 
 Relativamente ao sistema de deteção de comboios de classe A, a presente ETI especifica apenas os requisitos para a interface com outros subsistemas.
 

@@ -1,6 +1,6 @@
 ### 7.4.2.1. Veículos novos
 
-1. Para serem colocados no mercado em conformidade com o artigo 21.º da Diretiva (UE) 2016/797, os novos veículos, incluindo os veículos autorizados em conformidade com um tipo, devem estar equipados com o ETCS de acordo com o anexo A da presente ETI e cumprir o conjunto de especificações #2 ou #3 referido no quadro A 2 do anexo A ([^33^](http://publications.europa.eu/resource/cellar/17b89f69-9d3a-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0045)).
+1. Para serem colocados no mercado em conformidade com o artigo 21.º da Diretiva (UE) 2016/797, os novos veículos, incluindo os veículos autorizados em conformidade com um tipo, devem estar equipados com o ETCS de acordo com o anexo A da presente ETI e cumprir o conjunto de especificações #2 ou #3 referido no quadro A 2 do anexo A ([^33^](http://publications.europa.eu/resource/cellar/2ef5d152-8593-11ea-bf12-01aa75ed71a1.0019.03/DOC_2#E0045)).
 
 2. A exigência de estarem equipados com o ETCS não se aplica:
 

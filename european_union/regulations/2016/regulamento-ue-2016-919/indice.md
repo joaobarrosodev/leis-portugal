@@ -324,6 +324,8 @@
 
 [7.4.2.3. Aplicação dos requisitos da ETI aos novos veículos durante a fase de transição](anexo/7-4-2-3-aplicacao-dos-requisitos-da-eti-aos-novos-veiculos-d.md)
 
+[7.4.2.4. Regras para o alargamento da área de utilização para veículos existentes](anexo/7-4-2-4-regras-para-o-alargamento-da-area-de-utilizacao-para.md)
+
 [7.4.3. Requisitos nacionais](anexo/7-4-3-requisitos-nacionais.md)
 
 [7.4.4. Planos nacionais de aplicação](anexo/7-4-4-planos-nacionais-de-aplicacao.md)

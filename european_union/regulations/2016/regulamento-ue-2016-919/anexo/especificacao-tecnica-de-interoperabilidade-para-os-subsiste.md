@@ -147,6 +147,7 @@
 | 7.4.2.1. | Veículos novos |
 | 7.4.2.2. | Adaptação e renovação de veículos existentes |
 | 7.4.2.3. | Aplicação dos requisitos da ETI aos novos veículos durante a fase de transição |
+| 7.4.2.4. | Regras para o alargamento da área de utilização para veículos existentes |
 | 7.4.3. | Requisitos nacionais |
 | 7.4.4. | Planos nacionais de aplicação |
 | 7.4a. | Regras de implementação para a verificação da compatibilidade do ETCS e sistema via rádio |
