@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 10-A/2020
+
+Estabelece medidas excecionais e temporárias relativas à situação epidemiológica do novo Coronavírus - COVID 19
+
+- Identificador: `pt:dre:130243053:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2020-130241777)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2020/decreto-lei-10-a-2020.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2020-03-13 | Decreto-Lei n.º 10-A/2020 |

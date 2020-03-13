@@ -1,0 +1,99 @@
+# Decreto-Lei n.º 10-A/2020
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposição geral
+
+[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
+
+### Capítulo II — Regime excecional de contratação pública e de autorização de despesa
+
+[Artigo 2.º — Regime excecional de contratação pública](artigo-0002.md)
+
+[Artigo 3.º — Regime excecional de autorização de despesa](artigo-0003.md)
+
+[Artigo 4.º — Regimes excecionais de autorização administrativa](artigo-0004.md)
+
+### Capítulo III — Regime excecional em matéria de composição das juntas médicas, gestão de recursos humanos e aquisição de serviços
+
+[Artigo 5.º — Regime excecional de composição das juntas médicas de avaliação das incapacidades das pessoas com deficiência](artigo-0005.md)
+
+[Artigo 6.º — Regime excecional em matéria de recursos humanos](artigo-0006.md)
+
+[Artigo 7.º — Regime excecional em matéria de aquisição de serviços](artigo-0007.md)
+
+[Artigo 8.º — Extensão do âmbito de aplicação do Decreto-Lei n.º 62/79, de 30 de março](artigo-0008.md)
+
+### Capítulo IV — Suspensão de atividade letivas e não letivas
+
+[Artigo 9.º — Suspensão de atividade letivas e não letivas e formativas](artigo-0009.md)
+
+[Artigo 10.º — Trabalhadores de serviços essenciais](artigo-0010.md)
+
+[Artigo 11.º — Viagens de finalistas](artigo-0011.md)
+
+### Capítulo V — Limitação de acesso a espaços frequentados pelo público
+
+[Artigo 12.º — Restrições de acesso a estabelecimentos](artigo-0012.md)
+
+[Artigo 13.º — Restrições de acesso a serviços e edifícios públicos](artigo-0013.md)
+
+### Capítulo VI — Atos e diligências processuais e procedimentais
+
+[Artigo 14.º — Justo impedimento, justificação de faltas e adiamento de diligências processuais e procedimentais](artigo-0014.md)
+
+[Artigo 15.º — Encerramento de instalações](artigo-0015.md)
+
+### Capítulo VII — Decurso de prazos
+
+[Artigo 16.º — Atendibilidade de documentos expirados](artigo-0016.md)
+
+[Artigo 17.º — Prazos de deferimento tácito de autorizações e licenciamentos](artigo-0017.md)
+
+[Artigo 18.º — Prazos de realização de assembleias gerais](artigo-0018.md)
+
+### Capítulo VIII — Medidas de proteção social na doença e na parentalidade
+
+[Artigo 19.º — Isolamento profilático](artigo-0019.md)
+
+[Artigo 20.º — Subsídio de doença](artigo-0020.md)
+
+[Artigo 21.º — Subsídios de assistência a filho e a neto](artigo-0021.md)
+
+[Artigo 22.º — Faltas do trabalhador](artigo-0022.md)
+
+[Artigo 23.º — Apoio excecional à família para trabalhadores por conta de outrem](artigo-0023.md)
+
+[Artigo 24.º — Apoio excecional à família para trabalhadores independentes](artigo-0024.md)
+
+[Artigo 25.º — Trabalhadores do regime de proteção social convergente](artigo-0025.md)
+
+### Capítulo IX — Medidas de apoio aos trabalhadores independentes
+
+[Artigo 26.º — Apoio extraordinário à redução da atividade económica de trabalhador independente](artigo-0026.md)
+
+[Artigo 27.º — Diferimento do pagamento de contribuições](artigo-0027.md)
+
+[Artigo 28.º — Pagamento diferido das contribuições](artigo-0028.md)
+
+### Capítulo X — Formas alternativas de trabalho
+
+[Artigo 29.º — Teletrabalho](artigo-0029.md)
+
+[Artigo 30.º — Regime excecional de funcionamento de júris nos sistemas do ensino superior, ciência e tecnologia](artigo-0030.md)
+
+### Capítulo XI — Disposições complementares e finais
+
+[Artigo 31.º — Voluntariado](artigo-0031.md)
+
+[Artigo 32.º — Regime excecional de dispensa de serviço](artigo-0032.md)
+
+[Artigo 33.º — Enquadramento no subsistema de proteção familiar](artigo-0033.md)
+
+[Artigo 34.º — Responsabilidade emergente do pagamento indevido de prestações de segurança social](artigo-0034.md)
+
+[Artigo 35.º — Regulamentação](artigo-0035.md)
+
+[Artigo 36.º — Entrada em vigor](artigo-0036.md)
+
+[Artigo 37.º — Produção de efeitos](artigo-0037.md)
