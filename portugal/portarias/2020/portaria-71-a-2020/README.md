@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-03-15 | Portaria n.º 71-A/2020 |
+| 2020-03-16 | Declaração de Retificação n.º 11-C/2020 |
