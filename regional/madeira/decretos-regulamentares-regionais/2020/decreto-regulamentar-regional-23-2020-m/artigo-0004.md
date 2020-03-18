@@ -1,0 +1,23 @@
+###### Artigo 4.º — Atribuições
+
+Para a prossecução da sua missão, a DRAS tem como atribuições:
+
+a) Coadjuvar e apoiar o Secretário Regional na definição, implementação e estruturação das políticas, prioridades e objetivos da SRIC, em matéria de cidadania e responsabilidade social, inclusão e apoio social, igualdade de género, igualdade perante o trabalho e combate às discriminações, defesa do consumidor e do voluntariado;
+
+b) Propor, executar e apoiar iniciativas que promovam a cidadania e a consciencialização cívica nos seus vários domínios, a inclusão e o apoio social, bem como a igualdade de oportunidades;
+
+c) Estudar e propor medidas orientadas para a promoção da economia social, bem como assegurar a cooperação e o apoio às respetivas instituições;
+
+d) Promover, coordenar e dinamizar as ações tendentes à concretização das políticas de defesa dos consumidores, nas suas várias vertentes, no âmbito regional, nacional e europeu;
+
+e) Apoiar o desenvolvimento das ações indispensáveis à promoção e qualificação do voluntariado;
+
+f) Propor e elaborar projetos e propostas de diplomas legais ou regulamentares, no âmbito das suas atribuições ou emitir parecer sobre os mesmos;
+
+g) Emitir pareceres no âmbito das suas atribuições quando solicitado pelas entidades públicas ou privadas ou por imperativo legal;
+
+h) Elaborar, difundir e apoiar a criação de estudos e documentos de planeamento e de informação no âmbito das suas atribuições;
+
+i) Promover formas de cooperação, no âmbito das suas atribuições, em matérias de interesse comum, com entidades públicas e privadas, de âmbito regional, nacional e internacional;
+
+j) Prosseguir as demais atribuições que lhe forem conferidas por lei ou regulamento.
