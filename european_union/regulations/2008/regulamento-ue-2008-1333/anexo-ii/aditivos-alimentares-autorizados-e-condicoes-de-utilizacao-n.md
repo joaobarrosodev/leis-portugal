@@ -1147,7 +1147,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Incluindo batata pré-frita congelada e ultracongelada**◄** |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) | Unicamente produtos à base de batata desidratados |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos à base de batata transformados e pré-embalados |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (2): O teor máximo aplica-se à soma e os teores encontram-se expressos em ácido livre |  |  |  |  |  |
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
@@ -1242,7 +1243,8 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 5 000 | (1) (4) | Unicamente produtos de confeitaria à base de açúcar, excepto fruta confitada |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 800 | (1) (4) | Unicamente fruta confitada |  |
 | E 405 | Alginato de propilenoglicol | 1 500 |  | Unicamente produtos de confeitaria à base de açúcar |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos de confeitaria à base de gelificantes, excepto mini-embalagens de gelatina |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) | Unicamente produtos de confeitaria à base de açúcar |  |
 | E 442 | Fosfatídeos de amónio | 10 000 |  | Unicamente produtos de confeitaria à base de cacau |  |
 | [▼M10](http://publications.europa.eu/resource/celex/32012R0472) |  |  |  |  |  |
@@ -1516,8 +1518,8 @@
 | E 416 | Goma *karaya* | 5 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
 | [▼M30](http://publications.europa.eu/resource/celex/32013R0817) |  |  |  |  |  |
 | E 423 | Goma-arábica modificada por ácido octenilsuccínico | 10 000 | Unicamente massa de açúcar |  |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | Unicamente produtos de confeitaria à base de gelificantes, excepto mini-embalagens de gelatina |  |
 | E 427 | Goma de cássia | 2 500 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente recheios, coberturas e revestimentos para padaria e pastelaria fina e sobremesas**◄** |  |
 | E 432-436 | Polissorbatos | 1 000 | (1) |  |  |
 | E 442 | Fosfatídeos de amónio | 10 000 |  | Unicamente produtos de confeitaria à base de cacau |  |
@@ -1734,8 +1736,8 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
 | E 450 (ix) | Di-hidrogenodifosfato de magnésio | 2 000 | (4)(81) |  |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | Unicamente massas de tipo chinês (*noodles*) pré-embaladas e prontas a consumir, para venda a retalho |  |
 | (1): Os aditivos podem ser adicionados estremes ou em combinação |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
@@ -1776,8 +1778,8 @@
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente *Semmelknödelteig* |  |
 | [▼M82](http://publications.europa.eu/resource/celex/32018R1481) |  |  |  |  |  |
 | E 310-320 | Galato de propilo, TBHQ e BHA | 200 | (1) | Unicamente cereais pré-cozinhados |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | Unicamente arroz e produtos à base de arroz pré-embalados e prontos a consumir, para venda a retalho |  |
 | E 471 | Mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
 | E 472a | Ésteres acéticos de mono e diglicéridos de ácidos gordos | *quantum satis* |  | Unicamente arroz de cozedura rápida |  |
 | E 481-482 | Estearoíl-2-lactilatos | 4 000 | (2) | Unicamente arroz de cozedura rápida |  |
@@ -1869,7 +1871,8 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (41) (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 2 000 |  |  |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Unicamente Produtos de padaria e pastelaria fina pré-embalados destinados à venda a retalho**◄** |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 432-436 | Polissorbatos | 3 000 | (1) |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 10 000 |  |  |  |
@@ -2501,7 +2504,8 @@
 | E 234 | Nisina | 6,25 |  | Unicamente ovos líquidos pasteurizados (claras, gemas ou ovos inteiros) |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 10 000 | (1) (4) | Unicamente ovos líquidos (claras, gemas ou ovos inteiros) |  |
 | E 392 | Extractos de [**►C6**](http://publications.europa.eu/resource/celex/32011R1129R%2803%29) alecrim**◄** | 200 | (46) |  |  |
-| E 426 | Hemicelulose de soja | 10 000 |  | Unicamente ovoprodutos desidratados concentrados, congelados e ultracongelados |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 1 000 |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 520-523 | Sulfatos de alumínio | 30 | (1) (38) | Unicamente clara de ovo Período de aplicação: até 31 de janeiro de 2014 |  |
@@ -2915,8 +2919,8 @@
 | E 416 | Goma *karaya* | 10 000 |  | Unicamente molhos emulsionados |  |
 | [▼M30](http://publications.europa.eu/resource/celex/32013R0817) |  |  |  |  |  |
 | E 423 | Goma-arábica modificada por ácido octenilsuccínico | 10 000 |  |  |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 426 | Hemicelulose de soja | 30 000 |  | Unicamente molhos emulsionados |  |
 | E 432-436 | Polissorbatos | 5 000 | (1) | Unicamente molhos emulsionados |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) |  |  |
 | [▼M79](http://publications.europa.eu/resource/celex/32018R0682) |  |  |  |  |  |
@@ -3470,8 +3474,8 @@
 | E 405 | Alginato de propilenoglicol | 300 |  |  |  |
 | [▼M30](http://publications.europa.eu/resource/celex/32013R0817) |  |  |  |  |  |
 | E 423 | Goma-arábica modificada por ácido octenilsuccínico | 1 000 | Apenas em bebidas energéticas e nas bebidas que contenham sumos de frutos |  |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 426 | Hemicelulose de soja | 5 000 |  | Unicamente bebidas de base láctea para venda a retalho |  |
 | E 444 | Acetoisobutirato de sacarose | 300 |  | Unicamente bebidas de aspecto turvo |  |
 | E 445 | Ésteres de glicerol de colofónia | 100 |  | Unicamente bebidas de aspecto turvo |  |
 | E 459 | Beta-ciclodextrina | 500 |  | Unicamente pós instantâneos para bebidas aromatizadas |  |
@@ -4137,10 +4141,11 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
-| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) |  |  |  |  |  |
 | **17** | **Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE** |  |  |  |  |
 |  | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |
-|  | Os teores máximos de utilização que são indicados para os corantes, polióis, adoçantes e E 200-213, E 338-452, E 405, E 416, E 426, E 432-436, E 459, E 468, E 473-475, E 491-495, E 551-553, E 901-904, E 961, E 1201-1204, E 1505 e E 1521 referem-se aos suplementos alimentares prontos a consumir preparados de acordo com as instruções de utilização fornecidas pelo fabricante. O fator de diluição para os suplementos alimentares que têm de ser diluídos ou dissolvidos tem de ser comunicado, juntamente com as instruções de utilização. |  |  |  |  |
+|  | Os teores máximos de utilização que são indicados para os corantes, polióis, adoçantes e E 200-213, E 338-452, E 405, E 416, E 432-436, E 459, E 468, E 473-475, E 491-495, E 551-553, E 901-904, E 961, E 1201-1204, E 1505 e E 1521 referem-se aos suplementos alimentares prontos a consumir preparados de acordo com as instruções de utilização fornecidas pelo fabricante. O fator de diluição para os suplementos alimentares que têm de ser diluídos ou dissolvidos tem de ser comunicado, juntamente com as instruções de utilização. |  |  |  |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | **17.1** | **Suplementos alimentares que se apresentam em forma sólida, exceto suplementos alimentares destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  | E 410, E 412, E 415, E 417 e E 425 não podem ser utilizados para produzir suplementos alimentares desidratados que se destinem a ser reidratados após ingestão |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
@@ -4165,7 +4170,8 @@
 | E 392 | Extratos de alecrim | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
 | E 416 | Goma *karaya* | *quantum satis* |  |  |  |
-| E 426 | Hemicelulose de soja | 1 500 |  |  |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 432-436 | Polissorbatos | *quantum satis* |  |  |  |
 | E 459 | Beta-ciclodextrina | *quantum satis* |  | Unicamente suplementos alimentares em comprimidos e drageias |  |
 | E 468 | Carboximetilcelulose de sódio reticulada | 30 000 |  | Exceto suplementos alimentares para mastigar |  |
@@ -4251,7 +4257,8 @@
 | E 392 | Extratos de alecrim | 400 | (46) |  |  |
 | E 405 | Alginato de propilenoglicol | 1 000 |  |  |  |
 | E 416 | Goma *karaya* | *quantum satis* |  |  |  |
-| E 426 | Hemicelulose de soja | 1 500 |  |  |  |
+| [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
+| [▼M83](http://publications.europa.eu/resource/celex/32018R1497) |  |  |  |  |  |
 | E 432-436 | Polissorbatos | *quantum satis* |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | *quantum satis* | (1) |  |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | *quantum satis* |  |  |  |
