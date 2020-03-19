@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-01-01 | Declaração de Retificação n.º 42/2017 e mais 2 atos |
 | 2018-05-16 | Decreto-Lei n.º 33/2018 |
 | 2019-12-05 | Decreto-Lei n.º 170/2019 |
+| 2020-03-19 | Resolução da Assembleia da República n.º 16/2020 |
