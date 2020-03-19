@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Cumulação dos apoios
 
-1 - Os apoios previstos na presente portaria, incluindo os prémios de perda de rendimento e de manutenção, bem como os restantes apoios para a ação 8.1. «Silvicultura sustentável» da Medida 8, «Proteção e Reabilitação dos Povoamentos Florestais» do PDR 2020 são cumuláveis entre si, não sendo contabilizado para este efeito o investimento destinado à estabilização de emergência pós-incêndio, à recuperação dos efeitos decorrentes de calamidades naturais ou acontecimentos catastróficos, desde que respeitem as seguintes condições:
+1 - Os apoios previstos para a ação 8.1, 'Silvicultura sustentável' da medida 8, 'Proteção e Reabilitação dos Povoamentos Florestais', do PDR 2020 são cumuláveis entre si, não sendo contabilizado para este efeito o investimento destinado à estabilização de emergência pós-incêndio, à recuperação dos efeitos decorrentes de calamidades naturais ou acontecimentos catastróficos, desde que respeitem as seguintes condições:
 
 a) Investimento elegível até ao limite de 2 milhões de euros por ZIF ou por baldio;
 
@@ -19,6 +19,8 @@ b) 20 p.p. nos níveis de apoio previstos, se o valor do investimento elegível 
 4 - A diminuição dos níveis de apoio prevista no número anterior aplica-se de forma progressiva aos valores correspondentes a cada escalão, sendo aplicada, a todos os investimentos elegíveis, o nível de apoio médio ponderado resultante, que vigora durante toda a execução do projeto.
 
 5 - Para efeitos dos números anteriores, considera-se um só beneficiário o candidato que, de forma direta ou indireta, detém ou é detido em pelo menos 50 % do capital por outro beneficiário ou candidato, bem como quando o candidato ou beneficiário é detido, de forma direta ou indireta, em pelo menos 50 % do capital, pelo mesmo substrato pessoal, ainda que a pessoa ou pessoas que o integram não seja candidato.
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 76-A/2020 - Diário da República n.º 55/2020, 1º Suplemento, Série I de 2020-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/76-a-2020-130366458), em vigor a partir de 2020-03-19, produz efeitos a partir de 2020-03-19
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 225/2019 - Diário da República n.º 137/2019, Série I de 2019-07-19](https://diariodarepublica.pt/dr/detalhe/portaria/225-2019-123328900), em vigor a partir de 2019-07-20
 
