@@ -6,8 +6,10 @@
 
 3 - Durante o período de aplicação desta medida, a empresa tem direito a um apoio financeiro nos mesmos termos do previsto no n.º 4 do artigo 305.º do Código do Trabalho, com duração de um mês.
 
-4 - O presente apoio pode ser, excecionalmente, prorrogável mensalmente, até um máximo de 6 meses, apenas quando os trabalhadores da empresa tenham gozado o limite máximo de férias anuais e quando a entidade empregadora tenha adotado os mecanismos de flexibilidade dos horários de trabalho previstos na lei.
+4 - O presente apoio pode ser, excecionalmente, prorrogável mensalmente, até ao máximo de 6 meses.
 
-5 - O empregador beneficiário desta medida pode encarregar o trabalhador de exercer, a título temporário, funções não compreendidas no contrato de trabalho, desde que tal não implique modificação substancial da posição do trabalhador, e que sejam orientadas para a viabilidade da empresa.
+5 - Revogado.
 
 6 - Esta medida pode ainda ser cumulável com um plano de formação aprovado pelo IEFP, I. P., ao qual acresce uma bolsa nos mesmos termos do previsto no n.º 5 do artigo 305.º do Código do Trabalho.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 76-B/2020 - Diário da República n.º 55/2020, 2º Suplemento, Série I de 2020-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/76-b-2020-130399779), em vigor a partir de 2020-03-19
