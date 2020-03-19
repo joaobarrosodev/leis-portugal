@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2005-09-26 | Portaria n.º 900/2005 |
 | 2006-10-11 | leis-portugal (ato por identificar) |
+| 2020-03-19 | Portaria n.º 76/2020 |
