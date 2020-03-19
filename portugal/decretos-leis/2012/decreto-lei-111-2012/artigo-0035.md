@@ -1,30 +1,30 @@
 ###### Artigo 35.º — Missão e atribuições
 
-1 - Sem prejuízo das competências legalmente atribuídas a outras entidades e do disposto no n.º 3, a Unidade Técnica tem por missão participar na preparação, desenvolvimento, execução e acompanhamento global de processos de parcerias, bem como prestar apoio técnico ao membro do Governo responsável pela área das finanças e, nos termos previstos no presente diploma, a outras entidades em processos daquela natureza.
+1 - Sem prejuízo das competências legalmente atribuídas a outras entidades e do disposto no n.º 3, a Unidade Técnica tem por missão participar na preparação, desenvolvimento, execução e acompanhamento global de processos de parcerias, bem como prestar apoio técnico ao Ministério das Finanças e, nos termos previstos no presente diploma, a outras entidades em processos daquela natureza.
 
 2 - São, designadamente, atribuições da Unidade Técnica:
 
 a) Assegurar que a experiência e o conhecimento adquiridos pelo setor público nas matérias relacionadas com parcerias permanecem na Unidade Técnica e estejam disponíveis para outras entidades públicas;
 
-b) Estudar e preparar processos de lançamento de parcerias nos casos previstos no presente diploma ou quando solicitado pelo Governo;
+b) Estudar e preparar processos de lançamento de parcerias;
 
 c) Prestar apoio técnico aos membros do Governo e a outras entidades públicas no âmbito das parcerias;
 
 d) Proceder ao acompanhamento global das parcerias nas matérias económico-financeiras;
 
-e) Indicar membros para as equipas de projetos para o estudo, preparação e lançamento de parcerias, bem como as equipas para acompanhar a fase inicial de execução de contratos de parcerias;
+e) Designar as equipas de projetos para o estudo, preparação e lançamento de parcerias, bem como as equipas para acompanhar a fase inicial de execução de contratos de parcerias;
 
 f) Indicar membros para júris e comissões de negociação relativas a processos de parcerias;
 
-g) Prestar apoio técnico às equipas de projetos, aos júris e às comissões de negociação a que se referem as alíneas anteriores;
+g) Prestar apoio técnico e administrativo às equipas de projetos, aos júris e às comissões a que se referem as alíneas anteriores;
 
-h) Apresentar ao membro do Governo responsável pela área das finanças os boletins previstos no presente diploma, bem como outros estudos que superiormente lhe sejam solicitados relativos a parcerias;
+h) Apresentar ao membro do Governo responsável pela área das finanças os relatórios previstos no presente diploma, bem como outros estudos que superiormente lhe sejam solicitados relativos a parcerias;
 
 i) Emitir os pareceres que lhe forem solicitados e executar as tarefas que lhe forem determinadas pelo membro do Governo responsável pela área das finanças no âmbito das parcerias;
 
 j) Assumir a qualidade de gestora de contrato de parceria, nos termos previstos no artigo seguinte;
 
-k) Proceder ao acompanhamento dos processos arbitrais relativos às parcerias, disponibilizando ao parceiro público toda a informação de que disponha e que se revele necessária à sua atuação nesses processos;
+k) Proceder ao acompanhamento dos processos arbitrais relativos às parcerias, disponibilizando, designadamente, todo o apoio técnico que lhe for solicitado pelos mandatários do parceiro público;
 
 l) Informar o membro do Governo responsável pela área das finanças da situação económico-financeira dos contratos de parcerias e da sua evolução;
 
@@ -42,8 +42,12 @@ r) Otimizar os recursos técnicos disponíveis no setor público, contribuindo p
 
 s) Acompanhar as experiências internacionais no âmbito das parcerias, estabelecendo relações com entidades comunitárias e internacionais que intervenham nesta área.
 
-3 - Mediante Resolução do Conselho de Ministros, e nos termos por esta definidos, a Unidade Técnica pode prestar apoio técnico no desenvolvimento, contratação e acompanhamento de grandes projetos de infraestruturas, a que não seja aplicável o presente diploma, suscetíveis de serem financiados pelo setor público ou gerarem encargos para este.
+3 - Por despacho conjunto dos ministros responsáveis pela área das finanças e do projeto em causa, e nos termos por estes definidos, a Unidade Técnica pode prestar apoio técnico no desenvolvimento, contratação e acompanhamento de grandes projetos de infraestruturas, não enquadráveis na definição de parceria público-privada, suscetíveis de serem financiados pelo setor público ou gerarem encargos para este.
 
 4 - Para efeitos do disposto no número anterior, consideram-se grandes projetos aqueles que envolvam, em termos previsionais, para a duração de toda a parceria, um encargo bruto para o setor público igual ou superior a 10 milhões de euros ou um investimento igual ou superior a 25 milhões de euros, a valores atualizados para o momento anterior à decisão de lançamento do projeto, de acordo com as taxas de atualização fixadas pelo membro do Governo responsável pela área das finanças para efeitos de avaliação deste tipo de projetos.
+
+> Nota: [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855) Em virtude da cessação de vigência do Decreto-Lei n.º 170/2019, de 4 de dezembro, que procede à segunda alteração ao Decreto-Lei n.º 111/2012, de 23 de maio, operada pela Resolução da Assembleia da República n.º 16/2020, de 19 de março, são repristinados os n.ºs1 e 3 e as alíneas b), e), g), h) e k) do n.º2 do presente artigo.
+
+> Alterado pelo/a [Resolução da Assembleia da República n.º 16/2020 - Diário da República n.º 56/2020, Série I de 2020-03-19](https://diariodarepublica.pt/dr/detalhe/resolucao-assembleia-republica/16-2020-130399855)
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 170/2019 - Diário da República n.º 233/2019, Série I de 2019-12-04](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2019-126870686), em vigor a partir de 2019-12-05
