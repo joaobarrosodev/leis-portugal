@@ -1,0 +1,3 @@
+###### Artigo 24.º — Agricultura
+
+O membro do Governo responsável pela área da agricultura, com faculdade de delegação, determina, nos termos legais, as medidas necessárias e a prática dos atos que, no âmbito específico da sua ação, sejam adequados e indispensáveis para garantir as condições de normalidade na produção, transporte, distribuição e abastecimento de bens e serviços agrícolas e pecuários, e os essenciais à cadeia agroalimentar, incluindo a atividade operacional dos aproveitamentos hidroagrícolas, a atividade dos laboratórios nacionais de referência, a recolha de cadáveres nas explorações pecuárias, as certificações e os controlos sanitários e fitossanitários, bem como a importação de matérias-primas de bens alimentares.
