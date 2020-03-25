@@ -459,7 +459,9 @@
 | E 432-436 | Polissorbatos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 115.º e no anexo XV do Regulamento (CE) n.º 1234/2007, com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 % |  |
+| [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/a92df919-9625-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
 | E 481-482 | Estearoíl-2-lactilatos | 10 000 | (1) |  |  |
@@ -1161,6 +1163,9 @@
 | E 170 | Carbonato de cálcio | 70 000 | (*) |  |  |
 | E 322 | Lecitinas | *quantum satis* |  |  |  |
 | E 330 | Ácido cítrico | 5 000 |  |  |  |
+| [▼M90](http://publications.europa.eu/resource/celex/32020R0351) |  |  |  |  |  |
+| E 330 | Ácido cítrico | 10 000 |  | Unicamente chocolate de leite |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 334 | Ácido L(+)-tartárico | 5 000 |  |  |  |
 | E 414 | Goma arábica (goma de acácia) | *quantum satis* |  | Unicamente como agente de revestimento |  |
 | E 422 | Glicerol | *quantum satis* |  |  |  |
@@ -3475,6 +3480,8 @@
 | [▼M30](http://publications.europa.eu/resource/celex/32013R0817) |  |  |  |  |  |
 | E 423 | Goma-arábica modificada por ácido octenilsuccínico | 1 000 | Apenas em bebidas energéticas e nas bebidas que contenham sumos de frutos |  |  |
 | [▼M89](http://publications.europa.eu/resource/celex/32020R0279) ————— |  |  |  |  |  |
+| [▼M92](http://publications.europa.eu/resource/celex/32020R0356) |  |  |  |  |  |
+| E 432-436 | Polissorbatos | 10 | (1) | Unicamente bebidas gaseificadas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 444 | Acetoisobutirato de sacarose | 300 |  | Unicamente bebidas de aspecto turvo |  |
 | E 445 | Ésteres de glicerol de colofónia | 100 |  | Unicamente bebidas de aspecto turvo |  |
@@ -3644,6 +3651,9 @@
 | E 242 | Dicarbonato dimetílico | 250 | (24) |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 405 | Alginato de propilenoglicol | 100 |  | Excepto *cidre bouché* |  |
+| [▼M92](http://publications.europa.eu/resource/celex/32020R0356) |  |  |  |  |  |
+| E 432-436 | Polissorbatos | 10 | (1) | Unicamente bebidas gaseificadas |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 | (1) |  |  |
 | E 900 | Dimetilpolissiloxano | 10 |  | Excepto *cidre bouché* |  |
 | E 950 | Acessulfame K | 350 |  |  |  |
@@ -3692,6 +3702,8 @@
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
 | E 353 | Ácido metatartárico | 100 |  | Unicamente vinho artesanal (*made wine*), *wino z soku winogronowego* e *aromatyzowane wino z soku winogronowego* |  |
+| [▼M92](http://publications.europa.eu/resource/celex/32020R0356) |  |  |  |  |  |
+| E 432-436 | Polissorbatos | 10 | (1) | Unicamente bebidas gaseificadas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 5 000 |  |  |  |
 | [▼M24](http://publications.europa.eu/resource/celex/32013R0509) |  |  |  |  |  |
@@ -3910,6 +3922,8 @@
 | E 353 | Ácido metatartárico | 100 |  | Unicamente *nalewka na winie z soku winogronowego* e *aromatyzowana nalewka na winie z soku winogronowego* |  |
 | [▼M17](http://publications.europa.eu/resource/celex/32012R1148) |  |  |  |  |  |
 | E 405 | Alginato de propilenoglicol | 100 |  | Apenas em bebidas à base de mosto de uvas fermentado Período de aplicação: A partir de 25 de dezembro de 2012 |  |
+| [▼M92](http://publications.europa.eu/resource/celex/32020R0356) |  |  |  |  |  |
+| E 432-436 | Polissorbatos | 10 | (1) | Unicamente bebidas gaseificadas |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 444 | Acetoisobutirato de sacarose | 300 |  | Unicamente bebidas alcoólicas turvas e aromatizadas, com menos de 15 % de álcool |  |
 | E 445 | Ésteres de glicerol de colofónia | 100 |  | Unicamente bebidas alcoólicas turvas e aromatizadas, com menos de 15 % de álcool |  |
@@ -4305,3 +4319,4 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **18** | **Géneros alimentícios transformados não abrangidos pelas categorias 1 a 17, excepto géneros alimentícios destinados a lactentes e crianças jovens** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
+| (^1^)JO L 347 de 20.12.2013, p. 67. |  |  |  |  |  |

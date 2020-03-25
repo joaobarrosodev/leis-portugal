@@ -56,3 +56,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-10-23 | REGULAMENTO (UE) 2018/1472 |
 | 2019-10-28 | M87 |
 | 2020-03-19 | REGULAMENTO (UE) 2020/268 e mais 1 ato |
+| 2020-03-25 | REGULAMENTO (UE) 2020/351 e mais 2 atos |
