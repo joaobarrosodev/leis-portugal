@@ -17,5 +17,3 @@
 8 - As ARS, I. P., garantem o apoio logístico, administrativo e jurídico aos respetivos Núcleos.
 
 9 - As ARS, I. P., e as Unidades Locais de Saúde, E. P. E., asseguram o apoio logístico e administrativo necessário ao funcionamento das JMAI.
-
-> Nota: [Artigo 5.º, Decreto-Lei n.º 15/2024 - Diário da República n.º 12/2024, Série I de 2024-01-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/15-2024-837022978) A revogação do presente artigo, produz efeitos a 1 de janeiro de 2024, sem prejuízo do seguinte: 1 - Ficam salvaguardadas as situações jurídicas constituídas ao abrigo da Lei n.º 14/2021, de 6 de abril, e do presente artigo, na sua redação atual. 2 - Até 31 de dezembro de 2024 mantém-se em vigor o regime previsto nos n.os 4 a 8 do presente artigo, na sua redação atual.

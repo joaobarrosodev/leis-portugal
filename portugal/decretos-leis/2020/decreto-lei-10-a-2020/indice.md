@@ -97,3 +97,5 @@
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
 [Artigo 37.º — Produção de efeitos](artigo-0037.md)
+
+[Assinatura](assinatura.md)
