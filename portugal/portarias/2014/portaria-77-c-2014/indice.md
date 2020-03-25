@@ -8,4 +8,6 @@
 
 [Artigo 3.º — Entrada em vigor e produção de efeitos](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o n.º 3 do artigo 1.º)](anexo/anexo.md)
