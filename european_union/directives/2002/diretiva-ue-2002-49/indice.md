@@ -24,7 +24,9 @@
 
 [Artigo 11.º — Apreciação e relatórios](artigo-0011.md)
 
-[Artigo 12.º — Adaptação](artigo-0012.md)
+[Artigo 12.º — Adaptação ao progresso técnico e científico](artigo-0012.md)
+
+[Artigo 12.º-A — Exercício da delegação](artigo-0012-a.md)
 
 [Artigo 13.º — Comité](artigo-0013.md)
 
@@ -38,7 +40,7 @@
 
 [ANEXO II — MÉTODOS DE AVALIAÇÃO DOS INDICADORES DE RUÍDO](anexo-ii/anexo.md)
 
-[ANEXO III — MÉTODOS DE AVALIAÇÃO DOS EFEITOS SOBRE A SAÚDE](anexo-iii/anexo.md)
+[ANEXO III — MÉTODOS DE AVALIAÇÃO DOS EFEITOS PREJUDICIAIS](anexo-iii/anexo.md)
 
 [ANEXO IV — REQUISITOS MÍNIMOS PARA OS MAPAS DE RUÍDO ESTRATÉGICOS](anexo-iv/anexo.md)
 

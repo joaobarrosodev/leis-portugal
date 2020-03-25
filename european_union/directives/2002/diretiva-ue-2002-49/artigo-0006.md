@@ -1,7 +1,11 @@
 ###### Artigo 6.º — Métodos de avaliação
 
-1. Os valores de Lden e Lnight serão determinados pelos métodos de avaliação definidos no anexo II.
+[▼M4](http://publications.europa.eu/resource/celex/32019R1243)
 
-2. Os métodos comuns de avaliação para a determinação de Lden e Lnight serão estabelecidos pela Comissão nos termos do n.o 2 do artigo 13.o, mediante revisão do anexo II. Até à adopção desses métodos, os Estados-Membros poderão utilizar métodos de avaliação adaptados nos termos do anexo II e baseados nos métodos estabelecidos nas suas próprias legislações. Nesse caso, deverão demonstrar que esses métodos produzem resultados equivalentes aos obtidos com os métodos definidos no ponto 2.2 do anexo II.
+[▼B](http://publications.europa.eu/resource/celex/32002L0049)
 
-3. Os efeitos prejudiciais poderão ser avaliados com base nas relações dose-efeito referidas no anexo III.
+[▼M4](http://publications.europa.eu/resource/celex/32019R1243)
+
+A Comissão fica habilitada a adotar atos delegados nos termos do artigo 12.o-A no que diz respeito a alterar o anexo III a fim de estabelecer métodos comuns de avaliação para determinar os efeitos prejudiciais.
+
+[▼B](http://publications.europa.eu/resource/celex/32002L0049)
