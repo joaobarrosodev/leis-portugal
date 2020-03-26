@@ -1,0 +1,45 @@
+# Decreto-Lei n.º 10-J/2020
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposição geral
+
+[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
+
+[Capítulo II](capitulo-ii.md)
+
+#### Secção I — Medidas de apoio e condições de acesso
+
+[Artigo 2.º — Entidades beneficiárias](artigo-0002.md)
+
+[Artigo 3.º — Operações abrangidas](artigo-0003.md)
+
+[Artigo 4.º — Moratória](artigo-0004.md)
+
+[Artigo 5.º — Acesso à moratória](artigo-0005.md)
+
+[Artigo 6.º — Tutela de direitos de crédito](artigo-0006.md)
+
+#### Secção II — Fiscalização e regime sancionatório
+
+[Artigo 7.º — Acesso indevido a medidas de proteção](artigo-0007.md)
+
+[Artigo 8.º — Supervisão e sanções](artigo-0008.md)
+
+[Artigo 9.º — Reporte de informação](artigo-0009.md)
+
+[Artigo 10.º — Regulamentação](artigo-0010.md)
+
+### Capítulo III — Regime especial de garantias pessoais do Estado
+
+[Artigo 11.º — Garantias pessoais](artigo-0011.md)
+
+[Artigo 12.º — Procedimento de concessão de garantias do Estado em caso de emergência económica nacional](artigo-0012.md)
+
+### Capítulo IV — Concessão de garantia mútua
+
+[Artigo 13.º — Regime especial de concessão de garantia mútua](artigo-0013.md)
+
+### Capítulo V — Disposição final
+
+[Artigo 14.º — Entrada em vigor e vigência](artigo-0014.md)
