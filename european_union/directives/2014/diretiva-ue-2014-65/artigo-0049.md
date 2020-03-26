@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Variação de ofertas de preços (tick)
 
-1. Os Estados-Membros exigem que os mercados regulamentados adotem regimes de variação das ofertas de preços (tick) relativamente a ações, certificados de depósito, fundos de índices cotados, certificados e outros instrumentos financeiros similares, bem como em relação a qualquer outro instrumento financeiro para o qual sejam desenvolvidas normas técnicas nos termos do n.º 4.
+1. Os Estados‐Membros exigem que os mercados regulamentados adotem regimes de variação das ofertas de preços (tick) relativamente a ações, certificados de depósito, fundos de índices cotados, certificados e outros instrumentos financeiros similares, bem como em relação a qualquer outro instrumento financeiro para o qual sejam desenvolvidas normas técnicas nos termos do n.º 4. A aplicação da variação das ofertas de preços não obsta a que os mercados regulamentados efetuem o encontro de ordens de volume elevado no ponto médio dos preços correntes de compra e venda.
 
 2. Os regimes de variação de ofertas de preços (*tick*) a que se refere o n.º 1:
 
