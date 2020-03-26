@@ -6,4 +6,6 @@
 
 3 - O disposto nos números anteriores aplica-se igualmente às instituições para as quais reverte o património de outras instituições por efeito de fusão ou cisão.
 
-4 - No caso de cisão, as garantias dos credores não devem ser reduzidas, sendo o processo de cisão antecedido de parecer do membro do Governo Regional responsável pela área da segurança social, ao qual compete verificar a existência de credores.
+4 - No caso de cisão, as garantias dos credores não devem ser reduzidas, sendo o processo de cisão antecedido de parecer do membro do Governo Regional responsável pela área da segurança social, saúde ou educação, consoante o organismo onde a instituição esteja registada como Instituição Particular de Solidariedade Social, ao qual compete verificar a existência de credores.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 4/2020/M - Diário da República n.º 60/2020, Série I de 2020-03-25](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/4-2020-130659002), em vigor a partir de 2020-03-26
