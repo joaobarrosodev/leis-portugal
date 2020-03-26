@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-06-12 | Regulamento (UE) n. ° 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014 |
 | 2014-07-02 | leis-portugal (ato por identificar) |
 | 2016-07-01 | REGULAMENTO (UE) 2016/1033 |
+| 2020-03-26 | REGULAMENTO (UE) 2019/2033 |
