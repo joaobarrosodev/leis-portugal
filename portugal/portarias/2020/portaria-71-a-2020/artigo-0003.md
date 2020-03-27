@@ -18,4 +18,6 @@ b) Declaração de Imposto Sobre o Valor Acrescentado (IVA) referente ao mês do
 
 c) Elementos comprovativos adicionais a fixar por despacho do membro do Governo da área do trabalho e da segurança social.
 
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 10-G/2020 - Diário da República n.º 61/2020, 1º Suplemento, Série I de 2020-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-g-2020-130779506), em vigor a partir de 2020-03-27
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 76-B/2020 - Diário da República n.º 55/2020, 2º Suplemento, Série I de 2020-03-18](https://diariodarepublica.pt/dr/detalhe/portaria/76-b-2020-130399779), em vigor a partir de 2020-03-19

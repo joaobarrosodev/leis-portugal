@@ -13,3 +13,5 @@
 6 - A isenção do pagamento de contribuições aplicável aos trabalhadores independentes não afasta a obrigação de entrega da declaração trimestral.
 
 7 - A isenção do pagamento de contribuições relativamente aos trabalhadores abrangidos é reconhecida oficiosamente, designadamente com base na informação transmitida pelo IEFP, I. P.
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 10-G/2020 - Diário da República n.º 61/2020, 1º Suplemento, Série I de 2020-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-g-2020-130779506), em vigor a partir de 2020-03-27

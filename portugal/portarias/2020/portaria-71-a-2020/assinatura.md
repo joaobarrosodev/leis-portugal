@@ -1,3 +1,5 @@
 A Ministra do Trabalho, Solidariedade e Segurança Social, Ana Manuel Jerónimo Lopes Correia Mendes Godinho, em 15 de março de 2020.
 
 113122691
+
+> Revogado pelo/a Artigo 19.º do/a [Decreto-Lei n.º 10-G/2020 - Diário da República n.º 61/2020, 1º Suplemento, Série I de 2020-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-g-2020-130779506), em vigor a partir de 2020-03-27

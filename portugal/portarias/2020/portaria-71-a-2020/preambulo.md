@@ -49,3 +49,5 @@ Foram ouvidos os parceiros sociais com assento na Comissão Permanente da Concer
 Assim:
 
 Nos termos do Decreto-Lei n.º 13/2015, de 26 de janeiro, da Resolução do Conselho de Ministros (RCM) n.º 10-A/2020, de 13 de março, e do artigo 100.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela Lei n.º 110/2009, de 16 de setembro, manda o Governo, pela Ministra do Trabalho, Solidariedade e Segurança Social, o seguinte:
+
+> Nota: [Artigo 19.º, Decreto-Lei n.º 10-G/2020 - Diário da República n.º 61/2020, 1º Suplemento, Série I de 2020-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-g-2020-130779506) Os requerimentos que hajam sido entregues ao abrigo da Portaria n.º 71-A/2020, de 15 de março, na sua redação atual, e antes da entrada em vigor do presente decreto-lei, para efeitos da aplicação dos apoios financeiros previstos naquela, mantêm a sua eficácia e são analisados à luz do presente decreto-lei.

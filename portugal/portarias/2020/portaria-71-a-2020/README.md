@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-03-15 | Portaria n.º 71-A/2020 |
 | 2020-03-16 | Declaração de Retificação n.º 11-C/2020 |
 | 2020-03-19 | Portaria n.º 76-B/2020 |
+| 2020-03-27 | Decreto-Lei n.º 10-G/2020 |
