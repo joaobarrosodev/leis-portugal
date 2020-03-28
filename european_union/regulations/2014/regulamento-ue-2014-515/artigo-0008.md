@@ -40,7 +40,7 @@ Antes de divulgar o relatório que determina os níveis de ameaça, a Comissão 
 
 5. Para efeitos da repartição de recursos referida no n.º 1:
 
-a) Deve ser tida em consideração, embora não constitua uma fronteira terrestre externa, a linha entre as zonas referidas no artigo 1.º do Regulamento (CE) n.º 866/2004 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c1ddcc1d-8372-4cbd-9e4b-11ac5983d108.0016.03/DOC_1#E0008)), mas não a fronteira marítima a norte dessa linha, enquanto for aplicável o artigo 1.º do Protocolo n.º 10 ao Ato de Adesão de 2003, relativo a Chipre;
+a) Deve ser tida em consideração, embora não constitua uma fronteira terrestre externa, a linha entre as zonas referidas no artigo 1.º do Regulamento (CE) n.º 866/2004 do Conselho ([^8^](http://publications.europa.eu/resource/cellar/e10e4eb0-83e2-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#E0008)), mas não a fronteira marítima a norte dessa linha, enquanto for aplicável o artigo 1.º do Protocolo n.º 10 ao Ato de Adesão de 2003, relativo a Chipre;
 
 b) Por «fronteiras marítimas externas», entende-se o limite externo das águas territoriais dos Estados-Membros, tal como definido nos artigos 4.º a 16.º da Convenção das Nações Unidas sobre o Direito do Mar. Contudo, nos casos em que sejam periodicamente necessárias operações de longo alcance para efeitos de prevenção da passagem não autorizada de fronteiras, deve ser este o limite externo das zonas de alto nível de ameaça. Esses limites externos são determinados tendo em consideração os dados relevantes relativos a essas operações de 2014-2016 fornecidos pelos Estados-Membros em questão.
 

@@ -20,7 +20,7 @@ Os Estados-Membros podem afastar-se dessas percentagens mínimas, desde que o pr
 
 3. Os Estados-Membros afetam ao Eurosur o financiamento necessário para assegurar o bom funcionamento deste sistema.
 
-3-A. Durante a fase de desenvolvimento do Sistema Europeu de Informação e Autorização de Viagem (ETIAS), os Estados-Membros recebem, para além da sua dotação de base, uma dotação suplementar de 96,5 milhões de EUR que afetam integralmente ao ETIAS, a fim de garantir o seu desenvolvimento rápido e eficaz em conformidade com a execução do sistema central ETIAS, tal como estabelecido no Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/c1ddcc1d-8372-4cbd-9e4b-11ac5983d108.0016.03/DOC_1#E0007)).
+3-A. Durante a fase de desenvolvimento do Sistema Europeu de Informação e Autorização de Viagem (ETIAS), os Estados-Membros recebem, para além da sua dotação de base, uma dotação suplementar de 96,5 milhões de EUR que afetam integralmente ao ETIAS, a fim de garantir o seu desenvolvimento rápido e eficaz em conformidade com a execução do sistema central ETIAS, tal como estabelecido no Regulamento (UE) 2018/1240 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/e10e4eb0-83e2-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
 4. A fim de satisfazer adequadamente os objetivos do Instrumento em caso de circunstâncias novas ou imprevistas e/ou assegurar a aplicação eficaz do financiamento disponibilizado pelo Instrumento, a Comissão fica habilitada a adotar atos delegados, nos termos do artigo 17.º, para ajustar o montante indicativo disposto no n.º 1, alínea c) do presente artigo.
 

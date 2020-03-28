@@ -14,7 +14,7 @@ b) Formação do pessoal afetado à aplicação do regime de trânsito facilitad
 
 c) Custos operacionais suplementares, incluindo os salários do pessoal especialmente afetado à aplicação do regime de trânsito facilitado.
 
-4. Os emolumentos não cobrados referidos no n.º 1 do presente artigo são calculados com base no nível de emolumentos dos vistos e das derrogações aos mesmos, estabelecidas pelo Acordo entre a Comunidade Europeia e a Federação da Rússia sobre a facilitação da emissão de vistos aos cidadãos da União Europeia e da Federação da Rússia ([^9^](http://publications.europa.eu/resource/cellar/c1ddcc1d-8372-4cbd-9e4b-11ac5983d108.0016.03/DOC_1#E0009)), no âmbito do quadro financeiro descrito no n.º 2 do presente artigo.
+4. Os emolumentos não cobrados referidos no n.º 1 do presente artigo são calculados com base no nível de emolumentos dos vistos e das derrogações aos mesmos, estabelecidas pelo Acordo entre a Comunidade Europeia e a Federação da Rússia sobre a facilitação da emissão de vistos aos cidadãos da União Europeia e da Federação da Rússia ([^9^](http://publications.europa.eu/resource/cellar/e10e4eb0-83e2-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#E0009)), no âmbito do quadro financeiro descrito no n.º 2 do presente artigo.
 
 5. A Comissão e a Lituânia devem rever a aplicação do presente artigo caso ocorram alterações com impacto na existência e/ou funcionamento do regime de trânsito facilitado.
 
