@@ -8,7 +8,9 @@ a) No prazo de 30 dias úteis, a contar da data da receção do pedido de reembo
 
 b) Sempre que, por motivos não imputáveis ao beneficiário, seja impossível proceder à emissão do pedido de reembolso no prazo fixado na alínea anterior, a autoridade de gestão emite um pedido de pagamento a título de adiantamento;
 
-c) O pagamento efetuado a título de adiantamento, nos termos da alínea anterior, é convertido em pagamento a título de reembolso, através da validação da correspondente despesa em prazo não superior a 60 dias úteis.
+c) O pagamento efetuado a título de adiantamento, nos termos da alínea anterior, é convertido em pagamento a título de reembolso, através da validação da correspondente despesa em prazo não superior a 60 dias úteis;
+
+d) O disposto nas alíneas b) e c) pode ser aplicado aos pedidos de pagamento do saldo com redução de 15 % do valor apurado do apoio a pagar, em situações excecionais reconhecidas por deliberação da CIC Portugal 2020.
 
 3 - Os pagamentos aos beneficiários são processados na medida das disponibilidades financeiras da Agência, I. P., sendo efetuados até ao limite de 95 % do montante da decisão de financiamento, ficando o pagamento do respetivo saldo (5 %) condicionado a pedido pela autoridade de gestão, após a apresentação pelo beneficiário do pedido de pagamento de saldo final e confirmação da execução da operação nos termos previstos.
 
@@ -63,6 +65,8 @@ f) Existência de dívidas a formandos, no âmbito dos financiamentos do FSE.
 11 - Os termos e as condições do processo de pagamento e de suspensão de pagamentos no âmbito do FEADER e do FEAMP são os previstos no Regulamento (UE) n.º 1306/2013, do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, e no Regulamento n.º 508/2014, do Parlamento Europeu e do Conselho, de 15 de maio de 2014, respetivamente, bem como na demais legislação europeia e nacional aplicável.
 
 12 - Para os projetos cofinanciados pelo FSE, em situações excecionais, devidamente fundamentadas, pode ser fixado, por deliberação da CIC Portugal 2020, um sistema de financiamento específico.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10-L/2020 - Diário da República n.º 61/2020, 1º Suplemento, Série I de 2020-03-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-l-2020-130779511), em vigor a partir de 2020-03-28, produz efeitos a partir de 2020-03-13
 
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2019 - Diário da República n.º 165/2019, Série I de 2019-08-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2019-124283151), em vigor a partir de 2019-08-30
 
