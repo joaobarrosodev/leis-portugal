@@ -1,44 +1,40 @@
-### 6) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Centro-Oriental e do Sudeste» («NSI East Gas»)
+### (6) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Centro-Oriental e do Sudeste» («NSI East Gas»)
 
-6.3
+| Números dos projetos de interesse comum que deixaram de ser considerados como tal |
+| --- |
+| 6.2.10 |
+| 6.2.11 |
+| 6.2.12 |
+| 6.2.14 |
+| 6.3 |
+| 6.4 |
+| 6.5.3 |
+| 6.5.4 |
+| 6.5.6 |
+| 6.7 |
+| 6.8.3 |
+| 6.9.2 |
+| 6.9.3 |
+| 6.11 |
+| 6.12 |
+| 6.16 |
+| 6.17 |
+| 6.19 |
+| 6.20.1 |
+| 6.20.5 |
+| 6.21 |
+| 6.22.1 |
+| 6.22.2 |
+| 6.24.1 Referência suprimida: Inversão de fluxo Roménia-Hungria: estação de compressão (primeiro estádio) no troço húngaro em Csanádpalota Referência suprimida: Estação de compressão do projeto GCA Mosonmagyarovar (desenvolvimento do lado austríaco) |
+| 6.24.4 Referência suprimida: Gasoduto Ercsi-Százhalombatta (HU) Referência suprimida: Inversão de fluxo Roménia-Hungria: estação de compressão (primeiro estádio) no troço húngaro em Csanádpalota |
+| 6.24.10 |
+| 6.25.1 |
+| 6.25.2 |
+| 6.25.4 |
 
-6.5.3
-
-6.5.4
-
-6.7
-
-6.8.3
-
-6.9.2
-
-6.9.3
-
-6.11
-
-6.12
-
-6.16
-
-6.17
-
-6.19
-
-6.20.1
-
-6.20.5
-
-6.21
-
-6.22.1
-
-6.22.2
-
-6.25.2
-
-| Projetos que passaram a fazer parte de outros projetos de interesse comum |  |
+| Projetos que fazem parte integrante de outros projetos na segunda e/ou terceira lista de projetos de interesse comum |  |
 | --- | --- |
-| Número original do projeto de interesse comum | Número do projeto de interesse comum no qual o projeto passou a estar integrado |
+| Número original do projeto de interesse comum | Número do projeto de interesse comum no qual o projeto estava integrado |
 | 6.1.1 | 6.2.10 |
 | 6.1.2 | 6.2.11 |
 | 6.1.3 | 6.2.11 |

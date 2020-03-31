@@ -108,88 +108,94 @@
 
 ## ANEXO VII
 
-### LISTA DA UNIÃO DE PROJETOS DE INTERESSE COMUM («LISTA DA UNIÃO») REFERIDA NO ARTIGO 3.º, N.º 4
+### LISTA DA UNIÃO DE PROJETOS DE INTERESSE COMUM («LISTA DA UNIÃO»)
+
+### referida no artigo 3.º, n.º 4
 
 ### A. PRINCÍPIOS APLICADOS NA ELABORAÇÃO DA LISTA DA UNIÃO
 
-[1) Agregados de projetos de interesse comum](anexo-vii/1-agregados-de-projetos-de-interesse-comum.md)
+[(1) Agregados de projetos de interesse comum](anexo-vii/1-agregados-de-projetos-de-interesse-comum.md)
 
-[2) Tratamento das subestações e das estações de compressão](anexo-vii/2-tratamento-das-subestacoes-e-das-estacoes-de-compressao.md)
+[(2) Tratamento das subestações e das estações de compressão](anexo-vii/2-tratamento-das-subestacoes-e-das-estacoes-de-compressao.md)
 
-[3) Projetos já não considerados de interesse comum e projetos integrados noutros projetos de interesse comum](anexo-vii/3-projetos-ja-nao-considerados-de-interesse-comum-e-projetos.md)
+[(3) Projetos já não considerados de interesse comum e projetos integrados noutros projetos de interesse comum](anexo-vii/3-projetos-ja-nao-considerados-de-interesse-comum-e-projetos.md)
 
-[4) Definição de «projeto de interesse comum igualmente classificado nas autoestradas da eletricidade»](anexo-vii/4-definicao-de-projeto-de-interesse-comum-igualmente-classif.md)
+[(4) Definição de «projeto de interesse comum igualmente classificado nas autoestradas da eletricidade»](anexo-vii/4-definicao-de-projeto-de-interesse-comum-igualmente-classif.md)
 
 ### B. LISTA DA UNIÃO DE PROJETOS DE INTERESSE COMUM
 
-[1) Corredor prioritário «Rede ao largo nos mares do norte» («NSOG»)](anexo-vii/1-corredor-prioritario-rede-ao-largo-nos-mares-do-norte-nsog.md)
+[(1) Corredor prioritário «Rede ao largo nos mares do norte» («NSOG»)](anexo-vii/1-corredor-prioritario-rede-ao-largo-nos-mares-do-norte-nsog.md)
 
-[2) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Ocidental» («NSI West Electricity»)](anexo-vii/2-corredor-prioritario-interligacoes-norte-sul-de-eletricida.md)
+[(2) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Ocidental» («NSI West Electricity»)](anexo-vii/2-corredor-prioritario-interligacoes-norte-sul-de-eletricida.md)
 
-[3) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e Meridional» («NSI East Electricity»)](anexo-vii/3-corredor-prioritario-interligacoes-norte-sul-de-eletricida.md)
+[(3) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e do Sudeste» («NSI East Electricity»)](anexo-vii/3-corredor-prioritario-interligacoes-norte-sul-de-eletricida.md)
 
-[4) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia» («BEMIP Electricity»)](anexo-vii/4-corredor-prioritario-plano-de-interligacao-do-mercado-balt.md)
+[(4) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia» («BEMIP Electricity»)](anexo-vii/4-corredor-prioritario-plano-de-interligacao-do-mercado-balt.md)
 
-[5) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Ocidental» («NSI West Gas»)](anexo-vii/5-corredor-prioritario-interligacoes-norte-sul-de-gas-natura.md)
+[(5) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Ocidental» («NSI West Gas»)](anexo-vii/5-corredor-prioritario-interligacoes-norte-sul-de-gas-natura.md)
 
-[6) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Centro-Oriental e do Sudeste» («NSI East Gas»)](anexo-vii/6-corredor-prioritario-interligacoes-norte-sul-de-gas-natura.md)
+[(6) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Centro-Oriental e do Sudeste» («NSI East Gas»)](anexo-vii/6-corredor-prioritario-interligacoes-norte-sul-de-gas-natura.md)
 
-[7) Corredor prioritário «Corredor Meridional de Gás» («SGC»)](anexo-vii/7-corredor-prioritario-corredor-meridional-de-gas-sgc.md)
+[(7) Corredor prioritário «Corredor Meridional de Gás» («SGC»)](anexo-vii/7-corredor-prioritario-corredor-meridional-de-gas-sgc.md)
 
-[8) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia no setor do gás» («BEMIP Gas»)](anexo-vii/8-corredor-prioritario-plano-de-interligacao-do-mercado-balt.md)
+[(8) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia no setor do gás» («BEMIP Gas»)](anexo-vii/8-corredor-prioritario-plano-de-interligacao-do-mercado-balt.md)
 
-[9) Corredor prioritário «Ligações de fornecimento de petróleo na Europa Centro-Oriental» («OSC»)](anexo-vii/9-corredor-prioritario-ligacoes-de-fornecimento-de-petroleo.md)
+[(9) Corredor prioritário «Ligações de fornecimento de petróleo na Europa Centro-Oriental» («OSC»)](anexo-vii/9-corredor-prioritario-ligacoes-de-fornecimento-de-petroleo.md)
 
-[10) Domínio temático prioritário «Implantação de Redes Inteligentes»](anexo-vii/10-dominio-tematico-prioritario-implantacao-de-redes-intelig.md)
+[(10) Domínio temático prioritário «Implantação de Redes Inteligentes»](anexo-vii/10-dominio-tematico-prioritario-implantacao-de-redes-intelig.md)
 
-[11) Domínio temático prioritário «Autoestradas da eletricidade»](anexo-vii/11-dominio-tematico-prioritario-autoestradas-da-eletricidade.md)
+### (11) Domínio temático prioritário «Autoestradas da eletricidade»
 
-[12) Redes transfronteiriças de dióxido de carbono](anexo-vii/12-redes-transfronteiricas-de-dioxido-de-carbono.md)
+[Lista dos projetos de interesse comum igualmente classificados nas autoestradas da eletricidade](anexo-vii/lista-dos-projetos-de-interesse-comum-igualmente-classificad.md)
 
-### C. LISTAS DE «PROJETOS QUE DEIXARAM DE SER CONSIDERADOS DE INTERESSE COMUM» E DE «PROJETOS QUE PASSARAM A FAZER PARTE DE OUTROS PROJETOS DE INTERESSE COMUM»
+[(12) Redes transfronteiriças de dióxido de carbono](anexo-vii/12-redes-transfronteiricas-de-dioxido-de-carbono.md)
 
-[1) Corredor prioritário «Rede ao largo nos mares do norte» («NSOG»)](anexo-vii/1-corredor-prioritario-rede-ao-largo-nos-mares-do-norte-nsog-2.md)
+### C. LISTAS DE «PROJETOS QUE DEIXARAM DE SER CONSIDERADOS DE INTERESSE COMUM» E DE «PROJETOS INTEGRADOS NOUTROS PROJETOS NA SEGUNDA E/OU TERCEIRA LISTA DE PROJETOS DE INTERESSE COMUM»
 
-[2) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Ocidental» («NSI West Electricity»)](anexo-vii/2-corredor-prioritario-interligacoes-norte-sul-de-eletricida-2.md)
+[(1) Corredor prioritário «Rede ao largo nos mares do norte» («NSOG»)](anexo-vii/1-corredor-prioritario-rede-ao-largo-nos-mares-do-norte-nsog-2.md)
 
-[3) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e do Sudeste» («NSI East Electricity»)](anexo-vii/3-corredor-prioritario-interligacoes-norte-sul-de-eletricida-2.md)
+[(2) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Ocidental» («NSI West Electricity»)](anexo-vii/2-corredor-prioritario-interligacoes-norte-sul-de-eletricida-2.md)
 
-[4) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia» («BEMIP Electricity»)](anexo-vii/4-corredor-prioritario-plano-de-interligacao-do-mercado-balt-2.md)
+[(3) Corredor prioritário «Interligações Norte-Sul de eletricidade na Europa Centro-Oriental e do Sudeste» («NSI East Electricity»)](anexo-vii/3-corredor-prioritario-interligacoes-norte-sul-de-eletricida-2.md)
 
-[5) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Ocidental» («NSI West Gas»)](anexo-vii/5-corredor-prioritario-interligacoes-norte-sul-de-gas-natura-2.md)
+[(4) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia» («BEMIP Electricity»)](anexo-vii/4-corredor-prioritario-plano-de-interligacao-do-mercado-balt-2.md)
 
-[6) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Centro-Oriental e do Sudeste» («NSI East Gas»)](anexo-vii/6-corredor-prioritario-interligacoes-norte-sul-de-gas-natura-2.md)
+[(5) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Ocidental» («NSI West Gas»)](anexo-vii/5-corredor-prioritario-interligacoes-norte-sul-de-gas-natura-2.md)
 
-[7) Corredor prioritário «Corredor Meridional de Gás» («SGC»)](anexo-vii/7-corredor-prioritario-corredor-meridional-de-gas-sgc-2.md)
+[(6) Corredor prioritário «Interligações Norte-Sul de gás natural na Europa Centro-Oriental e do Sudeste» («NSI East Gas»)](anexo-vii/6-corredor-prioritario-interligacoes-norte-sul-de-gas-natura-2.md)
 
-[8) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia no setor do gás» («BEMIP Gas»)](anexo-vii/8-corredor-prioritario-plano-de-interligacao-do-mercado-balt-2.md)
+[(7) Corredor prioritário «Corredor Meridional de Gás» («SGC»)](anexo-vii/7-corredor-prioritario-corredor-meridional-de-gas-sgc-2.md)
 
-[9) Corredor prioritário «Ligações de fornecimento de petróleo na Europa Centro-Oriental» («OSC»)](anexo-vii/9-corredor-prioritario-ligacoes-de-fornecimento-de-petroleo-2.md)
+[(8) Corredor prioritário «Plano de Interligação do Mercado Báltico da Energia no setor do gás» («BEMIP Gas»)](anexo-vii/8-corredor-prioritario-plano-de-interligacao-do-mercado-balt-2.md)
 
-[10) Domínio temático prioritário «Implantação de Redes Inteligentes»](anexo-vii/10-dominio-tematico-prioritario-implantacao-de-redes-intelig-2.md)
+[(9) Corredor prioritário «Ligações de fornecimento de petróleo na Europa Centro-Oriental» («OSC»)](anexo-vii/9-corredor-prioritario-ligacoes-de-fornecimento-de-petroleo-2.md)
 
-[11) Domínio temático prioritário «Autoestradas da eletricidade»](anexo-vii/11-dominio-tematico-prioritario-autoestradas-da-eletricidade-2.md)
+[(10) Domínio temático prioritário «Implantação de Redes Inteligentes»](anexo-vii/10-dominio-tematico-prioritario-implantacao-de-redes-intelig-2.md)
+
+[(11) Domínio temático prioritário «Autoestradas da eletricidade»](anexo-vii/11-dominio-tematico-prioritario-autoestradas-da-eletricidade.md)
+
+[(12) Domínio temático prioritário «Rede transfronteiras de dióxido de carbono»](anexo-vii/12-dominio-tematico-prioritario-rede-transfronteiras-de-diox.md)
 
 [Declaração da Comissão Europeia sobre a elegibilidade dos projetos de interesse comum para assistência financeira da UE no contexto das infraestruturas energéticas transeuropeias Capítulo V do Regulamento (UE) n.º 347/2013 do Parlamento Europeu e do Conselho ([^9^)]](anexo-vii/declaracao-da-comissao-europeia-sobre-a-elegibilidade-dos-pr.md)
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de junho de 2003, que estabelece regras comuns para o mercado interno de gás natural (JO L 176 de 15.7.2003, p. 57).
+> ([^1^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Diretiva 2003/55/CE do Parlamento Europeu e do Conselho, de 26 de junho de 2003, que estabelece regras comuns para o mercado interno de gás natural (JO L 176 de 15.7.2003, p. 57).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (CE) n.º 1228/2003 do Parlamento Europeu e do Conselho, de 26 de junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade (JO L 176 de 15.7.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1228/2003 do Parlamento Europeu e do Conselho, de 26 de junho de 2003, relativo às condições de acesso à rede para o comércio transfronteiriço de eletricidade (JO L 176 de 15.7.2003, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 162 de 22.6.2007, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 162 de 22.6.2007, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 210 de 31.7.2006, p. 25
+> ([^4^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 210 de 31.7.2006, p. 25
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 115 de 25.4.2013, p. 39.»;
+> ([^*1^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 115 de 25.4.2013, p. 39.»;
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Sob reserva e a contar da data de adesão da Croácia.
+> ([^5^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Sob reserva e a contar da data de adesão da Croácia.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0010)) Sem prejuízo e a contar da data de adesão da Croácia.
+> ([^6^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Sem prejuízo e a contar da data de adesão da Croácia.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0011)) JO L 140 de 5.6.2009, p. 114.
+> ([^7^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0011)) JO L 140 de 5.6.2009, p. 114.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0012)) JO L 295 de 12.11.2010, p. 1.
+> ([^8^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0012)) JO L 295 de 12.11.2010, p. 1.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c48a2710-4e80-11ea-aece-01aa75ed71a1.0019.03/DOC_1#src.E0014)) Ver página 39 do presente Jornal Oficial.
+> ([^9^](http://publications.europa.eu/resource/cellar/7365e807-78ea-11ea-b75f-01aa75ed71a1.0019.02/DOC_1#src.E0013)) Ver página 39 do presente Jornal Oficial.

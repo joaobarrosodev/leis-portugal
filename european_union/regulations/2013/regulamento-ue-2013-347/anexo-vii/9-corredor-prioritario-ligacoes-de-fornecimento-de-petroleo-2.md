@@ -1,3 +1,5 @@
-### 9) Corredor prioritário «Ligações de fornecimento de petróleo na Europa Centro-Oriental» («OSC»)
+### (9) Corredor prioritário «Ligações de fornecimento de petróleo na Europa Centro-Oriental» («OSC»)
 
-9.3
+| Números dos projetos de interesse comum que deixaram de ser considerados como tal |
+| --- |
+| 9.3 |
