@@ -38,7 +38,7 @@
 
 [Artigo 15.º — Deveres do médico veterinário](artigo-0015.md)
 
-[Artigo 16.º — Deveres do titular do animal de companhia](artigo-0016.md)
+[Artigo 16.º — Deveres do titular e do detentor do animal de companhia](artigo-0016.md)
 
 ### Capítulo IV — Financiamento do Sistema
 
@@ -77,3 +77,5 @@
 [Artigo 31.º — Norma revogatória](artigo-0031.md)
 
 [Artigo 32.º — Entrada em vigor](artigo-0032.md)
+
+[Assinatura](assinatura.md)

@@ -1,6 +1,6 @@
-###### Artigo 16.º — Deveres do titular do animal de companhia
+###### Artigo 16.º — Deveres do titular e do detentor do animal de companhia
 
-O titular do animal de companhia deve:
+1 - O titular do animal de companhia deve:
 
 a) Cumprir as normas de bem-estar animal e assegurar os requisitos hígio-sanitários e legais aplicáveis ao animal;
 
@@ -15,3 +15,7 @@ e) Dar cumprimento ao disposto no artigo 5.º do Decreto-Lei n.º 315/2009, de 2
 f) Solicitar o registo no SIAC dos animais de companhia que estejam obrigados à identificação nos termos dos n.os 1 e 2 do artigo 11.º, que foram introduzidos no território nacional e que permaneçam por um período igual ou superior a 120 dias, mediante a apresentação do PAC ou do certificado sanitário respetivo;
 
 g) Fornecer ao médico veterinário, à autoridade competente e às entidades fiscalizadoras, a pedido destas, o DIAC, o PAC, ou o Boletim Sanitário nas situações previstas no n.º 1 do artigo 14.º
+
+2 - O detentor ou o seu representante devem comunicar a morte ou desaparecimento do animal de companhia ao SIAC, sob pena de presunção de abandono, punido nos termos do disposto na alínea c) do n.º 2 do artigo 68.º do Decreto-Lei n.º 276/2001, de 17 de outubro, sem prejuízo de eventual responsabilidade criminal que venha a ser apurada.
+
+> Alterado pelo/a Artigo 425.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01

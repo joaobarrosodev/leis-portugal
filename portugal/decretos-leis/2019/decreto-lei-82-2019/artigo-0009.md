@@ -8,10 +8,12 @@
 
 4 - Em alternativa, pode o titular solicitar a emissão do DIAC diretamente ao SIAC, ao médico veterinário que procedeu à marcação do animal ou à junta de freguesia respetiva.
 
-5 - Só podem figurar no registo do SIAC como titulares de animais de companhia as pessoas singulares, exceto nos seguintes casos:
+5 - Só podem figurar no registo do SIAC como titulares de animais de companhia as pessoas singulares ou coletivas, exceto nos seguintes casos:
 
-a) Quando o animal esteja detido num estabelecimento autorizado para a detenção de animais de companhia, designadamente centros de recolha oficial, centros de hospedagem, centro de treino de cães de assistência e estabelecimentos de comércio de animais;
+a) Quando o animal esteja detido num estabelecimento autorizado para a detenção de animais de companhia, designadamente centros de recolha oficial, centros de alojamento sem fins lucrativos, centros de hospedagem, centro de treino de cães de assistência e estabelecimentos de comércio de animais;
 
 b) Quando o seu titular seja uma entidade pública ou uma organização de socorro, resgate e salvamento ou uma empresa detentora de alvará ou licença atribuído no âmbito do regime do exercício de atividade de segurança privada.
 
 6 - Nos casos e nos termos referidos nos n.os 2 e 5 do artigo 11.º e no n.º 3 do artigo 29.º, o registo no SIAC dos animais de companhia pode ainda ser realizado por pessoa acreditada perante o SIAC, pela junta de freguesia ou pela câmara municipal.
+
+> Alterado pelo/a Artigo 425.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
