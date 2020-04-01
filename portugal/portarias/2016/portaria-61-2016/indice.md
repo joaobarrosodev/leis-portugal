@@ -32,6 +32,8 @@
 
 [Artigo 11.º — Apresentação das candidaturas](anexo/artigo-0011.md)
 
+[Artigo 11.º-A — Anúncios](anexo/artigo-0011-a.md)
+
 [Artigo 12.º — Seleção das candidaturas](anexo/artigo-0012.md)
 
 [Artigo 13.º — Análise e decisão das candidaturas](anexo/artigo-0013.md)
@@ -51,6 +53,8 @@
 [Artigo 20.º — Reduções e exclusões](anexo/artigo-0020.md)
 
 [Artigo 21.º — Extinção ou modificação da operação por iniciativa do beneficiário](anexo/artigo-0021.md)
+
+[Artigo 22.º — Norma Transitória](anexo/artigo-0022.md)
 
 [Anexo I — Critério para avaliação de situação financeira pré-projeto](anexo-i/anexo.md)
 

@@ -16,4 +16,6 @@ PF = AT
 
 5 - São excluídas as candidaturas que não obtenham, no mínimo, 50 pontos em qualquer uma das valências previstas nos números anteriores.
 
-6 - As candidaturas são selecionadas, para efeitos de decisão, nos termos dos números anteriores.
+6 - Quando apresentadas ao abrigo de anúncio de abertura específico, as candidaturas selecionadas de acordo com o disposto nos números anteriores são hierarquizadas por ordem de pontuação para efeitos de decisão, atentos os eventuais limites dos apoios a conceder fixados no anúncio de abertura e, em caso de igualdade pontual, por ordem de entrada, prevalecendo as que tenham sido primeiramente apresentadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 82-B/2020 - Diário da República n.º 64/2020, 1º Suplemento, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/82-b-2020-130954770), em vigor a partir de 2020-04-01, produz efeitos a partir de 2020-03-18
