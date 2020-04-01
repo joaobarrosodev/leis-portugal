@@ -4,7 +4,7 @@
 
 2 - Para efeitos do disposto no número anterior, consideram-se créditos de cobrança duvidosa aqueles que apresentem um risco de incobrabilidade devidamente justificado, o que se verifica nos seguintes casos:
 
-a) O crédito esteja em mora há mais de 24 meses desde a data do respetivo vencimento e existam provas objetivas de imparidade e de terem sido efetuadas diligências para o seu recebimento;
+a) O crédito esteja em mora há mais de 12 meses desde a data do respetivo vencimento e existam provas objetivas de imparidade e de terem sido efetuadas diligências para o seu recebimento;
 
 b) O crédito esteja em mora há mais de seis meses desde a data do respetivo vencimento, o valor do mesmo não seja superior a (euro) 750, IVA incluído, e o devedor seja particular ou sujeito passivo que realize exclusivamente operações isentas que não confiram direito à dedução.
 
@@ -35,6 +35,8 @@ d) Os créditos sobre o Estado, regiões autónomas e autarquias locais ou aquel
 7 - Os sujeitos passivos perdem o direito à dedução do imposto respeitante a créditos considerados de cobrança duvidosa ou incobráveis sempre que ocorra a transmissão da titularidade dos créditos subjacentes.
 
 8 - Nas situações previstas no número anterior, caso a transmissão da titularidade dos créditos ocorra após ter sido efetuada a dedução do imposto respeitante aos créditos considerados de cobrança duvidosa ou incobráveis, devem os sujeitos passivos observar, com as necessárias adaptações, o disposto no n.º 3 do artigo 78.º-C.
+
+> Alterado pelo/a Artigo 337.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 236.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

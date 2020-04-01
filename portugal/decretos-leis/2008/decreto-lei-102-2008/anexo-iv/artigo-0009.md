@@ -2,7 +2,7 @@
 
 Estão isentas do imposto:
 
-1) As prestações de serviços efectuadas no exercício das profissões de médico, odontologista, parteiro, enfermeiro e outras profissões paramédicas;
+1) As prestações de serviços efetuadas no exercício das profissões de médico, odontologista, psicólogo, parteiro, enfermeiro e outras profissões paramédicas;
 
 2) As prestações de serviços médicos e sanitários e as operações com elas estreitamente conexas efectuadas por estabelecimentos hospitalares, clínicas, dispensários e similares;
 
@@ -108,7 +108,11 @@ c) Ensino de ballet e de música;
 
 36) Os serviços de alimentação e bebidas fornecidos pelas entidades patronais aos seus empregados;
 
-37) As actividades das empresas públicas de rádio e televisão que não tenham carácter comercial.
+37) As actividades das empresas públicas de rádio e televisão que não tenham carácter comercial;
+
+38) As prestações de serviços efetuadas por intérprete de língua gestual portuguesa.
+
+> Alterado pelo/a Artigo 337.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 200.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

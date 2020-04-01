@@ -2,7 +2,7 @@
 
 1 - A dedução do imposto associado a créditos considerados de cobrança duvidosa, nos termos da alínea a) do n.º 2 do artigo anterior, é efetuada mediante pedido de autorização prévia a apresentar, por via eletrónica, no prazo de seis meses contados a partir da data em que os créditos sejam considerados de cobrança duvidosa, nos termos do referido número.
 
-2 - Sem prejuízo do disposto no n.º 4, o pedido de autorização prévia deve ser apreciado pela Autoridade Tributária e Aduaneira no prazo máximo de oito meses, findo o qual se considera indeferido.
+2 - Sem prejuízo do disposto no n.º 4, o pedido de autorização prévia deve ser apreciado pela Autoridade Tributária e Aduaneira no prazo máximo de quatro meses, findo o qual se considera indeferido.
 
 3 - No caso de créditos abrangidos pela alínea b) do n.º 2 e pelo n.º 4 do artigo anterior, a dedução é efetuada pelo sujeito passivo sem necessidade de pedido de autorização prévia, no prazo de dois anos a contar do 1.º dia do ano civil seguinte, reservando-se à Autoridade Tributária e Aduaneira a faculdade de controlar posteriormente a legalidade da pretensão do sujeito passivo.
 
@@ -19,6 +19,8 @@
 9 - No caso previsto no n.º 4 do artigo anterior, é comunicado ao adquirente do bem ou serviço, que seja um sujeito passivo do imposto, a anulação total ou parcial do imposto, para efeitos de retificação da dedução inicialmente efetuada, devendo esta comunicação identificar as faturas, o montante do crédito e do imposto a ser regularizado, o processo ou acordo em causa, bem como o período em que a regularização é efetuada.
 
 10 - Os procedimentos para apresentação do pedido de autorização prévia e os modelos a utilizar são aprovados por portaria do membro do Governo responsável pela área das finanças.
+
+> Alterado pelo/a Artigo 337.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 194.º do/a [Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527), em vigor a partir de 2015-01-01
 
