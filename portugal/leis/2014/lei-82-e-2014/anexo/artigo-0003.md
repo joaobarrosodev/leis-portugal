@@ -40,6 +40,8 @@ i) Os provenientes da prática de atos isolados referentes a atividade abrangida
 
 8 - Sem prejuízo do disposto no número anterior, sempre que ocorra uma alteração do regime de tributação, no primeiro ano de aplicação do novo regime devem ser efetuados os necessários ajustamentos destinados a evitar qualquer duplicação de tributação dos rendimentos, bem como a sua não tributação.
 
-9 - Para efeitos da alínea c) do n.º 2, não configura uma transferência para o património particular do empresário a afetação de bem imóvel habitacional à obtenção de rendimentos da categoria F.
+9 - Para efeitos da alínea c) do n.º 2, não é considerada mais-valia a transferência para o património particular do empresário de bem imóvel habitacional que seja imediatamente afeto à obtenção de rendimentos da categoria F.
+
+> Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01

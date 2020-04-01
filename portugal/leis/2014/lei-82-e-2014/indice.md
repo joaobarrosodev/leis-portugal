@@ -72,6 +72,8 @@
 
 [Artigo 2.º-A — Delimitação negativa dos rendimentos da categoria A](anexo/artigo-0002-a.md)
 
+[Artigo 2.º-B — Isenção de rendimentos da categoria A](anexo/artigo-0002-b.md)
+
 [Artigo 3.º — Rendimentos da categoria B](anexo/artigo-0003.md)
 
 [Artigo 4.º — Atividades comerciais e industriais, agrícolas, silvícolas e pecuárias](anexo/artigo-0004.md)

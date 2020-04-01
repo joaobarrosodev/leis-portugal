@@ -24,6 +24,8 @@ ii) Sociedades nas quais, durante mais de 183 dias do período de tributação:
 
 2) O sujeito passivo, o cônjuge ou unido de facto e os ascendentes e descendentes destes detenham no seu conjunto, direta ou indiretamente, pelo menos 25 % das respetivas partes de capital ou direitos de voto.
 
+h) 0,50 aos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento, localizados em área de contenção.
+
 2 - Os sujeitos passivos que obtenham os rendimentos previstos nas alíneas b) e c) do número anterior, após aplicação dos coeficientes aí previstos, podem deduzir, até à concorrência do rendimento líquido assim obtido, os montantes comprovadamente suportados com contribuições obrigatórias para regimes de proteção social, conexas com as atividades em causa, na parte em que excedam 10 % dos rendimentos brutos, quando não tenham sido deduzidas a outro título.
 
 3 - O rendimento coletável é objeto de englobamento e tributado nos termos gerais.
@@ -69,6 +71,8 @@ a) As faturas e outros documentos referidos nas alíneas c) e e) do n.º 13, que
 b) Os imóveis afetos exclusiva ou parcialmente à sua atividade empresarial ou profissional e, de entre estas, a afetação a atividades hoteleiras ou de alojamento local, através do Portal das Finanças;
 
 c) As importações e aquisições intracomunitárias de bens efetuadas, específica e exclusivamente, no âmbito da sua atividade empresarial ou profissional são indicadas na declaração de rendimentos prevista no artigo 57.º
+
+> Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 228.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

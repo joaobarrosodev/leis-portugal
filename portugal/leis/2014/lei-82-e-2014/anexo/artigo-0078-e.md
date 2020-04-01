@@ -2,7 +2,7 @@
 
 1 - À coleta do IRS devido pelos sujeitos passivos é dedutível um montante correspondente a 15 % do valor suportado por qualquer membro do agregado familiar:
 
-a) Com as importâncias, líquidas de subsídios ou comparticipações oficiais, suportadas a título de renda pelo arrendatário de prédio urbano ou da sua fração autónoma para fins de habitação permanente, quando referentes a contratos de arrendamento celebrados ao abrigo do Regime do Arrendamento Urbano, aprovado pelo Decreto-Lei n.º 321-B/90, de 15 de outubro, ou do Novo Regime do Arrendamento Urbano, aprovado pela Lei n.º 6/2006, de 27 de fevereiro, até ao limite de (euro) 502;
+a) Com as importâncias, líquidas de subsídios ou comparticipações oficiais, suportadas a título de renda pelo arrendatário de prédio urbano ou da sua fração autónoma para fins de habitação permanente, quando referentes a contratos de arrendamento celebrados ao abrigo do Regime do Arrendamento Urbano, aprovado pelo Decreto-Lei n.º 321-B/90, de 15 de outubro, ou do Novo Regime do Arrendamento Urbano, aprovado pela Lei n.º 6/2006, de 27 de fevereiro, ou com contratos de direito real de habitação duradoura no ano em que tais importâncias sejam tributáveis como rendimento do proprietário, até ao limite de 502 (euro);
 
 b) Com juros de dívidas, por contratos celebrados até 31 de dezembro de 2011, contraídas com a aquisição, construção ou beneficiação de imóveis para habitação própria e permanente ou arrendamento devidamente comprovado para habitação permanente do arrendatário, até ao limite de (euro) 296;
 
@@ -41,6 +41,10 @@ b) Para contribuintes que tenham um rendimento coletável superior ao valor do p
 7 - As entidades a que se refere a subalínea ii) da alínea b) do n.º 6 do artigo 78.º são obrigadas a comunicar as rendas recebidas através do meio previsto na alínea b) do n.º 5 do artigo 115.º, exceto quando emitam e comuniquem faturas.
 
 8 - Caso os encargos com imóveis tenham sido realizadas noutro Estado membro da União Europeia ou do Espaço Económico Europeu, neste último caso desde que exista intercâmbio de informações em matéria fiscal, pode o sujeito passivo comunicá-los através do Portal das Finanças, inserindo os dados essenciais da fatura ou documento equivalente que as suporte.
+
+9 - No caso do direito real de habitação duradoura, a importância suportada a título de caução inicial deve ser indicada pelo morador na declaração a que se refere o n.º 1 do artigo 57.º relativa ao ano em que seja tributável como rendimento do proprietário nos termos da alínea b) do n.º 5 do artigo 8.º
+
+> Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 190.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 

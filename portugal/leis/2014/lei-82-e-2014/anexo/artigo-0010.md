@@ -118,6 +118,10 @@ b) A exigência dos elementos de prova previstos nos n.os 5 e 6 do artigo 78.º 
 
 14 - Os sujeitos passivos devem declarar a alienação onerosa das ações, bem como a data das respetivas aquisições.
 
+15 - Em caso de restituição ao património particular de imóvel habitacional que seja afeto à obtenção de rendimentos da categoria F, não há lugar à tributação de qualquer ganho, se em resultado dessa afetação o imóvel gerar rendimentos durante cinco anos consecutivos.
+
+> Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 228.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01

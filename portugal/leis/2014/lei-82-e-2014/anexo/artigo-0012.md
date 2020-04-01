@@ -32,6 +32,12 @@ c) Os prémios em reconhecimento do valor e mérito de êxitos desportivos, nos 
 
 8 - O IRS não incide sobre o valor atribuído em resultado da liquidação, revogação ou extinção de estruturas fiduciárias a sujeitos passivos beneficiários das referidas estruturas distintos daqueles que as constituíram.
 
+9 - São excluídos de tributação, até ao limite anual global de 5 vezes o valor do IAS, os rendimentos da categoria A provenientes de contrato de trabalho e os rendimentos de categoria B provenientes de contrato de prestação de serviços, incluindo atos isolados, por estudante considerado dependente, nos termos do artigo 13.º, a frequentar estabelecimento de ensino integrado no sistema nacional de educação ou reconhecidos como tendo fins análogos pelos ministérios competentes.
+
+10 - Para efeitos do disposto no número anterior, devem os sujeitos passivos submeter através do Portal das Finanças, até 15 de fevereiro do ano seguinte àquele a que o imposto respeita, documento comprovativo da frequência de estabelecimento de ensino oficial ou autorizado.
+
+> Alterado pelo/a Artigo 326.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
 > Alterado pelo/a Artigo 257.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 228.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
