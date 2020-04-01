@@ -16,6 +16,12 @@ c) Em três prestações, nos meses de maio, agosto e novembro, quando o seu mon
 
 5 - Se o atraso na liquidação for imputável ao sujeito passivo é este notificado para proceder ao pagamento do imposto respeitante a todos os anos em atraso.
 
+6 - Os cônjuges não separados judicialmente de pessoas e bens ou unidos de facto beneficiam do disposto no n.º 1, relativamente à totalidade do imposto a liquidar, mesmo no caso de prédios em compropriedade.
+
+7 - O disposto no número anterior aplica-se a prédios ou parte de prédios urbanos afetos à habitação própria e permanente dos sujeitos passivos e nos quais esteja fixado o respetivo domicílio fiscal.
+
+> Alterado pelo/a Artigo 352.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
 > Alterado pelo/a Artigo 286.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 215.º do/a [Lei n.º 66-B/2012 - Diário da República n.º 252/2012, 1º Suplemento, Série I de 2012-12-31](https://diariodarepublica.pt/dr/detalhe/lei/66-b-2012-632448), em vigor a partir de 2013-01-01

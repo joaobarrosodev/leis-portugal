@@ -1,6 +1,6 @@
 ###### Artigo 49.º — Obrigações de cooperação dos notários e de outras entidades
 
-1 - Quando seja devido IMT, os notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades e profissionais com competência para autenticar documentos particulares que titulem actos ou contratos sujeitos a registo predial, não podem lavrar as escrituras, quaisquer outros instrumentos notariais ou documentos particulares ou autenticar documentos particulares que operem transmissões de bens imóveis nem proceder ao reconhecimento de assinaturas nos contratos previstos nas alíneas a) e b) do n.º 3 do artigo 2.º, sem que lhes seja apresentado o extracto da declaração referida no artigo 19.º acompanhada do correspondente comprovativo da cobrança, que arquivarão, disso fazendo menção no documento a que respeitam, sempre que a liquidação deva preceder a transmissão.
+1 - Quando seja devido IMT, os notários e outros funcionários ou entidades que desempenhem funções notariais, bem como as entidades e profissionais com competência para autenticar documentos particulares ou reconhecer assinaturas em documentos particulares que titulem atos ou contratos sujeitos a registo predial, não podem lavrar as escrituras, quaisquer outros instrumentos notariais ou documentos particulares ou autenticar documentos particulares que operem transmissões de bens imóveis nem proceder ao reconhecimento de assinaturas nos contratos previstos nas alíneas a) e b) do n.º 3 do artigo 2.º, sem que lhes seja apresentado o extrato da declaração referida no artigo 19.º acompanhada do correspondente comprovativo da cobrança, que arquivarão, disso fazendo menção no documento a que respeitam, sempre que a liquidação deva preceder a transmissão.
 
 2 - Caso se alegue extravio, os referidos documentos podem ser substituídos, conforme os casos, por certidão ou fotocópia autenticada, passada pelos serviços emitentes dos documentos originais.
 
@@ -17,6 +17,8 @@ c) Cópia das escrituras ou documentos particulares autenticados de divisões de
 5 - A obrigação a que se refere o número anterior compete também às entidades e profissionais que autentiquem documentos particulares, ou qualquer outro título, quando essa forma seja admitida em alternativa à escritura pública, ou reconheçam as assinaturas neles apostas.
 
 6 - São solidariamente responsáveis com o sujeito passivo pelo pagamento do imposto os notários que celebrem escrituras públicas e as pessoas que, por qualquer outra forma, intervenham nos documentos particulares autenticados, ou qualquer outro título, quando essa forma seja admitida em alternativa à escritura pública, desde que tenham colaborado na falta de liquidação ou arrecadação do imposto ou, na data daquela intervenção, recepção ou utilização, não tenham exigido o documento comprovativo do pagamento ou da isenção, se for caso disso.
+
+> Alterado pelo/a Artigo 353.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 97.º do/a [Lei n.º 64-A/2008 - Diário da República n.º 252/2008, 1º Suplemento, Série I de 2008-12-31](https://diariodarepublica.pt/dr/detalhe/lei/64-a-2008-243747), em vigor a partir de 2009-01-01
 

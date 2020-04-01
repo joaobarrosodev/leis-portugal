@@ -16,7 +16,7 @@ c) Aquisição de prédios rústicos - 5%;
 
 d) Aquisição de outros prédios urbanos e outras aquisições onerosas - 6,5%.
 
-2 - À aquisição onerosa de figuras parcelares do direito de propriedade aplica-se a taxa referida no número anterior correspondente à natureza dos bens sobre que incide o direito adquirido, sendo aplicável a taxa referida na alínea a) do número anterior apenas quando estiver em causa a transmissão do usufruto, uso e habitação ou direito de superfície, que incidam sobre prédio urbano ou fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente.
+2 - À aquisição onerosa de figuras parcelares do direito de propriedade aplica-se a taxa referida no número anterior correspondente à natureza dos bens sobre que incide o direito adquirido, sendo aplicável a taxa referida na alínea a) do número anterior apenas quando estiver em causa a transmissão do usufruto, uso e habitação, direito de superfície ou direito real de habitação duradoura, que incidam sobre prédio urbano ou fração autónoma de prédio urbano destinado exclusivamente a habitação própria e permanente.
 
 3 - Quando, relativamente às aquisições a que se referem as alíneas a) e b) do n.º 1, o valor sobre que incide o imposto for superior a (euro) 92 407, é dividido em duas partes, sendo uma igual ao limite do maior dos escalões que nela couber, à qual se aplica a taxa média correspondente a este escalão, e outra, igual ao excedente, a que se aplica a taxa marginal respeitante ao escalão imediatamente superior.
 
@@ -31,6 +31,8 @@ a) Se no mesmo acto se transmitir a totalidade do prédio, a cada valor aplica-s
 b) Se no acto não se transmitir a totalidade do prédio, ao valor tributável aplica-se a taxa correspondente ao valor global do prédio tendo em consideração a parte transmitida.
 
 7 - O disposto no n.º 4 não se aplica quando o adquirente seja pessoa singular.
+
+> Alterado pelo/a Artigo 353.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

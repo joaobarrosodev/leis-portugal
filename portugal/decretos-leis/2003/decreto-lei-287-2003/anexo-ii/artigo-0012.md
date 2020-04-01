@@ -64,6 +64,8 @@ d) Pelo valor patrimonial tributário dos imóveis correspondente à participaç
 
 20.ª O valor dos bens imóveis adquiridos ao abrigo de regimes legais de apoio financeiro à habitação, quando se trate da primeira transmissão, é o valor ou o preço fixado pelo Instituto da Habitação e da Reabilitação Urbana, I. P., nos termos estabelecidos nesses regimes.
 
+21.ª Quando se constituir direito real de habitação duradoura, o imposto é liquidado sobre o valor da caução.
+
 5 - Para efeitos dos números anteriores, considera-se, designadamente, valor constante do acto ou do contrato, isolada ou cumulativamente:
 
 a) A importância em dinheiro paga a título de preço pelo adquirente;
@@ -81,6 +83,8 @@ f) A importância de rendas que o adquirente tiver pago adiantadamente, enquanto
 g) A importância das rendas acordadas, no caso da alínea b) do n.º 2 do artigo 2.º;
 
 h) Em geral, quaisquer encargos a que o comprador ficar legal ou contratualmente obrigado.
+
+> Alterado pelo/a Artigo 353.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 167.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

@@ -16,7 +16,9 @@
 
 8 - Para efeitos do disposto no presente artigo, considera-se prédio ou parte de prédio urbano afeto à habitação própria e permanente do sujeito passivo ou do seu agregado familiar aquele no qual esteja fixado o respetivo domicílio fiscal.
 
-9 - Sem prejuízo do disposto no número anterior, o sujeito passivo que, a 31 de dezembro do ano a que respeita o imposto, se encontre a residir em lar de terceira idade pode beneficiar da isenção prevista no presente artigo, efetuando até aquela data prova, junto da Autoridade Tributária e Aduaneira, de que o prédio ou parte de prédio urbano em causa antes constituía a sua habitação própria e permanente.
+9 - Sem prejuízo do disposto no número anterior, o sujeito passivo que, a 31 de dezembro do ano a que respeita o imposto, se encontre a residir em lar de terceira idade, em instituição de saúde ou no domicílio fiscal de parentes e afins em linha reta e em linha colateral, até ao 4.º grau, pode beneficiar da isenção prevista no presente artigo, efetuando até àquela data prova, junto da Autoridade Tributária e Aduaneira, de que o prédio ou parte de prédio urbano em causa antes constituía a sua habitação própria e permanente.
+
+> Alterado pelo/a Artigo 352.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 218.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-01
 
