@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1989-10-04 | Decreto-Lei n.º 336/89 |
 | 1990-11-04 | Decreto-Lei n.º 339/90 |
 | 1993-11-23 | Decreto-Lei n.º 382/93 |
+| 2020-04-01 | Lei n.º 2/2020 |
