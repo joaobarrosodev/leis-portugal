@@ -114,7 +114,7 @@
 
 [Artigo 37.º — Aplicações relevantes](anexo/artigo-0037.md)
 
-[Artigo 37.º-A — Reconhecimento da idoneidade e do caráter de investigação e desenvolvimento dos projetos](anexo/artigo-0037-a.md)
+[Artigo 37.º-A — Reconhecimento da idoneidade e do caráter de investigação e desenvolvimento das entidades](anexo/artigo-0037-a.md)
 
 [Artigo 38.º — Âmbito da dedução](anexo/artigo-0038.md)
 
