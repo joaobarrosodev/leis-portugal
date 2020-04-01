@@ -1,6 +1,6 @@
 ###### Artigo 8.º — Composição e designação da direção executiva
 
-1 - A direção executiva é constituída por um presidente e dois vogais, designados, pela comissão de acompanhamento, para um mandato de cinco anos, não renovável.
+1 - A direção executiva é constituída por um presidente e dois vogais, designados pela comissão de acompanhamento, para um mandato de cinco anos, renovável uma única vez.
 
 2 - O presidente da direção executiva tem voto de qualidade.
 
@@ -13,3 +13,5 @@
 6 - A designação dos membros da direção executiva é precedida de avaliação, não vinculativa, de currículo e de adequação de competências ao cargo a que respeita a proposta de designação, realizada pela Comissão de Recrutamento e Seleção para a Administração Pública no prazo de 15 dias, a contar da data da receção daquela proposta.
 
 7 - A direção executiva integra um membro indicado pelos representantes do Governo e um membro indicado pelos representantes dos municípios.
+
+> Alterado pelo/a Artigo 408.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
