@@ -8,7 +8,11 @@ b) Quanto às forças e serviços de segurança, bem como às demais entidades p
 
 c) Quanto às associações humanitárias de bombeiros e aos municípios, pelo dirigente máximo da Autoridade Nacional de Proteção Civil ou dos serviços regionais de proteção civil em relação às entidades aí sedeadas;
 
-d) Quanto à Santa Casa da Misericórdia de Lisboa e às instituições particulares de solidariedade social, pelo dirigente máximo da administração central direta do Estado que exerça os poderes de inspeção, auditoria e fiscalização ou outra entidade que exerça a tutela nos termos legais.
+d) Quanto à Santa Casa da Misericórdia de Lisboa e às instituições particulares de solidariedade social, pelo dirigente máximo da administração central direta do Estado que exerça os poderes de inspeção, auditoria e fiscalização ou outra entidade que exerça a tutela nos termos legais;
+
+e) Quanto ao ICNF, I. P., pelo presidente do conselho diretivo desta entidade;
+
+f) Quanto às entidades sem fins lucrativos do sistema nacional de ciência e tecnologia, pela Fundação para a Ciência e Tecnologia, que deve ser apoiada pela Agência Nacional de Inovação, S. A., relativamente a projetos de I&D da sua competência.
 
 2 - No que respeita às instituições particulares de solidariedade social, a confirmação da elegibilidade dos pedidos de restituição a que se refere a alínea d) do número anterior, é efetuada pelo Instituto da Segurança Social, I. P., mediante validação da natureza jurídica das mencionadas instituições.
 
@@ -17,5 +21,7 @@ d) Quanto à Santa Casa da Misericórdia de Lisboa e às instituições particul
 4 - A restituição fica suspensa enquanto a entidade requerente não tiver a sua situação tributária regularizada.
 
 5 - As restituições autorizadas e não suspensas são pagas exclusivamente por transferência bancária para o IBAN (número internacional de conta bancária) que conste da base de dados da Autoridade Tributária e Aduaneira.
+
+> Alterado pelo/a Artigo 340.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 181.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29

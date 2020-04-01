@@ -11,3 +11,7 @@ i) (euro) 1 000 com exclusão do IVA para os bens e serviços previstos na subal
 ii) (euro) 100 com exclusão do IVA para os bens e serviços previstos na subalínea ii) da alínea c) do n.º 1 do artigo anterior e cujo valor global durante o exercício não seja superior a (euro) 10 000 com exclusão do IVA;
 
 iii) Sem qualquer limite para os bens e serviços previstos na subalínea iii) da alínea c) do n.º 1 do artigo anterior.
+
+c) Às entidades e para os bens previstos na alínea d) do n.º 1 do artigo anterior, sem qualquer limite.
+
+> Alterado pelo/a Artigo 340.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01

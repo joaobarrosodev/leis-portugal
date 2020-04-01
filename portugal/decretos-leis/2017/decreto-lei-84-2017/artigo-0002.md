@@ -4,7 +4,7 @@
 
 a) As Forças Armadas, a Guarda Nacional Republicana, a Polícia de Segurança Pública, o Serviço de Estrangeiros e Fronteiras, o Serviço de Informações de Segurança, o Serviço de Informações Estratégicas de Defesa, a Polícia Judiciária, a Direção-Geral de Reinserção e Serviços Prisionais e a Autoridade Nacional de Proteção Civil quanto ao material de guerra e outros bens móveis destinados exclusivamente à prossecução de fins de defesa, segurança ou socorro, incluindo os serviços necessários à conservação, reparação e manutenção desse equipamento;
 
-b) As associações humanitárias de bombeiros e os municípios, relativamente a corpos de bombeiros, quanto aos bens móveis de equipamento diretamente destinados à prossecução dos respetivos fins, incluindo os serviços necessários à conservação, reparação e manutenção desse equipamento;
+b) O ICNF, I. P., as associações humanitárias de bombeiros e os municípios, relativamente a corpos de bombeiros, quanto aos bens móveis de equipamento diretamente destinados à prossecução dos respetivos fins, incluindo os serviços necessários à conservação, reparação e manutenção desse equipamento;
 
 c) A Santa Casa da Misericórdia de Lisboa e as instituições particulares de solidariedade social, quanto a:
 
@@ -14,4 +14,8 @@ ii) Elementos do ativo fixo tangível sujeitos a deperecimento utilizados única
 
 iii) Aquisições de bens ou serviços de alimentação e bebidas no âmbito das atividades sociais desenvolvidas;
 
+d) As entidades sem fins lucrativos do sistema nacional de ciência e tecnologia inscritas no Inquérito ao Potencial Científico e Tecnológico Nacional (IPTCN), quanto aos instrumentos, equipamentos e reagentes adquiridos no âmbito da sua atividade de investigação e desenvolvimento (I&D), desde que o IVA das despesas não se encontre excluído do direito à dedução nos termos do artigo 21.º do Código do IVA.
+
 2 - Beneficiam ainda da restituição total ou parcial do montante equivalente ao IVA suportado as entidades públicas com competência para aquisições de bens ou serviços destinados exclusivamente às entidades previstas no número anterior que integrem a estrutura orgânica dos respetivos Ministérios, nos termos e com os limites aplicáveis àquelas entidades.
+
+> Alterado pelo/a Artigo 340.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
