@@ -286,9 +286,11 @@
 
 [Artigo 103.º — Cigarros](anexo/artigo-0103.md)
 
+[Artigo 103.º-A — Tabaco aquecido](anexo/artigo-0103-a.md)
+
 [Artigo 104.º — Charutos e cigarrilhas](anexo/artigo-0104.md)
 
-[Artigo 104.º-A — Tabacos de fumar, rapé, tabaco de mascar e tabaco aquecido](anexo/artigo-0104-a.md)
+[Artigo 104.º-A — Tabacos de fumar, rapé e tabaco de mascar](anexo/artigo-0104-a.md)
 
 [Artigo 104.º-B — Tabaco para cachimbo de água](anexo/artigo-0104-b.md)
 

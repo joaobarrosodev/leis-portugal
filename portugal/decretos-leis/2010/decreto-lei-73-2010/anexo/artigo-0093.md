@@ -10,7 +10,7 @@ a) Motores estacionários utilizados na rega;
 
 b) Embarcações referidas nas alíneas c) e h) do n.º 1 do artigo 89.º;
 
-c) Tratores agrícolas, ceifeiras debulhadoras, motocultivadores, motoenxadas, motoceifeiras, colhedores de batata automotrizes, colhedores de ervilha, colhedores de forragem para silagem, colhedores de tomate, gadanheiras-condicionadoras, máquinas de vindimar, vibradores de tronco para colheita de azeitona e outros frutos, bem como outros equipamentos, incluindo os utilizados para a atividade aquícola e na pesca com a arte-xávega, aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, da agricultura e do mar;
+c) Equipamentos utilizados nas atividades agrícola, florestal, aquícola e na pesca com arte-xávega, aprovados por portaria dos membros do Governo responsáveis pelas áreas das finanças, do ambiente, da agricultura e do mar;
 
 d) Veículos de transporte de passageiros e de mercadorias por caminhos de ferro;
 
@@ -29,6 +29,8 @@ f) Motores frigoríficos autónomos, instalados em veículos pesados de transpor
 8 - Enquanto não existirem condições técnicas para a implementação do gasóleo de aquecimento com as características previstas no anexo vi do Decreto-Lei n.º 89/2008, de 30 de Maio, pode ser utilizado na Região Autónoma da Madeira, colorido e marcado, o gasóleo classificado pelos códigos NC 2710 19 41, 2710 19 45 e 2710 19 49.
 
 9 - Na aquisição do gasóleo colorido e marcado na Região Autónoma da Madeira é dispensada a utilização do cartão electrónico, enquanto não existirem as condições técnicas descritas no número anterior.
+
+> Alterado pelo/a Artigo 345.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 247.º do/a [Lei n.º 114/2017 - Diário da República n.º 249/2017, Série I de 2017-12-29](https://diariodarepublica.pt/dr/detalhe/lei/114-2017-114425586), em vigor a partir de 2018-01-01
 

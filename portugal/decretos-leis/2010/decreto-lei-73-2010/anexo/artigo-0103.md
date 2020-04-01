@@ -8,13 +8,15 @@
 
 4 - As taxas dos elementos específico e ad valorem são as seguintes:
 
-a) Elemento específico - 96,12 (euro);
+a) Elemento específico - 101 (euro);
 
-b) Elemento ad valorem - 15 %.
+b) Elemento ad valorem - 14 %..
 
 5 - Os cigarros ficam sujeitos a um montante mínimo de imposto sobre o tabaco que corresponde ao imposto mínimo total de referência deduzido do montante do imposto de valor acrescentado correspondente ao preço de venda ao público desses cigarros.
 
-6 - O imposto mínimo total de referência, para efeitos do número anterior, corresponde a 104 % do somatório dos montantes que resultarem da aplicação das taxas do imposto sobre o tabaco previstas no n.º 4 e da taxa do imposto sobre o valor acrescentado aos cigarros pertencentes à classe de preços mais vendida do ano a que corresponda a estampilha especial em vigor.
+6 - O imposto mínimo total de referência, para efeitos do número anterior, corresponde a 102 % do somatório dos montantes que resultarem da aplicação das taxas do imposto sobre o tabaco previstas no n.º 4 e da taxa do imposto sobre o valor acrescentado aos cigarros pertencentes à classe de preços mais vendida do ano a que corresponda a estampilha especial em vigor.
+
+> Alterado pelo/a Artigo 345.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 

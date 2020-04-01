@@ -1,10 +1,10 @@
-###### Artigo 104.º-A — Tabacos de fumar, rapé, tabaco de mascar e tabaco aquecido
+###### Artigo 104.º-A — Tabacos de fumar, rapé e tabaco de mascar
 
-1 - O imposto incidente sobre o tabaco de corte fino destinado a cigarros de enrolar e sobre os restantes tabacos de fumar, o rapé, o tabaco de mascar e o tabaco aquecido, tem dois elementos: um específico e outro ad valorem.
+1 - O imposto incidente sobre o tabaco de corte fino destinado a cigarros de enrolar e sobre os restantes tabacos de fumar, o rapé e o tabaco de mascar tem dois elementos: um específico e outro ad valorem.
 
 2 - A unidade tributável do elemento específico é o grama.
 
-3 - O elemento ad valorem resulta da aplicação de uma percentagem única aos preços de venda ao público de todos os tipos de tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar, de rapé, de tabaco de mascar e de tabaco aquecido.
+3 - O elemento ad valorem resulta da aplicação de uma percentagem única aos preços de venda ao público de todos os tipos de tabaco de corte fino destinado a cigarros de enrolar e restantes tabacos de fumar, de rapé e de tabaco de mascar.
 
 4 - As taxas dos elementos específico e ad valorem são as seguintes:
 
@@ -12,13 +12,15 @@ a) Elemento específico - 0,081 (euro)/g;
 
 b) Elemento ad valorem - 15 %.
 
-5 - O imposto relativo ao tabaco de corte fino destinado a cigarros de enrolar, e restantes tabacos de fumar, ao rapé, ao tabaco de mascar e ao tabaco aquecido, resultante da aplicação do número anterior, não pode ser inferior a 0,174 (euro)/g.
+5 - O imposto relativo ao tabaco de corte fino destinado a cigarros de enrolar, e restantes tabacos de fumar, ao rapé e ao tabaco de mascar, resultante da aplicação do número anterior, não pode ser inferior a 0,175 (euro)/g.
 
 6 - Para efeitos de determinação do imposto aplicável, caso o peso das embalagens individuais, expresso em gramas, constitua um número decimal, esse peso é arredondado:
 
 a) Por excesso, para o número inteiro imediatamente superior, quando o algarismo da primeira casa decimal for igual ou superior a cinco;
 
 b) Por defeito, para o número inteiro imediatamente inferior, nos restantes casos.
+
+> Alterado pelo/a Artigo 345.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 

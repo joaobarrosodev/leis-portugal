@@ -12,6 +12,8 @@
 
 5 - É aplicável à liquidação, cobrança e pagamento o disposto no presente Código, na lei geral tributária e no Código de Procedimento e Processo Tributário, com as devidas adaptações.
 
-> Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
+6 - Os produtos petrolíferos e energéticos suscetíveis de beneficiar da isenção prevista na alínea f) do n.º 1 do artigo 89.º do Código dos IEC que sejam utilizados em instalações abrangidas pelo sistema CELE que tenham optado pela exclusão voluntária prevista neste regime estão isentos do adicionamento previsto neste artigo.
 
-> Aditado pelo/a Artigo 8.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-01
+> Alterado pelo/a Artigo 345.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
+> Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

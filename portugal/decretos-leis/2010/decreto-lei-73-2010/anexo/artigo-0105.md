@@ -6,7 +6,9 @@ a) Elemento específico - (euro) 34;
 
 b) Elemento ad valorem - 42 %.
 
-2 - Os cigarros ficam sujeitos, no mínimo, a 75 % do montante do imposto que resulta da aplicação do disposto no n.º 5 do artigo 103.º
+2 - Os cigarros ficam sujeitos, no mínimo, a 78 % do montante do imposto que resulte da aplicação do disposto no n.º 5 do artigo 103.º
+
+> Alterado pelo/a Artigo 345.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 280.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
