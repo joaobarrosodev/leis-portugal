@@ -172,6 +172,8 @@
 
 [Artigo 72.º — (Perda do direito à pensão)](estatuto-da-aposentacao/artigo-0072.md)
 
+[Artigo 72.º-A — Estorno de valores pagos após o óbito](estatuto-da-aposentacao/artigo-0072-a.md)
+
 ### Capítulo V — Situação de aposentação
 
 [Artigo 73.º — (Passagem à aposentação)](estatuto-da-aposentacao/artigo-0073.md)
