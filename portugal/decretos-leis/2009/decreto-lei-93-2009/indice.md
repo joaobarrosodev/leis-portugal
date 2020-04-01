@@ -32,6 +32,8 @@
 
 [Artigo 11.º — Atribuição das verbas e financiamento](artigo-0011.md)
 
+[Artigo 11.º-A — Prazo de transferência ou entrega](artigo-0011-a.md)
+
 [Artigo 12.º — Comparticipação](artigo-0012.md)
 
 #### Secção III — Da gestão

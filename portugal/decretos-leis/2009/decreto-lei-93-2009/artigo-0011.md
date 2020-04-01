@@ -10,8 +10,10 @@ c) Pelo Instituto do Emprego e Formação Profissional, I. P., aos centros de em
 
 d) Pela Direcção-Geral de Inovação e Desenvolvimento Curricular, às estruturas da educação, quanto aos produtos de apoio indispensáveis ao acesso e à frequência do sistema educativo no âmbito da educação pré-escolar e do ensino básico e secundário.
 
-2 - O montante das verbas destinadas ao financiamento dos produtos de apoio é fixado, anualmente, por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças, da segurança social, da saúde e da educação.
+2 - O montante das verbas destinadas ao financiamento dos produtos de apoio é fixado, anualmente, até 31 de março, por despacho conjunto dos membros do Governo responsáveis pelas áreas das finanças, da segurança social, da saúde e da educação.
 
-3 - As entidades referidas no n.º 1 têm o prazo de 60 dias para comunicar o deferimento ou indeferimento do financiamento dos produtos de apoio abrangidos pelo presente decreto-lei.
+3 - O financiamento assumirá a forma de reembolso sempre que os produtos de apoio sejam previamente adquiridos de acordo com prescrição emitida por entidade prescritora, justificando a urgência da aquisição, bem como nos casos de reparação dos produtos de apoio.
+
+> Alterado pelo/a Artigo 391.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 320.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
