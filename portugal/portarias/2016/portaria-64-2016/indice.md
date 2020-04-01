@@ -54,6 +54,8 @@
 
 [Artigo 22.º — Modificação ou extinção da operação por iniciativa do beneficiário](anexo/artigo-0022.md)
 
+[Artigo 23.º — Norma Transitória](anexo/artigo-0023.md)
+
 [Anexo I](anexo-i/anexo.md)
 
 [Anexo II — Critério para avaliação de situação financeira pré-projeto](anexo-ii/anexo.md)
