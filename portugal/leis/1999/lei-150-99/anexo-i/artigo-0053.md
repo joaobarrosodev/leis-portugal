@@ -12,10 +12,12 @@ b) O valor das operações e dos actos realizados isentos de imposto, segundo a 
 
 c) O valor do imposto liquidado, segundo a verba aplicável da Tabela;
 
-d) O valor do imposto compensado.
+d) As alterações efetuadas através da apresentação da declaração prevista no n.º 3 do artigo 52.º-A.
 
 4 - As entidades que nos termos dos Códigos do IRC e do IRS não estejam obrigadas a possuir contabilidade organizada, bem como os serviços públicos, quando obrigados à liquidação e entrega do imposto nos cofres do Estado, devem possuir registos adequados ao cumprimento do disposto no n.º 3.
 
 5 - Os documentos de suporte aos registos referidos neste artigo e os documentos comprovativos do pagamento do imposto serão conservados em boa ordem durante o prazo de 10 anos.
+
+> Alterado pelo/a Artigo 343.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 287/2003 - Diário da República n.º 262/2003, Série I-A de 2003-11-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/287-2003-447325), em vigor a partir de 2004-01-01

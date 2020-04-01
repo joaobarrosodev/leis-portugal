@@ -16,7 +16,7 @@ f) Nas letras e livranças em branco, no momento em que possam ser preenchidas n
 
 g) Nas operações de crédito, no momento em que forem realizadas ou, se o crédito for utilizado sob a forma de conta corrente, descoberto bancário ou qualquer outro meio em que o prazo não seja determinado nem determinável, no último dia de cada mês;
 
-h) Nas operações realizadas por ou com intermediação de instituições de crédito, sociedades financeiras ou outras entidades a elas legalmente equiparadas, no momento da cobrança dos juros, prémios, comissões e outras contraprestações, considerando-se efectivamente cobrados, sem prejuízo do disposto no n.º 1 do artigo 51.º, os juros e comissões debitados em contas correntes à ordem de quem a eles tiver direito;
+h) Nas operações realizadas por ou com intermediação de instituições de crédito, sociedades financeiras ou outras entidades a elas legalmente equiparadas, no momento da cobrança dos juros, prémios, comissões e outras contraprestações, considerando-se efetivamente cobrados os juros e comissões debitados em contas correntes à ordem de quem a eles tiver direito;
 
 i)  (Revogada.)
 
@@ -49,6 +49,8 @@ w) Nas situações previstas na verba n.º 29 da Tabela Geral, no último dia do
 2 - Caso os prémios referidos na alínea t) do número anterior sejam pagos de forma fracionada, a obrigação tributária considera-se constituída no momento de cada pagamento, por referência à parte proporcional do imposto calculado nos termos da verba 11.4 da Tabela Geral sobre a totalidade do prémio.
 
 > Nota: [Artigo 206.º, Lei n.º 82-B/2014 - Diário da República n.º 252/2014, 1º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-b-2014-66016527) As alterações introduzidas pela presente lei aos artigos 5.º, 8.º, 23.º, 41.º, 42.º, 44.º e 60.º do Código do Imposto do Selo, aprovado pela Lei n.º 150/99, de 11 de setembro, apenas produzem efeitos a partir de 1 de abril de 2015.
+
+> Alterado pelo/a Artigo 343.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 210.º do/a [Lei n.º 42/2016 - Diário da República n.º 248/2016, Série I de 2016-12-28](https://diariodarepublica.pt/dr/detalhe/lei/42-2016-105637672), em vigor a partir de 2017-01-02, produz efeitos a partir de 2016-12-31
 

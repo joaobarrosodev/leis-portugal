@@ -194,9 +194,9 @@
 
 [Artigo 69.º — Envio pelo correio](anexo-i/artigo-0069.md)
 
-[Artigo 70.º-A — Desincentivo ao crédito ao consumo](anexo-i/artigo-0070-a.md)
-
 [Artigo 70.º — Direito de preferência](anexo-i/artigo-0070.md)
+
+[Artigo 70.º-A — Desincentivo ao crédito ao consumo](anexo-i/artigo-0070-a.md)
 
 [Anexo II — Tabela Geral do Imposto do Selo](anexo-ii/anexo.md)
 

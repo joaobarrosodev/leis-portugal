@@ -1,6 +1,8 @@
 ###### Artigo 70.º-A — Desincentivo ao crédito ao consumo
 
-Relativamente aos factos tributários ocorridos até 31 de dezembro de 2019, as taxas previstas nas verbas 17.2.1 a 17.2.4 são agravadas em 50 %
+Relativamente aos factos tributários ocorridos até 31 de dezembro de 2020, as taxas previstas nas verbas 17.2.1 a 17.2.4 são agravadas em 50 %, excluindo contratos já celebrados e em execução.
+
+> Alterado pelo/a Artigo 343.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 278.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
