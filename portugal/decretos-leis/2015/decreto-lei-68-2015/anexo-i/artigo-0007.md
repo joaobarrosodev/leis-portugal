@@ -27,3 +27,7 @@ k) Reclamações.
 2 - A participação nas apostas hípicas mútuas de base territorial implica a adesão às normas constantes do regulamento das apostas hípicas mútuas de base territorial.
 
 3 - No verso dos bilhetes de participação nas apostas hípicas mútuas de base territorial consta obrigatoriamente um extrato das normas essenciais do regulamento das apostas hípicas mútuas de base territorial.
+
+4 - A Santa Casa da Misericórdia de Lisboa pode explorar as apostas hípicas mútuas de base territorial em liquidez partilhada, nos termos que venham a ser estabelecidos no regulamento das apostas hípicas mútuas de base territorial.
+
+> Alterado pelo/a Artigo 379.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01

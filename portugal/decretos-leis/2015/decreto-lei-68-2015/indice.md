@@ -16,6 +16,8 @@
 
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Regime Jurídico da Exploração e Prática das Apostas Hípicas Mútuas de Base Territorial](anexo-i/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -46,7 +48,7 @@
 
 [Artigo 12.º — Prémios](anexo-i/artigo-0012.md)
 
-[Artigo 13.º — Receita bruta](anexo-i/artigo-0013.md)
+[Artigo 13.º — Receita](anexo-i/artigo-0013.md)
 
 [Artigo 14.º — Distribuição dos resultados líquidos de exploração](anexo-i/artigo-0014.md)
 

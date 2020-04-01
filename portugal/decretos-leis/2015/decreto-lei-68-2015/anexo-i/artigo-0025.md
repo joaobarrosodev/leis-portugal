@@ -25,3 +25,5 @@ Taxa = [15 % x (montante da receita bruta anual/(euro) 5 000 000,00)]
 9 - As certidões de dívida emitidas relativas ao não pagamento do IEJ constituem títulos executivos e a sua cobrança coerciva é feita pela Autoridade Tributária e Aduaneira, nos termos previstos no Código de Procedimento e de Processo Tributário (CPPT).
 
 10 - Em tudo o que não estiver especificamente regulado no presente decreto-lei, aplicam-se ao IEJ, com as devidas adaptações, as regras estabelecidas na Lei Geral Tributária e no CPPT.
+
+> Revogado pelo/a Artigo 379.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01

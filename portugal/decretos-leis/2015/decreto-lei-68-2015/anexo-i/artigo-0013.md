@@ -1,13 +1,17 @@
-###### Artigo 13.º — Receita bruta
+###### Artigo 13.º — Receita
 
-1 - A receita bruta é constituída pelo montante total das apostas hípicas mútuas de base territorial admitidas e não anuladas, deduzido do montante destinado a prémios.
+1 - A receita é constituída pelo montante total das apostas hípicas mútuas de base territorial admitidas e não anuladas.
 
 2 - Da receita apurada nos termos do número anterior são deduzidos:
 
-a) O montante correspondente a 2 % destinado à Santa Casa da Misericórdia de Lisboa;
+a) O montante correspondente ao Imposto do Selo;
 
-b) O montante correspondente a 1 %, até perfazer um montante máximo de (euro) 5 000 000,00, para constituição de um fundo destinado ao pagamento de prémios que resultem de reclamações procedentes, em conformidade com as normas regulamentares aplicáveis;
+b) O montante correspondente a 0,5 % destinado à Santa Casa da Misericórdia de Lisboa;
 
-c) O montante correspondente a 0,2 %, até perfazer um montante permanente de (euro) 2 000 000,00 para constituição de um fundo para renovação e manutenção de equipamento, material e programas.
+c) O montante correspondente a 0,1 %, até perfazer um montante máximo de 2 000 000 (euro), para constituição de um fundo destinado ao pagamento de prémios que resultem de reclamações procedentes, em conformidade com as normas regulamentares aplicáveis;
 
-3 - Os encargos com o início da exploração das apostas hípicas mútuas de base territorial são suportados pelo fundo de renovação de material e equipamento previsto no Decreto-Lei n.º 84/85, de 28 de março.
+d) O montante correspondente a 0,3 %, até perfazer um montante permanente de 5 000 000 (euro), para constituição de um fundo para renovação e manutenção de equipamento, material e programas.
+
+3 - Os encargos com o início da exploração das apostas hípicas mútuas de base territorial são suportados pelos fundos de renovação de material e equipamento previstos para os jogos sociais do Estado que os constituam.
+
+> Alterado pelo/a Artigo 379.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
