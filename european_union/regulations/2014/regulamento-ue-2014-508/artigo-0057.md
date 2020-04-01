@@ -8,7 +8,9 @@ b) Fenómenos climáticos adversos;
 
 c) Alterações súbitas da qualidade e da quantidade da água pelas quais o operador não seja responsável;
 
-d) Doenças na aquicultura, avaria ou destruição das instalações de produção, pelas quais o operador não seja responsável.
+d) Doenças na aquicultura, avaria ou destruição das instalações de produção, pelas quais o operador não seja responsável;
+
+e) crises de saúde pública.
 
 2. A ocorrência das circunstâncias referidas no n.º 1 na aquicultura deve ser oficialmente reconhecida como tal pelo Estado-Membro em causa.
 

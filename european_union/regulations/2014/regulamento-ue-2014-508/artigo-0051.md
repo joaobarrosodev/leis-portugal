@@ -8,6 +8,6 @@ b) A melhoria e o desenvolvimento das instalações e das infraestruturas de apo
 
 c) As medidas adotadas e executadas pelas autoridades competentes ao abrigo do artigo 9.º, n.º 1, da Diretiva 2009/147/CE ou do artigo 16.º, n.º 1, da Diretiva 92/43/CEE com o fim de evitar danos importantes para a aquicultura;
 
-d) As medidas adotadas e executadas pelas autoridades competentes na sequência da deteção de um aumento da mortalidade ou de doenças previstas no artigo 10.º da Diretiva 2006/88/CE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/ce95a031-c321-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0015)). Tais medidas podem abranger a adoção de planos de ação para proteção, restauração e gestão no setor marisqueiro, incluindo o apoio aos produtores de marisco para a manutenção de bancos naturais de marisco e bacias hidrográficas.
+d) As medidas adotadas e executadas pelas autoridades competentes na sequência da deteção de um aumento da mortalidade ou de doenças previstas no artigo 10.º da Diretiva 2006/88/CE do Conselho ([^15^](http://publications.europa.eu/resource/cellar/50b7d48c-83e7-11ea-bf12-01aa75ed71a1.0019.03/DOC_1#E0015)). Tais medidas podem abranger a adoção de planos de ação para proteção, restauração e gestão no setor marisqueiro, incluindo o apoio aos produtores de marisco para a manutenção de bancos naturais de marisco e bacias hidrográficas.
 
 2. Só podem beneficiar do apoio previsto no presente artigo os organismos de direito público ou os organismos privados aos quais o Estado-Membro tenha confiado as tarefas referidas no n.º 1.
