@@ -1,6 +1,6 @@
 ###### Artigo 63.º — Entrega de documentos
 
-1 - Sem prejuízo do disposto nos números seguintes, a ADSE, I. P., só pode pagar qualquer despesa mediante a apresentação dos originais do recibo e demais documentos relevantes devidamente preenchidos.
+1 - Sem prejuízo do disposto nos números seguintes, a ADSE, I. P., só pode pagar qualquer despesa mediante a apresentação dos originais da fatura, fatura-recibo ou fatura simplificada, com o número de identificação fiscal do beneficiário impresso, que cumpram as normas do Decreto-Lei n.º 102/2008, de 20 de junho, do Decreto-Lei n.º 28/2019, de 15 de fevereiro, e demais obrigações legais e documentos relevantes.
 
 2 - Não é permitido o pagamento mediante a apresentação de segundas vias dos documentos, salvo quando resulte inequivocamente de que não cabe qualquer responsabilidade ao beneficiário, caso em que se deve proceder de harmonia com a última parte do n.º 2 do artigo anterior.
 
@@ -13,5 +13,7 @@
 6 - São definidos pela ADSE, I. P., os demais procedimentos e formalidades relativos ao processamento dos reembolsos em regime livre.
 
 7 - A ADSE, I. P., pode celebrar protocolos ou contratos para promover a receção descentralizada dos documentos que suportam os pedidos de reembolso.
+
+> Alterado pelo/a Artigo 412.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 148.º do/a [Decreto-Lei n.º 33/2018 - Diário da República n.º 93/2018, Série I de 2018-05-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/33-2018-115312061), em vigor a partir de 2018-05-16

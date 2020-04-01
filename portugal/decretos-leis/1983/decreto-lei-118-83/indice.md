@@ -166,7 +166,7 @@
 
 [Artigo 56.º — (Manutenção de direitos)](artigo-0056.md)
 
-[Artigo 57.º — (Pagamento das comparticipações)](artigo-0057.md)
+[Artigo 57.º — Pagamento das comparticipações](artigo-0057.md)
 
 [Artigo 58.º — (Inspecção médica)](artigo-0058.md)
 
@@ -174,7 +174,7 @@
 
 [Artigo 60.º — (Prescrição)](artigo-0060.md)
 
-[Artigo 61.º — (Desdobramento de recibos)](artigo-0061.md)
+[Artigo 61.º — Documentos de despesa](artigo-0061.md)
 
 [Artigo 62.º — (Prazo de entrega de documentos)](artigo-0062.md)
 

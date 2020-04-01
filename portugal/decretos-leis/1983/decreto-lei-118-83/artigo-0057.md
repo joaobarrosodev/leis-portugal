@@ -1,4 +1,4 @@
-###### Artigo 57.º — (Pagamento das comparticipações)
+###### Artigo 57.º — Pagamento das comparticipações
 
 1 - As comparticipações devidas aos beneficiários ou a quaisquer outras entidades serão sempre, em todo o caso, pagas em moeda nacional.
 
@@ -6,6 +6,8 @@
 
 3 - Exceptuam-se dos números anteriores os casos em que haja acordos ou convenções que disponham em contrário.
 
-4 - As comparticipações devidas por cuidados de saúde prestados no estrangeiro serão calculadas com base no câmbio oficial reportado à data do recibo correspondente.
+4 - As comparticipações devidas por cuidados de saúde prestados no estrangeiro são calculadas com base no câmbio oficial reportado à data da fatura, fatura-recibo ou fatura simplificada correspondente.
 
 5 - Sempre que um beneficiário reclame um benefício que conste nos registos da ADSE já ter sido pago, a emissão de uma nova ordem de pagamento só será viável após os serviços se certificarem de que a importância não foi recebida
+
+> Alterado pelo/a Artigo 412.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436)
