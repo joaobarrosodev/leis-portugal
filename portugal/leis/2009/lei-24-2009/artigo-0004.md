@@ -4,7 +4,7 @@
 
 a) Seis pessoas de reconhecido mérito que assegurem especial qualificação na reflexão ética suscitada pelas ciências da vida, eleitas pela Assembleia da República segundo o método da média mais alta de Hondt, recaindo ainda a eleição em seis suplentes;
 
-b) Nove pessoas de reconhecido mérito que assegurem especial qualificação no domínio das questões da bioética, designadas pela Ordem dos Médicos, pela Ordem dos Enfermeiros, pela Ordem dos Biólogos, pela Ordem dos Farmacêuticos, pela Ordem dos Advogados, pelo Conselho de Reitores das Universidades Portuguesas, pela Academia das Ciências de Lisboa, pelo conselho médico-legal do Instituto Nacional de Medicina Legal, ouvido o respetivo conselho técnico-científico, e pela Fundação para a Ciência e Tecnologia, I. P.;
+b) Dez pessoas de reconhecido mérito que assegurem especial qualificação no domínio das questões da bioética, designadas pela Ordem dos Médicos, pela Ordem dos Enfermeiros, pela Ordem dos Psicólogos Portugueses, pela Ordem dos Biólogos, pela Ordem dos Farmacêuticos, pela Ordem dos Advogados, pelo Conselho de Reitores das Universidades Portuguesas, pela Academia das Ciências de Lisboa, pelo conselho médico-legal do Instituto Nacional de Medicina Legal, ouvido o respetivo conselho técnico-científico, e pela Fundação para a Ciência e a Tecnologia, I. P.;
 
 c) Três pessoas de reconhecido mérito científico nas áreas da biologia, da medicina ou da saúde em geral e das ciências da vida e duas pessoas de reconhecido mérito científico nas áreas do direito, da sociologia ou da filosofia, todas designadas por resolução do Conselho de Ministros.
 
@@ -15,5 +15,7 @@ c) Três pessoas de reconhecido mérito científico nas áreas da biologia, da m
 4 - O CNECV elege, de entre os seus membros, um presidente e um vice-presidente, competindo a este substituir o presidente nas suas ausências e impedimentos.
 
 5 - Os membros do CNECV são independentes no exercício das suas funções, não representando as entidades que os elegeram ou designaram.
+
+> Alterado pelo/a Artigo 393.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 19/2015 - Diário da República n.º 46/2015, Série I de 2015-03-06](https://diariodarepublica.pt/dr/detalhe/lei/19-2015-66674040), em vigor a partir de 2015-03-11
