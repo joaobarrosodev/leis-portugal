@@ -34,9 +34,13 @@ m) Greve e lock-out.
 
 4 - Para efeitos da aplicação do regime previsto no Código do Trabalho ao vínculo de emprego público, as referências a empregador e empresa ou estabelecimento, consideram-se feitas a empregador público e órgão ou serviço, respetivamente.
 
-5 - O regime do Código do Trabalho e legislação complementar, em matéria de acidentes de trabalho e doenças profissionais, é aplicável aos trabalhadores que exercem funções públicas nas entidades referidas nas alíneas b) e c) do n.º 1 do artigo 2.º
+5 - O regime do Código do Trabalho e legislação complementar, em matéria de acidentes de trabalho e doenças profissionais, é aplicável aos trabalhadores que exercem funções públicas nas entidades referidas nas alíneas b) e c) do n.º 1 do artigo 2.º, com exceção do pessoal integrado no Regime de Proteção Social Convergente (RPSC) aos quais é aplicável o Decreto-Lei n.º 503/99, de 20 de novembro.
 
 6 - Para efeitos de fiscalização do cumprimento da legislação relativa à segurança e saúde no trabalho, é aplicável o regime das contraordenações laborais previsto no Código do Trabalho e legislação complementar, com as adaptações constantes do título IV da parte I da presente lei.
+
+> Nota: [Artigo 406.º, Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436) Esta alteração é aplicável a todos os processos que se encontrem pendentes à data da entrada em vigor da presente lei
+
+> Alterado pelo/a Artigo 406.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 79/2019 - Diário da República n.º 167/2019, Série I de 2019-09-02](https://diariodarepublica.pt/dr/detalhe/lei/79-2019-124346830), em vigor a partir de 2019-10-01
 
