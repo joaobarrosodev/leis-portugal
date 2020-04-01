@@ -31,3 +31,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-28 | REGULAMENTO (UE) 2017/1237 DA COMISSÃO de 7 de julho de 2017 |
 | 2018-03-19 | REGULAMENTO (UE) 2018/290 |
 | 2019-11-28 | REGULAMENTO (UE) 2019/1870 |
+| 2020-04-01 | REGULAMENTO (UE) 2019/1901 |
