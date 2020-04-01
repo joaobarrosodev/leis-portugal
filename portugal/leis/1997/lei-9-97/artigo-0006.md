@@ -16,8 +16,10 @@ f) Direito de antena na rádio e televisão, em termos a regulamentar;
 
 g) Isenção do pagamento de custas, preparos e de imposto do selo;
 
-h) Benefícios fiscais e emolumentares legalmente atribuídos às pessoas colectivas de utilidade pública;
+h) (Revogada);
 
 i) Apoio do Estado, através da administração central, regional e local, para a prossecução dos seus fins, em termos a regulamentar.
 
 2 - As demais associações de família gozam dos direitos definidos nas alíneas e), g), h) e i) do número anterior.
+
+> Alterado pelo/a Artigo 386.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
