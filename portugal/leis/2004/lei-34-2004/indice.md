@@ -30,6 +30,8 @@
 
 [Artigo 8.º-B — Prova da insuficiência económica](artigo-0008-b.md)
 
+[Artigo 8.º-C — Vítimas de violência doméstica](artigo-0008-c.md)
+
 [Artigo 9.º — Isenções](artigo-0009.md)
 
 [Artigo 10.º — Cancelamento da protecção jurídica](artigo-0010.md)
