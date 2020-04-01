@@ -268,7 +268,7 @@
 
 > Aditado pelo/a Artigo 83.º do/a [Lei n.º 53-A/2006 - Diário da República n.º 249/2006, 1º Suplemento, Série I de 2006-12-29](https://diariodarepublica.pt/dr/detalhe/lei/53-a-2006-197511), em vigor a partir de 2007-01-01
 
-[Artigo 60.º — Reorganização de empresas em resultado de operações de restruturação ou de acordos de cooperaçã](anexo/artigo-0060.md)
+[Artigo 60.º — Reorganização de entidades em resultado de operações de restruturação ou de acordos de cooperação](anexo/artigo-0060.md)
 
 ### Capítulo X — Benefícios fiscais relativos ao mecenato
 
@@ -340,7 +340,7 @@
 
 [Artigo 70.º — Medidas de apoio ao transporte rodoviário de passageiros e de mercadorias](anexo/artigo-0070.md)
 
-[Artigo 71.º — Incentivos à reabilitação urbana](anexo/artigo-0071.md)
+[Artigo 71.º — Incentivos à reabilitação urbana e ao arrendamento habitacional a custos acessíveis](anexo/artigo-0071.md)
 
 [Artigo 72.º — Pequenos investidores](anexo/artigo-0072.md)
 

@@ -1,6 +1,6 @@
 ###### Artigo 41.º-B — Benefícios fiscais aplicáveis aos territórios do Interior e às Regiões Autónomas
 
-1 - Às empresas que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial, industrial ou de prestação de serviços em territórios do interior, que sejam qualificados como micro, pequena ou média empresa, nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, alterado pelo Decreto-Lei n.º 143/2009, de 16 de junho, é aplicável a taxa de IRC de 12,5 % aos primeiros (euro) 15 000 de matéria coletável.
+1 - Às empresas que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial, industrial ou de prestação de serviços em territórios do interior, que sejam qualificadas como micro, pequenas ou médias empresas, nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, é aplicável a taxa de IRC de 12,5 % aos primeiros 25 000 (euro) de matéria coletável.
 
 2 - São condições para usufruir dos benefícios fiscais previstos no número anterior:
 
@@ -29,6 +29,8 @@ d) A determinação do lucro tributável ser efetuada com recurso a métodos dir
 a) No prazo previsto no n.º 6 do artigo 58.º-A do Código do IRS, os membros do agregado familiar que frequentam estabelecimentos de ensino situados em território do Interior ou das Regiões Autónomas e o valor total das respetivas despesas suportadas;
 
 b) As faturas ou outro documento que sejam relativas a arrendamento de que resulte a transferência da residência permanente para um território do Interior.
+
+> Alterado pelo/a Artigo 355.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 291.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
