@@ -50,6 +50,8 @@ j) Investimentos em sistemas aquícolas fechados em que os produtos aquícolas s
 
 k) Investimentos que reduzam substancialmente o impacto das empresas aquícolas na utilização e na qualidade da água, especialmente reduzindo a quantidade de água, de produtos químicos, de antibióticos e de outros medicamentos utilizados ou melhorando a qualidade da água de saída, inclusive através da utilização de sistemas aquícolas multitróficos ou de decantação.
 
+l) Melhoria da segurança, da higiene, da saúde e das condições de trabalho.
+
 4 - Os serviços de aconselhamento referidos no n.º 2 abrangem:
 
 a) As necessidades de gestão que permitam cumprir a legislação ambiental nacional e da União Europeia, bem como as exigências em matéria de ordenamento do espaço marítimo;
@@ -61,6 +63,8 @@ c) As necessidades de gestão que permitam cumprir a legislação nacional e da 
 d) As normas de saúde e de segurança previstas na legislação nacional e da União Europeia;
 
 e) As estratégias de comercialização e empresariais.
+
+> Alterado pelo/a Artigo 5.º do/a [Portaria n.º 82-B/2020 - Diário da República n.º 64/2020, 1º Suplemento, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/portaria/82-b-2020-130954770), em vigor a partir de 2020-04-01, produz efeitos a partir de 2020-03-18
 
 > Alterado pelo/a Artigo 5.º do/a [Portaria n.º 400/2019 - Diário da República n.º 231/2019, Série I de 2019-12-02](https://diariodarepublica.pt/dr/detalhe/portaria/400-2019-126774995), em vigor a partir de 2019-12-03, produz efeitos a partir de 2016-08-05
 
