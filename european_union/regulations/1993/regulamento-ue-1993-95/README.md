@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1993-01-22 | Regulamento (CEE) nº 95/93 do Conselho, de 18 de Janeiro de 1993 |
 | 2005-07-30 | REGULAMENTO (CE) N. o 894/2002 e mais 2 atos |
 | 2009-06-30 | REGULAMENTO (CE) N. o 545/2009 |
+| 2020-04-01 | REGULAMENTO (UE) 2020/459 |
