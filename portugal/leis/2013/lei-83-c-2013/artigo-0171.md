@@ -88,7 +88,7 @@ aa) ...
 
 3 - As prestações a que se referem as alíneas l), q), u), v) e z) do número anterior estão sujeitas a incidência contributiva, nos mesmos termos previstos no Código do Imposto sobre o Rendimento das Pessoas Singulares.
 
-4 - ...
+4 - Para as prestações a que se referem as alíneas p), q), v) e z) do n.º 2, o limite legal previsto pode ser acrescido até 50 %, desde que o acréscimo resulte de aplicação, de forma geral por parte da entidade empregadora, de instrumento de regulação coletiva de trabalho.
 
 5 - ...
 
@@ -349,3 +349,5 @@ Constitui base de incidência contributiva a compensação paga pelas associaç�
 3 - É aditada ao capítulo ii do título i da parte ii do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela Lei n.º 110/2009, de 16 de setembro, a subsecção ii-A com a epígrafe «Trabalhadores que exercem funções sindicais», que compreende os artigos 115.º-A e 115.º-B.
 
 4 - São revogados os n.os 2 do artigo 41.º e 3 do artigo 66.º, o artigo 67.º e os n.os 2 do artigo 99.º, 5 do artigo 145.º, 4 do artigo 150.º, 2 do artigo 151.º, 3 do artigo 157.º, 6 e 7 do artigo 163.º e 1 e 2 do artigo 276.º do Código dos Regimes Contributivos do Sistema Previdencial de Segurança Social, aprovado pela Lei n.º 110/2009, de 16 de setembro.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2014 - Diário da República n.º 38/2014, Série I de 2014-02-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2014-572633), produz efeitos a partir de 2014-01-01

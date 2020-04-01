@@ -611,3 +611,7 @@
 [Artigo 259.º — Norma revogatória](artigo-0259.md)
 
 [Artigo 260.º — Entrada em vigor](artigo-0260.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo — Mapa de alterações e transferências orçamentais](anexo/anexo.md)

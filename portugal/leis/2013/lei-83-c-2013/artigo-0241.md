@@ -10,7 +10,7 @@ i) Um regime fiscal neutro, passando a tributação para a esfera dos investidor
 
 ii) Imposição de uma distribuição anual mínima, consoante o tipo de organismo de investimento coletivo, até 90 % dos resultados; e
 
-iii) Criação de uma verba no âmbito da Tabela Geral do Imposto do Selo, e ou de uma tributação autónoma em sede de IRC, correspondente a uma percentagem fixa, entre os 0,01 % e os 0,2 %, sobre o valor líquido dos ativos;
+iii) Criação de uma verba no âmbito da tabela geral do imposto do selo, e ou de uma tributação autónoma em sede de IRC, correspondente a uma percentagem fixa, entre os 0,01 % e os 0,2 %, sobre o valor líquido dos ativos, e ou tributação em sede de IRC à taxa legal em vigor, sobre 1 % do resultado líquido auferido pelo organismo de investimento coletivo;
 
 b) Rever o regime de tributação na esfera dos investidores residentes e não residentes quanto aos factos tributáveis relevantes em sede de IRS e IRC, nomeadamente quanto:
 
@@ -41,3 +41,5 @@ iv) Consequências legais do não cumprimento do regime; e
 v) Responsabilidade solidária das entidades gestoras;
 
 f) Adaptar o regime fiscal de outros organismos de investimento coletivo que apliquem subsidiariamente o regime fiscal atualmente previsto nos artigos 22.º e seguintes do EBF.
+
+> Retificado pelo/a [Declaração de Retificação n.º 11/2014 - Diário da República n.º 38/2014, Série I de 2014-02-24](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-2014-572633), produz efeitos a partir de 2014-01-01
