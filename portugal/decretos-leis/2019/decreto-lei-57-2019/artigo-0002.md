@@ -30,8 +30,10 @@ m) A autorização da realização de fogueiras e do lançamento e queima de art
 
 2 - As competências previstas nas alíneas d), g), h), j), k) e m) do número anterior são exercidas pelas freguesias nos termos das disposições constantes dos respetivos regulamentos municipais.
 
-3 - A assembleia municipal, sob proposta da câmara municipal, pode deliberar manter no âmbito de intervenção do município as competências referidas no número anterior, no todo ou em parte, que se revelem indispensáveis para a gestão direta pelo município e tenham natureza estruturante para o município ou para a execução de missões de interesse geral e comum a toda ou a uma parte significativa do município.
+3 - A assembleia municipal, sob proposta da câmara municipal, pode deliberar manter no âmbito de intervenção do município as competências referidas no n.º 1, no todo ou em parte, que se revelem indispensáveis para a gestão direta pelo município e tenham natureza estruturante para o município ou para a execução de missões de interesse geral e comum a toda ou a uma parte significativa do município.
 
 4 - No caso referido no número anterior, a proposta da câmara municipal apresentada à assembleia municipal é acompanhada do parecer de cada uma das juntas de freguesia em causa, as quais têm 10 dias úteis para se pronunciar após a notificação efetuada para esse efeito pela câmara municipal.
 
 5 - Sem prejuízo do disposto no n.º 3, consideram-se feitas às freguesias as referências efetuadas aos municípios nos diplomas legais que regulam o exercício das competências transferidas no âmbito do presente decreto-lei.
+
+> Retificado pelo/a [Declaração de Retificação n.º 21/2019 - Diário da República n.º 94/2019, Série I de 2019-05-16](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/21-2019-122317424), em vigor a partir de 2019-05-01
