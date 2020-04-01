@@ -10,4 +10,8 @@ b) A sua apreciação tenha por base as mesmas circunstâncias de facto ou o mes
 
 3 - Quando forem cumulados pedidos para cuja apreciação sejam territorialmente competentes diversos tribunais, o autor pode escolher qualquer deles para a propositura da ação, mas se a cumulação disser respeito a pedidos entre os quais haja uma relação de dependência ou de subsidiariedade, a ação deve ser proposta no tribunal competente para apreciar o pedido principal.
 
+4 - Ao processo impugnatório é igualmente aplicável o disposto no artigo 57.º do Código de Processo nos Tribunais Administrativos.
+
+> Alterado pelo/a Artigo 363.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
