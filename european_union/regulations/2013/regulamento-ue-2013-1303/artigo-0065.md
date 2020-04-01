@@ -46,4 +46,6 @@ As regras específicas dos Fundos para o FEAMP podem derrogar o primeiro parágr
 
 10. Em derrogação do n.º 9, as disposições específicas sobre a data de início da elegibilidade podem ser estabelecidos no Regulamento FEADER.
 
+Em derrogação do n.º 9, as despesas relativas a ações destinadas a promover o reforço da capacidade de resposta a situações de crise no contexto do surto de COVID-19 são elegíveis a partir de 1 de fevereiro de 2020.
+
 11. Uma operação pode receber apoio de um ou vários FEEI ou de um ou vários programas e de outros instrumentos da União, desde que a despesa declarada no pedido de pagamento para um dos FEEI não seja declarada para apoio de outro Fundo ou instrumento da União, nem para apoio do mesmo Fundo no âmbito de outro programa. O montante das despesas a inscrever no pedido de pagamento de um FEEI pode ser calculado para cada FEEI e para o programa ou programas em causa numa base proporcional de acordo com o documento que indica as condições de apoio.
