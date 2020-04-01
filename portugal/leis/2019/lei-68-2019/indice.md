@@ -721,3 +721,15 @@
 [Artigo 286.º — Norma revogatória](artigo-0286.md)
 
 [Artigo 287.º — Entrada em vigor](artigo-0287.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — (a que se referem o n.º 1 do artigo 65.º e o n.º 1 do artigo 88.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se referem os n.os 1 e 3 do artigo 129.º e o n.º 3 do artigo 139.º)](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o n.º 2 do artigo 130.º)](anexo-iii/anexo.md)
+
+[Anexo IV — (a que se refere o n.º 1 do artigo 189.º)](anexo-iv/anexo.md)
+
+[Anexo V — (a que se refere o n.º 1 do artigo 190.º)](anexo-v/anexo.md)
