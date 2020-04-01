@@ -6,7 +6,7 @@ O FEDER apoia as seguintes prioridades de investimento no âmbito dos objetivos 
 
 a) O reforço da infraestrutura de investigação e inovação (I&I) e da capacidade de desenvolvimento da excelência na I&I, e a promoção de centros de competência, nomeadamente os de interesse europeu;
 
-b) A promoção do investimento das empresas na I&D, o desenvolvimento de ligações e sinergias entre empresas, centros de investigação e desenvolvimento e o setor do ensino superior, em especial a promoção do investimento no desenvolvimento de produtos e serviços, na transferência de tecnologia, na inovação social, na ecoinovação, em aplicações de interesse público, no estímulo da procura, em redes, *clusters* e na inovação aberta através de especialização inteligente, e o apoio à investigação tecnológica e aplicada, linhas-piloto, ações de validação precoce dos produtos, capacidades avançadas de produção e primeira produção, em especial no que toca às tecnologias facilitadoras essenciais, e à difusão de tecnologias de interesse geral;
+b) A promoção do investimento das empresas na I&I, o desenvolvimento de ligações e sinergias entre empresas, centros de investigação e desenvolvimento e o setor do ensino superior, em especial a promoção do investimento no desenvolvimento de produtos e serviços, na transferência de tecnologia, na inovação social, na ecoinovação, em aplicações de interesse público, no estímulo da procura, em redes, *clusters* e na inovação aberta através de especialização inteligente, e o apoio à investigação tecnológica e aplicada, linhas-piloto, ações de validação precoce dos produtos, capacidades avançadas de produção e primeira produção, em especial no que toca às tecnologias facilitadoras essenciais e à difusão de tecnologias de interesse geral, bem como o fomento do investimento necessário para reforçar as capacidades de resposta a situações de crise nos serviços de saúde;
 
 2) Melhoria do acesso às TIC, bem como a sua utilização e a sua qualidade mediante:
 
@@ -82,7 +82,7 @@ a) A concessão de apoio ao desenvolvimento dos viveiros de empresas e o apoio �
 
 b) A concessão de apoio ao crescimento propício ao emprego através do desenvolvimento do potencial endógeno como parte integrante de uma estratégia territorial para zonas específicas, incluindo a conversão de regiões industriais em declínio e desenvolvimento de determinados recursos naturais e culturais e da sua acessibilidade;
 
-c) A concessão de apoio às iniciativas locais de desenvolvimento e ajuda às estruturas que prestam serviços de proximidade para criar emprego, sempre que essas medidas não se enquadrem no âmbito de aplicação do Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/4e4071b2-b58a-4a98-8a49-279d7d40e056.0016.02/DOC_1#E0001));
+c) A concessão de apoio às iniciativas locais de desenvolvimento e ajuda às estruturas que prestam serviços de proximidade para criar emprego, sempre que essas medidas não se enquadrem no âmbito de aplicação do Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cb5d17fa-7e3a-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0001));
 
 d) Investimento na infraestrutura dos serviços de emprego;
 

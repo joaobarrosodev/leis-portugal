@@ -56,6 +56,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/4e4071b2-b58a-4a98-8a49-279d7d40e056.0016.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Social Europeu e que revoga o Regulamento (CE) n.º 1081/1999 do Conselho (Ver página 470 do presente Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/cb5d17fa-7e3a-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Social Europeu e que revoga o Regulamento (CE) n.º 1081/1999 do Conselho (Ver página 470 do presente Jornal Oficial).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/4e4071b2-b58a-4a98-8a49-279d7d40e056.0016.02/DOC_1#src.E0002)) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições específicas para o apoio do Fundo Europeu de Desenvolvimento Regional ao objetivo de cooperação territorial europeia (Ver página 259 do presente Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/cb5d17fa-7e3a-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições específicas para o apoio do Fundo Europeu de Desenvolvimento Regional ao objetivo de cooperação territorial europeia (Ver página 259 do presente Jornal Oficial).

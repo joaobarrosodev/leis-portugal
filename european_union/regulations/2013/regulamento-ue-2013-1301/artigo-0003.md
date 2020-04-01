@@ -16,6 +16,8 @@ f) A criação de redes, a cooperação e o intercâmbio de experiências entre 
 
 O investimento em infraestruturas culturais e de turismo sustentável a que se refere o primeiro parágrafo, alínea e), do presente número deve ser considerado de pequena escala e elegível para apoio, se a contribuição do FEDER para o funcionamento não for superior a 10 000 000 EUR. Esse limite máximo aumenta para 20 000 000 EUR caso a infraestrutura seja considerada património cultural na aceção do artigo 1.º da Convenção da UNESCO, de 1972, para a Proteção do Património Mundial, Cultural e Natural.
 
+Além disso, o FEDER pode apoiar o financiamento de fundo de maneio das PME, se necessário como medida temporária para dar uma resposta eficaz a uma crise de saúde pública.
+
 2. No âmbito do objetivo da cooperação territorial europeia, o FEDER pode igualmente apoiar a partilha de instalações e recursos humanos, e todos os tipos de infraestruturas transfronteiriças em todas as regiões.
 
 3. O FEDER não apoia:
