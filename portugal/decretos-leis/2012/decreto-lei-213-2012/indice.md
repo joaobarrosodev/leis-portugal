@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Acordos de regularização voluntária de dívida](artigo-0002.md)
 
-[Artigo 2.º-A — Acordos de regularização voluntária de contribuições de entidades contratantes](artigo-0002-a.md)
+[Artigo 2.º-A — Acordos de regularização voluntária de contribuições](artigo-0002-a.md)
 
 [Artigo 3.º — Condições de acesso](artigo-0003.md)
 
