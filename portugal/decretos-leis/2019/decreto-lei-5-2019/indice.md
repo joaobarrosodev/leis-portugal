@@ -26,6 +26,8 @@
 
 [Artigo 8.º — Entrada em vigor](artigo-0008.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — [a que se referem o n.º 3 do artigo 3.º, o n.º 1 do artigo 4.º e a alínea a) do n.º 4 do artigo 5.º]](anexo/anexo.md)
 
 [Anexo I — Relação das Faturas/notas de débito](anexo-i/anexo.md)

@@ -6,9 +6,9 @@
 
 a) Deliberação favorável dos órgãos autárquicos competentes no que respeita à celebração do Acordo;
 
-b) Submissão de versão assinada do presente Acordo à fiscalização prévia do Tribunal de Contas até 31 de março de 2019;
+b) Revogada;
 
-c) Concessão de visto pelo Tribunal de Contas, nos termos legalmente previstos, até 31 de maio de 2019, exceto se forem suscitadas dúvidas de legalidade, nos termos e para os efeitos do artigo 84.º da Lei n.º 98/97, de 26 de agosto, na sua redação atual.
+c) Revogada;
 
 3 - O prazo de vigência dos Acordos de Regularização de Dívida não pode exceder a duração de 25 anos.
 
@@ -24,8 +24,10 @@ c) Concessão de visto pelo Tribunal de Contas, nos termos legalmente previstos,
 
 9 - Em caso de cessão de créditos, nos termos previstos no artigo seguinte, a taxa de juro global pode ser revista e calculada nos termos e condições a definir pelo cessionário, desde que, na data de produção de efeitos da cessão, dessa revisão não resulte uma taxa de juro a pagar pela Entidade Utilizadora superior àquela que se encontrava em vigor nessa data.
 
-10 - As Entidades Utilizadoras devem submeter a minuta de Acordo de Regularização de Dívida a aprovação pelo órgão competente da Entidade Utilizadora relevante e o Acordo de Regularização de Dívida, devidamente assinado pelas partes, a fiscalização prévia do Tribunal de Contas, até 31 de março de 2019.
+10 - (Revogado);
 
-11 - Nos casos previstos na lei orçamental, a minuta do Acordo de Regularização de Dívida deve ser acompanhada do despacho dos membros do Governo responsáveis pelas áreas das finanças, das autarquias locais e do ambiente.
+11 - (Revogado);
 
 12 - O prejuízo que decorrer para as Entidades Gestoras da redução prevista no n.º 5 é computado como encargo para efeitos de contabilização do desvio de recuperação de gastos das Entidades Gestoras.
+
+> Alterado pelo/a Artigo 128.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
