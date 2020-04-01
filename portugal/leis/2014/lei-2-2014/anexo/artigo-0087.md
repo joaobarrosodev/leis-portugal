@@ -2,7 +2,7 @@
 
 1 - A taxa do IRC é de 21 %, exceto nos casos previstos nos números seguintes.
 
-2 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial que sejam qualificados como pequena ou média empresa, nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, a taxa de IRC aplicável aos primeiros (euro) 15 000 de matéria coletável é de 17 %, aplicando-se a taxa prevista no número anterior ao excedente.
+2 - No caso de sujeitos passivos que exerçam, diretamente e a título principal, uma atividade económica de natureza agrícola, comercial ou industrial, que sejam qualificados como pequena ou média empresa, nos termos previstos no anexo ao Decreto-Lei n.º 372/2007, de 6 de novembro, a taxa de IRC aplicável aos primeiros 25 000 (euro) de matéria coletável é de 17 %, aplicando-se a taxa prevista no número anterior ao excedente.
 
 3 - A aplicação da taxa prevista no número anterior está sujeita às regras europeias aplicáveis em matéria de auxílios de minimis.
 
@@ -31,6 +31,8 @@ i) Rendimentos de capitais, tal como definidos no artigo 5.º do Código do IRS,
 6 - (Revogado.)
 
 7 - (Revogado.)
+
+> Alterado pelo/a Artigo 335.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 133.º do/a [Lei n.º 7-A/2016 - Diário da República n.º 62/2016, 1º Suplemento, Série I de 2016-03-30](https://diariodarepublica.pt/dr/detalhe/lei/7-a-2016-73958532), em vigor a partir de 2016-03-31
 

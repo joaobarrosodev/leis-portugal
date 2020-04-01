@@ -14,7 +14,9 @@ e) 0,95 dos rendimentos provenientes de contratos que tenham por objeto a cessã
 
 f) 1,00 do valor de aquisição dos incrementos patrimoniais obtidos a título gratuito determinado nos termos do n.º 2 do artigo 21.º
 
-g) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento.
+g) 0,50 dos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento, localizados em área de contenção;
+
+h) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local na modalidade de moradia ou apartamento não previstos na alínea anterior.
 
 2 - (Revogado).
 
@@ -35,6 +37,8 @@ g) 0,35 dos rendimentos da exploração de estabelecimentos de alojamento local 
 10 - Em caso de correção aos valores de base contabilística utilizados para o apuramento da matéria coletável nos termos do n.º 1 por recurso a métodos indiretos, de acordo com o artigo 90.º da Lei Geral Tributária, é aplicável, com as necessárias adaptações, o disposto nos artigos 57.º a 62.º
 
 11 - Quando o sujeito passivo tenha beneficiado da aplicação do regime previsto no artigo 48.º, não sendo concretizado o reinvestimento até ao fim do 2.º período de tributação seguinte ao da realização, acresce à matéria coletável desse período de tributação a diferença ou a parte proporcional da diferença prevista no n.º 1 daquele artigo não incluída no lucro tributável majorada em 15 %.
+
+> Alterado pelo/a Artigo 335.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 265.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 

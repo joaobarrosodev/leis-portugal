@@ -180,9 +180,11 @@
 
 [Artigo 50.º — Empresas de seguros](anexo/artigo-0050.md)
 
-##### Subsecção VIII-A — Rendimentos de patentes e outros direitos de propriedade industrial
+##### Subsecção VIII-A — Rendimentos de direitos de autor e de direitos de propriedade industrial
 
-[Artigo 50.º-A — Rendimentos de patentes e outros direitos de propriedade industrial](anexo/artigo-0050-a.md)
+> Alterado pelo/a Artigo 335.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
+[Artigo 50.º-A — Rendimentos de direitos de autor e de direitos de propriedade industrial](anexo/artigo-0050-a.md)
 
 ##### Subsecção IX — Dedução de lucros e reservas distribuídos e de mais e menos-valias realizadas com a transmissão onerosa de partes sociais
 
