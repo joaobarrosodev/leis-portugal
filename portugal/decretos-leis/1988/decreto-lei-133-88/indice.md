@@ -14,7 +14,7 @@
 
 [Artigo 4.º-A — Comunicações e prazos](artigo-0004-a.md)
 
-[Artigo 4.º-B — Estorno de valores pagos após o óbito do beneficiário](artigo-0004-b.md)
+[Artigo 4.º-B — Estorno de valores indevidamente pagos](artigo-0004-b.md)
 
 [Artigo 5.º — Procedimento administrativo](artigo-0005.md)
 
