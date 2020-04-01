@@ -54,7 +54,11 @@
 
 [Artigo 18.º — Derrama](artigo-0018.md)
 
+[Artigo 18.º-A — Repartição da receita de IMI](artigo-0018-a.md)
+
 [Artigo 19.º — Informação a transmitir pela Autoridade Tributária e Aduaneira aos municípios](artigo-0019.md)
+
+[Artigo 19.º-A — Faseamento da retenção das transferências de receita aos municípios](artigo-0019-a.md)
 
 [Artigo 20.º — Taxas dos municípios](artigo-0020.md)
 

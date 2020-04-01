@@ -46,7 +46,7 @@ c) 'Tratamento de resíduos', qualquer atividade de exploração e gestão de re
 
 16 - Quando seja aplicável o regime especial de tributação dos grupos de sociedades, a derrama incide sobre o lucro tributável individual de cada uma das sociedades do grupo, sem prejuízo do disposto no artigo 115.º do Código do IRC.
 
-17 - A deliberação a que se refere o n.º 1 deve ser comunicada por via eletrónica pela câmara municipal à AT até ao dia 30 de novembro do respetivo período de tributação por parte dos serviços competentes do Estado.
+17 - A deliberação a que se refere o n.º 1 deve ser comunicada por via eletrónica pela câmara municipal à AT até ao dia 31 de dezembro do respetivo período de tributação por parte dos serviços competentes do Estado.
 
 18 - Se a comunicação a que se refere o número anterior for remetida para além do prazo nele estabelecido, a liquidação e cobrança da derrama são efetuadas com base na taxa e benefícios fiscais que estiverem em vigor naquela data.
 
@@ -71,6 +71,8 @@ c) Criação de emprego no município.
 25 - Os benefícios fiscais previstos nos números anteriores estão sujeitos às regras europeias aplicáveis em matéria de auxílios de minimis.
 
 26 - Em caso de liquidação de sociedades a que seja aplicável o regime previsto no artigo 79.º do Código do IRC, a taxa de derrama a aplicar a todo o período de liquidação é a vigente em 31 de dezembro do período anterior ao da cessação de atividade.
+
+> Alterado pelo/a Artigo 365.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 51/2018 - Diário da República n.º 157/2018, Série I de 2018-08-16](https://diariodarepublica.pt/dr/detalhe/lei/51-2018-116068878), em vigor a partir de 2019-01-01
 
