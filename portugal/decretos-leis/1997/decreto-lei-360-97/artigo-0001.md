@@ -2,7 +2,7 @@
 
 1 - O presente diploma define, no âmbito da segurança social, o sistema de verificação de incapacidades, o qual tem por objecto:
 
-a) A confirmação da subsistência das condições de incapacidade temporária determinante do direito ao subsídio de doença;
+a) A confirmação da subsistência das condições de incapacidade temporária determinante do direito ao subsídio de doença ou da indemnização por incapacidade temporária;
 
 b) A verificação e revisão de situações de incapacidade permanente determinantes do direito a pensões de invalidez e sobrevivência dos regimes de segurança social;
 
@@ -17,5 +17,7 @@ f) A confirmação das situações de incapacidade temporária dos beneficiário
 2 - Podem constituir objecto do sistema regulado neste diploma a verificação de outras situações de incapacidade ou deficiência de pessoas abrangidas pelos regimes de segurança social, quando tal for especialmente previsto em diploma próprio.
 
 3 - O disposto no n.º 1 não prejudica a competência atribuída, em termos gerais, aos serviços de saúde, pelo regime jurídico de protecção na doença, para a comprovação da situação de incapacidade temporária para o trabalho dos beneficiários do regime geral de segurança social, nem a atribuída aos serviços e entidades competentes para a verificação das situações causadas por riscos profissionais.
+
+> Alterado pelo/a Artigo 414.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 53.º do/a [Decreto-Lei n.º 126-A/2017 - Diário da República n.º 193/2017, 1º Suplemento, Série I de 2017-10-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/126-a-2017-108269605), em vigor a partir de 2017-10-07, produz efeitos a partir de 2017-10-01
