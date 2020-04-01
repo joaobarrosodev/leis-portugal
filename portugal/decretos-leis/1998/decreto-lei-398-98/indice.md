@@ -100,6 +100,8 @@
 
 [Artigo 35.º — Juros compensatórios](anexo/artigo-0035.md)
 
+[Artigo 35.º-A — Acerto de contas](anexo/artigo-0035-a.md)
+
 ### Capítulo III — Constituição e alteração da relação jurídica tributária
 
 [Artigo 36.º — Regras gerais](anexo/artigo-0036.md)
