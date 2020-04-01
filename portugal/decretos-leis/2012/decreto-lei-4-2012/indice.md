@@ -22,6 +22,8 @@
 
 [Artigo 10.º — Estatuto remuneratório dos chefes de equipas multidisciplinares](artigo-0010.md)
 
+[Artigo 10.º-A — Regime especial](artigo-0010-a.md)
+
 [Artigo 11.º — Sucessão](artigo-0011.md)
 
 [Artigo 12.º — Norma revogatória](artigo-0012.md)
