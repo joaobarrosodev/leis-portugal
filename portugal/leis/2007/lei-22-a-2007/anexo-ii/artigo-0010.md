@@ -10,6 +10,8 @@
 
 3 - Na determinação do valor total do IUC, devem multiplicar-se à coleta obtida a partir das tabelas previstas nos números anteriores os seguintes coeficientes, em função do ano da primeira matrícula do veículo em território nacional ou num Estado-Membro da União Europeia ou do Espaço Económico Europeu:
 
+> Alterado pelo/a Artigo 354.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 119/2019 - Diário da República n.º 179/2019, Série I de 2019-09-18](https://diariodarepublica.pt/dr/detalhe/lei/119-2019-124793094), em vigor a partir de 2019-10-01
 
 > Alterado pelo/a Artigo 289.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01

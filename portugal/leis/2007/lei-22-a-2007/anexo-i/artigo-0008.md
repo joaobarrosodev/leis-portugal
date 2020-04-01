@@ -4,15 +4,17 @@
 
 a) 60 %, aos automóveis ligeiros de passageiros que se apresentem equipados com motores híbridos, preparados para o consumo, no seu sistema de propulsão, quer de energia elétrica ou solar quer de gasolina ou de gasóleo;
 
-b) 50 %, aos automóveis ligeiros de utilização mista, com peso bruto superior a 2500 kg, lotação mínima de sete lugares, incluindo o do condutor, e que não apresentem tração às quatro rodas, permanente ou adaptável;
+b) 40 %, aos automóveis ligeiros de utilização mista, com peso bruto superior a 2500 kg, lotação mínima de sete lugares, incluindo o do condutor, e que não apresentem tração às quatro rodas, permanente ou adaptável;
 
-c) 40 %, aos automóveis ligeiros de passageiros que utilizem exclusivamente como combustível gases de petróleo liquefeito (GPL) ou gás natural;
+c) 40 %, aos automóveis ligeiros de passageiros que utilizem exclusivamente como combustível gás natural;
 
 d) 25 %, aos automóveis ligeiros de passageiros equipados com motores híbridos plug-in, cuja bateria possa ser carregada através de ligação à rede elétrica e que tenham uma autonomia mínima, no modo elétrico, de 25 quilómetros.
 
 2 - É aplicável uma taxa intermédia, correspondente a 95 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos veículos fabricados antes de 1970, aos quais, independentemente da sua proveniência ou origem, é aplicável a tabela D a que se refere o n.º 1 do artigo 11.º
 
 3 - É aplicável uma taxa intermédia, correspondente a 50 % do imposto resultante da aplicação da tabela B a que se refere o n.º 2 do artigo anterior, aos automóveis ligeiros de mercadorias, de caixa aberta, ou sem caixa, com lotação superior a três lugares, incluindo o do condutor, que apresentem tracção às quatro rodas, permanente ou adaptável.
+
+> Alterado pelo/a Artigo 351.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 82-D/2014 - Diário da República n.º 252/2014, 2º Suplemento, Série I de 2014-12-31](https://diariodarepublica.pt/dr/detalhe/lei/82-d-2014-66022084), em vigor a partir de 2015-01-01
 
