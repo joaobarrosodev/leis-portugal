@@ -48,6 +48,8 @@
 
 [Artigo 18.º — Normas de execução](artigo-0018.md)
 
+[Artigo 18.º-A — Execução de dívidas à Caixa de Previdência dos Advogados e Solicitadores](artigo-0018-a.md)
+
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
 
 [Assinatura](assinatura.md)
