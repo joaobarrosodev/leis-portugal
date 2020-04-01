@@ -17,3 +17,5 @@ b) É feita até 70 % do montante mencionado na alínea anterior e não pode ult
 6 - A importância que não possa ser deduzida nos termos dos números anteriores pode sê-lo, nas mesmas condições, nos cinco períodos de tributação subsequentes.
 
 7 - Aos sujeitos passivos que se reorganizem, em resultado de quaisquer operações previstas no artigo 73.º do Código do IRC, aplica-se o disposto no n.º 3 do artigo 15.º do Estatuto dos Benefícios Fiscais.
+
+> Revogado pelo/a Artigo 386.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
