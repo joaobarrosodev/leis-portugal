@@ -102,6 +102,14 @@
 
 [Artigo 15.º-S — Disposições finais](artigo-0015-s.md)
 
+##### Subsecção III — Injunção
+
+> Aditado pelo/a Artigo 6.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
+
+[Artigo 15.º-T — Injunção em matéria de arrendamento](artigo-0015-t.md)
+
+[Artigo 15.º-U — Serviço de Injunção em Matéria de Arrendamento](artigo-0015-u.md)
+
 #### Secção V — Justo impedimento
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714)
@@ -216,7 +224,7 @@
 
 > Aditado pelo/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305)
 
-[Artigo 57.º — Transmissão por morte no arrendamento para habitação](artigo-0057.md)
+[Artigo 57.º — Transmissão por morte](artigo-0057.md)
 
 [Artigo 57.º-A — Transmissão por morte no realojamento para habitação por obras ou demolição](artigo-0057-a.md)
 
@@ -444,7 +452,7 @@
 
 ##### Subdivisão I — Contrato com prazo certo
 
-[Artigo 1095 — Estipulação de prazo certo](anexo/artigo-1095.md)
+[Artigo 1095.º — Estipulação de prazo certo](anexo/artigo-1095.md)
 
 [Artigo 1096.º — Renovação automática](anexo/artigo-1096.md)
 

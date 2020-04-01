@@ -22,6 +22,8 @@ b) Exigir ao senhorio o pagamento de sanção pecuniária no valor de 20 (euro) 
 
 6 - A sanção pecuniária prevista na alínea b) do número anterior é elevada em 50 % quando o arrendatário tenha idade igual ou superior a 65 anos ou grau comprovado de deficiência igual ou superior a 60 %.
 
-7 - A intimação prevista nos n.os 2 e 3 caduca, extinguindo-se a respetiva sanção pecuniária, se a injunção prevista na alínea a) do número anterior não for requerida no prazo de 30 dias a contar do termo do prazo previsto no n.º 4, ou se for indeferida.
+7 - A intimação prevista nos n.os 2 e 3 caduca, extinguindo-se a respetiva sanção pecuniária, se a injunção prevista na alínea a) do n.º 5 não for requerida no prazo de 30 dias a contar do termo do prazo previsto no n.º 4, ou se for indeferida.
+
+> Retificado pelo/a [Declaração de Retificação n.º 7/2019 - Diário da República n.º 47/2019, Série I de 2019-03-07](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/7-2019-120672707), em vigor a partir de 2019-02-13
 
 > Aditado pelo/a Artigo 2.º do/a [Lei n.º 12/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/12-2019-119397714), em vigor a partir de 2019-02-13

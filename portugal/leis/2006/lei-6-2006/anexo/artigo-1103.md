@@ -24,10 +24,12 @@ b) A garantir o realojamento do arrendatário em condições análogas às que e
 
 8 - A indemnização devida pela denúncia deve ser paga no momento da entrega do locado, sob pena de ineficácia da denúncia.
 
-9 - Salvo motivo não imputável ao senhorio, o não cumprimento do disposto no n.º 5, bem como o não início da obra no prazo de seis meses contados da desocupação do locado, obriga o senhorio ao pagamento de uma indemnização correspondente a 10 anos de renda.
+9 - Salvo motivo não imputável ao senhorio, o não cumprimento do disposto no n.º 5, ou o não início da obra prevista na alínea b) do artigo 1101.º, no prazo de seis meses contados da desocupação do locado, obriga o senhorio ao pagamento de uma indemnização correspondente a 10 anos de renda.
 
 10 - Da denúncia pelo senhorio não pode resultar uma duração total do contrato inferior a dois anos.
 
-11 - A denúncia do contrato para demolição ou realização de obra de remodelação ou restauro profundos é objeto de legislação especial.
+11 - A denúncia prevista na alínea b) do artigo 1101.º é objeto de legislação especial, sem prejuízo do disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 13/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/13-2019-119397715), em vigor a partir de 2019-02-13
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2012 - Diário da República n.º 157/2012, Série I de 2012-08-14](https://diariodarepublica.pt/dr/detalhe/lei/31-2012-175305), em vigor a partir de 2012-11-12
