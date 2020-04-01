@@ -10,6 +10,10 @@
 
 5 - A EEGO está sujeita à fiscalização da Entidade Nacional para o Setor Energético, E. P. E. (ENSE, E. P. E.), que divulga no seu sítio na Internet o relatório anual síntese das ações realizadas.
 
+6 - Nas Regiões Autónomas dos Açores e da Madeira, ficam cometidas às concessionárias EDA - Empresa de Eletricidade dos Açores, E. P., e à EEM - Empresa de Eletricidade da Madeira, S. A., respetivamente, as competências de EEGO relativas à produção de eletricidade e de energia para aquecimento e arrefecimento a partir de fontes de energia renováveis.
+
+> Alterado pelo/a Artigo 397.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
 > Alterado pelo/a Artigo 238.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 30.º do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), produz efeitos a partir de 2015-05-01
