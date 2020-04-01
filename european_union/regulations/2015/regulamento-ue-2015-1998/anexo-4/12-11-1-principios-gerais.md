@@ -20,4 +20,4 @@ e) O funcionamento correto dos scâneres de segurança deve ser testado diariame
 
 f) O scâner de segurança deve ser utilizado em conformidade com o conceito de operações definido pelo fabricante.
 
-Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/a57176db-6496-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0023)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/a57176db-6496-11ea-b735-01aa75ed71a1.0019.03/DOC_1#E0024)).
+Os scâneres de segurança para rastreio de passageiros devem ser instalados e utilizados em conformidade com a Recomendação 1999/519/CE do Conselho ([^23^](http://publications.europa.eu/resource/cellar/0d272e39-7354-11ea-a07e-01aa75ed71a1.0019.02/DOC_1#E0023)) e com a Diretiva 2013/35/UE do Parlamento Europeu e do Conselho ([^24^](http://publications.europa.eu/resource/cellar/0d272e39-7354-11ea-a07e-01aa75ed71a1.0019.02/DOC_1#E0024)).

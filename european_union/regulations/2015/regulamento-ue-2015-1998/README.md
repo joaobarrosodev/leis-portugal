@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-06-07 | REGULAMENTO DE EXECUÇÃO (UE) 2017/815 e mais 1 ato |
 | 2018-02-06 | REGULAMENTO DE EXECUÇÃO (UE) 2018/55 |
 | 2020-02-16 | REGULAMENTO DE EXECUÇÃO (UE) 2019/103 e mais 1 ato |
+| 2020-04-01 | leis-portugal (ato por identificar) |
