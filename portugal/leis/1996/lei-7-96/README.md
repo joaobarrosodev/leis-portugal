@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1996-02-29 | Lei n.º 7/96 |
 | 1996-04-18 | Declaração de Rectificação n.º 7/96 |
+| 2020-04-01 | Lei n.º 2/2020 |
