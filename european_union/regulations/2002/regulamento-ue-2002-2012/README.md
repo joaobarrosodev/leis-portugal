@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-11-14 | Regulamento (CE) n.° 2012/2002 do Conselho, de 11 de Novembro de 2002 |
 | 2002-11-15 | leis-portugal (ato por identificar) |
 | 2014-06-28 | REGULAMENTO (UE) N. o 661/2014 |
+| 2020-04-01 | REGULAMENTO (UE) 2020/461 |
