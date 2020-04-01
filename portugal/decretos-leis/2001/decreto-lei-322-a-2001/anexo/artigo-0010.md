@@ -54,6 +54,8 @@ ab) Conferência de fotocópias, nos termos do Decreto-Lei n.º 30/2000, de 13 d
 
 ac) Procedimento de aquisição de nacionalidade a quem foi identificado como português por erro imputável à administração.
 
+ad) Procedimento de mudança da menção do sexo no registo civil e da consequente alteração de nome próprio.
+
 2 - São, ainda, gratuitos os actos de registo e os documentos necessários à instrução dos processos de atribuição do estatuto de igualdade luso-brasileiro contido no Tratado de Amizade, Cooperação e Consulta, de 22 de Abril de 2000.
 
 3 - Beneficiam ainda de gratuitidade dos actos de registo civil ou de nacionalidade, dos processos e declarações que lhes respeitem, dos documentos necessários e processos relativos ao suprimento destes, bem como das certidões requeridas para quaisquer fins, os indivíduos que provem a sua insuficiência económica pelos seguintes meios:
@@ -63,6 +65,8 @@ a) Documento emitido pela competente autoridade administrativa;
 b) Declaração passada por instituição pública de assistência social onde o indivíduo se encontre internado.
 
 4 - Para efeitos do disposto no número anterior, nos actos, processos e procedimentos requeridos por mais de uma pessoa em que apenas um dos requerentes beneficie de gratuitidade, é devido pelo requerente não beneficiário o pagamento de metade do emolumento previsto para o acto ou processo.
+
+> Alterado pelo/a Artigo 400.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 24.º do/a [Decreto-Lei n.º 201/2015 - Diário da República n.º 182/2015, Série I de 2015-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/201-2015-70300348), em vigor a partir de 2015-11-01
 

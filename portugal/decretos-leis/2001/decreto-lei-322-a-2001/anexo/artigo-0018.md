@@ -168,7 +168,7 @@ b) Por cada bem, além do primeiro, adjudicado a cada partilhante (euro) 30 por 
 
 6.11 - Processo de suprimento de certidão de registo quando requerido ao abrigo do artigo 270.º do Código do Registo Civil - (euro) 100;
 
-6.12 - Procedimento de mudança de sexo e correspondente alteração de nome próprio - (euro) 200;
+6.12 - (Revogado).
 
 6.13 - Pela desistência ou não conclusão de atos, processos e procedimentos previstos no presente artigo, por motivos imputáveis às partes é devido metade do emolumento previsto;
 
@@ -253,6 +253,8 @@ c) (Revogado.)
 13.4 -  [Revogado];
 
 13.5 - [Revogado];
+
+> Alterado pelo/a Artigo 400.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 85/2019 - Diário da República n.º 168/2019, Série I de 2019-09-03](https://diariodarepublica.pt/dr/detalhe/lei/85-2019-124392057), em vigor a partir de 2019-10-01
 
