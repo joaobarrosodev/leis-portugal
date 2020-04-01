@@ -4,4 +4,6 @@
 
 2 - A entidade gestora deve proceder à transferência do referido montante para o Fundo de Fomento Cultural com periodicidade trimestral.
 
+> Revogado pelo/a Artigo 403.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
+
 > Republicado pelo/a Anexo II do/a [Lei n.º 49/2015 - Diário da República n.º 109/2015, Série I de 2015-06-05](https://diariodarepublica.pt/dr/detalhe/lei/49-2015-67409481), em vigor a partir de 2015-07-05
