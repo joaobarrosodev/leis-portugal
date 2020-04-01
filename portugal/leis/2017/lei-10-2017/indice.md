@@ -26,4 +26,6 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa de programação de infraestruturas e equipamentos das forças e serviços de segurança](anexo/anexo.md)

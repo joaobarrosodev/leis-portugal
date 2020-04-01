@@ -4,4 +4,10 @@
 
 2 - As forças e serviços de segurança colaboram com a Secretaria-Geral do Ministério da Administração Interna no planeamento, execução e monitorização da presente lei.
 
-3 - Para efeitos de acompanhamento por parte da Assembleia de República, o Governo inclui no relatório previsto no n.º 3 do artigo 7.º da Lei n.º 53/2008, de 29 de agosto, alterada pela Lei n.º 59/2015, de 24 de junho, um capítulo contendo a informação necessária ao controlo da execução da presente lei, nomeadamente quanto à execução de cada medida no ano anterior, aos compromissos assumidos e às responsabilidades futuras deles resultantes.
+3 - Para efeitos de acompanhamento da execução da presente lei por parte da Assembleia da República, compete ao Governo:
+
+a) Incluir no relatório previsto no n.º 3 do artigo 7.º da Lei n.º 53/2008, de 29 de agosto, um capítulo contendo informação necessária ao controlo da execução da presente lei, nomeadamente quanto à pormenorização das dotações respeitantes a cada projeto, à execução dos contratos efetuados no ano anterior, bem como aos compromissos assumidos e responsabilidades futuras deles resultantes;
+
+b) Apresentar à Assembleia da República, até 31 de janeiro de cada ano, uma lista de todas as empreitadas e fornecimentos a contratar durante esse ano, com discriminação dos preços de adjudicação e, sempre que possível, prazo de execução, data de início e duração.
+
+> Alterado pelo/a Artigo 426.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
