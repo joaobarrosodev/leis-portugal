@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-04-01 | REGULAMENTO (UE) 2016/461 DA COMISSÃO de 30 de março de 2016 |
 | 2017-04-01 | REGULAMENTO (UE) 2017/612 DA COMISSÃO de 30 de março de 2017 |
 | 2018-04-01 | REGULAMENTO (UE) 2018/471 DA COMISSÃO de 21 de março de 2018 |
+| 2020-04-01 | M15 e mais 1 ato |

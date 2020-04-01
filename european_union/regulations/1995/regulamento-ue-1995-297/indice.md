@@ -42,16 +42,16 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/8eb6dc82-536e-45a6-8705-57be3347469f.0015.02/DOC_1#src.E0001)) JO L 136 de 30.4.2004, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/2277d67d-9f6a-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 136 de 30.4.2004, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/8eb6dc82-536e-45a6-8705-57be3347469f.0015.02/DOC_1#src.E0002)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pela Directiva 2004/27/CE (JO L 136 de 30.4.2004, p. 34).
+> ([^2^](http://publications.europa.eu/resource/cellar/2277d67d-9f6a-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 311 de 28.11.2001, p. 67. Directiva com a última redacção que lhe foi dada pela Directiva 2004/27/CE (JO L 136 de 30.4.2004, p. 34).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/8eb6dc82-536e-45a6-8705-57be3347469f.0015.02/DOC_1#src.E0003)) JO L 159 de 27.6.2003, p. 24.
+> ([^3^](http://publications.europa.eu/resource/cellar/2277d67d-9f6a-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 159 de 27.6.2003, p. 24.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/8eb6dc82-536e-45a6-8705-57be3347469f.0015.02/DOC_1#src.E0004)) JO L 311 de 28.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/82/CE (JO L 136 de 30.4.2004, p. 58).
+> ([^4^](http://publications.europa.eu/resource/cellar/2277d67d-9f6a-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 311 de 28.11.2001, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/82/CE (JO L 136 de 30.4.2004, p. 58).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/8eb6dc82-536e-45a6-8705-57be3347469f.0015.02/DOC_1#src.E0005)) JO L 224 de 18.8.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1518/2005 da Comissão (JO L 244 de 20.9.2005, p. 11).
+> ([^5^](http://publications.europa.eu/resource/cellar/2277d67d-9f6a-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 224 de 18.8.1990, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1518/2005 da Comissão (JO L 244 de 20.9.2005, p. 11).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/8eb6dc82-536e-45a6-8705-57be3347469f.0015.02/DOC_1#src.E0006)) JO L 268 de 3.10.1998, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/2277d67d-9f6a-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 268 de 3.10.1998, p. 1. Decisão com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 (JO L 284 de 31.10.2003, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/8eb6dc82-536e-45a6-8705-57be3347469f.0015.02/DOC_1#src.E0007)) JO L 357 de 31.12.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1261/2005 (JO L 201 de 2.8.2005, p. 3).
+> ([^7^](http://publications.europa.eu/resource/cellar/2277d67d-9f6a-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 357 de 31.12.2002, p. 1. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE, Euratom) n.º 1261/2005 (JO L 201 de 2.8.2005, p. 3).
