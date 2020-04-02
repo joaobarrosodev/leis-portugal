@@ -17,3 +17,13 @@ c) As atividades executadas não correspondam às descritas e aprovadas aquando 
 d) Decorridos trinta dias após a data prevista para a conclusão da atividade não tenha sido entregue o relatório final.
 
 5 - A concessão dos apoios só produz efeitos após a sua publicação no Jornal Oficial.
+
+6 - O apoio poderá ser pago, sob a forma de adiantamento, até 80 % do montante total atribuído.
+
+7 - A totalidade do apoio ou, como previsto no número anterior, o remanescente é pago quando os beneficiários apresentarem:
+
+a) Faturas, recibos e comprovativos de pagamento das despesas suportadas;
+
+b) Relatório final sobre a execução e resultados, considerando os objetivos inicialmente previstos.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 9/2020/A - Diário da República n.º 65/2020, Série I de 2020-04-01](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2020-130954977), em vigor a partir de 2020-04-02
