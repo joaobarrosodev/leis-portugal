@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-07-11 | Portaria n.º 207-A/2017 |
+| 2020-04-04 | Portaria n.º 82-A/2020 |
