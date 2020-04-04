@@ -1,0 +1,5 @@
+###### Artigo 6.º — Despesas elegíveis
+
+É elegível uma despesa, na forma de custo simplificado, tendo em vista suportar os custos de deslocações aos mercados locais, ou a pontos de entrega, nomeadamente os custos de transporte, portagens e alimentação, no valor de 60 euros por deslocação, conforme os limites definidos nos n.os 4 e 5 do artigo 34.º da Portaria n.º 152/2016, de 25 de maio, na sua redação atual.
+
+> Nota: [Artigo 3.º, Portaria n.º 107/2020 - Diário da República n.º 86/2020, Série I de 2020-05-04](https://diariodarepublica.pt/dr/detalhe/portaria/107-2020-132965079) A presente portaria aplica-se aos avisos de abertura de candidaturas ainda não encerrados.
