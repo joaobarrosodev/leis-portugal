@@ -1,0 +1,45 @@
+# Lei n.º 4-C/2020
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposições gerais
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Âmbito territorial](artigo-0002.md)
+
+### Capítulo II — Arrendamento habitacional
+
+[Artigo 3.º — Quebra de rendimentos dos arrendatários e senhorios habitacionais](artigo-0003.md)
+
+[Artigo 4.º — Mora do arrendatário habitacional](artigo-0004.md)
+
+[Artigo 5.º — Apoio financeiro](artigo-0005.md)
+
+[Artigo 6.º — Deveres de informação](artigo-0006.md)
+
+### Capítulo III — Arrendamento não habitacional
+
+[Artigo 7.º — Quebra de rendimentos dos arrendatários não habitacionais](artigo-0007.md)
+
+[Artigo 8.º — Diferimento de rendas de contratos de arrendamento não habitacionais](artigo-0008.md)
+
+[Artigo 9.º — Cessação do contrato ou outras penalidades](artigo-0009.md)
+
+[Artigo 10.º — Cessação do contrato ou outras penalidades](artigo-0010.md)
+
+### Capítulo IV — Entidades públicas
+
+[Artigo 11.º — Suspensão, redução ou isenção de renda devidas a entidades públicas](artigo-0011.md)
+
+### Capítulo V — Disposições complementares
+
+[Artigo 12.º — Indemnização](artigo-0012.md)
+
+[Artigo 13.º — Vencimento imediato](artigo-0013.md)
+
+### Capítulo VI — Disposições finais e transitórias
+
+[Artigo 14.º — Aplicação da lei no tempo](artigo-0014.md)
+
+[Artigo 15.º — Entrada em vigor](artigo-0015.md)
