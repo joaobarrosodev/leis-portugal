@@ -12,6 +12,8 @@ c) Nos casos de exercício de funções ao abrigo de contratos de estágio celeb
 
 3 - Nas instituições, órgãos ou serviços relativamente aos quais as situações a regularizar não tenham sido apreciadas por uma CAB, podem ser opositores aos procedimentos concursais as pessoas que tenham exercido funções nas condições referidas nas alíneas a) ou b) do n.º 1, após o respetivo dirigente máximo ter reconhecido que as funções satisfazem necessidades permanentes e que o vínculo jurídico não é adequado.
 
-4 - Em instituições, órgãos ou serviços integrados em áreas ministeriais, que se encontrem na situação referida no número anterior, as decisões dos dirigentes máximos carecem de homologação dos membros do Governo responsáveis pelas áreas das finanças, do trabalho, solidariedade e segurança social e da respetiva área governativa.
+4 - Em instituições, órgãos ou serviços integrados em áreas ministeriais que se encontrem na situação referida no número anterior, as decisões dos dirigentes máximos carecem de homologação dos membros do Governo responsáveis pelas áreas das finanças, da Administração Pública, do trabalho, solidariedade e segurança social e da respetiva área setorial.
 
 5 - Nas autarquias locais pode ser adotado o procedimento previsto na Portaria n.º 150/2017, de 3 de maio, garantindo designadamente a constituição das CAB, com as necessárias adaptações.
+
+> Alterado pelo/a Artigo 409.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-06

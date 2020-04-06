@@ -6,4 +6,6 @@ a) Da autorização dos membros do Governo responsáveis pelas áreas das finan�
 
 b) Do cumprimento das regras gerais de controlo de recrutamento constantes de legislação orçamental.
 
-2 - Os órgãos ou serviços devem comunicar os termos de abertura e conclusão dos procedimentos concursais ao Ministro das Finanças e ao membro do Governo responsável pela área setorial em causa.
+2 - Os órgãos ou serviços devem comunicar os termos de abertura e conclusão dos procedimentos concursais aos membros do Governo responsáveis pela área das finanças, pela área da Administração Pública e pela área setorial em causa.
+
+> Alterado pelo/a Artigo 409.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-06
