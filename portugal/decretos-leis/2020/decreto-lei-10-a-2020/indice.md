@@ -20,6 +20,8 @@
 
 [Artigo 6.º — Regime excecional em matéria de recursos humanos](artigo-0006.md)
 
+[Artigo 6.º-A — Dispensa de cobrança de taxas moderadoras no âmbito do diagnóstico e tratamento da doença COVID-19](artigo-0006-a.md)
+
 [Artigo 7.º — Regime excecional em matéria de aquisição de serviços](artigo-0007.md)
 
 [Artigo 8.º — Extensão do âmbito de aplicação do Decreto-Lei n.º 62/79, de 30 de março](artigo-0008.md)
@@ -48,7 +50,9 @@
 
 [Artigo 16.º — Atendibilidade de documentos expirados](artigo-0016.md)
 
-[Artigo 17.º — Prazos de deferimento tácito de autorizações e licenciamentos](artigo-0017.md)
+[Artigo 16.º-A — Força probatória das cópias digitalizadas e das fotocópias](artigo-0016-a.md)
+
+[Artigo 17.º — Suspensão e prorrogação de prazos](artigo-0017.md)
 
 [Artigo 18.º — Prazos de realização de assembleias gerais](artigo-0018.md)
 
@@ -87,6 +91,8 @@
 [Artigo 31.º — Voluntariado](artigo-0031.md)
 
 [Artigo 32.º — Regime excecional de dispensa de serviço](artigo-0032.md)
+
+[Artigo 32.º-A — Marcação de férias](artigo-0032-a.md)
 
 [Artigo 33.º — Enquadramento no subsistema de proteção familiar](artigo-0033.md)
 
