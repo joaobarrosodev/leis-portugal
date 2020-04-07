@@ -25,3 +25,5 @@ f) Resumo não técnico dos elementos referidos nas alíneas anteriores.
 6 - Decorrido o prazo para decisão sobre o pedido ou atualização do TEGEE, nos termos do n.º 4, sem que sobre o mesmo exista decisão expressa, considera-se tacitamente deferida a pretensão do operador, constituindo o comprovativo de entrega do pedido de TEGEE ou da respetiva atualização regularmente instruídos, acompanhado do comprovativo do pagamento da taxa devida, título bastante para os efeitos do artigo anterior.
 
 7 - Nas situações previstas no número anterior, a APA, I.P., deve comunicar ao operador a eventual não observância pelo respetivo plano de monitorização dos requisitos definidos no Regulamento (UE) n.º <a href="eurlex.asp?ano=2012&id=312R0601" title="Link para Regulamento da Comunidade Europeia">601/2012</a>, da Comissão, de 21 de junho de 2012, bem como a forma de a corrigir.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

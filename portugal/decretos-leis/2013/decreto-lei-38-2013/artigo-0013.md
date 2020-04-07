@@ -41,3 +41,5 @@ c) A instalação beneficiar de manutenção regular.
 8 - O operador da instalação na qual se tenha verificado uma paragem total do regime de funcionamento continua sujeito às obrigações constantes do presente diploma, nomeadamente ao cumprimento do disposto nos artigos 19.º e 22.º, relativamente ao período em que a instalação esteve em exercício da atividade.
 
 9 - As licenças de emissão que não sejam concedidas por força da aplicação do disposto no presente artigo ficam sujeitas a venda em leilão de iniciativa comunitária, nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</a>, da Comissão, de 12 de novembro de 2010.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

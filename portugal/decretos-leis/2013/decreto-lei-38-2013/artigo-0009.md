@@ -21,3 +21,5 @@
 10 - A obrigação prevista no n.º 7 é aplicável ao ano de 2012, nos termos a definir pela APA, I.P..
 
 11 - As obrigações previstas nos n.os 7 a 10 são aplicáveis apenas às instalações que beneficiam de atribuição de licenças de emissão gratuitas, nos termos do artigo 11.º.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

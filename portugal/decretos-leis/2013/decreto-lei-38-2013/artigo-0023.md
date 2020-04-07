@@ -17,3 +17,5 @@
 8 - No caso das instalações constantes do anexo IV, a APA, I.P., após concluir que estão reunidas as condições para a consideração do relatório como satisfatório e previamente à sua aceitação, remete-o à DGEG, para consulta, procedendo esta ao envio para a APA, I.P., dos cálculos considerados relevantes para efeitos do presente artigo que tenha efetuado para estas instalações no âmbito das suas competências no sector da energia.
 
 9 - O recurso hierárquico da decisão que impede a transferência de licenças de emissão, emitida nos termos do n.º 3, não tem efeito suspensivo.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

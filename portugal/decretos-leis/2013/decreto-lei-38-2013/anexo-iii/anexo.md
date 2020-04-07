@@ -35,3 +35,5 @@ As regras de utilização de URE e RCE são as seguintes:
 16 - As atividades de projeto previstas pelo artigo 6.º do Protocolo de Quioto que venham a ter lugar no território nacional, reduzindo ou limitando, direta ou indiretamente, as emissões de uma ou mais instalações, só podem dar lugar à atribuição de URE após anulação de uma quantidade equivalente de licenças de emissão detida pela própria instalação ou conjunto de instalações.
 
 17 - As decisões sobre a anulação de licenças de emissão referidas nos números anteriores competem à APA, I.P..
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

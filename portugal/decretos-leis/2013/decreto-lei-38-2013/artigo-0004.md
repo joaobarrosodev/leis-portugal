@@ -38,4 +38,6 @@ b) Assegurar a gestão das contas nacionais no Registo Português de Licenças d
 
 3 - Compete à APA, I. P., comunicar à Comissão Europeia as medidas que tenham sido aprovadas e a utilização dada às receitas previstas no n.º 3 do artigo 17.º, de acordo com a informação que lhe é prestada pelo Fundo Ambiental.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
+
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01

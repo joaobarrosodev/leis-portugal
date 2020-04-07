@@ -14,4 +14,6 @@ b) Elaborar, em coordenação com a APA, I.P., o regulamento referido na alínea
 
 5 - Compete à Comissão do Mercado de Valores Mobiliários o exercício das competências previstas no artigo 43.º do Regulamento (UE) n.º <a href="eurlex.asp?ano=2010&id=310R1031" title="Link para Regulamento da Comunidade Europeia">1031/2010</`�, da Comissão, de 12 de novembro de 2010, bem como a supervisão das entidades previstas nos n.os 2 e 3 do artigo 18.º do mesmo regulamento e no âmbito das atividades aí referidas, nos termos fixados em legislação própria, sem prejuízo das competências atribuídas ao Banco de Portugal e a outras autoridades.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
+
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01

@@ -19,3 +19,5 @@ b) Entre pessoas no interior da União Europeia e pessoas de países terceiros, 
 7 - As licenças de emissão podem, a qualquer momento, ser anuladas a pedido do seu titular.
 
 8 - As formalidades relativas à transferência, reconhecimento, devolução e anulação de licenças são as definidas pelo Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

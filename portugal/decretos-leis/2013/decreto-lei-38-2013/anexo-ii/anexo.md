@@ -17,3 +17,5 @@
 7 - Se uma instalação desenvolve uma atividade em que o limiar de abrangência não é expresso como potência térmica nominal total, o limiar dessa atividade tem prioridade na decisão sobre a inclusão no regime CELE.
 
 8 - Quando o limiar de capacidade das atividades constantes do presente anexo é ultrapassado numa instalação, todos os equipamentos dessa instalação em que são queimados combustíveis, à exceção dos equipamentos de incineração de resíduos perigosos ou resíduos urbanos, devem ser incluídas no TEGEE.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

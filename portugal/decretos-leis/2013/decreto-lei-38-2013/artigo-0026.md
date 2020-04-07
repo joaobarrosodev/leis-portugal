@@ -31,3 +31,5 @@ c) A violação da obrigação de envio do relatório de melhoria, nos termos pr
 4 - A tentativa e a negligência são puníveis.
 
 5 - Pode ser objeto de publicidade, nos termos do disposto no artigo 38.º da Lei n.º 50/2006, de 29 de agosto, a condenação pela prática das infrações muito graves e graves previstas nos n.os 1 e 2 do presente artigo, quando a medida concreta da coima aplicada ultrapasse metade do montante máximo da coima abstratamente aplicável.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

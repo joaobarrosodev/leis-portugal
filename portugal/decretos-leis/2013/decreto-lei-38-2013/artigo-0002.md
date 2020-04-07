@@ -65,3 +65,5 @@ u) «Título de emissão de gases com efeito de estufa» ou «TEGEE», o título
 v) «Tonelada equivalente de dióxido de carbono», 1 tonelada métrica de CO(índice 2) ou uma quantidade de outro gás com efeito de estufa referido no anexo I, com um potencial de aquecimento global equivalente;
 
 w) «Unidade de redução de emissões» ou «URE», uma unidade emitida nos termos do artigo 6.º do Protocolo de Quioto e das decisões adotadas por força da Convenção Quadro das Nações Unidas sobre as Alterações Climáticas ou do Protocolo de Quioto.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

@@ -17,3 +17,5 @@
 8 - A atribuição de licenças a título gratuito deve beneficiar o aquecimento urbano e a cogeração com elevado nível de eficiência, nos termos do Decreto-Lei n.º 23/2010, de 25 de março, alterado pela Lei n.º 19/2010, de 23 de agosto, no que respeita à produção de calor ou de frio.
 
 9 - Para efeitos do disposto no número anterior, a atribuição de licenças, no que respeita à produção do calor, é anualmente ajustada pelo fator referido no n.º 3.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

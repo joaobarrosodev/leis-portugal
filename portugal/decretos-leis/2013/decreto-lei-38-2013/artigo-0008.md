@@ -23,3 +23,5 @@ e) Plano de monitorização que cumpra os requisitos definidos no Regulamento (U
 6 - O TEGEE é revogado pela APA, I.P., nas situações em que se verifique o encerramento da instalação, a caducidade do licenciamento, bem como a dispensa da sua obrigatoriedade, nomeadamente, por diminuição da capacidade instalada para valores inferiores aos fixados no anexo II.
 
 7 - Para efeitos do disposto no número anterior, e sempre que aplicável, a entidade competente pelo processo de licenciamento deve remeter à APA, I.P., documento comprovativo da situação da instalação.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

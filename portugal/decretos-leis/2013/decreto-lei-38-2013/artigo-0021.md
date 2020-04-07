@@ -11,3 +11,5 @@
 5 - O procedimento para a instrução do processo de abertura da conta referida no número anterior encontra-se publicitado no sítio na Internet da APA, I.P..
 
 6 - Na sequência da revogação do TEGEE, a APA, I.P., deve proceder ao encerramento da conta de depósito de operador de uma instalação, nos termos do Regulamento (UE) n.º <a href="eurlex.asp?ano=2011&id=311R1193" title="Link para Regulamento da Comunidade Europeia">1193/2011</a>, da Comissão, de 18 de novembro de 2011.
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07

@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
+
 [Artigo 1.º — Objeto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -12,11 +14,15 @@
 
 ### Capítulo II — Entidades e competências
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
+
 [Artigo 4.º — Agência Portuguesa do Ambiente, I.P.](artigo-0004.md)
 
 [Artigo 5.º — Outras entidades](artigo-0005.md)
 
 ### Capítulo III — Título de emissão de gases com efeito de estufa
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
 [Artigo 6.º — Obrigatoriedade de existência de TEGEE](artigo-0006.md)
 
@@ -27,6 +33,8 @@
 [Artigo 9.º — Modificação das instalações e do seu funcionamento](artigo-0009.md)
 
 ### Capítulo IV — Licenças de emissão
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
 [Artigo 10.º — Lista nacional de atribuição de licenças de emissão gratuitas](artigo-0010.md)
 
@@ -54,11 +62,15 @@
 
 ### Capítulo V — Monitorização, comunicação e verificação de informações relativas a emissões
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
+
 [Artigo 22.º — Orientações para a monitorização e a comunicação de informações](artigo-0022.md)
 
 [Artigo 23.º — Verificação](artigo-0023.md)
 
 ### Capítulo VI — Fiscalização e regime sancionatório
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
 [Artigo 24.º — Fiscalização](artigo-0024.md)
 
@@ -73,6 +85,8 @@
 [Artigo 29.º — Destino das coimas](artigo-0029.md)
 
 ### Capítulo VII — Disposições complementares, transitórias e finais
+
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
 
 [Artigo 30.º — Procedimentos para a inclusão unilateral de atividades, instalações e gases adicionais](artigo-0030.md)
 

@@ -20,6 +20,8 @@ c) 6 % das receitas não utilizadas para os fins previstos na alínea a) são re
 
 7 - Os montantes das receitas referidas nas alíneas a) e b) do n.º 3 que não sejam utilizados num determinado ano transitam para os anos seguintes, acrescendo aos montantes disponíveis para as utilizações referidas nessas alíneas, salvo no caso de decisão em contrário aprovada nos termos do n.º 5.
 
+> Revogado pelo/a Artigo 47.º do/a [Decreto-Lei n.º 12/2020 - Diário da República n.º 68/2020, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-2020-131124444), em vigor a partir de 2020-04-07
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 10/2019 - Diário da República n.º 13/2019, Série I de 2019-01-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2019-117919457), em vigor a partir de 2019-01-23, produz efeitos a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 42-A/2016 - Diário da República n.º 155/2016, 1º Suplemento, Série I de 2016-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-a-2016-75150234), em vigor a partir de 2017-01-01
