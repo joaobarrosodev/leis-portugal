@@ -16,4 +16,8 @@
 
 8 - Aos contratos celebrados ao abrigo do presente decreto-lei, aplica-se o disposto no n.º 5 do artigo 45.º da Lei n.º 98/97, de 26 de agosto, na sua redação atual, podendo o contrato produzir todos os seus efeitos antes do visto ou da declaração de conformidade, designadamente quanto aos pagamentos a que derem causa.
 
-> Nota: [Artigo 3.º, Decreto-Lei n.º 18/2020 - Diário da República n.º 80/2020, Série I de 2020-04-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/18-2020-132332505) Os procedimentos promovidos antes da publicação do presente decreto-lei que não tenham observado, no todo ou em parte, o regime previsto no artigo 2.º do Decreto-Lei n.º 10-A/2020, de 13 de março, consideram-se realizados, para todos os efeitos, ao abrigo do regime previsto no artigo 2.º-A do mesmo decreto-lei, na redação dada pelo presente decreto-lei.
+9 - Os documentos de habilitação, previstos nas alíneas a) e b) do n.º 1 do artigo 81.º do CCP, podem ser dispensados, inclusivamente para efeitos de efetuação de pagamentos, sem prejuízo da entidade adjudicante os poder pedir a qualquer momento.
+
+10 - Independentemente do preço contratual, a prestação da caução pode não ser exigida.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 4-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2020-131193439), em vigor a partir de 2020-04-07, produz efeitos a partir de 2020-03-12
