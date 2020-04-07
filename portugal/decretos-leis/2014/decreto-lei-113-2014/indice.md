@@ -40,6 +40,18 @@
 
 [Artigo 13.º — Ciclos de estudos a que se podem candidatar](artigo-0013.md)
 
+#### Secção V — Titulares dos cursos de dupla certificação de nível secundário e cursos artísticos especializados
+
+> Aditado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 11/2020 - Diário da República n.º 66/2020, Série I de 2020-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733), em vigor a partir de 2020-04-07
+
+[Artigo 13.º-A — Âmbito](artigo-0013-a.md)
+
+[Artigo 13.º-B — Ciclos de estudos a que se podem candidatar](artigo-0013-b.md)
+
+[Artigo 13.º-C — Condições específicas](artigo-0013-c.md)
+
+[Artigo 13.º-D — Realização de candidatura e provas](artigo-0013-d.md)
+
 ### Capítulo III — Normas comuns
 
 [Artigo 14.º — Vagas](artigo-0014.md)
@@ -47,6 +59,8 @@
 [Artigo 15.º — Seriação](artigo-0015.md)
 
 [Artigo 16.º — Validade](artigo-0016.md)
+
+[Artigo 16.º-A — Normas regulamentares](artigo-0016-a.md)
 
 [Artigo 17.º — Prazos](artigo-0017.md)
 
