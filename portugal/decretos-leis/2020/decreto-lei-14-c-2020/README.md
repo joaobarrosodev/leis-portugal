@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 14-C/2020
+
+Estabelece a definição de procedimentos de atribuição de financiamento e compensações aos operadores de transportes
+
+- Identificador: `pt:dre:131228426:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2020-138217615)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2020/decreto-lei-14-c-2020.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2020-04-07 | Decreto-Lei n.º 14-C/2020 |
