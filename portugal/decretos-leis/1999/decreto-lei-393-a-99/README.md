@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 1999-10-02 | Decreto-Lei n.º 393-A/99 |
 | 2009-10-06 | Decreto-Lei n.º 272/2009 |
+| 2020-04-07 | Decreto-Lei n.º 11/2020 |
