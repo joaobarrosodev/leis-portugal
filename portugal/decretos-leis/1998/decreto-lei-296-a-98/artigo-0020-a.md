@@ -28,9 +28,11 @@ d) Fixar as regras para a conversão de classificações a que se refere o n.º 
 
 7 - (Revogado.)
 
-8 - As decisões a que se referem os n.os 3 e 6 são proferidas e divulgadas até 31 de Maio do ano que antecede o ano de realização da candidatura.
+8 - As decisões a que referem os n.os 3 e 6 são proferidas até 31 de maio do ano da realização da candidatura.
 
 9 - Os exames a que se refere o n.º 1 podem ser utilizados como provas de ingresso por um prazo idêntico ao fixado pela CNAES para a utilização dos exames nacionais do ensino secundário.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 11/2020 - Diário da República n.º 66/2020, Série I de 2020-04-02](https://diariodarepublica.pt/dr/detalhe/decreto-lei/11-2020-131016733), em vigor a partir de 2020-04-07
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 90/2008 - Diário da República n.º 104/2008, Série I de 2008-05-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/90-2008-448963), em vigor a partir de 2008-05-31
 
