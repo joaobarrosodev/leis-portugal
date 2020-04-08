@@ -17,3 +17,7 @@ b) Integram o âmbito de entidades voluntárias que podem aderir ao sistema de f
 6 - O valor a pagar pelas soluções de faturação eletrónica referidas nos números anteriores é aprovado por despacho do membro do Governo responsável pela área das finanças.
 
 7 - As eventuais necessidades e especificidade de cada setor, referidas no n.º 2, são definidas por portaria dos membros do Governo responsáveis pela área das finanças e do setor de atividade em questão.
+
+8 - Para efeitos do n.º 4 e das alíneas a) e b) do n.º 2 do artigo 12.º do Decreto-Lei n.º 28/2019, de 15 de fevereiro, considera-se garantida a autenticidade da origem e a integridade do conteúdo das faturas e demais documentos fiscalmente relevantes emitidos por via eletrónica, mediante a aposição de assinatura eletrónica qualificada da ESPAP, I. P., quando munida de poderes bastantes na emissão do documento em nome e por conta do sujeito passivo.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 14-A/2020 - Diário da República n.º 69/2020, 1º Suplemento, Série I de 2020-04-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-a-2020-131228424), em vigor a partir de 2020-04-08
