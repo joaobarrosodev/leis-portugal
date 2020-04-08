@@ -44,6 +44,8 @@
 
 [Artigo 15.º — Forma de cálculo](artigo-0015.md)
 
+[Artigo 15.º-A — Norma interpretativa](artigo-0015-a.md)
+
 [Artigo 16.º — Contagem de tempo de serviço](artigo-0016.md)
 
 [Artigo 17.º — Actualização](artigo-0017.md)
