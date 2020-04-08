@@ -60,7 +60,7 @@ Artigo 6.º-A
 
 Contratos de serviços sociais e de outros serviços específicos
 
-1 - A parte ii não é aplicável à formação dos contratos públicos que tenham por objeto a aquisição de serviços sociais e de outros serviços específicos referidos no anexo ix ao presente Código, que dele faz parte integrante, salvo quando o valor de cada contrato for superior ao limiar previsto na alínea d) do n.º 3 do artigo 474.º, caso em que se aplica o disposto nos artigos 250.º-A e seguintes.
+1 - A parte II não é aplicável à formação dos contratos públicos que tenham por objeto a aquisição de serviços sociais e de outros serviços específicos referidos no anexo IX ao presente Código, que dele faz parte integrante, salvo quando o valor de cada contrato for igual ou superior ao limiar previsto na alínea d) do n.º 3 do artigo 474.º, caso em que se aplica o disposto nos artigos 250.º-A a 250.º-C.
 
 2 - À celebração dos contratos referidos no número anterior são aplicáveis, com as devidas adaptações, os princípios gerais da contratação pública previstos no artigo 1.º-A.
 
@@ -86,7 +86,7 @@ Artigo 35.º-A
 
 Consulta preliminar ao mercado
 
-1 - Antes da abertura de um procedimento de formação de contrato público, a entidade adjudicante pode realizar consultas informais ao mercado, designadamente através da solicitação de informações ou pareceres de peritos, autoridades independentes ou agentes económicos, que possam ser utilizados no planeamento da contratação, sem prejuízo do disposto na alínea j) do n.º 1 do artigo 55.º
+1 - Antes da abertura de um procedimento de formação de contrato público, a entidade adjudicante pode realizar consultas informais ao mercado, designadamente através da solicitação de informações ou pareceres de peritos, autoridades independentes ou agentes económicos, que possam ser utilizados no planeamento da contratação, sem prejuízo do disposto na alínea i) do n.º 1 do artigo 55.º.
 
 2 - A consulta preliminar prevista no número anterior não pode ter por efeito distorcer a concorrência, nem resultar em qualquer violação dos princípios da não discriminação e da transparência.
 
@@ -376,7 +376,7 @@ Decisão de seleção e prémios
 
 2 - Da decisão de seleção deve também constar a atribuição dos prémios de consagração aos concorrentes selecionados, bem como a atribuição dos eventuais prémios de participação.
 
-3 - A decisão de seleção referida nos números anteriores é notificada simultaneamente a todos os concorrentes e, quando a modalidade escolhida for a de concurso limitado, também aos concorrentes excluídos.
+3 - A decisão de seleção referida nos números anteriores é notificada simultaneamente a todos os concorrentes e, quando a modalidade escolhida for a de concurso limitado por prévia qualificação, também aos concorrentes excluídos.
 
 4 - Os concorrentes sobre cujos trabalhos de conceção recaia a decisão de seleção consideram-se selecionados para efeitos do disposto na alínea g) do n.º 1 do artigo 27.º
 
@@ -456,13 +456,13 @@ Artigo 250.º-A
 
 Contratos de serviços sociais e de outros serviços específicos
 
-Os contratos públicos de valor superior ao limiar previsto na alínea d) do n.º 3 do artigo 474.º que tenham por objeto a aquisição de serviços sociais ou de outros serviços específicos enumerados no anexo ix ao presente Código, são adjudicados em conformidade com o disposto na parte ii, com as adaptações constantes dos artigos seguintes.
+Os contratos públicos de valor igual ou superior ao limiar previsto na alínea d) do n.º 3 do artigo 474.º que tenham por objeto a aquisição de serviços sociais ou de outros serviços específicos enumerados no anexo IX ao presente Código, são adjudicados em conformidade com o disposto na parte II, com as adaptações constantes dos artigos 250.º-B e 250.º-C.
 
 Artigo 250.º-B
 
 Publicação de anúncios
 
-1 - As entidades adjudicantes que pretendam celebrar um contrato público para aquisição de serviços mencionados no artigo anterior devem publicitar a sua intenção no Jornal Oficial da União Europeia e no Diário da República por uma das seguintes formas, quando o respetivo valor seja superior ao limiar previsto na alínea d) do n.º 3 do artigo 474.º:
+1 - As entidades adjudicantes que pretendam celebrar um contrato público para aquisição de serviços mencionados no artigo anterior devem publicitar a sua intenção no Jornal Oficial da União Europeia e no Diário da República por uma das seguintes formas, quando o respetivo valor seja igual ou superior ao limiar previsto na alínea d) do n.º 3 do artigo 474.º:
 
 a) Através da publicação de um anúncio de concurso do qual constem as informações referidas no anexo xviii do Regulamento de Execução (UE) n.º 2015/1986, da Comissão, de 11 de novembro de 2015; ou
 
@@ -540,13 +540,13 @@ b) O mais baixo preço indicado pelos fornecedores nos procedimentos de aquisiç
 
 a) No caso da formação de um contrato de aquisição ou locação de bens móveis ou de aquisição de serviços cujo preço contratual não seja superior a (euro) 5000, mediante uma fatura pró-forma ou um documento equivalente e uma declaração da entidade convidada de que o bem ou serviço tem as mesmas características e nível de qualidade dos bens ou serviços objeto do acordo-quadro;
 
-b) No caso da formação de um contrato de aquisição ou locação de bens móveis ou de aquisição de serviços cujo preço contratual não seja superior ao previsto nos termos da alínea b) do n.º 3 e n.º 5 do artigo 474.º, mediante:
+b) No caso da formação de um contrato de aquisição ou locação de bens móveis ou de aquisição de serviços cujo preço contratual seja inferior ao previsto nas alíneas b) ou c) do n.º 3 do artigo 474.º, mediante:
 
 i) Declaração da entidade convidada de aceitação do conteúdo do caderno de encargos do acordo-quadro, elaborada em conformidade com o modelo constante do anexo i ao presente Código;
 
 ii) Documento que contenha versão simplificada dos atributos da proposta, de acordo com os quais a entidade convidada se dispõe a contratar, incluindo os aspetos da execução do contrato aos quais a entidade adjudicante pretende que a entidade convidada se vincule;
 
-c) No caso da formação de um contrato de aquisição ou locação de bens móveis ou de aquisição de serviços cujo preço contratual seja superior ao previsto nos termos da alínea b) do n.º 3 e n.º 5 do artigo 474.º, mediante declaração da entidade convidada de aceitação do conteúdo do caderno de encargos do acordo-quadro, elaborada em conformidade com o modelo constante do anexo i ao presente Código.
+c) No caso da formação de um contrato de aquisição ou locação de bens móveis ou de aquisição de serviços cujo preço contratual seja igual ou superior ao previsto nas alíneas b) ou c) do n.º 3 do artigo 474.º, mediante declaração da entidade convidada de aceitação do conteúdo do caderno de encargos do acordo-quadro, elaborada em conformidade com o modelo constante do anexo I ao presente Código.
 
 4 - Nos casos previstos na alínea a) do número anterior em que a entidade adjudicante demonstre os requisitos do n.º 1, a adjudicação pode ser feita pelo órgão competente para a decisão de contratar, diretamente sobre a fatura pró-forma ou documento equivalente apresentado pela entidade convidada.
 
@@ -859,3 +859,5 @@ d) Quando se demonstre que a utilização de um centro de arbitragem institucion
 4 - Se se optar pela submissão de litígio a tribunal arbitral não integrado em centro de arbitragem institucionalizado, a entidade contratante deve elaborar uma avaliação de impacto dos custos que tal opção importa, designadamente quanto aos honorários de árbitros e advogados, taxas, custas e outras despesas.
 
 5 - Nos litígios de valor superior a (euro) 500 000, da decisão arbitral cabe recurso para o tribunal administrativo competente, nos termos da lei, com efeito meramente devolutivo.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 36-A/2017 - Diário da República n.º 209/2017, 2º Suplemento, Série I de 2017-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-a-2017-114132971), produz efeitos a partir de 2018-01-01

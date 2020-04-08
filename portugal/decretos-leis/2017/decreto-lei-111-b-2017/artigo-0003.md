@@ -10,7 +10,7 @@ Os artigos 1.º, 2.º, 4.º, 5.º, 9.º, 10.º, 11.º, 13.º, 14.º, 16.º, 17.�
 
 2 - O regime da contratação pública estabelecido na parte ii é aplicável à formação dos contratos públicos que, independentemente da sua designação e natureza, sejam celebrados pelas entidades adjudicantes referidas no presente Código e não sejam excluídos do seu âmbito de aplicação.
 
-3 - O presente Código é igualmente aplicável, com as necessárias adaptações, aos procedimentos destinados à atribuição unilateral, pelas entidades adjudicantes referidas no artigo seguinte, de quaisquer vantagens ou benefícios, através de ato administrativo ou equiparado, em substituição da celebração de um contrato público.
+3 - O presente Código é igualmente aplicável, com as necessárias adaptações, aos procedimentos destinados à atribuição unilateral, pelas entidades adjudicantes referidas no artigo 2.º, de quaisquer vantagens ou benefícios, através de ato administrativo ou equiparado, em substituição da celebração de um contrato público.
 
 4 - (Revogado.)
 
@@ -86,7 +86,7 @@ c) [...]
 
 d) Contratos relativos à aquisição, desenvolvimento, produção ou coprodução de programas destinados a serviços de comunicação social audiovisuais ou radiofónicos, adjudicados por prestadores de serviços de comunicação social audiovisuais ou radiofónicos, e aos contratos de tempo de antena ou de fornecimento de programas a eles adjudicados;
 
-e) Contratos que se destinem à satisfação das necessidades dos serviços periféricos ou de delegações das entidades adjudicantes referidas no artigo 2.º, situadas fora do território nacional e como tal sujeitas ao regime jurídico da lei que se considere aplicável nos termos gerais do direito internacional, exceto quanto a contratos celebrados e executados no território do Espaço Económico Europeu cujo valor seja superior ao referido nas alíneas a), b) e c) do n.º 3 do artigo 474.º, caso em que se aplica a parte ii.
+e) Contratos que se destinem à satisfação das necessidades dos serviços periféricos ou de delegações das entidades adjudicantes referidas no artigo 2.º, situadas fora do território nacional e como tal sujeitas ao regime jurídico da lei que se considere aplicável nos termos gerais do direito internacional, exceto quanto a contratos celebrados e executados no território do Espaço Económico Europeu cujo valor seja igual ou superior ao referido nas alíneas a), b) e c) do n.º 3 do artigo 474.º, caso em que se aplica a parte II.
 
 Artigo 5.º
 
@@ -334,7 +334,7 @@ Artigo 20.º
 
 a) Concurso público ou concurso limitado por prévia qualificação, com publicação de anúncio no Jornal Oficial da União Europeia, qualquer que seja o valor do contrato;
 
-b) Concurso público ou concurso limitado por prévia qualificação, sem publicação de anúncio no Jornal Oficial da União Europeia, quando o valor do contrato seja inferior ao limiares referidos nas alíneas b), c) ou d) do n.º 3 do artigo 474.º, consoante o caso;
+b) Concurso público ou concurso limitado por prévia qualificação, sem publicação de anúncio no Jornal Oficial da União Europeia, quando o valor do contrato seja inferior aos limiares referidos nas alíneas b) ou c) do n.º 3 do artigo 474.º, consoante o caso;
 
 c) Consulta prévia, com convite a pelo menos três entidades, quando o valor do contrato seja inferior a (euro) 75 000;
 
@@ -350,7 +350,7 @@ Artigo 21.º
 
 [...]
 
-1 - No caso de contratos distintos dos previstos nos artigos anteriores, que não configurem contratos de concessão de obras públicas ou de concessão de serviços públicos, ou contratos de sociedade, pode adotar-se o seguinte procedimento:
+1 - No caso de contratos distintos dos previstos nos artigos anteriores, que não configurem contratos de concessão de obras públicas ou de concessão de serviços públicos, ou contratos de sociedade, pode adotar-se um dos seguintes procedimentos:
 
 a) Concurso público, concurso limitado por prévia qualificação, procedimento de negociação, diálogo concorrencial ou parceria para a inovação, sem publicação de anúncio no Jornal Oficial da União Europeia, qualquer que seja o valor do contrato;
 
@@ -434,7 +434,7 @@ i) O contrato seja celebrado com a entidade com a qual foi celebrado o contrato 
 
 ii) Essas obras estejam em conformidade com um projeto base comum;
 
-iii) Aquele contrato tenha sido celebrado, há menos de três anos, na sequência de concurso público, de concurso limitado, de procedimento de negociação, de diálogo concorrencial ou de parceria para a inovação;
+iii) Aquele contrato tenha sido celebrado, há menos de três anos, na sequência de concurso público, de concurso limitado por prévia qualificação, de procedimento de negociação, de diálogo concorrencial ou de parceria para a inovação;
 
 iv) O anúncio do procedimento tenha sido publicado no Jornal Oficial da União Europeia, no caso de o somatório do valor estimado do contrato relativo ao ajuste direto e do preço contratual relativo ao contrato inicial ser igual ou superior ao limiar estabelecido na alínea a) do n.º 3 do artigo 474.º; e
 
@@ -828,7 +828,7 @@ d) Por referência às especificações técnicas a que se refere a alínea b), 
 
 9 - As referências mencionadas no número anterior só são autorizadas, a título excecional, no caso de não ser possível uma descrição suficientemente precisa e inteligível do objeto do contrato nos termos do n.º 7, devendo, no entanto, ser acompanhada da menção 'ou equivalente'.
 
-10 - Sempre que a entidade adjudicante recorra à possibilidade de remeter para as especificações técnicas a que se refere na alínea b) do n.º 7, não pode excluir uma proposta com o fundamento de que as obras, bens móveis ou serviços dela constantes não estão em conformidade com as suas especificações técnicas de referência, se o concorrente demonstrar na sua proposta por qualquer meio adequado, nomeadamente os meios de prova referidos no n.º 2 do artigo 49.º-A, que as soluções propostas satisfazem de modo equivalente os requisitos definidos nas especificações técnicas.
+10 - Sempre que a entidade adjudicante recorra à possibilidade de remeter para as especificações técnicas a que se refere na alínea b) do n.º 7, não pode excluir uma proposta com o fundamento de que as obras, bens móveis ou serviços dela constantes não estão em conformidade com as suas especificações técnicas de referência, se o concorrente demonstrar na sua proposta por qualquer meio adequado, nomeadamente os meios de prova referidos no artigo seguinte, que as soluções propostas satisfazem de modo equivalente os requisitos definidos nas especificações técnicas.
 
 11 - Sempre que a entidade adjudicante recorra à possibilidade, prevista na alínea a) do n.º 7, de formular especificações técnicas em termos de exigências de desempenho ou de requisitos funcionais, não deve excluir uma proposta que esteja em conformidade com uma norma nacional que transponha uma norma europeia, uma homologação técnica europeia, uma especificação técnica comum, uma norma internacional ou um sistema técnico de referência estabelecido por um organismo de normalização europeu, quando essas especificações corresponderem aos critérios de desempenho ou cumprirem os requisitos funcionais impostos.
 
@@ -942,7 +942,7 @@ a) [...]
 
 b) [...]
 
-c) Um programa preliminar, nos casos previstos no n.º 3 do artigo 43.º, competindo a elaboração do projeto de execução ao adjudicatário.
+c) Um estudo prévio, nos casos previstos no n.º 3 do artigo 43.º, competindo a elaboração do projeto de execução ao adjudicatário.
 
 3 - [...]
 
@@ -1286,7 +1286,7 @@ Artigo 81.º
 
 a) Declaração do anexo ii ao presente Código, do qual faz parte integrante;
 
-b) Documentos comprovativos de que não se encontra nas situações previstas nas alíneas b), d), e) e i) do n.º 1 do artigo 55.º
+b) Documentos comprovativos de que não se encontra nas situações previstas nas alíneas b), d), e) e h) do n.º 1 do artigo 55.º.
 
 2 - A habilitação, designadamente a titularidade de alvará e certificado de empreiteiro de obras públicas, bem como o modo de apresentação desses documentos, obedece às regras e termos a definir por portaria do membro do Governo responsável pela área das obras públicas.
 
@@ -1576,7 +1576,7 @@ Artigo 128.º
 
 [...]
 
-1 - No caso de se tratar de ajuste direto para a formação de um contrato de aquisição ou locação de bens móveis, aquisição de serviços ou empreitadas de obras públicas cujo preço contratual não seja superior a (euro) 5 000, ou no caso de empreitadas, a (euro) 10 000, a adjudicação pode ser feita pelo órgão competente para a decisão de contratar, diretamente, sobre uma fatura ou um documento equivalente apresentado pela entidade convidada, com dispensa de tramitação eletrónica.
+1 - No caso de se tratar de ajuste direto para a formação de um contrato de aquisição ou locação de bens móveis e de aquisição de serviços cujo preço contratual não seja superior a (euro) 5 000, ou no caso de empreitadas de obras públicas, a (euro) 10 000, a adjudicação pode ser feita pelo órgão competente para a decisão de contratar, diretamente, sobre uma fatura ou um documento equivalente apresentado pela entidade convidada, com dispensa de tramitação eletrónica.
 
 2 - À decisão de adjudicação prevista no número anterior está subjacente a decisão de contratar e a decisão de escolha do ajuste direto nos termos do disposto na alínea d) do artigo 19.º e na alínea d) do n.º 1 do artigo 20.º
 
@@ -1724,7 +1724,7 @@ b) [...]
 
 c) [...]
 
-d) [...]
+d) Que não sejam constituídas por todos os documentos exigidos nos termos do disposto nos n.os 1 e 2 do artigo 57.º;
 
 e) [...]
 
@@ -2294,7 +2294,7 @@ i) Atividades de construção civil enumeradas no anexo xi ao presente Código, 
 
 ii) Obras de construção de hospitais, instalações desportivas, recreativas e de ocupação de tempos livres, estabelecimentos escolares e universitários e edifícios para uso administrativo;
 
-b) Contratos de serviços subsidiados diretamente em mais de 50 % do respetivo preço contratual por entidades adjudicantes, sendo o referido preço igual ou superior aos limiares previstos nas alíneas b) e c) do n.º 3 do artigo 474.º, quando estejam associados a um contrato de empreitada de obras na aceção da alínea anterior.
+b) Contratos de serviços subsidiados diretamente em mais de 50 % do respetivo preço contratual por entidades adjudicantes, sendo o referido preço igual ou superior ao limiar previsto na alínea c) do n.º 3 do artigo 474.º, quando estejam associados a um contrato de empreitada de obras na aceção da alínea anterior.
 
 2 - As entidades adjudicantes que concedem os subsídios referidos no número anterior são responsáveis por assegurar o cumprimento das normas do presente Código, quando não forem elas próprias a celebrar os contratos subsidiados ou quando celebrarem esses contratos em nome e por conta de outras entidades.
 
@@ -2308,7 +2308,7 @@ Artigo 276.º
 
 1 - A intenção de celebrar contratos de empreitada de obras públicas cujo preço contratual seja igual ou superior ao valor referido na alínea a) do n.º 3 do artigo 474.º, por parte de concessionários de obras públicas que não sejam entidades adjudicantes, deve ser publicitada no Diário da República através de anúncio conforme modelo aprovado por portaria dos membros do Governo responsáveis pela edição do Diário da República e pelas áreas das finanças e das obras públicas.
 
-2 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio da intenção referida no n.º 1, conforme modelo constante do anexo xxi do Regulamento de Execução (UE) n.º 2015/1986, da Comissão, de 11 de novembro de 2015.
+2 - Deve ainda ser publicado no Jornal Oficial da União Europeia um anúncio da intenção referida no n.º 1, conforme modelo constante do anexo II do Regulamento de Execução (UE) n.º 2015/1986, da Comissão, de 11 de novembro de 2015.
 
 3 - [...]
 
@@ -2336,7 +2336,7 @@ d) Contratos que a lei submeta, ou que admita que sejam submetidos, a um procedi
 
 2 - As demais relações contratuais administrativas, incluindo as estabelecidas entre contraentes públicos, são regidas pela legislação especialmente aplicável, sem prejuízo da aplicação subsidiária do regime da parte iii, quando os tipos dos contratos não afastem as razões justificativas da disciplina em causa.
 
-3 - As disposições do presente capítulo que têm por objetivo a defesa dos princípios gerais da contratação pública e dos princípios da concorrência e da igualdade de tratamento e não-discriminação, e em concreto as disposições relativas aos regimes de invalidade, limites à modificação objetiva, cessão da posição contratual e subcontratação são aplicáveis, com as devidas adaptações, aos contratos sujeitos à parte ii, ainda que estes não configurem relações jurídicas contratuais administrativas.
+3 - As disposições do presente título que têm por objetivo a defesa dos princípios gerais da contratação pública e dos princípios da concorrência e da igualdade de tratamento e não-discriminação, e em concreto as disposições relativas aos regimes de invalidade, limites à modificação objetiva, cessão da posição contratual e subcontratação são aplicáveis, com as devidas adaptações, aos contratos sujeitos à parte II, ainda que estes não configurem relações jurídicas contratuais administrativas.
 
 4 - Em tudo quanto não estiver regulado no presente Código, na demais legislação administrativa ou em lei especial, e não seja suficientemente disciplinado por aplicação dos princípios gerais de direito administrativo, é subsidiariamente aplicável às relações jurídicas contratuais administrativas, com as necessárias adaptações, o direito civil.
 
@@ -2514,11 +2514,11 @@ d) O aumento total de preço originado pelas eventuais modificações não pode 
 
 e) Não pode alterar o equilíbrio económico do contrato a favor do cocontratante em termos de este ser colocado em situação mais favorável do que a resultante do equilíbrio inicialmente estabelecido.
 
-2 - Não estão sujeitas às alíneas a), b) e c) do número anterior as modificações que resultem da natureza duradoura do vínculo contratual, desde que o decurso do tempo as justifique.
+2 - Não estão sujeitas às alíneas b) e c) do número anterior as modificações que resultem da natureza duradoura do vínculo contratual, desde que o decurso do tempo as justifique.
 
 3 - A modificação dos contratos especialmente regulados no título ii da parte iii fica sujeita aos limites aí previstos.
 
-4 - Nos contratos com objeto passível de ato administrativo e demais contratos sobre o exercício de poderes públicos, o fundamento previsto na alínea b) do artigo anterior não pode conduzir à modificação do contrato por decisão judicial ou arbitral, quando esta interfira com o resultado do exercício da margem de livre decisão administrativa subjacente ao mesmo ou implique a formulação de valorações próprias do exercício da função administrativa.
+4 - Nos contratos com objeto passível de ato administrativo e demais contratos sobre o exercício de poderes públicos, o fundamento previsto na alínea a) do artigo anterior não pode conduzir à modificação do contrato por decisão judicial ou arbitral, quando esta interfira com o resultado do exercício da margem de livre decisão administrativa subjacente ao mesmo ou implique a formulação de valorações próprias do exercício da função administrativa.
 
 5 - As modificações que não respeitem os limites estabelecidos no presente Código determinam a adoção de um novo procedimento de formação de contrato, caso a entidade adjudicante mantenha a decisão de contratar.
 
@@ -2606,7 +2606,7 @@ Artigo 348.º
 
 [...]
 
-Sem prejuízo do disposto em lei especial, o empreiteiro deve afixar no local dos trabalhos, de forma visível, a identificação da obra, do dono da obra e do empreiteiro, com menção do respetivo alvará ou número de certificado de empreiteiro de obras públicas ou dos documentos previstos na portaria referida no n.º 2 do artigo 81.º
+Sem prejuízo do disposto em lei especial, o empreiteiro deve afixar no local dos trabalhos, de forma visível, a identificação da obra, do dono da obra e do empreiteiro, com menção do respetivo número de alvará ou número de certificado de empreiteiro de obras públicas ou dos documentos previstos na portaria referida no n.º 2 do artigo 81.º.
 
 Artigo 354.º
 
@@ -2889,3 +2889,5 @@ Artigo 472.º
 3 - Para efeitos do cumprimento das obrigações previstas no n.º 2 do artigo 4.º da Diretiva n.º 89/665/CEE, do Conselho, de 21 de dezembro, e no n.º 2 do artigo 12.º da Diretiva n.º 92/13/CEE, do Conselho, de 25 de fevereiro, compete ao Instituto dos Mercados Públicos, do Imobiliário e da Construção, I. P., comunicar à Comissão Europeia, até 30 de setembro de cada ano, de acordo com informação fornecida pelo Conselho Superior dos Tribunais Administrativos e Fiscais, a compilação de todas as decisões que tenham transitado em julgado no ano anterior, nos termos previstos no n.º 4 do artigo 285.º e no n.º 7 do artigo 287.º
 
 4 - [...]»
+
+> Retificado pelo/a [Declaração de Retificação n.º 36-A/2017 - Diário da República n.º 209/2017, 2º Suplemento, Série I de 2017-10-30](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/36-a-2017-114132971), produz efeitos a partir de 2018-01-01
