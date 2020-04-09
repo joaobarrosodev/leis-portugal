@@ -6,4 +6,6 @@
 
 [Artigo 2.º](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo S — Investimento Público 2020](anexo-s/anexo.md)

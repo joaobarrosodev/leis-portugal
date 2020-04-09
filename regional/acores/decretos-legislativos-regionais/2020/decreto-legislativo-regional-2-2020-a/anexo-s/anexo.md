@@ -21,3 +21,5 @@ Investimento Público 2020
 Desagregação Espacial
 
 (ver documento original)
+
+> Alterado pelo/a Assinatura do/a [Decreto Legislativo Regional n.º 10/2020/A - Diário da República n.º 70/2020, Série I de 2020-04-08](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/10-2020-131246168), em vigor a partir de 2020-04-09
