@@ -47,3 +47,5 @@ i) Automóveis utilizados no transporte escolar.
 5 - São aplicáveis as regras de segurança e higiene previstas no artigo 13.º do Decreto n.º 2-A/2020, de 20 de março, com as devidas adaptações, bem como as regras de higiene e sanitárias definidas pela Direção-Geral da Saúde.
 
 > Retificado pelo/a [Declaração de Retificação n.º 11-E/2020 - Diário da República n.º 60/2020, 2º Suplemento, Série I de 2020-03-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-e-2020-130603072), em vigor a partir de 2020-03-26
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 90/2020 - Diário da República n.º 71/2020, Série I de 2020-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/90-2020-131292957), em vigor a partir de 2020-04-10

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-03-25 | Portaria n.º 80-A/2020 |
+| 2020-04-10 | Portaria n.º 90/2020 |
