@@ -1,0 +1,7 @@
+###### Artigo 7.º — Resgate de Plano de Poupança Reforma
+
+1 - Sem prejuízo do disposto nos n.os 1 a 4 do artigo 4.º do Decreto-Lei n.º 158/2002, de 2 de julho, enquanto vigorar o estado de emergência, o valor dos Planos de Poupança Reforma (PPR) pode ser reembolsado nos termos do n.º 3, até ao limite mensal do indexante dos apoios sociais, pelos participantes desses planos e desde que um dos membros do seu agregado familiar esteja em situação de isolamento profilático ou de doença ou prestem assistência a filhos ou netos, conforme estabelecido no Decreto-Lei n.º 10-A/2020, de 13 de março, ou que tenha sido colocado em redução do período normal de trabalho ou em suspensão do contrato de trabalho, em virtude de crise empresarial, em situação de desemprego registado no Instituto do Emprego e Formação Profissional, I. P., bem como seja elegível para o apoio extraordinário à redução da atividade económica de trabalhador independente, nos termos do artigo 26.º do referido decreto-lei, ou seja trabalhador de entidades cujo estabelecimento ou atividade tenha sido objeto de encerramento determinado durante o período de estado de emergência, nos termos do artigo 9.º do Decreto n.º 2-B/2020, de 2 de abril.
+
+2 - O valor do PPR reembolsado deve corresponder ao valor da unidade de participação à data do requerimento de reembolso.
+
+3 - Para efeitos do presente artigo, não é aplicável o disposto no n.º 4 do artigo 21.º do Estatuto dos Benefícios Fiscais, desde que tenham sido subscritos até 31 de março de 2020.
