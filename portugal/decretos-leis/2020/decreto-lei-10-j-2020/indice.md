@@ -20,6 +20,8 @@
 
 [Artigo 6.º — Tutela de direitos de crédito](artigo-0006.md)
 
+[Artigo 6.º-A — Dever de prestação de informação](artigo-0006-a.md)
+
 #### Secção II — Fiscalização e regime sancionatório
 
 [Artigo 7.º — Acesso indevido a medidas de proteção](artigo-0007.md)
@@ -40,6 +42,10 @@
 
 [Artigo 13.º — Regime especial de concessão de garantia mútua](artigo-0013.md)
 
+[Artigo 13.º-A — Norma interpretativa](artigo-0013-a.md)
+
 ### Capítulo V — Disposição final
 
 [Artigo 14.º — Entrada em vigor e vigência](artigo-0014.md)
+
+[Assinatura](anexo/assinatura.md)
