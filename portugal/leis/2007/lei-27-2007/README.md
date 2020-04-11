@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-05-11 | Lei n.º 8/2011 |
 | 2014-07-10 | Lei n.º 40/2014 |
 | 2015-10-27 | Lei n.º 78/2015 |
+| 2020-04-11 | Lei n.º 7/2020 |
