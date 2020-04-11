@@ -4,9 +4,9 @@
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
-[Artigo 3.º — Âmbito de aplicação subjetivo](artigo-0003.md)
-
 [Artigo 2.º — Âmbito objetivo](artigo-0002.md)
+
+[Artigo 3.º — Âmbito de aplicação subjetivo](artigo-0003.md)
 
 [Artigo 4.º — Reagendamento de espetáculos](artigo-0004.md)
 
@@ -24,8 +24,12 @@
 
 [Artigo 11.º — Espetáculos promovidos por entidades públicas](artigo-0011.md)
 
+[Artigo 11.º-A — Intermediários](artigo-0011-a.md)
+
 [Artigo 12.º — Direito subsidiário](artigo-0012.md)
 
 [Artigo 13.º — Direito transitório formal](artigo-0013.md)
 
 [Artigo 14.º — Entrada em vigor e vigência](artigo-0014.md)
+
+[Assinatura](assinatura.md)

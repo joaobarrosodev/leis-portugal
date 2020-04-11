@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-03-26 | Decreto-Lei n.º 10-I/2020 |
+| 2020-04-11 | Declaração de Retificação n.º 18/2020 e mais 1 ato |

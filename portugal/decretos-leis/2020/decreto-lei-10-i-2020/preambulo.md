@@ -35,5 +35,3 @@ Foi promovida a audição do Conselho Nacional de Consumo.
 Assim,
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 4.º, Lei n.º 19/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/19-2020-134762426) Este Decreto-Lei, na redação introduzida pela Lei n.º 19/2020, de 29 de maio, vigora até 31 de janeiro de 2022.
