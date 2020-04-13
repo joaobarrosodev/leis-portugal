@@ -1,0 +1,61 @@
+# Decreto-Lei n.º 14-G/2020
+
+[Diploma](preambulo.md)
+
+### Capítulo I — Disposição geral
+
+[Artigo 1.º — Objeto e âmbito](artigo-0001.md)
+
+### Capítulo II — Regime excecional em matéria de realização, avaliação e certificação das aprendizagens
+
+[Artigo 2.º — Realização das aprendizagens em regime não presencial](artigo-0002.md)
+
+[Artigo 3.º — Realização das aprendizagens em regime presencial](artigo-0003.md)
+
+[Artigo 4.º — Deveres dos alunos em regime não presencial](artigo-0004.md)
+
+[Artigo 5.º — Atividades docentes em regime não presencial](artigo-0005.md)
+
+[Artigo 6.º — Avaliação externa](artigo-0006.md)
+
+[Artigo 7.º — Avaliação e conclusão do ensino básico](artigo-0007.md)
+
+[Artigo 8.º — Avaliação, aprovação de disciplinas e conclusão do ensino secundário](artigo-0008.md)
+
+[Artigo 9.º](artigo-0009.md)
+
+### Capítulo III — Regime excecional relativo ao calendário escolar
+
+[Artigo 10.º — Regime excecional relativo ao calendário escolar](artigo-0010.md)
+
+### Capítulo IV — Regime excecional relativo a matrículas e renovação de matrículas
+
+[Artigo 11.º — Matrícula e período de matrícula](artigo-0011.md)
+
+[Artigo 12.º — Divulgação das listas de crianças e alunos relativas à matrícula ou à renovação de matrícula](artigo-0012.md)
+
+[Artigo 13.º — Distribuição pelos estabelecimentos de educação ou de ensino pretendidos](artigo-0013.md)
+
+### Capítulo V — Do processo de inscrição nos exames finais nacionais
+
+[Artigo 14.º — Inscrição nos exames finais nacionais](artigo-0014.md)
+
+### Capítulo VI — Disposições relativas a pessoal
+
+[Artigo 15.º — Carreira docente e funções análogas](artigo-0015.md)
+
+[Artigo 16.º — Pessoal não docente](artigo-0016.md)
+
+[Artigo 17.º — Contratos a termo resolutivo](artigo-0017.md)
+
+### Capítulo VII — Disposições finais
+
+[Artigo 18.º — Produção de efeitos](artigo-0018.md)
+
+[Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Anexo I — (a que se refere o n.º 2 do artigo 10.º)](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o n.º 2 do artigo 10.º)](anexo-ii/anexo.md)
+
+[Anexo III — (a que se refere o n.º 3 do artigo 10.º)](anexo-iii/anexo.md)
