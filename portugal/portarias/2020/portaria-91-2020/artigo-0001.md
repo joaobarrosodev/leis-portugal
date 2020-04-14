@@ -1,0 +1,3 @@
+###### Artigo 1.º — Âmbito
+
+A presente portaria define, em execução do disposto no n.º 2 do artigo 3.º da Lei n.º 4-C/2020, de 6 de abril, que estabelece um regime excecional para as situações de mora no pagamento das rendas atendendo à situação epidemiológica provocada pelo coronavírus SARS-CoV-2 e doença COVID-19, os termos em que é efetuada a demonstração da quebra de rendimentos para efeito de aplicação daquele regime excecional a situações de incapacidade de pagamento das rendas habitacionais devidas a partir de 1 de abril de 2020 e até ao mês subsequente ao termo da vigência do estado de emergência.
