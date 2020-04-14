@@ -15,3 +15,7 @@
 7 - Para efeitos do disposto no número anterior, caso o trabalhador exerça atividade remunerada fora da empresa deve comunicar o facto ao empregador, no prazo de cinco dias a contar do início da mesma, para efeitos de eventual redução na compensação retributiva, sob pena de perda do direito da compensação retributiva e, bem assim, dever de restituição dos montantes recebidos a este titulo, constituindo a omissão uma infração disciplinar.
 
 8 - O empregador deve comunicar junto do Instituto da Segurança Social, I. P. (ISS, I. P.), a situação referida no número anterior, no prazo de dois dias a contar da data em que dela teve conhecimento.
+
+9 - Ao trabalhador abrangido pelo regime de redução do período normal de trabalho ou suspensão do contrato de trabalho que exerça atividade remunerada fora da empresa com a qual mantém a relação jurídico laboral suspensa ou cujo período normal de trabalho se encontre reduzido, na pendência da redução ou suspensão, não se aplica, excecionalmente, o n.º 7, na parte referente à eventual redução da compensação retributiva, caso a referida a atividade se exerça nas áreas do apoio social, saúde, produção alimentar, logística e distribuição.
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 14-F/2020 - Diário da República n.º 72/2020, 2º Suplemento, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-f-2020-131393157), em vigor a partir de 2020-04-14
