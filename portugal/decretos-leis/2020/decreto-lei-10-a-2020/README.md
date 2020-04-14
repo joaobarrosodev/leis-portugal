@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-03-25 | Decreto-Lei n.º 10-E/2020 |
 | 2020-04-07 | Decreto-Lei n.º 12-A/2020 e mais 1 ato |
 | 2020-04-11 | Lei n.º 5/2020 |
+| 2020-04-14 | Decreto-Lei n.º 14-F/2020 |

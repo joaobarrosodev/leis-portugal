@@ -22,4 +22,10 @@ b) A dois terços do valor da remuneração registada como base de incidência c
 
 7 - O apoio previsto no presente artigo não é cumulável com os apoios previstos no capítulo anterior, nem confere o direito à isenção do pagamento de contribuições à Segurança Social.
 
+8 - Nas situações previstas na alínea b) do n.º 1, o valor do apoio financeiro referido no n.º 3 é multiplicado pela respetiva quebra de faturação, expressa em termos percentuais.
+
+9 - Para os efeitos do número anterior, a quebra de faturação é declarada nos termos da alínea b) do n.º 1 e é sujeita a posterior verificação pela segurança social, no prazo de um ano a contar da atribuição do apoio, com base em informação solicitada à Autoridade Tributária e Aduaneira, dando lugar à eventual restituição das quantias indevidamente recebidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14-F/2020 - Diário da República n.º 72/2020, 2º Suplemento, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-f-2020-131393157), em vigor a partir de 2020-04-14
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-a-2020-131193442), em vigor a partir de 2020-04-07

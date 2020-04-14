@@ -94,6 +94,8 @@
 
 [Artigo 32.º-A — Marcação de férias](artigo-0032-a.md)
 
+[Artigo 32.º-B — Medidas de limitação de mercado](artigo-0032-b.md)
+
 [Artigo 33.º — Enquadramento no subsistema de proteção familiar](artigo-0033.md)
 
 [Artigo 34.º — Responsabilidade emergente do pagamento indevido de prestações de segurança social](artigo-0034.md)

@@ -4,7 +4,7 @@
 
 2 - O valor do apoio é correspondente a um terço da base de incidência contributiva mensualizada referente ao primeiro trimestre de 2020.
 
-3 - O apoio a que se refere os números anteriores tem por limite mínimo 1 Indexante de Apoios Sociais (IAS) e máximo de 2 1/2 IAS.
+3 - O apoio a que se refere os números anteriores tem por limite mínimo 1 Indexante de Apoios Sociais (IAS) e máximo de 2 1/2 IAS, não podendo, em qualquer caso, exceder o montante da remuneração registada como base de incidência contributiva.
 
 4 - O apoio é objeto de declaração trimestral de rendimentos, estando sujeito à correspondente contribuição social.
 
@@ -13,5 +13,7 @@
 6 - Os apoios previstos no presente artigo e no artigo anterior não podem ser percebidos simultaneamente por ambos os progenitores e só são percebidos uma vez, independentemente do número de filhos ou dependentes a cargo.
 
 7 - O apoio previsto no presente artigo não é cumulável com os apoios previstos no Decreto-Lei n.º 10-G/2020, de 26 de março.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 14-F/2020 - Diário da República n.º 72/2020, 2º Suplemento, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/14-f-2020-131393157), em vigor a partir de 2020-04-14
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-a-2020-131193442), em vigor a partir de 2020-04-07
