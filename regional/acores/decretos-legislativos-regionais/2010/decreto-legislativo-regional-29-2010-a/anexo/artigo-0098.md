@@ -11,3 +11,5 @@ b) Segundo de navegação de embarcações de pesca de comprimento entre perpend
 a) Tenha um ano de embarque, com a categoria de mestre costeiro pescador, em embarcações de pesca de comprimento entre perpendiculares igual ou superior a 24 m ou de arqueação bruta igual ou superior a 100;
 
 b) Tenha obtido aprovação em exame de avaliação de aptidão para mestre do largo pescador.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

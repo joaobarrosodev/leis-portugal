@@ -2,6 +2,8 @@
 
 [Diploma](preambulo.md)
 
+[Anexo](anexo/anexo.md)
+
 ### Capítulo I — Disposições gerais
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
@@ -382,6 +384,8 @@
 
 [Artigo 178.º — Fiscalização de actividades](anexo/artigo-0178.md)
 
+[Artigo 178.º-A — Controlo, inspeção e vigilância](anexo/artigo-0178-a.md)
+
 [Artigo 179.º — Sistema de monitorização contínua da actividade da pesca](anexo/artigo-0179.md)
 
 [Artigo 180.º — Autoridade regional de pesca](anexo/artigo-0180.md)
@@ -392,9 +396,13 @@
 
 [Artigo 183.º — Responsabilidade das pessoas colectivas e equiparadas](anexo/artigo-0183.md)
 
+[Artigo 183.º-A — Responsabilidade pelas contraordenações](anexo/artigo-0183-a.md)
+
 [Artigo 184.º — Destino das receitas das coimas](anexo/artigo-0184.md)
 
 [Artigo 185.º — Das contra-ordenações](anexo/artigo-0185.md)
+
+[Artigo 185.º-A — Contraordenações](anexo/artigo-0185-a.md)
 
 [Artigo 186.º — Contra-ordenações laborais](anexo/artigo-0186.md)
 
@@ -406,9 +414,33 @@
 
 [Artigo 190.º — Sanções acessórias](anexo/artigo-0190.md)
 
+[Artigo 190.º-A — Aplicação de sanções acessórias](anexo/artigo-0190-a.md)
+
+[Artigo 190.º-B — Pressupostos de aplicação de sanções acessórias](anexo/artigo-0190-b.md)
+
+[Artigo 190.º-C — Efeitos da perda](anexo/artigo-0190-c.md)
+
+[Artigo 190.º-D — Infrações graves e aplicação do sistema de pontos](anexo/artigo-0190-d.md)
+
+[Artigo 190.º-E — Imputação dos pontos](anexo/artigo-0190-e.md)
+
+[Artigo 190.º-F — Regime de aplicação e anulação de pontos](anexo/artigo-0190-f.md)
+
+[Artigo 190.º-G — Efeitos da aplicação de pontos](anexo/artigo-0190-g.md)
+
+[Artigo 190.º-H — Imputação de pontos aos capitães de navio de pesca](anexo/artigo-0190-h.md)
+
 [Artigo 191.º — Entidade competente para aplicação das coimas e sanções acessórias](anexo/artigo-0191.md)
 
-[Artigo 192.º — Auto de notícia](anexo/artigo-0192.md)
+[Artigo 192.º — Auto de notícia ou de denúncia](anexo/artigo-0192.md)
+
+[Artigo 192.º-A — Elementos do auto de notícia e de denúncia](anexo/artigo-0192-a.md)
+
+[Artigo 192.º-B — Notificações](anexo/artigo-0192-b.md)
+
+[Artigo 192.º-C — Testemunhas](anexo/artigo-0192-c.md)
+
+[Artigo 192.º-D — Adiamento de diligência de inquirição de testemunhas](anexo/artigo-0192-d.md)
 
 [Artigo 193.º — Denúncia](anexo/artigo-0193.md)
 
@@ -416,9 +448,15 @@
 
 [Artigo 195.º — Medidas cautelares](anexo/artigo-0195.md)
 
+[Artigo 195.º-A — Medida substitutiva da medida cautelar](anexo/artigo-0195-a.md)
+
+[Artigo 195.º-B — Prazo das medidas cautelares](anexo/artigo-0195-b.md)
+
 [Artigo 196.º — Venda antecipada dos bens apreendidos](anexo/artigo-0196.md)
 
 [Artigo 197.º — Garantia de pagamento](anexo/artigo-0197.md)
+
+[Artigo 197.º-A — Efeitos da impugnação judicial](anexo/artigo-0197-a.md)
 
 [Artigo 198.º — Agentes não domiciliados na Região](anexo/artigo-0198.md)
 

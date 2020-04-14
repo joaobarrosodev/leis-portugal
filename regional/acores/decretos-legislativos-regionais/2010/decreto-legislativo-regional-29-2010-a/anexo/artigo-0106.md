@@ -11,3 +11,5 @@ b) Segundo de máquinas em embarcações regionais de pesca de potência inferio
 3 - O disposto no número anterior é extensível aos inscritos marítimos certificados ao abrigo de legislação anterior.
 
 4 - Têm também acesso à categoria de maquinista prático de 3.ª classe, o ajudante de maquinista, o mecânico de bordo e o marinheiro-maquinista que, após a obtenção das respectivas categorias, tenham um ano de embarque, em embarcações com máquinas propulsoras de combustão interna de potência igual ou superior a 350 kW.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

@@ -35,3 +35,7 @@ e) Minuta do contrato de afretamento acordada entre as partes.
 8 - A autorização referida no n.º 1 é precedida de audição da associação representativa da frota a nível regional, quando a embarcação em causa não for regional, ou da associação representativa da frota da ilha em causa, no caso de embarcação regional.
 
 9 - A autorização referida no n.º 1 é concedida pelo prazo máximo definido por despacho do membro do Governo Regional responsável pelas pescas, caducando logo que deixem de subsistir os motivos determinantes da sua concessão, se estes se verificarem antes de decorrido aquele prazo.
+
+10 - Sem prejuízo do disposto no número anterior, a autorização referida no n.º 1 pode ser renovada automaticamente, caso se mantenham as condições que levaram à atribuição da autorização inicial, bem como outras que à data da renovação sejam exigidas, desde que a possibilidade de renovação conste expressamente do despacho a que se refere o número anterior.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

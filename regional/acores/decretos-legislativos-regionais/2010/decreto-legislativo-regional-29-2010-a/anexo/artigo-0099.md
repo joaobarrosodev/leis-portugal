@@ -25,3 +25,5 @@ b) Segundo de navegação, de embarcações de pesca de comprimento entre perpen
 a) Tenha um ano de embarque, com a categoria de contramestre-pescador, em embarcações de pesca de comprimento entre perpendiculares igual ou superior a 12 m ou de arqueação bruta igual ou superior a 35;
 
 b) Tenha obtido aprovação em exame de avaliação de aptidão para mestre costeiro pescador ou esteja habilitado com o curso de promoção para mestre costeiro pescador.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

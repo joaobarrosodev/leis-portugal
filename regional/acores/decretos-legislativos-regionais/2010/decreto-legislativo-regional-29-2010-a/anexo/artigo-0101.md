@@ -15,3 +15,5 @@ b) O arrais de pesca local que, após a obtenção desta categoria, satisfaça, 
 i) Tenha seis meses de embarque em embarcações de pesca;
 
 ii) Tenha obtido aprovação em exame de avaliação de aptidão para arrais de pesca ou esteja habilitado com o curso de promoção para arrais de pesca.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

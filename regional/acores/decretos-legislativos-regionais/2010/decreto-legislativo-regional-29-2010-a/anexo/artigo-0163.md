@@ -17,3 +17,5 @@ f) Maquinista prático de 2.ª classe.
 2 - Os cursos de promoção referidos no número anterior são facultativos, podendo o marítimo optar pelo exame de avaliação da aptidão referido nos artigos 99.º, 100.º, 101.º, 102.º, 104.º e 105.º
 
 3 - O aproveitamento nos cursos referidos no n.º 1 ou nos exames de avaliação da aptidão referidos no número anterior, sem prejuízo de outros requisitos legais, confere o direito à inscrição marítima nas categorias com a mesma designação.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

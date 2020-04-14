@@ -10,8 +10,10 @@ c) Se se mostram satisfeitos os mesmos requisitos exigidos pela legislação reg
 
 2 - No processo de análise do pedido, ao departamento do Governo Regional responsável pelas pescas cumpre:
 
-a) Confirmar, junto do IPTM e das entidades competentes do Estado membro, a autenticidade dos documentos apresentados quando os mesmos suscitem dúvidas justificadas;
+a) Confirmar, junto das entidades competentes do Estado-Membro, a autenticidade dos documentos apresentados quando os mesmos suscitem dúvidas justificadas;
 
 b) Estabelecer as regras de funcionamento e de execução das medidas de compensação que vierem a ser adoptadas nos termos do artigo 133.º deste diploma;
 
 c) Esclarecer o requerente e prestar-lhe as informações relevantes de natureza técnica, laboral ou social relativas ao exercício da actividade marítima.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

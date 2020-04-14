@@ -1,19 +1,17 @@
 ###### Artigo 161.º — Cursos ministrados ou a ministrar aos marítimos na área da marinha de pesca açoriana
 
-1 - Os cursos ministrados ou a ministrar aos marítimos, na área da marinha regional de pesca, são os seguintes:
+1 - Os cursos a ministrar para o exercício da atividade de marítimo são os seguintes:
 
-a) Para o escalão da mestrança:
+a) De nível de gestão;
 
-i) Cursos de promoção;
+b) De nível operacional;
 
-b) Para o escalão da marinhagem:
+c) De nível de apoio;
 
-i) Cursos de preparação;
+d) De qualificação;
 
-ii) Cursos de formação.
+e) De reciclagem e de atualização.
 
-2 - Podem ainda ser ministrados aos marítimos, para além dos referidos no número anterior, os seguintes cursos:
+2 - (Revogado.)
 
-a) Cursos de qualificação;
-
-b) Cursos de reciclagem.
+> Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

@@ -15,3 +15,5 @@ a) No caso de marinheiro-pescador, tenham seis meses de embarque em embarcaçõe
 b) No caso de pescador, tenham um ano de embarque em embarcações de pesca, após a obtenção desta categoria;
 
 c) E, em ambos os casos, tenham obtido aprovação em exame de avaliação de aptidão para arrais de pesca local ou estejam habilitados com o curso de promoção para arrais de pesca local.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

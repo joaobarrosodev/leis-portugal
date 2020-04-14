@@ -107,3 +107,5 @@ i) Não retirar a embarcação do porto ou núcleo de pesca após ter sido notif
 6 - Os montantes das coimas estabelecidos nos n.os 1 a 4 poderão ser reduzidos a metade sempre que as infracções sejam praticadas com embarcações de convés aberto ou sem auxílio de embarcações.
 
 7 - Se o mesmo facto constituir simultaneamente crime e contra-ordenação, será o agente punido a título de crime, sem prejuízo das sanções acessórias previstas para a contra-ordenação.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

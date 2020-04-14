@@ -9,3 +9,5 @@ b) Que o agente pratique o facto no seu próprio interesse e o representante act
 2 - O disposto no número anterior vale ainda que seja ineficaz o acto jurídico fonte dos respectivos poderes.
 
 3 - As pessoas colectivas, sociedades e outras entidades referidas no n.º 1 respondem solidariamente, nos termos da lei civil, pelo pagamento das coimas em que forem condenados os agentes das infracções previstas no presente diploma, nos termos dos números anteriores.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14

@@ -31,3 +31,5 @@ i) Suspensão ou interdição de aquisição de pescado em lota.
 6 - Sempre que os bens apreendidos respeitem a artes e apetrechos de pesca, devem os mesmos ser afectos ao Departamento de Oceanografia e Pescas, da Universidade dos Açores, salvo se não estiverem interessados, caso em que se observará o disposto no número seguinte.
 
 7 - Sem prejuízo do disposto nos números anteriores, serão destruídos os bens declarados perdidos a título de sanção acessória que não estiverem em conformidade com os requisitos ou características legalmente estabelecidos.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 11/2020/A - Diário da República n.º 72/2020, Série I de 2020-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-131338911), em vigor a partir de 2020-04-14
