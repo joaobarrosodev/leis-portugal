@@ -1,0 +1,13 @@
+###### Artigo 26.º — Reforço dos meios e poderes da Autoridade para as Condições do Trabalho
+
+1 - Durante a vigência do presente decreto e de forma a reforçar os direitos e garantias dos trabalhadores, sempre que inspetor do trabalho verifique a existência de indícios de um despedimento em violação dos artigos 381.º, 382.º, 383.º ou 384.º do Código do Trabalho, aprovado pela Lei n.º 7/2009, de 12 de fevereiro, na sua redação atual, lavra um auto e notifica o empregador para regularizar a situação.
+
+2 - Com a notificação ao empregador nos termos do número anterior e até à regularização da situação do trabalhador ou ao trânsito em julgado da decisão judicial, conforme os casos, o contrato de trabalho em causa não cessa, mantendo-se todos os direitos das partes, nomeadamente o direito à retribuição, bem como as inerentes obrigações perante o regime geral de segurança social.
+
+3 - Durante a vigência do presente decreto e para permitir o reforço de emergência em recursos humanos de forma a assegurar a capacidade de resposta da Autoridade para as Condições do Trabalho:
+
+a) É dispensado o acordo do órgão ou serviço de origem, previsto no artigo 94.º da Lei Geral do Trabalho Em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual, e bem assim como o disposto na alínea a) do n.º 2 do Despacho n.º 3614-D/2020, publicado no Diário da República, 2.ª série, n.º 58, de 23 de março, relativamente a processos de mobilidade de inspetores e técnicos superiores para a Autoridade para as Condições do Trabalho, iniciados antes ou após a entrada em vigor do presente decreto;
+
+b) Mediante despacho do Primeiro-Ministro e do membro do Governo responsável pela área do trabalho, solidariedade e segurança social, podem ser requisitados inspetores e técnicos superiores dos serviços de inspeção previstos no artigo 3.º do Decreto-Lei n.º 276/2007, de 31 de julho, para reforço temporário da Autoridade para as Condições do Trabalho, sendo para este efeito dispensado o acordo dos dirigentes máximos dos serviços mencionados no número anterior e do respetivo trabalhador, que deve exercer, preferencialmente, a sua atividade na área geográfica prevista no n.º 1 do artigo 95.º da Lei Geral do Trabalho Em Funções Públicas, aprovada em anexo à Lei n.º 35/2014, de 20 de junho, na sua redação atual, e se mantém sujeitos ao regime jurídico e disciplinar que decorre do seu vínculo laboral;
+
+c) A Autoridade para as Condições do Trabalho fica autorizada a contratar aquisição de serviços externos que auxiliem a execução da sua atividade, ao abrigo do disposto no regime excecional de contratação pública previsto no Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual.
