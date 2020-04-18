@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2009-04-09 | Decreto-Lei n.º 89/2009 |
 | 2012-07-01 | Decreto-Lei n.º 133/2012 |
 | 2019-10-04 | Lei n.º 90/2019 |
+| 2020-04-18 | Decreto-Lei n.º 14-D/2020 |
