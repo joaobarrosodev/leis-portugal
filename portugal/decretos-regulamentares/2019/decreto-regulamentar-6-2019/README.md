@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-10-22 | Decreto Regulamentar n.º 6/2019 |
+| 2020-04-19 | Declaração de Retificação n.º 60-A/2019 |

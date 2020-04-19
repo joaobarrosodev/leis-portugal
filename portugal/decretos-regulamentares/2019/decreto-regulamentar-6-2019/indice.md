@@ -20,6 +20,8 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — (a que se refere o n.º 1 do artigo 4.º)](anexo-i/anexo.md)
 
 [Anexo II — (a que se refere o n.º 2 do artigo 4.º)](anexo-ii/anexo.md)
@@ -31,3 +33,9 @@
 [Anexo V — (a que se refere o n.º 5 do artigo 4.º)](anexo-v/anexo.md)
 
 [Anexo VI — (a que se refere o n.º 6 do artigo 4.º)](anexo-vi/anexo.md)
+
+[Anexo VII](anexo-vii/anexo.md)
+
+### Capítulo I — Sinalização do trânsito
+
+> Aditado pelo/a [Declaração de Retificação n.º 60-A/2019 - Diário da República n.º 245/2019, 1º Suplemento, Série I de 2019-12-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/60-a-2019-127498156), em vigor a partir de 2020-04-19
