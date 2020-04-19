@@ -6,4 +6,8 @@
 
 3 - Os sinais de perigo, com excepção dos previstos no número anterior, têm a forma de um triângulo equilátero e são colocados com o lado que serve de base ao símbolo na posição horizontal e o ângulo oposto para o alto.
 
-4 - Os sinais de perigo devem obedecer às características fixadas no quadro I, em anexo.
+4 - O sinal A29 é complementado com painel adicional indicativo do tipo de perigo, devendo ser utilizado apenas quando não exista sinal adequado ao perigo prevalecente.
+
+5 - Os sinais de perigo devem obedecer às características fixadas no quadro I, em anexo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19

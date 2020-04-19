@@ -1,6 +1,6 @@
 ###### Artigo 103.º — Sinais dos agentes reguladores de trânsito
 
-Os sinais dos agentes reguladores do trânsito são os seguintes:
+Os sinais dos agentes reguladores do trânsito, representados no quadro LII, em anexo, são os seguintes:
 
 a) Paragem do trânsito que venha de frente - braço levantado verticalmente, com a palma da mão para a frente;
 
@@ -13,3 +13,5 @@ d) Sinal para fazer avançar o trânsito da frente - braço levantado, com movim
 e) Sinal para fazer avançar o trânsito da direita - braço direito levantado, com movimento de antebraço da direita para a esquerda e a palma da mão voltada para a esquerda;
 
 f) Sinal para fazer avançar o trânsito da esquerda - braço esquerdo levantado, com movimento do antebraço da esquerda para a direita e a palma da mão voltada para a direita.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19

@@ -16,9 +16,9 @@
 
 [Artigo 1.º — Princípios gerais](anexo/artigo-0001.md)
 
-[Artigo 2.º — Sinalização do trânsito](anexo/artigo-0002.md)
+[Artigo 2.º — Tipos de sinalização do trânsito](anexo/artigo-0002.md)
 
-[Artigo 3.º — Instalação dos sinais](anexo/artigo-0003.md)
+[Artigo 3.º — Competência para a instalação dos sinais](anexo/artigo-0003.md)
 
 [Artigo 4.º — Definições](anexo/artigo-0004.md)
 
@@ -56,17 +56,19 @@
 
 [Artigo 18.º — Cores](anexo/artigo-0018.md)
 
-#### Secção III — Enumeração dos sinais
+#### Secção III — Enumeração, significado, características e regras especiais de colocação dos sinais
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19
 
 ##### Subsecção I — Sinais de perigo
 
-[Artigo 19.º — Sinais de perigo](anexo/artigo-0019.md)
+[Artigo 19.º — Enumeração e significado dos sinais de perigo](anexo/artigo-0019.md)
 
 [Artigo 20.º — Colocação e características](anexo/artigo-0020.md)
 
 ##### Subsecção II — Sinais de cedência de passagem
 
-[Artigo 21.º — Sinais de cedência de passagem](anexo/artigo-0021.md)
+[Artigo 21.º — Enumeração e significado dos sinais de cedência de passagem](anexo/artigo-0021.md)
 
 [Artigo 22.º — Colocação e características](anexo/artigo-0022.md)
 
@@ -74,7 +76,7 @@
 
 ##### Subsecção III — Sinais de proibição
 
-[Artigo 24.º — Sinais de proibição](anexo/artigo-0024.md)
+[Artigo 24.º — Enumeração e significado dos sinais de proibição](anexo/artigo-0024.md)
 
 [Artigo 25.º — Colocação e características](anexo/artigo-0025.md)
 
@@ -82,7 +84,9 @@
 
 ##### Subsecção IV — Sinais de obrigação
 
-[Artigo 27.º — Sinais de obrigação](anexo/artigo-0027.md)
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19
+
+[Artigo 27.º — Enumeração e significado dos sinais de obrigação](anexo/artigo-0027.md)
 
 [Artigo 28.º — Colocação e características](anexo/artigo-0028.md)
 
@@ -90,25 +94,25 @@
 
 ##### Subsecção V — Sinais de prescrição específica
 
-[Artigo 30.º — Sinais de selecção de vias](anexo/artigo-0030.md)
+[Artigo 30.º — Enumeração e significado dos sinais de seleção de vias](anexo/artigo-0030.md)
 
-[Artigo 31.º — Sinais de afectação de vias](anexo/artigo-0031.md)
+[Artigo 31.º — Enumeração e significados sinais de afetação de vias](anexo/artigo-0031.md)
 
-[Artigo 32.º — Sinais de zona](anexo/artigo-0032.md)
+[Artigo 32.º — Enumeração, significado e colocação dos sinais de zona](anexo/artigo-0032.md)
 
-[Artigo 33.º — Colocação e características](anexo/artigo-0033.md)
+[Artigo 33.º — Colocação e características dos sinais de seleção de vias, de afetação de vias e de zona](anexo/artigo-0033.md)
 
 ##### Subsecção VI — Sinais de indicação
 
-[Artigo 34.º — Sinais de informação](anexo/artigo-0034.md)
+[Artigo 34.º — Enumeração e significado dos sinais de informação](anexo/artigo-0034.md)
 
 [Artigo 35.º — Colocação e características](anexo/artigo-0035.md)
 
-[Artigo 36.º — Sinais de pré-sinalização](anexo/artigo-0036.md)
+[Artigo 36.º — Enumeração e significado dos sinais de pré-sinalização](anexo/artigo-0036.md)
 
 [Artigo 37.º — Colocação e características](anexo/artigo-0037.md)
 
-[Artigo 38.º — Sinais de direcção](anexo/artigo-0038.md)
+[Artigo 38.º — Enumeração e significado dos sinais de direção](anexo/artigo-0038.md)
 
 [Artigo 38.º-A — Outros sinais de direcção](anexo/artigo-0038-a.md)
 
@@ -118,33 +122,35 @@
 
 [Artigo 41.º — Colocação e características](anexo/artigo-0041.md)
 
-[Artigo 42.º — Sinais de identificação de localidades](anexo/artigo-0042.md)
+[Artigo 42.º — Enumeração e significado dos sinais de identificação de localidades](anexo/artigo-0042.md)
 
 [Artigo 43.º — Colocação e características](anexo/artigo-0043.md)
 
-[Artigo 44.º — Sinais complementares](anexo/artigo-0044.md)
+[Artigo 44.º — Enumeração e significado dos sinais complementares](anexo/artigo-0044.md)
 
 [Artigo 45.º — Colocação e características](anexo/artigo-0045.md)
 
-[Artigo 46.º — Painéis adicionais](anexo/artigo-0046.md)
+[Artigo 46.º — Enumeração e significado dos painéis adicionais](anexo/artigo-0046.md)
 
 [Artigo 47.º — Colocação e características](anexo/artigo-0047.md)
 
 ##### Subsecção VII — Sinalização de mensagem variável
 
-[Artigo 48.º — Domínio de aplicação](anexo/artigo-0048.md)
+[Artigo 48.º — Identificação, aplicação e utilização](anexo/artigo-0048.md)
 
 [Artigo 49.º — Domínio de utilização](anexo/artigo-0049.md)
 
+[Artigo 49.º-A — Identificação, enumeração e significado dos sinais próprios de mensagem variável](anexo/artigo-0049-a.md)
+
 [Artigo 50.º — Material](anexo/artigo-0050.md)
 
-[Artigo 51.º — Dimensões](anexo/artigo-0051.md)
+[Artigo 51.º — Características](anexo/artigo-0051.md)
 
 [Artigo 52.º — Colocação](anexo/artigo-0052.md)
 
 ##### Subsecção VIII — Sinalização turístico-cultural
 
-[Artigo 53.º — Sinais turístico-culturais](anexo/artigo-0053.md)
+[Artigo 53.º — Enumeração e significado dos sinais turístico-culturais](anexo/artigo-0053.md)
 
 [Artigo 54.º — Domínio de aplicação](anexo/artigo-0054.md)
 
@@ -158,23 +164,23 @@
 
 [Artigo 58.º — Marcas rodoviárias](anexo/artigo-0058.md)
 
-[Artigo 59.º — Características](anexo/artigo-0059.md)
+[Artigo 59.º — Características e colocação](anexo/artigo-0059.md)
 
-[Artigo 60.º — Marcas longitudinais](anexo/artigo-0060.md)
+[Artigo 60.º — Enumeração e significado das marcas longitudinais](anexo/artigo-0060.md)
 
-[Artigo 61.º — Marcas transversais](anexo/artigo-0061.md)
+[Artigo 61.º — Enumeração e significado das marcas transversais](anexo/artigo-0061.md)
 
-[Artigo 62.º — Marcas reguladoras do estacionamento e paragem](anexo/artigo-0062.md)
+[Artigo 62.º — Enumeração e significado das marcas de estacionamento e paragem](anexo/artigo-0062.md)
 
-[Artigo 63.º — Marcas orientadoras de sentidos de trânsito](anexo/artigo-0063.md)
+[Artigo 63.º — Enumeração e significado das marcas orientadoras de sentidos de trânsito](anexo/artigo-0063.md)
 
-[Artigo 64.º — Marcas diversas e guias](anexo/artigo-0064.md)
+[Artigo 64.º — Enumeração e significado das marcas diversas](anexo/artigo-0064.md)
 
 [Artigo 65.º — Sanções](anexo/artigo-0065.md)
 
 [Artigo 66.º — Dispositivos retrorreflectores complementares](anexo/artigo-0066.md)
 
-[Artigo 67.º — Características](anexo/artigo-0067.md)
+[Artigo 67.º — Colocação e características dos dispositivos complementares](anexo/artigo-0067.md)
 
 ### Capítulo IV — Sinalização luminosa
 
@@ -186,7 +192,7 @@
 
 [Artigo 71.º — Luzes intermitentes](anexo/artigo-0071.md)
 
-[Artigo 72.º — Vias de sentido reversível](anexo/artigo-0072.md)
+[Artigo 72.º — Sinais luminosos de afetação de vias](anexo/artigo-0072.md)
 
 [Artigo 73.º — Sinais específicos para transporte colectivo de passageiros](anexo/artigo-0073.md)
 
@@ -200,7 +206,7 @@
 
 #### Secção I — Princípios gerais
 
-[Artigo 77.º](anexo/artigo-0077.md)
+[Artigo 77.º — Sinalização temporária](anexo/artigo-0077.md)
 
 [Artigo 78.º — Domínio de aplicação](anexo/artigo-0078.md)
 
@@ -226,15 +232,17 @@
 
 [Artigo 88.º — Sinalização final](anexo/artigo-0088.md)
 
-#### Secção III — Enumeração e características dos sinais
+#### Secção III — Características e identificação dos sinais
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19
 
 [Artigo 89.º — Princípios gerais](anexo/artigo-0089.md)
 
-[Artigo 90.º — Sinais verticais](anexo/artigo-0090.md)
+[Artigo 90.º — Enumeração, significado e características dos sinais verticais](anexo/artigo-0090.md)
 
 [Artigo 91.º — Marcas rodoviárias](anexo/artigo-0091.md)
 
-[Artigo 92.º — Sinalização luminosa](anexo/artigo-0092.md)
+[Artigo 92.º — Sinalização luminosa e sinalização de mensagem variável](anexo/artigo-0092.md)
 
 [Artigo 93.º — Dispositivos complementares](anexo/artigo-0093.md)
 
@@ -271,3 +279,5 @@
 ### Capítulo VII — Sinais dos condutores
 
 [Artigo 105.º — Modo de sinalizar](anexo/artigo-0105.md)
+
+[Anexo — Quadros](anexo-2/anexo.md)

@@ -1,4 +1,4 @@
-###### Artigo 21.º — Sinais de cedência de passagem
+###### Artigo 21.º — Enumeração e significado dos sinais de cedência de passagem
 
 Os sinais de cedência de passagem, representados no quadro XXIII, em anexo, são os seguintes:
 
@@ -19,5 +19,7 @@ B7 - aproximação de rotunda: indicação da proximidade de uma praça formada 
 B8 - cruzamento com via sem prioridade: indicação de cruzamento com via em que os condutores que nela transitem devem ceder passagem;
 
 B9a, B9b, B9c e B9d - entroncamento com via sem prioridade: indicação de entroncamento com via em que os condutores que nela transitem devem ceder passagem; os símbolos indicam a configuração do entroncamento.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar n.º 41/2002 - Diário da República n.º 191/2002, Série I-B de 2002-08-20](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/41-2002-171679), em vigor a partir de 2002-08-25

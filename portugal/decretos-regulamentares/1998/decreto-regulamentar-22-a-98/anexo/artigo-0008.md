@@ -6,7 +6,7 @@ a) Sinais de cedência de passagem - informam os condutores da existência de um
 
 b) Sinais de proibição - transmitem aos utentes a interdição de determinados comportamentos;
 
-c) Sinais de obrigação - transmitem aos utentes a imposição de determinados comportamentos;
+c) Sinais de obrigação - transmitem aos utentes a imposição de determinados comportamentos, bem como a interdição de outros comportamentos incompatíveis com a obrigação imposta;
 
 d) Sinais de prescrição específica - transmitem aos utentes a imposição ou proibição de determinados comportamentos e abrangem:
 
@@ -15,3 +15,5 @@ d) Sinais de prescrição específica - transmitem aos utentes a imposição ou 
 2.º Sinais de afectação de vias;
 
 3.º Sinais de zona.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19

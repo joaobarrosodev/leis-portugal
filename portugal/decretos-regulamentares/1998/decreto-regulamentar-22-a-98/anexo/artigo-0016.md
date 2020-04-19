@@ -7,3 +7,9 @@
 3 - Em circunstâncias especiais, dentro das localidades ou para repetir um sinal, podem utilizar-se, excepcionalmente, sinais de dimensões inferiores às previstas.
 
 4 - Os vértices dos sinais e dos painéis adicionais devem ser arredondados, de acordo com os quadros referidos no n.º 1.
+
+5 - O painel a que refere o n.º 3 do artigo 13.º deve conter apenas um sinal, podendo também conter inscrições, as quais não podem exceder duas linhas.
+
+6 - Nas faixas de rodagem que comportem mais de uma via de trânsito no mesmo sentido, o sinal colocado nos termos da alínea a) do n.º 2 do artigo 12.º é incluído em painel dimensionado de acordo com as regras dos sinais de seleção de vias constantes do quadro XVI, em anexo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19

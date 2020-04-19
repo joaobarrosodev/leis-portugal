@@ -25,3 +25,5 @@ e) Pode ultrapassar-me - estende-se horizontalmente o braço do lado do volante,
 a) Os sinais referidos nas alíneas a), b) e e) devem ser feitos com o braço esquerdo;
 
 b) Os sinais referidos nas alíneas c) e d) devem ser feitos estendendo horizontalmente o braço esquerdo ou direito, com a palma da mão voltada para a frente, consoante a direcção para que o condutor pretende voltar.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar n.º 6/2019 - Diário da República n.º 203/2019, Série I de 2019-10-22](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar/6-2019-125560578), em vigor a partir de 2020-04-19

@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-07-01 | Decreto Regulamentar n.º 13/2003 |
 | 2010-05-01 | Decreto-Lei n.º 39/2010 |
 | 2011-03-08 | Decreto Regulamentar n.º 2/2011 |
+| 2020-04-19 | Decreto Regulamentar n.º 6/2019 |
