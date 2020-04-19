@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-03-31 | REGULAMENTO (UE) N. o 260/2012 |
 | 2019-04-18 | REGULAMENTO (UE) 2019/518 |
 | 2019-12-15 | leis-portugal (ato por identificar) |
+| 2020-04-19 | leis-portugal (ato por identificar) |

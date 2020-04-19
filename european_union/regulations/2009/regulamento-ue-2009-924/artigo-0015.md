@@ -2,7 +2,7 @@
 
 1. Até 19 de abril de 2022, a Comissão deve apresentar ao Parlamento Europeu, ao Conselho, ao BCE e ao Comité Económico e Social Europeu um relatório sobre a aplicação e o impacto do presente regulamento, que deve conter, em especial:
 
-a) Uma avaliação da forma como os prestadores de serviços de pagamento aplicam o artigo 3.º do presente regulamento, com a redação que lhe foi dada pelo Regulamento (UE) 2019/518 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/c8558b64-64bc-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0006));
+a) Uma avaliação da forma como os prestadores de serviços de pagamento aplicam o artigo 3.º do presente regulamento, com a redação que lhe foi dada pelo Regulamento (UE) 2019/518 do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a274883f-83d5-11ea-bf12-01aa75ed71a1.0019.02/DOC_1#E0006));
 
 b) Uma avaliação da evolução dos volumes e encargos dos pagamentos nacionais e transfronteiriços nas moedas nacionais dos Estados-Membros e em euros desde a adoção do Regulamento (UE) 2019/518;
 
