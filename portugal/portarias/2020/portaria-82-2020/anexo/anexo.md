@@ -18,7 +18,7 @@ I - Serviços na área da saúde [para além dos profissionais de saúde referid
 
 8 - Serviços de importação e aquisição de matérias-primas destinadas ao fabrico de substâncias ativas, medicamentos, incluindo os medicamentos contendo substâncias controladas, dispositivos médicos e outros produtos de saúde, biocidas e equipamentos de proteção individual.
 
-9 - Serviços de fabrico, comercialização, distribuição por grosso, importação, exportação e dispensa de medicamentos, de especialidades farmacêuticas, dispositivos médicos e outros produtos de saúde, biocidas e equipamentos de proteção individual.
+9 - Serviços de fabrico, comercialização, distribuição por grosso, importação, exportação e dispensa de medicamentos, de especialidades farmacêuticas, dispositivos médicos e outros produtos de saúde, biocidas e equipamentos de proteção individual, bem como serviços de suporte a estas atividades, designadamente de embalamento para a indústria farmacêutica, incluindo o embalamento secundário.
 
 10 - Serviços de fornecimento de medicamentos a farmácias de oficina.
 
@@ -32,7 +32,7 @@ I - Serviços na área da saúde [para além dos profissionais de saúde referid
 
 15 - Serviços de fornecimento de material radioativo para fins clínicos ou médicos.
 
-II - Forças e serviços de segurança, serviços de proteção e socorro, Forças Armadas, outros serviços de segurança interna e serviços de justiça
+II - Forças e serviços de segurança, serviços de proteção e socorro, Forças Armadas, outros serviços de segurança interna, serviços de justiça e de fiscalização
 
 1 - Gabinete da Secretária-Geral do Sistema de Segurança Interna.
 
@@ -96,9 +96,11 @@ II - Forças e serviços de segurança, serviços de proteção e socorro, Forç
 
 31 - Serviços de justiça - tribunais.
 
-III - Serviços de ação e apoio social
+32 - Autoridade de Segurança Alimentar e Económica.
 
-1 - Serviços do Instituto da Segurança Social, I. P. (ISS), da Autoridade para as Condições do Trabalho (ACT), do Instituto do Emprego e Formação Profissional (IEFP) e da Direção-Geral do Emprego e das Relações de Trabalho (DGERT), para garantir a aplicação das medidas de resposta ao COVID-19, designadamente:
+III - Serviços de ação e apoio social e na área da educação
+
+1 - Serviços do Instituto da Segurança Social, I. P. (ISS), da Autoridade para as Condições do Trabalho (ACT), do Instituto do Emprego e Formação Profissional (IEFP), do Instituto de Informática, I. P., e da Direção-Geral do Emprego e das Relações de Trabalho (DGERT), para garantir a aplicação das medidas de resposta ao COVID-19, designadamente:
 
 a) Análise e processamento das prestações sociais;
 
@@ -144,6 +146,14 @@ d) Serviços da ACT essenciais ao acesso às prestações sociais.
 
 19 - Unidades e equipamentos da Fundação INATEL no âmbito da disponibilização de apoio, nos termos do Despacho n.º 3659-D/2020, de 24 de março.
 
+21 - Casa Pia de Lisboa, I. P.
+
+22 - Serviço de intérpretes de língua gestual do Instituto Nacional para a Reabilitação, I. P.
+
+23 - Serviços de pessoal docente e não docente das escolas de acolhimento em funcionamento ao abrigo do disposto no n.º 1 do artigo 10.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, dos estabelecimentos de ensino públicos, particulares e cooperativos, cuja atividade letiva presencial seja retomada, bem como para o desenvolvimento de atividades letivas fora da residência, designadamente no âmbito do projeto #EstudoemCasa.
+
+24 - Refeitórios escolares.
+
 IV - Serviços de apoio aos serviços externos na área dos negócios estrangeiros, para garantir a aplicação das medidas de resposta ao COVID-19
 
 1 - Direção-Geral dos Assuntos Consulares e das Comunidades Portuguesas.
@@ -156,7 +166,9 @@ IV - Serviços de apoio aos serviços externos na área dos negócios estrangeir
 
 5 - Agência para o Investimento e Comércio Externo de Portugal.
 
-6 - Gabinete do Secretário-Geral do Ministério dos Negócios Estrangeiros.
+6 - Secretaria-Geral do Ministério dos Negócios Estrangeiros.
+
+7 - Fundo para as Relações Internacionais, I. P.
 
 V - Serviços de infraestruturas, comunicações transportes e habitação
 
@@ -202,11 +214,15 @@ VII - Serviços de recolha, tratamento e gestão de águas, resíduos e efluente
 
 5 - Serviços de prevenção e resposta a fenómenos climáticos extremos.
 
-VIII - Serviços de comércio e prestação de serviços
+VIII - Serviços de produção agrícola, indústria agroalimentar, comércio e prestação de serviços
 
-1 - Serviços do comércio por grosso, do comércio a retalho ou de prestação de serviços cuja atividade não se encontre suspensa ou encerrada nos termos do Decreto n.º 2-A/2020, de 20 de março.
+1 - Serviços do comércio por grosso, do comércio a retalho ou de prestação de serviços cuja atividade não se encontre suspensa ou encerrada nos termos do Decreto n.º 2-C/2020, de 17 de abril.
 
-2 - Serviços de suporte à Administração Pública e a entidades privadas, cuja atividade não se encontre suspensa nos termos do anexo ii do Decreto n.º 2-A/2020, de 20 de março, no âmbito da vigilância, limpeza e manutenção de instalações e infraestruturas tecnológicas.
+2 - Serviços de suporte à Administração Pública e a entidades privadas, cuja atividade não se encontre suspensa nos termos do anexo ii ao Decreto n.º 2-C/2020, de 17 de abril, no âmbito da vigilância, limpeza e manutenção de instalações e infraestruturas tecnológicas.
+
+3 - Serviços de segurança privada e relacionados com sistemas de segurança.
+
+4 - Serviços de produção agrícola e de indústria agroalimentar.
 
 IX - Serviços de investigação e tecnologia
 
@@ -245,3 +261,5 @@ XI - Serviços na área da agricultura e do mar, sempre que excecionalmente mobi
 6 - Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos.
 
 100000216
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 97/2020 - Diário da República n.º 76-B/2020, Série I de 2020-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/97-2020-131981889), em vigor a partir de 2020-04-20, produz efeitos a partir de 2020-04-18
