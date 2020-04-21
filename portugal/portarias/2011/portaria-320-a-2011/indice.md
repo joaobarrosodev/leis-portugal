@@ -74,6 +74,8 @@
 
 [Artigo 34.º-B — Direção de Serviços de Contratação Pública e Logística](artigo-0034-b.md)
 
+[Artigo 34.º-C — Direção de Serviços de Apoio e Defesa do Contribuinte](artigo-0034-c.md)
+
 [Artigo 35.º — Organização dos serviços desconcentrados](artigo-0035.md)
 
 [Artigo 36.º — Direções de finanças](artigo-0036.md)

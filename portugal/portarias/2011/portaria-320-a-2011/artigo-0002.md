@@ -70,7 +70,11 @@ gg) Direção de Serviços de Gestão de Risco.
 
 hh) Direção de Serviços de Contratação Pública e Logística.
 
+ii) Direção de Serviços de Apoio e Defesa do Contribuinte.
+
 2 - Aos dirigentes dos serviços centrais cumpre gerir, a nível nacional, as áreas de resultado cuja responsabilidade lhes esteja cometida, incluindo a tomada de medidas e o prosseguimento das ações tendentes à uniformização de procedimentos nos serviços desconcentrados.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 98/2020 - Diário da República n.º 77/2020, Série I de 2020-04-20](https://diariodarepublica.pt/dr/detalhe/portaria/98-2020-131987144), em vigor a partir de 2020-04-21
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 155/2018 - Diário da República n.º 103/2018, Série I de 2018-05-29](https://diariodarepublica.pt/dr/detalhe/portaria/155-2018-115407034), em vigor a partir de 2018-05-30, produz efeitos a partir de 2018-06-01
 
