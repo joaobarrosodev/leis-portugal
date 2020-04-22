@@ -1,0 +1,29 @@
+###### Artigo 4.º — Frequência
+
+1 - A frequência de estabelecimentos de educação e de ensino implica a prática de um dos seguintes atos:
+
+a) Matrícula;
+
+b) Renovação de matrícula.
+
+2 - A frequência da educação pré-escolar é facultativa e destina-se às crianças com idades compreendidas entre os três anos e a idade de ingresso no 1.º ciclo do ensino básico.
+
+3 - A frequência do ensino básico ou do ensino secundário é obrigatória para os alunos com idades compreendidas entre os seis e os dezoito anos.
+
+4 - A obrigatoriedade de frequência, referida no número anterior, cessa com a obtenção do diploma de curso conferente de nível secundário de educação ou, independentemente da obtenção de diploma de qualquer ciclo ou nível de ensino, no momento do ano escolar em que o aluno perfaça 18 anos de idade.
+
+5 - (Revogado.)
+
+6 - A frequência do ensino básico ou do ensino secundário após a cessação da obrigatoriedade prevista no n.º 4 tem caráter facultativo, sendo promovida nas condições definidas nos números 5 e 6 do artigo 11.º do Decreto-Lei n.º 176/2012, de 2 de agosto.
+
+7 - A frequência do ensino recorrente, de nível secundário, obedece ao disposto nos artigos 10.º e 11.º da Portaria n.º 242/2012, de 10 de agosto.
+
+8 - A frequência de outras modalidades de ensino obedece às respetivas disposições legais em vigor.
+
+9 - A frequência de estabelecimentos de ensino particular e cooperativo com contrato de associação, na parte do apoio financeiro outorgado pelo Estado, é a correspondente à área geográfica de implantação da oferta abrangida pelo respetivo contrato.
+
+10 - Sem prejuízo do disposto nos números anteriores e nas demais disposições legais em vigor, o membro do Governo competente pode autorizar, a título excecional, a frequência do ensino básico e do ensino secundário por alunos maiores de 18 e 20 anos, respetivamente, ponderado o percurso escolar dos alunos e a inexistência de ofertas de educação e formação aplicáveis destinadas a adultos.
+
+11 - A matrícula das crianças que completem os seis anos de idade entre 16 de setembro e 31 de dezembro torna-se definitiva quando é disponibilizada vaga no 1.º ciclo num estabelecimento de educação e de ensino pretendido para a frequência pelo encarregado de educação, não sendo possível a sua anulação após o ingresso do candidato na escolaridade obrigatória.
+
+> Alterado pelo/a Artigo 2.º do/a [Despacho Normativo n.º 5/2020 - Diário da República n.º 78/2020, Série II de 2020-04-21](https://diariodarepublica.pt/dr/detalhe/despacho-normativo/5-2020-132136109), em vigor a partir de 2020-04-22.

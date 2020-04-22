@@ -1,0 +1,1 @@
+10 de abril de 2018. - A Secretária de Estado Adjunta e da Educação, Alexandra Ludomila Ribeiro Fernandes Leitão. - 9 de abril de 2018. - O Secretário de Estado da Educação, João Miguel Marques da Costa.

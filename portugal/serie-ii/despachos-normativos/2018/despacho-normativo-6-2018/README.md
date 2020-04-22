@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-04-12 | Despacho Normativo n.º 6/2018 |
+| 2020-04-22 | Despacho Normativo n.º 5/2020 - 2.ª Série |
