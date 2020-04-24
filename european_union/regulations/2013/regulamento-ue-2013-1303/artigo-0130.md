@@ -7,3 +7,7 @@
 a) À despesa pública elegível indicada no pedido de pagamento para o eixo prioritário; ou
 
 b) À contribuição dos Fundos ou do FEAMP para a prioridade prevista na decisão da Comissão que aprova o programa operacional, consoante o que for mais baixo.
+
+3. Em derrogação do disposto no n.º 2, a contribuição dos Fundos ou do FEAMP sob a forma de pagamentos do saldo final para cada prioridade, por Fundo e por categoria de regiões, no exercício contabilístico final não pode exceder em mais de 10 % a contribuição dos Fundos ou do FEAMP para cada prioridade, por Fundo e por categoria de regiões, conforme estabelecido na decisão da Comissão que aprova o programa operacional.
+
+A contribiução dos Fundos ou do FEAMP sob a forma de pagamentos do saldo final no exercício contabilístico final não pode exceder a despesa pública elegível declarada nem a contribuição de cada Fundo e categoria de regiões para cada programa operacional, conforme estabelecido na decisão da Comissão que aprova o programa operacional, consoante o que for mais baixo.
