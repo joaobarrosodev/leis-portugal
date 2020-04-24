@@ -82,7 +82,7 @@ a) A concessão de apoio ao desenvolvimento dos viveiros de empresas e o apoio �
 
 b) A concessão de apoio ao crescimento propício ao emprego através do desenvolvimento do potencial endógeno como parte integrante de uma estratégia territorial para zonas específicas, incluindo a conversão de regiões industriais em declínio e desenvolvimento de determinados recursos naturais e culturais e da sua acessibilidade;
 
-c) A concessão de apoio às iniciativas locais de desenvolvimento e ajuda às estruturas que prestam serviços de proximidade para criar emprego, sempre que essas medidas não se enquadrem no âmbito de aplicação do Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/cb5d17fa-7e3a-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0001));
+c) A concessão de apoio às iniciativas locais de desenvolvimento e ajuda às estruturas que prestam serviços de proximidade para criar emprego, sempre que essas medidas não se enquadrem no âmbito de aplicação do Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0005));
 
 d) Investimento na infraestrutura dos serviços de emprego;
 

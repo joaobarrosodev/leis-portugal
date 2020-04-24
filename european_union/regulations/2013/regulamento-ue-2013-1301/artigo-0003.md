@@ -28,6 +28,6 @@ b) Investimentos destinados a reduzir as emissões de gases com efeito de estufa
 
 c) A produção, transformação e comercialização de tabaco e de produtos do tabaco;
 
-d) As empresas em dificuldade, na aceção das regras da União sobre os auxílios estatais;
+d) As empresas em dificuldade, na aceção das regras da União sobre os auxílios estatais; as empresas que recebem apoio conforme com o Quadro Temporário relativo às medidas de auxílio estatal ([^1^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0001)) ou os Regulamentos (UE) n.º 1407/2013 ([^2^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0002)), (UE) n.º 1408/2013 ([^3^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0003)) e (UE) n.º 717/2014 ([^4^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0004)) não são consideradas empresas em dificuldade para efeitos da presente alínea;
 
 e) Investimentos em infraestruturas aeroportuárias, a não ser que estejam relacionadas com a proteção ambiental ou que sejam acompanhadas por investimentos necessários para atenuar ou reduzir o seu impacto ambiental negativo.

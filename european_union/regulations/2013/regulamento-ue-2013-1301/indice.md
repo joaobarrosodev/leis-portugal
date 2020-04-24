@@ -56,6 +56,14 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/cb5d17fa-7e3a-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Social Europeu e que revoga o Regulamento (CE) n.º 1081/1999 do Conselho (Ver página 470 do presente Jornal Oficial).
+> ([^1^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0001)) JO C 91 I de 20.3.2020, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/cb5d17fa-7e3a-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições específicas para o apoio do Fundo Europeu de Desenvolvimento Regional ao objetivo de cooperação territorial europeia (Ver página 259 do presente Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) n.º 1407/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* (JO L 352 de 24.12.2013, p. 1).
+
+> ([^3^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (UE) n.º 1408/2013 da Comissão, de 18 de dezembro de 2013, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* no setor agrícola (JO L 352 de 24.12.2013, p. 9).
+
+> ([^4^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Regulamento (UE) n.º 717/2014 da Comissão, de 27 de junho de 2014, relativo à aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia aos auxílios *de minimis* no setor das pescas e da aquicultura (JO L 190 de 28.6.2014, p. 45).
+
+> ([^5^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (UE) n.º 1304/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, relativo ao Fundo Social Europeu e que revoga o Regulamento (CE) n.º 1081/1999 do Conselho (Ver página 470 do presente Jornal Oficial).
+
+> ([^6^](http://publications.europa.eu/resource/cellar/b5725744-90ae-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0006)) Regulamento (UE) n.º 1299/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições específicas para o apoio do Fundo Europeu de Desenvolvimento Regional ao objetivo de cooperação territorial europeia (Ver página 259 do presente Jornal Oficial).
