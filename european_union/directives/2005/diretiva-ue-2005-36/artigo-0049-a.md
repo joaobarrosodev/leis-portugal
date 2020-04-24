@@ -10,7 +10,7 @@ b) A profissão a que o quadro de formação comum se aplica deve estar regulame
 
 c) O conjunto comum de conhecimentos, aptidões e competências deve combinar os conhecimentos, aptidões e competências exigidos nos sistemas de estudos e formação aplicáveis em pelo menos um terço dos Estados-Membros; é irrelevante se os conhecimentos, aptidões e competências foram adquiridos no quadro de um curso de formação geral numa universidade ou instituição de ensino superior ou no quadro de um curso de formação profissional;
 
-d) O quadro de formação comum deve ter como base os níveis do QEQ, definidos no anexo II da Recomendação do Parlamento Europeu e do Conselho de 23 de abril de 2008 relativa à instituição do Quadro Europeu de Qualificações para a aprendizagem ao longo da vida ([^5^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0005));
+d) O quadro de formação comum deve ter como base os níveis do QEQ, definidos no anexo II da Recomendação do Parlamento Europeu e do Conselho de 23 de abril de 2008 relativa à instituição do Quadro Europeu de Qualificações para a aprendizagem ao longo da vida ([^5^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0005));
 
 e) A profissão em causa não deve estar abrangida por nenhum outro quadro de formação comum nem estar sujeita ao reconhecimento automático, ao abrigo do Capítulo III do Título III;
 

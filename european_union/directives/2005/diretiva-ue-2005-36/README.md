@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2014-01-17 | DIRETIVA 2013/55/UE |
 | 2016-05-24 | DECISÃO DELEGADA (UE) 2016/790 |
 | 2019-04-15 | M11 e mais 2 atos |
+| 2020-04-24 | DECISÃO DELEGADA (UE) 2020/548 |

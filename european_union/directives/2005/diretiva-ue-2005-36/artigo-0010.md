@@ -8,10 +8,16 @@ b) No caso dos médicos com formação de base, médicos especialistas, enfermei
 
 c) No caso dos arquitectos, sempre que o migrante possua um título de formação não enumerado no ponto 5.7 do anexo V;
 
-d) Sem prejuízo do n.º 1 do artigo 21.º e dos artigos 23.º e 27.º, no caso dos médicos, enfermeiros, dentistas, veterinários, parteiras, farmacêuticos e arquitectos que possuam um título de formação especializada e devam ter-se submetido à formação conducente**◄** à obtenção de um título enumerado nos pontos 5.1.1, 5.2.2, 5.3.2, 5.4.2, 5.5.2, 5.6.2 e 5.7.1. do anexo V, apenas para efeitos do reconhecimento da especialização em causa;
+d) [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29)
 
-e) No caso dos enfermeiros responsáveis por cuidados gerais e dos enfermeiros especializados que possuam um título de formação profissional especializada e se tenham submetido à formação conducente à**◄** obtenção de um título enumerado no ponto 5.2.2 do anexo V, sempre que o migrante vise o reconhecimento noutro Estado-Membro em que as actividades profissionais em causa sejam exercidas por enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais;
+Sem prejuízo do n.º 1 do artigo 21.º e dos artigos 23.º e 27.º, no caso dos médicos, enfermeiros, dentistas, veterinários, parteiras, farmacêuticos e arquitectos que possuam um título de formação especializada e devam ter-se submetido à formação conducente**◄** à obtenção de um título enumerado nos pontos 5.1.1, 5.2.2, 5.3.2, 5.4.2, 5.5.2, 5.6.2 e 5.7.1. do anexo V, apenas para efeitos do reconhecimento da especialização em causa;
 
-f) No caso dos enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais, sempre que o migrante vise o reconhecimento noutro Estado-Membro em que as actividades profissionais em causa sejam exercidas por enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais ou enfermeiros especializados que possuam um título de formação especializada e se tenham submetido à formação conducente à**◄** obtenção dos títulos enumerados no ponto 5.2.2 do anexo V;
+e) [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29)
+
+No caso dos enfermeiros responsáveis por cuidados gerais e dos enfermeiros especializados que possuam um título de formação profissional especializada e se tenham submetido à formação conducente à**◄** obtenção de um título enumerado no ponto 5.2.2 do anexo V, sempre que o migrante vise o reconhecimento noutro Estado-Membro em que as actividades profissionais em causa sejam exercidas por enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais;
+
+f) [**►C2**](http://publications.europa.eu/resource/celex/32005L0036R%2803%29)
+
+No caso dos enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais, sempre que o migrante vise o reconhecimento noutro Estado-Membro em que as actividades profissionais em causa sejam exercidas por enfermeiros especializados que não possuam formação de enfermeiro responsável por cuidados gerais ou enfermeiros especializados que possuam um título de formação especializada e se tenham submetido à formação conducente à**◄** obtenção dos títulos enumerados no ponto 5.2.2 do anexo V;
 
 g) No caso dos migrantes que satisfaçam os requisitos estabelecidos no n.º 3 do artigo 3.º

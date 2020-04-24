@@ -1,6 +1,6 @@
 ###### Artigo 57.º — Acesso central em linha à informação
 
-1. Os Estados Membros asseguram a disponibilização em linha e a atualização periódica, através dos balcões únicos, referidos no artigo 6.º da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno ([^6^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0006)), das seguintes informações:
+1. Os Estados Membros asseguram a disponibilização em linha e a atualização periódica, através dos balcões únicos, referidos no artigo 6.º da Diretiva 2006/123/CE do Parlamento Europeu e do Conselho, de 12 de dezembro de 2006, relativa aos serviços no mercado interno ([^6^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0006)), das seguintes informações:
 
 a) Uma lista de todas as profissões regulamentadas no Estado-Membro, incluindo os contactos das autoridades competentes para cada profissão regulamentada e dos centros de assistência referidos no artigo 57.º-B;
 

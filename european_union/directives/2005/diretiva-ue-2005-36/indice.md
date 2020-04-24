@@ -302,7 +302,7 @@
 
 [5.1.2. Títulos de formação de médico especialista](anexo-v/5-1-2-titulos-de-formacao-de-medico-especialista.md)
 
-[5.1.3. Títulos de formação de médico especialista](anexo-v/5-1-3-titulos-de-formacao-de-medico-especialista.md)
+[5.1.3. Lista das denominações das formações médicas especializadas](anexo-v/5-1-3-lista-das-denominacoes-das-formacoes-medicas-especiali.md)
 
 [5.1.4. Títulos de formação de médico generalista (clínica geral)](anexo-v/5-1-4-titulos-de-formacao-de-medico-generalista-clinica-gera.md)
 
@@ -310,7 +310,7 @@
 
 [5.2.1. Programa de estudos para os enfermeiros responsáveis por cuidados gerais](anexo-v/5-2-1-programa-de-estudos-para-os-enfermeiros-responsaveis-p.md)
 
-[5.2.2. Títulos de formação de enfermeiro responsável por cuidados gerais](anexo-v/5-2-2-titulos-de-formacao-de-enfermeiro-responsavel-por-cuid.md)
+[5.2.2. Títulos de formação de enfermeiro responsável por cuidados](anexo-v/5-2-2-titulos-de-formacao-de-enfermeiro-responsavel-por-cuid.md)
 
 ### V.3. DENTISTA
 
@@ -358,44 +358,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 281 de 23.11.1995, p. 31.
+> ([^1^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 281 de 23.11.1995, p. 31.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 201 de 31.7.2002, p. 37.
+> ([^2^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 201 de 31.7.2002, p. 37.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0003)) JO L 8 de 12.1.2001, p. 1.
+> ([^3^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 8 de 12.1.2001, p. 1.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0004)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
+> ([^4^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 145 de 13.6.1977, p. 1. Directiva com a última redacção que lhe foi dada pela Directiva 2004/66/CE (JO L 168 de 1.5.2004, p. 35).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO C 111 de 6.5.2008, p. 1.
+> ([^5^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO C 111 de 6.5.2008, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0006)) JO L 376 de 27.12.2006, p. 36.
+> ([^6^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 376 de 27.12.2006, p. 36.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0007)) JO L 13 de 19.1.2000, p. 12.
+> ([^7^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 13 de 19.1.2000, p. 12.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0008)) JO L 274 de 20.10.2009, p. 36.
+> ([^8^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 274 de 20.10.2009, p. 36.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0009)) JO L 53 de 26.2.2011, p. 66.
+> ([^9^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 53 de 26.2.2011, p. 66.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0010)) JO L 79 de 20.3.2007, p. 38.
+> ([^10^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0010)) JO L 79 de 20.3.2007, p. 38.
 
-> ([^11^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Os nacionais da Irlanda são também membros das seguintes associações ou organizações do Reino Unido:
+> ([^11^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Os nacionais da Irlanda são também membros das seguintes associações ou organizações do Reino Unido:
 
-> Institute of Chartered Accountants in England and Wales
-
-> Institute of Chartered Accountants of Scotland
-
-> Institute of Actuaries
-
-> Faculty of Actuaries
-
-> The Chartered Institute of Management Accountants
-
-> Institute of Chartered Secretaries and Administrators
-
-> Royal Town Planning Institute
-
-> Royal Institution of Chartered Surveyors
-
-> Chartered Institute of Building.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#src.E0012)) Somente para efeitos da actividade de verificação de contas.
+> ([^12^](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Somente para efeitos da actividade de verificação de contas.

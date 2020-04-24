@@ -2,9 +2,9 @@
 
 | País | Título de formação | Organismo que concede o título de formação | Título profissional | Data de referência |
 | --- | --- | --- | --- | --- |
-| België/Belgique/Belgien | Diploma van vroedvrouw/Diplôme d'accoucheuse | — De erkende opleidingsinstituten/Les établissements d'enseignement — De bevoegde Examencommissie van de Vlaamse Gemeenschap/Le Jury compétent d'enseignement de la Communauté française | Vroedvrouw/ Accoucheuse | 23.1.1983 |
+| België/Belgique/Belgien | Diploma van vroedvrouw/Diplôme d’accoucheuse | — De erkende opleidingsinstituten/Les établissements d’enseignement — De bevoegde Examencommissie van de Vlaamse Gemeenschap/Le Jury compétent d’enseignement de la Communauté française | Vroedvrouw/Accoucheuse | 23.1.1983 |
 | България | Диплома за висше образование на образователно-квалификационна степен «Бакалавър» с професионална квалификация «Акушерка» | Университет | Акушеркa | 1.1.2007 |
-| Česká republika | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru porodní asistentka (bakalář, Bc.) | 1. Vysoká škola zřízená nebo uznaná státem | Porodní asistentka/porodní asistent | 1.5.2004 |
+| Česko | 1. Diplom o ukončení studia ve studijním programu ošetřovatelství ve studijním oboru porodní asistentka (bakalář, Bc.) | 1. Vysoká škola zřízená nebo uznaná státem | Porodní asistentka | 1.5.2004 |
 |  | 2. Diplom o ukončení studia ve studijním programu porodní asistence ve studijním oboru porodní asistentka (bakalář, Bc.) | 2. Vysoká škola zřízená nebo uznaná státem |  |  |
 |  | 3. Diplom o ukončení studia ve studijním oboru diplomovaná porodní asistentka (diplomovaný specialista, DiS.) | 3. Vyšší odborná škola zřízená nebo uznaná státem |  |  |
 | Danmark | Bevis for uddannelsen til professionsbachelor i jordemoderkundskab | Professionshøjskole | Jordemoder | 23.1.1983 |
@@ -19,37 +19,33 @@
 | España | — Título de matrona | Ministerio de Educación y Cultura | — Matrona | 1.1.1986 |
 |  | — Título de asistente obstétrico (matrona) |  | — Asistente obstétrico |  |
 |  | — Título de enfermería obstétrica-ginecológica |  |  |  |
-| France | Diplôme de sage-femme | L'Etat | Sage-femme | 23.1.1983 |
-| Hrvatska | Svjedodžba «prvostupnik (baccalaureus) primaljstva/sveučilišna prvostupnica (baccalaurea) primaljstva» | — Medicinski fakulteti sveučilišta u Republici Hrvatskoj | Prvostupnik (baccalaureus) Primaljstva/Prvostupnica (baccalaurea) primaljstva | 1.7.2013 |
-|  | — Sveučilišta u Republici Hrvatskoj |  |  |  |
-|  | — Veleučilišta i visoke škole u Republici Hrvatskoj |  |  |  |
-| Ireland | 1. Certificate in Midwifery [(^1^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0119) | 1. An Bórd Altranais (The Nursing Board) [up to 1.10.2012]; Bórd Altranais agus Cnáimhseachais na hEireann (The Nursing and Midwifery Board of Ireland, NMBI) [from 2.10.2012]. | Registered Midwife (RM) | 23.1.1983 |
-|  | 2. B.Sc. in Midwifery approved by the NMBI [(^2^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0120) | 2. A third-level Institution delivering a Midwifery education programme approved by the NMBI |  |  |
-|  | 3. Higher/Post-graduate Diploma in Midwifery approved by the NMBI [(^2^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0120) | 3. Third-level Institution delivering Higher/Post-graduate Diploma in Midwifery approved by the NMBI |  |  |
-| Italia | 1. Diploma d'ostetrica [(^4^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0122) | 1. Scuole riconosciute dallo Stato [(^4^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0122) | Ostetrica [(^4^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0122) | 23.1.1983 |
-|  | 2. Laurea in ostetricia [(^5^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0123) | 2. Università [(^5^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0123) |  |  |
+| France | Diplôme d’Etat de sage-femme | L’Etat Université | Sage-femme | 23.1.1983 |
+| Hrvatska | Svjedodžba «prvostupnik (baccalaureus) primaljstva/sveučilišna prvostupnica (baccalaurea) primaljstva» | — Medicinski fakulteti sveučilišta u Republici Hrvatskoj — Sveučilišta u Republici Hrvatskoj — Veleučilišta i visoke škole u Republici Hrvatskoj | Prvostupnik (baccalaureus) Primaljstva/Prvostupnica (baccalaurea) primaljstva | 1.7.2013 |
+| Ireland | 1. Certificate in Midwifery [(^1^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0137) | 1. An Bórd Altranais (The Nursing Board) [up to 01.10.2012]; Bórd Altranais agus Cnáimhseachais na hEireann (The Nursing and Midwifery Board of Ireland, NMBI) [from 02.10.2012]. | Registered Midwife (RM) | 23.1.1983 |
+|  | 2. B.Sc. in Midwifery approved by the NMBI [(^2^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0138) | 2. A third-level Institution delivering a Midwifery education programme approved by the NMBI |  |  |
+|  | 3. Higher/Post-graduate Diploma in Midwifery approved by the NMBI [(^2^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0138) | 3. Third-level Institution delivering Higher/Post-graduate Diploma in Midwifery approved by the NMBI |  |  |
+| Italia | 1. Diploma d’ostetrica [(^4^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0140) | 1. Scuole riconosciute dallo Stato [(^4^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0140) | Ostetrica [(^4^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0140) | 23.1.1983 |
+|  | 2. Laurea in ostetricia [(^5^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0141) | 2. Università [(^5^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0141) |  |  |
 | Κύπρος | Δίπλωμα στο μεταβασικό πρόγραμμα Μαιευτικής | Νοσηλευτική Σχολή | Εγγεγραμμένη Μαία | 1.5.2004 |
 | Latvija | Diploms par vecmātes kvalifikācijas iegūšanu | Māsu skolas | Vecmāte | 1.5.2004 |
-| Lietuva | 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją | 1. Universitetas | Akušeris | 1.5.2004 |
-|  | — Pažymėjimas, liudijantis akušerio profesinę praktiką |  |  |  |
-|  | 2. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją | 2. Kolegija |  |  |
-|  | — Pažymėjimas, liudijantis akušerio profesinę praktiką |  |  |  |
+| Lietuva | 1. Aukštojo mokslo diplomas, nurodantis suteiktą bendrosios praktikos slaugytojoprofesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją — Pažymėjimas, liudijantis akušerio profesinę praktiką | 1. Universitetas | Akušeris | 1.5.2004 |
+|  | 2. Aukštojo mokslodiplomas (neuniversitetinės studijos), nurodantis suteiktą bendrosios praktikos slaugytojo profesinę kvalifikaciją, ir profesinės kvalifikacijos pažymėjimas, nurodantis suteiktą akušerio profesinę kvalifikaciją — Pažymėjimas, liudijantis akušerio profesinę praktiką | 2. Kolegija |  |  |
 |  | 3. Aukštojo mokslo diplomas (neuniversitetinės studijos), nurodantis suteiktą akušerio profesinę kvalifikaciją | 3. Kolegija |  |  |
 |  | 4. Bakalauro diplomas (slaugos bakalauro kvalifikacinis laipsnis ir bendrosios praktikos slaugytojo profesinė kvalifikacija) Ir Profesinės kvalifikacijos pažymėjimas (akušerio profesinė kvalifikacija) | 4. Universitetas |  |  |
 |  | 5. Profesinio bakalauro diplomas (slaugos profesinio bakalauro kvalifikacinis laipsnis ir bendrosios praktikos slaugytojo profesinė kvalifikacija) Ir Profesinės kvalifikacijos pažymėjimas (akušerio profesinė kvalifikacija) | 5. Kolegija |  |  |
 |  | 6. Profesinio bakalauro diplomas (akušerijos profesinio bakalauro kvalifikacinis laipsnis ir akušerio profesinė kvalifikacija) | 6. Kolegija |  |  |
-| Luxembourg | Diplôme de sage-femme | Ministère de l'éducation nationale, de la formation professionnelle et des sports | Sage-femme | 23.1.1983 |
+| Luxembourg | Diplôme de sage-femme | Ministère de l’éducation nationale, de la formation professionnelle et des sports | Sage-femme | 23.1.1983 |
 | Magyarország | 1. Szülésznő bizonyítvány | 1. Iskola/főiskola | Szülésznő | 1.5.2004 |
 |  | 2. Szülésznő oklevél | 2. Felsőoktatási intézmény |  |  |
-| Malta | Lawrja jew diploma fl- Istudji tal-Qwiebel | Universita' ta' Malta | Qabla | 1.5.2004 |
+| Malta | Lawrja jew diploma fl- Istudji tal-Qwiebel | Universita‘ ta’ Malta | Qabla | 1.5.2004 |
 | Nederland | Diploma van verloskundige | Door het Ministerie van Volksgezondheid, Welzijn en Sport erkende opleidings-instellingen | Verloskundige | 23.1.1983 |
-| Österreich | 1. Hebammen-Diplom | 1. — Hebammenakademie — Bundeshebammenlehranstalt | Hebamme | 1.1.1994 |
+| Österreich | 1. Hebammen-Diplom | 1. Hebammenakademie Bundeshebammenlehranstalt | Hebamme | 1.1.1994 |
 |  | 2. Diplom über den Abschluss des Fachhochschul-Bachelorstudiengangs «Hebamme» | 2. Fachhochschulrat |  |  |
 | Polska | — Dyplom ukończenia studiów wyższych na kierunku położnictwo z tytułem «magister położnictwa» — Dyplom ukończenia studiów wyższych zawodowych na kierunku/specjalności położnictwo z tytułem «licencjat położnictwa» | Instytucja prowadząca kształcenie na poziomie wyższym uznana przez właściwe władze (Higher education institution recognised by the competent authorities) | Położna | 1.5.2004 |
 | Portugal | 1. Diploma de enfermeiro especialista em enfermagem de saúde materna e obstétrica | 1. Ecolas de Enfermagem | Enfermeiro especialista em enfermagem de saúde materna e obstétrica | 1.1.1986 |
 |  | 2. Diploma/carta de curso de estudos superiores especializados em enfermagem de saúde materna e obstétrica | 2. Escolas Superiores de Enfermagem |  |  |
-|  | 3. Diploma (do curso de pós-licenciatura) de especialização em enfermagem de saúde materna e obstétrica | 3. — Escolas Superiores de Enfermagem |  |  |
-|  | — Escolas Superiores de Saúde |  |  |  |
+|  | 3. Diploma (do curso de pós-licenciatura) de especialização em enfermagem de saúde materna e obstétrica | 3. Escolas Superiores de Enfermagem |  |  |
+|  | Escolas Superiores de Saúde |  |  |  |
 | România | Diplomă de licență de moașă | Universități | Moașă | 1.1.2007 |
 | Slovenija | Diploma, s katero se podeljuje strokovni naslov «diplomirana babica/diplomirani babičar» | 1. Univerza 2. Visoka strokovna šola | diplomirana babica/diplomirani babičar | 1.5.2004 |
 | Slovensko | 1. DIPLOM pôrodná asistencia «bakalár» («Bc.») | 1. Vysoká škola/Univerzita | Pôrodná asistentka | 1.5.2004 |
@@ -57,5 +53,5 @@
 | Suomi/Finland | 1. Kätilön tutkinto/barnmorskeexamen | 1. Terveydenhuoltooppi-laitokset/hälsovårdsläroanstalter | Kätilö/Barnmorska | 1.1.1994 |
 |  | 2. Sosiaali- ja terveysalan ammattikorkeakoulututkinto, kätilö (AMK)/yrkeshögskoleexamen inom hälsovård och det sociala området, barnmorska (YH) | 2. Ammattikorkeakoulut/Yrkeshögskolor |  |  |
 | Sverige | Barnmorskeexamen | Universitet eller högskola | Barnmorska | 1.1.1994 |
-| United Kingdom | A qualification approved by the Nursing and Midwifery Council or its predecessor bodies as attesting to the completion of training as required for midwives by Article 40 and the standard of proficiency as required for registration as a Registered Midwife in its register [(^3^)](http://publications.europa.eu/resource/cellar/9baa0515-a9bb-11e9-9d01-01aa75ed71a1.0019.03/DOC_1#E0121) | Education institution approved by the Nursing and Midwifery Council or its predecessor bodies | Registered Midwife | 23.1.1983 |
+| United Kingdom | A qualification approved by the Nursing and Midwifery Council or its predecessor bodies as attesting to the completion of training as required for midwives by Article 40 and the standard of proficiency as required for registration as a Registered Midwife in its register [(^3^)](http://publications.europa.eu/resource/cellar/7bf06502-9f7a-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0139) | Education institution approved by the Nursing and Midwifery Council or its predecessor bodies | Registered Midwife | 23.1.1983 |
 | (^1^)Este título de formação confere ao seu detentor o direito ao reconhecimento automático, se for emitido a nacionais de Estados-Membros que tenham obtido formação na Irlanda. (^2^)Esta informação sobre o título de formação foi incluída para garantir que os diplomados formados na Irlanda têm direito ao reconhecimento automático, sem necessidade de registo efetivo na Irlanda, já que esse registo não faz parte do processo de obtenção de qualificações. (^3^)Esta informação sobre o título de formação foi incluída para garantir que os diplomados formados no Reino Unido têm direito ao reconhecimento automático da sua formação, sem necessidade de registo efetivo, já que esse registo não faz parte do processo de obtenção de qualificações. (^4^)Válido até 2001. (^5^)Desde 2001/2002. |  |  |  |  |
