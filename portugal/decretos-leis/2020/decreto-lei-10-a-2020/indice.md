@@ -10,6 +10,8 @@
 
 [Artigo 2.º — Regime excecional de contratação pública](artigo-0002.md)
 
+[Artigo 2.º-A — Regime excecional de ajuste direto simplificado](artigo-0002-a.md)
+
 [Artigo 3.º — Regime excecional de autorização de despesa](artigo-0003.md)
 
 [Artigo 4.º — Regimes excecionais de autorização administrativa](artigo-0004.md)
@@ -85,6 +87,8 @@
 [Artigo 29.º — Teletrabalho](artigo-0029.md)
 
 [Artigo 30.º — Regime excecional de funcionamento de júris nos sistemas do ensino superior, ciência e tecnologia](artigo-0030.md)
+
+[Artigo 30.º-A — Acolhimento de vítimas de violência doméstica](artigo-0030-a.md)
 
 ### Capítulo XI — Disposições complementares e finais
 
