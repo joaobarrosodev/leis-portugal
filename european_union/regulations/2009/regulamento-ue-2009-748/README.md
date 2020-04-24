@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-03-05 | REGULAMENTO (UE) 2016/282 |
 | 2017-02-24 | REGULAMENTO (UE) 2017/294 |
 | 2018-03-16 | REGULAMENTO (UE) 2018/336 DA COMISSÃO de 8 de março de 2018 |
+| 2020-04-24 | M12 e mais 2 atos |

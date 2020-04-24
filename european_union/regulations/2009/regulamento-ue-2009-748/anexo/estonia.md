@@ -1,0 +1,14 @@
+### ESTÓNIA
+
+| N.º de identificação CRCO | Nome do operador | Estado do operador |
+| --- | --- | --- |
+| 34613 | ABELIA TRADING LTD | CHIPRE |
+| 22213 | ENIMEX | ESTÓNIA |
+| 38113 | FL TECHNICS AB | LITUÂNIA |
+| 22574 | MIL JAPAN | JAPÃO |
+| 10937 | MIL RUSSIA | FEDERAÇÃO DA RÚSSIA |
+| 1117 | MIL SWITZERLAND | SUÍÇA |
+| 35109 | NORTH WIND AIRLINES | ESTÓNIA |
+| 38604 | SMARTLYNX ESTONIA | ESTÓNIA |
+| 30036 | ULS Airlines Cargo | TURQUIA |
+| 36496 | ZAMBEZI AIRLINES | ZIMBABUÉ |
