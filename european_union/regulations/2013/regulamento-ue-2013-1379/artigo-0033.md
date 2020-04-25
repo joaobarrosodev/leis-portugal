@@ -12,14 +12,14 @@ b) Às especificações dos produtos conservados, em conformidade com os requisi
 
 a) Regulamento (CE) n.º 178/2002;
 
-b) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/c412a368-c929-4ef0-9f53-e6be18de6c4d.0015.02/DOC_2#E0008));
+b) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/caee862d-90ae-11ea-aac4-01aa75ed71a1.0018.03/DOC_1#E0009));
 
-c) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/c412a368-c929-4ef0-9f53-e6be18de6c4d.0015.02/DOC_2#E0009));
+c) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/caee862d-90ae-11ea-aac4-01aa75ed71a1.0018.03/DOC_1#E0010));
 
-d) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/c412a368-c929-4ef0-9f53-e6be18de6c4d.0015.02/DOC_2#E0010));
+d) Regulamento (CE) n.º 854/2004 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/caee862d-90ae-11ea-aac4-01aa75ed71a1.0018.03/DOC_1#E0011));
 
-e) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/c412a368-c929-4ef0-9f53-e6be18de6c4d.0015.02/DOC_2#E0011));
+e) Regulamento (CE) n.º 882/2004 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/caee862d-90ae-11ea-aac4-01aa75ed71a1.0018.03/DOC_1#E0012));
 
-f) Regulamento (CE) n.º 1005/2008 do Conselho ([^12^](http://publications.europa.eu/resource/cellar/c412a368-c929-4ef0-9f53-e6be18de6c4d.0015.02/DOC_2#E0012));
+f) Regulamento (CE) n.º 1005/2008 do Conselho ([^13^](http://publications.europa.eu/resource/cellar/caee862d-90ae-11ea-aac4-01aa75ed71a1.0018.03/DOC_1#E0013));
 
 g) Regulamento (CE) n.º 1224/2009.

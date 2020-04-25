@@ -1,15 +1,17 @@
 ###### Artigo 30.º — Mecanismo de armazenagem
 
-As organizações de produtores da pesca podem receber apoio financeiro para armazenagem dos produtos da pesca indicados no Anexo II, desde que:
+As organizações de produtores da pesca e da aquicultura podem receber apoio financeiro para armazenagem dos produtos enumerados no anexo II ou dos produtos abrangidos pelo código NC 0302 enumerados no anexo I, alínea a), do presente regulamento, desde que:
 
-a) As condições para armazenagem constantes dum futuro ato jurídico da União relativo ao apoio financeiro para a política marítima e das pescas para o período 2014-2020 sejam cumpridas;
+a) As condições para a ajuda ao armazenamento estabelecidas no Regulamento (UE) n.º 508/2014 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/caee862d-90ae-11ea-aac4-01aa75ed71a1.0018.03/DOC_1#E0008)) sejam cumpridas;
 
-b) Os produtos tenham sido colocados no mercado por organizações de produtores da pesca sem que tenha sido encontrado um comprador ao preço de desencadeamento referido no artigo 31.º;
+b) Os produtos tenham sido colocados no mercado por organizações de produtores sem que tenha sido encontrado um comprador ao preço de desencadeamento referido no artigo 31.º;
 
-c) Os produtos cumpram as normas comuns de comercialização estabelecidas nos termos do artigo 33.º e sejam de qualidade própria para o consumo humano;
+c) Se aplicável, os produtos cumpram as normas comuns de comercialização estabelecidas nos termos do artigo 33.º e sejam de qualidade própria para o consumo humano;
 
-d) Os produtos sejam estabilizados ou transformados e armazenados em tanques ou jaulas, ou por meio de congelação, a bordo dos navios ou em instalações terrestres, salga, secagem, marinagem ou, se for caso disso, cozedura e pasteurização, quer essas operações sejam acompanhadas ou não de filetagem ou corte e, se for caso disso, descabeçamento;
+d) Os produtos sejam estabilizados ou transformados e armazenados em tanques ou jaulas, por meio de congelação, a bordo dos navios ou em instalações terrestres, de salga, de secagem, de marinagem ou, se for caso disso, de cozedura e pasteurização, independentemente de os produtos serem objeto de filetagem, de corte ou, se for caso disso, de descabeçamento;
 
-e) Os produtos armazenados sejam posteriormente reintroduzidos no mercado para consumo humano;
+e) Os produtos da aquicultura não sejam armazenados vivos;
 
-f) Os produtos sejam armazenados durante pelo menos cinco dias.
+f) Os produtos armazenados sejam posteriormente reintroduzidos no mercado para consumo humano; e
+
+g) Os produtos sejam armazenados durante pelo menos cinco dias.

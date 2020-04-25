@@ -36,4 +36,6 @@ c) Recolha de informações ambientais;
 
 d) Planificação da gestão das atividades aquícolas dos membros;
 
-e) Provimento de programas de apoio aos profissionais a fim de promover os produtos aquícolas sustentáveis.
+e) Provimento de programas de apoio aos profissionais a fim de promover os produtos aquícolas sustentáveis;
+
+f) Gestão da armazenagem temporária dos produtos da pesca, em conformidade com os artigos 30.º e 31.º do presente regulamento.
