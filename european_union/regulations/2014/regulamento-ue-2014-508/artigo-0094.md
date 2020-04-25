@@ -12,7 +12,7 @@ a) 100 % das despesas públicas elegíveis para o apoio no âmbito da ajuda ao a
 
 b) 100 % das despesas públicas elegíveis para o regime de compensação referido no artigo 70.º;
 
-c) 50 % das despesas públicas elegíveis para o apoio referido nos artigos 33.º e 34.º e no artigo 41.º, n.º 2;
+c) 50 % das despesas públicas elegíveis para o apoio referido no artigo 33.º, n.º 1, alíneas a), b) e c), no artigo 34.º e no artigo 41.º, n.º 2;
 
 d) 70 % das despesas públicas elegíveis para o apoio referido no artigo 76.º, n.º 2, alínea e);
 

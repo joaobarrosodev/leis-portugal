@@ -12,7 +12,7 @@ c) A operação esteja relacionada com o regime de compensação referido no art
 
 d) A operação esteja relacionada com a recolha de dados referida no artigo 77.º;
 
-e) A operação esteja relacionada com o apoio ao abrigo dos artigos 33.º ou 34.º ou com a compensação ao abrigo dos artigos 54.º, 55.º ou 56.º;
+e) A operação esteja relacionada com o apoio ao abrigo dos artigos 33.º ou 34.º ou com a compensação ao abrigo do artigo 54.º, do artigo 55.º, do artigo 56.º ou do artigo 69.º, n.º 3;
 
 f) A operação esteja relacionada com as medidas da PMI a que se refere o artigo 80.º.
 

@@ -1,4 +1,4 @@
-### DISTRIBUIÇÃO INDICATIVA DE FUNDOS AO ABRIGO DO TÍTULO VI, CAPÍTULOS I E II, ENTRE OS OBJETIVOS PREVISTOS NOS ARTIGOS 82.º E 85.º ([^24^](http://publications.europa.eu/resource/cellar/50b7d48c-83e7-11ea-bf12-01aa75ed71a1.0019.03/DOC_1#E0024))
+### DISTRIBUIÇÃO INDICATIVA DE FUNDOS AO ABRIGO DO TÍTULO VI, CAPÍTULOS I E II, ENTRE OS OBJETIVOS PREVISTOS NOS ARTIGOS 82.º E 85.º ([^24^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0024))
 
 Objetivos estabelecidos no artigo 82.º:
 

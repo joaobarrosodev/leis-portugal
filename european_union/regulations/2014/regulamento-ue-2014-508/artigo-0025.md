@@ -4,7 +4,7 @@
 
 2. Os custos de funcionamento não são elegíveis, salvo disposição em contrário prevista no presente capítulo.
 
-3. A contribuição financeira total do FEAMP para as medidas referidas nos artigos 33.º e 34.º e para a substituição ou modernização dos motores principais ou auxiliares, referidas no artigo 41.º, não pode exceder o mais elevado dos dois limites seguintes:
+3. Sem prejuízo do n.º 5 do presente artigo, a contribuição financeira total do FEAMP para as medidas referidas no artigo 33.º, n.º 1, alíneas a), b) e c), e no artigo 34.º e para a substituição ou modernização dos motores principais ou auxiliares, a que se refere o artigo 41.º, não pode exceder o mais elevado dos dois limites seguintes:
 
 a) 6 000 000 EUR; ou
 

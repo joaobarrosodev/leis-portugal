@@ -20,15 +20,17 @@ f) Em portos de pesca, abrigos e locais de desembarque nos termos do artigo 43.�
 
 4. A fim de promover a diversificação das atividades dos pescadores da pesca interior, o FEAMP pode apoiar a diversificação das atividades da pesca interior para atividades complementares, nas condições estabelecidas no artigo 30.º.
 
-5. Para efeitos do n.º 1:
+4-A. O FEAMP pode apoiar medidas de cessação temporária das atividades de pesca causadas pelo surto de COVID-19, nos termos do artigo 33.º, n.º 1, alínea d), nas condições estabelecidas no artigo 33.º.
 
-a) As referências feitas nos artigos 30.º, 32.º, 38.º, 39.º, 41.º e 42.º a navios de pesca devem entender-se como sendo referências a navios que operam exclusivamente em águas interiores;
+5. Para efeitos dos n.º ^s^ 1 e 4.º-A:
 
-b) As referências feitas no artigo 38.º ao meio marinho devem entender-se como sendo referências ao meio em que o navio de pesca interior opera.
+a) As referências feitas nos artigos 30.º, 32.º, 33.º, 38.º, 39.º, 41.º e 42.º a navios de pesca devem entender-se como referências a navios que operam exclusivamente em águas interiores;
+
+b) As referências feitas no artigo 38.º ao meio marinho devem entender-se como referências ao meio em que o navio de pesca nas águas interiores opera.
 
 6. A fim de proteger e desenvolver a fauna e a flora aquáticas, o FEAMP pode apoiar:
 
-a) A gestão, restauração e acompanhamento de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/50b7d48c-83e7-11ea-bf12-01aa75ed71a1.0019.03/DOC_1#E0013)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 40.º, n.º 1, alínea e), do presente regulamento, e, quando pertinente, com a participação dos pescadores de águas interiores;
+a) A gestão, restauração e acompanhamento de sítios NATURA 2000 afetados por atividades de pesca, e a recuperação de águas interiores nos termos da Diretiva 2000/60/CE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0013)), incluindo zonas de reprodução e rotas de migração das espécies migradoras, sem prejuízo do artigo 40.º, n.º 1, alínea e), do presente regulamento, e, quando pertinente, com a participação dos pescadores de águas interiores;
 
 b) A construção, modernização ou instalação de dispositivos fixos ou móveis destinados a proteger e revitalizar a fauna e a flora aquáticas, incluindo a sua preparação científica, acompanhamento e avaliação.
 

@@ -20,6 +20,8 @@ b) Alterações dos programas operacionais que digam respeito à introdução ou
 
 c) Alterações dos programas operacionais que digam respeito a alterações na descrição de medidas, nomeadamente alterações das condições de elegibilidade;
 
-d) Alterações referidas no artigo 20.º, n.º 3, bem como no caso de outras alterações da secção do programa operacional referida no artigo 18.º, n.º 1, alínea o).
+d) Alterações referidas no artigo 20.º, n.º 3, bem como no caso de outras alterações da secção do programa operacional referida no artigo 18.º, n.º 1, alínea o);
 
-3. O n.º 2 não se aplica às medidas referidas nos artigos 33.º e 34.º e no artigo 41.º, n.º 2.
+e) Alterações dos programas operacionais que digam respeito ao apoio referido no artigo 33.º, n.º 1, alínea d), no artigo 35.º, no artigo 44.º, n.º 4-A, no artigo 55.º, n.º 1, alínea b), nos artigos 57.º, 66.º e 67.º e no artigo 69.°, n.° 3, incluindo a reafetação de recursos financeiros para fazer face às consequências do surto de COVID-19.
+
+3. O n.º 2 não se aplica ao apoio referido no artigo 33.º, n.º 1, alíneas a), b) e c), no artigo 34.º e no artigo 41.º, n.º 2.

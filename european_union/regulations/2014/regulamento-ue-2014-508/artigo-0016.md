@@ -1,6 +1,6 @@
 ###### Artigo 16.º — Repartição financeira no quadro da gestão partilhada
 
-1. Os recursos disponíveis para autorização por Estado-Membro, para o período de 2014 a 2020, referidos no artigo 13.º, n.^os^ 2 a 7, e indicados no quadro do Anexo II, são determinados com base nos seguintes critérios objetivos:
+1. Os recursos disponíveis para autorização pelos Estados-Membros, para o período de 2014 a 2020, referidos no artigo 13.º, n.º 1, e indicados no quadro do anexo II, são determinados com base nos seguintes critérios objetivos:
 
 a) No que se refere ao Título V, com exceção dos artigos 76.º e 77.º:
 

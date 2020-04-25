@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-10-07 | REGULAMENTO DELEGADO (UE) 2017/1787 |
 | 2019-07-16 | REGULAMENTO (UE) 2019/1022 |
 | 2020-04-01 | REGULAMENTO (UE) 2020/460 |
+| 2020-04-25 | REGULAMENTO (UE) 2020/560 |

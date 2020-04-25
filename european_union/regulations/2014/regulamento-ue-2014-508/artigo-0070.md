@@ -1,6 +1,8 @@
 ###### Artigo 70.º — Regime de compensação
 
-1. O FEAMP pode apoiar a compensação dos custos suplementares suportados pelos operadores nas atividades de pesca, cultura, transformação e comercialização de certos produtos da pesca e da aquicultura das regiões ultraperiféricas referidas no artigo 349.º do TFUE.
+1. O FEAMP pode apoiar a compensação dos custos suplementares suportados pelos operadores nas atividades de pesca, aquicultura, transformação e comercialização de certos produtos da pesca e da aquicultura das regiões ultraperiféricas referidas no artigo 349.º do TFUE.
+
+O FEAMP também pode apoiar medidas que compensem as perdas económicas resultantes do surto de COVID-19, nomeadamente as que resultem da deterioração do preço do peixe ou do aumento dos custos de armazenagem.
 
 2. Os Estados-Membros em causa estabelecem, para as regiões referidas no n.º 1, a lista dos produtos da pesca e da aquicultura e as quantidades desses produtos elegíveis para compensação.
 

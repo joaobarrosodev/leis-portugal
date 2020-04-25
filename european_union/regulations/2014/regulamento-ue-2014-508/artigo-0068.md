@@ -14,7 +14,7 @@ iii) os produtos da pesca e da aquicultura obtidos por métodos de reduzido impa
 
 c) Promover a qualidade e o valor acrescentado, facilitando:
 
-i) o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos pertinentes de observação das regras e certificação nos termos do Regulamento (CE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/50b7d48c-83e7-11ea-bf12-01aa75ed71a1.0019.03/DOC_1#E0020)),
+i) o pedido de registo de um dado produto e a adaptação dos operadores em causa aos requisitos pertinentes de observação das regras e certificação nos termos do Regulamento (CE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/48d0bbc8-9615-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0020)),
 
 ii) a certificação e a promoção de produtos da pesca e da aquicultura sustentáveis, incluindo de produtos provenientes da pequena pesca costeira, e de métodos de transformação respeitadores do ambiente,
 
