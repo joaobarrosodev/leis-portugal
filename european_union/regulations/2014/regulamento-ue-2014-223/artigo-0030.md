@@ -2,6 +2,8 @@
 
 1. Os Estados-Membros cumprem as obrigações em matéria de gestão, controlo e auditoria e assumem as responsabilidades que delas decorrem, que estão previstas nas regras sobre a gestão partilhada estabelecidas no Regulamento Financeiro e no presente regulamento.
 
+1-A. Com base numa análise dos riscos potenciais, os Estados-Membros podem estabelecer requisitos menos rigorosos em matéria de controlo e pista de auditoria no que respeita à distribuição de alimentos e/ou assistência material às pessoas mais carenciadas durante o surto de COVID-19.
+
 2. Além disso, os Estados-Membros previnem, detetam e corrigem as irregularidades e recuperam os montantes indevidamente pagos, juntamente com os eventuais juros de mora. Notificam a Comissão das irregularidades que excedam 10 000 EUR da participação do Fundo, mantendo-a informada sobre a evolução significativa dos procedimentos administrativos e jurídicos respetivos.
 
 Os Estados-Membros não notificam a Comissão das irregularidades relacionados com os casos:

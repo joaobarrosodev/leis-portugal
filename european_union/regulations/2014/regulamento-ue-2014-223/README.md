@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-08-02 | leis-portugal (ato por identificar) |
+| 2020-04-25 | REGULAMENTO (UE) 2020/559 |

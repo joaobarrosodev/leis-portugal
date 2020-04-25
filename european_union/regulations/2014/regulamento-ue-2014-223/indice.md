@@ -70,6 +70,12 @@
 
 [Artigo 26.º — Elegibilidade das despesas](artigo-0026.md)
 
+[Artigo 26.º-A — Elegibilidade das despesas relativas a operações apoiadas no âmbito do PO I durante a sua suspensão em consequência do surto de COVID-19](artigo-0026-a.md)
+
+[Artigo 26.º-B — Elegibilidade das despesas relativas a operações apoiadas no âmbito do PO II ou a assistência técnica durante a sua suspensão em consequência do surto de COVID-19](artigo-0026-b.md)
+
+[Artigo 26.º-C — Elegibilidade das despesas relativas a operações apoiadas no âmbito do PO II ou a assistência técnica que não foram executadas de forma integral em consequência do surto de COVID-19](artigo-0026-c.md)
+
 [Artigo 27.º — Assistência técnica](artigo-0027.md)
 
 ## TÍTULO V
@@ -208,8 +214,8 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b4b7f8fe-6886-4a1b-9d84-5c18e4049976.0016.02/DOC_1#src.E0001)) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços (JO L 134 de 30.4.2004, p. 114).
+> ([^1^](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2004/18/CE do Parlamento Europeu e do Conselho, de 31 de março de 2004, relativa à coordenação dos processos de adjudicação dos contratos de empreitada de obras públicas, dos contratos públicos de fornecimento e dos contratos públicos de serviços (JO L 134 de 30.4.2004, p. 114).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/b4b7f8fe-6886-4a1b-9d84-5c18e4049976.0016.02/DOC_1#src.E0002)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Regulamento (UE) n.º 407/2010 do Conselho, de 11 de maio de 2010, que cria um mecanismo europeu de estabilização financeira (JO L 118 de 12.5.2010, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/b4b7f8fe-6886-4a1b-9d84-5c18e4049976.0016.02/DOC_1#src.E0003)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Regulamento (CE) n.º 332/2002 do Conselho, de 18 de fevereiro de 2002, que estabelece um mecanismo de apoio financeiro a médio prazo às balanças de pagamentos dos Estados-Membros (JO L 53 de 23.2.2002, p. 1).

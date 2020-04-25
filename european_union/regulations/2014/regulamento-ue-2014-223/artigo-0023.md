@@ -12,6 +12,8 @@ Os alimentos e/ou assistência material de base destinados às pessoas mais care
 
 A Comissão aplica os procedimentos adotados em conformidade com o artigo 20.º, alínea i), do Regulamento (EU) n.º 1308/2013 através dos quais os produtos aí referidos podem ser utilizados, processados ou vendidos para efeitos do presente regulamento, de forma a assegurar a sua máxima eficiência.
 
+4-A. Os alimentos e/ou a assistência material de base podem ser fornecidos às pessoas mais carenciadas direta ou indiretamente, nomeadamente através de vales ou cartões, em formato eletrónico ou outro formato, desde que os referidos vales**,** cartões ou outros instrumentos só possam ser trocados por alimentos e/ou assistência material de base.
+
 5. Esses alimentos e /ou essa assistência material de base são dispensados gratuitamente às pessoas mais carenciadas.
 
 6. Uma operação pode receber apoio de um ou vários programas operacionais cofinanciados pelo Fundo e de outros instrumentos da União, desde que as despesas declaradas no pedido de pagamento do Fundo não receba apoio de outro instrumento da União, nem apoio do mesmo Fundo ao abrigo de outro programa. O montante das despesas a inscrever no pedido de pagamento do Fundo pode ser calculado para o programa ou programas em causa numa base proporcional de acordo com o documento que estabelece as condições de apoio.

@@ -2,6 +2,8 @@
 
 1. A partir de 2015 e até 2023, os Estados-Membros apresentam à Comissão, até 30 de junho de cada ano, um relatório anual sobre a execução do programa operacional executado no decurso do exercício financeiro anterior.
 
+Em derrogação do disposto no primeiro parágrafo, o prazo para a apresentação do relatório anual de execução relativo ao ano de 2019 é 30 de setembro de 2020.
+
 2. Os Estados-Membros elaboram o relatório anual de execução de acordo com o ato delegado referido no n.º 6, incluindo a lista de indicadores comuns, e, em relação aos programas operacionais de inclusão social, dos indicadores específicos do programa.
 
 Os Estados-Membros consultam as partes interessadas, evitando conflitos de interesse, sobre os relatórios de execução do PO I. É apensa ao relatório uma síntese das observações dessas partes interessadas.

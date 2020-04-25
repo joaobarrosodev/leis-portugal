@@ -4,11 +4,11 @@
 
 2. Não obstante o disposto no n.º 1, as despesas elegíveis para apoio do PO I são:
 
-a) As despesas de aquisição de alimentos e/ou assistência material de base;
+a) As despesas de aquisição de alimentos e/ou de assistência material de base, bem como as despesas de aquisição de material e equipamento de proteção individual para organizações parceiras;
 
 b) Nos casos em que um organismo público adquire os alimentos ou a assistência material de base e os fornece a organizações parceiras, as despesas do transporte dos alimentos ou da assistência material de base para o armazém da organização parceira e os custos de armazenamento a uma taxa fixa de 1 % das despesas referidas na alínea a) ou, em casos devidamente justificados, os custos efetivamente incorridos e pagos;
 
-c) As despesas administrativas, de transporte e de armazenamento incorridas pela organização parceira a uma taxa fixa de 5 % das despesas referidas na alínea a); ou 5 % dos produtos alimentares disponibilizados em conformidade com o artigo 16.º do Regulamento (UE) n.º 1308/2013;
+c) As despesas administrativas, de preparação, de transporte e de armazenamento incorridas pelas organizações parceiras a uma taxa fixa de 5 % das despesas referidas na alínea a); ou 5 % do valor dos produtos alimentares escoados nos termos do artigo 16.º do Regulamento (UE) n.º 1308/2013;
 
 d) As despesas das organizações parceiras para a recolha, transporte, armazenamento e distribuição de donativos alimentares e atividades de sensibilização diretamente relacionadas;
 

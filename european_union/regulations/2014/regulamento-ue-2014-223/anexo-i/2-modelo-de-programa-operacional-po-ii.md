@@ -31,7 +31,7 @@ Formato a utilizar para a apresentação dos dados financeiros (Secção 5):
 | Fundo (a) |  |  |  |  |  |
 | Cofinanciamento nacional (b) |  |  |  |  |  |
 | Despesa pública (c) = (a) + (b) |  |  |  |  |  |
-| Taxa de cofinanciamento [(^1^)](http://publications.europa.eu/resource/cellar/b4b7f8fe-6886-4a1b-9d84-5c18e4049976.0016.02/DOC_1#E0004) (d) = (a) / (c) |  |  |  |  |  |
+| Taxa de cofinanciamento [(^*1^)](http://publications.europa.eu/resource/cellar/f2d36712-961d-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0004) (d) = (a) / (c) |  |  |  |  |  |
 | (^*1^)Esta taxa pode ser arredondada para o número inteiro mais próximo no quadro. A taxa exata usada para reembolsar despesas é a taxa (d). |  |  |  |  |  |
 
 5.2. Plano de financiamento que especifique a dotação financeira total do apoio do programa operacional para cada tipo de ação (em euros)

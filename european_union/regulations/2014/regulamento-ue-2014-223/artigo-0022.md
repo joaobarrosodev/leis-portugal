@@ -7,3 +7,5 @@
 3. Não podem ser selecionadas para apoio do programa operacional as operações fisicamente concluídas ou totalmente executadas antes da apresentação à autoridade de gestão do pedido de financiamento ao abrigo do programa operacional pelo beneficiário, independentemente de este ter efetuado todos os pagamentos correspondentes.
 
 4. No caso de alteração de um programa operacional, a despesa que se tornou elegível em virtude dessa alteração só é elegível a partir da data de apresentação do pedido de alteração pelo Estado-Membro à Comissão.
+
+Em derrogação do disposto no primeiro parágrafo, as despesas relativas a operações destinadas a promover o reforço da capacidade de resposta a situações de crise para fazer face ao surto de COVID-19 são elegíveis a partir de 1 de fevereiro de 2020.
