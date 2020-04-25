@@ -9,5 +9,3 @@ Com o presente diploma, procede-se a essa operacionalização, tendo presente a 
 Foi ouvido o plenário do Conselho Regional de Concertação Estratégica.
 
 Assim, no desenvolvimento do regime jurídico instituído pelo Decreto Legislativo Regional n.º 9/2003/A, de 12 de Março, em execução do seu artigo 20.º, e nos termos da alínea o) do artigo 60.º do Estatuto Político-Administrativo da Região Autónoma dos Açores e da alínea d) do n.º 1 do artigo 227.º da Constituição, o Governo Regional decreta o seguinte:
-
-> Revogado pelo/a Artigo 17.º do/a [Decreto Regulamentar Regional n.º 8/2019/A - Diário da República n.º 191/2019, Série I de 2019-10-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/8-2019-125069180), em vigor a partir de 2019-10-05
