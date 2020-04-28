@@ -7,3 +7,5 @@
 3 - Se o valor líquido global dos organismos de investimento alternativo especializado apresentar valor inferior a dois terços do limite previsto no número anterior, a entidade responsável pela gestão convoca a assembleia de participantes para deliberar sobre a liquidação do organismo, realizando-se a assembleia em data que não exceda 40 dias sobre a verificação da situação de insuficiência do valor líquido global.
 
 4 - A liquidação prevista no número anterior depende de aprovação favorável de um quarto dos participantes presentes na assembleia.
+
+> Alterado pelo/a [Regulamento da CMVM n.º 5/2020 - Diário da República n.º 82/2020, Série II de 2020-04-27](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/5-2020-132513579)

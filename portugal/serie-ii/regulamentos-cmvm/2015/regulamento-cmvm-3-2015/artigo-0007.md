@@ -19,3 +19,5 @@ f) O depositário ou qualquer entidade que com este se encontre numa das relaç�
 g) Os membros dos órgãos sociais de qualquer das entidades referidas nas alíneas anteriores.
 
 3 - A detenção referida neste artigo abrange a titularidade, o usufruto, as situações que conferem ao titular o poder de administrar ou dispor dos ativos, bem como aquelas em que, não tendo nenhum destes poderes, é o real beneficiário dos seus frutos ou pode de facto deles dispor ou administrá-los.
+
+> Alterado pelo/a [Regulamento da CMVM n.º 5/2020 - Diário da República n.º 82/2020, Série II de 2020-04-27](https://diariodarepublica.pt/dr/detalhe/regulamento-cmvm/5-2020-132513579)
