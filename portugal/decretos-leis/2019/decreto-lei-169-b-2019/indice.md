@@ -214,6 +214,8 @@
 
 [Artigo 83.º — Procedimento de alienação](artigo-0083.md)
 
+[Artigo 83.º-A — Coordenação regional](artigo-0083-a.md)
+
 ## Título III — Das disposições complementares, transitórias e finais
 
 [Artigo 84.º — Disposições orçamentais](artigo-0084.md)
@@ -227,6 +229,8 @@
 [Artigo 88.º — Produção de efeitos](artigo-0088.md)
 
 [Artigo 89.º — Entrada em vigor](artigo-0089.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o n.º 2 do artigo 87.º)](anexo/anexo.md)
 
