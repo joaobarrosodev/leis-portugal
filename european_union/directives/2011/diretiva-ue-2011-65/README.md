@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-07-06 | DIRETIVA DELEGADA (UE) 2017/1009 e mais 2 atos |
 | 2019-07-22 | DIRETIVA DELEGADA (UE) 2015/863 e mais 9 atos |
 | 2020-03-01 | DIRETIVA DELEGADA (UE) 2019/169 e mais 8 atos |
+| 2020-05-01 | DIRETIVA DELEGADA (UE) 2019/1845 e mais 1 ato |
