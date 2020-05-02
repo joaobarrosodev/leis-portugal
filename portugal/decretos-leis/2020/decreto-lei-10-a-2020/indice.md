@@ -42,11 +42,19 @@
 
 [Artigo 13.º — Restrições de acesso a serviços e edifícios públicos](artigo-0013.md)
 
+[Artigo 13.º-A — Transportes](artigo-0013-a.md)
+
+[Artigo 13.º-B — Uso de máscaras e viseiras](artigo-0013-b.md)
+
+[Artigo 13.º-C — Controlo de temperatura corporal](artigo-0013-c.md)
+
 ### Capítulo VI — Atos e diligências processuais e procedimentais
 
 [Artigo 14.º — Justo impedimento, justificação de faltas e adiamento de diligências processuais e procedimentais](artigo-0014.md)
 
 [Artigo 15.º — Encerramento de instalações](artigo-0015.md)
+
+[Artigo 15.º-A — Recolha de assinatura dos juízes participantes em tribunal coletivo](artigo-0015-a.md)
 
 ### Capítulo VII — Decurso de prazos
 
@@ -73,6 +81,12 @@
 [Artigo 24.º — Apoio excecional à família para trabalhadores independentes](artigo-0024.md)
 
 [Artigo 25.º — Trabalhadores do regime de proteção social convergente](artigo-0025.md)
+
+[Artigo 25.º-A — Regime excecional de proteção de imunodeprimidos e doentes crónicos](artigo-0025-a.md)
+
+[Artigo 25.º-B — Regime excecional de atividades de apoio social](artigo-0025-b.md)
+
+[Artigo 25.º-C — Manutenção de contrato de trabalho em situação de crise empresarial](artigo-0025-c.md)
 
 ### Capítulo IX — Medidas de apoio aos trabalhadores independentes
 
@@ -104,7 +118,29 @@
 
 [Artigo 34.º — Responsabilidade emergente do pagamento indevido de prestações de segurança social](artigo-0034.md)
 
+[Artigo 34.º-A — Reforço dos meios e poderes da Autoridade para as Condições do Trabalho](artigo-0034-a.md)
+
+[Artigo 34.º-B — Avaliação de risco nos locais de trabalho](artigo-0034-b.md)
+
 [Artigo 35.º — Regulamentação](artigo-0035.md)
+
+[Artigo 35.º-A — Exercício de atividade funerária](artigo-0035-a.md)
+
+[Artigo 35.º-B — Gestão de resíduos](artigo-0035-b.md)
+
+[Artigo 35.º-C — Suspensão e prorrogação de prazos para os trabalhos de gestão de combustível](artigo-0035-c.md)
+
+[Artigo 35.º-D — Suspensão dos prazos para os planos municipais](artigo-0035-d.md)
+
+[Artigo 35.º-E — Voluntários da Cruz Vermelha Portuguesa](artigo-0035-e.md)
+
+[Artigo 35.º-F — Prestação de serviço efetivo por militares na reserva](artigo-0035-f.md)
+
+[Artigo 35.º-G — Prorrogação do prazo máximo de duração do serviço efetivo em regime de contrato](artigo-0035-g.md)
+
+[Artigo 35.º-H — Serviços públicos](artigo-0035-h.md)
+
+[Artigo 35.º-I — Suspensão de obrigações relativas ao livro de reclamações em formato físico](artigo-0035-i.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 

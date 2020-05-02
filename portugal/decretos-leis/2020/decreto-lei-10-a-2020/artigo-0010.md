@@ -6,6 +6,10 @@
 
 3 - Os trabalhadores das atividades enunciadas no n.º 1 são mobilizados pela entidade empregadora ou pela autoridade pública.
 
+4 - São serviços essenciais, para efeitos do disposto no n.º 1, os definidos em portaria do membro do Governo responsável pela Presidência do Conselho de Ministros.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), em vigor a partir de 2020-05-02, produz efeitos a partir de 2020-05-03
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 5/2020 - Diário da República n.º 71-A/2020, Série I de 2020-04-10](https://diariodarepublica.pt/dr/detalhe/lei/5-2020-131338915), em vigor a partir de 2020-04-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 12-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/decreto-lei/12-a-2020-131193442), em vigor a partir de 2020-04-07
