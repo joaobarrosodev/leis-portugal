@@ -7,3 +7,5 @@
 3 - As deliberações são tomadas por maioria simples dos votos dos membros presentes, que têm de ser no mínimo dois, possuindo o presidente voto de qualidade no caso de empate.
 
 4 - Os membros do conselho administrativo são solidariamente responsáveis pelas decisões tomadas, salvo se houverem feito exarar em acta a sua discordância.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2020/A - Diário da República n.º 86/2020, Série I de 2020-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2020-132965080), em vigor a partir de 2020-05-05

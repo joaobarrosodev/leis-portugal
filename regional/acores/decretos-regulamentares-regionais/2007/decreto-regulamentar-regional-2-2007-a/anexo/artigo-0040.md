@@ -27,3 +27,5 @@ k) Executar todas as demais competências próprias dos órgãos dirigentes dos 
 2 - O conselho administrativo pode delegar a prática de actos de gestão corrente no seu presidente.
 
 3 - Em assuntos de mero expediente basta a assinatura de um membro do conselho administrativo.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2020/A - Diário da República n.º 86/2020, Série I de 2020-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2020-132965080), em vigor a partir de 2020-05-05

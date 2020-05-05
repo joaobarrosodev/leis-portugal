@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2007-01-30 | Decreto Regulamentar Regional n.º 2/2007/A |
 | 2011-11-26 | Decreto Regulamentar Regional n.º 25/2011/A |
 | 2013-07-18 | Decreto Regulamentar Regional n.º 8/2013/A |
+| 2020-05-05 | Decreto Regulamentar Regional n.º 11/2020/A |

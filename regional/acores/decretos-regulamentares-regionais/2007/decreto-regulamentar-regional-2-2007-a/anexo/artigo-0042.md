@@ -7,3 +7,5 @@
 3 - As funções de membros da comissão de fiscalização são acumuláveis com o exercício de outras funções profissionais, sem prejuízo das incompatibilidades previstas na lei.
 
 4 - Os membros da comissão de fiscalização têm direito a senhas de presença de montante a fixar por despacho dos secretários regionais competentes em matéria de educação, administração pública e finanças.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2020/A - Diário da República n.º 86/2020, Série I de 2020-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2020-132965080), em vigor a partir de 2020-05-05

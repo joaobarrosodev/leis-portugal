@@ -11,3 +11,5 @@
 5 - Os vogais do conselho administrativo exercem o cargo a tempo inteiro e auferem uma gratificação de 80% do índice 100 da escala remuneratória das carreiras de regime geral quando não sejam titulares de cargo dirigente ou de chefia.
 
 6 - O presidente do conselho administrativo é substituído, nas suas faltas e impedimentos, por um dos vogais por si designado.
+
+> Revogado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 11/2020/A - Diário da República n.º 86/2020, Série I de 2020-05-04](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/11-2020-132965080), em vigor a partir de 2020-05-05
