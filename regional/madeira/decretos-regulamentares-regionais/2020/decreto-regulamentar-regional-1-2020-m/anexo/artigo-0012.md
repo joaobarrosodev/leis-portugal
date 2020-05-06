@@ -4,4 +4,6 @@
 
 2 - As atribuições, competências, orgânica e funcionamento do IASAÚDE, IP-RAM, constam de diploma próprio.
 
-3 - O IASAÚDE, IP-RAM é dirigido por um conselho diretivo composto por um presidente, um vice-presidente e um vogal, equiparados para todos os efeitos legais ao cargo de diretor regional e de subdiretor regional, respetivamente, cargos de direção superior de 1.º grau e de 2.º grau.
+3 - O IASAÚDE, IP-RAM é dirigido por um conselho diretivo composto por um presidente, um vice-presidente e dois vogais, equiparados para todos os efeitos legais ao cargo de diretor regional e de subdiretor regional, respetivamente, cargos de direção superior de 1.º grau e de 2.º grau.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 29/2020/M - Diário da República n.º 87/2020, Série I de 2020-05-05](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/29-2020-133054720), em vigor a partir de 2020-05-06

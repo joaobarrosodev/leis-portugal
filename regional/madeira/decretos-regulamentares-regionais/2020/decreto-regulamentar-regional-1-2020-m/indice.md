@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — ORGÂNICA DA SECRETARIA REGIONAL DE SAÚDE E PROTEÇÃO CIVIL](anexo/anexo.md)
 
 ### Capítulo I — Natureza, missão, atribuições e competências
