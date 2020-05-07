@@ -12,6 +12,8 @@
 
 [Artigo 2.º-A — Regime excecional de ajuste direto simplificado](artigo-0002-a.md)
 
+[Artigo 2.º-B — Regime excecional de agrupamento de entidades adjudicantes](artigo-0002-b.md)
+
 [Artigo 3.º — Regime excecional de autorização de despesa](artigo-0003.md)
 
 [Artigo 4.º — Regimes excecionais de autorização administrativa](artigo-0004.md)
@@ -95,6 +97,10 @@
 [Artigo 27.º — Diferimento do pagamento de contribuições](artigo-0027.md)
 
 [Artigo 28.º — Pagamento diferido das contribuições](artigo-0028.md)
+
+[Artigo 28.º-A — Medida extraordinária de incentivo à atividade profissional](artigo-0028-a.md)
+
+[Artigo 28.º-B — Enquadramento de situações de desproteção social](artigo-0028-b.md)
 
 ### Capítulo X — Formas alternativas de trabalho
 
