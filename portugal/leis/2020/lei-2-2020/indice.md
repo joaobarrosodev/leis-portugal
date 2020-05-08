@@ -929,3 +929,11 @@
 [Artigo 429.º — Prorrogação de efeitos](artigo-0429.md)
 
 [Artigo 430.º — Entrada em vigor](artigo-0430.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Mapa de alterações e transferências orçamentais](anexo-i/anexo.md)
+
+[Anexo II — (a que se refere o artigo 105.º)](anexo-ii/anexo.md)
+
+[Anexo III — Impactos orçamentais](anexo-iii/anexo.md)
