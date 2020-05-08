@@ -8,7 +8,7 @@
 
 ### Capítulo II — Obrigações fiscais
 
-[Artigo 2.º](artigo-0002.md)
+[Artigo 2.º — Entrega do Imposto sobre o Valor Acrescentado e das retenções na fonte de Imposto sobre Rendimento das Pessoas Singulares e Imposto sobre o Rendimento das Pessoas Coletivas](artigo-0002.md)
 
 ### Capítulo III — Contribuições sociais
 
@@ -29,3 +29,5 @@
 [Artigo 10.º — Produção de efeitos](artigo-0010.md)
 
 [Artigo 11.º — Entrada em vigor](artigo-0011.md)
+
+[Assinatura](assinatura.md)
