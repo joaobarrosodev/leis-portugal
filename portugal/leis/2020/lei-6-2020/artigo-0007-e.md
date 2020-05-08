@@ -1,0 +1,7 @@
+###### Artigo 7.º-E — Reporte à Entidade Reguladora dos Serviços de Águas e Resíduos
+
+Os prazos para a prestação de reportes à Entidade Reguladora dos Serviços de Águas e Resíduos, que se tenham vencido durante a vigência do estado de emergência decretado pelo Presidente da República, são prorrogados até 60 dias úteis após a sua cessação, desde que compatíveis com a precedência de informação, caso em que passa a vigorar a data de 30 de julho.
+
+> Nota: [Artigo 7.º, Lei n.º 12/2020 - Diário da República n.º 89/2020, Série I de 2020-05-07](https://diariodarepublica.pt/dr/detalhe/lei/12-2020-133250480) As alterações produzidas pela presente lei vigoram até 30 de junho de 2020.
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 12/2020 - Diário da República n.º 89/2020, Série I de 2020-05-07](https://diariodarepublica.pt/dr/detalhe/lei/12-2020-133250480), em vigor a partir de 2020-05-08, produz efeitos a partir de 2020-03-12

@@ -16,8 +16,22 @@
 
 [Artigo 7.º — Equilíbrio orçamental](artigo-0007.md)
 
+[Artigo 7.º-A — Inscrição orçamental de nova despesa](artigo-0007-a.md)
+
+[Artigo 7.º-B — Informação ao órgão deliberativo](artigo-0007-b.md)
+
+[Artigo 7.º-C — Aprovação de contas consolidadas](artigo-0007-c.md)
+
+[Artigo 7.º-D — Informação à Direção-Geral das Autarquias Locais](artigo-0007-d.md)
+
+[Artigo 7.º-E — Reporte à Entidade Reguladora dos Serviços de Águas e Resíduos](artigo-0007-e.md)
+
+[Artigo 7.º-F — Dissolução das empresas locais](artigo-0007-f.md)
+
 [Artigo 8.º — Aceitação de doações](artigo-0008.md)
 
 [Artigo 9.º — Produção de efeitos](artigo-0009.md)
 
 [Artigo 10.º — Entrada em vigor e vigência](artigo-0010.md)
+
+[Assinatura](assinatura.md)
