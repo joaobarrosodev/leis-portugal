@@ -1,6 +1,4 @@
-###### Artigo 3.º
-
-Regime excecional de cumprimento dos limites quantitativos estipulados no Programa de Ajustamento Municipal
+###### Artigo 3.º — Regime excecional de cumprimento dos limites quantitativos estipulados no Programa de Ajustamento Municipal
 
 1 - Os municípios com PAM que implementem medidas ao abrigo do artigo anterior reportam à direção executiva uma estimativa do impacto das mesmas.
 

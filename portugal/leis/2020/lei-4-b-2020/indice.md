@@ -6,7 +6,13 @@
 
 [Artigo 2.º — Regime excecional de cumprimento das medidas previstas nos Programas de Ajustamento Municipal](artigo-0002.md)
 
-[Artigo 3.º](artigo-0003.md)
+[Artigo 3.º — Regime excecional de cumprimento dos limites quantitativos estipulados no Programa de Ajustamento Municipal](artigo-0003.md)
+
+[Artigo 3.º-A — Fundo Social Municipal](artigo-0003-a.md)
+
+[Artigo 3.º-B — Realização do capital social do Fundo de Apoio Municipal](artigo-0003-b.md)
+
+[Artigo 3.º-C — Amortização dos contratos de empréstimo](artigo-0003-c.md)
 
 [Artigo 4.º — Regime excecional para outros mecanismos de apoio financeiro](artigo-0004.md)
 
@@ -21,6 +27,8 @@
 [Artigo 9.º — Produção de efeitos](artigo-0009.md)
 
 [Artigo 10.º — Vigência](artigo-0010.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — (a que se refere o artigo 8.º)](anexo/anexo.md)
 
