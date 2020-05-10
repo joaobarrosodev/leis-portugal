@@ -24,6 +24,14 @@
 
 [Artigo 8.º — Regime extraordinário e transitório de proteção dos arrendatários](artigo-0008.md)
 
+[Artigo 8.º-A — Efeitos sobre contratos de arrendamento e outras formas de exploração de imóveis](artigo-0008-a.md)
+
+[Artigo 8.º-B — Adoção de medidas de limitação de mercado](artigo-0008-b.md)
+
+[Artigo 8.º-C — Reforço dos meios e poderes da Autoridade para as Condições do Trabalho](artigo-0008-c.md)
+
+[Artigo 8.º-D — Quotas dos membros das associações públicas profissionais](artigo-0008-d.md)
+
 [Artigo 9.º — Prevalência](artigo-0009.md)
 
 [Artigo 10.º — Produção de efeitos](artigo-0010.md)
