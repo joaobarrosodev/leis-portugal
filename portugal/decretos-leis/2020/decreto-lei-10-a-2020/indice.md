@@ -34,6 +34,8 @@
 
 [Artigo 9.º — Suspensão de atividade letivas e não letivas e formativas](artigo-0009.md)
 
+[Artigo 9.º-A — Programa de Estágios Profissionais na Administração Local](artigo-0009-a.md)
+
 [Artigo 10.º — Trabalhadores de serviços essenciais](artigo-0010.md)
 
 [Artigo 11.º — Viagens de finalistas](artigo-0011.md)
@@ -49,6 +51,8 @@
 [Artigo 13.º-B — Uso de máscaras e viseiras](artigo-0013-b.md)
 
 [Artigo 13.º-C — Controlo de temperatura corporal](artigo-0013-c.md)
+
+[Artigo 13.º-D — Financiamento de barreiras de proteção](artigo-0013-d.md)
 
 ### Capítulo VI — Atos e diligências processuais e procedimentais
 
