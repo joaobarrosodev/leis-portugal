@@ -83,3 +83,9 @@ i) Castro Marim-Praça da Fronteira, km 131 da A 22, Ponte Internacional do Guad
 11 - Estabelecer que, a fim de evitar procedimentos de recusa de entrada de cidadãos nas fronteiras internas, decorrentes da reposição do controlo de pessoas prevista na presente resolução é promovida a colaboração das autoridades portuguesas com os operadores de transportes, bem como com os demais Estados-Membros e Estados associados Schengen, com vista a evitar o embarque à partida.
 
 12 - Estipular que a presente resolução entra em vigor na data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 22/2020 - Diário da República n.º 73/2020, Série I de 2020-04-14](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/22-2020-131393116), produz efeitos a partir de 2020-04-15
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 33-B/2020 - Diário da República n.º 85/2020, 3º Suplemento, Série I de 2020-04-30](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/33-b-2020-132883345), produz efeitos a partir de 2020-05-04
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 34-A/2020 - Diário da República n.º 93/2020, 1º Suplemento, Série I de 2020-05-13](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/34-a-2020-133626309), em vigor a partir de 2020-05-14
