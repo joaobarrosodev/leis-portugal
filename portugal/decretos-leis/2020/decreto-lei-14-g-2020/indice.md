@@ -10,7 +10,11 @@
 
 [Artigo 2.º — Realização das aprendizagens em regime não presencial](artigo-0002.md)
 
-[Artigo 3.º — Realização das aprendizagens em regime presencial](artigo-0003.md)
+[Artigo 3.º — Atividades letivas em regime presencial](artigo-0003.md)
+
+[Artigo 3.º-A — Organização das atividades letivas presenciais](artigo-0003-a.md)
+
+[Artigo 3.º-B — Atividades em regime presencial nos estabelecimentos de educação especial](artigo-0003-b.md)
 
 [Artigo 4.º — Deveres dos alunos em regime não presencial](artigo-0004.md)
 
@@ -24,6 +28,8 @@
 
 [Artigo 9.º](artigo-0009.md)
 
+[Artigo 9.º-A — Acompanhamento específico às crianças e jovens em situação de risco](artigo-0009-a.md)
+
 ### Capítulo III — Regime excecional relativo ao calendário escolar
 
 [Artigo 10.º — Regime excecional relativo ao calendário escolar](artigo-0010.md)
@@ -36,13 +42,19 @@
 
 [Artigo 13.º — Distribuição pelos estabelecimentos de educação ou de ensino pretendidos](artigo-0013.md)
 
-### Capítulo V — Do processo de inscrição nos exames finais nacionais
+### Capítulo V — Provas e exames finais nacionais
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 20-H/2020 - Diário da República n.º 94/2020, 2º Suplemento, Série I de 2020-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-h-2020-133723695), em vigor a partir de 2020-05-15
 
 [Artigo 14.º — Inscrição nos exames finais nacionais](artigo-0014.md)
+
+[Artigo 14.º-A — Da realização de provas e exames](artigo-0014-a.md)
 
 ### Capítulo VI — Disposições relativas a pessoal
 
 [Artigo 15.º — Carreira docente e funções análogas](artigo-0015.md)
+
+[Artigo 15.º-A — Regras específicas para o preenchimento de necessidades temporárias](artigo-0015-a.md)
 
 [Artigo 16.º — Pessoal não docente](artigo-0016.md)
 
@@ -53,6 +65,8 @@
 [Artigo 18.º — Produção de efeitos](artigo-0018.md)
 
 [Artigo 19.º — Entrada em vigor](artigo-0019.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — (a que se refere o n.º 2 do artigo 10.º)](anexo-i/anexo.md)
 
