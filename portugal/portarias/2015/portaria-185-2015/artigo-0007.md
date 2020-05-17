@@ -36,7 +36,7 @@ a) Nas categorias A1, A2 e A:
 
 i) Uma hora de condução noturna, sempre que possível;
 
-ii) Entre uma e seis horas de condução em que o instrutor é transportado pelo candidato a condutor no motociclo;
+ii) [Revogada.]
 
 b) Nas categorias B1, B, C1, C, D1, D, C1E, D1E, CE e DE, sempre que possível:
 
@@ -61,3 +61,5 @@ b) Dia, hora, duração da lição e quilómetros percorridos.
 11 - Com exceção do ensino prático ministrado ao candidato a condutor no dia da realização da prova prática, o ensino prático inicia-se junto às instalações da escola de condução na qual o candidato a condutor se encontra inscrito.
 
 > Nota: [Artigo 3.º, Portaria n.º 116/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/portaria/116-2020-133879988) A revogação da subalínea ii) da alínea a) do n.º 5 do artigo 7.º da Portaria n.º 185/2015, de 23 de junho, produz efeitos até 31 de dezembro de 2020, data em que fica repristinada a norma revogada.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 116/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/portaria/116-2020-133879988), em vigor a partir de 2020-05-17

@@ -86,6 +86,8 @@
 
 [Artigo 38.º — Entrada em vigor](artigo-0038.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — [a que se refere o n.º 3 do artigo 3.º]](anexo-i/anexo.md)
 
 [Anexo II — [a que se refere o n.º 3 do artigo 4.º]](anexo-ii/anexo.md)
