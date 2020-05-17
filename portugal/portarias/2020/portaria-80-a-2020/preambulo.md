@@ -49,3 +49,5 @@ i) Automóveis utilizados no transporte escolar.
 > Retificado pelo/a [Declaração de Retificação n.º 11-E/2020 - Diário da República n.º 60/2020, 2º Suplemento, Série I de 2020-03-25](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/11-e-2020-130603072), em vigor a partir de 2020-03-26
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 90/2020 - Diário da República n.º 71/2020, Série I de 2020-04-09](https://diariodarepublica.pt/dr/detalhe/portaria/90-2020-131292957), em vigor a partir de 2020-04-10
+
+> Revogado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 21/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/21-2020-133879986), em vigor a partir de 2020-05-17, produz efeitos a partir de 2020-05-18
