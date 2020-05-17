@@ -1,5 +1,11 @@
 ###### Artigo 35.º-G — Prorrogação do prazo máximo de duração do serviço efetivo em regime de contrato
 
-O limite máximo de duração do serviço efetivo em regime de contrato fixado no n.º 1 do artigo 28.º da Lei do Serviço Militar, aprovada pela Lei n.º 174/99, de 21 de setembro, na sua redação atual, e no n.º 3 do artigo 45.º do Regulamento da Lei do Serviço Militar, aprovado pelo Decreto-Lei n.º 289/2000, de 14 de novembro, na sua redação atual, pode ser prorrogado, por acordo entre o militar e o ramo, até 31 de dezembro de 2020.
+1- O limite máximo de duração do serviço efetivo em regime de contrato fixado no n.º 1 do artigo 28.º da Lei do Serviço Militar, aprovada pela Lei n.º 174/99, de 21 de setembro, na sua redação atual, e no n.º 3 do artigo 45.º do Regulamento da Lei do Serviço Militar, aprovado pelo Decreto-Lei n.º 289/2000, de 14 de novembro, na sua redação atual, pode ser prorrogado, por acordo entre o militar e o ramo, até 31 de dezembro de 2020.
+
+2 - Os militares que optem pela prorrogação da duração do serviço efetivo em regime de contrato, nos termos do número anterior, não perdem o direito à prestação pecuniária a que se refere o n.º 1 do artigo 18.º do Regulamento de Incentivos à Prestação de Serviço Militar nos Diferentes Regimes de Contrato e no Regime de Voluntariado, aprovado em anexo ao Decreto-Lei n.º 76/2018, de 11 de outubro.
+
+3 - Caso, durante o período correspondente à prorrogação excecional, se verifique alguma das situações previstas no n.º 2 do artigo 18.º do Regulamento de Incentivos à Prestação de Serviço Militar nos Diferentes Regimes de Contrato e no Regime de Voluntariado, aprovado em anexo Decreto-Lei n.º 76/2018, de 11 de outubro, a prestação pecuniária a que se refere o n.º 2 do mesmo artigo é limitada ao montante que seria devido à data da cessação do serviço efetivo em regime de contrato caso não tivesse havido prorrogação ao abrigo do n.º 1 do presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2020-133879987), em vigor a partir de 2020-05-17
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), em vigor a partir de 2020-05-02, produz efeitos a partir de 2020-05-03

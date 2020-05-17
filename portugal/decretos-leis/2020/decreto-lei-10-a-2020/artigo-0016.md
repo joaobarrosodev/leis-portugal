@@ -2,9 +2,15 @@
 
 1 - Sem prejuízo do disposto no número seguinte, as autoridades públicas aceitam, para todos os efeitos legais, a exibição de documentos suscetíveis de renovação cujo prazo de validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores.
 
-2 - O cartão do cidadão, certidões e certificados emitidos pelos serviços de registos e da identificação civil, carta de condução, documentos e vistos relativos à permanência em território nacional, bem como as licenças e autorizações cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores são aceites, nos mesmos termos, até 30 de junho de 2020.
+2 - O cartão do cidadão, certidões e certificados emitidos pelos serviços de registos e da identificação civil, carta de condução, documentos e vistos relativos à permanência em território nacional, bem como as licenças e autorizações cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores são aceites, nos mesmos termos, até 30 de outubro de 2020.
 
-3 - Os documentos referidos nos números anteriores continuam a ser aceites nos mesmos termos após 30 de junho de 2020, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
+3 - Os documentos referidos nos números anteriores continuam a ser aceites nos mesmos termos após 30 de outubro de 2020, desde que o seu titular faça prova de que já procedeu ao agendamento da respetiva renovação.
+
+4 - O cartão de beneficiário familiar de ADSE cuja validade expire a partir da data de entrada em vigor do presente decreto-lei ou nos 15 dias imediatamente anteriores é aceite até 30 de outubro de 2020.
+
+5 - O disposto no número anterior aplica-se independentemente da verificação das situações previstas no artigo 9.º do Decreto-Lei n.º 118/83, de 25 de fevereiro, na sua redação atual, quando os beneficiários declarem que não conseguiram, em momento anterior, proceder à marcação dos atos médicos ou que estes foram desmarcados.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 22/2020 - Diário da República n.º 95-A/2020, Série I de 2020-05-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/22-2020-133879987), em vigor a partir de 2020-05-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), em vigor a partir de 2020-05-02, produz efeitos a partir de 2020-05-03
 

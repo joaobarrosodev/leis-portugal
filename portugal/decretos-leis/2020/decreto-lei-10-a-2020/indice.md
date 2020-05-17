@@ -94,6 +94,8 @@
 
 [Artigo 25.º-C — Manutenção de contrato de trabalho em situação de crise empresarial](artigo-0025-c.md)
 
+[Artigo 25.º-D — Reabertura de respostas sociais e extensão de proteção](artigo-0025-d.md)
+
 ### Capítulo IX — Medidas de apoio aos trabalhadores independentes
 
 [Artigo 26.º — Apoio extraordinário à redução da atividade económica de trabalhador independente](artigo-0026.md)
@@ -151,6 +153,8 @@
 [Artigo 35.º-H — Serviços públicos](artigo-0035-h.md)
 
 [Artigo 35.º-I — Suspensão de obrigações relativas ao livro de reclamações em formato físico](artigo-0035-i.md)
+
+[Artigo 35.º-J — Importação de resíduos destinados a eliminação](artigo-0035-j.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
