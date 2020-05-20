@@ -26,14 +26,44 @@
 
 [Artigo 12.º — Entrada em vigor e aplicação](artigo-0012.md)
 
+## ANEXO I
+
+[Espaço aéreo a que se refere o artigo 4.º, n.^os^ 1 e 4](anexo-i/espaco-aereo-a-que-se-refere-o-artigo-4-o-n-os-1-e-4.md)
+
+## ANEXO II
+
+[Requisitos de desempenho a que se refere o artigo 4.º, n.º 3](anexo-ii/requisitos-de-desempenho-a-que-se-refere-o-artigo-4-o-n-o-3.md)
+
+## ANEXO III
+
+[Requisitos de desempenho a que se refere o artigo 4.º, n.º 4](anexo-iii/requisitos-de-desempenho-a-que-se-refere-o-artigo-4-o-n-o-4.md)
+
+## ANEXO IV
+
+[Requisitos a que se refere o artigo 5.º](anexo-iv/requisitos-a-que-se-refere-o-artigo-5-o.md)
+
+## ANEXO V
+
+[Requisitos para a avaliação da conformidade ou adequação para utilização dos componentes a que se refere o artigo 6.º](anexo-v/requisitos-para-a-avaliacao-da-conformidade-ou-adequacao-par.md)
+
+## ANEXO VI
+
+[Condições a que se refere o artigo 7.º, n.^os^ 1 e 2](anexo-vi/condicoes-a-que-se-refere-o-artigo-7-o-n-os-1-e-2.md)
+
+## ANEXO VII
+
+### PARTE A
+
+[Requisitos para a verificação dos sistemas a que se refere o artigo 7.º, n.º 1](anexo-vii/requisitos-para-a-verificacao-dos-sistemas-a-que-se-refere-o.md)
+
+### PARTE B
+
+[Requisitos para a verificação dos sistemas a que se refere o artigo 7.º, n.º 2](anexo-vii/requisitos-para-a-verificacao-dos-sistemas-a-que-se-refere-o-2.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/dffca100-4618-4b22-b7a6-f80900f53b57.0011.03/DOC_1#ntc1-L_2011305PT.01002301-E0001) [JO L 96 de 31.3.2004, p. 26](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/215cd3ce-a4ec-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 20.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/dffca100-4618-4b22-b7a6-f80900f53b57.0011.03/DOC_1#ntc2-L_2011305PT.01002301-E0002) [JO L 96 de 31.3.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/215cd3ce-a4ec-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 79 de 19.3.2008, p. 1.
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/dffca100-4618-4b22-b7a6-f80900f53b57.0011.03/DOC_1#ntc3-L_2011305PT.01002301-E0003) [JO L 96 de 31.3.2004, p. 20](http://publications.europa.eu/resource/oj/JOL_2004_096_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/dffca100-4618-4b22-b7a6-f80900f53b57.0011.03/DOC_1#ntc4-L_2011305PT.01002301-E0004) [JO L 79 de 19.3.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_079_R_TOC).
-
-> [(^5^)](http://publications.europa.eu/resource/cellar/dffca100-4618-4b22-b7a6-f80900f53b57.0011.03/DOC_1#ntc5-L_2011305PT.01002301-E0005) [JO L 186 de 7.7.2006, p. 46](http://publications.europa.eu/resource/oj/JOL_2006_186_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/215cd3ce-a4ec-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 186 de 7.7.2006, p. 46.
