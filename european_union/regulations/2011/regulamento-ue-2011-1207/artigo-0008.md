@@ -1,8 +1,8 @@
 ###### Artigo 8.º — Aeronaves de Estado
 
-1. Os Estados-Membros devem assegurar que, o mais tardar até 7 de junho de 2020, as aeronaves de Estado que operam em conformidade com o artigo 2.º, n.º 2, são equipadas com *transponders* de radar de vigilância secundário que dispõem da capacidade definida no anexo II, parte A.
+1. Os Estados-Membros devem assegurar que, o mais tardar até 7 de dezembro de 2020, as aeronaves do Estado cumpram o disposto no artigo 5.º, n.º 5, alínea a).
 
-2. Os Estados-Membros devem assegurar que, o mais tardar até 7 de junho de 2020, as aeronaves de Estado do tipo transporte com massa máxima certificada à descolagem superior a 5 700 kg ou velocidade de cruzeiro verdadeira máxima superior a 250 nós, que operam em conformidade com o artigo 2.º, n.º 2, são equipadas com *transponders* de radar de vigilância secundário que, para além da capacidade definida no anexo II, parte A, dispõem da capacidade definida nas partes B e C desse anexo.
+2. Os Estados-Membros devem assegurar que, o mais tardar até 7 de dezembro de 2020, as aeronaves de Estado do tipo transporte cumpram o disposto no artigo 5.º, n.º 5, alínea c).
 
 3. Os Estados-Membros devem comunicar à Comissão, o mais tardar até 1 de janeiro de 2019, a lista das aeronaves de Estado que não podem ser equipadas com *transponders* de radar de vigilância secundário que cumprem os requisitos estabelecidos no anexo II, parte A, bem como os motivos que justificam a não instalação.
 
@@ -23,3 +23,5 @@ c) Condicionalismos associados à adjudicação de contratos.
 6. Os Estados-Membros devem publicar os procedimentos para a manobra das aeronaves de Estado não equipadas de acordo com o disposto nos n.^os^ 1 ou 2 nas publicações nacionais de informação aeronáutica.
 
 7. Os prestadores de serviços de tráfego aéreo devem comunicar anualmente ao Estado-Membro que os designou os respectivos planos para a manobra das aeronaves de Estado não equipadas de acordo com o disposto nos n.^os^ 1 ou 2. Esses planos devem ser definidos tendo em conta os limites de capacidade associados aos procedimentos a que se refere o n.º 6.
+
+8. No caso das aeronaves de Estado cuja capacidade dos transponders para cumprirem os requisitos do primeiro parágrafo se encontre temporariamente inoperacional, os Estados-Membros devem ter o direito de autorizar a sua operação no espaço aéreo do Céu Único Europeu por um período máximo de 3 dias consecutivos.

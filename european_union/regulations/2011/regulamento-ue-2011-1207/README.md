@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-11-23 | Regulamento de Execução (UE) n. o 1207/2011 da Comissão, de 22 de Novembro de 2011 |
 | 2014-10-20 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1028/2014 |
 | 2017-03-27 | REGULAMENTO DE EXECUÇÃO (UE) 2017/386 |
+| 2020-05-20 | REGULAMENTO DE EXECUÇÃO (UE) 2020/587 |

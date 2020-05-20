@@ -2,7 +2,7 @@
 
 1. Cada registo de *transponder* criado deve cumprir o disposto na secção correspondente do documento 9871 da ICAO (2.ª edição).
 
-2. Os *transponders* devem dispor dos seguintes elementos de dados, a transmitir por estes, a pedido da cadeia de vigilância em terra, através do Protocolo de Modo S e em conformidade com os formatos especificados no documento n.º 9871 da ICAO (2.ª edição):
+2. Os transponders devem transmitir os seguintes elementos de dados, se disponíveis num bus digital, a pedido da cadeia de vigilância em terra, através do Protocolo Modo S e em conformidade com os formatos especificados no documento n.º 9871 da ICAO (2.ª edição):
 
 a) Altitude seleccionada MCP/FCU;
 
@@ -24,4 +24,4 @@ i) Variação angular da rota ou velocidade no ar verdadeira caso a variação a
 
 3. É possível disponibilizar outros elementos de dados ao *transponder*.
 
-4. Os elementos de dados a que se refere o ponto 3 só devem ser transmitidos pelo *transponder* através do Protocolo Modo S se o processo de certificação da aeronave e dos equipamentos abranger a transmissão desses elementos de dados através do Protocolo Modo S.
+4. Os elementos de dados referidos no ponto 3 só devem ser transmitidos pelo transpônder através do Protocolo Modo S. O processo de certificação da aeronave e do equipamento deve abranger a transmissão desses elementos de dados.

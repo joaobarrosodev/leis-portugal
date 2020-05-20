@@ -10,6 +10,6 @@ c) Sistemas de processamento de dados de vigilância, seus componentes e procedi
 
 d) Sistemas de comunicações solo-solo utilizados na distribuição de dados de vigilância, seus componentes e procedimentos associados.
 
-2. O presente regulamento aplica-se a todos os voos operados como tráfego aéreo geral de acordo com as regras de voo por instrumentos no espaço aéreo definido no artigo 1.º, n.º 3, do Regulamento (CE) n.º 551/2004 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/82f8eb49-f5c2-4ca2-863a-7a8d9d7b5a02.0015.02/DOC_1#E0001)), com excepção do artigo 7.º, n.^os^ 3 e 4, que se aplica a todos os voos operados como tráfego aéreo geral.
+2. O presente regulamento aplica-se a todos os voos operados como tráfego aéreo geral de acordo com as regras de voo por instrumentos no espaço aéreo do Céu Único Europeu, com exceção do artigo 7.º, n.^os^ 3 e 4, que se aplicam a todos os voos operados como tráfego aéreo geral
 
 3. O presente regulamento aplica-se aos prestadores de serviços de tráfego aéreo que prestam serviços de controlo de tráfego aéreo com base em dados de vigilância e aos prestadores de serviços de comunicações, navegação ou vigilância que utilizam os sistemas referidos no n.º 1.

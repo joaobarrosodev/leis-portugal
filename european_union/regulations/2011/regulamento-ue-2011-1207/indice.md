@@ -28,7 +28,7 @@
 
 [Artigo 13.º — Isenções aplicáveis à cadeia de vigilância cooperativa](artigo-0013.md)
 
-[Artigo 14.º — Isenções aplicáveis a aeronaves](artigo-0014.md)
+[Artigo 14.º-A — Planos de voo](artigo-0014-a.md)
 
 [Artigo 15.º — Entrada em vigor e aplicação](artigo-0015.md)
 
@@ -80,6 +80,4 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/82f8eb49-f5c2-4ca2-863a-7a8d9d7b5a02.0015.02/DOC_1#src.E0001)) JO L 96 de 31.3.2004, p. 20.
-
-> ([^2^](http://publications.europa.eu/resource/cellar/82f8eb49-f5c2-4ca2-863a-7a8d9d7b5a02.0015.02/DOC_1#src.E0002)) JO L 79 de 19.3.2008, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/8656ad50-9460-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 79 de 19.3.2008, p. 1.
