@@ -47,3 +47,19 @@
 [Artigo 22.º — Entrada em vigor](artigo-0022.md)
 
 [Assinatura](assinatura.md)
+
+## Anexo — Medidas excecionais e temporárias dos apoios SI2E na resposta à crise de saúde pública - COVID-19
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 122/2020 - Diário da República n.º 100/2020, Série I de 2020-05-22](https://diariodarepublica.pt/dr/detalhe/portaria/122-2020-134305982), em vigor a partir de 2020-05-23, produz efeitos a partir de 2020-03-13
+
+[Artigo 1.º — Objeto](anexo/artigo-0001.md)
+
+[Artigo 2.º — Âmbito](anexo/artigo-0002.md)
+
+[Artigo 3.º — Duração máxima das operações](anexo/artigo-0003.md)
+
+[Artigo 4.º — Período de suspensão dos apoios FSE](anexo/artigo-0004.md)
+
+[Artigo 5.º — Manutenção dos postos de trabalho e criação líquida de emprego](anexo/artigo-0005.md)
+
+[Artigo 6.º — Indicadores de realização e resultado](anexo/artigo-0006.md)
