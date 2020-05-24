@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2014-10-28 | Diretiva 2014/94/UE do Parlamento Europeu e do Conselho, de 22 de outubro de 2014 |
+| 2020-05-24 | REGULAMENTO DELEGADO (UE) 2018/674 |

@@ -2,7 +2,7 @@
 
 Para efeitos da presente diretiva, entende-se por:
 
-1) «Combustíveis alternativos», combustíveis ou fontes de energia que servem, pelo menos em parte, como substitutos das fontes de petróleo fóssil no fornecimento de energia para os transportes, e que têm potencial para contribuir para a sua descarbonização e para melhorar o desempenho ambiental do setor dos transportes. Os combustíveis alternativos incluem, nomeadamente: — a eletricidade; — o hidrogénio; — os biocombustíveis, na aceção do artigo 2.º, alínea i), da Diretiva 2009/28/CE; — os combustíveis sintéticos e parafínicos; — o gás natural, incluindo o biometano, em forma gasosa [gás natural comprimido (GNC)] ou em forma liquefeita [gás natural liquefeito (GNL)]; e — o gás de petróleo liquefeito (GPL);
+1) «Combustíveis alternativos», combustíveis ou fontes de energia que servem, pelo menos em parte, como substitutos das fontes de petróleo fóssil no fornecimento de energia para os transportes, e que têm potencial para contribuir para a sua descarbonização e para melhorar o desempenho ambiental do setor dos transportes. Os combustíveis alternativos incluem, nomeadamente:
 
 — a eletricidade;
 
