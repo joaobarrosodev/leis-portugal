@@ -14,15 +14,15 @@ Assim:
 
 Nos termos da alínea e) do n.º 1 do artigo 17.º e do artigo 22.º do Decreto-Lei n.º 197/99, de 8 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 6.º da Lei n.º 8/2012, de 21 de fevereiro, na sua redação atual, do n.º 1 do artigo 11.º do Decreto-Lei n.º 127/2012, de 21 de junho, na sua redação atual, da alínea a) do n.º 1 do artigo 20.º do Código dos Contratos Públicos, aprovado pelo Decreto-Lei n.º 18/2008, de 29 de janeiro, na sua redação atual, e da alínea g) do artigo 199.º da Constituição, o Conselho de Ministros resolve:
 
-1 - Autorizar a realização da despesa relativa ao fornecimento de refeições em refeitórios escolares dos estabelecimentos de educação do continente, com exceção das regiões do Centro e do Alentejo, no período compreendido entre 1 de setembro de 2020 e 31 de agosto de 2022, considerando o preço base por refeição de (euro) 1,50, até (euro) 39 644 949,86, a que acresce o IVA à taxa legal em vigor, com recurso ao concurso público com publicação de anúncio no Jornal Oficial da União Europeia.
+1 - Autorizar a realização da despesa relativa ao fornecimento de refeições em refeitórios escolares dos estabelecimentos de educação do continente, no período compreendido entre 1 de setembro de 2020 e 31 de agosto de 2022, considerando o preço base por refeição de (euro) 1,50 até ao montante global de (euro) 58 450 245,75, ao qual acresce o IVA à taxa legal em vigor, com recurso ao concurso público com publicidade internacional.
 
 2 - Determinar que os encargos financeiros resultantes da aquisição de serviços referida no número anterior não podem exceder, em cada ano económico, os seguintes montantes, aos quais acresce IVA à taxa legal em vigor:
 
-a) 2020 - (euro) 6 844 954,36;
+a) 2020 - (euro) 11 908 084,50;
 
-b) 2021 - (euro) 19 125 186,37;
+b) 2021 - (euro) 27 589 857,75;
 
-c) 2022 - (euro) 13 674 809,13
+c) 2022 - (euro) 18 952 303,50.
 
 3 - Determinar que os encargos financeiros resultantes das aquisições de serviços referidas nos números anteriores são satisfeitos pelas verbas adequadas inscritas ou a inscrever no orçamento da Direção-Geral dos Estabelecimentos Escolares.
 
@@ -31,3 +31,5 @@ c) 2022 - (euro) 13 674 809,13
 5 - Delegar, com a faculdade de subdelegação, no membro do Governo responsável pela área da educação, a competência para a prática de todos os atos a realizar no âmbito da presente resolução.
 
 6 - Determinar que a presente resolução produz efeitos a partir da data da sua aprovação.
+
+> Alterado pelo/a [Resolução do Conselho de Ministros n.º 39/2020 - Diário da República n.º 99/2020, Série I de 2020-05-21](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/39-2020-134022073), em vigor a partir de 2020-05-26, produz efeitos a partir de 2020-04-02
