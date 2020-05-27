@@ -55,3 +55,21 @@
 [Artigo 23.º — Norma transitória](anexo/artigo-0023.md)
 
 [Artigo 24.º — Norma final](anexo/artigo-0024.md)
+
+## Anexo — Medidas excecionais e temporárias na resposta à crise de saúde pública COVID-19 através do Fundo Social Europeu (FSE)
+
+> Aditado pelo/a Artigo 2.º do/a [Portaria n.º 127/2020 - Diário da República n.º 102/2020, Série I de 2020-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/127-2020-134505607), em vigor a partir de 2020-05-27, produz efeitos a partir de 2020-03-13
+
+[Artigo 1.º — Objeto](anexo-2/artigo-0001.md)
+
+[Artigo 2.º — Âmbito](anexo-2/artigo-0002.md)
+
+[Artigo 3.º — Despesas elegíveis com cancelamentos ou adiamentos](anexo-2/artigo-0003.md)
+
+[Artigo 4.º — Manutenção de elegibilidades em operações suspensas](anexo-2/artigo-0004.md)
+
+[Artigo 5.º — Custos máximos elegíveis](anexo-2/artigo-0005.md)
+
+[Artigo 6.º — Duração máxima das operações](anexo-2/artigo-0006.md)
+
+[Artigo 7.º — Indicadores de realização e resultado](anexo-2/artigo-0007.md)
