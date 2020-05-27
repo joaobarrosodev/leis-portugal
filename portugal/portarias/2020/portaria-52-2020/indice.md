@@ -8,6 +8,8 @@
 
 [Artigo 3.º — Entrada em vigor](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 ## Anexo — REGULAMENTO DO SISTEMA DE APOIOS AO EMPREGO E AO EMPREENDEDORISMO - + CO3SO EMPREGO
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)

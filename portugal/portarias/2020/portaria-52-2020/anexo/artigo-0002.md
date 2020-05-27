@@ -26,4 +26,10 @@ k) «Setor da produção agrícola primária», nos termos definidos no Regulame
 
 l) «Setor de transformação e comercialização de produtos agrícolas», previsto no Anexo I do Tratado de Funcionamento da União Europeia;
 
-m) «Territórios do Interior», nos termos definidos pela Comissão Interministerial de Coordenação Portugal 2020, através da Deliberação n.º 20/2018, de 12 setembro, que retifica a Deliberação n.º 23/2015, de 26 de março, alterada pela Deliberação n.º 55/2015, de 1 de julho de 2015, e conforme previsto na Portaria n.º 208/2017, de 13 de julho, que procedeu à delimitação das áreas territoriais beneficiárias de medidas do Programa Nacional para a Coesão Territorial (PNCT), e do Programa de Valorização do Interior (PVI), aprovados, respetivamente, pela Resolução do Conselho de Ministros n.º 72/2016, de 24 de novembro, e pela Resolução do Conselho de Ministros n.º 116/2018, de 6 de setembro.
+m) «Territórios do Interior», nos termos definidos pela Comissão Interministerial de Coordenação Portugal 2020, através da Deliberação n.º 20/2018, de 12 setembro, que retifica a Deliberação n.º 23/2015, de 26 de março, alterada pela Deliberação n.º 55/2015, de 1 de julho de 2015, e conforme previsto na Portaria n.º 208/2017, de 13 de julho, que procedeu à delimitação das áreas territoriais beneficiárias de medidas do Programa Nacional para a Coesão Territorial (PNCT), e do Programa de Valorização do Interior (PVI), aprovados, respetivamente, pela Resolução do Conselho de Ministros n.º 72/2016, de 24 de novembro, e pela Resolução do Conselho de Ministros n.º 116/2018, de 6 de setembro;
+
+n) «Custos diretos com os postos de trabalho criados», engloba a remuneração base acrescida das despesas contributivas da responsabilidade da entidade empregadora.
+
+o) «Investidor da diáspora», o investimento realizado em território nacional com origem nas comunidades portuguesas e lusodescendentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 128/2020 - Diário da República n.º 102/2020, Série I de 2020-05-26](https://diariodarepublica.pt/dr/detalhe/portaria/128-2020-134505608), em vigor a partir de 2020-05-27, produz efeitos a partir de 2020-02-29
