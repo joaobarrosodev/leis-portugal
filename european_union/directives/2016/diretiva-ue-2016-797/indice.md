@@ -154,36 +154,190 @@
 
 [Artigo 60.º — Destinatários](artigo-0060.md)
 
+## ANEXO I
+
+### ELEMENTOS DO SISTEMA FERROVIÁRIO DA UNIÃO
+
+[1. Rede](anexo-i/1-rede.md)
+
+[2. Veículos](anexo-i/2-veiculos.md)
+
+## ANEXO II
+
+### SUBSISTEMAS
+
+[1. Lista de subsistemas](anexo-ii/1-lista-de-subsistemas.md)
+
+[2. Descrição dos subsistemas](anexo-ii/2-descricao-dos-subsistemas.md)
+
+[2.1. Infraestrutura](anexo-ii/2-1-infraestrutura.md)
+
+[2.2. Energia](anexo-ii/2-2-energia.md)
+
+[2.3. Controlo-comando e sinalização de via](anexo-ii/2-3-controlo-comando-e-sinalizacao-de-via.md)
+
+[2.4. Controlo-comando e sinalização de bordo](anexo-ii/2-4-controlo-comando-e-sinalizacao-de-bordo.md)
+
+[2.5. Exploração e gestão do tráfego](anexo-ii/2-5-exploracao-e-gestao-do-trafego.md)
+
+[2.6. Aplicações telemáticas](anexo-ii/2-6-aplicacoes-telematicas.md)
+
+[2.7. Material circulante](anexo-ii/2-7-material-circulante.md)
+
+[2.8. Manutenção](anexo-ii/2-8-manutencao.md)
+
+## ANEXO III
+
+### REQUISITOS ESSENCIAIS
+
+### 1. Requisitos gerais
+
+[1.1. Segurança](anexo-iii/1-1-seguranca.md)
+
+[1.2. Fiabilidade e disponibilidade](anexo-iii/1-2-fiabilidade-e-disponibilidade.md)
+
+[1.3. Saúde](anexo-iii/1-3-saude.md)
+
+[1.4. Proteção do ambiente](anexo-iii/1-4-protecao-do-ambiente.md)
+
+[1.5. Compatibilidade técnica](anexo-iii/1-5-compatibilidade-tecnica.md)
+
+[1.6. Acessibilidade](anexo-iii/1-6-acessibilidade.md)
+
+### 2. Requisitos específicos de cada subsistema
+
+### 2.1. Infraestrutura
+
+[2.1.1. Segurança](anexo-iii/2-1-1-seguranca.md)
+
+[2.1.2. Acessibilidade](anexo-iii/2-1-2-acessibilidade.md)
+
+### 2.2. Energia
+
+[2.2.1. Segurança](anexo-iii/2-2-1-seguranca.md)
+
+[2.2.2. Proteção do ambiente](anexo-iii/2-2-2-protecao-do-ambiente.md)
+
+[2.2.3. Compatibilidade técnica](anexo-iii/2-2-3-compatibilidade-tecnica.md)
+
+### 2.3. Controlo-comando e sinalização
+
+[2.3.1. Segurança](anexo-iii/2-3-1-seguranca.md)
+
+[2.3.2. Compatibilidade técnica](anexo-iii/2-3-2-compatibilidade-tecnica.md)
+
+### 2.4. Material circulante
+
+[2.4.1. Segurança](anexo-iii/2-4-1-seguranca.md)
+
+[2.4.2. Fiabilidade e disponibilidade](anexo-iii/2-4-2-fiabilidade-e-disponibilidade.md)
+
+[2.4.3. Compatibilidade técnica](anexo-iii/2-4-3-compatibilidade-tecnica.md)
+
+[2.4.4. Controlo](anexo-iii/2-4-4-controlo.md)
+
+[2.4.5. Acessibilidade](anexo-iii/2-4-5-acessibilidade.md)
+
+### 2.5. Manutenção
+
+[2.5.1. Saúde e segurança](anexo-iii/2-5-1-saude-e-seguranca.md)
+
+[2.5.2. Proteção do ambiente](anexo-iii/2-5-2-protecao-do-ambiente.md)
+
+[2.5.3. Compatibilidade técnica](anexo-iii/2-5-3-compatibilidade-tecnica.md)
+
+### 2.6. Exploração e gestão do tráfego
+
+[2.6.1. Segurança](anexo-iii/2-6-1-seguranca.md)
+
+[2.6.2. Fiabilidade e disponibilidade](anexo-iii/2-6-2-fiabilidade-e-disponibilidade.md)
+
+[2.6.3. Compatibilidade técnica](anexo-iii/2-6-3-compatibilidade-tecnica.md)
+
+[2.6.4. Acessibilidade](anexo-iii/2-6-4-acessibilidade.md)
+
+### 2.7. Aplicações telemáticas para os serviços de mercadorias e de passageiros
+
+[2.7.1. Compatibilidade técnica](anexo-iii/2-7-1-compatibilidade-tecnica.md)
+
+[2.7.2. Fiabilidade e disponibilidade](anexo-iii/2-7-2-fiabilidade-e-disponibilidade.md)
+
+[2.7.3. Saúde](anexo-iii/2-7-3-saude.md)
+
+[2.7.4. Segurança](anexo-iii/2-7-4-seguranca.md)
+
+[2.7.5. Acessibilidade](anexo-iii/2-7-5-acessibilidade.md)
+
+## ANEXO IV
+
+### PROCEDIMENTO DE VERIFICAÇÃO «CE» DOS SUBSISTEMAS
+
+[1. PRINCÍPIOS GERAIS](anexo-iv/1-principios-gerais.md)
+
+### 2. CERTIFICADOS DE VERIFICAÇÃO EMITIDOS POR ORGANISMOS NOTIFICADOS
+
+[2.1. Introdução](anexo-iv/2-1-introducao.md)
+
+### 2.2. Declaração de verificação intermédia (DVI)
+
+[2.2.1. Princípios](anexo-iv/2-2-1-principios.md)
+
+[2.2.2. Partes do subsistema](anexo-iv/2-2-2-partes-do-subsistema.md)
+
+[2.2.3. Fases do procedimento de verificação](anexo-iv/2-2-3-fases-do-procedimento-de-verificacao.md)
+
+[2.3. Certificado de verificação](anexo-iv/2-3-certificado-de-verificacao.md)
+
+[2.4. Processo técnico que acompanha a declaração «CE» de verificação.](anexo-iv/2-4-processo-tecnico-que-acompanha-a-declaracao-ce-de-verifi.md)
+
+[2.5. Monitorização pelos organismos notificados](anexo-iv/2-5-monitorizacao-pelos-organismos-notificados.md)
+
+[2.6. Apresentação](anexo-iv/2-6-apresentacao.md)
+
+[2.7. Publicação](anexo-iv/2-7-publicacao.md)
+
+[2.8. Idioma](anexo-iv/2-8-idioma.md)
+
+### 3. CERTIFICADOS DE VERIFICAÇÃO EMITIDOS POR ORGANISMOS DESIGNADOS
+
+[3.1. Introdução](anexo-iv/3-1-introducao.md)
+
+[3.2. Certificado de verificação](anexo-iv/3-2-certificado-de-verificacao.md)
+
+[3.3. Processo](anexo-iv/3-3-processo.md)
+
+[3.4. Idioma](anexo-iv/3-4-idioma.md)
+
+[4. VERIFICAÇÃO DE PARTES DO SUBSISTEMA, NOS TERMOS DO Artigo 15.º, n.º 7](anexo-iv/4-verificacao-de-partes-do-subsistema-nos-termos-do-artigo-1.md)
+
+## ANEXO V
+
+### PARTE A
+
+### Diretivas revogadas e suas sucessivas alterações
+
+[(a que faz referência o artigo 58.º)](anexo-v/a-que-faz-referencia-o-artigo-58-o.md)
+
+### Parte B
+
+### Prazos de transposição para o direito nacional
+
+[(a que faz referência o artigo 57.º)](anexo-v/a-que-faz-referencia-o-artigo-57-o.md)
+
+[ANEXO VI](anexo-vi/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2016138PT.01004401-E0001) [JO C 327 de 12.11.2013, p. 122](http://publications.europa.eu/resource/oj/JOC_2013_327_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Diretiva 2012/34/UE do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que estabelece um espaço ferroviário europeu único (JO L 343 de 14.12.2012, p. 32).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2016138PT.01004401-E0002) [JO C 356 de 5.12.2013, p. 92](http://publications.europa.eu/resource/oj/JOC_2013_356_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Decisão 2010/713/UE da Comissão, de 9 de novembro de 2010, relativa aos módulos para os procedimentos de avaliação da conformidade ou da aptidão para utilização e de verificação «CE» a utilizar no âmbito das especificações técnicas de interoperabilidade adotadas ao abrigo da Diretiva 2008/57/CE do Parlamento Europeu e do Conselho (JO L 319 de 4.12.2010, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2016138PT.01004401-E0003) Posição do Parlamento Europeu de 26 de fevereiro de 2014 (ainda não publicada no Jornal Oficial) e posição do Conselho em primeira leitura de 10 de dezembro de 2015 ([JO C 57 de 12.2.2016](http://publications.europa.eu/resource/oj/JOC_2016_057_R_TOC)). Posição do Parlamento Europeu de 28 de abril de 2016 (ainda não publicada no Jornal Oficial)
+> ([^3^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0003)) Decisão 98/500/CE da Comissão, de 20 de maio de 1998, relativa à criação de comités de diálogo setorial para promover o diálogo entre os parceiros sociais a nível europeu (JO L 225 de 12.8.1998, p. 27).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2016138PT.01004401-E0004) Diretiva 2008/57/CE do Parlamento Europeu e do Conselho, de 17 de junho de 2008, relativa à interoperabilidade do sistema ferroviário na Comunidade ([JO L 191 de 18.7.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_191_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho, de 9 de setembro de 2015, relativa a um procedimento de informação no domínio das regulamentações técnicas e das regras relativas aos serviços da sociedade da informação (JO L 241 de 17.9.2015, p. 1)*.*
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2016138PT.01004401-E0005) Regulamento (UE) 2016/796 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativo à Agência Ferroviária da União Europeia e que revoga o Regulamento (CE) n.º 881/2004 (ver página 1 do presente Jornal Oficial).
+> ([^5^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0005)) Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativa a um quadro comum para a comercialização de produtos, e que revoga a Decisão 93/465/CEE (JO L 218 de 13.8.2008, p. 82).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2016138PT.01004401-E0006) Regulamento (UE) n.º 1025/2012 do Parlamento Europeu e do Conselho, de 25 de outubro de 2012, relativo à normalização europeia, que altera as Diretivas 89/686/CEE e 93/15/CEE do Conselho e as Diretivas 94/9/CE, 94/25/CE, 95/16/CE, 97/23/CE, 98/34/CE, 2004/22/CE, 2007/23/CE, 2009/23/CE e 2009/105/CE do Parlamento Europeu e do Conselho e revoga a Decisão 87/95/CEE do Conselho e a Decisão n.º 1673/2006/CE do Parlamento Europeu e do Conselho ([JO L 316 de 14.11.2012, p. 12](http://publications.europa.eu/resource/oj/JOL_2012_316_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0006)) Diretiva 96/48/CE do Conselho, de 23 de julho de 1996, relativa à interoperabilidade do sistema ferroviário transeuropeu de alta velocidade (JO L 235 de 17.9.1996, p. 6).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2016138PT.01004401-E0007) Diretiva 2014/25/UE do Parlamento Europeu e do Conselho, de 26 de fevereiro de 2014, relativa aos contratos públicos celebrados pelas entidades que operam nos setores da água, da energia, dos transportes e dos serviços postais e que revoga a Diretiva 2004/17/CE ([JO L 94 de 28.3.2014, p. 243](http://publications.europa.eu/resource/oj/JOL_2014_094_R_TOC)).
-
-> [(^8^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2016138PT.01004401-E0008) Diretiva (UE) 2016/798 do Parlamento Europeu e do Conselho, de 11 de maio de 2016, relativa à segurança ferroviária (ver página 102 do presente Jornal Oficial).
-
-> [(^9^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2016138PT.01004401-E0009) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos e que revoga o Regulamento (CEE) n.º 339/93 ([JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
-
-> [(^10^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2016138PT.01004401-E0010) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução atribuídas à Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
-
-> [(^11^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2016138PT.01004401-E0011) Diretiva 2012/34/UE do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, que estabelece um espaço ferroviário europeu único ([JO L 343 de 14.12.2012, p. 32](http://publications.europa.eu/resource/oj/JOL_2012_343_R_TOC)).
-
-> [(^12^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2016138PT.01004401-E0012) Decisão 2010/713/UE da Comissão, de 9 de novembro de 2010, relativa aos módulos para os procedimentos de avaliação da conformidade ou da aptidão para utilização e de verificação «CE» a utilizar no âmbito das especificações técnicas de interoperabilidade adotadas ao abrigo da Diretiva 2008/57/CE do Parlamento Europeu e do Conselho ([JO L 319 de 4.12.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_319_R_TOC)).
-
-> [(^13^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2016138PT.01004401-E0013) Decisão 98/500/CE da Comissão, de 20 de maio de 1998, relativa à criação de comités de diálogo setorial para promover o diálogo entre os parceiros sociais a nível europeu ([JO L 225 de 12.8.1998, p. 27](http://publications.europa.eu/resource/oj/JOL_1998_225_R_TOC)).
-
-> [(^14^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc14-L_2016138PT.01004401-E0014) Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho, de 9 de setembro de 2015, relativa a um procedimento de informação no domínio das regulamentações técnicas e das regras relativas aos serviços da sociedade da informação ([JO L 241 de 17.9.2015, p. 1](http://publications.europa.eu/resource/oj/JOL_2015_241_R_TOC))*.*
-
-> [(^15^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc15-L_2016138PT.01004401-E0015) Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho, de 9 de julho de 2008, relativa a um quadro comum para a comercialização de produtos, e que revoga a Decisão 93/465/CEE ([JO L 218 de 13.8.2008, p. 82](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
-
-> [(^16^)](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntc16-L_2016138PT.01004401-E0016) Diretiva 96/48/CE do Conselho, de 23 de julho de 1996, relativa à interoperabilidade do sistema ferroviário transeuropeu de alta velocidade ([JO L 235 de 17.9.1996, p. 6](http://publications.europa.eu/resource/oj/JOL_1996_235_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Diretiva 2004/49/CE do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativa à segurança dos caminhos de ferro da Comunidade, e que altera a Diretiva 95/18/CE do Conselho relativa às licenças das empresas de transporte ferroviário e a Diretiva 2001/14/CE relativa à repartição de capacidade da infraestrutura ferroviária, à aplicação de taxas de utilização da infraestrutura ferroviária e à certificação da segurança (diretiva relativa à segurança ferroviária) (JO L 164 de 30.4.2004, p. 44).

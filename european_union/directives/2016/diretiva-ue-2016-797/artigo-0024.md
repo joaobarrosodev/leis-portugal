@@ -12,7 +12,7 @@
 
 a) Os procedimentos de verificação previstos nas ETI aplicáveis; ou
 
-b) Caso não sejam aplicáveis ETI, os procedimentos de avaliação da conformidade definidos nos módulos B+D, B+F e H1 da Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho [([^15])](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntr15-L_2016138PT.01004401-E0015).
+b) Caso não sejam aplicáveis ETI, os procedimentos de avaliação da conformidade definidos nos módulos B+D, B+F e H1 da Decisão n.º 768/2008/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0005)).
 
 6. Se necessário, a Comissão pode estabelecer, por meio de atos de execução, módulos *ad hoc* de avaliação da conformidade. Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 51.º, n.º 3.
 

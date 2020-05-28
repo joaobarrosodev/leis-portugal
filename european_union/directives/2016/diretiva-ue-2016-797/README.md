@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2016-05-26 | Diretiva (UE) 2016/797 do Parlamento Europeu e do Conselho, de 11 de maio de 2016 |
+| 2020-05-28 | DIRETIVA (UE) 2020/700 |

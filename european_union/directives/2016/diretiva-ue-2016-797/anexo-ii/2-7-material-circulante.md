@@ -1,0 +1,3 @@
+### 2.7. Material circulante
+
+A estrutura, o sistema de comando e controlo de todos os equipamentos do comboio, os dispositivos de captação de corrente elétrica, os órgãos de tração, o equipamento de transformação da energia, o equipamento de bordo de medição e contabilidade do consumo de eletricidade, o sistema de frenagem, os órgãos de acoplamento, os órgãos de rolamento (bogies, rodados, etc.) e suspensão, as portas, as interfaces homem/máquina (maquinista, pessoal de bordo e passageiros, incluindo os meios de acessibilidade destinados às pessoas com deficiência ou com mobilidade reduzida), os dispositivos de segurança passivos e ativos e os dispositivos necessários à proteção da saúde dos passageiros e do pessoal de bordo.

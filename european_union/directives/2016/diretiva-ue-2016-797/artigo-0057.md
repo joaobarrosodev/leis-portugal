@@ -4,6 +4,8 @@
 
 2. Os Estados-Membros podem prorrogar o prazo de transposição referido no n.º 1 por um período adicional de um ano. Para esse efeito, até 16 de dezembro de 2018, os Estados-Membros que não puserem em vigor as disposições legislativas, regulamentares e administrativas durante o prazo de transposição referido no n.º 1 notificam do facto a Agência e a Comissão e apresentam uma justificação para tal prorrogação.
 
+2-A. Os Estados-Membros que tenham prorrogado o prazo de transposição nos termos do n.º 2 podem prorrogá-lo novamente até 31 de outubro de 2020. As respetivas medidas de transposição são aplicáveis a partir dessa data. Esses Estados-Membros notificam do facto a Agência e a Comissão até 29 de maio de 2020.
+
 3. As disposições adotadas pelos Estados-Membros devem fazer referência à presente diretiva ou ser acompanhadas dessa referência aquando da sua publicação oficial. Os Estados-Membros devem igualmente precisar que as referências, nas disposições legislativas, regulamentares e administrativas em vigor, às diretivas revogadas pela presente diretiva se consideram como sendo referências à presente diretiva. Os Estados-Membros estabelecem o modo como deve ser feita essa referência e essa indicação.
 
 4. Os Estados-Membros devem comunicar à Comissão o texto das principais disposições de direito interno que adotarem no domínio abrangido pela presente diretiva.

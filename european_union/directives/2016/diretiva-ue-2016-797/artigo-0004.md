@@ -18,7 +18,7 @@ c) Definir as especificações funcionais e técnicas que o subsistema e as suas
 
 d) Determinar os componentes de interoperabilidade e as interfaces que devem ser objeto de especificações europeias, incluindo normas europeias, necessários para a interoperabilidade do sistema ferroviário da União;
 
-e) Indicar, em cada caso, os procedimentos que devem ser utilizados para avaliar a conformidade ou a aptidão para utilização dos componentes de interoperabilidade, por um lado, ou para proceder à verificação CE dos subsistemas, por outro. Esses procedimentos devem basear-se nos módulos definidos na Decisão 2010/713/UE da Comissão [([^12])](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntr12-L_2016138PT.01004401-E0012);
+e) Indicar, em cada caso, os procedimentos que devem ser utilizados para avaliar a conformidade ou a aptidão para utilização dos componentes de interoperabilidade, por um lado, ou para proceder à verificação CE dos subsistemas, por outro. Esses procedimentos devem basear-se nos módulos definidos na Decisão 2010/713/UE da Comissão ([^2^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0002));
 
 f) Indicar a sua estratégia de aplicação. É necessário precisar, nomeadamente, as fases a completar tendo em conta o custo e as vantagens previsíveis e o impacto esperado a nível das partes interessadas afetadas, para passar gradualmente da situação existente à situação final em que o cumprimento das ETI deve ser a norma. Caso seja necessária uma aplicação coordenada da ETI, por exemplo, ao longo de um corredor ou entre os gestores de infraestrutura e as empresas ferroviárias, a estratégia pode incluir propostas para uma conclusão faseada;
 

@@ -36,6 +36,6 @@ A Agência classifica as regras nacionais notificadas por força do presente art
 
 11. Os Estados-Membros podem decidir não notificar as regras e restrições de natureza estritamente local. Nesses casos, os Estados-Membros devem mencioná-las no registo da infraestrutura a que se refere o artigo 49.º.
 
-12. O procedimento de notificação previsto na Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho [([^14])](http://publications.europa.eu/resource/cellar/eaefba25-22d0-11e6-86d0-01aa75ed71a1.0018.03/DOC_1#ntr14-L_2016138PT.01004401-E0014) não se aplica às regras nacionais notificadas por força do presente artigo.
+12. O procedimento de notificação previsto na Diretiva (UE) 2015/1535 do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/8e704ed4-abfa-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0004)) não se aplica às regras nacionais notificadas por força do presente artigo.
 
 13. As regras nacionais não notificadas nos termos do presente artigo não se aplicam para efeitos da presente diretiva.
