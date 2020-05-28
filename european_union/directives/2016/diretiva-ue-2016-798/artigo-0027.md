@@ -11,3 +11,5 @@
 5. Assim que adotar um ato delegado, a Comissão notifica-o simultaneamente ao Parlamento Europeu e ao Conselho.
 
 6. Os atos delegados adotados nos termos dos artigos 6.º, n.º 6, e 7.º, n.º 6, só entram em vigor se não tiverem sido formuladas objeções pelo Parlamento Europeu ou pelo Conselho no prazo de dois meses a contar da notificação desse ato ao Parlamento Europeu e ao Conselho, ou se, antes do termo desse prazo, o Parlamento Europeu e o Conselho tiverem informado a Comissão de que não têm objeções a formular. O referido prazo é prorrogado por dois meses por iniciativa do Parlamento Europeu ou do Conselho.
+
+7. O poder de adotar atos delegados referido no artigo 6.º-A é conferido à Comissão a partir de 28 de maio de 2020 até 31 de outubro de 2020.

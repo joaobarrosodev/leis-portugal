@@ -46,7 +46,7 @@ Se a entidade responsável pela manutenção for uma empresa ferroviária ou um 
 
 Esses atos de execução são adotados pelo procedimento de exame a que se refere o artigo 28.º, n.º 3.
 
-O sistema de certificação aplicável aos vagões de mercadorias, adotado pelo Regulamento (UE) n.º 445/2011 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/88934e9e-c57b-4be9-b1e8-2383dfe941c8.0015.02/DOC_2#E0007)), continua a ser aplicável até que se apliquem os atos de execução referidos no presente número.
+O sistema de certificação aplicável aos vagões de mercadorias, adotado pelo Regulamento (UE) n.º 445/2011 da Comissão ([^7^](http://publications.europa.eu/resource/cellar/68e6f570-ac27-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0007)), continua a ser aplicável até que se apliquem os atos de execução referidos no presente número.
 
 7. Até 16 de junho de 2018, a Agência avalia o sistema de certificação das entidades de manutenção de vagões de mercadorias, examina a conveniência do alargamento do sistema a todos os veículos, bem como a certificação obrigatória de oficinas de manutenção, e apresenta o seu relatório à Comissão.
 

@@ -4,7 +4,7 @@ Para efeitos da presente diretiva, entende-se por:
 
 1) «Sistema ferroviário da União»: o sistema ferroviário da União, na aceção do artigo 2.º, ponto 1, da Diretiva (UE) 2016/797;
 
-2) «Gestor de infraestrutura»: um gestor de infraestrutura, na aceção do artigo 3.º, ponto 2, da Diretiva 2012/34/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/88934e9e-c57b-4be9-b1e8-2383dfe941c8.0015.02/DOC_2#E0001));
+2) «Gestor de infraestrutura»: um gestor de infraestrutura, na aceção do artigo 3.º, ponto 2, da Diretiva 2012/34/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/68e6f570-ac27-11ea-bb7a-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 3) «Empresa ferroviária»: uma empresa ferroviária, na aceção do artigo 3.º, ponto 1, da Diretiva 2012/34/UE, e qualquer outra empresa pública ou privada cuja atividade consista em prestar serviços de transporte ferroviário de mercadorias e/ou de passageiros, devendo a tração ser garantida pela empresa; estão igualmente incluídas as empresas que apenas efetuem a tração;
 

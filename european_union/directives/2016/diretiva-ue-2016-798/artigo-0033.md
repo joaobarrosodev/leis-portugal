@@ -4,6 +4,8 @@
 
 2. Os Estados-Membros podem prorrogar o prazo de transposição referido no n.º 1 por um ano. Para o efeito, até 16 de junho de 2018, os Estados-Membros que não tenham posto em vigor as disposições legislativas, regulamentares e administrativas no prazo de transposição referido no n.º 1 notificam do facto a Agência e a Comissão e justificam essa prorrogação.
 
+2-A. Os Estados-Membros que tenham prorrogado o prazo de transposição nos termos do n.º 2 podem prorrogá-lo novamente até 31 de outubro de 2020. As respetivas medidas de transposição são aplicáveis a partir dessa data. Esses Estados-Membros notificam do facto a Agência e a Comissão até 29 de maio de 2020.
+
 3. Quando os Estados-Membros adotarem essas disposições, estas incluem uma referência à presente diretiva ou são acompanhadas dessa referência aquando da sua publicação oficial. Incluem igualmente uma menção precisando que as remissões, nas disposições legislativas, regulamentares e administrativas em vigor, para a diretiva revogada pela presente diretiva, se entendem como sendo feitas para a presente diretiva. As modalidades dessa referência e a formulação dessa menção são estabelecidas pelos Estados-Membros.
 
 4. A obrigação de transposição e execução da presente diretiva não se aplica a Chipre nem a Malta enquanto não existir rede ferroviária nos respetivos territórios.
