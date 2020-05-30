@@ -54,4 +54,6 @@ c) Procedimentos administrativos e tributários no que respeita à prática de a
 
 > Nota: [Artigo 6.º, Lei n.º 4-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2020-131193439) O artigo 7.º da Lei n.º 1-A/2020, de 19 de março, na redação introduzida pela presente lei, produz os seus efeitos a 9 de março de 2020, com exceção das normas aplicáveis aos processos urgentes e do disposto no seu n.º 12, que só produzem efeitos na data da entrada em vigor da presente lei.
 
+> Revogado pelo/a Artigo 8.º do/a [Lei n.º 16/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/16-2020-134762423), em vigor a partir de 2020-05-30
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 4-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2020-131193439), em vigor a partir de 2020-04-07, produz efeitos a partir de 2020-03-12

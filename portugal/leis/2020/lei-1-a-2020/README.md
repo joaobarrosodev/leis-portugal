@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-03-19 | Lei n.º 1-A/2020 |
 | 2020-04-07 | Declaração de Retificação n.º 20/2020 e mais 2 atos |
 | 2020-05-10 | Lei n.º 14/2020 |
+| 2020-05-30 | Lei n.º 16/2020 |

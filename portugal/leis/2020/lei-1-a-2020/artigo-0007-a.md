@@ -6,4 +6,6 @@
 
 3 - Os prazos procedimentais no âmbito do Código dos Contratos Públicos que estiveram suspensos por força dos artigos 7.º e 10.º da presente lei, na sua redação inicial, retomam a sua contagem na data da entrada em vigor da Lei n.º 4-A/2020, de 6 de abril.
 
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 16/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/16-2020-134762423), em vigor a partir de 2020-05-30
+
 > Aditado pelo/a Artigo 3.º do/a [Lei n.º 4-A/2020 - Diário da República n.º 68/2020, 3º Suplemento, Série I de 2020-04-06](https://diariodarepublica.pt/dr/detalhe/lei/4-a-2020-131193439), em vigor a partir de 2020-04-07, produz efeitos a partir de 2020-03-12

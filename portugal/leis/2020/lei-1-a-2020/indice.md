@@ -18,6 +18,8 @@
 
 [Artigo 6.º — Fiscalização preventiva](artigo-0006.md)
 
+[Artigo 6.º-A — Regime processual transitório e excecional](artigo-0006-a.md)
+
 [Artigo 7.º — Prazos e diligências](artigo-0007.md)
 
 [Artigo 7.º-A — Contratação pública](artigo-0007-a.md)
