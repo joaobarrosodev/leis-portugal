@@ -4,7 +4,7 @@
 
 2 - A atribuição do apoio está sujeita à produção de efeitos do enquadramento no regime de segurança social dos trabalhadores independentes e implica a manutenção do exercício de atividade por um período mínimo de 24 meses após a cessação do pagamento da prestação.
 
-3 - A atribuição do apoio está sujeita a condição de recursos nos termos previstos na Lei n.º 13/2003, de 21 de maio, na sua redação atual.
+3 - A atribuição do apoio está sujeita a condição de recursos do requerente e respetivo cônjuge ou unido de facto, com base nos rendimentos disponíveis no sistema de informação da segurança social e da administração tributária, tendo por base o referencial previsto na Lei n.º 13/2003, de 21 de maio, na sua redação atual.
 
 4 - O apoio é devido a partir da data de apresentação do requerimento e é atribuído por um período máximo de dois meses.
 
@@ -13,5 +13,7 @@
 6 - A atribuição da prestação obriga o trabalhador à declaração de início ou reinício de atividade independente junto da administração fiscal, a produção de efeitos do correspondente enquadramento no regime de segurança social dos trabalhadores independentes e da manutenção do exercício de atividade por um período mínimo de 24 meses após a cessação do pagamento da prestação.
 
 7 - A declaração de cessação de atividade antes de terminado o período identificado no número anterior determina a restituição dos valores das prestações pagas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24-A/2020 - Diário da República n.º 105/2020, 1º Suplemento, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-a-2020-134889277), em vigor a partir de 2020-05-30
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 20-C/2020 - Diário da República n.º 89/2020, 1º Suplemento, Série I de 2020-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-c-2020-133321093), em vigor a partir de 2020-05-09

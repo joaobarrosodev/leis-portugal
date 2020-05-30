@@ -36,6 +36,8 @@
 
 [Artigo 9.º-A — Programa de Estágios Profissionais na Administração Local](artigo-0009-a.md)
 
+[Artigo 9.º-B — Norma interpretativa](artigo-0009-b.md)
+
 [Artigo 10.º — Trabalhadores de serviços essenciais](artigo-0010.md)
 
 [Artigo 11.º — Viagens de finalistas](artigo-0011.md)
@@ -72,6 +74,8 @@
 
 [Artigo 18.º — Prazos de realização de assembleias gerais](artigo-0018.md)
 
+[Artigo 18.º-A — Prorrogação dos prazos para exercício de direitos do consumidor](artigo-0018-a.md)
+
 ### Capítulo VIII — Medidas de proteção social na doença e na parentalidade
 
 [Artigo 19.º — Isolamento profilático](artigo-0019.md)
@@ -94,7 +98,7 @@
 
 [Artigo 25.º-C — Manutenção de contrato de trabalho em situação de crise empresarial](artigo-0025-c.md)
 
-[Artigo 25.º-D — Reabertura de respostas sociais e extensão de proteção](artigo-0025-d.md)
+[Artigo 25.º-D — Reabertura de respostas sociais e educativas](artigo-0025-d.md)
 
 ### Capítulo IX — Medidas de apoio aos trabalhadores independentes
 
@@ -154,7 +158,11 @@
 
 [Artigo 35.º-I — Suspensão de obrigações relativas ao livro de reclamações em formato físico](artigo-0035-i.md)
 
-[Artigo 35.º-J — Importação de resíduos destinados a eliminação](artigo-0035-j.md)
+[Artigo 35.º-J — Entrada de resíduos destinados a eliminação](artigo-0035-j.md)
+
+[Artigo 35.º-L — Perícias por junta médica](artigo-0035-l.md)
+
+[Artigo 35.º-M — Operações de gestão de resíduos](artigo-0035-m.md)
 
 [Artigo 36.º — Entrada em vigor](artigo-0036.md)
 
