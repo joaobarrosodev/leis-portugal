@@ -26,7 +26,7 @@
 
 [Artigo 9.º — Cessação do contrato ou outras penalidades](artigo-0009.md)
 
-[Artigo 10.º — Cessação do contrato ou outras penalidades](artigo-0010.md)
+[Artigo 10.º — Outras formas contratuais](artigo-0010.md)
 
 ### Capítulo IV — Entidades públicas
 
@@ -43,3 +43,5 @@
 [Artigo 14.º — Aplicação da lei no tempo](artigo-0014.md)
 
 [Artigo 15.º — Entrada em vigor](artigo-0015.md)
+
+[Assinatura](assinatura.md)
