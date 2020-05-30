@@ -8,9 +8,15 @@
 
 [Artigo 3.º — Âmbito de aplicação subjetivo](artigo-0003.md)
 
+[Artigo 3.º-A — Reabertura gradual](artigo-0003-a.md)
+
+[Artigo 3.º-B — Força maior](artigo-0003-b.md)
+
 [Artigo 4.º — Reagendamento de espetáculos](artigo-0004.md)
 
 [Artigo 5.º — Cancelamento de espetáculos](artigo-0005.md)
+
+[Artigo 5.º-A — Festivais e espetáculos de natureza análoga](artigo-0005-a.md)
 
 [Artigo 6.º — Substituição bilhetes de ingresso](artigo-0006.md)
 
