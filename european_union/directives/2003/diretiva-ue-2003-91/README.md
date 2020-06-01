@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2015/1168 |
 | 2017-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2016/1914 |
 | 2019-09-01 | M12 e mais 1 ato |
+| 2020-06-01 | DIRETIVA DE EXECUÇÃO (UE) 2019/1985 |
