@@ -22,6 +22,12 @@
 
 11 - A isenção a que se refere o número anterior é calculada pelo ICNF, I. P., em função da área abrangida pelo disposto no n.º 9 à data de 1 de janeiro de 2020 e publicitada no seu sítio da Internet.
 
+12 - Durante a época venatória de 2020-2021, a caça à rola-comum apenas é permitida nos dias 23 e 30 de agosto e nos dias 6 e 13 de setembro de 2020, durante o período da manhã, até às 13 horas.
+
+13 - É autorizada a caça à rola-comum, nos dias acima identificados, nas zonas de caça turísticas que não tiverem previsto o domingo como dia de caça suplementar, nos termos da subalínea ii) da alínea c) do n.º 1 do artigo 89.º do Decreto-Lei n.º 202/2004, de 18 de agosto, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 133/2020 - Diário da República n.º 104/2020, Série I de 2020-05-28](https://diariodarepublica.pt/dr/detalhe/portaria/133-2020-134676791), em vigor a partir de 2020-06-01
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 283/2019 - Diário da República n.º 166/2019, Série I de 2019-08-30](https://diariodarepublica.pt/dr/detalhe/portaria/283-2019-124324707), em vigor a partir de 2019-08-31
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 249/2019 - Diário da República n.º 146/2019, Série I de 2019-08-01](https://diariodarepublica.pt/dr/detalhe/portaria/249-2019-123638583), em vigor a partir de 2019-08-02
