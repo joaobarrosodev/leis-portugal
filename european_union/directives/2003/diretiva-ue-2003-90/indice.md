@@ -20,11 +20,11 @@
 
 ## ANEXO I
 
-[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos de ensaio do ICVV (^1^)](anexo-i/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-a-que.md)
+[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea a), que devem obedecer aos protocolos técnicos do ICVV (^1^)](anexo-i/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-a-que.md)
 
 ## ANEXO II
 
-[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV (^2^)](anexo-ii/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-b-que.md)
+[Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV para a realização de ensaios (^2^)](anexo-ii/lista-de-especies-referidas-no-artigo-1-o-n-o-2-alinea-b-que.md)
 
 ## ANEXO III
 
@@ -32,6 +32,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bae14ad6-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0001)) O texto destes protocolos encontra-se no sítio Web do ICVV (www.cpvo.europa.eu).
+> ([^1^](http://publications.europa.eu/resource/cellar/5be44bec-9f80-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0001)) O texto destes protocolos encontra-se no sítio Web do ICVV (www.cpvo.europa.eu).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/bae14ad6-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#src.E0002)) O texto destes princípios diretores encontra-se no sítio Web da UPOV (www.upov.int).
+> ([^2^](http://publications.europa.eu/resource/cellar/5be44bec-9f80-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#src.E0002)) O texto destes princípios diretores encontra-se no sítio Web da UPOV (www.upov.int).

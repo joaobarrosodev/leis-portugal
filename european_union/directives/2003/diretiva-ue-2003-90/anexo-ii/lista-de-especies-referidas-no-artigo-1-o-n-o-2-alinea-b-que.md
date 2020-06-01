@@ -1,4 +1,4 @@
-### Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV ([^2^](http://publications.europa.eu/resource/cellar/bae14ad6-f12d-11e9-a32c-01aa75ed71a1.0019.03/DOC_1#E0002))
+### Lista de espécies, referidas no artigo 1.º, n.º 2, alínea b), que devem obedecer aos princípios diretores da UPOV para a realização de ensaios ([^2^](http://publications.europa.eu/resource/cellar/5be44bec-9f80-11ea-9d2d-01aa75ed71a1.0019.02/DOC_1#E0002))
 
 | **Nome científico** | **Nome comum** | **Princípios diretores UPOV** |
 | --- | --- | --- |
@@ -30,12 +30,8 @@
 | *Medicago* x *varia* T. Martyn | Luzerna-híbrida | TG/6/5 de 6.4.2005 |
 | *Trifolium pratense* L. | Trevo-violeta | TG/5/7 de 4.4.2001 |
 | *Trifolium repens* L. | Trevo-branco | TG/38/7 de 9.4.2003 |
-| *Vicia faba* L. | Favarola | TG/8/6 de 17.4.2002 |
 | *Phacelia tanacetifolia* Benth. | Facélia | TG/319/1 de 5.4.2017 |
 | *Arachis hypogaea* L. | Amendoim | TG/93/4 de 9.4.2014 |
 | *Brassica rapa* L. var. *silvestris* (Lam.) Briggs | Nabita | TG/185/3 de 17.4.2002 |
 | *Carthamus tinctorius* L. | Cártamo | TG/134/3 de 12.10.1990 |
 | *Papaver somniferum* L. | Papoila-dormideira | TG/166/4 de 9.4.2014 |
-| *Sorghum bicolor* (L.) Moench | Sorgo | TG/122/4 de 25.3.2015 |
-| *Sorghum sudanense* (Piper) Stapf. | Erva-do-sudão | TG 122/4 de 25.3.2015 |
-| *Sorghum bicolor (*L.) Moench x *Sorghum sudanense* (Piper) Stapf | Híbridos resultantes do cruzamento de *Sorghum bicolor* com *Sorghum sudanense* | TG 122/4 de 25.3.2015 |
