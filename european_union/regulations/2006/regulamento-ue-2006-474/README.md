@@ -46,3 +46,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-12-03 | REGULAMENTO DE EXECUÇÃO (UE) 2017/2215 |
 | 2018-06-16 | REGULAMENTO DE EXECUÇÃO (UE) 2018/871 |
 | 2019-12-11 | M32 e mais 2 atos |
+| 2020-06-04 | REGULAMENTO DE EXECUÇÃO (UE) 2020/736 |
