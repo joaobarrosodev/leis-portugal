@@ -1,11 +1,11 @@
-#### PARTE B — INFORMAÇÕES RELATIVAS AO APURAMENTO DAS CONTAS
+#### PARTE B — INFORMAÇÕES SOBRE O APURAMENTO DAS CONTAS
 
 Informações sobre controlos e sanções administrativas:
 
-— controlos efetuados pelos Estados-Membros: elementos sobre os organismos visitados e datas das visitas;
+a) Controlos efetuados pelos Estados-Membros: elementos sobre os organismos visitados e datas das visitas;
 
-— taxas de controlo;
+b) Taxas de controlo;
 
-— resultados dos controlos;
+c) Resultados dos controlos;
 
-— sanções administrativas aplicadas.
+d) Sanções administrativas aplicadas.

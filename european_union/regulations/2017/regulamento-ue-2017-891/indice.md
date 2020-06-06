@@ -190,7 +190,7 @@
 
 ### Assistência financeira nacional
 
-[Artigo 52.º — Grau de organização dos produtores e definição de região](artigo-0052.md)
+[Artigo 52.º — Condições para a execução da assistência financeira nacional](artigo-0052.md)
 
 [Artigo 53.º — Alterações ao programa operacional](artigo-0053.md)
 
@@ -210,7 +210,7 @@
 
 ### Acompanhamento e avaliação dos programas operacionais e das estratégias nacionais
 
-[Artigo 56.º — Indicadores comuns de desempenho](artigo-0056.md)
+[Artigo 56.º — Indicadores](artigo-0056.md)
 
 [Artigo 57.º — Procedimentos de acompanhamento e avaliação dos programas operacionais](artigo-0057.md)
 
@@ -298,15 +298,9 @@
 
 [Informações a incluir no relatório anual dos Estados-Membros a que se refere o artigo 54.º, alínea b)](anexo-v/informacoes-a-incluir-no-relatorio-anual-dos-estados-membros.md)
 
-#### PARTE A — INFORMAÇÕES RELATIVAS À GESTÃO DO MERCADO
+[PARTE A — INFORMAÇÕES SOBRE A GESTÃO DO MERCADO](anexo-v/parte-a.md)
 
-[1. Informações administrativas](anexo-v/1-informacoes-administrativas.md)
-
-[2. Informações relativas a despesas](anexo-v/2-informacoes-relativas-a-despesas.md)
-
-[3. Informações sobre a aplicação da estratégia nacional](anexo-v/3-informacoes-sobre-a-aplicacao-da-estrategia-nacional.md)
-
-[PARTE B — INFORMAÇÕES RELATIVAS AO APURAMENTO DAS CONTAS](anexo-v/parte-b.md)
+[PARTE B — INFORMAÇÕES SOBRE O APURAMENTO DAS CONTAS](anexo-v/parte-b.md)
 
 ## ANEXO VI
 
@@ -322,26 +316,26 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (JO L 347 de 20.12.2013, p. 608).
+> ([^1^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece regras para os pagamentos diretos aos agricultores ao abrigo de regimes de apoio no âmbito da política agrícola comum e que revoga o Regulamento (CE) n.º 637/2008 do Conselho e o Regulamento (CE) n.º 73/2009 do Conselho (JO L 347 de 20.12.2013, p. 608).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0002)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Regulamento (CE) n.º 834/2007 do Conselho, de 28 de junho de 2007, relativo à produção biológica e à rotulagem dos produtos biológicos e que revoga o Regulamento (CEE) n.º 2092/91 (JO L 189 de 20.7.2007, p. 1).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0003)) Regulamento (UE) n.º 702/2014 da Comissão, de 25 de junho de 2014, que declara certas categorias de auxílios no setor agrícola e florestal e nas zonas rurais compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia (JO L 193 de 1.7.2014, p. 1).
+> ([^3^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0003)) Regulamento (UE) n.º 702/2014 da Comissão, de 25 de junho de 2014, que declara certas categorias de auxílios no setor agrícola e florestal e nas zonas rurais compatíveis com o mercado interno, em aplicação dos artigos 107.º e 108.º do Tratado sobre o Funcionamento da União Europeia (JO L 193 de 1.7.2014, p. 1).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativo à execução de ações de informação e de promoção dos produtos agrícolas no mercado interno e em países terceiros, e que revoga o Regulamento (CE) n.º 3/2008 do Conselho (JO L 317 de 4.11.2014, p. 56).
+> ([^4^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0004)) Regulamento (UE) n.º 1144/2014 do Parlamento Europeu e do Conselho, de 22 de outubro de 2014, relativo à execução de ações de informação e de promoção dos produtos agrícolas no mercado interno e em países terceiros, e que revoga o Regulamento (CE) n.º 3/2008 do Conselho (JO L 317 de 4.11.2014, p. 56).
 
-> ([^5^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (JO L 347 de 20.12.2013, p. 320).
+> ([^5^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0005)) Regulamento (UE) n.º 1303/2013 do Parlamento Europeu e do Conselho, de 17 de dezembro de 2013, que estabelece disposições comuns relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão, ao Fundo Europeu Agrícola de Desenvolvimento Rural e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, que estabelece disposições gerais relativas ao Fundo Europeu de Desenvolvimento Regional, ao Fundo Social Europeu, ao Fundo de Coesão e ao Fundo Europeu dos Assuntos Marítimos e das Pescas, e que revoga o Regulamento (CE) n.º 1083/2006 do Conselho (JO L 347 de 20.12.2013, p. 320).
 
-> ([^6^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0006)) Diretiva 2000/29/CE do Conselho, de 8 de maio de 2000, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 169 de 10.7.2000, p. 1).
+> ([^6^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0006)) Diretiva 2000/29/CE do Conselho, de 8 de maio de 2000, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade (JO L 169 de 10.7.2000, p. 1).
 
-> ([^7^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0007)) Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho, de 5 de dezembro de 2003, sobre as contas económicas da agricultura na Comunidade (JO L 33 de 5.2.2004, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0007)) Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho, de 5 de dezembro de 2003, sobre as contas económicas da agricultura na Comunidade (JO L 33 de 5.2.2004, p. 1).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0008)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
+> ([^8^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0008)) Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho, de 9 de outubro de 2013, que estabelece o Código Aduaneiro da União (JO L 269 de 10.10.2013, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0009)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
+> ([^9^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0009)) Regulamento de Execução (UE) 2015/2447 da Comissão, de 24 de novembro de 2015, que estabelece as regras de execução de determinadas disposições do Regulamento (UE) n.º 952/2013 do Parlamento Europeu e do Conselho que estabelece o Código Aduaneiro da União (JO L 343 de 29.12.2015, p. 558).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0010)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0010)) Regulamento (CEE) n.º 2658/87 do Conselho, de 23 de julho de 1987, relativo à nomenclatura pautal e estatística e à pauta aduaneira comum (JO L 256 de 7.9.1987, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0011)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
+> ([^11^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0011)) Regulamento (CE) n.º 792/2009 da Comissão, de 31 de agosto de 2009, que estabelece normas pormenorizadas para a notificação pelos Estados-Membros à Comissão de informações e documentos, em aplicação da organização comum dos mercados, do regime dos pagamentos diretos, da promoção dos produtos agrícolas e dos regimes aplicáveis às regiões ultraperiféricas e às ilhas menores do mar Egeu (JO L 228 de 1.9.2009, p. 3).
 
-> ([^12^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#src.E0012)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).
+> ([^12^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#src.E0012)) Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho, de 21 de novembro de 2012, relativo aos regimes de qualidade dos produtos agrícolas e dos géneros alimentícios (JO L 343 de 14.12.2012, p. 1).

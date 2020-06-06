@@ -1,25 +1,23 @@
-###### Artigo 52.º — Grau de organização dos produtores e definição de região
+###### Artigo 52.º — Condições para a execução da assistência financeira nacional
 
 1. Para efeitos do artigo 35.º, n.º 1, do Regulamento (UE) n.º 1308/2013, o grau de organização dos produtores numa região de um Estado-Membro é calculado com base no valor das frutas e produtos hortícolas produzidos na região em causa e comercializados por:
 
-a) organizações de produtores e associações de organizações de produtores reconhecidas; e
+a) Organizações de produtores e associações de organizações de produtores reconhecidas; e
 
-b) agrupamentos de produtores constituídos nos termos do artigo 125.º-E do Regulamento (CE) n.º 1234/2007 e organizações de produtores e agrupamentos de produtores referidos no artigo 27.º do Regulamento (UE) n.º 1305/2013.
+b) Agrupamentos de produtores reconhecidos em conformidade com o artigo 125.º-E do Regulamento (CE) n.º 1234/2007 ou organizações de produtores e agrupamentos de produtores reconhecidos em conformidade com o artigo 27.º do Regulamento (UE) n.º 1305/2013.
 
-O valor das frutas e produtos hortícolas produzidos deve ser dividido pelo valor total da produção de frutas e produtos hortícolas obtida na região.
+Para efeitos do cálculo, o valor estabelecido a que se refere o primeiro parágrafo deve ser dividido pelo valor total das frutas e produtos hortícolas produzidos na região.
 
-O valor das frutas e produtos hortícolas produzidos na região em causa e comercializados pelas organizações, associações e agrupamentos referidos, respetivamente, no primeiro parágrafo, alíneas a) e b), deve incluir apenas os produtos relativamente aos quais essas organizações de produtores, associações e agrupamentos são reconhecidos. É aplicável, *mutatis mutandis*, o artigo 22.º.
+2. O valor das frutas e produtos hortícolas produzidos na região em causa e comercializados pelas organizações, associações e agrupamentos referidos no n.º 1, alíneas a) e b), deve corresponder apenas aos produtos relativamente aos quais essas organizações de produtores, associações e agrupamentos são reconhecidos. Aplica-se, *mutatis mutandis*, o artigo 22.º.
 
-Apenas as frutas e produtos hortícolas produzidos na região em causa por organizações de produtores, associações de organizações de produtores, agrupamentos de produtores e seus membros, e obtidos e comercializados por estes devem ser incluídos no cálculo do referido valor.
+Ao cálculo do valor total das frutas e produtos hortícolas produzidos na região aplica-se, *mutatis mutandis*, a metodologia fixada no anexo I do Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#E0007)).
 
-No cálculo do valor total das frutas e produtos hortícolas produzidos na região é aplicável, *mutatis mutandis*, a metodologia fixada no anexo I do Regulamento (CE) n.º 138/2004 do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#E0007)).
+3. Apenas podem beneficiar de assistência financeira nacional as frutas e produtos hortícolas produzidos na região referida no n.º 4.
 
-2. O grau de organização dos produtores numa região de um Estado-Membro é considerado especialmente baixo quando a média dos graus, calculados em conformidade com o n.º 1, nos três últimos anos para os quais existam dados disponíveis, for inferior a 20 %.
+4. Os Estados-Membros devem definir as regiões como partes distintas do seu território, de acordo com critérios objetivos e não discriminatórios, tais como as suas características agronómicas e económicas e o seu potencial regional no domínio da agricultura/das frutas e produtos hortícolas. ou a respetiva estrutura institucional ou administrativa, sobre as quais haja dados disponíveis que permitam calcular o grau de organização a que se refere o n.º 1.
 
-3. Apenas podem beneficiar de assistência financeira nacional as frutas e produtos hortícolas produzidos na região referida nos n.^os^ 1 e 2.
+As regiões definidas por um Estado-Membro não podem ser alteradas durante, pelo menos, cinco anos, salvo se tal alteração for fundamentada com dados objetivos, nomeadamente por razões não relacionadas com o cálculo do grau de organização dos produtores nas regiões em questão.
 
-4. Para efeitos do presente capítulo, os Estados-Membros definem as regiões como partes distintas do seu território, de acordo com critérios objetivos e não discriminatórios, tais como as suas características agronómicas e económicas e o seu potencial regional no domínio da agricultura/das frutas e produtos hortícolas ou a respetiva estrutura institucional ou administrativa, relativamente às quais há dados disponíveis para calcular o grau de organização em conformidade com o n.º 1.
+5. Antes de concederem assistência financeira nacional, os Estados-Membros devem notificar à Comissão a lista de regiões que cumprem os critérios referidos no artigo 35.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 1308/2013, bem como o montante da assistência financeira nacional a conceder às organizações de produtores dessas regiões.
 
-As regiões definidas por um Estado-Membro para efeitos do presente capítulo não podem ser alteradas durante, pelo menos, cinco anos, salvo se tal alteração for objetivamente justificada por razões substantivas, não relacionadas com o cálculo do grau de organização dos produtores na região ou regiões em questão.
-
-Sempre que um Estado-Membro solicite o reembolso parcial da assistência financeira nacional, em conformidade com o artigo 20.º do Regulamento de Execução (UE) 2017/892, esse pedido deve dizer respeito à mesma definição das regiões que a especificada no pedido de autorização.
+Os Estados-Membros devem notificar à Comissão qualquer alteração da lista de regiões que cumprem os critérios referidos no artigo 35.º, n.^os^ 1 e 2, do Regulamento (UE) n.º 1308/2013.

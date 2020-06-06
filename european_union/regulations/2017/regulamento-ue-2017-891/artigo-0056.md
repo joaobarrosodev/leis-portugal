@@ -1,7 +1,5 @@
-###### Artigo 56.º — Indicadores comuns de desempenho
+###### Artigo 56.º — Indicadores
 
-1. Os programas operacionais e as estratégias nacionais devem ser objeto de acompanhamento e avaliação, a fim de determinar os progressos realizados na consecução dos objetivos definidos para os programas operacionais, bem como a eficiência em relação a esses objetivos.
+1. Os programas operacionais e as estratégias nacionais devem ser objeto de acompanhamento e avaliação, a fim de serem apreciados os progressos realizados na consecução dos objetivos definidos nos programas operacionais, bem como a sua eficiência em relação a esses objetivos.
 
-2. Os progressos e a eficiência são avaliados por meio de indicadores comuns de desempenho, conforme estabelecidos no anexo II do Regulamento de Execução (UE) 2017/892, relacionados com a situação inicial e os fatores de produção (execução financeira), as realizações, os resultados e o impacto dos programas operacionais executados.
-
-3. Os Estados-Membros podem especificar, nas suas estratégias nacionais, indicadores adicionais.
+2. Os progressos e eficiência referidos no n.º 1 devem ser apreciados ao longo da execução do programa operacional, com base nos indicadores enunciados no anexo II, secção 4, do Regulamento de Execução (UE) 2017/892, relativamente a ações e medidas executadas durante os programas operacionais por organizações de produtores, associações de organizações de produtores, associações transnacionais de organizações de produtores e agrupamentos de produtores reconhecidos.

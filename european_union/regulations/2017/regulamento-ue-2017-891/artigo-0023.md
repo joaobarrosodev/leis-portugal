@@ -10,9 +10,9 @@ Durante o programa operacional, a metodologia para a fixação do período de re
 
 3. Em alternativa ao método descrito no n.º 2, para as organizações de produtores ou associações de organizações de produtores não transnacionais, os Estados-Membros podem decidir utilizar o valor real da produção comercializada no período de referência em causa da organização de produtores ou da associação de organizações de produtores em causa. Neste caso, a regra é aplicável a todas as organizações de produtores e associações de organizações de produtores não transnacionais nesse Estado-Membro.
 
-4. Se o valor de um produto diminuir de pelo menos 35 % por motivos alheios à responsabilidade e controlo da organização de produtores, considera-se que o valor da produção comercializada desse produto representa 65 % do seu valor no período de referência anterior.
+4. Se o valor de um produto diminuir de pelo menos 35 % por motivos alheios à responsabilidade e controlo da organização de produtores, considera-se que o valor da produção comercializada desse produto representa 65 % do seu valor no período de referência anterior. A organização de produtores deve provar à autoridade competente do Estado-Membro em causa que esses motivos não eram da sua responsabilidade e estavam fora do seu controlo.
 
-A organização de produtores deve justificar os motivos referidos no primeiro parágrafo à autoridade competente do Estado-Membro em causa.
+Se o valor de um produto diminuir de pelo menos 35 % devido a doenças de plantas ou à ocorrência de pragas, alheias à responsabilidade e ao controlo da organização de produtores, considera-se que o valor da produção comercializada desse produto representa 85 % do seu valor no período de referência anterior. A organização de produtores deve provar à autoridade competente do Estado-Membro em causa que tomou as medidas preventivas necessárias para lutar contra a doença das plantas ou a praga em causa.
 
 O presente número é igualmente aplicável para efeitos de determinação da conformidade com o valor mínimo da produção comercializada, previsto no artigo 9.º.
 

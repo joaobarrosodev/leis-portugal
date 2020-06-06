@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, entende-se por:
 
-a) «Produtor»: o agricultor, na aceção do artigo 4.º, n.º 1, alínea a), do Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#E0001)) que produza frutas e produtos hortícolas a que se refere o artigo 1.º, n.º 2, alínea i), do Regulamento (UE) n.º 1308/2013 ou tais produtos destinados exclusivamente a transformação;
+a) «Produtor»: o agricultor, na aceção do artigo 4.º, n.º 1, alínea a), do Regulamento (UE) n.º 1307/2013 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#E0001)) que produza frutas e produtos hortícolas a que se refere o artigo 1.º, n.º 2, alínea i), do Regulamento (UE) n.º 1308/2013 ou tais produtos destinados exclusivamente a transformação;
 
 b) «Membro produtor»: um produtor ou uma pessoa coletiva constituída por produtores que seja membro de uma organização de produtores ou de uma associação de organizações de produtores;
 

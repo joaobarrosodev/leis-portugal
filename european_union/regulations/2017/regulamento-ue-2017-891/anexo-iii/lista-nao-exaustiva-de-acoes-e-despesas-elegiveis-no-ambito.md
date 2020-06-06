@@ -34,7 +34,7 @@ c) despesas jurídicas e administrativas de fusões de organizações de produto
 
 — de custos da impressão de menções de promoção em embalagens ou rótulos no âmbito do primeiro e do segundo travessão, desde que prevista no programa operacional.
 
-a) se forem denominações de origem protegidas ou indicações geográficas protegidas abrangidas pelo Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/c2bde685-81ac-4068-b305-d0f8d1f3289d.0015.02/DOC_1#E0012)); ou
+a) se forem denominações de origem protegidas ou indicações geográficas protegidas abrangidas pelo Regulamento (UE) n.º 1151/2012 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/6c40540f-b58e-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#E0012)); ou
 
 b) se, em todos os casos em que a alínea a) não seja aplicável, as denominações geográficas em causa forem secundárias em relação à mensagem principal.
 
