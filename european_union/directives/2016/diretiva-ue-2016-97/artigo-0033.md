@@ -1,6 +1,8 @@
 ###### Artigo 33.º — Infrações e sanções e outras medidas
 
-1. Estão sujeitos ao disposto no presente artigo, no mínimo:
+1.
+
+Estão sujeitos ao disposto no presente artigo, no mínimo:
 
 a) as pessoas que não registem as suas atividades de distribuição de acordo com o artigo 3.º;
 
@@ -14,7 +16,9 @@ e) as empresas de seguros ou mediadores de seguros que não cumpram os requisito
 
 f) os distribuidores de seguros que não cumpram os requisitos de conduta estabelecidos no capítulo V, em relação a produtos de seguros distintos dos referidos na alínea e).
 
-2. No caso das infrações referidas no n.º 1, alínea e), os Estados-Membros asseguram que as autoridades competentes tenham competência para impor, em conformidade com o direito nacional, pelo menos as seguintes sanções e outras medidas administrativas:
+2.
+
+No caso das infrações referidas no n.º 1, alínea e), os Estados-Membros asseguram que as autoridades competentes tenham competência para impor, em conformidade com o direito nacional, pelo menos as seguintes sanções e outras medidas administrativas:
 
 a) uma declaração pública que identifique a pessoa singular ou coletiva responsável e a natureza da infração;
 
@@ -26,7 +30,7 @@ d) a proibição temporária do exercício de funções de gestão em mediadores
 
 e) no caso de uma pessoa coletiva, as seguintes sanções administrativas pecuniárias máximas:
 
-i) pelo menos 5 000 000 euros ou 5 % do volume de negócios anual total, de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração, ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, à data da entrada em vigor da presente diretiva; quando a pessoa coletiva for uma empresa-mãe ou uma filial da empresa-mãe obrigada a elaborar demonstrações financeiras consolidadas de acordo com o disposto na Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/a4afa4ec-3a64-46f8-a7c6-88c4ca4d436e.0015.02/DOC_1#E0006)), o volume de negócios anual total aplicável é o total do volume de negócios anual, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe, ou
+i) pelo menos 5 000 000 euros ou 5 % do volume de negócios anual total, de acordo com as últimas contas disponíveis aprovadas pelo órgão de administração, ou, nos Estados-Membros cuja moeda oficial não seja o euro, o valor correspondente em moeda nacional, à data da entrada em vigor da presente diretiva; quando a pessoa coletiva for uma empresa-mãe ou uma filial da empresa-mãe obrigada a elaborar demonstrações financeiras consolidadas de acordo com o disposto na Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/754114ab-69f3-11ea-b735-01aa75ed71a1.0019.03/DOC_2#E0006)), o volume de negócios anual total aplicável é o total do volume de negócios anual, de acordo com as últimas contas consolidadas disponíveis aprovadas pelo órgão de administração da empresa-mãe, ou
 
 ii) um montante que poderá ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados;
 
@@ -36,7 +40,9 @@ i) pelo menos 700 000 euros ou, nos Estados-Membros cuja moeda oficial não seja
 
 ii) um montante que poderá ir até ao dobro dos lucros obtidos ou das perdas evitadas em resultado da infração, caso possam ser determinados.
 
-3. Os Estados-Membros asseguram que as autoridades competentes tenham competência para impor, no caso das infrações referidas no n.º 1, alíneas a) a d) e f), em conformidade com o direito nacional, pelo menos as seguintes sanções e outras medidas administrativas:
+3.
+
+Os Estados-Membros asseguram que as autoridades competentes tenham competência para impor, no caso das infrações referidas no n.º 1, alíneas a) a d) e f), em conformidade com o direito nacional, pelo menos as seguintes sanções e outras medidas administrativas:
 
 a) uma ordem que exija que a pessoa singular ou coletiva responsável cesse a conduta e se abstenha de a repetir;
 
