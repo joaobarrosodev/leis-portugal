@@ -1,0 +1,3 @@
+###### Artigo 38.º — Avaliação do pedido
+
+A avaliação do pedido deve ser realizada pela entidade de autorização e as autoridades nacionais de segurança em causa para a área de utilização a fim de estabelecer uma garantia razoável de que o requerente e os que o apoiam cumpriram as suas obrigações e responsabilidades relativamente às fases de projeto, fabrico, verificação e validação do veículo e/ou do tipo de veículo de forma a assegurar a conformidade com os requisitos essenciais da legislação aplicável para que este possa ser colocado no mercado e possa ser utilizado com segurança na área de utilização do tipo de veículo em conformidade com as condições de utilização e outras restrições especificadas no pedido.

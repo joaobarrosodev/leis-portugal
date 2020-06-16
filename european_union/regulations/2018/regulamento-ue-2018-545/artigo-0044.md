@@ -1,0 +1,3 @@
+###### Artigo 44.º — Arbitragem nos termos do artigo 21.º, n.º 7, da Diretiva (UE) 2016/797 e do artigo 12.º, n.º 4, alínea b), do Regulamento (UE) 2016/796
+
+Sempre que a Agência atua como entidade de autorização, pode suspender o processo de autorização, em consulta com as autoridades nacionais de segurança em causa para a área de utilização, durante a cooperação necessária para alcançar uma avaliação mutuamente aceitável e, se for caso disso, até ser tomada uma decisão pela instância de recurso, dentro dos prazos definidos no artigo 21.º, n.º 7, da Diretiva (UE) 2016/797. A Agência fornece ao requerente as razões da suspensão.
