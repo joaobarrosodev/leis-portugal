@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-06-14 | Regulamento (CE) n. o 653/2007 da Comissão, de 13 de Junho de 2007 |
+| 2020-06-16 | leis-portugal (ato por identificar) |
