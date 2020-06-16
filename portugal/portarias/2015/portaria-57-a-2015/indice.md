@@ -12,6 +12,8 @@
 
 [Artigo 2.º — Definições](anexo/artigo-0002.md)
 
+[Artigo 2.º-A — Taxas de financiamento das despesas elegíveis](anexo/artigo-0002-a.md)
+
 ## Parte II — Sistema de incentivos às empresas
 
 ## Título I — Disposições gerais

@@ -76,6 +76,8 @@ a) Encargos com formadores para as horas em que os formandos participem na forma
 
 b) Taxa fixa até 40 % sobre os custos diretos, para cobrir os restantes custos.
 
-10 - Os custos elegíveis apresentados nos pedidos de pagamento do beneficiário, assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto para as despesas que integram a alínea m) do n.º 1 e o n.º 2 do presente artigo, às quais pode ser aplicada a modalidade de custos simplificados, a definir em orientação técnica pelas autoridades de gestão.
+10 - Os custos elegíveis apresentados nos pedidos de pagamento do beneficiário assentam numa base de custos reais, tendo de ser justificados através de faturas pagas ou outros documentos contabilísticos de valor probatório equivalente, exceto quando as autoridades de gestão estabelecerem, em sede de avisos ou convites para apresentação de candidaturas, que o financiamento seja efetuado através das modalidades custos simplificados previstas no artigo 7.º do Decreto-Lei n.º 159/2014, de 27 de outubro, alterado pelos Decretos-Leis n.os 215/2015, de 6 de outubro, 88/2018, de 6 de novembro, e 127/2019, de 29 de agosto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 140/2020 - Diário da República n.º 114/2020, Série I de 2020-06-15](https://diariodarepublica.pt/dr/detalhe/portaria/140-2020-135711318), em vigor a partir de 2020-06-16
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 181-B/2015 - Diário da República n.º 118/2015, 2º Suplemento, Série I de 2015-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/181-b-2015-67552510), em vigor a partir de 2015-06-20
