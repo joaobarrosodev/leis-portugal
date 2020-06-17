@@ -18,6 +18,8 @@
 
 [Artigo 5.º — Acesso à moratória](artigo-0005.md)
 
+[Artigo 5.º-A — Aplicação da moratória por período adicional](artigo-0005-a.md)
+
 [Artigo 6.º — Tutela de direitos de crédito](artigo-0006.md)
 
 [Artigo 6.º-A — Dever de prestação de informação](artigo-0006-a.md)
@@ -42,10 +44,12 @@
 
 [Artigo 13.º — Regime especial de concessão de garantia mútua](artigo-0013.md)
 
+### Capítulo V — Disposições interpretativas e vigência
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 26/2020 - Diário da República n.º 115/2020, Série I de 2020-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2020-135844795), em vigor a partir de 2020-06-17
+
 [Artigo 13.º-A — Norma interpretativa](artigo-0013-a.md)
 
-### Capítulo V — Disposição final
-
-[Artigo 14.º — Entrada em vigor e vigência](artigo-0014.md)
+[Artigo 14.º — Vigência](artigo-0014.md)
 
 [Assinatura](anexo/assinatura.md)

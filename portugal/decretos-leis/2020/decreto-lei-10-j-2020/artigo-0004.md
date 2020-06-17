@@ -22,6 +22,8 @@ d) Ineficácia ou cessação das garantias concedidas pelas entidades beneficiá
 
 4 - A aplicação da medida prevista no n.º 1 a créditos com colaterais financeiros abrange as obrigações do devedor de reposição das margens de manutenção, bem como o direito do credor de proceder à execução das cláusulas de stop losses.
 
-5 - No que diz respeito a empréstimos concedidos com base em financiamento, total ou parcial, ou garantias de entidades terceiras sediadas em Portugal, as medidas previstas no n.º 1 aplicam-se de forma automática, sem autorização prévia dessas entidades, nas mesmas condições previstas no negócio jurídico inicial.
+5 - No que diz respeito a empréstimos concedidos com base em financiamento, total ou parcial, incluindo sob a forma de bonificação, ou garantias de entidades terceiras sediadas em Portugal, as medidas previstas no n.º 1 aplicam-se de forma automática, sem autorização prévia dessas entidades, nas mesmas condições previstas no negócio jurídico inicial.
 
 6 - A prorrogação das garantias, designadamente de seguros, de fianças e/ou de avales referidos nos números anteriores não carece de qualquer outra formalidade, parecer, autorização ou ato prévio de qualquer outra entidade previstos noutro diploma legal e são plenamente eficazes e oponíveis a terceiros, devendo o respetivo registo, quando necessário, ser promovido pelas instituições, com base no disposto no presente decreto-lei, sem necessidade de apresentação de qualquer outro documento e com dispensa de trato sucessivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 26/2020 - Diário da República n.º 115/2020, Série I de 2020-06-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/26-2020-135844795), em vigor a partir de 2020-06-17
