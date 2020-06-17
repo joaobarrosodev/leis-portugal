@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-05-11 | Regulamento (UE) n. ° 445/2011 da Comissão, de 10 de Maio de 2011 |
+| 2020-06-17 | leis-portugal (ato por identificar) |
