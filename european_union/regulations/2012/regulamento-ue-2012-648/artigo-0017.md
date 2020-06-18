@@ -4,7 +4,7 @@
 
 2. As CCPs requerentes devem prestar todas as informações necessárias para permitir à autoridade competente certificar-se de que a CCP criou, à data da autorização, todos os mecanismos necessários para cumprir os requisitos estabelecidos no presente regulamento. A autoridade competente transmite de imediato todas as informações recebidas da CCP requerente à ESMA e ao colégio referido no artigo 18.º, n.º 1.
 
-3. No prazo de 30 dias úteis a contar da receção do pedido, a autoridade competente verifica se o mesmo está completo. Se o pedido não estiver completo, a autoridade competente fixa um prazo para a CCP requerente prestar informações adicionais. Após ter verificado que o pedido está completo, a autoridade competente notifica desse facto a CCP requerente, os membros do colégio estabelecido nos termos do artigo 18.º, n.º 1, e a ESMA.
+3. No prazo de 30 dias úteis a contar da receção do pedido, a autoridade competente verifica se o mesmo está completo. Se o pedido não estiver completo, a autoridade competente fixa um prazo para a CCP requerente prestar informações adicionais. Após receção dessas informações adicionais, a autoridade competente transmite-as de imediato à ESMA e ao colégio estabelecido nos termos do artigo 18.º, n.º 1. Após ter verificado que o pedido está completo, a autoridade competente notifica desse facto a CCP requerente, os membros do colégio e a ESMA.
 
 4. A autoridade competente só concede a autorização se considerar que a CCP requerente cumpre todos os requisitos estabelecidos no presente regulamento e que a CCP foi notificada como sistema na aceção da Diretiva 98/26/CE.
 

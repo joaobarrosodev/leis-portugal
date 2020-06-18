@@ -22,7 +22,7 @@ i) O prestador de serviços coopere com a autoridade competente no que respeita 
 
 j) O prestador de serviços proteja todas as informações confidenciais relativas à CCP e aos seus membros compensadores e clientes ou, caso esteja estabelecido num país terceiro, garanta que as normas de proteção de dados desse país terceiro, ou as previstas no contrato entre as partes interessadas, são comparáveis às normas de proteção de dados em vigor na União.
 
-As CCPs não podem subcontratar as principais atividades associadas à gestão de riscos, salvo se tal subcontratação for aprovada pela autoridade competente.
+As CCPs não podem subcontratar as principais atividades associadas à gestão de riscos, salvo se tal subcontratação for aprovada pela autoridade competente. A decisão da autoridade competente fica sujeita a um parecer do colégio por força do artigo 19.º.
 
 2. A autoridade competente deve exigir que as CCPs atribuam e definam claramente os direitos e obrigações que lhes competem e os que competem ao fornecedor de serviços através de contrato escrito.
 

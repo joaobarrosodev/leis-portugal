@@ -14,7 +14,7 @@
 
 7. As CCPs e os membros compensadores devem divulgar publicamente os níveis de proteção e os custos associados aos diferentes níveis de segregação por eles prestados, devendo oferecer esses serviços em condições comerciais razoáveis. Os dados referentes aos diferentes níveis de segregação devem incluir a descrição das principais implicações legais de cada um deles, incluindo informações sobre a legislação em matéria de insolvência aplicável nas jurisdições relevantes.
 
-8. As CCPs têm direito a utilizar as margens e contribuições para o fundo de proteção cobradas através de acordos de garantia financeira com constituição de penhor, na aceção do artigo 2.º, n.º 1, alínea c), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de junho de 2002, relativa aos acordos de garantia financeira [([^31])](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntr31-L_2012201PT.01000101-E0031), desde que a utilização desses acordos esteja prevista nas suas regras de funcionamento. O membro compensador deve confirmar por escrito a sua aceitação das regras de funcionamento. A CCP deve divulgar publicamente esse direito de utilização, o qual deve ser exercido nos termos do artigo 47.º.
+8. As CCPs têm direito a utilizar as margens e contribuições para o fundo de proteção cobradas através de acordos de garantia financeira com constituição de penhor, na aceção do artigo 2.º, n.º 1, alínea c), da Diretiva 2002/47/CE do Parlamento Europeu e do Conselho, de 6 de junho de 2002, relativa aos acordos de garantia financeira ([^17^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0017)), desde que a utilização desses acordos esteja prevista nas suas regras de funcionamento. O membro compensador deve confirmar por escrito a sua aceitação das regras de funcionamento. A CCP deve divulgar publicamente esse direito de utilização, o qual deve ser exercido nos termos do artigo 47.º.
 
 9. O requisito relativo à distinção nas contas dos ativos e das posições junto da CCP é cumprido se:
 
@@ -25,3 +25,5 @@ b) For impedida a compensação de posições registadas em contas diferentes;
 c) Os ativos representativos das posições registadas numa conta não estiverem expostos a perdas ligadas a posições registadas noutras contas.
 
 10. Os ativos englobam as garantias detidas para cobrir posições e incluem o direito de transferência dos ativos equivalentes a essas garantias e do produto da execução de garantias, mas não incluem as contribuições para o fundo de proteção.
+
+11. O direito interno dos Estados-Membros em matéria de insolvência não pode obstar a que uma CCP proceda nos termos do artigo 48.º, n.^os^ 5, 6 e 7, no que diz respeito aos ativos e posições inscritos nas contas a que se referem os n.^os^ 2 a 5 do presente artigo.

@@ -1,22 +1,16 @@
 ###### Artigo 5.º — Procedimento relativo à obrigação de compensação
 
-1. Se uma autoridade competente autorizar uma CCP a compensar uma classe de derivados OTC nos termos dos artigos 14.º ou 15.º, informa imediatamente a ESMA dessa autorização.
-
-A fim de garantir uma aplicação coerente do presente artigo, a ESMA redige projetos de normas técnicas de regulamentação destinadas a especificar as informações a incluir nas notificações a que se refere o primeiro parágrafo.
-
-A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de setembro de 2012.
-
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o segundo parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+1. Se uma autoridade competente autorizar uma CCP a compensar uma classe de derivados OTC nos termos do artigo 14.º ou do artigo 15.º, ou se uma classe de derivados OTC que uma CCP tencione passar a compensar for abrangida por uma autorização existente concedida nos termos do artigo 14.º ou do artigo 15.º, essa autoridade competente informa imediatamente a ESMA da referida autorização ou da classe de derivados OTC que a CCP tenciona passar a compensar.
 
 2. No prazo de seis meses a contar da receção da notificação nos termos do n.º 1 ou da conclusão de um processo de reconhecimento previsto no artigo 25.º, a ESMA deve, após consulta púbica e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, redigir e submeter à aprovação da Comissão projetos de normas técnicas de regulamentação destinadas a especificar:
 
 a) A classe de derivados OTC que deverá ser sujeita à obrigação de compensação prevista no artigo 4.º;
 
-b) A data ou as datas a partir das quais a obrigação de compensação produz efeitos, incluindo uma eventual aplicação faseada, e as categorias de contrapartes a que a obrigação se aplica; e
-
-c) A maturidade residual mínima dos contratos de derivados OTC a que se refere o artigo 4.º, n.º 1, alínea b), subalínea ii).
+b) A data ou as datas a partir das quais a obrigação de compensação produz efeitos, incluindo uma eventual aplicação faseada, e as categorias de contrapartes a que a obrigação se aplica.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+Na elaboração dos projetos de normas técnicas de regulamentação nos termos do presente número, a ESMA não prejudica a aplicação da disposição transitória relativa aos contratos de derivados de energia C6 tal como prevista no artigo 95.º da Diretiva 2014/65/UE ([^11^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0011)).
 
 3. Por sua própria iniciativa, e após consulta pública e ao ESRB e, se for caso disso, às autoridades competentes de países terceiros, a ESMA identifica, segundo os critérios estabelecidos no n.º 4, alíneas a), b) e c), e comunica à Comissão as classes de derivados que deverão ser sujeitas à obrigação de compensação prevista no artigo 4.º, mas em relação às quais nenhuma CCP tenha ainda obtido autorização.
 

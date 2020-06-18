@@ -4,32 +4,58 @@
 
 2. Os repositórios de transações recolhem e conservam os dados e asseguram que as entidades a que se refere o n.º 3 tenham acesso direto e imediato a todos os dados dos contratos de derivados de que necessitem para o exercício das respetivas responsabilidades e mandatos.
 
-3. Os repositórios de transações devem pôr a informação necessária à disposição das entidades a seguir indicadas, para que estas possam cumprir as respetivas competências e mandatos:
+3. Os repositórios de transações põem a informação necessária à disposição das entidades a seguir indicadas para que estas possam cumprir as respetivas responsabilidades e mandatos:
 
 a) A ESMA;
 
-b) O ESRB;
+b) A EBA;
 
-c) As autoridades competentes que supervisionam as CCPs com acesso ao repositório de transações;
+c) A EIOPA;
 
-d) As autoridades competentes que supervisionam as plataformas de negociação dos contratos comunicados;
+d) O ESRB;
 
-e) Os membros relevantes do SEBC;
+e) As autoridades competentes que supervisionam as CCP com acesso aos repositórios de transações;
 
-f) As autoridades competentes de países terceiros que tenham celebrado acordos internacionais com a União nos termos do artigo 75.º;
+f) As autoridades competentes que supervisionam as plataformas de negociação dos contratos comunicados;
 
-g) As autoridades de supervisão nomeadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa a ofertas públicas de aquisição [([^32])](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntr32-L_2012201PT.01000101-E0032);
+g) Os membros relevantes do SEBC, incluindo o BCE no exercício das suas atribuições no âmbito de um mecanismo único de supervisão ao abrigo do Regulamento (UE) n.º 1024/2013 do Conselho ([^19^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0019));
 
-h) As autoridades relevantes dos valores mobiliários e dos mercados da União;
+h) As autoridades competentes de países terceiros que tenham celebrado acordos internacionais com a União nos termos do artigo 75.º;
 
-i) As autoridades competentes de países terceiros que tenham celebrado acordos de cooperação com a ESMA nos termos do artigo 76.º;
+i) As autoridades de supervisão designadas ao abrigo do artigo 4.º da Diretiva 2004/25/CE do Parlamento Europeu e do Conselho ([^20^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0020));
 
-j) A Agência de Cooperação dos Reguladores da Energia.
+j) As autoridades relevantes dos valores mobiliários e dos mercados da União com responsabilidades e mandatos no domínio da supervisão dos contratos, dos mercados, dos participantes e dos subjacentes abrangidos pelo âmbito de aplicação do presente regulamento;
+
+k) As autoridades competentes de países terceiros que tenham celebrado acordos de cooperação com a ESMA nos termos do artigo 76.º;
+
+l) A Agência de Cooperação dos Reguladores da Energia, criada pelo Regulamento (UE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^21^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0021))
+
+m) As autoridades de resolução designadas ao abrigo do artigo 3.º da Diretiva 2014/59/UE do Parlamento Europeu e do Conselho ([^22^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0022));
+
+n) O Conselho Único de Resolução criado pelo Regulamento (UE) n.º 806/2014;
+
+o) As autoridades competentes ou as autoridades nacionais competentes na aceção dos Regulamentos (UE) n.º 1024/2013 e (UE) n.º 909/2014 e das Diretivas 2003/41/CE, 2009/65/CE, 2011/61/UE, 2013/36/UE e 2014/65/UE e as autoridades de supervisão na aceção da Diretiva 2009/138/CE;
+
+p) As autoridades competentes designadas nos termos do artigo 10.º, n.º 5, do presente regulamento;
+
+q) As autoridades relevantes de um país terceiro em relação ao qual tenha sido adotado um ato de execução nos termos do artigo 76.º-A.
+
+Os repositórios de transações transmitem dados às autoridades competentes de acordo com os requisitos estabelecidos no artigo 26.º do Regulamento (UE) n.º 600/2014 ([^23^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0023)).
 
 4. A ESMA partilha com outras autoridades relevantes da União as informações necessárias ao exercício das competências dessas autoridades.
 
-5. A fim de assegurar uma aplicação coerente do presente artigo, a ESMA, após consulta dos membros do SEBC, redige projetos de normas técnicas de regulamentação destinadas a especificar a frequência e os pormenores das informações referidas nos n.^os^ 1 e 3, bem como as normas operacionais necessárias para agregar e comparar dados entre repositórios e para que as autoridade referidas no n.º 3 tenham acesso a essa informação na medida do necessário. Esses projetos de normas técnicas de regulamentação destinam-se a assegurar que a informação publicada nos termos do n.º 1 não permita a identificação das partes em qualquer contrato.
+5. A fim de assegurar uma aplicação coerente do presente artigo, a ESMA elabora, após consulta dos membros do SEBC, projetos de normas técnicas de regulamentação destinadas a especificar o seguinte:
 
-A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de setembro de 2012.
+a) As informações a publicar ou disponibilizar nos termos dos n.^os^ 1 e 3;
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+b) A frequência de publicação das informações a que se refere o n.º 1;
+
+c) As normas operacionais necessárias para agregar e comparar dados entre repositórios de transações e para que as entidades a que se refere o n.º 3 tenham acesso a essa informação;
+
+d) Os termos e condições, os mecanismos e a documentação necessária com base nos quais os repositórios de transações concedem o acesso às entidades a que se refere o n.º 3.
+
+A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 18 de junho de 2020.
+
+Ao elaborar esses projetos de normas técnicas de regulamentação, a ESMA deve assegurar que a publicação das informações a que se refere o n.º 1 não revele a identidade de nenhuma parte em nenhum contrato.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.

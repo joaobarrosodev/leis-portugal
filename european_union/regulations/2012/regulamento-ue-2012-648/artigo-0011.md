@@ -76,16 +76,20 @@ A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comis
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
 
-15. A fim de garantir uma aplicação coerente do presente artigo, as ESAs redigem projetos de normas técnicas de regulamentação comuns destinadas a especificar:
+15. A fim de assegurar uma aplicação coerente do presente artigo, as ESA elaboram projetos de normas técnicas de regulamentação comuns que especifiquem:
 
-a) Os procedimentos de gestão de riscos, nomeadamente os níveis e o tipo de garantias e mecanismos de segregação, exigidos para dar cumprimento ao n.º 3;
+a) Os procedimentos de gestão dos riscos, nomeadamente os níveis e o tipo de garantias e mecanismos de segregação a que se refere o n.º 3;
 
-b) O nível de capital exigido para dar cumprimento ao n.º 4;
+a-A) Os procedimentos de supervisão conexos destinados a assegurar a validação inicial e contínua desses procedimentos de gestão dos riscos;
 
-c) Os procedimentos a seguir pelas contrapartes e pelas autoridades competentes na aplicação das isenções previstas nos n.^os^ 6 a 10;
+b) Os procedimentos a seguir pelas contrapartes e pelas autoridades competentes relevantes na aplicação das isenções previstas nos n.^os^ 6 a 10;
 
-d) Os critérios aplicáveis a que se referem os n.^os^ 5 a 10, incluindo, em particular, o que deve ser considerado impedimento de direito ou de facto à transferência rápida de fundos próprios ou ao pronto reembolso de passivos entre as contrapartes.
+c) Os critérios aplicáveis a que se referem os n.^os^ 5 a 10, incluindo, em particular, o que há que considerar um impedimento de direito ou de facto à transferência rápida de fundos próprios ou ao pronto reembolso de passivos entre as contrapartes.
 
-As ESAs apresentam esses projetos de normas técnicas de regulamentação comuns à Comissão até 30 de setembro de 2012.
+O nível e o tipo de garantias exigidas no que diz respeito a contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção do presente regulamento e que preenchem as condições do artigo 4.º, n.º 5, do presente regulamento e os requisitos estabelecidos no artigo 18.º, e nos artigos 19.º a 22.º ou nos artigos 23.º a 26.º do Regulamento (UE) 2017/2402 [Regulamento Titularização] são determinados tendo em conta quaisquer obstáculos enfrentados na troca de garantias no que diz respeito a acordos de garantia existentes no âmbito da obrigação coberta ou da titularização.
 
-Dependendo da natureza jurídica da contraparte, é delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 ou do Regulamento (UE) n.º 1095/2010.
+As ESA apresentam esses projetos de normas técnicas de regulamentação, exceto os referidos na alínea a-A) do primeiro parágrafo, à Comissão até 18 de julho de 2018.
+
+A EBA, em cooperação com a ESMA e a EIOPA, apresenta os projetos de normas técnicas de regulamentação referidos na alínea a-A) do primeiro parágrafo à Comissão até 18 de junho de 2020.
+
+Em função da natureza jurídica da contraparte, é delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o presente número, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010, do Regulamento (UE) n.º 1094/2010 ou do Regulamento (UE) n.º 1095/2010.

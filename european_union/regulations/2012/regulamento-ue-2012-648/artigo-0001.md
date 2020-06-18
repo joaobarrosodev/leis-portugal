@@ -10,7 +10,25 @@
 
 a) Aos membros do SEBC, outros organismos dos Estados-Membros com atribuições similares e outros organismos públicos da União responsáveis pela gestão da dívida pública ou que participam nessa gestão;
 
-b) Ao Banco de Pagamentos Internacionais.
+b) Ao Banco de Pagamentos Internacionais;
+
+c) Aos bancos centrais e organismos públicos responsáveis pela gestão da dívida pública ou que participam nessa gestão nos seguintes países:
+
+i) Japão;
+
+ii) Estados Unidos da América;
+
+iii) Austrália;
+
+iv) Canadá;
+
+v) Hong Kong;
+
+vi) México;
+
+vii) Singapura;
+
+viii) Suíça.
 
 5. Com exceção da obrigação de comunicação de informações estabelecida no artigo 9.º, o presente regulamento não se aplica às seguintes entidades:
 

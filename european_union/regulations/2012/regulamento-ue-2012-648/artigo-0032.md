@@ -14,6 +14,8 @@ Para a avaliação da solidez financeira do adquirente potencial, a autoridade c
 
 Para a avaliação da capacidade da CCP para cumprir o presente regulamento, a autoridade competente deve ter particularmente em conta se o grupo em que irá integrar-se tem uma estrutura que permita exercer uma supervisão efetiva, proceder a um intercâmbio de informações eficaz entre as autoridades competentes e determinar a repartição de responsabilidades entre as autoridades competentes.
 
+A avaliação da autoridade competente no que diz respeito à notificação prevista no artigo 31.º, n.º 2, e as informações a que se refere o artigo 31.º, n.º 3, ficam sujeitas a um parecer do colégio por força do artigo 19.º.
+
 2. As autoridades competentes só podem opor-se ao projeto de aquisição se para tanto existirem motivos razoáveis, com base nos critérios enunciados no n.º 1, ou se as informações prestadas pelo adquirente potencial forem incompletas.
 
 3. Os Estados-Membros não podem impor condições prévias quanto ao nível da participação a adquirir nem permitir que as suas autoridades competentes apreciem o projeto de aquisição em função das necessidades económicas do mercado.

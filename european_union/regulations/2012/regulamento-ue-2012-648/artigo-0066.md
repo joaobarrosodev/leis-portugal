@@ -4,7 +4,7 @@
 
 a) Um repositório de transações a pôr termo a uma infração, nos termos de uma decisão tomada ao abrigo do artigo 73.º, n.º 1, alínea a);
 
-b) Uma pessoa referida no artigo 61.º, n.º 1: i) a fornecer as informações completas solicitadas por decisão tomada nos termos do artigo 61.º, ii) a sujeitar-se a uma investigação e, em particular, a apresentar na íntegra os registos, dados, procedimentos ou qualquer outro material exigidos, e a completar e corrigir outras informações prestadas no âmbito de uma investigação lançada por decisão tomada nos termos do artigo 62.º, ou iii) a sujeitar-se a uma inspeção *in loco* ordenada por decisão tomada nos termos do artigo 63.º.
+b) Uma pessoa referida no artigo 61.º, n.º 1:
 
 i) a fornecer as informações completas solicitadas por decisão tomada nos termos do artigo 61.º,
 

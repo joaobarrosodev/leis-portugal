@@ -6,9 +6,11 @@ Entende-se que uma infração foi cometida com dolo por um repositório de trans
 
 2. Os montantes de base das coimas a que se refere o n.º 1 devem obedecer aos seguintes limites:
 
-a) Para as infrações a que se referem a alínea c) da Secção I do Anexo I, as alíneas c) a g) da Secção II do Anexo I e as alíneas a) e b) da Secção III do Anexo I, os montantes mínimo e máximo das coimas são, respetivamente, de 10 000 EUR e 20 000 EUR;
+a) Para as infrações a que se referem a alínea c) da Secção I do Anexo I, as alíneas c) a g) da Secção II do Anexo I e as alíneas a) e b) da Secção III do Anexo I, os montantes mínimo e máximo das coimas são, respetivamente, de 10 000 EUR e [**►M11**](http://publications.europa.eu/resource/celex/32019R0834) 200 000 EUR**◄**;
 
-b) Para as infrações a que se referem as alíneas a), b) e d) a h) da Secção I do Anexo I e as alíneas a), b) e h) da Secção II do Anexo I, os montantes mínimo e máximo das coimas são, respetivamente, de 5 000 EUR e 10 000 EUR.
+b) Para as infrações a que se refere o anexo I, secção I, alíneas a), b) e d) a k, e secção II, alíneas a), b) e h), os montantes mínimo e máximo das coimas são, respetivamente, de 5 000 EUR e 100 000 EUR;
+
+c) Para as infrações a que se refere o anexo I, secção IV, os montantes mínimo e máximo das coimas são, respetivamente, de 5 000 EUR e 10 000 EUR.
 
 Para determinar se o montante de base da coima deve corresponder ao limite mínimo, ao limite médio ou ao limite máximo fixados no primeiro parágrafo, a ESMA deve ter em conta o volume de negócios anual do exercício anterior do repositório de transações em causa. O montante de base deve corresponder ao limite mínimo para os repositórios de transações cujo volume de negócios anual seja inferior a um milhão de EUR, ao limite médio para os repositórios de transações cujo volume de negócios anual se situe entre um e cinco milhões de EUR e ao limite máximo para os repositórios de transações cujo volume de negócios anual seja superior a cinco milhões de EUR.
 

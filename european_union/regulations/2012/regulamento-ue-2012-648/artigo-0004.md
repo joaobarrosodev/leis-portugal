@@ -2,23 +2,19 @@
 
 1. As contrapartes devem proceder à compensação de todos os contratos de derivados OTC englobados em qualquer classe de derivados OTC que tenha sido declarada sujeita à obrigação de compensação prevista no artigo 5.º, n.º 2, se esses contratos satisfizerem as duas condições seguintes:
 
-a) Terem sido celebrados de uma das seguintes formas: i) entre duas contrapartes financeiras, ii) entre uma contraparte financeira e uma contraparte não financeira que satisfaça as condições referidas no artigo 10.º, n.º 1, alínea b), iii) entre duas contrapartes não financeiras que satisfaçam as condições referidas no artigo 10.º, n.º 1, alínea b), iv) entre uma contraparte financeira ou uma contraparte não financeira que satisfaça as condições referidas no artigo 10.º, n.º 1, alínea b), e uma entidade estabelecida num país terceiro que estaria sujeita à obrigação de compensação se estivesse estabelecida na União, ou v) entre duas entidades estabelecidas em um ou mais países terceiros e que estariam sujeitas à obrigação de compensação se estivessem estabelecidas na União, caso o contrato tenha um efeito direto, substancial e previsível na União ou tal obrigação seja necessária ou adequada para evitar a evasão à aplicação do presente regulamento;
+a) Terem sido celebrados de uma das seguintes formas:
 
-i) entre duas contrapartes financeiras,
+i) entre duas contrapartes financeiras que reúnam as condições estabelecidas no artigo 4.º-A, n.º 1, segundo parágrafo,
 
-ii) entre uma contraparte financeira e uma contraparte não financeira que satisfaça as condições referidas no artigo 10.º, n.º 1, alínea b),
+ii) entre uma contraparte financeira que reúna as condições estabelecidas no artigo 4.º-A, n.º 1, segundo parágrafo, e uma contraparte não financeira que reúna as condições estabelecidas no artigo 10.º, n.º 1, segundo parágrafo,
 
-iii) entre duas contrapartes não financeiras que satisfaçam as condições referidas no artigo 10.º, n.º 1, alínea b),
+iii) entre duas contrapartes não financeiras que reúnam as condições estabelecidas no artigo 10.º, n.º 1, segundo parágrafo,
 
-iv) entre uma contraparte financeira ou uma contraparte não financeira que satisfaça as condições referidas no artigo 10.º, n.º 1, alínea b), e uma entidade estabelecida num país terceiro que estaria sujeita à obrigação de compensação se estivesse estabelecida na União, ou
+iv) entre, por um lado, uma contraparte financeira que reúna as condições estabelecidas no artigo 4.º-A, n.º 1, segundo parágrafo, ou uma contraparte não financeira que reúna as condições estabelecidas no artigo 10.º, n.º 1, segundo parágrafo, e, por outro lado, uma entidade estabelecida num país terceiro que estaria sujeita à obrigação de compensação se estivesse estabelecida na União,
 
 v) entre duas entidades estabelecidas em um ou mais países terceiros e que estariam sujeitas à obrigação de compensação se estivessem estabelecidas na União, caso o contrato tenha um efeito direto, substancial e previsível na União ou tal obrigação seja necessária ou adequada para evitar a evasão à aplicação do presente regulamento;
 
-b) Terem sido celebrados ou renovados: i) na data a partir da qual a obrigação de compensação produz efeitos ou após essa data, ou ii) na data da notificação a que se refere o artigo 5.º, n.º 1, ou após essa data, mas antes da data a partir da qual a obrigação de compensação produz efeitos, se a maturidade residual dos contratos for superior à maturidade residual mínima fixada pela Comissão nos termos do artigo 5.º, n.º 2, alínea c).
-
-i) na data a partir da qual a obrigação de compensação produz efeitos ou após essa data, ou
-
-ii) na data da notificação a que se refere o artigo 5.º, n.º 1, ou após essa data, mas antes da data a partir da qual a obrigação de compensação produz efeitos, se a maturidade residual dos contratos for superior à maturidade residual mínima fixada pela Comissão nos termos do artigo 5.º, n.º 2, alínea c).
+b) Terem sido celebrados ou objeto de novação na data a partir da qual a obrigação de compensação produz efeitos, ou após essa data, desde que, na data em que foram celebrados ou objeto de novação, ambas as contrapartes reúnam as condições estabelecidas na alínea a).
 
 2. Sem prejuízo das técnicas de atenuação de riscos a que se refere o artigo 11.º, os contratos de derivados OTC que são transações intragrupo na aceção do artigo 3.º não estão sujeitos à obrigação de compensação.
 
@@ -37,3 +33,17 @@ Para o efeito, as contrapartes assumem o estatuto de membro compensador ou de cl
 A ESMA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de setembro de 2012.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1095/2010.
+
+5. O n.º 1 do presente artigo não é aplicável no que diz respeito aos contratos de derivados OTC celebrados por entidades de obrigações cobertas em relação a uma obrigação coberta, ou por uma entidade com objeto específico de titularização em relação a uma titularização, na aceção no Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho ([^10^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#E0010)), desde que:
+
+a) No caso das entidades com objeto específico de titularização, a entidade com objeto específico de titularização emita exclusivamente titularizações que preencham os requisitos do artigo 18.º e dos artigos 19.º a 22.º ou dos artigos 23.º a 26.º do Regulamento (UE) 2017/2402 [Regulamento Titularização];
+
+b) O contrato de derivados OTC seja exclusivamente utilizado para cobertura dos desfasamentos de taxas de juro e de divisas no âmbito das obrigações cobertas ou da titularização, e
+
+c) Os contratos no âmbito das obrigações cobertas ou da titularização reduzam cabalmente o risco de crédito de contraparte no que diz respeito aos contratos de derivados OTC celebrados pela entidade de obrigações cobertas ou pela entidade com objeto específico de titularização em relação à obrigação coberta ou à titularização.
+
+6. A fim de assegurar uma aplicação coerente do presente artigo, e tendo em conta a necessidade de evitar a arbitragem regulatória, as ESA elaboram projetos de normas técnicas de regulamentação que especifiquem os critérios para determinar quais os acordos no âmbito das obrigações cobertas ou titularizações que reduzem cabalmente o risco de crédito de contraparte, na aceção do n.º 5.
+
+As ESA apresentam esses projetos de normas técnicas de regulamentação à Comissão até 18 de julho de 2018.
+
+É delegado na Comissão o poder de completar o presente regulamento mediante a adoção das normas técnicas de regulamentação a que se refere o presente número, nos termos dos artigos 10.º a 14.º dos Regulamentos (UE) n.º 1093/2010, (UE) n.º 1094/2010 ou (UE) n.º 1095/2010.

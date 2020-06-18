@@ -12,7 +12,7 @@ No desempenho das suas funções, o inquiridor tem acesso a todos os documentos 
 
 Os direitos de defesa dos interessados devem ser plenamente acautelados no desenrolar das investigações efetuadas nos termos do presente artigo.
 
-4. Ao apresentar o processo com as suas conclusões à ESMA, o inquiridor deve notificar do facto as pessoas sujeitas à investigação. As pessoas sujeitas à investigação têm o direito de consultar o processo, sob reserva dos legítimos interesses de terceiros na proteção dos seus segredos comerciais. O direito de acesso ao processo não é extensível às informações confidenciais que afetem terceiros.
+4. Ao apresentar o processo com as conclusões a que se refere o n.º 3, à ESMA, o inquiridor deve notificar as pessoas sujeitas à investigação. Essas pessoas têm o direito de consultar o processo, sob reserva dos legítimos interesses de terceiros na proteção dos seus segredos comerciais. O direito de consulta do processo não é extensível a informações confidenciais nem aos documentos preparatórios internos da ESMA.
 
 5. Com base no processo que contém as conclusões do inquiridor e, se tal for requerido pelos interessados, ouvidas as pessoas sujeitas à investigação nos termos do artigo 67.º, a ESMA decide se as pessoas sujeitas à investigação cometeram uma ou mais das infrações enumeradas no Anexo I, tomando, se for esse o caso, uma medida de supervisão nos termos do artigo 73.º e impondo uma coima ao abrigo do artigo 65.º.
 
@@ -22,4 +22,4 @@ Os direitos de defesa dos interessados devem ser plenamente acautelados no desen
 
 As regras referidas no primeiro parágrafo devem ser adotadas mediante atos delegados nos termos do artigo 82.º.
 
-8 Se, no exercício das competências atribuídas pelo presente regulamento, a ESMA concluir que há indícios sérios da existência de factos suscetíveis de configurar infrações penais, remete a questão para as autoridades nacionais competentes para a instauração de procedimento penal. Além disso, a ESMA deve abster-se de aplicar coimas ou sanções pecuniárias caso uma anterior absolvição ou condenação por facto idêntico ou factos em substância semelhantes tenha já adquirido força de caso julgado em consequência de um processo penal no âmbito da lei nacional.
+8. Se, no exercício das competências que lhe são atribuídas pelo presente regulamento, a ESMA concluir que há sérios indícios da existência de factos que entende serem suscetíveis de configurar infrações penais nos termos do direito aplicável, remete a questão para as autoridades competentes para efeitos de investigação e eventual ação penal. Além disso, a ESMA deve abster-se de aplicar coimas ou sanções pecuniárias caso tenha conhecimento de que uma anterior absolvição ou condenação por facto idêntico ou factos em substância semelhantes tenha já adquirido força de caso julgado em consequência de um processo penal no âmbito do direito interno.

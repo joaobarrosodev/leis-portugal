@@ -4,7 +4,7 @@
 
 2. Relativamente a uma contraparte financeira, uma transação intragrupo é:
 
-a) Um contrato de derivados OTC celebrado com outra contraparte que integre o mesmo grupo, desde que se verifiquem as seguintes condições: i) a contraparte financeira estar estabelecida na União ou, se estiver estabelecida num país terceiro, a Comissão ter adotado um ato de execução nos termos do artigo 13.º, n.º 2, relativamente a esse país terceiro, ii) a outra contraparte ser uma contraparte financeira, uma companhia financeira, uma instituição financeira ou uma empresa de serviços auxiliares sujeita a requisitos prudenciais adequados, iii) ambas as contrapartes estarem integralmente incluídas no mesmo perímetro de consolidação, e iv) ambas as contrapartes estarem sujeitas a procedimentos centralizados de avaliação, medição e controlo de risco adequados;
+a) Um contrato de derivados OTC celebrado com outra contraparte que integre o mesmo grupo, desde que se verifiquem as seguintes condições:
 
 i) a contraparte financeira estar estabelecida na União ou, se estiver estabelecida num país terceiro, a Comissão ter adotado um ato de execução nos termos do artigo 13.º, n.º 2, relativamente a esse país terceiro,
 

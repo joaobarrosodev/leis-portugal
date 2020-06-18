@@ -13,3 +13,13 @@ As CCPs devem divulgar publicamente os volumes de transações compensados em ca
 4. As CCPs devem divulgar publicamente os requisitos operacionais e técnicos relacionados com os protocolos de comunicação relativos ao conteúdo e aos formatos de mensagem utilizados para interagir com terceiros, incluindo os requisitos operacionais e técnicos referidos no artigo 7.º.
 
 5. As CCPs devem divulgar publicamente todas as infrações aos critérios a que se refere o artigo 37.º, n.º 1, e aos requisitos estabelecidos no n.º 1 do presente artigo cometidas por membros compensadores, salvo se a autoridade competente, após consulta da ESMA, considerar que essa divulgação constitui uma ameaça à estabilidade financeira ou à confiança dos mercados e afetaria gravemente os mercados financeiros ou causaria danos desproporcionados aos interessados.
+
+6. As CCPs devem facultar aos seus membros compensadores um instrumento de simulação que lhes permita determinar o montante, em termos brutos, da margem inicial adicional que a CCP pode exigir aquando da compensação de uma nova transação. Esse instrumento só deve ser disponibilizado através de acesso seguro, não sendo vinculativos os resultados da simulação.
+
+7. As CCPs devem prestar aos seus membros compensadores informações sobre os modelos de margem inicial que utilizam. Essas informações devem:
+
+a) Explicar claramente a conceção do modelo de margem inicial, bem como o seu funcionamento;
+
+b) Descrever claramente os principais pressupostos e limitações do modelo de margem inicial, bem como as circunstâncias nas quais esses pressupostos deixam de ser válidos;
+
+c) Ser documentadas.

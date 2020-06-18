@@ -10,6 +10,8 @@
 
 [Artigo 2.º — Definições](artigo-0002.md)
 
+[Artigo 2.º-A — Decisões de equivalência para efeitos da definição de derivados OTC](artigo-0002-a.md)
+
 [Artigo 3.º — Transações intragrupo](artigo-0003.md)
 
 ## TÍTULO II
@@ -18,9 +20,13 @@
 
 [Artigo 4.º — Obrigação de compensação](artigo-0004.md)
 
+[Artigo 4.º-A — Contrapartes financeiras sujeitas a obrigação de compensação](artigo-0004-a.md)
+
 [Artigo 5.º — Procedimento relativo à obrigação de compensação](artigo-0005.md)
 
 [Artigo 6.º — Registo público](artigo-0006.md)
+
+[Artigo 6.º-A — Suspensão da obrigação de compensação](artigo-0006-a.md)
 
 [Artigo 7.º — Acesso às CCPs](artigo-0007.md)
 
@@ -72,13 +78,63 @@
 
 [Artigo 23.º — Cooperação entre autoridades](artigo-0023.md)
 
+[Artigo 23.º-A — Cooperação em matéria de supervisão entre as autoridades competentes e a ESMA no que diz respeito às CCPs autorizadas](artigo-0023-a.md)
+
 [Artigo 24.º — Situações de emergência](artigo-0024.md)
+
+## CAPÍTULO 3-A
+
+### Comité de Supervisão das CCPs
+
+[Artigo 24.º-A — Comité de Supervisão das CCPs](artigo-0024-a.md)
+
+[Artigo 24.º-B — Consulta dos bancos centrais emissores](artigo-0024-b.md)
+
+[Artigo 24.º-C — Processo de tomada de decisões no Comité de Supervisão das CCPs](artigo-0024-c.md)
+
+[Artigo 24.º-D — Processo de tomada de decisões no Conselho de Supervisores](artigo-0024-d.md)
+
+[Artigo 24.º-E — Obrigação de prestação de contas](artigo-0024-e.md)
 
 ## CAPÍTULO 4
 
 ### Relações com países terceiros
 
 [Artigo 25.º — Reconhecimento de CCPs de países terceiros](artigo-0025.md)
+
+[Artigo 25.º-A — Conformidade comparável](artigo-0025-a.md)
+
+[Artigo 25.º-B — Cumprimento contínuo das condições de reconhecimento](artigo-0025-b.md)
+
+[Artigo 25.º-C — Colégio de CCPs de países terceiros](artigo-0025-c.md)
+
+[Artigo 25.º-D — Taxas](artigo-0025-d.md)
+
+[Artigo 25.º-E — Exercício das competências a que se referem os artigos 25.º-F a 25.º-H](artigo-0025-e.md)
+
+[Artigo 25.º-F — Pedidos de informações](artigo-0025-f.md)
+
+[Artigo 25.º-G — Investigações de caráter geral](artigo-0025-g.md)
+
+[Artigo 25.º-H — Inspeções in loco](artigo-0025-h.md)
+
+[Artigo 25.º-I — Regras processuais para a tomada de medidas de supervisão e a aplicação de coimas](artigo-0025-i.md)
+
+[Artigo 25.º-J — Coimas](artigo-0025-j.md)
+
+[Artigo 25.º-K — Sanções pecuniárias](artigo-0025-k.md)
+
+[Artigo 25.º-L — Audição das pessoas sujeitas ao processo](artigo-0025-l.md)
+
+[Artigo 25.º-M — Divulgação, natureza, execução e afetação das coimas e sanções pecuniárias](artigo-0025-m.md)
+
+[Artigo 25.º-N — Controlo da legalidade pelo Tribunal de Justiça](artigo-0025-n.md)
+
+[Artigo 25.º-O — Alteração do anexo IV](artigo-0025-o.md)
+
+[Artigo 25.º-P — Revogação do reconhecimento](artigo-0025-p.md)
+
+[Artigo 25.º-Q — Medidas de supervisão da ESMA](artigo-0025-q.md)
 
 ## TÍTULO IV
 
@@ -145,6 +201,18 @@
 [Artigo 49.º — Revisão dos modelos, testes de esforço e verificações a posteriori](artigo-0049.md)
 
 [Artigo 50.º — Liquidação](artigo-0050.md)
+
+## CAPÍTULO 4
+
+### Cálculos e reporte para efeitos do Regulamento (UE) n.º 575/2013
+
+[Artigo 50.º-A — Cálculo do KCCP](artigo-0050-a.md)
+
+[Artigo 50.º-B — Regras gerais para o cálculo do KCCP](artigo-0050-b.md)
+
+[Artigo 50.º-C — Reporte das informações](artigo-0050-c.md)
+
+[Artigo 50.º-D — Cálculo dos elementos específicos a reportar pela CCP](artigo-0050-d.md)
 
 ## TÍTULO V
 
@@ -214,6 +282,8 @@
 
 [Artigo 76.º — Acordos de cooperação](artigo-0076.md)
 
+[Artigo 76.º-A — Acesso recíproco direto aos dados](artigo-0076-a.md)
+
 [Artigo 77.º — Reconhecimento dos repositórios de transações](artigo-0077.md)
 
 ## TÍTULO VII
@@ -252,74 +322,76 @@
 
 [Artigo 89.º — Disposições transitórias](artigo-0089.md)
 
-[Artigo 90.º — Pessoal e meios da ESMA](artigo-0090.md)
+[Artigo 90.º — Pessoal e recursos da ESMA](artigo-0090.md)
 
 [Artigo 91.º — Entrada em vigor](artigo-0091.md)
 
+## ANEXO I
+
+[Lista das infrações a que se refere o artigo 65.º, n.º 1](anexo-i/lista-das-infracoes-a-que-se-refere-o-artigo-65-o-n-o-1.md)
+
+## ANEXO II
+
+[Lista dos coeficientes de ajustamento ligados a circunstâncias agravantes ou atenuantes para a aplicação do artigo 65.º, n.º 3](anexo-ii/lista-dos-coeficientes-de-ajustamento-ligados-a-circunstanci.md)
+
+## ANEXO III
+
+[Lista das infrações a que se refere o artigo 25.º-J, n.º 1](anexo-iii/lista-das-infracoes-a-que-se-refere-o-artigo-25-o-j-n-o-1.md)
+
+## ANEXO IV
+
+[Lista dos coeficientes associados a circunstâncias agravantes ou atenuantes para efeitos da aplicação do artigo 25.º-J, n.º 3](anexo-iv/lista-dos-coeficientes-associados-a-circunstancias-agravante.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc1-L_2012201PT.01000101-E0001) [JO C 57 de 23.2.2011, p. 1](http://publications.europa.eu/resource/oj/JOC_2011_057_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0001)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc2-L_2012201PT.01000101-E0002) [JO C 54 de 19.2.2011, p. 44](http://publications.europa.eu/resource/oj/JOC_2011_054_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0002)) Diretiva 2013/36/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa ao acesso à atividade das instituições de crédito e à supervisão prudencial das instituições de crédito e empresas de investimento, que altera a Diretiva 2002/87/CE e revoga as Diretivas 2006/48/CE e 2006/49/CE (JO L 176 de 27.6.2013, p. 338).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc3-L_2012201PT.01000101-E0003) Posição do Parlamento Europeu de 29 de março de 2012 (ainda não publicada no Jornal Oficial) e decisão do Conselho de 4 de julho de 2012.
+> ([^3^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0003)) Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) (JO L 335 de 17.12.2009, p. 1).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc4-L_2012201PT.01000101-E0004) [JO L 331 de 15.12.2010, p. 12](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC)
+> ([^4^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0004)) Diretiva (UE) 2016/2341 do Parlamento Europeu e do Conselho, de 14 de dezembro de 2016, relativa às atividades e à supervisão das instituições de realização de planos de pensões profissionais (IRPPP) (JO L 354 de 23.12.2016, p. 37).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc5-L_2012201PT.01000101-E0005) [JO L 331 de 15.12.2010, p. 48](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
+> ([^5^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0005)) Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014, relativo à melhoria da liquidação de valores mobiliários na União Europeia e às Centrais de Valores Mobiliários (CSDs) e que altera as Diretivas 98/26/CE e 2014/65/UE e o Regulamento (UE) n.º 236/2012 (JO L 257 de 28.8.2014, p. 1).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc6-L_2012201PT.01000101-E0006) [JO L 331 de 15.12.2010, p. 84](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0006)) JO L 35 de 11.2.2003, p. 1.
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc7-L_2012201PT.01000101-E0007) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0007)) JO L 390 de 31.12.2004, p. 38.
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc8-L_2012201PT.01000101-E0008) [JO L 177 de 30.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
+> ([^8^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0008)) JO L 372 de 31.12.1986, p. 1.
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc9-L_2012201PT.01000101-E0009) [JO L 228 de 16.8.1973, p. 3](http://publications.europa.eu/resource/oj/JOL_1973_228_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0009)) JO L 222 de 14.8.1978, p. 11.
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc10-L_2012201PT.01000101-E0010) [JO L 345 de 19.12.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_345_R_TOC).
+> ([^10^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0010)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada, e que altera as Diretivas 2009/65/CE, 2009/138/CE e 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc11-L_2012201PT.01000101-E0011) [JO L 323 de 9.12.2005, p. 1](http://publications.europa.eu/resource/oj/JOL_2005_323_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0011)) Diretiva 2014/65/EU do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiro e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/EU (JO L 173 de 12.6.2014, p. 349).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc12-L_2012201PT.01000101-E0012) [JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0012)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc13-L_2012201PT.01000101-E0013) [JO L 235 de 23.9.2003, p. 10](http://publications.europa.eu/resource/oj/JOL_2003_235_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0013)) Regulamento (UE) 2015/2365 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativo à transparência das operações de financiamento através de valores mobiliários e de reutilização e que altera o Regulamento (UE) n.º 648/2012 (JO L 337 de 23.12.2015, p. 1).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc14-L_2012201PT.01000101-E0014) [JO L 174 de 1.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0014)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc15-L_2012201PT.01000101-E0015) [JO L 110 de 20.4.2001, p. 28](http://publications.europa.eu/resource/oj/JOL_2001_110_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0015)) Diretiva (UE) 2015/849 do Parlamento Europeu e do Conselho, de 20 de maio de 2015, relativa à prevenção da utilização do sistema financeiro para efeitos de branqueamento de capitais e de financiamento do terrorismo, que altera o Regulamento (UE) n.º 648/2012 do Parlamento Europeu e do Conselho, e que revoga a Diretiva 2005/60/CE do Parlamento Europeu e do Conselho e a Diretiva 2006/70/CE da Comissão (JO L 141 de 5.6.2015, p. 73).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc16-L_2012201PT.01000101-E0016) Sétima Diretiva 83/349/CE do Conselho, de 13 de junho de 1983, baseada no artigo 54.º, n.º 3, alínea g), do Tratado, relativa às contas consolidadas ([JO L 193 de 18.7.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_193_R_TOC)).
+> ([^16^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0016)) JO L 228 de 11.8.1992, p. 1.
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc17-L_2012201PT.01000101-E0017) Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, de 19 de julho de 2002, relativo à aplicação das normas internacionais de contabilidade ([JO L 243 de 11.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_243_R_TOC)).
+> ([^17^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0017)) JO L 168 de 27.6.2002, p. 43.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc18-L_2012201PT.01000101-E0018) Regulamento (CE) n.º 1569/2007 da Comissão, de 21 de dezembro de 2007, que estabelece um mecanismo de determinação da equivalência das normas contabilísticas aplicadas pelos emitentes de valores mobiliários de países terceiros, em aplicação das diretivas 2003/71/CE e 2004/109/CE do Parlamento Europeu e do Conselho ([JO L 340 de 22.12.2007, p. 66](http://publications.europa.eu/resource/oj/JOL_2007_340_R_TOC)).
+> ([^18^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0018)) JO L 176 de 27.6.2013, p. 1.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc19-L_2012201PT.01000101-E0019) Diretiva 2006/49/CE do Parlamento Europeu e do Conselho, de 14 de junho de 2006, relativa à adequação dos fundos próprios das empresas de investimento e das instituições de crédito ([JO L 177 de 30.6.2006, p. 201](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC)).
+> ([^19^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0019)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc20-L_2012201PT.01000101-E0020) [JO L 241 de 2.9.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_241_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0020)) Diretiva 2004/25/CE do Parlamento Europeu e do Conselho, de 21 de abril de 2004, relativa às ofertas públicas de aquisição (JO L 142 de 30.4.2004, p. 12).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc21-L_2012201PT.01000101-E0021) [JO L 166 de 11.6.1998, p. 45](http://publications.europa.eu/resource/oj/JOL_1998_166_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0021)) Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que institui a Agência de Cooperação dos Reguladores da Energia (JO L 211 de 14.8.2009, p. 1).;
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc22-L_2012201PT.01000101-E0022) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
+> ([^22^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0022)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/UE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc23-L_2012201PT.01000101-E0023) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^23^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0023)) Regulamento (UE) n.º 600/2014 do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativo aos mercados de instrumentos financeiros e que altera o Regulamento (UE) n.º 648/2012 (JO L 173, de 12.6.2014, p. 84).
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc24-L_2012201PT.01000101-E0024) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^24^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0024)) Regulamento (UE) 2019/834 do Parlamento Europeu e do Conselho, de 20 de maio de 2019, que altera o Regulamento (UE) n.º 648/2012 no que diz respeito à obrigação de compensação, à suspensão da obrigação de compensação, aos requisitos de comunicação de informações, às técnicas de atenuação do risco para os contratos de derivados OTC não compensados através de uma contraparte central, ao registo e supervisão dos repositórios de transações e aos requisitos aplicáveis aos repositórios de transações (JO L 141 de 28 de maio de 2019, p. 42).
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc25-L_2012201PT.01000101-E0025) [JO L 35 de 11.2.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_035_R_TOC).
+> ([^25^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0025)) Regulamento (UE) 2017/1131 do Parlamento Europeu e do Conselho, de 14 de junho de 2017, relativo aos fundos do mercado monetário (JO L 169 de 30.6.2017, p. 8)
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc26-L_2012201PT.01000101-E0026) [JO L 390 de 31.12.2004, p. 38](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
-
-> [(^27^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc27-L_2012201PT.01000101-E0027) [JO L 372 de 31.12.1986, p. 1](http://publications.europa.eu/resource/oj/JOL_1986_372_R_TOC).
-
-> [(^28^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc28-L_2012201PT.01000101-E0028) [JO L 222 de 14.8.1978, p. 11](http://publications.europa.eu/resource/oj/JOL_1978_222_R_TOC).
-
-> [(^29^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc29-L_2012201PT.01000101-E0029) [JO L 309 de 25.11.2005, p. 15](http://publications.europa.eu/resource/oj/JOL_2005_309_R_TOC).
-
-> [(^30^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc30-L_2012201PT.01000101-E0030) [JO L 228 de 11.8.1992, p. 1](http://publications.europa.eu/resource/oj/JOL_1992_228_R_TOC).
-
-> [(^31^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc31-L_2012201PT.01000101-E0031) [JO L 168 de 27.6.2002, p. 43](http://publications.europa.eu/resource/oj/JOL_2002_168_R_TOC).
-
-> [(^32^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc32-L_2012201PT.01000101-E0032) [JO L 142 de 30.4.2004, p. 12](http://publications.europa.eu/resource/oj/JOL_2004_142_R_TOC).
-
-> [(^33^)](http://publications.europa.eu/resource/cellar/665d41b1-2085-4584-af8a-45c605d62b94.0015.03/DOC_1#ntc33-L_2012201PT.01000101-E0033) [JO L 191 de 13.7.2001, p. 45](http://publications.europa.eu/resource/oj/JOL_2001_191_R_TOC).
+> ([^26^](http://publications.europa.eu/resource/cellar/d381ab34-dbdc-11ea-adf7-01aa75ed71a1.0020.03/DOC_1#src.E0026)) JO L 191 de 13.7.2001, p. 45.
