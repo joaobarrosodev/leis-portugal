@@ -8,6 +8,24 @@
 
 [Artigo 3.º — Órgãos](artigo-0003.md)
 
+[Artigo 3.º-A — Nomeação do presidente e dos vice-presidentes](artigo-0003-a.md)
+
+[Artigo 3.º-B — Eleição do presidente](artigo-0003-b.md)
+
+[Artigo 3.º-C — Elegibilidade](artigo-0003-c.md)
+
+[Artigo 3.º-D — Candidaturas](artigo-0003-d.md)
+
+[Artigo 3.º-E — Procedimentos](artigo-0003-e.md)
+
+[Artigo 3.º-F — Ato eleitoral](artigo-0003-f.md)
+
+[Artigo 3.º-G — Resultados eleitorais](artigo-0003-g.md)
+
+[Artigo 3.º-H — Posse](artigo-0003-h.md)
+
+[Artigo 3.º-I — Mandatos](artigo-0003-i.md)
+
 [Artigo 4.º — Presidente](artigo-0004.md)
 
 [Artigo 5.º — Fiscal único](artigo-0005.md)
@@ -23,6 +41,8 @@
 [Artigo 10.º — Despesas](artigo-0010.md)
 
 [Artigo 11.º — Mapa de cargos de direção](artigo-0011.md)
+
+[Artigo 11.º-A — Estatuto remuneratório do presidente e dos vice-presidentes](artigo-0011-a.md)
 
 [Artigo 12.º — Estatuto remuneratório dos chefes de equipas multidisciplinares](artigo-0012.md)
 
