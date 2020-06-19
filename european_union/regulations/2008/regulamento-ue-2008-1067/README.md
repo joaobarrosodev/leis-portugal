@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2012-01-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1253/2011 |
 | 2017-09-21 | REGULAMENTO DE EXECUÇÃO (UE) 2017/1586 |
 | 2019-05-07 | REGULAMENTO DE EXECUÇÃO (UE) 2019/675 |
+| 2020-06-19 | leis-portugal (ato por identificar) |
