@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-03-26 | Decreto-Lei n.º 10-G/2020 |
 | 2020-04-14 | Decreto-Lei n.º 14-F/2020 |
+| 2020-06-20 | Decreto-Lei n.º 27-B/2020 |
