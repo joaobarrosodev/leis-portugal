@@ -7,3 +7,7 @@
 3 - Para os estudantes que ingressaram no ensino superior com a titularidade de um diploma de técnico superior profissional, a condição estabelecida pelas alíneas b) e c) do n.º 1 do artigo 9.º pode ser substituída pela aplicação dos artigos 10.º e 11.º do Decreto-Lei n.º 113/2014, de 16 de julho.
 
 4 - Para os estudantes internacionais, a condição estabelecida pelas alíneas b) e c) do n.º 1 do artigo 9.º pode ser substituída pela aplicação do disposto nos artigos 5.º e 6.º do Decreto-Lei n.º 36/2014, de 10 de março, alterado pelo Decreto-Lei n.º 113/2014, de 16 de julho.
+
+5 - Para os estudantes que ingressaram no ensino superior com a titularidade de cursos de dupla certificação de nível secundário ou cursos artísticos especializados, a condição estabelecida pelas alíneas b) e c) do n.º 1 do artigo 9.º pode ser substituída pelas provas referidas nas alíneas b) e c) do n.º 1 do artigo 13.º-C do Decreto-Lei n.º 113/2014, de 16 de julho, alterado pelos Decretos-Leis n.os 63/2016, de 13 de setembro, e 11/2020, de 2 de abril.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 150/2020 - Diário da República n.º 119/2020, Série I de 2020-06-22](https://diariodarepublica.pt/dr/detalhe/portaria/150-2020-136237681), em vigor a partir de 2020-06-23
