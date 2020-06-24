@@ -18,4 +18,6 @@ c) Entrevista profissional de seleção.
 
 6 - O método de seleção referido na alínea c) do n.º 1 poderá ser utilizado, como complemento, por decisão da entidade competente para autorizar a abertura do procedimento de recrutamento para categoria de enfermeiro principal.
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 323/2016 - Diário da República n.º 241/2016, Série I de 2016-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/323-2016-105387219), em vigor a partir de 2016-12-20

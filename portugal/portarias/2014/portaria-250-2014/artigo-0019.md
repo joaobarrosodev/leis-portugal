@@ -25,3 +25,5 @@ e) Menção de que o candidato declara serem verdadeiros os factos constantes da
 4 - Na apresentação da candidatura ou de documentos através de correio registado com aviso de receção atende-se à data do respetivo registo.
 
 5 - Quando estiver expressamente prevista na publicitação a possibilidade de apresentação da candidatura por via eletrónica, a validação eletrónica deve ser feita por submissão do formulário disponibilizado para esse efeito, acompanhado do respetivo currículo sempre que este seja exigido, devendo o candidato guardar o comprovativo.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

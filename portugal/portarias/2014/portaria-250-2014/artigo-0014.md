@@ -21,3 +21,5 @@ g) Submeter a homologação do dirigente máximo do órgão ou serviço a lista 
 3 - O júri poderá ainda exigir dos candidatos a apresentação de documentos comprovativos de factos por eles referidos que possam relevar para apreciação do seu mérito e, bem assim, a indicação de elementos complementares dos respetivos curricula relacionados com os fatores e critérios de apreciação em função dos quais promoverá a classificação e ordenação daqueles.
 
 4 - A calendarização a que o júri se propõe obedecer para o cumprimento dos prazos estabelecidos na presente portaria é definida, obrigatoriamente, nos 10 dias úteis subsequentes à data limite de apresentação de candidaturas.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

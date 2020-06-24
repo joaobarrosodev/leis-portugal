@@ -13,3 +13,5 @@
 6 - No caso previsto no número anterior, a identificação do novo júri é publicitada pelos meios em que o tenha sido o procedimento concursal.
 
 7 - O novo júri dá continuidade e assume integralmente todas as operações do procedimento já efetuadas.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

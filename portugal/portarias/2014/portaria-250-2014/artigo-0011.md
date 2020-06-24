@@ -49,3 +49,5 @@ p) Indicação do local ou locais onde serão afixadas, quando for caso disso, a
 q) Quaisquer outras indicações julgadas necessárias para melhor esclarecimento dos interessados;
 
 4 - A publicação por extrato deve mencionar a identificação da entidade que realiza o procedimento, o número e caracterização dos postos de trabalho a ocupar, identificando a carreira, categoria e, sendo o caso, área de formação profissional exigida, o prazo de candidatura, bem como a referência ao Diário da República onde se encontra a publicação integral.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

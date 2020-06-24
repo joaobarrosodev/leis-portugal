@@ -9,3 +9,5 @@ b) Falta de acordo na negociação do posicionamento remuneratório entre a enti
 2 - Excecionalmente, ouvidas as organizações sindicais representativas dos trabalhadores enfermeiros, o procedimento concursal pode, ainda, cessar por ato devidamente fundamentado da entidade responsável pela sua realização, homologado pelo respetivo membro do Governo, desde que não se tenha ainda procedido à ordenação final dos candidatos.
 
 3 - No caso de constituição de reservas de recrutamento, o procedimento concursal comum tem uma validade de 18 meses, contados da data de homologação da lista de ordenação final dos candidatos.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

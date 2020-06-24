@@ -17,3 +17,5 @@ b) Os candidatos possuidores de habilitação académica de grau mais elevado.
 a) Em função da valoração obtida no primeiro método utilizado;
 
 b) Subsistindo o empate, pela valoração sucessivamente obtida nos métodos seguintes, quando outra forma de desempate não tenha sido fixada na publicitação do procedimento.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

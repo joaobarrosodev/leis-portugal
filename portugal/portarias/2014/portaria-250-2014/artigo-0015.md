@@ -15,3 +15,5 @@ b) A fundamentação clara e suficiente das classificações atribuídas pelo j�
 5 - Em caso de impugnação, as deliberações escritas são facultadas à entidade que sobre ela tenha que decidir.
 
 6 - Em caso de pedido de certidão a mesma deve ser passada no prazo de três dias úteis, contado da data da entrada do requerimento.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

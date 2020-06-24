@@ -13,3 +13,5 @@ d) Aplicação de métodos e critérios objetivos de avaliação;
 e) Neutralidade da composição do júri;
 
 f) Direito de recurso.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

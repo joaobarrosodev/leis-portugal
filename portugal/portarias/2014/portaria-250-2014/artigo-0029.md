@@ -19,3 +19,5 @@ d) Apresentem os documentos obrigatoriamente exigidos fora do prazo que lhes sej
 e) Não compareçam à outorga do contrato ou à aceitação, no prazo legal, por motivos que lhes sejam imputáveis.
 
 5 - Os candidatos que se encontrem nas situações referidas no número anterior são retirados da lista unitária de ordenação final.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

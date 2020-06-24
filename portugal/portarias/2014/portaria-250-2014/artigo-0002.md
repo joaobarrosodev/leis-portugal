@@ -13,3 +13,5 @@ d) «Métodos de seleção» as técnicas específicas de avaliação da adequa�
 e) «Perfil de competências» o elenco de competências e dos comportamentos que estão diretamente associados ao posto de trabalho, identificados como os mais relevantes para um desempenho de qualidade, com base na análise da função e do contexto profissional em que a mesma se insere.
 
 f) «Posição remuneratória de referência», a posição remuneratória de determinada carreira e ou categoria que, havendo lugar à negociação do posicionamento remuneratório, o dirigente máximo do órgão ou serviço pondera vir a oferecer aos trabalhadores a recrutar, determinada em função das disponibilidades orçamentais, sem prejuízo da possibilidade de, fundamentadamente, poder vir a oferecer posição diferente, nos termos e com observância dos limites legalmente definidos, em especial no artigo 38.º da LTFP.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

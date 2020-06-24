@@ -4,7 +4,11 @@
 
 ### Capítulo I
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
 
 [Artigo 1.º — Objeto](artigo-0001.md)
 
@@ -18,6 +22,8 @@
 
 #### Secção II — Métodos de seleção
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 [Artigo 6.º — Métodos de seleção](artigo-0006.md)
 
 [Artigo 7.º — Avaliação curricular](artigo-0007.md)
@@ -30,11 +36,17 @@
 
 ### Capítulo II — Tramitação do procedimento concursal comum
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 #### Secção I — Publicitação do procedimento
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
 
 [Artigo 11.º — Publicitação do procedimento](artigo-0011.md)
 
 #### Secção II — Júri
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
 
 [Artigo 12.º — Designação do júri](artigo-0012.md)
 
@@ -48,6 +60,8 @@
 
 #### Secção III — Candidatura
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 [Artigo 17.º — Requisitos de admissão](artigo-0017.md)
 
 [Artigo 18.º — Prazo de candidatura](artigo-0018.md)
@@ -60,6 +74,8 @@
 
 #### Secção IV — Exclusão e notificação de candidatos
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 [Artigo 22.º — Exclusão e notificação](artigo-0022.md)
 
 [Artigo 23.º — Pronúncia dos interessados](artigo-0023.md)
@@ -67,6 +83,8 @@
 [Artigo 24.º — Início da utilização dos métodos de seleção](artigo-0024.md)
 
 #### Secção V — Resultados, ordenação final e recrutamento dos candidatos
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
 
 [Artigo 25.º — Publicitação dos resultados dos métodos de seleção](artigo-0025.md)
 
@@ -82,9 +100,13 @@
 
 #### Secção VI — Garantias
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 [Artigo 31.º — Impugnação administrativa](artigo-0031.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
 
 [Artigo 32.º — Restituição e destruição de documentos](artigo-0032.md)
 

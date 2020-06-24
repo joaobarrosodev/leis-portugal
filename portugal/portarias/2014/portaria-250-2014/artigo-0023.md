@@ -19,3 +19,5 @@ d) Da data da publicação do aviso na 2.ª série do Diário da República.
 5 - Findo o prazo referido no n.º 3 do presente artigo sem que tenha sido proferida deliberação, o júri justifica, por escrito, a razão excecional dessa omissão e tem-se por definitivamente adotado o projeto de deliberação.
 
 6 - Os candidatos excluídos são notificados nos termos do n.º 2 do artigo anterior.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

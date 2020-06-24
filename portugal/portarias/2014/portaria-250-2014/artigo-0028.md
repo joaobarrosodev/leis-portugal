@@ -11,3 +11,5 @@
 5 - A notificação referida no número anterior é efetuada pela forma prevista no n.º 2 do artigo 22.º
 
 6 - A lista unitária de ordenação final, após homologação, é publicada na 2.ª série do Diário da República, afixada em local visível e público das instalações da entidade empregadora pública e disponibilizada na sua página eletrónica.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

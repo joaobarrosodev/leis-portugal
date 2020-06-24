@@ -12,4 +12,6 @@
 
 6 - O disposto nos n.os 4 e 5 do presente artigo em nada compromete os critérios de avaliação e ponderação previamente estabelecidos pelo júri do procedimento, o qual continua a ser responsável por todas as operações desenvolvidas no âmbito do procedimento de recrutamento.
 
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 323/2016 - Diário da República n.º 241/2016, Série I de 2016-12-19](https://diariodarepublica.pt/dr/detalhe/portaria/323-2016-105387219), em vigor a partir de 2016-12-20

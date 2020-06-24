@@ -33,3 +33,5 @@ a) É obrigatória a sua notificação, a efetuar nos termos do disposto no n.º
 b) Não é exigível o preenchimento do formulário de candidatura e, aquando da candidatura ou no prazo suplementar a que se refere a alínea anterior, apenas é exigível a apresentação dos documentos indispensáveis à aplicação dos respetivos métodos de seleção, relegando-se para o momento da constituição da relação jurídica de emprego público, a que se refere a alínea b) do n.º 2 do artigo 17.º, a apresentação da restante documentação e ou comprovação da reunião dos requisitos legalmente exigidos.
 
 9 - A apresentação de documento falso determina a participação à entidade competente para efeitos de procedimento disciplinar e ou penal.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24

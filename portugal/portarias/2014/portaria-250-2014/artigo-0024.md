@@ -5,3 +5,5 @@
 2 - No mesmo prazo iniciam-se os procedimentos relativos à utilização dos métodos que não exijam a presença dos candidatos.
 
 3 - O júri deve iniciar a avaliação curricular dos candidatos admitidos ao procedimento no prazo máximo de 5 dias úteis após a data de afixação da respetiva lista, devendo a mesma ser concluída, em regra, no prazo máximo de 30 dias úteis.
+
+> Revogado pelo/a Artigo 37.º do/a [Portaria n.º 153/2020 - Diário da República n.º 120/2020, Série I de 2020-06-23](https://diariodarepublica.pt/dr/detalhe/portaria/153-2020-136365112), em vigor a partir de 2020-06-24
