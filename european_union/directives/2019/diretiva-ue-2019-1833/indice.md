@@ -10,22 +10,48 @@
 
 [Artigo 4.º](artigo-0004.md)
 
-## Notas
+[ANEXO](anexo/anexo.md)
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2019279PT.01005401-E0001) [JO L 262 de 17.10.2000, p. 21](http://publications.europa.eu/resource/oj/JOL_2000_262_R_TOC).
+## «ANEXO I
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2019279PT.01005401-E0002) Pilar Europeu dos Direitos Sociais, novembro de 2017, https://ec.europa.eu/commission/priorities/deeper-and-fairer-economic-and-monetary-union/european-pillar-social-rights_enhttps://ec.europa.eu/commission/priorities/deeper-and-fairer-economic-and-monetary-union/european-pillar-social-rights_pt
+### LISTA INDICATIVA DE ATIVIDADES PROFISSIONAIS
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2019279PT.01005401-E0003) SWD(2017) 10 final
+### (artigo 4.º, n.º 2)
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2019279PT.01005401-E0004) COM(2017) 12.
+[NOTA INTRODUTÓRIA](anexo/nota-introdutoria.md)
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2019279PT.01005401-E0005) Diretiva 2009/41/CE do Parlamento Europeu e do Conselho, de 6 de maio de 2009, relativa à utilização confinada de microrganismos geneticamente modificados ([JO L 125 de 21.5.2009, p. 75](http://publications.europa.eu/resource/oj/JOL_2009_125_R_TOC)).
+## «ANEXO III
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2019279PT.01005401-E0006) Comité Consultivo para a Segurança e a Saúde no Local de Trabalho, Documento 1718/2017.
+### CLASSIFICAÇÃO COMUNITÁRIA
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2019279PT.01005401-E0007) Comité Consultivo para a Segurança e a Saúde no Local de Trabalho, Documento 434/18.
+### (artigo 2.º, segundo parágrafo, e artigo 18.º)
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2019279PT.01005401-E0008) [JO C 369 de 17.12.2011, p. 14](http://publications.europa.eu/resource/oj/JOC_2011_369_R_TOC).
+[NOTAS INTRODUTÓRIAS](anexo/notas-introdutorias.md)
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/9ef3eab8-fbd2-11e9-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2019279PT.01005401-E0009) Diretiva 89/391/CEE do Conselho, de 12 de junho de 1989, relativa à aplicação de medidas destinadas a promover a melhoria da segurança e da saúde dos trabalhadores no trabalho ([JO L 183 de 29.6.1989, p. 1](http://publications.europa.eu/resource/oj/JOL_1989_183_R_TOC)).
+### BACTÉRIAS
+
+[e afins](anexo/e-afins.md)
+
+[VÍRUS ()](anexo/virus.md)
+
+[AGENTES DE DOENÇAS PRIÓNICAS](anexo/agentes-de-doencas-prionicas.md)
+
+[PARASITAS](anexo/parasitas.md)
+
+[FUNGOS](anexo/fungos.md)
+
+## «ANEXO V
+
+### RECOMENDAÇÕES RELATIVAS ÀS MEDIDAS E AOS NÍVEIS DE CONFINAMENTO
+
+### [artigo 15.º, n.º 3, e artigo 16.º, n.º 1, alíneas a) e b)]
+
+[NOTA INTRODUTÓRIA](anexo/nota-introdutoria-2.md)
+
+## «ANEXO VI
+
+### CONFINAMENTO PARA PROCESSOS INDUSTRIAIS
+
+### [artigo 4.º, n.º 1 e artigo 16.º, n.º 2, alínea a)]
+
+[NOTA INTRODUTÓRIA](anexo/nota-introdutoria-3.md)

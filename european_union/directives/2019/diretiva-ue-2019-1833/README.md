@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-10-31 | Diretiva (UE) 2019/1833 da Comissão de 24 de outubro de 2019 |
+| 2020-06-24 | DIRETIVA (UE) 2020/739 DA COMISSÃO de 3 de junho de 2020 |
