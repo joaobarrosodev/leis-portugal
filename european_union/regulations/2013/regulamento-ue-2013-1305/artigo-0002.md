@@ -6,7 +6,7 @@ Aplicam-se ainda as seguintes definições:
 
 a) "Programação", o processo de organização, de tomada de decisão e de atribuição dos recursos financeiros em várias etapas, com o envolvimento de parceiros, com vista a executar, numa base plurianual, a ação conjunta da União e dos Estados-Membros para a consecução das prioridades da União em matéria de desenvolvimento rural;
 
-b) "Região", uma unidade territorial correspondente ao nível 1 ou 2 da nomenclatura das unidades territoriais estatísticas (níveis 1 e 2 da NUTS), na aceção do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/9583f28a-6650-11e9-b6eb-01aa75ed71a1.0020.03/DOC_1#E0002));
+b) "Região", uma unidade territorial correspondente ao nível 1 ou 2 da nomenclatura das unidades territoriais estatísticas (níveis 1 e 2 da NUTS), na aceção do Regulamento (CE) n.º 1059/2003 do Parlamento Europeu e do Conselho ([^2^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#E0002));
 
 c) "Medida", um conjunto de operações que concorrem para a execução de uma ou mais das prioridades da União em matéria de desenvolvimento rural;
 
@@ -20,7 +20,7 @@ g) "Perdas económicas": quaisquer despesas suplementares efetuadas por um agric
 
 h) "Fenómeno climático adverso", condições climáticas que podem ser equiparadas a catástrofes naturais, como a geada, as tempestades e o granizo, o gelo, chuvas fortes ou seca severa;
 
-i) "Doenças dos animais", doenças mencionadas na lista de doenças dos animais estabelecida pela Organização Mundial da Saúde Animal ou no Anexo da Decisão 2009/470/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/9583f28a-6650-11e9-b6eb-01aa75ed71a1.0020.03/DOC_1#E0003));
+i) "Doenças dos animais", doenças mencionadas na lista de doenças dos animais estabelecida pela Organização Mundial da Saúde Animal ou no Anexo da Decisão 2009/470/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/91a9ac68-c5e5-11ea-b3a4-01aa75ed71a1.0020.03/DOC_1#E0003));
 
 j) "Incidente ambiental", uma ocorrência específica de poluição, contaminação ou degradação da qualidade do ambiente, que está relacionada com um acontecimento específico e de âmbito geográfico limitado; contudo, não abrange os riscos ambientais gerais não relacionados com um acontecimento específico, como as alterações climáticas ou a poluição atmosférica;
 

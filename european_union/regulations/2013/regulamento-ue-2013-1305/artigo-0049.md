@@ -4,7 +4,7 @@
 
 Em derrogação do primeiro parágrafo, em casos excecionais e devidamente justificados, em que não seja possível estabelecer critérios de seleção devido à natureza das operações em causa, a autoridade de gestão pode definir outro método de seleção, que dever ser descrito no programa de desenvolvimento rural após consulta do comité de acompanhamento.
 
-2. A autoridade do Estado-Membro responsável pela seleção das operações assegura que as operações, com exceção das executadas ao abrigo do artigo 18.º, n.º 1, alínea b), do artigo 24.º, n.º 1, alínea d), e dos artigos 28.º a 31.º, 33.º a 34.º e 36.º a 39.º-A, sejam selecionadas de acordo com os critérios de seleção referidos no n.º 1 e segundo um procedimento transparente e devidamente documentado.
+2. A autoridade do Estado-Membro responsável pela seleção das operações assegura que as operações, com exceção das operações ao abrigo do artigo 18.º, n.º 1, alínea b), do artigo 24.º, n.º 1, alínea d), dos artigos 28.º a 31.°, do artigo 33.º, do artigo 34.º e dos artigos 36.º a 39.°-B, são selecionadas de acordo com os critérios de seleção referidos no n.º 1 do presente artigo e segundo um procedimento transparente e devidamente documentado.
 
 3. Os beneficiários podem ser selecionados com base em convites à apresentação de propostas, segundo critérios de eficiência económica, social e ambiental.
 
