@@ -1,19 +1,38 @@
-###### Artigo 264.º — Redução do risco de crédito para posições de titularização sujeitas ao Método IRB
+###### Artigo 264.º — Tratamento das titularizações STS de acordo com o SEC-ERBA
 
-1. Sempre que os montantes das posições ponderadas pelo risco sejam calculados utilizando o Método Baseado em Notações, o valor da posição em risco ou o ponderador de risco de uma posição de titularização relativamente à qual tenha sido obtida a proteção de crédito pode ser alterado nos termos das disposições do Capítulo 4 aplicáveis ao cálculo dos montantes das posições ponderadas pelo risco a título do Capítulo 2.
+1. De acordo com o SEC-ERBA, o ponderador de risco para uma posição numa titularização STS é calculado nos termos do artigo 263.º, sob reserva das modificações estabelecidas no presente artigo.
 
-2. Em caso de proteção integral do crédito, se os montantes das posições ponderadas pelo risco forem calculados utilizando o Método da Fórmula Regulamentar, aplicam-se os seguintes requisitos:
+2.
 
-a) A instituição deve determinar o "ponderador de risco efetivo" da posição. Deve fazê-lo dividindo o montante da posição ponderada pelo risco da posição de titularização pelo valor da posição em risco da posição de titularização e multiplicando o resultado por 100;
+Tratando-se de posições em risco com avaliações de crédito de curto prazo, ou quando se puder inferir uma notação baseada numa avaliação de crédito de curto prazo nos termos do artigo 263.º, n.º 7, são aplicáveis os seguintes ponderadores de risco:
 
-b) Em caso de proteção real do crédito, calcula-se o montante da posição ponderada pelo risco da posição de titularização multiplicando o montante das posições em risco ajustadas pela proteção real da posição (E*), calculado nos termos do Capítulo 4 para o cálculo dos montantes das posições ponderadas pelo risco a título do Capítulo 2, assumindo que o montante da posição de titularização é E, pelo ponderador do risco efetivo;
+| Grau de qualidade de crédito | 1 | 2 | 3 | Todas as outras notações |
+| --- | --- | --- | --- | --- |
+| Ponderador de risco | 10 % | 30 % | 60 % | 1 250 % |
 
-c) Em caso de proteção pessoal do crédito, calcula-se o montante da posição ponderada pelo risco da posição de titularização multiplicando o montante da proteção ajustado por qualquer desfasamento entre moedas e por qualquer desfasamento entre prazos de vencimento (GA), nos termos do disposto no Capítulo 4, pelo ponderador do risco do prestador da proteção, e adicionando esse valor ao montante obtido pela multiplicação do montante da posição de titularização, menos GA, pelo ponderador do risco efetivo.
+3.
 
-3. Em caso de cobertura parcial, se os montantes das posições ponderadas pelo risco forem calculados utilizando o Método da Fórmula Regulamentar, aplicam-se os seguintes requisitos:
+Tratando-se de posições em risco com avaliações de crédito de longo prazo, ou quando se puder inferir uma notação baseada numa avaliação de crédito de longo prazo nos termos do artigo 263.º, n.º 7, os ponderadores de risco são determinados de acordo com o quadro 4, ajustados pelo prazo de vencimento da tranche (MT) nos termos do artigo 257.º e do artigo 263.º, n.º 4, e pela dimensão da tranche para as tranches não prioritárias, nos termos do artigo 263.º, n.º 5:
 
-a) Se a redução do risco de crédito abranger a posição de primeira perda ou as perdas numa base proporcional relativamente à posição de titularização, a instituição pode aplicar o disposto no n.º 2;
-
-b) Nos restantes casos, a instituição deve tratar a posição de titularização como duas ou mais posições, considerando-se a parte não coberta como a posição com a qualidade de crédito mais baixa. Para efeitos do cálculo do montante da posição ponderada pelo risco relativamente a essa posição, aplica-se o disposto no artigo 262.º sob reserva do ajustamento de T para e* em caso de proteção real do crédito, e para T-g no caso da proteção pessoal do crédito, em que e* representa o rácio entre E* e o montante nocional total do conjunto subjacente, E* representa o montante ajustado da posição em risco da posição de titularização, calculado nos termos do Capítulo 4, aplicáveis para efeitos do cálculo dos montantes das posições ponderadas pelo risco a título do Capítulo 2, assumindo-se que o montante da posição de titularização corresponde a E; e g representa o rácio entre o montante nominal da proteção de crédito, ajustado relativamente a qualquer desfasamento cambial ou de prazos de vencimento, nos termos do Capítulo 4, e a soma dos montantes das posições em risco das posições titularizadas. No caso da proteção pessoal de crédito, o ponderador de risco do prestador da proteção deve ser aplicado a essa parte da posição não abrangida pelo valor ajustado de T.
-
-4. Quando, no caso da proteção pessoal de crédito, as autoridades competentes tiverem autorizado a instituição a calcular os montantes das posições ponderadas pelo risco como uma posição em risco direta e comparável sobre o prestador da proteção, nos termos do Capítulo 3, o ponderador de risco g aplicável às posições em risco sobre o prestador da proteção de acordo com o artigo 235.º deve ser determinado como especificado no Capítulo 3.
+| Grau de qualidade do crédito | Tranche prioritária | Tranche não prioritária (pequena dimensão) |  |  |
+| --- | --- | --- | --- | --- |
+| Prazo de vencimento da tranche (MT) | Prazo de vencimento da tranche (MT) |  |  |  |
+| 1 ano | 5 anos | 1 ano | 5 anos |  |
+| 1 | 10 % | 10 % | 15 % | 40 % |
+| 2 | 10 % | 15 % | 15 % | 55 % |
+| 3 | 15 % | 20 % | 15 % | 70 % |
+| 4 | 15 % | 25 % | 25 % | 80 % |
+| 5 | 20 % | 30 % | 35 % | 95 % |
+| 6 | 30 % | 40 % | 60 % | 135 % |
+| 7 | 35 % | 40 % | 95 % | 170 % |
+| 8 | 45 % | 55 % | 150 % | 225 % |
+| 9 | 55 % | 65 % | 180 % | 255 % |
+| 10 | 70 % | 85 % | 270 % | 345 % |
+| 11 | 120 % | 135 % | 405 % | 500 % |
+| 12 | 135 % | 155 % | 535 % | 655 % |
+| 13 | 170 % | 195 % | 645 % | 740 % |
+| 14 | 225 % | 250 % | 810 % | 855 % |
+| 15 | 280 % | 305 % | 945 % | 945 % |
+| 16 | 340 % | 380 % | 1 015 % | 1 015 % |
+| 17 | 415 % | 455 % | 1 250 % | 1 250 % |
+| Todos os outros | 1 250 % | 1 250 % | 1 250 % | 1 250 % |

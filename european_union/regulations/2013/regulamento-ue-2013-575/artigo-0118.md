@@ -2,7 +2,7 @@
 
 É aplicado um ponderador de 0 % às posições em risco sobre as seguintes organizações internacionais:
 
-a) União;
+a) União Europeia e Comunidade Europeia da Energia Atómica;
 
 b) Fundo Monetário Internacional;
 

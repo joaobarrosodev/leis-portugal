@@ -1,18 +1,20 @@
 ###### Artigo 213.º — Requisitos comuns aplicáveis às garantias e aos derivados de crédito
 
-1. Sob reserva do artigo 214.º, n.º 1, a proteção de crédito resultante de uma garantia ou derivado de crédito pode ser considerada como proteção de crédito pessoal elegível se estiverem cumulativamente reunidas as seguintes condições:
+1.
+
+Sob reserva do artigo 214.º, n.º 1, a proteção de crédito resultante de uma garantia ou derivado de crédito pode ser considerada como proteção de crédito pessoal elegível se estiverem cumulativamente reunidas as seguintes condições:
 
 a) A proteção de crédito é direta;
 
 b) O âmbito da proteção de crédito está claramente definido e é inquestionável;
 
-c) O contrato de proteção de crédito não contém qualquer cláusula cujo cumprimento esteja fora do controlo direto do mutuante e que: i) permita ao prestador da proteção rescindir unilateralmente a proteção, ii) resulte num aumento do custo efetivo da proteção em consequência da deterioração da qualidade de crédito da posição em risco protegida, iii) possa impedir que o prestador da proteção seja obrigado a pagar em, tempo oportuno no caso de o devedor inicial não executar algum pagamento devido, ou quando o contrato de leasing tiver expirado para efeitos de reconhecimento do valor residual garantido nos termos do artigo 134.º, n.º 7, e do artigo 166.º, n.º 4, iv) possa permitir que o prazo de vida da proteção de crédito seja reduzido pelo prestador da proteção;
+c) O contrato de proteção de crédito não contém qualquer cláusula cujo cumprimento esteja fora do controlo direto do mutuante e que:
 
 i) permita ao prestador da proteção rescindir unilateralmente a proteção,
 
 ii) resulte num aumento do custo efetivo da proteção em consequência da deterioração da qualidade de crédito da posição em risco protegida,
 
-iii) possa impedir que o prestador da proteção seja obrigado a pagar em, tempo oportuno no caso de o devedor inicial não executar algum pagamento devido, ou quando o contrato de leasing tiver expirado para efeitos de reconhecimento do valor residual garantido nos termos do artigo 134.º, n.º 7, e do artigo 166.º, n.º 4,
+iii) possa impedir que o prestador da proteção seja obrigado a pagar em, tempo oportuno no caso de o devedor inicial não executar algum pagamento devido, ou quando o contrato de locação tiver expirado para efeitos de reconhecimento do valor residual garantido nos termos do artigo 134.º, n.º 7, e do artigo 166.º, n.º 4,
 
 iv) possa permitir que o prazo de vida da proteção de crédito seja reduzido pelo prestador da proteção;
 

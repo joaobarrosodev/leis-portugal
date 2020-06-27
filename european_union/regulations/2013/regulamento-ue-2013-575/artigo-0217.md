@@ -1,8 +1,10 @@
 ###### Artigo 217.º — Requisitos para a aplicação do tratamento previsto no artigo 153.º, n.º 3
 
-1. Para ser elegível para o tratamento previsto no artigo 153.º, n.º 3, a proteção de crédito resultante de uma garantia ou de um derivado de crédito deve preencher as seguintes condições:
+1.
 
-a) A obrigação subjacente é uma das seguintes posições em risco: i) uma posição em risco sobre uma empresa, a que se refere o artigo 147.º, excluindo as empresas de seguros e de resseguros; ii) uma posição em risco sobre uma administração regional, autoridade local ou entidade do setor público que não seja tratada como uma posição em risco sobre uma administração central ou um banco central nos termos do artigo 147.º; iii) uma posição em risco sobre uma PME, classificada como posição em risco sobre a carteira de retalho nos termos do artigo 147.º, n.º 5;
+Para ser elegível para o tratamento previsto no artigo 153.º, n.º 3, a proteção de crédito resultante de uma garantia ou de um derivado de crédito deve preencher as seguintes condições:
+
+a) A obrigação subjacente é uma das seguintes posições em risco:
 
 i) uma posição em risco sobre uma empresa, a que se refere o artigo 147.º, excluindo as empresas de seguros e de resseguros;
 
@@ -12,13 +14,13 @@ iii) uma posição em risco sobre uma PME, classificada como posição em risco 
 
 b) Os devedores subjacentes não podem ser membros do mesmo grupo que o prestador da proteção;
 
-c) A posição em risco está coberta por um dos seguintes instrumentos: i) derivados de crédito pessoais com um único titular ou garantias com um único titular, ii) derivados de crédito do tipo "primeiro incumprimento" (first-to-default) baseados num cabaz, iii) derivados de crédito do tipo ‧n-ésimo incumprimento‧ (nth-to-default) baseados num cabaz;
+c) A posição em risco está coberta por um dos seguintes instrumentos:
 
 i) derivados de crédito pessoais com um único titular ou garantias com um único titular,
 
 ii) derivados de crédito do tipo "primeiro incumprimento" (first-to-default) baseados num cabaz,
 
-iii) derivados de crédito do tipo ‧n-ésimo incumprimento‧ (nth-to-default) baseados num cabaz;
+iii) derivados de crédito do tipo 'n-ésimo incumprimento' (nth-to-default) baseados num cabaz;
 
 d) A proteção de crédito satisfaz os requisitos estabelecidos nos artigos 213.º, 215.º e 216.º, consoante aplicável;
 

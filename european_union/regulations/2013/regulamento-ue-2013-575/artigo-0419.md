@@ -2,7 +2,9 @@
 
 1. A EBA avalia a disponibilidade, para as instituições, dos ativos líquidos a que se refere o artigo 416.º, n.º 1, alínea b), nas moedas que sejam relevantes para as instituições estabelecidas na União.
 
-2. Se as necessidades de ativos líquidos justificadas à luz do requisito enunciado no artigo 412.º forem superiores à disponibilidade desses ativos numa determinada moeda, aplica(m)-se uma ou mais das derrogações seguintes:
+2.
+
+Se as necessidades de ativos líquidos justificadas à luz do requisito enunciado no artigo 412.º forem superiores à disponibilidade desses ativos numa determinada moeda, aplica(m)-se uma ou mais das derrogações seguintes:
 
 a) Em derrogação do artigo 417.º, alínea f), a denominação dos ativos líquidos pode ser inconsistente com a distribuição por moeda das saídas de liquidez após a dedução das entradas.
 
@@ -18,6 +20,6 @@ São conferidas à Comissão competências para adotar as normas técnicas de ex
 
 5. A EBA elabora projetos de normas técnicas de regulamentação para especificar as derrogações a que se refere o n.º 2, incluindo as condições da sua aplicação.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 31 de março de 2014.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de dezembro de 2019.
 
-É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

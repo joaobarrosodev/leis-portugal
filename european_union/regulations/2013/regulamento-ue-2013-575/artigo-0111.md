@@ -1,6 +1,8 @@
 ###### Artigo 111.º — Valor da posição em risco
 
-1. O valor da posição em risco de um elemento do ativo corresponde ao seu valor contabilístico remanescente após a aplicação dos ajustamentos para risco específico de crédito, de ajustamentos de valor adicionais nos termos dos artigos 34.º e 110.º e de outras reduções de fundos próprios, relacionadas com o elemento do ativo. O valor da posição em risco de um elemento extrapatrimonial enumerado no Anexo I corresponde à percentagem do respetivo valor nominal deduzido dos ajustamentos para risco específico de crédito:
+1.
+
+O valor da posição em risco de um elemento do ativo corresponde ao seu valor contabilístico remanescente após a aplicação dos ajustamentos para risco específico de crédito nos termos do artigo 110.º, dos ajustamentos de valor adicionais nos termos dos artigos 34.º e 105.º, dos montantes deduzidos nos termos do artigo 36.º, n.º 1, alínea m), e de outras reduções de fundos próprios, relacionadas com o elemento do ativo. O valor da posição em risco de um elemento extrapatrimonial enumerado no anexo I corresponde à seguinte percentagem do respetivo valor nominal, após redução dos ajustamentos para risco específico de crédito e dos montantes deduzidos nos termos do artigo 36.º, n.º 1, alínea m):
 
 a) 100 %, se se tratar de um elemento de risco elevado,
 

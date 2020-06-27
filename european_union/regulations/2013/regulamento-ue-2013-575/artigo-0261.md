@@ -1,35 +1,57 @@
-###### Artigo 261.º — Método Baseado em Notações
+###### Artigo 261.º — Cálculo dos montantes das posições ponderadas pelo risco de acordo com o Método Padrão (SEC-SA)
 
-1. No âmbito do Método Baseado em Notações, as instituições calculam o montante das posições ponderadas pelo risco numa titularização ou retitularização objeto de notação aplicando o ponderador de risco relevante ao valor das posições em risco e multiplicando o resultado por 1,06.
+1.
 
-O ponderador de risco relevante é o definido no Quadro 4, ao qual está associada a avaliação de crédito da posição em risco nos termos da Secção 4.
+De acordo com o SEC-SA, o montante da posição ponderada pelo risco de uma posição numa titularização é calculado multiplicando o valor da posição em risco, calculado nos termos do artigo 248.º, pelo ponderador de risco aplicável determinado do seguinte modo, e sempre sujeito a um limite mínimo de 15 %:
 
-| Grau da qualidade de crédito | Posições de titularização | Posições de retitularização |  |  |  |  |
-| --- | --- | --- | --- | --- | --- | --- |
-| Avaliações de crédito que não sejam avaliações de crédito a curto prazo | Avaliações de crédito a curto prazo | A | B | C | D | E |
-| 1 | 1 | 7 % | 12 % | 20 % | 20 % | 30 % |
-| 2 |  | 8 % | 15 % | 25 % | 25 % | 40 % |
-| 3 |  | 10 % | 18 % | 35 % | 35 % | 50 % |
-| 4 | 2 | 12 % | 20 % | 40 % | 65 % |  |
-| 5 |  | 20 % | 35 % | 60 % | 100 % |  |
-| 6 |  | 35 % | 50 % | 100 % | 150 % |  |
-| 7 | 3 | 60 % | 75 % | 150 % | 225 % |  |
-| 8 |  | 100 % | 200 % | 350 % |  |  |
-| 9 |  | 250 % | 300 % | 500 % |  |  |
-| 10 |  | 425 % | 500 % | 650 % |  |  |
-| 11 |  | 650 % | 750 % | 850 % |  |  |
-| Todas as outras e sem notação | 1 250 % |  |  |  |  |  |
+RW = 1 250 % quando D ≤ KA
 
-Os ponderadores da coluna C do Quadro 4 devem aplicar-se quando a posição de titularização não foi uma posição de retitularização e quando o número efetivo de posições em risco titularizadas for inferior a seis.
+quando A ≥ KA
 
-Em relação às posições de titularização remanescentes que não são posições de retitularização, devem ser aplicados os ponderadores constantes na coluna B, a menos que a posição esteja incluída na tranche com prioridade mais elevada de uma titularização, caso em que devem ser aplicados os ponderadores da coluna A.
+quando A < KA < D
 
-Em relação às posições de retitularização, devem ser aplicados os ponderadores constantes na coluna E, a menos que a posição esteja incluída na tranche com prioridade mais elevada de uma retitularização e que nenhuma das posições em risco subjacentes seja ela própria uma posição de retitularização, caso em que devem ser aplicados os ponderadores da coluna D.
+em que:
 
-Ao determinar se uma tranche se encontra no grau hierárquico mais elevado, não é necessário ter em conta os montantes devidos ao abrigo de contratos derivados sobre taxas de juro ou divisas, comissões devidas ou outros pagamentos análogos.
+D é o ponto de desconexão determinado nos termos do artigo 256.º;
 
-Ao calcular o número efetivo de posições em risco titularizadas, as posições múltiplas relativamente a um único devedor devem ser tratadas como uma única posição em risco. O número efetivo de posições em risco é calculado do seguinte modo:
+A é o ponto de conexão determinado nos termos do artigo 256.º;
 
-em que EADi representa a soma dos valores de todas as posições em risco relativamente ao devedor de ordem i. Caso esteja disponível a proporção da carteira associada à posição em risco mais elevada, C1, a instituição pode calcular N como 1/C1.
+KA é um parâmetro calculado nos termos do n.º 2;
 
-2. A redução do risco de crédito das posições de titularização pode ser reconhecida nos termos do artigo 264.º, n.^os^ 1 e 4, sob reserva das condições previstas no artigo 247.º.
+em que:
+
+| a | = | – (1/(p · KA)) |
+| --- | --- | --- |
+
+| u | = | D – KA |
+| --- | --- | --- |
+
+| l | = | max (A – KA; 0) |
+| --- | --- | --- |
+
+| p | = | 1 para uma posição em risco numa titularização que não seja uma posição em risco numa retitularização |
+| --- | --- | --- |
+
+2.
+
+Para efeitos do n.º 1, KA é calculado do seguinte modo:
+
+em que:
+
+KSA é o requisito de capital do conjunto subjacente, na aceção do artigo 255.º;
+
+W = rácio entre:
+
+a) A soma do montante nominal das posições em risco subjacentes em situação de incumprimento, e
+
+b) A soma do montante nominal de todas as posições em risco subjacentes.
+
+Para esse efeito, entende-se por posição em risco em situação de incumprimento uma posição em risco subjacente que: i) está em situação de atraso de pagamento há pelo menos 90 dias; ii) é objeto de um processo de falência ou insolvência; iii) é objeto de um procedimento de execução ou similar; ou iv) está em situação de incumprimento nos termos da documentação relativa à titularização.
+
+Caso uma instituição não conheça a situação em termos de atrasos de pagamento de 5 % ou menos das posições em risco subjacentes no conjunto, pode utilizar o SEC-SA sob reserva do seguinte ajustamento no cálculo de KA:
+
+Caso uma instituição não conheça a situação em termos de atrasos de pagamento de mais de 5 % das posições em risco subjacentes no conjunto, a posição na titularização tem de ser sujeita a uma ponderação de risco de 1 250 %.
+
+3. Caso uma instituição detenha uma posição de titularização sob a forma de derivado para cobertura dos riscos de mercado, incluindo os riscos de taxas de juro ou cambiais, pode atribuir a esse derivado um ponderador de risco inferido equivalente ao ponderador de risco da posição de referência calculado nos termos do presente artigo.
+
+Para efeitos do presente número, a posição de referência é a posição com um grau de prioridade idêntico, em todos os aspetos, ao do derivado, ou, na ausência de tal posição de prioridade idêntica, a posição imediatamente subordinada ao derivado.

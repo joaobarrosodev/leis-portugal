@@ -2,7 +2,9 @@
 
 1. Os instrumentos de fundos próprios emitidos por sociedades mútuas, sociedades cooperativas, instituições de poupança e instituições similares só podem ser considerados instrumentos de fundos próprios principais de nível 1 se estiverem preenchidas as condições estabelecidas no artigo 28.º com as alterações que resultam da aplicação do presente artigo.
 
-2. Devem estar reunidas as seguintes condições no que respeita ao reembolso dos instrumentos de capital:
+2.
+
+Devem estar reunidas as seguintes condições no que respeita ao reembolso dos instrumentos de capital:
 
 a) Exceto se tal for proibido no direito nacional aplicável, a instituição pode recusar o reembolso dos instrumentos;
 
@@ -24,6 +26,6 @@ b) Os instrumentos são de qualquer modo considerados instrumentos de fundos pr�
 
 6. A EBA elabora projetos de normas técnicas de regulamentação para especificar a natureza das limitações de reembolso necessárias quando a recusa de reembolso de instrumentos dos fundos próprios por parte da instituição for proibida no direito nacional aplicável.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 1 de Fevereiro de 2015.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de julho de 2013.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

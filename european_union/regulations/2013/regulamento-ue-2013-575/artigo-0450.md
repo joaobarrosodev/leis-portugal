@@ -1,6 +1,8 @@
 ###### Artigo 450.º — Política de remuneração
 
-1. As instituições divulgam pelo menos as informações a seguir indicadas relativamente às respetivas políticas e práticas de remuneração aplicáveis às categorias de pessoal cujas atividades profissionais tenham um impacto significativo no respetivo perfil de risco:
+1.
+
+As instituições divulgam pelo menos as informações a seguir indicadas relativamente às respetivas políticas e práticas de remuneração aplicáveis às categorias de pessoal cujas atividades profissionais tenham um impacto significativo no respetivo perfil de risco:
 
 a) Informações relativas ao processo de tomada de decisão utilizado na definição da política de remuneração, bem como o número de reuniões realizadas pelo órgão principal que controla a remuneração durante o exercício, incluindo, se for caso disso, informações acerca do mandato e da composição do comité de remuneração, os nomes dos consultores externos cujos serviços foram utilizados para determinar a política de remuneração e o papel das partes interessadas relevantes;
 
@@ -16,7 +18,7 @@ f) Os principais parâmetros e fundamentos dos sistemas de prémios anuais e dos
 
 g) Dados quantitativos agregados sobre as remunerações, discriminados por área de atividade;
 
-h) Dados quantitativos agregados sobre as remunerações, discriminados pela direção de topo e pelos membros do pessoal cujas ações tenham um impacto significativo no perfil de risco da instituição, indicando o seguinte: i) montantes de remuneração do exercício financeiro, divididos entre remunerações fixas e variáveis e o número de beneficiários, ii) montantes e formas de remuneração variável, repartidos em remuneração pecuniária, ações, instrumentos indexados a ações e outras formas de remuneração, iii) montantes de remuneração diferida por pagar, repartidos entre direitos adquiridos e não adquiridos, iv) montantes de remuneração diferida concedidos durante o exercício financeiro, pagos e objeto de reduções resultantes de ajustamentos em função do desempenho, v) novos subsídios por contratação e indemnizações por cessação de funções pagos durante o exercício financeiro, e número de beneficiários desses pagamentos, vi) montantes das indemnizações por cessação de funções concedidas durante o exercício financeiro, número de beneficiários e montante mais elevado pago a um só beneficiário.
+h) Dados quantitativos agregados sobre as remunerações, discriminados pela direção de topo e pelos membros do pessoal cujas ações tenham um impacto significativo no perfil de risco da instituição, indicando o seguinte:
 
 i) montantes de remuneração do exercício financeiro, divididos entre remunerações fixas e variáveis e o número de beneficiários,
 

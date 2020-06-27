@@ -12,7 +12,7 @@ d) O acordo de empréstimo deve incluir uma descrição pormenorizada da cauçã
 
 e) As instituições devem documentar devidamente, nas suas políticas de crédito e procedimentos internos disponíveis para análise, os tipos de garantias de natureza real que aceitam e as políticas e práticas que seguem no que diz respeito ao montante adequado de cada tipo de caução em relação ao montante da posição em risco;
 
-f) As políticas de crédito das instituições no que respeita à estrutura das operações devem ter em conta o seguinte: i) requisitos apropriados das cauções em relação ao montante da posição em risco, ii) possibilidade de liquidar prontamente as cauções, iii) possibilidade de estabelecer um preço ou valor de mercado de forma objetiva, iv) frequência com que o valor pode ser prontamente obtido, nomeadamente por apreciação ou avaliação profissional, v) volatilidade ou proxy da volatilidade do valor da caução.
+f) As políticas de crédito das instituições no que respeita à estrutura das operações devem ter em conta o seguinte:
 
 i) requisitos apropriados das cauções em relação ao montante da posição em risco,
 

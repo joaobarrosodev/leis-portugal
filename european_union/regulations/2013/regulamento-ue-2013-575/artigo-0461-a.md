@@ -1,0 +1,5 @@
+###### Artigo 461.º-A — Método padrão alternativo para risco de mercado
+
+Para efeitos dos requisitos de reporte definidos no artigo 430.º-B, n.º 1, a Comissão fica habilitada a adotar atos delegados nos termos do artigo 462.º no que diz respeito a alterar o presente regulamento efetuando ajustamentos técnicos nos artigos 325.º-E, 325.º-G a 325.º-J, 325.º-P, 325.º-Q, 325.º-AE, 325.º-AK, 325.º-AM, 325.º-AP a 325.º-AT, 325.º-AV, 325.º-AX, e a especificar o ponderador de risco do escalão 11 do quadro 4 do artigo 325.º-AH e os ponderadores de risco das obrigações cobertas emitidas por instituições de crédito de países terceiros nos termos do artigo 325.º-AH, e a correlação das obrigações cobertas emitidas por instituições de crédito de países terceiros nos termos do artigo 325.º-AJ do método padrão alternativo definido na parte III, título IV, capítulo 1-A, tendo em conta a evolução das normas de regulamentação internacionais.
+
+A Comissão adota o ato delegado a que se refere o n.º 1 até 31 de dezembro de 2019.

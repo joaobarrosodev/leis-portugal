@@ -1,6 +1,8 @@
 ###### Artigo 197.º — Elegibilidade das cauções no âmbito de todas as metodologias e métodos
 
-1. As instituições podem utilizar os seguintes elementos como cauções elegíveis no âmbito de todas as metodologias e métodos:
+1.
+
+As instituições podem utilizar os seguintes elementos como cauções elegíveis no âmbito de todas as metodologias e métodos:
 
 a) Depósitos em numerário junto da instituição mutuante ou instrumentos equiparados a numerário detidos pela mesma;
 
@@ -16,9 +18,11 @@ f) Títulos de capital ou obrigações convertíveis incluídos num índice prin
 
 g) Ouro;
 
-h) Posições de titularização que não sejam posições de retitularização e que sejam objeto de uma avaliação de crédito externa por parte de uma ECAI que a EBA determinou estar associada ao grau 3 ou superior da qualidade de crédito, segundo as regras relativas à ponderação das posições de titularização nos termos do método especificado no Capítulo 5, Secção 3, Subsecção 3.
+h) Posições de titularização que não sejam posições de retitularização e que sejam objeto de um ponderador de risco de 100 % ou inferior, nos termos dos artigos 261.º a 264.º.
 
-2. Para efeitos do n.º 1, alínea b), os ‧títulos de dívida emitidos por administrações centrais ou bancos centrais‧ incluem cumulativamente:
+2.
+
+Para efeitos do n.º 1, alínea b), os 'títulos de dívida emitidos por administrações centrais ou bancos centrais' incluem cumulativamente:
 
 a) Títulos de dívida emitidos por administrações regionais ou autoridades locais em relação às quais as posições em risco são tratadas como posições sobre a administração central de cuja jurisdição dependem nos termos do artigo 115.º, n.º 2;
 
@@ -28,7 +32,9 @@ c) Títulos de dívida emitidos por bancos multilaterais de desenvolvimento aos 
 
 d) Títulos de dívida emitidos por organizações internacionais às quais é aplicada uma ponderação de risco de 0 % nos termos do artigo 118.º.
 
-3. Para efeitos do n.º 1, alínea c), os ‧títulos de dívida emitidos por instituições‧ incluem cumulativamente:
+3.
+
+Para efeitos do n.º 1, alínea c), os 'títulos de dívida emitidos por instituições' incluem cumulativamente:
 
 a) Títulos de dívida emitidos pelas administrações regionais ou autoridades locais que não sejam os títulos de dívida a que se refere o n.º 2, alínea a);
 
@@ -36,7 +42,9 @@ b) Títulos de dívida emitidos por entidades do setor público em relação às
 
 c) Títulos de dívida emitidos por bancos multilaterais de desenvolvimento distintos daqueles aos quais é aplicada uma ponderação de risco de 0 % nos termos do artigo 117.º, n.º 2.
 
-4. As instituições podem utilizar como caução elegível títulos de dívida emitidos por outras instituições e que não sejam objeto de uma avaliação de crédito por parte de uma ECAI, desde que esses títulos de dívida satisfaçam cumulativamente os seguintes critérios:
+4.
+
+As instituições podem utilizar como caução elegível títulos de dívida emitidos por outras instituições e que não sejam objeto de uma avaliação de crédito por parte de uma ECAI, desde que esses títulos de dívida satisfaçam cumulativamente os seguintes critérios:
 
 a) Estão cotados numa bolsa reconhecida;
 
@@ -48,11 +56,13 @@ d) A instituição mutuante não dispõe de informação que indique que a emiss
 
 e) A liquidez de mercado do instrumento é suficiente para esses fins.
 
-5. As instituições podem utilizar ações ou unidades de participação em OIC como cauções elegíveis quando estiverem cumulativamente preenchidas as seguintes condições:
+5.
+
+As instituições podem utilizar ações ou unidades de participação em OIC como cauções elegíveis quando estiverem cumulativamente preenchidas as seguintes condições:
 
 a) As unidades ou ações têm uma cotação pública diária;
 
-b) Os OIC estão limitados, em matéria de investimento, a instrumentos elegíveis para reconhecimento nos termos dos n.^os^ 1 e 2;
+b) Os OIC estão limitados, em matéria de investimento, a instrumentos elegíveis para reconhecimento nos termos dos n.ºs 1 e 4;
 
 c) Os OIC satisfazem as condições estabelecidas no artigo 132.º, n.º 3.
 
@@ -72,7 +82,9 @@ b) Se o montante obtido nos termos da alínea a) for negativo, subtraem o valor 
 
 7. Relativamente ao n.º 1, alíneas b) a e), quando um título de dívida for objeto de duas avaliações de crédito por ECAI, as instituições aplicam a avaliação menos favorável. Se um título de dívida for objeto de mais de duas avaliações de crédito por ECAI, as instituições aplicam as duas avaliações mais favoráveis. Se as duas notações mais favoráveis forem diferentes, as instituições aplicam a menos favorável das duas.
 
-8. A ESMA elabora projetos de normas técnicas de execução para especificar:
+8.
+
+A ESMA elabora projetos de normas técnicas de execução para especificar:
 
 a) Os índices principais a que se referem o n.º 1, alínea f), do presente artigo, o artigo 198.º, n.º 1, alínea a), o artigo 224.º, n.^os^ 1 e 4, e o artigo 299.º, n.º 2, alínea e);
 

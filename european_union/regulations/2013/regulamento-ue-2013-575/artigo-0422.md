@@ -2,7 +2,9 @@
 
 1. As instituições multiplicam por 0 % os passivos decorrentes das suas próprias despesas de exploração.
 
-2. As instituições multiplicam os passivos decorrentes de operações de empréstimo caucionadas e de operações associadas ao mercado de capitais, tal como definidas no artigo 192.º, ponto 3, por:
+2.
+
+As instituições multiplicam os passivos decorrentes de operações de empréstimo caucionadas e de operações associadas ao mercado de capitais, tal como definidas no artigo 192.º, ponto 3, por:
 
 a) 0 % até ao valor dos ativos líquidos nos termos do artigo 418.º, se estiverem garantidos por ativos suscetíveis de serem considerados ativos líquidos nos termos do artigo 416.º;
 
@@ -14,7 +16,9 @@ d) 25 % se estiverem garantidos por ativos que não sejam suscetíveis de ser co
 
 e) 0 % caso o mutuante seja um banco central.
 
-3. As instituições multiplicam os passivos decorrentes de depósitos que tenham de ser mantidos:
+3.
+
+As instituições multiplicam os passivos decorrentes de depósitos que tenham de ser mantidos:
 
 a) Pelo depositante a fim de obter serviços de compensação, custódia, ou gestão de tesouraria, ou outros serviços equivalentes da instituição;
 
@@ -38,9 +42,11 @@ Na pendência de uma definição uniforme de relação operacional estável, a q
 
 7. As instituições reportam separadamente outros passivos não abrangidos pelos n.^os^ 1 a 5.
 
-8. As autoridades competentes podem autorizar a aplicação de uma percentagem menor de saídas, numa base casuística, aos passivos a que se refere o n.º 7, quando estiverem cumulativamente reunidas as seguintes condições:
+8.
 
-a) O depositante: i) é uma instituição-mãe ou uma filial da instituição ou outra filial da mesma instituição-mãe, ii) está ligado à instituição por uma relação na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE, iii) é uma instituição abrangida pelo mesmo regime de proteção institucional que reúne os requisitos do artigo 113.º, n.º 7, iv) é a instituição central ou um membro de uma rede conforme com o artigo 400º, n.º 2, alínea d);
+As autoridades competentes podem autorizar a aplicação de uma percentagem menor de saídas, numa base casuística, aos passivos a que se refere o n.º 7, quando estiverem cumulativamente reunidas as seguintes condições:
+
+a) O depositante:
 
 i) é uma instituição-mãe ou uma filial da instituição ou outra filial da mesma instituição-mãe,
 

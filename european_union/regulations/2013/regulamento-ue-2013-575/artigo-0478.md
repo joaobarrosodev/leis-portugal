@@ -1,6 +1,8 @@
 ###### Artigo 478.º — Percentagens aplicáveis às deduções aos elementos de fundos próprios principais de nível 1, fundos próprios adicionais de nível 1 e fundos próprios de nível 2
 
-1. A percentagem aplicável para efeitos do artigo 468.º, n.º 4, do artigo 469.º, n.º 1, alíneas a) e c), do artigo 474.º, alínea a), e do artigo 476.º, alínea a), situa-se dentro dos seguintes intervalos:
+1.
+
+A percentagem aplicável para efeitos do artigo 468.º, n.º 4, do artigo 469.º, n.º 1, alíneas a) e c), do artigo 474.º, alínea a), e do artigo 476.º, alínea a), situa-se dentro dos seguintes intervalos:
 
 a) 20 % a 100 % entre 1 de janeiro de 2014 e 31 de dezembro de 2014;
 
@@ -10,29 +12,33 @@ c) 60 % a 100 % entre 1 de janeiro de 2016 e 31 de dezembro de 2016;
 
 d) 80 % a 100 % entre 1 de janeiro de 2017 e 31 de dezembro de 2017.
 
-2. Em derrogação do n.º 1, relativamente aos elementos a que se refere o artigo 36.º, n.º 1, alínea c), existentes antes de …, a percentagem aplicável para efeitos do artigo 469.º, n.º 1, alínea c), situa-se dentro dos seguintes intervalos:
+2.
 
-a) 0 % a 100 % entre 1 de janeiro de 2014 e 2 de janeiro de 2015;
+Em derrogação do n.º 1, relativamente aos elementos a que se refere o artigo 36.º, n.º 1, alínea c), existentes antes de 1 de janeiro de 2014, a percentagem aplicável para efeitos do artigo 469.º, n.º 1, alínea c), situa-se dentro dos seguintes intervalos:
 
-b) 10 % a 100 % entre 2 de janeiro de 2015 e 2 de janeiro de 2016;
+a) 0 % a 100 % entre 1 de janeiro de 2014 e 31 de dezembro de 2014;
 
-c) 20 % a 100 % entre 2 de janeiro de 2016 e 2 de janeiro de 2017;
+b) 10 % a 100 % entre 1 de janeiro de 2015 e 31 de dezembro de 2015;
 
-d) 30 % a 100 % entre 2 de janeiro de 2017 e 2 de janeiro de2018;
+c) 20 % a 100 % entre 1 de janeiro de 2016 e 31 de dezembro de 2016;
 
-e) 40 % a 100 % entre 2 de janeiro de2018 e 2 de janeiro de2019;
+d) 30 % a 100 % entre 1 de janeiro de 2017 e 31 de dezembro de 2017;
 
-f) 50 % a 100 % entre 2 de janeiro de2019 e 2 de janeiro de2020;
+e) 40 % a 100 % entre 1 de janeiro de 2018 e 31 de dezembro de 2018;
 
-g) 60 % a 100 % entre 2 de janeiro de2020 e 2 de janeiro de2021;
+f) 50 % a 100 % entre 1 de janeiro de 2019 e 31 de dezembro de 2019;
 
-h) 70 % a 100 % entre 2 de janeiro de2021 e 2 de janeiro de2022;
+g) 60 % a 100 % entre 1 de janeiro de 2020 e 31 de dezembro de 2020;
 
-i) 80 % a 100 % entre 2 de janeiro de2022 e 2 de janeiro de2023;
+h) 70 % a 100 % entre 1 de janeiro de 2021 e 31 de dezembro de 2021;
 
-j) 90 % a 100 % entre 2 de janeiro de2023 e 2 de janeiro de2024.
+i) 80 % a 100 % entre 1 de janeiro de 2022 e 31 de dezembro de 2022;
 
-3. As autoridades competentes determinam e publicam uma percentagem aplicável no âmbito dos intervalos especificados nos n.^os^ 1 e 2 para cada uma das seguintes deduções:
+j) 90 % a 100 % entre 1 de janeiro de 2023 e 31 de dezembro de 2023.
+
+3.
+
+As autoridades competentes determinam e publicam uma percentagem aplicável no âmbito dos intervalos especificados nos n.^os^ 1 e 2 para cada uma das seguintes deduções:
 
 a) Cada uma das deduções exigidas por força do artigo 36.º, n.º 1, alíneas a) a h), excluindo os ativos por impostos diferidos que dependam de rendibilidade futura e decorram de diferenças temporárias,
 

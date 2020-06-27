@@ -1,0 +1,3 @@
+###### Artigo 500.º-C — Exclusão dos excessos a partir do cálculo do fator adicional da verificação a posteriori tendo em conta a pandemia COVID-19
+
+Em derrogação do artigo 366.º, n.º 3, as autoridades competentes podem, em circunstâncias excecionais e em casos individuais, autorizar as instituições a excluir do cálculo do fator adicional estabelecido no artigo 366.º, n.º 3, os excessos comprovados pela verificação *a posteriori* efetuada pela instituição sobre variações hipotéticas ou variações reais, desde que esses excessos não resultem de deficiências no modelo interno e desde que tenham ocorrido entre 1 de janeiro de 2020 e 31 de dezembro de 2021.

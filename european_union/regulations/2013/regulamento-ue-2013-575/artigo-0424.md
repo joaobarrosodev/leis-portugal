@@ -4,7 +4,9 @@
 
 2. O montante máximo que pode ser levantado de facilidades de crédito autorizadas e não utilizadas e de facilidades de liquidez autorizadas e não utilizadas, nos 30 dias subsequentes, é multiplicado por 5 % se as mesmas forem elegíveis para a classe de risco sobre a carteira de retalho nos termos do Método Padrão ou do Método IRB para risco de crédito.
 
-3. O montante máximo que pode ser levantado de facilidades de crédito autorizadas e não utilizadas e de facilidades de liquidez autorizadas e não utilizadas, nos 30 dias subsequentes, é multiplicado por 10 % se estas satisfizerem as seguintes condições:
+3.
+
+O montante máximo que pode ser levantado de facilidades de crédito autorizadas e não utilizadas e de facilidades de liquidez autorizadas e não utilizadas, nos 30 dias subsequentes, é multiplicado por 10 % se estas satisfizerem as seguintes condições:
 
 a) Não são elegíveis para a classe de risco sobre a carteira de retalho nos termos do Método Padrão ou do Método IRB para risco de crédito;
 
@@ -14,7 +16,9 @@ c) Não foram dadas para substituir o financiamento do cliente em situações em
 
 4. O montante autorizado de uma facilidade de liquidez disponibilizada a uma EOET com o objetivo de permitir que essa EOET adquira ativos distintos dos valores mobiliários de clientes que não sejam clientes financeiros é multiplicado por 10 % na medida em que exceda o montante dos ativos já adquiridos a clientes e caso o montante máximo que pode ser levantado esteja contratualmente limitado ao montante dos ativos já adquiridos.
 
-5. As instituições reportam o montante máximo que pode ser levantado de outras facilidades de crédito autorizadas e não utilizadas e de facilidades de liquidez autorizadas e não utilizadas, nos 30 dias subsequentes. Este requisito aplica-se, em particular, nos seguintes casos:
+5.
+
+As instituições reportam o montante máximo que pode ser levantado de outras facilidades de crédito autorizadas e não utilizadas e de facilidades de liquidez autorizadas e não utilizadas, nos 30 dias subsequentes. Este requisito aplica-se, em particular, nos seguintes casos:
 
 a) Facilidades de liquidez que a instituição concedeu a EOET, que não aquelas a que se refere o n.º 3, alínea b);
 
@@ -24,4 +28,4 @@ c) Facilidades alargadas a instituições de crédito;
 
 d) Facilidades alargadas a instituições financeiras e a empresas de investimento.
 
-6. Em derrogação ao n.º 5, as instituições constituídas e patrocinadas pelo menos por uma administração central ou regional de um Estado-Membro podem também aplicar os tratamentos previstos nos n.^os^ 2 e 3 às facilidades de crédito e de liquidez concedidas a instituições com o único propósito de, direta ou indiretamente, financiar empréstimos de fomento elegíveis para as classes de risco referidas nesses números. Em derrogação ao artigo 425.º, n.º 2, alínea d), caso esses empréstimos de fomento sejam prorrogados através de outra instituição, na qualidade de intermediária (empréstimos "pass through"), as instituições podem aplicar uma entrada e saída simétricas. Esses empréstimos de fomento são disponibilizados apenas a pessoas que não sejam clientes financeiros e atuem de forma não competitiva e sem fins lucrativos, a fim de promover objetivos de ordem pública da União e/ou da administração central ou regional desse Estado-Membro. Só é possível recorrer a essas facilidades na sequência de um pedido de empréstimo de fomento que se possa razoavelmente prever e até ao montante desse pedido, associado ao subsequente reporte sobre a utilização dos fundos desembolsados.
+6. Em derrogação ao n.º 5, as instituições constituídas e patrocinadas pelo menos por uma administração central ou regional de um Estado-Membro podem também aplicar os tratamentos previstos nos n.^os^ 2 e 3 às facilidades de crédito e de liquidez concedidas a instituições com o único propósito de, direta ou indiretamente, financiar empréstimos de fomento elegíveis para as classes de risco referidas nesses números. [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) Em derrogação ao artigo 425.º, n.º 2, alínea g), caso esses empréstimos de fomento sejam prorrogados**◄** através de outra instituição, na qualidade de intermediária (empréstimos "pass through"), as instituições podem aplicar uma entrada e saída simétricas. Esses empréstimos de fomento são disponibilizados apenas a pessoas que não sejam clientes financeiros e atuem de forma não competitiva e sem fins lucrativos, a fim de promover objetivos de ordem pública da União e/ou da administração central ou regional desse Estado-Membro. Só é possível recorrer a essas facilidades na sequência de um pedido de empréstimo de fomento que se possa razoavelmente prever e até ao montante desse pedido, associado ao subsequente reporte sobre a utilização dos fundos desembolsados.

@@ -2,15 +2,17 @@
 
 1. O Estado-Membro designa a autoridade encarregada da aplicação do presente artigo. Essa autoridade é a autoridade competente ou a autoridade designada.
 
-2. Caso a autoridade determinada de acordo com o n.º 1 identifique alterações na intensidade dos riscos macroprudenciais ou sistémicos do sistema financeiro suscetíveis de terem consequências negativas graves para o sistema financeiro e a economia real de um determinado Estado-Membro, e para as quais medidas nacionais mais rigorosas constituam, no entender dessa autoridade, a melhor resposta, esta notifica do facto o Parlamento Europeu, o Conselho, a Comissão, o ESRB e a EBA e apresenta provas quantitativas ou qualitativas relevantes da totalidade dos seguintes elementos:
+2.
+
+Caso a autoridade determinada de acordo com o n.º 1 identifique alterações na intensidade dos riscos macroprudenciais ou sistémicos do sistema financeiro suscetíveis de terem consequências negativas graves para o sistema financeiro e a economia real de um determinado Estado-Membro, e para as quais medidas nacionais mais rigorosas constituam, no entender dessa autoridade, a melhor resposta, esta notifica do facto o Parlamento Europeu, o Conselho, a Comissão, o ESRB e a EBA e apresenta provas quantitativas ou qualitativas relevantes da totalidade dos seguintes elementos:
 
 a) As alterações na intensidade dos riscos macroprudenciais ou sistémicos;
 
-b Os motivos pelos quais essas alterações podem constituir uma ameaça para a estabilidade financeira a nível nacional;
+b) Os motivos pelos quais essas alterações podem constituir uma ameaça para a estabilidade financeira a nível nacional;
 
 c) A justificação das razões pelas quais os artigos 124.º e 164.º do presente regulamento e os artigos 101.º, 103.º, 104.º, 105.º, 133.º e 136.º da Diretiva 2013/36/UE não podem fazer face de modo adequado aos riscos macroprudenciais ou sistémicos identificados, tendo em conta a eficácia relativa dessas medidas;
 
-d) Projetos de medidas nacionais para as instituições autorizadas a nível nacional, ou um subconjunto dessas instituições, destinadas a atenuar as alterações na intensidade do risco e relativas: i) ao nível de fundos próprios estabelecido no artigo 92.º, ii) aos requisitos aplicáveis aos grandes riscos estabelecidos no artigo 392.º e nos artigos 395.º a 403.º, iii) aos requisitos de divulgação pública estabelecidos nos artigos 431.º a 455.º, iv) ao nível da reserva de conservação de fundos próprios prevista no artigo 129.º da Diretiva 2013/36/UE v) aos requisitos de liquidez previstos na Parte VI, vi) aos ponderadores de risco para bolhas especulativas em ativos no setor dos imóveis destinados à habitação e dos imóveis para fins comerciais,; ou vii) às posições em risco dentro do setor financeiro;
+d) Projetos de medidas nacionais para as instituições autorizadas a nível nacional, ou um subconjunto dessas instituições, destinadas a atenuar as alterações na intensidade do risco e relativas:
 
 i) ao nível de fundos próprios estabelecido no artigo 92.º,
 

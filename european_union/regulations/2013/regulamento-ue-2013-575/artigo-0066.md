@@ -8,4 +8,6 @@ b) Os instrumentos de fundos próprios de nível 2 de entidades do setor finance
 
 c) O montante aplicável, determinado nos termos do artigo 67.º, dos instrumentos de fundos próprios de nível 2 de entidades do setor financeiro detidos direta, indireta e sinteticamente, caso a instituição não tenha um investimento significativo nessas entidades;
 
-d) Os instrumentos de fundos próprios de nível 2 de entidades do setor financeiro detidos direta, indireta e sinteticamente por parte da instituição,, caso a instituição tenha um investimento significativo nessas entidades, excluindo posições de tomada firme detidas durante um período igual ou inferior a cinco dias úteis.
+d) Os instrumentos de fundos próprios de nível 2 de entidades do setor financeiro detidos direta, indireta e sinteticamente por parte da instituição,, caso a instituição tenha um investimento significativo nessas entidades, excluindo posições de tomada firme detidas durante um período igual ou inferior a cinco dias úteis;
+
+e) O montante dos elementos que seja necessário deduzir aos elementos de passivos elegíveis, nos termos do artigo 72.º-E, que exceda os elementos de passivos elegíveis da instituição.

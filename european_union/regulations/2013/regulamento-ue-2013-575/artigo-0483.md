@@ -1,6 +1,8 @@
 ###### Artigo 483.º — Salvaguarda de direitos adquiridos em instrumentos de auxílio estatal
 
-1. Em derrogação dos artigos 26.º a 29.º, 51.º, 52.º, 62.º e 63.º, entre 1 de janeiro de 2014 e 31 de dezembro de 2017, o presente artigo é aplicável aos instrumentos e elementos de fundos próprios se estiverem preenchidas as seguintes condições:
+1.
+
+Em derrogação dos artigos 26.º a 29.º, 51.º, 52.º, 62.º e 63.º, entre 1 de janeiro de 2014 e 31 de dezembro de 2017, o presente artigo é aplicável aos instrumentos e elementos de fundos próprios se estiverem preenchidas as seguintes condições:
 
 a) Os instrumentos foram emitidos antes 1 de janeiro de 2014;
 
@@ -8,9 +10,11 @@ b) Os instrumentos foram emitidos no contexto de medidas de recapitalização po
 
 c) Os instrumentos foram considerados compatíveis com o mercado interno pela Comissão, por força do artigo 107.º do TFUE.
 
-d) No caso dos instrumentos subscritos tanto pelo Estado como por investidores privados, se houver um reembolso parcial dos instrumentos subscritos pelo Estado-Membro, uma parcela correspondente da parte subscrita pelos investidores privados beneficia da salvaguarda de direitos adquiridos de acordo com o artigo 484.º. Quando tiverem sido resgatados todos os instrumentos subscritos pelo Estado-Membro, os instrumentos remanescentes subscritos por investidores privados beneficiam da salvaguarda de direitos adquiridos de acordo com o artigo 484.º.
+No caso dos instrumentos subscritos tanto pelo Estado como por investidores privados, se houver um reembolso parcial dos instrumentos subscritos pelo Estado-Membro, uma parcela correspondente da parte subscrita pelos investidores privados beneficia da salvaguarda de direitos adquiridos de acordo com o artigo 484.º. Quando tiverem sido resgatados todos os instrumentos subscritos pelo Estado-Membro, os instrumentos remanescentes subscritos por investidores privados beneficiam da salvaguarda de direitos adquiridos de acordo com o artigo 484.º.
 
-2. Os instrumentos elegíveis nos termos das medidas nacionais de transposição do artigo 57.º, alínea a), da Diretiva 2006/48/CE são elegíveis como instrumentos de fundos principais de nível 1, mesmo que se verifique alguma das seguintes circunstâncias:
+2.
+
+Os instrumentos elegíveis nos termos das medidas nacionais de transposição do artigo 57.º, alínea a), da Diretiva 2006/48/CE são elegíveis como instrumentos de fundos principais de nível 1, mesmo que se verifique alguma das seguintes circunstâncias:
 
 a) As condições estabelecidas no artigo 28.º do presente regulamento não estão satisfeitas;
 

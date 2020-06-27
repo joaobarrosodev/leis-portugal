@@ -1,6 +1,8 @@
 ###### Artigo 181.º — Requisitos específicos aplicáveis às estimativas próprias de LGD
 
-1. Na quantificação dos parâmetros de risco a associar aos graus ou categorias de notação, as instituições devem respeitar os seguintes requisitos específicos no que se refere às estimativas próprias de LGD:
+1.
+
+Na quantificação dos parâmetros de risco a associar aos graus ou categorias de notação, as instituições devem respeitar os seguintes requisitos específicos no que se refere às estimativas próprias de LGD:
 
 a) As instituições devem estimar as LGD por grau ou categoria de linhas de crédito, com base nas LGD médias observadas por grau ou categoria, utilizando todos os incumprimentos registados nas diferentes fontes de dados (média ponderada pelo incumprimento);
 
@@ -22,7 +24,9 @@ i) Na medida em que sejam inscritas na sua demonstração de resultados, a insti
 
 j) Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, as estimativas de LGD devem basear-se em dados recolhidos ao longo de um período mínimo de cinco anos, aumentando um ano em cada ano após a implementação até atingir um mínimo de sete anos, relativamente a pelo menos uma fonte de dados. Se o período de observação disponível relativamente a uma fonte se referir a um período mais alargado e os dados correspondentes forem relevantes, é utilizado este período mais alargado.
 
-2. Para as posições em risco sobre a carteira de retalho, as instituições podem:
+2.
+
+Para as posições em risco sobre a carteira de retalho, as instituições podem:
 
 a) Calcular as estimativas de LGD a partir das perdas observadas e de estimativas adequadas de PD;
 
@@ -32,11 +36,13 @@ c) Para os montantes a receber adquiridos sobre a carteira de retalho, recorrer 
 
 Para as posições em risco sobre a carteira de retalho, as estimativas de LGD devem basear-se em dados recolhidos ao longo de um período mínimo de cinco anos. As instituições não têm de atribuir importância idêntica aos dados históricos se os dados mais recentes forem mais preditivos das taxas de perda. Sob reserva da autorização das autoridades competentes, ao aplicarem o Método IRB as instituições podem utilizar dados relevantes que cubram um período de dois anos, devendo esse período aumentar um ano todos os anos, até que os dados cubram um período de cinco anos.
 
-3. A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
+3.
+
+A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
 
 a) A natureza, severidade e duração da recessão económica a que se refere o n.º 1;
 
-b) As condições nas quais a autoridade competente pode autorizar a instituição, nos termos do n.º 3, a utilizar dados relevantes que abranjam um período de 2 anos, quando a instituição aplica o Método IRB.
+►C2 b) As condições nas quais a autoridade competente pode autorizar a instituição, nos termos do n.º 2, a utilizar dados relevantes**◄** que abranjam um período de 2 anos, quando a instituição aplica o Método IRB.
 
 A EBA apresenta à Comissão esses projetos de normas técnicas de regulamentação até 31 de dezembro de 2014.
 

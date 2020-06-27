@@ -1,6 +1,8 @@
 ###### Artigo 150.º — Condições de utilização parcial permanente
 
-1. Se as instituições tiverem obtido autorização prévia das autoridades competentes, as instituições autorizadas a utilizar o Método IRB no cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas em relação a uma ou mais classes de risco podem aplicar o Método Padrão para as seguintes posições em risco:
+1.
+
+Se as instituições tiverem obtido autorização prévia das autoridades competentes, as instituições autorizadas a utilizar o Método IRB no cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas em relação a uma ou mais classes de risco podem aplicar o Método Padrão para as seguintes posições em risco:
 
 a) Classe de risco estabelecida no artigo 147.º, n.º 2, alínea a), quando o número de contrapartes significativas for reduzido e quando a aplicação de um sistema de notação relativamente a essas contrapartes constituir um ónus excessivo para a instituição;
 
@@ -8,11 +10,11 @@ b) Classe de risco estabelecida no artigo 147.º, n.º 2, alínea b), quando o n
 
 c) Posições em risco em unidades de negócio não significativas, bem como classes de risco ou tipos de posições em risco irrelevantes em termos de dimensão e de aparente perfil de risco;
 
-d) Posições em risco sobre administrações centrais e bancos centrais dos Estados-Membros e respetivas administrações regionais, autoridades locais, órgãos administrativos e entidades do setor público, desde que: i) não exista qualquer diferença, em termos de risco, entre as posições em risco sobre essas administrações centrais e bancos centrais e as outras posições devido a disposições públicas específicas; e que ii) seja aplicado um ponderador de risco de 0 % às posições em risco sobre administrações centrais e bancos centrais, a título do artigo 114.º, n.^os^ 2, 4 ou 5;
+d) Posições em risco sobre administrações centrais e bancos centrais dos Estados-Membros e respetivas administrações regionais, autoridades locais, órgãos administrativos e entidades do setor público, desde que:
 
 i) não exista qualquer diferença, em termos de risco, entre as posições em risco sobre essas administrações centrais e bancos centrais e as outras posições devido a disposições públicas específicas; e que
 
-ii) seja aplicado um ponderador de risco de 0 % às posições em risco sobre administrações centrais e bancos centrais, a título do artigo 114.º, n.^os^ 2, 4 ou 5;
+(ii) seja aplicado um ponderador de risco de 0 % às posições em risco sobre administrações centrais e bancos centrais, ao abrigo do artigo 114.º, n.^os^ 2 ou 4;
 
 e) Posições em risco de uma instituição sobre uma contraparte que seja sua empresa-mãe, sua filial ou filial da sua empresa-mãe, desde que a contraparte seja uma instituição ou uma companhia financeira, uma companhia financeira mista, uma instituição financeira, uma sociedade de gestão de ativos ou uma empresa de serviços auxiliares sujeitas aos requisitos prudenciais adequados, ou uma empresa com a qual exista uma relação na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE;
 
@@ -28,7 +30,7 @@ j) Garantias estatais ou contragarantias do Estado a que se refere o artigo 215.
 
 As autoridades competentes autorizam a aplicação do Método Padrão às posições em risco sobre ações a que se referem as alíneas g) e h), do primeiro parágrafo, para as quais esse tratamento tenha sido autorizado noutros Estados-Membros. A EBA publica no seu sítio web e atualiza regularmente uma lista das posições em risco a que se referem essas alíneas, a serem determinadas pelo Método Padrão.
 
-2. Para efeitos do n.º 1, a classe de risco sobre ações de uma instituição é considerada significativa se o seu valor agregado, excluindo as posições em risco sobre ações incorridas ao abrigo dos programas legislativos a que se refere o n.º 1, alínea g), exceder em média, durante o ano anterior, 10 % dos fundos próprios da instituição. Quando essas posições em risco sobre ações forem inferiores a 10 participações individuais, o limiar é de 5 % dos fundos próprios da instituição.
+2. Para efeitos do n.º 1, a classe de risco sobre ações de uma instituição é considerada significativa se o seu valor agregado, [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) excluindo as posições em risco sobre ações incorridas ao abrigo dos programas legislativos a que se refere o n.º 1, alínea h),**◄** exceder em média, durante o ano anterior, 10 % dos fundos próprios da instituição. Quando essas posições em risco sobre ações forem inferiores a 10 participações individuais, o limiar é de 5 % dos fundos próprios da instituição.
 
 3. A EBA elabora projetos de normas técnicas de regulamentação para determinar as condições de aplicação do n.º 1, alíneas a), b) e c).
 

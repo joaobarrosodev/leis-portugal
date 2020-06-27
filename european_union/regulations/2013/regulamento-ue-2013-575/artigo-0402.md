@@ -1,10 +1,12 @@
 ###### Artigo 402.º — Posições em risco resultantes de empréstimos hipotecários
 
-1. Para o cálculo do valor dos riscos para efeitos do artigo 395.º, a instituição pode deduzir ao valor da posição em risco ou a qualquer parte da mesma plenamente garantida por bens imóveis nos termos do artigo 125.º, n.º 1, o montante dado em garantia do valor de mercado ou do valor do bem hipotecado em questão, mas não mais de 50 % do valor de mercado do imóvel ou 60 % do valor do bem hipotecado nos Estados-Membros que estabeleceram critérios rigorosos de avaliação do valor do bem hipotecado em disposições legais ou regulamentares, se estiverem preenchidas cumulativamente as seguintes condições:
+1.
+
+Para o cálculo do valor dos riscos para efeitos do artigo 395.º, a instituição pode deduzir ao valor da posição em risco ou a qualquer parte da mesma plenamente garantida por bens imóveis nos termos do artigo 125.º, n.º 1, o montante dado em garantia do valor de mercado ou do valor do bem hipotecado em questão, mas não mais de 50 % do valor de mercado do imóvel ou 60 % do valor do bem hipotecado nos Estados-Membros que estabeleceram critérios rigorosos de avaliação do valor do bem hipotecado em disposições legais ou regulamentares, se estiverem preenchidas cumulativamente as seguintes condições:
 
 a) As autoridades competentes do Estado-Membro não atribuíram um ponderador de risco superior a 35 % para as posições em risco ou quaisquer partes destas últimas garantidas por imóveis destinados à habitação, nos termos do artigo 124.º, n.º 2;
 
-b) A posição em risco ou parte desta última está plenamente garantida por i) hipotecas sobre imóveis destinados a habitação, ou por ii) um imóvel destinado a habitação numa operação de locação nos termos da qual o locador mantém a propriedade plena desse imóvel e o locatário ainda não exerceu a sua opção de compra,
+b) A posição em risco ou parte desta última está plenamente garantida por
 
 i) hipotecas sobre imóveis destinados a habitação, ou por
 
@@ -12,11 +14,13 @@ ii) um imóvel destinado a habitação numa operação de locação nos termos d
 
 c) Estão cumpridos os requisitos previstos no artigo 208.º e no artigo 229.º, n.º 1.
 
-2. Para o cálculo do valor dos riscos para efeitos do artigo 395.º, a instituição pode deduzir ao valor da posição em risco ou a qualquer parte da mesma plenamente garantida por bens imóveis nos termos do artigo 126.º, n.º 1, o montante dado em garantia do valor de mercado ou do valor do bem hipotecado em questão, mas não mais de 50 % do valor de mercado do imóvel ou 60 % do valor do bem hipotecado nos Estados-Membros que estabeleceram critérios rigorosos de avaliação do valor do bem hipotecado em disposições legais ou regulamentares, se estiverem cumulativamente preenchidas as seguintes condições:
+2.
+
+Para o cálculo do valor dos riscos para efeitos do artigo 395.º, a instituição pode deduzir ao valor da posição em risco ou a qualquer parte da mesma plenamente garantida por bens imóveis nos termos do artigo 126.º, n.º 1, o montante dado em garantia do valor de mercado ou do valor do bem hipotecado em questão, mas não mais de 50 % do valor de mercado do imóvel ou 60 % do valor do bem hipotecado nos Estados-Membros que estabeleceram critérios rigorosos de avaliação do valor do bem hipotecado em disposições legais ou regulamentares, se estiverem cumulativamente preenchidas as seguintes condições:
 
 a) As autoridades competentes do Estado-Membro não atribuíram um ponderador de risco superior a 50 % para as posições em risco ou partes destas garantidas por imóveis destinados à habitação nos termos do artigo 124.º, n.º 2;
 
-b) A posição em risco está plenamente garantida por: i) hipotecas sobre imóveis destinados a escritórios ou outras instalações comerciais, ou por ii) escritórios ou outras instalações comerciais e posições em risco relacionadas com operações de locação imobiliária;
+b) A posição em risco está plenamente garantida por:
 
 i) hipotecas sobre imóveis destinados a escritórios ou outras instalações comerciais, ou por
 
@@ -24,9 +28,11 @@ ii) escritórios ou outras instalações comerciais e posições em risco relaci
 
 c) Estão cumpridos os requisitos previstos no artigo 126.º, n.º 2, alínea a), no artigo 208.º e no artigo 229.º, n.º 1;
 
-d) Os imóveis comerciais estão completamente construídos.
+d) Os bens imóveis para fins comerciais estão completamente construídos.
 
-3. A instituição pode tratar uma posição em risco sobre uma contraparte que resulte de uma compra com acordo de revenda no âmbito da qual a instituição tenha adquirido da contraparte direitos hipotecários independentes não acessórios sobre bens imóveis de terceiros como uma série de posições em risco individuais sobre cada um desses terceiros, desde que estejam cumulativamente reunidas as seguintes condições:
+3.
+
+A instituição pode tratar uma posição em risco sobre uma contraparte que resulte de uma compra com acordo de revenda no âmbito da qual a instituição tenha adquirido da contraparte direitos hipotecários independentes não acessórios sobre bens imóveis de terceiros como uma série de posições em risco individuais sobre cada um desses terceiros, desde que estejam cumulativamente reunidas as seguintes condições:
 
 a) A contraparte é uma instituição;
 

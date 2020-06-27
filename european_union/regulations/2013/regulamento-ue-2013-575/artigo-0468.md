@@ -1,19 +1,37 @@
-###### Artigo 468.º — Ganhos não realizados avaliados ao justo valor
+###### Artigo 468.º — Tratamento temporário de ganhos e perdas não realizados avaliados ao justo valor através de outro rendimento integral tendo em conta a pandemia COVID-19
 
-1. Em derrogação do artigo 35.º, entre 1 de janeiro de 2014 e 31 de dezembro de 2017, as instituições excluem dos seus elementos de fundos próprios principais de nível 1 a percentagem aplicável de ganhos não realizados relacionados com ativos ou passivos avaliados ao justo valor e reportados no balanço, excluindo aqueles a que se refere o artigo 33.º, bem como todos os outros ganhos não realizados com exceção dos que estejam relacionados com propriedades de investimento reportados como parte da sua conta de ganhos e perdas. O montante residual resultante não é excluídos os elementos de fundos próprios principais de nível 1.
+1.
 
-2. Para efeitos do n.º 1, a percentagem aplicável é de 100 % entre 1 de janeiro de 2014 e 31 de dezembro de 2014, situando-se, após esta data, nos seguintes intervalos:
+Em derrogação do artigo 35.º, entre 1 de janeiro de 2020 e 31 de dezembro de 2022 («período de tratamento temporário»), as instituições podem excluir do cálculo dos seus elementos de fundos próprios principais de nível 1 o montante A, determinado de acordo com a fórmula seguinte:
 
-a) 60 % a 100 % entre 1 de janeiro de 2015 e 31 de dezembro de 2015;
+em que:
 
-b) 40 % a 100 % entre 1 de janeiro de 2016 e 31 de dezembro de 2016;
+| a | = | o montante dos ganhos e perdas não realizados acumulado desde 31 de dezembro de 2019 contabilizado como «Variação do justo valor dos instrumentos de dívida avaliados pelo justo valor através de outro rendimento integral» no balanço, correspondente a posições em risco sobre administrações centrais, sobre administrações regionais ou sobre autoridades locais a que se refere o artigo 115.º, n.º 2, e sobre entidades do setor público a que se refere o artigo 116.º, n.º 4, do presente regulamento, excluindo os ativos financeiros em imparidade de crédito na aceção do apêndice A do anexo do Regulamento (CE) n.º 1126/2008 da Comissão («anexo relativo à IFRS 9»); e |
+| --- | --- | --- |
 
-c) 20 % a 100 % entre 1 de janeiro de 2017 e 31 de dezembro de 2017.
+| f | = | fator aplicável a cada ano de referência durante o período de tratamento temporário, em conformidade com o n.º 2. |
+| --- | --- | --- |
 
-A partir de 1 de janeiro de 2015 se, por força do artigo 467.º, uma autoridade competente exigir que as instituições incluam no cálculo de fundos próprios principais de nível 1 100 % das suas perdas não realizadas avaliadas ao justo valor, a autoridade competentepode também autorizar que as instituições incluam nesse cálculo 100 % dos seus ganhos não realizados avaliados ao justo valor.
+2.
 
-A partir de 1 de janeiro de 2015 se, por força do artigo 467.º, uma autoridade competente exigir que as instituições incluam no cálculo de fundos próprios principais de nível 1, uma percentagem das suas perdas não realizadas avaliadas ao justo valor, não pode estabelecer uma percentagem aplicável de ganhos não realizados nos termos do n.º 2 do presente artigo que exceda a percentagem aplicável de perdas não realizadas estabelecida nos termos do artigo 467.º.
+As instituições aplicam os seguintes fatores f para calcular o montante A a que se refere o n.º 1:
 
-3. As autoridades competentes determinam e publicam a percentagem de ganhos não realizados aplicável no âmbito dos intervalos especificados no n.º 2, alíneas a) a c), que não é excluída dos fundos próprios principais de nível 1.
+a) 1 entre 1 de janeiro de 2020 e 31 de dezembro de 2020;
 
-4. Em derrogação do artigo 33.º, n.º 1, alínea c), entre 1 de janeiro de 2013 e 31 de dezembro de 2017, as instituições incluem nos seus fundos próprios a percentagem aplicável, tal como especificada no artigo 478.º, de ganhos e perdas avaliados ao justo valor provenientes dos derivados no passivo resultantes do risco de crédito da própria instituição.
+b) 0,7 entre 1 de janeiro de 2021 e 31 de dezembro de 2021;
+
+c) 0,4 entre 1 de janeiro de 2022 e 31 de dezembro de 2022.
+
+3. Caso uma instituição decida aplicar o tratamento temporário previsto no n.º 1, informa da sua decisão a autoridade competente pelo menos 45 dias antes da data de envio dos relatórios relativos à informação baseada nesse tratamento. Desde que obtenha autorização prévia da autoridade competente, a instituição pode reverter a sua decisão inicial uma vez, durante o período de tratamento temporário. As instituições divulgam publicamente se aplicam esse tratamento.
+
+4.
+
+Caso uma instituição exclua dos seus fundos próprios principais de nível 1 um montante de perdas não realizadas em conformidade com o n.º 1 do presente artigo, recalcula todos os requisitos previstos no presente regulamento e na Diretiva 2013/36/UE que sejam calculados utilizando qualquer um dos seguintes elementos:
+
+a) O montante dos ativos por impostos diferidos que é deduzido aos elementos de fundos próprios principais de nível 1 nos termos do artigo 36.º, n.º 1, alínea c), ou ponderado pelo risco nos termos do artigo 48.º, n.º 4;
+
+b) O montante dos ajustamentos para risco específico de crédito.
+
+Ao recalcular o requisito pertinente, a instituição não tem em conta os efeitos que as provisões para perdas de crédito esperadas relativas a posições em risco sobre administrações centrais, administrações regionais ou autoridades locais a que se refere o artigo 115.º, n.º 2, do presente regulamento e sobre entidades do setor público a que se refere o artigo 116.º, n.º 4, do presente regulamento, excluindo os ativos financeiros em imparidade de crédito na aceção do apêndice A do anexo relativo à IFRS 9, têm nesses elementos.
+
+5. Durante os períodos estabelecidos no n.º 2 do presente artigo, além de divulgarem as informações exigidas na parte VIII, as instituições que tenham decidido aplicar o tratamento temporário previsto no n.º 1 do presente artigo divulgam os montantes dos fundos próprios, dos fundos próprios principais de nível 1 e dos fundos próprios de nível 1, o rácio de fundos próprios totais, o rácio de fundos próprios principais de nível 1, o rácio de fundos próprios de nível 1 e o rácio de alavancagem que teriam no caso de não aplicarem esse tratamento.

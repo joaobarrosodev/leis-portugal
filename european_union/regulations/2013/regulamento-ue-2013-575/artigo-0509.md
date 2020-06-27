@@ -6,7 +6,9 @@ O relatório a que se refere o primeiro parágrafo deve ter na devida conta a ev
 
 É dada oportunidade ao Parlamento Europeu e ao Conselho para se pronunciarem sobre o relatório a que se refere o primeiro parágrafo.
 
-2. No seu relatório, a EBA avalia especialmente os seguintes aspetos:
+2.
+
+No seu relatório, a EBA avalia especialmente os seguintes aspetos:
 
 a) Instauração de mecanismos que restrinjam o valor das entradas de liquidez, especialmente no intuito de determinar um limite máximo de entradas adequado e as condições da sua aplicação, tendo em conta os diferentes modelos de negócio, incluindo o financiamento pass through, a cessão financeira (factoring), a locação (leasing), as obrigações cobertas, as hipotecas, a emissão de obrigações cobertas, bem como a medida em que esse limite máximo deverá ser alterado ou eliminado por forma a atender às especificidades do financiamento especializado;
 
@@ -68,11 +70,13 @@ h) Prazo de vencimento residual;
 
 i) Rácio de rotação mínimo
 
-5. Até 31 de janeiro de 2014, a EBA, apresenta adicionalmente um relatório sobre:
+5.
+
+Até 31 de janeiro de 2014, a EBA, apresenta adicionalmente um relatório sobre:
 
 a) As definições uniformes de liquidez e qualidade de crédito elevada e extremamente elevada;
 
-b) As possíveis consequências não deliberadas da definição de ativos líquidos na condução do funcionamento da política monetária e em que grau: i) uma lista de ativos líquidos desvinculada da lista de ativos elegíveis de bancos centrais pode incentivar as instituições a apresentar ativos elegíveis que não estejam incluídos na definição de ativos líquidos em operações de refinanciamento, ii) a regulamentação da liquidez pode desincentivar as instituições a conceder ou contrair empréstimos no mercado monetário não garantido e até que ponto isto pode levar ao questionamento do objetivo da EONIA na implementação da política monetária, iii) a introdução do requisito de cobertura de liquidez pode tornar mais difícil para os bancos centrais a garantia da estabilidade dos preços através da utilização dos quadros e instrumentos existentes de política monetária.
+b) As possíveis consequências não deliberadas da definição de ativos líquidos na condução do funcionamento da política monetária e em que grau:
 
 i) uma lista de ativos líquidos desvinculada da lista de ativos elegíveis de bancos centrais pode incentivar as instituições a apresentar ativos elegíveis que não estejam incluídos na definição de ativos líquidos em operações de refinanciamento,
 

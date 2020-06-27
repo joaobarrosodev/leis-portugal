@@ -1,57 +1,35 @@
-###### Artigo 243.º — Titularização tradicional
+###### Artigo 243.º — Critérios aplicáveis às titularizações STS elegíveis para tratamento diferenciado em termos de capital
 
-1. A instituição cedente numa operação de titularização tradicional pode excluir as posições em risco titularizadas do cálculo dos montantes das posições ponderadas pelo risco e dos montantes das perdas esperadas se estiver preenchida uma das seguintes condições:
+1.
 
-a) Considera-se que uma parte significativa do risco de crédito associado às posições em risco titularizadas foi transferida para terceiros;
+As posições num programa ABCP ou operação ABCP que sejam elegíveis como posições numa titularização STS são elegíveis para o tratamento estabelecido nos artigos 260.º, 262.º e 264.º caso sejam cumpridos os seguintes requisitos:
 
-b) A instituição cedente aplica uma ponderação de risco de 1 250 % a todas as posições de titularização que detém no quadro da operação de titularização ou deduz essas posições de titularização dos elementos de fundos próprios principais de nível 1, nos termos do artigo 36.º, n.º 1, alínea k).
+a) As posições em risco subjacentes reúnem, no momento da sua inclusão no programa ABCP, tanto quanto é do conhecimento do cedente ou do mutuante inicial, as condições necessárias para lhes ser atribuída, de acordo com o Método Padrão e tendo em conta todas as reduções de risco de crédito elegíveis, um ponderador de risco igual ou inferior a 75 %, considerando as posições individualmente, no caso das posições em risco sobre a carteira de retalho, ou de 100 %, para as restantes posições em risco; e
 
-2. Considera-se que ocorreu uma transferência significativa do risco de crédito nos seguintes casos:
+b) O valor agregado de todas as posições em risco sobre um único devedor no âmbito de um programa ABCP não excede 2 % do valor agregado de todas as posições em risco no âmbito do programa ABCP no momento em que as posições em risco foram adicionadas a esse programa. Para efeitos deste cálculo, os empréstimos ou locações a um grupo de clientes ligados entre si, tanto quanto é do conhecimento do patrocinador, são considerados posições em risco sobre um único devedor.
 
-a) Os montantes das posições ponderadas pelo risco das posições de titularização intermédias (mezzanine) detidas pela instituição cedente no quadro da operação de titularização não excedem 50 % dos montantes das posições ponderadas pelo risco de todas as posições de titularização intermédias envolvidas na titularização;
+No caso de contas a receber comerciais, a alínea b), primeiro parágrafo não se aplica caso o risco de crédito dessas contas esteja totalmente coberto pela proteção de crédito elegível nos termos do capítulo 4, desde que, nesse caso, o prestador da proteção seja uma instituição, uma empresa de seguros ou uma empresa de resseguros. Para efeitos da aplicação do presente parágrafo, para determinar se as contas a receber comerciais estão totalmente cobertas e se o limite de concentração foi atingido, é exclusivamente utilizada a parte remanescente dessas contas após tomada em consideração do efeito de qualquer desconto no preço de compra e da garantia excedentária.
 
-b) Nos casos em que uma determinada operação de titularização não envolva qualquer posição de titularização intermédia e o cedente consiga demonstrar que o valor das posições de titularização que estariam sujeitas a uma dedução dos fundos próprios principais de nível 1 ou a uma ponderação de risco de 1 250 % é substancialmente superior a uma estimativa razoável das perdas esperadas das posições titularizadas, a instituição cedente não detém mais de 20 % dos valores em risco das posições de titularização que seriam objeto da dedução do s fundos próprios principais de nível 1 ou da ponderação de risco de 1 250 %;
+No caso dos valores residuais de locação titularizados, a alínea b), primeiro parágrafo não se aplica caso esses valores não estejam expostos ao risco de refinanciamento ou de revenda devido a um compromisso com força executiva, assumido por terceiros elegíveis nos termos do artigo 201.º, n.º 1, no sentido de recomprar ou refinanciar a posição em risco por um montante predeterminado.
 
-Quando a possível redução nos montantes das posições ponderadas pelo risco, que a instituição cedente iria conseguir através da titularização, não for justificada por uma transferência comensurável do risco de crédito para terceiros, as autoridades competentes podem decidir, numa base casuística, que não ocorreu uma transferência significativa de risco de crédito para terceiros.
+Em derrogação da alínea a) do primeiro parágrafo, caso uma instituição aplique o artigo 248.º, n.º 3, ou tenha obtido autorização para aplicar o Método de Avaliação Interna nos termos do artigo 265.º, o ponderador de risco que essa instituição atribuiria a uma facilidade de liquidez que cubra integralmente o ABCP emitido no âmbito do programa é igual ou inferior a 100 %.
 
-3. Para efeitos do n.º 2, entende-se por posições de titularização intermédias as posições de titularização às quais se aplica uma ponderação de risco inferior a 1 250 % e que têm um grau hierárquico inferior ao grau hierárquico mais elevado da titularização, bem como ao grau de todas as outras posições de titularização envolvidas na titularização às quais seja atribuído um dos seguintes graus nos termos da Secção 4:
+2.
 
-a) No caso de uma posição de titularização abrangida pela Secção 3, Subsecção 3, o grau 1 da qualidade de crédito;
+As posições numa titularização, distinta de um programa ABCP ou operação ABCP, que sejam elegíveis como posições numa titularização STS são elegíveis para o tratamento estabelecido nos artigos 260.º, 262.º e 264.º caso sejam cumpridos os seguintes requisitos:
 
-b) No caso de uma posição de titularização abrangida pela Secção 3, Subsecção 4, o grau 1 ou 2 da qualidade de crédito.
+a) No momento da inclusão na titularização, o valor agregado de todas as posições em risco sobre um único devedor no conjunto não excede 2 % dos valores das posições em risco dos valores agregados pendentes do conjunto de posições em risco subjacentes. Para efeitos deste cálculo, consideram-se posições em risco sobre um único devedor os empréstimos ou locações a um grupo de clientes ligados entre si.
 
-4. Em alternativa aos n.^os^ 2 e 3, as autoridades competentes concedem autorização para que uma instituição cedente considere ter ocorrido uma transferência significativa do risco de crédito se a instituição cedente puder demonstrar, em todos os casos de titularização, que a redução dos requisitos de fundos próprios que obtém através da titularização é justificada por uma transferência comensurável do risco de crédito para terceiros.
+b) No momento da sua inclusão na titularização, as posições em risco subjacentes reúnem as condições necessárias para lhes ser atribuída, de acordo com o Método Padrão e tendo em conta uma eventual redução do risco de crédito elegível, um ponderador de risco igual ou inferior a:
 
-Essa autorização só é concedida caso a instituição reúna cumulativamente as seguintes condições:
+i) 40 % com base numa média ponderada do valor das posições em risco da carteira, caso as posições em risco sejam empréstimos garantidos por hipotecas sobre imóveis destinados à habitação ou empréstimos à habitação totalmente garantidos, a que se refere o artigo 129.º, n.º 1, alínea e);
 
-a) A instituição dispõe de políticas e metodologias adequadamente sensíveis ao risco para avaliar as transferências de riscos;
+ii) 50 % com base numa posição em risco individual, caso a posição em risco seja um empréstimo garantido por uma hipoteca sobre imóveis com fins comerciais;
 
-b) A instituição reconheceu igualmente a transferência de risco de crédito para terceiros em cada caso na sua gestão interna dos riscos e na afetação do capital interno.
+iii) 75 % com base numa posição em risco individual, caso a posição em risco seja uma posição em risco sobre a carteira de retalho;
 
-5. Além dos requisitos previstos nos n.^os^ 1 a 4, consoante aplicável, devem estar cumulativamente preenchidas as seguintes condições:
+iv) para as restantes posições em risco, 100 % com base numa posição em risco individual;
 
-a) A documentação relativa à titularização reflete a substância económica da operação;
+c) Caso seja aplicável a alínea b), subalíneas i) e ii), os empréstimos garantidos por direitos com grau de prioridade inferior sobre um determinado ativo só são incluídos na titularização se todos os empréstimos garantidos por direitos com grau de prioridade superior sobre esse ativo forem igualmente incluídos na titularização;
 
-b) As posições em risco titularizadas ficam fora do controlo da instituição cedente e dos seus credores, nomeadamente em caso de falência ou de insolvência, devendo essa situação ser confirmada por parecer jurídico, devidamente fundamentado, emitido por entidade qualificada para o efeito;
-
-c) Os títulos emitidos não constituem obrigações de pagamento da instituição cedente;
-
-d) A instituição cedente não mantém um controlo efetivo, direto ou indireto, sobre as posições em risco transferidas. Considera-se que a instituição cedente mantém um controlo efetivo sobre as posições em risco transferidas se dispuser do direito de readquirir ao cessionário as posições em risco anteriormente transferidas a fim de poder retirar benefícios das mesmas, ou se estiver obrigada a reassumir o risco transferido. A manutenção, pela instituição cedente, dos direitos ou obrigações ligados à administração das posições em risco transferidas não constitui, por si só, controlo indireto de tais as posições;
-
-e) A documentação da titularização preenche cumulativamente as seguintes condições: i) não contém cláusulas que, salvo no caso de cláusulas de amortização antecipada, exijam que as posições na titularização sejam reforçadas pela instituição cedente, incluindo, sem que tal constitua uma limitação, a alteração dos riscos de crédito subjacentes ou o aumento do rendimento a pagar aos investidores em resposta à deterioração da qualidade de crédito das posições em risco titularizadas, ii) não contém cláusulas que aumentem a remuneração a pagar aos detentores de posições na titularização em resposta a uma deterioração da qualidade de crédito do conjunto subjacente, iii) indica claramente, quando aplicável, que qualquer compra ou recompra de posições de titularização pelo cedente ou pelo patrocinador para além das suas obrigações contratuais é excecional e só pode ser efetuada nas condições normais do mercado;
-
-i) não contém cláusulas que, salvo no caso de cláusulas de amortização antecipada, exijam que as posições na titularização sejam reforçadas pela instituição cedente, incluindo, sem que tal constitua uma limitação, a alteração dos riscos de crédito subjacentes ou o aumento do rendimento a pagar aos investidores em resposta à deterioração da qualidade de crédito das posições em risco titularizadas,
-
-ii) não contém cláusulas que aumentem a remuneração a pagar aos detentores de posições na titularização em resposta a uma deterioração da qualidade de crédito do conjunto subjacente,
-
-iii) indica claramente, quando aplicável, que qualquer compra ou recompra de posições de titularização pelo cedente ou pelo patrocinador para além das suas obrigações contratuais é excecional e só pode ser efetuada nas condições normais do mercado;
-
-f) Quando existir uma opção de recompra de posições em risco residuais, essa opção preenche também as seguintes condições: i) pode ser exercida numa base discricionária por parte da instituição cedente, ii) só pode ser exercida quando estiver por amortizar um valor igual ou inferior a 10 % do valor inicial das posições em risco titularizadas, iii) não está estruturada de modo a evitar a afetação de perdas a posições de melhoria do risco de crédito ou a outras posições detidas pelos investidores, nem a assegurar de outra forma uma melhoria do risco de crédito.
-
-i) pode ser exercida numa base discricionária por parte da instituição cedente,
-
-ii) só pode ser exercida quando estiver por amortizar um valor igual ou inferior a 10 % do valor inicial das posições em risco titularizadas,
-
-iii) não está estruturada de modo a evitar a afetação de perdas a posições de melhoria do risco de crédito ou a outras posições detidas pelos investidores, nem a assegurar de outra forma uma melhoria do risco de crédito.
-
-6. As autoridades competentes mantêm a EBA informada sobre os casos específicos, referidos no n.º 2, em que a possível redução dos montantes das posições ponderadas pelo risco não é justificada por uma transferência comensurável de risco de crédito para terceiros, bem como sobre a utilização que as instituições fazem do n.º 4. A EBA deve exercer um controlo sobre o conjunto de práticas nesta área e, nos termos do artigo 16.º do Regulamento (UE) n.º 1093/2010, elaborar orientações. A EBA revê a implementação dessas orientações pelos Estados-Membros e aconselha a Comissão, até 31 de dezembro de 2017, sobre a necessidade de uma norma técnica vinculativa.
+d) Caso seja aplicável a alínea b), subalínea i) do presente número, nenhum empréstimo no conjunto de posições em risco subjacentes pode ter um rácio entre valor do empréstimo e valor do ativo dado em garantia superior a 100 % no momento da inclusão na titularização, medido nos termos do artigo 129.º, n.º 1, alínea d), subalínea i), e do artigo 229.º, n.º 1.

@@ -1,6 +1,8 @@
 ###### Artigo 8.º — Derrogação da aplicação de requisitos de liquidez em base individual
 
-1. As autoridades competentes podem dispensar, no todo ou em parte, da aplicação da Parte VI uma instituição e todas ou algumas das suas filiais na União e proceder à respetiva supervisão como um subgrupo de liquidez único, desde que satisfaçam cumulativamente as seguintes condições:
+1.
+
+As autoridades competentes podem dispensar, no todo ou em parte, da aplicação da Parte VI uma instituição e todas ou algumas das suas filiais na União e proceder à respetiva supervisão como um subgrupo de liquidez único, desde que satisfaçam cumulativamente as seguintes condições:
 
 a) A instituição-mãe em base consolidada ou uma instituição filial em base subconsolidada cumpre as obrigações previstas na Parte VI;
 
@@ -14,7 +16,9 @@ Até 1 de janeiro de 2014, a Comissão apresenta ao Parlamento Europeu e ao Cons
 
 2. As autoridades competentes podem dispensar, no todo ou em parte, da aplicação da Parte VI a instituição e todas ou algumas das suas filiais caso todas as instituições do subgrupo de liquidez único estejam autorizadas no mesmo Estado-Membro e desde que estejam preenchidas as condições do n.º 1.
 
-3. Caso as instituições do subgrupo de liquidez único estejam autorizadas em vários Estados-Membros, o n.º 1 só é aplicado depois de seguido o procedimento previsto no artigo 21.º e apenas às instituições cujas autoridades competentes estejam de acordo relativamente aos seguintes elementos:
+3.
+
+Caso as instituições do subgrupo de liquidez único estejam autorizadas em vários Estados-Membros, o n.º 1 só é aplicado depois de seguido o procedimento previsto no artigo 21.º e apenas às instituições cujas autoridades competentes estejam de acordo relativamente aos seguintes elementos:
 
 a) Avaliação da conformidade da organização e do tratamento do risco de liquidez com as condições previstas no artigo 86.º da Diretiva 2013/36/UE em todo o subgrupo de liquidez único;
 
@@ -28,6 +32,6 @@ e) Partilha sem restrições da informação completa entre as autoridades compe
 
 f) Plena compreensão das implicações de tal isenção.
 
-4. As autoridades competentes podem também aplicar os n.^os^ 1, 2 e 3 às instituições que sejam membros do mesmo sistema de proteção institucional a que se refere o artigo 113.º, n.º 7, alínea b), desde que satisfaçam cumulativamente as condições previstas no artigo 113.º, n.º 7, e a outras instituições entre as quais exista uma relação a que se refere o artigo 113.º, n.º 6, desde que satisfaçam cumulativamente as condições aí previstas. Nesse caso, as autoridades competentes determinam que uma das instituições objeto da dispensa cumpra o disposto da Parte VI com base na situação consolidada de todas as instituições do subgrupo de liquidez único.
+4. As autoridades competentes podem também aplicar os n.ºs 1, 2 e 3 às instituições que sejam membros do mesmo sistema de proteção institucional a que se refere o artigo 113.º, n.º 7, desde que satisfaçam cumulativamente as condições nele previstas, e a outras instituições entre as quais exista uma relação a que se refere o artigo 113.º, n.º 6, desde que satisfaçam cumulativamente as condições aí previstas. Nesse caso, as autoridades competentes determinam que uma das instituições objeto da dispensa cumpra o disposto da Parte VI com base na situação consolidada de todas as instituições do subgrupo de liquidez único.
 
 5. Caso tenha sido concedida uma dispensa ao abrigo do n.º 1 ou do n.º 2, as autoridades competentes podem também aplicar o artigo 86.º da Diretiva 2013/36/UE, ou partes desse artigo, a nível do subgrupo de liquidez único e dispensar da aplicação do artigo 86.º da Diretiva 2013/36/UE, ou de partes desse artigo, em base individual.

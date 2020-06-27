@@ -1,9 +1,15 @@
-###### Artigo 268.º — Requisitos a cumprir pelas avaliações de crédito das ECAI
+###### Artigo 268.º — Requisitos máximos de fundos próprios
 
-Para efeitos do cálculo dos montantes das posições ponderadas pelo risco de acordo com a Secção 3, as instituições só devem utilizar uma avaliação de crédito de uma ECAI se estiverem reunidas as seguintes condições:
+1. As instituições cedentes, as instituições patrocinadoras ou outras instituições que utilizem o SEC-IRBA, ou as instituições cedentes ou patrocinadoras que utilizem o SEC-SA ou SEC-ERBA podem aplicar um requisito máximo de fundos próprios para as posições de titularização que detenham igual aos requisitos de fundos próprios que seriam calculados nos termos do capítulo 2 ou do capítulo 3 relativamente às posições em risco subjacentes se estas não tivessem sido titularizadas. Para efeitos do presente artigo, o requisito de fundos próprios do Método IRB inclui o montante das perdas esperadas associadas a essas posições em risco, calculado nos termos do capítulo 3, e o montante das perdas inesperadas.
 
-a) Não deve existir qualquer desfasamento entre os tipos de pagamentos refletidos na avaliação de crédito e os tipos de pagamento a que a instituição tem direito ao abrigo do contrato que dá origem à posição de titularização em causa;
+2. No caso dos conjuntos mistos, o requisito máximo de fundos próprios é determinado calculando a média ponderada pelas posições em risco dos requisitos de fundos próprios das partes das posições em risco subjacentes correspondentes ao Método IRB e ao Método Padrão nos termos do n.º 1.
 
-b) As ECAI devem publicar a análise das perdas e dos fluxos de caixa, a sensibilidade das notações a alterações nos pressupostos de notação subjacentes, incluindo o desempenho dos ativos do conjunto, bem como as avaliações de crédito, os procedimentos, as metodologias, os pressupostos e os elementos essenciais em que se baseiam as avaliações nos termos do Regulamento (CE) n.º 1060/2009. As informações que apenas sejam disponibilizadas a um número limitado de entidades não são consideradas publicadas. As avaliações de crédito devem ser incluídas na matriz de transição da ECAI;
+3.
 
-c) As avaliações de crédito não se devem basear, no todo ou em parte, na proteção pessoal de crédito prestada pela própria instituição. Nesses casos, a instituição deve considerar a posição relevante para efeitos do cálculo dos montantes das posições ponderadas pelo risco para esta posição de acordo com a Secção 3, como se se tratasse de uma posição não objeto de notação. As ECAI assumem o compromisso de publicar explicações sobre o modo como o desempenho do conjunto de ativos afeta a avaliação de crédito.
+O requisito máximo de fundos próprios é o resultado da multiplicação do montante calculado nos termos do n.º 1 ou do n.º 2 pela maior proporção de interesses que a instituição detenha nas tranches relevantes (V), expressa em percentagem e calculada do seguinte modo:
+
+a) Para uma instituição que tenha uma ou mais posições de titularização numa única tranche, V é igual ao rácio entre o montante nominal das posições de titularização que a instituição detém nessa tranche e o montante nominal da tranche;
+
+b) Para uma instituição que tenha posições de titularização em diferentes tranches, V é igual à proporção máxima de interesses nas diferentes tranches. Para esse efeito, a proporção de interesses em cada uma das diferentes tranches é calculada de acordo com o disposto na alínea a).
+
+4. Ao calcular o requisito máximo de fundos próprios para uma posição de titularização nos termos do presente artigo, o montante total de qualquer ganho com a venda e strip só de juros que melhora a qualidade creditícia resultante da operação de titularização é deduzido dos elementos dos fundos próprios principais de nível 1, nos termos do artigo 36.º, n.º 1, alínea k).

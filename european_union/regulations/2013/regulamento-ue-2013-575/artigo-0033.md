@@ -1,16 +1,20 @@
 ###### Artigo 33.º — Coberturas de fluxos de caixa e alterações no valor do passivo próprio
 
-1. As instituições não incluem os seguintes elementos em nenhum elemento dos fundos próprios:
+1.
+
+As instituições não incluem os seguintes elementos em nenhum elemento dos fundos próprios:
 
 a) As reservas de justo valor relativas a ganhos ou perdas decorrentes de coberturas de fluxos de caixa de instrumentos financeiros que não sejam avaliados ao justo valor, incluindo fluxos de caixa previstos;
 
-b) Os ganhos ou perdas em passivos da instituição que sejam avaliados ao justo valor e que resultem de alterações na própria qualidade de crédito da instituição;
+b) Os ganhos ou perdas em passivos da instituição que sejam avaliados ao justo valor e que resultem de alterações na qualidade de crédito da própria instituição;
 
-c) A totalidade dos ganhos e perdas avaliados ao justo valor resultantes do risco de crédito da própria instituição relacionado com derivados no passivo da instituição.
+c) Os ganhos e perdas avaliados ao justo valor nos passivos derivados da instituição que resultem de alterações do risco de crédito próprio da instituição.
 
 2. Para efeitos do n.º 1, alínea c), as instituições não compensam os ganhos e perdas avaliados ao justo valor resultantes do risco de crédito da própria instituição com os resultantes do seu risco de crédito de contraparte.
 
-3. Sem prejuízo do n.º 1, alínea b), as instituições podem incluir nos fundos próprios o montante dos ganhos e perdas sobre o seu passivo se estiverem cumulativamente reunidas as seguintes condições:
+3.
+
+Sem prejuízo do n.º 1, alínea b), as instituições podem incluir nos fundos próprios o montante dos ganhos e perdas sobre o seu passivo se estiverem cumulativamente reunidas as seguintes condições:
 
 a) O passivo apresenta-se sob a forma de obrigações, na aceção do artigo 52.º, n.º 4, da Diretiva 2009/65/CE,
 

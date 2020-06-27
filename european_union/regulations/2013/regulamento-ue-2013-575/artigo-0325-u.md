@@ -1,0 +1,41 @@
+###### Artigo 325.º-U — Requisitos de fundos próprios para riscos residuais
+
+1. Além dos requisitos de fundos próprios para risco de mercado definidos na secção 2, as instituições aplicam requisitos de fundos próprios adicionais aos instrumentos expostos a riscos residuais nos termos do presente artigo.
+
+2.
+
+Considera-se que os instrumentos estão expostos a riscos residuais caso satisfaçam qualquer uma das seguintes condições:
+
+a) Estão referenciados a um subjacente exótico, o que significa, para efeitos do presente capítulo, que se trata de instrumentos da carteira de negociação referenciados a uma posição em risco subjacente que não está abrangida pelo tratamento dos riscos delta, vega ou de curvatura de acordo com o método baseado nas sensibilidades estabelecido na secção 2 nem pelo requisito de fundos próprios para risco de incumprimento estabelecido na secção 5;
+
+b) Apresentam outros riscos residuais, o que significa, para efeitos do presente capítulo, que se trata de qualquer um dos seguintes instrumentos:
+
+i) instrumentos que estejam sujeitos a requisitos de fundos próprios para riscos vega e de curvatura de acordo com o método baseado nas sensibilidades estabelecido na secção 2 e que gerem remunerações que não possam ser replicadas como uma combinação linear finita de opções simples com um único subjacente de entre os seguintes: preço dos títulos de capital, preço das mercadorias, taxa de câmbio, preço das obrigações, preço dos *swaps* de risco de incumprimento ou *swaps* de taxa de juro;
+
+ii) instrumentos que sejam posições que estão incluídas na ACTP a que se refere o artigo 325.º, n.º 6; as coberturas que estão incluídas nessa ACTP, a que se refere o artigo 325.º, n.º 8, não podem ser consideradas.
+
+3.
+
+As instituições calculam os requisitos de fundos próprios adicionais a que se refere o n.º 1 multiplicando a soma dos montantes nocionais brutos dos instrumentos a que se refere o n.º 2 pelos seguintes ponderadores de risco:
+
+a) 1,0 % no caso dos instrumentos a que se refere o n.º 2, alínea a);
+
+b) 0,1 % no caso de instrumentos a que se refere o n.º 2, alínea b).
+
+4.
+
+Em derrogação do n.º 1, as instituições não podem aplicar o requisito de fundos próprios para riscos residuais a um instrumento que cumpra qualquer uma das seguintes condições:
+
+a) Está cotado numa bolsa reconhecida;
+
+b) É elegível para compensação central nos termos do Regulamento (UE) n.º 648/2012;
+
+c) Compensa perfeitamente o risco de mercado de outra posição na carteira de negociação, ficando nesse caso isentas do requisito de fundos próprios para riscos residuais as duas posições da carteira de negociação perfeitamente correspondentes.
+
+5. A EBA elabora projetos de normas técnicas de regulamentação para especificar em que consiste um subjacente exótico e quais os instrumentos que comportam riscos residuais para efeitos do n.º 2.
+
+Quando elaborar esses projetos de normas técnicas de regulamentação, a EBA examina se o risco de longevidade, as condições meteorológicas, as catástrofes naturais e a volatilidade futura realizada deverão ser considerados subjacentes exóticos.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de junho de 2021.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

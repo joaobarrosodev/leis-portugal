@@ -2,21 +2,25 @@
 
 1. Às posições em risco sob a forma de ações ou unidades de participação em OIC é aplicado um ponderador de 100 %, a menos que a instituição utilize o método de avaliação do risco de crédito a título do n.º 2, a metodologia baseada na transparência prevista no n.º 4 ou a metodologia do ponderador de risco médio a título do n.º 5, quando estiverem satisfeitas as condições constantes no n.º 3.
 
-2. Às posições em risco sob a forma de ações ou unidades de participação em OIC, em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco, de acordo com o Quadro 8, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º.
+2.
+
+Às posições em risco sob a forma de ações ou unidades de participação em OIC, em relação às quais exista uma avaliação de crédito estabelecida por uma ECAI reconhecida, é aplicado um ponderador de risco, de acordo com o Quadro 8, que corresponda à avaliação de crédito da ECAI nos termos do artigo 136.º.
 
 | Grau da qualidade de crédito | 1 | 2 | 3 | 4 | 5 | 6 |
 | --- | --- | --- | --- | --- | --- | --- |
 | Ponderador de risco | 20 % | 50 % | 100 % | 100 % | 150 % | 150 % |
 
-3. As instituições podem determinar o ponderador de risco aplicável a um OIC, nos termos dos n.^os^ 4 e 5, se estiverem satisfeitos os critérios de elegibilidade seguintes:
+3.
 
-a) O OIC é gerido por uma empresa que está sujeita à supervisão de um Estado-Membro ou, no caso de um OIC de um país terceiro, se estiverem preenchidas as seguintes condições: i) o OIC é gerido por uma empresa sujeita a uma supervisão considerada equivalente à estabelecida na legislação da União, ii) é assegurada uma cooperação suficiente entre as autoridades competentes;
+As instituições podem determinar o ponderador de risco aplicável a um OIC, nos termos dos n.^os^ 4 e 5, se estiverem satisfeitos os critérios de elegibilidade seguintes:
+
+a) O OIC é gerido por uma empresa que está sujeita à supervisão de um Estado-Membro ou, no caso de um OIC de um país terceiro, se estiverem preenchidas as seguintes condições:
 
 i) o OIC é gerido por uma empresa sujeita a uma supervisão considerada equivalente à estabelecida na legislação da União,
 
 ii) é assegurada uma cooperação suficiente entre as autoridades competentes;
 
-b) O prospeto do OIC ou um documento equivalente inclui o seguinte: i) as categorias de ativos em que o OIC está autorizado a investir, ii) os limites de investimento, caso existam, e as respetivas metodologias de cálculo;
+b) O prospeto do OIC ou um documento equivalente inclui o seguinte:
 
 i) as categorias de ativos em que o OIC está autorizado a investir,
 

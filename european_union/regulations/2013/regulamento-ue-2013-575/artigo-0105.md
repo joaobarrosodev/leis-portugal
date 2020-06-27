@@ -2,13 +2,13 @@
 
 1. Todas as posições da carteira de negociação são objeto das normas de avaliação prudente especificadas no presente artigo. As instituições asseguram, nomeadamente, que a avaliação prudente das posições da carteira de negociação é realizada com um grau adequado de certeza, tendo em conta a natureza dinâmica das posições da carteira de negociação, as exigências da solidez prudencial e o modo de funcionamento e objetivo dos requisitos de fundos próprios em relação às posições da carteira de negociação.
 
-2. As instituições estabelecem e mantêm sistemas e controlos suficientes para a elaboração de estimativas de avaliação prudentes e fiáveis. Esses sistemas e controlos incluem pelo menos os seguintes elementos:
+2.
+
+As instituições estabelecem e mantêm sistemas e controlos suficientes para a elaboração de estimativas de avaliação prudentes e fiáveis. Esses sistemas e controlos incluem pelo menos os seguintes elementos:
 
 a) Políticas e procedimentos documentados sobre o processo de avaliação, incluindo uma definição clara das responsabilidades das diferentes áreas envolvidas na determinação da avaliação, as fontes de informação de mercado e revisão da respetiva adequação, as regras para a utilização de dados não observáveis que reflitam os pressupostos da instituição quanto ao que os participantes no mercado utilizariam na determinação do preço da posição, a frequência das avaliações independentes, o horário das cotações de fecho, os procedimentos de ajustamento das avaliações e os procedimentos de verificação pontual e em final de mês;
 
-b) Circuitos de transmissão de informações para a unidade responsável pelo processo de avaliação, que devem ser claros e independentes em relação aos operadores da sala de negociação (front office).
-
-Os circuitos de transmissão de informações devem ter como destinatário final o órgão de administração.
+b) Circuitos de transmissão de informações para a unidade responsável pelo processo de avaliação, que devem ser claros e independentes em relação aos operadores da sala de negociação (front office) e que devem ter como destinatário final o órgão de administração.
 
 3. As instituições reavaliam as posições da carteira de negociação, pelo menos, diariamente.
 
@@ -18,7 +18,9 @@ Os circuitos de transmissão de informações devem ter como destinatário final
 
 6. Caso a avaliação ao preço do mercado não seja possível, as instituições avaliam de forma prudente as suas posições e carteiras por modelo, incluindo ao calcularem os requisitos de fundos próprios para as posições na carteira de negociação.
 
-7. Na avaliação com recurso a modelo, as instituições cumprem os seguintes requisitos:
+7.
+
+Na avaliação com recurso a modelo, as instituições cumprem os seguintes requisitos:
 
 a) A direção de topo tem conhecimento dos elementos da carteira de negociação ou de outras posições avaliadas ao justo valor que são objeto de avaliação por modelo, bem como tem noção da materialidade da incerteza daí decorrente para efeitos da informação sobre os riscos e resultados da atividade;
 
@@ -42,7 +44,9 @@ Para efeitos da alínea d), o modelo é desenvolvido ou aprovado de forma indepe
 
 10. As instituições preveem formalmente os seguintes ajustamentos das avaliações: margens de crédito antecipadas, custos de encerramento das posições, riscos operacionais, incerteza dos preços de mercado, rescisão antecipada, custos de investimento e de financiamento, custos administrativos futuros e, se aplicável, risco de modelo.
 
-11. As instituições estabelecem e mantêm procedimentos destinados a calcular o ajustamento à avaliação atual das posições menos líquidas, que possam, em especial, resultar de eventos de mercado ou de situações específicas da instituição, tais como posições concentradas e/ou posições cujo período de detenção inicialmente previsto tenha sido excedido. Quando necessário, as instituições adicionam esses ajustamentos a quaisquer variações do valor da posição exigidas para efeitos de reporte de informação financeira e concebem esses ajustamentos de forma a refletir a falta de liquidez da posição. No âmbito desses procedimentos, e a fim de determinar se é necessário efetuar um ajustamento da avaliação das posições menos líquidas, as instituições têm em conta diversos fatores, nomeadamente:
+11.
+
+As instituições estabelecem e mantêm procedimentos destinados a calcular o ajustamento à avaliação atual das posições menos líquidas, que possam, em especial, resultar de eventos de mercado ou de situações específicas da instituição, tais como posições concentradas e/ou posições cujo período de detenção inicialmente previsto tenha sido excedido. Quando necessário, as instituições adicionam esses ajustamentos a quaisquer variações do valor da posição exigidas para efeitos de reporte de informação financeira e concebem esses ajustamentos de forma a refletir a falta de liquidez da posição. No âmbito desses procedimentos, e a fim de determinar se é necessário efetuar um ajustamento da avaliação das posições menos líquidas, as instituições têm em conta diversos fatores, nomeadamente:
 
 a) O período adequado para cobrir as posições ou os seus riscos;
 
@@ -60,10 +64,10 @@ g) O impacto de outros riscos inerentes aos modelos.
 
 12. As instituições que utilizem avaliações de terceiros ou avaliações por modelo têm em conta a necessidade de proceder a ajustamentos das avaliações. Adicionalmente, as instituições examinam a necessidade de efetuar ajustamentos das posições menos líquidas e procedem a uma análise permanente da sua adequação. As instituições avaliam também explicitamente a necessidade de ajustamentos das avaliações no que respeita à incerteza dos parâmetros utilizados pelos modelos.
 
-13. No que respeita aos produtos complexos, nomeadamente posições de titularização e derivados de crédito do tipo ‧n-ésimo incumprimento‧ (nth-to-default), as instituições avaliam explicitamente a necessidade de ajustamentos das avaliações, a fim de refletirem o risco de modelo associado à utilização de uma metodologia de avaliação eventualmente incorreta e o risco de modelo associado à utilização de parâmetros de calibração inobserváveis (e eventualmente incorretos) no modelo de avaliação.
+13. No que respeita aos produtos complexos, nomeadamente posições de titularização e derivados de crédito do tipo 'n-ésimo incumprimento' (nth-to-default), as instituições avaliam explicitamente a necessidade de ajustamentos das avaliações, a fim de refletirem o risco de modelo associado à utilização de uma metodologia de avaliação eventualmente incorreta e o risco de modelo associado à utilização de parâmetros de calibração inobserváveis (e eventualmente incorretos) no modelo de avaliação.
 
 14. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições em que são aplicados os requisitos do artigo 105.º, para efeitos do disposto no n.º 1 do presente artigo.
 
-A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 1 de Fevereiro de 2015.
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de julho de 2013.
 
 É delegado na Comissão o poder de adotar as normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

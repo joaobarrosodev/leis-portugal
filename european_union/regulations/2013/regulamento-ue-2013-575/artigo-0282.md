@@ -8,15 +8,17 @@ Os swaps de risco incumprimento baseados num cabaz do tipo "n-ésimo incumprimen
 
 a) A dimensão de uma posição de risco sobre um instrumento de dívida de referência num cabaz subjacente a um swap de risco de incumprimento do tipo "n-ésimo incumprimento" é o valor nocional efetivo do instrumento de dívida de referência, multiplicado pela duração modificada do derivado de n-ésimo incumprimento relativamente a uma alteração na margem de crédito do instrumento de dívida de referência;
 
-b) Para cada instrumento de dívida de referência num cabaz subjacente a um dado swap de risco do tipo ‧n-ésimo incumprimento‧ deve existir um conjunto de cobertura. As posições de risco de diferentes swaps de risco do tipo ‧n-ésimo incumprimento‧ não devem ser incluídas num mesmo conjunto de cobertura;
+b) Para cada instrumento de dívida de referência num cabaz subjacente a um dado swap de risco do tipo 'n-ésimo incumprimento' deve existir um conjunto de cobertura. As posições de risco de diferentes swaps de risco do tipo 'n-ésimo incumprimento' não devem ser incluídas num mesmo conjunto de cobertura;
 
-c) O multiplicador do CCR aplicável a cada conjunto de cobertura criado para um dos instrumentos de dívida de referência num derivado do tipo "n-ésimo incumprimento" é o seguinte: i) 0,3 % para instrumentos de dívida de referência que têm uma avaliação de crédito de uma ECAI reconhecida equivalente aos graus 1 a 3 da qualidade de crédito, ii) 0,6 % para outros instrumentos de dívida.
+c) O multiplicador do CCR aplicável a cada conjunto de cobertura criado para um dos instrumentos de dívida de referência num derivado do tipo "n-ésimo incumprimento" é o seguinte:
 
 i) 0,3 % para instrumentos de dívida de referência que têm uma avaliação de crédito de uma ECAI reconhecida equivalente aos graus 1 a 3 da qualidade de crédito,
 
 ii) 0,6 % para outros instrumentos de dívida.
 
-3. Em relação às posições de risco de taxa de juro decorrentes de:
+3.
+
+Em relação às posições de risco de taxa de juro decorrentes de:
 
 a) Depósitos em numerário dados a uma contraparte como caução quando essa contraparte não tem obrigações pendentes relativas a dívidas com risco específico reduzido;
 
@@ -40,7 +42,9 @@ c) Para a energia elétrica, os subjacentes são semelhantes se os direitos e ob
 
 d) Para as mercadorias, o subjacente é semelhante se for a mesma mercadoria. Um índice de mercadorias deve ser tratado como uma mercadoria distinta.
 
-5. O quadro a seguir apresentado define os multiplicadores de CCR (a seguir designados por "CCRM" para as diferentes categorias de cobertura.
+5.
+
+O quadro a seguir apresentado define os multiplicadores de CCR (a seguir designados por "CCRM" para as diferentes categorias de cobertura.
 
 |  | Categorias de conjuntos de cobertura | CCRM |
 | --- | --- | --- |

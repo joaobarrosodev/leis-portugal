@@ -50,9 +50,11 @@
 
 [Artigo 12.º — Companhias financeiras ou companhias financeiras mistas com instituições de crédito e empresas de investimento como filiais](artigo-0012.md)
 
+[Artigo 12.º-A — Cálculo consolidado para G-SII com várias entidades de resolução](artigo-0012-a.md)
+
 [Artigo 13.º — Aplicação dos requisitos de divulgação em base consolidada](artigo-0013.md)
 
-[Artigo 14.º — Aplicação dos requisitos da Parte V em base consolidada](artigo-0014.md)
+[Artigo 14.º — Aplicação dos requisitos do artigo 5.º do Regulamento (UE) 2017/2402 em base consolidada](artigo-0014.md)
 
 [Artigo 15.º — Derrogação da aplicação de requisitos de fundos próprios em base consolidada a grupos de empresas de investimento](artigo-0015.md)
 
@@ -84,7 +86,7 @@
 
 ## PARTE II
 
-### FUNDOS PRÓPRIOS
+### FUNDOS PRÓPRIOS E PASSIVOS ELEGÍVEIS
 
 ## TÍTULO I
 
@@ -104,7 +106,9 @@
 
 ### Elementos e instrumentos de fundos próprios principais de nível 1
 
-[Artigo 26.º — Elementos de fundos próprios principais de nível 11](artigo-0026.md)
+[Artigo 26.º](artigo-0026.md)
+
+[Elementos de fundos próprios principais de nível 1](elementos-de-fundos-proprios-principais-de-nivel-1.md)
 
 [Artigo 27.º — Instrumentos de fundos próprios de sociedades mútuas, sociedades cooperativas, instituições de poupança ou instituições similares incluídos nos elementos de fundos próprios principais de nível 1](artigo-0027.md)
 
@@ -159,6 +163,12 @@
 [Artigo 46.º — Dedução de instrumentos de fundos próprios principais de nível 1 detidos caso a instituição não tenha um investimento significativo numa entidade do setor financeiro](artigo-0046.md)
 
 [Artigo 47.º — Dedução em instrumentos de fundos próprios principais de nível 1 detidos caso a instituição tenha um investimento significativo numa entidade do setor financeiro](artigo-0047.md)
+
+[Artigo 47.º-A — Exposições não produtivas](artigo-0047-a.md)
+
+[Artigo 47.º-B — Medidas de reestruturação](artigo-0047-b.md)
+
+[Artigo 47.º-C — Dedução para exposições não produtivas](artigo-0047-c.md)
 
 ## Subsecção 2
 
@@ -254,11 +264,53 @@
 
 [Artigo 72.º — Fundos próprios](artigo-0072.md)
 
+## CAPÍTULO 5-A
+
+### Passivos elegíveis
+
+## Secção 1
+
+### Elementos e instrumentos de passivos elegíveis
+
+[Artigo 72.º-A — Elementos de passivos elegíveis](artigo-0072-a.md)
+
+[Artigo 72.º-B — Instrumentos de passivos elegíveis](artigo-0072-b.md)
+
+[Artigo 72.º-C — Amortização de instrumentos de passivos elegíveis](artigo-0072-c.md)
+
+[Artigo 72.º-D — Consequências da cessação do preenchimento das condições de elegibilidade](artigo-0072-d.md)
+
+## Secção 2
+
+### Deduções aos elementos de passivos elegíveis
+
+[Artigo 72.º-E — Deduções aos elementos de passivos elegíveis](artigo-0072-e.md)
+
+[Artigo 72.º-F — Dedução das participações em instrumentos próprios de passivos elegíveis](artigo-0072-f.md)
+
+[Artigo 72.º-G — Base de dedução para os elementos de passivos elegíveis](artigo-0072-g.md)
+
+[Artigo 72.º-H — Dedução de participações em passivos elegíveis de outras entidades G-SII](artigo-0072-h.md)
+
+[Artigo 72.º-I — Dedução de passivos elegíveis caso a instituição não tenha um investimento significativo em entidades G-SII](artigo-0072-i.md)
+
+[Artigo 72.º-J — Exceção das deduções aos elementos de passivos elegíveis na carteira de negociação](artigo-0072-j.md)
+
+## Secção 3
+
+### Fundos próprios e passivos elegíveis
+
+[Artigo 72.º-K — Passivos elegíveis](artigo-0072-k.md)
+
+[Artigo 72.º-L — Fundos próprios e passivos elegíveis](artigo-0072-l.md)
+
 ## CAPÍTULO 6
 
-### Requisitos gerais
+### Requisitos gerais para os fundos próprios e para os passivos elegíveis
 
-[Artigo 73.º — Distribuições sobre instrumentos de fundos próprios](artigo-0073.md)
+[Artigo 73.º](artigo-0073.md)
+
+[Distribuições sobre instrumentos](distribuicoes-sobre-instrumentos.md)
 
 [Artigo 74.º — Instrumentos de fundos próprios emitidos por entidades reguladas do setor financeiro que não constituam capital regulamentar](artigo-0074.md)
 
@@ -266,13 +318,21 @@
 
 [Artigo 76.º — Posições detidas em instrumentos de fundos próprios através de índices](artigo-0076.md)
 
-[Artigo 77.º — Condições para a redução dos fundos próprios](artigo-0077.md)
+[Artigo 77.º — Condições para a redução dos fundos próprios e dos passivos elegíveis](artigo-0077.md)
 
-[Artigo 78.º — Autorização das autoridades de supervisão para a redução dos fundos próprios](artigo-0078.md)
+[Artigo 78.º — Autorização das autoridades de supervisão para reduzir os fundos próprios](artigo-0078.md)
 
-[Artigo 79.º — Dispensa temporária da dedução aos fundos próprios](artigo-0079.md)
+[Artigo 78.º-A — Autorização para reduzir os instrumentos de passivos elegíveis](artigo-0078-a.md)
 
-[Artigo 80.º — Revisão contínua da qualidade dos fundos próprios](artigo-0080.md)
+[Artigo 79.º](artigo-0079.md)
+
+[Dispensa temporária da dedução aos fundos próprios e passivos elegíveis](dispensa-temporaria-da-deducao-aos-fundos-proprios-e-passivo.md)
+
+[Artigo 79.º-A — Avaliação do cumprimento das condições aplicáveis aos instrumentos de fundos próprios e de passivos elegíveis](artigo-0079-a.md)
+
+[Artigo 80.º](artigo-0080.md)
+
+[Revisão contínua da qualidade dos instrumentos de fundos próprios e de passivos elegíveis](revisao-continua-da-qualidade-dos-instrumentos-de-fundos-pro.md)
 
 ## TÍTULO II
 
@@ -280,7 +340,7 @@
 
 [Artigo 81.º — Interesses minoritários elegíveis para inclusão nos fundos próprios principais de nível 1 consolidados](artigo-0081.md)
 
-[Artigo 82.º — Fundos próprios adicionais de nível 1, Fundos próprios de nível 1 e fundos próprios de nível 2 elegíveis e fundos próprios elegíveis](artigo-0082.md)
+[Artigo 82.º — Fundos próprios adicionais de nível 1, fundos próprios de nível 1 e fundos próprios de nível 2 elegíveis e fundos próprios elegíveis](artigo-0082.md)
 
 [Artigo 83.º — Fundos próprios adicionais de nível 1 e fundos próprios de nível 2 elegíveis emitidos por uma entidade com objeto específico](artigo-0083.md)
 
@@ -322,6 +382,10 @@
 
 [Artigo 92.º — Requisitos de fundos próprios](artigo-0092.md)
 
+[Artigo 92.º-A — Requisito de fundos próprios e de passivos elegíveis para G-SII](artigo-0092-a.md)
+
+[Artigo 92.º-B — Requisito de fundos próprios e de passivos elegíveis para G-SII extra-UE](artigo-0092-b.md)
+
 [Artigo 93.º — Requisito de capital inicial numa perspetiva de continuidade](artigo-0093.md)
 
 [Artigo 94.º — Derrogação aplicável a empresas com pequenas carteiras de negociação](artigo-0094.md)
@@ -358,6 +422,8 @@
 
 [Artigo 104.º — Inclusão na carteira de negociação](artigo-0104.md)
 
+[Artigo 104.º-B — Requisitos aplicáveis às mesas de negociação](artigo-0104-b.md)
+
 [Artigo 105.º — Requisitos de avaliação prudente](artigo-0105.md)
 
 [Artigo 106.º — Coberturas internas](artigo-0106.md)
@@ -374,7 +440,7 @@
 
 [Artigo 108.º — Utilização de técnica de redução do risco de crédito no âmbito do Método-Padrão e do Método IRB](artigo-0108.md)
 
-[Artigo 109.º — Tratamento de posições em risco titularizadas no âmbito do Método Padrão e do Método IRB](artigo-0109.md)
+[Artigo 109.º — Tratamento das posições de titularização](artigo-0109.md)
 
 [Artigo 110.º — Tratamento dos ajustamentos para risco de crédito](artigo-0110.md)
 
@@ -433,6 +499,8 @@
 [Artigo 131.º — Posições em risco sobre instituições e empresas com uma avaliação de crédito de curto prazo](artigo-0131.md)
 
 [Artigo 132.º — Posições em risco sob a forma de ações ou unidades de participação em OIC](artigo-0132.md)
+
+[Artigo 132.º-A — Metodologias de cálculo dos montantes das posições ponderadas pelo risco dos OIC](artigo-0132-a.md)
 
 [Artigo 133.º — Posições em risco sobre ações](artigo-0133.md)
 
@@ -798,7 +866,7 @@
 
 [Artigo 240.º — Derivados de crédito do tipo "primeiro incumprimento" (first-to-default)](artigo-0240.md)
 
-[Artigo 241.º — Derivados de crédito do tipo ‧n-ésimo incumprimento‧ (nth-to-default)](artigo-0241.md)
+[Artigo 241.º — Derivados de crédito do tipo 'n-ésimo incumprimento' (nth-to-default)](artigo-0241.md)
 
 ## CAPÍTULO 5
 
@@ -806,17 +874,21 @@
 
 ## Secção 1
 
-### Definições
+### Definições e critérios aplicáveis às titularizações simples, transparentes e padronizadas
 
 [Artigo 242.º — Definições](artigo-0242.md)
 
+[Artigo 243.º — Critérios aplicáveis às titularizações STS elegíveis para tratamento diferenciado em termos de capital](artigo-0243.md)
+
 ## Secção 2
 
-### Reconhecimento de transferências significativas de risco
+### Reconhecimento de transferências de risco significativo
 
-[Artigo 243.º — Titularização tradicional](artigo-0243.md)
+[Artigo 244.º — Titularização tradicional](artigo-0244.md)
 
-[Artigo 244.º — Titularização sintética](artigo-0244.md)
+[Artigo 245.º — Titularização sintética](artigo-0245.md)
+
+[Artigo 246.º — Requisitos operacionais aplicáveis às cláusulas de amortização antecipada](artigo-0246.md)
 
 ## Secção 3
 
@@ -824,75 +896,85 @@
 
 ## Subsecção 1
 
-### Princípios
+### Disposições gerais
 
-[Artigo 245.º — Cálculo dos montantes das posições ponderadas pelo risco](artigo-0245.md)
+[Artigo 247.º — Cálculo dos montantes das posições ponderadas pelo risco](artigo-0247.md)
 
-[Artigo 246.º — Valor da posição em risco](artigo-0246.md)
+[Artigo 248.º — Valor da posição em risco](artigo-0248.md)
 
-[Artigo 247.º — Reconhecimento da redução do risco de crédito para as posições de titularização](artigo-0247.md)
+[Artigo 249.º — Reconhecimento da redução do risco de crédito para posições de titularização](artigo-0249.md)
 
-[Artigo 248.º — Apoio implícito](artigo-0248.md)
+[Artigo 250.º — Apoio implícito](artigo-0250.md)
+
+[Artigo 251.º — Cálculo pelas instituições cedentes dos montantes das posições ponderadas pelo risco numa titularização sintética](artigo-0251.md)
+
+[Artigo 252.º — Tratamento dos desfasamentos de prazos de vencimento em titularizações sintéticas](artigo-0252.md)
+
+[Artigo 253.º — Redução dos montantes das posições ponderadas pelo risco](artigo-0253.md)
 
 ## Subsecção 2
 
-### Cálculo pelas instituições cedentes dos montantes das posições ponderadas pelo risco no quadro de uma operação de titularização sintética
+### Hierarquia de métodos e parâmetros comuns
 
-[Artigo 249.º — Tratamento geral](artigo-0249.md)
+[Artigo 254.º — Hierarquia de métodos](artigo-0254.md)
 
-[Artigo 250.º — Tratamento dos desfasamentos entre prazos de vencimento no quadro de titularizações sintéticas](artigo-0250.md)
+[Artigo 255.º — Cálculo do KIRB e do KSA](artigo-0255.md)
+
+[Artigo 256.º — Determinação do ponto de conexão (attachment point) (A) e do ponto de desconexão (detachment point) (D)](artigo-0256.md)
+
+[Artigo 257.º — Determinação do prazo de vencimento da tranche (MT)](artigo-0257.md)
 
 ## Subsecção 3
 
-### Cálculo dos montantes das posições ponderadas pelo risco no âmbito do método padrão
+### Métodos para calcular os montantes das posições ponderadas pelo risco
 
-[Artigo 251.º — Ponderadores de risco](artigo-0251.md)
+[Artigo 258.º — Condições para a utilização do Método das Notações Internas (SEC-IRBA)](artigo-0258.md)
 
-[Artigo 252.º — Instituições cedentes e patrocinadoras](artigo-0252.md)
+[Artigo 259.º — Cálculo dos montantes das posições ponderadas pelo risco de acordo com o SEC-IRBA](artigo-0259.md)
 
-[Artigo 253.º — Tratamento das posições não objeto de notação](artigo-0253.md)
+[Artigo 260.º — Tratamento das titularizações STS de acordo com o SEC-IRBA](artigo-0260.md)
 
-[Artigo 254.º — Tratamento das posições de titularização numa tranche de segundas perdas ou superior no quadro de um programa ABCP](artigo-0254.md)
+[Artigo 261.º — Cálculo dos montantes das posições ponderadas pelo risco de acordo com o Método Padrão (SEC-SA)](artigo-0261.md)
 
-[Artigo 255.º — Tratamento das facilidades de liquidez não objeto de notação](artigo-0255.md)
+[Artigo 262.º — Tratamento das titularizações STS de acordo com o SEC-SA](artigo-0262.md)
 
-[Artigo 256.º — Requisitos de fundos próprios adicionais para as titularizações de posições em risco renováveis com cláusulas de amortização antecipada](artigo-0256.md)
+[Artigo 263.º — Cálculo dos montantes das posições ponderadas pelo risco de acordo com o Método das Notações Externas (SEC-ERBA)](artigo-0263.md)
 
-[Artigo 257.º — Redução do risco de crédito para posições de titularização no âmbito do Método Padrão](artigo-0257.md)
+[Artigo 264.º — Tratamento das titularizações STS de acordo com o SEC-ERBA](artigo-0264.md)
 
-[Artigo 258.º — Redução dos montantes das posições ponderadas pelo risco](artigo-0258.md)
+[Artigo 265.º — Âmbito e requisitos operacionais aplicáveis ao Método de Avaliação Interna](artigo-0265.md)
+
+[Artigo 266.º — Cálculo dos montantes das posições ponderadas pelo risco de acordo com o Método de Avaliação Interna](artigo-0266.md)
 
 ## Subsecção 4
 
-### Cálculo dos montantes das posições ponderadas pelo risco no âmbito do método irb
+### Limites máximos aplicáveis às posições de titularização
 
-[Artigo 259.º — Hierarquia dos métodos](artigo-0259.md)
+[Artigo 267.º — Ponderador de risco máximo para as posições de titularização prioritárias: metodologia baseada na transparência](artigo-0267.md)
 
-[Artigo 260.º — Montantes máximos ponderados pelo risco](artigo-0260.md)
+[Artigo 268.º — Requisitos máximos de fundos próprios](artigo-0268.md)
 
-[Artigo 261.º — Método Baseado em Notações](artigo-0261.md)
+## Subsecção 5
 
-[Artigo 262.º — Método da Fórmula Regulamentar](artigo-0262.md)
+### Disposições diversas
 
-[Artigo 263.º — Facilidades de liquidez](artigo-0263.md)
+[Artigo 269.º — Retitularizações](artigo-0269.md)
 
-[Artigo 264.º — Redução do risco de crédito para posições de titularização sujeitas ao Método IRB](artigo-0264.md)
+[Artigo 270.º — Posições de grau hierárquico mais elevado em titularizações relativas a PME](artigo-0270.md)
 
-[Artigo 265.º — Requisitos de fundos próprios adicionais para as titularizações de posições em risco renováveis com cláusulas de amortização antecipada](artigo-0265.md)
-
-[Artigo 266.º — Redução dos montantes das posições ponderadas pelo risco](artigo-0266.md)
+[Artigo 270.º-A — Ponderador de risco adicional](artigo-0270-a.md)
 
 ## Secção 4
 
-### Avaliações de crédito Externas
+### Avaliações de crédito externas
 
-[Artigo 267.º — Utilização das avaliações de crédito das ECAI](artigo-0267.md)
+[Artigo 270.º-B — Utilização das avaliações de crédito das ECAI](artigo-0270-b.md)
 
-[Artigo 268.º — Requisitos a cumprir pelas avaliações de crédito das ECAI](artigo-0268.md)
+[Artigo 270.º-C — Requisitos a cumprir pelas avaliações de crédito das ECAI](artigo-0270-c.md)
 
-[Artigo 269.º — Utilização de avaliações de crédito](artigo-0269.md)
+[Artigo 270.º-D — Utilização de avaliações de crédito](artigo-0270-d.md)
 
-[Artigo 270.º — Mapeamento](artigo-0270.md)
+[Artigo 270.º-E — Mapeamento das titularizações](artigo-0270-e.md)
 
 ## CAPÍTULO 6
 
@@ -935,6 +1017,8 @@
 [Artigo 278.º — Operações com um perfil de risco não linear](artigo-0278.md)
 
 [Artigo 279.º — Tratamento de cauções](artigo-0279.md)
+
+[Artigo 279.º-A — Delta de supervisão](artigo-0279-a.md)
 
 [Artigo 280.º — Cálculo das posições de risco](artigo-0280.md)
 
@@ -1038,6 +1122,8 @@
 
 [Artigo 316.º — Indicador relevante](artigo-0316.md)
 
+[Quadro 1](quadro-1.md)
+
 ## CAPÍTULO 3
 
 ### Método Padrão
@@ -1070,7 +1156,215 @@
 
 ### Disposições gerais
 
-[Artigo 325.º — Provisões para requisitos consolidados](artigo-0325.md)
+[Artigo 325.º — Métodos para calcular os requisitos de fundos próprios para risco de mercado](artigo-0325.md)
+
+[Artigo 325.º-A — Isenções dos requisitos de reporte específicos para risco de mercado](artigo-0325-a.md)
+
+[Artigo 325.º-B — Autorização para requisitos consolidados](artigo-0325-b.md)
+
+## CAPÍTULO 1-A
+
+### Método padrão alternativo
+
+## Secção 1
+
+### Disposições gerais
+
+[Artigo 325.º-C — Âmbito e estrutura do método padrão alternativo](artigo-0325-c.md)
+
+## Secção 2
+
+### Método baseado nas sensibilidades para calcular o requisito de fundos próprios
+
+[Artigo 325.º-D — Definições](artigo-0325-d.md)
+
+[Artigo 325.º-E — Componentes do método baseado nas sensibilidades](artigo-0325-e.md)
+
+[Artigo 325.º-F — Requisitos de fundos próprios para riscos delta e vega](artigo-0325-f.md)
+
+[Artigo 325.º-G — Requisitos de fundos próprios para risco de curvatura](artigo-0325-g.md)
+
+[Artigo 325.º-H — Agregação dos requisitos de fundos próprios específicos de uma categoria de risco para riscos delta, vega e de curvatura](artigo-0325-h.md)
+
+[Artigo 325.º-I — Tratamento de instrumentos sobre índices e opções com múltiplos subjacentes](artigo-0325-i.md)
+
+[Artigo 325.º-J — Tratamento dos organismos de investimento coletivo](artigo-0325-j.md)
+
+[Artigo 325.º-K — Posições de tomada firme](artigo-0325-k.md)
+
+## Secção 3
+
+### Definições de fatores de risco e de sensibilidades
+
+## Subsecção 1
+
+### Definições de fatores de risco
+
+[Artigo 325.º-L — Fatores de risco de taxa de juro geral](artigo-0325-l.md)
+
+[Artigo 325.º-M — Fatores de risco de spread de crédito para não titularizações](artigo-0325-m.md)
+
+[Artigo 325.º-N — Fatores de risco de spread de crédito para titularizações](artigo-0325-n.md)
+
+[Artigo 325.º-O — Fatores de risco de títulos de capital](artigo-0325-o.md)
+
+[Artigo 325.º-P — Fatores de risco de mercadoria](artigo-0325-p.md)
+
+[Artigo 325.º-Q — Fatores de risco cambial](artigo-0325-q.md)
+
+## Subsecção 2
+
+### Definições de sensibilidades
+
+[Artigo 325.º-R — Sensibilidades ao risco delta](artigo-0325-r.md)
+
+[Artigo 325.º-S — Sensibilidades ao risco vega](artigo-0325-s.md)
+
+[Artigo 325.º-T — Requisitos aplicáveis ao cálculo das sensibilidades](artigo-0325-t.md)
+
+## Secção 4
+
+### Acréscimo dos riscos residuais
+
+[Artigo 325.º-U — Requisitos de fundos próprios para riscos residuais](artigo-0325-u.md)
+
+## Secção 5
+
+### Requisitos de fundos próprios para risco de incumprimento
+
+[Artigo 325.º-V — Definições e princípios gerais](artigo-0325-v.md)
+
+## Subsecção 1
+
+### Requisitos de fundos próprios para risco de incumprimento de não titularizações
+
+[Artigo 325.º-W — Montantes brutos por incumprimento súbito](artigo-0325-w.md)
+
+[Artigo 325.º-X — Montantes líquidos por incumprimento súbito](artigo-0325-x.md)
+
+[Artigo 325.º-Y — Cálculo do requisito de fundos próprios para risco de incumprimento](artigo-0325-y.md)
+
+## Subsecção 2
+
+### Requisitos de fundos próprios para risco de incumprimento de titularizações não incluídas na ACTP
+
+[Artigo 325.º-Z — Montantes por incumprimento súbito](artigo-0325-z.md)
+
+[Artigo 325.º-AA — Cálculo do requisito de fundos próprios para risco de incumprimento de titularizações](artigo-0325-aa.md)
+
+## Subsecção 3
+
+### Requisitos de fundos próprios para risco de incumprimento de titularizações que estão incluídas na ACTP
+
+[Artigo 325.º-AB — Âmbito de aplicação](artigo-0325-ab.md)
+
+[Artigo 325.º-AC — Montantes por incumprimento súbito da ACTP](artigo-0325-ac.md)
+
+[Artigo 325.º-AD — Cálculo do requisito de fundos próprios para risco de incumprimento da ACTP](artigo-0325-ad.md)
+
+## Secção 6
+
+### Ponderadores de risco e correlações
+
+## Subsecção 1
+
+### Ponderadores e correlações para risco delta
+
+[Artigo 325.º-AE — Ponderadores de risco para risco de taxa de juro geral](artigo-0325-ae.md)
+
+[Artigo 325.º-AF — Correlações intraescalões para risco de taxa de juro geral](artigo-0325-af.md)
+
+[Artigo 325.º-AG — Correlações entre escalões para risco de taxa de juro geral](artigo-0325-ag.md)
+
+[Artigo 325.º-AH — Ponderadores de risco para risco de spread de crédito de não titularizações](artigo-0325-ah.md)
+
+[Artigo 325.º-AI — Correlações intraescalões para risco de spread de crédito de não titularizações](artigo-0325-ai.md)
+
+[Artigo 325.º-AJ — Correlações entre escalões para risco de spread de crédito de não titularizações](artigo-0325-aj.md)
+
+[Artigo 325.º-AK — Ponderadores de risco para risco de spread de crédito de titularizações que estão incluídas na ACTP](artigo-0325-ak.md)
+
+[Artigo 325.º-AL — Correlações para risco de spread de crédito de titularizações que estão incluídas na ACTP](artigo-0325-al.md)
+
+[Artigo 325.º-AM — Ponderadores de risco para risco de spread de crédito de titularizações que não estão incluídas na ACTP](artigo-0325-am.md)
+
+[Artigo 325.º-AN — Correlações intraescalões para risco de spread de crédito de titularizações que estão incluídas na ACTP](artigo-0325-an.md)
+
+[Artigo 325.º-AO — Correlações entre escalões para risco de spread de crédito de titularizações que não estão incluídas na ACTP](artigo-0325-ao.md)
+
+[Artigo 325.º-AP — Ponderadores de risco para risco de títulos de capital](artigo-0325-ap.md)
+
+[Artigo 325.º-AQ — Correlações intraescalões para risco de títulos de capital](artigo-0325-aq.md)
+
+[Artigo 325.º-AR — Correlações entre escalões para risco de títulos de capital](artigo-0325-ar.md)
+
+[Artigo 325.º-AS — Ponderadores de risco para risco de mercadorias](artigo-0325-as.md)
+
+[Artigo 325.º-AT — Correlações intraescalões para risco de mercadorias](artigo-0325-at.md)
+
+[Artigo 325.º-AU — Correlações entre escalões para risco de mercadorias](artigo-0325-au.md)
+
+[Artigo 325.º-AV — Ponderadores de risco para risco cambial](artigo-0325-av.md)
+
+[Artigo 325.º-AW — Correlações para risco cambial](artigo-0325-aw.md)
+
+## Subsecção 2
+
+### Ponderadores de risco e correlações para riscos vega e de curvatura
+
+[Artigo 325.º-AX — Ponderadores de riscos vega e de curvatura](artigo-0325-ax.md)
+
+[Artigo 325.º-AY — Correlações de riscos vega e de curvatura](artigo-0325-ay.md)
+
+## CAPÍTULO 1-B
+
+### Método alternativo dos modelos internos
+
+## Secção 1
+
+### Autorização e requisitos de fundos próprios
+
+[Artigo 325.º-AZ — Método alternativo dos modelos internos e autorização para utilizar modelos internos alternativos](artigo-0325-az.md)
+
+[Artigo 325.º-BA — Requisitos de fundos próprios quando se utilizam modelos internos alternativos](artigo-0325-ba.md)
+
+## Secção 2
+
+### Requisitos gerais
+
+[Artigo 325.º-BB — Medida do risco de perda esperada condicional](artigo-0325-bb.md)
+
+[Artigo 325.º-BC — Cálculo da perda esperada condicional parcial](artigo-0325-bc.md)
+
+[Artigo 325.º-BD — Horizontes de liquidez](artigo-0325-bd.md)
+
+[Artigo 325.º-BE — Avaliação do caráter modelizável dos fatores de risco](artigo-0325-be.md)
+
+[Artigo 325.º-BF — Requisitos regulamentares de verificações a posteriori e fatores de multiplicação](artigo-0325-bf.md)
+
+[Artigo 325.º-BG — Requisito de atribuição de lucros e perdas](artigo-0325-bg.md)
+
+[Artigo 325.º-BH — Requisitos relativos à medição de riscos](artigo-0325-bh.md)
+
+[Artigo 325.º-BI — Requisitos qualitativos](artigo-0325-bi.md)
+
+[Artigo 325.º-BJ — Validação interna](artigo-0325-bj.md)
+
+[Artigo 325.º-BK — Cálculo da medida do risco num cenário de esforço](artigo-0325-bk.md)
+
+## Secção 3
+
+### Modelo interno de risco de incumprimento
+
+[Artigo 325.º-BL — Âmbito do modelo interno de risco de incumprimento](artigo-0325-bl.md)
+
+[Artigo 325.º-BM — Autorização para utilizar um modelo interno de risco de incumprimento](artigo-0325-bm.md)
+
+[Artigo 325.º-BN — Requisitos de fundos próprios para risco de incumprimento utilizando um modelo interno de risco de incumprimento](artigo-0325-bn.md)
+
+[Artigo 325.º-BO — Reconhecimento das coberturas num modelo interno de risco de incumprimento](artigo-0325-bo.md)
+
+[Artigo 325.º-BP — Requisitos particulares aplicáveis aos modelos internos de risco de incumprimento](artigo-0325-bp.md)
 
 ## CAPÍTULO 2
 
@@ -1146,7 +1440,7 @@
 
 [Artigo 346.º — Reconhecimento de coberturas por derivados de crédito](artigo-0346.md)
 
-[Artigo 347.º — Reconhecimento de coberturas por derivados de crédito de tipo ‧n-ésimo incumprimento‧](artigo-0347.md)
+[Artigo 347.º — Reconhecimento de coberturas por derivados de crédito de tipo 'n-ésimo incumprimento'](artigo-0347.md)
 
 ## Secção 6
 
@@ -1308,36 +1602,6 @@
 
 [Artigo 403.º — Método de substituição](artigo-0403.md)
 
-## PARTE V
-
-### POSIÇÕES EM RISCO SOBRE O RISCO DE CRÉDITO TRANSFERIDO
-
-## TÍTULO I
-
-### DISPOSIÇÕES GERAIS DA PRESENTE PARTE
-
-[Artigo 404.º — Âmbito de aplicação](artigo-0404.md)
-
-## TÍTULO II
-
-### REQUISITOS APLICÁVEIS ÀS INSTITUIÇÕES INVESTIDORAS
-
-[Artigo 405º — Manutenção do interesse do emitente](artigo-0405.md)
-
-[Artigo 406.º — Diligência devida](artigo-0406.md)
-
-[Artigo 407.º — Ponderador de risco adicional](artigo-0407.md)
-
-## TÍTULO III
-
-### REQUISITOS APLICÁVEIS ÀS INSTITUIÇÕES PATROCINADORAS E CEDENTES
-
-[Artigo 408.º — Critérios de concessão de crédito](artigo-0408.md)
-
-[Artigo 409.º — Divulgação de informações aos investidores](artigo-0409.md)
-
-[Artigo 410.º — Condição de aplicação uniforme](artigo-0410.md)
-
 ## PARTE VI
 
 ### LIQUIDEZ
@@ -1394,9 +1658,21 @@
 
 ### ALAVANCAGEM
 
-[Artigo 429º — Cálculo do rácio de alavancagem](artigo-0429.md)
+[Artigo 429.º — Cálculo do rácio de alavancagem](artigo-0429.md)
 
-[Artigo 430.º — Requisito de reporte](artigo-0430.md)
+[Artigo 429.º-A — Valor da posição em risco dos derivados](artigo-0429-a.md)
+
+[Artigo 429.º-B — Majoração do risco de crédito de contraparte para as operações de recompra, operações de contração ou concessão de empréstimo de valores mobiliários ou mercadorias, operações de liquidação longa e operações de empréstimo com imposição de margem](artigo-0429-b.md)
+
+## PARTE VII-A
+
+### REQUISITOS DE REPORTE
+
+[Artigo 430.º — Reporte em matéria de requisitos prudenciais e de informações financeiras](artigo-0430.md)
+
+[Artigo 430.º-B — Requisitos de reporte específicos para risco de mercado](artigo-0430-b.md)
+
+[Artigo 430.º-C — Relatório de viabilidade sobre o sistema integrado de reporte](artigo-0430-c.md)
 
 ## PARTE VIII
 
@@ -1414,6 +1690,8 @@
 
 [Artigo 434.º — Meios de divulgação](artigo-0434.md)
 
+[Artigo 434.º-A — Formatos de divulgação uniformes](artigo-0434-a.md)
+
 ## TÍTULO II
 
 ### CRITÉRIOS TÉCNICOS EM MATÉRIA DE TRANSPARÊNCIA E DIVULGAÇÃO DE INFORMAÇÕES
@@ -1428,7 +1706,9 @@
 
 [Artigo 439.º — Posições em risco de crédito de contraparte](artigo-0439.md)
 
-[Artigo 440.º — Reservas prudenciais de fundos próprios](artigo-0440.md)
+[Artigo 440.º](artigo-0440.md)
+
+[Reservas de fundos próprios](reservas-de-fundos-proprios.md)
 
 [Artigo 441.º — Indicadores de importância sistémica global](artigo-0441.md)
 
@@ -1480,6 +1760,8 @@
 
 [Artigo 461.º — Análise do faseamento do requisito de cobertura de liquidez](artigo-0461.md)
 
+[Artigo 461.º-A — Método padrão alternativo para risco de mercado](artigo-0461-a.md)
+
 [Artigo 462.º — Exercício da delegação](artigo-0462.md)
 
 [Artigo 463.º — Objeções às normas técnicas de regulamentação](artigo-0463.md)
@@ -1510,9 +1792,7 @@
 
 ### Ganhos e perdas não realizados avaliados ao justo valor
 
-[Artigo 467.º — Perdas não realizadas avaliadas ao justo valor](artigo-0467.md)
-
-[Artigo 468.º — Ganhos não realizados avaliados ao justo valor](artigo-0468.md)
+[Artigo 468.º — Tratamento temporário de ganhos e perdas não realizados avaliados ao justo valor através de outro rendimento integral tendo em conta a pandemia COVID-19](artigo-0468.md)
 
 ## Secção 3
 
@@ -1524,6 +1804,8 @@
 
 [Artigo 469.º — Deduções aos elementos de fundos próprios principais de nível 1](artigo-0469.md)
 
+[Artigo 469.º-A — Derrogação das deduções dos elementos de fundos próprios de nível 1 para exposições não produtivas](artigo-0469-a.md)
+
 [Artigo 470.º — Isenção da dedução aos elementos de fundos próprios principais de nível 1](artigo-0470.md)
 
 [Artigo 471.º — Isenção da dedução aos elementos de fundos próprios principais de nível 1 de participações no capital de empresas de seguros](artigo-0471.md)
@@ -1531,6 +1813,8 @@
 [Artigo 472.º — Elementos não deduzidos aos elementos de fundos próprios principais de nível 1](artigo-0472.md)
 
 [Artigo 473.º — Introdução de alterações na IAS 19](artigo-0473.md)
+
+[Artigo 473.º-A — Introdução da IFRS 9](artigo-0473-a.md)
 
 ## Subsecção 2
 
@@ -1620,31 +1904,51 @@
 
 [Artigo 493.º — Disposições transitórias em matéria de grandes riscos](artigo-0493.md)
 
-[Artigo 494.º — Disposições transitórias aplicáveis ao capital elegível](artigo-0494.md)
+[Artigo 494.º — Disposições transitórias relativas ao requisito de fundos próprios e passivos elegíveis](artigo-0494.md)
+
+[Artigo 494.º-A — Salvaguarda de direitos adquiridos das emissões através de entidades com objeto específico](artigo-0494-a.md)
+
+[Artigo 494.º-B — Salvaguarda de direitos adquiridos de instrumentos de fundos próprios e instrumentos de passivos elegíveis](artigo-0494-b.md)
 
 [Artigo 495.º — Tratamento de posições em risco sobre ações de acordo com o Método IRB](artigo-0495.md)
 
 [Artigo 496.º — Requisitos de fundos próprios aplicáveis às obrigações cobertas](artigo-0496.md)
 
-[Artigo 497 — Requisitos de fundos próprios para posições em risco sobre contrapartes centrais](artigo-0497.md)
+[Artigo 497.º — Requisitos de fundos próprios para posições em risco sobre contrapartes centrais](artigo-0497.md)
 
 [Artigo 498.º — Isenção para os operadores especializados na negociação de mercadorias](artigo-0498.md)
 
 [Artigo 499.º — Alavancagem](artigo-0499.md)
 
-[Artigo 500.º — Disposições transitórias – Limite mínimo de Basileia I](artigo-0500.md)
+[Artigo 500.º — Ajustamento para cessões em grande escala](artigo-0500.md)
 
-[Artigo 501.º — Dedução de requisitos de fundos próprios para risco de crédito relativo a posições em risco sobre PME](artigo-0501.md)
+[Artigo 500.º-A — Tratamento temporário de dívida pública emitida na moeda de outro Estado-Membro](artigo-0500-a.md)
+
+[Artigo 500.º-B — Exclusão temporária de determinadas posições em risco sobre bancos centrais da medida de exposição total tendo em conta a pandemia COVID-19](artigo-0500-b.md)
+
+[Artigo 500.º-C — Exclusão dos excessos a partir do cálculo do fator adicional da verificação a posteriori tendo em conta a pandemia COVID-19](artigo-0500-c.md)
+
+[Artigo 500.º-D — Cálculo temporário do valor da posição em risco das compras e vendas normalizadas por liquidar tendo em conta a pandemia COVID-19](artigo-0500-d.md)
+
+[Artigo 501.º — Ajustamento das posições ponderadas pelo risco sobre PME que não estejam em situação de incumprimento](artigo-0501.md)
+
+[Artigo 501.º-A — Ajustamento dos requisitos de fundos próprios para risco de crédito aplicável a posições em risco sobre entidades que exploram ou financiam estruturas físicas ou equipamentos, sistemas e redes que fornecem ou apoiam serviços públicos essenciais](artigo-0501-a.md)
+
+[Artigo 501.º-B — Derrogação dos requisitos de reporte](artigo-0501-b.md)
 
 ## TÍTULO II
 
 ### RELATÓRIOS E REAPRECIAÇÃO
+
+[Artigo 501.º-C — Tratamento prudencial de posições em risco relacionadas objetivos ambientais e/ou sociais](artigo-0501-c.md)
 
 [Artigo 502.º — Ciclicidade dos requisitos de fundos próprios](artigo-0502.md)
 
 [Artigo 503.º — Requisitos de fundos próprios para posições em risco sob a forma de obrigações cobertas](artigo-0503.md)
 
 [Artigo 504.º — Instrumentos de capital subscritos por autoridades públicas em situações de emergência](artigo-0504.md)
+
+[Artigo 504.º-A — Participações em instrumentos de passivos elegíveis](artigo-0504-a.md)
 
 [Artigo 505.º — Revisão do financiamento de longo prazo](artigo-0505.md)
 
@@ -1664,7 +1968,7 @@
 
 [Artigo 513.º — Regulação macroprudencial](artigo-0513.md)
 
-[Artigo 514.º — Risco de crédito de contraparte e Método do Risco Inicial](artigo-0514.md)
+[Artigo 514.º — Método de cálculo do valor da posição em risco das operações sobre derivados](artigo-0514.md)
 
 [Artigo 515 — Fiscalização e avaliação](artigo-0515.md)
 
@@ -1674,7 +1978,21 @@
 
 [Artigo 518.º — Verificação dos instrumentos de capital que poderão ser abatidos ao ativo ou convertidos no momento em que deixam de ser viáveis](artigo-0518.md)
 
+[Artigo 518.º-A — Reapreciação das disposições em matéria de incumprimento cruzado](artigo-0518-a.md)
+
+[Artigo 518.º-B — Relatório sobre os excessos e poderes de supervisão para limitar as distribuições](artigo-0518-b.md)
+
 [Artigo 519.º — Dedução aos elementos de fundos próprios principais de nível 1 de ativos do fundo de pensões de benefício definido](artigo-0519.md)
+
+[Artigo 519.º-A — Relatórios e revisão](artigo-0519-a.md)
+
+[Artigo 519.º-B — Requisitos de fundos próprios para risco de mercado](artigo-0519-b.md)
+
+## TÍTULO II-A
+
+### APLICAÇÃO DAS REGRAS
+
+[Artigo 519.º-C — Instrumento de conformidade](artigo-0519-c.md)
 
 ## TÍTULO III
 
@@ -1682,80 +2000,80 @@
 
 [Artigo 520.º — Alteração do Regulamento (UE) n.º 648/12](artigo-0520.md)
 
+## "CAPÍTULO 4
+
+[Cálculos e reporte para efeitos do Regulamento (UE) n.º 575/2013](calculos-e-reporte-para-efeitos-do-regulamento-ue-n-o-575-20.md)
+
 ## PARTE XI
 
 ### DISPOSIÇÕES FINAIS
 
 [Artigo 521.º — Entrada em vigor e data de aplicação](artigo-0521.md)
 
+## ANEXO I
+
+[Classificação dos elementos extrapatrimoniais](anexo-i/classificacao-dos-elementos-extrapatrimoniais.md)
+
+## ANEXO II
+
+[Tipos de derivados](anexo-ii/tipos-de-derivados.md)
+
+## ANEXO III
+
+[Elementos sujeitos reporte complementar relativo a ativos líquidos](anexo-iii/elementos-sujeitos-reporte-complementar-relativo-a-ativos-li.md)
+
+[ANEXO IV](anexo-iv/anexo.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc1-L_2013176PT.01000101-E0001) [JO C 105 de 11.4.2012, p. 1](http://publications.europa.eu/resource/oj/JOC_2012_105_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0001)) Diretiva 2014/59/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, que estabelece um enquadramento para a recuperação e a resolução de instituições de crédito e de empresas de investimento e que altera a Diretiva 82/891/CEE do Conselho, e as Diretivas 2001/24/CE, 2002/47/CE, 2004/25/CE, 2005/56/CE, 2007/36/CE, 2011/35/CE, 2012/30/UE e 2013/36/UE e os Regulamentos (UE) n.º 1093/2010 e (UE) n.º 648/2012 do Parlamento Europeu e do Conselho (JO L 173 de 12.6.2014, p. 190).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc2-L_2013176PT.01000101-E0002) [JO C 68 de 6.3.2012, p. 39](http://publications.europa.eu/resource/oj/JOC_2012_068_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0002)) Regulamento (UE) n.º 806/2014 do Parlamento Europeu e do Conselho, de 15 de julho de 2014, que estabelece regras e um procedimento uniformes para a resolução de instituições de crédito e de certas empresas de investimento no quadro de um Mecanismo Único de Resolução e de um Fundo Único de Resolução bancária e que altera o Regulamento (UE) n.º 1093/2010 (JO L 225 de 30.7.2014, p. 1).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc3-L_2013176PT.01000101-E0003) [JO L 177 de 30.6.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
+> ([^3^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0003)) Regulamento (UE) n.º 1024/2013 do Conselho, de 15 de outubro de 2013, que confere ao BCE atribuições específicas no que diz respeito às políticas relativas à supervisão prudencial das instituições de crédito (JO L 287 de 29.10.2013, p. 63).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc4-L_2013176PT.01000101-E0004) [JO L 177 de 30.6.2006, p. 201](http://publications.europa.eu/resource/oj/JOL_2006_177_R_TOC).
+> ([^4^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0004)) JO L 335 de 17.12.2009, p. 1.
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc5-L_2013176PT.01000101-E0005) Ver página 338 do presente Jornal Oficial.
+> ([^5^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0005)) Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) (JO L 302 de 17.11.2009, p. 32).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc6-L_2013176PT.01000101-E0006) [JO L 331 de 15.12.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
+> ([^6^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0006)) Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos e que altera as Diretivas 2003/41/CE e 2009/65/CE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 1095/2010 (JO L 174 de 1.7.2011, p. 1).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc7-L_2013176PT.01000101-E0007) [JO L 331 de 15.12.2010, p. 12](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
+> ([^7^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0007)) Regulamento (UE) 2017/2402 do Parlamento Europeu e do Conselho, de 12 de dezembro de 2017, que estabelece um regime geral para a titularização e cria um regime específico para a titularização simples, transparente e padronizada e que altera as Diretivas 2009/65/CE, 2009/138/CE, 2011/61/UE e os Regulamentos (CE) n.º 1060/2009 e (UE) n.º 648/2012 (JO L 347 de 28.12.2017, p. 35).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc8-L_2013176PT.01000101-E0008) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho ([JO L 325 de 11.12.2009, p. 35](http://publications.europa.eu/resource/oj/JOL_2009_325_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0008)) Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho, de 25 de novembro de 2015, relativa aos serviços de pagamento no mercado interno, que altera as Diretivas 2002/65/CE, 2009/110/CE e 2013/36/UE e o Regulamento (UE) n.º 1093/2010, e que revoga a Diretiva 2007/64/CE (JO L 337 de 23.12.2015, p. 35).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc9-L_2013176PT.01000101-E0009) [JO L 372 de 31.12.1986, p. 1](http://publications.europa.eu/resource/oj/JOL_1986_372_R_TOC).
+> ([^9^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0009)) Diretiva 2014/65/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, relativa aos mercados de instrumentos financeiros e que altera a Diretiva 2002/92/CE e a Diretiva 2011/61/UE (JO L 173 de 12.6.2014, p. 349).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc10-L_2013176PT.01000101-E0010) [JO L 193 de 18.7.1983, p. 1](http://publications.europa.eu/resource/oj/JOL_1983_193_R_TOC)
+> ([^10^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0010)) JO L 302 de 17.11.2009, p. 1.
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc11-L_2013176PT.01000101-E0011) [JO L 243 de 11.9.2002, p. 1](http://publications.europa.eu/resource/oj/JOL_2002_243_R_TOC).
+> ([^11^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0011)) Diretiva 2013/34/UE do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas, que altera a Diretiva 2006/43/CE do Parlamento Europeu e do Conselho e revoga as Diretivas 78/660/CEE e 83/349/CEE do Conselho (JO L 182 de 29.6.2013, p. 19).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc12-L_2013176PT.01000101-E0012) [JO L 145 de 30.4.2004, p. 1](http://publications.europa.eu/resource/oj/JOL_2004_145_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0012)) Diretiva 2004/109/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado e que altera a Diretiva 2001/34/CE (JO L 390 de 31.12.2004, p. 38).
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc13-L_2013176PT.01000101-E0013) [JO L 35 de 11.2.2003, p. 1](http://publications.europa.eu/resource/oj/JOL_2003_035_R_TOC).
+> ([^13^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0013)) JO L 331 de 15.12.2010, p. 48.
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc14-L_2013176PT.01000101-E0014) [JO L 201 de 27.7.2012, p. 1](http://publications.europa.eu/resource/oj/JOL_2012_201_R_TOC).
+> ([^14^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0014)) JO L 331 de 15.12.2010, p. 84.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc15-L_2013176PT.01000101-E0015) [JO L 302 de 17.11.2009, p. 97](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
+> ([^15^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0015)) Diretiva 2014/49/UE do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativa aos sistemas de garantia de depósitos (JO L 173 de 12.6.2014, p. 149).
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc16-L_2013176PT.01000101-E0016) [JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC).
+> ([^16^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0016)) Diretiva 98/26/CE do Parlamento Europeu e do Conselho, de 19 de maio de 1998, relativa ao caráter definitivo da liquidação nos sistemas de pagamentos e de liquidação de valores mobiliários (JO L 166 de 11.6.1998, p. 45).
 
-> [(^17^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc17-L_2013176PT.01000101-E0017) [JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC).
+> ([^17^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0017)) JO L 141 de 11.6.1993, p.1.
 
-> [(^18^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc18-L_2013176PT.01000101-E0018) [JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC).
+> ([^18^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0018)) JO L 250 de 2.10.2003, p.10.
 
-> [(^19^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc19-L_2013176PT.01000101-E0019) [JO C 175 de 19.6.2012, p. 1](http://publications.europa.eu/resource/oj/JOC_2012_175_R_TOC).
+> ([^19^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0019)) JO L 135 de 31.5.1994, p. 5.
 
-> [(^20^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc20-L_2013176PT.01000101-E0020) [JO L 335 de 17.12.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_335_R_TOC).
+> ([^20^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0020)) Regulamento de Execução (UE) n.º 680/2014 da Comissão, de 16 de abril de 2014, que estabelece normas técnicas de execução no que diz respeito ao relato para fins de supervisão das instituições de acordo com o Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho (JO L 191 de 28.6.2014, p. 1).
 
-> [(^21^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc21-L_2013176PT.01000101-E0021) [JO L 302 de 17.11.2009, p. 32](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
+> ([^21^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0021)) JO L 3 de 7.1.2004, p. 36.
 
-> [(^22^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc22-L_2013176PT.01000101-E0022) [JO L 174 de 1.7.2011, p. 1](http://publications.europa.eu/resource/oj/JOL_2011_174_R_TOC).
+> ([^22^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0022)) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de Novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho (JO L 320 de 29.11.2008, p. 1).
 
-> [(^23^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc23-L_2013176PT.01000101-E0023) [JO L 319 de 5.12.2007, p. 1](http://publications.europa.eu/resource/oj/JOL_2007_319_R_TOC)
+> ([^23^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0023)) Regulamento (UE) n.º 1205/2011 da Comissão, de 22 de novembro de 2011, que altera o Regulamento (CE) n.º 1126/2008 que adota certas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, no que diz respeito à Norma Internacional de Relato Financeiro (IFRS) (JO L 305 de 23.11.2011, p.16).
 
-> [(^24^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc24-L_2013176PT.01000101-E0024) [JO L 302 de 17.11.2009, p. 1](http://publications.europa.eu/resource/oj/JOL_2009_302_R_TOC).
+> ([^24^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0024)) JO L 141 de 11.6.1993, p.27.
 
-> [(^25^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc25-L_2013176PT.01000101-E0025) [JO L 331 de 15.12.2010, p. 48](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
+> ([^25^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0025)) Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas (JO L 124 de 20.5.2003, p. 36).;
 
-> [(^26^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc26-L_2013176PT.01000101-E0026) [JO L 331 de 15.12.2010, p. 84](http://publications.europa.eu/resource/oj/JOL_2010_331_R_TOC).
-
-> [(^27^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc27-L_2013176PT.01000101-E0027) [JO L 141 de 11.6.1993, p.1](http://publications.europa.eu/resource/oj/JOL_1993_141_R_TOC).
-
-> [(^28^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc28-L_2013176PT.01000101-E0028) [JO L 250 de 2.10.2003, p.10](http://publications.europa.eu/resource/oj/JOL_2003_250_R_TOC).
-
-> [(^29^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc29-L_2013176PT.01000101-E0029) [JO L 135 de 31.5.1994, p. 5](http://publications.europa.eu/resource/oj/JOL_1994_135_R_TOC).
-
-> [(^30^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc30-L_2013176PT.01000101-E0030) [JO L 3 de 7.1.2004, p. 36](http://publications.europa.eu/resource/oj/JOL_2004_003_R_TOC).
-
-> [(^31^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc31-L_2013176PT.01000101-E0031) Regulamento (CE) n.º 1126/2008 da Comissão, de 3 de Novembro de 2008, que adota determinadas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho ([JO L 320 de 29.11.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_320_R_TOC)).
-
-> [(^32^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc32-L_2013176PT.01000101-E0032) Regulamento (UE) n.º 1205/2011 da Comissão, de 22 de novembro de 2011, que altera o Regulamento (CE) n.º 1126/2008 que adota certas normas internacionais de contabilidade nos termos do Regulamento (CE) n.º 1606/2002 do Parlamento Europeu e do Conselho, no que diz respeito à Norma Internacional de Relato Financeiro (IFRS) ([JO L 305 de 23.11.2011, p.16](http://publications.europa.eu/resource/oj/JOL_2011_305_R_TOC)).
-
-> [(^33^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc33-L_2013176PT.01000101-E0033) [JO L 141 de 11.6.1993, p.27](http://publications.europa.eu/resource/oj/JOL_1993_141_R_TOC).
-
-> [(^34^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc34-L_2013176PT.01000101-E0034) [JO L 126 de 26.5.2000, p.1](http://publications.europa.eu/resource/oj/JOL_2000_126_R_TOC).
-
-> [(^35^)](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntc35-L_2013176PT.01000101-E0035) [JO L 124 de 20.5.2003, p.36](http://publications.europa.eu/resource/oj/JOL_2003_124_R_TOC).
+> ([^*1^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#src.E0026)) JO L 176 de 27.6.2013, p. 1.";

@@ -1,10 +1,12 @@
 ###### Artigo 4.º — Definições
 
-1. Para efeitos do presente regulamento, aplicam-se as seguintes definições:
+1.
+
+Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
 1) "Instituição de crédito": uma empresa cuja atividade consiste em aceitar do público depósitos ou outros fundos reembolsáveis e em conceder crédito por conta própria;
 
-2) "Empresa de investimento": uma pessoa na aceção do artigo 4.º, n.º 1, ponto 1),da Diretiva 2004/39/CE, que está sujeita aos requisitos previstos nessa diretiva, com exceção de: a) Instituições de crédito, b) Empresas locais; c) Empresas não autorizadas a prestar os serviços auxiliares referidos no Anexo I, Secção B, ponto 1), da Diretiva 2004/39/CE, que prestem exclusivamente um ou mais dos serviços e atividades de investimento enumerados no Anexo I, Secção A, pontos 1), 2), 4) e 5), da referida diretiva e que não estejam autorizadas a deter fundos ou valores mobiliários pertencentes aos seus clientes e que, por esse motivo, nunca possam ficar em débito para com esses clientes;
+2) "Empresa de investimento": uma pessoa na aceção do artigo 4.º, n.º 1, ponto 1),da Diretiva 2004/39/CE, que está sujeita aos requisitos previstos nessa diretiva, com exceção de:
 
 a) Instituições de crédito,
 
@@ -16,11 +18,11 @@ c) Empresas não autorizadas a prestar os serviços auxiliares referidos no Anex
 
 4) "Empresa local": uma empresa que negoceia por conta própria nos mercados de futuros sobre instrumentos financeiros, de opções ou de outros instrumentos derivados, e nos mercados à vista, com a única finalidade de cobrir posições nos mercados de instrumentos derivados, ou que negoceia por conta de outros membros desses mercados e se encontra coberta pela garantia de membros compensadores dos referidos mercados, quando a garantia de boa execução dos contratos celebrados pela empresa é prestada por membros compensadores dos mesmos mercados;
 
-5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) [([^20])](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntr20-L_2013176PT.01000101-E0020);
+5) "Empresa de seguros": uma empresa de seguros na aceção do artigo 13.º, ponto 1, da Diretiva 2009/138/CE do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, relativa ao acesso à atividade de seguros e resseguros e ao seu exercício (Solvência II) ([^4^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0004));
 
 6) "Empresa de resseguros": uma empresa de resseguros na aceção do artigo 13.º, ponto 4, da Diretiva 2009/138/CE;
 
-7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE, do Parlamento Europeu e do Conselho, de 13 de julho de 2009, que coordena as disposições legislativas, regulamentares e administrativas respeitantes a alguns organismos de investimento coletivo em valores mobiliários (OICVM) [([^21])](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntr21-L_2013176PT.01000101-E0021), incluindo, salvo disposição em contrário, entidades de países terceiros que desenvolvam atividades similares e que estejam sujeitas a supervisão ao abrigo da legislação da União ou da legislação de um país terceiro que aplique requisitos de supervisão e regulamentação pelo menos equivalentes aos aplicados na União, um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011, relativa aos gestores de fundos de investimento alternativos [([^22])](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntr22-L_2013176PT.01000101-E0022), ou um FIA extra-UE, na aceção do artigo 4.º, n.º 1, alínea a-A), dessa diretiva;
+7) "Organismo de investimento coletivo" ou "OIC": um organismo de investimento coletivo em valores mobiliários (OICVM), na aceção do artigo 1.º, ponto 2, da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0005)) ou um fundo de investimento alternativo (FIA), na aceção do artigo 4.º, n.º 1, alínea a), da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0006));
 
 8) "Entidade do setor público: um organismo administrativo não comercial que responde perante as administrações centrais, as administrações regionais ou as autoridades locais ou as autoridades que exerçam as mesmas responsabilidades que as administrações regionais e as autoridades regionais e locais ou uma empresa não comercial detida, ou estabelecida e patrocinada, pelas administrações centrais, pelas administrações regionais ou pelas autoridades locais e que dispõe de acordos específicos de garantia e incluem organismos com autonomia administrativa que estejam sob supervisão pública;
 
@@ -32,21 +34,19 @@ c) Empresas não autorizadas a prestar os serviços auxiliares referidos no Anex
 
 12) "Risco do modelo": o risco do modelo na aceção do artigo 3.º, n.º 1, ponto 11 da 2013/36/UE;
 
-13) "Cedente": uma entidade que: a) Por si própria ou através de entidades relacionadas, participou direta ou indiretamente no acordo inicial que fixou as obrigações, efetivas ou potenciais, do devedor ou potencial devedor que deram origem à posição em risco objeto de titularização; ou b) Adquire as posições em risco de um terceiro por conta própria e que, subsequentemente, procede à sua titularização;
+13) "Cedente": um cedente na aceção do artigo 2.º, ponto 3, do Regulamento (UE) 2017/2402 ([^7^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0007));
 
-a) Por si própria ou através de entidades relacionadas, participou direta ou indiretamente no acordo inicial que fixou as obrigações, efetivas ou potenciais, do devedor ou potencial devedor que deram origem à posição em risco objeto de titularização; ou
+14) "Patrocinador": um patrocinador na aceção do artigo 2.º, ponto 5, do Regulamento (UE) 2017/2402;
 
-b) Adquire as posições em risco de um terceiro por conta própria e que, subsequentemente, procede à sua titularização;
+14-A) "Mutuante inicial": um mutuante inicial na aceção do artigo 2.º, ponto 20, do Regulamento (UE) 2017/2402;
 
-14) "Patrocinador": uma instituição distinta da instituição cedente que estabelece e gere um programa de papel comercial garantido por ativos ou outro esquema de titularização, no âmbito do qual adquire posições em risco a entidades terceiras;
-
-15) "Empresa-mãe": a) Uma empresa-mãe na aceção dos artigos 1.º e 2.º da Diretiva 83/349/CEE; b) Para efeitos do Título VII, Capítulos 3 e 4, Secção II e do Título VIII da Diretiva 2013/36/UE e da Parte V do presente regulamento, uma empresa-mãe na aceção do artigo 1.º, n.º 1, da Diretiva 83/349/CEE e qualquer empresa que exerça efetivamente uma influência dominante sobre outra empresa;
+15) "Empresa-mãe":
 
 a) Uma empresa-mãe na aceção dos artigos 1.º e 2.º da Diretiva 83/349/CEE;
 
 b) Para efeitos do Título VII, Capítulos 3 e 4, Secção II e do Título VIII da Diretiva 2013/36/UE e da Parte V do presente regulamento, uma empresa-mãe na aceção do artigo 1.º, n.º 1, da Diretiva 83/349/CEE e qualquer empresa que exerça efetivamente uma influência dominante sobre outra empresa;
 
-16) "Filial": a) Uma empresa filial na aceção dos artigos 1.º e 2.º da Diretiva 83/349/CEE; b) Uma empresa filial na aceção do artigo 1.º, n.º 1, da Diretiva 83/349/CEE e qualquer empresa sobre a qual uma empresa-mãe exerça efetivamente uma influência dominante; As filiais das filiais são igualmente consideradas filiais da empresa-mãe de que ambas dependem;
+16) "Filial":
 
 a) Uma empresa filial na aceção dos artigos 1.º e 2.º da Diretiva 83/349/CEE;
 
@@ -56,9 +56,9 @@ b) Uma empresa filial na aceção do artigo 1.º, n.º 1, da Diretiva 83/349/CEE
 
 18) "Empresa de serviços auxiliares": uma empresa cuja atividade principal consista na detenção ou na gestão de imóveis, na gestão de serviços informáticos ou noutra atividade similar que tenha um caráter auxiliar relativamente à atividade principal de uma ou várias instituições;
 
-19) "Sociedade de gestão de ativos": uma sociedade de gestão de ativos na aceção do artigo 2.º, ponto 5), da Diretiva 2002/87/CE e um GFIA na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE, incluindo, salvo disposição em contrário, entidades de países terceiros que desenvolvam atividades similares e que estejam sujeitas à legislação de um país terceiro que aplique requisitos de supervisão e regulamentação pelo menos equivalentes aos aplicados na União;
+19) "Sociedade de gestão de ativos": uma sociedade de gestão de ativos na aceção do artigo 2.º, ponto 5), da Diretiva 2002/87/CE ou um GFIA na aceção do artigo 4.º, n.º 1, alínea b), da Diretiva 2011/61/UE, incluindo, salvo disposição em contrário, entidades de países terceiros que desenvolvam atividades similares e que estejam sujeitas à legislação de um país terceiro que aplique requisitos de supervisão e regulamentação pelo menos equivalentes aos aplicados na União;
 
-20) "Companhia financeira": uma instituição financeira cujas filiais sejam exclusiva ou principalmente instituições ou instituições financeiras, sendo pelo menos uma destas filiais uma instituição, e que não seja uma companhia financeira mista;
+20) "Companhia financeira": uma instituição financeira cujas filiais sejam exclusiva ou principalmente instituições ou instituições financeiras e que não seja uma companhia financeira mista; as filiais de uma instituição financeira são principalmente instituições ou instituições financeiras se pelo menos uma delas for uma instituição e se mais de 50 % do capital próprio, dos ativos consolidados, das receitas, do pessoal ou de outro indicador da instituição financeira considerado relevante pela autoridade competente estiverem associados a filiais que sejam instituições ou instituições financeiras;
 
 21) "Companhia financeira mista": uma companhia financeira mista na aceção do artigo 2.º, ponto 15, da Diretiva 2002/87/CE;
 
@@ -68,7 +68,7 @@ b) Uma empresa filial na aceção do artigo 1.º, n.º 1, da Diretiva 83/349/CEE
 
 24) "Empresa de resseguros de um país terceiro": uma empresa de resseguros de um país terceiro na aceção do 13.º, ponto 6, da Diretiva 2009/138/CE;
 
-25) "Empresa de investimento reconhecida de países terceiros": uma empresa que satisfaz cumulativamente as seguintes condições: a) Se estivessem estabelecidas na União, seriam abrangidas pela definição de empresa de investimento; b) Serem autorizadas num país terceiro; c) Estarem sujeitas a regras prudenciais consideradas pelas autoridades competentes como sendo pelo menos tão rigorosas como as estabelecidas no presente regulamento ou na Diretiva 2013/36/UE e cumprirem essas regras;
+25) "Empresa de investimento reconhecida de países terceiros": uma empresa que satisfaz cumulativamente as seguintes condições:
 
 a) Se estivessem estabelecidas na União, seriam abrangidas pela definição de empresa de investimento;
 
@@ -76,9 +76,9 @@ b) Serem autorizadas num país terceiro;
 
 c) Estarem sujeitas a regras prudenciais consideradas pelas autoridades competentes como sendo pelo menos tão rigorosas como as estabelecidas no presente regulamento ou na Diretiva 2013/36/UE e cumprirem essas regras;
 
-26) "Instituição financeira": uma empresa que não seja uma instituição, cuja atividade principal é a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no Anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma companhia financeira, uma companhia financeira mista, uma instituição de pagamento, na aceção da Diretiva 2007/64/CE do Parlamento Europeu e do Conselho, de 13 de novembro de 2007, relativa aos serviços de pagamento no mercado interno [([^23])](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntr23-L_2013176PT.01000101-E0023), e uma sociedade de gestão de ativos, mas excluindo as sociedades gestoras de participações no setor dos seguros e as sociedades gestoras de participações de seguros mistas, na aceção do artigo 212.º, n.º1, ponto g) da Diretiva 2009/138/CE;
+26) "Instituição financeira": uma empresa que não seja uma instituição nem uma sociedade gestora de participações no setor puramente industrial, cuja atividade principal seja a aquisição de participações ou o exercício de uma ou mais das atividades enumeradas no anexo I, pontos 2 a 12 e 15, da Diretiva 2013/36/UE, incluindo uma companhia financeira, uma companhia financeira mista, uma instituição de pagamento, na aceção do artigo 4.º, ponto 4), da Diretiva (UE) 2015/2366 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0008)), e uma sociedade de gestão de ativos, mas excluindo as sociedades gestoras de participações no setor dos seguros e as sociedades gestoras de participações no setor dos seguros mistas, na aceção do artigo 212.º, n.º 1, alíneas f) e g), respetivamente, da Diretiva 2009/138/CE;
 
-27) "Entidade do setor financeiro": a) Uma instituição; b) Uma instituição financeira; c) Uma empresa de serviços auxiliares incluída na situação financeira consolidada de uma instituição; d) Uma empresa de seguros; e) Uma empresa de seguros de um país terceiro; f) Uma empresa de resseguros; g) Uma empresa de resseguros de um país terceiro; h) Uma sociedade gestora de participações no setor dos seguros; i) Uma companhia mista; j) Uma sociedade gestora de participações de seguros mista, na aceção do artigo 212.º, n.º1, alínea g), da Diretiva 2009/138/CE; k) Uma empresa excluída do âmbito de aplicação da Diretiva 2009/138/CE, nos termos do artigo 4.º dessa diretiva; l) Uma empresa de um país terceiro com uma atividade de negócios principal comparável a qualquer das entidades a que se referem as alíneas a) a k);
+27) "Entidade do setor financeiro":
 
 a) Uma instituição;
 
@@ -94,19 +94,23 @@ f) Uma empresa de resseguros;
 
 g) Uma empresa de resseguros de um país terceiro;
 
-h) Uma sociedade gestora de participações no setor dos seguros;
-
-i) Uma companhia mista;
-
-j) Uma sociedade gestora de participações de seguros mista, na aceção do artigo 212.º, n.º1, alínea g), da Diretiva 2009/138/CE;
+h) Uma sociedade gestora de participações no setor dos seguros, na aceção do artigo 212.º, n.º 1, ponto f), da Diretiva 2009/138/CE;
 
 k) Uma empresa excluída do âmbito de aplicação da Diretiva 2009/138/CE, nos termos do artigo 4.º dessa diretiva;
 
 l) Uma empresa de um país terceiro com uma atividade de negócios principal comparável a qualquer das entidades a que se referem as alíneas a) a k);
 
-28) "Instituição-mãe num Estado-Membro": uma instituição num Estado-Membro que tenha como filial uma instituição ou uma instituição financeira ou que detenha uma participação numa instituição dessa natureza ou numa instituição financeira e que não seja, ela própria, filial de outra instituição autorizada no mesmo Estado-Membro ou de uma companhia financeira ou companhia financeira mista estabelecida no mesmo Estado-Membro;
+28) "Instituição-mãe num Estado-Membro": uma instituição num Estado-Membro que tenha como filial uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares, ou que detenha uma participação numa instituição, instituição financeira ou empresa de serviços auxiliares e que não seja, ela própria, filial de outra instituição autorizada no mesmo Estado-Membro, ou de uma companhia financeira ou companhia financeira mista estabelecida no mesmo Estado-Membro;
 
 29) "Instituição-mãe na UE": uma instituição-mãe num Estado-Membro que não seja filial de outra instituição autorizada em qualquer Estado-Membro ou de uma companhia financeira ou companhia financeira mista estabelecida em qualquer Estado-Membro;
+
+29-A) "Empresa de investimento-mãe num Estado-Membro": uma instituição-mãe num Estado-Membro que seja uma empresa de investimento;
+
+29-B) "Empresa de investimento-mãe na UE": uma instituição-mãe na UE que seja uma empresa de investimento;
+
+29-C) "Instituição de crédito-mãe num Estado-Membro": uma instituição-mãe num Estado-Membro que seja uma instituição de crédito;
+
+29-D) "Instituição de crédito-mãe na UE": uma instituição-mãe na UE que seja uma instituição de crédito;
 
 30) "Companhia financeira-mãe num Estado-Membro": uma companhia financeira que não seja, ela própria, filial de uma instituição autorizada no mesmo Estado-Membro ou de uma companhia financeira ou companhia financeira mista estabelecida no mesmo Estado-Membro;
 
@@ -124,7 +128,7 @@ l) Uma empresa de um país terceiro com uma atividade de negócios principal com
 
 37) "Controlo": a relação entre uma empresa-mãe e uma filial, na aceção do artigo 1.º da Diretiva 83/349/CEE ou as normas de contabilidade a que a instituição está sujeita por força do Regulamento (CE) n.º 1606/2002, ou uma relação da mesma natureza entre qualquer pessoa singular ou coletiva e uma empresa;
 
-38) "Relação estreita": uma situação em que duas ou mais pessoas singulares ou coletivas se encontram ligadas de uma das seguintes formas: a) Participação sob a forma de detenção, direta ou através de uma relação de controlo, de 20 % ou mais dos direitos de voto ou do capital de uma empresa; b) Controlo; c) Ligação de ambas ou de todas de modo duradouro a um mesmo terceiro através de uma relação de controlo;
+38) "Relação estreita": uma situação em que duas ou mais pessoas singulares ou coletivas se encontram ligadas de uma das seguintes formas:
 
 a) Participação sob a forma de detenção, direta ou através de uma relação de controlo, de 20 % ou mais dos direitos de voto ou do capital de uma empresa;
 
@@ -132,7 +136,7 @@ b) Controlo;
 
 c) Ligação de ambas ou de todas de modo duradouro a um mesmo terceiro através de uma relação de controlo;
 
-39) "Grupo de clientes ligados entre si": a) Duas ou mais pessoas, singulares ou coletivas, que constituam, até prova em contrário, uma única entidade do ponto de vista do risco porque uma delas detém, direta ou indiretamente, o poder de controlo sobre a outra ou as outras; b) Duas ou mais pessoas, singulares ou coletivas, entre as quais não existe qualquer relação de controlo na aceção da alínea a), mas que devam ser consideradas como constituindo uma única entidade do ponto de vista do risco por estarem de tal forma ligadas que, na eventualidade de uma delas se deparar com problemas financeiros, especialmente dificuldades de financiamento ou de reembolso, a outra ou todas as outras terão também, provavelmente, dificuldades de financiamento ou de reembolso; Não obstante as alíneas a) e b), se uma administração central controlar diretamente, ou estiver diretamente ligada a mais do que uma pessoa singular ou coletiva, pode considerar-se que o conjunto constituído pela administração central e por todas as pessoas singulares ou coletivas direta ou indiretamente por aquela controladas, de acordo com a alínea a), ou ligadas, de acordo com a alínea b), não constitui um grupo de clientes ligados entre si. Em contrapartida, a existência de um grupo de clientes ligados entre si, constituído pela administração central e por outras pessoas singulares ou coletivas, pode ser objeto de avaliação separada relativamente a cada uma das pessoas diretamente controladas, de acordo com a alínea a), ou diretamente ligadas, de acordo com a alínea b), e a todas as pessoas singulares e coletivas que sejam controladas por essa pessoa, de acordo com a alínea a), ou que estejam ligadas a essa pessoa, de acordo com a alínea b), incluindo a administração central. O mesmo se aplica no caso das administrações regionais ou das autoridades locais a que é aplicável o artigo 115.º, n.º 2;
+39) "Grupo de clientes ligados entre si":
 
 a) Duas ou mais pessoas, singulares ou coletivas, que constituam, até prova em contrário, uma única entidade do ponto de vista do risco porque uma delas detém, direta ou indiretamente, o poder de controlo sobre a outra ou as outras;
 
@@ -140,7 +144,7 @@ b) Duas ou mais pessoas, singulares ou coletivas, entre as quais não existe qua
 
 40) "Autoridade competente": uma autoridade pública ou um organismo oficialmente reconhecido pelo direito nacional habilitado, por força do direito nacional, a supervisionar as instituições no contexto do sistema de supervisão vigente nesse Estado-Membro;
 
-41) "Autoridade responsável pela supervisão em base consolidada": uma autoridade competente responsável pelo exercício da supervisão em base consolidada das instituições-mãe na UE e das instituições controladas por companhias financeiras-mãe na UE ou por companhias financeiras mistas-mãe na UE;
+41) "Autoridade responsável pela supervisão em base consolidada": uma autoridade competente responsável pelo exercício da supervisão em base consolidada, nos termos do artigo 111.º da Diretiva 2013/36/UE;
 
 42) "Autorização": um ato emanado das autoridades, qualquer que seja a sua forma, de que resulte a faculdade de exercer a atividade;
 
@@ -158,7 +162,7 @@ b) Duas ou mais pessoas, singulares ou coletivas, entre as quais não existe qua
 
 49) "Base subconsolidada": com base na situação consolidada de uma instituição-mãe, companhia financeira-mãe ou companhia financeira mista-mãe, excluindo um subgrupo de entidades, ou com base na situação consolidada de uma instituição-mãe, companhia financeira-mãe ou companhia financeira mista-mãe que não seja em última instância a instituição-mãe, companhia financeira-mãe ou companhia financeira mista-mãe;
 
-50) "Instrumentos financeiros": a) Um contrato que dê origem, simultaneamente, a um ativo financeiro de uma parte e a um passivo financeiro ou instrumento de capital de outra parte; b) Um instrumento especificado no Anexo I, Secção C, da Diretiva 2004/39/CE; c) Um instrumento financeiro derivado; d) Um instrumento financeiro primário; e) Um instrumento de caixa; Os instrumentos a que se referem as alíneas a), b) e c) só são instrumentos financeiros se o seu valor resultar do preço de um instrumento financeiro subjacente ou de outro elemento subjacente, de uma taxa ou de um índice;
+50) "Instrumentos financeiros":
 
 a) Um contrato que dê origem, simultaneamente, a um ativo financeiro de uma parte e a um passivo financeiro ou instrumento de capital de outra parte;
 
@@ -190,23 +194,19 @@ e) Um instrumento de caixa;
 
 60) "Instrumento equiparado a numerário": um certificado de depósito, uma obrigação, incluindo uma obrigação hipotecária ou qualquer outro instrumento não subordinado, que tenha sido emitido pela instituição, pelo qual a instituição já recebeu o pagamento integral, e que é reembolsado incondicionalmente pela instituição pelo seu valor nominal;
 
-61) "Titularização": uma operação ou mecanismo através do qual o risco de crédito associado a uma posição ou conjunto de posições é dividido em tranches, e que apresenta as seguintes características: a) Os pagamentos relativos à operação ou ao mecanismo dependem dos resultados obtidos pela posição ou conjunto de posições; b) A subordinação das tranches determina a distribuição das perdas durante o período de vigência da operação ou do mecanismo;
+61) "Titularização": uma titularização na aceção do artigo 2.º, ponto 1, do Regulamento (UE) 2017/2402;
 
-a) Os pagamentos relativos à operação ou ao mecanismo dependem dos resultados obtidos pela posição ou conjunto de posições;
+62) "Posição de titularização": uma posição de titularização na aceção do artigo 2.º, ponto 19, do Regulamento (UE) 2017/2402;
 
-b) A subordinação das tranches determina a distribuição das perdas durante o período de vigência da operação ou do mecanismo;
-
-62) "Posição de titularização": uma posição em risco sobre uma titularização;
-
-63) "Retitularização": a titularização em que o risco associado a um conjunto de posições em risco subjacentes é estratificado e pelo menos uma das posições em risco subjacentes é uma posição de titularização;
+63) "Retitularização": uma retitularização na aceção do artigo 2.º, ponto 4, do Regulamento (UE) 2017/2402;
 
 64) "Posição de retitularização": uma posição em risco sobre uma retitularização;
 
 65) "Melhoria do risco de crédito": um acordo contratual através do qual a qualidade de crédito de uma posição de titularização é melhorada relativamente à que existia anteriormente, incluindo a melhoria decorrente de tranches de grau hierárquico inferior na titularização e de outros tipos de proteção creditícia;
 
-66) "Entidade com objeto específico de titularização" ou "EOET": trust ou outra entidade jurídica, que não seja uma instituição, criada para realizar uma ou várias operações de titularização, cujas atividades estejam limitadas à realização deste objetivo e cuja estrutura se destine a isolar as obrigações da EOET das da instituição cedente, e na qual os detentores de um interesse económico tenham o direito de o entregar em garantia ou de o transacionar livremente;
+66) "Entidade com objeto específico de titularização" ou "EOET": uma entidade com objeto específico de titularização ou EOET, na aceção do artigo 2.º, ponto 2, do Regulamento (UE) 2017/2402;
 
-67) "Tranche": um segmento do risco de crédito, estabelecido contratualmente, associado a uma posição ou a um conjunto de posições em risco, em que a posição nesse segmento implica um risco de perda de crédito superior ou inferior a uma posição de igual montante noutro segmento, sem considerar qualquer proteção creditícia prestada por terceiros diretamente aos detentores de posições nesse segmento ou noutros segmentos;
+67) "Tranche": uma tranche na aceção do artigo 2.º, ponto 6, do Regulamento (UE) 2017/2402;
 
 68) "Avaliação ao preço de mercado": a avaliação de posições aos preços de encerramento imediatamente disponíveis provenientes de fontes independentes, tais como cotações da bolsa, cotações eletrónicas ou cotações provenientes de vários corretores independentes reconhecidos;
 
@@ -214,15 +214,25 @@ b) A subordinação das tranches determina a distribuição das perdas durante o
 
 70) "Verificação independente dos preços": um processo que consiste em verificar periodicamente a precisão e a independência dos preços de mercado e dos dados utilizados na avaliação por modelo;
 
-71) "Fundos próprios elegíveis": a soma do seguinte: a) Fundos próprios de nível 1, tal como referidos no artigo 25.º; b) Fundos próprios de nível 2, tal como referidos no artigo 71.º, iguais ou inferiores a um terço dos fundos próprios de nível 1;
+71) "Fundos próprios elegíveis": o seguinte:
 
-a) Fundos próprios de nível 1, tal como referidos no artigo 25.º;
+a) Para efeitos da Parte II, Título III, a soma do seguinte:
 
-b) Fundos próprios de nível 2, tal como referidos no artigo 71.º, iguais ou inferiores a um terço dos fundos próprios de nível 1;
+i) fundos próprios de nível 1, tal como referidos no artigo 25.º, sem aplicação da dedução prevista no artigo 36.º, n.º1, alínea k), subalínea i),
 
-72) "Bolsa reconhecida": uma bolsa que satisfaz cumulativamente as seguintes condições: a) É um mercado regulamentado; b) Dispõe de um mecanismo de compensação segundo o qual os contratos enumerados no Anexo II estão sujeitos a requisitos de margens diárias que garantem, na opinião das autoridades competentes, uma proteção adequada;
+ii) fundos próprios de nível 2, tal como referidos no artigo 71.º, iguais ou inferiores a um terço dos fundos próprios de nível 1, calculados nos termos da subalínea i) do presente ponto;
 
-a) É um mercado regulamentado;
+b) [▼M8](http://publications.europa.eu/resource/celex/32019R0876)
+
+Para efeitos do artigo 97.º, a soma do seguinte:
+
+i) fundos próprios de nível 1, tal como referidos no artigo 25.º,
+
+ii) fundos próprios de nível 2, tal como referidos no artigo 71.º, iguais ou inferiores a um terço dos fundos próprios de nível 1.
+
+72) "Bolsa reconhecida": uma bolsa que satisfaz cumulativamente as seguintes condições:
+
+a) É um mercado regulamentado ou um mercado de um país terceiro considerado equivalente a um mercado regulamentado nos termos do procedimento definido no artigo 25.º, n.º 4, alínea a), da Diretiva 2014/65/UE do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0009));
 
 b) Dispõe de um mecanismo de compensação segundo o qual os contratos enumerados no Anexo II estão sujeitos a requisitos de margens diárias que garantem, na opinião das autoridades competentes, uma proteção adequada;
 
@@ -244,17 +254,13 @@ b) Dispõe de um mecanismo de compensação segundo o qual os contratos enumerad
 
 81) "Créditos à exportação que beneficiam de apoio oficial": empréstimos ou créditos destinados a financiar a exportação de bens e serviços que beneficiam de garantias, seguros ou financiamento direto prestado por uma agência oficial de crédito à exportação;
 
-82) "Venda com acordo de recompra" e "compra com acordo de revenda": uma operação mediante a qual uma instituição ou a sua contraparte transfere valores mobiliários, mercadorias ou direitos garantidos relativos: a) Ao direito a valores mobiliários ou mercadorias, desde que essa garantia seja emitida por uma bolsa reconhecida que detenha os direitos aos valores mobiliários ou às mercadorias e a operação não permita à instituição transferir ou dar em garantia um determinado valor mobiliário ou mercadoria a mais de uma contraparte em simultâneo, comprometendo-se a efetuar a sua recompra; b) Aos valores mobiliários ou mercadorias substitutos, da mesma natureza, a um preço determinado e numa determinada data fixada ou a fixar pela entidade que efetua a transferência, constituindo esta operação uma "venda com acordo de recompra" para a instituição que vende os valores mobiliários ou as mercadorias e uma "compra com acordo de revenda" para a instituição que os adquire;
-
-a) Ao direito a valores mobiliários ou mercadorias, desde que essa garantia seja emitida por uma bolsa reconhecida que detenha os direitos aos valores mobiliários ou às mercadorias e a operação não permita à instituição transferir ou dar em garantia um determinado valor mobiliário ou mercadoria a mais de uma contraparte em simultâneo, comprometendo-se a efetuar a sua recompra;
-
-b) Aos valores mobiliários ou mercadorias substitutos, da mesma natureza, a um preço determinado e numa determinada data fixada ou a fixar pela entidade que efetua a transferência, constituindo esta operação uma "venda com acordo de recompra" para a instituição que vende os valores mobiliários ou as mercadorias e uma "compra com acordo de revenda" para a instituição que os adquire;
+82) "Venda com acordo de recompra" e "compra com acordo de revenda": uma operação mediante a qual uma instituição ou a sua contraparte transfere valores mobiliários, mercadorias ou direitos garantidos relativos ao direito a valores mobiliários ou mercadorias, desde que essa garantia seja emitida por uma bolsa reconhecida que detenha os direitos aos valores mobiliários ou às mercadorias e a operação não permita à instituição transferir ou dar em garantia um determinado valor mobiliário ou mercadoria a mais de uma contraparte em simultâneo, comprometendo-se a efetuar a sua recompra ou aos valores mobiliários ou mercadorias substitutos, da mesma natureza, a um preço determinado e numa determinada data fixada ou a fixar pela entidade que efetua a transferência, constituindo esta operação uma «venda com acordo de recompra» para a instituição que vende os valores mobiliários ou as mercadorias e uma «compra com acordo de revenda» para a instituição que os adquire;
 
 83) "Operação de recompra": qualquer operação regida por uma "venda com acordo de recompra" ou uma "compra com acordo de revenda";
 
 84) "Acordo de recompra simples": operação de recompra de um único ativo, ou de ativos similares não complexos, e não de um cabaz de ativos;
 
-85) "Posições detidas para efeitos de negociação": a) Posições próprias e posições resultantes da prestação de serviços a clientes e da criação de mercado; b) Posições destinadas a revenda a curto prazo; c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas ou esperadas, entre os preços de compra e de venda ou de outras variações de preço ou de taxa de juro;
+85) "Posições detidas para efeitos de negociação":
 
 a) Posições próprias e posições resultantes da prestação de serviços a clientes e da criação de mercado;
 
@@ -262,17 +268,17 @@ b) Posições destinadas a revenda a curto prazo;
 
 c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas ou esperadas, entre os preços de compra e de venda ou de outras variações de preço ou de taxa de juro;
 
-86) "Carteira de negociação": todas as posições em instrumentos financeiros e em mercadorias detidas por uma instituição, seja para efeitos de negociação, seja para cobertura de posições detidas para efeitos de negociação;
+86) "Carteira de negociação": todas as posições em instrumentos financeiros e em mercadorias detidas por uma instituição, seja para efeitos de negociação, seja para cobertura de posições detidas para efeitos de negociação, nos termos do artigo 104.º;
 
 87) "Sistema de negociação multilateral": um sistema de negociação multilateral na aceção do artigo 4.º, ponto 15, da Diretiva 2004/39/CE;
 
-88) "Contraparte central qualificada": uma contraparte central que tenha sido autorizada nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012 ou reconhecida nos termos do artigo 25.º do mesmo regulamento;
+88) "Contraparte central qualificada" ou "QCCP": uma contraparte central que tenha sido autorizada nos termos do artigo 14.º do Regulamento (UE) n.º 648/2012 ou reconhecida nos termos do artigo 25.º do mesmo regulamento;
 
 89) "Fundo de proteção": um fundo criado por uma CCP nos termos do artigo 42.º do Regulamento (UE) 648/2012 e utilizado nos termos do artigo 45.º desse regulamento;
 
 90) "Contribuição pré-financiada para o fundo de proteção de uma CCP": uma contribuição para o fundo de proteção de uma CCP que seja paga por uma instituição;
 
-91) "Risco comercial": uma exposição corrente, incluindo a margem de variação devida ao membro compensador mas ainda não recebida, e uma exposição potencial futura de um membro compensador ou de um cliente de uma CCP resultante de contratos e das operações enumeradas no artigo 301.º, n.º 1, alíneas a) a e), bem como a margem inicial;
+91) "Risco comercial": uma exposição corrente, incluindo a margem de variação devida ao membro compensador, mas ainda não recebida, e uma exposição potencial futura de um membro compensador ou de um cliente a uma CCP resultante dos contratos e operações enumerados no artigo 301.º, n.º 1, alíneas a), b) e c), bem como a margem inicial;
 
 92) "Mercado regulamentado": um mercado regulamentado na aceção do artigo 4.º, ponto 14, da Diretiva 2004/39/CE;
 
@@ -282,13 +288,13 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 95) "Ajustamento para risco de crédito": o montante das provisões específicas e gerais para perdas com empréstimos resultantes de riscos de crédito que tenha sido contabilizado nas demonstrações financeiras da instituição de acordo com o quadro contabilístico aplicável;
 
-96) "Cobertura interna": uma posição que compense substancialmente os elementos da componente de risco entre uma posição ou conjunto de posições da carteira de negociação e fora da carteira de negociação;
+96) "Cobertura interna": uma posição que compense substancialmente os elementos da componente de risco entre uma posição da carteira de negociação e uma ou mais posições extra carteira de negociação, ou entre duas mesas de negociação;
 
 97) "Obrigação de referência": uma obrigação utilizada para determinar o valor de liquidação em numerário de um derivado de crédito;
 
-98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco [([^24])](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntr24-L_2013176PT.01000101-E0024) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
+98) "Agência de notação externa" ou "ECAI": uma agência de notação de risco registada ou certificada nos termos do Regulamento (CE) n.º 1060/2009 do Parlamento Europeu e do Conselho, de 16 de setembro de 2009, relativo às agências de notação de risco ([^10^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0010)) ou um banco central que emita notações de risco isentas da aplicação do referido regulamento;
 
-99) "ECAI reconhecida": uma ECAI reconhecida por uma instituição;
+99) "ECAI reconhecida": uma ECAI designada por uma instituição;
 
 100) "Outro rendimento integral acumulado": a mesma aceção que na Norma Internacional de Contabilidade (IAS) 1, consoante aplicável por força do Regulamento (CE) n.º 1606/2002;
 
@@ -312,7 +318,7 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 110) "Distribuições": o pagamento de dividendos ou de juros, sob qualquer forma;
 
-111) "Instituição financeira": uma instituição financeira na aceção do artigo 13.º, ponto 25, alíneas b) e d), da Diretiva 2009/138/CE;
+111) "Empresa financeira": uma empresa financeira na aceção do artigo 13.º, ponto 25, alíneas b) e d), da Diretiva 2009/138/CE;
 
 112) "Fundo para riscos bancários gerais": um fundo para riscos bancários gerais na aceção do artigo 38.º da Diretiva 86/635/CEE;
 
@@ -344,9 +350,9 @@ c) Posições destinadas a tirar partido das diferenças a curto prazo, efetivas
 
 126) "Participação sintética": um investimento de uma instituição num instrumento financeiro cujo valor esteja diretamente ligado ao valor dos instrumentos de capital emitidos por uma entidade do setor financeiro;
 
-127) "Sistema de contragarantias": um sistema que reúna cumulativamente as seguintes condições: a) As instituições estão abrangidas pelo mesmo sistema de proteção institucional a que se refere o artigo 113.º, n.º 7; b) As instituições estão totalmente consolidadas, de acordo com o artigo 1.º, n.º 1, alíneas b), c), d), ou n.º 2 da Diretiva 83/349/CEE e estão incluídas na supervisão em base consolidada de uma instituição que seja a instituição-mãe num Estado-Membro de acordo com a Parte I, Título II, Capítulo 2, do presente regulamento, e estão sujeitas a um requisito de fundos próprios; c) A instituição-mãe num Estado-Membro e as filiais estão estabelecidas no mesmo Estado-Membro e estão sujeitas a autorização e supervisão pela mesma autoridade competente; d) A instituição-mãe num Estado-Membro e as filiais celebraram um acordo de responsabilidade contratual ou legal que protege essas instituições e, em particular, garante a respetiva liquidez e solvência, a fim de evitar a falência, caso tal venha a ser necessário; e) Foram tomadas medidas para assegurar a rápida provisão de meios financeiros, em termos de capital e liquidez, se os termos do acordo de responsabilidade contratual ou legal a que se refere a alínea d) assim o exigir; f) A adequação dos acordos a que referem as alíneas d) e e) é controlada regularmente pela autoridade competente; g) O prazo mínimo de pré-aviso para a saída voluntária de uma filial do acordo de responsabilidade é de 10 anos; h) A autoridade está habilitada a proibir a saída voluntária de uma filial do acordo de responsabilidade.
+127) "Sistema de contragarantias": um sistema que reúna cumulativamente as seguintes condições:
 
-a) As instituições estão abrangidas pelo mesmo sistema de proteção institucional a que se refere o artigo 113.º, n.º 7;
+a) As instituições estão abrangidas pelo mesmo sistema de proteção institucional a que se refere o artigo 113.º, n.º 7, ou estão associadas de modo permanente a uma rede de um organismo central;
 
 b) As instituições estão totalmente consolidadas, de acordo com o artigo 1.º, n.º 1, alíneas b), c), d), ou n.º 2 da Diretiva 83/349/CEE e estão incluídas na supervisão em base consolidada de uma instituição que seja a instituição-mãe num Estado-Membro de acordo com a Parte I, Título II, Capítulo 2, do presente regulamento, e estão sujeitas a um requisito de fundos próprios;
 
@@ -362,8 +368,88 @@ g) O prazo mínimo de pré-aviso para a saída voluntária de uma filial do acor
 
 h) A autoridade está habilitada a proibir a saída voluntária de uma filial do acordo de responsabilidade.
 
-128) "Elementos distribuíveis", o montante dos lucros no final do último exercício, acrescido dos lucros transitados e das reservas disponíveis para esse efeito antes das distribuições aos detentores de instrumentos de fundos próprios e deduzidas as perdas transitadas, os lucros que não sejam distribuíveis por força de disposições legislativas ou dos estatutos da instituição e as verbas colocadas em reservas não distribuíveis nos termos do direito nacional aplicável ou dos estatutos da instituição, sendo essas perdas e reservas determinadas com base nas contas individuais da instituição e não com base nas contas consolidadas.
+128) "Elementos distribuíveis": o montante dos lucros no final do último exercício, acrescido dos lucros transitados e das reservas disponíveis para esse efeito, antes das distribuições aos detentores de instrumentos de fundos próprios, e deduzidas as perdas transitadas, os lucros que não sejam distribuíveis por força do direito da União ou do direito nacional ou dos estatutos da instituição e as verbas colocadas em reservas não distribuíveis nos termos do direito nacional ou dos estatutos da instituição, em cada caso no que se refere à categoria específica de instrumentos de fundos próprios a que dizem respeito o direito da União, o direito nacional ou os estatutos da instituição, sendo esses lucros, perdas e reservas determinados com base nas contas individuais da instituição e não com base nas contas consolidadas;
 
-2. As referências no presente regulamento a imóveis destinados à habitação, a imóveis para fins comerciais ou a hipotecas sobre esses bens imóveis incluem as ações de empresas finlandesas de construção de imóveis destinados à habitação, que atuem de acordo com a Lei finlandesa da construção de habitações, de 1991, ou legislação posterior equivalente. Os Estados-Membros ou respetivas autoridades competentes podem permitir que as ações que constituam uma detenção indireta equivalente de bens imobiliários sejam tratadas como uma detenção direta de bens imobiliários, desde que essa detenção indireta esteja expressamente regulada no direito nacional do Estado-Membro em causa e que, quando dada em garantia, proporcione uma proteção equivalente aos credores.
+129) "Gestor de créditos": um gestor de créditos na aceção do artigo 2.º, ponto 13, do Regulamento (UE) 2017/2402;
+
+130) "Autoridade de resolução": uma autoridade de resolução na aceção do artigo 2.º, n.º 1, ponto 18, da Diretiva 2014/59/UE;
+
+131) "Entidade de resolução": uma entidade de resolução na aceção do artigo 2.º, n.º 1, ponto 83-A), da Diretiva 2014/59/UE;
+
+132) "Grupo de resolução": um grupo de resolução na aceção do artigo 2.º, n.º 1, ponto 83-B), da Diretiva 2014/59/UE;
+
+133) "Instituição de importância sistémica global" ou "G-SII": uma G-SII que tenha sido identificada nos termos do artigo 131.º, n.^os^ 1 e 2, da Diretiva 2013/36/UE;
+
+134) "Instituição de importância sistémica global extra-UE" ou "G-SII extra-UE": um grupo bancário ou banco de importância sistémica global (G-SIB) que não seja G-SII e que esteja incluído na lista de G-SIB publicada pelo Conselho de Estabilidade Financeira, atualizada regularmente;
+
+135) "Filial importante": uma filial que, em base individual ou em base consolidada, satisfaça uma das seguintes condições:
+
+a) Detém mais de 5 % dos ativos consolidados ponderados pelo risco da sua empresa-mãe;
+
+b) Gera mais de 5 % do total das receitas de exploração da sua empresa-mãe;
+
+c) A medida da exposição total da filial, a que se refere o artigo 429.º, n.º 4, do presente regulamento, é superior a 5 % da medida da exposição total consolidada da sua empresa-mãe;
+
+136) "Entidade G-SII": uma entidade com personalidade jurídica que seja uma G-SII ou faça parte de uma G-SII ou de uma G-SII extra-UE;
+
+137) "Instrumento de recapitalização interna" (*bail in*): um instrumento de recapitalização interna na aceção do artigo 2.º, n.º 1, ponto 57), da Diretiva 2014/59/UE;
+
+138) "Grupo": um grupo de empresas das quais pelo menos uma seja uma instituição e que seja composto por uma empresa-mãe e respetivas filiais ou por empresas ligadas entre si nos termos do artigo 22.º da Diretiva 2013/34/UE do Parlamento Europeu e do Conselho ([^11^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0011));
+
+139) "Operação de financiamento através de valores mobiliários" ou "OFVM": uma operação de recompra, uma operação de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, ou uma operação de empréstimo com imposição de margem;
+
+140) "Margem inicial" ou "MI": uma garantia, com exceção da margem de variação, cobrada ou dada a uma entidade com o objetivo de cobrir a exposição corrente e potencial futura de uma operação ou de uma carteira de operações durante o período necessário para liquidar essas operações, ou para voltar a cobrir o respetivo risco de mercado, na sequência do incumprimento da contraparte na operação ou carteira de operações;
+
+141) "Risco de mercado": o risco de perdas decorrentes de movimentos dos preços de mercado, inclusive das taxas de câmbio ou dos preços das mercadorias;
+
+142) "Risco cambial": o risco de perdas decorrentes de movimentos das taxas de câmbio;
+
+143) "Risco de mercadorias": o risco de perdas decorrentes de movimentos dos preços de mercadorias;
+
+144) "Mesa de negociação": um grupo bem definido de operadores criado pela instituição para gerir conjuntamente uma carteira de posições da carteira de negociação de acordo com uma estratégia comercial bem definida e coerente e que opera ao abrigo da mesma estrutura de gestão dos riscos;
+
+145) "Instituição de pequena dimensão e não complexa": uma instituição que reúna cumulativamente as seguintes condições:
+
+a) Não é uma instituição de grande dimensão:
+
+b) O valor total dos seus ativos em base individual ou, quando aplicável, em base consolidada nos termos do presente regulamento e da Diretiva 2013/36/UE é, em média, igual ou inferior ao limiar de 5 mil milhões de euros no período de quatro anos imediatamente anterior ao período de reporte anual em curso; os Estados-Membros podem baixar esse limiar;
+
+c) Não está sujeita a nenhuma obrigação ou está sujeita a obrigações simplificadas no que se refere ao planeamento da recuperação e da resolução nos termos do artigo 4.º da Diretiva 2014/59/UE;
+
+d) O volume das suas atividades da carteira de negociação é classificado como pequeno na aceção do artigo 94.º, n.º 1;
+
+e) O valor total das suas posições em derivados detidas para efeitos de negociação não excede 2 % do total dos seus ativos patrimoniais e extrapatrimoniais, e o valor total da globalidade das suas posições em derivados não excede 5 %, sendo ambos os valores calculados nos termos do artigo 273.º-A, n.º 3;
+
+f) Mais de 75 % do total dos ativos consolidados e do total de passivos consolidados da instituição, excluindo em ambos os casos as exposições intragrupo, dizem respeito a atividades com contrapartes localizadas no Espaço Económico Europeu;
+
+g) Não utiliza modelos internos para cumprir os requisitos prudenciais nos termos do presente regulamento exceto no que diz respeito às filiais que utilizem modelos internos desenvolvidos a nível do grupo, desde que o grupo esteja sujeito aos requisitos de divulgação estabelecidos no artigo 433.º-A ou no artigo 433.º-C em base consolidada;
+
+h) Não comunicou à autoridade competente nenhuma objeção quanto a ser classificada como instituição de pequena dimensão e não complexa;
+
+i) A autoridade competente não decidiu que a instituição não deve ser considerada uma instituição de pequena dimensão e não complexa, com base numa análise da sua dimensão, interligação, complexidade e perfil de risco;
+
+146) "Instituição de grande dimensão": uma instituição que preencha qualquer uma das seguintes condições:
+
+a) É uma G-SII;
+
+b) Foi identificada como outra instituição de importância sistémica (O-SII) nos termos do artigo 131.º, n.^os^ 1 e 3, da Diretiva 2013/36/UE;
+
+c) É, no Estado-Membro em que está estabelecida, uma das três maiores instituições em termos de valor total de ativos;
+
+d) O valor total dos seus ativos em base individual ou, se aplicável, com base na sua situação consolidada nos termos do presente regulamento e da Diretiva 2013/36/UE é igual ou superior a 30 mil milhões de euros;
+
+147) "Filial de grande dimensão": uma filial considerada uma instituição de grande dimensão;
+
+148) "Instituição não cotada": uma instituição que não emitiu valores mobiliários que estejam admitidos à negociação num mercado regulamentado de qualquer Estado-Membro, na aceção do artigo 4.º, n.º 1, ponto 21), da Diretiva 2014/65/UE;
+
+149) Entende-se por "relatório financeiro", para efeitos da parte VIII, um relatório financeiro na aceção dos artigos 4.º e 5.º da Diretiva 2004/109/CE do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0012)).
+
+[**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 2. As referências no presente regulamento a bens imóveis, a imóveis destinados à habitação, a imóveis para fins comerciais ou a hipotecas sobre esses bens imóveis incluem as ações de empresas finlandesas de construção de imóveis destinados à habitação, que atuem de acordo com a Lei finlandesa da construção de habitações, de 1991, ou legislação posterior equivalente. Os Estados-Membros ou respetivas autoridades competentes podem permitir que as ações que constituam uma detenção indireta equivalente de bens imóveis sejam tratadas como uma detenção direta de bens imóveis, desde que**◄** essa detenção indireta esteja expressamente regulada no direito nacional do Estado-Membro em causa e que, quando dada em garantia, proporcione uma proteção equivalente aos credores.
 
 3. O financiamento do comércio a que se refere o n.º 1, ponto 80, é, em geral, financiamento não utilizado, que requer documentos comprovativos da operação satisfatórios para cada pedido de mobilização, permitindo a recusa do financiamento em caso de dúvidas sobre a qualidade de crédito ou sobre os documentos comprovativos da operação; o reembolso das posições em risco associadas ao financiamento do comércio é, em geral, independente do mutuário, provindo os fundos de valores recebidos de importadores ou das receitas resultantes da venda dos bens subjacentes.
+
+4. A EBA elabora projetos de normas técnicas de regulamentação para especificar as circunstâncias em que estão reunidas as condições definidas no n.º 1, ponto 39).
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 28 de junho de 2020.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.

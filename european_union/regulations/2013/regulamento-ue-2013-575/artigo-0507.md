@@ -1,5 +1,13 @@
 ###### Artigo 507.º — Grandes riscos
 
-Até 31 de dezembro de 2015, a Comissão examina a aplicação do artigo 400.º, n.º 1, alínea j) e do artigo 400.º, n.º 2, incluindo a questão de saber se as isenções previstas no artigo 400.º, n.º 2, devem ser discricionárias, e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre essa matéria, acompanhado, se for caso disso, de uma proposta legislativa.
+1.
 
-No que se refere à eliminação potencial do poder discricionário dos Estados-Membros, nos termos do artigo 400.º, n.º 2, alínea c), e à sua potencial aplicação a nível da União, a reapreciação deve ter particularmente em conta a eficiência da gestão de grupos de risco, assegurando simultaneamente a existência de garantias suficientes para assegurar a estabilidade financeira em todos os Estados-Membros nos quais uma entidade de um grupo está constituída.
+A EBA controla a utilização das isenções previstas no artigo 390.º, n.º 6, alínea b), no artigo 400.º, n.º 1, alíneas f) a m), e no artigo 400.º, n.º 2, alínea a) e alíneas c) a g), i), j) e k), e até 28 de junho de 2021 apresenta à Comissão um relatório em que avalie o impacto quantitativo que teria a supressão dessas isenções ou a fixação de um limite para a sua utilização. Esse relatório deve avaliar, em particular, para cada isenção prevista naqueles artigos:
+
+a) O número de grandes riscos isentos em cada Estado-Membro;
+
+b) O número de instituições que utilizam a isenção em cada Estado-Membro;
+
+c) O montante agregado das posições em risco isentas em cada Estado-Membro.
+
+2. Até 31 de dezembro de 2023, a Comissão apresenta um relatório ao Parlamento Europeu e ao Conselho sobre a aplicação das derrogações a que se referem o artigo 390.º, n.º 4, e o artigo 401.º, n.º 2, em relação aos métodos de cálculo do valor da posição em risco das operações de financiamento através de valores mobiliários, e em particular a necessidade de ter em conta alterações das normas internacionais que determinam os métodos desse cálculo.

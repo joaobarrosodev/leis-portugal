@@ -16,7 +16,9 @@ Até 31 de dezembro de 2015, a Comissão avalia a adequação e o impacto da imp
 
 4. Os ativos representativos de créditos e outras posições em risco sobre empresas de investimento reconhecidas de países terceiros podem estar sujeitos ao tratamento previsto no n.º 1.
 
-5. Os limites previstos no presente artigo podem ser excedidos no que se refere a posições em risco na carteira de negociação da instituição se estiverem reunidas as seguintes condições:
+5.
+
+Os limites previstos no presente artigo podem ser excedidos no que se refere a posições em risco na carteira de negociação da instituição se estiverem reunidas as seguintes condições:
 
 a) Os riscos extra carteira de negociação sobre o cliente ou grupo de clientes ligados em questão não excedem o limite estabelecido no n.º 1, sendo este limite calculado por referência aos fundos próprios elegíveis, de forma a que o excedente tenha origem unicamente na carteira de negociação;
 
@@ -30,7 +32,7 @@ Relativamente a cada caso em que o limite tenha sido excedido, a instituição c
 
 6. Apenas para efeitos do presente número, por medidas estruturais entendem-se as medidas adotadas por um Estado-Membro e implementadas pelas autoridades competentes desse Estado-Membro antes da entrada em vigor de um diploma legalque as harmonize explicitamente, que exija que as instituições de crédito autorizadas nesse Estado-Membro reduzam as suas posições em risco sobre diferentes entidades jurídicas em função das atividades que desenvolvam e independentemente da localização dessas atividades, tendo em vista proteger os depositantes e preservar a estabilidade financeira.
 
-Não obstante o n.º 1 do presente artigo e o artigo 400.º, n.º 1, alínea f), caso os Estados-Membros adotem legislação nacional que exija a adoção de medidas estruturais dentro de um grupo bancário, as autoridades competentes podem exigir que as instituições do grupo bancário que detenham depósitos cobertos por um sistema de garantia de depósitos, de acordo com a Diretiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de maio de 1994, relativa aos sistemas de garantia de depósitos [([^29])](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntr29-L_2013176PT.01000101-E0029), ou por um sistema de garantia de depósitos equivalente num país terceiro, apliquem um limite de grandes riscos inferior a 25 % mas não inferior a 15 % entre 31 de dezembro de 2014 e 30 de junho de 2015, e não inferior a 10 % a partir de 1 de julho de 2015 em base subconsolidada, nos termos do artigo 11.º, n.º 5 aos riscos intragrupo quando esses riscos consistirem em riscos sobre uma entidade não pertencente ao mesmo subgrupo no que respeita às medidas estruturais.
+Não obstante o n.º 1 do presente artigo e o artigo 400.º, n.º 1, alínea f), caso os Estados-Membros adotem legislação nacional que exija a adoção de medidas estruturais dentro de um grupo bancário, as autoridades competentes podem exigir que as instituições do grupo bancário que detenham depósitos cobertos por um sistema de garantia de depósitos, de acordo com a Diretiva 94/19/CE do Parlamento Europeu e do Conselho, de 30 de maio de 1994, relativa aos sistemas de garantia de depósitos ([^19^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0019)), ou por um sistema de garantia de depósitos equivalente num país terceiro, [**►C1**](http://publications.europa.eu/resource/celex/32013R0575R%2801%29) apliquem um limite de grandes riscos inferior a 25 % mas não inferior a 15 % entre 28 de junho de 2013 e 30 de junho de 2015,**◄** e não inferior a 10 % a partir de 1 de julho de 2015 em base subconsolidada, nos termos do artigo 11.º, n.º 5 aos riscos intragrupo quando esses riscos consistirem em riscos sobre uma entidade não pertencente ao mesmo subgrupo no que respeita às medidas estruturais.
 
 Para efeitos deste número, devem estar preenchidas as seguintes condições:
 
@@ -40,7 +42,9 @@ b) as autoridades competentes aplicam um limite uniforme aos riscos a que se ref
 
 A aplicação desta metodologia não prejudica o exercício efetivo da supervisão em base consolidada e não pode implicar efeitos adversos desproporcionados para a totalidade do sistema financeiro ou partes dele noutros Estados-Membros ou na União no seu todo, nem tão pouco constituir ou criar um obstáculo ao funcionamento do mercado interno.
 
-7. Antes de adotarem as medidas estruturais específicas a que se refere o n.º 6 em matéria de grandes riscos, as autoridades competentes notificam o Conselho, a Comissão, as autoridades competentes em causa e a EBA, pelo menos dois meses antes da publicação da decisão de adoção das medidas estruturais, e apresentam provas quantitativas ou qualitativas relevantes da totalidade dos seguintes elementos:
+7.
+
+Antes de adotarem as medidas estruturais específicas a que se refere o n.º 6 em matéria de grandes riscos, as autoridades competentes notificam o Conselho, a Comissão, as autoridades competentes em causa e a EBA, pelo menos dois meses antes da publicação da decisão de adoção das medidas estruturais, e apresentam provas quantitativas ou qualitativas relevantes da totalidade dos seguintes elementos:
 
 a) O âmbito das atividades que estão sujeitas às medidas estruturais;
 

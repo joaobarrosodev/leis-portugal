@@ -1,5 +1,23 @@
-###### Artigo 258.º — Redução dos montantes das posições ponderadas pelo risco
+###### Artigo 258.º — Condições para a utilização do Método das Notações Internas (SEC-IRBA)
 
-Quando for atribuído a uma posição de titularização um ponderador de risco de 1 250 %, as instituições podem, nos termos do artigo 36.º, n.º 1, alínea k), e em alternativa à inclusão da posição no seu cálculo dos montantes das posições ponderadas pelo risco, deduzir dos fundos próprios principais de nível 1 o valor da posição em risco. Para esse efeito, o cálculo do valor da posição em risco pode refletir a proteção real de crédito elegível de forma consistente com o disposto no artigo 257.º.
+1.
 
-Quando uma instituição cedente utilizar esta alternativa, pode subtrair 12,5 vezes o montante deduzido nos termos do artigo 36.º, n.º 1, alínea k), do montante especificado no artigo 252.º como o montante da posição ponderada pelo risco que seria calculado no momento atual para as posições em risco titularizadas, se não tivesse ocorrido a titularização.
+As instituições utilizam o método SEC-IRBA para calcular os montantes das posições ponderadas pelo risco em relação a uma posição de titularização caso estejam reunidas as seguintes condições:
+
+a) A posição é garantida por um conjunto IRB ou um conjunto misto, desde que, neste último caso, a instituição esteja apta a calcular o KIRB, nos termos da secção 3, relativamente a pelo menos 95 % do montante da posição em risco subjacente;
+
+b) Existem informações suficientes em relação às posições em risco subjacentes da titularização para que a instituição esteja apta a calcular o KIRB; e
+
+c) A instituição não foi impedida de utilizar o SEC-IRBA no que se refere a uma determinada posição de titularização nos termos do n.º 2.
+
+2.
+
+As autoridades competentes podem, numa base casuística, impedir a utilização do SEC-IRBA caso as titularizações tenham características de elevada complexidade ou risco. Para esse efeito, podem considerar-se características de elevada complexidade ou risco:
+
+a) Uma melhoria do risco de crédito suscetível de ser erodida por fatores distintos das perdas de carteira;
+
+b) Conjuntos de posições em risco subjacentes com um elevado grau de correlação interna em resultado de uma concentração das posições em risco num único setor ou área geográfica;
+
+c) Operações em que o reembolso das posições de titularização é altamente dependente de fatores de risco não refletidos no valor do KIRB; ou
+
+d) Uma repartição das perdas entre tranches que seja altamente complexa.

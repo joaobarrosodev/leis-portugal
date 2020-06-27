@@ -1,3 +1,5 @@
-###### Artigo 260.º — Montantes máximos ponderados pelo risco
+###### Artigo 260.º — Tratamento das titularizações STS de acordo com o SEC-IRBA
 
-A instituição cedente, a instituição patrocinadora ou outras instituições que podem calcular o KIRB podem limitar os montantes das posições ponderadas pelo risco calculados no que diz respeito às suas posições numa titularização aos que conduziriam a requisitos de fundos próprios nos termos do artigo 92 n.º 3, iguais à soma de 8 % dos montantes das posições ponderadas pelo risco, se os ativos não fossem objeto de uma operação de titularização e ficassem inscritos no balanço da instituição com os montantes das perdas esperadas associados a essas posições.
+De acordo com o SEC-IRBA, o ponderador de risco para determinada posição numa titularização STS é calculado nos termos do artigo 259.º, sob reserva das seguintes modificações:
+
+limite mínimo para os ponderadores de risco aplicáveis às posições de titularização prioritárias = 10 %

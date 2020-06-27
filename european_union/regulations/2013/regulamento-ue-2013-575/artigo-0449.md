@@ -20,7 +20,7 @@ h) Os métodos de cálculo dos montantes das posições ponderadas pelo risco qu
 
 i) Os tipos de EOET que a instituição, como patrocinadora, utiliza para titularizar posições em risco de terceiros, incluindo se, de que modo e até que ponto a instituição está exposta a essas EOET, separadamente para as posições em risco patrimoniais e extrapatrimoniais, bem como uma lista das entidades que a instituição gere ou aconselha e que investem quer nas posições de titularização titularizadas pela instituição quer em EOET por ela patrocinadas;
 
-j) Uma síntese das políticas contabilísticas da instituição em matéria de atividades de titularização, nomeadamente: i) se as operações são tratadas como vendas ou como financiamentos, ii) o reconhecimento dos ganhos nas vendas, iii) os métodos, os pressupostos fundamentais, as contribuições e as variações relativamente ao período anterior utilizados para avaliar posições de titularização, iv) o tratamento das titularizações sintéticas, caso não sejam abrangidas por outras políticas contabilísticas, v) o modo como são avaliados os ativos que aguardam titularização e se são registados extra carteira de negociação ou na carteira de negociação das instituições, vi) as políticas de reconhecimento patrimonial de elementos do passivo em relação a dispositivos que podem exigir um apoio financeiro da instituição a favor dos ativos titularizados;
+j) Uma síntese das políticas contabilísticas da instituição em matéria de atividades de titularização, nomeadamente:
 
 i) se as operações são tratadas como vendas ou como financiamentos,
 
@@ -40,7 +40,7 @@ l) Se aplicável, uma descrição do Método de Avaliação Interna, conforme es
 
 m) Uma explicação de variações significativas em relação a qualquer uma das divulgações quantitativas a que se referem as alíneas n) a q) desde o último período de reporte;
 
-n) Separadamente para os elementos da carteira de negociação e extra carteira de negociação, as seguintes informações por tipo de posição em risco: i) o montante total das posições em risco residuais titularizadas pela instituição, separadamente para as titularizações tradicionais e sintéticas e as titularizações em que a instituição intervém apenas como patrocinador, ii) o montante agregado das posições de titularização patrimonial retidas ou compradas e das posições em risco de titularização extrapatrimonial, iii) o montante agregado de ativos que aguardam titularização, iv) relativamente aos instrumentos titularizados sujeitos a um regime de amortização antecipada, as posições em risco agregadas atribuídas, respetivamente, aos interesses do cedente e dos investidores, os requisitos de fundos próprios agregados aplicados à instituição relativamente ao interesse do cedente e os requisitos de fundos próprios agregados aplicados à instituição relativamente às quotas dos investidores nos saldos dos montantes utilizados e das linhas não utilizadas, v) o montante das posições de titularização deduzidas dos fundos próprios ou ponderadas pelo risco a 1 250 %, vi) uma síntese das atividades de titularização desenvolvidas durante o período em curso, nomeadamente o montante das posições em risco titularizadas e os ganhos ou perdas reconhecidos nas vendas;
+n) Separadamente para os elementos da carteira de negociação e extra carteira de negociação, as seguintes informações por tipo de posição em risco:
 
 i) o montante total das posições em risco residuais titularizadas pela instituição, separadamente para as titularizações tradicionais e sintéticas e as titularizações em que a instituição intervém apenas como patrocinador,
 
@@ -54,7 +54,7 @@ v) o montante das posições de titularização deduzidas dos fundos próprios o
 
 vi) uma síntese das atividades de titularização desenvolvidas durante o período em curso, nomeadamente o montante das posições em risco titularizadas e os ganhos ou perdas reconhecidos nas vendas;
 
-o) As seguintes informações, discriminando os elementos da carteira de negociação e extra carteira de negociação: i) o montante agregado das posições de titularização retidas ou adquiridas e os requisitos de fundos próprios associados, repartido por posições em risco de titularizações e de retitularizações e repartido ainda num número significativo de intervalos de ponderadores de risco ou de requisitos de fundos próprios, por cada método utilizado no que se refere aos requisitos de fundos próprios, ii) o montante agregado das posições em risco retitularizadas retidas ou compradas, repartido em função da exposição antes e após a cobertura/seguro e a exposição face a garantes financeiros, repartida em função das categorias de qualidade de crédito do garante ou do nome do garante;
+o) As seguintes informações, discriminando os elementos da carteira de negociação e extra carteira de negociação:
 
 i) o montante agregado das posições de titularização retidas ou adquiridas e os requisitos de fundos próprios associados, repartido por posições em risco de titularizações e de retitularizações e repartido ainda num número significativo de intervalos de ponderadores de risco ou de requisitos de fundos próprios, por cada método utilizado no que se refere aos requisitos de fundos próprios,
 

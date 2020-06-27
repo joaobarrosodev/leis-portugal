@@ -1,0 +1,5 @@
+###### Artigo 325.º-BL — Âmbito do modelo interno de risco de incumprimento
+
+1. Todas as posições de uma instituição que tenham sido atribuídas a mesas de negociação para as quais foi concedida à instituição a autorização a que se refere o artigo 325.º-AZ, n.º 2, ficam sujeitas a um requisito de fundos próprios para risco de incumprimento caso essas posições contenham pelo menos um fator de risco que tenha sido afetado às categorias gerais de fatores de risco «títulos de capital» ou «*spread* de crédito» nos termos do artigo 325.º-BD, n.º 1. Esse requisito de fundos próprios, que é suplementar relativamente aos riscos captados pelos requisitos de fundos próprios a que se refere o artigo 325.º-BA, n.º 1, é calculado utilizando o modelo interno de risco de incumprimento da instituição. Esse modelo deve satisfazer os requisitos estabelecidos na presente secção.
+
+2. Para cada uma das posições a que se refere o n.º 1, a instituição identifica um emitente de instrumentos de dívida ou de capital próprio negociados, pelo menos associado a um fator de risco.

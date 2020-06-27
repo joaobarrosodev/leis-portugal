@@ -1,6 +1,8 @@
 ###### Artigo 199.º — Elegibilidade adicional das cauções nos termos do Método IRB
 
-1. Para além das cauções a que se referem os artigos 197.º e 198.º, as instituições que calculam os montantes das posições ponderadas pelo risco e os montantes das perdas esperadas de acordo com o Método IRB podem também utilizar as seguintes formas de caução:
+1.
+
+Para além das cauções a que se referem os artigos 197.º e 198.º, as instituições que calculam os montantes das posições ponderadas pelo risco e os montantes das perdas esperadas de acordo com o Método IRB podem também utilizar as seguintes formas de caução:
 
 a) Cauções imobiliárias nos termos dos n.^os^ 2, 3 e 4;
 
@@ -8,15 +10,19 @@ b) Montantes a receber nos termos do n.º 5;
 
 c) Outras cauções de natureza real nos termos dos n.^os^ 6 e 8;
 
-d) Locação financeira nos termos do n.º 7.
+d) Locação nos termos do n.º 7.
 
-2. Salvo disposição em contrário a título do artigo 124.º, n.º 2, as instituições podem utilizar como cauções elegíveis bens imóveis destinados à habitação que estão ou serão ocupados ou arrendados pelo proprietário, ou pelo beneficiário no caso de sociedades de investimento pessoais, e bens imóveis para fins comerciais, incluindo escritórios e outras instalações comerciais, quando estiverem preenchidas as duas condições seguintes:
+2.
+
+Salvo disposição em contrário a título do artigo 124.º, n.º 2, as instituições podem utilizar como cauções elegíveis bens imóveis destinados à habitação que estão ou serão ocupados ou arrendados pelo proprietário, ou pelo beneficiário no caso de sociedades de investimento pessoais, e bens imóveis para fins comerciais, incluindo escritórios e outras instalações comerciais, quando estiverem preenchidas as duas condições seguintes:
 
 a) O valor do imóvel não depende substancialmente da qualidade de crédito do devedor. Ao determinarem o caráter substancial de tal dependência, as instituições podem excluir as situações em que tanto o valor do imóvel como o desempenho do mutuário sejam afetados por fatores puramente macroeconómicos;
 
 b) O risco do mutuário não depende substancialmente do rendimento do bem imóvel ou projeto subjacente, mas antes da capacidade subjacente do mutuário para reembolsar a dívida a partir de outras fontes, pelo que o reembolso da linha de crédito não depende substancialmente de qualquer fluxo de caixa gerado pelo bem imóvel subjacente que serve de caução.
 
-3. As instituições podem derrogar o n.º 2, alínea b), relativamente a posições em risco garantidas por bens imóveis destinados à habitação situados no território de um Estado-Membro, se a autoridade competente desse Estado-Membro tiver publicado dados comprovativos da existência de um mercado imobiliário residencial bem desenvolvido e implantado há longa data nesse território, com taxas de perdas que não excedam nenhum dos seguintes limites:
+3.
+
+As instituições podem derrogar o n.º 2, alínea b), relativamente a posições em risco garantidas por bens imóveis destinados à habitação situados no território de um Estado-Membro, se a autoridade competente desse Estado-Membro tiver publicado dados comprovativos da existência de um mercado imobiliário residencial bem desenvolvido e implantado há longa data nesse território, com taxas de perdas que não excedam nenhum dos seguintes limites:
 
 a) Perdas resultantes de empréstimos garantidos por bens imóveis destinados à habitação até 80 % do valor de mercado ou 80 % do valor de hipoteca do bem, salvo disposição em contrário a título do artigo 124.º, n.º 2, que não excedam 0,3 % dos empréstimos em dívida garantidos por bens imóveis destinados à habitação num determinado ano;
 
@@ -24,7 +30,9 @@ b) Perdas totais resultantes de empréstimos garantidos por bens imóveis destin
 
 Quando uma das condições estabelecidas nas alíneas a) ou b) do primeiro parágrafo não for preenchida num determinado ano, as instituições não devem utilizar o tratamento previsto no referido parágrafo até que ambas as condições voltem a estar satisfeitas num ano posterior.
 
-4. As instituições podem derrogar o n.º 2, alínea b), relativamente a bens imóveis para fins comerciais situados no território de um Estado-Membro, se a autoridade competente desse Estado-Membro tiver publicado dados comprovativos da existência de um mercado imobiliário comercial bem desenvolvido e implantado há longa data nesse território, com taxas de perdas que não excedam nenhum dos seguintes limites:
+[**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 4.
+
+As instituições podem derrogar o n.º 2, alínea b), relativamente a bens imóveis para fins comerciais situados no território de um Estado-Membro, se a autoridade competente desse Estado-Membro tiver publicado dados comprovativos da existência de um mercado de bens imóveis para fins comerciais bem desenvolvido e implantado há longa data nesse território,**◄** com taxas de perdas que não excedam nenhum dos seguintes limites:
 
 a) Perdas resultantes de empréstimos garantidos por bens imóveis para fins comerciais até 50 % do valor de mercado ou 60 % do valor de hipoteca do bem que não excedam 0,3 % dos empréstimos em dívida garantidos por bens imóveis para fins comerciais num determinado ano;
 
@@ -34,7 +42,9 @@ Quando uma das condições estabelecidas nas alíneas a) ou b) do primeiro pará
 
 5. As instituições podem utilizar como caução elegível montantes a receber relacionados com uma transação comercial ou com operações com um prazo de vencimento inicial igual ou inferior a um ano. Os montantes a receber elegíveis não incluem os relacionados com titularizações, subparticipações ou derivados de crédito nem montantes devidos por entidades associadas.
 
-6. As autoridades competentes autorizam as instituições a utilizar como cauções elegíveis cauções de natureza real de tipo diferente dos indicados nos n.^os^ 2, 3 e 4, se estiverem cumulativamente preenchidas as seguintes condições:
+6.
+
+As autoridades competentes autorizam as instituições a utilizar como cauções elegíveis cauções de natureza real de tipo diferente dos indicados nos n.^os^ 2, 3 e 4, se estiverem cumulativamente preenchidas as seguintes condições:
 
 a) Existem mercados líquidos, evidenciados por transações frequentes tendo em conta o tipo de ativo, que permitem a alienação das cauções de forma expedita e economicamente eficiente. As instituições avaliam esta condição periodicamente e sempre que exista informação que indique a ocorrência de alterações significativas no mercado;
 

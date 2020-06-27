@@ -1,6 +1,6 @@
 ###### Artigo 211.º — Requisitos para considerar como garantidas posições em risco associadas à locação
 
-As instituições devem tratar as posições em risco decorrentes de operações de leasing como operações garantidas pelo tipo de propriedade objeto de leasing, se estiverem cumulativamente preenchidas as seguintes condições:
+As instituições devem tratar as posições em risco decorrentes de operações de locação como operações garantidas pelo tipo de propriedade objeto de locação, se estiverem cumulativamente preenchidas as seguintes condições:
 
 a) Estão reunidas as condições previstas nos artigos 208.º ou 210.º, consoante aplicável, para o tipo de propriedade locada poder ser considerado caução elegível;
 

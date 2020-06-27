@@ -1,10 +1,12 @@
 ###### Artigo 198.º — Elegibilidade adicional das cauções nos termos do Método Integral sobre Cauções Financeiras
 
-1. Além da caução estabelecida no artigo 197.º, se uma instituição utilizar o Método Integral sobre Cauções Financeiras definido no artigo 223.º, pode utilizar os seguintes elementos como cauções elegíveis:
+1.
+
+Além da caução estabelecida no artigo 197.º, se uma instituição utilizar o Método Integral sobre Cauções Financeiras definido no artigo 223.º, pode utilizar os seguintes elementos como cauções elegíveis:
 
 a) Títulos de capital ou obrigações convertíveis não incluídos num índice principal, mas negociados numa bolsa reconhecida;
 
-b) Ações ou unidades de participação em OIC, quando ambas as seguintes condições estiverem preenchidas: i) As unidades ou ações têm uma cotação pública diária; ii) O OIC está limitado, em matéria de investimento, a instrumentos elegíveis para reconhecimento nos termos do artigo 197.º, n.^os^ 1 e 4, e aos elementos mencionados na alínea a) do presente parágrafo.
+b) Ações ou unidades de participação em OIC, quando ambas as seguintes condições estiverem preenchidas:
 
 i) As unidades ou ações têm uma cotação pública diária;
 

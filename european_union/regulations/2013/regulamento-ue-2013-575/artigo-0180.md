@@ -1,6 +1,8 @@
 ###### Artigo 180.º — Requisitos específicos para as estimativas de PD
 
-1. Na quantificação dos parâmetros de risco a associar aos graus ou categorias de notação, as instituições aplicam às estimativas de PD para posições em risco sobre empresas, instituições e administrações centrais e bancos centrais e para as posições em risco sobre ações quando a instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, os seguintes requisitos específicos:
+1.
+
+Na quantificação dos parâmetros de risco a associar aos graus ou categorias de notação, as instituições aplicam às estimativas de PD para posições em risco sobre empresas, instituições e administrações centrais e bancos centrais e para as posições em risco sobre ações quando a instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, os seguintes requisitos específicos:
 
 a) As instituições estimam a PD por grau de devedor a partir das médias de longo prazo das taxas de incumprimento anuais. As estimativas de PD para devedores altamente alavancados ou para devedores cujos ativos sejam predominantemente valores negociados devem refletir o desempenho dos ativos subjacentes com base em períodos de elevada volatilidade;
 
@@ -18,19 +20,21 @@ g) Na medida em que a instituição recorra a modelos estatísticos de previsão
 
 h) Independentemente do facto de a instituição recorrer a fontes de dados externas, internas ou partilhadas, ou ainda a uma combinação das três, para as suas estimativas da PD, o período de observação subjacente deve ser de pelo menos cinco anos no que diz respeito a pelo menos uma fonte. Se o período de observação disponível para qualquer fonte abranger um período mais alargado e se os dados correspondentes forem relevantes, deve ser utilizado este período mais alargado. O presente ponto é igualmente válido para o Método PD/LGD quando aplicado às ações. Sob reserva da autorização das autoridades competentes, as instituições que não tenham obtido autorização da autoridade competente ao abrigo do artigo 143.º para utilizar estimativas próprias de LGD ou de fatores de conversão podem utilizar, quando aplicarem o Método IRB, dados relevantes que cubram um período de dois anos, devendo esse período aumentar um ano todos os anos, até que os dados cubram um período de cinco anos.
 
-2. Para as posições em risco sobre a carteira de retalho, são aplicáveis os seguintes requisitos:
+2.
+
+Para as posições em risco sobre a carteira de retalho, são aplicáveis os seguintes requisitos:
 
 a) As instituições estimam a PD por grau ou categoria de devedores a partir de médias delongo prazo das taxas de incumprimento anuais;
 
 b) As estimativas de PD podem também ser obtidas a partir de uma estimativa do total de perdas e de estimativas adequadas de LGD;
 
-c) As instituições devem considerar os dados internos que utilizam para a afetação das suas posições em risco por grau ou categoria como a principal fonte de informação para estimar as características das perdas. As instituições podem utilizar dados externos (incluindo dados partilhados) ou modelos estatísticos para efeitos de quantificação, desde que exista uma relação sólida e estável: i) entre o processo seguido pela instituição na afetação das posições em risco por grau ou categoria e o processo utilizado pela fonte de dados externos; e ii) entre o perfil de risco interno da instituição e a composição dos dados externos;
+c) As instituições devem considerar os dados internos que utilizam para a afetação das suas posições em risco por grau ou categoria como a principal fonte de informação para estimar as características das perdas. As instituições podem utilizar dados externos (incluindo dados partilhados) ou modelos estatísticos para efeitos de quantificação, desde que exista uma relação sólida e estável:
 
 i) entre o processo seguido pela instituição na afetação das posições em risco por grau ou categoria e o processo utilizado pela fonte de dados externos; e
 
 ii) entre o perfil de risco interno da instituição e a composição dos dados externos;
 
-d) Se a instituição calcular estimativas de PD e de LGD médias de longo prazo para a sua carteira de retalho a partir de uma estimativa adequada de PD ou de LGD, o processo de estimação das perdas totais deve cumprir as disposições globais de estimativa de PD e de LGD estabelecidas na presente parte e os resultados devem ser consistentes com o conceito de LGD estabelecido no artigo 181.º, n.º 1, alínea a);
+►C2 d) Se a instituição calcular estimativas de PD e de LGD médias de longo prazo para as posições em risco sobre a carteira de retalho a partir de uma estimativa adequada de PD ou de LGD,**◄** o processo de estimação das perdas totais deve cumprir as disposições globais de estimativa de PD e de LGD estabelecidas na presente parte e os resultados devem ser consistentes com o conceito de LGD estabelecido no artigo 181.º, n.º 1, alínea a);
 
 e) Independentemente do facto de a instituição recorrer a fontes de dados externas, internas ou partilhadas, ou a uma combinação das três, na sua estimativa das características das perdas, o período de observação subjacente deve ser de pelo menos cinco anos no que diz respeito a pelo menos uma das fontes. Se o período de observação disponível para uma fonte se referir a um período mais alargado e os dados correspondentes forem relevantes, deve ser utilizado este período mais alargado. As instituições não têm de atribuir importância idêntica aos dados históricos se os dados mais recentes permitirem uma melhor previsão das taxas de perda. Sob reserva da autorização das autoridades competentes, ao aplicarem o Método IRB as instituições podem utilizar dados relevantes que cubram um período de dois anos, devendo esse período aumentar um ano todos os anos, até que os dados cubram um período de cinco anos;
 
@@ -38,7 +42,9 @@ f) As instituições devem identificar e analisar as alterações previsíveis d
 
 Para os montantes a receber adquiridos sobre a carteira de retalho, as instituições podem recorrer a dados de referência externos e internos. As instituições utilizam todas as fontes de dados relevantes como pontos de comparação.
 
-3. A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
+3.
+
+A EBA elabora projetos de normas técnicas de regulamentação para especificar o seguinte:
 
 a) As condições nas quais as autoridades competentes podem conceder as autorizações a que se referem o n.º 1, alínea h), e o n.º 2, alínea e);
 

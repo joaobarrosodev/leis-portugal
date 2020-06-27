@@ -1,47 +1,89 @@
-###### Artigo 429º — Cálculo do rácio de alavancagem
+###### Artigo 429.º — Cálculo do rácio de alavancagem
 
-1. As instituições calculam o seu rácio de alavancagem de acordo com a metodologia estabelecida nos n.^os^ 2 a 11.
+1. As instituições calculam o seu rácio de alavancagem de acordo com a metodologia estabelecida nos n.^os^ 2 a 13.
 
-2. O rácio de alavancagem é calculado dividindo a medida de fundos próprios de uma instituição pela medida da exposição total dessa instituição, sendo expresso em percentagem.
+2. O rácio de alavancagem é calculado dividindo a medida dos fundos próprios de uma instituição pela medida da exposição total dessa instituição, sendo expresso em percentagem.
 
-As instituições calculam o rácio de alavancagem como a média aritmética simples dos rácios de alavancagem mensais ao longo de um trimestre.
+As instituições devem calcular o rácio de alavancagem à data de referência do relato.
 
-3. Para efeitos do disposto no n.º 2, a medida de fundos próprios a considerar corresponde aos fundos próprios de nível 1.
+3. Para efeitos do n.º 2, a medida de fundos próprios a considerar corresponde aos fundos próprios de nível 1.
 
-4. A medida da exposição total corresponde à soma dos valores das posições em risco de todos os ativos e elementos extrapatrimoniais não deduzidos aquando da determinação da medida de fundos próprios a que se refere o n.º 3.
+4.
 
-Sempre que as instituições incluam uma entidade do setor financeiro na qual tenham um investimento significativo de acordo com o artigo 43.º na sua consolidação em conformidade com o quadro contabilístico aplicável, mas não na sua consolidação prudencial, nos termos da Parte I, Título II, Capítulo 2, determinam o valor da posição em risco para o investimento significativo não de acordo com o n.º 5, alínea a), do presente artigo, mas multiplicando o montante definido no primeiro parágrafo, na alínea a), pelo fator definido no primeiro parágrafo, alínea b):
+A medida da exposição total corresponde à soma dos valores das posições em risco do seguinte:
 
-a) A soma dos valores das posições em risco de todas as posições em risco da entidade do setor financeiro em que é detido o investimento significativo;
+a) Ativos referidos no n.º 5, salvo se forem deduzidos aquando da determinação da medida de fundos próprios a que se refere o n.º 3;
 
-b) Em relação a todas as detenções diretas, indiretas e sintéticas da instituição de instrumentos de fundos próprios principais de nível 1 da entidade do setor financeiro, o montante total desses elementos não deduzidos por força do artigo 47.º e do artigo 48.º, n.º 1, alínea b), dividido pelo montante total desses elementos.
+b) Derivados referidos no n.º 9;
 
-5. As instituições determinam o valor das posições em risco dos ativos de acordo com os seguintes princípios:
+c) Majorações para o risco de crédito de contraparte das operações de recompra, de contração ou de concessão de empréstimos de valores mobiliários ou de mercadorias, operações de liquidação longa e as operações de empréstimo com imposição de margens, incluindo os elementos extrapatrimoniais referidos no artigo 429.º-B;
 
-a) Os valores das posições em risco dos ativos, excluindo os contratos enumerados no Anexo II e os derivados de crédito, correspondem aos valores das posições em risco nos termos do primeiro período do artigo 111.º, n.º 1;
+d) Elementos extrapatrimoniais referidos no n.º 10.
+
+5.
+
+As instituições determinam o valor da posição em risco dos ativos, à exclusão dos contratos enumerados no anexo II e dos derivados de crédito, em conformidade com os seguintes princípios:
+
+a) Por valor da posição em risco dos ativos, deve entender-se o valor da posição em risco na aceção do primeiro período do artigo 111.º, n.º 1;
 
 b) As cauções de natureza real ou financeira, as garantias e as reduções do risco de crédito que sejam adquiridas não são utilizadas para reduzir os valores das posições em risco dos ativos;
 
 c) Os empréstimos não são compensados com depósitos;
 
-6. As instituições determinam o valor da posição em risco dos contratos enumerados no Anexo II e dos derivados de crédito, incluindo os extrapatrimoniais, de acordo com o método estabelecido no Artigo 274.º.
+d) As operações de recompra, de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, as operações de liquidação longa e as operações de empréstimo com imposição de margem não são compensadas.
 
-Ao determinarem o valor da posição em risco dos contratos enumerados no Anexo II e dos derivados de crédito, as instituições têm em conta os efeitos dos contratos de novação e de outros acordos de compensação, com exceção dos acordos de compensação contratual entre produtos, nos termos do artigo 295.º.
+6. As instituições podem deduzir da medida da exposição, definida no n.º 4 do presente artigo, os montantes deduzidos aos fundos próprios principais de nível 1, em conformidade com o artigo 36.º, n.º 1, alínea d).
 
-7. Em derrogação do n.º 6, as instituições só podem utilizar o método estabelecido no artigo 275.º para determinar o valor da posição em risco dos contratos enumerados no Anexo II, pontos 1 e 2, se utilizarem também esse método para determinar o valor da posição em risco desses contratos para efeitos do cumprimento dos requisitos de fundos próprios estabelecidos no artigo 92.º.
+7. As autoridades competentes podem autorizar uma instituição a não incluir na medida da exposição as posições em risco que possam beneficiar do tratamento previsto no artigo 113.º, n.º 6. As autoridades competentes só podem conceder esta autorização quando estiverem reunidas todas as condições estabelecidas nas alíneas a) a e) do artigo 113.º, n.º 6, e se tiverem dado a aprovação prevista no artigo 113.º, n.º 6.
 
-8. Ao determinarem o risco de crédito potencial futuro dos derivados de crédito, as instituições aplicam os princípios estabelecidos no artigo 299.º, n.º 2, a todos os seus derivados de crédito e não apenas aos incluídos na carteira de negociação.
+8.
 
-9. As instituições determinam o valor das posições em risco de operações de recompra, contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, operações de liquidação longa e operações de empréstimo com imposição de margens, incluindo as operações extrapatrimoniais, nos termos do artigo 220.º, n.^os^ 1 a 3 e artigo 222.º, e têm em conta os efeitos dos acordos-quadro de compensação, excetuando os acordos de compensação contratual entre produtos, nos termos do artigo 206.º, n.º 1.
+Em derrogação do n.º 5, alínea d), as instituições de crédito só podem determinar numa base líquida o valor das posições em risco dos montantes em numerário a receber e a pagar no âmbito das operações de recompra, de contração ou concessão de empréstimo de valores mobiliários ou de mercadorias, operações de liquidação longa e operações de empréstimo com imposição de margem com a mesma contraparte se forem cumulativamente preenchidas as seguintes condições:
 
-10. As instituições determinam o valor da posição em risco dos elementos extrapatrimoniais, com exceção dos elementos a que se referem os n.^os^ 6 e 9 do presente artigo, nos termos do artigo 111.º, n.º 1, sob reserva das alterações a seguir indicadas dos fatores de conversão enumerados naquele artigo:
+a) As operação têm a mesma data de liquidação final explícita;
 
-a) O fator de conversão a aplicar ao valor nominal para as facilidades de crédito não utilizadas, que possam ser incondicionalmente canceladas em qualquer momento, sem aviso prévio, a que se refere Anexo I, ponto 4, alíneas a) e b), é de 10 %;
+b) O direito de compensar o montante devido à contraparte com o montante devido por esta última é juridicamente vinculativo em todas as situações seguintes:
 
-b) O fator de conversão para os elementos extrapatrimoniais de risco médio/baixo relativos ao financiamento do comércio a que se refere o Anexo I, ponto 3, alínea a), e para os elementos extrapatrimoniais relativos aos créditos à exportação que beneficiam de apoio oficial a que se refere o Anexo I, ponto 3, alínea b), subalínea i), é de 20 %;
+i) no decurso das atividades normais,
 
-c) O fator de conversão para os elementos extrapatrimoniais de risco médio relativos ao financiamento do comércio a que se refere o Anexo I, ponto 2, alínea a), e alínea b), subalínea i), e para os elementos extrapatrimoniais relativos aos créditos à exportação que beneficiam de apoio oficial a que se refere o Anexo I, ponto 2, alínea b), subalínea ii), é de 50 %;
+ii) em caso de incumprimento, insolvência ou falência;
 
-d) O fator de conversão para todos os outros elementos extrapatrimoniais enumerados no Anexo I é de 100 %.
+c) As contrapartes tencionam proceder a uma liquidação pelos valores líquidos ou simultânea, ou as operações estão sujeitas a um mecanismo de liquidação que conduz ao equivalente operacional de uma liquidação pelos valores líquidos.
 
-11. Se, de acordo com os princípios contabilísticos geralmente aceites, os ativos fiduciários forem reconhecidos no balanço, nos termos do artigo 10.º da Diretiva 86/635/CEE, esses ativos podem ser excluídos do total das posições em risco do rácio de alavancagem, desde que satisfaçam os critérios de não reconhecimento previstos pela norma internacional de contabilidade (IAS) 39, consoante aplicável nos termos do Regulamento (CE) n.º 1606/2002, e, se for caso disso, os critérios de não consolidação previstos pela norma internacional de informação financeira (IFRS) 10, consoante aplicável nos termos desse mesmo regulamento.
+Para efeitos da alínea c), primeiro parágrafo, um mecanismo de liquidação conduz ao equivalente operacional de uma liquidação pelos valores líquidos se, à data da liquidação, o resultado líquido dos fluxos de caixa provenientes das operações sujeitas a este mecanismo for igual ao montante líquido único resultante da liquidação pelos valores líquidos.
+
+9. As instituições determinam o valor da posição em risco dos contratos enumerados no anexo II e dos derivados de crédito, incluindo os extrapatrimoniais, em conformidade com o artigo 429.º-A.
+
+10. As instituições determinam o valor da posição em risco dos elementos extrapatrimoniais, excluindo os contratos enumerados no anexo II, os derivados de crédito, as operações de recompra, contração ou concessão de empréstimos de valores mobiliários ou de mercadorias, as operações de liquidação longa e as operações de empréstimo com imposição de margem, em conformidade com o artigo 111.º, n.º 1. Todavia, as instituições não reduzem o valor nominal desses elementos através de ajustamentos para o risco específico de crédito.
+
+Em conformidade com o artigo 166.º, n.º 9, quando um compromisso decorre da prorrogação de um outro compromisso, é utilizado o mais baixo de ambos os fatores de conversão associados respetivamente a estes compromissos. O valor da posição em risco dos elementos extrapatrimoniais de risco baixo a que se refere o artigo 111.º, n.º 1, alínea d), corresponde no mínimo a 10 % do valor nominal destes elementos.
+
+11.
+
+Qualquer instituição que seja um membro compensador de uma contraparte central qualificada pode excluir do cálculo da medida da exposição os riscos comerciais associados aos seguintes elementos, desde que estes últimos sejam compensados com esta contraparte central qualificada e preencham, ao mesmo tempo, as condições enunciadas no artigo 306.º, n.º 1, alínea c):
+
+a) Contratos enumerados no anexo II;
+
+b) Derivados de crédito;
+
+c) Operações de recompra;
+
+d) Operações de contração ou concessão de empréstimos de valores mobiliários ou de mercadorias;
+
+e) Operações de liquidação longa;
+
+f) Operações de empréstimo com imposição de margem.
+
+12. Quando uma instituição que seja um membro compensador de uma contraparte central qualificada garantir a esta última o desempenho de um cliente que participa diretamente em operações sobre derivados com esta contraparte central qualificada, inclui na medida da exposição a posição em risco resultante da garantia como uma posição em risco sobre derivados perante o cliente em conformidade com o artigo 429.º-A.
+
+13. Quando, segundo os princípios contabilísticos geralmente aceites, os ativos fiduciários forem reconhecidos no balanço, nos termos do artigo 10.º da Diretiva 86/635/CEE, esses ativos podem ser excluídos da medida da exposição total do rácio de alavancagem, desde que satisfaçam os critérios de não reconhecimento previstos pela norma internacional de contabilidade (IAS) 39, conforme aplicável nos termos do Regulamento (CE) n.º 1606/2002, e, se for caso disso, os critérios de não consolidação previstos pela norma internacional de informação financeira (IFRS) 10, conforme aplicável nos termos desse mesmo regulamento.
+
+14.
+
+As autoridades competentes podem autorizar uma instituição a excluir da medida da exposição as posições em risco que preencham todas as condições a seguir referidas:
+
+a) São posições em risco perante uma entidade do setor público;
+
+b) São tratadas em conformidade com o artigo 116.º, n.º 4;
+
+c) Resultam de depósitos que a instituição está obrigada por lei a transferir para a entidade do setor público referida na alínea a), a fim de financiar investimentos de interesse geral.

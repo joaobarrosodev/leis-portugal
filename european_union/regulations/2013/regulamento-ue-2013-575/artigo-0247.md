@@ -1,11 +1,21 @@
-###### Artigo 247.º — Reconhecimento da redução do risco de crédito para as posições de titularização
+###### Artigo 247.º — Cálculo dos montantes das posições ponderadas pelo risco
 
-1. Uma instituição pode reconhecer a proteção real ou pessoal de crédito obtida relativamente a posições de titularização nos termos do Capítulo 4 e sob reserva dos requisitos previstos no presente capítulo e no Capítulo 4.
+1.
 
-A proteção real de crédito elegível está limitada a cauções financeiras elegíveis para o cálculo dos montantes das posições ponderadas pelo risco nos termos do Capítulo 2, conforme estabelecido no Capítulo 4, e o reconhecimento está sujeito ao cumprimento dos requisitos relevantes previstos no Capítulo 4.
+Se uma instituição cedente tiver transferido um risco de crédito significativo associado às posições em risco subjacentes da titularização nos termos da secção 2, pode:
 
-2. A proteção pessoal de crédito elegível e os prestadores de proteção pessoal de crédito estão limitados àqueles que são elegíveis nos termos do Capítulo 4, e o reconhecimento está sujeito ao cumprimento dos requisitos relevantes previstos no Capítulo 4.
+a) No caso de uma titularização tradicional, excluir as posições em risco subjacentes do seu cálculo dos montantes das posições ponderadas pelo risco e, se aplicável, dos montantes das perdas esperadas;
 
-3. Em derrogação do n.º 2, os prestadores de proteção pessoal de crédito elegíveis enumerados no artigo 201.º, n.º 1, alíneas a) a h), com exceção das contrapartes centrais qualificadas, devem ser objeto de uma avaliação de crédito por parte de uma ECAI reconhecida em relação à qual tenha sido determinado que está associada ao grau 3 ou superior da qualidade de crédito a título do artigo 136.º e que se encontrava associada ao grau 2 ou superior da qualidade de crédito no momento em que a proteção do risco de crédito foi reconhecida pela primeira vez. As instituições que disponham de uma autorização para aplicar o Método IRB a uma posição em risco direta sobre o prestador da proteção podem avaliar a elegibilidade de acordo com o primeiro período com base na equivalência entre a PD do prestador da proteção e a PD associada aos graus da qualidade de crédito a que se refere o artigo 136.º.
+b) No caso de uma titularização sintética, calcular os montantes das posições ponderadas pelo risco e, se aplicável, os montantes das perdas esperadas no que diz respeito às posições em risco subjacentes nos termos dos artigos 251.º e 252.º.
 
-4. Em derrogação do n.º 2, as EOET são prestadores de proteção elegíveis se detiverem ativos considerados cauções financeiras elegíveis e relativamente aos quais não existam direitos ou direitos contingentes com prioridade superior ou igual aos direitos contingentes da instituição que recebe a proteção pessoal de crédito e se estiverem cumulativamente satisfeitos os requisitos previstos no Capítulo 4 para o reconhecimento das cauções financeiras. Nesses casos, o GA (montante da proteção ajustado por qualquer desfasamento entre moedas e por qualquer desfasamento entre prazos de vencimento de acordo com o disposto no Capítulo 4) deve limitar-se ao valor de mercado ajustado pela volatilidade dos ativos e g (ponderador de risco aplicável às posições em risco sobre o prestador da proteção especificado no Método Padrão) deve ser calculado como o ponderador de risco médio ponderado que seria aplicado a esses ativos como cauções financeiras no âmbito do Método Padrão.
+2. Se a instituição cedente tiver decidido aplicar o n.º 1, calcula os montantes das posições ponderadas pelo risco tal como previsto no presente capítulo para as posições que eventualmente detenha na titularização.
+
+Se a instituição cedente não tiver transferido um risco de crédito significativo ou tiver decidido não aplicar o n.º 1, não é obrigada a calcular os montantes das posições ponderadas pelo risco para qualquer posição que detenha na titularização, mas deve continuar a incluir as posições em risco subjacentes no seu cálculo dos montantes das posições ponderadas pelo risco e, se aplicável, os montantes das perdas esperadas como se não tivessem sido titularizadas.
+
+3. Se existir uma posição em risco sobre posições em diferentes tranches de uma titularização, a posição em risco sobre cada tranche é considerada uma posição de titularização distinta. Considera-se que os prestadores de proteção de crédito para posições de titularização detêm posições na titularização. As posições de titularização incluem as posições em risco sobre uma titularização decorrentes de contratos de derivados sobre taxas de juro ou sobre divisas que a instituição tenha celebrado com a operação.
+
+4. A menos que uma posição de titularização seja deduzida dos elementos dos fundos próprios principais de nível 1, nos termos do artigo 36.º, n.º 1, alínea k), o montante da posição ponderada pelo risco deve ser incluído no montante total das posições ponderadas pelo risco da instituição para efeitos do artigo 92.º, n.º 3.
+
+5. O montante da posição ponderada pelo risco de uma posição de titularização é calculado multiplicando o valor da posição em risco, calculado nos termos do artigo 248.º, pelo ponderador de risco total aplicável.
+
+6. O ponderador de risco total corresponde à soma do ponderador de risco estabelecido no presente capítulo e de qualquer ponderador de risco adicional nos termos do artigo 270.º-A.

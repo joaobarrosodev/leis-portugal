@@ -4,7 +4,7 @@ As instituições divulgam as seguintes informações relativamente ao âmbito d
 
 a) A designação da instituição à qual se aplicam os requisitos previstos no presente regulamento;
 
-b) A especificação das diferenças ao nível da base de consolidação para efeitos contabilísticos e prudenciais, incluindo uma descrição sintética das entidades abrangidas em cada âmbito, indicando se as mesmas são: i) totalmente consolidadas, ii) consolidadas numa base proporcional, iii) deduzidas aos fundos próprios, iv) nem consolidadas nem objeto de dedução;
+b) A especificação das diferenças ao nível da base de consolidação para efeitos contabilísticos e prudenciais, incluindo uma descrição sintética das entidades abrangidas em cada âmbito, indicando se as mesmas são:
 
 i) totalmente consolidadas,
 

@@ -2,11 +2,13 @@
 
 1. A unidade de controlo do risco de crédito deve ser independente do pessoal e das funções de gestão responsáveis pela aquisição ou renovação das posições em risco e reporta diretamente à direção de topo. Esta unidade é responsável pela conceção ou seleção, implementação, controlo e desempenho dos sistemas de notação. Elabora e analisa regularmente os relatórios sobre os resultados dos sistemas de notação.
 
-2. Compete à unidade ou unidades de controlo do risco de crédito o seguinte:
+2.
+
+Compete à unidade ou unidades de controlo do risco de crédito o seguinte:
 
 a) Teste e monitorização dos graus e categorias adotados para efeitos de notação;
 
-b) Elaboração e análise de relatórios resumidos sobre os sistemas de notação da instituição;
+b) Elaboração de relatórios resumidos pelos sistemas de notação da instituição;
 
 c) Implementação de procedimentos destinados a verificar se as definições de grau e categoria são aplicadas de forma consistente aos diferentes departamentos e áreas geográficas;
 
@@ -20,11 +22,13 @@ g) Monitorização dos modelos utilizados no processo de notação;
 
 h) Permanente revisão e ajustamento dos modelos utilizados no processo de notação.
 
-3. As instituições que utilizem dados partilhados nos termos do artigo 179.º, n.º 2, podem subcontratar as seguintes funções:
+3.
+
+As instituições que utilizem dados partilhados nos termos do artigo 179.º, n.º 2, podem subcontratar as seguintes funções:
 
 a) Elaboração e fornecimento de informações relevantes para a revisão e seguimento dos graus e categorias de notação;
 
-b) Elaboração de relatórios resumidos sobre os sistemas de notação da instituição;
+b) Elaboração de relatórios resumidos pelos sistemas de notação da instituição;
 
 c) Elaboração de informações relevantes para a revisão dos critérios de notação, a fim de avaliar se mantêm a capacidade preditiva do risco;
 

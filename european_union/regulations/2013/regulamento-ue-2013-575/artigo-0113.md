@@ -10,9 +10,11 @@
 
 5. As posições em risco para as quais não esteja previsto nenhum cálculo na Secção 2 são afetas a um ponderador de 100 %.
 
-6. Com exceção das posições em risco que deem origem a elementos de fundos próprios principais de níve1 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, a instituição pode, sob reserva da aprovação prévia das autoridades competentes, decidir não aplicar os requisitos do n.º 1 do presente artigo às posições em risco dessa instituição sobre uma contraparte que seja sua empresa-mãe, sua filial ou filial da sua empresa-mãe ou uma empresa com a qual exista uma relação na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE. As autoridades competentes estão habilitadas a conceder aprovação se estiverem satisfeitas as seguintes condições:
+6.
 
-a) A contraparte é uma instituição, uma companhia financeira ou uma companhia financeira mista, uma instituição financeira, uma sociedade de gestão de ativos ou uma empresa de serviços auxiliares sujeita a requisitos prudenciais adequados;
+Com exceção das posições em risco que deem origem a elementos de fundos próprios principais de níve1 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, a instituição pode, sob reserva da aprovação prévia das autoridades competentes, decidir não aplicar os requisitos do n.º 1 do presente artigo às posições em risco dessa instituição sobre uma contraparte que seja sua empresa-mãe, sua filial ou filial da sua empresa-mãe ou uma empresa com a qual exista uma relação na aceção do artigo 12.º, n.º 1, da Diretiva 83/349/CEE. As autoridades competentes estão habilitadas a conceder aprovação se estiverem satisfeitas as seguintes condições:
+
+a) A contraparte é uma instituição, uma instituição financeira ou uma empresa de serviços auxiliares sujeita a requisitos prudenciais adequados;
 
 b) A contraparte está integralmente incluída no mesmo perímetro de consolidação da instituição;
 
@@ -24,7 +26,9 @@ e) Não existem impedimentos significativos, de direito ou de facto, atuais ou p
 
 Quando, nos termos do presente número, a instituição obtiver autorização para não aplicar os requisitos do n.º 1, pode aplicar um ponderador de risco de 0 %.
 
-7. Com exceção das posições em risco que dão origem a elementos de fundos próprios principais de níve1 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, as instituições podem, mediante autorização prévia das autoridades competentes, não aplicar os requisitos do n.º 1 do presente artigo a posições em risco sobre contrapartes com as quais a instituição tenha celebrado um acordo de responsabilidade contratual ou legal integrado num regime de proteção institucional que protege essas instituições e, em particular, garante a respetiva liquidez e solvência a fim de evitar a falência, se necessário. As autoridades competentes estão habilitadas a conceder autorização se estiverem satisfeitas as seguintes condições:
+7.
+
+Com exceção das posições em risco que dão origem a elementos de fundos próprios principais de níve1 1, de fundos próprios adicionais de nível 1 ou de fundos próprios de nível 2, as instituições podem, mediante autorização prévia das autoridades competentes, não aplicar os requisitos do n.º 1 do presente artigo a posições em risco sobre contrapartes com as quais a instituição tenha celebrado um acordo de responsabilidade contratual ou legal integrado num regime de proteção institucional que protege essas instituições e, em particular, garante a respetiva liquidez e solvência a fim de evitar a falência, se necessário. As autoridades competentes estão habilitadas a conceder autorização se estiverem satisfeitas as seguintes condições:
 
 a) Estão preenchidos os requisitos estabelecidos no n.º 6, alíneas a), d) e e);
 

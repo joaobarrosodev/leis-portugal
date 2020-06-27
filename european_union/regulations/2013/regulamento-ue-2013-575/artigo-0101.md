@@ -1,6 +1,8 @@
 ###### Artigo 101.º — Obrigações específicas em matéria de reporte
 
-1. As instituições reportam semestralmente às autoridades competentes os seguintes dados relativamente a cada mercado imobiliário nacional a que estejam expostas:
+1.
+
+As instituições reportam semestralmente às autoridades competentes os seguintes dados relativamente a cada mercado imobiliário nacional a que estejam expostas:
 
 a) Perdas resultantes de posições em risco relativamente às quais a instituição tenha reconhecido como garantia bens imóveis destinados à habitação, até ao montante mais baixo entre o montante dado em garantia e 80 % do valor de mercado ou 80 % do valor do bem hipotecado, salvo decisão em contrário a título do artigo 124.º, n.º 2;
 
@@ -18,12 +20,14 @@ f) O valor da posição em risco de todas as posições em risco residuais relat
 
 3. As autoridades competentes publicam anualmente, de forma agregada, os dados especificados no n.º 1, alíneas a) a f), juntamente com dados históricos, quando disponíveis. Uma autoridade competente, a pedido de outra autoridade competente de um Estado-Membro ou da EBA, disponibiliza a essa autoridade competente ou à EBA informações mais detalhadas sobre a situação dos mercados imobiliários residenciais ou comerciais nesse Estado-Membro.
 
-4. A EBA elabora projetos de normas técnicas de execução para especificar:
+4.
+
+A EBA elabora projetos de normas técnicas de execução para especificar:
 
 a) Os formatos uniformes, as definições, a frequência e as datas de comunicação das informações, bem como as soluções TI dos elementos a que se refere o n.º 1;
 
 b) Os formatos uniformes, as definições, a frequência e as datas de reporte, bem como as soluções TI, dos dados agregados a que se refere o n.º 2.
 
-A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 1 de Fevereiro de 2015.
+A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 28 de julho de 2013.
 
 É delegado na Comissão o poder de adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.

@@ -1,0 +1,3 @@
+###### Artigo 518.º-A — Reapreciação das disposições em matéria de incumprimento cruzado
+
+Até 28 de junho de 2022, a Comissão reaprecia e avalia a conveniência de exigir que os passivos elegíveis possam ser objeto de recapitalização interna sem acionarem cláusulas de incumprimento cruzado noutros contratos, a fim de reforçar tanto quanto possível a eficácia do instrumento de recapitalização interna e de avaliar se não deverá ser incluída uma disposição em matéria de incumprimento cruzado respeitante a passivos elegíveis nos termos ou contratos que regem outros passivos. Se adequado, essa reapreciação e avaliação são acompanhadas de uma proposta legislativa.

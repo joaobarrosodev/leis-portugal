@@ -2,7 +2,7 @@
 
 As instituições que calculem os respetivos requisitos de fundos próprios nos termos do artigo 363.º divulgam as seguintes informações:
 
-a) Relativamente a cada subcarteira abrangida: i) as características dos modelos utilizados, ii) se for caso disso, relativamente aos requisitos de fundos próprios para os riscos adicionais de incumprimento e de migração e relativamente à carteira de negociação de correlação, as metodologias utilizadas e os riscos aferidos com base num modelo interno, incluindo uma descrição do método utilizado pela instituição de crédito para determinar os horizontes de liquidez, as metodologias utilizadas para obter uma avaliação dos fundos próprios que seja consentânea com o nível de solidez exigido e os métodos utilizados na validação do modelo; iii) uma descrição dos testes de esforço aplicados à subcarteira; iv) uma descrição dos métodos utilizados para as verificações a posteriori e para validar a precisão e coerência dos modelos internos e dos processos de modelização;
+a) Relativamente a cada subcarteira abrangida:
 
 i) as características dos modelos utilizados,
 
@@ -16,7 +16,7 @@ b) O âmbito da autorização concedida pela autoridade competente;
 
 c) Uma descrição dos graus e das metodologias de cumprimento dos requisitos dos artigos 104.º e 105.º;
 
-d) O maior, o menor e a média dos seguintes valores: i) valores em risco diários, ao longo do período de reporte e no termo desse período, ii) valores em risco em situação de esforço, ao longo do período de reporte e no termo desse período, iii) valores de risco para riscos adicionais de incumprimento e de migração e para risco específico da carteira de negociação de correlação ao longo do período de reporte e no termo desse período;
+d) O maior, o menor e a média dos seguintes valores:
 
 i) valores em risco diários, ao longo do período de reporte e no termo desse período,
 

@@ -6,7 +6,7 @@ a) Os requisitos de fundos próprios para risco de crédito previstos nos artigo
 
 b) Os efeitos da redução do risco de crédito, nos termos dos artigos 193.º a 241.º;
 
-c) Os requisitos de fundos próprios em matéria de titularização previstos nos artigos 243.º a 241.º;
+c) Os requisitos de fundos próprios para titularização previstos nos artigos 242.º a 270.º-A;
 
 d) Os requisitos de fundos próprios para riscos de crédito de contraparte, nos termos dos artigos 272.º a 311.º;
 

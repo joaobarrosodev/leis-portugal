@@ -1,12 +1,14 @@
 ###### Artigo 416.º — Reporte de ativos líquidos
 
-1. As instituições reportam o seguinte como ativos líquidos, a menos que sejam excluídos pelo n.º 2 e apenas se satisfizerem as condições do n.º 3:
+1.
+
+As instituições reportam o seguinte como ativos líquidos, a menos que sejam excluídos pelo n.º 2 e apenas se satisfizerem as condições do n.º 3:
 
 a) Numerário e posições em risco sobre bancos centrais, na medida em que essas posições em risco possam ser mobilizadas a qualquer momento em períodos de esforço; No que respeita aos depósitos mantidos em bancos centrais, a autoridade competente e o banco central procuram chegar a um entendimento comum sobre a medida em que as reservas mínimas podem ser mobilizadas em períodos de esforço;
 
 b) Outros ativos mobiliários de liquidez e qualidade de crédito extremamente elevadas;
 
-c) Ativos mobiliários que representem créditos sobre as seguintes entidades ou por elas garantidos: i) administração central de um Estado-Membro, uma região com autonomia orçamental para lançar e cobrar impostos ou um país terceiro, na moeda nacional da administração central ou regional, se a instituição incorrer num risco de liquidez nesse Estado-Membro ou país terceiro coberto através da detenção desses ativos líquidos, ii) bancos centrais e entidades do setor público não pertencentes à administração central na moeda nacional do banco central e da entidade do setor público, iii) Banco de Pagamentos Internacionais, Fundo Monetário Internacional, Comissão e bancos multilaterais de desenvolvimento, iv) Fundo Europeu de Estabilidade Financeira e Mecanismo Europeu de Estabilidade;
+c) Ativos mobiliários que representem créditos sobre as seguintes entidades ou por elas garantidos:
 
 i) administração central de um Estado-Membro, uma região com autonomia orçamental para lançar e cobrar impostos ou um país terceiro, na moeda nacional da administração central ou regional, se a instituição incorrer num risco de liquidez nesse Estado-Membro ou país terceiro coberto através da detenção desses ativos líquidos,
 
@@ -24,9 +26,11 @@ f) Se a instituição de crédito pertencer a uma rede nos termos de disposiçõ
 
 Na pendência da especificação de uma definição uniforme, nos termos do artigo 460.º, do conceito de liquidez e qualidade de crédito elevada e extremamente elevada, as instituições identificam, numa determinada moeda, os ativos mobiliários que considerem, respetivamente, de liquidez e qualidade de crédito elevada ou extremamente elevada. Na pendência da especificação de uma definição uniforme, as autoridades competentes podem, tendo em conta os critérios enunciados no artigo 509.º, n.^os^ 3, 4 e 5, dar orientações gerais para que as instituições identifiquem os ativos de liquidez e qualidade de crédito elevada e extremamente elevada. Na ausência de tais orientações, as instituições utilizam critérios transparentes e objetivos para esse efeito, que incluam alguns ou a totalidade dos critérios enunciados no artigo 509.º, n.^os^ 3, 4 e 5.
 
-2. Não são considerados ativos líquidos:
+2.
 
-a) Ativos emitidos por uma instituição de crédito, salvo se satisfizerem uma das seguintes condições: i) são obrigações elegíveis para o tratamento previsto no artigo 129.º, n.^os^ 4 ou 5, ou instrumentos garantidos por ativos se se demonstrar que são da mais elevada qualidade de crédito, conforme estabelecida pela EBA segundo os critérios constantes do artigo 509.º, n.^os^ 3, 4 e 5, ii) são obrigações a que se refere o artigo 52.º, n.º 4, da Diretiva 2009/65/CE, com exceção daquelas a que se refere a subalínea i) da presente alínea, iii) a instituição de crédito foi constituída por uma administração central ou regional de um Estado-Membro e essa administração tem a obrigação de proteger a base económica da instituição e de manter a sua viabilidade durante a vida desta; ou o ativo é explicitamente garantido por essa administração; ou pelo menos 90 % dos empréstimos concedidos pela instituição são direta ou indiretamente garantidos por essa administração e o ativo é predominantemente utilizado para financiar empréstimos de fomento concedidos de forma não competitiva, sem fins lucrativos, a fim de promover os objetivos de ordem pública dessa administração;
+Não são considerados ativos líquidos:
+
+a) Ativos emitidos por uma instituição de crédito, salvo se satisfizerem uma das seguintes condições:
 
 i) são obrigações elegíveis para o tratamento previsto no artigo 129.º, n.^os^ 4 ou 5, ou instrumentos garantidos por ativos se se demonstrar que são da mais elevada qualidade de crédito, conforme estabelecida pela EBA segundo os critérios constantes do artigo 509.º, n.^os^ 3, 4 e 5,
 
@@ -36,7 +40,7 @@ iii) a instituição de crédito foi constituída por uma administração centra
 
 b) Ativos dados como caução à instituição, no âmbito de acordos de revenda e de operações de financiamento de valores mobiliários, detidos pela instituição apenas como fatores de redução do risco e que não estejam legal nem contratualmente disponíveis para ser utilizados pela instituição;
 
-c) Ativos emitidos por uma das seguintes entidades: i) uma empresa de investimento; ii) uma empresa de seguros; iii) uma companhia financeira; iv) uma companhia financeira mista; v) qualquer outra entidade que realiza uma ou mais das atividades constantes do Anexo I da Diretiva 2013/36/UE como atividade principal.
+c) Ativos emitidos por uma das seguintes entidades:
 
 i) uma empresa de investimento;
 
@@ -48,7 +52,9 @@ iv) uma companhia financeira mista;
 
 v) qualquer outra entidade que realiza uma ou mais das atividades constantes do Anexo I da Diretiva 2013/36/UE como atividade principal.
 
-3. Nos termos do n.º 1, as instituições reportam como ativos líquidos os ativos que preencham as seguintes condições:
+3.
+
+Nos termos do n.º 1, as instituições reportam como ativos líquidos os ativos que preencham as seguintes condições:
 
 a) Não são onerados ou estão disponíveis em conjuntos de cauções para serem utilizados, a fim da obtenção de fundos adicionais no âmbito das linhas de crédito autorizadas mas ainda não financiadas e que se encontram à disposição da instituição;
 
@@ -60,11 +66,13 @@ d) Constituem caução elegível relativamente às operações de liquidez norma
 
 e) Estão cotados numa bolsa reconhecida ou são negociáveis em mercados ativos de venda definitiva ou através de um acordo de recompra simples em mercados de recompra aprovados. Estes critérios devem ser avaliados separadamente para cada mercado.
 
-As condições enunciadas no primeiro parágrafo, alíneas c), d) e e), não se aplicam aos ativos a que se refere o n.º 1, alínea e).
+As condições enunciadas no primeiro parágrafo, alíneas c), d) e e), não se aplicam aos ativos a que se refere o n.º 1, alíneas a), e) e f).
 
 A condição a que se refere o primeiro parágrafo, alínea d), não se aplica no caso de ativos líquidos detidos para satisfazer saídas de liquidez numa moeda em que exista uma definição extremamente estrita de elegibilidade por parte do banco central. No caso de ativos líquidos expressos em moedas de países terceiros, essa exceção aplica-se exclusivamente se as autoridades competentes do país terceiro aplicarem a mesma ou uma exceção equivalente.
 
-4. Não obstante o disposto nos n.^os^ 1, 2 e 3, na pendência da especificação de um requisito de liquidez vinculativo nos termos do artigo 460.º e nos termos do n.º 1, segundo parágrafo, do presente artigo as instituições reportam sobre:
+4.
+
+Não obstante o disposto nos n.^os^ 1, 2 e 3, na pendência da especificação de um requisito de liquidez vinculativo nos termos do artigo 460.º e nos termos do n.º 1, segundo parágrafo, do presente artigo as instituições reportam sobre:
 
 a) Outros ativos não elegíveis para os bancos centrais mas negociáveis, tais como títulos e ouro, com base em critérios transparentes e objetivos, incluindo alguns ou todos os critérios enumerados no artigo 509.º, n.^os^ 3, 4 e 5;
 

@@ -1,0 +1,68 @@
+###### Artigo 72.º-E — Deduções aos elementos de passivos elegíveis
+
+1.
+
+As instituições sujeitas ao artigo 92.º-A deduzem o seguinte aos elementos de passivos elegíveis:
+
+a) Os instrumentos próprios de passivos elegíveis detidos direta, indireta e sinteticamente, incluindo passivos próprios que a instituição possa ser obrigada a adquirir em resultado de obrigações contratuais existentes;
+
+b) Os instrumentos de passivos elegíveis de entidades G-SII detidos direta, indireta e sinteticamente, com as quais a instituição detenha participações cruzadas que a autoridade competente considere terem sido constituídas para inflacionar artificialmente a capacidade de absorção de perdas e de recapitalização da entidade de resolução;
+
+c) O montante aplicável, determinado nos termos do artigo 72.º-I, dos instrumentos de passivos elegíveis de entidades G-SII detidos direta, indireta e sinteticamente, caso a instituição não tenha um investimento significativo nessas entidades;
+
+d) Os instrumentos de passivos elegíveis de entidades G-SII detidos direta, indireta e sinteticamente, caso a instituição tenha um investimento significativo nessas entidades, excluindo posições de tomada firme detidas durante um período igual ou inferior a cinco dias úteis.
+
+2. Para efeitos da presente secção, todos os instrumentos com a mesma posição hierárquica que os instrumentos de passivos elegíveis são tratados como instrumentos de passivos elegíveis, com exceção dos instrumentos com a mesma posição hierárquica que os instrumentos reconhecidos como passivos elegíveis nos termos do artigo 72.º-B, n.^os^ 3 e 4.
+
+3.
+
+Para efeitos da presente secção, as instituições podem calcular o montante das participações em instrumentos de passivos elegíveis a que se refere o artigo 72.º-B, n.º 3, do seguinte modo:
+
+em que:
+
+| h | = | montante das participações nos instrumentos de passivos elegíveis a que se refere o artigo 72.º-B, n.º 3; |
+| --- | --- | --- |
+
+| i | = | índice que designa a instituição emitente; |
+| --- | --- | --- |
+
+| Hi | = | montante total das participações nos passivos elegíveis da instituição emitente i a que se refere o artigo 72.º-B, n.º 3; |
+| --- | --- | --- |
+
+| li | = | montante dos passivos incluídos nos elementos de passivos elegíveis pela instituição emitente i dentro dos limites especificados no artigo 72.º-B, n.º 3, de acordo com as divulgações mais recentes efetuadas pela instituição emitente; e |
+| --- | --- | --- |
+
+| Li | = | montante total dos passivos pendentes da instituição emitente i a que se refere o artigo 72.º-B, n.º 3, de acordo com as divulgações mais recentes por parte do emitente. |
+| --- | --- | --- |
+
+4.
+
+Caso uma instituição-mãe na UE ou uma instituição-mãe num Estado-Membro que esteja sujeita ao artigo 92.º-A detenha participações diretas, indiretas ou sintéticas em instrumentos de fundos próprios ou instrumentos de passivos elegíveis de uma ou mais filiais que não pertençam ao mesmo grupo de resolução que a instituição-mãe, a autoridade de resolução dessa instituição-mãe, depois de analisar devidamente o parecer das autoridades de resolução de qualquer uma das filiais em questão, pode autorizar a instituição-mãe a deduzir tais participações mediante a dedução de um montante inferior especificado pela autoridade de resolução dessa instituição-mãe. Esse montante ajustado tem de ser, no mínimo, igual ao montante (m) calculado do seguinte modo:
+
+mi = max {0; OPi + LPi – max {0; β · [Oi + Li – ri · aRWAi]}} em que:
+
+| i | = | índice que designa a filial; |
+| --- | --- | --- |
+
+| OPi | = | montante dos instrumentos de fundos próprios emitidos pela filial i e detidos pela instituição-mãe; |
+| --- | --- | --- |
+
+| LPi | = | montante dos elementos de passivos elegíveis emitidos pela filial i e detidos pela instituição-mãe; |
+| --- | --- | --- |
+
+| β | = | percentagem de instrumentos de fundos próprios e de elementos de passivos elegíveis emitidos pela filial i e detidos pela empresa-mãe; |
+| --- | --- | --- |
+
+| Oi | = | montante dos fundos próprios da filial i, sem ter em conta a dedução calculada nos termos do presente número; |
+| --- | --- | --- |
+
+| Li | = | montante dos passivos elegíveis da filial i, sem ter em conta a dedução calculada nos termos do presente número; |
+| --- | --- | --- |
+
+| ri | = | rácio aplicável à filial i a nível do seu grupo de resolução nos termos do artigo 92.º-A, n.º 1, alínea a), do presente regulamento e do artigo 45.º-D da Diretiva 2014/59/UE; e |
+| --- | --- | --- |
+
+| aRWAi | = | montante total das posições em risco da entidade G-SII i calculado nos termos do artigo 92.º, n.ºs 3 e 4, tendo em conta os ajustamentos estabelecidos no artigo 12.º-A. |
+| --- | --- | --- |
+
+Caso a instituição-mãe seja autorizada a deduzir o montante ajustado nos termos do primeiro parágrafo, a diferença entre o montante das participações em instrumentos de fundos próprios e instrumentos de passivos elegíveis a que se refere o primeiro parágrafo e esse montante ajustado é deduzida pela filial.

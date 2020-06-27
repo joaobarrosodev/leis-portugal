@@ -1,23 +1,23 @@
-###### Artigo 501.º — Dedução de requisitos de fundos próprios para risco de crédito relativo a posições em risco sobre PME
+###### Artigo 501.º — Ajustamento das posições ponderadas pelo risco sobre PME que não estejam em situação de incumprimento
 
-1. Os requisitos de fundos próprios para risco de crédito relativo às posições em risco sobre PME é multiplicado pelo fator 0,7619.
+1.
 
-2. Para efeitos do presente artigo:
+As instituições ajustam os montantes das posições ponderadas pelo risco das posições em risco sobre PME que não estejam em situação de incumprimento (RWEA), calculados nos termos da parte III, título II, capítulo 2 ou capítulo 3, consoante aplicável, de acordo com a seguinte fórmula:
 
-a) A posição em risco é incluída na classe de risco carteira de retalho ou na classe de risco das empresas ou na classe de risco de posições garantidas por hipotecas sobre bens imóveis. São excluídas as posições em risco em situação de incumprimento;
+em que:
 
-b) Uma PME é definida de acordo com a Recomendação 2003/361/CE da Comissão, de 6 de maio de 2003, relativa à definição de micro, pequenas e médias empresas [([^35])](http://publications.europa.eu/resource/cellar/ccd31733-df06-11e2-9165-01aa75ed71a1.0019.03/DOC_1#ntr35-L_2013176PT.01000101-E0035). De entre os critérios enumerados no artigo 2.º do anexo da referida recomendação, é tido em conta o volume de negócios anual;
+| RWEA* | = | RWEA ajustado por um fator de apoio à PME; e |
+| --- | --- | --- |
 
-c) O montante total devido à instituição e às empresas-mãe e respetivas filiais, incluindo eventuais posições em risco em situação de incumprimento, pelo cliente devedor ou grupo de clientes ligados entre si, mas excluindo créditos ou créditos condicionais garantidos por cauções constituídas por bens imóveis destinados à habitação, não pode, com o conhecimento da instituição, exceder um milhão e quinhentos mil euros. A instituição efetua todas as diligências razoáveis para obter essa informação.
+| E* | = | montante total devido à instituição, às suas filiais, às suas empresas-mãe e a outras filiais dessas empresas-mãe pela PME ou pelo grupo de clientes ligados entre si da PME, incluindo eventuais posições em risco em situação de incumprimento, mas excluindo créditos ou créditos condicionais garantidos por hipotecas sobre bens imóveis destinados a habitação. |
+| --- | --- | --- |
 
-3. As instituições reportam trimestralmente às autoridades competentes o montante total das posições em risco sobre PME calculado nos termos do n.º 2.
+2.
 
-4. A Comissão elabora, até 2 de janeiro de 2017, um relatório sobre o impacto dos requisitos de fundos próprios estabelecidos no presente regulamento na concessão de crédito às PME e às pessoas singulares e apresenta esse relatório ao Parlamento Europeu e ao Conselho, acompanhado, se for caso disso, de uma proposta legislativa.
+Para efeitos do presente artigo, entende-se por:
 
-5. Para efeitos do n.º 4, a EBA comunica à Comissão os seguintes elementos:
+a) A posição em risco sobre uma PME é incluída na categoria «carteira de retalho», ou «empresas», ou «posições garantidas por hipotecas sobre bens imóveis»;
 
-a) Análise da evolução das tendências e das condições relativas à concessão de crédito às PME no período a que se refere o número anterior;
+b) Uma PME é definida nos termos da Recomendação 2003/361/CE da Comissão ([^25^](http://publications.europa.eu/resource/cellar/915b753e-c781-11ea-adf7-01aa75ed71a1.0020.03/DOC_204#E0025)), de entre os critérios enumerados no artigo 2.º do anexo dessa recomendação, só é tido em conta o volume de negócios anual;
 
-b) Análise dos riscos efetivos das PME durante um ciclo económico completo;
-
-c) Coerência dos requisitos de fundos próprios estabelecidos no presente regulamento para risco de crédito relativo às posições em risco sobre PME com os resultados da análise prevista nas alíneas a) e b).
+c) As instituições tomam medidas razoáveis para determinar de forma correta E* e obter as informações exigidas na alínea b).

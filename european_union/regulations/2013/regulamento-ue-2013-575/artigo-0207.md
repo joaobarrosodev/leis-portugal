@@ -10,7 +10,9 @@ Os valores mobiliários emitidos pelo devedor, ou por qualquer entidade relacion
 
 As instituições devem ter realizado uma análise jurídica suficiente para confirmar a executoriedade dos acordos de garantia em todas as jurisdições relevantes. Além disso, devem reanalisar a questão, se necessário, para garantir que essa executoriedade se mantém.
 
-4. As instituições devem satisfazer cumulativamente os seguintes requisitos operacionais:
+4.
+
+As instituições devem satisfazer cumulativamente os seguintes requisitos operacionais:
 
 a) Documentar adequadamente os acordos de garantia e dispor de procedimentos claros e sólidos para a liquidação atempada das cauções;
 
@@ -24,7 +26,7 @@ e) Sempre que a caução seja detida por terceiros, tomar as medidas razoáveis 
 
 f) Assegurar a disponibilização de recursos suficientes para o funcionamento regular dos acordos de margem sobre derivados OTC e com contrapartes que financiem os valores mobiliários, medido pela prontidão e precisão dos ajustamentos de margem à saída e pelo tempo de resposta dos ajustamentos de margem à entrada;
 
-g) Ter instituídas políticas de gestão das garantias de modo a controlar, acompanhar e comunicar o seguinte: i) os riscos a que os acordos de margem as expõem, ii) o risco de concentração em determinados tipos de ativos utilizados como caução, iii) a reutilização de cauções, incluindo as potenciais carências de liquidez resultantes da reutilização de cauções recebidas das contrapartes, iv) a cedência dos direitos sobre as cauções dadas a contrapartes.
+g) Ter instituídas políticas de gestão das garantias de modo a controlar, acompanhar e comunicar o seguinte:
 
 i) os riscos a que os acordos de margem as expõem,
 

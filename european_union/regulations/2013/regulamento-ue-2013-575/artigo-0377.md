@@ -4,7 +4,9 @@
 
 2. As instituições utilizam este modelo interno para calcular um valor que avalie adequadamente todos os riscos de preço com um intervalo de confiança de 99,9 % num horizonte temporal de um ano, no pressuposto de um nível de risco constante e ajustado, sempre que adequado, para refletir o efeito da liquidez, concentrações, cobertura e opcionalidade. As instituições calculam este valor, pelo menos, semanalmente.
 
-3. O modelo referido no n.º 1 considera, de forma adequada, os seguintes riscos:
+3.
+
+O modelo referido no n.º 1 considera, de forma adequada, os seguintes riscos:
 
 a) Os riscos cumulativos resultantes de incumprimentos múltiplos, incluindo a ordenação dos incumprimentos, em produtos sob a forma de "tranches";
 
@@ -12,7 +14,7 @@ b) O risco do "spread" de crédito, incluindo os efeitos gama e gama cruzados;
 
 c) A volatilidade das correlações implícitas, incluindo o efeito cruzado entre "spread" e correlações;
 
-d) O risco de base, incluindo: i) a base entre o "spread" de um índice e os "spreads" das suas entidades constituintes, ii) a base entre a correlação implícita de um índice e a de carteiras réplica;
+d) O risco de base, incluindo:
 
 i) a base entre o "spread" de um índice e os "spreads" das suas entidades constituintes,
 

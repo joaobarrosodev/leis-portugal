@@ -1,6 +1,8 @@
 ###### Artigo 201.º — Elegibilidade dos prestadores de proteção no âmbito de todos os métodos
 
-1. As instituições podem utilizar como prestadores de proteção pessoal de crédito elegíveis as seguintes entidades:
+1.
+
+As instituições podem utilizar como prestadores de proteção pessoal de crédito elegíveis as seguintes entidades:
 
 a) Administrações centrais e bancos centrais,
 
@@ -14,7 +16,7 @@ e) Entidades do setor público cujos créditos sejam tratados nos termos do arti
 
 f) Instituições e instituições financeiras cujas posições em risco sobre as instituição financeira sejam tratadas como posições em risco sobre instituições nos termos do artigo 119.º, n.º 5;
 
-g) Outras entidades empresariais, incluindo a empresa-mãe, as filiais e as entidades empresariais ligadas à instituição, se estiver preenchida uma das seguintes condições: i) são objeto de uma avaliação de crédito por parte de uma ECAI; ii) no caso das instituições que calculam os montantes das posições ponderadas pelo risco e os montantes das perdas esperadas de acordo com o Método IRB, essas outras entidades empresariais não foram objeto de uma avaliação de crédito por parte de uma ECAI reconhecida e são notadas internamente pela instituição;
+g) Outras entidades empresariais, incluindo a empresa-mãe, as filiais e as entidades empresariais ligadas à instituição, se estiver preenchida uma das seguintes condições:
 
 i) são objeto de uma avaliação de crédito por parte de uma ECAI;
 

@@ -21,3 +21,17 @@ A EBA apresenta esses projetos de normas técnicas de regulamentação à Comiss
 É delegado na Comissão o poder de adotar essas normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
 
 7. As instituições de um Estado-Membro aplicam os valores mínimos de LGD mais elevados determinados pelas autoridades competentes de outro Estado-Membro a posições em risco garantidas por bens imóveis situados nesse Estado-Membro.
+
+8. A EBA, em estreita cooperação com o ESRB, elabora projetos de normas técnicas de regulamentação para especificar as condições que a autoridade designada nos termos do n.º 5 deve ter em conta ao avaliar a adequação dos valores de LGD no âmbito da avaliação a que se refere o n.º 6.
+
+A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 31 de dezembro de 2019.
+
+É delegado na Comissão o poder de completar o presente regulamento pela adoção das normas técnicas de regulamentação a que se refere o primeiro parágrafo, nos termos dos artigos 10.º a 14.º do Regulamento (UE) n.º 1093/2010.
+
+9.
+
+O ESRB pode, por meio de recomendações nos termos do artigo 16.º do Regulamento (UE) n.º 1092/2010 e em estreita cooperação com a EBA, dar orientações às autoridades designadas nos termos do n.º 5 do presente artigo a respeito dos seguintes elementos:
+
+a) Os fatores que poderão «afetar negativamente a estabilidade financeira atual ou futura» a que se refere o n.º 6; e
+
+b) Os parâmetros de referência indicativos a ter em conta pela autoridade designada nos termos do n.º 5 ao determinar valores mínimos de LGD mais elevados.

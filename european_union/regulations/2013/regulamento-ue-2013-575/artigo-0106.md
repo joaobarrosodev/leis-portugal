@@ -1,6 +1,8 @@
 ###### Artigo 106.º — Coberturas internas
 
-1. A cobertura interna respeita, em especial, os seguintes requisitos:
+1.
+
+A cobertura interna respeita, em especial, os seguintes requisitos:
 
 a) Não pode ter por objetivo principal evitar ou reduzir os requisitos de fundos próprios;
 
@@ -10,9 +12,7 @@ c) É efetuada em condições de mercado;
 
 d) O risco de mercado gerado pela cobertura interna é gerido de forma dinâmica no âmbito da carteira de negociação, dentro dos limites autorizados;
 
-e) É objeto de um acompanhamento rigoroso.
-
-O acompanhamento é efetuado com base em procedimentos adequados.
+e) É objeto de um acompanhamento rigoroso efetuado com base em procedimentos adequados.
 
 2. Os requisitos do n.º 1 são aplicáveis sem prejuízo dos requisitos aplicáveis à posição coberta não incluída na carteira de negociação.
 

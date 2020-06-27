@@ -2,7 +2,7 @@
 
 Os elementos de fundos próprios de nível 2 são constituídos por:
 
-a) Instrumentos de fundos próprios e empréstimos subordinados, caso estejam preenchidas as condições estabelecidas no artigo 63.º;
+a) Instrumentos de fundos próprios, caso estejam reunidas as condições definidas no artigo 63.º e na medida especificada no artigo 64.º;
 
 b) Prémios de emissão relacionados com os instrumentos a que se refere a alínea a);
 

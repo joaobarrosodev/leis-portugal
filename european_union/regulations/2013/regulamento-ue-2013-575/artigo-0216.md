@@ -1,8 +1,10 @@
 ###### Artigo 216.º — Requisitos adicionais para os derivados de crédito
 
-1. Um derivado de crédito pode ser considerado como proteção pessoal de crédito elegível se estiverem cumulativamente preenchidas as condições previstas no artigo 213.º e as seguintes condições:
+1.
 
-a) Os eventos de crédito especificados no contrato de derivado de crédito incluem: i) a falta de pagamento dos montantes devidos nos termos da obrigação subjacente em vigor no momento de tal falta, com um período de carência igual ou inferior ao período de carência da obrigação subjacente; ii) a falência, insolvência ou incapacidade do devedor para pagar as dívidas, o reconhecimento por escrito da sua incapacidade geral para pagar as dívidas no vencimento, e eventos análogos; iii) a reestruturação da obrigação subjacente, envolvendo o perdão ou adiamento do pagamento do capital em dívida, dos juros ou comissões, que se traduza num evento de perda de crédito;
+Um derivado de crédito pode ser considerado como proteção pessoal de crédito elegível se estiverem cumulativamente preenchidas as condições previstas no artigo 213.º e as seguintes condições:
+
+a) Os eventos de crédito especificados no contrato de derivado de crédito incluem:
 
 i) a falta de pagamento dos montantes devidos nos termos da obrigação subjacente em vigor no momento de tal falta, com um período de carência igual ou inferior ao período de carência da obrigação subjacente;
 
@@ -10,7 +12,7 @@ ii) a falência, insolvência ou incapacidade do devedor para pagar as dívidas,
 
 iii) a reestruturação da obrigação subjacente, envolvendo o perdão ou adiamento do pagamento do capital em dívida, dos juros ou comissões, que se traduza num evento de perda de crédito;
 
-b) No caso de derivados de crédito que preveem uma liquidação em numerário: i) as instituições dispõem de um processo de avaliação sólido para estimação de perdas de modo fiável, ii) existe um período claramente especificado para a obtenção de avaliações da obrigação subjacente após o evento de crédito;
+b) No caso de derivados de crédito que preveem uma liquidação em numerário:
 
 i) as instituições dispõem de um processo de avaliação sólido para estimação de perdas de modo fiável,
 
@@ -26,7 +28,9 @@ f) O comprador da proteção tem o direito ou a possibilidade de informar o pres
 
 Se os eventos de crédito não incluírem a reestruturação da obrigação subjacente descrita na alínea a), subalínea iii), a proteção de crédito pode ainda assim ser elegível, sob reserva de uma redução do valor tal como especificado no artigo 233.º, n.º 2;
 
-2. Um desfasamento entre a obrigação subjacente e a obrigação de referência que é utilizada no âmbito do derivado de crédito ou entre a obrigação subjacente e a obrigação utilizada para determinar se ocorreu um evento de crédito só é admissível se estiverem preenchidas as duas condições seguintes:
+2.
+
+Um desfasamento entre a obrigação subjacente e a obrigação de referência que é utilizada no âmbito do derivado de crédito ou entre a obrigação subjacente e a obrigação utilizada para determinar se ocorreu um evento de crédito só é admissível se estiverem preenchidas as duas condições seguintes:
 
 a) A obrigação de referência ou a obrigação utilizada para determinar se ocorreu um evento de crédito, conforme o caso, tem um grau de prioridade igual ou inferior à obrigação subjacente;
 

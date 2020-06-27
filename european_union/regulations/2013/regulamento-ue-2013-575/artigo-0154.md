@@ -1,16 +1,23 @@
 ###### Artigo 154.º — Montantes das posições ponderadas pelo risco sobre a carteira de retalho
 
-1. Os montantes das posições ponderadas pelo risco sobre a carteira de retalho são calculados de acordo com as seguintes fórmulas:
+1.
+
+Os montantes das posições ponderadas pelo risco sobre a carteira de retalho são calculados de acordo com as seguintes fórmulas:
 
 em que o ponderador de risco RW é definido do seguinte modo:
 
-i) se PD = 1, i.e., para as posições em risco em situação de incumprimento, RW é;; em que ELBE é a melhor estimativa da perda esperada, calculada pela instituição, para a posição em risco em situação de incumprimento, nos termos do artigo 181.º, n.º 1, alínea h);
+i) se PD = 1, i.e., para as posições em risco em situação de incumprimento, RW é;
 
-| ii) | se 0 < PD < 1, i.e., relativamente a qualquer outro valor de PD que não seja o constante da subalínea i) Em que: N(x) = função distribuição de uma variável aleatória Normal Padronizada (i.e., a probabilidade de uma variável aleatória que segue uma distribuição Normal com média zero e desvio padrão unitário ser inferior ou igual a x); G(Z) = inversa da função distribuição de uma variável aleatória Normal Padronizada (i.e., o valor x tal que N(x) = z); R = coeficiente de correlação, definido da seguinte forma: |  |
-| --- | --- | --- |
+ii) se 0 < PD < 1, i.e., relativamente a qualquer outro valor de PD que não seja o constante da subalínea i)
+
 | N(x) | = | função distribuição de uma variável aleatória Normal Padronizada (i.e., a probabilidade de uma variável aleatória que segue uma distribuição Normal com média zero e desvio padrão unitário ser inferior ou igual a x); |
+| --- | --- | --- |
+
 | G(Z) | = | inversa da função distribuição de uma variável aleatória Normal Padronizada (i.e., o valor x tal que N(x) = z); |
+| --- | --- | --- |
+
 | R | = | coeficiente de correlação, definido da seguinte forma: |
+| --- | --- | --- |
 
 2. O montante da posição ponderada pelo risco de cada posição em risco sobre PME, a que se refere o artigo 147.º, n.º 5, que satisfaça os requisitos estabelecidos nos artigos 202.º e 217.º pode ser calculado nos termos do artigo 153.º, n.º 3.
 
@@ -34,7 +41,9 @@ Em derrogação da alínea b), o requisito de ausência de garantia não se apli
 
 As autoridades competentes acompanham a volatilidade relativa das taxas de perda das subcarteiras de retalho renováveis elegíveis, bem como das carteiras de retalho renováveis agregadas e elegíveis, e partilham todas as informações sobre as características dessas taxas de perda entre os Estados-Membros.
 
-5. Para serem elegíveis para o tratamento de retalho, os montantes a receber adquiridos satisfazem os requisitos estabelecidos no artigo 184.º e as seguintes condições:
+5.
+
+Para serem elegíveis para o tratamento de retalho, os montantes a receber adquiridos satisfazem os requisitos estabelecidos no artigo 184.º e as seguintes condições:
 
 a) A instituição adquiriu os montantes a receber junto de entidades terceiras independentes, e a sua posição em risco sobre o devedor do montante a receber não inclui quaisquer posições em risco direta ou indiretamente originadas pela própria instituição;
 
@@ -44,6 +53,6 @@ c) A instituição adquirente pode invocar um direito sobre todas as receitas ge
 
 d) A carteira de montantes a receber adquiridos tem um grau de diversificação suficiente.
 
-6. Em relação aos montantes a receber adquiridos, os descontos de compra reembolsáveis, as cauções ou as garantias parciais que assegurem a proteção em relação a "primeiras perdas", no que se refere às perdas por incumprimento ou às perdas por força de redução dos montantes a receber, ou a ambas, podem ser tratados como posições de "primeira perda" ao abrigo do quadro de titularização aplicável no âmbito do Método IRB.
+6. Em relação aos montantes a receber adquiridos sobre a carteira de retalho, os descontos reembolsáveis no preço de compra, as cauções ou garantias parciais que assegurem a proteção em relação a "primeiras perdas", no que se refere às perdas por incumprimento ou às perdas por força de redução dos montantes a receber, ou a ambas, podem ser tratados como proteção em relação a primeiras perdas pelo adquirente dos montantes a receber ou pelo beneficiário da caução ou da garantia parcial nos termos do Capítulo 5, secção 3, subsecções 2 e 3. O vendedor que ofereça descontos reembolsáveis no preço de compra e o prestador da caução ou da garantia parcial tratam esses elementos como posições em risco sobre uma posição de primeiras perdas nos termos do Capítulo 5, secção 3, subsecções 2 e 3.
 
 7. Em relação aos conjuntos híbridos de montantes a receber sobre a carteira de retalho, quando as instituições adquirentes não possam distinguir entre as posições em risco garantidas por uma caução imobiliária e as posições em risco renováveis elegíveis sobre a carteira de retalho de outras posições em risco sobre essa carteira, é aplicável a função de ponderação dos riscos sobre a carteira de retalho conducente aos requisitos de fundos próprios mais elevados no que se refere a essas posições.

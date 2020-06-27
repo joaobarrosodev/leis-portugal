@@ -6,7 +6,7 @@ A EBA apresenta esses projetos de normas técnicas de execução à Comissão at
 
 São conferidas à Comissão competências para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
 
-2. Antes da entrada em vigor das normas técnicas a que se refere o n.º 1, as instituições podem continuar a aplicar o tratamento previsto nos n.^os^ 3 e 4, desde que as autoridades competentes tenham aplicado esse tratamento antes de 1 de janeiro de 2014.
+[**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 2. Antes da entrada em vigor das normas técnicas a que se refere o n.º 1, as instituições podem continuar a aplicar o tratamento previsto no n.º 4, segunda frase, desde que**◄** as autoridades competentes tenham aplicado esse tratamento antes de 1 de janeiro de 2014.
 
 3. Os futuros sobre índices de ações, as opções sobre futuros de índices de ações ponderadas em função do delta equivalente e os índices de ações, a seguir genericamente designados por "futuros sobre índices de ações", podem ser decompostos em posições em cada um dos títulos de capital que os constituem. Estas posições podem ser tratadas como posições subjacentes nos títulos de capital em causa e podem calcular-se as posições líquidas entre essas posições e posições opostas nos próprios títulos de capital. As instituições notificam as autoridades competentes da utilização desse tratamento.
 

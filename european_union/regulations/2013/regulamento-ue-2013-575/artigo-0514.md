@@ -1,3 +1,3 @@
-###### Artigo 514.º — Risco de crédito de contraparte e Método do Risco Inicial
+###### Artigo 514.º — Método de cálculo do valor da posição em risco das operações sobre derivados
 
-Até 31 de dezembro de 2016, a Comissão examina a aplicação do artigo 275.º e apresenta ao Parlamento Europeu e ao Conselho um relatório sobre essa matéria, acompanhado, se for caso disso, de uma proposta legislativa.
+1. Até 28 de junho de 2023, a EBA apresenta um relatório à Comissão sobre o impacto e a calibração relativa dos métodos definidos na parte III, título II, capítulo 6, secções 3, 4 e 5, para calcular os valores das posições em risco das operações sobre derivados.

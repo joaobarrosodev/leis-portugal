@@ -1,14 +1,18 @@
 ###### Artigo 178.º — Incumprimento do devedor
 
-1. Deve considerar-se que se verificou uma situação de incumprimento, no que se refere a um dado devedor, quando se verificar pelo menos uma as seguintes situações:
+1.
+
+Deve considerar-se que se verificou uma situação de incumprimento, no que se refere a um dado devedor, quando se verificar pelo menos uma as seguintes situações:
 
 a) A instituição considera que, se não recorrer a medidas como o acionamento das eventuais garantias detidas, existe uma probabilidade reduzida que o devedor cumpra na íntegra as suas obrigações de crédito perante a instituição, a empresa-mãe ou qualquer das suas filiais;
 
-b) O devedor regista um atraso superior a 90 dias relativamente a uma obrigação de crédito significativa perante a instituição, a sua empresa-mãe ou qualquer das suas filiais. As autoridades competentes podem substituir os 90 dias por 180 dias relativamente a posições em risco garantidas por bens imóveis destinados à habitação ou por bens imóveis com fins comerciais de PME na classe de risco sobre a carteira de retalho, bem como a posições em risco para entidades do setor público. Os 180 dias não são aplicáveis para efeitos do artigo 127.º.
+b) O devedor regista um atraso superior a 90 dias relativamente a uma obrigação de crédito significativa perante a instituição, a sua empresa-mãe ou qualquer das suas filiais. As autoridades competentes podem substituir os 90 dias por 180 dias para as posições em risco garantidas por bens imóveis destinados à habitação ou por bens imóveis com fins comerciais de PME na categoria de risco sobre a carteira de retalho, bem como para as posições em risco perante entidades do setor público. Os 180 dias não são aplicáveis para efeitos do artigo 36.º, n.º 1, alínea m), ou do artigo 127.º.
 
 No caso das posições em risco sobre a carteira de retalho, as instituições podem aplicar a definição de incumprimento constante do primeiro parágrafo, alíneas a) e b), a nível de uma linha de crédito individual e não no que respeita à totalidade das obrigações do mutuário.
 
-2. Para efeitos do n.º 1, alínea b), é aplicável o seguinte:
+2.
+
+Para efeitos do n.º 1, alínea b), é aplicável o seguinte:
 
 a) Para os saldos a descoberto, o atraso começa a contar quando o devedor tiver infringido um limite autorizado, tiver sido notificado de um limite inferior aos montantes em dívida ou tiver utilizado, sem autorização, montantes de crédito para o efeito e o montante a descoberto for significativo;
 
@@ -20,7 +24,9 @@ d) O caráter significativo de uma obrigação de crédito vencida é avaliado e
 
 e) As instituições devem ter documentos normativos de contagem dos dias em atraso, em especial no que respeita à alteração dos prazos de vencimento de linhas de crédito e à concessão de extensões, alterações ou adiamentos, renovações e compensações de contas existentes. Estas normas devem ser aplicadas de forma consistente ao longo do tempo e devem coadunar-se com os processos internos de gestão do risco e de decisão da instituição.
 
-3. Para efeitos do n.º 1, alínea a), os elementos indicativos da reduzida probabilidade de pagamento incluem o seguinte:
+3.
+
+Para efeitos do n.º 1, alínea a), os elementos indicativos da reduzida probabilidade de pagamento incluem o seguinte:
 
 a) A instituição atribui à obrigação de crédito o estatuto de crédito improdutivo;
 

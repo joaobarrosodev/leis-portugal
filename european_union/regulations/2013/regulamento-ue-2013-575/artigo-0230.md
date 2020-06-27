@@ -8,7 +8,9 @@ Se o rácio entre o valor da caução e o valor da posição em risco exceder um
 
 Se o nível exigido de garantia C** não for alcançado no que se refere à posição em risco como um todo, as instituições devem considerar essa posição como duas posições em risco separadas — uma correspondente à parte em relação à qual o nível exigido de garantia C** se encontra satisfeito e a outra correspondente à parte remanescente da posição.
 
-2. As LGD* aplicáveis e os níveis de garantia exigidos relativamente às partes garantidas da posição em risco constam do Quadro 5 do presente número.
+2.
+
+As LGD* aplicáveis e os níveis de garantia exigidos relativamente às partes garantidas da posição em risco constam do Quadro 5 do presente número.
 
 |  | LGD* para posições em risco não subordinadas | LGD* para posições em risco subordinadas | Nível mínimo de garantia exigido para a posição em risco (C*) | Nível mínimo de garantia exigido para a posição em risco (C**) |
 | --- | --- | --- | --- | --- |
@@ -16,4 +18,4 @@ Se o nível exigido de garantia C** não for alcançado no que se refere à posi
 | Imóveis destinados à habitação/Imóveis para fins comerciais | 35 % | 65 % | 30 % | 140 % |
 | Outras cauções | 40 % | 70 % | 30 % | 140 % |
 
-3. Em alternativa ao tratamento previsto nos n.^os^ 1 e 2, e sob reserva do artigo 124.º, n.º 2, as instituições podem aplicar um ponderador de risco de 50 % à parte da posição em risco que, dentro dos limites estabelecidos, respetivamente, no artigo 125.º, n.º 2, alínea d), e no artigo 126.º, n.º 2, alínea d), se encontra totalmente garantida por imóveis destinados à habitação ou por imóveis para fins comerciais situados no território de um Estado-Membro, caso estejam cumulativamente reunidas as condições previstas no artigo 199.º, n.º 4.
+3. Em alternativa ao tratamento previsto nos n.^os^ 1 e 2, e sob reserva do artigo 124.º, n.º 2, as instituições podem aplicar um ponderador de risco de 50 % à parte da posição em risco que, dentro dos limites estabelecidos, respetivamente, no artigo 125.º, n.º 2, alínea d), e no artigo 126.º, n.º 2, alínea d), [**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) se encontra totalmente garantida por imóveis destinados à habitação ou por imóveis para fins comerciais situados no território de um Estado-Membro, caso estejam cumulativamente reunidas as condições previstas no artigo 199.º, n.ºs 3 ou 4.**◄**

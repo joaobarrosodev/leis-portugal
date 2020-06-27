@@ -1,12 +1,5 @@
-###### Artigo 251.º — Ponderadores de risco
+###### Artigo 251.º — Cálculo pelas instituições cedentes dos montantes das posições ponderadas pelo risco numa titularização sintética
 
-Sob reserva do artigo 252.º, as instituições calculam o montante das posições ponderadas pelo risco numa titularização ou retitularização objeto de notação aplicando o ponderador de risco relevante ao valor das posições em risco.
+1. Para efeitos do cálculo dos montantes das posições ponderadas pelo risco para as posições em risco subjacentes, a instituição cedente de uma titularização sintética utiliza as metodologias de cálculo estabelecidas na presente secção, se aplicável, em vez das estabelecidas no capítulo 2. Para as instituições que calculam os montantes das posições ponderadas pelo risco e, se aplicável, os montantes das perdas esperadas no que diz respeito às posições em risco subjacentes nos termos do capítulo 3, o montante das perdas esperadas no que respeita a tais posições em risco é igual a zero.
 
-O ponderador de risco relevante é o definido no Quadro 1, ao qual está associada a avaliação de crédito da posição em risco nos termos da Secção 4.
-
-| Grau da qualidade de crédito | 1 | 2 | 3 | 4 (apenas para as avaliações de crédito que não sejam de curto prazo) | Todos os outros graus da qualidade de crédito |
-| --- | --- | --- | --- | --- | --- |
-| Posições de titularização | 20 % | 50 % | 100 % | 350 % | 1 250 % |
-| Posições de retitularização | 40 % | 100 % | 225 % | 650 % | 1 250 % |
-
-Sob reserva dos artigos 252.º a 255.º, o montante da posição ponderada pelo risco de uma posição de titularização não objeto de notação é calculado aplicando um ponderador de risco de 1 250 %.
+2. Os requisitos estabelecidos no n.º 1 do presente artigo são aplicáveis à totalidade do conjunto de posições em risco que garante a titularização. Sob reserva do artigo 252.º, a instituição cedente calcula os montantes das posições ponderadas pelo risco no que diz respeito a todas as tranches na titularização nos termos da presente secção, incluindo as posições em relação às quais a instituição está apta a reconhecer uma redução do risco de crédito nos termos do artigo 249.º. O ponderador de risco a aplicar às posições que beneficiam de uma redução do risco de crédito pode ser alterado nos termos do capítulo 4.

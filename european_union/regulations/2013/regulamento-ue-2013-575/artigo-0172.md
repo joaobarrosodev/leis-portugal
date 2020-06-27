@@ -1,6 +1,8 @@
 ###### Artigo 172.º — Afetação das posições em risco
 
-1. Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, e para as posições em risco sobre ações quando a instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, a afetação das posições em risco é realizada de acordo com os seguintes critérios:
+1.
+
+Para as posições em risco sobre empresas, instituições e administrações centrais e bancos centrais, e para as posições em risco sobre ações quando a instituição utilizar o método PD/LGD estabelecido no artigo 155.º, n.º 3, a afetação das posições em risco é realizada de acordo com os seguintes critérios:
 
 a) Cada devedor é afetado a um determinado grau no âmbito do processo da aprovação do crédito;
 
@@ -10,7 +12,7 @@ c) As instituições que utilizem os métodos estabelecidos no artigo 153.º, n.
 
 d) Cada entidade jurídica distinta que seja uma fonte de risco para a instituição é objeto de uma notação própria. A instituição deve dispor de políticas adequadas relativamente ao tratamento dos seus clientes e grupos de clientes interligados;
 
-e) As diferentes posições em risco perante um mesmo devedor são afetas ao mesmo grau de devedores, independentemente de eventuais diferenças na natureza de cada operação específica. No entanto, quando diferentes posições puderem resultar em diferentes graus de notação de um mesmo devedor, é aplicável o seguinte: i) risco de transferência a partir de outro país, consoante as posições em risco sejam expressas na moeda local ou em moeda estrangeira, ii) garantias associadas a uma posição em risco, que podem ter por efeito um ajustamento na afetação a um grau de devedores, iii) legislação em matéria de proteção dos consumidores, sigilo bancário ou outra legislação que proíba a transmissão de dados dos clientes.
+e) As diferentes posições em risco perante um mesmo devedor são afetas ao mesmo grau de devedores, independentemente de eventuais diferenças na natureza de cada operação específica. No entanto, quando diferentes posições puderem resultar em diferentes graus de notação de um mesmo devedor, é aplicável o seguinte:
 
 i) risco de transferência a partir de outro país, consoante as posições em risco sejam expressas na moeda local ou em moeda estrangeira,
 

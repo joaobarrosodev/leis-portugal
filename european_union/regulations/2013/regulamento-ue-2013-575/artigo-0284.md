@@ -8,15 +8,19 @@ a) Especificar a distribuição das previsões de alterações no valor de merca
 
 b) Calcular o valor da posição em risco para o conjunto de compensação em cada data futura, com base em alterações conjuntas nas variáveis de mercado.
 
-2. Para que o modelo considere os efeitos da imposição de margens, o modelo de cálculo do valor da caução deve observar os requisitos quantitativos, qualitativos e de dados relativamente ao modelo do MMI, em conformidade com a presente secção, e a instituição só pode incluir nas suas distribuições das previsões de alterações no valor de mercado do conjunto de compensação as cauções financeiras elegíveis, a que se refere o artigo 197.º, o artigo 198.º e o artigo 299.º n.º 2, alíneas c) e d).
+2. Para que o modelo considere os efeitos da imposição de margens, o modelo de cálculo do valor da caução deve observar os requisitos quantitativos, qualitativos e de dados relativamente ao MMI, em conformidade com a presente secção, e a instituição só pode incluir nas suas distribuições das previsões de alterações no valor de mercado do conjunto de compensação as cauções financeiras elegíveis, a que se refere o artigo 197.º, o artigo 198.º e o artigo 299.º, n.º 2, alíneas c) e d).
 
-3. O requisito de fundos próprios para risco de crédito de contraparte no que diz respeito às exposições a CCR às quais uma instituição aplica o MMI, deve ser o maior dos seguintes valores:
+3.
+
+O requisito de fundos próprios para risco de crédito de contraparte no que diz respeito às exposições a CCR às quais uma instituição aplica o MMI, deve ser o maior dos seguintes valores:
 
 a) Requisitos de fundos próprios calculados para essas exposições com base na EPE efetiva, utilizando dados de mercado atuais;
 
 b) Requisitos de fundos próprios calculados para essas exposições com base na EPE efetiva, utilizando uma única calibração de esforço consistente para todas as exposições a CCR às quais se aplica o MMI.
 
-4. Exceto no que respeita às contrapartes identificadas como tendo um risco de correlação desfavorável (wrong-way risk) e que se inserem no âmbito do artigo 291.º, n.^os^ 4 e 5, as instituições calculam o montante da posição em risco como o produto de alfa (α) pela EPE efetiva, do seguinte modo:
+4.
+
+Exceto no que respeita às contrapartes identificadas como tendo um risco de correlação desfavorável (wrong-way risk) e que se inserem no âmbito do artigo 291.º, n.^os^ 4 e 5, as instituições calculam o montante da posição em risco como o produto de alfa (α) pela EPE efetiva, do seguinte modo:
 
 em que:
 
@@ -27,23 +31,29 @@ A EPE efetiva é calculada com base na estimativa da posição em risco esperada
 
 O modelo deve estimar EE numa série de datas futuras (t1, t2, t3, etc.).
 
-5. A EE efetiva deve ser calculada de forma recorrente como:
+5.
+
+A EE efetiva deve ser calculada de forma recorrente como:
 
 em que:
 
-A data atual é designada por t0;
+A data atual é designada por t0; A EEt0 efetiva é igual à posição em risco corrente.
 
-A EEt0 efetiva é igual à posição em risco corrente.
+6.
 
-6. A EPE efetiva consiste na EE efetiva média durante o primeiro ano da futura posição em risco. Se todos os contratos do conjunto de compensação tiverem vencimento num prazo inferior a 1 ano, a EPE consiste na média das EE até ao vencimento de todos os contratos do conjunto de compensação. A EPE efetiva é calculada como a média ponderada das EE efetivas:
+A EPE efetiva consiste na EE efetiva média durante o primeiro ano da futura posição em risco. Se todos os contratos do conjunto de compensação tiverem vencimento num prazo inferior a 1 ano, a EPE consiste na média das EE até ao vencimento de todos os contratos do conjunto de compensação. A EPE efetiva é calculada como a média ponderada das EE efetivas:
 
-em que os ponderadores contemplam a possibilidade de a futura posição em risco ser calculada em datas não distribuídas igualmente ao longo no tempo.
+em que os ponderadores
+
+contemplam a possibilidade de a futura posição em risco ser calculada em datas não distribuídas igualmente ao longo no tempo.
 
 7. As instituições calculam a EE ou as medidas da posição em risco máxima com base numa distribuição das posições em risco que tenha em conta a possível não-normalidade da distribuição dessas posições em risco.
 
-8. Uma instituição pode utilizar uma medida da distribuição calculada pelo modelo mais prudente do que α multiplicado pela EPE efetiva, calculada de acordo com a equação apresentada no n.º 4 para cada contraparte.
+8. Uma instituição pode utilizar uma medida da distribuição calculada pelo MMI mais prudente do que α multiplicado pela EPE efetiva, calculada de acordo com a equação apresentada no n.º 4 para cada contraparte.
 
-9. Não obstante o n.º 4, as autoridades competentes podem autorizar as instituições a utilizarem suas próprias estimativas de alfa, em que:
+9.
+
+Não obstante o n.º 4, as autoridades competentes podem autorizar as instituições a utilizarem suas próprias estimativas de alfa, em que:
 
 a) Alfa é igual ao rácio de capital interno obtido a partir de uma simulação global de CCR face a todas as contrapartes (numerador) e o capital interno baseado na EPE (denominador);
 

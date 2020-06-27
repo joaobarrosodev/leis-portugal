@@ -6,13 +6,13 @@
 
 3. As autoridades competentes podem exigir que as instituições de crédito que aplicam as normas internacionais de contabilidade aplicáveis por força do Regulamento (CE) n.º 1606/2002 para o reporte dos fundos próprios em base consolidada por força do artigo 23.º, n.º 2, reportem igualmente a informação financeira tal como estabelecido no n.º 2 do presente artigo.
 
-4. A informação financeira a que se referem o n.º 2 e o n.º 3, primeiro parágrafo, são reportadas na medida em que seja necessário fazê-lo para se obter uma visão abrangente do perfil de risco das atividades de uma instituição bem como uma perspetiva dos riscos sistémicos que as instituições apresentam para o setor financeiro ou para a economia real nos termos do Regulamento (UE) n.º 1093/2010.
+4. A informação financeira a que se referem os n.ºs 2 e 3 são reportadas na medida em que seja necessário fazê-lo para se obter uma visão abrangente do perfil de risco das atividades de uma instituição bem como uma perspetiva dos riscos sistémicos que as instituições apresentam para o setor financeiro ou para a economia real nos termos do Regulamento (UE) n.º 1093/2010.
 
 5. A EBA elabora projetos de normas técnicas de execução para especificar os formatos uniformes, a frequência, as datas de reporte, as definições e as soluções TI a aplicar na União para o reporte a que se referem os nos n.^os^ 1, a 4.
 
 Os requisitos de reporte são proporcionados à natureza, escala e complexidade das atividades das instituições.
 
-A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 1 de Fevereiro de 2015.
+A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 28 de julho de 2013.
 
 É delegado na Comissão o poder de adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
 
@@ -20,7 +20,7 @@ A EBA apresenta esses projetos de normas técnicas de execução à Comissão at
 
 A EBA elabora projetos de normas técnicas de execução para especificar os formatos uniformes a utilizar pelas instituições aos quais as autoridades competentes podem alargar os requisitos de reporte nos termos do primeiro parágrafo.
 
-A EBA apresenta esses projetos de normas de técnicas de execução à Comissão até 1 de Fevereiro de 2015
+A EBA apresenta esses projetos de normas de técnicas de execução à Comissão até 28 de julho de 2013.
 
 É delegado na Comissão o poder de adotar as normas técnicas de execução a que se refere o segundo parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
 

@@ -4,7 +4,9 @@
 
 A Sociedade Interamericana de Investimento, o Banco de Comércio e Desenvolvimento do Mar Negro, o Banco Centro-Americano de Integração Económica e o CAF-Banco de Fomento da América Latina são considerados bancos multilaterais de desenvolvimento.
 
-2. É aplicado um ponderador de 0 % às posições em risco sobre os seguintes bancos multilaterais de desenvolvimento:
+2.
+
+É aplicado um ponderador de 0 % às posições em risco sobre os seguintes bancos multilaterais de desenvolvimento:
 
 a) Banco Internacional de Reconstrução e Desenvolvimento;
 
@@ -32,6 +34,12 @@ l) Agência Multilateral de Garantia dos Investimentos;
 
 m) Fundo de Financiamento Internacional para a Imunização; e
 
-n) Banco Islâmico de Desenvolvimento.
+n) Banco Islâmico de Desenvolvimento;
+
+o) Associação Internacional para o Desenvolvimento;
+
+p) Banco Asiático de Investimento em Infraestruturas.
+
+A Comissão fica habilitada a alterar o presente regulamento no que diz respeito a adotar atos delegados nos termos do artigo 462.º que alteram, de acordo com as normas internacionais, a lista de bancos multilaterais de desenvolvimento referidos no primeiro parágrafo.
 
 3. É aplicado um ponderador de risco de 20 % à fração não realizada do capital subscrito do Fundo Europeu de Investimento.

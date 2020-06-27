@@ -10,4 +10,4 @@ c) Os tipos, natureza e montantes das posições em risco transacionadas em bols
 
 d) O valor acumulado dos ganhos ou perdas realizados decorrentes das vendas e liquidações verificadas no período; e
 
-e) O montante total dos ganhos ou perdas não realizados, o montante total de ganhos ou perdas latentes associados a reavaliações e quaisquer destes montantes incluídos nos fundos próprios de base ou nos fundos próprios complementares;
+e) O montante total dos ganhos ou perdas não realizados, o montante total de ganhos ou perdas latentes associados a reavaliações e quaisquer destes montantes incluídos nos fundos próprios principais de nível 1.

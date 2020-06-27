@@ -1,6 +1,10 @@
 ###### Artigo 224.º — Ajustamento de volatilidade regulamentar de acordo com o Método Integral sobre Cauções Financeiras
 
-1. Os ajustamentos de volatilidade a aplicar pelas instituições de acordo com o Método dos Ajustamentos de Volatilidade Regulamentares, supondo uma reavaliação diária, são os fixados nos Quadros 1 a 4 do presente número.
+1.
+
+Os ajustamentos de volatilidade a aplicar pelas instituições de acordo com o Método dos Ajustamentos de Volatilidade Regulamentares, supondo uma reavaliação diária, são os fixados nos Quadros 1 a 4 do presente número.
+
+AJUSTAMENTOS DE VOLATILIDADE
 
 | Grau da qualidade de crédito ao qual está associada a avaliação de crédito do título de dívida | Prazo de vencimento residual | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades descritas no artigo 197.º, n.º 1, alínea b) | Ajustamentos de volatilidade para títulos de dívida emitidos pelas entidades descritas no artigo 197.º, n.º 1, alíneas c) e d) | Ajustamentos de volatilidade para posições de titularização que satisfaçam os critérios do artigo 197.º, n.º 1, alínea h) |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,7 +36,9 @@
 | --- | --- | --- |
 | 11,314 | 8 | 5,657 |
 
-2. O cálculo dos ajustamentos de volatilidade nos termos do n.º 1 está sujeito às seguintes condições:
+2.
+
+O cálculo dos ajustamentos de volatilidade nos termos do n.º 1 está sujeito às seguintes condições:
 
 a) Para operações de empréstimo caucionadas, o período de liquidação é de 20 dias úteis;
 

@@ -1,15 +1,17 @@
-###### Artigo 270.º — Mapeamento
+###### Artigo 270.º — Posições de grau hierárquico mais elevado em titularizações relativas a PME
 
-A EBA elabora projetos de normas técnicas de execução para determinar, para todas as ECAI, os graus da qualidade de crédito estabelecidos no presente capítulo que estão associados às avaliações de crédito relevantes de uma ECAI. Essas determinações devem ser objetivas, consistentes e realizadas de acordo com os seguintes princípios:
+A instituição cedente pode calcular os montantes das posições ponderadas pelo risco relativamente a uma posição de titularização nos termos do artigo 260.º, do artigo 262.º ou do artigo 264.º, consoante aplicável, se estiverem reunidas as seguintes condições:
 
-a) A EBA diferencia entre os graus relativos de risco expressos por cada avaliação;
+a) A titularização cumpre os requisitos aplicáveis à titularização STS estabelecidos no capítulo 4, do Regulamento (UE) 2017/2402, consoante aplicável, com exceção do artigo 20.º, n.^os^ 1 a 6, desse regulamento;
 
-b) A EBA tem em consideração fatores quantitativos, tais como taxas de incumprimento e/ou de perda e o histórico de desempenho das avaliações de crédito de cada ECAI para as diferentes classes de ativos;
+b) A posição é considerada a posição de titularização prioritária;
 
-c) A EBA tem em consideração fatores qualitativos, tais como o leque de operações avaliadas pela ECAI, a sua metodologia e o significado das suas avaliações de crédito, em especial se se basearem nas perdas esperadas ou nas primeiras perdas em euros e no pagamento atempado de juros ou no último pagamento de juros;
+c) A titularização é garantida por um conjunto de posições em risco sobre empresas, desde que pelo menos 70 % dessas em termos de composição da carteira sejam consideradas PME, na aceção do artigo 501.º, no momento da emissão da titularização ou, no caso de titularizações renováveis, no momento em que uma posição em risco é adicionada à titularização;
 
-d) A EBA procura assegurar que as posições de titularização a que se aplica um mesmo ponderador de risco com base nas avaliações de crédito das ECAI ficam sujeitas a graus equivalentes de risco de crédito. Se for caso disso, a EBA pondera alterar a sua determinação do grau da qualidade de crédito que está associado a uma determinada avaliação de crédito.
+d) O risco de crédito associado às posições não retido pela instituição cedente é transferido através de uma garantia ou de uma contragarantia que cumpre os requisitos de proteção pessoal de crédito estabelecidos no capítulo 4 no que diz respeito ao Método Padrão para risco de crédito;
 
-A EBA apresenta esses projetos de normas técnicas de execução à Comissão até 1 de julho de 2014.
+e) O terceiro para o qual é transferido o risco de crédito é um ou mais dos seguintes:
 
-São conferidas à Comissão competências para adotar as normas técnicas de execução a que se refere o primeiro parágrafo, nos termos do artigo 15.º do Regulamento (UE) n.º 1093/2010.
+i) a administração central ou o banco central de um Estado-Membro, um banco multilateral de desenvolvimento, uma organização internacional ou uma entidade de fomento, desde que as posições em risco sobre o garante ou o contra garante sejam elegíveis para um ponderador de risco de 0 %, nos termos do capítulo 2;
+
+ii) um investidor institucional, na aceção do artigo 2.º, ponto 12, do Regulamento (UE) 2017/2402, desde que a garantia ou a contragarantia seja totalmente garantida por depósitos em numerário junto da instituições cedente.

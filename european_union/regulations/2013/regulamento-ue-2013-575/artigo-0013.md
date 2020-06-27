@@ -1,13 +1,13 @@
 ###### Artigo 13.º — Aplicação dos requisitos de divulgação em base consolidada
 
-1. As instituições-mãe da UE cumprem as obrigações previstas na Parte VIII com base na sua situação consolidada.
+1. As instituições-mãe na UE cumprem o disposto na parte VIII com base na sua situação consolidada.
 
-As filiais importantes das instituições-mãe da UE e as filiais que tenham uma importância significativa para o mercado local divulgam as informações especificadas nos artigos 437.º, 438.º, 440.º, 442.º, 450.º, 451.º e 453.º em base individual ou subconsolidada.
+As filiais de grande dimensão de instituições-mãe na UE divulgam as informações especificadas nos artigos 437.º, 438.º, 440.º, 442.º, 450.º, 451.º, 451.º-A e 453.º em base individual ou, se aplicável nos termos do presente regulamento e da Diretiva 2013/36/UE, em base subconsolidada.
 
-2. As instituições controladas por uma companhia financeira-mãe na UE ou por uma companhia financeira mista-mãe na UE cumprem as obrigações previstas na Parte VIII com base na situação consolidada dessa companhia financeira ou companhia financeira mista.
+2. As instituições identificadas como entidades de resolução que sejam G-SII ou que façam parte de G-SII cumprem o disposto no artigo 437.º-A e no artigo 447.º, alínea h) com base na situação consolidada do respetivo grupo de resolução.
 
-As filiais importantes das companhias financeiras-mãe da UE ou das companhias financeiras mistas-mãe da UE e as filiais que tenham uma importância significativa para o mercado local divulgam as informações especificadas nos artigos 437.º, 438.º, 440.º, 442.º, 450.º, 451.º e 453.º em base individual ou subconsolidada.
+3. O n.º 1, primeiro parágrafo, não se aplica a instituições-mãe na UE, companhias financeiras-mãe na UE, companhias financeiras mistas-mãe na UE ou entidades de resolução caso estas estejam incluídas em divulgações equivalentes prestadas em base consolidada por uma empresa-mãe estabelecida num país terceiro.
 
-3. Os n.^os^ 1 e 2 não são aplicáveis, no todo ou em parte, às instituições-mãe da UE, às instituições controladas por uma companhia financeira-mãe na UE ou por uma companhia financeira mista-mãe na UE, na medida em que estas estejam incluídas em divulgações equivalentes prestadas em base consolidada por uma empresa-mãe estabelecida num país terceiro.
+O n.º 1, segundo parágrafo, é aplicável a filiais de empresas-mãe estabelecidas num país terceiro caso essas filiais sejam consideradas filiais de grande dimensão.
 
-4. Sempre que seja aplicado o artigo 10.º, o organismo central a que se refere esse artigo cumpre os requisitos da Parte VIII com base na situação consolidada do organismo central. O artigo 18.º, n.º 1, é aplicável ao organismo central e as instituições associadas são tratadas como filiais do organismo central.
+4. Caso se aplique o artigo 10.º, o organismo central a que se refere esse artigo cumpre o disposto na parte VIII com base na situação consolidada do organismo central. O artigo 18.º, n.º 1, é aplicável ao organismo central e as instituições associadas são tratadas como filiais do organismo central.

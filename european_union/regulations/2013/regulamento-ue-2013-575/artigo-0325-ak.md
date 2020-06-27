@@ -1,0 +1,24 @@
+###### Artigo 325.º-AK — Ponderadores de risco para risco de spread de crédito de titularizações que estão incluídas na ACTP
+
+Os ponderadores de risco para as sensibilidades aos fatores de risco de *spread* de crédito de titularizações que estão incluídas na ACTP são os mesmos para todos os prazos de vencimento (0,5, 1, 3, 5 e 10 anos) dentro de cada escalão e são especificados para cada escalão no quadro 6 no ato delegado a que se refere o artigo 461.º-A:
+
+| N.º do escalão | Qualidade de crédito | Setor |
+| --- | --- | --- |
+| 1 | Todos | Administração central, incluindo bancos centrais, dos Estados-Membros |
+| 2 | Grau de qualidade de crédito 1 a 3 | Administração central, incluindo bancos centrais, de um país terceiro, bancos de desenvolvimento multilaterais e organizações internacionais referidos no artigo 117.º, n.º 2, ou no artigo 118.º |
+| 3 | Autoridade regional ou local e entidades do setor público |  |
+| 4 | Entidades do setor financeiro, incluindo instituições de crédito constituídas ou estabelecidas por uma administração central, uma administração regional ou uma autoridade local e entidades que concedem empréstimos de fomento |  |
+| 5 | Matérias-primas, energia, equipamento, agricultura, indústrias transformadoras, indústrias extrativas |  |
+| 6 | Bens e serviços de consumo, transporte e armazenamento, atividades administrativas e serviços de apoio |  |
+| 7 | Tecnologia, telecomunicações |  |
+| 8 | Cuidados de saúde, serviços públicos, atividades profissionais e técnicas |  |
+| 9 | Obrigações cobertas emitidas por instituições de crédito em Estados-Membros |  |
+| 10 | Obrigações cobertas emitidas por instituições de crédito em países terceiros |  |
+| 11 | Grau de qualidade de crédito 4 a 6 | Administração central, incluindo bancos centrais, de um país terceiro, bancos de desenvolvimento multilaterais e organizações internacionais referidos no artigo 117.º, n.º 2, ou no artigo 118.º |
+| 12 | Autoridade regional ou local e entidades do setor público |  |
+| 13 | Entidades do setor financeiro, incluindo instituições de crédito constituídas ou estabelecidas por uma administração central, uma administração regional ou uma autoridade local e entidades que concedem empréstimos de fomento |  |
+| 14 | Matérias-primas, energia, equipamento, agricultura, indústrias transformadoras, indústrias extrativas |  |
+| 15 |  | Bens e serviços de consumo, transporte e armazenamento, atividades administrativas e serviços de apoio |
+| 16 | Tecnologia, telecomunicações |  |
+| 17 | Cuidados de saúde, serviços públicos, atividades profissionais e técnicas |  |
+| 18 | Outros setores |  |

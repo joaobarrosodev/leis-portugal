@@ -10,8 +10,6 @@ As posições em risco sobre ações sujeitas à presente disposição ficam suj
 
 As autoridades competentes notificam a Comissão e a EBA da execução do presente número.
 
-2. No cálculo dos montantes das posições ponderadas pelo risco para efeitos do artigo 114.º, n.º 4, até 31 de dezembro de 2015, é aplicado às posições em risco sobre as administrações centrais ou os bancos centrais dos Estados-Membros expressas e financiadas na moeda nacional de qualquer Estado-Membro, o mesmo ponderador de risco que seria aplicado a essas mesmas posições em risco expressas e financiadas na moeda nacional respetiva.
-
 3. A EBA elabora projetos de normas técnicas de regulamentação para especificar as condições em que as autoridades competentes concedem a isenção a que se refere o n.º 1.
 
 A EBA apresenta esses projetos de normas técnicas de regulamentação à Comissão até 30 de junho de 2014.

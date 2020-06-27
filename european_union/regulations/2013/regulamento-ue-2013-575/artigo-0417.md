@@ -8,7 +8,7 @@ b) Estão disponíveis de imediato, em termos jurídicos e práticos, em qualque
 
 c) Os ativos líquidos são controlados por uma função de gestão de liquidez;
 
-d) Uma parte dos ativos líquidos, com exceção dos previstos no artigo 416.º, n.º 1, alíneas a), c) e e), é periodicamente e, pelo menos, anualmente, liquidada através da venda definitiva ou de acordos de recompra simples num mercado de recompra aprovado para os seguintes efeitos: i) testar o acesso desses ativos ao mercado, ii) testar a eficácia dos seus processos de liquidação de ativos, iii) testar a possibilidade de utilização dos ativos, iv) minimizar o risco de sinalização negativa durante um período de esforço;
+►C2 d) Uma parte dos ativos líquidos, com exceção dos previstos no artigo 416.º, n.º 1, alíneas a), c), e) e f), é periodicamente e, pelo menos, anualmente, liquidada**◄** através da venda definitiva ou de acordos de recompra simples num mercado de recompra aprovado para os seguintes efeitos:
 
 i) testar o acesso desses ativos ao mercado,
 
@@ -18,7 +18,7 @@ iii) testar a possibilidade de utilização dos ativos,
 
 iv) minimizar o risco de sinalização negativa durante um período de esforço;
 
-e) Os riscos de preço associados aos ativos podem ser cobertos, mas os ativos líquidos são objeto de disposições internas adequadas que garantem que estão disponíveis de forma imediata na tesouraria, quando necessário, e sobretudo que não são utilizados noutras operações em curso, incluindo: i) estratégias de cobertura ou outras estratégias de negociação; ii) obtenção de melhoria da qualidade de crédito em operações estruturadas; iii) cobertura de custos operacionais.
+e) Os riscos de preço associados aos ativos podem ser cobertos, mas os ativos líquidos são objeto de disposições internas adequadas que garantem que estão disponíveis de forma imediata na tesouraria, quando necessário, e sobretudo que não são utilizados noutras operações em curso, incluindo:
 
 i) estratégias de cobertura ou outras estratégias de negociação;
 

@@ -1,15 +1,41 @@
-###### Artigo 497 — Requisitos de fundos próprios para posições em risco sobre contrapartes centrais
+###### Artigo 497.º — Requisitos de fundos próprios para posições em risco sobre contrapartes centrais
 
-1. No prazo máximo de 15 meses a contar da data de entrada em vigor das últimas onze normas técnicas de regulamentação a que se refere o artigo 89.º, n.º 3, primeiro parágrafo in fine, do Regulamento (UE) n.º 648/2012, ou até que seja tomada uma decisão por força do artigo 14.º desse regulamento sobre a autorização da CCP, consoante a data que ocorrer primeiro, a instituição pode considerar que essa CCP constitui uma QCCP, desde que tenha sido satisfeita a condição estabelecida na primeira parte daquele parágrafo.
+1.
 
-2. No prazo máximo de 15 meses após a data de entrada em vigor das últimas dez normas técnicas de regulamentação a que se refere o artigo 89.º, n.º 3, segundo parágrafo in fine, do Regulamento (UE) n.º 648/2012, ou até que seja tomada uma decisão por força do artigo 25.º desse regulamento sobre o reconhecimento da CCP estabelecida num país terceiro, consoante a data que ocorrer primeiro, a instituição pode considerar que essa CCP constitui uma QCCP.
+Caso uma CCP de um país terceiro solicite o reconhecimento nos termos do artigo 25.º do Regulamento (UE) n.º 648/2012, as instituições podem considerar essa CCP como uma QCCP a partir da data em que submeteu o seu pedido de reconhecimento à ESMA e até uma das seguintes datas:
 
-3. A Comissão pode adotar um ato de execução, nos termos do artigo 5.º do Regulamento (UE) n.º 182/2011, a fim de prorrogar as disposições transitórias constantes dos n.^os^ 1 e 2 do presente artigo por mais seis meses, em circunstâncias excecionais, sempre que tal seja necessário e proporcionado para evitar perturbações nos mercados financeiros internacionais.
+a) Caso a Comissão já tenha adotado um ato de execução a que se refere o artigo 25.º, n.º 6, do Regulamento (UE) n.º 648/2012 em relação ao país terceiro no qual a CCP está estabelecida e esse ato de execução tenha entrado em vigor, dois anos após a data de apresentação do pedido;
 
-4. Até ao termo dos prazos estabelecidos nos n.^os^ 1 e 2 e prorrogados nos termos do n.º 3, consoante aplicável, se uma CCP não tiver um fundo de proteção e não dispuser de um acordo vinculativo com os seus membros compensadores que lhe permita utilizar a totalidade ou parte da margem inicial recebida desses membros como se se tratasse de contribuições pré-financiadas, a instituição substitui a fórmula adequada ao cálculo dos requisitos de fundos próprios (Ki) constante do artigo 308, n.º 2, pela seguinte fórmula:
+b) Caso a Comissão ainda não tenha adotado um ato de execução a que se refere o artigo 25.º, n.º 6, do Regulamento (UE) n.º 648/2012 em relação ao país terceiro no qual a CCP está estabelecida, ou caso esse ato de execução ainda não tenha entrado em vigor, a data que ocorrer primeiro, de entre as datas seguintes:
+
+i) dois anos após a data de entrada em vigor do ato de execução;
+
+ii) para as CCP que apresentaram o pedido após 27 de junho de 2019, dois anos após a data de apresentação do pedido;
+
+iii) para as CCP que apresentaram o pedido antes de 27 de junho de 2019, 28 de junho de 2021.
+
+2.
+
+Até ao termo do prazo fixado no n.º 1 do presente artigo, se uma CCP a que se refere esse número não tiver um fundo de proteção nem dispuser de um acordo vinculativo com os seus membros compensadores que lhe permita utilizar a totalidade ou parte da margem inicial recebida desses membros como se se tratasse de contribuições pré-financiadas, a instituição substitui a fórmula de cálculo do requisito de fundos próprios prevista no artigo 308.º, n.º 2, pela seguinte fórmula:
 
 em que:
 
-**IMi**= margem inicial dada à CCP pelo membro compensador i
+|  | = | requisito de fundos próprios; |
+| --- | --- | --- |
 
-**IM**= montante total da margem inicial comunicado à instituição pela contraparte central.
+| KCCP | = | capital hipotético da QCCP comunicado à instituição pela QCCP nos termos do artigo 50.º-C, do Regulamento (UE) n.º 648/2012; |
+| --- | --- | --- |
+
+| DFCCP | = | recursos financeiros pré-financiados da CCP comunicados à instituição pela CCP nos termos do artigo 50.º-C, do Regulamento (UE) n.º 648/2012; |
+| --- | --- | --- |
+
+| i | = | índice que designa o membro compensador; |
+| --- | --- | --- |
+
+| IMi | = | margem inicial dada à CCP pelo membro compensador i; e |
+| --- | --- | --- |
+
+| IM | = | montante total da margem inicial comunicada à instituição pela CCP nos termos do artigo 89.º, n.º 5-A, do Regulamento (UE) n.º 648/2012. |
+| --- | --- | --- |
+
+3. Em circunstâncias excecionais, caso seja necessário e proporcionado para evitar perturbações nos mercados financeiros internacionais, a Comissão pode adotar, através de atos de execução, e sob reserva do procedimento de exame a que se refere o artigo 464.º, n.º 2, uma decisão a fim de prorrogar uma vez, por 12 meses, as disposições transitórias previstas no n.º 1 do presente artigo.

@@ -14,7 +14,7 @@ e) A distribuição das posições em risco por setor e por tipo de contraparte,
 
 f) A repartição do prazo de vencimento residual de todas as posições em risco, repartidas por classes de risco, sendo, se for caso disso, objeto de maior pormenorização;
 
-g) Por setor ou tipo de contraparte relevante, o montante de: i) posições objeto de imparidade e posições em risco vencidas, apresentadas separadamente, ii) ajustamentos para risco específico e geral de crédito, iii) requisitos dos ajustamentos para risco específico e geral de crédito durante o período de reporte;
+g) Por setor ou tipo de contraparte relevante, o montante de:
 
 i) posições objeto de imparidade e posições em risco vencidas, apresentadas separadamente,
 
@@ -24,7 +24,7 @@ iii) requisitos dos ajustamentos para risco específico e geral de crédito dura
 
 h) O montante das posições em risco objeto de imparidade e posições em risco vencidas, apresentados separadamente, repartido pelas zonas geográficas significativas, incluindo, se for possível, os montantes dos ajustamentos para risco específico e geral de crédito relacionados com cada zona geográfica;
 
-i) A reconciliação das alterações nos ajustamentos para risco específico e geral de crédito relativas a posições em risco com imparidade, apresentada separadamente. As informações incluem o seguinte: i) uma descrição do tipo de ajustamentos para risco específico e geral de crédito, ii) os saldos iniciais, iii) os montantes constituídos para fazer face aos ajustamentos para risco de crédito durante o período de reporte; iv) Os montantes constituídos ou utilizados relativamente a perdas prováveis e estimadas em relação às posições em risco durante o período de reporte, quaisquer outros ajustamentos, nomeadamente os determinados com base em diferenças cambiais, concentração de atividades, aquisições e alienações de filiais e transferências entre ajustamentos para risco de crédito; v) Os saldos finais.
+i) A reconciliação das alterações nos ajustamentos para risco específico e geral de crédito relativas a posições em risco com imparidade, apresentada separadamente. As informações incluem o seguinte:
 
 i) uma descrição do tipo de ajustamentos para risco específico e geral de crédito,
 

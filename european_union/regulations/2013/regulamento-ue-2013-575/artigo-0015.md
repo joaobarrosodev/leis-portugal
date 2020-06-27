@@ -1,14 +1,16 @@
 ###### Artigo 15.º — Derrogação da aplicação de requisitos de fundos próprios em base consolidada a grupos de empresas de investimento
 
-1. A autoridade responsável pela supervisão em base consolidada pode, numa base casuística, renunciar à aplicação da Parte III do presente regulamento e do Título VII, Capítulo 4, da Diretiva 2013/36/UE em base consolidada desde que se verifiquem as seguintes condições:
+[**►C2**](http://publications.europa.eu/resource/celex/32013R0575R%2802%29) 1.
 
-a) Cada empresa de investimento da UE pertencente ao grupo utiliza o cálculo alternativo do montante total das posições em risco a que se refere o artigo 95.º, n.º 2;
+A autoridade responsável pela supervisão em base consolidada pode, numa base casuística, renunciar à aplicação da Parte III do presente regulamento e do Título VII, Capítulo 4, da Diretiva 2013/36/UE em base consolidada desde que se verifiquem as seguintes condições:
 
-b) Todas as empresas de investimento pertencentes ao grupo estão abrangidas pelas categorias previstas no artigo 95.º, n.º 1, e no artigo 96.º, n.º 1;
+a) Cada empresa de investimento da UE pertencente ao grupo utiliza o cálculo alternativo do montante total das posições em risco a que se refere o artigo 95.º, n.º 2 ou o artigo 96.º, n.º 2;
 
-c) Cada empresa de investimento da UE pertencente ao grupo satisfaz os requisitos estabelecidos no artigo 95.º em base individual e, simultaneamente, deduz dos seus elementos de fundos próprios principais de nível 1 qualquer passivo contingente a favor de empresas de investimento, instituições financeiras, sociedades de gestão de ativos e empresas de serviços auxiliares, que seriam de outro modo objeto de consolidação;
+b) Todas as empresas de investimento pertencentes ao grupo estão abrangidas pelas categorias previstas no artigo 95.º, n.º 1, ou no artigo 96.º, n.º 1;
 
-d) Qualquer companhia financeira que seja a companhia financeira-mãe num Estado-Membro de qualquer empresa de investimento pertencente ao grupo detém pelo menos um montante de fundos próprios equivalente, aqui definido como a soma dos elementos a que se referem o artigo 26.º, n.º 1, o artigo 51.º, n.º 1, e o artigo 62.º, n.º 1, de modo a cobrir a soma do seguinte: i) a soma do valor contabilístico total de quaisquer participações, créditos subordinados e instrumentos a que se referem o artigo 36.º, n.º 1, alíneas h) e i), o artigo 56.º, n.º 1, alíneas c) e d), e o artigo 66.º, n.º 1, alíneas c) e d), em empresas de investimento, instituições financeiras, sociedades de gestão de ativos e empresas de serviços auxiliares que seriam de outro modo objeto de consolidação; e ii) o montante total de qualquer passivo contingente a favor de empresas de investimento, instituições financeiras, sociedades de gestão de ativos e empresas de serviços auxiliares que seriam de outro modo objeto de consolidação;
+c) Cada empresa de investimento da UE pertencente ao grupo satisfaz os requisitos estabelecidos nos artigos 95.º ou 96.º em base individual**◄** e, simultaneamente, deduz dos seus elementos de fundos próprios principais de nível 1 qualquer passivo contingente a favor de empresas de investimento, instituições financeiras, sociedades de gestão de ativos e empresas de serviços auxiliares, que seriam de outro modo objeto de consolidação;
+
+d) Qualquer companhia financeira que seja a companhia financeira-mãe num Estado-Membro de qualquer empresa de investimento pertencente ao grupo detém pelo menos um montante de fundos próprios equivalente, aqui definido como a soma dos elementos a que se referem o artigo 26.º, n.º 1, o artigo 51.º, n.º 1, e o artigo 62.º, n.º 1, de modo a cobrir a soma do seguinte:
 
 i) a soma do valor contabilístico total de quaisquer participações, créditos subordinados e instrumentos a que se referem o artigo 36.º, n.º 1, alíneas h) e i), o artigo 56.º, n.º 1, alíneas c) e d), e o artigo 66.º, n.º 1, alíneas c) e d), em empresas de investimento, instituições financeiras, sociedades de gestão de ativos e empresas de serviços auxiliares que seriam de outro modo objeto de consolidação; e
 

@@ -2,7 +2,9 @@
 
 1. Os bens imóveis só podem ser considerados cauções elegíveis se estiverem cumulativamente reunidos os requisitos definidos nos n.^os^ 2 a 5.
 
-2. Devem estar satisfeitos os seguintes requisitos de segurança jurídica:
+2.
+
+Devem estar satisfeitos os seguintes requisitos de segurança jurídica:
 
 a) As hipotecas ou ónus têm força executiva em todas as jurisdições relevantes no momento da celebração do acordo de crédito e devem ser devidamente registados em tempo oportuno;
 
@@ -10,7 +12,9 @@ b) Foram cumpridos todos os requisitos legais para o estabelecimento da garantia
 
 c) O acordo de proteção, bem como o processo judicial que lhe está subjacente, permitem que a instituição realize o valor da proteção num prazo razoável.
 
-3. Devem ser satisfeitos os seguintes requisitos em matéria de verificação e avaliação dos valores dos imóveis:
+3.
+
+Devem ser satisfeitos os seguintes requisitos em matéria de verificação e avaliação dos valores dos imóveis:
 
 a) As instituições devem verificar o valor dos imóveis frequentemente, pelo menos uma vez por ano, no caso dos imóveis para fins comerciais, e uma vez de três em três anos, no caso dos imóveis destinados à habitação. As instituições devem proceder a verificações mais frequentes quando as condições de mercado estiverem sujeitas a alterações significativas;
 
@@ -20,4 +24,4 @@ As instituições podem utilizar métodos estatísticos para verificar o valor d
 
 4. As instituições devem documentar devidamente os tipos de imóveis destinados à habitação e de imóveis para fins comerciais que aceitam, bem como as suas políticas de concessão de empréstimos nesse contexto.
 
-5. As instituições devem dispor de procedimentos para verificar se os imóveis tomados como proteção de crédito se encontram adequadamente segurados contra danos.
+5. As instituições devem dispor de procedimentos para verificar se os bens imóveis tomados como proteção de crédito se encontram adequadamente segurados contra danos.
