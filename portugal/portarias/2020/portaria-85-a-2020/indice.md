@@ -35,3 +35,5 @@
 [Artigo 16.º — Diferimento de pagamentos ao Fundo de Reestruturação do Setor Solidário (FRSS)](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor](artigo-0017.md)
+
+[Assinatura](assinatura.md)
