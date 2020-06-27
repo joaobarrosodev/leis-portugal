@@ -28,7 +28,9 @@ b) Declaração médica que ateste que a condição clínica da pessoa não se c
 
 8 - Sem prejuízo do número seguinte, em caso de incumprimento, as pessoas ou entidades referidas no número anterior devem informar os utilizadores não portadores de máscara que não podem aceder, permanecer ou utilizar os espaços, estabelecimentos ou transportes coletivos de passageiros e informar as autoridades e forças de segurança desse facto caso os utilizadores insistam em não cumprir aquela obrigatoriedade.
 
-9 - O incumprimento do disposto no n.º 3 constitui contraordenação, punida com coima de valor mínimo correspondente a (euro) 120 e valor máximo de (euro) 350.
+9 - (Revogado).
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 28-B/2020 - Diário da República n.º 123/2020, 2º Suplemento, Série I de 2020-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887), em vigor a partir de 2020-06-27
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 24-A/2020 - Diário da República n.º 105/2020, 1º Suplemento, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-a-2020-134889277), em vigor a partir de 2020-05-30
 
