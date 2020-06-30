@@ -1,8 +1,6 @@
 ###### Artigo 25.º — Importação, trânsito e exportação de subprodutos animais e de produtos derivados
 
-1.
-
-São proibidos a importação e o trânsito na União dos seguintes subprodutos animais:
+1. São proibidos a importação e o trânsito na União dos seguintes subprodutos animais:
 
 a) Chorume não transformado;
 
@@ -10,9 +8,7 @@ b) Penas, partes de penas e penugem não tratadas;
 
 c) Cera de abelhas em forma de favos.
 
-2.
-
-A importação e o trânsito na União dos seguintes produtos não estão sujeitos a quaisquer condições sanitárias:
+2. A importação e o trânsito na União dos seguintes produtos não estão sujeitos a quaisquer condições sanitárias:
 
 a) Lã e pelo que foram lavados em fábrica ou que foram tratados por qualquer outro método que assegura a eliminação de todos os riscos inaceitáveis;
 
@@ -42,12 +38,12 @@ ii) sejam acompanhados por uma declaração do importador, conforme exigido no a
 
 iii) sejam apresentados pelo operador a um dos postos de inspeção fronteiriços aprovados da União enumerados no anexo I da Decisão 2009/821/CE onde tenham passado com resultado satisfatório o controlo documental em conformidade com o artigo 4.º, n.º 3, da Diretiva 97/78/CE.
 
-3.
-
-Os operadores cumprem os seguintes requisitos específicos aplicáveis à importação e ao trânsito na União de determinados subprodutos animais e produtos derivados, nos termos do artigo 41.º, n.º 3, e do artigo 42.º do Regulamento (CE) n.º 1069/2009, previstos no anexo XIV do presente regulamento:
+3. Os operadores cumprem os seguintes requisitos específicos aplicáveis à importação e ao trânsito na União de determinados subprodutos animais e produtos derivados, nos termos do artigo 41.º, n.º 3, e do artigo 42.º do Regulamento (CE) n.º 1069/2009, previstos no anexo XIV do presente regulamento:
 
 a) Os requisitos específicos aplicáveis à importação e ao trânsito de matérias de categoria 3 e de produtos derivados para utilizações na cadeia dos alimentos para animais, excluindo alimentos para animais de companhia ou alimentos para animais destinados à produção de peles com pêlo, previstos no capítulo I do referido anexo;
 
-b) Os requisitos específicos aplicáveis à importação e ao trânsito de subprodutos animais e produtos derivados para utilizações fora da cadeia dos alimentos para animais de criação, previstos no capítulo II do referido anexo.
+b) Os requisitos específicos aplicáveis à importação e ao trânsito de subprodutos animais e produtos derivados para utilizações fora da cadeia dos alimentos para animais de criação, previstos no capítulo II do referido anexo;
+
+c) os requisitos específicos para subprodutos animais e produtos derivados originários da União e que regressam à União na sequência de uma recusa de entrada num país terceiro previstos no capítulo VI do referido anexo.
 
 4. As regras estabelecidas no capítulo V do anexo XIV são aplicáveis às exportações a partir da União Europeia dos produtos derivados nele especificados.

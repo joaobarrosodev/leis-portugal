@@ -158,7 +158,23 @@
 
 #### CAPÍTULO V
 
-[TIPOS DE INSTALAÇÕES E COMBUSTÍVEIS QUE PODEM SER UTILIZADOS PARA COMBUSTÃO E REQUISITOS ESPECÍFICOS PARA DETERMINADOS TIPOS DE INSTALAÇÕES](anexo-iii/tipos-de-instalacoes-e-combustiveis-que-podem-ser-utilizados.md)
+#### TIPOS DE INSTALAÇÕES E COMBUSTÍVEIS QUE PODEM SER UTILIZADOS PARA COMBUSTÃO E REQUISITOS ESPECÍFICOS PARA DETERMINADOS TIPOS DE INSTALAÇÕES
+
+[A. Motores fixos de combustão interna](anexo-iii/a-motores-fixos-de-combustao-interna.md)
+
+[B. Instalações de combustão numa exploração em que o chorume de aves de capoeira é utilizado como combustível](anexo-iii/b-instalacoes-de-combustao-numa-exploracao-em-que-o-chorume.md)
+
+### C. Instalações de combustão em que o chorume de animais de criação, com exceção do chorume de aves de capoeira visado no ponto B, é utilizado como combustível para combustão
+
+[1. Tipo de instalação:](anexo-iii/1-tipo-de-instalacao.md)
+
+[2. Matérias de base:](anexo-iii/2-materias-de-base.md)
+
+[3. Metodologia:](anexo-iii/3-metodologia.md)
+
+[4. Derrogações e período transitório:](anexo-iii/4-derrogacoes-e-periodo-transitorio.md)
+
+[D. Instalações de combustão em que a farinha de carne e ossos é utilizada como combustível para combustão](anexo-iii/d-instalacoes-de-combustao-em-que-a-farinha-de-carne-e-ossos.md)
 
 ## ANEXO IV
 
@@ -174,11 +190,91 @@
 
 #### CAPÍTULO III
 
-[MÉTODOS DE PROCESSAMENTO NORMALIZADOS](anexo-iv/metodos-de-processamento-normalizados.md)
+#### MÉTODOS DE PROCESSAMENTO NORMALIZADOS
+
+[A. Método de processamento 1 (esterilização sob pressão)](anexo-iv/a-metodo-de-processamento-1-esterilizacao-sob-pressao.md)
+
+[B. Método de processamento 2](anexo-iv/b-metodo-de-processamento-2.md)
+
+[C. Método de processamento 3](anexo-iv/c-metodo-de-processamento-3.md)
+
+[D. Método de processamento 4](anexo-iv/d-metodo-de-processamento-4.md)
+
+[E. Método de processamento 5](anexo-iv/e-metodo-de-processamento-5.md)
+
+[F. Método de processamento 6 (para subprodutos animais de categoria 3 provenientes apenas de animais aquáticos ou invertebrados aquáticos)](anexo-iv/f-metodo-de-processamento-6-para-subprodutos-animais-de-cate.md)
+
+[G. Método de processamento 7](anexo-iv/g-metodo-de-processamento-7.md)
 
 #### CAPÍTULO IV
 
 [MÉTODOS DE PROCESSAMENTO ALTERNATIVOS](anexo-iv/metodos-de-processamento-alternativos.md)
+
+### A. Processo de hidrólise alcalina
+
+[1. Matérias de base](anexo-iv/1-materias-de-base.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento.md)
+
+### B. Processo de hidrólise a alta pressão e alta temperatura
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-2.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-2.md)
+
+### C. Processo de produção de biogás por hidrólise a alta pressão
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-3.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-3.md)
+
+### D. Processo de produção de biodiesel
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-4.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-4.md)
+
+### E. Processo de gaseificação de Brookes
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-5.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-5.md)
+
+### F. Processo de combustão de gordura animal em caldeira térmica
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-6.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-6.md)
+
+### G. Processo termo-mecânico para a produção de biocombustível
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-7.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-7.md)
+
+### I. Tratamento com cal de chorume de suíno e aves de capoeira
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-8.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-8.md)
+
+### J. Processo catalítico multifaseado para a produção de combustíveis renováveis
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-9.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-9.md)
+
+### K. Ensilagem de matérias derivadas de peixe;
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-10.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-10.md)
+
+### L. Hidrotratamento catalítico multifaseado para a produção de combustíveis renováveis
+
+[1. Matérias de base](anexo-iv/1-materias-de-base-11.md)
+
+[2. Método de processamento](anexo-iv/2-metodo-de-processamento-11.md)
 
 ## ANEXO V
 
@@ -258,6 +354,10 @@
 
 [TRANSPORTE DE ANIMAIS DE COMPANHIA MORTOS](anexo-viii/transporte-de-animais-de-companhia-mortos.md)
 
+#### CAPÍTULO VII
+
+[TRANSPORTE PARA UMA INSTALAÇÃO DE DESCONTAMINAÇÃO DE ÓLEOS DE PEIXE E FARINHA DE PEIXE DESTINADOS À PRODUÇÃO DE MATÉRIAS-PRIMAS PARA ALIMENTAÇÃO ANIMAL](anexo-viii/transporte-para-uma-instalacao-de-descontaminacao-de-oleos-d.md)
+
 ## ANEXO IX
 
 ### REQUISITOS APLICÁVEIS A DETERMINADOS ESTABELECIMENTOS E INSTALAÇÕES APROVADOS E REGISTADOS
@@ -282,6 +382,32 @@
 
 [MÉTODOS DE CONFINAMENTO](anexo-ix/metodos-de-confinamento.md)
 
+### A. Maturação aeróbia e armazenamento de suínos mortos na exploração e de determinadas matérias de suínos e subsequente incineração ou coincineração.
+
+[1. Estados-Membros abrangidos](anexo-ix/1-estados-membros-abrangidos.md)
+
+[2. Matérias de base](anexo-ix/2-materias-de-base.md)
+
+### 3. Metodologia
+
+[3.1. Princípios gerais](anexo-ix/3-1-principios-gerais.md)
+
+### 3.2. Fases
+
+[3.2.1. Fase de enchimento e de armazenamento](anexo-ix/3-2-1-fase-de-enchimento-e-de-armazenamento.md)
+
+[3.2.2. Fase de maturação](anexo-ix/3-2-2-fase-de-maturacao.md)
+
+[3.2.3. Transporte e incineração ou coincineração](anexo-ix/3-2-3-transporte-e-incineracao-ou-coincineracao.md)
+
+### B. Hidrólise com subsequente eliminação
+
+[1. Estados-Membros abrangidos](anexo-ix/1-estados-membros-abrangidos-2.md)
+
+[2. Matérias de base](anexo-ix/2-materias-de-base-2.md)
+
+[3. Metodologia](anexo-ix/3-metodologia.md)
+
 ## ANEXO X
 
 ### MATÉRIAS-PRIMAS PARA A ALIMENTAÇÃO ANIMAL
@@ -292,7 +418,57 @@
 
 #### CAPÍTULO II
 
-[REQUISITOS ESPECÍFICOS APLICÁVEIS A PROTEÍNAS ANIMAIS TRANSFORMADAS E A OUTROS PRODUTOS DERIVADOS](anexo-x/requisitos-especificos-aplicaveis-a-proteinas-animais-transf.md)
+#### REQUISITOS ESPECÍFICOS APLICÁVEIS A PROTEÍNAS ANIMAIS TRANSFORMADAS E A OUTROS PRODUTOS DERIVADOS
+
+[A. Matérias-primas](anexo-x/a-materias-primas.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento.md)
+
+[C. Armazenamento](anexo-x/c-armazenamento.md)
+
+[A. Matéria-prima](anexo-x/a-materia-prima.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento-2.md)
+
+### A. Matérias-primas
+
+[1. Gorduras fundidas](anexo-x/1-gorduras-fundidas.md)
+
+[2. Óleo de peixe](anexo-x/2-oleo-de-peixe.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento-3.md)
+
+[C. Requisitos em matéria de higiene](anexo-x/c-requisitos-em-materia-de-higiene.md)
+
+[A. Matéria-prima](anexo-x/a-materia-prima-2.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento-4.md)
+
+[A. Matérias-primas](anexo-x/a-materias-primas-2.md)
+
+[B. Normas de processamento da gelatina](anexo-x/b-normas-de-processamento-da-gelatina.md)
+
+[C. Outros requisitos aplicáveis à gelatina](anexo-x/c-outros-requisitos-aplicaveis-a-gelatina.md)
+
+[D. Normas de transformação para as proteínas hidrolisadas](anexo-x/d-normas-de-transformacao-para-as-proteinas-hidrolisadas.md)
+
+[A. Matérias-primas](anexo-x/a-materias-primas-3.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento-5.md)
+
+[A. Matérias-primas](anexo-x/a-materias-primas-4.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento-6.md)
+
+[A. Matérias-primas](anexo-x/a-materias-primas-5.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento-7.md)
+
+[C. Outros requisitos](anexo-x/c-outros-requisitos.md)
+
+[A. Matérias-primas](anexo-x/a-materias-primas-6.md)
+
+[B. Normas de processamento](anexo-x/b-normas-de-processamento-8.md)
 
 #### CAPÍTULO III
 
@@ -324,7 +500,13 @@
 
 #### CAPÍTULO II
 
-[Requisitos específicos aplicáveis aos alimentos para animais de companhia, incluindo os ossos de couro](anexo-xiii/requisitos-especificos-aplicaveis-aos-alimentos-para-animais.md)
+#### Requisitos específicos aplicáveis aos alimentos para animais de companhia, incluindo os ossos de couro
+
+[1. Alimentos crus para animais de companhia](anexo-xiii/1-alimentos-crus-para-animais-de-companhia.md)
+
+[2. Matérias-primas para o fabrico de alimentos transformados para animais de companhia e de ossos de couro](anexo-xiii/2-materias-primas-para-o-fabrico-de-alimentos-transformados.md)
+
+[3. Alimentos transformados para animais de companhia](anexo-xiii/3-alimentos-transformados-para-animais-de-companhia.md)
 
 #### CAPÍTULO III
 
@@ -336,7 +518,13 @@
 
 #### CAPÍTULO V
 
-[Requisitos específicos aplicáveis aos couros e peles de ungulados e produtos derivados](anexo-xiii/requisitos-especificos-aplicaveis-aos-couros-e-peles-de-ungu.md)
+#### Requisitos específicos aplicáveis aos couros e peles de ungulados e produtos derivados
+
+[A. Estabelecimentos e instalações](anexo-xiii/a-estabelecimentos-e-instalacoes.md)
+
+[B. Colocação no mercado de subprodutos animais e de produtos derivados](anexo-xiii/b-colocacao-no-mercado-de-subprodutos-animais-e-de-produtos.md)
+
+[C. Ponto final para as peles e couros](anexo-xiii/c-ponto-final-para-as-peles-e-couros.md)
 
 #### CAPÍTULO VI
 
@@ -344,7 +532,13 @@
 
 #### CAPÍTULO VII
 
-[Requisitos específicos aplicáveis à lã, ao pêlo, às cerdas de suíno, às penas, partes de penas e penugem](anexo-xiii/requisitos-especificos-aplicaveis-a-la-ao-pelo-as-cerdas-de.md)
+#### Requisitos específicos aplicáveis à lã, ao pêlo, às cerdas de suíno, às penas, partes de penas e penugem
+
+[A. Matérias-primas](anexo-xiii/a-materias-primas.md)
+
+[B. Ponto final para a lã e o pêlo](anexo-xiii/b-ponto-final-para-a-la-e-o-pelo.md)
+
+[C. Ponto final para as penas e a penugem](anexo-xiii/c-ponto-final-para-as-penas-e-a-penugem.md)
 
 #### CAPÍTULO VIII
 
@@ -393,6 +587,10 @@
 #### CAPÍTULO V
 
 [REGRAS PARA A EXPORTAÇÃO DE CERTOS PRODUTOS DERIVADOS](anexo-xiv/regras-para-a-exportacao-de-certos-produtos-derivados.md)
+
+#### CAPÍTULO VI
+
+[REQUISITOS APLICÁVEIS À ENTRADA DE REMESSAS DE SUBPRODUTOS ANIMAIS E PRODUTOS DERIVADOS ORIGINÁRIOS DA UNIÃO E QUE REGRESSAM À UNIÃO NA SEQUÊNCIA DE UMA RECUSA DE ENTRADA NUM PAÍS TERCEIRO](anexo-xiv/requisitos-aplicaveis-a-entrada-de-remessas-de-subprodutos-a.md)
 
 ## ANEXO XV
 
@@ -524,30 +722,34 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0001)) https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf
+> ([^1^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0001)) https://ec.europa.eu/food/sites/food/files/safety/docs/fs-animal-products-app-est-technical_spec_04032012_en.pdf
 
-> ([^2^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
+> ([^2^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0002)) Regulamento (UE) 2015/786 da Comissão, de 19 de maio de 2015, que define critérios de aceitabilidade dos processos de descontaminação aplicáveis aos produtos destinados à alimentação animal, previstos na Diretiva 2002/32/CE do Parlamento Europeu e do Conselho (JO L 125 de 21.5.2015, p. 10).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0003)) BS EN 12880:2000, Caracterização de lamas. Determinação do resíduo seco e do teor de água. Comité Europeu de Normalização.
+> ([^3^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0003)) Diretiva 2006/88/CE do Conselho, de 24 de outubro de 2006, relativa aos requisitos zoossanitários aplicáveis aos animais de aquicultura e produtos derivados, assim como à prevenção e à luta contra certas doenças dos animais aquáticos (JO L 328 de 24.11.2006, p. 14).
 
-> ([^4^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0004)) Método CEN EN 459-2:2002 CEN/TC 51 – Cimento e cal de construção Comité Europeu de Normalização.
+> ([^4^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0004)) BS EN 12880:2000, Caracterização de lamas. Determinação do resíduo seco e do teor de água. Comité Europeu de Normalização.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0005)) JO L 135 de 30.5.1991, p. 40.
+> ([^5^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0005)) Método CEN EN 459-2:2002 CEN/TC 51 – Cimento e cal de construção Comité Europeu de Normalização.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0006)) CEN TC/102 - Esterilizadores para fins médicos - EN 285:2006 + A2:2009 - Esterilização – Esterilizadores a vapor – Grandes esterilizadores; referência publicada no JO C 293 de 2.12.2009, p. 39.
+> ([^6^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0006)) JO L 135 de 30.5.1991, p. 40.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0007)) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1).
+> ([^7^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0007)) CEN TC/102 - Esterilizadores para fins médicos - EN 285:2006 + A2:2009 - Esterilização – Esterilizadores a vapor – Grandes esterilizadores; referência publicada no JO C 293 de 2.12.2009, p. 39.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0008)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
+> ([^8^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0008)) Regulamento (CE) n.º 852/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, relativo à higiene dos géneros alimentícios (JO L 139 de 30.4.2004, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0009)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
+> ([^9^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0009)) Regulamento (CE) n.º 853/2004 do Parlamento Europeu e do Conselho, de 29 de abril de 2004, que estabelece regras específicas de higiene aplicáveis aos géneros alimentícios de origem animal (JO L 139 de 30.4.2004, p. 55).
 
-> ([^10^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0010)) https://www.bic-code.org/identification-number/
+> ([^10^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0010)) Regulamento (CE) n.º 183/2005 do Parlamento Europeu e do Conselho, de 12 de janeiro de 2005, que estabelece requisitos de higiene dos alimentos para animais (JO L 35 de 8.2.2005, p. 1).
 
-> ([^11^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0011)) Decisão da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
+> ([^11^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0011)) https://www.bic-code.org/identification-number/
 
-> ([^*1^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0012)) F0 é o efeito calculado de eliminação de esporos bacterianos. Um valor F0 igual a 3,00 significa que o ponto mais frio no produto foi suficientemente aquecido por forma a atingir o mesmo efeito de eliminação que se conseguiria a 121 °C (250 °F) em três minutos com aquecimento e arrefecimento instantâneos.
+> ([^12^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0012)) Decisão da Comissão, de 28 de setembro de 2009, que estabelece uma lista de postos de inspeção fronteiriços aprovados, prevê certas regras aplicáveis às inspeções efetuadas pelos peritos veterinários da Comissão e determina as unidades veterinárias no sistema Traces (JO L 296 de 12.11.2009, p. 1).
 
-> ([^*2^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0013)) UHT = Tratamento a temperatura ultra-alta de 132 °C durante pelo menos um segundo.
+> ([^*1^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0013)) F0 é o efeito calculado de eliminação de esporos bacterianos. Um valor F0 igual a 3,00 significa que o ponto mais frio no produto foi suficientemente aquecido por forma a atingir o mesmo efeito de eliminação que se conseguiria a 121 °C (250 °F) em três minutos com aquecimento e arrefecimento instantâneos.
 
-> ([^*3^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#src.E0014)) HTST = Pasteurização de curta duração a alta temperatura de 72 °C durante pelo menos 15 segundos ou efeito de pasteurização equivalente que conduza a uma reacção negativa no teste da fosfatase.
+> ([^*2^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0014)) UHT = Tratamento a temperatura ultra-alta de 132 °C durante pelo menos um segundo.
+
+> ([^*3^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0015)) HTST = Pasteurização de curta duração a alta temperatura de 72 °C durante pelo menos 15 segundos ou efeito de pasteurização equivalente que conduza a uma reacção negativa no teste da fosfatase.
+
+> ([^13^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#src.E0016)) Regulamento de Execução (UE) 2019/1715 da Comissão, de 30 de setembro de 2019, que estabelece regras aplicáveis ao funcionamento do sistema de gestão da informação sobre os controlos oficiais e dos seus componentes de sistema („Regulamento IMSOC”) (JO L 261 de 14.10.2019, p. 37).

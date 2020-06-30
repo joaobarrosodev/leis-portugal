@@ -2,7 +2,7 @@
 
 1. Podem ser utilizados os seguintes processos para produzir derivados de gorduras provenientes de gorduras fundidas derivadas de matérias das categorias 1 e 2:
 
-a) Transesterificação ou hidrólise a, pelo menos, 200 °C e à pressão correspondente adequada, durante 20 minutos (glicerol, ácidos gordos e ésteres);
+a) Transesterificação ou hidrólise a uma temperatura de, pelo menos, 200 °C e à pressão correspondente adequada, durante, pelo menos, 20 minutos (glicerol, ácidos gordos e ésteres);
 
 b) Saponificação com NaOH 12 M (glicerol e sabão):
 

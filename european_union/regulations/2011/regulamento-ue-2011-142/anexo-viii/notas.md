@@ -24,15 +24,15 @@ ii) a descrição das matérias, incluindo
 
 iii) a quantidade das matérias, em volume, peso ou número de embalagens,
 
-iv) o nome e o endereço do estabelecimento ou da instalação de origem das matérias e o seu número de aprovação ou de registo atribuído em conformidade com o Regulamento (CE) n.º 1069/2009 ou, se aplicável, em conformidade com os Regulamentos (CE) n.º 852/2004 ([^7^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0007)), (CE) n.º 853/2004 ([^8^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0008)) ou (CE) n.º 183/2005 ([^9^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0009)), bem como a natureza e o método de tratamento, conforme aplicável,
+iv) o nome e o endereço do estabelecimento ou da instalação de origem das matérias e o seu número de aprovação ou de registo atribuído em conformidade com o Regulamento (CE) n.º 1069/2009 ou, se aplicável, em conformidade com os Regulamentos (CE) n.º 852/2004 ([^8^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0008)), (CE) n.º 853/2004 ([^9^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0009)) ou (CE) n.º 183/2005 ([^10^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0010)), bem como a natureza e o método de tratamento, conforme aplicável,
 
 v) o nome, o endereço e o número de registo do transportador das matérias,
 
 vi) o nome e o endereço do estabelecimento ou da instalação de destino e o número de registo ou de aprovação atribuído em conformidade com o Regulamento (CE) n.º 1069/2009 ou, se for caso disso, em conformidade com o Regulamento (CE) n.º 852/2004 ou o Regulamento (CE) n.º 183/2005,
 
-vii) no caso do transporte em contentores, o número de identificação completo do contentor («código BIC»), emitido em conformidade com os requisitos do *Bureau International des Containers et du Transport Intermodal* ([^10^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0010)),
+vii) no caso do transporte em contentores, o número de identificação completo do contentor («código BIC»), emitido em conformidade com os requisitos do *Bureau International des Containers et du Transport Intermodal* ([^11^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0011)),
 
-viii) em caso de exportação de proteínas animais transformadas e de produtos que contenham proteínas animais transformadas referidas no anexo IV do Regulamento (CE) n.º 999/2001, o Estado-Membro de saída e o posto de inspeção fronteiriço de saída referido na Decisão 2009/821/CE ([^11^](http://publications.europa.eu/resource/cellar/bf7036dc-d4fc-11e9-b4bf-01aa75ed71a1.0019.03/DOC_1#E0011)).
+viii) em caso de exportação de proteínas animais transformadas e de produtos que contenham proteínas animais transformadas referidas no anexo IV do Regulamento (CE) n.º 999/2001, o Estado-Membro de saída e o posto de inspeção fronteiriço de saída referido na Decisão 2009/821/CE ([^12^](http://publications.europa.eu/resource/cellar/9c7be04a-cc2d-11ea-adf7-01aa75ed71a1.0019.02/DOC_180#E0012)).
 
 g) A assinatura da pessoa responsável deve ser de cor diferente da dos caracteres impressos.
 

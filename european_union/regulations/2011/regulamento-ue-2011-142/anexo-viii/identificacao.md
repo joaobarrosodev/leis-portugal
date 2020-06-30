@@ -40,7 +40,7 @@ v) no caso de gelatina produzida a partir de matérias de categoria 3, «Gelatin
 
 vi) no caso de colagénio produzido a partir de matérias de categoria 3, «Colagénio adequado para consumo animal»,
 
-vii) no caso de alimentos crus para animais de companhia, «Exclusivamente para a alimentação de animais de companhia»,
+vii) no caso de alimentos crus para animais de companhia, «Utilizar exclusivamente para a alimentação de animais de companhia. Manter afastado dos alimentos. Lavar as mãos e limpar as ferramentas, os utensílios e as superfícies após o manuseamento deste produto»,
 
 viii) no caso de peixes e produtos derivados de peixe destinados à alimentação de peixes e tratados e embalados antes da distribuição, o nome e o endereço do estabelecimento de fabrico de origem, de forma clara e legível, e
 
@@ -72,7 +72,9 @@ xviii) no caso de óleo de peixe para a produção de medicamentos referido no a
 
 xix) no caso de chorume que tenha sido submetido ao tratamento com cal definido no anexo IV, capítulo IV, secção 2, letra I, a expressão «Mistura chorume-cal»,
 
-xx) no caso de chorume processado que tenha sido submetido ao tratamento definido no anexo XI, capítulo I, secção 2, alíneas b) e c), a expressão «Chorume processado».
+xx) no caso de chorume processado que tenha sido submetido ao tratamento definido no anexo XI, capítulo I, secção 2, alíneas b) e c), a expressão «Chorume processado»,
+
+xxi) no caso das matérias para descontaminação referidas no anexo VIII, capítulo VII, a expressão: «Matérias destinadas a descontaminação. Não adequadas para a colocação no mercado»;
 
 c) No entanto, o rótulo referido na alínea b), subalínea xi), não é exigido para os seguintes fertilizantes orgânicos e correctivos orgânicos do solo:
 

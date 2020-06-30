@@ -20,7 +20,9 @@ h) Operações que implicam o manuseamento de subprodutos animais, efectuadas em
 
 i) Higienização/pasteurização de subprodutos animais destinados a transformação em biogás ou compostagem, antes da transformação ou compostagem noutro estabelecimento ou instalação em conformidade com o anexo V do presente regulamento;
 
-j) Crivagem.
+j) Crivagem;
+
+k) Processos de fase de transição de matérias de categoria 3, tais como a termocoagulação do sangue, a centrifugação do sangue, o confinamento conforme estabelecido no anexo IX, capítulo V, do presente regulamento, a hidrólise de cascos, cerdas de suínos, penas e pelos, destinados a processamento com os métodos de processamento estabelecidos no presente regulamento.
 
 1. As instalações onde se realizam operações intermédias devem satisfazer, no mínimo, os seguintes requisitos:
 

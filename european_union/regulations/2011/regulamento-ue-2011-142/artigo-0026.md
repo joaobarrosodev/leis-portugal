@@ -32,4 +32,6 @@ iii) fabrico de:
 
 c) As matérias têm de ser importadas com um rótulo e cumprir os requisitos específicos aplicáveis a determinadas deslocações de subprodutos animais, previstos no anexo XIV, capítulo IV, secção 1, do presente regulamento;
 
-d) As matérias têm de ser importadas de acordo com os requisitos de certificação sanitária estabelecidos na legislação nacional.
+d) As matérias têm de ser importadas de acordo com os requisitos de certificação sanitária estabelecidos na legislação nacional;
+
+e) as matérias originárias de um Estado-Membro e que regressam a esse Estado-Membro na sequência de uma recusa de entrada num país terceiro têm de cumprir os requisitos específicos estabelecidos no capítulo VI do anexo XIV.
