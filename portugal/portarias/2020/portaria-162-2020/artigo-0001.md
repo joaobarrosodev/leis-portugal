@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+A presente portaria procede à primeira alteração à Portaria n.º 82-C/2020, de 31 de março, que criou a medida de Apoio ao Reforço de Emergência de Equipamentos Sociais e de Saúde, de natureza temporária e excecional, para assegurar a capacidade de resposta das instituições públicas e do setor solidário com atividade na área social e da saúde, durante a pandemia da doença COVID-19, e que criou, também, um regime extraordinário de majoração das bolsas mensais dos «Contrato emprego-inserção» (CEI) e «Contrato emprego-inserção+» (CEI+) aplicável aos projetos realizados nas áreas aí previstas.
