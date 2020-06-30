@@ -20,7 +20,7 @@ a) Exames ou tratamentos num consultório médico por meio de equipamentos elect
 
 b) Consulta de um catálogo electrónico num estabelecimento comercial na presença física do cliente;
 
-c) Reserva de um bilhete de aviso de uma rede de computadores numa agência de viagens na presença física do cliente;
+c) Reserva de um bilhete de avião através de uma rede de computadores numa agência de viagens na presença física do cliente;
 
 d) Disponibilização de jogos electrónicos numa sala de jogos na presença física do utilizador.
 
@@ -49,3 +49,7 @@ v) Consulta de um médico por telefone ou telecópia;
 vi) Consulta de um advogado por telefone ou telecópia;
 
 vii) Marketing directo por telefone ou telecópia.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30
+
+> Retificado pelo/a [Declaração de Rectificação n.º 6-C/2000 - Diário da República n.º 126/2000, 2º Suplemento, Série I-A de 2000-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-c-2000-241796), em vigor a partir de 2000-04-19

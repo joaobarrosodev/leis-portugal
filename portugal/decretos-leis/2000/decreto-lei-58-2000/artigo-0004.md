@@ -19,3 +19,5 @@ g) Ponderar na elaboração final de uma regra técnica as observações que ten
 2 - Os serviços interessados podem, através do organismo de notificação, dirigir a qualquer Estado membro que tenha apresentado um projecto de regra técnica as observações e os comentários que se afigurem pertinentes relativamente a matéria que seja susceptível de entravar as trocas comerciais.
 
 3 - Pode ser requerida, expressamente, a confidencialidade da notificação através de pedido devidamente fundamentado, sem prejuízo de ser permitido aos serviços da Administração Pública, adoptando as precauções necessárias, efectuarem consultas, para efeitos de peritagem, através de pessoas singulares ou colectivas.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30

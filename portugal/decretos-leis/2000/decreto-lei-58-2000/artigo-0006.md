@@ -25,3 +25,5 @@ f) Alterar apenas uma regra técnica na acepção da alínea g) do artigo 2.º d
 a) Às disposições legislativas e regulamentares que visem a proibição de fabrico, na medida em que não entravem a livre circulação de produtos;
 
 b) Às especificações técnicas ou outros requisitos, bem como às regras, relativos aos serviços a que se refere a alínea b) do artigo 2.º deste diploma.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30

@@ -22,7 +22,7 @@ iii) Os métodos e os processos de produção relativos aos produtos destinados 
 
 iv) Os métodos e os processos relativos aos medicamentos definidos no artigo 3.º do Decreto-Lei n.º 72/91, de 8 de Fevereiro;
 
-v) Os métodos e os processos de produção relativos a outros produtos que revistam as mesmas características dos referidos na alínea anterior;
+v) Os métodos e os processos de produção relativos a outros produtos que revistam as mesmas características das referidos na alínea anterior;
 
 d) «Outra exigência» qualquer requisito que, não constituindo uma especificação técnica, seja imposto a um produto, por motivos de defesa, nomeadamente dos consumidores ou do ambiente, e que vise o seu ciclo de vida após colocação no mercado, em que se incluem as condições da respectiva utilização, de reciclagem, de reutilização ou de eliminação, sempre que essas condições possam influenciar significativamente a composição ou a natureza do produto ou a sua comercialização;
 
@@ -51,3 +51,7 @@ i) «Regra relativa aos serviços» qualquer requisito de natureza geral especif
 i) Uma regra tem em vista especificamente os serviços da sociedade da informação sempre que a sua motivação e o texto do seu articulado tenham como objectivo específico, na totalidade ou em algumas disposições, regulamentar de modo explícito e circunscrito esses serviços;
 
 ii) Uma regra não tem em vista os serviços da sociedade da informação caso diga apenas respeito a esses serviços de modo implícito ou incidental.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30
+
+> Retificado pelo/a [Declaração de Rectificação n.º 6-C/2000 - Diário da República n.º 126/2000, 2º Suplemento, Série I-A de 2000-05-31](https://diariodarepublica.pt/dr/detalhe/declaracao-rectificacao/6-c-2000-241796), em vigor a partir de 2000-04-19

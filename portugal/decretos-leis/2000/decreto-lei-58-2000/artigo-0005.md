@@ -23,3 +23,5 @@ d) 18 meses, se o Conselho adoptar uma posição comum durante o período referi
 3 - O prazo a que se refere a alínea a) do número anterior conta-se a partir da data da recepção pela Comissão do projecto se, nos três meses subsequentes, esta instituição ou outro Estado membro emitir um parecer circunstanciado segundo o qual a medida prevista poderá, eventualmente, criar obstáculos à livre circulação dos serviços ou à sua liberdade de estabelecimento.
 
 4 - As obrigações a que se referem as alíneas b) e c) do n.º 2 cessam quando a Comissão informar os Estados membros que renuncia a propor ou a adoptar um acto comunitário vinculativo ou que retira o seu projecto ou proposta e ainda quando o Conselho adoptar, nesse domínio, um acto comunitário vinculativo.
+
+> Revogado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 30/2020 - Diário da República n.º 124/2020, Série I de 2020-06-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/30-2020-136678512), em vigor a partir de 2020-06-30
