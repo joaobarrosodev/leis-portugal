@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-08-01 | Directiva 2008/72/CE do Conselho, de 15 de Julho de 2008 |
 | 2013-04-04 | DECISÃO DE EXECUÇÃO DA COMISSÃO de 2 de abril de 2013 |
 | 2013-08-28 | DIRETIVA DE EXECUÇÃO 2013/45/UE |
+| 2020-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2019/990 |
