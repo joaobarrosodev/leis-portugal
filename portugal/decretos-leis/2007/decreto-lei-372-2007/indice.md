@@ -14,11 +14,15 @@
 
 [Artigo 6.º — Procedimento para a certificação](artigo-0006.md)
 
-[Artigo 7.º — Decisão e caducidade](artigo-0007.md)
+[Artigo 7.º — Disponibilização da certificação](artigo-0007.md)
 
 [Artigo 8.º — Recusa de certificação](artigo-0008.md)
 
+[Artigo 8.º-A — Caducidade, invalidade e suspensão da certificação](artigo-0008-a.md)
+
 [Artigo 9.º — Revogação da certificação](artigo-0009.md)
+
+[Artigo 9.º-A — Fiscalização](artigo-0009-a.md)
 
 [Artigo 10.º — Consulta da certificação pelo titular e por entidades autorizadas](artigo-0010.md)
 
