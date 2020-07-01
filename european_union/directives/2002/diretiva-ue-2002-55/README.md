@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-08-28 | DIRETIVA DE EXECUÇÃO 2013/45/UE |
 | 2017-04-01 | DIRETIVA DE EXECUÇÃO (UE) 2016/317 |
 | 2020-02-16 | DIRETIVA DE EXECUÇÃO (UE) 2020/177 |
+| 2020-07-01 | DIRETIVA DE EXECUÇÃO (UE) 2019/990 e mais 1 ato |

@@ -20,6 +20,6 @@ utilize a denominação desta variedade. Esta disposição não será aplicável
 
 5. Os Estados-Membros velarão por que as variedades geneticamente modificadas que foram admitidas sejam claramente indicadas como tais no catálogo de variedades. Velarão igualmente por que qualquer pessoa que comercialize tais variedades indique claramente no seu catálogo de vendas que se trata de uma variedade geneticamente modificada.
 
-6. Sempre que esteja em causa a adequação da denominação de uma variedade, é aplicável o artigo 63.º do Regulamento (CE) n.º 2100/94 do Conselho, de 27 de Julho de 1994, relativo ao regime comunitário de protecção das variedades vegetais ([^3^](http://publications.europa.eu/resource/cellar/6269d1cd-a127-11ea-9d2d-01aa75ed71a1.0019.03/DOC_1#E0003)).
+6. Sempre que esteja em causa a adequação da denominação de uma variedade, é aplicável o artigo 63.º do Regulamento (CE) n.º 2100/94 do Conselho, de 27 de Julho de 1994, relativo ao regime comunitário de protecção das variedades vegetais ([^3^](http://publications.europa.eu/resource/cellar/e8b9ef27-aa70-11ea-bb7a-01aa75ed71a1.0019.02/DOC_1#E0003)).
 
 As regras de execução relativas à adequação das denominações de certas variedades podem ser adoptadas nos termos do procedimento referido no n.º 2 do artigo 46.º

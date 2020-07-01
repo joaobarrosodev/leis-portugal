@@ -4,46 +4,7 @@
 
 a) Comercialização: a venda, a detenção com vista à venda, a oferta para venda e qualquer cessão, fornecimento ou transferência de sementes a terceiros, a título oneroso ou não, para fins de exploração comercial. Não será considerado comercialização o intercâmbio de sementes sem objectivos comerciais, de que são exemplo as seguintes operações: — o fornecimento de sementes a instituições oficiais de ensaio e inspecção, — o fornecimento de sementes a prestadores de serviços, para processamento e embalagem, desde que estes não adquiram direitos sobre as sementes fornecidas. Não será considerado comercialização o fornecimento de sementes, sob determinadas condições, a prestadores de serviços, com vista à produção de determinadas matérias-primas agrícolas destinadas a fins industriais, ou à multiplicação de sementes para esse efeito, desde que estes não adquiram direitos, quer sobre as sementes, quer sobre o produto da colheita. O fornecedor de sementes facultará à autoridade de certificação uma cópia das partes correspondentes do contrato celebrado com o prestador de serviços, devendo este contrato incluir as normas e condições a que obedecem as sementes fornecidas. As condições de aplicação das presentes disposições serão determinadas de acordo com o procedimento referido no n.º 2 do artigo 46.º;
 
-| b) | Produtos hortícolas: as plantas das seguintes espécies destinadas à produção agrícola ou hortícola, excluindo-se as de usos ornamentais: [▼M4](http://publications.europa.eu/resource/celex/32006L0124) *Allium cepa* L. — grupo *cepa* Cebola «Echalion» — grupo *aggregatum* Chalota *Allium fistulosum* L. Cebolinha-comum *Allium porrum* L. Alho-porro *Allium sativum* L. Alho *Allium schoenoprasum* L. Cebolinho *Anthriscus cerefolium* (L.) Hoffm. Cerefólio *Apium graveolens* L. Aipo Aipo-rábano *Asparagus officinalis* L. Espargo *Beta vulgaris* L. Beterraba, incluindo «Cheltenham beet» Acelga *Brassica oleracea* L. Couve-frisada Couve-flor Couve-brócolo Couve-de-bruxelas Couve-lombarda Couve-repolho Couve-roxa Couve-rábano *Brassica rapa* L. Couve-chinesa Nabo *Capsicum annuum* L. Pimento *Cichorium endivia* L. Chicória frisada Escarola *Cichorium intybus* L. Chicória «witloof» Chicória com folhas largas ou chicória italiana Chicória para café *Citrullus lanatus* (Thunb.) Matsum. et Nakai Melancia *Cucumis melo* L. Melão *Cucumis sativus* L. Pepinos *Cucurbita maxima* Duchesne Abóbora-menina *Cucurbita pepo* L. Abóbora-porqueira e aboborinha *Cynara cardunculus* L. Alcachofra Cardo *Daucus carota* L. Cenoura Cenoura forrageira *Foeniculum vulgare* Mill. Funcho *Lactuca sativa* L. Alface [**►M6**](http://publications.europa.eu/resource/celex/32013L0045) *Solanum lycopersicum* L.**◄** Tomate *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill Salsa *Phaseolus coccineus* L. Feijão-escarlate *Phaseolus vulgaris* L. Feijões *Pisum sativum* L. (partim) Ervilha rugosa Ervilha lisa Ervilha torta *Raphanus sativus* L. Rabanete Rábano *Rheum rhabarbarum* L. Ruibarbo *Scorzonera hispanica* L. Escorcioneira *Solanum melongena* L. Beringela *Spinacia oleracea* L. Espinafre *Valerianella locusta* (L.) Laterr. Alface-de-cordeiro *Vicia faba* L. (partim) Fava *Zea mays* L. (partim) Milho doce Milho pipoca [▼B](http://publications.europa.eu/resource/celex/32002L0055) |
-| --- | --- |
-| *Allium cepa* L. |  |
-| — grupo *cepa* | Cebola «Echalion» |
-| — grupo *aggregatum* | Chalota |
-| *Allium fistulosum* L. | Cebolinha-comum |
-| *Allium porrum* L. | Alho-porro |
-| *Allium sativum* L. | Alho |
-| *Allium schoenoprasum* L. | Cebolinho |
-| *Anthriscus cerefolium* (L.) Hoffm. | Cerefólio |
-| *Apium graveolens* L. | Aipo Aipo-rábano |
-| *Asparagus officinalis* L. | Espargo |
-| *Beta vulgaris* L. | Beterraba, incluindo «Cheltenham beet» Acelga |
-| *Brassica oleracea* L. | Couve-frisada Couve-flor Couve-brócolo Couve-de-bruxelas Couve-lombarda Couve-repolho Couve-roxa Couve-rábano |
-| *Brassica rapa* L. | Couve-chinesa Nabo |
-| *Capsicum annuum* L. | Pimento |
-| *Cichorium endivia* L. | Chicória frisada Escarola |
-| *Cichorium intybus* L. | Chicória «witloof» Chicória com folhas largas ou chicória italiana Chicória para café |
-| *Citrullus lanatus* (Thunb.) Matsum. et Nakai | Melancia |
-| *Cucumis melo* L. | Melão |
-| *Cucumis sativus* L. | Pepinos |
-| *Cucurbita maxima* Duchesne | Abóbora-menina |
-| *Cucurbita pepo* L. | Abóbora-porqueira e aboborinha |
-| *Cynara cardunculus* L. | Alcachofra Cardo |
-| *Daucus carota* L. | Cenoura Cenoura forrageira |
-| *Foeniculum vulgare* Mill. | Funcho |
-| *Lactuca sativa* L. | Alface |
-| [**►M6**](http://publications.europa.eu/resource/celex/32013L0045) *Solanum lycopersicum* L.**◄** | Tomate |
-| *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill | Salsa |
-| *Phaseolus coccineus* L. | Feijão-escarlate |
-| *Phaseolus vulgaris* L. | Feijões |
-| *Pisum sativum* L. (partim) | Ervilha rugosa Ervilha lisa Ervilha torta |
-| *Raphanus sativus* L. | Rabanete Rábano |
-| *Rheum rhabarbarum* L. | Ruibarbo |
-| *Scorzonera hispanica* L. | Escorcioneira |
-| *Solanum melongena* L. | Beringela |
-| *Spinacia oleracea* L. | Espinafre |
-| *Valerianella locusta* (L.) Laterr. | Alface-de-cordeiro |
-| *Vicia faba* L. (partim) | Fava |
-| *Zea mays* L. (partim) | Milho doce Milho pipoca |
+b) Produtos hortícolas: as plantas das seguintes espécies destinadas à produção agrícola ou hortícola, excluindo-se as de usos ornamentais. *Allium cepa* L. — grupo *cepa* (Cebola, «Echalion») — grupo *aggregatum* (Chalota) *Allium fistulosum* L. (Cebolinha-comum) — todas as variedades *Allium porrum* L. (Alho-porro) — todas as variedades *Allium sativum* L. (Alho) — todas as variedades *Allium schoenoprasum* L. (Cebolinho) — todas as variedades *Anthriscus cerefolium* (L.) Hoffm. (Cerefólio) — todas as variedades *Apium graveolens* L. — grupo aipo — grupo aipo-rábano *Asparagus officinalis* L. (Espargo) — todas as variedades *Beta vulgaris* L. — grupo beterraba-vermelha (Beterraba, incluindo «Cheltenham beet») — grupo acelga (Acelga) *Brassica oleracea* L. — grupo couve-de-folhas — grupo couve-flor — grupo *capitata* (Couve-roxa e couve-repolho) — grupo couve-de-bruxelas — grupo couve-rábano — grupo couve-lombarda — grupo brócolo (tipo calabrese e tipo couve-brócolo) — grupo couve-palmeira — grupo tronchuda (couve-portuguesa) *Brassica rapa* L. — grupo couve-chinesa — grupo nabo *Capsicum annuum* L. (Pimento) — todas as variedades *Cichorium endivia* L. (Chicória-endívia) — todas as variedades *Cichorium intybus* L. — grupo chicória «witloof» — grupo chicória de folhas (Chicória com folhas largas ou chicória italiana) — grupo chicória industrial *Citrullus lanatus* (Thunb.) Matsum. et Nakai (Melancia) — todas as variedades *Cucumis melo* L. (Melão) — todas as variedades *Cucumis sativus* L. — grupo pepino — grupo pepininho *Cucurbita maxima* Duchesne (Abóbora-menina) — todas as variedades *Cucurbita pepo* L. (Abóbora-porqueira, incluindo abóbora e aboborinha) — todas as variedades *Cynara cardunculus* L. — grupo alcachofra — grupo cardo *Daucus carota* L. (Cenoura e cenoura-forrageira) — todas as variedades *Foeniculum vulgare* Mill. (Funcho) — grupo *Azoricum* *Lactuca sativ*a L. (Alface) — todas as variedades *Solanum lycopersicum* L. (Tomate) — todas as variedades *Petroselinum crispum* (Mill.) Nyman ex A. W. Hill — grupo salsa-de-folhas — grupo salsa-de-raiz-grossa *Phaseolus coccineus* L. (Feijão-escarlate) — todas as variedades *Phaseolus vulgaris* L. — grupo feijão-rasteiro — grupo feijão-de-trepar *Pisum sativum* L. — grupo ervilha-lisa — grupo ervilha-rugosa — grupo ervilha-torta *Raphanus sativus* L. — grupo rabanete — grupo rábano *Rheum rhabarbarum* L. (Ruibarbo) — todas as variedades *Scorzonera hispanica* L. (Escorcioneira) — todas as variedades *Solanum melongena* L. (Beringela) — todas as variedades *Spinacia oleracea* L. (Espinafre) — todas as variedades *Valerianella locusta* (L.) Laterr. (Alface-de-cordeiro) — todas as variedades *Vicia faba* L. (Fava) — todas as variedades *Zea mays* L. — grupo milho-doce — grupo milho-pipoca Todos os híbridos das espécies e grupos acima referidos.
 
 c) Sementes de base: as sementes: i) que foram produzidas sob a responsabilidade do obtentor ou do seleccionador de acordo com as regras de selecção conservadora no que diz respeito à variedade, ii) que estão previstas para a produção de sementes da categoria «sementes certificadas», iii) que correspondem, sem prejuízo do disposto no artigo 22.º, às condições previstas nos anexos I e II para as sementes de base, e [▼M3](http://publications.europa.eu/resource/celex/32004L0117) iv) em relação às quais se tenha verificado, através de exame oficial ou, no caso das condições estipuladas no anexo II, através de exame oficial ou de um exame realizado sob supervisão oficial, que satisfazem as condições estipuladas na subalíneas i), ii) e iii); [▼B](http://publications.europa.eu/resource/celex/32002L0055)
 
