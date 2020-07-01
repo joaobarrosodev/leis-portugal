@@ -1,4 +1,4 @@
-###### Artigo 7.º — Regime extraordinário de majoração das bolsas mensais dos CEI/CEI+ em projetos na área de cuidados de saúde ou de apoio social
+###### Artigo 7.º
 
 1 - O regime extraordinário referido no n.º 2 do artigo 1.º aplica-se aos participantes em medidas CEI e CEI+, reguladas pela Portaria n.º 128/2009, de 30 de janeiro, na sua redação atual, em projetos realizados nas entidades referidas no artigo 2.º
 
@@ -13,3 +13,5 @@ a) Majoração no montante equivalente a 0,8 vezes o valor do IAS para os partic
 b) Majoração no montante equivalente a 0,5 vezes o valor do IAS para os demais participantes.
 
 5 - A majoração prevista no número anterior é integralmente comparticipada pelo IEFP, I. P., sem prejuízo, para os demais efeitos, da normal aplicação do disposto nos n.os 4 a 6 do artigo 13.º da Portaria n.º 128/2009, de 30 de janeiro, na sua redação atual.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 162/2020 - Diário da República n.º 125/2020, Série I de 2020-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602), em vigor a partir de 2020-07-01

@@ -1,6 +1,6 @@
 ###### Artigo 4.º — Apoio aos destinatários integrados nos projetos
 
-1 - Os destinatários integrados nos projetos referidos no artigo 2.º, ao abrigo da presente medida, têm direito aos seguintes apoios:
+1 - Os destinatários integrados nos projetos referidos no artigo 2.º, ao abrigo da medida prevista no n.º 1 do artigo 1.º, têm direito aos seguintes apoios:
 
 a) No caso dos desempregados subsidiados referidos na alínea a) do n.º 1 do artigo 3.º, bolsa mensal complementar de montante correspondente ao valor do indexante dos apoios sociais (IAS);
 
@@ -14,8 +14,10 @@ a) Alimentação;
 
 b) Transporte entre a residência habitual e o local onde decorre a atividade, ou subsídio de transporte até ao valor de 10 % do IAS, mediante comprovativo da despesa;
 
-c) Integração no seguro de acidentes da entidade promotora, de modo a cobrir os riscos que possam ocorrer durante e por causa do exercício das atividades integradas no projeto;
+c) Seguro de acidentes, de modo a cobrir os riscos que possam ocorrer durante e por causa do exercício das atividades integradas no projeto;
 
 d) Equipamento de proteção individual adequado à realização da atividade prevista no âmbito do projeto.
 
 4 - Os direitos e deveres dos destinatários no âmbito da atividade socialmente útil a desenvolver nos projetos constam de contrato a celebrar com a entidade promotora, cujo modelo é definido pelo IEFP, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 162/2020 - Diário da República n.º 125/2020, Série I de 2020-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602), em vigor a partir de 2020-07-01

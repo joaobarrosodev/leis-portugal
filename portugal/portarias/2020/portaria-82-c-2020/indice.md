@@ -12,9 +12,11 @@
 
 [Artigo 5.º — Direitos e deveres das entidades promotoras](artigo-0005.md)
 
+[Artigo 5.º-A — Prémio emprego](artigo-0005-a.md)
+
 [Artigo 6.º — Regime de acesso](artigo-0006.md)
 
-[Artigo 7.º — Regime extraordinário de majoração das bolsas mensais dos CEI/CEI+ em projetos na área de cuidados de saúde ou de apoio social](artigo-0007.md)
+[Artigo 7.º](artigo-0007.md)
 
 [Artigo 8.º — Regulamentação](artigo-0008.md)
 
