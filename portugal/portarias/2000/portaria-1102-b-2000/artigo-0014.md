@@ -12,7 +12,7 @@ b) Fotocópia do cartão de contribuinte.
 
 4 - No despacho que fixa critérios e condições para renovação das licenças nos termos do artigo 74.º-A do Decreto Regulamentar n.º 43/87, de 17 de Julho, na redacção dada pelo Decreto Regulamentar n.º 7/2000, de 30 de Maio, podem ser estabelecidos requisitos específicos para registo como apanhador de animais marinhos.
 
-5 - O registo como apanhador poderá ser requerido, em cada ano, até 31 de Agosto, para o licenciamento do ano seguinte.
+5 - [Revogado.]
 
 6 - Compete à DGPA organizar e manter actualizado o registo de apanhadores de espécies de animais marinhos nos termos do presente Regulamento.
 
@@ -20,6 +20,12 @@ b) Fotocópia do cartão de contribuinte.
 
 8 - O registo caduca ao fim de dois anos após a data limite de validade da última licença emitida.
 
-9 - O número de apanhadores registados por capitania não pode ser superior em 10 % ao número de apanhadores licenciados em 2009, por capitania.
+9 - O número de apanhadores registados por capitania não pode ser superior em 20 % ao número de apanhadores licenciados em 2009, por capitania.
+
+10 - Sem prejuízo do disposto no número anterior, são concedidas até mais 5 licenças para apanhador por capitania relativamente ao limite estabelecido em 2009 e é estabelecido em 10 o número mínimo de apanhadores registados por capitania.
+
+11 - As licenças passam a estar limitadas a um máximo de 8 espécies em simultâneo, sem prejuízo das já existentes.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 157/2020 - Diário da República n.º 121/2020, Série I de 2020-06-24](https://diariodarepublica.pt/dr/detalhe/portaria/157-2020-136476387), em vigor a partir de 2020-07-01
 
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 1228/2010 - Diário da República n.º 235/2010, Série I de 2010-12-06](https://diariodarepublica.pt/dr/detalhe/portaria/1228-2010-306657), em vigor a partir de 2010-12-11
