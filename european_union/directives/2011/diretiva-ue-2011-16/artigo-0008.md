@@ -42,7 +42,7 @@ g) No caso de uma conta não descrita na alínea e) ou f), o montante bruto tota
 
 Para efeitos da troca de informações nos termos do presente número, salvo disposição em contrário nele prevista ou nos anexos, o montante e a caracterização dos pagamentos efetuados a título de uma Conta sujeita a comunicação são determinadas nos termos da legislação nacional do Estado-Membro que comunica as informações.
 
-Os primeiro e segundo parágrafos do presente número prevalecem sobre o n.º 1, alínea c), ou sobre qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/968594b7-d920-45d3-a66b-889b589c408e.0015.02/DOC_1#E0001)), na medida em que a troca de informações em questão esteja abrangida pelo âmbito de aplicação do n.º 1, alínea c), ou de qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE.
+Os primeiro e segundo parágrafos do presente número prevalecem sobre o n.º 1, alínea c), ou sobre qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE do Conselho ([^1^](http://publications.europa.eu/resource/cellar/55b7c9be-b584-11ea-bb7a-01aa75ed71a1.0019.02/DOC_2#E0001)), na medida em que a troca de informações em questão esteja abrangida pelo âmbito de aplicação do n.º 1, alínea c), ou de qualquer outro instrumento jurídico da União, incluindo a Diretiva 2003/48/CE.
 
 6. A comunicação das informações tem lugar do seguinte modo:
 

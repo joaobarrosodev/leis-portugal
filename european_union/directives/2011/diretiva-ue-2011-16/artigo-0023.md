@@ -4,6 +4,6 @@
 
 2. Os Estados-Membros comunicam à Comissão todas as informações relevantes necessárias à avaliação da eficácia da cooperação administrativa nos termos da presente directiva para o combate à fraude e evasão fiscais.
 
-3. Os Estados-Membros comunicam à Comissão uma avaliação anual da eficácia da troca automática de informações a que se referem os artigos 8.º, 8.º-A e 8.º-AA, bem como os resultados práticos alcançados. A Comissão adota, por meio de atos de execução, a forma e as condições de comunicação dessa avaliação anual. Esses atos de execução são adotados pelo procedimento a que se refere o artigo 26.º, n.º 2.
+3. Os Estados-Membros comunicam à Comissão uma avaliação anual da eficácia da troca automática de informações a que se referem os artigos 8.º, 8.º-A, 8.º-AA e 8.º-AB, bem como dos resultados práticos alcançados. A Comissão adota, por meio de atos de execução, a forma e as condições de comunicação dessa avaliação anual. Os referidos atos de execução são adotados pelo procedimento a que se refere o artigo 26.º, n.º 2.
 
 4. A Comissão elabora, nos termos do n.º 2 do artigo 26.º, uma lista dos dados estatísticos a fornecer pelos Estados-Membros para efeitos da avaliação da presente directiva.

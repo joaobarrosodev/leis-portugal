@@ -20,11 +20,11 @@ Para efeitos da presente directiva, entende-se por:
 
 9. Entende-se por «troca automática»:
 
-a) para efeitos do artigo 8.º, n.º 1, e dos artigos 8.º-A e 8.º-AA, a comunicação sistemática de informações predefinidas a outro Estado-Membro, sem pedido prévio, a intervalos regulares preestabelecidos. Para efeitos do artigo 8.º, n.º 1, as referências às informações disponíveis dizem respeito às informações constantes dos registos fiscais do Estado-Membro que comunica as informações, que podem ser obtidas pelos procedimentos de recolha e tratamento de informações desse Estado-Membro;
+a) Para efeitos do artigo 8.º, n.º 1, e dos artigos 8.º-A, 8.º-AA e 8.º-AB, a comunicação sistemática de informações predefinidas a outro Estado-Membro, sem pedido prévio, a intervalos regulares preestabelecidos. Para efeitos do artigo 8.º, n.º 1, as referências às informações disponíveis dizem respeito às informações constantes dos registos fiscais do Estado-Membro que comunica as informações, que podem ser obtidas pelos procedimentos de recolha e tratamento de informações desse Estado-Membro;
 
 b) para efeitos do artigo 8.º, n.º 3-A, a comunicação sistemática de informações predefinidas sobre residentes noutros Estados-Membros ao Estado-Membro de residência relevante, sem pedido prévio, a intervalos regulares preestabelecidos;
 
-c) para efeitos das disposições da presente diretiva que não sejam o artigo 8.º, n.º 1, o artigo 8.º, n.º 3-A, e os artigos 8.º-A e 8.º-AA, a comunicação sistemática de informações predefinidas prevista nas alíneas a) e b) do presente ponto.
+c) Para efeitos das disposições da presente diretiva que não sejam o artigo 8.º, n.^os^ 1 e 3-A, e os artigos 8.º-A, 8.º-AA e 8.º-AB, a comunicação sistemática de informações predefinidas prevista nas alíneas a) e b) do presente ponto.
 
 10. «Troca espontânea», a comunicação não sistemática, a qualquer momento e sem pedido prévio, de informações a outro Estado-Membro;
 
@@ -72,4 +72,46 @@ c) Uma das partes na operação ou série de operações exerce a sua atividade 
 
 d) Existe um impacto transfronteiriço.
 
-17. Para efeitos dos pontos 15 e 16, entende-se por «empresa» qualquer forma de exercício de uma atividade empresarial.
+17. Para efeitos dos pontos 15 e 16, entende-se por «empresa» qualquer forma de exercício de uma atividade empresarial;
+
+18. «Mecanismo transfronteiriço», um mecanismo relativo a mais do que um Estado-Membro ou a um Estado-Membro e a um país terceiro, se se verificar pelo menos uma das seguintes condições:
+
+a) Nem todos os participantes no mecanismo são, para efeitos fiscais, residentes na mesma jurisdição;
+
+b) Um ou mais dos participantes no mecanismo é, para efeitos fiscais, simultaneamente residente em mais do que uma jurisdição;
+
+c) Um ou mais dos participantes no mecanismo exerce uma atividade noutra jurisdição através de um estabelecimento estável situado nessa jurisdição e o mecanismo constitui uma parte ou a totalidade da atividade desse estabelecimento estável;
+
+d) Um ou mais dos participantes no mecanismo exerce uma atividade noutra jurisdição sem ser residente para efeitos fiscais nessa jurisdição nem criar um estabelecimento estável situado nessa jurisdição;
+
+e) Esse mecanismo tem um possível impacto na troca automática de informações ou na identificação do beneficiário efetivo.
+
+19. «Mecanismo transfronteiriço a comunicar», qualquer mecanismo transfronteiriço que contenha pelo menos uma das características-chave descritas no anexo IV;
+
+20. «Característica-chave», uma característica ou um elemento de um mecanismo transfronteiriço que apresenta uma indicação de um potencial risco de evasão fiscal, conforme consta do anexo IV;
+
+21. «Intermediário», qualquer pessoa que conceba, comercialize, organize ou disponibilize para aplicação ou administre a aplicação de um mecanismo transfronteiriço a comunicar.
+
+a) ser residente, para efeitos fiscais, num Estado-Membro,
+
+b) ter um estabelecimento estável num Estado-Membro através do qual são prestados os serviços relacionados com o mecanismo,
+
+c) estar constituída num Estado-Membro ou ser regida pela legislação de um Estado-Membro,
+
+d) estar registada junto de uma associação profissional relacionada com a prestação de serviços de natureza jurídica, fiscal ou de consultoria num Estado-Membro;
+
+22. «Contribuinte relevante», qualquer pessoa a quem é disponibilizado para aplicação um mecanismo transfronteiriço a comunicar, ou que esteja preparada para aplicar um mecanismo transfronteiriço a comunicar ou que tenha aplicado a primeira etapa de um tal mecanismo;
+
+23. Para efeitos do artigo 8.º-AB, «empresa associada», uma pessoa que esteja relacionada com outra pessoa, pelo menos, de uma das seguintes formas:
+
+a) uma pessoa participa na gestão de outra pessoa por estar em posição de exercer uma influência significativa sobre a outra pessoa,
+
+b) uma pessoa participa no controlo de outra pessoa através de uma participação superior a 25 % dos direitos de voto,
+
+c) uma pessoa participa no capital de outra pessoa através de um direito de propriedade que, direta ou indiretamente, seja superior a 25 % do capital,
+
+d) uma pessoa tem direito a 25 % ou mais dos lucros de outra pessoa.
+
+24. «Mecanismo comercializável», um mecanismo transfronteiriço concebido, comercializado, pronto a aplicar ou disponibilizado para aplicação de uma forma que dispensa uma adaptação substancial desse mecanismo;
+
+25. «Mecanismo personalizado», qualquer mecanismo transfronteiriço que não seja um mecanismo comercializável.
