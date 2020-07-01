@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+O presente decreto-lei aprova medidas excecionais para garantir o acesso ao ensino superior a estudantes oriundos dos sistemas de ensino secundário estrangeiros, procedendo à derrogação transitória do regime relativo à substituição de provas de ingresso exigidas para candidatura ao ensino superior português por parte dos titulares de cursos de nível secundário da França, Reino Unido, Suíça, Canadá, Bélgica, Cabo Verde, Holanda e Noruega, dos cursos de nível secundário lecionados no âmbito das Escolas Europeias, International Baccalaureate e Cambridge Assessment International Education bem como outros países onde se tenha determinado o cancelamento dos exames finais do ensino secundário como medida de mitigação da pandemia COVID-19.
