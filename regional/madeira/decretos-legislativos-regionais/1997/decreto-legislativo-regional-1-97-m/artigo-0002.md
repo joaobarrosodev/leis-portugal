@@ -18,4 +18,6 @@ a) As mencionadas na alínea a) quando desempenhadas em áreas adjacentes às es
 
 b) As mencionadas nas alíneas b), c), d) e e), quando desempenhadas nas estradas regionais, nas pedreiras, nas centrais de britagem e de betão betuminoso, ou nos paióis.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 6/2020/M - Diário da República n.º 116/2020, Série I de 2020-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2020-135951165), em vigor a partir de 2020-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 26/2017/M - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2017-108021184), em vigor a partir de 2017-09-01

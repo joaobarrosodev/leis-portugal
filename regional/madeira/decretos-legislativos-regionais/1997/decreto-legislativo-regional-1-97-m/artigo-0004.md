@@ -8,4 +8,6 @@
 
 4 - Os montantes referidos nos n.os 1 e 2 do presente artigo são atualizados na percentagem de aumento da retribuição mínima mensal garantida na Região.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto Legislativo Regional n.º 6/2020/M - Diário da República n.º 116/2020, Série I de 2020-06-17](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/6-2020-135951165), em vigor a partir de 2020-07-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 26/2017/M - Diário da República n.º 159/2017, Série I de 2017-08-18](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/26-2017-108021184), em vigor a partir de 2017-09-01
