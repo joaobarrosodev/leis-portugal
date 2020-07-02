@@ -7,3 +7,7 @@
 3 - Os exames finais nacionais realizam-se nas datas fixadas nos quadros 1 e 2 do anexo iii ao presente decreto-lei e do qual faz parte integrante.
 
 4 - As escolas que, no âmbito da autonomia e flexibilidade, disponham de calendários escolares próprios, devem proceder à sua adequação, tendo em conta o disposto no presente artigo, com vista a garantir as aprendizagens e a realização das provas de equivalência à frequência e dos exames finais nacionais.
+
+5 - O disposto no presente artigo não prejudica o gozo de férias por parte dos alunos.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 20/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/lei/20-2020-136990466), em vigor a partir de 2020-07-02

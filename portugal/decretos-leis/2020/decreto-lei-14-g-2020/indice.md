@@ -26,7 +26,7 @@
 
 [Artigo 8.º — Avaliação, aprovação de disciplinas e conclusão do ensino secundário](artigo-0008.md)
 
-[Artigo 9.º](artigo-0009.md)
+[Artigo 9.º — Avaliação, conclusão e certificação dos cursos de dupla certificação e dos cursos artísticos especializados](artigo-0009.md)
 
 [Artigo 9.º-A — Acompanhamento específico às crianças e jovens em situação de risco](artigo-0009-a.md)
 

@@ -1,6 +1,4 @@
-###### Artigo 9.º
-
-Avaliação, conclusão e certificação dos cursos de dupla certificação e dos cursos artísticos especializados
+###### Artigo 9.º — Avaliação, conclusão e certificação dos cursos de dupla certificação e dos cursos artísticos especializados
 
 1 - Nos anos terminais dos ciclos formativos das ofertas profissionalizantes de nível básico e secundário, a formação prática ou a formação em contexto de trabalho, previstas nas matrizes curriculares dos respetivos cursos, podem ser realizadas através de prática simulada.
 
