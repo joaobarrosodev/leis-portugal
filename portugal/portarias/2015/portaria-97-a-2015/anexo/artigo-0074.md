@@ -24,7 +24,7 @@ e) Projetos de empreendedorismo social, promoção de startups sociais, bem como
 
 f) (Revogada);
 
-g) Projetos de investimento para a expansão de pequenas e microempresas existentes de base local ou para a criação de novas empresas e pequenos negócios, designadamente na área da valorização e exploração de recursos endógenos, do artesanato e da economia verde, incluindo o desenvolvimento de empresas em viveiros de empresas.
+g) Projetos de investimento para a expansão de micro, pequenas e médias empresas existentes de base local ou para a criação de novas empresas e pequenos negócios, designadamente na área da valorização e exploração de recursos endógenos, do artesanato e da economia verde, incluindo o desenvolvimento de empresas em viveiros de empresas;
 
 h) Rede de perceção e gestão de negócios.
 
@@ -43,6 +43,8 @@ b) Apoio à criação de novas empresas, preferencialmente por desempregados e i
 7 - Os projetos devem, preferencialmente e em função do previsto no respetivo PO, promover a integração dos apoios FSE e FEDER, visando a criação de emprego de forma sustentável, bem como atender às prioridades definidas para os territórios da região do programa respetivo.
 
 8 - Os projetos de empreendedorismo elegíveis devem dar origem a produtos ou prestação de serviços e ter mecanismos de sustentabilidade financeira após o período de financiamento e ser orientados para resultados mensuráveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 163/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/163-2020-136990470), em vigor a partir de 2020-07-02
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 66/2019 - Diário da República n.º 36/2019, Série I de 2019-02-20](https://diariodarepublica.pt/dr/detalhe/portaria/66-2019-119901751), em vigor a partir de 2019-02-21
 

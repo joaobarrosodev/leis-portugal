@@ -4,7 +4,7 @@
 
 a) Sistemas de vigilância eletrónica;
 
-b) Sistemas de teleassistência.
+b) Sistemas de teleassistência e serviço de informação a vítimas de violência doméstica.
 
 2 - São ainda elegíveis as seguintes ações:
 
@@ -19,3 +19,5 @@ d) De acompanhamento e apoio especializados a agressores de violência doméstic
 e) De sensibilização para o público em geral e ou para públicos específicos;
 
 f) De produção e divulgação de material formativo, informativo e pedagógico.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 163/2020 - Diário da República n.º 126/2020, Série I de 2020-07-01](https://diariodarepublica.pt/dr/detalhe/portaria/163-2020-136990470), em vigor a partir de 2020-07-02
