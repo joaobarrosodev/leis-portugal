@@ -11,7 +11,7 @@
 | [▼M88](http://publications.europa.eu/resource/celex/32020R0268) |  |  |  |
 | E 200 | Ácido sórbico | 2 500 mg/kg na preparação | Preparações corantes líquidas, para venda ao consumidor final, para coloração decorativa de cascas de ovos |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
-| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/a92df919-9625-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0040) |
+| E 220 – E 228 | Dióxido de enxofre – sulfitos (quadro 3 da parte 6) | 100 mg/kg na preparação e 2 mg/kg, expresso em SO2, no produto final, tal como calculado | Preparações de corantes (excepto E 163 antocianinas, E 150b caramelo sulfítico cáustico e E 150d caramelo sulfítico de amónia) [(^2^)](http://publications.europa.eu/resource/cellar/4612479b-c5ef-11ea-b3a4-01aa75ed71a1.0020.02/DOC_1#E0040) |
 | E 320 | Butil-hidroxianisole (BHA) | 20 mg/kg, estremes ou em combinação (expresso em relação à matéria gorda) na preparação; 0,4 mg/kg no produto final (estremes ou em combinação) | Emulsionantes que contenham ácidos gordos |
 | E 321 | Butil-hidroxitolueno (BHT) |  |  |
 | E 338 | Ácido fosfórico | 40 000 mg/kg, estremes ou em combinação, na preparação (expresso em P2O5) | Preparações do corante E 163 antocianinas |
@@ -46,8 +46,9 @@
 | E 551 | Dióxido de silício | 30 000 mg/kg na preparação | Extratos de alecrim secos em pó (E 392) |
 | [▼M72](http://publications.europa.eu/resource/celex/32017R1271) |  |  |  |
 | E 551 | Dióxido de silício | 10 000 mg/kg na preparação | E 252 Nitrato de potássio |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |
+| E 900 | Dimetilpolissiloxano | 200 mg/kg na preparação; 0,2 mg/l no género alimentício final | Preparações de corantes de E 160a carotenos, E 160b i) bixina de anato, E 160b ii) norbixina de anato, E 160c extrato de pimentão, capsantina, capsorubina, E 160d licopeno e E 160e beta-apo-8’-carotenal |
 | [▼M4](http://publications.europa.eu/resource/celex/32011R1130) |  |  |  |
-| E 900 | Dimetilpolissiloxano | 200 mg/kg na preparação; 0,2 mg/l no género alimentício final | Preparações de corantes de E 160a carotenos, E 160b anato, bixina, norbixina, E 160c extracto de pimentão, capsantina, capsorubina, E 160d licopeno e E 160e beta-apo-8’-carotenal |
 | E 903 | Cera de carnaúba | 130 000 mg/kg na preparação; 1 200 mg/kg no produto final a partir de todas as fontes | Como estabilizante em preparações de edulcorantes e/ou ácidos para utilização em gomas de mascar |
 | [▼M70](http://publications.europa.eu/resource/celex/32017R0874) |  |  |  |
 | E 943a | Butano | 1 mg/kg no género alimentício final | Preparações de corantes dos grupos II e III, tal como definidos no anexo II, parte C (exclusivamente para uso profissional) |

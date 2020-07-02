@@ -21,7 +21,7 @@
 | E 140 | Clorofilas e clorofilinas |
 | E 141 | Complexos cúpricos de clorofilas e clorofilinas |
 | E 142 | Verde S |
-| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/a92df919-9625-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0019) |
+| E 150a | Caramelo simples [(^1^)](http://publications.europa.eu/resource/cellar/4612479b-c5ef-11ea-b3a4-01aa75ed71a1.0020.02/DOC_1#E0019) |
 | E 150b | Caramelo sulfítico cáustico |
 | E 150c | Caramelo de amónia |
 | E 150d | Caramelo sulfítico de amónia |
@@ -31,12 +31,15 @@
 | E 153 | Carvão vegetal |
 | E 155 | Castanho HT |
 | E 160a | Carotenos |
-| E 160b | Anato, bixina, norbixina |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |
+| E 160b i) | Bixina de anato |
+| E 160b ii) | Norbixina de anato |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina |
 | E 160d | Licopeno |
 | E 160e | Beta-apo-8′-carotenal (C 30) |
 | E 161b | Luteína |
-| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/a92df919-9625-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0020) |
+| E 161g | Cantaxantina [(^*1^)](http://publications.europa.eu/resource/cellar/4612479b-c5ef-11ea-b3a4-01aa75ed71a1.0020.02/DOC_1#E0020) |
 | E 162 | Vermelho de beterraba, betanina |
 | E 163 | Antocianinas |
 | E 170 | Carbonato de cálcio |

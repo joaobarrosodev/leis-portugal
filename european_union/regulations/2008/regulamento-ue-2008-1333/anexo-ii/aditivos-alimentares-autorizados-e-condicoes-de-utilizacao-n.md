@@ -52,8 +52,10 @@
 | E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 5 | (61) |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 5 | (61) |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 15 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 4 | (94) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 300 | (1) (2) | Unicamente sobremesas à base de produtos lácteos não submetidos a tratamento térmico |  |
@@ -100,6 +102,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.5** | **Leite desidratado, tal como definido na Directiva 2001/114/CE** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  | Excepto produtos não aromatizados |  |
@@ -205,11 +209,11 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente Morbier |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente queijos curados de cor laranja, amarela e branco-creme |  |
-| [▼M49](http://publications.europa.eu/resource/celex/32014R1093) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 15 |  | Unicamente queijos curados de cor laranja, amarela e branco-creme e queijo com pesto vermelho e verde |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 50 |  | Unicamente Red Leicester |  |
-| E 160b | Anato, bixina, norbixina | 35 |  | Unicamente Mimolette |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 15 | (94) | Unicamente queijos curados de cor laranja, amarela e branco-creme e queijo com pesto vermelho e verde |  |
+| E 160b ii) | Norbixina de anato | 15 | (94) | Unicamente queijos curados de cor laranja, amarela e branco-creme e queijo com pesto vermelho e verde |  |
+| E 160b ii) | Norbixina de anato | 50 |  | Unicamente Red Leicester |  |
+| E 160b ii) | Norbixina de anato | 35 |  | Unicamente Mimolette |  |
 | [▼M49](http://publications.europa.eu/resource/celex/32014R1093) |  |  |  |  |  |
 | E 160c | Extrato de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente queijos curados de cor laranja, amarela e branco-creme e queijo com pesto vermelho |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -243,6 +247,8 @@
 | (30): No leite para queijo ou teor equivalente no caso de ser adicionado após a remoção do soro lácteo e a adição de água |  |  |  |  |  |
 | [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
 | (83): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 3,2 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.3** | **Casca de queijo comestível** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -256,12 +262,15 @@
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | E 180 | Litol-rubina BK | *quantum satis* |  | Período de aplicação: até 31 de julho de 2014 |  |
 | E 180 | Litol-rubina BK | *quantum satis* | (67) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 20 |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | (62): A quantidade total de E 104 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (67): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄** e de E 180 litol-rubina BK: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.4** | **Queijos de soro de leite** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
@@ -295,7 +304,9 @@
 | E 160d | Licopeno | 5 |  | Unicamente queijos fundidos aromatizados |  |
 | E 160a | Carotenos | *quantum satis* |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  |  |  |
-| E 160b | Anato, bixina, norbixina | 15 |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 15 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 8 | (94) |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -314,6 +325,8 @@
 | (33): Teores máximos individualmente ou para a combinação de E 100, E 102, E 120, E 122, E160e e E 161b |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **01.7.6** | **Produtos à base de queijo, excepto produtos abrangidos pela categoria 16** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -322,7 +335,9 @@
 | E 1105 | Lisozima | *quantum satis* |  | Unicamente produtos curados |  |
 | [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 | Ácido carmínico, carmina**◄** | 125 |  | Unicamente produtos de pasta vermelha marmoreada (ou jaspeada) |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente produtos curados de cor laranja, amarela e branco-creme |  |
-| E 160b | Anato, bixina, norbixina | 15 |  | Unicamente produtos curados de cor laranja, amarela e branco-creme |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b ii) | Norbixina de anato | 8 |  | Unicamente produtos curados de cor laranja, amarela e branco-creme |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente produtos curados de cor laranja, amarela e branco-creme |  |
 | E 163 | Antocianinas | *quantum satis* |  | Unicamente produtos de pasta vermelha marmoreada (ou jaspeada) |  |
 | E 170 | Carbonato de cálcio | *quantum satis* |  | Unicamente produtos curados |  |
@@ -401,7 +416,8 @@
 | **02.1** | **Gorduras e óleos essencialmente isentos de água (excepto a matéria gorda láctea anidra)** |  |  |  |  |
 | E 100 | Curcumina | *quantum satis* |  | Unicamente gorduras |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente gorduras |  |
-| E 160b | Anato, bixina, norbixina | 10 |  | Unicamente gorduras |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 10 |  | Unicamente gorduras |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | E 270 | Ácido láctico | quantum satis |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos, exceto óleos virgens e azeites |  |
 | E 300 | Ácido ascórbico | quantum satis |  | Unicamente para cozinhar e/ou fritar ou que se destinem à preparação de molhos, exceto óleos virgens e azeites |  |
@@ -442,7 +458,8 @@
 | Grupo I | Aditivos |  |  |  |  |
 | E 100 | Curcumina | *quantum satis* |  | Excepto manteiga com teor reduzido de matéria gorda |  |
 | E 160a | Carotenos | *quantum satis* |  |  |  |
-| E 160b | Anato, bixina, norbixina | 10 |  | Excepto manteiga com teor reduzido de matéria gorda |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 10 |  | Exceto manteiga com teor reduzido de matéria gorda |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente emulsões gordas (exceto manteiga) com 60 % ou mais de matérias gordas |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente emulsões gordas com menos de 60 % de matérias gordas |  |
@@ -460,7 +477,7 @@
 | E 473-474 | Ésteres de sacarose de ácidos gordos – sacaroglicéridos | 10 000 | (1) | Unicamente emulsões gordas para panificação |  |
 | E 475 | Ésteres de poliglicerol de ácidos gordos | 5 000 |  |  |  |
 | [▼M91](http://publications.europa.eu/resource/celex/32020R0355) |  |  |  |  |  |
-| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/a92df919-9625-11ea-aac4-01aa75ed71a1.0019.03/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
+| E 476 | Polirricinoleato de poliglicerol | 4 000 |  | Unicamente matérias gordas para barrar, tal como definidas no artigo 75.º, n.º 1, alínea h), no artigo 78.º, n.º 1, alínea f), e no anexo VII, parte VII e apêndice II, do Regulamento (CE) n.º 1308/2013 [(^1^)](http://publications.europa.eu/resource/cellar/4612479b-c5ef-11ea-b3a4-01aa75ed71a1.0020.02/DOC_1#E0037), com um teor de matéria gorda igual ou inferior a 41 % e produtos semelhantes para barrar com um teor de matéria gorda inferior a 10 %; emulsões de óleos vegetais líquidas, para venda ao consumidor final, com um teor de matéria gorda igual ou inferior a 70 % |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 477 | Ésteres de propilenoglicol de ácidos gordos | 10 000 |  | Unicamente emulsões gordas para panificação |  |
 | E 479b | Óleo de soja oxidado termicamente em interacção com mono e diglicéridos de ácidos gordos | 5 000 |  | Unicamente emulsões gordas para fritura |  |
@@ -502,7 +519,9 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 150 | (25) |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 160b | Anato, bixina, norbixina | 20 |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b ii) | Norbixina de anato | 20 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 40 |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 1 000 | (1) (4) |  |  |
 | E 405 | Alginato de propilenoglicol | 3 000 |  | Unicamente sorvetes à base de água |  |
@@ -980,6 +999,10 @@
 | E 142 | Verde S | 100 | (31) | Excepto creme de castanha |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Excepto creme de castanha |  |
 | E 160a | Carotenos | *quantum satis* |  | Excepto creme de castanha |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) | Exceto creme de castanha |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) | Exceto creme de castanha |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Excepto creme de castanha |  |
 | E 160d | Licopeno | 10 | (31) | Excepto creme de castanha |  |
 | E 161b | Luteína | 100 | (31) | Excepto creme de castanha |  |
@@ -1047,6 +1070,8 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.5.3** | **Outras pastas de barrar semelhantes de frutas e produtos hortícolas** |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* |  |  | Excepto *crème de pruneaux* |  |
@@ -1058,6 +1083,10 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) ————— |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 142 | Verde S | 100 | (31) | Excepto *crème de pruneaux* |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) | Exceto *crème de pruneaux* |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) | Exceto *crème de pruneaux* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 10 | (31) | Excepto *crème de pruneaux* |  |
 | E 161b | Luteína | 100 | (31) | Excepto *crème de pruneaux* |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
@@ -1121,6 +1150,8 @@
 | (32): Teores máximos individualmente ou em combinação com E 400 - 404, E 406, E 407, E 410, E 412, E 415 e E 418 |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **04.2.5.4** | **Manteigas de frutos de casca rija e pastas de barrar à base de frutos de casca rija** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1139,6 +1170,9 @@
 | [▼M56](http://publications.europa.eu/resource/celex/32015R1378) |  |  |  |  |  |
 | E 101 | Riboflavinas | *quantum satis* |  | Unicamente grânulos e flocos secos de batata |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente grânulos e flocos secos de batata |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 10 | (94) | Unicamente grânulos e flocos secos de batata |  |
+| E 160b ii) | Norbixina de anato | 10 | (94) | Unicamente grânulos e flocos secos de batata |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente massa de batata e pedaços de batata pré-fritos |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -1156,6 +1190,9 @@
 | (3): Os teores máximos encontram-se expressos em SO2 e referem-se às quantidades totais, de todas as origens; um teor de SO2 não superior a 10 mg/kg ou 10 mg/l é considerado inexistente |  |  |  |  |  |
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05** | **Produtos de confeitaria** |  |  |  |  |
 | **05.1** | **Produtos de cacau e de chocolate abrangidos pela Directiva 2000/36/CE** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
@@ -1231,6 +1268,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 20 | (61) | Exceto frutas e produtos hortícolas cristalizados; produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Unicamente frutas e produtos hortícolas cristalizados |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 50 | (61) | Unicamente produtos de confeitaria tradicionais revestidos de açúcar, à base de frutos de casca rija ou de cacau, em forma de amêndoa ou de hóstia, normalmente com mais de 2 cm e geralmente consumidos em ocasiões comemorativas como, por exemplo, casamentos, comunhões, etc. |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 30 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 25 | (94) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
@@ -1384,6 +1424,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (72): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 70 mg/kg. Em derrogação a esta regra, o teor máximo para os mini-rebuçados, unicamente, é de 40 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **05.3** | **Gomas de mascar** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1498,8 +1540,10 @@
 | E 104 | Amarelo de quinoleína | 50 | (61) | Unicamente recheios |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Unicamente recheios |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 55 | (61) | Unicamente recheios |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 80 | (94) | Unicamente produtos para decoração e revestimento |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) | Unicamente produtos para decoração e revestimento |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 20 |  | Unicamente produtos para decoração e revestimento |  |
 | E 160d | Licopeno | 30 |  | Excepto revestimento vermelho de produtos de confeitaria à base de chocolate revestidos com um açúcar endurecido |  |
 | E 160d | Licopeno | 200 |  | Unicamente revestimento vermelho de produtos de confeitaria à base de chocolate revestidos com um açúcar endurecido |  |
 | E 173 | Alumínio | *quantum satis* |  | Unicamente no revestimento externo de produtos de confeitaria à base de açúcar para a decoração de bolos e de produtos de pastelaria |  |
@@ -1622,6 +1666,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (73): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 300 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06** | **Cereais e produtos à base de cereais** |  |  |  |  |
 | **06.1** | **Grãos inteiros, partidos ou em flocos** |  |  |  |  |
@@ -1653,7 +1699,9 @@
 | [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 | Ácido carmínico, carmina**◄** | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
 | E 150c | Caramelo de amónia | *quantum satis* |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
-| E 160b | Anato, bixina, norbixina | 25 |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b ii) | Norbixina de anato | 20 |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente cereais para pequeno-almoço extrudidos, expandidos ou aromatizados com fruta |  |
 | E 162 | Vermelho de beterraba, betanina | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
 | E 163 | Antocianinas | 200 | (53) | Unicamente cereais para pequeno-almoço aromatizados com fruta |  |
@@ -1738,6 +1786,10 @@
 | **06.5** | **Massas de tipo chinês (*noodles*)** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 338-452 | Ácido fosfórico – fosfatos – di, tri e polifosfatos | 2 000 | (1) (4) |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
 | E 450 (ix) | Di-hidrogenodifosfato de magnésio | 2 000 | (4)(81) |  |  |
@@ -1747,6 +1799,8 @@
 | (4): O teor máximo encontra-se expresso em P2O5 |  |  |  |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
 | (81): O total de fosfatos não deve exceder o teor máximo para o E 338 - 452 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.6** | **Polmes** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1756,8 +1810,10 @@
 | E 104 | Amarelo de quinoleína | 50 | (61) |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 55 | (61) |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 50 | (94) | Unicamente polmes para revestimento |  |
+| E 160b ii) | Norbixina de anato | 50 | (94) | Unicamente polmes para revestimento |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 20 |  | Unicamente polmes para revestimento |  |
 | E 160d | Licopeno | 30 |  | Unicamente polmes para revestimento |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) |  |  |
@@ -1774,6 +1830,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M38](http://publications.europa.eu/resource/celex/32014R0298) |  |  |  |  |  |
 | (81): O total de fosfatos não deve exceder o teor máximo para o E 338 - 452 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **06.7** | **[**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) Cereais pré-cozinhados ou transformados**◄**** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -1859,7 +1917,9 @@
 | Grupo III | Corantes com um teor máximo em combinação | 200 | (25) (76) | Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | Grupo IV | Polióis | *quantum satis* |  | Unicamente produtos com [**►C1**](http://publications.europa.eu/resource/celex/32011R1129R%2801%29) valor energético reduzido**◄** ou sem adição de açúcar |  |
-| E 160b | Anato, bixina, norbixina | 10 |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b ii) | Norbixina de anato | 10 |  |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 25 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 2 000 | (1) (2) | Unicamente produtos com uma atividade da água superior a 0,65 |  |
@@ -1957,6 +2017,9 @@
 | E 129 | Vermelho allura AG | 25 |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspecto típico |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente *breakfast sausages* com um teor mínimo de 6 % de cereais e *burger meat* com um teor mínimo de 4 % de cereais e/ou outros produtos vegetais misturados com a carne (nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspeto típico), produtos de tipo *merguez*, salsicha fresca*, mici, butifarra fresca, longaniza fresca* e*chorizo fresco* |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) | Unicamente *breakfast sausages* com um teor mínimo de 6% de cereais e *burger meat* com um teor mínimo de 4% de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspeto típico |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) | Unicamente *breakfast sausages* com um teor mínimo de 6% de cereais e *burger meat* com um teor mínimo de 4% de cereais e/ou outros produtos vegetais misturados com a carne; nestes produtos, a carne é picada de tal forma que o tecido muscular e a gordura ficam completamente dispersos e a fibra forma uma emulsão com a gordura, conferindo aos produtos o seu aspeto típico |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | E 160c | Extrato de pimentão | 10 |  | Unicamente produtos de tipo *merguez*, salsicha fresca, *butifarra fresca, longaniza fresca, chorizo fresco, bifteki, soutzoukaki* e*kebap* |  |
 | E 162 | Vermelho de beterraba | *quantum satis* |  | Unicamente produtos de tipo *merguez*, salsicha fresca,*butifarra fresca, longaniza fresca* e*chorizo fresco* |  |
@@ -2015,6 +2078,8 @@
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) ————— |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3** | **Produtos à base de carne** |  |  |  |  |
 | **08.3.1** | **Produtos à base de carne não submetidos a tratamento térmico** |  |  |  |  |
@@ -2041,6 +2106,10 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente enchidos |  |
 | E 160a | Carotenos | 20 |  | Unicamente enchidos |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) | Unicamente *chorizo*, *salchichón*, *pasturmas* e *sobrasada* |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) | Unicamente *chorizo*, *salchichón*, *pasturmas* e *sobrasada* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | 10 |  | Unicamente enchidos |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente enchidos |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
@@ -2077,6 +2146,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.2** | **Produtos à base carne submetidos a tratamento térmico** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2089,6 +2160,10 @@
 | E 129 | Vermelho allura AG | 25 |  | Unicamente *luncheon meat* |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Unicamente enchidos, patês e terrinas de carne |  |
 | E 160a | Carotenos | 20 |  | Unicamente enchidos, patês e terrinas de carne |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) | Unicamente enchidos, patês, terrinas de carne e *luncheon meat* |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) | Unicamente enchidos, patês, terrinas de carne e *luncheon meat* |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | 10 |  | Unicamente enchidos, patês e terrinas de carne |  |
 | E 162 | Vermelho de beterraba, betanina | *quantum satis* |  | Unicamente enchidos, patês e terrinas de carne |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
@@ -2142,6 +2217,8 @@
 | (59): Alguns produtos à base de carne tratados termicamente podem conter nitratos que resultam da conversão natural dos nitritos em nitratos num ambiente de baixa acidez |  |  |  |  |  |
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (66): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 1,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.3** | **Invólucros, revestimentos e elementos decorativos para carne** |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
@@ -2158,8 +2235,9 @@
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 | Ácido carmínico, carmina**◄** | *quantum satis* |  | Unicamente o revestimento externo comestível de *pasturmas* Período de aplicação: até 31 de julho de 2014 |  |
 | [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 | Ácido carmínico, carmina**◄** | *quantum satis* | (78) | Unicamente o revestimento externo comestível de *pasturmas* Período de aplicação: a partir de 1 de agosto de 2014 |  |
-| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 20 |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 50 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 50 | (94) |  |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 50 | (61) | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 35 | (61) | Unicamente elementos decorativos e revestimentos; exceto o revestimento externo comestível de *pasturmas* |  |
@@ -2188,6 +2266,8 @@
 | [▼M53](http://publications.europa.eu/resource/celex/32015R0647) |  |  |  |  |  |
 | (78): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do presente regulamento, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | (89): A transferência para o produto final não deve exceder 250 mg/kg |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M42](http://publications.europa.eu/resource/celex/32014R0601) |  |  |  |  |  |
 | **08.3.4** | **Produtos à base de carne curados tradicionalmente que beneficiam de disposições específicas no que se refere aos nitritos e nitratos** |  |  |  |  |
 | **08.3.4.1** | **Produtos tradicionais curados por imersão (produtos à base de carne curados por imersão numa solução de cura que contém nitritos e/ou nitratos, sal e outros componentes)** |  |  |  |  |
@@ -2322,6 +2402,12 @@
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 153 | Carvão vegetal | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 160a | Carotenos | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 10 | (94) | Unicamente peixe fumado |  |
+| E 160b i) | Bixina de anato | 30 | (94) | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
+| E 160b ii) | Norbixina de anato | 10 | (94) | Unicamente peixe fumado |  |
+| E 160b ii) | Norbixina de anato | 30 | (94) | Unicamente surimi e produtos semelhantes e sucedâneos de salmão |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160c | Extracto de pimentão, capsantina, capsorubina | *quantum satis* |  | Unicamente pastas de peixe e de crustáceos |  |
 | E 160e | Beta-apo-8′-carotenal (C 30) | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
 | E 161b | Luteína | 100 | (35) | Unicamente pastas de peixe e de crustáceos |  |
@@ -2453,6 +2539,8 @@
 | [▼M44](http://publications.europa.eu/resource/celex/32014R0923) |  |  |  |  |  |
 | (84): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 4 mg/kg. Em derrogação a esta regra, o teor máximo para os substitutos de salmão, unicamente, é de 5,5 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
 | (85): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 2 mg/kg, apenas em pastas de peixe. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013 |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **09.3** | **Ovas de peixe** |  |  |  |  |
 | Grupo I | Aditivos |  |  | Unicamente ovas de peixe transformadas |  |
@@ -2854,6 +2942,10 @@
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 50 |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 15 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 10 | (94) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 20 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-213 | Ácido sórbico – sorbato de potássio; ácido benzoico — benzoatos | 500 | (1) (2) | Unicamente sopas líquidas e caldos (não enlatados) |  |
@@ -2891,6 +2983,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.6** | **Molhos** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -2903,6 +2997,9 @@
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 104 | Amarelo de quinoleína | 20 | (64) | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; exceto molhos à base de tomate |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 30 | (64) | Unicamente em *pickles* e *picalilli* |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 30 | (94) | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; exceto molhos à base de tomate |  |
+| E 160b ii) | Norbixina de anato | 30 | (94) | Incluindo *pickles*, molhos aromáticos à base de vegetais ou frutas (*relishes*), *chutney* e *picalilli*; exceto molhos à base de tomate |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 50 |  | Excepto molhos à base de tomate |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
@@ -2965,6 +3062,8 @@
 | (64): A quantidade total de E 104 e E 110 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (65): Teor máximo para o alumínio proveniente de lacas de alumínio de [**►M81**](http://publications.europa.eu/resource/celex/32018R1472) E 120 ácido carmínico, carmina**◄**: 10 mg/kg. Não podem ser usadas outras lacas de alumínio. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **12.7** | **Saladas e pastas de barrar salgadas** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -3456,6 +3555,8 @@
 | E 104 | Amarelo de quinoleína | 10 | (61) | Exceto leite com chocolate e produtos de malte |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 20 | (61) | Exceto leite com chocolate e produtos de malte |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) | Exceto leite com chocolate e produtos de malte |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 12 |  | Excepto bebidas para diluir |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
@@ -3746,8 +3847,9 @@
 | E 124 | Ponceau 4R, vermelho cochonilha A | 170 | (61) | Exceto: bebidas espirituosas, tal como definidas no artigo 5.º, n.º 1, e denominações de venda enumeradas no anexo II, categorias 1 a 14, do Regulamento (CE) n.º 110/2008, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà* |  |
 | [▼M23](http://publications.europa.eu/resource/celex/32013R0438) |  |  |  |  |  |
 | E 150a-d | Caramelos | *quantum satis* |  | Exceto: aguardentes de frutos, aguardente de (seguida do nome do fruto) obtida por maceração e destilação, *Geist* de (seguido do nome do fruto ou da matéria-prima utilizada), *London gin*, *Sambuca*, *Maraschino*, *Marrasquino* ou *Maraskino* e *Mistrà*. *Whisky*, *Whiskey* só podem conter E 150a |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 10 |  | Unicamente licores |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 10 |  | Unicamente licores |  |
 | E 174 | Prata | *quantum satis* |  | Unicamente licores |  |
 | E 175 | Ouro | *quantum satis* |  | Unicamente licores |  |
 | E 220-228 | Dióxido de enxofre – sulfitos | 50 | (3) | Unicamente bebidas alcoólicas destiladas que contêm peras inteiras |  |
@@ -3903,8 +4005,9 @@
 | E 123 | Amarante | 30 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
 | [▼M6](http://publications.europa.eu/resource/celex/32012R0232) |  |  |  |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 170 | (61) | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b ii) | Norbixina de anato | 10 |  | Unicamente bebidas alcoólicas com menos de 15% de álcool |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 10 |  | Unicamente bebidas alcoólicas com menos de 15 % de álcool |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 200 | (1) (2) | Unicamente bebidas alcoólicas com menos de 15 % de álcool, *nalewka na winie owocowym, aromatyzowana nalewka na winie owocowym, nalewka na winie z soku winogronowego, aromatyzowana nalewka na winie z soku winogronowego, napój winny owocowy lub miodowy, aromatyzowany napój winny owocowy lub miodowy, wino owocowe niskoalkoholowe* e *aromatyzowane wino owocowe niskoalkoholowe* |  |
@@ -3980,9 +4083,10 @@
 | Grupo III | Corantes com um teor máximo em combinação | 100 | (71) | Exceto aperitivos salgados extrudidos ou expandidos Período de aplicação: a partir de 1 de agosto de 2014 |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 |  | Unicamente aperitivos salgados extrudidos ou expandidos Período de aplicação: até 31 de julho de 2014 |  |
 | Grupo III | Corantes com um teor máximo em combinação | 200 | (71) | Unicamente aperitivos salgados extrudidos ou expandidos Período de aplicação: a partir de 1 de agosto de 2014 |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 20 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 20 | (94) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 10 |  | Excepto aperitivos salgados extrudidos ou expandidos |  |
-| E 160b | Anato, bixina, norbixina | 20 |  | Unicamente aperitivos salgados extrudidos ou expandidos |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) |  |  |
@@ -4033,12 +4137,17 @@
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (71): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 30 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **15.2** | **Frutos de casca rija transformados** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
 | Grupo II | Corantes segundo o princípio *quantum satis* | *quantum satis* |  |  |  |
 | Grupo III | Corantes com um teor máximo em combinação | 100 |  | Unicamente frutos de casca rija revestidos e salgados |  |
-| E 160b | Anato, bixina, norbixina | 10 |  | Unicamente frutos de casca rija revestidos e salgados |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 10 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 10 | (94) |  |  |
+| [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202; 214-219 | Ácido sórbico – sorbato de potássio; *p*-hidroxibenzoatos | 1 000 | (1) (2) (5) | Unicamente frutos de casca rija revestidos |  |
@@ -4082,6 +4191,8 @@
 | (46): Expresso como a soma de carnosol e de ácido carnósico |  |  |  |  |  |
 | [▼M5](http://publications.europa.eu/resource/celex/32011R1131) |  |  |  |  |  |
 | (60): Expressos em equivalentes de esteviol |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
 | **16** | **Sobremesas, excepto produtos abrangidos pelas categorias 1, 3 e 4** |  |  |  |  |
 | Grupo I | Aditivos |  |  |  |  |
@@ -4096,8 +4207,10 @@
 | E 104 | Amarelo de quinoleína | 10 | (61) |  |  |
 | E 110 | Amarelo-sol FCF/amarelo alaranjado S | 5 | (61) |  |  |
 | E 124 | Ponceau 4R, vermelho cochonilha A | 10 | (61) |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| E 160b i) | Bixina de anato | 15 | (94) |  |  |
+| E 160b ii) | Norbixina de anato | 7,5 | (94) |  |  |
 | [▼M2](http://publications.europa.eu/resource/celex/32011R1129) |  |  |  |  |  |
-| E 160b | Anato, bixina, norbixina | 10 |  |  |  |
 | E 160d | Licopeno | 30 |  |  |  |
 | [▼M76](http://publications.europa.eu/resource/celex/32018R0098) |  |  |  |  |  |
 | E 200-202 | Ácido sórbico – sorbato de potássio | 1 000 | (1) (2) | Unicamente *Frugtgrød, Rote Grütze* e *Pasha* |  |
@@ -4155,6 +4268,8 @@
 | (61): A quantidade total de E 104, E 110, E 124 e dos corantes do grupo III não deve exceder o máximo indicado para o grupo III |  |  |  |  |  |
 | [▼M7](http://publications.europa.eu/resource/celex/32012R0380) |  |  |  |  |  |
 | (74): Teor máximo para o alumínio proveniente de todas as lacas de alumínio: 15 mg/kg. Para efeitos do artigo 22.º, n.º 1, alínea g), do Regulamento (CE) n.º 1333/2008, esse teor máximo é aplicável a partir de 1 de fevereiro de 2013. |  |  |  |  |  |
+| [▼M93](http://publications.europa.eu/resource/celex/32020R0771) |  |  |  |  |  |
+| (94): Quando os aditivos E 160b i) (Bixina de anato) e E 160b ii) (Norbixina de anato) são adicionados em combinação, o teor máximo individual mais elevado aplica-se à soma, mas os teores máximos individuais não podem ser excedidos. |  |  |  |  |  |
 | [▼M89](http://publications.europa.eu/resource/celex/32020R0279) |  |  |  |  |  |
 | **17** | **Suplementos alimentares, tal como definidos na Diretiva 2002/46/CE** |  |  |  |  |
 |  | PARTE INTRODUTÓRIA, APLICA-SE A TODAS AS SUBCATEGORIAS |  |  |  |  |
