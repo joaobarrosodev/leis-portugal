@@ -4,4 +4,4 @@
 
 12.6.2. A norma respeitante ao equipamento DVE que utiliza amostras de partículas é aplicável ao equipamento DVE instalado a partir de 1 de setembro de 2014.
 
-12.6.3. A autoridade competente pode autorizar a continuação da utilização, até 1 de julho de 2020, de equipamento DVE não abrangido por um certificado de conformidade com o apêndice 12-L, instalado antes de 1 de julho de 2014 e que utiliza amostras de partículas.
+12.6.3. A autoridade competente pode autorizar a continuação da utilização, até 1 de julho de 2021, o mais tardar, de equipamento DVE não abrangido por um certificado de conformidade com o apêndice 12-L que tenha sido instalado antes de 1 de julho de 2014 e que utilize amostras de partículas.

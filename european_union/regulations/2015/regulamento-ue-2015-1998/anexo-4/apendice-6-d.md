@@ -1,6 +1,6 @@
 #### APÊNDICE 6-D
 
-As presentes instruções foram elaboradas para utilização e informação dos expedidores avençados e do pessoal que trabalha na preparação e no controlo de remessas de carga aérea/correio aéreo. São fornecidas de acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/0d272e39-7354-11ea-a07e-01aa75ed71a1.0019.02/DOC_1#E0015)) e com os respetivos atos de execução.
+As presentes instruções foram elaboradas para utilização e informação dos expedidores avençados e do pessoal que trabalha na preparação e no controlo de remessas de carga aérea/correio aéreo. São fornecidas de acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^15^](http://publications.europa.eu/resource/cellar/41f38be9-c781-11ea-adf7-01aa75ed71a1.0019.03/DOC_1#E0015)) e com os respetivos atos de execução.
 
 O acesso às áreas onde as remessas de carga aérea/correio aéreo identificável são preparadas, embaladas e/ou armazenadas deve ser controlado, a fim de garantir que nenhuma pessoa não autorizada tenha acesso às remessas.
 
@@ -44,11 +44,11 @@ Os inspetores de segurança da aviação da autoridade competente podem realizar
 
 Não é permitido transportar dispositivos explosivos e incendiários montados nas remessas de carga, exceto se forem integralmente cumpridas todas as regras de segurança.
 
-Se a empresa for titular de um certificado AEO, de acordo com o artigo 14.º-A, n.º 1, alíneas b) ou c), do Regulamento (CEE) n.º 2454/93 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/0d272e39-7354-11ea-a07e-01aa75ed71a1.0019.02/DOC_1#E0016)), a «Declaração de compromisso — expedidor avençado» não tem de ser assinada nem apresentada ao agente reconhecido.
+Se a empresa for titular de um certificado AEO, de acordo com o artigo 14.º-A, n.º 1, alíneas b) ou c), do Regulamento (CEE) n.º 2454/93 da Comissão ([^16^](http://publications.europa.eu/resource/cellar/41f38be9-c781-11ea-adf7-01aa75ed71a1.0019.03/DOC_1#E0016)), a «Declaração de compromisso — expedidor avençado» não tem de ser assinada nem apresentada ao agente reconhecido.
 
 Contudo, o agente reconhecido deve ser informado de imediato se a empresa deixar de ser titular de um certificado AEO. Neste caso, o agente reconhecido informará o expedidor avençado sobre como manter o seu estatuto.
 
-De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/0d272e39-7354-11ea-a07e-01aa75ed71a1.0019.02/DOC_1#E0017)) e com os respetivos atos de execução,
+De acordo com o Regulamento (CE) n.º 300/2008 do Parlamento Europeu e do Conselho ([^17^](http://publications.europa.eu/resource/cellar/41f38be9-c781-11ea-adf7-01aa75ed71a1.0019.03/DOC_1#E0017)) e com os respetivos atos de execução,
 
 Declaro que,
 
