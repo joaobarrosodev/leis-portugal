@@ -60,7 +60,9 @@ iv) há que efetuar regularmente colheitas e análises dos subprodutos animais d
 
 b) Os subprodutos animais de origem não ruminante destinados a ser utilizados na produção das proteínas animais transformadas referidas na presente secção devem ser transportados para uma unidade de transformação em veículos e contentores que não sejam utilizados no transporte de subprodutos animais de origem ruminante.
 
-c) As proteínas animais transformadas referidas na presente secção devem ser produzidas em unidades de transformação que se dediquem exclusivamente à transformação de subprodutos animais de origem não ruminante provenientes dos matadouros, instalações de desmancha ou outros estabelecimentos referidos na alínea a). Essas unidades de transformação devem estar registadas pela autoridade competente como dedicadas exclusivamente à transformação de subprodutos animais de origem não ruminante.
+c) [▼M59](http://publications.europa.eu/resource/celex/32017R0893)
+
+As proteínas animais transformadas referidas na presente secção devem ser produzidas em unidades de transformação que se dediquem exclusivamente à transformação de subprodutos animais de origem não ruminante provenientes dos matadouros, instalações de desmancha ou outros estabelecimentos referidos na alínea a). Essas unidades de transformação devem estar registadas pela autoridade competente como dedicadas exclusivamente à transformação de subprodutos animais de origem não ruminante.
 
 i) a produção de proteínas animais transformadas de origem ruminante deve ser realizada num sistema fechado que seja mantido fisicamente separado do sistema utilizado para a produção das proteínas animais transformadas referidas na presente secção,
 
@@ -72,7 +74,9 @@ iv) há que efetuar regularmente a colheita e análise de amostras das proteína
 
 d) Os alimentos compostos para animais que contenham as proteínas animais transformadas referidas na presente secção devem ser produzidos em estabelecimentos autorizados para esse efeito pela autoridade competente e que se dediquem exclusivamente à produção de alimentos para animais de aquicultura.
 
-i) a produção de alimentos compostos, que contenham as proteínas animais transformadas referidas na presente secção, para animais de aquicultura em estabelecimentos que também produzam alimentos compostos destinados a outros animais de criação, exceto animais destinados à produção de peles com pelo, pode ser autorizada pela autoridade competente na sequência da realização de uma inspeção no local e desde que sejam respeitadas as seguintes condições:
+i) [▼M59](http://publications.europa.eu/resource/celex/32017R0893)
+
+a produção de alimentos compostos, que contenham as proteínas animais transformadas referidas na presente secção, para animais de aquicultura em estabelecimentos que também produzam alimentos compostos destinados a outros animais de criação, exceto animais destinados à produção de peles com pelo, pode ser autorizada pela autoridade competente na sequência da realização de uma inspeção no local e desde que sejam respeitadas as seguintes condições:
 
 — os alimentos compostos para ruminantes devem ser fabricados e mantidos, durante a armazenagem, o transporte e a embalagem, em instalações separadas fisicamente das instalações em que são fabricados e mantidos os alimentos compostos para não ruminantes,
 

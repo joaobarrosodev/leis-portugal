@@ -54,33 +54,35 @@ i) Substituir o abate e a destruição total imediatos de todos os animais, pelo
 
 ii) isentar os borregos e os cabritos com menos de três meses de idade do abate e destruição total imediatos, desde que sejam abatidos para consumo humano até completarem três meses de idade.
 
-c) Opção 2 – abate e destruição total apenas dos animais susceptíveis
+c) Opção 2 — abate e destruição total apenas dos animais sensíveis
 
-— machos reprodutores do genótipo ARR/ARR,
+— carneiros reprodutores do genótipo ARR/ARR,
 
-— fêmeas reprodutoras portadoras de, pelo menos, um alelo ARR e sem alelo VRQ e, caso essas fêmeas reprodutoras se encontrem grávidas aquando da realização do inquérito, os borregos nascidos subsequentemente, se o respetivo genótipo cumprir os requisitos do presente parágrafo,
+— ovelhas reprodutoras portadoras de, pelo menos, um alelo ARR e sem alelo VRQ e, caso essas ovelhas reprodutoras se encontrem grávidas aquando da realização do inquérito, os borregos nascidos subsequentemente, se o respetivo genótipo cumprir os requisitos do presente parágrafo,
 
-— ovinos portadores de pelo menos um alelo ARR que se destinem exclusivamente a abate para consumo humano,
+— ovinos portadores de, pelo menos, um alelo ARR que se destinem exclusivamente a consumo humano,
 
-— se o Estado-Membro responsável pela exploração assim o decidir, os borregos e cabritos com menos de três meses de idade, desde que sejam abatidos para consumo humano até terem três meses de idade. Estes borregos e cabritos devem ser isentos da determinação do genótipo.
+— caprinos portadores de, pelo menos, um dos seguintes alelos: K222, D146 e S146,
 
-i) substituir o abate e a destruição total dos animais referidos no primeiro parágrafo da opção 2 pelo abate para consumo humano, desde que:
+— se o Estado-Membro responsável pela exploração assim o decidir, os borregos e cabritos com menos de três meses de idade, desde que sejam abatidos para consumo humano até completarem três meses de idade.
 
-— os animais sejam abatidos para consumo humano no território do Estado-Membro responsável pela exploração;
+i) substituir o abate e a destruição total dos animais referidos no segundo parágrafo da opção 2 pelo abate para consumo humano, desde que:
 
-— todos os animais com mais de 18 meses abatidos para consumo humano sejam submetidos a testes para detetar a presença de EET em conformidade com os métodos laboratoriais e os protocolos enunciados no anexo X, capítulo C, parte 3, ponto 3.2.
+— os animais sejam abatidos para consumo humano no território do Estado-Membro responsável pela exploração,
 
-ii) adiar a determinação do genótipo e o subsequente abate e destruição total ou abate para consumo humano dos animais referidos no primeiro parágrafo da opção 2 por um período não superior a três meses, em situações em que o caso índice é confirmado próximo do início do período de parição, desde que as ovelhas, cabras e os recém-nascidos sejam mantidos isolados dos ovinos e caprinos de outras explorações durante todo o período;
+— todos os animais com mais de 18 meses abatidos para consumo humano sejam submetidos a testes para detetar a presença de EET em conformidade com os métodos laboratoriais e os protocolos enunciados no anexo X, capítulo C, parte 3, ponto 3.2,
 
-iii) adiar o abate e a destruição total completa ou o abate para consumo humano dos animais referidos no primeiro parágrafo da opção 2 por um período máximo de três anos a partir da data de confirmação do caso índice em efetivos de ovinos e explorações em que os ovinos e os caprinos são conservados juntos. A aplicação da exceção prevista no presente paraágrafo deve ser limitada aos casos em que o Estado-Membro responsável pela exploração considere que a situação epidemiológica não possa ser tratada sem o sacrifício dos animais pertinentes, mas que tal não pode ser executado de imediato devido ao baixo nível de resistência na população de ovinos da exploração associada a outras considerações, incluindo fatores económicos. Os carneiros reprodutores do genótipo ARR/ARR devem ser abatidos ou castrados de imediato, devendo ser aplicadas todas as medidas possíveis para criar rapidamente resistência genética na população ovina da exploração, incluindo pela reprodução razoável e o abate das ovelhas para aumentar a frequência do alelo ARR e eliminar o alelo VRQ. O Estado-Membro responsável pela exploração tem de garantir que o número de animais a abater no final do período de adiamento não é superior ao do momento imediatamente após a confirmação do caso índice.
+ii) adiar a genotipagem e o subsequente abate e destruição total ou abate para consumo humano dos animais referidos no segundo parágrafo da opção 2 por um período não superior a três meses. Esta derrogação pode ser aplicada em situações em que o caso índice é confirmado próximo do início do período de parição, desde que as ovelhas e/ou cabras e os recém-nascidos sejam mantidos isolados dos ovinos e/ou caprinos de outras explorações durante todo o período,
 
-d) Opção 3 – inexistência de obrigação de abate e destruição total dos animais
+iii) adiar o abate e a destruição total ou o abate para consumo humano dos animais referidos no segundo parágrafo da opção 2 por um período máximo de três anos a partir da data de confirmação do caso índice em efetivos de ovinos ou caprinos e explorações em que os ovinos e os caprinos são conservados juntos. A aplicação da derrogação prevista no presente parágrafo deve ser limitada aos casos em que o Estado-Membro responsável pela exploração considere que a situação epidemiológica não possa ser tratada sem o sacrifício dos animais pertinentes, mas que tal não pode ser executado de imediato devido ao baixo nível de resistência na população de ovinos e caprinos da exploração associada a outras considerações, incluindo fatores económicos. Os carneiros reprodutores que não os do genótipo ARR/ARR devem ser abatidos ou castrados de imediato. Devem ser aplicadas todas as medidas possíveis para criar rapidamente resistência genética na população ovina e/ou caprina da exploração, incluindo pela reprodução razoável e o abate das ovelhas para aumentar a frequência do alelo ARR e eliminar o alelo VRQ, e a reprodução de bodes portadores dos alelos K222, D146 ou S146. O Estado-Membro responsável pela exploração tem de garantir que o número de animais a abater no final do período de adiamento não é superior ao do momento imediatamente após a confirmação do caso índice. Em caso de aplicação da derrogação estabelecida no presente parágrafo, as medidas enunciadas no ponto 4 aplicam-se à exploração até à destruição total ou ao abate para consumo humano dos animais referidos no segundo parágrafo da opção 2, após o que são aplicáveis as restrições estabelecidas no ponto 3.
 
-— é difícil obter substituição dos ovinos dos genótipos permitidos ao abrigo do ponto 3.2, alíneas a) e b),
+d) Opção 3 — inexistência de obrigação de abate e destruição total dos animais
 
-— a frequência do alelo ARR na raça ou na exploração, é baixa,
+— é difícil obter ovinos machos de substituição com o genótipo ARR/ARR e ovinos fêmeas portadores de, pelo menos, um alelo ARR e sem alelo VRQ, ou caprinos portadores de, pelo menos, um dos seguintes alelos: K222, D146 e S146,
 
-— considera-se necessário para evitar a consanguinidade,
+— a frequência do alelo ARR na raça ou na exploração de ovinos, ou dos alelos K222, D146 ou S146 na raça ou na exploração de caprinos, for baixa,
+
+— é considerado necessário para evitar a consanguinidade,
 
 — é considerado necessário pelo Estado-Membro com base numa ponderação fundamentada de todos os fatores epidemiológicos.
 
@@ -94,118 +96,100 @@ b) no caso da terra usada para pastagem comum por mais de um efetivo, os Estados
 
 c) se numa exploração existir mais do que um efetivo, os Estados-Membros podem decidir limitar a aplicação das medidas de erradicação ao efetivo em que se confirmou a EET, desde que se tenha verificado que os efetivos permaneceram isolados um do outro e que é improvável a propagação da infeção entre os efetivos, através de contacto direto ou indireto.
 
-3. Após o abate e a destruição total ou o abate para consumo humano de todos os animais identificados na exploração em conformidade com o ponto 2.2.1., ponto 2.2.2, alínea b) ou o ponto 2.2.2, alínea c):
+3. Após o abate e a destruição total ou o abate para consumo humano de todos os animais identificados na exploração em conformidade com o ponto 2.2.1., o ponto 2.2.2, alínea b), ou o ponto 2.2.2, alínea c), aplicam-se as seguintes restrições:
 
-3.1. A exploração deve ficar sujeita a um protocolo de vigilância reforçada das EET, que inclui a realização de testes para detetar a presença de EET em conformidade com os métodos laboratoriais e os protocolos enunciados no anexo X, capítulo C, parte 3, ponto 3.2, de todos os animais com mais de 18 meses de idade que a seguir se especificam, exceto os ovinos com o genótipo ARR/ARR:
-
-a) animais que foram mantidos na exploração no momento em que o caso de EET foi confirmado, em conformidade com o ponto 2.2.2, alínea c), e que foram abatidos para consumo humano;
-
-b) animais que morreram ou foram abatidos na exploração, mas que não foram abatidos no âmbito de uma campanha de erradicação da doença.
+3.1. A exploração deve ficar sujeita a um protocolo de vigilância reforçada das EET. Tal inclui a realização de testes para detetar a presença de EET em animais com mais de 18 meses de idade que tenham morrido ou sido abatidos na exploração, mas não no âmbito de uma campanha de erradicação da doença. Os ovinos com o genótipo ARR/ARR e os caprinos portadores de, pelo menos, um dos alelos K222, D146 ou S146 estão isentos. Os testes devem ser realizados em conformidade com os métodos laboratoriais e os protocolos enunciados no anexo X, capítulo C, parte 3, ponto 3.2.
 
 3.2. Só podem ser introduzidos na exploração os seguintes animais:
 
-a) ovinos machos do genótipo ARR/ARR;
+— ovinos machos do genótipo ARR/ARR,
 
-b) ovinos fêmeas portadoras de pelo menos um alelo ARR e sem alelo VRQ;
+— ovinos fêmeas portadores de, pelo menos, um alelo ARR e sem alelo VRQ,
 
-c) caprinos, desde que todos os locais de alojamento dos animais nas instalações tenham sido cuidadosamente limpos e desinfetados após a liquidação do efetivo.
+— caprinos, desde que todos os locais de alojamento dos animais nas instalações tenham sido limpos e desinfetados após a liquidação do efetivo.
 
-3.3. Só podem ser utilizados na exploração os seguintes carneiros reprodutores e produtos germinais de ovinos:
+3.3. Só podem ser utilizados na exploração os seguintes carneiros reprodutores, bodes reprodutores e produtos germinais de ovinos e caprinos:
 
-a) ovinos machos do genótipo ARR/ARR;
+— ovinos machos do genótipo ARR/ARR,
 
-b) sémen de machos reprodutores do genótipo ARR/ARR;
+— sémen de carneiros do genótipo ARR/ARR,
 
-c) embriões portadores de pelo menos um alelo ARR e não portadores de alelo VRQ.
+— embriões portadores de, pelo menos, um alelo ARR e sem alelo VRQ,
+
+— bodes reprodutores e produtos germinais de caprinos, tal como definidos nas medidas decididas pelo Estado-Membro para reforçar a resistência genética na população de caprinos da exploração.
 
 3.4. A circulação de animais a partir da exploração deve ser autorizada para efeitos de destruição, ou ser sujeita às seguintes condições:
 
-a) Os animais a seguir especificados podem ser transportados da exploração para todos os fins, incluindo a reprodução:
+a) os animais a seguir especificados podem ser transportados da exploração para todos os fins, incluindo a reprodução:
 
-— ovinos ARR/ARR;
+— ovinos ARR/ARR,
 
-— ovelhas portadoras de apenas um alelo ARR e não portadoras de alelo VRQ, desde que sejam transferidas para outras explorações sujeitas a restrições após a aplicação das medidas previstas no ponto 2.2.2, alínea c) ou d);
+— ovelhas portadoras de um alelo ARR e sem alelo VRQ, desde que sejam transferidas para outras explorações sujeitas a restrições após a aplicação das medidas previstas no ponto 2.2.2, alínea b) (opção 1), alínea c) (opção 2) e alínea d) (opção 3),
 
-— caprinos, desde que sejam transferidos para outras explorações sujeitas a restrições após a aplicação das medidas previstas no ponto 2.2.2, alínea c) ou d);
+— caprinos portadores de, pelo menos, um dos seguintes alelos: K222, D146 e S146,
 
-b) Os animais a seguir especificados podem ser transferidos da exploração para irem diretamente para o abate para consumo humano:
+— caprinos, desde que sejam transferidos para outras explorações sujeitas a restrições após a aplicação das medidas previstas no ponto 2.2.2, alínea b) (opção 1), alínea c) (opção 2) e alínea d) (opção 3);
 
-— ovinos portadores de pelo menos um alelo ARR;
+b) os animais a seguir especificados podem ser transferidos da exploração para irem diretamente para o abate para consumo humano:
 
-— caprinos;
+— ovinos portadores de, pelo menos, um alelo ARR,
+
+— caprinos,
 
 — se o Estado-Membro assim o decidir, os borregos e cabritos com menos de três meses de idade no momento do abate;
 
 — todos os animais, caso o Estado-Membro tiver decidido aplicar as derrogações previstas no ponto 2.2.2., alínea b), subalínea i), e no ponto 2.2.2, alínea c), subalínea i);
 
-c) Se o Estado-Membro assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações situadas no seu território exclusivamente para fins de engorda antes do abate sob reserva do respeito das seguintes condições:
+c) se o Estado-Membro assim o decidir, os borregos e cabritos podem ser transferidos para outra exploração situada no seu território exclusivamente para fins de engorda antes do abate, desde que respeitadas as seguintes condições:
 
-— a exploração de destino não tem quaisquer outros ovinos ou caprinos exceto os que se destinam a engorda antes do abate;
+— a exploração de destino não tem quaisquer outros ovinos ou caprinos exceto os que se destinam a engorda antes do abate,
 
-— no final do período de engorda, os borregos e cabritos provenientes das explorações sujeitas às medidas de erradicação devem ser transportados diretamente para um matadouro situado no território do mesmo Estado-Membro para serem abatidos antes de atingirem os doze meses de idade.
+— no final do período de engorda, os borregos e cabritos provenientes das explorações sujeitas às medidas de erradicação devem ser transportados diretamente para um matadouro situado no território do mesmo Estado-Membro para serem abatidos até completarem 12 meses de idade.
 
 3.5. As restrições estabelecidas nos pontos 3.1 a 3.4 devem continuar a aplicar-se à exploração:
 
-a) até à data de obtenção do estatuto ARR/ARR por todos os ovinos da exploração, desde que não sejam mantidos quaisquer caprinos na exploração; ou
+a) até à data de obtenção do estatuto ARR/ARR por todos os ovinos na exploração, desde que não sejam mantidos quaisquer caprinos na exploração; ou
 
-b) por um período de dois anos a partir da data em que todas as medidas referidas no ponto 2.2.1, no ponto 2.2.2 alínea b) ou no ponto 2.2.2, alínea c) estiverem concluídas, desde que não seja detetado nenhum caso de EET para além do tremor epizoótico atípico durante esse período de dois anos. Se for confirmado um caso de tremor epizoótico atípico durante esse período de dois anos, a exploração deve ser igualmente sujeita às medidas referidas no ponto 2.2.3.
+b) até à data em que todos os caprinos da exploração sejam portadores de, pelo menos, um dos alelos K222, D146 ou S146, desde que não sejam mantidos quaisquer ovinos na exploração; ou
+
+c) até à data de obtenção do estatuto ARR/ARR por todos os ovinos da exploração e em que todos os caprinos da exploração sejam portadores de, pelo menos, um dos alelos K222, D146 ou S146; ou
+
+d) por um período de dois anos a partir da data em que todas as medidas referidas no ponto 2.2.1, no ponto 2.2.2, alínea b), ou no ponto 2.2.2, alínea c), estiverem concluídas, desde que não seja detetado nenhum caso de EET para além do tremor epizoótico atípico durante esse período de dois anos. Se for confirmado um caso de tremor epizoótico atípico durante esse período de dois anos, a exploração deve ser igualmente sujeita às medidas referidas no ponto 2.2.3.
 
 4. Na sequência da decisão de aplicar a opção 3 prevista no ponto 2.2.2, alínea d), ou da derrogação prevista no ponto 2.2.2, alínea c), subalínea iii), devem ser aplicadas de imediato à exploração as seguintes medidas:
 
-4.1. A exploração deve ficar sujeita a um protocolo de vigilância reforçada das EET, que inclui a realização de testes para detetar a presença de EET em conformidade com os métodos laboratoriais e os protocolos enunciados no anexo X, capítulo C, parte 3, ponto 3.2, de todos os animais com mais de 18 meses de idade que a seguir se especificam, exceto os ovinos com o genótipo ARR/ARR:
+4.1. A exploração deve ficar sujeita a um protocolo de vigilância reforçada das EET. Tal inclui a realização de testes para detetar a presença de EET em animais com mais de 18 meses de idade que:
 
-a) animais abatidos para consumo humano;
+— tenham sido abatidos para consumo humano,
 
-b) animais mortos ou abatidos na exploração, mas que não foram abatidos no âmbito de uma campanha de erradicação da doença.
+— tenham morrido ou sido abatidos na exploração, mas não no âmbito de uma campanha de erradicação da doença.
 
-4.2. Só podem ser introduzidos na exploração os seguintes ovinos:
+4.2. Devem aplicar-se as condições estabelecidas nos pontos 3.2 e 3.3.
 
-a) ovinos machos do genótipo ARR/ARR;
+— ovinos machos e respetivo sémen portadores de, pelo menos, um alelo ARR e sem alelo VRQ, incluindo para reprodução,
 
-b) ovinos fêmeas portadores de pelo menos um alelo ARR e não portadores de alelo VRQ.
+— ovinos fêmeas não portadores de alelo VRQ,
 
-i) a raça criada na exploração é uma raça local em risco de abandono, em conformidade com artigo 7.º, n.^os^ 2 e 3, do Regulamento Delegado (UE) n.º 807/2014 da Comissão ([^28^](http://publications.europa.eu/resource/cellar/103f3040-2286-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0034)),
+— embriões não portadores de alelo VRQ,
 
-ii) a raça criada na exploração é abrangida por um programa de conservação realizado por uma organização ou associação de criadores, oficialmente aprovada em conformidade com o artigo 5.º da Diretiva 89/361/CEE do Conselho ([^29^](http://publications.europa.eu/resource/cellar/103f3040-2286-11ea-af81-01aa75ed71a1.0019.03/DOC_1#E0035)), ou por um organismo oficial, e
+— a raça do animal mantido na exploração é uma raça ameaçada,
 
-iii) a frequência do alelo ARR na raça criada na exploração é baixa;
+— a raça do animal mantido na exploração é abrangida por um programa de melhoramento destinado à conservação da raça, realizado por uma associação de criadores, na aceção do artigo 2.º, n.º 5, do Regulamento (UE) 2016/1012, ou uma autoridade competente, em conformidade com o artigo 38.º do mesmo regulamento e
 
-c) ovinos machos portadores de pelo menos um alelo ARR e não portadores de alelo VRQ;
+— a frequência do alelo ARR na raça é baixa.
 
-d) ovinos fêmeas não portadores de alelo VRQ.
+4.3. A circulação de animais a partir da exploração deve ser autorizada para efeitos de destruição ou de envio direto para abate para consumo humano, ou ser sujeita às seguintes condições:
 
-4.3. Só podem ser utilizados na exploração os seguintes carneiros reprodutores e produtos germinais de ovinos:
+a) os carneiros e ovelhas do genótipo ARR/ARR e os caprinos portadores de, pelo menos, um dos alelos K222, D146 ou S146 podem ser transferidos da exploração para todos os fins, incluindo a reprodução, desde que sejam transferidos para outras explorações que estejam sujeitas à aplicação das medidas em conformidade com o ponto 2.2.2, alínea c) (opção 2) ou d) (opção 3);
 
-a) ovinos machos do genótipo ARR/ARR;
+b) se o Estado-Membro assim o decidir, os borregos e cabritos podem ser transferidos para outra exploração situada no seu território exclusivamente para fins de engorda antes do abate, desde que respeitadas as seguintes condições:
 
-b) sémen de carneiros do genótipo ARR/ARR;
+— a exploração de destino não tem quaisquer outros ovinos ou caprinos exceto os que se destinam a engorda antes do abate,
 
-c) embriões portadores de pelo menos um alelo ARR e não portadores de alelo VRQ.
+— no final do período de engorda, os borregos e cabritos devem ser transportados diretamente para um matadouro situado no território do mesmo Estado-Membro para serem abatidos até completarem 12 meses de idade.
 
-i) a raça criada na exploração é uma raça local em risco de abandono, em conformidade com artigo 7.º, n.^os^ 2 e 3, do Regulamento Delegado (UE) n.º 807/2014,
+4.4. O Estado-Membro deve garantir que não serão expedidos da exploração quaisquer sémen, embriões e óvulos.
 
-ii) a raça criada na exploração é abrangida por um programa de conservação realizado por uma organização ou associação de criadores, oficialmente aprovada em conformidade com o artigo 5.º da Diretiva 89/361/CEE, ou por um organismo oficial, e
+4.5. A pastagem comum de todos os ovinos e caprinos da exploração com ovinos e caprinos de outras explorações deve ser proibida durante o período de parição.
 
-iii) a frequência do alelo ARR na raça criada na exploração é baixa;
-
-d) ovinos machos portadores de pelo menos um alelo ARR e não portadores de alelo VRQ;
-
-e) sémen de ovinos machos portadores de pelo menos um alelo ARR e não portadores de alelo VRQ;
-
-f) embriões não portadores de alelo VRQ.
-
-4.4. A circulação de animais a partir da exploração deve ser autorizada para efeitos de destruição ou de envio direto para abate para consumo humano, ou ser sujeita às seguintes condições:
-
-a) os carneiros e ovelhas do genótipo ARR/ARR podem ser transferidos da exploração para todos os fins, incluindo a reprodução, desde que sejam transferidos para outras explorações que estejam sujeitas à aplicação das medidas em conformidade com o ponto 2.2.2, alínea c) ou d);
-
-b) se o Estado-Membro assim o decidir, os borregos e cabritos podem ser transferidos para outras explorações situadas no seu território exclusivamente para fins de engorda antes do abate, desde que respeitadas as seguintes condições:
-
-i) a exploração de destino não tem quaisquer outros ovinos ou caprinos, exceto os que se destinam a engorda antes do abate,
-
-ii) no final do período de engorda, os borregos e cabritos provenientes das explorações sujeitas às medidas de erradicação referidas no ponto 2.2.2., alínea c), subalínea iii), ou no ponto 2.2.2., alínea d), devem ser transportados diretamente para um matadouro situado no território do mesmo Estado-Membro para serem abatidos antes de atingirem os 12 meses de idade.
-
-4.5. A circulação de produtos germinais a partir da exploração é sujeita às seguintes condições: o Estado-Membro deve garantir que não será expedido da exploração quaisquer sémen, embriões e óvulos.
-
-4.6. A pastagem comum de todos os ovinos e caprinos da exploração com ovinos e caprinos de outras explorações deve ser proibida durante o período de parição.
-
-4.7. As restrições previstas no ponto 2.2.2, alínea a), e nos pontos 4.1 a 4.6 continuam a aplicar-se durante um período de dois anos após a deteção do último caso de EET que não seja de tremor epizoótico atípico às explorações onde foi aplicada a opção 3 prevista no ponto 2.2.2, alínea d). Se for confirmado um caso de tremor epizoótico atípico durante esse período de dois anos, a exploração deve ser igualmente sujeita às medidas referidas no ponto 2.2.3.
+4.6. As restrições estabelecidas nos pontos 4.1 a 4.5 aplicam-se durante um período de dois anos após a deteção do último caso de EET que não seja de tremor epizoótico atípico às explorações onde foi aplicada a opção 3 prevista no ponto 2.2.2, alínea d). Se for confirmado um caso de tremor epizoótico atípico durante esse período de dois anos, a exploração deve ser igualmente sujeita às medidas referidas no ponto 2.2.3.
