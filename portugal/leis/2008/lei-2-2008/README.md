@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2011-12-03 | Lei n.º 60/2011 |
 | 2013-07-04 | Lei n.º 45/2013 |
 | 2019-09-03 | Lei n.º 80/2019 |
+| 2020-07-03 | Lei n.º 21/2020 |
