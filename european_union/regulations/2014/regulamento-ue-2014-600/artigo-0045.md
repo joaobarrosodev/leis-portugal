@@ -1,6 +1,8 @@
 ###### Artigo 45.º — Poderes da ESMA em matéria de gestão de posições
 
-1. Nos termos do artigo 9.º, n.º 5, do Regulamento (UE) n.º 1095/2010, sempre que estejam preenchidas ambas as condições referidas no n.º 2, a ESMA toma uma ou mais das seguintes medidas:
+1.
+
+Nos termos do artigo 9.º, n.º 5, do Regulamento (UE) n.º 1095/2010, sempre que estejam preenchidas ambas as condições referidas no n.º 2, a ESMA toma uma ou mais das seguintes medidas:
 
 a) Pedir todas as informações relevantes a qualquer pessoa sobre a dimensão e a finalidade de uma posição ou de uma exposição assumida através de derivados;
 
@@ -8,7 +10,9 @@ b) Depois de analisar a informação obtida nos termos da alínea a), exigir à 
 
 c) Em última instância, limitar a capacidade de participação de uma pessoa numa transação de derivados de mercadorias.
 
-2. A ESMA só toma uma decisão nos termos do n.º 1 se estiverem cumulativamente preenchidas as seguintes condições:
+2.
+
+A ESMA só toma uma decisão nos termos do n.º 1 se estiverem cumulativamente preenchidas as seguintes condições:
 
 a) As medidas enunciadas no n.º 1 fazem face a uma ameaça ao funcionamento ordenado e à integridade dos mercados financeiros, inclusive no que se refere aos mercados de derivados de mercadorias à luz dos objetivos enunciados no artigo 57.º, n.º 1, da Diretiva 2014/65/UE e aos mecanismos de entrega de mercadorias físicas, ou à estabilidade de todo o sistema financeiro da União ou de parte dele;
 
@@ -16,7 +20,9 @@ b) A autoridade ou autoridades competentes não tomaram medidas para fazer face 
 
 A ESMA avalia se estão preenchidas as condições a que se refere o primeiro parágrafo, alíneas a) e b), do presente número, de acordo com os critérios e os fatores previstos no ato delegado a que se refere o n.º 10, alínea a) do presente artigo.
 
-3. Ao tomar as medidas a que se refere o n.º 1, a ESMA assegura que a medida:
+3.
+
+Ao tomar as medidas a que se refere o n.º 1, a ESMA assegura que a medida:
 
 a) Faça face de forma significativa à ameaça ao funcionamento ordenado e à integridade dos mercados financeiros, inclusive no que se refere aos mercados de derivados de mercadorias à luz dos objetivos enunciados no artigo 57.º, n.º 1, da Diretiva 2014/65/UE e aos mecanismos de entrega de mercadorias físicas, ou à estabilidade de todo o sistema financeiro da União ou de parte dele, ou melhore significativamente a capacidade das autoridades competentes para controlar a ameaça medida de acordo com os critérios e os fatores previstos no ato delegado a que se refere o n.º 10, alínea a) do presente artigo;
 
@@ -24,7 +30,7 @@ b) Não crie riscos de arbitragem regulamentar, medidos nos termos do n.º 10, a
 
 c) Não tem qualquer dos seguintes efeitos prejudiciais para a eficiência dos mercados financeiros de forma desproporcionada relativamente aos seus benefícios: redução da liquidez nesses mercados, restrição das condições para redução dos riscos diretamente relacionados com a atividade comercial da contraparte não financeira ou criação de incerteza para os participantes no mercado;
 
-A ESMA consulta a Agência de Cooperação dos Reguladores da Energia, instituída pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0012)), antes de tomar qualquer medida que diga respeito a produtos energéticos grossistas.
+A ESMA consulta a Agência de Cooperação dos Reguladores da Energia, instituída pelo Regulamento (CE) n.º 713/2009 do Parlamento Europeu e do Conselho ([^12^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0012)), antes de tomar qualquer medida que diga respeito a produtos energéticos grossistas.
 
 A ESMA consulta os organismos públicos competentes pela supervisão, administração e regulação dos mercados agrícolas físicos ao abrigo do Regulamento (CE) n.º 1234/2007, antes de tomar qualquer medida que diga respeito a derivados de mercadorias agrícolas.
 
@@ -40,7 +46,9 @@ A ESMA consulta os organismos públicos competentes pela supervisão, administra
 
 9. As medidas adotadas pela ESMA ao abrigo do presente artigo prevalecem sobre quaisquer medidas anteriores tomadas por autoridades competentes ao abrigo do artigo 69.º, n.º 2, alínea o) ou p), da Diretiva 2014/65/UE.
 
-10. A Comissão adota nos termos do artigo 50.º atos delegados a fim de especificar os critérios e os fatores para determinar:
+10.
+
+A Comissão adota nos termos do artigo 50.º atos delegados a fim de especificar os critérios e os fatores para determinar:
 
 a) A existência da ameaça ao funcionamento ordenado e à integridade dos mercados financeiros, inclusive no que se refere aos mercados de derivados de mercadorias à luz dos objetivos enunciados no artigo 57.º, n.º 1, da Diretiva 2014/65/UE e aos mecanismos de entrega de mercadorias físicas, ou à estabilidade de todo o sistema financeiro da União ou de parte dele a que se refere o n.º 2, alínea a), tendo em conta o grau em que as posições são usadas para a cobertura de posições sobre mercadorias físicas ou contratos de mercadorias e o grau em que os preços dos mercados subjacentes são fixados por referência aos preços dos derivados de mercadorias;
 

@@ -1,6 +1,8 @@
 ###### Artigo 2.º — Definições
 
-1. Para efeitos do presente regulamento, entende-se por:
+1.
+
+Para efeitos do presente regulamento, entende-se por:
 
 1) «Empresa de investimento»: uma empresa de investimento tal como definida no artigo 4.º, n.º 1, ponto 1, da Diretiva 2014/65/UE;
 
@@ -54,7 +56,7 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 18) «Autoridade competente»: uma autoridade competente tal como definida no artigo 4.º, n.º 1, ponto 26, da Diretiva 2014/65/UE;
 
-19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0003));
+19) «Instituição de crédito»: uma instituição de crédito tal como definida no artigo 4.º, n.º 1, ponto 1 do Regulamento (UE) n.º 575/2013 do Parlamento Europeu e do Conselho ([^3^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0003));
 
 20) «Sucursal»: uma sucursal tal como definida no artigo 4.º, n.º 1, ponto 30, da Diretiva 2014/65/UE;
 
@@ -98,13 +100,13 @@ iii) volume de negócios diário médio desses instrumentos financeiros;
 
 40) «Acordo de interoperabilidade»: um acordo de interoperabilidade tal como definido no artigo 2.º, n.º 12, do Regulamento (UE) n.º 648/2012;
 
-41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0004)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0005)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0006)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0007));
+41) «Instituição financeira de um país terceiro»: uma entidade cuja sede está estabelecida num país terceiro e que está autorizada ou licenciada nos termos da lei desse país terceiro para prestar os serviços ou exercer as atividades enumerados na Diretiva 2013/36/UE, na Diretiva 2014/65/UE, na Diretiva 2009/138/CE do Parlamento Europeu e do Conselho ([^4^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0004)), na Diretiva 2009/65/CE do Parlamento Europeu e do Conselho ([^5^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0005)), na Diretiva 2003/41/CE do Parlamento Europeu e do Conselho ([^6^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0006)) ou na Diretiva 2011/61/UE do Parlamento Europeu e do Conselho ([^7^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0007));
 
 42) «Empresa de um país terceiro»: uma empresa de um país terceiro tal como definida no artigo 4.º, n.º 1, ponto 57, da Diretiva 2014/65/UE;
 
-43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0008));
+43) «Produto energético grossista»: produto energético grossista tal como definido no artigo 2.º, n.º 4, do Regulamento (UE) n.º 1227/2011 do Parlamento Europeu e do Conselho ([^8^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0008));
 
-44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/b9bb5328-7e31-11ea-aea8-01aa75ed71a1.0020.03/DOC_1#E0009));
+44) «Derivados de mercadorias agrícolas»: contratos de derivados referentes a produtos enumerados no artigo 1.º e no Anexo I, Partes I a XX e XXIV/1, do Regulamento (EU) n.º 1308/2013 do Parlamento Europeu e do Conselho ([^9^](http://publications.europa.eu/resource/cellar/cee6a526-7608-11eb-9ac9-01aa75ed71a1.0020.02/DOC_1#E0009));
 
 45) «Fragmentação da liquidez»: uma situação em que:
 
