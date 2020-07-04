@@ -2,7 +2,7 @@
 
 1. Os produtores e os detentores de resíduos devem envidar todos os esforços razoáveis para evitar, caso seja viável, a contaminação desses resíduos com substâncias enumeradas no anexo IV.
 
-2. Não obstante o disposto na Diretiva 96/59/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/700ca9c1-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#E0003)), os resíduos que consistam em qualquer das substâncias enumeradas no anexo IV do presente regulamento, que as contenham ou que estejam por elas contaminados, devem ser eliminados ou valorizados, sem demora indevida e nos termos do anexo V, parte 1, do presente regulamento, de uma forma que garanta que o teor de POP seja destruído ou irreversivelmente transformado, de modo a que os resíduos e as libertações remanescentes não apresentem características de POP.
+2. Não obstante o disposto na Diretiva 96/59/CE do Conselho ([^3^](http://publications.europa.eu/resource/cellar/2b86920c-dbe3-11ea-adf7-01aa75ed71a1.0019.02/DOC_2#E0003)), os resíduos que consistam em qualquer das substâncias enumeradas no anexo IV do presente regulamento, que as contenham ou que estejam por elas contaminados, devem ser eliminados ou valorizados, sem demora indevida e nos termos do anexo V, parte 1, do presente regulamento, de uma forma que garanta que o teor de POP seja destruído ou irreversivelmente transformado, de modo a que os resíduos e as libertações remanescentes não apresentem características de POP.
 
 Aquando de uma eliminação ou valorização deste tipo, todas as substâncias enumeradas no anexo IV podem ser separadas dos resíduos, desde que sejam posteriormente eliminadas nos termos do primeiro parágrafo.
 

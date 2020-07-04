@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-06-25 | leis-portugal (ato por identificar) |
+| 2020-07-04 | REGULAMENTO DELEGADO (UE) 2020/784 |
