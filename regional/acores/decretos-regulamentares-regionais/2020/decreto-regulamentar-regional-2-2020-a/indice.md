@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Elegibilidade](artigo-0004.md)
 
+[Artigo 4.º-A — Graciosa - Ilha Modelo de soluções inovadoras de mobilidade elétrica](artigo-0004-a.md)
+
 [Artigo 5.º — Candidaturas](artigo-0005.md)
 
 [Artigo 6.º — Documentos da candidatura](artigo-0006.md)
@@ -25,3 +27,5 @@
 [Artigo 11.º — Publicidade](artigo-0011.md)
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
+
+[Assinatura](assinatura.md)
