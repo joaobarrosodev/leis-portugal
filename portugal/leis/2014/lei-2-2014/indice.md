@@ -248,6 +248,18 @@
 
 [Artigo 68.º — Correções nos casos de crédito de imposto e retenção na fonte](anexo/artigo-0068.md)
 
+##### Subsecção i-A — Regras destinadas a neutralizar os efeitos de assimetrias híbridas
+
+> Aditado pelo/a Artigo 3.º do/a [Lei n.º 24/2020 - Diário da República n.º 129/2020, Série I de 2020-07-06](https://diariodarepublica.pt/dr/detalhe/lei/24-2020-137261493), em vigor a partir de 2020-07-06
+
+[Artigo 68.º-A — Definições](anexo/artigo-0068-a.md)
+
+[Artigo 68.º-B — Assimetrias híbridas](anexo/artigo-0068-b.md)
+
+[Artigo 68.º-C — Assimetrias híbridas inversas](anexo/artigo-0068-c.md)
+
+[Artigo 68.º-D — Assimetrias de residência fiscal](anexo/artigo-0068-d.md)
+
 ##### Subsecção II — Regime especial de tributação dos grupos de sociedades
 
 [Artigo 69.º — Âmbito e condições de aplicação](anexo/artigo-0069.md)

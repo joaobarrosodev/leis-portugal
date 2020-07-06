@@ -32,7 +32,7 @@ d) Os gastos de financiamento líquidos de sociedades do grupo, bem como a parte
 
 10 - Sempre que o período de tributação tenha duração inferior a um ano, o limite previsto na alínea a) do n.º 1 é determinado proporcionalmente ao número de meses desse período de tributação.
 
-11 - O disposto no presente artigo não se aplica às entidades sujeitas à supervisão do Banco de Portugal e do Instituto de Seguros de Portugal, às sucursais em Portugal de instituições de crédito e outras instituições financeiras ou empresas de seguros, e às sociedades de titularização de créditos constituídas nos termos do Decreto-Lei n.º 453/99, de 5 de novembro.
+11 - O disposto no presente artigo não se aplica às entidades sujeitas à supervisão do Banco de Portugal e da Autoridade de Supervisão de Seguros e Fundos de Pensões, e às sucursais em Portugal de instituições de crédito e outras instituições financeiras ou empresas de seguros.
 
 12 - Para efeitos do presente artigo, consideram-se:
 
@@ -41,6 +41,8 @@ a) Gastos de financiamento, os juros de descobertos bancários e de empréstimos
 b) Gastos de financiamento líquidos, os gastos de financiamento que concorram para a formação do lucro tributável após a dedução, até à respetiva concorrência, do montante dos juros e outros rendimentos de idêntica natureza, sujeitos e não isentos.
 
 13 - Para efeitos do presente artigo, o resultado antes de depreciações, amortizações, gastos de financiamento líquidos e impostos corresponde ao lucro tributável ou prejuízo fiscal sujeito e não isento, adicionado dos gastos de financiamento líquidos e das depreciações e amortizações que sejam fiscalmente dedutíveis.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 24/2020 - Diário da República n.º 129/2020, Série I de 2020-07-06](https://diariodarepublica.pt/dr/detalhe/lei/24-2020-137261493), em vigor a partir de 2020-07-06
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 32/2019 - Diário da República n.º 85/2019, Série I de 2019-05-03](https://diariodarepublica.pt/dr/detalhe/lei/32-2019-122217198), em vigor a partir de 2019-05-04
 
