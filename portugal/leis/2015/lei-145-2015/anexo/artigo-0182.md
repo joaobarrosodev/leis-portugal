@@ -18,6 +18,8 @@ b) O relatório e as contas do exercício com referência a 31 de dezembro.
 
 7 - As delegações devem apresentar ao conselho regional respetivo, até 31 de janeiro do ano seguinte, as contas do exercício anterior e, até 31 de agosto, as suas propostas para inclusão no orçamento para o ano subsequente.
 
-8 - As contas do exercício, logo que elaboradas pelo órgão competente, devem ser objeto de certificação legal pelo conselho fiscal, a ser emitida no prazo de 30 dias.
+8 - As contas do exercício, logo que elaboradas pelo órgão competente, devem ser objeto de certificação legal das contas, a emitir pelo revisor oficial de contas, no prazo de 30 dias.
 
 9 - A atividade contabilística e de gestão financeira da Ordem dos Advogados fica sujeita à jurisdição do Tribunal de Contas, nos termos da respetiva legislação.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 23/2020 - Diário da República n.º 129/2020, Série I de 2020-07-06](https://diariodarepublica.pt/dr/detalhe/lei/23-2020-137261492), em vigor a partir de 2020-07-07

@@ -12,6 +12,8 @@
 
 [Artigo 5.º — Entrada em vigor](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
 
 ## Título I — Ordem dos Advogados
@@ -130,43 +132,41 @@
 
 #### Secção VIII — Conselho fiscal
 
-#### Secção IX — Assembleias regionais
-
 [Artigo 48.º — Composição](anexo/artigo-0048.md)
 
 [Artigo 49.º — Competência](anexo/artigo-0049.md)
 
 [Artigo 50.º — Reuniões do conselho fiscal](anexo/artigo-0050.md)
 
-#### Secção X — Conselhos regionais
+#### Secção IX — Assembleias regionais
 
 [Artigo 51.º — Constituição e competência](anexo/artigo-0051.md)
 
 [Artigo 52.º — Reuniões](anexo/artigo-0052.md)
 
-#### Secção XI — Presidentes dos conselhos regionais
+#### Secção X — Conselhos regionais
 
 [Artigo 53.º — Constituição](anexo/artigo-0053.md)
 
 [Artigo 54.º — Competência](anexo/artigo-0054.md)
 
-#### Secção XII — Conselhos de deontologia
-
-[Artigo 56.º — Composição](anexo/artigo-0056.md)
+#### Secção XI — Presidentes dos conselhos regionais
 
 [Artigo 55.º — Competência](anexo/artigo-0055.md)
 
-#### Secção XIII — Presidentes dos conselhos de deontologia
+#### Secção XII — Conselhos de deontologia
+
+[Artigo 56.º — Composição](anexo/artigo-0056.md)
 
 [Artigo 57.º — Funcionamento](anexo/artigo-0057.md)
 
 [Artigo 58.º — Competência](anexo/artigo-0058.md)
 
-#### Secção XIV — Delegações
+#### Secção XIII — Presidentes dos conselhos de deontologia
 
 [Artigo 59.º — Competência](anexo/artigo-0059.md)
 
-#### Secção XV — Provedor dos clientes
+#### Secção XIV — Delegações
 
 [Artigo 60.º — Assembleias locais](anexo/artigo-0060.md)
 
@@ -177,6 +177,8 @@
 [Artigo 63.º — Agrupamentos de delegações](anexo/artigo-0063.md)
 
 [Artigo 64.º — Competência dos agrupamentos de delegações, das delegações e dos delegados](anexo/artigo-0064.md)
+
+#### Secção XV — Provedor dos clientes
 
 [Artigo 65.º — Designação e funções](anexo/artigo-0065.md)
 
