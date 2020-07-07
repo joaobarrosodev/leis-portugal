@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-10-10 | Decreto Legislativo Regional n.º 7/2017/A |
+| 2020-07-07 | Decreto Legislativo Regional n.º 16/2020/A |
