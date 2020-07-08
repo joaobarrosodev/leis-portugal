@@ -10,7 +10,9 @@
 
 a) Por intermediário financeiro autorizado a exercer essa actividade, relativamente a quaisquer instrumentos financeiros;
 
-b) Por consultores para investimento autónomos, relativamente a valores mobiliários.
+b) Por consultores para investimento autónomos, relativamente a valores mobiliários;
+
+c) Por outras entidades legalmente habilitadas.
 
 5 - Os consultores para investimento autónomos podem ainda prestar o serviço de receção e transmissão de ordens, por conta de outrem em valores mobiliários desde que:
 
@@ -31,6 +33,8 @@ i) Pelo próprio intermediário ou por entidade com a qual esteja em relação d
 ii) Por outras entidades com as quais o intermediário financeiro tem estreitas relações jurídicas ou económicas, tais como relações contratuais, suscetíveis de colocar em risco a independência do serviço de consultoria prestado.
 
 8 - Os intermediários financeiros exercem a atividade de consultoria para investimento independente de forma segregada de outros serviços de consultoria prestados, nos termos previstos em regulamentação e atos delegados da Diretiva 2014/65/UE, do Parlamento Europeu e do Conselho, de 15 de maio de 2014.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

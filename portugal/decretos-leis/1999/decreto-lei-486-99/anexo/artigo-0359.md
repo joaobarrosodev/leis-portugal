@@ -4,7 +4,7 @@
 
 a) Entidades gestoras de mercados regulamentados, de sistemas de negociação multilateral ou organizado, de sistemas de liquidação, de câmara de compensação, de sistemas centralizados de valores mobiliários, de registo inicial ou de administração de sistema de registo centralizado e contrapartes centrais;
 
-b) Intermediários financeiros e consultores para investimento;
+b) Intermediários financeiros, sociedades gestoras de organismos de investimento coletivo e consultores para investimento;
 
 c) Emitentes de valores mobiliários;
 
@@ -14,9 +14,9 @@ e) Fundos de garantia e sistemas de indemnização dos investidores e respectiva
 
 f) Auditores registados na CMVM;
 
-g) As entidades com objeto específico de titularização, cedentes, mutuantes iniciais, patrocinadores, gestores de créditos, entidades independentes e terceiros na titularização de créditos e outros ativos;
+g) As entidades com objeto específico de titularização, sociedades gestoras de fundos de titularização de créditos, cedentes, mutuantes iniciais, patrocinadores, gestores de créditos, entidades independentes e terceiros na titularização de créditos e outros ativos;
 
-h) Sociedades de capital de risco, sociedades de empreendedorismo social e sociedades de investimento alternativo especializado;
+h) [Revogada];
 
 i) (Revogada.)
 
@@ -39,6 +39,8 @@ q) Outras pessoas que exerçam, a título principal ou acessório, actividades r
 2 - As pessoas ou entidades que exerçam atividades de caráter transnacional ficam sujeitas à supervisão da CMVM sempre que essas atividades tenham alguma conexão relevante com mercados regulamentados, sistemas de negociação multilateral ou organizado, operações ou instrumentos financeiros sujeitos à lei portuguesa.
 
 3 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 69/2019 - Diário da República n.º 164/2019, Série I de 2019-08-28](https://diariodarepublica.pt/dr/detalhe/lei/69-2019-124256706), em vigor a partir de 2019-08-29
 

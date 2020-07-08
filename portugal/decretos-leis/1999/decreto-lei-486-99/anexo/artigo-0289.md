@@ -6,27 +6,9 @@ a) Os serviços e atividades de investimento em instrumentos financeiros;
 
 b) Os serviços auxiliares dos serviços e atividades de investimento;
 
-c) A gestão das seguintes instituições de investimento coletivo:
+c) [Revogada];
 
-i) Organismos de investimento coletivo em valores mobiliários;
-
-ii) Organismos de investimento alternativo em valores mobiliários;
-
-iii) Organismos de investimento em ativos não financeiros;
-
-iv) Organismos de investimento imobiliário;
-
-v) Organismos de investimento em capital de risco;
-
-vi) Fundos de empreendedorismo social;
-
-vii) Organismos de investimento alternativo especializado; e
-
-viii) Fundos de titularização de créditos; e
-
-ix) Outros organismos de investimento alternativo regulados por legislação especial;
-
-d) O exercício das funções de depositário das instituições de investimento coletivo referidas na alínea anterior.
+d) O exercício das funções de depositário de instituições de investimento coletivo.
 
 2 - Só os intermediários financeiros podem exercer, a título profissional, atividades de intermediação financeira.
 
@@ -66,11 +48,13 @@ i) Às pessoas que exercem, a título principal, algum dos serviços enumerados 
 
 j) Às centrais de valores mobiliários, exceto nos termos previstos no artigo 73.º do Regulamento (UE) n.º 909/2014 do Parlamento Europeu e do Conselho, de 23 de julho de 2014.
 
+k) Às entidades habilitadas por lei especial a exercer atividades de intermediação financeira.
+
 4 - (Revogado.)
 
 5 - (Revogado.)
 
-6 - A organização e o exercício da atividade referida na alínea c) do n.º 1 rege-se por legislação nacional específica e correspondente regulamentação da União Europeia, designadamente a regulamentação e atos delegados da Diretiva 2009/65/CE do Parlamento Europeu e do Conselho, de 13 de julho de 2009, e a regulamentação e atos delegados da Diretiva 2011/61/UE do Parlamento Europeu e do Conselho, de 8 de junho de 2011.
+6 - [Revogado].
 
 7 - As entidades referidas na alínea g) do n.º 3 informam a CMVM, a pedido desta, sobre:
 
@@ -83,6 +67,8 @@ b) Os serviços prestados a clientes ou fornecedores como atividade auxiliar.
 9 - Os membros ou participantes de mercado regulamentado ou sistema de negociação multilateral que não sejam intermediários financeiros estão sujeitos aos deveres previstos na Secção IV-A do Capítulo I do presente título.
 
 10 - A CMVM pode definir, através de regulamento, o conteúdo e o modo como deve ser prestada a comunicação prevista na subalínea iii) da alínea g) do n.º 3 e a informação prevista no n.º 7 do presente artigo.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

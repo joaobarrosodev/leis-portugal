@@ -4,11 +4,11 @@
 
 a) As instituições de crédito e as empresas de investimento que estejam autorizadas a exercer actividades de intermediação financeira em Portugal;
 
-b) As entidades gestoras de instituições de investimento colectivo autorizadas a exercer essa actividade em Portugal;
+b) [Revogada];
 
-c) As instituições com funções correspondentes às referidas nas alíneas anteriores que estejam autorizadas a exercer em Portugal qualquer actividade de intermediação financeira.
+c) As instituições com funções correspondentes às referidas na alínea a) que estejam autorizadas a exercer em Portugal qualquer atividade de intermediação financeira;
 
-d) As sociedades de investimento mobiliário autogeridas e as sociedades de investimento imobiliário autogeridas.
+d) [Revogada].
 
 2 - São empresas de investimento em instrumentos financeiros:
 
@@ -25,6 +25,8 @@ e) As sociedades de consultoria para investimento;
 f) As sociedades gestoras de sistemas de negociação multilateral ou organizado;
 
 g) Outras que como tal sejam qualificadas por lei, ou que, não sendo instituições de crédito, sejam pessoas cuja actividade, habitual e profissionalmente exercida, consista na prestação, a terceiros, de serviços de investimento, ou no exercício de actividades de investimento.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
