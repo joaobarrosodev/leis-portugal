@@ -8,9 +8,9 @@ b) A comunicação ou divulgação de informação ao público que não seja ver
 
 c) A comunicação ou divulgação de informação aos participantes que não seja verdadeira, completa, objetiva, atual, clara e lícita ou a omissão dessa comunicação ou divulgação;
 
-d) O exercício de atividades de investimento em capital de risco, em empreendedorismo social ou alternativo especializado sem autorização, registo, notificação prévia ou fora do âmbito da autorização ou registo;
+d) O exercício de atividades de investimento em capital de risco, em empreendedorismo social ou alternativo especializado sem autorização, registo, comunicação prévia ou fora do âmbito da autorização ou registo;
 
-e) A prática de atos relativos a investimento em capital de risco, em empreendedorismo social e alternativo especializado por entidades em atividade sem autorização ou notificação prévia à autoridade competente;
+e) A prática de atos relativos a investimento em capital de risco, em empreendedorismo social e alternativo especializado por entidades em atividade sem autorização, notificação prévia ou comunicação prévia à autoridade competente;
 
 f) A não colaboração com as autoridades de supervisão ou perturbação do exercício da atividade de supervisão;
 
@@ -85,5 +85,7 @@ d) Publicação pela CMVM, a expensas do infrator e em locais idóneos para o cu
 e) Revogação da autorização ou cancelamento do registo necessários para o exercício de atividades de investimento em capital de risco, em empreendedorismo social ou alternativo especializado.
 
 4 - A publicação referida na alínea d) do número anterior pode ser feita na íntegra ou por extrato, conforme for decidido pela CMVM.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003)
