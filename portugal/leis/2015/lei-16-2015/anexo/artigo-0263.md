@@ -11,3 +11,5 @@
 5 - As custas destinam-se a cobrir as despesas efetuadas no processo, designadamente com notificações e comunicações, meios de gravação e cópias ou certidões do processo.
 
 6 - O reembolso pelas despesas referidas no número anterior é calculado à razão de metade de 1 UC nas primeiras 100 folhas ou fração do processado e de um décimo de UC por cada conjunto subsequente de 25 folhas ou fração do processado.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08

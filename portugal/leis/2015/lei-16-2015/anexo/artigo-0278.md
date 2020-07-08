@@ -18,4 +18,6 @@ c) Quando a autoridade competente considere que a divulgação da decisão possa
 
 6 - A informação divulgada nos termos dos números anteriores mantém-se disponível durante, pelo menos, cinco anos, contados a partir do momento em que a decisão condenatória se torne definitiva ou transite em julgado, salvo se tiver sido aplicada uma sanção acessória com duração superior, caso em que a divulgação se mantém até ao termo do cumprimento da sanção.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

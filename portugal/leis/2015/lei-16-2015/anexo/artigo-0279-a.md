@@ -8,6 +8,8 @@ b) As decisões de condenação por contraordenações previstas no presente Reg
 
 2 - A CMVM comunica anualmente à Autoridade Europeia dos Valores Mobiliários e dos Mercados informação agregada sobre as sanções aplicadas pela prática de contraordenações previstas no presente Regime Geral.
 
-3 - O Banco de Portugal comunica à CMVM todas as decisões de condenação por si proferidas por contraordenações previstas no presente Regime Geral, bem como as respetivas decisões judiciais de confirmação, modificação ou revogação em sede de impugnação judicial, para efeitos de cumprimento, pela CMVM, do disposto nos n.os 1 e 2 do presente artigo.
+3 - Revogado.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
 
 > Aditado pelo/a Artigo 4.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2017-09-29

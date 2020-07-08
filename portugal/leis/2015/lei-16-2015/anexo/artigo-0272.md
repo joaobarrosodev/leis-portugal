@@ -15,3 +15,5 @@ i) O arguido praticar qualquer contraordenação prevista no presente Regime Ger
 ii) O arguido violar as obrigações que lhe tenham sido impostas como condição para a suspensão da sanção.
 
 6 - Decorrido o tempo de suspensão sem que esta tenha sido objeto de revogação nos termos do número anterior, considera-se extinta a sanção cuja execução tinha sido suspensa.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08

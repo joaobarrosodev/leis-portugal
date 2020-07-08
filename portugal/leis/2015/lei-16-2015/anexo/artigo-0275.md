@@ -13,3 +13,5 @@
 6 - Quando as infrações sejam puníveis com coima superior a (euro) 1 500 000,00, tratando-se de pessoas coletivas, ou com coima superior a (euro) 500 000,00, tratando-se de pessoas singulares, a suspensão prevista no n.º 4 não pode ultrapassar os cinco anos.
 
 7 - O prazo referido nos n.os 5 e 6 é elevado para o dobro se tiver havido recurso para o Tribunal Constitucional.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08

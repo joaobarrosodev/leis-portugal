@@ -1,5 +1,7 @@
 ###### Artigo 265.º — Competência
 
-1 - A competência para o processamento das contraordenações, aplicação das coimas e sanções acessórias, bem como das medidas de natureza cautelar previstas neste Regime Geral, pertence à CMVM ou ao Banco de Portugal, em conformidade com o disposto no artigo 241.º
+1 - A competência para o processamento das contraordenações, aplicação das coimas e sanções acessórias, bem como das medidas de natureza cautelar previstas neste Regime Geral, pertence à CMVM, em conformidade com o disposto no artigo 241.º
 
-2 - A CMVM e o Banco de Portugal podem solicitar a entrega ou proceder à apreensão, congelamento ou inspeção de quaisquer documentos, valores ou objetos relacionados com a prática de factos ilícitos, independentemente da natureza do seu suporte, proceder à selagem de objetos não apreendidos nas instalações das pessoas ou entidades sujeitas à sua supervisão, bem como solicitar a quaisquer pessoas e entidades todos os esclarecimentos e informações, na estrita medida em que os mesmos se revelem necessários às averiguações ou à instrução de processos da sua competência.
+2 - (Revogado.)
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08

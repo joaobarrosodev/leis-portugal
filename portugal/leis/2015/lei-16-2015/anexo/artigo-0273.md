@@ -15,3 +15,5 @@
 7 - A autoridade que proferiu a decisão tem legitimidade para recorrer autonomamente das decisões proferidas no processo de impugnação que admitem recurso, bem como para responder a recursos interpostos.
 
 8 - Não é aplicável aos processos de contraordenação instaurados e decididos nos termos do presente Regime Geral a proibição de reformatio in pejus, devendo essa informação constar de todas as decisões finais que admitam impugnação ou recurso.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08

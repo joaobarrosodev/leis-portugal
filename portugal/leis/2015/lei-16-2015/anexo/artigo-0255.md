@@ -18,4 +18,8 @@ b) No caso de contraordenações muito graves, 10 % do volume de negócios, de a
 
 5 - Considera-se como não divulgada a informação cuja divulgação não tenha sido efetuada através dos meios adequados.
 
+6 - Sempre que uma lei ou um regulamento da CMVM alterar as condições ou termos de cumprimento de um dever constante de lei ou regulamento anterior, aplica-se a lei antiga aos factos ocorridos no âmbito da sua vigência e a lei nova aos factos posteriores, salvo se, perante a identidade do facto, houver lugar à aplicação do regime concretamente mais favorável.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

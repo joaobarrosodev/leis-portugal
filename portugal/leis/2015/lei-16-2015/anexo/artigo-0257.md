@@ -1,6 +1,6 @@
 ###### Artigo 257.º — Contraordenações graves
 
-Sem prejuízo do disposto nos regimes gerais relativos à atividade das instituições de crédito, sociedades financeiras e ao mercado de instrumentos financeiros, constitui contraordenação grave a prática dos seguintes factos ilícitos típicos:
+Sem prejuízo do disposto no regime geral relativo ao mercado de instrumentos financeiros, constitui contraordenação grave:
 
 a) A omissão de utilização do idioma exigido em informação divulgada aos participantes;
 
@@ -8,7 +8,7 @@ b) A omissão de comunicação de informação devida ao depositário do organis
 
 c) A inobservância do dever de intervenção e validação pelo auditor;
 
-d) A omissão de detenção de fundos próprios suplementares exigidos por lei, regulamento ou determinação da autoridade competente;
+d) A omissão de detenção de fundos próprios suplementares exigidos por lei, regulamento ou determinação da CMVM;
 
 e) A omissão de celebração de contrato de seguro profissional de responsabilidade civil;
 
@@ -22,7 +22,15 @@ i) A realização de ações publicitárias sem a observância dos requisitos ex
 
 j) Incumprimento de deveres relativos a entidades e atividades relacionadas com organismos de investimento coletivo, previstos em legislação nacional ou da União Europeia ou respetiva regulamentação, não punidos como contraordenação muito grave;
 
-k) O incumprimento de ordens ou mandados legítimos da CMVM ou de determinações emitidas pelo Banco de Portugal, transmitidas por escrito aos seus destinatários.
+k) O incumprimento de ordens ou mandados legítimos da CMVM, transmitidos por escrito aos seus destinatários;
+
+l) A integração na firma da expressão «Sociedade Gestora de Organismos de Investimento Coletivo», da abreviatura «SGOIC» ou de outras expressões que com elas se confundam, por entidade que não seja SGOIC;
+
+m) A violação do dever de alterar imediatamente a firma e o objeto social da SGOIC e de promover o registo, com urgência, dessa alteração, em caso de revogação da autorização;
+
+n) A prática de atos sem a autorização ou sem o registo devidos, ou fora do âmbito que resulta da autorização ou do registo, ou relativamente aos quais tenha havido oposição prévia da CMVM, não punidos como contraordenação muito grave.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

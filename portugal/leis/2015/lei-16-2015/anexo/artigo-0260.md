@@ -8,4 +8,6 @@
 
 4 - Se as injunções referidas nos números anteriores não forem cumpridas no prazo fixado pela CMVM, pelo Banco de Portugal ou pelo tribunal, o agente incorre na sanção prevista para as contraordenações muito graves.
 
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
+
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

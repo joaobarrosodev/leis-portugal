@@ -6,20 +6,24 @@ a) Apreensão e perda do objeto da infração, incluindo o produto do benefício
 
 b) Interdição temporária do exercício pelo infrator da atividade a que a contraordenação respeita;
 
-c) Inibição do exercício de funções de administração, gestão, direção, chefia ou fiscalização e, em geral, de representação de organismos de investimento coletivo sob forma societária heterogeridos, de quaisquer intermediários financeiros no âmbito de alguns ou de todos os tipos de atividades de intermediação, ou de entidades relacionadas com organismos de investimento coletivo;
+c) Inibição do exercício de funções de administração, gestão, direção, chefia ou fiscalização e, em geral, de representação de organismos de investimento coletivo, de quaisquer intermediários financeiros no âmbito de alguns ou de todos os tipos de atividades de intermediação, ou de entidades relacionadas com organismos de investimento coletivo;
 
-d) Publicação pela autoridade competente para o processo de contraordenação, a expensas do infrator e em local idóneo para o cumprimento das finalidades de prevenção geral do sistema jurídico e da proteção dos mercados de valores mobiliários ou de outros instrumentos financeiros, da sanção aplicada pela prática da contraordenação;
+d) Publicação, pela CMVM, a expensas do infrator e em local idóneo para o cumprimento das finalidades de prevenção geral do sistema jurídico e da proteção dos mercados de valores mobiliários ou de outros instrumentos financeiros, da sanção aplicada pela prática da contraordenação;
 
 e) Revogação da autorização ou cancelamento do registo necessários para o exercício de atividades relacionadas com organismos de investimento coletivo;
 
-f) Cancelamento do registo ou revogação da autorização para exercício de funções de administração, gestão, direção ou fiscalização em organismos de investimento coletivo sob forma societária heterogeridos ou em entidades relacionadas com organismos de investimento coletivo.
+f) Cancelamento do registo ou revogação da autorização para exercício de funções de administração, gestão, direção ou fiscalização em organismos de investimento coletivo ou em entidades relacionadas com organismos de investimento coletivo;
+
+g) Suspensão do exercício do direito de voto atribuído aos titulares de participações sociais em quaisquer entidades previstas no presente Regime Geral e sujeitas à supervisão da CMVM, por um período de 1 a 10 anos.
 
 2 - As sanções referidas nas alíneas b) e c) do número anterior não podem ter duração superior a cinco anos, contados da decisão condenatória definitiva.
 
 3 - Os prazos referidos no número anterior são elevados ao dobro, a contar da decisão condenatória definitiva, caso a condenação respeite à prática dolosa de contraordenação muito grave e o arguido já tenha sido previamente condenado pela prática de uma infração dessa natureza.
 
-4 - A publicação referida na alínea d) do nº 1 pode ser feita na íntegra ou por extrato, conforme for decidido pela autoridade competente para o processo de contraordenação.
+4 - A publicação referida na alínea d) do n.º 1 pode ser feita na íntegra ou por extrato, conforme for decidido pela CMVM.
 
-5 - No caso de ser aplicada a sanção acessória prevista nas alíneas c), e) e f) do n.º 1, a autoridade competente ou o tribunal comunica a condenação à entidade que concedeu a autorização ou averbou o registo para execução dos efeitos da sanção.
+5 - No caso de ser aplicada a sanção acessória prevista nas alíneas c), e) e f) do n.º 1, a CMVM ou o tribunal comunicam a condenação à entidade que concedeu a autorização ou averbou o registo, para execução dos efeitos da sanção.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 104/2017 - Diário da República n.º 167/2017, Série I de 2017-08-30](https://diariodarepublica.pt/dr/detalhe/lei/104-2017-108074432), em vigor a partir de 2019-09-29

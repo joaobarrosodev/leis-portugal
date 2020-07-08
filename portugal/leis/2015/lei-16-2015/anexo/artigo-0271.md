@@ -13,3 +13,5 @@
 6 - Tendo o arguido procedido ao cumprimento do disposto no n.º 2 e ao pagamento da coima que lhe tenha sido aplicada, a decisão torna-se definitiva, como decisão condenatória, não podendo o facto voltar a ser apreciado como contraordenação.
 
 7 - As decisões proferidas em processo sumaríssimo são irrecorríveis.
+
+> Revogado pelo/a Artigo 6.º do/a [Lei n.º 25/2020 - Diário da República n.º 130/2020, Série I de 2020-07-07](https://diariodarepublica.pt/dr/detalhe/lei/25-2020-137350708), em vigor a partir de 2020-07-08
