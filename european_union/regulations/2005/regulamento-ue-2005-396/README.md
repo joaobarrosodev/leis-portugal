@@ -49,3 +49,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2019-12-14 | REGULAMENTO (UE) 2017/625 e mais 1 ato |
 | 2020-01-31 | REGULAMENTO (UE) 2019/973 DA COMISSÃO de 13 de junho de 2019 e mais 1 ato |
 | 2020-05-18 | REGULAMENTO (UE) 2019/1559 e mais 2 atos |
+| 2020-07-09 | REGULAMENTO (UE) 2020/749 DA COMISSÃO de 4 de junho de 2020 e mais 1 ato |
