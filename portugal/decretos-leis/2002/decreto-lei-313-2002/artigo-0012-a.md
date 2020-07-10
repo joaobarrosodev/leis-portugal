@@ -8,4 +8,6 @@
 
 4 - A declaração de conformidade da instalação não prejudica a necessidade da autorização de entrada em serviço das instalações, aplicando-se à entidade que vai proceder à exploração o disposto no artigo 12.º, com as devidas adaptações.
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
+
 > Aditado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 143/2004 - Diário da República n.º 136/2004, Série I-A de 2004-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2004-286112), em vigor a partir de 2004-06-16

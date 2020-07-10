@@ -11,3 +11,5 @@
 5 - As obrigações estabelecidas por este artigo também se aplicam a quem fabricar os componentes de segurança para uso próprio.
 
 6 - Os componentes de segurança que ostentem a marcação CE de conformidade e sejam acompanhados da declaração CE de conformidade serão considerados conformes com o disposto no presente diploma.
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10

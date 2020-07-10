@@ -315,3 +315,5 @@ O requerimento deve incluir:
 - Os certificados de exame CE de concepção e os aditamentos que tiver retirado;
 
 - Os certificados de exame CE de concepção e os aditamentos que tiver recusado.
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10

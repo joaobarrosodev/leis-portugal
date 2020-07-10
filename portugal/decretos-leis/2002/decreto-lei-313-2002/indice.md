@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -18,17 +20,23 @@
 
 ### Capítulo II — Componentes de segurança
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
+
 [Artigo 7.º — Colocação no mercado ou em serviço dos componentes de segurança](artigo-0007.md)
 
 [Artigo 8.º — Avaliação da conformidade dos componentes de segurança](artigo-0008.md)
 
 ### Capítulo III — Subsistemas
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
+
 [Artigo 9.º — Colocação no mercado dos subsistemas](artigo-0009.md)
 
 [Artigo 10.º — Avaliação da conformidade dos subsistemas](artigo-0010.md)
 
 ### Capítulo IV — Instalações
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
 
 [Artigo 11.º — Construção das instalações](artigo-0011.md)
 
@@ -48,17 +56,25 @@
 
 ### Capítulo V — Medidas de salvaguarda
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
+
 [Artigo 18.º — Medidas de salvaguarda](artigo-0018.md)
 
 ### Capítulo VI — Organismos notificados
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
 
 [Artigo 19.º — Notificação dos organismos encarregues da avaliação da conformidade](artigo-0019.md)
 
 ### Capítulo VII — Marcação CE de conformidade
 
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
+
 [Artigo 20.º — Marcação CE de conformidade](artigo-0020.md)
 
 ### Capítulo VIII — Fiscalização, regime sancionatório e taxas
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto-Lei n.º 143/2004 - Diário da República n.º 136/2004, Série I-A de 2004-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/143-2004-286112), em vigor a partir de 2004-06-16
 
@@ -73,6 +89,8 @@
 [Artigo 24.º-A — Taxas](artigo-0024-a.md)
 
 ### Capítulo IX — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
 
 [Artigo 25.º — Acompanhamento da aplicação do diploma](artigo-0025.md)
 

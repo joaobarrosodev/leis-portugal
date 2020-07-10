@@ -35,3 +35,5 @@ n) A aposição nos componentes de segurança de marcações ou inscrições que
 4 - A contra-ordenação prevista na alínea n) é punível com coima de (euro) 500 a (euro) 1200 no caso de pessoa singular ou de (euro) 2500 a (euro) 10000 no caso de pessoa colectiva.
 
 5 - A tentativa e a negligência são puníveis.
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10

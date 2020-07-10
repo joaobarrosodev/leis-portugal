@@ -5,3 +5,5 @@
 2 - Essa análise de segurança dará lugar à elaboração de um relatório de segurança que deve indicar as medidas previstas para fazer face aos eventuais riscos, bem como incluir a lista dos componentes de segurança e dos subsistemas que ficarão sujeitos ao disposto no capítulo II ou no capítulo III.
 
 3 - A análise de segurança será realizada por entidade escolhida pelo dono da obra ou pelo seu mandatário e aceite, para esse efeito, pelo INTF.
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10

@@ -21,3 +21,5 @@ Critérios mínimos que devem ser tidos em consideração pelos Estados membros 
 O organismo notificado deve subscrever um seguro de responsabilidade civil.
 
 6 - O pessoal do organismo está sujeito ao segredo profissional (excepto em relação às autoridades portuguesas competentes) no que se refere a todas as informações que obtiver no exercício das suas funções no âmbito do presente diploma ou de qualquer disposição regulamentar que lhe dê aplicação.
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10

@@ -9,3 +9,5 @@
 4 - Caso o INTF verifique, no decurso do procedimento de reapreciação ou de acções de fiscalização, que as condições definidas no relatório de segurança não estão a ser cumpridas ou que não se mantêm preenchidos os requisitos da capacidade técnica e ou da cobertura da responsabilidade civil, determinará a suspensão da exploração da instalação até que se mostrem restabelecidas as condições ou preenchidos os requisitos em falta.
 
 5 - Serão mantidas nas instalações cópias do relatório de segurança, da declaração de conformidade das instalações, das declarações CE de conformidade, da documentação técnica relativa aos componentes de segurança e aos subsistemas referidos no anexo I e da documentação relativa a eventuais restrições de utilização.
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10

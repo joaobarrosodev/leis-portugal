@@ -143,3 +143,5 @@
 7.3.1 - Postos de condução e de trabalho - os elementos móveis normalmente acessíveis nas estações devem ser concebidos, realizados e utilizados por forma a evitar riscos ou, caso estes subsistam, devem ser dotados de dispositivos protectores, por forma a evitar quaisquer contactos directos susceptíveis de causar acidentes. Esses dispositivos não devem ser facilmente escamoteáveis nem tornados inoperantes.
 
 7.3.2 - Riscos de queda - os postos e áreas previstos para a realização de trabalhos ou outras intervenções, ainda que ocasionais, e os respectivos acessos devem ser concebidos e preparados por forma a evitar a queda das pessoas que neles devam trabalhar ou circular. Se tal não bastar, os postos de trabalho devem além disso dispor de pontos de fixação para equipamentos de protecção individual antiqueda.
+
+> Revogado pelo/a Artigo 34.º do/a [Decreto-Lei n.º 34/2020 - Diário da República n.º 132/2020, Série I de 2020-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/34-2020-137444365), em vigor a partir de 2020-07-10
