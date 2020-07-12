@@ -2,7 +2,7 @@
 
 Para efeitos do presente regulamento, entende‐se por:
 
-1) «Interveniente no mercado financeiro»: a) uma empresa de seguros que propõe um produto de investimento com base em seguros (IBIP); b) uma empresa de investimento que presta serviços de gestão de carteiras; c) uma instituição de realização de planos de pensões profissionais (IRPPP); d) um criador de um produto de pensão; e) um gestor de um fundo de investimento alternativo (GFIA); f) um prestador de produtos individuais de reforma pan‐europeus (PEPP); g) um gestor de um fundo de capital de risco qualificado registado nos termos do artigo 14.º do Regulamento (UE) n.º 345/2013; h) um gestor de um fundo de empreendedorismo social qualificado registado nos termos do artigo 15.º do Regulamento (UE) n.º 346/2013; i) uma sociedade gestora de um organismo de investimento coletivo em valores mobiliários («sociedade gestora de OICVM»); ou j) uma instituição de crédito que presta serviços de gestão de carteiras;
+1) «Interveniente no mercado financeiro»:
 
 a) uma empresa de seguros que propõe um produto de investimento com base em seguros (IBIP);
 
@@ -26,9 +26,9 @@ j) uma instituição de crédito que presta serviços de gestão de carteiras;
 
 2) «Empresa de seguros», uma empresa de seguros autorizada nos termos do artigo 18.º da Diretiva 2009/138/CE;
 
-3) «Produto de investimento com base em seguros» ou «IBIP»: a) um produto de investimento com base em seguros, na aceção do artigo 4.º, ponto 2, do Regulamento (UE) n.º 1286/2014 do Parlamento Europeu e do Conselho [([^19])](http://publications.europa.eu/resource/cellar/4f50e277-1a53-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#ntr19-L_2019317PT.01000101-E0019); ou b) um produto de seguros, que é proposto a um investidor profissional e prevê um prazo de vencimento ou um valor de resgate que está total ou parcialmente exposto, de forma direta ou indireta, a flutuações de mercado;
+3) «Produto de investimento com base em seguros» ou «IBIP»:
 
-a) um produto de investimento com base em seguros, na aceção do artigo 4.º, ponto 2, do Regulamento (UE) n.º 1286/2014 do Parlamento Europeu e do Conselho [([^19])](http://publications.europa.eu/resource/cellar/4f50e277-1a53-11ea-8c1f-01aa75ed71a1.0019.03/DOC_1#ntr19-L_2019317PT.01000101-E0019); ou
+a) um produto de investimento com base em seguros, na aceção do artigo 4.º, ponto 2, do Regulamento (UE) n.º 1286/2014 do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/55b6a4d3-c5ef-11ea-b3a4-01aa75ed71a1.0020.02/DOC_1#E0001)); ou
 
 b) um produto de seguros, que é proposto a um investidor profissional e prevê um prazo de vencimento ou um valor de resgate que está total ou parcialmente exposto, de forma direta ou indireta, a flutuações de mercado;
 
@@ -40,7 +40,7 @@ b) um produto de seguros, que é proposto a um investidor profissional e prevê 
 
 7) «Instituição de realização de planos de pensões profissionais» ou «IRPPP», uma instituição de realização de planos de pensões profissionais autorizada ou registada nos termos do artigo 9.º da Diretiva (UE) 2016/2341, exceto uma instituição em relação à qual um Estado‐Membro tenha optado por aplicar o artigo 5.º da referida diretiva ou uma instituição que gira planos de pensões que tenham, no seu conjunto, um número de participantes inferior a 15;
 
-8) «Produto de pensões»: a) um produto de pensões a que se refere o artigo 2.º, n.º 2, alínea e), do Regulamento (UE) n.º 1286/2014; ou b) um produto de pensões individual a que se refere o artigo 2.º, n.º 2, alínea g), do Regulamento (UE) n.º 1286/2014;
+8) «Produto de pensões»:
 
 a) um produto de pensões a que se refere o artigo 2.º, n.º 2, alínea e), do Regulamento (UE) n.º 1286/2014; ou
 
@@ -48,13 +48,13 @@ b) um produto de pensões individual a que se refere o artigo 2.º, n.º 2, alí
 
 9) «produto individual de reforma pan‐europeu» ou «PEPP», um produto a que se refere o artigo 2.º, ponto 2, do Regulamento (UE) 2019/1238;
 
-10) «Sociedade gestora de OICVM»: a) uma sociedade gestora na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE; ou b) uma sociedade de investimento autorizada nos termos da Diretiva 2009/65/CE que não tenha designado uma sociedade gestora autorizada nos termos dessa diretiva para a sua gestão;
+10) «Sociedade gestora de OICVM»:
 
 a) uma sociedade gestora na aceção do artigo 2.º, n.º 1, alínea b), da Diretiva 2009/65/CE; ou
 
 b) uma sociedade de investimento autorizada nos termos da Diretiva 2009/65/CE que não tenha designado uma sociedade gestora autorizada nos termos dessa diretiva para a sua gestão;
 
-11) «Consultor financeiro»: a) um mediador de seguros que presta aconselhamento em matéria de seguros no que se refere a IBIP; b) uma empresa de seguros que presta aconselhamento em matéria de seguros no que se refere a IBIP; c) uma instituição de crédito que presta serviços de consultoria para investimento; d) uma empresa de investimento que presta serviços de consultoria para investimento; e) um GFIA que presta serviços de consultoria para investimento nos termos do artigo 6.º, n.º 4, alínea b), subalínea i), da Diretiva 2011/61/UE; ou f) uma sociedade gestora de OICVM que presta serviços de consultoria para investimento nos termos do artigo 6.º, n.º 3, alínea b), subalínea i), da Diretiva 2009/65/CE;
+11) «Consultor financeiro»:
 
 a) um mediador de seguros que presta aconselhamento em matéria de seguros no que se refere a IBIP;
 
@@ -68,7 +68,7 @@ e) um GFIA que presta serviços de consultoria para investimento nos termos do a
 
 f) uma sociedade gestora de OICVM que presta serviços de consultoria para investimento nos termos do artigo 6.º, n.º 3, alínea b), subalínea i), da Diretiva 2009/65/CE;
 
-12) «Produto financeiro»: a) uma carteira gerida nos termos da alínea 6) do presente artigo; b) um fundo de investimento alternativo (FIA); c) um IBIP; d) um produto de pensões; e) um plano de pensões; f) um OICVM; ou g) um PEPP;
+12) «Produto financeiro»:
 
 a) uma carteira gerida nos termos da alínea 6) do presente artigo;
 
