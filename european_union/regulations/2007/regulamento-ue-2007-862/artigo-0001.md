@@ -6,4 +6,4 @@ a) A emigração e a imigração de e para os territórios dos Estados-Membros, 
 
 b) A nacionalidade e o país de nascimento dos indivíduos com residência habitual no território dos Estados-Membros;
 
-c) Os procedimentos administrativos e os processos judiciais nos Estados-Membros em matéria de imigração, de concessão de autorizações de residência, de nacionalidade, de asilo e de outras formas de protecção internacional e de prevenção da imigração ilegal.
+c) Os procedimentos administrativos e judiciários nos Estados-Membros em matéria de imigração, de concessão de autorizações de residência, de nacionalidade, de asilo e de outras formas de proteção internacional e de entrada e permanência ilegais e de afastamentos.

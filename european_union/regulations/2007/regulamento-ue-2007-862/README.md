@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-07-31 | Regulamento (CE) n.° 862/2007 do Parlamento Europeu e do Conselho, de 11 de Julho de 2007 |
 | 2007-08-20 | leis-portugal (ato por identificar) |
+| 2020-07-12 | REGULAMENTO (UE) 2020/851 |

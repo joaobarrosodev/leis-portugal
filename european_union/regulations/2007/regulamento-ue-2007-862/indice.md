@@ -16,13 +16,17 @@
 
 [Artigo 7.º — Estatísticas sobre afastamentos](artigo-0007.md)
 
-[Artigo 8.º — Desagregações suplementares](artigo-0008.md)
-
 [Artigo 9.º — Fontes e normas de qualidade](artigo-0009.md)
 
-[Artigo 10.º — Medidas de implementação](artigo-0010.md)
+[Artigo 9.º-A — Estudos-piloto](artigo-0009-a.md)
 
-[Artigo 11.º — Comité](artigo-0011.md)
+[Artigo 9.º-B — Financiamento](artigo-0009-b.md)
+
+[Artigo 10. — Atos de execução para especificar as desagregações](artigo-0010.md)
+
+[Artigo 11. — Procedimento de comité](artigo-0011.md)
+
+[Artigo 11.º-A — Derrogações](artigo-0011-a.md)
 
 [Artigo 12.º — Relatório](artigo-0012.md)
 
@@ -32,28 +36,20 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0001)) JO C 185 de 8.8.2006, p. 31.
+> ([^1^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0001)) JO L 16 de 23.1.2004, p. 44.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0002)) Parecer do Parlamento Europeu de 14 de Março de 2007 (ainda não publicado no Jornal Oficial) e decisão do Conselho de 12 de Junho de 2007.
+> ([^2^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0002)) JO L 337 de 20.12.2011, p. 9.
 
-> ([^3^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0003)) JO C 83 E de 2.4.2004, p. 94.
+> ([^3^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0003)) JO L 180 de 29.6.2013, p. 31.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0004)) JO L 39 de 14.2.1976, p. 1.
+> ([^4^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0004)) JO L 212 de 7.8.2001, p. 12.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0005)) JO L 52 de 22.2.1997, p. 1. Regulamento alterado pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^5^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0005)) JO L 77 de 23.3.2016, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0006)) JO L 184 de 17.7.1999, p. 23. Decisão alterada pela Decisão 2006/512/CE (JO L 200 de 22.7.2006, p. 11).
+> ([^6^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0006)) JO L 222 de 5.9.2003, p. 3.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0007)) JO L 181 de 28.6.1989, p. 47.
+> ([^7^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Regulamento (CE) n.º 223/2009 do Parlamento Europeu e do Conselho, de 11 de março de 2009, relativo às Estatísticas Europeias e que revoga o Regulamento (CE, Euratom) n.º 1101/2008 relativo à transmissão de informações abrangidas pelo segredo estatístico ao Serviço de Estatística das Comunidades Europeias, o Regulamento (CE) n.º 322/97 do Conselho relativo às estatísticas comunitárias e a Decisão 89/382/CEE, Euratom do Conselho que cria o Comité do Programa Estatístico das Comunidades Europeias (JO L 87 de 31.3.2009, p. 164).
 
-> ([^8^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0008)) JO L 16 de 23.1.2004, p. 44.
+> ([^8^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Regulamento (UE, Euratom) 2018/1046 do Parlamento Europeu e do Conselho, de 18 de julho de 2018, relativo às disposições financeiras aplicáveis ao orçamento geral da União, que altera os Regulamentos (UE) n.º 1296/2013, (UE) n.º 1301/2013, (UE) n.º 1303/2013, (UE) n.º 1304/2013, (UE) n.º 1309/2013, (UE) n.º 1316/2013, (UE) n.º 223/2014 e (UE) n.º 283/2014, e a Decisão n.º 541/2014/UE, e revoga o Regulamento (UE, Euratom) n.º 966/2012 (JO L 193 de 30.7.2018, p. 1).
 
-> ([^9^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0009)) JO L 304 de 30.9.2004, p. 12.
-
-> ([^10^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0010)) JO L 50 de 25.2.2003, p. 1.
-
-> ([^11^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0011)) JO L 212 de 7.8.2001, p. 12.
-
-> ([^12^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0012)) JO L 105 de 13.4.2006, p. 1.
-
-> ([^13^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#src.E0013)) JO L 222 de 5.9.2003, p. 3.
+> ([^9^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão (JO L 55 de 28.2.2011, p. 13).

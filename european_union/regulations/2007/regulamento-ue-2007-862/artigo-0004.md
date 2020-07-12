@@ -42,7 +42,7 @@ g) Indivíduos a quem tenha sido concedida autorização de residência num Esta
 
 Estas estatísticas devem ser desagregadas por idade, por sexo e por nacionalidade dos indivíduos em causa. Dizem respeito a períodos de referência de um ano civil e devem ser transmitidas à Comissão (Eurostat) no prazo de três meses a contar do final do ano de referência. O primeiro ano de referência é 2008.
 
-4. Os Estados-Membros devem transmitir à Comissão (Eurostat) as seguintes estatísticas relativas à aplicação do Regulamento (CE) n.º 343/2003 e do Regulamento (CE) n.º 1560/2003 da Comissão, de 2 de Setembro de 2003, relativo às modalidades de aplicação do Regulamento (CE) n.º 343/2003 ([^13^](http://publications.europa.eu/resource/cellar/a38fd1f4-9a34-4307-9a0b-018e46ed608e.0009.03/DOC_1#E0013)):
+4. Os Estados-Membros devem transmitir à Comissão (Eurostat) as seguintes estatísticas relativas à aplicação do Regulamento (CE) n.º 343/2003 e do Regulamento (CE) n.º 1560/2003 da Comissão, de 2 de Setembro de 2003, relativo às modalidades de aplicação do Regulamento (CE) n.º 343/2003 ([^6^](http://publications.europa.eu/resource/cellar/381963e2-c086-11ea-855a-01aa75ed71a1.0020.02/DOC_1#E0006)):
 
 a) O número de pedidos de tomada ou de retoma a cargo de requerentes de asilo;
 
