@@ -20,3 +20,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2017-07-18 | REGULAMENTO DE EXECUÇÃO (UE) 2017/1242 |
 | 2019-06-10 | REGULAMENTO DE EXECUÇÃO (UE) 2018/709 e mais 2 atos |
 | 2019-11-01 | REGULAMENTO DE EXECUÇÃO (UE) 2019/1804 |
+| 2020-07-13 | REGULAMENTO DE EXECUÇÃO (UE) 2020/1009 |
