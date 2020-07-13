@@ -1,0 +1,3 @@
+###### Artigo 2.º — Objetivos
+
+O incentivo extraordinário à normalização da atividade empresarial é parte integrante dos apoios ao emprego na retoma contemplados no Programa de Estabilização Económica e Social, aprovado pela Resolução do Conselho de Ministros n.º 41/2020, de 6 de junho, e tem como objetivo apoiar a manutenção do emprego e reduzir o risco de desemprego dos trabalhadores de entidades empregadoras afetadas por crise empresarial em consequência da pandemia causada pela doença COVID-19, através da atribuição de um apoio ao empregador na fase de regresso dos seus trabalhadores à prestação normal de trabalho e de normalização da atividade empresarial.
