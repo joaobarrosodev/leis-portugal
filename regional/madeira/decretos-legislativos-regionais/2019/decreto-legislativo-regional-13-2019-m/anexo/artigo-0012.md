@@ -1,9 +1,5 @@
 ###### Artigo 12.º — Funcionamento do conselho de administração
 
-1 - O conselho de administração reúne, pelo menos, semanalmente e, ainda, sempre que convocado pelo presidente ou por solicitação de dois dos seus membros ou do conselho fiscal.
+As regras de funcionamento do conselho de administração constam do regulamento interno do SESARAM, EPERAM.
 
-2 - As regras de funcionamento do conselho de administração são fixadas pelo próprio conselho e constam do regulamento interno do SESARAM, E. P. E.
-
-3 - O presidente do conselho de administração tem voto de qualidade.
-
-4 - Das reuniões do conselho de administração devem ser lavradas atas, a aprovar na reunião seguinte.
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 8/2020/M - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2020-137703606), em vigor a partir de 2020-07-14

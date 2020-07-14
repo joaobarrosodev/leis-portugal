@@ -1,8 +1,8 @@
 ###### Artigo 23.º — Comissões de apoio técnico
 
-1 - As comissões de apoio técnico são órgãos de caráter consultivo que têm por função colaborar com o conselho de administração, por sua iniciativa ou a pedido daquele, nas matérias da sua competência.
+1 - As comissões de apoio técnico são órgãos de caráter consultivo que têm por função colaborar com o conselho de administração, devendo a sua estrutura, composição e funcionamento constar do regulamento interno.
 
-2 - No SESARAM, E. P. E., são constituídas:
+2 - No SESARAM, EPERAM, são constituídas, sem prejuízo da criação de outras por deliberação do conselho de administração:
 
 a) A comissão de ética;
 
@@ -12,6 +12,10 @@ c) O grupo de coordenação local do Programa de Prevenção e Controlo de Infe�
 
 d) A comissão de farmácia e terapêutica.
 
-3 - Sem prejuízo do disposto no número anterior, podem ser criadas pelo conselho de administração outras comissões de apoio técnico que, nos termos da lei, da atividade do SESARAM, E. P. E., e da legis artis, se justifiquem, devendo a sua estrutura, composição e funcionamento constar do regulamento interno.
+e) A comissão de acompanhamento das listas de espera.
 
-4 - Compete ao conselho de administração, sob proposta do diretor clínico, a designação do presidente e dos membros das comissões de apoio técnico.
+3 - [Revogado.]
+
+4 - [Revogado.]
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 8/2020/M - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2020-137703606), em vigor a partir de 2020-07-14

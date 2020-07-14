@@ -14,7 +14,7 @@ d) Definir padrões de cuidados de enfermagem e indicadores de avaliação dos c
 
 e) Proceder à gestão geral dos serviços de enfermagem e elaborar propostas de admissão e de mobilidade dos enfermeiros;
 
-f) Promover e acompanhar o processo de avaliação do pessoal de enfermagem;
+f) Definir e coordenar o processo de avaliação de desempenho dos trabalhadores enfermeiros;
 
 g) Propor a criação de um sistema efetivo de classificação de utentes que permita determinar necessidades em cuidados de enfermagem e zelar pela sua manutenção, bem como a utilização do ratio de enfermeiro de família para afetação de recursos de enfermagem;
 
@@ -31,3 +31,5 @@ j) Assegurar uma gestão integrada, em articulação com a Direção Clínica, d
 5 - O enfermeiro-diretor será coadjuvado por adjuntos, em termos a definir em regulamento interno.
 
 6 - O enfermeiro-diretor pode delegar as competências a que se refere o n.º 2 nos seus adjuntos ou nos enfermeiros com competências de chefia dos serviços de enfermagem, com faculdade de subdelegação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 8/2020/M - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2020-137703606), em vigor a partir de 2020-07-14

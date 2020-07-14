@@ -96,7 +96,7 @@
 
 [Artigo 30.º — Património](anexo/artigo-0030.md)
 
-[Artigo 31.º — Aquisição de bens e serviços](anexo/artigo-0031.md)
+[Artigo 31.º — Contratação Pública](anexo/artigo-0031.md)
 
 ### Capítulo IV — Do pessoal
 
@@ -113,3 +113,7 @@
 [Artigo 36.º — Regime experimental](anexo/artigo-0036.md)
 
 [Artigo 37.º — Pessoal em regime de direito público](anexo/artigo-0037.md)
+
+[Artigo 38.º — Manutenção de vínculo em funções públicas](anexo/artigo-0038.md)
+
+[Artigo 39.º — Centros de responsabilidade integrada](anexo/artigo-0039.md)

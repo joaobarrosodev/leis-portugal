@@ -1,6 +1,6 @@
 ###### Artigo 29.º — Receitas
 
-São receitas do SESARAM, E. P. E.:
+São receitas do SESARAM, EPERAM:
 
 a) As dotações do Orçamento da Região Autónoma da Madeira incluídas nos contratos-programa;
 
@@ -14,4 +14,8 @@ e) O produto da alienação de bens próprios e da constituição de direitos so
 
 f) As doações, heranças ou legados;
 
-g) Quaisquer outros rendimentos ou valores que resultem da sua atividade ou que por lei ou contrato devam pertencer-lhe.
+g) Rendas e rendimentos advenientes da exploração de bens imóveis sob a gestão do SESARAM, EPERAM;
+
+h) Quaisquer outros rendimentos ou valores que resultem da sua atividade ou que por lei ou contrato devam pertencer-lhe.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 8/2020/M - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2020-137703606), em vigor a partir de 2020-07-14

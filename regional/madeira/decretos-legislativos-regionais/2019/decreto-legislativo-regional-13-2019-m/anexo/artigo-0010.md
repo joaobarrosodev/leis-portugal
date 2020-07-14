@@ -42,6 +42,14 @@ s) Promover a cobrança de dívidas pelas instituições e serviços integrados 
 
 t) Tomar as providências necessárias à conservação do património afeto ao desenvolvimento da sua atividade e autorizar as despesas inerentes, previstas no plano de investimentos.
 
+u) Nomear assessores para o exercício de funções técnicas ou científicas;
+
+v) Designar o técnico superior diretor de entre os técnicos superiores de diagnóstico e terapêutica que trabalhem no SESARAM, EPERAM;
+
+w) Convocar o diretor clínico e o enfermeiro-diretor a participar nas reuniões do conselho de administração, sempre que se justifique.
+
 2 - Sem prejuízo do disposto no número anterior e em normas especiais, o conselho de administração detém, ainda, as competências legalmente atribuídas aos titulares dos cargos de direção superior do 1.º grau da administração regional autónoma, relativamente aos trabalhadores em regime de contrato de trabalho em funções públicas.
 
-3 - O conselho de administração pode delegar as suas competências nos seus membros ou demais pessoal de direção e chefia, com exceção das previstas nas alíneas a) a j) do n.º 1, definindo em ata os limites e condições do seu exercício, sem prejuízo do direito de avocação.
+3 - O conselho de administração pode delegar as suas competências nos seus membros ou demais pessoal de direção e chefia, com exceção das previstas nas alíneas a) a j), u) e v) do n.º 1, definindo em ata os limites e condições do seu exercício, sem prejuízo do direito de avocação.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto Legislativo Regional n.º 8/2020/M - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/8-2020-137703606), em vigor a partir de 2020-07-14
