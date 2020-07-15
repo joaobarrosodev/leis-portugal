@@ -97,3 +97,5 @@ b) A sinalização junto das forças e serviços de segurança, bem como da pol�
 15 - Revogar a Resolução do Conselho de Ministros n.º 51-A/2020, de 26 de junho.
 
 16 - Determinar que a presente resolução produz efeitos a partir das 00:00 h do dia 15 de julho de 2020.
+
+> Retificado pelo/a [Declaração de Retificação n.º 25-A/2020 - Diário da República n.º 136/2020, 1º Suplemento, Série I de 2020-07-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-a-2020-138054861), em vigor a partir de 2020-07-15
