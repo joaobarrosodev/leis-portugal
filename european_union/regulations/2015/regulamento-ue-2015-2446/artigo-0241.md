@@ -1,4 +1,8 @@
-###### Artigo 241.º — Elementos a incluir na declaração aduaneira para efeitos de aperfeiçoamento ativo
+###### Artigo 241.º
+
+Elementos a incluir na declaração aduaneira para efeitos de aperfeiçoamento ativo
+
+(Artigo 6.º, n.º 2, do Código)
 
 1. Sempre que as mercadorias sujeitas ao regime de aperfeiçoamento ativo ou os produtos transformados resultantes forem posteriormente sujeitos a um regime aduaneiro que permita o apuramento do aperfeiçoamento ativo em conformidade com o artigo 215.º, n.º 1, do Código, a declaração aduaneira para o regime aduaneiro subsequente que não seja através de livrete ATA/CPD deve conter a menção «AA», bem como o correspondente número de autorização ou número INF.
 

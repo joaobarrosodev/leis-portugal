@@ -1,6 +1,10 @@
-###### Artigo 16.º — Suspensão de uma decisão
+###### Artigo 16.º
 
-1. A autoridade aduaneira competente para tomar a decisão deve suspender a decisão em vez de a anular, revogar ou alterar em conformidade com o artigo 23.º, n.º 3, e com os artigos 27.º e 28.º do Código se:
+Suspensão de uma decisão
+
+(Artigo 23.º, n.º 4, alínea b), do Código)
+
+1. A autoridade aduaneira competente para tomar a decisão deve suspender a decisão em vez de a anular, revogar ou alterar em conformidade com o [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) artigo 23.º, n.º 3, o artigo 27.º ou o artigo 28.º do Código**◄** se:
 
 a) A autoridade aduaneira considerar que podem existir motivos suficientes para anular, revogar ou alterar a decisão, mas ainda não dispuser de todos os elementos necessários para decidir sobre a anulação, revogação ou alteração;
 

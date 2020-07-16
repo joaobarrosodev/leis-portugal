@@ -1,4 +1,8 @@
-###### Artigo 225.º — Suportes de som, de imagens ou de informação e material publicitário
+###### Artigo 225.º
+
+Suportes de som, de imagens ou de informação e material publicitário
+
+(Artigo 250.º, n.º 2, alínea d), do Código)
 
 A franquia total de direitos de importação é concedida às seguintes mercadorias:
 

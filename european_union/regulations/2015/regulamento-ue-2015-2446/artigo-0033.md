@@ -1,4 +1,8 @@
-###### Artigo 33.º — Operações de complemento de fabrico ou de transformação que não sejam economicamente justificadas
+###### Artigo 33.º
+
+Operações de complemento de fabrico ou de transformação que não sejam economicamente justificadas
+
+(Artigo 60.º, n.º 2, do Código)
 
 Uma operação de complemento de fabrico ou de transformação realizada noutro país ou território deve ser considerada economicamente não justificada se for estabelecido com base nos dados disponíveis que o objetivo dessa operação era evitar a aplicação das medidas previstas no artigo 59.º do Código.
 

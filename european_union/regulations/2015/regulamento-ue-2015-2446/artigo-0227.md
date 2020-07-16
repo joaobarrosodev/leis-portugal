@@ -1,4 +1,8 @@
-###### Artigo 227.º — Material didático e equipamento científico
+###### Artigo 227.º
+
+Material didático e equipamento científico
+
+(Artigo 250.º, n.º 2, alínea d), do Código)
 
 A franquia total de direitos de importação é concedida ao material didático e equipamento científico, quando estejam preenchidas as seguintes condições:
 
@@ -9,3 +13,5 @@ b) For importado por estabelecimentos científicos, de ensino ou de formação p
 c) For importado em quantidades razoáveis tendo em conta o seu destino;
 
 d) Não for utilizado para fins meramente comerciais.
+
+O requerente e o titular do regime podem estar estabelecidos no território aduaneiro da União.

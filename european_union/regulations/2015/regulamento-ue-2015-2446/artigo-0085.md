@@ -1,4 +1,8 @@
-###### Artigo 85.º — Desoneração das obrigações da entidade garante no âmbito do regime de trânsito da União
+###### Artigo 85.º
+
+Desoneração das obrigações da entidade garante no âmbito do regime de trânsito da União
+
+(Artigo 6.º, n.º 2, artigo 6.º, n.º 3, alínea a), e artigo 98.º do Código)
 
 1. Se o regime de trânsito da União não for apurado, as autoridades aduaneiras do Estado-Membro de partida devem, no prazo de nove meses a contar da data-limite fixada para a apresentação das mercadorias na estância aduaneira de destino, notificar a entidade garante do não apuramento do regime.
 

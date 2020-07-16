@@ -1,4 +1,8 @@
-###### Artigo 179.º — Circulação de mercadorias entre diferentes locais no território aduaneiro da União
+###### Artigo 179.º
+
+Circulação de mercadorias entre diferentes locais no território aduaneiro da União
+
+(Artigo 219.º do Código)
 
 1. A circulação de mercadorias sujeitas ao regime de aperfeiçoamento ativo, de importação temporária ou de destino especial pode ter lugar entre diferentes locais no território aduaneiro da União sem formalidades aduaneiras para além das estabelecidas no artigo 178.º, n.º 1, alínea e).
 

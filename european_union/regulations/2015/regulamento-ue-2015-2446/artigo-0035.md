@@ -1,4 +1,8 @@
-###### Artigo 35.º — Acessórios, peças sobressalentes ou ferramentas
+###### Artigo 35.º
+
+Acessórios, peças sobressalentes ou ferramentas
+
+(Artigo 60.º do código)
 
 1. Os acessórios, as peças sobresselentes e as ferramentas entregues com qualquer das mercadorias enumeradas nas secções XVI, XVII e XVIII da Nomenclatura Combinada e que façam parte do seu equipamento normal são considerados como tendo a mesma origem que as mercadorias.
 

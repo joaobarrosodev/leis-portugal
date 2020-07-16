@@ -1,4 +1,8 @@
-###### Artigo 148.º — Anulação de uma declaração aduaneira após a autorização de saída das mercadorias
+###### Artigo 148.º
+
+Anulação de uma declaração aduaneira após a autorização de saída das mercadorias
+
+(Artigo 174.º, n.º 2, do Código)
 
 1. Quando se verificar que as mercadorias foram erradamente declaradas para um regime aduaneiro relativamente ao qual é constituída uma dívida aduaneira na importação em vez de terem sido declaradas para outro regime aduaneiro, a declaração aduaneira deve ser anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
 
@@ -20,7 +24,7 @@ c) A mesma estância aduaneira for competente no que respeita às mercadorias de
 
 d) As mercadorias devem ser declaradas para o mesmo regime aduaneiro que as erradamente declaradas.
 
-3. Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho [([^16])](http://publications.europa.eu/resource/cellar/c73754bc-ae35-11e5-b528-01aa75ed71a1.0018.03/DOC_1#ntr16-L_2015343PT.01000101-E0016), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
+3. Quando as mercadorias que foram vendidas ao abrigo de um contrato à distância, conforme definido no artigo 2.º, n.º 7, da Diretiva 2011/83/UE do Parlamento Europeu e do Conselho ([^13^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0013)), tenham sido introduzidas em livre prática e sejam objeto de retorno, a declaração aduaneira é anulada após a autorização de saída das mercadorias, mediante pedido fundamentado do declarante, se estiverem preenchidas as seguintes condições:
 
 a) O pedido for apresentado no prazo de 90 dias a contar data de aceitação da declaração aduaneira;
 
@@ -30,7 +34,7 @@ b) As mercadorias tenham sido exportadas com vista ao seu retorno para o endere�
 
 a) Quando tiver sido autorizada a saída para exportação, reexportação ou aperfeiçoamento passivo das mercadorias e estas não deixarem o território aduaneiro da União;
 
-b) Quando as mercadorias UE tiverem sido erradamente declaradas para um regime aduaneiro aplicável às mercadorias não-UE e o seu estatuto aduaneiro de mercadorias UE tiver sido posteriormente comprovado através de um documento T2L, T2LF ou de um manifesto de mercadorias aduaneiras;
+b) Quando as mercadorias UE tiverem sido erradamente declaradas para um regime aduaneiro aplicável às mercadorias não-UE e o seu estatuto aduaneiro de mercadorias UE tiver sido posteriormente comprovado através de um documento T2L, T2LF ou de um [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) manifesto aduaneiro das mercadorias**◄**;
 
 c) Quando as mercadorias tiverem sido erradamente declaradas ao abrigo de mais do que uma declaração aduaneira;
 
@@ -48,4 +52,4 @@ c) O declarante apresente na estância aduaneira de exportação a prova de que 
 
 d) O declarante cumpra quaisquer outras obrigações a que esteja vinculado no que respeita às mercadorias;
 
-e) Quaisquer adaptações efetuadas num certificado de exportação apresentado em apoio da declaração aduaneira sejam anuladas.
+e) [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) Quaisquer imputações**◄** efetuadas num certificado de exportação apresentado em apoio da declaração aduaneira sejam anuladas.

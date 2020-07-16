@@ -1,4 +1,8 @@
-###### Artigo 58.º — Separação de contas das existências de matérias dos exportadores da União
+###### Artigo 58.º
+
+Separação de contas das existências de matérias dos exportadores da União
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Caso sejam utilizadas matérias fungíveis originárias e não originárias nas operações de complemento fabrico ou de transformação de um produto, as autoridades aduaneiras dos Estados-Membros podem, mediante pedido escrito dos operadores económicos estabelecidos no território aduaneiro da União, autorizar a aplicação do método dito de «separação de contas» para a gestão dessas matérias na União, para efeitos de subsequente exportação para um país beneficiário no quadro da acumulação bilateral, sem manter as matérias em existências separadas.
 

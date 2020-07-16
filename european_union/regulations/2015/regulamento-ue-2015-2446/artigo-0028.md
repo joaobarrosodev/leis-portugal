@@ -1,4 +1,8 @@
-###### Artigo 28.º — Prazo para tomar decisões
+###### Artigo 28.º
+
+Prazo para tomar decisões
+
+(Artigo 22.º, n.º 3, do Código)
 
 1. O prazo para tomar a decisão a que se refere o artigo 22.º, n.º 3, primeiro parágrafo, do Código pode ser prorrogado por um período máximo de 60 dias.
 

@@ -1,4 +1,8 @@
-###### Artigo 63.º — Unidade de qualificação
+###### Artigo 63.º
+
+Unidade de qualificação
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. A unidade de qualificação para a aplicação das disposições da presente subsecção é o produto específico considerado como unidade básica para a determinação da classificação através da nomenclatura do Sistema Harmonizado.
 

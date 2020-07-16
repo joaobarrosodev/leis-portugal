@@ -1,4 +1,8 @@
-###### Artigo 176.º — Intercâmbio de informações normalizado e obrigações do titular de uma autorização de utilização de um regime de aperfeiçoamento
+###### Artigo 176.º
+
+Intercâmbio de informações normalizado e obrigações do titular de uma autorização de utilização de um regime de aperfeiçoamento
+
+(Artigo 211.º, n.º 1, do Código)
 
 1. As autorizações para utilização do regime de aperfeiçoamento ativo EX/IM ou de aperfeiçoamento passivo EX/IM que envolvam um ou mais do que um Estado-Membro e as autorizações de utilização do regime de aperfeiçoamento ativo IM/EX ou de aperfeiçoamento passivo IM/EX que envolvam mais do que um Estado-Membro devem estabelecer as seguintes obrigações:
 
@@ -6,7 +10,7 @@ a) Utilização do intercâmbio de informações normalizado (INF) a que se refe
 
 b) O titular da autorização deve facultar à estância aduaneira de controlo as informações referidas na secção A do anexo 71-05;
 
-c) aquando da sua apresentação, as seguintes declarações ou notificações devem remeter para o número INF em causa: i) declaração aduaneira para aperfeiçoamento ativo; ii) declaração de exportação para aperfeiçoamento ativo EX/IM ou aperfeiçoamento passivo; iii) declarações aduaneiras para introdução em livre prática após aperfeiçoamento passivo; iv) declarações aduaneiras para apuramento do regime de aperfeiçoamento; v) declarações de reexportação ou notificações de reexportação.
+c) aquando da sua apresentação, as seguintes declarações ou notificações devem remeter para o número INF em causa:
 
 i) declaração aduaneira para aperfeiçoamento ativo;
 

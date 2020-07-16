@@ -1,14 +1,18 @@
-###### Artigo 5.º — Operadores económicos não estabelecido no território aduaneiro da União
+###### Artigo 5.º
+
+Operadores económicos não estabelecido no território aduaneiro da União
+
+(Artigo 22.º, n.º 2, e artigo 9.º, n.º 2, do Código)
 
 1. Um operador económico não estabelecido no território aduaneiro da União deve registar-se antes de:
 
-a) Apresentar no território aduaneiro da União uma declaração aduaneira que não seja: i) uma declaração aduaneira na aceção dos artigos 135.º a 144.º; ii) uma declaração aduaneira para sujeição de mercadorias ao regime de importação temporária ou uma declaração de reexportação para apuramento desse regime; iii) uma declaração aduaneira efetuada ao abrigo da Convenção relativa a um regime de trânsito comum [([^11])](http://publications.europa.eu/resource/cellar/c73754bc-ae35-11e5-b528-01aa75ed71a1.0018.03/DOC_1#ntr11-L_2015343PT.01000101-E0011) por um operador económico estabelecido num país de trânsito comum; iv) uma declaração aduaneira efetuada ao abrigo do regime de trânsito da União por um operador económico estabelecido em Andorra ou em São Marinho;
+a) Apresentar no território aduaneiro da União uma declaração aduaneira que não seja:
 
 i) uma declaração aduaneira na aceção dos artigos 135.º a 144.º;
 
 ii) uma declaração aduaneira para sujeição de mercadorias ao regime de importação temporária ou uma declaração de reexportação para apuramento desse regime;
 
-iii) uma declaração aduaneira efetuada ao abrigo da Convenção relativa a um regime de trânsito comum [([^11])](http://publications.europa.eu/resource/cellar/c73754bc-ae35-11e5-b528-01aa75ed71a1.0018.03/DOC_1#ntr11-L_2015343PT.01000101-E0011) por um operador económico estabelecido num país de trânsito comum;
+iii) uma declaração aduaneira efetuada ao abrigo da Convenção relativa a um regime de trânsito comum ([^5^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0005)) por um operador económico estabelecido num país de trânsito comum;
 
 iv) uma declaração aduaneira efetuada ao abrigo do regime de trânsito da União por um operador económico estabelecido em Andorra ou em São Marinho;
 
@@ -18,7 +22,9 @@ c) Apresentar uma declaração de depósito temporário no território aduaneiro
 
 d) Agir como um transportador para efeitos de transporte marítimo, por via navegável interior ou transporte aéreo;
 
-e) Agir como um transportador ligado ao sistema aduaneiro e pretender receber as notificações previstas na legislação aduaneira no que diz respeito à apresentação ou à alteração da declaração sumária de entrada.
+e) Agir como um transportador ligado ao sistema aduaneiro e pretender receber as notificações previstas na legislação aduaneira no que diz respeito à apresentação ou à alteração da declaração sumária de entrada;
+
+f) Solicitar o registo e a aprovação da prova do estatuto aduaneiro de mercadorias UE.
 
 2. Sem prejuízo do disposto no n.º 1, alínea a), subalínea ii), os operadores económicos não estabelecidos no território aduaneiro da União devem registar-se junto das autoridades aduaneiras antes de apresentarem uma declaração aduaneira para sujeição de mercadorias ao regime de importação temporária ou uma declaração de reexportação para apuramento deste regime quando for exigido o registo para a utilização do sistema de gestão comum de garantia.
 

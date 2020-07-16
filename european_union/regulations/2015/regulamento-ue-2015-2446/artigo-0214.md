@@ -1,4 +1,8 @@
-###### Artigo 214.º — Condições para a concessão da franquia total de direitos de importação às pessoas estabelecidas no território aduaneiro da União
+###### Artigo 214.º
+
+Condições para a concessão da franquia total de direitos de importação às pessoas estabelecidas no território aduaneiro da União
+
+(Artigo 250.º, n.º 2, alínea d), do Código)
 
 As pessoas estabelecidas no território aduaneiro da União beneficiam da franquia total de direitos de importação quando esteja preenchida qualquer das seguintes condições:
 

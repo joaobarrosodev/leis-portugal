@@ -1,4 +1,8 @@
-###### Artigo 103.º — Incumprimentos sem qualquer efeito significativo sobre o correto funcionamento de um regime aduaneiro
+###### Artigo 103.º
+
+Incumprimentos sem qualquer efeito significativo sobre o correto funcionamento de um regime aduaneiro
+
+(Artigo 124.º, n.º 1, alínea h), subalínea i), do Código)
 
 As situações seguintes são consideradas incumprimentos sem qualquer efeito significativo sobre o correto funcionamento do regime aduaneiro:
 

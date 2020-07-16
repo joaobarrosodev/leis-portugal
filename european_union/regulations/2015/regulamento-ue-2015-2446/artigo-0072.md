@@ -1,4 +1,8 @@
-###### Artigo 72.º — Cálculo do montante dos direitos de importação aplicáveis aos produtos transformados resultantes do aperfeiçoamento ativo
+###### Artigo 72.º
+
+Cálculo do montante dos direitos de importação aplicáveis aos produtos transformados resultantes do aperfeiçoamento ativo
+
+(Artigo 86.º, n.º 3, do Código)
 
 1. A fim de determinar o montante dos direitos de importação a cobrar sobre os produtos transformados em conformidade com o artigo 86.º, n.º 3, do Código, a quantidade das mercadorias sujeitas ao regime de aperfeiçoamento ativo consideradas presentes nos produtos transformados relativamente aos quais seja constituída uma dívida aduaneira é determinada em conformidade com os n.^os^ 2 a 6.
 

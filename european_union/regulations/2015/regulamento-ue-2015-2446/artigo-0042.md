@@ -1,4 +1,8 @@
-###### Artigo 42.º — Princípio da territorialidade
+###### Artigo 42.º
+
+Princípio da territorialidade
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. As condições estabelecidas na presente subsecção relativas à aquisição do caráter originário devem ser preenchidas no país beneficiário em causa.
 

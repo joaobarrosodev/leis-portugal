@@ -1,4 +1,8 @@
-###### Artigo 119.º — Presunção do estatuto aduaneiro
+###### Artigo 119.º
+
+Presunção do estatuto aduaneiro
+
+(Artigo 153.º, n.º 1, e artigo 155.º, n.º 2, do Código)
 
 1. A presunção do estatuto aduaneiro de mercadorias UE não é aplicável às seguintes mercadorias:
 
@@ -28,10 +32,10 @@ a) Mercadorias que tenham sido transportadas de um ponto para outro dentro do te
 
 b) Mercadorias que tenham sido transportadas de um ponto para outro dentro do território aduaneiro da União através de um território situado fora do território aduaneiro da União sem serem transbordadas, ao abrigo de um título de transporte único emitido num Estado-Membro;
 
-c) Mercadorias que tenham sido transportadas de um ponto para outro dentro do território aduaneiro da União através de um território situado fora do território aduaneiro da União e transbordadas fora do território aduaneiro da União para um meio de transporte diferente daquele a bordo do qual tinham sido inicialmente carregadas com um novo título de transporte, emitido para o transporte a partir do território situado fora do território aduaneiro da União, desde que o novo título seja acompanhado de uma cópia do título de transporte único;
+c) Mercadorias que tenham sido transportadas de um ponto para outro dentro do território aduaneiro da União através de um território situado fora do território aduaneiro da União e transbordadas fora do território aduaneiro da União para um meio de transporte diferente daquele a bordo do qual tinham sido inicialmente carregadas com um novo título de transporte, emitido para o transporte a partir do território situado fora do território aduaneiro da União, desde que o novo título seja acompanhado de uma cópia do título [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) de transporte único original;**◄**
 
 d) Veículos rodoviários a motor matriculados num Estado-Membro que tenham deixado temporariamente o território aduaneiro da União e tenham sido reintroduzidos nesse território;
 
-e) Embalagens, paletes e outros equipamentos similares, à exceção dos recipientes, pertencentes a uma pessoa estabelecida no território aduaneiro da União utilizados para o transporte de mercadorias que tenham deixado temporariamente o território aduaneiro da União e forem reintroduzidos nesse território;
+e) Embalagens, paletes e outros equipamentos similares, [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) à exceção dos contentores,**◄** pertencentes a uma pessoa estabelecida no território aduaneiro da União utilizados para o transporte de mercadorias que tenham deixado temporariamente o território aduaneiro da União e forem reintroduzidos nesse território;
 
 f) Mercadorias em bagagens transportadas por um passageiro que não se destinem a fins comerciais que tenham deixado temporariamente o território aduaneiro da União e forem reintroduzidas nesse território.

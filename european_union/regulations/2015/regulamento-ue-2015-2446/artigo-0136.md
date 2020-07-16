@@ -1,8 +1,12 @@
-###### Artigo 136.º — Declaração aduaneira verbal de importação temporária e de reexportação
+###### Artigo 136.º
+
+Declaração aduaneira verbal de importação temporária e de reexportação
+
+(Artigo 158.º, n.º 2, do Código)
 
 1. Podem ser objeto de uma declaração aduaneira de importação temporária verbal as seguintes mercadorias:
 
-a) Paletes, contentores e meios de transporte, e peças sobressalentes, acessórios e equipamentos para tais paletes, contentores e meios de transporte, tal como referido nos artigos 208.º a 213.º;
+a) Paletes, contentores e meios de transporte, bem como peças sobressalentes, acessórios e equipamentos para essas paletes, contentores e meios de transporte, conforme referido nos artigos 208.º a 216.º;
 
 b) Objetos de uso pessoal e mercadorias importadas para fins desportivos referidos no artigo 219.º;
 

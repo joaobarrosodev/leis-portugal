@@ -1,4 +1,8 @@
-###### Artigo 44.º — Produtos inteiramente obtidos
+###### Artigo 44.º
+
+Produtos inteiramente obtidos
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. São considerados inteiramente obtidos num país beneficiário os seguintes produtos:
 
@@ -34,11 +38,11 @@ a) Que se encontrem registados no país beneficiário ou num Estado-Membro;
 
 b) Que arvorem o pavilhão do país beneficiário ou de um Estado-Membro;
 
-c) Que satisfaçam uma das seguintes condições: i) serem propriedade, pelo menos em 50 %, de nacionais do país beneficiário ou de Estados-Membros, ou ii) serem propriedade de empresas: — que tenham a sua sede social e o seu principal local de atividade no país beneficiário ou em Estados-Membros, e — que sejam propriedade, pelo menos em 50 %, quer do país beneficiário ou de Estados-Membros, quer de entidades públicas ou de nacionais do país beneficiário ou de Estados-Membros.
+c) Que satisfaçam uma das seguintes condições:
 
 i) serem propriedade, pelo menos em 50 %, de nacionais do país beneficiário ou de Estados-Membros, ou
 
-ii) serem propriedade de empresas: — que tenham a sua sede social e o seu principal local de atividade no país beneficiário ou em Estados-Membros, e — que sejam propriedade, pelo menos em 50 %, quer do país beneficiário ou de Estados-Membros, quer de entidades públicas ou de nacionais do país beneficiário ou de Estados-Membros.
+ii) serem propriedade de empresas:
 
 — que tenham a sua sede social e o seu principal local de atividade no país beneficiário ou em Estados-Membros, e
 

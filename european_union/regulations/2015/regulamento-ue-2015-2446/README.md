@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2015-12-29 | Regulamento Delegado (UE) 2015/2446 da Comissão de 28 de julho de 2015 |
+| 2020-07-16 | REGULAMENTO DELEGADO (UE) 2016/341 e mais 6 atos |

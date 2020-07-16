@@ -1,4 +1,8 @@
-###### Artigo 15.º — Reavaliação de uma decisão
+###### Artigo 15.º
+
+Reavaliação de uma decisão
+
+(Artigo 23.º, n.º 4, alínea a), do Código)
 
 1. A autoridade aduaneira competente para tomar a decisão deve reavaliar uma decisão nos seguintes casos:
 

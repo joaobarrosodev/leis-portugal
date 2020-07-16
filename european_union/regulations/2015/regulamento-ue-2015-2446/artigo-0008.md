@@ -1,4 +1,8 @@
-###### Artigo 8.º — Prazo para exercer o direito a ser ouvido
+###### Artigo 8.º
+
+Prazo para exercer o direito a ser ouvido
+
+(Artigo 22.º, n.º 6, do Código)
 
 1. O prazo durante o qual o requerente pode apresentar o seu ponto de vista antes de ser tomada qualquer decisão suscetível de ter consequências adversas para ele é de 30 dias.
 

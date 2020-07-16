@@ -1,4 +1,8 @@
-###### Artigo 81.º — Casos em que não é exigida qualquer garantia para as mercadorias sujeitas ao regime de importação temporária
+###### Artigo 81.º
+
+Casos em que não é exigida qualquer garantia para as mercadorias sujeitas ao regime de importação temporária
+
+(Artigo 89.º, n.º 8, alínea c), do Código)
 
 A sujeição das mercadorias ao regime de importação temporária não está subordinada à prestação de uma garantia, nos seguintes casos:
 

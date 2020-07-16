@@ -1,8 +1,12 @@
-###### Artigo 212.º — Condições para a concessão de franquia total de direitos de importação em relação a meios de transporte
+###### Artigo 212.º
+
+Condições para a concessão de franquia total de direitos de importação em relação a meios de transporte
+
+(Artigo 250.º, n.º 2, alínea d), do Código)
 
 1. Para efeitos do presente artigo, os meios de transporte compreendem as peças sobressalentes, os acessórios e os equipamentos normais que acompanham os meios de transporte.
 
-2. Quando os meios de transporte forem declarados verbalmente para importação temporária em conformidade com o artigo 136.º, n.º 1, ou por qualquer outro ato em conformidade com o artigo 139.º, n.º 1, a autorização é concedida à pessoa que exerce um controlo físico sobre as mercadorias no momento da autorização de saída das mercadorias para o regime de importação temporária, salvo se essa pessoa atuar em nome de outra pessoa. Nesse caso, a autorização é concedida a esta última.
+2. Quando os meios de transporte forem declarados verbalmente para importação temporária em conformidade com o artigo 136.º, n.º 1, ou por qualquer outro ato em conformidade com o artigo 139.º, n.º 1, em conjugação com o artigo 141.º, n.º 1, a autorização para importação temporária é concedida à pessoa que exerce um controlo físico sobre as mercadorias no momento da autorização de saída das mercadorias para o regime de importação temporária, salvo se essa pessoa atuar por conta de outra pessoa. Nesse caso, a autorização é concedida a esta última pessoa.
 
 3. A franquia total de direitos de importação é concedida aos meios de transporte rodoviário, ferroviário e aos afetos à navegação aérea, marítima e fluvial, desde que:
 

@@ -1,4 +1,8 @@
-###### Artigo 149.º — Condições para a concessão de autorizações para desalfandegamento centralizado
+###### Artigo 149.º
+
+Condições para a concessão de autorizações para desalfandegamento centralizado
+
+(Artigo 179.º, n.º 1, do Código)
 
 1. Para que o desalfandegamento centralizado seja autorizado em conformidade com o artigo 179.º do Código, os pedidos de desalfandegamento centralizado devem dizer respeito a uma das seguintes situações:
 

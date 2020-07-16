@@ -1,4 +1,8 @@
-###### Artigo 89.º — Suspensão do prazo de pagamento em caso de pedido de dispensa de pagamento
+###### Artigo 89.º
+
+Suspensão do prazo de pagamento em caso de pedido de dispensa de pagamento
+
+(Artigo 108.º, n.º 3, alínea a), do Código)
 
 1. As autoridades aduaneiras devem suspender o prazo de pagamento do montante dos direitos de importação ou de exportação correspondente a uma dívida aduaneira até terem tomado uma decisão sobre o pedido de dispensa de pagamento, desde que estejam preenchidas as seguintes condições:
 

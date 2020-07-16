@@ -1,4 +1,8 @@
-###### Artigo 41.º — Princípios gerais
+###### Artigo 41.º
+
+Princípios gerais
+
+(Artigo 64.º, n.º 3, do Código)
 
 Consideram-se produtos originários de um país beneficiário:
 

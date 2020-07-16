@@ -1,4 +1,8 @@
-###### Artigo 226.º — Equipamento profissional
+###### Artigo 226.º
+
+Equipamento profissional
+
+(Artigo 250.º, n.º 2, alínea d), do Código)
 
 1. A franquia total de direitos de importação é concedida ao equipamento profissional que preencha as seguintes condições:
 

@@ -1,4 +1,8 @@
-###### Artigo 67.º — Elementos neutros
+###### Artigo 67.º
+
+Elementos neutros
+
+(Artigo 64.º, n.º 3, do Código)
 
 A fim de determinar se um produto é originário, não é necessário determinar a origem dos seguintes elementos eventualmente utilizados no fabrico do referido produto:
 

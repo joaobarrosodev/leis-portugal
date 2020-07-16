@@ -1,4 +1,8 @@
-###### Artigo 86.º — Pedido de pagamento a uma associação garante relativamente a mercadorias cobertas pelo livrete ATA e notificação de não apuramento de livretes CPD a uma associação garante ao abrigo do regime da Convenção ATA ou da Convenção de Istambul
+###### Artigo 86.º
+
+Pedido de pagamento a uma associação garante relativamente a mercadorias cobertas pelo livrete ATA e notificação de não apuramento de livretes CPD a uma associação garante ao abrigo do regime da Convenção ATA ou da Convenção de Istambul
+
+(Artigo 6.º, n.º 2, artigo 6.º, n.º 3, alínea a), e artigo 98.º do Código)
 
 1. Em caso de incumprimento de uma das obrigações decorrentes do livrete ATA ou do livrete CPD, as autoridades aduaneiras devem proceder à regularização dos títulos de importação temporária (pedido de pagamento a uma associação garante ou notificação de não quitação, respetivamente) em conformidade com os artigos 9.º, 10.º e 11.º do anexo A da Convenção de Istambul ou, se for caso disso, em conformidade com os artigos 7.º, 8.º e 9.º da Convenção ATA.
 

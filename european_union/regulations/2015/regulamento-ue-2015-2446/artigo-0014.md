@@ -1,6 +1,10 @@
-###### Artigo 14.º — Data da produção de efeitos
+###### Artigo 14.º
 
-A presente decisão produz efeitos a partir de uma data diferente da data em que é recebida ou se considera ter sido recebida pelo requerente, nos seguintes casos:
+Data da produção de efeitos
+
+(Artigo 22.º, n.^os^ 4 e 5, do Código)
+
+A decisão produz efeitos a partir de uma data diferente da data em que é recebida ou se considera ter sido recebida pelo requerente, nos seguintes casos:
 
 a) Se for favorável ao requerente e este tiver solicitado uma data de efeito diferente, a decisão deve produzir efeitos a contar da data solicitada pelo requerente, desde que esta seja posterior à data em que o requerente recebe a decisão ou se presumir que a tenha recebido;
 

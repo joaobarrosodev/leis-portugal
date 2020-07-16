@@ -1,4 +1,8 @@
-###### Artigo 56.º — Acumulação alargada
+###### Artigo 56.º
+
+Acumulação alargada
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. A pedido das autoridades de qualquer país beneficiário, a Comissão pode conceder a acumulação alargada entre um país beneficiário e um país com o qual a União tenha celebrado um acordo de comércio livre, ao abrigo do artigo XXIV do Acordo Geral sobre Pautas Aduaneiras e Comércio (GATT) em vigor, desde que seja satisfeita cada uma das seguintes condições:
 

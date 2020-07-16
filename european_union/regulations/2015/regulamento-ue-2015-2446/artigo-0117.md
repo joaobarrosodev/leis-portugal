@@ -1,4 +1,8 @@
-###### Artigo 117.º — Venda a retalho
+###### Artigo 117.º
+
+Venda a retalho
+
+(Artigo 148.º, n.º 1, do Código)
 
 As autorizações para exploração de armazéns de depósito temporário a que se refere o artigo 148.º do Código são concedidas se estiverem preenchidas as seguintes condições:
 

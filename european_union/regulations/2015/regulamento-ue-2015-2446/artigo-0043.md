@@ -1,4 +1,8 @@
-###### Artigo 43.º — Não manipulação
+###### Artigo 43.º
+
+Não manipulação
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Os produtos declarados para introdução em livre prática na União devem ser os mesmos produtos que foram exportados do país beneficiário de onde são considerados originários. Não devem ter sido alterados, transformados de qualquer modo ou sujeitos a outras manipulações além das necessárias para assegurar a sua conservação em boas condições ou o aditamento ou aposição de marcas, rótulos, selos ou qualquer outra documentação, a fim de garantir a conformidade com os requisitos nacionais específicos aplicáveis na União, antes de serem declarados para introdução em livre prática.
 

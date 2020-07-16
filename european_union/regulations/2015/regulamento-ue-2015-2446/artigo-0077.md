@@ -1,4 +1,8 @@
-###### Artigo 77.º — Prazo para determinar o local de constituição da dívida aduaneira no âmbito do trânsito da União
+###### Artigo 77.º
+
+Prazo para determinar o local de constituição da dívida aduaneira [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) no âmbito do regime de trânsito da União**◄**
+
+(Artigo 87.º, n.º 2, do Código)
 
 No caso de mercadorias sujeitas ao regime de trânsito da União, o prazo a que se refere o artigo 87.º, n.º 2, do Código deve ser um dos seguintes:
 

@@ -1,4 +1,8 @@
-###### Artigo 31.º — Mercadorias inteiramente obtidas num único país ou território
+###### Artigo 31.º
+
+Mercadorias inteiramente obtidas num único país ou território
+
+(Artigo 60.º, n.º 1, do Código)
 
 As seguintes mercadorias consideram-se inteiramente obtidas num único país ou território:
 

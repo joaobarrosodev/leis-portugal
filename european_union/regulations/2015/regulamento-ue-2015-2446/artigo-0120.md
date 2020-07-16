@@ -1,4 +1,8 @@
-###### Artigo 120.º — Autorização para criar serviços de linha regular
+###### Artigo 120.º
+
+Autorização para criar serviços de linha regular
+
+(Artigo 155.º, n.º 2, do Código)
 
 1. A autoridade aduaneira competente para decidir pode conceder a uma companhia de navegação, para efeitos de serviços de linha regular, uma autorização que lhe permita transportar mercadorias UE de um ponto para outro dentro do território aduaneiro da União e, temporariamente, para fora desse território, sem alteração do seu estatuto aduaneiro de mercadorias UE.
 

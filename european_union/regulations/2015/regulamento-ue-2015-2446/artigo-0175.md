@@ -1,4 +1,8 @@
-###### Artigo 175.º — Relação de apuramento
+###### Artigo 175.º
+
+Relação de apuramento
+
+(Artigo 6.º, n.º 2 e n.º 3, alínea a), e artigo 211.º, n.º 1, do Código)
 
 1. As autorizações para utilização do regime de aperfeiçoamento ativo IM/EX, de aperfeiçoamento ativo EX/IM sem a utilização do intercâmbio de informações normalizado referido no artigo 176.º, ou de destino especial devem prever a obrigação de o titular da autorização apresentar a relação de apuramento à estância aduaneira de controlo no prazo de 30 dias após o termo do prazo de apuramento.
 

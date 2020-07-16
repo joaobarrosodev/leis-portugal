@@ -1,4 +1,8 @@
-###### Artigo 178.º — Registos
+###### Artigo 178.º
+
+Registos
+
+(Artigo 211.º, n.º 1, e artigo 214.º, n.º 1, do Código)
 
 1. Os registos referidos no artigo 214.º, n.º 1, do Código devem conter as seguintes informações:
 

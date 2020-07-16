@@ -1,4 +1,8 @@
-###### Artigo 100.º — Prazos
+###### Artigo 100.º
+
+Prazos
+
+(Artigo 116.º, n.º 3, do Código)
 
 1. A Comissão deve decidir se o reembolso ou a dispensa do pagamento se justificam ou não no prazo de nove meses a contar da data em que tiver recebido o processo referido no artigo 98.º, n.º 1.
 

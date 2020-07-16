@@ -1,4 +1,8 @@
-###### Artigo 64.º — Tolerância geral
+###### Artigo 64.º
+
+Tolerância geral
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Em derrogação do disposto no artigo 61.º, podem ser utilizadas matérias não originárias no fabrico de determinado produto, contanto que o valor total dessas matérias não exceda 10 % do preço à saída da fábrica do produto.
 

@@ -1,4 +1,8 @@
-###### Artigo 51.º — Sortidos
+###### Artigo 51.º
+
+Sortidos
+
+(Artigo 64.º, n.º 3, do Código)
 
 Os sortidos, tal como definidos na regra geral 3 b) para a interpretação do Sistema Harmonizado, são considerados originários quando todos os seus componentes forem produtos originários.
 

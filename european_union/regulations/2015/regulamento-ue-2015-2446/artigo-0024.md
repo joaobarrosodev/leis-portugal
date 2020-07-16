@@ -1,4 +1,8 @@
-###### Artigo 24.º — Tratamento mais favorável no que diz respeito à avaliação dos riscos e ao controlo
+###### Artigo 24.º
+
+Tratamento mais favorável no que diz respeito à avaliação dos riscos e ao controlo
+
+(Artigo 38.º, n.º 6, do Código)
 
 1. Um operador económico autorizado (AEO) deve ser sujeito a menos controlos físicos e documentais do que os outros operadores económicos.
 

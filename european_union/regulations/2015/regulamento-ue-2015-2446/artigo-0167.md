@@ -1,4 +1,8 @@
-###### Artigo 167.º — Casos em que as condições económicas se consideram preenchidas para efeitos de aperfeiçoamento ativo
+###### Artigo 167.º
+
+Casos em que as condições económicas se consideram preenchidas para efeitos de aperfeiçoamento ativo
+
+(Artigo 211.º, n.º 5, do Código)
 
 1. As condições económicas para o aperfeiçoamento ativo consideram-se preenchidas se o pedido disser respeito a qualquer das seguintes operações:
 
@@ -10,9 +14,9 @@ c) A transformação de mercadorias direta ou indiretamente colocadas à disposi
 
 d) A transformação de trigo duro em massas alimentícias;
 
-e) A sujeição de mercadorias ao regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base numa estimativa em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho [([^17])](http://publications.europa.eu/resource/cellar/c73754bc-ae35-11e5-b528-01aa75ed71a1.0018.03/DOC_1#ntr17-L_2015343PT.01000101-E0017);
+e) A sujeição de mercadorias ao regime de aperfeiçoamento ativo, nos limites da quantidade determinada com base numa estimativa em conformidade com o artigo 18.º do Regulamento (UE) n.º 510/2014 do Parlamento Europeu e do Conselho ([^14^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0014));
 
-f) A transformação de mercadorias enumeradas no anexo 71-02, em qualquer das seguintes situações: i) indisponibilidade de mercadorias produzidas na União que tenham o mesmo código NC de 8 algarismos, a mesma qualidade comercial e as mesmas características técnicas das mercadorias que se pretende importar para as operações de aperfeiçoamento previstas; ii) diferenças de preços entre as mercadorias produzidas na União e as que se pretende importar, quando não possam ser utilizadas mercadorias comparáveis em virtude de o respetivo preço não permitir a viabilidade económica da operação comercial proposta; iii) obrigações contratuais quando as mercadorias comparáveis não satisfaçam os requisitos contratuais do país terceiro comprador dos produtos transformados ou quando, em conformidade com o contrato, os produtos transformados devam ser obtidos a partir das mercadorias destinadas a ser sujeitas ao regime de aperfeiçoamento ativo, a fim de satisfazer as disposições em matéria de proteção dos direitos de propriedade comercial ou industrial. iv) O valor total das mercadorias sujeitas ao regime de aperfeiçoamento ativo por requerente e por ano civil, por cada código NC de oito algarismos, não exceda 150 000 EUR; ou
+f) A transformação de mercadorias enumeradas no anexo 71-02, em qualquer das seguintes situações:
 
 i) indisponibilidade de mercadorias produzidas na União que tenham o mesmo código NC de 8 algarismos, a mesma qualidade comercial e as mesmas características técnicas das mercadorias que se pretende importar para as operações de aperfeiçoamento previstas;
 
@@ -20,7 +24,7 @@ ii) diferenças de preços entre as mercadorias produzidas na União e as que se
 
 iii) obrigações contratuais quando as mercadorias comparáveis não satisfaçam os requisitos contratuais do país terceiro comprador dos produtos transformados ou quando, em conformidade com o contrato, os produtos transformados devam ser obtidos a partir das mercadorias destinadas a ser sujeitas ao regime de aperfeiçoamento ativo, a fim de satisfazer as disposições em matéria de proteção dos direitos de propriedade comercial ou industrial.
 
-iv) O valor total das mercadorias sujeitas ao regime de aperfeiçoamento ativo por requerente e por ano civil, por cada código NC de oito algarismos, não exceda 150 000 EUR; ou
+iv) O valor total das mercadorias sujeitas ao regime de aperfeiçoamento ativo por requerente e por ano civil, por cada código NC de oito algarismos, não exceda [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) 150 000 EUR;**◄**
 
 g) A transformação de mercadorias para garantir a sua conformidade com as normas técnicas impostas para a sua introdução em livre prática;
 
@@ -30,9 +34,9 @@ i) A transformação de mercadorias obtidas no âmbito de uma autorização ante
 
 j) A transformação de frações sólidas e líquidas de óleo de palma, óleo de coco, frações líquidas de óleo de coco, óleo de palmiste, frações líquidas de óleo de palmiste, óleo de babaçu ou óleo de rícino em produtos que não se destinem ao setor alimentar;
 
-k) A transformação em produtos que podem ser incorporados ou utilizados nas aeronaves civis para as quais é emitido um certificado de navegabilidade;
+k) A transformação em produtos destinados a ser incorporados ou utilizados nas aeronaves para as quais tenha sido emitido um certificado autorizado de aptidão para serviço, formulário 1 da AESA, ou um certificado equivalente a que se refere o artigo 2.º do Regulamento (UE) 2018/581 do Conselho ([^15^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0015));
 
-l) A transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho [([^18])](http://publications.europa.eu/resource/cellar/c73754bc-ae35-11e5-b528-01aa75ed71a1.0018.03/DOC_1#ntr18-L_2015343PT.01000101-E0018);
+l) A transformação em produtos que beneficiam da suspensão autónoma de direitos de importação sobre determinadas armas e equipamento militar em conformidade com o Regulamento (CE) n.º 150/2003 do Conselho ([^16^](http://publications.europa.eu/resource/cellar/9c831cd5-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0016));
 
 m) A transformação de mercadorias em amostras;
 

@@ -1,4 +1,8 @@
-###### Artigo 155.º — Autorização para a emissão de certificados de pesagem das bananas
+###### Artigo 155.º
+
+Autorização para a emissão de certificados de pesagem das bananas
+
+(Artigo 163.º, n.º 3, do Código)
 
 As autoridades aduaneiras concedem uma autorização para a emissão de documentos de suporte para as declarações aduaneiras normalizadas que certifiquem a pesagem de bananas frescas do código NC 0803 90 10 sujeitas a direitos de importação («certificado de pesagem de bananas»), se o requerente de tal autorização preencher todas as seguintes condições:
 

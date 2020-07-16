@@ -1,4 +1,8 @@
-###### Artigo 210.º — Contentores
+###### Artigo 210.º
+
+Contentores
+
+(Artigo 18.º, n.º 2, e artigo 250.º, n.º 2, alínea d), do Código)
 
 1. A franquia total de direitos de importação é concedida aos contentores desde que contenham, num local adequado e bem visível, inscritas de modo indelével, todas as seguintes informações:
 

@@ -1,4 +1,8 @@
-###### Artigo 240.º — Autorização
+###### Artigo 240.º
+
+Autorização
+
+(Artigo 211.º do Código)
 
 1. A autorização para um regime de aperfeiçoamento deve especificar as medidas destinadas a estabelecer:
 

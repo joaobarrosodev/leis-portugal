@@ -1,4 +1,8 @@
-###### Artigo 30.º — Efeitos legais da suspensão
+###### Artigo 30.º
+
+Efeitos legais da suspensão
+
+(Artigo 23.º, n.º 4, alínea b), do Código)
 
 1. Quando uma autorização AEO for suspensa devido ao incumprimento de qualquer um dos critérios referidos no artigo 39.º do Código, qualquer decisão tomada em relação ao referido AEO que se baseie na autorização de AEO em geral ou em qualquer dos critérios específicos que levaram à suspensão da autorização de AEO deve ser suspensa pela autoridade aduaneira que tiver tomado essa decisão.
 

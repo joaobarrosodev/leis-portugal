@@ -1,4 +1,8 @@
-###### Artigo 216.º — Franquia de direitos de importação relativamente aos meios de transporte nos outros casos
+###### Artigo 216.º
+
+Franquia de direitos de importação relativamente aos meios de transporte nos outros casos
+
+(Artigo 250.º, n.º 2, alínea d), do Código)
 
 1. A franquia total de direitos de importação é concedida aos meios de transporte a matricular no território aduaneiro da União numa série suspensiva com vista à sua reexportação em nome de uma das seguintes pessoas:
 

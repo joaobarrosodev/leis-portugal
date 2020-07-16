@@ -1,4 +1,8 @@
-###### Artigo 60.º — Produtos inteiramente obtidos
+###### Artigo 60.º
+
+Produtos inteiramente obtidos
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Consideram-se inteiramente obtidos quer num país ou território beneficiário, quer na União:
 

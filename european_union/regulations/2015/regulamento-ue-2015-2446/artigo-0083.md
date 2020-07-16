@@ -1,4 +1,8 @@
-###### Artigo 83.º — Formas de garantia que não sejam um depósito em numerário ou um compromisso assumido por uma entidade garante
+###### Artigo 83.º
+
+Formas de garantia que não sejam um depósito em numerário ou um compromisso assumido por uma entidade garante
+
+(Artigo 92.º, n.º 1, alínea c), do Código)
 
 1. As formas de garantia que não sejam um depósito em numerário ou um compromisso assumido por uma entidade garante são as seguintes:
 
@@ -14,4 +18,4 @@ e) Participação através do pagamento de uma contribuição num sistema de gar
 
 2. As formas de garantia referidas no n.º 1 não devem ser aceites para a sujeição das mercadorias ao regime de trânsito da União.
 
-3. Os Estados-Membros aceitam as formas de garantia a que se refere o n.º 1 na medida em que essas formas de garantia forem aceites ao abrigo do direito nacional.
+3. As autoridades aduaneiras aceitam as formas de garantia a que se refere o n.º 1 na medida em que essas formas de garantia forem aceites ao abrigo do direito nacional.

@@ -1,4 +1,8 @@
-###### Artigo 172.º — Efeitos retroativos
+###### Artigo 172.º
+
+Efeitos retroativos
+
+(Artigo 22.º, n.º 4, do Código)
 
 1. Quando as autoridades aduaneiras concederem uma autorização com efeitos retroativos, em conformidade com o artigo 211.º, n.º 2, do Código, a autorização produz efeitos, o mais cedo, a partir da data de aceitação do pedido.
 

@@ -1,4 +1,8 @@
-###### Artigo 7.º — Anulação de um número EORI
+###### Artigo 7.º
+
+Anulação de um número EORI
+
+(Artigo 9.º, n.º 4, do Código)
 
 1. As autoridades aduaneiras anulam um número EORI em qualquer dos seguintes casos:
 

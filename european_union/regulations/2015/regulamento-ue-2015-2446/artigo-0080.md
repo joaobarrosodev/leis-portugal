@@ -1,4 +1,8 @@
-###### Artigo 80.º — Prazo para determinar o local de constituição da dívida aduaneira em casos que não sejam de trânsito
+###### Artigo 80.º
+
+Prazo para determinar o local de constituição da dívida aduaneira em casos que não sejam de trânsito
+
+(Artigo 87.º, n.º 2, do Código)
 
 Para as mercadorias sujeitas a um regime especial diferente do regime de trânsito ou para as mercadorias que se encontrem em depósito temporário, o prazo a que se refere o artigo 87.º, n.º 2, do Código deve ser de sete meses a partir do termo de qualquer dos seguintes prazos:
 

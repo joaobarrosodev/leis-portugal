@@ -1,4 +1,8 @@
-###### Artigo 91.º — Suspensão do prazo de pagamento no caso de constituição de dívidas aduaneiras por incumprimento
+###### Artigo 91.º
+
+Suspensão do prazo de pagamento no caso de constituição de dívidas aduaneiras por incumprimento
+
+(Artigo 108.º, n.º 3, alínea c), do Código)
 
 1. As autoridades aduaneiras devem suspender o prazo de pagamento, pela pessoa referida no artigo 79.º, n.º 3, alínea a), do Código, do montante dos direitos de importação ou de exportação correspondente a uma dívida aduaneira sempre que uma dívida aduaneira for constituída por incumprimento, na aceção do artigo 79.º do Código, desde que estejam preenchidas as seguintes condições:
 

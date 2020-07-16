@@ -1,4 +1,8 @@
-###### Artigo 68.º — Princípio da territorialidade
+###### Artigo 68.º
+
+Princípio da territorialidade
+
+(Artigo 64.º, n.º 3, do Código)
 
 As condições constantes da subsecção 4 e da presente subsecção relativas à aquisição do caráter originário devem ser preenchidas ininterruptamente no país ou território beneficiário ou na União.
 

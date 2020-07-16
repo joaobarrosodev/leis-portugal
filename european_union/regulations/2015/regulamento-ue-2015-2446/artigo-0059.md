@@ -1,4 +1,8 @@
-###### Artigo 59.º — Requisitos gerais
+###### Artigo 59.º
+
+Requisitos gerais
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Para efeitos das disposições relativas a medidas pautais preferenciais adotadas unilateralmente pela União em benefício de determinados países, grupos de países ou territórios (a seguir designados «país ou território beneficiário»), com exclusão dos referidos na subsecção 2 da presente secção e dos países e territórios ultramarinos associados à União, consideram-se produtos originários de um país ou território beneficiário:
 

@@ -1,4 +1,8 @@
-###### Artigo 135.º — Declaração verbal de introdução em livre prática
+###### Artigo 135.º
+
+Declaração verbal de introdução em livre prática
+
+(Artigo 158.º, n.º 2, do Código)
 
 1. As declarações aduaneiras de introdução em livre prática podem ser apresentadas verbalmente em relação às seguintes mercadorias:
 

@@ -1,4 +1,8 @@
-###### Artigo 245.º — Dispensa da obrigação de apresentar uma declaração prévia de saída
+###### Artigo 245.º
+
+Dispensa da obrigação de apresentar uma declaração prévia de saída
+
+(Artigo 263.º, n.º 2, alínea b), do Código)
 
 1. Sem prejuízo da obrigação de apresentar uma declaração aduaneira nos termos do artigo 158.º, n.º 1, do Código ou uma declaração de reexportação nos termos do artigo 270.º, n.º 1, do Código, é dispensada a apresentação de uma declaração prévia de saída relativamente às seguintes mercadorias:
 
@@ -14,9 +18,9 @@ e) O recheio da casa, na aceção do artigo 2.º, n.º 1, alínea d), do Regulam
 
 f) Mercadorias contidas nas bagagens pessoais dos viajantes;
 
-g) Mercadorias referidas no artigo 140.º, n.º 1, com exceção de, se transportadas ao abrigo de um contrato de transporte: i) peças sobressalentes, acessórios e equipamentos para paletes; ii) contentores, peças sobressalentes, acessórios e equipamentos para contentores; iii) meios de transporte, peças sobressalentes, os acessórios e equipamentos para meios de transporte;
+g) Mercadorias referidas no artigo 140.º, n.º 1, com exceção de, se transportadas ao abrigo de um contrato de transporte:
 
-i) peças sobressalentes, acessórios e equipamentos para paletes;
+i) [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) paletes, peças sobressalentes,**◄** acessórios e equipamentos para paletes;
 
 ii) contentores, peças sobressalentes, acessórios e equipamentos para contentores;
 
@@ -24,7 +28,7 @@ iii) meios de transporte, peças sobressalentes, os acessórios e equipamentos p
 
 h) Mercadorias transportadas ao abrigo dos livretes ATA e CPD;
 
-i) Mercadorias que circulem ao abrigo do formulário 302 previsto no da Convenção entre os Estados que são Parte no Tratado do Atlântico Norte sobre o estatuto das suas forças, assinada em Londres em 19 de junho de 1951;
+i) Mercadorias transportadas ou utilizadas no contexto de atividades militares ao abrigo de um formulário 302 da OTAN ou de um formulário 302 da UE;
 
 j) Mercadorias transportadas em navios que circulem entre portos da União, sem escala intermédia em qualquer porto fora do território aduaneiro da União;
 
@@ -32,7 +36,7 @@ k) Mercadorias transportadas em aeronaves que circulem entre aeroportos da Uniã
 
 l) Armas e equipamento militar retirados do território aduaneiro da União pelas autoridades encarregadas da defesa militar de um Estado-Membro, em transporte militar ou em transporte operado para utilização exclusiva das autoridades militares;
 
-m) As seguintes mercadorias retiradas do território aduaneiro da União diretamente para instalações de alto mar operadas por uma pessoa estabelecida no território aduaneiro da União: i) mercadorias destinadas a ser utilizadas na construção, reparação, manutenção ou conversão das instalações de alto mar; ii) mercadorias destinadas a ser utilizadas na montagem ou equipamento das instalações de alto mar; iii) provisões destinadas a ser utilizadas ou consumidas nas instalações de alto mar;
+m) As seguintes mercadorias retiradas do território aduaneiro da União diretamente para instalações de alto mar operadas por uma pessoa estabelecida no território aduaneiro da União:
 
 i) mercadorias destinadas a ser utilizadas na construção, reparação, manutenção ou conversão das instalações de alto mar;
 
@@ -44,7 +48,7 @@ n) Mercadorias que podem ser objeto de pedido de isenção em virtude da Conven�
 
 o) Mercadorias que sejam fornecidas para incorporação como partes ou acessórios de navios ou de aeronaves e necessários ao funcionamento dos motores, máquinas e outros equipamentos dos navios ou aeronaves, bem como géneros alimentícios e outros artigos para consumo ou venda a bordo;
 
-p) Mercadorias expedidas do território aduaneiro da União para Ceuta e Melilha, Gibraltar, ilha de Helgoland, República de São Marinho, Estado da Cidade do Vaticano, municípios de Livigno e Campione d’Italia ou para as águas territoriais italianas do Lago de Lugano que se encontram entre a margem e a fronteira política da área situada entre Ponte Tresa e Porto Ceresio.
+p) Mercadorias expedidas do território aduaneiro da União para Ceuta e Melilha, para Gibraltar, para a ilha de Helgoland, para a República de São Marinho, para o Estado da Cidade do Vaticano ou para o município de Livigno.
 
 2. É dispensada a apresentação de uma declaração prévia de saída das mercadorias, nas seguintes situações:
 
@@ -56,7 +60,7 @@ c) Quando, num porto ou aeroporto, as mercadorias não sejam descarregadas do me
 
 d) Quando as mercadorias tenham sido carregadas num porto ou aeroporto anterior situado no território aduaneiro da União onde tenha sido apresentada uma declaração prévia de saída, ou seja aplicável uma dispensa da obrigação de apresentar uma declaração prévia de saída, e permaneçam a bordo do meio de transporte que as transportará para fora do território aduaneiro da União;
 
-e) Quando as mercadorias em depósito temporário ou sujeitas ao regime de zona franca forem transbordadas dos meios de transporte que as trouxeram para esse armazém de depósito temporário ou zona franca sob a supervisão da mesma estância aduaneira para um navio, avião ou comboio que as vais transportar para fora do território aduaneiro da União, desde que estejam preenchidas as seguintes condições: i) o transbordo seja efetuado no prazo de 14 dias a contar da apresentação das mercadorias em conformidade com os artigos 144.º ou 245.º do Código ou, em circunstâncias excecionais, num prazo mais alargado autorizado pelas autoridades aduaneiras, se o prazo de 14 dias não for suficiente para fazer face a essas circunstâncias; ii) as autoridades aduaneiras disponham de informações sobre as mercadorias; iii) não haja mudança do destino das mercadorias e de destinatário segundo as informações conhecidas pelo transportador;
+e) Quando as mercadorias em depósito temporário ou sujeitas ao regime de zona franca forem transbordadas dos meios de transporte que as trouxeram para esse armazém de depósito temporário ou zona franca sob a supervisão da mesma estância aduaneira para um navio, avião ou comboio que as vais transportar para fora do território aduaneiro da União, desde que estejam preenchidas as seguintes condições:
 
 i) o transbordo seja efetuado no prazo de 14 dias a contar da apresentação das mercadorias em conformidade com os artigos 144.º ou 245.º do Código ou, em circunstâncias excecionais, num prazo mais alargado autorizado pelas autoridades aduaneiras, se o prazo de 14 dias não for suficiente para fazer face a essas circunstâncias;
 

@@ -1,4 +1,8 @@
-###### Artigo 70.º — Exposições
+###### Artigo 70.º
+
+Exposições
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Os produtos originários expedidos de um país ou território beneficiário para figurarem numa exposição num outro país, vendidos e importados na União após a exposição, beneficiam na importação das preferências pautais referidas no artigo 59.º, desde que preencham as condições previstas na subsecção 4 e na presente subsecção para serem considerados produtos originários do país ou território beneficiário em questão e desde que seja apresentada às autoridades aduaneiras competentes da União prova suficiente de que:
 

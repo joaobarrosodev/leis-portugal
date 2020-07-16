@@ -1,4 +1,8 @@
-###### Artigo 200.º — Autorizações para utilização de um documento de transporte eletrónico como declaração de trânsito para transporte marítimo
+###### Artigo 200.º
+
+Autorizações para utilização de um documento de transporte eletrónico como declaração de trânsito para transporte marítimo
+
+(Artigo 233.º, n.º 4, alínea e), do Código)
 
 Para efeitos do transporte marítimo, as autorizações para utilização de um documento de transporte eletrónico como declaração de trânsito para sujeitar mercadorias ao regime de trânsito da União, em conformidade com o artigo 233.º, n.º 4, alínea e), do Código só deve ser concedida quando:
 

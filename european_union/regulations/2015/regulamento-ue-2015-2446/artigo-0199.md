@@ -1,4 +1,8 @@
-###### Artigo 199.º — Autorizações para utilização de um documento de transporte eletrónico como declaração de trânsito para transporte aéreo
+###### Artigo 199.º
+
+Autorizações para utilização de um documento de transporte eletrónico como declaração de trânsito para transporte aéreo
+
+(Artigo 233.º, n.º 4, alínea e), do Código)
 
 Para efeitos do transporte aéreo, as autorizações para utilização de um documento de transporte eletrónico como declaração de trânsito para sujeitar mercadorias ao regime de trânsito da União, em conformidade com o artigo 233.º, n.º 4, alínea e), do Código só deve ser concedida quando:
 

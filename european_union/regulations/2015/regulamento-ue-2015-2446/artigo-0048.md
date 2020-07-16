@@ -1,4 +1,8 @@
-###### Artigo 48.º — Tolerância geral
+###### Artigo 48.º
+
+Tolerância geral
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Em derrogação do artigo 45.º e nos termos do disposto nos n.^os^ 2 e 3 do presente artigo, as matérias não originárias que, de acordo com as condições enunciadas na lista do anexo 22-03, não devem ser utilizadas no fabrico de um produto, podem, ainda assim, ser utilizadas desde que o seu valor total ou o peso líquido apurado para o produto não excedam:
 

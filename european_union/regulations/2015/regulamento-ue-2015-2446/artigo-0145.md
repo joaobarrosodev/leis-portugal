@@ -1,4 +1,8 @@
-###### Artigo 145.º — Condições de autorização da utilização regular de declarações aduaneiras simplificadas
+###### Artigo 145.º
+
+Condições de autorização da utilização regular de declarações aduaneiras simplificadas
+
+(Artigo 166.º, n.º 2, do Código)
 
 1. É concedida uma autorização para a sujeição regular de mercadorias a um regime aduaneiro com base numa declaração simplificada, em conformidade com o artigo 166.º, n.º 2, do Código, se estiverem preenchidas as condições seguintes:
 

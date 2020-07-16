@@ -1,4 +1,8 @@
-###### Artigo 163.º — Pedido de autorização com base numa declaração aduaneira
+###### Artigo 163.º
+
+Pedido de autorização com base numa declaração aduaneira
+
+(Artigo 6.º, n.^os^ 1 e 2 e n.º 3, alínea a), e artigo 211.º, n.º 1, do Código)
 
 1. Desde que seja completada por dados adicionais, conforme estabelecido no anexo A, a declaração aduaneira é considerada um pedido de autorização em qualquer dos seguintes casos:
 
@@ -12,7 +16,9 @@ d) Quando as mercadorias que não sejam as enumeradas no anexo 71-02 estejam suj
 
 e) Quando tenha sido concedida uma autorização para a utilização do regime de aperfeiçoamento passivo e os produtos de substituição se destinem a ser introduzidos em livre prática através do sistema de trocas comerciais padrão, o qual não é abrangido por essa autorização;
 
-f) Quando os produtos transformados se destinem a ser introduzidos em livre prática após aperfeiçoamento passivo e a operação de aperfeiçoamento disser respeito a mercadorias desprovidas de carácter comercial.
+f) Quando os produtos transformados se destinem a ser introduzidos em livre prática após aperfeiçoamento passivo e a operação de aperfeiçoamento disser respeito a mercadorias desprovidas de carácter comercial;
+
+g) Quando as mercadorias enumeradas no anexo 71-02 cujo valor aduaneiro não exceda 150 000 euros já estejam ou devam ser sujeitas ao regime de aperfeiçoamento ativo e devam ser inutilizadas sob fiscalização aduaneira devido a circunstâncias excecionais e devidamente justificadas.
 
 2. O disposto no n.º 1 não se aplica em qualquer dos seguintes casos:
 
@@ -27,8 +33,6 @@ d) Sempre que seja apresentado um pedido de autorização, exceto para importaç
 e) Sempre que seja efetuado um pedido de utilização de mercadorias equivalentes em conformidade com o artigo 223.º do Código;
 
 f) Sempre que a autoridade aduaneira competente informe o declarante de que é necessária uma análise das condições económicas nos termos do artigo 211.º, n.º 6, do Código;
-
-g) Sempre que seja aplicável o artigo 167.º, n.º 1, alínea f);
 
 h) Sempre que seja solicitada uma autorização com efeitos retroativos, em conformidade com o artigo 211.º, n.º 2, do Código, exceto nos casos referidos no n.º 1, alíneas e) ou f), do presente artigo.
 

@@ -1,4 +1,8 @@
-###### Artigo 105.º — Prazos para a apresentação de uma declaração sumária de entrada em caso de transporte marítimo
+###### Artigo 105.º
+
+Prazos para a apresentação de uma declaração sumária de entrada em caso de transporte marítimo
+
+(Artigo 127.º, n.^os^ 3 e 7, do Código)
 
 Quando as mercadorias sejam introduzidas no território aduaneiro da União por via marítima, a declaração sumária de entrada é apresentada nos seguintes prazos:
 
@@ -6,7 +10,7 @@ a) Para a carga contentorizada, exceto se forem aplicáveis as alíneas c) ou d)
 
 b) Para a carga a granel ou fracionada, exceto se forem aplicáveis as alíneas c) ou d), o mais tardar quatro horas antes da chegada do navio ao primeiro porto de entrada no território aduaneiro da União;
 
-c) O mais tardar duas horas antes da chegada do navio ao primeiro porto de entrada no território aduaneiro da União, no caso das mercadorias provenientes de qualquer dos seguintes territórios: i) Gronelândia; ii) Ilhas Faroé; iii) Islândia; iv) portos do mar Báltico, do mar do Norte, do mar Negro e do mar Mediterrâneo; v) todos os portos de Marrocos;
+c) O mais tardar duas horas antes da chegada do navio ao primeiro porto de entrada no território aduaneiro da União, no caso das mercadorias provenientes de qualquer dos seguintes territórios:
 
 i) Gronelândia;
 

@@ -1,4 +1,8 @@
-###### Artigo 99.º — Direito de o interessado ser ouvido
+###### Artigo 99.º
+
+Direito de o interessado ser ouvido
+
+(Artigo 116.º, n.º 3, do Código)
 
 1. Sempre que tencione tomar uma decisão desfavorável nos casos referidos no artigo 116.º, n.º 3, do Código, a Comissão deve comunicar as suas objeções por escrito ao interessado, indicando todos os documentos e informações em que fundamenta as referidas objeções. A Comissão informa o interessado do seu direito de ter acesso ao processo.
 

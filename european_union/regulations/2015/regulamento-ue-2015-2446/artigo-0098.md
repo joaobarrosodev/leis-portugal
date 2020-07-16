@@ -1,4 +1,8 @@
-###### Artigo 98.º — Transmissão do processo à Comissão para que seja tomada uma decisão
+###### Artigo 98.º
+
+Transmissão do processo à Comissão para que seja tomada uma decisão
+
+(Artigo 116.º, n.º 3, do Código)
 
 1. O Estado-Membro deve notificar a pessoa em causa da sua intenção de transmitir o processo à Comissão antes da transmissão e fixar à pessoa em causa um prazo de 30 dias para assinar uma declaração que comprove que tomou conhecimento do processo e que indique que nada tem a acrescentar ou que acrescente qualquer dado que lhe pareça importante para figurar no mesmo. Quando a pessoa em causa não apresentar essa declaração no referido prazo de 30 dias, considera-se que tomou conhecimento do processo e que nada tem a acrescentar.
 

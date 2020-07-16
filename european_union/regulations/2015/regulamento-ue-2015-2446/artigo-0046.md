@@ -1,4 +1,8 @@
-###### Artigo 46.º — Médias
+###### Artigo 46.º
+
+Médias
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. A determinação do cumprimento das condições impostas pelo artigo 45.º, n.º 1, deve ser realizada para todos os produtos.
 

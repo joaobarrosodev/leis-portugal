@@ -1,4 +1,8 @@
-###### Artigo 169.º — Autorização de utilização de mercadorias equivalentes
+###### Artigo 169.º
+
+Autorização de utilização de mercadorias equivalentes
+
+(Artigo 223.º, n.^os^ 1 e 2, e artigo 223.º, n.º 3, alínea c), do Código)
 
 1. O facto de a utilização de mercadorias equivalentes ser ou não sistemática não é relevante para efeitos da concessão de uma autorização, em conformidade com o artigo 223.º, n.º 2, do Código.
 

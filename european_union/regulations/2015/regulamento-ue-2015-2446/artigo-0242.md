@@ -1,4 +1,8 @@
-###### Artigo 242.º — Aperfeiçoamento passivo IM/EX
+###### Artigo 242.º
+
+Aperfeiçoamento passivo IM/EX
+
+(Artigo 211.º, n.º 1, do Código)
 
 1. No caso do aperfeiçoamento passivo IM/EX, a autorização deve especificar o prazo em que as mercadorias UE que são substituídas por mercadorias equivalentes devem ser sujeitas ao regime de aperfeiçoamento passivo. Esse prazo não pode exceder seis meses.
 

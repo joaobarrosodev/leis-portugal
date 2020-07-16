@@ -1,4 +1,8 @@
-###### Artigo 73.º — Aplicação das disposições do regime de destino especial aos produtos transformados resultantes do aperfeiçoamento ativo
+###### Artigo 73.º
+
+Aplicação das disposições do regime de destino especial aos produtos transformados resultantes do aperfeiçoamento ativo
+
+(Artigo 86.º, n.º 3, do Código)
 
 1. Para efeitos da aplicação do artigo 86.º, n.º 3, do Código, para o cálculo do montante dos direitos de importação correspondente à dívida aduaneira respeitante a produtos transformados no âmbito do regime de aperfeiçoamento ativo, as mercadorias sujeitas a esse regime beneficiam de uma isenção de direitos ou de uma redução da taxa dos direitos em função da sua utilização específica, que teria sido aplicada a essas mercadorias se tivessem sido sujeitas ao regime de destino especial em conformidade com o artigo 254.º do Código.
 

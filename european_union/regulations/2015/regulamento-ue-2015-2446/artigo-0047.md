@@ -1,4 +1,8 @@
-###### Artigo 47.º — Operações de complemento de fabrico ou de transformação insuficientes
+###### Artigo 47.º
+
+Operações de complemento de fabrico ou de transformação insuficientes
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Sem prejuízo do disposto no n.º 3, consideram-se insuficientes para conferir o carácter de produto originário, independentemente de estarem ou não satisfeitas as condições do artigo 45.º, as seguintes operações de complemento de fabrico ou de transformação:
 

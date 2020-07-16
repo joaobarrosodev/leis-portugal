@@ -1,4 +1,8 @@
-###### Artigo 239.º — Obrigações do titular da autorização de destino especial
+###### Artigo 239.º
+
+Obrigações do titular da autorização de destino especial
+
+(Artigo 211.º, n.º 1, alínea a), do Código)
 
 É concedida uma autorização para utilização do regime de destino especial desde que o titular da autorização se comprometa a cumprir uma das seguintes obrigações:
 

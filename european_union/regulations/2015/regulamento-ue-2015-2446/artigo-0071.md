@@ -1,4 +1,8 @@
-###### Artigo 71.º — Simplificação
+###### Artigo 71.º
+
+Simplificação
+
+(Artigo 73.º do Código)
 
 1. A autorização referida no artigo 73.º do Código só deve ser concedida se forem preenchidas as seguintes condições:
 

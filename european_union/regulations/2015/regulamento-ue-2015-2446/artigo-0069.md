@@ -1,4 +1,8 @@
-###### Artigo 69.º — Transporte direto
+###### Artigo 69.º
+
+Transporte direto
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. São considerados como transportados diretamente do país ou território beneficiário para a União ou da União para o país ou território beneficiário:
 
@@ -12,7 +16,7 @@ c) Os produtos cujo transporte se efetue ininterruptamente por canalização (co
 
 a) Um título de transporte único que abranja o transporte, a partir do país de exportação, através do país de trânsito;
 
-b) Um certificado emitido pelas autoridades aduaneiras do país de trânsito do qual conste: i) uma descrição exata dos produtos; ii) as datas de descarga e carga dos produtos, com indicação eventual dos navios ou de outros meios de transporte utilizados, e iii) a certificação das condições em que os produtos permaneceram no país de trânsito; ou
+b) Um certificado emitido pelas autoridades aduaneiras do país de trânsito do qual conste:
 
 i) uma descrição exata dos produtos;
 

@@ -1,4 +1,8 @@
-###### Artigo 101.º — Notificação da decisão
+###### Artigo 101.º
+
+Notificação da decisão
+
+(Artigo 116.º, n.º 3, do Código)
 
 1. A Comissão notifica da sua decisão o Estado-Membro em causa o mais rapidamente possível e, em qualquer caso, no prazo de 30 dias após o termo do prazo previsto no artigo 100.º, n.º 1.
 

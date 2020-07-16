@@ -1,4 +1,8 @@
-###### Artigo 187.º — Autorizações para o estatuto de destinatário autorizado para operações TIR
+###### Artigo 187.º
+
+Autorizações para o estatuto de destinatário autorizado para operações TIR
+
+(Artigo 230.º do Código)
 
 1. O estatuto de destinatário autorizado estabelecido no artigo 230.º do Código é concedido aos requerentes que preencham as seguintes condições:
 

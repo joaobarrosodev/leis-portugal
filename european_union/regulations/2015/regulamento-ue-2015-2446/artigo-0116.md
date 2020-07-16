@@ -1,4 +1,8 @@
-###### Artigo 116.º — Registos
+###### Artigo 116.º
+
+Registos
+
+(Artigo 148.º, n.º 4, do Código)
 
 1. Os registos referidos no artigo 148.º, n.º 4, do Código devem conter as informações e os elementos seguintes:
 

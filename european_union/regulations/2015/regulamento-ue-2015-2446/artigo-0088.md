@@ -1,4 +1,8 @@
-###### Artigo 88.º — Dispensa de notificação da dívida aduaneira
+###### Artigo 88.º
+
+Dispensa de notificação da dívida aduaneira
+
+(Artigo 102.º, n.º 1, alínea d), do Código)
 
 1. As autoridades aduaneiras podem renunciar a notificar uma dívida aduaneira constituída por incumprimento na aceção dos artigos 79.º ou 82.º do Código quando o montante dos direitos de importação ou de exportação em causa seja inferior a 10 EUR.
 

@@ -1,4 +1,8 @@
-###### Artigo 34.º — Operações mínimas
+###### Artigo 34.º
+
+Operações mínimas
+
+(Artigo 60.º, n.º 2, do Código)
 
 Não se consideram como operação de processamento ou de complemento de fabrico substancial, economicamente justificado para efeitos de conferir a origem:
 
@@ -14,6 +18,6 @@ e) A aposição nos produtos ou nas respetivas embalagens de marcas, etiquetas o
 
 f) A simples reunião de partes dos produtos a fim de constituir um produto completo;
 
-g) A desmontagem ou mudança utilização;
+g) A desmontagem ou [**►C2**](http://publications.europa.eu/resource/celex/32015R2446R%2803%29) mudança de utilização**◄**;
 
 h) A realização conjunta de duas ou mais das operações referidas nas alíneas a) a g).

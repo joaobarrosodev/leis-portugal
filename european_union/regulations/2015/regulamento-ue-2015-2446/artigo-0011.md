@@ -1,4 +1,8 @@
-###### Artigo 11.º — Condições de aceitação de um pedido
+###### Artigo 11.º
+
+Condições de aceitação de um pedido
+
+(Artigo 22.º, n.º 2, do Código)
 
 1. Um pedido de uma decisão relativa à aplicação da legislação aduaneira é aceite, desde que estejam reunidas as seguintes condições:
 

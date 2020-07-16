@@ -1,4 +1,8 @@
-###### Artigo 61.º — Produtos objeto de operações de complemento de fabrico ou de transformação suficientes
+###### Artigo 61.º
+
+Produtos objeto de operações de complemento de fabrico ou de transformação suficientes
+
+(Artigo 64.º, n.º 3, do Código)
 
 Para efeitos de aplicação do artigo 59.º, os produtos que não tenham sido inteiramente obtidos num país ou território beneficiário ou na União devem ser considerados como tendo sido objeto de operações de complemento de fabrico ou de transformações suficientes, desde que estejam preenchidas as condições enunciadas na lista do anexo 22-11.
 

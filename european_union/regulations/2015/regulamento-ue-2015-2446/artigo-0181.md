@@ -1,4 +1,8 @@
-###### Artigo 181.º — Intercâmbio de informações normalizado
+###### Artigo 181.º
+
+Intercâmbio de informações normalizado
+
+(Artigo 6.º, n.º 2, do Código)
 
 1. A estância aduaneira de controlo deve disponibilizar os dados pertinentes indicados na secção A do anexo 71-05 no sistema eletrónico criado nos termos do artigo 16.º, n.º 1, do Código para efeitos de intercâmbio de informações normalizado (INF), para:
 
@@ -11,3 +15,5 @@ b) O regime de aperfeiçoamento ativo IM/EX ou de aperfeiçoamento passivo IM/EX
 3. Quando uma declaração aduaneira, uma declaração de reexportação ou uma notificação de reexportação se referir a um INF, as autoridades aduaneiras competentes devem disponibilizar os dados específicos previstos na secção A do anexo 71-05 no sistema eletrónico criado nos termos do artigo 16.º, n.º 1, do Código, para efeitos de INF.
 
 4. As autoridades aduaneiras devem divulgar informações atualizadas em matéria de INF ao titular da autorização, a seu pedido.
+
+5. Até às datas de implementação do sistema dos boletins de informações (INF) para regimes especiais no âmbito do CAU a que se refere o anexo da Decisão de Execução 2014/255/UE, em derrogação do n.º 1 do presente artigo, podem ser serem utilizados outros meios para além das técnicas de processamento eletrónico de dados.

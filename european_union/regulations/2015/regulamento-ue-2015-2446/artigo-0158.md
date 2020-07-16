@@ -1,4 +1,8 @@
-###### Artigo 158.º — Mercadorias consideradas objeto de retorno no estado em que se encontravam quando foram exportadas
+###### Artigo 158.º
+
+Mercadorias consideradas objeto de retorno no estado em que se encontravam quando foram exportadas
+
+(Artigo 203.º, n.º 5, do Código)
 
 1. Considera-se que as mercadorias retornam no estado em que se encontravam quando foram exportadas sempre que, após a sua exportação do território aduaneiro da União, não tenham recebido tratamentos ou manipulações diferentes dos que alteram a sua apresentação ou necessários para repará-las, repô-las em bom estado ou mantê-las em bom estado.
 

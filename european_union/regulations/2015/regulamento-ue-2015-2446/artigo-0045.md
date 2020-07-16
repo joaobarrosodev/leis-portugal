@@ -1,4 +1,8 @@
-###### Artigo 45.º — Produtos objeto de operações de complemento de fabrico ou de transformação suficientes
+###### Artigo 45.º
+
+Produtos objeto de operações de complemento de fabrico ou de transformação suficientes
+
+(Artigo 64.º, n.º 3, do Código)
 
 1. Sem prejuízo dos artigos 47.º e 48.º, os produtos que não tenham sido inteiramente obtidos no país beneficiário em causa, na aceção do artigo 44.º, são considerados originários desse país, desde que estejam preenchidas as condições enunciadas na lista do anexo 22-03 em relação às mercadorias em causa.
 
