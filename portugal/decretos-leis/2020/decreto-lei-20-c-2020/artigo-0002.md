@@ -15,3 +15,7 @@ b) Em 60 dias, nos casos da alínea b).
 3 - Aos beneficiários cujo acesso à prestação não dependa da redução dos prazos de garantia prevista no n.º 1, aplicam-se os períodos de concessão previstos no artigo 37.º do Decreto-Lei n.º 220/2006, de 3 de novembro, na sua redação atual.
 
 4 - É suspenso o prazo previsto na alínea b) do artigo 56.º do Decreto-Lei n.º 220/2006, de 3 de novembro, na sua redação atual, retomando-se a sua contagem após a cessação de vigência do presente decreto-lei.
+
+5 - Nas situações previstas no n.º 1, o montante diário do subsídio social de desemprego a atribuir é igual à remuneração de referência líquida, calculada com base na remuneração de referência que é definida por R/(30 x n), em que R representa o total das remunerações registadas desde o início do período de referência até ao dia que antecede o desemprego e no número de meses a que as mesmas se reportam.
+
+> Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 37/2020 - Diário da República n.º 136/2020, Série I de 2020-07-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/37-2020-137939969), em vigor a partir de 2020-07-16, produz efeitos a partir de 2020-07-01
