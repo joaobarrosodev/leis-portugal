@@ -1,12 +1,14 @@
 ###### Artigo 10.º — Trabalhadores de serviços essenciais
 
-1 - É identificado em cada agrupamento de escolas um estabelecimento de ensino e creches que promovam o acolhimento dos filhos ou outros dependentes a cargo dos profissionais de saúde, das forças e serviços de segurança e de socorro, incluindo os bombeiros voluntários, e das forças armadas, os trabalhadores dos serviços públicos essenciais e de instituições ou equipamentos sociais de apoio aos idosos como lares, centros de dia e outros similares, de gestão e manutenção de infraestruturas essenciais, bem como outros serviços essenciais, cuja mobilização para o serviço ou prontidão obste a que prestem assistência aos mesmos, na sequência da suspensão prevista no artigo anterior.
+1 - São trabalhadores de serviços essenciais os profissionais de saúde, das forças e serviços de segurança e de socorro, incluindo os bombeiros voluntários, e das forças armadas, os trabalhadores dos serviços públicos essenciais e de instituições ou equipamentos sociais de apoio aos idosos como lares, centros de dia e outros similares, de gestão e manutenção de infraestruturas essenciais.
 
-2 - As instituições da área da deficiência, com resposta de Centro de Atividades Ocupacionais, sem prejuízo da suspensão das atividades dos mesmos, devem garantir apoio aos responsáveis pelos seus utentes que sejam trabalhadores de serviços considerados essenciais, nos termos identificados no número anterior.
+2 - [Revogado.]
 
 3 - Os trabalhadores das atividades enunciadas no n.º 1 são mobilizados pela entidade empregadora ou pela autoridade pública.
 
-4 - São serviços essenciais, para efeitos do disposto no n.º 1, os definidos em portaria do membro do Governo responsável pela Presidência do Conselho de Ministros.
+4 - [Revogado.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39-A/2020 - Diário da República n.º 137/2020, 1º Suplemento, Série I de 2020-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-a-2020-138217278), em vigor a partir de 2020-07-17
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 20/2020 - Diário da República n.º 85-A/2020, Série I de 2020-05-01](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-2020-132883356), em vigor a partir de 2020-05-02, produz efeitos a partir de 2020-05-03
 

@@ -26,3 +26,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2020-05-17 | Decreto-Lei n.º 22/2020 |
 | 2020-05-30 | Decreto-Lei n.º 24-A/2020 |
 | 2020-06-27 | Decreto-Lei n.º 28-B/2020 |
+| 2020-07-17 | Decreto-Lei n.º 39-A/2020 |

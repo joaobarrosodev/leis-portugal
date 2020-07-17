@@ -6,7 +6,7 @@ a) Nos espaços e estabelecimentos comerciais e de prestação de serviços;
 
 b) Nos edifícios públicos ou de uso público onde se prestem serviços ou ocorram atos que envolvam público;
 
-c) Nos estabelecimentos de ensino e creches pelos funcionários docentes e não docentes e pelos alunos;
+c) Nos estabelecimentos de educação, de ensino e nas creches;
 
 d) No interior das salas de espetáculos, de exibição de filmes cinematográficos ou similares.
 
@@ -16,7 +16,7 @@ d) No interior das salas de espetáculos, de exibição de filmes cinematográfi
 
 4 - Para efeitos do disposto no número anterior, a utilização de transportes coletivos de passageiros inicia-se nos termos do n.º 2 do artigo 2.º da Lei n.º 28/2006, de 4 de julho, na sua redação atual.
 
-5 - A obrigação de uso de máscara ou viseira nos termos do presente artigo apenas é aplicável às pessoas com idade superior a 10 anos.
+5 - A obrigação de uso de máscara ou viseira nos termos do presente artigo apenas é aplicável às pessoas com idade superior a 10 anos, exceto para efeitos da alínea c) do n.º 1, em que a obrigação do uso de máscara por alunos apenas se aplica a partir do 2.º ciclo do ensino básico, independentemente da idade.
 
 6 - A obrigatoriedade referida nos n.os 1 e 3 é dispensada mediante a apresentação de:
 
@@ -29,6 +29,8 @@ b) Declaração médica que ateste que a condição clínica da pessoa não se c
 8 - Sem prejuízo do número seguinte, em caso de incumprimento, as pessoas ou entidades referidas no número anterior devem informar os utilizadores não portadores de máscara que não podem aceder, permanecer ou utilizar os espaços, estabelecimentos ou transportes coletivos de passageiros e informar as autoridades e forças de segurança desse facto caso os utilizadores insistam em não cumprir aquela obrigatoriedade.
 
 9 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39-A/2020 - Diário da República n.º 137/2020, 1º Suplemento, Série I de 2020-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-a-2020-138217278), em vigor a partir de 2020-07-17
 
 > Alterado pelo/a Artigo 10.º do/a [Decreto-Lei n.º 28-B/2020 - Diário da República n.º 123/2020, 2º Suplemento, Série I de 2020-06-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/28-b-2020-136788887), em vigor a partir de 2020-06-27
 
