@@ -14,4 +14,10 @@
 
 [Artigo 6.º — Instituições científicas e de ensino superior](artigo-0006.md)
 
+[Artigo 6.º-A — Duração máxima das bolsas de investigação](artigo-0006-a.md)
+
+[Artigo 6.º-B — Atividades letivas no ensino superior](artigo-0006-b.md)
+
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
+
+[Assinatura](assinatura.md)
