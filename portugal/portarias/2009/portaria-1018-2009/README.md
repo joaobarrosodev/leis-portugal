@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-09-10 | Portaria n.º 1018/2009 |
+| 2020-07-17 | Portaria n.º 172/2020 |
