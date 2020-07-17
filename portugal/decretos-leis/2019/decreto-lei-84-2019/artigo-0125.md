@@ -23,3 +23,5 @@ d) No final de junho e de dezembro, a demonstração da realização de despesa 
 7 - A DGO e a DGAL partilham a informação prestada nos termos do presente artigo, podendo, no âmbito das respetivas atribuições, solicitar informações adicionais às entidades constantes do n.º 4.
 
 8 - Os municípios ficam dispensados do cumprimento do disposto no artigo 8.º do Decreto-Lei n.º 54-A/99, de 22 de fevereiro, na sua redação atual.
+
+> Alterado pelo/a [Declaração de Retificação n.º 40-A/2019 - Diário da República n.º 163/2019, 1º Suplemento, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-a-2019-124220733)

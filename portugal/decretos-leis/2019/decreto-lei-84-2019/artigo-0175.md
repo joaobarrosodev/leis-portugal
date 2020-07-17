@@ -102,7 +102,7 @@ vii) [...];
 
 viii) [...];
 
-ix) Um dos representantes da Unidade de Implementação da nova Lei de Enquadramento Orçamental;
+ix) Um dos representantes da Unidade de Implementação da nova Lei de Enquadramento Orçamental.
 
 b) [...].
 
@@ -113,3 +113,5 @@ b) [...].
 4 - [...].
 
 5 - [...].»
+
+> Retificado pelo/a [Declaração de Retificação n.º 40-A/2019 - Diário da República n.º 163/2019, 1º Suplemento, Série I de 2019-08-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/40-a-2019-124220733), em vigor a partir de 2019-06-29
