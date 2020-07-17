@@ -262,4 +262,6 @@ XI - Serviços na área da agricultura e do mar, sempre que excecionalmente mobi
 
 100000216
 
+> Revogado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 39-A/2020 - Diário da República n.º 137/2020, 1º Suplemento, Série I de 2020-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-a-2020-138217278), em vigor a partir de 2020-07-17
+
 > Alterado pelo/a Artigo 3.º do/a [Portaria n.º 97/2020 - Diário da República n.º 76-B/2020, Série I de 2020-04-19](https://diariodarepublica.pt/dr/detalhe/portaria/97-2020-131981889), em vigor a partir de 2020-04-20, produz efeitos a partir de 2020-04-18
