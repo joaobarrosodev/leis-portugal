@@ -1,4 +1,4 @@
-### 4.5. O programa para o ambiente e a ação climática (LIFE) ([^31^](http://publications.europa.eu/resource/cellar/c6512314-961f-11ea-aac4-01aa75ed71a1.0020.03/DOC_1#E0031)) e o acervo ambiental
+### 4.5. O programa para o ambiente e a ação climática (LIFE) ([^31^](http://publications.europa.eu/resource/cellar/720e3e0e-d0e7-11ea-adf7-01aa75ed71a1.0020.02/DOC_1#E0031)) e o acervo ambiental
 
 1. Os Estados-Membros e a Comissão devem, através de um maior enfoque temático nos programas e da aplicação do princípio do desenvolvimento sustentável em conformidade com o artigo 8.º, procurar explorar as sinergias com os instrumentos de política da União (de financiamento ou não) relacionados com as medidas de adaptação às alterações climáticas e para a sua redução, para a proteção ambiental e a eficiência dos recursos.
 
