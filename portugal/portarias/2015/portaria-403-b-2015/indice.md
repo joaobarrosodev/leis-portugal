@@ -6,7 +6,7 @@
 
 [Artigo 2.º — Aprovação e renovação do punção de responsabilidade](artigo-0002.md)
 
-[Artigo 3.º — Licenças de atividade](artigo-0003.md)
+[Artigo 3.º — Títulos de atividade](artigo-0003.md)
 
 [Artigo 4.º — Título profissional](artigo-0004.md)
 
@@ -44,6 +44,10 @@
 
 [Artigo 21.º — Regime bonificado](artigo-0021.md)
 
+[Artigo 21.º-A — Atualização das taxas](artigo-0021-a.md)
+
 [Artigo 22.º — Norma revogatória](artigo-0022.md)
 
 [Artigo 23.º — Entrada em vigor](artigo-0023.md)
+
+[Assinatura](assinatura.md)

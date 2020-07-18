@@ -1,16 +1,16 @@
 ###### Artigo 6.º — Serviços de ensaio e marcação de artigos com metal precioso
 
-Pela prestação do serviço de ensaio e marcação previsto e regulado nos artigos 77.º a 80.º do RJOC, são devidas taxas cujos montantes são calculados nos termos a seguir indicados:
+Pela prestação do serviço de ensaio e marcação regulado na Portaria n.º 374-A/2017, de 31 de outubro, são devidas taxas cujos montantes são calculados nos termos a seguir indicados:
 
-1 - Artigos com metal precioso:
+1) Artigos com metal precioso:
 
-a) Platina: por cada grama ou fração, ou por cada artigo até 1 g - 0,5690 (euro);
+a) Platina: por cada grama ou fração, até 1 g - 0,5724 (euro);
 
-b) Ouro: por cada 2 g ou fração, ou por cada artigo até 2 g - 0,2538 (euro);
+b) Ouro: por cada 2 g ou fração, até 2 g - 0,2553 (euro);
 
-c) Paládio: por cada grama ou fração, ou por cada artigo até 1 g - 0,1269 (euro);
+c) Paládio: por cada grama ou fração, até 1 g - 0,1277 (euro);
 
-d) Prata: por cada 5 g ou fração, ou por cada artigo até 5 g - 0,1650 (euro).
+d) Prata: por cada 5 g ou fração, até 5 g - 0,1660 (euro).
 
 2 - Barras de metal precioso:
 
@@ -41,3 +41,5 @@ b) Ouro - 20 (euro) por unidade;
 c) Paládio - 20 (euro) por unidade;
 
 d) Prata - 5 (euro) por unidade.
+
+> Alterado pelo/a Artigo 1.º do/a [Portaria n.º 173/2020 - Diário da República n.º 138/2020, Série I de 2020-07-17](https://diariodarepublica.pt/dr/detalhe/portaria/173-2020-138217580), em vigor a partir de 2020-07-18
