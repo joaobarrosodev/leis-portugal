@@ -9,13 +9,3 @@
 Se fizer uso dessa possibilidade, o Estado-Membro notifica à Comissão e à AESA, em conformidade com o artigo 12.º, n.º 1, do Regulamento (CE) n.º 549/2004, os motivos da derrogação, a sua duração e o calendário de implementação do presente regulamento.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 26 de setembro de 2012.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
----

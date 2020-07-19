@@ -6,4 +6,4 @@ a) Notificar formalmente a OACI da retirada de todas as diferenças anteriorment
 
 b) Notificar a OACI das diferenças acordadas em comum constantes do suplemento ao anexo do presente regulamento.
 
-2. Em conformidade com o anexo 15 da Convenção de Chicago, os Estados-Membros devem publicar através de circulares de informação aeronáutica as diferenças acordadas em comum notificadas à OACI em conformidade com a alínea b) do n.º 1 do presente artigo, bem como quaisquer outras disposições que decorram de considerações locais relacionadas com a segurança e a defesa do espaço aéreo, em conformidade com a alínea a) do n.º 1 do presente artigo.
+2. Em conformidade com o anexo 15 da Convenção de Chicago, os Estados-Membros [**►C1**](http://publications.europa.eu/resource/celex/32012R0923R%2805%29) devem divulgar através de publicações de informação aeronáutica**◄** as diferenças acordadas em comum notificadas à OACI em conformidade com a alínea b) do n.º 1 do presente artigo, bem como quaisquer outras disposições que decorram de considerações locais relacionadas com a segurança e a defesa do espaço aéreo, em conformidade com a alínea a) do n.º 1 do presente artigo.

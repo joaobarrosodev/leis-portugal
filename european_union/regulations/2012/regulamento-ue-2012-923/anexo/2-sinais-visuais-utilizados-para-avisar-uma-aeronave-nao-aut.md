@@ -1,0 +1,3 @@
+### 2. SINAIS VISUAIS UTILIZADOS PARA AVISAR UMA AERONAVE NÃO AUTORIZADA QUE VOA OU ESTÁ PRESTES A ENTRAR NUMA ZONA RESTRITA, PROIBIDA OU DE PERIGO
+
+2.1. Quando são utilizados sinais visuais para avisar uma aeronave não autorizada que voa ou que está prestes a entrar numa zona restrita, proibida ou de perigo, tanto de dia como de noite, a série de projéteis lançados a partir do solo a intervalos de 10 segundos e que, ao rebentarem, produzem luzes vermelhas e verdes ou em forma de estrela, avisa uma aeronave não autorizada que voe ou que esteja prestes a entrar numa zona restrita, proibida ou de perigo de que deve tomar todas as medidas corretivas que se revelem necessárias.

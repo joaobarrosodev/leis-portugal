@@ -6,4 +6,4 @@ a) Para garantir a monitorização e a análise de todas as alterações adotada
 
 b) Se necessário, para elaborar propostas de alteração do anexo ao presente regulamento.
 
-2. As disposições do artigo 5.º do presente regulamento, relativo à retirada e à notificação das diferenças e à publicação em circulares de informação aeronáutica, e as disposições do artigo 7.º, relativo às alterações ao anexo, aplicam-se conforme adequado.
+2. As disposições do artigo 5.º do presente regulamento, relativo à retirada e à notificação das diferenças e à [**►C1**](http://publications.europa.eu/resource/celex/32012R0923R%2805%29) divulgação em publicações de informação aeronáutica**◄**, e as disposições do artigo 7.º, relativo às alterações ao anexo, aplicam-se conforme adequado.

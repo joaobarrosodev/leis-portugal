@@ -1,0 +1,5 @@
+### SERA.7005 Coordenação entre o operador da aeronave e os serviços de tráfego aéreo
+
+a) Ao cumprirem os seus objetivos, os órgãos dos serviços de tráfego aéreo devem ter em conta as necessidades dos operadores das aeronaves decorrentes das suas obrigações especificadas na legislação da União Europeia aplicável às operações aéreas, e, caso lhes seja pedido, fornecer a esses operadores ou aos seus representantes designados, todas as informações disponíveis que lhes permitam a eles ou aos seus representantes designados cumprir as suas responsabilidades;
+
+b) Se o operador de uma aeronave o pedir, as mensagens (incluindo os reportes de posição) recebidas pelos órgãos dos serviços de tráfego aéreo que digam respeito à operação, por esse operador de aeronave, da aeronave a que o serviço de controlo operacional é prestado devem, na medida do possível, ser imediatamente disponibilizadas ao operador da aeronave ou ao seu representante designado, em conformidade com procedimentos localmente acordados.

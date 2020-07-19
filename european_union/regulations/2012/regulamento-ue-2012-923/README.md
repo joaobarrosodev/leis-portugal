@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-10-13 | Regulamento de Execução (UE) n. ° 923/2012 da Comissão, de 26 de setembro de 2012 |
+| 2020-07-19 | REGULAMENTO (UE) 2015/340 e mais 3 atos |

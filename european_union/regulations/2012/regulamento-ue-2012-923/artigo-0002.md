@@ -4,8 +4,6 @@ Para efeitos do presente regulamento, entende-se por:
 
 1. «Exatidão», grau de conformidade entre o valor estimado ou medido e o valor verdadeiro;
 
-2. «Acordo ADS-C», plano de comunicação que estabelece em que condições se efetua a comunicação dos dados ADS-C (ou seja, os dados requeridos pelo órgão dos serviços de tráfego aéreo e a frequência dos reportes ADS-C, que devem ser acordados antes da utilização da ADS-C na prestação de serviços de tráfego aéreo);
-
 3. «Espaço aéreo com serviço consultivo», espaço aéreo de dimensões definidas, ou rota designada, em que está disponível um serviço consultivo de tráfego aéreo;
 
 4. «Rota com serviço consultivo», rota designada ao longo da qual está disponível o serviço consultivo de tráfego aéreo;
@@ -50,19 +48,19 @@ Para efeitos do presente regulamento, entende-se por:
 
 24. «Reporte aéreo (*air-report*)», reporte de uma aeronave em voo elaborado em conformidade com os requisitos aplicáveis à elaboração de reportes de posição, e reportes operacionais e/ou meteorológicos;
 
-25. «Rolagem no ar», movimento de um helicóptero/VTOL (aeronave de descolagem e aterragem vertical) acima da superfície de um aeródromo, normalmente com efeito de solo e a uma velocidade em relação ao solo geralmente inferior a 37 km/h (20 nós);
+25. «Rolagem no ar», movimento de um helicóptero/descolagem e aterragem vertical (VTOL) acima da superfície de um aeródromo, normalmente com efeito de solo e a uma velocidade terreno geralmente inferior a 37 km/h (20 nós);
 
 26. «Tráfego aéreo», todas as aeronaves em voo ou que efetuam operações na área de manobra de um aeródromo;
 
-27. «Serviço consultivo de tráfego aéreo», serviço prestado num espaço aéreo com serviço consultivo com o objetivo de garantir a separação, na medida do possível, entre aeronaves que efetuam operações de acordo com planos de voo IFR;
+27. «Serviço consultivo de tráfego aéreo», serviço prestado num espaço aéreo com serviço consultivo com o objetivo de garantir a separação, na medida do possível, entre aeronaves que efetuam operações de acordo com planos de voo segundo as regras de voo por instrumentos (IFR);
 
-28. «Autorização do controlo de tráfego aéreo», autorização concedida a uma aeronave para prosseguir a operação nas condições especificadas por um órgão de controlo de tráfego aéreo;
+28. «Autorização do controlo de tráfego aéreo (ATC)», autorização concedida a uma aeronave para prosseguir a operação nas condições especificadas por um órgão de controlo de tráfego aéreo;
 
 29. «Instrução do controlo de tráfego aéreo», diretivas emitidas pelo controlo de tráfego aéreo ao piloto para que execute uma determinada ação;
 
-30. «Serviço de controlo de tráfego aéreo», serviço prestado com o objetivo de: a) Evitar as colisões: 1) entre aeronaves, e 2) na área de manobra, entre aeronaves e obstáculos; e b) Manter um fluxo de tráfego aéreo ordenado e expedito;
+30. «Serviço de controlo de tráfego aéreo», serviço prestado com o objetivo de:
 
-a) Evitar as colisões: 1) entre aeronaves, e 2) na área de manobra, entre aeronaves e obstáculos; e
+a) Evitar as colisões:
 
 1) entre aeronaves, e
 
@@ -74,25 +72,25 @@ b) Manter um fluxo de tráfego aéreo ordenado e expedito;
 
 32. «Serviço de tráfego aéreo (ATS)», termo genérico usado para, conforme os casos, designar os serviços de informação de voo, os serviços de alerta, os serviços consultivos de tráfego aéreo, os serviços de controlo de tráfego aéreo (serviços de controlo de área, serviço de controlo de aproximação ou serviço de controlo do aeródromo);
 
-33. «Espaços aéreos de serviços de tráfego aéreo», espaços aéreos com dimensões definidas, enumerados alfabeticamente, nos quais podem operar tipos específicos de voos e para os quais são especificados serviços de tráfego aéreo e regras de operação;
+33. «Espaços aéreos dos serviços de tráfego aéreo (ATS)», espaços aéreos com dimensões definidas, designados enumerados alfabeticamente, nos quais podem operar tipos específicos de voos e para os quais são especificados serviços de tráfego aéreo e regras de operação;
 
-34. «Serviço de despacho de aeronaves», unidade criada com o objetivo de receber mensagens relacionadas com os serviços de tráfego aéreo e os planos de voo apresentados antes da partida;
+34. «Gabinete de despacho (ARO) dos serviços de tráfego aéreo (ATS)», unidade criada com o objetivo de receber mensagens relacionadas com os serviços de tráfego aéreo e os planos de voo submetidos antes da partida;
 
-35. «Órgão dos serviços de tráfego aéreo», termo genérico usado para, conforme os casos, designar o órgão de controlo de tráfego aéreo, o centro de informação de voo, o serviço de informação de voo do aeródromo ou o serviço de despacho de aeronaves;
+34-A. «Serviço de vigilância dos serviços de tráfego aéreo (ATS)», um serviço prestado diretamente por meio de um sistema de vigilância ATS;
+
+35. «Órgão dos serviços de tráfego aéreo (ATS)», termo genérico usado para, conforme os casos, designar o órgão de controlo de tráfego aéreo, o centro de informação de voo, o órgão do serviço de informação de voo de aeródromo ou o gabinete de despacho dos serviços de tráfego aéreo;
 
 36. «Corredor aéreo», área de controlo ou parte da mesma estabelecida em forma de corredor;
 
 37. «Serviço de alerta», serviço cujo objetivo é notificar os organismos competentes sempre que uma aeronave tenha necessidade da intervenção dos serviços de busca e salvamento e prestar assistência a esses organismos sempre que estes o solicitem;
 
-38. «Aeródromo alternante», aeródromo para o qual uma aeronave pode prosseguir quando se torna impossível ou desaconselhado prosseguir para ou aterrar no aeródromo de destino previsto. São aeródromos alternantes os seguintes: a) «Aeródromo alternante de descolagem», aeródromo alternante no qual uma aeronave pode aterrar se necessário imediatamente após a descolagem caso não seja possível utilizar o aeródromo de partida; b) «Aeródromo alternante em rota», aeródromo no qual uma aeronave pode aterrar após registar uma situação anormal ou de emergência em rota; c) «Aeródromo alternante em rota ETOPS», aeródromo alternante adequado e conveniente no qual um avião pode aterrar após registar uma paragem de motor ou outra situação anormal ou de emergência durante uma operação ETOPS em rota; d) «Aeródromo alternante de destino», aeródromo alternante para o qual uma aeronave pode seguir se não for possível ou aconselhável efetuar uma aterragem no aeródromo previsto;
+38. «Aeródromo alternante», aeródromo para o qual uma aeronave pode prosseguir quando se torna impossível ou desaconselhado prosseguir para ou aterrar no aeródromo de destino previsto, onde existam os serviços e instalações necessários, onde seja possível cumprir os requisitos de desempenho das aeronaves e que esteja operacional no momento em que está prevista a sua utilização. São aeródromos alternantes os seguintes:
 
-a) «Aeródromo alternante de descolagem», aeródromo alternante no qual uma aeronave pode aterrar se necessário imediatamente após a descolagem caso não seja possível utilizar o aeródromo de partida;
+a) «Aeródromo alternante de descolagem»: aeródromo alternante no qual uma aeronave pode aterrar se necessário imediatamente após a descolagem caso não seja possível utilizar o aeródromo de partida;
 
-b) «Aeródromo alternante em rota», aeródromo no qual uma aeronave pode aterrar após registar uma situação anormal ou de emergência em rota;
+b) «Aeródromo alternante em rota»: aeródromo alternante no qual uma aeronave pode aterrar caso seja necessário divergir quando em rota;
 
-c) «Aeródromo alternante em rota ETOPS», aeródromo alternante adequado e conveniente no qual um avião pode aterrar após registar uma paragem de motor ou outra situação anormal ou de emergência durante uma operação ETOPS em rota;
-
-d) «Aeródromo alternante de destino», aeródromo alternante para o qual uma aeronave pode seguir se não for possível ou aconselhável efetuar uma aterragem no aeródromo previsto;
+c) «Aeródromo alternante de destino»: aeródromo alternante no qual uma aeronave pode aterrar se não for possível ou aconselhável aterrar no aeródromo de aterragem previsto;
 
 39. «Altitude», distância vertical entre um nível, um ponto ou um objeto equiparado a um ponto e o nível médio do mar (MSL);
 
@@ -114,7 +112,9 @@ d) «Aeródromo alternante de destino», aeródromo alternante para o qual uma a
 
 48. «Vigilância automática dependente – contrato (ADS-C)», meio através do qual são transmitidos os termos de um acordo ADS-C entre o sistema no solo e as aeronaves, através de uma ligação de dados, especificando em que condições os reportes ADS-C são iniciados e os dados incluídos nessas comunicações;
 
-49. «Serviço automático de informação terminal (ATIS)», fornecimento automático de informação atualizada e de rotina às aeronaves à chegada e à partida ao longo de 24 horas ou num período de tempo específico: a) «Serviço automático de informação terminal através de uma ligação de dados (D-ATIS)», prestação de ATIS através de uma ligação de dados; b) «Serviço automático de informação terminal por voz (Voice-ATIS)», prestação de ATIS através de radiodifusão oral contínua e repetitiva;
+48-A. «Acordo de contrato (ADS-C) — vigilância automática dependente», plano de comunicação que estabelece em que condições se efetua a comunicação dos dados ADS-C (ou seja, os dados requeridos pelo órgão dos serviços de tráfego aéreo e a frequência dos reportes ADS-C, que devem ser acordados antes da utilização da ADS-C na prestação de serviços de tráfego aéreo);
+
+49. «Serviço automático de informação terminal (ATIS)», fornecimento automático de informação atualizada e de rotina às aeronaves à chegada e à partida ao longo de 24 horas ou num período de tempo específico:
 
 a) «Serviço automático de informação terminal através de uma ligação de dados (D-ATIS)», prestação de ATIS através de uma ligação de dados;
 
@@ -162,7 +162,7 @@ b) «Serviço automático de informação terminal por voz (Voice-ATIS)», prest
 
 70. «Hora estimada de saída da placa de estacionamento», hora em que se prevê que a aeronave inicie o movimento associado à partida;
 
-71. «Hora estimada de chegada», no caso dos voos IFR, a hora a que se prevê que a aeronave chegue à vertical do ponto designado, definido por referência a ajudas à navegação, a partir do qual se prevê dar início a um procedimento de aproximação por instrumentos ou, se o aeródromo não tiver associada qualquer ajuda à navegação, a hora a que a aeronave chegue à vertical do aeródromo. No caso dos voos VFR, a hora a que está previsto a aeronave chegar à vertical do aeródromo;
+71. «Hora estimada de chegada (ETA)», no caso dos voos IFR, a hora a que se prevê que a aeronave chegue à vertical do ponto designado, definido por referência a ajudas à navegação, a partir do qual se prevê dar início a um procedimento de aproximação por instrumentos ou, se o aeródromo não tiver associada qualquer ajuda à navegação, a hora a que a aeronave chegue à vertical do aeródromo. No caso dos voos de acordo com as regras do voo visual (VFR), a hora a que está previsto a aeronave chegar à vertical do aeródromo;
 
 72. «Hora prevista de aproximação», a hora a que o ATC prevê que uma aeronave, na sequência de um atraso, abandone a posição de espera para executar a sua aproximação com vista à aterragem. A hora efetiva de abandono da posição de espera dependerá da autorização de aproximação;
 
@@ -200,13 +200,19 @@ b) «Serviço automático de informação terminal por voz (Voice-ATIS)», prest
 
 89. «IMC», sigla usada para designar as condições meteorológicas de voo por instrumentos;
 
-90. «Procedimento de aproximação por instrumentos (IAP)», conjunto de manobras predefinidas por referência a instrumentos de voo, com uma margem especificada de proteção contra obstáculos desde a posição de aproximação inicial ou, quando aplicável, desde o início de uma rota de chegada definida até um ponto a partir do qual pode ser completada uma aterragem e, se a aterragem não for completada, até uma posição em que são aplicáveis os critérios de espera ou em rota livre de obstáculos. Os procedimentos de aproximação por instrumentos são classificados do seguinte modo: a) *Procedimento de aproximação de não precisão (NPA*), procedimento de aproximação por instrumentos que utiliza o guiamento lateral, mas não o guiamento vertical; b) *Procedimento de aproximação com guiamento vertical (APV*), procedimento de aproximação por instrumentos que utiliza o guiamento lateral e vertical, mas que não cumpre os requisitos estabelecidos para as operações de aproximação e de aterragem de precisão; c) *Procedimento de aproximação de precisão (PA*), procedimento de aproximação por instrumentos que utiliza o guiamento lateral e vertical de precisão respeitando os mínimos determinados em função da categoria de operação;
+89-A. «Operação de aproximação por instrumentos», uma aproximação e aterragem que utiliza instrumentos para guiamento da navegação com base num procedimento de aproximação por instrumentos. Existem dois métodos para realizar operações de aproximação por instrumentos:
 
-a) *Procedimento de aproximação de não precisão (NPA*), procedimento de aproximação por instrumentos que utiliza o guiamento lateral, mas não o guiamento vertical;
+a) uma operação de aproximação por instrumentos bidimensional (2D), que utiliza apenas o guiamento de navegação lateral; e
 
-b) *Procedimento de aproximação com guiamento vertical (APV*), procedimento de aproximação por instrumentos que utiliza o guiamento lateral e vertical, mas que não cumpre os requisitos estabelecidos para as operações de aproximação e de aterragem de precisão;
+b) uma operação de aproximação por instrumentos tridimensional (3D), que utiliza o guiamento de navegação lateral e vertical;
 
-c) *Procedimento de aproximação de precisão (PA*), procedimento de aproximação por instrumentos que utiliza o guiamento lateral e vertical de precisão respeitando os mínimos determinados em função da categoria de operação;
+90. «Procedimento de aproximação por instrumentos (IAP)», conjunto de manobras predefinidas por referência a instrumentos de voo, com uma margem especificada de proteção contra obstáculos desde a posição de aproximação inicial ou, quando aplicável, desde o início de uma rota de chegada definida até um ponto a partir do qual pode ser completada uma aterragem e, se a aterragem não for completada, até uma posição em que são aplicáveis os critérios de espera ou em rota livre de obstáculos. Os procedimentos de aproximação por instrumentos são classificados do seguinte modo:
+
+a) *Procedimento de aproximação de não precisão (NPA)*. Um procedimento de aproximação por instrumentos concebido para operações de aproximação por instrumentos 2D de tipo A;
+
+b) *Procedimento de aproximação com guiamento vertical (APV)*. Um procedimento de aproximação por instrumentos de navegação baseada no desempenho (PBN) concebido para operações de aproximação por instrumentos 3D de tipo A;
+
+c) *Procedimento de aproximação de precisão (PA)*. Um procedimento de aproximação por instrumentos baseado em sistemas de navegação (ILS, MLS, GLS e SBAS Cat I) concebido para operações de aproximação por instrumentos 3D de tipo A ou B;
 
 91. «Condições meteorológicas de voo por instrumentos (IMC)», condições meteorológicas expressas em termos de visibilidade, distância às nuvens e teto de nuvens, inferiores aos mínimos especificados para as condições meteorológicas de voo visual;
 
@@ -216,13 +222,19 @@ c) *Procedimento de aproximação de precisão (PA*), procedimento de aproximaç
 
 94. «Área de manobra», parte de um aeródromo destinada à descolagem, à aterragem e à rolagem de aeronaves, excluindo as placas de estacionamento;
 
+94-A. «Combustível mínimo», expressão utilizada para descrever uma situação em que a quantidade de combustível atingiu um nível tal que a aeronave é obrigada a aterrar num aeródromo específico e o voo não admite qualquer atraso adicional;
+
 95. «Modo (SSR)», identificador convencional relacionado com funções específicas dos sinais de interrogação emitidos por um interrogador SSR. Existem quatro modos especificados no anexo 10 da OACI: A, C, S e intermodo;
+
+95-A. «Aeromodelo», uma aeronave não tripulada, que não uma aeronave-brinquedo, com um massa operacional não superior aos limites estabelecidos pela autoridade competente, capaz de voo sustentado na atmosfera e utilizada exclusivamente para exibição ou atividades recreativas;
+
+95-B. «Área montanhosa»: área em que o perfil do terreno sofre modificações, em que as mudanças da elevação do terreno excedem 900 m (3 000 pés) numa distância de 18,5 km (10,0 NM);
 
 96. «Área de movimento», parte do aeródromo destinada à descolagem, à aterragem e à rolagem de aeronaves, composta pela área de manobra e pela(s) placa(s) de estacionamento;
 
 97. «Noite», as horas compreendidas entre o fim do crepúsculo civil vespertino e o início do crepúsculo civil matutino. O crepúsculo civil termina ao fim da tarde, quando o centro do disco solar se situa 6 graus abaixo da linha do horizonte e começa de manhã quando o centro do disco solar se situa 6 graus abaixo da linha do horizonte;
 
-98. «Obstáculo», todos os objetos fixos (temporários ou permanentes) e móveis ou partes dos mesmos: a) Localizados numa área destinada ao movimento de aeronaves no solo; ou b) Erguidos acima de uma superfície definida para proteger as aeronaves em voo; ou c) Situados fora dessas superfícies definidas e que tenham sido avaliados como um perigo para a navegação aérea;
+98. «Obstáculo», todos os objetos fixos (temporários ou permanentes) e móveis ou partes dos mesmos:
 
 a) Localizados numa área destinada ao movimento de aeronaves no solo; ou
 
@@ -236,7 +248,7 @@ c) Situados fora dessas superfícies definidas e que tenham sido avaliados como 
 
 101. «Altitude-pressão», pressão atmosférica expressa em termos da altitude correspondente a essa pressão na atmosfera-padrão, conforme definido no anexo 8, parte 1, à Convenção de Chicago;
 
-102. «Uso problemático de substâncias», uso de uma ou mais substâncias psicoativas pelo pessoal da aviação, de tal modo que: a) Constitui um perigo direto para o utilizador ou põe em risco a vida, a saúde ou o bem-estar de terceiros; e/ou b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou físico;
+102. «Uso problemático de substâncias», uso de uma ou mais substâncias psicoativas pelo pessoal da aviação, de tal modo que:
 
 a) Constitui um perigo direto para o utilizador ou põe em risco a vida, a saúde ou o bem-estar de terceiros; e/ou
 
@@ -244,7 +256,7 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 103. «Área proibida», espaço aéreo de dimensões definidas, sobre o território ou sobre as águas territoriais de um Estado, no qual o voo de aeronaves é proibido;
 
-104. «Substâncias psicoativas», álcool, opiáceos, canabinóides, sedativos e hipnóticos, cocaína, outros psicoestimulantes, alucinogénios e solventes voláteis, com exceção do café e do tabaco;
+104. «Substância psicoativa», álcool, opiáceos, canabinóides, sedativos e hipnóticos, cocaína, outros psicoestimulantes, alucinogénios e solventes voláteis, com exceção da cafeína e do tabaco;
 
 105. «Radar», dispositivo de deteção de rádio que fornece informações sobre a distância, o azimute e/ou o grau de elevação de objetos;
 
@@ -264,11 +276,11 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 113. «Pista», área retangular definida num aeródromo terrestre, preparada para a aterragem e a descolagem de aeronaves;
 
-114. «Posição de espera na pista», posição designada destinada a proteger uma pista, uma superfície delimitadora de obstáculos ou uma área sensível/crítica de um ILS/MLS, na qual as aeronaves e os veículos em rolagem devem parar e esperar, salvo indicação em contrário da torre de controlo do aeródromo;
+114. «Posição de espera na pista», posição designada destinada a proteger uma pista, uma superfície limitadora de obstáculos ou uma área sensível/crítica de um sistema de aterragem por instrumentos (ILS) ou de um sistema de aterragem por micro-ondas (MLS), na qual as aeronaves em rolagem e os veículos têm de parar e esperar, salvo indicação em contrário da torre de controlo do aeródromo;
 
 115. «Alcance visual da pista (RVR)», a distância ao longo da qual, no eixo de uma pista, o piloto de uma aeronave pode ver a sinalização de superfície da pista ou as luzes que a delimitam ou identificam o seu eixo;
 
-116. «Pessoal crítico para a segurança», pessoas que podem pôr em perigo a segurança da aviação se cumprirem as suas obrigações e desempenharem as suas funções de forma inadequada, incluindo, nomeadamente, a tripulação, o pessoal afeto à manutenção das aeronaves e os controladores de tráfego aéreo;
+116. «Pessoal crítico para a segurança», pessoas que podem pôr em perigo a segurança da aviação se cumprirem as suas obrigações e desempenharem as suas funções de forma inadequada, incluindo a tripulação, o pessoal afeto à manutenção das aeronaves, o pessoal afeto às operações de aeródromo, o pessoal de salvamento e combate a incêndios, o pessoal de manutenção, o pessoal com acesso sem escolta à área de movimento e os controladores de tráfego aéreo;
 
 117. «Planador», aeronave mais pesada do que o ar sustentada em voo pela reação dinâmica do ar contra as suas superfícies fixas de elevação e cujo voo livre não depende de um motor, incluindo a asa-delta, o parapente e outros aparelhos comparáveis;
 
@@ -288,7 +300,7 @@ b) Causa ou agrava um problema ou distúrbio profissional, social, mental ou fí
 
 125. «Rolagem», movimentos realizados por uma aeronave na superfície de um aeródromo ou de um local de operação, pelos seus próprios meios, com exceção da descolagem e da aterragem;
 
-126. «Caminho de circulação», via definida num aeródromo terrestre destinada à circulação de aeronaves e que visa estabelecer a ligação entre uma parte do aeródromo e outra, incluindo: a) Caminho de circulação até à posição de estacionamento da aeronave: parte de uma placa designada como caminho de circulação exclusivamente destinado a permitir o acesso à posição de estacionamento da aeronave; b) Caminho de circulação na placa de estacionamento: parte de um sistema de caminhos de circulação numa placa de estacionamento destinada a materializar um percurso que permite atravessar a placa; c) Caminho de circulação de saída rápida: caminho de circulação em ângulo agudo, de ligação a uma pista, concebido para permitir aos aviões à aterragem virarem a velocidades mais elevadas do que as registadas noutros caminhos de circulação de saída, reduzindo assim o tempo de ocupação da pista;
+126. «Caminho de circulação», via definida num aeródromo terrestre destinada à circulação de aeronaves e que visa estabelecer a ligação entre uma parte do aeródromo e outra, incluindo:
 
 a) Caminho de circulação até à posição de estacionamento da aeronave: parte de uma placa designada como caminho de circulação exclusivamente destinado a permitir o acesso à posição de estacionamento da aeronave;
 
@@ -300,11 +312,13 @@ c) Caminho de circulação de saída rápida: caminho de circulação em ângulo
 
 128. «Soleira de pista», o início da parte da pista que pode ser utilizada para realizar aterragens;
 
-129. «Tempo total estimado»: a) No caso dos voos IFR, o tempo estimado necessário, a contar da descolagem, para atingir um ponto designado definido com referência a ajudas à navegação, a partir do qual está previsto iniciar um procedimento de aproximação por instrumentos ou, caso o aeródromo de destino não disponha de ajudas à navegação associadas, para atingir o aeródromo de destino; b) No caso dos voos VFR, o tempo estimado necessário a contar da descolagem para atingir o aeródromo de destino;
+129. «Tempo total estimado»:
 
 a) No caso dos voos IFR, o tempo estimado necessário, a contar da descolagem, para atingir um ponto designado definido com referência a ajudas à navegação, a partir do qual está previsto iniciar um procedimento de aproximação por instrumentos ou, caso o aeródromo de destino não disponha de ajudas à navegação associadas, para atingir o aeródromo de destino;
 
 b) No caso dos voos VFR, o tempo estimado necessário a contar da descolagem para atingir o aeródromo de destino;
+
+129-A. «Aeronaves-brinquedo», uma aeronave não tripulada concebida ou destinada, exclusivamente ou não, a ser utilizada para fins lúdicos por crianças de idade inferior a 14 anos;
 
 130. «Rota», projeção na superfície terrestre da trajetória de uma aeronave, cuja direção, em qualquer ponto, é geralmente expressa em graus a contar do Norte (verdadeiro, magnético ou de quadrícula);
 
@@ -328,7 +342,7 @@ b) No caso dos voos VFR, o tempo estimado necessário a contar da descolagem par
 
 140. «Voo VFR», voo operado segundo as regras de voo visual;
 
-141. «Visibilidade», visibilidade para fins aeronáuticos, sendo o valor mais elevado dos seguintes: a) A maior distância a que um objeto de cor negra de dimensões adequadas, localizado junto ao solo, pode ser avistado e reconhecido quando observado contra um fundo iluminado; b) A maior distância a que luzes com uma intensidade próxima de 1 000 candelas podem ser avistadas e identificadas contra um fundo não iluminado;
+141. «Visibilidade», visibilidade para fins aeronáuticos, sendo o valor mais elevado dos seguintes:
 
 a) A maior distância a que um objeto de cor negra de dimensões adequadas, localizado junto ao solo, pode ser avistado e reconhecido quando observado contra um fundo iluminado;
 
