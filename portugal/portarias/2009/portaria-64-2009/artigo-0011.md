@@ -1,13 +1,17 @@
 ###### Artigo 11.º — Impedimentos
 
-1 - As entidades credenciadas estão impedidas de:
+1 - As entidades credenciadas estão impedidas de realizar:
 
-a) Realizar vistorias de SCIE a edificações, cujo projecto ou medidas tenham merecido parecer seu;
+a) Vistorias de SCIE a edificações cujo projeto ou medidas tenham sido objeto de parecer seu;
 
-b) Realizar inspecções de SCIE a edificações, por si vistoriadas.
+b) A primeira inspeção regular de SCIE a edifícios ou recintos por si vistoriadas ou que não tenham sido objeto de vistoria no âmbito da SCIE mas cujo projeto ou medidas de autoproteção tenham sido objeto de parecer seu;
 
-2 - São ainda casos de impedimento emitir pareceres ou realizar vistorias e inspecções sobre determinado processo, quando:
+c) Duas inspeções regulares consecutivas ao mesmo edifício ou recinto.
+
+2 - As entidades credenciadas estão, ainda, impedidas de emitir pareceres ou realizar vistorias e inspeções relativas a determinado processo quando:
 
 a) Nele tenha interesse, por si, como representante ou como gestor de negócios;
 
 b) Por si ou como representante de outra pessoa, nele tenha interesse o seu cônjuge, algum parente ou afim em linha recta ou até ao 2.º grau da linha colateral, bem como qualquer outra pessoa que com ele viva em economia comum ou união de facto.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 148/2020 - Diário da República n.º 118/2020, Série I de 2020-06-19](https://diariodarepublica.pt/dr/detalhe/portaria/148-2020-136168879), em vigor a partir de 2020-07-19

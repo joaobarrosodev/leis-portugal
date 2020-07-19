@@ -8,13 +8,13 @@
 
 [Artigo 3.º — Credenciação](artigo-0003.md)
 
-[Artigo 4.º — Pré-requisitos para credenciação](artigo-0004.md)
+[Artigo 4.º — Requisitos para a credenciação](artigo-0004.md)
 
 [Artigo 5.º — Documentos que instruem o processo de credenciação](artigo-0005.md)
 
 [Artigo 6.º — Prova e validade da credenciação](artigo-0006.md)
 
-[Artigo 7.º — Prazos](artigo-0007.md)
+[Artigo 7.º — Procedimentos](artigo-0007.md)
 
 [Artigo 8.º — Poderes de autoridade](artigo-0008.md)
 
@@ -30,6 +30,6 @@
 
 [Artigo 14.º — Pagamento de serviços](artigo-0014.md)
 
-[Artigo 15.º — Inspecções às entidades credenciadas](artigo-0015.md)
+[Artigo 15.º — Auditorias às entidades credenciadas](artigo-0015.md)
 
 [Assinatura](assinatura.md)
