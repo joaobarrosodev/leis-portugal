@@ -55,3 +55,7 @@
 [Artigo 24.º — Cumulação de apoios](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo](anexo/anexo.md)

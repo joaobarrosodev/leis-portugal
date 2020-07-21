@@ -8,8 +8,10 @@
 
 4 - Podem beneficiar deste apoio as candidaturas que cumpram cumulativamente as seguintes condições:
 
-a) Apresentem uma quantidade mínima de 40 hectolitros;
+a) Apresentem uma quantidade mínima de 20 hectolitros;
 
 b) Sejam vinhos armazenados em território nacional à data da candidatura;
 
 c) Sejam vinhos elaborados pelo beneficiário, ou sob a sua responsabilidade e do qual seja proprietário, ou, no caso de agrupamento de produtores, sob a responsabilidade dos seus membros.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 174-A/2020 - Diário da República n.º 139/2020, 1º Suplemento, Série I de 2020-07-20](https://diariodarepublica.pt/dr/detalhe/portaria/174-a-2020-138461832), em vigor a partir de 2020-07-21
