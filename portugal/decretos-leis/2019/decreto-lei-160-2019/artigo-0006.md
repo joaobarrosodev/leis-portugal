@@ -7,3 +7,7 @@
 3 - Os atos das entidades gestoras impositivos de encargos ou deveres gozam de força executiva.
 
 4 - Os custos decorrentes da transferência de volumes de água de outros aproveitamentos hidráulicos são repartidos entre os utilizadores em função dos consumos efetivos, não sendo aplicáveis os coeficientes previstos no n.º 5 do artigo 9.º do Decreto-Lei n.º 311/2007, de 17 de setembro.
+
+5 - Nas transferências de volumes de água do Empreendimento de Fins Múltiplos de Alqueva para o aproveitamento do Monte Novo é aplicável o tarifário em vigor naquele empreendimento.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 42/2020 - Diário da República n.º 139/2020, Série I de 2020-07-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/42-2020-138382326), em vigor a partir de 2020-07-21
