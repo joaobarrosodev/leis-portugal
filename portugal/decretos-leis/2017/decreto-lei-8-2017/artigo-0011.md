@@ -1,7 +1,9 @@
-###### Artigo 11.º — Criação de equipas de sapadores florestais
+###### Artigo 11.º — Criação de equipas e de brigadas de sapadores florestais
 
-1 - O procedimento para a criação de equipas de sapadores florestais é estabelecido por despacho do membro do Governo responsável pela área das florestas, mediante proposta do ICNF, I. P.
+1 - O procedimento para a criação de equipas e de brigadas de sapadores florestais é estabelecido por despacho do membro do Governo responsável pela área das florestas, mediante proposta do ICNF, I. P.
 
-2 - A proposta do ICNF, I. P., a que se refere o número anterior deve considerar o número de equipas a criar, respetivo enquadramento financeiro e os critérios de prioridade a aplicar na seleção das candidaturas que, entre outros parâmetros, devem incluir a taxa de ocupação florestal e a perigosidade de ocorrência de incêndio florestal.
+2 - A proposta do ICNF, I. P., a que se refere o número anterior deve considerar o número de equipas a criar e respetivas áreas de intervenção, e os critérios de prioridade a aplicar na seleção das candidaturas que, entre outros parâmetros, devem incluir a taxa de ocupação florestal e a perigosidade de ocorrência de incêndio florestal.
 
-3 - As equipas de sapadores florestais são criadas por deliberação do conselho diretivo do ICNF, I. P.
+3 - As equipas e brigadas de sapadores florestais são criadas pelo ICNF, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23

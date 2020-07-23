@@ -1,13 +1,23 @@
 ###### Artigo 4.º — Formação do sapador florestal
 
-1 - Sem prejuízo do disposto no n.º 4 do artigo seguinte, a certificação de sapador florestal é obtida após conclusão com aproveitamento das unidades de formação de curta duração (UFCD) do Catálogo Nacional de Qualificações, que conferem as competências necessárias ao exercício das funções definidas no artigo anterior e ministrado por entidade formadora acreditada que integre a rede de entidades formadoras no âmbito do Sistema Nacional de Qualificações (SNQ).
+1 - A qualificação profissional de sapador florestal é obtida após conclusão com aproveitamento das unidades de formação de curta duração (UFCD) do Referencial de Formação de Sapador Florestal (RFSF) inserido no Catálogo Nacional de Qualificações, que conferem as competências necessárias ao exercício das funções definidas no artigo anterior e ministrado por entidade formadora acreditada e reconhecida pelo ICNF, I. P., que integre a rede de entidades formadoras no âmbito do Sistema Nacional de Qualificações (SNQ).
 
-2 - Os sapadores florestais que exerçam funções de chefe de equipa devem ter ainda uma formação complementar à de sapador florestal, na área de gestão e liderança de equipa, enquadrada no Catálogo Nacional de Qualificações.
+2 - Sem prejuízo do disposto no n.º 4 do artigo seguinte, o sapador florestal inicia a atividade após a obtenção da certificação parcial de grau um do RFSF.
 
-3 - As UFCD que constituem os cursos de formação inicial, formação contínua e formação complementar de sapador florestal, são definidas pelo ICNF, I. P., em articulação com a Agência Nacional para a Qualificação e o Ensino Profissional, I. P.
+3 - A certificação parcial de grau dois do RFSF permite ao sapador florestal obter a credenciação como operacional de queima.
 
-4 - O ICNF, I. P., em articulação com as entidades titulares das equipas de sapadores florestais e as entidades formadoras que integram o SNQ, deve promover a realização de planos plurianuais de formação, que respondam às necessidades de formação dos sapadores florestais, no âmbito da certificação para novos elementos e da formação contínua, sem prejuízo da formação adquirida em contexto real de trabalho.
+4 - A conclusão com aproveitamento de 800 horas do RFSF confere as competências necessárias para a obtenção da qualificação profissional de sapador florestal.
 
-5 - A formação contínua, referida no número anterior, aplica-se a todos os profissionais em exercício, devendo ser efetuada, pelo menos, de cinco em cinco anos e ministrada pelas entidades referidas no n.º 1.
+5 - O ICNF, I. P., é a autoridade competente para proceder ao reconhecimento da Qualificação Profissional de Sapador Florestal, nos termos do disposto na Portaria n.º 90/2012, de 30 de março, e das Certificações Parciais de Grau um e Grau dois, e a quem compete as respetivas emissões e inserção no SIGO.
 
-6 - O ICNF, I. P., é a entidade responsável por assegurar a existência de oferta formativa prevista no presente artigo.
+6 - Os sapadores florestais que exerçam funções de chefe de equipa devem ter ainda uma formação complementar à de sapador florestal, na área de gestão e liderança de equipa, enquadrada no Catálogo Nacional de Qualificações.
+
+7 - O ICNF, I. P., em articulação com as entidades titulares das equipas de sapadores florestais e as entidades formadoras que integram o SNQ, deve promover a realização de planos plurianuais de formação, que respondam às necessidades de formação dos sapadores florestais, no âmbito da qualificação profissional para novos elementos e da formação contínua, sem prejuízo da formação adquirida em contexto real de trabalho.
+
+8 - O sapador florestal deve ter a formação completa de 800 horas, constante do RFSF, até cinco anos após a contratação na entidade titular, de forma a obter a qualificação profissional.
+
+9 - De cinco em cinco anos, os sapadores florestais, com qualificação profissional, devem efetuar ações de reciclagem ministrada pelo ICNF, I. P., ou pelas entidades referidas no n.º 1.
+
+10 - Os sapadores florestais, operadores de maquinaria, devem dispor de formação profissional adequada ao tipo de máquina, conforme estabelecido pelo Instituto da Mobilidade e dos Transportes, I. P.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23

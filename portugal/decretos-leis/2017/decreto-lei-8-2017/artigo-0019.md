@@ -8,8 +8,14 @@
 
 4 - A concessão de apoio ao funcionamento das equipas de sapadores florestais reveste a forma de subsídio a fundo perdido e tem como contrapartida a prestação de serviço público.
 
-5 - O montante do apoio anual ao funcionamento das equipas de sapadores florestais atribuído pelo Estado é definido por despacho do membro do Governo responsável pela área das florestas, que detém a gestão do Fundo Florestal Permanente, tendo como valor máximo anual (euro) 40 000,00.
+5 - O montante do apoio anual ao funcionamento das equipas de sapadores florestais atribuído pelo Estado é definido por despacho do membro do Governo responsável pela área das florestas, que detém a gestão do Fundo Florestal Permanente, tendo como valor máximo anual (euro) 45 000,00.
 
-6 - O valor máximo anual indicado no número anterior é atualizado com periodicidade não inferior a cinco anos.
+6 - O montante máximo do apoio anual referido no número anterior pode ser majorado até um valor máximo de (euro) 15 000 por equipa, quando a entidade titular seja uma entidade intermunicipal detentora de brigada ou brigadas de sapadores florestais que prestem exclusivamente serviço público.
 
-> Nota: [Artigo 4.º, Decreto-Lei n.º 10/2025 - Diário da República n.º 35/2025, Série I de 2025-02-19](https://diariodarepublica.pt/dr/detalhe/decreto-lei/10-2025-907934880) 1. A alteração introduzida aos n.ºs 5, 6, 7 e 9 do presente artigo produz efeitos desde 1 de janeiro de 2024; 2. A alteração introduzida ao n.º 8 do presente artigo produz efeitos desde 1 de janeiro de 2026.
+7 - Os montantes referidos nos números anteriores são atribuídos da seguinte forma:
+
+a) 50 % sob a forma de adiantamento, entregue com a apresentação do relatório de atividades do ano anterior e o plano de atividades do ano a que diz respeito;
+
+b) Os restantes pagamentos são efetuados em função da taxa de execução apresentada nos relatórios de atividades.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23

@@ -2,10 +2,12 @@
 
 1 - As equipas de sapadores florestais com áreas de intervenção próximas, dentro de um mesmo concelho ou em concelhos adjacentes podem, para efeitos de maior operacionalidade e eficácia no exercício da atividade de silvicultura preventiva, nomeadamente pela utilização partilhada de equipamento mecânico para remoção de biomassa florestal, agrupar-se constituindo, assim, um agrupamento de equipas de sapadores florestais.
 
-2 - A constituição de um agrupamento de equipas de sapadores florestais implica a obtenção, por parte de todas as entidades titulares, de acordo escrito com todos os sapadores florestais para poderem desempenhar funções em outras áreas de intervenção, conquanto tal possibilidade não conste nos termos iniciais da contratação respetiva.
+2 - A constituição de um agrupamento de equipas de sapadores florestais implica a obtenção, por parte de todas as entidades titulares, de protocolo de colaboração que define as regras de empenhamento do agrupamento e encargos decorrentes do seu funcionamento e utilização e gestão do equipamento comum.
 
-3 - A constituição de um agrupamento de equipas de sapadores florestais está sujeita a autorização do ICNF, I. P., que dá conhecimento às respetivas comissões municipais de defesa da floresta para consideração nas medidas e ações dos respetivos planos municipais de defesa da floresta contra incêndios.
+3 - A constituição de um agrupamento de equipas de sapadores florestais está sujeita a autorização do ICNF, I. P., que dá conhecimento às respetivas comissões municipais de defesa da floresta.
 
-4 - As regras relativas ao funcionamento do agrupamento de equipas de sapadores florestais, nomeadamente de utilização e gestão do equipamento comum, são definidas em regulamento das entidades titulares das equipas agrupadas e que deve acompanhar o pedido de autorização referido no número anterior.
+4 - (Revogado.)
 
 5 - Aos agrupamentos de equipas de sapadores florestais pode ser cedido equipamento coletivo específico para o desenvolvimento conjunto das suas funções na área da silvicultura preventiva.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23

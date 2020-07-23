@@ -14,6 +14,10 @@
 
 [Artigo 6.º — Agrupamento de equipas de sapadores florestais](artigo-0006.md)
 
+[Artigo 6.º-A — Brigada de sapadores florestais](artigo-0006-a.md)
+
+[Artigo 6.º-B — Planeamento e orientação técnica das equipas, agrupamentos e brigadas de sapadores florestais](artigo-0006-b.md)
+
 [Artigo 7.º — Equipamento individual e coletivo das equipas de sapadores florestais](artigo-0007.md)
 
 [Artigo 8.º — Área de intervenção das equipas de sapadores florestais](artigo-0008.md)
@@ -22,7 +26,7 @@
 
 [Artigo 10.º — Regime jurídico de emprego](artigo-0010.md)
 
-[Artigo 11.º — Criação de equipas de sapadores florestais](artigo-0011.md)
+[Artigo 11.º — Criação de equipas e de brigadas de sapadores florestais](artigo-0011.md)
 
 [Artigo 12.º — Reconhecimento de equipas de sapadores florestais](artigo-0012.md)
 
@@ -51,3 +55,5 @@
 [Artigo 24.º — Norma revogatória](artigo-0024.md)
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
+
+[Assinatura](assinatura.md)

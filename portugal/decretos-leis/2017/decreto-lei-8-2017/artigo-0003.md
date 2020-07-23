@@ -8,8 +8,12 @@ b) Manutenção e proteção de povoamentos florestais, no âmbito da gestão fl
 
 c) Silvicultura de caráter geral;
 
-d) Manutenção e beneficiação de infraestruturas de defesa da floresta e de apoio à gestão florestal;
+d) Instalação, manutenção e beneficiação de infraestruturas de defesa da floresta e de apoio à gestão rural;
 
-e) Sensibilização das populações para as normas de conduta em matéria de proteção florestal, nomeadamente no âmbito do uso do fogo, da limpeza das florestas e da fitossanidade;
+e) Sensibilização das populações para as normas de conduta em matéria de proteção florestal e ambiental, nomeadamente no âmbito do uso do fogo, da gestão florestal das florestas e da fitossanidade;
 
-f) Vigilância armada, primeira intervenção em incêndios florestais, apoio a operações de rescaldo e vigilância ativa pós-rescaldo, no âmbito da proteção civil, sendo ainda um agente de proteção civil, nos termos da Lei de Bases da Proteção Civil, aprovada pela Lei n.º 27/2006, de 3 de julho, alterada e republicada pela Lei n.º 80/2015, de 3 de agosto, com missões de intervenção de proteção civil previstas em diretivas operacionais específicas da Autoridade Nacional de Proteção Civil (ANPC).
+f) Vigilância, primeira intervenção e apoio ao combate a incêndios rurais, apoio a operações de rescaldo e vigilância ativa pós-rescaldo, no âmbito da proteção civil, sendo ainda um agente de proteção civil, nos termos da Lei de Bases da Proteção Civil, aprovada pela Lei n.º 27/2006, de 3 de julho, na sua redação atual, com missões de intervenção de proteção civil previstas em diretivas operacionais específicas da Autoridade Nacional de Emergência e Proteção Civil (ANEPC);
+
+g) Ações de estabilização de emergência que minimizem os danos resultantes de processo de erosão, desobstrução de rede viária e linhas de água que reduzem o impacto da perda de solo, promovendo a recuperação do potencial produtivo.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23

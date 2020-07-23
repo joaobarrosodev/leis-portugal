@@ -4,8 +4,10 @@
 
 2 - Para além do disposto no número anterior, deve ainda salvaguardar-se que a transferência dos elementos da equipa para a nova entidade titular, é acompanhada de todos os direitos e regalias salariais daqueles, incluindo antiguidade, decorrentes dos respetivos contratos de trabalho celebrados e do exercício de funções desempenhadas na entidade transmitente, de acordo com as regras do Código do Trabalho.
 
-3 - A transferência de titularidade de equipas de sapadores florestais no âmbito das entidades referidas nas alíneas e) e f) do artigo 9.º, não abrange os trabalhadores com vínculo de emprego público.
+3 - (Revogado).
 
 4 - A transferência de titularidade da equipa de sapadores florestais permite a transferência de quaisquer apoios financeiros e equipamentos a ela atribuídos nessa qualidade pelo Estado.
 
 5 - A aprovação da transferência da equipa de sapadores é da competência do conselho diretivo do ICNF, I. P.
+
+> Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23

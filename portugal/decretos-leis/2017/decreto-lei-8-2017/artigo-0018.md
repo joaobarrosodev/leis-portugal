@@ -4,7 +4,7 @@ As entidades titulares das equipas de sapadores florestais devem:
 
 a) Assegurar a contratação ou colocação dos sapadores florestais;
 
-b) Suportar as despesas decorrentes da contratação dos sapadores florestais, incluindo salários, encargos sociais e seguro de acidentes de trabalho, as despesas de funcionamento e as de enquadramento técnico da equipa;
+b) Suportar as despesas decorrentes da contratação dos sapadores florestais, incluindo salários, encargos sociais e seguro de acidentes de trabalho, as despesas de funcionamento e manutenção da capacidade operacional, bem como as de enquadramento técnico da equipa;
 
 c) Respeitar as funções do sapador florestal no exercício da sua atividade;
 
@@ -18,6 +18,10 @@ g) Garantir a necessária flexibilidade de horário de trabalho que o exercício
 
 h) Dispor de serviço técnico habilitado na área da silvicultura que supervisione a atividade da equipa de sapadores florestais;
 
-i) Manter permanentemente atualizado o SISF, com o registo da informação relativa à identificação dos sapadores florestais, da atividade desenvolvida pela equipa e dos elementos relevantes da entidade titular;
+i) Manter permanentemente atualizado o SISF, com o registo da informação relativa à identificação dos sapadores florestais e respetiva formação profissional, da atividade desenvolvida pela equipa e dos elementos relevantes da entidade titular;
 
-j) Apresentar trimestralmente o plano de trabalhos de gestão de combustível ao ICNF, I. P., com conhecimento às entidades que compõem as Comissões Municipais de Defesa da Floresta contra Incêndios.
+j) Reportar a atividade das equipas de sapadores florestais através dos relatórios de atividade;
+
+k) Assegurar a utilização obrigatória do equipamento de proteção individual.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 44/2020 - Diário da República n.º 141/2020, Série I de 2020-07-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/44-2020-138571583), em vigor a partir de 2020-07-23
