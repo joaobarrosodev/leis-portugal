@@ -8,4 +8,6 @@
 
 [Artigo 3.º — Alterações orçamentais](artigo-0003.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 2.º)](anexo/anexo.md)
