@@ -19,3 +19,7 @@ d) Equipas de Cuidados Continuados Integrados (ECCI), que asseguram cuidados pal
 5 - O Governo define um plano de criação anual de pelo menos 20 ECSCP em 2020 e 2021, de forma a abranger todo o território nacional e garantindo pelo menos uma equipa por agrupamento de centros de saúde /unidades locais de saúde.
 
 6 - O Governo procede à identificação em cada ECCI do elemento/profissional de referência, com vista à articulação dos cuidados entre a ECSCP e a ECCI.
+
+7 - O Governo apresenta, até dia 31 de julho, um cronograma onde identifica prazos e montantes para a concretização dos números anteriores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25

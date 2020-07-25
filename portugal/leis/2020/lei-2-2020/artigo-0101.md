@@ -22,4 +22,6 @@ d) Uma participação de 7,5 % na receita do imposto sobre o valor acrescentado 
 
 7 - A aplicação do disposto do número anterior é assegurada através da dedução do montante necessário ao valor afeto à alínea b) do n.º 3 do artigo 35.º da Lei n.º 73/2013, de 3 de setembro, na sua redação atual.
 
-8 - O Governo e a Associação Nacional de Municípios Portugueses (ANMP) constituem um grupo de trabalho para apurar os montantes referidos no n.º 1 do artigo 82.º da Lei n.º 51/2018, de 16 de agosto, relativos ao FSM, até ao terceiro trimestre, de modo a já estar refletido nas transferências a realizar no Orçamento do Estado para 2021, ano em que termina o período de convergência iniciado em 2019.
+8 - O Governo e a Associação Nacional de Municípios Portugueses (ANMP) constituem um grupo de trabalho para apurar os montantes referidos no n.º 1 do artigo 82.º da Lei n.º 73/2013, de 3 de setembro, na sua redação atual, relativos ao FSM, até ao final do terceiro trimestre, sendo que os valores apurados, incluindo os relativos ao quarto trimestre de 2020, são refletidos nas transferências a realizar no Orçamento do Estado para 2021, ano em que termina o período de convergência iniciado em 2019.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25

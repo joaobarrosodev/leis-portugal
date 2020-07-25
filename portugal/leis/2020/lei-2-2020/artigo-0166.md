@@ -1,6 +1,6 @@
 ###### Artigo 166.º — Financiamento do Orçamento do Estado
 
-1 - Para fazer face às necessidades de financiamento decorrentes da execução do Orçamento do Estado, incluindo os serviços e fundos dotados de autonomia administrativa e financeira, o Governo fica autorizado a aumentar o endividamento líquido global direto até ao montante máximo de 10 000 000 000 (euro).
+1 - Para fazer face às necessidades de financiamento decorrentes da execução do Orçamento do Estado, incluindo os serviços e fundos dotados de autonomia administrativa e financeira, o Governo fica autorizado a aumentar o endividamento líquido global direto até ao montante máximo de 20 000 000 000 (euro).
 
 2 - Entende-se por endividamento líquido global direto o resultante da contração de empréstimos pelo Estado, atuando através do IGCP, E. P. E., bem como:
 
@@ -11,3 +11,5 @@ b) A dívida de entidades do setor público empresarial, quando essa dívida est
 3 - O apuramento da dívida relevante para efeito do previsto nas alíneas a) e b) do número anterior é feito numa base consolidada, só relevando a dívida que as entidades nelas indicadas tenham contraído junto de instituições que não integrem a administração central.
 
 4 - Ao limite previsto no n.º 1 pode acrescer a antecipação de financiamento admitida na lei.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25

@@ -208,4 +208,8 @@ Diversas alterações e transferências
 
 102 - Fica o Governo autorizado, através de despacho conjunto dos membros do Governo responsáveis pelas áreas do trabalho, solidariedade e segurança social e das finanças, a transferir adicionalmente 50 500 647 (euro) do orçamento da segurança social para os serviços referidos no artigo 141.º, tendo em vista a concretização de políticas ativas de emprego e formação profissional, nomeadamente para prioridades como o reforço da formação e emprego na área digital, do investimento em infraestruturas e tecnologia nos centros de formação profissional, do combate à precariedade e melhoria da qualidade do emprego e dos incentivos à criação de emprego nos territórios de baixa densidade.
 
-(ver documento original)
+103 - Transferência a favor do IHRU, I. P., a título extraordinário, de verbas inscritas no capítulo 60 da DGTF, até ao limite de 55 milhões de euros.
+
+104 - Transferência, a título extraordinário, do Fundo Ambiental para as áreas metropolitanas e comunidades intermunicipais, até ao limite de 94 milhões de euros, destinada ao apoio à reposição da oferta de transportes públicos.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25

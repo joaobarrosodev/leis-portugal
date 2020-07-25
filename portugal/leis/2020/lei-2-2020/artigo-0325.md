@@ -28,4 +28,6 @@ i) Prever a publicitação das decisões administrativas ou das sentenças judic
 
 j) Instituir o regime de perda de objetos independentemente da aplicação de coima.
 
-3 - A presente autorização legislativa tem a duração de 120 dias a contar da data da publicação da presente lei.
+3 - A presente autorização legislativa caduca a 31 de dezembro de 2020.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25

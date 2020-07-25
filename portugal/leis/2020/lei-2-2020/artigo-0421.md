@@ -1,6 +1,6 @@
-###### Artigo 421.º — Alteração ao Decreto-Lei n.º 166/2013, de 27 de outubro
+###### Artigo 421.º — Alteração ao Decreto-Lei n.º 166/2013, de 27 de dezembro
 
-1 - Os artigos 9.º e 10.º do Decreto-Lei n.º 166/2013, de 27 de outubro, na sua redação atual, passam a ter a seguinte redação:
+1 - Os artigos 9.º e 10.º do Decreto-Lei n.º 166/2013, de 27 de dezembro, na sua redação atual, passam a ter a seguinte redação:
 
 «Artigo 9.º
 
@@ -32,4 +32,6 @@ Artigo 10.º
 
 4 - ...»
 
-2 - São revogados a alínea e) do n.º 1 do artigo 9.º e o n.º 3 do artigo 10.º do Decreto-Lei n.º 166/2013, de 27 de outubro, na sua redação atual.
+2 - São revogados a alínea e) do n.º 1 do artigo 9.º e o n.º 3 do artigo 10.º do Decreto-Lei n.º 166/2013, de 27 de dezembro, na sua redação atual.
+
+> Retificado pelo/a [Declaração de Retificação n.º 23/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/23-2020-134762427), produz efeitos a partir de 2020-04-01

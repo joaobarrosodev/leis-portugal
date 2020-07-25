@@ -4,13 +4,13 @@
 
 2 - Em acréscimo ao limite fixado no número anterior, o Governo fica ainda autorizado a conceder garantias pelo Estado:
 
-a) De seguro de crédito, créditos financeiros, seguro-caução e seguro de investimento, até ao limite de 3 000 000 000 (euro);
+a) De seguro de crédito, créditos financeiros, seguro-caução e seguro de investimento, até ao limite de 4 250 000 000 (euro);
 
-b) A favor do Fundo de Contragarantia Mútuo, para cobertura de responsabilidades por este assumidas a favor de empresas, no contexto da situação de emergência económica nacional causada pela pandemia da doença COVID-19, bem como sempre que tal contribua para o reforço da sua competitividade e da sua capitalização, até ao limite de 1 300 000 000 (euro).
+b) A favor do Fundo de Contragarantia Mútuo para cobertura de responsabilidades por este assumidas a favor de empresas, sempre que tal contribua para o reforço da sua competitividade e da sua capitalização, até ao limite de 2 600 000 000 (euro).
 
 3 - O Governo fica ainda autorizado a conceder garantias pessoais, com caráter excecional, para cobertura de responsabilidades assumidas no âmbito de investimentos financiados pelo Banco Europeu de Investimento, no quadro da prestação ou do reforço de garantias, em conformidade com as regras gerais da gestão de créditos deste banco, ao abrigo da Lei n.º 112/97, de 16 de setembro, na sua redação atual, aplicável com as necessárias adaptações, tendo em conta a finalidade da garantia a prestar, enquadrando-se no limite fixado no n.º 1.
 
-4 - O limite máximo para a concessão de garantias por outras pessoas coletivas de direito público é fixado, em termos de fluxos líquidos anuais, em 7 000 000 000 (euro).
+4 - O limite máximo para a concessão de garantias por outras pessoas coletivas de direito público é fixado, em termos de fluxos líquidos anuais, em 14 000 000 000 (euro).
 
 5 - O IGFSS, I. P., pode conceder garantias a favor do sistema financeiro, para cobertura de responsabilidades assumidas no âmbito da cooperação técnica e financeira pelas instituições particulares de solidariedade social, sempre que tal contribua para o reforço da função de solidariedade destas instituições, até ao limite máximo de 48 500 000 (euro), havendo lugar a ressarcimento no âmbito dos respetivos acordos de cooperação.
 
@@ -27,5 +27,7 @@ b) No âmbito da construção do novo Hospital Central da Madeira, até ao limit
 9 - O Governo fica ainda autorizado a conceder garantias pessoais, com caráter excecional, até ao limite de 400 000 000 (euro), para cobertura de responsabilidades assumidas pelos mutuários junto do Grupo do Banco Africano de Desenvolvimento, no âmbito de investimentos financiados por este Banco em países destinatários da cooperação portuguesa, com intervenção de empresas portuguesas ou instituições financeiras de capital português, no âmbito do «Compacto de Desenvolvimento para os países Africanos de Língua Portuguesa», ao abrigo da Lei n.º 4/2006, de 21 de fevereiro, aplicável com as necessárias adaptações, tendo em conta a finalidade da garantia a prestar.
 
 10 - Excecionalmente, no âmbito da promoção do investimento em países emergentes e em vias de desenvolvimento, o Governo fica autorizado a conceder garantias do Estado à SOFID - Sociedade para o Financiamento do Desenvolvimento, Instituição Financeira de Crédito, S. A., até ao limite de 25 000 000 (euro), para cobertura de responsabilidades assumidas junto de instituições financeiras multilaterais e de desenvolvimento europeias, ao abrigo da Lei n.º 112/97, de 16 de setembro, na sua redação atual, aplicável com as necessárias adaptações, tendo em conta a finalidade da garantia a prestar.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 13/2020 - Diário da República n.º 89/2020, Série I de 2020-05-07](https://diariodarepublica.pt/dr/detalhe/lei/13-2020-133250481), em vigor a partir de 2020-05-08

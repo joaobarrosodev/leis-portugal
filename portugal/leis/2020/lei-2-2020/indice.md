@@ -98,6 +98,8 @@
 
 [Artigo 42.º — Substituição da subcontratação de empresas por contratação de profissionais de saúde](artigo-0042.md)
 
+[Artigo 42.º-A — Compensação aos trabalhadores do Serviço Nacional de Saúde envolvidos no combate à pandemia da doença COVID-19](artigo-0042-a.md)
+
 [Artigo 43.º — Reforço do número de vagas para fixação de médicos em zonas carenciadas de trabalhadores médicos](artigo-0043.md)
 
 [Artigo 44.º — Contratação de intérpretes de língua gestual portuguesa para o Serviço Nacional de Saúde](artigo-0044.md)
@@ -175,6 +177,10 @@
 [Artigo 76.º — Transferências orçamentais para as regiões autónomas](artigo-0076.md)
 
 [Artigo 77.º — Necessidades de financiamento das regiões autónomas](artigo-0077.md)
+
+[Artigo 77.º-A — Suspensão dos artigos 16.º e 40.º da Lei Orgânica n.º 2/2013, de 2 de setembro](artigo-0077-a.md)
+
+[Artigo 77.º-B — Suspensão do pagamento dos encargos decorrentes do empréstimo do Programa de Ajustamento Económico e Financeiro da Região Autónoma da Madeira](artigo-0077-b.md)
 
 [Artigo 78.º — Encargos com juros no âmbito do empréstimo do Programa de Assistência Económica e Financeira](artigo-0078.md)
 
@@ -366,6 +372,10 @@
 
 [Artigo 168.º — Financiamento de habitação e de reabilitação urbana](artigo-0168.md)
 
+[Artigo 168.º-A — Apoio ao pagamento das rendas habitacionais e não habitacionais](artigo-0168-a.md)
+
+[Artigo 168.º-B — Pedido de apoio financeiro](artigo-0168-b.md)
+
 [Artigo 169.º — Relatório Anual do Programa 1.º Direito](artigo-0169.md)
 
 [Artigo 170.º — Condições gerais do financiamento](artigo-0170.md)
@@ -410,6 +420,8 @@
 
 [Artigo 189.º — Alteração ao Decreto-Lei n.º 296/2009, de 14 de outubro](artigo-0189.md)
 
+[Artigo 189.º-A — Verbas destinadas ao apoio sanitário e apoio militar de emergência na LPM](artigo-0189-a.md)
+
 [Artigo 190.º — Relatório de execução da lei de programação de infraestruturas e equipamentos das forças e serviços de segurança do Ministério da Administração Interna](artigo-0190.md)
 
 [Artigo 191.º — Alargamento dos Contratos Locais de Segurança de Nova Geração](artigo-0191.md)
@@ -425,6 +437,8 @@
 [Artigo 196.º — Estratégia Nacional para uma Proteção Civil Preventiva](artigo-0196.md)
 
 [Artigo 197.º — Missões de proteção civil e formação de bombeiros](artigo-0197.md)
+
+[Artigo 197.º-A — Apoio extraordinário de emergência para as associações humanitárias de bombeiros](artigo-0197-a.md)
 
 [Artigo 198.º — Procedimentos no âmbito da prevenção, supressão e estabilização de incêndios](artigo-0198.md)
 
@@ -482,7 +496,11 @@
 
 [Artigo 225.º — Programa de reforço no acesso das escolas à Internet](artigo-0225.md)
 
+[Artigo 225.º-A — Medidas de apoio às instituições de ensino superior no contexto da pandemia da doença COVID-19](artigo-0225-a.md)
+
 [Artigo 226.º — Plano Nacional para o Alojamento no Ensino Superior](artigo-0226.md)
+
+[Artigo 226.º-A — Publicitação da execução do plano de intervenção para a requalificação e construção de residências de estudantes](artigo-0226-a.md)
 
 [Artigo 227.º — Manutenção do referente do valor da propina para atribuição de bolsas de estudo](artigo-0227.md)
 
@@ -495,6 +513,8 @@
 [Artigo 231.º — Otimização do processo de atribuição de bolsas de ação social escolar no ensino superior](artigo-0231.md)
 
 [Artigo 232.º — Alteração ao Regulamento de Atribuição de Bolsas de Estudo a Estudantes do Ensino Superior](artigo-0232.md)
+
+[Artigo 232.º-A — Regime de contabilização do rendimento do agregado familiar no processo de atribuição de bolsa de estudo no ano letivo 2020/2021](artigo-0232-a.md)
 
 [Artigo 233.º — Redução no valor das propinas nas instituições de ensino superior públicas](artigo-0233.md)
 
@@ -546,6 +566,8 @@
 
 [Artigo 257.º — Reforço dos cuidados paliativos](artigo-0257.md)
 
+[Artigo 257.º-A — Reforço da capacidade de cuidados agudos e intensivos](artigo-0257-a.md)
+
 [Artigo 258.º — Utentes inscritos por médico de família](artigo-0258.md)
 
 [Artigo 259.º — Regime de trabalho em dedicação plena no Serviço Nacional de Saúde](artigo-0259.md)
@@ -556,7 +578,15 @@
 
 [Artigo 262.º — Contratação de trabalhadores no Serviço Nacional de Saúde](artigo-0262.md)
 
+[Artigo 262.º-A — Reforço dos recursos humanos do Serviço Nacional de Saúde](artigo-0262-a.md)
+
+[Artigo 262.º-B — Doença profissional](artigo-0262-b.md)
+
+[Artigo 262.º-C — Reforço da rede de vigilância epidemiológica nacional](artigo-0262-c.md)
+
 [Artigo 263.º — Criação do Laboratório Nacional do Medicamento](artigo-0263.md)
+
+[Artigo 263.º-A — Constituição de uma reserva estratégica de medicamentos e dispositivos](artigo-0263-a.md)
 
 [Artigo 264.º — Prescrição de medicamentos](artigo-0264.md)
 
@@ -650,9 +680,11 @@
 
 [Artigo 309.º — Apoios específicos e aconselhamento técnico para a agricultura familiar](artigo-0309.md)
 
+[Artigo 309.º-A — Eletricidade verde](artigo-0309-a.md)
+
 [Artigo 310.º — Reabertura da medida 7.1.1 do PDR 2020](artigo-0310.md)
 
-[Artigo 311.º — Centros de recolha oficial de animais e apoio à esterilização de animais](artigo-0311.md)
+[Artigo 311.º — Centros de recolha oficial de animais, apoio à esterilização e à promoção do bem-estar animal](artigo-0311.md)
 
 [Artigo 312.º — Centros de recolha para animais de pecuária e selvagens](artigo-0312.md)
 
@@ -681,6 +713,20 @@
 [Artigo 324.º — Criação de novos fluxos específicos de resíduos](artigo-0324.md)
 
 [Artigo 325.º — Autorização legislativa no âmbito do regime jurídico das contraordenações em matéria económica](artigo-0325.md)
+
+[Artigo 325.º-A — Autorização legislativa para apoios ao emprego na retoma](artigo-0325-a.md)
+
+[Artigo 325.º-B — Proibição de anulação de matrícula ou cobrança de penalidades ou juros em creches](artigo-0325-b.md)
+
+[Artigo 325.º-C — Plano de pagamentos das mensalidades das creches para famílias afetadas pela pandemia da doença COVID-19](artigo-0325-c.md)
+
+[Artigo 325.º-D — Resgate de planos de poupança sem penalização](artigo-0325-d.md)
+
+[Artigo 325.º-E — Antecipação de apoios no âmbito da Política Agrícola Comum](artigo-0325-e.md)
+
+[Artigo 325.º-F — Subsídios pela doença COVID-19](artigo-0325-f.md)
+
+[Artigo 325.º-G — Apoio extraordinário a trabalhadores](artigo-0325-g.md)
 
 ## Título II — Disposições fiscais
 
@@ -908,7 +954,7 @@
 
 [Artigo 420.º — Alteração ao Decreto-Lei n.º 213/2012, de 25 de setembro](artigo-0420.md)
 
-[Artigo 421.º — Alteração ao Decreto-Lei n.º 166/2013, de 27 de outubro](artigo-0421.md)
+[Artigo 421.º — Alteração ao Decreto-Lei n.º 166/2013, de 27 de dezembro](artigo-0421.md)
 
 [Artigo 422.º — Alteração ao Decreto-Lei n.º 21/2019, de 30 de janeiro](artigo-0422.md)
 

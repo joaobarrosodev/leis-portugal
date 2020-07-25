@@ -15,3 +15,7 @@ d) O valor dos empréstimos destinados ao financiamento de ações de reconstru�
 3 - As regiões autónomas podem contrair dívida fundada para consolidação de dívida e regularização de pagamentos em atraso, até ao limite de 75 000 000 (euro), por cada região autónoma, mediante autorização do membro do Governo responsável pela área das finanças.
 
 4 - Sem prejuízo do disposto no n.º 2, a Região Autónoma da Madeira pode ainda acordar, contratualmente, junto da banca, novos empréstimos para financiamento do novo Hospital Central da Madeira, que não impliquem um aumento de endividamento líquido superior a 158 700 000 (euro).
+
+5 - Excecionam-se ainda do disposto no n.º 1 e até ao limite de 10 % do PIB de 2018 de cada uma das regiões autónomas, os empréstimos contraídos e a dívida emitida no corrente ano pelas regiões autónomas que se destinem especificamente à cobertura de necessidades excecionais de financiamento, decorrentes de efeitos, diretos ou indiretos, da pandemia da doença COVID-19, os quais não são considerados para efeitos da dívida total das regiões autónomas.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 27-A/2020 - Diário da República n.º 143/2020, 1º Suplemento, Série I de 2020-07-24](https://diariodarepublica.pt/dr/detalhe/lei/27-a-2020-138762310), em vigor a partir de 2020-07-25
