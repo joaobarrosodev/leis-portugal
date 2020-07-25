@@ -25,3 +25,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2015-04-01 | Lei n.º 20/2015 |
 | 2017-01-01 | Lei n.º 42/2016 |
 | 2020-04-01 | Lei n.º 2/2020 |
+| 2020-07-25 | Lei n.º 27-A/2020 |
