@@ -50,6 +50,6 @@
 
 [Artigo 13.º-A — Norma interpretativa](artigo-0013-a.md)
 
-[Artigo 14.º — Vigência](artigo-0014.md)
+[Artigo 14.º — Entrada em vigor e vigência](artigo-0014.md)
 
 [Assinatura](anexo/assinatura.md)
