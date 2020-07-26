@@ -23,3 +23,5 @@ i) Preparar o setor respetivo, mediante a participação e realização de exerc
 j) A nível OTAN, participar nos trabalhos dos comités setoriais e em outras atividades no seu âmbito;
 
 k) Propor a designação de representantes nacionais, técnicos especialistas e outros elementos para as estruturas civis de gestão de crises da OTAN e a sua preparação e participação em exercícios e treinos.
+
+> Revogado pelo/a Artigo 21.º do/a [Decreto-Lei n.º 43/2020 - Diário da República n.º 140/2020, Série I de 2020-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2020-138461839), em vigor a partir de 2020-07-26
