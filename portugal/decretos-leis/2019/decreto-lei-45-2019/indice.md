@@ -86,4 +86,6 @@
 
 [Artigo 42.º — Entrada em vigor](artigo-0042.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Mapa de cargos de direção](anexo/anexo.md)

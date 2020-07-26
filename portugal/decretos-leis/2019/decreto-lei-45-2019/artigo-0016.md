@@ -28,6 +28,8 @@ l) Coordenar a aplicação em Portugal da doutrina da OTAN, em matéria de prote
 
 m) Coordenar a aplicação em Portugal dos princípios que norteiam a Estratégia Internacional para Redução do Risco de Catástrofes, instituída pelas Nações Unidas;
 
-n) Prestar apoio às atividades desenvolvidas no âmbito do sistema nacional de planeamento civil de emergência, designadamente através da elaboração de estudos e trabalhos técnicos, do apoio administrativo e controlo da documentação, quer nacional, quer da OTAN, e do apoio em matéria de expediente, arquivo, pessoal, contabilidade e economato;
+n) Prestar apoio às atividades desenvolvidas no âmbito do Sistema Nacional de Planeamento Civil de Emergência.
 
-o) Gerir o funcionamento do sub-registo da ANEPC, através do cumprimento das normas de segurança emanadas da OTAN e da Autoridade Nacional de Segurança, nomeadamente o registo, o controlo e a distribuição da correspondência, bem como promover e verificar a credenciação dos cidadãos de nacionalidade portuguesa que, na área do planeamento civil de emergência e proteção civil, devam ter acesso a informação classificada.
+o)  (Revogada.)
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 43/2020 - Diário da República n.º 140/2020, Série I de 2020-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2020-138461839), em vigor a partir de 2020-07-26

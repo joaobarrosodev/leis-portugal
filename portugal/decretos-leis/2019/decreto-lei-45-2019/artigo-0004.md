@@ -6,7 +6,9 @@ a) Assegurar a atividade de planeamento civil de emergência para fazer face, em
 
 b) Contribuir para a definição da política nacional de planeamento civil de emergência, em articulação com entidades e serviços, públicos ou privados, que desempenham missões relacionadas com esta atividade;
 
-c) Apoiar o funcionamento da Comissão Executiva do Plano Nacional Regresso, planear e organizar os treinos com vista à validação do Plano e garantir a sua permanente atualização.
+c) Apoiar o funcionamento do Conselho Nacional de Planeamento Civil de Emergência, assegurando o respetivo apoio administrativo e financeiro;
+
+d) Apoiar o funcionamento da Comissão Executiva do Plano Nacional Regresso, planear e organizar os treinos com vista à validação do Plano e garantir a sua permanente atualização.
 
 2 - A ANEPC prossegue as seguintes atribuições no âmbito da previsão e gestão de riscos e planeamento de emergência de proteção civil:
 
@@ -73,3 +75,5 @@ g) Assegurar a prevenção sanitária, a higiene e a segurança do pessoal dos c
 h) Promover e incentivar a participação das populações no voluntariado e em todas as formas de auxílio à missão das associações humanitárias de bombeiros e dos corpos de bombeiros.
 
 6 - No âmbito do sistema de gestão integrada de fogos rurais (SGIFR), a ANEPC desenvolve a especialização da proteção contra incêndios rurais (PCIR), orientada para a salvaguarda dos aglomerados populacionais incluindo as pessoas e bens.
+
+> Alterado pelo/a Artigo 20.º do/a [Decreto-Lei n.º 43/2020 - Diário da República n.º 140/2020, Série I de 2020-07-21](https://diariodarepublica.pt/dr/detalhe/decreto-lei/43-2020-138461839), em vigor a partir de 2020-07-26
