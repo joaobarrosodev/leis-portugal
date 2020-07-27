@@ -2,11 +2,11 @@
 
 1. O presente regulamento é aplicável aos auxílios concedidos a empresas de todos os setores, com exceção dos:
 
-a) Auxílios concedidos a empresas que desenvolvem atividades nos setores da pesca e da aquicultura, abrangidos pelo Regulamento (CE) n.º 104/2000 do Conselho [([^14])](http://publications.europa.eu/resource/cellar/c1563d04-6c73-11e3-9afb-01aa75ed71a1.0019.03/DOC_1#ntr14-L_2013352PT.01000101-E0014);
+a) Auxílios concedidos a empresas que desenvolvem atividades nos setores da pesca e da aquicultura, abrangidos pelo Regulamento (CE) n.º 104/2000 do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f1b4ec5b-c5e5-11ea-b3a4-01aa75ed71a1.0019.03/DOC_1#E0001));
 
 b) Auxílios concedidos a empresas que desenvolvem atividades de produção primária de produtos agrícolas;
 
-c) Auxílios concedidos a empresas que desenvolvem atividades no setor da transformação e comercialização de produtos agrícolas, nos seguintes casos: i) sempre que o montante dos auxílios seja fixado com base no preço ou na quantidade dos produtos adquiridos junto de produtores primários ou colocados no mercado pelas empresas em causa, ii) sempre que os auxílios estejam subordinados à condição de serem total ou parcialmente repercutidos nos produtores primários;
+c) Auxílios concedidos a empresas que desenvolvem atividades no setor da transformação e comercialização de produtos agrícolas, nos seguintes casos:
 
 i) sempre que o montante dos auxílios seja fixado com base no preço ou na quantidade dos produtos adquiridos junto de produtores primários ou colocados no mercado pelas empresas em causa,
 
