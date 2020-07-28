@@ -508,6 +508,8 @@
 
 [Artigo 174.º — Constituição de ónus ou encargos sobre participação qualificada](anexo-i/artigo-0174.md)
 
+[Artigo 174.º-A — Regulamentação](anexo-i/artigo-0174-a.md)
+
 ### Capítulo III — Revogação
 
 [Artigo 175.º — Revogação da autorização](anexo-i/artigo-0175.md)

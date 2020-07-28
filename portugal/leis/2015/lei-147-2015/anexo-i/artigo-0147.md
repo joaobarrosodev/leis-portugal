@@ -26,8 +26,10 @@ d) Impostos diferidos;
 
 e) Despesas administrativas;
 
-f) Medidas de volume relativas às operações de gestão de fundos coletivos de pensões.
+f) (Revogada).
 
 5 - A função linear a que se refere o número anterior deve ser calibrada de modo a corresponder ao valor em risco dos fundos próprios de base da empresa a um nível de confiança de 85 %, para o período de um ano.
 
 6 - Sem prejuízo do disposto no n.º 3, o requisito de capital mínimo não pode ser inferior a 25 % nem superior a 45 % do requisito de capital de solvência, e incluindo quaisquer acréscimos do requisito de capital de solvência impostos ao abrigo do artigo 29.º
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-07-28

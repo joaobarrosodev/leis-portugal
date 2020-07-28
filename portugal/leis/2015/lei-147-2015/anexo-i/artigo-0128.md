@@ -8,4 +8,6 @@
 
 4 - Para efeitos do disposto no número anterior, o requisito de capital para o risco operacional não pode exceder 30 % do requisito de capital de solvência de base, correspondente a essas operações de seguro e de resseguro.
 
-5 - O requisito de capital para o risco operacional deve ainda refletir os riscos operacionais decorrentes das operações de gestão de fundos coletivos de pensões.
+5 - (Revogado).
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-07-28
