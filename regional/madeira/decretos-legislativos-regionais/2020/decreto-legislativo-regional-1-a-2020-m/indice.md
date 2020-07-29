@@ -194,4 +194,6 @@
 
 [Artigo 84.º — Entrada em vigor](artigo-0084.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — (a que se refere o artigo 65.º)](anexo/anexo.md)

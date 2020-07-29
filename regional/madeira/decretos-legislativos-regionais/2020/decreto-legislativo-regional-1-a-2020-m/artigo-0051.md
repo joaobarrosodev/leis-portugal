@@ -46,7 +46,7 @@ c) A celebração ou a renovação de contratos de aquisição de serviços ou d
 
 d) A celebração de contratos de aquisição de serviços por órgãos ou serviços adjudicantes ao abrigo de acordo-quadro;
 
-e) A celebração ou a renovação de contratos de aquisição de serviços entre si, por órgãos ou serviços abrangidos pelo âmbito de aplicação do número anterior ou entre estes e os demais, abrangidos atualmente pelo n.º 7 do artigo 51.º da proposta de lei do Orçamento do Estado para 2020;
+e) A celebração ou a renovação de contratos de aquisição de serviços entre si, por órgãos ou serviços abrangidos pelo âmbito de aplicação do número anterior ou entre estes e os demais, abrangidos atualmente pelo n.º 5 do artigo 64.º da Lei n.º 2/2020, de 31 de março, que aprova o Orçamento do Estado para 2020;
 
 f) A celebração ou a renovação de contratos de aquisição de serviços, no âmbito da atividade formativa desenvolvida pelo Instituto para a Qualificação, IP-RAM, que tenham por objeto serviços de formação profissional, certificação profissional e de reconhecimento, validação e certificação de competências;
 
@@ -69,3 +69,5 @@ b) A celebração ou a renovação de contratos de aquisição de bens e ou serv
 13 - O disposto no n.º 11 não se aplica quando se encontrar expressamente fundamentada a especial complexidade ou especificidade técnica dos estudos, pareceres, projetos, serviços de consultoria e trabalhos especializados a contratar, devidamente reconhecida pelo membro do Governo, e ainda nos casos em que estes digam diretamente respeito à missão e atribuições da entidade contratante.
 
 14 - Os atos praticados em violação do disposto no presente artigo são nulos.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 9/2020/M - Diário da República n.º 145/2020, Série I de 2020-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2020-138963713), em vigor a partir de 2020-07-29, produz efeitos a partir de 2020-03-12

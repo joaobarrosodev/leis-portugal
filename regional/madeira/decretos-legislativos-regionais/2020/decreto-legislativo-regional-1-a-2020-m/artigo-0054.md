@@ -13,3 +13,5 @@
 6 - Após a emissão do despacho mencionado no n.º 4, é celebrado um contrato de trabalho em funções públicas por tempo indeterminado com o trabalhador, com as especificidades previstas no n.º 3.
 
 7 - O disposto no n.º 5 é aplicável às situações de integração constituídas ao abrigo do artigo 52.º do Decreto Legislativo Regional n.º 42-A/2016/M, de 30 de dezembro, ou de norma de teor equivalente nos diplomas que aprovaram o Orçamento da Região Autónoma da Madeira relativos aos anos de 2018 e 2019.
+
+> Retificado pelo/a [Declaração de Retificação n.º 9/2020 - Diário da República n.º 36/2020, Série I de 2020-02-20](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/9-2020-129399904), em vigor a partir de 2020-02-01, produz efeitos a partir de 2020-01-01
