@@ -30,6 +30,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/a457865a-e0ff-4cec-8d37-42ae5565c98a.0015.02/DOC_1#src.E0001)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
+> ([^1^](http://publications.europa.eu/resource/cellar/2122b872-e19d-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#src.E0001)) Decisão 2013/488/UE do Conselho, de 23 de setembro de 2013, relativa às regras de segurança aplicáveis à proteção das informações classificadas da UE (JO L 274 de 15.10.2013, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/a457865a-e0ff-4cec-8d37-42ae5565c98a.0015.02/DOC_1#src.E0002)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).
+> ([^2^](http://publications.europa.eu/resource/cellar/2122b872-e19d-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#src.E0002)) Decisão 2009/937/UE do Conselho, de 1 de dezembro de 2009, que adota o Regulamento Interno do Conselho (JO L 325 de 11.12.2009, p. 35).

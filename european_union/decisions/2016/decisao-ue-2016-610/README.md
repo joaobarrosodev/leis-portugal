@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-04-20 | Decisão (PESC) 2016/610 do Conselho, de 19 de abril de 2016 |
 | 2017-06-08 | DECISÃO (UE) 2017/971 DO CONSELHO de 8 de junho de 2017 |
 | 2018-07-30 | DECISÃO (PESC) 2018/1082 DO CONSELHO de 30 de julho de 2018 |
+| 2020-07-30 | DECISÃO (PESC) 2018/1941 e mais 1 ato |
