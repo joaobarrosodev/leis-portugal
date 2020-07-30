@@ -1,0 +1,16 @@
+# Decreto-Lei n.º 46-A/2020
+
+Cria o apoio extraordinário à retoma progressiva de atividade em empresas em situação de crise empresarial com redução
+
+- Identificador: `pt:dre:139209038:por`
+- Texto consolidado: [Diário da República Eletrónico (DRE)](https://diariodarepublica.pt/dr/legislacao-consolidada/decreto-lei/2020-145714432)
+- Registo no leis-portugal: `data/portugal/decretos-leis/2020/decreto-lei-46-a-2020.md`
+
+Versões consolidadas pela fonte, sem valor oficial: o texto que faz fé é o publicado no Diário da República.
+A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
+
+## Versões
+
+| Data | Autor da versão |
+| --- | --- |
+| 2020-07-30 | Decreto-Lei n.º 46-A/2020 |
