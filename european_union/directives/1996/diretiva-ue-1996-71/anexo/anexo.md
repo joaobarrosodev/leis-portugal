@@ -1,6 +1,6 @@
 ## ANEXO
 
-As actividades a que se refere o nº 1, segundo travessão, do artigo 3º abrangem todas as actividades no domínio da construção que visem a realização, reparação, manutenção, alteração ou eliminação de construções e, nomeadamente, os seguintes trabalhos:
+As atividades a que se refere o artigo 3.º, n.º 2, abrangem todas as atividades no domínio da construção que visem a realização, reparação, manutenção, alteração ou eliminação de construções, nomeadamente os seguintes trabalhos:
 
 1. Escavação
 
@@ -24,6 +24,8 @@ As actividades a que se refere o nº 1, segundo travessão, do artigo 3º abrang
 
 11. Conservação
 
-12. Manutenção - trabalhos de pintura e limpeza
+12. Manutenção — trabalhos de pintura e limpeza
 
 13. Saneamento.
+
+---

@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 1997-01-21 | Directiva 96/71/CE do Parlamento Europeu e do Conselho de 16 de Dezembro de 1996 |
+| 2020-07-30 | DIRETIVA (UE) 2018/957 |
