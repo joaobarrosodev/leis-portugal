@@ -15,3 +15,5 @@
 7 - O relatório explicita a existência da necessidade de o aluno continuar a beneficiar de adequações no processo de ensino e de aprendizagem, propõe as alterações necessárias ao PEI e constitui parte integrante do processo individual do aluno.
 
 8 - O relatório referido nos números anteriores, o qual é anexo ao PEI, é obrigatoriamente comunicado ao estabelecimento que receba o aluno, para prosseguimento de estudos ou em resultado de processo de transferência.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

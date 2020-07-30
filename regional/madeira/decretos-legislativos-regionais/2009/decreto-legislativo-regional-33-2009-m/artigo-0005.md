@@ -45,3 +45,5 @@ c) Os pais ou encarregados de educação quando não concordem com as medidas ed
 d) Os pais ou encarregados de educação podem, na sequência do disposto na alínea anterior, solicitar a mudança de escola onde o aluno se encontra inscrito.
 
 8 - Princípio da confidencialidade da informação, a que estão vinculados os membros da comunidade educativa que a ela tenham acesso, nos termos do qual toda a informação resultante da intervenção técnica e educativa está sujeita aos limites constitucionais e legais, em especial os relativos à reserva da intimidade da vida privada e familiar e ao tratamento automatizado, conexão, transmissão, utilização e protecção de dados pessoais.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

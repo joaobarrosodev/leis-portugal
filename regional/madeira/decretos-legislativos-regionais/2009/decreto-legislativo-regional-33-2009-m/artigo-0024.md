@@ -5,3 +5,5 @@
 2 - Nos Serviços Técnicos de Educação a coordenação do PEI é da responsabilidade do docente especializado do grupo.
 
 3 - A aplicação do PEI carece de autorização expressa do encarregado de educação, excepto nas situações previstas na alínea b) do n.º 7 do artigo 5.º
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

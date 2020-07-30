@@ -7,3 +7,5 @@
 3 - Nos Serviços Técnicos de Educação o PEI é elaborado conjunta e obrigatoriamente pela equipa multidisciplinar e pelos encarregados de educação, sendo submetido à aprovação do conselho técnico e homologado pelo director técnico.
 
 4 - É aprovado o modelo do programa educativo individual, o qual consta como anexo iv ao presente diploma.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

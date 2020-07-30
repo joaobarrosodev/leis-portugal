@@ -7,3 +7,5 @@
 3 - O currículo específico individual inclui conteúdos que promovem a autonomia pessoal e social do aluno e dá prioridade ao desenvolvimento de actividades de cariz funcional centradas no contexto de vida, na comunicação e na organização do processo de transição para a vida pós-escolar.
 
 4 - Compete ao conselho escolar, ao conselho executivo e aos serviços da Direcção Regional de Educação Especial e Reabilitação orientar e assegurar o desenvolvimento curricular proposto.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

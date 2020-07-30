@@ -17,3 +17,5 @@
 8 - O procedimento de antecipação na matrícula é desencadeado até 31 de Maio pelos pais ou encarregado de educação, mediante requerimento devidamente fundamentado, dirigido ao director regional de Educação, instruído com relatório de avaliação técnico-pedagógico, elaborado conjunta e obrigatoriamente pelo docente do grupo ou turma e pelos técnicos especializados, tendo aquele de concluir expressamente pela verificação das circunstâncias que aconselham o ingresso da criança um ano mais cedo do que é permitido no regime educativo comum.
 
 9 - O deferimento da antecipação na matrícula obriga o estabelecimento de ensino a aceitar o pedido, mas não confere prioridade na matrícula.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

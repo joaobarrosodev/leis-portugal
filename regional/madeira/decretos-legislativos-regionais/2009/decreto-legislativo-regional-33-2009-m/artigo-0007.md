@@ -19,3 +19,5 @@ f) Centros de apoio psicopedagógico.
 3 - Os estabelecimentos de educação e ensino de referência constituem uma resposta educativa especializada desenvolvida através da criação, por despacho do Secretário Regional da Educação e Cultura, de uma rede de escolas de referência para o ensino bilingue de alunos surdos ou onde se concentrem alunos cegos e com baixa visão.
 
 4 - Nos casos em que a aplicação das medidas de adequação previstas nas alíneas a) a d) do n.º 2 do presente artigo se revelem comprovadamente insuficientes em função do tipo e grau de deficiência do aluno, podem os intervenientes no processo de referenciação e de avaliação propor a frequência de uma instituição de educação especial.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

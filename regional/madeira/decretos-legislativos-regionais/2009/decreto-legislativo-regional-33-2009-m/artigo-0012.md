@@ -9,3 +9,5 @@
 4 - As instituições de educação especial públicas da RAM são funcionalmente organizadas em Serviços Técnicos de Educação, que podem concentrar uma ou mais instituições, os quais poderão vir a constituir-se em centros de excelência ao nível de recursos humanos, técnicos, materiais e físicos e de atendimento à comunidade.
 
 5 - A Região Autónoma da Madeira reconhece o papel de relevo na educação das crianças e jovens com necessidades educativas especiais das instituições particulares, cooperativas ou solidárias, competindo-lhe articular o racional aproveitamento dos recursos e dos meios humanos disponíveis e controlar a qualidade do ensino ministrado, concedendo o necessário paralelismo pedagógico nas situações de escolarização funcional e cumprimento da escolaridade obrigatória.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

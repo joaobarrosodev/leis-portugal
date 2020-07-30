@@ -7,3 +7,5 @@
 3 - Em sede de apreciação das candidaturas, a efectuar conjuntamente pelo respectivo director de serviços e director técnico, são excluídos da selecção os candidatos que, fundamentadamente, evidenciem não reunir os requisitos e o perfil exigidos.
 
 4 - Após a análise curricular, o respectivo director de serviços e director técnico elaboram a proposta de nomeação pelo director regional, com a indicação das razões por que a escolha recaiu no candidato proposto, abstendo-se de ordenar os restantes.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

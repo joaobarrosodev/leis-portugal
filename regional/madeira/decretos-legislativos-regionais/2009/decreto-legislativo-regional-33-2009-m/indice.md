@@ -181,3 +181,5 @@
 [Artigo 72.º — Escolaridade obrigatória](artigo-0072.md)
 
 [Artigo 73.º — Entrada em vigor](artigo-0073.md)
+
+[Assinatura](assinatura.md)

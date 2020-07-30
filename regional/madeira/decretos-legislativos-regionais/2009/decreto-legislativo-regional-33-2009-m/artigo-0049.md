@@ -5,3 +5,5 @@ Para efeitos do disposto no n.º 4 do artigo anterior, a continuidade do percurs
 a) Colocação de pessoas que possam ser inseridos directamente no mercado de emprego competitivo;
 
 b) Criação de unidades de formação profissional e de emprego protegido e ou apoiado para onde possam ser encaminhadas as pessoas com deficiência ou incapacidade que não devam ser directamente inseridos no mercado de emprego, nem devam ser encaminhados para outras estruturas de apoio.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

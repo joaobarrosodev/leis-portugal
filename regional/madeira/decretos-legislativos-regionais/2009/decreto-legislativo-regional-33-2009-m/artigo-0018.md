@@ -7,3 +7,5 @@
 3 - A referenciação é feita aos órgãos de administração e gestão dos estabelecimentos de educação e ensino ou aos Centros de Apoio Psicopedagógico da área de residência, mediante o preenchimento de uma ficha onde se explicitam as razões que levaram a referenciar a situação e se anexa toda a documentação considerada relevante para o processo de avaliação.
 
 4 - São aprovados os modelos de fichas de referenciação para as crianças em apoio domiciliário/creche/jardim-de-infância/pré-escolar para os alunos do 1.º ciclo do ensino básico e para os alunos dos 2.º e 3.º ciclos do ensino básico e secundário, os quais constam como anexo i ao presente diploma.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

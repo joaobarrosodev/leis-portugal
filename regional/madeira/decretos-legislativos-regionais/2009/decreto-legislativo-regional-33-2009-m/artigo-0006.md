@@ -33,3 +33,5 @@ o) «Actividades ocupacionais» o conjunto de actividades que visam a valorizaç
 p) «Emprego protegido» a actividade útil e remunerada que, integrada no conjunto das actividades económicas e beneficiando de medidas especiais de apoio da RAM, visa assegurar a valorização pessoal e profissional das pessoas com deficiência ou incapacidade, facilitando a sua passagem, sempre que possível, para um emprego não protegido;
 
 q) «Centro de emprego protegido e ou apoiado» a unidade de produção artesanal, agrícola, comercial, industrial ou de prestação de serviços, integrada no tecido económico, que visa assegurar as finalidades do emprego protegido.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

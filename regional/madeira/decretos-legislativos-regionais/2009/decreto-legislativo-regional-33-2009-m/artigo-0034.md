@@ -9,3 +9,5 @@
 4 - No âmbito da política regional de educação especial proceder-se-á gradualmente à eliminação de barreiras arquitectónicas e à adequação das instalações às necessidades das crianças e jovens com problemas motores à exigência da acção educativa; à utilização de mobiliário adaptado, equipamentos específicos e sistemas alternativos e ou aumentativos de comunicação.
 
 5 - Sem prejuízo do disposto no artigo 61.º do presente diploma e, nomeadamente, do artigo 11.º do Decreto-Lei n.º 93/2009, de 16 de Abril, os encargos decorrentes da aquisição e atribuição de tecnologias de apoio a alunos com necessidades educativas especiais devem ser inscritos no orçamento privativo da Direcção Regional de Educação Especial e Reabilitação.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

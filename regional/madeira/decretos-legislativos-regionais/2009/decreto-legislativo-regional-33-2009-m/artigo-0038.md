@@ -45,3 +45,5 @@ g) Planear e participar, em colaboração com as associações da comunidade, em
 7 - Consideram-se materiais didácticos e equipamentos informáticos adequados, os materiais em formato digital, sistemas alternativos ou aumentativos de comunicação, material de estimulação sensorial, material para treino da percepção visual, auditiva, táctil e olfactiva, material para treino de atenção e memória, material de psicomotricidade, software adaptado e educativo, computadores, impressoras para preparação de documentos, televisor e vídeo, câmara e máquinas fotográficas digitais, projector multimédia e quadro interactivo.
 
 8 - Compete à Direcção Regional de Educação Especial e Reabilitação, em articulação com os órgãos de direcção/gestão das escolas com unidades de ensino especializado, organizar acompanhar e orientar o desenvolvimento das unidades de ensino especializado.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

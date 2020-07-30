@@ -43,3 +43,5 @@ h) Colaborar com as associações de pais e com as associações vocacionadas pa
 7 - Consideram-se materiais didácticos e equipamentos informáticos adequados, os materiais em formato digital, sistemas alternativos ou aumentativos de comunicação, materiais para treino da percepção visual, auditiva, táctil e olfactiva, materiais para treino de atenção e memória, materiais de psicomotricidade e software adaptado e educativo, computadores, impressoras para preparação de documentos, calculadoras electrónicas, televisor e vídeo, câmara e máquinas fotográficas digitais, projector multimédia e quadro interactivo.
 
 8 - Compete à Direcção Regional de Educação Especial e Reabilitação e aos órgãos de direcção/gestão das escolas com unidades de ensino estruturado organizar, acompanhar e orientar o funcionamento da unidade de ensino estruturado.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

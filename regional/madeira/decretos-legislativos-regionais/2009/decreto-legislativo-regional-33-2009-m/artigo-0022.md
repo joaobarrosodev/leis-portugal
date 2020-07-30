@@ -7,3 +7,5 @@
 3 - O PEI integra o processo individual do aluno.
 
 4 - O PEI deve articular-se com o PIAF, quando este exista, aquando da transição de crianças para a frequência de jardins-de-infância ou escolas do 1.º ciclo do ensino básico.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

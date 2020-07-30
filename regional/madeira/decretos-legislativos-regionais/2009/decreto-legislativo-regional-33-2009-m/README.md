@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2009-12-31 | Decreto Legislativo Regional n.º 33/2009/M |
+| 2020-07-30 | Decreto Legislativo Regional n.º 11/2020/M |

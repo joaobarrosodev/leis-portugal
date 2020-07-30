@@ -9,3 +9,5 @@
 a) Conclusão do 1.º ciclo do ensino básico com 9 anos de idade, completados até 31 de Dezembro do ano respectivo, podendo completar o ciclo em três anos, ou quatro anos se tiver beneficiado da antecipação na matrícula no 1.º ano de escolaridade;
 
 b) Transição de ano de escolaridade antes do final do ano lectivo, uma única vez, ao longo dos 2.º e 3.º ciclos do ensino básico.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

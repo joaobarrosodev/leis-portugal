@@ -101,3 +101,5 @@ e) Programar e desenvolver em articulação com a Direcção Regional de Educaç
 f) Colaborar e desenvolver com as associações de pais e com as associações de surdos acções de diferentes âmbitos, visando a interacção entre a comunidade surda e a comunidade ouvinte.
 
 19 - Compete à Direcção Regional de Educação Especial e Reabilitação e aos órgãos de direcção/gestão dos estabelecimentos de educação e ensino de referência garantir, organizar, acompanhar e orientar o funcionamento e o desenvolvimento da resposta educativa adequada à inclusão dos alunos surdos.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

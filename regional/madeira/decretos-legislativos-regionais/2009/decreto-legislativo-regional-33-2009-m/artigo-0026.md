@@ -9,3 +9,5 @@
 4 - O PIT deve ser datado e assinado por todos os profissionais que participam na sua elaboração, bem como pelos pais ou encarregados de educação e, sempre que possível, pelo próprio aluno.
 
 5 - É aprovado o modelo tipo de plano individual de transição, o qual consta como anexo v ao presente diploma.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

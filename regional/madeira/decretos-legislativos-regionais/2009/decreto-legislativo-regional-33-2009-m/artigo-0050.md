@@ -13,3 +13,5 @@
 6 - A situação dos formandos com deficiência ou incapacidade perante os regimes de segurança social regula-se pelo previsto no Decreto-Lei n.º 8/98, de 15 de Janeiro, alterado pelo Decreto-Lei n.º 18/2002, de 29 de Janeiro.
 
 7 - Os formandos com deficiência ou incapacidade têm acesso à caderneta individual de competências, nas condições previstas no artigo 8.º do Decreto-Lei n.º 396/2007, de 31 de Dezembro.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

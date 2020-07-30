@@ -27,3 +27,5 @@ e) Nos casos em que se considere não se estar perante uma situação de necessi
 8 - Quando o órgão de administração e gestão dos estabelecimentos de educação e ensino/coordenador do CAP decidam pela não aprovação, deve exarar despacho justificativo da decisão, reenviá-lo à equipa que o tenha elaborado com o fim de obter uma melhor justificação ou enquadramento.
 
 9 - Nos casos de intervenção domiciliária e das instituições de educação especial a aprovação referida nos números anteriores é da responsabilidade do coordenador do CAP ou do director técnico do respectivo serviço técnico de educação.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30

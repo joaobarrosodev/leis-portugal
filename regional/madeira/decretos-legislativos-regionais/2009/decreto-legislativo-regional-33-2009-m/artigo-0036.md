@@ -25,3 +25,5 @@ i) Assegurar a participação em actividades desportivas adaptadas ou outras fac
 3 - As escolas de referência para a educação de alunos cegos e com baixa visão integram docentes especializados em educação especial com formação no domínio da visão e outros profissionais com competências para o ensino de braille e de orientação e mobilidade.
 
 4 - Compete à Direcção Regional de Educação Especial e Reabilitação e aos órgãos de direcção/gestão das escolas de referência organizar, acompanhar e orientar o funcionamento e o desenvolvimento da resposta educativa adequada à inclusão dos alunos cegos e com baixa visão.
+
+> Revogado pelo/a Artigo 27.º do/a [Decreto Legislativo Regional n.º 11/2020/M - Diário da República n.º 146/2020, Série I de 2020-07-29](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/11-2020-139052181), em vigor a partir de 2020-07-30
