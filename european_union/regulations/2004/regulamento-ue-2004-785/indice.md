@@ -28,6 +28,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/9a41b36d-e606-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
+> ([^1^](http://publications.europa.eu/resource/cellar/fb0bbd3a-dbdc-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 123 de 12.5.2016, p. 1.
 
-> ([^2^](http://publications.europa.eu/resource/cellar/9a41b36d-e606-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 240 de 24.8.1992, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/fb0bbd3a-dbdc-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 240 de 24.8.1992, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 1882/2003 do Parlamento Europeu e do Conselho (JO L 284 de 31.10.2003, p. 1).

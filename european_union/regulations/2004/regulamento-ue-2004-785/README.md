@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2008-12-11 | REGULAMENTO (CE) N. o 1137/2008 |
 | 2010-04-08 | REGULAMENTO (UE) N. o 285/2010 |
 | 2019-07-26 | REGULAMENTO (UE) 2019/1243 |
+| 2020-07-30 | REGULAMENTO DELEGADO (UE) 2020/1118 |
