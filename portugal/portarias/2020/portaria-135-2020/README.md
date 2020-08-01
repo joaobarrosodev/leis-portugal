@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2020-06-02 | Portaria n.º 135/2020 |
+| 2020-08-01 | Declaração de Retificação n.º 26/2020 |

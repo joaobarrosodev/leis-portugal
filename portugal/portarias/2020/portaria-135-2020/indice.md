@@ -2,6 +2,12 @@
 
 [Diploma](preambulo.md)
 
+### Capítulo I
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Alteração ao anexo à Portaria n.º 1532/2008, de 29 de dezembro](artigo-0002.md)
+
 ### Capítulo II — Condições exteriores comuns
 
 [Artigo 3.º — Vias de acesso aos recintos](artigo-0003.md)
@@ -77,6 +83,8 @@
 [Artigo 33.º — Vistoria](artigo-0033.md)
 
 [Artigo 34.º — Inspeções](artigo-0034.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo — Republicação da Portaria n.º 1532/2008, de 29 de dezembro](anexo/anexo.md)
 

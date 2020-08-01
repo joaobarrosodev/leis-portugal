@@ -13,3 +13,5 @@ Medidas de autoproteção exigíveis
 3 - As medidas de autoproteção são auditáveis a qualquer momento, pelo que o RS deve fornecer a documentação, em suporte de papel ou digital, e facultar o acesso a todos os espaços dos edifícios e recintos à entidade competente.
 
 4 - Constituem exceção ao estabelecido no número anterior o acesso a fogos de habitação.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2020 - Diário da República n.º 144/2020, Série I de 2020-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2020-138852742), em vigor a partir de 2020-08-01

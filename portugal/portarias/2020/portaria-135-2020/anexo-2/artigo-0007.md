@@ -67,3 +67,5 @@ Reação ao fogo dos sistemas compósitos para isolamento térmico exterior com 
 15 - Nas fachadas cortina com marcação CE baseada em norma europeia, os requisitos impostos nos n.os 1 e 2 podem ser atingidos pela utilização de elementos interiores de construção referidos no n.º 2 do artigo 8.º, respeitando-se, ainda, a distância limite especificada no n.º 3 do artigo 8.º
 
 16 - As especificações de projeto referidas nos n.os 13 e 14 devem incluir disposições construtivas complementares que minimizem a propagação vertical e horizontal do incêndio através dos seus elementos constituintes, as quais constam de Nota Técnica aprovada por despacho do presidente da ANEPC.
+
+> Retificado pelo/a [Declaração de Retificação n.º 26/2020 - Diário da República n.º 144/2020, Série I de 2020-07-27](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/26-2020-138852742), em vigor a partir de 2020-08-01
