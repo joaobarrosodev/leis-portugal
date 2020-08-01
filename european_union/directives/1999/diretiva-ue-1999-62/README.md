@@ -16,3 +16,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 1999-07-20 | Directiva 1999/62/CE do Parlamento Europeu e do Conselho, de 17 de Junho de 1999 |
 | 2006-06-10 | DIRECTIVA 2006/38/CE e mais 1 ato |
 | 2007-01-01 | DIRECTIVA 2006/103/CE DO CONSELHO de 20 de Novembro de 2006 |
+| 2020-08-01 | DIRECTIVA 2011/76/UE e mais 6 atos |

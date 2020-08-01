@@ -32,9 +32,29 @@
 
 [Artigo 7.º-B](artigo-0007-b.md)
 
+[Artigo 7.º-C](artigo-0007-c.md)
+
+[Artigo 7.º-D](artigo-0007-d.md)
+
+[Artigo 7.º-E](artigo-0007-e.md)
+
+[Artigo 7.º-F](artigo-0007-f.md)
+
+[Artigo 7.º-G](artigo-0007-g.md)
+
+[Artigo 7.º-H](artigo-0007-h.md)
+
+[Artigo 7.º-I](artigo-0007-i.md)
+
+[Artigo 7.º-J](artigo-0007-j.md)
+
+[Artigo 7.º-K](artigo-0007-k.md)
+
 [Artigo 8.º](artigo-0008.md)
 
 [Artigo 8.º-A](artigo-0008-a.md)
+
+[Artigo 8.º-B](artigo-0008-b.md)
 
 ## CAPÍTULO IV
 
@@ -48,7 +68,17 @@
 
 [Artigo 9.º-C](artigo-0009-c.md)
 
+[Artigo 9.º-D](artigo-0009-d.md)
+
+[Artigo 9.º-E](artigo-0009-e.md)
+
+[Artigo 9.º-F](artigo-0009-f.md)
+
+[Artigo 9.º-G](artigo-0009-g.md)
+
 [Artigo 10.º](artigo-0010.md)
+
+[Artigo 10.º-A](artigo-0010-a.md)
 
 [Artigo 11.º](artigo-0011.md)
 
@@ -66,13 +96,13 @@
 
 ## ANEXO II
 
-### MONTANTES MÁXIMOS EM EUROS DOS DIREITOS DE UTILIZAÇÃO, INCLUINDO CUSTOS ADMINISTRATIVOS, REFERIDOS NO N.º 7 DO ARTIGO 7.º
+### MONTANTES MÁXIMOS EM EUROS DOS DIREITOS DE UTILIZAÇÃO, INCLUINDO CUSTOS ADMINISTRATIVOS, REFERIDOS NO ARTIGO 7.º, N.º 7
 
 [Anuais](anexo-ii/anuais.md)
 
-[Mensais semanais](anexo-ii/mensais-semanais.md)
+[Mensais e semanais](anexo-ii/mensais-e-semanais.md)
 
-[Diários](anexo-ii/diarios.md)
+[Diária](anexo-ii/diaria.md)
 
 ## ANEXO III
 
@@ -90,6 +120,30 @@
 
 [4. Quota de tráfego de mercadorias, coeficientes de equivalência e mecanismo de correcção](anexo-iii/4-quota-de-trafego-de-mercadorias-coeficientes-de-equivalenc.md)
 
+## ANEXO III-A
+
+[REQUISITOS MÍNIMOS PARA A APLICAÇÃO DE TAXAS DE EXTERNALIDADE](anexo-iii-a/requisitos-minimos-para-a-aplicacao-de-taxas-de-externalidad.md)
+
+[1. Partes da rede rodoviária abrangidas](anexo-iii-a/1-partes-da-rede-rodoviaria-abrangidas.md)
+
+[2. Veículos, estradas e períodos de utilização abrangidos](anexo-iii-a/2-veiculos-estradas-e-periodos-de-utilizacao-abrangidos.md)
+
+[3. Montante da taxa](anexo-iii-a/3-montante-da-taxa.md)
+
+### 4. Elementos de custo externo
+
+[4.1. Custo da poluição atmosférica originada pelo tráfego](anexo-iii-a/4-1-custo-da-poluicao-atmosferica-originada-pelo-trafego.md)
+
+[4.2. Custo da poluição sonora originada pelo tráfego](anexo-iii-a/4-2-custo-da-poluicao-sonora-originada-pelo-trafego.md)
+
+## ANEXO III-B
+
+[TAXA MÉDIA PONDERADA MÁXIMA DE EXTERNALIDADE](anexo-iii-b/taxa-media-ponderada-maxima-de-externalidade.md)
+
+[1. Custo máximo da poluição atmosférica originada pelo tráfego](anexo-iii-b/1-custo-maximo-da-poluicao-atmosferica-originada-pelo-trafeg.md)
+
+[2. Custo máximo da poluição sonora originada pelo tráfego](anexo-iii-b/2-custo-maximo-da-poluicao-sonora-originada-pelo-trafego.md)
+
 ## ANEXO IV
 
 [DETERMINAÇÃO INDICATIVA DAS CLASSES DE VEÍCULOS](anexo-iv/determinacao-indicativa-das-classes-de-veiculos.md)
@@ -100,32 +154,28 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0001)) JO C 59 de 26.2.1997, p. 9.
+> ([^1^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão n.º 884/2004/CE (JO L 167 de 30.4.2004, p. 1).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0002)) JO C 206 de 7.7.1997, p. 17.
+> ([^2^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão (JO L 333 de 20.12.2005, p. 28).
 
-> ([^3^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0003)) Parecer emitido em 3 de Junho de 1999 (ainda não publicado no Jornal Oficial).
+> ([^3^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0003)) JO L 368 de 17.12.1992, p. 38.
 
-> ([^4^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0004)) Parecer do Parlamento Europeu de 17 de Julho de 1997 (JO C 286 de 22.9.1997, p. 217), posição comum do Conselho de 18 de Janeiro de 1999 (JO C 58 de 1.3.1999, p. 1) e decisão do Parlamento Europeu de 7 de Maio de 1999 (ainda não publicada no Jornal Oficial).
+> ([^4^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0004)) JO L 370 de 31.12.1985, p. 8.
 
-> ([^5^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0005)) JO L 316 de 31.10.1992, p. 12. Directiva com a última redacção que lhe foi dada pela Directiva 94/74/CE (JO L 365 de 31.12.1994, p. 46).
+> ([^5^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0005)) JO L 204 de 5.8.2010, p. 1.
 
-> ([^6^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0006)) JO L 316 de 31.10.1992, p. 19. Directiva alterada pela Directiva 94/74/CE.
+> ([^6^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0006)) JO L 134 de 30.4.2004, p. 114.
 
-> ([^7^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0007)) Colectânea 1995, p. I-1827.
+> ([^7^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0007)) JO L 166 de 30.4.2004, p. 124.
 
-> ([^8^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0008)) JO L 279 de 12.11.1993, p. 32.
+> ([^8^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0008)) JO L 55 de 28.2.2011, p. 13.
 
-> ([^9^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0009)) JO L 359 de 31.12.1998, p. 1.
+> ([^9^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0009)) JO L 283 de 31.10.2003, p. 51.
 
-> ([^10^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0010)) JO L 228 de 9.9.1996, p. 1. Decisão com a última redacção que lhe foi dada pela Decisão n.º 884/2004/CE (JO L 167 de 30.4.2004, p. 1).
+> ([^10^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0015)) A aplicação de coeficientes de equivalência pelos Estados-Membros pode ter em conta a construção de eixos rodoviários realizada em diversas fases ou segundo uma abordagem de «longo ciclo de vida».
 
-> ([^11^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0011)) JO L 134 de 30.4.2004, p. 114. Directiva com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 2083/2005 da Comissão (JO L 333 de 20.12.2005, p. 28).
+> ([^11^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0018)) JO L 309 de 27.11.2001, p. 22.
 
-> ([^12^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0012)) JO L 368 de 17.12.1992, p. 38.
+> ([^12^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0019)) Metodologia da Agência Europeia do Ambiente: http://reports.eea.europa.eu/EMEPCORINAIR5/.
 
-> ([^13^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0013)) JO L 370 de 31.12.1985, p. 8. Regulamento com a última redacção que lhe foi dada pelo Regulamento (CE) n.º 432/2004 da Comissão (JO L 71 de 10.3.2004, p. 3).
-
-> ([^14^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0019)) Estas disposições, juntamente com a flexibilidade permitida quanto à forma como os custos são amortizados no tempo (ver terceiro travessão do ponto 2.1), proporcionam uma margem considerável de fixação das portagens a níveis aceitáveis para os utilizadores e adaptados aos objectivos específicos da política de transportes de cada Estado-Membro.
-
-> ([^15^](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#src.E0020)) A aplicação de coeficientes de equivalência pelos Estados-Membros pode ter em conta a construção de eixos rodoviários realizada em diversas fases ou segundo uma abordagem de «longo ciclo de vida».
+> ([^13^](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0020)) JO L 189 de 18.7.2002, p. 12.

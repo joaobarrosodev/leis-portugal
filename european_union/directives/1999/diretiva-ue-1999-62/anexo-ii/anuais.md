@@ -1,9 +1,9 @@
 ### Anuais
 
-|  | máximo 3 eixos | mínimo 4 eixos |
+|  | **máximo três eixos** | **mínimo quatro eixos** |
 | --- | --- | --- |
-| EURO 0 | 1 332 | 2 233 |
-| EURO I | 1 158 | 1 933 |
-| EURO II | 1 008 | 1 681 |
-| EURO III | 876 | 1 461 |
-| EURO IV e menos poluente | 797 | 1 329 |
+| EURO 0 | 1 475 | 2 472 |
+| EURO I | 1 282 | 2 140 |
+| EURO II | 1 116 | 1 861 |
+| EURO III | 970 | 1 617 |
+| EURO IV e menos poluente | 882 | 1 471 |

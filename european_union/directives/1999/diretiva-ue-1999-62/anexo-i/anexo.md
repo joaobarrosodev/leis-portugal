@@ -4,7 +4,7 @@ TAXAS MÍNIMAS DOS IMPOSTOS SOBRE VEÍCULOS
 
 | Número de eixos e peso bruto máximo autorizado (em toneladas) | Taxa mínima do imposto (em euros/ano) |  |  |
 | --- | --- | --- | --- |
-| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#E0017) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
+| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0013) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
 | 2 eixos |  |  |  |
 | 12 | 13 | 0 | 31 |
 | 13 | 14 | 31 | 86 |
@@ -27,7 +27,7 @@ TAXAS MÍNIMAS DOS IMPOSTOS SOBRE VEÍCULOS
 
 | Número de eixos e peso bruto máximo autorizado (em toneladas) | Taxa mínima do imposto (em euros/ano) |  |  |
 | --- | --- | --- | --- |
-| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#E0018) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
+| Igual ou superior a | Inferior a | Suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0014) do(s) eixo(s) motor(es) | Outros sistemas de suspensão do(s) eixo(s) motor(es) |
 | 2 + 1 eixos |  |  |  |
 | 12 | 14 | 0 | 0 |
 | 14 | 16 | 0 | 0 |

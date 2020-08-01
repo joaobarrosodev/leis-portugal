@@ -1,15 +1,15 @@
 ### Veículos a motor
 
-| Eixos motores equipados com suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/dc78926e-4685-4de9-892b-d1e144067584.0018.03/DOC_1#E0023) | Outros sistemas de suspensão dos eixos motores | Classe de danos |  |  |
+| Eixos motores equipados com suspensão pneumática ou considerada equivalente [(^1^)](http://publications.europa.eu/resource/cellar/6864fac1-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#E0021) | Outros sistemas de suspensão dos eixos motores | Classe de danos |  |  |
 | --- | --- | --- | --- | --- |
 | Número de eixos e peso bruto máximo autorizado (toneladas) | Número de eixos e peso bruto máximo autorizado (toneladas) |  |  |  |
 | Igual ou superior a | Inferior a | Igual ou superior a | Inferior a |  |
-| 2 eixos |  |  |  |  |
+| *2 eixos* |  |  |  |  |
 | 7,5 12 13 14 15 | 12 13 14 15 18 | 7,5 12 13 14 15 | 12 13 14 15 18 | I |
-| 3 eixos |  |  |  |  |
+| *3 eixos* |  |  |  |  |
 | 15 17 19 21 23 25 | 17 19 21 23 25 26 | 15 17 19 21 | 17 19 21 23 |  |
 |  |  | 23 25 | 25 26 | II |
-| 4 eixos |  |  |  |  |
+| *4 eixos* |  |  |  |  |
 | 23 25 27 | 25 27 29 | 23 25 | 25 27 | I |
 |  |  | 27 29 31 | 29 31 32 | II |
 | 29 31 | 31 32 |  |  |  |

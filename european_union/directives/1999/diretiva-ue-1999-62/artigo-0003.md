@@ -4,31 +4,17 @@
 
 — *Bélgica*:
 
-taxe de circulation sur les véhicules automobiles/verkeers- belasting op de autovoertuigen,
-
 — *Bulgária*:
-
-данък върху превозните средства,
 
 — *República Checa*:
 
-silniční daň,
-
 — *Dinamarca*:
-
-vaegtafgift af motorkrretejer m.v.,
 
 — *Alemanha*:
 
-Kraftfahrzeugsteuer,
-
 — *Estónia*:
 
-raskeveokimaks,
-
 — *Grécia*:
-
-Τέλη κυκλοφορίας,
 
 — *Espanha*:
 
@@ -42,9 +28,9 @@ a) taxe spéciale sur certains véhicules routiers,
 
 b) taxe différentielle sur les véhicules à moteur,
 
-— *Irlanda*:
+— *Croácia*:
 
-vehicle excise duty,
+— *Irlanda*:
 
 — *Itália*:
 
@@ -54,11 +40,7 @@ b) addizionale del 5 % sulla tassa automobilistica,
 
 — *Chipre*:
 
-Τέλη Κυκλοφορίας Οχημάτων,
-
 — *Letónia*:
-
-transportlīdzekļa ikgadējā nodeva,
 
 — *Lituânia*:
 
@@ -68,27 +50,15 @@ b) Mokestis už Lietuvoje įregistruotas krovinines transporto priemones,
 
 — *Luxemburgo*:
 
-taxe sur les véhicules automoteurs,
-
 — *Hungria*:
-
-gépjárműadó,
 
 — *Malta*:
 
-liċenzja tat-triq/road licence fee,
-
 — *Países Baixos*:
-
-motorrijtuigenbelasting,
 
 — *Áustria*:
 
-Kraftfahrzeugsteuer,
-
 — *Polónia*:
-
-podatek od środków transportowych,
 
 — *Portugal*:
 
@@ -98,23 +68,13 @@ b) imposto de circulação,
 
 — *Roménia*:
 
-Taxa asupra mijloacelor de transport,
-
 — *Eslovénia*:
-
-letno povračilo za uporabo javnih cest za motorna in priklopna vozila,
 
 — *Eslováquia*:
 
-cestná daň,
-
 — *Finlândia*:
 
-varsinainen ajoneuvoveroegentlig fordonsskatt,
-
 — *Suécia*:
-
-fordonsskatt,
 
 — *Reino Unido*:
 
