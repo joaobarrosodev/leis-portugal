@@ -15,3 +15,5 @@
 7 - As despesas de designação e funcionamento do provedor são da responsabilidade das entidades gestoras que hajam procedido à sua designação nos termos do n.º 2, não podendo ser imputados ao fundo de pensões nem ao reclamante.
 
 8 - Os procedimentos que regulam a actividade do provedor são comunicados ao Instituto de Seguros de Portugal pela entidade gestora, e colocados à disposição de participantes e beneficiários a pedido.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

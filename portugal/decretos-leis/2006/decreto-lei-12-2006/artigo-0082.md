@@ -19,3 +19,5 @@ e) «Instituição de realização de planos de pensões profissionais» uma ins
 f) «Entidade promotora» qualquer empresa ou organismo, independentemente de incluir ou de ser composto por uma ou várias pessoas singulares ou colectivas, que actue na qualidade de entidade patronal ou em qualidade independente, ou numa combinação destas duas qualidades, e que contribua para uma instituição de realização de planos de pensões profissionais;
 
 g) «Prestações de reforma» as prestações que tomam como referência o momento em que é atingida ou se prevê que seja atingida a reforma ou, quando complementares e acessórias das referidas prestações, que assumem a forma de pagamentos por morte, invalidez ou cessação de emprego ou de pagamentos ou de serviços a título de assistência em caso de doença, indigência ou morte.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

@@ -15,3 +15,5 @@ b) Efectuar a cobrança dos rendimentos produzidos pelos valores dos fundos e co
 c) Proceder aos pagamentos das pensões aos beneficiários, conforme as instruções da entidade gestora.
 
 3 - Os depositários estão sujeitos aos deveres e proibições previstos nos n.os 1 e 2 do artigo 35.º, com as devidas adaptações, devendo efectuar apenas as operações solicitadas pelas entidades gestoras de fundos de pensões conformes às disposições legais e regulamentares.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

@@ -9,3 +9,5 @@ O Presidente da República, JORGE SAMPAIO.
 Referendado em 11 de Janeiro de 2006.
 
 O Primeiro-Ministro, José Sócrates Carvalho Pinto de Sousa.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

@@ -12,4 +12,6 @@ b) Incentivos à atenuação do impacto de referências a notações de risco em
 
 4 - Tendo em conta a natureza, dimensão e complexidade das atividades da entidade gestora, a ASF verifica a adequação dos processos de avaliação de crédito, incluindo nessa verificação uma avaliação da utilização de referências nas políticas de investimento a notações de risco emitidas por agências de notação de risco.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2015-69736205), em vigor a partir de 2015-07-08

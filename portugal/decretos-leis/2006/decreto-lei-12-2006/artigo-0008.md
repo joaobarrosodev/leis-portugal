@@ -28,6 +28,8 @@ b) O pagamento de cada pensão seja assegurado até ao limite da capacidade fina
 
 10 - As pensões previstas no n.º 6 têm natureza vitalícia, exceto tratando-se de pensões por orfandade, por pré-reforma, ou de pensões que preencham as condições fixadas pela ASF em norma regulamentar
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

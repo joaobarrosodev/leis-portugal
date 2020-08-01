@@ -16,4 +16,6 @@ e) Medidas tomadas, após a infração, para evitar a repetição da infração.
 
 3 - O limite máximo da coima aplicável é elevado ao triplo do benefício económico obtido pelo infrator, se este for determinável.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Aditado pelo/a Artigo 18.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01

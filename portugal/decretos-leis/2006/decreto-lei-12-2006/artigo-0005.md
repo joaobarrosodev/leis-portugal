@@ -19,3 +19,5 @@ a) Relativamente a um fundo de pensões fechado ou a uma adesão colectiva a um 
 b) Relativamente a um fundo de pensões financiador de planos de benefícios de saúde, à verificação do cumprimento das regras desse artigo pelo fundo de pensões fechado do mesmo associado ou pela adesão colectiva a um fundo de pensões aberto pelo mesmo associado.
 
 8 - O Instituto de Seguros de Portugal emite a regulamentação de execução do previsto no presente artigo, de forma a garantir a autonomia aí fixada e contemplar as especificidades do financiamento dos planos de benefícios de saúde.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

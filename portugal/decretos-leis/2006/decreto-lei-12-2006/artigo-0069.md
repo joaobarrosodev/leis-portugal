@@ -11,3 +11,5 @@ a) Investidos predominantemente em mercados regulamentados;
 b) Geridos através de técnicas e instrumentos adequados, admitindo-se a utilização de instrumentos financeiros derivados, na medida em que contribuam para a redução dos riscos de investimento ou facilitem a gestão eficiente da carteira;
 
 c) Suficientemente diversificados de modo a evitar a acumulação de riscos, bem como a concentração excessiva em qualquer activo, emitente ou grupo de empresas, incluindo a concentração no que se refere ao investimento no associado ou na entidade gestora.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

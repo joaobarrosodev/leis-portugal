@@ -15,3 +15,5 @@ e) Proceder, com o acordo do beneficiário, ao pagamento directo dos encargos de
 f) Inscrever no registo predial, em nome do fundo, os imóveis que o integrem;
 
 g) Manter em ordem a sua escrita e a dos fundos por ela geridos.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

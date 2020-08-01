@@ -16,4 +16,6 @@ d) Cumprimento do enquadramento legal e regulamentar a que a actividade de gest�
 
 4 - Deve ser remetido ao Instituto de Seguros de Portugal um exemplar do contrato previsto no número anterior sempre que solicitado, redigido em português ou devidamente traduzido e legalizado.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 124/2015 - Diário da República n.º 130/2015, Série I de 2015-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/124-2015-69736205), em vigor a partir de 2015-07-08

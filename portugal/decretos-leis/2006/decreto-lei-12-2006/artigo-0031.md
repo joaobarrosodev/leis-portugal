@@ -42,6 +42,8 @@ i) Montantes que permitam a atualização das pensões em pagamento, desde que e
 
 12 - Sem prejuízo do disposto nos n.os 2 e 7, a entidade gestora pode, relativamente a cada beneficiário e participante com idade igual ou superior à idade normal de reforma estabelecida no plano de pensões que dê o seu acordo prévio, proceder ao pagamento das pensões a que se referem as alíneas c) e d) do n.º 2 diretamente através do fundo de pensões ou de quota-parte deste, assegurando a respetiva gestão, nos termos gerais, até ao limite da capacidade financeira do património que lhes ficar afeto à data da extinção.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 127/2017 - Diário da República n.º 194/2017, Série I de 2017-10-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/127-2017-108265122), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01

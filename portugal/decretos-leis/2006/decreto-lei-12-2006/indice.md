@@ -4,6 +4,8 @@
 
 ## Título I — Disposições gerais
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Definições](artigo-0002.md)
@@ -20,6 +22,8 @@
 
 ## Título II — Planos de pensões
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 [Artigo 6.º — Regras gerais](artigo-0006.md)
 
 [Artigo 7.º — Tipos de planos](artigo-0007.md)
@@ -32,7 +36,11 @@
 
 ## Título III — Fundos de pensões
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 11.º — Autonomia patrimonial](artigo-0011.md)
 
@@ -54,7 +62,11 @@
 
 ### Capítulo II — Vicissitudes
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 #### Secção I — Constituição
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 20.º — Autorização e notificação](artigo-0020.md)
 
@@ -66,9 +78,13 @@
 
 #### Secção II — Alterações
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 [Artigo 24.º — Alterações e transferência de gestão](artigo-0024.md)
 
 #### Secção III — Adesão a fundos de pensões abertos
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 25.º — Adesão colectiva a fundos de pensões abertos](artigo-0025.md)
 
@@ -82,11 +98,15 @@
 
 #### Secção IV — Transferências
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2014-09-14, produz efeitos a partir de 2016-01-01
 
 [Artigo 29.º-A — Transferência para fundos de poupança](artigo-0029-a.md)
 
 #### Secção V — Extinção e liquidação
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 30.º — Duração e extinção](artigo-0030.md)
 
@@ -96,9 +116,15 @@
 
 ## Título IV — Estruturas de governação dos fundos de pensões
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 ### Capítulo I — Entidades gestoras
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 32.º — Entidades gestoras](artigo-0032.md)
 
@@ -113,6 +139,8 @@
 [Artigo 37.º — Subcontratação](artigo-0037.md)
 
 #### Secção II — Condições de acesso e exercício das sociedades gestoras
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 38.º — Constituição, objecto, participações sociais e órgãos sociais](artigo-0038.md)
 
@@ -136,6 +164,8 @@
 
 ### Capítulo II — Depositários
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 [Artigo 48.º — Depósito](artigo-0048.md)
 
 [Artigo 49.º — Funções e deveres dos depositários](artigo-0049.md)
@@ -145,6 +175,8 @@
 [Artigo 51.º — Subcontratação](artigo-0051.md)
 
 ### Capítulo III — Outras entidades
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 52.º — Entidades comercializadoras](artigo-0052.md)
 
@@ -158,7 +190,11 @@
 
 ## Título V — Mecanismos de governação dos fundos de pensões
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 ### Capítulo I — Gestão de riscos e controlo interno
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 57.º — Estrutura organizacional](artigo-0057.md)
 
@@ -168,7 +204,11 @@
 
 ### Capítulo II — Informação aos participantes e beneficiários
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 #### Secção I — Fundos fechados e adesões colectivas a fundos abertos
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 60.º — Informação inicial aos participantes](artigo-0060.md)
 
@@ -180,9 +220,13 @@
 
 #### Secção II — Adesões individuais a fundos abertos
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 [Artigo 63.º — Informação aos participantes](artigo-0063.md)
 
 ### Capítulo III — Demais informação e publicidade
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 64.º — Normas de contabilidade e demais informação](artigo-0064.md)
 
@@ -190,7 +234,11 @@
 
 ## Título VI — Regime prudencial dos fundos de pensões
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 ### Capítulo I — Património
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 66.º — Receitas](artigo-0066.md)
 
@@ -209,6 +257,8 @@
 [Artigo 73.º — Adequação entre os activos e as responsabilidades](artigo-0073.md)
 
 ### Capítulo II — Responsabilidades e solvência
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 74.º — Regime de solvência](artigo-0074.md)
 
@@ -230,7 +280,11 @@
 
 ## Título VII — Serviços transfronteiriços de gestão de planos de pensões profissionais
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 ### Capítulo I — Disposições gerais
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 82.º — Definições](artigo-0082.md)
 
@@ -239,6 +293,8 @@
 [Artigo 84.º — Gestão de planos de pensões profissionais nacionais](artigo-0084.md)
 
 ### Capítulo II — Autorização da gestão de planos de pensões profissionais noutros Estados membros
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 [Artigo 85.º — Autorização pelo Instituto de Seguros de Portugal](artigo-0085.md)
 
@@ -258,6 +314,8 @@
 
 ## Título VIII — Supervisão
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 [Artigo 92.º — Supervisão pelo Instituto de Seguros de Portugal](artigo-0092.md)
 
 [Artigo 93.º — Poderes de supervisão](artigo-0093.md)
@@ -270,9 +328,13 @@
 
 ## Título IX — Sanções
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
 ### Capítulo I — Ilícito penal
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
@@ -284,9 +346,13 @@
 
 ### Capítulo II — Contraordenações
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
 #### Secção I — Disposições gerais
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
@@ -312,6 +378,8 @@
 
 #### Secção II — Ilícitos em especial
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Aditado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
 [Artigo 96.º-N — Contraordenações simples](artigo-0096-n.md)
@@ -329,6 +397,8 @@
 [Artigo 96.º-T — Índices de referência](artigo-0096-t.md)
 
 ## Título X — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675)
 

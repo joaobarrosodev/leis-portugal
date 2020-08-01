@@ -11,3 +11,5 @@ c) A política de investimento estabelecida e os riscos a que os activos finance
 d) O nível de financiamento das responsabilidades.
 
 2 - Para aferir da adequação prevista no número anterior, a entidade gestora deve utilizar os métodos ou técnicas que considerar mais consentâneos com o objectivo de garantir, com elevado nível de razoabilidade, que oscilações desfavoráveis no valor do património não põem em causa o pagamento das responsabilidades assumidas, especialmente as relativas a pensões em pagamento.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

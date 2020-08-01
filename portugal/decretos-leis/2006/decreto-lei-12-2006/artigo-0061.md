@@ -38,6 +38,8 @@ b) Eventuais direitos adquiridos ao abrigo do plano de pensões.
 
 10 - No caso previsto no número anterior, compete à entidade gestora controlar o efetivo cumprimento das obrigações de informação, devendo, em caso de incumprimento por parte do associado ou da comissão de acompanhamento, assegurar a prestação atempada de informação em substituição de tais entidades.
 
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
+
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 147/2015 - Diário da República n.º 176/2015, Série I de 2015-09-09](https://diariodarepublica.pt/dr/detalhe/lei/147-2015-70237675), em vigor a partir de 2015-09-14, produz efeitos a partir de 2016-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 180/2007 - Diário da República n.º 89/2007, Série I de 2007-05-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/180-2007-520853), em vigor a partir de 2007-07-08

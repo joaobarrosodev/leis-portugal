@@ -21,3 +21,5 @@ h) A devolução aos associados do excesso de património do fundo nos casos em 
 i) As despesas com a transferência de direitos de participantes ou de associados entre fundos;
 
 j) Outras despesas, desde que relacionadas com o fundo e previstas no contrato ou regulamento de gestão.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01

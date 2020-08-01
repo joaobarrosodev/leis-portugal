@@ -13,3 +13,5 @@ b) Considera-se que um fundo de pensões é aberto quando não se exigir a exist
 4 - A adesão aos fundos de pensões abertos pode ser efectuada de forma colectiva ou individual.
 
 5 - Os fundos de pensões PPR/E, previstos no Decreto-Lei n.º 158/2002, de 2 de Julho, e os fundos de pensões que financiem planos de poupança em acções (PPA), previstos no Decreto-Lei n.º 204/95, de 5 de Agosto, são classificados como fundos de pensões abertos aos quais só é permitida a adesão individual.
+
+> Revogado pelo/a Artigo 11.º do/a [Lei n.º 27/2020 - Diário da República n.º 142/2020, Série I de 2020-07-23](https://diariodarepublica.pt/dr/detalhe/lei/27-2020-138638754), em vigor a partir de 2020-08-01
