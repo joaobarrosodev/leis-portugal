@@ -10,13 +10,13 @@ b) Combinação da insuflação de ar nas vias verticais e controlo de fumo no e
 
 3 - Quando existir câmara corta-fogo de acesso à escada a sua pressão deve ser intermédia entre a da via vertical e os espaços com que comunica.
 
-4 - Em edifícios de grande altura, as instalações de controlo de fumos por sobrepressão pode ser realizada por:
+4 - Em edifícios de grande altura, as instalações de controlo de fumo por sobrepressão podem ser realizadas por:
 
 a) Insuflação de ar nas vias verticais, insuflação independente nas câmaras corta-fogo e controlo de fumo no espaço a elas adjacente do piso sinistrado;
 
 b) Insuflação de ar nas vias verticais, insuflação independente nas câmaras corta-fogo e a passagem de ar para os corredores, através de grelha dotada de registo corta-fogo de guilhotina calibrado para 70 ºC, associada a extracção no espaço adjacente do piso sinistrado.
 
-5 - Os caudais de insuflação das instalações de controlo de fumo por sobrepressão referidas devem permitir:
+5 - Os caudais de insuflação das instalações de controlo de fumo por sobrepressão devem permitir:
 
 a) Uma velocidade de passagem do ar, na porta de acesso à escada quando esta estiver aberta, não inferior a 0,50 m/s, se não existir câmara corta-fogo;
 
@@ -29,3 +29,5 @@ b) Nas vias verticais com câmara corta-fogo, uma velocidade de passagem do ar e
 a) Devem ser pressurizadas nos termos dos números anteriores;
 
 b) No caso de servirem espaços da utilização-tipo II, podem possuir sistema que garanta uma renovação horária equivalente a cinco volumes, no mínimo, e uma diferença de pressão entre a câmara e os locais adjacentes que não ultrapasse 80 Pa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

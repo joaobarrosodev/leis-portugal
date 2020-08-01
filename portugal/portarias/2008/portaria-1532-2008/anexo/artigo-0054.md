@@ -1,6 +1,6 @@
 ###### Artigo 54.º — Número de saídas
 
-1 - O critério geral para cálculo do número mínimo de saídas que servem um local de um edifício ou recinto coberto, com excepção da utilização-tipo I, em função do seu efectivo, é o referido no quadro XXIX abaixo:
+1 - O critério geral para o cálculo do número mínimo de saídas que servem um local de um edifício ou recinto coberto, com exceção das utilizações-tipo i e ii, em função do seu efetivo, é o referido no quadro xxix abaixo:
 
 QUADRO XXIX
 
@@ -25,3 +25,5 @@ b) Portas motorizadas e obstáculos de controlo de acesso excepto se, em caso de
 4 - Nas portas de correr dotadas de porta de homem, esta pode ser considerada para o número de saídas utilizáveis em caso de incêndio desde que cumpra as características exigidas no presente regulamento.
 
 5 - Nos recintos itinerantes, tendas e estruturas insufláveis, os vãos de saída podem ser guarnecidos por elementos leves, desde que estes permitam, durante a presença do público, a livre circulação de pessoas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

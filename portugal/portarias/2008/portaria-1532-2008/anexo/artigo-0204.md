@@ -12,4 +12,6 @@ d) As técnicas de utilização dos meios de primeira intervenção e de outros 
 
 e) Os procedimentos de recepção e encaminhamento dos bombeiros.
 
-2 - Com excepção das situações em que, pela idade ou condições físicas, tal não for possível, todos os ocupantes, que não pertençam ao público, devem ser capazes de cumprir, por si só, os procedimentos referidos nas alíneas a), c) e d), neste caso apenas relativamente aos extintores portáteis.
+2 - Os ocupantes que não pertençam ao público devem ser capazes de cumprir, por si só, os procedimentos referidos nas alíneas a), c) e d), neste caso apenas relativamente aos extintores portáteis, exceto quando, pela idade ou condições físicas, tal não seja possível.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

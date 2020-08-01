@@ -4,11 +4,17 @@
 
 a) Os funcionários e colaboradores das entidades exploradoras dos espaços afectos às utilizações-tipo;
 
-b) Todos as pessoas que exerçam actividades profissionais por períodos superiores a 30 dias por ano nos espaços afectos às utilizações-tipo;
+b) As pessoas que exerçam atividades profissionais por períodos superiores a 30 dias por ano nos espaços afetos às utilizações-tipo;
 
-c) Todos os elementos com atribuições previstas nas actividades de autoprotecção.
+c) Os elementos com atribuições previstas nas atividades de autoproteção;
 
-2 - As acções de formação a que se refere o número anterior, a definir em programa estabelecido por cada RS nos termos do presente regulamento, poderão consistir em:
+d) Os ocupantes dos fogos de habitação da utilização-tipo i das 3.ª ou 4.ª categorias de risco;
+
+e) Os alunos e formandos da utilização-tipo iv que nela permaneçam por um período superior a 30 dias;
+
+f) Os frequentadores dos espaços da utilização-tipo ix que neles permaneçam por um período superior a 30 dias.
+
+2 - As ações de formação a que se refere o número anterior, a definir em programa estabelecido por cada RS nos termos do presente regulamento, podem consistir em:
 
 a) Sensibilização para a segurança contra incêndio, constantes de sessões informativas que devem cobrir o universo dos destinatários referidos n.º 1, com o objectivo de:
 
@@ -38,14 +44,16 @@ v) A direcção das operações de emergência;
 
 vi) Outras actividades previstas no plano de emergência interno, quando exista.
 
-3 - As acções de sensibilização a que se refere a alínea a) do número anterior devem ser programadas de modo a que:
+3 - As ações de sensibilização a que se refere a alínea a) do número anterior devem ser programadas de modo a que os seus destinatários as tenham frequentado no prazo máximo de 60 dias após a sua entrada ao serviço nos espaços da utilização-tipo, com exceção dos referidos na alínea e) do n.º 1, em que as ações devem ser realizadas no primeiro período do ano escolar.
 
-a) Incluam como destinatários, nas utilizações-tipo I das 3.ª e 4.ª categorias de risco, os ocupantes dos fogos de habitação;
+a) (Revogada.)
 
-b) Incluam como destinatários, nas utilizações-tipo IV, os alunos e formandos que nelas permaneçam por um período superior a 30 dias;
+b) (Revogada.)
 
-c) Incluam como destinatários, nas utilizações-tipo IX, os frequentadores dos espaços que neles permaneçam por um período superior a 30 dias;
+c) (Revogada.)
 
-d) Os seus destinatários as tenham frequentado no prazo máximo de 60 dias após a sua entrada em serviço nos espaços da utilização-tipo, com excepção dos referidos da alínea b) em que as acções devem ser realizadas no primeiro período do ano escolar.
+d) (Revogada.)
 
-4 - As acções de sensibilização para os destinatários referidos nas alíneas b) e c) do número anterior podem não incluir as instruções de técnicas de utilização dos meios de primeira intervenção.
+4 - As ações de sensibilização para os destinatários referidos nas alíneas e) e f) do n.º 1 podem não incluir a instrução de técnicas de utilização dos meios de primeira intervenção.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

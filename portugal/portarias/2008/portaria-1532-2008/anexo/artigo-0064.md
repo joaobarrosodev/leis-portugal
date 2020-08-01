@@ -12,7 +12,7 @@
 
 6 - Com a excepção prevista no número seguinte, as vias que sirvam pisos situados abaixo do piso do plano de referência não devem comunicar directamente com as que sirvam os pisos acima desse plano.
 
-7 - O disposto no número anterior é dispensado nas utilizações-tipo classificados nas 1.ª e 2.ª categorias de risco, que ocupem um número de pisos não superior a três.
+7 - O disposto no número anterior é dispensado nas utilizações-tipo classificadas nas 1.ª ou 2.ª categorias de risco, que ocupem um número de pisos não superior a três.
 
 8 - As vias verticais de evacuação devem ser protegidas nas condições do artigo 26.º e dispor de meios de controlo de fumo nos termos do presente regulamento.
 
@@ -25,3 +25,5 @@
 12 - O número de utilizadores a considerar para o dimensionamento da largura útil das vias de evacuação verticais é, em cada nível, o correspondente à maior soma dos efectivos em dois pisos consecutivos por ela servidos nesse nível.
 
 13 - No caso de pisos com acesso a mais de uma via, o número de ocupantes a evacuar por cada uma delas deve ser calculado segundo o critério estabelecido no n.º 5 do artigo 61.º
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

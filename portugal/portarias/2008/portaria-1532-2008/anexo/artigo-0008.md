@@ -10,4 +10,8 @@
 
 5 - Se no cumprimento dos n.os 2 e 3 do presente artigo forem utilizados sistemas complementares do tipo cortina de água que respeitem as disposições deste regulamento, a resistência ao fogo padrão dos elementos referidos no n.º 2 do artigo anterior pode ser apenas de EI 30.
 
-6 - Todas as paredes exteriores não tradicionais, distintas das referidas nos n.os 2 e 3 do presente artigo, devem ser sujeitas a uma apreciação técnica a efectuar pelo LNEC ou por entidade reconhecida pela ANPC.
+6 - Os sistemas de paredes exteriores não tradicionais, opacos ou envidraçados, devem ser objeto de especificações técnicas de projeto, exigidas pela ANEPC, eventualmente apoiadas por documentos técnicos de aplicação emitidos pelo LNEC, ou por entidade reconhecida pela ANEPC.
+
+7 - As especificações de projeto referidas no número anterior devem incluir disposições construtivas complementares que minimizem a propagação vertical e horizontal do incêndio ou do fumo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

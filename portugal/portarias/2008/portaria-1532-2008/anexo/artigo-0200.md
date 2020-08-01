@@ -4,18 +4,20 @@
 
 2 - Os elementos nomeados para as equipas de segurança da utilização-tipo são responsabilizados pelo RS, relativamente ao cumprimento das atribuições que lhes forem cometidas na organização de segurança estabelecida.
 
-3 - Durante os períodos de funcionamento das utilizações-tipo deve ser assegurada a presença simultânea do número mínimo de elementos da equipa de segurança que constam do quadro XL abaixo:
+3 - As medidas de autoproteção devem estabelecer o dimensionamento das equipas de segurança, de acordo com as características de exploração, de forma a assegurar a sua correta implementação, conforme os pressupostos nelas previstos.
 
 QUADRO XL
 
-Configuração das equipas de segurança
+(Revogado.)
 
-(ver documento original)
+4 - O dimensionamento das equipas de segurança deve ser fundamentado e aceite pela ANEPC, em sede de apreciação das medidas de autoproteção.
 
-4 - Durante os períodos de funcionamento das utilizações-tipo, o posto de segurança que as supervisiona deve ser mantido ocupado, em permanência, no mínimo por um agente de segurança.
+5 - Durante os períodos de funcionamento das utilizações-tipo, o posto de segurança que as supervisiona deve ser mantido ocupado em permanência, no mínimo, por um elemento da equipa de segurança.
 
-5 - Nas situações em que seja exigível a existência de um plano de emergência interno, deve ser implementado um Serviço de Segurança contra Incêndio (SSI), constituído por um delegado de segurança com as funções de chefe de equipa e pelo número de elementos adequado à dimensão da utilização-tipo e categoria de risco, com a configuração mínima constante do quadro XL.
+6 - Nas situações em que seja exigível a existência de um plano de emergência interno, deve ser implementado um Serviço de Segurança contra Incêndio (SSI), constituído por um delegado de segurança com as funções de chefe de equipa e pelo número de elementos adequado à dimensão da utilização-tipo e categoria de risco.
 
-6 - Nos estabelecimentos que recebem público das 3.ª e 4.ª categorias de risco, o delegado de segurança, que chefia a equipa, deve desempenhar as suas funções enquanto houver público presente, podendo os restantes agentes de segurança ocupar-se habitualmente com outras tarefas, desde que se encontrem permanentemente susceptíveis de contacto com o posto de segurança e rapidamente mobilizáveis.
+7 - Nos estabelecimentos que recebem público, o delegado de segurança deve desempenhar as suas funções enquanto houver público presente, podendo, tal como os restantes elementos da equipa de segurança, ocupar-se com outras tarefas, desde que se encontrem permanentemente suscetíveis de contacto com o posto de segurança e rapidamente mobilizáveis.
 
-7 - O SSI deve ser constituído, por iniciativa do RS, por pessoas de reconhecida competência em matéria de SClE, de acordo com padrões de certificação para os vários perfis funcionais a integrar.
+8 - O SSI deve ser constituído, por iniciativa do RS, por pessoas de reconhecida competência em matéria de SClE, de acordo com padrões de certificação para os vários perfis funcionais a integrar.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

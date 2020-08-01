@@ -2,10 +2,12 @@
 
 Devem ser dotados de um sistema automático de detecção de gás combustível:
 
-a) Todos os locais de risco C, onde funcionem aparelhos de queima desse tipo de gás ou sejam locais de armazenamento referidos no quadro XXXV.
+a) Os locais de risco C, onde funcionem aparelhos de queima desse tipo de gás ou sejam locais de armazenamento referidos no quadro xxxv;
 
-b) Todos os ductos, instalados em edifícios ou estabelecimentos da 2.ª categoria de risco ou superior, que contenham canalizações de gás combustível;
+b) Os ductos, instalados em edifícios ou estabelecimentos da 2.ª categoria de risco ou superior, que contenham canalizações de gás combustível;
 
-c) Todos os locais cobertos, em edifícios ou recintos, onde se preveja o estacionamento de veículos que utilizem gases combustíveis;
+c) (Revogada.)
 
-d) Todos os locais ao ar livre, quando os gases a que se refere a alínea anterior forem mais densos do que o ar e existam barreiras físicas que impeçam a sua adequada ventilação natural.
+d) (Revogada.)
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

@@ -27,3 +27,7 @@ d) O comprimento mínimo da faixa de operação, sem prejuízo do referido na al
 e) A faixa tenha em toda a sua área a capacidade para resistir ao punçoamento causado por uma força de 170 kN distribuída numa área circular com 20 cm de diâmetro;
 
 f) A faixa se mantenha permanentemente livre de árvores, candeeiros, bancos, socos e outros obstáculos que impeçam o acesso dos veículos de socorro e nela não seja permitido estacionar qualquer outro veículo.
+
+4 - Nos edifícios situados em centros urbanos antigos e em zonas edificadas onde a rede viária existente não possa ser corrigida de forma a satisfazer o disposto nos números anteriores, podem ser aceites outras características das vias de acesso, desde que devidamente fundamentadas e se garanta a operacionalidade dos meios de socorro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

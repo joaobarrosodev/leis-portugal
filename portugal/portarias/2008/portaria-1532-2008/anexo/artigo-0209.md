@@ -4,50 +4,52 @@
 
 a) Líquidos combustíveis cujo ponto de inflamação seja inferior a 21º C;
 
-b) Líquidos combustíveis cujo ponto de inflamação esteja compreendido entre 21 e 55º C, em quantidades superiores a 10 l;
+b) Líquidos combustíveis cujo ponto de inflamação esteja compreendido entre 21 ºC e 55 ºC, em quantidades superiores a 10 l;
 
 c) Líquidos combustíveis cujo ponto de inflamação seja superior a 55º C, em quantidades superiores a 20 l;
 
 d) Gases combustíveis ou tóxicos.
 
-2 - As arrecadações dos condóminos devem constituir um ou mais núcleos e não poderão localizar-se aleatória e isoladamente, designadamente em espaços reservados à utilização-tipo II «parque de estacionamento» quando exista.
+2 - As arrecadações dos condóminos devem estar agrupadas e não podem localizar-se aleatória e isoladamente, designadamente em espaços reservados à utilização-tipo ii «estacionamentos», quando existam.
 
-3 - Os núcleos a que se refere o número anterior devem constituir um compartimento corta-fogo independente e ser convenientemente ventilados, no mínimo, conforme se explicita no n.º 13 deste artigo.
+3 - Os agrupamentos a que se refere o número anterior devem possuir compartimentação corta-fogo relativamente aos restantes espaços do edifício.
 
-4 - A envolvente do compartimento corta-fogo a que se refere o número anterior deve possuir uma resistência ao fogo padrão, com um mínimo de EI 60 e os vãos de acesso ao núcleo devem ser da classe de resistência ao fogo padrão EI 30 C ou superior.
+4 - A envolvente do agrupamento de arrecadações deve possuir uma resistência ao fogo padrão com um mínimo de EI 60 e os vãos de acesso ao agrupamento de arrecadações devem ser da classe de resistência ao fogo padrão EI 30 C ou superior.
 
-5 - A área máxima autorizada para a compartimentação de fogo é de 800 m2.
+5 - A área máxima da compartimentação corta-fogo de cada agrupamento de arrecadações é de 400 m2.
 
-6 - Quando a área do compartimento corta-fogo ultrapassar 400 m2, a via horizontal dentro desse espaço deve ser desenfumada.
+6 - (Revogado.)
 
-7 - A distância máxima a percorrer na horizontal, dentro deste compartimento corta-fogo, deve ser de 30 m quando exista mais do que uma saída e de 15 m quando em impasse.
+7 - A distância máxima a percorrer na horizontal, dentro de cada agrupamento de arrecadações, deve ser de 30 m quando exista mais do que uma saída e de 15 m quando em impasse.
 
 8 - A largura mínima do caminho horizontal de evacuação deve ser de 1 UP.
 
-9 - Quando a totalidade de um piso for ocupada por núcleos de arrecadações, os vãos de acesso às vias verticais devem ser protegidos:
+9 - Quando a totalidade de um piso for ocupada por arrecadações, os vãos de acesso às vias verticais devem ser protegidos:
 
 a) Através de portas EI 60 C, no caso de se tratar do último piso do edifício;
 
 b) Através de câmara corta-fogo dotada de portas EI 30 C, nos restantes pisos.
 
-10 - Quando o núcleo de arrecadações ocupar um espaço predominantemente afecto à utilização-tipo II, o acesso é sempre efectuado através do espaço destinado a esta última e os respectivos vãos de passagem devem ser protegidos como indicado na alínea a) do número anterior, sendo interdito o acesso directo do núcleo de arrecadações às câmaras corta-fogo ou às escadas que servem a utilização-tipo II.
+10 - Quando o agrupamento de arrecadações estiver integrado num espaço predominantemente afeto à utilização-tipo ii, o acesso é efetuado através do espaço destinado a esta última e os respetivos vãos de passagem devem ser protegidos como indicado na alínea a) do número anterior, sendo interdito o acesso direto do agrupamento de arrecadações às câmaras corta-fogo ou às escadas que servem a utilização-tipo ii.
 
-11 - As arrecadações integradas nestes núcleos devem possuir paredes da classe de resistência ao fogo padrão EI ou REI 30 ou superior, nada sendo exigível relativamente às respectivas portas.
+11 - As arrecadações agrupadas devem possuir paredes da classe de resistência ao fogo padrão EI ou REI 30 ou superior, nada sendo exigível relativamente às respetivas portas.
 
-12 - Os materiais de revestimento de paredes e tectos devem ser, no mínimo, da classe de reacção ao fogo A2-s1 d0 e os do piso da classe BFL-s2.
+12 - Os materiais de revestimento de paredes e tetos devem ser, no mínimo, da classe de reação ao fogo A2-s1, d0 e os do piso da classe B(índice fl)-s2.
 
-13 - Considera-se que a ventilação e a desenfumagem podem ser executadas por meios passivos, através de aberturas nos extremos dos corredores, com área de 0,2 m2 por cada 50 m2 de área do compartimento, ou por meios activos.
+13 - (Revogado.)
 
-14 - Os núcleos de arrecadações, obedecendo às respectivas condições técnicas expressas neste regulamento, devem ser dotados de:
+14 - Os agrupamentos de arrecadações, respeitando as condições técnicas fixadas no presente regulamento, devem ser dotados de:
 
-a) Iluminação de emergência;
+a) Iluminação de emergência, nas circulações horizontais comuns;
 
-b) Sinalização;
+b) Sinalização, nas circulações horizontais comuns;
 
-c) Sistema de alarme da configuração 2;
+c) Sistema de alarme da configuração 2, cobrindo todos os espaços;
 
-d) Extintores;
+d) Extintores, nas circulações horizontais comuns;
 
-e) Rede de incêndios armada com bocas-de-incêndio do tipo carretel, se a sua área bruta for superior a 400 m2.
+e) (Revogada.)
 
 15 - As arrecadações isoladas só podem aceitar-se a título excepcional, devidamente justificado, devendo ser consideradas como local de risco C e, como tal, ser protegidas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

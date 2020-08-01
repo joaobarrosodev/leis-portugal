@@ -1,8 +1,8 @@
 ###### Artigo 72.º — Fontes centrais de energia de emergência
 
-1 - Os edifícios e recintos que possuam utilizações-tipo das 3.ª e 4.ª categorias de risco devem ser equipados com fontes centrais de energia de emergência dotadas de sistemas que assegurem o seu arranque automático no tempo máximo de quinze segundos em caso de falha de alimentação de energia da rede pública.
+1 - Os edifícios e recintos permanentes que possuam utilizações-tipo das 3.ª ou 4.ª categorias de risco devem ser equipados com fontes centrais de energia de emergência dotadas de sistemas que assegurem o seu arranque automático no tempo máximo de 15 segundos em caso de falha de alimentação de energia da rede pública.
 
-2 - Os edifícios e recintos que possuam utilizações-tipo das 1.ª e 2.ª categorias de risco devem ser dotados de fontes centrais de energia de emergência sempre que disponham de instalações cujo funcionamento seja necessário garantir em caso de incêndio e cuja alimentação não seja assegurada por fontes locais de emergência.
+2 - Os edifícios e recintos permanentes que possuam utilizações-tipo das 1.ª ou 2.ª categorias de risco devem ser dotados de fontes centrais de energia de emergência sempre que disponham de instalações cujo funcionamento seja necessário garantir em caso de incêndio e cuja alimentação não seja assegurada por fontes locais de emergência.
 
 3 - As fontes centrais de energia de emergência podem ser constituídas por grupos geradores ou por baterias de acumuladores e devem apresentar autonomia suficiente para assegurar o fornecimento de energia às instalações que alimentam, nas condições mais desfavoráveis, durante, pelo menos, o tempo exigido para a maior resistência ao fogo padrão dos elementos de construção do edifício ou recinto onde se inserem, com o mínimo de uma hora.
 
@@ -49,3 +49,5 @@ c) As instalações de segurança contra incêndio do edifício possam ser alime
 d) A avaria de qualquer das fontes não comprometa a operacionalidade das restantes.
 
 7 - Todos os dispositivos e equipamentos de segurança existentes no interior de edifícios que sejam alimentados por fontes centrais de energia, com excepção dos instalados em compartimentos técnicos que constituam compartimentos corta-fogo, devem garantir um código IP, por fabrico ou por instalação, não inferior a IP X5, para protecção das equipas de intervenção no combate a um eventual incêndio recorrendo a água.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

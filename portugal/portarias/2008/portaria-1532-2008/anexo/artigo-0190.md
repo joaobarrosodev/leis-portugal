@@ -1,4 +1,4 @@
-###### Artigo 190.º — Características do posto de segurança
+###### Artigo 190.º — Características do posto de segurança nos edifícios e recintos permanentes
 
 1 - Deve ser previsto um posto de segurança, destinado a centralizar toda a informação de segurança e os meios principais de recepção e difusão de alarmes e de transmissão do alerta, bem como a coordenar os meios operacionais e logísticos em caso de emergência, nos espaços afectos:
 
@@ -23,3 +23,5 @@ b) Deve existir comunicação oral entre o posto de segurança e todos os pisos,
 6 - No posto de segurança deve também existir um exemplar do plano de prevenção e do plano de emergência interno.
 
 7 - Sempre que um posto de segurança sirva diversos edifícios afectos a uma dada utilização-tipo, gerida pela mesma entidade, devem existir meios de comunicação oral entre o posto de segurança e as recepções ou portarias dos restantes edifícios, garantidos através de meios distintos das redes telefónicas públicas.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

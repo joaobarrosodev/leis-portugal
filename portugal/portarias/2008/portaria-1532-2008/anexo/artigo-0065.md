@@ -4,9 +4,9 @@
 
 a) Número de lanços consecutivos sem mudança de direcção no percurso não superior a dois;
 
-b) Número de degraus por lanço compreendido entre 3 e 25;
+b) Número de degraus por lanço compreendido entre 3 e 25, com exceção do disposto no n.º 12 do artigo 61.º;
 
-c) Em cada lanço, degraus com as mesmas dimensões em perfil, excepto o degrau de arranque;
+c) Em cada lanço, degraus com as mesmas dimensões em perfil;
 
 d) No caso de os degraus não possuírem espelho, sobreposição mínima de 50 mm entre os seus cobertores.
 
@@ -31,3 +31,5 @@ b) Exista, pelo menos, uma via de comunicação vertical que sirva esses pisos e
 6 - As escadas com largura igual ou superior a 3 UP devem ter corrimão de ambos os lados e os seus degraus devem possuir revestimento antiderrapante.
 
 7 - As escadas com largura superior a 5 UP devem possuir também corrimãos intermédios, de modo a que o intervalo entre dois corrimãos sucessivos não seja superior a 5 UP.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

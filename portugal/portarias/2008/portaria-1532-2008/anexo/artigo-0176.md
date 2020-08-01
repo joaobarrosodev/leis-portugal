@@ -1,6 +1,4 @@
-###### Artigo 176.º
-
-Caracterização dos sistemas fixos de extinção automática de incêndios por agente extintor diferente da água
+###### Artigo 176.º — Caracterização dos sistemas fixos de extinção automática de incêndios por agente extintor diferente da água
 
 1 - Nas instalações fixas de extinção automática por meio de agentes extintores diferentes da água podem ser utilizados sistemas de aplicação local e sistemas de inundação total.
 
@@ -32,6 +30,8 @@ a) Assegurar que os vãos existentes nos locais a proteger, em princípio, fecha
 
 b) Incluir um mecanismo de pré-alarme de extinção cujo accionamento, em função do agente extintor, pode implicar ou não uma temporização, para garantir a prévia evacuação dos ocupantes do local;
 
-c) Garantir que a temporização máxima a que se refere a alínea anterior não é superior a 60 segundos.
+c) Garantir que a temporização a que se refere a alínea anterior não é superior a 60 segundos.
 
 9 - Os locais de armazenagem dos produtos extintores gasosos, destinados a alimentar as instalações fixas de extinção automática de incêndios, devem ser considerados locais que apresentam risco para as pessoas e ser sujeitos a cuidados especiais, dependentes da natureza dos produtos em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

@@ -14,45 +14,23 @@
 
 ## Anexo — Regulamento técnico de segurança contra incêndio em edifícios
 
-[Anexo I — (a que se refere o n.º 1 do artigo 2.º do Regulamento Técnico de Segurança contra Incêndio em Edifícios)](anexo-i/anexo.md)
-
 ## Título I — Objecto e definições
-
-[Artigo 1.º — Aspectos gerais](anexo-i/artigo-0001.md)
-
-[Artigo 2.º — Acessibilidade](anexo-i/artigo-0002.md)
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
 
-[Artigo 3.º — Comportamento ao fogo](anexo-i/artigo-0003.md)
-
-[Artigo 2.º — Definições e remissões](anexo/artigo-0002.md)
-
-[Artigo 4.º — Evacuação](anexo-i/artigo-0004.md)
+[Artigo 2.º — Interpretação e remissões](anexo/artigo-0002.md)
 
 ## Título II — Condições exteriores comuns
 
-[Artigo 5.º — Equipamentos técnicos do edifício](anexo-i/artigo-0005.md)
-
 ### Capítulo I — Condições exteriores de segurança e acessibilidade
-
-[Artigo 6.º — Detecção, alarme e alerta](anexo-i/artigo-0006.md)
 
 [Artigo 3.º — Critérios de segurança](anexo/artigo-0003.md)
 
-[Artigo 7.º — Controlo de fumo](anexo-i/artigo-0007.md)
-
-[Artigo 4.º — Vias de acesso aos edifícios com altura não superior a 9 m e a recintos ao ar livre](anexo/artigo-0004.md)
-
-[Artigo 8.º — Meios de extinção](anexo-i/artigo-0008.md)
+[Artigo 4.º — Vias de acesso aos edifícios com altura não superior a 9 m e a recintos permanentes ao ar livre](anexo/artigo-0004.md)
 
 [Artigo 5.º — Vias de acesso a edifícios com altura superior a 9 m](anexo/artigo-0005.md)
 
-[Artigo 9.º — Intervenção dos bombeiros](anexo-i/artigo-0009.md)
-
 [Artigo 6.º — Acessibilidade às fachadas](anexo/artigo-0006.md)
-
-[Artigo 10.º — Medidas de autoprotecção](anexo-i/artigo-0010.md)
 
 ### Capítulo II — Limitações à propagação do incêndio pelo exterior
 
@@ -74,9 +52,9 @@
 
 ## Título III — Condições Gerais de Comportamento ao Fogo, Isolamento e Protecção
 
-### Capítulo I — Resistência ao fogo de elementos estruturais e incorporados
-
 [Artigo 14.º — Critérios de segurança](anexo/artigo-0014.md)
+
+### Capítulo I — Resistência ao fogo de elementos estruturais e incorporados
 
 [Artigo 15.º — Resistência ao fogo de elementos estruturais](anexo/artigo-0015.md)
 
@@ -94,13 +72,13 @@
 
 [Artigo 20.º — Isolamento e protecção dos locais de risco B](anexo/artigo-0020.md)
 
-[Artigo 21.º](anexo/artigo-0021.md)
+[Artigo 21.º — Isolamento e proteção dos locais de risco C](anexo/artigo-0021.md)
 
 [Artigo 22.º — Isolamento e protecção dos locais de risco D](anexo/artigo-0022.md)
 
 [Artigo 23.º — Isolamento e protecção dos locais de risco E](anexo/artigo-0023.md)
 
-[Artigo 24.º](anexo/artigo-0024.md)
+[Artigo 24.º — Isolamento e proteção dos locais de risco F](anexo/artigo-0024.md)
 
 ### Capítulo IV — Isolamento e protecção das vias de evacuação
 
@@ -142,9 +120,9 @@
 
 [Artigo 40.º — Vias de evacuação verticais e câmaras corta-fogo](anexo/artigo-0040.md)
 
-[Artigo 42.º — Outras comunicações verticais dos edifícios](anexo/artigo-0042.md)
-
 [Artigo 41.º — Locais de risco](anexo/artigo-0041.md)
+
+[Artigo 42.º — Outras comunicações verticais dos edifícios](anexo/artigo-0042.md)
 
 [Artigo 43.º — Materiais de tectos falsos](anexo/artigo-0043.md)
 
@@ -154,7 +132,7 @@
 
 [Artigo 46.º — Tendas e estruturas insufláveis](anexo/artigo-0046.md)
 
-[Artigo 47.º — Bancadas, palanques e estrados em estruturas insufláveis, tendas e recintos itinerantes](anexo/artigo-0047.md)
+[Artigo 47.º — Bancadas, palanques e estrados em recintos permanentes](anexo/artigo-0047.md)
 
 [Artigo 48.º — Materiais de correcção acústica](anexo/artigo-0048.md)
 
@@ -184,7 +162,7 @@
 
 [Artigo 58.º — Evacuação dos locais de risco A](anexo/artigo-0058.md)
 
-[Artigo 59.º — Evacuação dos locais de risco B e F](anexo/artigo-0059.md)
+[Artigo 59.º — Evacuação dos locais de risco B e E](anexo/artigo-0059.md)
 
 [Artigo 60.º — Evacuação dos locais de risco D](anexo/artigo-0060.md)
 
@@ -204,7 +182,7 @@
 
 [Artigo 66.º — Rampas, escadas mecânicas e tapetes rolantes](anexo/artigo-0066.md)
 
-[Artigo 67.º — Características de guardas das vias de evacuação elevadas](anexo/artigo-0067.md)
+[Artigo 67.º — Características de guardas das vias de evacuação elevadas e dos terraços acessíveis](anexo/artigo-0067.md)
 
 ### Capítulo V — Zonas de refúgio
 
@@ -444,6 +422,8 @@
 
 [Capítulo V — Meios de intervenção](anexo/capitulo-v.md)
 
+[Artigo 162.º — Critérios de segurança](anexo/artigo-0162.md)
+
 #### Secção I — Meios de primeira intervenção
 
 [Artigo 163.º — Utilização de meios portáteis e móveis de extinção](anexo/artigo-0163.md)
@@ -468,9 +448,9 @@
 
 [Capítulo VI — Sistemas fixos de extinção automática de incêndios](anexo/capitulo-vi.md)
 
-#### Secção I — Sistemas fixos de extinção automática de incêndios por água
-
 [Artigo 172.º — Critérios gerais](anexo/artigo-0172.md)
+
+#### Secção I — Sistemas fixos de extinção automática de incêndios por água
 
 [Artigo 173.º — Utilização de sistemas fixos de extinção automática por água](anexo/artigo-0173.md)
 
@@ -478,9 +458,9 @@
 
 #### Secção II — Sistemas fixos de extinção automática de incêndios por agente extintor diferente da água
 
-[Artigo 175.º](anexo/artigo-0175.md)
+[Artigo 175.º — Utilização de sistemas fixos de extinção automática de incêndios por agente extintor diferente da água](anexo/artigo-0175.md)
 
-[Artigo 176.º](anexo/artigo-0176.md)
+[Artigo 176.º — Caracterização dos sistemas fixos de extinção automática de incêndios por agente extintor diferente da água](anexo/artigo-0176.md)
 
 ### Capítulo VII — Sistemas de cortina de água
 
@@ -518,7 +498,7 @@
 
 ### Capítulo XI — Posto de segurança
 
-[Artigo 190.º — Características do posto de segurança](anexo/artigo-0190.md)
+[Artigo 190.º — Características do posto de segurança nos edifícios e recintos permanentes](anexo/artigo-0190.md)
 
 ### Capítulo XII — Instalações acessórias
 
@@ -534,7 +514,7 @@
 
 [Artigo 195.º — Alterações de uso, de lotação ou de configuração dos espaços](anexo/artigo-0195.md)
 
-[Artigo 196.º — Pareceres da ANPC](anexo/artigo-0196.md)
+[Artigo 196.º — Pareceres a medidas de autoproteção](anexo/artigo-0196.md)
 
 [Artigo 197.º — Execução de trabalhos](anexo/artigo-0197.md)
 
@@ -630,7 +610,7 @@
 
 [Artigo 238.º — Locais de risco específicos](anexo/artigo-0238.md)
 
-[Artigo 239.º — Acessibilidade às fachadas](anexo/artigo-0239.md)
+[Artigo 239.º — Caixa de palco](anexo/artigo-0239.md)
 
 [Artigo 240.º — Isolamento relativamente a outras utilizações-tipo](anexo/artigo-0240.md)
 
@@ -678,7 +658,7 @@
 
 [Artigo 260.º — Localização de espaços específicos de risco B](anexo/artigo-0260.md)
 
-[Artigo 261.º — Condições acessibilidade dos meios de socorro](anexo/artigo-0261.md)
+[Artigo 261.º — Condições de acessibilidade dos meios de socorro](anexo/artigo-0261.md)
 
 [Artigo 262.º — Limitações à propagação do incêndio pelo exterior](anexo/artigo-0262.md)
 
@@ -783,3 +763,123 @@
 [Artigo 308.º — Sistemas fixos de extinção](anexo/artigo-0308.md)
 
 [Artigo 309.º — Drenagem](anexo/artigo-0309.md)
+
+[Anexo I — (a que se refere o n.º 1 do artigo 2.º do Regulamento Técnico de Segurança contra Incêndio em Edifícios)](anexo-i/anexo.md)
+
+[Artigo 1.º — Aspectos gerais](anexo-i/artigo-0001.md)
+
+[Artigo 2.º — Acessibilidade](anexo-i/artigo-0002.md)
+
+[Artigo 3.º — Comportamento ao fogo](anexo-i/artigo-0003.md)
+
+[Artigo 4.º — Evacuação](anexo-i/artigo-0004.md)
+
+[Artigo 5.º — Equipamentos técnicos do edifício](anexo-i/artigo-0005.md)
+
+[Artigo 6.º — Detecção, alarme e alerta](anexo-i/artigo-0006.md)
+
+[Artigo 7.º — Controlo de fumo](anexo-i/artigo-0007.md)
+
+[Artigo 8.º — Meios de extinção](anexo-i/artigo-0008.md)
+
+[Artigo 9.º — Intervenção dos bombeiros](anexo-i/artigo-0009.md)
+
+[Artigo 10.º — Medidas de autoprotecção](anexo-i/artigo-0010.md)
+
+[Anexo II — (a que se refere o n.º 2 do artigo 1.º do Regulamento Técnico de Segurança contra Incêndio em Edifícios)](anexo-ii/anexo.md)
+
+### Capítulo I — Objeto e definições
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
+
+[Artigo 1.º — Objeto](anexo-ii/artigo-0001.md)
+
+[Artigo 2.º — Recintos itinerantes ou provisórios](anexo-ii/artigo-0002.md)
+
+### Capítulo II — Condições exteriores comuns
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
+
+[Artigo 3.º — Vias de acesso aos recintos](anexo-ii/artigo-0003.md)
+
+[Artigo 4.º — Zonas de segurança](anexo-ii/artigo-0004.md)
+
+[Artigo 5.º — Disponibilidade de água](anexo-ii/artigo-0005.md)
+
+[Artigo 6.º — Grau de prontidão de socorro](anexo-ii/artigo-0006.md)
+
+### Capítulo III — Condições gerais de comportamento ao fogo, isolamento e proteção
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
+
+[Artigo 7.º — Reação ao fogo de tendas e estruturas insufláveis](anexo-ii/artigo-0007.md)
+
+[Artigo 8.º — Resistência ao fogo de elementos incorporados em instalações](anexo-ii/artigo-0008.md)
+
+### Capítulo IV — Disposições gerais de evacuação
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
+
+[Artigo 9.º — Cálculo do efetivo](anexo-ii/artigo-0009.md)
+
+[Artigo 10.º — Critérios de dimensionamento](anexo-ii/artigo-0010.md)
+
+[Artigo 11.º — Lugares destinados ao público](anexo-ii/artigo-0011.md)
+
+[Artigo 12.º — Número de saídas](anexo-ii/artigo-0012.md)
+
+[Artigo 13.º — Distribuição e localização das saídas](anexo-ii/artigo-0013.md)
+
+[Artigo 14.º — Largura das saídas e dos caminhos de evacuação](anexo-ii/artigo-0014.md)
+
+[Artigo 15.º — Distâncias a percorrer](anexo-ii/artigo-0015.md)
+
+[Artigo 16.º — Locais de risco D](anexo-ii/artigo-0016.md)
+
+[Artigo 17.º — Características dos caminhos de evacuação horizontais e verticais](anexo-ii/artigo-0017.md)
+
+[Artigo 18.º — Características das guardas dos caminhos de evacuação elevados](anexo-ii/artigo-0018.md)
+
+### Capítulo V — Condições gerais das instalações técnicas
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
+
+[Artigo 19.º — Fontes centrais de energia de emergência](anexo-ii/artigo-0019.md)
+
+[Artigo 20.º — Quadros elétricos e cortes de emergência](anexo-ii/artigo-0020.md)
+
+[Artigo 21.º — Proteção dos circuitos das instalações de segurança](anexo-ii/artigo-0021.md)
+
+[Artigo 22.º — Aparelhos de aquecimento autónomos de combustão](anexo-ii/artigo-0022.md)
+
+[Artigo 23.º — Instalação de aparelhos de confeção de alimentos](anexo-ii/artigo-0023.md)
+
+[Artigo 24.º — Instalação de gás combustível](anexo-ii/artigo-0024.md)
+
+### Capítulo VI — Condições gerais dos equipamentos e sistemas de segurança
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
+
+[Artigo 25.º — Sinalização](anexo-ii/artigo-0025.md)
+
+[Artigo 26.º — Iluminação de emergência](anexo-ii/artigo-0026.md)
+
+[Artigo 27.º — Meios portáteis e móveis de extinção](anexo-ii/artigo-0027.md)
+
+[Artigo 28.º — Posto de segurança](anexo-ii/artigo-0028.md)
+
+### Capítulo VII — Condições gerais de autoproteção
+
+> Aditado pelo/a Artigo 4.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
+
+[Artigo 29.º — Critérios gerais](anexo-ii/artigo-0029.md)
+
+[Artigo 30.º — Responsável de segurança e delegado de segurança](anexo-ii/artigo-0030.md)
+
+[Artigo 31.º — Medidas de autoproteção](anexo-ii/artigo-0031.md)
+
+[Artigo 32.º — Atualização das medidas de autoproteção](anexo-ii/artigo-0032.md)
+
+[Artigo 33.º — Vistoria](anexo-ii/artigo-0033.md)
+
+[Artigo 34.º — Inspeções](anexo-ii/artigo-0034.md)

@@ -1,8 +1,8 @@
-###### Artigo 4.º — Vias de acesso aos edifícios com altura não superior a 9 m e a recintos ao ar livre
+###### Artigo 4.º — Vias de acesso aos edifícios com altura não superior a 9 m e a recintos permanentes ao ar livre
 
 1 - As vias de acesso devem possibilitar o estacionamento dos veículos de socorro a uma distância não superior a 30 m de, pelo menos, uma das saídas do edifício que faça parte dos seus caminhos de evacuação.
 
-2 - Nos edifícios situados em centros urbanos antigos e em locais onde a rede viária existente não possa ser corrigida de forma a satisfazer o disposto no número anterior, essa distância máxima pode ser aumentada para 50 m.
+2 - (Revogado.)
 
 3 - Sem prejuízo de disposições mais gravosas de outros regulamentos, as vias de acesso devem possuir as seguintes características:
 
@@ -22,7 +22,7 @@ e) Capacidade para suportar um veículo com peso total 130 kN, correspondendo a 
 
 QUADRO I
 
-Vias de acesso a espaços itinerantes ou provisórios e a recintos ao ar livre
+Vias de acesso a recintos permanentes ao ar livre
 
 (ver documento original)
 
@@ -33,3 +33,7 @@ a) Comprimento não inferior a metade do perímetro do recinto;
 b) Largura útil não inferior a 3,5 m;
 
 c) Altura útil mínima de 4 m.
+
+7 - Nos edifícios situados em centros urbanos antigos e em zonas edificadas onde a rede viária existente não possa ser corrigida de forma a satisfazer o disposto nos números anteriores, podem ser aceites outras características das vias de acesso, desde que devidamente fundamentadas e se garanta a operacionalidade dos meios de socorro.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

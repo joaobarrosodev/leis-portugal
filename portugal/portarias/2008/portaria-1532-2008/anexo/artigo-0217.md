@@ -6,12 +6,14 @@
 
 3 - As caixas dos monta-carros devem ser separadas do resto do edifício por paredes de classe de resistência ao fogo igual à indicada no regulamento para os pavimentos dos pisos servidos, e a ligação entre pisos e monta-carros deve ser realizada, em cada piso e para cada monta-carros, através de porta da classe de resistência ao fogo padrão não inferior a EI 30 C.
 
-4 - As condutas de água não permanentemente cheias, estabelecidas à vista no interior dos parques, devem ser construídas com materiais de classe de reacção ao fogo não superior a A2-s1 d0.
+4 - As condutas de água não permanentemente cheias, estabelecidas à vista no interior dos parques, devem ser construídas com materiais de classe de reação ao fogo não superior a A2(índice L)-s1, d0.
 
-5 - As condutas de líquidos inflamáveis, estabelecidas no interior dos parques, devem ficar protegidas dentro de ductos de classe de resistência ao fogo padrão não inferior a REI 120, construídas com materiais de classe de reacção ao fogo A1, sendo os ductos preenchidos com materiais a granel da mesma classe de reacção ao fogo.
+5 - As condutas de líquidos inflamáveis, estabelecidas no interior dos parques, devem ficar protegidas dentro de ductos de classe de resistência ao fogo padrão não inferior a EI 120, construídas com materiais de classe de reação ao fogo A1, sendo os ductos preenchidos com materiais a granel da mesma classe de reação ao fogo.
 
-6 - Nos parques de área bruta total não superior a 6 000 m2, as condutas de gases combustíveis, estabelecidas no interior dos parques, devem ficar protegidas dentro dos ductos de classe de resistência ao fogo padrão não inferior a REI 120, construídos com materiais de classe de reacção ao fogo A1, e os ductos devem ser bem ventilados nas condições previstas neste regulamento.
+6 - Nos parques de área bruta total não superior a 6000 m2, as condutas de gases combustíveis, estabelecidas no interior dos parques, devem ficar protegidas dentro dos ductos de classe de resistência ao fogo padrão não inferior a EI 120, construídos com materiais de classe de reação ao fogo A1, e os ductos devem ser bem ventilados nas condições previstas no presente regulamento.
 
 7 - Nos parques de área bruta superior a 6 000 m2, o estabelecimento de condutas de gases combustíveis é interdito, mesmo que protegidas em ductos.
 
 8 - Está sujeito aos condicionamentos indicados nos n.os 4 e 5 o estabelecimento, no interior dos parques, de condutas de água sobreaquecida a mais de 110 ºC e de condutas de vapor de água a pressão superior a 500 kPa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

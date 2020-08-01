@@ -20,7 +20,7 @@ c) Em vias que servem locais de risco D.
 
 4 - No caso de vias horizontais exteriores, são admissíveis distâncias máximas do dobro das constantes nos n.os 2 e 3 do presente artigo.
 
-5 - Para determinação da largura útil mínima das vias, ou troços de via, de evacuação horizontais aplicam-se os critérios constantes dos quadros XXXI e XXXII, com excepção da utilização-tipo I, sendo considerado o efectivo dos locais servidos por essa via ou troço em função da proximidade às saídas para as vias verticais ou para o exterior;
+5 - Para determinação da largura útil mínima das vias, ou troços de via, de evacuação horizontais aplicam-se os critérios constantes dos quadros xxxi e xxxii, com exceção das utilizações-tipo i e ii, sendo considerado o efetivo dos locais servidos por essa via ou troço em função da proximidade às saídas para as vias verticais ou para o exterior.
 
 6 - Para determinação da largura útil mínima dos troços de vias que estabeleçam ligação entre vias verticais de evacuação e saídas para o exterior do edifício deve ser considerado o maior dos seguintes valores:
 
@@ -53,3 +53,5 @@ b) 0,10 m para as vias com mais do que uma UP.
 13 - As rampas a que se refere o número anterior devem possuir revestimento antiderrapante, sempre que sirvam locais de risco D ou quando a sua largura for superior ou igual a 3 UP.
 
 14 - As vias horizontais de evacuação devem ser protegidas nas condições do artigo 25.º e dispor de meios de controlo de fumo, nos termos do presente regulamento.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

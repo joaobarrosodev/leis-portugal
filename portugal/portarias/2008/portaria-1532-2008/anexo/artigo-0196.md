@@ -1,3 +1,5 @@
-###### Artigo 196.º — Pareceres da ANPC
+###### Artigo 196.º — Pareceres a medidas de autoproteção
 
-Os pareceres da ANPC relativos aos planos de segurança internos são condicionados à efectiva implementação dos mesmos, devendo o RS, através do delegado de segurança, executar as medidas de autoprotecção e testar a sua operacionalidade em simulacros a realizar dentro dos prazos estabelecidos.
+Os pareceres relativos às medidas de autoproteção são condicionados à efetiva implementação das mesmas, devendo o RS, através do delegado de segurança, proceder à sua execução e testar a sua operacionalidade em exercícios ou simulacros, quando aplicável, a realizar dentro dos prazos estabelecidos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

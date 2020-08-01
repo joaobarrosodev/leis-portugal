@@ -4,13 +4,13 @@
 
 QUADRO XLIII
 
-Isolamento e protecção de locais de estacionamento e embarque para veículos pesados de transporte de passageiros
+Isolamento e proteção de locais de estacionamento, embarque e desembarque para veículos pesados de transporte rodoviário de passageiros
 
 (ver documento original)
 
 2 - Os vãos de comunicação entre os espaços a que se refere o número anterior e os locais de risco B devem ser protegidos por meio de câmaras corta-fogo com as características expressas neste regulamento.
 
-3 - Os espaços em gares ou terminais destinados à actividade comercial que possam ser classificáveis na 2.ª categoria de risco ou superior, não podem ter comunicação directa com plataformas ou salas de embarque e, sem prejuízo de disposições mais gravosas da presente Secção, devem ser isolados por elementos de construção com uma resistência ao fogo padrão mínima constante do quadro XLIV abaixo:
+3 - Os espaços em gares ou terminais destinados à atividade comercial, classificáveis na 2.ª categoria de risco ou superior, não podem ter comunicação direta com plataformas ou salas de embarque e, sem prejuízo de disposições mais gravosas da presente secção, devem ser isolados por elementos de construção com uma resistência ao fogo padrão mínima constante do quadro xliv abaixo:
 
 QUADRO XLIV
 
@@ -45,3 +45,5 @@ Isolamento de hangares relativamente a salas de espera
 8 - As mangas de acesso a aeronaves devem ser protegidas de modo a que a sua envolvente garanta uma resistência ao fogo padrão da classe E 30 ou superior.
 
 9 - No caso de escadas fixas ou mecânicas, tapetes rolantes ou qualquer outro sistema equivalente, que atravessem um ou mais níveis de gares subterrâneas ou de pisos subterrâneos em gares mistas, sem os servir directamente, a sua envolvente nesse atravessamento deve possuir uma resistência ao fogo padrão mínima de EI 120 ou REI 120.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

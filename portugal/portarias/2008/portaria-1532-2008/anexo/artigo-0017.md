@@ -2,7 +2,7 @@
 
 1 - Não é admitida a coexistência no mesmo edifício de uma utilização-tipo XII da 3.ª ou 4.ª categoria de risco, com outra utilização-tipo, da 2.ª à 4.ª categoria de risco, com as seguintes excepções:
 
-a) Utilização-tipo II;
+a) Utilizações-tipo ii e viii;
 
 b) Utilização-tipo I, da 1ª categoria de risco, quando destinada a proprietários ou funcionários da respectiva entidade exploradora.
 
@@ -31,3 +31,5 @@ d) Sempre que os espaços ocupados por diferentes utilizações-tipo estejam sit
 e) Embora podendo coexistir no mesmo edifício, nas condições de isolamento e protecção estabelecidas na alínea a), não são permitidas comunicações interiores comuns da utilização-tipo I da 2.ª, 3.ª e 4.ª categoria de risco com utilizações-tipo V e VII a XII, de qualquer categoria de risco.
 
 3 - Em edifícios que possuam espaços destinados a turismo do espaço rural, de natureza e de habitação, podem existir comunicações interiores comuns entre aqueles espaços e outros afectos à utilização-tipo I, desde que esta seja da 1.ª categoria de risco.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

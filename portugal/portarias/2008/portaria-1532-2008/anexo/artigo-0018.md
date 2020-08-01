@@ -20,13 +20,13 @@ b) IV e V, com locais de risco D apenas no piso do plano de referência.
 
 5 - Mediante justificação fundamentada, é admissível que as áreas máximas de compartimento corta-fogo constantes do n.º 2 do presente artigo possam ser ampliadas, desde que sejam protegidas por sistema de controlo de fumo cumprindo as disposições deste regulamento e garantam uma altura livre de fumo não inferior a 4 m, medida a partir do ponto do pavimento de maior cota ocupado por pessoas, nos espaços amplos cobertos:
 
-a) Afectos à utilização-tipo VIII, nos termos constantes do capítulo IX;
+a) Afetos à utilização-tipo viii, nos termos constantes do capítulo vi do título viii;
 
 b) Afectos às utilizações-tipo VI, IX e X.
 
 6 - Com excepção dos espaços afectos à utilização-tipo I e locais de risco D, as áreas máximas úteis admissíveis para os compartimentos corta-fogo, quando os edifícios ou estabelecimentos são protegidos por uma rede de extinção automática de incêndio por água com cobertura total, sem que tal corresponda a uma exigência explícita do presente regulamento, podem ser consideradas com os valores máximos duplos dos indicados nos números anteriores.
 
-7 - Sem prejuízo de condições de resistência ao fogo mais gravosas constantes deste regulamento, os compartimentos corta-fogo a que se refere este artigo devem ser isolados por elementos de construção com uma classe de resistência EI ou REI, com um escalão de tempo mínimo de 30 minutos para as utilizações-tipo I e III a X e de 60 minutos para as restantes utilizações-tipo, dispondo no mínimo de vãos com classe de resistência ao fogo padrão de E 30.
+7 - Sem prejuízo de condições de resistência ao fogo mais gravosas constantes deste regulamento, os compartimentos corta-fogo a que se refere este artigo devem ser isolados por elementos de construção com uma classe de resistência EI ou REI, com um escalão de tempo mínimo de 30 minutos para as utilizações-tipo i e iii a x e de 60 minutos para as restantes utilizações-tipo, dispondo no mínimo de vãos protegidos por elementos com classe de resistência ao fogo padrão de E 30 ou E 30 C, caso se trate de vãos fixos ou não, respetivamente.
 
 8 - Admite-se, como excepção ao número anterior, a dispensa de elementos fixos resistentes ao fogo para protecção de interligações entre pisos sobrepostos efectuadas através de rampas, escadas rolantes, pátio interior coberto aberto ou qualquer outro acesso que não constitua via de evacuação, desde que sejam verificadas cumulativamente as seguintes condições:
 
@@ -36,4 +36,6 @@ b) Nesses pisos não existam fogos de habitação, nem locais de risco D ou E;
 
 c) O controlo de fumo se faça obrigatoriamente por hierarquia de pressões nas condições deste regulamento.
 
-9 - Nas situações previstas no n.º 3 do artigo 15.º os compartimentos corta-fogo podem ser isolados por elementos de construção com uma classe de resistência ao fogo padrão mínima de EI 30 ou REI 30.
+9 - Nas situações previstas no n.º 5 do artigo 15.º, os compartimentos corta-fogo podem ser isolados por elementos de construção com uma classe de resistência ao fogo padrão mínima de EI 30 ou REI 30.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

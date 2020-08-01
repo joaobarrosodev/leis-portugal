@@ -1,6 +1,10 @@
 ###### Artigo 205.º — Plano de emergência interno
 
-1 - São objectivos do plano de emergência interno do edifício ou recinto, sistematizar a evacuação enquadrada dos ocupantes da utilização-tipo, que se encontrem em risco, limitar a propagação e as consequências dos incêndios, recorrendo a meios próprios.
+1 - São objetivos do plano de emergência interno do edifício ou recinto:
+
+a) Sistematizar a evacuação enquadrada dos ocupantes da utilização-tipo que se encontrem em risco;
+
+b) Limitar a propagação e as consequências dos incêndios, recorrendo a meios próprios.
 
 2 - O plano de emergência interno deve ser constituído:
 
@@ -56,10 +60,14 @@ c) A confirmação da evacuação total dos espaços e garantia de que ninguém 
 
 a) Ser afixadas em posições estratégicas junto aos acessos principais do piso a que se referem;
 
-b) Ser afixadas nos locais de risco D e E e nas zonas de refúgio.
+b) Ser afixadas nos locais de risco D e E e nas zonas de refúgio;
+
+c) Ser elaboradas em conformidade com a norma NP 4386.
 
 7 - Quando solicitado, devem ser disponibilizadas cópias das plantas de emergência ao corpo de bombeiros em cuja área de actuação própria se inserem os espaços afectos à utilização-tipo.
 
-8 - O plano de emergência interno e os seus anexos devem ser actualizados sempre que as modificações ou alterações efectuadas na utilização-tipo o justifiquem e estão sujeitos a verificação durante as inspecções regulares e extraordinárias.
+8 - O plano de emergência interno deve ser atualizado sempre que as modificações ou alterações efetuadas na utilização-tipo o justifiquem e está sujeito a verificação durante as inspeções regulares e extraordinárias.
 
 9 - No posto de segurança deve estar disponível um exemplar do plano de emergência interno.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

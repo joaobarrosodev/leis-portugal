@@ -1,3 +1,5 @@
 ###### Artigo 297.º — Reacção ao fogo
 
-Sem prejuízo de disposições mais gravosas constantes deste regulamento, todos os espaços afectos à utilização-tipo XI devem garantir, no mínimo, a classe de reacção ao fogo A2, para materiais de revestimento de paredes e tectos, incluindo tectos falsos, e a classe CFL-s2, para materiais de revestimento de pavimentos.
+Sem prejuízo de disposições mais gravosas constantes do presente regulamento, os espaços afetos à utilização-tipo xi devem garantir, no mínimo, a classe de reação ao fogo A2, para materiais de revestimento de paredes e tetos, incluindo tetos falsos, e a classe C(índice fl)-s2, para materiais de revestimento de pavimentos.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

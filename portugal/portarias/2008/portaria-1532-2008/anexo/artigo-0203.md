@@ -20,8 +20,10 @@ ii) Vias horizontais e verticais de evacuação, incluindo os eventuais percurso
 
 iii) Localização de todos os dispositivos e equipamentos ligados à segurança contra incêndio.
 
-c) Pelos procedimentos de prevenção a que se refere no artigo anterior.
+c) Pelos procedimentos de prevenção a que se refere o artigo anterior.
 
-2 - O plano de prevenção e os seus anexos devem ser actualizados sempre que as modificações ou alterações efectuadas na utilização-tipo o justifiquem e estão sujeitos a verificação durante as inspecções regulares e extraordinárias.
+2 - O plano de prevenção deve ser atualizado sempre que as modificações ou alterações efetuadas na utilização-tipo o justifiquem e estão sujeitos a verificação durante as inspeções regulares e extraordinárias.
 
 3 - No posto de segurança deve estar disponível um exemplar do plano de prevenção.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

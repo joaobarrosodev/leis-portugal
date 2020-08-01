@@ -8,7 +8,7 @@
 
 4 - Excepcionalmente, podem ser considerados vãos de evacuação de fachada, desde que estejam situados no terço superior do pátio e não contribuam com mais de um terço para a área total útil das aberturas de evacuação.
 
-5 - A área total útil das aberturas para evacuação não deve ser inferior a 5 % da maior das secções horizontais do pátio, medidas em planta.
+5 - A área útil das aberturas para evacuação e a área útil das admissões de ar não devem ser inferiores a 5 % da projeção da maior das secções horizontais do pátio, medida em planta, no piso térreo.
 
 6 - As instalações devem dispor de:
 
@@ -21,3 +21,5 @@ b) Comando manual de recurso, devidamente sinalizado, accionável a partir do pi
 8 - São permitidas instalações de desenfumagem activa, desde que produzam resultados equivalentes aos das instalações referidas nos números anteriores.
 
 9 - No caso de existirem espaços do edifício com aberturas para o pátio dotados de instalações de desenfumagem activa, devem ser previstos painéis de cantonamento entre tais espaços e o pátio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

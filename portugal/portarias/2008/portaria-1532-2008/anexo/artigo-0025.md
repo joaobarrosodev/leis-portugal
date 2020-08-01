@@ -2,15 +2,15 @@
 
 1 - Exige-se protecção para as seguintes vias horizontais de evacuação:
 
-a) Vias, incluindo átrios, integradas nas comunicações comuns a diversas fracções ou utilizações-tipo da 3.ª e 4.ª categoria de risco ou quando o seu comprimento exceda 30 m;
+a) Vias, incluindo átrios, integradas nas comunicações comuns em utilizações-tipo das 3.ª e 4.ª categorias de risco ou quando o seu comprimento exceda 30 m;
 
 b) Vias cujo comprimento seja superior a 10 m, compreendidas em pisos com uma altura acima do plano de referência superior a 28 m ou em pisos abaixo daquele plano;
 
-c) Vias incluídas nos caminhos horizontais de evacuação de locais de risco B, nos casos em que esse locais não disponham de vias alternativas;
+c) Vias incluídas nos caminhos horizontais de evacuação de locais de risco B, nos casos em que esses locais não disponham de vias alternativas;
 
 d) Vias incluídas nos caminhos horizontais de evacuação de locais de risco D;
 
-e) Vias, ou troços de via, em impasse com comprimento superior a 10 m, excepto se todos os locais dispuserem de saídas para outras vias de evacuação;
+e) (Revogada.)
 
 f) Galerias fechadas de ligação entre edifícios independentes ou entre corpos do mesmo edifício.
 
@@ -27,3 +27,5 @@ Resistência ao fogo padrão mínima dos elementos da envolvente de vias horizon
 4 - Constituem excepção ao número anterior as vias horizontais onde não existam impasses, situação em que os vãos da própria fachada não necessitam de protecção.
 
 5 - As vias horizontais de evacuação interiores que dêem acesso directo a locais de risco D ou E devem ser separadas dos restantes espaços do piso por paredes e portas cuja classe de resistência ao fogo padrão seja a maior das constantes dos quadros XIV, XV, XVI, XVII, XVIII e XIX, conforme os locais de risco em causa.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

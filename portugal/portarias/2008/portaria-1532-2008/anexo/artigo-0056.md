@@ -6,7 +6,7 @@
 
 a) Nos locais em edifícios cujo efectivo seja igual ou superior a 200 pessoas;
 
-b) Nos recintos ao ar livre cujo efectivo seja igual ou superior a 600 pessoas.
+b) Nos recintos permanentes ao ar livre cujo efetivo seja igual ou superior a 600 pessoas.
 
 3 - Os caminhos de evacuação e as saídas de locais em edifícios devem, sem prejuízo de disposições mais gravosas referidas neste título ou no título VIII, satisfazer os critérios do quadro XXXI abaixo:
 
@@ -24,12 +24,14 @@ b) Os espaços com efectivo superior a 50 pessoas em pisos abaixo do nível de s
 
 c) Os locais de risco D onde seja previsível a evacuação de pessoas em camas, em que a largura mínima é de 2 UP, com excepção daqueles em que o número dessas pessoas seja inferior a três, em que essa largura mínima pode ser reduzida para 1,1 m.
 
-5 - Os caminhos de evacuação e as saídas de recintos ao ar livre devem satisfazer os critérios do quadro XXXII abaixo:
+5 - Os caminhos de evacuação e as saídas de recintos permanentes ao ar livre devem satisfazer os critérios do quadro xxxii abaixo:
 
 QUADRO XXXII
 
-Número mínimo de unidades de passagem em recintosao ar livre
+Número mínimo de unidades de passagem em recintos permanentes ao ar livre
 
 (ver documento original)
 
 6 - Nas zonas de transposição de portas com largura superior a 1 UP é permitida uma tolerância de 5 % nas larguras mínimas requeridas no presente artigo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

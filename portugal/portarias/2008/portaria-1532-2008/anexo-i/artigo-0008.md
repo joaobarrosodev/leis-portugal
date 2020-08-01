@@ -10,15 +10,15 @@ Para efeitos de SCIE, relativamente a meios de extinção, entende-se por:
 
 4 - «Boca de incêndio armada», hidrante que dispõe de uma mangueira munida de agulheta, com suporte adequado e válvula interruptora para a alimentação de água, inserido numa instalação hidráulica para serviço de incêndios privativa de um edifício ou de um estabelecimento;
 
-5 - «Boca de incêndio tipo teatro», boca de incêndio armada cuja mangueira é flexível. Deve estar em conformidade com a NP EN 671-2. Trata-se de um meio de segunda intervenção em caso de incêndio;
+5 - «Boca de incêndio tipo teatro», boca de incêndio armada cuja mangueira é flexível, devendo estar em conformidade com a norma EN 671-2 e sendo considerada um meio de segunda intervenção em caso de incêndio;
 
-6 - «Carretel de incêndio armado ou boca de incêndio tipo carretel», boca de incêndio armada cuja mangueira é semi-rígida e está enrolada num suporte tipo carretel. Deve estar em conformidade com a NP EN 671-1. Trata-se de um meio de primeira intervenção em caso de incêndio;
+6 - «Carretel de incêndio armado ou boca de incêndio tipo carretel», boca de incêndio armada cuja mangueira é semirrígida e está enrolada num suporte tipo carretel, devendo estar em conformidade com a norma EN 671-1 e sendo considerada um meio de primeira intervenção em caso de incêndio;
 
 7 - «Coluna húmida», caso particular de uma rede húmida, constituída por conduta vertical permanentemente em carga, eventualmente com pequenos desvios de ligação, quando não possa ser constituída por um único alinhamento vertical;
 
 8 - «Coluna seca», caso particular de uma rede seca, constituída por conduta vertical com um pequeno troço horizontal e, eventualmente, pequenos desvios de ligação, quando não possa ser constituída por um único alinhamento vertical;
 
-9 - «Extintor de incêndio», aparelho contendo um agente extintor, que pode ser descarregado sobre um incêndio por acção de uma pressão interna. Deve estar em conformidade com as NP EN 3, NP EN 1866 e NP 4413;
+9 - «Extintor de incêndio», aparelho contendo um agente extintor, que pode ser descarregado sobre um incêndio por ação de uma pressão interna, devendo estar em conformidade com as normas EN 3, EN 1866 e NP 4413;
 
 10 - «Grupo hidropressor», conjunto de bombas, respectivos comandos e dispositivos de monitorização destinados a fornecer o caudal e pressão adequados a uma instalação hidráulica para combate a incêndios;
 
@@ -35,3 +35,5 @@ Para efeitos de SCIE, relativamente a meios de extinção, entende-se por:
 16 - «Sistema fixo de extinção», sistema fixo constituído por uma reserva adequada de agente extintor ligada permanentemente a um ou mais difusores fixos, pelos quais é projectado, manual ou automaticamente, o agente extintor para a extinção de um incêndio;
 
 17 - «Sistema modular de extinção», sistema fixo de extinção preparado para descarregar o agente extintor directamente sobre o material a arder ou sobre o risco identificado
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

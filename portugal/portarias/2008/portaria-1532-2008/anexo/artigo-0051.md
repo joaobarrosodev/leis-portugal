@@ -36,7 +36,7 @@ Número de ocupantes por unidade de comprimento
 
 (ver documento original)
 
-5 - O efectivo de crianças com idade não superior a seis anos ou de pessoas limitadas na mobilidade ou nas capacidades de percepção e reacção a um alarme, obtido com base no disposto nos números anteriores, deve ser corrigido pelo factor 1,3 para efeito de dimensionamento de vias de evacuação e saídas.
+5 - O efetivo de crianças com idade não superior a 3 anos ou de pessoas limitadas na mobilidade ou nas capacidades de perceção e reação a um alarme, obtido com base no disposto nos números anteriores, deve ser corrigido pelo fator 1,3 para efeito de dimensionamento de vias de evacuação e saídas.
 
 6 - Para o cálculo do efectivo de espaços polivalentes, a densidade de ocupação a considerar deve ser a mais elevada das utilizações susceptíveis de classificação.
 
@@ -45,3 +45,5 @@ Número de ocupantes por unidade de comprimento
 8 - Nos locais de cada utilização-tipo não abrangidos pelos n.os 2, 3 e 4 do presente artigo, o efectivo a considerar deve ser devidamente fundamentado pelo autor do projecto.
 
 9 - Nas situações em que, numa mesma utilização-tipo, existam locais distintos que sejam ocupados pelas mesmas pessoas em horários diferentes, o efectivo total a considerar para a globalidade dessa utilização-tipo pode ter em conta que esses efectivos parciais não coexistam em simultâneo.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01

@@ -14,7 +14,7 @@ a) As condutas ou canalizações com diâmetro nominal superior a 75 mm, ou sec�
 
 b) As condutas que conduzam efluentes de combustão provenientes de grupos geradores, centrais térmicas, cozinhas e aparelhos de aquecimento autónomos.
 
-4 - As exigências expressas na alínea a) do número anterior são consideradas satisfeitas nos seguintes casos:
+4 - As exigências expressas na alínea a) do número anterior são dispensadas nos seguintes casos:
 
 a) Condutas metálicas com ponto de fusão superior a 850 ºC;
 
@@ -27,3 +27,5 @@ b) Condutas de PVC da classe B com diâmetro nominal não superior a 125 mm, des
 7 - As condutas das instalações de controlo de fumo em caso de incêndio devem satisfazer as disposições do título VI.
 
 8 - As exigências de resistência ao fogo expressas nos números anteriores podem ser asseguradas apenas nos pontos de atravessamento das paredes ou dos pavimentos no caso de condutas isoláveis por meio de dispositivos de obturação automática em caso de incêndio.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 135/2020 - Diário da República n.º 107/2020, Série I de 2020-06-02](https://diariodarepublica.pt/dr/detalhe/portaria/135-2020-134991810), em vigor a partir de 2020-08-01
