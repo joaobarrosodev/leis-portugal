@@ -6,18 +6,24 @@
 
 [Artigo 2.º](artigo-0002.md)
 
-## ANEXO
+## ANEXO SUBSTÂNCIAS ATIVAS
 
 ### PARTE A
 
-[Substâncias activas consideradas como tendo sido aprovadas nos termos do regulamento (CE) n.º 1107/2009](anexo/substancias-activas-consideradas-como-tendo-sido-aprovadas-n.md)
+[Substâncias activas consideradas como tendo sido aprovadas nos termos do regulamento (CE) n.º 1107/2009](anexo-substancias-ativas/substancias-activas-consideradas-como-tendo-sido-aprovadas-n.md)
 
 ### PARTE B
 
-[Substâncias activas aprovadas nos termos do regulamento (CE) n.º 1107/2009](anexo/substancias-activas-aprovadas-nos-termos-do-regulamento-ce-n.md)
+[Substâncias activas aprovadas nos termos do regulamento (CE) n.º 1107/2009](anexo-substancias-ativas/substancias-activas-aprovadas-nos-termos-do-regulamento-ce-n.md)
 
-## Notas
+### PARTE C
 
-> ([^1^](http://publications.europa.eu/resource/cellar/d99d9970-3290-401b-81b0-1aa030830dee.0018.03/DOC_1#src.E0001)) JO L 309 de 24.11.2009, p. 1.
+[Substâncias de base](anexo-substancias-ativas/substancias-de-base.md)
 
-> ([^2^](http://publications.europa.eu/resource/cellar/d99d9970-3290-401b-81b0-1aa030830dee.0018.03/DOC_1#src.E0002)) JO L 230 de 19.8.1991, p. 1.
+### PARTE D
+
+[Substâncias ativas de baixo risco](anexo-substancias-ativas/substancias-ativas-de-baixo-risco.md)
+
+### PARTE E
+
+[Substâncias candidatas para substituição](anexo-substancias-ativas/substancias-candidatas-para-substituicao.md)
