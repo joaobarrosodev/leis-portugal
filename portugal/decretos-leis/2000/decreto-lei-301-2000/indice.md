@@ -10,6 +10,8 @@
 
 [Artigo 4.º — Avaliação do risco](artigo-0004.md)
 
+[Artigo 4.º-A — Ultrapassagem do valor-limite de exposição profissional](artigo-0004-a.md)
+
 [Artigo 5.º — Substituição e redução de agentes cancerígenos ou mutagénicos](artigo-0005.md)
 
 [Artigo 6.º — Redução dos riscos de exposição](artigo-0006.md)
@@ -36,6 +38,8 @@
 
 [Artigo 17.º — Conservação de registos e arquivos](artigo-0017.md)
 
+[Artigo 17.º-A — Orientações práticas](artigo-0017-a.md)
+
 [Artigo 18.º — Contra-ordenações](artigo-0018.md)
 
 [Artigo 19.º — Fiscalização](artigo-0019.md)
@@ -48,4 +52,4 @@
 
 [Assinatura](assinatura.md)
 
-[Anexo — Valores limite de exposição profissional](anexo-i/anexo.md)
+[Anexo — Valores-limite de exposição profissional](anexo-i/anexo.md)

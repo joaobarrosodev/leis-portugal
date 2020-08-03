@@ -6,7 +6,7 @@ a) «Agente cancerígeno» qualquer substância ou mistura que preencha os requi
 
 b) «Agente mutagénico» qualquer substância ou mistura que preencha os requisitos para ser classificada como agente mutagénico de células germinativas das categorias 1A ou 1B, previstos no Anexo I do Regulamento (CE) n.º 1272/2008, do Parlamento Europeu e do Conselho, de 16 de dezembro de 2008;
 
-c) «Valor limite» o limite de concentração média ponderada de um agente cancerígeno presente na atmosfera do local de trabalho, na zona de respiração de um trabalhador, no período de referência indicado no anexo do presente diploma, que não deve ser ultrapassado.
+c) 'Valor-limite de exposição profissional' o limite de concentração média ponderada de um agente cancerígeno ou mutagénico presente na atmosfera do local de trabalho, medido na zona de respiração de um trabalhador, no período de referência, que não deve ser ultrapassado, indicado no anexo ao presente decreto-lei e do qual faz parte integrante.
 
 2 - São ainda considerados como cancerígenos as substâncias, as misturas, os trabalhos e os processos seguintes:
 
@@ -18,8 +18,16 @@ c) Trabalhos susceptíveis de provocar a exposição às poeiras, fumos ou névo
 
 d) Processo de ácido forte durante o fabrico do álcool isopropílico;
 
-e) Trabalhos suscetíveis de provocar a exposição a poeira de madeira de folhosas;
+e) Trabalhos que impliquem a exposição a poeira de madeira de folhosas;
 
 f) As substâncias ou as misturas que se libertem nos processos referidos nas alíneas anteriores.
+
+g) Trabalhos que impliquem a exposição a poeira sílica cristalina respirável resultante de um processo de trabalho;
+
+h) Trabalhos que impliquem a exposição cutânea a óleos minerais, que tenham sido previamente utilizados em motores de combustão interna, para lubrificar e arrefecer as peças móveis dentro do motor;
+
+i) Trabalhos que impliquem a exposição a emissões de gases de escape dos motores diesel.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01

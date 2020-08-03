@@ -6,10 +6,12 @@ a) Impedir que os trabalhadores comam, bebam ou fumem nas zonas de trabalho onde
 
 b) Fornecer aos trabalhadores vestuário de protecção adequado, proceder à sua limpeza após cada utilização e disponibilizar locais distintos para guardar separadamente o vestuário de trabalho ou de protecção e o vestuário de uso pessoal;
 
-c) Assegurar a existência de instalações sanitárias e de higiene adequadas;
+c) Assegurar a existência de instalações sanitárias e de higiene adequadas de acordo com as prescrições mínimas de segurança e saúde nos locais de trabalho;
 
-d) Verificar e assegurar a limpeza dos equipamentos de protecção individual, se possível antes e obrigatoriamente após cada utilização, e disponibilizar um local apropriado para a sua correcta arrumação;
+d) Selecionar, utilizar, manter e eliminar os equipamentos de proteção individual, de acordo com a legislação específica sobre a matéria e com as recomendações do organismo competente no domínio da segurança no trabalho.
 
-e) Reparar e substituir os equipamentos de protecção individual defeituosos antes de nova utilização.
+e) [Revogada.]
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03.
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01

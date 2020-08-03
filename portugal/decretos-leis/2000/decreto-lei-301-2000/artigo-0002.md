@@ -6,6 +6,8 @@
 
 3 - Nas atividades em que haja risco de exposição ao amianto, são aplicáveis as medidas de proteção previstas no regime jurídico relativo à proteção sanitária dos trabalhadores contra os riscos de exposição ao amianto durante o trabalho, salvo na parte em que o presente diploma for mais favorável à segurança e à saúde dos trabalhadores.
 
-4 - Nas actividades em que haja risco de exposição ao cloreto de vinilo monómero são aplicáveis as medidas de protecção previstas no Decreto-Lei n.º 273/89, de 21 de Agosto, até à data estabelecida no n.º 2 do artigo 21.º, salvo na parte em que o presente diploma for mais favorável à segurança e à saúde dos trabalhadores.
+4 - (Revogado.)
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto-Lei n.º 35/2020 - Diário da República n.º 134/2020, Série I de 2020-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/35-2020-137703603), em vigor a partir de 2020-08-03.
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 88/2015 - Diário da República n.º 103/2015, Série I de 2015-05-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/88-2015-67332417), em vigor a partir de 2015-06-01
