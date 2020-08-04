@@ -6,11 +6,7 @@
 
 3 - Enquanto não for aprovada portaria a regulamentar as aplicações de faturação disponibilizadas pela AT, mantém-se em vigor a Portaria n.º 338/2015, de 8 de outubro.
 
-4 - Não obstante as regras referidas no presente decreto-lei, no decurso de 2019 as comunicações a que se refere o artigo 34.º devem ser efetuadas:
-
-a) Até 30 de junho de 2019 pelos sujeitos passivos de IVA que já exerçam a atividade à data da entrada em vigor do presente decreto-lei ou que a tenham iniciado até 31 de maio de 2019;
-
-b) Nos 30 dias posteriores ao início de atividade ou à ocorrência das alterações nos restantes casos.
+4 - (Revogado);
 
 5 - Os sujeitos passivos podem manter os arquivos, existentes à data da entrada em vigor do presente decreto-lei, que detenham em microfilmes ao abrigo de autorização concedida de acordo com a regulamentação da Portaria n.º 118/90, de 15 de fevereiro, ou em formato eletrónico, nos termos da Portaria n.º 1370/2007, de 19 de outubro, até ao termo do prazo de arquivo.
 
@@ -23,3 +19,5 @@ b) Nos 30 dias posteriores ao início de atividade ou à ocorrência das altera�
 9 - A faculdade prevista no n.º 2 do artigo 7.º da Portaria n.º 426-A/2012, de 28 de dezembro apenas pode ser aproveitada até ao fim do exercício que se inicie em ou após 1 de janeiro de 2017.
 
 10 - Até 31 de dezembro de 2020, para efeitos de aplicação das alíneas a) e b) do n.º 2 do artigo 12.º, podem continuar a ser adotados os procedimentos de aposição de uma assinatura eletrónica avançada ou de aposição de um selo eletrónico avançado.
+
+> Alterado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 48/2020 - Diário da República n.º 149/2020, Série I de 2020-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2020-139348418), em vigor a partir de 2020-08-04

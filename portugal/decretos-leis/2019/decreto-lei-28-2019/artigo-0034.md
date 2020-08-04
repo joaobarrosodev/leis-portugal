@@ -13,3 +13,5 @@ d) A identificação dos distribuidores e dos instaladores que comercializaram e
 2 - Sempre que se verifiquem alterações de qualquer dos elementos constantes da comunicação referida no número anterior, os sujeitos passivos devem entregar nova comunicação, no Portal das Finanças, previamente à emissão de faturas ou demais documentos fiscalmente relevantes.
 
 3 - A identificação e localização dos estabelecimentos comunicada ao abrigo dos números anteriores não está sujeita a sigilo fiscal, podendo ser disponibilizada publicamente pela AT.
+
+> Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 48/2020 - Diário da República n.º 149/2020, Série I de 2020-08-03](https://diariodarepublica.pt/dr/detalhe/decreto-lei/48-2020-139348418), em vigor a partir de 2020-08-04
