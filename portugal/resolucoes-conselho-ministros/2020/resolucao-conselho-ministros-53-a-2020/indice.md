@@ -4,6 +4,8 @@
 
 ## Anexo — (Regime da situação de alerta, contingência e calamidade a que se refere o n.º 2 da presente resolução)
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55-A/2020 - Diário da República n.º 148/2020, 1º Suplemento, Série I de 2020-07-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969), em vigor a partir de 2020-08-06, produz efeitos a partir de 2020-08-01
+
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
 
 [Artigo 2.º — Confinamento obrigatório](anexo/artigo-0002.md)

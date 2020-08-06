@@ -15,3 +15,5 @@ e) Nos estabelecimentos de comércio a retalho de vestuário e similares, durant
 f) Em caso de trocas, devoluções ou retoma de produtos usados, os operadores devem, sempre que possível, assegurar a sua limpeza e desinfeção antes de voltarem a ser disponibilizados para venda, a menos que tal não seja possível ou comprometa a qualidade dos produtos;
 
 g) Outras regras definidas em códigos de conduta aprovados para determinados setores de atividade ou estabelecimentos, desde que não contrariem o disposto no presente regime.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55-A/2020 - Diário da República n.º 148/2020, 1º Suplemento, Série I de 2020-07-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969), em vigor a partir de 2020-08-06, produz efeitos a partir de 2020-08-01

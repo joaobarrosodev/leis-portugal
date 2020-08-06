@@ -31,3 +31,5 @@ g) Protocolo para tratamento dos resíduos, em particular no que diz respeito ao
 5 - O reinício da atividade, em feiras e mercados, de prestação de serviços de restauração e bebidas não sedentária ou de outros prestadores de serviços acompanha a reabertura faseada das atividades correspondentes exercidas em estabelecimento comercial.
 
 6 - Sem prejuízo das competências das demais autoridades, as autoridades de fiscalização municipal, a polícia municipal e as entidades responsáveis pela gestão dos recintos das feiras e dos mercados, consoante os casos, podem contribuir na monitorização do cumprimento dos procedimentos contidos nos planos de contingência.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55-A/2020 - Diário da República n.º 148/2020, 1º Suplemento, Série I de 2020-07-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969), em vigor a partir de 2020-08-06, produz efeitos a partir de 2020-08-01

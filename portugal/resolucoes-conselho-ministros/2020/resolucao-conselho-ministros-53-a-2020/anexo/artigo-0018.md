@@ -16,4 +16,6 @@ d) O recurso a mecanismos de marcação prévia, a fim de evitar situações de 
 
 4 - Os estabelecimentos de restauração e similares que pretendam manter a respetiva atividade, total ou parcialmente, para efeitos de confeção destinada a consumo fora do estabelecimento ou entrega no domicílio, diretamente ou através de intermediário, estão dispensados de licença para confeção destinada a consumo fora do estabelecimento ou entrega no domicílio e podem determinar aos seus trabalhadores, desde que com o seu consentimento, a participação nas respetivas atividades, ainda que as mesmas não integrassem o objeto dos respetivos contratos de trabalho.
 
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55-A/2020 - Diário da República n.º 148/2020, 1º Suplemento, Série I de 2020-07-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969), em vigor a partir de 2020-08-06, produz efeitos a partir de 2020-08-01
+
 > Retificado pelo/a [Declaração de Retificação n.º 25-A/2020 - Diário da República n.º 136/2020, 1º Suplemento, Série I de 2020-07-15](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/25-a-2020-138054861), em vigor a partir de 2020-07-15

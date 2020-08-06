@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-07-14 | Resolução do Conselho de Ministros n.º 53-A/2020 |
 | 2020-07-15 | leis-portugal (ato por identificar) |
+| 2020-08-06 | Resolução do Conselho de Ministros n.º 55-A/2020 |

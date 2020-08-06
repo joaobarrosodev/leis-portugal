@@ -27,3 +27,5 @@ b) Os limites previstos de ocupação máxima por pessoa não incluem os funcion
 a) Efetuar uma gestão equilibrada dos acessos de público, em cumprimento do disposto nos números anteriores;
 
 b) Monitorizar as recusas de acesso de público, de forma a evitar, tanto quanto possível, a concentração de pessoas à entrada dos espaços ou estabelecimentos.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55-A/2020 - Diário da República n.º 148/2020, 1º Suplemento, Série I de 2020-07-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969), em vigor a partir de 2020-08-06, produz efeitos a partir de 2020-08-01

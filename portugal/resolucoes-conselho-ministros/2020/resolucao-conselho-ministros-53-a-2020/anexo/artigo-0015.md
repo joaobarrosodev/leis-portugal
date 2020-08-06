@@ -15,3 +15,5 @@ c) Eventos de natureza corporativa realizados em espaços adequados para o efeit
 4 - Os eventos com público realizados fora de estabelecimentos destinados para o efeito devem ser precedidos de avaliação de risco, pelas autoridades de saúde locais, para determinação da viabilidade e condições da sua realização.
 
 5 - Em situações devidamente justificadas, os membros do Governo responsáveis pelas áreas da administração interna e da saúde podem, conjuntamente, autorizar a realização de outras celebrações ou eventos, definindo os respetivos termos.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55-A/2020 - Diário da República n.º 148/2020, 1º Suplemento, Série I de 2020-07-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969), em vigor a partir de 2020-08-06, produz efeitos a partir de 2020-08-01

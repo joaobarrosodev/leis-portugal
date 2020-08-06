@@ -9,3 +9,5 @@ b) Possuam um protocolo específico de limpeza e higienização das zonas de jog
 c) Privilegiem a realização de transações por TPA;
 
 d) Não permaneçam no interior dos estabelecimentos frequentadores que não pretendam consumir ou jogar.
+
+> Revogado pelo/a [Resolução do Conselho de Ministros n.º 55-A/2020 - Diário da República n.º 148/2020, 1º Suplemento, Série I de 2020-07-31](https://diariodarepublica.pt/dr/detalhe/resolucao-conselho-ministros/55-a-2020-139207969), em vigor a partir de 2020-08-06, produz efeitos a partir de 2020-08-01
