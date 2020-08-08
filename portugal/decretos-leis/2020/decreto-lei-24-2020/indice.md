@@ -89,3 +89,5 @@
 ### Capítulo X — Disposição final
 
 [Artigo 34.º — Entrada em vigor](artigo-0034.md)
+
+[Assinatura](assinatura.md)
