@@ -1,0 +1,3 @@
+#### 4. CÁLCULO DO NÍVEL DA MÉDIA DE PRESSÃO SONORA DA SUPERFÍCIE
+
+O nível da média de pressão sonora da superfície ponderado A deve ser determinado pelo menos três vezes para cada configuração do UA. Se pelo menos dois dos valores determinados não diferirem mais de 1 dB, são dispensáveis outras medições; caso contrário, as medições prosseguirão até serem obtidos dois valores que não difiram mais de 1 dB. O nível de pressão sonora médio à superfície, a utilizar no cálculo do nível de pressão sonora de uma configuração de um UA, é a média aritmética dos dois valores mais altos que não difiram mais de 1 dB.
