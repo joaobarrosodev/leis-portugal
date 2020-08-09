@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2010-11-30 | Regulamento Delegado (UE) n. o 1060/2010 da Comissão, de 28 de Setembro de 2010 |
+| 2020-08-09 | REGULAMENTO DELEGADO (UE) N. o 518/2014 e mais 2 atos |
