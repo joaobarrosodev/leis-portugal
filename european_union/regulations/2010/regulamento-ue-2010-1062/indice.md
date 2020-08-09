@@ -20,12 +20,52 @@
 
 [Artigo 9.º — Entrada em vigor](artigo-0009.md)
 
+## ANEXO I
+
+[Classe de eficiência energética](anexo-i/classe-de-eficiencia-energetica.md)
+
+## ANEXO II
+
+[Método de cálculo do índice de eficiência energética e do consumo de energia anual em estado activo](anexo-ii/metodo-de-calculo-do-indice-de-eficiencia-energetica-e-do-co.md)
+
+## ANEXO III
+
+[Ficha de produto](anexo-iii/ficha-de-produto.md)
+
+## ANEXO IV
+
+[Documentação técnica](anexo-iv/documentacao-tecnica.md)
+
+## ANEXO V
+
+### Rótulo
+
+[1. RÓTULO 1](anexo-v/1-rotulo-1.md)
+
+[2. RÓTULO 2](anexo-v/2-rotulo-2.md)
+
+[3. RÓTULO 3](anexo-v/3-rotulo-3.md)
+
+[4. LABEL 4](anexo-v/4-label-4.md)
+
+## ANEXO VI
+
+[Informações a fornecer nos casos em que não se pode esperar que os utilizadores finais vejam o produto exposto](anexo-vi/informacoes-a-fornecer-nos-casos-em-que-nao-se-pode-esperar.md)
+
+## ANEXO VII
+
+[Medições](anexo-vii/medicoes.md)
+
+## ANEXO VIII
+
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-viii/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+## ANEXO IX
+
+[Informações a fornecer em caso de venda, locação ou locação com opção de compra através da Internet](anexo-ix/informacoes-a-fornecer-em-caso-de-venda-locacao-ou-locacao-c.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/42aff9c5-a5f9-45a1-a0bf-004419737ded.0019.04/DOC_1#ntc1-L_2010314PT.01006401-E0001) [JO L 153 de 18.6.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_153_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/b015560d-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 390 de 31.12.2004, p. 24.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/42aff9c5-a5f9-45a1-a0bf-004419737ded.0019.04/DOC_1#ntc2-L_2010314PT.01006401-E0002) [JO L 191 de 23.7.2009, p. 42](http://publications.europa.eu/resource/oj/JOL_2009_191_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/42aff9c5-a5f9-45a1-a0bf-004419737ded.0019.04/DOC_1#ntc3-L_2010314PT.01006401-E0003) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/42aff9c5-a5f9-45a1-a0bf-004419737ded.0019.04/DOC_1#ntc4-L_2010314PT.01006401-E0004) [JO L 390 de 31.12.2004, p. 24](http://publications.europa.eu/resource/oj/JOL_2004_390_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/b015560d-d6be-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 27 de 30.1.2010, p. 1.
