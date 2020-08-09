@@ -22,12 +22,52 @@
 
 [Artigo 10.º — Entrada em vigor e aplicação](artigo-0010.md)
 
+## ANEXO I
+
+### Rótulo
+
+[1. RÓTULO PARA LÂMPADAS ELÉTRICAS APRESENTADAS NUM PONTO DE VENDA](anexo-i/1-rotulo-para-lampadas-eletricas-apresentadas-num-ponto-de-v.md)
+
+[2. RÓTULO PARA LUMINÁRIAS APRESENTADAS NUM PONTO DE VENDA](anexo-i/2-rotulo-para-luminarias-apresentadas-num-ponto-de-venda.md)
+
+## ANEXO II
+
+[Ficha de produto para lâmpadas elétricas](anexo-ii/ficha-de-produto-para-lampadas-eletricas.md)
+
+## ANEXO III
+
+[Documentação técnica](anexo-iii/documentacao-tecnica.md)
+
+## ANEXO IV
+
+[Informações a fornecer nos casos em que não é de esperar que os proprietários finais vejam o produto exposto](anexo-iv/informacoes-a-fornecer-nos-casos-em-que-nao-e-de-esperar-que.md)
+
+## ANEXO V
+
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-v/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+[1. PROCEDIMENTO DE VERIFICAÇÃO PARA LÂMPADAS ELÉTRICAS E MÓDULOS LED COMERCIALIZADOS COMO PRODUTOS INDIVIDUAIS](anexo-v/1-procedimento-de-verificacao-para-lampadas-eletricas-e-modu.md)
+
+[2. PROCEDIMENTO DE VERIFICAÇÃO PARA LUMINÁRIAS A COMERCIALIZAR OU COMERCIALIZADAS JUNTO DO UTILIZADOR FINAL](anexo-v/2-procedimento-de-verificacao-para-luminarias-a-comercializa.md)
+
+## ANEXO VI
+
+[Classes de eficiência energética](anexo-vi/classes-de-eficiencia-energetica.md)
+
+## ANEXO VII
+
+### Método de cálculo do índice de eficiência energética e do consumo de energia
+
+[1. CÁLCULO DO ÍNDICE DE EFICIÊNCIA ENERGÉTICA](anexo-vii/1-calculo-do-indice-de-eficiencia-energetica.md)
+
+[2. CÁLCULO DO CONSUMO DE ENERGIA](anexo-vii/2-calculo-do-consumo-de-energia.md)
+
+## ANEXO VIII
+
+[Informações a fornecer em caso de venda, locação ou locação com opção de compra através da Internet](anexo-viii/informacoes-a-fornecer-em-caso-de-venda-locacao-ou-locacao-c.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/3056f500-21f1-4a67-8229-8e9a842d4a0f.0019.03/DOC_1#ntc1-L_2012258PT.01000101-E0001) [JO L 153 de 18.6.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_153_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/f1a6a618-dbdc-11ea-adf7-01aa75ed71a1.0019.03/DOC_1#src.E0001)) JO L 285 de 31.10.2009, p. 10.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/3056f500-21f1-4a67-8229-8e9a842d4a0f.0019.03/DOC_1#ntc2-L_2012258PT.01000101-E0002) [JO L 71 de 10.3.1998, p. 1](http://publications.europa.eu/resource/oj/JOL_1998_071_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/3056f500-21f1-4a67-8229-8e9a842d4a0f.0019.03/DOC_1#ntc3-L_2012258PT.01000101-E0003) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/3056f500-21f1-4a67-8229-8e9a842d4a0f.0019.03/DOC_1#ntc4-L_2012258PT.01000101-E0004) [JO L 285 de 31.10.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_285_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/f1a6a618-dbdc-11ea-adf7-01aa75ed71a1.0019.03/DOC_1#src.E0002)) JO L 27 de 30.1.2010, p. 1.

@@ -18,7 +18,7 @@ a) Os módulos e lâmpadas LED com um fluxo luminoso inferior a 30 lúmenes;
 
 b) Os módulos e lâmpadas LED comercializados para funcionarem com baterias;
 
-c) Os módulos e lâmpadas LED comercializados para aplicações cuja finalidade principal não é a iluminação, nomeadamente: i) emissão de luz como agente em processos químicos ou biológicos (designadamente polimerização, terapia fotodinâmica, horticultura, cuidados com animais de estimação, produtos anti-insetos), ii) captação e projeção de imagens [designadamente aparelhos de luz-relâmpago (*flashes*) para fotografia e vídeo, fotocopiadoras, videoprojetores], iii) aquecimento (nomeadamente lâmpadas de infravermelhos), iv) sinalização (nomeadamente lâmpadas para aeródromos). Estes módulos e lâmpadas LED não são excluídos quando são comercializados para fins de iluminação.
+c) Os módulos e lâmpadas LED comercializados para aplicações cuja finalidade principal não é a iluminação, nomeadamente:
 
 i) emissão de luz como agente em processos químicos ou biológicos (designadamente polimerização, terapia fotodinâmica, horticultura, cuidados com animais de estimação, produtos anti-insetos),
 
@@ -32,6 +32,6 @@ d) Os módulos e lâmpadas LED comercializados como componentes de uma luminári
 
 e) Os módulos e lâmpadas LED comercializados como componentes de um produto cuja finalidade principal não é a iluminação. No entanto, se forem apresentados para venda, locação ou locação-venda, ou expostos separadamente, nomeadamente como componentes de substituição, são abrangidos pelo âmbito de aplicação do presente regulamento.
 
-f) Os módulos e lâmpadas LED que não satisfazem os requisitos que se tornam aplicáveis em 2013 e 2014 em conformidade com os regulamentos que dão execução à Diretiva 2009/125/CE do Parlamento Europeu e do Conselho [([^4])](http://publications.europa.eu/resource/cellar/3056f500-21f1-4a67-8229-8e9a842d4a0f.0019.03/DOC_1#ntr4-L_2012258PT.01000101-E0004).
+f) Os módulos e lâmpadas LED que não satisfazem os requisitos que se tornam aplicáveis em 2013 e 2014 em conformidade com os regulamentos que dão execução à Diretiva 2009/125/CE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/f1a6a618-dbdc-11ea-adf7-01aa75ed71a1.0019.03/DOC_1#E0001)).
 
-g) As luminárias concebidas para funcionar unicamente com os módulos LED e as lâmpadas enumerados nas alíneas a) a c).
+g) As luminárias concebidas para funcionar unicamente com os módulos LED e as lâmpadas enumerados nas alíneas a), b), c) e e).

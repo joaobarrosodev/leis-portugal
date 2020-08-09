@@ -1,0 +1,3 @@
+### 2. PROCEDIMENTO DE VERIFICAÇÃO PARA LUMINÁRIAS A COMERCIALIZAR OU COMERCIALIZADAS JUNTO DO UTILIZADOR FINAL
+
+Considera-se que a luminária está conforme com os requisitos estabelecidos no presente regulamento se for acompanhada da necessária informação relativa ao produto, se for apresentada como compatível com todas as classes de eficiência energética das lâmpadas com que é compatível e se, ao aplicar os métodos e critérios mais avançados para a avaliação da compatibilidade, for compatível com as classes de eficiência energética das lâmpadas com as quais é alegadamente compatível em aplicação do anexo I, parte 2, ponto 2.IV, alíneas a) e b).
