@@ -22,12 +22,54 @@
 
 [Artigo 10.º — Entrada em vigor e aplicação](artigo-0010.md)
 
+## ANEXO I
+
+### Rótulo
+
+[1. RÓTULO](anexo-i/1-rotulo.md)
+
+[2. ASPECTO DO RÓTULO](anexo-i/2-aspecto-do-rotulo.md)
+
+## ANEXO II
+
+[Ficha de produto](anexo-ii/ficha-de-produto.md)
+
+## ANEXO III
+
+[Documentação técnica](anexo-iii/documentacao-tecnica.md)
+
+## ANEXO IV
+
+[Informações a fornecer nos casos em que não se pode esperar que os utilizadores finais vejam o produto exposto](anexo-iv/informacoes-a-fornecer-nos-casos-em-que-nao-se-pode-esperar.md)
+
+## ANEXO V
+
+[Verificação da conformidade dos produtos pelas autoridades de fiscalização do mercado](anexo-v/verificacao-da-conformidade-dos-produtos-pelas-autoridades-d.md)
+
+## ANEXO VI
+
+### Classes de eficiência energética e classes de eficiência de secagem
+
+[1. CLASSES DE EFICIÊNCIA ENERGÉTICA](anexo-vi/1-classes-de-eficiencia-energetica.md)
+
+[2. CLASSES DE EFICIÊNCIA DE SECAGEM](anexo-vi/2-classes-de-eficiencia-de-secagem.md)
+
+## ANEXO VII
+
+### Método de cálculo do índice de eficiência energética, do índice de eficiência de secagem e do consumo de água
+
+[1. CÁLCULO DO ÍNDICE DE EFICIÊNCIA ENERGÉTICA](anexo-vii/1-calculo-do-indice-de-eficiencia-energetica.md)
+
+[2. CÁLCULO DO ÍNDICE DE EFICIÊNCIA DE SECAGEM](anexo-vii/2-calculo-do-indice-de-eficiencia-de-secagem.md)
+
+[3. CÁLCULO DO CONSUMO DE ÁGUA ANUAL](anexo-vii/3-calculo-do-consumo-de-agua-anual.md)
+
+## ANEXO VIII
+
+[Informações a fornecer em caso de venda, locação ou locação com opção de compra através da Internet](anexo-viii/informacoes-a-fornecer-em-caso-de-venda-locacao-ou-locacao-c.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/b8cb582d-dda1-41fd-bdb0-98249f1490aa.0001.04/DOC_1#ntc1-L_2010314PT.01000101-E0001) [JO L 153 de 18.6.2010, p. 1](http://publications.europa.eu/resource/oj/JOL_2010_153_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/26e82abb-dbe3-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0001)) JO L 285 de 31.10.2009, p. 10.
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/b8cb582d-dda1-41fd-bdb0-98249f1490aa.0001.04/DOC_1#ntc2-L_2010314PT.01000101-E0002) [JO L 118 de 7.5.1997, p. 1](http://publications.europa.eu/resource/oj/JOL_1997_118_R_TOC).
-
-> [(^3^)](http://publications.europa.eu/resource/cellar/b8cb582d-dda1-41fd-bdb0-98249f1490aa.0001.04/DOC_1#ntc3-L_2010314PT.01000101-E0003) [JO L 204 de 21.7.1998, p. 37](http://publications.europa.eu/resource/oj/JOL_1998_204_R_TOC).
-
-> [(^4^)](http://publications.europa.eu/resource/cellar/b8cb582d-dda1-41fd-bdb0-98249f1490aa.0001.04/DOC_1#ntc4-L_2010314PT.01000101-E0004) [JO L 285 de 31.10.2009, p. 10](http://publications.europa.eu/resource/oj/JOL_2009_285_R_TOC).
+> ([^2^](http://publications.europa.eu/resource/cellar/26e82abb-dbe3-11ea-adf7-01aa75ed71a1.0019.02/DOC_1#src.E0002)) JO L 27 de 30.1.2010, p. 1.
