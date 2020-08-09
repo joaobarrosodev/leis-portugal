@@ -14,7 +14,11 @@ e) Inclusão da classe de eficiência energética de um modelo específico de ap
 
 f) Disponibilização das instruções de utilização;
 
-g) Para os aparelhos de conduta simples, utilização da denominação «*aparelhos de ar condicionado locais*» na embalagem, na documentação sobre o produto e em qualquer material publicitário, electrónico ou em papel.
+g) Para os aparelhos de conduta simples, utilização da denominação «*aparelhos de ar condicionado locais*» na embalagem, na documentação sobre o produto e em qualquer material publicitário, electrónico ou em papel;
+
+h) Disponibilização aos distribuidores de um rótulo eletrónico com o formato e as informações previstos no anexo III, para cada modelo de aparelho de ar condicionado colocado no mercado a partir de 1 de janeiro de 2015 com um novo identificador de modelo, em conformidade com as classes de eficiência energética previstas no anexo II. Esse rótulo pode também ser disponibilizado aos distribuidores para outros modelos de aparelho de ar condicionado;
+
+i) Disponibilização aos distribuidores de uma ficha de produto eletrónica como previsto no anexo IV, para cada modelo de aparelho de ar condicionado colocado no mercado a partir de 1 de janeiro de 2015 com um novo identificador de modelo. Essa ficha pode também ser disponibilizada aos distribuidores para outros modelos de aparelho de ar condicionado.
 
 2. A classe de eficiência energética é determinada de acordo com o estabelecido no anexo VII.
 

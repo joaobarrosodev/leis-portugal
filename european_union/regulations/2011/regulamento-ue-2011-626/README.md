@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2011-07-06 | Regulamento Delegado (UE) n. ° 626/2011 da Comissão, de 4 de Maio de 2011 |
+| 2020-08-09 | REGULAMENTO DELEGADO (UE) N. o 518/2014 e mais 2 atos |

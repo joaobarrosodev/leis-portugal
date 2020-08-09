@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Definições
 
-Em complemento às definições estabelecidas no artigo 2.º da Directiva 2010/30/UE do Parlamento Europeu e do Conselho [([^5])](http://publications.europa.eu/resource/cellar/480c7dc6-65cd-4bee-9de1-cec9424fe00d.0008.03/DOC_1#ntr5-L_2011178PT.01000101-E0005), aplicam-se as seguintes definições:
+Em complemento às definições estabelecidas no artigo 2.º da Directiva 2010/30/UE do Parlamento Europeu e do Conselho ([^1^](http://publications.europa.eu/resource/cellar/22e243ac-e192-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0001)), aplicam-se as seguintes definições:
 
 (1) «*Aparelho de ar condicionado*», um dispositivo com a função de arrefecer e/ou aquecer o ar interior, que utiliza um ciclo de compressão de vapor accionado por um compressor eléctrico, incluindo os aparelhos de ar condicionado com funções adicionais como desumidificação, purificação do ar, ventilação ou aquecimento suplementar do ar por meio de uma resistência eléctrica, bem como os aparelhos que podem utilizar água (quer a que se condensa na componente de evaporador, quer água proveniente de uma fonte externa) para evaporação no condensador, sob condição de o dispositivo poder também funcionar sem recurso a água adicional e apenas com ar;
 
