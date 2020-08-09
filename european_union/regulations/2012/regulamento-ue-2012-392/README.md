@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-05-09 | Regulamento Delegado (UE) n. ° 392/2012 da Comissão, de 1 de março de 2012 |
+| 2020-08-09 | REGULAMENTO DELEGADO (UE) N. o 518/2014 e mais 2 atos |

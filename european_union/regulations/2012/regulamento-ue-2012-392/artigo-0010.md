@@ -2,16 +2,6 @@
 
 1. O presente regulamento entra em vigor no vigésimo dia seguinte ao da sua publicação no *Jornal Oficial da União Europeia*.
 
-2. É aplicável a partir de 29 de maio de 2012. Contudo, o artigo 3.º, alíneas d) e e), e o artigo 4.º, alíneas b), c) e d), são aplicáveis a partir de 29 de setembro de 2012.
+2. É aplicável a partir de 29 de maio de 2013. Contudo, o artigo 3.º, alíneas d) e e), e o artigo 4.º, alíneas b), c) e d), são aplicáveis a partir de 29 de setembro de 2013.
 
 O presente regulamento é obrigatório em todos os seus elementos e diretamente aplicável em todos os Estados-Membros.
-
-Feito em Bruxelas, em 1 de março de 2012.
-
-***Pela Comissão***
-
-***O Presidente***
-
-**José Manuel BARROSO**
-
----
