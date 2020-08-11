@@ -17,3 +17,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2002-07-22 | Decreto Legislativo Regional n.º 12/2002/M |
 | 2015-08-14 | Decreto Legislativo Regional n.º 6/2015/M |
 | 2018-08-07 | Decreto Legislativo Regional n.º 12/2018/M |
+| 2020-08-11 | Decreto Legislativo Regional n.º 12/2020/M |

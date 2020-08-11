@@ -1,6 +1,6 @@
 ###### Artigo 2.º — Concessão de serviço público
 
-1 - É objecto da Madeira Parques Empresariais a concessão de serviço público de criação, instalação, gestão, exploração e promoção dos parques empresariais identificados no anexo I a este diploma e que dele faz parte integrante.
+1 - É objeto da MPE-Madeira Parques Empresariais, Sociedade Gestora, S. A. a concessão de serviço público de criação, instalação, gestão, exploração, promoção e manutenção dos parques empresariais, identificados no anexo i a este diploma e que dele faz parte integrante, incluindo, nomeadamente, a regeneração ou reflorestação das respetivas zonas verdes.
 
 2 - Incluem-se no objecto da concessão os parques industriais existentes, que constem do anexo I, os quais serão reclassificados em parques empresariais, no âmbito do licenciamento previsto neste diploma.
 
@@ -17,3 +17,5 @@
 8 - A subconcessão depende, sempre, do acordo do Governo Regional e terá de prever, quanto a um eventual incumprimento de normas regulamentares aplicáveis, por parte da subconcessionária, a imediata reassunção dos poderes contratuais pela Madeira Parques Empresariais.
 
 9 - A subconcessão, caso ocorra, e independentemente das vezes ou do momento em que ocorra, não poderá, em caso algum, fazer projectar efeitos para além do decurso do prazo de duração da concessão.
+
+> Alterado pelo/a Artigo 19.º do/a [Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084), em vigor a partir de 2020-08-11

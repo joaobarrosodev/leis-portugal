@@ -52,7 +52,7 @@
 
 [Artigo 2.º — Sede](anexo-ii/artigo-0002.md)
 
-[Artigo 3.º — Objecto](anexo-ii/artigo-0003.md)
+[Artigo 3.º — Objeto](anexo-ii/artigo-0003.md)
 
 ### Capítulo II — Capital social, acções, obrigações e warrants
 
@@ -116,7 +116,7 @@
 
 ## Anexo III — Bases da concessão de serviço público atribuída à Madeira Parques Empresariais, Sociedade Gestora, S. A.
 
-[Base I — Objecto](anexo-iii/base-i.md)
+[Base I — Objeto](anexo-iii/base-i.md)
 
 [Base II — Noção de contrato de concessão](anexo-iii/base-ii.md)
 
