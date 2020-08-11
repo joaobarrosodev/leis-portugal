@@ -20,11 +20,11 @@
 
 #### Secção I — De direcção
 
-[Artigo 8.º — Composição, designação e competências](artigo-0008.md)
-
 [Artigo 6.º — Órgãos](artigo-0006.md)
 
 [Artigo 7.º — Estatutos](artigo-0007.md)
+
+[Artigo 8.º — Composição, designação e competências](artigo-0008.md)
 
 [Artigo 9.º — Competências do presidente](artigo-0009.md)
 

@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2007-11-12 | Decreto Legislativo Regional n.º 18/2007/M |
 | 2012-12-14 | Decreto Legislativo Regional n.º 38/2012/M |
+| 2020-08-11 | Decreto Legislativo Regional n.º 12/2020/M |

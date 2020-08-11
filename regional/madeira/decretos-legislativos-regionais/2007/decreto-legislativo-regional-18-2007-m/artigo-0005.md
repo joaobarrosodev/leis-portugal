@@ -1,6 +1,6 @@
 ###### Artigo 5.º — Atribuições
 
-São atribuições do IDR, IP-RAM:
+São atribuições do IDR:
 
 a) Analisar a evolução económico-social mundial, em geral, e comunitária e nacional, em particular, e acompanhar os estudos de prospectiva realizados no âmbito respectivo;
 
@@ -20,7 +20,7 @@ h) Preparar o enquadramento dos planos e programas sectoriais de desenvolvimento
 
 i) Estabelecer a necessária ligação aos organismos de planeamento do desenvolvimento regional e cooperar com outras entidades no domínio das suas actividades;
 
-j) Assegurar a representação da Região nos órgãos de planeamento de âmbito nacional;
+j) Assegurar a colaboração com a representação da Região nos órgãos de planeamento de âmbito nacional;
 
 k) Assegurar uma correcta articulação na aplicação dos fundos comunitários na RAM;
 
@@ -53,5 +53,7 @@ x) Promover a avaliação do impacte e dos efeitos da aplicação dos instrument
 y) Promover a difusão dos estudos e trabalhos elaborados no âmbito das suas competências ou com a sua colaboração;
 
 z) Exercer as demais atribuições que lhe forem legalmente cometidas.
+
+> Alterado pelo/a Artigo 15.º do/a [Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084), em vigor a partir de 2020-08-11
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 38/2012/M - Diário da República n.º 241/2012, Série I de 2012-12-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/38-2012-189963), em vigor a partir de 2012-12-14
