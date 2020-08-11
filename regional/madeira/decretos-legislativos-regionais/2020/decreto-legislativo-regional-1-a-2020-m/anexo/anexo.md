@@ -1,107 +1,95 @@
 ## Anexo — (a que se refere o artigo 65.º)
 
+Quadro plurianual de programação orçamental 2020-2023
+
 (ver documento original)
 
 MAPA I
 
-RECEITAS DA REGIÃO
+Receitas da região
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA II
 
-DESPESAS POR DEPARTAMENTOS REGIONAIS E CAPÍTULOS
+Despesas por departamentos regionais e capítulos
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA III
 
-DESPESAS POR CLASSIFICAÇÃO FUNCIONAL
+Despesas por classificação funcional
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA IV
 
-DESPESAS POR GRANDES AGRUPAMENTOS ECONÓMICOS
+Despesas por grandes agrupamentos económicos
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA V
 
-RECEITA GLOBAL DOS SERVIÇOS, INSTITUTOS E FUNDOS AUTÓNOMOS
+Receita global dos serviços, institutos e fundos autónomos
 
 (em euros)
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA VI
 
-DESPESA GLOBAL DOS SERVIÇOS, INSTITUTOS E FUNDOS AUTÓNOMOS
+Despesa global dos serviços, institutos e fundos autónomos
 
 (em euros)
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA VII
 
-DESPESAS DOS SERVIÇOS, INSTITUTOS E FUNDOS AUTÓNOMOS POR CLASSIFICAÇÃO FUNCIONAL
+Despesas dos serviços, institutos e fundos autónomos por classificação funcional
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA VIII
 
-DESPESAS DOS SERVIÇOS, INSTITUTOS E FUNDOS AUTÓNOMOS POR GRANDES AGRUPAMENTOS ECONÓMICOS
+Despesas dos serviços, institutos e fundos autónomos por grandes agrupamentos económicos
 
-[(art.º 1.º a)]
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
 MAPA IX
 
-Programação Plurianual do Investimento por Programas e Medidas
+Programação plurianual do investimento por programas e medidas
 
 (ver documento original)
 
 MAPA X
 
-Despesas Correspondentes a Programas
+Despesas correspondentes a programas
 
 (ver documento original)
 
 MAPA XI
 
-Finanças Locais
+Finanças locais
 
-[art.º 1.º d)]
-
-(ver documento original)
-
-MAPA XVII
-
-Responsabilidades Contratuais Plurianuais dos Serviços Integrados e dos Serviços e Fundos Autónomos, agrupadas por Departamentos
+(artigo 1.º, n.º 2)
 
 (ver documento original)
 
-MAPA XXI
-
-Receitas Tributárias Cessantes dos Serviços Integrados - Região Autónoma da Madeira
-
-[art.º 1.º f)]
-
-(ver documento original)
-
-112972372
+> Alterado pelo/a Artigo 8.º do/a [Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084), em vigor a partir de 2020-08-11

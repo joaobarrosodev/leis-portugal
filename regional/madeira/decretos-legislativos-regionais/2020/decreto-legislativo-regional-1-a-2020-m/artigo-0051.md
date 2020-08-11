@@ -48,9 +48,11 @@ d) A celebração de contratos de aquisição de serviços por órgãos ou servi
 
 e) A celebração ou a renovação de contratos de aquisição de serviços entre si, por órgãos ou serviços abrangidos pelo âmbito de aplicação do número anterior ou entre estes e os demais, abrangidos atualmente pelo n.º 5 do artigo 64.º da Lei n.º 2/2020, de 31 de março, que aprova o Orçamento do Estado para 2020;
 
-f) A celebração ou a renovação de contratos de aquisição de serviços, no âmbito da atividade formativa desenvolvida pelo Instituto para a Qualificação, IP-RAM, que tenham por objeto serviços de formação profissional, certificação profissional e de reconhecimento, validação e certificação de competências;
+f) A celebração ou a renovação de contratos de aquisição de serviços, no âmbito da atividade formativa desenvolvida pelo Instituto para a Qualificação, IP-RAM, e pelo Serviço Regional de Proteção Civil, IP-RAM, que tenham por objeto serviços de formação profissional, certificação profissional e de reconhecimento, validação e certificação de competências;
 
 g) A celebração ou a renovação de contratos de aquisição de serviços, no âmbito da atividade formativa desenvolvida pela Direção Regional da Administração Pública e da Modernização Administrativa, que tenham por objeto serviços de formação profissional, certificação profissional e de reconhecimento, validação e certificação de competências, no âmbito de projetos financiados pelo Fundo Social Europeu.
+
+h) A celebração ou a renovação de contratos de aquisição de serviços que se destinem à prevenção, contenção, mitigação e tratamento da COVID-19.
 
 8 - Não estão sujeitos ao disposto nos n.os 2 e 4:
 
@@ -62,12 +64,14 @@ b) A celebração ou a renovação de contratos de aquisição de bens e ou serv
 
 10 - A aplicação à Assembleia Legislativa da Região Autónoma da Madeira dos princípios consignados nos números anteriores processa-se por despacho do Presidente da Assembleia Legislativa da Região Autónoma da Madeira, precedido de parecer do conselho de administração.
 
-11 - A decisão de contratar a aquisição de serviços cujo objeto sejam estudos, pareceres, projetos de serviços de consultoria ou outros trabalhos especializados, incluindo a renovação de eventuais contratos em vigor, ao setor privado, apenas pode ser tomada pelo dirigente máximo do serviço com competência para contratar, em situações excecionais devidamente fundamentadas, e desde que devidamente demonstrada a impossibilidade de satisfação das necessidades por via dos recursos próprios da entidade contratante ou de outros serviços, organismos ou entidades da administração pública regional, com atribuições no âmbito da matéria em questão.
+11 - A decisão de contratar a aquisição de serviços cujo objeto sejam estudos, pareceres, projetos de serviços de consultoria ou outros trabalhos especializados, incluindo a renovação de eventuais contratos em vigor, ao setor privado, apenas pode ser tomada pelo dirigente máximo do serviço com competência para contratar, em situações excecionais devidamente fundamentadas.
 
-12 - Exceciona-se do número anterior as aquisições de serviço que respeitem diretamente a projetos cofinanciados ou que envolvam a aquisição de serviços de representação jurídica, quando se tratem de serviços que devam concretizar-se em prazo igual ou inferior a 5 dias e até que o Governo Regional implemente uma plataforma eletrónica de gestão de consultadoria jurídica e patrocínio judiciário.
+12 - (Revogado.)
 
-13 - O disposto no n.º 11 não se aplica quando se encontrar expressamente fundamentada a especial complexidade ou especificidade técnica dos estudos, pareceres, projetos, serviços de consultoria e trabalhos especializados a contratar, devidamente reconhecida pelo membro do Governo, e ainda nos casos em que estes digam diretamente respeito à missão e atribuições da entidade contratante.
+13 -  (Revogado.)
 
 14 - Os atos praticados em violação do disposto no presente artigo são nulos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084), em vigor a partir de 2020-08-11
 
 > Alterado pelo/a Artigo 12.º do/a [Decreto Legislativo Regional n.º 9/2020/M - Diário da República n.º 145/2020, Série I de 2020-07-28](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/9-2020-138963713), em vigor a partir de 2020-07-29, produz efeitos a partir de 2020-03-12

@@ -18,8 +18,10 @@ d) Da emissão de declaração do dirigente máximo do serviço sobre o cumprime
 
 5 - O disposto no n.º 3 do artigo 32.º da Lei Geral do Trabalho em Funções Públicas (LTFP) aplica-se aos contratos previstos no presente artigo.
 
-6 - Não estão sujeitos ao disposto no presente artigo, os contratos de aquisições de serviços emergentes de acidentes escolares e, desde que de valor igual ou inferior ao limiar do ajuste direto simplificado, os contratos de aquisição de bens e serviços mencionados na alínea b) do n.º 8 do artigo anterior.
+6 - Não estão sujeitos ao disposto no presente artigo, os contratos de aquisições de serviços emergentes de acidentes escolares, que se destinem à prevenção, contenção, mitigação e tratamento da COVID-19 e, desde que de valor igual ou inferior ao limiar do ajuste direto simplificado, os contratos de aquisição de bens e serviços mencionados na alínea b) do n.º 8 do artigo anterior.
 
 7 - Os contratos referidos no número anterior e os abrangidos pelo n.º 1 do artigo 3.º da Portaria da Vice-Presidência do Governo Regional n.º 319/2018, de 24 de agosto, estão igualmente dispensados do requisito de publicação prévia na BEP-RAM.
 
 8 - Os atos praticados em violação do disposto no presente artigo são nulos.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 12/2020/M - Diário da República n.º 154/2020, Série I de 2020-08-10](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/12-2020-139918084), em vigor a partir de 2020-08-11
