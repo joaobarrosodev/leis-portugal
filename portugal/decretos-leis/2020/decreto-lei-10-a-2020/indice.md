@@ -102,7 +102,7 @@
 
 ### Capítulo IX — Medidas de apoio aos trabalhadores independentes
 
-[Artigo 26.º — Apoio extraordinário à redução da atividade económica de trabalhador independente](artigo-0026.md)
+[Artigo 26.º — Apoio extraordinário à redução da atividade económica de trabalhador](artigo-0026.md)
 
 [Artigo 27.º — Diferimento do pagamento de contribuições](artigo-0027.md)
 

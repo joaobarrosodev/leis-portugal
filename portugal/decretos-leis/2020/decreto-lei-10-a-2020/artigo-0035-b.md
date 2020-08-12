@@ -12,7 +12,7 @@
 
 6 - (Revogado).
 
-7 - (Revogado).
+7 - Estão isentas de licenciamento nos termos do Decreto-Lei n.º 178/2006, de 5 de setembro, durante o período em que se verificar a situação de calamidade, as operações de aumento da capacidade de armazenamento dos operadores de gestão de resíduos urbanos e hospitalares.
 
 8 - (Revogado).
 
@@ -23,6 +23,8 @@
 11 - (Revogado).
 
 12 - (Revogado).
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/lei/31-2020-140013516), em vigor a partir de 2020-08-12, produz efeitos a partir de 2020-05-03
 
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 24-A/2020 - Diário da República n.º 105/2020, 1º Suplemento, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-a-2020-134889277), em vigor a partir de 2020-05-30
 

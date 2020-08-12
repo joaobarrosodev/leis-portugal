@@ -1,6 +1,6 @@
 ###### Artigo 28.º-A — Medida extraordinária de incentivo à atividade profissional
 
-1 - A medida extraordinária de incentivo à atividade profissional reveste a forma de apoio financeiro aos trabalhadores que em março de 2020 se encontravam exclusivamente abrangidos pelo regime dos trabalhadores independentes, estando numa das condições previstas nas alíneas a) ou b) do n.º 1 do artigo 26.º, e que:
+1 - A medida extraordinária de incentivo à atividade profissional reveste a forma de apoio financeiro aos trabalhadores que em março de 2020 se encontravam exclusivamente abrangidos pelo regime dos trabalhadores independentes, ou que estejam também abrangidos pelo regime de trabalhadores por conta de outrem e não aufiram, neste regime, mais do que o valor do IAS, estando numa das condições previstas nas alíneas a) ou b) do n.º 1 do artigo 26.º, e que:
 
 a) Tenham iniciado atividade há mais de 12 meses e não preencham as condições referidas no corpo do n.º 1 do artigo 26.º; ou
 
@@ -13,5 +13,7 @@ c) Estejam isentos do pagamento de contribuições por força do disposto na al�
 3 - O pedido de concessão do apoio determina, a partir do mês seguinte ao da cessação do apoio, a produção de efeitos do enquadramento no regime dos trabalhadores independentes ou a cessação da isenção.
 
 4 - O valor da média da faturação determinante do cálculo do apoio é transmitido pela Autoridade Tributária e Aduaneira à Segurança Social.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/lei/31-2020-140013516), em vigor a partir de 2020-08-12, produz efeitos a partir de 2020-05-08
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 20-C/2020 - Diário da República n.º 89/2020, 1º Suplemento, Série I de 2020-05-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-c-2020-133321093), em vigor a partir de 2020-05-09
