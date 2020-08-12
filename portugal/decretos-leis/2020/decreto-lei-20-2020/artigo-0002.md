@@ -42,6 +42,60 @@ Artigo 17.º
 
 2 - [Revogado.]
 
-3 - Os trabalhos de gestão de combustível definidos nos n.os 2, 10 e 13 do artigo 15.º do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual, devem decorrer até 31 de maio.»
+3 - Os trabalhos de gestão de combustível definidos nos n.os 2, 10 e 13 do artigo 15.º do Decreto-Lei n.º 124/2006, de 28 de junho, na sua redação atual, devem decorrer até 31 de maio.
+
+Artigo 26.º
+
+Apoio extraordinário à redução da atividade económica de trabalhador
+
+1 - O apoio extraordinário à redução da atividade económica reveste a forma de um apoio financeiro aos trabalhadores abrangidos exclusivamente pelo regime dos trabalhadores independentes, ou que estejam também abrangidos pelo regime de trabalhadores por conta de outrem e não aufiram, neste regime, mais do que o valor do IAS, e que não sejam pensionistas, sujeitos ao cumprimento da obrigação contributiva em pelo menos três meses seguidos ou seis meses interpolados há pelo menos 12 meses:
+
+a) Em situação comprovada de paragem total da sua atividade como trabalhador independente, ou da atividade do respetivo setor, em consequência da pandemia da doença COVID-19; ou
+
+b) [...]
+
+2 - [...]
+
+3 - [...]
+
+4 - [...]
+
+5 - [...]
+
+6 - [...]
+
+7 - [...]
+
+8 - [...]
+
+9 - [...]
+
+10 - [...]
+
+11 - [...]
+
+12 - [...]
+
+13 - [...]
+
+Artigo 28.º-A
+
+[...]
+
+1 - A medida extraordinária de incentivo à atividade profissional reveste a forma de apoio financeiro aos trabalhadores que em março de 2020 se encontravam exclusivamente abrangidos pelo regime dos trabalhadores independentes, ou que estejam também abrangidos pelo regime de trabalhadores por conta de outrem e não aufiram, neste regime, mais do que o valor do IAS, estando numa das condições previstas nas alíneas a) ou b) do n.º 1 do artigo 26.º, e que:
+
+a) [...]
+
+b) [...]
+
+c) [...]
+
+2 - [...]
+
+3 - [...]
+
+4 - [...]'»
 
 > Nota: [Artigo 4.º, Lei n.º 31/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/lei/31-2020-140013516) A alteração dada ao art. 28.º-A, produz efeitos a 8 de maio de 2020, conforme consta no n.º 2 do art. 4.º.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/lei/31-2020-140013516), em vigor a partir de 2020-08-12

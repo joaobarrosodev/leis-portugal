@@ -60,7 +60,7 @@ Regime excecional de proteção de imunodeprimidos e doentes crónicos
 
 2 - A declaração médica referida no número anterior deve atestar a condição de saúde do trabalhador que justifica a sua especial proteção.
 
-3 - O regime previsto no presente artigo não é aplicável aos trabalhadores dos serviços essenciais previstos no artigo 10.º
+3 - O regime previsto no presente artigo não é aplicável aos trabalhadores dos serviços essenciais previstos no n.º 1 do artigo 10.º
 
 Artigo 25.º-B
 
@@ -130,7 +130,7 @@ Gestão de resíduos
 
 6 - É dispensado o parecer prévio da Entidade Reguladora dos Serviços de Águas e Resíduos e da Autoridade da Concorrência, no âmbito dos procedimentos de autorização de exercício das atividades complementares referentes à partilha de infraestruturas de tratamento, por motivos de saúde pública, entre sistemas de gestão de resíduos urbanos.
 
-7 - Estão isentas de licenciamento nos termos do Decreto-Lei n.º 178/2006, de 5 de setembro, na sua redação atual, as operações de aumento da capacidade de armazenamento dos operadores de gestão de resíduos urbanos e hospitalares.
+7 - Estão isentas de licenciamento nos termos do Decreto-Lei n.º 178/2006, de 5 de setembro, durante o período em que se verificar a situação de calamidade, as operações de aumento da capacidade de armazenamento dos operadores de gestão de resíduos urbanos e hospitalares.
 
 8 - Para efeitos do número anterior devem ser garantidas as condições de segurança e de salubridade.
 
@@ -150,9 +150,7 @@ Suspensão e prorrogação de prazos para os trabalhos de gestão de combustíve
 
 2 - Quando o termo do prazo das autorizações para cortes ou arranques de sobreiros e azinheiras, em povoamentos ou isolados, cartas de caçador e zonas de caça tenha ocorrido no período da declaração do estado de emergência, esse prazo é prorrogado até 30 de setembro de 2020.
 
-3 - Quando o termo do prazo das autorizações para cortes ou arranques de sobreiros e azinheiras, em povoamentos ou isolados, cartas de caçador e zonas de caça tenha ocorrido no período da declaração do estado de emergência, esse prazo é prorrogado até 30 de setembro de 2020.
-
-4 - Quando o termo dos prazos previstos no processo de constituição das zonas de intervenção florestal tenha ocorrido no período da declaração do estado de emergência, esses prazos são prorrogados até 30 de setembro de 2020.
+3 - Quando o termo dos prazos previstos no processo de constituição das zonas de intervenção florestal tenha ocorrido no período da declaração do estado de emergência, esses prazos são prorrogados até 30 de setembro de 2020.
 
 Artigo 35.º-D
 
@@ -216,8 +214,8 @@ Artigo 35.º-I
 
 Suspensão de obrigações relativas ao livro de reclamações em formato físico
 
-Durante o período em que vigorar o estado epidemiológico resultante da doença COVID-19, são suspensas as seguintes obrigações decorrentes do Decreto-Lei n.º 156/2005, de 15 de setembro, na sua redação atual:
+(Revogado)»
 
-a) A obrigação de facultar imediata e gratuitamente ao consumidor ou utente o livro de reclamações a que se refere a alínea b) do n.º 1 do artigo 3.º daquele decreto-lei;
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 31/2020 - Diário da República n.º 155/2020, Série I de 2020-08-11](https://diariodarepublica.pt/dr/detalhe/lei/31-2020-140013516), em vigor a partir de 2020-08-12
 
-b) A obrigação de cumprimento do prazo no envio dos originais das folhas de reclamação a que se refere a alínea e) do n.º 1 do artigo 3.º daquele decreto-lei.»
+> Retificado pelo/a [Declaração de Retificação n.º 18-C/2020 - Diário da República n.º 87/2020, 1º Suplemento, Série I de 2020-05-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/18-c-2020-133064189), em vigor a partir de 2020-05-03
