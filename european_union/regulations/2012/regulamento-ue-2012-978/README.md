@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2018-01-01 | leis-portugal (ato por identificar) |
 | 2018-03-07 | REGULAMENTO DELEGADO (UE) 2018/216 |
 | 2019-01-01 | REGULAMENTO DELEGADO (UE) 2018/148 e mais 1 ato |
+| 2020-08-12 | REGULAMENTO DELEGADO (UE) 2020/550 |
