@@ -77,3 +77,5 @@
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Entrada em vigor e produção de efeitos](artigo-0026.md)
+
+[Assinatura](assinatura.md)
