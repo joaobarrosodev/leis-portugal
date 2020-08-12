@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2003-12-06 | Decreto-Lei n.º 303/2003 |
 | 2004-01-01 | Lei n.º 107-B/2003 |
 | 2007-01-01 | Lei n.º 53-A/2006 |
+| 2020-08-12 | Decreto-Lei n.º 53/2020 |
