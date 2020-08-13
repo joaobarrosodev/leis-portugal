@@ -15,3 +15,5 @@ c) Exercer as competências que lhe são conferidas no Estatuto do Pessoal Dirig
 4 - O diretor regional pode, nos termos da lei, delegar ou subdelegar competências, no subdiretor regional e em titulares de cargos de direção.
 
 5 - O diretor regional é substituído, nas suas ausências, faltas e impedimentos, pelo subdiretor regional e na falta deste por um titular de cargo de direção intermédia de 1.º grau a designar.
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar Regional n.º 40/2020/M - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/40-2020-140087211), em vigor a partir de 2020-08-13

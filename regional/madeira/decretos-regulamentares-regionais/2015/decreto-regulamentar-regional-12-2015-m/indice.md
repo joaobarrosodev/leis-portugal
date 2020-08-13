@@ -4,6 +4,8 @@
 
 ### Capítulo I — Natureza, missão, atribuições e órgãos
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar Regional n.º 40/2020/M - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/40-2020-140087211), em vigor a partir de 2020-08-13
+
 [Artigo 1.º — Natureza](artigo-0001.md)
 
 [Artigo 2.º — Missão](artigo-0002.md)
@@ -18,6 +20,8 @@
 
 ### Capítulo II — Estrutura e funcionamento geral
 
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar Regional n.º 40/2020/M - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/40-2020-140087211), em vigor a partir de 2020-08-13
+
 [Artigo 7.º — Organização interna](artigo-0007.md)
 
 [Artigo 8.º — Dotação de cargos de direção](artigo-0008.md)
@@ -27,6 +31,8 @@
 [Artigo 10.º — Despesas](artigo-0010.md)
 
 ### Capítulo III — Disposições finais e transitórias
+
+> Revogado pelo/a Artigo 11.º do/a [Decreto Regulamentar Regional n.º 40/2020/M - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/40-2020-140087211), em vigor a partir de 2020-08-13
 
 [Artigo 11.º — Norma transitória](artigo-0011.md)
 
