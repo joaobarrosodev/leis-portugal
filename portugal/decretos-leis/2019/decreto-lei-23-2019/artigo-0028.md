@@ -2,4 +2,8 @@
 
 1 - O presente decreto-lei produz efeitos no dia 1 de janeiro de 2019, sem prejuízo da sua concretização gradual nos termos do n.º 2 do artigo 4.º da Lei n.º 50/2018, de 20 de agosto, e do disposto no número seguinte.
 
-2 - Relativamente ao ano de 2019, os municípios e as entidades intermunicipais que não pretendam a transferência das competências previstas no presente decreto-lei comunicam esse facto à Direção-Geral das Autarquias Locais, após prévia deliberação dos seus órgãos deliberativos, até 60 dias corridos após a publicação do despacho referido no n.º 3 do artigo 25.º
+2 - Sem prejuízo do número anterior, todas as competências previstas no presente decreto-lei consideram-se transferidas para as autarquias locais e entidades intermunicipais até 31 de março de 2022.
+
+3 - Relativamente ao ano de 2021, os municípios e entidades intermunicipais que ainda não tenham aceitado as competências previstas no presente decreto-lei, e que não o pretendam fazer no ano de 2021, comunicam esse facto à Direção-Geral das Autarquias Locais, após prévia deliberação dos seus órgãos deliberativos, até 31 de dezembro de 2020.
+
+> Alterado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 56/2020 - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2020-140087206), em vigor a partir de 2020-08-13

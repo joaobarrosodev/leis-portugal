@@ -32,4 +32,6 @@ j) Pagamento de rendas e de outros encargos, quando a eles haja lugar.
 
 6 - O montante das verbas a que se refere o n.º 2 é atualizado, anualmente, com base na última taxa de inflação anual apurada e publicada pelo Instituto Nacional de Estatística, I. P. (INE, I. P.).
 
+> Alterado pelo/a [Decreto-Lei n.º 56/2020 - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2020-140087206)
+
 > Alterado pelo/a Artigo 191.º do/a [Decreto-Lei n.º 84/2019 - Diário da República n.º 122/2019, Série I de 2019-06-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/84-2019-122747583), em vigor a partir de 2019-06-29
