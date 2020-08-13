@@ -4,7 +4,7 @@
 
 a) Um juiz conselheiro do Supremo Tribunal Administrativo, designado pelo Conselho Superior dos Tribunais Administrativos e Fiscais, que preside;
 
-b) Dois deputados eleitos pela Assembleia da República, sendo um sob proposta do grupo parlamentar do maior partido que apoia o Governo e o outro sob proposta do maior partido da oposição;
+b) Duas personalidades de integridade e mérito reconhecidos, eleitas pela Assembleia da República segundo o método da média mais alta de Hondt;
 
 c) Um professor de Direito designado pelo Presidente da Assembleia da República;
 
@@ -27,3 +27,5 @@ h) Um membro designado, de entre os seus vogais, pela Comissão Nacional de Prot
 5 - A Assembleia da República elege no início de cada legislatura e pela duração desta os membros referidos na alínea b).
 
 6 - Os mandatos são renováveis duas vezes.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 33/2020 - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/lei/33-2020-140087203), em vigor a partir de 2020-08-13
