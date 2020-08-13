@@ -99,3 +99,5 @@
 [Artigo 41.º — Articulação dos planos de desenvolvimento social com o PNAI](artigo-0041.md)
 
 [Artigo 42.º — Articulação dos planos de desenvolvimento social com o PNI](artigo-0042.md)
+
+[Assinatura](assinatura.md)

@@ -12,7 +12,7 @@ d) Os presidentes dos CLAS respectivos;
 
 e) Os representantes das instituições particulares de solidariedade social, organizações não governamentais e associações empresariais e sindicais com expressão nacional e com delegações nos territórios respectivos.
 
-2 - A coordenação da plataforma é assegurada pelo director do centro distrital de segurança social ou seu representante que abrange o maior número de concelhos, com as seguintes competências:
+2 - Compete ao presidente do conselho metropolitano ou ao presidente do conselho intermunicipal a coordenação da plataforma supraconcelhia, com as seguintes competências:
 
 a) Convocar e presidir, no mínimo, a quatro reuniões anuais;
 
@@ -29,3 +29,5 @@ c) Promover reuniões temáticas sectoriais para aprofundar o conhecimento e an�
 d) Analisar e promover a resolução ou o encaminhamento para o nível nacional dos problemas que lhe forem apresentados pelos diferentes CLAS da plataforma, concretizando o princípio da subsidiariedade;
 
 e) Promover a circulação de informação pertinente pelas entidades que compõem os CLAS da plataforma.
+
+> Alterado pelo/a Artigo 13.º do/a [Decreto-Lei n.º 55/2020 - Diário da República n.º 156/2020, Série I de 2020-08-12](https://diariodarepublica.pt/dr/detalhe/decreto-lei/55-2020-140087205), em vigor a partir de 2020-08-13
