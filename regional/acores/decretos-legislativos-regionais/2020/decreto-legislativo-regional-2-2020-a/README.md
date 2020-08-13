@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2020-01-22 | Decreto Legislativo Regional n.º 2/2020/A |
 | 2020-04-09 | Decreto Legislativo Regional n.º 10/2020/A |
+| 2020-08-13 | Decreto Legislativo Regional n.º 21/2020/A |
