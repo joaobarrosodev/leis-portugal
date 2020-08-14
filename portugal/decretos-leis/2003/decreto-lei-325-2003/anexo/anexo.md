@@ -30,7 +30,7 @@ Castelo Branco:
 
 Sede: Castelo Branco.
 
-Municípios de Aguiar da Beira, Almeida, Alter do Chão, Arronches, Avis, Belmonte, Campo Maior, Castelo Branco, Celorico da Beira, Castelo de Vide, Covilhã, Crato, Elvas, Figueira de Castelo Rodrigo, Fornos de Algodres, Fronteira, Fundão, Gavião, Gouveia, Guarda, Idanha-a-Nova, Manteigas, Marvão, Meda, Monforte, Nisa, Oleiros, Penamacor, Pinhel, Ponte de Sor, Portalegre, Proença-a-Nova, Sabugal, Seia, Sertã, Sousel, Trancoso, Vila de Rei, Vila Nova de Foz Côa e Vila Velha de Ródão.
+Municípios de Alter do Chão, Arronches, Avis, Belmonte, Campo Maior, Castelo Branco, Castelo de Vide, Covilhã, Crato, Elvas, Fronteira, Fundão, Gavião, Idanha-a-Nova, Manteigas, Marvão, Monforte, Nisa, Oleiros, Penamacor, Ponte de Sor, Portalegre, Proença-a-Nova, Sabugal, Sertã, Sousel, Vila de Rei e Vila Velha de Ródão.
 
 Coimbra:
 
@@ -102,11 +102,13 @@ Viseu (ver nota 2):
 
 Sede: Viseu.
 
-Municípios de Armamar, Carregal do Sal, Castro Daire, Cinfães, Lamego, Mangualde, Moimenta da Beira, Mortágua, Nelas, Oliveira de Frades, Penalva do Castelo, Penedono, Resende, Santa Comba Dão, São João da Pesqueira, São Pedro do Sul, Sátão, Sernancelhe, Tabuaço, Tarouca, Tondela, Vila Nova de Paiva, Viseu e Vouzela.
+Municípios de Aguiar da Beira, Almeida, Armamar, Carregal do Sal, Castro Daire, Celorico da Beira, Cinfães, Figueira de Castelo Rodrigo, Fornos de Algodres, Gouveia, Guarda, Lamego, Mangualde, Meda, Moimenta da Beira, Mortágua, Nelas, Oliveira de Frades, Penalva do Castelo, Penedono, Pinhel, Resende, Santa Comba Dão, São João da Pesqueira, São Pedro do Sul, Sátão, Seia, Sernancelhe, Tabuaço, Tarouca, Tondela, Trancoso, Vila Nova de Foz Côa, Vila Nova de Paiva, Viseu e Vouzela.
 
 (nota 1) Após instalação do Tribunal Administrativo e Fiscal de Aveiro.
 
 (nota 2) Até à portaria de instalação do Tribunal Administrativo e Fiscal de Aveiro acumula as competências de jurisdição do Tribunal Administrativo e Fiscal de Viseu com as do Tribunal Administrativo e Fiscal de Aveiro.
+
+> Alterado pelo/a Anexo do/a [Decreto-Lei n.º 58/2020 - Diário da República n.º 157/2020, Série I de 2020-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-2020-140210521), em vigor a partir de 2020-08-14
 
 > Alterado pelo/a Anexo I do/a [Lei n.º 118/2019 - Diário da República n.º 178/2019, Série I de 2019-09-17](https://diariodarepublica.pt/dr/detalhe/lei/118-2019-124750731), em vigor a partir de 2019-11-16
 
