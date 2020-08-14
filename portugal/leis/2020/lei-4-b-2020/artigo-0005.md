@@ -4,4 +4,6 @@
 
 2 - O montante de despesa que resulte das medidas identificadas no número anterior é reportado à Direção-Geral das Autarquias Locais no período de três meses após o término da vigência da presente lei.
 
-3 - O valor reportado no número anterior não releva para a aplicação do previsto no n.º 3 do artigo 52.º da Lei n.º 73/2013, de 3 de setembro.
+3 - O valor reportado no número anterior não releva para a aplicação do previsto nos n.os 1 e 3 do artigo 52.º da Lei n.º 73/2013, de 3 de setembro, na sua redação atual.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2020 - Diário da República n.º 157/2020, Série I de 2020-08-13](https://diariodarepublica.pt/dr/detalhe/lei/35-2020-140210518), em vigor a partir de 2020-08-14
