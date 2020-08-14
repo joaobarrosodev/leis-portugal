@@ -1,0 +1,13 @@
+### CAT.POL.A.220 Em rota — aviões com três ou mais motores e com dois motores inoperacionais
+
+a) Um avião com três ou mais motores não pode em nenhum ponto da rota programada, utilizando todos os motores à velocidade de cruzeiro ou com impulso, conforme adequado, à temperatura padrão sem vento, distar mais de 90 minutos de um aeródromo que cumpre os requisitos das subsecções CAT.POL.A.230 ou CAT.POL.A.235 alínea a), aplicáveis à massa prevista à aterragem, salvo se cumprir o disposto nas alíneas b) a f).
+
+b) Os dados da trajetória limpa de voo em rota, com dois motores inoperacionais, devem permitir que o avião continue o voo, nas condições meteorológicas previstas, desde o ponto em que se presume que ocorre a falha simultânea de dois motores até um aeródromo em que seja possível aterrar e imobilizar completamente o aparelho aplicando o procedimento estabelecido para a aterragem com dois motores inoperacionais. A trajetória limpa de voo em rota deve estar livre de obstáculos na vertical a pelo menos 2 000 pés acima de todo o terreno e de todos os obstáculos ao longo da rota num raio de 9,3 km (5 milhas náuticas) de cada lado da rota programada. A altitudes e em condições meteorológicas que exijam a utilização de sistemas de proteção contra o gelo para manter a operacionalidade, é necessário ter em conta o efeito da utilização desses sistemas nos dados da trajetória limpa de voo em rota. Se a precisão de navegação não estiver, pelo menos, dentro da especificação de navegação RNP 5, o operador deve aumentar a margem de largura para 18,5 km (10 milhas náuticas).
+
+c) Presume-se que os dois motores falham no ponto mais crítico do segmento da rota em que o avião, com todos os motores à velocidade de cruzeiro ou com impulso, conforme adequado, à temperatura padrão sem vento, se encontra a mais de 90 minutos de um aeródromo referido na alínea a).
+
+d) A trajetória limpa de voo deve ter um gradiente positivo a 1 500 pés acima do aeródromo onde se presume que será efetuada a aterragem em caso de falha de dois motores.
+
+e) Se for utilizado um procedimento de segurança, é permitido o alijamento de combustível desde que se mantenha a quantidade necessária para chegar ao aeródromo com as reservas requeridas, tal como referido na alínea f).
+
+f) A massa prevista do avião no ponto em que se presume ocorrer a falha dos dois motores não pode ser inferior àquela que inclui uma reserva de combustível suficiente para prosseguir até ao aeródromo onde se prevê efetuar a aterragem, atingir esse aeródromo a uma altitude mínima de 450 m (1 500 pés) diretamente acima da área de aterragem e efetuar em seguida um voo à velocidade de cruzeiro ou com impulso, conforme adequado, durante 15 minutos.

@@ -1,0 +1,41 @@
+### NCC.IDE.H.120 Operações VFR – instrumentos de voo e de navegação e equipamento associado
+
+a) Os helicópteros que realizam operações VFR diurnas devem estar equipados com um dispositivo de medição e indicação do seguinte:
+
+1) Direção magnética;
+
+2) Hora, em horas, minutos e segundos;
+
+3) Altitude de pressão;
+
+4) Velocidade do ar indicada; e
+
+5) Deslizamento;
+
+b) Os helicópteros que efetuam operações em condições meteorológicas de voo visual (VMC) sobre a água e sem terra à vista, ou operações VMC noturnas, ou quando a visibilidade for inferior a 1 500 m, ou em condições que não permitam manter a trajetória de voo desejada sem recurso a um ou mais instrumentos adicionais devem, além dos dispositivos referidos na alínea a), estar equipados com:
+
+1) Um dispositivo de medição e indicação do seguinte:
+
+i) Atitude,
+
+ii) Velocidade vertical, e
+
+iii) Direção estabilizada;
+
+2) Um meio que indique quando o abastecimento em energia dos instrumentos giroscópicos não é adequado; e
+
+3) Um dispositivo para prevenir o mau funcionamento dos indicadores de velocidade do ar requeridos na alínea a), ponto 4), devido a condensação ou formação de gelo;
+
+c) Sempre que a operação exija a presença de dois pilotos, os helicópteros devem dispor de instrumentos separados adicionais que indiquem o seguinte:
+
+1) Altitude de pressão;
+
+2) A velocidade do ar indicada;
+
+3) O deslizamento;
+
+4) A atitude, se aplicável;
+
+5) A velocidade vertical, se aplicável; e
+
+6) A direção estabilizada, se aplicável.

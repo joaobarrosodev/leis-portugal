@@ -1,0 +1,3 @@
+### a) Mínimos de planeamento para um aeródromo alternativo ao de descolagem
+
+O operador só deve escolher um aeródromo como aeródromo alternativo ao de descolagem se os boletins e/ou as previsões meteorológicas pertinentes indicarem que, no período compreendido entre uma hora antes e uma hora depois da hora prevista de chegada ao aeródromo, as condições meteorológicas serão iguais ou superiores aos mínimos de aterragem aplicáveis especificados na secção CAT.OP.MPA.110. Se as únicas operações de aproximação possíveis forem as aproximações de não-precisão (NPA) e/ou em circuito, o teto de nuvens deve ser tido em conta. Devem também ser tidas em conta as limitações relacionadas com as operações OEI.

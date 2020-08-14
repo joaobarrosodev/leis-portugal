@@ -1,0 +1,5 @@
+### CAT.OP.MPA.115 Técnica de voo de aproximação – aviões
+
+a) Salvo autorização em contrário da autoridade competente para uma determinada aproximação a uma pista específica, todas as aproximações devem ser efetuadas como aproximações estabilizadas;
+
+b) Aproximações de não precisão 1) No caso das aproximações de não precisão, deve ser usada a técnica da aproximação final em descida contínua (CDFA). 2) Sem prejuízo do disposto no ponto 1), podem ser usadas outras técnica de aproximação para determinadas combinações aproximação/pista com a aprovação da autoridade competente. Nesse caso, o alcance visual na pista (RVR) mínimo aplicável deve: i) ser aumentado em 200 m no caso dos aviões das categorias A e B e em 400 m no caso dos aviões das categorias C e D, ou ii) no caso dos aeródromos em que existe um interesse público em manter as operações correntes e em que não pode ser aplicada a técnica CDFA, ser estabelecido e regularmente revisto pela autoridade competente, tendo em conta a experiência do operador, o programa de formação e as qualificações da tripulação de voo.

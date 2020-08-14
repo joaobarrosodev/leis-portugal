@@ -1,0 +1,7 @@
+### ORO.AOC.135 Requisitos para o pessoal
+
+a) Nos termos da subsecção ORO.GEN.210, alínea b), o operador deve nomear as pessoas responsáveis pela gestão e supervisão das seguintes áreas: 1) Operações de voo; 2) Formação dos membros da tripulação; 3) Operações no solo; 4) Aeronavegabilidade permanente ou contrato de gestão da aeronavegabilidade permanente, em conformidade com o Regulamento (UE) n.º 1321/2014, consoante o caso.
+
+b) *Adequação e competência do pessoal* 1) O operador deve empregar pessoal suficiente para as operações planeadas no solo e em voo. 2) Todo o pessoal destacado, ou diretamente envolvido, em operações de voo e no solo deve: i) ter formação adequada, ii) demonstrar as suas capacidades no desempenho das funções que lhe foram atribuídas, e iii) ter consciência das suas responsabilidades e da relação existente entre as suas obrigações e as operações no seu todo;
+
+c) *Supervisão do pessoal* 1) O operador deve nomear um número suficiente de supervisores do pessoal, tendo em conta a sua estrutura organizacional e o número de pessoas empregadas. 2) Deve ser definidas as obrigações e responsabilidades dos supervisores e adotadas todas as medidas necessárias para garantir que estes podem cumprir as suas responsabilidades de supervisão. 3) A supervisão da tripulação e do pessoal afeto às operações deve ser levada a cabo por pessoas com a experiência adequada e as qualificações necessárias para garantir o cumprimento das normas especificadas no manual de operações.

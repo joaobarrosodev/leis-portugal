@@ -2,6 +2,8 @@
 
 1. Cada Estado-Membro deve nomear uma ou mais entidades como autoridades competentes nesse Estado-Membro, conferindo-lhes os poderes e as responsabilidades necessárias para a certificação e a supervisão das pessoas e organizações abrangidas pelo Regulamento (CE) n.º 216/2008 e pelas suas regras de execução.
 
+Os sistemas de administração e de gestão das autoridades competentes dos Estados-Membros e a Agência devem cumprir os requisitos do anexo II.
+
 2. Se um Estado-Membro designar mais do que uma entidade como autoridade competente:
 
 a) Os domínios de competência de cada autoridade devem ser claramente definidos em termos de responsabilidades e de delimitação geográfica; ou

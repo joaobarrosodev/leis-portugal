@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2012-10-25 | Regulamento (UE) n. ° 965/2012 da Comissão, de 5 de outubro de 2012 |
+| 2020-08-14 | REGULAMENTO (UE) N. o 800/2013 e mais 14 atos |
