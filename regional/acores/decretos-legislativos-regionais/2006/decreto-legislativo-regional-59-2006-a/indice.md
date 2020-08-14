@@ -95,3 +95,15 @@
 [Artigo 40.º — Norma revogatória](artigo-0040.md)
 
 [Artigo 41.º — Produção de efeitos](artigo-0041.md)
+
+[Assinatura](assinatura.md)
+
+[Anexo I — Tipologia adequada](anexo-i/anexo.md)
+
+[Anexo II — Limites máximos de área bruta por tipologia](anexo-ii/anexo.md)
+
+[Anexo III — Limite máximo de rendimento](anexo-iii/anexo.md)
+
+[Anexo IV — Determinação do apoio e respectivas majorações](anexo-iv/anexo.md)
+
+[Anexo V — Zonas e percentagens](anexo-v/anexo.md)

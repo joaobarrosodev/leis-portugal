@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-12-29 | Decreto Legislativo Regional n.º 59/2006/A |
+| 2020-08-14 | Decreto Legislativo Regional n.º 22/2020/A |
