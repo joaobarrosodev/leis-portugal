@@ -24,12 +24,16 @@ h) Aquicultura e transformação de pescado.
 
 4 - Fica o Governo Regional autorizado a conceder subsídios e outras formas de apoios a entidades públicas e privadas, singulares ou coletivas, destinados a compensar os danos causados pelo furação Lorenzo, designadamente através da redução ou isenção de taxas portuárias, bem como da contratação de seguros que cubram os riscos de transporte de bens.
 
-5 - A concessão destes auxílios fundamenta-se em motivo de interesse público e faz-se com respeito pelos princípios da publicidade, da transparência, da concorrência e da imparcialidade.
+5 - Fica o Governo Regional autorizado a conceder subsídios e outras formas de apoios a entidades públicas ou privadas, singulares ou coletivas, destinados a compensar a perda de receitas decorrentes das medidas extraordinárias tomadas por estas, designadamente a isenção do pagamento de taxas nos portos e aeroportos, com vista a combater os efeitos desfavoráveis causados na atividade económica e na vida das empresas pela pandemia da COVID-19.
 
-6 - A concessão dos auxílios previstos neste preceito é sempre precedida de resolução do Conselho do Governo Regional, na qual é fixado o limite máximo orçamental dos apoios a conceder e indicado a finalidade destes, o enquadramento orçamental da despesa inerente e, quando for o caso, a respetiva repartição plurianual, bem como o departamento do Governo Regional responsável pela sua atribuição.
+6 - A concessão destes auxílios fundamenta-se em motivo de interesse público e faz-se com respeito pelos princípios da publicidade, da transparência, da concorrência e da imparcialidade.
 
-7 - Os apoios a conceder em concreto são autorizados por despacho do membro do Governo Regional que representa o departamento referido no número anterior e objeto de contrato-programa com o beneficiário, no qual devem ser definidos os objetivos, o tipo e o valor do apoio, os direitos e as obrigações das partes, as medidas de controlo e acompanhamento, bem como o regime sancionatório em caso de incumprimento.
+7 - A concessão dos auxílios previstos neste preceito é sempre precedida de resolução do Conselho do Governo Regional, na qual é fixado o limite máximo orçamental dos apoios a conceder e indicado a finalidade destes, o enquadramento orçamental da despesa inerente e, quando for o caso, a respetiva repartição plurianual, bem como o departamento do Governo Regional responsável pela sua atribuição.
 
-8 - Todos os subsídios e formas de apoio concedidos serão objeto de publicação no Jornal Oficial da Região Autónoma dos Açores.
+8 - Os apoios a conceder em concreto são autorizados por despacho do membro do Governo Regional que representa o departamento referido no número anterior e objeto de contrato-programa com o beneficiário, no qual devem ser definidos os objetivos, o tipo e o valor do apoio, os direitos e as obrigações das partes, as medidas de controlo e acompanhamento, bem como o regime sancionatório em caso de incumprimento.
+
+9 - Todos os subsídios e formas de apoio concedidos serão objeto de publicação no Jornal Oficial da Região Autónoma dos Açores.
 
 > Nota: [Artigo 5.º, Decreto Legislativo Regional n.º 22/2020/A - Diário da República n.º 157/2020, Série I de 2020-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2020-140210524) O disposto no n.º 5 do artigo 40.º produz efeitos à data da entrada em vigor da Resolução do Conselho do Governo Regional n.º 144/2020, de 18 de maio.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Legislativo Regional n.º 22/2020/A - Diário da República n.º 157/2020, Série I de 2020-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2020-140210524), em vigor a partir de 2020-08-14

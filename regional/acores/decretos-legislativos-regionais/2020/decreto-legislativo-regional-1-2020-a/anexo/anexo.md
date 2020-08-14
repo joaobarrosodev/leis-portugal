@@ -2,13 +2,13 @@
 
 MAPA I
 
-Receita da Região Autónoma dos Açores
+Receita da Região Aotónoma dos Açores
 
 (ver documento original)
 
 MAPA II
 
-Despesas da Região especificadas segundo a classificação orgânica, por capítulo
+Despesas da Região especificadas segundo a classificação orgânica, por capítulos
 
 (ver documento original)
 
@@ -20,37 +20,7 @@ Despesas da Região especificadas segundo a classificação funcional
 
 MAPA IV
 
-Despesas da Região especificadas segundo a classificação económica
-
-(ver documento original)
-
-MAPA V
-
-Receitas globais dos fundos e serviços autónomos segundo a classificação orgânica
-
-(ver documento original)
-
-MAPA VI
-
-Receitas globais dos fundos e serviços autónomos especificados segundo a classificação económica
-
-(ver documento original)
-
-MAPA VII
-
-Despesas globais dos fundos e serviços autónomos segundo a classificação orgânica
-
-(ver documento original)
-
-MAPA VIII
-
-Despesas globais dos fundos e serviços autónomos especificados segundo a classificação económica
-
-(ver documento original)
-
-MAPA IX
-
-Despesas globais dos fundos e serviços autónomos especificados segundo a classificação funcional
+Depesas da Região especificadas segundo a classificação económica
 
 (ver documento original)
 
@@ -68,12 +38,8 @@ Despesas da Região Correspondentes a Programas
 
 (ver documento original)
 
-MAPA XII
+113476021
 
-Responsabilidades contratuais plurianuais por departamento regional
-
-(ver documento original)
-
-112884577
+> Alterado pelo/a Artigo 4.º do/a [Decreto Legislativo Regional n.º 22/2020/A - Diário da República n.º 157/2020, Série I de 2020-08-13](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/22-2020-140210524), em vigor a partir de 2020-08-14
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Legislativo Regional n.º 7/2020/A - Diário da República n.º 48/2020, Série I de 2020-03-09](https://diariodarepublica.pt/dr/detalhe/decreto-legislativo-regional/7-2020-130008908)

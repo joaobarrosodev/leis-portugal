@@ -22,6 +22,8 @@
 
 [Artigo 7.º — Admissão de pessoal](artigo-0007.md)
 
+[Artigo 7.º-A — Medidas extraordinárias na área do emprego](artigo-0007-a.md)
+
 [Artigo 8.º — Regularização de pessoal](artigo-0008.md)
 
 [Artigo 9.º — Concurso de pessoal docente](artigo-0009.md)
@@ -37,6 +39,8 @@
 [Artigo 14.º — Contratação de trabalhadores](artigo-0014.md)
 
 [Artigo 15.º — Gestão operacional das empresas públicas](artigo-0015.md)
+
+[Artigo 15.º-A — Contratos-programa](artigo-0015-a.md)
 
 ### Capítulo IV — Transferências e financiamento
 
@@ -192,7 +196,17 @@
 
 [Artigo 83.º — Residência para doentes deslocados na ilha do Faial](artigo-0083.md)
 
+[Artigo 83.º-A — Majoração extraordinária do período de férias dos trabalhadores do Serviço Regional de Saúde envolvidos no combate à doença COVID-19](artigo-0083-a.md)
+
+[Artigo 83.º-B — Prémio de desempenho aos trabalhadores do Serviço Regional de Saúde envolvidos no combate à doença COVID-19](artigo-0083-b.md)
+
 [Artigo 84.º — Norma transitória](artigo-0084.md)
+
+[Artigo 84.º-A — Âmbito orçamental e contabilístico](artigo-0084-a.md)
+
+[Artigo 84.º-B — Primeira alteração ao Decreto Legislativo Regional n.º 59/2006/A, de 29 de dezembro, que estabelece o Regime Jurídico dos Apoios Financeiros à Construção, Ampliação, Alteração e Aquisição de Habitação Própria Permanente na Região Autónoma dos Açores](artigo-0084-b.md)
+
+[Artigo 84.º-C — Regime transitório de aplicação do Decreto-Lei n.º 166/2019, de 31 de outubro](artigo-0084-c.md)
 
 [Artigo 85.º — Execução orçamental](artigo-0085.md)
 
