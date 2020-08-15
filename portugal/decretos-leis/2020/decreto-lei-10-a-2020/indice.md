@@ -34,7 +34,7 @@
 
 [Artigo 9.º — Suspensão de atividade letivas e não letivas e formativas](artigo-0009.md)
 
-[Artigo 9.º-A — Programa de Estágios Profissionais na Administração Local](artigo-0009-a.md)
+[Artigo 9.º-A — Regime de suspensão excecional do Programa de Estágios Profissionais na Administração Local](artigo-0009-a.md)
 
 [Artigo 9.º-B — Norma interpretativa](artigo-0009-b.md)
 

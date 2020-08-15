@@ -2,7 +2,7 @@
 
 1 - [Revogado.]
 
-2 - Ficam suspensas as atividades de apoio social desenvolvidas em Centro de Dia.
+2 - Ficam suspensas as atividades de apoio social desenvolvidas em centro de dia com funcionamento acoplado a outras respostas sociais, sem prejuízo da possibilidade de reinício das referidas atividades mediante avaliação das condições de reabertura, a realizar pela instituição, pelo Instituto da Segurança Social, I. P., e pela autoridade de saúde local.
 
 3 - [Revogado.]
 
@@ -14,7 +14,11 @@
 
 7 - [Revogado.]
 
+> Nota: [Artigo 6.º, Decreto-Lei n.º 58-B/2020 - Diário da República n.º 158/2020, 2º Suplemento, Série I de 2020-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-b-2020-140431113) O disposto n.º 2 do artigo 9.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na redação introduzida pelo presente decreto-lei, produz efeitos a 15 de agosto de 2020
+
 > Nota: [Artigo 6.º, Decreto-Lei n.º 20-H/2020 - Diário da República n.º 94/2020, 2º Suplemento, Série I de 2020-05-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/20-h-2020-133723695) É derrogado o disposto no n.º 1 do artigo 9.º do Decreto-Lei n.º 10-A/2020, de 13 de março, na sua redação atual, devendo as instituições científicas e de ensino superior garantir a combinação gradual e efetiva de atividades na presença de estudantes, docentes e investigadores com processos a distância, bem como de teletrabalho, designadamente destinadas a aulas e outras atividades, tais como atividades laboratoriais, realização de estágios e atividades de avaliação de estudantes, entre outras.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 58-B/2020 - Diário da República n.º 158/2020, 2º Suplemento, Série I de 2020-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-b-2020-140431113), em vigor a partir de 2020-08-15
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 39-A/2020 - Diário da República n.º 137/2020, 1º Suplemento, Série I de 2020-07-16](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-a-2020-138217278), em vigor a partir de 2020-07-17
 

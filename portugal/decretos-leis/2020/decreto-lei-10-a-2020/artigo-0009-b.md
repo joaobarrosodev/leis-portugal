@@ -10,4 +10,6 @@
 
 5 - Os procedimentos de seleção em curso e que as entidades entenderem dever continuar, mesmo que a outorga dos contratos fique adiada até à cessação da suspensão, podem seguir os seus trâmites normais até à elaboração da lista de classificação final.
 
+> Revogado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 58-B/2020 - Diário da República n.º 158/2020, 2º Suplemento, Série I de 2020-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-lei/58-b-2020-140431113), em vigor a partir de 2020-08-15
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 24-A/2020 - Diário da República n.º 105/2020, 1º Suplemento, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/decreto-lei/24-a-2020-134889277), em vigor a partir de 2020-05-30
