@@ -13,5 +13,3 @@
 6 - As autoridades públicas aceitam, para todos os efeitos legais, designadamente como guia de enterramento, cópia da mensagem de correio eletrónico e do assento de óbito anexo.
 
 7 - São arquivadas no processo de óbito cópias de todas as mensagens de correio eletrónico.
-
-> Nota: [Artigo 9.º, Decreto-Lei n.º 119-A/2021 - Diário da República n.º 246/2021, 1º Suplemento, Série I de 2021-12-22](https://diariodarepublica.pt/dr/detalhe/decreto-lei/119-a-2021-176412619) o presente artigo na sua redação atual vê a sua vigência prorrogada até ao dia 30 de junho de 2022.

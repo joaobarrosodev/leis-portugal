@@ -10,7 +10,7 @@
 
 ### Capítulo II — Julgados de paz
 
-[Artigo 3.º — Processos urgentes nos julgados de paz](artigo-0003.md)
+[Artigo 3.º — Processos nos julgados de paz](artigo-0003.md)
 
 ### Capítulo III — Registos
 
@@ -27,6 +27,8 @@
 [Artigo 9.º — Dispensa de entrega de certificado de matrícula](artigo-0009.md)
 
 [Artigo 10.º — Declaração direta de nascimento em pedidos de nacionalidade portuguesa](artigo-0010.md)
+
+[Artigo 10.º-A — Declaração de nascimento online](artigo-0010-a.md)
 
 [Artigo 11.º — Registo de óbito](artigo-0011.md)
 
@@ -45,3 +47,5 @@
 [Artigo 16.º — Produção de efeitos](artigo-0016.md)
 
 [Artigo 17.º — Entrada em vigor e vigência](artigo-0017.md)
+
+[Assinatura](assinatura.md)

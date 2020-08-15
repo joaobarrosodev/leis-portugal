@@ -23,5 +23,3 @@ Por fim, e no âmbito dos procedimentos conduzidos pelo INPI, I. P., prevê-se a
 Assim:
 
 Nos termos da alínea a) do n.º 1 do artigo 198.º da Constituição, o Governo decreta o seguinte:
-
-> Nota: [Artigo 9.º, Decreto-Lei n.º 106-A/2020 - Diário da República n.º 252/2020, 3º Suplemento, Série I de 2020-12-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/106-a-2020-152639821) É prorrogada até 31 de dezembro de 2021 a vigência do Decreto-Lei n.º 16/2020, de 15 de abril, na sua redação atual.
