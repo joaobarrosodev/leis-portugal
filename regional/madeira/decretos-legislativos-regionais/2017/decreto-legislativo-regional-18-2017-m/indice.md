@@ -405,3 +405,5 @@
 [Artigo 170.º — Norma revogatória](artigo-0170.md)
 
 [Artigo 171.º — Entrada em vigor](artigo-0171.md)
+
+[Assinatura](assinatura.md)
