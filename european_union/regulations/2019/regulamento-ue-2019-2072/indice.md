@@ -38,30 +38,194 @@
 
 [Artigo 18.º — Entrada em vigor e aplicação](artigo-0018.md)
 
-## Notas
+## ANEXO I
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc1-L_2019319PT.01000101-E0001) [JO L 317 de 23.11.2016, p. 4](http://publications.europa.eu/resource/oj/JOL_2016_317_R_TOC).
+[Definições tal como referidas no artigo 2.º, n.º 1](anexo-i/definicoes-tal-como-referidas-no-artigo-2-o-n-o-1.md)
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc2-L_2019319PT.01000101-E0002) Diretiva 2000/29/CE do Conselho, de 8 de maio de 2000, relativa às medidas de proteção contra a introdução na Comunidade de organismos prejudiciais aos vegetais e produtos vegetais e contra a sua propagação no interior da Comunidade ([JO L 169 de 10.7.2000, p. 1](http://publications.europa.eu/resource/oj/JOL_2000_169_R_TOC)).
+#### PARTE A
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc3-L_2019319PT.01000101-E0003) Regulamento (CE) n.º 690/2008 da Comissão, de 4 de julho de 2008, que reconhece zonas protegidas na Comunidade expostas a riscos fitossanitários específicos ([JO L 193 de 22.7.2008, p. 1](http://publications.europa.eu/resource/oj/JOL_2008_193_R_TOC)).
+[Lista de termos](anexo-i/lista-de-termos.md)
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc4-L_2019319PT.01000101-E0004) Diretiva 66/401/CEE do Conselho, de 14 de junho de 1966, relativa à comercialização de sementes de plantas forrageiras ([JO 125 de 11.7.1966, p. 2298](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC)).
+#### PARTE B
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc5-L_2019319PT.01000101-E0005) Diretiva 66/402/CEE do Conselho, de 14 de junho de 1966, relativa à comercialização de sementes de cereais ([JO 125 de 11.7.1966, p. 2309](http://publications.europa.eu/resource/oj/JOP_1966_125_R_TOC)).
+[Lista de diretivas e anexos](anexo-i/lista-de-diretivas-e-anexos.md)
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc6-L_2019319PT.01000101-E0006) Diretiva 68/193/CEE do Conselho, de 9 de abril de 1968, relativa à comercialização dos materiais de propagação vegetativa da vinha ([JO L 93 de 17.4.1968, p. 15](http://publications.europa.eu/resource/oj/JOL_1968_093_R_TOC)).
+[ANEXO II](anexo-ii/anexo.md)
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc7-L_2019319PT.01000101-E0007) Diretiva 98/56/CE do Conselho, de 20 de julho de 1998, relativa à comercialização de materiais de propagação de plantas ornamentais ([JO L 226 de 13.8.1998, p. 16](http://publications.europa.eu/resource/oj/JOL_1998_226_R_TOC)).
+#### PARTE A
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc8-L_2019319PT.01000101-E0008) Diretiva 2002/55/CE do Conselho, de 13 de junho de 2002, respeitante à comercialização de sementes de produtos hortícolas ([JO L 193 de 20.7.2002, p. 33](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC)).
+[PRAGAS CUJA OCORRÊNCIA NO TERRITÓRIO DA UNIÃO NÃO É CONHECIDA](anexo-ii/pragas-cuja-ocorrencia-no-territorio-da-uniao-nao-e-conhecid.md)
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc9-L_2019319PT.01000101-E0009) Diretiva 2002/56/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de batatas de semente ([JO L 193 de 20.7.2002, p. 60](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC)).
+#### PARTE B
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc10-L_2019319PT.01000101-E0010) Diretiva 2002/57/CE do Conselho, de 13 de junho de 2002, relativa à comercialização de sementes de plantas oleaginosas e de fibras ([JO L 193 de 20.7.2002, p. 74](http://publications.europa.eu/resource/oj/JOL_2002_193_R_TOC)).
+[PRAGAS CUJA OCORRÊNCIA NO TERRITÓRIO DA UNIÃO É CONHECIDA](anexo-ii/pragas-cuja-ocorrencia-no-territorio-da-uniao-e-conhecida.md)
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc11-L_2019319PT.01000101-E0011) Diretiva 2008/72/CE do Conselho, de 15 de julho de 2008, relativa à comercialização de material de propagação e plantação de produtos hortícolas, com exceção das sementes ([JO L 205 de 1.8.2008, p. 28](http://publications.europa.eu/resource/oj/JOL_2008_205_R_TOC)).
+## ANEXO III
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc12-L_2019319PT.01000101-E0012) Diretiva 2008/90/CE do Conselho, de 29 de setembro de 2008, relativa à comercialização de material de propagação de fruteiras e de fruteiras destinados à produção de frutos ([JO L 267 de 8.10.2008, p. 8](http://publications.europa.eu/resource/oj/JOL_2008_267_R_TOC)).
+[Lista de zonas protegidas e respetivas pragas de quarentena de zonas protegidas e respetivos códigos](anexo-iii/lista-de-zonas-protegidas-e-respetivas-pragas-de-quarentena.md)
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/d9915ad5-1b1b-11ea-8c1f-01aa75ed71a1.0018.03/DOC_1#ntc13-L_2019319PT.01000101-E0013) Decisão de Execução (UE) 2017/478 da Comissão, de 16 de março de 2017, que dispensa certos Estados-Membros da obrigação de aplicar a determinadas espécies as disposições das Diretivas 66/401/CEE, 66/402/CEE, 68/193/CEE, 1999/105/CE, 2002/54/CE, 2002/55/CE e 2002/57/CE do Conselho relativas à comercialização de sementes de plantas forrageiras, sementes de cereais, materiais de propagação vegetativa da vinha, materiais florestais de reprodução, sementes de beterrabas, sementes de produtos hortícolas e sementes de plantas oleaginosas e de fibras, respetivamente, e que revoga a Decisão 2010/680/UE ([JO L 73 de 18.3.2017, p. 29](http://publications.europa.eu/resource/oj/JOL_2017_073_R_TOC)).
+## ANEXO IV
+
+[Lista de pragas regulamentadas não sujeitas a quarentena (RNQP) da União e vegetais específicos para plantação, com categorias e limiares, tal como referido no artigo 5.º](anexo-iv/lista-de-pragas-regulamentadas-nao-sujeitas-a-quarentena-rnq.md)
+
+#### PARTE A
+
+[RNQP relativas a sementes de espécies forrageiras](anexo-iv/rnqp-relativas-a-sementes-de-especies-forrageiras.md)
+
+#### PARTE B
+
+[RNQP relativas a sementes de cereais](anexo-iv/rnqp-relativas-a-sementes-de-cereais.md)
+
+#### PARTE C
+
+[RNQP relativas a material de propagação da videira](anexo-iv/rnqp-relativas-a-material-de-propagacao-da-videira.md)
+
+#### PARTE D
+
+[RNQP relativas a material de propagação de plantas ornamentais e a outros vegetais para plantação destinados a fins ornamentais](anexo-iv/rnqp-relativas-a-material-de-propagacao-de-plantas-ornamenta.md)
+
+#### PARTE E
+
+[RNQP relativas a material florestal de reprodução, com exceção de sementes](anexo-iv/rnqp-relativas-a-material-florestal-de-reproducao-com-exceca.md)
+
+#### PARTE F
+
+[RNQP relativas a sementes de espécies hortícolas](anexo-iv/rnqp-relativas-a-sementes-de-especies-horticolas.md)
+
+#### PARTE G
+
+[RNQP relativas a batata-semente](anexo-iv/rnqp-relativas-a-batata-semente.md)
+
+#### PARTE H
+
+[RNQP relativas a sementes de espécies oleaginosas e fibrosas](anexo-iv/rnqp-relativas-a-sementes-de-especies-oleaginosas-e-fibrosas.md)
+
+#### PARTE I
+
+[RNQP relativas a material de propagação e de plantação de espécies hortícolas, com exceção de sementes](anexo-iv/rnqp-relativas-a-material-de-propagacao-e-de-plantacao-de-es.md)
+
+#### PARTE J
+
+[RNQP relativas a material de propagação de fruteiras e de fruteiras destinadas à produção de frutos](anexo-iv/rnqp-relativas-a-material-de-propagacao-de-fruteiras-e-de-fr.md)
+
+#### PARTE K
+
+[RNQP relativas às sementes de Solanum tuberosum L.](anexo-iv/rnqp-relativas-as-sementes-de-solanum-tuberosum-l.md)
+
+#### PARTE L
+
+[RNQP relativas a vegetais destinados à plantação de Humulus lupulus, com exceção de sementes](anexo-iv/rnqp-relativas-a-vegetais-destinados-a-plantacao-de-humulus.md)
+
+## ANEXO V
+
+[Medidas para impedir a presença de RNQP em vegetais específicos para plantação](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-vegetais-especifi.md)
+
+#### PARTE A
+
+#### Medidas para impedir a presença de RNQP em sementes de espécies forrageiras
+
+[1. Inspeção à cultura](anexo-v/1-inspecao-a-cultura.md)
+
+[2. Amostragem e testagem de sementes de espécies forrageiras](anexo-v/2-amostragem-e-testagem-de-sementes-de-especies-forrageiras.md)
+
+[3. Medidas adicionais para determinadas espécies](anexo-v/3-medidas-adicionais-para-determinadas-especies.md)
+
+#### PARTE B
+
+#### Medidas relativas a sementes de cereais
+
+[1. Inspeção à cultura](anexo-v/1-inspecao-a-cultura-2.md)
+
+[2. Amostragem e testagem de sementes de cereais](anexo-v/2-amostragem-e-testagem-de-sementes-de-cereais.md)
+
+[3. Medidas adicionais para sementes de Oryza sativa L.](anexo-v/3-medidas-adicionais-para-sementes-de-oryza-sativa-l.md)
+
+#### PARTE C
+
+[Medidas para impedir a presença de RNQP em material de propagação de plantas ornamentais e outros vegetais para plantação destinados a fins ornamentais](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-de-propa.md)
+
+#### PARTE D
+
+#### Medidas para impedir a presença de RNQP em material florestal de reprodução, com exceção de sementes
+
+[1. Inspeções visuais](anexo-v/1-inspecoes-visuais.md)
+
+[2. Requisitos por género ou espécie e categoria](anexo-v/2-requisitos-por-genero-ou-especie-e-categoria.md)
+
+#### PARTE E
+
+[Medidas para impedir a presença de RNQP em sementes de espécies hortícolas](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-espec.md)
+
+#### PARTE F
+
+[Medidas para impedir a presença de RNQP em batata-semente](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-batata-semente.md)
+
+#### PARTE G
+
+#### Medidas para impedir a presença de RNQP em sementes de espécies oleaginosas e fibrosas
+
+[1. Inspeção à cultura](anexo-v/1-inspecao-a-cultura-3.md)
+
+[2. Amostragem e testagem de sementes de espécies oleaginosas e fibrosas](anexo-v/2-amostragem-e-testagem-de-sementes-de-especies-oleaginosas.md)
+
+[3. Medidas adicionais para as sementes de espécies oleaginosas e fibrosas](anexo-v/3-medidas-adicionais-para-as-sementes-de-especies-oleaginosa.md)
+
+#### PARTE H
+
+[Medidas para impedir a presença de RNQP em material de propagação e de plantação de espécies hortícolas, com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-material-de-propa-2.md)
+
+#### PARTE I
+
+[Medidas para impedir a presença de RNQP em sementes de Solanum tuberosum L.](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-sementes-de-solan.md)
+
+#### PARTE J
+
+[Medidas para impedir a presença de RNQP em vegetais para plantação de Humulus lupulus L., com exceção de sementes](anexo-v/medidas-para-impedir-a-presenca-de-rnqp-em-vegetais-para-pla.md)
+
+## ANEXO VI
+
+[Lista de vegetais, produtos vegetais e outros objetos cuja introdução na União a partir de determinados países terceiros é proibida](anexo-vi/lista-de-vegetais-produtos-vegetais-e-outros-objetos-cuja-in.md)
+
+## ANEXO VII
+
+[Lista de vegetais, produtos vegetais e outros objetos originários de países terceiros e requisitos especiais correspondentes para a sua introdução no território da União](anexo-vii/lista-de-vegetais-produtos-vegetais-e-outros-objetos-origina.md)
+
+## ANEXO VIII
+
+[Lista de vegetais, produtos vegetais e outros objetos originários do território da União e requisitos especiais correspondentes para a sua circulação no território da União](anexo-viii/lista-de-vegetais-produtos-vegetais-e-outros-objetos-origina.md)
+
+## ANEXO IX
+
+[Lista de vegetais, produtos vegetais e outros objetos cuja introdução em determinadas zonas protegidas é proibida](anexo-ix/lista-de-vegetais-produtos-vegetais-e-outros-objetos-cuja-in.md)
+
+## ANEXO X
+
+[Lista de vegetais, produtos vegetais e outros objetos para introdução ou circulação em zonas protegidas e requisitos especiais correspondentes para as zonas protegidas](anexo-x/lista-de-vegetais-produtos-vegetais-e-outros-objetos-para-in.md)
+
+## ANEXO XI
+
+### Lista de vegetais, produtos vegetais e outros objetos sujeitos a certificados fitossanitários e aqueles para os quais não são exigidos tais certificados para a sua introdução no território da União
+
+#### PARTE A
+
+[Lista de vegetais, produtos vegetais e outros objetos, bem como dos respetivos países terceiros de origem ou de expedição, para os quais, nos termos do artigo 72.º, n.º 1, do Regulamento (UE) 2016/2031, são exigidos certificados fitossanitários para a sua introdução no território da União](anexo-xi/lista-de-vegetais-produtos-vegetais-e-outros-objetos-bem-com.md)
+
+#### PARTE B
+
+[Lista dos códigos NC dos vegetais, bem como dos respetivos países terceiros de origem ou de expedição, para os quais, nos termos do n.º 73 do Regulamento (UE) 2016/2031, são exigidos certificados fitossanitários para a sua introdução no território da União](anexo-xi/lista-dos-codigos-nc-dos-vegetais-bem-como-dos-respetivos-pa.md)
+
+#### PARTE C
+
+[Lista de vegetais, bem como dos respetivos países terceiros de origem ou de expedição, para cuja introdução no território da União não é exigido um certificado fitossanitário](anexo-xi/lista-de-vegetais-bem-como-dos-respetivos-paises-terceiros-d.md)
+
+## ANEXO XII
+
+[Lista de vegetais, produtos vegetais e outros objetos para cuja introdução numa zona protegida a partir de determinados países terceiros de origem ou de expedição é exigido um certificado fitossanitário](anexo-xii/lista-de-vegetais-produtos-vegetais-e-outros-objetos-para-cu.md)
+
+## ANEXO XIII
+
+[Lista de vegetais, produtos vegetais e outros objetos para cuja circulação no território da União é exigido um passaporte fitossanitário](anexo-xiii/lista-de-vegetais-produtos-vegetais-e-outros-objetos-para-cu.md)
+
+## ANEXO XIV
+
+[Lista de vegetais, produtos vegetais e outros objetos para cuja introdução e circulação em determinadas zonas protegidas é exigido um passaporte fitossanitário com a menção «PZ»](anexo-xiv/lista-de-vegetais-produtos-vegetais-e-outros-objetos-para-cu.md)

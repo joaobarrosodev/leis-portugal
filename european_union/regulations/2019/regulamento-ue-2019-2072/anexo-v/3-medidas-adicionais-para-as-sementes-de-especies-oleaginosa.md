@@ -1,0 +1,67 @@
+### 3. Medidas adicionais para as sementes de espécies oleaginosas e fibrosas
+
+A autoridade competente, ou o operador profissional sob a supervisão oficial da autoridade competente, deve realizar as seguintes inspeções adicionais e tomar quaisquer outras medidas de modo a assegurar o cumprimento dos requisitos relativos às respetivas RNQP e vegetais para plantação:
+
+(1) Medidas relativas às sementes de *Helianthus annuus* L. para impedir a presença de *Plasmopora halstedii*
+
+a) As sementes de *Helianthus annuus* L. são originárias de áreas reconhecidas como indemnes de *Plasmopara halstedii*;
+
+b) Não foram observados sintomas de *Plasmopara halstedii* no local de produção em, pelo menos, duas inspeções em alturas adequadas durante a estação vegetativa;
+
+c)
+
+i) o local de produção foi sujeito a, pelo menos, duas inspeções de campo em alturas adequadas para a deteção da praga durante a estação vegetativa, e
+
+ii) não mais de 5 % dos vegetais apresentaram sintomas de *Plasmopara halstedii* durante as inspeções de campo, e todos os vegetais que apresentaram sintomas de *Plasmopara halstedii* foram removidos e destruídos imediatamente após a inspeção, e
+
+iii) na inspeção final não foram encontrados vegetais com sintomas de *Plasmopara halstedii*;
+
+d)
+
+i) o local de produção foi sujeito a, pelo menos, duas inspeções de campo em alturas adequadas durante a estação vegetativa, e
+
+ii) todos os vegetais que apresentaram sintomas de *Plasmopara halstedii* foram removidos e destruídos imediatamente após a inspeção, e
+
+iii) na inspeção final, não foram encontrados vegetais com sintomas de *Plasmopara. halstedii*, e uma amostra representativa de cada lote foi testada e considerada indemne de *Plasmopara halstedii*; ou as sementes foram submetidas a um tratamento adequado que se demonstrou ser eficaz contra todas as estirpes conhecidas de *Plasmopara halstedii* (Farlow) Berlese & de Toni.
+
+(2) Medidas relativas às sementes de *Helianthus annuus* L. e *Linum usitatissimum* L. para impedir a presença de *Botrytis cinerea*
+
+a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Botrytis cinerea*;
+
+b) A tolerância estabelecida para as sementes não é excedida com base em testes laboratoriais de uma amostra representativa.
+
+(3) Medidas relativas às sementes de *Glycine max* (L.) Merryl para impedir a presença de *Diaporthe caulivora* (*Diaporthe phaseolorum* var. *caulivora*)
+
+a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Diaporthe caulivora* (*Diaporthe phaseolorum* var. *caulivora*);
+
+b) A tolerância estabelecida para as sementes não é excedida com base em testes laboratoriais de uma amostra representativa.
+
+(4) Medidas relativas às sementes de *Glycine max* (L.) Merryl para impedir a presença de *Diaporthe* var. *sojae*
+
+a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Diaporthe* var. *sojae*;
+
+b) A tolerância estabelecida para as sementes não é excedida com base em testes laboratoriais de uma amostra representativa.
+
+(5) Medidas relativas às sementes de *Linum usitatissimum* L. para impedir a presença de *Alternaria linicola*
+
+a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Alternaria linicola*;
+
+b) A tolerância estabelecida para as sementes não é excedida com base em testes laboratoriais de uma amostra representativa.
+
+(6) Medidas relativas às sementes de *Linum usitatissimum* L. para impedir a presença de *Boeremia exigua* var. *linicola*
+
+a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Boeremia exigua* var. *linicola*;
+
+b) A tolerância estabelecida para as sementes não é excedida com base num teste laboratorial de uma amostra representativa.
+
+(7) Medidas relativas às sementes de *Linum usitatissimum* L. para impedir a presença de *Colletotrichum lini*
+
+a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Colletotrichum lini*;
+
+b) A tolerância estabelecida para as sementes não é excedida com base num teste laboratorial de uma amostra representativa.
+
+(8) Medidas relativas às sementes de *Linum usitatissimum* L. para impedir a presença de *Fusarium* (género anamórfico), com exceção de *Fusarium oxysporum* f. sp. *albedinis* (Kill. & Maire) W.L. Gordon e *Fusarium circinatum* Nirenberg & O’Donnell.
+
+a) Foi aplicado o tratamento de sementes autorizado para utilização contra *Fusarium* (género anamórfico), com exceção de *Fusarium oxysporum* f. sp. *albedinis* (Kill. & Maire) W.L. Gordon e *Fusarium circinatum* Nirenberg & O’Donnell;
+
+b) A tolerância estabelecida para as sementes não é excedida com base em testes laboratoriais de uma amostra representativa.

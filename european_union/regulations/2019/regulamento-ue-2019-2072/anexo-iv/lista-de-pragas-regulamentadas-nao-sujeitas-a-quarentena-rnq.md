@@ -1,0 +1,16 @@
+### Lista de pragas regulamentadas não sujeitas a quarentena (RNQP) da União e vegetais específicos para plantação, com categorias e limiares, tal como referido no artigo 5.º
+
+| ÍNDICE |  |
+| --- | --- |
+| Parte A: | RNQP relativas a sementes de espécies forrageiras |
+| Parte B: | RNQP relativas a sementes de cereais |
+| Parte C: | RNQP relativas a material de propagação da videira |
+| Parte D: | RNQP relativas a material de propagação de plantas ornamentais e a outros vegetais para plantação destinados a fins ornamentais |
+| Parte E: | RNQP relativas a material florestal de reprodução, com exceção de sementes |
+| Parte F: | RNQP relativas a sementes de espécies hortícolas |
+| Parte G: | RNQP relativas a batata-semente |
+| Parte H: | RNQP relativas a sementes de espécies oleaginosas e fibrosas |
+| Parte I: | RNQP relativas a material de propagação e de plantação de espécies hortícolas, com exceção de sementes |
+| Parte J: | RNQP relativas a material de propagação de fruteiras e de fruteiras destinadas à produção de frutos |
+| Parte K: | RNQP relativas a sementes de *Solanum tuberosum* |
+| Parte L: | RNQP relativas a vegetais destinados à plantação de *Humulus lupulus*, com exceção de sementes |
