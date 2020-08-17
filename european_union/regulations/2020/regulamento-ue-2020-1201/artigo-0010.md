@@ -1,0 +1,9 @@
+###### Artigo 10.º — Vigilância anual da área demarcada
+
+Em toda a área demarcada, o Estado-Membro em causa deve monitorizar, nas épocas mais adequadas, a presença da praga especificada através de prospeções anuais, em conformidade com o artigo 2.º, n.^os^ 5 e 6, e tendo em conta as informações referidas na ficha de prospeção de pragas relativa à *Xylella fastidiosa* da Autoridade.
+
+Nas zonas infetadas, o Estado-Membro em causa deve proceder à amostragem e análise dos vegetais hospedeiros, incluindo os vegetais especificados que não tenham sido removidos nos termos do artigo 7.º, n.º 1. Para o efeito, e tendo em conta as orientações da Autoridade para prospeções de *Xylella fastidiosa* estatisticamente fundamentadas e baseadas no risco, a conceção da prospeção e o plano de amostragem devem ser capazes de identificar, com um grau de confiança de, pelo menos, 90%, um nível de presença de vegetais infetados de 0,5%.
+
+Nas zonas-tampão, o Estado-Membro em causa deve proceder à amostragem e análise dos vegetais hospedeiros, bem como de outros vegetais com sintomas que indiquem uma possível infeção ou de que se suspeite estarem infetados por essa praga. Para o efeito, e tendo em conta as orientações da Autoridade para prospeções de *Xylella fastidiosa* estatisticamente fundamentadas e baseadas no risco, a conceção da prospeção e o plano de amostragem devem ser capazes de identificar, com um grau de confiança de, pelo menos, 90%, um nível de presença de vegetais infetados de 1%, tendo em conta que os primeiros 400 m em redor das zonas infetadas apresentam um risco mais elevado.
+
+O Estado-Membro em causa deve também monitorizar a presença da praga especificada nos vetores situados na área demarcada, a fim de determinar o risco de propagação posterior através dos vetores e avaliar a eficácia das medidas de controlo fitossanitário aplicadas em conformidade com o artigo 8.º.

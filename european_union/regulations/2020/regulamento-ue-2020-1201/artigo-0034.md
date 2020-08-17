@@ -1,0 +1,5 @@
+###### Artigo 34.º — Campanhas de sensibilização
+
+1. Os Estados-Membros devem tornar as informações relacionadas com a ameaça que a praga especificada representa para o território da União acessíveis ao público em geral, aos viajantes, aos operadores profissionais e aos operadores de transportes internacionais. Devem tornar essas informações acessíveis ao público sob a forma de campanhas de sensibilização específicas nos respetivos sítios Web da autoridade competente ou outros sítios Web designados pela autoridade.
+
+2. Dentro das áreas demarcadas, o Estado-Membro em causa deve sensibilizar o público para a ameaça colocada pela praga especificada e as medidas adotadas para impedir a sua introdução e propagação na União. Deve assegurar que o público em geral, os viajantes e os operadores pertinentes tenham conhecimento da delimitação da área demarcada, da zona infetada e da zona-tampão. O Estado-Membro em causa deve também informar os operadores pertinentes sobre as medidas a adotar contra o vetor, tal como previsto nos artigos 8.º e 14.°.
