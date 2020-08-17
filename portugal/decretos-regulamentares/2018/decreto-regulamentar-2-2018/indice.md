@@ -141,3 +141,5 @@
 [Artigo 56.º — Norma revogatória](artigo-0056.md)
 
 [Artigo 57.º — Entrada em vigor](artigo-0057.md)
+
+[Assinatura](assinatura.md)
