@@ -40,7 +40,9 @@ d) Ano cruzeiro = ano normal de laboração referenciado pelo promotor, que não
 
 a) 2,5 % de incentivo não reembolsável, se o projeto incluir investimentos elegíveis em eficiência energética de valor igual ou superior a, pelo menos, 5 % das despesas elegíveis;
 
-b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a classificação de projetos de interesse regional (PIR), de acordo com os critérios definidos em regulamentação específica.
+b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a classificação de projetos de interesse regional (PIR), de acordo com os critérios definidos em regulamentação específica;
+
+c) 10 % de incentivo não reembolsável, para os projetos a que se refere o n.º 1 do artigo 9.º, a incidir sobre o investimento elegível que seja executado entre 1 de abril e 31 de dezembro de 2020, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de janeiro de 2021.
 
 8 - O incentivo a conceder às despesas elegíveis para os projetos a que se refere o n.º 2 do artigo 9.º reveste a forma de incentivo não reembolsável e corresponde à aplicação de uma percentagem de 50 % para a ilha de São Miguel e Terceira, de 55 % para as ilhas do Faial e Pico e de 60 % para as ilhas de Santa Maria, Graciosa, São Jorge, Flores e Corvo, sem prejuízo do disposto no artigo seguinte.
 
@@ -50,7 +52,13 @@ b) 5% de incentivo não reembolsável, no caso dos projetos que obtenham a class
 
 11 - As majorações das taxas de comparticipação de incentivo não reembolsável nos concelhos a que se refere o n.º 3 do artigo 8.º do Decreto Legislativo Regional n.º 12/2014/A, de 9 de julho, podem ser objeto de regulamentação em decreto regulamentar próprio.
 
-12 - No caso de projetos com um investimento total superior a (euro) 15.000.000,00 (quinze milhões de euros) e inferior a (euro) 50.000.000,00 (cinquenta milhões de euros) pode ser atribuído um apoio financeiro, sob a forma de incentivo não reembolsável, de 45 % dos custos elegíveis, desde que sejam criados pelo menos cinquenta postos de trabalho, os quais se devem manter afetos ao projeto de investimento por um período mínimo de cinco anos.
+12 - No caso de projetos com um investimento total superior a (euro) 15 000 000,00 (quinze milhões de euros) e inferior a (euro) 50 000 000,00 (cinquenta milhões de euros) pode ser atribuído um apoio financeiro, sob a forma de incentivo não reembolsável, de 45 % dos custos elegíveis, desde que sejam criados pelo menos 120 postos de trabalho.
+
+13 - Para os projetos do setor do turismo, a taxa referida no número anterior pode ser majorada em 10 % sobre o investimento elegível que seja executado entre 1 de abril e 31 de dezembro de 2020, devendo os pedidos de pagamento a que respeitam estas despesas ser apresentados até 31 de janeiro de 2021.
+
+> Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 19/2020/A - Diário da República n.º 158/2020, Série I de 2020-08-14](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/19-2020-140346289), em vigor a partir de 2020-08-17
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2018/A - Diário da República n.º 11/2018, Série I de 2018-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2018-114528125), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2016/A - Diário da República n.º 129/2016, Série I de 2016-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2016-74895681), em vigor a partir de 2016-07-08
 

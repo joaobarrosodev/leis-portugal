@@ -12,7 +12,7 @@ ii) Logística e outras atividades com potencial para a criação de bens e serv
 
 iii) Consultoria, programação informática e atividades de processamento de dados, domiciliação de informação e atividades relacionadas - divisão 62 e grupo 631;
 
-iv) Atividades de consultoria, científicas, técnicas e similares - divisões 71 e 72 e grupos 741 e 743;
+iv) Atividades de consultadoria, científicas, técnicas e similares - divisão 72 e grupos 741 e 743;
 
 v) Recolha, tratamento, eliminação de resíduos e valorização de materiais - divisão 38;
 
@@ -27,5 +27,7 @@ ix) Atividades dos operadores turísticos - subclasse 79120;
 x) Atividades termais - subclasse 86905.
 
 2 - Os apoios referidos na alínea b) do número anterior não abrangem os projetos de investimento relacionados com a produção primária de produtos agrícolas, enumerados no Anexo I do Tratado sobre o Funcionamento da União Europeia.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto Regulamentar Regional n.º 2/2018/A - Diário da República n.º 11/2018, Série I de 2018-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2018-114528125), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 4/2016/A - Diário da República n.º 129/2016, Série I de 2016-07-07](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/4-2016-74895681), em vigor a partir de 2016-07-08
