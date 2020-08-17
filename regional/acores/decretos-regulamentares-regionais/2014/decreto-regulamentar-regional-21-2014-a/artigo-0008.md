@@ -34,7 +34,7 @@ o) Custos associados aos pedidos de direitos de propriedade industrial, designad
 
 p) Registo inicial de domínios associados à domiciliação da aplicação em entidade externa, adesão a marketplaces e outras plataformas eletrónicas, criação e publicação de catálogos eletrónicos de produtos e serviços, bem como a inclusão e ou catalogação;
 
-q) Salário bruto antes de impostos e as contribuições obrigatórias para a segurança social, durante um período de tempo de dois anos, dos novos postos de trabalho criados com a realização do projeto de investimento, tendo o salário bruto antes de impostos por limite máximo mensal o valor correspondente, por trabalhador, a quatro vezes o salário mínimo regional, caso o posto de trabalho seja preenchido por um doutorado, a três vezes o salário mínimo regional, caso o posto de trabalho seja preenchido por um licenciado, e uma vez e meia o salário mínimo regional, caso o posto de trabalho seja preenchido por um não licenciado;
+q) (Revogada);
 
 r) Elaboração do processo de candidatura, até ao limite de (euro) 1.500,00 (mil e quinhentos euros);
 
@@ -45,5 +45,7 @@ t) Despesas relacionadas com a intervenção de engenheiros civis ou arquitetos 
 u) Despesas relacionadas com a intervenção de técnicos oficiais de contas ou revisores oficiais de contas, até ao limite de (euro) 1.500,00 (mil e quinhentos euros).
 
 v) Aquisição de marcas, franquias, desenhos ou modelos, patentes e modelos de utilidade.
+
+> Alterado pelo/a Artigo 6.º do/a [Decreto Regulamentar Regional n.º 2/2018/A - Diário da República n.º 11/2018, Série I de 2018-01-16](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/2-2018-114528125), em vigor a partir de 2018-01-01
 
 > Alterado pelo/a Artigo 1.º do/a [Decreto Regulamentar Regional n.º 6/2016/A - Diário da República n.º 133/2016, Série I de 2016-07-13](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/6-2016-74925436), em vigor a partir de 2016-07-14
