@@ -12,4 +12,6 @@
 
 [Artigo 5.º — Entrada em vigor e produção de efeitos](artigo-0005.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Escola Superior de Enfermagem do Porto](anexo/anexo.md)
