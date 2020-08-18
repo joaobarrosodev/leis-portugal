@@ -1,30 +1,40 @@
 ## Anexo — Escola Superior de Enfermagem do Porto
 
-Curso de pós-licenciatura de especialização em Enfermagem Comunitária
+Curso de pós-licenciatura de especialização em Enfermagem de Saúde Infantil e Pediátrica
 
 Caracterização
 
-1 - Instituição: Escola Superior de Enfermagem do Porto
+1 - Instituição de ensino superior: Escola Superior de Enfermagem do Porto.
 
-2 - Curso: Pós-licenciatura de especialização em Enfermagem Comunitária
+2 - Curso: pós-licenciatura de especialização em Enfermagem de Saúde Infantil e Pediátrica.
 
-3 - Diploma: Diploma de especialização em Enfermagem
+3 - Diploma: diploma de especialização em Enfermagem.
 
-4 - Área científica e predominante do curso: Enfermagem
+4 - Área científica e predominante do curso: Enfermagem.
 
-5 - Número de créditos, segundo o sistema europeu de transferência de créditos, necessário à obtenção do diploma: 60 ECTS
+5 - Número de créditos, segundo o sistema europeu de transferência de créditos, necessário à obtenção do grau ou diploma: 60 ECTS.
 
-6 - Duração normal do curso: 1 ano curricular/2 semestres
+6 - Duração normal do curso: um ano curricular/dois semestres.
 
-7 - Estrutura Curricular:
+7 - Estrutura curricular:
+
+QUADRO N.º 1
 
 (ver documento original)
 
 8 - Plano de estudos:
 
+QUADRO N.º 2
+
+1.º ano
+
 1.º semestre/2.º semestre
 
 (ver documento original)
+
+Observação. - As unidades curriculares optativas terão subjacente os interesses dos estudantes, podendo ser selecionadas de entre as áreas apresentadas no quadro n.º 2, ou de outras a aprovar pelo conselho técnico-científico.
+
+113475382
 
 > Nota: [Artigo 8.º, Portaria n.º 59/2020 - Diário da República n.º 45/2020, Série I de 2020-03-04](https://diariodarepublica.pt/dr/detalhe/portaria/59-2020-129790952) As alterações previstas na presente portaria produzem efeitos a partir do ano letivo de 2018-2019, inclusive.
 
