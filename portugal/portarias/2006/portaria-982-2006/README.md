@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2006-09-15 | Portaria n.º 982/2006 |
+| 2020-08-18 | leis-portugal (ato por identificar) |
