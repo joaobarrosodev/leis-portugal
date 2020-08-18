@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2019-12-02 | Diretiva (UE) 2019/1995 do Conselho de 21 de novembro de 2019 |
+| 2020-08-18 | DECISÃO (UE) 2020/1109 DO CONSELHO de 20 de julho de 2020 |
