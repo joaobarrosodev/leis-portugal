@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Início de funcionamento do curso](artigo-0006.md)
 
+[Artigo 7.º — Número máximo de alunos](artigo-0007.md)
+
 [Assinatura](assinatura.md)
 
 [Anexo — Escola Superior de Enfermagem do Porto](anexo/anexo.md)
