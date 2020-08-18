@@ -1,6 +1,6 @@
 ###### Artigo 11.º — Entidade responsável pela emissão das garantias de origem
 
-1 - Ficam cometidas à concessionária da Rede Nacional de Transporte de Eletricidade as competências de EEGO relativas à produção de eletricidade e de energia para aquecimento e arrefecimento a partir de fontes de energia renováveis.
+1 - Ficam cometidas à concessionária da Rede Nacional de Transporte de Eletricidade as competências de EEGO relativas à produção de eletricidade e de energia para aquecimento e arrefecimento a partir de fontes de energia renovável e à produção de gases de origem renovável e de gases de baixo teor de carbono.
 
 2 - Compete à EEGO a emissão e o acompanhamento das garantias de origem, nos termos previstos no presente decreto-lei.
 
@@ -10,7 +10,9 @@
 
 5 - A EEGO está sujeita à fiscalização da Entidade Nacional para o Setor Energético, E. P. E. (ENSE, E. P. E.), que divulga no seu sítio na Internet o relatório anual síntese das ações realizadas.
 
-6 - Nas Regiões Autónomas dos Açores e da Madeira, ficam cometidas às concessionárias EDA - Empresa de Eletricidade dos Açores, E. P., e à EEM - Empresa de Eletricidade da Madeira, S. A., respetivamente, as competências de EEGO relativas à produção de eletricidade e de energia para aquecimento e arrefecimento a partir de fontes de energia renováveis.
+6 - Nas Regiões Autónomas dos Açores e da Madeira, ficam cometidas às concessionárias EDA - Empresa de Eletricidade dos Açores, E. P., e à EEM - Empresa de Eletricidade da Madeira, S. A., respetivamente, as competências de EEGO relativas à produção de eletricidade e de energia para aquecimento e arrefecimento a partir de fontes de energia renováveis e à produção de gases de origem renovável e de gases de baixo teor de carbono.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 397.º do/a [Lei n.º 2/2020 - Diário da República n.º 64/2020, Série I de 2020-03-31](https://diariodarepublica.pt/dr/detalhe/lei/2-2020-130893436), em vigor a partir de 2020-04-01
 

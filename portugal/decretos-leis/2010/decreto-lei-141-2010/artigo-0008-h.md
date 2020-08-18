@@ -1,6 +1,6 @@
 ###### Artigo 8.º-H — Procedimentos administrativos
 
-1 - Os procedimentos de controlo prévio a aplicar à produção de eletricidade, aquecimento ou arrefecimento a partir de fontes de energia renováveis e à construção e utilização de infraestruturas de rede que lhe estejam associadas, bem como ao processo de transformação de biomassa em biocombustíveis ou outros produtos energéticos, constam de legislação complementar.
+1 - Os procedimentos de controlo prévio a aplicar à produção de eletricidade, aquecimento ou arrefecimento a partir de fontes de energia renováveis, gases de origem renovável e gases de baixo teor de carbono, à construção e utilização de infraestruturas de rede que lhes estejam associadas, bem como ao processo de transformação de biomassa em biocombustíveis ou outros produtos energéticos, constam de diplomas próprios.
 
 2 - A legislação prevista no número anterior deve ter por objetivo a simplificação dos procedimentos, os quais devem ser objetivos, proporcionados, não discriminatórios e transparentes, atendendo adequadamente às particularidades de cada uma das tecnologias energéticas renováveis.
 
@@ -13,5 +13,7 @@ b) A disponibilização de informação detalhada quanto aos referidos procedime
 c) A adoção de procedimentos administrativos mais expeditos, relativamente a projetos de menores dimensões;
 
 d) Transparência e proporcionalidade na fixação das taxas e demais custos administrativos a suportar pelos consumidores, urbanistas, arquitetos, construtores, instaladores e fornecedores de equipamento e sistemas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898), em vigor a partir de 2013-03-19

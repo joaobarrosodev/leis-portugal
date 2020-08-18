@@ -8,4 +8,10 @@ b) Estabelece as metas nacionais de utilização de energia renovável no consum
 
 c) Define os métodos de cálculo da quota de energia proveniente de fontes de energia renováveis; e
 
-d) Estabelece o mecanismo de emissão de garantias de origem para a electricidade a partir de fontes de energia renováveis.
+d) Estabelece o mecanismo de emissão de garantias de origem para a electricidade a partir de fontes de energia renováveis;
+
+e) Estabelece o mecanismo de emissão de garantias de origem para energia de aquecimento ou arrefecimento a partir de fontes de energia renováveis;
+
+f) Estabelece o mecanismo de emissão de garantias de origem para gases de baixo teor de carbono e para gases de origem renovável.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18

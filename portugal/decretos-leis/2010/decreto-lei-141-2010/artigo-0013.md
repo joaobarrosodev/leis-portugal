@@ -1,6 +1,6 @@
 ###### Artigo 13.º — Contabilidade, custos e receitas da entidade emissora de garantias de origem
 
-1 - (Revogado.)
+1 - Os registos contabilísticos respeitantes à atividade de emissão das garantias de origem são individualizados e separados daqueles relativos a outras atividades.
 
 2 - São custos da EEGO os encargos de capital, financeiros, de pessoal e de serviços de terceiros referentes:
 
@@ -8,15 +8,17 @@ a) À instalação e gestão do sistema de emissão de garantias de origem;
 
 b) À realização de ações de auditoria e monitorização das instalações de produção de energia renovável, assim como dos equipamentos de medição de energia;
 
-c) A outros custos, desde que aceites pela ERSE.
+c) A outros custos desde que aceites pela ENSE, E. P. E.
 
 3 - São receitas da EEGO os valores cobrados pelos serviços prestados, de montante a fixar em portaria do membro do Governo responsável pela área da energia, e relativos a:
 
-a) Pedidos de emissão de garantia de origem;
+a) Pedidos de emissão, transferência e cancelamento de garantias de origem;
 
 b) Ações de fiscalização realizadas a instalações de produção de energia renovável pela EEGO.
 
 4 - O orçamento e o relatório e contas, na parte relativa à atividade da EEGO, são comunicados à ERSE, que se pronuncia no prazo de 30 dias e comunica à ENSE, E. P. E.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 238.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 

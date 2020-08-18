@@ -64,6 +64,10 @@
 
 [Artigo 9.º-A — Garantia de origem da produção de energia de aquecimento e arrefecimento a partir de fontes renováveis](artigo-0009-a.md)
 
+[Artigo 9.º-B — Garantia de origem da produção de gases de baixo teor de carbono](artigo-0009-b.md)
+
+[Artigo 9.º-C — Garantia de origem da produção de gases de origem renovável](artigo-0009-c.md)
+
 [Artigo 10.º — Forma e emissão das garantias de origem](artigo-0010.md)
 
 [Artigo 11.º — Entidade responsável pela emissão das garantias de origem](artigo-0011.md)
@@ -74,9 +78,25 @@
 
 [Artigo 14.º — Obrigações dos produtores](artigo-0014.md)
 
-### Capítulo VI — Disposição final
+### Capítulo VI — Fiscalização e regime sancionatório
+
+> Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 39/2013 - Diário da República n.º 54/2013, Série I de 2013-03-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/39-2013-259898)
+
+[Artigo 14.º-A — Fiscalização](artigo-0014-a.md)
+
+[Artigo 14.º-B — Contraordenações](artigo-0014-b.md)
+
+[Artigo 14.º-C — Sanções acessórias](artigo-0014-c.md)
+
+[Artigo 14.º-D — Instrução de decisão e produto das coimas](artigo-0014-d.md)
+
+### Capítulo VII — Disposições finais
+
+> Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 60/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/60-2020-140431104), em vigor a partir de 2020-08-18
+
+[Artigo 14.º-E — Aplicação às Regiões Autónomas](artigo-0014-e.md)
 
 [Artigo 15.º — Entrada em funcionamento da EEGO](artigo-0015.md)
 
