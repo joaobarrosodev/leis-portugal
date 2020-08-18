@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2017-12-29 | leis-portugal (ato por identificar) |
+| 2020-08-18 | DECISÃO (UE) 2020/1109 DO CONSELHO de 20 de julho de 2020 |

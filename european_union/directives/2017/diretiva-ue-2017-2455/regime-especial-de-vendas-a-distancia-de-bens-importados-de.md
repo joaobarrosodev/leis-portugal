@@ -22,13 +22,15 @@ e) Se o intermediário tiver a sede da sua atividade económica fora da Comunida
 
 4) “Estado-Membro de consumo”, o Estado-Membro onde acaba a expedição ou o transporte dos bens para o cliente.
 
-1. Os Estados-Membros autorizam os seguintes sujeitos passivos que efetuem vendas à distância de bens importados de territórios terceiros ou de países terceiros a utilizar o presente regime especial:
+1.
+
+Os Estados-Membros autorizam os seguintes sujeitos passivos que efetuem vendas à distância de bens importados de territórios terceiros ou de países terceiros a utilizar o presente regime especial:
 
 a) Os sujeitos passivos estabelecidos na Comunidade que efetuem vendas à distância de bens importados de territórios terceiros ou de países terceiros;
 
 b) Os sujeitos passivos, independentemente de estarem ou não estabelecidos na Comunidade, que efetuem vendas à distância de bens importados de territórios terceiros ou de países terceiros e que sejam representados por um intermediário estabelecido na Comunidade;
 
-c) Os sujeitos passivos estabelecidos num país terceiro com o qual a União tenha celebrado um acordo de assistência mútua de alcance análogo ao da Diretiva 2010/24/UE do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/b5b73622-8ec7-4d09-b9f1-722c645917ba.0015.02/DOC_3#E0002)) e do Regulamento (UE) n.º 904/2010 e que efetue vendas à distância de bens provenientes desse país terceiro.
+c) Os sujeitos passivos estabelecidos num país terceiro com o qual a União tenha celebrado um acordo de assistência mútua de alcance análogo ao da Diretiva 2010/24/UE do Conselho ([^*2^](http://publications.europa.eu/resource/cellar/c1cb5dc7-d813-11ea-adf7-01aa75ed71a1.0019.03/DOC_2#E0002)) e do Regulamento (UE) n.º 904/2010 e que efetue vendas à distância de bens provenientes desse país terceiro.
 
 Esses sujeitos passivos aplicam o presente regime especial a todas as suas vendas à distância de bens importados de territórios terceiros ou de países terceiros.
 
@@ -40,7 +42,9 @@ Para as vendas à distância de bens importados de territórios terceiros ou de 
 
 O sujeito passivo que utilize o presente regime especial ou um intermediário agindo por sua conta deve comunicar ao Estado-Membro de identificação a data em que inicia ou cessa a sua atividade ao abrigo do presente regime especial ou a altera de modo a deixar de satisfazer as condições necessárias para utilizar o presente regime especial. Essa informação deve ser comunicada por via eletrónica.
 
-1. O sujeito passivo que não recorra a um intermediário deve fornecer ao Estado-Membro de identificação, antes de começar a utilizar o presente regime especial, os seguintes elementos de identificação:
+1.
+
+O sujeito passivo que não recorra a um intermediário deve fornecer ao Estado-Membro de identificação, antes de começar a utilizar o presente regime especial, os seguintes elementos de identificação:
 
 a) Nome;
 
@@ -50,7 +54,9 @@ c) Endereço eletrónico e sítios Web;
 
 d) Número de identificação IVA ou número de identificação fiscal nacional.
 
-2. O intermediário deve fornecer ao Estado-Membro de identificação, antes de começar a utilizar o presente regime especial por conta de um sujeito passivo, os seguintes elementos de identificação:
+2.
+
+O intermediário deve fornecer ao Estado-Membro de identificação, antes de começar a utilizar o presente regime especial por conta de um sujeito passivo, os seguintes elementos de identificação:
 
 a) Nome;
 
@@ -60,7 +66,9 @@ c) Endereço eletrónico;
 
 d) Número de identificação IVA.
 
-3. O intermediário deve fornecer ao Estado-Membro de identificação, no que respeita a cada sujeito passivo que represente e antes de esse sujeito passivo começar a utilizar o presente regime especial, os seguintes elementos de identificação:
+3.
+
+O intermediário deve fornecer ao Estado-Membro de identificação, no que respeita a cada sujeito passivo que represente e antes de esse sujeito passivo começar a utilizar o presente regime especial, os seguintes elementos de identificação:
 
 a) Nome;
 
@@ -82,7 +90,9 @@ e) O seu número individual de identificação atribuído de acordo com o artigo
 
 4. O número de identificação IVA atribuído nos termos dos n.^os^ 1, 2 e 3 é exclusivamente utilizado para efeitos do presente regime especial.
 
-1. O Estado-Membro de identificação deve cancelar do registo de identificação o sujeito passivo que não recorra a um intermediário nos seguintes casos:
+1.
+
+O Estado-Membro de identificação deve cancelar do registo de identificação o sujeito passivo que não recorra a um intermediário nos seguintes casos:
 
 a) Se o sujeito passivo comunicar ao Estado-Membro de identificação que deixou de efetuar vendas à distância de bens importados de territórios terceiros ou de países terceiros;
 
@@ -92,7 +102,9 @@ c) Se o sujeito passivo tiver deixado de satisfazer as condições necessárias 
 
 d) Se o sujeito passivo persistir no incumprimento das regras relativas ao presente regime especial.
 
-2. O Estado-Membro de identificação deve cancelar do registo de identificação o intermediário nos seguintes casos:
+2.
+
+O Estado-Membro de identificação deve cancelar do registo de identificação o intermediário nos seguintes casos:
 
 a) Se, durante um período de dois trimestres civis consecutivos, não tiver agido na qualidade de intermediário por conta de um sujeito passivo que utilize o presente regime especial;
 
@@ -100,7 +112,9 @@ b) Se tiver deixado de satisfazer as condições necessárias para poder agir co
 
 c) Se o intermediário persistir no incumprimento das regras relativas ao presente regime especial.
 
-3. O Estado-Membro de identificação deve cancelar do registo de identificação o sujeito passivo representado por um intermediário nos seguintes casos:
+3.
+
+O Estado-Membro de identificação deve cancelar do registo de identificação o sujeito passivo representado por um intermediário nos seguintes casos:
 
 a) Se o intermediário comunicar ao Estado-Membro de identificação que o sujeito passivo deixou de efetuar vendas à distância de bens importados de territórios terceiros ou de países terceiros;
 
