@@ -1,23 +1,9 @@
 ###### Artigo 4.º — Presidente
 
-1 - Sem prejuízo das competências que lhe sejam conferidas por lei ou que nele sejam delegadas ou subdelegadas, compete ao presidente da CCDR:
+1 - Excecionalmente, e em derrogação do disposto no artigo 3.º-F e no artigo 3.º-I do Decreto-Lei n.º 228/2012, de 25 de outubro, no ano de 2020, o ato eleitoral realiza-se durante o mês de outubro, com um mandato de cinco anos.
 
-a) Exercer as funções de gestão do programa operacional regional, nomeadamente superintendendo a respetiva estrutura de apoio técnico, nos termos da lei;
+2 - As comissões de serviço dos presidentes e dos vice-presidentes das CCDR que se encontrem em funções cessam com a tomada de posse dos novos titulares.
 
-b) Participar nos órgãos e mecanismos de governação da política de coesão e outras políticas da União Europeia, nos termos da lei;
-
-c) Presidir ao conselho de coordenação intersectorial.
-
-2 - Compete, ainda, ao presidente da CCDR Norte no âmbito das atribuições previstas no n.º 3 do artigo 2.º:
-
-a) Promover a articulação e coordenação entre as entidades envolvidas nos diversos domínios de ação relativos à «Paisagem Cultural Evolutiva e Viva do Alto Douro Vinhateiro», no sentido de assegurar a coerência, complementaridade e eficiência das intervenções;
-
-b) Assegurar a articulação com a Comissão Nacional da UNESCO relativamente à «Paisagem Cultural Evolutiva e Viva do Alto Douro Vinhateiro»;
-
-c) Promover a audição e consulta de entidades envolvidas nos diversos domínios de ação;
-
-d) Apresentar propostas de planos de ação, relatórios da execução e avaliação das ações desenvolvidas.
-
-3 - Os vice-presidentes exercem as competências que lhe sejam delegadas ou subdelegadas pelo presidente, devendo este identificar a quem compete substituí-lo nas suas faltas e impedimentos.
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 37/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/lei/37-2020-140431101), em vigor a partir de 2020-08-18
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 68/2014 - Diário da República n.º 88/2014, Série I de 2014-05-08](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-2014-25343749), em vigor a partir de 2014-05-13
