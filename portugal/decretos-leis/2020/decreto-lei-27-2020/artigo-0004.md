@@ -1,3 +1,7 @@
 ###### Artigo 4.º — Disposição transitória
 
-Com a tomada de posse dos novos titulares cessam as comissões de serviço dos presidentes e dos vice-presidentes das CCDR que se encontrem em funções a essa data.
+1 - Excecionalmente, e em derrogação do disposto no artigo 3.º-F e no artigo 3.º-I do Decreto-Lei n.º 228/2012, de 25 de outubro, no ano de 2020, o ato eleitoral realiza-se durante o mês de outubro, com um mandato de cinco anos.
+
+2 - As comissões de serviço dos presidentes e dos vice-presidentes das CCDR que se encontrem em funções cessam com a tomada de posse dos novos titulares.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 37/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/lei/37-2020-140431101), em vigor a partir de 2020-08-18
