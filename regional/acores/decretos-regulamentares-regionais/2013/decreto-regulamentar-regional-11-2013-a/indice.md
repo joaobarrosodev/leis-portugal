@@ -14,6 +14,8 @@
 
 [Artigo 6.º — Vigência](artigo-0006.md)
 
+[MAPA I — (a que se refere o artigo 1.º)](mapa-i/anexo.md)
+
 [Assinatura](assinatura.md)
 
 ## Anexo I — Orgânica da Secretaria Regional dos Recursos Naturais
@@ -242,7 +244,11 @@
 
 ### Capítulo IV — Disposições Transitórias Especiais
 
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 20/2020/A - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2020-140431107), em vigor a partir de 2020-08-18
+
 #### Secção I — Carreira de Guarda-Florestal
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 20/2020/A - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2020-140431107), em vigor a partir de 2020-08-18
 
 [Artigo 86.º — Regime jurídico aplicável](anexo-i/artigo-0086.md)
 
@@ -261,3 +267,33 @@
 [Artigo 93.º — Cartões de identificação](anexo-i/artigo-0093.md)
 
 [Anexo II — Quadro do pessoal dirigente, de direção específica e de chefia das unidades orgânicas da Secretaria Regional dos Recursos Naturais](anexo-ii/anexo.md)
+
+## Anexo III — Regime Jurídico da Carreira de Guarda-Florestal da Região Autónoma dos Açores
+
+[Artigo 1.º — Objeto e âmbito de aplicação](anexo-iii/artigo-0001.md)
+
+[Artigo 2.º — Recrutamento, integração e acesso na carreira](anexo-iii/artigo-0002.md)
+
+[Artigo 3.º — Cursos de formação específicos](anexo-iii/artigo-0003.md)
+
+[Artigo 4.º — Natureza do vínculo](anexo-iii/artigo-0004.md)
+
+[Artigo 5.º — Competências](anexo-iii/artigo-0005.md)
+
+[Artigo 6.º — Duração do trabalho](anexo-iii/artigo-0006.md)
+
+[Artigo 7.º — Regime disciplinar](anexo-iii/artigo-0007.md)
+
+[Artigo 8.º — Deveres e direitos](anexo-iii/artigo-0008.md)
+
+[Artigo 9.º — Incompatibilidades, impedimentos e acumulação de funções](anexo-iii/artigo-0009.md)
+
+[Artigo 10.º — Remuneração](anexo-iii/artigo-0010.md)
+
+[Artigo 11.º — Ajudas de custo](anexo-iii/artigo-0011.md)
+
+[Artigo 12.º — Férias](anexo-iii/artigo-0012.md)
+
+[Artigo 13.º — Reposicionamento remuneratório](anexo-iii/artigo-0013.md)
+
+[Artigo 14.º — Transições](anexo-iii/artigo-0014.md)

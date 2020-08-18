@@ -11,3 +11,5 @@ c) Efetuar e orientar os trabalhos de campo inerentes à exploração florestal,
 d) Acompanhar os trabalhos de construção e conservação de caminhos florestais e outras infraestruturas;
 
 e) Acompanhar os trabalhos de recuperação de pastagens, sua manutenção e tratamento.
+
+> Revogado pelo/a Artigo 3.º do/a [Decreto Regulamentar Regional n.º 20/2020/A - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-regulamentar-regional/20-2020-140431107), em vigor a partir de 2020-08-18
