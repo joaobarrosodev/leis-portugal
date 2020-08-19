@@ -14,4 +14,6 @@
 
 [Artigo 6.º — Vigência](artigo-0006.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
