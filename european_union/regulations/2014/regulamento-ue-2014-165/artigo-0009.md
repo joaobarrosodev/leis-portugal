@@ -2,9 +2,9 @@
 
 1. A fim de facilitar a realização de controlos de estrada seletivos pelas autoridades responsáveis, os tacógrafos instalados em veículos matriculados pela primeira vez 36 meses após a entrada em vigor das disposições pormenorizadas a que se refere o artigo 11.º devem poder comunicar com as referidas autoridades com o veículo em movimento.
 
-2. Quinze anos depois de os veículos matriculados pela primeira vez deverem estar obrigatoriamente equipados com um tacógrafo com base no disposto no presente artigo e nos artigos 8.º e 10.º, os Estados-Membros devem dotar adequadamente as suas autoridades de controlo do equipamento de deteção rápida à distância necessário para permitir a comunicação de dados a que se refere o presente artigo, tendo em conta os respetivos requisitos específicos de execução e estratégias. Até lá, os Estados-Membros podem decidir se dotam as suas autoridades de controlo de tal equipamento de deteção rápida à distância necessário.
+2. Três anos após a data de entrada em vigor das disposições pormenorizadas a que se refere o artigo 11.º, segundo parágrafo, os Estados-Membros dotam adequadamente as suas autoridades de controlo do equipamento de deteção rápida à distância necessário para permitir a comunicação de dados a que se refere o presente artigo, tendo em conta os respetivos requisitos e estratégias específicos de execução. Até esse momento, os Estados-Membros podem decidir se fornecem às suas autoridades de controlo esse equipamento de deteção rápida à distância.
 
-3. A comunicação a que se refere o n.º 1 só será estabelecida com o tacógrafo quando tal for solicitado pelo equipamento das autoridades responsáveis pelo controlo. Serão tomadas as medidas de segurança necessárias para garantir a integridade dos dados e a autenticação do equipamento de registo e de controlo. Só as autoridades responsáveis pelo controlo autorizadas a controlar as infrações ao Regulamento (CE) n.º 561/2006 e ao presente regulamento e as oficinas terão acesso aos dados comunicados, na medida em que for necessário para verificar o correto funcionamento do tacógrafo.
+3. A comunicação a que se refere o n.º 1 só será estabelecida com o tacógrafo quando tal for solicitado pelo equipamento das autoridades responsáveis pelo controlo. São tomadas as medidas de segurança necessárias para garantir a integridade dos dados e a autenticação do equipamento de registo e de controlo. Só as autoridades responsáveis pelo controlo, autorizadas a controlar as infrações aos atos jurídicos da União a que se refere o artigo 7.º, n.º 1, e ao presente regulamento e as oficinas têm acesso aos dados comunicados, na medida em que tal seja necessário para verificar o correto funcionamento do tacógrafo.
 
 4. Durante a comunicação, apenas são trocados os dados estritamente necessários para a realização de controlos de estrada seletivos a veículos com tacógrafos eventualmente manipulados ou indevidamente utilizados. Os referidos dados incidem sobre os seguintes incidentes ou dados registados pelos tacógrafos:
 
@@ -28,7 +28,9 @@
 
 — número de matrícula do veículo,
 
-— velocidade registada pelo tacógrafo.
+— velocidade registada pelo tacógrafo,
+
+— superação do tempo de condução máximo.
 
 5. Os dados trocados apenas são utilizados para fins de verificar o cumprimento do presente regulamento. Não serão transmitidos a entidades que não sejam as autoridades responsáveis pelo controlo dos períodos de condução e de repouso e os órgãos judiciais, no âmbito de um processo judicial pendente.
 

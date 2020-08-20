@@ -12,7 +12,7 @@ O certificado de interoperabilidade é emitido por um laboratório único, sob a
 
 4. No que respeita ao tacógrafo, aos respetivos componentes e ao cartão tacográfico:
 
-a) O certificado de segurança atesta o cumprimento dos seguintes elementos pela unidade-veículo, cartões tacográficos, sensor de movimentos e ligação ao recetor GNSS se o GNSS não estiver integrado nas unidades-veículo: i) cumprimento dos requisitos de segurança, ii) cumprimento das seguintes funções de segurança: identificação e autenticação, autorização, confidencialidade, responsabilização, integridade, auditoria, exatidão e fiabilidade do serviço;
+a) O certificado de segurança atesta o cumprimento dos seguintes elementos pela unidade-veículo, cartões tacográficos, sensor de movimentos e ligação ao recetor GNSS se o GNSS não estiver integrado nas unidades-veículo:
 
 i) cumprimento dos requisitos de segurança,
 

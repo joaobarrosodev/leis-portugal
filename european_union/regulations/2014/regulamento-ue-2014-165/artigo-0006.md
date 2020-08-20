@@ -8,7 +8,7 @@ a) O tempo;
 
 b) O modo de funcionamento;
 
-c) A atividade do condutor: — se a sua atividade atual for a condução, o seu tempo de condução contínua atual e o seu tempo acumulado de pausas atual, — se a sua atividade atual for a disponibilidade/outros trabalhos/descanso ou pausa, a duração atual desta atividade (desde que foi selecionada) e o seu tempo acumulado de pausas atual;
+c) A atividade do condutor:
 
 — se a sua atividade atual for a condução, o seu tempo de condução contínua atual e o seu tempo acumulado de pausas atual,
 

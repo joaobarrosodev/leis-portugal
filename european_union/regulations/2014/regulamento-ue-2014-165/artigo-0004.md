@@ -12,6 +12,8 @@
 
 — permitir a verificação eficaz do respeito do presente regulamento e de outra legislação aplicável;
 
+— possuir uma capacidade de memória suficiente para armazenar todos os dados exigidos pelo presente regulamento;
+
 — ser de fácil utilização.
 
 3. Os tacógrafos digitais devem registar os seguintes dados:

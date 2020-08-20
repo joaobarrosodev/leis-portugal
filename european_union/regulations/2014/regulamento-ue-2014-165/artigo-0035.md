@@ -4,7 +4,7 @@
 
 2. Se o cartão de condutor estiver danificado, funcionar mal, se tiver extraviado ou tiver sido roubado, os condutores:
 
-a) Imprimem, no início do seu percurso, os dados relativos ao veículo que conduz e indicam nessa impressão: i) os dados que permitem a sua identificação (nome, número do cartão de condutor ou da carta de condução), incluindo a sua assinatura, ii) os períodos referidos no artigo 34.º, n.º 5, alínea b), subalíneas ii), iii) e iv);
+a) Imprimem, no início do seu percurso, os dados relativos ao veículo que conduz e indicam nessa impressão:
 
 i) os dados que permitem a sua identificação (nome, número do cartão de condutor ou da carta de condução), incluindo a sua assinatura,
 

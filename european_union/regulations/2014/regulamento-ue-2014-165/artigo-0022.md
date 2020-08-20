@@ -16,6 +16,22 @@ O selo apenas deve ser retirado ou quebrado:
 
 — para efeitos de reparação ou modificação do veículo que afetem o selo. Nesse caso, deve ser conservado a bordo do veículo uma declaração escrita que mencione a data e a hora em que o selo foi quebrado, bem como os motivos para a retirada do selo. A Comissão deverá desenvolver um formulário para a declaração escrita através de atos de execução.
 
-Em todo o caso, os selos devem ser repostos sem demora por um instalador ou oficina aprovados e o mais tardar no prazo de sete dias a contar da sua retirada.
+Os selos retirados ou quebrados são substituídos sem demora injustificada por um instalador ou oficina aprovados e no máximo no prazo de sete dias a contar da sua retirada ou quebra. Se os selos tiverem sido retirados ou quebrados para efeitos de controlo, podem ser substituídos, sem demora injustificada, por um agente de controlo com um equipamento para selagem e com uma marca especial única.
 
-Antes de repor os selos, deve ser efetuado o controlo e a calibração do tacógrafo por uma oficina aprovada.
+Se um agente de controlo retirar um selo, o cartão de controlo é inserido no tacógrafo a partir do momento em que o selo é retirado até que a inspeção tenha terminado, inclusive se for colocado um novo selo. O agente de controlo emite uma declaração escrita incluindo, pelo menos, as seguintes informações:
+
+— número de identificação do veículo,
+
+— nome do agente,
+
+— autoridade de controlo e Estado-Membro,
+
+— número do cartão de controlo,
+
+— número do selo retirado,
+
+— data e hora da retirada do selo,
+
+— número do novo selo, se o agente de controlo o tiver colocado.
+
+Antes da substituição do selo, uma oficina aprovada procede ao controlo e calibragem do tacógrafo, exceto se o selo tiver sido retirado ou quebrado para efeitos de controlo e tiver sido substituído por um agente de controlo.

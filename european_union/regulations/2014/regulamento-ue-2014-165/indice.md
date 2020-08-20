@@ -130,36 +130,116 @@
 
 [Artigo 48.º — Entrada em vigor](artigo-0048.md)
 
+## ANEXO I
+
+### CONDIÇÕES DE CONSTRUÇÃO, ENSAIO, INSTALAÇÃO E CONTROLO DE TACÓGRAFOS ANALÓGICOS
+
+[I. DEFINIÇÕES](anexo-i/i-definicoes.md)
+
+[II. CARACTERÍSTICAS GERAIS E FUNÇÕES DO APARELHO DE CONTROLO](anexo-i/ii-caracteristicas-gerais-e-funcoes-do-aparelho-de-controlo.md)
+
+### III. REQUISITOS DE CONSTRUÇÃO DO APARELHO DE CONTROLO
+
+[a) Generalidades](anexo-i/a-generalidades.md)
+
+[3. Materiais](anexo-i/3-materiais.md)
+
+[4. Medição da distância percorrida](anexo-i/4-medicao-da-distancia-percorrida.md)
+
+[5. Medição da velocidade](anexo-i/5-medicao-da-velocidade.md)
+
+[6. Medição do tempo (relógio)](anexo-i/6-medicao-do-tempo-relogio.md)
+
+[7. Iluminação e proteção](anexo-i/7-iluminacao-e-protecao.md)
+
+### b) Dispositivos indicadores
+
+[1. Indicador da distância percorrida (contador totalizador)](anexo-i/1-indicador-da-distancia-percorrida-contador-totalizador.md)
+
+[2. Indicador da velocidade (velocímetro)](anexo-i/2-indicador-da-velocidade-velocimetro.md)
+
+[3. Indicador de tempo (relógio)](anexo-i/3-indicador-de-tempo-relogio.md)
+
+### c) Dispositivos registadores
+
+[1. Generalidades](anexo-i/1-generalidades.md)
+
+[2. Registo da distância percorrida](anexo-i/2-registo-da-distancia-percorrida.md)
+
+[3. Registo da velocidade](anexo-i/3-registo-da-velocidade.md)
+
+[4. Registo dos grupos de tempo](anexo-i/4-registo-dos-grupos-de-tempo.md)
+
+[d) Dispositivo de fecho](anexo-i/d-dispositivo-de-fecho.md)
+
+[e) Inscrições](anexo-i/e-inscricoes.md)
+
+[f) Erros máximos tolerados (dispositivos indicadores e registadores)](anexo-i/f-erros-maximos-tolerados-dispositivos-indicadores-e-regista.md)
+
+### IV. FOLHAS DE REGISTO
+
+[a) Generalidades](anexo-i/a-generalidades-2.md)
+
+[b) Zonas de registo e respetivas graduações](anexo-i/b-zonas-de-registo-e-respetivas-graduacoes.md)
+
+[c) Indicações impressas nas folhas de registo](anexo-i/c-indicacoes-impressas-nas-folhas-de-registo.md)
+
+[d) Espaço livre para as inscrições manuscritas](anexo-i/d-espaco-livre-para-as-inscricoes-manuscritas.md)
+
+[V. INSTALAÇÃO DO APARELHO DE CONTROLO](anexo-i/v-instalacao-do-aparelho-de-controlo.md)
+
+[VI. VERIFICAÇÕES E CONTROLOS](anexo-i/vi-verificacoes-e-controlos.md)
+
+[1. Certificação dos instrumentos novos ou reparados](anexo-i/1-certificacao-dos-instrumentos-novos-ou-reparados.md)
+
+[2. Instalação](anexo-i/2-instalacao.md)
+
+[3. Controlos periódicos](anexo-i/3-controlos-periodicos.md)
+
+[4. Determinação dos erros](anexo-i/4-determinacao-dos-erros.md)
+
+## ANEXO II
+
+### MARCA E CERTIFICADO DE HOMOLOGAÇÃO
+
+[I. MARCA DE HOMOLOGAÇÃO](anexo-ii/i-marca-de-homologacao.md)
+
+[II. CERTIFICADO DE HOMOLOGAÇÃO PARA TACÓGRAFOS ANALÓGICOS](anexo-ii/ii-certificado-de-homologacao-para-tacografos-analogicos.md)
+
+[III. CERTIFICADO DE HOMOLOGAÇÃO PARA TACÓGRAFOS DIGITAIS](anexo-ii/iii-certificado-de-homologacao-para-tacografos-digitais.md)
+
 ## Notas
 
-> [(^1^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc1-L_2014060PT.01000101-E0001) [JO C 43 de 15.2.2012, p. 79](http://publications.europa.eu/resource/oj/JOC_2012_043_R_TOC).
+> ([^1^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0001)) Regulamento (CE) n.º 1071/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece regras comuns no que se refere aos requisitos para o exercício da atividade de transportador rodoviário e que revoga a Diretiva 96/26/CE do Conselho (JO L 300 de 14.11.2009, p. 51).
 
-> [(^2^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc2-L_2014060PT.01000101-E0002) Posição do Parlamento Europeu de 3 de julho de 2012 ([JO C 349 E de 29.11.2013, p. 105](http://publications.europa.eu/resource/oj/JOC_2013_349_E_TOC)) e posição do Conselho em primeira leitura de 15 de novembro de 2013 ([JO C 360 de 10.12.2013, p. 66](http://publications.europa.eu/resource/oj/JOC_2013_360_R_TOC)). Posição do Parlamento Europeu de 15 de janeiro de 2014 (ainda não publicada no Jornal Oficial).
+> ([^2^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0002)) Regulamento (CE) n.º 1072/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece regras comuns para o acesso ao mercado do transporte internacional rodoviário de mercadorias (JO L 300 de 14.11.2009, p. 72).
 
-> [(^3^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc3-L_2014060PT.01000101-E0003) Regulamento (CEE) n.º 3821/85 do Conselho, de 20 de dezembro de 1985, relativo à introdução de um aparelho de controlo no domínio dos transportes rodoviários ([JO L 370 de 31.12.1985, p. 8](http://publications.europa.eu/resource/oj/JOL_1985_370_R_TOC)).
+> ([^3^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0003)) Regulamento (CE) n.º 1073/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece regras comuns para o acesso ao mercado internacional dos serviços de transporte em autocarro e que altera o Regulamento (CE) n.º 561/2006 (JO L 300 de 14.11.2009, p. 88).
 
-> [(^4^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc4-L_2014060PT.01000101-E0004) Regulamento (CE) n.º 561/2006 do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativo à harmonização de determinadas disposições em matéria social no domínio dos transportes rodoviários, que altera os Regulamentos (CEE) n.º 3821/85 e (CE) n.º 2135/98 do Conselho e revoga o Regulamento (CEE) n.º 3820/85 do Conselho ([JO L 102 de 11.4.2006, p. 1](http://publications.europa.eu/resource/oj/JOL_2006_102_R_TOC)).
+> ([^4^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0004)) Diretiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem atividades móveis de transporte rodoviário (JO L 80 de 23.3.2002, p. 35).
 
-> [(^5^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc5-L_2014060PT.01000101-E0005) [1994] Col. I-2497.
+> ([^5^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0005)) Diretiva 92/6/CEE do Conselho, de 10 de Fevereiro de 1992, relativa à instalação de utilização de dispositivos de limitação de velocidade para certas categorias de veículos a motor na Comunidade (JO L 57 de 2.3.1992, p. 27).
 
-> [(^6^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc6-L_2014060PT.01000101-E0006) Diretiva 2006/22/CE do Parlamento Europeu e do Conselho, de 15 de março de 2006, relativa a exigências mínimas no que respeita à execução dos Regulamentos (CEE) n.º 3820/85 e (CEE) n.º 3821/85 do Conselho, quanto às disposições sociais no domínio das atividades de transporte rodoviário e que revoga a Diretiva 88/599/CEE do Conselho ([JO L 102 de 11.4.2006, p. 35](http://publications.europa.eu/resource/oj/JOL_2006_102_R_TOC)).
+> ([^6^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0006)) Diretiva 92/106/CEE do Conselho, de 7 de dezembro de 1992, relativa ao estabelecimento de regras comuns para certos transportes combinados de mercadorias entre Estados-Membros (JO L 368 de 17.12.1992, p. 38).
 
-> [(^7^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc7-L_2014060PT.01000101-E0007) Regulamento (CE) n.º 765/2008 do Parlamento Europeu e do Conselho, de 9 de julho de 2008, que estabelece os requisitos de acreditação e fiscalização do mercado relativos à comercialização de produtos, e que revoga o Regulamento (CEE) n.º 339/93 ([JO L 218 de 13.8.2008, p. 30](http://publications.europa.eu/resource/oj/JOL_2008_218_R_TOC)).
+> ([^7^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0007)) Diretiva 96/71/CE do Parlamento Europeu e do Conselho, de 16 de dezembro de 1996, relativa ao destacamento de trabalhadores no âmbito de uma prestação de serviços (JO L 18 de 21.1.1997, p. 1).
 
-> [(^8^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc8-L_2014060PT.01000101-E0008) Recomendação da Comissão 2010/19/UE, de 13 de janeiro de 2010, relativa ao intercâmbio seguro de dados eletrónicos entre os Estados-Membros para verificar a unicidade dos cartões de condutor por eles emitidos ([JO L 9 de 14.1.2010, p. 10](http://publications.europa.eu/resource/oj/JOL_2010_009_R_TOC)).
+> ([^8^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0008)) Diretiva 2014/67/UE do Parlamento Europeu e do Conselho, de 15 de maio de 2014, respeitante à execução da Diretiva 96/71/CE relativa ao destacamento de trabalhadores no âmbito de uma prestação de serviços e que altera o Regulamento (UE) n.º 1024/2012 relativo à cooperação administrativa através do Sistema de Informação do Mercado Interno («Regulamento IMI») (JO L 159 de 28.5.2014, p. 11).
 
-> [(^9^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc9-L_2014060PT.01000101-E0009) Diretiva 95/46/CE do Parlamento Europeu e do Conselho, de 24 de outubro de 1995, relativa à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais e à circulação desses dados ([JO L 281 de 23.11.1995, p. 31](http://publications.europa.eu/resource/oj/JOL_1995_281_R_TOC)).
+> ([^9^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0009)) Diretiva (UE) 2020/1057 do Parlamento Europeu e do Conselho, de 15 de julho de 2020, que estabelece regras específicas no que diz respeito à Diretiva 96/71/CE e à Diretiva 2014/67/UE para o destacamento de condutores no setor dos transportes rodoviários e que altera a Diretiva 2006/22/CE no que diz respeito aos requisitos de execução e ao Regulamento (UE) n.º 1024/2012 (JO L 249 de 31.7.2020, p. 49).
 
-> [(^10^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc10-L_2014060PT.01000101-E0010) Diretiva 2002/58/CE do Parlamento Europeu e do Conselho, de 12 de julho de 2002, relativa ao tratamento de dados pessoais e à proteção da privacidade no setor das comunicações eletrónicas (Diretiva relativa à privacidade e às comunicações eletrónicas) ([JO L 201 de 31.7.2002, p. 37](http://publications.europa.eu/resource/oj/JOL_2002_201_R_TOC)).
+> ([^10^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0010)) Regulamento de Execução (UE) 2016/799 da Comissão, de 18 de março de 2016, que dá execução ao Regulamento (UE) n.º 165/2014 do Parlamento Europeu e do Conselho que estabelece os requisitos para construção, ensaio, instalação, funcionamento e reparação de tacógrafos e seus componentes (JO L 139 de 26.5.2016, p. 1).
 
-> [(^11^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc11-L_2014060PT.01000101-E0011) Regulamento (UE) n.º 182/2011 do Parlamento Europeu e do Conselho, de 16 de fevereiro de 2011, que estabelece as regras e os princípios gerais relativos aos mecanismos de controlo pelos Estados-Membros do exercício das competências de execução pela Comissão ([JO L 55 de 28.2.2011, p. 13](http://publications.europa.eu/resource/oj/JOL_2011_055_R_TOC)).
+> ([^11^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0011)) Regulamento (CE) n.º 1072/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece regras comuns para o acesso ao mercado do transporte internacional rodoviário de mercadorias (JO L 300 de 14.11.2009, p. 72).
 
-> [(^12^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc12-L_2014060PT.01000101-E0012) Regulamento (CE) n.º 45/2001 do Parlamento Europeu e do Conselho, de 18 de dezembro de 2000, relativo à proteção das pessoas singulares no que diz respeito ao tratamento de dados pessoais pelas instituições e pelos órgãos comunitários e à livre circulação desses dados ([JO L 8 de 12.1.2001, p. 1](http://publications.europa.eu/resource/oj/JOL_2001_008_R_TOC)).
+> ([^*1^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0012)) JO L 15 de 21.1.1998, p. 14.».
 
-> [(^13^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc13-L_2014060PT.01000101-E0013) [JO C 37 de 10.2.2012, p. 6](http://publications.europa.eu/resource/oj/JOC_2012_037_R_TOC).
+> ([^12^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0013)) Diretiva 2007/46/CE do Parlamento Europeu e do Conselho, de 5 de setembro de 2007, que estabelece um quadro para a homologação dos veículos a motor e seus reboques, e dos sistemas, componentes e unidades técnicas destinados a serem utilizados nesses veículos (JO L 263 de 9.10.2007, p. 1).
 
-> [(^14^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc14-L_2014060PT.01000101-E0014) Diretiva 2002/15/CE do Parlamento Europeu e do Conselho, de 11 de março de 2002, relativa à organização do tempo de trabalho das pessoas que exercem atividades móveis de transporte rodoviário ([JO L 80 de 23.3.2002, p. 35](http://publications.europa.eu/resource/oj/JOL_2002_080_R_TOC)).
+> ([^13^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0014)) Estes valores são indicados a título de orientação.
 
-> [(^15^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc15-L_2014060PT.01000101-E0015) Diretiva 92/6/CEE do Conselho de 10 de fevereiro de 1992 relativa à instalação de utilização de dispositivos de limitação de velocidade para certas categorias de veículos a motor na Comunidade ([JO L 57 de 2.3.1992, p. 27](http://publications.europa.eu/resource/oj/JOL_1992_057_R_TOC)).
+> ([^14^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0015)) Riscar o que não interessa.
 
-> [(^16^)](http://publications.europa.eu/resource/cellar/fe086399-a04f-11e3-8b87-01aa75ed71a1.0020.03/DOC_1#ntc16-L_2014060PT.01000101-E0016) Regulamento (CE) n.º 1072/2009 do Parlamento Europeu e do Conselho, de 21 de outubro de 2009, que estabelece regras comuns para o acesso ao mercado do transporte internacional rodoviário de mercadorias ([JO L 300 de 14.11.2009, p. 72](http://publications.europa.eu/resource/oj/JOL_2009_300_R_TOC)).
+> ([^15^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0016)) Assinalar os quadrados pertinentes.
+
+> ([^16^](http://publications.europa.eu/resource/cellar/fb9a12eb-ec62-11ea-b3c6-01aa75ed71a1.0020.02/DOC_1#src.E0017)) Especificar o componente a que se refere a comunicação.
