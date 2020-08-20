@@ -4,6 +4,8 @@
 
 a) De mercadorias, em que a massa máxima autorizada dos veículos, incluindo reboques ou semi-reboques, seja superior a 3,5 toneladas, ou
 
+a-A) A partir de 1 de julho de 2026, de mercadorias em operações de transporte internacional ou de cabotagem, em que a massa máxima autorizada do veículo, incluindo reboques ou semirreboques, seja superior a 2,5 toneladas, ou
+
 b) De passageiros, em veículos construídos ou adaptados de forma permanente para transportar mais de nove pessoas, incluindo o condutor, e destinados a essa finalidade.
 
 2. Independentemente do país de matrícula do veículo, o presente regulamento aplica-se aos transportes rodoviários efectuados:

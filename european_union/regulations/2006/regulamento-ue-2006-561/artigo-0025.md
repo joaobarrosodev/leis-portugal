@@ -6,4 +6,6 @@ a) Procederá à análise dos casos em que ocorram diferenças na aplicação e 
 
 b) Clarificará as disposições do presente regulamento, a fim de promover uma abordagem comum.
 
-2. Nos casos referidos no n.º 1, a Comissão decidirá sobre uma abordagem recomendada, nos termos do n.º 2 do artigo 24.º A Comissão comunicará a sua decisão ao Parlamento Europeu, ao Conselho e aos Estados-Membros.
+2. Nos casos referidos no n.º 1, alínea b), a Comissão adota atos de execução que estabelecem as abordagens comuns.
+
+Os referidos atos de execução são adotados pelo procedimento de exame a que se refere o artigo 24.º, n.º 2-A.

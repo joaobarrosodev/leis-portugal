@@ -8,19 +8,15 @@ b) Veículos utilizados ou alugados sem condutor por empresas agrícolas, hortí
 
 c) Tractores agrícolas e florestais utilizados em actividades agrícolas e florestais, num raio máximo de 100 quilómetros a partir da base da empresa que detém o veículo em regime de propriedade, aluguer ou locação;
 
-d) Veículos ou conjuntos de veículos com massa máxima autorizada não superior a 7,5 toneladas, utilizados: — por prestadores de serviços universais na acepção do n.º 13 do artigo 2.º da Directiva 97/67/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 1997, relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço [([^11])](http://publications.europa.eu/resource/cellar/5cf5ebde-d494-40eb-86a7-2131294ccbd9.0017.03/DOC_1#ntr11-L_2006102PT.01000101-E0011), para distribuir bens como parte do serviço universal ou — que transportem materiais, equipamento ou máquinas a utilizar pelo condutor no exercício da sua profissão. Estes veículos apenas poderão ser usados num raio de 50 quilómetros a partir da base da empresa e na condição de a actividade principal do condutor não ser a condução dos veículos;
+d) Veículos ou conjuntos de veículos com massa máxima autorizada não superior a 7,5 toneladas, utilizados por prestadores de serviços universais na aceção do artigo 2.º, n.º 13, da Diretiva 97/67/CE do Parlamento Europeu e do Conselho, de 15 de dezembro de 1997, relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço ([^5^](http://publications.europa.eu/resource/cellar/dd7bc0dc-e6dc-11ea-ad25-01aa75ed71a1.0020.02/DOC_1#E0005)), para distribuir bens como parte do serviço universal.
 
-— por prestadores de serviços universais na acepção do n.º 13 do artigo 2.º da Directiva 97/67/CE do Parlamento Europeu e do Conselho, de 15 de Dezembro de 1997, relativa às regras comuns para o desenvolvimento do mercado interno dos serviços postais comunitários e a melhoria da qualidade de serviço [([^11])](http://publications.europa.eu/resource/cellar/5cf5ebde-d494-40eb-86a7-2131294ccbd9.0017.03/DOC_1#ntr11-L_2006102PT.01000101-E0011), para distribuir bens como parte do serviço universal ou
+e) Veículos que operem exclusivamente em ilhas ou regiões isoladas do restante território nacional com uma superfície não superior a 2 300 quilómetros quadrados e que não comuniquem com o restante território nacional por ponte, vau ou túnel abertos à circulação automóvel, nem confinem com nenhum outro Estado-Membro;
 
-— que transportem materiais, equipamento ou máquinas a utilizar pelo condutor no exercício da sua profissão.
-
-e) Veículos que circulem exclusivamente em ilhas cuja superfície não exceda 2 300 quilómetros quadrados e que não comuniquem com o restante território nacional por ponte, vau ou túnel abertos à circulação automóvel;
-
-f) Veículos afectos ao transporte de mercadorias, com propulsão a gás natural ou liquefeito ou a electricidade, cuja massa máxima autorizada, incluindo reboques ou semi-reboques, não exceda 7,5 toneladas, utilizados num raio de 50 km a partir da base da empresa;
+f) Veículos afectos ao transporte de mercadorias, com propulsão a gás natural ou liquefeito ou a electricidade, cuja massa máxima autorizada, incluindo reboques ou semi-reboques, não exceda 7,5 toneladas, utilizados num raio de [**►M2**](http://publications.europa.eu/resource/celex/32014R0165) 100 km**◄** a partir da base da empresa;
 
 g) Veículos afectos à instrução e a exames de condução automóvel tendo em vista a obtenção de carta de condução ou de um certificado de habilitação profissional, na condição de não serem utilizados para transporte comercial de mercadorias ou passageiros;
 
-h) Veículos afectos aos serviços de esgotos, de protecção contra inundações, de manutenção de instalações de fornecimento de água, gás e electricidade, de manutenção e controlo da rede viária, de recolha e tratamento de lixo doméstico, de telégrafo e telefone, de radiodifusão e teledifusão e de detecção de postos emissores ou receptores de rádio ou de televisão;
+h) Veículos afectos aos serviços de esgotos, de protecção contra inundações, de manutenção de instalações de fornecimento de água, gás e electricidade, de manutenção e controlo da rede viária, de recolha e tratamento de lixo doméstico porta a porta, de telégrafo e telefone, de radiodifusão e teledifusão e de detecção de postos emissores ou receptores de rádio ou de televisão;
 
 i) Veículos que possuam entre 10 e 17 lugares utilizados exclusivamente para o transporte não comercial de passageiros;
 
@@ -28,7 +24,7 @@ j) Veículos especializados que transportem material de circo ou de feira de div
 
 k) Veículos especialmente equipados para projectos móveis, cujo objectivo principal seja a utilização para fins educativos quando estacionados;
 
-l) Veículos utilizados na recolha de leite nas quintas ou na devolução às quintas de contentores para leite ou lacticínios destinados à alimentação do gado;
+l) Veículos utilizados na recolha de leite nas quintas e/ou na devolução às quintas de contentores para leite ou lacticínios destinados à alimentação do gado;
 
 m) Veículos especiais utilizados no transporte de fundos e/ou valores;
 
@@ -36,7 +32,11 @@ n) Veículos utilizados para transporte de desperdícios ou carcaças de animais
 
 o) Veículos utilizados exclusivamente nas redes viárias existentes no interior de instalações como, por exemplo, portos, interfaces e terminais ferroviários;
 
-p) Veículos utilizados para o transporte de animais vivos de explorações agrícolas para os mercados locais e vice-versa, ou dos mercados para os matadouros locais num raio de 50 km, no máximo.
+p) Veículos utilizados para o transporte de animais vivos de explorações agrícolas para os mercados locais e vice-versa, ou dos mercados para os matadouros locais num raio de [**►M2**](http://publications.europa.eu/resource/celex/32014R0165) 100 km**◄**, no máximo;
+
+q) Veículos ou conjuntos de veículos utilizados para transportar maquinaria de construção para uma empresa de construção num raio de, no máximo, 100 km a partir da base da empresa, desde que a condução do veículo não constitua a atividade principal do condutor;
+
+r) Veículos utilizados para a entrega de betão pronto.
 
 2. Os Estados-Membros informarão a Comissão das isenções que concederem nos termos do n.º 1. A Comissão notificará delas os outros Estados-Membros.
 
