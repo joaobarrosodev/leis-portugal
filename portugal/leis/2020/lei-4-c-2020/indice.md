@@ -24,6 +24,8 @@
 
 [Artigo 8.º — Diferimento de rendas de contratos de arrendamento não habitacionais](artigo-0008.md)
 
+[Artigo 8.º-A — Dever de comunicação e proposta de acordo](artigo-0008-a.md)
+
 [Artigo 9.º — Cessação do contrato ou outras penalidades](artigo-0009.md)
 
 [Artigo 10.º — Outras formas contratuais](artigo-0010.md)
@@ -36,7 +38,11 @@
 
 [Artigo 12.º — Indemnização](artigo-0012.md)
 
+[Artigo 12.º-A — Garantias bancárias](artigo-0012-a.md)
+
 [Artigo 13.º — Vencimento imediato](artigo-0013.md)
+
+[Artigo 13.º-A — Regimes mais favoráveis](artigo-0013-a.md)
 
 ### Capítulo VI — Disposições finais e transitórias
 
