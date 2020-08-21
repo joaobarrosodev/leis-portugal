@@ -1,13 +1,27 @@
 ###### Artigo 8.º — Diferimento de rendas de contratos de arrendamento não habitacionais
 
-1 - O arrendatário que preencha o disposto no artigo anterior pode diferir o pagamento das rendas vencidas nos meses em que vigore o estado de emergência e no primeiro mês subsequente, para os 12 meses posteriores ao término desse período, em prestações mensais não inferiores a um duodécimo do montante total, pagas juntamente com a renda do mês em causa.
+1 - O arrendatário que preencha o disposto no artigo anterior pode diferir o pagamento das rendas vencidas:
 
-2 - Até 1 de setembro de 2020, o arrendatário que preencha o disposto no artigo anterior pode igualmente diferir o pagamento das rendas vencidas, pelos meses em que ao abrigo de disposição legal ou medida administrativa aprovada no âmbito da pandemia da doença COVID-19 seja determinado o encerramento de instalações ou suspensão de atividades ou no primeiro mês subsequente desde que compreendido no referido período, aplicando-se o disposto nos n.os 4 e 5.
+a) Nos meses em que vigore o estado de emergência e no primeiro mês subsequente;
 
-3 - No caso de arrendatários abrangidos pelo disposto nos números anteriores, o período de regularização da dívida só tem início a 1 de setembro de 2020, ou após o término do mês subsequente àquele em que cessar o impedimento se anterior a esta data.
+b) Nos meses em que, ao abrigo de disposição legal ou medida administrativa aprovada no âmbito da pandemia da doença COVID-19, seja determinado o encerramento das suas instalações ou suspensão da respetiva atividade;
 
-4 - Do disposto nos números anteriores não pode, contudo, resultar um período de regularização da dívida que ultrapasse o mês de junho de 2021.
+c) Nos três meses subsequentes àquele em que ocorra o levantamento da imposição do encerramento das suas instalações ou da suspensão da respetiva atividade.
 
-5 - As rendas vencidas e cujo pagamento foi diferido ao abrigo do presente regime devem ser satisfeitas em prestações mensais não inferiores ao valor resultante do rateio do montante total em dívida pelo número de meses em que esta deva ser regularizada, pagas juntamente com a renda do mês em causa.
+2 - Nos casos previstos no número anterior:
+
+a) O diferimento não pode, em qualquer caso, aplicar-se a rendas que se vençam após 31 de dezembro de 2020;
+
+b) O período de regularização da dívida tem início a 1 de janeiro de 2021 e prolonga-se até 31 de dezembro de 2022;
+
+c) O pagamento é efetuado em 24 prestações sucessivas, de valor correspondente ao resultante do rateio do montante total em dívida por 24, liquidadas juntamente com a renda do mês em causa ou até ao oitavo dia do calendário de cada mês, no caso de renda não mensal.
+
+3 - Para efeitos do disposto na alínea b) do número anterior, o montante total em dívida exclui as rendas vencidas e já pagas, as quais se consideram, para todos os efeitos, liquidadas.
+
+4 - Sem prejuízo do disposto no n.º 3, o arrendatário pode, a qualquer altura, proceder ao pagamento total ou parcial das prestações em dívida.
+
+5 - Os senhorios cujos arrendatários deixem de pagar as rendas nos termos dos n.os 1 a 3 podem solicitar a concessão de uma linha de crédito com custos reduzidos, a regulamentar, para suportar a diferença entre o valor da renda mensal devida e o valor resultante da aplicação ao rendimento mensal ou à faturação mensal do senhorio, de uma taxa de esforço máxima de 35 %, cuja demonstração é efetuada nos termos da portaria a aprovar pelo membro do governo responsável pela área da economia.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2020 - Diário da República n.º 162/2020, Série I de 2020-08-20](https://diariodarepublica.pt/dr/detalhe/lei/45-2020-140631236), em vigor a partir de 2020-08-21
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/17-2020-134762424), em vigor a partir de 2020-05-30

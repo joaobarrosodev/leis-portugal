@@ -1,5 +1,9 @@
 ###### Artigo 10.º — Outras formas contratuais
 
-O disposto no presente capítulo aplica-se, com as necessárias adaptações, a outras formas contratuais de exploração de imóveis para fins comerciais.
+1- O disposto no presente capítulo aplica-se, com as necessárias adaptações, a outras formas contratuais de exploração de imóveis para fins comerciais.
+
+2 - Sem prejuízo do disposto no número anterior, o presente capítulo não se aplica aos estabelecimentos inseridos em conjuntos comerciais que beneficiem do regime previsto no n.º 5 do artigo 168.º-A da Lei n.º 2/2020, de 31 de março, na redação que lhe foi dada pela Lei n.º 27-A/2020, de 24 de julho.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 45/2020 - Diário da República n.º 162/2020, Série I de 2020-08-20](https://diariodarepublica.pt/dr/detalhe/lei/45-2020-140631236), em vigor a partir de 2020-08-21
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 17/2020 - Diário da República n.º 105/2020, Série I de 2020-05-29](https://diariodarepublica.pt/dr/detalhe/lei/17-2020-134762424), em vigor a partir de 2020-05-30
