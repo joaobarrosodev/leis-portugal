@@ -274,7 +274,7 @@
 
 [Artigo 102.º — Segredo de voto](anexo/artigo-0102.md)
 
-[Artigo 103.º — Extravio do cartão de eleitor](anexo/artigo-0103.md)
+[Artigo 103.º — Informação sobre o local de exercício de sufrágio](anexo/artigo-0103.md)
 
 [Artigo 104.º — Abertura de serviços públicos](anexo/artigo-0104.md)
 
@@ -442,7 +442,7 @@
 
 [Artigo 169.º — Falsas declarações](anexo/artigo-0169.md)
 
-[Artigo 170.º — Candidaturas simultâneas](anexo/artigo-0170.md)
+[Artigo 170.º — Candidaturas e proposituras simultâneas](anexo/artigo-0170.md)
 
 [Artigo 171.º — Coacção constrangedora de candidatura ou visando a desistência](anexo/artigo-0171.md)
 
