@@ -2,7 +2,7 @@
 
 1 - A apresentação consiste na entrega da lista contendo os nomes e demais elementos de identificação dos candidatos e do mandatário da lista, bem como da declaração de candidatura, e ainda, no caso de lista apresentada por coligação, a indicação do partido que propõe cada um dos candidatos.
 
-2 - Para efeito do disposto no n.º 1, entendem-se por elementos de identificação os seguintes: idade, filiação, profissão, naturalidade e residência, bem como número, arquivo de identificação e data do bilhete de identidade.
+2 - Para efeito do disposto no número anterior, entendem-se por elementos de identificação os seguintes: idade, filiação, profissão, naturalidade e residência, bem como número de identificação civil.
 
 3 - A declaração de candidatura é assinada conjunta ou separadamente pelos candidatos e dela deve constar que:
 
@@ -23,6 +23,8 @@ b) Certidão de inscrição no recenseamento eleitoral de cada um dos candidatos
 5 - Para além do disposto nos números anteriores, a lista relativa ao círculo regional de compensação é instruída com cópias das listas dos círculos de ilha donde também constem os candidatos ao círculo regional de compensação.
 
 > Nota: [Acórdão n.º 136/90 - Diário da República n.º 126/1990, Série I de 1990-06-01](https://diariodarepublica.pt/dr/detalhe/acordao/136-1990-574876) Declarada a inconstitucionalidade, com força obrigatória geral, da al. c) do nº 4 do presente artigo, pelo Acórdão 136/90.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-B/2020 - Diário da República n.º 163/2020, 1º Suplemento, Série I de 2020-08-21](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-b-2020-140950556), em vigor a partir de 2020-08-22
 
 > Alterado pelo/a Artigo 1.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2006-09-01
 

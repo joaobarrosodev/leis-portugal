@@ -18,4 +18,6 @@ b) Ao presidente da câmara do município onde se encontrem eleitores nas condi�
 
 7 - A junta de freguesia destinatária dos votos recebidos remete-os ao presidente da mesa da assembleia de voto até à hora prevista no artigo 41.º
 
+> Revogado pelo/a Artigo 4.º do/a [Lei Orgânica n.º 1-B/2020 - Diário da República n.º 163/2020, 1º Suplemento, Série I de 2020-08-21](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-b-2020-140950556), em vigor a partir de 2020-08-22
+
 > Republicado pelo/a Artigo 6.º do/a [Lei Orgânica n.º 2/2000 - Diário da República n.º 161/2000, Série I-A de 2000-07-14](https://diariodarepublica.pt/dr/detalhe/lei-organica/2-2000-319955), em vigor a partir de 2000-07-15

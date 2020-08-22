@@ -1,10 +1,10 @@
 ###### Artigo 98.º — (Modo como vota cada eleitor)
 
-1 - Cada eleitor, apresentando-se perante a mesa, indica o seu número de inscrição no recenseamento e o seu nome, entregando ao presidente o bilhete de identidade, se o tiver.
+1 - Cada eleitor, apresentando-se perante a mesa, indica o seu nome, entregando ao presidente o seu documento de identificação civil, se o tiver.
 
-2 - Na falta de bilhete de identidade, a identificação do eleitor faz-se por meio de qualquer outro documento que contenha fotografia actualizada e que seja geralmente utilizado para identificação, ou através de dois cidadãos eleitores que atestem, sob compromisso de honra, a sua identidade, ou ainda por reconhecimento unânime dos membros da mesa.
+2 - Na falta de documento de identificação civil, a identificação do eleitor faz-se por meio de qualquer outro documento que contenha fotografia atualizada e que seja geralmente utilizado para identificação, ou através de dois cidadãos eleitores que atestem, sob compromisso de honra, a sua identidade, ou ainda por reconhecimento unânime dos membros da mesa.
 
-3 - Reconhecido o eleitor, o presidente diz em voz alta o seu número de inscrição no recenseamento e o seu nome e, depois de verificada a inscrição, entrega-lhe um boletim de voto.
+3 - Identificado o eleitor, o presidente diz em voz alta o seu nome e número de identificação civil e, depois de verificada a inscrição, entrega-lhe um boletim de voto.
 
 4 - Em seguida, o eleitor entra na câmara de voto situada na assembleia e aí, sozinho, marca uma cruz no quadrado respectivo da lista em que vota e dobra o boletim em quatro.
 
@@ -13,6 +13,8 @@
 6 - Se, por inadvertência, o eleitor deteriorar o boletim, deve pedir outro ao presidente, devolvendo-lhe o primeiro.
 
 7 - O presidente escreve no boletim devolvido a nota de inutilizado, rubrica-o e conserva-o para os efeitos do n.º 8 do artigo 97.º
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-B/2020 - Diário da República n.º 163/2020, 1º Suplemento, Série I de 2020-08-21](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-b-2020-140950556), em vigor a partir de 2020-08-22
 
 > Republicado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2006-09-01
 

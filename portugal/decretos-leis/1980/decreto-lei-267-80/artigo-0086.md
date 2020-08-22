@@ -1,6 +1,8 @@
 ###### Artigo 86.º — (Local de exercício de sufrágio)
 
-O direito de voto é exercido apenas na assembleia eleitoral correspondente ao local por onde o eleitor esteja recenseado.
+O direito de voto é exercido, em regra, junto da mesa de voto correspondente ao local por onde o eleitor está recenseado, salvo o disposto quanto aos modos de exercício do voto antecipado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei Orgânica n.º 1-B/2020 - Diário da República n.º 163/2020, 1º Suplemento, Série I de 2020-08-21](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-b-2020-140950556), em vigor a partir de 2020-08-22
 
 > Republicado pelo/a Artigo 5.º do/a [Lei Orgânica n.º 5/2006 - Diário da República n.º 168/2006, Série I de 2006-08-31](https://diariodarepublica.pt/dr/detalhe/lei-organica/5-2006-540392), em vigor a partir de 2006-09-01
 

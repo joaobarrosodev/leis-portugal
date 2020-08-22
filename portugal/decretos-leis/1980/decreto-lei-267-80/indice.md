@@ -126,6 +126,8 @@
 
 [Artigo 45.º — (Mesas das assembleias e secções de voto)](artigo-0045.md)
 
+[Artigo 45.º-A — Mesas de voto antecipado em mobilidade](artigo-0045-a.md)
+
 [Artigo 46.º — (Delegados das listas)](artigo-0046.md)
 
 [Artigo 47.º — (Designação dos delegados das listas)](artigo-0047.md)
@@ -202,6 +204,8 @@
 
 [Artigo 77.º — Voto antecipado](artigo-0077.md)
 
+[Artigo 77.º-A — Modo de exercício do direito de voto antecipado em mobilidade](artigo-0077-a.md)
+
 [Artigo 78.º — Modo de exercício do direito de voto antecipado por militares, agentes de forças e serviços de segurança, trabalhadores dos transportes e membros que representem oficialmente selecções nacionais, organizadas por federações desportivas dotadas de estatuto de utilidade pública desportiva](artigo-0078.md)
 
 [Artigo 79.º — Modo de exercício do direito de voto por estudantes](artigo-0079.md)
@@ -220,7 +224,7 @@
 
 [Artigo 86.º — (Local de exercício de sufrágio)](artigo-0086.md)
 
-[Artigo 87.º — (Extravio do cartão de eleitor)](artigo-0087.md)
+[Artigo 87.º — Informação sobre o local de exercício de sufrágio](artigo-0087.md)
 
 #### Secção II — Votação
 
