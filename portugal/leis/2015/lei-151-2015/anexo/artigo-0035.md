@@ -22,8 +22,12 @@ a) Redefinição pela Comissão Europeia do objetivo de médio prazo;
 
 b) Desvio significativo em relação ao objetivo de médio prazo, tendo em conta as medidas de correção adotadas ou a adotar nos termos do artigo 23.º;
 
-c) Verificação de uma das situações previstas no artigo 59.º
+c) Verificação de uma das situações previstas no artigo 60.º;
+
+d) Nas situações excecionais referidas no artigo 24.º
 
 7 - O disposto no n.º 3 não se aplica a revisões que decorram das alterações do financiamento da União Europeia, ou do aumento de receitas provenientes de Fundos Europeus concretizados.
 
 8 - Os saldos apurados em cada ano nas missões de base orgânica podem transitar para os anos seguintes de acordo com as regras constantes do decreto-lei de execução orçamental.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/41-2020-140431167), em vigor a partir de 2020-08-23

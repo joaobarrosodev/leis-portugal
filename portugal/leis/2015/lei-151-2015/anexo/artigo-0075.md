@@ -20,7 +20,11 @@ h) As garantias pessoais concedidas pelo Estado nos termos da lei do Orçamento 
 
 i) Os fluxos financeiros entre Portugal e a União Europeia.
 
-2 - Os elementos informativos a que se referem as alíneas a), b) e d) do número anterior são disponibilizados pelo Governo à Assembleia da República mensalmente, e os elementos referidos nas restantes alíneas do mesmo número são disponibilizados trimestralmente, devendo, em qualquer caso, o respetivo envio efetuar-se nos 60 dias seguintes ao período a que respeitam.
+j) Quadro de políticas invariantes incorporando o impacto de medidas autorizadas na receita e na despesa, com indicação do impacto no ano em curso e no ano seguinte, designadamente com despesa fiscal, carreiras, prestações sociais e investimentos estruturantes;
+
+k) Atualização do quadro de investimentos plurianuais estruturantes em contratação ou em execução cujo valor seja superior a 0,01 % da despesa das administrações públicas.
+
+2 - Os elementos informativos a que se referem as alíneas a), b) e d) do número anterior são disponibilizados pelo Governo à Assembleia da República mensalmente, e os elementos referidos nas restantes alíneas do mesmo número, exceto na alínea j), cuja disponibilização ocorre até 31 de agosto, são disponibilizados trimestralmente, devendo, em qualquer caso, o respetivo envio efetuar-se nos 60 dias seguintes ao período a que respeitam.
 
 3 - O Tribunal de Contas envia à Assembleia da República os relatórios finais referentes ao exercício das suas competências de controlo orçamental.
 
@@ -33,5 +37,7 @@ a) Informações técnicas relacionadas com as respetivas funções de controlo 
 b) Relatórios intercalares e pareceres sobre os resultados do controlo da execução do Orçamento do Estado ao longo do ano;
 
 c) Quaisquer informações técnicas ou esclarecimentos necessários ao controlo da execução orçamental, à apreciação do Orçamento do Estado e do parecer sobre a Conta Geral do Estado.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/41-2020-140431167), em vigor a partir de 2020-08-23
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 2/2018 - Diário da República n.º 20/2018, Série I de 2018-01-29](https://diariodarepublica.pt/dr/detalhe/lei/2-2018-114582931), em vigor a partir de 2018-01-30

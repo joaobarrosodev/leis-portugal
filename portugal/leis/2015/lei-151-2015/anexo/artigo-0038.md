@@ -2,7 +2,7 @@
 
 1 - A proposta de lei do Orçamento do Estado é discutida e votada nos termos do disposto na Constituição, na presente lei e no Regimento da Assembleia da República.
 
-2 - A votação da proposta de lei do Orçamento do Estado realiza-se no prazo de 45 dias após a data da sua admissão pela Assembleia da República.
+2 - A votação da proposta de lei do Orçamento do Estado realiza-se no prazo de 50 dias após a data da sua admissão pela Assembleia da República
 
 3 - O Plenário da Assembleia da República discute e vota na generalidade, e discute na especialidade, a proposta de lei do Orçamento do Estado, nos termos e nos prazos estabelecidos no Regimento da Assembleia da República.
 
@@ -13,3 +13,5 @@
 6 - O Tribunal de Contas é ouvido pela Assembleia da República no âmbito da discussão da proposta de lei do Orçamento do Estado, relativamente às recomendações constantes de pareceres do Tribunal sobre a Conta Geral do Estado.
 
 7 - Quaisquer matérias compreendidas na fase de votação na especialidade da proposta de lei do Orçamento do Estado podem ser objeto de avocação pelo Plenário da Assembleia da República, nos termos previstos no respetivo Regimento.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/41-2020-140431167), em vigor a partir de 2020-08-23

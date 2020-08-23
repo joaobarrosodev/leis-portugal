@@ -10,7 +10,7 @@
 
 [Artigo 4.º — Unidade de Implementação da Lei de Enquadramento Orçamental](artigo-0004.md)
 
-[Artigo 5.º — Regulamentação dos programas orçamentais](artigo-0005.md)
+[Artigo 5.º — Regulamentação dos programas orçamentais e Entidade Contabilística Estado](artigo-0005.md)
 
 [Artigo 6.º — Base contabilística dos programas orçamentais](artigo-0006.md)
 
@@ -81,6 +81,8 @@
 [Artigo 23.º — Mecanismo de correção do desvio](anexo/artigo-0023.md)
 
 [Artigo 24.º — Situações excecionais](anexo/artigo-0024.md)
+
+[Artigo 24.º-A — Acompanhamento do plano de correção e encerramento de desvio significativo](anexo/artigo-0024-a.md)
 
 [Artigo 25.º — Limite da dívida pública](anexo/artigo-0025.md)
 
@@ -225,5 +227,7 @@
 [Artigo 74.º — Dever de informação](anexo/artigo-0074.md)
 
 [Artigo 75.º — Dever especial de informação ao controlo político](anexo/artigo-0075.md)
+
+[Artigo 75.º-A — Dever de informação e transparência no processo de decisão](anexo/artigo-0075-a.md)
 
 [Artigo 76.º — Informação de atuação e aplicação de medidas corretivas](anexo/artigo-0076.md)

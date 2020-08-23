@@ -8,10 +8,12 @@
 
 4 - O plano de correção privilegia a adoção de medidas de redução da despesa pública, bem como a distribuição do ajustamento entre os subsetores das administrações públicas em obediência ao princípio da solidariedade recíproca.
 
-5 - O plano de correção referido no n.º 1 com as medidas necessárias ao cumprimento dos objetivos constantes do artigo 20.º consta do Programa de Estabilidade, o qual deve ser precedido de parecer não vinculativo do Conselho das Finanças Públicas.
+5 - O plano de correção referido no n.º 1, com as medidas necessárias ao cumprimento dos objetivos constantes do artigo 20.º, deve ser precedido de parecer não vinculativo do Conselho das Finanças Públicas.
 
-6 - Do Programa de Estabilidade constam:
+6 - Do plano de correção constam:
 
-a) As recomendações apresentadas pelo Conselho das Finanças Públicas;
+a) A avaliação do Conselho das Finanças Públicas;
 
-b) A avaliação das recomendações apresentadas pelo Conselho das Finanças Públicas e a justificação da sua eventual não consideração ou aceitação.
+b) A justificação para a eventual não consideração ou aceitação da avaliação do Conselho das Finanças Públicas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 41/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/41-2020-140431167), em vigor a partir de 2020-08-23
