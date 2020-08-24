@@ -1,0 +1,5 @@
+###### Artigo 47.º — Coerência com outras actividades
+
+1. A avaliação de uma substância baseia-se em todas as informações relevantes apresentadas sobre essa substância e nas avaliações que tenham sido anteriormente realizadas ao abrigo do presente título. Quando as informações sobre as propriedades intrínsecas de uma substância tenham sido geradas por referência a uma ou mais substâncias estruturalmente relacionadas, a avaliação pode abranger também essas substâncias relacionadas. Nos casos em que tenha sido previamente tomada uma decisão sobre uma avaliação em conformidade com os artigos 51.º ou 52.º, qualquer projecto de decisão que exija informações complementares ao abrigo do artigo 46.º só pode ser justificado por uma mudança de circunstâncias ou por conhecimentos novos adquiridos.
+
+2. A fim de garantir uma abordagem harmonizada dos pedidos de informações complementares, a Agência monitoriza os projectos de decisões elaborados ao abrigo do artigo 46.º e desenvolve critérios e prioridades. Sempre que adequado, são adoptadas medidas de aplicação nos termos do n.º 3 do artigo 133.º

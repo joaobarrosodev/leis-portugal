@@ -1,0 +1,3 @@
+### 4.2. Segunda fase: Caracterização das emissões
+
+Se a substância satisfizer os critérios ou for considerada PBT ou mPmB no dossiê de registo, é efetuada uma caracterização das emissões, contemplando as partes pertinentes da avaliação da exposição descrita no ponto 5. Essa caracterização compreende uma estimativa das quantidades da substância libertadas para os diferentes compartimentos ambientais durante todas as atividades do fabricante ou importador e todas as utilizações identificadas, bem como a identificação das vias prováveis de exposição de pessoas e do ambiente à substância. A estimativa deve contemplar todas as nanoformas abrangidas pelo registo.

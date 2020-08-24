@@ -1,0 +1,13 @@
+### 1.1. Primeira fase: Avaliação de informações não-humanas
+
+1.1.1. A avaliação de informações não-humanas compreende:
+
+— a identificação dos perigos associados a cada efeito, com base em todas as informações não-humanas disponíveis,
+
+— o estabelecimento da relação quantitativa dose (concentração) — resposta (efeito).
+
+1.1.2. Se não for possível estabelecer uma relação quantitativa dose (concentração) — resposta (efeito), tal deve ser justificado e acompanhado de uma análise semiquantitativa ou qualitativa. Por exemplo, no caso dos efeitos agudos, não é, em geral, possível estabelecer uma relação quantitativa dose (concentração) — resposta (efeito) com base nos resultados de ensaios realizados de acordo com os métodos previstos num regulamento da Comissão, tal como estabelecido no n.º 3 do artigo 13.º Nesses casos, é suficiente determinar se, e em que grau, a substância possui uma capacidade intrínseca de provocar o efeito.
+
+1.1.3. Todas as informações não referentes a humanos utilizadas para avaliar um determinado efeito nas pessoas e estabelecer uma relação quantitativa dose (concentração) – resposta (efeito) são resumidamente apresentadas, se possível sob a forma de um ou mais quadros, distinguindo informações *in vitro*, *in vivo* e outros. As condições pertinentes de realização dos ensaios (por exemplo, duração do ensaio e via de administração), os resultados pertinentes dos mesmos [por exemplo, ATE (estimativa da toxicidade aguda), LD50, NO(A)EL ou LO(A)EL] e outras informações pertinentes são apresentados em unidades de medida internacionalmente reconhecidas para o efeito.
+
+1.1.4. Se estiver disponível um estudo, deve ser elaborado um resumo circunstanciado desse estudo. Se vários estudos tratarem do mesmo efeito, os DNEL são, normalmente, determinados tendo em conta possíveis variáveis (nomeadamente o comportamento, a adequação, a pertinência da espécie utilizada no ensaio, a qualidade dos resultados, etc.) e com base no estudo ou estudos que suscitarem maior preocupação, devendo ser incluído no dossiê técnico um resumo circunstanciado do estudo ou estudos em causa. São exigidos resumos circunstanciados de todos os dados essenciais utilizados na avaliação dos perigos. Se não forem utilizados o estudo ou estudos que suscitarem maior preocupação, deverá ser dada uma justificação completa, que é incluída como parte do dossiê técnico não só para o estudo que está a ser utilizado como para todos os estudos que suscitarem maior preocupação do que esse estudo. É importante analisar a validade do estudo independentemente do facto de terem ou não sido identificados perigos.

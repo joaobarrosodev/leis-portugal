@@ -1,0 +1,11 @@
+#### SEGUNDA FASE: SE NECESSÁRIO, APROFUNDAMENTO DA AVALIAÇÃO DOS PERIGOS PELO FORNECEDOR
+
+Caso o utilizador a jusante considere adequadas as avaliações de perigo e de PBT especificadas na ficha de dados de segurança que lhe tenha sido fornecido, não é necessária qualquer avaliação complementar dos perigos, de PBT ou de mPmB. Nestas circunstâncias, o utilizador a jusante deve utilizar as informações pertinentes comunicadas pelo fornecedor para a caracterização dos riscos. As informações em causa devem ser incluídas no relatório de segurança química.
+
+Caso as nanoformas da substância sejam abrangidas pela sua utilização própria ou pelas suas utilizações identificadas ao longo da cadeia de abastecimento, a avaliação deve abranger a avaliação PBT e mPmB dos perigos das nanoformas, tal como utilizadas.
+
+Caso o utilizador a jusante considere inadequadas as avaliações especificadas na ficha de dados de segurança que lhe tenha sido fornecido, deve efectuar as avaliações pertinentes que lhe sejam adequadas, em conformidade com os pontos 1 a 4 do Anexo I.
+
+Caso o utilizador a jusante considere que, para a elaboração do seu relatório de segurança química, são necessárias informações complementares das apresentadas pelo fornecedor, deve obter essas informações. Se as informações em causa puderem ser obtidas unicamente através de estudos com animais vertebrados, o utilizador a jusante deve apresentar à Agência uma proposta de estratégia de ensaio, em conformidade com o artigo 38.º. O referido utilizador deve especificar os motivos que o levam a considerar necessárias essas informações. Na pendência da obtenção dos resultados dos ensaios complementares, o utilizador a jusante deve registar no seu relatório de segurança química as medidas de gestão dos riscos que tenha aplicado no intuito de gerir os riscos em causa. O registo acima referido deve contemplar todas as nanoformas abrangidas pela sua utilização própria ou pelas suas utilizações identificadas ao longo da cadeia de abastecimento. Essas informações devem ser pertinentes para as nanoformas.
+
+Após a conclusão dos ensaios adicionais, o utilizador a jusante deve rever o relatório de segurança química, bem como a sua ficha de dados de segurança, de forma adequada.

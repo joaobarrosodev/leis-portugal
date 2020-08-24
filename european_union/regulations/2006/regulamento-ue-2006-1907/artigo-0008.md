@@ -1,0 +1,7 @@
+###### Artigo 8.º — Representante único de um fabricante não comunitário
+
+1. Uma pessoa singular ou colectiva, estabelecida no exterior da Comunidade, que fabrique uma substância — estreme ou contida em [**►M3**](http://publications.europa.eu/resource/celex/32008R1272) misturas**◄** ou em artigos —, formule uma [**►M3**](http://publications.europa.eu/resource/celex/32008R1272) mistura**◄** ou produza um artigo importado para a Comunidade pode, de comum acordo, nomear uma pessoa singular ou colectiva estabelecida na Comunidade para cumprir, como seu representante único, as obrigações dos importadores ao abrigo do presente título.
+
+2. O representante cumpre igualmente todas as outras obrigações impostas aos importadores ao abrigo do presente regulamento. Para o efeito, deve dispor de experiência suficiente no tratamento prático das substâncias e das informações com elas relacionadas e, sem prejuízo do disposto no artigo 36.º, conservar à disposição informações actualizadas sobre as quantidades importadas e os respectivos compradores, assim como informações sobre a última versão da ficha de dados de segurança fornecida a que se refere o artigo 31.º
+
+3. Se for nomeado um representante nos termos dos n.^os^ 1 e 2, o fabricante não comunitário informa do facto o ou os importadores da mesma cadeia de abastecimento. Para efeitos do presente regulamento, estes importadores são considerados utilizadores a jusante.

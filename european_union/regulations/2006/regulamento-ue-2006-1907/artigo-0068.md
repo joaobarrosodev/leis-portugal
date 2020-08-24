@@ -1,0 +1,7 @@
+###### Artigo 68.º — Introdução de novas restrições e alteração das actuais
+
+1. Se existir um risco inaceitável para a saúde humana ou para o ambiente, decorrente do fabrico, utilização ou colocação no mercado de substâncias, que careça de uma abordagem comunitária, o Anexo XVII é alterado nos termos do n.º 4 do artigo 133.º, adoptando novas restrições ou alterando as actuais constantes do Anexo XVII, no que diz respeito ao fabrico, à utilização ou à colocação no mercado das substâncias, estremes, ou contidas em [**►M3**](http://publications.europa.eu/resource/celex/32008R1272) misturas**◄** ou em artigos, de acordo com o procedimento instituído nos artigos 69.º a 73.º As decisões tomadas ao abrigo da presente disposição têm em conta o impacto socioeconómico da restrição, nomeadamente a disponibilidade de soluções alternativas.
+
+O primeiro parágrafo não é aplicável à utilização de uma substância intermédia isolada nas instalações.
+
+2. No que diz respeito às substâncias, estremes, ou contidas em misturas ou em artigos, que satisfaçam os critérios de classificação nas classes de perigo «carcinogenicidade», «mutagenicidade em células germinativas» ou «toxicidade reprodutiva» da categoria 1A ou 1B e possam ser utilizadas pelos consumidores, e em relação às quais a Comissão propõe restrições à utilização pelo consumidor, o anexo XVII é alterado nos termos do n.º 4 do artigo 133.º. Não são aplicáveis os artigos 69.º a 73.º.

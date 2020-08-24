@@ -1,0 +1,5 @@
+### 2.3. Outros perigos
+
+Devem fornecer-se informações sobre se a substância ou mistura preenche os critérios de classificação como PBT ou mPmB nos termos do anexo XIII.
+
+Importa igualmente mencionar outros perigos que não tenham repercussões na classificação mas que possam contribuir para o perigo global de uma substância ou mistura, tais como a formação de contaminantes atmosféricos no decurso de operações de endurecimento ou transformação; a pulverulência; [**►C6**](http://publications.europa.eu/resource/celex/32015R0830R%2802%29) as propriedades explosivas que não cumpram os critérios de classificação do ponto 2.1, parte 2, do anexo I do Regulamento (CE) n.º 1272/2008;**◄** os perigos de explosão de poeiras; a sensibilização cruzada; a possibilidade de sufocação ou de congelação; o elevado potencial odorífero ou gustativo; ou efeitos ambientais como, por exemplo, perigos para os organismos do solo ou o potencial de formação fotoquímica de ozono. A menção «Em caso de dispersão, pode formar mistura explosiva poeiras-ar» é apropriada no caso de perigo de explosão de poeiras.

@@ -1,0 +1,3 @@
+###### Artigo 4.º — Disposição geral
+
+O fabricante, importador ou, se for o caso, o utilizador a jusante podem, mantendo a plena responsabilidade de cumprir as suas obrigações nos termos do presente regulamento, designar um terceiro como representante para todos os procedimentos previstos nos artigos 11.º e 19.º, no Título III e no artigo 53.º que impliquem discussões com outros fabricantes, importadores ou, se for o caso, utilizadores a jusante. Nestes casos, a identidade do fabricante ou importador ou do utilizador a jusante que tiver designado um representante não é normalmente revelada pela Agência a outros fabricantes, importadores ou, se for o caso, utilizadores a jusante.

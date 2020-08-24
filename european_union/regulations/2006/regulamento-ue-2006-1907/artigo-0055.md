@@ -1,0 +1,3 @@
+###### Artigo 55.º — Objectivo da autorização e possibilidades de substituição
+
+O objectivo do presente título é assegurar o bom funcionamento do mercado interno, garantindo simultaneamente que os riscos associados às substâncias que suscitam uma elevada preocupação sejam adequadamente controlados e que essas substâncias sejam progressivamente substituídas por substâncias ou tecnologias alternativas sempre que estas sejam económica e tecnicamente viáveis. Para este efeito, todos os fabricantes, importadores e utilizadores a jusante que solicitem autorizações analisam a existência de alternativas e ponderam os riscos e a viabilidade técnica e económica da substituição.

@@ -1,0 +1,7 @@
+### 6. AVALIAÇÃO DOS PERIGOS PARA A SAÚDE HUMANA DECORRENTES DAS PROPRIEDADES FÍSICO-QUÍMICAS
+
+6.1. Explosividade
+
+6.2. Inflamabilidade
+
+6.3. Poder oxidante

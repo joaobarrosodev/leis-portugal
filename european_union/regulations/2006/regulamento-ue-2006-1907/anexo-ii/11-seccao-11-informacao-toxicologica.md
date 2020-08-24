@@ -1,0 +1,3 @@
+### 11. SECÇÃO 11: Informação toxicológica
+
+A presente secção da ficha de dados de segurança destina-se, essencialmente, aos profissionais de saúde, aos profissionais de saúde e segurança no trabalho e aos toxicologistas. Deve ser apresentada uma descrição sucinta, porém completa e compreensível, dos vários efeitos toxicológicos (para a saúde) assim como os dados disponíveis usados para identificar esses efeitos, incluindo, se for caso disso, informações relativas à toxicocinética, ao metabolismo e à distribuição. As informações constantes desta secção devem ser coerentes com as fornecidas no registo e/ou no relatório de segurança química, se exigidos, bem como com a classificação da substância ou mistura.

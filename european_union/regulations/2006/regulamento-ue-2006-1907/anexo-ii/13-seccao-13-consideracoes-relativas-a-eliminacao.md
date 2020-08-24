@@ -1,0 +1,5 @@
+### 13. SECÇÃO 13: Considerações relativas à eliminação
+
+Na presente secção da ficha de dados de segurança devem ser fornecidas as informações relativas a uma adequada gestão dos resíduos da substância ou mistura e/ou respetivos recipientes a fim de prestar apoio na determinação das opções de gestão de resíduos mais seguras e preferíveis do ponto de vista ambiental, que sejam coerentes com os requisitos da Diretiva 2008/98/CE do Parlamento Europeu e do Conselho ([^38^](http://publications.europa.eu/resource/cellar/fee00501-e6d8-11ea-ad25-01aa75ed71a1.0019.02/DOC_1#E0038)) por parte do Estado-Membro em que é fornecida a ficha de dados de segurança. As informações pertinentes para a segurança das pessoas que desempenham as atividades de gestão de resíduos devem complementar as informações constantes da secção 8.
+
+Se for exigido um relatório de segurança química e se tiver realizado uma análise do estádio de resíduo, as informações sobre as medidas de gestão de resíduos devem ser coerentes com as utilizações identificadas nesse relatório e também com os cenários de exposição do relatório de segurança química apresentados no anexo à ficha de dados de segurança.

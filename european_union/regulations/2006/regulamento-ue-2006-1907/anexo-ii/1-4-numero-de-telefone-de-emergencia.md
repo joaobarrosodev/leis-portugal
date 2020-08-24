@@ -1,0 +1,3 @@
+### 1.4. Número de telefone de emergência
+
+Devem ser identificados os serviços de informação de emergência. Se, no Estado-Membro em que a substância ou a mistura é colocada no mercado, existir um organismo consultivo oficial [eventualmente o organismo responsável pela receção das informações relativas à saúde referido no artigo 45.º do Regulamento (CE) n.º 1272/2008] deve ser fornecido o respetivo número de telefone, que poderá ser suficiente. Deve indicar-se claramente se, por qualquer razão, o acesso a esses serviços estiver limitado, nomeadamente em termos de horário, ou se existem restrições quanto ao tipo de informação fornecida.

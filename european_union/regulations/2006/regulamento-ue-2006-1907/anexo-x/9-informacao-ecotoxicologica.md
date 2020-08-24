@@ -1,0 +1,13 @@
+### 9. INFORMAÇÃO ECOTOXICOLÓGICA
+
+| COLUNA 1 INFORMAÇÕES-PADRÃO EXIGIDAS | COLUNA 2 REGRAS ESPECÍFICAS DE ADAPTAÇÃO DA COLUNA 1 |
+| --- | --- |
+| 9.2. Degradação | 9.2. Se a avaliação de segurança química em conformidade com o Anexo I apontar para a necessidade de investigar mais profundamente a degradação da substância e dos seus produtos de degradação, são propostos outros ensaios de degradação biótica. A escolha do(s) ensaio(s) apropriado(s) depende dos resultados da avaliação de segurança química, mas pode incluir ensaios de simulação em meio adequado (por exemplo água, sedimentos ou solo). |
+| 9.2.1. Biótica |  |
+| 9.3. Destino ambiental e comportamento no ambiente |  |
+| 9.3.4. Outras informações sobre o destino ambiental e comportamento no ambiente da substância e/ou dos produtos de degradação | 9.3.4. Se a avaliação de segurança química em conformidade com o Anexo I apontar para a necessidade de investigar mais profundamente o destino e comportamento da substância, o registante propõe outros ensaios, que também poderão ser solicitados pela Agência em conformidade com os artigos 40.º ou 41.º A escolha do(s) ensaio(s) apropriado(s) depende dos resultados da avaliação de segurança química. |
+| 9.4. Efeitos nos organismos terrestres | 9.4. Se os resultados da avaliação de segurança química em conformidade com o Anexo I apontarem para a necessidade de investigar mais profundamente os efeitos da substância e/ou dos produtos de degradação nos organismos terrestres, o registante propõe um ensaio de toxicidade a longo prazo. A escolha do(s) ensaio(s) apropriado(s) depende dos resultados da avaliação de segurança química. Estudos não exigidos se for improvável a exposição directa e indirecta do compartimento solo. |
+| 9.4.4. Ensaio de toxicidade a longo prazo em invertebrados, excepto se já tiver sido incluído nos requisitos do Anexo IX. |  |
+| 9.4.6. Ensaio de toxicidade a longo prazo em plantas, excepto se já tiver sido incluído nos requisitos do Anexo IX. |  |
+| 9.5.1. Toxicidade a longo prazo para organismos dos sedimentos | 9.5.1. Se os resultados da avaliação de segurança química em conformidade com o Anexo I apontarem para a necessidade de investigar mais profundamente os efeitos da substância e/ou dos produtos de degradação relevantes nos organismos dos sedimentos, o registante propõe um ensaio de toxicidade a longo prazo. A escolha do(s) ensaio(s) apropriado(s) depende dos resultados da avaliação de segurança química. |
+| 9.6.1. Toxicidade a longo prazo para as aves ou efeitos tóxicos na reprodução das aves | 9.6.1. Deverá ser atentamente ponderada a necessidade de realização de ensaios, tendo em conta o grande volume de dados sobre mamíferos geralmente disponível para este nível de tonelagem. |

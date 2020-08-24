@@ -1,0 +1,11 @@
+###### Artigo 21.º — Fabrico e importação de substâncias
+
+1. Sem prejuízo do disposto no n.º 8 do artigo 27.º, o registante pode iniciar ou prosseguir o fabrico ou a importação de uma substância ou a produção ou importação de um artigo se, nas três semanas seguintes à data de apresentação, a Agência não tiver dado indicação em contrário nos termos do n.º 2 do artigo 20.º
+
+No caso do registo de substâncias de integração progressiva, e sem prejuízo do disposto no n.º 8 do artigo 27.º, esse registante pode prosseguir o fabrico ou a importação de uma substância ou a produção ou importação de um artigo se, nas três semanas seguintes à data de registo, a Agência não tiver dado indicação em contrário nos termos do n.º 2 do artigo 20.º ou, quando a apresentação tenha sido efectuada nos dois meses que antecedem imediatamente o fim do prazo aplicável previsto no artigo 23.º, se, nos três meses seguintes ao fim desse prazo, a Agência não tiver dado indicação em contrário nos termos do n.º 2 do artigo 20.º
+
+No caso de uma actualização do registo de acordo com o artigo 22.º, e sem prejuízo do disposto no n.º 8 do artigo 27.º, o registante pode prosseguir o fabrico ou a importação da substância ou a produção ou importação do artigo se, nas três semanas seguintes à data de actualização, a Agência não tiver dado indicação em contrário nos termos do n.º 2 do artigo 20.º
+
+2. No caso de a Agência ter informado o registante de que deve apresentar informações complementares, nos termos do terceiro parágrafo do n.º 2 do artigo 20.º, e sem prejuízo do disposto no n.º 8 do artigo 27.º, o registante pode iniciar o fabrico ou a importação de uma substância ou a produção ou importação de um artigo se a Agência não tiver dado indicação em contrário, no prazo de três semanas a contar da recepção das informações complementares necessárias para completar o registo.
+
+3. Se um registante principal apresentar partes do registo em nome de um ou mais outros registantes, conforme previsto nos artigos 11.º ou 19.º, esses outros registantes só podem fabricar ou importar a substância ou produzir ou importar os artigos depois de terminado o prazo fixado no n.º 1 ou no n.º 2 do presente artigo e se não houver indicação em contrário por parte da Agência relativamente ao registo apresentado pelo registante principal que actua em nome de outros e ao seu próprio registo.

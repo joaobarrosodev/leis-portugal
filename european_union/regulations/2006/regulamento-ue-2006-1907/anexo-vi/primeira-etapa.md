@@ -1,0 +1,7 @@
+### PRIMEIRA ETAPA — RECOLHA E PARTILHA DA INFORMAÇÃO EXISTENTE
+
+O registante coligirá todos os dados de ensaios disponíveis sobre a substância a registar, incluindo as referências bibliográficas das informações pertinentes sobre a substância.
+
+Sempre que possível, os pedidos de registo devem ser apresentados conjuntamente, nos termos dos artigos 11.º ou 19.º. Esse procedimento possibilitará a partilha dos dados dos ensaios, evitando assim ensaios desnecessários e reduzindo custos. O registante coligirá, igualmente, quaisquer outras informações pertinentes disponíveis sobre a substância, incluindo sobre todas as respetivas nanoformas abrangidas pelo registo, independentemente de o ensaio de um determinado parâmetro ser ou não exigido no nível de tonelagem específico. Tal inclui informações de fontes alternativas [por exemplo, (Q)SAR, métodos comparativos por interpolação em relação a outras substâncias, ensaios in vivo e in vitro, dados epidemiológicos] que possam contribuir para a identificação da presença ou ausência de propriedades perigosas da substância e, em certos casos, substituir os resultados de ensaios em animais.
+
+Serão ainda coligidas informações sobre a exposição, a utilização e as medidas de gestão de riscos em conformidade com o artigo 10.º e o presente anexo. Ponderadas todas estas informações, o registante estará em condições de avaliar da necessidade de obter mais informações.
