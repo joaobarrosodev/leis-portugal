@@ -10,7 +10,11 @@ c) Contra-ordenação muito grave, quando se trate de violação do dever de seg
 
 d) Contraordenação grave, quando se trate da violação de deveres consagrados no regulamento europeu sobre o abuso de mercado e respetiva regulamentação e atos delegados;
 
-e) Contraordenação muito grave, quando se trate de violação de deveres relativos à elaboração, e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos.
+e) Contraordenação muito grave, quando se trate de violação de deveres relativos à elaboração, e utilização de índices de referência e fornecimento de dados de cálculo para os mesmos;
+
+f) Contraordenação grave, quando se trate de violação do regime de conflitos de interesses por investidores institucionais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

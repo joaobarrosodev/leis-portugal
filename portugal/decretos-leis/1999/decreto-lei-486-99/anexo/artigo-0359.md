@@ -8,7 +8,7 @@ b) Intermediários financeiros, sociedades gestoras de organismos de investiment
 
 c) Emitentes de valores mobiliários;
 
-d) Investidores profissionais referidos nas alíneas a) a f) do n.º 1 do artigo 30.º e titulares de participações qualificadas;
+d) Investidores profissionais referidos nas alíneas a) a f) do n.º 1 do artigo 30.º, titulares de participações qualificadas e investidores institucionais;
 
 e) Fundos de garantia e sistemas de indemnização dos investidores e respectivas entidades gestoras;
 
@@ -34,11 +34,15 @@ o) Instituições de investimento coletivo sob forma societária;
 
 p) Sociedades de capital de risco, sociedades gestoras de fundos de capital de risco e sociedades de empreendedorismo social;
 
-q) Outras pessoas que exerçam, a título principal ou acessório, actividades relacionadas com a emissão, a distribuição, a negociação, o registo ou o depósito de instrumentos financeiros ou, em geral, com a organização e o funcionamento dos mercados de instrumentos financeiros.
+q) Consultores em matéria de votação;
+
+r) Outras pessoas que exerçam, a título principal ou acessório, actividades relacionadas com a emissão, a distribuição, a negociação, o registo ou o depósito de instrumentos financeiros ou, em geral, com a organização e o funcionamento dos mercados de instrumentos financeiros.
 
 2 - As pessoas ou entidades que exerçam atividades de caráter transnacional ficam sujeitas à supervisão da CMVM sempre que essas atividades tenham alguma conexão relevante com mercados regulamentados, sistemas de negociação multilateral ou organizado, operações ou instrumentos financeiros sujeitos à lei portuguesa.
 
 3 - As entidades sujeitas à supervisão da CMVM devem prestar-lhe toda a colaboração solicitada.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 144/2019 - Diário da República n.º 182/2019, Série I de 2019-09-23](https://diariodarepublica.pt/dr/detalhe/decreto-lei/144-2019-124917020), em vigor a partir de 2019-01-01
 

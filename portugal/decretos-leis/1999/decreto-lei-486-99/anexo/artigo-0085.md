@@ -6,7 +6,7 @@ a) Pelos titulares dos valores mobiliários, em relação aos elementos constant
 
 b) Pelos titulares de direitos de usufruto, de penhor e de outras situações jurídicas que onerem valores mobiliários registados, em relação aos respectivos direitos;
 
-c) Pelos emitentes, em relação a elementos constantes das contas de valores mobiliários nominativos.
+c) Pelos emitentes, em relação a elementos constantes das contas de valores mobiliários, necessários para a identificação dos respetivos titulares ou para o exercício de direitos inerentes aos mesmos.
 
 2 - O dever de informação abrange os elementos constantes dos documentos que serviram de base aos registos.
 
@@ -17,6 +17,8 @@ c) Pelos emitentes, em relação a elementos constantes das contas de valores mo
 a) O extrato previsto na alínea b) do n.º 8 do artigo 323.º;
 
 b) Os elementos necessários para o atempado cumprimento das obrigações fiscais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-09-03
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

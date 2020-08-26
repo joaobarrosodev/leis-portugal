@@ -32,7 +32,11 @@ m) De respeitar a exigência de forma escrita nos contratos de intermediação f
 
 n) De respeitar as regras relativas à apreciação do carácter adequado da operação em função do perfil do cliente;
 
-o) De adotar e aplicar políticas e procedimentos relativas à produção e distribuição de instrumentos financeiros produzidos ou comercializados pelo intermediário financeiro.
+o) De adotar e aplicar políticas e procedimentos relativas à produção e distribuição de instrumentos financeiros produzidos ou comercializados pelo intermediário financeiro;
+
+p) De não cobrar comissões proibidas;
+
+q) De divulgação e comunicação da informação exigida.
 
 3 - (Revogado).
 
@@ -55,6 +59,8 @@ f) De respeitar as regras sobre subcontratação;
 g) De manter o registo do cliente;
 
 h) De respeitar as regras sobre categorização de investidores.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

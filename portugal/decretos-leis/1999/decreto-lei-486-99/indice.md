@@ -122,6 +122,8 @@
 
 [Artigo 22.º — Voto por correspondência](anexo/artigo-0022.md)
 
+[Artigo 22.º-A — Confirmações dos votos expressos por via eletrónica](anexo/artigo-0022-a.md)
+
 [Artigo 23.º — Procuração](anexo/artigo-0023.md)
 
 [Artigo 23.º-A — Direito a requerer a convocatória](anexo/artigo-0023-a.md)
@@ -140,6 +142,18 @@
 
 [Artigo 26.º — Anulação da deliberação de aumento de capital social](anexo/artigo-0026.md)
 
+[Artigo 26.º-A — Política de remuneração](anexo/artigo-0026-a.md)
+
+[Artigo 26.º-B — Aprovação da política de remuneração](anexo/artigo-0026-b.md)
+
+[Artigo 26.º-C — Conteúdo da política de remuneração](anexo/artigo-0026-c.md)
+
+[Artigo 26.º-D — Derrogação temporária da política de remuneração](anexo/artigo-0026-d.md)
+
+[Artigo 26.º-E — Publicação da política de remuneração](anexo/artigo-0026-e.md)
+
+[Artigo 26.º-F — Vigência de práticas remuneratórias e de políticas de remuneração na pendência de aprovação pela assembleia geral](anexo/artigo-0026-f.md)
+
 #### Secção IV — Perda da qualidade de sociedade aberta
 
 [Artigo 27.º — Requisitos](anexo/artigo-0027.md)
@@ -149,6 +163,8 @@
 [Artigo 29.º — Efeitos](anexo/artigo-0029.md)
 
 [Artigo 29.º-A — Prazos](anexo/artigo-0029-a.md)
+
+[Artigo 29.º-C — Transmissão de informações](anexo/artigo-0029-c.md)
 
 ### Capítulo V — Investidores
 
@@ -780,6 +796,8 @@
 
 [Artigo 245.º-A — Relatório anual sobre governo das sociedades](anexo/artigo-0245-a.md)
 
+[Artigo 245.º-C — Relatório sobre remunerações](anexo/artigo-0245-c.md)
+
 [Artigo 246.º — Informação semestral](anexo/artigo-0246.md)
 
 [Artigo 246.º-A — Informação trimestral](anexo/artigo-0246-a.md)
@@ -796,6 +814,14 @@
 
 [Artigo 249.º — Outras informações](anexo/artigo-0249.md)
 
+[Artigo 249.º-A — Transações com partes relacionadas](anexo/artigo-0249-a.md)
+
+[Artigo 249.º-B — Divulgação pública de transações com partes relacionadas](anexo/artigo-0249-b.md)
+
+[Artigo 249.º-C — Isenções](anexo/artigo-0249-c.md)
+
+[Artigo 249.º-D — Agregação de transações](anexo/artigo-0249-d.md)
+
 [Artigo 250.º — Dispensa de divulgação da informação](anexo/artigo-0250.md)
 
 [Artigo 250.º-A — Âmbito](anexo/artigo-0250-a.md)
@@ -803,6 +829,16 @@
 [Artigo 250.º-B — Equivalência](anexo/artigo-0250-b.md)
 
 [Artigo 251.º — Responsabilidade civil](anexo/artigo-0251.md)
+
+[Artigo 251.º-A — Investidores institucionais, gestores de ativos e consultores em matéria de votação](anexo/artigo-0251-a.md)
+
+[Artigo 251.º-B — Política de envolvimento](anexo/artigo-0251-b.md)
+
+[Artigo 251.º-C — Estratégia de investimento dos investidores institucionais e acordos com os gestores de ativos](anexo/artigo-0251-c.md)
+
+[Artigo 251.º-D — Transparência dos gestores de carteiras](anexo/artigo-0251-d.md)
+
+[Artigo 251.º-E — Transparência dos consultores em matéria de votação](anexo/artigo-0251-e.md)
 
 ### Capítulo III — Internalização sistemática
 

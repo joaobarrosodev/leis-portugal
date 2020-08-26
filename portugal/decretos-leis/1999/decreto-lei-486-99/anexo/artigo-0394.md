@@ -16,7 +16,7 @@ f) A admissão de instrumentos financeiros à negociação em mercado regulament
 
 g) A falta de divulgação do prospecto de admissão, das respectivas adenda e rectificações, ou de informações necessárias à sua actualização, ou a sua divulgação sem aprovação prévia pela entidade competente;
 
-h) A falta de divulgação da informação exigida pelos emitentes de valores mobiliários negociados em mercado regulamentado;
+h) A falta de divulgação e comunicação da informação exigida pelos emitentes de valores mobiliários negociados em mercado regulamentado;
 
 i) (Revogada);
 
@@ -38,13 +38,17 @@ f) De divulgação do documento de consolidação de informação anual;
 
 g) De divulgação de informação exigida no n.º 2 do artigo 134.º
 
-h) De manter informação à disposição do público por tempo determinado, quando exigido por lei.
+h) De manter informação à disposição do público por tempo determinado, quando exigido por lei;
+
+i) De divulgação e comunicação da informação exigida aos acionistas que sejam investidores institucionais.
 
 3 - Constitui contra-ordenação menos grave a falta de nomeação:
 
 a) De representante para as relações com o mercado e com a CMVM, por entidade com valores admitidos à negociação em mercado regulamentado;
 
 b) De interlocutor perante a entidade gestora desse mercado e a CMVM, por membro do mercado regulamentado.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 
 > Alterado pelo/a Artigo 3.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 

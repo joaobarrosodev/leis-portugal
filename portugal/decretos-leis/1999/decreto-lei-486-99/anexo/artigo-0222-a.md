@@ -8,4 +8,8 @@ a) São ajustados para refletir o perfil de liquidez do instrumento financeiro e
 
 b) Adaptam a variação de preços de ofertas de cada instrumento financeiro de forma adequada.
 
+3 - As regras previstas no n.º 1 não impedem o encontro de ofertas de volume elevado no ponto médio dos preços correntes de compra e venda.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
+
 > Aditado pelo/a Artigo 14.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
