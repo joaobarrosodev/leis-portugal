@@ -388,6 +388,16 @@
 
 [Artigo 92.º — Benefícios ilegítimos](anexo/artigo-0092.md)
 
+##### Subsecção III-A — «Transparência das entidades gestoras de OICVM e de OIA sobre sociedades emitentes de ações admitidas à negociação em mercado regulamentado
+
+> Aditado pelo/a Artigo 4.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
+
+[Artigo 92.º-A — Âmbito de aplicação](anexo/artigo-0092-a.md)
+
+[Artigo 92.º-B — Política de envolvimento](anexo/artigo-0092-b.md)
+
+[Artigo 92.º-C — Transparência das SGOIC](anexo/artigo-0092-c.md)
+
 ##### Subsecção IV — Avaliação de ativos
 
 > Aditado pelo/a Artigo 8.º do/a [Decreto-Lei n.º 56/2018 - Diário da República n.º 130/2018, Série I de 2018-07-09](https://diariodarepublica.pt/dr/detalhe/decreto-lei/56-2018-115660003), em vigor a partir de 2018-08-01
