@@ -8,6 +8,10 @@ b) Por razões humanitárias;
 
 c) Por razões de interesse público decorrentes do exercício de uma actividade relevante no domínio científico, cultural, desportivo, económico ou social.
 
-2 - As decisões do Ministro da Administração Interna sobre os pedidos de autorização de residência que sejam formulados ao abrigo do regime excepcional previsto no presente artigo devem ser devidamente fundamentadas.
+2 - Consideram-se incluídas na previsão da alínea b) do número anterior as situações de crianças e jovens de nacionalidade estrangeira acolhidos em instituição pública, cooperativa, social ou privada com acordo de cooperação com o Estado, na sequência de um processo de promoção e proteção, nos termos da alínea k) do n.º 1 do artigo 58.º da Lei de Proteção de Crianças e Jovens em Perigo, aprovada em anexo à Lei n.º 147/99, de 1 de setembro.
+
+3 - As decisões do Ministro da Administração Interna sobre os pedidos de autorização de residência que sejam formulados ao abrigo do regime excepcional previsto no presente artigo devem ser devidamente fundamentadas.
+
+> Alterado pelo/a Artigo 3.º do/a [Lei n.º 26/2018 - Diário da República n.º 128/2018, Série I de 2018-07-05](https://diariodarepublica.pt/dr/detalhe/lei/26-2018-115643971), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 6.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291)

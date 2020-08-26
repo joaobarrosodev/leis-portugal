@@ -16,6 +16,10 @@ c) Esteja inscrito na segurança social, salvo os casos em que o documento apres
 
 5 - O titular de uma autorização de residência para exercício de uma atividade profissional subordinada pode exercer uma atividade profissional independente, mediante substituição do título de residência, sendo aplicável, com as necessárias adaptações, o disposto no artigo seguinte.
 
+6 - Presume-se a entrada legal prevista na alínea b) do n.º 2 sempre que o requerente trabalhe em território nacional e tenha a sua situação regularizada perante a segurança social há pelo menos 12 meses.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/lei/28-2019-121712771), em vigor a partir de 2017-11-26
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 59/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/lei/59-2017-107781373), em vigor a partir de 2017-08-05
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 29/2012 - Diário da República n.º 154/2012, Série I de 2012-08-09](https://diariodarepublica.pt/dr/detalhe/lei/29-2012-175291), em vigor a partir de 2012-10-08

@@ -18,6 +18,10 @@ e) Quando exigível, apresentem declaração da ordem profissional respectiva de
 
 4 - É concedida autorização de residência ao nacional de Estado terceiro que desenvolva projeto empreendedor, incluindo a criação de empresa de base inovadora, integrado em incubadora certificada nos termos definidos por portaria dos membros do Governo responsáveis pelas áreas da administração interna e da economia, desde que preencha os requisitos gerais do artigo 77.º, com dispensa do estabelecido na alínea a) do seu n.º 1.
 
+5 - Presume-se a entrada legal prevista no n.º 2 sempre que o requerente tenha vigente um contrato de prestação de serviços ou atividade profissional independente em território nacional e tenha a sua situação regularizada perante a segurança social, num caso e noutro há pelo menos 12 meses.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 28/2019 - Diário da República n.º 63/2019, Série I de 2019-03-29](https://diariodarepublica.pt/dr/detalhe/lei/28-2019-121712771), em vigor a partir de 2017-11-26
+
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2017 - Diário da República n.º 165/2017, Série I de 2017-08-28](https://diariodarepublica.pt/dr/detalhe/lei/102-2017-108063583), em vigor a partir de 2017-11-26
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 59/2017 - Diário da República n.º 146/2017, Série I de 2017-07-31](https://diariodarepublica.pt/dr/detalhe/lei/59-2017-107781373), em vigor a partir de 2017-08-05
