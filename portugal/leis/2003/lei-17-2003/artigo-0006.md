@@ -16,7 +16,7 @@ e) A listagem dos documentos juntos.
 
 3 - A Assembleia da República disponibiliza plataforma eletrónica que permita a submissão da iniciativa legislativa e a recolha dos elementos referidos no número anterior.
 
-4 - Para efeitos da obtenção do número de subscritores previsto no n.º 1, pode ser remetida cumulativamente a documentação em suporte de papel e através de plataforma eletrónica que garanta o cumprimento das exigências legais.
+4 - Para efeito de obtenção do número de subscritores previsto no n.º 1, pode ser remetida cumulativamente a documentação em suporte de papel e através de plataforma eletrónica que garanta o cumprimento das exigências legais.
 
 5 - A Assembleia da República pode solicitar aos serviços competentes da Administração Pública a verificação administrativa, por amostragem, da autenticidade da identificação dos subscritores da iniciativa legislativa.
 
@@ -25,6 +25,8 @@ e) A listagem dos documentos juntos.
 > Nota: [Artigo 2.º, Lei n.º 52/2017 - Diário da República n.º 134/2017, Série I de 2017-07-13](https://diariodarepublica.pt/dr/detalhe/lei/52-2017-107684443) O previsto no n.º 3 do presente artigo, na redação dada pela Lei n.º 52/2017, de 13 de julho, produz efeitos com o cumprimento dos requisitos técnicos aplicáveis e a entrada em funcionamento da plataforma eletrónica nele referida.
 
 > Nota: [Artigo 2.º, Lei Orgânica n.º 1/2016 - Diário da República n.º 164/2016, Série I de 2016-08-26](https://diariodarepublica.pt/dr/detalhe/lei-organica/1-2016-75207495) As alterações introduzidas ao presente artigo produzem efeitos após a respetiva efetivação pela Assembleia da República.
+
+> Retificado pelo/a [Declaração de Retificação n.º 24/2017 - Diário da República n.º 171/2017, Série I de 2017-09-05](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/24-2017-108100890), produz efeitos a partir de 2003-07-04
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 52/2017 - Diário da República n.º 134/2017, Série I de 2017-07-13](https://diariodarepublica.pt/dr/detalhe/lei/52-2017-107684443), em vigor a partir de 2017-07-14
 
