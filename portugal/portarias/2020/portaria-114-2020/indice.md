@@ -6,6 +6,8 @@
 
 [Artigo 2.º — Entrada em vigor](artigo-0002.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo](anexo/anexo.md)
 
 [Artigo 1.º — Objeto](anexo/artigo-0001.md)
@@ -14,11 +16,11 @@
 
 [Artigo 3.º — Definições](anexo/artigo-0003.md)
 
-[Artigo 4.º — Beneficiários](anexo/artigo-0004.md)
+[Artigo 4.º — Beneficiários e destinatários dos apoios](anexo/artigo-0004.md)
 
 [Artigo 5.º — Elegibilidade das operações](anexo/artigo-0005.md)
 
-[Artigo 6.º — Elegibilidade dos beneficiários](anexo/artigo-0006.md)
+[Artigo 6.º — Elegibilidade dos beneficiários e destinatários dos apoios](anexo/artigo-0006.md)
 
 [Artigo 7.º — Período de paragem](anexo/artigo-0007.md)
 
@@ -32,7 +34,7 @@
 
 [Artigo 12.º — Pagamento dos apoios](anexo/artigo-0012.md)
 
-[Artigo 13.º — Obrigações dos beneficiários](anexo/artigo-0013.md)
+[Artigo 13.º — Obrigações dos beneficiários e destinatários dos apoios](anexo/artigo-0013.md)
 
 [Artigo 14.º — Acumulação dos apoios](anexo/artigo-0014.md)
 

@@ -10,8 +10,14 @@
 
 a) No caso de paragem a realizar após a entrada em vigor do presente Regulamento, com três dias úteis de antecedência relativamente ao seu início;
 
-b) No caso de paragem já iniciada, no prazo de cinco dias úteis contados da data da entrada em vigor do presente Regulamento.
+b) No caso de paragem já iniciada, no prazo de cinco dias úteis contados da data da entrada em vigor do presente Regulamento;
+
+c) No caso de paragem que resulte de obrigação estabelecida pelas autoridades de saúde competentes, no prazo de 10 dias úteis contados da data do início da paragem, exceto quando a paragem já teve início antes da data da entrada em vigor da presente alteração, em que o prazo de 10 dias úteis é contado desde a data da entrada em vigor da presente alteração.
 
 5 - A DGRM reencaminha de imediato o teor da comunicação a que se refere o número anterior à Direção-Geral de Autoridade Marítima, que o divulgará junto das capitanias.
 
 6 - A cessação temporária de atividade da embarcação é elegível quando confirmada pela DGRM.
+
+7 - Quando as paragens resultem de obrigação estabelecida pelas autoridades de saúde competentes, devidamente comprovada, não se lhes aplica o limite máximo de 60 dias de paragem previsto no n.º 1, a duração mínima prevista no n.º 3, nem a condição prevista no n.º 3 do artigo 9.º, o que não invalida que a operação só possa ser aprovada quando tenha enquadramento orçamental.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 204-A/2020 - Diário da República n.º 165/2020, 1º Suplemento, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903), em vigor a partir de 2020-05-10

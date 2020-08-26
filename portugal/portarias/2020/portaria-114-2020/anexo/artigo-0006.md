@@ -1,6 +1,8 @@
-###### Artigo 6.º — Elegibilidade dos beneficiários
+###### Artigo 6.º — Elegibilidade dos beneficiários e destinatários dos apoios
 
-1 - Têm acesso à compensação salarial prevista no presente Regulamento os pescadores que:
+1 - Podem beneficiar da compensação financeira prevista na alínea a) do n.º 1 do artigo 8.º os armadores que cumpram as condições de elegibilidade previstas na legislação comunitária e nacional aplicável, nomeadamente deterem a sua situação tributária e contributiva regularizada perante a administração fiscal e a segurança social, podendo a mesma ser aferida até à data de apresentação do primeiro pedido de pagamento.
+
+2 - Têm acesso à compensação salarial prevista na alínea b) do n.º 1 do artigo 8.º os pescadores que:
 
 a) Tenham trabalhado a bordo de uma embarcação licenciada abrangida pela cessação temporária, ou em embarcação de apoio exclusivo ao transporte de pescado que lhe esteja associada, durante pelo menos 120 dias nos dois anos civis anteriores à data da apresentação do pedido de apoio;
 
@@ -8,6 +10,8 @@ b) Trabalhem na embarcação de pesca imobilizada ou em embarcação de apoio ex
 
 c) Estejam inscritos na segurança social;
 
-d) Tenham a sua situação tributária e contributiva regularizada perante a administração fiscal e a segurança social, podendo a mesma ser aferida até à data de apresentação do primeiro pedido de pagamento.
+d) (Revogada).
 
-2 - No caso de pescador que tenha começado a trabalhar a bordo de um navio de pesca há menos de dois anos à data de apresentação do pedido de apoio, a atividade mínima exigida na alínea a) do número anterior com referência ao período de dois anos é reduzida proporcionalmente ao tempo decorrido entre o ingresso na atividade e a data do pedido de apoio.
+3- No caso de pescador que tenha começado a trabalhar a bordo de um navio de pesca há menos de dois anos à data de apresentação do pedido de apoio, a atividade mínima exigida na alínea a) do número anterior com referência ao período de dois anos é reduzida proporcionalmente ao tempo decorrido entre o ingresso na atividade e a data do pedido de apoio.
+
+> Alterado pelo/a Artigo 4.º do/a [Portaria n.º 204-A/2020 - Diário da República n.º 165/2020, 1º Suplemento, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903), em vigor a partir de 2020-05-10

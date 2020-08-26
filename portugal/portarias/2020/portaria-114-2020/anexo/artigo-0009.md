@@ -6,6 +6,8 @@ a) No caso de paragem a realizar após a entrada em vigor do presente Regulament
 
 b) No caso de paragem já iniciada, no prazo de 20 dias úteis contados da data da entrada em vigor do presente Regulamento.
 
+c) No caso de paragem já iniciada que resulte de obrigação estabelecida pelas autoridades de saúde competentes, no prazo de 20 dias úteis contados da data da entrada em vigor da presente alteração.
+
 2 - O anúncio de abertura de candidaturas é aprovado pelo gestor do programa Mar 2020 e pode, sem prejuízo do disposto no presente Regulamento, prever, nomeadamente:
 
 a) Fases de decisão de candidaturas;
@@ -25,3 +27,5 @@ c) Cópia da inscrição dos tripulantes na segurança social, exigida na alíne
 5 - Quando se justifique, pode ser solicitada a apresentação das declarações mensais de remunerações dos tripulantes e/ou os respetivos contratos de trabalho, os quais identificam a respetiva situação profissional.
 
 6 - Na impossibilidade de apresentação imediata de algum dos documentos previstos nas alíneas a) a c) do n.º 4, pode, em coerência com o disposto na parte inicial do artigo 13.º do Decreto-Lei n.º 159/2014, de 27 de outubro, na sua redação atual, ser diferida a sua apresentação até ao primeiro pedido de pagamento, contanto que a candidatura seja instruída com declaração do beneficiário, sob compromisso de honra, em como estão cumpridos os requisitos previstos nas alíneas b) e c) do n.º 1 do artigo 6.º
+
+> Alterado pelo/a Artigo 3.º do/a [Portaria n.º 204-A/2020 - Diário da República n.º 165/2020, 1º Suplemento, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/portaria/204-a-2020-141182903), em vigor a partir de 2020-05-10
