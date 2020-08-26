@@ -84,7 +84,9 @@ nn) A permissão de que uma ou mais pessoas que incumpram o disposto nos artigos
 
 oo) O incumprimento dos deveres a observar no âmbito da organização interna constantes do artigo 90.º-A;
 
-pp) O incumprimento dos deveres a observar na conceção e comercialização de produtos e serviços constantes dos artigos 90.º-B e 90.º-C.
+pp) O incumprimento dos deveres a observar na conceção e comercialização de produtos e serviços constantes dos artigos 90.º-B e 90.º-C;
+
+qq) O incumprimento das regras relativas às práticas e políticas remuneratórias constantes do presente Regime Geral, assim como a omissão de realização de divulgações obrigatórias referentes às mesmas.
 
 2 - No caso de uma pessoa coletiva, o limite máximo da coima abstratamente aplicável é elevado ao montante correspondente a 10 % do total do volume de negócios anual líquido do exercício económico anterior à data da decisão condenatória, incluindo o rendimento bruto constituído por juros e receitas equiparadas, o rendimento proveniente de ações e de outros títulos de rendimento variável ou fixo e comissões recebidas nos termos do artigo 316.º do Regulamento (UE) n.º 575/2013, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, sempre que este montante seja determinável e superior àquele limite.
 
@@ -93,6 +95,8 @@ pp) O incumprimento dos deveres a observar na conceção e comercialização de 
 4 - Caso a pessoa coletiva seja uma filial, o rendimento bruto considerado é o rendimento bruto resultante das contas consolidadas da empresa-mãe no exercício económico anterior.
 
 > Nota: [Artigo 11.º, Lei n.º 28/2009 - Diário da República n.º 117/2009, Série I de 2009-06-19](https://diariodarepublica.pt/dr/detalhe/lei/28-2009-494791) As alterações produzidas pela Lei n.º 28/2009 ao presente artigo não se aplicam aos processos pendentes à data de 20 de junho de 2009. A esses continua a ser aplicada a legislação anterior.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 50/2020 - Diário da República n.º 165/2020, Série I de 2020-08-25](https://diariodarepublica.pt/dr/detalhe/lei/50-2020-141084326), em vigor a partir de 2020-08-26
 
 > Alterado pelo/a Artigo 7.º do/a [Lei n.º 35/2018 - Diário da República n.º 139/2018, Série I de 2018-07-20](https://diariodarepublica.pt/dr/detalhe/lei/35-2018-115740680), em vigor a partir de 2018-08-01
 
