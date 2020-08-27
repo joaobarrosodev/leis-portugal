@@ -8,7 +8,7 @@ ex 06 02 *Acacia* Mill.
 
 ex 06 02 *Acer* L.
 
-ex 06 02 *Albizia* Durazz.
+ex 06 02 [**►M2**](http://publications.europa.eu/resource/celex/32020R1214) *Albizia* Durazz., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Albizia julibrissin* Durazzini originários de Israel**◄**
 
 ex 06 02 *Alnus* Mill.
 
@@ -62,7 +62,7 @@ ex 06 02 *Prunus* L.
 
 ex 06 02 *Quercus* L.
 
-ex 06 02 *Robinia* L.
+ex 06 02 [**►M2**](http://publications.europa.eu/resource/celex/32020R1214) *Robinia* L., com exceção de vegetais para plantação em dormência enxertados com a raiz nua, com um diâmetro máximo de 2,5 cm, de *Robinia pseudoacacia* L. originários de Israel**◄**
 
 ex 06 02 *Salix* L.
 
@@ -85,9 +85,3 @@ ex 0601 10 90 ex 0601 20 90 ex 0714 90 20 *Ullucus tuberosus* Loz.
 Código NC Descrição
 
 ex 0709 99 90 *Momordica* L.
-
-4. Madeira de *Ulmus* L. originária de países terceiros ou zonas de países terceiros em que é conhecida a ocorrência de *Saperda tridentata* Olivier.
-
-Código NC Descrição
-
-ex 4403 12 00 ex 4401 22 00 ex 4401 39 00 ex 4403 99 00 ex 4407 99 *Ulmus* L.
