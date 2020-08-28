@@ -9,3 +9,5 @@ b) Apoiar a transição entre o sistema de qualificações e o mercado de trabal
 c) Promover o conhecimento sobre novas formações e competências junto das empresas e promover a criação de emprego em novas áreas;
 
 d) Apoiar a melhoria das qualificações e a reconversão da estrutura produtiva.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 206/2020 - Diário da República n.º 167/2020, Série I de 2020-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624), em vigor a partir de 2020-08-28

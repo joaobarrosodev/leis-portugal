@@ -24,4 +24,6 @@ c) Despedimento por facto imputável ao trabalhador.
 
 9 - A entidade promotora deve devolver o termo de aceitação no prazo de 10 dias úteis após a sua receção, salvo motivo atendível, sob pena de caducidade da decisão de aprovação.
 
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 206/2020 - Diário da República n.º 167/2020, Série I de 2020-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624), em vigor a partir de 2020-08-28
+
 > Alterado pelo/a Artigo 1.º do/a [Portaria n.º 70/2019 - Diário da República n.º 41/2019, Série I de 2019-02-27](https://diariodarepublica.pt/dr/detalhe/portaria/70-2019-120310625), em vigor a partir de 2019-02-28

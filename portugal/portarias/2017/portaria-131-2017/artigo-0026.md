@@ -9,3 +9,5 @@
 4 - Nos casos em que o estágio tenha terminado após 1 de junho de 2016 e antes da data de entrada em vigor da presente portaria, são admitidos os contratos de trabalho sem termo celebrados com os ex-estagiários até ao 20.º dia útil após aquela data.
 
 5 - As remissões legais ou regulamentares efetuadas para as portarias referidas no n.º 1, no âmbito do Decreto-Lei n.º 290/2009, de 12 de outubro, alterado pela Lei n.º 24/2011, de 16 de junho, e pelos Decretos-Leis n.os 131/2013, de 11 de setembro, e 108/2015, de 17 de junho, e da legislação dos financiamentos comunitários, consideram-se efetuadas para o regime estabelecido na presente portaria.
+
+> Revogado pelo/a Artigo 25.º do/a [Portaria n.º 206/2020 - Diário da República n.º 167/2020, Série I de 2020-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/206-2020-141259624), em vigor a partir de 2020-08-28
