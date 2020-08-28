@@ -9,3 +9,5 @@ a) Abrangência de públicos desfavorecidos, com maior dificuldade de integraç�
 b) Localização do posto de trabalho em território economicamente desfavorecido.
 
 3 - Os critérios de análise, que podem ser de âmbito nacional e regional, constam da matriz definida no regulamento previsto no n.º 2 do artigo 18.º
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 207/2020 - Diário da República n.º 167/2020, Série I de 2020-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625), em vigor a partir de 2020-08-28

@@ -17,3 +17,5 @@ a) Semestralmente, no caso de contrato sem termo, até ao prazo estabelecido na 
 b) Semestralmente e no final do período de duração, no caso de contrato a termo certo.
 
 5 - A entidade empregadora deve comunicar ao IEFP, I. P., a ocorrência das situações previstas no n.º 3 no prazo de 5 dias úteis.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 207/2020 - Diário da República n.º 167/2020, Série I de 2020-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625), em vigor a partir de 2020-08-28

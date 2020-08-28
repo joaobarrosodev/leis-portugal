@@ -11,3 +11,5 @@ c) Incentivar a inserção profissional de públicos com maior dificuldade de in
 d) Promover a melhoria e a qualidade do emprego, incentivando vínculos laborais mais estáveis;
 
 e) Fomentar a criação de postos de trabalho localizados em territórios economicamente desfavorecidos, de forma a reduzir as assimetrias regionais.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 207/2020 - Diário da República n.º 167/2020, Série I de 2020-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625), em vigor a partir de 2020-08-28

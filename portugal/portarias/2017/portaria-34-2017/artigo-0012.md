@@ -9,3 +9,5 @@
 4 - As candidaturas são avaliadas com base em critérios de análise, nos termos do artigo 5.º
 
 5 - Para efeitos de aprovação das candidaturas é estabelecida uma pontuação mínima.
+
+> Revogado pelo/a Artigo 21.º do/a [Portaria n.º 207/2020 - Diário da República n.º 167/2020, Série I de 2020-08-27](https://diariodarepublica.pt/dr/detalhe/portaria/207-2020-141259625), em vigor a partir de 2020-08-28
