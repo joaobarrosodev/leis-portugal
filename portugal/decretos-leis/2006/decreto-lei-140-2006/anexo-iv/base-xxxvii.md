@@ -23,3 +23,5 @@ c) Deficiências graves no estado geral das redes e demais infra-estruturas que 
 8 - Se a concessionária não retomar a concessão no prazo que lhe for fixado, pode o concedente, através do ministro responsável pela área da energia, determinar a imediata rescisão do contrato de concessão.
 
 9 - No caso de a concessionária ter retomado o exercício da concessão e continuarem a verificar-se graves deficiências no mesmo, pode o concedente, através do ministro responsável pela área da energia, ordenar novo sequestro ou determinar a imediata rescisão do contrato de concessão.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

@@ -24,4 +24,6 @@ d) Que a derrogação não prejudica a concorrência nem o bom funcionamento do 
 
 8 - A aprovação pela Comissão Europeia de uma decisão de derrogação deixa de produzir efeitos dois anos após a sua adoção, caso a construção da infraestrutura não se tenha ainda iniciado, ou cinco anos após a referida adoção, se a infraestrutura não estiver ainda operacional, salvo se a Comissão decidir que os atrasos são devidos a obstáculos relevantes, para além do controlo da entidade a quem a derrogação foi concedida.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

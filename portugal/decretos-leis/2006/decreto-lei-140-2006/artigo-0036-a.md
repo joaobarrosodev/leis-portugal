@@ -10,4 +10,6 @@
 
 5 - A ERSE publica na plataforma referida no artigo 38.º-A as conclusões dos relatórios apresentados nos termos do número anterior, com a indicação do número de reclamações recebidas e do comercializador em causa.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

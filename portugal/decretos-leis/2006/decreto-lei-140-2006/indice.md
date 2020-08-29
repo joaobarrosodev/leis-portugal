@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito de aplicação](artigo-0002.md)
@@ -13,6 +15,8 @@
 [Artigo 4.º — Princípios gerais](artigo-0004.md)
 
 ### Capítulo II — Regime de exercício das actividades da RNTIAT e RNDGN
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 5.º — Regime de exercício](artigo-0005.md)
 
@@ -30,6 +34,8 @@
 
 ### Capítulo III — Composição e planeamento da RNTIAT e da RNDGN e gestão técnica global do SNGN
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 11.º — Composição da RNTIAT e da RNDGN](artigo-0011.md)
 
 [Artigo 12.º — Planeamento da RNTIAT](artigo-0012.md)
@@ -44,11 +50,15 @@
 
 ### Capítulo IV — Actividade de transporte de gás natural
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 14.º — Âmbito](artigo-0014.md)
 
 [Artigo 15.º — Obrigações do operador da RNTGN](artigo-0015.md)
 
 ### Capítulo V — Actividade de armazenamento subterrâneo de gás natural
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 16.º — Âmbito](artigo-0016.md)
 
@@ -58,11 +68,15 @@
 
 ### Capítulo VI — Actividade de recepção, armazenamento e regaseificação de GNL em terminais de GNL
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 18.º — Âmbito](artigo-0018.md)
 
 [Artigo 19.º — Obrigações dos operadores de terminal de GNL](artigo-0019.md)
 
 ### Capítulo VII — Actividade de distribuição de gás natural em regime de serviço público
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 20.º — Âmbito](artigo-0020.md)
 
@@ -88,11 +102,15 @@
 
 ### Capítulo VIII — Licenças para utilização privativa de gás natural e para a exploração de postos de enchimento
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 30.º — Licenças para utilização privativa de gás natural](artigo-0030.md)
 
 [Artigo 31.º — Licenças para a exploração de postos de enchimento](artigo-0031.md)
 
 ### Capítulo IX — Comercialização de gás natural
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 32.º — Regime de exercício](artigo-0032.md)
 
@@ -140,6 +158,8 @@
 
 ### Capítulo X — Mercado organizado
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 45.º — Mercado organizado](artigo-0045.md)
 
 [Artigo 46.º — Operadores de mercado](artigo-0046.md)
@@ -147,6 +167,8 @@
 [Artigo 46.º-A — Integração da gestão de mercados organizados](artigo-0046-a.md)
 
 ### Capítulo XI — Segurança do abastecimento
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 47.º — Garantia da segurança do abastecimento de gás natural](artigo-0047.md)
 
@@ -176,6 +198,8 @@
 
 ### Capítulo XII — Regulamentação
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 54.º — Regulamentação](artigo-0054.md)
 
 [Artigo 55.º — Regulamento do acesso às redes, às infra-estruturas e às interligações](artigo-0055.md)
@@ -204,6 +228,8 @@
 
 > Nota: [Artigo 12.º, Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437) A revogação do presente capítulo, em particular do artigo 66.º, relativo à modificação do contrato de concessão do serviço público de importação, transporte e fornecimento de gás natural da TRANSGÁS - Sociedade Portuguesa de Gás Natural, S. A., concretizada através da Resolução do Conselho de Ministros n.º 109/2006, de 23 de agosto, que aprovou a minuta do contrato que regula a referida modificação, não prejudica os direitos e garantias, bem como os deveres e obrigações cometidos às entidades nele referidas. A presente revogação não prejudica igualmente a vigência das bases das concessões, tal como alteradas pelo presente diploma, que constituem os anexos i, ii, iii e iv do Decreto-Lei n.º 140/2006, de 26 de julho, que dele fazem parte integrante.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25
 
 [Artigo 64.º — Abertura do mercado de gás natural](artigo-0064.md)
@@ -223,6 +249,8 @@
 [Artigo 71.º — Manutenção transitória do fornecimento de gás natural](artigo-0071.md)
 
 ### Capítulo XIV — Disposições finais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 72.º — Derrogação relacionada com novas infra-estruturas](artigo-0072.md)
 
@@ -250,7 +278,11 @@
 
 ## Anexo I — (a que se refere o n.º 1 do artigo 68.º) Bases da concessão da actividade de transporte de gás natural através da Rede Nacional de Transporte de Gás Natural
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base I — Objecto da concessão](anexo-i/base-i.md)
 
@@ -266,6 +298,8 @@
 
 ### Capítulo II — Bens e meios afectos à concessão
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base VII — Bens e meios afectos à concessão](anexo-i/base-vii.md)
 
 [Base VIII — Inventário do património](anexo-i/base-viii.md)
@@ -278,6 +312,8 @@
 
 ### Capítulo III — Sociedade concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XII — Objecto social, sede e acções da sociedade](anexo-i/base-xii.md)
 
 [Base XIII — Deliberações da concessionária e acordos entre accionistas](anexo-i/base-xiii.md)
@@ -286,6 +322,8 @@
 
 ### Capítulo IV — Construção, planeamento, remodelação e expansão das infra-estruturas
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XV — Projectos](anexo-i/base-xv.md)
 
 [Base XVI — Direitos e deveres decorrentes da aprovação dos projectos](anexo-i/base-xvi.md)
@@ -293,6 +331,8 @@
 [Base XVII — Planeamento, remodelação e expansão da RNTGN](anexo-i/base-xvii.md)
 
 ### Capítulo V — Exploração das infra-estruturas
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XVIII — Condições de exploração](anexo-i/base-xviii.md)
 
@@ -314,6 +354,8 @@
 
 ### Capítulo VI — Gestão técnica global do SNGN, planeamento da RNTIAT e segurança do abastecimento
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXVII — Gestão técnica global do SNGN](anexo-i/base-xxvii.md)
 
 [Base XXVII-A — Informações no âmbito da gestão técnica global do SNGN](anexo-i/base-xxvii-a.md)
@@ -326,11 +368,15 @@
 
 ### Capítulo VII — Garantias e fiscalização do cumprimento das obrigações da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXXI — Caução](anexo-i/base-xxxi.md)
 
 [Base XXXII — Supervisão, acompanhamento e fiscalização](anexo-i/base-xxxii.md)
 
 ### Capítulo VIII — Modificações objectivas e subjectivas da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXIII — Alteração do contrato de concessão](anexo-i/base-xxxiii.md)
 
@@ -338,11 +384,15 @@
 
 ### Capítulo IX — Condição económica e financeira da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXXV — Equilíbrio económico e financeiro da concessão](anexo-i/base-xxxv.md)
 
 [Base XXXVI — Reposição do equilíbrio económico e financeiro](anexo-i/base-xxxvi.md)
 
 ### Capítulo X — Incumprimento do contrato de concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXVII — Responsabilidade da concessionária por incumprimento](anexo-i/base-xxxvii.md)
 
@@ -351,6 +401,8 @@
 [Base XXXIX — Sequestro](anexo-i/base-xxxix.md)
 
 ### Capítulo XI — Extinção da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XL — Casos de extinção da concessão](anexo-i/base-xl.md)
 
@@ -366,13 +418,19 @@
 
 ### Capítulo XII — Disposições diversas
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XLVI — Exercício dos poderes do concedente](anexo-i/base-xlvi.md)
 
 [Base XLVII — Resolução de diferendos](anexo-i/base-xlvii.md)
 
 ## Anexo II — (a que se refere o n.º 2 do artigo 66.º e o n.º 1 do artigo 68.º) Bases das concessões da actividade de armazenamento subterrâneo de gás natural
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base I — Objecto da concessão](anexo-ii/base-i.md)
 
@@ -388,6 +446,8 @@
 
 ### Capítulo II — Bens e meios afectos à concessão
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base VII — Bens e meios afectos à concessão](anexo-ii/base-vii.md)
 
 [Base VIII — Inventário do património](anexo-ii/base-viii.md)
@@ -400,6 +460,8 @@
 
 ### Capítulo III — Sociedade concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XII — Objecto social, sede e forma](anexo-ii/base-xii.md)
 
 [Base XIII — Acções da concessionária](anexo-ii/base-xiii.md)
@@ -410,6 +472,8 @@
 
 ### Capítulo IV — Construção, planeamento, remodelação e expansão das infra-estruturas
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XVI — Projectos](anexo-ii/base-xvi.md)
 
 [Base XVII — Direitos e deveres decorrentes da aprovação dos projectos](anexo-ii/base-xvii.md)
@@ -417,6 +481,8 @@
 [Base XVIII — Planeamento, remodelação e expansão das infra-estruturas](anexo-ii/base-xviii.md)
 
 ### Capítulo V — Exploração das infra-estruturas
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XIX — Condições de exploração](anexo-ii/base-xix.md)
 
@@ -440,11 +506,15 @@
 
 ### Capítulo VI — Garantias e fiscalização do cumprimento das obrigações da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXIV — Caução](anexo-ii/base-xxiv-2.md)
 
 [Base XXX — Supervisão, acompanhamento, fiscalização e regulação](anexo-ii/base-xxx.md)
 
 ### Capítulo VII — Modificações objectivas e subjectivas da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXI — Alteração do contrato de concessão](anexo-ii/base-xxxi.md)
 
@@ -452,11 +522,15 @@
 
 ### Capítulo VIII — Condição económica e financeira da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXXIII — Equilíbrio económico e financeiro da concessão](anexo-ii/base-xxxiii.md)
 
 [Base XXXIV — Reposição do equilíbrio económico e financeiro](anexo-ii/base-xxxiv.md)
 
 ### Capítulo IX — Incumprimento do contrato de concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXV — Responsabilidade da concessionária por incumprimento](anexo-ii/base-xxxv.md)
 
@@ -465,6 +539,8 @@
 [Base XXXVII — Sequestro](anexo-ii/base-xxxvii.md)
 
 ### Capítulo X — Suspensão e extinção da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXVIII — Casos de extinção da concessão](anexo-ii/base-xxxviii.md)
 
@@ -480,13 +556,19 @@
 
 ### Capítulo XI — Disposições diversas
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XLIV — Exercício dos poderes do concedente](anexo-ii/base-xliv.md)
 
 [Base XLV — Resolução de diferendos](anexo-ii/base-xlv.md)
 
 ## Anexo III — (a que se refere o n.º 1 do artigo 68.º) Bases das concessões da actividade de recepção, armazenamento e regaseificação de gás natural liquefeito em terminais de GNL
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base I — Objecto da concessão](anexo-iii/base-i.md)
 
@@ -502,6 +584,8 @@
 
 ### Capítulo II — Bens e meios afectos à concessão
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base VII — Bens e meios afectos à concessão](anexo-iii/base-vii.md)
 
 [Base VIII — Inventário do património](anexo-iii/base-viii.md)
@@ -514,6 +598,8 @@
 
 ### Capítulo III — Sociedade concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XII — Objecto social, sede e forma](anexo-iii/base-xii.md)
 
 [Base XIII — Acções da concessionária](anexo-iii/base-xiii.md)
@@ -524,6 +610,8 @@
 
 ### Capítulo IV — Construção, planeamento, remodelação e expansão das infra-estruturas
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XVI — Projectos](anexo-iii/base-xvi.md)
 
 [Base XVII — Direitos e deveres decorrentes da aprovação dos projectos](anexo-iii/base-xvii.md)
@@ -531,6 +619,8 @@
 [Base XVIII — Planeamento, remodelação e expansão das infra-estruturas](anexo-iii/base-xviii.md)
 
 ### Capítulo V — Exploração das infra-estruturas
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XIX — Condições de exploração](anexo-iii/base-xix.md)
 
@@ -554,11 +644,15 @@
 
 ### Capítulo VI — Garantias e fiscalização do cumprimento das obrigações da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXIX — Caução](anexo-iii/base-xxix.md)
 
 [Base XXX — Supervisão, acompanhamento, fiscalização e regulação](anexo-iii/base-xxx.md)
 
 ### Capítulo VII — Modificações objectivas e subjectivas da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXI — Alteração do contrato de concessão](anexo-iii/base-xxxi.md)
 
@@ -566,11 +660,15 @@
 
 ### Capítulo VIII — Condição económica e financeira da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXXIII — Equilíbrio económico e financeiro do contrato](anexo-iii/base-xxxiii.md)
 
 [Base XXXIV — Reposição do equilíbrio económico e financeiro](anexo-iii/base-xxxiv.md)
 
 ### Capítulo IX — Incumprimento do contrato de concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXV — Responsabilidade da concessionária por incumprimento](anexo-iii/base-xxxv.md)
 
@@ -579,6 +677,8 @@
 [Base XXXVII — Sequestro](anexo-iii/base-xxxvii.md)
 
 ### Capítulo X — Suspensão e extinção da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXVIII — Casos de extinção da concessão](anexo-iii/base-xxxviii.md)
 
@@ -594,13 +694,19 @@
 
 ### Capítulo XI — Disposições diversas
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XLIV — Exercício dos poderes do concedente](anexo-iii/base-xliv.md)
 
 [Base XLV — Resolução de diferendos](anexo-iii/base-xlv.md)
 
 ## Anexo IV — (a que se refere o n.º 1 do artigo 70.º) Bases das concessões da actividade de distribuição de gás natural
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 ### Capítulo I — Disposições e princípios gerais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base I — Objecto da concessão](anexo-iv/base-i.md)
 
@@ -616,6 +722,8 @@
 
 ### Capítulo II — Bens e meios afectos à concessão
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base VII — Bens e meios afectos à concessão](anexo-iv/base-vii.md)
 
 [Base VIII — Inventário do património](anexo-iv/base-viii.md)
@@ -628,6 +736,8 @@
 
 ### Capítulo III — Sociedade concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XII — Objecto social, sede e forma](anexo-iv/base-xii.md)
 
 [Base XIII — Acções da concessionária](anexo-iv/base-xiii.md)
@@ -638,6 +748,8 @@
 
 ### Capítulo IV — Construção, planeamento, remodelação e expansão das infra-estruturas
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XVI — Projectos](anexo-iv/base-xvi.md)
 
 [Base XVII — Direitos e deveres decorrentes da aprovação dos projectos](anexo-iv/base-xvii.md)
@@ -645,6 +757,8 @@
 [Base XVIII — Planeamento, remodelação e expansão das redes e demais infra-estruturas](anexo-iv/base-xviii.md)
 
 ### Capítulo V — Exploração das infra-estruturas
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XIX — Condições de exploração](anexo-iv/base-xix.md)
 
@@ -668,11 +782,15 @@
 
 ### Capítulo VI — Garantias e fiscalização do cumprimento das obrigações da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXIX — Caução](anexo-iv/base-xxix.md)
 
 [Base XXX — Fiscalização e regulação](anexo-iv/base-xxx.md)
 
 ### Capítulo VII — Modificações objectivas e subjectivas da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXI — Alteração do contrato de concessão](anexo-iv/base-xxxi.md)
 
@@ -680,11 +798,15 @@
 
 ### Capítulo VIII — Condição económica e financeira da concessionária
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Base XXXIII — Equilíbrio económico e financeiro da concessão](anexo-iv/base-xxxiii.md)
 
 [Base XXXIV — Reposição do equilíbrio económico e financeiro](anexo-iv/base-xxxiv.md)
 
 ### Capítulo IX — Incumprimento do contrato de concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXV — Responsabilidade da concessionária por incumprimento](anexo-iv/base-xxxv.md)
 
@@ -693,6 +815,8 @@
 [Base XXXVII — Sequestro](anexo-iv/base-xxxvii.md)
 
 ### Capítulo X — Suspensão e extinção da concessão
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XXXVIII — Casos de extinção da concessão](anexo-iv/base-xxxviii.md)
 
@@ -707,6 +831,8 @@
 [Base XLIII — Rescisão do contrato de concessão pela concessionária](anexo-iv/base-xliii.md)
 
 ### Capítulo XI — Disposições diversas
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Base XLIV — Exercício dos poderes do concedente](anexo-iv/base-xliv.md)
 

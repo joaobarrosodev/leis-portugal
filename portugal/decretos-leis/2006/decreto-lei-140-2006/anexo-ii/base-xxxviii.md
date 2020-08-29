@@ -7,3 +7,5 @@
 3 - Da transmissão prevista no número anterior excluem-se os fundos ou reservas consignados à garantia ou cobertura de obrigações da concessionária de cujo cumprimento lhe seja dada quitação pelo concedente, a qual se presume se decorrido um ano sobre a extinção da concessão não houver declaração em contrário do concedente, através do ministro responsável pela área da energia.
 
 4 - A tomada de posse da concessão pelo concedente é precedida de vistoria ad perpetuam rei memoriam, realizada pelo concedente, a que assistem representantes da concessionária, destinada à verificação do estado de conservação e manutenção dos bens, devendo ser lavrado o respectivo auto.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

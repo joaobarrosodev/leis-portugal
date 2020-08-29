@@ -20,4 +20,6 @@ d) Emitir ordens, determinações, diretivas ou instruções, no âmbito dos pod
 
 6 - A concessionária deve constituir e manter um seguro de acidentes pessoais, de montante a definir no contrato de concessão, de modo a cobrir os riscos inerentes ao exercício pelo pessoal das entidades fiscalizadora e reguladora das suas funções nas instalações da concessionária.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

@@ -27,3 +27,5 @@ f) Os direitos privativos de propriedade intelectual e industrial de que a conce
 g) Quaisquer fundos ou reservas consignados à garantia do cumprimento das obrigações da concessionária por força de obrigação emergente da lei ou do contrato de concessão e enquanto durar essa vinculação;
 
 h) As relações e posições jurídicas directamente relacionadas com a concessão, nomeadamente laborais, de empreitada, de locação e de prestação de serviços.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

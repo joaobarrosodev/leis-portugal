@@ -7,3 +7,5 @@
 3 - Exceptua-se do disposto no número anterior a oneração de acções efectuada em benefício das entidades financiadoras de qualquer das actividades que integram o objecto da concessão, e no âmbito dos contratos de financiamento que venham a ser celebrados pela concessionária para o efeito, desde que as entidades financiadoras assumam, nos referidos contratos, a obrigação de obter a autorização prévia do concedente em caso de execução das garantias de que resulte a transmissão a terceiros das acções oneradas.
 
 4 - A oneração de acções referida no número anterior deve, em qualquer caso, ser comunicada ao concedente, a quem deve ser enviada, no prazo de 30 dias a contar a partir da data em que seja constituída, cópia autenticada do documento que formaliza a oneração e, bem assim, informação detalhada sobre quaisquer outros termos e condições que sejam estabelecidos.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

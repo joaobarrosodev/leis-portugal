@@ -12,4 +12,6 @@
 
 6 - Caso os operadores não cheguem a um entendimento relativamente às matérias constantes dos n.os 2, 3 e 4, pode a DGEG, a todo o tempo, emitir, sob a forma de despacho, um manual de procedimentos a tal respeitante, com base nas propostas dos operadores.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Aditado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

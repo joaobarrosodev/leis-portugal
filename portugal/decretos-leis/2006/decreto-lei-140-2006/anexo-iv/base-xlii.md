@@ -33,3 +33,5 @@ i) Recusa da reconstituição atempada da caução.
 7 - A comunicação da decisão de rescisão referida no n.º 5 produz efeitos imediatos, independentemente de qualquer outra formalidade.
 
 8 - A rescisão do contrato de concessão pelo concedente implica a transmissão gratuita de todos os bens e meios afectos à concessão para o concedente sem qualquer indemnização e, bem assim, a perda da caução prestada em garantia do pontual e integral cumprimento do contrato, sem prejuízo do direito de o concedente ser indemnizado pelos prejuízos sofridos nos termos gerais de direito.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

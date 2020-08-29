@@ -11,3 +11,5 @@
 5 - O valor máximo das multas estabelecido na presente base é actualizado em Janeiro de cada ano, de acordo com o índice de preços no consumidor no continente, excluindo habitação, publicado pelo Instituto Nacional de Estatística, referente ao ano anterior.
 
 6 - A aplicação de multas não prejudica a aplicação de outras sanções contratuais nem de outras sanções previstas na lei ou em regulamento nem isenta a concessionária da responsabilidade civil, criminal e contra-ordenacional em que incorrer perante o concedente ou terceiro.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

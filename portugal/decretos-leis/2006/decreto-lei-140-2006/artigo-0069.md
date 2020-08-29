@@ -14,4 +14,6 @@ c) Prestar os serviços contratados nas condições acordadas e de acordo com as
 
 4 - As concessionárias devem publicitar as condições de acesso às infra-estruturas e aos serviços de sistema e remeter à DGGE e à ERSE, no prazo de 15 dias a contar a partir da respectiva celebração, cópia dos contratos celebrados transitoriamente ao abrigo do disposto no n.º 1.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Revogado pelo/a Artigo 12.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

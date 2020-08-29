@@ -5,3 +5,5 @@
 2 - As interrupções das actividades objecto da concessão por razões de serviço têm lugar quando haja necessidade imperiosa de realizar manobras ou trabalhos de ligação, reparação ou conservação das infra-estruturas ou instalações, desde que tenham sido esgotadas todas as possibilidades alternativas.
 
 3 - Nas situações referidas nos números anteriores, a concessionária deve avisar os utilizadores das respectivas infra-estruturas e instalações que possam vir a ser afectados, com a antecedência mínima de trinta e seis horas, salvo no caso da realização de trabalhos que a segurança de pessoas e bens torne inadiáveis ou quando haja necessidade urgente de trabalhos para garantir a segurança das infra-estruturas ou instalações.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

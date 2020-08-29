@@ -21,3 +21,5 @@ d) Quaisquer fundos ou reservas consignados à garantia do cumprimento das obrig
 e) As relações e posições jurídicas directamente relacionadas com a concessão, nomeadamente laborais, de empreitada, de locação e de prestação de serviços;
 
 f) Os activos incorpóreos correspondentes aos investimentos realizados pelas concessionárias associados aos processos de conversão de clientes para gás natural.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

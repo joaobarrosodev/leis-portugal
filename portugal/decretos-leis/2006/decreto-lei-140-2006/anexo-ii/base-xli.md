@@ -11,3 +11,5 @@
 5 - O valor contabilístico dos bens referidos no número anterior, à data do resgate, entende-se líquido de amortizações e de comparticipações financeiras e subsídios a fundo perdido, incluindo-se nestes o valor dos bens cedidos pelo concedente.
 
 6 - Para os efeitos do cálculo da indemnização, o valor dos bens que se encontrem anormalmente depreciados ou deteriorados devido a deficiência da concessionária na sua manutenção ou reparação, é determinado de acordo com o seu estado de funcionamento efectivo.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

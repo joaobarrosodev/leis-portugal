@@ -13,3 +13,5 @@
 6 - A caução só pode ser levantada pela concessionária um ano após a data da extinção do contrato de concessão ou antes de decorrido aquele prazo por determinação expressa do concedente, através do ministro responsável pela área da energia, mas sempre após a extinção da concessão.
 
 7 - A caução prevista nesta base bem como outras que a concessionária venha a estar obrigada a constituir a favor do concedente devem ser prestadas por depósito em dinheiro ou por garantia bancária autónoma à primeira solicitação, cujo texto deve ser previamente aprovado pelo concedente.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

@@ -14,4 +14,6 @@
 
 7 - As medidas que sejam tomadas ao abrigo do presente artigo são comunicadas e, no caso previsto no número anterior, devidamente fundamentadas à Comissão Europeia, e devem permitir que os operadores de mercado, sempre que tal seja possível ou adequado, deem uma primeira resposta às situações de perturbação no aprovisionamento.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

@@ -13,3 +13,5 @@ c) Proceder à expropriação, por utilidade pública e urgente, nos termos da l
 3 - Cabe à concessionária o pagamento das indemnizações decorrentes do exercício dos direitos referidos no n.º 1.
 
 4 - No atravessamento de terrenos do domínio público ou dos particulares, a concessionária deve adoptar os procedimentos estabelecidos na legislação aplicável e proceder à reparação de todos os prejuízos que resultem dos trabalhos executados.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

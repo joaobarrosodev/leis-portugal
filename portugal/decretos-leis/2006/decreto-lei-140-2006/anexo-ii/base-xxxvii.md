@@ -24,4 +24,6 @@ c) Deficiências graves no estado geral das infraestruturas, instalações ou eq
 
 9 - No caso de a concessionária ter retomado o exercício da concessão e continuarem a verificar-se graves deficiências no mesmo, pode o concedente, através do ministro responsável pela área da energia, ordenar novo sequestro ou determinar a imediata rescisão do contrato de concessão.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

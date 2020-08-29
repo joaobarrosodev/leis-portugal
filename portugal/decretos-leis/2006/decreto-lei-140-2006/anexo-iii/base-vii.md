@@ -25,3 +25,5 @@ e) Quaisquer fundos ou reservas consignados à garantia do cumprimento das obrig
 f) As relações e posições jurídicas directamente relacionadas com a concessão, nomeadamente laborais, de empreitada, de locação e de prestação de serviços.
 
 3 - Os bens referidos no n.º 1 e na alínea a) do n.º 2 são considerados, para os efeitos da aplicação do regime de oneração e transmissão dos bens afectos à concessão, como infra-estruturas de serviço público que integram a concessão.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

@@ -15,3 +15,5 @@
 7 - A concessionária fica obrigada a comunicar ao concedente a ocorrência de qualquer evento qualificável como caso de força maior, bem como a indicar, no mais curto prazo possível, quais as obrigações emergentes do contrato de concessão cujo cumprimento, no seu entender, se encontra impedido ou dificultado por força de tal ocorrência e, bem assim, se for o caso, as medidas que tomou ou pretende tomar para fazer face à situação ocorrida a fim de mitigar o impacte do referido evento e os respectivos custos.
 
 8 - A concessionária deve, em qualquer caso, tomar imediatamente as medidas que sejam necessárias para assegurar a retoma normal das obrigações suspensas, constituindo estrita obrigação da concessionária mitigar, por qualquer meio razoável e apropriado ao seu dispor, os efeitos da verificação de um caso de força maior.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

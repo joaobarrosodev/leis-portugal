@@ -11,3 +11,5 @@
 5 - A concessionária pode impor aos consumidores, sempre que o exijam razões de segurança, a substituição, reparação ou adaptação dos respectivos equipamentos de ligação ou de recepção.
 
 6 - A concessionária tem o direito de montar, nas instalações dos consumidores, equipamentos de medida ou de telemedida, bem como sistemas de protecção nos pontos de ligação da sua rede com essas instalações.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

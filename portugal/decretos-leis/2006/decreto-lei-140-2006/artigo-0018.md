@@ -9,3 +9,5 @@ a) A recepção, o armazenamento, o tratamento e a regaseificação de GNL e a e
 b) A construção, manutenção, operação e exploração das respectivas infra-estruturas e instalações.
 
 3 - A área e a localização geográfica dos terminais de GNL são definidas nos respectivos contratos de concessão.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29

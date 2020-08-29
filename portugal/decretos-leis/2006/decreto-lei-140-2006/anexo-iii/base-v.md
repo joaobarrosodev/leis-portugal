@@ -22,4 +22,6 @@ h) Fornecer os serviços destinados a satisfazer, de forma transparente e não d
 
 i) Solicitar aos agentes de mercado que garantam que o GNL descarregado dos navios metaneiros para o terminal respeita as especificações de qualidade dispostas na legislação e regulamentação aplicáveis, em coordenação com o operador da rede de transporte no quadro da gestão técnica global do SNGN.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 231/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/231-2012-192437), em vigor a partir de 2012-11-25

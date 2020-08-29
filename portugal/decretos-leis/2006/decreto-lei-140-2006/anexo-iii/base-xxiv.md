@@ -9,3 +9,5 @@ b) Incumprimento grave dos regulamentos aplicáveis ou, em caso de emergência, 
 c) Incumprimento de obrigações contratuais que expressamente estabeleçam esta sanção.
 
 2 - A concessionária pode, ainda, interromper unilateralmente a prestação do serviço público concessionado aos utilizadores que causem perturbações que afectem a qualidade do serviço prestado, quando, uma vez identificadas as causas perturbadoras, os utilizadores, após aviso da concessionária, não corrijam as anomalias em prazo adequado, tendo em consideração os trabalhos a realizar.
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
