@@ -24,6 +24,8 @@
 
 ## Parte I — Parte geral
 
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 49/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/49-2020-140950564)
+
 ### Capítulo I — Princípios e regras gerais
 
 [Artigo 1.º — Objecto](anexo/artigo-0001.md)
