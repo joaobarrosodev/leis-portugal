@@ -22,6 +22,8 @@ i) As importações de gás, através de uma rede de gás natural ou de qualquer
 
 j) As importações de triciclos, cadeiras de rodas, com ou sem motor, automóveis ligeiros de passageiros ou mistos para uso próprio das pessoas com deficiência, de acordo com os condicionalismos previstos no Código do Imposto sobre Veículos, devendo o benefício ser requerido nos termos estabelecidos naquele Código.
 
+l) As importações de bens, quando o IVA for declarado ao abrigo do regime especial aplicável às vendas à distância de bens importados e, no momento do desalfandegamento, for indicado na declaração aduaneira de importação o número individual de identificação do fornecedor, atribuído para efeito da aplicação daquele regime.
+
 2 - Estão isentas do imposto as importações de bens efectuadas:
 
 a) No âmbito de acordos e convénios internacionais de que Portugal seja parte, nas condições e limites acordados;
@@ -47,5 +49,7 @@ IV) As de pesca costeira;
 V) As de guerra com pavilhão português;
 
 b) Combustíveis e carburantes que não sejam os contidos nos depósitos normais.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01

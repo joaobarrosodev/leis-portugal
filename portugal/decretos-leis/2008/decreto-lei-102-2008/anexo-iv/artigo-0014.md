@@ -44,6 +44,8 @@ u) As transmissões para o Banco de Portugal de ouro em barra ou em outras forma
 
 v) As transmissões de bens e as prestações de serviços destinadas às forças armadas de qualquer outro Estado que seja parte no Tratado do Atlântico Norte, que não seja o Estado membro da Comunidade Europeia para o qual os bens são expedidos ou os serviços prestados, para uso dessas forças armadas ou do elemento civil que as acompanham, ou para o aprovisionamento das respectivas messes ou cantinas, quando as referidas forças se encontrem afectas ao esforço comum de defesa.
 
+x) As transmissões de bens efetuadas ao sujeito passivo que facilitar a sua transmissão dentro da União Europeia nas situações abrangidas pelo n.º 10 do artigo 3.º
+
 2 - As isenções referidas nas alíneas d), e) e h) do número anterior, no que se refere às transmissões de bebidas, efectivam-se através do exercício do direito à dedução ou da restituição do imposto, não se considerando, para o efeito, o disposto na alínea d) do n.º 1 do artigo 21.º
 
 3 - Para efeitos do estabelecido neste Código, entende-se por bens de abastecimento:
@@ -57,5 +59,7 @@ c) Os produtos acessórios destinados à preparação, tratamento e conservaçã
 4 - Para efeitos do presente artigo, é assimilado ao transporte de pessoas provenientes ou com destino ao estrangeiro o de pessoas com proveniência ou com destino às Regiões Autónomas e ainda o transporte de pessoas entre as ilhas das mesmas Regiões.
 
 5 - As isenções das alíneas d) e f) do n.º 1 não se aplicam às operações aí referidas quando se destinem ou respeitem a barcos desportivos ou de recreio.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 134/2010 - Diário da República n.º 249/2010, Série I de 2010-12-27](https://diariodarepublica.pt/dr/detalhe/decreto-lei/134-2010-306581), em vigor a partir de 2011-01-01

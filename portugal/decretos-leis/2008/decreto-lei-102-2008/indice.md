@@ -40,7 +40,7 @@
 
 [Artigo 6.º — Localização das operações](anexo-iv/artigo-0006.md)
 
-[Artigo 6.º-A — Derrogação à regra de localização no Estado-Membro do adquirente](anexo-iv/artigo-0006-a.md)
+[Artigo 6.º-A — Derrogação a regras de localização no Estado-Membro de destino](anexo-iv/artigo-0006-a.md)
 
 [Artigo 7.º — Facto gerador e exigibilidade do imposto](anexo-iv/artigo-0007.md)
 
@@ -160,6 +160,8 @@
 
 [Artigo 51.º — Registo dos bens de investimento](anexo-iv/artigo-0051.md)
 
+[Artigo 51.º-A — Obrigação de conservação de registos pelas interfaces eletrónicas](anexo-iv/artigo-0051-a.md)
+
 [Artigo 52.º — Prazo de arquivo e conservação de livros, registos e documentos de suporte](anexo-iv/artigo-0052.md)
 
 #### Secção IV — Regimes especiais
@@ -253,6 +255,10 @@
 [Artigo 79.º — Responsabilidade solidária do adquirente](anexo-iv/artigo-0079.md)
 
 [Artigo 80.º — Responsabilidade solidária dos sujeitos passivos](anexo-iv/artigo-0080.md)
+
+[Artigo 80.º-A — Responsabilidade solidária das interfaces eletrónicas](anexo-iv/artigo-0080-a.md)
+
+[Artigo 80.º-B — Devedor do imposto](anexo-iv/artigo-0080-b.md)
 
 [Artigo 81.º — Volume de negócios dos sujeitos passivos isentos com actividade acessória tributável](anexo-iv/artigo-0081.md)
 

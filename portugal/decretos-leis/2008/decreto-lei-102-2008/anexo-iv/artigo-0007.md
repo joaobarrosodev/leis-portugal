@@ -40,6 +40,10 @@ a) Se se verificar a realização, pelo sujeito passivo que procede à cessão d
 
 b) Se se verificar a caducidade do direito de o respetivo titular obter a transmissão de bens ou a prestação de serviços a que o vale de finalidade múltipla diz respeito, sem que o sujeito passivo que procedeu à cessão lhe restitua a contraprestação paga, o imposto relativo à prestação de serviços de colocação à disposição, a título oneroso, do referido direito é devido e exigível no momento em que o mesmo caducar.
 
+16 - Nas transmissões de bens efetuadas a um sujeito passivo nas condições previstas nos n.os 9 e 10 do artigo 3.º e nas transmissões de bens por este efetuadas nas mesmas condições, o imposto é devido e torna-se exigível na data em que o pagamento tenha sido aceite.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 47/2020 - Diário da República n.º 164/2020, Série I de 2020-08-24](https://diariodarepublica.pt/dr/detalhe/lei/47-2020-140950562), em vigor a partir de 2021-01-01
+
 > Alterado pelo/a Artigo 275.º do/a [Lei n.º 71/2018 - Diário da República n.º 251/2018, Série I de 2018-12-31](https://diariodarepublica.pt/dr/detalhe/lei/71-2018-117537583), em vigor a partir de 2019-01-01
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 197/2012 - Diário da República n.º 164/2012, Série I de 2012-08-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/197-2012-174548), em vigor a partir de 2013-01-01
