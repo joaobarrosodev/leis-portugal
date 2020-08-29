@@ -4,6 +4,8 @@
 
 ### Capítulo I — Disposições gerais
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 1.º — Objecto](artigo-0001.md)
 
 [Artigo 2.º — Âmbito](artigo-0002.md)
@@ -24,7 +26,11 @@
 
 ### Capítulo II — Organização, regime de actividades e funcionamento
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 #### Secção I — Composição do Sistema Nacional de Gás Natural
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 10.º — Sistema Nacional de Gás Natural](artigo-0010.md)
 
@@ -38,7 +44,11 @@
 
 #### Secção II — Exploração de redes de transporte, de infra-estruturas de armazenamento subterrâneo e de terminais de GNL
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 ##### Subsecção I — Regime de exercício, composição e operação
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 15.º — Regime de exercício](artigo-0015.md)
 
@@ -76,6 +86,8 @@
 
 ##### Subsecção II — Operador de transporte independente
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436)
 
 [Artigo 22.º-A — Ativos, equipamento, pessoal e identidade](artigo-0022-a.md)
@@ -102,6 +114,8 @@
 
 ##### Subsecção III — Ligação e acesso às infraestruturas da RNTIAT
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436)
 
 [Artigo 24.º — Acesso regulado às infra-estruturas da RNTIAT](artigo-0024.md)
@@ -112,11 +126,15 @@
 
 ##### Subsecção IV — Relacionamento comercial
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
 
 [Artigo 25.º — Relacionamento dos operadores da RNTIAT](artigo-0025.md)
 
 ##### Subsecção V — Planeamento
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 > Aditado pelo/a Artigo 4.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2010-10-27
 
@@ -124,7 +142,11 @@
 
 #### Secção III — Exploração das redes de distribuição de gás natural
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 ##### Subsecção I — Regime de exercício, composição e operação
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 27.º — Regime de exercício](artigo-0027.md)
 
@@ -142,19 +164,27 @@
 
 ##### Subsecção II — Ligação e acesso às redes de distribuição
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 33.º — Ligação às redes de distribuição](artigo-0033.md)
 
 [Artigo 34.º — Acesso às redes de distribuição](artigo-0034.md)
 
 ##### Subsecção III — Relacionamento comercial
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 35.º — Relacionamento das concessionárias e licenciadas das redes de distribuição](artigo-0035.md)
 
 ##### Subsecção IV — Planeamento das redes de distribuição
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 36.º — Planeamento da RNDGN](artigo-0036.md)
 
 ##### Subsecção V — Redes de distribuição fechadas
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 > Aditado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022)
 
@@ -162,7 +192,11 @@
 
 #### Secção IV — Comercialização de gás natural
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 ##### Subsecção I — Regime do exercício
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 37.º — Regime do exercício](artigo-0037.md)
 
@@ -174,6 +208,8 @@
 
 ##### Subsecção II — Relacionamento comercial
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 39.º — Relacionamento dos comercializadores de gás natural](artigo-0039.md)
 
 [Artigo 39.º-A — Relações com os clientes](artigo-0039-a.md)
@@ -181,6 +217,8 @@
 [Artigo 39.º-B — Informação sobre preços](artigo-0039-b.md)
 
 ##### Subsecção III — Comercializador de último recurso
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 40.º — Exercício da atividade de comercialização de último recurso](artigo-0040.md)
 
@@ -192,6 +230,8 @@
 
 #### Secção V — Gestão de mercados organizados
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 44.º — Regime de exercício](artigo-0044.md)
 
 [Artigo 45.º — Deveres dos operadores de mercados](artigo-0045.md)
@@ -199,6 +239,8 @@
 [Artigo 46.º — Integração da gestão de mercados organizados](artigo-0046.md)
 
 ### Capítulo III — Consumidores
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 47.º — Direitos dos consumidores](artigo-0047.md)
 
@@ -208,7 +250,11 @@
 
 ### Capítulo IV — Regulação
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 #### Secção I — Disposições e atribuições gerais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 50.º — Finalidade da regulação do SNGN](artigo-0050.md)
 
@@ -226,11 +272,15 @@
 
 #### Secção II — Sistema tarifário
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 55.º — Princípios aplicáveis ao cálculo e à fixação das tarifas](artigo-0055.md)
 
 [Artigo 56.º — Regulamento Tarifário](artigo-0056.md)
 
 ### Capítulo V — Segurança do abastecimento
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 57.º — Monitorização da segurança do abastecimento](artigo-0057.md)
 
@@ -238,11 +288,15 @@
 
 ### Capítulo VI — Prestação de informação
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 59.º — Deveres](artigo-0059.md)
 
 [Artigo 59.º-A — Manutenção de dados e informações relevantes](artigo-0059-a.md)
 
 ### Capítulo VII — Regiões Autónomas
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 60.º — Âmbito de aplicação do decreto-lei às Regiões Autónomas](artigo-0060.md)
 
@@ -254,6 +308,8 @@
 
 ### Capítulo VIII — Regime transitório
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 [Artigo 64.º — Abertura do mercado](artigo-0064.md)
 
 [Artigo 65.º — Modificação do actual contrato de concessão da rede de alta pressão](artigo-0065.md)
@@ -263,6 +319,8 @@
 [Artigo 67.º — Atribuição transitória da qualidade de comercializador de último recurso](artigo-0067.md)
 
 ### Capítulo IX — Disposições finais
+
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
 
 [Artigo 68.º — Arbitragem](artigo-0068.md)
 

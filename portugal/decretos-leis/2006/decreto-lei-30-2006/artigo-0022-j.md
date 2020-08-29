@@ -24,4 +24,6 @@ c) A exploração dos novos ativos pelo OTI.
 
 6 - Quando a ERSE fizer uso dos poderes previstos no n.º 2, os custos dos investimentos realizados no desenvolvimento da RNTGN são repercutidos na tarifa de uso global do sistema ou noutra tarifa aplicável à globalidade dos consumidores de gás natural nos termos a definir no Regulamento Tarifário.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27

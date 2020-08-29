@@ -14,6 +14,8 @@ b) Enviar à ERSE semestralmente os preços praticados nos meses anteriores.
 
 5 - Os comercializadores ficam ainda obrigados a enviar à DGEG, com a periodicidade prevista na lei, informação relativa aos preços médios praticados, consumos e número de clientes, bem como às componentes dos referidos preços e respetivos encargos.
 
+> Revogado pelo/a Artigo 160.º do/a [Decreto-Lei n.º 62/2020 - Diário da República n.º 168/2020, Série I de 2020-08-28](https://diariodarepublica.pt/dr/detalhe/decreto-lei/62-2020-141377978), em vigor a partir de 2020-08-29
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 230/2012 - Diário da República n.º 208/2012, Série I de 2012-10-26](https://diariodarepublica.pt/dr/detalhe/decreto-lei/230-2012-192436), em vigor a partir de 2012-10-27
 
 > Aditado pelo/a Artigo 3.º do/a [Decreto-Lei n.º 77/2011 - Diário da República n.º 117/2011, Série I de 2011-06-20](https://diariodarepublica.pt/dr/detalhe/decreto-lei/77-2011-670022), em vigor a partir de 2011-06-21
