@@ -1,0 +1,5 @@
+###### Artigo 121.º — Renovação da iniciativa
+
+1 - Os projetos e as propostas de lei não votados na sessão legislativa em que foram apresentados não carecem de ser renovados nas sessões legislativas seguintes, salvo termo da legislatura.
+
+2 - As propostas de lei caducam com a demissão do Governo ou, quando da iniciativa da Assembleia Legislativa de uma Região Autónoma, com o termo da respetiva legislatura.
