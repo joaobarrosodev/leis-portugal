@@ -12,11 +12,9 @@ c) Entidades que se encontrem sujeitas ao cumprimento de obrigações ou pretend
 
 3 -O NIF a atribuir ao abrigo do n.º 2 do presente artigo inicia-se pelo algarismo «7», seguindo, com as necessárias adaptações, o regime previsto nos n.os 1 e 4 do artigo 4.º
 
-4 - Quando, nos termos das alíneas b) e c) do n.º 2, seja atribuído NIF a fundos fiduciários e a outros centros de interesses coletivos sem personalidade jurídica com uma estrutura ou funções similares, deve a AT:
+4 - Quando, nos termos das alíneas b) e c) do n.º 2, seja atribuído NIF a fundos fiduciários e a outros centros de interesses coletivos sem personalidade jurídica com uma estrutura ou funções similares, deve a AT comunicar ao Registo Central do Beneficiário Efetivo (RCBE) os elementos relevantes constantes do registo de tais entidades.
 
-a) Comunicar ao Registo Central do Beneficiário Efetivo (RCBE) os elementos relevantes constantes do registo de tais entidades;
-
-b) Exigir a apresentação de comprovativo de prévia declaração no RCBE sempre que, em momento posterior, aquelas entidades pretendam cumprir obrigações fiscais ou exercer direitos perante a AT.
+> Alterado pelo/a Artigo 18.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 20.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
 
