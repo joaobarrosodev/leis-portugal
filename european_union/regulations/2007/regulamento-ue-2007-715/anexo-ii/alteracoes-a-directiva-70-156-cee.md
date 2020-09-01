@@ -19,8 +19,8 @@ A Directiva 70/156/CEE é alterada do seguinte modo:
 | «Assunto | Directiva/Regulamento n.º | Referência do Jornal Oficial | Aplicabilidade |  |  |  |  |  |  |  |  |  |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | M1 | M2 | M3 | N1 | N2 | N3 | O1 | O2 | O3 | O4 |  |  |  |
-| 2. Emissões/Acesso à informação | …/…/CE (CE) n.º …/… | L …, …, p. … | X [(^1^)](http://publications.europa.eu/resource/cellar/89372fe7-4e92-4023-b071-db73d5839305.0019.03/DOC_1#E0033) | X [(^1^)](http://publications.europa.eu/resource/cellar/89372fe7-4e92-4023-b071-db73d5839305.0019.03/DOC_1#E0033) |  | X [(^1^)](http://publications.europa.eu/resource/cellar/89372fe7-4e92-4023-b071-db73d5839305.0019.03/DOC_1#E0033) | X [(^1^)](http://publications.europa.eu/resource/cellar/89372fe7-4e92-4023-b071-db73d5839305.0019.03/DOC_1#E0033) |  |  |  |  |  |
-| (^1^) Para veículos com uma massa de referência que não exceda 2 610 kg. A pedido do fabricante, a presente disposição poderá aplicar-se a veículos com uma massa de referência que não exceda 2 840 kg.». |  |  |  |  |  |  |  |  |  |  |  |  |
+| 2. Emissões/Acesso à informação | …/…/CE (CE) n.º …/… | L …, …, p. … | X [(^1^)](http://publications.europa.eu/resource/cellar/b0147663-6de9-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0011) | X [(^1^)](http://publications.europa.eu/resource/cellar/b0147663-6de9-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0011) |  | X [(^1^)](http://publications.europa.eu/resource/cellar/b0147663-6de9-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0011) | X [(^1^)](http://publications.europa.eu/resource/cellar/b0147663-6de9-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0011) |  |  |  |  |  |
+| (^1^)Para veículos com uma massa de referência que não exceda 2 610 kg. A pedido do fabricante, a presente disposição poderá aplicar-se a veículos com uma massa de referência que não exceda 2 840 kg.». |  |  |  |  |  |  |  |  |  |  |  |  |
 
 7. No anexo IV, parte I, os pontos 11 e 39 são suprimidos.
 

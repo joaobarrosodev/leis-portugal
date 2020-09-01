@@ -52,7 +52,7 @@
 
 — Directiva 2004/3/CE.
 
-2. São revogados, com efeitos a partir de 2 de Janeiro de 2013, os anexos II e V da Directiva 89/491/CEE da Comissão, de 17 de Julho de 1989, que adapta ao progresso técnico as Directivas 70/157/CEE, 70/220/CEE, 72/245/CEE, 72/306/CEE, 80/1268/CEE e 80/1269/CEE do Conselho no domínio dos veículos a motor ([^26^](http://publications.europa.eu/resource/cellar/89372fe7-4e92-4023-b071-db73d5839305.0019.03/DOC_1#E0026)).
+2. São revogados, com efeitos a partir de 2 de Janeiro de 2013, os anexos II e V da Directiva 89/491/CEE da Comissão, de 17 de Julho de 1989, que adapta ao progresso técnico as Directivas 70/157/CEE, 70/220/CEE, 72/245/CEE, 72/306/CEE, 80/1268/CEE e 80/1269/CEE do Conselho no domínio dos veículos a motor ([^1^](http://publications.europa.eu/resource/cellar/b0147663-6de9-11ea-b735-01aa75ed71a1.0020.03/DOC_1#E0004)).
 
 3. As remissões feitas para as directivas revogadas são entendidas como feitas para o presente regulamento.
 

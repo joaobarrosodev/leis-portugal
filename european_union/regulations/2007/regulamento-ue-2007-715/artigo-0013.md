@@ -10,6 +10,4 @@ b) A falsificação de resultados de ensaios para homologação ou verificação
 
 c) A retenção de dados ou especificações técnicas susceptíveis de conduzir a uma retirada de circulação ou a uma revogação da homologação;
 
-d) A utilização de dispositivos manipuladores;
-
-e) A recusa de concessão de acesso a informação.
+d) A utilização de dispositivos manipuladores.

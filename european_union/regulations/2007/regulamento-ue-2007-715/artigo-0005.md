@@ -32,4 +32,4 @@ i) Combustíveis de referência, como a gasolina, o gasóleo, combustíveis gaso
 
 j) Medição da potência do motor.
 
-3. Se for caso disso, os requisitos acima enumerados aplicam-se aos veículos independentemente do tipo de combustível utilizado.
+Se for caso disso, os requisitos acima enumerados aplicam-se aos veículos independentemente do tipo de combustível utilizado.

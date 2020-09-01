@@ -34,10 +34,6 @@ c) Veículos cuja massa de referência exceda 1 760 kg que sejam especificamente
 
 13. «Dispositivo de controlo da poluição de substituição», um dispositivo de controlo da poluição ou um conjunto de dispositivos dessa natureza destinado a substituir um dispositivo de controlo da poluição original que pode ser homologado enquanto unidade técnica separada, tal como definida na Directiva 70/156/CEE.
 
-14. «Informação relativa à reparação e manutenção de veículos», toda a informação necessária para o diagnóstico, manutenção, inspecção, monitorização periódica, reparação, reprogramação ou reinicialização do veículo, fornecida pelo fabricante às oficinas de reparação e aos representantes autorizados, incluindo todas as posteriores alterações e suplementos da mesma. Esta informação inclui toda a informação requerida para equipar o veículo com peças ou outro equipamento.
-
-15. «Operadores independentes», as empresas que não sejam oficinas de reparação ou representantes autorizados, directa ou indirectamente envolvidas na reparação e manutenção de veículos a motor, nomeadamente, as empresas de reparação, os fabricantes ou distribuidores de equipamento, de ferramentas de reparação ou de peças sobresselentes, os editores de informações técnicas, os clubes automobilísticos, as empresas de assistência rodoviária, os operadores de serviços de inspecção e ensaio e os operadores que ofereçam formação a empresas de instalação, fabrico e reparação de equipamento destinado a veículos movidos a combustíveis alternativos.
-
 16. «Biocombustíveis», combustíveis líquidos ou gasosos destinados aos transportes e produzidos a partir de biomassa.
 
 17. «Veículo a combustível alternativo», um veículo concebido para poder funcionar com, pelo menos, um tipo de combustível que, ou é gasoso à temperatura e pressão atmosféricas, ou é fundamentalmente derivado de óleos não minerais.
