@@ -10,4 +10,6 @@ b) O prestador de serviços de pagamento do beneficiário poder rastrear, atrav�
 
 c) O montante da transferência de fundos não exceder (euro) 1 000.
 
-3 - O disposto no Regulamento (UE) 2015/847 não prejudica a aplicação das demais disposições constantes da presente lei e da regulamentação que o concretiza.
+3 - O disposto no Regulamento (UE) 2015/847 não prejudica a aplicação das demais disposições constantes da presente lei e da regulamentação que a concretiza.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

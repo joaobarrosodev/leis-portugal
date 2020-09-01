@@ -2,7 +2,7 @@
 
 1 - Sem prejuízo do disposto no n.º 3, a verificação da identidade do cliente e dos seus representantes é efetuada antes do estabelecimento da relação de negócio ou da realização de qualquer transação ocasional.
 
-2 - No caso das transações ocasionais, as entidades obrigadas estão obrigadas a verificar a atualidade dos elementos de identificação apresentados, independentemente de já terem recolhido elementos de informação sobre o cliente durante a realização de uma transação ocasional anterior.
+2 - No caso das transações ocasionais, as entidades obrigadas verificam a atualidade dos elementos de identificação apresentados, independentemente de já terem recolhido elementos de informação sobre o cliente durante a realização de uma transação ocasional anterior.
 
 3 - A verificação da identidade prevista no n.º 1 pode ser completada após o início da relação de negócio, desde que se verifiquem cumulativamente os seguintes pressupostos:
 
@@ -15,3 +15,5 @@ c) A situação em causa apresente um risco reduzido de branqueamento de capitai
 d) As entidades obrigadas executem as medidas adequadas a gerir o risco associado àquela situação, designadamente através da limitação do número, do tipo ou do montante das operações que podem ser efetuadas.
 
 4 - Sempre que façam uso da faculdade conferida pelo número anterior, as entidades obrigadas concluem os procedimentos de verificação da identidade no mais curto prazo possível.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

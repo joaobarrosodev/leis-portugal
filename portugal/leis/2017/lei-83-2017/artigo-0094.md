@@ -10,6 +10,8 @@ b) Concretizar as demais condições de exercício dos deveres preventivos previ
 
 c) Estabelecer os procedimentos, os instrumentos, os mecanismos, as formalidades de aplicação, as obrigações de prestação de informação e os demais aspetos necessários a assegurar o cumprimento daqueles deveres preventivos e uma efetiva gestão dos riscos de branqueamento de capitais e de financiamento do terrorismo, de acordo com a dimensão, a natureza e a complexidade das entidades obrigadas e das atividades por estas prosseguidas.
 
+d) Concretizar a amplitude e os termos do cumprimento dos deveres preventivos previstos na presente lei, por parte das entidades que exerçam atividades com ativos virtuais.
+
 3 - As autoridades competentes podem ainda:
 
 a) Elaborar, aprovar ou fazer aprovar regulamentos, ou outras normas de caráter geral, destinados a regulamentar outras situações especificamente previstas na presente lei;
@@ -17,3 +19,5 @@ a) Elaborar, aprovar ou fazer aprovar regulamentos, ou outras normas de caráter
 b) Emitir, aprovar ou fazer aprovar instruções ou outras normas de caráter particular em matéria de prevenção do branqueamento de capitais e do financiamento do terrorismo;
 
 c) Propor e homologar códigos de conduta e manuais de boas práticas em matéria de prevenção do branqueamento de capitais e do financiamento do terrorismo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

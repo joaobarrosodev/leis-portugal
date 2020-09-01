@@ -1,6 +1,6 @@
 ###### Artigo 92.º — Autoridades competentes
 
-A verificação do cumprimento dos deveres e obrigações das entidades referidas no artigo 5.º, previstos na presente lei e nos respetivos regulamentos setoriais, compete, na extensão que for aplicável:
+A verificação do cumprimento dos deveres e obrigações das entidades referidas no artigo 5.º, previstos na presente lei e nos respetivos regulamentos setoriais, compete, em todo o território nacional e na extensão que for aplicável:
 
 a) Ao Banco de Portugal, relativamente às pessoas singulares e coletivas que atuem em Portugal na qualidade de agentes ou de distribuidores de instituições de pagamento ou de instituições de moeda eletrónica;
 
@@ -11,3 +11,5 @@ c) À ASAE, relativamente às seguintes entidades:
 i) Entidades gestoras de plataformas de financiamento colaborativo nas modalidades de donativo e com recompensa; e
 
 ii) Organizações sem fins lucrativos.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

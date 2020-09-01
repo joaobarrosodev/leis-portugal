@@ -4,10 +4,12 @@
 
 a) Sociedades gestoras de fundos de pensões;
 
-b) Empresas de seguros e mediadores de seguros;
+b) Empresas de seguros, mediadores de seguros e mediadores de seguros a título acessório, que exerçam atividades no âmbito do ramo Vida;
 
 c) Sucursais situadas em território português das entidades financeiras referidas nas alíneas anteriores, ou de outras entidades de natureza equivalente, que tenham sede no estrangeiro;
 
 d) Entidades referidas nas alíneas a) e b), ou outras entidades de natureza equivalente, que operem em Portugal em regime de livre prestação de serviços, apenas nos termos previstos no artigo 73.º
 
-2 - A supervisão da mediação de seguros é uma competência exclusiva da Autoridade de Supervisão de Seguros e Fundos de Pensões, ainda que o mediador de seguros exerça outras atividades sujeitas à supervisão ou fiscalização de outras autoridades, nos termos da presente lei.
+2 - A supervisão da distribuição de seguros é uma competência exclusiva da Autoridade de Supervisão de Seguros e Fundos de Pensões, ainda que o mediador de seguros ou mediador de seguros a título acessório exerça outras atividades sujeitas à supervisão ou fiscalização de outras autoridades, nos termos da presente lei.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

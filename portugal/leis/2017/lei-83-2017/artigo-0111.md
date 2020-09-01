@@ -1,6 +1,6 @@
 ###### Artigo 111.º — Avaliação de competência e idoneidade
 
-1 - As pessoas que ocupem funções de direção nas entidades obrigadas, com exceção das mencionadas na alínea l) do n.º 1 do artigo 4.º, devem ser consideradas competentes e idóneas pelas autoridades competentes para o seu registo, licenciamento ou autorização.
+1 - As pessoas que ocupem funções de direção nas entidades obrigadas, com exceção das mencionadas nas alíneas j), m) e n) do n.º 1 do artigo 4.º, devem ser consideradas competentes e idóneas pelas autoridades competentes para o seu registo, licenciamento ou autorização.
 
 2 - O disposto no presente artigo é aplicável na medida em que tal não resulte dos diplomas setoriais que regulam o acesso às atividades abrangidas pela presente lei e não contrarie o disposto em atos jurídicos da União Europeia que regulam essas atividades.
 
@@ -51,3 +51,5 @@ d) Revogar a autorização para o exercício das funções em causa, quando não
 13 - As autoridades setoriais podem definir, através de regulamentação, os procedimentos necessários a assegurar a observância do disposto no presente artigo, tomando em consideração as características, a complexidade e a dimensão das entidades obrigadas, bem como a informação obtida em cumprimento dos diplomas setoriais que regulam o acesso às respetivas atividades, quando existam.
 
 14 - As ordens profissionais aplicam, com as necessárias adaptações, as medidas previstas no presente artigo aos membros das suas ordens profissionais.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

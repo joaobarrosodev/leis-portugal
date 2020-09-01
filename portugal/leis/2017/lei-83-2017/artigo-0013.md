@@ -12,7 +12,7 @@ c) Assegurar que a estrutura organizacional da entidade obrigada permite, a todo
 
 d) Promover uma cultura de prevenção do branqueamento de capitais e do financiamento do terrorismo que abranja todos os colaboradores da entidade obrigada cujas funções sejam relevantes para efeitos da prevenção do branqueamento de capitais e do financiamento do terrorismo, sustentada em elevados padrões de ética e de integridade e, sempre que necessário, na definição e aprovação de códigos de conduta apropriados;
 
-e) Proceder à designação do responsável pelo cumprimento normativo a que se refere o n.º 1 do artigo 16.º, assegurando a rigorosa verificação das condições do n.º 3 do mesmo artigo;
+e) Proceder à designação do responsável pelo cumprimento normativo ou do colaborador a que se referem os n.os 1 e 7 do artigo 16.º, respetivamente, assegurando a rigorosa verificação das condições do n.º 3 do mesmo artigo;
 
 f) Acompanhar a atividade dos demais membros da direção de topo, na medida em que estes tutelem áreas de negócio que estejam ou possam vir a estar expostas a riscos de branqueamento de capitais e de financiamento do terrorismo;
 
@@ -25,3 +25,5 @@ a) Abstém-se de qualquer interferência no exercício do dever de comunicação
 b) Assegura a revisão crítica das decisões de não exercer o referido dever de comunicação, sempre que, no cumprimento do dever de exame que o antecede, se conclua pela inexistência de potenciais suspeitas.
 
 4 - Sempre que adequado, podem as autoridades setoriais exigir às respetivas entidades obrigadas que designem um membro do órgão de administração responsável pela execução do disposto na presente lei e na regulamentação que o concretiza, sem prejuízo da responsabilidade individual e colegial dos demais membros do órgão de administração.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

@@ -1,4 +1,4 @@
-###### Artigo 27.º — Procedimentos complementares
+###### Artigo 27.º — Procedimentos complementares de diligência
 
 Em complemento dos procedimentos de identificação previstos nos artigos 24.º e 25.º, as entidades obrigadas procedem ainda:
 
@@ -7,3 +7,5 @@ a) À obtenção de informação sobre a finalidade e a natureza pretendida da r
 b) À obtenção de informação sobre a origem e o destino dos fundos movimentados no âmbito de uma relação de negócio ou na realização de uma transação ocasional, quando o perfil de risco do cliente ou as características da operação o justifiquem;
 
 c) À manutenção de um acompanhamento contínuo da relação de negócio, a fim de assegurar que as operações realizadas no decurso dessa relação são consentâneas com o conhecimento que a entidade tem das atividades e do perfil de risco do cliente e, sempre que necessário, da origem e do destino dos fundos movimentados.
+
+> Alterado pelo/a Artigo 19.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

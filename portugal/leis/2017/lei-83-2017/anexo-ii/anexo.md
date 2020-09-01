@@ -6,7 +6,7 @@ Lista não exaustiva dos fatores e tipos indicativos de risco potencialmente mai
 
 a) Sociedades com ações admitidas à negociação em mercado regulamentado e sujeitas, em virtude das regras desse mercado, da lei ou de outros instrumentos vinculativos, a deveres de informação que garantam uma transparência adequada quanto aos respetivos beneficiários efetivos;
 
-b) Administrações ou empresas públicas;
+b) Administração Pública ou empresas públicas;
 
 c) Clientes que residam em zonas geográficas de risco mais baixo, apuradas de acordo com o n.º 3 do presente anexo.
 
@@ -22,7 +22,7 @@ d) Produtos ou serviços financeiros limitados e claramente definidos, que tenha
 
 e) Produtos em que os riscos de branqueamento de capitais e de financiamento do terrorismo são controlados por outros fatores, como a imposição de limites de carregamento ou a transparência da respetiva titularidade, podendo incluir certos tipos de moeda eletrónica.
 
-3 - Fatores de risco inerentes à localização geográfica:
+3 - Fatores de risco inerentes à localização geográfica - registo, estabelecimento ou residência em:
 
 a) Estados-Membros da União Europeia;
 
@@ -31,3 +31,5 @@ b) Países terceiros que dispõem de sistemas eficazes em matéria de prevençã
 c) Países ou jurisdições identificados por fontes credíveis como tendo um nível reduzido de corrupção ou de outras atividades criminosas;
 
 d) Países terceiros que estão sujeitos, com base em fontes idóneas, tais como os relatórios de avaliação mútua, de avaliação pormenorizada ou de acompanhamento publicados, a obrigações de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo coerentes com as recomendações revistas do GAFI e que implementam eficazmente essas obrigações.
+
+> Alterado pelo/a Artigo 6.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

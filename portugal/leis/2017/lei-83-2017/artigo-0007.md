@@ -18,4 +18,6 @@ c) Ao dever de não divulgação previsto no artigo 54.º, quanto às comunicaç
 
 6 - O Instituto dos Registos e do Notariado, I. P., constitui entidade equiparada a autoridade setorial, aplicando-se-lhe, com as necessárias adaptações, o respetivo regime.
 
-7 - A Inspeção-Geral dos Serviços de Justiça verifica o cumprimento, pelo Instituto dos Registos e do Notariado, I. P., das funções conferidas pelo presente artigo, ficando autorizada a realizar as ações inspetivas que para o efeito considere relevantes.
+7 - Revogado.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

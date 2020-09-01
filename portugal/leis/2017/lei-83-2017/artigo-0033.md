@@ -1,8 +1,8 @@
 ###### Artigo 33.º — Prestação de informação sobre beneficiários efetivos às entidades obrigadas
 
-1 - As pessoas coletivas que estabeleçam ou mantenham relações de negócio com entidades obrigadas ou com estas realizem transações ocasionais disponibilizam-lhes em tempo útil:
+1 - As pessoas coletivas que estabeleçam ou mantenham relações de negócio com entidades obrigadas ou com estas realizem transações ocasionais disponibilizam-lhes em tempo útil, sob pena do exercício do dever de recusa previsto no artigo 50.º:
 
-a) Informação sobre o seu proprietário legal ou titular formal;
+a) Informação sobre os seus proprietários legais ou titulares formais, quando se trate de pessoa coletiva;
 
 b) Informações suficientes, exatas e atuais sobre os seus beneficiários efetivos;
 
@@ -15,3 +15,5 @@ d) Os demais documentos, dados e informações necessários ao cumprimento, pela
 a) Os elementos previstos nas alíneas b) a d) do número anterior;
 
 b) A prova das informações constantes de registo central de beneficiários efetivos ou de outro mecanismo equivalente, nas situações previstas no n.º 3 do artigo seguinte.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

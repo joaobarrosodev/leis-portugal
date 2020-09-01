@@ -1,8 +1,8 @@
 ###### Artigo 52.º — Dever de exame
 
-1 - Sempre que detetem a existência de quaisquer condutas, atividades ou operações cujos elementos caracterizadores as tornem suscetíveis de poderem estar relacionadas com fundos ou outros bens que provenham de atividades criminosas ou que estejam relacionados com o financiamento do terrorismo, as entidades obrigadas examinam-nas com especial cuidado e atenção, intensificado o grau e a natureza do seu acompanhamento.
+1 - Sempre que detetem a existência de qualquer conduta, atividade ou operação cujos elementos caracterizadores a torne suscetível de poder estar relacionada com fundos ou outros bens provenientes de financiamento do terrorismo ou de outras atividades criminosas, as entidades obrigadas examinam-nas com especial cuidado e atenção, intensificando o grau e a natureza do seu acompanhamento.
 
-2 - Para os efeitos do disposto no número anterior, relevam especialmente os seguintes elementos caracterizadores, sem prejuízo de outros que se verifiquem no caso concreto:
+2 - Para os efeitos do disposto no número anterior, são considerados, sempre que aplicáveis, os seguintes elementos caracterizadores, sem prejuízo de outros que se verifiquem no caso concreto:
 
 a) A natureza, a finalidade, a frequência, a complexidade, a invulgaridade e a atipicidade da conduta, da atividade ou das operações;
 
@@ -27,3 +27,5 @@ a) Os fundamentos da decisão de não comunicação, incluindo os motivos que su
 b) A referência a quaisquer eventuais contactos informais que, no decurso daquele exame, tenham sido estabelecidos com a Unidade de Informação Financeira e com as autoridades judiciárias e policiais, com indicação das respetivas datas e dos meios de comunicação utilizados.
 
 5 - Os resultados do dever de exame, incluindo os documentos ou registos referidos no número anterior, são reduzidos a escrito, conservados nos termos do artigo anterior e colocados, em permanência, à disposição das autoridades setoriais.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

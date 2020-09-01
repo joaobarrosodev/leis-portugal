@@ -24,9 +24,9 @@ c) À Autoridade Tributária e Aduaneira, no âmbito de procedimento de inspeç�
 
 3 - O disposto no n.º 1 não impede a divulgação das informações e dos demais elementos ali previstos:
 
-a) Entre entidades financeiras e outras entidades de natureza equivalente situadas em Estado membro da União Europeia, independentemente da existência de uma relação de grupo;
+a) Entre entidades financeiras e entre estas e outras entidades de natureza equivalente situadas em Estado-Membro, desde que pertençam ao mesmo grupo;
 
-b) Entre entidades financeiras e as suas sucursais e filais participadas maioritariamente situadas em países terceiros, desde que essas sucursais e filiais cumpram integralmente o disposto no n.º 4 do artigo 22.º;
+b) Entre entidades financeiras e as suas sucursais e filiais participadas maioritariamente, situadas em países terceiros, desde que essas sucursais e filiais cumpram integralmente o disposto no n.º 4 do artigo 22.º;
 
 c) Entre as pessoas referidas nas alíneas e) e f) do n.º 1 do artigo 4.º, que estejam estabelecidas num Estado membro da União Europeia ou em país terceiro que imponha requisitos equivalentes aos estabelecidos na presente lei e na regulamentação que o concretiza, quando exerçam a sua atividade profissional, como trabalhadores assalariados ou não, dentro da mesma pessoa coletiva ou de uma estrutura mais vasta a que pertence a pessoa e que partilha a mesma propriedade, gestão ou controlo da conformidade normativa;
 
@@ -34,7 +34,7 @@ d) Entre entidades financeiras, outras entidades de natureza equivalente e as pe
 
 i) Estejam situadas ou estabelecidas num Estado membro da União Europeia ou em país terceiro que imponha requisitos equivalentes aos estabelecidos na presente lei e na regulamentação que o concretiza;
 
-ii) Pertençam à mesma categoria profissional; e
+ii) Pertençam à mesma categoria profissional, entendendo-se, para este efeito, que pertencem à mesma categoria profissional as entidades financeiras abrangidas pela presente lei e as entidades de natureza equivalente; e
 
 iii) Estejam sujeitas a obrigações equivalentes no que se refere ao segredo profissional e à proteção de dados pessoais.
 
@@ -43,3 +43,5 @@ iii) Estejam sujeitas a obrigações equivalentes no que se refere ao segredo pr
 5 - As entidades obrigadas agem com a necessária prudência junto dos clientes relacionados com a execução de operações potencialmente suspeitas, evitando quaisquer diligências que, por qualquer razão, possam suscitar a suspeição de que estão em curso quaisquer procedimentos que visem averiguar suspeitas de práticas relacionadas com o branqueamento de capitais ou o financiamento do terrorismo.
 
 6 - Sempre que, ao abrigo do disposto no número anterior, as entidades obrigadas se devam abster da realização de ulteriores diligências junto dos seus clientes, exercem de imediato o dever de comunicação previsto no artigo 43.º, com as informações de que disponham no momento.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

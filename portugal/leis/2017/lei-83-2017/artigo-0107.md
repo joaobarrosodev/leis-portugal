@@ -4,7 +4,7 @@
 
 a) De modo a verificar o cumprimento do disposto nos seus n.os 1 e 2;
 
-b) Sempre que haja suspeitas de que o ponto de contacto central não está a cumprir as funções mencionadas no seu n.º 3;
+b) Sempre que haja suspeitas de que o ponto de contacto central não está a cumprir as funções mencionadas nos seus n.os 6 e 7;
 
 c) Quando existam suspeitas do envolvimento em quaisquer operações que possam estar relacionadas com atividades criminosas de que provenham fundos ou outros bens ou com o financiamento do terrorismo.
 
@@ -17,3 +17,5 @@ b) Pode, em face do risco concreto identificado, determinar a adoção das medid
 c) Em complemento do disposto nas alíneas anteriores, coopera e troca informações com as autoridades de supervisão e demais autoridades relevantes do Estado membro da União Europeia onde a instituição de pagamento ou a instituição de moeda eletrónica tenha sede, tendo em vista a adoção de medidas tendentes a mitigar os riscos de branqueamento de capitais e de financiamento do terrorismo.
 
 3 - As pessoas singulares e coletivas que atuem em Portugal na qualidade de agentes ou de distribuidores de instituições de pagamento ou de instituições de moeda eletrónica com sede noutro Estado membro da União Europeia prestam toda a colaboração necessária à boa execução das ações e medidas de supervisão adotadas ao abrigo do presente artigo, sendo aplicável, com as necessárias adaptações, o disposto no artigo 53.º
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

@@ -26,6 +26,8 @@ d) Monitorizam em permanência e de forma reforçada as relações de negócio, 
 
 a) Membros próximos da família e pessoas reconhecidas como estreitamente associadas;
 
-b) Titulares de outros cargos políticos ou públicos, com a especificada dada pelo número seguinte.
+b) Titulares de outros cargos políticos ou públicos, com a especificidade dada pelo número seguinte.
 
 5 - O cumprimento do disposto nas alíneas b) a d) do n.º 1 é apenas exigível nas relações de negócio e transações ocasionais com titulares de outros cargos políticos ou públicos em que seja identificado um risco acrescido de branqueamento de capitais ou de financiamento do terrorismo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

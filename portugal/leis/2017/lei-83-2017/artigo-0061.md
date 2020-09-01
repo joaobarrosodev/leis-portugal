@@ -1,6 +1,6 @@
 ###### Artigo 61.º — Comunicação, transmissão e interconexão de dados
 
-1 - O reconhecimento previsto no n.º 3 do artigo 57.º é, em especial, aplicável para os efeitos previstos na alínea c) do n.º 1 do artigo 20.º da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto.
+1 - O reconhecimento previsto no n.º 3 do artigo 57.º é, em especial, aplicável para os efeitos previstos no Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, e demais legislação de proteção de dados.
 
 2 - Os dados pessoais tratados com base na presente lei podem ser comunicados ou transferidos:
 
@@ -11,3 +11,5 @@ b) Para as pessoas ou entidades que, nos termos do n.º 3 do artigo 54.º, podem
 c) Para as entidades que integrem o mesmo grupo, para os efeitos previstos no artigo 22.º, ainda que situadas ou estabelecidas em países terceiros.
 
 3 - Relativamente aos dados pessoais tratados com base na presente lei as entidades obrigadas podem igualmente estabelecer mecanismos de interconexão de dados com qualquer uma das autoridades, pessoas ou entidades a quem, ao abrigo do disposto no número anterior, possam comunicar ou transferir os mesmos.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

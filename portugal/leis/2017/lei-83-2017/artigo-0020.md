@@ -6,7 +6,7 @@
 
 a) Ser proporcionais à natureza, dimensão e complexidade da atividade da entidade obrigada;
 
-b) Garantir a confidencialidade das comunicações recebidas e a proteção dos dados pessoais do denunciante e do suspeito da prática da infração, nos termos da Lei n.º 67/98, de 26 de outubro, alterada pela Lei n.º 103/2015, de 24 de agosto.
+b) Garantir a confidencialidade das comunicações recebidas e a proteção dos dados pessoais do denunciante e do suspeito da prática da infração, nos termos do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016, e demais legislação de proteção de dados.
 
 3 - As pessoas que, em virtude das funções que exerçam na entidade obrigada, nomeadamente ao abrigo do artigo 16.º, tomem conhecimento de qualquer facto grave que integre as irregularidades referidas no n.º 1 do presente artigo, têm o dever de as comunicar ao órgão de fiscalização, nos termos e com as salvaguardas estabelecidas no presente artigo.
 
@@ -17,3 +17,5 @@ b) Garantir a confidencialidade das comunicações recebidas e a proteção dos 
 6 - As entidades obrigadas abstêm-se de quaisquer ameaças ou atos hostis e, em particular, de quaisquer práticas laborais desfavoráveis ou discriminatórias contra quem efetue comunicações ao abrigo do presente artigo, não podendo tais comunicações, por si só, servir de fundamento à promoção pela entidade obrigada de qualquer procedimento disciplinar, civil ou criminal relativamente ao autor da comunicação, exceto se as mesmas forem deliberada e manifestamente infundadas.
 
 7 - As autoridades setoriais podem exigir às respetivas entidades obrigadas a apresentação de um relatório, nos termos e com a periodicidade a definir por aquelas autoridades, contendo a descrição dos canais referidos no n.º 1 e uma indicação sumária das comunicações recebidas e do respetivo processamento.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

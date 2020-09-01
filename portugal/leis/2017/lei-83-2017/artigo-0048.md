@@ -1,6 +1,6 @@
 ###### Artigo 48.º — Suspensão temporária
 
-1 - Nos quatros dias úteis seguintes à remessa da informação a que se refere o n.º 4 do artigo anterior, o DCIAP pode determinar a suspensão temporária da execução das operações relativamente às quais foi ou deva ser exercido o dever de abstenção, notificando para o efeito a entidade sujeita.
+1 - Nos quatro dias úteis seguintes à remessa da informação a que se refere o n.º 4 do artigo anterior, o DCIAP pode determinar a suspensão temporária da execução das operações relativamente às quais foi ou deva ser exercido o dever de abstenção, notificando para o efeito a entidade obrigada.
 
 2 - Fora dos casos previstos no número anterior, a suspensão temporária pode ainda ser decretada nas seguintes situações:
 
@@ -21,3 +21,5 @@ i) O tipo de operações ou de transações ocasionais;
 ii) As contas ou as outras relações de negócio;
 
 iii) As faculdades específicas e os canais de distribuição.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

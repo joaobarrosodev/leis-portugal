@@ -1,5 +1,9 @@
 ###### Artigo 130.º — Deveres especiais de cooperação
 
-1 - Quando entidade obrigada estabelecida em Portugal não tenha sede no território nacional, as autoridades setoriais cooperam especialmente com as autoridades competentes do Estado membro da União Europeia em que a entidade obrigada tenha sede, com vista a assegurar a supervisão efetiva do cumprimento dos requisitos da presente lei e dos normativos equivalentes do Estado membro de origem.
+1 - As autoridades setoriais e as ordens profissionais cooperam especialmente, no âmbito dos seus respetivos poderes, com as autoridades homólogas dos outros Estados-Membros que constem de registo público mantido pela Comissão Europeia.
 
-2 - No exercício dos seus poderes sancionatórios, as autoridades competentes cooperam estreitamente para garantir que as sanções e medidas aplicadas produzem os efeitos desejados e coordenam a sua atuação quando estejam em causa infrações de natureza transfronteiriça.
+2 - Quando entidade obrigada estabelecida em Portugal não tenha sede no território nacional, as autoridades setoriais cooperam especialmente com as autoridades competentes do Estado membro da União Europeia em que a entidade obrigada tenha sede, com vista a assegurar a supervisão efetiva do cumprimento dos requisitos da presente lei e dos normativos equivalentes do Estado membro de origem.
+
+3 - No exercício dos seus poderes sancionatórios, as autoridades competentes cooperam estreitamente para garantir que as sanções e medidas aplicadas produzem os efeitos desejados e coordenam a sua atuação quando estejam em causa infrações de natureza transfronteiriça.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

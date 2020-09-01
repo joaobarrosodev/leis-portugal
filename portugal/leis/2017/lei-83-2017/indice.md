@@ -82,7 +82,7 @@
 
 [Artigo 26.º — Momento da verificação da identidade](artigo-0026.md)
 
-[Artigo 27.º — Procedimentos complementares](artigo-0027.md)
+[Artigo 27.º — Procedimentos complementares de diligência](artigo-0027.md)
 
 [Artigo 28.º — Adequação ao grau de risco](artigo-0028.md)
 
@@ -179,6 +179,8 @@
 #### Secção I — Disposições gerais
 
 [Artigo 62.º — Deveres das entidades financeiras](artigo-0062.md)
+
+[Artigo 62.º-A — Sucursais e filiais em países terceiros](artigo-0062-a.md)
 
 [Artigo 63.º — Operações próprias](artigo-0063.md)
 
@@ -330,6 +332,10 @@
 
 [Artigo 112.º — Registo de prestadores de serviços a sociedades, a outras pessoas coletivas ou a centros de interesses coletivos sem personalidade jurídica](artigo-0112.md)
 
+[Artigo 112.º-A — Registo de entidades que exerçam atividades com ativos virtuais](artigo-0112-a.md)
+
+[Artigo 112.º-B — Causas de recusa, caducidade ou cancelamento do registo de entidades que exerçam atividades com ativos virtuais](artigo-0112-b.md)
+
 ### Capítulo VIII — Informação e dados estatísticos
 
 #### Secção I — Informação
@@ -460,6 +466,8 @@
 
 [Artigo 159.º — Desobediência](artigo-0159.md)
 
+[Artigo 159.º-A — Responsabilidade e punição das pessoas coletivas e entidades equiparadas](artigo-0159-a.md)
+
 #### Secção II — Ilícitos contraordenacionais
 
 ##### Subsecção I — Disposições gerais
@@ -485,6 +493,8 @@
 ##### Subsecção II — Ilícitos em especial
 
 [Artigo 169.º — Contraordenações](artigo-0169.md)
+
+[Artigo 169.º-A — Contraordenações especialmente graves](artigo-0169-a.md)
 
 [Artigo 170.º — Coimas](artigo-0170.md)
 

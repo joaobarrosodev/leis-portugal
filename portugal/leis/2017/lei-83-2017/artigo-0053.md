@@ -4,7 +4,7 @@
 
 2 - Em cumprimento do disposto no número anterior, às entidades obrigadas incumbe, em especial:
 
-a) Responder, de forma completa, no prazo fixado e através de canal seguro que garanta a integral confidencialidade dos elementos prestados, aos pedidos de informação destinados a determinar se mantêm ou mantiveram, nos últimos 10 anos, relações de negócio com uma dada pessoa singular ou coletiva ou centro de interesses coletivos sem personalidade jurídica, e qual a natureza dessas relações;
+a) Responder, de forma completa, no prazo fixado e através de canal seguro que garanta a integral confidencialidade dos elementos prestados, aos pedidos de informação destinados a determinar se mantêm ou mantiveram, nos últimos sete anos, relações de negócio com uma dada pessoa singular ou coletiva ou centro de interesses coletivos sem personalidade jurídica, e qual a natureza dessas relações;
 
 b) Disponibilizar, de forma completa e no prazo fixado, todas as informações, esclarecimentos, documentos e elementos que lhes sejam requeridos;
 
@@ -26,10 +26,12 @@ iv) Facultando cópias, extratos ou traslados de toda a documentação requerida
 
 v) Assegurando a comparência e a plena colaboração de qualquer representante ou colaborador que deva ser ouvido pela autoridade inspetiva, qualquer que seja a natureza do respetivo vínculo;
 
-g) Cumprir pontualmente, e no prazo fixado, as determinações, ordens ou instruções que lhes sejam dirigidas ao abrigo do disposto na presente lei;
+g) Cumprir integralmente, e no prazo fixado, as determinações, ordens ou instruções que lhes sejam dirigidas ao abrigo do disposto na presente lei;
 
 h) Informar sobre o estado de execução das recomendações que lhes sejam dirigidas ao abrigo do artigo 98.º
 
 3 - O DCIAP ou a Unidade de Informação Financeira podem, em especial, determinar às entidades obrigadas que os informem, no imediato ou em outro prazo que para o efeito definirem, das operações propostas, tentadas, iniciadas ou efetuadas no âmbito de contas ou outras relações de negócio previamente identificadas, ainda que sobre tais operações incida medida de suspensão adotada ao abrigo dos artigos 48.º e 49.º
 
 4 - O disposto nos números anteriores em caso algum pressupõe o exercício prévio do dever de comunicação a que se refere o artigo 43.º, sem prejuízo da solicitação de quaisquer informações complementares ao exercício daquele dever de comunicação por parte do DCIAP e da Unidade de Informação Financeira, ao abrigo do disposto nos números anteriores.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

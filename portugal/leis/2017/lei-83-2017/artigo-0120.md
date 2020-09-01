@@ -8,6 +8,8 @@ b) Indícios e elementos caracterizadores de suspeição que permitam a deteçã
 
 c) Preocupações relevantes quanto às fragilidades dos dispositivos de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo existentes noutras jurisdições;
 
-d) Outros aspetos que auxiliem ao cumprimento do disposto na presente lei e na regulamentação que o concretiza.
+d) Outros aspetos que auxiliem ao cumprimento do disposto na presente lei e na regulamentação que a concretiza.
 
 2 - A informação prevista no número anterior deve ser disponibilizada no portal a que se refere o artigo seguinte, na medida em que tal não prejudique a prevenção ou o combate ao branqueamento de capitais e ao financiamento do terrorismo.
+
+> Alterado pelo/a Artigo 5.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
