@@ -18,3 +18,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2016-02-01 | REGULAMENTO DELEGADO (UE) 2015/2229 |
 | 2018-04-01 | REGULAMENTO DELEGADO (UE) 2018/172 |
 | 2019-05-01 | REGULAMENTO DELEGADO (UE) 2019/330 e mais 1 ato |
+| 2020-09-01 | REGULAMENTO DELEGADO (UE) 2020/1068 |

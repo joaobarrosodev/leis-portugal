@@ -1,6 +1,6 @@
 #### PARTE 1
 
-Poluentes orgânicos persistentes referidos nos Anexos A e B da Convenção de Estocolmo sobre poluentes orgânicos persistentes ([^15^](http://publications.europa.eu/resource/cellar/80f5fa89-8305-11e9-9f05-01aa75ed71a1.0019.03/DOC_2#E0031)), nos termos da mesma Convenção
+Poluentes orgânicos persistentes referidos nos Anexos A e B da Convenção de Estocolmo sobre poluentes orgânicos persistentes ([^15^](http://publications.europa.eu/resource/cellar/c8f9c111-e191-11ea-ad25-01aa75ed71a1.0001.02/DOC_1#E0031)), nos termos da mesma Convenção
 
 | Descrição do(s) produto(s) químico(s)/artigo(s) sujeitos a proibição de exportação | Dados adicionais, se relevantes (por exemplo, denominação química, n.º CE, n.º CAS, etc.) |  |
 | --- | --- | --- |
