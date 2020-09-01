@@ -1,38 +1,38 @@
 #### Outros
 
-9. Cádmio em lasers de hélio-cádmio
+9. Cádmio em lasers de hélio-cádmio.
 
-10. Chumbo e cádmio em lâmpadas para espectroscopia de absorção atómica
+10. Chumbo e cádmio em lâmpadas para espectroscopia de absorção atómica.
 
-11. Chumbo em ligas, nomeadamente como supercondutor e condutor de temperatura em IRM
+11. Chumbo em ligas, nomeadamente como supercondutor e condutor de temperatura em IRM.
 
-12. Chumbo e cádmio em ligações metálicas que permitam a criação de circuitos magnéticos supercondutores em detetores de IRM, SQUID, RMN (Ressonância magnética nuclear) ou FTMS (Espetrómetro de massa de transformada de Fourier). Caduca em 30 de junho de 2021
+12. Chumbo e cádmio em ligações metálicas que permitam a criação de circuitos magnéticos supercondutores em detetores de IRM, SQUID, RMN (Ressonância magnética nuclear) ou FTMS (Espetrómetro de massa de transformada de Fourier). Caduca em 30 de junho de 2021.
 
-13. Chumbo em contrapesos
+13. Chumbo em contrapesos.
 
-14. Chumbo em materiais piezoeléctricos de cristal único para transdutores ultra-sónicos
+14. Chumbo em materiais piezoeléctricos de cristal único para transdutores ultra-sónicos.
 
-15. Chumbo em soldas para a ligação a transdutores ultra-sónicos
+15. Chumbo em soldas para a ligação a transdutores ultra-sónicos.
 
-16. Mercúrio em bridges de medição de alta precisão da capacidade e das perdas e em interruptores e relés RF de alta frequência em instrumentos de monitorização e controlo, que não excedam 20 mg de mercúrio por interruptor ou relé
+16. Mercúrio em bridges de medição de alta precisão da capacidade e das perdas e em interruptores e relés RF de alta frequência em instrumentos de monitorização e controlo, que não excedam 20 mg de mercúrio por interruptor ou relé.
 
-17. Chumbo em soldaduras de desfibrilhadores portáteis de emergência
+17. Chumbo em soldaduras de desfibrilhadores portáteis de emergência.
 
-18. Chumbo em soldaduras de módulos de imagem de alto desempenho na zona dos infravermelhos, para detecção na gama dos 8 -14 μm
+18. Chumbo em soldaduras de módulos de imagem de alto desempenho na zona dos infravermelhos, para detecção na gama dos 8 -14 μm.
 
-19. Chumbo em ecrãs de cristais líquidos sobre silício (LCoS)
+19. Chumbo em ecrãs de cristais líquidos sobre silício (LCoS).
 
-20. Cádmio em filtros de medição de raios X
+20. Cádmio em filtros de medição de raios X.
 
-21. Cádmio em revestimentos fosforescentes de intensificadores de imagens de raios X, até 31 de dezembro de 2019, e em peças sobresselentes de aparelhos de raios X colocados no mercado anteriormente a 1 de janeiro de 2020
+21. Cádmio em revestimentos fosforescentes de intensificadores de imagens de raios X, até 31 de dezembro de 2019, e em peças sobresselentes de aparelhos de raios X colocados no mercado anteriormente a 1 de janeiro de 2020.
 
-22. Marcadores de acetato de chumbo destinados a quadros estereotáxicos cranianos utilizados em tomografia computorizada e imagiologia por ressonância magnética e a sistemas de posicionamento para equipamentos de terapia por raios gama e de terapia com partículas. Caduca em 30 de junho de 2021
+22. Marcadores de acetato de chumbo destinados a quadros estereotáxicos cranianos utilizados em tomografia computorizada e imagiologia por ressonância magnética e a sistemas de posicionamento para equipamentos de terapia por raios gama e de terapia com partículas. Caduca em 30 de junho de 2021.
 
-23. Chumbo como elemento de liga em rolamentos e superfícies de desgaste nos equipamentos médicos expostos a radiações ionizantes. Caduca em 30 de junho de 2021
+23. Chumbo como elemento de liga em rolamentos e superfícies de desgaste nos equipamentos médicos expostos a radiações ionizantes. Caduca em 30 de junho de 2021.
 
-24. Chumbo em ligações estanques ao vácuo entre alumínio e aço em intensificadores de imagens de raios X. Caduca em 31 de dezembro de 2019
+24. Chumbo em ligações estanques ao vácuo entre alumínio e aço em intensificadores de imagens de raios X. Caduca em 31 de dezembro de 2019.
 
-25. Chumbo em revestimentos de superfície de sistemas de conexão por pinos que necessitem de conectores não magnéticos, utilizados de forma durável a temperaturas inferiores a – 20 °C, em condições normais de funcionamento e armazenagem. Caduca em 30 de junho de 2021
+25. Chumbo em revestimentos de superfície de sistemas de conexão por pinos que necessitem de conectores não magnéticos, utilizados de forma durável a temperaturas inferiores a – 20 °C, em condições normais de funcionamento e armazenagem. Caduca em 30 de junho de 2021.
 
 26. Chumbo nas seguintes aplicações, que são utilizadas de forma durável a temperaturas inferiores a – 20 °C, em condições normais de funcionamento e armazenagem:
 
@@ -56,11 +56,11 @@ a) campos magnéticos situados numa esfera de 1 m de raio em torno do isocentro 
 
 b) campos magnéticos situados até 1 m de distância das superfícies externas dos ímanes do ciclotrão ou dos ímanes que servem para o transporte de feixes e o controlo da direção dos feixes utilizados na terapia com partículas.
 
-28. Chumbo em soldas para a montagem de detetores digitais de telureto de cádmio e de telureto de cádmio e zinco em placas de circuito impresso. Caduca em 31 de dezembro de 2017
+28. Chumbo em soldas para a montagem de detetores digitais de telureto de cádmio e de telureto de cádmio e zinco em placas de circuito impresso. Caduca em 31 de dezembro de 2017.
 
-29. Chumbo em ligas como supercondutor ou condutor térmico, utilizadas em cabeças frias de criorrefrigeradores e/ou em sondas frias criorrefrigeradas e/ou em sistemas de ligação equipotencial criorrefrigerados, em dispositivos médicos (categoria 8) e/ou em instrumentos industriais de monitorização e controlo. Caduca em 30 de junho de 2021
+29. Chumbo em ligas como supercondutor ou condutor térmico, utilizadas em cabeças frias de criorrefrigeradores e/ou em sondas frias criorrefrigeradas e/ou em sistemas de ligação equipotencial criorrefrigerados, em dispositivos médicos (categoria 8) e/ou em instrumentos industriais de monitorização e controlo. Caduca em 30 de junho de 2021.
 
-30. Crómio hexavalente em geradores de metais alcalinos utilizados para criar fotocátodos em intensificadores de imagens de raios X, até 31 de dezembro de 2019, e em peças sobresselentes de sistemas de raios X colocados no mercado da UE antes de 1 de janeiro de 2020
+30. Crómio hexavalente em geradores de metais alcalinos utilizados para criar fotocátodos em intensificadores de imagens de raios X, até 31 de dezembro de 2019, e em peças sobresselentes de sistemas de raios X colocados no mercado da UE antes de 1 de janeiro de 2020.
 
 31-A. Chumbo, cádmio, crómio hexavalente e éteres difenílicos polibromados (PBDE) em peças sobresselentes recuperadas de dispositivos médicos, incluindo dispositivos médicos de diagnóstico *in vitro*, ou de microscópios eletrónicos e de acessórios destes e utilizadas na reparação ou na renovação desses equipamentos, desde que a reutilização tenha lugar no âmbito de sistemas fechados de retorno interempresas, passíveis de controlo, e que o cliente seja informado de cada reutilização de peças.
 
@@ -70,11 +70,11 @@ b) Utilização em dispositivos médicos destinados a diagnóstico *in vitro*: 2
 
 c) Utilização em microscópios eletrónicos e acessórios destes: 21 de julho de 2024.
 
-32. Chumbo em soldas sobre placas de circuito impresso de detetores e unidades de aquisição de dados para tomógrafos por emissão de positrões que estão integrados em equipamento de imagiologia por ressonância magnética. Caduca em 31 de dezembro de 2019
+32. Chumbo em soldas sobre placas de circuito impresso de detetores e unidades de aquisição de dados para tomógrafos por emissão de positrões que estão integrados em equipamento de imagiologia por ressonância magnética. Caduca em 31 de dezembro de 2019.
 
-33. Chumbo em soldas sobre placas de circuito impresso de alta densidade utilizadas em dispositivos médicos móveis, que não sejam desfibrilhadores portáteis de emergência, das classes IIa e IIb da Diretiva 93/42/CEE. A isenção caduca em 30 de junho de 2016 no que se refere aos equipamentos da classe IIa e em 31 de dezembro de 2020 no que se refere aos equipamentos da classe IIb
+33. Chumbo em soldas sobre placas de circuito impresso de alta densidade utilizadas em dispositivos médicos móveis, que não sejam desfibrilhadores portáteis de emergência, das classes IIa e IIb da Diretiva 93/42/CEE. A isenção caduca em 30 de junho de 2016 no que se refere aos equipamentos da classe IIa e em 31 de dezembro de 2020 no que se refere aos equipamentos da classe IIb.
 
-34. Chumbo como ativador do pó fluorescente de lâmpadas de descarga, utilizadas para fotoaférese extracorpórea com substâncias fosforescentes à base de BSP (BaSi2O5:Pb). Caduca em 22 de julho de 2021
+34. Chumbo como ativador do pó fluorescente de lâmpadas de descarga, utilizadas para fotoaférese extracorpórea com substâncias fosforescentes à base de BSP (BaSi2O5:Pb). Caduca em 22 de julho de 2021.
 
 35. Mercúrio, numa quantidade não superior a 5 mg por lâmpada, em lâmpadas fluorescentes de cátodo frio para retroiluminação de ecrãs de cristais líquidos utilizados em instrumentos industriais de monitorização e controlo colocados no mercado antes de 22 de julho de 2017.
 
@@ -118,7 +118,7 @@ a) 21 de julho de 2021, no respeitante aos dispositivos médicos e aos instrumen
 
 b) 21 de julho de 2023, no respeitante aos dispositivos médicos de diagnóstico *in vitro*;
 
-c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitorização e controlo
+c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitorização e controlo.
 
 40. Chumbo em materiais cerâmicos dielétricos de condensadores com tensão nominal inferior a 125 V CA ou 250 V CC para instrumentos industriais de monitorização e controlo.
 
@@ -127,3 +127,5 @@ c) 21 de julho de 2024, no respeitante aos instrumentos industriais de monitoriz
 42. Mercúrio em conectores elétricos rotativos utilizados em sistemas de imagiologia de ultrassom intravascular capazes de funcionar a alta frequência (> 50 MHz).
 
 43. Ânodos de cádmio em células Hersch para sensores de oxigénio utilizados em instrumentos industriais de monitorização e controlo, se for necessária uma sensibilidade inferior a 10 ppm.
+
+44. Cádmio em tubos de câmaras de vídeo resistentes a radiações concebidos para câmaras com resolução central superior a 450 TVL utilizadas em ambientes expostos a radiações ionizantes geradoras de doses superiores a 100 Gy/hora e de doses totais superiores a 100 kGy.
