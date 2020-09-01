@@ -18,7 +18,7 @@ c) Homologação mista.
 
 a) Na primeira fase, as partes do *dossier* de fabrico e os certificados de homologação CE exigidos para um veículo completo que correspondam ao estado de acabamento do veículo de base;
 
-b) Na segunda fase e fases subsequentes, as partes do *dossier* de fabrico e os certificados de homologação CE que correspondam à fase de fabrico em curso, bem como uma cópia do certificado de homologação CE relativo ao veículo emitido na fase de fabrico precedente; além disso, o fabricante deve fornecer pormenores completos de quaisquer modificações ou complementos que tenha introduzido no veículo. As informações a que se referem as alíneas a) e b) podem ser prestadas de acordo com o procedimento de homologação mista descrito no n.º 4.
+b) Na segunda fase e fases subsequentes, as partes do *dossier* de fabrico e os certificados de homologação CE que correspondam à fase de fabrico em curso, bem como uma cópia do certificado de homologação CE relativo ao veículo emitido na fase de fabrico precedente; além disso, o fabricante deve fornecer pormenores completos de quaisquer modificações ou complementos que tenha introduzido no veículo.
 
 6. O pedido deve ser apresentado pelo fabricante à entidade homologadora. Para cada modelo de veículo, só pode ser apresentado um único pedido junto de um único Estado-Membro.
 

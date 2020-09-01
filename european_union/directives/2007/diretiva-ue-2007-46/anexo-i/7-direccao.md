@@ -1,0 +1,3 @@
+### 7. DIRECÇÃO
+
+7.1. **Diagrama esquemático do(s) eixo(s) direccional(ais) indicando a geometria da direcção**: …

@@ -1,0 +1,20 @@
+### 5. Veículos para fins especiais
+
+|  | Nome | Código | Definição |
+| --- | --- | --- | --- |
+| 5.1. | Autocaravana | SA | Veículo da categoria M com espaço residencial que contém, no mínimo, o seguinte equipamento: a) Bancos e mesa; b) Espaço para dormir, que pode ser convertido a partir dos bancos; c) Instalações de cozinha; d) Instalações para armazenamento. Este equipamento deve estar rigidamente fixado no compartimento residencial. Todavia, a mesa pode ser concebida para ser facilmente amovível. |
+| 5.2. | Veículo blindado | SB | Veículo destinado à protecção de pessoas ou mercadorias dotado de blindagem antibalas. |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |
+| 5.3. | Ambulância | SC | Veículo da categoria M destinado ao transporte de pessoas doentes ou feridas e com equipamento especial para esse efeito. |
+| [▼M12](http://publications.europa.eu/resource/celex/32011R0678) |  |  |  |
+| 5.4. | Carro funerário | SD | Veículo da categoria M destinado ao transporte de defuntos e com equipamento especial para o efeito. |
+| 5.5. | Veículo acessível em cadeira de rodas | SH | Veículo da categoria M1, construído ou modificado especificamente para receber, para transporte em estrada, pessoas sentadas na sua própria cadeira de rodas. |
+| 5.6. | Caravanas | SE | Veículo da categoria O na acepção do ponto 3.2.1.3 da norma ISO 3833:1997. |
+| 5.7. | Grua automóvel | SF | Veículo da categoria N3, não equipado para o transporte de mercadorias, provido de uma grua cujo momento de elevação é igual ou superior a 400 kNm. |
+| 5.8. | Grupo especial | SG | Veículo para fins especiais que não está abrangido por qualquer uma das definições constantes do presente ponto. |
+| 5.9. | Reboque *Dolly* | SJ | Veículo da categoria O equipado com um prato de engate para suportar um semi-reboque a fim de converter este último em reboque. |
+| 5.10. | Reboque para transportar cargas excepcionais | SK | Veículo da categoria O4 destinado ao transporte de cargas indivisíveis e sujeito a restrições de velocidade e de tráfego dadas as suas dimensões. Esta designação engloba também os reboques hidráulicos modulares independentemente do número de módulos. |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |
+| 5.11. | Veículo a motor para transportar cargas excecionais | SL | Trator rodoviário ou unidade de tração para semirreboques da categoria N3 que preencha totalmente as seguintes condições: a) Possua mais de dois eixos e, pelo menos, metade dos eixos (dois dos três eixos, no caso de veículos de três eixos, e, com as adaptações necessárias, no caso de veículos de cinco eixos) ter sido concebida para ser simultaneamente motora, independentemente de um eixo motor poder ser desembraiado; b) Ter sido concebido para rebocar e empurrar reboques que transportam cargas excecionais da categoria O4; c) Ter um motor com uma potência mínima de 350 kW; e d) Poder ser equipado de um dispositivo de engate adicional à frente, para massas pesadas rebocáveis. |
+| 5.12. | Transportador multi-equipamentos | SM | Veículo todo-o-terreno da categoria N (definida no ponto 2.3) concebido e construído para puxar, empurrar, transportar e mover determinados equipamentos interpermutáveis, a) Com, no mínimo, duas zonas para a montagem desses equipamentos; b) Com interfaces normalizadas, mecânicas, hidráulicas e/ou elétricas (por exemplo, tomada de força) para propulsar e acionar os equipamentos supramencionados; e c) Correspondente à definição da norma ISO 3833-1977, ponto 3.1.4 (*special vehicle* – veículo especial). Se o veículo estiver equipado com uma plataforma de carga auxiliar, o seu comprimento máximo não deve ser superior a: a) 1,4 vezes a via do eixo dianteiro ou traseiro do veículo, consoante o que for maior, no caso de veículos de dois eixos; ou b) 2,0 vezes a via do eixo dianteiro ou traseiro do veículo, consoante o que for maior, no caso de veículos com mais de dois eixos. |
+| [▼M12](http://publications.europa.eu/resource/celex/32011R0678) |  |  |  |

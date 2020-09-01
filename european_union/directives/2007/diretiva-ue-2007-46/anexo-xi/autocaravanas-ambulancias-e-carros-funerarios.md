@@ -1,0 +1,181 @@
+### Autocaravanas, ambulâncias e carros funerários
+
+| Elemento | Assunto | Referência do ato regulamentar | M1 ≤ 2 500 kg [(^*1^)](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0205) | M1 > 2 500 kg [(^*1^)](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0205) | M2 | M3 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Nível sonoro admissível | Diretiva 70/157/CEE | H | G+H | G+H | G+H |
+| [▼M23](http://publications.europa.eu/resource/celex/32014R0540) |  |  |  |  |  |  |
+| 1A | Nível sonoro | Regulamento (UE) n.º 540/2014 | H | G+H | G+H | G+H |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 2 | Emissões (Euro 5 e 6) de veículos ligeiros/ /acesso à informação | Regulamento (CE) n.º715/2007 | Q (^1^) | G+Q (^1^) | G+Q (^1^) |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 3A | Prevenção dos riscos de incêndio (reservatórios de combustível líquido) | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 34 | F (^2^) | F (^2^) | F (^2^) | F (^2^) |
+| 3B | Dispositivos de proteção à retaguarda contra o encaixe (RUPD) e respetiva instalação; proteção à retaguarda contra o encaixe (RUP) | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 58 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 4A | Espaço para a montagem e a fixação das chapas de matrícula da retaguarda | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1003/2010 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 5A | Dispositivos de direção | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 79 | X | G | G | G |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 6A | Acesso ao veículo e manobrabilidade | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 130/2012 | X | X |  |  |
+| 6B | Fechos e componentes de fixação das portas | Regulamento (CE) n.º 661/2009 Regulamento UNECE n. 11 | B | G+B |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 7A | Avisadores e sinais sonoros | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 28 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 8A | Dispositivos para visão indireta e respetiva instalação | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 46 | X | G | G | G |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 9A | Sistema de travagem dos veículos e dos reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 13-H | X (^4^) | G+ A1 |  |  |
+| 9B | Sistema de travagem dos veículos e dos reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 13 |  |  | G (^3^) | G (^3^) |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 10A | Compatibilidade eletromagnética | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 10 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 12A | Arranjos interiores | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 21 | C | G+C |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 13A | Proteção dos veículos a motor contra a utilização não autorizada | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 18 |  |  | G (^4a^) | G (^4a^) |
+| 13B | Proteção dos veículos a motor contra a utilização não autorizada | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 116 | X | G |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 14A | Proteção dos condutores contra o dispositivo de condução em caso de colisão | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 12 | X | G |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 15A | Bancos, suas fixações e apoios de cabeça | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 17 | D | G+D | G+D (^4b^) | G+D (^4b^) |
+| 15B | Bancos dos veículos pesados de passageiros | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 80 |  |  | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 16A | Saliências exteriores | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 26 | X para a cabina; A+Z para a parte restante | G para a cabina; A+Z para a parte restante |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 17A | Acesso ao veículo e manobrabilidade | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 130/2012 | X | X | X | X |
+| 17B | Aparelho indicador de velocidade e sua instalação | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 39 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 18A | Chapa regulamentar do fabricante e número de identificação do veículo | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 19/2011 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 19A | Fixações dos cintos de segurança, sistemas de fixação Isofix e pontos de fixação dos tirantes superiores Isofix | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 14 | D | G+L | G+L | G+L |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 20A | Instalação de dispositivos de iluminação e de sinalização luminosa nos veículos | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 48 | A+N | A+G+N para a cabina; A+N para a parte restante | A+G+N para a cabina; A+N para a parte restante | A+G+N para a cabina; A+N para a parte restante |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 21A | Dispositivos retrorrefletores para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 3 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 22A | Luzes de presença da frente e da retaguarda, luzes de travagem e luzes delimitadoras de veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 7 | X | X | X | X |
+| 22B | Luzes de circulação diurna dos veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 87 | X | X | X | X |
+| 22C | Luzes de presença laterais para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 91 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 23A | Indicadores de mudança de direção para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 6 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 24A | Dispositivo de iluminação da chapa de matrícula da retaguarda de veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 4 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 25A | Faróis selados de veículos a motor que emitem um feixe de cruzamento assimétrico europeu ou um feixe de estrada, ou ambos | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 31 | X | X | X | X |
+| 25B | Lâmpadas de incandescência a utilizar em luzes homologadas de veículos a motor e dos seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 37 | X | X | X | X |
+| 25C | Faróis de veículos a motor equipados com fontes luminosas de descarga num gás | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 98 | X | X | X | X |
+| 25D | Fontes luminosas de descarga num gás a utilizar em luzes de descarga num gás homologadas de veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 99 | X | X | X | X |
+| 25E | Faróis para veículos a motor que emitem um feixe assimétrico de cruzamento e/ou de estrada e equipados com lâmpadas de incandescência e/ou módulos LED | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 112 | X | X | X | X |
+| 25F | Sistemas de iluminação frontal adaptáveis (AFS) destinados a veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 123 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 26A | Luzes de nevoeiro da frente de veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 19 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 27A | Dispositivo de reboque | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1005/2010 | E | E | E | E |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 28A | Luzes de nevoeiro da retaguarda de veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 38 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 29A | Luzes de marcha atrás para veículos a motor e seus reboques | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 23 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 30A | Luzes de estacionamento dos veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 77 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 31A | Cintos de segurança, sistemas de retenção, sistemas de retenção para crianças e sistemas Isofix de retenção para crianças | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 16 | D | G+M | G+M | G+M |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 32A | Campo de visão para a frente | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 125 | X | G |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 33A | Localização e identificação dos comandos manuais, avisadores e indicadores | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 121 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 34A | Dispositivos de degelo e de desembaciamento do para-brisas | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 672/2010 | X | G (^5^) | (^5^) | (^5^) |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 35A | Dispositivos limpa para-brisas e lava para-brisas | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1008/2010 | X | G (^6^) | (^6^) | (^6^) |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 36A | Sistemas de aquecimento | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 122 | X | X | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 37A | Recobrimento das rodas | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1009/2010 | X | G |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M24](http://publications.europa.eu/resource/celex/32014R1171) |  |  |  |  |  |  |
+| 38A | Apoios de cabeça incorporados, ou não, nos bancos dos veículos | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 25 | D | G+D |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 41 | Emissões (Euro IV e V) dos veículos pesados | Diretiva 2005/55/CE | H (^8^) | G+H (^8^) | G+H (^8^) | G+H (^8^) |
+| 41A | Emissões (Euro VI) de veículos pesados/acesso às informações | Regulamento (CE) n.º 595/2009 | G+H (^9^) | G+H (^9^) | G+H (^9^) | G+H (^9^) |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 44A | Massas e dimensões | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1230/2012 | X | X |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 45A | Materiais para vidraças de segurança e respetiva instalação em veículos | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 43 | J | G+J | G+J | G+J |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 46A | Montagem dos pneus | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 458/2011 | X | G | G | G |
+| 46B | Pneus para veículos a motor e seus reboques (classe C1) | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 30 | X | G |  |  |
+| 46C | Pneus para veículos comerciais e seus reboques (classes C2 e C3) | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 54 | — | G | G | G |
+| 46D | Ruído de rolamento, aderência em pavimento molhado e resistência ao rolamento dos pneus (classes C1, C2 e C3) | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 117 | X | G | G | G |
+| 46E | Unidade sobressalente de uso temporário, pneus de rodagem sem pressão e/ou um sistema de rodagem sem pressão e/ou um sistema de controlo da pressão dos pneus | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 64 | X | G |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 47A | Dispositivos de limitação da velocidade nos veículos | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 89 |  |  | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 48A | Massas e dimensões | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 1230/2012 |  |  | X | X |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 50A | Componentes dos engates mecânicos de combinações de veículos | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 55 | X (^10^) | G (^10^) | G (^10^) | G (^10^) |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 51A | Comportamento ao fogo de materiais utilizados na construção do interior de certas categorias de veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 118 |  |  |  | G para a cabina; X para a parte restante |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 52A | Veículos das categorias M2 e M3 | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 107 |  |  | A | A |
+| 52B | Resistência da superstrutura de veículos de passageiros de grande capacidade | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 66 |  |  | A | A |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 53A | Proteção dos ocupantes em caso de colisão frontal | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 94 | N/A | N/A |  |  |
+| [▼M6](http://publications.europa.eu/resource/celex/32009R0661) ————— |  |  |  |  |  |  |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| 54A | Proteção dos ocupantes em caso de colisão lateral | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 95 | N/A | N/A |  |  |
+| 58 | Proteção dos peões | Regulamento (CE) n.º 78/2009 | X | N/A. Contudo, todos os sistemas de proteção frontal fornecidos com o veículo devem cumprir os requisitos e ter uma marcação |  |  |
+| 59 | Reciclagem | Diretiva 2005/64/CE | N/A | N/A |  |  |
+| 61 | Sistema de ar condicionado | Diretiva 2006/40/CE | X | G (^14^) |  |  |
+| 62 | Sistema a hidrogénio | Regulamento (CE) n.º 79/2009 | X | X | X | X |
+| 63 | Segurança geral | Regulamento (CE) n.º 661/2009 | X (^15^) | X (^15^) | X (^15^) | X (^15^) |
+| 64 | Indicadores de mudança de velocidades | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 65/2012 | X | G |  |  |
+| 65 | Sistema avançado de travagem de emergência | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 347/2012 |  |  | N/A (^16^) | N/A (^16^) |
+| 66 | Sistema de aviso de afastamento da faixa de rodagem | Regulamento (CE) n.º 661/2009 Regulamento (UE) n.º 351/2012 |  |  | N/A (^17^) | N/A (^17^) |
+| 67 | Componentes específicos para gases de petróleo liquefeitos (GPL) e sua instalação em veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 67 | X | X | X | X |
+| 68 | Sistema de alarme para veículos (SAV) | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 97 | X | G |  |  |
+| 69 | Segurança elétrica | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 100 | X | X | X | X |
+| 70 | Componentes específicos para utilização de motores a gás natural comprimido (GNC) e sua instalação em veículos a motor | Regulamento (CE) n.º 661/2009 Regulamento UNECE n.º 110 | X | X | X | X |
+| [▼M27](http://publications.europa.eu/resource/celex/32015R0758) |  |  |  |  |  |  |
+| 72 | Sistema *eCall* | Regulamento (UE) 2015/758 | G | G | N/A | N/A |
+| [▼M22](http://publications.europa.eu/resource/celex/32014R0214) |  |  |  |  |  |  |
+| (^*1^)Massa máxima em carga tecnicamente admissível. |  |  |  |  |  |  |

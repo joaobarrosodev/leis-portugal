@@ -30,7 +30,7 @@ Para efeitos do disposto na presente directiva e nos actos regulamentares enumer
 
 14. «Veículo híbrido», um veículo com, pelo menos, dois conversores de energia diferentes e dois sistemas de armazenagem de energia diferentes (a bordo do veículo) para efeitos de propulsão do veículo;
 
-15. «Veículo eléctrico híbrido», um veículo híbrido que, para efeitos de propulsão mecânica, extrai energia de ambas as seguintes fontes de energia armazenada a bordo do veículo: — um combustível consumível, — um dispositivo de armazenamento de energia eléctrica (por exemplo, bateria, condensador, volante de inércia/gerador, etc.);
+15. «Veículo eléctrico híbrido», um veículo híbrido que, para efeitos de propulsão mecânica, extrai energia de ambas as seguintes fontes de energia armazenada a bordo do veículo:
 
 — um combustível consumível,
 

@@ -8,9 +8,9 @@ A presente directiva é também aplicável às peças e equipamentos destinados 
 
 2. A presente directiva não é aplicável à homologação ou homologação individual dos seguintes veículos:
 
-a) Tractores agrícolas ou florestais, definidos na Directiva 2003/37/CE do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativa à homologação de tractores agrícolas ou florestais, seus reboques e máquinas intermutáveis rebocadas, e dos sistemas, componentes e unidades técnicas destes veículos [([^10])](http://publications.europa.eu/resource/cellar/540b8f36-b823-4895-b364-eab55ac0d1ce.0018.02/DOC_1#ntr10-L_2007263PT.01000101-E0010) e reboques projectados e fabricados especificamente para serem rebocados por aqueles;
+a) Tractores agrícolas ou florestais, definidos na Directiva 2003/37/CE do Parlamento Europeu e do Conselho, de 26 de Maio de 2003, relativa à homologação de tractores agrícolas ou florestais, seus reboques e máquinas intermutáveis rebocadas, e dos sistemas, componentes e unidades técnicas destes veículos ([^1^](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0001)) e reboques projectados e fabricados especificamente para serem rebocados por aqueles;
 
-b) Quadriciclos, definidos na Directiva 2002/24/CE do Parlamento Europeu e do Conselho, de 18 de Março de 2002, relativa à homologação dos veículos a motor de duas ou três rodas [([^11])](http://publications.europa.eu/resource/cellar/540b8f36-b823-4895-b364-eab55ac0d1ce.0018.02/DOC_1#ntr11-L_2007263PT.01000101-E0011);
+b) Quadriciclos, definidos na Directiva 2002/24/CE do Parlamento Europeu e do Conselho, de 18 de Março de 2002, relativa à homologação dos veículos a motor de duas ou três rodas ([^2^](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0002));
 
 c) Veículos sobre lagartas.
 
@@ -22,7 +22,7 @@ b) Veículos projectados e fabricados para utilização pelas forças armadas, p
 
 c) Máquinas móveis,
 
-na medida em que esses veículos cumpram os requisitos da presente directiva. As referidas homologações facultativas não prejudicam a aplicação da Directiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa às máquinas [([^12])](http://publications.europa.eu/resource/cellar/540b8f36-b823-4895-b364-eab55ac0d1ce.0018.02/DOC_1#ntr12-L_2007263PT.01000101-E0012).
+na medida em que esses veículos cumpram os requisitos da presente directiva. As referidas homologações facultativas não prejudicam a aplicação da Directiva 2006/42/CE do Parlamento Europeu e do Conselho, de 17 de Maio de 2006, relativa às máquinas ([^3^](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0003)).
 
 4. A homologação individual regulamentada pela presente directiva é facultativa para os seguintes veículos:
 

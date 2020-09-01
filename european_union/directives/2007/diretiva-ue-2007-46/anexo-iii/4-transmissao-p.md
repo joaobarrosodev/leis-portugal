@@ -1,0 +1,3 @@
+### 4. TRANSMISSÃO (^p^)
+
+4.2. **Tipo** (mecânica, hidráulica, eléctrica, etc.):…

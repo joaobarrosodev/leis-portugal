@@ -1,0 +1,13 @@
+### 9.10.7.5. Material(ais) utilizado(s) nas tubagens de aquecimento e ventilação
+
+9.10.7.5.1. Número(s) de homologação como componente(s), caso exista(m): …
+
+9.10.7.5.2. Para os materiais não homologados
+
+9.10.7.5.2.1. Material(ais) de base/designação: ……/……
+
+9.10.7.5.2.2. Material compósito/simples [(10)](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0010), número de camadas [(10)](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0010): …
+
+9.10.7.5.2.3. Tipo de revestimento [(10)](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0010): …
+
+9.10.7.5.2.4. Espessura máxima/mínima: ……/……mm

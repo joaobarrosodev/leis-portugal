@@ -1,0 +1,3 @@
+### Requisitos adicionais aplicáveis a ambulâncias
+
+O compartimento das ambulâncias destinado aos doentes deve respeitar os requisitos da norma EN 1789:2007 +A1: 2010 +A2:2014, «*Medical vehicles and their equipment* – *Road ambulances*» (Veículos de transporte médico e respetivo equipamento – Ambulâncias rodoviárias), excetuando o ponto 6.5, relativo à lista de equipamento. Deve ser apresentada uma prova de cumprimento com um relatório de ensaio de um serviço técnico. Se estiver previsto espaço para uma cadeira de rodas, são aplicáveis os requisitos do apêndice 3 relativos ao sistema de ancoragem da cadeira de rodas e ao sistema de retenção do respetivo ocupante.

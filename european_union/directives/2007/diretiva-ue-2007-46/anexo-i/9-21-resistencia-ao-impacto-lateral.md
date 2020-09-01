@@ -1,0 +1,3 @@
+### 9.21. Resistência ao impacto lateral
+
+9.21.1. Descrição detalhada, incluindo fotografias e/ou desenhos, do modelo de veículo no que respeita à estrutura, às dimensões, à forma e aos materiais constituintes das paredes laterais do habitáculo (exterior e interior), incluindo informações sobre o sistema de protecção, se aplicável: …

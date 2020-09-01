@@ -1,0 +1,19 @@
+### 9.10.5. Sistemas de aquecimento no habitáculo
+
+9.10.5.1. Breve descrição do modelo de veículo no que diz respeito ao sistema de aquecimento se este utilizar o calor do fluido de arrefecimento do motor: …
+
+9.10.5.2. Descrição pormenorizada do modelo de veículo no que diz respeito ao sistema de aquecimento se o ar de arrefecimento ou os gases de escape do motor forem utilizados como fonte de calor, incluindo:
+
+9.10.5.2.1. Esquema do sistema de aquecimento mostrando a sua localização no veículo: …
+
+9.10.5.2.2. Esquema do permutador de calor dos sistemas de aquecimento que utilizem gases de escape como fonte de calor ou das peças nas quais se realiza a troca de calor (para sistemas de aquecimento que utilizem o ar de arrefecimento do motor como fonte de calor): …
+
+9.10.5.2.3. Desenho em corte do permutador de calor ou das peças em que se realiza a troca de calor, indicando a espessura das paredes, os materiais utilizados e as características da superfície: …
+
+9.10.5.2.4. Devem ser dadas especificações relativas a outros componentes importantes do sistema de aquecimento, tais como, por exemplo, a ventoinha do aquecedor, no que diz respeito ao método de construção e a dados técnicos: …
+
+9.10.5.3. Breve descrição do modelo de veículo no que diz respeito ao sistema de aquecimento de combustão e ao controlo automático: …
+
+9.10.5.3.1. Esquema do aquecedor de combustão, do sistema de captação de ar, do sistema de escape, do reservatório de combustível, do sistema de alimentação de combustível (incluindo as válvulas) e das ligações eléctricas mostrando as respectivas localizações no veículo.
+
+9.10.5.4. Consumo eléctrico máximo: …… kW

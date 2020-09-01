@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2007-10-09 | Directiva 2007/46/CE do Parlamento Europeu e do Conselho, de 5 de Setembro de 2007 |
+| 2020-09-01 | REGULAMENTO (CE) N. o 1060/2008 e mais 34 atos |

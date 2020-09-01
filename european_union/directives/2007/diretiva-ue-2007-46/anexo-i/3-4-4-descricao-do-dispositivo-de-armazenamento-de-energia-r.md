@@ -1,0 +1,13 @@
+### 3.4.4. Descrição do dispositivo de armazenamento de energia: (REESS, condensador, volante de inércia/gerador)
+
+3.4.4.1. Marca(s): …
+
+3.4.4.2. Tipo(s): …
+
+3.4.4.3. Número de identificação: …
+
+3.4.4.4. Tipo de par electroquímico: …
+
+3.4.4.5. Energia: … (para o REESS: tensão e capacidade Ah em 2 h; para condensador: J …)
+
+3.4.4.6. Carregador: de bordo/externo/sem carregador [(10)](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0010)

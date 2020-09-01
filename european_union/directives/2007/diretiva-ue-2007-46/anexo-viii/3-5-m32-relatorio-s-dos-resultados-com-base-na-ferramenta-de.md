@@ -1,0 +1,9 @@
+### 3.5. [►M32](http://publications.europa.eu/resource/celex/32018R1832) Relatório(s) dos resultados com base na ferramenta de correspondência em conformidade com o Regulamento (UE) 2017/1152 e/ou 2017/1153 e valores NEDC finais ◄
+
+Repetir para cada família de interpolação:
+
+Identificador da família de interpolação [Nota de pé de página: «Número de homologação + Número de sequência da família interpolação»]: …
+
+Relatório VH: …
+
+Relatório VL (se aplicável): …

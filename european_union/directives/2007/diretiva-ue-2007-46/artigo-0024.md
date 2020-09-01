@@ -14,7 +14,7 @@ Por «requisitos alternativos» entendem-se as disposições administrativas e o
 
 5. Os Estados-Membros devem conceder a homologação individual se o veículo estiver conforme com a descrição anexada ao pedido e cumprir os requisitos técnicos que lhe são aplicáveis e devem emitir, sem atrasos injustificados, um certificado de homologação individual.
 
-A configuração do certificado de homologação individual deve basear-se no modelo de certificado de homologação CE constante do anexo VI e conter, pelo menos, a informação necessária para completar o pedido de matrícula nos termos da Directiva 1999/37/CE do Conselho, de 29 de Abril de 1999, relativa aos documentos de matrícula dos veículos [([^13])](http://publications.europa.eu/resource/cellar/540b8f36-b823-4895-b364-eab55ac0d1ce.0018.02/DOC_1#ntr13-L_2007263PT.01000101-E0013). Os certificados de homologação individual não devem apresentar no cabeçalho a menção «homologação CE de veículo».
+A configuração do certificado de homologação individual deve basear-se no modelo de certificado de homologação CE constante do anexo VI e conter, pelo menos, a informação necessária para completar o pedido de matrícula nos termos da Directiva 1999/37/CE do Conselho, de 29 de Abril de 1999, relativa aos documentos de matrícula dos veículos ([^4^](http://publications.europa.eu/resource/cellar/fb9a39fc-ec62-11ea-b3c6-01aa75ed71a1.0002.02/DOC_1#E0004)). Os certificados de homologação individual não devem apresentar no cabeçalho a menção «homologação CE de veículo».
 
 Os certificados de homologação individual devem conter o número de identificação do veículo em causa.
 
