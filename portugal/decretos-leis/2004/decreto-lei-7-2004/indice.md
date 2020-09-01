@@ -46,6 +46,10 @@
 
 [Artigo 19.º — Relação com o direito à informação](artigo-0019.md)
 
+[Artigo 19.º-A — Deveres de informação](artigo-0019-a.md)
+
+[Artigo 19.º-B — Deveres de bloqueio](artigo-0019-b.md)
+
 ### Capítulo IV — Comunicações publicitárias em rede e marketing directo
 
 [Artigo 20.º — Âmbito](artigo-0020.md)

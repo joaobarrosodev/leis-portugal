@@ -30,8 +30,16 @@ f) A prática com reincidência das infracções previstas no n.º 1.
 
 3 - Constitui contra-ordenação sancionável com coima de (euro) 2500 a (euro) 100000 a prestação de serviços de associação de conteúdos, nas condições da alínea e) do n.º 2, quando os prestadores de serviços não impossibilitem a localização ou o acesso a informação ilícita.
 
-4 - A negligência é sancionável nos limites da coima aplicável às infracções previstas no n.º 1.
+4 - A omissão da informação prevista no artigo 19.º-A ou do bloqueio previsto no n.º 1 do artigo 19.º-B por parte dos prestadores intermediários de serviços em rede constitui contraordenação sancionável:
 
-5 - A prática da infracção por pessoa colectiva agrava em um terço os limites máximo e mínimo da coima.
+a) Em caso de dolo, com coima de (euro) 5000 a (euro) 100 000;
+
+b) Em caso de negligência, com coima de (euro) 2500 a (euro) 50 000.
+
+5 - A negligência é sancionável nos limites da coima aplicável às infracções previstas no n.º 1.
+
+6 - A prática da infracção por pessoa colectiva agrava em um terço os limites máximo e mínimo da coima.
+
+> Alterado pelo/a Artigo 4.º do/a [Lei n.º 40/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/40-2020-140431166), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 4.º do/a [Lei n.º 46/2012 - Diário da República n.º 167/2012, Série I de 2012-08-29](https://diariodarepublica.pt/dr/detalhe/lei/46-2012-174793)
