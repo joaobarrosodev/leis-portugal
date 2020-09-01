@@ -8,4 +8,6 @@
 
 a) Adotam os meios e mecanismos adequados para cumprir as medidas restritivas aprovadas pela Organização das Nações Unidas ou pela União Europeia, com as especificidades dadas pela presente lei;
 
-b) Sempre que aplicável, observam integralmente os deveres que, nos termos da presente lei, especificamente se aplicam às entidades executantes.
+b) Observam integralmente os deveres aplicáveis às entidades executantes, nos termos da presente lei.
+
+> Alterado pelo/a Artigo 11.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
