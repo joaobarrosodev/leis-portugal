@@ -524,7 +524,7 @@
 
 [Artigo 171.º — Abuso sexual de crianças](codigo-penal/artigo-0171.md)
 
-[Artigo 172.º — Abuso sexual de menores dependentes](codigo-penal/artigo-0172.md)
+[Artigo 172.º — Abuso sexual de menores dependentes ou em situação particularmente vulnerável](codigo-penal/artigo-0172.md)
 
 [Artigo 173.º — Actos sexuais com adolescentes](codigo-penal/artigo-0173.md)
 
@@ -535,6 +535,8 @@
 [Artigo 176.º — Pornografia de menores](codigo-penal/artigo-0176.md)
 
 [Artigo 176.º-A — Aliciamento de menores para fins sexuais](codigo-penal/artigo-0176-a.md)
+
+[Artigo 176.º-B — Organização de viagens para fins de turismo sexual com menores](codigo-penal/artigo-0176-b.md)
 
 #### Secção III — Disposições comuns
 
@@ -1088,7 +1090,7 @@
 
 > Aditado pelo/a Artigo 1.º do/a [Lei n.º 69/2014 - Diário da República n.º 166/2014, Série I de 2014-08-29](https://diariodarepublica.pt/dr/detalhe/lei/69-2014-56384878), em vigor a partir de 2014-10-01
 
-[Artigo 387.º — Maus tratos a animais de companhia](codigo-penal/artigo-0387.md)
+[Artigo 387.º — Morte e maus tratos de animal de companhia](codigo-penal/artigo-0387.md)
 
 [Artigo 388.º — Abandono de animais de companhia.](codigo-penal/artigo-0388.md)
 
