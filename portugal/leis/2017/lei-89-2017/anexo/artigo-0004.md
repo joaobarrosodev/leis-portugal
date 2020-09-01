@@ -10,12 +10,16 @@ c) As entidades administrativas independentes, designadamente, as que têm funç
 
 d) O Banco de Portugal e a Entidade Reguladora para a Comunicação Social;
 
-e) As sociedades com ações admitidas à negociação em mercado regulamentado, sujeitas a requisitos de divulgação de informações consentâneos com o direito da União Europeia ou sujeitas a normas internacionais equivalentes, que garantam suficiente transparência das informações relativas à titularidade das ações;
+e) As ordens profissionais;
 
-f) Os consórcios e os agrupamentos complementares de empresas;
+f) As sociedades com ações admitidas à negociação em mercado regulamentado, sujeitas a requisitos de divulgação de informações consentâneos com o direito da União Europeia ou sujeitas a normas internacionais equivalentes, que garantam suficiente transparência das informações relativas à titularidade das ações, bem como as suas representações permanentes;
 
-g) Os condomínios, quanto a edifícios ou a conjuntos de edifícios que se encontrem constituídos em propriedade horizontal, desde que se verifiquem os seguintes requisitos cumulativos:
+g) Os consórcios e os agrupamentos complementares de empresas;
 
-i) O valor patrimonial global, incluindo as partes comuns e tal como determinado nos termos da normas tributárias aplicáveis, não exceda o montante de (euro) 2 000 000; e
+h) Os condomínios, quanto a edifícios ou a conjuntos de edifícios que se encontrem constituídos em propriedade horizontal cujo valor patrimonial global, incluindo as partes comuns e tal como determinado nos termos das normas tributárias aplicáveis, não exceda o montante de 2 000 000 (euro), ou excedendo, não seja detida uma permilagem superior a 50 % por um único titular, por contitulares ou por pessoa ou pessoas singulares que, de acordo com os índices e critérios de controlo previstos na Lei n.º 83/2017, de 18 de agosto, se devam considerar seus beneficiários efetivos;
 
-ii) Não seja detida uma permilagem superior a 50 % por um único titular, por contitulares ou por pessoa ou pessoas singulares que, de acordo com os índices e critérios de controlo previstos na Lei n.º 83/2017, de 18 de agosto, se devam considerar seus beneficiários efetivos.
+i) As massas insolventes;
+
+j) As heranças jacentes.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01, produz efeitos a partir de 2017-11-19

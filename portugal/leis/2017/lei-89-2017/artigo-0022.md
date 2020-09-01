@@ -14,4 +14,6 @@ c) As entidades obrigadas comunicam às respetivas autoridades setoriais a ident
 
 4 - No caso previsto na alínea c) do n.º 2, as autoridades setoriais confirmam a qualidade de entidade sujeita e transmitem a informação ao RCBE, por via eletrónica.
 
-5 - As consequências emergentes do incumprimento das obrigações declarativas previstas nas alíneas a) a g) do n.º 1 do artigo 37.º do Regime Jurídico do RCBE, aprovado em anexo à presente lei, apenas relevam quanto a contratos, atos ou procedimentos celebrados, praticados ou concluídos após a data do termo do prazo para a declaração inicial do beneficiário efetivo pelas entidades que já se encontrem constituídas à data da entrada em vigor da presente lei.
+5 - As consequências emergentes do incumprimento das obrigações declarativas previstas nas alíneas a) a g) do n.º 1 do artigo 37.º do Regime Jurídico do RCBE, aprovado em anexo à presente lei, apenas relevam quanto a contratos, atos ou procedimentos celebrados, praticados ou concluídos a partir da data fixada por portaria dos membros do Governo responsáveis pelas áreas das finanças e da justiça para a consulta eletrónica ao RCBE.
+
+> Alterado pelo/a Artigo 8.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01, produz efeitos a partir de 2017-11-19

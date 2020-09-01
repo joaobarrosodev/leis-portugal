@@ -1,9 +1,11 @@
 ###### Artigo 14.º — Atualização da informação
 
-1 - A informação constante no RCBE deve ser atualizada no mais curto prazo possível, sem nunca exceder 30 dias, contados a partir da data do facto que determina a alteração.
+1 - A informação constante do RCBE deve ser atualizada, nos termos previstos no n.º 1 do artigo 11.º, no mais curto prazo possível, sem nunca exceder 30 dias, contados a partir da data do facto que determina a alteração.
 
-2 - Sempre que possível, a informação respeitante à entidade pode ser atualizada mediante comunicação automática a partir das bases de dados da Administração Pública.
+2 - A informação constante do RCBE pode, sempre que possível, ser atualizada automaticamente com base na informação já contida nas bases de dados da Administração Pública, nos termos a definir por protocolo celebrado entre o IRN, I. P., e a entidade responsável pelo tratamento de dados, quando se trate de base de dados externa àquele Instituto, o qual é sujeito a apreciação prévia da Comissão Nacional de Proteção de Dados.
 
-3 - No momento da extinção, dissolução ou cessação, de facto ou de direito, da entidade deve ser cumprido o dever de declaração de todas as alterações ocorridas quanto aos respetivos beneficiários efetivos.
+3 - A entidade sujeita ao RCBE só pode ser voluntariamente extinta ou dissolvida após atualização da informação constante do RCBE ou confirmação da sua atualidade.
 
 4 - O disposto no n.º 1 não é aplicável a entidades estrangeiras que desenvolvam em Portugal atos ocasionais, cuja obrigação declarativa de beneficiário deve ser cumprida de cada vez que seja praticado um ato.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

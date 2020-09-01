@@ -18,4 +18,10 @@ g) Intervir como parte em qualquer negócio que tenha por objeto a transmissão 
 
 2 - A falta de cumprimento das obrigações declarativas ou a falta de apresentação de justificação que as dispense após o decurso do prazo estipulado para o efeito, nos termos do n.º 2 do artigo 26.º, implica a publicitação no RCBE da situação de incumprimento pela entidade sujeita na página eletrónica prevista no artigo 19.º
 
-3 - Para o efeito do disposto na alínea g) do n.º 1, o titulador procede à consulta do RCBE, fazendo constar do documento de recusa de titulação essa circunstância.
+3 - Com vista a assegurar a publicitação a que se refere o número anterior, as autoridades competentes prestam, de forma pronta e cabal, a colaboração que lhes for requerida pelo IRN, I. P.
+
+4 - Para efeitos do disposto nas alíneas a) a g) do n.º 1, a comprovação do cumprimento das obrigações declarativas efetua-se mediante consulta eletrónica ao RCBE.
+
+5 - Para o efeito do disposto na alínea g) do n.º 1, o titulador procede à consulta do RCBE, fazendo constar do documento de recusa de titulação essa circunstância.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

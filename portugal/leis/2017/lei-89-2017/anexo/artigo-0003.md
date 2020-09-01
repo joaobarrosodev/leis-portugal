@@ -18,6 +18,22 @@ a) O respetivo administrador fiduciário (trustee), o responsável legal pela re
 
 b) Aos mesmos seja atribuído um NIF pela Autoridade Tributária e Aduaneira (AT), nos termos previstos no Decreto-Lei n.º 14/2013, de 28 de janeiro;
 
-c) Estabeleçam relações de negócio ou realizem transações ocasionais com entidades obrigadas na aceção da Lei n.º 83/2017, de 18 de agosto; ou
+c) Estabeleçam relações de negócio ou realizem transações ocasionais com entidades obrigadas na aceção da Lei n.º 83/2017, de 18 de agosto;
 
-d) O respetivo administrador fiduciário, o responsável legal pela respetiva gestão ou a pessoa ou entidade que ocupe posição similar, atuando em qualquer dessas qualidades, estabeleçam relações de negócio ou realizem transações ocasionais com entidades obrigadas na aceção da Lei n.º 83/2017, de 18 de agosto.
+d) O respetivo administrador fiduciário, o responsável legal pela respetiva gestão ou a pessoa ou entidade que ocupe posição similar, atuando em qualquer dessas qualidades, estabeleça relações de negócio ou realize transações ocasionais com entidades obrigadas na aceção da Lei n.º 83/2017, de 18 de agosto; ou
+
+e) Independentemente da circunstância da alínea anterior, as pessoas ali referidas estejam estabelecidas ou residam em Portugal.
+
+3 - Quando um fundo fiduciário, ou centro de interesses coletivos sem personalidade jurídica similar não residente em Portugal, efetue a declaração de beneficiário efetivo em registo equivalente noutro Estado-Membro, pode invocar esse registo como dispensa de sujeição ao RCBE.
+
+4 - No caso previsto no número anterior, a prova faz-se por exibição de certidão de registo, ou, quando as condições técnicas o permitirem, por consulta direta à informação do registo do Estado-Membro detentor da informação.
+
+5 - Para efeitos da presente lei, consideram-se análogos a fundos fiduciários (trusts), os entes coletivos que apresentem, pelo menos, as seguintes características:
+
+a) Os bens constituem um património separado e não integram o património do seu administrador;
+
+b) O administrador ou quem represente o ente coletivo figura como titular dos bens; e
+
+c) O administrador está sujeito à obrigação de administrar, gerir ou dispor dos bens e, sendo o caso, prestar contas, nos termos das regras que regulam o ente coletivo.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01

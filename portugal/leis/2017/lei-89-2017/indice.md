@@ -60,6 +60,8 @@
 
 [Artigo 25.º — Entrada em vigor](artigo-0025.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo — Regime Jurídico do Registo Central do Beneficiário Efetivo](anexo/anexo.md)
 
 ### Capítulo I — Disposições gerais
@@ -118,9 +120,11 @@
 
 [Artigo 24.º — Cooperação internacional](anexo/artigo-0024.md)
 
+[Artigo 24.º-A — Interconexão dos registos centrais de beneficiários efetivos](anexo/artigo-0024-a.md)
+
 ### Capítulo V — Retificação do Registo Central do Beneficiário Efetivo
 
-[Artigo 25.º — Retificação oficiosa](anexo/artigo-0025.md)
+[Artigo 25.º — Retificação pela entidade gestora](anexo/artigo-0025.md)
 
 [Artigo 26.º — Comunicação de inexatidões ou desconformidades ao RCBE](anexo/artigo-0026.md)
 

@@ -9,3 +9,5 @@
 4 - Para efeitos do disposto nos números anteriores, as entidades obrigadas fazem depender, consoante os casos, o estabelecimento da relação de negócio ou a realização da transação ocasional do cumprimento da obrigação declarativa inicial, devendo efetuar a comunicação prevista no artigo 26.º sempre que a entidade sujeita ao RCBE não lhes apresente prova do cumprimento daquela obrigação no prazo de 10 dias.
 
 5 - No caso das entidades obrigadas, o cumprimento do disposto no número anterior processa-se de acordo com o previsto na Lei n.º 83/2017, de 18 de agosto.
+
+> Alterado pelo/a Artigo 9.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
