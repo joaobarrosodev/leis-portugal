@@ -1,0 +1,5 @@
+### 3.11. Declaração do valor da resistência aerodinâmica
+
+O valor de base para a declaração do valor da resistência aerodinâmica é o resultado final para *Cd · Acr (0)* calculado pela ferramenta de pré-tratamento da resistência aerodinâmica. O requerente de um certificado deve declarar um valor *Cd · Adeclared* num intervalo de igual até um máximo de + 0,2 m^2^ mais alto que *Cd · Acr (0)*. Esta tolerância deve ter em conta as incertezas existentes na seleção dos veículos de referência como a hipótese mais desfavorável para todos os membros verificáveis da família. O valor *Cd · Adeclared* são os dados para a ferramenta de simulação e o valor de referência para a conformidade dos ensaios das emissões de CO2 certificadas e das propriedades relativas aos consumo de combustível.
+
+Podem ser criadas mais famílias com diferentes valores declarados *Cd · Adeclared* com base num único *Cd · Acr (0)* medido, desde que sejam preenchidas as disposições relativas à família em conformidade com o ponto 4 do apêndice 5.

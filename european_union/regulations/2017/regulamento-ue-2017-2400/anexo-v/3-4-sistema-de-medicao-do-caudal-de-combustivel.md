@@ -1,0 +1,3 @@
+### 3.4 Sistema de medição do caudal de combustível
+
+O sistema de medição do caudal de combustível deve captar todos os caudais consumidos por todo o sistema do motor. Devem ser incluídos no sinal do caudal de combustível de todos os ensaios realizados os caudais de combustível adicionais que não alimentem diretamente o processo de combustão nos cilindros do motor. Os injetores de combustível adicionais (por exemplo, dispositivos de arranque a frio) não necessários para o funcionamento do sistema do motor devem ser desligados da linha de alimentação de combustível durante todos os ensaios realizados.

@@ -1,0 +1,9 @@
+### 3.1. Informação sobre o «software» e o utilizador
+
+3.1.1. Versão da ferramenta de simulação (X.X.X) …
+
+3.1.2. Data e hora da simulação
+
+3.1.3. Valor da dispersão da informação de entrada e dos dados de entrada da ferramenta de simulação …
+
+3.1.4. Valor da dispersão do ficheiro de registos do fabricante …

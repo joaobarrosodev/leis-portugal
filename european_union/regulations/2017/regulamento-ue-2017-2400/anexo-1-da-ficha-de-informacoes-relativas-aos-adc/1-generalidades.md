@@ -1,0 +1,3 @@
+### 1. Generalidades
+
+Uma família de transmissões, conversores de binário, outros componentes de transferência do binário ou componentes adicionais da transmissão caracteriza-se por determinados parâmetros técnicos e de desempenho. Tais parâmetros devem ser comuns a todos os membros da família. O fabricante pode decidir que transmissões, conversores de binário, outros componentes de transferência do binário ou componentes adicionais da transmissão pertencem a uma determinada família, desde que respeite aos critérios de pertença enunciados no presente apêndice. A família deve ser homologada pela entidade homologadora. O fabricante deve apresentar à entidade homologadora a informação pertinente relativa aos membros da família.

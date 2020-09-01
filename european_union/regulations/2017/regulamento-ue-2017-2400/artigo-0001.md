@@ -1,0 +1,3 @@
+###### Artigo 1.º — Objeto
+
+O presente regulamento complementa o quadro jurídico para a homologação de veículos a motor e de motores no que respeita às emissões e à informação relativa à reparação e manutenção dos veículos, estabelecido pelo Regulamento (UE) n.º 582/2011, que estabelece as regras para a concessão de licenças de exploração de uma ferramenta de simulação com vista a determinar as emissões de CO2 e o consumo de combustível dos veículos novos vendidos, matriculados ou postos em circulação na União e para a exploração da ferramenta de simulação e declaração dos valores das emissões de CO2 e de consumo de combustível assim determinados.

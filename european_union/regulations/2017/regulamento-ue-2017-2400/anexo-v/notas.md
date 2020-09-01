@@ -1,0 +1,15 @@
+#### Notas:
+
+(^1^) Riscar o que não interessa (há casos em que nada precisa de ser suprimido, quando for aplicável mais de uma entrada).
+
+(^3^) Este valor deve ser arredondado para o décimo de milímetro mais próximo.
+
+(^4^) Este valor deve ser calculado e arredondado para o cm^3^ mais próximo.
+
+(^5^) Especificar a tolerância.
+
+(^6^) Determinação em conformidade com os requisitos do Regulamento n.º 85.
+
+(^7^) Indicar aqui os valores mais altos e mais baixos para cada variante.
+
+(^8^) A documentar caso se trate de uma só família de motores OBD e se ainda não estiver indicado na documentação referida no ponto 3.2.12.2.7.0.4 da parte 1 do presente apêndice.

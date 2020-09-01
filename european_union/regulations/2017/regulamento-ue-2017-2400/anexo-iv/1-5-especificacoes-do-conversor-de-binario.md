@@ -1,0 +1,9 @@
+### 1.5. Especificações do conversor de binário
+
+1.5.1. Modelo do conversor de binário
+
+1.5.2. Número de certificação do conversor de binário …
+
+1.5.3. Opção de certificação utilizada para gerar o mapa de perdas (valores normalizados/medição) …
+
+1.5.4. Valor de dispersão dos dados de entrada do conversor de binário e informações de entrada …

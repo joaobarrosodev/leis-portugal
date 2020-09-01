@@ -1,0 +1,9 @@
+### 1.4. Especificações do retardador
+
+1.4.1. Modelo do retardador
+
+1.4.2. Número de certificação do retardador …
+
+1.4.3. Opção de certificação utilizada para gerar o mapa de perdas (valores normalizados/medição) …
+
+1.4.4. Valor de dispersão dos dados de entrada dos outros componentes de transferência do binário e informações de entrada …

@@ -1,0 +1,3 @@
+### 6.1.1.3. Medidas a tomar
+
+No caso de discrepâncias no número de certificação ou dispersão criptográfica de um ou vários ficheiros relativos aos componentes, unidades técnicas ou sistemas enumerados nas subalíneas i) a vii), alínea d), do ponto 6.1.1.1, deve utilizar-se o ficheiro correto de dados de entrada que respeite os controlos em conformidade com os pontos 6.1.1.1 e 6.1.1.2 em substituição dos dados incorretos para todas as outras ações. Caso esse ficheiro não esteja disponível para os componentes, unidades técnicas ou sistemas indicados nas subalíneas i) a vii), alínea d), do ponto 6.1.1.1, o ensaio de verificação deve ser terminado e o veículo reprovado.
