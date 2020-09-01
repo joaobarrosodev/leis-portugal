@@ -24,7 +24,9 @@ j) Sistemas de proteção institucional a que se refere o n.º 7 do artigo 113.�
 
 k) Entidades responsáveis pela aplicação, pelo acompanhamento e pelo financiamento de medidas de resolução e de recapitalização;
 
-l) Câmaras de compensação ou qualquer outro organismo semelhante reconhecido pela lei nacional para garantir serviços de compensação ou de liquidação de contratos num dos respetivos mercados nacionais.
+l) Câmaras de compensação ou qualquer outro organismo semelhante reconhecido pela lei nacional para garantir serviços de compensação ou de liquidação de contratos num dos respetivos mercados nacionais;
+
+m) Autoridades responsáveis pela verificação do cumprimento dos normativos aplicáveis em matéria de prevenção do branqueamento de capitais e do financiamento do terrorismo pelas instituições de crédito, empresas de investimento, instituições financeiras ou outras entidades de natureza equivalente.
 
 2 - O Banco de Portugal pode igualmente trocar informações com as seguintes entidades caso tais informações sejam relevantes para o exercício das respetivas atribuições:
 
@@ -67,6 +69,8 @@ f) Para assegurar o funcionamento correto dos sistemas de compensação em caso 
 g) No âmbito de inquéritos parlamentares cujo objeto inclua especificamente a investigação ou exame das ações das autoridades responsáveis pela supervisão das instituições de crédito ou pela legislação relativa a essa supervisão.
 
 7 - O Banco de Portugal só pode comunicar informações que tenha recebido de entidades de outro Estado-Membro da União Europeia ou de países não membros com o consentimento expresso dessas entidades e, se for o caso, exclusivamente para os efeitos autorizados.
+
+> Alterado pelo/a Artigo 14.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 15/2019 - Diário da República n.º 30/2019, Série I de 2019-02-12](https://diariodarepublica.pt/dr/detalhe/lei/15-2019-119397717), em vigor a partir de 2019-02-13
 
