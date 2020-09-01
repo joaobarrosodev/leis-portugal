@@ -2,7 +2,9 @@
 
 1 - Os documentos que servem de base ao registo lavrado por transcrição são obrigatoriamente arquivados.
 
-2 - Relativamente a cada alteração do contrato de sociedade devem ser apresentadas, para arquivo, versões atualizadas e completas do texto do contrato alterado e da lista dos sócios, com os respetivos dados de identificação.
+2 - Relativamente a cada alteração do contrato de sociedade devem ser apresentadas, para arquivo, versões atualizadas e completas do texto do contrato alterado e da lista dos titulares das participações sociais, com os respetivos dados de identificação.
+
+> Alterado pelo/a Artigo 13.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
 

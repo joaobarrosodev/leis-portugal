@@ -12,9 +12,11 @@ d) A prestação de contas das sociedades com sede no estrangeiro e representaç
 
 e) O contrato de agência ou representação comercial, quando celebrado por escrito, suas alterações e extinção;
 
-f) O incumprimento da obrigação de declaração de beneficiário efetivo, nos termos da lei;
+f) (Revogada.)
 
 g) Quaisquer outros factos que a lei declare sujeitos a registo comercial.
+
+> Alterado pelo/a Artigo 22.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 9.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
 
