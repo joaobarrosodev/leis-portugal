@@ -10,9 +10,7 @@ b) A falsificação dos resultados de ensaios para homologação ou verificaçã
 
 c) A omissão de dados ou especificações técnicas susceptíveis de conduzir a uma retirada de circulação ou a uma revogação da homologação;
 
-d) A utilização de estratégias manipuladoras;
-
-e) A recusa de concessão de acesso a informação.
+d) A utilização de estratégias manipuladoras.
 
 Os tipos de infracções cometidas pelos fabricantes, pelos reparadores e pelos operadores de veículos passíveis de sanções incluem a intervenção abusiva em sistemas de controlo das emissões de NOx. Tal inclui, por exemplo, a intervenção abusiva em sistemas que utilizam um reagente consumível.
 

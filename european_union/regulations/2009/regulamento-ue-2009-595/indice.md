@@ -18,8 +18,6 @@
 
 [Artigo 5.º-C — Medidas para determinar certos aspetos do desempenho ambiental dos veículos das categorias M2, M3, N2, N3, O3 e O4](artigo-0005-c.md)
 
-[Artigo 6.º — Acesso à informação](artigo-0006.md)
-
 [Artigo 7.º — Obrigações referentes aos sistemas que utilizam um reagente consumível](artigo-0007.md)
 
 [Artigo 8.º — Calendário para a aplicação da homologação de veículos e motores](artigo-0008.md)
@@ -54,6 +52,6 @@
 
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/36d1c55d-e62b-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece normas de desempenho em matéria de emissões de CO2 dos veículos pesados novos e que altera os Regulamentos (CE) n.º 595/2009 e (UE) 2018/956 do Parlamento Europeu e do Conselho e a Diretiva 96/53/CE do Conselho (JO L 198 de 25.7.2019, p. 202).
+> ([^1^](http://publications.europa.eu/resource/cellar/d7527fca-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento (UE) 2019/1242 do Parlamento Europeu e do Conselho, de 20 de junho de 2019, que estabelece normas de desempenho em matéria de emissões de CO2 dos veículos pesados novos e que altera os Regulamentos (CE) n.º 595/2009 e (UE) 2018/956 do Parlamento Europeu e do Conselho e a Diretiva 96/53/CE do Conselho (JO L 198 de 25.7.2019, p. 202).
 
-> ([^2^](http://publications.europa.eu/resource/cellar/36d1c55d-e62b-11e9-9c4e-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à homologação e à fiscalização do mercado dos veículos a motor e seus reboques e dos sistemas, componentes e unidades técnicas destinados a esses veículos, que altera os Regulamentos (CE) n.º 715/2007 e (CE) n.º 595/2009, e revoga a Diretiva 2007/46/CE (JO L 151 de 14.6.2018, p. 1).
+> ([^2^](http://publications.europa.eu/resource/cellar/d7527fca-69fa-11ea-b735-01aa75ed71a1.0019.03/DOC_1#src.E0002)) Regulamento (UE) 2018/858 do Parlamento Europeu e do Conselho, de 30 de maio de 2018, relativo à homologação e à fiscalização do mercado dos veículos a motor e seus reboques e dos sistemas, componentes e unidades técnicas destinados a esses veículos, que altera os Regulamentos (CE) n.º 715/2007 e (CE) n.º 595/2009, e revoga a Diretiva 2007/46/CE (JO L 151 de 14.6.2018, p. 1).

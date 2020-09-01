@@ -22,11 +22,7 @@ Para efeitos do presente regulamento, aplicam-se as seguintes definições:
 
 10. «Dispositivo de controlo da poluição de substituição», um dispositivo de controlo da poluição ou um conjunto de dispositivos dessa natureza destinados a substituir um dispositivo de controlo da poluição de origem e que pode ser homologado enquanto unidade técnica separada, tal como definida no ponto 25 do artigo 3.º da Directiva 2007/46/CE;
 
-11. «Informação relativa à reparação e manutenção de veículos», toda a informação necessária para diagnóstico, manutenção, inspecção, inspecção periódica, reparação, reprogramação, reinicialização ou apoio ao diagnóstico à distância do veículo, fornecida pelo fabricante às oficinas de reparação e aos representantes autorizados, incluindo todos os suplementos e alterações ulteriores às mesmas. Esta informação inclui todas as informações requeridas para equipar o veículo com peças ou outro equipamento;
-
 12. «Fabricante», a pessoa ou entidade responsável perante as autoridades de homologação por todos os aspectos do processo de homologação ou autorização, e por assegurar a conformidade da produção. Não é essencial que essa pessoa ou entidade estejam directamente envolvidas em todas as fases da construção do veículo, sistema, componente ou unidade técnica separada objecto do processo de homologação;
-
-13. «Operadores independentes», as empresas que não sejam oficinas de reparação ou representantes autorizados directa ou indirectamente envolvidos na reparação e manutenção de veículos a motor, nomeadamente empresas de reparação, fabricantes ou distribuidores de equipamento, de ferramentas de reparação ou de peças sobresselentes, editores de informações técnicas, clubes automobilísticos, empresas de assistência rodoviária, operadores de serviços de inspecção e ensaio e operadores que prestem formação a empresas de instalação, fabrico e reparação de equipamento destinado a veículos movidos a combustíveis alternativos;
 
 14. «Veículo movido a combustível alternativo», um veículo concebido para poder funcionar com pelo menos um tipo de combustível gasoso à temperatura e à pressão atmosféricas ou fundamentalmente derivado de óleos não minerais;
 
