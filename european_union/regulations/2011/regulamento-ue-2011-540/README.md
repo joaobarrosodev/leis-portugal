@@ -24,3 +24,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | 2013-02-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 589/2012 e mais 3 atos |
 | 2013-04-01 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1037/2012 e mais 2 atos |
 | 2020-08-03 | REGULAMENTO DE EXECUÇÃO (UE) N. o 1237/2012 e mais 288 atos |
+| 2020-09-01 | REGULAMENTO DE EXECUÇÃO (UE) 2020/1003 e mais 1 ato |
