@@ -10,61 +10,81 @@ Referência original às disposições nacionais: Derrogação aplicável na Ren
 
 Observações: Estas disposições abrangem o transporte local por estrada, em distâncias curtas, entre duas instalações de produção fixas, efetuado em contentores-cisterna e integrado num processo industrial. Para fins de produção de um produto farmacêutico, é efetuado o transporte, nas condições regulamentares, de uma solução resinosa inflamável (ONU 1866), do grupo de embalagem II, em contentores-cisterna de 600 litros, da instalação de produção A para a instalação de produção B. Nesta, é adicionada à solução resinosa uma solução de nitroglicerina, resultando do processo uma mistura pegajosa de nitroglicerina dessensibilizada, líquida, inflamável, n.s.a., com um máximo de 30 % de nitroglicerina em massa (ONU 3343), para utilização ulterior. O transporte desta substância de volta à instalação de produção A é efetuado nos mesmos contentores-cisterna, os quais foram inspecionados e aprovados pela autoridade competente especificamente para esta operação de transporte e ostentam o código de cisterna L10DN.
 
-Termo do período de validade: 30 de junho de 2022.
+Termo do período de validade: 30 de junho de 2022
 
-Assunto: Adoção da derrogação RO-bi-SE-6.
+Assunto: Adoção da derrogação *RO–bi–SE–6*.
 
-Referência inicial à legislação nacional: *§ 1 Absatz 3 Nummer 1 der Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt (GGVSEB)*.
+Referência inicial à legislação nacional: *§ 1 Absatz 3 Nummer 1 der Gefahrgutverordnung Straße, Eisenbahn und Binnenschifffahrt (GGVSEB).*
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
-Assunto: Adoção da derrogação RO-bi-BE-10.
+Assunto: Adoção da derrogação RO–bi–BE–10.
 
 Referência inicial à legislação nacional:
 
-Data de vencimento: 20 de março de 2021.
+Data de vencimento: 20 de março de 2021
 
-Assunto: ONU 1202, 1203, 1223 e classe 2 - dispensa do documento de transporte.
+Assunto: Isenção que autoriza a carga e descarga, em local público, de mercadorias perigosas abrangidas pela disposição especial CV1 (subsecção 7.5.11) ou S1 (capítulo 8.5), sem autorização especial das autoridades competentes.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 5.4.1.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 7.5 e 8.5.
 
-Teor do anexo da diretiva: Documento de transporte obrigatório.
+Teor do anexo da diretiva: Disposições adicionais relativas à carga, descarga e movimentação.
 
-Teor da legislação nacional: O documento de transporte não é obrigatório para o transporte de óleos minerais da classe 3, com os n.os ONU 1202, 1203 e 1223 e gases da classe 2 em operações de distribuição (entrega de mercadorias a dois ou mais destinatários e recolha de mercadorias devolvidas em situações similares), desde que as instruções escritas contenham, além das informações exigidas pelo ADR, o número ONU, a denominação e a classe.
+Teor da legislação nacional: Permite a carga e a descarga de mercadorias perigosas num local público sem autorização especial das autoridades competentes, em derrogação às prescrições da subsecção 7.5.11 e do capítulo 8.5.
 
-Referência inicial à legislação nacional: *Bekendtgørelse nr. 729 af 15.8.2001 om vejtransport af farligt gods*.
+Referência inicial à legislação nacional: *Carriage of Dangerous Goods by Road Regulations, 2004” – regra 82(5).*
 
-Observações: A derrogação nacional encontra justificação no desenvolvimento de equipamento eletrónico que permite, por exemplo, que as companhias petrolíferas que o utilizam transmitam em permanência aos veículos informações relativas aos clientes. Atendendo a que tais informações não estão disponíveis no início da operação de transporte e são transmitidas ao veículo durante o trajeto, não é possível preparar os documentos de transporte antes de este se iniciar. Este tipo de transporte restringe-se a áreas delimitadas.
+Observações: No caso do transporte nacional, esta disposição representa um pesado ónus para as autoridades competentes.
 
-A Dinamarca beneficia de uma derrogação para uma disposição semelhante ao abrigo do artigo 6.º, n.º 10, da Diretiva 94/55/CE.
+Data de vencimento: 30 de junho de 2021
 
-Data de vencimento: 30 de junho de 2021.
+Assunto: Isenção das prescrições do ponto 4.3.4.2.2, que estabelece que as mangueiras flexíveis de enchimento e descarga que não se encontrem permanentemente ligadas à cisterna devem estar vazias durante o transporte.
 
-Assunto: Adoção da derrogação RO-bi-SE-6.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 4.3.
 
-Referência inicial à legislação nacional: *Bekendtgørelse nr. 437 af 6. juni 2005 om vejtransport af farligt gods, conforme alterado*.
+Teor do anexo da diretiva: Utilização de veículos-cisterna.
 
-Data de vencimento: 30 de junho de 2021.
+Teor da legislação nacional: As mangueiras flexíveis (incluindo as tubagens fixas associadas) instaladas nos veículos-cisterna utilizados na distribuição a retalho de produtos petrolíferos com os n.^os^ ONU 1011, 1202, 1223, 1863 e 1978 não necessitam de estar vazias durante o transporte, na condição de serem tomadas as medidas adequadas para evitar perdas de conteúdo.
 
-Assunto: Adoção da derrogação RO-bi-UK-1.
+Referência inicial à legislação nacional: *«Carriage of Dangerous Goods by Road Regulations, 2004» - regra 82(8).*
 
-Referência inicial à legislação nacional: *Bekendtgørelse nr. 437 af 6. juni 2005 om vejtransport af farligt gods, conforme alterado*.
+Observações: As mangueiras flexíveis instaladas nos veículos-cisterna que fazem entregas ao domicílio devem permanecer sempre cheias, mesmo durante o transporte. O sistema de descarga, conhecido por «wet-line», obriga a que o contador e a mangueira do veículo se encontrem em carga para garantir a entrega da quantidade correta de produto ao consumidor.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
-Assunto: Transporte rodoviário de mercadorias perigosas de determinadas classes de habitações e empresas para pontos de recolha de resíduos nas imediações ou instalações de tratamento intermédias, para fins de eliminação.
+Assunto: Isenção de certas prescrições da secção 5.4.0, do ponto 5.4.1.1.1 e da subsecção 7.5.11 do ADR para o transporte a granel de adubo de nitrato de amónio com o n.º ONU 2067 do porto para os destinatários.
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Partes 1 a 9.
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulo 5.4.0, ponto 5.4.1.1.1 e subsecção 7.5.11.
 
-Teor do anexo da diretiva: Disposições gerais, disposições de classificação, disposições especiais, disposições de embalagem, procedimentos de expedição, prescrições relativas à construção e ensaio das embalagens, disposições relativas às condições de transporte, carga, descarga e movimentação, prescrições relativas às tripulações, ao equipamento, às operações e à documentação dos veículos e prescrições relativas à construção e aprovação de veículos.
+Teor do anexo da diretiva: Obrigatoriedade de um documento de transporte distinto, que indique a quantidade total exacta da carga transportada, para cada operação de transporte, bem como da limpeza do veículo antes e após cada operação de transporte.
 
-Teor da legislação nacional: As mercadorias perigosas recolhidas em habitações e empresas podem, em certas condições, ser transportadas para pontos de recolha nas imediações ou instalações intermédias de tratamento para fins de eliminação, desde que se observem determinadas disposições, de acordo com a natureza e os riscos do transporte, nomeadamente a quantidade de mercadorias perigosas por embalagem interior, por embalagem exterior e/ou por unidade de transporte, e consoante o transporte de mercadorias perigosas seja ou não acessório da atividade principal das empresas.
+Teor da legislação nacional: O objetivo desta derrogação é permitir a introdução de alterações às disposições do ADR relativas ao documento de transporte e à limpeza do veículo, de modo a ter em conta a especificidade do transporte a granel do porto ao destinatário.
 
-Referência inicial à legislação nacional: *Bekendtgørelse nr. 818 af 28. juni 2011 om vejtransport af farligt gods § 4, stk. 3*.(Diploma relativo ao transporte rodoviário de mercadorias perigosas, artigo 4.º, n.º 3).
+Referência inicial à legislação nacional: *«Carriage of Dangerous Goods by Road Regulations, 2004» – Proposta de alteração*.
 
-Observações: Os gestores de resíduos e as empresas não podem aplicar todas as disposições do anexo I, secção I.1, da Diretiva 2008/68/CE quando os resíduos que podem conter restos de mercadorias perigosas são transportados de habitações e/ou empresas para pontos de recolha de resíduos nas imediações para fins de eliminação. Regra geral, trata-se de embalagens inicialmente transportadas ao abrigo da isenção prevista no anexo I, secção I.1, subsecção 1.1.3.1, alínea c), da Diretiva 2008/68/CE, e/ou vendidas a retalho. No entanto, a isenção prevista na subsecção 1.1.3.1, alínea c), não se aplica ao transporte para pontos de recolha de resíduos, e as disposições do anexo I, secção I.1, capítulo 3.4, da Diretiva 2008/68/CE não são apropriadas no caso do transporte de embalagens interiores que contêm resíduos.
+Observações: As prescrições do ADR exigem: a) um documento de transporte distinto, de que conste a massa total de matérias perigosas transportadas, para cada carregamento específico; o cumprimento da disposição especial «CV24» relativa à limpeza, para cada carregamento transportado do porto ao destinatário da mercadoria durante a descarga de uma embarcação graneleira. Atendendo a que se trata de um transporte local no quadro da descarga de um graneleiro, que envolve várias operações de transporte (efetuadas no mesmo dia ou em dias consecutivos) do navio para o destinatário, bastará preencher um único documento de transporte, com indicação da massa total aproximada de cada carregamento, dispensando-se a aplicação da disposição especial «CV24».
 
-Data de vencimento: 1 de janeiro de 2025.
+Data de vencimento: 30 de junho de 2021
+
+Assunto: Transporte de mercadorias perigosas entre instalações privativas e outro veículo, na vizinhança imediata dessas instalações, ou entre duas partes de instalações privativas situadas na proximidade imediata uma da outra, mas separadas por uma via pública.
+
+Referência ao anexo da diretiva: anexo I, secção 1.1, da Diretiva 2008/68/CE: Anexos A e B.
+
+Teor do anexo da diretiva: Prescrições aplicáveis ao transporte rodoviário de mercadorias perigosas.
+
+Teor da legislação nacional: Isenção das disposições aplicáveis quando o veículo é usado para transferir mercadorias perigosas:
+
+a) entre instalações privativas e outro veículo na proximidade imediata dessas instalações; ou ou
+
+b) entre duas partes de instalações privativas na proximidade imediata uma da outra, mas que podem estar separadas por uma via pública,
+
+desde que o transporte seja efetuado usando o itinerário mais direto.
+
+Referência inicial à legislação nacional: *European Communities (Carriage of Dangerous Goods by Road and Use of Transportable Pressure Equipment) Regulations 2011 and 2013, regra 56.*
+
+Observações: Podem ocorrer situações em que as mercadorias são transferidas entre duas partes de instalações privativas ou entre instalações privativas e veículos separados por uma via pública. Na aceção comum, esta operação não constitui um transporte de mercadorias perigosas, pelo que não lhe devem ser aplicadas as disposições relativas a este transporte. Ver também derrogações RO–bi–SE–3 e RO–bi–DK–3.
+
+Data de vencimento: 30 de janeiro de 2025
 
 Assunto: Derrogação às prescrições de segurança para as cisternas fixas (veículos-cisterna) com uma massa bruta inferior a 4 t utilizadas para o transporte local de gasóleo (n.º ONU 1202), matriculadas pela primeira vez na Grécia entre 1 de janeiro de 1991 e 31 de dezembro de 2002.
 
@@ -80,9 +100,9 @@ Teor da legislação nacional: Disposição temporária: As cisternas fixas (ve�
 
 No campo «Notas» do certificado de matrícula do veículo, deve ser redigido o seguinte: «Válido até 30.6.2021.»
 
-Referência inicial à legislação nacional: *Τεχνικές Προδιαγραφές κατασκευής, εξοπλισμού και ελέγχων των δεξαμενών μεταφοράς συγκεκριμένων κατηγοριών επικινδύνων εμπορευμάτων για σταθερές δεξαμενές (οχήματα-δεξαμενές), αποσυναρμολογούμενες δεξαμενές που βρίσκονται σε κυκλοφορία* [prescrições relativas à construção, equipamento, inspeções e ensaios de cisternas fixas (veículos-cisterna) e cisternas desmontáveis em circulação, para algumas categorias de mercadorias perigosas].
+Referência inicial à legislação nacional: *Τεχνικές Προδιαγραφές κατασκευής, εξοπλισμού και ελέγχων των δεξαμενών μεταφοράς συγκεκριμένων κατηγοριών επικινδύνων εμπορευμάτων για σταθερές δεξαμενές (οχήματα-δεξαμενές), αποσυναρμολογούμενες δεξαμενές που βρίσκονται σε κυκλοφορία [prescrições relativas à construção, equipamento, inspeções e ensaios de cisternas fixas (veículos-cisterna) e cisternas desmontáveis em circulação, para algumas categorias de mercadorias perigosas]*.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Equipamento especial para a distribuição de amoníaco anidro.
 
@@ -90,47 +110,13 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 6.8.2.2.2.
 
 Teor do anexo da diretiva: Para evitar perdas de conteúdo em caso de avaria dos órgãos exteriores (tubagens, dispositivos laterais de fecho), o obturador interno e a sua sede devem ser protegidos contra o risco de arrancamento sob o efeito de solicitações exteriores ou concebidos para resistir a tais solicitações. Os órgãos de enchimento e de descarga (incluindo flanges ou tampas roscadas) e as eventuais tampas de proteção devem poder ser protegidos contra a abertura intempestiva.
 
-Teor da legislação nacional: As cisternas utilizadas na agricultura para a distribuição e aplicação de amoníaco anidro, colocadas em serviço antes de 1 de janeiro 1997, podem ser equipadas com dispositivos de segurança exteriores, em vez de dispositivos interiores, desde que estes ofereçam uma proteção pelo menos equivalente à proporcionada pela parede da cisterna.
+Teor da legislação nacional: As cisternas utilizadas na agricultura para a distribuição e aplicação de amoníaco anidro, colocadas em serviço antes de 1 de janeiro de 1997, podem ser equipadas com dispositivos de segurança exteriores, em vez de dispositivos interiores, desde que estes ofereçam uma proteção pelo menos equivalente à proporcionada pela parede da cisterna.
 
-Referência inicial à legislação nacional: *Decreto real 97/2014. Anexo 1. ponto 3*.
+Referência inicial à legislação nacional: *Decreto real 97/2014. Anexo 1, ponto 3.*
 
 Observações: Antes de 1 de janeiro de 1997, existia um tipo de cisterna equipada com dispositivos de segurança exteriores exclusivamente utilizada na agricultura para aplicação direta de amoníaco anidro nas terras. Este tipo de cisternas ainda continua a ser utilizado. Raramente utilizam as estradas quando carregadas, sendo exclusivamente usadas para aplicar fertilizantes nas grandes explorações agrícolas.
 
-Data de vencimento: 28 de fevereiro de 2022.
-
-Assunto: Alteração da informação constante do documento de transporte para as matérias explosivas.
-
-Base jurídica: Diretiva 2008/68/CE, artigo 6.º, n.º 2, alínea a).
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 5.4.1.2.1, alínea a).
-
-Teor do anexo da diretiva: Disposições particulares para a classe 1.
-
-Teor da legislação nacional:
-
-No documento de transporte é permitido indicar o número de detonadores (1 000 detonadores correspondem a 1 kg de explosivos) em vez da massa líquida efetiva de matérias explosivas.
-
-Referência inicial à legislação nacional:
-
-Regulamento relativo ao transporte rodoviário de mercadorias perigosas da Agência Finlandesa para a Segurança do Transporte.
-
-Observações:
-
-Informação considerada suficiente em caso de transporte nacional. Esta derrogação é essencialmente usada pela indústria mineira para o transporte local de pequenas quantidades.
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Adoção da derrogação RO-bi-DE-1.
-
-Referência inicial à legislação nacional:
-
-Data de vencimento: 28 de fevereiro de 2022.
-
-Assunto: Adoção da derrogação RO-bi-SE-6.
-
-Referência inicial à legislação nacional: Government Decree on a Driving Certificate for Drivers of Vehicles Carrying Dangerous Goods (Decreto governamental sobre um Certificado para condutores de veículos de condução que transportem mercadorias perigosas) (401/2011).
-
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 28 de fevereiro de 2022
 
 Assunto: Utilização do documento de transporte marítimo como documento de transporte para trajetos de curta distância a partir do local de descarga do navio.
 
@@ -140,9 +126,9 @@ Teor do anexo da diretiva: Informações que devem figurar no documento utilizad
 
 Teor da legislação nacional: O documento de transporte marítimo pode servir de documento de transporte, em trajetos num raio de 15 km.
 
-Referência inicial à legislação nacional: *Arrêté du 1^er^ juin 2001 relatif au transport des marchandises dangereuses par route — artigo 23.º, n.º 4*.
+Referência inicial à legislação nacional: *Arrêté du 1er juin 2001 relatif au transport des marchandises dangereuses par route — artigo 23.º, n.º 4*.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Transporte de cisternas (fixas) de armazenagem de GPL (18).
 
@@ -150,33 +136,33 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Anexos A e B.
 
 Teor da legislação nacional: O transporte de cisternas (fixas) de armazenagem de GPL está sujeito a regras específicas. Aplica-se apenas a distâncias curtas.
 
-Referência inicial à legislação nacional: *Arrêté du 1^er^ juin 2001 relatif au transport des marchandises dangereuses par route — artigo 30.º*
+Referência inicial à legislação nacional: *Arrêté du 1er juin 2001 relatif au transport des marchandises dangereuses par route - artigo 30.º*.
 
 Data de vencimento: 30 de junho de 2021
 
-Assunto: Adoção da derrogação RO-bi-UK-2.
+Assunto: Adoção de *RO–bi–BE–8*
 
-Referência inicial à legislação nacional: *Arrêté du 29 mai 2009 modifié relatif aux transports de marchandises dangereuses par voies terrestres*.
+Referência inicial à legislação nacional: *Arrêté du 29 mai 2009 modifié relatif aux transports de marchandises dangereuses par voies terrestres.*
 
-Data de vencimento: 30 de janeiro de 2022.
+Data de vencimento: 30 de janeiro de 2022
 
-Assunto: Adoção da derrogação RO-bi-BE-5.
+Assunto: Adoção da derrogação RO–bi–BE–5.
 
 Referência inicial à legislação nacional: —
 
-Data de vencimento: 30 de junho de 2024.
+Data de vencimento: 30 de junho de 2024
 
-Assunto: Transporte de resíduos que contenham amianto livre.
+Assunto: Transporte de resíduos que contenham amianto livre
 
 Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 4.1.4.
 
-Teor do anexo da diretiva: Instruções de embalagem P002.
+Teor do anexo da diretiva: Instruções de embalagem P002
 
 Teor da legislação nacional: Transporte de resíduos que contenham amianto livre (AMIANTO ONU n.º 2212, AMIANTO ANFIBÓLICO (amosite, tremolite, actinolite, antofilite, crocidolite) ou AMIANTO ONU n.º 2590, CRISOTILE) de estaleiros de construção:
 
 — os resíduos são transportados em camiões basculantes,
 
-— os resíduos são embalados em grandes sacos «contentores» — sacos de fundo reforçado com as dimensões da caixa basculante — hermeticamente selados, de modo a impedir fugas de fibras de amianto durante o transporte,
+— os resíduos são embalados em grandes sacos «contentores» – sacos de fundo reforçado com as dimensões da caixa basculante – hermeticamente selados, de modo a impedir fugas de fibras de amianto durante o transporte;
 
 — os sacos contentores são concebidos para resistir às tensões em condições normais de transporte e durante a descarga no local do aterro,
 
@@ -186,81 +172,19 @@ Essas condições de transporte parecem ser particularmente adequadas para o tra
 
 Referência inicial à legislação nacional: —
 
-Data de vencimento: 30 de junho de 2024.
+Data de vencimento: 30 de junho de 2024
 
-Assunto: Adoção da derrogação RO-bi-SE-3.
+Assunto: Adoção da derrogação RO–bi–SE–3.
 
 Referência inicial à legislação nacional: *A nemzeti fejlesztési miniszter rendelete az ADR Megállapodás A és B Mellékletének belföldi alkalmazásáról.*
 
-Data de vencimento: 30 de janeiro de 2025.
-
-Assunto: Isenção que autoriza a carga e descarga, em local público, de mercadorias perigosas abrangidas pela disposição especial CV1 (subsecção 7.5.11) ou S1 (capítulo 8.5), sem autorização especial das autoridades competentes.
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 7.5 e 8.5.
-
-Teor do anexo da diretiva: Disposições adicionais relativas à carga, descarga e manuseamento.
-
-Teor da legislação nacional: Permite a carga e a descarga de mercadorias perigosas num local público sem autorização especial das autoridades competentes, em derrogação às prescrições da subsecção 7.5.11 e do capítulo 8.5.
-
-Referência inicial à legislação nacional: *«Carriage of Dangerous Goods by Road Regulations, 2004» — regra 82(5)*.
-
-Observações: No caso do transporte nacional, esta disposição representa um pesado ónus para as autoridades competentes.
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Isenção das prescrições do ponto 4.3.4.2.2, que estabelece que as mangueiras flexíveis de enchimento e descarga que não se encontrem permanentemente ligadas à cisterna devem estar vazias durante o transporte.
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 4.3.
-
-Teor do anexo da diretiva: Utilização de veículos-cisterna.
-
-Teor da legislação nacional: As mangueiras flexíveis (incluindo as tubagens fixas associadas) instaladas nos veículos-cisterna utilizados na distribuição a retalho de produtos petrolíferos com os n.^os^ ONU 1011, 1202, 1223, 1863 e 1978 não necessitam de estar vazias durante o transporte, na condição de serem tomadas as medidas adequadas para evitar perdas de conteúdo.
-
-Referência inicial à legislação nacional: *«Carriage of Dangerous Goods by Road Regulations, 2004» — regra 82(8)*.
-
-Observações: As mangueiras flexíveis instaladas nos veículos-cisterna que fazem entregas ao domicílio devem permanecer sempre cheias, mesmo durante o transporte. O sistema de descarga, conhecido por «wet-line», obriga a que o contador e a mangueira do veículo se encontrem em carga para garantir a entrega da quantidade correta de produto ao consumidor.
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Isenção de certas prescrições da secção 5.4.0, do ponto 5.4.1.1.1 e da subsecção 7.5.11 do ADR para o transporte a granel de adubo de nitrato de amónio com o n.º ONU 2067 do porto para os destinatários.
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulo 5.4.0, ponto 5.4.1.1.1 e subsecção 7.5.11.
-
-Teor do anexo da diretiva: Obrigatoriedade de um documento de transporte distinto, que indique a quantidade total exata da carga transportada, para cada operação de transporte, bem como da limpeza do veículo antes e após cada operação de transporte.
-
-Teor da legislação nacional: O objetivo desta derrogação é permitir a introdução de alterações às disposições do ADR relativas ao documento de transporte e à limpeza do veículo, de modo a ter em conta a especificidade do transporte a granel do porto ao destinatário.
-
-Referência inicial à legislação nacional: *«Carriage of Dangerous Goods by Road Regulations, 2004» — Proposta de alteração.*
-
-Observações: As prescrições do ADR exigem: a) um documento de transporte distinto, de que conste a massa total de matérias perigosas transportadas, para cada carregamento específico; b) o cumprimento da disposição especial «CV24» relativa à limpeza, para cada carregamento transportado do porto ao destinatário da mercadoria durante a descarga de um navio graneleiro. Atendendo a que se trata de um transporte local no quadro da descarga de um graneleiro, que envolve várias operações de transporte (efetuadas no mesmo dia ou em dias consecutivos) do navio para o destinatário, bastará preencher um único documento de transporte, com indicação da massa total aproximada de cada carregamento, dispensando-se a aplicação da disposição especial «CV24».
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Transporte de mercadorias perigosas entre instalações privativas e outro veículo, na vizinhança imediata dessas instalações, ou entre duas partes de instalações privativas situadas na proximidade imediata uma da outra, mas separadas por uma via pública.
-
-Referência ao anexo da diretiva: anexo I, secção 1.1, da Diretiva 2008/68/CE: Anexos A e B.
-
-Teor do anexo da diretiva: Prescrições aplicáveis ao transporte rodoviário de mercadorias perigosas.
-
-Teor da legislação nacional: Isenção das disposições aplicáveis quando o veículo é usado para transferir mercadorias perigosas:
-
-a) entre instalações privativas e outro veículo na proximidade imediata dessas instalações; ou
-
-b) entre duas partes de instalações privativas na proximidade imediata uma da outra, mas que podem estar separadas por uma via pública,
-
-desde que o transporte seja efetuado usando o itinerário mais direto.
-
-Referência inicial à legislação nacional: *European Communities (Carriage of Dangerous Goods by Road and Use of Transportable Pressure Equipment) Regulations 2011 and 2013, regra 56.*
-
-Observações: Podem ocorrer situações em que as mercadorias são transferidas entre duas partes de instalações privativas ou entre instalações privativas e veículos separados por uma via pública. Na aceção comum, esta operação não constitui um transporte de mercadorias perigosas, pelo que não lhe devem ser aplicadas as disposições relativas a este transporte. Ver também derrogações RO-bi-SE-3 e RO-bi-UK-1.
-
-Data de vencimento: 30 de janeiro de 2025.
+Data de vencimento: 30 de janeiro de 2025
 
 Assunto: Regime para o transporte de resíduos domésticos perigosos, 2015.
 
 Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Subsecção 1.1.3.6, capítulo 3.3, secções 4.1.4, 4.1.6, 4.1.8, 4.1.10, 5.1.2, 5.4.0, 5.4.1, 5.4.3, capítulo 6.1, secções 7.5.4, 7.5.7 e 7.5.9 e capítulos 8 e 9.
 
-Teor do anexo da diretiva: Isenções ligadas às quantidades transportadas; disposições especiais; utilização de embalagens; utilização de sobreembalagens; documentação; construção e ensaio das embalagens; carga, descarga e manuseamento; tripulação; equipamento; operação; veículos e documentação; construção e aprovação dos veículos.
+Teor do anexo da diretiva: Isenções ligadas às quantidades transportadas; disposições especiais; utilização de embalagens; utilização de sobreembalagens; documentação, construção e ensaio das embalagens; carga, descarga e movimentação; tripulação; equipamento; Operação; veículos e documentação; construção e aprovação dos veículos.
 
 Teor da legislação nacional: Disposições relativas ao transporte de pequenas quantidades de resíduos domésticos perigosos e de resíduos domésticos perigosos de empresas, cuja entrega seja feita em embalagens adequadas com uma capacidade máxima de 60 litros. Dadas as pequenas quantidades envolvidas e a natureza diversa dos resíduos, as operações de transporte não podem ser realizadas cumprindo na íntegra as regras do ADR. Logo, o regime acima mencionado estabelece uma variante simplificada de algumas das disposições do ADR.
 
@@ -268,7 +192,7 @@ Referência inicial à legislação nacional: *Regime para o transporte de resí
 
 Observações: O regime foi criado para permitir que os particulares e as empresas depositem pequenas quantidades de resíduos químicos num ponto único. Trata-se, por conseguinte, de resíduos como, por exemplo, restos de tintas. O nível de perigo é minimizado pela escolha do meio de transporte, que envolve, nomeadamente, a utilização de elementos especiais e a afixação de avisos «proibido fumar», além de uma luz intermitente amarela, bem visíveis pelo público. A questão crucial é garantir a segurança no transporte. Esta pode ser assegurada, designadamente, transportando os resíduos em embalagens seladas, de modo a prevenir a dispersão ou o risco de entrada ou de acumulação de fumos tóxicos no veículo. O veículo tem incorporados recetáculos adequados para acondicionar as várias categorias de resíduos e que oferecem proteção contra os deslocamentos causados pelas manobras ou acidentais, bem como contra a abertura intempestiva. Apesar das pequenas quantidades de resíduos depositadas, o transportador deve dispor de um certificado de capacidade profissional, dada a natureza diversa das matérias em causa. Dada a falta de conhecimento dos particulares quanto aos níveis de perigo associados a estas matérias, devem ser dadas instruções por escrito, conforme especificado no anexo do diploma que estabelece o regime.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Documentos de transporte para as matérias com o n.º ONU 1965.
 
@@ -282,11 +206,11 @@ Teor da legislação nacional: A designação oficial de transporte a constar no
 
 «ONU 1965 Propano», quando se trate da mistura C, descrita na subsecção 2.2.2.3 do RPE, embalada em garrafa.
 
-Referência inicial à legislação nacional: *Despacho DGTT 7560/2004, de 16 de abril de 2004, ao abrigo do n.º 1 do artigo 5.º do Decreto-Lei n.º 267-A/2003, de 27 de outubro.*
+Referência inicial à legislação nacional: *Despacho DGTT 7560/2004, de 16 de abril de 2004, ao abrigo do n.º 1 do artigo 5.º do Decreto-Lei n.º 267-A/2003, de 27 de outubro*.
 
 Observações: É reconhecido o interesse de facilitar aos agentes económicos o preenchimento dos documentos de transporte para operações de transporte de mercadorias perigosas, na condição de não ser afetada a segurança dessas operações.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Documentos de transporte para as cisternas e embalagens vazias, por limpar.
 
@@ -300,7 +224,35 @@ Referência inicial à legislação nacional: *Despacho DGTT 15162/2004, de 28 d
 
 Observações: A obrigação de fazer acompanhar os transportes de cisternas e embalagens vazias, por limpar, que tenham contido mercadorias perigosas, de um documento de transporte, nos termos do RPE, suscita, em certos casos, dificuldades práticas, que podem ser minimizadas sem prejuízo para a segurança.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
+
+Assunto: Alteração da informação constante do documento de transporte para as matérias explosivas.
+
+Base jurídica: Diretiva 2008/68/CE, artigo 6.º, n.º 2, alínea a).
+
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 5.4.1.2.1, alínea a)
+
+Teor do anexo da diretiva: Disposições particulares para a classe 1.
+
+Teor da legislação nacional: No documento de transporte é permitido indicar o número de detonadores (1 000 detonadores correspondem a 1 kg de explosivos) em vez da massa líquida efetiva de matérias explosivas.
+
+Referência inicial à legislação nacional: *Regulamento relativo ao transporte rodoviário de mercadorias perigosas da Agência Finlandesa para a Segurança do Transporte*
+
+Observações: Informação considerada suficiente em caso de transporte nacional. Esta derrogação é essencialmente usada pela indústria mineira para o transporte local de pequenas quantidades.
+
+Data de vencimento: 30 de junho de 2021
+
+Assunto: Adoção da derrogação *RO–bi–DE–1*
+
+Referência inicial à legislação nacional:
+
+Data de vencimento: 28 de fevereiro de 2022
+
+Assunto: Adoção da derrogação RO–bi–SE–6.
+
+Referência inicial à legislação nacional: *Government Decree on a Driving Certificate for Drivers of Vehicles Carrying Dangerous Goods (Decreto governamental sobre um Certificado para condutores de veículos de condução que transportem mercadorias perigosas) (401/2011)*
+
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Transporte de resíduos perigosos para instalações de eliminação.
 
@@ -320,7 +272,7 @@ Tal é permitido, desde que:
 
 — as pequenas embalagens sejam acondicionadas num material absorvente capaz de reter todo o líquido livre que possa derramar-se nas embalagens exteriores, GRG ou grandes embalagens durante o transporte, e
 
-— a massa bruta das embalagens, GRG ou grandes embalagens acondicionadas para o transporte não seja superior à massa bruta autorizada indicada na marca «UN» do modelo-tipo para os grupos de embalagem I ou II das embalagens, os GRG ou as grandes embalagens, e
+— a massa bruta das embalagens, GRG ou grandes embalagens acondicionadas para o transporte não seja superior à massa bruta autorizada indicada na marca «UN» do modelo-tipo para os grupos de embalagem I ou II das embalagens, os GRG ou as grandes embalagens; bem como
 
 — o documento de transporte contenha a menção «Embalado de acordo com a parte 16 do ADR-S».
 
@@ -328,7 +280,7 @@ Referência inicial à legislação nacional: *Appendix S — Specific regulatio
 
 Observações: As disposições do anexo I, secção I.1, subsecções 6.1.5.2.1, 6.1.5.8.2, 6.5.6.1.2, 6.5.6.14.2, 6.6.5.2.1 e 6.6.5.4.3, da diretiva são difíceis de aplicar, em virtude de as embalagens, GRG e grandes embalagens deverem ser submetidas a ensaios por meio de uma amostra representativa dos resíduos, o que é difícil de prever de antemão.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Indicação do nome e endereço do expedidor no documento de transporte.
 
@@ -344,7 +296,7 @@ Observações: As embalagens vazias, por limpar, devolvidas conterão ainda, em 
 
 Esta derrogação é essencialmente utilizada pelas empresas que procedem à devolução de recipientes de gás vazios, por limpar, em troca de recipientes cheios.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Transporte de mercadorias perigosas na proximidade imediata de complexos industriais, incluindo o transporte na via pública entre as várias partes do complexo.
 
@@ -356,9 +308,9 @@ Teor da legislação nacional: Transporte de mercadorias perigosas na proximidad
 
 Referência inicial à legislação nacional: *Särskilda bestämmelser om vissa inrikes transporter av farligt gods på väg och i terräng.*
 
-Observações: Há situações em que pode ser necessário transferir mercadorias perigosas entre instalações em lados opostos de uma via pública. Este tipo de operação não constitui transporte de mercadorias perigosas numa estrada particular, pelo que deve estar abrangido pelas disposições pertinentes. Ver também o artigo 6.º, n.º 14, da Diretiva 96/49/CE.
+Observações: Há situações em que pode ser necessário transferir mercadorias perigosas entre instalações em lados opostos de uma via pública. Este tipo de operação não constitui transporte de mercadorias perigosas numa estrada particular, pelo que passa a estar abrangido pelas disposições pertinentes. Ver também o artigo 6.º, n.º 14, da Diretiva 96/49/CE.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Transporte de mercadorias perigosas apreendidas pelas autoridades.
 
@@ -376,7 +328,7 @@ Observações: Estas derrogações só podem ser aplicadas pelas autoridades que
 
 As derrogações dizem respeito aos transportes locais, por exemplo, de mercadorias apreendidas pela polícia, designadamente explosivos ou bens pessoais roubados. O problema que se coloca com estas mercadorias é a incerteza quanto à sua classificação, O problema que se coloca com estas mercadorias é a incerteza quanto à sua classificação, a que acresce o facto de raramente estarem embaladas, marcadas ou etiquetadas de acordo com o ADR. No caso das bebidas alcoólicas de contrabando, estas têm de ser transportadas do local em que são apreendidas para o depósito de material probatório e, ulteriormente, para uma instalação de eliminação, podendo estas duas últimas instalações situar-se a grande distância uma da outra. As derrogações autorizadas são as seguintes: a) não é necessário etiquetar cada embalagem e b) não é necessário utilizar embalagens aprovadas. No entanto, as paletes que contêm tais embalagens devem ser corretamente etiquetadas e todas as outras condições preenchidas. Realizam-se anualmente cerca de 20 operações de transporte deste tipo.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Transporte de mercadorias perigosas em portos ou na sua proximidade imediata.
 
@@ -384,9 +336,7 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 8.1.2, 8.1.5, 9.1.
 
 Teor do anexo da diretiva: Documentos exigidos a bordo da unidade de transporte; equipamentos de que deve dispor cada unidade de transporte de mercadorias perigosas; aprovação dos veículos.
 
-Teor da legislação nacional:
-
-Documentos não obrigatórios a bordo da unidade de transporte (à exceção do certificado do motorista).
+Teor da legislação nacional: Documentos não obrigatórios a bordo da unidade de transporte (à exceção do certificado do motorista).
 
 Não é obrigatório que a unidade de transporte disponha dos equipamentos especificados na secção 8.1.5.
 
@@ -396,7 +346,7 @@ Referência inicial à legislação nacional: *Särskilda bestämmelser om vissa
 
 Observações: Ver também o artigo 6.º, n.º 14, da Diretiva 96/49/CE.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Certificado de formação ADR para inspetores.
 
@@ -412,7 +362,7 @@ Observações: Em certos casos, os veículos objeto da inspeção técnica podem
 
 As prescrições do capítulo 1.3 e da secção 8.2.3 continuam a ser aplicáveis.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Distribuição local de matérias ONU 1202, 1203 e 1223 em veículos-cisterna.
 
@@ -442,11 +392,11 @@ c) os veículos-cisterna antigos que não satisfazem as prescrições dos capít
 
 d) no caso das instalações móveis de pessoal e dos veículos-cisterna com ou sem equipamento de colocação de revestimentos em pavimentos rodoviários não é exigido o certificado de aprovação.
 
-Referência inicial à legislação nacional: *Särskilda bestämmelser om vissa inrikes transporter av farligt gods på väg och i terräng.*
+Referência inicial à legislação nacional: *Särskilda bestämmelser om vissa inrikes transporter av farligt gods på väg och i terräng*.
 
 Observações: As instalações móveis de pessoal são um tipo de caravana com habitáculo para a equipa de trabalho, equipada com uma cisterna/contentor não aprovada destinada ao gasóleo utilizado nos tratores florestais.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Transporte de explosivos em cisterna.
 
@@ -466,7 +416,7 @@ Apenas duas empresas efetuam transportes de explosivos em veículos-cisterna. Es
 
 Antiga derrogação n.º 84.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Carta de condução.
 
@@ -480,11 +430,11 @@ Referência inicial à legislação nacional: *Appendix S — Specific regulatio
 
 Observações: Transportes locais.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
 Assunto: Transporte de artifícios de divertimento com o n.º ONU 335 (fogos de artifício).
 
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Anexo B, 7.2.4, V2 (1)
+Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Anexo B, 7.2.4, V2(1)
 
 Teor do anexo da diretiva: Disposições para a utilização de veículos EX/II e EX/III.
 
@@ -500,9 +450,9 @@ A presente derrogação só pode ser utilizada se os artifícios de divertimento
 
 No caso dos artifícios de divertimento com o n.º ONU 336 está previsto um tipo de isenção semelhante à prevista na disposição especial 651 da secção 3.3.1 do ADR 2005.
 
-Data de vencimento: 30 de junho de 2021.
+Data de vencimento: 30 de junho de 2021
 
-Assunto: Adoção da derrogação RO-bi-DK-4
+Assunto: Adoção da derrogação RO–bi–DK–4.
 
 Base jurídica: Diretiva 2008/68/CE, artigo 6.º, n.º 2, alínea b), subalínea i) (transportes locais em distâncias curtas)
 
@@ -510,82 +460,8 @@ Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Partes 1 a 9.
 
 Teor do anexo da diretiva:
 
-Referência à legislação nacional: *Särskilda bestämmelser om visa inrikes transporter av farligt gods på väg och i terräng*.
+Referência à legislação nacional: *Särskilda bestämmelser om visa inrikes transporter av farligt gods på väg och i terräng.*
 
 Observações:
 
 Data de vencimento: 30 de junho de 2022.
-
-Assunto: Utilização da via pública por veículos que transportam mercadorias perigosas (N8).
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Anexos A e B.
-
-Teor do anexo da diretiva: Prescrições para o transporte de mercadorias perigosas na via pública.
-
-Teor da legislação nacional: Isenção das disposições relativas ao transporte de mercadorias perigosas para o transporte entre instalações privativas separadas por uma estrada. Para a classe 7, esta derrogação não se aplica a nenhuma disposição da regulamentação relativa ao transporte rodoviário de matérias radioativas, de 2002 [Radioactive Material (Road Transport) Regulations 2002].
-
-Referência inicial à legislação nacional: *Carriage of Dangerous Goods by Road Regulations 1996, regra 3, apêndice 2(3)(b); Carriage of Explosives by Road Regulations 1996: regra 3(3) b).*
-
-Observações: Podem facilmente ocorrer situações em que é necessário transferir mercadorias entre instalações privativas situadas em lados opostos de uma estrada. Atendendo a que, na aceção comum, este tipo de operação não constitui transporte de mercadorias perigosas na via pública, não lhe devem ser aplicadas as disposições relativas ao transporte de mercadorias perigosas.
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Isenção da proibição de abertura de volumes que contêm mercadorias perigosas pelo motorista ou o seu ajudante, numa cadeia de distribuição local de um depósito local a um retalhista ou utilizador final ou de um retalhista a um utilizador final (exceto para a classe 7) (N11).
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: 8.3.3.
-
-Teor do anexo da diretiva: Proibição da abertura de volumes contendo mercadorias perigosas pelo motorista ou o seu ajudante.
-
-Teor da legislação nacional: A proibição da abertura de volumes é derrogada pela condição «Unless authorised to do so by the operator of the vehicle» (salvo autorização específica do operador do veículo).
-
-Referência inicial à legislação nacional: *Carriage of Dangerous Goods by Road Regulations 1996: regra 12(3).*
-
-Observações: Se tomada à letra, a proibição constante do anexo, tal como formulada, poderia criar sérios problemas ao setor retalhista.
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Disposições alternativas para o transporte de tonéis de madeira que contenham matérias com o n.º ONU 3065 do grupo de embalagem III.
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Capítulos 1.4, 4.1, 5.2 e 5.3.
-
-Teor do anexo da diretiva: Disposições relativas à embalagem e etiquetagem.
-
-Teor da legislação nacional: Autoriza o transporte de bebidas alcoólicas de teor alcoólico superior a 24 % mas inferior a 70 % vol. (Grupo de Embalagem III) em tonéis de madeira sem aprovação ONU e sem etiquetas de perigo, sujeito a prescrições mais severas no que se refere ao carregamento e ao veículo.
-
-Referência inicial à legislação nacional: *The Carriage of Dangerous Goods and Use of Transportable Pressure Equipment Regulations 2004, regras 7(13) e (14).*
-
-Observações: Trata-se de um produto de alto valor, sujeito a impostos especiais de consumo, que deve ser transportado da destilaria para o entreposto aduaneiro em veículos seguros, selados e ostentando o selo aduaneiro correspondente. As prescrições adicionais de segurança têm em conta a simplificação da embalagem e da etiquetagem.
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Adoção da derrogação RO-bi-SE-12.
-
-Referência inicial à legislação nacional: *The Carriage of Dangerous Goods and Use of Transportable Pressure Equipment Regulations 2007 — Parte 1.*
-
-Data de vencimento: 30 de junho de 2021.
-
-Assunto: Recolha de pilhas e baterias usadas para eliminação ou reciclagem.
-
-Referência ao anexo I, secção I.1, da Diretiva 2008/68/CE: Anexos A e B.
-
-Teor do anexo da diretiva: Disposição especial 636.
-
-Teor da legislação nacional: Permite as seguintes condições alternativas à disposição especial 636 do capítulo 3.3:
-
-As pilhas e baterias de lítio usadas (n.^os^ ONU 3090 e 3091), recolhidas e apresentadas para transporte entre o ponto de recolha para consumidores e a unidade de tratamento intermédia, em conjunto com pilhas ou baterias que não sejam de lítio (n.^os^ ONU 2800 e 3028), para fins de eliminação, não estão sujeitas às outras prescrições do ADR nas condições seguintes:
-
-— as pilhas e baterias estarem embaladas em tambores IH2 ou caixas 4H2 que satisfazem o nível de ensaio do grupo de embalagem II para matérias sólidas,
-
-— as pilhas de lítio ou de iões de lítio representarem, no máximo, 5 % do conteúdo de cada embalagem,
-
-— a massa bruta máxima de cada embalagem não ultrapassar 25 kg,
-
-— a quantidade total de embalagens por unidade de transporte não exceder 333 kg,
-
-— não forem transportadas outras mercadorias perigosas.
-
-Referência inicial à legislação nacional: *The Carriage of Dangerous Goods and Use of Transportable Pressure Equipment 2007, parte 1.*
-
-Observações: Os pontos de recolha para consumidores encontram-se normalmente junto dos pontos de venda e não se justifica ter de dar formação a um grande número de pessoas para a triagem e a embalagem de pilhas usadas em conformidade com o ADR. O sistema do Reino Unido será aplicado de acordo com as diretrizes do Waste and Resources Action Programme, implicando o fornecimento de embalagens adequadas, em conformidade com o ADR e as instruções adequadas.
-
-Data de vencimento: 30 de junho de 2021.
