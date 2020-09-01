@@ -6,9 +6,15 @@ a) Quando constituírem os crimes previstos nos artigos 221.º, 262.º a 271.º,
 
 b) Contra portugueses, por portugueses que viverem habitualmente em Portugal ao tempo da sua prática e aqui forem encontrados.
 
-c) Quando constituírem os crimes previstos nos artigos 144.º-A, 144.º-B, 154.º-B e 154.º-C, 159.º a 161.º, 171.º, 172.º, 175.º, 176.º e 278.º a 280.º, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
+c) Quando constituírem os crimes previstos nos artigos 144.º-A, 144.º-B, 154.º-B e 154.º-C, 159.º a 161.º e 278.º a 280.º, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
 
-d) Quando constituírem os crimes previstos nos artigos 144.º, 163.º e 164.º, sendo a vítima menor, desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português;
+d) Quando constituírem os crimes previstos nos artigos 171.º, 172.º, 174.º, 175.º e 176.º a 176.º-B e, sendo a vítima menor, os crimes previstos nos artigos 144.º, 163.º e 164.º:
+
+i) Desde que o agente seja encontrado em Portugal e não possa ser extraditado ou entregue em resultado de execução de mandado de detenção europeu ou de outro instrumento de cooperação internacional que vincule o Estado Português; ou
+
+ii) Quando cometidos por portugueses ou por quem resida habitualmente em Portugal; ou
+
+iii) Contra menor que resida habitualmente em Portugal;
 
 e) Por Portugueses, ou por estrangeiros contra Portugueses, sempre que:
 
@@ -23,6 +29,8 @@ f) Por estrangeiros que forem encontrados em Portugal e cuja extradição haja s
 g) Por pessoa colectiva ou contra pessoa colectiva que tenha sede em território português.
 
 2 - A lei penal portuguesa é ainda aplicável a factos cometidos fora do território nacional que o Estado Português se tenha obrigado a julgar por tratado ou convenção internacional.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/40-2020-140431166), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 102/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/102-2019-124500716), em vigor a partir de 2019-09-07
 

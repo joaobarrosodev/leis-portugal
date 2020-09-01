@@ -18,9 +18,11 @@ c) For pessoa particularmente vulnerável, em razão de idade, deficiência, doe
 
 6 - As penas previstas nos artigos 163.º a 165.º, 168.º, 174.º, 175.º e no n.º 1 do artigo 176.º são agravadas de um terço, nos seus limites mínimo e máximo, quando os crimes forem praticados na presença ou contra vítima menor de 16 anos;
 
-7 - As penas previstas nos artigos 163.º a 165.º, 168.º, 174.º, 175.º e no n.º 1 do artigo 176.º são agravadas de metade, nos seus limites mínimo e máximo, quando os crimes forem praticados na presença ou contra vítima menor de 14 anos.
+7 - As penas previstas nos artigos 163.º a 165.º, 168.º e 175.º e no n.º 1 do artigo 176.º são agravadas de metade, nos seus limites mínimo e máximo, se a vítima for menor de 14 anos.
 
 8- Se no mesmo comportamento concorrerem mais do que uma das circunstâncias referidas nos números anteriores só é considerada para efeito de determinação da pena aplicável a que tiver efeito agravante mais forte, sendo a outra ou outras valoradas na medida da pena.
+
+> Alterado pelo/a Artigo 2.º do/a [Lei n.º 40/2020 - Diário da República n.º 160/2020, Série I de 2020-08-18](https://diariodarepublica.pt/dr/detalhe/lei/40-2020-140431166), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 2.º do/a [Lei n.º 101/2019 - Diário da República n.º 171/2019, Série I de 2019-09-06](https://diariodarepublica.pt/dr/detalhe/lei/102-2019-124500716), em vigor a partir de 2019-10-01
 
