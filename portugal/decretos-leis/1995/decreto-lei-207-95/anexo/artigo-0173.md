@@ -10,10 +10,16 @@ c) Se tiver dúvidas sobre a integridade das faculdades mentais dos intervenient
 
 d) Se as partes não fizerem os preparos devidos.
 
-e) Se as partes não tiverem cumprido as obrigações declarativas e de retificação para efeitos do Registo Central do Beneficiário Efetivo.
+e) Se a alguma das partes for vedada a intervenção como parte no negócio, nos termos da alínea g) do n.º 1 do artigo 37.º do Regime Jurídico do Registo Central do Beneficiário Efetivo, aprovado em anexo à Lei n.º 89/2017, de 21 de agosto.
 
 2 - As dúvidas sobre a integridade das faculdades mentais dos intervenientes deixam de constituir fundamento de recusa, se no acto intervierem dois peritos médicos que garantam a sanidade mental daqueles.
 
 3 - Quando se trate de testamento público ou de instrumento de aprovação de testamento cerrado ou internacional, a falta de preparo não constitui fundamento de recusa.
+
+4 - Para o efeito do disposto na alínea e) do n.º 1, o notário procede à consulta eletrónica ao Registo Central do Beneficiário Efetivo.
+
+5 - O disposto no n.º 1 não prejudica a recusa a que possa haver lugar nos termos da legislação aplicável em matéria de prevenção e combate ao branqueamento de capitais e ao financiamento do terrorismo.
+
+> Alterado pelo/a Artigo 16.º do/a [Lei n.º 58/2020 - Diário da República n.º 169/2020, Série I de 2020-08-31](https://diariodarepublica.pt/dr/detalhe/lei/58-2020-141382321), em vigor a partir de 2020-09-01
 
 > Alterado pelo/a Artigo 12.º do/a [Lei n.º 89/2017 - Diário da República n.º 160/2017, Série I de 2017-08-21](https://diariodarepublica.pt/dr/detalhe/lei/89-2017-108028571), em vigor a partir de 2017-11-19
