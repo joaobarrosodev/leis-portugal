@@ -8,7 +8,7 @@
 
 [Artigo 2.º](artigo-0002.md)
 
-[Artigo 3.º](artigo-0003.md)
+[Artigo 3.º — Para a prossecução dos objectivos e atribuições a que refere o artigo 1.º, compete ao MAR:](artigo-0003.md)
 
 [Artigo 4.º](artigo-0004.md)
 
@@ -36,7 +36,45 @@
 
 [Artigo 14.º](artigo-0014.md)
 
+[Artigo 14.º-A](artigo-0014-a.md)
+
+[Artigo 14.º-B](artigo-0014-b.md)
+
+[Artigo 14.º-C](artigo-0014-c.md)
+
+[Artigo 14.º-D](artigo-0014-d.md)
+
+[Artigo 14.º-E](artigo-0014-e.md)
+
+[Artigo 14.º-F](artigo-0014-f.md)
+
+[Artigo 14.º-G](artigo-0014-g.md)
+
+[Artigo 14.º-H](artigo-0014-h.md)
+
+[Artigo 14.º-I](artigo-0014-i.md)
+
+[Artigo 14.º-J](artigo-0014-j.md)
+
+[Artigo 14.º-K](artigo-0014-k.md)
+
+[Artigo 14.º-L](artigo-0014-l.md)
+
+[Artigo 14.º-M](artigo-0014-m.md)
+
+[Artigo 14.º-N](artigo-0014-n.md)
+
 [Artigo 15.º](artigo-0015.md)
+
+[Artigo 15.º-A](artigo-0015-a.md)
+
+[Artigo 15.º-B](artigo-0015-b.md)
+
+[Artigo 15.º-C](artigo-0015-c.md)
+
+[Artigo 15.º-D](artigo-0015-d.md)
+
+[Artigo 15.º-E](artigo-0015-e.md)
 
 [Artigo 16.º](artigo-0016.md)
 
@@ -55,6 +93,12 @@
 [Artigo 22.º](artigo-0022.md)
 
 [Artigo 23.º](artigo-0023.md)
+
+[Artigo 23.º-A](artigo-0023-a.md)
+
+[Artigo 23.º-B](artigo-0023-b.md)
+
+[Artigo 23.º-C](artigo-0023-c.md)
 
 ### Capítulo V — Regime fiscal
 
