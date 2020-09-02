@@ -1,3 +1,0 @@
-### 9.3. Portas dos ocupantes, fechos e dobradiças
-
-9.3.1. Configuração e número de portas: …

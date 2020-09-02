@@ -1,3 +1,0 @@
-### 3.8.3. Mistura com combustível
-
-3.8.3.1. Percentagem: …
