@@ -4,13 +4,13 @@
 
 a) Custo dos produtos fornecidos ao abrigo do regime de distribuição nas escolas e distribuídos às crianças nos estabelecimentos de ensino referidos no artigo 22.º do Regulamento (UE) n.º 1308/2013, incluindo os custos da compra, arrendamento, aluguer e locação financeira de equipamento utilizado no fornecimento e distribuição dos produtos, como previsto na estratégia do Estado-Membro;
 
-b) Os custos das medidas educativas de acompanhamento, incluindo: i) custos de organização de aulas de degustação, criação e manutenção de atividades de jardinagem, organização de visitas a explorações agrícolas e atividades similares destinadas a sensibilizar as crianças para a agricultura, ii) custos das medidas destinadas à educação das crianças sobre agricultura, hábitos alimentares saudáveis, cadeias alimentares locais, agricultura biológica, produção sustentável e à luta contra o desperdício alimentar;
+b) Os custos das medidas educativas de acompanhamento, incluindo:
 
 i) custos de organização de aulas de degustação, criação e manutenção de atividades de jardinagem, organização de visitas a explorações agrícolas e atividades similares destinadas a sensibilizar as crianças para a agricultura,
 
 ii) custos das medidas destinadas à educação das crianças sobre agricultura, hábitos alimentares saudáveis, cadeias alimentares locais, agricultura biológica, produção sustentável e à luta contra o desperdício alimentar;
 
-c) Custos de publicidade do regime de distribuição nas escolas, que deve ter como objetivo direto a informação do público em geral sobre o regime, incluindo: i) o custo do cartaz a que se refere o artigo 12.º do presente regulamento, ii) o custo das campanhas de informação por meio de radiodifusão, comunicações eletrónicas, imprensa e outros meios similares de comunicação, iii) o custo de sessões de informação, conferências, seminários e grupos de trabalho destinados a informar o público em geral sobre o regime de distribuição nas escolas e eventos similares, iv) o custo de material de informação e promoção, como, por exemplo, cartas, folhetos, brochuras, brindes e similares;
+c) Custos de publicidade do regime de distribuição nas escolas, que deve ter como objetivo direto a informação do público em geral sobre o regime, incluindo:
 
 i) o custo do cartaz a que se refere o artigo 12.º do presente regulamento,
 
