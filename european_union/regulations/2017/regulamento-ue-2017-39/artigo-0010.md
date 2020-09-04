@@ -2,11 +2,11 @@
 
 1. No caso das ajudas ao fornecimento e à distribuição de produtos, os controlos no local devem incluir, em particular, a verificação dos seguintes elementos:
 
-a) Registos referidos no artigo 6.º do Regulamento Delegado (UE) 2017/40, incluindo registos financeiros, como faturas de compra e venda, notas de entrega e extratos bancários;
+a) os registos previstos no artigo 6.º do Regulamento Delegado (UE) 2017/40, incluindo documentos financeiros como faturas de compra e de venda, notas de entrega, extratos bancários e respetivos registos contabilísticos;
 
 b) A utilização dos produtos em conformidade com o presente regulamento.
 
-2. Os controlos no local devem ser efetuados durante o ano letivo a que se referem, de 1 de agosto a 31 de julho (período N) e/ou nos oito meses seguintes (período N + 1).
+2. [**►M2**](http://publications.europa.eu/resource/celex/32020R1239) Os controlos no local devem ser efetuados durante o ano letivo a que se referem (período N) e/ou nos nove meses seguintes (período N + 1).**◄**
 
 Os controlos no local podem realizar-se durante a aplicação das medidas educativas de acompanhamento.
 
@@ -56,6 +56,4 @@ ii) natureza e extensão dos controlos efetuados,
 
 iii) observações e conclusões.
 
-Todos os relatórios de controlo devem estar concluídos no prazo de 8 meses a contar do termo do ano letivo.
-
-7. Os Estados-Membros devem notificar à Comissão os controlos realizados no local e respetivas conclusões até 31 de outubro do ano civil subsequente ao ano letivo em causa.
+Todos os relatórios de controlo devem estar concluídos no prazo de nove meses a contar do termo do ano letivo.

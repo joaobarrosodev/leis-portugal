@@ -30,6 +30,28 @@
 
 [Artigo 14.º — Entrada em vigor e aplicação](artigo-0014.md)
 
+## ANEXO
+
+### REQUISITOS MÍNIMOS PARA O FORMATO E O CONTEÚDO DOS RELATÓRIOS DE AVALIAÇÃO PREVISTOS NO ARTIGO 8.º, N.º 2
+
+[1. Resumo](anexo/1-resumo.md)
+
+[2. Introdução](anexo/2-introducao.md)
+
+[3. Metodologia](anexo/3-metodologia.md)
+
+[4. Avaliação do funcionamento do regime de distribuição nas escolas](anexo/4-avaliacao-do-funcionamento-do-regime-de-distribuicao-nas-e.md)
+
+### 5. Respostas às perguntas da avaliação comuns
+
+[5.1. Em que medida o regime de distribuição nas escolas aumentou o consumo total de fruta, produtos hortícolas e leite e produtos lácteos pelas crianças, em conformidade com as recomendações nacionais para uma dieta saudável do grupo etário em questão?](anexo/5-1-em-que-medida-o-regime-de-distribuicao-nas-escolas-aumen.md)
+
+[5.2. Até que ponto o regime de distribuição nas escolas contribuiu para a educação das crianças sobre hábitos alimentares saudáveis?](anexo/5-2-ate-que-ponto-o-regime-de-distribuicao-nas-escolas-contr.md)
+
+[6. Conclusões e recomendações](anexo/6-conclusoes-e-recomendacoes.md)
+
+[7. Anexos](anexo/7-anexos.md)
+
 ## Notas
 
-> ([^1^](http://publications.europa.eu/resource/cellar/b9360069-20d8-11ea-95ab-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).
+> ([^1^](http://publications.europa.eu/resource/cellar/8bb565b0-f8c8-11ea-991b-01aa75ed71a1.0019.03/DOC_1#src.E0001)) Regulamento de Execução (UE) n.º 908/2014 da Comissão, de 6 de agosto de 2014, que estabelece as normas de execução do Regulamento (UE) n.º 1306/2013 do Parlamento Europeu e do Conselho no que diz respeito aos organismos pagadores e outros organismos, gestão financeira, apuramento das contas, controlos, garantias e transparência (JO L 255 de 28.8.2014, p. 59).
