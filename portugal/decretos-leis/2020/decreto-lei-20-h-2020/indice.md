@@ -18,6 +18,8 @@
 
 [Artigo 6.º-B — Atividades letivas no ensino superior](artigo-0006-b.md)
 
+[Artigo 6.º-C — Reforço do número de vagas do regime geral de acesso ao ensino superior](artigo-0006-c.md)
+
 [Artigo 7.º — Entrada em vigor](artigo-0007.md)
 
 [Assinatura](assinatura.md)
