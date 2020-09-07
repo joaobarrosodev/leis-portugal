@@ -15,3 +15,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | --- | --- |
 | 2019-06-25 | leis-portugal (ato por identificar) |
 | 2020-07-04 | REGULAMENTO DELEGADO (UE) 2020/784 |
+| 2020-09-07 | REGULAMENTO DELEGADO (UE) 2020/1203 e mais 1 ato |
