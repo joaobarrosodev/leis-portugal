@@ -1,0 +1,9 @@
+# Portaria n.º 215/2020
+
+[Diploma](preambulo.md)
+
+[Artigo 1.º — Objeto](artigo-0001.md)
+
+[Artigo 2.º — Produção de efeitos](artigo-0002.md)
+
+[Anexo — Estados-Membros](anexo/anexo.md)
