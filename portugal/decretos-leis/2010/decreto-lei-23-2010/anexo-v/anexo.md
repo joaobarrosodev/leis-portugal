@@ -60,7 +60,9 @@ i) Benefícios
 
 O valor da produção (de calor e eletricidade) para o consumidor;
 
-Na medida do possível, os benefícios externos, nomeadamente ambientais e sanitários.
+Na medida do possível, os benefícios externos, nomeadamente ambientais, em termos de emissões de gases com efeito de estufa, sanitários e de segurança.
+
+Na medida do possível, os efeitos no mercado de trabalho, segurança energética e competitividade.
 
 ii) Custos
 
@@ -70,9 +72,11 @@ Os custos de capital das redes de energia associadas;
 
 Os custos variáveis e fixos de funcionamento;
 
-Os custos energéticos; e
+Os custos energéticos;
 
-Na medida do possível, os custos ambientais e sanitários.
+Na medida do possível, os custos ambientais, sanitários e de segurança.
+
+Na medida do possível, os custos no mercado de trabalho, segurança energética e competitividade.
 
 h) Análise de sensibilidade:
 
@@ -103,5 +107,7 @@ Os projetos com um resultado de custo-benefício positivo são aqueles em que a 
 O membro do Governo responsável pela área da energia, mediante despacho, define os princípios orientadores da metodologia e os pressupostos e o horizonte temporal da análise económica.
 
 A DGEG pode exigir que as empresas responsáveis pelo funcionamento das instalações de produção de energia termoelétrica, as empresas industriais, as redes de aquecimento e arrefecimento urbano ou outras partes afetadas pelos limites do sistema ou pela fronteira geográfica definidos forneçam dados que possam ser utilizados para avaliar os custos e os benefícios de uma dada instalação.
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 64/2020 - Diário da República n.º 177/2020, Série I de 2020-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103), em vigor a partir de 2020-09-11
 
 > Aditado pelo/a Anexo IX do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05

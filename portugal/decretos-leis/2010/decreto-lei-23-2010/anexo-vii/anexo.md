@@ -4,7 +4,7 @@ Requisitos de eficiência energética para os operadores de sistemas de transpor
 
 1 - Os operadores de sistemas de transporte e os operadores de sistemas de distribuição devem:
 
-a) Estabelecer e tornar públicas as suas regras de base relativas à assunção e partilha dos custos das adaptações técnicas, tais como ligações à rede e reforços de rede, melhoria do funcionamento da rede e regras para a aplicação não discriminatória dos códigos de rede, necessárias para integrar novos produtores que alimentem a rede interligada com eletricidade produzida em cogeração de elevada eficiência;
+a) Estabelecer e tornar públicas as suas regras de base relativas à assunção e partilha dos custos das adaptações técnicas, tais como ligações à rede, reforços de rede existentes, introdução de novas redes, melhoria do funcionamento da rede e regras para a aplicação não discriminatória dos códigos de rede, necessárias para integrar novos produtores que alimentem a rede interligada com eletricidade produzida em cogeração de elevada eficiência;
 
 b) Fornecer aos novos produtores de eletricidade produzida em cogeração de elevada eficiência que desejem ser ligados à rede as informações exaustivas e necessárias por eles requeridas, nomeadamente:
 
@@ -17,5 +17,7 @@ iii) Um calendário indicativo razoável para a ligação à rede proposta. O pr
 c) Estabelecer procedimentos normalizados e simplificados para facilitar a ligação à rede dos produtores descentralizados de eletricidade produzida em cogeração de elevada eficiência.
 
 2 - As regras de base referidas na alínea a) devem basear-se em critérios objetivos, transparentes e não discriminatórios que tenham especialmente em conta todos os custos e benefícios associados à ligação dos referidos produtores à rede. Podem prever vários tipos de ligação.»
+
+> Alterado pelo/a Anexo II do/a [Decreto-Lei n.º 64/2020 - Diário da República n.º 177/2020, Série I de 2020-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103), em vigor a partir de 2020-09-11
 
 > Aditado pelo/a Anexo IX do/a [Decreto-Lei n.º 68-A/2015 - Diário da República n.º 84/2015, 1º Suplemento, Série I de 2015-04-30](https://diariodarepublica.pt/dr/detalhe/decreto-lei/68-a-2015-67123272), em vigor a partir de 2015-05-05
