@@ -1,5 +1,11 @@
-###### Artigo 5.º — Ações específicas com impacto em 2020
+###### Artigo 5.º — Ações específicas
 
 1 - Para efeitos do cumprimento dos objetivos fixados no n.º 1 do artigo anterior, são contabilizadas as ações elencadas no anexo I ao presente decreto-lei, do qual faz parte integrante, resultantes da implementação das medidas políticas previstas no Plano Nacional de Ação para a Eficiência Energética para o período 2008-2015, aprovado pela Resolução do Conselho de Ministros n.º 80/2008, de 20 de maio, e revogado pela Resolução do Conselho n.º 20/2013, de 10 de abril, bem como as medidas tangíveis e intangíveis decorrentes da execução dos Planos de Promoção da Eficiência Energética (PPEC) para os períodos de 2009-2010 e de 2011-2012, que continuem a produzir efeitos em 2020.
 
 2 - Para além do disposto no número anterior, o objetivo cumulativo de economias de energias previsto no artigo anterior é ainda obtido através da implementação das medidas e respetivas ações específicas enumeradas no anexo II ao presente decreto-lei, do qual faz parte integrante, previstas no Plano Nacional de Ação para a Eficiência Energética para o período 2013-2016 (PNAEE 2016), aprovado pela Resolução do Conselho de Ministros n.º 20/2013, de 10 de abril, bem como as medidas tangíveis e intangíveis implementadas no âmbito dos PPEC, previstos nos Regulamentos Tarifários dos setores elétrico e do gás natural, aprovados pela ERSE.
+
+3 - O objetivo cumulativo de economias de energia é ainda obtido através da implementação das medidas e respetivas ações específicas enumeradas no anexo ii ao presente decreto-lei, do qual faz parte integrante, previstas no Plano Nacional de Ação para a Eficiência Energética para o período 2017-2020 (PNAEE 2020), bem como as medidas tangíveis e intangíveis implementadas no âmbito dos PPEC, previstos nos Regulamentos Tarifários dos setores elétrico e do gás natural, aprovados pela ERSE.
+
+4 - Para o período 2021-2030 o objetivo cumulativo de economias de energia definido no PNEC é obtido através da implementação das medidas e ações específicas aí enumeradas, bem como das medidas tangíveis e intangíveis implementadas no âmbito dos PPEC, previstos nos Regulamentos Tarifários dos setores energético e do gás, aprovados pela ERSE.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 64/2020 - Diário da República n.º 177/2020, Série I de 2020-09-10](https://diariodarepublica.pt/dr/detalhe/decreto-lei/64-2020-142487103), em vigor a partir de 2020-09-11

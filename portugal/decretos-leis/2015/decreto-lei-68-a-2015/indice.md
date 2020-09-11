@@ -14,11 +14,11 @@
 
 #### Secção II — Objetivos de economias de energia
 
-[Artigo 3.º — Objetivos de eficiência energética](artigo-0003.md)
+[Artigo 3.º — Contribuição indicativa nacional de eficiência energética](artigo-0003.md)
 
 [Artigo 4.º — Objetivo cumulativo de economias de energia](artigo-0004.md)
 
-[Artigo 5.º — Ações específicas com impacto em 2020](artigo-0005.md)
+[Artigo 5.º — Ações específicas](artigo-0005.md)
 
 [Artigo 6.º — Economias de energia](artigo-0006.md)
 
@@ -48,9 +48,17 @@
 
 [Artigo 16.º — Contagem](artigo-0016.md)
 
+[Artigo 16.º-A — Submedição e repartição dos custos de aquecimento, arrefecimento e água quente para uso doméstico](artigo-0016-a.md)
+
+[Artigo 16.º-B — Requisito relativo à leitura remota](artigo-0016-b.md)
+
 [Artigo 17.º — Informações sobre a faturação](artigo-0017.md)
 
-[Artigo 18.º — Custo do acesso às informações sobre contagem e faturação](artigo-0018.md)
+[Artigo 17.º-A — Informações sobre a faturação e o consumo de aquecimento, arrefecimento e água quente para uso doméstico](artigo-0017-a.md)
+
+[Artigo 18.º — Custo do acesso às informações sobre contagem e faturação de eletricidade e gás](artigo-0018.md)
+
+[Artigo 18.º-A — Custo do acesso às informações sobre contagem, faturação e consumo de aquecimento, arrefecimento e água quente para uso doméstico](artigo-0018-a.md)
 
 [Artigo 19.º — Sensibilização e informação](artigo-0019.md)
 
@@ -125,6 +133,8 @@
 [Artigo 42.º — Norma revogatória](artigo-0042.md)
 
 [Artigo 43.º — Entrada em vigor](artigo-0043.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Ações específicas anteriormente implementadas com impacto em 2020](anexo-i/anexo.md)
 
@@ -287,3 +297,5 @@
 [Anexo VI — Critérios de eficiência energética aplicáveis à regulação da rede de energia e às tarifas da rede elétrica](anexo-vi-3/anexo.md)
 
 [Anexo VII — Requisitos de eficiência energética para os operadores de sistemas de transporte e para os operadores de sistemas de distribuição](anexo-vii-3/anexo.md)
+
+[Anexo IX — (a que se refere o artigo 17.º-A)](anexo-ix-2/anexo.md)

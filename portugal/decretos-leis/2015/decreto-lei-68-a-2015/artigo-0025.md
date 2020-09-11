@@ -465,3 +465,5 @@ Artigo 37.º
 4 - As taxas são pagas no prazo de 10 dias após notificação para pagamento, sempre que não esteja prevista a autoliquidação.
 
 5 - A cobrança coerciva da dívida proveniente da falta de pagamento da taxa segue as regras do processo de execução fiscal, servindo de título executivo a certidão passada pela DGEG.»
+
+> Retificado pelo/a [Declaração de Retificação n.º 30-A/2015 - Diário da República n.º 123/2015, 1º Suplemento, Série I de 2015-06-26](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/30-a-2015-67618689), em vigor a partir de 2015-05-01
