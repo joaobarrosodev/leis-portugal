@@ -43,3 +43,5 @@
 [Artigo 20.º — Destino do produto das coimas](artigo-0020.md)
 
 [Artigo 21.º — Disposições finais](artigo-0021.md)
+
+[Assinatura](assinatura.md)

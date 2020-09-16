@@ -20,7 +20,7 @@ f) Licença desportiva;
 
 g) Passaporte técnico atualizado;
 
-h) Relatório de inspeção;
+h) Certificado de inspeção;
 
 i) Título de condução do condutor.
 
@@ -28,6 +28,10 @@ i) Título de condução do condutor.
 
 5 - O veículo apenas pode transportar passageiros que estejam devidamente identificados no passaporte técnico.
 
-6 - Ao circular na via pública, o veículo e o respetivo condutor devem observar as disposições do Código da Estrada e demais legislação complementar.
+6 - Não se aplica à circulação dos veículos históricos o disposto nos n.os 1 e 2, nas alíneas a), c) e f) do n.º 3 e nos n.os 4 e 5.
 
-7 - Quando circule na via pública, o veículo deve ter montados pneus com as características indicadas no respetivo passaporte técnico, não podendo, em caso algum, esses pneus conter dispositivos metálicos que visem aumentar a aderência.
+7 - Ao circular na via pública, o veículo e o respetivo condutor devem observar as disposições do Código da Estrada e demais legislação complementar.
+
+8 - Quando circule na via pública, o veículo deve ter montados pneus com as características indicadas no respetivo passaporte técnico, não podendo, em caso algum, esses pneus conter dispositivos metálicos que visem aumentar a aderência.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2020-140431103), em vigor a partir de 2020-09-16

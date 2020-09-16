@@ -14,4 +14,8 @@ e) «Início da competição desportiva», o início das verificações administ
 
 f) «Licença desportiva», o documento emitido pela entidade desportiva nacional ao piloto, copiloto ou mecânicos, devidamente identificados no passaporte técnico, que permite a participação em competição desportiva, cujo modelo é comunicado ao IMT, I.P., para divulgação junto das entidades competentes;
 
-g) «Passaporte técnico», o documento emitido pela entidade desportiva nacional que contém a identificação do veículo, piloto, copiloto, mecânicos e proprietário, bem como as características e verificações técnicas e os dados relevantes do veículo para participação em competição desportiva, cujo modelo é comunicado ao IMT, I.P., para divulgação junto das entidades competentes.
+g) «Passaporte técnico», o documento emitido pela entidade desportiva nacional que contém a identificação do veículo, piloto, copiloto, mecânicos e proprietário, bem como as características e verificações técnicas e os dados relevantes do veículo para participação em competição desportiva, cujo modelo é comunicado ao IMT, I.P., para divulgação junto das entidades competentes;
+
+h) «Veículo histórico», o veículo concebido ou alterado com vista a participar em competição desportiva que tenha mais de 30 anos a contar da data do fabrico ou da primeira matrícula e se encontre em condições de circulação e manutenção adequadas.
+
+> Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 59/2020 - Diário da República n.º 159/2020, Série I de 2020-08-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/59-2020-140431103), em vigor a partir de 2020-09-16
