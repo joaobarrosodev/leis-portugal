@@ -1,0 +1,13 @@
+###### Artigo 2.º — Entidades e projetos elegíveis
+
+1 - Para efeitos de acesso à medida prevista no n.º 1 do artigo 1.º, são elegíveis as entidades públicas ou pessoas coletivas de direito privado sem fins lucrativos, que desenvolvam atividade na área social e da saúde, nomeadamente serviços de saúde, hospitais, estruturas residenciais ou serviços de apoio domiciliário para pessoas idosas e pessoas com deficiência ou incapacidade, adiante designadas por entidades promotoras.
+
+2 - São elegíveis à medida prevista no n.º 1 do artigo 1.º os projetos referentes a situações de sobrecarga das entidades decorrente da pandemia COVID-19, nomeadamente devido ao aumento da atividade das entidades ou ao impedimento temporário dos seus trabalhadores por motivo de doença, isolamento profilático, assistência a familiares ou dependentes, bem como para efeitos de reforço preventivo da capacidade adaptativa das entidades perante os riscos colocados pela pandemia.
+
+3 - São também elegíveis à medida prevista no n.º 1 do artigo 1.º, os projetos referentes à constituição de brigadas de intervenção rápida para atuação em situações de emergência, na entidade promotora ou noutras instituições, por parte de entidades com protocolo para o efeito com a segurança social, ainda que a mesma tenha natureza jurídica diversa da prevista no n.º 1 do artigo 1.º
+
+4 - Os projetos referidos nos números anteriores desenvolvem-se no âmbito definido no n.º 1, enquadram-se no conceito de trabalho socialmente útil e têm uma duração inicial de um a três meses completos, sendo prorrogáveis por períodos de um, dois ou três meses, com efeitos até à data de cessação da produção de efeitos da presente portaria, nos termos dispostos no artigo 10.º, mediante requerimento a remeter ao Instituto do Emprego e da Formação Profissional, I. P. (IEFP, I. P.).
+
+5 - São ainda elegíveis à medida prevista no n.º 1 do artigo 1.º, na qualidade de entidades promotoras, os centros de investigação e as instituições do ensino superior que, nos termos do número anterior, desenvolvam projetos de contenção da propagação da doença COVID-19, designadamente em equipamentos sociais e de saúde.
+
+6 - Para efeitos de acesso ao incentivo previsto no n.º 3 do artigo 1.º, são elegíveis os empregadores de natureza jurídica privada, com ou sem fins lucrativos, que desenvolvam atividade nas áreas referidas no n.º 1.
