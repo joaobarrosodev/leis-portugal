@@ -16,6 +16,8 @@ b) Não tenham, nem os seus membros, qualquer interesse pessoal nos resultados d
 
 6 - Exceptua-se da alínea a) do número anterior a realização de análises laboratoriais, que pode ser delegada em pessoas colectivas, públicas ou privadas, que as efectuem fora do âmbito dos fins de interesse público que prosseguem, bem como em pessoas colectivas, públicas ou privadas, que não prossigam fins de interesse público, desde que, neste caso, haja garantia de imparcialidade, de qualidade e protecção das informações confidenciais e de inexistência de qualquer conflito de interesses entre o exercício das tarefas que lhes são delegadas e as suas outras actividades.
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 32/2010 - Diário da República n.º 71/2010, Série I de 2010-04-13](https://diariodarepublica.pt/dr/detalhe/decreto-lei/32-2010-613403), em vigor a partir de 2010-04-18

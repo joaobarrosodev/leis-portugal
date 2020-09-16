@@ -23,3 +23,5 @@ i) O Decreto-Lei n.º 83/2004, de 14 de Abril;
 j) O Decreto-Lei n.º 183/2004, de 29 de Julho.
 
 2 - São revogados os n.os 2.º e 5.º e o anexo II da Portaria n.º 1434/2001, de 19 de Dezembro.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16

@@ -29,3 +29,5 @@ m) A portaria n.º 1572/2003 (2.ª série), de 27 de Dezembro;
 n) A Portaria n.º 124/2004, de 6 de Fevereiro;
 
 o) A Portaria n.º 125/2004, de 6 de Fevereiro, na redacção que lhe foi dada pela Portaria n.º 35/2005, de 17 de Janeiro.
+
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16

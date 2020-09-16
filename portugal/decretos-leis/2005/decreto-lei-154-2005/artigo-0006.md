@@ -18,4 +18,6 @@ g) Requisitar a colaboração das autoridades administrativas e policiais consid
 
 2 - Constitui obrigação das pessoas singulares e colectivas, públicas ou privadas, colaborar com os inspectores fitossanitários, designadamente facultando a análise do material documental e a recolha de amostras, e prestando as informações e declarações que lhes forem solicitadas.
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 16/2008 - Diário da República n.º 17/2008, Série I de 2008-01-24](https://diariodarepublica.pt/dr/detalhe/decreto-lei/16-2008-248531), em vigor a partir de 2008-01-25

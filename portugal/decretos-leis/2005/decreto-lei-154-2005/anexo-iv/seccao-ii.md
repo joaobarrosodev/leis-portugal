@@ -2,6 +2,8 @@
 
 (ver tabela no documento original)
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16
+
 > Alterado pelo/a Artigo 5.º do/a [Decreto-Lei n.º 154/2019 - Diário da República n.º 201/2019, Série I de 2019-10-18](https://diariodarepublica.pt/dr/detalhe/decreto-lei/154-2019-125468544), em vigor a partir de 2019-10-19
 
 > Alterado pelo/a Artigo 7.º do/a [Decreto-Lei n.º 41/2018 - Diário da República n.º 111/2018, Série I de 2018-06-11](https://diariodarepublica.pt/dr/detalhe/decreto-lei/41-2018-115487880), em vigor a partir de 2018-06-12

@@ -26,4 +26,6 @@ j) Proibição de dar aos vegetais, produtos vegetais e outros objetos uso ou de
 
 3 - Sem prejuízo do disposto no n.º 1, quando, no decurso das inspeções fitossanitárias, os serviços de inspeção verificarem a presença de organismos prejudiciais aos vegetais e produtos vegetais, não em consequência do incumprimento por parte dos operadores económicos das exigências fitossanitárias legalmente estabelecidas mas por outras causas, podem aqueles operadores vir a beneficiar das ajudas financeiras, em termos a definir por despacho do membro do Governo responsável pela área da agricultura.
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06

@@ -90,6 +90,8 @@ ee) «Posto de inspecção» o local físico onde se realiza a inspecção fitos
 
 2 - Salvo disposição em contrário, o presente diploma apenas se aplica à madeira que mantém parte ou a totalidade da sua superfície natural arredondada, com ou sem casca, ou se apresenta sob a forma de estilhas, partículas, serradura, desperdícios de madeira e, ainda, àquela que se apresenta sob a forma de cobros de porão, calços, paletas ou materiais de embalagem utilizados no transporte de qualquer tipo de objectos desde que apresente um risco relevante do ponto de vista fitossanitário.
 
+> Revogado pelo/a Artigo 32.º do/a [Decreto-Lei n.º 67/2020 - Diário da República n.º 180/2020, Série I de 2020-09-15](https://diariodarepublica.pt/dr/detalhe/decreto-lei/67-2020-142870334), em vigor a partir de 2020-09-16
+
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 170/2014 - Diário da República n.º 216/2014, Série I de 2014-11-07](https://diariodarepublica.pt/dr/detalhe/decreto-lei/170-2014-58801094), em vigor a partir de 2014-08-06
 
 > Alterado pelo/a Artigo 2.º do/a [Decreto-Lei n.º 243/2009 - Diário da República n.º 181/2009, Série I de 2009-09-17](https://diariodarepublica.pt/dr/detalhe/decreto-lei/243-2009-490259), em vigor a partir de 2009-09-18
