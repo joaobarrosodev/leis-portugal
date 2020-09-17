@@ -15,3 +15,5 @@
 7 - Nos casos previstos no número anterior, a transmissão opera na data em que a nova entidade gestora do serviço em alta iniciar atividade.
 
 8 - Nos casos em que a substituição da entidade gestora do serviço em alta implique alteração das condições de prestação do serviço, designadamente em termos de tarifas, é necessária a celebração de novo contrato.
+
+> Revogado pelo/a Artigo 3.º do/a [Regulamento n.º 781/2020 - Diário da República n.º 181/2020, Série II de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/regulamento/781-2020-142950232), em vigor a partir de 2020-09-17

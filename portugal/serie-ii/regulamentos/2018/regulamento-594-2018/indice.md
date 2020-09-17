@@ -110,7 +110,7 @@
 
 [Artigo 42.º — Dispensa de ligação aos sistemas públicos](artigo-0042.md)
 
-[Artigo 43.º](artigo-0043.md)
+[Artigo 43.º — Responsabilidade pela execução, conservação, renovação e substituição de ramais de ligação e respetivos custos](artigo-0043.md)
 
 [Artigo 44.º — Responsabilidade pelas redes prediais de águas](artigo-0044.md)
 
@@ -261,6 +261,8 @@
 [Artigo 111.º — Julgados de paz](artigo-0111.md)
 
 ### Capítulo VI — Disposições Finais
+
+[Assinatura](assinatura.md)
 
 [Artigo 112.º — Fiscalização do regulamento](artigo-0112.md)
 

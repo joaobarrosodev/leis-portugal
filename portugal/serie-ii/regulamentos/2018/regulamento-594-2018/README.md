@@ -14,3 +14,4 @@ A estrutura e a ordem dos artigos estão em [`indice.md`](indice.md).
 | Data | Autor da versão |
 | --- | --- |
 | 2018-09-04 | Regulamento n.º 594/2018 |
+| 2020-09-17 | Regulamento n.º 781/2020 - 2.ª Série |
