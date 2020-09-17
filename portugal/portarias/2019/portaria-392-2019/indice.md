@@ -28,6 +28,8 @@
 
 [Artigo 11.º — Postos de colheita](artigo-0011.md)
 
+[Artigo 11.º-A — Regime excecional e transitório](artigo-0011-a.md)
+
 ### Capítulo III — Instrução do processo
 
 [Artigo 12.º — Documentação](artigo-0012.md)
@@ -65,6 +67,8 @@
 [Artigo 25.º — Norma revogatória](artigo-0025.md)
 
 [Artigo 26.º — Início de vigência](artigo-0026.md)
+
+[Assinatura](assinatura.md)
 
 [Anexo I — Laboratórios de Patologia Clínica/Análises Clínicas](anexo-i/anexo.md)
 
