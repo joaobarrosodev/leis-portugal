@@ -30,4 +30,8 @@ c) Despedimento com justa causa promovido pelo empregador.
 
 10 - Para efeitos do disposto no n.º 8, há lugar à restituição total do montante já recebido quando a cessação do contrato de trabalho resulte de situação não prevista no número anterior.
 
+11 - O prémio ao emprego previsto no n.º 1 é igualmente concedido à entidade promotora, de natureza privada, que celebre contrato de trabalho sem termo com destinatário contratado apoiado através do incentivo previsto no n.º 3 do artigo 1.º no prazo máximo de 20 dias úteis a contar da data de cessação do contrato de trabalho a termo incerto apoiado.
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218/2020 - Diário da República n.º 181/2020, Série I de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/218-2020-142961486), em vigor a partir de 2020-09-17
+
 > Aditado pelo/a Artigo 3.º do/a [Portaria n.º 162/2020 - Diário da República n.º 125/2020, Série I de 2020-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602), em vigor a partir de 2020-07-01

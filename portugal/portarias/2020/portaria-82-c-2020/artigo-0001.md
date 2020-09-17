@@ -4,4 +4,6 @@
 
 2 - A presente portaria cria, também, um regime extraordinário de majoração das bolsas mensais dos «Contrato emprego-inserção» (CEI) e «Contrato emprego-inserção+» (CEI+) aplicável aos projetos realizados nas áreas previstas no número anterior.
 
-> Nota: [Artigo 3.º, Portaria n.º 128/2021 - Diário da República n.º 121/2021, Série I de 2021-06-24](https://diariodarepublica.pt/dr/detalhe/portaria/128-2021-165723204) A presente portaria aplica-se ainda às candidaturas aprovadas após a sua entrada em vigor, bem como aos projetos em execução, no caso de projetos realizados ao abrigo da medida prevista no n.º 2 do artigo 1.º da presente Portaria, na sua redação atual.
+3 - A presente portaria cria, ainda, um incentivo de emergência à substituição de trabalhadores ausentes ou temporariamente impedidos de trabalhar, adiante designado por "incentivo".
+
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218/2020 - Diário da República n.º 181/2020, Série I de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/218-2020-142961486), em vigor a partir de 2020-09-17

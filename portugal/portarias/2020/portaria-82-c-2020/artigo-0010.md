@@ -1,11 +1,11 @@
-###### Artigo 10.º — Vigência e entrada em vigor
+###### Artigo 10.º — Entrada em vigor e produção de efeitos
 
-1 - A presente portaria vigora até 31 de dezembro de 2020.
+1 - A presente portaria entra em vigor no dia seguinte ao da sua publicação e produz efeitos até 31 de dezembro de 2020, sem prejuízo do disposto nos números seguintes.
 
-2 - A presente portaria entra em vigor no dia seguinte ao da sua publicação.
+2 - Após a data referida no número anterior, a entidade pode ainda apresentar pedidos ao abrigo do artigo 5.º-A, no prazo de 30 dias úteis após a data de fim do projeto.
 
-O Secretário de Estado Adjunto, do Trabalho e da Formação Profissional, Miguel Filipe Pardal Cabrita, em 31 de março de 2020.
+3 - Os pedidos efetuados ao abrigo do disposto no artigo 7.º-A devem ser apresentados até 31 de dezembro de 2020, podendo produzir efeitos após essa data.
 
-113158518
+> Alterado pelo/a Artigo 2.º do/a [Portaria n.º 218/2020 - Diário da República n.º 181/2020, Série I de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/218-2020-142961486), em vigor a partir de 2020-09-17
 
 > Alterado pelo/a Artigo 2.º do/a [Portaria n.º 162/2020 - Diário da República n.º 125/2020, Série I de 2020-06-30](https://diariodarepublica.pt/dr/detalhe/portaria/162-2020-136900602), em vigor a partir de 2020-07-01
