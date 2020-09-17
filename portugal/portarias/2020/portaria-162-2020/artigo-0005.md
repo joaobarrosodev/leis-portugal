@@ -7,3 +7,5 @@
 3 - Sem prejuízo do disposto no número anterior, a aplicação do regime extraordinário previsto no n.º 2 do artigo 1.º da Portaria n.º 82-C/2020, de 31 de março, na sua redação atual, termina à data de cessação da produção de efeitos da referida portaria, nos termos dispostos no seu artigo 10.º
 
 4 - Aos projetos realizados ao abrigo da medida prevista no n.º 1 do artigo 1.º da Portaria n.º 82-C/2020, de 31 de março, na sua redação atual, que tenham sido concluídos antes da entrada em vigor da presente portaria não se aplica o prazo de 20 dias úteis estabelecido no n.º 1 do artigo 5.º-A da Portaria n.º 82-C/2020, de 31 de março, na redação conferida pela presente portaria.
+
+> Revogado pelo/a Artigo 6.º do/a [Portaria n.º 218/2020 - Diário da República n.º 181/2020, Série I de 2020-09-16](https://diariodarepublica.pt/dr/detalhe/portaria/218-2020-142961486), em vigor a partir de 2020-09-17
