@@ -18,8 +18,10 @@
 
 [Artigo 7.º](artigo-0007.md)
 
+[Artigo 7.º-A — Incentivo de emergência à substituição de trabalhadores ausentes ou temporariamente impedidos de trabalhar](artigo-0007-a.md)
+
 [Artigo 8.º — Regulamentação](artigo-0008.md)
 
 [Artigo 9.º — Avaliação](artigo-0009.md)
 
-[Artigo 10.º — Vigência e entrada em vigor](artigo-0010.md)
+[Artigo 10.º — Entrada em vigor e produção de efeitos](artigo-0010.md)
