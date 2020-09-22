@@ -28,6 +28,8 @@
 
 [Artigo 7.º — Unidade Nacional de Trânsito](artigo-0007.md)
 
+[Artigo 7.º-A — Unidade de Emergência de Proteção e Socorro](artigo-0007-a.md)
+
 ##### Subsecção III — Subunidades das unidades de representação e de intervenção e reserva
 
 [Artigo 8.º — Unidade de Segurança e Honras de Estado](artigo-0008.md)
@@ -42,8 +44,12 @@
 
 [Artigo 12.º — Entrada em vigor](artigo-0012.md)
 
+[Assinatura](assinatura.md)
+
 [Anexo I — Dispositivo dos comandos territoriais](anexo-i/anexo.md)
 
 [Anexo II — Dispositivo da Unidade de Controlo Costeiro](anexo-ii/anexo.md)
 
 [Anexo III — Dispositivo da Unidade de Acção Fiscal](anexo-iii/anexo.md)
+
+[Anexo IV — Dispositivo da Unidade de Emergência de Proteção e Socorro](anexo-iv/anexo.md)
