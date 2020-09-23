@@ -55,3 +55,5 @@ Artigo 119.º
 6 - ...
 
 7 - As omissões ou inexatidões relativas à declaração a que se referem os n.os 2, 4, 5, 6 e 7 do artigo 63.º-A da lei geral tributária são puníveis com coima prevista no n.º 4 do artigo 116.º»
+
+> Retificado pelo/a [Declaração de Retificação n.º 49/2019 - Diário da República n.º 191/2019, Série I de 2019-10-04](https://diariodarepublica.pt/dr/detalhe/declaracao-retificacao/49-2019-125060274), em vigor a partir de 2019-10-01, produz efeitos a partir de 2020-01-01
